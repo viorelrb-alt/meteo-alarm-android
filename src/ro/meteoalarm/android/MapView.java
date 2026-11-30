@@ -276,6 +276,8 @@ final class MapView extends View {
 
 	/** v6.10: room covered by the cards at the right (landscape) and at the bottom (portrait). */
 	private float rightPad, bottomPad;
+	/** v2.242 (Viorel's mockup 2): the main screen's map: the legend stands above the hours' bar floating on the map. */
+	float legendLift;
 
 	void setPads(float right, float bottom) {
 		rightPad = right;
@@ -1381,7 +1383,7 @@ final class MapView extends View {
 		boolean hr = frame >= 0 && hTimes != null;
 		if (hr) t = name + " " + hTimes[frame];
 		float[] tvals = hr ? hTemp[frame] : gTemp;
-		float lw = 230 * dp, bh = 7 * dp, cx = (w - rightPad) / 2f, bottom = h - Math.max(bottomPad, 22 * dp) - 8 * dp;
+		float lw = 230 * dp, bh = 7 * dp, cx = (w - rightPad) / 2f, bottom = h - Math.max(bottomPad, 22 * dp) - 8 * dp - legendLift;
 		int ink = dark ? 0xFFFAF9F5 : 0xFF1A1A1A;
 		if (gRainMax == null) {
 			paint.setTextSize(14 * dp);

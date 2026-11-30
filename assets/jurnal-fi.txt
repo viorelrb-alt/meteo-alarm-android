@@ -1,4 +1,21 @@
-Nykyinen versio: v.2.241 · 30.11.2026
+Nykyinen versio: v.2.242 · 30.11.2026
+» GPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+@map SÄÄKARTTA
+- Sininen piste on puhelimesi; ⌖-painike keskittää kartan sinuun.
+- Lumi Sateen sijaan, kun sataa lunta; väripalkki näyttää kartan vaihteluvälin.
+@bell ILMOITUKSET
+- Aamukooste (6–10): ylin ja alin, parhaat tunnit ulkona, biosää.
+@update PÄIVITYKSET
+- Uusi versio menee Latauksiin ja tarkistetaan ennen asennusta.
+- Voit ohittaa version.
+@widget WIDGETIT
+- Koristelu sään mukaan: lunta, sumua, sadetta, aurinkoa…
+- Napautus: sovellus, päivitys tai kompassi.
+@check ENNEN KUIN ALOITAT
+- Kaikki luvat yhdellä sivulla.
+= Vienti / Tuonti: kytkimet tiedoston sisällölle (myös viljelykasvit ja viljelytiedot, lohkojen ilmoitukset, lohkojen roskakori, ilmoitukset, kartta, widgetit, maanjäristyshistoria, loki); Viennissä ja Tuonnissa paikkakunnat ja lohkot valitaan yksitellen; Aa-painike muuttaa tekstin kokoa.
+
+Versio 2 (v.2.000 – v.2.241)
 ASETUKSET
 - Asetukset-ikkuna: ⚙︎ avaa asetukset osioina; kytkin kytkee toiminnon heti päälle tai pois. Se suljetaan X:llä tai napauttamalla ulkopuolelle. Vaakatasossa se avautuu vasemmalle 2 sarakkeeseen, otsikko yhdellä rivillä: vedä oikean reunan palkkia vasemmalle yhteen sarakkeeseen, oikealle kahteen; X:n vieressä oleva painike palauttaa 2 saraketta. Näyttö on viimeisenä. Järjestelmä & Tuki näyttää nimet 3 sekuntia, sitten vain painikkeet; puhelimessa vaakatasossa se on kelluva laatikko alhaalla, joka taittuu ⋯:ksi (kahva leventää sitä), tabletissa yksi rivi.
 - Ennen kuin aloitat: ensimmäisellä käynnistyksellä ja päivityksen jälkeen, niin kauan kuin jotain puuttuu: Sijainti, Ilmoitukset ja Toiminta taustalla yhdellä sivulla, kukin Salli-painikkeella; Salli kaikki kysyy ne yksi kerrallaan.
@@ -10,7 +27,6 @@ ASETUKSET
 - Ohje: pitkät tekstit on jaettu osiin omine kuvakkeineen tai ne näyttävät 2 riviä ja Näytä kaikki ▾; vaakana 2 sarakkeessa, ja osion painikkeen napautus välkyttää sen ääriviivaa kahdesti.
 - Paikkakunnat: ⚙︎:n ensimmäinen kortti (viljelijätilassa: Paikkakunnat & Lohkot, lohkot mukana). Yksi rivi näytetyllä paikkakunnalla; ▾ avaa muut paikkakunnat, joilla on pääruutu. Tähden poisto poistaa paikkakunnan ja sen ruudun (kun jäljellä on 2 tai enemmän; viimeinen on harmaa ja jää). Sen yllä oleva rivi Paikat avaa luettelon; sen kartalla Maakunta ▾ hakee yhdestä maakunnasta.
 - Teemat: 6 teemaa omalla taustalla, korteilla ja värillä (Grafiitti, Pioni, Hunaja, Metsä, Valtameri, Laventeli), kukin vaaleana ja tummana; ⚙︎ › Teema -kohdan pisteet ovat teeman värisiä.
-- Vienti / Tuonti: kytkimet tiedoston sisällölle (myös viljelykasvit ja viljelytiedot, lohkojen ilmoitukset, lohkojen roskakori, ilmoitukset, kartta, widgetit, maanjäristyshistoria, loki); Viennissä ja Tuonnissa paikkakunnat ja lohkot valitaan yksitellen; Aa-painike muuttaa tekstin kokoa.
 ILMOITUKSET
 - Aamukooste: kerran aamulla (6–10) hiljainen ilmoitus päivän ylimmästä ja alimmasta lämpötilasta, sateesta, parhaista tunneista ulkona ja, kun paine tai lämpötila muuttuu nopeasti, biometeo-huomautus (vain suuntaa antava). Sen voi mykistää puhelimen ilmoitusasetuksista.
 - Maanjäristykset: tarkistetaan 10 minuutin välein, myös yöllä näyttö pois päältä; tarkistettu magnitudi päivittää ilmoituksen, ja napautus siihen avaa kartan.

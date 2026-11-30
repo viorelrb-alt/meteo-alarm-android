@@ -1,4 +1,21 @@
-Dabartinė versija: v.2.241 · 30.11.2026
+Dabartinė versija: v.2.242 · 30.11.2026
+» Tavo GPS vieta žemėlapyje, rytinė santrauka, patikrinti atnaujinimai ir pagal orus papuošti valdikliai.
+@map ORŲ ŽEMĖLAPIS
+- Mėlynas taškas – tavo telefonas; mygtukas ⌖ centruoja žemėlapį ties tavimi.
+- Sniegas vietoj Lietaus, kai sninga; spalvų juosta rodo intervalą žemėlapyje.
+@bell PRANEŠIMAI
+- Rytinė santrauka (6–10): maks./min., geriausios valandos lauke, biometeo.
+@update ATNAUJINIMAI
+- Nauja versija patenka į Atsisiuntimus ir patikrinama prieš diegiant.
+- Versiją gali praleisti.
+@widget VALDIKLIAI
+- Papuošimas pagal orus: sniegas, rūkas, lietus, saulė…
+- Palietimas: programa, atnaujinimas arba kompasas.
+@check PRIEŠ PRADĖDAMI
+- Visi leidimai viename puslapyje.
+= Žurnalas: dydis, eilutės ir klaidos kortelėje; Žiūrėti žurnalą atveria eilutes (Visos, Klaidos, Šiandien, Vakar; ilgas palietimas nukopijuoja eilutę); Bendrinti ir Išsaugoti ekrano apačioje. Ištaisytos klaidos yra žurnalo pabaigoje ir neskaičiuojamos; tinklo problemos yra įspėjimai.
+
+2 versija (v.2.000 – v.2.241)
 ATNAUJINIMAI
 - Dėžutė Nauja versija: trumpa dėžutė ⚙︎ viršuje, kai yra nauja versija; ją bakstelėjus pradedamas atsisiuntimas.
 - Tikrinti atnaujinimus arba langelis ⚙︎ viršuje, kai rasta nauja versija. Atsisiųsti: telefonas ją atsisiunčia į Atsisiuntimus, o programa ją patikrina; Įdiegti atidaro Atsisiuntimus, kur paliečiate failą. Praleisti šią versiją: apie ją nebeskelbiama. Programa patikrina atsisiųstą failą: ši programa, naujesnė versija, tas pats parašas; kitaip jį ištrina. Samsung telefone primena išjungti Auto Blocker; Sauga atidaro jo puslapį.
@@ -13,7 +30,6 @@ NUSTATYMAI
 - Rodymo kalba: ⚙︎ anglų ir šalies kalba; Kitos kalbos: kitos šalies kalbos, didžiosios ES kalbos, rumunų ir telefono kalba (JAV tik anglų ir ispanų).
 - Temos: 6 temos su savo fonu, kortelėmis ir spalva (Grafitas, Bijūnas, Medus, Miškas, Vandenynas, Levanda), kiekviena šviesi ir tamsi; taškai ⚙︎ › Tema yra temos spalvos.
 - Vietovės: pirmoji ⚙︎ kortelė (ūkininko režimu: Vietovės & Laukai, su laukais joje). Viena eilutė su rodoma vietove; ▾ atveria kitas vietoves su pagrindiniu ekranu. Nuėmus žvaigždę ištrinama vietovė ir jos ekranas (kol lieka 2 ar daugiau; paskutinė pilka ir lieka). Virš jo esanti eilutė Vietovės atveria sąrašą; jo žemėlapyje Apskritis ▾ ieško vienoje apskrityje.
-- Žurnalas: dydis, eilutės ir klaidos kortelėje; Žiūrėti žurnalą atveria eilutes (Visos, Klaidos, Šiandien, Vakar; ilgas palietimas nukopijuoja eilutę); Bendrinti ir Išsaugoti ekrano apačioje. Ištaisytos klaidos yra žurnalo pabaigoje ir neskaičiuojamos; tinklo problemos yra įspėjimai.
 PAGRINDINIS EKRANAS
 - Apatiniai mygtukai: jų pavadinimai atsidarius ekranui 3 sekundes matomi po jais, paskui tik mygtukai; patraukite kapsulę aukštyn, kad vėl juos pamatytumėte. Įjungtas mygtukas atrodo paspaustas, su žiedu.
 - Biometeo: slėgio langelyje pastaba, kai slėgis greitai keičiasi (3 hPa ar daugiau) arba rytoj bus 8° šalčiau ar šilčiau; tik orientacinė.

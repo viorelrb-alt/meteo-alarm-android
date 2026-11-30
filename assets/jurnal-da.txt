@@ -1,4 +1,21 @@
-Nuværende version: v.2.241 · 30.11.2026
+Nuværende version: v.2.242 · 30.11.2026
+» Din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+@map VEJRKORT
+- Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.
+- Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
+@bell NOTIFIKATIONER
+- Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
+@update OPDATERINGER
+- Den nye version havner i Downloads og kontrolleres før installation.
+- Du kan springe en version over.
+@widget WIDGETS
+- Pynt efter vejret: sne, tåge, regn, sol…
+- Tryk: appen, opdatering eller kompas.
+@check FØR DU STARTER
+- Alle tilladelser på én side.
+= Visningssprog: i ⚙︎ engelsk og landets sprog; Andre sprog: landets øvrige sprog, de store EU-sprog, rumænsk og telefonens (i USA kun engelsk og spansk).
+
+Version 2 (v.2.000 – v.2.241)
 BYER
 - Bykort: på en tablet og i liggende er de lige så brede som deres tekst og står i rækker og kolonner; i portræt på en telefon får et for langt navn mindre bogstaver; i liggende beholder søgningen sin portrætstørrelse.
 - Byliste: knappen Byer åbner listen i temaets farve; Vælg sletter én eller flere (den sidste bliver), og tegnet ⌃⌄ holdt og trukket op eller ned ændrer rækkefølgen; hver by beholder sit gemte vejr.
@@ -27,7 +44,6 @@ INDSTILLINGER
 - Siden Jordskælv: åbner straks med de senest gemte lister på telefonen og opdaterer dem i baggrunden.
 - Temaer: 6 temaer med egen baggrund, egne kort og egen farve (Grafit, Pæon, Honning, Skov, Ocean, Lavendel), hver lys og mørk; prikkerne i ⚙︎ › Tema har temaets farve.
 - Vinduet Indstillinger: ⚙︎ åbner indstillingerne i afsnit; en kontakt slår en funktion til eller fra med det samme. Den lukkes med X eller et tryk udenfor. På tværs åbner den til venstre i 2 kolonner, titlen på én linje: træk bjælken i højre kant mod venstre for én kolonne, mod højre for to; knappen ved X giver 2 kolonner igen. Visning er sidst. System & Support viser navnene i 3 sekunder, derefter kun knapperne; på en telefon på tværs er det en svævende boks nederst, der foldes til ⋯ (håndtaget gør den bredere), på en tablet én linje.
-- Visningssprog: i ⚙︎ engelsk og landets sprog; Andre sprog: landets øvrige sprog, de store EU-sprog, rumænsk og telefonens (i USA kun engelsk og spansk).
 MARKER
 - Bobler i Statistik: et tryk på en time i sprøjtevinduet, en dag i graferne eller en jordrække åbner en boble med forklaring; sprøjtevinduet bevæger sig af sig selv.
 - Driftsstatus: øverst afgrøden og sådatoen; med en afgrøde tager dommen også hensyn til dråbetørring (ΔT) og dens sygdom.

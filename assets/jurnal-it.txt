@@ -1,4 +1,21 @@
-Versione attuale: v.2.241 · 30.11.2026
+Versione attuale: v.2.242 · 30.11.2026
+» La tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+@map MAPPA METEO
+- Il punto blu è il tuo telefono; il pulsante ⌖ centra la mappa su di te.
+- Neve al posto di Pioggia quando nevica; la barra dei colori segna l'intervallo sulla mappa.
+@bell NOTIFICHE
+- Riepilogo del mattino (6–10): max/min, le ore migliori all'aperto, biometeo.
+@update AGGIORNAMENTI
+- La nuova versione va in Download e viene verificata prima dell'installazione.
+- Puoi saltare una versione.
+@widget WIDGET
+- Decorazione secondo il meteo: neve, nebbia, pioggia, sole…
+- Un tocco: l'app, l'aggiornamento o la bussola.
+@check PRIMA DI INIZIARE
+- Tutti i permessi in una pagina.
+= Tutorial: nella scheda Allerte: un breve tutorial di ciò che mostra ogni parte delle schermate. Prossimamente (per ora grigio).
+
+Versione 2 (v.2.000 – v.2.241)
 AGGIORNAMENTI
 - Cerca aggiornamenti, oppure il riquadro in cima a ⚙︎ quando è stata trovata una nuova versione. Scarica: il telefono la scarica in Download e l'app la verifica; Installa apre Download, dove tocchi il file. Salta questa versione: non viene più annunciata. L'app verifica il file scaricato: questa app, una versione più recente, la stessa firma; altrimenti lo elimina. Su Samsung ricorda di disattivare Auto Blocker; Sicurezza apre la sua pagina.
 - Riquadro Nuova versione: un breve riquadro in cima a ⚙︎ quando esiste una nuova versione; toccarlo avvia il download.
@@ -13,7 +30,6 @@ IMPOSTAZIONI
 - Prima di iniziare: al primo avvio e dopo un aggiornamento, finché manca qualcosa: Posizione, Notifiche ed Esecuzione in background in un'unica pagina, ognuno con Consenti; Consenti tutto li chiede uno dopo l'altro.
 - Registro: dimensione, righe ed errori su una scheda; Vedi il registro apre le righe (Tutte, Errori, Oggi, Ieri; un tocco lungo copia una riga); Condividi e Salva in fondo allo schermo. Gli errori risolti sono alla fine del registro e non vengono contati; i problemi di rete sono avvisi.
 - Temi: 6 temi con il proprio sfondo, le schede e il colore (Grafite, Peonia, Miele, Foresta, Oceano, Lavanda), ognuno chiaro e scuro; i punti in ⚙︎ › Tema hanno il colore del tema.
-- Tutorial: nella scheda Allerte: un breve tutorial di ciò che mostra ogni parte delle schermate. Prossimamente (per ora grigio).
 LOCALITÀ
 - Elenco delle località: il pulsante Località apre l'elenco, nel colore del tema; Seleziona ne elimina una o più (l'ultima resta), e il segno ⌃⌄ tenuto e trascinato su o giù cambia l'ordine; ogni località conserva il meteo salvato.
 - Ricerca sulla mappa: la lente apre la mappa con la ricerca in basso; toccare un luogo o il nome di una località mostra la sua temperatura, Dettagli (i giorni seguenti) e Aggiungi. La mappa è semplice e chiara, con i nomi delle località scritti in grande (anche sulla mappa delle particelle). Altre località compaiono solo se iniziano come il nome scritto (almeno 6 lettere o il 60%).

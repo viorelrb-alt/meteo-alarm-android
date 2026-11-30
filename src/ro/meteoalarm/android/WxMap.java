@@ -124,6 +124,12 @@ final class WxMap {
 			again = true;
 		}
 		m.setImperial(imperial);
+		// v2.242: room for the hours' bar (112 + 16 + 8 of the screen's units, R = 24.5 of them) under the legend.
+		float lift = k > 0 ? r / 24.5f * 136 - 22 * ctx.getResources().getDisplayMetrics().density : 0;
+		if (Math.abs(m.legendLift - lift) > 0.5f) {
+			m.legendLift = lift;
+			again = true;
+		}
 		if (m.layer() != k) {
 			m.setLayer(k);
 			again = true;

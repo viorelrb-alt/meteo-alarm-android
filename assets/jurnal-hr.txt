@@ -1,4 +1,21 @@
-Trenutačna verzija: v.2.241 · 30.11.2026
+Trenutačna verzija: v.2.242 · 30.11.2026
+» Tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
+@map VREMENSKA KARTA
+- Plava točka je tvoj telefon; gumb ⌖ centrira kartu na tebe.
+- Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
+@bell OBAVIJESTI
+- Jutarnji sažetak (6–10): maks./min., najbolji sati vani, biometeo.
+@update AŽURIRANJA
+- Nova verzija ide u Preuzimanja i provjerava se prije instalacije.
+- Možeš preskočiti verziju.
+@widget WIDGETI
+- Ukras prema vremenu: snijeg, magla, kiša, sunce…
+- Dodir: aplikacija, osvježavanje ili kompas.
+@check PRIJE POČETKA
+- Sva dopuštenja na jednoj stranici.
+= Poboljšanja dizajna i ispravci prijavljenih pogrešaka.
+
+Verzija 2 (v.2.000 – v.2.241)
 AŽURIRANJA
 - Kutija Nova verzija: kratka kutija na vrhu ⚙︎ kad postoji nova verzija; dodir na nju pokreće preuzimanje.
 - Provjeri ažuriranja, ili okvir na vrhu ⚙︎ kad je pronađena nova verzija. Preuzmi: telefon je preuzima u Preuzimanja, a aplikacija je provjerava; Instaliraj otvara Preuzimanja, gdje dodirnete datoteku. Preskoči ovu verziju: više se ne najavljuje. Aplikacija provjerava preuzetu datoteku: ova aplikacija, novija verzija, isti potpis; inače je briše. Na Samsungu podsjeća da isključite Auto Blocker; Sigurnost otvara njegovu stranicu.
@@ -47,7 +64,6 @@ POSTAVKE
 - Stranica Potresi: otvara se odmah s posljednjim popisima spremljenima u telefonu i ažurira ih u pozadini.
 - Teme: 6 tema s vlastitom pozadinom, karticama i bojom (Grafit, Božur, Med, Šuma, Ocean, Lavanda), svaka svijetla i tamna; točke u ⚙︎ › Tema imaju boju teme.
 - Zapisnik: veličina, retci i pogreške na kartici; Pogledaj zapisnik otvara retke (Sve, Pogreške, Danas, Jučer; dugi dodir kopira redak); Dijeli i Spremi na dnu zaslona. Ispravljene pogreške su na kraju zapisnika i ne broje se; problemi mreže su upozorenja.
-- Poboljšanja dizajna i ispravci prijavljenih pogrešaka.
 WIDGETI
 - Dodir widgeta: U postavkama widgeta: otvara aplikaciju, osvježava vrijeme ili otvara kompas.
 - Tema aplikacije: drži widget › Postavke, ili ⚙︎ › Widgeti: mjesto, pozadina, boje (prema vremenu, telefona, tema aplikacije ili tamne).

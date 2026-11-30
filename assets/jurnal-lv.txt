@@ -1,4 +1,21 @@
-Pašreizējā versija: v.2.241 · 30.11.2026
+Pašreizējā versija: v.2.242 · 30.11.2026
+» Tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+@map LAIKAPSTĀKĻU KARTE
+- Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.
+- Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
+@bell PAZIŅOJUMI
+- Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.
+@update ATJAUNINĀJUMI
+- Jaunā versija nonāk Lejupielādēs un tiek pārbaudīta pirms instalēšanas.
+- Versiju var izlaist.
+@widget LOGRĪKI
+- Rotājums pēc laikapstākļiem: sniegs, migla, lietus, saule…
+- Pieskāriens: lietotne, atjaunošana vai kompass.
+@check PIRMS SĀKAT
+- Visas atļaujas vienā lapā.
+= Žurnāls: izmērs, rindas un kļūdas kartītē; Skatīt žurnālu atver rindas (Visas, Kļūdas, Šodien, Vakar; ilgs pieskāriens nokopē rindu); Kopīgot un Saglabāt ekrāna apakšā. Novērstās kļūdas ir žurnāla beigās un netiek skaitītas; tīkla problēmas ir brīdinājumi.
+
+Versija 2 (v.2.000 – v.2.241)
 ATJAUNINĀJUMI
 - Lodziņš Jauna versija: īss lodziņš ⚙︎ augšā, kad ir jauna versija; pieskāriens tam sāk lejupielādi.
 - Pārbaudīt atjauninājumus vai lodziņš ⚙︎ augšā, kad atrasta jauna versija. Lejupielādēt: tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda; Instalēt atver Lejupielādes, kur pieskaraties failam. Izlaist šo versiju: par to vairs neziņo. Lietotne pārbauda lejupielādēto failu: šī lietotne, jaunāka versija, tas pats paraksts; citādi to izdzēš. Samsung tālrunī atgādina izslēgt Auto Blocker; Drošība atver tā lapu.
@@ -26,7 +43,6 @@ IESTATĪJUMI
 - Papildu funkcijas: kartīte zem Vietām: Lauksaimnieka režīms un Zemestrīču lapa.
 - Pirms sākat: pirmajā palaišanā un pēc atjauninājuma, kamēr kaut kā trūkst: Atrašanās vieta, Paziņojumi un Darbība fonā vienā lapā, katram poga Atļaut; Atļaut visu tos prasa vienu pēc otra.
 - Vietas: ⚙︎ pirmā kartīte (lauksaimnieka režīmā: Vietas & Lauki, ar laukiem tajā). Viena rinda ar parādīto vietu; ▾ atver citas vietas ar galveno ekrānu. Zvaigznes noņemšana izdzēš vietu un tās ekrānu (kamēr paliek 2 vai vairāk; pēdējā ir pelēka un paliek). Rinda Vietas virs tās atver sarakstu; tā kartē Novads ▾ meklē vienā novadā.
-- Žurnāls: izmērs, rindas un kļūdas kartītē; Skatīt žurnālu atver rindas (Visas, Kļūdas, Šodien, Vakar; ilgs pieskāriens nokopē rindu); Kopīgot un Saglabāt ekrāna apakšā. Novērstās kļūdas ir žurnāla beigās un netiek skaitītas; tīkla problēmas ir brīdinājumi.
 LAUKI
 - Acs katras kartītes augšējā labajā stūrī atver zemes gabala galveno ekrānu. Pieskāriens citur kartītē pietuvina karti zemes gabalam un parāda tā punktus.
 - Burbuļi statistikā: pieskāriens stundai smidzināšanas logā, dienai grafikos vai augsnes rindai atver burbuli ar skaidrojumu; smidzināšanas logs kustas pats.

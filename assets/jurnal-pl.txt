@@ -1,4 +1,21 @@
-Obecna wersja: v.2.241 · 30.11.2026
+Obecna wersja: v.2.242 · 30.11.2026
+» Twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
+@map MAPA POGODY
+- Niebieska kropka to twój telefon; przycisk ⌖ wyśrodkowuje mapę na tobie.
+- Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
+@bell POWIADOMIENIA
+- Poranne podsumowanie (6–10): maks./min., najlepsze godziny na zewnątrz, biometeo.
+@update AKTUALIZACJE
+- Nowa wersja trafia do Pobranych i jest sprawdzana przed instalacją.
+- Możesz pominąć wersję.
+@widget WIDŻETY
+- Ozdoba zależna od pogody: śnieg, mgła, deszcz, słońce…
+- Dotknięcie: aplikacja, odświeżenie lub kompas.
+@check ZANIM ZACZNIESZ
+- Wszystkie uprawnienia na jednej stronie.
+= Ulepszenia wyglądu i poprawki zgłoszonych błędów.
+
+Wersja 2 (v.2.000 – v.2.241)
 AKTUALIZACJE
 - Pole Nowa wersja: krótkie pole u góry ⚙︎, gdy jest nowa wersja; dotknięcie go rozpoczyna pobieranie.
 - Sprawdź aktualizacje albo pole na górze ⚙︎, gdy znaleziono nową wersję. Pobierz: telefon pobiera ją do Pobranych, a aplikacja ją sprawdza; Zainstaluj otwiera Pobrane, gdzie dotykasz pliku. Pomiń tę wersję: nie jest już ogłaszana. Aplikacja sprawdza pobrany plik: ta aplikacja, nowsza wersja, ten sam podpis; w przeciwnym razie go usuwa. Na Samsungu przypomina o wyłączeniu Auto Blocker; Zabezpieczenia otwiera jego stronę.
@@ -47,7 +64,6 @@ USTAWIENIA
 - Samouczek: w karcie Alerty: krótki samouczek tego, co pokazuje każda część ekranów. Wkrótce (na razie szare).
 - Strona Trzęsienia ziemi: otwiera się od razu z ostatnimi listami zapisanymi w telefonie i aktualizuje je w tle.
 - Zanim zaczniesz: przy pierwszym uruchomieniu i po aktualizacji, dopóki czegoś brakuje: Lokalizacja, Powiadomienia i Działanie w tle na jednej stronie, każde z przyciskiem Zezwól; Zezwól na wszystko pyta o nie po kolei.
-- Ulepszenia wyglądu i poprawki zgłoszonych błędów.
 WIDŻETY
 - Dekoracja według pogody: na tle widżetu, według obecnej pogody: śnieg na krawędzi, sople, mgła, szron, deszcz, burza, wiatr, upał lub słońce. Nieruchoma, rysowana przy każdym odświeżeniu; przełącznik w ustawieniach widżetu.
 - Dotknięcie widżetu: W ustawieniach widżetu: otwiera aplikację, odświeża pogodę lub otwiera kompas.

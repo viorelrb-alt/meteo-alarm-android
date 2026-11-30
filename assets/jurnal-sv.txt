@@ -1,4 +1,21 @@
-Nuvarande version: v.2.241 · 30.11.2026
+Nuvarande version: v.2.242 · 30.11.2026
+» Din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+@map VÄDERKARTA
+- Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.
+- Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
+@bell AVISERINGAR
+- Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
+@update UPPDATERINGAR
+- Den nya versionen hamnar i Hämtade filer och kontrolleras före installationen.
+- Du kan hoppa över en version.
+@widget WIDGETAR
+- Dekor efter vädret: snö, dimma, regn, sol…
+- Ett tryck: appen, uppdatering eller kompassen.
+@check INNAN DU BÖRJAR
+- Alla behörigheter på en sida.
+= Visningsspråk: i ⚙︎ engelska och landets språk; Andra språk: landets övriga språk, de stora EU-språken, rumänska och telefonens (i USA bara engelska och spanska).
+
+Version 2 (v.2.000 – v.2.241)
 AVISERINGAR
 - Egna kanaler: vädervarningar, regn och snö, jordbävningar, skiften och uppdateringar har var sin kanal i telefonens inställningar; du kan stänga av en och behålla de andra.
 - Jordbävningar: kontrolleras var 10:e minut, även på natten med skärmen av; en reviderad magnitud uppdaterar aviseringen och ett tryck på den öppnar kartan.
@@ -28,7 +45,6 @@ INSTÄLLNINGAR
 - Guide: i kortet Larm: en kort guide till vad varje del av skärmarna visar. Snart (grå tills vidare).
 - Sidan Jordbävningar: öppnas direkt med de senast sparade listorna i telefonen och uppdaterar dem i bakgrunden.
 - Teman: 6 teman med egen bakgrund, egna kort och egen färg (Grafit, Pion, Honung, Skog, Ocean, Lavendel), alla ljusa och mörka; prickarna i ⚙︎ › Tema har temats färg.
-- Visningsspråk: i ⚙︎ engelska och landets språk; Andra språk: landets övriga språk, de stora EU-språken, rumänska och telefonens (i USA bara engelska och spanska).
 ORTER
 - Ortkort: på en surfplatta och i liggande läge är de lika breda som sin text och står i rader och kolumner; i stående på en telefon får ett för långt namn mindre bokstäver; i liggande behåller sökningen sin stående storlek.
 - Ortlista: knappen Orter öppnar listan i temats färg; Välj tar bort en eller flera (den sista stannar), och tecknet ⌃⌄ hållet och draget uppåt eller nedåt ändrar ordningen; varje ort behåller sitt sparade väder.

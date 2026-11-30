@@ -416,7 +416,7 @@ public final class Preview {
 		if (opts.contains(" scroll2")) s.info.scroll = 693;
 		if (opts.contains(" scroll3")) { s.info.scroll = 5000; s.grid.scroll = 5000; s.days.scroll = 5000; };
 		if (opts.contains(" wxmap")) {
-			s.wxPicW = 600; s.wxPicH = 560; s.wxMeKnown = true; s.wxOnMe = !opts.contains(" wxtown"); s.wxRain = false; s.wxLayer = 2;
+			s.wxPicW = 600; s.wxPicH = 560; s.wxMeKnown = true; s.wxOnMe = !opts.contains(" wxtown"); s.wxRain = false; s.wxLayer = 2; s.wxHours = new String[] { "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00" }; s.wxNow = 6;
 			for (String o : a) if (o.startsWith("wxs=")) s.pageS.scroll = Float.parseFloat(o.substring(4));
 		}
 		if (opts.contains(" cloudy")) { s.w.code = 3; s.w.isDay = true; }
