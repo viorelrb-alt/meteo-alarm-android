@@ -127,6 +127,58 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		tabsScroll.addView(tabs);
 		col.addView(tabsScroll);
 		AutoScroll.attach(tabsScroll, tabs); // v5.04: moves on by itself like the warnings
+		// v2.250 (Viorel 30.11): a search box under the tabs (Help only): the section with the text found
+		// opens and the text stands in the middle of the window; › goes to the next place.
+		searchRow = new LinearLayout(c);
+		searchRow.setGravity(Gravity.CENTER_VERTICAL);
+		searchRow.setPadding(pad, 0, pad, (int) (8 * dp));
+		searchRow.setVisibility(GONE);
+		query = new android.widget.EditText(c);
+		query.setSingleLine(true);
+		query.setTypeface(reg);
+		query.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH);
+		query.setPadding((int) (16 * dp), 0, (int) (12 * dp), 0);
+		query.setMinHeight((int) (46 * dp));
+		searchRow.addView(query, new LinearLayout.LayoutParams(0, (int) (46 * dp), 1));
+		found = new TextView(c);
+		found.setTypeface(reg);
+		found.setPadding((int) (10 * dp), 0, (int) (4 * dp), 0);
+		searchRow.addView(found);
+		next = new TextView(c);
+		next.setTypeface(bold);
+		next.setText("›");
+		next.setGravity(Gravity.CENTER);
+		TextSize.size(next, 22, 1);
+		next.setContentDescription(ro.meteoalarm.android.core.Tr.t("Next", "Următorul"));
+		LinearLayout.LayoutParams np = new LinearLayout.LayoutParams((int) (46 * dp), (int) (46 * dp));
+		np.leftMargin = (int) (6 * dp);
+		searchRow.addView(next, np);
+		next.setOnClickListener(new OnClickListener() {
+			public void onClick(View v) {
+				if (hits.size() > 0) goHit((hit + 1) % hits.size());
+			}
+		});
+		query.addTextChangedListener(new android.text.TextWatcher() {
+			public void beforeTextChanged(CharSequence a, int b, int x, int y) {
+			}
+
+			public void onTextChanged(CharSequence a, int b, int x, int y) {
+			}
+
+			public void afterTextChanged(android.text.Editable e) {
+				removeCallbacks(doSearch);
+				postDelayed(doSearch, 350);
+			}
+		});
+		query.setOnEditorActionListener(new TextView.OnEditorActionListener() {
+			public boolean onEditorAction(TextView v, int id, android.view.KeyEvent e) {
+				removeCallbacks(doSearch);
+				if (hits.size() > 0 && lastQ.equals(norm(query.getText().toString().trim()))) goHit((hit + 1) % hits.size());
+				else doSearch.run();
+				return true;
+			}
+		});
+		col.addView(searchRow);
 		scroll = new ScrollView(c);
 		list = new LinearLayout(c);
 		list.setOrientation(LinearLayout.VERTICAL);
@@ -140,7 +192,128 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		addView(col, cl);
 	}
 
-	private final LinearLayout panel, tabs;
+	private final LinearLayout panel, tabs, searchRow;
+	private final android.widget.EditText query;
+	private final TextView found, next;
+	/** v2.250: one section shown at a time (Help), its tab coloured; the places found by the search. */
+	private boolean paged;
+	private int shown = -1;
+	private final java.util.List<View> boxes = new java.util.ArrayList<View>();
+	private final java.util.List<TextView> tabViews = new java.util.ArrayList<TextView>();
+	private final java.util.List<Object[]> hits = new java.util.ArrayList<Object[]>();
+	private int hit;
+	private String lastQ = "";
+	private TextView marked;
+	private CharSequence markedText;
+	private final Runnable doSearch = new Runnable() {
+		public void run() {
+			search(query.getText().toString().trim());
+		}
+	};
+
+	/** v2.250 (Viorel): Help: the tabs show one section at a time, and the search box is on. Call after begin. */
+	void pages(String hint) {
+		paged = true;
+		query.setText("");
+		query.setHint(hint);
+		searchRow.setVisibility(VISIBLE);
+	}
+
+	/** Shows section K only (paged), its tab coloured and in sight. */
+	private void showSection(int k) {
+		if (k < 0 || k >= boxes.size()) return;
+		shown = k;
+		for (int i = 0; i < boxes.size(); i++) boxes.get(i).setVisibility(!paged || i == k ? VISIBLE : GONE);
+		for (int i = 0; i < tabViews.size(); i++) colourTab(tabViews.get(i), i == k);
+		final TextView t = tabViews.get(k);
+		tabsScroll.post(new Runnable() {
+			public void run() {
+				tabsScroll.smoothScrollTo(Math.max(0, t.getLeft() - (int) (16 * dp)), 0);
+			}
+		});
+	}
+
+	private void colourTab(TextView o, boolean on) {
+		o.setTextColor(on ? ro.meteoalarm.android.core.Theme.onPastel(dark) : ink());
+		o.setBackground(Glass.pill(on ? ro.meteoalarm.android.core.Theme.pastel(dark) : Glass.disc(dark), on ? ro.meteoalarm.android.core.Theme.accent(dark) : 0, 20 * dp, dp));
+	}
+
+	/** Lower case, no diacritics: "Localități" finds "localitati". */
+	private static String norm(String s) {
+		return java.text.Normalizer.normalize(s.toLowerCase(java.util.Locale.ROOT), java.text.Normalizer.Form.NFD).replaceAll("\\p{M}", "");
+	}
+
+	/** The search: every text of every section that holds Q (2 letters or more); the first is shown. */
+	private void search(String q) {
+		unmark();
+		hits.clear();
+		hit = 0;
+		lastQ = norm(q);
+		if (lastQ.length() < 2) {
+			found.setText("");
+			return;
+		}
+		for (int k = 0; k < boxes.size(); k++) collect(boxes.get(k), k);
+		if (hits.isEmpty()) {
+			found.setText(ro.meteoalarm.android.core.Tr.t("Nothing found", "Nimic găsit"));
+			return;
+		}
+		goHit(0);
+	}
+
+	private void collect(View v, int k) {
+		if (v instanceof android.widget.EditText) return;
+		if (v instanceof TextView) {
+			String t = norm(((TextView) v).getText().toString());
+			int at = t.indexOf(lastQ);
+			if (at >= 0) hits.add(new Object[] { k, v, at });
+			return;
+		}
+		if (v instanceof android.view.ViewGroup) {
+			android.view.ViewGroup g = (android.view.ViewGroup) v;
+			for (int i = 0; i < g.getChildCount(); i++) collect(g.getChildAt(i), k);
+		}
+	}
+
+	/** Place K found: its section, the text opened if folded, marked, in the middle of the window. */
+	private void goHit(int k) {
+		unmark();
+		hit = k;
+		Object[] h = hits.get(k);
+		found.setText((k + 1) + "/" + hits.size());
+		showSection((Integer) h[0]);
+		final TextView tv = (TextView) h[1];
+		final int at = (Integer) h[2];
+		if (tv.getMaxLines() == 2 && tv.getEllipsize() != null) {
+			tv.setMaxLines(Integer.MAX_VALUE);
+			tv.setEllipsize(null);
+		}
+		marked = tv;
+		markedText = tv.getText();
+		android.text.SpannableString sp = new android.text.SpannableString(markedText);
+		int end = Math.min(sp.length(), at + lastQ.length());
+		sp.setSpan(new android.text.style.BackgroundColorSpan(ro.meteoalarm.android.core.Theme.pastel(dark)), at, end, 0);
+		sp.setSpan(new android.text.style.ForegroundColorSpan(ro.meteoalarm.android.core.Theme.onPastel(dark)), at, end, 0);
+		tv.setText(sp);
+		tv.postDelayed(new Runnable() {
+			public void run() {
+				int y = 0;
+				View v = tv;
+				while (v != null && v != list) {
+					y += v.getTop();
+					v = (View) v.getParent();
+				}
+				android.text.Layout l = tv.getLayout();
+				int line = l != null ? l.getLineTop(l.getLineForOffset(Math.min(at, tv.getText().length()))) : 0;
+				scroll.smoothScrollTo(0, Math.max(0, y + tv.getPaddingTop() + line - scroll.getHeight() / 2));
+			}
+		}, 80);
+	}
+
+	private void unmark() {
+		if (marked != null) marked.setText(markedText);
+		marked = null;
+	}
 	private final android.widget.HorizontalScrollView tabsScroll;
 	private final java.util.List<View> sections = new java.util.ArrayList<View>();
 	/** v2.047 (Viorel): the 2-row titles of the page, all in the size of the smallest. */
@@ -169,8 +342,17 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		t.setTextColor(ink());
 		t.setPadding((int) (16 * dp), (int) (8 * dp), (int) (16 * dp), (int) (8 * dp));
 		t.setBackground(Glass.pill(Glass.disc(dark), 0, 20 * dp, dp));
+		final int idx = tabViews.size();
+		tabViews.add(t);
+		boxes.add(target);
 		t.setOnClickListener(new OnClickListener() {
 			public void onClick(View v) {
+				if (paged) {
+					unmark();
+					showSection(idx);
+					scroll.scrollTo(0, 0);
+					return;
+				}
 				for (int i = 0; i < tabs.getChildCount(); i++) {
 					TextView o = (TextView) tabs.getChildAt(i);
 					boolean on = o == v;
@@ -232,6 +414,13 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		list.removeAllViews();
 		tabs.removeAllViews();
 		sections.clear();
+		tabViews.clear();
+		boxes.clear();
+		hits.clear();
+		marked = null;
+		paged = false;
+		shown = -1;
+		searchRow.setVisibility(GONE);
 		box = null;
 		pair = null;
 		twoCols = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
@@ -680,6 +869,19 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	}
 
 	void show() {
+		if (paged) {
+			int ink = ink();
+			query.setTextColor(ink);
+			query.setHintTextColor(dim());
+			TextSize.size(query, 16, 1);
+			query.setBackground(Glass.pill(Glass.disc(dark), Glass.edge(dark), 23 * dp, dp));
+			found.setTextColor(dim());
+			TextSize.size(found, 14, 1);
+			next.setTextColor(ink);
+			next.setBackground(Glass.pill(Glass.disc(dark), 0, 23 * dp, dp));
+			showSection(0);
+			tabsScroll.setVisibility(VISIBLE);
+		}
 		scroll.scrollTo(0, 0);
 		panel.animate().cancel();
 		panel.setTranslationY(0);
@@ -691,6 +893,11 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	void hide() {
 		if (!open) return;
 		open = false;
+		if (query.hasFocus()) {
+			android.view.inputmethod.InputMethodManager im = (android.view.inputmethod.InputMethodManager) getContext().getSystemService(Context.INPUT_METHOD_SERVICE);
+			if (im != null) im.hideSoftInputFromWindow(query.getWindowToken(), 0);
+			query.clearFocus();
+		}
 		setVisibility(GONE);
 		if (sizer != null) sizer.hide();
 		if (onClose != null) onClose.run();

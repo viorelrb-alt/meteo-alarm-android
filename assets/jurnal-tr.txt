@@ -1,11 +1,15 @@
-Geçerli sürüm: v.2.242 · 30.11.2026
-» Haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+Geçerli sürüm: v.2.250 · 30.11.2026
+» Aramalı Yardım, uygulamadan güncelleme; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+@help YARDIM
+- Her seferinde bir bölüm, aramalı; bulunan ekranın ortasında gösterilir.
 @map HAVA HARITASI
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.
+- ⚙︎ › Bildirimler › İzinler, izinler sayfasını açar.
 @update GÜNCELLEMELER
+- Seçenek: Uygulamadan güncelleme, İndirilenler olmadan yükler.
 - Yeni sürüm İndirilenler'e gelir ve kurulumdan önce denetlenir.
 - Bir sürümü atlayabilirsin.
 @widget WIDGET'LAR
@@ -16,7 +20,8 @@ Geçerli sürüm: v.2.242 · 30.11.2026
 = Yerler: ⚙︎ menüsünün ilk kartı (çiftçi modunda: Yerler & Parseller, parseller de içinde). Gösterilen yerle tek satır; ▾ ana ekranı olan diğer yerleri açar. Bir yıldızı kaldırmak yeri ve ekranını siler (2 veya daha fazla kaldıkça; sonuncusu gridir ve kalır). Üstündeki Yerler satırı listeyi açar; haritasında İl ▾ tek bir ilde arar.
 
 Sürüm 2 (v.2.000 – v.2.241)
-ANA EKRAN
+» Parseller ve istatistiklerle çiftçi modu, hava haritası, birden çok yer, depremler ve yeni temalar.
+@layers ANA EKRAN
 - Alt düğmeler: ekran açılınca adları 3 saniye altlarında görünür, sonra yalnızca düğmeler kalır; yeniden görmek için kapsülü yukarı çekin. Açık düğme basılı görünür, halkalı.
 - Ana ekranlar: adın altındaki sekmeler (yatayda altta): yerleşim yeri ve her parsel için bir tane; dokunmak veya yana kaydırmak ekranı değiştirir, + yeni parsel kutusunu açar. Hepsi sığmadığında satır her 3 saniyede bir ilerler; üzerine konan bir parmak onu bir süre durdurur.
 - Biyometeoroloji: basınç kutusunda, basınç hızla değiştiğinde (3 hPa veya daha fazla) ya da yarın 8° daha soğuk veya sıcak olduğunda bir not; yalnızca bilgi amaçlı.
@@ -29,7 +34,7 @@ ANA EKRAN
 - Yerler düğmesi: ev simgeli yuvarlak düğme (dikeyde adın sağında, yatayda üst şeritte, köşesinden önce) yerler listesini açar.
 - “Güncellendi” düğmesi: sayfanın üstünde sağda süzülür: dikeyde uyarıların altında (uyarı yoksa yerler satırının altında), yatayda saatin altında. Güncellenirken oku döner, küçük bir daire olarak da; sonra saat 4 saniye görünür ve ⟳ olarak katlanır. Dokunmak günceller.
 - “Deprem” düğmesi: Solda, “Güncellendi” düğmesinin satırında yüzer: yalnızca ülkende deprem olan ya da başka bir ülkedeki depremin yerleşim yerinde muhtemelen hissedildiği gün; gün bitince kaybolur. “Güncellendi” saati gösterdiği sürece adını gösterir ve titrer, sonra yuvarlak kalır. Dokunmak ⚙︎ › Depremler’i açar.
-AYARLAR
+@gear AYARLAR
 - Ayarlar penceresi: ⚙︎ ayarları bölümler halinde açar; bir anahtar bir işlevi hemen açar ya da kapatır. X ile ya da dışına dokunarak kapanır. Yatayda solda 2 sütun halinde açılır, başlığı tek satırda: tek sütun için sağ kenardaki çubuğu sola, iki sütun için sağa sürükle; X'in yanındaki düğme 2 sütunu geri getirir. Görünüm en sondadır. Sistem & Destek adlarını 3 saniye gösterir, sonra yalnızca düğmeleri; telefonda yatayda altta süzülen, ⋯ olarak katlanan bir kutudur (tutamacı onu genişletir), tablette tek satır.
 - Başlamadan önce: i̇lk açılışta ve bir güncellemeden sonra, bir şey eksik oldukça: Konum, Bildirimler ve Arka planda çalışma tek sayfada, her biri İzin ver ile; Tümüne izin ver bunları sırayla ister.
 - Depremler sayfası: telefonda son kaydedilen listelerle hemen açılır ve onları arka planda günceller.
@@ -40,15 +45,15 @@ AYARLAR
 - Temalar: kendi arka planı, kartları ve rengi olan 6 tema (Grafit, Şakayık, Bal, Orman, Okyanus, Lavanta), her biri açık ve koyu; ⚙︎ › Tema içindeki noktalar temanın rengindedir.
 - Eğitim: uyarılar kartında: ekranların her bölümünün ne gösterdiğine dair kısa bir eğitim. Yakında (şimdilik gri).
 - Yardım: uzun metinler kendi simgeleriyle bölümlere ayrılır ya da 2 satır ve Tümünü göster ▾ gösterir; yatayda 2 sütun hâlinde, bir bölüm düğmesine dokunmak o bölümün çerçevesini iki kez yanıp söndürür.
-BILDIRIMLER
+@bell BILDIRIMLER
 - Depremler: her 10 dakikada bir, gece ekran kapalıyken de kontrol edilir; revize edilen büyüklük bildirimi günceller, bildirime dokunmak haritayı açar.
 - Kendi kanalları: hava uyarıları, yağmur ve kar, depremler, parseller ve güncellemelerin her birinin telefon ayarlarında kendi kanalı vardır; birini kapatıp diğerlerini tutabilirsiniz.
 - Sabah özeti: sabah bir kez (6–10) günün en yüksek ve en düşük sıcaklığı, yağmur, dışarıda en iyi saatler ve basınç ya da sıcaklık hızla değiştiğinde bir biyometeoroloji notu içeren sessiz bir bildirim (yalnızca bilgi amaçlı). Telefonun bildirim ayarlarından sessize alınabilir.
 - Yeni sürüm: bildirimler açıkken uygulama güncellemeden sonra 2 hafta her gün, sonra 7 günde bir GitHub'ı denetler ve yeni sürümü Android bildirimlerinde duyurur; dokunmak Güncellemeleri denetle'yi açar.
-GÜNCELLEMELER
+@update GÜNCELLEMELER
 - Güncellemeleri denetle ya da yeni sürüm bulunduğunda ⚙︎ üstündeki kutu. İndir: telefon onu İndirilenler'e indirir ve uygulama denetler; Yükle İndirilenler'i açar, orada dosyaya dokunursunuz. Bu sürümü atla: artık duyurulmaz. Uygulama indirilen dosyayı denetler: bu uygulama, daha yeni sürüm, aynı imza; aksi halde siler. Samsung'da Auto Blocker'ı kapatmanızı hatırlatır; Güvenlik onun sayfasını açar.
 - Yeni sürüm kutusu: yeni bir sürüm olduğunda ⚙︎ üstünde kısa bir kutu; ona dokunmak indirmeyi başlatır.
-PARSELLER
+@parcel PARSELLER
 - Ana ekranda istatistikler: operasyonel durumun altında açılır (yatayda solda); ‹ kapatır, başka bir parselin sekmesi açık tutar.
 - Geçmiş ve tahmin: göstergeyi geçmiş bir güne sürükleyin; değerleri grafiğin altındaki kutuda görünür ve 10 sn sonra bugüne döner.
 - Hava katmanları: parsellerin haritasında ＋ ve − altındaki kutu Uydu, Harita, Bulutlar, Sıcaklıklar (renkler) ve Yağmur (saatte mm) ile açılır, sonra seçiminize kapanır; aynı anda bir katman, adı, saati ve açıklaması kartların üstünde; Yağmur yalnızca şimdi ya da sonraki 2 saatte yağmur varsa açılır (radar yerine).
@@ -59,35 +64,36 @@ PARSELLER
 - Parsel koordinatları: düzenleme sayfasında her noktanın GPS koordinatları yazılabilir, altında uydu görünümü parseli gösterir.
 - Parseli düzenle: kalem parselin sayfasını açar: ad, bitki (ekim tarihinin sezonuna göre liste veya Başka bitki…), ekim tarihi, alan; köşeler haritada taşınır.
 - Çöp kutusu: silinen bir parsel GPS düğmesinin yanındaki ↺ işaretli çöp kutusuna gider (kırmızı nokta onları sayar) ve 15 gün saklanır; yuvarlak düğme onu geri yükler (kayıtlı bir parselde aynı ad varsa: yeni ad ya da değiştir).
-WIDGET'LAR
+@widget WIDGET'LAR
 - Havaya göre süsleme: widget'ın arka planında, şu anki havaya göre: kenarda kar, buz sarkıtları, sis, kırağı, yağmur, fırtına, rüzgâr, sıcak ya da güneş. Hareketsiz, her yenilemede çizilir; widget ayarlarında bir anahtar.
 - Uygulamanın teması: widget'a basılı tutun › Ayarlar veya ⚙︎ › Widget'lar: yerleşim, arka plan, renkler (havaya göre, telefonun, uygulamanın teması veya koyu).
 - Widget'a dokunma: widget ayarlarında: uygulamayı açar, havayı günceller ya da pusulayı açar.
-YERLER
+@city YERLER
 - Haritada arama: büyüteç altta aramayla haritayı açar; bir yere ya da bir yerleşimin adına dokunmak sıcaklığını, Ayrıntılar'ı (sonraki günler) ve Ekle'yi gösterir. Harita sade ve açıktır, yer adları büyük yazılır (parsellerin haritasında da). Başka yerler yalnızca yazılan ad gibi başlıyorlarsa görünür (en az 6 harf ya da adın %60'ı).
 - Yer kartları: tablette ve yatayda metinleri kadar geniştir ve satır ve sütunlarda durur; telefonda dikeyde çok uzun bir ad daha küçük harf alır; yatayda arama dikeydeki boyutunu korur.
 - Yerler listesi: Yerler düğmesi listeyi temanın renginde açar; Seç bir ya da birkaç yeri siler (sonuncusu kalır), ⌃⌄ işareti basılı tutulup yukarı ya da aşağı sürüklenince sırayı değiştirir; her yer kayıtlı havasını korur.
 - Tasarım iyileştirmeleri ve bildirilen hataların düzeltmeleri.
 
 Sürüm 1.4 (v.1.400 – v.1.520)
-ANA EKRAN
+» Parseller sayfası, bölümlere ayrılmış ana ekran, yeni ayarlar ve simge temaları.
+@layers ANA EKRAN
 - Ana ekran: sayfa üstteki camın altında bölümler halinde kayar (Sonraki saatler, Beş günlük tahmin, Hava ayrıntıları); düğmeler ve pil altta yüzer.
 - Beş günlük tahmin: 3–5. günler ilk dokunuşa kadar her 3 saniyede kendiliğinden ilerler.
 - Büyük pusula: listedeki bir yere dokunmak işaretini pusulada gösterir; aynı yöndeki yerler artık üst üste binmez.
-AYARLAR
+@gear AYARLAR
 - Ayarlar: ⚙︎ menüsü artık bölümler, anahtarlar, renk temaları ve Sistem ve destek çubuğu olan bir pencere; yenileme ekranı aşağı çekerek veya “güncellendi”ye dokunarak yapılır.
 - Görüntüleme dili: ⚙︎ içinde her satırda 2 düğme: İngilizce ve ülkenin dilleri (ABD'de İngilizce ve İspanyolca); Romanya'da “Diğer diller (azınlıklar)” diğerlerini gösterir.
 - Simge teması: 6 hava simgesi teması (Klasik, Parlak, Düz, Gerçekçi, Atmosferik, Kontur), ⚙︎ içinde renkli noktalarla seçilir; uygulamada ve widget'larda.
-BILDIRIMLER
+@bell BILDIRIMLER
 - Depremler: bildirimler yalnızca yerinize en fazla 300 km uzaklıktaki depremler için; ⚙︎ içinden açılır veya kapatılır.
 - Kasırgalar (ABD): yeriniz için kasırga bildirimleri ⚙︎ içinden açılır veya kapatılır.
-ÇIFTÇI MODU
+@farm ÇIFTÇI MODU
 - Çiftçi düğmesi: düğmelerin yanındaki yaprak düğmesi çiftçi modunu kapatır; başka bir yer onu korur.
 - Operasyonel durum: bir parselin ekranında, yalnızca gerektiğinde, ilaçlama kararı, nedeni ve sonraki 24 saatin riskleri.
 - Sekmeler: yer ve parseller adın altında sekmelerde (yatayda altta); parsel ekranı 1–4. bölümlerde.
-GÜNCELLEMELER
+@update GÜNCELLEMELER
 - Güncellemeler: uygulama artık kendi başına güncelleme aramıyor, yalnızca ⚙︎ › Güncellemeleri denetle'ye dokunduğunuzda; yeni sürüm tarayıcıda iner ve siz onu indirilen dosyadan yüklersiniz.
-PARSELLER
+@parcel PARSELLER
 - Çöp kutusu: silinen parsel 15 gün boyunca GPS düğmesinin altındaki çöp kutusuna gider ve oradan geri yüklenebilir.
 - Harita görünümleri: ＋/− altındaki yuvarlak düğmeler uydu ile harita arasında geçer ve son 2 saatin yağış radarını gösterir.
 - Haritadaki iğneler: bir iğneye dokunmak haritayı parsele yaklaştırır ve adını gösterir; ikinci dokunuş noktalarını gösterir.
@@ -98,7 +104,8 @@ PARSELLER
 - Tasarım iyileştirmeleri ve bildirilen hataların düzeltmeleri.
 
 Sürüm 1.3 (v.1.300 – v.1.352)
-ANA EKRAN
+» Büyük pusula, açıklamalı kutular ve 4x2 · liste widget'ı.
+@layers ANA EKRAN
 - Büyük pusula: bulunduğunuz yer ilk sırada (gri); Paylaş ayrıca pencerenin görüntüsünü, yakındaki yerleri mesafeleriyle, pili, sıcaklıkları (hava, zemin, telefonun yüksekliğinde) ve rüzgârı gönderir.
 - Büyük pusula: Pusula kutusuna dokunmak pusulayı, GPS koordinatlarını ve en yakın 3 yerleşim yerini renkli gösterir; Paylaş koordinatları gönderir.
 - Dışa aktar / İçe aktar: yerlerinizi, favorilerinizi, parsellerinizi ve ayarlarınızı bir dosya ile başka bir cihaza taşır (Kaydet, Paylaş; Ekle veya Değiştir ile içe aktar).
@@ -107,37 +114,39 @@ ANA EKRAN
 - Konum: içinden geçtiğiniz köyler ilin listesine girer (7 gün, ya da sık geçiyorsanız kalıcı olarak); pusula köyleri de gösterir.
 - Kutular: herhangi bir kutuya dokunmak değeri üstte, açıklamaları altında gösterir.
 - Uyarılar: bir kod veya bilgi kutusuna dokunmak üstte tahmin değerlerini (hamleler, miktarlar, sıcaklıklar), ardından aralığı ve açıklamaları gösterir.
-WIDGET'LAR
+@widget WIDGET'LAR
 - Widget 4x2 · liste: büyük sıcaklık ve sonraki 4 gün (her biri bir simge) veya saatler, ayarlardan seçilebilir; yerleşim yeri pusulanın yer işaretiyle.
 - Widget'lar: her widget'ta kodların renkli çizgileri, UYARI yazısı olmadan; kod yoksa geçerli ilk bilgiyle tek bir mavi çizgi (ör. Kiraği).
 
 Sürüm 1.2 (v.1.200 – v.1.292)
-ANA EKRAN
+» Üç kaynaktan güncellemeler, daha geniş çiftçi modu, yeni bildirimler ve 6 renk teması.
+@layers ANA EKRAN
 - Avrupa'da BİLGİ kutuları: kırağı, don, sis, donan yağmur, kuvvetli rüzgâr.
 - Hava simgeleri: temanın renklerinde; büyük olan ve günlerinkiler 3 saniye hareket eder, her yenilemeden sonra da.
 - Kamera şeridi: dikeyde saat, bağlantı ve tarih kameranın yanında durur (Android 9+).
 - Saatin yanındaki bağlantı simgesi: sinyal gücü ve türüyle (Wi-Fi 6, 5G…) Wi-Fi veya mobil veri ya da internet yok.
 - Yağış 12 saat: yağmur veya kar yalnızca zamanın bir kısmında yağdığında, grafik yerine 4 saatlik kutular (Yağmurlar veya Kar yağışları, saatlerle).
 - Yağış grafiği ve 4 saatlik kutular: dokunmak her saatin olasılığını ve miktarını gösterir, ardından grafiği açıklar.
-BILDIRIMLER
+@bell BILDIRIMLER
 - Her parsel için ayrı BİLGİ bildirimleri: kırağı, don, sis, donan yağmur, kuvvetli hamleler.
 - Telefonun Hava Durumu uygulaması gibi bildirimler (“Yer | Yağmur”): bir saat içinde yağmur veya kar ve saat 20'den sonra yarın için, yerleşim yeri ve parseller için; Open-Meteo yeniden yanıt verdiğinde bildirim yok.
 - Yerleşim yeri için de ayrı bir BİLGİ bildirimi.
 - Yerleşim yerini değiştirdiğinizde eski yerin bildirimleri kaldırılır.
-ÇIFTÇI MODU
+@farm ÇIFTÇI MODU
 - ABD'de, çiftçi modunda: NWS, Kuraklık, Yangın, Dolu kutuları.
 - Çiftçi modu: Topraktaki sudan sonra yeni kutular: İlaçlama, Su dengesi, Fırtınalar, Sıcaklık toplamı, 16 gün.
-GÜNCELLEMELER
+@update GÜNCELLEMELER
 - Güncellemeden önce yükleme izni kontrolü ve ayarlara düğmeli Auto Blocker (Samsung) notu.
 - Güncellemeler: önce bağlantı kontrol edilir, zaten indirilmiş sürüm hemen kurulur, GitHub yanıt vermezse 5 denemeye kadar, ve neden gösterilir.
 - Üç kaynaktan güncelleme: GitHub, ikinci bir GitHub sunucusu ve Google Drive.
-PARSELLER
+@parcel PARSELLER
 - Parsel bildirimleri, haritadaki zil düğmesiyle seçilir: yağmur, rüzgâr, kar, kuraklık.
-TEMALAR
+@palette TEMALAR
 - 6 renk teması (Tek renk, Adaçayı, Lavanta, Gökyüzü, Şeftali, Gül), her biri açık ve koyu: ⚙︎ › Tema.
 - Tasarım iyileştirmeleri ve bildirilen hataların düzeltmeleri.
 
 Sürüm 1.1 (v.1.100 – v.1.191)
+» Tüm AB dilleri, depremler, bildirimler, parseller ve Amerika Birleşik Devletleri.
 - AB'nin tüm resmî dilleri ve Ukraynaca.
 - Depremler sayfası.
 - İzninle bildirimler: yağmur veya kar, uyarılar, depremler.
@@ -153,6 +162,7 @@ Sürüm 1.1 (v.1.100 – v.1.191)
 - Tasarım iyileştirmeleri ve bildirilen hataların düzeltmeleri.
 
 Sürüm 1.0 (v.1.000 – v.1.093)
+» İlk sürüm: Meteo Alarm Kindle'ın hava durumu, uyarıları ve widget'ları telefonda.
 - Meteo Alarm Kindle'dan yapıldı: ekranı Android telefon ve tabletlere taşındı.
 - Şimdiki hava, sonraki saatler, 12 saatlik ve 5 günlük yağış.
 - Kutular: Güneş / Ay, UV, Polen, Nem, Hava kalitesi, Basınç, Rüzgâr, Görüş, Pusula, Deprem.

@@ -1,11 +1,15 @@
-Version actuelle : v.2.242 · 30.11.2026
-» Ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+Version actuelle : v.2.250 · 30.11.2026
+» Aide avec recherche, mise à jour depuis l'app ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+@help AIDE
+- Une section à la fois, avec recherche ; le résultat apparaît au milieu de l'écran.
 @map CARTE MÉTÉO
 - Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.
 - Neige au lieu de Pluie quand il neige ; la barre de couleurs marque la plage de la carte.
 @bell NOTIFICATIONS
 - Résumé du matin (6–10 h) : max./min., les meilleures heures dehors, biométéo.
+- ⚙︎ › Notifications › Autorisations ouvre la page des autorisations.
 @update MISES À JOUR
+- Option : Mise à jour depuis l'app, installe sans Téléchargements.
 - La nouvelle version va dans Téléchargements et est vérifiée avant l'installation.
 - Tu peux sauter une version.
 @widget WIDGETS
@@ -16,11 +20,12 @@ Version actuelle : v.2.242 · 30.11.2026
 = Tutoriel: dans la carte Alertes : un court tutoriel de ce que montre chaque partie des écrans. Bientôt (gris pour l'instant).
 
 Version 2 (v.2.000 – v.2.241)
-WIDGETS
+» Mode agriculteur avec parcelles et statistiques, carte météo, plusieurs localités, séismes et nouveaux thèmes.
+@widget WIDGETS
 - Décor selon la météo : sur le fond du widget, selon le temps actuel : neige sur le bord, stalactites de glace, brouillard, givre, pluie, orage, vent, chaleur ou soleil. Immobile, redessiné à chaque actualisation ; un interrupteur dans les réglages du widget.
 - Thème de l'application: appui long sur le widget › Paramètres, ou ⚙︎ › Widgets : ville, fond, couleurs (selon la météo, du téléphone, thème de l'application ou sombre).
 - Toucher le widget : dans les réglages du widget : ouvre l'application, actualise la météo ou ouvre la boussole.
-ÉCRAN PRINCIPAL
+@layers ÉCRAN PRINCIPAL
 - Biométéo : dans l'encadré de la pression, une note quand la pression change vite (3 hPa ou plus) ou qu'il fera 8° plus froid ou plus chaud demain ; à titre indicatif.
 - Bouton Localités : le bouton rond à l'icône des maisons (en portrait à droite du nom, en paysage sur la bande du haut, avant son coin) ouvre la liste des localités.
 - Bouton « mis à jour »: flotte au-dessus de la page, à droite : en portrait sous les alertes (sans elles sous la rangée des localités), en paysage sous l'horloge. Pendant la mise à jour sa flèche tourne, même en petit cercle ; puis l'heure s'affiche 4 secondes et il se réduit en ⟳. Un toucher met à jour.
@@ -33,19 +38,19 @@ WIDGETS
 - Noms des boutons : un bouton rond qui reste à l'écran après un toucher affiche son nom dans une petite bulle pendant environ 1,5 seconde.
 - Plusieurs localités : chaque localité de la liste a son propre écran principal ; un glissement à gauche ou à droite sur la météo actuelle passe à la suivante, dans l'ordre de la liste.
 - Écrans principaux: onglets sous le nom (en paysage en bas) : la localité et un par parcelle ; un appui ou un glissement latéral change d'écran, + ouvre la case d'une nouvelle parcelle. Quand ils ne tiennent pas tous, la rangée avance d'un toutes les 3 secondes ; un doigt dessus l'arrête un moment.
-LOCALITÉS
+@city LOCALITÉS
 - Cartes des localités : sur tablette et en paysage, elles sont aussi larges que leur texte et se rangent en lignes et colonnes ; en portrait sur téléphone, un nom trop long s'écrit en plus petit ; en paysage la recherche garde sa taille du portrait.
 - Liste des localités : le bouton Localités ouvre la liste, à la couleur du thème ; Sélectionner en supprime une ou plusieurs (la dernière reste), et le signe ⌃⌄ maintenu et glissé vers le haut ou le bas change l'ordre ; chaque localité garde sa météo enregistrée.
 - Recherche sur la carte : la loupe ouvre la carte avec la recherche en bas ; toucher un lieu ou le nom d'une localité affiche sa température, Détails (les jours suivants) et Ajouter. La carte est simple et claire, avec les noms des localités écrits en grand (aussi sur la carte des parcelles). D'autres localités n'apparaissent que si elles commencent comme le nom saisi (au moins 6 lettres ou 60 % du nom).
-MISES À JOUR
+@update MISES À JOUR
 - Boîte Nouvelle version : une courte boîte en haut de ⚙︎ quand une nouvelle version existe ; la toucher lance le téléchargement.
 - Rechercher des mises à jour, ou l'encadré en haut de ⚙︎ quand une nouvelle version a été trouvée. Télécharger : le téléphone la télécharge dans Téléchargements et l'application la vérifie ; Installer ouvre Téléchargements, où vous touchez le fichier. Ignorer cette version : elle n'est plus annoncée. L'application vérifie le fichier téléchargé : cette application, une version plus récente, la même signature ; sinon elle le supprime. Sur Samsung, elle rappelle de désactiver Auto Blocker ; Sécurité ouvre sa page.
-NOTIFICATIONS
+@bell NOTIFICATIONS
 - Canaux propres : alertes météo, pluie et neige, séismes, parcelles et mises à jour ont chacun leur canal dans les réglages du téléphone ; vous pouvez en couper un et garder les autres.
 - Nouvelle version : avec les notifications activées, l'application consulte GitHub chaque jour pendant 2 semaines après une mise à jour, puis une fois tous les 7 jours, et annonce une nouvelle version dans les notifications Android ; un toucher ouvre Rechercher des mises à jour.
 - Résumé du matin : une fois le matin (6–10 h) une notification discrète avec les maximales et minimales du jour, la pluie, les meilleures heures dehors et, quand la pression ou la température change vite, une note biométéo (à titre indicatif). Elle peut être coupée dans les paramètres de notifications du téléphone.
 - Séismes : vérifiés toutes les 10 minutes, aussi la nuit écran éteint ; une magnitude révisée met à jour la notification, et un appui dessus ouvre la carte.
-PARAMÈTRES
+@gear PARAMÈTRES
 - Aide: les textes longs sont divisés en parties avec leurs icônes ou montrent 2 lignes et Tout afficher ▾ ; en paysage sur 2 colonnes, et toucher le bouton d'une section fait clignoter son contour deux fois.
 - Avant de commencer : au premier démarrage et après une mise à jour, tant qu'il manque quelque chose : Position, Notifications et Exécution en arrière-plan sur une seule page, chacun avec Autoriser ; Tout autoriser les demande l'un après l'autre.
 - Export / Import : interrupteurs pour le contenu du fichier (aussi les cultures et données de culture, les notifications des parcelles, la corbeille des parcelles, les notifications, la carte, les widgets, l'historique des séismes, le journal) ; à l'Export et à l'Import, les localités et les parcelles se cochent une à une ; le bouton Aa change la taille du texte.
@@ -56,7 +61,7 @@ PARAMÈTRES
 - Localités: la première carte de ⚙︎ (en mode agriculteur : Localités & Parcelles, avec les parcelles dedans). Une ligne avec la localité affichée ; ▾ ouvre les autres localités ayant un écran principal. Décocher une étoile supprime la localité et son écran (tant qu'il en reste 2 ou plus ; la dernière est grise et reste). La ligne Localités au-dessus ouvre la liste; sur sa carte, Département ▾ cherche dans un seul département.
 - Page Séismes : s'ouvre tout de suite avec les dernières listes enregistrées sur le téléphone et les met à jour en arrière-plan.
 - Thèmes : 6 thèmes avec leur propre fond, leurs cartes et leur couleur (Graphite, Pivoine, Miel, Forêt, Océan, Lavande), chacun clair et sombre ; les points de ⚙︎ › Thème ont la couleur du thème.
-PARCELLES
+@parcel PARCELLES
 - Améliorations du design et corrections des bugs signalés.
 - Bulles des Statistiques : toucher une heure de la fenêtre de pulvérisation, un jour des graphiques ou une ligne du sol ouvre une bulle avec son explication ; la fenêtre de pulvérisation défile toute seule.
 - Coordonnées de la parcelle : sur la page de modification, les coordonnées GPS de chaque point se saisissent, et dessous la vue satellite montre la parcelle.
@@ -70,24 +75,25 @@ PARCELLES
 - Statut opérationnel : en haut, la culture et sa date de semis ; avec une culture, le verdict tient aussi compte du séchage des gouttes (ΔT) et de sa maladie.
 
 Version 1.4 (v.1.400 – v.1.520)
-ÉCRAN PRINCIPAL
+» La page Parcelles, l'écran principal par sections, de nouveaux paramètres et des thèmes d'icônes.
+@layers ÉCRAN PRINCIPAL
 - Écran principal : la page défile sous le verre du haut, par sections (Prochaines heures, Prévisions sur cinq jours, Détails météo) ; les boutons et la batterie flottent en bas.
 - Grande boussole : toucher une localité de la liste affiche son repère sur la boussole ; les localités dans la même direction ne se superposent plus.
 - Prévisions sur cinq jours : les jours 3–5 défilent seuls toutes les 3 secondes jusqu'au premier toucher.
-MISES À JOUR
+@update MISES À JOUR
 - Mises à jour : l'appli ne cherche plus de mises à jour d'elle-même, seulement quand vous touchez ⚙︎ › Rechercher des mises à jour ; la nouvelle version se télécharge dans le navigateur et vous l'installez depuis le fichier téléchargé.
-MODE AGRICULTEUR
+@farm MODE AGRICULTEUR
 - Bouton agriculteur : le bouton feuille à côté des boutons désactive le mode agriculteur ; une autre localité le garde.
 - Onglets : la localité et les parcelles en onglets sous le nom (en paysage, en bas) ; l'écran d'une parcelle en sections 1–4.
 - Statut opérationnel : sur l'écran d'une parcelle, seulement si nécessaire, le verdict pour traiter, sa raison et les risques des prochaines 24 heures.
-NOTIFICATIONS
+@bell NOTIFICATIONS
 - Séismes : notifications seulement pour les séismes à 300 km au plus de votre lieu ; à activer ou désactiver dans ⚙︎.
 - Tornades (États-Unis) : les notifications de tornade pour votre localité s'activent ou se désactivent dans ⚙︎.
-PARAMÈTRES
+@gear PARAMÈTRES
 - Langue d’affichage: boutons dans ⚙︎, 2 par ligne : anglais et les langues du pays (aux États-Unis anglais et espagnol) ; en Roumanie « Autres langues (minorités) » montre les autres.
 - Paramètres : le menu ⚙︎ est maintenant une fenêtre avec des sections, des interrupteurs, les thèmes en couleurs et la barre Système et assistance ; on actualise en tirant l'écran vers le bas ou en touchant « actualisé ».
 - Thème d'icônes : 6 thèmes d'icônes météo (Classique, Brillant, Plat, Réaliste, Atmosphérique, Contour), choisis avec des points de couleur dans ⚙︎ ; dans l'application et sur les widgets.
-PARCELLES
+@parcel PARCELLES
 - Coins de la parcelle : en vue satellite les 4 coins sont trouvés dans l'image et se déplacent du doigt ; toucher la carte zoome sur la parcelle et montre les coins, Statistiques ouvre ses statistiques.
 - Corbeille : une parcelle supprimée va 15 jours dans la corbeille sous le bouton GPS et peut y être restaurée.
 - Épingles sur la carte : toucher une épingle zoome la carte sur la parcelle et montre son nom ; un second toucher montre ses points.
@@ -98,7 +104,8 @@ PARCELLES
 - Améliorations du design et corrections des bugs signalés.
 
 Version 1.3 (v.1.300 – v.1.352)
-ÉCRAN PRINCIPAL
+» La grande boussole, des cases avec explications et le widget 4x2 · liste.
+@layers ÉCRAN PRINCIPAL
 - Alertes : un appui sur une case de code ou d'information montre en haut les valeurs de la prévision (rafales, quantités, températures), puis l'intervalle et les explications.
 - Cases : un appui sur n'importe quelle case montre la valeur en haut et les explications dessous.
 - Exporter / Importer : transfère vos localités, favoris, parcelles et réglages vers un autre appareil grâce à un fichier (Enregistrer, Partager ; Importer avec Ajouter ou Remplacer).
@@ -107,37 +114,39 @@ Version 1.3 (v.1.300 – v.1.352)
 - Icônes météo : aux couleurs du thème ; toutes bougent 3 secondes, aussi après chaque actualisation et sur les widgets.
 - Localisation : dans un autre pays ou un autre État américain, les petites localités sont téléchargées une fois, la première fois que vous y êtes avec internet, pour la boussole et la liste des lieux.
 - Localisation : les villages que vous traversez entrent dans la liste de leur département (7 jours, ou pour de bon si vous y passez souvent) ; la boussole montre aussi les villages.
-WIDGETS
+@widget WIDGETS
 - Widget 4x2 · liste : une grande température et les 4 prochains jours (une icône chacun) ou heures, au choix dans ses réglages ; la localité avec la marque de localité de la boussole.
 - Widgets : les lignes de couleur des codes sur chaque widget, sans le texte ALERTE ; sans code, une ligne bleue avec la première information valable (ex. Gelée blanche).
 
 Version 1.2 (v.1.200 – v.1.292)
-ÉCRAN PRINCIPAL
+» Mises à jour de trois sources, un mode agriculteur plus complet, de nouvelles notifications et 6 thèmes de couleur.
+@layers ÉCRAN PRINCIPAL
 - Bande de la caméra : en portrait, l'horloge, la connexion et la date sont à côté de la caméra (Android 9+).
 - Cases INFORMATION en Europe : gelée blanche, gel, brouillard, pluie verglaçante, vent fort.
 - Graphique des précipitations et cases de 4 heures : un appui montre la probabilité et la quantité de chaque heure, puis explique le graphique.
 - Icône de connexion près de l'horloge : Wi-Fi ou données mobiles avec la force du signal et le type (Wi-Fi 6, 5G…), ou sans internet.
 - Icônes météo : aux couleurs du thème ; la grande et celles des jours bougent 3 secondes, aussi après chaque actualisation.
 - Précipitations 12 heures : quand il pleut ou neige seulement une partie du temps, des cases de 4 heures (Pluie ou Neige, avec les heures) à la place du graphique.
-MISES À JOUR
+@update MISES À JOUR
 - Avant une mise à jour, vérification du droit d'installer et note sur Auto Blocker (Samsung) avec bouton vers les paramètres.
 - Mises à jour : la connexion est vérifiée d’abord, une version déjà téléchargée s’installe aussitôt, jusqu’à 5 essais quand GitHub ne répond pas, et la raison est affichée.
 - Mises à jour depuis trois sources : GitHub, un second serveur GitHub et Google Drive.
-MODE AGRICULTEUR
+@farm MODE AGRICULTEUR
 - Aux États-Unis, en mode agriculteur : les cases NWS, Sécheresse, Incendie, Grêle.
 - Mode agriculteur : nouvelles cases après Eau dans le sol : Pulvérisation, Bilan hydrique, Orages, Degrés-jours, 16 jours.
-NOTIFICATIONS
+@bell NOTIFICATIONS
 - Notifications comme l'appli Météo du téléphone (« Lieu | Pluie ») : pluie ou neige dans l'heure et, après 20 h, pour demain, pour la localité et les parcelles ; plus d'avis quand Open-Meteo répond de nouveau.
 - Notifications INFORMATION séparées pour chaque parcelle : gelée blanche, gel, brouillard, pluie verglaçante, fortes rafales.
 - Quand vous changez de localité, les notifications de l'ancienne sont retirées.
 - Une notification INFORMATION séparée aussi pour la localité.
-PARCELLES
+@parcel PARCELLES
 - Notifications des parcelles, choisies avec le bouton cloche de la carte : pluie, vent, neige, sécheresse.
-THÈMES
+@palette THÈMES
 - 6 thèmes de couleur (Monochrome, Sauge, Lavande, Ciel, Pêche, Rose), chacun clair et sombre : ⚙︎ › Thème.
 - Améliorations du design et corrections des bugs signalés.
 
 Version 1.1 (v.1.100 – v.1.191)
+» Toutes les langues de l'UE, séismes, notifications, parcelles et les États-Unis.
 - Toutes les langues officielles de l'UE et l'ukrainien.
 - Page Séismes.
 - Notifications avec votre accord : pluie ou neige, alertes, séismes.
@@ -153,6 +162,7 @@ Version 1.1 (v.1.100 – v.1.191)
 - Améliorations du design et corrections des bugs signalés.
 
 Version 1.0 (v.1.000 – v.1.093)
+» La première version : la météo, les alertes et les widgets de Meteo Alarm Kindle, sur le téléphone.
 - Issue de Meteo Alarm Kindle : son écran porté sur les téléphones et tablettes Android.
 - La météo actuelle, les prochaines heures, les précipitations sur 12 heures et 5 jours.
 - Cases : Soleil / Lune, UV, Pollen, Humidité, Qualité de l'air, Pression, Vent, Visibilité, Boussole, Séisme.

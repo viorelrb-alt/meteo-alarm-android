@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Godzina war
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Unosi się nad stroną, po prawej: pionowo pod rzędem miejscowości, obok ostrzeżeń; poziomo pod zegarem.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Podczas aktualizacji strzałka się obraca, także jako małe kółko; potem przez 4 sekundy widać godzinę i składa się w ⟳. Dotknięcie aktualizuje.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Pionowo pola ostrzeżeń są na stronie, nad temperaturą, i przesuwają się z nią w górę.
+Search in Help	Szukaj w Pomocy
+Nothing found	Nic nie znaleziono
+Next	Dalej
+Permissions	Uprawnienia
+Location, notifications, run in the background	Lokalizacja, powiadomienia, działanie w tle
+Update from the app	Aktualizacja z aplikacji
+Installs the new version itself, without Downloads	Sama instaluje nową wersję, bez Pobranych
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Powiadomienia › Uprawnienia otwiera tę stronę w dowolnej chwili.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Dotknij Zainstaluj: aplikacja rozpoczyna instalację; potwierdź ją. Za pierwszym razem telefon poprosi o zezwolenie na instalacje z Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Zezwól Meteo Alarm na instalowanie aplikacji: włącz przełącznik na następnej stronie, wróć i dotknij Zainstaluj.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Opcja w ⚙︎ › Alerty i zachowanie: po sprawdzeniu Zainstaluj sam rozpoczyna instalację, bez Pobranych; ty tylko ją potwierdzasz. Za pierwszym razem telefon poprosi o zezwolenie na instalacje z Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Jedna sekcja naraz: przycisk u góry ją otwiera i pozostaje kolorowy. Szukaj: wpisz 2 litery lub więcej; otwiera się sekcja z tekstem, tekst jest zaznaczony na środku ekranu, a › przechodzi do następnego.
+Towns in ⚙︎	Miejscowości ⚙︎

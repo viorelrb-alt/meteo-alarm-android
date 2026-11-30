@@ -1,11 +1,15 @@
-Aktuelle Version: v.2.242 · 30.11.2026
-» Deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+Aktuelle Version: v.2.250 · 30.11.2026
+» Hilfe mit Suche, Update aus der App; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+@help HILFE
+- Ein Abschnitt nach dem anderen, mit Suche; der Treffer erscheint in der Bildschirmmitte.
 @map WETTERKARTE
 - Der blaue Punkt ist dein Telefon; die Taste ⌖ zentriert die Karte auf dich.
 - Schnee statt Regen, wenn es schneit; der Farbbalken zeigt den Bereich auf der Karte.
 @bell BENACHRICHTIGUNGEN
 - Morgenübersicht (6–10 Uhr): Höchst- und Tiefstwert, die besten Stunden draußen, Biowetter.
+- ⚙︎ › Benachrichtigungen › Berechtigungen öffnet die Seite der Berechtigungen.
 @update AKTUALISIERUNGEN
+- Option: Update aus der App, installiert ohne Downloads.
 - Die neue Version landet in Downloads und wird vor der Installation geprüft.
 - Du kannst eine Version überspringen.
 @widget WIDGETS
@@ -16,15 +20,16 @@ Aktuelle Version: v.2.242 · 30.11.2026
 = Tutorial: In der Karte Warnungen: ein kurzes Tutorial dazu, was jeder Teil der Bildschirme zeigt. Demnächst (vorerst grau).
 
 Version 2 (v.2.000 – v.2.241)
-AKTUALISIERUNGEN
+» Landwirt-Modus mit Parzellen und Statistiken, Wetterkarte, mehrere Orte, Erdbeben und neue Designs.
+@update AKTUALISIERUNGEN
 - Feld Neue Version: oben im ⚙︎ ein kurzes Feld, wenn es eine neue Version gibt; ein Tippen darauf startet den Download.
 - Nach Updates suchen, oder das Feld oben in ⚙︎, wenn eine neue Version gefunden wurde. Herunterladen: Das Telefon lädt sie in die Downloads und die App prüft sie; Installieren öffnet die Downloads, wo du auf die Datei tippst. Diese Version überspringen: Sie wird nicht mehr angekündigt. Die App prüft die heruntergeladene Datei: diese App, eine neuere Version, dieselbe Signatur; sonst löscht sie sie. Auf Samsung erinnert sie daran, Auto Blocker auszuschalten; Sicherheit öffnet seine Seite.
-BENACHRICHTIGUNGEN
+@bell BENACHRICHTIGUNGEN
 - Eigene Kanäle: Wetterwarnungen, Regen und Schnee, Erdbeben, Parzellen und Updates haben jeweils einen eigenen Kanal in den Einstellungen des Telefons; du kannst einen ausschalten und die anderen behalten.
 - Erdbeben: alle 10 Minuten geprüft, auch nachts bei ausgeschaltetem Bildschirm; eine revidierte Magnitude aktualisiert die Benachrichtigung, ein Tippen darauf öffnet die Karte.
 - Morgenübersicht: einmal am Morgen (6–10 Uhr) eine leise Mitteilung mit Höchst- und Tiefstwert des Tages, Regen, den besten Stunden draußen und, wenn sich Luftdruck oder Temperatur schnell ändern, einem Biowetter-Hinweis (nur zur Orientierung). Sie lässt sich in den Benachrichtigungseinstellungen des Telefons stummschalten.
 - Neue Version: Bei eingeschalteten Benachrichtigungen prüft die App GitHub 2 Wochen nach einem Update täglich, danach alle 7 Tage, und meldet eine neue Version in den Android-Benachrichtigungen; ein Tippen öffnet Nach Updates suchen.
-EINSTELLUNGEN
+@gear EINSTELLUNGEN
 - Anzeigesprache: im ⚙︎ Englisch und die Landessprache; Weitere Sprachen: die anderen Landessprachen, die großen EU-Sprachen, Rumänisch und die Sprache des Telefons (in den USA nur Englisch und Spanisch).
 - Bevor du beginnst: Beim ersten Start und nach einem Update, solange etwas fehlt: Standort, Benachrichtigungen und Im Hintergrund ausführen auf einer Seite, jedes mit Erlauben; Alle erlauben fragt sie nacheinander.
 - Das Fenster Einstellungen: ⚙︎ öffnet die Einstellungen in Abschnitten; ein Schalter schaltet eine Funktion sofort ein oder aus. Schließen mit X oder Tippen außerhalb. Im Querformat öffnet es sich links in 2 Spalten, der Titel in einer Zeile: zieh die Leiste am rechten Rand nach links für eine Spalte, nach rechts für zwei; die Taste neben X holt die 2 Spalten zurück. Anzeige steht am Ende. System & Support zeigt seine Namen 3 Sekunden, dann nur die Tasten; auf dem Telefon im Querformat ist es ein schwebendes Feld unten, das sich zu ⋯ einklappt (sein Griff verbreitert es), auf dem Tablet eine Zeile.
@@ -35,7 +40,7 @@ EINSTELLUNGEN
 - Hilfe: Lange Texte sind in Teile mit eigenen Symbolen gegliedert oder zeigen 2 Zeilen und Alles zeigen ▾; im Querformat in 2 Spalten, und Antippen einer Abschnittstaste lässt dessen Umriss zweimal blinken.
 - Orte: Die erste Karte im ⚙︎ (im Landwirt-Modus: Orte & Parzellen, mit den Parzellen darin). Eine Zeile mit dem angezeigten Ort; ▾ öffnet die anderen Orte mit Hauptbildschirm. Ein Stern abgewählt löscht den Ort und seinen Bildschirm (solange 2 oder mehr bleiben; der letzte ist grau und bleibt). Die Zeile Orte darüber öffnet die Liste; auf ihrer Karte sucht Kreis ▾ in einem einzigen Kreis.
 - Protokoll: Größe, Zeilen und Fehler auf einer Karte; Protokoll ansehen öffnet die Zeilen (Alle, Fehler, Heute, Gestern; langes Tippen kopiert eine Zeile); Teilen und Speichern unten am Bildschirm. Behobene Fehler stehen am Ende des Protokolls und werden nicht gezählt; Netzwerkprobleme sind Warnungen.
-HAUPTBILDSCHIRM
+@layers HAUPTBILDSCHIRM
 - Beste Stunden draußen: In der Blase des Niederschlagsdiagramms: die zwei Stunden bei Tageslicht mit am wenigsten Regen und Wind und der mildesten Temperatur.
 - Biowetter: im Luftdruck-Feld ein Hinweis, wenn sich der Druck schnell ändert (3 hPa oder mehr) oder es morgen 8° kälter oder wärmer ist; nur zur Orientierung.
 - Erdbebeninformationen: ein Tippen auf das Feld Erdbeben öffnet sie im Hauptbildschirm: die Karte, darunter die Zonen der Spürbarkeit und der Verlauf des Werts; das farbige Quadrat oder die Karte öffnet sie im ganzen Bildschirm, wie ein Beben aus ⚙︎ › Erdbeben. In Rumänien, Frankreich, Italien, den Niederlanden, der Schweiz und Griechenland kommen die offiziellen Werte zuerst vom Institut des Landes (INFP, BCSF, INGV, KNMI, SED, NOA), dann von EMSC. In Rumänien erhalten auch die Beben rund um das Land den INFP-Wert (von infp.ro).
@@ -48,11 +53,11 @@ HAUPTBILDSCHIRM
 - Taste „Erdbeben“: Schwebt links, in der Zeile der Taste „aktualisiert“: nur an einem Tag mit einem Erdbeben in deinem Land oder einem aus einem anderen Land, das in deinem Ort wahrscheinlich zu spüren war; sie verschwindet am Ende des Tages. Sie zeigt ihren Namen und zittert, solange „aktualisiert“ die Uhrzeit zeigt, dann bleibt sie rund. Ein Tippen öffnet ⚙︎ › Erdbeben.
 - Untere Tasten: Ihre Namen erscheinen beim Öffnen des Bildschirms 3 Sekunden darunter, dann nur die Tasten; zieh die Kapsel nach oben, um sie wieder zu sehen. Die eingeschaltete Taste wirkt gedrückt, mit einem Ring.
 - Wetterkarte: Am Ende des Hauptbildschirms (im Querformat auf dem Blatt mit den Kästen): OpenStreetMap auf Straßenebene am genauen Ort des Ortes dieses Bildschirms (GPS für den ersten) oder, auf dem Bildschirm einer Parzelle, die Parzelle mit ihrem Umriss; die Ebene durchscheinend. Die Karte bleibt fest; Daten: Open-Meteo. Wolken, Temperaturen und Regen (Schnee, wenn es schneit), jeweils eins; ein Tippen auf das aktive schaltet es aus. Regen ist grau, wenn es in der Nähe jetzt und in den nächsten 2 Stunden nicht regnet; ein Hinweis sagt es. Der blaue Punkt ist das Telefon, mit dem Kreis seiner Genauigkeit (und seinem Alter, wenn älter als 10 Minuten). Beim georteten Ort ist die Karte darauf zentriert; die runde Schaltfläche zentriert sie auf dich oder zurück auf den Ort. Die Uhrzeit der Ebene und der Bereich auf der Karte, umrahmt auf dem Farbbalken. ▶ spielt die Stunden (6 vor und 6 nach jetzt) nacheinander ab; Antippen einer Stunde zeigt sie.
-ORTE
+@city ORTE
 - Liste der Orte: Die Taste Orte öffnet die Liste in der Farbe des Designs; Auswählen löscht einen oder mehrere (der letzte bleibt), und das Zeichen ⌃⌄, gehalten und nach oben oder unten gezogen, ändert die Reihenfolge; jeder Ort behält sein gespeichertes Wetter.
 - Ortskarten: Auf dem Tablet und quer sind sie so breit wie ihr Text und stehen in Reihen und Spalten; hochkant auf dem Telefon bekommt ein zu langer Name kleinere Buchstaben; quer behält die Suche ihre Größe von hochkant.
 - Suche auf der Karte: Die Lupe öffnet die Karte mit der Suche unten; ein Tippen auf einen Punkt oder auf den Namen eines Orts zeigt seine Temperatur, Details (die nächsten Tage) und Hinzufügen. Die Karte ist schlicht und hell, mit groß geschriebenen Ortsnamen (auch auf der Karte der Parzellen). Andere Orte erscheinen nur, wenn sie wie der eingegebene Name beginnen (mindestens 6 Buchstaben oder 60 % davon).
-PARZELLEN
+@parcel PARZELLEN
 - Blasen in der Statistik: Antippen einer Stunde im Spritzfenster, eines Tages in den Diagrammen oder einer Bodenzeile öffnet eine Blase mit der Erklärung; das Spritzfenster bewegt sich von selbst.
 - Das Auge oben rechts auf jeder Karte öffnet den Hauptbildschirm der Parzelle. Ein Tippen anderswo auf eine Karte zoomt die Karte auf die Parzelle und zeigt ihre Punkte.
 - Design-Verbesserungen und Behebung gemeldeter Fehler.
@@ -64,28 +69,29 @@ PARZELLEN
 - Statistik: für jede Parzelle die Aktion des Tages und 4 Reiter: Betrieb (Spritzfenster Stunde für Stunde, Tropfentrocknung (ΔT), Wind, Blattnässe), Wasser & Boden (Regen, Verdunstung, Boden in 6 und 18 cm), Saison (Gradtage gegenüber dem Vorjahr, geschätztes Stadium) und Risiken 72 h (Pilzkrankheiten, Bodenfrost, Hitze, Wind und Hagel); speichern als PDF oder CSV.
 - Verlauf und Prognose: Ziehe den Anzeiger auf einen vergangenen Tag; seine Werte erscheinen in einem Feld unter dem Diagramm, nach 10 s kehrt er zu heute zurück.
 - Wetterebenen: Auf der Karte der Parzellen öffnet sich das Feld unter ＋ und − mit Satellit, Karte, Wolken, Temperaturen (Farben) und Regen (mm pro Stunde) und klappt dann auf die Wahl zusammen; eine Ebene auf einmal, mit Name, Uhrzeit und Legende über den Karten; Regen schaltet sich nur ein, wenn es jetzt oder in den nächsten 2 Stunden regnet (statt des Radars).
-WIDGETS
+@widget WIDGETS
 - Dekoration nach Wetter: Auf dem Hintergrund des Widgets, nach dem aktuellen Wetter: Schnee am Rand, Eiszapfen, Nebel, Frost, Regen, Gewitter, Wind, Hitze oder Sonne. Unbewegt, bei jeder Aktualisierung neu gezeichnet; ein Schalter in den Widget-Einstellungen.
 - Design der App: Widget gedrückt halten › Einstellungen, oder ⚙︎ › Widgets: Ort, Hintergrund, Farben (nach Wetter, des Telefons, Design der App oder dunkel).
 - Tippen auf das Widget: In den Widget-Einstellungen: öffnet die App, aktualisiert das Wetter oder öffnet den Kompass.
 
 Version 1.4 (v.1.400 – v.1.520)
-BENACHRICHTIGUNGEN
+» Die Seite Parzellen, der Hauptbildschirm in Abschnitten, neue Einstellungen und Symbol-Designs.
+@bell BENACHRICHTIGUNGEN
 - Erdbeben: Benachrichtigungen nur für Erdbeben bis 300 km von deinem Ort; ein- oder ausschalten in ⚙︎.
 - Tornados (USA): die Tornado-Benachrichtigungen für deinen Ort werden in ⚙︎ ein- oder ausgeschaltet.
-EINSTELLUNGEN
+@gear EINSTELLUNGEN
 - Anzeigesprache: Tasten in ⚙︎, 2 pro Reihe: Englisch und die Sprachen des Landes (in den USA Englisch und Spanisch); in Rumänien zeigt „Weitere Sprachen (Minderheiten)“ den Rest.
 - Einstellungen: das Menü ⚙︎ ist jetzt ein Fenster mit Bereichen, Schaltern, Farbdesigns und der Leiste System & Support; aktualisieren durch Herunterziehen oder ein Tippen auf „aktualisiert“.
 - Symbolthema: 6 Themen für Wettersymbole (Klassisch, Glänzend, Flach, Realistisch, Atmosphärisch, Kontur), Auswahl mit farbigen Punkten in ⚙︎; in der App und in den Widgets.
-HAUPTBILDSCHIRM
+@layers HAUPTBILDSCHIRM
 - 5-Tage-Vorhersage: die Tage 3–5 wechseln alle 3 Sekunden von selbst bis zur ersten Berührung.
 - Großer Kompass: ein Tippen auf einen Ort in der Liste markiert sein Zeichen auf dem Kompass; Orte in derselben Richtung überdecken sich nicht mehr.
 - Hauptbildschirm: die Seite rollt unter dem Glas oben auf und ab, in Abschnitten (Nächste Stunden, 5-Tage-Vorhersage, Wetterdetails); die Tasten und der Akku schweben unten.
-LANDWIRT-MODUS
+@farm LANDWIRT-MODUS
 - Betriebsstatus: auf dem Bildschirm einer Parzelle, nur wenn nötig, das Urteil zum Spritzen, der Grund und die Risiken der nächsten 24 Stunden.
 - Landwirt-Taste: die Blatt-Taste neben den Tasten schaltet den Landwirt-Modus aus; ein anderer Ort behält ihn.
 - Reiter: der Ort und die Parzellen als Reiter unter dem Namen (quer unten); der Bildschirm einer Parzelle in den Abschnitten 1–4.
-PARZELLEN
+@parcel PARZELLEN
 - Ecken der Parzelle: in der Satellitenansicht werden die 4 Ecken aus dem Bild gefunden und mit dem Finger verschoben; ein Tippen auf die Karte zoomt auf die Parzelle und zeigt die Ecken, Statistik öffnet ihre Statistik.
 - Kartenansichten: runde Tasten unter ＋/− wechseln zwischen Satellit und Karte und zeigen das Regenradar der letzten 2 Stunden.
 - Nadeln auf der Karte: ein Tippen auf eine Nadel zoomt die Karte auf die Parzelle und zeigt ihren Namen; ein zweites Tippen zeigt ihre Punkte.
@@ -93,12 +99,13 @@ PARZELLEN
 - Papierkorb: eine gelöschte Parzelle kommt für 15 Tage in den Papierkorb unter der GPS-Taste und kann dort wiederhergestellt werden.
 - Punkte der Parzelle: + Punkt fügt bis zu 3 weitere Punkte hinzu (höchstens 7), Kreis verteilt sie gleichmäßig auf einem Kreis, langes Drücken auf einen Punkt löscht ihn.
 - Seite Parzellen: die Karten der Parzellen (Name, Koordinaten, Stift, Statistik · PDF, Glocke, Papierkorb) schweben über der Karte, in einer Reihe unten oder einer Spalte rechts; ＋, auch der Tab ＋, öffnet das Feld einer neuen Parzelle.
-UPDATES
+@update UPDATES
 - Updates: Die App sucht nicht mehr selbst nach Updates, nur wenn du auf ⚙︎ › Nach Updates suchen tippst; die neue Version wird im Browser heruntergeladen und du installierst sie aus der heruntergeladenen Datei.
 - Design-Verbesserungen und Behebung gemeldeter Fehler.
 
 Version 1.3 (v.1.300 – v.1.352)
-HAUPTBILDSCHIRM
+» Der große Kompass, Kästen mit Erklärungen und das Widget 4x2 · Liste.
+@layers HAUPTBILDSCHIRM
 - Export / Import: überträgt Ihre Orte, Favoriten, Parzellen und Einstellungen per Datei auf ein anderes Gerät (Speichern, Teilen; Import mit Hinzufügen oder Ersetzen).
 - Felder: Tippen auf ein Feld zeigt oben den Wert und darunter die Erklärungen.
 - Großer Kompass: der Ort, in dem Sie sind, steht zuerst (grau); Teilen sendet auch ein Bild des Fensters, die nahen Orte mit Entfernungen, den Akku, die Temperaturen (Luft, Boden, in Höhe des Telefons) und den Wind.
@@ -107,37 +114,39 @@ HAUPTBILDSCHIRM
 - Ortung: In einem anderen Land oder US-Bundesstaat werden die kleinen Orte einmal heruntergeladen, wenn Sie das erste Mal mit Internet dort sind, für den Kompass und die Ortsliste.
 - Warnungen: Tippen auf ein Code- oder Informationsfeld zeigt oben die Werte der Vorhersage (Böen, Mengen, Temperaturen), dann den Zeitraum und die Erklärungen.
 - Wettersymbole: in den Farben des Designs; alle bewegen sich 3 Sekunden, auch nach jeder Aktualisierung und auf den Widgets.
-WIDGETS
+@widget WIDGETS
 - Widget 4x2 · Liste: eine große Temperatur und die nächsten 4 Tage (je ein Symbol) oder Stunden, in den Einstellungen wählbar; der Ort mit dem Ortszeichen des Kompasses.
 - Widgets: die farbigen Code-Linien auf jedem Widget, ohne den Text WARNUNG; ohne Codes eine blaue Linie mit der ersten gültigen Information (z. B. Reif).
 
 Version 1.2 (v.1.200 – v.1.292)
-AKTUALISIERUNGEN
+» Updates aus drei Quellen, ein größerer Landwirt-Modus, neue Benachrichtigungen und 6 Farbdesigns.
+@update AKTUALISIERUNGEN
 - Updates aus drei Quellen: GitHub, ein zweiter GitHub-Server und Google Drive.
 - Updates: Zuerst wird die Verbindung geprüft, eine bereits geladene Version wird sofort installiert, bis zu 5 Versuche, wenn GitHub nicht antwortet, und der Grund wird angezeigt.
 - Vor einem Update Prüfung der Installationserlaubnis und Hinweis zu Auto Blocker (Samsung) mit Taste zu den Einstellungen.
-BENACHRICHTIGUNGEN
+@bell BENACHRICHTIGUNGEN
 - Beim Wechsel des Ortes werden die Benachrichtigungen des alten Ortes entfernt.
 - Benachrichtigungen wie in der Wetter-App des Telefons („Ort | Regen“): Regen oder Schnee in der nächsten Stunde und nach 20 Uhr für morgen, für den Ort und die Parzellen; keine Meldung mehr, wenn Open-Meteo wieder antwortet.
 - Eigene HINWEIS-Benachrichtigungen für jede Parzelle: Reif, Frost, Nebel, gefrierender Regen, starke Böen.
 - Eine eigene HINWEIS-Benachrichtigung auch für den Ort.
-DESIGNS
+@palette DESIGNS
 - 6 Farbdesigns (Monochrom, Salbei, Lavendel, Himmel, Pfirsich, Rose), jeweils hell und dunkel: ⚙︎ › Design.
-HAUPTBILDSCHIRM
+@layers HAUPTBILDSCHIRM
 - HINWEIS-Felder in Europa: Reif, Frost, Nebel, gefrierender Regen, starker Wind.
 - Kameraleiste: im Hochformat stehen Uhr, Verbindung und Datum neben der Kamera (Android 9+).
 - Niederschlag 12 Stunden: wenn es nur zeitweise regnet oder schneit, 4-Stunden-Felder (Regen oder Schnee, mit den Uhrzeiten) statt der Grafik.
 - Niederschlagsgrafik und 4-Stunden-Felder: Tippen zeigt für jede Stunde Wahrscheinlichkeit und Menge und erklärt dann die Grafik.
 - Verbindungssymbol neben der Uhr: WLAN oder mobile Daten mit Signalstärke und Art (Wi-Fi 6, 5G…), oder kein Internet.
 - Wettersymbole: in den Farben des Designs; das große und die der Tage bewegen sich 3 Sekunden, auch nach jeder Aktualisierung.
-LANDWIRT-MODUS
+@farm LANDWIRT-MODUS
 - In den USA, im Landwirt-Modus: die Felder NWS, Dürre, Brand, Hagel.
 - Landwirt-Modus: neue Felder nach Wasser im Boden: Spritzen, Wasserbilanz, Gewitter, Wärmesumme, 16 Tage.
-PARZELLEN
+@parcel PARZELLEN
 - Benachrichtigungen für Parzellen, gewählt mit der Glocken-Taste auf der Karte: Regen, Wind, Schnee, Dürre.
 - Design-Verbesserungen und Behebung gemeldeter Fehler.
 
 Version 1.1 (v.1.100 – v.1.191)
+» Alle EU-Sprachen, Erdbeben, Benachrichtigungen, Parzellen und die Vereinigten Staaten.
 - Alle EU-Amtssprachen und Ukrainisch.
 - Seite Erdbeben.
 - Benachrichtigungen mit deiner Zustimmung: Regen oder Schnee, Warnungen, Erdbeben.
@@ -153,6 +162,7 @@ Version 1.1 (v.1.100 – v.1.191)
 - Design-Verbesserungen und Behebung gemeldeter Fehler.
 
 Version 1.0 (v.1.000 – v.1.093)
+» Die erste Version: Wetter, Warnungen und Widgets von Meteo Alarm Kindle auf dem Telefon.
 - Entstanden aus Meteo Alarm Kindle: sein Bildschirm auf Android-Handys und -Tablets gebracht.
 - Das Wetter jetzt, die nächsten Stunden, Niederschlag für 12 Stunden und 5 Tage.
 - Kästchen: Sonne / Mond, UV, Pollen, Feuchte, Luftqualität, Luftdruck, Wind, Sicht, Kompass, Erdbeben.

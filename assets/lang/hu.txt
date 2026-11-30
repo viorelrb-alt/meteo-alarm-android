@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	A réteg id
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Az oldal fölött lebeg, jobbra: állóban a települések sora alatt, a figyelmeztetések mellett; fekvőben az óra alatt.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Frissítés közben a nyila forog, kis körként is; aztán 4 másodpercig az idő látszik, majd ⟳-vé csukódik. Koppintás frissít.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Állóban a figyelmeztetések dobozai az oldalon vannak, a hőmérséklet fölött, és vele együtt mennek fel.
+Search in Help	Keresés a Súgóban
+Nothing found	Nincs találat
+Next	Következő
+Permissions	Engedélyek
+Location, notifications, run in the background	Helymeghatározás, értesítések, futás a háttérben
+Update from the app	Frissítés az alkalmazásból
+Installs the new version itself, without Downloads	Maga telepíti az új verziót, a Letöltések nélkül
+⚙︎ › Notifications › Permissions opens this page at any time.	A ⚙︎ › Értesítések › Engedélyek bármikor megnyitja ezt az oldalt.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Koppints a Telepítés gombra: az alkalmazás elindítja a telepítést; erősítsd meg. Első alkalommal a telefon kéri, hogy engedélyezd a telepítést a Meteo Alarmból.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Engedélyezd a Meteo Alarmnak az alkalmazások telepítését: kapcsold be a kapcsolót a következő oldalon, gyere vissza, és koppints a Telepítés gombra.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Opció itt: ⚙︎ › Riasztások és működés: az ellenőrzés után a Telepítés maga indítja a telepítést, a Letöltések nélkül; te csak megerősíted. Első alkalommal a telefon kéri, hogy engedélyezd a telepítést a Meteo Alarmból.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Egyszerre egy szakasz: egy fenti gomb nyitja meg, és színes marad. Keresés: írj 2 vagy több betűt; megnyílik a szöveget tartalmazó szakasz, a szöveg a képernyő közepén jelölve, a › a következőre ugrik.
+Towns in ⚙︎	Települések ⚙︎

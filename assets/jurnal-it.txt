@@ -1,11 +1,15 @@
-Versione attuale: v.2.242 · 30.11.2026
-» La tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+Versione attuale: v.2.250 · 30.11.2026
+» Aiuto con ricerca, aggiornamento dall'app; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+@help AIUTO
+- Una sezione alla volta, con ricerca; il risultato appare al centro dello schermo.
 @map MAPPA METEO
 - Il punto blu è il tuo telefono; il pulsante ⌖ centra la mappa su di te.
 - Neve al posto di Pioggia quando nevica; la barra dei colori segna l'intervallo sulla mappa.
 @bell NOTIFICHE
 - Riepilogo del mattino (6–10): max/min, le ore migliori all'aperto, biometeo.
+- ⚙︎ › Notifiche › Autorizzazioni apre la pagina delle autorizzazioni.
 @update AGGIORNAMENTI
+- Opzione: Aggiornamento dall'app, installa senza Download.
 - La nuova versione va in Download e viene verificata prima dell'installazione.
 - Puoi saltare una versione.
 @widget WIDGET
@@ -16,10 +20,11 @@ Versione attuale: v.2.242 · 30.11.2026
 = Tutorial: nella scheda Allerte: un breve tutorial di ciò che mostra ogni parte delle schermate. Prossimamente (per ora grigio).
 
 Versione 2 (v.2.000 – v.2.241)
-AGGIORNAMENTI
+» Modalità agricoltore con particelle e statistiche, mappa meteo, più località, terremoti e nuovi temi.
+@update AGGIORNAMENTI
 - Cerca aggiornamenti, oppure il riquadro in cima a ⚙︎ quando è stata trovata una nuova versione. Scarica: il telefono la scarica in Download e l'app la verifica; Installa apre Download, dove tocchi il file. Salta questa versione: non viene più annunciata. L'app verifica il file scaricato: questa app, una versione più recente, la stessa firma; altrimenti lo elimina. Su Samsung ricorda di disattivare Auto Blocker; Sicurezza apre la sua pagina.
 - Riquadro Nuova versione: un breve riquadro in cima a ⚙︎ quando esiste una nuova versione; toccarlo avvia il download.
-IMPOSTAZIONI
+@gear IMPOSTAZIONI
 - Aiuto: i testi lunghi sono divisi in parti con le loro icone o mostrano 2 righe e Mostra tutto ▾; in orizzontale su 2 colonne, e un tocco sul pulsante di una sezione ne fa lampeggiare il contorno due volte.
 - Esporta / Importa: interruttori per il contenuto del file (anche colture e dati di coltivazione, notifiche delle particelle, cestino delle particelle, notifiche, mappa, widget, storico dei terremoti, registro); in Esporta e Importa località e particelle si spuntano una a una; il pulsante Aa cambia la dimensione del testo.
 - Funzioni avanzate: il riquadro sotto Località: modalità Agricoltore e la pagina Terremoti.
@@ -30,16 +35,16 @@ IMPOSTAZIONI
 - Prima di iniziare: al primo avvio e dopo un aggiornamento, finché manca qualcosa: Posizione, Notifiche ed Esecuzione in background in un'unica pagina, ognuno con Consenti; Consenti tutto li chiede uno dopo l'altro.
 - Registro: dimensione, righe ed errori su una scheda; Vedi il registro apre le righe (Tutte, Errori, Oggi, Ieri; un tocco lungo copia una riga); Condividi e Salva in fondo allo schermo. Gli errori risolti sono alla fine del registro e non vengono contati; i problemi di rete sono avvisi.
 - Temi: 6 temi con il proprio sfondo, le schede e il colore (Grafite, Peonia, Miele, Foresta, Oceano, Lavanda), ognuno chiaro e scuro; i punti in ⚙︎ › Tema hanno il colore del tema.
-LOCALITÀ
+@city LOCALITÀ
 - Elenco delle località: il pulsante Località apre l'elenco, nel colore del tema; Seleziona ne elimina una o più (l'ultima resta), e il segno ⌃⌄ tenuto e trascinato su o giù cambia l'ordine; ogni località conserva il meteo salvato.
 - Ricerca sulla mappa: la lente apre la mappa con la ricerca in basso; toccare un luogo o il nome di una località mostra la sua temperatura, Dettagli (i giorni seguenti) e Aggiungi. La mappa è semplice e chiara, con i nomi delle località scritti in grande (anche sulla mappa delle particelle). Altre località compaiono solo se iniziano come il nome scritto (almeno 6 lettere o il 60%).
 - Schede delle località: su tablet e in orizzontale sono larghe quanto il loro testo e stanno in righe e colonne; in verticale sul telefono un nome troppo lungo ha lettere più piccole; in orizzontale la ricerca mantiene la dimensione della verticale.
-NOTIFICHE
+@bell NOTIFICHE
 - Canali propri: allerte meteo, pioggia e neve, terremoti, particelle e aggiornamenti hanno ciascuno il proprio canale nelle impostazioni del telefono; puoi disattivarne uno e tenere gli altri.
 - Nuova versione: con le notifiche attive, l'app controlla GitHub ogni giorno per 2 settimane dopo un aggiornamento, poi una volta ogni 7 giorni, e annuncia una nuova versione nelle notifiche di Android; un tocco apre Cerca aggiornamenti.
 - Riepilogo del mattino: una volta al mattino (6–10) un avviso discreto con massima e minima del giorno, pioggia, le ore migliori all'aperto e, quando la pressione o la temperatura cambiano in fretta, una nota biometeo (solo indicativa). Si può silenziare nelle impostazioni delle notifiche del telefono.
 - Terremoti: controllati ogni 10 minuti, anche di notte a schermo spento; una magnitudo rivista aggiorna la notifica e un tocco su di essa apre la mappa.
-PARTICELLE
+@parcel PARTICELLE
 - Bolle nelle Statistiche: toccare un'ora della finestra di trattamento, un giorno dei grafici o una riga del suolo apre una bolla con la spiegazione; la finestra di trattamento scorre da sola.
 - Cestino: un appezzamento eliminato va nel cestino con ↺ accanto al pulsante GPS (il punto rosso li conta) e resta 15 giorni; il pulsante rotondo lo ripristina (se un appezzamento salvato ha il suo nome: nuovo nome o sostituire).
 - Coordinate della particella: nella pagina di modifica si scrivono le coordinate GPS di ogni punto, e sotto la vista satellitare mostra la particella.
@@ -50,7 +55,7 @@ PARTICELLE
 - Statistiche: per ogni particella, l'Azione del giorno e 4 schede: Operativo (finestra di irrorazione ora per ora, asciugatura gocce (ΔT), vento, foglia bagnata), Acqua e Suolo (pioggia, evaporazione, suolo a 6 e 18 cm), Stagione (gradi-giorno rispetto all'anno scorso, fase stimata) e Rischi 72 h (malattie fungine, gelata al suolo, caldo, vento e grandine); salvataggio in PDF o CSV.
 - Stato operativo: in alto la coltura e la data di semina; con una coltura il verdetto tiene conto anche dell'asciugatura delle gocce (ΔT) e della sua malattia.
 - Storico e previsione: trascina l'indicatore su un giorno passato; i suoi valori appaiono in un riquadro sotto il grafico e dopo 10 s torna a oggi.
-SCHERMATA PRINCIPALE
+@layers SCHERMATA PRINCIPALE
 - Biometeo: nel riquadro della pressione una nota quando la pressione cambia in fretta (3 hPa o più) o domani farà 8° più freddo o più caldo; solo indicativo.
 - Informazioni sul terremoto: un tocco sul riquadro Terremoto le apre nella schermata principale: la mappa, sotto le zone di avvertibilità e la cronologia del valore; il quadrato colorato o la mappa le aprono a schermo intero, come un terremoto da ⚙︎ › Terremoti. In Romania, Francia, Italia, Paesi Bassi, Svizzera e Grecia i valori ufficiali vengono prima dall'istituto del paese (INFP, BCSF, INGV, KNMI, SED, NOA), poi da EMSC. In Romania anche i terremoti intorno al paese ricevono il valore dell’INFP (da infp.ro).
 - Luminosità: mostra la barra della luminosità a sinistra; un tocco su ☀ alla sua estremità ridà allo schermo la luminosità automatica (☀ diventa giallo, un avviso lo conferma).
@@ -64,26 +69,27 @@ SCHERMATA PRINCIPALE
 - Pulsante «Terremoto»: Galleggia a sinistra, sulla riga del pulsante «aggiornato»: solo nel giorno di un terremoto nel tuo paese, o di uno di un altro paese probabilmente avvertito nella tua località; scompare alla fine della giornata. Mostra il suo nome e trema finché «aggiornato» mostra l’ora, poi resta rotondo. Un tocco apre ⚙︎ › Terremoti.
 - Pulsanti in basso: i loro nomi compaiono sotto per 3 secondi all'apertura della schermata, poi solo i pulsanti; trascina la capsula in su per rivederli. Il pulsante attivo sembra premuto, con un anello.
 - Schermate principali: schede sotto il nome (in orizzontale in basso): la località e una per particella; un tocco o uno scorrimento laterale cambia schermata, + apre la casella di una nuova particella. Quando non entrano tutti, la riga avanza di uno ogni 3 secondi; un dito sopra la ferma per un po'.
-WIDGET
+@widget WIDGET
 - Decorazione secondo il meteo: sullo sfondo del widget, secondo il tempo attuale: neve sul bordo, ghiaccioli, nebbia, brina, pioggia, temporale, vento, caldo o sole. Ferma, ridisegnata a ogni aggiornamento; un interruttore nelle impostazioni del widget.
 - Tema dell'app: tieni premuto il widget › Impostazioni, oppure ⚙︎ › Widget: località, sfondo, colori (in base al meteo, del telefono, tema dell'app o scuro).
 - Tocco sul widget: nelle impostazioni del widget: apre l'app, aggiorna il meteo o apre la bussola.
 
 Versione 1.4 (v.1.400 – v.1.520)
-AGGIORNAMENTI
+» La pagina Particelle, la schermata principale a sezioni, nuove impostazioni e temi delle icone.
+@update AGGIORNAMENTI
 - Aggiornamenti: l'app non cerca più aggiornamenti da sola, solo quando tocchi ⚙︎ › Cerca aggiornamenti; la nuova versione si scarica nel browser e la installi dal file scaricato.
-IMPOSTAZIONI
+@gear IMPOSTAZIONI
 - Impostazioni: il menu ⚙︎ ora è una finestra con sezioni, interruttori, temi a colori e la barra Sistema e assistenza; si aggiorna trascinando lo schermo in giù o toccando «aggiornato».
 - Lingua di visualizzazione: pulsanti in ⚙︎, 2 per riga: inglese e le lingue del paese (negli USA inglese e spagnolo); in Romania «Altre lingue (minoranze)» mostra le altre.
 - Tema icone: 6 temi di icone meteo (Classico, Lucido, Piatto, Realistico, Atmosferico, Contorno), si scelgono con punti colorati in ⚙︎; nell'app e nei widget.
-MODALITÀ AGRICOLTORE
+@farm MODALITÀ AGRICOLTORE
 - Pulsante agricoltore: il pulsante con la foglia accanto ai pulsanti disattiva la modalità agricoltore; un'altra località la mantiene.
 - Schede: la località e le particelle in schede sotto il nome (in orizzontale, in basso); la schermata di una particella nelle sezioni 1–4.
 - Stato operativo: sulla schermata di una particella, solo quando serve, il verdetto per trattare, il motivo e i rischi delle prossime 24 ore.
-NOTIFICHE
+@bell NOTIFICHE
 - Terremoti: notifiche solo per i terremoti entro 300 km dal tuo luogo; si attivano o disattivano in ⚙︎.
 - Tornado (USA): le notifiche di tornado per la tua località si attivano o disattivano in ⚙︎.
-PARTICELLE
+@parcel PARTICELLE
 - Angoli della particella: nella vista satellite i 4 angoli vengono trovati dall'immagine e si spostano con il dito; un tocco sulla scheda ingrandisce la mappa sulla particella e mostra gli angoli, Statistica apre la sua statistica.
 - Cestino: una particella eliminata va per 15 giorni nel cestino sotto il pulsante GPS e si può ripristinare da lì.
 - Nuova particella: lo spillo parte dal centro della mappa visibile; il pulsante GPS lo porta dove sei.
@@ -91,14 +97,15 @@ PARTICELLE
 - Punti della particella: + Punto aggiunge fino a 3 punti in più (al massimo 7), Cerchio li dispone a distanze uguali su un cerchio, una pressione lunga su un punto lo elimina.
 - Spilli sulla mappa: un tocco su uno spillo ingrandisce la mappa sulla particella e ne mostra il nome; un secondo tocco mostra i suoi punti.
 - Viste della mappa: pulsanti rotondi sotto ＋/− passano tra satellite e mappa e mostrano il radar della pioggia delle ultime 2 ore.
-SCHERMATA PRINCIPALE
+@layers SCHERMATA PRINCIPALE
 - Bussola grande: toccare una località nell'elenco ne mostra il segno sulla bussola; le località nella stessa direzione non si sovrappongono più.
 - Previsioni a cinque giorni: i giorni 3–5 avanzano da soli ogni 3 secondi fino al primo tocco.
 - Schermata principale: la pagina scorre sotto il vetro in alto, per sezioni (Prossime ore, Previsioni a cinque giorni, Dettagli meteo); i pulsanti e la batteria galleggiano in basso.
 - Miglioramenti del design e correzioni degli errori segnalati.
 
 Versione 1.3 (v.1.300 – v.1.352)
-SCHERMATA PRINCIPALE
+» La bussola grande, riquadri con spiegazioni e il widget 4x2 · elenco.
+@layers SCHERMATA PRINCIPALE
 - Allerte: un tocco su un riquadro di codice o di informazione mostra in alto i valori della previsione (raffiche, quantità, temperature), poi l'intervallo e le spiegazioni.
 - Bussola grande: la località in cui sei compare per prima (grigio); Condividi invia anche un'immagine della finestra, le località vicine con le distanze, la batteria, le temperature (aria, suolo, all'altezza del telefono) e il vento.
 - Bussola grande: un tocco sulla casella Bussola mostra la bussola, le coordinate GPS e le 3 località più vicine a colori; Condividi invia le coordinate.
@@ -107,37 +114,39 @@ SCHERMATA PRINCIPALE
 - Icone meteo: nei colori del tema; tutte si muovono 3 secondi, anche dopo ogni aggiornamento e sui widget.
 - Localizzazione: i paesi che attraversi entrano nell'elenco della loro provincia (per 7 giorni, o per sempre se ci passi spesso); la bussola mostra anche i paesi.
 - Posizione: in un altro paese o stato degli USA, le piccole località vengono scaricate una volta, la prima volta che sei lì con internet, per la bussola e l’elenco dei luoghi.
-WIDGET
+@widget WIDGET
 - Widget 4x2 · elenco: una temperatura grande e i prossimi 4 giorni (un'icona ciascuno) o le ore, a scelta nelle impostazioni; la località con il segno di località della bussola.
 - Widget: le linee colorate dei codici su ogni widget, senza il testo ALLERTA; senza codici, una linea blu con la prima informazione valida (es. Brina).
 
 Versione 1.2 (v.1.200 – v.1.292)
-AGGIORNAMENTI
+» Aggiornamenti da tre fonti, una modalità agricoltore più ampia, nuove notifiche e 6 temi di colore.
+@update AGGIORNAMENTI
 - Aggiornamenti da tre fonti: GitHub, un secondo server GitHub e Google Drive.
 - Aggiornamenti: prima si controlla la connessione, una versione già scaricata si installa subito, fino a 5 tentativi quando GitHub non risponde, e viene mostrato il motivo.
 - Prima di un aggiornamento, controllo del permesso di installazione e nota su Auto Blocker (Samsung) con pulsante per le impostazioni.
-MODALITÀ AGRICOLTORE
+@farm MODALITÀ AGRICOLTORE
 - Modalità agricoltore: nuove caselle dopo Acqua nel suolo: Irrorazione, Bilancio idrico, Temporali, Gradi-giorno, 16 giorni.
 - Negli USA, in modalità agricoltore: le caselle NWS, Siccità, Incendio, Grandine.
-NOTIFICHE
+@bell NOTIFICHE
 - Notifiche come l'app Meteo del telefono («Luogo | Pioggia»): pioggia o neve entro un'ora e, dopo le 20, per domani, per la località e le parcelle; nessun avviso quando Open-Meteo risponde di nuovo.
 - Notifiche INFORMAZIONE separate per ogni appezzamento: brina, gelo, nebbia, pioggia gelata, raffiche forti.
 - Quando cambi località, le notifiche della vecchia vengono rimosse.
 - Una notifica INFORMAZIONE a parte anche per la località.
-PARTICELLE
+@parcel PARTICELLE
 - Notifiche delle particelle, scelte con il pulsante campanella sulla mappa: pioggia, vento, neve, siccità.
-SCHERMATA PRINCIPALE
+@layers SCHERMATA PRINCIPALE
 - Caselle INFORMAZIONE in Europa: brina, gelo, nebbia, pioggia che gela, vento forte.
 - Fascia della fotocamera: in verticale orologio, connessione e data stanno accanto alla fotocamera (Android 9+).
 - Grafico delle precipitazioni e caselle di 4 ore: un tocco mostra la probabilità e la quantità di ogni ora, poi spiega il grafico.
 - Icona della connessione accanto all'orologio: Wi-Fi o dati mobili con la potenza del segnale e il tipo (Wi-Fi 6, 5G…), o senza internet.
 - Icone meteo: nei colori del tema; quella grande e quelle dei giorni si muovono per 3 secondi, anche dopo ogni aggiornamento.
 - Precipitazioni 12 ore: quando piove o nevica solo per parte del tempo, caselle di 4 ore (Piogge o Nevicate, con gli orari) al posto del grafico.
-TEMI
+@palette TEMI
 - 6 temi di colore (Monocromatico, Salvia, Lavanda, Cielo, Pesca, Rosa), ciascuno chiaro e scuro: ⚙︎ › Tema.
 - Miglioramenti del design e correzioni degli errori segnalati.
 
 Versione 1.1 (v.1.100 – v.1.191)
+» Tutte le lingue dell'UE, terremoti, notifiche, particelle e gli Stati Uniti.
 - Tutte le lingue ufficiali dell'UE e l'ucraino.
 - Pagina Terremoti.
 - Notifiche con il tuo consenso: pioggia o neve, allerte, terremoti.
@@ -153,6 +162,7 @@ Versione 1.1 (v.1.100 – v.1.191)
 - Miglioramenti del design e correzioni degli errori segnalati.
 
 Versione 1.0 (v.1.000 – v.1.093)
+» La prima versione: il meteo, gli avvisi e i widget di Meteo Alarm Kindle, sul telefono.
 - Nata da Meteo Alarm Kindle: la sua schermata portata su telefoni e tablet Android.
 - Il meteo attuale, le prossime ore, le precipitazioni per 12 ore e 5 giorni.
 - Riquadri: Sole / Luna, UV, Pollini, Umidità, Qualità dell'aria, Pressione, Vento, Visibilità, Bussola, Terremoto.

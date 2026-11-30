@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Die Uhrzeit
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Schwebt rechts über der Seite: im Hochformat unter der Ortszeile, neben den Warnungen; im Querformat unter der Uhr.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Beim Aktualisieren dreht sich der Pfeil, auch als kleiner Kreis; dann erscheint 4 Sekunden die Uhrzeit und sie wird zu ⟳. Antippen aktualisiert.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Im Hochformat stehen die Warnkästen auf der Seite über der Temperatur und wandern mit ihr nach oben.
+Search in Help	In der Hilfe suchen
+Nothing found	Nichts gefunden
+Next	Weiter
+Permissions	Berechtigungen
+Location, notifications, run in the background	Standort, Benachrichtigungen, Ausführung im Hintergrund
+Update from the app	Update aus der App
+Installs the new version itself, without Downloads	Installiert die neue Version selbst, ohne Downloads
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Benachrichtigungen › Berechtigungen öffnet diese Seite jederzeit.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Tippe auf Installieren: Die App startet die Installation; bestätige sie. Beim ersten Mal bittet das Telefon dich, Installationen von Meteo Alarm zu erlauben.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Erlaube Meteo Alarm, Apps zu installieren: Schalte auf der nächsten Seite den Schalter ein, komm zurück und tippe auf Installieren.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Eine Option in ⚙︎ › Warnungen & Verhalten: Nach der Prüfung startet Installieren die Installation selbst, ohne Downloads; du bestätigst sie nur. Beim ersten Mal bittet das Telefon dich, Installationen von Meteo Alarm zu erlauben.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Ein Abschnitt nach dem anderen: Eine Taste oben öffnet ihn und bleibt farbig. Suche: Schreib 2 oder mehr Buchstaben; der Abschnitt mit dem Text öffnet sich, der Text wird in der Bildschirmmitte markiert, und › geht zum nächsten.
+Towns in ⚙︎	Orte ⚙︎

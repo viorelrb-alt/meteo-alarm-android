@@ -1,11 +1,15 @@
-Pašreizējā versija: v.2.242 · 30.11.2026
-» Tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+Pašreizējā versija: v.2.250 · 30.11.2026
+» Palīdzība ar meklēšanu, atjaunināšana no lietotnes; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+@help PALĪDZĪBA
+- Pa vienai sadaļai, ar meklēšanu; atrastais redzams ekrāna vidū.
 @map LAIKAPSTĀKĻU KARTE
 - Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.
 - Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
 @bell PAZIŅOJUMI
 - Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.
+- ⚙︎ › Paziņojumi › Atļaujas atver atļauju lapu.
 @update ATJAUNINĀJUMI
+- Iespēja: Atjaunināšana no lietotnes, instalē bez Lejupielādēm.
 - Jaunā versija nonāk Lejupielādēs un tiek pārbaudīta pirms instalēšanas.
 - Versiju var izlaist.
 @widget LOGRĪKI
@@ -16,10 +20,11 @@ Pašreizējā versija: v.2.242 · 30.11.2026
 = Žurnāls: izmērs, rindas un kļūdas kartītē; Skatīt žurnālu atver rindas (Visas, Kļūdas, Šodien, Vakar; ilgs pieskāriens nokopē rindu); Kopīgot un Saglabāt ekrāna apakšā. Novērstās kļūdas ir žurnāla beigās un netiek skaitītas; tīkla problēmas ir brīdinājumi.
 
 Versija 2 (v.2.000 – v.2.241)
-ATJAUNINĀJUMI
+» Zemnieka režīms ar zemes gabaliem un statistiku, laikapstākļu karte, vairākas vietas, zemestrīces un jauni motīvi.
+@update ATJAUNINĀJUMI
 - Lodziņš Jauna versija: īss lodziņš ⚙︎ augšā, kad ir jauna versija; pieskāriens tam sāk lejupielādi.
 - Pārbaudīt atjauninājumus vai lodziņš ⚙︎ augšā, kad atrasta jauna versija. Lejupielādēt: tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda; Instalēt atver Lejupielādes, kur pieskaraties failam. Izlaist šo versiju: par to vairs neziņo. Lietotne pārbauda lejupielādēto failu: šī lietotne, jaunāka versija, tas pats paraksts; citādi to izdzēš. Samsung tālrunī atgādina izslēgt Auto Blocker; Drošība atver tā lapu.
-GALVENAIS EKRĀNS
+@layers GALVENAIS EKRĀNS
 - Apakšējās pogas: to nosaukumi, atverot ekrānu, 3 sekundes redzami zem tām, pēc tam tikai pogas; pavelciet kapsulu uz augšu, lai tos redzētu atkal. Ieslēgtā poga izskatās nospiesta, ar gredzenu.
 - Biometeo: spiediena lodziņā piezīme, kad spiediens strauji mainās (3 hPa vai vairāk) vai rīt būs par 8° aukstāks vai siltāks; tikai orientējoši.
 - Galvenie ekrāni: cilnes zem nosaukuma (horizontāli apakšā): apdzīvotā vieta un pa vienai katram laukam; pieskāriens vai vilkšana uz sāniem maina ekrānu, + atver jauna lauka lodziņu. Kad visi neietilpst, rinda ik pēc 3 sekundēm pavirzās par vienu; pirksts uz tās to uz brīdi aptur.
@@ -32,7 +37,7 @@ GALVENAIS EKRĀNS
 - Spilgtums: rāda spilgtuma joslu kreisajā pusē; pieskaroties ☀ tās galā, ekrānam atgriežas automātiskais spilgtums (☀ kļūst dzeltena, paziņojums to apstiprina).
 - Vairākas vietas: katrai saraksta vietai ir savs galvenais ekrāns; pavilkšana pa kreisi vai pa labi pār pašreizējiem laikapstākļiem pāriet uz nākamo, saraksta secībā.
 - Zemestrīces informācija: pieskāriens laukam Zemestrīce to atver galvenajā ekrānā: karte, zem tās sajūtamības zonas un vērtības vēsture; krāsainais kvadrāts vai karte to atver visā ekrānā, kā zemestrīci no ⚙︎ › Zemestrīces. Rumānijā, Francijā, Itālijā, Nīderlandē, Šveicē un Grieķijā oficiālās vērtības vispirms nāk no valsts institūta (INFP, BCSF, INGV, KNMI, SED, NOA), pēc tam no EMSC. Rumānijā arī zemestrīces ap valsti saņem INFP vērtību (no infp.ro).
-IESTATĪJUMI
+@gear IESTATĪJUMI
 - Pamācība: kartītē Brīdinājumi: īsa pamācība par to, ko rāda katra ekrānu daļa. Drīzumā (pagaidām pelēks).
 - Displeja valoda: ⚙︎ angļu un valsts valoda; Citas valodas: pārējās valsts valodas, lielās ES valodas, rumāņu un tālruņa valoda (ASV tikai angļu un spāņu).
 - Eksports / Imports: slēdži faila saturam (arī kultūras un audzēšanas dati, lauku paziņojumi, lauku miskaste, paziņojumi, karte, logrīki, zemestrīču vēsture, žurnāls); Eksportā un Importā apdzīvotās vietas un lauki tiek atzīmēti pa vienam; poga Aa maina teksta lielumu.
@@ -43,7 +48,7 @@ IESTATĪJUMI
 - Papildu funkcijas: kartīte zem Vietām: Lauksaimnieka režīms un Zemestrīču lapa.
 - Pirms sākat: pirmajā palaišanā un pēc atjauninājuma, kamēr kaut kā trūkst: Atrašanās vieta, Paziņojumi un Darbība fonā vienā lapā, katram poga Atļaut; Atļaut visu tos prasa vienu pēc otra.
 - Vietas: ⚙︎ pirmā kartīte (lauksaimnieka režīmā: Vietas & Lauki, ar laukiem tajā). Viena rinda ar parādīto vietu; ▾ atver citas vietas ar galveno ekrānu. Zvaigznes noņemšana izdzēš vietu un tās ekrānu (kamēr paliek 2 vai vairāk; pēdējā ir pelēka un paliek). Rinda Vietas virs tās atver sarakstu; tā kartē Novads ▾ meklē vienā novadā.
-LAUKI
+@parcel LAUKI
 - Acs katras kartītes augšējā labajā stūrī atver zemes gabala galveno ekrānu. Pieskāriens citur kartītē pietuvina karti zemes gabalam un parāda tā punktus.
 - Burbuļi statistikā: pieskāriens stundai smidzināšanas logā, dienai grafikos vai augsnes rindai atver burbuli ar skaidrojumu; smidzināšanas logs kustas pats.
 - Darbības statuss: augšā kultūra un sējas datums; ar kultūru spriedums ņem vērā arī pilienu žūšanu (ΔT) un tās slimību.
@@ -54,33 +59,34 @@ LAUKI
 - Statistika galvenajā ekrānā: tā atveras zem darbības statusa (ainavā pa kreisi); ‹ to aizver, bet cita lauka cilne to saglabā.
 - Statistika: katram laukam Dienas darbība un 4 cilnes: Darbība (smidzināšanas logs pa stundām, pilienu žūšana (ΔT), vējš, slapja lapa), Ūdens un augsne (lietus, iztvaikošana, augsne 6 un 18 cm dziļumā), Sezona (grāddienas salīdzinājumā ar pērno gadu, aplēstā fāze) un Riski 72 h (sēņu slimības, salna uz augsnes, karstums, vējš un krusa); saglabāšana PDF vai CSV.
 - Vēsture un prognoze: velciet rādītāju uz pagājušu dienu; tās vērtības parādās lodziņā zem grafika, un pēc 10 s tas atgriežas uz šodienu.
-LOGRĪKI
+@widget LOGRĪKI
 - Lietotnes tēma: turi logrīku › Iestatījumi, vai ⚙︎ › Logrīki: vieta, fons, krāsas (pēc laikapstākļiem, tālruņa, lietotnes tēma vai tumšas).
 - Pieskāriens logrīkam: logrīka iestatījumos: atver lietotni, atsvaidzina laikapstākļus vai atver kompasu.
 - Rotājums pēc laikapstākļiem: logrīka fonā pēc pašreizējiem laikapstākļiem: sniegs malā, lāstekas, migla, sarma, lietus, negaiss, vējš, karstums vai saule. Nekustīgs, tiek zīmēts katrā atsvaidzināšanā; slēdzis logrīka iestatījumos.
-PAZIŅOJUMI
+@bell PAZIŅOJUMI
 - Jauna versija: ar ieslēgtiem paziņojumiem lietotne pārbauda GitHub katru dienu 2 nedēļas pēc atjaunināšanas, tad reizi 7 dienās, un paziņo par jaunu versiju Android paziņojumos; pieskāriens atver Pārbaudīt atjauninājumus.
 - Rīta kopsavilkums: reizi rītā (6–10) kluss paziņojums ar dienas augstāko un zemāko temperatūru, lietu, labākajām stundām ārā un, ja spiediens vai temperatūra strauji mainās, biometeo piezīmi (tikai orientējoši). To var izslēgt tālruņa paziņojumu iestatījumos.
 - Savi kanāli: laikapstākļu brīdinājumiem, lietum un sniegam, zemestrīcēm, laukiem un atjauninājumiem katram ir savs kanāls tālruņa iestatījumos; varat izslēgt vienu un paturēt pārējos.
 - Zemestrīces: pārbaudītas ik pēc 10 minūtēm, arī naktī ar izslēgtu ekrānu; precizēta magnitūda atjaunina paziņojumu, un pieskāriens tam atver karti.
-VIETAS
+@city VIETAS
 - Meklēšana kartē: lupa atver karti ar meklēšanu apakšā; pieskāriens vietai vai apdzīvotas vietas nosaukumam rāda tās temperatūru, Sīkāk (nākamās dienas) un Pievienot. Karte ir vienkārša un gaiša, ar lieliem vietu nosaukumiem (arī lauku kartē). Citas vietas parādās tikai tad, ja sākas kā ievadītais nosaukums (vismaz 6 burti vai 60% no tā).
 - Vietu kartītes: planšetē un ainavā tās ir tik platas kā to teksts un stāv rindās un kolonnās; portretā tālrunī pārāk garš nosaukums saņem mazākus burtus; ainavā meklēšana saglabā portreta izmēru.
 - Vietu saraksts: poga Vietas atver sarakstu motīva krāsā; Atlasīt izdzēš vienu vai vairākas (pēdējā paliek), un zīme ⌃⌄, turēta un vilkta augšup vai lejup, maina secību; katra vieta saglabā savus saglabātos laikapstākļus.
 - Dizaina uzlabojumi un ziņoto kļūdu labojumi.
 
 Versija 1.4 (v.1.400 – v.1.520)
-ATJAUNINĀJUMI
+» Lapa Zemes gabali, galvenais ekrāns pa sadaļām, jauni iestatījumi un ikonu motīvi.
+@update ATJAUNINĀJUMI
 - Atjauninājumi: lietotne vairs pati nemeklē atjauninājumus, tikai kad pieskaraties ⚙︎ › Pārbaudīt atjauninājumus; jaunā versija tiek lejupielādēta pārlūkā, un jūs to instalējat no lejupielādētā faila.
-GALVENAIS EKRĀNS
+@layers GALVENAIS EKRĀNS
 - Galvenais ekrāns: lapa ritinās zem stikla augšā, pa sadaļām (Nākamās stundas, Piecu dienu prognoze, Laikapstākļu detaļas); pogas un akumulators peld apakšā.
 - Liels kompass: pieskāriens vietai sarakstā rāda tās zīmi uz kompasa; vietas vienā virzienā vairs nepārklājas.
 - Piecu dienu prognoze: 3.–5. diena mainās pati ik pēc 3 sekundēm līdz pirmajam pieskārienam.
-IESTATĪJUMI
+@gear IESTATĪJUMI
 - Displeja valoda: pogas ⚙︎ izvēlnē, pa 2 rindā: angļu un valsts valodas (ASV angļu un spāņu); Rumānijā “Citas valodas (minoritātes)” parāda pārējās.
 - Iestatījumi: izvēlne ⚙︎ tagad ir logs ar sadaļām, slēdžiem, krāsu motīviem un joslu Sistēma un atbalsts; atsvaidzina, velkot ekrānu uz leju vai pieskaroties “atjaunināts”.
 - Ikonu motīvs: 6 laikapstākļu ikonu motīvi (Klasiskais, Spīdīgais, Plakanais, Reālistiskais, Atmosfēriskais, Kontūra), izvēlas ar krāsainiem punktiem izvēlnē ⚙︎; lietotnē un logrīkos.
-LAUKI
+@parcel LAUKI
 - Jauns lauks: piesprauze sāk redzamās kartes vidū; GPS poga to pārceļ, kur tu esi.
 - Kartes skati: apaļās pogas zem ＋/− pārslēdz satelītu un karti un rāda pēdējo 2 stundu nokrišņu radaru.
 - Lapa Lauki: lauku kartītes (nosaukums, koordinātas, zīmulis, Statistika · PDF, zvaniņš, miskaste) peld virs kartes, rindā apakšā vai kolonnā labajā pusē; ＋, arī cilne ＋, atver jauna lauka lodziņu.
@@ -88,17 +94,18 @@ LAUKI
 - Lauka stūri: satelīta skatā 4 stūri tiek atrasti attēlā un pārvietoti ar pirkstu; kartītes pieskāriens pietuvina karti laukam un rāda stūrus, Statistika atver tā statistiku.
 - Miskaste: dzēsts lauks uz 15 dienām nonāk miskastē zem GPS pogas, un to var atjaunot no turienes.
 - Piespraudes kartē: piespraudes pieskāriens pietuvina karti laukam un rāda tā nosaukumu; otrs pieskāriens rāda tā punktus.
-LAUKSAIMNIEKA REŽĪMS
+@farm LAUKSAIMNIEKA REŽĪMS
 - Cilnes: vieta un lauki cilnēs zem nosaukuma (horizontāli – apakšā); lauka ekrāns sadaļās 1–4.
 - Darba statuss: lauka ekrānā, tikai kad vajag, lēmums par miglošanu, iemesls un nākamo 24 stundu riski.
 - Lauksaimnieka poga: lapas poga blakus pogām izslēdz lauksaimnieka režīmu; cita vieta to saglabā.
-PAZIŅOJUMI
+@bell PAZIŅOJUMI
 - Tornado (ASV): tornado paziņojumus tavai vietai ieslēdz vai izslēdz izvēlnē ⚙︎.
 - Zemestrīces: paziņojumi tikai par zemestrīcēm ne tālāk par 300 km no tavas vietas; ieslēdz vai izslēdz izvēlnē ⚙︎.
 - Dizaina uzlabojumi un ziņoto kļūdu labojumi.
 
 Versija 1.3 (v.1.300 – v.1.352)
-GALVENAIS EKRĀNS
+» Lielais kompass, lodziņi ar skaidrojumiem un logrīks 4x2 · saraksts.
+@layers GALVENAIS EKRĀNS
 - Atrašanās vieta: ciemi, caur kuriem braucat, tiek pievienoti apriņķa sarakstam (uz 7 dienām vai pastāvīgi, ja tur braucat bieži); kompass rāda arī ciemus.
 - Atrašanās vieta: citā valstī vai ASV štatā mazās apdzīvotās vietas tiek lejupielādētas vienreiz, kad tur pirmo reizi esi ar internetu, kompasam un vietu sarakstam.
 - Brīdinājumi: pieskāriens koda vai informācijas lodziņam augšā parāda prognozes vērtības (brāzmas, daudzumus, temperatūras), tad laikposmu un skaidrojumus.
@@ -107,30 +114,31 @@ GALVENAIS EKRĀNS
 - Lielais kompass: pieskaroties lodziņam Kompass, redzams kompass, GPS koordinātas un 3 tuvākās apdzīvotās vietas krāsās; Kopīgot nosūta koordinātas.
 - Lielais kompass: vieta, kurā esat, ir pirmā (pelēka); Kopīgot nosūta arī loga attēlu, tuvākās vietas ar attālumiem, akumulatoru, temperatūras (gaiss, zeme, telefona augstumā) un vēju.
 - Lodziņi: pieskaroties jebkuram lodziņam, augšā redzama vērtība, zem tās skaidrojumi.
-LOGRĪKI
+@widget LOGRĪKI
 - Logrīki: kodu krāsainās līnijas katrā logrīkā, bez teksta BRĪDINĀJUMS; bez kodiem viena zila līnija ar pirmo spēkā esošo informāciju (piem., Sarma).
 - Logrīks 4x2 · saraksts: liela temperatūra un nākamās 4 dienas (katrai viena ikona) vai stundas, izvēlamas iestatījumos; vieta ar kompasa vietas zīmi.
 
 Versija 1.2 (v.1.200 – v.1.292)
-ATJAUNINĀJUMI
+» Atjauninājumi no trim avotiem, plašāks zemnieka režīms, jauni paziņojumi un 6 krāsu motīvi.
+@update ATJAUNINĀJUMI
 - Atjauninājumi no trim avotiem: GitHub, otrs GitHub serveris un Google Drive.
 - Atjauninājumi: vispirms pārbauda savienojumu, jau lejupielādēta versija tiek uzreiz instalēta, līdz 5 mēģinājumiem, ja GitHub neatbild, un tiek parādīts iemesls.
 - Pirms atjaunināšanas instalēšanas atļaujas pārbaude un Auto Blocker (Samsung) piezīme ar pogu uz iestatījumiem.
-GALVENAIS EKRĀNS
+@layers GALVENAIS EKRĀNS
 - INFORMĀCIJAS lodziņi Eiropā: sarma, salna, migla, salstošs lietus, stiprs vējš.
 - Kameras josla: portretā pulkstenis, savienojums un datums ir blakus kamerai (Android 9+).
 - Laika ikonas: tēmas krāsās; lielā un dienu ikonas kustas 3 sekundes, arī pēc katras atsvaidzināšanas.
 - Nokrišņi 12 stundas: ja līst vai snieg tikai daļu laika, 4 stundu lodziņi (Lietus vai Sniegs, ar stundām) diagrammas vietā.
 - Nokrišņu diagramma un 4 stundu lodziņi: pieskāriens rāda katras stundas varbūtību un daudzumu, pēc tam skaidro diagrammu.
 - Savienojuma ikona blakus pulkstenim: Wi-Fi vai mobilie dati ar signāla stiprumu un veidu (Wi-Fi 6, 5G…) vai bez interneta.
-LAUKI
+@parcel LAUKI
 - Paziņojumi par laukiem, izvēlami ar zvaniņa pogu kartē: lietus, vējš, sniegs, sausums.
-LAUKSAIMNIEKA REŽĪMS
+@farm LAUKSAIMNIEKA REŽĪMS
 - ASV, zemnieka režīmā: lodziņi NWS, Sausums, Ugunsgrēks, Krusa.
 - Zemnieka režīms: jauni lodziņi pēc Ūdens augsnē: Smidzināšana, Ūdens bilance, Vētras, Siltuma summa, 16 dienas.
-MOTĪVI
+@palette MOTĪVI
 - 6 krāsu motīvi (Vienkrāsaina, Salvija, Lavanda, Debesis, Persiks, Roze), katrs gaišs un tumšs: ⚙︎ › Motīvs.
-PAZIŅOJUMI
+@bell PAZIŅOJUMI
 - Atsevišķi INFORMĀCIJAS paziņojumi katram laukam: sarma, sals, migla, apledojums, stipras brāzmas.
 - Atsevišķs INFORMĀCIJAS paziņojums arī apdzīvotai vietai.
 - Mainot apdzīvoto vietu, vecās vietas paziņojumi tiek noņemti.
@@ -138,6 +146,7 @@ PAZIŅOJUMI
 - Dizaina uzlabojumi un ziņoto kļūdu labojumi.
 
 Versija 1.1 (v.1.100 – v.1.191)
+» Visas ES valodas, zemestrīces, paziņojumi, zemes gabali un Amerikas Savienotās Valstis.
 - Visas ES oficiālās valodas un ukraiņu valoda.
 - Lapa Zemestrīces.
 - Paziņojumi ar tavu piekrišanu: lietus vai sniegs, brīdinājumi, zemestrīces.
@@ -153,6 +162,7 @@ Versija 1.1 (v.1.100 – v.1.191)
 - Dizaina uzlabojumi un ziņoto kļūdu labojumi.
 
 Versija 1.0 (v.1.000 – v.1.093)
+» Pirmā versija: Meteo Alarm Kindle laikapstākļi, brīdinājumi un logrīki tālrunī.
 - Veidota no Meteo Alarm Kindle: tā ekrāns pārnests uz Android tālruņiem un planšetēm.
 - Laiks tagad, nākamās stundas, nokrišņi 12 stundām un 5 dienām.
 - Lodziņi: Saule / Mēness, UV, Ziedputekšņi, Mitrums, Gaisa kvalitāte, Spiediens, Vējš, Redzamība, Kompass, Zemestrīce.

@@ -1871,3 +1871,16 @@ The layer's time and the range on the map, framed on the colour bar.	Katmanın s
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Sayfanın üstünde sağda süzülür: dikeyde yerler satırının altında, uyarıların yanında; yatayda saatin altında.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Güncellenirken oku döner, küçük bir daire olarak da; sonra saat 4 saniye görünür ve ⟳ olarak katlanır. Dokunmak günceller.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Dikeyde uyarı kutuları sayfada, sıcaklığın üstündedir ve onunla birlikte yukarı kayar.
+Search in Help	Yardım’da ara
+Nothing found	Hiçbir şey bulunamadı
+Next	Sonraki
+Permissions	İzinler
+Location, notifications, run in the background	Konum, bildirimler, arka planda çalışma
+Update from the app	Uygulamadan güncelleme
+Installs the new version itself, without Downloads	Yeni sürümü İndirilenler olmadan kendisi yükler
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Bildirimler › İzinler bu sayfayı her zaman açar.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Yükle düğmesine dokun: uygulama yüklemeyi başlatır; onayla. İlk seferde telefon, Meteo Alarm’dan yüklemeye izin vermeni ister.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Meteo Alarm’ın uygulama yüklemesine izin ver: sonraki sayfada anahtarı aç, geri gel ve Yükle düğmesine dokun.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	⚙︎ › Uyarılar ve davranış içinde bir seçenek: kontrolden sonra Yükle, İndirilenler olmadan yüklemeyi kendisi başlatır; sen yalnızca onaylarsın. İlk seferde telefon, Meteo Alarm’dan yüklemeye izin vermeni ister.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Her seferinde bir bölüm: üstteki düğme onu açar ve renkli kalır. Arama: 2 veya daha fazla harf yaz; metnin bulunduğu bölüm açılır, metin ekranın ortasında işaretlenir ve › sonrakine geçer.
+Towns in ⚙︎	Yerler ⚙︎

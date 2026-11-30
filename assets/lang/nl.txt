@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Het tijdsti
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Zweeft rechts boven de pagina: staand onder de rij plaatsen, naast de waarschuwingen; liggend onder de klok.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Tijdens het bijwerken draait de pijl, ook als kleine cirkel; daarna staat de tijd 4 seconden en wordt hij ⟳. Een tik werkt bij.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Staand staan de waarschuwingsvakken op de pagina, boven de temperatuur, en schuiven ermee omhoog.
+Search in Help	Zoeken in Help
+Nothing found	Niets gevonden
+Next	Volgende
+Permissions	Machtigingen
+Location, notifications, run in the background	Locatie, meldingen, uitvoeren op de achtergrond
+Update from the app	Update vanuit de app
+Installs the new version itself, without Downloads	Installeert de nieuwe versie zelf, zonder Downloads
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Meldingen › Machtigingen opent deze pagina op elk moment.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Tik op Installeren: de app start de installatie; bevestig die. De eerste keer vraagt de telefoon je installaties vanuit Meteo Alarm toe te staan.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Sta Meteo Alarm toe apps te installeren: zet de schakelaar op de volgende pagina aan, kom terug en tik op Installeren.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Een optie in ⚙︎ › Meldingen en gedrag: na de controle start Installeren zelf de installatie, zonder Downloads; jij bevestigt die alleen. De eerste keer vraagt de telefoon je installaties vanuit Meteo Alarm toe te staan.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Eén sectie tegelijk: een knop bovenaan opent die en blijft gekleurd. Zoeken: typ 2 letters of meer; de sectie met de tekst opent, de tekst wordt midden op het scherm gemarkeerd en › gaat naar de volgende.
+Towns in ⚙︎	Plaatsen ⚙︎

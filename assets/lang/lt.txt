@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Sluoksnio l
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Plūduriuoja virš puslapio dešinėje: stačiai po vietovių eilute, šalia įspėjimų; gulsčiai po laikrodžiu.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Atnaujinant rodyklė sukasi, ir kaip mažas apskritimas; tada 4 sekundes rodomas laikas ir jis susisuka į ⟳. Palietus atnaujina.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Stačiai įspėjimų langeliai yra puslapyje virš temperatūros ir kyla kartu su ja.
+Search in Help	Ieškoti Pagalboje
+Nothing found	Nieko nerasta
+Next	Kitas
+Permissions	Leidimai
+Location, notifications, run in the background	Vieta, pranešimai, veikimas fone
+Update from the app	Atnaujinimas iš programėlės
+Installs the new version itself, without Downloads	Pati įdiegia naują versiją, be Atsisiuntimų
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Pranešimai › Leidimai bet kada atidaro šį puslapį.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Bakstelėk Įdiegti: programėlė pradeda diegimą; patvirtink jį. Pirmą kartą telefonas paprašys leisti diegti iš Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Leisk Meteo Alarm diegti programėles: kitame puslapyje įjunk jungiklį, grįžk ir bakstelėk Įdiegti.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Parinktis ⚙︎ › Įspėjimai ir elgsena: po patikros Įdiegti pats pradeda diegimą, be Atsisiuntimų; tu tik patvirtini. Pirmą kartą telefonas paprašys leisti diegti iš Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Po vieną skyrių: mygtukas viršuje jį atidaro ir lieka spalvotas. Paieška: parašyk 2 ar daugiau raidžių; atsidaro skyrius su tekstu, tekstas pažymimas ekrano viduryje, o › pereina prie kito.
+Towns in ⚙︎	Vietovės ⚙︎

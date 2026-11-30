@@ -1,11 +1,15 @@
-Versiunea curentă: v.2.242 · 30.11.2026
-» Poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+Versiunea curentă: v.2.250 · 30.11.2026
+» Ajutor cu căutare, actualizare din aplicație; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+@help AJUTOR
+- O secțiune odată, cu căutare; rezultatul apare în mijlocul ecranului.
 @map HARTĂ METEO
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
 @bell NOTIFICĂRI
 - Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.
+- ⚙︎ › Notificări › Permisiuni deschide pagina permisiunilor.
 @update ACTUALIZĂRI
+- Opțiune: Actualizare din aplicație, instalare fără Descărcări.
 - Versiunea nouă vine în Descărcări și e verificată înainte de instalare.
 - Poți sări peste o versiune.
 @widget WIDGET-URI
@@ -16,10 +20,11 @@ Versiunea curentă: v.2.242 · 30.11.2026
 = Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 Versiunea 2 (v.2.000 – v.2.241)
-ACTUALIZĂRI
+» Mod Fermier cu parcele și statistici, hartă meteo, mai multe localități, cutremure și teme noi.
+@update ACTUALIZĂRI
 - Caseta Versiune nouă: sus în ⚙︎ apare o casetă scurtă când există o versiune nouă; atingerea ei pornește descărcarea.
 - Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată. Aplicația verifică fișierul descărcat: aceeași aplicație, versiune mai nouă, aceeași semnătură; altfel îl șterge. Pe Samsung amintește să oprești Auto Blocker; Securitate îi deschide pagina.
-ECRAN PRINCIPAL
+@layers ECRAN PRINCIPAL
 - Biometeo: în caseta presiunii, o notă când presiunea se schimbă repede (3 hPa sau mai mult) ori mâine e cu 8° mai frig sau mai cald; orientativ.
 - Butoanele de jos: numele lor apar dedesubt 3 secunde la deschiderea ecranului, apoi rămân doar butoanele; tragi capsula în sus ca să le vezi din nou. Butonul pornit pare apăsat, cu un inel.
 - Butonul Localități: butonul rotund cu iconul cu case (în portret în dreapta numelui, în peisaj pe banda de sus, înainte de colț) deschide lista localităților.
@@ -32,16 +37,16 @@ ECRAN PRINCIPAL
 - Luminozitate: arată bara de luminozitate din stânga; atingerea ☀ de la capătul ei redă luminozitatea automată (☀ devine galben, un mesaj o confirmă).
 - Mai multe localități: fiecare localitate din listă are ecranul ei principal; glisarea stânga-dreapta pe vremea de acum trece la următoarea, în ordinea din listă.
 - Numele butoanelor: un buton rotund care rămâne pe ecran după atingere își arată numele într-o bulă mică, cam 1,5 secunde.
-LOCALITĂȚI
+@city LOCALITĂȚI
 - Casetele localităților: pe tabletă și în peisaj au lățimea textului și stau pe rânduri și coloane; în portret pe telefon, un nume prea lung se scrie cu litere mai mici; în peisaj căutarea are mărimea din portret.
 - Căutare pe hartă: lupa deschide harta cu căutarea jos; atingerea unui loc sau a numelui unei localități arată temperatura, Detalii (zilele următoare) și Adaugă. Harta e simplă și luminoasă, cu numele localităților scrise mare (și pe harta parcelelor). Alte localități apar doar dacă încep ca numele scris (minim 6 litere sau 60% din el).
 - Lista de localități: butonul de localitate deschide lista, pe culoarea temei; Selectează șterge una sau mai multe (ultima rămâne), iar semnul ⌃⌄ ținut apăsat și tras în sus sau în jos schimbă ordinea; fiecare localitate își păstrează vremea salvată.
-NOTIFICĂRI
+@bell NOTIFICĂRI
 - Canale separate: avertizări meteo, ploaie și ninsoare, cutremure, parcele și actualizări au fiecare canalul lor în setările telefonului; poți opri unul și le păstrezi pe celelalte.
 - Cutremure: verificate la 10 minute, și noaptea cu ecranul stins; o magnitudine revizuită actualizează notificarea, iar atingerea ei deschide harta.
 - Rezumat de dimineață: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă). Se poate opri din setările de notificări ale telefonului.
 - Versiune nouă: cu Notificări pornite, aplicația verifică pe GitHub zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile, și anunță o versiune nouă în notificările Android; atingerea deschide Verifică actualizări.
-PARCELE
+@parcel PARCELE
 - Bule în Statistici: atingerea unei ore din fereastra de stropit, a unei zile din grafice sau a unui rând de sol deschide o bulă cu explicația; fereastra de stropit se mișcă singură.
 - Coordonatele parcelei: la editare, coordonatele GPS ale fiecărui punct se pot scrie, iar dedesubt vederea din satelit arată parcela.
 - Coș de gunoi: o parcelă ștearsă trece în coșul cu ↺ de lângă butonul GPS (bulina roșie le numără) și se păstrează 15 zile; butonul rotund o restaurează (dacă o parcelă salvată are același nume: nume nou sau înlocuire).
@@ -52,7 +57,7 @@ PARCELE
 - Statistici: pentru fiecare parcelă, Acțiunea zilei și 4 file: Operațional (fereastra de stropit oră cu oră, uscare picături (ΔT), vânt, frunză udă), Apă & Sol (ploaie, evaporare, sol la 6 și 18 cm), Sezon (grade-zile față de anul trecut, faza estimată) și Riscuri 72 h (boli fungice, brumă, arșiță, vânt și grindină); salvare PDF sau CSV.
 - Status operațional: sus, cultura și data semănatului; cu o cultură, verdictul ține cont și de uscarea picăturilor (ΔT) și de boala ei.
 - Straturi meteo: pe harta parcelelor, caseta de sub ＋ și − se deschide cu Satelit, Hartă, Nori, Temperaturi (culori) și Ploi (mm pe oră), apoi se strânge la ce ai ales; un singur strat odată, cu numele, ora și legenda deasupra casetelor; Ploi se activează doar când plouă acum sau în următoarele 2 ore (în locul radarului).
-SETĂRI
+@gear SETĂRI
 - Ajutor: textele lungi sunt împărțite în subfuncții cu iconul lor sau arată 2 rânduri și Arată tot ▾; în peisaj pe 2 coloane, iar atingerea butonului unei secțiuni îi face conturul să clipească de două ori.
 - Export / Import: comutatoare pentru ce intră în fișier (și culturile și datele de cultivare, notificările parcelelor, coșul de parcele, notificările, harta, widget-urile, istoricul cutremurelor, jurnalul); la Export și Import localitățile și parcelele se bifează pe rând; butonul Aa schimbă mărimea textului.
 - Fereastra Setări: ⚙︎ deschide setările pe secțiuni; un comutator pornește sau oprește o funcție pe loc. Se închide cu X sau cu o atingere în afara ei. În peisaj se deschide la stânga, pe 2 coloane, cu titlul pe un rând: tragi bara de pe marginea dreaptă spre stânga pentru o coloană, spre dreapta pentru două; butonul de lângă X readuce 2 coloanele. Afișaj e la sfârșit. Sistem & Suport arată numele 3 secunde, apoi doar butoanele; pe telefon în peisaj e o casetă plutitoare jos care se strânge în ⋯ (mânerul ei o lărgește), pe tabletă un singur rând.
@@ -64,26 +69,27 @@ SETĂRI
 - Teme: 6 teme cu fundalul, casetele și culoarea lor (Grafit, Bujor, Miere, Pădure, Ocean, Lavandă), fiecare luminoasă și întunecată; bulinele din ⚙︎ › Temă au culoarea temei.
 - Tutorial: în caseta Alerte: un tutorial scurt al fiecărei zone din ecrane. În curând (deocamdată gri).
 - Înainte să începi: la prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând.
-WIDGET-URI
+@widget WIDGET-URI
 - Atingerea widget-ului: în setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola.
 - Decor după vreme: pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului.
 - Tema aplicației: ține apăsat pe widget › Setări sau ⚙︎ › Widget-uri: localitatea, fundalul, culorile (după vreme, ale telefonului, tema aplicației sau închis).
 
 Versiunea 1.4 (v.1.400 – v.1.520)
-ACTUALIZĂRI
+» Pagina Parcele, ecranul principal pe secțiuni, setări noi și teme de iconuri.
+@update ACTUALIZĂRI
 - Actualizări: aplicația nu mai caută singură actualizări, doar când apeși ⚙︎ › Verifică actualizări; versiunea nouă se descarcă în browser, iar tu o instalezi din fișierul descărcat.
-ECRAN PRINCIPAL
+@layers ECRAN PRINCIPAL
 - Busola mare: atingerea unei localități din listă îi arată semnul pe busolă; localitățile din aceeași direcție nu se mai suprapun.
 - Ecran principal: pagina se derulează sus-jos sub sticla de sus, pe secțiuni (Următoarele ore, Prognoza pe cinci zile, Detalii meteo); butoanele și bateria plutesc jos.
 - Prognoza pe cinci zile: zilele 3–5 trec singure la 3 secunde, până la prima atingere.
-MOD FERMIER
+@farm MOD FERMIER
 - Butonul fermier: butonul cu frunză de lângă butoane oprește modul fermier; altă localitate păstrează modul fermier.
 - Status operațional: pe ecranul parcelei, doar când e nevoie, verdictul pentru stropit, motivul și riscurile următoarelor 24 de ore.
 - Tab-uri: localitatea și parcelele în tab-uri sub nume (în peisaj, jos); ecranul parcelei pe secțiunile 1–4.
-NOTIFICĂRI
+@bell NOTIFICĂRI
 - Cutremure: notificări doar pentru cutremurele aflate la cel mult 300 km de locul tău; se pornesc sau se opresc din ⚙︎.
 - Tornade (SUA): notificările de tornadă pentru localitatea ta se pornesc sau se opresc din ⚙︎.
-PARCELE
+@parcel PARCELE
 - Acele de pe hartă: atingerea unui ac mărește harta pe parcelă și îi arată numele; a doua atingere arată punctele ei.
 - Colțurile parcelei: în vederea din satelit cele 4 colțuri se găsesc din imagine și se mută cu degetul; atingerea casetei mărește harta pe parcelă și arată colțurile, Statistică deschide statistica ei.
 - Coș de gunoi: o parcelă ștearsă trece în coșul de sub butonul GPS pentru 15 zile și se poate restaura de acolo.
@@ -91,14 +97,15 @@ PARCELE
 - Parcelă nouă: acul pornește din mijlocul hărții pe care o vezi; butonul GPS îl mută unde ești.
 - Punctele parcelei: + Punct adaugă până la 3 puncte în plus (cel mult 7), Cerc le așază la distanțe egale pe un cerc, apăsarea lungă pe un punct îl șterge.
 - Vederile hărții: butoanele rotunde de sub ＋/− schimbă între satelit și hartă și arată radarul de ploaie din ultimele 2 ore.
-SETĂRI
+@gear SETĂRI
 - Limbă afișaj: butoane în ⚙︎, câte 2 pe rând: engleza și limbile țării (în SUA engleza și spaniola); în România „Alte limbi (minorități)” le arată pe celelalte.
 - Setări: meniul ⚙︎ e acum o fereastră cu secțiuni, comutatoare, temele pe culori și bara Sistem & Suport; reîmprospătarea se face trăgând ecranul în jos sau atingând „actualizat”.
 - Temă icon: 6 teme de iconuri (Clasic, Lucios, Plat, Realist, Atmosferic, Contur), alese din ⚙︎ cu buline colorate; în aplicație și pe widget-uri.
-- Îmbunătățirea designului și rezolvarea bug-urilor raportate.
+= Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 Versiunea 1.3 (v.1.300 – v.1.352)
-ECRAN PRINCIPAL
+» Busola mare, casetele cu explicații și widget-ul 4x2 · listă.
+@layers ECRAN PRINCIPAL
 - Avertizări: atingerea unei casete de cod sau de informare arată sus valorile din prognoză (rafale, cantități, temperaturi), apoi intervalul și explicațiile.
 - Busola mare: atingerea casetei Busolă arată busola, coordonatele GPS și cele mai apropiate 3 localități colorate; Partajare trimite coordonatele.
 - Busola mare: localitatea în care ești apare prima (gri); Partajare trimite și o imagine a ferestrei, localitățile apropiate cu distanțele, bateria, temperaturile (aer, sol, la înălțimea telefonului) și vântul.
@@ -107,37 +114,39 @@ ECRAN PRINCIPAL
 - Iconurile vremii: în culorile temei; toate se mișcă 3 secunde, și după fiecare reîmprospătare, și pe widget-uri.
 - Localizare: în altă țară sau alt stat din SUA, localitățile mici se descarcă o singură dată, prima dată când ești acolo cu internet, pentru busolă și lista localităților.
 - Localizare: satele prin care treci intră în lista județului (7 zile, sau mereu dacă treci des pe acolo); busola arată și satele.
-WIDGET-URI
+@widget WIDGET-URI
 - Widget-ul 4x2 · listă: temperatura mare și următoarele 4 zile (câte un icon) sau ore, la alegere în setări; localitatea cu semnul de localitate al busolei.
 - Widget-uri: liniile colorate ale codurilor pe toate widget-urile, fără textul AVERTIZARE; fără coduri, o linie albastră cu prima informare încă valabilă (ex. Brumă).
 
 Versiunea 1.2 (v.1.200 – v.1.292)
-ACTUALIZĂRI
+» Actualizări din trei surse, Mod Fermier extins, notificări noi și 6 teme de culoare.
+@update ACTUALIZĂRI
 - Actualizări din trei surse: GitHub, un al doilea server GitHub și Google Drive.
 - Actualizări: verifică întâi conexiunea, o versiune deja descărcată se instalează direct, până la 5 încercări când GitHub nu răspunde, iar motivul e afișat.
 - Înainte de actualizare, verificarea permisiunii de instalare și nota Auto Blocker (Samsung) cu buton spre setări.
-ECRAN PRINCIPAL
+@layers ECRAN PRINCIPAL
 - Banda camerei: în portret, ceasul, conexiunea și data stau lângă cameră (Android 9+).
 - Casete INFORMARE în Europa: brumă, îngheț, ceață, polei, vânt tare.
 - Graficul de precipitații și casetele de 4 ore: atingerea arată probabilitatea și cantitatea pentru fiecare oră, apoi explică graficul.
 - Iconul de conexiune lângă ceas: Wi-Fi sau date mobile, cu puterea semnalului și tipul (Wi-Fi 6, 5G…), sau fără internet.
 - Iconurile vremii: în culorile temei; cel mare și cele ale zilelor se mișcă 3 secunde, și după fiecare reîmprospătare.
 - Precipitații 12 ore: când plouă sau ninge doar o parte din timp, casete de 4 ore (Ploi sau Ninsori, cu intervalul orar) în locul graficului.
-MOD FERMIER
+@farm MOD FERMIER
 - În SUA, în Mod Fermier: casetele NWS, Secetă, Incendiu, Grindină.
 - Mod Fermier: casete noi după Apa în sol: Stropit, Bilanț apă, Furtuni, Grade-zile, 16 zile.
-NOTIFICĂRI
+@bell NOTIFICĂRI
 - La schimbarea localității, notificările vechii localități se șterg.
 - Notificare INFORMARE separată și pentru localitate.
 - Notificări ca în aplicația Vreme a telefonului („Loc | Ploaie”): ploaie sau ninsoare în următoarea oră și, după ora 20, pentru mâine, pentru localitate și parcele; fără notificare când Open-Meteo răspunde din nou.
 - Notificări INFORMARE separate pentru fiecare parcelă: brumă, îngheț, ceață, polei, rafale puternice.
-PARCELE
+@parcel PARCELE
 - Notificări pentru parcele, alese din butonul clopoțel de pe hartă: ploaie, vânt, ninsoare, secetă.
-TEME
+@palette TEME
 - 6 teme de culoare (Monocrom, Salvie, Lavandă, Cer, Piersică, Trandafir), fiecare luminoasă și întunecată: ⚙︎ › Temă.
-- Îmbunătățirea designului și rezolvarea bug-urilor raportate.
+= Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 Versiunea 1.1 (v.1.100 – v.1.191)
+» Toate limbile UE, cutremure, notificări, parcele și Statele Unite.
 - Toate limbile oficiale ale UE și ucraineana.
 - Pagina Cutremure.
 - Notificări cu acordul tău: ploaie sau ninsoare, avertizări, cutremure.
@@ -150,9 +159,10 @@ Versiunea 1.1 (v.1.100 – v.1.191)
 - Alte limbi: limbile minorităților din România.
 - Parcele: harta cu toate parcelele, butonul GPS (punctul albastru) și „Salvare loc. GPS”.
 - Mod Fermier: ecranele principale glisează cu degetul.
-- Îmbunătățirea designului și rezolvarea bug-urilor raportate.
+= Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 Versiunea 1.0 (v.1.000 – v.1.093)
+» Prima versiune: vremea, avertizările și widget-urile Meteo Alarm Kindle, pe telefon.
 - Făcută din Meteo Alarm Kindle: ecranul lui adus pe telefoanele și tabletele Android.
 - Vremea de acum, următoarele ore, precipitațiile pe 12 ore și 5 zile.
 - Casete: Soare / Lună, UV, Polen, Umiditate, Calitatea aerului, Presiune, Vânt, Vizibilitate, Busolă, Cutremur.
@@ -163,4 +173,4 @@ Versiunea 1.0 (v.1.000 – v.1.093)
 - Widget-uri 2x2, 4x1, 4x2, cu setări.
 - Reîmprospătare automată; prognoză de rezervă MET Norway.
 - Actualizări din aplicație, Ajutor, Jurnal.
-- Îmbunătățirea designului și rezolvarea bug-urilor raportate.
+= Îmbunătățirea designului și rezolvarea bug-urilor raportate.

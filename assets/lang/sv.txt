@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Lagrets tid
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Svävar över sidan till höger: stående under raden med orter, bredvid varningarna; liggande under klockan.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Under uppdatering snurrar pilen, även som en liten cirkel; sedan visas tiden i 4 sekunder och den fälls ihop till ⟳. Ett tryck uppdaterar.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Stående står varningsrutorna på sidan ovanför temperaturen och rullar upp med den.
+Search in Help	Sök i Hjälp
+Nothing found	Inget hittades
+Next	Nästa
+Permissions	Behörigheter
+Location, notifications, run in the background	Plats, aviseringar, körning i bakgrunden
+Update from the app	Uppdatering från appen
+Installs the new version itself, without Downloads	Installerar den nya versionen själv, utan Nedladdningar
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Aviseringar › Behörigheter öppnar den här sidan när som helst.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Tryck på Installera: appen startar installationen; bekräfta den. Första gången ber telefonen dig tillåta installationer från Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Tillåt Meteo Alarm att installera appar: slå på reglaget på nästa sida, kom tillbaka och tryck på Installera.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Ett alternativ i ⚙︎ › Varningar och beteende: efter kontrollen startar Installera själv installationen, utan Nedladdningar; du bekräftar den bara. Första gången ber telefonen dig tillåta installationer från Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	En sektion i taget: en knapp högst upp öppnar den och förblir färgad. Sök: skriv 2 bokstäver eller fler; sektionen med texten öppnas, texten markeras mitt på skärmen och › går till nästa.
+Towns in ⚙︎	Orter ⚙︎

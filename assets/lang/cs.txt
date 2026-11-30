@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Čas vrstvy
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Plave nad stránkou vpravo: na výšku pod řádkem míst, vedle výstrah; na šířku pod hodinami.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Při aktualizaci se jeho šipka točí, i jako malé kolečko; pak se na 4 sekundy ukáže čas a složí se do ⟳. Klepnutí aktualizuje.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Na výšku jsou okénka výstrah na stránce nad teplotou a posouvají se nahoru s ní.
+Search in Help	Hledat v nápovědě
+Nothing found	Nic nenalezeno
+Next	Další
+Permissions	Oprávnění
+Location, notifications, run in the background	Poloha, oznámení, běh na pozadí
+Update from the app	Aktualizace z aplikace
+Installs the new version itself, without Downloads	Nainstaluje novou verzi sama, bez Stažených souborů
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Oznámení › Oprávnění otevře tuto stránku kdykoli.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Klepni na Instalovat: aplikace spustí instalaci; potvrď ji. Poprvé tě telefon požádá, abys povolil instalace z Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Povol Meteo Alarm instalovat aplikace: na další stránce zapni přepínač, vrať se a klepni na Instalovat.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Možnost v ⚙︎ › Upozornění a chování: po kontrole Instalovat spustí instalaci sám, bez Stažených souborů; ty ji jen potvrdíš. Poprvé tě telefon požádá, abys povolil instalace z Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Jedna sekce najednou: tlačítko nahoře ji otevře a zůstane barevné. Hledání: napiš 2 a více písmen; otevře se sekce s textem, text je označen uprostřed obrazovky a › přejde na další.
+Towns in ⚙︎	Obce ⚙︎

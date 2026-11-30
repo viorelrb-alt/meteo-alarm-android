@@ -1,11 +1,15 @@
-Nuværende version: v.2.242 · 30.11.2026
-» Din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+Nuværende version: v.2.250 · 30.11.2026
+» Hjælp med søgning, opdatering fra appen; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+@help HJÆLP
+- Én sektion ad gangen, med søgning; fundet vises midt på skærmen.
 @map VEJRKORT
 - Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.
 - Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
 @bell NOTIFIKATIONER
 - Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
+- ⚙︎ › Notifikationer › Tilladelser åbner siden med tilladelser.
 @update OPDATERINGER
+- Mulighed: Opdatering fra appen, installerer uden Overførsler.
 - Den nye version havner i Downloads og kontrolleres før installation.
 - Du kan springe en version over.
 @widget WIDGETS
@@ -16,11 +20,12 @@ Nuværende version: v.2.242 · 30.11.2026
 = Visningssprog: i ⚙︎ engelsk og landets sprog; Andre sprog: landets øvrige sprog, de store EU-sprog, rumænsk og telefonens (i USA kun engelsk og spansk).
 
 Version 2 (v.2.000 – v.2.241)
-BYER
+» Landmandstilstand med marker og statistik, vejrkort, flere byer, jordskælv og nye temaer.
+@city BYER
 - Bykort: på en tablet og i liggende er de lige så brede som deres tekst og står i rækker og kolonner; i portræt på en telefon får et for langt navn mindre bogstaver; i liggende beholder søgningen sin portrætstørrelse.
 - Byliste: knappen Byer åbner listen i temaets farve; Vælg sletter én eller flere (den sidste bliver), og tegnet ⌃⌄ holdt og trukket op eller ned ændrer rækkefølgen; hver by beholder sit gemte vejr.
 - Søgning på kortet: luppen åbner kortet med søgningen nederst; et tryk på et sted eller på en bys navn viser dens temperatur, Detaljer (de næste dage) og Tilføj. Kortet er enkelt og lyst, med byernes navne skrevet stort (også på markernes kort). Andre byer vises kun, når de begynder som det indtastede navn (mindst 6 bogstaver eller 60 % af det).
-HOVEDSKÆRM
+@layers HOVEDSKÆRM
 - Bedste timer udendørs: I nedbørsdiagrammets boble: de to timer i dagslys med mindst regn og vind og den mildeste temperatur.
 - Biometeo: i trykboksen en note, når trykket ændrer sig hurtigt (3 hPa eller mere) eller i morgen er 8° koldere eller varmere; kun vejledende.
 - Flere byer: hver by på listen har sin egen hovedskærm; et stryg til venstre eller højre over vejret nu går til den næste, i listens rækkefølge.
@@ -33,7 +38,7 @@ HOVEDSKÆRM
 - Lysstyrke: viser lysstyrkebjælken til venstre; et tryk på ☀ i dens ende giver skærmen den automatiske lysstyrke igen (☀ bliver gul, en besked bekræfter det).
 - Nederste knapper: deres navne vises under dem i 3 sekunder, når skærmen åbner, derefter kun knapperne; træk kapslen op for at se dem igen. Knappen der er tændt ser trykket ned ud, med en ring.
 - Vejrkort: nederst på hovedskærmen (på tværs på arket med boksene): OpenStreetMap i gadeniveau om det præcise sted for skærmens by (GPS for den første) eller, på en marks skærm, marken med dens omrids; laget gennemsigtigt. Kortet står stille; data: Open-Meteo. Skyer, Temperaturer og Regn (Sne, når det sner), én ad gangen; et tryk på den, der er slået til, slår den fra. Regn er grå, når det ikke regner i nærheden nu eller de næste 2 timer; en etiket siger det. Den blå prik er telefonen, med cirklen for dens nøjagtighed (og dens alder, hvis den er ældre end 10 minutter). På den fundne by er kortet centreret på den; den runde knap centrerer det på dig eller tilbage på byen. Lagets tidspunkt og intervallet på kortet, markeret med en ramme på farvebjælken. ▶ afspiller timerne (6 før og 6 efter nu) én ad gangen; et tryk på en time viser den.
-INDSTILLINGER
+@gear INDSTILLINGER
 - Avancerede funktioner: kortet under Byer: Landmandstilstand og siden Jordskælv.
 - Byer: det første kort i ⚙︎ (i landmandstilstand: Byer & Marker, med markerne i). Én række med den viste by; ▾ åbner de andre byer med hovedskærm. At fjerne en stjerne sletter byen og dens skærm (så længe 2 eller flere er tilbage; den sidste er grå og bliver). Rækken Byer ovenover åbner listen; på dens kort søger Region ▾ i én region.
 - Eksport / Import: kontakter for, hvad der kommer i filen (også afgrøder og dyrkningsdata, markernes notifikationer, markernes papirkurv, notifikationer, kort, widgets, jordskælvshistorik, log); ved Eksport og Import afkrydses byer og marker én ad gangen; knappen Aa ændrer tekststørrelsen.
@@ -44,7 +49,7 @@ INDSTILLINGER
 - Siden Jordskælv: åbner straks med de senest gemte lister på telefonen og opdaterer dem i baggrunden.
 - Temaer: 6 temaer med egen baggrund, egne kort og egen farve (Grafit, Pæon, Honning, Skov, Ocean, Lavendel), hver lys og mørk; prikkerne i ⚙︎ › Tema har temaets farve.
 - Vinduet Indstillinger: ⚙︎ åbner indstillingerne i afsnit; en kontakt slår en funktion til eller fra med det samme. Den lukkes med X eller et tryk udenfor. På tværs åbner den til venstre i 2 kolonner, titlen på én linje: træk bjælken i højre kant mod venstre for én kolonne, mod højre for to; knappen ved X giver 2 kolonner igen. Visning er sidst. System & Support viser navnene i 3 sekunder, derefter kun knapperne; på en telefon på tværs er det en svævende boks nederst, der foldes til ⋯ (håndtaget gør den bredere), på en tablet én linje.
-MARKER
+@parcel MARKER
 - Bobler i Statistik: et tryk på en time i sprøjtevinduet, en dag i graferne eller en jordrække åbner en boble med forklaring; sprøjtevinduet bevæger sig af sig selv.
 - Driftsstatus: øverst afgrøden og sådatoen; med en afgrøde tager dommen også hensyn til dråbetørring (ΔT) og dens sygdom.
 - Historik og prognose: træk indikatoren til en tidligere dag; dens værdier vises i en boks under grafen, og efter 10 s vender den tilbage til i dag.
@@ -55,34 +60,35 @@ MARKER
 - Statistik: for hver mark Dagens handling og 4 faner: Drift (sprøjtevinduet time for time, dråbetørring (ΔT), vind, våde blade), Vand & jord (regn, fordampning, jord i 6 og 18 cm), Sæson (graddage mod sidste år, anslået stadie) og Risici 72 t (svampesygdomme, jordfrost, varme, vind og hagl); gemmes som PDF eller CSV.
 - Vejrlag: på markernes kort åbner boksen under ＋ og − med Satellit, Kort, Skyer, Temperaturer (farver) og Regn (mm i timen) og folder sig derefter sammen til dit valg; ét lag ad gangen, med navn, tid og forklaring over kortene; Regn tænder kun, når det regner nu eller de næste 2 timer (i stedet for radaren).
 - Øjet øverst til højre på hvert kort åbner parcellens hovedskærm. Et tryk et andet sted på kortet zoomer kortet ind på parcellen og viser dens punkter.
-NOTIFIKATIONER
+@bell NOTIFIKATIONER
 - Egne kanaler: vejrvarsler, regn og sne, jordskælv, marker og opdateringer har hver deres kanal i telefonens indstillinger; du kan slå én fra og beholde de andre.
 - Jordskælv: tjekket hvert 10. minut, også om natten med skærmen slukket; en revideret magnitude opdaterer meddelelsen, og et tryk på den åbner kortet.
 - Morgenoversigt: én gang om morgenen (6–10) en stille besked med dagens høj- og lavtemperatur, regn, de bedste timer udendørs og, når trykket eller temperaturen ændrer sig hurtigt, en biometeo-note (kun vejledende). Den kan slås fra i telefonens notifikationsindstillinger.
 - Ny version: med notifikationer slået til tjekker appen GitHub hver dag i 2 uger efter en opdatering, derefter en gang hver 7. dag, og melder en ny version i Androids notifikationer; et tryk åbner Søg efter opdateringer.
-OPDATERINGER
+@update OPDATERINGER
 - Boksen Ny version: en kort boks øverst i ⚙︎, når der findes en ny version; et tryk på den starter downloadet.
 - Designforbedringer og rettelser af indrapporterede fejl.
 - Søg efter opdateringer, eller boksen øverst i ⚙︎, når en ny version er fundet. Download: telefonen henter den til Overførsler, og appen tjekker den; Installer åbner Overførsler, hvor du trykker på filen. Spring denne version over: den annonceres ikke længere. Appen tjekker den hentede fil: denne app, en nyere version, samme signatur; ellers sletter den filen. På Samsung minder den dig om at slå Auto Blocker fra; Sikkerhed åbner dens side.
-WIDGETS
+@widget WIDGETS
 - Appens tema: hold på widgetten › Indstillinger, eller ⚙︎ › Widgets: by, baggrund, farver (efter vejret, telefonens, appens tema eller mørk).
 - Dekoration efter vejret: på widgettens baggrund, efter vejret nu: sne på kanten, istapper, tåge, rimfrost, regn, uvejr, vind, hede eller sol. Stillestående, tegnet ved hver opdatering; en kontakt i widgettens indstillinger.
 - Tryk på widgetten: I widgettens indstillinger: åbner appen, opdaterer vejret eller åbner kompasset.
 
 Version 1.4 (v.1.400 – v.1.520)
-HOVEDSKÆRM
+» Siden Marker, hovedskærmen i afsnit, nye indstillinger og ikontemaer.
+@layers HOVEDSKÆRM
 - Femdagesprognose: dag 3–5 skifter af sig selv hvert 3. sekund indtil første berøring.
 - Hovedskærm: siden ruller under glasset øverst, i afsnit (Næste timer, Femdagesprognose, Vejrdetaljer); knapperne og batteriet svæver nederst.
 - Stort kompas: et tryk på en by i listen viser dens mærke på kompasset; byer i samme retning overlapper ikke længere.
-INDSTILLINGER
+@gear INDSTILLINGER
 - Ikontema: 6 temaer for vejrikoner (Klassisk, Blank, Flad, Realistisk, Atmosfærisk, Kontur), vælges med farvede prikker i ⚙︎; i appen og i widgets.
 - Indstillinger: menuen ⚙︎ er nu et vindue med afsnit, kontakter, farvetemaer og bjælken System og support; opdatering sker ved at trække skærmen ned eller trykke på „opdateret“.
 - Visningssprog: knapper i ⚙︎, 2 pr. række: engelsk og landets sprog (i USA engelsk og spansk); i Rumænien viser „Andre sprog (mindretal)“ resten.
-LANDMANDSTILSTAND
+@farm LANDMANDSTILSTAND
 - Driftsstatus: på en marks skærm, kun når det er nødvendigt, dommen om sprøjtning, årsagen og risiciene for de næste 24 timer.
 - Faner: stedet og markerne i faner under navnet (liggende nederst); en marks skærm i afsnit 1–4.
 - Landmandsknap: bladknappen ved siden af knapperne slår landmandstilstanden fra; et andet sted bevarer den.
-MARKER
+@parcel MARKER
 - Kortvisninger: runde knapper under ＋/− skifter mellem satellit og kort og viser regnradaren for de sidste 2 timer.
 - Markens hjørner: i satellitvisningen findes de 4 hjørner i billedet og flyttes med fingeren; et tryk på kortet zoomer ind på marken og viser hjørnerne, Statistik åbner dens statistik.
 - Markens punkter: + Punkt tilføjer op til 3 punkter mere (højst 7), Cirkel fordeler dem jævnt på en cirkel, et langt tryk på et punkt sletter det.
@@ -90,15 +96,16 @@ MARKER
 - Ny mark: nålen starter midt på det synlige kort; GPS-knappen flytter den hen, hvor du er.
 - Papirkurv: en slettet mark havner i 15 dage i papirkurven under GPS-knappen og kan gendannes derfra.
 - Siden Marker: markernes kort (navn, koordinater, blyant, Statistik · PDF, klokke, papirkurv) svæver over kortet, i en række nederst eller en kolonne til højre; ＋, også fanen ＋, åbner boksen for en ny mark.
-NOTIFIKATIONER
+@bell NOTIFIKATIONER
 - Jordskælv: notifikationer kun for jordskælv højst 300 km fra dit sted; slås til eller fra i ⚙︎.
 - Tornadoer (USA): tornadonotifikationerne for din by slås til eller fra i ⚙︎.
-OPDATERINGER
+@update OPDATERINGER
 - Opdateringer: appen søger ikke længere selv efter opdateringer, kun når du trykker på ⚙︎ › Søg efter opdateringer; den nye version downloades i browseren, og du installerer den fra den downloadede fil.
 - Designforbedringer og rettelser af indrapporterede fejl.
 
 Version 1.3 (v.1.300 – v.1.352)
-HOVEDSKÆRM
+» Det store kompas, felter med forklaringer og widgetten 4x2 · liste.
+@layers HOVEDSKÆRM
 - Eksport / Import: flytter dine byer, favoritter, marker og indstillinger til en anden enhed via en fil (Gem, Del; Import med Tilføj eller Erstat).
 - Felter: et tryk på et felt viser værdien øverst og forklaringerne under den.
 - Placering: i et andet land eller en anden amerikansk delstat hentes de små steder én gang, første gang du er der med internet, til kompasset og listen over steder.
@@ -107,37 +114,39 @@ HOVEDSKÆRM
 - Stort kompas: et tryk på feltet Kompas viser kompasset, GPS-koordinaterne og de 3 nærmeste byer i farver; Del sender koordinaterne.
 - Varsler: et tryk på en kode- eller informationsboks viser prognosens værdier øverst (vindstød, mængder, temperaturer), derefter perioden og forklaringerne.
 - Vejrikoner: i temaets farver; alle bevæger sig i 3 sekunder, også efter hver opdatering og på widgets.
-WIDGETS
+@widget WIDGETS
 - Widget 4x2 · liste: en stor temperatur og de næste 4 dage (ét ikon hver) eller timer, valgt i indstillingerne; byen med kompassets bymærke.
 - Widgets: de farvede kodelinjer på hver widget, uden teksten VARSEL; uden koder én blå linje med den første gældende information (f.eks. Rimfrost).
 
 Version 1.2 (v.1.200 – v.1.292)
-HOVEDSKÆRM
+» Opdateringer fra tre kilder, en større landmandstilstand, nye notifikationer og 6 farvetemaer.
+@layers HOVEDSKÆRM
 - Forbindelsesikon ved uret: Wi-Fi eller mobildata med signalstyrke og type (Wi-Fi 6, 5G…), eller intet internet.
 - INFORMATION-felter i Europa: rimfrost, frost, tåge, isslag, kraftig vind.
 - Kamerabånd: i portræt står uret, forbindelsen og datoen ved siden af kameraet (Android 9+).
 - Nedbør 12 timer: når det kun regner eller sner en del af tiden, felter på 4 timer (Regn eller Sne, med tidspunkterne) i stedet for grafen.
 - Nedbørsgraf og 4-timers felter: et tryk viser hver times chance og mængde og forklarer derefter grafen.
 - Vejrikoner: i temaets farver; den store og dagenes bevæger sig i 3 sekunder, også efter hver opdatering.
-LANDMANDSTILSTAND
+@farm LANDMANDSTILSTAND
 - I USA, i landmandstilstand: felterne NWS, Tørke, Brand, Hagl.
 - Landmandstilstand: nye felter efter Vand i jorden: Sprøjtning, Vandbalance, Storme, Graddage, 16 dage.
-MARKER
+@parcel MARKER
 - Notifikationer for marker, valgt med klokkeknappen på kortet: regn, vind, sne, tørke.
-NOTIFIKATIONER
+@bell NOTIFIKATIONER
 - En separat INFORMATION-notifikation også for byen.
 - Når du skifter by, fjernes den gamle bys notifikationer.
 - Notifikationer som telefonens Vejr-app (”Sted | Regn”): regn eller sne inden for en time og efter kl. 20 for i morgen, for byen og markerne; ingen besked, når Open-Meteo svarer igen.
 - Separate INFORMATION-notifikationer for hver mark: rimfrost, frost, tåge, isslag, kraftige vindstød.
-OPDATERINGER
+@update OPDATERINGER
 - Før en opdatering tjek af installationstilladelsen og note om Auto Blocker (Samsung) med knap til indstillingerne.
 - Opdateringer fra tre kilder: GitHub, en anden GitHub-server og Google Drive.
 - Opdateringer: forbindelsen tjekkes først, en allerede hentet version installeres straks, op til 5 forsøg, når GitHub ikke svarer, og årsagen vises.
-TEMAER
+@palette TEMAER
 - 6 farvetemaer (Monokrom, Salvie, Lavendel, Himmel, Fersken, Rose), hvert lyst og mørkt: ⚙︎ › Tema.
 - Designforbedringer og rettelser af indrapporterede fejl.
 
 Version 1.1 (v.1.100 – v.1.191)
+» Alle EU-sprog, jordskælv, notifikationer, marker og USA.
 - Alle EU's officielle sprog og ukrainsk.
 - Siden Jordskælv.
 - Notifikationer med dit samtykke: regn eller sne, varsler, jordskælv.
@@ -153,6 +162,7 @@ Version 1.1 (v.1.100 – v.1.191)
 - Designforbedringer og rettelser af indrapporterede fejl.
 
 Version 1.0 (v.1.000 – v.1.093)
+» Den første version: vejret, varslerne og widgets fra Meteo Alarm Kindle på telefonen.
 - Lavet ud fra Meteo Alarm Kindle: dens skærm bragt til Android-telefoner og -tablets.
 - Vejret nu, de næste timer, nedbør for 12 timer og 5 dage.
 - Felter: Sol / Måne, UV, Pollen, Luftfugtighed, Luftkvalitet, Lufttryk, Vind, Sigtbarhed, Kompas, Jordskælv.

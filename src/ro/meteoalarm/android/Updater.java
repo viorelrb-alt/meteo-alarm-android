@@ -540,6 +540,12 @@ final class Updater {
 			else if (!a.getPackageName().equals(got.packageName)) bad = "alt pachet (" + got.packageName + ")";
 			else if (got.versionCode <= installedCode()) bad = "versionCode " + got.versionCode + " nu e mai nou decât " + installedCode();
 			else if (got.signatures == null || mine.signatures == null || got.signatures.length == 0 || !got.signatures[0].equals(mine.signatures[0])) bad = "semnătura diferă de cea a aplicației instalate";
+			// v2.250 (Viorel 30.11): kept for the install from the app (option in ⚙︎)
+			if (bad == null && direct(a)) {
+				File keep = ApkProvider.file(a);
+				keep.delete();
+				if (!tmp.renameTo(keep)) bad = "nu s-a putut păstra pentru instalare";
+			}
 		} catch (Exception e) {
 			bad = "nu s-a putut citi (" + e.getClass().getSimpleName() + ")";
 		} finally {
@@ -553,12 +559,15 @@ final class Updater {
 		}
 		Log.i(a, "UPDATE", "v" + r.version + " descărcată și verificată (pachet, versionCode, semnătură)");
 		tried(r);
+		final boolean dir = direct(a);
 		final String msg = Tr.t("Downloaded and checked: it is this app, newer and signed by the same author.", "Descărcată și verificată: e această aplicație, mai nouă și semnată de același autor.") + "\n\n"
-				+ Tr.t("Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.", "Apasă Instalează: se deschid Descărcările; atinge fișierul și confirmă. Prima dată, telefonul îți cere să permiți instalarea din acea aplicație.")
+				+ (dir ? Tr.t("Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.", "Apasă Instalează: aplicația pornește instalarea; confirm-o. Prima dată, telefonul îți cere să permiți instalarea din Meteo Alarm.")
+						: Tr.t("Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.", "Apasă Instalează: se deschid Descărcările; atinge fișierul și confirmă. Prima dată, telefonul îți cere să permiți instalarea din acea aplicație."))
 				+ (autoBlockerPhone() ? "\n\n" + autoBlocker() : "");
 		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + r.version, msg, Tr.t("Install", "Instalează"), new Runnable() {
 			public void run() {
-				openDownloads();
+				if (dir) installDirect(r.version);
+				else openDownloads();
 			}
 		}, Tr.t("Not now", "Nu acum"));
 		if (autoBlockerPhone()) sheet.setLeft(Tr.t("Security", "Securitate"), new Runnable() {
@@ -566,6 +575,58 @@ final class Updater {
 				openAutoBlocker(a);
 			}
 		});
+	}
+
+	/** v2.250 (Viorel 30.11): the option ⚙︎ › Update from the app: the app starts the install itself. */
+	static boolean direct(Context c) {
+		return c.getSharedPreferences("settings", Context.MODE_PRIVATE).getBoolean("updDirect", false);
+	}
+
+	/** Android 8+: the user has allowed this app to install apps (by reflection: compiled against API 23). */
+	private boolean mayInstall() {
+		if (android.os.Build.VERSION.SDK_INT < 26) return true;
+		try {
+			return (Boolean) android.content.pm.PackageManager.class.getMethod("canRequestPackageInstalls").invoke(a.getPackageManager());
+		} catch (Exception e) {
+			return true;
+		}
+	}
+
+	/** v2.250: the kept APK to the system installer; first, if needed, the page where installs from Meteo Alarm are allowed. */
+	private void installDirect(final String v) {
+		File f = ApkProvider.file(a);
+		if (!f.exists() || f.length() == 0) {
+			Log.e(a, "UPDATE", "instalare din aplicație: fișierul păstrat lipsește; Descărcările");
+			openDownloads();
+			return;
+		}
+		if (!mayInstall()) {
+			Log.i(a, "UPDATE", "instalare din aplicație: trebuie permisă instalarea din Meteo Alarm");
+			sheet.show("v" + v, Tr.t("Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.", "Permite aplicației Meteo Alarm să instaleze aplicații: pornește comutatorul pe pagina următoare, revino și apasă Instalează."),
+					Tr.t("Open settings", "Deschide setările"), new Runnable() {
+						public void run() {
+							Intent i = new Intent("android.settings.MANAGE_UNKNOWN_APP_SOURCES", android.net.Uri.parse("package:" + a.getPackageName()));
+							if (!open(a, i, "instalare din surse necunoscute")) open(a, new Intent(android.provider.Settings.ACTION_SECURITY_SETTINGS), "securitate");
+						}
+					}, Tr.t("Not now", "Nu acum"));
+			sheet.setLeft(Tr.t("Install", "Instalează"), new Runnable() {
+				public void run() {
+					installDirect(v);
+				}
+			});
+			return;
+		}
+		try {
+			Intent i = new Intent(Intent.ACTION_VIEW);
+			i.setDataAndType(ApkProvider.uri(), "application/vnd.android.package-archive");
+			i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+			a.startActivity(i);
+			sheet.hide();
+			Log.i(a, "UPDATE", "instalare din aplicație: v" + v + " dată instalatorului sistemului");
+		} catch (Exception e) {
+			Log.e(a, "UPDATE", "instalatorul nu s-a deschis (" + e + "); Descărcările");
+			openDownloads();
+		}
 	}
 
 	/** v2.240: the phone's Downloads (the user installs the file from there). */
