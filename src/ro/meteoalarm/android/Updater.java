@@ -99,8 +99,8 @@ final class Updater {
 	 * time while refused. Without it nothing is checked or downloaded. THEN runs after "I agree".
 	 */
 	private void askConsent(final Runnable then) {
-		String msg = Tr.t("Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, opens the download in the browser. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.",
-				"Meteo Alarm nu vine din Google Play. Versiunile noi sunt publicate pe GitHub (github.com/viorelrb-alt/meteo-alarm-android). Aplicația caută o versiune nouă doar când alegi Verifică actualizări; arată ce e nou și, când apeși Descarcă, deschide descărcarea în browser. O instalezi tu din fișierul descărcat.\n\nEști de acord ca aplicația să verifice actualizările pe GitHub? Fără acordul tău nu verifică nimic; îți poți da acordul mai târziu din ⚙︎ › Verifică actualizări.");
+		String msg = Tr.t("Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.",
+				"Meteo Alarm nu vine din Google Play. Versiunile noi sunt publicate pe GitHub (github.com/viorelrb-alt/meteo-alarm-android). Aplicația caută o versiune nouă doar când alegi Verifică actualizări; arată ce e nou și, când apeși Descarcă, telefonul o descarcă în Descărcări, iar aplicația o verifică. O instalezi tu din fișierul descărcat.\n\nEști de acord ca aplicația să verifice actualizările pe GitHub? Fără acordul tău nu verifică nimic; îți poți da acordul mai târziu din ⚙︎ › Verifică actualizări.");
 		Log.i(a, "UPDATE", "informare actualizare din GitHub afișată");
 		sheet.show(Tr.t("Updates from GitHub", "Actualizări din GitHub"), msg, Tr.t("I agree", "Sunt de acord"), new Runnable() {
 			public void run() {
@@ -229,7 +229,7 @@ final class Updater {
 				return;
 			}
 			remember(ctx, r, cur);
-			if (!notify || r.version.equals(p.getString("updNotified", ""))) return;
+			if (!notify || r.version.equals(p.getString("updNotified", "")) || r.version.equals(p.getString("updSkip", ""))) return;
 			p.edit().putString("updNotified", r.version).apply();
 			Log.i(ctx, "UPDATE", "verificare săptămânală: versiune nouă " + Release.display(r.version) + ", notificare");
 			Notifier.update(ctx, Tr.t("New version: ", "Versiune nouă: ") + Release.display(r.version),
@@ -248,7 +248,7 @@ final class Updater {
 	String pending() {
 		SharedPreferences p = prefs();
 		String v = p.getString("updAvail", "");
-		return v.length() > 0 && installed().equals(p.getString("updFor", "")) ? v : null;
+		return v.length() > 0 && installed().equals(p.getString("updFor", "")) && !v.equals(p.getString("updSkip", "")) ? v : null;
 	}
 
 	/** v2.152 (Viorel): the box in ⚙︎: the download starts at once. */
@@ -264,7 +264,7 @@ final class Updater {
 			if (afterDownload()) return;
 		}
 		Log.i(a, "UPDATE", "caseta din ⚙︎: descarc v" + r.version);
-		browse(r);
+		download(r);
 	}
 
 	/** The names of the sources, for the log. */
@@ -362,6 +362,8 @@ final class Updater {
 			if (manual) sheet.show(t, (Tr.t("You have the latest version, v", "Ai ultima versiune, v")) + cur + ".", null, null, Tr.t("Close", "Închide"));
 			return;
 		}
+		// v2.240 (inventar §7): a skipped version is said only when asked for.
+		if (!manual && r.version.equals(prefs().getString("updSkip", ""))) return;
 		remember(a, r, cur);
 		String msg = (Tr.t("Installed: v", "Instalată: v")) + cur + "    " + (Tr.t("New: v", "Nouă: v")) + r.version;
 		String what = Release.summary(r.notes, "ro".equals(Tr.lang()));
@@ -369,7 +371,7 @@ final class Updater {
 		msg += "\n\n" + protectNote(en) + "\n\n" + autoBlocker();
 		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + r.version, msg, Tr.t("Download", "Descarcă"), new Runnable() {
 			public void run() {
-				browse(r);
+				download(r);
 			}
 		}, close());
 		// v2.232: this version was downloaded already and is still not installed: say so (as KoLib 3.6).
@@ -377,15 +379,199 @@ final class Updater {
 			notInstalledNote();
 			return;
 		}
-		if (!autoBlockerPhone()) sheet.setLeft(Tr.t("Security", "Securitate"), new Runnable() {
+		// v2.240 (Viorel 2026-11-30, inventar §13): Security only on Samsung (Auto Blocker's page),
+		// as Help says; elsewhere "Skip this version" (inventar §7).
+		if (autoBlockerPhone()) sheet.setLeft(Tr.t("Security", "Securitate"), new Runnable() {
 			public void run() {
 				openAutoBlocker(a);
+			}
+		});
+		else sheet.setLeft(Tr.t("Skip this version", "Sari peste versiune"), new Runnable() {
+			public void run() {
+				skip(r.version);
 			}
 		});
 	}
 
 	private static String noNet() {
 		return Tr.t("No internet connection. Turn on Wi-Fi or mobile data and try again.", "Nu ai conexiune la internet. Pornește Wi-Fi-ul sau datele mobile și încearcă din nou.");
+	}
+
+	/** v2.240 (inventar §7): version V is not announced again (the ⚙︎ box and the notification); Check for updates still shows it. */
+	private void skip(String v) {
+		prefs().edit().putString("updSkip", v).apply();
+		Log.i(a, "UPDATE", "utilizatorul sare peste v" + v);
+		sheet.show(Tr.t("Updates", "Actualizări"), Tr.t("Version v", "Versiunea v") + v + Tr.t(" will not be announced again. Check for updates still shows it.", " nu mai e anunțată. Verifică actualizări o arată în continuare."), null, null, Tr.t("Close", "Închide"));
+	}
+
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §7 varianta A): the phone's download manager brings the
+	 * APK into Downloads (its notification shows the progress); then the app checks it (the same
+	 * package, a newer versionCode, the same signature) and opens Downloads, where the user taps it.
+	 * The app still installs nothing itself (no REQUEST_INSTALL_PACKAGES). Without the download
+	 * manager, or without a direct APK link, the browser does it as before.
+	 */
+	private long dlId = -1;
+	private Release dlRel;
+
+	void download(Release r) {
+		android.app.DownloadManager dm = (android.app.DownloadManager) a.getSystemService(Context.DOWNLOAD_SERVICE);
+		if (dm == null || r.apkUrl.length() == 0 || !r.apkUrl.startsWith("https://")) {
+			Log.i(a, "UPDATE", "fără manager de descărcări sau link direct: browserul");
+			browse(r);
+			return;
+		}
+		try {
+			String name = "MeteoAlarmAndroid-v" + r.version + ".apk";
+			android.app.DownloadManager.Request q = new android.app.DownloadManager.Request(android.net.Uri.parse(r.apkUrl));
+			q.setTitle("Meteo Alarm v" + r.version);
+			q.setMimeType("application/vnd.android.package-archive");
+			q.setNotificationVisibility(android.app.DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
+			// Android 10+: the public Downloads without any permission; before, the app's own folder.
+			if (android.os.Build.VERSION.SDK_INT >= 29) q.setDestinationInExternalPublicDir(android.os.Environment.DIRECTORY_DOWNLOADS, name);
+			else q.setDestinationInExternalFilesDir(a, android.os.Environment.DIRECTORY_DOWNLOADS, name);
+			dlId = dm.enqueue(q);
+			dlRel = r;
+			prefs().edit().putLong("updDlId", dlId).putString("updDlVer", r.version).apply();
+			Log.i(a, "UPDATE", "descărcarea v" + r.version + " pornită cu managerul de descărcări (id " + dlId + "): " + r.apkUrl);
+			sheet.show("v" + r.version, Tr.t("Downloading…", "Se descarcă…"), null, null, Tr.t("Close", "Închide"));
+			handler.removeCallbacks(dlTick);
+			handler.postDelayed(dlTick, 700);
+		} catch (Exception e) {
+			Log.e(a, "UPDATE", "managerul de descărcări a refuzat (" + e + "): browserul");
+			browse(r);
+		}
+	}
+
+	/** v2.240: back in the app (it may have been closed): a download still known goes on being watched. */
+	void resumeDownload() {
+		if (dlId >= 0) return;
+		SharedPreferences p = prefs();
+		long id = p.getLong("updDlId", -1);
+		String v = p.getString("updDlVer", "");
+		if (id < 0 || v.length() == 0) return;
+		p.edit().remove("updDlId").remove("updDlVer").apply();
+		if (!installed().equals(v) && pendingRel(v) != null) {
+			dlId = id;
+			dlRel = pendingRel(v);
+			handler.post(dlTick);
+		}
+	}
+
+	private Release pendingRel(String v) {
+		SharedPreferences p = prefs();
+		if (!v.equals(p.getString("updAvail", ""))) return null;
+		Release r = new Release();
+		r.version = v;
+		r.apkUrl = p.getString("updUrl", "");
+		r.page = p.getString("updPage", "");
+		return r;
+	}
+
+	/** v2.240: the download's progress in the window, then the check. */
+	private final Runnable dlTick = new Runnable() {
+		public void run() {
+			if (dlId < 0 || dlRel == null) return;
+			android.app.DownloadManager dm = (android.app.DownloadManager) a.getSystemService(Context.DOWNLOAD_SERVICE);
+			android.database.Cursor c = null;
+			try {
+				c = dm.query(new android.app.DownloadManager.Query().setFilterById(dlId));
+				if (c == null || !c.moveToFirst()) {
+					Log.i(a, "UPDATE", "descărcarea a fost anulată");
+					dlId = -1;
+					return;
+				}
+				int st = c.getInt(c.getColumnIndex(android.app.DownloadManager.COLUMN_STATUS));
+				long got = c.getLong(c.getColumnIndex(android.app.DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR)), all = c.getLong(c.getColumnIndex(android.app.DownloadManager.COLUMN_TOTAL_SIZE_BYTES));
+				if (st == android.app.DownloadManager.STATUS_SUCCESSFUL || st == android.app.DownloadManager.STATUS_FAILED) prefs().edit().remove("updDlId").remove("updDlVer").apply();
+				if (st == android.app.DownloadManager.STATUS_SUCCESSFUL) {
+					dlId = -1;
+					verify(dm, c.getLong(c.getColumnIndex(android.app.DownloadManager.COLUMN_ID)), dlRel);
+					return;
+				}
+				if (st == android.app.DownloadManager.STATUS_FAILED) {
+					int why = c.getInt(c.getColumnIndex(android.app.DownloadManager.COLUMN_REASON));
+					dlId = -1;
+					Log.e(a, "UPDATE", "descărcarea a eșuat (motiv " + why + ")");
+					final Release r = dlRel;
+					sheet.show("v" + r.version, Tr.t("The download failed. Try again, or download it in the browser.", "Descărcarea a eșuat. Încearcă din nou sau descarc-o în browser."), Tr.t("Try again", "Încearcă din nou"), new Runnable() {
+						public void run() {
+							download(r);
+						}
+					}, Tr.t("Close", "Închide"));
+					sheet.setLeft(Tr.t("Browser", "Browser"), new Runnable() {
+						public void run() {
+							browse(r);
+						}
+					});
+					return;
+				}
+				if (sheet.isOpen()) {
+					String m = Tr.t("Downloading…", "Se descarcă…") + (all > 0 ? " " + Math.round(got * 100.0 / all) + " %" + "  (" + String.format(java.util.Locale.US, "%.1f / %.1f MB", got / 1048576.0, all / 1048576.0) + ")" : "");
+					sheet.setMessage(m);
+				}
+			} catch (Exception e) {
+				Log.e(a, "UPDATE", "starea descărcării: " + e);
+			} finally {
+				if (c != null) c.close();
+			}
+			handler.postDelayed(this, 700);
+		}
+	};
+
+	/** v2.240: the downloaded APK must be this app, newer and signed with the same key; then Downloads opens. */
+	private void verify(android.app.DownloadManager dm, long id, final Release r) {
+		String bad = null;
+		File tmp = new File(a.getCacheDir(), "update-check.apk");
+		try {
+			InputStream in = new android.os.ParcelFileDescriptor.AutoCloseInputStream(dm.openDownloadedFile(id));
+			FileOutputStream out = new FileOutputStream(tmp);
+			byte[] buf = new byte[65536];
+			int n;
+			while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+			out.close();
+			in.close();
+			android.content.pm.PackageManager pm = a.getPackageManager();
+			@SuppressWarnings("deprecation")
+			android.content.pm.PackageInfo got = pm.getPackageArchiveInfo(tmp.getPath(), android.content.pm.PackageManager.GET_SIGNATURES);
+			@SuppressWarnings("deprecation")
+			android.content.pm.PackageInfo mine = pm.getPackageInfo(a.getPackageName(), android.content.pm.PackageManager.GET_SIGNATURES);
+			if (got == null) bad = "fișierul nu e un APK valid";
+			else if (!a.getPackageName().equals(got.packageName)) bad = "alt pachet (" + got.packageName + ")";
+			else if (got.versionCode <= installedCode()) bad = "versionCode " + got.versionCode + " nu e mai nou decât " + installedCode();
+			else if (got.signatures == null || mine.signatures == null || got.signatures.length == 0 || !got.signatures[0].equals(mine.signatures[0])) bad = "semnătura diferă de cea a aplicației instalate";
+		} catch (Exception e) {
+			bad = "nu s-a putut citi (" + e.getClass().getSimpleName() + ")";
+		} finally {
+			tmp.delete();
+		}
+		if (bad != null) {
+			Log.e(a, "UPDATE", "v" + r.version + " descărcată, dar respinsă: " + bad);
+			dm.remove(id);
+			sheet.show("v" + r.version, Tr.t("The downloaded file is not a valid update of this app, so it was deleted. Try again later.", "Fișierul descărcat nu e o actualizare validă a acestei aplicații, așa că a fost șters. Încearcă din nou mai târziu."), null, null, Tr.t("Close", "Închide"));
+			return;
+		}
+		Log.i(a, "UPDATE", "v" + r.version + " descărcată și verificată (pachet, versionCode, semnătură)");
+		tried(r);
+		final String msg = Tr.t("Downloaded and checked: it is this app, newer and signed by the same author.", "Descărcată și verificată: e această aplicație, mai nouă și semnată de același autor.") + "\n\n"
+				+ Tr.t("Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.", "Apasă Instalează: se deschid Descărcările; atinge fișierul și confirmă. Prima dată, telefonul îți cere să permiți instalarea din acea aplicație.")
+				+ (autoBlockerPhone() ? "\n\n" + autoBlocker() : "");
+		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + r.version, msg, Tr.t("Install", "Instalează"), new Runnable() {
+			public void run() {
+				openDownloads();
+			}
+		}, Tr.t("Not now", "Nu acum"));
+		if (autoBlockerPhone()) sheet.setLeft(Tr.t("Security", "Securitate"), new Runnable() {
+			public void run() {
+				openAutoBlocker(a);
+			}
+		});
+	}
+
+	/** v2.240: the phone's Downloads (the user installs the file from there). */
+	private void openDownloads() {
+		Intent i = new Intent(android.app.DownloadManager.ACTION_VIEW_DOWNLOADS);
+		if (!open(a, i, "Descărcări")) open(a, new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("content://com.android.externalstorage.documents/root/primary")), "fișiere");
 	}
 
 	/** An answer of a busy server (5xx, 429): worth trying again. */
@@ -457,7 +643,7 @@ final class Updater {
 				+ "\n\n" + protectNote(en);
 		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + v, msg, Tr.t("Download again", "Descarcă din nou"), new Runnable() {
 			public void run() {
-				browse(r);
+				download(r);
 			}
 		}, Tr.t("Not now", "Nu acum"));
 		notInstalledNote();
