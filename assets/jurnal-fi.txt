@@ -1,11 +1,15 @@
-Nykyinen versio: v.2.242 · 30.11.2026
-» GPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+Nykyinen versio: v.2.250 · 30.11.2026
+» Ohje hakutoiminnolla, päivitys sovelluksesta; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+@help OHJE
+- Yksi osio kerrallaan, haulla; löydetty näkyy näytön keskellä.
 @map SÄÄKARTTA
 - Sininen piste on puhelimesi; ⌖-painike keskittää kartan sinuun.
 - Lumi Sateen sijaan, kun sataa lunta; väripalkki näyttää kartan vaihteluvälin.
 @bell ILMOITUKSET
 - Aamukooste (6–10): ylin ja alin, parhaat tunnit ulkona, biosää.
+- ⚙︎ › Ilmoitukset › Luvat avaa lupasivun.
 @update PÄIVITYKSET
+- Asetus: Päivitys sovelluksesta, asentaa ilman Latauksia.
 - Uusi versio menee Latauksiin ja tarkistetaan ennen asennusta.
 - Voit ohittaa version.
 @widget WIDGETIT
@@ -16,7 +20,8 @@ Nykyinen versio: v.2.242 · 30.11.2026
 = Vienti / Tuonti: kytkimet tiedoston sisällölle (myös viljelykasvit ja viljelytiedot, lohkojen ilmoitukset, lohkojen roskakori, ilmoitukset, kartta, widgetit, maanjäristyshistoria, loki); Viennissä ja Tuonnissa paikkakunnat ja lohkot valitaan yksitellen; Aa-painike muuttaa tekstin kokoa.
 
 Versio 2 (v.2.000 – v.2.241)
-ASETUKSET
+» Viljelijätila peltolohkoineen ja tilastoineen, sääkartta, useita paikkoja, maanjäristykset ja uudet teemat.
+@gear ASETUKSET
 - Asetukset-ikkuna: ⚙︎ avaa asetukset osioina; kytkin kytkee toiminnon heti päälle tai pois. Se suljetaan X:llä tai napauttamalla ulkopuolelle. Vaakatasossa se avautuu vasemmalle 2 sarakkeeseen, otsikko yhdellä rivillä: vedä oikean reunan palkkia vasemmalle yhteen sarakkeeseen, oikealle kahteen; X:n vieressä oleva painike palauttaa 2 saraketta. Näyttö on viimeisenä. Järjestelmä & Tuki näyttää nimet 3 sekuntia, sitten vain painikkeet; puhelimessa vaakatasossa se on kelluva laatikko alhaalla, joka taittuu ⋯:ksi (kahva leventää sitä), tabletissa yksi rivi.
 - Ennen kuin aloitat: ensimmäisellä käynnistyksellä ja päivityksen jälkeen, niin kauan kuin jotain puuttuu: Sijainti, Ilmoitukset ja Toiminta taustalla yhdellä sivulla, kukin Salli-painikkeella; Salli kaikki kysyy ne yksi kerrallaan.
 - Opas: hälytykset-kortissa: lyhyt opas siitä, mitä kukin ruutujen osa näyttää. Tulossa (toistaiseksi harmaa).
@@ -27,12 +32,12 @@ ASETUKSET
 - Ohje: pitkät tekstit on jaettu osiin omine kuvakkeineen tai ne näyttävät 2 riviä ja Näytä kaikki ▾; vaakana 2 sarakkeessa, ja osion painikkeen napautus välkyttää sen ääriviivaa kahdesti.
 - Paikkakunnat: ⚙︎:n ensimmäinen kortti (viljelijätilassa: Paikkakunnat & Lohkot, lohkot mukana). Yksi rivi näytetyllä paikkakunnalla; ▾ avaa muut paikkakunnat, joilla on pääruutu. Tähden poisto poistaa paikkakunnan ja sen ruudun (kun jäljellä on 2 tai enemmän; viimeinen on harmaa ja jää). Sen yllä oleva rivi Paikat avaa luettelon; sen kartalla Maakunta ▾ hakee yhdestä maakunnasta.
 - Teemat: 6 teemaa omalla taustalla, korteilla ja värillä (Grafiitti, Pioni, Hunaja, Metsä, Valtameri, Laventeli), kukin vaaleana ja tummana; ⚙︎ › Teema -kohdan pisteet ovat teeman värisiä.
-ILMOITUKSET
+@bell ILMOITUKSET
 - Aamukooste: kerran aamulla (6–10) hiljainen ilmoitus päivän ylimmästä ja alimmasta lämpötilasta, sateesta, parhaista tunneista ulkona ja, kun paine tai lämpötila muuttuu nopeasti, biometeo-huomautus (vain suuntaa antava). Sen voi mykistää puhelimen ilmoitusasetuksista.
 - Maanjäristykset: tarkistetaan 10 minuutin välein, myös yöllä näyttö pois päältä; tarkistettu magnitudi päivittää ilmoituksen, ja napautus siihen avaa kartan.
 - Omat kanavat: säävaroituksilla, sateella ja lumella, maanjäristyksillä, lohkoilla ja päivityksillä on kullakin oma kanavansa puhelimen asetuksissa; voit sammuttaa yhden ja pitää muut.
 - Uusi versio: kun ilmoitukset ovat päällä, sovellus tarkistaa GitHubin päivittäin 2 viikon ajan päivityksen jälkeen, sitten kerran 7 päivässä, ja ilmoittaa uudesta versiosta Androidin ilmoituksissa; napautus avaa Tarkista päivitykset.
-PÄÄNÄYTTÖ
+@layers PÄÄNÄYTTÖ
 - Alapainikkeet: niiden nimet näkyvät alla 3 sekuntia näytön avautuessa, sitten vain painikkeet; vedä kapselia ylös nähdäksesi ne uudelleen. Päällä oleva painike näyttää painetulta, renkaan kanssa.
 - Biometeo: painelaatikossa huomautus, kun paine muuttuu nopeasti (3 hPa tai enemmän) tai huomenna on 8° kylmempää tai lämpimämpää; vain suuntaa antava.
 - Kirkkaus: näyttää kirkkauspalkin vasemmalla; napautus ☀:hen sen päässä palauttaa ruudulle automaattisen kirkkauden (☀ muuttuu keltaiseksi, ilmoitus vahvistaa sen).
@@ -45,14 +50,14 @@ PÄÄNÄYTTÖ
 - Useampi paikkakunta: jokaisella luettelon paikkakunnalla on oma päänäkymänsä; pyyhkäisy vasemmalle tai oikealle nykyisen sään päällä siirtyy seuraavaan luettelon järjestyksessä.
 - ”Päivitetty”-painike: kelluu sivun päällä oikealla: pystyssä varoitusten alla (ilman niitä paikkakuntarivin alla), vaakatasossa kellon alla. Päivityksen aikana sen nuoli pyörii, myös pienenä ympyränä; sitten aika näkyy 4 sekuntia ja se taittuu ⟳:ksi. Napautus päivittää.
 - ”Maanjäristys”-painike: Kelluu vasemmalla ”Päivitetty”-painikkeen rivillä: vain päivänä, jona maassasi oli maanjäristys tai toisen maan järistys todennäköisesti tuntui paikkakunnallasi; katoaa päivän päättyessä. Se näyttää nimensä ja tärisee niin kauan kuin ”Päivitetty” näyttää kellonajan, sitten se jää pyöreäksi. Napautus avaa ⚙︎ › Maanjäristykset.
-PAIKKAKUNNAT
+@city PAIKKAKUNNAT
 - Haku kartalta: suurennuslasi avaa kartan, jonka alareunassa on haku; paikan tai paikkakunnan nimen napautus näyttää sen lämpötilan, Tiedot (tulevat päivät) ja Lisää. Kartta on yksinkertainen ja vaalea, paikkakuntien nimet isolla (myös lohkojen kartalla). Muita paikkakuntia näkyy vain, kun ne alkavat kuten kirjoitettu nimi (vähintään 6 kirjainta tai 60 % siitä).
 - Paikkakuntakortit: tabletilla ja vaaka-asennossa ne ovat tekstinsä levyisiä ja ovat riveissä ja sarakkeissa; pystyasennossa puhelimessa liian pitkä nimi saa pienemmät kirjaimet; vaaka-asennossa haku pitää pystykoon.
 - Paikkakuntaluettelo: Paikkakunnat-painike avaa luettelon teeman värissä; Valitse poistaa yhden tai useamman (viimeinen jää), ja ⌃⌄-merkkiä painettuna pitäen ja ylös tai alas vetäen järjestys muuttuu; jokainen paikkakunta säilyttää tallennetun säänsä.
-PÄIVITYKSET
+@update PÄIVITYKSET
 - Tarkista päivitykset tai ⚙︎:n yläosan ruutu, kun uusi versio on löytynyt. Lataa: puhelin lataa sen Latauksiin ja sovellus tarkistaa sen; Asenna avaa Lataukset, jossa napautat tiedostoa. Ohita tämä versio: siitä ei enää ilmoiteta. Sovellus tarkistaa ladatun tiedoston: tämä sovellus, uudempi versio, sama allekirjoitus; muuten se poistaa tiedoston. Samsungilla se muistuttaa poistamaan Auto Blockerin käytöstä; Suojaus avaa sen sivun.
 - Uusi versio -ruutu: lyhyt ruutu ⚙︎:n yläreunassa, kun uusi versio on olemassa; napautus aloittaa latauksen.
-PELTOLOHKOT
+@parcel PELTOLOHKOT
 - Historia ja ennuste: vedä osoitin menneelle päivälle; sen arvot näkyvät ruudussa kaavion alla ja 10 s jälkeen se palaa tähän päivään.
 - Kuplat tilastoissa: ruiskutusikkunan tunnin, kaavioiden päivän tai maarivin napautus avaa kuplan selityksineen; ruiskutusikkuna liikkuu itsestään.
 - Lohkon koordinaatit: muokkaussivulla kunkin pisteen GPS-koordinaatit voi kirjoittaa, ja niiden alla satelliittinäkymä näyttää lohkon.
@@ -64,26 +69,27 @@ PELTOLOHKOT
 - Tilastot: jokaiselle lohkolle Päivän toimi ja 4 välilehteä: Toiminta (ruiskutusikkuna tunti tunnilta, pisaroiden kuivuminen (ΔT), tuuli, märkä lehti), Vesi & maa (sade, haihdunta, maa 6 ja 18 cm:ssä), Kausi (lämpösumma verrattuna viime vuoteen, arvioitu vaihe) ja Riskit 72 h (sienitaudit, maanpintahalla, helle, tuuli ja rakeet); tallennus PDF- tai CSV-muodossa.
 - Toimintatila: ylhäällä viljelykasvi ja kylvöpäivä; viljelykasvin kanssa arvio huomioi myös pisaroiden kuivumisen (ΔT) ja sen taudin.
 - Ulkoasun parannuksia ja ilmoitettujen virheiden korjauksia.
-WIDGETIT
+@widget WIDGETIT
 - Sovelluksen teema: paina widgetiä pitkään › Asetukset, tai ⚙︎ › Widgetit: paikkakunta, tausta, värit (sään mukaan, puhelimen, sovelluksen teema tai tumma).
 - Sään mukainen koriste: widgetin taustalla nykyisen sään mukaan: lunta reunalla, jääpuikkoja, sumua, kuuraa, sadetta, ukkosta, tuulta, helle tai aurinko. Liikkumaton, piirretään jokaisella päivityksellä; kytkin widgetin asetuksissa.
 - Widgetin napautus: widgetin asetuksissa: avaa sovelluksen, päivittää sään tai avaa kompassin.
 
 Versio 1.4 (v.1.400 – v.1.520)
-ASETUKSET
+» Peltolohkot-sivu, päänäyttö osioina, uudet asetukset ja kuvaketeemat.
+@gear ASETUKSET
 - Asetukset: valikko ⚙︎ on nyt ikkuna, jossa on osiot, kytkimet, väriteemat ja palkki Järjestelmä ja tuki; päivitys vetämällä näyttöä alas tai napauttamalla ”päivitetty”.
 - Kuvaketeema: 6 sääkuvaketeemaa (Klassinen, Kiiltävä, Litteä, Realistinen, Ilmakehä, Ääriviiva), valitaan värillisillä pisteillä valikosta ⚙︎; sovelluksessa ja widgeteissä.
 - Näytön kieli: painikkeet ⚙︎-valikossa, 2 rivillä: englanti ja maan kielet (Yhdysvalloissa englanti ja espanja); Romaniassa ”Muut kielet (vähemmistöt)” näyttää loput.
-ILMOITUKSET
+@bell ILMOITUKSET
 - Maanjäristykset: ilmoitukset vain enintään 300 km:n päässä paikastasi olevista maanjäristyksistä; päälle tai pois valikosta ⚙︎.
 - Tornadot (USA): paikkakuntasi tornadoilmoitukset laitetaan päälle tai pois valikosta ⚙︎.
-PÄÄNÄYTTÖ
+@layers PÄÄNÄYTTÖ
 - Iso kompassi: napautus paikkakuntaan luettelossa näyttää sen merkin kompassissa; samassa suunnassa olevat paikkakunnat eivät enää mene päällekkäin.
 - Päänäyttö: sivu vierii ylälasin alla osioittain (Seuraavat tunnit, Viiden päivän ennuste, Sään tiedot); painikkeet ja akku leijuvat alhaalla.
 - Viiden päivän ennuste: päivät 3–5 vaihtuvat itsestään 3 sekunnin välein ensimmäiseen kosketukseen asti.
-PÄIVITYKSET
+@update PÄIVITYKSET
 - Päivitykset: sovellus ei enää etsi päivityksiä itse, vain kun napautat ⚙︎ › Tarkista päivitykset; uusi versio ladataan selaimessa ja asennat sen ladatusta tiedostosta.
-PELTOLOHKOT
+@parcel PELTOLOHKOT
 - Karttanäkymät: ＋/−-painikkeiden alla olevat pyöreät painikkeet vaihtavat satelliitin ja kartan ja näyttävät sadetutkan 2 viime tunnilta.
 - Lohkon kulmat: satelliittinäkymässä 4 kulmaa löydetään kuvasta ja siirretään sormella; kortin napautus lähentää kartan lohkoon ja näyttää kulmat, Tilastot avaa sen tilastot.
 - Lohkon pisteet: + Piste lisää enintään 3 pistettä lisää (enintään 7), Ympyrä asettaa ne tasavälein ympyrälle, pitkä painallus pisteeseen poistaa sen.
@@ -91,14 +97,15 @@ PELTOLOHKOT
 - Neulat kartalla: neulan napautus lähentää kartan lohkoon ja näyttää sen nimen; toinen napautus näyttää sen pisteet.
 - Roskakori: poistettu lohko siirtyy 15 päiväksi GPS-painikkeen alla olevaan roskakoriin ja sen voi palauttaa sieltä.
 - Uusi lohko: neula alkaa näkyvän kartan keskeltä; GPS-painike siirtää sen sinne, missä olet.
-VILJELIJÄTILA
+@farm VILJELIJÄTILA
 - Toimintatila: lohkon näytöllä, vain kun tarpeen, ruiskutuksen tuomio, syy ja seuraavan 24 tunnin riskit.
 - Välilehdet: paikkakunta ja lohkot välilehdinä nimen alla (vaakatasossa alhaalla); lohkon näyttö osioissa 1–4.
 - Viljelijäpainike: painikkeiden vieressä oleva lehtipainike poistaa viljelijätilan; toinen paikkakunta säilyttää sen.
 - Ulkoasun parannuksia ja ilmoitettujen virheiden korjauksia.
 
 Versio 1.3 (v.1.300 – v.1.352)
-PÄÄNÄYTTÖ
+» Iso kompassi, selitykselliset ruudut ja widget 4x2 · luettelo.
+@layers PÄÄNÄYTTÖ
 - Iso kompassi: napautus Kompassi-ruutuun näyttää kompassin, GPS-koordinaatit ja 3 lähintä paikkakuntaa väreinä; Jaa lähettää koordinaatit.
 - Ruudut: napautus mihin tahansa ruutuun näyttää arvon ylhäällä ja selitykset sen alla.
 - Sääkuvakkeet: teeman väreissä; kaikki liikkuvat 3 sekuntia, myös jokaisen päivityksen jälkeen ja widgeteissä.
@@ -107,37 +114,39 @@ PÄÄNÄYTTÖ
 - Suuri kompassi: paikka, jossa olet, on ensimmäisenä (harmaa); Jaa lähettää myös kuvan ikkunasta, lähellä olevat paikat etäisyyksineen, akun, lämpötilat (ilma, maanpinta, puhelimen korkeudella) ja tuulen.
 - Varoitukset: koodi- tai tiedoteruudun napautus näyttää ylhäällä ennusteen arvot (puuskat, määrät, lämpötilat), sitten ajan ja selitykset.
 - Vienti / Tuonti: siirtää paikkakunnat, suosikit, lohkot ja asetukset toiseen laitteeseen tiedoston avulla (Tallenna, Jaa; Tuo valinnalla Lisää tai Korvaa).
-WIDGETIT
+@widget WIDGETIT
 - Widget 4x2 · luettelo: suuri lämpötila ja seuraavat 4 päivää (kukin yhdellä kuvakkeella) tai tunnit, valittavissa asetuksissa; paikka kompassin paikkamerkillä.
 - Widgetit: koodien väriviivat jokaisessa widgetissä ilman tekstiä VAROITUS; ilman koodeja yksi sininen viiva ensimmäisellä voimassa olevalla tiedotteella (esim. Kuura).
 
 Versio 1.2 (v.1.200 – v.1.292)
-ILMOITUKSET
+» Päivitykset kolmesta lähteestä, laajempi viljelijätila, uudet ilmoitukset ja 6 väriteemaa.
+@bell ILMOITUKSET
 - Erillinen TIEDOTE-ilmoitus myös paikkakunnalle.
 - Erilliset TIEDOTE-ilmoitukset jokaiselle lohkolle: kuura, pakkanen, sumu, jäätävä sade, kovat puuskat.
 - Ilmoitukset kuten puhelimen Sää-sovelluksessa (”Paikka | Sade”): sade tai lumi tunnin sisällä ja klo 20 jälkeen huomiselle, paikkakunnalle ja lohkoille; ei ilmoitusta, kun Open-Meteo vastaa taas.
 - Kun vaihdat paikkakuntaa, vanhan paikkakunnan ilmoitukset poistetaan.
-PÄÄNÄYTTÖ
+@layers PÄÄNÄYTTÖ
 - Kamerakaista: pystyasennossa kello, yhteys ja päivämäärä ovat kameran vieressä (Android 9+).
 - Sääkuvakkeet: teeman väreissä; iso ja päivien kuvakkeet liikkuvat 3 sekuntia, myös jokaisen päivityksen jälkeen.
 - Sadekaavio ja 4 tunnin ruudut: napautus näyttää jokaisen tunnin todennäköisyyden ja määrän ja selittää sitten kaavion.
 - Sademäärä 12 tuntia: kun sataa vettä tai lunta vain osan ajasta, 4 tunnin ruudut (Sateet tai Lumisateet, kellonajoin) kaavion sijaan.
 - TIEDOTE-ruudut Euroopassa: kuura, halla, sumu, jäätävä sade, kova tuuli.
 - Yhteyskuvake kellon vieressä: Wi-Fi tai mobiilidata signaalin voimakkuuden ja tyypin kanssa (Wi-Fi 6, 5G…) tai ei internetiä.
-PÄIVITYKSET
+@update PÄIVITYKSET
 - Ennen päivitystä asennusluvan tarkistus ja Auto Blocker -huomautus (Samsung) painikkeella asetuksiin.
 - Päivitykset kolmesta lähteestä: GitHub, toinen GitHub-palvelin ja Google Drive.
 - Päivitykset: yhteys tarkistetaan ensin, jo ladattu versio asennetaan heti, enintään 5 yritystä, kun GitHub ei vastaa, ja syy näytetään.
-PELTOLOHKOT
+@parcel PELTOLOHKOT
 - Peltolohkojen ilmoitukset, valitaan kartan kellopainikkeella: sade, tuuli, lumi, kuivuus.
-TEEMAT
+@palette TEEMAT
 - 6 väriteemaa (Yksivärinen, Salvia, Laventeli, Taivas, Persikka, Ruusu), kukin vaalea ja tumma: ⚙︎ › Teema.
-VILJELIJÄTILA
+@farm VILJELIJÄTILA
 - Viljelijätila: uudet ruudut Maan veden jälkeen: Ruiskutus, Vesitase, Myrskyt, Lämpösumma, 16 päivää.
 - Yhdysvalloissa viljelijätilassa: ruudut NWS, Kuivuus, Palo, Rakeet.
 - Ulkoasun parannuksia ja ilmoitettujen virheiden korjauksia.
 
 Versio 1.1 (v.1.100 – v.1.191)
+» Kaikki EU:n kielet, maanjäristykset, ilmoitukset, peltolohkot ja Yhdysvallat.
 - Kaikki EU:n viralliset kielet ja ukraina.
 - Maanjäristykset-sivu.
 - Ilmoitukset suostumuksellasi: sade tai lumi, varoitukset, maanjäristykset.
@@ -153,6 +162,7 @@ Versio 1.1 (v.1.100 – v.1.191)
 - Ulkoasun parannuksia ja ilmoitettujen virheiden korjauksia.
 
 Versio 1.0 (v.1.000 – v.1.093)
+» Ensimmäinen versio: Meteo Alarm Kindlen sää, varoitukset ja widgetit puhelimessa.
 - Tehty Meteo Alarm Kindlen pohjalta: sen näkymä tuotu Android-puhelimiin ja -tabletteihin.
 - Sää nyt, seuraavat tunnit, sademäärä 12 tunnille ja 5 päivälle.
 - Ruudut: Aurinko / Kuu, UV, Siitepöly, Kosteus, Ilmanlaatu, Ilmanpaine, Tuuli, Näkyvyys, Kompassi, Maanjäristys.

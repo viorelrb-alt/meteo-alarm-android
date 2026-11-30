@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Čas sloja 
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Lebdi nad stranjo, desno: pokončno pod vrstico krajev, ob opozorilih; ležeče pod uro.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Med posodabljanjem se puščica vrti, tudi kot majhen krog; nato se 4 sekunde vidi čas in se zloži v ⟳. Dotik posodobi.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Pokončno so okvirčki opozoril na strani nad temperaturo in se pomikajo navzgor z njo.
+Search in Help	Išči v Pomoči
+Nothing found	Nič ni najdeno
+Next	Naprej
+Permissions	Dovoljenja
+Location, notifications, run in the background	Lokacija, obvestila, delovanje v ozadju
+Update from the app	Posodobitev iz aplikacije
+Installs the new version itself, without Downloads	Sama namesti novo različico, brez Prenosov
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Obvestila › Dovoljenja kadar koli odpre to stran.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Tapni Namesti: aplikacija začne namestitev; potrdi jo. Prvič te telefon prosi, da dovoliš nameščanje iz Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Dovoli Meteo Alarm nameščanje aplikacij: na naslednji strani vklopi stikalo, se vrni in tapni Namesti.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Možnost v ⚙︎ › Opozorila in delovanje: po preverjanju Namesti sam začne namestitev, brez Prenosov; ti jo samo potrdiš. Prvič te telefon prosi, da dovoliš nameščanje iz Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	En razdelek naenkrat: gumb zgoraj ga odpre in ostane obarvan. Iskanje: napiši 2 ali več črk; odpre se razdelek z besedilom, besedilo je označeno na sredini zaslona, › pa gre na naslednje.
+Towns in ⚙︎	Kraji ⚙︎

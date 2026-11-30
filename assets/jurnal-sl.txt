@@ -1,11 +1,15 @@
-Trenutna različica: v.2.242 · 30.11.2026
-» Tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
+Trenutna različica: v.2.250 · 30.11.2026
+» Pomoč z iskanjem, posodobitev iz aplikacije; tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
+@help POMOČ
+- En razdelek naenkrat, z iskanjem; najdeno je na sredini zaslona.
 @map VREMENSKI ZEMLJEVID
 - Modra pika je tvoj telefon; gumb ⌖ zemljevid usredini nate.
 - Sneg namesto Dežja, ko sneži; barvni trak kaže razpon na zemljevidu.
 @bell OBVESTILA
 - Jutranji povzetek (6–10): najv./najn., najboljše ure zunaj, biovreme.
+- ⚙︎ › Obvestila › Dovoljenja odpre stran dovoljenj.
 @update POSODOBITVE
+- Možnost: Posodobitev iz aplikacije, namesti brez Prenosov.
 - Nova različica gre v Prenose in se pred namestitvijo preveri.
 - Različico lahko preskočiš.
 @widget PRIPOMOČKI
@@ -16,7 +20,8 @@ Trenutna različica: v.2.242 · 30.11.2026
 = Teme: 6 tem z lastnim ozadjem, karticami in barvo (Grafit, Potonika, Med, Gozd, Ocean, Sivka), vsaka svetla in temna; pike v ⚙︎ › Tema imajo barvo teme.
 
 Različica 2 (v.2.000 – v.2.241)
-GLAVNI ZASLON
+» Kmetovalski način s parcelami in statistiko, vremenski zemljevid, več krajev, potresi in nove teme.
+@layers GLAVNI ZASLON
 - Biometeo: v okvirju tlaka opomba, ko se tlak hitro spreminja (3 hPa ali več) ali bo jutri za 8° hladneje ali topleje; le okvirno.
 - Glavni zasloni: zavihki pod imenom (ležeče spodaj): kraj in po eden za vsako parcelo; dotik ali poteg vstran zamenja zaslon, + odpre okence nove parcele. Ko vsi ne gredo nanjo, se vrsta vsake 3 sekunde premakne za enega; prst na njej jo za nekaj časa ustavi.
 - Gumb Kraji: okrogel gumb z ikono hišic (pokončno desno od imena, ležeče na zgornjem traku, pred njegovim kotom) odpre seznam krajev.
@@ -29,11 +34,11 @@ GLAVNI ZASLON
 - Svetlost: pokaže trak svetlosti levo; dotik ☀ na njegovem koncu vrne zaslonu samodejno svetlost (☀ postane rumen, obvestilo to potrdi).
 - Več krajev: vsak kraj s seznama ima svoj glavni zaslon; podrsanje levo ali desno po trenutnem vremenu preide na naslednjega, v vrstnem redu seznama.
 - Vremenski zemljevid: na koncu glavnega zaslona (ležeče na listu z okvirji): OpenStreetMap na ravni ulic okoli točnega mesta kraja zaslona (GPS za prvega) ali, na zaslonu parcele, parcela z obrisom; plast prosojna. Zemljevid stoji; podatki: Open-Meteo. Oblaki, Temperature in Dež (Sneg, ko sneži), po eden; dotik vklopljenega ga izklopi. Dež je siv, ko v bližini ne dežuje zdaj niti v naslednjih 2 urah; to pove oznaka. Modra pika je telefon s krogom njegove natančnosti (in starostjo, če je starejša od 10 minut). Pri najdenem kraju je zemljevid usredinjen nanjo; okrogli gumb ga usredini na vas ali nazaj na kraj. Čas sloja in razpon na zemljevidu, uokvirjen na barvnem traku. ▶ predvaja ure (6 pred in 6 po zdaj) eno za drugo; dotik ure jo pokaže.
-KRAJI
+@city KRAJI
 - Iskanje na zemljevidu: lupa odpre zemljevid z iskanjem spodaj; dotik mesta ali imena kraja pokaže njegovo temperaturo, Podrobnosti (naslednje dni) in Dodaj. Zemljevid je preprost in svetel, z velikimi imeni krajev (tudi na zemljevidu parcel). Drugi kraji se pokažejo le, če se začnejo kot vpisano ime (vsaj 6 črk ali 60 % imena).
 - Kartice krajev: na tablici in ležeče so široke kot njihovo besedilo in stojijo v vrsticah in stolpcih; pokončno na telefonu predolgo ime dobi manjše črke; ležeče iskanje obdrži pokončno velikost.
 - Seznam krajev: gumb Kraji odpre seznam v barvi teme; Izberi izbriše enega ali več (zadnji ostane), znak ⌃⌄, držan in povlečen gor ali dol, pa spremeni vrstni red; vsak kraj obdrži shranjeno vreme.
-NASTAVITVE
+@gear NASTAVITVE
 - Dnevnik: velikost, vrstice in napake na kartici; Poglej dnevnik odpre vrstice (Vse, Napake, Danes, Včeraj; dolg dotik kopira vrstico); Deli in Shrani na dnu zaslona. Odpravljene napake so na koncu dnevnika in se ne štejejo; težave omrežja so opozorila.
 - Izvoz / Uvoz: stikala za vsebino datoteke (tudi posevki in podatki o gojenju, obvestila parcel, koš parcel, obvestila, zemljevid, pripomočki, zgodovina potresov, dnevnik); pri Izvozu in Uvozu se kraji in parcele označijo enega za drugim; gumb Aa spremeni velikost besedila.
 - Jezik prikaza: v ⚙︎ angleščina in jezik države; Drugi jeziki: drugi jeziki države, veliki jeziki EU, romunščina in jezik telefona (v ZDA samo angleščina in španščina).
@@ -44,12 +49,12 @@ NASTAVITVE
 - Okno Nastavitve: ⚙︎ odpre nastavitve po razdelkih; stikalo takoj vklopi ali izklopi funkcijo. Zapre se z X ali dotikom zunaj. Ležeče se odpre levo v 2 stolpcih, naslov v eni vrstici: povleci trak na desnem robu levo za en stolpec, desno za dva; gumb ob X vrne 2 stolpca. Prikaz je zadnji. Sistem & Podpora pokaže imena 3 sekunde, nato le gumbe; na telefonu ležeče je to lebdeč okvir spodaj, ki se zloži v ⋯ (ročaj ga razširi), na tablici ena vrstica.
 - Pomoč: dolga besedila so razdeljena na dele z lastnimi ikonami ali kažejo 2 vrstici in Pokaži vse ▾; ležeče v 2 stolpcih, dotik gumba razdelka pa dvakrat utripne njegov obris.
 - Stran Potresi: takoj se odpre z zadnjimi seznami, shranjenimi v telefonu, in jih posodobi v ozadju.
-OBVESTILA
+@bell OBVESTILA
 - Jutranji povzetek: enkrat zjutraj (6–10) tiho obvestilo z najvišjo in najnižjo temperaturo dneva, dežjem, najboljšimi urami na prostem in, ko se tlak ali temperatura hitro spreminjata, biometeo opombo (le okvirno). Utišate ga lahko v nastavitvah obvestil telefona.
 - Lastni kanali: vremenska opozorila, dež in sneg, potresi, parcele in posodobitve imajo vsak svoj kanal v nastavitvah telefona; enega lahko izklopite in druge obdržite.
 - Nova različica: z vklopljenimi obvestili aplikacija preverja GitHub vsak dan 2 tedna po posodobitvi, nato enkrat v 7 dneh, in najavi novo različico v obvestilih Androida; dotik odpre Preveri posodobitve.
 - Potresi: preverjeni vsakih 10 minut, tudi ponoči z ugasnjenim zaslonom; popravljena magnituda posodobi obvestilo, dotik nanj pa odpre zemljevid.
-PARCELE
+@parcel PARCELE
 - Koordinate parcele: na strani za urejanje se vpišejo koordinate GPS vsake točke, pod njimi pa satelitski pogled prikaže parcelo.
 - Koš: izbrisana parcela gre v koš z ↺ ob gumbu GPS (rdeča pika jih šteje) in se hrani 15 dni; okrogli gumb jo obnovi (če ima shranjena parcela njeno ime: novo ime ali zamenjava).
 - Oblački v Statistiki: dotik ure v oknu škropljenja, dneva v grafih ali vrstice tal odpre oblaček z razlago; okno škropljenja se premika samo.
@@ -60,32 +65,33 @@ PARCELE
 - Uredi parcelo: svinčnik odpre stran parcele: ime, kultura (seznam po sezoni datuma setve ali Druga kultura…), datum setve, površina; oglišča se premikajo na zemljevidu.
 - Vremenski sloji: na zemljevidu parcel se škatla pod ＋ in − odpre s Satelitom, Zemljevidom, Oblaki, Temperaturami (barve) in Dežjem (mm na uro), nato se zloži na vašo izbiro; en sloj naenkrat, z imenom, časom in legendo nad karticami; Dež se vklopi le, ko dežuje zdaj ali v naslednjih 2 urah (namesto radarja).
 - Zgodovina in napoved: povlecite kazalnik na pretekli dan; njegove vrednosti se prikažejo v okvirju pod grafom, po 10 s pa se vrne na danes.
-POSODOBITVE
+@update POSODOBITVE
 - Preveri posodobitve ali okvir na vrhu ⚙︎, ko je najdena nova različica. Prenesi: telefon jo prenese v Prenose in aplikacija jo preveri; Namesti odpre Prenose, kjer se dotaknete datoteke. Preskoči to različico: ne napoveduje se več. Aplikacija preveri preneseno datoteko: ta aplikacija, novejša različica, isti podpis; sicer jo izbriše. Na Samsungu opomni, da izklopite Auto Blocker; Varnost odpre njegovo stran.
 - Škatla Nova različica: kratka škatla na vrhu ⚙︎, ko obstaja nova različica; dotik nanjo začne prenos.
 - Izboljšave oblikovanja in popravki prijavljenih napak.
-PRIPOMOČKI
+@widget PRIPOMOČKI
 - Dotik pripomočka: V nastavitvah pripomočka: odpre aplikacijo, osveži vreme ali odpre kompas.
 - Okras glede na vreme: na ozadju pripomočka glede na trenutno vreme: sneg na robu, ledene sveče, megla, slana, dež, nevihta, veter, vročina ali sonce. Mirujoč, izrisan ob vsaki osvežitvi; stikalo v nastavitvah pripomočka.
 - Tema aplikacije: pridrži pripomoček › Nastavitve ali ⚙︎ › Pripomočki: kraj, ozadje, barve (glede na vreme, telefona, tema aplikacije ali temne).
 
 Različica 1.4 (v.1.400 – v.1.520)
-GLAVNI ZASLON
+» Stran Parcele, glavni zaslon po razdelkih, nove nastavitve in teme ikon.
+@layers GLAVNI ZASLON
 - Glavni zaslon: stran se pomika pod steklom na vrhu, po razdelkih (Naslednje ure, Napoved za pet dni, Podrobnosti vremena); gumbi in baterija lebdijo spodaj.
 - Napoved za pet dni: dnevi 3–5 se sami menjajo vsake 3 sekunde do prvega dotika.
 - Velik kompas: dotik kraja na seznamu pokaže njegovo oznako na kompasu; kraji v isti smeri se ne prekrivajo več.
-KMETOVALSKI NAČIN
+@farm KMETOVALSKI NAČIN
 - Kmetovalski gumb: gumb z listom poleg gumbov izklopi kmetovalski način; drug kraj ga ohrani.
 - Operativno stanje: na zaslonu parcele, samo ko je treba, odločitev za škropljenje, razlog in tveganja naslednjih 24 ur.
 - Zavihki: kraj in parcele v zavihkih pod imenom (ležeče spodaj); zaslon parcele v razdelkih 1–4.
-NASTAVITVE
+@gear NASTAVITVE
 - Jezik prikaza: gumbi v ⚙︎, po 2 v vrsti: angleščina in jeziki države (v ZDA angleščina in španščina); v Romuniji »Drugi jeziki (manjšine)« pokaže ostale.
 - Nastavitve: meni ⚙︎ je zdaj okno z razdelki, stikali, barvnimi temami in vrstico Sistem in podpora; osveževanje s potegom zaslona navzdol ali dotikom »posodobljeno«.
 - Tema ikon: 6 tem vremenskih ikon (Klasične, Sijoče, Ploske, Realistične, Atmosferske, Obrisne), izbira z barvnimi pikami v ⚙︎; v aplikaciji in na pripomočkih.
-OBVESTILA
+@bell OBVESTILA
 - Potresi: obvestila samo o potresih največ 300 km od vašega kraja; vklopite ali izklopite jih v ⚙︎.
 - Tornadi (ZDA): obvestila o tornadih za vaš kraj vklopite ali izklopite v ⚙︎.
-PARCELE
+@parcel PARCELE
 - Bucike na zemljevidu: dotik bucike približa zemljevid na parcelo in pokaže njeno ime; drugi dotik pokaže njene točke.
 - Koš: izbrisana parcela gre za 15 dni v koš pod gumbom GPS in jo je mogoče od tam obnoviti.
 - Nova parcela: bucika začne na sredini vidnega zemljevida; gumb GPS jo premakne tja, kjer si.
@@ -93,12 +99,13 @@ PARCELE
 - Stran Parcele: kartice parcel (ime, koordinate, svinčnik, Statistika · PDF, zvonec, koš) plavajo nad zemljevidom, v vrsti spodaj ali v stolpcu desno; ＋, tudi zavihek ＋, odpre okno nove parcele.
 - Točke parcele: + Točka doda do 3 dodatne točke (največ 7), Krog jih enakomerno razporedi po krogu, dolg pritisk na točko jo izbriše.
 - Vogali parcele: v satelitskem pogledu se 4 vogali najdejo na sliki in se premikajo s prstom; dotik kartice približa zemljevid na parcelo in pokaže vogale, Statistika odpre njeno statistiko.
-POSODOBITVE
+@update POSODOBITVE
 - Posodobitve: aplikacija sama ne išče več posodobitev, le ko tapnete ⚙︎ › Preveri posodobitve; nova različica se prenese v brskalniku, vi pa jo namestite iz prenesene datoteke.
 - Izboljšave oblikovanja in popravki prijavljenih napak.
 
 Različica 1.3 (v.1.300 – v.1.352)
-GLAVNI ZASLON
+» Veliki kompas, okvirčki z razlagami in pripomoček 4x2 · seznam.
+@layers GLAVNI ZASLON
 - Izvoz / Uvoz: prenese vaše kraje, priljubljene, parcele in nastavitve na drugo napravo prek datoteke (Shrani, Deli; Uvozi z Dodaj ali Zamenjaj).
 - Lokacija: v drugi državi ali zvezni državi ZDA se majhni kraji prenesejo enkrat, ko ste tam prvič z internetom, za kompas in seznam krajev.
 - Lokacija: vasi, skozi katere greste, pridejo na seznam okrožja (za 7 dni ali za stalno, če greste tam pogosto); kompas prikazuje tudi vasi.
@@ -107,37 +114,39 @@ GLAVNI ZASLON
 - Veliki kompas: dotik okvirja Kompas pokaže kompas, koordinate GPS in 3 najbližje kraje v barvah; Deli pošlje koordinate.
 - Veliki kompas: kraj, v katerem ste, je prvi (sivo); Deli pošlje tudi sliko okna, bližnje kraje z razdaljami, baterijo, temperature (zrak, tla, na višini telefona) in veter.
 - Vremenske ikone: v barvah teme; vse se premikajo 3 sekunde, tudi po vsaki osvežitvi in na pripomočkih.
-PRIPOMOČKI
+@widget PRIPOMOČKI
 - Pripomoček 4x2 · seznam: velika temperatura in naslednji 4 dnevi (po ena ikona) ali ure, po izbiri v nastavitvah; kraj z oznako kraja s kompasa.
 - Pripomočki: barvne črte kod na vsakem pripomočku, brez besedila OPOZORILO; brez kod ena modra črta s prvo veljavno informacijo (npr. Slana).
 
 Različica 1.2 (v.1.200 – v.1.292)
-GLAVNI ZASLON
+» Posodobitve iz treh virov, večji kmetovalski način, nova obvestila in 6 barvnih tem.
+@layers GLAVNI ZASLON
 - Graf padavin in polja 4 ur: dotik pokaže verjetnost in količino za vsako uro, nato razloži graf.
 - Ikona povezave ob uri: Wi-Fi ali mobilni podatki z močjo signala in vrsto (Wi-Fi 6, 5G…) ali brez interneta.
 - Padavine 12 ur: ko dežuje ali sneži le del časa, polja po 4 ure (Dež ali Sneg, z urami) namesto grafa.
 - Pas kamere: pokončno so ura, povezava in datum ob kameri (Android 9+).
 - Polja INFORMACIJA v Evropi: slana, pozeba, megla, žled, močan veter.
 - Vremenske ikone: v barvah teme; velika in tiste pri dnevih se 3 sekunde premikajo, tudi po vsaki osvežitvi.
-KMETOVALSKI NAČIN
+@farm KMETOVALSKI NAČIN
 - Kmetijski način: nova polja za Vodo v tleh: Škropljenje, Vodna bilanca, Nevihte, Toplotne vsote, 16 dni.
 - V ZDA v kmetijskem načinu: polja NWS, Suša, Požar, Toča.
-OBVESTILA
+@bell OBVESTILA
 - Ločena obvestila OBVESTILO za vsako parcelo: slana, zmrzal, megla, žled, močni sunki.
 - Ločeno obvestilo INFORMACIJA tudi za kraj.
 - Ob menjavi kraja se obvestila starega kraja odstranijo.
 - Obvestila kot v aplikaciji Vreme na telefonu (»Kraj | Dež«): dež ali sneg v naslednji uri in po 20. uri za jutri, za kraj in parcele; brez obvestila, ko Open-Meteo spet odgovori.
-PARCELE
+@parcel PARCELE
 - Obvestila za parcele, izbrana z gumbom zvonec na zemljevidu: dež, veter, sneg, suša.
-POSODOBITVE
+@update POSODOBITVE
 - Posodobitve iz treh virov: GitHub, drugi strežnik GitHub in Google Drive.
 - Posodobitve: najprej se preveri povezava, že prenesena različica se takoj namesti, do 5 poskusov, ko GitHub ne odgovori, in prikaže se razlog.
 - Pred posodobitvijo preverjanje dovoljenja za nameščanje in opomba o Auto Blocker (Samsung) z gumbom do nastavitev.
-TEME
+@palette TEME
 - 6 barvnih tem (Enobarvna, Žajbelj, Sivka, Nebo, Breskev, Vrtnica), vsaka svetla in temna: ⚙︎ › Tema.
 - Izboljšave oblikovanja in popravki prijavljenih napak.
 
 Različica 1.1 (v.1.100 – v.1.191)
+» Vsi jeziki EU, potresi, obvestila, parcele in Združene države.
 - Vsi uradni jeziki EU in ukrajinščina.
 - Stran Potresi.
 - Obvestila z tvojim soglasjem: dež ali sneg, opozorila, potresi.
@@ -153,6 +162,7 @@ Različica 1.1 (v.1.100 – v.1.191)
 - Izboljšave oblikovanja in popravki prijavljenih napak.
 
 Različica 1.0 (v.1.000 – v.1.093)
+» Prva različica: vreme, opozorila in pripomočki Meteo Alarm Kindle na telefonu.
 - Nastala iz Meteo Alarm Kindle: njegov zaslon prenesen na telefone in tablice Android.
 - Vreme zdaj, naslednje ure, padavine za 12 ur in 5 dni.
 - Polja: Sonce / Luna, UV, Cvetni prah, Vlaga, Kakovost zraka, Tlak, Veter, Vidljivost, Kompas, Potres.

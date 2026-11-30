@@ -522,10 +522,51 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		text.setVisibility(GONE);
 		rich.removeAllViews();
 		rich.setVisibility(VISIBLE);
+		int dim = ro.meteoalarm.android.core.Theme.dim(dark);
+		if (newsIntro != null) {
+			TextView in = label(c, newsIntro, dim, 16 * z, false);
+			in.setPadding(0, 0, 0, (int) (14 * dp));
+			rich.addView(in);
+		}
+		rich.addView(summary(c, first[0], first[1].substring(2), z), new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		areas(c, rich, first, 2, icons, z);
+		// v2.250: the older versions: a row each (at least 48 dp high), a tap opens or closes the
+		// same layout as above (summary box, areas with icons, items, closing line).
+		for (int k = 1; k < blocks.length; k++) {
+			String b = blocks[k].trim();
+			if (b.length() == 0) continue;
+			String[] ls = b.split("\n");
+			final String name = ls[0].replace(" (", " · ").replace(")", "");
+			rich.addView(rule(c));
+			final TextView row = label(c, name + "  ›", dim, 16 * z, false);
+			row.setMinHeight((int) (48 * dp));
+			row.setGravity(Gravity.CENTER_VERTICAL);
+			final LinearLayout more = new LinearLayout(c);
+			more.setOrientation(LinearLayout.VERTICAL);
+			more.setPadding(0, 0, 0, (int) (12 * dp));
+			int from = 1;
+			if (ls.length > 1 && ls[1].startsWith("» ")) {
+				more.addView(summary(c, null, ls[1].substring(2), z), new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+				from = 2;
+			}
+			areas(c, more, ls, from, icons, z);
+			more.setVisibility(GONE);
+			row.setOnClickListener(new OnClickListener() {
+				public void onClick(View v) {
+					boolean open = more.getVisibility() != VISIBLE;
+					more.setVisibility(open ? VISIBLE : GONE);
+					row.setText(name + (open ? "  ⌄" : "  ›"));
+				}
+			});
+			rich.addView(row, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+			rich.addView(more, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		}
+	}
+
+	/** The summary box: a rounded card over a slightly larger one in the theme's colour (the line on its left). */
+	private LinearLayout summary(Context c, String head, String sum, float z) {
 		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark);
 		int acc = ro.meteoalarm.android.core.Theme.swatch(ro.meteoalarm.android.core.Theme.pal, dark);
-		int head = ro.meteoalarm.android.core.Theme.tint(dark);
-		// The summary box: a rounded card over a slightly larger one in the theme's colour (the line on its left).
 		LinearLayout box = new LinearLayout(c);
 		box.setOrientation(LinearLayout.VERTICAL);
 		android.graphics.drawable.LayerDrawable bg = new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
@@ -533,23 +574,24 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		bg.setLayerInset(1, (int) (4 * dp), 0, 0, 0);
 		box.setBackground(bg);
 		box.setPadding((int) (20 * dp), (int) (12 * dp), (int) (14 * dp), (int) (14 * dp));
-		box.addView(label(c, first[0], dim, 14 * z, false));
-		TextView sum = label(c, first[1].substring(2), ink, 18 * z, true);
-		sum.setPadding(0, (int) (4 * dp), 0, 0);
-		box.addView(sum);
-		if (newsIntro != null) {
-			TextView in = label(c, newsIntro, dim, 16 * z, false);
-			in.setPadding(0, 0, 0, (int) (14 * dp));
-			rich.addView(in);
-		}
-		rich.addView(box, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		if (head != null) box.addView(label(c, head, dim, 14 * z, false));
+		TextView t = label(c, sum, ink, (head != null ? 18 : 16.5f) * z, true);
+		if (head != null) t.setPadding(0, (int) (4 * dp), 0, 0);
+		box.addView(t);
+		return box;
+	}
+
+	/** LINES from FROM into INTO: "@key AREA" (icon + title), "- " items (under the area, or in a plain column), "= " the closing line. */
+	private void areas(Context c, LinearLayout into, String[] lines, int from, Icons icons, float z) {
+		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark);
+		int head = ro.meteoalarm.android.core.Theme.tint(dark);
 		LinearLayout col = null;
 		boolean area = false;
-		for (int k = 2; k < first.length; k++) {
-			String line = first[k].trim();
+		for (int k = from; k < lines.length; k++) {
+			String line = lines[k].trim();
 			if (line.startsWith("@")) {
 				int sp = line.indexOf(' ');
-				if (area) rich.addView(rule(c));
+				if (area || col != null) into.addView(rule(c));
 				area = true;
 				LinearLayout row = new LinearLayout(c);
 				row.setPadding(0, (int) (12 * dp), 0, (int) (12 * dp));
@@ -572,40 +614,26 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 				h.setLetterSpacing(0.1f);
 				col.addView(h);
 				row.addView(col, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
-				rich.addView(row);
-			} else if (line.startsWith("- ") && col != null) {
-				TextView it = label(c, line.substring(2), ink, 16 * z, false);
+				into.addView(row);
+			} else if (line.startsWith("- ")) {
+				if (col == null) {
+					col = new LinearLayout(c);
+					col.setOrientation(LinearLayout.VERTICAL);
+					col.setPadding(0, (int) (9 * dp), 0, (int) (9 * dp));
+					into.addView(col);
+				}
+				TextView it = label(c, (area ? "" : "• ") + line.substring(2), ink, 16 * z, false);
 				it.setPadding(0, (int) (3 * dp), 0, 0);
 				col.addView(it);
 			} else if (line.startsWith("= ")) {
-				rich.addView(rule(c));
+				into.addView(rule(c));
 				TextView g = label(c, line.substring(2), dim, 15 * z, false);
 				g.setPadding(0, (int) (12 * dp), 0, (int) (12 * dp));
-				rich.addView(g);
+				into.addView(g);
+			} else if (line.length() > 0) {
+				// An older line in no known form: kept as plain text.
+				into.addView(label(c, line, dim, 15 * z, false));
 			}
-		}
-		// The older versions: a row each (at least 48 dp high), a tap opens or closes its text.
-		for (int k = 1; k < blocks.length; k++) {
-			String b = blocks[k].trim();
-			if (b.length() == 0) continue;
-			int nl = b.indexOf('\n');
-			final String name = (nl < 0 ? b : b.substring(0, nl)).replace(" (", " · ").replace(")", "");
-			rich.addView(rule(c));
-			final TextView row = label(c, name + "  ›", dim, 16 * z, false);
-			row.setMinHeight((int) (48 * dp));
-			row.setGravity(Gravity.CENTER_VERTICAL);
-			final TextView more = label(c, nl < 0 ? "" : b.substring(nl + 1), dim, 15 * z, false);
-			more.setPadding(0, 0, 0, (int) (12 * dp));
-			more.setVisibility(GONE);
-			row.setOnClickListener(new OnClickListener() {
-				public void onClick(View v) {
-					boolean open = more.getVisibility() != VISIBLE;
-					more.setVisibility(open ? VISIBLE : GONE);
-					row.setText(name + (open ? "  ⌄" : "  ›"));
-				}
-			});
-			rich.addView(row, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
-			rich.addView(more);
 		}
 	}
 

@@ -3780,6 +3780,26 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						onMenu();
 					}
 				});
+				// v2.250 (Viorel 30.11): under Notifications, the permissions page ("Before you start") at any time.
+				p.subLink("list", Tr.t("Permissions", "Permisiuni"), Tr.t("Location, notifications, run in the background", "Localizare, notificări, rulare în fundal"), new Runnable() {
+					public void run() {
+						Log.i(MainActivity.this, "MENIU", "permisiuni: ecranul „Înainte să începi”");
+						firstAsks().show(s.dark);
+					}
+				});
+			}
+		} });
+		// v2.250 (Viorel 30.11): an update option: the app installs the checked new version itself.
+		al.add(new Object[] { Tr.t("Update from the app", "Actualizare din aplicație"), new Runnable() {
+			public void run() {
+				p.toggle("download", Tr.t("Update from the app", "Actualizare din aplicație"), Tr.t("Installs the new version itself, without Downloads", "Instalează singură versiunea nouă, fără Descărcări"), Updater.direct(MainActivity.this), new Runnable() {
+					public void run() {
+						boolean on = !Updater.direct(MainActivity.this);
+						prefs.edit().putBoolean("updDirect", on).apply();
+						Log.i(MainActivity.this, "MENIU", "actualizare din aplicație " + on);
+						onMenu();
+					}
+				});
 			}
 		} });
 		al.add(new Object[] { Tr.t("Night clock", "Ceas noapte"), new Runnable() {
@@ -3816,7 +3836,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		} });
 		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquake", "Cutremur"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), "tour",
-				Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"));
+				Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), Tr.t("Update from the app", "Actualizare din aplicație"));
 		java.util.Collections.sort(al, new java.util.Comparator<Object[]>() {
 			public int compare(Object[] x, Object[] y) {
 				return order.indexOf(x[0]) - order.indexOf(y[0]);
@@ -4912,6 +4932,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		});
 		help.begin(Tr.t("Help", "Ajutor"), Tr.t("Close", "Închide"), s.dark);
+		help.pages(Tr.t("Search in Help", "Caută în Ajutor")); // v2.250 (Viorel): one section at a time, with search
 		// Short texts (v2.80, Viorel 2026-11-07): one or two sentences per function.
 		// v2.240 (Viorel 2026-11-30): the US and the EU texts only where the phone is (or in the hidden mode).
 		boolean us = Region.showUS(this), eu = Region.showEU(this);
@@ -4942,8 +4963,6 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("wxicon"), Tr.t("Weather icons", "Iconurile vremii"), Tr.t("In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.",
 				"În culorile temei; toate se mișcă 3 secunde când se deschide ecranul, după fiecare reîmprospătare sau când se schimbă vremea, și pe widget-uri."));
 		help.entry(mini("compass"), Tr.t("Wind arrow", "Săgeata vântului"), Tr.t("Shows where the wind blows, turned with the phone.", "Arată încotro bate vântul, rotită după telefon."));
-		if (s.hasCompass) help.entry(mini("bigcompass"), Tr.t("Big compass", "Busola mare"), Tr.t("A tap on the Compass box: a big compass, the GPS coordinates, the town you are in (grey) and the 3 nearest towns, each in its colour. A tap on a town in the list or on its mark shows its name and distance on the dial; towns in the same direction are drawn side by side. Share sends a picture of the window with the place, direction, towns, battery, temperatures and wind; Towns shows or hides the marks.",
-				"Atingerea casetei Busolă: o busolă mare, coordonatele GPS, localitatea în care ești (gri) și cele mai apropiate 3 localități, fiecare în culoarea ei. Atingerea unei localități din listă sau a semnului ei arată pe busolă numele și distanța; localitățile din aceeași direcție stau una lângă alta. Partajare trimite o imagine a ferestrei cu locul, direcția, localitățile, bateria, temperaturile și vântul; Localități arată sau ascunde semnele."));
 		help.entry(mini("wifi"), Tr.t("Connection", "Conexiune"), Tr.t("Next to the clock: Wi-Fi (arcs) or mobile data (bars); the full arcs or bars show the signal, the small text the kind (6 = Wi-Fi 6, 5G…). Another network: a globe; struck through without internet.",
 				"Lângă ceas: Wi-Fi (arce) sau date mobile (bare); arcele sau barele pline arată semnalul, textul mic tipul (6 = Wi-Fi 6, 5G…). Altă rețea: glob; tăiat când nu ai internet."));
 		help.entry(mini("camera"), Tr.t("Camera band", "Banda camerei"), Tr.t("In portrait, on phones with the camera in the screen (Android 9+), the clock, the connection and the date sit next to the camera; the town gets the whole row.",
@@ -4957,7 +4976,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Butonul rotund cu iconul cu case: în portret în dreapta numelui localității, în peisaj pe banda de sus, înainte de colț. Deschide lista localităților."));
 		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map (Map / Satellite) with the search at the bottom (your country first, then Europe, the US last), Details and Add; a tap on a town's name picks that town. Select: delete towns (never the last). Reorder: drag the move sign; each town keeps its saved weather. The search shows other towns only when they start like the name typed (at least 6 letters or 60% of it). On a tablet and in landscape the town cards are as wide as their text and stand in rows and columns.",
 				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta (Hartă / Satelit) cu căutarea jos (întâi țara ta, apoi Europa, la sfârșit SUA), Detalii și Adaugă; atingerea numelui unei localități o alege chiar pe ea. Selectare: ștergi localități (niciodată ultima). Reordonare: tragi de semnul de mutare; fiecare localitate își păstrează vremea salvată. Căutarea arată alte localități doar dacă încep ca numele scris (minim 6 litere sau 60% din el). Pe tabletă și în peisaj casetele localităților au lățimea textului și stau pe rânduri și coloane."));
-		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.",
+		help.entry(mini("city"), Tr.t("Towns in ⚙︎", "Localități în ⚙︎"), Tr.t("The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.",
 				"Prima casetă din ⚙︎ (cu modul fermier: Localități & Parcele, cu Parcele în ea). Un rând cu localitatea afișată; ▾ deschide celelalte localități cu ecran principal. Debifarea unei stele șterge localitatea și ecranul ei (cât rămân 2 sau mai multe; ultima e gri și rămâne). Rândul Localități de deasupra deschide lista; pe harta ei, Județ ▾ caută într-un singur județ."));
 		help.entry(mini("swipe"), Tr.t("Left / right on the weather now", "Stânga / dreapta pe vremea de acum"), Tr.t("The next or the previous town of the list (then the parcels); the dots show where you are. With 2 or more towns their tabs show under the name (in farmer mode also the parcels). On another town, a tap on its name opens the list.",
 				"Localitatea următoare sau anterioară din listă (apoi parcelele); punctele arată unde ești. Cu 2 sau mai multe localități, filele lor apar sub nume (în modul fermier și parcelele). Pe altă localitate, atingerea numelui deschide lista."));
@@ -5002,12 +5021,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Comutatorul: notificări pentru cutremurele pe o rază de 300 km de locul tău, verificate la 10 minute, și noaptea cu ecranul stins; o magnitudine revizuită actualizează notificarea. Sub el, pagina cutremurelor recente din jur.") + " " + Tr.t("The page is of the town of the screen shown.", "Pagina e a localității ecranului afișat."));
 		if (us) help.entry(mini("tornado"), Tr.t("Tornadoes", "Tornade"), Tr.t("The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.",
 				"Comutatorul: notificări pentru avertizările de tornadă ale localității tale (NWS). Sub el, alertele și raportările din jur și ce faci.") + " " + Tr.t("The page is of the town of the screen shown.", "Pagina e a localității ecranului afișat."));
-		help.entry(mini("normal"), Tr.t("Morning summary", "Rezumat de dimineață"), Tr.t("Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.",
-				"Face parte din notificări: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă). Se poate opri din setările de notificări ale telefonului."));
+		// v2.250 (Viorel 30.11): Help by screens: notifications and permissions together; the compass on its own.
+		help.section(Tr.t("Notifications", "Notificări"));
 		help.entry(mini("bell"), Tr.t("Notifications", "Notificări"), Tr.t("Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.", "Ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, avertizări noi și cutremure, fiecare o singură dată.")
 				+ " " + Tr.t("Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).", "Și o versiune nouă a aplicației, dacă există (verificată zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile).")
 				+ " " + Tr.t("Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.",
 						"Fiecare fel are canalul lui în setările telefonului (Avertizări meteo, Ploaie, ninsoare și informări, Cutremure, Mod Fermier: parcele, Actualizări aplicație), așa că poți opri unul și le păstrezi pe celelalte."));
+		help.entry(mini("normal"), Tr.t("Morning summary", "Rezumat de dimineață"), Tr.t("Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.",
+				"Face parte din notificări: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă). Se poate opri din setările de notificări ale telefonului."));
+		help.entry(mini("check"), Tr.t("Before you start", "Înainte să începi"), Tr.t("At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.",
+				"La prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând.")
+				+ " " + Tr.t("⚙︎ › Notifications › Permissions opens this page at any time.", "⚙︎ › Notificări › Permisiuni deschide oricând această pagină."));
+		if (s.hasCompass) help.section(Tr.t("Compass", "Busolă"));
+		if (s.hasCompass) help.entry(mini("bigcompass"), Tr.t("Big compass", "Busola mare"), Tr.t("A tap on the Compass box: a big compass, the GPS coordinates, the town you are in (grey) and the 3 nearest towns, each in its colour. A tap on a town in the list or on its mark shows its name and distance on the dial; towns in the same direction are drawn side by side. Share sends a picture of the window with the place, direction, towns, battery, temperatures and wind; Towns shows or hides the marks.",
+				"Atingerea casetei Busolă: o busolă mare, coordonatele GPS, localitatea în care ești (gri) și cele mai apropiate 3 localități, fiecare în culoarea ei. Atingerea unei localități din listă sau a semnului ei arată pe busolă numele și distanța; localitățile din aceeași direcție stau una lângă alta. Partajare trimite o imagine a ferestrei cu locul, direcția, localitățile, bateria, temperaturile și vântul; Localități arată sau ascunde semnele."));
 		help.section(Tr.t("Farmer mode", "Mod Fermier"));
 		help.entry(mini("farm"), Tr.t("Advanced functions", "Funcții avansate"), Tr.t("The card under Towns: Farmer mode and the Earthquakes page.", "Caseta de sub Localități: Mod Fermier și pagina Cutremure."));
 		help.entry(mini("farm"), Tr.t("Farmer mode / Normal mode", "Mod Fermier / Mod Normal"), Tr.t("The Farmer mode switch in ⚙︎ turns it on; the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.",
@@ -5115,14 +5142,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("Errors counts only the real errors not yet fixed; the fixed ones go to their own section at the end of the log, and the network's problems are warnings.",
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));
-		help.entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",
-				"Caută o versiune nouă pe GitHub, cu acordul tău. Aplicația verifică și singură zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile; o versiune nouă apare într-o casetă sus în ⚙︎, iar atingerea ei pornește descărcarea."));
+		help.entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.",
+				"O secțiune odată: un buton de sus o deschide și rămâne colorat. Căutare: scrii 2 litere sau mai multe; se deschide secțiunea cu textul, textul e marcat în mijlocul ecranului, iar › trece la următorul."));
 		help.entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp."));
 		help.entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its data and what's new.", "Despre aplicație, datele ei și ce e nou."));
 		help.section(Tr.t("Updates", "Actualizări"));
-		help.entry(mini("check"), Tr.t("Before you start", "Înainte să începi"), Tr.t("At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.",
-				"La prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând."));
+		help.entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",
+				"Caută o versiune nouă pe GitHub, cu acordul tău. Aplicația verifică și singură zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile; o versiune nouă apare într-o casetă sus în ⚙︎, iar atingerea ei pornește descărcarea."));
 		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată."));
+		help.entry(mini("update"), Tr.t("Update from the app", "Actualizare din aplicație"), Tr.t("An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.",
+				"Opțiune în ⚙︎ › Alerte & Comportament: după verificare, Instalează pornește singur instalarea, fără Descărcări; tu doar o confirmi. Prima dată, telefonul îți cere să permiți instalarea din Meteo Alarm."));
 		help.entry(mini("shield"), Tr.t("Samsung: Auto Blocker", "Samsung: Auto Blocker"), Updater.autoBlocker());
 		// v2.240 (inventar §13): the app installs nothing itself since v5.31; the text said otherwise.
 		help.entry(mini("check"), Tr.t("Before an update", "Înainte de actualizare"), Tr.t("The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.",

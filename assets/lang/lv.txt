@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Slāņa lai
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Peld virs lapas pa labi: portretā zem vietu rindas, blakus brīdinājumiem; ainavā zem pulksteņa.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Atjaunināšanas laikā bulta griežas, arī kā mazs aplis; pēc tam 4 sekundes redzams laiks un tā sakļaujas par ⟳. Pieskāriens atjaunina.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Portretā brīdinājumu lodziņi ir lapā virs temperatūras un pārvietojas augšup kopā ar to.
+Search in Help	Meklēt Palīdzībā
+Nothing found	Nekas nav atrasts
+Next	Nākamais
+Permissions	Atļaujas
+Location, notifications, run in the background	Atrašanās vieta, paziņojumi, darbība fonā
+Update from the app	Atjaunināšana no lietotnes
+Installs the new version itself, without Downloads	Pati instalē jauno versiju, bez Lejupielādēm
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Paziņojumi › Atļaujas jebkurā laikā atver šo lapu.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Pieskaries Instalēt: lietotne sāk instalēšanu; apstiprini to. Pirmajā reizē tālrunis lūgs atļaut instalēšanu no Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Atļauj Meteo Alarm instalēt lietotnes: nākamajā lapā ieslēdz slēdzi, atgriezies un pieskaries Instalēt.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Iespēja ⚙︎ › Brīdinājumi un darbība: pēc pārbaudes Instalēt pats sāk instalēšanu, bez Lejupielādēm; tu to tikai apstiprini. Pirmajā reizē tālrunis lūgs atļaut instalēšanu no Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Pa vienai sadaļai: poga augšā to atver un paliek iekrāsota. Meklēšana: raksti 2 vai vairāk burtus; atveras sadaļa ar tekstu, teksts ir iezīmēts ekrāna vidū, un › pāriet uz nākamo.
+Towns in ⚙︎	Vietas ⚙︎

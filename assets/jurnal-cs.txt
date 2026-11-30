@@ -1,11 +1,15 @@
-Současná verze: v.2.242 · 30.11.2026
-» Tvoje poloha GPS na mapě, ranní souhrn, ověřené aktualizace a widgety se zdobením podle počasí.
+Současná verze: v.2.250 · 30.11.2026
+» Nápověda s hledáním, aktualizace z aplikace; tvoje poloha GPS na mapě, ranní souhrn, ověřené aktualizace a widgety se zdobením podle počasí.
+@help NÁPOVĚDA
+- Jedna sekce najednou, s hledáním; nalezené se zobrazí uprostřed obrazovky.
 @map MAPA POČASÍ
 - Modrá tečka je tvůj telefon; tlačítko ⌖ vystředí mapu na tebe.
 - Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
 @bell OZNÁMENÍ
 - Ranní souhrn (6–10): max./min., nejlepší hodiny venku, biometeo.
+- ⚙︎ › Oznámení › Oprávnění otevře stránku oprávnění.
 @update AKTUALIZACE
+- Možnost: Aktualizace z aplikace, instalace bez Stažených souborů.
 - Nová verze se stáhne do Stažených a před instalací se ověří.
 - Verzi můžeš přeskočit.
 @widget WIDGETY
@@ -16,10 +20,11 @@ Současná verze: v.2.242 · 30.11.2026
 = Stránka Zemětřesení: otevře se hned s naposledy uloženými seznamy v telefonu a aktualizuje je na pozadí.
 
 Verze 2 (v.2.000 – v.2.241)
-AKTUALIZACE
+» Režim farmáře s parcelami a statistikami, mapa počasí, více míst, zemětřesení a nové motivy.
+@update AKTUALIZACE
 - Pole Nová verze: krátké pole nahoře v ⚙︎, když existuje nová verze; klepnutí na něj spustí stahování.
 - Zkontrolovat aktualizace, nebo rámeček nahoře v ⚙︎, když byla nalezena nová verze. Stáhnout: telefon ji stáhne do Stažených a aplikace ji zkontroluje; Instalovat otevře Stažené, kde klepnete na soubor. Přeskočit tuto verzi: už se neohlašuje. Aplikace zkontroluje stažený soubor: tato aplikace, novější verze, stejný podpis; jinak ho smaže. Na Samsungu připomene vypnout Auto Blocker; Zabezpečení otevře jeho stránku.
-HLAVNÍ OBRAZOVKA
+@layers HLAVNÍ OBRAZOVKA
 - Biometeo: v rámečku tlaku poznámka, když se tlak rychle mění (3 hPa a více) nebo bude zítra o 8° chladněji či tepleji; jen orientačně.
 - Hlavní obrazovky: karty pod názvem (na šířku dole): obec a jedna na každý pozemek; klepnutí nebo posun do strany mění obrazovku, + otevře pole nového pozemku. Když se všechny nevejdou, řada se každé 3 sekundy posune o jedno; prst na ní ji na chvíli zastaví.
 - Informace o zemětřesení: klepnutí na pole Zemětřesení je otevře na hlavní obrazovce: mapa, pod ní zóny pocitu a historie hodnoty; barevný čtverec nebo mapa je otevře na celé obrazovce, jako zemětřesení z ⚙︎ › Zemětřesení. V Rumunsku, Francii, Itálii, Nizozemsku, Švýcarsku a Řecku pocházejí oficiální hodnoty nejprve z národního ústavu (INFP, BCSF, INGV, KNMI, SED, NOA), pak z EMSC. V Rumunsku dostávají hodnotu INFP (z infp.ro) i zemětřesení v okolí země.
@@ -32,7 +37,7 @@ HLAVNÍ OBRAZOVKA
 - Tlačítko „aktualizováno“: plave nad stránkou vpravo: na výšku pod výstrahami (bez nich pod řadou obcí), na šířku pod hodinami. Při aktualizaci se jeho šipka točí, i jako malé kolečko; pak se na 4 sekundy ukáže čas a složí se do ⟳. Klepnutí aktualizuje.
 - Tlačítko „Zemětřesení“: Plove vlevo, na řádku tlačítka „aktualizováno“: jen v den se zemětřesením ve tvé zemi nebo s otřesem z jiné země, který byl ve tvé obci pravděpodobně cítit; na konci dne zmizí. Ukazuje svůj název a chvěje se, dokud „aktualizováno“ ukazuje čas, pak zůstane kulaté. Klepnutí otevře ⚙︎ › Zemětřesení.
 - Více obcí: každá obec ze seznamu má svou hlavní obrazovku; přejetí doleva nebo doprava po aktuálním počasí přejde na další, v pořadí seznamu.
-NASTAVENÍ
+@gear NASTAVENÍ
 - Export / Import: přepínače pro obsah souboru (také plodiny a údaje o pěstování, oznámení pozemků, koš pozemků, oznámení, mapa, widgety, historie zemětřesení, deník); při Exportu a Importu se obce a pozemky zaškrtávají jednotlivě; tlačítko Aa mění velikost textu.
 - Jazyk zobrazení: v ⚙︎ angličtina a jazyk země; Další jazyky: ostatní jazyky země, velké jazyky EU, rumunština a jazyk telefonu (v USA jen angličtina a španělština).
 - Motivy: 6 motivů s vlastním pozadím, kartami a barvou (Grafit, Pivoňka, Med, Les, Oceán, Levandule), každý světlý i tmavý; tečky v ⚙︎ › Motiv mají barvu motivu.
@@ -43,16 +48,16 @@ NASTAVENÍ
 - Pokročilé funkce: karta pod Obcemi: Režim zemědělce a stránka Zemětřesení.
 - Návod: v kartě Upozornění: krátký návod, co ukazuje každá část obrazovek. Brzy (zatím šedé).
 - Protokol: velikost, řádky a chyby na kartě; Zobrazit protokol otevře řádky (Vše, Chyby, Dnes, Včera; dlouhé klepnutí zkopíruje řádek); Sdílet a Uložit dole na obrazovce. Opravené chyby jsou na konci protokolu a nepočítají se; problémy sítě jsou varování.
-OBCE
+@city OBCE
 - Hledání na mapě: lupa otevře mapu s hledáním dole; klepnutí na místo nebo na název obce ukáže její teplotu, Podrobnosti (další dny) a Přidat. Mapa je jednoduchá a světlá, s názvy obcí psanými velkým písmem (i na mapě pozemků). Jiné obce se ukážou, jen když začínají jako zadaný název (aspoň 6 písmen nebo 60 % z něj).
 - Karty obcí: na tabletu a na šířku jsou široké jako jejich text a stojí v řádcích a sloupcích; na výšku na telefonu má příliš dlouhý název menší písmo; na šířku si hledání drží velikost z výšky.
 - Seznam obcí: tlačítko Obce otevře seznam v barvě motivu; Vybrat smaže jednu nebo více (poslední zůstane) a znak ⌃⌄ podržený a tažený nahoru nebo dolů mění pořadí; každá obec si ponechá uložené počasí.
-OZNÁMENÍ
+@bell OZNÁMENÍ
 - Nová verze: se zapnutými oznámeními aplikace kontroluje GitHub 2 týdny po aktualizaci každý den, pak jednou za 7 dní, a oznámí novou verzi v oznámeních Androidu; klepnutí otevře Zkontrolovat aktualizace.
 - Ranní souhrn: jednou ráno (6–10) tiché oznámení s nejvyšší a nejnižší teplotou dne, deštěm, nejlepšími hodinami venku a při rychlé změně tlaku nebo teploty poznámkou o biometeo (jen orientačně). Lze ho ztlumit v nastavení oznámení telefonu.
 - Vlastní kanály: výstrahy před počasím, déšť a sníh, zemětřesení, pozemky a aktualizace mají každý svůj kanál v nastavení telefonu; jeden můžete vypnout a ostatní nechat.
 - Zemětřesení: kontrolována každých 10 minut, i v noci s vypnutou obrazovkou; revidovaná magnituda aktualizuje oznámení a klepnutí na něj otevře mapu.
-POZEMKY
+@parcel POZEMKY
 - Bubliny ve Statistice: klepnutí na hodinu v okně postřiku, den v grafech nebo řádek půdy otevře bublinu s vysvětlením; okno postřiku se posouvá samo.
 - Historie a předpověď: přetáhněte ukazatel na den v minulosti; jeho hodnoty se zobrazí v rámečku pod grafem a po 10 s se vrátí na dnešek.
 - Koš: smazaný pozemek jde do koše s ↺ vedle tlačítka GPS (červená tečka je počítá) a zůstane 15 dní; kulaté tlačítko ho obnoví (má-li uložený pozemek jeho název: nový název nebo nahradit).
@@ -64,26 +69,27 @@ POZEMKY
 - Upravit pozemek: tužka otevře stránku pozemku: název, plodina (seznam podle sezóny data setí nebo Jiná plodina…), datum setí, plocha; rohy se posouvají na mapě.
 - Vrstvy počasí: na mapě pozemků se pole pod ＋ a − otevře se Satelitem, Mapou, Oblačností, Teplotami (barvy) a Deštěm (mm za hodinu) a pak se složí na vaši volbu; jedna vrstva najednou, s názvem, časem a legendou nad kartami; Déšť se zapne jen tehdy, když prší teď nebo v příštích 2 hodinách (místo radaru).
 - Vylepšení vzhledu a opravy nahlášených chyb.
-WIDGETY
+@widget WIDGETY
 - Dekorace podle počasí: na pozadí widgetu podle aktuálního počasí: sníh na okraji, rampouchy, mlha, jinovatka, déšť, bouřka, vítr, horko nebo slunce. Nehybná, kreslí se při každé aktualizaci; přepínač v nastavení widgetu.
 - Klepnutí na widget: V nastavení widgetu: otevře aplikaci, aktualizuje počasí nebo otevře kompas.
 - Motiv aplikace: podrž widget › Nastavení, nebo ⚙︎ › Widgety: obec, pozadí, barvy (podle počasí, telefonu, motiv aplikace nebo tmavé).
 
 Verze 1.4 (v.1.400 – v.1.520)
-AKTUALIZACE
+» Stránka Parcely, hlavní obrazovka po oddílech, nová nastavení a motivy ikon.
+@update AKTUALIZACE
 - Aktualizace: aplikace už sama aktualizace nehledá, jen když klepnete na ⚙︎ › Zkontrolovat aktualizace; nová verze se stáhne v prohlížeči a nainstalujete ji ze staženého souboru.
-HLAVNÍ OBRAZOVKA
+@layers HLAVNÍ OBRAZOVKA
 - Hlavní obrazovka: stránka se posouvá pod sklem nahoře, po částech (Příští hodiny, Předpověď na pět dní, Podrobnosti počasí); tlačítka a baterie plují dole.
 - Předpověď na pět dní: dny 3–5 se posouvají samy každé 3 sekundy až do prvního dotyku.
 - Velký kompas: klepnutí na obec v seznamu ukáže její značku na kompasu; obce ve stejném směru se už nepřekrývají.
-NASTAVENÍ
+@gear NASTAVENÍ
 - Jazyk zobrazení: tlačítka v ⚙︎, po 2 v řadě: angličtina a jazyky země (v USA angličtina a španělština); v Rumunsku „Další jazyky (menšiny)“ ukáže ostatní.
 - Motiv ikon: 6 motivů ikon počasí (Klasické, Lesklé, Ploché, Realistické, Atmosférické, Obrysové), volba barevnými tečkami v ⚙︎; v aplikaci i ve widgetech.
 - Nastavení: nabídka ⚙︎ je teď okno s oddíly, přepínači, barevnými motivy a lištou Systém a podpora; obnovuje se tažením obrazovky dolů nebo klepnutím na „aktualizováno“.
-OZNÁMENÍ
+@bell OZNÁMENÍ
 - Tornáda (USA): oznámení o tornádech pro vaši obec se zapínají a vypínají v ⚙︎.
 - Zemětřesení: oznámení jen o zemětřeseních nejvýše 300 km od vašeho místa; zapínají a vypínají se v ⚙︎.
-POZEMKY
+@parcel POZEMKY
 - Body pozemku: + Bod přidá až 3 další body (nejvýše 7), Kruh je rozmístí rovnoměrně na kruhu, dlouhé podržení bodu ho smaže.
 - Koš: smazaný pozemek jde na 15 dní do koše pod tlačítkem GPS a odtud ho lze obnovit.
 - Nový pozemek: špendlík začíná uprostřed viditelné mapy; tlačítko GPS ho přesune tam, kde jsi.
@@ -91,14 +97,15 @@ POZEMKY
 - Stránka Pozemky: karty pozemků (název, souřadnice, tužka, Statistika · PDF, zvonek, koš) plují nad mapou, v řadě dole nebo ve sloupci vpravo; ＋, i karta ＋, otevře okno nového pozemku.
 - Špendlíky na mapě: klepnutí na špendlík přiblíží mapu na pozemek a ukáže jeho název; druhé klepnutí ukáže jeho body.
 - Zobrazení mapy: kulatá tlačítka pod ＋/− přepínají satelit a mapu a ukazují srážkový radar za poslední 2 hodiny.
-REŽIM FARMÁŘE
+@farm REŽIM FARMÁŘE
 - Karty: obec a pozemky v kartách pod názvem (na šířku dole); obrazovka pozemku v částech 1–4.
 - Provozní stav: na obrazovce pozemku, jen když je třeba, verdikt pro postřik, jeho důvod a rizika příštích 24 hodin.
 - Tlačítko farmáře: tlačítko s listem vedle tlačítek vypne režim farmáře; jiná obec ho zachová.
 - Vylepšení vzhledu a opravy nahlášených chyb.
 
 Verze 1.3 (v.1.300 – v.1.352)
-HLAVNÍ OBRAZOVKA
+» Velký kompas, okénka s vysvětlením a widget 4x2 · seznam.
+@layers HLAVNÍ OBRAZOVKA
 - Export / Import: přenese místa, oblíbené, parcely a nastavení do jiného zařízení pomocí souboru (Uložit, Sdílet; Import s volbou Přidat nebo Nahradit).
 - Ikony počasí: v barvách motivu; všechny se 3 sekundy pohybují, i po každém obnovení a na widgetech.
 - Pole: klepnutí na kterékoli pole ukáže hodnotu nahoře a vysvětlení pod ní.
@@ -107,37 +114,39 @@ HLAVNÍ OBRAZOVKA
 - Velký kompas: klepnutí na pole Kompas ukáže kompas, souřadnice GPS a 3 nejbližší obce barevně; Sdílet pošle souřadnice.
 - Velký kompas: obec, ve které jste, je první (šedě); Sdílet pošle i obrázek okna, blízké obce se vzdálenostmi, baterii, teploty (vzduch, země, ve výšce telefonu) a vítr.
 - Výstrahy: klepnutí na pole kódu nebo informace ukáže nahoře hodnoty z předpovědi (nárazy, množství, teploty), pak interval a vysvětlení.
-WIDGETY
+@widget WIDGETY
 - Widget 4x2 · seznam: velká teplota a další 4 dny (po jedné ikoně) nebo hodiny, podle volby v nastavení; obec se značkou z kompasu.
 - Widgety: barevné čáry kódů na každém widgetu, bez textu VÝSTRAHA; bez kódů jedna modrá čára s první platnou informací (např. Jinovatka).
 
 Verze 1.2 (v.1.200 – v.1.292)
-AKTUALIZACE
+» Aktualizace ze tří zdrojů, větší režim farmáře, nová oznámení a 6 barevných motivů.
+@update AKTUALIZACE
 - Aktualizace ze tří zdrojů: GitHub, druhý server GitHubu a Google Drive.
 - Aktualizace: nejdřív se ověří připojení, již stažená verze se hned nainstaluje, až 5 pokusů, když GitHub neodpovídá, a zobrazí se důvod.
 - Před aktualizací kontrola oprávnění k instalaci a poznámka o Auto Blocker (Samsung) s tlačítkem do nastavení.
-HLAVNÍ OBRAZOVKA
+@layers HLAVNÍ OBRAZOVKA
 - Graf srážek a pole 4 hodin: klepnutí ukáže pravděpodobnost a množství pro každou hodinu a pak vysvětlí graf.
 - Ikona připojení vedle hodin: Wi-Fi nebo mobilní data se silou signálu a typem (Wi-Fi 6, 5G…), nebo bez internetu.
 - Ikony počasí: v barvách motivu; velká a ty u dnů se 3 sekundy pohybují, i po každém obnovení.
 - Pás kamery: na výšku jsou hodiny, připojení a datum vedle kamery (Android 9+).
 - Pole INFORMACE v Evropě: jinovatka, mráz, mlha, mrznoucí déšť, silný vítr.
 - Srážky 12 hodin: když prší nebo sněží jen část doby, pole po 4 hodinách (Deště nebo Sněžení, s hodinami) místo grafu.
-MOTIVY
+@palette MOTIVY
 - 6 barevných motivů (Monochromatický, Šalvěj, Levandule, Nebe, Broskev, Růže), každý světlý i tmavý: ⚙︎ › Motiv.
-OZNÁMENÍ
+@bell OZNÁMENÍ
 - Oznámení jako v aplikaci Počasí v telefonu („Místo | Déšť“): déšť nebo sníh během hodiny a po 20. hodině na zítřek, pro obec i parcely; žádné oznámení, když Open-Meteo znovu odpoví.
 - Při změně obce se oznámení staré obce odstraní.
 - Samostatná oznámení INFORMACE pro každou parcelu: jinovatka, mráz, mlha, mrznoucí déšť, silné nárazy.
 - Samostatné oznámení INFORMACE i pro obec.
-POZEMKY
+@parcel POZEMKY
 - Oznámení pro pozemky, volená tlačítkem zvonku na mapě: déšť, vítr, sníh, sucho.
-REŽIM FARMÁŘE
+@farm REŽIM FARMÁŘE
 - Režim farmáře: nová pole za Vodou v půdě: Postřik, Vodní bilance, Bouřky, Teplotní sumy, 16 dní.
 - V USA v režimu farmáře: pole NWS, Sucho, Požár, Kroupy.
 - Vylepšení vzhledu a opravy nahlášených chyb.
 
 Verze 1.1 (v.1.100 – v.1.191)
+» Všechny jazyky EU, zemětřesení, oznámení, parcely a Spojené státy.
 - Všechny úřední jazyky EU a ukrajinština.
 - Stránka Zemětřesení.
 - Oznámení s tvým souhlasem: déšť nebo sníh, výstrahy, zemětřesení.
@@ -153,6 +162,7 @@ Verze 1.1 (v.1.100 – v.1.191)
 - Vylepšení vzhledu a opravy nahlášených chyb.
 
 Verze 1.0 (v.1.000 – v.1.093)
+» První verze: počasí, výstrahy a widgety Meteo Alarm Kindle v telefonu.
 - Vznikla z Meteo Alarm Kindle: jeho obrazovka převedená na telefony a tablety s Androidem.
 - Počasí teď, příští hodiny, srážky na 12 hodin a 5 dní.
 - Políčka: Slunce / Měsíc, UV, Pyl, Vlhkost, Kvalita vzduchu, Tlak, Vítr, Viditelnost, Kompas, Zemětřesení.

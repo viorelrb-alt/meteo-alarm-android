@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Η ώρα �
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Αιωρείται πάνω από τη σελίδα, δεξιά: σε κατακόρυφη κάτω από τη σειρά τοποθεσιών, δίπλα στις προειδοποιήσεις· σε οριζόντια κάτω από το ρολόι.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Κατά την ενημέρωση το βέλος του γυρίζει, και ως μικρός κύκλος· μετά η ώρα φαίνεται 4 δευτερόλεπτα και διπλώνει σε ⟳. Ένα πάτημα ενημερώνει.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Σε κατακόρυφη τα πλαίσια προειδοποιήσεων βρίσκονται στη σελίδα, πάνω από τη θερμοκρασία, και ανεβαίνουν μαζί της.
+Search in Help	Αναζήτηση στη Βοήθεια
+Nothing found	Δεν βρέθηκε τίποτα
+Next	Επόμενο
+Permissions	Άδειες
+Location, notifications, run in the background	Τοποθεσία, ειδοποιήσεις, εκτέλεση στο παρασκήνιο
+Update from the app	Ενημέρωση από την εφαρμογή
+Installs the new version itself, without Downloads	Εγκαθιστά μόνη της τη νέα έκδοση, χωρίς τις Λήψεις
+⚙︎ › Notifications › Permissions opens this page at any time.	Το ⚙︎ › Ειδοποιήσεις › Άδειες ανοίγει αυτή τη σελίδα οποιαδήποτε στιγμή.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Πάτησε Εγκατάσταση: η εφαρμογή ξεκινά την εγκατάσταση· επιβεβαίωσέ την. Την πρώτη φορά, το τηλέφωνο σού ζητά να επιτρέψεις εγκαταστάσεις από το Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Επίτρεψε στο Meteo Alarm να εγκαθιστά εφαρμογές: άναψε τον διακόπτη στην επόμενη σελίδα, γύρισε πίσω και πάτησε Εγκατάσταση.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Επιλογή στο ⚙︎ › Ειδοποιήσεις και συμπεριφορά: μετά τον έλεγχο, το Εγκατάσταση ξεκινά μόνο του την εγκατάσταση, χωρίς τις Λήψεις· εσύ απλώς την επιβεβαιώνεις. Την πρώτη φορά, το τηλέφωνο σού ζητά να επιτρέψεις εγκαταστάσεις από το Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Μία ενότητα τη φορά: ένα κουμπί πάνω την ανοίγει και μένει χρωματισμένο. Αναζήτηση: γράψε 2 ή περισσότερα γράμματα· ανοίγει η ενότητα με το κείμενο, το κείμενο σημειώνεται στη μέση της οθόνης και το › πηγαίνει στο επόμενο.
+Towns in ⚙︎	Τοποθεσίες ⚙︎

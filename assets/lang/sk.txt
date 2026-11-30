@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Čas vrstvy
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Pláva nad stránkou vpravo: na výšku pod riadkom miest, vedľa výstrah; na šírku pod hodinami.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Pri aktualizácii sa jeho šípka točí, aj ako malý krúžok; potom sa na 4 sekundy ukáže čas a zloží sa do ⟳. Ťuknutie aktualizuje.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Na výšku sú okienka výstrah na stránke nad teplotou a posúvajú sa s ňou nahor.
+Search in Help	Hľadať v Pomocníkovi
+Nothing found	Nič sa nenašlo
+Next	Ďalej
+Permissions	Povolenia
+Location, notifications, run in the background	Poloha, upozornenia, beh na pozadí
+Update from the app	Aktualizácia z aplikácie
+Installs the new version itself, without Downloads	Sama nainštaluje novú verziu, bez Stiahnutých súborov
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Upozornenia › Povolenia otvorí túto stránku kedykoľvek.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Ťukni na Inštalovať: aplikácia spustí inštaláciu; potvrď ju. Prvýkrát ťa telefón požiada, aby si povolil inštalácie z Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Povoľ Meteo Alarm inštalovať aplikácie: na ďalšej stránke zapni prepínač, vráť sa a ťukni na Inštalovať.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Možnosť v ⚙︎ › Upozornenia a správanie: po kontrole Inštalovať sám spustí inštaláciu, bez Stiahnutých súborov; ty ju len potvrdíš. Prvýkrát ťa telefón požiada, aby si povolil inštalácie z Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Jedna sekcia naraz: tlačidlo hore ju otvorí a zostane farebné. Hľadanie: napíš 2 a viac písmen; otvorí sa sekcia s textom, text je označený v strede obrazovky a › prejde na ďalší.
+Towns in ⚙︎	Obce ⚙︎

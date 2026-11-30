@@ -282,7 +282,7 @@ public class Widget extends AppWidgetProvider {
 	 * orange orange; red = red red red; two codes = the worse one, gray, the other; three = red orange yellow.
 	 */
 	static int[] pills(int[] levels) {
-		final int G = ro.meteoalarm.android.core.Theme.hued(GRAY, ro.meteoalarm.android.core.Theme.pal); // v2.230: the theme's hue
+		final int G = 0x8CA9A9A9; // v2.250 (Viorel 30.11): the pills not used are a plain, faint grey (no theme hue)
 		int[] col = { G, YELLOW, ORANGE, RED };
 		if (levels.length == 1) {
 			int l = levels[0];

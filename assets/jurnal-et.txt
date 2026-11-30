@@ -1,11 +1,15 @@
-Praegune versioon: v.2.242 · 30.11.2026
-» Sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+Praegune versioon: v.2.250 · 30.11.2026
+» Abi otsinguga, uuendus rakendusest; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+@help ABI
+- Üks jaotis korraga, otsinguga; leitu on ekraani keskel.
 @map ILMAKAART
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
+- ⚙︎ › Teavitused › Load avab lubade lehe.
 @update UUENDUSED
+- Valik: Uuendus rakendusest, paigaldab ilma Allalaadimisteta.
 - Uus versioon läheb Allalaadimistesse ja seda kontrollitakse enne paigaldamist.
 - Versiooni saab vahele jätta.
 @widget VIDINAD
@@ -16,11 +20,12 @@ Praegune versioon: v.2.242 · 30.11.2026
 = Täiendavad funktsioonid: kaart Asulate all: Põllumehe režiim ja Maavärinate leht.
 
 Versioon 2 (v.2.000 – v.2.241)
-ASULAD
+» Põllumehe režiim põllulappide ja statistikaga, ilmakaart, mitu kohta, maavärinad ja uued teemad.
+@city ASULAD
 - Asulakaardid: tahvelarvutis ja rõhtpaigutuses on need oma teksti laiused ning seisavad ridades ja veergudes; püstpaigutuses telefonis saab liiga pikk nimi väiksemad tähed; rõhtpaigutuses säilitab otsing püstpaigutuse suuruse.
 - Asulate loend: nupp Asulad avab loendi teema värvis; Vali kustutab ühe või mitu (viimane jääb), ning märk ⌃⌄ all hoituna ja üles või alla lohistatuna muudab järjekorda; iga asula säilitab salvestatud ilma.
 - Otsing kaardil: luup avab kaardi, otsing all; koha või asula nime puudutus näitab selle temperatuuri, Üksikasjad (järgmised päevad) ja Lisa. Kaart on lihtne ja hele, asulate nimed on kirjutatud suurelt (ka põldude kaardil). Teised asulad ilmuvad ainult siis, kui need algavad nagu sisestatud nimi (vähemalt 6 tähte või 60% sellest).
-PÕHIEKRAAN
+@layers PÕHIEKRAAN
 - Alumised nupud: nende nimed on ekraani avamisel 3 sekundit nende all, siis ainult nupud; tõmba kapsel üles, et neid uuesti näha. Sisselülitatud nupp paistab sissevajutatuna, rõngaga.
 - Biometeo: rõhu kastis märkus, kui rõhk muutub kiiresti (3 hPa või rohkem) või homme on 8° külmem või soojem; ainult suunav.
 - Heledus: näitab heleduse riba vasakul; puudutus ☀-le selle otsas annab ekraanile tagasi automaatse heleduse (☀ muutub kollaseks, teade kinnitab seda).
@@ -33,7 +38,7 @@ PÕHIEKRAAN
 - Nuppude nimed: ümmargune nupp, mis jääb puudutamisel ekraanile, näitab oma nime väikeses mullis umbes 1,5 sekundit.
 - Parimad tunnid õues: sademete graafiku mullis: kaks päevavalgustundi kõige väiksema vihma ja tuulega ning kõige mahedama temperatuuriga.
 - Põhiekraanid: sakid nime all (rõhtsas all): asula ja üks iga põllu kohta; puudutus või külgsuunas libistus vahetab ekraani, + avab uue põllu kasti. Kui kõik ei mahu, liigub rida iga 3 sekundi järel ühe võrra; sõrm selle peal peatab selle mõneks ajaks.
-PÕLLULAPID
+@parcel PÕLLULAPID
 - Ajalugu ja prognoos: lohista näidik möödunud päevale; selle väärtused ilmuvad graafiku all olevasse kasti ja 10 s pärast naaseb see tänasele.
 - Ilmakihid: põldude kaardil avaneb kast ＋ ja − all valikutega Satelliit, Kaart, Pilved, Temperatuurid (värvid) ja Vihm (mm tunnis) ning paneb end siis sinu valikule kokku; üks kiht korraga, nime, aja ja legendiga kaartide kohal; Vihm lülitub sisse ainult siis, kui sajab praegu või järgmise 2 tunni jooksul (radari asemel).
 - Mullid statistikas: pritsimisakna tunni, graafikute päeva või mullarea puudutus avab selgitusega mulli; pritsimisaken liigub ise.
@@ -44,7 +49,7 @@ PÕLLULAPID
 - Statistika põhiekraanil: see avaneb tööoleku all (rõhtpaigutuses vasakul); ‹ sulgeb selle ja teise põllu vahekaart hoiab selle alles.
 - Statistika: igale põllule Päeva tegevus ja 4 vahekaarti: Tegevus (pritsimisaken tund tunnilt, tilkade kuivamine (ΔT), tuul, märg leht), Vesi ja muld (vihm, aurumine, muld 6 ja 18 cm sügavusel), Hooaeg (kraadipäevad võrreldes mullusega, hinnanguline faas) ja Riskid 72 h (seenhaigused, maapinnaöökülm, kuumus, tuul ja rahe); salvestamine PDF- või CSV-failina.
 - Tööolek: üleval kultuur ja külvikuupäev; kultuuriga arvestab otsus ka tilkade kuivamist (ΔT) ja selle haigust.
-SEADED
+@gear SEADED
 - Abi: pikad tekstid on jagatud oma ikoonidega osadeks või näitavad 2 rida ja Näita kõike ▾; rõhtpaigutuses 2 veerus ning jaotise nupu puudutus vilgutab selle piirjoont kaks korda.
 - Aken Seaded: ⚙︎ avab seaded jaotistena; lüliti lülitab funktsiooni kohe sisse või välja. Sulgub X-iga või puudutusega väljaspool. Rõhtpaigutuses avaneb vasakul 2 veerus, pealkiri ühel real: lohista parema serva riba vasakule ühe veeru jaoks, paremale kahe jaoks; X kõrval olev nupp toob 2 veergu tagasi. Kuva on viimane. Süsteem & Tugi näitab nimesid 3 sekundit, siis ainult nuppe; telefonis rõhtpaigutuses on see allservas hõljuv kast, mis voldib end ⋯-ks (sang laiendab seda), tahvlis üks rida.
 - Asulad: ⚙︎ esimene kaart (põllumehe režiimis: Asulad & Põllud, koos põldudega). Üks rida näidatava asulaga; ▾ avab teised pealehega asulad. Tähe eemaldamine kustutab asula ja selle ekraani (kuni alles on 2 või rohkem; viimane on hall ja jääb). Selle kohal olev rida Kohad avab nimekirja; selle kaardil otsib Maakond ▾ ühest maakonnast.
@@ -55,26 +60,27 @@ SEADED
 - Logi: suurus, read ja vead kaardil; Vaata logi avab read (Kõik, Vead, Täna, Eile; pikk puudutus kopeerib rea); Jaga ja Salvesta ekraani allosas. Parandatud vead on logi lõpus ja neid ei loeta; võrguprobleemid on hoiatused.
 - Teemad: 6 teemat oma tausta, kaartide ja värviga (Grafiit, Pojeng, Mesi, Mets, Ookean, Lavendel), igaüks hele ja tume; täpid ⚙︎ › Teema all on teema värvi.
 - Õpetus: kaardil Märguanded: lühike õpetus selle kohta, mida iga ekraaniosa näitab. Peagi (praegu hall).
-TEAVITUSED
+@bell TEAVITUSED
 - Hommikune kokkuvõte: kord hommikul (6–10) vaikne teade päeva kõrgeima ja madalaima temperatuuri, vihma, parimate õuetundide ja, kui rõhk või temperatuur muutub kiiresti, biometeo märkusega (ainult suunav). Selle saab vaigistada telefoni teavituste seadetes.
 - Maavärinad: kontrollitakse iga 10 minuti järel, ka öösel kustunud ekraaniga; täpsustatud magnituud uuendab teadet ja selle puudutus avab kaardi.
 - Oma kanalid: ilmahoiatustel, vihmal ja lumel, maavärinatel, põldudel ja uuendustel on igaühel oma kanal telefoni seadetes; saad ühe välja lülitada ja teised alles jätta.
 - Uus versioon: kui teated on sees, kontrollib rakendus GitHubi iga päev 2 nädalat pärast uuendust, siis kord 7 päeva jooksul, ja teatab uuest versioonist Androidi teadetes; puudutus avab Kontrolli uuendusi.
-UUENDUSED
+@update UUENDUSED
 - Kast Uus versioon: lühike kast ⚙︎ ülaosas, kui uus versioon on olemas; selle puudutus alustab allalaadimist.
 - Disainiparandused ja teatatud vigade parandused.
 - Kontrolli uuendusi või kast ⚙︎ ülaosas, kui leiti uus versioon. Laadi alla: telefon laadib selle allalaadimiste kausta ja rakendus kontrollib seda; Paigalda avab allalaadimised, kus puudutad faili. Jäta see versioon vahele: sellest enam ei teatata. Rakendus kontrollib allalaaditud faili: see rakendus, uuem versioon, sama allkiri; muidu kustutab selle. Samsungil tuletab meelde Auto Blocker välja lülitada; Turvalisus avab selle lehe.
-VIDINAD
+@widget VIDINAD
 - Kaunistus ilma järgi: vidina taustal praeguse ilma järgi: lumi serval, jääpurikad, udu, härmatis, vihm, äike, tuul, kuumus või päike. Liikumatu, joonistatakse igal värskendusel; lüliti vidina seadetes.
 - Rakenduse teema: hoia vidinat › Seaded, või ⚙︎ › Vidinad: asula, taust, värvid (ilma järgi, telefoni, rakenduse teema või tume).
 - Vidina puudutus: vidina seadetes: avab rakenduse, värskendab ilma või avab kompassi.
 
 Versioon 1.4 (v.1.400 – v.1.520)
-PÕHIEKRAAN
+» Leht Põllulapid, põhiekraan jaotistena, uued seaded ja ikooniteemad.
+@layers PÕHIEKRAAN
 - Põhiekraan: leht kerib ülemise klaasi all jaotiste kaupa (Järgmised tunnid, Viie päeva prognoos, Ilma üksikasjad); nupud ja aku hõljuvad all.
 - Suur kompass: puudutus asulal loendis näitab selle märki kompassil; samas suunas asulad ei kattu enam.
 - Viie päeva prognoos: päevad 3–5 vahetuvad ise iga 3 sekundi järel kuni esimese puudutuseni.
-PÕLLULAPID
+@parcel PÕLLULAPID
 - Kaardivaated: ＋/− all olevad ümarad nupud vahetavad satelliiti ja kaarti ning näitavad viimase 2 tunni sajuradarit.
 - Leht Põllud: põldude kaardid (nimi, koordinaadid, pliiats, Statistika · PDF, kell, prügikast) hõljuvad kaardi kohal, reas all või veerus paremal; ＋, ka vahekaart ＋, avab uue põllu kasti.
 - Nööpnõelad kaardil: nööpnõela puudutus suumib kaardi põllule ja näitab selle nime; teine puudutus näitab selle punkte.
@@ -82,23 +88,24 @@ PÕLLULAPID
 - Põllu punktid: + Punkt lisab kuni 3 punkti juurde (kõige rohkem 7), Ring paigutab need ühtlaselt ringile, pikk vajutus punktil kustutab selle.
 - Prügikast: kustutatud põld läheb 15 päevaks GPS-nupu all olevasse prügikasti ja selle saab sealt taastada.
 - Uus põld: nööpnõel alustab nähtava kaardi keskelt; GPS-nupp viib selle sinna, kus sa oled.
-PÕLLUMEHE REŽIIM
+@farm PÕLLUMEHE REŽIIM
 - Põllumehe nupp: nuppude kõrval olev lehenupp lülitab põllumehe režiimi välja; teine koht jätab selle alles.
 - Tööolek: põllulapi ekraanil, ainult vajadusel, pritsimise otsus, põhjus ja järgmise 24 tunni riskid.
 - Vahelehed: koht ja põllulapid vahelehtedena nime all (rõhtpaigutuses all); põllulapi ekraan jaotistes 1–4.
-SEADED
+@gear SEADED
 - Ikoonide teema: 6 ilmaikoonide teemat (Klassikaline, Läikiv, Lame, Realistlik, Atmosfääriline, Kontuur), valitakse värviliste täppidega menüüs ⚙︎; rakenduses ja vidinatel.
 - Kuvakeel: nupud ⚙︎ menüüs, 2 reas: inglise ja riigi keeled (USA-s inglise ja hispaania); Rumeenias näitab „Muud keeled (vähemused)” ülejäänuid.
 - Seaded: menüü ⚙︎ on nüüd aken jaotiste, lülitite, värviteemade ja ribaga Süsteem ja tugi; värskendamiseks tõmba ekraani alla või puuduta „uuendatud“.
-TEAVITUSED
+@bell TEAVITUSED
 - Maavärinad: teavitused ainult maavärinatest kuni 300 km sinu kohast; lülitatakse sisse või välja menüüs ⚙︎.
 - Tornaadod (USA): sinu asula tornaaditeavitused lülitatakse sisse või välja menüüs ⚙︎.
-UUENDUSED
+@update UUENDUSED
 - Uuendused: rakendus ei otsi enam ise uuendusi, ainult siis, kui puudutad ⚙︎ › Kontrolli uuendusi; uus versioon laaditakse alla brauseris ja sina paigaldad selle allalaaditud failist.
 - Disainiparandused ja teatatud vigade parandused.
 
 Versioon 1.3 (v.1.300 – v.1.352)
-PÕHIEKRAAN
+» Suur kompass, selgitustega kastid ja vidin 4x2 · loend.
+@layers PÕHIEKRAAN
 - Asukoht: külad, millest läbi sõidad, lisatakse maakonna loendisse (7 päevaks või jäädavalt, kui käid seal tihti); kompass näitab ka külasid.
 - Asukoht: teises riigis või USA osariigis laaditakse väikesed asulad alla üks kord, kui oled seal esimest korda internetiga, kompassi ja kohtade loendi jaoks.
 - Eksport / Import: viib sinu kohad, lemmikud, põllud ja seaded faili abil teise seadmesse (Salvesta, Jaga; Import valikuga Lisa või Asenda).
@@ -107,37 +114,39 @@ PÕHIEKRAAN
 - Kastid: puudutus mis tahes kastil näitab ülal väärtust ja all selgitusi.
 - Suur kompass: koht, kus oled, on esimene (hall); Jaga saadab ka akna pildi, lähedal asuvad kohad koos kaugustega, aku, temperatuurid (õhk, maapind, telefoni kõrgusel) ja tuule.
 - Suur kompass: puudutus kastil Kompass näitab kompassi, GPS-koordinaate ja 3 lähimat asulat värvides; Jaga saadab koordinaadid.
-VIDINAD
+@widget VIDINAD
 - Vidin 4x2 · loend: suur temperatuur ja järgmised 4 päeva (igaüks üks ikoon) või tunnid, valitav seadetes; koht kompassi kohamärgiga.
 - Vidinad: koodide värvilised jooned igal vidinal, ilma tekstita HOIATUS; koodideta üks sinine joon esimese kehtiva teabega (nt Härmatis).
 
 Versioon 1.2 (v.1.200 – v.1.292)
-PÕHIEKRAAN
+» Uuendused kolmest allikast, suurem põllumehe režiim, uued teavitused ja 6 värviteemat.
+@layers PÕHIEKRAAN
 - Ilmaikoonid: teema värvides; suur ja päevade omad liiguvad 3 sekundit, ka pärast iga värskendust.
 - Kaamera riba: püstpaigutuses on kell, ühendus ja kuupäev kaamera kõrval (Android 9+).
 - Sademed 12 tundi: kui sajab vihma või lund ainult osa ajast, 4-tunnised kastid (Vihm või Lumi, kellaaegadega) graafiku asemel.
 - Sademete graafik ja 4-tunnised kastid: puudutus näitab iga tunni tõenäosust ja hulka ning selgitab siis graafikut.
 - TEAVE-kastid Euroopas: härmatis, öökülm, udu, jäide, tugev tuul.
 - Ühenduse ikoon kella kõrval: Wi-Fi või mobiilne andmeside koos signaali tugevuse ja tüübiga (Wi-Fi 6, 5G…) või internetita.
-PÕLLULAPID
+@parcel PÕLLULAPID
 - Põllulappide teavitused, valitakse kaardi kellanupuga: vihm, tuul, lumi, põud.
-PÕLLUMEHE REŽIIM
+@farm PÕLLUMEHE REŽIIM
 - Põllumehe režiim: uued kastid pärast Vesi mullas: Pritsimine, Veebilanss, Tormid, Kraadpäevad, 16 päeva.
 - USA-s põllumehe režiimis: kastid NWS, Põud, Tulekahju, Rahe.
-TEAVITUSED
+@bell TEAVITUSED
 - Asula vahetamisel eemaldatakse vana asula teavitused.
 - Eraldi TEATE-märguanded iga põllu kohta: hall, külm, udu, jäävihm, tugevad puhangud.
 - Eraldi TEAVE-teavitus ka asula kohta.
 - Teavitused nagu telefoni Ilm-rakenduses („Koht | Vihm“): vihm või lumi järgmise tunni jooksul ja pärast kella 20 homseks, asula ja põldude kohta; teadet pole enam, kui Open-Meteo jälle vastab.
-TEEMAD
+@palette TEEMAD
 - 6 värviteemat (Ühevärviline, Salvei, Lavendel, Taevas, Virsik, Roos), igaüks hele ja tume: ⚙︎ › Teema.
-VÄRSKENDUSED
+@update VÄRSKENDUSED
 - Enne värskendust installiloa kontroll ja Auto Blockeri (Samsung) märkus nupuga seadetesse.
 - Uuendused kolmest allikast: GitHub, teine GitHubi server ja Google Drive.
 - Uuendused: esmalt kontrollitakse ühendust, juba alla laaditud versioon paigaldatakse kohe, kuni 5 katset, kui GitHub ei vasta, ja põhjus kuvatakse.
 - Disainiparandused ja teatatud vigade parandused.
 
 Versioon 1.1 (v.1.100 – v.1.191)
+» Kõik ELi keeled, maavärinad, teavitused, põllulapid ja Ameerika Ühendriigid.
 - Kõik ELi ametlikud keeled ja ukraina keel.
 - Leht Maavärinad.
 - Teavitused sinu nõusolekul: vihm või lumi, hoiatused, maavärinad.
@@ -153,6 +162,7 @@ Versioon 1.1 (v.1.100 – v.1.191)
 - Disainiparandused ja teatatud vigade parandused.
 
 Versioon 1.0 (v.1.000 – v.1.093)
+» Esimene versioon: Meteo Alarm Kindle'i ilm, hoiatused ja vidinad telefonis.
 - Tehtud Meteo Alarm Kindle'i põhjal: selle ekraan toodud Android-telefonidele ja -tahvlitele.
 - Ilm praegu, järgmised tunnid, sademed 12 tunniks ja 5 päevaks.
 - Kastid: Päike / Kuu, UV, Õietolm, Niiskus, Õhukvaliteet, Õhurõhk, Tuul, Nähtavus, Kompass, Maavärin.

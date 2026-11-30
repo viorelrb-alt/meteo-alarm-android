@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Il-ħin tas
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Jgħum fuq il-paġna, fuq il-lemin: vertikali taħt ir-ringiela tal-lokalitajiet, ħdejn it-twissijiet; orizzontali taħt l-arloġġ.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Waqt l-aġġornament il-vleġġa ddur, anki bħala ċirku żgħir; imbagħad il-ħin jidher 4 sekondi u jintewa f'⟳. Mess jaġġorna.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Vertikali l-kaxxi tat-twissijiet ikunu fuq il-paġna, fuq it-temperatura, u jitilgħu magħha.
+Search in Help	Fittex fl-Għajnuna
+Nothing found	Ma nstab xejn
+Next	Li jmiss
+Permissions	Permessi
+Location, notifications, run in the background	Post, notifiki, tħaddim fl-isfond
+Update from the app	Aġġornament mill-app
+Installs the new version itself, without Downloads	Tinstalla l-verżjoni l-ġdida waħedha, mingħajr Downloads
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Notifiki › Permessi jiftaħ din il-paġna meta trid.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Agħfas Installa: l-app tibda l-installazzjoni; ikkonfermaha. L-ewwel darba, it-telefon jitolbok tippermetti l-installazzjonijiet minn Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Ippermetti lil Meteo Alarm tinstalla apps: ixgħel is-swiċċ fil-paġna li jmiss, erġa' lura u agħfas Installa.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Għażla f’⚙︎ › Twissijiet u mġiba: wara l-verifika, Installa tibda l-installazzjoni waħedha, mingħajr Downloads; int tikkonfermaha biss. L-ewwel darba, it-telefon jitolbok tippermetti l-installazzjonijiet minn Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Taqsima waħda kull darba: buttuna fuq tiftaħha u tibqa’ kkulurita. Tfittxija: ikteb 2 ittri jew aktar; tinfetaħ it-taqsima bit-test, it-test jiġi mmarkat f’nofs l-iskrin, u › jgħaddi għal dak li jmiss.
+Towns in ⚙︎	Lokalitajiet ⚙︎

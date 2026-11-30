@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Kihi kellaa
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Hõljub lehe kohal paremal: püstpaigutuses kohtade rea all, hoiatuste kõrval; rõhtpaigutuses kella all.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Uuendamise ajal nool pöörleb, ka väikese ringina; siis näidatakse 4 sekundit aega ja see voldib end ⟳-ks. Puudutus uuendab.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Püstpaigutuses on hoiatuskastid lehel temperatuuri kohal ja liiguvad koos sellega üles.
+Search in Help	Otsi abist
+Nothing found	Midagi ei leitud
+Next	Järgmine
+Permissions	Load
+Location, notifications, run in the background	Asukoht, teavitused, töötamine taustal
+Update from the app	Uuendus rakendusest
+Installs the new version itself, without Downloads	Paigaldab uue versiooni ise, ilma Allalaadimisteta
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Teavitused › Load avab selle lehe igal ajal.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Puuduta Paigalda: rakendus alustab paigaldust; kinnita see. Esimesel korral palub telefon lubada paigaldused Meteo Alarmist.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Luba Meteo Alarmil rakendusi paigaldada: lülita järgmisel lehel lüliti sisse, tule tagasi ja puuduta Paigalda.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Valik menüüs ⚙︎ › Hoiatused ja käitumine: pärast kontrolli alustab Paigalda paigaldust ise, ilma Allalaadimisteta; sina ainult kinnitad. Esimesel korral palub telefon lubada paigaldused Meteo Alarmist.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Üks jaotis korraga: nupp üleval avab selle ja jääb värviliseks. Otsing: kirjuta 2 või rohkem tähte; avaneb jaotis tekstiga, tekst märgitakse ekraani keskele ja › läheb järgmisele.
+Towns in ⚙︎	Asulad ⚙︎

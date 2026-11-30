@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Час ша
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Плаває над сторінкою праворуч: у портретному режимі під рядом населених пунктів, поруч із попередженнями; в альбомному під годинником.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Під час оновлення його стрілка обертається, і як маленьке коло; потім 4 секунди видно час, і він згортається в ⟳. Дотик оновлює.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	У портретному режимі вікна попереджень розташовані на сторінці над температурою й піднімаються разом із нею.
+Search in Help	Пошук у довідці
+Nothing found	Нічого не знайдено
+Next	Далі
+Permissions	Дозволи
+Location, notifications, run in the background	Розташування, сповіщення, робота у фоні
+Update from the app	Оновлення з застосунку
+Installs the new version itself, without Downloads	Само встановлює нову версію, без Завантажень
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Сповіщення › Дозволи відкриває цю сторінку будь-коли.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Торкнися Встановити: застосунок запускає встановлення; підтверди його. Першого разу телефон попросить дозволити встановлення з Meteo Alarm.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Дозволь Meteo Alarm встановлювати застосунки: увімкни перемикач на наступній сторінці, повернись і торкнися Встановити.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Опція в ⚙︎ › Сповіщення та поведінка: після перевірки Встановити саме запускає встановлення, без Завантажень; ти лише підтверджуєш. Першого разу телефон попросить дозволити встановлення з Meteo Alarm.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Один розділ за раз: кнопка вгорі відкриває його й лишається кольоровою. Пошук: напиши 2 літери або більше; відкриється розділ із текстом, текст позначено посередині екрана, а › переходить до наступного.
+Towns in ⚙︎	Пункти ⚙︎

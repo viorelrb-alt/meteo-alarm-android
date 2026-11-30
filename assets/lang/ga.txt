@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Am an chise
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Snámhann sé os cionn an leathanaigh, ar dheis: go hingearach faoi shraith na mbailte, in aice leis na rabhaidh; go cothrománach faoin gclog.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Le linn an nuashonraithe casann a shaighead, mar chiorcal beag freisin; ansin taispeántar an t-am ar feadh 4 soicind agus fillann sé ina ⟳. Tapáil chun nuashonrú.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Go hingearach bíonn boscaí na rabhadh ar an leathanach, os cionn na teochta, agus téann siad suas léi.
+Search in Help	Cuardaigh sa Chabhair
+Nothing found	Níor aimsíodh faic
+Next	Ar aghaidh
+Permissions	Ceadanna
+Location, notifications, run in the background	Suíomh, fógraí, rith sa chúlra
+Update from the app	Nuashonrú ón aip
+Installs the new version itself, without Downloads	Suiteálann sé an leagan nua é féin, gan Íoslódálacha
+⚙︎ › Notifications › Permissions opens this page at any time.	Osclaíonn ⚙︎ › Fógraí › Ceadanna an leathanach seo am ar bith.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Tapáil Suiteáil: tosaíonn an aip an tsuiteáil; deimhnigh í. An chéad uair, iarrann an fón ort suiteálacha ó Meteo Alarm a cheadú.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Ceadaigh do Meteo Alarm aipeanna a shuiteáil: cas air an lasc ar an gcéad leathanach eile, fill ar ais agus tapáil Suiteáil.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Rogha in ⚙︎ › Foláirimh agus iompar: tar éis na seiceála, tosaíonn Suiteáil an tsuiteáil é féin, gan Íoslódálacha; ní dhéanann tú ach í a dheimhniú. An chéad uair, iarrann an fón ort suiteálacha ó Meteo Alarm a cheadú.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Rannóg amháin ag an am: osclaíonn cnaipe thuas í agus fanann sé daite. Cuardach: scríobh 2 litir nó níos mó; osclaíonn an rannóg leis an téacs, marcáiltear an téacs i lár an scáileáin, agus téann › go dtí an chéad cheann eile.
+Towns in ⚙︎	Bailte ⚙︎

@@ -1937,3 +1937,16 @@ The layer's time and the range on the map, framed on the colour bar.	Tason kello
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Leijuu sivun päällä oikealla: pystyssä paikkojen rivin alla varoitusten vieressä; vaakatasossa kellon alla.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Päivityksen aikana sen nuoli pyörii, myös pienenä ympyränä; sitten aika näkyy 4 sekuntia ja se taittuu ⟳:ksi. Napautus päivittää.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Pystyssä varoitusruudut ovat sivulla lämpötilan yläpuolella ja nousevat sen mukana.
+Search in Help	Hae ohjeesta
+Nothing found	Mitään ei löytynyt
+Next	Seuraava
+Permissions	Luvat
+Location, notifications, run in the background	Sijainti, ilmoitukset, toiminta taustalla
+Update from the app	Päivitys sovelluksesta
+Installs the new version itself, without Downloads	Asentaa uuden version itse, ilman Latauksia
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Ilmoitukset › Luvat avaa tämän sivun milloin tahansa.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Napauta Asenna: sovellus aloittaa asennuksen; vahvista se. Ensimmäisellä kerralla puhelin pyytää sallimaan asennukset Meteo Alarmista.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Salli Meteo Alarmin asentaa sovelluksia: kytke kytkin päälle seuraavalla sivulla, palaa ja napauta Asenna.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Asetus kohdassa ⚙︎ › Varoitukset ja toiminta: tarkistuksen jälkeen Asenna aloittaa asennuksen itse, ilman Lataukset-kansiota; sinä vain vahvistat sen. Ensimmäisellä kerralla puhelin pyytää sallimaan asennukset Meteo Alarmista.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Yksi osio kerrallaan: ylhäällä oleva painike avaa sen ja pysyy värillisenä. Haku: kirjoita vähintään 2 kirjainta; teksti sisältävä osio avautuu, teksti merkitään näytön keskelle ja › siirtyy seuraavaan.
+Towns in ⚙︎	Paikkakunnat ⚙︎

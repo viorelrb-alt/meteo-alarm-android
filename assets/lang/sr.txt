@@ -1871,3 +1871,16 @@ The layer's time and the range on the map, framed on the colour bar.	Време 
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Лебди изнад странице, десно: усправно испод реда места, поред упозорења; положено испод сата.
 While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.	Током ажурирања стрелица се окреће, и као мали круг; затим се 4 секунде види време и склопи се у ⟳. Додир ажурира.
 In portrait the warning boxes stand on the page, above the temperature, and go up with it.	Усправно су оквири упозорења на страници, изнад температуре, и иду горе са њом.
+Search in Help	Претрага у Помоћи
+Nothing found	Ништа није пронађено
+Next	Следеће
+Permissions	Дозволе
+Location, notifications, run in the background	Локација, обавештења, рад у позадини
+Update from the app	Ажурирање из апликације
+Installs the new version itself, without Downloads	Сама инсталира нову верзију, без Преузимања
+⚙︎ › Notifications › Permissions opens this page at any time.	⚙︎ › Обавештења › Дозволе отвара ову страницу у било ком тренутку.
+Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Додирни Инсталирај: апликација покреће инсталацију; потврди је. Први пут телефон тражи да дозволиш инсталације из Meteo Alarm-а.
+Allow Meteo Alarm to install apps: turn on the switch on the next page, come back and tap Install.	Дозволи Meteo Alarm-у да инсталира апликације: укључи прекидач на следећој страници, врати се и додирни Инсталирај.
+An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.	Опција у ⚙︎ › Упозорења и понашање: после провере Инсталирај сам покреће инсталацију, без Преузимања; ти је само потврдиш. Први пут телефон тражи да дозволиш инсталације из Meteo Alarm-а.
+One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.	Један одељак одједном: дугме горе га отвара и остаје обојено. Претрага: напиши 2 или више слова; отвара се одељак са текстом, текст је означен у средини екрана, а › иде на следећи.
+Towns in ⚙︎	Места ⚙︎

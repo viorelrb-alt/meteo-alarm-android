@@ -1,11 +1,15 @@
-Jelenlegi verzió: v.2.242 · 30.11.2026
-» A GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
+Jelenlegi verzió: v.2.250 · 30.11.2026
+» Súgó kereséssel, frissítés az alkalmazásból; a GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
+@help SÚGÓ
+- Egyszerre egy szakasz, kereséssel; a találat a képernyő közepén látszik.
 @map IDŐJÁRÁSI TÉRKÉP
 - A kék pont a telefonod; a ⌖ gomb rád igazítja a térképet.
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
 @bell ÉRTESÍTÉSEK
 - Reggeli összefoglaló (6–10): max./min., a legjobb órák a szabadban, biometeo.
+- A ⚙︎ › Értesítések › Engedélyek megnyitja az engedélyek oldalát.
 @update FRISSÍTÉSEK
+- Opció: Frissítés az alkalmazásból, telepítés a Letöltések nélkül.
 - Az új verzió a Letöltésekbe kerül, és telepítés előtt ellenőrizzük.
 - Egy verziót kihagyhatsz.
 @widget WIDGETEK
@@ -16,7 +20,8 @@ Jelenlegi verzió: v.2.242 · 30.11.2026
 = Témák: 6 téma saját háttérrel, kártyákkal és színnel (Grafit, Bazsarózsa, Méz, Erdő, Óceán, Levendula), mind világos és sötét; a ⚙︎ › Téma pöttyei a téma színét viselik.
 
 2. verzió (v.2.000 – v.2.241)
-BEÁLLÍTÁSOK
+» Gazda mód parcellákkal és statisztikákkal, időjárási térkép, több település, földrengések és új témák.
+@gear BEÁLLÍTÁSOK
 - A Beállítások ablak: a ⚙︎ szakaszokban nyitja a beállításokat; egy kapcsoló azonnal be- vagy kikapcsol egy funkciót. X-szel vagy kívülre koppintva zárul. Fekvőben balra nyílik 2 oszlopban, a címe egy sorban: húzd a jobb szélén lévő sávot balra egy oszlophoz, jobbra kettőhöz; az X melletti gomb visszahozza a 2 oszlopot. A Megjelenítés az utolsó. A Rendszer & Támogatás 3 másodpercig mutatja a neveket, aztán csak a gombokat; telefonon fekvőben alul lebegő doboz, amely ⋯-vé csukódik (a fogantyúja szélesíti), tableten egy sor.
 - Mielőtt elkezded: az első indításkor és frissítés után, amíg valami hiányzik: Helymeghatározás, Értesítések és Futás a háttérben egy oldalon, mindegyik Engedélyezés gombbal; az Összes engedélyezése egymás után kéri őket.
 - Útmutató: a Riasztások kártyán: rövid útmutató arról, mit mutat a képernyők egyes része. Hamarosan (egyelőre szürke).
@@ -27,16 +32,16 @@ BEÁLLÍTÁSOK
 - Speciális funkciók: a Települések alatti kártya: Gazda mód és a Földrengések oldal.
 - Súgó: a hosszú szövegek saját ikonos részekre vannak bontva, vagy 2 sort és az Összes mutatása ▾ gombot mutatják; fekvőben 2 oszlopban, és egy szakasz gombjára koppintva annak körvonala kétszer felvillan.
 - Települések: a ⚙︎ első kártyája (gazda módban: Települések & Parcellák, benne a parcellákkal). Egy sor a mutatott településsel; a ▾ megnyitja a többi főképernyős települést. Egy csillag levétele törli a települést és a képernyőjét (amíg 2 vagy több marad; az utolsó szürke és marad). A fölötte lévő Települések sor megnyitja a listát; a térképén a Megye ▾ egy megyében keres.
-WIDGETEK
+@widget WIDGETEK
 - Az alkalmazás témája: tartsd lenyomva a widgetet › Beállítások, vagy ⚙︎ › Widgetek: település, háttér, színek (időjárás szerint, a telefoné, az alkalmazás témája vagy sötét).
 - Díszítés az időjárás szerint: A widget hátterén az aktuális időjárás szerint: hó a szélén, jégcsapok, köd, dér, eső, vihar, szél, hőség vagy nap. Mozdulatlan, minden frissítéskor újrarajzolva; kapcsoló a widget beállításaiban.
 - Koppintás a widgetre: A widget beállításaiban: megnyitja az alkalmazást, frissíti az időjárást vagy megnyitja az iránytűt.
-ÉRTESÍTÉSEK
+@bell ÉRTESÍTÉSEK
 - Földrengések: 10 percenként ellenőrizve, éjjel kikapcsolt képernyővel is; a felülvizsgált magnitúdó frissíti az értesítést, és arra koppintva megnyílik a térkép.
 - Reggeli összefoglaló: reggelente egyszer (6–10) csendes értesítés a nap legmagasabb és legalacsonyabb hőmérsékletével, esővel, a szabadban töltendő legjobb órákkal és, ha a légnyomás vagy a hőmérséklet gyorsan változik, egy biometeo megjegyzéssel (csak tájékoztató jellegű). A telefon értesítési beállításaiban elnémítható.
 - Saját csatornák: az időjárási figyelmeztetések, eső és hó, földrengések, parcellák és frissítések mind saját csatornát kapnak a telefon beállításaiban; egyet kikapcsolhatsz, a többit megtartva.
 - Új verzió: bekapcsolt értesítésekkel az app frissítés után 2 hétig naponta, utána 7 naponta megnézi a GitHubot, és az Android-értesítésekben jelzi az új verziót; koppintásra megnyílik a Frissítések keresése.
-FŐKÉPERNYŐ
+@layers FŐKÉPERNYŐ
 - A legjobb órák a szabadban: A csapadékdiagram buborékjában: az a két nappali óra, amikor a legkevesebb az eső és a szél, és a legenyhébb a hőmérséklet.
 - Alsó gombok: a nevük a képernyő megnyitásakor 3 másodpercig alattuk látszik, utána csak a gombok; húzd fel a kapszulát, hogy újra lásd őket. A bekapcsolt gomb benyomottnak látszik, gyűrűvel.
 - Biometeo: a légnyomás dobozában megjegyzés, ha a nyomás gyorsan változik (3 hPa vagy több), vagy holnap 8°-kal hidegebb vagy melegebb lesz; csak tájékoztató.
@@ -49,10 +54,10 @@ FŐKÉPERNYŐ
 - Több település: a lista minden településének saját főképernyője van; balra vagy jobbra lapozva a mostani időjáráson a következőre lépsz, a lista sorrendjében.
 - „Frissítve” gomb: az oldal fölött lebeg, jobbra: állóban a figyelmeztetések alatt (nélkülük a települések sora alatt), fekvőben az óra alatt. Frissítés közben a nyila forog, kis körként is; aztán 4 másodpercig az idő látszik, majd ⟳-vé csukódik. Koppintás frissít.
 - „Földrengés” gomb: Bal oldalon lebeg, a „Frissítve” gomb sorában: csak azon a napon, amikor földrengés volt az országodban, vagy egy másik ország rengését valószínűleg érezni lehetett a településeden; a nap végén eltűnik. Mutatja a nevét és remeg, amíg a „Frissítve” az időt mutatja, aztán kerek marad. Egy érintés megnyitja: ⚙︎ › Földrengések.
-FRISSÍTÉSEK
+@update FRISSÍTÉSEK
 - Frissítések keresése, vagy a ⚙︎ tetején lévő doboz, ha új verziót talált. Letöltés: a telefon a Letöltések mappába tölti, az alkalmazás pedig ellenőrzi; a Telepítés megnyitja a Letöltéseket, ahol a fájlra koppintasz. Verzió kihagyása: többé nem jelzi. Az alkalmazás ellenőrzi a letöltött fájlt: ez az alkalmazás, újabb verzió, ugyanaz az aláírás; különben törli. Samsungon emlékeztet az Auto Blocker kikapcsolására; a Biztonság megnyitja az oldalát.
 - Új verzió doboz: rövid doboz a ⚙︎ tetején, ha van új verzió; koppintásra indul a letöltés.
-PARCELLÁK
+@parcel PARCELLÁK
 - A parcella koordinátái: a szerkesztő oldalon minden pont GPS-koordinátája beírható, alatta a műholdas nézet mutatja a parcellát.
 - A szem minden kártya jobb felső sarkában megnyitja a parcella főképernyőjét. A kártya más részére koppintva a térkép a parcellára nagyít és megmutatja a pontjait.
 - Buborékok a Statisztikában: a permetezési ablak egy órájának, a grafikonok egy napjának vagy egy talajsornak az érintése magyarázó buborékot nyit; a permetezési ablak magától mozog.
@@ -63,31 +68,32 @@ PARCELLÁK
 - Parcella szerkesztése: a ceruza megnyitja a parcella oldalát: név, kultúra (lista a vetési dátum szezonja szerint vagy Más kultúra…), vetési dátum, terület; a sarkok a térképen mozognak.
 - Statisztika a főképernyőn: az operatív állapot alatt nyílik meg (fekvő helyzetben balra); a ‹ bezárja, egy másik parcella füle megtartja.
 - Statisztika: minden parcellához A nap teendője és 4 fül: Operatív (permetezési ablak óránként, cseppszáradás (ΔT), szél, nedves levél), Víz és talaj (eső, párolgás, talaj 6 és 18 cm-en), Szezon (hőösszeg a tavalyihoz képest, becsült fázis) és Kockázatok 72 h (gombás betegségek, talajmenti fagy, hőség, szél és jégeső); mentés PDF-be vagy CSV-be.
-TELEPÜLÉSEK
+@city TELEPÜLÉSEK
 - Keresés a térképen: a nagyító megnyitja a térképet, alul a kereséssel; egy helyre vagy egy település nevére koppintva látszik a hőmérséklete, a Részletek (a következő napok) és a Hozzáadás. A térkép egyszerű és világos, nagy betűs településnevekkel (a parcellák térképén is). Más települések csak akkor jelennek meg, ha úgy kezdődnek, mint a beírt név (legalább 6 betű vagy 60%-a).
 - Települések listája: a Települések gomb megnyitja a listát a téma színében; a Kijelölés egyet vagy többet töröl (az utolsó marad), a ⌃⌄ jel nyomva tartva és fel vagy le húzva a sorrendet változtatja; minden település megtartja a mentett időjárását.
 - Településkártyák: tableten és fekvőben olyan szélesek, mint a szövegük, és sorokban, oszlopokban állnak; állóban telefonon a túl hosszú név kisebb betűket kap; fekvőben a keresés megtartja álló méretét.
 - Dizájnjavítások és a jelentett hibák javítása.
 
 1.4. verzió (v.1.400 – v.1.520)
-BEÁLLÍTÁSOK
+» A Parcellák oldal, a főképernyő szakaszokban, új beállítások és ikontémák.
+@gear BEÁLLÍTÁSOK
 - Beállítások: a ⚙︎ menü most egy ablak szakaszokkal, kapcsolókkal, színtémákkal és a Rendszer és támogatás sávval; frissítés a képernyő lehúzásával vagy a „frissítve” megérintésével.
 - Ikontéma: 6 időjárásikon-téma (Klasszikus, Fényes, Lapos, Valósághű, Légköri, Körvonalas), színes pöttyökkel választható a ⚙︎-ban; az alkalmazásban és a widgeteken.
 - Megjelenítés nyelve: gombok a ⚙︎ menüben, soronként 2: angol és az ország nyelvei (az USA-ban angol és spanyol); Romániában a „Más nyelvek (kisebbségek)” mutatja a többit.
-ÉRTESÍTÉSEK
+@bell ÉRTESÍTÉSEK
 - Földrengések: értesítések csak a helyedtől legfeljebb 300 km-re lévő földrengésekről; a ⚙︎-ban kapcsolhatók be vagy ki.
 - Tornádók (USA): a településed tornádóértesítései a ⚙︎-ban kapcsolhatók be vagy ki.
-FŐKÉPERNYŐ
+@layers FŐKÉPERNYŐ
 - Főképernyő: az oldal a felső üveg alatt görgethető, részekre bontva (Következő órák, Ötnapos előrejelzés, Időjárási részletek); a gombok és az akkumulátor alul lebegnek.
 - Nagy iránytű: egy település megérintése a listában megmutatja a jelét az iránytűn; az azonos irányú települések már nem fedik egymást.
 - Ötnapos előrejelzés: a 3–5. nap 3 másodpercenként magától lép tovább az első érintésig.
-FRISSÍTÉSEK
+@update FRISSÍTÉSEK
 - Frissítések: az alkalmazás már nem keres magától frissítéseket, csak ha a ⚙︎ › Frissítések keresése gombra koppintasz; az új verzió a böngészőben töltődik le, és a letöltött fájlból telepíted.
-GAZDA MÓD
+@farm GAZDA MÓD
 - Fülek: a település és a parcellák fülekben a név alatt (fekvő nézetben lent); a parcella képernyője 1–4. részre bontva.
 - Gazda gomb: a gombok melletti levél gomb kikapcsolja a gazda módot; másik település megtartja.
 - Működési állapot: egy parcella képernyőjén, csak ha szükséges, a permetezés ítélete, az oka és a következő 24 óra kockázatai.
-PARCELLÁK
+@parcel PARCELLÁK
 - A parcella pontjai: a + Pont legfeljebb 3 további pontot ad hozzá (legfeljebb 7), a Kör egyenletesen elosztja őket egy körön, egy pont hosszú nyomása törli azt.
 - A parcella sarkai: műholdnézetben a 4 sarkot a kép alapján megtalálja, és ujjal mozgathatók; a kártya érintése ráközelít a parcellára és megmutatja a sarkokat, a Statisztika megnyitja a statisztikáját.
 - Kuka: a törölt parcella 15 napra a GPS-gomb alatti kukába kerül, és onnan visszaállítható.
@@ -98,7 +104,8 @@ PARCELLÁK
 - Dizájnjavítások és a jelentett hibák javítása.
 
 4. verzió (v.1.300 – v.1.352)
-FŐKÉPERNYŐ
+» A nagy iránytű, magyarázatos dobozok és a 4x2 · lista widget.
+@layers FŐKÉPERNYŐ
 - Exportálás / Importálás: fájl segítségével átviszi a településeket, kedvenceket, parcellákat és beállításokat egy másik eszközre (Mentés, Megosztás; Importálás Hozzáadással vagy Cserével).
 - Figyelmeztetések: egy kód- vagy tájékoztató mezőre koppintva felül az előrejelzés értékei (széllökések, mennyiségek, hőmérsékletek), majd az időszak és a magyarázatok.
 - Helymeghatározás: a falvak, amelyeken áthaladsz, bekerülnek a megye listájába (7 napra, vagy végleg, ha gyakran jársz ott); az iránytű a falvakat is mutatja.
@@ -107,37 +114,39 @@ FŐKÉPERNYŐ
 - Mezők: bármely mező megérintése felül az értéket, alatta a magyarázatot mutatja.
 - Nagy iránytű: a település, ahol vagy, áll elöl (szürke); a Megosztás képet is küld az ablakról, a közeli településeket a távolságokkal, az akkumulátort, a hőmérsékleteket (levegő, talaj, a telefon magasságában) és a szelet.
 - Nagy iránytű: az Iránytű mező megérintése az iránytűt, a GPS-koordinátákat és a 3 legközelebbi települést mutatja színesen; a Megosztás elküldi a koordinátákat.
-WIDGETEK
+@widget WIDGETEK
 - 4x2 · lista widget: nagy hőmérséklet és a következő 4 nap (egy-egy ikonnal) vagy óra, a beállításokban választható; a település az iránytű településjelével.
 - Widgetek: a kódok színes vonalai minden widgeten, a FIGYELMEZTETÉS szöveg nélkül; kódok nélkül egy kék vonal az első érvényes tájékoztatással (pl. Dér).
 
 3. verzió (v.1.200 – v.1.292)
-ÉRTESÍTÉSEK
+» Frissítések három forrásból, bővebb gazda mód, új értesítések és 6 színtéma.
+@bell ÉRTESÍTÉSEK
 - Értesítések, mint a telefon Időjárás alkalmazásában („Hely | Eső”): eső vagy hó a következő órában és 20 óra után holnapra, a településre és a parcellákra; nincs értesítés, amikor az Open-Meteo újra válaszol.
 - Külön TÁJÉKOZTATÁS értesítés a településre is.
 - Külön TÁJÉKOZTATÓ értesítések minden parcellához: dér, fagy, köd, ónos eső, erős széllökések.
 - Település váltásakor a régi település értesítései törlődnek.
-FŐKÉPERNYŐ
+@layers FŐKÉPERNYŐ
 - Csapadék 12 óra: ha csak az idő egy részében esik eső vagy hó, 4 órás mezők (Esők vagy Havazások, az órákkal) a grafikon helyett.
 - Csapadékgrafikon és 4 órás mezők: érintésre minden óra valószínűsége és mennyisége, majd a grafikon magyarázata.
 - Időjárás-ikonok: a téma színeiben; a nagy és a napoké 3 másodpercig mozog, minden frissítés után is.
 - Kamerasáv: álló helyzetben az óra, a kapcsolat és a dátum a kamera mellett van (Android 9+).
 - Kapcsolat ikon az óra mellett: Wi-Fi vagy mobiladat a jelerősséggel és a típussal (Wi-Fi 6, 5G…), vagy nincs internet.
 - TÁJÉKOZTATÁS mezők Európában: dér, fagy, köd, ónos eső, erős szél.
-FRISSÍTÉSEK
+@update FRISSÍTÉSEK
 - Frissítés előtt a telepítési engedély ellenőrzése és Auto Blocker-megjegyzés (Samsung) beállítások gombbal.
 - Frissítések három forrásból: GitHub, egy második GitHub-szerver és a Google Drive.
 - Frissítések: először a kapcsolatot ellenőrzi, a már letöltött verzió azonnal települ, legfeljebb 5 próbálkozás, ha a GitHub nem válaszol, és kiírja az okot.
-GAZDA MÓD
+@farm GAZDA MÓD
 - Az USA-ban, gazda módban: az NWS, Aszály, Tűz, Jégeső mezők.
 - Gazda mód: új mezők a Víz a talajban után: Permetezés, Vízmérleg, Viharok, Hőösszeg, 16 nap.
-PARCELLÁK
+@parcel PARCELLÁK
 - Parcellaértesítések a térkép csengő gombjával: eső, szél, hó, aszály.
-TÉMÁK
+@palette TÉMÁK
 - 6 színtéma (Egyszínű, Zsálya, Levendula, Ég, Barack, Rózsa), mindegyik világos és sötét: ⚙︎ › Téma.
 - Dizájnjavítások és a jelentett hibák javítása.
 
 2. verzió (v.1.100 – v.1.191)
+» Az EU összes nyelve, földrengések, értesítések, parcellák és az Egyesült Államok.
 - Az EU összes hivatalos nyelve és az ukrán.
 - Földrengések oldal.
 - Értesítések a hozzájárulásoddal: eső vagy hó, figyelmeztetések, földrengések.
@@ -153,6 +162,7 @@ TÉMÁK
 - Dizájnjavítások és a jelentett hibák javítása.
 
 1. verzió (v.1.000 – v.1.093)
+» Az első verzió: a Meteo Alarm Kindle időjárása, figyelmeztetései és widgetjei a telefonon.
 - A Meteo Alarm Kindle-ből készült: a képernyője androidos telefonokra és táblagépekre hozva.
 - Az időjárás most, a következő órák, csapadék 12 órára és 5 napra.
 - Mezők: Nap / Hold, UV, Pollen, Páratartalom, Levegőminőség, Légnyomás, Szél, Látótávolság, Iránytű, Földrengés.

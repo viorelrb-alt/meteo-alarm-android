@@ -1,11 +1,15 @@
-Nuvarande version: v.2.242 · 30.11.2026
-» Din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+Nuvarande version: v.2.250 · 30.11.2026
+» Hjälp med sökning, uppdatering från appen; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+@help HJÄLP
+- En sektion i taget, med sökning; träffen visas mitt på skärmen.
 @map VÄDERKARTA
 - Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.
 - Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
 @bell AVISERINGAR
 - Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
+- ⚙︎ › Aviseringar › Behörigheter öppnar sidan med behörigheter.
 @update UPPDATERINGAR
+- Alternativ: Uppdatering från appen, installerar utan Nedladdningar.
 - Den nya versionen hamnar i Hämtade filer och kontrolleras före installationen.
 - Du kan hoppa över en version.
 @widget WIDGETAR
@@ -16,12 +20,13 @@ Nuvarande version: v.2.242 · 30.11.2026
 = Visningsspråk: i ⚙︎ engelska och landets språk; Andra språk: landets övriga språk, de stora EU-språken, rumänska och telefonens (i USA bara engelska och spanska).
 
 Version 2 (v.2.000 – v.2.241)
-AVISERINGAR
+» Lantbrukarläge med skiften och statistik, väderkarta, flera orter, jordbävningar och nya teman.
+@bell AVISERINGAR
 - Egna kanaler: vädervarningar, regn och snö, jordbävningar, skiften och uppdateringar har var sin kanal i telefonens inställningar; du kan stänga av en och behålla de andra.
 - Jordbävningar: kontrolleras var 10:e minut, även på natten med skärmen av; en reviderad magnitud uppdaterar aviseringen och ett tryck på den öppnar kartan.
 - Morgonsammanfattning: en gång på morgonen (6–10) en tyst avisering med dagens högsta och lägsta temperatur, regn, de bästa timmarna utomhus och, när trycket eller temperaturen ändras snabbt, en biometeo-anteckning (endast vägledande). Den kan stängas av i telefonens aviseringsinställningar.
 - Ny version: med aviseringar på kontrollerar appen GitHub varje dag i 2 veckor efter en uppdatering, sedan en gång var 7:e dag, och meddelar en ny version i Androids aviseringar; ett tryck öppnar Sök efter uppdateringar.
-HUVUDSKÄRM
+@layers HUVUDSKÄRM
 - Biometeo: i tryckrutan en anteckning när trycket ändras snabbt (3 hPa eller mer) eller det blir 8° kallare eller varmare i morgon; endast vägledande.
 - Bästa timmarna utomhus: I nederbördsdiagrammets bubbla: de två timmarna i dagsljus med minst regn och vind och den mildaste temperaturen.
 - Fler orter: varje ort i listan har sin egen huvudskärm; ett svep åt vänster eller höger över vädret nu går till nästa, i listans ordning.
@@ -34,7 +39,7 @@ HUVUDSKÄRM
 - Ljusstyrka: visar ljusstyrkelisten till vänster; ett tryck på ☀ i dess ände ger skärmen den automatiska ljusstyrkan igen (☀ blir gul, ett meddelande bekräftar det).
 - Nedre knappar: deras namn syns under dem i 3 sekunder när skärmen öppnas, sedan bara knapparna; dra kapseln uppåt för att se dem igen. Knappen som är på ser intryckt ut, med en ring.
 - Väderkarta: längst ned på huvudskärmen (liggande på arket med rutorna): OpenStreetMap i gatunivå runt den exakta platsen för skärmens ort (GPS för den första) eller, på ett skiftes skärm, skiftet med sin kontur; lagret genomskinligt. Kartan står still; data: Open-Meteo. Moln, Temperaturer och Regn (Snö när det snöar), ett i taget; ett tryck på det som är på slår av det. Regn är grått när det inte regnar i närheten nu eller de närmaste 2 timmarna; en etikett säger det. Den blå pricken är telefonen, med cirkeln för dess noggrannhet (och dess ålder, om den är äldre än 10 minuter). På den lokaliserade orten är kartan centrerad på den; den runda knappen centrerar den på dig eller tillbaka på orten. Lagrets tid och intervallet på kartan, inramat på färgfältet. ▶ spelar upp timmarna (6 före och 6 efter nu) en i taget; ett tryck på en timme visar den.
-INSTÄLLNINGAR
+@gear INSTÄLLNINGAR
 - Avancerade funktioner: kortet under Orter: Lantbruksläge och sidan Jordbävningar.
 - Export / Import: reglage för vad som hamnar i filen (även grödor och odlingsdata, skiftenas aviseringar, skiftenas papperskorg, aviseringar, karta, widgetar, jordbävningshistorik, logg); vid Export och Import bockas orter och skiften för ett i taget; knappen Aa ändrar textstorleken.
 - Fönstret Inställningar: ⚙︎ öppnar inställningarna i avsnitt; en brytare slår på eller av en funktion direkt. Den stängs med X eller ett tryck utanför. Liggande öppnas den till vänster i 2 kolumner, titeln på en rad: dra listen i högerkanten åt vänster för en kolumn, åt höger för två; knappen bredvid X ger 2 kolumner igen. Visning är sist. System & Support visar namnen i 3 sekunder, sedan bara knapparna; på en telefon liggande är det en svävande ruta nederst som fälls ihop till ⋯ (handtaget gör den bredare), på en surfplatta en rad.
@@ -45,11 +50,11 @@ INSTÄLLNINGAR
 - Guide: i kortet Larm: en kort guide till vad varje del av skärmarna visar. Snart (grå tills vidare).
 - Sidan Jordbävningar: öppnas direkt med de senast sparade listorna i telefonen och uppdaterar dem i bakgrunden.
 - Teman: 6 teman med egen bakgrund, egna kort och egen färg (Grafit, Pion, Honung, Skog, Ocean, Lavendel), alla ljusa och mörka; prickarna i ⚙︎ › Tema har temats färg.
-ORTER
+@city ORTER
 - Ortkort: på en surfplatta och i liggande läge är de lika breda som sin text och står i rader och kolumner; i stående på en telefon får ett för långt namn mindre bokstäver; i liggande behåller sökningen sin stående storlek.
 - Ortlista: knappen Orter öppnar listan i temats färg; Välj tar bort en eller flera (den sista stannar), och tecknet ⌃⌄ hållet och draget uppåt eller nedåt ändrar ordningen; varje ort behåller sitt sparade väder.
 - Sökning på kartan: förstoringsglaset öppnar kartan med sökningen längst ned; ett tryck på en plats eller på en orts namn visar dess temperatur, Detaljer (de kommande dagarna) och Lägg till. Kartan är enkel och ljus, med orternas namn skrivna stort (även på skiftenas karta). Andra orter visas bara när de börjar som namnet du skrev (minst 6 bokstäver eller 60 % av det).
-SKIFTEN
+@parcel SKIFTEN
 - Bubblor i Statistik: ett tryck på en timme i sprutfönstret, en dag i diagrammen eller en markrad öppnar en bubbla med förklaring; sprutfönstret rör sig av sig självt.
 - Driftstatus: överst grödan och sådatumet; med en gröda tar domen också hänsyn till dropptorkning (ΔT) och dess sjukdom.
 - Historik och prognos: dra indikatorn till en tidigare dag; dess värden visas i en ruta under diagrammet och efter 10 s går den tillbaka till i dag.
@@ -60,32 +65,33 @@ SKIFTEN
 - Statistik: för varje skifte Dagens åtgärd och 4 flikar: Drift (sprutfönstret timme för timme, dropptorkning (ΔT), vind, blött blad), Vatten & mark (regn, avdunstning, mark på 6 och 18 cm), Säsong (graddagar mot i fjol, uppskattat stadium) och Risker 72 h (svampsjukdomar, markfrost, värme, vind och hagel); sparas som PDF eller CSV.
 - Väderlager: på skiftenas karta öppnas rutan under ＋ och − med Satellit, Karta, Moln, Temperaturer (färger) och Regn (mm per timme) och fälls sedan ihop till ditt val; ett lager i taget, med namn, tid och förklaring ovanför korten; Regn slås på bara när det regnar nu eller de kommande 2 timmarna (i stället för radarn).
 - Ögat uppe till höger på varje kort öppnar skiftets huvudskärm. Ett tryck någon annanstans på kortet zoomar kartan till skiftet och visar dess punkter.
-UPPDATERINGAR
+@update UPPDATERINGAR
 - Rutan Ny version: en kort ruta överst i ⚙︎ när det finns en ny version; ett tryck på den startar nedladdningen.
 - Designförbättringar och rättningar av rapporterade fel.
 - Sök efter uppdateringar, eller rutan överst i ⚙︎ när en ny version har hittats. Ladda ned: telefonen hämtar den till Nedladdningar och appen kontrollerar den; Installera öppnar Nedladdningar, där du trycker på filen. Hoppa över den här versionen: den meddelas inte längre. Appen kontrollerar den nedladdade filen: den här appen, en nyare version, samma signatur; annars raderar den filen. På Samsung påminner den dig om att stänga av Auto Blocker; Säkerhet öppnar dess sida.
-WIDGETAR
+@widget WIDGETAR
 - Appens tema: håll på widgeten › Inställningar, eller ⚙︎ › Widgetar: ort, bakgrund, färger (efter vädret, telefonens, appens tema eller mörka).
 - Dekoration efter vädret: på widgetens bakgrund, efter vädret nu: snö på kanten, istappar, dimma, frost, regn, åska, vind, hetta eller sol. Stilla, ritas vid varje uppdatering; ett reglage i widgetens inställningar.
 - Tryck på widgeten: I widgetens inställningar: öppnar appen, uppdaterar vädret eller öppnar kompassen.
 
 Version 1.4 (v.1.400 – v.1.520)
-AVISERINGAR
+» Sidan Skiften, huvudskärmen i avsnitt, nya inställningar och ikonteman.
+@bell AVISERINGAR
 - Jordbävningar: aviseringar bara för jordbävningar högst 300 km från din plats; slås på eller av i ⚙︎.
 - Tornador (USA): tornadoaviseringarna för din ort slås på eller av i ⚙︎.
-HUVUDSKÄRM
+@layers HUVUDSKÄRM
 - Femdagarsprognos: dag 3–5 byts av sig själva var 3:e sekund fram till första beröringen.
 - Huvudskärm: sidan rullar under glaset överst, i avsnitt (Kommande timmar, Femdagarsprognos, Väderdetaljer); knapparna och batteriet svävar längst ner.
 - Stor kompass: ett tryck på en ort i listan visar dess märke på kompassen; orter i samma riktning överlappar inte längre.
-INSTÄLLNINGAR
+@gear INSTÄLLNINGAR
 - Ikontema: 6 teman för väderikoner (Klassisk, Blank, Platt, Realistisk, Atmosfärisk, Kontur), väljs med färgade prickar i ⚙︎; i appen och på widgetarna.
 - Inställningar: menyn ⚙︎ är nu ett fönster med avsnitt, reglage, färgteman och fältet System och support; uppdatera genom att dra skärmen nedåt eller trycka på ”uppdaterat”.
 - Visningsspråk: knappar i ⚙︎, 2 per rad: engelska och landets språk (i USA engelska och spanska); i Rumänien visar ”Andra språk (minoriteter)” resten.
-LANTBRUKARLÄGE
+@farm LANTBRUKARLÄGE
 - Driftstatus: på ett skiftes skärm, bara när det behövs, domen om sprutning, orsaken och riskerna för de kommande 24 timmarna.
 - Flikar: orten och skiftena i flikar under namnet (liggande nederst); ett skiftes skärm i avsnitt 1–4.
 - Lantbrukarknapp: bladknappen bredvid knapparna slår av lantbrukarläget; en annan ort behåller det.
-SKIFTEN
+@parcel SKIFTEN
 - Kartvyer: runda knappar under ＋/− växlar mellan satellit och karta och visar regnradarn för de senaste 2 timmarna.
 - Nålar på kartan: ett tryck på en nål zoomar kartan till skiftet och visar dess namn; ett andra tryck visar dess punkter.
 - Nytt skifte: nålen börjar mitt på den synliga kartan; GPS-knappen flyttar den dit du är.
@@ -93,12 +99,13 @@ SKIFTEN
 - Sidan Skiften: skiftenas kort (namn, koordinater, penna, Statistik · PDF, klocka, papperskorg) svävar över kartan, i en rad nederst eller en kolumn till höger; ＋, även fliken ＋, öppnar rutan för ett nytt skifte.
 - Skiftets hörn: i satellitvyn hittas de 4 hörnen i bilden och flyttas med fingret; ett tryck på kortet zoomar till skiftet och visar hörnen, Statistik öppnar dess statistik.
 - Skiftets punkter: + Punkt lägger till upp till 3 punkter till (högst 7), Cirkel fördelar dem jämnt på en cirkel, ett långt tryck på en punkt tar bort den.
-UPPDATERINGAR
+@update UPPDATERINGAR
 - Uppdateringar: appen söker inte längre själv efter uppdateringar, bara när du trycker på ⚙︎ › Sök efter uppdateringar; den nya versionen laddas ned i webbläsaren och du installerar den från den nedladdade filen.
 - Designförbättringar och rättningar av rapporterade fel.
 
 Version 1.3 (v.1.300 – v.1.352)
-HUVUDSKÄRM
+» Den stora kompassen, rutor med förklaringar och widgeten 4x2 · lista.
+@layers HUVUDSKÄRM
 - Export / Import: flyttar dina orter, favoriter, skiften och inställningar till en annan enhet via en fil (Spara, Dela; Importera med Lägg till eller Ersätt).
 - Plats: byar du passerar kommer med i länets lista (i 7 dagar, eller för gott om du ofta är där); kompassen visar även byarna.
 - Plats: i ett annat land eller en annan amerikansk delstat laddas de små orterna ner en gång, första gången du är där med internet, för kompassen och ortslistan.
@@ -107,37 +114,39 @@ HUVUDSKÄRM
 - Stor kompass: orten du är i kommer först (grå); Dela skickar även en bild av fönstret, närliggande orter med avstånd, batteriet, temperaturerna (luft, mark, på telefonens höjd) och vinden.
 - Vädersymboler: i temats färger; alla rör sig i 3 sekunder, även efter varje uppdatering och på widgetarna.
 - Varningar: ett tryck på en kod- eller informationsruta visar prognosens värden överst (byar, mängder, temperaturer), sedan perioden och förklaringarna.
-WIDGETAR
+@widget WIDGETAR
 - Widget 4x2 · lista: en stor temperatur och de kommande 4 dagarna (en ikon var) eller timmarna, valbart i inställningarna; orten med kompassens ortsmärke.
 - Widgetar: kodernas färgade linjer på varje widget, utan texten VARNING; utan koder en blå linje med den första gällande informationen (t.ex. Rimfrost).
 
 Version 1.2 (v.1.200 – v.1.292)
-AVISERINGAR
+» Uppdateringar från tre källor, ett större lantbrukarläge, nya aviseringar och 6 färgteman.
+@bell AVISERINGAR
 - Aviseringar som telefonens Väder-app (”Plats | Regn”): regn eller snö inom en timme och efter kl. 20 för i morgon, för orten och skiftena; ingen avisering när Open-Meteo svarar igen.
 - En egen INFORMATION-avisering även för orten.
 - När du byter ort tas den gamla ortens aviseringar bort.
 - Separata INFORMATION-aviseringar för varje skifte: rimfrost, frost, dimma, underkylt regn, kraftiga byar.
-HUVUDSKÄRM
+@layers HUVUDSKÄRM
 - Anslutningsikon bredvid klockan: wifi eller mobildata med signalstyrka och typ (Wi-Fi 6, 5G…), eller inget internet.
 - INFORMATION-rutor i Europa: rimfrost, frost, dimma, underkylt regn, hård vind.
 - Kameraband: i stående läge står klockan, anslutningen och datumet bredvid kameran (Android 9+).
 - Nederbörd 12 timmar: när det regnar eller snöar bara en del av tiden, rutor på 4 timmar (Regn eller Snö, med klockslagen) i stället för diagrammet.
 - Nederbördsdiagram och 4-timmarsrutor: ett tryck visar varje timmes chans och mängd och förklarar sedan diagrammet.
 - Väderikoner: i temats färger; den stora och dagarnas rör sig i 3 sekunder, även efter varje uppdatering.
-LANTBRUKARLÄGE
+@farm LANTBRUKARLÄGE
 - I USA, i lantbruksläge: rutorna NWS, Torka, Brand, Hagel.
 - Lantbruksläge: nya rutor efter Vatten i marken: Besprutning, Vattenbalans, Åska, Dygnsgrader, 16 dagar.
-SKIFTEN
+@parcel SKIFTEN
 - Aviseringar för skiften, väljs med klockknappen på kartan: regn, vind, snö, torka.
-TEMAN
+@palette TEMAN
 - 6 färgteman (Monokrom, Salvia, Lavendel, Himmel, Persika, Ros), vart och ett ljust och mörkt: ⚙︎ › Tema.
-UPPDATERINGAR
+@update UPPDATERINGAR
 - Före en uppdatering kontroll av installationsbehörigheten och en notis om Auto Blocker (Samsung) med knapp till inställningarna.
 - Uppdateringar från tre källor: GitHub, en andra GitHub-server och Google Drive.
 - Uppdateringar: anslutningen kontrolleras först, en redan hämtad version installeras direkt, upp till 5 försök när GitHub inte svarar, och orsaken visas.
 - Designförbättringar och rättningar av rapporterade fel.
 
 Version 1.1 (v.1.100 – v.1.191)
+» Alla EU-språk, jordbävningar, aviseringar, skiften och USA.
 - Alla EU:s officiella språk och ukrainska.
 - Sidan Jordbävningar.
 - Aviseringar med ditt samtycke: regn eller snö, varningar, jordbävningar.
@@ -153,6 +162,7 @@ Version 1.1 (v.1.100 – v.1.191)
 - Designförbättringar och rättningar av rapporterade fel.
 
 Version 1.0 (v.1.000 – v.1.093)
+» Den första versionen: vädret, varningarna och widgetarna från Meteo Alarm Kindle, i telefonen.
 - Gjord utifrån Meteo Alarm Kindle: dess skärm flyttad till Android-telefoner och surfplattor.
 - Vädret nu, de närmaste timmarna, nederbörd för 12 timmar och 5 dagar.
 - Rutor: Sol / Måne, UV, Pollen, Luftfuktighet, Luftkvalitet, Lufttryck, Vind, Sikt, Kompass, Jordbävning.

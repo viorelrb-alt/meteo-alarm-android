@@ -1,11 +1,15 @@
-Versão atual: v.2.242 · 30.11.2026
-» A tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+Versão atual: v.2.250 · 30.11.2026
+» Ajuda com pesquisa, atualização a partir da app; a tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+@help AJUDA
+- Uma secção de cada vez, com pesquisa; o resultado aparece no centro do ecrã.
 @map MAPA METEOROLÓGICO
 - O ponto azul é o teu telemóvel; o botão ⌖ centra o mapa em ti.
 - Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
 @bell NOTIFICAÇÕES
 - Resumo da manhã (6–10): máx./mín., as melhores horas ao ar livre, biometeo.
+- ⚙︎ › Notificações › Permissões abre a página de permissões.
 @update ATUALIZAÇÕES
+- Opção: Atualização a partir da app, instala sem as Transferências.
 - A nova versão vai para Transferências e é verificada antes de instalar.
 - Podes saltar uma versão.
 @widget WIDGETS
@@ -16,10 +20,11 @@ Versão atual: v.2.242 · 30.11.2026
 = Tutorial: no cartão Alertas: um tutorial curto do que mostra cada parte dos ecrãs. Em breve (cinzento por agora).
 
 Versão 2 (v.2.000 – v.2.241)
-ATUALIZAÇÕES
+» Modo agricultor com parcelas e estatísticas, mapa do tempo, várias localidades, sismos e novos temas.
+@update ATUALIZAÇÕES
 - Caixa Nova versão: uma caixa curta no topo de ⚙︎ quando existe uma nova versão; tocar nela inicia a transferência.
 - Procurar atualizações, ou a caixa no topo de ⚙︎ quando foi encontrada uma nova versão. Transferir: o telemóvel transfere-a para Transferências e a app verifica-a; Instalar abre Transferências, onde toca no ficheiro. Ignorar esta versão: deixa de ser anunciada. A app verifica o ficheiro transferido: esta app, uma versão mais recente, a mesma assinatura; caso contrário, apaga-o. Na Samsung lembra-o de desligar o Auto Blocker; Segurança abre a sua página.
-DEFINIÇÕES
+@gear DEFINIÇÕES
 - A janela Definições: ⚙︎ abre as definições por secções; um interruptor liga ou desliga uma função de imediato. Fecha com X ou com um toque fora. Em paisagem abre à esquerda em 2 colunas, o título numa linha: arraste a barra da borda direita para a esquerda para uma coluna, para a direita para duas; o botão ao lado de X repõe as 2 colunas. Visualização fica no fim. Sistema e Suporte mostra os nomes 3 segundos, depois só os botões; num telefone em paisagem é uma caixa flutuante em baixo que se reduz a ⋯ (a sua pega alarga-a), num tablet uma só linha.
 - Ajuda: os textos longos estão divididos em partes com os seus ícones ou mostram 2 linhas e Mostrar tudo ▾; em paisagem em 2 colunas, e um toque no botão de uma secção faz piscar o contorno duas vezes.
 - Antes de começar: no primeiro arranque e após uma atualização, enquanto faltar algo: Localização, Notificações e Executar em segundo plano numa só página, cada um com Permitir; Permitir tudo pede-os um após o outro.
@@ -30,7 +35,7 @@ DEFINIÇÕES
 - Página Sismos: abre logo com as últimas listas guardadas no telefone e atualiza-as em segundo plano.
 - Registo: tamanho, linhas e erros num cartão; Ver o registo abre as linhas (Todas, Erros, Hoje, Ontem; um toque longo copia uma linha); Partilhar e Guardar no fundo do ecrã. Os erros resolvidos ficam no fim do registo e não são contados; os problemas de rede são avisos.
 - Temas: 6 temas com o seu próprio fundo, cartões e cor (Grafite, Peónia, Mel, Floresta, Oceano, Lavanda), cada um claro e escuro; os pontos em ⚙︎ › Tema têm a cor do tema.
-ECRÃ PRINCIPAL
+@layers ECRÃ PRINCIPAL
 - Biometeo: na caixa da pressão, uma nota quando a pressão muda depressa (3 hPa ou mais) ou amanhã estará 8° mais frio ou mais quente; apenas indicativo.
 - Botão Localidades: o botão redondo com o ícone de casas (na vertical à direita do nome, na horizontal na faixa de cima, antes do seu canto) abre a lista de localidades.
 - Botão «atualizado»: flutua sobre a página, à direita: em retrato por baixo dos avisos (sem eles por baixo da linha das localidades), em paisagem por baixo do relógio. Durante a atualização a seta roda, também como pequeno círculo; depois a hora aparece 4 segundos e reduz-se a ⟳. Um toque atualiza.
@@ -43,16 +48,16 @@ ECRÃ PRINCIPAL
 - Melhores horas ao ar livre: na bolha do gráfico de precipitação: as duas horas com luz do dia com menos chuva e vento e a temperatura mais amena.
 - Nomes dos botões: um botão redondo que fica no ecrã ao ser tocado mostra o seu nome num pequeno balão durante cerca de 1,5 segundos.
 - Várias localidades: cada localidade da lista tem o seu próprio ecrã principal; deslizar para a esquerda ou para a direita sobre o tempo atual passa à seguinte, pela ordem da lista.
-LOCALIDADES
+@city LOCALIDADES
 - Cartões das localidades: no tablet e na horizontal são tão largos como o seu texto e ficam em linhas e colunas; na vertical no telefone, um nome demasiado longo tem letras mais pequenas; na horizontal a pesquisa mantém o tamanho da vertical.
 - Lista de localidades: o botão Localidades abre a lista, na cor do tema; Selecionar apaga uma ou mais (a última fica), e o sinal ⌃⌄ mantido e arrastado para cima ou para baixo muda a ordem; cada localidade mantém o seu tempo guardado.
 - Pesquisa no mapa: a lupa abre o mapa com a pesquisa em baixo; tocar num lugar ou no nome de uma localidade mostra a sua temperatura, Detalhes (os próximos dias) e Adicionar. O mapa é simples e claro, com os nomes das localidades escritos em grande (também no mapa das parcelas). Outras localidades só aparecem se começarem como o nome escrito (pelo menos 6 letras ou 60% dele).
-NOTIFICAÇÕES
+@bell NOTIFICAÇÕES
 - Canais próprios: avisos meteorológicos, chuva e neve, sismos, parcelas e atualizações têm cada um o seu canal nas definições do telefone; pode desligar um e manter os outros.
 - Nova versão: com as notificações ligadas, a app consulta o GitHub todos os dias durante 2 semanas após uma atualização, depois uma vez a cada 7 dias, e anuncia uma nova versão nas notificações do Android; um toque abre Procurar atualizações.
 - Resumo da manhã: uma vez de manhã (6–10) um aviso discreto com a máxima e a mínima do dia, a chuva, as melhores horas ao ar livre e, quando a pressão ou a temperatura mudam depressa, uma nota biometeorológica (apenas indicativa). Pode ser silenciado nas definições de notificações do telemóvel.
 - Sismos: verificados a cada 10 minutos, também à noite com o ecrã desligado; uma magnitude revista atualiza a notificação e um toque nela abre o mapa.
-PARCELAS
+@parcel PARCELAS
 - Bolhas nas Estatísticas: tocar numa hora da janela de pulverização, num dia dos gráficos ou numa linha do solo abre uma bolha com a explicação; a janela de pulverização move-se sozinha.
 - Camadas meteorológicas: no mapa das parcelas, a caixa sob ＋ e − abre com Satélite, Mapa, Nuvens, Temperaturas (cores) e Chuva (mm por hora) e depois fecha-se na escolha; uma camada de cada vez, com nome, hora e legenda acima dos cartões; Chuva só se ativa quando chove agora ou nas próximas 2 horas (em vez do radar).
 - Coordenadas da parcela: na página de edição escrevem-se as coordenadas GPS de cada ponto, e por baixo a vista de satélite mostra a parcela.
@@ -64,30 +69,31 @@ PARCELAS
 - Lixo: uma parcela apagada vai para o caixote com ↺ junto ao botão GPS (o ponto vermelho conta-as) e fica 15 dias; o botão redondo restaura-a (se uma parcela guardada tiver o seu nome: nome novo ou substituir).
 - Melhorias de design e correção dos erros comunicados.
 - O olho, no canto superior direito de cada cartão, abre o ecrã principal da parcela. Um toque noutro sítio do cartão aproxima o mapa da parcela e mostra os seus pontos.
-WIDGETS
+@widget WIDGETS
 - Decoração conforme o tempo: no fundo do widget, conforme o tempo atual: neve na borda, pingentes de gelo, nevoeiro, geada, chuva, trovoada, vento, calor ou sol. Estática, desenhada a cada atualização; um interruptor nas definições do widget.
 - Tema da aplicação: mantém premido o widget › Definições, ou ⚙︎ › Widgets: localidade, fundo, cores (conforme o tempo, do telemóvel, tema da aplicação ou escuro).
 - Toque no widget: nas definições do widget: abre a app, atualiza o tempo ou abre a bússola.
 
 Versão 1.4 (v.1.400 – v.1.520)
-ATUALIZAÇÕES
+» A página Parcelas, o ecrã principal por secções, novas definições e temas de ícones.
+@update ATUALIZAÇÕES
 - Atualizações: a app já não procura atualizações sozinha, só quando toca em ⚙︎ › Procurar atualizações; a nova versão é transferida no navegador e instala-a a partir do ficheiro transferido.
-DEFINIÇÕES
+@gear DEFINIÇÕES
 - Definições: o menu ⚙︎ é agora uma janela com secções, interruptores, os temas em cores e a barra Sistema e suporte; atualiza-se puxando o ecrã para baixo ou tocando em «atualizado».
 - Idioma de apresentação: botões em ⚙︎, 2 por linha: inglês e as línguas do país (nos EUA inglês e espanhol); na Roménia «Outras línguas (minorias)» mostra as restantes.
 - Tema de ícones: 6 temas de ícones do tempo (Clássico, Brilhante, Plano, Realista, Atmosférico, Contorno), escolhidos com pontos coloridos em ⚙︎; na app e nos widgets.
-ECRÃ PRINCIPAL
+@layers ECRÃ PRINCIPAL
 - Bússola grande: tocar numa localidade da lista mostra a sua marca na bússola; localidades na mesma direção já não se sobrepõem.
 - Ecrã principal: a página desloca-se sob o vidro de cima, por secções (Próximas horas, Previsão a cinco dias, Detalhes do tempo); os botões e a bateria flutuam em baixo.
 - Previsão a cinco dias: os dias 3–5 passam sozinhos a cada 3 segundos até ao primeiro toque.
-MODO AGRICULTOR
+@farm MODO AGRICULTOR
 - Botão agricultor: o botão da folha junto aos botões desativa o modo agricultor; outra localidade mantém-no.
 - Estado operacional: no ecrã de uma parcela, só quando é preciso, o veredicto para pulverizar, o motivo e os riscos das próximas 24 horas.
 - Separadores: a localidade e as parcelas em separadores sob o nome (na horizontal, em baixo); o ecrã de uma parcela nas secções 1–4.
-NOTIFICAÇÕES
+@bell NOTIFICAÇÕES
 - Sismos: avisos só dos sismos até 300 km do seu local; ligam-se ou desligam-se em ⚙︎.
 - Tornados (EUA): os avisos de tornado para a sua localidade ligam-se ou desligam-se em ⚙︎.
-PARCELAS
+@parcel PARCELAS
 - Alfinetes no mapa: um toque num alfinete aproxima o mapa da parcela e mostra o seu nome; um segundo toque mostra os seus pontos.
 - Cantos da parcela: na vista de satélite os 4 cantos são encontrados na imagem e movem-se com o dedo; um toque no cartão aproxima o mapa da parcela e mostra os cantos, Estatística abre a sua estatística.
 - Lixo: uma parcela apagada vai 15 dias para o lixo sob o botão GPS e pode ser restaurada a partir daí.
@@ -98,7 +104,8 @@ PARCELAS
 - Melhorias de design e correção dos erros comunicados.
 
 Versão 1.3 (v.1.300 – v.1.352)
-ECRÃ PRINCIPAL
+» A bússola grande, caixas com explicações e o widget 4x2 · lista.
+@layers ECRÃ PRINCIPAL
 - Avisos: um toque numa caixa de código ou de informação mostra em cima os valores da previsão (rajadas, quantidades, temperaturas), depois o intervalo e as explicações.
 - Bússola grande: a localidade onde está aparece primeiro (cinzento); Partilhar envia também uma imagem da janela, as localidades próximas com as distâncias, a bateria, as temperaturas (ar, solo, à altura do telemóvel) e o vento.
 - Bússola grande: um toque na caixa Bússola mostra a bússola, as coordenadas GPS e as 3 localidades mais próximas em cores; Partilhar envia as coordenadas.
@@ -107,37 +114,39 @@ ECRÃ PRINCIPAL
 - Ícones do tempo: nas cores do tema; todos se movem 3 segundos, também após cada atualização e nos widgets.
 - Localização: as aldeias por onde passa entram na lista do distrito (por 7 dias, ou de vez se lá passar muitas vezes); a bússola mostra também as aldeias.
 - Localização: noutro país ou estado dos EUA, as localidades pequenas são descarregadas uma vez, na primeira vez que lá está com internet, para a bússola e a lista de localidades.
-WIDGETS
+@widget WIDGETS
 - Widget 4x2 · lista: uma temperatura grande e os próximos 4 dias (um ícone cada) ou horas, à escolha nas definições; a localidade com a marca de localidade da bússola.
 - Widgets: as linhas coloridas dos códigos em todos os widgets, sem o texto AVISO; sem códigos, uma linha azul com a primeira informação válida (ex. Geada).
 
 Versão 1.2 (v.1.200 – v.1.292)
-ATUALIZAÇÕES
+» Atualizações de três fontes, um modo agricultor maior, novas notificações e 6 temas de cor.
+@update ATUALIZAÇÕES
 - Antes de uma atualização, verificação da permissão de instalação e nota sobre o Auto Blocker (Samsung) com botão para as definições.
 - Atualizações de três fontes: GitHub, um segundo servidor GitHub e Google Drive.
 - Atualizações: primeiro verifica-se a ligação, uma versão já descarregada instala-se logo, até 5 tentativas quando o GitHub não responde, e mostra-se o motivo.
-ECRÃ PRINCIPAL
+@layers ECRÃ PRINCIPAL
 - Caixas INFORMAÇÃO na Europa: geada, congelação, nevoeiro, chuva gelada, vento forte.
 - Faixa da câmara: na vertical, o relógio, a ligação e a data ficam junto à câmara (Android 9+).
 - Gráfico de precipitação e caixas de 4 horas: um toque mostra a probabilidade e a quantidade de cada hora e depois explica o gráfico.
 - Ícone de ligação junto ao relógio: Wi-Fi ou dados móveis com a força do sinal e o tipo (Wi-Fi 6, 5G…), ou sem internet.
 - Ícones do tempo: nas cores do tema; o grande e os dos dias mexem-se durante 3 segundos, também após cada atualização.
 - Precipitação 12 horas: quando chove ou neva só parte do tempo, caixas de 4 horas (Chuvas ou Nevões, com as horas) em vez do gráfico.
-MODO AGRICULTOR
+@farm MODO AGRICULTOR
 - Modo agricultor: novas caixas depois de Água no solo: Pulverizar, Balanço hídrico, Tempestades, Graus-dia, 16 dias.
 - Nos EUA, em modo agricultor: as caixas NWS, Seca, Incêndio, Granizo.
-NOTIFICAÇÕES
+@bell NOTIFICAÇÕES
 - Ao mudar de localidade, as notificações da anterior são removidas.
 - Notificações como a app Tempo do telemóvel («Local | Chuva»): chuva ou neve na próxima hora e, depois das 20 h, para amanhã, para a localidade e as parcelas; sem aviso quando o Open-Meteo volta a responder.
 - Notificações de INFORMAÇÃO separadas para cada parcela: geada, gelo, nevoeiro, chuva gelada, rajadas fortes.
 - Uma notificação de INFORMAÇÃO própria também para a localidade.
-PARCELAS
+@parcel PARCELAS
 - Notificações das parcelas, escolhidas com o botão do sino no mapa: chuva, vento, neve, seca.
-TEMAS
+@palette TEMAS
 - 6 temas de cor (Monocromático, Salva, Lavanda, Céu, Pêssego, Rosa), cada um claro e escuro: ⚙︎ › Tema.
 - Melhorias de design e correção dos erros comunicados.
 
 Versão 1.1 (v.1.100 – v.1.191)
+» Todas as línguas da UE, sismos, notificações, parcelas e os Estados Unidos.
 - Todas as línguas oficiais da UE e o ucraniano.
 - Página Sismos.
 - Notificações com o teu consentimento: chuva ou neve, avisos, sismos.
@@ -153,6 +162,7 @@ Versão 1.1 (v.1.100 – v.1.191)
 - Melhorias de design e correção dos erros comunicados.
 
 Versão 1.0 (v.1.000 – v.1.093)
+» A primeira versão: o tempo, os avisos e os widgets do Meteo Alarm Kindle, no telemóvel.
 - Feita a partir do Meteo Alarm Kindle: o seu ecrã levado para telemóveis e tablets Android.
 - O tempo agora, as próximas horas, a precipitação de 12 horas e 5 dias.
 - Caixas: Sol / Lua, UV, Pólen, Humidade, Qualidade do ar, Pressão, Vento, Visibilidade, Bússola, Sismo.
