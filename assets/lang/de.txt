@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Einstellungen öffnen
 Download again	Erneut herunterladen
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Öffne die heruntergeladene Datei über die Benachrichtigung oder unter Downloads und bestätige die Installation, oder lade sie erneut herunter.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Die App sucht nur, wenn du auf Nach Updates suchen tippst; Herunterladen bringt die neue Version in die Downloads, die App prüft sie und du installierst sie von dort.
+Your position is not known yet.	Deine Position ist noch nicht bekannt.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Auf der Karte schneit es jetzt nicht und auch nicht in den nächsten 2 Stunden. Die Schaltfläche Schnee schaltet sich von selbst ein, wenn Schnee kommt.
+Checking for snow on the map…	Schnee auf der Karte wird geprüft…
+Best hours outside	Beste Stunden draußen
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	am wenigsten Regen und Wind, die mildeste Temperatur bei Tageslicht (nächste 16 Stunden).
+No good daylight window in the next 16 hours.	Kein gutes Zeitfenster bei Tageslicht in den nächsten 16 Stunden.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Balken in der Farbe des Themas: Regen erwartet (Wahrscheinlichkeit 50 % oder mehr oder mindestens 0,1 mm); ein hellerer Ton: Schnee. Eine niedrige Linie: trocken.
+Morning summary	Morgenübersicht
+Once a morning, between 6 and 10	Einmal am Morgen, zwischen 6 und 10 Uhr
+Morning summary ON	Morgenübersicht AN
+Morning summary OFF	Morgenübersicht AUS
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Nur sichtbar, solange der Testmodus an ist. Aus: Die App kehrt nach Europa zurück und diese Karte verschwindet.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	In der Blase des Niederschlagsdiagramms: die zwei Stunden bei Tageslicht mit am wenigsten Regen und Wind und der mildesten Temperatur.
+Your position	Deine Position
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Wolken, Temperaturen und Regen (Schnee, wenn es schneit), jeweils eins; ein Tippen auf das aktive schaltet es aus. Regen ist grau, wenn es in der Nähe jetzt und in den nächsten 2 Stunden nicht regnet; ein Hinweis sagt es.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Der blaue Punkt ist das Telefon, mit dem Kreis seiner Genauigkeit (und seinem Alter, wenn älter als 10 Minuten). Beim georteten Ort ist die Karte darauf zentriert; die runde Schaltfläche zentriert sie auf dich oder zurück auf den Ort.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Schalter in ⚙︎, anfangs aus: einmal am Morgen (6–10 Uhr) eine leise Mitteilung mit Höchst- und Tiefstwert des Tages, Regen, den besten Stunden draußen und, wenn sich Luftdruck oder Temperatur schnell ändern, einem Biowetter-Hinweis (nur zur Orientierung).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	In mm pro Stunde, jetzt und in den nächsten 2 Stunden; grau, wenn es auf der Karte nicht regnet.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Schaltflächen in ⚙︎, 2 pro Zeile: Englisch und die Landessprache; Weitere Sprachen: die anderen Sprachen des Landes, die großen EU-Sprachen, Rumänisch und die des Telefons.
+In the US only English and Spanish.	In den USA nur Englisch und Spanisch.
+Weather decoration	Dekoration nach Wetter
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Auf dem Hintergrund des Widgets, nach dem aktuellen Wetter: Schnee am Rand, Eiszapfen, Nebel, Frost, Regen, Gewitter, Wind, Hitze oder Sonne. Unbewegt, bei jeder Aktualisierung neu gezeichnet; ein Schalter in den Widget-Einstellungen.
+Tap on the widget	Tippen auf das Widget
+In the widget's settings: opens the app, updates the weather or opens the compass.	In den Widget-Einstellungen: öffnet die App, aktualisiert das Wetter oder öffnet den Kompass.
+Before you start	Bevor du beginnst
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Beim ersten Start und nach einem Update, solange etwas fehlt: Standort, Benachrichtigungen und Im Hintergrund ausführen auf einer Seite, jedes mit Erlauben; Alle erlauben fragt sie nacheinander.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Nach Updates suchen, oder das Feld oben in ⚙︎, wenn eine neue Version gefunden wurde. Herunterladen: Das Telefon lädt sie in die Downloads und die App prüft sie; Installieren öffnet die Downloads, wo du auf die Datei tippst. Diese Version überspringen: Sie wird nicht mehr angekündigt.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Die App prüft die heruntergeladene Datei: diese App, eine neuere Version, dieselbe Signatur; sonst löscht sie sie. Auf Samsung erinnert sie daran, Auto Blocker auszuschalten; Sicherheit öffnet seine Seite.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Die App prüft zuerst das Internet, dann sucht sie auf GitHub, auf einem zweiten GitHub-Server und auf Google Drive. Wenn der Download fehlschlägt: Erneut versuchen oder Browser.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm funktioniert damit am besten. Jedes lässt sich später in den Telefoneinstellungen ändern.
+The forecast and the warnings for the exact place where you are.	Vorhersage und Warnungen für genau den Ort, an dem du bist.
+Rain, warnings and earthquakes, even with the app closed.	Regen, Warnungen und Erdbeben, auch bei geschlossener App.
+Run in the background	Im Hintergrund ausführen
+So the rain alerts come on time, not late.	Damit die Regenwarnungen rechtzeitig kommen, nicht zu spät.
+Android no longer asks: allow it in the settings.	Android fragt nicht mehr: Erlaube es in den Einstellungen.
+Allowed	Erlaubt
+allowed	erlaubt
+not allowed	nicht erlaubt
+Allow all	Alle erlauben
+Updates the weather	Aktualisiert das Wetter
+Opens the compass	Öffnet den Kompass
+Opens the app	Öffnet die App
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm kommt nicht von Google Play. Neue Versionen werden auf GitHub veröffentlicht (github.com/viorelrb-alt/meteo-alarm-android). Die App sucht nur dann nach einer neuen Version, wenn du Nach Updates suchen wählst; sie zeigt, was neu ist, und wenn du auf Herunterladen tippst, lädt das Telefon sie in die Downloads und die App prüft sie. Du installierst sie selbst aus der heruntergeladenen Datei.\n\nErlaubst du der App, auf GitHub nach Updates zu suchen? Ohne deine Zustimmung prüft sie nichts; du kannst später unter ⚙︎ › Nach Updates suchen zustimmen.
+Skip this version	Diese Version überspringen
+Version v	Version v
+ will not be announced again. Check for updates still shows it.	 wird nicht mehr angekündigt. Nach Updates suchen zeigt sie weiterhin.
+The download failed. Try again, or download it in the browser.	Der Download ist fehlgeschlagen. Versuche es erneut oder lade sie im Browser herunter.
+Browser	Browser
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Die heruntergeladene Datei ist kein gültiges Update dieser App und wurde daher gelöscht. Versuche es später erneut.
+Downloaded and checked: it is this app, newer and signed by the same author.	Heruntergeladen und geprüft: Es ist diese App, neuer und vom selben Autor signiert.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Tippe auf Installieren: Die Downloads öffnen sich; tippe auf die Datei und bestätige. Beim ersten Mal bittet dich das Telefon, Installationen aus dieser App zu erlauben.
+Install	Installieren
+%d min ago	vor %d Min.
+%d h ago	vor %d Std.
+Tap to update the weather.	Tippen, um das Wetter zu aktualisieren.
+Tap to open the compass.	Tippen, um den Kompass zu öffnen.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Einmal am Morgen: das Wetter des Tages, die besten Stunden draußen und der Biowetter-Hinweis.
+Best hours outside: 	Beste Stunden draußen: 
+Biometeo: 	Biowetter: 
+The pressure is falling fast	Der Luftdruck fällt schnell
+The pressure is rising fast	Der Luftdruck steigt schnell
+tomorrow is much colder	morgen ist es viel kälter
+tomorrow is much warmer	morgen ist es viel wärmer
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Empfindliche Menschen können es spüren (Kopfschmerzen, Müdigkeit, Gelenkschmerzen). Nur zur Orientierung, kein medizinischer Rat.
+Snow: not snowing nearby	Schnee: kein Schnee in der Nähe
+Rain: not raining nearby	Regen: kein Regen in der Nähe
+Biometeo (for guidance)	Biowetter (zur Orientierung)
+Weather map: centred on your position; tap to centre on the town	Wetterkarte: auf deine Position zentriert; tippen, um auf den Ort zu zentrieren
+Weather map: centre on my position	Wetterkarte: auf meine Position zentrieren
+, no snow near now	, jetzt kein Schnee in der Nähe

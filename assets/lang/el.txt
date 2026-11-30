@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Άνοιγμα ρυθμίσεων
 Download again	Λήψη ξανά
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Ανοίξτε το αρχείο που κατέβηκε από την ειδοποίηση ή από τις Λήψεις και επιβεβαιώστε την εγκατάσταση, ή κατεβάστε το ξανά.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Η εφαρμογή ελέγχει μόνο όταν πατάτε Έλεγχος ενημερώσεων· η Λήψη φέρνει τη νέα έκδοση στις Λήψεις, η εφαρμογή την ελέγχει και την εγκαθιστάτε από εκεί.
+Your position is not known yet.	Η θέση σας δεν είναι ακόμη γνωστή.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Στον χάρτη δεν χιονίζει τώρα ούτε τις επόμενες 2 ώρες. Το κουμπί Χιόνι ενεργοποιείται μόνο του όταν έρθει χιόνι.
+Checking for snow on the map…	Έλεγχος για χιόνι στον χάρτη…
+Best hours outside	Οι καλύτερες ώρες έξω
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	η λιγότερη βροχή και ο λιγότερος άνεμος, η πιο ήπια θερμοκρασία με φως ημέρας (επόμενες 16 ώρες).
+No good daylight window in the next 16 hours.	Κανένα καλό διάστημα με φως ημέρας τις επόμενες 16 ώρες.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Μπάρες στο χρώμα του θέματος: αναμένεται βροχή (πιθανότητα 50% ή περισσότερο, ή τουλάχιστον 0,1 mm)· πιο ανοιχτή απόχρωση: χιόνι. Χαμηλή γραμμή: ξηρό.
+Morning summary	Πρωινή σύνοψη
+Once a morning, between 6 and 10	Μία φορά το πρωί, μεταξύ 6 και 10
+Morning summary ON	Πρωινή σύνοψη ΕΝΕΡΓΗ
+Morning summary OFF	Πρωινή σύνοψη ΑΝΕΝΕΡΓΗ
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Εμφανίζεται μόνο όσο είναι ενεργή η δοκιμαστική λειτουργία. Ανενεργή: η εφαρμογή επιστρέφει στην Ευρώπη και αυτή η κάρτα εξαφανίζεται.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Στο συννεφάκι του γραφήματος υετού: οι δύο ώρες με φως ημέρας με τη λιγότερη βροχή και άνεμο και την πιο ήπια θερμοκρασία.
+Your position	Η θέση σας
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Σύννεφα, Θερμοκρασίες και Βροχή (Χιόνι όταν χιονίζει), ένα κάθε φορά· ένα πάτημα σε αυτό που είναι ενεργό το απενεργοποιεί. Η Βροχή είναι γκρι όταν δεν βρέχει κοντά τώρα ούτε τις επόμενες 2 ώρες· μια ετικέτα το λέει.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Η μπλε κουκκίδα είναι το τηλέφωνο, με τον κύκλο της ακρίβειάς του (και την ηλικία του, αν είναι παλαιότερη από 10 λεπτά). Στον εντοπισμένο οικισμό ο χάρτης είναι κεντραρισμένος σε αυτήν· το στρογγυλό κουμπί τον κεντράρει σε εσάς ή πίσω στον οικισμό.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Διακόπτης στο ⚙︎, ανενεργός αρχικά: μία φορά το πρωί (6–10) μια αθόρυβη ειδοποίηση με τη μέγιστη και ελάχιστη της ημέρας, τη βροχή, τις καλύτερες ώρες έξω και, όταν η πίεση ή η θερμοκρασία αλλάζει γρήγορα, μια σημείωση βιομετεωρολογίας (μόνο ενδεικτικά).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Σε mm ανά ώρα, τώρα και τις επόμενες 2 ώρες· γκρι όταν δεν βρέχει στον χάρτη.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Κουμπιά στο ⚙︎, 2 ανά σειρά: Αγγλικά και η γλώσσα της χώρας· Άλλες γλώσσες: οι άλλες γλώσσες της χώρας, οι μεγάλες γλώσσες της ΕΕ, τα Ρουμανικά και η γλώσσα του τηλεφώνου.
+In the US only English and Spanish.	Στις ΗΠΑ μόνο Αγγλικά και Ισπανικά.
+Weather decoration	Διακόσμηση ανάλογα με τον καιρό
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Στο φόντο του γραφικού στοιχείου, ανάλογα με τον καιρό τώρα: χιόνι στην άκρη, παγοκρύσταλλοι, ομίχλη, πάχνη, βροχή, καταιγίδα, άνεμος, ζέστη ή ήλιος. Ακίνητη, σχεδιάζεται σε κάθε ανανέωση· διακόπτης στις ρυθμίσεις του γραφικού στοιχείου.
+Tap on the widget	Πάτημα στο γραφικό στοιχείο
+In the widget's settings: opens the app, updates the weather or opens the compass.	Στις ρυθμίσεις του γραφικού στοιχείου: ανοίγει την εφαρμογή, ανανεώνει τον καιρό ή ανοίγει την πυξίδα.
+Before you start	Πριν ξεκινήσετε
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Στην πρώτη εκκίνηση και μετά από ενημέρωση, όσο λείπει κάτι: Τοποθεσία, Ειδοποιήσεις και Εκτέλεση στο παρασκήνιο σε μία σελίδα, το καθένα με Επιτρέπεται· το Να επιτρέπονται όλα τα ζητά το ένα μετά το άλλο.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Έλεγχος ενημερώσεων, ή το πλαίσιο στην κορυφή του ⚙︎ όταν βρέθηκε νέα έκδοση. Λήψη: το τηλέφωνο την κατεβάζει στις Λήψεις και η εφαρμογή την ελέγχει· η Εγκατάσταση ανοίγει τις Λήψεις, όπου πατάτε το αρχείο. Παράλειψη αυτής της έκδοσης: δεν ανακοινώνεται πια.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Η εφαρμογή ελέγχει το αρχείο που κατέβηκε: αυτή η εφαρμογή, νεότερη έκδοση, ίδια υπογραφή· αλλιώς το διαγράφει. Στη Samsung σας υπενθυμίζει να απενεργοποιήσετε το Auto Blocker· η Ασφάλεια ανοίγει τη σελίδα του.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Η εφαρμογή ελέγχει πρώτα το διαδίκτυο, μετά ψάχνει στο GitHub, σε δεύτερο διακομιστή GitHub και στο Google Drive. Αν η λήψη αποτύχει: Δοκίμασε ξανά, ή Πρόγραμμα περιήγησης.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Το Meteo Alarm λειτουργεί καλύτερα με αυτές. Η καθεμία μπορεί να αλλάξει αργότερα στις ρυθμίσεις του τηλεφώνου.
+The forecast and the warnings for the exact place where you are.	Η πρόγνωση και οι προειδοποιήσεις για το ακριβές σημείο όπου βρίσκεστε.
+Rain, warnings and earthquakes, even with the app closed.	Βροχή, προειδοποιήσεις και σεισμοί, ακόμη και με την εφαρμογή κλειστή.
+Run in the background	Εκτέλεση στο παρασκήνιο
+So the rain alerts come on time, not late.	Ώστε οι ειδοποιήσεις βροχής να έρχονται εγκαίρως, όχι αργά.
+Android no longer asks: allow it in the settings.	Το Android δεν ρωτά πια: επιτρέψτε το στις ρυθμίσεις.
+Allowed	Επιτρέπεται
+allowed	επιτρέπεται
+not allowed	δεν επιτρέπεται
+Allow all	Να επιτρέπονται όλα
+Updates the weather	Ανανεώνει τον καιρό
+Opens the compass	Ανοίγει την πυξίδα
+Opens the app	Ανοίγει την εφαρμογή
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Το Meteo Alarm δεν προέρχεται από το Google Play. Οι νέες εκδόσεις του δημοσιεύονται στο GitHub (github.com/viorelrb-alt/meteo-alarm-android). Η εφαρμογή αναζητά νέα έκδοση μόνο όταν επιλέξετε Έλεγχος ενημερώσεων· δείχνει τι νέο υπάρχει και, όταν πατήσετε Λήψη, το τηλέφωνο την κατεβάζει στις Λήψεις και η εφαρμογή την ελέγχει. Την εγκαθιστάτε μόνοι σας από το αρχείο που κατέβηκε.\n\nΕπιτρέπετε στην εφαρμογή να ελέγχει το GitHub για ενημερώσεις; Χωρίς τη συγκατάθεσή σας δεν ελέγχει τίποτα· μπορείτε να συμφωνήσετε αργότερα από ⚙︎ › Έλεγχος ενημερώσεων.
+Skip this version	Παράλειψη αυτής της έκδοσης
+Version v	Η έκδοση v
+ will not be announced again. Check for updates still shows it.	 δεν θα ανακοινωθεί ξανά. Ο Έλεγχος ενημερώσεων εξακολουθεί να τη δείχνει.
+The download failed. Try again, or download it in the browser.	Η λήψη απέτυχε. Δοκιμάστε ξανά ή κατεβάστε την στο πρόγραμμα περιήγησης.
+Browser	Πρόγραμμα περιήγησης
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Το αρχείο που κατέβηκε δεν είναι έγκυρη ενημέρωση αυτής της εφαρμογής, γι' αυτό διαγράφηκε. Δοκιμάστε αργότερα.
+Downloaded and checked: it is this app, newer and signed by the same author.	Κατέβηκε και ελέγχθηκε: είναι αυτή η εφαρμογή, νεότερη και υπογεγραμμένη από τον ίδιο δημιουργό.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Πατήστε Εγκατάσταση: ανοίγουν οι Λήψεις· πατήστε το αρχείο και επιβεβαιώστε. Την πρώτη φορά το τηλέφωνο σας ζητά να επιτρέψετε εγκαταστάσεις από εκείνη την εφαρμογή.
+Install	Εγκατάσταση
+%d min ago	πριν από %d λεπ.
+%d h ago	πριν από %d ώρ.
+Tap to update the weather.	Πατήστε για ανανέωση του καιρού.
+Tap to open the compass.	Πατήστε για άνοιγμα της πυξίδας.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Μία φορά το πρωί: ο καιρός της ημέρας, οι καλύτερες ώρες έξω και η σημείωση βιομετεωρολογίας.
+Best hours outside: 	Οι καλύτερες ώρες έξω: 
+Biometeo: 	Βιομετεωρολογία: 
+The pressure is falling fast	Η πίεση πέφτει γρήγορα
+The pressure is rising fast	Η πίεση ανεβαίνει γρήγορα
+tomorrow is much colder	αύριο θα είναι πολύ πιο κρύο
+tomorrow is much warmer	αύριο θα είναι πολύ πιο ζεστό
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Τα ευαίσθητα άτομα μπορεί να το νιώσουν (πονοκέφαλος, κούραση, πόνοι στις αρθρώσεις). Μόνο ενδεικτικά, όχι ιατρική συμβουλή.
+Snow: not snowing nearby	Χιόνι: δεν χιονίζει κοντά
+Rain: not raining nearby	Βροχή: δεν βρέχει κοντά
+Biometeo (for guidance)	Βιομετεωρολογία (ενδεικτικά)
+Weather map: centred on your position; tap to centre on the town	Χάρτης καιρού: κεντραρισμένος στη θέση σας· πατήστε για κεντράρισμα στον οικισμό
+Weather map: centre on my position	Χάρτης καιρού: κεντράρισμα στη θέση μου
+, no snow near now	, δεν χιονίζει κοντά τώρα

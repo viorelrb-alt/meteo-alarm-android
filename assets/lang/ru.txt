@@ -1794,3 +1794,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Открыть настройки
 Download again	Скачать снова
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Откройте скачанный файл из уведомления или из Загрузок и подтвердите установку, или скачайте его снова.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Приложение проверяет только когда вы нажимаете Проверить обновления; Скачать сохраняет новую версию в Загрузки, приложение её проверяет, и вы устанавливаете её оттуда.
+Your position is not known yet.	Ваше местоположение пока неизвестно.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	На карте сейчас нет снега, и в ближайшие 2 часа не будет. Кнопка Снег включится сама, когда пойдёт снег.
+Checking for snow on the map…	Проверка снега на карте…
+Best hours outside	Лучшие часы на улице
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	меньше всего дождя и ветра, самая мягкая температура в светлое время (ближайшие 16 часов).
+No good daylight window in the next 16 hours.	В ближайшие 16 часов нет хорошего светлого промежутка.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Столбики цвета темы: ожидается дождь (вероятность 50% и выше или не менее 0,1 мм); светлее: снег. Низкая линия: сухо.
+Morning summary	Утренняя сводка
+Once a morning, between 6 and 10	Раз в утро, с 6 до 10
+Morning summary ON	Утренняя сводка ВКЛ
+Morning summary OFF	Утренняя сводка ВЫКЛ
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Показывается только при включённом тестовом режиме. Выкл: приложение возвращается в Европу, и эта карточка исчезает.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	В пузыре графика осадков: два светлых часа с наименьшим дождём и ветром и самой мягкой температурой.
+Your position	Ваше местоположение
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Облака, Температуры и Дождь (Снег, когда идёт снег), по одному; нажатие на включённый выключает его. Дождь серый, когда рядом не идёт дождь ни сейчас, ни в ближайшие 2 часа; об этом говорит надпись.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Синяя точка — телефон, с кругом его точности (и возрастом, если старше 10 минут). Для определённого населённого пункта карта центрирована на ней; круглая кнопка центрирует её на вас или обратно на пункт.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Переключатель в ⚙︎, сначала выключен: раз в утро (6–10) тихое уведомление с максимумом и минимумом дня, дождём, лучшими часами на улице и, при быстром изменении давления или температуры, биометео-заметкой (только ориентировочно).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	В мм в час, сейчас и в ближайшие 2 часа; серый, когда на карте нет дождя.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Кнопки в ⚙︎, по 2 в ряд: английский и язык страны; Другие языки: остальные языки страны, крупные языки ЕС, румынский и язык телефона.
+In the US only English and Spanish.	В США только английский и испанский.
+Weather decoration	Украшение по погоде
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На фоне виджета, по текущей погоде: снег по краю, сосульки, туман, иней, дождь, гроза, ветер, жара или солнце. Неподвижное, рисуется при каждом обновлении; переключатель в настройках виджета.
+Tap on the widget	Нажатие на виджет
+In the widget's settings: opens the app, updates the weather or opens the compass.	В настройках виджета: открывает приложение, обновляет погоду или открывает компас.
+Before you start	Перед началом
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	При первом запуске и после обновления, пока чего-то не хватает: Местоположение, Уведомления и Работа в фоне на одной странице, у каждого кнопка Разрешить; Разрешить всё запрашивает их по очереди.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Проверить обновления или блок вверху ⚙︎, когда найдена новая версия. Скачать: телефон скачивает её в Загрузки, а приложение проверяет; Установить открывает Загрузки, где вы нажимаете на файл. Пропустить эту версию: о ней больше не сообщается.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Приложение проверяет скачанный файл: это приложение, более новая версия, та же подпись; иначе удаляет его. На Samsung напоминает выключить Auto Blocker; Безопасность открывает его страницу.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Приложение сначала проверяет интернет, затем ищет на GitHub, на втором сервере GitHub и на Google Диске. Если загрузка не удалась: Попробовать снова или Браузер.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm лучше всего работает с этими разрешениями. Каждое можно позже изменить в настройках телефона.
+The forecast and the warnings for the exact place where you are.	Прогноз и предупреждения для того места, где вы находитесь.
+Rain, warnings and earthquakes, even with the app closed.	Дождь, предупреждения и землетрясения, даже при закрытом приложении.
+Run in the background	Работа в фоне
+So the rain alerts come on time, not late.	Чтобы оповещения о дожде приходили вовремя, а не поздно.
+Android no longer asks: allow it in the settings.	Android больше не спрашивает: разрешите это в настройках.
+Allowed	Разрешено
+allowed	разрешено
+not allowed	не разрешено
+Allow all	Разрешить всё
+Updates the weather	Обновляет погоду
+Opens the compass	Открывает компас
+Opens the app	Открывает приложение
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm не из Google Play. Новые версии публикуются на GitHub (github.com/viorelrb-alt/meteo-alarm-android). Приложение ищет новую версию только когда вы выбираете Проверить обновления; оно показывает, что нового, а когда вы нажимаете Скачать, телефон скачивает её в Загрузки, и приложение её проверяет. Устанавливаете вы её сами из скачанного файла.\n\nРазрешаете приложению проверять обновления на GitHub? Без вашего согласия оно ничего не проверяет; согласиться можно позже в ⚙︎ › Проверить обновления.
+Skip this version	Пропустить эту версию
+Version v	О версии v
+ will not be announced again. Check for updates still shows it.	 больше не будет сообщаться. Проверить обновления по-прежнему её показывает.
+The download failed. Try again, or download it in the browser.	Загрузка не удалась. Попробуйте снова или скачайте её в браузере.
+Browser	Браузер
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Скачанный файл не является корректным обновлением этого приложения, поэтому он удалён. Попробуйте позже.
+Downloaded and checked: it is this app, newer and signed by the same author.	Скачано и проверено: это то же приложение, более новое и подписанное тем же автором.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Нажмите Установить: откроются Загрузки; нажмите на файл и подтвердите. В первый раз телефон попросит разрешить установку из этого приложения.
+Install	Установить
+%d min ago	%d мин назад
+%d h ago	%d ч назад
+Tap to update the weather.	Нажмите, чтобы обновить погоду.
+Tap to open the compass.	Нажмите, чтобы открыть компас.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Раз в утро: погода на сегодня, лучшие часы на улице и биометео-заметка.
+Best hours outside: 	Лучшие часы на улице: 
+Biometeo: 	Биометео: 
+The pressure is falling fast	Давление быстро падает
+The pressure is rising fast	Давление быстро растёт
+tomorrow is much colder	завтра будет намного холоднее
+tomorrow is much warmer	завтра будет намного теплее
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Чувствительные люди могут это ощутить (головная боль, усталость, боль в суставах). Только ориентировочно, не медицинский совет.
+Snow: not snowing nearby	Снег: рядом снега нет
+Rain: not raining nearby	Дождь: рядом дождя нет
+Biometeo (for guidance)	Биометео (ориентировочно)
+Weather map: centred on your position; tap to centre on the town	Карта погоды: по центру ваше местоположение; нажмите, чтобы центрировать на пункте
+Weather map: centre on my position	Карта погоды: центрировать на моём местоположении
+, no snow near now	, сейчас рядом снега нет

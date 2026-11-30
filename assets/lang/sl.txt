@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Odpri nastavitve
 Download again	Prenesi znova
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Odprite preneseno datoteko iz obvestila ali iz Prenosov in potrdite namestitev ali jo prenesite znova.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Aplikacija preverja le, ko se dotaknete Preveri posodobitve; Prenesi shrani novo različico v Prenose, aplikacija jo preveri in jo od tam namestite.
+Your position is not known yet.	Vaš položaj še ni znan.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Na zemljevidu zdaj ne sneži in tudi v naslednjih 2 urah ne bo. Gumb Sneg se vklopi sam, ko pride sneg.
+Checking for snow on the map…	Preverjanje snega na zemljevidu…
+Best hours outside	Najboljše ure na prostem
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	najmanj dežja in vetra, najblažja temperatura podnevi (naslednjih 16 ur).
+No good daylight window in the next 16 hours.	V naslednjih 16 urah ni dobrega dnevnega obdobja.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Stolpci v barvi teme: pričakovan dež (verjetnost 50 % ali več ali vsaj 0,1 mm); svetlejši odtenek: sneg. Nizka črta: suho.
+Morning summary	Jutranji povzetek
+Once a morning, between 6 and 10	Enkrat zjutraj, med 6. in 10. uro
+Morning summary ON	Jutranji povzetek VKLOPLJEN
+Morning summary OFF	Jutranji povzetek IZKLOPLJEN
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Prikazana le, dokler je preizkusni način vklopljen. Izklopljeno: aplikacija se vrne v Evropo in ta kartica izgine.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	V oblačku grafa padavin: dve dnevni uri z najmanj dežja in vetra ter najblažjo temperaturo.
+Your position	Vaš položaj
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Oblaki, Temperature in Dež (Sneg, ko sneži), po eden; dotik vklopljenega ga izklopi. Dež je siv, ko v bližini ne dežuje zdaj niti v naslednjih 2 urah; to pove oznaka.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Modra pika je telefon s krogom njegove natančnosti (in starostjo, če je starejša od 10 minut). Pri najdenem kraju je zemljevid usredinjen nanjo; okrogli gumb ga usredini na vas ali nazaj na kraj.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Stikalo v ⚙︎, sprva izklopljeno: enkrat zjutraj (6–10) tiho obvestilo z najvišjo in najnižjo temperaturo dneva, dežjem, najboljšimi urami na prostem in, ko se tlak ali temperatura hitro spreminjata, biometeo opombo (le okvirno).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	V mm na uro, zdaj in v naslednjih 2 urah; sivo, ko na zemljevidu ne dežuje.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Gumbi v ⚙︎, 2 v vrsti: angleščina in jezik države; Drugi jeziki: drugi jeziki države, veliki jeziki EU, romunščina in jezik telefona.
+In the US only English and Spanish.	V ZDA samo angleščina in španščina.
+Weather decoration	Okras glede na vreme
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Na ozadju pripomočka glede na trenutno vreme: sneg na robu, ledene sveče, megla, slana, dež, nevihta, veter, vročina ali sonce. Mirujoč, izrisan ob vsaki osvežitvi; stikalo v nastavitvah pripomočka.
+Tap on the widget	Dotik pripomočka
+In the widget's settings: opens the app, updates the weather or opens the compass.	V nastavitvah pripomočka: odpre aplikacijo, osveži vreme ali odpre kompas.
+Before you start	Preden začnete
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Ob prvem zagonu in po posodobitvi, dokler kaj manjka: Lokacija, Obvestila in Delovanje v ozadju na eni strani, vsako z Dovoli; Dovoli vse jih zahteva enega za drugim.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Preveri posodobitve ali okvir na vrhu ⚙︎, ko je najdena nova različica. Prenesi: telefon jo prenese v Prenose in aplikacija jo preveri; Namesti odpre Prenose, kjer se dotaknete datoteke. Preskoči to različico: ne napoveduje se več.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Aplikacija preveri preneseno datoteko: ta aplikacija, novejša različica, isti podpis; sicer jo izbriše. Na Samsungu opomni, da izklopite Auto Blocker; Varnost odpre njegovo stran.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Aplikacija najprej preveri internet, nato išče na GitHubu, na drugem strežniku GitHub in na Google Drive. Če prenos ne uspe: Poskusi znova ali Brskalnik.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm najbolje deluje s temi dovoljenji. Vsako lahko pozneje spremenite v nastavitvah telefona.
+The forecast and the warnings for the exact place where you are.	Napoved in opozorila za natančno mesto, kjer ste.
+Rain, warnings and earthquakes, even with the app closed.	Dež, opozorila in potresi, tudi ko je aplikacija zaprta.
+Run in the background	Delovanje v ozadju
+So the rain alerts come on time, not late.	Da opozorila o dežju pridejo pravočasno, ne prepozno.
+Android no longer asks: allow it in the settings.	Android ne vpraša več: dovolite v nastavitvah.
+Allowed	Dovoljeno
+allowed	dovoljeno
+not allowed	ni dovoljeno
+Allow all	Dovoli vse
+Updates the weather	Osveži vreme
+Opens the compass	Odpre kompas
+Opens the app	Odpre aplikacijo
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm ne prihaja iz Google Play. Nove različice so objavljene na GitHubu (github.com/viorelrb-alt/meteo-alarm-android). Aplikacija išče novo različico samo, ko izberete Preveri posodobitve; pokaže novosti in ko se dotaknete Prenesi, jo telefon prenese v Prenose, aplikacija pa jo preveri. Namestite jo sami iz prenesene datoteke.\n\nAli aplikaciji dovolite, da na GitHubu preverja posodobitve? Brez vašega soglasja ne preverja ničesar; strinjate se lahko pozneje v ⚙︎ › Preveri posodobitve.
+Skip this version	Preskoči to različico
+Version v	Različica v
+ will not be announced again. Check for updates still shows it.	 ne bo več napovedana. Preveri posodobitve jo še vedno prikaže.
+The download failed. Try again, or download it in the browser.	Prenos ni uspel. Poskusite znova ali jo prenesite v brskalniku.
+Browser	Brskalnik
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Prenesena datoteka ni veljavna posodobitev te aplikacije, zato je bila izbrisana. Poskusite pozneje.
+Downloaded and checked: it is this app, newer and signed by the same author.	Preneseno in preverjeno: to je ta aplikacija, novejša in podpisana od istega avtorja.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Dotaknite se Namesti: odprejo se Prenosi; dotaknite se datoteke in potrdite. Prvič vas telefon prosi, da dovolite namestitve iz te aplikacije.
+Install	Namesti
+%d min ago	pred %d min
+%d h ago	pred %d h
+Tap to update the weather.	Dotaknite se za osvežitev vremena.
+Tap to open the compass.	Dotaknite se za odpiranje kompasa.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Enkrat zjutraj: današnje vreme, najboljše ure na prostem in biometeo opomba.
+Best hours outside: 	Najboljše ure na prostem: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Tlak hitro pada
+The pressure is rising fast	Tlak hitro narašča
+tomorrow is much colder	jutri bo precej hladneje
+tomorrow is much warmer	jutri bo precej topleje
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Občutljivi ljudje lahko to občutijo (glavobol, utrujenost, bolečine v sklepih). Le okvirno, ni zdravniški nasvet.
+Snow: not snowing nearby	Sneg: v bližini ne sneži
+Rain: not raining nearby	Dež: v bližini ne dežuje
+Biometeo (for guidance)	Biometeo (okvirno)
+Weather map: centred on your position; tap to centre on the town	Vremenski zemljevid: usredinjen na vaš položaj; dotaknite se za usredinjenje na kraj
+Weather map: centre on my position	Vremenski zemljevid: usredini na moj položaj
+, no snow near now	, zdaj v bližini ni snega

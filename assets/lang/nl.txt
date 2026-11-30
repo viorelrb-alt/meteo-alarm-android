@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Instellingen openen
 Download again	Opnieuw downloaden
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Open het gedownloade bestand via de melding of via Downloads en bevestig de installatie, of download het opnieuw.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	De app kijkt alleen wanneer je op Zoeken naar updates tikt; Downloaden zet de nieuwe versie in Downloads, de app controleert ze en je installeert ze vanaf daar.
+Your position is not known yet.	Je positie is nog niet bekend.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Op de kaart sneeuwt het nu niet en ook niet in de komende 2 uur. De knop Sneeuw gaat vanzelf aan als er sneeuw komt.
+Checking for snow on the map…	Sneeuw op de kaart controleren…
+Best hours outside	Beste uren buiten
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	de minste regen en wind, de mildste temperatuur bij daglicht (komende 16 uur).
+No good daylight window in the next 16 hours.	Geen goed moment bij daglicht in de komende 16 uur.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Staven in de kleur van het thema: regen verwacht (kans van 50% of meer, of minstens 0,1 mm); een lichtere tint: sneeuw. Een lage lijn: droog.
+Morning summary	Ochtendoverzicht
+Once a morning, between 6 and 10	Eén keer per ochtend, tussen 6 en 10 uur
+Morning summary ON	Ochtendoverzicht AAN
+Morning summary OFF	Ochtendoverzicht UIT
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Alleen zichtbaar zolang de testmodus aan staat. Uit: de app gaat terug naar Europa en deze kaart verdwijnt.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	In de ballon van de neerslaggrafiek: de twee uren bij daglicht met de minste regen en wind en de mildste temperatuur.
+Your position	Je positie
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Wolken, Temperaturen en Regen (Sneeuw als het sneeuwt), één tegelijk; tikken op de actieve zet die uit. Regen is grijs als het nu en in de komende 2 uur niet in de buurt regent; een label meldt het.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	De blauwe stip is de telefoon, met de cirkel van zijn nauwkeurigheid (en zijn ouderdom, als die ouder is dan 10 minuten). Bij de gelokaliseerde plaats is de kaart erop gecentreerd; de ronde knop centreert op jou of terug op de plaats.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Schakelaar in ⚙︎, eerst uit: één keer per ochtend (6–10 uur) een stille melding met de hoogste en laagste temperatuur van de dag, regen, de beste uren buiten en, als de luchtdruk of de temperatuur snel verandert, een biometeo-opmerking (alleen ter indicatie).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	In mm per uur, nu en in de komende 2 uur; grijs als het op de kaart niet regent.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Knoppen in ⚙︎, 2 per rij: Engels en de taal van het land; Andere talen: de andere talen van het land, de grote EU-talen, Roemeens en die van de telefoon.
+In the US only English and Spanish.	In de VS alleen Engels en Spaans.
+Weather decoration	Decoratie volgens het weer
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Op de achtergrond van de widget, volgens het weer nu: sneeuw op de rand, ijspegels, mist, rijp, regen, onweer, wind, hitte of zon. Stilstaand, bij elke verversing opnieuw getekend; een schakelaar in de instellingen van de widget.
+Tap on the widget	Tikken op de widget
+In the widget's settings: opens the app, updates the weather or opens the compass.	In de instellingen van de widget: opent de app, ververst het weer of opent het kompas.
+Before you start	Voordat je begint
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Bij de eerste start en na een update, zolang er iets ontbreekt: Locatie, Meldingen en Op de achtergrond uitvoeren op één pagina, elk met Toestaan; Alles toestaan vraagt ze na elkaar.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Zoeken naar updates, of het vak bovenaan in ⚙︎ als er een nieuwe versie is gevonden. Downloaden: de telefoon downloadt ze naar Downloads en de app controleert ze; Installeren opent Downloads, waar je op het bestand tikt. Deze versie overslaan: ze wordt niet meer aangekondigd.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	De app controleert het gedownloade bestand: deze app, een nieuwere versie, dezelfde handtekening; anders verwijdert ze het. Op Samsung herinnert ze je eraan Auto Blocker uit te zetten; Beveiliging opent de pagina ervan.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	De app controleert eerst het internet en zoekt dan op GitHub, op een tweede GitHub-server en op Google Drive. Als het downloaden mislukt: Opnieuw proberen, of Browser.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm werkt het best hiermee. Elk ervan kan later in de instellingen van de telefoon worden gewijzigd.
+The forecast and the warnings for the exact place where you are.	De verwachting en de waarschuwingen voor de exacte plek waar je bent.
+Rain, warnings and earthquakes, even with the app closed.	Regen, waarschuwingen en aardbevingen, ook als de app gesloten is.
+Run in the background	Op de achtergrond uitvoeren
+So the rain alerts come on time, not late.	Zodat de regenmeldingen op tijd komen, niet te laat.
+Android no longer asks: allow it in the settings.	Android vraagt het niet meer: sta het toe in de instellingen.
+Allowed	Toegestaan
+allowed	toegestaan
+not allowed	niet toegestaan
+Allow all	Alles toestaan
+Updates the weather	Ververst het weer
+Opens the compass	Opent het kompas
+Opens the app	Opent de app
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm komt niet uit Google Play. Nieuwe versies worden gepubliceerd op GitHub (github.com/viorelrb-alt/meteo-alarm-android). De app zoekt alleen naar een nieuwe versie als je Zoeken naar updates kiest; ze toont wat er nieuw is en als je op Downloaden tikt, downloadt de telefoon ze naar Downloads en controleert de app ze. Je installeert ze zelf vanuit het gedownloade bestand.\n\nMag de app op GitHub naar updates zoeken? Zonder je toestemming controleert ze niets; je kunt later akkoord gaan via ⚙︎ › Zoeken naar updates.
+Skip this version	Deze versie overslaan
+Version v	Versie v
+ will not be announced again. Check for updates still shows it.	 wordt niet meer aangekondigd. Zoeken naar updates toont ze nog steeds.
+The download failed. Try again, or download it in the browser.	Het downloaden is mislukt. Probeer het opnieuw of download ze in de browser.
+Browser	Browser
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Het gedownloade bestand is geen geldige update van deze app en is daarom verwijderd. Probeer het later opnieuw.
+Downloaded and checked: it is this app, newer and signed by the same author.	Gedownload en gecontroleerd: het is deze app, nieuwer en ondertekend door dezelfde auteur.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Tik op Installeren: Downloads opent; tik op het bestand en bevestig. De eerste keer vraagt de telefoon je installaties vanuit die app toe te staan.
+Install	Installeren
+%d min ago	%d min geleden
+%d h ago	%d u geleden
+Tap to update the weather.	Tik om het weer te verversen.
+Tap to open the compass.	Tik om het kompas te openen.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Eén keer per ochtend: het weer van vandaag, de beste uren buiten en de biometeo-opmerking.
+Best hours outside: 	Beste uren buiten: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	De luchtdruk daalt snel
+The pressure is rising fast	De luchtdruk stijgt snel
+tomorrow is much colder	morgen is het veel kouder
+tomorrow is much warmer	morgen is het veel warmer
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Gevoelige mensen kunnen het merken (hoofdpijn, vermoeidheid, gewrichtspijn). Alleen ter indicatie, geen medisch advies.
+Snow: not snowing nearby	Sneeuw: geen sneeuw in de buurt
+Rain: not raining nearby	Regen: geen regen in de buurt
+Biometeo (for guidance)	Biometeo (ter indicatie)
+Weather map: centred on your position; tap to centre on the town	Weerkaart: gecentreerd op je positie; tik om op de plaats te centreren
+Weather map: centre on my position	Weerkaart: centreren op mijn positie
+, no snow near now	, nu geen sneeuw in de buurt

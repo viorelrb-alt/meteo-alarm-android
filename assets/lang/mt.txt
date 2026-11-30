@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Iftaħ is-Settings
 Download again	Erġa' niżżel
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Iftaħ il-fajl imniżżel min-notifika jew minn Downloads u kkonferma l-installazzjoni, jew erġa' niżżlu.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	L-app tiċċekkja biss meta tagħfas Iċċekkja għal aġġornamenti; Niżżel iġib il-verżjoni l-ġdida f'Downloads, l-app tiċċekkjaha u int tinstallaha minn hemm.
+Your position is not known yet.	Il-pożizzjoni tiegħek għadha mhix magħrufa.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Fuq il-mappa m'hix tagħmel borra issa u lanqas fis-sagħtejn li ġejjin. Il-buttuna Borra tixgħel waħedha meta tiġi l-borra.
+Checking for snow on the map…	Qed niċċekkja għall-borra fuq il-mappa…
+Best hours outside	L-aħjar sigħat barra
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	l-inqas xita u riħ, l-itjeb temperatura bid-dawl tal-jum (is-16-il siegħa li ġejjin).
+No good daylight window in the next 16 hours.	L-ebda perjodu tajjeb bid-dawl tal-jum fis-16-il siegħa li ġejjin.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Vireg fil-kulur tat-tema: xita mistennija (ċans ta' 50% jew aktar, jew mill-inqas 0.1 mm); sfumatura eħfef: borra. Linja baxxa: niexef.
+Morning summary	Sommarju ta' filgħodu
+Once a morning, between 6 and 10	Darba filgħodu, bejn is-6 u l-10
+Morning summary ON	Sommarju ta' filgħodu MIXGĦUL
+Morning summary OFF	Sommarju ta' filgħodu MITFI
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Tidher biss sakemm il-modalità tat-test hija mixgħula. Mitfija: l-app terġa' lura għall-Ewropa u din il-karta tisparixxi.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Fil-bużżieqa tal-grafika tal-preċipitazzjoni: iż-żewġ sigħat bid-dawl tal-jum bl-inqas xita u riħ u bl-itjeb temperatura.
+Your position	Il-pożizzjoni tiegħek
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Sħab, Temperaturi u Xita (Borra meta tagħmel borra), waħda kull darba; tektek fuq dik mixgħula titfiha. Ix-Xita hija griża meta ma tagħmilx xita fil-qrib issa u lanqas fis-sagħtejn li ġejjin; tikketta tgħid hekk.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	It-tikka blu hija t-telefon, biċ-ċirku tal-preċiżjoni tiegħu (u l-età tiegħu, jekk aktar minn 10 minuti). Fuq il-lokalità misjuba l-mappa hija ċċentrata fuqu; il-buttuna tonda tiċċentraha fuqek jew lura fuq il-lokalità.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Swiċċ f'⚙︎, mitfi għall-bidu: darba filgħodu (6–10) avviż kwiet bl-ogħla u l-inqas temperatura tal-jum, ix-xita, l-aħjar sigħat barra u, meta l-pressjoni jew it-temperatura jinbidlu malajr, nota bijometeo (indikattiva biss).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	F'mm fis-siegħa, issa u fis-sagħtejn li ġejjin; griż meta ma tagħmilx xita fuq il-mappa.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Buttuni f'⚙︎, 2 f'ringiela: l-Ingliż u l-lingwa tal-pajjiż; Lingwi oħra: il-lingwi l-oħra tal-pajjiż, il-lingwi l-kbar tal-UE, ir-Rumen u dik tat-telefon.
+In the US only English and Spanish.	Fl-Istati Uniti l-Ingliż u l-Ispanjol biss.
+Weather decoration	Dekorazzjoni skont it-temp
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Fuq l-isfond tal-widget, skont it-temp issa: borra fit-tarf, sulari tas-silġ, ċpar, ġlata, xita, maltempata, riħ, sħana jew xemx. Wieqfa, titpinġa f'kull aġġornament; swiċċ fis-settings tal-widget.
+Tap on the widget	Tektek fuq il-widget
+In the widget's settings: opens the app, updates the weather or opens the compass.	Fis-settings tal-widget: tiftaħ l-app, taġġorna t-temp jew tiftaħ il-boxxla.
+Before you start	Qabel ma tibda
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Fl-ewwel bidu u wara aġġornament, sakemm jonqos xi ħaġa: Post, Notifiki u Ħidma fl-isfond f'paġna waħda, kull waħda b'Ippermetti; Ippermetti kollox jitlobhom wieħed wara l-ieħor.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Iċċekkja għal aġġornamenti, jew il-kaxxa fuq nett ta' ⚙︎ meta tinstab verżjoni ġdida. Niżżel: it-telefon iniżżilha f'Downloads u l-app tiċċekkjaha; Installa jiftaħ Downloads, fejn tektek il-fajl. Aqbeż din il-verżjoni: ma titħabbarx aktar.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	L-app tiċċekkja l-fajl imniżżel: din l-app, verżjoni aktar ġdida, l-istess firma; inkella tħassru. Fuq Samsung tfakkrek titfi l-Auto Blocker; Sigurtà tiftaħ il-paġna tiegħu.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	L-app l-ewwel tiċċekkja l-internet, imbagħad tfittex fuq GitHub, fuq server ieħor ta' GitHub u fuq Google Drive. Jekk it-tniżżil ifalli: Erġa' pprova, jew Browser.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm jaħdem l-aħjar b'dawn. Kull waħda tista' tinbidel aktar tard fis-settings tat-telefon.
+The forecast and the warnings for the exact place where you are.	It-tbassir u t-twissijiet għall-post eżatt fejn int.
+Rain, warnings and earthquakes, even with the app closed.	Xita, twissijiet u terremoti, anke bl-app magħluqa.
+Run in the background	Ħidma fl-isfond
+So the rain alerts come on time, not late.	Biex it-twissijiet tax-xita jaslu fil-ħin, mhux tard.
+Android no longer asks: allow it in the settings.	Android m'għadux jistaqsi: ippermettih fis-settings.
+Allowed	Permess
+allowed	permess
+not allowed	mhux permess
+Allow all	Ippermetti kollox
+Updates the weather	Jaġġorna t-temp
+Opens the compass	Jiftaħ il-boxxla
+Opens the app	Jiftaħ l-app
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm ma jiġix minn Google Play. Il-verżjonijiet il-ġodda tiegħu jiġu ppubblikati fuq GitHub (github.com/viorelrb-alt/meteo-alarm-android). L-app tfittex verżjoni ġdida biss meta tagħżel Iċċekkja għal aġġornamenti; turi x'hemm ġdid u, meta tagħfas Niżżel, it-telefon iniżżilha f'Downloads u l-app tiċċekkjaha. Tinstallaha int stess mill-fajl imniżżel.\n\nTippermetti lill-app tiċċekkja GitHub għal aġġornamenti? Mingħajr il-kunsens tiegħek ma tiċċekkja xejn; tista' taqbel aktar tard minn ⚙︎ › Iċċekkja għal aġġornamenti.
+Skip this version	Aqbeż din il-verżjoni
+Version v	Il-verżjoni v
+ will not be announced again. Check for updates still shows it.	 ma titħabbarx aktar. Iċċekkja għal aġġornamenti għadha turiha.
+The download failed. Try again, or download it in the browser.	It-tniżżil falla. Erġa' pprova, jew niżżilha fil-browser.
+Browser	Browser
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Il-fajl imniżżel mhuwiex aġġornament validu ta' din l-app, għalhekk tħassar. Erġa' pprova aktar tard.
+Downloaded and checked: it is this app, newer and signed by the same author.	Imniżżla u ċċekkjata: hija din l-app, aktar ġdida u ffirmata mill-istess awtur.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Tektek Installa: jinfetaħ Downloads; tektek il-fajl u kkonferma. L-ewwel darba, it-telefon jitolbok tippermetti installazzjonijiet minn dik l-app.
+Install	Installa
+%d min ago	%d min ilu
+%d h ago	%d siegħa ilu
+Tap to update the weather.	Tektek biex taġġorna t-temp.
+Tap to open the compass.	Tektek biex tiftaħ il-boxxla.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Darba filgħodu: it-temp tal-jum, l-aħjar sigħat barra u n-nota bijometeo.
+Best hours outside: 	L-aħjar sigħat barra: 
+Biometeo: 	Bijometeo: 
+The pressure is falling fast	Il-pressjoni qed tinżel malajr
+The pressure is rising fast	Il-pressjoni qed titla' malajr
+tomorrow is much colder	għada se jkun ħafna iktar kiesaħ
+tomorrow is much warmer	għada se jkun ħafna iktar sħun
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Nies sensittivi jistgħu jħossuha (uġigħ ta' ras, għeja, uġigħ fil-ġogi). Indikattiv biss, mhux parir mediku.
+Snow: not snowing nearby	Borra: m'hix tagħmel borra fil-qrib
+Rain: not raining nearby	Xita: m'hix tagħmel xita fil-qrib
+Biometeo (for guidance)	Bijometeo (indikattiv)
+Weather map: centred on your position; tap to centre on the town	Mappa tat-temp: iċċentrata fuq il-pożizzjoni tiegħek; tektek biex tiċċentra fuq il-lokalità
+Weather map: centre on my position	Mappa tat-temp: iċċentra fuq il-pożizzjoni tiegħi
+, no snow near now	, l-ebda borra fil-qrib issa

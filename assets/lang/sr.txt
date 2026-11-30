@@ -1794,3 +1794,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Отвори подешавања
 Download again	Преузми поново
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Отворите преузету датотеку из обавештења или из Преузимања и потврдите инсталацију, или је преузмите поново.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Апликација проверава само када додирнете Провери ажурирања; Преузми чува нову верзију у Преузимања, апликација је проверава, а ви је инсталирате одатле.
+Your position is not known yet.	Ваш положај још није познат.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	На мапи сада не пада снег, а неће ни у наредна 2 сата. Дугме Снег ће се само укључити када дође снег.
+Checking for snow on the map…	Провера снега на мапи…
+Best hours outside	Најбољи сати напољу
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	најмање кише и ветра, најблажа температура током дана (наредних 16 сати).
+No good daylight window in the next 16 hours.	Нема доброг дневног периода у наредних 16 сати.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Стубићи у боји теме: очекује се киша (вероватноћа 50% или више, или бар 0,1 mm); светлија нијанса: снег. Ниска линија: суво.
+Morning summary	Јутарњи преглед
+Once a morning, between 6 and 10	Једном ујутру, између 6 и 10
+Morning summary ON	Јутарњи преглед УКЉУЧЕН
+Morning summary OFF	Јутарњи преглед ИСКЉУЧЕН
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Приказује се само док је тест режим укључен. Искључено: апликација се враћа у Европу и ова картица нестаје.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	У облачићу графикона падавина: два дневна сата са најмање кише и ветра и најблажом температуром.
+Your position	Ваш положај
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Облаци, Температуре и Киша (Снег када пада снег), један по један; додир на укључени га искључује. Киша је сива када у близини не пада ни сада ни у наредна 2 сата; ознака то каже.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Плава тачка је телефон, са кругом његове тачности (и старошћу, ако је старија од 10 минута). За пронађено место мапа је центрирана на њу; округло дугме је центрира на вас или назад на место.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Прекидач у ⚙︎, у почетку искључен: једном ујутру (6–10) тихо обавештење са највишом и најнижом температуром дана, кишом, најбољим сатима напољу и, када се притисак или температура брзо мењају, биометео напоменом (само оквирно).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	У mm на сат, сада и у наредна 2 сата; сиво када на мапи не пада киша.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Дугмад у ⚙︎, 2 у реду: енглески и језик земље; Остали језици: остали језици земље, велики језици ЕУ, румунски и језик телефона.
+In the US only English and Spanish.	У САД само енглески и шпански.
+Weather decoration	Украс према времену
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На позадини виџета, према тренутном времену: снег на ивици, леденице, магла, иње, киша, олуја, ветар, врућина или сунце. Непомичан, црта се при сваком освежавању; прекидач у подешавањима виџета.
+Tap on the widget	Додир виџета
+In the widget's settings: opens the app, updates the weather or opens the compass.	У подешавањима виџета: отвара апликацију, освежава време или отвара компас.
+Before you start	Пре него што почнете
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	При првом покретању и после ажурирања, док нешто недостаје: Локација, Обавештења и Рад у позадини на једној страници, свако са Дозволи; Дозволи све их тражи једно за другим.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Провери ажурирања, или оквир на врху ⚙︎ када је пронађена нова верзија. Преузми: телефон је преузима у Преузимања, а апликација је проверава; Инсталирај отвара Преузимања, где додирнете датотеку. Прескочи ову верзију: више се не најављује.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Апликација проверава преузету датотеку: ова апликација, новија верзија, исти потпис; иначе је брише. На Samsung телефону подсећа да искључите Auto Blocker; Безбедност отвара његову страницу.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Апликација прво проверава интернет, затим тражи на GitHub-у, на другом GitHub серверу и на Google Drive-у. Ако преузимање не успе: Покушај поново или Прегледач.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm најбоље ради са овим дозволама. Свака се касније може променити у подешавањима телефона.
+The forecast and the warnings for the exact place where you are.	Прогноза и упозорења за тачно место где се налазите.
+Rain, warnings and earthquakes, even with the app closed.	Киша, упозорења и земљотреси, чак и када је апликација затворена.
+Run in the background	Рад у позадини
+So the rain alerts come on time, not late.	Да упозорења на кишу стигну на време, а не касно.
+Android no longer asks: allow it in the settings.	Android више не пита: дозволите то у подешавањима.
+Allowed	Дозвољено
+allowed	дозвољено
+not allowed	није дозвољено
+Allow all	Дозволи све
+Updates the weather	Освежава време
+Opens the compass	Отвара компас
+Opens the app	Отвара апликацију
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm не долази са Google Play-а. Нове верзије се објављују на GitHub-у (github.com/viorelrb-alt/meteo-alarm-android). Апликација тражи нову верзију само када изаберете Провери ажурирања; показује шта је ново и, када додирнете Преузми, телефон је преузима у Преузимања, а апликација је проверава. Инсталирате је сами из преузете датотеке.\n\nДа ли дозвољавате апликацији да на GitHub-у проверава ажурирања? Без вашег пристанка ништа не проверава; можете пристати касније у ⚙︎ › Провери ажурирања.
+Skip this version	Прескочи ову верзију
+Version v	Верзија v
+ will not be announced again. Check for updates still shows it.	 више се неће најављивати. Провери ажурирања је и даље приказује.
+The download failed. Try again, or download it in the browser.	Преузимање није успело. Покушајте поново или је преузмите у прегледачу.
+Browser	Прегледач
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Преузета датотека није исправно ажурирање ове апликације, па је обрисана. Покушајте касније.
+Downloaded and checked: it is this app, newer and signed by the same author.	Преузето и проверено: то је ова апликација, новија и потписана од истог аутора.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Додирните Инсталирај: отварају се Преузимања; додирните датотеку и потврдите. Први пут телефон тражи да дозволите инсталације из те апликације.
+Install	Инсталирај
+%d min ago	пре %d мин
+%d h ago	пре %d ч
+Tap to update the weather.	Додирните да освежите време.
+Tap to open the compass.	Додирните да отворите компас.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Једном ујутру: данашње време, најбољи сати напољу и биометео напомена.
+Best hours outside: 	Најбољи сати напољу: 
+Biometeo: 	Биометео: 
+The pressure is falling fast	Притисак брзо пада
+The pressure is rising fast	Притисак брзо расте
+tomorrow is much colder	сутра ће бити много хладније
+tomorrow is much warmer	сутра ће бити много топлије
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Осетљиве особе то могу осетити (главобоља, умор, болови у зглобовима). Само оквирно, није медицински савет.
+Snow: not snowing nearby	Снег: у близини не пада снег
+Rain: not raining nearby	Киша: у близини не пада киша
+Biometeo (for guidance)	Биометео (оквирно)
+Weather map: centred on your position; tap to centre on the town	Временска мапа: центрирана на ваш положај; додирните да центрирате на место
+Weather map: centre on my position	Временска мапа: центрирај на мој положај
+, no snow near now	, сада нема снега у близини

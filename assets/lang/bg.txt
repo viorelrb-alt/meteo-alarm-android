@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Отвори настройките
 Download again	Изтегли отново
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Отворете изтегления файл от известието или от Изтегляния и потвърдете инсталирането, или го изтеглете отново.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Приложението проверява само когато докоснете Провери за актуализации; Изтегли записва новата версия в Изтегляния, приложението я проверява и вие я инсталирате оттам.
+Your position is not known yet.	Местоположението ви още не е известно.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	На картата сега не вали сняг и няма да вали през следващите 2 часа. Бутонът Сняг се включва сам, когато дойде сняг.
+Checking for snow on the map…	Проверка за сняг на картата…
+Best hours outside	Най-добрите часове навън
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	най-малко дъжд и вятър, най-меката температура през светлата част (следващите 16 часа).
+No good daylight window in the next 16 hours.	Няма добър светъл интервал през следващите 16 часа.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Стълбчета в цвета на темата: очаква се дъжд (вероятност 50% или повече, или поне 0,1 мм); по-светъл нюанс: сняг. Ниска линия: сухо.
+Morning summary	Сутрешно обобщение
+Once a morning, between 6 and 10	Веднъж сутрин, между 6 и 10
+Morning summary ON	Сутрешно обобщение ВКЛ
+Morning summary OFF	Сутрешно обобщение ИЗКЛ
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Показва се само докато тестовият режим е включен. Изкл: приложението се връща в Европа и тази карта изчезва.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	В балончето на графиката на валежите: двата светли часа с най-малко дъжд и вятър и най-мека температура.
+Your position	Вашето местоположение
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Облаци, Температури и Дъжд (Сняг, когато вали сняг), по един наведнъж; докосване на включения го изключва. Дъжд е сив, когато наблизо не вали нито сега, нито през следващите 2 часа; надпис го казва.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Синята точка е телефонът, с кръга на неговата точност (и възрастта му, ако е по-стара от 10 минути). За намереното населено място картата е центрирана върху нея; кръглият бутон я центрира върху вас или обратно върху мястото.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Превключвател в ⚙︎, изключен в началото: веднъж сутрин (6–10) тихо известие с максималната и минималната температура за деня, дъжда, най-добрите часове навън и, при бърза промяна на налягането или температурата, биометео бележка (само ориентировъчно).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	В мм на час, сега и през следващите 2 часа; сиво, когато на картата не вали.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Бутони в ⚙︎, по 2 на ред: английски и езикът на страната; Други езици: другите езици на страната, големите езици на ЕС, румънски и езикът на телефона.
+In the US only English and Spanish.	В САЩ само английски и испански.
+Weather decoration	Украса според времето
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На фона на уиджета, според времето сега: сняг по ръба, ледени висулки, мъгла, скреж, дъжд, буря, вятър, жега или слънце. Неподвижна, рисува се при всяко опресняване; превключвател в настройките на уиджета.
+Tap on the widget	Докосване на уиджета
+In the widget's settings: opens the app, updates the weather or opens the compass.	В настройките на уиджета: отваря приложението, опреснява времето или отваря компаса.
+Before you start	Преди да започнете
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	При първото стартиране и след актуализация, докато нещо липсва: Местоположение, Известия и Работа във фонов режим на една страница, всяко с Разреши; Разреши всичко ги иска едно след друго.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Провери за актуализации или полето най-горе в ⚙︎, когато е намерена нова версия. Изтегли: телефонът я изтегля в Изтегляния, а приложението я проверява; Инсталирай отваря Изтегляния, където докосвате файла. Пропусни тази версия: тя вече не се обявява.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Приложението проверява изтегления файл: това приложение, по-нова версия, същият подпис; иначе го изтрива. На Samsung напомня да изключите Auto Blocker; Сигурност отваря страницата му.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Приложението първо проверява интернета, после търси в GitHub, на втори сървър на GitHub и в Google Drive. Ако изтеглянето не успее: Опитай отново или Браузър.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm работи най-добре с тези разрешения. Всяко може да се промени по-късно в настройките на телефона.
+The forecast and the warnings for the exact place where you are.	Прогнозата и предупрежденията за точното място, където сте.
+Rain, warnings and earthquakes, even with the app closed.	Дъжд, предупреждения и земетресения, дори при затворено приложение.
+Run in the background	Работа във фонов режим
+So the rain alerts come on time, not late.	За да идват сигналите за дъжд навреме, а не късно.
+Android no longer asks: allow it in the settings.	Android вече не пита: разрешете го в настройките.
+Allowed	Разрешено
+allowed	разрешено
+not allowed	не е разрешено
+Allow all	Разреши всичко
+Updates the weather	Опреснява времето
+Opens the compass	Отваря компаса
+Opens the app	Отваря приложението
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm не идва от Google Play. Новите му версии се публикуват в GitHub (github.com/viorelrb-alt/meteo-alarm-android). Приложението търси нова версия само когато изберете Провери за актуализации; показва какво е новото и когато докоснете Изтегли, телефонът я изтегля в Изтегляния, а приложението я проверява. Инсталирате я сами от изтегления файл.\n\nРазрешавате ли на приложението да проверява за актуализации в GitHub? Без вашето съгласие то не проверява нищо; можете да се съгласите по-късно от ⚙︎ › Провери за актуализации.
+Skip this version	Пропусни тази версия
+Version v	Версия v
+ will not be announced again. Check for updates still shows it.	 вече няма да се обявява. Провери за актуализации все още я показва.
+The download failed. Try again, or download it in the browser.	Изтеглянето не успя. Опитайте отново или я изтеглете в браузъра.
+Browser	Браузър
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Изтегленият файл не е валидна актуализация на това приложение, затова беше изтрит. Опитайте по-късно.
+Downloaded and checked: it is this app, newer and signed by the same author.	Изтеглено и проверено: това е същото приложение, по-ново и подписано от същия автор.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Докоснете Инсталирай: отварят се Изтегляния; докоснете файла и потвърдете. Първия път телефонът ще ви помоли да разрешите инсталиране от това приложение.
+Install	Инсталирай
+%d min ago	преди %d мин
+%d h ago	преди %d ч
+Tap to update the weather.	Докоснете, за да опресните времето.
+Tap to open the compass.	Докоснете, за да отворите компаса.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Веднъж сутрин: времето за деня, най-добрите часове навън и биометео бележката.
+Best hours outside: 	Най-добрите часове навън: 
+Biometeo: 	Биометео: 
+The pressure is falling fast	Налягането спада бързо
+The pressure is rising fast	Налягането се покачва бързо
+tomorrow is much colder	утре ще е много по-студено
+tomorrow is much warmer	утре ще е много по-топло
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Чувствителните хора може да го усетят (главоболие, умора, болки в ставите). Само ориентировъчно, не е медицински съвет.
+Snow: not snowing nearby	Сняг: наблизо не вали сняг
+Rain: not raining nearby	Дъжд: наблизо не вали
+Biometeo (for guidance)	Биометео (ориентировъчно)
+Weather map: centred on your position; tap to centre on the town	Метеокарта: центрирана върху вашето местоположение; докоснете, за да центрирате върху мястото
+Weather map: centre on my position	Метеокарта: центрирай върху моето местоположение
+, no snow near now	, сега наблизо няма сняг

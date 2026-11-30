@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Åbn Indstillinger
 Download again	Download igen
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Åbn den downloadede fil fra notifikationen eller fra Downloads, og bekræft installationen, eller download den igen.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Appen tjekker kun, når du trykker på Søg efter opdateringer; Download henter den nye version til Overførsler, appen tjekker den, og du installerer den derfra.
+Your position is not known yet.	Din position kendes endnu ikke.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Det sner ikke på kortet nu og heller ikke de næste 2 timer. Knappen Sne tænder af sig selv, når sneen kommer.
+Checking for snow on the map…	Tjekker sne på kortet…
+Best hours outside	Bedste timer udendørs
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	mindst regn og vind, den mildeste temperatur i dagslys (de næste 16 timer).
+No good daylight window in the next 16 hours.	Intet godt tidsrum i dagslys de næste 16 timer.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Søjler i temaets farve: regn ventet (en chance på 50 % eller mere, eller mindst 0,1 mm); en lysere nuance: sne. En lav linje: tørt.
+Morning summary	Morgenoversigt
+Once a morning, between 6 and 10	Én gang om morgenen, mellem 6 og 10
+Morning summary ON	Morgenoversigt TIL
+Morning summary OFF	Morgenoversigt FRA
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Vises kun, mens testtilstanden er slået til. Fra: appen vender tilbage til Europa, og dette kort forsvinder.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	I nedbørsdiagrammets boble: de to timer i dagslys med mindst regn og vind og den mildeste temperatur.
+Your position	Din position
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Skyer, Temperaturer og Regn (Sne, når det sner), én ad gangen; et tryk på den, der er slået til, slår den fra. Regn er grå, når det ikke regner i nærheden nu eller de næste 2 timer; en etiket siger det.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Den blå prik er telefonen, med cirklen for dens nøjagtighed (og dens alder, hvis den er ældre end 10 minutter). På den fundne by er kortet centreret på den; den runde knap centrerer det på dig eller tilbage på byen.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Kontakt i ⚙︎, slået fra til at begynde med: én gang om morgenen (6–10) en stille besked med dagens høj- og lavtemperatur, regn, de bedste timer udendørs og, når trykket eller temperaturen ændrer sig hurtigt, en biometeo-note (kun vejledende).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	I mm i timen, nu og de næste 2 timer; grå, når det ikke regner på kortet.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Knapper i ⚙︎, 2 pr. række: engelsk og landets sprog; Andre sprog: landets andre sprog, de store EU-sprog, rumænsk og telefonens.
+In the US only English and Spanish.	I USA kun engelsk og spansk.
+Weather decoration	Dekoration efter vejret
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	På widgettens baggrund, efter vejret nu: sne på kanten, istapper, tåge, rimfrost, regn, uvejr, vind, hede eller sol. Stillestående, tegnet ved hver opdatering; en kontakt i widgettens indstillinger.
+Tap on the widget	Tryk på widgetten
+In the widget's settings: opens the app, updates the weather or opens the compass.	I widgettens indstillinger: åbner appen, opdaterer vejret eller åbner kompasset.
+Before you start	Før du starter
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Ved første start og efter en opdatering, så længe noget mangler: Placering, Notifikationer og Kør i baggrunden på én side, hver med Tillad; Tillad alle spørger om dem en efter en.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Søg efter opdateringer, eller boksen øverst i ⚙︎, når en ny version er fundet. Download: telefonen henter den til Overførsler, og appen tjekker den; Installer åbner Overførsler, hvor du trykker på filen. Spring denne version over: den annonceres ikke længere.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Appen tjekker den hentede fil: denne app, en nyere version, samme signatur; ellers sletter den filen. På Samsung minder den dig om at slå Auto Blocker fra; Sikkerhed åbner dens side.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Appen tjekker først internettet og søger derefter på GitHub, på en anden GitHub-server og på Google Drev. Hvis download mislykkes: Prøv igen, eller Browser.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm fungerer bedst med disse. Hver kan ændres senere i telefonens indstillinger.
+The forecast and the warnings for the exact place where you are.	Prognosen og varslerne for det præcise sted, hvor du er.
+Rain, warnings and earthquakes, even with the app closed.	Regn, varsler og jordskælv, også når appen er lukket.
+Run in the background	Kør i baggrunden
+So the rain alerts come on time, not late.	Så regnvarslerne kommer til tiden, ikke for sent.
+Android no longer asks: allow it in the settings.	Android spørger ikke længere: tillad det i indstillingerne.
+Allowed	Tilladt
+allowed	tilladt
+not allowed	ikke tilladt
+Allow all	Tillad alle
+Updates the weather	Opdaterer vejret
+Opens the compass	Åbner kompasset
+Opens the app	Åbner appen
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm kommer ikke fra Google Play. Nye versioner udgives på GitHub (github.com/viorelrb-alt/meteo-alarm-android). Appen søger kun efter en ny version, når du vælger Søg efter opdateringer; den viser, hvad der er nyt, og når du trykker på Download, henter telefonen den til Overførsler, og appen tjekker den. Du installerer den selv fra den hentede fil.\n\nTillader du, at appen søger efter opdateringer på GitHub? Uden dit samtykke tjekker den intet; du kan sige ja senere under ⚙︎ › Søg efter opdateringer.
+Skip this version	Spring denne version over
+Version v	Version v
+ will not be announced again. Check for updates still shows it.	 annonceres ikke igen. Søg efter opdateringer viser den stadig.
+The download failed. Try again, or download it in the browser.	Download mislykkedes. Prøv igen, eller hent den i browseren.
+Browser	Browser
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Den hentede fil er ikke en gyldig opdatering af denne app, så den blev slettet. Prøv igen senere.
+Downloaded and checked: it is this app, newer and signed by the same author.	Hentet og tjekket: det er denne app, nyere og signeret af samme forfatter.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Tryk på Installer: Overførsler åbnes; tryk på filen og bekræft. Første gang beder telefonen dig tillade installationer fra den app.
+Install	Installer
+%d min ago	for %d min. siden
+%d h ago	for %d t siden
+Tap to update the weather.	Tryk for at opdatere vejret.
+Tap to open the compass.	Tryk for at åbne kompasset.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Én gang om morgenen: dagens vejr, de bedste timer udendørs og biometeo-noten.
+Best hours outside: 	Bedste timer udendørs: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Lufttrykket falder hurtigt
+The pressure is rising fast	Lufttrykket stiger hurtigt
+tomorrow is much colder	i morgen bliver det meget koldere
+tomorrow is much warmer	i morgen bliver det meget varmere
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Følsomme personer kan mærke det (hovedpine, træthed, ledsmerter). Kun vejledende, ikke lægefaglig rådgivning.
+Snow: not snowing nearby	Sne: det sner ikke i nærheden
+Rain: not raining nearby	Regn: det regner ikke i nærheden
+Biometeo (for guidance)	Biometeo (vejledende)
+Weather map: centred on your position; tap to centre on the town	Vejrkort: centreret på din position; tryk for at centrere på byen
+Weather map: centre on my position	Vejrkort: centrer på min position
+, no snow near now	, ingen sne i nærheden nu

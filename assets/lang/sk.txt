@@ -1860,3 +1860,75 @@ Turn it off in Settings › Security and privacy › Auto Blocker, then try agai
 Open Settings	Otvoriť nastavenia
 Download again	Stiahnuť znova
 Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Otvorte stiahnutý súbor z upozornenia alebo zo Stiahnutých súborov a potvrďte inštaláciu, alebo ho stiahnite znova.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Aplikácia kontroluje len vtedy, keď ťuknete na Skontrolovať aktualizácie; Stiahnuť uloží novú verziu do Stiahnutých, aplikácia ju skontroluje a vy ju odtiaľ nainštalujete.
+Your position is not known yet.	Vaša poloha ešte nie je známa.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Na mape teraz nesneží a nebude ani v najbližších 2 hodinách. Tlačidlo Sneh sa zapne samo, keď príde sneh.
+Checking for snow on the map…	Kontrola snehu na mape…
+Best hours outside	Najlepšie hodiny vonku
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	najmenej dažďa a vetra, najmiernejšia teplota za denného svetla (najbližších 16 hodín).
+No good daylight window in the next 16 hours.	V najbližších 16 hodinách žiadne dobré okno za denného svetla.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Stĺpce vo farbe témy: očakávaný dážď (pravdepodobnosť 50 % a viac alebo aspoň 0,1 mm); svetlejší odtieň: sneh. Nízka čiara: sucho.
+Morning summary	Ranný súhrn
+Once a morning, between 6 and 10	Raz ráno, medzi 6 a 10
+Morning summary ON	Ranný súhrn ZAPNUTÝ
+Morning summary OFF	Ranný súhrn VYPNUTÝ
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Zobrazuje sa len pri zapnutom testovacom režime. Vypnuté: aplikácia sa vráti do Európy a táto karta zmizne.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	V bubline grafu zrážok: dve hodiny za denného svetla s najmenším dažďom a vetrom a najmiernejšou teplotou.
+Your position	Vaša poloha
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Oblačnosť, Teploty a Dážď (Sneh, keď sneží), vždy len jedna; ťuknutím na zapnutú ju vypnete. Dážď je sivý, keď v okolí neprší teraz ani v najbližších 2 hodinách; hovorí to štítok.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Modrá bodka je telefón s kruhom svojej presnosti (a vekom, ak je starší ako 10 minút). Pri zistenom mieste je mapa vycentrovaná naň; okrúhle tlačidlo ju vycentruje na vás alebo späť na miesto.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Prepínač v ⚙︎, na začiatku vypnutý: raz ráno (6–10) tiché oznámenie s najvyššou a najnižšou teplotou dňa, dažďom, najlepšími hodinami vonku a pri rýchlej zmene tlaku alebo teploty poznámkou o biometeo (len orientačne).
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	V mm za hodinu, teraz a v najbližších 2 hodinách; sivé, keď na mape neprší.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Tlačidlá v ⚙︎, 2 v rade: angličtina a jazyk krajiny; Ďalšie jazyky: ostatné jazyky krajiny, veľké jazyky EÚ, rumunčina a jazyk telefónu.
+In the US only English and Spanish.	V USA len angličtina a španielčina.
+Weather decoration	Dekorácia podľa počasia
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Na pozadí widgetu podľa aktuálneho počasia: sneh na okraji, cencúle, hmla, inovať, dážď, búrka, vietor, horúčava alebo slnko. Nehybná, kreslí sa pri každej aktualizácii; prepínač v nastaveniach widgetu.
+Tap on the widget	Ťuknutie na widget
+In the widget's settings: opens the app, updates the weather or opens the compass.	V nastaveniach widgetu: otvorí aplikáciu, aktualizuje počasie alebo otvorí kompas.
+Before you start	Skôr než začnete
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Pri prvom spustení a po aktualizácii, kým niečo chýba: Poloha, Upozornenia a Spustenie na pozadí na jednej stránke, každé s Povoliť; Povoliť všetko sa na ne opýta jedno po druhom.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Skontrolovať aktualizácie alebo rámček hore v ⚙︎, keď sa našla nová verzia. Stiahnuť: telefón ju stiahne do Stiahnutých a aplikácia ju skontroluje; Inštalovať otvorí Stiahnuté, kde ťuknete na súbor. Preskočiť túto verziu: už sa neohlasuje.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Aplikácia skontroluje stiahnutý súbor: táto aplikácia, novšia verzia, rovnaký podpis; inak ho vymaže. Na Samsungu pripomenie vypnúť Auto Blocker; Zabezpečenie otvorí jeho stránku.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Aplikácia najprv skontroluje internet, potom hľadá na GitHube, na druhom serveri GitHubu a na Disku Google. Ak sťahovanie zlyhá: Skúsiť znova alebo Prehliadač.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm funguje najlepšie s týmito povoleniami. Každé sa dá neskôr zmeniť v nastaveniach telefónu.
+The forecast and the warnings for the exact place where you are.	Predpoveď a výstrahy pre presné miesto, kde ste.
+Rain, warnings and earthquakes, even with the app closed.	Dážď, výstrahy a zemetrasenia, aj so zatvorenou aplikáciou.
+Run in the background	Spustenie na pozadí
+So the rain alerts come on time, not late.	Aby upozornenia na dážď prišli včas, nie neskoro.
+Android no longer asks: allow it in the settings.	Android sa už nepýta: povoľte to v nastaveniach.
+Allowed	Povolené
+allowed	povolené
+not allowed	nepovolené
+Allow all	Povoliť všetko
+Updates the weather	Aktualizuje počasie
+Opens the compass	Otvorí kompas
+Opens the app	Otvorí aplikáciu
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm nepochádza z Google Play. Jeho nové verzie sa zverejňujú na GitHube (github.com/viorelrb-alt/meteo-alarm-android). Aplikácia hľadá novú verziu len vtedy, keď zvolíte Skontrolovať aktualizácie; ukáže, čo je nové, a keď ťuknete na Stiahnuť, telefón ju stiahne do Stiahnutých a aplikácia ju skontroluje. Nainštalujete ju sami zo stiahnutého súboru.\n\nPovolíte aplikácii hľadať aktualizácie na GitHube? Bez vášho súhlasu nič nekontroluje; súhlasiť môžete neskôr v ⚙︎ › Skontrolovať aktualizácie.
+Skip this version	Preskočiť túto verziu
+Version v	Verzia v
+ will not be announced again. Check for updates still shows it.	 už nebude ohlásená. Skontrolovať aktualizácie ju stále ukazuje.
+The download failed. Try again, or download it in the browser.	Sťahovanie zlyhalo. Skúste to znova alebo ju stiahnite v prehliadači.
+Browser	Prehliadač
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Stiahnutý súbor nie je platnou aktualizáciou tejto aplikácie, preto bol vymazaný. Skúste to neskôr.
+Downloaded and checked: it is this app, newer and signed by the same author.	Stiahnuté a skontrolované: je to táto aplikácia, novšia a podpísaná rovnakým autorom.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Ťuknite na Inštalovať: otvoria sa Stiahnuté; ťuknite na súbor a potvrďte. Prvýkrát vás telefón požiada o povolenie inštalácií z tejto aplikácie.
+Install	Inštalovať
+%d min ago	pred %d min
+%d h ago	pred %d h
+Tap to update the weather.	Ťuknutím aktualizujete počasie.
+Tap to open the compass.	Ťuknutím otvoríte kompas.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Raz ráno: počasie na dnes, najlepšie hodiny vonku a poznámka o biometeo.
+Best hours outside: 	Najlepšie hodiny vonku: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Tlak rýchlo klesá
+The pressure is rising fast	Tlak rýchlo stúpa
+tomorrow is much colder	zajtra bude oveľa chladnejšie
+tomorrow is much warmer	zajtra bude oveľa teplejšie
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Citliví ľudia to môžu pocítiť (bolesť hlavy, únava, bolesti kĺbov). Len orientačne, nejde o lekársku radu.
+Snow: not snowing nearby	Sneh: v okolí nesneží
+Rain: not raining nearby	Dážď: v okolí neprší
+Biometeo (for guidance)	Biometeo (orientačne)
+Weather map: centred on your position; tap to centre on the town	Mapa počasia: vycentrovaná na vašu polohu; ťuknutím vycentrujete na miesto
+Weather map: centre on my position	Mapa počasia: vycentrovať na moju polohu
+, no snow near now	, teraz v okolí bez snehu
