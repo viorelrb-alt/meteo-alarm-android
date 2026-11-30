@@ -1,4 +1,21 @@
-Version actuelle : v.2.241 · 30.11.2026
+Version actuelle : v.2.242 · 30.11.2026
+» Ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+@map CARTE MÉTÉO
+- Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.
+- Neige au lieu de Pluie quand il neige ; la barre de couleurs marque la plage de la carte.
+@bell NOTIFICATIONS
+- Résumé du matin (6–10 h) : max./min., les meilleures heures dehors, biométéo.
+@update MISES À JOUR
+- La nouvelle version va dans Téléchargements et est vérifiée avant l'installation.
+- Tu peux sauter une version.
+@widget WIDGETS
+- Décor selon la météo : neige, brouillard, pluie, soleil…
+- Un appui : l'appli, l'actualisation ou la boussole.
+@check AVANT DE COMMENCER
+- Toutes les autorisations sur une page.
+= Tutoriel: dans la carte Alertes : un court tutoriel de ce que montre chaque partie des écrans. Bientôt (gris pour l'instant).
+
+Version 2 (v.2.000 – v.2.241)
 WIDGETS
 - Décor selon la météo : sur le fond du widget, selon le temps actuel : neige sur le bord, stalactites de glace, brouillard, givre, pluie, orage, vent, chaleur ou soleil. Immobile, redessiné à chaque actualisation ; un interrupteur dans les réglages du widget.
 - Thème de l'application: appui long sur le widget › Paramètres, ou ⚙︎ › Widgets : ville, fond, couleurs (selon la météo, du téléphone, thème de l'application ou sombre).
@@ -39,7 +56,6 @@ PARAMÈTRES
 - Localités: la première carte de ⚙︎ (en mode agriculteur : Localités & Parcelles, avec les parcelles dedans). Une ligne avec la localité affichée ; ▾ ouvre les autres localités ayant un écran principal. Décocher une étoile supprime la localité et son écran (tant qu'il en reste 2 ou plus ; la dernière est grise et reste). La ligne Localités au-dessus ouvre la liste; sur sa carte, Département ▾ cherche dans un seul département.
 - Page Séismes : s'ouvre tout de suite avec les dernières listes enregistrées sur le téléphone et les met à jour en arrière-plan.
 - Thèmes : 6 thèmes avec leur propre fond, leurs cartes et leur couleur (Graphite, Pivoine, Miel, Forêt, Océan, Lavande), chacun clair et sombre ; les points de ⚙︎ › Thème ont la couleur du thème.
-- Tutoriel: dans la carte Alertes : un court tutoriel de ce que montre chaque partie des écrans. Bientôt (gris pour l'instant).
 PARCELLES
 - Améliorations du design et corrections des bugs signalés.
 - Bulles des Statistiques : toucher une heure de la fenêtre de pulvérisation, un jour des graphiques ou une ligne du sol ouvre une bulle avec son explication ; la fenêtre de pulvérisation défile toute seule.

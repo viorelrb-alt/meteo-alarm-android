@@ -1,4 +1,21 @@
-Versiunea curentă: v.2.241 · 30.11.2026
+Versiunea curentă: v.2.242 · 30.11.2026
+» Poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+@map HARTĂ METEO
+- Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
+- „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
+@bell NOTIFICĂRI
+- Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.
+@update ACTUALIZĂRI
+- Versiunea nouă vine în Descărcări și e verificată înainte de instalare.
+- Poți sări peste o versiune.
+@widget WIDGET-URI
+- Decor după vreme: zăpadă, ceață, ploaie, soare…
+- Atingerea: aplicația, actualizare sau busolă.
+@check ÎNAINTE SĂ ÎNCEPI
+- Toate permisiunile pe o pagină.
+= Îmbunătățirea designului și rezolvarea bug-urilor raportate.
+
+Versiunea 2 (v.2.000 – v.2.241)
 ACTUALIZĂRI
 - Caseta Versiune nouă: sus în ⚙︎ apare o casetă scurtă când există o versiune nouă; atingerea ei pornește descărcarea.
 - Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată. Aplicația verifică fișierul descărcat: aceeași aplicație, versiune mai nouă, aceeași semnătură; altfel îl șterge. Pe Samsung amintește să oprești Auto Blocker; Securitate îi deschide pagina.
@@ -47,7 +64,6 @@ SETĂRI
 - Teme: 6 teme cu fundalul, casetele și culoarea lor (Grafit, Bujor, Miere, Pădure, Ocean, Lavandă), fiecare luminoasă și întunecată; bulinele din ⚙︎ › Temă au culoarea temei.
 - Tutorial: în caseta Alerte: un tutorial scurt al fiecărei zone din ecrane. În curând (deocamdată gri).
 - Înainte să începi: la prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând.
-- Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 WIDGET-URI
 - Atingerea widget-ului: în setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola.
 - Decor după vreme: pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului.

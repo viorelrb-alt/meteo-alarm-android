@@ -4924,11 +4924,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.210 (Viorel): Help by function; each tab holds the function and its sub-functions.
 		help.section(Tr.t("Main screen", "Ecran principal"));
 		help.entry(mini("layers"), Tr.t("The main screen", "Ecranul principal"), Tr.t("The page moves up and down under the glass at the top; the buttons and the battery float at the bottom. Sections: Next hours, Five-day forecast, Weather details.",
-				"Pagina se mișcă sus-jos pe sub sticla de sus; butoanele și bateria plutesc jos. Secțiuni: Următoarele ore, Prognoza pe cinci zile, Detalii meteo."));
+				"Pagina se mișcă sus-jos pe sub sticla de sus; butoanele și bateria plutesc jos. Secțiuni: Următoarele ore, Prognoza pe cinci zile, Detalii meteo.") + " " + Tr.t("In portrait the warning boxes stand on the page, above the temperature, and go up with it.", "În portret casetele de avertizare stau pe pagină, deasupra temperaturii, și urcă odată cu ea."));
 		help.entry(mini("bright"), Tr.t("Bottom buttons", "Butoanele de jos"), Tr.t("Their names show under them for 3 seconds when the screen opens, then only the buttons; pull the capsule up to see them again. The button that is on looks pressed, with a ring.",
 				"Numele lor apar dedesubt 3 secunde la deschiderea ecranului, apoi rămân doar butoanele; tragi capsula în sus ca să le vezi din nou. Butonul pornit pare apăsat, cu un inel."));
-		help.entry(mini("refresh"), Tr.t("“Updated” button", "Butonul „actualizat”"), Tr.t("Floats over the page, at the right: in portrait under the warnings (without them under the towns' row), in landscape under the clock. While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.",
-				"Plutește peste pagină, la dreapta: în portret sub avertizări (fără ele sub rândul localităților), în peisaj sub ceas. În timpul actualizării săgeata se rotește, și când e doar un cerc; apoi ora apare 4 secunde și se strânge în ⟳. Atingerea actualizează."));
+		help.entry(mini("refresh"), Tr.t("“Updated” button", "Butonul „actualizat”"), Tr.t("Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.", "Plutește peste pagină, la dreapta: în portret sub rândul localităților, lângă avertizări; în peisaj sub ceas.") + " " + Tr.t("While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.", "În timpul actualizării săgeata se rotește, și când e doar un cerc; apoi ora apare 4 secunde și se strânge în ⟳. Atingerea actualizează."));
 		help.entry(mini("row"), Tr.t("Five-day forecast", "Prognoza pe cinci zile"), Tr.t("Tomorrow and the day after on top; under them days 3–5 move on by themselves every 3 seconds until you touch them. The Weather details row moves a little after 6 seconds. A tap on Tomorrow or the day after shows its bubble.",
 				"Mâine și poimâine sus; dedesubt zilele 3–5 trec singure la 3 secunde până le atingi. Rândul Detalii meteo se mișcă puțin după 6 secunde. Atingerea casetei Mâine sau Poimâine îi arată bula."));
 		help.entry(mini("row"), Tr.t("The row of boxes at the bottom", "Rândul de casete de jos"), Tr.t("Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.",
@@ -5153,6 +5152,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					}
 				});
 		sheet.sizeBar(true);
+		// v2.242 (Viorel's mockup 1): the short summary on top, the areas with lines between them.
+		sheet.news(Updater.howTo(s.T.en), log, newsIcons());
+	}
+
+	private BottomSheet.Icons newsIcons() {
+		return new BottomSheet.Icons() {
+			public android.graphics.Bitmap get(String key) {
+				return mini(key);
+			}
+		};
 	}
 
 	/** The change log from assets, newest first. */
@@ -5260,7 +5269,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 			public void run() {
 				onNews = !onNews;
-				sheet.replace(onNews ? newsL : VERSION, onNews ? changeLog() : aboutMsg);
+				if (onNews) sheet.replaceNews(newsL, changeLog(), newsIcons());
+				else sheet.replace(VERSION, aboutMsg);
 				sheet.setLeft(onNews ? aboutL : newsL, this);
 			}
 		});

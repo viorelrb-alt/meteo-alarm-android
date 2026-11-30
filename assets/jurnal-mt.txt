@@ -1,4 +1,21 @@
-Verżjoni attwali: v.2.241 · 30.11.2026
+Verżjoni attwali: v.2.242 · 30.11.2026
+» Il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
+@map MAPPA TAT-TEMP
+- It-tikka l-blu hija t-telefown tiegħek; il-buttuna ⌖ tiċċentra l-mappa fuqek.
+- Borra minflok Xita meta tagħmel il-borra; il-medda tal-kuluri turi l-firxa fuq il-mappa.
+@bell NOTIFIKI
+- Sommarju ta' filgħodu (6–10): massimu/minimu, l-aqwa sigħat barra, bijometeo.
+@update AĠĠORNAMENTI
+- Il-verżjoni l-ġdida tmur f'Downloads u tiġi vverifikata qabel l-installazzjoni.
+- Tista' taqbeż verżjoni.
+@widget WIDGETS
+- Żina skont it-temp: borra, ċpar, xita, xemx…
+- Tmiss: l-app, aġġornament jew boxxla.
+@check QABEL MA TIBDA
+- Il-permessi kollha f'paġna waħda.
+= Tutorja: fil-karta Allarmi: tutorja qasira ta' x'turi kull parti tal-iskrins. Dalwaqt (griż għalissa).
+
+Verżjoni 2 (v.2.000 – v.2.241)
 AĠĠORNAMENTI
 - Iċċekkja għal aġġornamenti, jew il-kaxxa fuq nett ta' ⚙︎ meta tinstab verżjoni ġdida. Niżżel: it-telefon iniżżilha f'Downloads u l-app tiċċekkjaha; Installa jiftaħ Downloads, fejn tektek il-fajl. Aqbeż din il-verżjoni: ma titħabbarx aktar. L-app tiċċekkja l-fajl imniżżel: din l-app, verżjoni aktar ġdida, l-istess firma; inkella tħassru. Fuq Samsung tfakkrek titfi l-Auto Blocker; Sigurtà tiftaħ il-paġna tiegħu.
 - Kaxxa Verżjoni ġdida: kaxxa qasira fuq nett ta' ⚙︎ meta jkun hemm verżjoni ġdida; tagħfisa fuqha tibda t-tniżżil.
@@ -33,7 +50,6 @@ SETTINGS
 - Qabel ma tibda: fl-ewwel bidu u wara aġġornament, sakemm jonqos xi ħaġa: Post, Notifiki u Ħidma fl-isfond f'paġna waħda, kull waħda b'Ippermetti; Ippermetti kollox jitlobhom wieħed wara l-ieħor.
 - Reġistru: daqs, linji u żbalji fuq karta; Ara r-reġistru jiftaħ il-linji (Kollha, Żbalji, Illum, Ilbieraħ; messa twila tikkopja linja); Aqsam u Issejvja fil-qiegħ tal-iskrin. L-iżbalji solvuti huma fl-aħħar tar-reġistru u ma jingħaddux; il-problemi tan-netwerk huma twissijiet.
 - Temi: 6 temi bl-isfond, il-kards u l-kulur tagħhom (Grafit, Pewnija, Għasel, Foresta, Oċean, Lavanda), kull waħda ċara u skura; it-tikek f'⚙︎ › Tema għandhom il-kulur tat-tema.
-- Tutorja: fil-karta Allarmi: tutorja qasira ta' x'turi kull parti tal-iskrins. Dalwaqt (griż għalissa).
 SKRIN EWLIENI
 - Aktar lokalitajiet: kull lokalità fil-lista għandha l-iskrin prinċipali tagħha; swajp lejn ix-xellug jew il-lemin fuq it-temp issa jgħaddi għal dik ta' wara, fl-ordni tal-lista.
 - Bijometeo: fil-kaxxa tal-pressjoni, nota meta l-pressjoni tinbidel malajr (3 hPa jew aktar) jew għada jkun 8° iktar kiesaħ jew sħun; indikattiv biss.

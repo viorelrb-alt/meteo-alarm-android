@@ -1,4 +1,21 @@
-Versión actual: v.2.241 · 30.11.2026
+Versión actual: v.2.242 · 30.11.2026
+» Tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
+@map MAPA METEOROLÓGICO
+- El punto azul es tu teléfono; el botón ⌖ centra el mapa en ti.
+- Nieve en lugar de Lluvia cuando nieva; la barra de colores marca el intervalo del mapa.
+@bell NOTIFICACIONES
+- Resumen matinal (6–10): máx./mín., las mejores horas al aire libre, biometeo.
+@update ACTUALIZACIONES
+- La nueva versión va a Descargas y se comprueba antes de instalarla.
+- Puedes saltarte una versión.
+@widget WIDGETS
+- Decoración según el tiempo: nieve, niebla, lluvia, sol…
+- Al tocarlo: la app, actualizar o la brújula.
+@check ANTES DE EMPEZAR
+- Todos los permisos en una página.
+= Temas: 6 temas con su propio fondo, tarjetas y color (Grafito, Peonía, Miel, Bosque, Océano, Lavanda), cada uno claro y oscuro; los puntos de ⚙︎ › Tema tienen el color del tema.
+
+Versión 2 (v.2.000 – v.2.241)
 ACTUALIZACIONES
 - Buscar actualizaciones, o el recuadro arriba en ⚙︎ cuando se ha encontrado una nueva versión. Descargar: el teléfono la descarga en Descargas y la app la comprueba; Instalar abre Descargas, donde tocas el archivo. Omitir esta versión: deja de anunciarse. La app comprueba el archivo descargado: esta app, una versión más nueva, la misma firma; si no, lo borra. En Samsung te recuerda desactivar Auto Blocker; Seguridad abre su página.
 - Caja Nueva versión: una caja corta arriba en ⚙︎ cuando hay una nueva versión; tocarla inicia la descarga.
@@ -13,7 +30,6 @@ AJUSTES
 - Página Terremotos: se abre al instante con las últimas listas guardadas en el teléfono y las actualiza en segundo plano.
 - Tutorial: en la tarjeta Alertas: un tutorial breve de lo que muestra cada parte de las pantallas. Próximamente (gris por ahora).
 - Registro: tamaño, líneas y errores en una tarjeta; Ver el registro abre las líneas (Todas, Errores, Hoy, Ayer; una pulsación larga copia una línea); Compartir y Guardar abajo en la pantalla. Los errores resueltos están al final del registro y no se cuentan; los problemas de red son avisos.
-- Temas: 6 temas con su propio fondo, tarjetas y color (Grafito, Peonía, Miel, Bosque, Océano, Lavanda), cada uno claro y oscuro; los puntos de ⚙︎ › Tema tienen el color del tema.
 LOCALIDADES
 - Búsqueda en el mapa: la lupa abre el mapa con la búsqueda abajo; tocar un lugar o el nombre de una localidad muestra su temperatura, Detalles (los próximos días) y Añadir. El mapa es sencillo y claro, con los nombres de las localidades escritos en grande (también en el mapa de las parcelas). Otras localidades solo aparecen si empiezan como el nombre escrito (al menos 6 letras o el 60 %).
 - Lista de localidades: el botón Localidades abre la lista, en el color del tema; Seleccionar borra una o varias (la última se queda), y el signo ⌃⌄ mantenido y arrastrado arriba o abajo cambia el orden; cada localidad conserva su tiempo guardado.

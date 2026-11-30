@@ -1,4 +1,21 @@
-Huidige versie: v.2.241 · 30.11.2026
+Huidige versie: v.2.242 · 30.11.2026
+» Je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
+@map WEERKAART
+- De blauwe stip is je telefoon; de knop ⌖ centreert de kaart op jou.
+- Sneeuw in plaats van Regen als het sneeuwt; de kleurenbalk toont het bereik op de kaart.
+@bell MELDINGEN
+- Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.
+@update UPDATES
+- De nieuwe versie komt in Downloads en wordt vóór de installatie gecontroleerd.
+- Je kunt een versie overslaan.
+@widget WIDGETS
+- Decoratie naar het weer: sneeuw, mist, regen, zon…
+- Tikken: de app, vernieuwen of het kompas.
+@check VOORDAT JE BEGINT
+- Alle machtigingen op één pagina.
+= Weergavetaal: in ⚙︎ Engels en de taal van het land; Andere talen: de andere talen van het land, de grote EU-talen, Roemeens en die van de telefoon (in de VS alleen Engels en Spaans).
+
+Versie 2 (v.2.000 – v.2.241)
 HOOFDSCHERM
 - Aardbevingsinformatie: een tik op het vak Aardbeving opent ze in het hoofdscherm: de kaart, daaronder de voelbare zones en de geschiedenis van de waarde; het gekleurde vierkant of de kaart opent ze op het hele scherm, zoals een beving uit ⚙︎ › Aardbevingen. In Roemenië, Frankrijk, Italië, Nederland, Zwitserland en Griekenland komen de officiële waarden eerst van het instituut van het land (INFP, BCSF, INGV, KNMI, SED, NOA), daarna van EMSC. In Roemenië krijgen ook de bevingen rond het land de waarde van INFP (van infp.ro).
 - Beste uren buiten: in de ballon van de neerslaggrafiek: de twee uren bij daglicht met de minste regen en wind en de mildste temperatuur.
@@ -23,7 +40,6 @@ INSTELLINGEN
 - Tutorial: in de kaart Meldingen: een korte tutorial van wat elk deel van de schermen toont. Binnenkort (voorlopig grijs).
 - Thema's: 6 thema's met een eigen achtergrond, kaarten en kleur (Grafiet, Pioen, Honing, Woud, Oceaan, Lavendel), elk licht en donker; de stippen in ⚙︎ › Thema hebben de kleur van het thema.
 - Voordat je begint: bij de eerste start en na een update, zolang er iets ontbreekt: Locatie, Meldingen en Op de achtergrond uitvoeren op één pagina, elk met Toestaan; Alles toestaan vraagt ze na elkaar.
-- Weergavetaal: in ⚙︎ Engels en de taal van het land; Andere talen: de andere talen van het land, de grote EU-talen, Roemeens en die van de telefoon (in de VS alleen Engels en Spaans).
 MELDINGEN
 - Aardbevingen: elke 10 minuten gecontroleerd, ook 's nachts met het scherm uit; een herziene magnitude werkt de melding bij en een tik erop opent de kaart.
 - Eigen kanalen: weerwaarschuwingen, regen en sneeuw, aardbevingen, percelen en updates hebben elk een eigen kanaal in de instellingen van de telefoon; je kunt er één uitzetten en de andere houden.

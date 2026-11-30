@@ -1,4 +1,21 @@
-Jelenlegi verzió: v.2.241 · 30.11.2026
+Jelenlegi verzió: v.2.242 · 30.11.2026
+» A GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
+@map IDŐJÁRÁSI TÉRKÉP
+- A kék pont a telefonod; a ⌖ gomb rád igazítja a térképet.
+- Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
+@bell ÉRTESÍTÉSEK
+- Reggeli összefoglaló (6–10): max./min., a legjobb órák a szabadban, biometeo.
+@update FRISSÍTÉSEK
+- Az új verzió a Letöltésekbe kerül, és telepítés előtt ellenőrizzük.
+- Egy verziót kihagyhatsz.
+@widget WIDGETEK
+- Díszítés az időjárás szerint: hó, köd, eső, nap…
+- Érintés: az alkalmazás, frissítés vagy iránytű.
+@check MIELŐTT ELKEZDED
+- Minden engedély egy oldalon.
+= Témák: 6 téma saját háttérrel, kártyákkal és színnel (Grafit, Bazsarózsa, Méz, Erdő, Óceán, Levendula), mind világos és sötét; a ⚙︎ › Téma pöttyei a téma színét viselik.
+
+2. verzió (v.2.000 – v.2.241)
 BEÁLLÍTÁSOK
 - A Beállítások ablak: a ⚙︎ szakaszokban nyitja a beállításokat; egy kapcsoló azonnal be- vagy kikapcsol egy funkciót. X-szel vagy kívülre koppintva zárul. Fekvőben balra nyílik 2 oszlopban, a címe egy sorban: húzd a jobb szélén lévő sávot balra egy oszlophoz, jobbra kettőhöz; az X melletti gomb visszahozza a 2 oszlopot. A Megjelenítés az utolsó. A Rendszer & Támogatás 3 másodpercig mutatja a neveket, aztán csak a gombokat; telefonon fekvőben alul lebegő doboz, amely ⋯-vé csukódik (a fogantyúja szélesíti), tableten egy sor.
 - Mielőtt elkezded: az első indításkor és frissítés után, amíg valami hiányzik: Helymeghatározás, Értesítések és Futás a háttérben egy oldalon, mindegyik Engedélyezés gombbal; az Összes engedélyezése egymás után kéri őket.
@@ -10,7 +27,6 @@ BEÁLLÍTÁSOK
 - Speciális funkciók: a Települések alatti kártya: Gazda mód és a Földrengések oldal.
 - Súgó: a hosszú szövegek saját ikonos részekre vannak bontva, vagy 2 sort és az Összes mutatása ▾ gombot mutatják; fekvőben 2 oszlopban, és egy szakasz gombjára koppintva annak körvonala kétszer felvillan.
 - Települések: a ⚙︎ első kártyája (gazda módban: Települések & Parcellák, benne a parcellákkal). Egy sor a mutatott településsel; a ▾ megnyitja a többi főképernyős települést. Egy csillag levétele törli a települést és a képernyőjét (amíg 2 vagy több marad; az utolsó szürke és marad). A fölötte lévő Települések sor megnyitja a listát; a térképén a Megye ▾ egy megyében keres.
-- Témák: 6 téma saját háttérrel, kártyákkal és színnel (Grafit, Bazsarózsa, Méz, Erdő, Óceán, Levendula), mind világos és sötét; a ⚙︎ › Téma pöttyei a téma színét viselik.
 WIDGETEK
 - Az alkalmazás témája: tartsd lenyomva a widgetet › Beállítások, vagy ⚙︎ › Widgetek: település, háttér, színek (időjárás szerint, a telefoné, az alkalmazás témája vagy sötét).
 - Díszítés az időjárás szerint: A widget hátterén az aktuális időjárás szerint: hó a szélén, jégcsapok, köd, dér, eső, vihar, szél, hőség vagy nap. Mozdulatlan, minden frissítéskor újrarajzolva; kapcsoló a widget beállításaiban.

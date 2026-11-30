@@ -38,6 +38,15 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	private final TextView noteStatus, noteHead, noteText;
 	private final Button noteBtn;
 	private Runnable onNote;
+	/** v2.242 (Viorel's mockup 1): "Ce e nou" drawn as a summary box and areas with lines between them. */
+	private final LinearLayout rich;
+	private String newsLog, newsIntro;
+	private Icons newsIcons;
+
+	/** The icon of an area of "Ce e nou" (the key after @ in the change log). */
+	interface Icons {
+		android.graphics.Bitmap get(String key);
+	}
 
 	BottomSheet(Context c) {
 		super(c);
@@ -193,6 +202,10 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		note.addView(noteCard, cl);
 		body.addView(note, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 		body.addView(text, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		rich = new LinearLayout(c);
+		rich.setOrientation(LinearLayout.VERTICAL);
+		rich.setVisibility(GONE);
+		body.addView(rich, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 		scroll.addView(body);
 		LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
 		sl.topMargin = (int) (12 * dp);
@@ -206,6 +219,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 				sizer.show(new SizeOverlay.Listener() {
 					public void sized(float s, boolean save) {
 						if (sized) text.setTextSize(16 * s);
+						if (sized && rich.getVisibility() == VISIBLE) buildNews(newsLog, newsIcons, s);
 					}
 				});
 			}
@@ -386,6 +400,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		title.setText(t);
 		titleTaps(null);
 		text.setText(msg);
+		text.setVisibility(VISIBLE);
+		rich.setVisibility(GONE);
 		scroll.scrollTo(0, 0);
 		scroll.getLayoutParams().height = LayoutParams.WRAP_CONTENT;
 		scroll.requestLayout();
@@ -463,8 +479,152 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		if (h > 0) scroll.getLayoutParams().height = h;
 		title.setText(t);
 		text.setText(msg);
+		text.setVisibility(VISIBLE);
+		rich.setVisibility(GONE);
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();
+	}
+
+	/** As replace, for the change log: the current version drawn as in mockup 1, the older ones as rows that open. */
+	void replaceNews(String t, String log, Icons icons) {
+		int h = scroll.getHeight();
+		if (h > 0) scroll.getLayoutParams().height = h;
+		title.setText(t);
+		newsIntro = null;
+		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
+		scroll.scrollTo(0, 0);
+		scroll.requestLayout();
+	}
+
+	/** After show (with the Aa bar): INTRO, then LOG drawn as in replaceNews. */
+	void news(String intro, String log, Icons icons) {
+		newsIntro = intro;
+		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
+	}
+
+	/**
+	 * v2.242: the first block of LOG: line 1 the version, "» " the short summary (in a box with a
+	 * line in the theme's colour), "@key AREA" an area with its icon, "- " its items, "= " the
+	 * closing line; lines between the areas. Each older block is a row that opens its text.
+	 */
+	private void buildNews(String log, Icons icons, float z) {
+		newsLog = log;
+		newsIcons = icons;
+		String[] blocks = log.split("\n\\s*\n");
+		String[] first = blocks[0].split("\n");
+		if (first.length < 2 || !first[1].startsWith("» ")) {
+			text.setText(log);
+			text.setVisibility(VISIBLE);
+			rich.setVisibility(GONE);
+			return;
+		}
+		Context c = getContext();
+		text.setVisibility(GONE);
+		rich.removeAllViews();
+		rich.setVisibility(VISIBLE);
+		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark);
+		int acc = ro.meteoalarm.android.core.Theme.swatch(ro.meteoalarm.android.core.Theme.pal, dark);
+		int head = ro.meteoalarm.android.core.Theme.tint(dark);
+		// The summary box: a rounded card over a slightly larger one in the theme's colour (the line on its left).
+		LinearLayout box = new LinearLayout(c);
+		box.setOrientation(LinearLayout.VERTICAL);
+		android.graphics.drawable.LayerDrawable bg = new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
+				shape(acc, 0, 16 * dp, dp, false), shape(ro.meteoalarm.android.core.Theme.card(dark), 0, 16 * dp, dp, false) });
+		bg.setLayerInset(1, (int) (4 * dp), 0, 0, 0);
+		box.setBackground(bg);
+		box.setPadding((int) (20 * dp), (int) (12 * dp), (int) (14 * dp), (int) (14 * dp));
+		box.addView(label(c, first[0], dim, 14 * z, false));
+		TextView sum = label(c, first[1].substring(2), ink, 18 * z, true);
+		sum.setPadding(0, (int) (4 * dp), 0, 0);
+		box.addView(sum);
+		if (newsIntro != null) {
+			TextView in = label(c, newsIntro, dim, 16 * z, false);
+			in.setPadding(0, 0, 0, (int) (14 * dp));
+			rich.addView(in);
+		}
+		rich.addView(box, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		LinearLayout col = null;
+		boolean area = false;
+		for (int k = 2; k < first.length; k++) {
+			String line = first[k].trim();
+			if (line.startsWith("@")) {
+				int sp = line.indexOf(' ');
+				if (area) rich.addView(rule(c));
+				area = true;
+				LinearLayout row = new LinearLayout(c);
+				row.setPadding(0, (int) (12 * dp), 0, (int) (12 * dp));
+				android.widget.ImageView ic = new android.widget.ImageView(c);
+				android.graphics.Bitmap b = icons == null ? null : icons.get(line.substring(1, sp < 0 ? line.length() : sp));
+				if (b != null) ic.setImageBitmap(b);
+				ic.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
+				int pad = (int) (9 * dp);
+				ic.setPadding(pad, pad, pad, pad);
+				GradientDrawable ring = new GradientDrawable();
+				ring.setShape(GradientDrawable.OVAL);
+				ring.setStroke((int) (1.5f * dp), head);
+				ic.setBackground(ring);
+				LinearLayout.LayoutParams ip = new LinearLayout.LayoutParams((int) (44 * dp), (int) (44 * dp));
+				ip.rightMargin = (int) (14 * dp);
+				row.addView(ic, ip);
+				col = new LinearLayout(c);
+				col.setOrientation(LinearLayout.VERTICAL);
+				TextView h = label(c, sp < 0 ? "" : line.substring(sp + 1), head, 13.5f * z, true);
+				h.setLetterSpacing(0.1f);
+				col.addView(h);
+				row.addView(col, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
+				rich.addView(row);
+			} else if (line.startsWith("- ") && col != null) {
+				TextView it = label(c, line.substring(2), ink, 16 * z, false);
+				it.setPadding(0, (int) (3 * dp), 0, 0);
+				col.addView(it);
+			} else if (line.startsWith("= ")) {
+				rich.addView(rule(c));
+				TextView g = label(c, line.substring(2), dim, 15 * z, false);
+				g.setPadding(0, (int) (12 * dp), 0, (int) (12 * dp));
+				rich.addView(g);
+			}
+		}
+		// The older versions: a row each (at least 48 dp high), a tap opens or closes its text.
+		for (int k = 1; k < blocks.length; k++) {
+			String b = blocks[k].trim();
+			if (b.length() == 0) continue;
+			int nl = b.indexOf('\n');
+			final String name = (nl < 0 ? b : b.substring(0, nl)).replace(" (", " · ").replace(")", "");
+			rich.addView(rule(c));
+			final TextView row = label(c, name + "  ›", dim, 16 * z, false);
+			row.setMinHeight((int) (48 * dp));
+			row.setGravity(Gravity.CENTER_VERTICAL);
+			final TextView more = label(c, nl < 0 ? "" : b.substring(nl + 1), dim, 15 * z, false);
+			more.setPadding(0, 0, 0, (int) (12 * dp));
+			more.setVisibility(GONE);
+			row.setOnClickListener(new OnClickListener() {
+				public void onClick(View v) {
+					boolean open = more.getVisibility() != VISIBLE;
+					more.setVisibility(open ? VISIBLE : GONE);
+					row.setText(name + (open ? "  ⌄" : "  ›"));
+				}
+			});
+			rich.addView(row, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+			rich.addView(more);
+		}
+	}
+
+	private TextView label(Context c, String s, int colour, float sp, boolean bold) {
+		TextView t = new TextView(c);
+		t.setText(s);
+		t.setTextColor(colour);
+		t.setTextSize(sp);
+		t.setTypeface(bold ? Fonts.bold(c) : Fonts.reg(c));
+		t.setLineSpacing(0, 1.15f);
+		return t;
+	}
+
+	/** A thin line between the areas. */
+	private View rule(Context c) {
+		View v = new View(c);
+		v.setBackgroundColor(Glass.edge(dark));
+		v.setLayoutParams(new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, Math.max(1, (int) dp)));
+		return v;
 	}
 
 	/** Closed by the user (not through the primary button): CLOSED if set, else it slides down. */

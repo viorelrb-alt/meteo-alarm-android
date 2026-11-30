@@ -1,4 +1,21 @@
-Praegune versioon: v.2.241 · 30.11.2026
+Praegune versioon: v.2.242 · 30.11.2026
+» Sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+@map ILMAKAART
+- Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
+- Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
+@bell TEAVITUSED
+- Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
+@update UUENDUSED
+- Uus versioon läheb Allalaadimistesse ja seda kontrollitakse enne paigaldamist.
+- Versiooni saab vahele jätta.
+@widget VIDINAD
+- Kaunistus ilma järgi: lumi, udu, vihm, päike…
+- Puudutus: rakendus, värskendus või kompass.
+@check ENNE ALUSTAMIST
+- Kõik load ühel lehel.
+= Täiendavad funktsioonid: kaart Asulate all: Põllumehe režiim ja Maavärinate leht.
+
+Versioon 2 (v.2.000 – v.2.241)
 ASULAD
 - Asulakaardid: tahvelarvutis ja rõhtpaigutuses on need oma teksti laiused ning seisavad ridades ja veergudes; püstpaigutuses telefonis saab liiga pikk nimi väiksemad tähed; rõhtpaigutuses säilitab otsing püstpaigutuse suuruse.
 - Asulate loend: nupp Asulad avab loendi teema värvis; Vali kustutab ühe või mitu (viimane jääb), ning märk ⌃⌄ all hoituna ja üles või alla lohistatuna muudab järjekorda; iga asula säilitab salvestatud ilma.
@@ -38,7 +55,6 @@ SEADED
 - Logi: suurus, read ja vead kaardil; Vaata logi avab read (Kõik, Vead, Täna, Eile; pikk puudutus kopeerib rea); Jaga ja Salvesta ekraani allosas. Parandatud vead on logi lõpus ja neid ei loeta; võrguprobleemid on hoiatused.
 - Teemad: 6 teemat oma tausta, kaartide ja värviga (Grafiit, Pojeng, Mesi, Mets, Ookean, Lavendel), igaüks hele ja tume; täpid ⚙︎ › Teema all on teema värvi.
 - Õpetus: kaardil Märguanded: lühike õpetus selle kohta, mida iga ekraaniosa näitab. Peagi (praegu hall).
-- Täiendavad funktsioonid: kaart Asulate all: Põllumehe režiim ja Maavärinate leht.
 TEAVITUSED
 - Hommikune kokkuvõte: kord hommikul (6–10) vaikne teade päeva kõrgeima ja madalaima temperatuuri, vihma, parimate õuetundide ja, kui rõhk või temperatuur muutub kiiresti, biometeo märkusega (ainult suunav). Selle saab vaigistada telefoni teavituste seadetes.
 - Maavärinad: kontrollitakse iga 10 minuti järel, ka öösel kustunud ekraaniga; täpsustatud magnituud uuendab teadet ja selle puudutus avab kaardi.

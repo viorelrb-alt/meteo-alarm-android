@@ -1,4 +1,21 @@
-Leagan reatha: v.2.241 · 30.11.2026
+Leagan reatha: v.2.242 · 30.11.2026
+» Do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
+@map LÉARSCÁIL AIMSIRE
+- Is é an ponc gorm do ghuthán; láraíonn an cnaipe ⌖ an léarscáil ort.
+- Sneachta in áit Báistí nuair a bhíonn sé ag cur sneachta; taispeánann an barra dathanna an raon ar an léarscáil.
+@bell FÓGRAÍ
+- Achoimre na maidine (6–10): uas./íos., na huaireanta is fearr amuigh, bithaimsir.
+@update NUASHONRUITHE
+- Téann an leagan nua chuig Íoslódálacha agus seiceáiltear é roimh shuiteáil.
+- Is féidir leat leagan a scipeáil.
+@widget GIUIRLÉIDÍ
+- Maisiú de réir na haimsire: sneachta, ceo, báisteach, grian…
+- Tapáil: an aip, athnuachan nó an compás.
+@check SULA DTOSAÍONN TÚ
+- Na ceadanna go léir ar leathanach amháin.
+= Feabhsuithe dearaidh agus ceartúcháin ar fhabhtanna a tuairiscíodh.
+
+Leagan 2 (v.2.000 – v.2.241)
 BAILTE
 - Cártaí na mbailte: ar thaibléad agus i dtírdhreach tá siad chomh leathan lena dtéacs agus seasann siad i sraitheanna agus i gcolúin; i bportráid ar fhón faigheann ainm rófhada litreacha níos lú; i dtírdhreach coinníonn an cuardach a mhéid portráide.
 - Cuardach ar an léarscáil: osclaíonn an ghloine formhéadúcháin an léarscáil leis an gcuardach thíos; taispeánann tapáil ar áit nó ar ainm baile a theocht, Sonraí (na laethanta romhainn) agus Cuir leis. Tá an léarscáil simplí agus geal, le hainmneacha na mbailte scríofa go mór (ar léarscáil na bpáirceanna freisin). Ní thaispeántar bailte eile ach nuair a thosaíonn siad cosúil leis an ainm a clóscríobhadh (6 litir ar a laghad nó 60% de).
@@ -51,7 +68,6 @@ SOCRUITHE
 - Teanga taispeána: i ⚙︎ an Béarla agus teanga na tíre; Teangacha eile: teangacha eile na tíre, teangacha móra an AE, an Rómáinis agus teanga an fhóin (sna SA Béarla agus Spáinnis amháin).
 - Teagaisc: i gcárta na bhFógraí: teagaisc ghearr ar a dtaispeánann gach cuid de na scáileáin. Go luath (liath faoi láthair).
 - Téamaí: 6 théama lena gcúlra, a gcártaí agus a ndath féin (Graifít, Piaine, Mil, Foraois, Aigéan, Labhandar), gach ceann geal agus dorcha; tá dath an téama ar na poncanna i ⚙︎ › Téama.
-- Feabhsuithe dearaidh agus ceartúcháin ar fhabhtanna a tuairiscíodh.
 
 Leagan 1.4 (v.1.400 – v.1.520)
 CEAPACHA

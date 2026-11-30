@@ -1,4 +1,21 @@
-Trenutna različica: v.2.241 · 30.11.2026
+Trenutna različica: v.2.242 · 30.11.2026
+» Tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
+@map VREMENSKI ZEMLJEVID
+- Modra pika je tvoj telefon; gumb ⌖ zemljevid usredini nate.
+- Sneg namesto Dežja, ko sneži; barvni trak kaže razpon na zemljevidu.
+@bell OBVESTILA
+- Jutranji povzetek (6–10): najv./najn., najboljše ure zunaj, biovreme.
+@update POSODOBITVE
+- Nova različica gre v Prenose in se pred namestitvijo preveri.
+- Različico lahko preskočiš.
+@widget PRIPOMOČKI
+- Okras po vremenu: sneg, megla, dež, sonce…
+- Dotik: aplikacija, osvežitev ali kompas.
+@check PREDEN ZAČNETE
+- Vsa dovoljenja na eni strani.
+= Teme: 6 tem z lastnim ozadjem, karticami in barvo (Grafit, Potonika, Med, Gozd, Ocean, Sivka), vsaka svetla in temna; pike v ⚙︎ › Tema imajo barvo teme.
+
+Različica 2 (v.2.000 – v.2.241)
 GLAVNI ZASLON
 - Biometeo: v okvirju tlaka opomba, ko se tlak hitro spreminja (3 hPa ali več) ali bo jutri za 8° hladneje ali topleje; le okvirno.
 - Glavni zasloni: zavihki pod imenom (ležeče spodaj): kraj in po eden za vsako parcelo; dotik ali poteg vstran zamenja zaslon, + odpre okence nove parcele. Ko vsi ne gredo nanjo, se vrsta vsake 3 sekunde premakne za enega; prst na njej jo za nekaj časa ustavi.
@@ -27,7 +44,6 @@ NASTAVITVE
 - Okno Nastavitve: ⚙︎ odpre nastavitve po razdelkih; stikalo takoj vklopi ali izklopi funkcijo. Zapre se z X ali dotikom zunaj. Ležeče se odpre levo v 2 stolpcih, naslov v eni vrstici: povleci trak na desnem robu levo za en stolpec, desno za dva; gumb ob X vrne 2 stolpca. Prikaz je zadnji. Sistem & Podpora pokaže imena 3 sekunde, nato le gumbe; na telefonu ležeče je to lebdeč okvir spodaj, ki se zloži v ⋯ (ročaj ga razširi), na tablici ena vrstica.
 - Pomoč: dolga besedila so razdeljena na dele z lastnimi ikonami ali kažejo 2 vrstici in Pokaži vse ▾; ležeče v 2 stolpcih, dotik gumba razdelka pa dvakrat utripne njegov obris.
 - Stran Potresi: takoj se odpre z zadnjimi seznami, shranjenimi v telefonu, in jih posodobi v ozadju.
-- Teme: 6 tem z lastnim ozadjem, karticami in barvo (Grafit, Potonika, Med, Gozd, Ocean, Sivka), vsaka svetla in temna; pike v ⚙︎ › Tema imajo barvo teme.
 OBVESTILA
 - Jutranji povzetek: enkrat zjutraj (6–10) tiho obvestilo z najvišjo in najnižjo temperaturo dneva, dežjem, najboljšimi urami na prostem in, ko se tlak ali temperatura hitro spreminjata, biometeo opombo (le okvirno). Utišate ga lahko v nastavitvah obvestil telefona.
 - Lastni kanali: vremenska opozorila, dež in sneg, potresi, parcele in posodobitve imajo vsak svoj kanal v nastavitvah telefona; enega lahko izklopite in druge obdržite.

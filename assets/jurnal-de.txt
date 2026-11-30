@@ -1,4 +1,21 @@
-Aktuelle Version: v.2.241 · 30.11.2026
+Aktuelle Version: v.2.242 · 30.11.2026
+» Deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+@map WETTERKARTE
+- Der blaue Punkt ist dein Telefon; die Taste ⌖ zentriert die Karte auf dich.
+- Schnee statt Regen, wenn es schneit; der Farbbalken zeigt den Bereich auf der Karte.
+@bell BENACHRICHTIGUNGEN
+- Morgenübersicht (6–10 Uhr): Höchst- und Tiefstwert, die besten Stunden draußen, Biowetter.
+@update AKTUALISIERUNGEN
+- Die neue Version landet in Downloads und wird vor der Installation geprüft.
+- Du kannst eine Version überspringen.
+@widget WIDGETS
+- Dekoration nach Wetter: Schnee, Nebel, Regen, Sonne…
+- Tippen: App, Aktualisieren oder Kompass.
+@check BEVOR DU BEGINNST
+- Alle Berechtigungen auf einer Seite.
+= Tutorial: In der Karte Warnungen: ein kurzes Tutorial dazu, was jeder Teil der Bildschirme zeigt. Demnächst (vorerst grau).
+
+Version 2 (v.2.000 – v.2.241)
 AKTUALISIERUNGEN
 - Feld Neue Version: oben im ⚙︎ ein kurzes Feld, wenn es eine neue Version gibt; ein Tippen darauf startet den Download.
 - Nach Updates suchen, oder das Feld oben in ⚙︎, wenn eine neue Version gefunden wurde. Herunterladen: Das Telefon lädt sie in die Downloads und die App prüft sie; Installieren öffnet die Downloads, wo du auf die Datei tippst. Diese Version überspringen: Sie wird nicht mehr angekündigt. Die App prüft die heruntergeladene Datei: diese App, eine neuere Version, dieselbe Signatur; sonst löscht sie sie. Auf Samsung erinnert sie daran, Auto Blocker auszuschalten; Sicherheit öffnet seine Seite.
@@ -18,7 +35,6 @@ EINSTELLUNGEN
 - Hilfe: Lange Texte sind in Teile mit eigenen Symbolen gegliedert oder zeigen 2 Zeilen und Alles zeigen ▾; im Querformat in 2 Spalten, und Antippen einer Abschnittstaste lässt dessen Umriss zweimal blinken.
 - Orte: Die erste Karte im ⚙︎ (im Landwirt-Modus: Orte & Parzellen, mit den Parzellen darin). Eine Zeile mit dem angezeigten Ort; ▾ öffnet die anderen Orte mit Hauptbildschirm. Ein Stern abgewählt löscht den Ort und seinen Bildschirm (solange 2 oder mehr bleiben; der letzte ist grau und bleibt). Die Zeile Orte darüber öffnet die Liste; auf ihrer Karte sucht Kreis ▾ in einem einzigen Kreis.
 - Protokoll: Größe, Zeilen und Fehler auf einer Karte; Protokoll ansehen öffnet die Zeilen (Alle, Fehler, Heute, Gestern; langes Tippen kopiert eine Zeile); Teilen und Speichern unten am Bildschirm. Behobene Fehler stehen am Ende des Protokolls und werden nicht gezählt; Netzwerkprobleme sind Warnungen.
-- Tutorial: In der Karte Warnungen: ein kurzes Tutorial dazu, was jeder Teil der Bildschirme zeigt. Demnächst (vorerst grau).
 HAUPTBILDSCHIRM
 - Beste Stunden draußen: In der Blase des Niederschlagsdiagramms: die zwei Stunden bei Tageslicht mit am wenigsten Regen und Wind und der mildesten Temperatur.
 - Biowetter: im Luftdruck-Feld ein Hinweis, wenn sich der Druck schnell ändert (3 hPa oder mehr) oder es morgen 8° kälter oder wärmer ist; nur zur Orientierung.

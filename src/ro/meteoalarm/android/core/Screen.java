@@ -755,7 +755,8 @@ public final class Screen {
 
 	/** The map's card (the picture with its legend, made by the app) and the Clouds / Temperatures / Rain buttons over it. */
 	private float drawWxMap(float x, float y, float wd) {
-		float h = Math.round(Math.min(wd * 0.92f, 640));
+		// v2.242: taller while a layer is on (the hours' bar floats on its bottom, the legend above it).
+		float h = Math.round(wxLayer > 0 ? Math.min(wd * 1.25f, 860) : Math.min(wd * 0.92f, 640));
 		wxArea[0] = x * hs; wxArea[1] = y * hs; wxArea[2] = wd * hs; wxArea[3] = h * hs;
 		if (wxPicW > 0 && wxPicH > 0) {
 			g.roundRect(x, y, wd, h, 26, edge());
@@ -775,7 +776,9 @@ public final class Screen {
 			ws[k] = g.width(true, cp, nm[k]) + 2 * gx + isz + igap;
 			tot += ws[k];
 		}
-		float k0 = Math.min(1, (wd - 32) / tot);
+		// v2.242 (Viorel's mockup 2): the "on me" button on the same row, at the right of the layer buttons.
+		boolean me = wxMeKnown && wxPicW > 0;
+		float k0 = Math.min(1, (wd - 32 - (me ? chH + 12 : 0)) / tot);
 		float px = x + 16, py = y + 16;
 		int barBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
 		g.roundRect(px, py, tot * k0, chH, chH / 2, edge());
@@ -802,7 +805,7 @@ public final class Screen {
 		// v2.240: why Rain / Snow cannot be turned on, in a small label under the bar.
 		if (!wxRain && wxLayer != 3 && wxPicW > 0) {
 			String why = snowL ? Tr.t("Snow: not snowing nearby", "Zăpadă: nu ninge în zonă") : Tr.t("Rain: not raining nearby", "Ploi: nu plouă în zonă");
-			float lt = 22, lh = 44, lw = Math.min(g.width(false, lt, why) + 32, wd - 32 - 84 - 30);
+			float lt = 22, lh = 44, lw = Math.min(g.width(false, lt, why) + 32, wd - 32);
 			lt = fit(false, lt, lw - 32, why);
 			float ly = py + chH + 14 + (84 - lh) / 2;
 			g.roundRect(px, ly, lw, lh, lh / 2, edge());
@@ -812,8 +815,8 @@ public final class Screen {
 		// v2.240 (inventar §4): the round "on me" button at the right, under the layer buttons, only
 		// when the phone's position is known; filled when the map is centred on the phone.
 		wxMe[2] = 0;
-		if (wxMeKnown && wxPicW > 0) {
-			float d = chH, bx = x + wd - 16 - d, by = py + chH + 14;
+		if (me) {
+			float d = chH, bx = x + wd - 16 - d, by = py;
 			g.roundRect(bx, by, d, d, d / 2, edge());
 			g.roundRect(bx + 1.5f, by + 1.5f, d - 3, d - 3, d / 2 - 1.5f, wxOnMe ? c.accent : dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f));
 			int ic = wxOnMe ? onAccent() : c.ink, bg = wxOnMe ? c.accent : dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
@@ -828,7 +831,10 @@ public final class Screen {
 			g.rect(cx2 + r1 - 2, cy2 - 2, 11, 4, ic);
 			wxMe[0] = bx * hs; wxMe[1] = by * hs; wxMe[2] = d * hs; wxMe[3] = d * hs;
 		}
-		if (wxLayer > 0 && wxHours != null && wxHours.length > 1) return drawWxHours(x, y + h + 16, wd);
+		// v2.242 (mockup 2): the hours' bar floats on the map's bottom, in frosted glass; no card under the map.
+		wxPlay[2] = 0;
+		wxLine[2] = 0;
+		if (wxLayer > 0 && wxHours != null && wxHours.length > 1 && wxPicW > 0) drawWxHours(x + 16, y + h - 16 - 112, wd - 32);
 		return y + h;
 	}
 
@@ -838,8 +844,10 @@ public final class Screen {
 	 */
 	private float drawWxHours(float x, float y, float wd) {
 		float h = 112, d = 80;
-		card(x, y, wd, h, 26);
-		float bx = x + 16, by = y + (h - d) / 2;
+		int glassBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
+		g.roundRect(x, y, wd, h, h / 2, edge() & 0x00FFFFFF | 0xB0000000);
+		g.roundRect(x + 1.5f, y + 1.5f, wd - 3, h - 3, h / 2 - 1.5f, glassBg & 0x00FFFFFF | 0xD8000000);
+		float bx = x + (h - d) / 2, by = y + (h - d) / 2;
 		g.roundRect(bx, by, d, d, d / 2, c.accent);
 		int on = onAccent();
 		float cx = bx + d / 2, cy = by + d / 2;
@@ -849,26 +857,25 @@ public final class Screen {
 		} else g.poly(new float[] { cx - 11, cy - 19, cx + 19, cy, cx - 11, cy + 19 }, on);
 		wxPlay[0] = bx * hs; wxPlay[1] = by * hs; wxPlay[2] = d * hs; wxPlay[3] = d * hs;
 		int n = wxHours.length;
-		float lx = bx + d + 34, rx = x + wd - 34, ly = y + 42;
-		g.rect(lx, ly - 2, rx - lx, 4, c.line);
+		// v2.242 (mockup 2): the first hour, the hours as short lines (the part up to the hour shown
+		// filled), a mark with "now" or the hour under it, the last hour.
+		String first = wxHours[0], last = wxHours[n - 1], nowS = Tr.t("now", "acum");
+		float tt = 28, mid = y + h / 2;
+		float fw = g.width(true, tt, first), lw = g.width(true, tt, last);
+		ltext(true, tt, mid - tt * 0.56f, bx + d + 22, first, c.ink);
+		ltext(true, tt, mid - tt * 0.56f, x + wd - 30 - lw, last, c.ink);
+		float lx = bx + d + 22 + fw + 26, rx = x + wd - 30 - lw - 26, ly = mid - 6;
 		int cur = wxFrame >= 0 ? wxFrame : wxNow;
 		float step = (rx - lx) / (n - 1);
-		for (int k = 0; k < n; k++) {
-			float px = lx + k * step;
-			boolean sel = k == cur, now = k == wxNow;
-			float r = sel ? 13 : now ? 9 : 6;
-			g.roundRect(px - r, ly - r, 2 * r, 2 * r, r, sel ? c.accent : now ? c.ink : c.dim);
-		}
-		String first = wxHours[0], last = wxHours[n - 1], nowS = Tr.t("now", "acum");
-		float tp = 22, ty = y + h - 44;
-		ltext(false, tp, ty, lx - 10, first, c.dim);
-		float lw = g.width(false, tp, last);
-		ltext(false, tp, ty, rx + 10 - lw, last, c.dim);
-		if (wxNow >= 0) {
-			String sh = cur >= 0 && cur != wxNow ? wxHours[cur] : nowS;
-			float nx = lx + (cur >= 0 ? cur : wxNow) * step, nw = g.width(true, tp, sh);
-			nx = Math.max(lx + g.width(false, tp, first) + 10 + nw / 2, Math.min(rx - lw - 10 - nw / 2, nx));
-			ctext(true, tp, ty, nx, sh, c.ink);
+		for (int k = 0; k < n; k++) g.rect(lx + k * step - 1.5f, ly - 12, 3, 24, c.dim);
+		if (cur >= 0) {
+			float cxp = lx + cur * step;
+			g.roundRect(lx - 4, ly - 10, cxp - lx + 8, 20, 10, c.ink);
+			g.rect(cxp - 3, ly - 26, 6, 52, c.ink);
+			String sh = cur != wxNow ? wxHours[cur] : nowS;
+			float sp = 20, sw = g.width(true, sp, sh);
+			float sx = Math.max(lx, Math.min(rx - sw, cxp - sw / 2));
+			ltext(true, sp, ly + 28, sx, sh, c.ink);
 		}
 		wxLine[0] = (lx - 20) * hs; wxLine[1] = y * hs; wxLine[2] = (rx - lx + 40) * hs; wxLine[3] = h * hs;
 		return y + h;
@@ -1459,8 +1466,10 @@ public final class Screen {
 		boolean tabsOn = tabsShown();
 		if (tabsOn) y += 54 + 14;
 		int nw = w == null ? 0 : warnCount();
-		float alertY = y;
-		float paneBot = nw > 0 ? alertY + 130 + 14 : y;
+		// v2.242 (Viorel's mockup 3): the glass stops under the towns' row; the warning boxes are drawn
+		// on the page (with the temperature), in two lines, and go up under the glass with it.
+		float paneBot = y;
+		float boxH = 104;
 		Gfx g0 = g;
 		if (w != null) {
 			// v5.33: the tablet (wider page) gets a taller weather now.
@@ -1471,6 +1480,14 @@ public final class Screen {
 			g.clip(0, paneTop + 26, cw, ch + 400);
 			g = new Shift(g0, 0, -pageS.scroll);
 			statsY = -1;
+			if (nw > 0) {
+				// the room at the right: the floating "updated" round button
+				boxH = drawWarnBoxes(40, top, cw - 80 - 104, tablet ? 3 : 2, 1, true) - top;
+				alerts.area[1] -= pageS.scroll;
+				warnArea[1] -= pageS.scroll;
+				if (alerts.area[1] < paneBot) alerts.area[2] = 0; // under the glass: not tapped
+				top += boxH + 22;
+			}
 			float bot = pageBody(40, top, cw - 80, nowH);
 			g = g0;
 			g.unclip();
@@ -1506,11 +1523,12 @@ public final class Screen {
 			String msg = error.length() > 0 ? error : T.loading;
 			float p = fit(true, 40, cw - 118, msg);
 			ctext(true, p, paneBot + 200, cw / 2, msg, c.ink);
-		} else if (nw > 0) drawWarnBoxes(40, alertY, cw - 80, tablet ? 3 : 2, 1);
-		// v2.190 (Viorel): "updated" floats under the glass (under the warnings, or under the towns' row), at the right.
+		}
+		// v2.190 (Viorel): "updated" floats under the glass, at the right; v2.242: beside the warnings' row.
 		updFloat = true;
-		floatUpdated(cw - 40, paneBot + 14 + 26);
-		quakeButton(40, paneBot + 14 + 26, cw / 2f - 60); // v2.230 (Viorel): left, on the same row
+		float upMid = nw > 0 ? paneBot + 18 + boxH / 2 : paneBot + 14 + 26;
+		floatUpdated(cw - 40, upMid);
+		quakeButton(40, nw > 0 ? paneBot + 18 + boxH + 22 + 30 : upMid, cw / 2f - 60); // v2.230 (Viorel): left; v2.242: under the warnings
 		capsules(fb);
 		battery(fb, cw - 24, true);
 		footFb = fb;
@@ -3604,6 +3622,16 @@ public final class Screen {
 	 * F times larger. Returns the bottom of what was drawn, 0 without boxes.
 	 */
 	private float drawWarnBoxes(float x0, float y, float wd, int cols, float f) {
+		return drawWarnBoxes(x0, y, wd, cols, f, false);
+	}
+
+	/** v2.242: COMPACT (portrait, mockup 3): two lines, the code and the period on the first; one box as wide as its text. */
+	private boolean compact;
+	private int compactIdx;
+	private boolean tight;
+
+	private float drawWarnBoxes(float x0, float y, float wd, int cols, float f, boolean compactBoxes) {
+		compact = compactBoxes;
 		List<WarnGroup> gs = warnGroups();
 		List<Quakes.Quake> qs = quakeBoxes();
 		int nq = qs.size();
@@ -3613,7 +3641,20 @@ public final class Screen {
 		if (n == 0) return 0;
 		// v2.100 (Viorel): landscape: one box takes half the row, not all of it.
 		int across = cols > 2 || cw > ch0 ? cols : vis;
-		float gap = 16, bw = (wd - gap * (across - 1)) / across, h = 130 * f, step = bw + gap;
+		float gap = 16, bw = (wd - gap * (across - 1)) / across, h = (compact ? 104 : 130) * f, step = bw + gap;
+		if (compact && n == 1) bw = Math.min(wd, compactNeed(gs, qs, f));
+		if (compact && n == 1) {
+			step = bw + gap;
+			alertStep = step;
+		}
+		// v2.242: the period on the code's line only when it fits there; else on a third line (all boxes alike).
+		tight = false;
+		if (compact) for (int k = 0; k < n && !tight; k++) {
+			String[] t = compactTexts(gs, qs, k);
+			float chipW = g.width(true, 22 * f, t[0]) + 26;
+			tight = chipW + 14 + g.width(false, 20 * f, t[1]) > bw - 24 - 16;
+		}
+		if (tight) h = 140 * f;
 		alertStep = step;
 		float[] starts = new float[n];
 		for (int k = 0; k < n; k++) starts[k] = k * step;
@@ -3624,6 +3665,7 @@ public final class Screen {
 		for (int i = 0; i < n; i++) {
 			float x = x0 + i * step - alerts.scroll;
 			if (x + bw < x0 - 4 || x > x0 + wd + 4) continue;
+			compactIdx = i;
 			if (i < nq) drawQuakeBox(qs.get(i), x, y, bw, h, f);
 			else drawWarnBox(gs.get(i - nq), x, y, bw, h, f);
 		}
@@ -3659,7 +3701,63 @@ public final class Screen {
 		return Theme.INFO;
 	}
 
+	/** v2.242: a compact box: the stripe, CHIP (the code) and PER on the first line, LINE2 in bold under them. */
+	private void compactBox(float x, float y, float bw, float h, float f, int strong, String chipT, String per, String line2, boolean alarm) {
+		float r = 22;
+		g.roundRect(x, y, bw, h, r, strong);
+		card(x + 7, y, bw - 7, h, r);
+		float px = x + 24, py = y + 12 * f, room = bw - 24 - 16;
+		float hp = fit(true, 22 * f, tight ? room : room * 0.55f, chipT), tw = g.width(true, hp, chipT), ph = hp * 1.45f;
+		int chip = mix(glass(), strong, dark ? 0.32f : 0.24f);
+		g.roundRect(px, py, tw + 26, ph, ph / 2, chip);
+		g.text(true, hp, py + (ph - hp * 1.12f) / 2 + 1, px + 13, chipT, chipInk(strong, chip));
+		float pr = room - tw - 26 - 14;
+		if (tight) {
+			float pp = fit(false, 24 * f, room, per);
+			ltext(false, pp, y + h - 14 * f - pp * 1.1f, px, per, c.dim);
+		} else if (pr > 40) {
+			float pp = fit(false, 24 * f, pr, per);
+			ltext(false, pp, py + ph / 2 - pp * 0.56f, px + tw + 26 + 14, per, c.dim);
+		}
+		float lx = px, ly = py + ph + 8 * f;
+		if (alarm) {
+			g.icon("ui/atentie.png", lx, ly, 34 * f, 31 * f, dark ? c.warnR : c.ink);
+			lx += 34 * f + 10;
+		}
+		ltext(true, fit(true, 28 * f, x + bw - 16 - lx, line2), ly, lx, line2, c.ink);
+	}
+
+	/** v2.242: the width one compact box needs for its texts. */
+	private float compactNeed(List<WarnGroup> gs, List<Quakes.Quake> qs, float f) {
+		String[] t = compactTexts(gs, qs, 0);
+		float hp = 22 * f, chipW = g.width(true, hp, t[0]) + 26;
+		float l1 = chipW + 14 + g.width(false, 24 * f, t[1]), l2 = g.width(true, 28 * f, t[2]) + (t[3] != null ? 44 * f : 0);
+		return Math.max(l1, l2) + 24 + 24 + 8;
+	}
+
+	/** v2.242: box K's code, period, second line and "alarm" (non-null: the warning sign). */
+	private String[] compactTexts(List<WarnGroup> gs, List<Quakes.Quake> qs, int k) {
+		if (k < qs.size()) {
+			Quakes.Quake q = qs.get(k);
+			String l2 = "M " + dec(q.mag) + (q.felt >= 2 ? " · " + Tr.t("Felt here: ", "Resimțit aici: ") + roman(q.felt) : " · " + dist(q.dist));
+			return new String[] { Tr.t("EARTHQUAKE", "CUTREMUR"), T.weekdayTime(q.time, clk12), l2, null };
+		}
+		WarnGroup gr = gs.get(k - qs.size());
+		String per = T.weekdayTime(gr.from, clk12) + " – " + T.weekdayTime(gr.until, clk12);
+		if (gr.own) return new String[] { Tr.t("INFORMATION", "INFORMARE"), per, ownName(gr.types), null };
+		String name = T.warn[gr.level - 1];
+		String title = gr.nws ? Nws.levelUp(gr.level) : T.en ? name + " " + T.warnCode : T.warnCode + " " + name;
+		return new String[] { title, per, gr.nws ? gr.types.toUpperCase() : T.warnType(gr.types), gr.level >= 3 ? "!" : null };
+	}
+
 	private void drawWarnBox(WarnGroup gr, float x, float y, float bw, float h, float f) {
+		if (compact) {
+			List<WarnGroup> gs = warnGroups();
+			List<Quakes.Quake> qs = quakeBoxes();
+			String[] t = compactTexts(gs, qs, compactIdx);
+			compactBox(x, y, bw, h, f, gr.own ? stripe(Theme.infoTint(dark)) : stripe((dark ? BAR_DARK : BAR_LIGHT)[gr.level - 1]), t[0], t[1], t[2], t[3] != null);
+			return;
+		}
 		if (gr.own) {
 			float hb = alertFrame(x, y, bw, h, f, Theme.infoTint(dark), Tr.t("INFORMATION", "INFORMARE"));
 			float room = bw - 30;
@@ -3693,6 +3791,12 @@ public final class Screen {
 		// v2.046 (Viorel): the stripe in the colour of the map's zone the town is in; v2.047: brown outside zone III.
 		int fl = (int) Math.round(q.felt);
 		int strong = fl >= 3 ? levelColor(fl) : Theme.dim(dark); // v2.220
+		if (compact) {
+			List<Quakes.Quake> qs = quakeBoxes();
+			String[] t = compactTexts(warnGroups(), qs, compactIdx);
+			compactBox(x, y, bw, h, f, strong, t[0], t[1], t[2], false);
+			return;
+		}
 		float hb = alertFrame(x, y, bw, h, f, strong, Tr.t("EARTHQUAKE", "CUTREMUR"), true);
 		float lx = x + 24, room = bw - 36;
 		String l1 = "M " + dec(q.mag) + " · " + T.weekdayTime(q.time, clk12);

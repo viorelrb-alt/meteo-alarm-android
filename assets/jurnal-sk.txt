@@ -1,4 +1,21 @@
-Súčasná verzia: v.2.241 · 30.11.2026
+Súčasná verzia: v.2.242 · 30.11.2026
+» Tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
+@map MAPA POČASIA
+- Modrá bodka je tvoj telefón; tlačidlo ⌖ vycentruje mapu na teba.
+- Sneh namiesto Dažďa, keď sneží; farebný pruh ukazuje rozsah na mape.
+@bell UPOZORNENIA
+- Ranný súhrn (6–10): max./min., najlepšie hodiny vonku, biometeo.
+@update AKTUALIZÁCIE
+- Nová verzia ide do Stiahnutých a pred inštaláciou sa overí.
+- Verziu môžeš preskočiť.
+@widget MINIAPLIKÁCIE
+- Ozdoba podľa počasia: sneh, hmla, dážď, slnko…
+- Ťuknutie: aplikácia, obnovenie alebo kompas.
+@check SKÔR NEŽ ZAČNETE
+- Všetky povolenia na jednej stránke.
+= Stránka Zemetrasenia: otvorí sa hneď s naposledy uloženými zoznamami v telefóne a aktualizuje ich na pozadí.
+
+Verzia 2 (v.2.000 – v.2.241)
 AKTUALIZÁCIE
 - Pole Nová verzia: krátke pole hore v ⚙︎, keď existuje nová verzia; ťuknutie naň spustí sťahovanie.
 - Skontrolovať aktualizácie alebo rámček hore v ⚙︎, keď sa našla nová verzia. Stiahnuť: telefón ju stiahne do Stiahnutých a aplikácia ju skontroluje; Inštalovať otvorí Stiahnuté, kde ťuknete na súbor. Preskočiť túto verziu: už sa neohlasuje. Aplikácia skontroluje stiahnutý súbor: táto aplikácia, novšia verzia, rovnaký podpis; inak ho vymaže. Na Samsungu pripomenie vypnúť Auto Blocker; Zabezpečenie otvorí jeho stránku.
@@ -30,7 +47,6 @@ NASTAVENIA
 - Pomocník: dlhé texty sú rozdelené na časti s vlastnými ikonami alebo ukazujú 2 riadky a Zobraziť všetko ▾; na šírku v 2 stĺpcoch a ťuknutie na tlačidlo sekcie dvakrát rozbliká jej obrys.
 - Návod: v karte Upozornenia: krátky návod, čo ukazuje každá časť obrazoviek. Čoskoro (zatiaľ sivé).
 - Skôr než začnete: pri prvom spustení a po aktualizácii, kým niečo chýba: Poloha, Upozornenia a Spustenie na pozadí na jednej stránke, každé s Povoliť; Povoliť všetko sa na ne opýta jedno po druhom.
-- Stránka Zemetrasenia: otvorí sa hneď s naposledy uloženými zoznamami v telefóne a aktualizuje ich na pozadí.
 OBCE
 - Hľadanie na mape: lupa otvorí mapu s hľadaním dole; ťuknutie na miesto alebo na názov obce ukáže jej teplotu, Podrobnosti (ďalšie dni) a Pridať. Mapa je jednoduchá a svetlá, s názvami obcí písanými veľkým písmom (aj na mape pozemkov). Iné obce sa ukážu, len keď začínajú ako zadaný názov (aspoň 6 písmen alebo 60 % z neho).
 - Karty obcí: na tablete a na šírku sú široké ako ich text a stoja v riadkoch a stĺpcoch; na výšku na telefóne má príliš dlhý názov menšie písmo; na šírku si hľadanie drží veľkosť z výšky.

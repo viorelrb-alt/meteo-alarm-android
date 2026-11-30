@@ -1,4 +1,21 @@
-Současná verze: v.2.241 · 30.11.2026
+Současná verze: v.2.242 · 30.11.2026
+» Tvoje poloha GPS na mapě, ranní souhrn, ověřené aktualizace a widgety se zdobením podle počasí.
+@map MAPA POČASÍ
+- Modrá tečka je tvůj telefon; tlačítko ⌖ vystředí mapu na tebe.
+- Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
+@bell OZNÁMENÍ
+- Ranní souhrn (6–10): max./min., nejlepší hodiny venku, biometeo.
+@update AKTUALIZACE
+- Nová verze se stáhne do Stažených a před instalací se ověří.
+- Verzi můžeš přeskočit.
+@widget WIDGETY
+- Zdobení podle počasí: sníh, mlha, déšť, slunce…
+- Klepnutí: aplikace, aktualizace nebo kompas.
+@check NEŽ ZAČNETE
+- Všechna oprávnění na jedné stránce.
+= Stránka Zemětřesení: otevře se hned s naposledy uloženými seznamy v telefonu a aktualizuje je na pozadí.
+
+Verze 2 (v.2.000 – v.2.241)
 AKTUALIZACE
 - Pole Nová verze: krátké pole nahoře v ⚙︎, když existuje nová verze; klepnutí na něj spustí stahování.
 - Zkontrolovat aktualizace, nebo rámeček nahoře v ⚙︎, když byla nalezena nová verze. Stáhnout: telefon ji stáhne do Stažených a aplikace ji zkontroluje; Instalovat otevře Stažené, kde klepnete na soubor. Přeskočit tuto verzi: už se neohlašuje. Aplikace zkontroluje stažený soubor: tato aplikace, novější verze, stejný podpis; jinak ho smaže. Na Samsungu připomene vypnout Auto Blocker; Zabezpečení otevře jeho stránku.
@@ -26,7 +43,6 @@ NASTAVENÍ
 - Pokročilé funkce: karta pod Obcemi: Režim zemědělce a stránka Zemětřesení.
 - Návod: v kartě Upozornění: krátký návod, co ukazuje každá část obrazovek. Brzy (zatím šedé).
 - Protokol: velikost, řádky a chyby na kartě; Zobrazit protokol otevře řádky (Vše, Chyby, Dnes, Včera; dlouhé klepnutí zkopíruje řádek); Sdílet a Uložit dole na obrazovce. Opravené chyby jsou na konci protokolu a nepočítají se; problémy sítě jsou varování.
-- Stránka Zemětřesení: otevře se hned s naposledy uloženými seznamy v telefonu a aktualizuje je na pozadí.
 OBCE
 - Hledání na mapě: lupa otevře mapu s hledáním dole; klepnutí na místo nebo na název obce ukáže její teplotu, Podrobnosti (další dny) a Přidat. Mapa je jednoduchá a světlá, s názvy obcí psanými velkým písmem (i na mapě pozemků). Jiné obce se ukážou, jen když začínají jako zadaný název (aspoň 6 písmen nebo 60 % z něj).
 - Karty obcí: na tabletu a na šířku jsou široké jako jejich text a stojí v řádcích a sloupcích; na výšku na telefonu má příliš dlouhý název menší písmo; na šířku si hledání drží velikost z výšky.

@@ -1,4 +1,21 @@
-Versão atual: v.2.241 · 30.11.2026
+Versão atual: v.2.242 · 30.11.2026
+» A tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+@map MAPA METEOROLÓGICO
+- O ponto azul é o teu telemóvel; o botão ⌖ centra o mapa em ti.
+- Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
+@bell NOTIFICAÇÕES
+- Resumo da manhã (6–10): máx./mín., as melhores horas ao ar livre, biometeo.
+@update ATUALIZAÇÕES
+- A nova versão vai para Transferências e é verificada antes de instalar.
+- Podes saltar uma versão.
+@widget WIDGETS
+- Decoração conforme o tempo: neve, nevoeiro, chuva, sol…
+- Um toque: a app, atualizar ou a bússola.
+@check ANTES DE COMEÇAR
+- Todas as permissões numa página.
+= Tutorial: no cartão Alertas: um tutorial curto do que mostra cada parte dos ecrãs. Em breve (cinzento por agora).
+
+Versão 2 (v.2.000 – v.2.241)
 ATUALIZAÇÕES
 - Caixa Nova versão: uma caixa curta no topo de ⚙︎ quando existe uma nova versão; tocar nela inicia a transferência.
 - Procurar atualizações, ou a caixa no topo de ⚙︎ quando foi encontrada uma nova versão. Transferir: o telemóvel transfere-a para Transferências e a app verifica-a; Instalar abre Transferências, onde toca no ficheiro. Ignorar esta versão: deixa de ser anunciada. A app verifica o ficheiro transferido: esta app, uma versão mais recente, a mesma assinatura; caso contrário, apaga-o. Na Samsung lembra-o de desligar o Auto Blocker; Segurança abre a sua página.
@@ -13,7 +30,6 @@ DEFINIÇÕES
 - Página Sismos: abre logo com as últimas listas guardadas no telefone e atualiza-as em segundo plano.
 - Registo: tamanho, linhas e erros num cartão; Ver o registo abre as linhas (Todas, Erros, Hoje, Ontem; um toque longo copia uma linha); Partilhar e Guardar no fundo do ecrã. Os erros resolvidos ficam no fim do registo e não são contados; os problemas de rede são avisos.
 - Temas: 6 temas com o seu próprio fundo, cartões e cor (Grafite, Peónia, Mel, Floresta, Oceano, Lavanda), cada um claro e escuro; os pontos em ⚙︎ › Tema têm a cor do tema.
-- Tutorial: no cartão Alertas: um tutorial curto do que mostra cada parte dos ecrãs. Em breve (cinzento por agora).
 ECRÃ PRINCIPAL
 - Biometeo: na caixa da pressão, uma nota quando a pressão muda depressa (3 hPa ou mais) ou amanhã estará 8° mais frio ou mais quente; apenas indicativo.
 - Botão Localidades: o botão redondo com o ícone de casas (na vertical à direita do nome, na horizontal na faixa de cima, antes do seu canto) abre a lista de localidades.
