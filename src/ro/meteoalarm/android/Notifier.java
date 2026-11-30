@@ -268,8 +268,9 @@ final class Notifier {
 	}
 
 	/** v2.240 (Nimbus idea 12.3): the morning summary is on (⚙︎ › Morning summary; off at first). */
+	/** v2.240 (Viorel 30.11): part of the notifications, no switch of its own (its channel can be muted in Android). */
 	static boolean morningOn(Context ctx) {
-		return prefs(ctx).getBoolean("morning", false);
+		return on(ctx);
 	}
 
 	/**

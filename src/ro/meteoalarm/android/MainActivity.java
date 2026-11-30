@@ -3772,25 +3772,6 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				});
 			}
 		} });
-		// v2.240 (Nimbus idea 12.3): the morning summary, off at first; only with the notifications on.
-		al.add(new Object[] { Tr.t("Morning summary", "Rezumat de dimineață"), new Runnable() {
-			public void run() {
-				p.toggle("sun", Tr.t("Morning summary", "Rezumat de dimineață"), Tr.t("Once a morning, between 6 and 10", "O dată dimineața, între 6 și 10"), Notifier.morningOn(MainActivity.this), new Runnable() {
-					public void run() {
-						boolean on = !Notifier.morningOn(MainActivity.this);
-						prefs.edit().putBoolean("morning", on).apply();
-						Log.i(MainActivity.this, "ACORD", "rezumat de dimineață: " + (on ? "PORNIT" : "OPRIT"));
-						if (on && !Notifier.on(MainActivity.this)) {
-							chain = false;
-							explainNotify();
-							return;
-						}
-						note(on ? Tr.t("Morning summary ON", "Rezumat de dimineață PORNIT") : Tr.t("Morning summary OFF", "Rezumat de dimineață OPRIT"), 2000);
-						onMenu();
-					}
-				});
-			}
-		} });
 		al.add(new Object[] { Tr.t("Night clock", "Ceas noapte"), new Runnable() {
 			public void run() {
 				p.toggle("moon", Tr.t("Night clock", "Ceas noapte"), Tr.t("Clock while charging", "Afișare ceas la încărcare"), prefs.getBoolean("nightClock", true), new Runnable() {
@@ -5012,8 +4993,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Comutatorul: notificări pentru cutremurele pe o rază de 300 km de locul tău, verificate la 10 minute, și noaptea cu ecranul stins; o magnitudine revizuită actualizează notificarea. Sub el, pagina cutremurelor recente din jur.") + " " + Tr.t("The page is of the town of the screen shown.", "Pagina e a localității ecranului afișat."));
 		if (us) help.entry(mini("tornado"), Tr.t("Tornadoes", "Tornade"), Tr.t("The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.",
 				"Comutatorul: notificări pentru avertizările de tornadă ale localității tale (NWS). Sub el, alertele și raportările din jur și ce faci.") + " " + Tr.t("The page is of the town of the screen shown.", "Pagina e a localității ecranului afișat."));
-		help.entry(mini("normal"), Tr.t("Morning summary", "Rezumat de dimineață"), Tr.t("⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).",
-				"Comutator în ⚙︎, oprit la început: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă)."));
+		help.entry(mini("normal"), Tr.t("Morning summary", "Rezumat de dimineață"), Tr.t("Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.",
+				"Face parte din notificări: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă). Se poate opri din setările de notificări ale telefonului."));
 		help.entry(mini("bell"), Tr.t("Notifications", "Notificări"), Tr.t("Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.", "Ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, avertizări noi și cutremure, fiecare o singură dată.")
 				+ " " + Tr.t("Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).", "Și o versiune nouă a aplicației, dacă există (verificată zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile).")
 				+ " " + Tr.t("Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.",
