@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Kihid
 Legend	Legend
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Pilved, Temperatuurid ja Vihm, korraga üks; sisselülitatu puudutus lülitab selle välja. Vihm on hall ja läbi kriipsutatud, kui lähedal ei saja praegu ega järgmise 2 tunni jooksul.
-The layer's time and, for temperatures, the range on the map.	Kihi aeg ja temperatuuride puhul vahemik kaardil.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ mängib tunnid (6 enne ja 6 pärast praegust) ükshaaval läbi; tunni puudutus näitab seda.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ avab seaded jaotistena; lüliti lülitab funktsiooni kohe sisse või välja. Sulgub X-ga või väljapoole puudutades. Rõhtpaigutuses avaneb vasakul 2 veerus: lohista parema serva riba vasakule ühe veeru jaoks, paremale kahe jaoks; X kõrval olev nupp toob 2 veergu tagasi. Kuva on viimane. Süsteem ja tugi näitab nimesid 3 sekundit, siis ainult nuppe.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Teavituste kaardil: lühike tutvustus sellest, mida iga ekraaniosa näitab. Peagi (praegu hall).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (suunav)
 Weather map: centred on your position; tap to centre on the town	Ilmakaart: tsentreeritud sinu asukohale; puuduta, et tsentreerida asulale
 Weather map: centre on my position	Ilmakaart: tsentreeri minu asukohale
 , no snow near now	, praegu läheduses lund pole
+no rain	vihma pole
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Kihi kellaaeg ja kaardi vahemik, raamitud värviribal.

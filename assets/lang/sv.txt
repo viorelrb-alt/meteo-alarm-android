@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Lager
 Legend	Teckenförklaring
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Moln, Temperaturer och Regn, ett i taget; ett tryck på det som är på stänger av det. Regn är grått och överstruket när det inte regnar i närheten nu eller de närmaste 2 timmarna.
-The layer's time and, for temperatures, the range on the map.	Lagrets tid och, för temperaturer, intervallet på kartan.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ spelar upp timmarna (6 före och 6 efter nu) en i taget; ett tryck på en timme visar den.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ öppnar inställningarna i avsnitt; en brytare slår på eller av en funktion direkt. Stängs med X eller ett tryck utanför. Liggande öppnas den till vänster i 2 kolumner: dra listen i högra kanten åt vänster för en kolumn, åt höger för två; knappen vid X ger tillbaka 2 kolumner. Visning ligger sist. System och support visar namnen i 3 sekunder, sedan bara knapparna.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	I kortet för aviseringar: en kort rundtur i vad varje del av skärmarna visar. Kommer snart (grått tills vidare).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (vägledande)
 Weather map: centred on your position; tap to centre on the town	Väderkarta: centrerad på din position; tryck för att centrera på orten
 Weather map: centre on my position	Väderkarta: centrera på min position
 , no snow near now	, ingen snö i närheten nu
+no rain	inget regn
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Lagrets tid och intervallet på kartan, inramat på färgfältet.

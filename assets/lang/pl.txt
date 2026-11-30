@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Warstwy
 Legend	Legenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Chmury, Temperatury i Deszcz, po jednej; dotknięcie włączonej ją wyłącza. Deszcz jest szary i przekreślony, gdy w pobliżu nie pada teraz ani w ciągu 2 następnych godzin.
-The layer's time and, for temperatures, the range on the map.	Godzina warstwy i, dla temperatur, zakres na mapie.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ odtwarza godziny (6 przed i 6 po teraz) po kolei; dotknięcie godziny ją pokazuje.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ otwiera ustawienia w sekcjach; przełącznik od razu włącza lub wyłącza funkcję. Zamyka się X lub dotknięciem poza nim. W poziomie otwiera się po lewej w 2 kolumnach: przeciągnij pasek prawej krawędzi w lewo, by mieć jedną kolumnę, w prawo, by mieć dwie; przycisk obok X przywraca 2 kolumny. Wyświetlanie jest na końcu. System i Wsparcie pokazuje nazwy przez 3 sekundy, potem tylko przyciski.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	W karcie powiadomień: krótki przewodnik po tym, co pokazuje każda część ekranów. Wkrótce (na razie szary).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (orientacyjnie)
 Weather map: centred on your position; tap to centre on the town	Mapa pogody: wyśrodkowana na twojej pozycji; dotknij, aby wyśrodkować na miejscowości
 Weather map: centre on my position	Mapa pogody: wyśrodkuj na mojej pozycji
 , no snow near now	, teraz brak śniegu w pobliżu
+no rain	bez deszczu
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Godzina warstwy i zakres na mapie, zaznaczony ramką na pasku kolorów.

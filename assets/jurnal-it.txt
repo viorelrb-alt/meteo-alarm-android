@@ -1,5 +1,6 @@
-Versione attuale: v.2.231 · 25.11.2026
+Versione attuale: v.2.240 · 30.11.2026
 AGGIORNAMENTI
+- Cerca aggiornamenti, oppure il riquadro in cima a ⚙︎ quando è stata trovata una nuova versione. Scarica: il telefono la scarica in Download e l'app la verifica; Installa apre Download, dove tocchi il file. Salta questa versione: non viene più annunciata. L'app verifica il file scaricato: questa app, una versione più recente, la stessa firma; altrimenti lo elimina. Su Samsung ricorda di disattivare Auto Blocker; Sicurezza apre la sua pagina.
 - Riquadro Nuova versione: un breve riquadro in cima a ⚙︎ quando esiste una nuova versione; toccarlo avvia il download.
 IMPOSTAZIONI
 - Aiuto: i testi lunghi sono divisi in parti con le loro icone o mostrano 2 righe e Mostra tutto ▾; in orizzontale su 2 colonne, e un tocco sul pulsante di una sezione ne fa lampeggiare il contorno due volte.
@@ -9,6 +10,7 @@ IMPOSTAZIONI
 - Lingua di visualizzazione: nel ⚙︎ l'inglese e la lingua del paese; Altre lingue: le altre lingue del paese, le grandi lingue dell'UE, il rumeno e quella del telefono (negli USA solo inglese e spagnolo).
 - Località: la prima scheda di ⚙︎ (in modalità agricoltore: Località & Appezzamenti, con gli appezzamenti dentro). Una riga con la località mostrata; ▾ apre le altre località con schermata principale. Togliere una stella elimina la località e la sua schermata (finché ne restano 2 o più; l'ultima è grigia e resta). La riga Località sopra apre l'elenco; sulla sua mappa, Provincia ▾ cerca in una sola provincia.
 - Pagina Terremoti: si apre subito con gli ultimi elenchi salvati sul telefono e li aggiorna in background.
+- Prima di iniziare: al primo avvio e dopo un aggiornamento, finché manca qualcosa: Posizione, Notifiche ed Esecuzione in background in un'unica pagina, ognuno con Consenti; Consenti tutto li chiede uno dopo l'altro.
 - Registro: dimensione, righe ed errori su una scheda; Vedi il registro apre le righe (Tutte, Errori, Oggi, Ieri; un tocco lungo copia una riga); Condividi e Salva in fondo allo schermo. Gli errori risolti sono alla fine del registro e non vengono contati; i problemi di rete sono avvisi.
 - Temi: 6 temi con il proprio sfondo, le schede e il colore (Grafite, Peonia, Miele, Foresta, Oceano, Lavanda), ognuno chiaro e scuro; i punti in ⚙︎ › Tema hanno il colore del tema.
 - Tutorial: nella scheda Allerte: un breve tutorial di ciò che mostra ogni parte delle schermate. Prossimamente (per ora grigio).
@@ -19,6 +21,7 @@ LOCALITÀ
 NOTIFICHE
 - Canali propri: allerte meteo, pioggia e neve, terremoti, particelle e aggiornamenti hanno ciascuno il proprio canale nelle impostazioni del telefono; puoi disattivarne uno e tenere gli altri.
 - Nuova versione: con le notifiche attive, l'app controlla GitHub ogni giorno per 2 settimane dopo un aggiornamento, poi una volta ogni 7 giorni, e annuncia una nuova versione nelle notifiche di Android; un tocco apre Cerca aggiornamenti.
+- Riepilogo del mattino: una volta al mattino (6–10) un avviso discreto con massima e minima del giorno, pioggia, le ore migliori all'aperto e, quando la pressione o la temperatura cambiano in fretta, una nota biometeo (solo indicativa). Si può silenziare nelle impostazioni delle notifiche del telefono.
 - Terremoti: controllati ogni 10 minuti, anche di notte a schermo spento; una magnitudo rivista aggiorna la notifica e un tocco su di essa apre la mappa.
 PARTICELLE
 - Bolle nelle Statistiche: toccare un'ora della finestra di trattamento, un giorno dei grafici o una riga del suolo apre una bolla con la spiegazione; la finestra di trattamento scorre da sola.
@@ -32,11 +35,13 @@ PARTICELLE
 - Stato operativo: in alto la coltura e la data di semina; con una coltura il verdetto tiene conto anche dell'asciugatura delle gocce (ΔT) e della sua malattia.
 - Storico e previsione: trascina l'indicatore su un giorno passato; i suoi valori appaiono in un riquadro sotto il grafico e dopo 10 s torna a oggi.
 SCHERMATA PRINCIPALE
+- Biometeo: nel riquadro della pressione una nota quando la pressione cambia in fretta (3 hPa o più) o domani farà 8° più freddo o più caldo; solo indicativo.
 - Informazioni sul terremoto: un tocco sul riquadro Terremoto le apre nella schermata principale: la mappa, sotto le zone di avvertibilità e la cronologia del valore; il quadrato colorato o la mappa le aprono a schermo intero, come un terremoto da ⚙︎ › Terremoti. In Romania, Francia, Italia, Paesi Bassi, Svizzera e Grecia i valori ufficiali vengono prima dall'istituto del paese (INFP, BCSF, INGV, KNMI, SED, NOA), poi da EMSC. In Romania anche i terremoti intorno al paese ricevono il valore dell’INFP (da infp.ro).
 - Luminosità: mostra la barra della luminosità a sinistra; un tocco su ☀ alla sua estremità ridà allo schermo la luminosità automatica (☀ diventa giallo, un avviso lo conferma).
-- Mappa meteo: alla fine della schermata principale (in orizzontale sul foglio con i riquadri): OpenStreetMap a livello di strada sul punto esatto della località della schermata (GPS per la prima) o, sulla schermata di un appezzamento, l'appezzamento con il suo contorno; il livello trasparente. La mappa resta ferma; dati: Open-Meteo. Nuvole, Temperature e Pioggia, uno alla volta; un tocco su quello attivo lo spegne. Pioggia è grigio e barrato quando non piove vicino ora né nelle prossime 2 ore. ▶ riproduce le ore (6 prima e 6 dopo adesso) una alla volta; un tocco su un'ora la mostra.
+- Mappa meteo: alla fine della schermata principale (in orizzontale sul foglio con i riquadri): OpenStreetMap a livello di strada sul punto esatto della località della schermata (GPS per la prima) o, sulla schermata di un appezzamento, l'appezzamento con il suo contorno; il livello trasparente. La mappa resta ferma; dati: Open-Meteo. Nuvole, Temperature e Pioggia (Neve quando nevica), uno alla volta; un tocco su quello attivo lo disattiva. Pioggia è grigio quando non piove vicino ora né nelle prossime 2 ore; un'etichetta lo dice. Il punto blu è il telefono, con il cerchio della sua precisione (e la sua età, se più vecchia di 10 minuti). Sulla località individuata la mappa è centrata su di esso; il pulsante rotondo la centra su di te o di nuovo sulla località. L'ora del livello e l'intervallo sulla mappa, incorniciato sulla barra dei colori. ▶ riproduce le ore (6 prima e 6 dopo adesso) una alla volta; un tocco su un'ora la mostra.
 - Miglioramenti del design e correzioni degli errori segnalati.
 - Nomi dei pulsanti: un pulsante rotondo che resta sullo schermo dopo il tocco mostra il suo nome in una piccola bolla per circa 1,5 secondi.
+- Ore migliori all'aperto: nella bolla del grafico delle precipitazioni: le due ore di luce con meno pioggia e vento e la temperatura più mite.
 - Più località: ogni località dell'elenco ha la sua schermata principale; scorrere a sinistra o a destra sul meteo attuale passa alla successiva, nell'ordine dell'elenco.
 - Pulsante Località: il pulsante rotondo con l'icona delle case (in verticale a destra del nome, in orizzontale sulla fascia in alto, prima del suo angolo) apre l'elenco delle località.
 - Pulsante «aggiornato»: galleggia sopra la pagina, a destra: in verticale sotto le allerte (senza di esse sotto la riga delle località), in orizzontale sotto l'orologio. Durante l'aggiornamento la freccia gira, anche come piccolo cerchio; poi l'ora appare per 4 secondi e si riduce a ⟳. Un tocco aggiorna.
@@ -44,7 +49,9 @@ SCHERMATA PRINCIPALE
 - Pulsanti in basso: i loro nomi compaiono sotto per 3 secondi all'apertura della schermata, poi solo i pulsanti; trascina la capsula in su per rivederli. Il pulsante attivo sembra premuto, con un anello.
 - Schermate principali: schede sotto il nome (in orizzontale in basso): la località e una per particella; un tocco o uno scorrimento laterale cambia schermata, + apre la casella di una nuova particella. Quando non entrano tutti, la riga avanza di uno ogni 3 secondi; un dito sopra la ferma per un po'.
 WIDGET
+- Decorazione secondo il meteo: sullo sfondo del widget, secondo il tempo attuale: neve sul bordo, ghiaccioli, nebbia, brina, pioggia, temporale, vento, caldo o sole. Ferma, ridisegnata a ogni aggiornamento; un interruttore nelle impostazioni del widget.
 - Tema dell'app: tieni premuto il widget › Impostazioni, oppure ⚙︎ › Widget: località, sfondo, colori (in base al meteo, del telefono, tema dell'app o scuro).
+- Tocco sul widget: nelle impostazioni del widget: apre l'app, aggiorna il meteo o apre la bussola.
 
 Versione 1.4 (v.1.400 – v.1.520)
 AGGIORNAMENTI

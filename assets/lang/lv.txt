@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Slāņi
 Legend	Leģenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Mākoņi, Temperatūras un Lietus, pa vienam; pieskāriens ieslēgtajam to izslēdz. Lietus ir pelēks un pārsvītrots, kad tuvumā nelīst tagad un arī nākamajās 2 stundās.
-The layer's time and, for temperatures, the range on the map.	Slāņa laiks un, temperatūrām, diapazons kartē.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ atskaņo stundas (6 pirms un 6 pēc tagad) pa vienai; pieskāriens stundai to parāda.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ atver iestatījumus pa sadaļām; slēdzis uzreiz ieslēdz vai izslēdz funkciju. Aizveras ar X vai pieskārienu ārpusē. Ainavā atveras pa kreisi 2 kolonnās: velciet labās malas joslu pa kreisi vienai kolonnai, pa labi divām; poga blakus X atjauno 2 kolonnas. Displejs ir pēdējais. Sistēma un atbalsts 3 sekundes rāda nosaukumus, pēc tam tikai pogas.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Paziņojumu kartītē: īss apskats par to, ko rāda katra ekrānu daļa. Drīzumā (pagaidām pelēks).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (orientējoši)
 Weather map: centred on your position; tap to centre on the town	Laikapstākļu karte: centrēta uz jūsu atrašanās vietu; pieskarieties, lai centrētu uz apdzīvoto vietu
 Weather map: centre on my position	Laikapstākļu karte: centrēt uz manu atrašanās vietu
 , no snow near now	, tagad tuvumā nav sniega
+no rain	bez lietus
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Slāņa laiks un diapazons kartē, ierāmēts uz krāsu joslas.

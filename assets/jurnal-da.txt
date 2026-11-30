@@ -1,9 +1,11 @@
-Nuværende version: v.2.231 · 25.11.2026
+Nuværende version: v.2.240 · 30.11.2026
 BYER
 - Bykort: på en tablet og i liggende er de lige så brede som deres tekst og står i rækker og kolonner; i portræt på en telefon får et for langt navn mindre bogstaver; i liggende beholder søgningen sin portrætstørrelse.
 - Byliste: knappen Byer åbner listen i temaets farve; Vælg sletter én eller flere (den sidste bliver), og tegnet ⌃⌄ holdt og trukket op eller ned ændrer rækkefølgen; hver by beholder sit gemte vejr.
 - Søgning på kortet: luppen åbner kortet med søgningen nederst; et tryk på et sted eller på en bys navn viser dens temperatur, Detaljer (de næste dage) og Tilføj. Kortet er enkelt og lyst, med byernes navne skrevet stort (også på markernes kort). Andre byer vises kun, når de begynder som det indtastede navn (mindst 6 bogstaver eller 60 % af det).
 HOVEDSKÆRM
+- Bedste timer udendørs: I nedbørsdiagrammets boble: de to timer i dagslys med mindst regn og vind og den mildeste temperatur.
+- Biometeo: i trykboksen en note, når trykket ændrer sig hurtigt (3 hPa eller mere) eller i morgen er 8° koldere eller varmere; kun vejledende.
 - Flere byer: hver by på listen har sin egen hovedskærm; et stryg til venstre eller højre over vejret nu går til den næste, i listens rækkefølge.
 - Hovedskærme: faner under navnet (liggende nederst): byen og én pr. mark; et tryk eller et stryg til siden skifter skærm, + åbner feltet for en ny mark. Når de ikke alle kan være der, rykker rækken én frem hvert 3. sekund; en finger på den stopper den et stykke tid.
 - Jordskælvsinformation: et tryk på feltet Jordskælv åbner den på hovedskærmen: kortet, under det zonerne hvor det mærkes og værdiens historik; den farvede firkant eller kortet åbner den på hele skærmen, som et skælv fra ⚙︎ › Jordskælv. I Rumænien, Frankrig, Italien, Nederlandene, Schweiz og Grækenland kommer de officielle værdier først fra landets institut (INFP, BCSF, INGV, KNMI, SED, NOA), derefter fra EMSC. I Rumænien får også jordskælvene omkring landet INFP’s værdi (fra infp.ro).
@@ -13,11 +15,12 @@ HOVEDSKÆRM
 - Knappen „Jordskælv“: Svæver til venstre, på rækken med knappen „opdateret“: kun på en dag med et jordskælv i dit land eller et fra et andet land, der sandsynligvis kunne mærkes i din by; den forsvinder ved dagens slutning. Den viser sit navn og ryster, så længe „opdateret“ viser klokkeslættet, og bliver derefter rund. Et tryk åbner ⚙︎ › Jordskælv.
 - Lysstyrke: viser lysstyrkebjælken til venstre; et tryk på ☀ i dens ende giver skærmen den automatiske lysstyrke igen (☀ bliver gul, en besked bekræfter det).
 - Nederste knapper: deres navne vises under dem i 3 sekunder, når skærmen åbner, derefter kun knapperne; træk kapslen op for at se dem igen. Knappen der er tændt ser trykket ned ud, med en ring.
-- Vejrkort: nederst på hovedskærmen (på tværs på arket med boksene): OpenStreetMap i gadeniveau om det præcise sted for skærmens by (GPS for den første) eller, på en marks skærm, marken med dens omrids; laget gennemsigtigt. Kortet står stille; data: Open-Meteo. Skyer, Temperaturer og Regn, ét ad gangen; et tryk på det tændte slukker det. Regn er gråt og overstreget, når det ikke regner i nærheden nu eller de næste 2 timer. ▶ afspiller timerne (6 før og 6 efter nu) én ad gangen; et tryk på en time viser den.
+- Vejrkort: nederst på hovedskærmen (på tværs på arket med boksene): OpenStreetMap i gadeniveau om det præcise sted for skærmens by (GPS for den første) eller, på en marks skærm, marken med dens omrids; laget gennemsigtigt. Kortet står stille; data: Open-Meteo. Skyer, Temperaturer og Regn (Sne, når det sner), én ad gangen; et tryk på den, der er slået til, slår den fra. Regn er grå, når det ikke regner i nærheden nu eller de næste 2 timer; en etiket siger det. Den blå prik er telefonen, med cirklen for dens nøjagtighed (og dens alder, hvis den er ældre end 10 minutter). På den fundne by er kortet centreret på den; den runde knap centrerer det på dig eller tilbage på byen. Lagets tidspunkt og intervallet på kortet, markeret med en ramme på farvebjælken. ▶ afspiller timerne (6 før og 6 efter nu) én ad gangen; et tryk på en time viser den.
 INDSTILLINGER
 - Avancerede funktioner: kortet under Byer: Landmandstilstand og siden Jordskælv.
 - Byer: det første kort i ⚙︎ (i landmandstilstand: Byer & Marker, med markerne i). Én række med den viste by; ▾ åbner de andre byer med hovedskærm. At fjerne en stjerne sletter byen og dens skærm (så længe 2 eller flere er tilbage; den sidste er grå og bliver). Rækken Byer ovenover åbner listen; på dens kort søger Region ▾ i én region.
 - Eksport / Import: kontakter for, hvad der kommer i filen (også afgrøder og dyrkningsdata, markernes notifikationer, markernes papirkurv, notifikationer, kort, widgets, jordskælvshistorik, log); ved Eksport og Import afkrydses byer og marker én ad gangen; knappen Aa ændrer tekststørrelsen.
+- Før du starter: ved første start og efter en opdatering, så længe noget mangler: Placering, Notifikationer og Kør i baggrunden på én side, hver med Tillad; Tillad alle spørger om dem en efter en.
 - Hjælp: lange tekster er delt op i dele med egne ikoner eller viser 2 linjer og Vis alt ▾; på langs i 2 kolonner, og et tryk på en sektions knap får dens omrids til at blinke to gange.
 - Log: størrelse, linjer og fejl på et kort; Se loggen åbner linjerne (Alle, Fejl, I dag, I går; et langt tryk kopierer en linje); Del og Gem nederst på skærmen. Rettede fejl står sidst i loggen og tælles ikke med; netværksproblemer er advarsler.
 - Vejledning: i kortet Advarsler: en kort vejledning i, hvad hver del af skærmene viser. Snart (grå indtil videre).
@@ -39,12 +42,16 @@ MARKER
 NOTIFIKATIONER
 - Egne kanaler: vejrvarsler, regn og sne, jordskælv, marker og opdateringer har hver deres kanal i telefonens indstillinger; du kan slå én fra og beholde de andre.
 - Jordskælv: tjekket hvert 10. minut, også om natten med skærmen slukket; en revideret magnitude opdaterer meddelelsen, og et tryk på den åbner kortet.
+- Morgenoversigt: én gang om morgenen (6–10) en stille besked med dagens høj- og lavtemperatur, regn, de bedste timer udendørs og, når trykket eller temperaturen ændrer sig hurtigt, en biometeo-note (kun vejledende). Den kan slås fra i telefonens notifikationsindstillinger.
 - Ny version: med notifikationer slået til tjekker appen GitHub hver dag i 2 uger efter en opdatering, derefter en gang hver 7. dag, og melder en ny version i Androids notifikationer; et tryk åbner Søg efter opdateringer.
 OPDATERINGER
 - Boksen Ny version: en kort boks øverst i ⚙︎, når der findes en ny version; et tryk på den starter downloadet.
 - Designforbedringer og rettelser af indrapporterede fejl.
+- Søg efter opdateringer, eller boksen øverst i ⚙︎, når en ny version er fundet. Download: telefonen henter den til Overførsler, og appen tjekker den; Installer åbner Overførsler, hvor du trykker på filen. Spring denne version over: den annonceres ikke længere. Appen tjekker den hentede fil: denne app, en nyere version, samme signatur; ellers sletter den filen. På Samsung minder den dig om at slå Auto Blocker fra; Sikkerhed åbner dens side.
 WIDGETS
 - Appens tema: hold på widgetten › Indstillinger, eller ⚙︎ › Widgets: by, baggrund, farver (efter vejret, telefonens, appens tema eller mørk).
+- Dekoration efter vejret: på widgettens baggrund, efter vejret nu: sne på kanten, istapper, tåge, rimfrost, regn, uvejr, vind, hede eller sol. Stillestående, tegnet ved hver opdatering; en kontakt i widgettens indstillinger.
+- Tryk på widgetten: I widgettens indstillinger: åbner appen, opdaterer vejret eller åbner kompasset.
 
 Version 1.4 (v.1.400 – v.1.520)
 HOVEDSKÆRM

@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Tasot
 Legend	Selite
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Pilvet, Lämpötilat ja Sade, yksi kerrallaan; napautus päällä olevaan sammuttaa sen. Sade on harmaa ja yliviivattu, kun lähellä ei sada nyt eikä seuraavien 2 tunnin aikana.
-The layer's time and, for temperatures, the range on the map.	Tason aika ja lämpötiloilla kartan vaihteluväli.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ toistaa tunnit (6 ennen ja 6 jälkeen nykyhetken) yksi kerrallaan; tunnin napautus näyttää sen.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ avaa asetukset osioittain; kytkin laittaa toiminnon heti päälle tai pois. Sulkeutuu X:llä tai napauttamalla ulkopuolelle. Vaakana se aukeaa vasemmalle 2 sarakkeeseen: vedä oikean reunan palkkia vasemmalle saadaksesi yhden sarakkeen, oikealle kaksi; X:n vieressä oleva painike palauttaa 2 saraketta. Näyttö on viimeisenä. Järjestelmä ja tuki näyttää nimet 3 sekuntia, sitten vain painikkeet.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Ilmoitusten kortissa: lyhyt esittely siitä, mitä kukin näyttöjen osa näyttää. Tulossa pian (toistaiseksi harmaa).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (suuntaa antava)
 Weather map: centred on your position; tap to centre on the town	Sääkartta: keskitetty sijaintiisi; napauta keskittääksesi paikkakuntaan
 Weather map: centre on my position	Sääkartta: keskitä sijaintiini
 , no snow near now	, nyt ei lunta lähellä
+no rain	ei sadetta
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Tason kellonaika ja kartan vaihteluväli kehystettynä väripalkkiin.

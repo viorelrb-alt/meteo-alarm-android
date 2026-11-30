@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Ebenen
 Legend	Legende
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Wolken, Temperaturen und Regen, jeweils eine; Antippen der eingeschalteten schaltet sie aus. Regen ist grau und durchgestrichen, wenn es jetzt und in den nächsten 2 Stunden in der Nähe nicht regnet.
-The layer's time and, for temperatures, the range on the map.	Die Zeit der Ebene und bei Temperaturen der Bereich auf der Karte.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ spielt die Stunden (6 vor und 6 nach jetzt) nacheinander ab; Antippen einer Stunde zeigt sie.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ öffnet die Einstellungen in Abschnitten; ein Schalter schaltet eine Funktion sofort ein oder aus. Schließen mit X oder Tippen außerhalb. Im Querformat öffnet es sich links in 2 Spalten: zieh die Leiste am rechten Rand nach links für eine Spalte, nach rechts für zwei; die Taste neben X holt die 2 Spalten zurück. Anzeige steht am Ende. System & Support zeigt seine Namen 3 Sekunden, dann nur die Tasten.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	In der Karte der Benachrichtigungen: eine kurze Tour, was jeder Bereich der Bildschirme zeigt. Bald verfügbar (vorerst grau).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biowetter (zur Orientierung)
 Weather map: centred on your position; tap to centre on the town	Wetterkarte: auf deine Position zentriert; tippen, um auf den Ort zu zentrieren
 Weather map: centre on my position	Wetterkarte: auf meine Position zentrieren
 , no snow near now	, jetzt kein Schnee in der Nähe
+no rain	kein Regen
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Die Uhrzeit der Ebene und der Bereich auf der Karte, umrahmt auf dem Farbbalken.

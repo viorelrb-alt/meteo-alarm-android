@@ -1727,7 +1727,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Слои
 Legend	Легенда
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Облака, Температуры и Дождь, по одному; касание включённого выключает его. Дождь серый и зачёркнутый, когда рядом нет дождя сейчас и в следующие 2 часа.
-The layer's time and, for temperatures, the range on the map.	Время слоя и, для температур, диапазон на карте.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ проигрывает часы (6 до и 6 после текущего) по очереди; касание часа показывает его.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ открывает настройки по разделам; переключатель сразу включает или выключает функцию. Закрывается X или касанием снаружи. В альбомной ориентации открывается слева в 2 колонки: потяните полосу у правого края влево для одной колонки, вправо для двух; кнопка рядом с X возвращает 2 колонки. Отображение в конце. Система и поддержка показывает названия 3 секунды, затем только кнопки.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	В карточке уведомлений: короткая экскурсия о том, что показывает каждая часть экранов. Скоро (пока серым).
@@ -1867,3 +1866,6 @@ Biometeo (for guidance)	Биометео (ориентировочно)
 Weather map: centred on your position; tap to centre on the town	Карта погоды: по центру ваше местоположение; нажмите, чтобы центрировать на пункте
 Weather map: centre on my position	Карта погоды: центрировать на моём местоположении
 , no snow near now	, сейчас рядом снега нет
+no rain	без дождя
+mm/h	мм/ч
+The layer's time and the range on the map, framed on the colour bar.	Время слоя и диапазон на карте, отмеченный рамкой на цветовой шкале.

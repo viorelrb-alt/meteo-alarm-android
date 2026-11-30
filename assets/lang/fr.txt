@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Couches
 Legend	Légende
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Nuages, Températures et Pluie, une à la fois ; toucher celle qui est active la désactive. Pluie est gris et barré quand il ne pleut pas à proximité maintenant ni dans les 2 prochaines heures.
-The layer's time and, for temperatures, the range on the map.	L'heure de la couche et, pour les températures, l'intervalle sur la carte.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ fait défiler les heures (6 avant et 6 après maintenant) une à une ; toucher une heure l'affiche.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ ouvre les réglages par sections ; un interrupteur active ou désactive une fonction aussitôt. Il se ferme avec X ou un toucher à l'extérieur. En paysage il s'ouvre à gauche sur 2 colonnes : tirez la barre du bord droit vers la gauche pour une colonne, vers la droite pour deux ; le bouton à côté de X rétablit les 2 colonnes. Affichage est en dernier. Système & Assistance montre ses noms 3 secondes, puis seulement les boutons.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Dans la carte des notifications : une courte visite de ce que montre chaque zone des écrans. Bientôt (gris pour l'instant).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biométéo (à titre indicatif)
 Weather map: centred on your position; tap to centre on the town	Carte météo : centrée sur votre position ; touchez pour centrer sur la ville
 Weather map: centre on my position	Carte météo : centrer sur ma position
 , no snow near now	, pas de neige à proximité maintenant
+no rain	pas de pluie
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	L'heure de la couche et la plage de la carte, encadrée sur la barre de couleurs.

@@ -1,9 +1,12 @@
-Nuvarande version: v.2.231 · 25.11.2026
+Nuvarande version: v.2.240 · 30.11.2026
 AVISERINGAR
 - Egna kanaler: vädervarningar, regn och snö, jordbävningar, skiften och uppdateringar har var sin kanal i telefonens inställningar; du kan stänga av en och behålla de andra.
 - Jordbävningar: kontrolleras var 10:e minut, även på natten med skärmen av; en reviderad magnitud uppdaterar aviseringen och ett tryck på den öppnar kartan.
+- Morgonsammanfattning: en gång på morgonen (6–10) en tyst avisering med dagens högsta och lägsta temperatur, regn, de bästa timmarna utomhus och, när trycket eller temperaturen ändras snabbt, en biometeo-anteckning (endast vägledande). Den kan stängas av i telefonens aviseringsinställningar.
 - Ny version: med aviseringar på kontrollerar appen GitHub varje dag i 2 veckor efter en uppdatering, sedan en gång var 7:e dag, och meddelar en ny version i Androids aviseringar; ett tryck öppnar Sök efter uppdateringar.
 HUVUDSKÄRM
+- Biometeo: i tryckrutan en anteckning när trycket ändras snabbt (3 hPa eller mer) eller det blir 8° kallare eller varmare i morgon; endast vägledande.
+- Bästa timmarna utomhus: I nederbördsdiagrammets bubbla: de två timmarna i dagsljus med minst regn och vind och den mildaste temperaturen.
 - Fler orter: varje ort i listan har sin egen huvudskärm; ett svep åt vänster eller höger över vädret nu går till nästa, i listans ordning.
 - Huvudskärmar: flikar under namnet (liggande nederst): orten och en per skifte; ett tryck eller ett svep åt sidan byter skärm, + öppnar rutan för ett nytt skifte. När inte alla får plats flyttar raden fram en var 3:e sekund; ett finger på den stoppar den en stund.
 - Jordbävningsinformation: ett tryck på rutan Jordbävning öppnar den på huvudskärmen: kartan, under den zonerna där den kändes och värdets historik; den färgade kvadraten eller kartan öppnar den på hela skärmen, som en jordbävning från ⚙︎ › Jordbävningar. I Rumänien, Frankrike, Italien, Nederländerna, Schweiz och Grekland kommer de officiella värdena först från landets institut (INFP, BCSF, INGV, KNMI, SED, NOA), sedan från EMSC. I Rumänien får även skalven runt landet INFP:s värde (från infp.ro).
@@ -13,12 +16,13 @@ HUVUDSKÄRM
 - Knappnamn: en rund knapp som stannar på skärmen när den trycks visar sitt namn i en liten bubbla i ungefär 1,5 sekund.
 - Ljusstyrka: visar ljusstyrkelisten till vänster; ett tryck på ☀ i dess ände ger skärmen den automatiska ljusstyrkan igen (☀ blir gul, ett meddelande bekräftar det).
 - Nedre knappar: deras namn syns under dem i 3 sekunder när skärmen öppnas, sedan bara knapparna; dra kapseln uppåt för att se dem igen. Knappen som är på ser intryckt ut, med en ring.
-- Väderkarta: längst ned på huvudskärmen (liggande på arket med rutorna): OpenStreetMap i gatunivå runt den exakta platsen för skärmens ort (GPS för den första) eller, på ett skiftes skärm, skiftet med sin kontur; lagret genomskinligt. Kartan står still; data: Open-Meteo. Moln, Temperaturer och Regn, ett i taget; ett tryck på det som är på stänger av det. Regn är grått och överstruket när det inte regnar i närheten nu eller de närmaste 2 timmarna. ▶ spelar upp timmarna (6 före och 6 efter nu) en i taget; ett tryck på en timme visar den.
+- Väderkarta: längst ned på huvudskärmen (liggande på arket med rutorna): OpenStreetMap i gatunivå runt den exakta platsen för skärmens ort (GPS för den första) eller, på ett skiftes skärm, skiftet med sin kontur; lagret genomskinligt. Kartan står still; data: Open-Meteo. Moln, Temperaturer och Regn (Snö när det snöar), ett i taget; ett tryck på det som är på slår av det. Regn är grått när det inte regnar i närheten nu eller de närmaste 2 timmarna; en etikett säger det. Den blå pricken är telefonen, med cirkeln för dess noggrannhet (och dess ålder, om den är äldre än 10 minuter). På den lokaliserade orten är kartan centrerad på den; den runda knappen centrerar den på dig eller tillbaka på orten. Lagrets tid och intervallet på kartan, inramat på färgfältet. ▶ spelar upp timmarna (6 före och 6 efter nu) en i taget; ett tryck på en timme visar den.
 INSTÄLLNINGAR
 - Avancerade funktioner: kortet under Orter: Lantbruksläge och sidan Jordbävningar.
 - Export / Import: reglage för vad som hamnar i filen (även grödor och odlingsdata, skiftenas aviseringar, skiftenas papperskorg, aviseringar, karta, widgetar, jordbävningshistorik, logg); vid Export och Import bockas orter och skiften för ett i taget; knappen Aa ändrar textstorleken.
 - Fönstret Inställningar: ⚙︎ öppnar inställningarna i avsnitt; en brytare slår på eller av en funktion direkt. Den stängs med X eller ett tryck utanför. Liggande öppnas den till vänster i 2 kolumner, titeln på en rad: dra listen i högerkanten åt vänster för en kolumn, åt höger för två; knappen bredvid X ger 2 kolumner igen. Visning är sist. System & Support visar namnen i 3 sekunder, sedan bara knapparna; på en telefon liggande är det en svävande ruta nederst som fälls ihop till ⋯ (handtaget gör den bredare), på en surfplatta en rad.
 - Hjälp: långa texter är uppdelade i delar med egna ikoner eller visar 2 rader och Visa allt ▾; liggande i 2 kolumner, och ett tryck på ett avsnitts knapp får dess kontur att blinka två gånger.
+- Innan du börjar: vid första starten och efter en uppdatering, så länge något saknas: Plats, Aviseringar och Kör i bakgrunden på en sida, var och en med Tillåt; Tillåt alla frågar om dem i tur och ordning.
 - Logg: storlek, rader och fel på ett kort; Visa loggen öppnar raderna (Alla, Fel, I dag, I går; ett långt tryck kopierar en rad); Dela och Spara längst ner på skärmen. Åtgärdade fel står i slutet av loggen och räknas inte; nätverksproblem är varningar.
 - Orter: första kortet i ⚙︎ (i lantbruksläge: Orter & Skiften, med skiftena i). En rad med orten som visas; ▾ öppnar de andra orterna med huvudskärm. Att ta bort en stjärna raderar orten och dess skärm (så länge 2 eller fler är kvar; den sista är grå och stannar). Raden Orter ovanför öppnar listan; på dess karta söker Län ▾ i ett län.
 - Guide: i kortet Larm: en kort guide till vad varje del av skärmarna visar. Snart (grå tills vidare).
@@ -43,8 +47,11 @@ SKIFTEN
 UPPDATERINGAR
 - Rutan Ny version: en kort ruta överst i ⚙︎ när det finns en ny version; ett tryck på den startar nedladdningen.
 - Designförbättringar och rättningar av rapporterade fel.
+- Sök efter uppdateringar, eller rutan överst i ⚙︎ när en ny version har hittats. Ladda ned: telefonen hämtar den till Nedladdningar och appen kontrollerar den; Installera öppnar Nedladdningar, där du trycker på filen. Hoppa över den här versionen: den meddelas inte längre. Appen kontrollerar den nedladdade filen: den här appen, en nyare version, samma signatur; annars raderar den filen. På Samsung påminner den dig om att stänga av Auto Blocker; Säkerhet öppnar dess sida.
 WIDGETAR
 - Appens tema: håll på widgeten › Inställningar, eller ⚙︎ › Widgetar: ort, bakgrund, färger (efter vädret, telefonens, appens tema eller mörka).
+- Dekoration efter vädret: på widgetens bakgrund, efter vädret nu: snö på kanten, istappar, dimma, frost, regn, åska, vind, hetta eller sol. Stilla, ritas vid varje uppdatering; ett reglage i widgetens inställningar.
+- Tryck på widgeten: I widgetens inställningar: öppnar appen, uppdaterar vädret eller öppnar kompassen.
 
 Version 1.4 (v.1.400 – v.1.520)
 AVISERINGAR

@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Lagen
 Legend	Legenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Wolken, Temperaturen en Regen, één tegelijk; een tik op die aan staat zet haar uit. Regen is grijs en doorgestreept als het nu en de komende 2 uur in de buurt niet regent.
-The layer's time and, for temperatures, the range on the map.	De tijd van de laag en, bij temperaturen, het bereik op de kaart.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ speelt de uren (6 voor en 6 na nu) één voor één af; een tik op een uur toont het.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ opent de instellingen in secties; een schakelaar zet een functie meteen aan of uit. Sluiten met X of een tik erbuiten. Liggend opent het links in 2 kolommen: sleep de balk aan de rechterrand naar links voor één kolom, naar rechts voor twee; de knop naast X zet de 2 kolommen terug. Weergave staat als laatste. Systeem & Ondersteuning toont de namen 3 seconden, daarna alleen de knoppen.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	In de kaart van de meldingen: een korte rondleiding langs wat elk deel van de schermen toont. Binnenkort (voorlopig grijs).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (ter indicatie)
 Weather map: centred on your position; tap to centre on the town	Weerkaart: gecentreerd op je positie; tik om op de plaats te centreren
 Weather map: centre on my position	Weerkaart: centreren op mijn positie
 , no snow near now	, nu geen sneeuw in de buurt
+no rain	geen regen
+mm/h	mm/u
+The layer's time and the range on the map, framed on the colour bar.	Het tijdstip van de laag en het bereik op de kaart, omkaderd op de kleurenbalk.

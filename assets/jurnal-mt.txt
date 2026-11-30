@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.231 · 25.11.2026
+Verżjoni attwali: v.2.240 · 30.11.2026
 AĠĠORNAMENTI
+- Iċċekkja għal aġġornamenti, jew il-kaxxa fuq nett ta' ⚙︎ meta tinstab verżjoni ġdida. Niżżel: it-telefon iniżżilha f'Downloads u l-app tiċċekkjaha; Installa jiftaħ Downloads, fejn tektek il-fajl. Aqbeż din il-verżjoni: ma titħabbarx aktar. L-app tiċċekkja l-fajl imniżżel: din l-app, verżjoni aktar ġdida, l-istess firma; inkella tħassru. Fuq Samsung tfakkrek titfi l-Auto Blocker; Sigurtà tiftaħ il-paġna tiegħu.
 - Kaxxa Verżjoni ġdida: kaxxa qasira fuq nett ta' ⚙︎ meta jkun hemm verżjoni ġdida; tagħfisa fuqha tibda t-tniżżil.
 GĦELIEQI
 - Bużżieqa fl-Istatistika: mess fuq siegħa fit-tieqa tal-isprejjar, jum fil-grafiki jew ringiela tal-ħamrija jiftaħ bużżieqa bl-ispjegazzjoni; it-tieqa tal-isprejjar timxi waħedha.
@@ -18,6 +19,7 @@ LOKALITAJIET
 - Tfittxija fuq il-mappa: il-lenti tiftaħ il-mappa bit-tfittxija t'isfel; tagħfisa fuq post jew fuq l-isem ta' lokalità turi t-temperatura tagħha, Dettalji (il-jiem li ġejjin) u Żid. Il-mappa hija sempliċi u ċara, bl-ismijiet tal-lokalitajiet miktubin kbar (anki fuq il-mappa tal-għelieqi). Lokalitajiet oħra jidhru biss meta jibdew bħall-isem miktub (mill-inqas 6 ittri jew 60% minnu).
 NOTIFIKI
 - Kanali tagħhom: twissijiet tat-temp, xita u silġ, terremoti, għelieqi u aġġornamenti għandhom kull wieħed il-kanal tiegħu fis-settings tat-telefon; tista' titfi wieħed u żżomm l-oħrajn.
+- Sommarju ta' filgħodu: darba filgħodu (6–10) avviż kwiet bl-ogħla u l-inqas temperatura tal-jum, ix-xita, l-aħjar sigħat barra u, meta l-pressjoni jew it-temperatura jinbidlu malajr, nota bijometeo (indikattiva biss). Tista' titfih mis-settings tan-notifiki tat-telefon.
 - Terremoti: iċċekkjati kull 10 minuti, anki bil-lejl bl-iskrin mitfi; kobor rivedut jaġġorna n-notifika, u tektika fuqha tiftaħ il-mappa.
 - Verżjoni ġdida: bin-notifiki mixgħula, l-app tiċċekkja GitHub kuljum għal ġimgħatejn wara aġġornament, imbagħad darba kull 7 ijiem, u tħabbar verżjoni ġdida fin-notifiki ta' Android; tagħfisa tiftaħ Iċċekkja għal aġġornamenti.
 SETTINGS
@@ -28,23 +30,28 @@ SETTINGS
 - Lingwa tal-wiri: f'⚙︎ l-Ingliż u l-lingwa tal-pajjiż; Lingwi oħra: il-lingwi l-oħra tal-pajjiż, il-lingwi l-kbar tal-UE, ir-Rumen u dik tat-telefon (fl-Istati Uniti l-Ingliż u l-Ispanjol biss).
 - Lokalitajiet: l-ewwel karta ta' ⚙︎ (fil-modalità tal-bidwi: Lokalitajiet & Għelieqi, bl-għelieqi fiha). Ringiela waħda bil-lokalità murija; ▾ jiftaħ il-lokalitajiet l-oħra b'skrin ewlieni. It-tneħħija ta' stilla tħassar il-lokalità u l-iskrin tagħha (sakemm jibqgħu 2 jew aktar; l-aħħar waħda hija griża u tibqa'). Ir-ringiela Postijiet ta' fuq tiftaħ il-lista; fuq il-mappa tagħha Kontea ▾ tfittex f'kontea waħda.
 - Paġna Terremoti: tiftaħ mill-ewwel bl-aħħar listi ssejvjati fit-telefon u taġġornahom fl-isfond.
+- Qabel ma tibda: fl-ewwel bidu u wara aġġornament, sakemm jonqos xi ħaġa: Post, Notifiki u Ħidma fl-isfond f'paġna waħda, kull waħda b'Ippermetti; Ippermetti kollox jitlobhom wieħed wara l-ieħor.
 - Reġistru: daqs, linji u żbalji fuq karta; Ara r-reġistru jiftaħ il-linji (Kollha, Żbalji, Illum, Ilbieraħ; messa twila tikkopja linja); Aqsam u Issejvja fil-qiegħ tal-iskrin. L-iżbalji solvuti huma fl-aħħar tar-reġistru u ma jingħaddux; il-problemi tan-netwerk huma twissijiet.
 - Temi: 6 temi bl-isfond, il-kards u l-kulur tagħhom (Grafit, Pewnija, Għasel, Foresta, Oċean, Lavanda), kull waħda ċara u skura; it-tikek f'⚙︎ › Tema għandhom il-kulur tat-tema.
 - Tutorja: fil-karta Allarmi: tutorja qasira ta' x'turi kull parti tal-iskrins. Dalwaqt (griż għalissa).
 SKRIN EWLIENI
 - Aktar lokalitajiet: kull lokalità fil-lista għandha l-iskrin prinċipali tagħha; swajp lejn ix-xellug jew il-lemin fuq it-temp issa jgħaddi għal dik ta' wara, fl-ordni tal-lista.
+- Bijometeo: fil-kaxxa tal-pressjoni, nota meta l-pressjoni tinbidel malajr (3 hPa jew aktar) jew għada jkun 8° iktar kiesaħ jew sħun; indikattiv biss.
 - Buttuna Lokalitajiet: il-buttuna tonda bl-ikona tad-djar (f'portrait fuq il-lemin tal-isem, f'landscape fuq il-faxxa ta' fuq, qabel ir-rokna tagħha) tiftaħ il-lista tal-lokalitajiet.
 - Buttuna “aġġornat”: jitpinġa fuq il-paġna, fuq il-lemin: vertikali taħt it-twissijiet (mingħajrhom taħt ir-ringiela tal-lokalitajiet), orizzontali taħt l-arloġġ. Waqt l-aġġornament il-vleġġa ddur, anki bħala ċirku żgħir; imbagħad il-ħin jidher 4 sekondi u jintewa f'⟳. Mess jaġġorna.
 - Buttuna “Terremot”: Tgħum fuq ix-xellug, fil-linja tal-buttuna “aġġornat”: biss f’jum b’terremot f’pajjiżek, jew wieħed minn pajjiż ieħor li x’aktarx inħass fil-lokalità tiegħek; tisparixxi fi tmiem il-jum. Turi isimha u titriegħed sakemm “aġġornat” juri l-ħin, imbagħad tibqa’ tonda. Tmissa tiftaħ ⚙︎ › Terremoti.
 - Buttuni t'isfel: isimhom jidher taħthom għal 3 sekondi meta jinfetaħ l-iskrin, imbagħad il-buttuni biss; iġbed il-kapsula 'l fuq biex terġa' tarahom. Il-buttuna mixgħula tidher magħfusa, b'ċirku.
 - Informazzjoni dwar it-terremot: mess fuq il-kaxxa Terremot jiftaħha fl-iskrin ewlieni: il-mappa, taħtha ż-żoni fejn inħass u l-istorja tal-valur; il-kwadru kkulurit jew il-mappa jiftħuha fuq l-iskrin kollu, bħal terremot minn ⚙︎ › Terremoti. Fir-Rumanija, Franza, l-Italja, l-Olanda, l-Iżvizzera u l-Greċja l-valuri uffiċjali jiġu l-ewwel mill-istitut tal-pajjiż (INFP, BCSF, INGV, KNMI, SED, NOA), imbagħad mill-EMSC. Fir-Rumanija, anke t-terremoti madwar il-pajjiż jieħdu l-valur tal-INFP (minn infp.ro).
 - Ismijiet tal-buttuni: buttuna tonda li tibqa' fuq l-iskrin meta tingħafas turi isimha f'bużżieqa żgħira għal madwar 1.5 sekondi.
+- L-aħjar sigħat barra: fil-bużżieqa tal-grafika tal-preċipitazzjoni: iż-żewġ sigħat bid-dawl tal-jum bl-inqas xita u riħ u bl-itjeb temperatura.
 - Luminożità: turi l-bar tal-luminożità fuq ix-xellug; mess fuq ☀ fit-tarf tiegħu jagħti lura lill-iskrin il-luminożità awtomatika (☀ isir isfar, avviż jikkonfermah).
-- Mappa tat-temp: fl-aħħar tal-iskrin ewlieni (orizzontali fuq il-folja bil-kaxxi): OpenStreetMap fil-livell tat-triq madwar il-post eżatt tal-lokalità tal-iskrin (GPS għall-ewwel waħda) jew, fuq l-iskrin ta' għalqa, l-għalqa bil-kontorn tagħha; is-saff trasparenti. Il-mappa tibqa' wieqfa; data: Open-Meteo. Sħab, Temperaturi u Xita, wieħed kull darba; tektika fuq dak mixgħul titfih. Xita tkun griża u maqtugħa meta ma tkunx qed tagħmel xita fil-qrib issa u lanqas fis-sagħtejn li ġejjin. ▶ iddoqq is-sigħat (6 qabel u 6 wara issa) waħda waħda; tektika fuq siegħa turiha.
+- Mappa tat-temp: fl-aħħar tal-iskrin ewlieni (orizzontali fuq il-folja bil-kaxxi): OpenStreetMap fil-livell tat-triq madwar il-post eżatt tal-lokalità tal-iskrin (GPS għall-ewwel waħda) jew, fuq l-iskrin ta' għalqa, l-għalqa bil-kontorn tagħha; is-saff trasparenti. Il-mappa tibqa' wieqfa; data: Open-Meteo. Sħab, Temperaturi u Xita (Borra meta tagħmel borra), waħda kull darba; tektek fuq dik mixgħula titfiha. Ix-Xita hija griża meta ma tagħmilx xita fil-qrib issa u lanqas fis-sagħtejn li ġejjin; tikketta tgħid hekk. It-tikka blu hija t-telefon, biċ-ċirku tal-preċiżjoni tiegħu (u l-età tiegħu, jekk aktar minn 10 minuti). Fuq il-lokalità misjuba l-mappa hija ċċentrata fuqu; il-buttuna tonda tiċċentraha fuqek jew lura fuq il-lokalità. Il-ħin tas-saff u l-firxa fuq il-mappa, b'qafas fuq il-medda tal-kuluri. ▶ iddoqq is-sigħat (6 qabel u 6 wara issa) waħda waħda; tektika fuq siegħa turiha.
 - Skrins ewlenin: tabs taħt l-isem (mimduda isfel): il-post u wieħed għal kull biċċa art; għafsa jew swipe mal-ġenb ibiddel l-iskrin, + jiftaħ il-kaxxa ta' biċċa art ġdida. Meta ma jidħlux kollha, ir-ringiela timxi waħda 'l quddiem kull 3 sekondi; saba' fuqha jwaqqafha għal ftit.
 - Titjib fid-disinn u korrezzjoni taż-żbalji rrappurtati.
 WIDGETS
+- Dekorazzjoni skont it-temp: fuq l-isfond tal-widget, skont it-temp issa: borra fit-tarf, sulari tas-silġ, ċpar, ġlata, xita, maltempata, riħ, sħana jew xemx. Wieqfa, titpinġa f'kull aġġornament; swiċċ fis-settings tal-widget.
 - It-tema tal-app: żomm il-widget › Settings, jew ⚙︎ › Widgets: lokalità, sfond, kuluri (skont it-temp, tat-telefon, it-tema tal-app jew skur).
+- Tektek fuq il-widget: fis-settings tal-widget: tiftaħ l-app, taġġorna t-temp jew tiftaħ il-boxxla.
 
 Verżjoni 1.4 (v.1.400 – v.1.520)
 AĠĠORNAMENTI

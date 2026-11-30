@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Επίπεδα
 Legend	Υπόμνημα
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Σύννεφα, Θερμοκρασίες και Βροχή, ένα τη φορά· άγγιγμα στο ενεργό το απενεργοποιεί. Η Βροχή είναι γκρι και διαγραμμένη όταν δεν βρέχει κοντά τώρα ούτε τις επόμενες 2 ώρες.
-The layer's time and, for temperatures, the range on the map.	Η ώρα του επιπέδου και, για τις θερμοκρασίες, το εύρος στον χάρτη.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	Το ▶ παίζει τις ώρες (6 πριν και 6 μετά το τώρα) μία μία· άγγιγμα σε μια ώρα τη δείχνει.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	Το ⚙︎ ανοίγει τις ρυθμίσεις ανά ενότητες· ένας διακόπτης ενεργοποιεί ή απενεργοποιεί μια λειτουργία αμέσως. Κλείνει με X ή άγγιγμα έξω. Οριζόντια ανοίγει αριστερά σε 2 στήλες: σύρετε τη μπάρα του δεξιού άκρου αριστερά για μία στήλη, δεξιά για δύο· το κουμπί δίπλα στο X επαναφέρει τις 2 στήλες. Η Εμφάνιση είναι τελευταία. Το Σύστημα & Υποστήριξη δείχνει τα ονόματα 3 δευτερόλεπτα, μετά μόνο τα κουμπιά.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Στην κάρτα ειδοποιήσεων: μια σύντομη ξενάγηση σε ό,τι δείχνει κάθε μέρος των οθονών. Σύντομα (γκρι προς το παρόν).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Βιομετεωρολογία (ενδεικτικά)
 Weather map: centred on your position; tap to centre on the town	Χάρτης καιρού: κεντραρισμένος στη θέση σας· πατήστε για κεντράρισμα στον οικισμό
 Weather map: centre on my position	Χάρτης καιρού: κεντράρισμα στη θέση μου
 , no snow near now	, δεν χιονίζει κοντά τώρα
+no rain	χωρίς βροχή
+mm/h	mm/ώρα
+The layer's time and the range on the map, framed on the colour bar.	Η ώρα του επιπέδου και το εύρος στον χάρτη, σε πλαίσιο πάνω στη χρωματική μπάρα.

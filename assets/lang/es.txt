@@ -1911,7 +1911,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Capas
 Legend	Leyenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Nubes, Temperaturas y Lluvia, una a la vez; un toque en la activa la apaga. Lluvia está gris y tachada cuando no llueve cerca ahora ni en las próximas 2 horas.
-The layer's time and, for temperatures, the range on the map.	La hora de la capa y, para las temperaturas, el rango en el mapa.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ reproduce las horas (6 antes y 6 después de ahora) una a una; un toque en una hora la muestra.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ abre los ajustes por secciones; un interruptor activa o desactiva una función al instante. Se cierra con X o tocando fuera. En horizontal se abre a la izquierda en 2 columnas: arrastra la barra del borde derecho a la izquierda para una columna, a la derecha para dos; el botón junto a X recupera las 2 columnas. Pantalla va al final. Sistema y Soporte muestra sus nombres 3 segundos, luego solo los botones.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	En la tarjeta de notificaciones: un breve recorrido por lo que muestra cada zona de las pantallas. Próximamente (gris por ahora).
@@ -2051,3 +2050,6 @@ Biometeo (for guidance)	Biometeo (orientativo)
 Weather map: centred on your position; tap to centre on the town	Mapa meteorológico: centrado en tu posición; toca para centrar en la localidad
 Weather map: centre on my position	Mapa meteorológico: centrar en mi posición
 , no snow near now	, ahora no nieva cerca
+no rain	sin lluvia
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	La hora de la capa y el intervalo del mapa, enmarcado en la barra de colores.

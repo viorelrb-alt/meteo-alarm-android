@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Sraitheanna
 Legend	Eochair
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Scamaill, Teochtaí agus Báisteach, ceann ag an am; múchann tapáil ar an gceann atá ar siúl é. Tá Báisteach liath le líne tríd nuair nach bhfuil sé ag cur in aice láimhe anois ná sna 2 uair an chloig eile.
-The layer's time and, for temperatures, the range on the map.	Am na sraithe agus, do theochtaí, an raon ar an léarscáil.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	Seinneann ▶ na huaireanta (6 roimh anois agus 6 ina dhiaidh) ceann ar cheann; taispeánann tapáil ar uair í.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	Osclaíonn ⚙︎ na socruithe ina gcodanna; casann lasc feidhm air nó as láithreach. Dúntar é le X nó le tapáil lasmuigh. Ina luí osclaíonn sé ar chlé i 2 cholún: tarraing an barra ar an imeall deas ar chlé do cholún amháin, ar dheis do dhá cheann; tugann an cnaipe in aice le X an 2 cholún ar ais. Tá Taispeáint ar deireadh. Taispeánann Córas & Tacaíocht na hainmneacha ar feadh 3 soicind, ansin na cnaipí amháin.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	I gcárta na bhfógraí: turas gearr ar a dtaispeánann gach cuid de na scáileáin. Go luath (liath faoi láthair).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Bithaimsir (treoir)
 Weather map: centred on your position; tap to centre on the town	Léarscáil aimsire: láraithe ar do shuíomh; tapáil chun lárú ar an mbaile
 Weather map: centre on my position	Léarscáil aimsire: láraigh ar mo shuíomh
 , no snow near now	, gan sneachta in aice láimhe anois
+no rain	gan bháisteach
+mm/h	mm/u
+The layer's time and the range on the map, framed on the colour bar.	Am an chiseal agus an raon ar an léarscáil, i bhfráma ar an mbarra dathanna.

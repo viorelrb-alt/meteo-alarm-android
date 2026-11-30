@@ -1409,36 +1409,53 @@ final class MapView extends View {
 		String head;
 		String[] ticks;
 		float[] tickAt;
+		int[] cols;
+		float[] pos = null;
+		// v2.240 (Viorel): every layer marks on its bar the values seen on the map now (as Temperatures did).
+		float[] vals;
 		if (layer == L_TEMP) {
-			// Linear from -20 to 30 °C; a frame round the values seen on the map now.
-			android.graphics.LinearGradient lg;
-			int[] cols = new int[T_AT.length];
-			float[] pos = new float[T_AT.length];
+			cols = new int[T_AT.length];
+			pos = new float[T_AT.length];
 			for (int i = 0; i < T_AT.length; i++) {
 				cols[i] = 0xFF000000 | T_COL[i];
 				pos[i] = Math.max(0, Math.min(1, (T_AT[i] + 20) / 50f));
 			}
-			lg = new android.graphics.LinearGradient(bx, 0, bx + lw, 0, cols, pos, android.graphics.Shader.TileMode.CLAMP);
-			paint.setShader(lg);
-			c.drawRoundRect(new RectF(bx, by, bx + lw, by + bh), bh / 2, bh / 2, paint);
-			paint.setShader(null);
-			float lo = Float.MAX_VALUE, hi = -Float.MAX_VALUE;
+			vals = tvals;
+			ticks = new String[] { deg(-20), deg(-10), deg(0), deg(10), deg(20), deg(30) };
+			tickAt = new float[] { 0, 0.2f, 0.4f, 0.6f, 0.8f, 1 };
+		} else if (layer == L_RAIN) {
+			cols = new int[R_COL.length];
+			for (int i = 0; i < cols.length; i++) cols[i] = 0xFF000000 | R_COL[i];
+			vals = hr ? hRain[frame] : gRainMax;
+			ticks = new String[] { "0,1", "1", "3", "8", "15+" };
+			tickAt = new float[] { 0, 0.25f, 0.5f, 0.75f, 1 };
+		} else {
+			cols = new int[] { 0x206E737D, 0xFF6E737D };
+			vals = hr ? hCloud[frame] : gCloud;
+			ticks = new String[] { "0%", "50%", "100%" };
+			tickAt = new float[] { 0, 0.5f, 1 };
+		}
+		paint.setShader(new android.graphics.LinearGradient(bx, 0, bx + lw, 0, cols, pos, android.graphics.Shader.TileMode.CLAMP));
+		c.drawRoundRect(new RectF(bx, by, bx + lw, by + bh), bh / 2, bh / 2, paint);
+		paint.setShader(null);
+		float lo = Float.MAX_VALUE, hi = -Float.MAX_VALUE;
+		if (vals != null) {
 			for (int rr = 0; rr < gRows; rr++)
 				for (int k = 0; k < gCols; k++) {
 					double la = gN - (rr + 0.5) * (gN - gS) / gRows, lo2 = gW + (k + 0.5) * (gE - gW) / gCols;
 					float sx = (float) (wx(lo2, world) - left), sy = (float) (wy(la, world) - top);
 					if (sx < 0 || sx > w || sy < 0 || sy > h) continue;
-					float v = tvals[rr * gCols + k];
+					float v = vals[rr * gCols + k];
 					lo = Math.min(lo, v);
 					hi = Math.max(hi, v);
 				}
-			if (lo > hi) {
-				for (float v : tvals) {
-					lo = Math.min(lo, v);
-					hi = Math.max(hi, v);
-				}
+			if (lo > hi) for (float v : vals) {
+				lo = Math.min(lo, v);
+				hi = Math.max(hi, v);
 			}
-			float f0 = bx + Math.max(0, Math.min(1, (lo + 20) / 50f)) * lw, f1 = bx + Math.max(0, Math.min(1, (hi + 20) / 50f)) * lw;
+		}
+		if (lo <= hi) {
+			float f0 = bx + barAt(lo) * lw, f1 = bx + barAt(hi) * lw;
 			if (f1 - f0 < 6 * dp) {
 				float m = (f0 + f1) / 2;
 				f0 = m - 3 * dp;
@@ -1449,27 +1466,12 @@ final class MapView extends View {
 			paint.setColor(dark ? 0xFFFFFFFF : 0xFF111111);
 			c.drawRoundRect(new RectF(f0 - 1.5f * dp, by - 3.5f * dp, f1 + 1.5f * dp, by + bh + 3.5f * dp), 3 * dp, 3 * dp, paint);
 			paint.setStyle(Paint.Style.FILL);
-			head = Tr.t("on the map: ", "pe hartă: ") + deg(lo) + " … " + deg(hi);
-			ticks = new String[] { deg(-20), deg(-10), deg(0), deg(10), deg(20), deg(30) };
-			tickAt = new float[] { 0, 0.2f, 0.4f, 0.6f, 0.8f, 1 };
-		} else {
-			int[] cols;
-			if (layer == L_RAIN) {
-				cols = new int[R_COL.length];
-				for (int i = 0; i < cols.length; i++) cols[i] = 0xFF000000 | R_COL[i];
-				head = hr ? Tr.t("mm in that hour", "mm în ora aceea") : Tr.t("mm per hour, now and in the next 2 hours", "mm pe oră, acum și în următoarele 2 ore");
-				ticks = new String[] { "0,1", "1", "3", "8", "15+" };
-				tickAt = new float[] { 0, 0.25f, 0.5f, 0.75f, 1 };
-			} else {
-				cols = new int[] { 0x206E737D, 0xFF6E737D };
-				head = Tr.t("sky covered", "cer acoperit");
-				ticks = new String[] { "0%", "50%", "100%" };
-				tickAt = new float[] { 0, 0.5f, 1 };
-			}
-			paint.setShader(new android.graphics.LinearGradient(bx, 0, bx + lw, 0, cols, null, android.graphics.Shader.TileMode.CLAMP));
-			c.drawRoundRect(new RectF(bx, by, bx + lw, by + bh), bh / 2, bh / 2, paint);
-			paint.setShader(null);
 		}
+		String on = Tr.t("on the map: ", "pe hartă: ");
+		if (lo > hi) head = "";
+		else if (layer == L_TEMP) head = on + deg(lo) + (Math.round(lo) == Math.round(hi) ? "" : " … " + deg(hi));
+		else if (layer == L_CLOUD) head = on + Math.round(lo) + "%" + (Math.round(lo) == Math.round(hi) ? "" : " … " + Math.round(hi) + "%");
+		else head = hi < 0.1f ? on + Tr.t("no rain", "fără ploaie") : on + mm(Math.max(0, lo)) + " … " + mm(hi) + " " + Tr.t("mm/h", "mm/oră");
 		paint.setColor(ink);
 		paint.setFakeBoldText(false);
 		float hw = paint.measureText(head);
@@ -1479,6 +1481,20 @@ final class MapView extends View {
 			float x = bx + tickAt[i] * lw, tw2 = paint.measureText(ticks[i]);
 			c.drawText(ticks[i], x - tw2 / 2, by + bh + 15 * dp, paint);
 		}
+	}
+
+	/** v2.240: where value V of the layer shown stands on the legend's bar, 0..1. */
+	private float barAt(float v) {
+		if (layer == L_TEMP) return Math.max(0, Math.min(1, (v + 20) / 50f));
+		if (layer == L_CLOUD) return Math.max(0, Math.min(1, v / 100f));
+		float[] at = { 0.1f, 1, 3, 8, 15 };
+		if (v <= at[0]) return 0;
+		for (int i = 1; i < at.length; i++) if (v <= at[i]) return (i - 1 + (v - at[i - 1]) / (at[i] - at[i - 1])) / 4f;
+		return 1;
+	}
+
+	private static String mm(float v) {
+		return v < 10 ? String.format(java.util.Locale.ROOT, "%.1f", v).replace('.', ',') : String.valueOf(Math.round(v));
 	}
 
 	/** A temperature in °C or °F, with its sign. */

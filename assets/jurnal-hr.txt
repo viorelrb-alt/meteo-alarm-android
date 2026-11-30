@@ -1,22 +1,26 @@
-Trenutačna verzija: v.2.231 · 25.11.2026
+Trenutačna verzija: v.2.240 · 30.11.2026
 AŽURIRANJA
 - Kutija Nova verzija: kratka kutija na vrhu ⚙︎ kad postoji nova verzija; dodir na nju pokreće preuzimanje.
+- Provjeri ažuriranja, ili okvir na vrhu ⚙︎ kad je pronađena nova verzija. Preuzmi: telefon je preuzima u Preuzimanja, a aplikacija je provjerava; Instaliraj otvara Preuzimanja, gdje dodirnete datoteku. Preskoči ovu verziju: više se ne najavljuje. Aplikacija provjerava preuzetu datoteku: ova aplikacija, novija verzija, isti potpis; inače je briše. Na Samsungu podsjeća da isključite Auto Blocker; Sigurnost otvara njegovu stranicu.
 GLAVNI ZASLON
+- Biometeo: u okviru tlaka napomena kad se tlak brzo mijenja (3 hPa ili više) ili je sutra 8° hladnije ili toplije; samo okvirno.
 - Donji gumbi: njihova imena pri otvaranju zaslona 3 sekunde stoje ispod njih, zatim samo gumbi; povuci kapsulu prema gore da ih opet vidiš. Uključeni gumb izgleda pritisnuto, s prstenom.
 - Glavni zasloni: kartice ispod naziva (položeno dolje): mjesto i jedna po parceli; dodir ili povlačenje u stranu mijenja zaslon, + otvara okvir nove parcele. Kad ne stanu svi, red se svake 3 sekunde pomakne za jedan; prst na njemu ga nakratko zaustavi.
 - Gumb Mjesta: okrugli gumb s ikonom kućica (uspravno desno od naziva, položeno na gornjoj traci, prije njezina kuta) otvara popis mjesta.
 - Gumb „ažurirano”: lebdi iznad stranice, desno: uspravno ispod upozorenja (bez njih ispod reda mjesta), položeno ispod sata. Tijekom ažuriranja strelica se vrti, i kao mali krug; zatim se 4 sekunde vidi vrijeme i sklopi se u ⟳. Dodir ažurira.
 - Gumb „Potres”: Lebdi lijevo, u retku gumba „ažurirano”: samo na dan s potresom u tvojoj zemlji ili s potresom iz druge zemlje koji se vjerojatno osjetio u tvom mjestu; nestaje na kraju dana. Prikazuje svoj naziv i podrhtava dok „ažurirano” prikazuje vrijeme, zatim ostaje okrugao. Dodir otvara ⚙︎ › Potresi.
+- Najbolji sati vani: U oblačiću grafikona oborina: dva dnevna sata s najmanje kiše i vjetra i najblažom temperaturom.
 - Nazivi gumba: okrugli gumb koji ostaje na zaslonu nakon dodira prikazuje svoj naziv u malom oblačiću oko 1,5 sekunde.
 - Podaci o potresu: dodir polja Potres otvara ih na glavnom zaslonu: karta, ispod nje zone osjeta i povijest vrijednosti; obojeni kvadrat ili karta otvara ih preko cijelog zaslona, kao potres iz ⚙︎ › Potresi. U Rumunjskoj, Francuskoj, Italiji, Nizozemskoj, Švicarskoj i Grčkoj službene vrijednosti najprije dolaze od nacionalnog instituta (INFP, BCSF, INGV, KNMI, SED, NOA), zatim od EMSC-a. U Rumunjskoj i potresi oko zemlje dobivaju vrijednost INFP-a (s infp.ro).
 - Svjetlina: pokazuje traku svjetline lijevo; dodir na ☀ na njezinu kraju vraća zaslonu automatsku svjetlinu (☀ postaje žut, poruka to potvrđuje).
 - Više mjesta: svako mjesto s popisa ima svoj glavni zaslon; povlačenje lijevo ili desno preko trenutačnog vremena prelazi na sljedeće, redoslijedom popisa.
-- Vremenska karta: na kraju glavnog zaslona (položeno na listu s okvirima): OpenStreetMap na razini ulice oko točnog mjesta mjesta ovog zaslona (GPS za prvo) ili, na zaslonu parcele, parcela s obrisom; sloj proziran. Karta stoji mirno; podaci: Open-Meteo. Oblaci, Temperature i Kiša, jedan po jedan; dodir uključenog ga isključuje. Kiša je siva i precrtana kad u blizini ne pada sada ni u sljedeća 2 sata. ▶ reproducira sate (6 prije i 6 poslije sada) jedan po jedan; dodir sata ga prikazuje.
+- Vremenska karta: na kraju glavnog zaslona (položeno na listu s okvirima): OpenStreetMap na razini ulice oko točnog mjesta mjesta ovog zaslona (GPS za prvo) ili, na zaslonu parcele, parcela s obrisom; sloj proziran. Karta stoji mirno; podaci: Open-Meteo. Oblaci, Temperature i Kiša (Snijeg kad pada snijeg), jedan po jedan; dodir na uključeni isključuje ga. Kiša je siva kad u blizini ne pada ni sada ni u sljedeća 2 sata; oznaka to kaže. Plava točka je telefon, s krugom njegove točnosti (i starošću, ako je starija od 10 minuta). Na pronađenom mjestu karta je centrirana na nju; okrugli gumb centrira je na vas ili natrag na mjesto. Vrijeme sloja i raspon na karti, uokviren na traci boja. ▶ reproducira sate (6 prije i 6 poslije sada) jedan po jedan; dodir sata ga prikazuje.
 MJESTA
 - Kartice mjesta: na tabletu i položeno široke su koliko njihov tekst i stoje u redovima i stupcima; uspravno na telefonu predug naziv dobiva manja slova; položeno pretraga zadržava uspravnu veličinu.
 - Popis mjesta: gumb Mjesta otvara popis u boji teme; Odaberi briše jedno ili više (posljednje ostaje), a znak ⌃⌄ zadržan i povučen gore ili dolje mijenja redoslijed; svako mjesto čuva svoje spremljeno vrijeme.
 - Pretraga na karti: povećalo otvara kartu s pretragom na dnu; dodir na mjesto ili na naziv naselja prikazuje njegovu temperaturu, Pojedinosti (sljedeće dane) i Dodaj. Karta je jednostavna i svijetla, s krupno ispisanim nazivima mjesta (i na karti parcela). Druga mjesta prikazuju se samo ako počinju kao upisani naziv (barem 6 slova ili 60% njega).
 OBAVIJESTI
+- Jutarnji sažetak: jednom ujutro (6–10) tiha obavijest s najvišom i najnižom temperaturom dana, kišom, najboljim satima vani i, kad se tlak ili temperatura brzo mijenjaju, biometeo napomenom (samo okvirno). Može se utišati u postavkama obavijesti telefona.
 - Nova verzija: s uključenim obavijestima aplikacija provjerava GitHub svaki dan 2 tjedna nakon ažuriranja, zatim jednom u 7 dana, i najavljuje novu verziju u Android obavijestima; dodir otvara Provjeri ažuriranja.
 - Potresi: provjeravaju se svakih 10 minuta, i noću s ugašenim zaslonom; revidirana magnituda ažurira obavijest, a dodir na nju otvara kartu.
 - Vlastiti kanali: vremenska upozorenja, kiša i snijeg, potresi, parcele i ažuriranja imaju svaki svoj kanal u postavkama telefona; možete isključiti jedan i zadržati ostale.
@@ -36,6 +40,7 @@ POSTAVKE
 - Jezik prikaza: u ⚙︎ engleski i jezik zemlje; Ostali jezici: ostali jezici zemlje, veliki jezici EU-a, rumunjski i jezik telefona (u SAD-u samo engleski i španjolski).
 - Mjesta: prva kartica u ⚙︎ (u načinu poljoprivrednika: Mjesta & Parcele, s parcelama u njoj). Jedan red s prikazanim mjestom; ▾ otvara ostala mjesta s glavnim zaslonom. Uklanjanje zvjezdice briše mjesto i njegov zaslon (dok ih ostaje 2 ili više; zadnje je sivo i ostaje). Redak Mjesta iznad otvara popis; na njegovoj karti Županija ▾ traži u jednoj županiji.
 - Napredne funkcije: kartica ispod Mjesta: Način poljoprivrednika i stranica Potresi.
+- Prije početka: pri prvom pokretanju i nakon ažuriranja, dok nešto nedostaje: Lokacija, Obavijesti i Rad u pozadini na jednoj stranici, svaki s Dopusti; Dopusti sve traži ih jedno za drugim.
 - Vodič: u kartici Upozorenja: kratki vodič o tome što pokazuje svaki dio zaslona. Uskoro (zasad sivo).
 - Pomoć: dugi tekstovi podijeljeni su na dijelove s vlastitim ikonama ili prikazuju 2 retka i Prikaži sve ▾; položeno u 2 stupca, a dodir gumba odjeljka dvaput zatreperi njegov obrub.
 - Prozor Postavke: ⚙︎ otvara postavke po odjeljcima; prekidač odmah uključuje ili isključuje funkciju. Zatvara se s X ili dodirom izvan. Položeno se otvara lijevo u 2 stupca, naslov u jednom redu: povuci traku na desnom rubu ulijevo za jedan stupac, udesno za dva; gumb pored X vraća 2 stupca. Prikaz je zadnji. Sustav & Podrška pokazuje nazive 3 sekunde, zatim samo gumbe; na telefonu položeno to je lebdeći okvir dolje koji se sklapa u ⋯ (ručka ga širi), na tabletu jedan red.
@@ -44,7 +49,9 @@ POSTAVKE
 - Zapisnik: veličina, retci i pogreške na kartici; Pogledaj zapisnik otvara retke (Sve, Pogreške, Danas, Jučer; dugi dodir kopira redak); Dijeli i Spremi na dnu zaslona. Ispravljene pogreške su na kraju zapisnika i ne broje se; problemi mreže su upozorenja.
 - Poboljšanja dizajna i ispravci prijavljenih pogrešaka.
 WIDGETI
+- Dodir widgeta: U postavkama widgeta: otvara aplikaciju, osvježava vrijeme ili otvara kompas.
 - Tema aplikacije: drži widget › Postavke, ili ⚙︎ › Widgeti: mjesto, pozadina, boje (prema vremenu, telefona, tema aplikacije ili tamne).
+- Ukras prema vremenu: na pozadini widgeta, prema trenutačnom vremenu: snijeg na rubu, ledenice, magla, inje, kiša, oluja, vjetar, vrućina ili sunce. Nepomičan, crta se pri svakom osvježavanju; prekidač u postavkama widgeta.
 
 Verzija 1.4 (v.1.400 – v.1.520)
 AŽURIRANJA

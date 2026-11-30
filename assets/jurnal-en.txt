@@ -1,5 +1,7 @@
-Current version: v.2.231 · 25.11.2026
+Current version: v.2.240 · 30.11.2026
 MAIN SCREEN
+- Best hours outside: in the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.
+- Biometeo: in the pressure box, a note when the pressure changes fast (3 hPa or more) or tomorrow is 8° colder or warmer; for guidance only.
 - Bottom buttons: their names show under them for 3 seconds when the screen opens, then only the buttons; pull the capsule up to see them again. The button that is on looks pressed, with a ring.
 - Brightness: shows the brightness bar on the left; a tap on ☀ at its end gives the screen back to the automatic brightness (☀ turns yellow, a notice confirms it).
 - Button names: a round button that stays on the screen when tapped shows its name in a small bubble for about 1.5 seconds.
@@ -7,12 +9,13 @@ MAIN SCREEN
 - Main screens: tabs under the name (in landscape at the bottom): the town and one per parcel; a tap or a sideways slide changes the screen, + opens a new parcel's box. When they do not all fit, the row moves on by one every 3 seconds; a finger on it stops it for a while.
 - More towns: each town in the list has its own main screen; a left or right swipe on the weather now goes to the next one, in the list's order.
 - Towns button: the round button with the houses icon (in portrait at the right of the name, in landscape on the top band, before its corner) opens the list of towns.
-- Weather map: at the end of the main screen (in landscape on the sheet with the boxes): OpenStreetMap at street level round the exact place of the screen's town (GPS for the first one) or, on a parcel's screen, the parcel with its outline; the layer see-through. The map stays still; data: Open-Meteo. Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours. ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.
+- Weather map: at the end of the main screen (in landscape on the sheet with the boxes): OpenStreetMap at street level round the exact place of the screen's town (GPS for the first one) or, on a parcel's screen, the parcel with its outline; the layer see-through. The map stays still; data: Open-Meteo. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so. The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town. The layer's time and the range on the map, framed on the colour bar. ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.
 - “Updated” button: floats over the page, at the right: in portrait under the warnings (without them under the towns' row), in landscape under the clock. While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.
 - “Earthquake” button: Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.
 NOTIFICATIONS
 - Channels of their own: weather warnings, rain and snow, earthquakes, parcels and updates each have their own channel in the phone's settings; you can turn one off and keep the others.
 - Earthquakes: checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice, and a tap on it opens the map.
+- Morning summary: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.
 - New version: with Notifications on, the app checks GitHub every day for 2 weeks after an update, then once in 7 days, and announces a new version in Android's notifications; a tap opens Check for updates.
 PARCELS
 - Bin: a deleted parcel goes to the bin with ↺ next to the GPS button (the red dot counts them) and is kept 15 days; the round button restores it (if a saved parcel has its name: a new name or replace it).
@@ -27,6 +30,7 @@ PARCELS
 - Weather layers: on the parcels' map the box under ＋ and − opens with Satellite, Map, Clouds, Temperatures (colours) and Rain (mm per hour), then folds to what you chose; one layer at a time, with its name, time and legend above the cards; Rain turns on only when it rains now or in the next 2 hours (instead of the radar).
 SETTINGS
 - Advanced functions: the card under Towns: Farmer mode and the Earthquakes page.
+- Before you start: at the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.
 - Display language: in ⚙︎ English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's (in the US only English and Spanish).
 - Earthquakes page: opens at once with the last lists saved on the phone and updates them in the background.
 - Export / Import: switches for what goes into the file (also the crops and growing data, parcel notifications, parcel bin, notifications, map, widgets, earthquake history, log); in Export and Import the towns and parcels are ticked one by one; the Aa button sets the text size.
@@ -41,10 +45,13 @@ TOWNS
 - Town cards: on a tablet and in landscape they are as wide as their text and stand in rows and columns; in portrait on a phone a name too long gets smaller letters; in landscape the search keeps its portrait size.
 - Towns list: the town button opens the list, in the theme's colour; Select deletes one or more (the last one stays), and the ⌃⌄ sign held and dragged up or down changes the order; each town keeps its saved weather.
 UPDATES
+- Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced. The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.
 - New version box: a short box at the top of ⚙︎ when a new version exists; a tap on it starts the download.
 - Design improvements and fixes for reported bugs.
 WIDGETS
+- Tap on the widget: in the widget's settings: opens the app, updates the weather or opens the compass.
 - The app's theme: hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).
+- Weather decoration: on the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.
 
 Version 1.4 (v.1.400 – v.1.520)
 FARMER MODE

@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Slojevi
 Legend	Legenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Oblaci, Temperature i Kiša, jedan po jedan; dodir uključenog ga isključuje. Kiša je siva i precrtana kad u blizini ne pada sada ni u sljedeća 2 sata.
-The layer's time and, for temperatures, the range on the map.	Vrijeme sloja i, za temperature, raspon na karti.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ reproducira sate (6 prije i 6 poslije sada) jedan po jedan; dodir sata ga prikazuje.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ otvara postavke po odjeljcima; prekidač odmah uključuje ili isključuje funkciju. Zatvara se s X ili dodirom izvan. Položeno se otvara lijevo u 2 stupca: povuci traku na desnom rubu ulijevo za jedan stupac, udesno za dva; gumb pokraj X vraća 2 stupca. Prikaz je na kraju. Sustav i podrška prikazuje imena 3 sekunde, zatim samo gumbe.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	U kartici obavijesti: kratak obilazak onoga što prikazuje svaki dio zaslona. Uskoro (zasad sivo).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (okvirno)
 Weather map: centred on your position; tap to centre on the town	Vremenska karta: centrirana na vaš položaj; dodirnite za centriranje na mjesto
 Weather map: centre on my position	Vremenska karta: centriraj na moj položaj
 , no snow near now	, sada nema snijega u blizini
+no rain	bez kiše
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Vrijeme sloja i raspon na karti, uokviren na traci boja.

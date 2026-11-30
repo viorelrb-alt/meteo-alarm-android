@@ -1,13 +1,16 @@
-Versiunea curentă: v.2.231 · 25.11.2026
+Versiunea curentă: v.2.240 · 30.11.2026
 ACTUALIZĂRI
 - Caseta Versiune nouă: sus în ⚙︎ apare o casetă scurtă când există o versiune nouă; atingerea ei pornește descărcarea.
+- Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată. Aplicația verifică fișierul descărcat: aceeași aplicație, versiune mai nouă, aceeași semnătură; altfel îl șterge. Pe Samsung amintește să oprești Auto Blocker; Securitate îi deschide pagina.
 ECRAN PRINCIPAL
+- Biometeo: în caseta presiunii, o notă când presiunea se schimbă repede (3 hPa sau mai mult) ori mâine e cu 8° mai frig sau mai cald; orientativ.
 - Butoanele de jos: numele lor apar dedesubt 3 secunde la deschiderea ecranului, apoi rămân doar butoanele; tragi capsula în sus ca să le vezi din nou. Butonul pornit pare apăsat, cu un inel.
 - Butonul Localități: butonul rotund cu iconul cu case (în portret în dreapta numelui, în peisaj pe banda de sus, înainte de colț) deschide lista localităților.
 - Butonul „actualizat”: plutește peste pagină, la dreapta: în portret sub avertizări (fără ele sub rândul localităților), în peisaj sub ceas. În timpul actualizării săgeata se rotește, și când e doar un cerc; apoi ora apare 4 secunde și se strânge în ⟳. Atingerea actualizează.
 - Butonul „Cutremur”: Plutește în stânga, pe rândul butonului „actualizat”: doar în ziua cu un cutremur în țara ta sau unul din altă țară resimțit probabil în localitatea ta; dispare la sfârșitul zilei. Își arată numele și tremură cât timp „actualizat” arată ora, apoi rămâne rotund. Atingerea deschide ⚙︎ › Cutremure.
+- Cele mai bune ore afară: în bula graficului de precipitații: cele două ore pe lumină cu cea mai puțină ploaie și vânt și temperatura cea mai plăcută.
 - Ecrane principale: tab-urile de sub nume (în peisaj, jos): localitatea și câte unul pentru fiecare parcelă; atingerea sau glisarea în lateral schimbă ecranul, + deschide caseta unei parcele noi. Când nu încap toate, rândul trece singur la următorul la 3 secunde; un deget pe el îl oprește puțin.
-- Hartă meteo: la sfârșitul ecranului principal (în peisaj pe foaia cu casetele): OpenStreetMap la nivel de stradă, pe locul exact al localității ecranului (GPS pentru prima) sau, pe ecranul unei parcele, parcela cu conturul ei; stratul transparent. Harta stă pe loc; date: Open-Meteo. Nori, Temperaturi și Ploi, câte unul; atingerea celui pornit îl oprește. Ploi e gri și tăiat când nu plouă în zonă acum și nici în următoarele 2 ore. ▶ redă orele (6 dinainte și 6 de după acum) una după alta; atingerea unei ore o arată.
+- Hartă meteo: la sfârșitul ecranului principal (în peisaj pe foaia cu casetele): OpenStreetMap la nivel de stradă, pe locul exact al localității ecranului (GPS pentru prima) sau, pe ecranul unei parcele, parcela cu conturul ei; stratul transparent. Harta stă pe loc; date: Open-Meteo. Nori, Temperaturi și Ploi (Zăpadă când ninge), câte unul; atingerea celui pornit îl oprește. Ploi e gri când nu plouă în zonă acum și nici în următoarele 2 ore; o etichetă spune asta. Punctul albastru e telefonul, cu cercul preciziei (și vechimea, dacă e mai veche de 10 minute). Pe localitatea găsită, harta e centrată pe el; butonul rotund o centrează pe tine sau înapoi pe localitate. Ora stratului și intervalul de pe hartă, încadrat pe bara de culori. ▶ redă orele (6 dinainte și 6 de după acum) una după alta; atingerea unei ore o arată.
 - Informații cutremur: atingerea casetei Cutremur le deschide în ecranul principal: harta, sub ea zonele resimțite și istoricul valorii; pătratul colorat sau harta le deschid pe tot ecranul, ca și un cutremur din ⚙︎ › Cutremure. În România, Franța, Italia, Olanda, Elveția și Grecia valorile oficiale vin întâi de la institutul țării (INFP, BCSF, INGV, KNMI, SED, NOA), apoi de la EMSC. În România, și cutremurele din jurul țării primesc valoarea INFP (de pe infp.ro).
 - Luminozitate: arată bara de luminozitate din stânga; atingerea ☀ de la capătul ei redă luminozitatea automată (☀ devine galben, un mesaj o confirmă).
 - Mai multe localități: fiecare localitate din listă are ecranul ei principal; glisarea stânga-dreapta pe vremea de acum trece la următoarea, în ordinea din listă.
@@ -19,6 +22,7 @@ LOCALITĂȚI
 NOTIFICĂRI
 - Canale separate: avertizări meteo, ploaie și ninsoare, cutremure, parcele și actualizări au fiecare canalul lor în setările telefonului; poți opri unul și le păstrezi pe celelalte.
 - Cutremure: verificate la 10 minute, și noaptea cu ecranul stins; o magnitudine revizuită actualizează notificarea, iar atingerea ei deschide harta.
+- Rezumat de dimineață: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă). Se poate opri din setările de notificări ale telefonului.
 - Versiune nouă: cu Notificări pornite, aplicația verifică pe GitHub zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile, și anunță o versiune nouă în notificările Android; atingerea deschide Verifică actualizări.
 PARCELE
 - Bule în Statistici: atingerea unei ore din fereastra de stropit, a unei zile din grafice sau a unui rând de sol deschide o bulă cu explicația; fereastra de stropit se mișcă singură.
@@ -42,8 +46,11 @@ SETĂRI
 - Pagina Cutremure: se deschide imediat cu ultimele liste salvate în telefon și le actualizează în fundal.
 - Teme: 6 teme cu fundalul, casetele și culoarea lor (Grafit, Bujor, Miere, Pădure, Ocean, Lavandă), fiecare luminoasă și întunecată; bulinele din ⚙︎ › Temă au culoarea temei.
 - Tutorial: în caseta Alerte: un tutorial scurt al fiecărei zone din ecrane. În curând (deocamdată gri).
+- Înainte să începi: la prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând.
 - Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 WIDGET-URI
+- Atingerea widget-ului: în setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola.
+- Decor după vreme: pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului.
 - Tema aplicației: ține apăsat pe widget › Setări sau ⚙︎ › Widget-uri: localitatea, fundalul, culorile (după vreme, ale telefonului, tema aplicației sau închis).
 
 Versiunea 1.4 (v.1.400 – v.1.520)

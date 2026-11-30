@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Rétegek
 Legend	Jelmagyarázat
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Felhők, Hőmérséklet és Eső, egyszerre egy; a bekapcsoltra koppintva kikapcsol. Az Eső szürke és áthúzott, ha a közelben nem esik most és a következő 2 órában sem.
-The layer's time and, for temperatures, the range on the map.	A réteg ideje és hőmérsékletnél a térképen látható tartomány.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	A ▶ egymás után lejátssza az órákat (6 a mostani előtt és 6 utána); egy órára koppintva megmutatja.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	A ⚙︎ szakaszokban nyitja meg a beállításokat; egy kapcsoló azonnal be- vagy kikapcsol egy funkciót. X-szel vagy kívülre koppintva zárul. Fekvőben balra, 2 oszlopban nyílik: a jobb szélén lévő sávot balra húzva egy oszlop lesz, jobbra húzva kettő; az X melletti gomb visszahozza a 2 oszlopot. A Megjelenítés a végén van. A Rendszer és támogatás 3 másodpercig mutatja a neveket, utána csak a gombokat.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Az értesítések kártyáján: rövid bemutató arról, mit mutat a képernyők egyes részei. Hamarosan (egyelőre szürke).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (tájékoztató)
 Weather map: centred on your position; tap to centre on the town	Időjárási térkép: a pozíciódra igazítva; koppints, hogy a településre igazítsa
 Weather map: centre on my position	Időjárási térkép: igazítás a pozíciómra
 , no snow near now	, most nincs hó a közelben
+no rain	nincs eső
+mm/h	mm/óra
+The layer's time and the range on the map, framed on the colour bar.	A réteg időpontja és a térképen látható tartomány, keretben a színsávon.

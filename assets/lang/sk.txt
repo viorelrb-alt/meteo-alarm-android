@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Vrstvy
 Legend	Legenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Oblaky, Teploty a Dážď, vždy jedna; ťuknutie na zapnutú ju vypne. Dážď je sivý a prečiarknutý, keď nablízku neprší teraz ani v najbližších 2 hodinách.
-The layer's time and, for temperatures, the range on the map.	Čas vrstvy a pri teplotách rozsah na mape.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ prehrá hodiny (6 pred a 6 po teraz) jednu po druhej; ťuknutie na hodinu ju ukáže.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ otvorí nastavenia v sekciách; prepínač funkciu hneď zapne alebo vypne. Zatvorí sa X alebo ťuknutím mimo. Na šírku sa otvorí vľavo v 2 stĺpcoch: potiahni lištu na pravom okraji doľava pre jeden stĺpec, doprava pre dva; tlačidlo vedľa X vráti 2 stĺpce. Zobrazenie je na konci. Systém a podpora ukáže názvy na 3 sekundy, potom len tlačidlá.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	V karte upozornení: krátka prehliadka toho, čo ukazuje každá časť obrazoviek. Čoskoro (zatiaľ sivé).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Biometeo (orientačne)
 Weather map: centred on your position; tap to centre on the town	Mapa počasia: vycentrovaná na vašu polohu; ťuknutím vycentrujete na miesto
 Weather map: centre on my position	Mapa počasia: vycentrovať na moju polohu
 , no snow near now	, teraz v okolí bez snehu
+no rain	bez dažďa
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Čas vrstvy a rozsah na mape, orámovaný na farebnom pruhu.

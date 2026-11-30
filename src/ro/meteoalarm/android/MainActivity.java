@@ -957,9 +957,19 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		boolean onMe = me != null && pp == null && wxOnMe();
 		wx.set(w, h, r, pp != null ? pp.lat : s.city.lat, pp != null ? pp.lon : s.city.lon, poly, s.dark, Region.imperial(this, s.city), s.wxLayer, me, onMe);
 		wx.snow(s.wxSnow());
-		if (me != null) Log.i(this, "ECRAN", "harta meteo: punct GPS " + String.format(java.util.Locale.US, "%.5f, %.5f", me.getLatitude(), me.getLongitude())
+		// v2.240 (Viorel's log 30.11): written only when the dot moved ~50 m or the centring changed, not at every redraw.
+		String how = onMe ? "me" : pp != null ? "p" + pp.id : s.city.name;
+		if (me != null && (!how.equals(wxLogHow) || Math.abs(me.getLatitude() - wxLogLa) > 4.5e-4 || Math.abs(me.getLongitude() - wxLogLo) > 6e-4)) {
+			wxLogHow = how;
+			wxLogLa = me.getLatitude();
+			wxLogLo = me.getLongitude();
+			Log.i(this, "ECRAN", "harta meteo: punct GPS " + String.format(java.util.Locale.US, "%.5f, %.5f", me.getLatitude(), me.getLongitude())
 				+ (onMe ? ", harta centrată pe el" : ", harta centrată pe " + (pp != null ? "parcelă" : s.city.name)));
+		}
 	}
+
+	private String wxLogHow = "";
+	private double wxLogLa, wxLogLo;
 
 	/**
 	 * v2.240 (Viorel 2026-11-30, inventar §4): the map is centred on the phone on the screen of the
@@ -4966,7 +4976,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				new String[] { Tr.t("Layers", "Straturi"), Tr.t("Your position", "Poziția ta"), Tr.t("Legend", "Legenda"), Tr.t("Hours", "Orele") },
 				new String[] { Tr.t("Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.", "Nori, Temperaturi și Ploi (Zăpadă când ninge), câte unul; atingerea celui pornit îl oprește. Ploi e gri când nu plouă în zonă acum și nici în următoarele 2 ore; o etichetă spune asta."),
 						Tr.t("The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.", "Punctul albastru e telefonul, cu cercul preciziei (și vechimea, dacă e mai veche de 10 minute). Pe localitatea găsită, harta e centrată pe el; butonul rotund o centrează pe tine sau înapoi pe localitate."),
-						Tr.t("The layer's time and, for temperatures, the range on the map.", "Ora stratului și, la temperaturi, intervalul de pe hartă."),
+						Tr.t("The layer's time and the range on the map, framed on the colour bar.", "Ora stratului și intervalul de pe hartă, încadrat pe bara de culori."),
 						Tr.t("▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.", "▶ redă orele (6 dinainte și 6 de după acum) una după alta; atingerea unei ore o arată.") });
 		help.entry(mini("map"), Tr.t("The map", "Harta"), Tr.t("Towns and earthquakes: a plain light map (Esri) with the towns' names written big; parcels: OpenStreetMap with all the details and the names written big too; the weather map of the main screen: OpenStreetMap at street level, without the big names. The big names: Romania's localities only. Move it with one finger, zoom with two; it needs internet.",
 				"Localități și cutremure: o hartă simplă și luminoasă (Esri) cu numele localităților scrise mare; parcele: OpenStreetMap cu toate detaliile și numele scrise tot mare; harta meteo din ecranul principal: OpenStreetMap la nivel de stradă, fără numele mari. Numele mari: doar localitățile din România. O muți cu un deget, o mărești cu două; are nevoie de internet."));

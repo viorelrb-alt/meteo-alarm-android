@@ -1727,7 +1727,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Слојеви
 Legend	Легенда
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Облаци, Температуре и Киша, један по један; додир укљученог га искључује. Киша је сива и прецртана кад у близини не пада сада ни у наредна 2 сата.
-The layer's time and, for temperatures, the range on the map.	Време слоја и, за температуре, опсег на мапи.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ пушта сате (6 пре и 6 после сада) један по један; додир сата га приказује.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ отвара подешавања по одељцима; прекидач одмах укључује или искључује функцију. Затвара се са X или додиром ван. Положено се отвара лево у 2 колоне: повуци траку на десној ивици улево за једну колону, удесно за две; тастер поред X враћа 2 колоне. Приказ је на крају. Систем и подршка приказује имена 3 секунде, затим само тастере.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	У картици обавештења: кратак обилазак онога што приказује сваки део екрана. Ускоро (засад сиво).
@@ -1867,3 +1866,6 @@ Biometeo (for guidance)	Биометео (оквирно)
 Weather map: centred on your position; tap to centre on the town	Временска мапа: центрирана на ваш положај; додирните да центрирате на место
 Weather map: centre on my position	Временска мапа: центрирај на мој положај
 , no snow near now	, сада нема снега у близини
+no rain	без кише
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Време слоја и опсег на карти, уоквирен на траци боја.

@@ -1727,7 +1727,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Katmanlar
 Legend	Gösterge
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Bulutlar, Sıcaklıklar ve Yağmur, tek tek; açık olana dokunmak onu kapatır. Yakında şimdi ve sonraki 2 saatte yağmur yoksa Yağmur gri ve üstü çizilidir.
-The layer's time and, for temperatures, the range on the map.	Katmanın saati ve sıcaklıklarda haritadaki aralık.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ saatleri (şimdiden 6 önce ve 6 sonra) tek tek oynatır; bir saate dokunmak onu gösterir.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ ayarları bölümler hâlinde açar; bir anahtar bir işlevi hemen açar veya kapatır. X ile ya da dışına dokunarak kapanır. Yatayda solda 2 sütun hâlinde açılır: sağ kenardaki çubuğu tek sütun için sola, iki sütun için sağa sürükleyin; X'in yanındaki düğme 2 sütunu geri getirir. Görünüm en sondadır. Sistem ve Destek adlarını 3 saniye gösterir, sonra yalnızca düğmeleri.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Bildirimler kartında: ekranların her bölümünün ne gösterdiğine dair kısa bir tur. Yakında (şimdilik gri).
@@ -1867,3 +1866,6 @@ Biometeo (for guidance)	Biyometeoroloji (bilgi amaçlı)
 Weather map: centred on your position; tap to centre on the town	Hava haritası: konumunuza ortalandı; yerleşime ortalamak için dokunun
 Weather map: centre on my position	Hava haritası: konumuma ortala
 , no snow near now	, şu an yakında kar yok
+no rain	yağmur yok
+mm/h	mm/sa
+The layer's time and the range on the map, framed on the colour bar.	Katmanın saati ve haritadaki aralık, renk çubuğunda çerçeveli.

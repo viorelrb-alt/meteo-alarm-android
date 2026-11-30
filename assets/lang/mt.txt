@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Saffi
 Legend	Leġġenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Sħab, Temperaturi u Xita, wieħed kull darba; tektika fuq dak mixgħul titfih. Xita tkun griża u maqtugħa meta ma tkunx qed tagħmel xita fil-qrib issa u lanqas fis-sagħtejn li ġejjin.
-The layer's time and, for temperatures, the range on the map.	Il-ħin tas-saff u, għat-temperaturi, il-medda fuq il-mappa.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ iddoqq is-sigħat (6 qabel u 6 wara issa) waħda waħda; tektika fuq siegħa turiha.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ jiftaħ is-settings f'taqsimiet; swiċċ jixgħel jew jitfi funzjoni mill-ewwel. Jingħalaq b'X jew b'tektika barra minnu. Mimdud jinfetaħ fuq ix-xellug f'2 kolonni: iġbed il-virga fuq it-tarf tal-lemin lejn ix-xellug għal kolonna waħda, lejn il-lemin għal tnejn; il-buttuna ħdejn X terġa' ġġib iż-2 kolonni. Wiri jinsab fl-aħħar. Sistema u Appoġġ juri l-ismijiet għal 3 sekondi, imbagħad il-buttuni biss.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Fil-karta tan-notifiki: tour qasir ta' dak li juri kull parti tal-iskrins. Dalwaqt (griż għalissa).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Bijometeo (indikattiv)
 Weather map: centred on your position; tap to centre on the town	Mappa tat-temp: iċċentrata fuq il-pożizzjoni tiegħek; tektek biex tiċċentra fuq il-lokalità
 Weather map: centre on my position	Mappa tat-temp: iċċentra fuq il-pożizzjoni tiegħi
 , no snow near now	, l-ebda borra fil-qrib issa
+no rain	l-ebda xita
+mm/h	mm/siegħa
+The layer's time and the range on the map, framed on the colour bar.	Il-ħin tas-saff u l-firxa fuq il-mappa, b'qafas fuq il-medda tal-kuluri.

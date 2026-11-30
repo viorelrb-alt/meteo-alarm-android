@@ -61,3 +61,4 @@ The blue dot is the phone, with the circle of its accuracy (and its age, if olde
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	In mm per hour, now and in the next 2 hours; gray when it does not rain on the map.
 Weather map: centred on your position; tap to centre on the town	Weather map: centered on your position; tap to center on the town
 Weather map: centre on my position	Weather map: center on my position
+The layer's time and the range on the map, framed on the colour bar.	The layer's time and the range on the map, framed on the color bar.

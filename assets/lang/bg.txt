@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Слоеве
 Legend	Легенда
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Облаци, Температури и Дъжд, по един; докосване на включения го изключва. Дъжд е сив и зачеркнат, когато наблизо не вали сега, нито в следващите 2 часа.
-The layer's time and, for temperatures, the range on the map.	Часът на слоя и, при температурите, диапазонът на картата.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ пуска часовете (6 преди и 6 след сега) един по един; докосване на час го показва.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ отваря настройките по раздели; превключвател веднага включва или изключва функция. Затваря се с X или докосване извън него. Хоризонтално се отваря вляво в 2 колони: плъзнете лентата на десния ръб наляво за една колона, надясно за две; бутонът до X връща 2-те колони. Изглед е накрая. Система и поддръжка показва имената 3 секунди, после само бутоните.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	В картата на известията: кратка обиколка на това, което показва всяка част от екраните. Скоро (засега сиво).
@@ -1933,3 +1932,6 @@ Biometeo (for guidance)	Биометео (ориентировъчно)
 Weather map: centred on your position; tap to centre on the town	Метеокарта: центрирана върху вашето местоположение; докоснете, за да центрирате върху мястото
 Weather map: centre on my position	Метеокарта: центрирай върху моето местоположение
 , no snow near now	, сега наблизо няма сняг
+no rain	без дъжд
+mm/h	мм/ч
+The layer's time and the range on the map, framed on the colour bar.	Часът на слоя и диапазонът на картата, отбелязан с рамка върху цветната лента.
