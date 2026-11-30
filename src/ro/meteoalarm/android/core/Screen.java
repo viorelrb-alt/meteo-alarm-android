@@ -4489,6 +4489,12 @@ public final class Screen {
 			out.add(new String[] { "V", Double.isNaN(pr) ? "–" : (unitF ? String.format(java.util.Locale.US, "%.2f inHg", pr * 0.0295300).replace('.', Tr.dot()) : Math.round(pr) + " hPa") + MEAN + pm });
 			out.add(new String[] { "t", Tr.t("Air pressure at sea level: under 1000 hPa low, 1000–1013 slightly low, 1013–1020 normal, over 1020 high.",
 					"Presiunea aerului la nivelul mării: sub 1000 hPa joasă, 1000–1013 ușor scăzută, 1013–1020 normală, peste 1020 ridicată.") });
+			// v2.240 (Nimbus idea 12.5): a careful biometeo note when the pressure or the temperature changes fast.
+			String bio = Outdoor.bio(w);
+			if (bio != null) {
+				out.add(new String[] { "h", Tr.t("Biometeo (for guidance)", "Biometeo (orientativ)") });
+				out.add(new String[] { "t", bio });
+			}
 		} else if (id.equals("wind")) {
 			double ws = w.wind;
 			String wm = ws < 2 ? Tr.t("Calm", "Calm") : ws < 12 ? Tr.t("Light wind", "Vânt slab") : ws < 29 ? Tr.t("Moderate wind", "Vânt moderat")

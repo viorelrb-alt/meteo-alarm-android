@@ -27,7 +27,7 @@ import ro.meteoalarm.android.core.Weather;
  */
 final class Notifier {
 	/** v2.152 (design audit): one channel per kind, so each can be turned off in the phone's settings. */
-	private static final String CH_WARN = "warnings", CH_WEATHER = "weather", CH_QUAKE = "quakes", CH_FARM = "farm", CH_APP = "app";
+	private static final String CH_WARN = "warnings", CH_WEATHER = "weather", CH_QUAKE = "quakes", CH_FARM = "farm", CH_APP = "app", CH_MORNING = "morning";
 	/** The single channel before v2.152 (deleted). */
 	private static final String OLD = "alerts";
 	/** v5.00 (Viorel): earthquake notices only within this distance of your place (km). */
@@ -79,6 +79,10 @@ final class Notifier {
 		make(nm, CH_FARM, Tr.t("Farmer mode: parcels", "Mod Fermier: parcele"), Tr.t("Rain, snow, wind, drought and information for your parcels.",
 				"Ploaie, ninsoare, vânt, secetă și informări pentru parcelele tale."));
 		make(nm, CH_APP, Tr.t("App updates", "Actualizări aplicație"), Tr.t("A new version of the app and the test notice.", "O versiune nouă a aplicației și notificarea de probă."));
+		// v2.240 (Nimbus idea 12.3): quiet, its own channel; off unless turned on in ⚙︎.
+		NotificationChannel mo = new NotificationChannel(CH_MORNING, Tr.t("Morning summary", "Rezumat de dimineață"), NotificationManager.IMPORTANCE_LOW);
+		mo.setDescription(Tr.t("Once a morning: today's weather, the best hours outside and the biometeo note.", "O dată dimineața: vremea de azi, cele mai bune ore afară și nota biometeo."));
+		nm.createNotificationChannel(mo);
 		// Only where the US part is shown (v2.30).
 		if (!Region.showUS(ctx)) return;
 		NotificationChannel ex = new NotificationChannel(CHANNEL_EXTREME, Tr.t("Tornado and extreme warnings", "Tornade și avertizări extreme"),
@@ -148,6 +152,7 @@ final class Notifier {
 					p.edit().putLong("nPrecipLast", now).apply();
 				}
 				tomorrow(ctx, c, w, p);
+				morning(ctx, c, w, p, T, clk12, imp);
 			}
 			// New warnings for the town.
 			{
@@ -260,6 +265,44 @@ final class Notifier {
 		String body = (snow ? Tr.t("Snow possible tomorrow", "Ninsoare posibilă mâine") : Tr.t("Rain possible tomorrow", "Ploaie posibilă mâine")) + " · " + pop + "%";
 		post(ctx, 1600, c.name + " | " + (snow ? Tr.t("Snow", "Ninsoare") : Tr.t("Rain", "Ploaie")), body, CH_WEATHER, false);
 		Log.i(ctx, "NOTIF", "mâine: " + body);
+	}
+
+	/** v2.240 (Nimbus idea 12.3): the morning summary is on (⚙︎ › Morning summary; off at first). */
+	static boolean morningOn(Context ctx) {
+		return prefs(ctx).getBoolean("morning", false);
+	}
+
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §12.3): between 6 and 10 in the morning, once a day, a quiet
+	 * notice with today's high and low, the weather, the rain, the best hours outside (12.2) and the
+	 * biometeo note (12.5).
+	 */
+	private static void morning(Context ctx, Cities.City c, Weather w, SharedPreferences p, Texts T, boolean clk12, boolean imp) {
+		if (!morningOn(ctx)) return;
+		Calendar now = Calendar.getInstance();
+		int h = now.get(Calendar.HOUR_OF_DAY);
+		if (h < 6 || h >= 10) return;
+		String today = ro.meteoalarm.android.core.Farm.date(now, 0);
+		if (today.equals(p.getString("nMorning", ""))) return;
+		p.edit().putString("nMorning", today).apply();
+		StringBuilder b = new StringBuilder();
+		if (!Double.isNaN(w.tmax) && !Double.isNaN(w.tmin)) {
+			long hi = Math.round(imp ? w.tmax * 9 / 5 + 32 : w.tmax), lo = Math.round(imp ? w.tmin * 9 / 5 + 32 : w.tmin);
+			b.append(T.hi).append(' ').append(hi).append("° · ").append(T.lo).append(' ').append(lo).append("°");
+		}
+		int i = w.dayDates.indexOf(today);
+		if (i >= 0) {
+			if (b.length() > 0) b.append(" · ");
+			b.append(T.describe(w.dayCodes.get(i), true)[1]);
+			int pop = w.dayPop.get(i);
+			if (pop >= Weather.RAIN_PROBABILITY) b.append(" · ").append(Weather.snowCode(w.dayCodes.get(i)) ? Tr.t("snow ", "ninsoare ") : Tr.t("rain ", "ploaie ")).append(pop).append('%');
+		}
+		String best = ro.meteoalarm.android.core.Outdoor.bestText(w, ro.meteoalarm.android.core.Outdoor.best(w), clk12, imp);
+		if (best != null) b.append("\n").append(Tr.t("Best hours outside: ", "Cele mai bune ore afară: ")).append(best);
+		String bio = ro.meteoalarm.android.core.Outdoor.bio(w);
+		if (bio != null) b.append("\n").append(Tr.t("Biometeo: ", "Biometeo: ")).append(bio);
+		post(ctx, 1700, c.name + " | " + Tr.t("Today", "Azi"), b.toString(), CH_MORNING, true);
+		Log.i(ctx, "NOTIF", "rezumat de dimineață: " + b.toString().replace('\n', ' '));
 	}
 
 	private static void info(Context ctx, Cities.City c, Weather w, List<Warnings.Warn> ws, boolean clk12, boolean imp) {
