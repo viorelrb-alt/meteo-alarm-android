@@ -122,6 +122,20 @@ public final class Preview {
 		public void image(String a, int sx, int sy, int sw, int sh, float x, float y, float w, float h, float al) {
 			try {
 				BufferedImage im = images.get(a);
+				if (im == null && a.startsWith("live:")) {
+					// v2.240: a stand-in for the weather map's picture: streets and the phone's dot
+					im = new BufferedImage(sw, sh, BufferedImage.TYPE_INT_ARGB);
+					java.awt.Graphics2D q = im.createGraphics();
+					q.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+					q.setColor(new java.awt.Color(0xEEF0E6)); q.fillRect(0, 0, sw, sh);
+					q.setColor(java.awt.Color.WHITE); q.setStroke(new java.awt.BasicStroke(14));
+					for (int k = -2; k < 6; k++) { q.drawLine(0, k * 120 + 40, sw, k * 120 + 160); q.drawLine(k * 140, 0, k * 140 + 90, sh); }
+					q.setColor(new java.awt.Color(0x283D7BF5, true)); q.fillOval(sw / 2 - 90, sh / 2 - 90, 180, 180);
+					q.setColor(new java.awt.Color(0x553D7BF5, true)); q.fillOval(sw / 2 - 28, sh / 2 - 28, 56, 56);
+					q.setColor(java.awt.Color.WHITE); q.fillOval(sw / 2 - 14, sh / 2 - 14, 28, 28);
+					q.setColor(new java.awt.Color(0x2F6BEA)); q.fillOval(sw / 2 - 10, sh / 2 - 10, 20, 20);
+					images.put(a, im);
+				}
 				if (im == null) {
 					im = ImageIO.read(png(a));
 					images.put(a, im);
@@ -401,6 +415,10 @@ public final class Preview {
 		if (opts.contains(" scroll1")) s.info.scroll = 231;
 		if (opts.contains(" scroll2")) s.info.scroll = 693;
 		if (opts.contains(" scroll3")) { s.info.scroll = 5000; s.grid.scroll = 5000; s.days.scroll = 5000; };
+		if (opts.contains(" wxmap")) {
+			s.wxPicW = 600; s.wxPicH = 560; s.wxMeKnown = true; s.wxOnMe = !opts.contains(" wxtown"); s.wxRain = false; s.wxLayer = 2;
+			for (String o : a) if (o.startsWith("wxs=")) s.pageS.scroll = Float.parseFloat(o.substring(4));
+		}
 		if (opts.contains(" cloudy")) { s.w.code = 3; s.w.isDay = true; }
 		if (opts.contains(" days2")) s.days.scroll = 5000;
 		if (opts.contains(" evening")) s.now.set(Calendar.HOUR_OF_DAY, 22);

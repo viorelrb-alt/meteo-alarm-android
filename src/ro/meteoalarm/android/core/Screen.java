@@ -766,29 +766,48 @@ public final class Screen {
 			ctext(false, 24, y + h / 2 - 14, x + wd / 2, wait, c.dim);
 		}
 		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
-		float cp = 28, chH = 84, pad = 7, gx = 28;
+		// v2.240 (Viorel, propunerea 03 / inventar §16.2): each button with its icon; Rain is no
+		// longer struck through: grey, with a small label under the bar that says why.
+		float cp = 28, chH = 84, pad = 7, gx = 22, isz = 34, igap = 8;
 		float[] ws = new float[3];
 		float tot = 2 * pad;
 		for (int k = 0; k < 3; k++) {
-			ws[k] = g.width(true, cp, nm[k]) + 2 * gx;
+			ws[k] = g.width(true, cp, nm[k]) + 2 * gx + isz + igap;
 			tot += ws[k];
 		}
 		float k0 = Math.min(1, (wd - 32) / tot);
 		float px = x + 16, py = y + 16;
+		int barBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
 		g.roundRect(px, py, tot * k0, chH, chH / 2, edge());
-		g.roundRect(px + 1.5f, py + 1.5f, tot * k0 - 3, chH - 3, chH / 2 - 1.5f, dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f));
+		g.roundRect(px + 1.5f, py + 1.5f, tot * k0 - 3, chH - 3, chH / 2 - 1.5f, barBg);
 		float cx = px + pad * k0;
+		boolean snowL = wxSnow();
 		for (int k = 0; k < 3; k++) {
 			float bw = ws[k] * k0;
 			boolean on = wxLayer == k + 1, off = k == 2 && !wxRain && !on;
 			if (on) g.roundRect(cx, py + pad, bw, chH - 2 * pad, (chH - 2 * pad) / 2, c.accent);
 			int col = on ? onAccent() : off ? c.dim : c.ink;
-			float tp = fit(true, cp, bw - 12, nm[k]), tw = g.width(true, tp, nm[k]);
-			ltext(true, tp, py + chH / 2 - tp * 0.56f, cx + (bw - tw) / 2, nm[k], col);
-			// Rain with no rain near: struck through (it turns on by itself when rain comes).
-			if (off) g.poly(new float[] { cx + (bw - tw) / 2 - 3, py + chH / 2 + 3, cx + (bw + tw) / 2 + 3, py + chH / 2 - 6, cx + (bw + tw) / 2 + 3, py + chH / 2 - 3, cx + (bw - tw) / 2 - 3, py + chH / 2 + 6 }, c.dim);
+			float is = isz * k0, tp = fit(true, cp, bw - 12 - is - igap * k0, nm[k]), tw = g.width(true, tp, nm[k]);
+			float ix = cx + (bw - (is + igap * k0 + tw)) / 2, iy = py + (chH - is) / 2;
+			if (k == 1) {
+				// a thermometer: stem and bulb
+				float sx = ix + is / 2;
+				g.roundRect(sx - is * 0.13f, iy + is * 0.04f, is * 0.26f, is * 0.66f, is * 0.13f, col);
+				g.roundRect(sx - is * 0.24f, iy + is * 0.52f, is * 0.48f, is * 0.48f, is * 0.24f, col);
+			} else g.icon("icons/" + (k == 0 ? "cloudy" : snowL ? "snow" : "rain") + ".png", ix, iy, is, is, col);
+			ltext(true, tp, py + chH / 2 - tp * 0.56f, ix + is + igap * k0, nm[k], col);
 			wxChip[k][0] = cx * hs; wxChip[k][1] = py * hs; wxChip[k][2] = bw * hs; wxChip[k][3] = chH * hs;
 			cx += bw;
+		}
+		// v2.240: why Rain / Snow cannot be turned on, in a small label under the bar.
+		if (!wxRain && wxLayer != 3 && wxPicW > 0) {
+			String why = snowL ? Tr.t("Snow: not snowing nearby", "Zăpadă: nu ninge în zonă") : Tr.t("Rain: not raining nearby", "Ploi: nu plouă în zonă");
+			float lt = 22, lh = 44, lw = Math.min(g.width(false, lt, why) + 32, wd - 32 - 84 - 30);
+			lt = fit(false, lt, lw - 32, why);
+			float ly = py + chH + 14 + (84 - lh) / 2;
+			g.roundRect(px, ly, lw, lh, lh / 2, edge());
+			g.roundRect(px + 1.5f, ly + 1.5f, lw - 3, lh - 3, lh / 2 - 1.5f, barBg);
+			ltext(false, lt, ly + lh / 2 - lt * 0.56f, px + 16, why, c.ink);
 		}
 		// v2.240 (inventar §4): the round "on me" button at the right, under the layer buttons, only
 		// when the phone's position is known; filled when the map is centred on the phone.
