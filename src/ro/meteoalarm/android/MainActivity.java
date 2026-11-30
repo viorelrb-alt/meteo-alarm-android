@@ -397,8 +397,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("Sensors: the app reads the battery state (night clock while charging), the phone's light sensor with ⚙︎ › Theme › Automatic (phone sensor), and the compass, which turns the wind arrow with the phone. What the phone does not have is turned off. Nothing leaves the phone.",
 						"Senzori: aplicația citește starea bateriei (ceasul de noapte la încărcare), senzorul de lumină al telefonului cu ⚙︎ › Temă › Automat (senzor telefon) și busola, care rotește săgeata vântului după telefon. Ce nu are telefonul se dezactivează. Nimic nu pleacă de pe telefon.") + "\n\n"
 				+ Tr.t("Updates: ", "Actualizări: ") + Updater.howTo(en) + " "
-				+ Tr.t("The app checks only when you tap Check for updates; Download opens the new version in the browser and you install it from the downloaded file.",
-						"Aplicația verifică doar când apeși Verifică actualizări; Descarcă deschide versiunea nouă în browser, iar tu o instalezi din fișierul descărcat.") + "\n\n"
+				+ Tr.t("The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.",
+						"Aplicația verifică doar când apeși Verifică actualizări; Descarcă aduce versiunea nouă în Descărcări, aplicația o verifică, iar tu o instalezi de acolo.") + "\n\n"
 				+ Updater.protectNote(en) + "\n\n" + Updater.autoBlocker();
 	}
 
@@ -1767,6 +1767,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		}
 		// Back from the phone's settings, where the user went to allow location or notifications.
 		backFromSettings();
+		if (firstAsks != null) firstAsks.refresh(); // v2.240: back from the settings or the battery question
 		quakesAfterUpdate();
 		// Just updated: what is new in this version, once (instead of the update check this time).
 		String cur = updater.installed();
@@ -1884,9 +1885,76 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/** The consents asked one after the other (location, then notifications). */
 	private boolean chain;
 
-	/** Asks what is still missing, in the bottom window (it closes when nothing is). */
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §6): at the first start and after an update, while
+	 * something is missing, the "Before you start" window with all the permissions on one page.
+	 */
+	private FirstAsks firstAsks;
+
+	private FirstAsks firstAsks() {
+		if (firstAsks == null) firstAsks = new FirstAsks(this, new FirstAsks.Host() {
+			public boolean missing(int row) {
+				if (row == FirstAsks.LOC) return !Locator.allowed(MainActivity.this);
+				if (row == FirstAsks.NOTIFY) return !Notifier.on(MainActivity.this) && !prefs.getBoolean("notifyUserOff", false);
+				return !batteryFree();
+			}
+
+			public boolean blocked(int row) {
+				if (row == FirstAsks.LOC) return prefs.getBoolean("locBlocked", false);
+				if (row == FirstAsks.NOTIFY) return prefs.getBoolean("notifyBlocked", false) || hasNotifyPermission() && !Notifier.allowed(MainActivity.this);
+				return false;
+			}
+
+			public void allow(int row) {
+				chain = false;
+				if (row == FirstAsks.LOC) {
+					if (prefs.getBoolean("locBlocked", false)) {
+						prefs.edit().putBoolean("locWant", true).apply();
+						openSettings(false);
+					} else {
+						Log.i(MainActivity.this, "ACORD", "localizare: cerere sistem");
+						requestPermissions(new String[] { Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION }, REQ_LOC);
+					}
+				} else if (row == FirstAsks.NOTIFY) askNotify();
+				else askBattery();
+			}
+
+			public void closed(boolean all) {
+				if (!Locator.allowed(MainActivity.this)) setAutoLoc(false);
+			}
+		});
+		return firstAsks;
+	}
+
+	/** v2.240: the phone does not hold the app back to save the battery (Android 6+). */
+	private boolean batteryFree() {
+		if (Build.VERSION.SDK_INT < 23) return true;
+		android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE);
+		return pm == null || pm.isIgnoringBatteryOptimizations(getPackageName());
+	}
+
+	/** v2.240: the phone's question to let the app run in the background (else its battery settings). */
+	private void askBattery() {
+		Log.i(this, "ACORD", "rulare în fundal: cerere sistem");
+		try {
+			startActivity(new Intent(android.provider.Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, android.net.Uri.parse("package:" + getPackageName())));
+		} catch (Exception e) {
+			try {
+				startActivity(new Intent(android.provider.Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+			} catch (Exception e2) {
+				Log.e(this, "ACORD", "setările bateriei nu s-au deschis", e2);
+			}
+		}
+	}
+
+	/** Asks what is still missing (v2.240: in the "Before you start" window). */
 	private void consents() {
 		prefs.edit().putString("consentVer", updater.installed()).apply();
+		if (firstAsks().anyMissing()) {
+			sheet.hide();
+			firstAsks().show(s.dark);
+			return;
+		}
 		chain = true;
 		if (!Locator.allowed(this)) {
 			explainLocation();
@@ -2041,6 +2109,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
+		if (firstAsks != null && firstAsks.isOpen()) {
+			// v2.240: the answer inside "Before you start": remember a final refusal, then the rows again.
+			permResult(code);
+			firstAsks.refresh();
+			return;
+		}
+		permResult(code);
+	}
+
+	private void permResult(int code) {
 		if (code == REQ_NOTIFY) {
 			if (hasNotifyPermission()) {
 				askNotify();
@@ -5006,6 +5084,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp."));
 		help.entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its data and what's new.", "Despre aplicație, datele ei și ce e nou."));
 		help.section(Tr.t("Updates", "Actualizări"));
+		help.entry(mini("check"), Tr.t("Before you start", "Înainte să începi"), Tr.t("At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.",
+				"La prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând."));
 		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată."));
 		help.entry(mini("shield"), Tr.t("Samsung: Auto Blocker", "Samsung: Auto Blocker"), Updater.autoBlocker());
 		// v2.240 (inventar §13): the app installs nothing itself since v5.31; the text said otherwise.
