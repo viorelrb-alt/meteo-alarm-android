@@ -1,4 +1,4 @@
-Trenutačna verzija: v.2.240 · 30.11.2026
+Trenutačna verzija: v.2.241 · 30.11.2026
 AŽURIRANJA
 - Kutija Nova verzija: kratka kutija na vrhu ⚙︎ kad postoji nova verzija; dodir na nju pokreće preuzimanje.
 - Provjeri ažuriranja, ili okvir na vrhu ⚙︎ kad je pronađena nova verzija. Preuzmi: telefon je preuzima u Preuzimanja, a aplikacija je provjerava; Instaliraj otvara Preuzimanja, gdje dodirnete datoteku. Preskoči ovu verziju: više se ne najavljuje. Aplikacija provjerava preuzetu datoteku: ova aplikacija, novija verzija, isti potpis; inače je briše. Na Samsungu podsjeća da isključite Auto Blocker; Sigurnost otvara njegovu stranicu.

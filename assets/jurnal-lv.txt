@@ -1,4 +1,4 @@
-Pašreizējā versija: v.2.240 · 30.11.2026
+Pašreizējā versija: v.2.241 · 30.11.2026
 ATJAUNINĀJUMI
 - Lodziņš Jauna versija: īss lodziņš ⚙︎ augšā, kad ir jauna versija; pieskāriens tam sāk lejupielādi.
 - Pārbaudīt atjauninājumus vai lodziņš ⚙︎ augšā, kad atrasta jauna versija. Lejupielādēt: tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda; Instalēt atver Lejupielādes, kur pieskaraties failam. Izlaist šo versiju: par to vairs neziņo. Lietotne pārbauda lejupielādēto failu: šī lietotne, jaunāka versija, tas pats paraksts; citādi to izdzēš. Samsung tālrunī atgādina izslēgt Auto Blocker; Drošība atver tā lapu.

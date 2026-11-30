@@ -1,4 +1,4 @@
-Versiunea curentă: v.2.240 · 30.11.2026
+Versiunea curentă: v.2.241 · 30.11.2026
 ACTUALIZĂRI
 - Caseta Versiune nouă: sus în ⚙︎ apare o casetă scurtă când există o versiune nouă; atingerea ei pornește descărcarea.
 - Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată. Aplicația verifică fișierul descărcat: aceeași aplicație, versiune mai nouă, aceeași semnătură; altfel îl șterge. Pe Samsung amintește să oprești Auto Blocker; Securitate îi deschide pagina.

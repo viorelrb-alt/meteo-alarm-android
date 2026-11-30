@@ -1,4 +1,4 @@
-Versione attuale: v.2.240 · 30.11.2026
+Versione attuale: v.2.241 · 30.11.2026
 AGGIORNAMENTI
 - Cerca aggiornamenti, oppure il riquadro in cima a ⚙︎ quando è stata trovata una nuova versione. Scarica: il telefono la scarica in Download e l'app la verifica; Installa apre Download, dove tocchi il file. Salta questa versione: non viene più annunciata. L'app verifica il file scaricato: questa app, una versione più recente, la stessa firma; altrimenti lo elimina. Su Samsung ricorda di disattivare Auto Blocker; Sicurezza apre la sua pagina.
 - Riquadro Nuova versione: un breve riquadro in cima a ⚙︎ quando esiste una nuova versione; toccarlo avvia il download.
