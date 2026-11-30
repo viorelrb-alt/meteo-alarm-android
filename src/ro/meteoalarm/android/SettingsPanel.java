@@ -790,6 +790,30 @@ final class SettingsPanel extends FrameLayout {
 		}
 	}
 
+	/** v2.260 (Viorel 30.11): the options of a hidden list, one wide button each, the chosen one filled. */
+	void choiceButtons(String[] names, int sel, final Choice pick) {
+		for (int j = 0; j < names.length; j++) {
+			final int k = j;
+			boolean on = j == sel;
+			TextView b = role("lang", text(getContext(), 15 * zk, on));
+			b.setText(names[j]);
+			b.setTextColor(on ? onAccent() : ink());
+			b.setGravity(Gravity.CENTER_VERTICAL);
+			b.setPadding(px(18), 0, px(12), 0);
+			b.setBackground(on ? Glass.pill(Theme.pastel(dark), 0, 22 * dp * zk, dp) : Glass.pill(Glass.disc(dark), Glass.edge(dark), 22 * dp * zk, dp));
+			b.setContentDescription(names[j]);
+			b.setOnClickListener(new OnClickListener() {
+				public void onClick(View v) {
+					pick.chose(k);
+				}
+			});
+			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(48 * zk));
+			rl.bottomMargin = px(10);
+			rl.leftMargin = rl.rightMargin = px(4);
+			card.addView(b, rl);
+		}
+	}
+
 	/** v5.53: a wide button (Other languages): MARKED in the theme's colour, its arrow down or (OPEN) up. */
 	void wideButton(String label, boolean marked, boolean open, final Runnable tap) {
 		LinearLayout b = new LinearLayout(getContext());

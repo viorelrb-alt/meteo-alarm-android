@@ -1,15 +1,17 @@
-Current version: v.2.250 · 30.11.2026
-» Help with search, updates from the app; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
+Current version: v.2.260 · 30.11.2026
+» Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
 @help HELP
 - One section at a time, with search; the find shows in the middle of the screen.
 @map WEATHER MAP
+- Parcels, search and earthquake maps: the GPS dot, ⌖ and ≡ layers; ▶ on the Parcels map.
 - The blue dot is your phone; the ⌖ button centres the map on you.
 - Snow instead of Rain when it snows; the colour bar marks the range on the map.
 @bell NOTIFICATIONS
 - Morning summary (6–10): high and low, the best hours outside, biometeo.
 - ⚙︎ › Notifications › Permissions opens the permissions page.
 @update UPDATES
-- Option: Update from the app, installs without Downloads.
+- Update mode ▾: From Downloads or From the app (with a Play Protect warning).
+- After a new download, the old APK goes to the bin.
 - The new version goes to Downloads and is checked before installing.
 - You can skip a version.
 @widget WIDGETS

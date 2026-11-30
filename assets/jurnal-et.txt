@@ -1,15 +1,17 @@
-Praegune versioon: v.2.250 · 30.11.2026
-» Abi otsinguga, uuendus rakendusest; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+Praegune versioon: v.2.260 · 30.11.2026
+» Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
 @help ABI
 - Üks jaotis korraga, otsinguga; leitu on ekraani keskel.
 @map ILMAKAART
+- Põldude, otsingu ja maavärina kaardid: GPS-punkt, ⌖ ja kihid ≡; ▶ põldude kaardil.
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
 - ⚙︎ › Teavitused › Load avab lubade lehe.
 @update UUENDUSED
-- Valik: Uuendus rakendusest, paigaldab ilma Allalaadimisteta.
+- Uuendusrežiim ▾: Allalaadimistest või Rakendusest (Play Protecti hoiatusega).
+- Pärast uut allalaadimist läheb vana APK prügikasti.
 - Uus versioon läheb Allalaadimistesse ja seda kontrollitakse enne paigaldamist.
 - Versiooni saab vahele jätta.
 @widget VIDINAD

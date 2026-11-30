@@ -1,15 +1,17 @@
-Jelenlegi verzió: v.2.250 · 30.11.2026
-» Súgó kereséssel, frissítés az alkalmazásból; a GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
+Jelenlegi verzió: v.2.260 · 30.11.2026
+» Választható frissítési mód, GPS és rétegek minden térképen, Súgó kereséssel; a GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
 @help SÚGÓ
 - Egyszerre egy szakasz, kereséssel; a találat a képernyő közepén látszik.
 @map IDŐJÁRÁSI TÉRKÉP
+- Parcellák, keresés és földrengés térképek: GPS-pont, ⌖ és rétegek ≡; ▶ a Parcellák térképen.
 - A kék pont a telefonod; a ⌖ gomb rád igazítja a térképet.
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
 @bell ÉRTESÍTÉSEK
 - Reggeli összefoglaló (6–10): max./min., a legjobb órák a szabadban, biometeo.
 - A ⚙︎ › Értesítések › Engedélyek megnyitja az engedélyek oldalát.
 @update FRISSÍTÉSEK
-- Opció: Frissítés az alkalmazásból, telepítés a Letöltések nélkül.
+- Frissítési mód ▾: A Letöltésekből vagy Az alkalmazásból (Play Protect figyelmeztetéssel).
+- Új letöltés után a régi APK a kukába kerül.
 - Az új verzió a Letöltésekbe kerül, és telepítés előtt ellenőrizzük.
 - Egy verziót kihagyhatsz.
 @widget WIDGETEK

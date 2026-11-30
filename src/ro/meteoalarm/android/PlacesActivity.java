@@ -190,16 +190,30 @@ public final class PlacesActivity extends Activity {
 	}
 
 	@Override
+	protected void onPause() {
+		super.onPause();
+		if (tools != null) tools.stop();
+	}
+
+	@Override
+	protected void onResume() {
+		super.onResume();
+		if (tools != null && "map".equals(mode)) tools.start();
+	}
+
+	@Override
 	public void onBackPressed() {
 		if (mode.equals("select") || mode.equals("sort")) {
 			ticked.clear();
 			mode = "list";
+			if (tools != null) tools.stop();
 			showList();
 			return;
 		}
 		if (mode.equals("map") && !list.isEmpty()) {
 			hideKeys();
 			mode = "list";
+			if (tools != null) tools.stop();
 			showList();
 			return;
 		}
@@ -248,6 +262,7 @@ public final class PlacesActivity extends Activity {
 				public void run() {
 					save();
 					mode = "list";
+					if (tools != null) tools.stop();
 					showList();
 				}
 			}));
@@ -356,6 +371,7 @@ public final class PlacesActivity extends Activity {
 		Log.i(this, "LOC", "șterse din listă: " + names);
 		save();
 		mode = "list";
+		if (tools != null) tools.stop();
 		showList();
 		toast(Tr.t("Deleted: ", "Șterse: ") + names);
 	}
@@ -813,6 +829,8 @@ public final class PlacesActivity extends Activity {
 		} else showList();
 	}
 	private EditText q;
+	/** v2.260: the map's GPS dot, ⌖ and ≡. */
+	private MapTools tools;
 	private LinearLayout results, card;
 	private Cities.City found;
 	private Fetcher.Result foundData;
@@ -829,7 +847,6 @@ public final class PlacesActivity extends Activity {
 		if (c != null) {
 			map.center(c.lat, c.lon);
 			map.setZoom(12); // v2.151 (Viorel): closer to the pin
-			map.setMe(c.lat, c.lon);
 		}
 		map.setOnMapTap(new MapView.MapTap() {
 			public void at(double la, double lo) {
@@ -857,30 +874,22 @@ public final class PlacesActivity extends Activity {
 		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.LEFT);
 		bl.setMargins(px(16), px(12), 0, 0);
 		root.addView(back, bl);
-		// v2.151 (Viorel): Map or Satellite, remembered.
-		final int sat = prefs.getInt("placesMapStyle", 0);
-		mapStyle(sat);
-		final LinearLayout seg = new LinearLayout(this);
-		seg.setBackground(round(Glass.alpha(page, 0.9f), px(24), edge));
-		seg.setPadding(px(3), px(3), px(3), px(3));
-		if (Build.VERSION.SDK_INT >= 21) seg.setElevation(px(4));
-		final TextView[] opt = { pillText(Tr.t("Map", "Hartă"), false), pillText(Tr.t("Satellite", "Satelit"), false) };
-		for (int k = 0; k < 2; k++) {
-			final int i = k;
-			opt[k].setMinHeight(px(42));
-			opt[k].setOnClickListener(new View.OnClickListener() {
-				public void onClick(View v) {
-					prefs.edit().putInt("placesMapStyle", i).apply();
-					mapStyle(i);
-					segPaint(opt, i);
-				}
-			});
-			seg.addView(opt[k]);
-		}
-		segPaint(opt, sat);
-		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.RIGHT);
+		// v2.260 (Viorel 30.11): as the weather map: the phone's blue dot, ⌖ (centre on me) and ≡ (the
+		// view, Map or Satellite, and the weather layers), at the top right.
+		if (tools != null) tools.stop();
+		tools = new MapTools(this, root, map, dark, "placesMap", "LOC");
+		tools.onStyle = new Runnable() {
+			public void run() {
+				mapStyle(map.style());
+			}
+		};
+		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		sl.setMargins(0, px(12), px(16), 0);
-		root.addView(seg, sl);
+		root.addView(tools.layersButton(px(12), px(16)), sl);
+		FrameLayout.LayoutParams ml = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
+		ml.setMargins(0, px(12 + 56), px(16), 0);
+		root.addView(tools.meButton(), ml);
+		tools.start();
 		// The search box at the bottom (reached with the thumb), the results and the place above it.
 		LinearLayout bottom = new LinearLayout(this);
 		bottom.setOrientation(LinearLayout.VERTICAL);
@@ -1372,6 +1381,7 @@ public final class PlacesActivity extends Activity {
 		Log.i(this, "LOC", "adăugată în listă: " + c.label() + " (ecranul " + list.size() + ")");
 		hideKeys();
 		mode = "list";
+		if (tools != null) tools.stop();
 		highlight = Tr.t("Added ", "Am adăugat ") + c.name + Tr.t(". Its screen is number ", ". Ecranul ei este al ") + list.size() + Tr.t(": swipe to it.", "-lea: glisează până la el.");
 		showList();
 	}

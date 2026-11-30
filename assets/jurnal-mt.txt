@@ -1,15 +1,17 @@
-Verżjoni attwali: v.2.250 · 30.11.2026
-» Għajnuna b'tfittxija, aġġornament mill-app; il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
+Verżjoni attwali: v.2.260 · 30.11.2026
+» Għażla tal-mod tal-aġġornament, GPS u saffi fuq il-mapep kollha, Għajnuna b'tfittxija; il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
 @help GĦAJNUNA
 - Taqsima waħda kull darba, b'tfittxija; dak li jinstab jidher f'nofs l-iskrin.
 @map MAPPA TAT-TEMP
+- Mapep tal-Parċelli, tfittxija u terremot: it-tikka GPS, ⌖ u saffi ≡; ▶ fuq il-mappa tal-Parċelli.
 - It-tikka l-blu hija t-telefown tiegħek; il-buttuna ⌖ tiċċentra l-mappa fuqek.
 - Borra minflok Xita meta tagħmel il-borra; il-medda tal-kuluri turi l-firxa fuq il-mappa.
 @bell NOTIFIKI
 - Sommarju ta' filgħodu (6–10): massimu/minimu, l-aqwa sigħat barra, bijometeo.
 - ⚙︎ › Notifiki › Permessi jiftaħ il-paġna tal-permessi.
 @update AĠĠORNAMENTI
-- Għażla: Aġġornament mill-app, tinstalla mingħajr Downloads.
+- Mod tal-aġġornament ▾: Mid-Downloads jew Mill-app (b'twissija ta' Play Protect).
+- Wara download ġdid, l-APK il-qadim imur fil-landa.
 - Il-verżjoni l-ġdida tmur f'Downloads u tiġi vverifikata qabel l-installazzjoni.
 - Tista' taqbeż verżjoni.
 @widget WIDGETS

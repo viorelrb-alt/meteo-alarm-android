@@ -29,6 +29,9 @@ jobs:
           NOTES=dist/notes-v$VER.md
           [ -f "$NOTES" ] || NOTES=/dev/null
           gh release create "$TAG" "$APK" --title "Meteo Alarm Android v$VER" --notes-file "$NOTES"
+          # v2.260: the variant with the install from the app, after the usual APK (older versions take the first .apk).
+          DIRECT=dist/MeteoAlarmAndroid-v$VER.direct.apk
+          if [ -f "$DIRECT" ]; then gh release upload "$TAG" "$DIRECT"; fi
       - name: Titles in the new numbering (vX.YZ becomes v1.(X-1)YZ; the tags stay)
         env:
           GH_TOKEN: ${{ github.token }}

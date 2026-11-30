@@ -1,15 +1,17 @@
-Versión actual: v.2.250 · 30.11.2026
-» Ayuda con búsqueda, actualización desde la app; tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
+Versión actual: v.2.260 · 30.11.2026
+» Modo de actualización a elegir, GPS y capas en todos los mapas, Ayuda con búsqueda; tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
 @help AYUDA
 - Una sección cada vez, con búsqueda; lo encontrado aparece en el centro de la pantalla.
 @map MAPA METEOROLÓGICO
+- Mapas de Parcelas, búsqueda y terremoto: el punto GPS, ⌖ y capas ≡; ▶ en el mapa de Parcelas.
 - El punto azul es tu teléfono; el botón ⌖ centra el mapa en ti.
 - Nieve en lugar de Lluvia cuando nieva; la barra de colores marca el intervalo del mapa.
 @bell NOTIFICACIONES
 - Resumen matinal (6–10): máx./mín., las mejores horas al aire libre, biometeo.
 - ⚙︎ › Notificaciones › Permisos abre la página de permisos.
 @update ACTUALIZACIONES
-- Opción: Actualizar desde la app, instala sin Descargas.
+- Modo de actualización ▾: Desde Descargas o Desde la app (con aviso de Play Protect).
+- Tras una descarga nueva, el APK antiguo va a la papelera.
 - La nueva versión va a Descargas y se comprueba antes de instalarla.
 - Puedes saltarte una versión.
 @widget WIDGETS

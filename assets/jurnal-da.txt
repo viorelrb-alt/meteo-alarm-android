@@ -1,15 +1,17 @@
-Nuværende version: v.2.250 · 30.11.2026
-» Hjælp med søgning, opdatering fra appen; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+Nuværende version: v.2.260 · 30.11.2026
+» Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
 @help HJÆLP
 - Én sektion ad gangen, med søgning; fundet vises midt på skærmen.
 @map VEJRKORT
+- Kortene Marker, søgning og jordskælv: GPS-prikken, ⌖ og lag ≡; ▶ på Marker-kortet.
 - Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.
 - Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
 @bell NOTIFIKATIONER
 - Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
 - ⚙︎ › Notifikationer › Tilladelser åbner siden med tilladelser.
 @update OPDATERINGER
-- Mulighed: Opdatering fra appen, installerer uden Overførsler.
+- Opdateringstilstand ▾: Fra Overførsler eller Fra appen (med advarsel fra Play Protect).
+- Efter en ny overførsel ryger den gamle APK i papirkurven.
 - Den nye version havner i Downloads og kontrolleres før installation.
 - Du kan springe en version over.
 @widget WIDGETS

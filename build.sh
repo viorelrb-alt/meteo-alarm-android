@@ -42,3 +42,15 @@ apksigner sign --ks "$KS" --ks-pass pass:android --key-pass pass:android \
 	--out "$OUT/MeteoAlarmAndroid-v$VER.apk" "$OUT/app.aligned.apk"
 apksigner verify --print-certs "$OUT/MeteoAlarmAndroid-v$VER.apk" | head -n 2
 ls -l "$OUT/MeteoAlarmAndroid-v$VER.apk"
+# v2.260 (Viorel 30.11): the second APK, MeteoAlarmAndroid-v<version>.direct.apk: the same app and
+# code with the permission to install apps (the option Update from the app). The usual APK has none,
+# so Google Play Protect does not report it as harmful.
+mkdir -p "$OUT/direct"
+sed 's#<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />#&\n    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />#' AndroidManifest.xml > "$OUT/direct/AndroidManifest.xml"
+grep -q REQUEST_INSTALL_PACKAGES "$OUT/direct/AndroidManifest.xml"
+aapt package -f -0 arsc -M "$OUT/direct/AndroidManifest.xml" -S res -A assets -I "$RES_JAR" -F "$OUT/direct/app.unsigned.apk"
+(cd "$OUT" && cp classes.dex direct/ && cd direct && aapt add -f app.unsigned.apk classes.dex >/dev/null)
+zipalign -f -p 4 "$OUT/direct/app.unsigned.apk" "$OUT/direct/app.aligned.apk"
+apksigner sign --ks "$KS" --ks-pass pass:android --key-pass pass:android \
+	--out "$OUT/MeteoAlarmAndroid-v$VER.direct.apk" "$OUT/direct/app.aligned.apk"
+ls -l "$OUT/MeteoAlarmAndroid-v$VER.direct.apk"

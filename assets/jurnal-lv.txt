@@ -1,15 +1,17 @@
-Pašreizējā versija: v.2.250 · 30.11.2026
-» Palīdzība ar meklēšanu, atjaunināšana no lietotnes; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+Pašreizējā versija: v.2.260 · 30.11.2026
+» Atjaunināšanas režīma izvēle, GPS un slāņi visās kartēs, Palīdzība ar meklēšanu; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
 @help PALĪDZĪBA
 - Pa vienai sadaļai, ar meklēšanu; atrastais redzams ekrāna vidū.
 @map LAIKAPSTĀKĻU KARTE
+- Parcelu, meklēšanas un zemestrīces kartes: GPS punkts, ⌖ un slāņi ≡; ▶ Parcelu kartē.
 - Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.
 - Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
 @bell PAZIŅOJUMI
 - Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.
 - ⚙︎ › Paziņojumi › Atļaujas atver atļauju lapu.
 @update ATJAUNINĀJUMI
-- Iespēja: Atjaunināšana no lietotnes, instalē bez Lejupielādēm.
+- Atjaunināšanas režīms ▾: No Lejupielādēm vai No lietotnes (ar Play Protect brīdinājumu).
+- Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
 - Jaunā versija nonāk Lejupielādēs un tiek pārbaudīta pirms instalēšanas.
 - Versiju var izlaist.
 @widget LOGRĪKI

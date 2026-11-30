@@ -427,6 +427,26 @@ final class QuakeCard {
 		barL.leftMargin = barL.rightMargin = (int) (12 * dp);
 		barL.topMargin = (int) (36 * dp);
 		root.addView(bar, barL);
+		// v2.260 (Viorel 30.11): as the weather map: the phone's blue dot, ⌖ and ≡ (view and weather layers).
+		final MapTools tools = new MapTools(ctx, root, mv, dark, "quakeMap", "CUTREMUR");
+		tools.onStyle = new Runnable() {
+			public void run() {
+				mv.setNight(dark && mv.style() == 0);
+			}
+		};
+		int bTop = (int) (112 * dp), bRight = (int) (12 * dp), bs = (int) (48 * dp);
+		FrameLayout.LayoutParams lyL = new FrameLayout.LayoutParams(bs, bs, Gravity.TOP | Gravity.RIGHT);
+		lyL.setMargins(0, bTop, bRight, 0);
+		root.addView(tools.layersButton(bTop, bRight), lyL);
+		FrameLayout.LayoutParams meL = new FrameLayout.LayoutParams(bs, bs, Gravity.TOP | Gravity.RIGHT);
+		meL.setMargins(0, bTop + (int) (56 * dp), bRight, 0);
+		root.addView(tools.meButton(), meL);
+		tools.start();
+		d.setOnDismissListener(new android.content.DialogInterface.OnDismissListener() {
+			public void onDismiss(android.content.DialogInterface x) {
+				tools.stop();
+			}
+		});
 		// At the bottom: the circles' legend and the value's history. v2.031 (Viorel): the sheet
 		// opens small, down to the history's box; dragging its handle up (or a tap) shows the legend
 		// too (scrolling when it is taller than the room), dragging it down makes it small again.
