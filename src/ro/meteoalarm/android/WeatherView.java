@@ -354,6 +354,7 @@ final class WeatherView extends View {
 		talkAfterDraw();
 		statsReport();
 		wxReport();
+		wxNames();
 		if (foot != null) foot.invalidate();
 		if (footFull != null) footFull.invalidate();
 		if (pull > 0) drawPull(c);
@@ -687,6 +688,19 @@ final class WeatherView extends View {
 
 	private int wxLastW, wxLastH;
 	private String wxKey = "";
+
+	private boolean wxSeen;
+
+	/** v2.270 (Viorel 30.11): the map's buttons show their names for 3 s each time the map comes on the screen. */
+	private void wxNames() {
+		float[] a = screen.wxArea;
+		boolean vis = scale > 0 && a[2] > 0 && screen.wxOn && a[1] < (getHeight() - oy) / scale && a[1] + a[3] > -oy / scale;
+		long now = System.currentTimeMillis();
+		if (vis && !wxSeen) screen.wxOpenAt = now;
+		wxSeen = vis;
+		long left = screen.wxOpenAt + 3000 - now;
+		if (vis && screen.wxOpenAt > 1 && left > 0) postInvalidateDelayed(left + 30);
+	}
 
 	/** v2.170: tells the activity the weather map's size in pixels when it changed. */
 	private void wxReport() {
@@ -1241,6 +1255,11 @@ final class WeatherView extends View {
 		}
 		if (onPage && screen.wxMeAt(x, y)) {
 			taps.onWxMe();
+			return true;
+		}
+		if (onPage && screen.wxMoreAt(x, y)) {
+			screen.wxOpenAt = screen.wxNamesOpen() ? 1 : System.currentTimeMillis();
+			invalidate();
 			return true;
 		}
 		int wk = onPage ? screen.wxChipAt(x, y) : -1;

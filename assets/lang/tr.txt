@@ -1901,3 +1901,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Uyarılar ve davranış › Güncelleme modu ▾: İndirilenler’den (başta) veya Uygulamadan. Uygulamadan: sonraki güncelleme uygulama yükleyebilen sürümdür; Play Protect onu zararlı olarak bildirir, “Yine de yükle”ye dokun. Sonra Yükle yüklemeyi kendisi başlatır; sen yalnızca onaylarsın. Yeni bir indirmeden sonra eski APK çöp kutusuna gider.
 Other maps	Diğer haritalar
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Parseller, arama ve deprem haritaları da mavi noktanı gösterir; ⌖ haritayı sana ortalar, ≡ Harita ya da Uydu ve bir hava katmanı seçer. Parseller’de, bir katman açıkken alttaki ▶ saatleri oynatır.
+Weather map: show only the buttons' icons	Hava haritası: yalnızca düğme simgeleri
+Weather map: show the buttons' names	Hava haritası: düğme adlarını göster
+Edit the towns: move, label, delete	Yerleşim yerlerini düzenle: taşı, etiket, sil
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	İşaretlemek için bir yerleşim yerine dokun. Sağdaki taşıma işaretini basılı tut ve yukarı ya da aşağı sürükle: listenin sırası ekranların sırasıdır.
+Label	Etiket
+Tick one town to give it a label.	Etiket vermek için tek bir yerleşim yeri işaretle.
+Tick the towns to delete.	Silinecek yerleşim yerlerini işaretle.
+Label for 	Etiket: 
+Your label	Etiketin
+Home	Ev
+Farm	Çiftlik
+Remove	Kaldır
+unavailable	kullanılamaz
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Düğmeler adlarını 3 saniye gösterir, sonra yalnızca simgelerini; ‹ onları daraltır, › adları yeniden gösterir.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Gösterge ve saatler haritanın altında tek sırada durur, yatayda dikeydeki kadar geniştir.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Yerleşim yerleri listesini açar; her birinin liste sırasına göre kendi ana ekranı vardır (ilki: widget'lar ve bildirimler). Büyüteç: arama ile harita (önce kendi ülken), Ayrıntılar ve Ekle. Bir yerleşim yerine uzun basmak veya üstteki taşıma işareti düzenlemeyi açar: yerleri işaretlersin, bir kartın taşıma işaretini yukarı ya da aşağı sürüklersin, Etiket (Ev, Çiftlik veya kendi adın) ve Sil (son yer asla).

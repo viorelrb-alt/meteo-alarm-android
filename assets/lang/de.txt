@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Warnungen & Verhalten › Update-Modus ▾: Aus Downloads (anfangs) oder Aus der App. Aus der App: Das nächste Update ist die Version, die Apps installieren darf; Play Protect meldet sie als schädlich, tippe auf „Trotzdem installieren“. Danach startet Installieren die Installation selbst; du bestätigst sie nur. Nach einem neuen Download kommt die alte APK in den Papierkorb.
 Other maps	Die anderen Karten
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Die Karten Parzellen, Suche und Erdbeben zeigen auch deinen blauen Punkt; ⌖ zentriert die Karte auf dich, ≡ wählt Karte oder Satellit und eine Wetterebene. Bei Parzellen spielt ▶ unten mit eingeschalteter Ebene die Stunden ab.
+Weather map: show only the buttons' icons	Wetterkarte: nur die Symbole der Tasten
+Weather map: show the buttons' names	Wetterkarte: die Namen der Tasten zeigen
+Edit the towns: move, label, delete	Orte bearbeiten: verschieben, Etikett, löschen
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tippe auf einen Ort, um ihn abzuhaken. Halte das Verschiebezeichen rechts und ziehe nach oben oder unten: die Reihenfolge der Liste ist die Reihenfolge der Bildschirme.
+Label	Etikett
+Tick one town to give it a label.	Hake einen einzigen Ort ab, um ihm ein Etikett zu geben.
+Tick the towns to delete.	Hake die zu löschenden Orte ab.
+Label for 	Etikett für 
+Your label	Dein Etikett
+Home	Zuhause
+Farm	Hof
+Remove	Entfernen
+unavailable	nicht verfügbar
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Die Tasten zeigen ihre Namen 3 Sekunden lang, dann nur die Symbole; ‹ klappt sie ein, › zeigt die Namen wieder.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legende und Stunden stehen in einer Reihe unten auf der Karte, im Querformat so breit wie im Hochformat.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öffnet die Liste der Orte; jeder hat seinen eigenen Hauptbildschirm, in der Reihenfolge der Liste (der erste: Widgets und Mitteilungen). Lupe: die Karte mit der Suche (zuerst dein Land), Details und Hinzufügen. Langes Drücken auf einen Ort oder das Verschiebezeichen oben öffnet die Bearbeitung: Orte abhaken, das Verschiebezeichen einer Karte nach oben oder unten ziehen, Etikett (Zuhause, Hof oder ein eigener Name) und Löschen (nie der letzte Ort).

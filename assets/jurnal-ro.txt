@@ -1,11 +1,13 @@
-Versiunea curentă: v.2.260 · 30.11.2026
-» Mod actualizare la alegere, GPS și straturi pe toate hărțile, Ajutor cu căutare; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+Versiunea curentă: v.2.270 · 30.11.2026
+» Etichete și mutare în Localități, Mod actualizare la alegere, GPS și straturi pe toate hărțile, Ajutor cu căutare; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
 @help AJUTOR
 - O secțiune odată, cu căutare; rezultatul apare în mijlocul ecranului.
 @map HARTĂ METEO
 - Hărțile Parcele, căutare și cutremur: punctul GPS, ⌖ și straturi ≡; ▶ pe harta Parcele.
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
+@city LOCALITĂȚI
+- Apăsare lungă: bifezi, muți cu semnul de mutare, Etichetă (Acasă, Fermă sau numele tău) și Șterge.
 @bell NOTIFICĂRI
 - Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.
 - ⚙︎ › Notificări › Permisiuni deschide pagina permisiunilor.

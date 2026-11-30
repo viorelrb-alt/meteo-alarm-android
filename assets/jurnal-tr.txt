@@ -1,11 +1,13 @@
-Geçerli sürüm: v.2.260 · 30.11.2026
-» Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+Geçerli sürüm: v.2.270 · 30.11.2026
+» Yerlerde etiketler ve taşıma, Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
 @help YARDIM
 - Her seferinde bir bölüm, aramalı; bulunan ekranın ortasında gösterilir.
 @map HAVA HARITASI
 - Parseller, arama ve deprem haritaları: GPS noktası, ⌖ ve katmanlar ≡; Parseller haritasında ▶.
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
+@city YERLER
+- Uzun basma: işaretle, taşıma işaretiyle taşı, Etiket (Ev, Çiftlik veya kendi adın) ve Sil.
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.
 - ⚙︎ › Bildirimler › İzinler, izinler sayfasını açar.

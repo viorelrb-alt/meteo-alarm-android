@@ -278,6 +278,8 @@ final class MapView extends View {
 	private float rightPad, bottomPad;
 	/** v2.242 (Viorel's mockup 2): the main screen's map: the legend stands above the hours' bar floating on the map. */
 	float legendLift;
+	/** v2.270 (Viorel 30.11): the compact legend's box (pixels): its left, width, height and distance from the map's bottom; width 0 = the usual legend. */
+	float legLeft, legW, legH, legBottom;
 
 	void setPads(float right, float bottom) {
 		rightPad = right;
@@ -1387,12 +1389,35 @@ final class MapView extends View {
 		if (hr) t = name + " " + hTimes[frame];
 		float[] tvals = hr ? hTemp[frame] : gTemp;
 		float lw = 230 * dp, bh = 7 * dp, cx = (w - rightPad) / 2f, bottom = h - Math.max(bottomPad, 22 * dp) - 8 * dp - legendLift;
+		// v2.270 (Viorel 30.11, machetele 01-04): a compact legend in its own box at the bottom left, next to the hours' bar.
+		boolean small = legW > 0;
+		float sl = 0, st = 0, sh = 0;
+		if (small) {
+			sl = legLeft;
+			sh = legH;
+			st = h - legBottom - sh;
+			lw = legW - 28 * dp;
+			cx = sl + legW / 2;
+			bottom = st + sh;
+			bh = 6 * dp;
+		}
 		int ink = dark ? 0xFFFAF9F5 : 0xFF1A1A1A;
 		if (gRainMax == null) {
-			paint.setTextSize(14 * dp);
+			paint.setTextSize((small ? 12 : 14) * dp);
 			paint.setFakeBoldText(true);
 			String wait = t + " · " + Tr.t("loading…", "se încarcă…");
 			float tw = paint.measureText(wait);
+			if (small) {
+				pill(c, new RectF(sl, st, sl + legW, st + sh));
+				paint.setColor(ink);
+				while (tw > legW - 20 * dp && paint.getTextSize() > 8 * dp) {
+					paint.setTextSize(paint.getTextSize() - dp);
+					tw = paint.measureText(wait);
+				}
+				c.drawText(wait, cx - tw / 2, st + sh / 2 + 4 * dp, paint);
+				paint.setFakeBoldText(false);
+				return;
+			}
 			pill(c, new RectF(cx - tw / 2 - 14 * dp, bottom - 32 * dp, cx + tw / 2 + 14 * dp, bottom));
 			paint.setColor(ink);
 			c.drawText(wait, cx - tw / 2, bottom - 11 * dp, paint);
@@ -1401,15 +1426,19 @@ final class MapView extends View {
 		}
 		// The legend: in the middle of the map's free part, above the cards (portrait) or the attribution.
 		float lh = 78 * dp, lt = bottom - lh, bx = cx - lw / 2;
-		pill(c, new RectF(bx - 12 * dp, lt, bx + lw + 12 * dp, bottom));
+		if (small) {
+			lh = sh;
+			lt = st;
+			pill(c, new RectF(sl, st, sl + legW, st + sh));
+		} else pill(c, new RectF(bx - 12 * dp, lt, bx + lw + 12 * dp, bottom));
 		paint.setTextSize(14 * dp);
 		paint.setFakeBoldText(true);
 		paint.setColor(ink);
 		float tw = paint.measureText(t);
-		c.drawText(t, cx - tw / 2, lt + 20 * dp, paint);
+		if (!small) c.drawText(t, cx - tw / 2, lt + 20 * dp, paint);
 		paint.setFakeBoldText(false);
-		float by = lt + 44 * dp;
-		paint.setTextSize(11 * dp);
+		float by = small ? lt + sh * 0.50f : lt + 44 * dp;
+		paint.setTextSize((small ? 10 : 11) * dp);
 		paint.setColor(dark ? 0xFFFAF9F5 : 0xFF1A1A1A);
 		String head;
 		String[] ticks;
@@ -1478,6 +1507,30 @@ final class MapView extends View {
 		else if (layer == L_CLOUD) head = on + Math.round(lo) + "%" + (Math.round(lo) == Math.round(hi) ? "" : " … " + Math.round(hi) + "%");
 		else head = hi < 0.1f ? on + Tr.t("no rain", "fără ploaie") : on + mm(Math.max(0, lo)) + " … " + mm(hi) + " " + Tr.t("mm/h", "mm/oră");
 		paint.setColor(ink);
+		if (small) {
+			// one line: the layer, its time and the values on the map; the bar; its first, middle and last marks
+			String range = lo > hi ? "" : layer == L_TEMP ? deg(lo) + (Math.round(lo) == Math.round(hi) ? "" : "…" + deg(hi))
+				: layer == L_CLOUD ? Math.round(lo) + "%" + (Math.round(lo) == Math.round(hi) ? "" : "…" + Math.round(hi) + "%")
+				: hi < 0.1f ? Tr.t("no rain", "fără ploaie") : mm(Math.max(0, lo)) + "…" + mm(hi) + " " + Tr.t("mm/h", "mm/oră");
+			String one = range.length() > 0 ? t + " · " + range : t;
+			paint.setFakeBoldText(true);
+			paint.setTextSize(12.5f * dp);
+			float ow = paint.measureText(one);
+			while (ow > legW - 20 * dp && paint.getTextSize() > 8 * dp) {
+				paint.setTextSize(paint.getTextSize() - 0.5f * dp);
+				ow = paint.measureText(one);
+			}
+			c.drawText(one, cx - ow / 2, lt + sh * 0.34f, paint);
+			paint.setFakeBoldText(false);
+			paint.setTextSize(10 * dp);
+			int[] pick = ticks.length >= 3 ? new int[] { 0, layer == L_TEMP ? 2 : ticks.length / 2, ticks.length - 1 } : new int[] { 0, ticks.length - 1 };
+			for (int i : pick) {
+				float x = bx + tickAt[i] * lw, tw2 = paint.measureText(ticks[i]);
+				float tx = i == 0 ? x - 2 * dp : i == ticks.length - 1 ? x - tw2 + 2 * dp : x - tw2 / 2;
+				c.drawText(ticks[i], tx, by + bh + 12 * dp, paint);
+			}
+			return;
+		}
 		paint.setFakeBoldText(false);
 		float hw = paint.measureText(head);
 		c.drawText(head, cx - hw / 2, lt + 36 * dp, paint);

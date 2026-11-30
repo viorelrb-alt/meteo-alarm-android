@@ -1,11 +1,13 @@
-Nuvarande version: v.2.260 · 30.11.2026
-» Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+Nuvarande version: v.2.270 · 30.11.2026
+» Etiketter och flytt i Orter, Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
 @help HJÄLP
 - En sektion i taget, med sökning; träffen visas mitt på skärmen.
 @map VÄDERKARTA
 - Kartorna Skiften, sökning och jordbävning: GPS-punkten, ⌖ och lager ≡; ▶ på Skiften-kartan.
 - Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.
 - Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
+@city ORTER
+- Långt tryck: bocka för, flytta med flyttecknet, Etikett (Hem, Gård eller ett eget namn) och Ta bort.
 @bell AVISERINGAR
 - Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
 - ⚙︎ › Aviseringar › Behörigheter öppnar sidan med behörigheter.

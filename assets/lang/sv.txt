@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Varningar och beteende › Uppdateringsläge ▾: Från Nedladdningar (först) eller Från appen. Från appen: nästa uppdatering är versionen som får installera appar; Play Protect rapporterar den som skadlig, tryck på ”Installera ändå”. Sedan startar Installera installationen själv; du bekräftar bara. Efter en ny nedladdning hamnar den gamla APK:n i papperskorgen.
 Other maps	De andra kartorna
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Kartorna Skiften, sökning och jordbävning visar också din blå punkt; ⌖ centrerar kartan på dig, ≡ väljer Karta eller Satellit och ett väderlager. På Skiften spelar ▶ längst ned upp timmarna när ett lager är på.
+Weather map: show only the buttons' icons	Väderkarta: bara knapparnas ikoner
+Weather map: show the buttons' names	Väderkarta: visa knapparnas namn
+Edit the towns: move, label, delete	Redigera orterna: flytta, etikett, ta bort
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tryck på en ort för att bocka för den. Håll flyttecknet till höger och dra uppåt eller nedåt: listans ordning är skärmarnas ordning.
+Label	Etikett
+Tick one town to give it a label.	Bocka för en ort för att ge den en etikett.
+Tick the towns to delete.	Bocka för orterna som ska tas bort.
+Label for 	Etikett för 
+Your label	Din etikett
+Home	Hem
+Farm	Gård
+Remove	Ta bort etikett
+unavailable	inte tillgänglig
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Knapparna visar sina namn i 3 sekunder, sedan bara ikonerna; ‹ fäller ihop dem, › visar namnen igen.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Teckenförklaringen och timmarna står på en rad längst ned på kartan, lika breda liggande som stående.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öppnar listan över orter; varje ort har sin egen huvudskärm, i listans ordning (den första: widgetar och aviseringar). Förstoringsglas: kartan med sökning (ditt land först), Detaljer och Lägg till. Ett långt tryck på en ort eller flyttecknet överst öppnar redigeringen: bocka för orter, dra ett korts flyttecken uppåt eller nedåt, Etikett (Hem, Gård eller ett eget namn) och Ta bort (aldrig den sista orten).

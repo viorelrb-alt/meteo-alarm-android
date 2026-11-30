@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Brīdinājumi un darbība › Atjaunināšanas režīms ▾: No Lejupielādēm (sākumā) vai No lietotnes. No lietotnes: nākamais atjauninājums ir versija, kas drīkst instalēt lietotnes; Play Protect to ziņo kā kaitīgu, pieskaries “Tomēr instalēt”. Pēc tam Instalēt pats sāk instalēšanu; tu to tikai apstiprini. Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
 Other maps	Pārējās kartes
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Parcelu, meklēšanas un zemestrīces kartes arī rāda tavu zilo punktu; ⌖ centrē karti uz tevi, ≡ izvēlas Karti vai Satelītu un laika slāni. Parcelās ar ieslēgtu slāni ▶ apakšā atskaņo stundas.
+Weather map: show only the buttons' icons	Laika karte: tikai pogu ikonas
+Weather map: show the buttons' names	Laika karte: rādīt pogu nosaukumus
+Edit the towns: move, label, delete	Rediģēt apdzīvotās vietas: pārvietot, etiķete, dzēst
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Pieskaries vietai, lai to atzīmētu. Turi pārvietošanas zīmi labajā pusē un velc augšup vai lejup: saraksta secība ir ekrānu secība.
+Label	Etiķete
+Tick one town to give it a label.	Atzīmē vienu vietu, lai piešķirtu tai etiķeti.
+Tick the towns to delete.	Atzīmē dzēšamās vietas.
+Label for 	Etiķete: 
+Your label	Tava etiķete
+Home	Mājas
+Farm	Saimniecība
+Remove	Noņemt
+unavailable	nav pieejams
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Pogas 3 sekundes rāda nosaukumus, pēc tam tikai ikonas; ‹ tās sakļauj, › atkal rāda nosaukumus.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Leģenda un stundas ir vienā rindā kartes apakšā, ainavas režīmā tikpat platas kā portreta.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atver apdzīvoto vietu sarakstu; katrai ir savs galvenais ekrāns saraksta secībā (pirmajai: logrīki un paziņojumi). Lupa: karte ar meklēšanu (vispirms tava valsts), Sīkāk un Pievienot. Ilgs spiediens uz vietas vai pārvietošanas zīme augšā atver rediģēšanu: atzīmē vietas, velc kartītes pārvietošanas zīmi augšup vai lejup, Etiķete (Mājas, Saimniecība vai tavs nosaukums) un Dzēst (nekad pēdējo vietu).

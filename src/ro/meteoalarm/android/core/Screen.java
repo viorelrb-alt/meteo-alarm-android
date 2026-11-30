@@ -727,6 +727,21 @@ public final class Screen {
 	public int wxNow = -1, wxFrame = -1;
 	public boolean wxPlaying;
 	public final float[] wxPlay = new float[4], wxLine = new float[4];
+	/** v2.270: the compact legend's box in the map's picture, as parts of its width: left, width, height, distance from the bottom. */
+	public final float[] wxLeg = new float[4];
+	/** v2.270: when the map's buttons showed their names (0: not yet seen, they show them); the ‹ › button's place. */
+	public long wxOpenAt;
+	public final float[] wxMore = new float[4];
+
+	/** v2.270: the map's buttons show their names (3 s after the map came on the screen or after ›). */
+	public boolean wxNamesOpen() {
+		return wxOpenAt == 0 || System.currentTimeMillis() - wxOpenAt < 3000;
+	}
+
+	/** v2.270: the ‹ › button at the end of the map's buttons is under X, Y. */
+	public boolean wxMoreAt(float x, float y) {
+		return wxOn && wxMore[2] > 0 && x >= wxMore[0] - 6 && x <= wxMore[0] + wxMore[2] + 10 && y >= wxMore[1] - 6 && y <= wxMore[1] + wxMore[3] + 6;
+	}
 	/**
 	 * v2.240 (Viorel 2026-11-30, inventar §4): the phone's real position is known (the map shows
 	 * its dot), the map is centred on it, the round "on me" button's place; WX_ME_KEY changes when
@@ -769,11 +784,14 @@ public final class Screen {
 		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
 		// v2.240 (Viorel, propunerea 03 / inventar §16.2): each button with its icon; Rain is no
 		// longer struck through: grey, with a small label under the bar that says why.
-		float cp = 28, chH = 84, pad = 7, gx = 22, isz = 34, igap = 8;
+		float cp = 28, chH = 84, pad = 7, gx = 22, isz = 34, igap = 8, arw = 46;
+		// v2.270 (Viorel 30.11, macheta 05): the buttons show their names for 3 s when the map comes on the
+		// screen, then only their icons; ‹ folds them at once, › shows the names again.
+		boolean open = wxNamesOpen();
 		float[] ws = new float[3];
-		float tot = 2 * pad;
+		float tot = 2 * pad + arw;
 		for (int k = 0; k < 3; k++) {
-			ws[k] = g.width(true, cp, nm[k]) + 2 * gx + isz + igap;
+			ws[k] = open ? g.width(true, cp, nm[k]) + 2 * gx + isz + igap : chH - 2 * pad + 18;
 			tot += ws[k];
 		}
 		// v2.242 (Viorel's mockup 2): the "on me" button on the same row, at the right of the layer buttons.
@@ -790,7 +808,7 @@ public final class Screen {
 			boolean on = wxLayer == k + 1, off = k == 2 && !wxRain && !on;
 			if (on) g.roundRect(cx, py + pad, bw, chH - 2 * pad, (chH - 2 * pad) / 2, c.accent);
 			int col = on ? onAccent() : off ? c.dim : c.ink;
-			float is = isz * k0, tp = fit(true, cp, bw - 12 - is - igap * k0, nm[k]), tw = g.width(true, tp, nm[k]);
+			float is = isz * k0, tp = open ? fit(true, cp, bw - 12 - is - igap * k0, nm[k]) : cp, tw = open ? g.width(true, tp, nm[k]) : -igap * k0;
 			float ix = cx + (bw - (is + igap * k0 + tw)) / 2, iy = py + (chH - is) / 2;
 			if (k == 1) {
 				// a thermometer: stem and bulb
@@ -798,9 +816,16 @@ public final class Screen {
 				g.roundRect(sx - is * 0.13f, iy + is * 0.04f, is * 0.26f, is * 0.66f, is * 0.13f, col);
 				g.roundRect(sx - is * 0.24f, iy + is * 0.52f, is * 0.48f, is * 0.48f, is * 0.24f, col);
 			} else g.icon("icons/" + (k == 0 ? "cloudy" : snowL ? "snow" : "rain") + ".png", ix, iy, is, is, col);
-			ltext(true, tp, py + chH / 2 - tp * 0.56f, ix + is + igap * k0, nm[k], col);
+			if (open) ltext(true, tp, py + chH / 2 - tp * 0.56f, ix + is + igap * k0, nm[k], col);
 			wxChip[k][0] = cx * hs; wxChip[k][1] = py * hs; wxChip[k][2] = bw * hs; wxChip[k][3] = chH * hs;
 			cx += bw;
+		}
+		// ‹ (fold) or › (unfold) at the end of the bar
+		{
+			float aw = arw * k0, ax = cx + aw / 2 - 4, ay = py + chH / 2, a = 11, dir = open ? -1 : 1;
+			int ac = c.dim;
+			g.poly(new float[] { ax - dir * a / 2 - dir * 4.5f, ay - a - 1, ax + dir * a / 2 + dir * 4.5f, ay, ax - dir * a / 2 - dir * 4.5f, ay + a + 1, ax - dir * a / 2 + dir * 0.5f, ay + a + 1, ax + dir * a / 2 - dir * 0.5f, ay, ax - dir * a / 2 + dir * 0.5f, ay - a - 1 }, ac);
+			wxMore[0] = cx * hs; wxMore[1] = py * hs; wxMore[2] = aw * hs; wxMore[3] = chH * hs;
 		}
 		// v2.240: why Rain / Snow cannot be turned on, in a small label under the bar.
 		if (!wxRain && wxLayer != 3 && wxPicW > 0) {
@@ -834,7 +859,11 @@ public final class Screen {
 		// v2.242 (mockup 2): the hours' bar floats on the map's bottom, in frosted glass; no card under the map.
 		wxPlay[2] = 0;
 		wxLine[2] = 0;
-		if (wxLayer > 0 && wxHours != null && wxHours.length > 1 && wxPicW > 0) drawWxHours(x + 16, y + h - 16 - 112, wd - 32);
+		// v2.270 (Viorel 30.11, macheta 04): one row at the bottom: the compact legend (drawn in the map's
+		// picture, at the left) and the hours (at the right), each half of the map's width.
+		float rowH = 136, gap2 = 12, half = (wd - 32 - gap2) / 2;
+		wxLeg[0] = 16 / (wd - 3); wxLeg[1] = half / (wd - 3); wxLeg[2] = rowH / (wd - 3); wxLeg[3] = 16 / (wd - 3);
+		if (wxLayer > 0 && wxHours != null && wxHours.length > 1 && wxPicW > 0) drawWxHours(x + 16 + half + gap2, y + h - 16 - rowH, half, rowH);
 		return y + h;
 	}
 
@@ -842,40 +871,46 @@ public final class Screen {
 	 * v2.180 (Viorel): under the map, a play button and the hours (6 before now, now, 6 after): the
 	 * play button runs the hours one after another on the map; a tap on an hour shows that hour.
 	 */
-	private float drawWxHours(float x, float y, float wd) {
-		float h = 112, d = 80;
+	private float drawWxHours(float x, float y, float wd, float h) {
+		float d = h * 0.64f;
 		int glassBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
 		g.roundRect(x, y, wd, h, h / 2, edge() & 0x00FFFFFF | 0xB0000000);
 		g.roundRect(x + 1.5f, y + 1.5f, wd - 3, h - 3, h / 2 - 1.5f, glassBg & 0x00FFFFFF | 0xD8000000);
 		float bx = x + (h - d) / 2, by = y + (h - d) / 2;
 		g.roundRect(bx, by, d, d, d / 2, c.accent);
 		int on = onAccent();
-		float cx = bx + d / 2, cy = by + d / 2;
+		float cx = bx + d / 2, cy = by + d / 2, k = d / 80;
 		if (wxPlaying) {
-			g.rect(cx - 14, cy - 17, 10, 34, on);
-			g.rect(cx + 4, cy - 17, 10, 34, on);
-		} else g.poly(new float[] { cx - 11, cy - 19, cx + 19, cy, cx - 11, cy + 19 }, on);
+			g.rect(cx - 14 * k, cy - 17 * k, 10 * k, 34 * k, on);
+			g.rect(cx + 4 * k, cy - 17 * k, 10 * k, 34 * k, on);
+		} else g.poly(new float[] { cx - 11 * k, cy - 19 * k, cx + 19 * k, cy, cx - 11 * k, cy + 19 * k }, on);
 		wxPlay[0] = bx * hs; wxPlay[1] = by * hs; wxPlay[2] = d * hs; wxPlay[3] = d * hs;
 		int n = wxHours.length;
-		// v2.242 (mockup 2): the first hour, the hours as short lines (the part up to the hour shown
-		// filled), a mark with "now" or the hour under it, the last hour.
+		// v2.270 (macheta 04): the line with the hours' ticks at the top, filled up to the hour shown with a
+		// round mark; under it the first hour, "now" (or the hour shown) and the last one.
 		String first = wxHours[0], last = wxHours[n - 1], nowS = Tr.t("now", "acum");
-		float tt = 28, mid = y + h / 2;
-		float fw = g.width(true, tt, first), lw = g.width(true, tt, last);
-		ltext(true, tt, mid - tt * 0.56f, bx + d + 22, first, c.ink);
-		ltext(true, tt, mid - tt * 0.56f, x + wd - 30 - lw, last, c.ink);
-		float lx = bx + d + 22 + fw + 26, rx = x + wd - 30 - lw - 26, ly = mid - 6;
+		float lx = bx + d + 18, rx = x + wd - 26, ly = y + h * 0.36f;
 		int cur = wxFrame >= 0 ? wxFrame : wxNow;
 		float step = (rx - lx) / (n - 1);
-		for (int k = 0; k < n; k++) g.rect(lx + k * step - 1.5f, ly - 12, 3, 24, c.dim);
+		g.roundRect(lx - 4, ly - 5, rx - lx + 8, 10, 5, mix(glassBg, c.ink, 0.18f));
+		for (int j = 0; j < n; j++) g.rect(lx + j * step - 1.5f, ly + 9, 3, j == wxNow ? 16 : 11, j == wxNow ? c.ink : c.dim);
+		float tt = Math.min(26, h * 0.2f), ty = y + h - 14 - tt;
+		String mid0 = cur >= 0 && (wxFrame < 0 || wxFrame == wxNow) ? nowS : cur >= 0 ? wxHours[cur] : "";
+		// the first and last hours only when they fit beside the middle label
+		boolean ends = g.width(true, tt, first) + g.width(true, tt, last) + g.width(true, tt, mid0) + 30 < rx - lx + 12;
+		if (ends) {
+			ltext(true, tt, ty, lx - 6, first, c.dim);
+			ltext(true, tt, ty, rx + 6 - g.width(true, tt, last), last, c.dim);
+		}
 		if (cur >= 0) {
 			float cxp = lx + cur * step;
-			g.roundRect(lx - 4, ly - 10, cxp - lx + 8, 20, 10, c.ink);
-			g.rect(cxp - 3, ly - 26, 6, 52, c.ink);
-			String sh = cur != wxNow ? wxHours[cur] : nowS;
-			float sp = 20, sw = g.width(true, sp, sh);
-			float sx = Math.max(lx, Math.min(rx - sw, cxp - sw / 2));
-			ltext(true, sp, ly + 28, sx, sh, c.ink);
+			g.roundRect(lx - 4, ly - 5, cxp - lx + 8, 10, 5, c.accent);
+			g.roundRect(cxp - 17, ly - 17, 34, 34, 17, c.accent);
+			g.roundRect(cxp - 7, ly - 7, 14, 14, 7, glassBg);
+			String sh = cur != wxNow || wxFrame >= 0 && wxFrame != wxNow ? wxHours[cur] : nowS;
+			float sw = g.width(true, tt, sh), fw = g.width(true, tt, first), lw2 = g.width(true, tt, last);
+			float sx = ends ? Math.max(lx + fw + 6, Math.min(rx - lw2 - 6 - sw, cxp - sw / 2)) : Math.max(lx - 6, Math.min(rx + 6 - sw, cxp - sw / 2));
+			ltext(true, tt, ty, sx, sh, c.ink);
 		}
 		wxLine[0] = (lx - 20) * hs; wxLine[1] = y * hs; wxLine[2] = (rx - lx + 40) * hs; wxLine[3] = h * hs;
 		return y + h;
@@ -5799,6 +5834,8 @@ public final class Screen {
 				boolean on = wxLayer == k + 1;
 				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + nm[k] + (on ? Tr.t(", on", ", pornit") : k == 2 && !wxRain ? (wxSnow() ? Tr.t(", no snow near now", ", nu ninge în zonă acum") : Tr.t(", no rain near now", ", nu plouă în zonă acum")) : ""));
 			}
+			if (wxMore[2] > 0 && pa[2] > 0 && wxMore[1] >= pa[1] && wxMore[1] + wxMore[3] <= pa[1] + pa[3])
+				say(out, wxMore, wxNamesOpen() ? Tr.t("Weather map: show only the buttons' icons", "Harta meteo: arată doar iconurile butoanelor") : Tr.t("Weather map: show the buttons' names", "Harta meteo: arată numele butoanelor"));
 			// v2.180: the play button of the hours.
 			if (wxPlay[2] > 0 && pa[2] > 0 && wxPlay[1] >= pa[1] && wxPlay[1] + wxPlay[3] <= pa[1] + pa[3])
 				say(out, wxPlay, wxPlaying ? Tr.t("Weather map: stop the hours", "Harta meteo: oprește orele") : Tr.t("Weather map: play the hours before and after now", "Harta meteo: redă orele dinainte și de după acum"));

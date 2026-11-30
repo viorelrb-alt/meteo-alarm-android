@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Alerty i zachowanie › Tryb aktualizacji ▾: Z Pobranych (na początku) lub Z aplikacji. Z aplikacji: następna aktualizacja to wersja, która może instalować aplikacje; Play Protect zgłasza ją jako szkodliwą, dotknij „Zainstaluj mimo to”. Potem Zainstaluj sam rozpoczyna instalację; ty tylko ją potwierdzasz. Po nowym pobraniu stary APK trafia do kosza.
 Other maps	Pozostałe mapy
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Mapy Działki, wyszukiwanie i trzęsienie ziemi też pokazują twój niebieski punkt; ⌖ wyśrodkowuje mapę na tobie, ≡ wybiera Mapę lub Satelitę i warstwę pogody. W Działkach, z włączoną warstwą, ▶ na dole odtwarza godziny.
+Weather map: show only the buttons' icons	Mapa pogody: tylko ikony przycisków
+Weather map: show the buttons' names	Mapa pogody: pokaż nazwy przycisków
+Edit the towns: move, label, delete	Edytuj miejscowości: przenieś, etykieta, usuń
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Dotknij miejscowości, aby ją zaznaczyć. Przytrzymaj znak przenoszenia po prawej i przeciągnij w górę lub w dół: kolejność listy to kolejność ekranów.
+Label	Etykieta
+Tick one town to give it a label.	Zaznacz jedną miejscowość, aby nadać jej etykietę.
+Tick the towns to delete.	Zaznacz miejscowości do usunięcia.
+Label for 	Etykieta dla 
+Your label	Twoja etykieta
+Home	Dom
+Farm	Gospodarstwo
+Remove	Usuń etykietę
+unavailable	niedostępne
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Przyciski pokazują nazwy przez 3 sekundy, potem tylko ikony; ‹ je zwija, › znów pokazuje nazwy.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legenda i godziny są w jednym rzędzie na dole mapy, w poziomie tak samo szerokie jak w pionie.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otwiera listę miejscowości; każda ma swój ekran główny, w kolejności listy (pierwsza: widżety i powiadomienia). Lupa: mapa z wyszukiwaniem (najpierw twój kraj), Szczegóły i Dodaj. Długie naciśnięcie miejscowości lub znak przenoszenia u góry otwiera edycję: zaznaczasz miejscowości, przeciągasz znak przenoszenia karty w górę lub w dół, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń (nigdy ostatniej miejscowości).

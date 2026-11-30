@@ -285,9 +285,11 @@ public final class PlacesActivity extends Activity {
 					showList();
 				}
 			}));
-			View so = iconBtn("sort", Tr.t("Reorder the towns", "Reordonează localitățile"), new Runnable() {
+			// v2.270 (Viorel 30.11): the move sign (arrow and six dots) opens the editing (tick, move, label).
+			View so = iconBtn("move", Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), new Runnable() {
 				public void run() {
-					mode = "sort";
+					mode = "select";
+					ticked.clear();
 					showList();
 				}
 			});
@@ -305,7 +307,7 @@ public final class PlacesActivity extends Activity {
 				"Apasă pe semnul de mutare din dreapta și trage în sus sau în jos. Numărul este ecranul pe care îl va avea localitatea.")), lp(-1, -2, 0, 12));
 		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
 		flow = (dm.widthPixels - px(32)) / dm.density >= 560;
-		if (flow && !sort) {
+		if (flow && !sort && !sel) {
 			rows = new Flow();
 			inner.addView(rows, new LinearLayout.LayoutParams(-1, -2));
 			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k), new android.view.ViewGroup.LayoutParams(-2, -2));
@@ -313,7 +315,7 @@ public final class PlacesActivity extends Activity {
 			LinearLayout l = new LinearLayout(this);
 			l.setOrientation(LinearLayout.VERTICAL);
 			rows = l;
-			inner.addView(rows, new LinearLayout.LayoutParams(flow ? -2 : -1, -2));
+			inner.addView(rows, new LinearLayout.LayoutParams(flow && !sel ? -2 : -1, -2));
 			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k), lp(-1, -2, 0, 12));
 		}
 		// v2.153 (Viorel): the explanation at the bottom of the screen, small like the source line.
@@ -321,27 +323,40 @@ public final class PlacesActivity extends Activity {
 			col.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
 					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
 		} else if (sel) {
-			col.addView(note(Tr.t("Tap a town to tick it. The screens of the deleted towns go; the others keep their order.",
-					"Atinge o localitate ca s-o bifezi. Ecranele celor șterse dispar; celelalte își păstrează ordinea.")), new LinearLayout.LayoutParams(-1, -2));
+			col.addView(note(Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
+					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
 		}
 		if (sel) {
-			LinearLayout bottom = new LinearLayout(this);
-			bottom.setOrientation(LinearLayout.VERTICAL);
-			bottom.setPadding(px(16), px(8), px(16), px(16));
-			col.addView(bottom, new LinearLayout.LayoutParams(-1, -2));
+			// v2.270 (Viorel 30.11): Label and Delete in a frosted-glass bar in the app's theme, round icons as the main screen's bar.
 			boolean allSel = ticked.size() >= list.size() && list.size() > 0;
-			if (allSel) bottom.addView(hint("ⓘ", Tr.t("The last town cannot be deleted. Leave at least one unticked.", "Ultima localitate nu se poate șterge. Lasă cel puțin una nebifată.")), lp(-1, -2, 0, 10));
-			TextView del = bigButton("🗑  " + Tr.t("Delete", "Șterge") + " (" + ticked.size() + ")", true);
+			if (allSel) {
+				View hn = hint("ⓘ", Tr.t("The last town cannot be deleted. Leave at least one unticked.", "Ultima localitate nu se poate șterge. Lasă cel puțin una nebifată."));
+				LinearLayout.LayoutParams hl = lp(-1, -2, 0, 8);
+				hl.leftMargin = px(16);
+				hl.rightMargin = px(16);
+				col.addView(hn, hl);
+			}
+			LinearLayout bar = new LinearLayout(this);
+			bar.setGravity(Gravity.CENTER);
+			bar.setPadding(px(10), px(8), px(10), px(8));
+			bar.setBackground(round(Glass.alpha(cardC, 0.86f), px(32), edge));
+			if (Build.VERSION.SDK_INT >= 21) bar.setElevation(px(6));
+			boolean one = ticked.size() == 1;
+			bar.addView(footBtn("tag", Tr.t("Label", "Etichetă"), one, ink, new Runnable() {
+				public void run() {
+					if (ticked.size() == 1) askLabel(ticked.iterator().next());
+				}
+			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), new LinearLayout.LayoutParams(px(132), -2));
 			boolean ok = ticked.size() > 0 && !allSel;
-			del.setEnabled(ok);
-			del.setAlpha(ok ? 1f : 0.4f);
-			if (!ok) del.setContentDescription(Tr.t("Delete, unavailable", "Șterge, indisponibil") + (allSel ? ". " + Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : ""));
-			del.setOnClickListener(new View.OnClickListener() {
-				public void onClick(View v) {
+			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ticked.size() > 0 ? " (" + ticked.size() + ")" : ""), ok, warnR, new Runnable() {
+				public void run() {
 					deleteTicked();
 				}
-			});
-			bottom.addView(del, new LinearLayout.LayoutParams(-1, px(52)));
+			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), new LinearLayout.LayoutParams(px(132), -2));
+			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
+			bl.gravity = Gravity.CENTER_HORIZONTAL;
+			bl.setMargins(0, px(8), 0, px(18));
+			col.addView(bar, bl);
 		}
 		if (highlight != null) {
 			final String h = highlight;
@@ -381,6 +396,13 @@ public final class PlacesActivity extends Activity {
 		if (from == to || to < 0 || to >= list.size()) return;
 		Cities.City c = list.remove(from);
 		list.add(to, c);
+		// v2.270: the ticks follow their towns
+		boolean was = ticked.remove(from);
+		Set<Integer> moved = new HashSet<Integer>();
+		for (int k : ticked) moved.add(k > from && k <= to ? k - 1 : k < from && k >= to ? k + 1 : k);
+		ticked.clear();
+		ticked.addAll(moved);
+		if (was) ticked.add(to);
 		View v = rows.getChildAt(from);
 		rows.removeViewAt(from);
 		rows.addView(v, to);
@@ -484,7 +506,7 @@ public final class PlacesActivity extends Activity {
 				public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo n) {
 					super.onInitializeAccessibilityNodeInfo(host, n);
 					n.setContentDescription(speak());
-					if (mode.equals("sort")) {
+					if (mode.equals("sort") || mode.equals("select")) {
 						if (idx > 0) n.addAction(new AccessibilityNodeInfo.AccessibilityAction(R.id.widget_root + 1, Tr.t("Move up", "Mută mai sus")));
 						if (idx < list.size() - 1) n.addAction(new AccessibilityNodeInfo.AccessibilityAction(R.id.widget_root + 2, Tr.t("Move down", "Mută mai jos")));
 					}
@@ -509,13 +531,14 @@ public final class PlacesActivity extends Activity {
 
 		String speak() {
 			Cities.City c = list.get(idx);
-			StringBuilder b = new StringBuilder(c.name);
+			String lab = labelOf(c);
+			StringBuilder b = new StringBuilder(lab != null ? lab + ", " + c.name : c.name);
 			if (idx == 0 && autoLoc) b.append(", ").append(Tr.t("your location", "locația ta"));
 			if (o.temp.length() > 0) b.append(", ").append(o.temp.replace("°", " " + Tr.t("degrees", "grade")));
 			if (o.desc.length() > 0) b.append(", ").append(o.desc);
 			if (o.warn.length() > 0) b.append(", ").append(o.warn.toLowerCase());
 			b.append(". ").append(Tr.t("Screen ", "Ecranul ")).append(idx + 1).append(Tr.t(" of ", " din ")).append(list.size());
-			if (mode.equals("sort")) b.append(". ").append(Tr.t("Move: drag up or down", "Mută: trage în sus sau în jos"));
+			if (mode.equals("sort") || mode.equals("select")) b.append(". ").append(Tr.t("Move: drag up or down", "Mută: trage în sus sau în jos"));
 			return b.toString();
 		}
 
@@ -535,7 +558,7 @@ public final class PlacesActivity extends Activity {
 			// v2.240 (Viorel): taller cards, every line whole: name, place, update time, then the warning on its own line.
 			float h = px(16) + sp(21) + sp(14) * 1.35f + (hasWhen() || mode.equals("sort") ? sp(13) * 1.45f : 0) + sp(6) + px(14);
 			float tsz = sp(mode.equals("select") ? 28 : 34);
-			if (o.temp.length() > 0 && !mode.equals("sort")) h = Math.max(h, tsz * 1.2f + (mode.equals("select") ? 0 : sp(14) * 1.4f) + px(30));
+			if (o.temp.length() > 0 && mode.equals("list")) h = Math.max(h, tsz * 1.2f + sp(14) * 1.4f + px(30));
 			h += warnH();
 			setMeasuredDimension(w, (int) Math.max(px(mode.equals("sort") ? 80 : 104), h));
 		}
@@ -556,10 +579,11 @@ public final class PlacesActivity extends Activity {
 			Cities.City c = list.get(idx);
 			p.setTypeface(Fonts.bold(PlacesActivity.this));
 			p.setTextSize(sp(21));
-			float name = p.measureText(c.name) + (idx == 0 && autoLoc ? sp(22) : 0);
+			String lab = labelOf(c);
+			float name = p.measureText(lab != null ? lab : c.name) + (idx == 0 && autoLoc || lab != null ? sp(22) : 0);
 			p.setTypeface(Fonts.reg(PlacesActivity.this));
 			p.setTextSize(sp(14));
-			float line = Math.max(name, p.measureText(place(c)));
+			float line = Math.max(name, p.measureText(placeLine(c)));
 			p.setTextSize(sp(13));
 			if (o.when.length() > 0 && !mode.equals("sort")) line = Math.max(line, p.measureText(o.when));
 			if (o.warn.length() > 0) {
@@ -568,7 +592,7 @@ public final class PlacesActivity extends Activity {
 				line = Math.max(line, p.measureText(o.warn) + px(16));
 			}
 			float right = px(16);
-			if (mode.equals("sort")) right = px(64);
+			if (mode.equals("sort") || mode.equals("select")) right = px(64);
 			else if (o.temp.length() > 0) {
 				float tsz = sp(mode.equals("select") ? 28 : 34);
 				p.setTypeface(Fonts.bold(PlacesActivity.this));
@@ -589,7 +613,7 @@ public final class PlacesActivity extends Activity {
 
 		@Override
 		public boolean onTouchEvent(MotionEvent e) {
-			if (!mode.equals("sort")) return super.onTouchEvent(e);
+			if (!mode.equals("sort") && !mode.equals("select")) return super.onTouchEvent(e);
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
@@ -680,8 +704,8 @@ public final class PlacesActivity extends Activity {
 			}
 			// The right side.
 			float right = w - px(16);
-			if (mode.equals("sort")) {
-				icon(c, "sort", w - px(36), h / 2, px(28), lifted ? accent : dim);
+			if (mode.equals("sort") || mode.equals("select")) {
+				icon(c, "move", w - px(36), h / 2, px(28), lifted ? accent : dim);
 				right = w - px(64);
 			} else if (o.temp.length() > 0) {
 				float tsz = sp(mode.equals("select") ? 28 : 34);
@@ -706,19 +730,24 @@ public final class PlacesActivity extends Activity {
 			// The name, the place, the warning or the update time.
 			float y = px(14) + sp(21);
 			float nx = x;
-			if (idx == 0 && autoLoc) {
+			String lab = labelOf(list.get(idx));
+			if (lab != null) {
+				icon(c, labelIcon(lab), nx + sp(9), y - sp(7.5f), sp(18), accent);
+				nx += sp(22);
+			} else if (idx == 0 && autoLoc) {
 				icon(c, "pin", nx + sp(9), y - sp(7.5f), sp(18), accent);
 				nx += sp(22);
 			}
+			String shown = lab != null ? lab : list.get(idx).name;
 			// v2.152 (Viorel): a long name gets a smaller font so that it shows whole (down to 13 sp, then "…").
 			float ns = sp(21);
 			p.setTypeface(Fonts.bold(PlacesActivity.this));
 			p.setTextSize(ns);
-			float nw = p.measureText(list.get(idx).name);
+			float nw = p.measureText(shown);
 			if (nw > right - nx && nw > 0) ns = Math.max(sp(13), ns * (right - nx) / nw);
-			text(c, true, ns, fitText(list.get(idx).name, right - nx, true, ns), nx, y, ink, Paint.Align.LEFT);
+			text(c, true, ns, fitText(shown, right - nx, true, ns), nx, y, ink, Paint.Align.LEFT);
 			y += sp(14) * 1.35f;
-			text(c, false, sp(14), fitText(place(list.get(idx)), right - x, false, sp(14)), x, y, dim, Paint.Align.LEFT);
+			text(c, false, sp(14), fitText(placeLine(list.get(idx)), right - x, false, sp(14)), x, y, dim, Paint.Align.LEFT);
 			y += sp(14) * 1.35f;
 			if (hasWhen()) {
 				text(c, false, sp(13), fitText(o.when, right - x, false, sp(13)), x, y, dim, Paint.Align.LEFT);
@@ -797,6 +826,205 @@ public final class PlacesActivity extends Activity {
 				lineH = Math.max(lineH, h);
 			}
 		}
+	}
+
+	// --- v2.270 (Viorel 30.11): a town's label (Acasă, Fermă or the user's own, up to 25 letters) ---------
+
+	/** The label of town C, null when it has none. */
+	private String labelOf(Cities.City c) {
+		try {
+			org.json.JSONObject o = new org.json.JSONObject(prefs.getString("townLabels", "{}"));
+			String l = o.optString(c.key(), "");
+			return l.length() > 0 ? l : null;
+		} catch (Exception e) {
+			return null;
+		}
+	}
+
+	private void setLabel(Cities.City c, String l) {
+		try {
+			org.json.JSONObject o = new org.json.JSONObject(prefs.getString("townLabels", "{}"));
+			if (l == null || l.trim().length() == 0) o.remove(c.key());
+			else o.put(c.key(), l.trim());
+			prefs.edit().putString("townLabels", o.toString()).apply();
+		} catch (Exception e) {
+			// keep the old labels
+		}
+	}
+
+	/** The icon of a label: a house for Home, a sprout for Farm, else a tag. */
+	private static String labelIcon(String l) {
+		String s = l.trim().toLowerCase();
+		if (s.equals(Tr.t("Home", "Acasă").toLowerCase()) || s.equals("acasă") || s.equals("home")) return "home";
+		if (s.equals(Tr.t("Farm", "Fermă").toLowerCase()) || s.equals("fermă") || s.equals("farm")) return "farm";
+		return "tag";
+	}
+
+	/** The second line: with a label, the town's name and its place; else the place. */
+	private String placeLine(Cities.City c) {
+		return labelOf(c) != null ? c.name + " · " + place(c) : place(c);
+	}
+
+	/** A round icon with its name under it, for the editing bar (COL: the icon's colour). */
+	private View footBtn(String icon, String name, final boolean on, int col, final Runnable r, final String why) {
+		LinearLayout b = new LinearLayout(this);
+		b.setOrientation(LinearLayout.VERTICAL);
+		b.setGravity(Gravity.CENTER_HORIZONTAL);
+		b.setPadding(0, px(2), 0, px(2));
+		IconView d = new IconView(icon, on ? col : dim);
+		d.setBackground(round(page, px(22), edge));
+		if (Build.VERSION.SDK_INT >= 21) d.setElevation(px(2));
+		d.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(px(44), px(44));
+		dl.bottomMargin = px(4);
+		b.addView(d, dl);
+		TextView t = text(name, 13.5f, on ? ink : dim, false);
+		t.setGravity(Gravity.CENTER);
+		t.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		b.addView(t);
+		b.setMinimumHeight(px(64));
+		b.setClickable(true);
+		b.setFocusable(true);
+		b.setBackground(ripple());
+		b.setContentDescription(name + (on ? "" : ", " + Tr.t("unavailable", "indisponibil")));
+		b.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				if (on) r.run();
+				else if (why != null) toast(why);
+			}
+		});
+		return b;
+	}
+
+	/** The label's window: a name of up to 25 letters, or Home / Farm; Remove takes it away. */
+	private void askLabel(final int idx) {
+		if (idx < 0 || idx >= list.size()) return;
+		final Cities.City c = list.get(idx);
+		final FrameLayout shade = new FrameLayout(this);
+		shade.setBackgroundColor(0x66000000);
+		shade.setClickable(true);
+		LinearLayout box = new LinearLayout(this);
+		box.setOrientation(LinearLayout.VERTICAL);
+		box.setPadding(px(20), px(20), px(20), px(8));
+		box.setBackground(round(page, px(24), edge));
+		if (Build.VERSION.SDK_INT >= 21) box.setElevation(px(8));
+		TextView h = text(Tr.t("Label for ", "Etichetă pentru ") + c.name, 18, ink, true);
+		box.addView(h);
+		final android.widget.EditText in = new android.widget.EditText(this);
+		in.setSingleLine(true);
+		in.setTextSize(18 * ts);
+		in.setTextColor(ink);
+		in.setHintTextColor(dim);
+		in.setHint(Tr.t("Your label", "Eticheta ta"));
+		in.setFilters(new android.text.InputFilter[] { new android.text.InputFilter.LengthFilter(25) });
+		String old = labelOf(c);
+		if (old != null) in.setText(old);
+		in.setSelection(in.getText().length());
+		LinearLayout row = new LinearLayout(this);
+		row.setGravity(Gravity.BOTTOM);
+		row.addView(in, new LinearLayout.LayoutParams(0, -2, 1));
+		final TextView count = text(in.getText().length() + "/25", 13, dim, false);
+		count.setPadding(px(8), 0, 0, px(12));
+		row.addView(count);
+		box.addView(row, lp(-1, -2, 12, 0));
+		in.addTextChangedListener(new TextWatcher() {
+			public void beforeTextChanged(CharSequence s, int a, int b2, int c2) {
+			}
+
+			public void onTextChanged(CharSequence s, int a, int b2, int c2) {
+			}
+
+			public void afterTextChanged(Editable e) {
+				count.setText(e.length() + "/25");
+			}
+		});
+		LinearLayout chips = new LinearLayout(this);
+		final String[] sug = { Tr.t("Home", "Acasă"), Tr.t("Farm", "Fermă") };
+		for (final String sg : sug) {
+			LinearLayout ch = new LinearLayout(this);
+			ch.setGravity(Gravity.CENTER_VERTICAL);
+			ch.setPadding(px(12), 0, px(14), 0);
+			ch.setBackground(round(cardC, px(22), edge));
+			IconView ic = new IconView(labelIcon(sg), ink);
+			ic.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+			ch.addView(ic, new LinearLayout.LayoutParams(px(20), px(20)));
+			TextView tl = text(sg, 15, ink, false);
+			tl.setPadding(px(6), 0, 0, 0);
+			ch.addView(tl);
+			ch.setClickable(true);
+			ch.setContentDescription(sg);
+			ch.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					in.setText(sg);
+					in.setSelection(sg.length());
+				}
+			});
+			LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(-2, px(44));
+			cl.rightMargin = px(8);
+			chips.addView(ch, cl);
+		}
+		box.addView(chips, lp(-1, -2, 14, 6));
+		LinearLayout btns = new LinearLayout(this);
+		final Runnable close = new Runnable() {
+			public void run() {
+				hideKeysOf(in);
+				root.removeView(shade);
+			}
+		};
+		TextView cancel = pillText(Tr.t("Cancel", "Anulare"), false), remove = pillText(Tr.t("Remove", "Elimină"), false), ok = pillText(Tr.t("Save", "Salvează"), false);
+		cancel.setTextColor(dim);
+		remove.setTextColor(dim);
+		remove.setEnabled(old != null);
+		remove.setAlpha(old != null ? 1f : 0.4f);
+		cancel.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				close.run();
+			}
+		});
+		remove.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				setLabel(c, null);
+				Log.i(PlacesActivity.this, "LOC", "etichetă ștearsă: " + c.name);
+				close.run();
+				showList();
+			}
+		});
+		ok.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				String l = in.getText().toString().trim();
+				setLabel(c, l);
+				Log.i(PlacesActivity.this, "LOC", l.length() > 0 ? "etichetă: " + c.name + " = " + l : "etichetă ștearsă: " + c.name);
+				close.run();
+				showList();
+			}
+		});
+		btns.addView(cancel, new LinearLayout.LayoutParams(0, -2, 1));
+		btns.addView(remove, new LinearLayout.LayoutParams(0, -2, 1));
+		btns.addView(ok, new LinearLayout.LayoutParams(0, -2, 1));
+		box.addView(btns, lp(-1, -2, 10, 0));
+		shade.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				close.run();
+			}
+		});
+		box.setClickable(true);
+		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
+		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(Math.min(dm.widthPixels, dm.heightPixels) - px(32), -2, Gravity.CENTER_HORIZONTAL | Gravity.TOP);
+		bl.topMargin = px(120);
+		shade.addView(box, bl);
+		root.addView(shade, new FrameLayout.LayoutParams(-1, -1));
+		in.requestFocus();
+		ui.postDelayed(new Runnable() {
+			public void run() {
+				InputMethodManager im = (InputMethodManager) getSystemService(Context.INPUT_METHOD_SERVICE);
+				if (im != null) im.showSoftInput(in, 0);
+			}
+		}, 150);
+	}
+
+	private void hideKeysOf(View v) {
+		InputMethodManager im = (InputMethodManager) getSystemService(Context.INPUT_METHOD_SERVICE);
+		if (im != null) im.hideSoftInputFromWindow(v.getWindowToken(), 0);
 	}
 
 	/** "Călărași, România"; abroad the region and the country. */
@@ -1575,6 +1803,26 @@ public final class PlacesActivity extends Activity {
 		case "sort":
 			h.moveTo(7.5f, 9.5f); h.lineTo(12, 5); h.lineTo(16.5f, 9.5f);
 			h.moveTo(7.5f, 14.5f); h.lineTo(12, 19); h.lineTo(16.5f, 14.5f);
+			break;
+		case "move": // v2.270 (Viorel): an up-down arrow beside six dots
+			h.moveTo(6, 4); h.lineTo(6, 20);
+			h.moveTo(3, 7); h.lineTo(6, 4); h.lineTo(9, 7);
+			h.moveTo(3, 17); h.lineTo(6, 20); h.lineTo(9, 17);
+			for (int dy = 0; dy < 3; dy++) for (int dx = 0; dx < 2; dx++) h.addCircle(14 + dx * 6, 6 + dy * 6, 0.9f, Path.Direction.CW);
+			break;
+		case "home":
+			h.moveTo(4, 11); h.lineTo(12, 4); h.lineTo(20, 11);
+			h.moveTo(6, 9.5f); h.lineTo(6, 20); h.lineTo(18, 20); h.lineTo(18, 9.5f);
+			h.moveTo(10, 20); h.lineTo(10, 15); h.lineTo(14, 15); h.lineTo(14, 20);
+			break;
+		case "farm":
+			h.moveTo(12, 21); h.lineTo(12, 12);
+			h.moveTo(12, 12); h.cubicTo(12, 8, 15, 6, 19, 6); h.cubicTo(19, 10, 16, 12, 12, 12);
+			h.moveTo(12, 15); h.cubicTo(12, 12, 9.5f, 10, 6, 10); h.cubicTo(6, 13, 8.5f, 15, 12, 15);
+			break;
+		case "tag":
+			h.moveTo(3.5f, 12.5f); h.lineTo(3.5f, 4.5f); h.lineTo(11.5f, 4.5f); h.lineTo(20.5f, 13.5f); h.lineTo(12.5f, 21.5f); h.close();
+			h.addCircle(8, 9, 1.5f, Path.Direction.CW);
 			break;
 		case "pin":
 			h.moveTo(12, 21); h.cubicTo(12, 21, 6, 15.4f, 6, 10); h.cubicTo(6, 6.7f, 8.7f, 4, 12, 4); h.cubicTo(15.3f, 4, 18, 6.7f, 18, 10); h.cubicTo(18, 15.4f, 12, 21, 12, 21);

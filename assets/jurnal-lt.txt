@@ -1,11 +1,13 @@
-Dabartinė versija: v.2.260 · 30.11.2026
-» Atnaujinimo būdo pasirinkimas, GPS ir sluoksniai visuose žemėlapiuose, Pagalba su paieška; tavo GPS vieta žemėlapyje, rytinė santrauka, patikrinti atnaujinimai ir pagal orus papuošti valdikliai.
+Dabartinė versija: v.2.270 · 30.11.2026
+» Žymės ir perkėlimas Vietovėse, Atnaujinimo būdo pasirinkimas, GPS ir sluoksniai visuose žemėlapiuose, Pagalba su paieška; tavo GPS vieta žemėlapyje, rytinė santrauka, patikrinti atnaujinimai ir pagal orus papuošti valdikliai.
 @help PAGALBA
 - Po vieną skyrių, su paieška; rasta rodoma ekrano viduryje.
 @map ORŲ ŽEMĖLAPIS
 - Sklypų, paieškos ir žemės drebėjimo žemėlapiai: GPS taškas, ⌖ ir sluoksniai ≡; ▶ sklypų žemėlapyje.
 - Mėlynas taškas – tavo telefonas; mygtukas ⌖ centruoja žemėlapį ties tavimi.
 - Sniegas vietoj Lietaus, kai sninga; spalvų juosta rodo intervalą žemėlapyje.
+@city VIETOVĖS
+- Ilgas paspaudimas: pažymėk, perkelk perkėlimo ženklu, Žymė (Namai, Ūkis ar savo pavadinimas) ir Ištrinti.
 @bell PRANEŠIMAI
 - Rytinė santrauka (6–10): maks./min., geriausios valandos lauke, biometeo.
 - ⚙︎ › Pranešimai › Leidimai atidaro leidimų puslapį.

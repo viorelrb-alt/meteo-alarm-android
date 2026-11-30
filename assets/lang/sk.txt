@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Upozornenia a správanie › Režim aktualizácie ▾: Zo Stiahnutých súborov (na začiatku) alebo Z aplikácie. Z aplikácie: ďalšia aktualizácia je verzia, ktorá smie inštalovať aplikácie; Play Protect ju hlási ako škodlivú, ťukni na „Napriek tomu nainštalovať“. Potom Inštalovať sám spustí inštaláciu; ty ju len potvrdíš. Po novom stiahnutí ide starý APK do koša.
 Other maps	Ostatné mapy
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Mapy Parcely, hľadanie a zemetrasenie tiež ukazujú tvoj modrý bod; ⌖ vycentruje mapu na teba, ≡ volí Mapu alebo Satelit a meteovrstvu. Pri Parcelách so zapnutou vrstvou ▶ dole prehrá hodiny.
+Weather map: show only the buttons' icons	Meteomapa: len ikony tlačidiel
+Weather map: show the buttons' names	Meteomapa: zobraziť názvy tlačidiel
+Edit the towns: move, label, delete	Upraviť obce: presunúť, štítok, odstrániť
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Ťuknutím obec označíš. Podrž značku presunu vpravo a ťahaj hore alebo dole: poradie v zozname je poradie obrazoviek.
+Label	Štítok
+Tick one town to give it a label.	Označ jednu obec, aby si jej dal štítok.
+Tick the towns to delete.	Označ obce na odstránenie.
+Label for 	Štítok pre 
+Your label	Tvoj štítok
+Home	Domov
+Farm	Farma
+Remove	Odobrať
+unavailable	nedostupné
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Tlačidlá ukazujú svoje názvy 3 sekundy, potom len ikony; ‹ ich zbalí, › znova ukáže názvy.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legenda a hodiny sú v jednom rade dole na mape, na šírku rovnako široké ako na výšku.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otvorí zoznam obcí; každá má svoju hlavnú obrazovku v poradí zoznamu (prvá: miniaplikácie a oznámenia). Lupa: mapa s hľadaním (najprv tvoja krajina), Podrobnosti a Pridať. Dlhé podržanie obce alebo značka presunu hore otvorí úpravy: označuješ obce, ťaháš značku presunu karty hore alebo dole, Štítok (Domov, Farma alebo vlastný názov) a Odstrániť (nikdy poslednú obec).

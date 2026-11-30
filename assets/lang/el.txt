@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Ειδοποιήσεις και συμπεριφορά › Λειτουργία ενημέρωσης ▾: Από τις Λήψεις (αρχικά) ή Από την εφαρμογή. Από την εφαρμογή: η επόμενη ενημέρωση είναι η έκδοση που μπορεί να εγκαθιστά εφαρμογές· το Play Protect την αναφέρει ως επιβλαβή, πάτησε «Εγκατάσταση ούτως ή άλλως». Μετά το Εγκατάσταση ξεκινά μόνο του την εγκατάσταση· εσύ απλώς την επιβεβαιώνεις. Μετά από νέα λήψη, το παλιό APK πηγαίνει στον κάδο.
 Other maps	Οι άλλοι χάρτες
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Οι χάρτες Αγροτεμάχια, αναζήτηση και σεισμός δείχνουν κι αυτοί τη μπλε κουκκίδα σου· το ⌖ κεντράρει τον χάρτη σε σένα, το ≡ επιλέγει Χάρτη ή Δορυφόρο και ένα μετεωρολογικό επίπεδο. Στα Αγροτεμάχια, με ενεργό επίπεδο, το ▶ κάτω αναπαράγει τις ώρες.
+Weather map: show only the buttons' icons	Μετεωρολογικός χάρτης: μόνο τα εικονίδια των κουμπιών
+Weather map: show the buttons' names	Μετεωρολογικός χάρτης: δείξε τα ονόματα των κουμπιών
+Edit the towns: move, label, delete	Επεξεργασία τοποθεσιών: μετακίνηση, ετικέτα, διαγραφή
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Πάτησε μια τοποθεσία για να την επιλέξεις. Κράτα το σήμα μετακίνησης δεξιά και σύρε πάνω ή κάτω: η σειρά της λίστας είναι η σειρά των οθονών.
+Label	Ετικέτα
+Tick one town to give it a label.	Επίλεξε μία τοποθεσία για να της δώσεις ετικέτα.
+Tick the towns to delete.	Επίλεξε τις τοποθεσίες προς διαγραφή.
+Label for 	Ετικέτα για 
+Your label	Η ετικέτα σου
+Home	Σπίτι
+Farm	Αγρόκτημα
+Remove	Αφαίρεση
+unavailable	μη διαθέσιμο
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Τα κουμπιά δείχνουν τα ονόματά τους για 3 δευτερόλεπτα, μετά μόνο τα εικονίδια· το ‹ τα μαζεύει, το › δείχνει ξανά τα ονόματα.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Το υπόμνημα και οι ώρες βρίσκονται σε μία σειρά στο κάτω μέρος του χάρτη, ίδιου πλάτους σε οριζόντια και κάθετη θέση.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ανοίγει τη λίστα των τοποθεσιών· καθεμία έχει τη δική της κύρια οθόνη, με τη σειρά της λίστας (η πρώτη: γραφικά στοιχεία και ειδοποιήσεις). Μεγεθυντικός φακός: ο χάρτης με την αναζήτηση (πρώτα η χώρα σου), Λεπτομέρειες και Προσθήκη. Το παρατεταμένο πάτημα σε μια τοποθεσία ή το σήμα μετακίνησης πάνω ανοίγει την επεξεργασία: επιλέγεις τοποθεσίες, σέρνεις το σήμα μετακίνησης μιας κάρτας πάνω ή κάτω, Ετικέτα (Σπίτι, Αγρόκτημα ή δικό σου όνομα) και Διαγραφή (ποτέ η τελευταία τοποθεσία).

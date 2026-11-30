@@ -1,11 +1,13 @@
-Versione attuale: v.2.260 · 30.11.2026
-» Modalità di aggiornamento a scelta, GPS e livelli su tutte le mappe, Aiuto con ricerca; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+Versione attuale: v.2.270 · 30.11.2026
+» Etichette e spostamento in Località, Modalità di aggiornamento a scelta, GPS e livelli su tutte le mappe, Aiuto con ricerca; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
 @help AIUTO
 - Una sezione alla volta, con ricerca; il risultato appare al centro dello schermo.
 @map MAPPA METEO
 - Mappe Appezzamenti, ricerca e terremoto: il punto GPS, ⌖ e livelli ≡; ▶ sulla mappa Appezzamenti.
 - Il punto blu è il tuo telefono; il pulsante ⌖ centra la mappa su di te.
 - Neve al posto di Pioggia quando nevica; la barra dei colori segna l'intervallo sulla mappa.
+@city LOCALITÀ
+- Pressione lunga: spunta, sposta con il segno di spostamento, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina.
 @bell NOTIFICHE
 - Riepilogo del mattino (6–10): max/min, le ore migliori all'aperto, biometeo.
 - ⚙︎ › Notifiche › Autorizzazioni apre la pagina delle autorizzazioni.

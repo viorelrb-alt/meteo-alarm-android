@@ -325,25 +325,37 @@ final class MapTools {
 
 	/** Shows or hides the bar after a change of the layer (also when the map's own box changed it). */
 	void bars() {
-		boolean want = barBottom > 0 && m.layer() != MapView.L_NONE && m.hours() != null && m.hours().length > 1;
+		boolean layerOn = barBottom > 0 && m.layer() != MapView.L_NONE;
+		boolean want = layerOn && m.hours() != null && m.hours().length > 1;
+		// v2.270 (Viorel 30.11, machetele 01-04): one row at the bottom: the compact legend at the left, the hours
+		// at the right, 54 dp high; in landscape as wide as in portrait.
+		android.util.DisplayMetrics dm = c.getResources().getDisplayMetrics();
+		int scr = Math.min(dm.widthPixels, dm.heightPixels);
+		int bw = box.getWidth() > 0 ? box.getWidth() : dm.widthPixels;
+		int gap = px(8), total = Math.min(scr - 2 * barSide, bw - barSide - barRight), half = (total - gap) / 2;
+		if (layerOn) {
+			m.legLeft = barSide;
+			m.legW = half;
+			m.legH = px(54);
+			m.legBottom = barBottom;
+		} else m.legW = 0;
+		m.legendLift = 0;
 		if (!want) {
 			if (bar != null) {
 				stopPlay(true);
 				box.removeView(bar);
 				bar = null;
-				m.legendLift = 0;
-				m.invalidate();
 			}
+			m.invalidate();
 			return;
 		}
+		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(half, px(54), Gravity.BOTTOM | Gravity.LEFT);
+		lp.setMargins(barSide + half + gap, 0, 0, barBottom);
 		if (bar == null) {
 			bar = new Hours(c);
-			FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(64), Gravity.BOTTOM);
-			lp.setMargins(barSide, 0, barRight, barBottom);
 			box.addView(bar, lp);
-			m.legendLift = px(64) + barBottom - px(14);
-			m.invalidate();
-		}
+		} else bar.setLayoutParams(lp);
+		m.invalidate();
 		bar.invalidate();
 	}
 
@@ -394,11 +406,11 @@ final class MapTools {
 		}
 
 		private float x0() {
-			return px(60);
+			return px(56);
 		}
 
 		private float x1() {
-			return getWidth() - px(18);
+			return getWidth() - px(14);
 		}
 
 		@Override
@@ -410,7 +422,7 @@ final class MapTools {
 			Glass.drawPanel(cv, p, r, h / 2f, dark, dp);
 			int ink = Theme.ink(dark), dim = Theme.dim(dark), acc = Theme.swatch(Theme.pal, dark);
 			// ▶ / ❚❚ in a disc.
-			float cx = px(32), cy = h / 2f, rr = px(20);
+			float cx = px(28), cy = h / 2f, rr = px(19);
 			p.setStyle(Paint.Style.FILL);
 			p.setColor(acc);
 			cv.drawCircle(cx, cy, rr, p);
@@ -427,7 +439,7 @@ final class MapTools {
 				cv.drawPath(t, p);
 			}
 			int n = hs.length, now = m.hourNow(), f = m.frame() < 0 ? now : m.frame();
-			float a = x0(), b = x1(), y = h * 0.38f;
+			float a = x0(), b = x1(), y = h * 0.36f;
 			p.setStrokeCap(Paint.Cap.ROUND);
 			p.setStrokeWidth(px(4));
 			p.setColor(Glass.alpha(ink, 0.18f));
@@ -447,17 +459,17 @@ final class MapTools {
 			p.setColor(Theme.page(dark));
 			cv.drawCircle(fx, y, px(3), p);
 			p.setTypeface(Fonts.bold(getContext()));
-			p.setTextSize(px(13));
+			p.setTextSize(px(11.5f));
 			p.setTextAlign(Paint.Align.LEFT);
 			p.setColor(dim);
-			float ty = h - px(10);
+			float ty = h - px(9);
 			cv.drawText(hs[0], a - px(4), ty, p);
 			p.setTextAlign(Paint.Align.RIGHT);
 			cv.drawText(hs[n - 1], b + px(4), ty, p);
 			p.setTextAlign(Paint.Align.CENTER);
 			p.setColor(ink);
 			String lab = f == now && m.frame() < 0 ? Tr.t("now", "acum") : hs[Math.max(0, f)];
-			float lx = Math.max(a + px(52), Math.min(b - px(52), fx));
+			float lx = Math.max(a + px(44), Math.min(b - px(44), fx));
 			cv.drawText(lab, lx, ty, p);
 		}
 
@@ -468,7 +480,7 @@ final class MapTools {
 			if (e.getAction() == MotionEvent.ACTION_DOWN) return true;
 			if (e.getAction() != MotionEvent.ACTION_UP && e.getAction() != MotionEvent.ACTION_MOVE) return true;
 			float x = e.getX();
-			if (x < px(56)) {
+			if (x < px(52)) {
 				if (e.getAction() == MotionEvent.ACTION_UP) play();
 				return true;
 			}

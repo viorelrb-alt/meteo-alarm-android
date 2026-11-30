@@ -37,6 +37,8 @@ final class WxMap {
 	}
 
 	private double[] poly;
+	/** v2.270: the compact legend's box as parts of the map's width (Screen.wxLeg), null = the usual legend. */
+	float[] leg;
 
 	/** v2.200 (Viorel): POLY = a parcel's corners: the map shows the parcel with its outline. */
 	void set(int w, int h, int r, double la, double lo, double[] poly, boolean dark, boolean imperial, int k) {
@@ -126,6 +128,18 @@ final class WxMap {
 		m.setImperial(imperial);
 		// v2.242: room for the hours' bar (112 + 16 + 8 of the screen's units, R = 24.5 of them) under the legend.
 		float lift = k > 0 ? r / 24.5f * 136 - 22 * ctx.getResources().getDisplayMetrics().density : 0;
+		// v2.270 (Viorel 30.11, macheta 04): the compact legend at the bottom left, beside the hours.
+		if (leg != null && leg[1] > 0) {
+			lift = 0;
+			float nl = leg[0] * w, nw = leg[1] * w, nh = leg[2] * w, nb = leg[3] * w;
+			if (Math.abs(m.legW - nw) > 0.5f || Math.abs(m.legH - nh) > 0.5f || Math.abs(m.legLeft - nl) > 0.5f || Math.abs(m.legBottom - nb) > 0.5f) {
+				m.legLeft = nl;
+				m.legW = nw;
+				m.legH = nh;
+				m.legBottom = nb;
+				again = true;
+			}
+		}
 		if (Math.abs(m.legendLift - lift) > 0.5f) {
 			m.legendLift = lift;
 			again = true;

@@ -1,11 +1,13 @@
-Current version: v.2.260 · 30.11.2026
-» Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
+Current version: v.2.270 · 30.11.2026
+» Labels and moving in Towns, Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
 @help HELP
 - One section at a time, with search; the find shows in the middle of the screen.
 @map WEATHER MAP
 - Parcels, search and earthquake maps: the GPS dot, ⌖ and ≡ layers; ▶ on the Parcels map.
 - The blue dot is your phone; the ⌖ button centres the map on you.
 - Snow instead of Rain when it snows; the colour bar marks the range on the map.
+@city TOWNS
+- Long press: tick, move with the move sign, Label (Home, Farm or your own name) and Delete.
 @bell NOTIFICATIONS
 - Morning summary (6–10): high and low, the best hours outside, biometeo.
 - ⚙︎ › Notifications › Permissions opens the permissions page.

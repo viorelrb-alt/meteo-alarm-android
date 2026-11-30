@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Foláirimh agus iompar › Mód nuashonraithe ▾: Ó Íoslódálacha (ar dtús) nó Ón aip. Ón aip: is é an chéad nuashonrú eile an leagan a fhéadann aipeanna a shuiteáil; tuairiscíonn Play Protect é mar dhíobhálach, tapáil "Suiteáil ar aon nós". Ansin tosaíonn Suiteáil an tsuiteáil é féin; ní dhéanann tú ach í a dheimhniú. Tar éis íoslódáil nua, téann an sean-APK sa bhruscar.
 Other maps	Na léarscáileanna eile
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Taispeánann léarscáileanna na gCeapach, an chuardaigh agus an chreatha talún do phonc gorm freisin; láraíonn ⌖ an léarscáil ort, roghnaíonn ≡ Léarscáil nó Satailít agus sraith aimsire. Ar na Ceapacha, le sraith ar siúl, seinneann ▶ thíos na huaireanta.
+Weather map: show only the buttons' icons	Léarscáil aimsire: deilbhíní na gcnaipí amháin
+Weather map: show the buttons' names	Léarscáil aimsire: taispeáin ainmneacha na gcnaipí
+Edit the towns: move, label, delete	Cuir na bailte in eagar: bog, lipéad, scrios
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tapáil baile chun tic a chur leis. Coinnigh an comhartha bogtha ar dheis agus tarraing suas nó síos: is é ord an liosta ord na scáileán.
+Label	Lipéad
+Tick one town to give it a label.	Cuir tic le baile amháin chun lipéad a thabhairt dó.
+Tick the towns to delete.	Cuir tic leis na bailte le scriosadh.
+Label for 	Lipéad do 
+Your label	Do lipéad
+Home	Baile
+Farm	Feirm
+Remove	Bain
+unavailable	níl ar fáil
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Taispeánann na cnaipí a n-ainmneacha ar feadh 3 soicind, ansin na deilbhíní amháin; filleann ‹ iad, taispeánann › na hainmneacha arís.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Tá an eochair agus na huaireanta i ndiaidh a chéile ag bun na léarscáile, chomh leathan i dtírdhreach is atá i bportráid.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Osclaíonn sé liosta na mbailte; tá a phríomhscáileán féin ag gach ceann, in ord an liosta (an chéad cheann: giuirléidí agus fógraí). Gloine formhéadúcháin: an léarscáil leis an gcuardach (do thír féin ar dtús), Sonraí agus Cuir leis. Le brú fada ar bhaile nó ar an gcomhartha bogtha thuas osclaítear an t-eagarthóireacht: cuir tic le bailte, tarraing comhartha bogtha cárta suas nó síos, Lipéad (Baile, Feirm nó d'ainm féin) agus Scrios (ní an baile deireanach riamh).

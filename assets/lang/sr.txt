@@ -1901,3 +1901,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Упозорења и понашање › Режим ажурирања ▾: Из Преузимања (на почетку) или Из апликације. Из апликације: следеће ажурирање је верзија која сме да инсталира апликације; Play Protect је пријављује као штетну, додирни „Ипак инсталирај”. Затим Инсталирај сам покреће инсталацију; ти је само потврдиш. После новог преузимања стари APK иде у корпу.
 Other maps	Остале мапе
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Мапе Парцеле, претрага и земљотрес такође приказују твоју плаву тачку; ⌖ центрира мапу на тебе, ≡ бира Мапу или Сателит и временски слој. На Парцелама, са укљученим слојем, ▶ доле пушта сате.
+Weather map: show only the buttons' icons	Временска карта: само иконе дугмади
+Weather map: show the buttons' names	Временска карта: прикажи називе дугмади
+Edit the towns: move, label, delete	Уреди места: премести, ознака, обриши
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Додирни место да га означиш. Држи знак за премештање десно и превуци горе или доле: редослед листе је редослед екрана.
+Label	Ознака
+Tick one town to give it a label.	Означи једно место да му даш ознаку.
+Tick the towns to delete.	Означи места за брисање.
+Label for 	Ознака за 
+Your label	Твоја ознака
+Home	Кућа
+Farm	Фарма
+Remove	Уклони
+unavailable	недоступно
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Дугмад показују називе 3 секунде, затим само иконе; ‹ их скупља, › поново показује називе.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Легенда и сати стоје у једном реду на дну карте, положено исто широки као усправно.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Отвара листу места; свако има свој главни екран, редоследом листе (прво: виџети и обавештења). Лупа: карта са претрагом (прво твоја земља), Детаљи и Додај. Дуги притисак на место или знак за премештање горе отвара уређивање: означаваш места, превлачиш знак за премештање картице горе или доле, Ознака (Кућа, Фарма или твој назив) и Обриши (никад последње место).

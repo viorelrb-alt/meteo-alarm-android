@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Advarsler og adfærd › Opdateringstilstand ▾: Fra Overførsler (først) eller Fra appen. Fra appen: næste opdatering er versionen, der må installere apps; Play Protect melder den som skadelig, tryk på "Installer alligevel". Derefter starter Installer selv installationen; du bekræfter den bare. Efter en ny overførsel ryger den gamle APK i papirkurven.
 Other maps	De andre kort
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Kortene Marker, søgning og jordskælv viser også din blå prik; ⌖ centrerer kortet på dig, ≡ vælger Kort eller Satellit og et vejrlag. På Marker, med et lag slået til, afspiller ▶ nederst timerne.
+Weather map: show only the buttons' icons	Vejrkort: kun knappernes ikoner
+Weather map: show the buttons' names	Vejrkort: vis knappernes navne
+Edit the towns: move, label, delete	Rediger byerne: flyt, etiket, slet
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tryk på en by for at markere den. Hold flyttetegnet til højre og træk op eller ned: listens rækkefølge er skærmenes rækkefølge.
+Label	Etiket
+Tick one town to give it a label.	Markér én by for at give den en etiket.
+Tick the towns to delete.	Markér byerne, der skal slettes.
+Label for 	Etiket til 
+Your label	Din etiket
+Home	Hjem
+Farm	Gård
+Remove	Fjern
+unavailable	ikke tilgængelig
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Knapperne viser deres navne i 3 sekunder, derefter kun ikonerne; ‹ folder dem sammen, › viser navnene igen.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Signaturforklaringen og timerne står på én række nederst på kortet, lige så brede i liggende som i stående format.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Åbner listen over byer; hver har sin egen hovedskærm i listens rækkefølge (den første: widgets og meddelelser). Lup: kortet med søgning (dit land først), Detaljer og Tilføj. Et langt tryk på en by eller flyttetegnet øverst åbner redigeringen: markér byer, træk et korts flyttetegn op eller ned, Etiket (Hjem, Gård eller dit eget navn) og Slet (aldrig den sidste by).
