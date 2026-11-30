@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Ma földrengés volt. Megnyitja a Földrengések oldalt.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Bal oldalon lebeg, a „Frissítve” gomb sorában: csak azon a napon, amikor földrengés volt az országodban, vagy egy másik ország rengését valószínűleg érezni lehetett a településeden; a nap végén eltűnik. Mutatja a nevét és remeg, amíg a „Frissítve” az időt mutatja, aztán kerek marad. Egy érintés megnyitja: ⚙︎ › Földrengések.
 The page is of the town of the screen shown.	Az oldal a megjelenített képernyő településéé.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	A frissítés nem lett telepítve.
+Samsung's Auto Blocker may have stopped it.	Lehet, hogy a Samsung Auto Blocker állította le.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Kapcsold ki itt: Beállítások › Biztonság és adatvédelem › Auto Blocker, majd próbáld újra. Utána újra bekapcsolhatod.
+Open Settings	Beállítások megnyitása
+Download again	Letöltés újra
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Nyisd meg a letöltött fájlt az értesítésből vagy a Letöltések közül, és erősítsd meg a telepítést, vagy töltsd le újra.

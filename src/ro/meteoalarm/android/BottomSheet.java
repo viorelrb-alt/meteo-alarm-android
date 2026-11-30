@@ -33,6 +33,11 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	private final View closeX;
 	private SizeOverlay sizer;
 	private boolean sized;
+	/** v2.232: the box above the text (note()), hidden by show(). */
+	private final LinearLayout note, noteCard;
+	private final TextView noteStatus, noteHead, noteText;
+	private final Button noteBtn;
+	private Runnable onNote;
 
 	BottomSheet(Context c) {
 		super(c);
@@ -147,7 +152,48 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 				super.onMeasure(wSpec, MeasureSpec.makeMeasureSpec(max, MeasureSpec.AT_MOST));
 			}
 		};
-		scroll.addView(text);
+		// v2.232 (Viorel, as KoLib 3.6): a box above the text (update not installed: Samsung's Auto Blocker).
+		LinearLayout body = new LinearLayout(c);
+		body.setOrientation(LinearLayout.VERTICAL);
+		note = new LinearLayout(c);
+		note.setOrientation(LinearLayout.VERTICAL);
+		note.setVisibility(GONE);
+		noteStatus = new TextView(c);
+		noteStatus.setTypeface(Fonts.bold(c));
+		note.addView(noteStatus);
+		noteCard = new LinearLayout(c);
+		noteCard.setOrientation(LinearLayout.VERTICAL);
+		noteCard.setPadding((int) (16 * dp), (int) (14 * dp), (int) (8 * dp), (int) (4 * dp));
+		noteHead = new TextView(c);
+		noteHead.setTypeface(Fonts.bold(c));
+		noteHead.setPadding(0, 0, (int) (8 * dp), 0);
+		noteCard.addView(noteHead);
+		noteText = new TextView(c);
+		noteText.setTypeface(Fonts.reg(c));
+		noteText.setLineSpacing(0, 1.15f);
+		noteText.setPadding(0, (int) (4 * dp), (int) (8 * dp), 0);
+		noteCard.addView(noteText);
+		noteBtn = new Button(c);
+		noteBtn.setTypeface(Fonts.bold(c));
+		noteBtn.setAllCaps(false);
+		noteBtn.setBackgroundColor(0);
+		noteBtn.setMinHeight((int) (48 * dp));
+		noteBtn.setPadding((int) (12 * dp), 0, (int) (12 * dp), 0);
+		LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
+		bl.gravity = Gravity.END;
+		noteCard.addView(noteBtn, bl);
+		noteBtn.setOnClickListener(new OnClickListener() {
+			public void onClick(View v) {
+				if (onNote != null) onNote.run();
+			}
+		});
+		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+		cl.topMargin = (int) (8 * dp);
+		cl.bottomMargin = (int) (14 * dp);
+		note.addView(noteCard, cl);
+		body.addView(note, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		body.addView(text, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		scroll.addView(body);
 		LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
 		sl.topMargin = (int) (12 * dp);
 		sheet.addView(scroll, sl);
@@ -345,6 +391,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		scroll.requestLayout();
 		left.setVisibility(GONE);
 		onLeft = null;
+		note.setVisibility(GONE);
+		onNote = null;
 		sizeBar(false);
 		cancelable = closeLabel != null;
 		closeX.setContentDescription(closeLabel);
@@ -371,6 +419,35 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 
 	void setMessage(String msg) {
 		text.setText(msg);
+	}
+
+	/**
+	 * v2.232 (Viorel 2026-11-30, as KoLib 3.6): above the text, STATUS in bold and a box with HEAD,
+	 * TEXT and a button BUTTON on its right (ACTION); after show, which removes it. STATUS or the
+	 * box may be null. The colours are the theme's (the button in its own colour), the sizes the Aa's.
+	 */
+	void note(String status, String head, String body, String button, Runnable action) {
+		Context c = getContext();
+		float z = TextSize.get(c);
+		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark);
+		noteStatus.setVisibility(status == null ? GONE : VISIBLE);
+		noteStatus.setText(status);
+		noteStatus.setTextColor(ink);
+		TextSize.size(noteStatus, 17, z);
+		noteCard.setVisibility(head == null ? GONE : VISIBLE);
+		noteCard.setBackground(shape(ro.meteoalarm.android.core.Theme.card(dark), Glass.edge(dark), 16 * dp, dp, false));
+		noteHead.setText(head);
+		noteHead.setTextColor(ink);
+		TextSize.size(noteHead, 17, z);
+		noteText.setText(body);
+		noteText.setTextColor(dim);
+		TextSize.size(noteText, 15, z);
+		noteBtn.setText(button);
+		noteBtn.setTextColor(ro.meteoalarm.android.core.Theme.swatch(ro.meteoalarm.android.core.Theme.pal, dark));
+		TextSize.size(noteBtn, 16, z);
+		noteBtn.setVisibility(button == null ? GONE : VISIBLE);
+		onNote = action;
+		note.setVisibility(VISIBLE);
 	}
 
 	/** A button on the left of the row (after show, which removes it). */

@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Danes potres. Odpre stran Potresi.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Lebdi levo, v vrstici gumba »posodobljeno«: samo na dan s potresom v tvoji državi ali s potresom iz druge države, ki so ga v tvojem kraju verjetno čutili; ob koncu dneva izgine. Kaže svoje ime in se trese, dokler »posodobljeno« kaže uro, nato ostane okrogel. Dotik odpre ⚙︎ › Potresi.
 The page is of the town of the screen shown.	Stran velja za kraj prikazanega zaslona.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Posodobitev ni bila nameščena.
+Samsung's Auto Blocker may have stopped it.	Morda jo je ustavil Samsungov Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Izklopite ga v Nastavitve › Varnost in zasebnost › Auto Blocker in poskusite znova. Pozneje ga lahko spet vklopite.
+Open Settings	Odpri nastavitve
+Download again	Prenesi znova
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Odprite preneseno datoteko iz obvestila ali iz Prenosov in potrdite namestitev ali jo prenesite znova.

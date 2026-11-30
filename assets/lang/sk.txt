@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Dnes zemetrasenie. Otvorí stránku Zemetrasenia.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Pláva vľavo, v riadku tlačidla „aktualizované“: len v deň so zemetrasením v tvojej krajine alebo s otrasom z inej krajiny, ktorý bolo v tvojej obci pravdepodobne cítiť; na konci dňa zmizne. Ukazuje svoj názov a chveje sa, kým „aktualizované“ ukazuje čas, potom zostane okrúhle. Ťuknutie otvorí ⚙︎ › Zemetrasenia.
 The page is of the town of the screen shown.	Stránka patrí obci zobrazenej obrazovky.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Aktualizácia nebola nainštalovaná.
+Samsung's Auto Blocker may have stopped it.	Možno ju zastavil Auto Blocker od Samsungu.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Vypnite ho v Nastavenia › Zabezpečenie a súkromie › Auto Blocker a skúste to znova. Potom ho môžete znova zapnúť.
+Open Settings	Otvoriť nastavenia
+Download again	Stiahnuť znova
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Otvorte stiahnutý súbor z upozornenia alebo zo Stiahnutých súborov a potvrďte inštaláciu, alebo ho stiahnite znova.

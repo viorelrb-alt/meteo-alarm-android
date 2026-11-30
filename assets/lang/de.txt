@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Heute ein Erdbeben. Öffnet die Seite Erdbeben.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Schwebt links, in der Zeile der Taste „aktualisiert“: nur an einem Tag mit einem Erdbeben in deinem Land oder einem aus einem anderen Land, das in deinem Ort wahrscheinlich zu spüren war; sie verschwindet am Ende des Tages. Sie zeigt ihren Namen und zittert, solange „aktualisiert“ die Uhrzeit zeigt, dann bleibt sie rund. Ein Tippen öffnet ⚙︎ › Erdbeben.
 The page is of the town of the screen shown.	Die Seite gilt für den Ort des angezeigten Bildschirms.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Das Update wurde nicht installiert.
+Samsung's Auto Blocker may have stopped it.	Vielleicht hat Samsungs Auto Blocker es gestoppt.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Schalte ihn unter Einstellungen › Sicherheit und Datenschutz › Auto Blocker aus und versuche es erneut. Danach kannst du ihn wieder einschalten.
+Open Settings	Einstellungen öffnen
+Download again	Erneut herunterladen
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Öffne die heruntergeladene Datei über die Benachrichtigung oder unter Downloads und bestätige die Installation, oder lade sie erneut herunter.

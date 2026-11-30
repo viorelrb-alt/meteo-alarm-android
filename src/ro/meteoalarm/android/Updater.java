@@ -258,6 +258,11 @@ final class Updater {
 		r.version = p.getString("updAvail", "");
 		r.apkUrl = p.getString("updUrl", "");
 		r.page = p.getString("updPage", "");
+		// v2.232: downloaded already and not installed: the window that says so (Auto Blocker on Samsung).
+		if (r.version.equals(notInstalled())) {
+			prefs().edit().putBoolean("updTriedSaid", false).apply();
+			if (afterDownload()) return;
+		}
 		Log.i(a, "UPDATE", "caseta din ⚙︎: descarc v" + r.version);
 		browse(r);
 	}
@@ -367,6 +372,11 @@ final class Updater {
 				browse(r);
 			}
 		}, close());
+		// v2.232: this version was downloaded already and is still not installed: say so (as KoLib 3.6).
+		if (r.version.equals(notInstalled())) {
+			notInstalledNote();
+			return;
+		}
 		if (!autoBlockerPhone()) sheet.setLeft(Tr.t("Security", "Securitate"), new Runnable() {
 			public void run() {
 				openAutoBlocker(a);
@@ -390,6 +400,7 @@ final class Updater {
 		i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
 		try {
 			a.startActivity(i);
+			tried(r);
 			Log.i(a, "UPDATE", "descărcarea v" + r.version + " deschisă în browser: " + url);
 			sheet.show(t, Tr.t("The download opens in the browser. When it is done, open the file from the notification or from Downloads and confirm the install. The first time, the phone asks you to allow installs from the browser.",
 					"Descărcarea se deschide în browser. Când se termină, deschide fișierul din notificare sau din Descărcări și confirmă instalarea. Prima dată, telefonul îți cere să permiți instalarea din browser."), null, null, Tr.t("Close", "Închide"));
@@ -398,6 +409,77 @@ final class Updater {
 			sheet.show(t, Tr.t("No browser could be opened. The new version is at github.com/viorelrb-alt/meteo-alarm-android/releases.",
 					"Nu s-a putut deschide niciun browser. Versiunea nouă e la github.com/viorelrb-alt/meteo-alarm-android/releases."), null, null, Tr.t("Close", "Închide"));
 		}
+	}
+
+	/** v2.232: the time the browser needs to download the new version before we ask about it. */
+	private static final long TRY_MS = 45000;
+
+	/** v2.232: the download of R was opened in the browser (from the version installed now). */
+	private void tried(Release r) {
+		prefs().edit().putString("updTried", r.version).putString("updTriedFrom", installed()).putLong("updTriedAt", System.currentTimeMillis())
+				.putString("updTriedUrl", r.apkUrl).putString("updTriedPage", r.page).putBoolean("updTriedSaid", false).apply();
+	}
+
+	/**
+	 * v2.232 (Viorel 2026-11-30, as KoLib 3.6): the version whose download was opened at least
+	 * TRY_MS ago while this version is still installed (so it was not installed), or null.
+	 */
+	String notInstalled() {
+		SharedPreferences p = prefs();
+		String v = p.getString("updTried", "");
+		if (v.length() == 0) return null;
+		if (!installed().equals(p.getString("updTriedFrom", ""))) {
+			// Installed since (or another version): forget it.
+			p.edit().remove("updTried").remove("updTriedFrom").remove("updTriedAt").remove("updTriedSaid").apply();
+			return null;
+		}
+		return System.currentTimeMillis() - p.getLong("updTriedAt", 0) >= TRY_MS ? v : null;
+	}
+
+	/**
+	 * v2.232 (Viorel 2026-11-30, as KoLib 3.6): back in the app after the download was opened and
+	 * the new version is still not installed: the window says so, once for that version, with the
+	 * Auto Blocker box on Samsung phones. True when it was shown.
+	 */
+	boolean afterDownload() {
+		final String v = notInstalled();
+		if (v == null || prefs().getBoolean("updTriedSaid", false) || sheet.isOpen()) return false;
+		prefs().edit().putBoolean("updTriedSaid", true).apply();
+		final Release r = new Release();
+		SharedPreferences p = prefs();
+		r.version = v;
+		r.apkUrl = p.getString("updTriedUrl", "");
+		r.page = p.getString("updTriedPage", "");
+		Log.i(a, "UPDATE", "v" + v + " descărcată, dar neinstalată" + (autoBlockerPhone() ? " (Samsung: poate Auto Blocker)" : ""));
+		String msg = Tr.t("Installed: v", "Instalată: v") + installed() + "    " + Tr.t("New: v", "Nouă: v") + v + "\n\n"
+				+ Tr.t("Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.",
+						"Deschide fișierul descărcat din notificare sau din Descărcări și confirmă instalarea, sau descarc-o din nou.")
+				+ "\n\n" + protectNote(en);
+		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + v, msg, Tr.t("Download again", "Descarcă din nou"), new Runnable() {
+			public void run() {
+				browse(r);
+			}
+		}, Tr.t("Not now", "Nu acum"));
+		notInstalledNote();
+		return true;
+	}
+
+	/** v2.232: "The update was not installed." and, on Samsung, the Auto Blocker box with Open Settings. */
+	private void notInstalledNote() {
+		String st = Tr.t("The update was not installed.", "Actualizarea nu a fost instalată.");
+		if (!autoBlockerPhone()) {
+			sheet.note(st, null, null, null, null);
+			return;
+		}
+		sheet.note(st, Tr.t("Samsung's Auto Blocker may have stopped it.", "Poate că Auto Blocker de la Samsung a oprit-o."),
+				Tr.t("Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.",
+						"Dezactivează-l din Setări › Securitate și confidențialitate › Auto Blocker, apoi încearcă din nou. Îl poți reactiva după aceea."),
+				Tr.t("Open Settings", "Deschide Setările"), new Runnable() {
+					public void run() {
+						Log.i(a, "UPDATE", "Auto Blocker: deschid setările");
+						openAutoBlocker(a);
+					}
+				});
 	}
 
 	/** A Samsung phone with One UI 6 or newer (Android 14+), where Auto Blocker exists. */

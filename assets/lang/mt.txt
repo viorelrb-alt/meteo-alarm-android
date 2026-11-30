@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Terremot illum. Tiftaħ il-paġna Terremoti.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Tgħum fuq ix-xellug, fil-linja tal-buttuna “aġġornat”: biss f’jum b’terremot f’pajjiżek, jew wieħed minn pajjiż ieħor li x’aktarx inħass fil-lokalità tiegħek; tisparixxi fi tmiem il-jum. Turi isimha u titriegħed sakemm “aġġornat” juri l-ħin, imbagħad tibqa’ tonda. Tmissa tiftaħ ⚙︎ › Terremoti.
 The page is of the town of the screen shown.	Il-paġna hija tal-lokalità tal-iskrin muri.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	L-aġġornament ma ġiex installat.
+Samsung's Auto Blocker may have stopped it.	Forsi waqqfu l-Auto Blocker ta' Samsung.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Itfih minn Settings › Sigurtà u privatezza › Auto Blocker, imbagħad erġa' pprova. Tista' terġa' tixgħelu wara.
+Open Settings	Iftaħ is-Settings
+Download again	Erġa' niżżel
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Iftaħ il-fajl imniżżel min-notifika jew minn Downloads u kkonferma l-installazzjoni, jew erġa' niżżlu.

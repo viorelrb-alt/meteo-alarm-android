@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Vandaag een aardbeving. Opent de pagina Aardbevingen.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Zweeft links, op de rij van de knop „bijgewerkt”: alleen op een dag met een aardbeving in je land, of een uit een ander land die in je plaats waarschijnlijk gevoeld werd; hij verdwijnt aan het eind van de dag. Hij toont zijn naam en trilt zolang „bijgewerkt” de tijd toont, daarna blijft hij rond. Een tik opent ⚙︎ › Aardbevingen.
 The page is of the town of the screen shown.	De pagina hoort bij de plaats van het getoonde scherm.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	De update is niet geïnstalleerd.
+Samsung's Auto Blocker may have stopped it.	Misschien heeft Auto Blocker van Samsung hem tegengehouden.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Zet hem uit via Instellingen › Beveiliging en privacy › Auto Blocker en probeer het opnieuw. Daarna kun je hem weer aanzetten.
+Open Settings	Instellingen openen
+Download again	Opnieuw downloaden
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Open het gedownloade bestand via de melding of via Downloads en bevestig de installatie, of download het opnieuw.

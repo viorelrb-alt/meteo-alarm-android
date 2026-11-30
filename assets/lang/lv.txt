@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Šodien zemestrīce. Atver lapu Zemestrīces.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Peld kreisajā pusē, pogas “atjaunināts” rindā: tikai dienā, kad tavā valstī bija zemestrīce vai citas valsts zemestrīce, visticamāk, bija jūtama tavā apdzīvotajā vietā; dienas beigās pazūd. Tā rāda savu nosaukumu un trīc, kamēr “atjaunināts” rāda laiku, pēc tam paliek apaļa. Pieskāriens atver ⚙︎ › Zemestrīces.
 The page is of the town of the screen shown.	Lapa attiecas uz parādītā ekrāna apdzīvoto vietu.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Atjauninājums netika instalēts.
+Samsung's Auto Blocker may have stopped it.	Iespējams, to apturēja Samsung Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Izslēdziet to sadaļā Iestatījumi › Drošība un konfidencialitāte › Auto Blocker un mēģiniet vēlreiz. Pēc tam to var atkal ieslēgt.
+Open Settings	Atvērt iestatījumus
+Download again	Lejupielādēt vēlreiz
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Atveriet lejupielādēto failu no paziņojuma vai mapes Lejupielādes un apstipriniet instalēšanu, vai lejupielādējiet to vēlreiz.

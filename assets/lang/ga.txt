@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Crith talún inniu. Osclaíonn sé an leathanach Creathanna talún.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Snámhann sé ar chlé, ar líne an chnaipe “nuashonraithe”: ach amháin ar lá a raibh crith talún i do thír, nó ceann ó thír eile a mhothaigh do bhaile is dócha; imíonn sé ag deireadh an lae. Taispeánann sé a ainm agus croitheann sé fad a thaispeánann “nuashonraithe” an t-am, ansin fanann sé cruinn. Osclaíonn tapáil ⚙︎ › Creathanna talún.
 The page is of the town of the screen shown.	Baineann an leathanach le baile an scáileáin a thaispeántar.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Níor suiteáladh an nuashonrú.
+Samsung's Auto Blocker may have stopped it.	B'fhéidir gur stop Auto Blocker Samsung é.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Múch é i Socruithe › Slándáil agus príobháideacht › Auto Blocker, ansin bain triail eile as. Is féidir leat é a chasadh air arís ina dhiaidh sin.
+Open Settings	Oscail Socruithe
+Download again	Íoslódáil arís
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Oscail an comhad íoslódáilte ón bhfógra nó ó Íoslódálacha agus deimhnigh an suiteáil, nó íoslódáil arís é.

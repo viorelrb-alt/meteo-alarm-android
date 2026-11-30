@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Σεισμός σήμερα. Ανοίγει τη σελίδα Σεισμοί.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Επιπλέει αριστερά, στη σειρά του κουμπιού «ενημερώθηκε»: μόνο τη μέρα με σεισμό στη χώρα σου ή με σεισμό από άλλη χώρα που πιθανότατα έγινε αισθητός στον τόπο σου· εξαφανίζεται στο τέλος της μέρας. Δείχνει το όνομά του και τρέμει όσο το «ενημερώθηκε» δείχνει την ώρα, μετά μένει στρογγυλό. Ένα άγγιγμα ανοίγει ⚙︎ › Σεισμοί.
 The page is of the town of the screen shown.	Η σελίδα αφορά τον τόπο της οθόνης που εμφανίζεται.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Η ενημέρωση δεν εγκαταστάθηκε.
+Samsung's Auto Blocker may have stopped it.	Ίσως τη σταμάτησε το Auto Blocker της Samsung.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Απενεργοποιήστε το από Ρυθμίσεις › Ασφάλεια και απόρρητο › Auto Blocker και δοκιμάστε ξανά. Μπορείτε να το ενεργοποιήσετε ξανά μετά.
+Open Settings	Άνοιγμα ρυθμίσεων
+Download again	Λήψη ξανά
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Ανοίξτε το αρχείο που κατέβηκε από την ειδοποίηση ή από τις Λήψεις και επιβεβαιώστε την εγκατάσταση, ή κατεβάστε το ξανά.

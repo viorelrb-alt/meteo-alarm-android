@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Täna maavärin. Avab lehe Maavärinad.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Hõljub vasakul, nupu „uuendatud” real: ainult päeval, mil sinu riigis oli maavärin või teisest riigist pärit maavärin oli sinu asulas tõenäoliselt tuntav; päeva lõpus kaob. See näitab oma nime ja väriseb seni, kuni „uuendatud” näitab kellaaega, siis jääb ümmarguseks. Puudutus avab ⚙︎ › Maavärinad.
 The page is of the town of the screen shown.	Leht on kuvatud ekraani asula kohta.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Uuendust ei paigaldatud.
+Samsung's Auto Blocker may have stopped it.	Võib-olla peatas selle Samsungi Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Lülita see välja: Seaded › Turvalisus ja privaatsus › Auto Blocker, ja proovi uuesti. Pärast võid selle uuesti sisse lülitada.
+Open Settings	Ava seaded
+Download again	Laadi uuesti alla
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Ava allalaaditud fail teavitusest või kaustast Allalaadimised ja kinnita paigaldus, või laadi see uuesti alla.

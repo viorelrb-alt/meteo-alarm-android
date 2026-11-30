@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Сьогодні землетрус. Відкриває сторінку Землетруси.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Плаває ліворуч, у ряду кнопки «оновлено»: лише в день землетрусу у твоїй країні або землетрусу з іншої країни, який, імовірно, відчувався у твоєму населеному пункті; зникає наприкінці дня. Показує свою назву й тремтить, доки «оновлено» показує час, потім залишається круглою. Дотик відкриває ⚙︎ › Землетруси.
 The page is of the town of the screen shown.	Сторінка стосується населеного пункту показаного екрана.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Оновлення не встановлено.
+Samsung's Auto Blocker may have stopped it.	Можливо, його зупинив Auto Blocker від Samsung.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Вимкніть його в Налаштування › Безпека і конфіденційність › Auto Blocker і спробуйте ще раз. Потім його можна знову ввімкнути.
+Open Settings	Відкрити налаштування
+Download again	Завантажити знову
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Відкрийте завантажений файл зі сповіщення або з Завантажень і підтвердьте встановлення, або завантажте його знову.

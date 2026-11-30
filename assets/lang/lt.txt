@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Šiandien žemės drebėjimas. Atveria puslapį Žemės drebėjimai.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Plūduriuoja kairėje, mygtuko „atnaujinta“ eilutėje: tik tą dieną, kai tavo šalyje buvo žemės drebėjimas arba kitos šalies drebėjimas tikriausiai buvo jaučiamas tavo vietovėje; dienos pabaigoje dingsta. Rodo savo pavadinimą ir dreba, kol „atnaujinta“ rodo laiką, paskui lieka apvalus. Bakstelėjimas atveria ⚙︎ › Žemės drebėjimai.
 The page is of the town of the screen shown.	Puslapis skirtas rodomo ekrano vietovei.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Atnaujinimas nebuvo įdiegtas.
+Samsung's Auto Blocker may have stopped it.	Galbūt jį sustabdė Samsung Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Išjunkite jį: Nustatymai › Sauga ir privatumas › Auto Blocker, tada bandykite dar kartą. Vėliau galite vėl jį įjungti.
+Open Settings	Atidaryti nustatymus
+Download again	Atsisiųsti dar kartą
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Atidarykite atsisiųstą failą iš pranešimo arba iš Atsisiuntimų ir patvirtinkite diegimą, arba atsisiųskite jį dar kartą.

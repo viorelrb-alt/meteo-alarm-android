@@ -1971,3 +1971,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Terremoto hoy. Abre la página Terremotos.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Flota a la izquierda, en la fila del botón «actualizado»: solo el día en que hay un terremoto en tu país, o uno de otro país que probablemente se sintió en tu localidad; desaparece al final del día. Muestra su nombre y tiembla mientras «actualizado» muestra la hora; luego queda redondo. Un toque abre ⚙︎ › Terremotos.
 The page is of the town of the screen shown.	La página es de la localidad de la pantalla mostrada.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	La actualización no se instaló.
+Samsung's Auto Blocker may have stopped it.	Puede que Auto Blocker de Samsung la haya detenido.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Desactívalo en Ajustes › Seguridad y privacidad › Auto Blocker y vuelve a intentarlo. Después puedes activarlo de nuevo.
+Open Settings	Abrir Ajustes
+Download again	Descargar de nuevo
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Abre el archivo descargado desde la notificación o desde Descargas y confirma la instalación, o descárgalo de nuevo.

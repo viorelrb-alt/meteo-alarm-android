@@ -1853,3 +1853,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Jordskælv i dag. Åbner siden Jordskælv.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Svæver til venstre, på rækken med knappen „opdateret“: kun på en dag med et jordskælv i dit land eller et fra et andet land, der sandsynligvis kunne mærkes i din by; den forsvinder ved dagens slutning. Den viser sit navn og ryster, så længe „opdateret“ viser klokkeslættet, og bliver derefter rund. Et tryk åbner ⚙︎ › Jordskælv.
 The page is of the town of the screen shown.	Siden gælder byen på den viste skærm.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Opdateringen blev ikke installeret.
+Samsung's Auto Blocker may have stopped it.	Samsungs Auto Blocker kan have stoppet den.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Slå den fra i Indstillinger › Sikkerhed og privatliv › Auto Blocker, og prøv igen. Du kan slå den til igen bagefter.
+Open Settings	Åbn Indstillinger
+Download again	Download igen
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Åbn den downloadede fil fra notifikationen eller fra Downloads, og bekræft installationen, eller download den igen.

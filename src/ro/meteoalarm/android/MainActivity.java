@@ -1727,6 +1727,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			return;
 		}
 		// v5.31 (Viorel 2026-11-14): no automatic update check; only ⚙︎ › Check for updates.
+		// v2.232 (Viorel 2026-11-30, as KoLib 3.6): back from the browser and the new version is
+		// still not installed: the window says so (on Samsung, Auto Blocker and Open Settings).
+		updater.afterDownload();
 	}
 
 	// --- Location ----------------------------------------------------------------------

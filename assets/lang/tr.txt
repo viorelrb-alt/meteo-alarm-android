@@ -1787,3 +1787,10 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Bugün deprem oldu. Depremler sayfasını açar.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Solda, “Güncellendi” düğmesinin satırında yüzer: yalnızca ülkende deprem olan ya da başka bir ülkedeki depremin yerleşim yerinde muhtemelen hissedildiği gün; gün bitince kaybolur. “Güncellendi” saati gösterdiği sürece adını gösterir ve titrer, sonra yuvarlak kalır. Dokunmak ⚙︎ › Depremler’i açar.
 The page is of the town of the screen shown.	Sayfa, gösterilen ekrandaki yerleşim yerine aittir.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Güncelleme yüklenmedi.
+Samsung's Auto Blocker may have stopped it.	Samsung'un Auto Blocker özelliği durdurmuş olabilir.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Ayarlar › Güvenlik ve gizlilik › Auto Blocker bölümünden kapatın, sonra yeniden deneyin. Daha sonra yeniden açabilirsiniz.
+Open Settings	Ayarları aç
+Download again	Yeniden indir
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	İndirilen dosyayı bildirimden veya İndirilenler'den açıp yüklemeyi onaylayın ya da yeniden indirin.
