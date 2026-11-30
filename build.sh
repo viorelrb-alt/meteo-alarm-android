@@ -24,6 +24,9 @@ if [ "$1" = preview ]; then
 fi
 
 aapt package -f -M AndroidManifest.xml -S res -I "$RES_JAR" -J "$OUT/gen" -m
+# v2.260: the app's name and version come from the manifest (it said v2.231 after later versions).
+mkdir -p "$OUT/gen/ro/meteoalarm/android"
+printf 'package ro.meteoalarm.android;\n\n/** Made by build.sh from AndroidManifest.xml. */\nfinal class BuildInfo {\n\tstatic final String VER = "%s";\n}\n' "$VER" > "$OUT/gen/ro/meteoalarm/android/BuildInfo.java"
 javac -nowarn -encoding UTF-8 -source 8 -target 8 -bootclasspath "$RES_JAR" -d "$OUT/classes" \
 	$(find src "$OUT/gen" -name '*.java')
 dalvik-exchange --dex --output="$OUT/classes.dex" "$OUT/classes"
