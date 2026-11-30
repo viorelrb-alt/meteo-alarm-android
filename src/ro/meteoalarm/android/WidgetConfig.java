@@ -419,6 +419,7 @@ public final class WidgetConfig extends Activity {
 		getWindow().setStatusBarColor(page);
 		getWindow().setNavigationBarColor(page);
 		setContentView(root);
+		Edge.pad(root); // v2.240: targetSdk 36, edge to edge
 		refresh();
 	}
 

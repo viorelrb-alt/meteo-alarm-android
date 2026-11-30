@@ -141,6 +141,10 @@ public final class FarmActivity extends Activity {
 						applySides();
 					} else root.setPadding(sideL, 0, sideR, Math.max(nav.bottom, ime.bottom));
 					topBand.setPadding(Math.max(nav.left, cut.left), 0, Math.max(nav.right, cut.right), 0);
+				} else if (Build.VERSION.SDK_INT >= 35) {
+					// v2.240 (targetSdk 36): edge to edge is forced; without the band the page stays clear of the bars.
+					android.graphics.Insets s = in.getInsets(android.view.WindowInsets.Type.systemBars() | android.view.WindowInsets.Type.displayCutout()), ime = in.getInsets(android.view.WindowInsets.Type.ime());
+					root.setPadding(s.left, s.top, s.right, Math.max(s.bottom, ime.bottom));
 				}
 				return in;
 			}

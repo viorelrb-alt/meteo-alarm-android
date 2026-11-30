@@ -99,6 +99,7 @@ public final class LogActivity extends Activity {
 		}), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		col.addView(row);
 		setContentView(col);
+		Edge.pad(col); // v2.240: targetSdk 36, edge to edge
 		// Each label on one line in its button (Viorel 2026-11-04, A52s: "Salvează" broke in two):
 		// smaller letters for a long word or large phone fonts.
 		final LinearLayout r = row;
