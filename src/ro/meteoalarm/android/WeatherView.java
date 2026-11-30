@@ -49,6 +49,9 @@ final class WeatherView extends View {
 		/** v2.170: a tap on the weather map's button K (1 clouds, 2 temperatures, 3 rain). */
 		void onWxLayer(int k);
 
+		/** v2.240: the map's "on me" button. */
+		void onWxMe();
+
 		/** v2.180: the map's play button; a tap on hour K of the map's line. */
 		void onWxPlay();
 
@@ -691,7 +694,7 @@ final class WeatherView extends View {
 		if (a[2] <= 0 || scale <= 0) return;
 		final int w = Math.round((a[2] - 3) * scale), h = Math.round((a[3] - 3) * scale), r = Math.round(24.5f * scale);
 		// Again when the size, the town, the theme or the layer changed.
-		String key = w + "/" + h + "/" + (screen.city != null ? screen.city.lat + "," + screen.city.lon : "") + "/" + screen.dark + "/" + screen.wxLayer;
+		String key = w + "/" + h + "/" + (screen.city != null ? screen.city.lat + "," + screen.city.lon : "") + "/" + screen.dark + "/" + screen.wxLayer + "/" + screen.wxMeKey + "/" + screen.wxSnow();
 		if (key.equals(wxKey)) return;
 		wxKey = key;
 		wxLastW = w;
@@ -1234,6 +1237,10 @@ final class WeatherView extends View {
 		int wh = onPage ? screen.wxHourAt(x, y) : -1;
 		if (wh >= 0) {
 			taps.onWxHour(wh);
+			return true;
+		}
+		if (onPage && screen.wxMeAt(x, y)) {
+			taps.onWxMe();
 			return true;
 		}
 		int wk = onPage ? screen.wxChipAt(x, y) : -1;

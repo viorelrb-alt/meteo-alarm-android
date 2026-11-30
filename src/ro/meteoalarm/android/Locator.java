@@ -125,6 +125,8 @@ final class Locator {
 		String pv = l.getProvider() == null ? "?" : l.getProvider();
 		String src = pv.equals(LocationManager.GPS_PROVIDER) ? "GPS" : pv.equals(LocationManager.NETWORK_PROVIDER) ? "rețea" : pv.equals("fused") ? "combinată (GPS/rețea)" : pv;
 		long age = Math.max(0, (System.currentTimeMillis() - l.getTime()) / 1000);
+		lastFix = l; // v2.240: the fix itself (the map's dot) and its age
+		lastAge = age * 1000;
 		lastHow = "sursa " + src + ", poziție " + kind + (age >= 5 ? " de acum " + (age < 120 ? age + " s" : age / 60 + " min") : "")
 				+ (l.hasAccuracy() ? ", precizie " + Math.round(l.getAccuracy()) + " m" : "");
 		new Thread(new Runnable() {
@@ -247,6 +249,9 @@ final class Locator {
 	volatile boolean lastOffline;
 	/** v2.143: the source, kind, age and accuracy of the last fix, for the log. */
 	volatile String lastHow = "";
+	/** v2.240 (Viorel 2026-11-30): the last fix placed and its age when used (ms). */
+	volatile Location lastFix;
+	volatile long lastAge;
 
 	static Area boundary(String town, String district, String county, double lat, double lon) {
 		try {

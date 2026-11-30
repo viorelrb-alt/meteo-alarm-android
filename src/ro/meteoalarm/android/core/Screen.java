@@ -567,7 +567,7 @@ public final class Screen {
 				st.area[1] += dy;
 				keepIn(st.area, top, bot);
 			}
-		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine })
+		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine, wxMe })
 			if (a[2] > 0) a[1] += dy;
 		for (int j = 0; j < parts; j++) partArea[j][1] += dy;
 		keepIn(nowArea, top, bot);
@@ -727,6 +727,31 @@ public final class Screen {
 	public int wxNow = -1, wxFrame = -1;
 	public boolean wxPlaying;
 	public final float[] wxPlay = new float[4], wxLine = new float[4];
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §4): the phone's real position is known (the map shows
+	 * its dot), the map is centred on it, the round "on me" button's place; WX_ME_KEY changes when
+	 * the dot moves (the map is made again).
+	 */
+	public boolean wxMeKnown, wxOnMe;
+	public String wxMeKey = "";
+	public final float[] wxMe = new float[4];
+
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §3): snow rather than rain: most of the wet hours from
+	 * now to +2 h are snow (none wet then: most of the 12 hours').
+	 */
+	public boolean wxSnow() {
+		if (w == null || w.wet.length == 0) return false;
+		int sn = 0, rn = 0;
+		for (int k = 0; k < Math.min(3, w.wet.length); k++)
+			if (w.wet[k]) { if (w.snowy[k]) sn++; else rn++; }
+		return sn + rn > 0 ? sn > rn : w.snowMaj;
+	}
+
+	/** v2.240: the name of the map's third layer: Snow when it snows, else Rain. */
+	public String wxRainName() {
+		return wxSnow() ? Tr.t("Snow", "Zăpadă") : Tr.t("Rain", "Ploi");
+	}
 
 	/** The map's card (the picture with its legend, made by the app) and the Clouds / Temperatures / Rain buttons over it. */
 	private float drawWxMap(float x, float y, float wd) {
@@ -740,7 +765,7 @@ public final class Screen {
 			String wait = Tr.t("Loading the map…", "Se încarcă harta…");
 			ctext(false, 24, y + h / 2 - 14, x + wd / 2, wait, c.dim);
 		}
-		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), Tr.t("Rain", "Ploi") };
+		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
 		float cp = 28, chH = 84, pad = 7, gx = 28;
 		float[] ws = new float[3];
 		float tot = 2 * pad;
@@ -764,6 +789,25 @@ public final class Screen {
 			if (off) g.poly(new float[] { cx + (bw - tw) / 2 - 3, py + chH / 2 + 3, cx + (bw + tw) / 2 + 3, py + chH / 2 - 6, cx + (bw + tw) / 2 + 3, py + chH / 2 - 3, cx + (bw - tw) / 2 - 3, py + chH / 2 + 6 }, c.dim);
 			wxChip[k][0] = cx * hs; wxChip[k][1] = py * hs; wxChip[k][2] = bw * hs; wxChip[k][3] = chH * hs;
 			cx += bw;
+		}
+		// v2.240 (inventar §4): the round "on me" button at the right, under the layer buttons, only
+		// when the phone's position is known; filled when the map is centred on the phone.
+		wxMe[2] = 0;
+		if (wxMeKnown && wxPicW > 0) {
+			float d = chH, bx = x + wd - 16 - d, by = py + chH + 14;
+			g.roundRect(bx, by, d, d, d / 2, edge());
+			g.roundRect(bx + 1.5f, by + 1.5f, d - 3, d - 3, d / 2 - 1.5f, wxOnMe ? c.accent : dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f));
+			int ic = wxOnMe ? onAccent() : c.ink, bg = wxOnMe ? c.accent : dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
+			float cx2 = bx + d / 2, cy2 = by + d / 2, r1 = 17, r2 = 12.5f;
+			// a target: ring, dot and four short lines
+			g.roundRect(cx2 - r1, cy2 - r1, 2 * r1, 2 * r1, r1, ic);
+			g.roundRect(cx2 - r2, cy2 - r2, 2 * r2, 2 * r2, r2, bg);
+			g.roundRect(cx2 - 6, cy2 - 6, 12, 12, 6, ic);
+			g.rect(cx2 - 2, cy2 - r1 - 9, 4, 11, ic);
+			g.rect(cx2 - 2, cy2 + r1 - 2, 4, 11, ic);
+			g.rect(cx2 - r1 - 9, cy2 - 2, 11, 4, ic);
+			g.rect(cx2 + r1 - 2, cy2 - 2, 11, 4, ic);
+			wxMe[0] = bx * hs; wxMe[1] = by * hs; wxMe[2] = d * hs; wxMe[3] = d * hs;
 		}
 		if (wxLayer > 0 && wxHours != null && wxHours.length > 1) return drawWxHours(x, y + h + 16, wd);
 		return y + h;
@@ -822,6 +866,11 @@ public final class Screen {
 	/** v2.180: the map's play button is under X, Y. */
 	public boolean wxPlayAt(float x, float y) {
 		return wxPlay[2] > 0 && x >= wxPlay[0] - 8 && x <= wxPlay[0] + wxPlay[2] + 8 && y >= wxPlay[1] - 8 && y <= wxPlay[1] + wxPlay[3] + 8;
+	}
+
+	/** v2.240: the map's "on me" button is under X, Y. */
+	public boolean wxMeAt(float x, float y) {
+		return wxOn && wxMe[2] > 0 && x >= wxMe[0] - 8 && x <= wxMe[0] + wxMe[2] + 8 && y >= wxMe[1] - 8 && y <= wxMe[1] + wxMe[3] + 8;
 	}
 
 	/** v2.170: the map's button under X, Y: 0 clouds, 1 temperatures, 2 rain; -1 none. */
@@ -5610,13 +5659,16 @@ public final class Screen {
 		}
 		if (page && wxArea[2] > 0) {
 			// v2.170: the weather map's buttons (only where the page shows them).
-			String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), Tr.t("Rain", "Ploi") };
+			String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
 			float[] pa = pageS.area;
+			if (wxMe[2] > 0 && pa[2] > 0 && wxMe[1] >= pa[1] && wxMe[1] + wxMe[3] <= pa[1] + pa[3])
+				say(out, wxMe, wxOnMe ? Tr.t("Weather map: centred on your position; tap to centre on the town", "Harta meteo: centrată pe poziția ta; atinge pentru a o centra pe localitate")
+						: Tr.t("Weather map: centre on my position", "Harta meteo: centrează pe poziția mea"));
 			for (int k = 0; k < 3; k++) {
 				float[] b = wxChip[k];
 				if (b[2] <= 0 || pa[2] <= 0 || b[1] < pa[1] || b[1] + b[3] > pa[1] + pa[3]) continue;
 				boolean on = wxLayer == k + 1;
-				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + nm[k] + (on ? Tr.t(", on", ", pornit") : k == 2 && !wxRain ? Tr.t(", no rain near now", ", nu plouă în zonă acum") : ""));
+				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + nm[k] + (on ? Tr.t(", on", ", pornit") : k == 2 && !wxRain ? (wxSnow() ? Tr.t(", no snow near now", ", nu ninge în zonă acum") : Tr.t(", no rain near now", ", nu plouă în zonă acum")) : ""));
 			}
 			// v2.180: the play button of the hours.
 			if (wxPlay[2] > 0 && pa[2] > 0 && wxPlay[1] >= pa[1] && wxPlay[1] + wxPlay[3] <= pa[1] + pa[3])

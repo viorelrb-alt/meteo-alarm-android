@@ -96,6 +96,13 @@ final class MapView extends View {
 	private double lat = 44.2, lon = 27.33, zoom = 15;
 	/** The phone's position (a blue dot), NaN when unknown. */
 	private double meLat = Double.NaN, meLon = Double.NaN;
+	/** v2.240 (Viorel 2026-11-30): the fix's accuracy in metres (0 = unknown) and its time (0 = now). */
+	private float meAcc;
+	private long meTime;
+	/** v2.240: false = no pin in the middle (the map is centred on the phone itself). */
+	boolean centrePin = true;
+	/** v2.240 (inventar §3): it snows: the precipitation layer is called Snow. */
+	boolean snow;
 	private final float dp, tile;
 	private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
 	private final LruCache<String, Bitmap> mem = new LruCache<String, Bitmap>(60);
@@ -442,8 +449,15 @@ final class MapView extends View {
 	}
 
 	void setMe(double la, double lo) {
+		setMe(la, lo, 0, 0);
+	}
+
+	/** v2.240: the phone's position with its accuracy ACC (metres) and the time of the fix (ms, 0 = now). */
+	void setMe(double la, double lo, float acc, long time) {
 		meLat = la;
 		meLon = lo;
+		meAcc = acc;
+		meTime = time;
 		invalidate();
 	}
 
@@ -629,15 +643,43 @@ final class MapView extends View {
 		if (!Double.isNaN(meLat)) {
 			float mx = (float) (wx(meLon, world) - left), my = (float) (wy(meLat, world) - top);
 			paint.setStyle(Paint.Style.FILL);
+			// v2.240: the circle of the accuracy (its radius = the accuracy in metres), at least the halo.
+			float ar = meAcc > 0 ? (float) (meAcc * world / (40075016.686 * Math.cos(Math.toRadians(meLat)))) : 0;
+			if (ar > 14 * dp) {
+				paint.setColor(0x283D7BF5);
+				c.drawCircle(mx, my, Math.min(ar, Math.max(w, h)), paint);
+				paint.setStyle(Paint.Style.STROKE);
+				paint.setStrokeWidth(1.5f * dp);
+				paint.setColor(0x803D7BF5);
+				c.drawCircle(mx, my, Math.min(ar, Math.max(w, h)), paint);
+				paint.setStyle(Paint.Style.FILL);
+			}
 			paint.setColor(0x553D7BF5);
 			c.drawCircle(mx, my, 14 * dp, paint);
 			paint.setColor(0xFFFFFFFF);
 			c.drawCircle(mx, my, 7 * dp, paint);
 			paint.setColor(0xFF2F6BEA);
 			c.drawCircle(mx, my, 5 * dp, paint);
+			// v2.240: a fix older than 10 minutes says how old it is, under the dot.
+			long age = meTime > 0 ? (System.currentTimeMillis() - meTime) / 60000L : 0;
+			if (age >= 10) {
+				String t = age < 120 ? Tr.t("%d min ago", "acum %d min").replace("%d", String.valueOf(age)) : Tr.t("%d h ago", "acum %d h").replace("%d", String.valueOf(age / 60));
+				paint.setTextSize(12 * dp);
+				paint.setFakeBoldText(true);
+				float tw = paint.measureText(t);
+				paint.setColor(0xE6FFFFFF);
+				c.drawRoundRect(new RectF(mx - tw / 2 - 5 * dp, my + 16 * dp, mx + tw / 2 + 5 * dp, my + 34 * dp), 5 * dp, 5 * dp, paint);
+				paint.setColor(0xFF1A1A1A);
+				paint.setTextAlign(Paint.Align.CENTER);
+				c.drawText(t, mx, my + 29 * dp, paint);
+				paint.setTextAlign(Paint.Align.LEFT);
+				paint.setFakeBoldText(false);
+			}
 		}
 		if (quake != null) drawQuake(c, world, left, top);
-		else if (pins == null) drawPin(c, w / 2f, h / 2f);
+		else if (pins == null) {
+			if (centrePin) drawPin(c, w / 2f, h / 2f);
+		}
 		else {
 			paint.setTextSize(13 * dp);
 			paint.setFakeBoldText(true);
@@ -1332,7 +1374,7 @@ final class MapView extends View {
 	/** The layer's label at the top (its name and the time) and its legend at the bottom, above the parcels' cards. */
 	private void drawLayerInfo(Canvas c, int w, int h, double world, double left, double top) {
 		if (layer == L_NONE) return;
-		String name = layer == L_CLOUD ? Tr.t("Clouds", "Nori") : layer == L_TEMP ? Tr.t("Temperatures", "Temperaturi") : Tr.t("Rain", "Ploi");
+		String name = layer == L_CLOUD ? Tr.t("Clouds", "Nori") : layer == L_TEMP ? Tr.t("Temperatures", "Temperaturi") : snow ? Tr.t("Snow", "Zăpadă") : Tr.t("Rain", "Ploi");
 		// v2.161 (Viorel): the name and the time stand in the legend, above the cards, no longer at the top.
 		String t = name + (gTime.length() > 0 ? " " + gTime + (layer == L_RAIN && gUntil.length() > 0 ? "–" + gUntil : "") : "");
 		// v2.180: while the hours play, the label has the hour shown.

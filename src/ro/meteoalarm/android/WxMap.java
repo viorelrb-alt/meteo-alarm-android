@@ -40,6 +40,15 @@ final class WxMap {
 
 	/** v2.200 (Viorel): POLY = a parcel's corners: the map shows the parcel with its outline. */
 	void set(int w, int h, int r, double la, double lo, double[] poly, boolean dark, boolean imperial, int k) {
+		set(w, h, r, la, lo, poly, dark, imperial, k, null, false);
+	}
+
+	/** v2.240 (Viorel 2026-11-30): the phone's real position ME (null = unknown), and whether the map is centred on it. */
+	private double meLa = Double.NaN, meLo = Double.NaN;
+	private float meAcc;
+	private boolean onMe;
+
+	void set(int w, int h, int r, double la, double lo, double[] poly, boolean dark, boolean imperial, int k, android.location.Location me, boolean centreOnMe) {
 		if (w <= 0 || h <= 0 || Double.isNaN(la)) return;
 		if (m == null) {
 			m = new MapView(ctx);
@@ -74,7 +83,27 @@ final class WxMap {
 			again = true;
 		}
 		// v2.200: NaN (the first time) compares false, so the map stayed on its default place (Călărași).
-		if (Double.isNaN(lat) || Math.abs(la - lat) > 1e-4 || Math.abs(lo - lon) > 1e-4 || !java.util.Arrays.equals(poly, this.poly) || again) {
+		// v2.240: centred on the phone: the map's middle is the phone (no town pin there).
+		boolean useMe = centreOnMe && me != null;
+		if (useMe) {
+			la = me.getLatitude();
+			lo = me.getLongitude();
+		}
+		double nLa = me == null ? Double.NaN : me.getLatitude(), nLo = me == null ? Double.NaN : me.getLongitude();
+		float nAcc = me == null || !me.hasAccuracy() ? 0 : me.getAccuracy();
+		// the dot moves only for a step of more than ~15 m or a clearly other accuracy (fewer pictures, less battery)
+		boolean meMoved = Double.isNaN(nLa) != Double.isNaN(meLa) || !Double.isNaN(nLa) && (Math.abs(nLa - meLa) > 1.5e-4 || Math.abs(nLo - meLo) > 2e-4 || Math.abs(nAcc - meAcc) > Math.max(10, meAcc / 3));
+		if (meMoved || useMe != onMe) {
+			meLa = nLa;
+			meLo = nLo;
+			meAcc = nAcc;
+			m.setMe(nLa, nLo, nAcc, me == null ? 0 : me.getTime());
+			m.centrePin = !useMe;
+			if (useMe != onMe) lat = Double.NaN; // centre again
+			onMe = useMe;
+			again = true;
+		}
+		if (Double.isNaN(lat) || (useMe ? Math.abs(la - lat) > 1.5e-4 || Math.abs(lo - lon) > 2e-4 : Math.abs(la - lat) > 1e-4 || Math.abs(lo - lon) > 1e-4) || !java.util.Arrays.equals(poly, this.poly) || again) {
 			lat = la;
 			lon = lo;
 			this.poly = poly == null ? null : poly.clone();
@@ -85,14 +114,12 @@ final class WxMap {
 				java.util.List<MapView.Pin> ps = new java.util.ArrayList<MapView.Pin>();
 				ps.add(pin);
 				m.setPins(ps, null);
-				m.setMe(Double.NaN, Double.NaN);
 				float dp = ctx.getResources().getDisplayMetrics().density;
 				m.fitCorners(poly, la, lo, 24 * dp, 70 * dp, 24 * dp, 110 * dp);
 			} else {
 				m.setPins(null, null);
 				m.setZoom(15); // v2.190: the streets round the exact place
 				m.center(la, lo);
-				m.setMe(la, lo);
 			}
 			again = true;
 		}
@@ -102,6 +129,13 @@ final class WxMap {
 			again = true;
 		} else m.wantGrid();
 		if (again) later();
+	}
+
+	/** v2.240: the precipitation layer's name: Snow when it snows. */
+	void snow(boolean on) {
+		if (m == null || m.snow == on) return;
+		m.snow = on;
+		later();
 	}
 
 	int layer() {
