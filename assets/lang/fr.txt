@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Alertes et comportement › Mode de mise à jour ▾ : Depuis Téléchargements (au début) ou Depuis l'app. Depuis l'app : la prochaine mise à jour est la version qui peut installer des apps ; Play Protect la signale comme dangereuse, touche « Installer quand même ». Ensuite Installer lance l'installation elle-même ; tu la confirmes seulement. Après un nouveau téléchargement, l'ancien APK va à la corbeille.
 Other maps	Les autres cartes
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Les cartes Parcelles, recherche et séisme montrent aussi ton point bleu ; ⌖ centre la carte sur toi, ≡ choisit Carte ou Satellite et une couche météo. Sur Parcelles, avec une couche active, ▶ en bas lit les heures.
+Weather map: show only the buttons' icons	Carte météo : seulement les icônes des boutons
+Weather map: show the buttons' names	Carte météo : afficher les noms des boutons
+Edit the towns: move, label, delete	Modifier les localités : déplacer, étiquette, supprimer
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Touche une localité pour la cocher. Maintiens le signe de déplacement à droite et fais glisser vers le haut ou le bas : l'ordre de la liste est l'ordre des écrans.
+Label	Étiquette
+Tick one town to give it a label.	Coche une seule localité pour lui donner une étiquette.
+Tick the towns to delete.	Coche les localités à supprimer.
+Label for 	Étiquette pour 
+Your label	Ton étiquette
+Home	Maison
+Farm	Ferme
+Remove	Retirer
+unavailable	indisponible
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Les boutons affichent leur nom 3 secondes, puis seulement leurs icônes ; ‹ les replie, › réaffiche les noms.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	La légende et les heures sont sur une ligne en bas de la carte, aussi larges en paysage qu'en portrait.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ouvre la liste des localités ; chacune a son propre écran principal, dans l'ordre de la liste (la première : widgets et notifications). Loupe : la carte avec la recherche (ton pays d'abord), Détails et Ajouter. Un appui long sur une localité ou le signe de déplacement en haut ouvre la modification : cocher des localités, faire glisser le signe de déplacement d'une carte vers le haut ou le bas, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer (jamais la dernière localité).

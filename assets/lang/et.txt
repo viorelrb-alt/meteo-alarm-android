@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Hoiatused ja käitumine › Uuendusrežiim ▾: Allalaadimistest (alguses) või Rakendusest. Rakendusest: järgmine uuendus on versioon, mis tohib rakendusi paigaldada; Play Protect märgib selle kahjulikuks, puuduta „Installi siiski“. Seejärel alustab Paigalda paigaldust ise; sina ainult kinnitad. Pärast uut allalaadimist läheb vana APK prügikasti.
 Other maps	Teised kaardid
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Põldude, otsingu ja maavärina kaardid näitavad samuti sinu sinist punkti; ⌖ keskendab kaardi sinule, ≡ valib Kaardi või Satelliidi ja ilmakihi. Põldudel esitab ▶ all sisselülitatud kihiga tunnid.
+Weather map: show only the buttons' icons	Ilmakaart: ainult nuppude ikoonid
+Weather map: show the buttons' names	Ilmakaart: näita nuppude nimesid
+Edit the towns: move, label, delete	Muuda asulaid: teisalda, silt, kustuta
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Puuduta asulat, et see märkida. Hoia paremal teisaldusmärki ja lohista üles või alla: loendi järjekord on ekraanide järjekord.
+Label	Silt
+Tick one town to give it a label.	Märgi üks asula, et anda sellele silt.
+Tick the towns to delete.	Märgi kustutatavad asulad.
+Label for 	Silt: 
+Your label	Sinu silt
+Home	Kodu
+Farm	Talu
+Remove	Eemalda
+unavailable	pole saadaval
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Nupud näitavad oma nimesid 3 sekundit, siis ainult ikoone; ‹ voldib need kokku, › näitab nimesid uuesti.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legend ja tunnid on kaardi all ühes reas, rõhtpaigutuses sama laiad kui püstpaigutuses.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avab asulate loendi; igal asulal on oma pea-ekraan loendi järjekorras (esimene: vidinad ja teated). Luup: kaart otsinguga (kõigepealt sinu riik), Üksikasjad ja Lisa. Pikk vajutus asulal või ülal olev teisaldusmärk avab muutmise: märgid asulaid, lohistad kaardi teisaldusmärki üles või alla, Silt (Kodu, Talu või sinu enda nimi) ja Kustuta (mitte kunagi viimane asula).

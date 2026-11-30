@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Meldingen en gedrag › Updatemodus ▾: Uit Downloads (eerst) of Uit de app. Uit de app: de volgende update is de versie die apps mag installeren; Play Protect meldt die als schadelijk, tik op ‘Toch installeren’. Daarna start Installeren de installatie zelf; jij bevestigt alleen. Na een nieuwe download gaat de oude APK naar de prullenbak.
 Other maps	De andere kaarten
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	De kaarten Percelen, zoeken en aardbeving tonen ook je blauwe stip; ⌖ centreert de kaart op jou, ≡ kiest Kaart of Satelliet en een weerlaag. Bij Percelen speelt ▶ onderaan met een laag aan de uren af.
+Weather map: show only the buttons' icons	Weerkaart: alleen de pictogrammen van de knoppen
+Weather map: show the buttons' names	Weerkaart: de namen van de knoppen tonen
+Edit the towns: move, label, delete	Plaatsen bewerken: verplaatsen, label, verwijderen
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tik op een plaats om die aan te vinken. Houd het verplaatsteken rechts vast en sleep omhoog of omlaag: de volgorde van de lijst is de volgorde van de schermen.
+Label	Label
+Tick one town to give it a label.	Vink één plaats aan om die een label te geven.
+Tick the towns to delete.	Vink de plaatsen aan die je wilt verwijderen.
+Label for 	Label voor 
+Your label	Jouw label
+Home	Thuis
+Farm	Boerderij
+Remove	Weghalen
+unavailable	niet beschikbaar
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	De knoppen tonen hun namen 3 seconden, daarna alleen hun pictogrammen; ‹ klapt ze in, › toont de namen weer.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	De legenda en de uren staan op één rij onderaan de kaart, in liggend net zo breed als in staand.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Opent de lijst met plaatsen; elke plaats heeft een eigen hoofdscherm, in de volgorde van de lijst (de eerste: widgets en meldingen). Vergrootglas: de kaart met zoeken (eerst je eigen land), Details en Toevoegen. Lang drukken op een plaats of het verplaatsteken bovenaan opent het bewerken: plaatsen aanvinken, het verplaatsteken van een kaart omhoog of omlaag slepen, Label (Thuis, Boerderij of een eigen naam) en Verwijderen (nooit de laatste plaats).

@@ -1,11 +1,13 @@
-Huidige versie: v.2.260 · 30.11.2026
-» Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
+Huidige versie: v.2.270 · 30.11.2026
+» Labels en verplaatsen bij Plaatsen, Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
 @help HELP
 - Eén sectie tegelijk, met zoeken; het gevondene staat midden op het scherm.
 @map WEERKAART
 - Kaarten Percelen, zoeken en aardbeving: de GPS-stip, ⌖ en lagen ≡; ▶ op de Percelenkaart.
 - De blauwe stip is je telefoon; de knop ⌖ centreert de kaart op jou.
 - Sneeuw in plaats van Regen als het sneeuwt; de kleurenbalk toont het bereik op de kaart.
+@city PLAATSEN
+- Lang drukken: aanvinken, verplaatsen met het verplaatsteken, Label (Thuis, Boerderij of een eigen naam) en Verwijderen.
 @bell MELDINGEN
 - Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.
 - ⚙︎ › Meldingen › Machtigingen opent de pagina met machtigingen.

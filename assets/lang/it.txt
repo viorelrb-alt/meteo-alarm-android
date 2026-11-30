@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Allerte e comportamento › Modalità di aggiornamento ▾: Dai Download (all'inizio) o Dall'app. Dall'app: il prossimo aggiornamento è la versione che può installare app; Play Protect la segnala come dannosa, tocca «Installa comunque». Poi Installa avvia da solo l'installazione; tu la confermi soltanto. Dopo un nuovo download, il vecchio APK va nel cestino.
 Other maps	Le altre mappe
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Le mappe Appezzamenti, ricerca e terremoto mostrano anche il tuo punto blu; ⌖ centra la mappa su di te, ≡ sceglie Mappa o Satellite e un livello meteo. Negli Appezzamenti, con un livello attivo, ▶ in basso riproduce le ore.
+Weather map: show only the buttons' icons	Mappa meteo: solo le icone dei pulsanti
+Weather map: show the buttons' names	Mappa meteo: mostra i nomi dei pulsanti
+Edit the towns: move, label, delete	Modifica le località: sposta, etichetta, elimina
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tocca una località per spuntarla. Tieni premuto il segno di spostamento a destra e trascina su o giù: l'ordine della lista è l'ordine delle schermate.
+Label	Etichetta
+Tick one town to give it a label.	Spunta una sola località per darle un'etichetta.
+Tick the towns to delete.	Spunta le località da eliminare.
+Label for 	Etichetta per 
+Your label	La tua etichetta
+Home	Casa
+Farm	Fattoria
+Remove	Rimuovi
+unavailable	non disponibile
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	I pulsanti mostrano i nomi per 3 secondi, poi solo le icone; ‹ li richiude, › mostra di nuovo i nomi.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	La legenda e le ore stanno su una riga in basso sulla mappa, larghe in orizzontale come in verticale.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Apre la lista delle località; ognuna ha la sua schermata principale, nell'ordine della lista (la prima: widget e notifiche). Lente: la mappa con la ricerca (prima il tuo paese), Dettagli e Aggiungi. Una pressione lunga su una località o il segno di spostamento in alto apre la modifica: spunti le località, trascini il segno di spostamento di una scheda su o giù, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina (mai l'ultima località).

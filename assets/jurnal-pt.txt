@@ -1,11 +1,13 @@
-Versão atual: v.2.260 · 30.11.2026
-» Modo de atualização à escolha, GPS e camadas em todos os mapas, Ajuda com pesquisa; a tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+Versão atual: v.2.270 · 30.11.2026
+» Etiquetas e mover nas Localidades, Modo de atualização à escolha, GPS e camadas em todos os mapas, Ajuda com pesquisa; a tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
 @help AJUDA
 - Uma secção de cada vez, com pesquisa; o resultado aparece no centro do ecrã.
 @map MAPA METEOROLÓGICO
 - Mapas de Parcelas, pesquisa e sismo: o ponto GPS, ⌖ e camadas ≡; ▶ no mapa de Parcelas.
 - O ponto azul é o teu telemóvel; o botão ⌖ centra o mapa em ti.
 - Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
+@city LOCALIDADES
+- Toque longo: marcar, mover com o sinal de mover, Etiqueta (Casa, Quinta ou um nome teu) e Apagar.
 @bell NOTIFICAÇÕES
 - Resumo da manhã (6–10): máx./mín., as melhores horas ao ar livre, biometeo.
 - ⚙︎ › Notificações › Permissões abre a página de permissões.

@@ -1,11 +1,13 @@
-Nuværende version: v.2.260 · 30.11.2026
-» Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+Nuværende version: v.2.270 · 30.11.2026
+» Etiketter og flytning i Byer, Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
 @help HJÆLP
 - Én sektion ad gangen, med søgning; fundet vises midt på skærmen.
 @map VEJRKORT
 - Kortene Marker, søgning og jordskælv: GPS-prikken, ⌖ og lag ≡; ▶ på Marker-kortet.
 - Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.
 - Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
+@city BYER
+- Langt tryk: markér, flyt med flyttetegnet, Etiket (Hjem, Gård eller dit eget navn) og Slet.
 @bell NOTIFIKATIONER
 - Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
 - ⚙︎ › Notifikationer › Tilladelser åbner siden med tilladelser.

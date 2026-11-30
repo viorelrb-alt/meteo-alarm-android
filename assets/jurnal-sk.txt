@@ -1,11 +1,13 @@
-Súčasná verzia: v.2.260 · 30.11.2026
-» Voľba režimu aktualizácie, GPS a vrstvy na všetkých mapách, Pomocník s hľadaním; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
+Súčasná verzia: v.2.270 · 30.11.2026
+» Štítky a presúvanie v Obciach, Voľba režimu aktualizácie, GPS a vrstvy na všetkých mapách, Pomocník s hľadaním; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
 @help POMOCNÍK
 - Jedna sekcia naraz, s hľadaním; nájdené sa zobrazí v strede obrazovky.
 @map MAPA POČASIA
 - Mapy Parcely, hľadanie a zemetrasenie: bod GPS, ⌖ a vrstvy ≡; ▶ na mape Parcely.
 - Modrá bodka je tvoj telefón; tlačidlo ⌖ vycentruje mapu na teba.
 - Sneh namiesto Dažďa, keď sneží; farebný pruh ukazuje rozsah na mape.
+@city OBCE
+- Dlhé podržanie: označiť, presunúť značkou presunu, Štítok (Domov, Farma alebo vlastný názov) a Odstrániť.
 @bell UPOZORNENIA
 - Ranný súhrn (6–10): max./min., najlepšie hodiny vonku, biometeo.
 - ⚙︎ › Upozornenia › Povolenia otvorí stránku povolení.

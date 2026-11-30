@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Riasztások és működés › Frissítési mód ▾: A Letöltésekből (kezdetben) vagy Az alkalmazásból. Az alkalmazásból: a következő frissítés az a verzió, amely telepíthet alkalmazásokat; a Play Protect károsnak jelzi, koppints a „Telepítés mindenképp” gombra. Ezután a Telepítés maga indítja a telepítést; te csak megerősíted. Új letöltés után a régi APK a kukába kerül.
 Other maps	A többi térkép
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	A Parcellák, a keresés és a földrengés térképe is mutatja a kék pontodat; a ⌖ rád középre igazítja a térképet, a ≡ Térképet vagy Műholdat és időjárásréteget választ. A Parcelláknál bekapcsolt réteggel a lenti ▶ lejátssza az órákat.
+Weather map: show only the buttons' icons	Időjárás-térkép: csak a gombok ikonjai
+Weather map: show the buttons' names	Időjárás-térkép: a gombok nevei
+Edit the towns: move, label, delete	Települések szerkesztése: áthelyezés, címke, törlés
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Koppints egy településre a kijelöléséhez. Tartsd lenyomva a jobb oldali áthelyezés jelet, és húzd fel vagy le: a lista sorrendje a képernyők sorrendje.
+Label	Címke
+Tick one town to give it a label.	Jelölj ki egyetlen települést, hogy címkét adj neki.
+Tick the towns to delete.	Jelöld ki a törlendő településeket.
+Label for 	Címke ehhez: 
+Your label	Saját címke
+Home	Otthon
+Farm	Tanya
+Remove	Eltávolítás
+unavailable	nem elérhető
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	A gombok 3 másodpercig mutatják a nevüket, aztán csak az ikonjukat; a ‹ összecsukja őket, a › újra mutatja a neveket.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	A jelmagyarázat és az órák egy sorban vannak a térkép alján, fekvő nézetben ugyanolyan szélesek, mint állóban.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Megnyitja a települések listáját; mindegyiknek saját főképernyője van a lista sorrendjében (az első: modulok és értesítések). Nagyító: a térkép kereséssel (először a saját országod), Részletek és Hozzáadás. Egy településen hosszan nyomva vagy a fenti áthelyezés jellel nyílik a szerkesztés: településeket jelölsz ki, egy kártya áthelyezés jelét felfelé vagy lefelé húzod, Címke (Otthon, Tanya vagy saját név) és Törlés (soha az utolsó települést).

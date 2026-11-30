@@ -1,11 +1,13 @@
-Verżjoni attwali: v.2.260 · 30.11.2026
-» Għażla tal-mod tal-aġġornament, GPS u saffi fuq il-mapep kollha, Għajnuna b'tfittxija; il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
+Verżjoni attwali: v.2.270 · 30.11.2026
+» Tikketti u ċaqliq fil-Lokalitajiet, Għażla tal-mod tal-aġġornament, GPS u saffi fuq il-mapep kollha, Għajnuna b'tfittxija; il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
 @help GĦAJNUNA
 - Taqsima waħda kull darba, b'tfittxija; dak li jinstab jidher f'nofs l-iskrin.
 @map MAPPA TAT-TEMP
 - Mapep tal-Parċelli, tfittxija u terremot: it-tikka GPS, ⌖ u saffi ≡; ▶ fuq il-mappa tal-Parċelli.
 - It-tikka l-blu hija t-telefown tiegħek; il-buttuna ⌖ tiċċentra l-mappa fuqek.
 - Borra minflok Xita meta tagħmel il-borra; il-medda tal-kuluri turi l-firxa fuq il-mappa.
+@city LOKALITAJIET
+- Għafsa twila: immarka, ċaqlaq bis-sinjal taċ-ċaqliq, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar.
 @bell NOTIFIKI
 - Sommarju ta' filgħodu (6–10): massimu/minimu, l-aqwa sigħat barra, bijometeo.
 - ⚙︎ › Notifiki › Permessi jiftaħ il-paġna tal-permessi.

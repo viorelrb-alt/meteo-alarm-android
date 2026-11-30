@@ -1,11 +1,13 @@
-Praegune versioon: v.2.260 · 30.11.2026
-» Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+Praegune versioon: v.2.270 · 30.11.2026
+» Sildid ja teisaldamine asulates, Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
 @help ABI
 - Üks jaotis korraga, otsinguga; leitu on ekraani keskel.
 @map ILMAKAART
 - Põldude, otsingu ja maavärina kaardid: GPS-punkt, ⌖ ja kihid ≡; ▶ põldude kaardil.
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
+@city ASULAD
+- Pikk vajutus: märgi, teisalda teisaldusmärgiga, Silt (Kodu, Talu või oma nimi) ja Kustuta.
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
 - ⚙︎ › Teavitused › Load avab lubade lehe.

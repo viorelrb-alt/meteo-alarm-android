@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Сповіщення та поведінка › Режим оновлення ▾: Із Завантажень (спочатку) або Із застосунку. Із застосунку: наступне оновлення — версія, яка може встановлювати застосунки; Play Protect позначає її як шкідливу, торкнися «Усе одно встановити». Потім Встановити саме запускає встановлення; ти лише підтверджуєш. Після нового завантаження старий APK потрапляє в кошик.
 Other maps	Інші мапи
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Мапи Ділянки, пошук і землетрус також показують вашу синю точку; ⌖ центрує мапу на вас, ≡ обирає Мапу або Супутник і шар погоди. На Ділянках, з увімкненим шаром, ▶ унизу відтворює години.
+Weather map: show only the buttons' icons	Карта погоди: лише значки кнопок
+Weather map: show the buttons' names	Карта погоди: показати назви кнопок
+Edit the towns: move, label, delete	Редагувати населені пункти: перемістити, мітка, видалити
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Торкніться населеного пункту, щоб позначити його. Утримуйте знак переміщення праворуч і тягніть угору чи вниз: порядок списку — це порядок екранів.
+Label	Мітка
+Tick one town to give it a label.	Позначте один населений пункт, щоб дати йому мітку.
+Tick the towns to delete.	Позначте населені пункти для видалення.
+Label for 	Мітка для 
+Your label	Ваша мітка
+Home	Дім
+Farm	Ферма
+Remove	Прибрати
+unavailable	недоступно
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Кнопки показують назви 3 секунди, потім лише значки; ‹ згортає їх, › знову показує назви.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Легенда й години стоять в одному ряду внизу карти, у горизонтальному вигляді такої ж ширини, як у вертикальному.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Відкриває список населених пунктів; кожен має свій головний екран, у порядку списку (перший: віджети й сповіщення). Лупа: карта з пошуком (спершу ваша країна), Докладніше й Додати. Довге натискання на населений пункт або знак переміщення вгорі відкриває редагування: позначайте пункти, тягніть знак переміщення картки вгору чи вниз, Мітка (Дім, Ферма або власна назва) і Видалити (ніколи останній пункт).

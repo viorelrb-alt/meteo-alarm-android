@@ -1901,3 +1901,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Оповещения и поведение › Режим обновления ▾: Из Загрузок (сначала) или Из приложения. Из приложения: следующее обновление — версия, которая может устанавливать приложения; Play Protect отмечает её как вредоносную, нажми «Всё равно установить». Затем Установить само запускает установку; ты только подтверждаешь. После новой загрузки старый APK отправляется в корзину.
 Other maps	Другие карты
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Карты Участки, поиск и землетрясение тоже показывают вашу синюю точку; ⌖ центрирует карту на вас, ≡ выбирает Карту или Спутник и слой погоды. На Участках, со включённым слоем, ▶ внизу воспроизводит часы.
+Weather map: show only the buttons' icons	Карта погоды: только значки кнопок
+Weather map: show the buttons' names	Карта погоды: показать названия кнопок
+Edit the towns: move, label, delete	Изменить населённые пункты: переместить, метка, удалить
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Коснитесь населённого пункта, чтобы отметить его. Удерживайте знак перемещения справа и тяните вверх или вниз: порядок списка — это порядок экранов.
+Label	Метка
+Tick one town to give it a label.	Отметьте один населённый пункт, чтобы дать ему метку.
+Tick the towns to delete.	Отметьте населённые пункты для удаления.
+Label for 	Метка для 
+Your label	Ваша метка
+Home	Дом
+Farm	Ферма
+Remove	Убрать
+unavailable	недоступно
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Кнопки показывают названия 3 секунды, затем только значки; ‹ сворачивает их, › снова показывает названия.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Легенда и часы стоят в одном ряду внизу карты, в горизонтальном виде такой же ширины, как в вертикальном.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Открывает список населённых пунктов; у каждого свой главный экран, в порядке списка (первый: виджеты и уведомления). Лупа: карта с поиском (сначала ваша страна), Подробнее и Добавить. Долгое нажатие на населённый пункт или знак перемещения вверху открывает редактирование: отмечайте пункты, тяните знак перемещения карточки вверх или вниз, Метка (Дом, Ферма или своё название) и Удалить (никогда последний пункт).

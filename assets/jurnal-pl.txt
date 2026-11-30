@@ -1,11 +1,13 @@
-Obecna wersja: v.2.260 · 30.11.2026
-» Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
+Obecna wersja: v.2.270 · 30.11.2026
+» Etykiety i przenoszenie w Miejscowościach, Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
 @help POMOC
 - Jedna sekcja naraz, z wyszukiwaniem; wynik pojawia się na środku ekranu.
 @map MAPA POGODY
 - Mapy Działki, wyszukiwanie i trzęsienie ziemi: punkt GPS, ⌖ i warstwy ≡; ▶ na mapie Działek.
 - Niebieska kropka to twój telefon; przycisk ⌖ wyśrodkowuje mapę na tobie.
 - Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
+@city MIEJSCOWOŚCI
+- Długie naciśnięcie: zaznacz, przenieś znakiem przenoszenia, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń.
 @bell POWIADOMIENIA
 - Poranne podsumowanie (6–10): maks./min., najlepsze godziny na zewnątrz, biometeo.
 - ⚙︎ › Powiadomienia › Uprawnienia otwiera stronę uprawnień.

@@ -1,11 +1,13 @@
-Leagan reatha: v.2.260 · 30.11.2026
-» Rogha an mhóid nuashonraithe, GPS agus sraitheanna ar gach léarscáil, Cabhair le cuardach; do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
+Leagan reatha: v.2.270 · 30.11.2026
+» Lipéid agus bogadh i mBailte, Rogha an mhóid nuashonraithe, GPS agus sraitheanna ar gach léarscáil, Cabhair le cuardach; do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
 @help CABHAIR
 - Rannóg amháin ag an am, le cuardach; taispeántar an toradh i lár an scáileáin.
 @map LÉARSCÁIL AIMSIRE
 - Léarscáileanna Ceapach, cuardaigh agus crith talún: ponc GPS, ⌖ agus sraitheanna ≡; ▶ ar léarscáil na gCeapach.
 - Is é an ponc gorm do ghuthán; láraíonn an cnaipe ⌖ an léarscáil ort.
 - Sneachta in áit Báistí nuair a bhíonn sé ag cur sneachta; taispeánann an barra dathanna an raon ar an léarscáil.
+@city BAILTE
+- Brú fada: tic, bog leis an gcomhartha bogtha, Lipéad (Baile, Feirm nó d’ainm féin) agus Scrios.
 @bell FÓGRAÍ
 - Achoimre na maidine (6–10): uas./íos., na huaireanta is fearr amuigh, bithaimsir.
 - Osclaíonn ⚙︎ › Fógraí › Ceadanna leathanach na gceadanna.

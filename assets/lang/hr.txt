@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Upozorenja i ponašanje › Način ažuriranja ▾: Iz Preuzimanja (na početku) ili Iz aplikacije. Iz aplikacije: sljedeće ažuriranje je verzija koja smije instalirati aplikacije; Play Protect je prijavljuje kao štetnu, dodirni „Svejedno instaliraj”. Zatim Instaliraj sam pokreće instalaciju; ti je samo potvrdiš. Nakon novog preuzimanja stari APK ide u koš.
 Other maps	Ostale karte
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Karte Parcele, pretraga i potres također prikazuju tvoju plavu točku; ⌖ centrira kartu na tebe, ≡ bira Kartu ili Satelit i vremenski sloj. Na Parcelama, s uključenim slojem, ▶ dolje reproducira sate.
+Weather map: show only the buttons' icons	Vremenska karta: samo ikone gumba
+Weather map: show the buttons' names	Vremenska karta: prikaži nazive gumba
+Edit the towns: move, label, delete	Uredi mjesta: premjesti, oznaka, izbriši
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Dodirni mjesto da ga označiš. Drži znak za premještanje desno i povuci gore ili dolje: redoslijed popisa je redoslijed zaslona.
+Label	Oznaka
+Tick one town to give it a label.	Označi jedno mjesto da mu daš oznaku.
+Tick the towns to delete.	Označi mjesta za brisanje.
+Label for 	Oznaka za 
+Your label	Tvoja oznaka
+Home	Kuća
+Farm	Farma
+Remove	Ukloni
+unavailable	nedostupno
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Gumbi pokazuju nazive 3 sekunde, zatim samo ikone; ‹ ih skuplja, › ponovno pokazuje nazive.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legenda i sati stoje u jednom redu na dnu karte, jednako široki položeno i uspravno.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otvara popis mjesta; svako ima svoj glavni zaslon, redoslijedom popisa (prvo: widgeti i obavijesti). Povećalo: karta s pretraživanjem (prvo tvoja zemlja), Detalji i Dodaj. Dugi pritisak na mjesto ili znak za premještanje gore otvara uređivanje: označavaš mjesta, povlačiš znak za premještanje kartice gore ili dolje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši (nikad posljednje mjesto).

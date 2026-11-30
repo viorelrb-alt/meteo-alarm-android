@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Twissijiet u mġiba › Mod tal-aġġornament ▾: Mid-Downloads (għall-bidu) jew Mill-app. Mill-app: l-aġġornament li jmiss huwa l-verżjoni li tista’ tinstalla apps; Play Protect tirrappurtaha bħala ta’ ħsara, agħfas "Installa xorta waħda". Imbagħad Installa tibda l-installazzjoni waħedha; int tikkonfermaha biss. Wara download ġdid, l-APK il-qadim imur fil-landa.
 Other maps	Il-mapep l-oħra
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Il-mapep tal-Parċelli, tfittxija u terremot juru wkoll it-tikka blu tiegħek; ⌖ jiċċentra l-mappa fuqek, ≡ jagħżel Mappa jew Satellita u saff tat-temp. Fil-Parċelli, b'saff mixgħul, ▶ isfel idoqq is-sigħat.
+Weather map: show only the buttons' icons	Mappa tat-temp: l-ikoni tal-buttuni biss
+Weather map: show the buttons' names	Mappa tat-temp: uri l-ismijiet tal-buttuni
+Edit the towns: move, label, delete	Editja l-lokalitajiet: ċaqlaq, tikketta, ħassar
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Ittapja lokalità biex timmarkaha. Żomm is-sinjal taċ-ċaqliq fuq il-lemin u kaxkar 'il fuq jew 'l isfel: l-ordni tal-lista hija l-ordni tal-iskrins.
+Label	Tikketta
+Tick one town to give it a label.	Immarka lokalità waħda biex tagħtiha tikketta.
+Tick the towns to delete.	Immarka l-lokalitajiet li trid tħassar.
+Label for 	Tikketta għal 
+Your label	It-tikketta tiegħek
+Home	Dar
+Farm	Razzett
+Remove	Neħħi
+unavailable	mhux disponibbli
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Il-buttuni juru isimhom għal 3 sekondi, imbagħad l-ikoni biss; ‹ jitwihom, › jerġa' juri l-ismijiet.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Il-leġġenda u s-sigħat huma f'ringiela waħda fil-qiegħ tal-mappa, wiesgħa fil-pajsaġġ daqs fir-ritratt.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Tiftaħ il-lista tal-lokalitajiet; kull waħda għandha l-iskrin ewlieni tagħha, fl-ordni tal-lista (l-ewwel waħda: widgets u avviżi). Lenti: il-mappa bit-tfittxija (l-ewwel pajjiżek), Dettalji u Żid. Għafsa twila fuq lokalità jew is-sinjal taċ-ċaqliq fuq jiftaħ l-editjar: timmarka lokalitajiet, tkaxkar is-sinjal taċ-ċaqliq ta' karta 'l fuq jew 'l isfel, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar (qatt l-aħħar lokalità).

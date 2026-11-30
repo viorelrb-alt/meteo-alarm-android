@@ -1967,3 +1967,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Varoitukset ja toiminta › Päivitystila ▾: Latauksista (aluksi) tai Sovelluksesta. Sovelluksesta: seuraava päivitys on versio, joka saa asentaa sovelluksia; Play Protect ilmoittaa sen haitalliseksi, napauta ”Asenna silti”. Sen jälkeen Asenna aloittaa asennuksen itse; sinä vain vahvistat. Uuden latauksen jälkeen vanha APK siirtyy roskakoriin.
 Other maps	Muut kartat
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Lohkot-, haku- ja maanjäristyskartat näyttävät myös sinisen pisteesi; ⌖ keskittää kartan sinuun, ≡ valitsee Kartan tai Satelliitin ja säätason. Lohkoissa, kun taso on päällä, ▶ alhaalla toistaa tunnit.
+Weather map: show only the buttons' icons	Sääkartta: vain painikkeiden kuvakkeet
+Weather map: show the buttons' names	Sääkartta: näytä painikkeiden nimet
+Edit the towns: move, label, delete	Muokkaa paikkakuntia: siirrä, tunniste, poista
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Napauta paikkakuntaa merkitäksesi sen. Pidä oikealla olevaa siirtomerkkiä ja vedä ylös tai alas: luettelon järjestys on näyttöjen järjestys.
+Label	Tunniste
+Tick one town to give it a label.	Merkitse yksi paikkakunta antaaksesi sille tunnisteen.
+Tick the towns to delete.	Merkitse poistettavat paikkakunnat.
+Label for 	Tunniste: 
+Your label	Oma tunnisteesi
+Home	Koti
+Farm	Tila
+Remove	Poista
+unavailable	ei käytettävissä
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Painikkeet näyttävät nimensä 3 sekuntia, sitten vain kuvakkeet; ‹ taittaa ne, › näyttää nimet uudelleen.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Selite ja tunnit ovat yhdellä rivillä kartan alareunassa, vaakatilassa yhtä leveinä kuin pystytilassa.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avaa paikkakuntien luettelon; jokaisella on oma päänäyttönsä luettelon järjestyksessä (ensimmäinen: widgetit ja ilmoitukset). Suurennuslasi: kartta hakuineen (ensin oma maasi), Tiedot ja Lisää. Pitkä painallus paikkakunnalla tai ylhäällä oleva siirtomerkki avaa muokkauksen: merkitset paikkakuntia, vedät kortin siirtomerkkiä ylös tai alas, Tunniste (Koti, Tila tai oma nimesi) ja Poista (ei koskaan viimeistä paikkakuntaa).

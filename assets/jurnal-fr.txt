@@ -1,11 +1,13 @@
-Version actuelle : v.2.260 · 30.11.2026
-» Mode de mise à jour au choix, GPS et couches sur toutes les cartes, Aide avec recherche ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+Version actuelle : v.2.270 · 30.11.2026
+» Étiquettes et déplacement dans Localités, Mode de mise à jour au choix, GPS et couches sur toutes les cartes, Aide avec recherche ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
 @help AIDE
 - Une section à la fois, avec recherche ; le résultat apparaît au milieu de l'écran.
 @map CARTE MÉTÉO
 - Cartes Parcelles, recherche et séisme : le point GPS, ⌖ et couches ≡ ; ▶ sur la carte Parcelles.
 - Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.
 - Neige au lieu de Pluie quand il neige ; la barre de couleurs marque la plage de la carte.
+@city LOCALITÉS
+- Appui long : cocher, déplacer avec le signe de déplacement, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer.
 @bell NOTIFICATIONS
 - Résumé du matin (6–10 h) : max./min., les meilleures heures dehors, biométéo.
 - ⚙︎ › Notifications › Autorisations ouvre la page des autorisations.

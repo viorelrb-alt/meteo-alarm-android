@@ -2085,3 +2085,19 @@ To install by itself, the app needs the permission to install apps. Google Play 
 ⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Alertas y comportamiento › Modo de actualización ▾: Desde Descargas (al principio) o Desde la app. Desde la app: la próxima actualización es la versión que puede instalar apps; Play Protect la marca como dañina, toca «Instalar de todos modos». Después, Instalar inicia sola la instalación; tú solo la confirmas. Tras una descarga nueva, el APK antiguo va a la papelera.
 Other maps	Los otros mapas
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Los mapas de Parcelas, búsqueda y terremoto también muestran tu punto azul; ⌖ centra el mapa en ti, ≡ elige Mapa o Satélite y una capa meteorológica. En Parcelas, con una capa activa, ▶ abajo reproduce las horas.
+Weather map: show only the buttons' icons	Mapa del tiempo: solo los iconos de los botones
+Weather map: show the buttons' names	Mapa del tiempo: mostrar los nombres de los botones
+Edit the towns: move, label, delete	Editar las localidades: mover, etiqueta, borrar
+Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Toca una localidad para marcarla. Mantén pulsado el signo de mover a la derecha y arrastra arriba o abajo: el orden de la lista es el orden de las pantallas.
+Label	Etiqueta
+Tick one town to give it a label.	Marca una sola localidad para darle una etiqueta.
+Tick the towns to delete.	Marca las localidades que quieres borrar.
+Label for 	Etiqueta para 
+Your label	Tu etiqueta
+Home	Casa
+Farm	Granja
+Remove	Quitar
+unavailable	no disponible
+The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Los botones muestran sus nombres 3 segundos y luego solo los iconos; ‹ los pliega, › vuelve a mostrar los nombres.
+The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	La leyenda y las horas están en una fila abajo en el mapa, igual de anchas en horizontal que en vertical.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Abre la lista de localidades; cada una tiene su propia pantalla principal, en el orden de la lista (la primera: widgets y avisos). Lupa: el mapa con la búsqueda (primero tu país), Detalles y Añadir. Una pulsación larga sobre una localidad o el signo de mover de arriba abre la edición: marcas localidades, arrastras el signo de mover de una tarjeta arriba o abajo, Etiqueta (Casa, Granja o un nombre tuyo) y Borrar (nunca la última localidad).
