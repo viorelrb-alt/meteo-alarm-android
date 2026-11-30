@@ -1,9 +1,11 @@
-Versão atual: v.2.231 · 25.11.2026
+Versão atual: v.2.240 · 30.11.2026
 ATUALIZAÇÕES
 - Caixa Nova versão: uma caixa curta no topo de ⚙︎ quando existe uma nova versão; tocar nela inicia a transferência.
+- Procurar atualizações, ou a caixa no topo de ⚙︎ quando foi encontrada uma nova versão. Transferir: o telemóvel transfere-a para Transferências e a app verifica-a; Instalar abre Transferências, onde toca no ficheiro. Ignorar esta versão: deixa de ser anunciada. A app verifica o ficheiro transferido: esta app, uma versão mais recente, a mesma assinatura; caso contrário, apaga-o. Na Samsung lembra-o de desligar o Auto Blocker; Segurança abre a sua página.
 DEFINIÇÕES
 - A janela Definições: ⚙︎ abre as definições por secções; um interruptor liga ou desliga uma função de imediato. Fecha com X ou com um toque fora. Em paisagem abre à esquerda em 2 colunas, o título numa linha: arraste a barra da borda direita para a esquerda para uma coluna, para a direita para duas; o botão ao lado de X repõe as 2 colunas. Visualização fica no fim. Sistema e Suporte mostra os nomes 3 segundos, depois só os botões; num telefone em paisagem é uma caixa flutuante em baixo que se reduz a ⋯ (a sua pega alarga-a), num tablet uma só linha.
 - Ajuda: os textos longos estão divididos em partes com os seus ícones ou mostram 2 linhas e Mostrar tudo ▾; em paisagem em 2 colunas, e um toque no botão de uma secção faz piscar o contorno duas vezes.
+- Antes de começar: no primeiro arranque e após uma atualização, enquanto faltar algo: Localização, Notificações e Executar em segundo plano numa só página, cada um com Permitir; Permitir tudo pede-os um após o outro.
 - Exportar / Importar: interruptores para o que entra no ficheiro (também culturas e dados de cultivo, notificações das parcelas, reciclagem de parcelas, notificações, mapa, widgets, histórico de sismos, registo); em Exportar e Importar as localidades e parcelas marcam-se uma a uma; o botão Aa muda o tamanho do texto.
 - Funções avançadas: o cartão por baixo de Localidades: modo Agricultor e a página Sismos.
 - Localidades: o primeiro cartão de ⚙︎ (no modo agricultor: Localidades & Parcelas, com as parcelas dentro). Uma linha com a localidade mostrada; ▾ abre as outras localidades com ecrã principal. Desmarcar uma estrela apaga a localidade e o seu ecrã (enquanto restarem 2 ou mais; a última é cinzenta e fica). A linha Localidades acima abre a lista; no seu mapa, Distrito ▾ procura num só distrito.
@@ -13,6 +15,7 @@ DEFINIÇÕES
 - Temas: 6 temas com o seu próprio fundo, cartões e cor (Grafite, Peónia, Mel, Floresta, Oceano, Lavanda), cada um claro e escuro; os pontos em ⚙︎ › Tema têm a cor do tema.
 - Tutorial: no cartão Alertas: um tutorial curto do que mostra cada parte dos ecrãs. Em breve (cinzento por agora).
 ECRÃ PRINCIPAL
+- Biometeo: na caixa da pressão, uma nota quando a pressão muda depressa (3 hPa ou mais) ou amanhã estará 8° mais frio ou mais quente; apenas indicativo.
 - Botão Localidades: o botão redondo com o ícone de casas (na vertical à direita do nome, na horizontal na faixa de cima, antes do seu canto) abre a lista de localidades.
 - Botão «atualizado»: flutua sobre a página, à direita: em retrato por baixo dos avisos (sem eles por baixo da linha das localidades), em paisagem por baixo do relógio. Durante a atualização a seta roda, também como pequeno círculo; depois a hora aparece 4 segundos e reduz-se a ⟳. Um toque atualiza.
 - Botão «Sismo»: Flutua à esquerda, na linha do botão «atualizado»: só no dia de um sismo no teu país, ou de um de outro país provavelmente sentido na tua localidade; desaparece no fim do dia. Mostra o nome e treme enquanto «atualizado» mostra a hora, depois fica redondo. Um toque abre ⚙︎ › Sismos.
@@ -20,7 +23,8 @@ ECRÃ PRINCIPAL
 - Brilho: mostra a barra de brilho à esquerda; um toque em ☀ na sua ponta devolve ao ecrã o brilho automático (☀ fica amarelo, um aviso confirma).
 - Ecrãs principais: separadores sob o nome (na horizontal em baixo): a localidade e um por parcela; um toque ou um deslize lateral muda de ecrã, + abre a caixa de uma parcela nova. Quando não cabem todos, a fila avança um a cada 3 segundos; um dedo em cima para-a por um momento.
 - Informações do sismo: um toque na caixa Sismo abre-as no ecrã principal: o mapa, por baixo as zonas sentidas e o histórico do valor; o quadrado colorido ou o mapa abrem-nas em ecrã inteiro, como um sismo de ⚙︎ › Sismos. Na Roménia, França, Itália, Países Baixos, Suíça e Grécia os valores oficiais vêm primeiro do instituto do país (INFP, BCSF, INGV, KNMI, SED, NOA) e depois do EMSC. Na Roménia, também os sismos à volta do país recebem o valor do INFP (de infp.ro).
-- Mapa do tempo: no fim do ecrã principal (em paisagem na folha com as caixas): OpenStreetMap ao nível da rua no local exato da localidade do ecrã (GPS para a primeira) ou, no ecrã de uma parcela, a parcela com o seu contorno; a camada transparente. O mapa fica fixo; dados: Open-Meteo. Nuvens, Temperaturas e Chuva, uma de cada vez; um toque na ligada desliga-a. Chuva fica cinzento e riscado quando não chove perto agora nem nas próximas 2 horas. ▶ reproduz as horas (6 antes e 6 depois de agora) uma a uma; um toque numa hora mostra-a.
+- Mapa do tempo: no fim do ecrã principal (em paisagem na folha com as caixas): OpenStreetMap ao nível da rua no local exato da localidade do ecrã (GPS para a primeira) ou, no ecrã de uma parcela, a parcela com o seu contorno; a camada transparente. O mapa fica fixo; dados: Open-Meteo. Nuvens, Temperaturas e Chuva (Neve quando neva), uma de cada vez; tocar na que está ligada desliga-a. Chuva fica a cinzento quando não chove perto agora nem nas próximas 2 horas; uma etiqueta indica-o. O ponto azul é o telemóvel, com o círculo da sua precisão (e a sua idade, se tiver mais de 10 minutos). Na localidade localizada o mapa fica centrado nele; o botão redondo centra-o em si ou de volta na localidade. A hora da camada e o intervalo no mapa, enquadrado na barra de cores. ▶ reproduz as horas (6 antes e 6 depois de agora) uma a uma; um toque numa hora mostra-a.
+- Melhores horas ao ar livre: na bolha do gráfico de precipitação: as duas horas com luz do dia com menos chuva e vento e a temperatura mais amena.
 - Nomes dos botões: um botão redondo que fica no ecrã ao ser tocado mostra o seu nome num pequeno balão durante cerca de 1,5 segundos.
 - Várias localidades: cada localidade da lista tem o seu próprio ecrã principal; deslizar para a esquerda ou para a direita sobre o tempo atual passa à seguinte, pela ordem da lista.
 LOCALIDADES
@@ -30,6 +34,7 @@ LOCALIDADES
 NOTIFICAÇÕES
 - Canais próprios: avisos meteorológicos, chuva e neve, sismos, parcelas e atualizações têm cada um o seu canal nas definições do telefone; pode desligar um e manter os outros.
 - Nova versão: com as notificações ligadas, a app consulta o GitHub todos os dias durante 2 semanas após uma atualização, depois uma vez a cada 7 dias, e anuncia uma nova versão nas notificações do Android; um toque abre Procurar atualizações.
+- Resumo da manhã: uma vez de manhã (6–10) um aviso discreto com a máxima e a mínima do dia, a chuva, as melhores horas ao ar livre e, quando a pressão ou a temperatura mudam depressa, uma nota biometeorológica (apenas indicativa). Pode ser silenciado nas definições de notificações do telemóvel.
 - Sismos: verificados a cada 10 minutos, também à noite com o ecrã desligado; uma magnitude revista atualiza a notificação e um toque nela abre o mapa.
 PARCELAS
 - Bolhas nas Estatísticas: tocar numa hora da janela de pulverização, num dia dos gráficos ou numa linha do solo abre uma bolha com a explicação; a janela de pulverização move-se sozinha.
@@ -44,7 +49,9 @@ PARCELAS
 - Melhorias de design e correção dos erros comunicados.
 - O olho, no canto superior direito de cada cartão, abre o ecrã principal da parcela. Um toque noutro sítio do cartão aproxima o mapa da parcela e mostra os seus pontos.
 WIDGETS
+- Decoração conforme o tempo: no fundo do widget, conforme o tempo atual: neve na borda, pingentes de gelo, nevoeiro, geada, chuva, trovoada, vento, calor ou sol. Estática, desenhada a cada atualização; um interruptor nas definições do widget.
 - Tema da aplicação: mantém premido o widget › Definições, ou ⚙︎ › Widgets: localidade, fundo, cores (conforme o tempo, do telemóvel, tema da aplicação ou escuro).
+- Toque no widget: nas definições do widget: abre a app, atualiza o tempo ou abre a bússola.
 
 Versão 1.4 (v.1.400 – v.1.520)
 ATUALIZAÇÕES

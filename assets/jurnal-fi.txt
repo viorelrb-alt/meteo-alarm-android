@@ -1,6 +1,7 @@
-Nykyinen versio: v.2.231 · 25.11.2026
+Nykyinen versio: v.2.240 · 30.11.2026
 ASETUKSET
 - Asetukset-ikkuna: ⚙︎ avaa asetukset osioina; kytkin kytkee toiminnon heti päälle tai pois. Se suljetaan X:llä tai napauttamalla ulkopuolelle. Vaakatasossa se avautuu vasemmalle 2 sarakkeeseen, otsikko yhdellä rivillä: vedä oikean reunan palkkia vasemmalle yhteen sarakkeeseen, oikealle kahteen; X:n vieressä oleva painike palauttaa 2 saraketta. Näyttö on viimeisenä. Järjestelmä & Tuki näyttää nimet 3 sekuntia, sitten vain painikkeet; puhelimessa vaakatasossa se on kelluva laatikko alhaalla, joka taittuu ⋯:ksi (kahva leventää sitä), tabletissa yksi rivi.
+- Ennen kuin aloitat: ensimmäisellä käynnistyksellä ja päivityksen jälkeen, niin kauan kuin jotain puuttuu: Sijainti, Ilmoitukset ja Toiminta taustalla yhdellä sivulla, kukin Salli-painikkeella; Salli kaikki kysyy ne yksi kerrallaan.
 - Opas: hälytykset-kortissa: lyhyt opas siitä, mitä kukin ruutujen osa näyttää. Tulossa (toistaiseksi harmaa).
 - Lisätoiminnot: kortti Paikkakuntien alla: Viljelijätila ja Maanjäristykset-sivu.
 - Loki: koko, rivit ja virheet kortilla; Näytä loki avaa rivit (Kaikki, Virheet, Tänään, Eilen; pitkä painallus kopioi rivin); Jaa ja Tallenna näytön alareunassa. Korjatut virheet ovat lokin lopussa eikä niitä lasketa; verkon ongelmat ovat varoituksia.
@@ -11,17 +12,20 @@ ASETUKSET
 - Teemat: 6 teemaa omalla taustalla, korteilla ja värillä (Grafiitti, Pioni, Hunaja, Metsä, Valtameri, Laventeli), kukin vaaleana ja tummana; ⚙︎ › Teema -kohdan pisteet ovat teeman värisiä.
 - Vienti / Tuonti: kytkimet tiedoston sisällölle (myös viljelykasvit ja viljelytiedot, lohkojen ilmoitukset, lohkojen roskakori, ilmoitukset, kartta, widgetit, maanjäristyshistoria, loki); Viennissä ja Tuonnissa paikkakunnat ja lohkot valitaan yksitellen; Aa-painike muuttaa tekstin kokoa.
 ILMOITUKSET
+- Aamukooste: kerran aamulla (6–10) hiljainen ilmoitus päivän ylimmästä ja alimmasta lämpötilasta, sateesta, parhaista tunneista ulkona ja, kun paine tai lämpötila muuttuu nopeasti, biometeo-huomautus (vain suuntaa antava). Sen voi mykistää puhelimen ilmoitusasetuksista.
 - Maanjäristykset: tarkistetaan 10 minuutin välein, myös yöllä näyttö pois päältä; tarkistettu magnitudi päivittää ilmoituksen, ja napautus siihen avaa kartan.
 - Omat kanavat: säävaroituksilla, sateella ja lumella, maanjäristyksillä, lohkoilla ja päivityksillä on kullakin oma kanavansa puhelimen asetuksissa; voit sammuttaa yhden ja pitää muut.
 - Uusi versio: kun ilmoitukset ovat päällä, sovellus tarkistaa GitHubin päivittäin 2 viikon ajan päivityksen jälkeen, sitten kerran 7 päivässä, ja ilmoittaa uudesta versiosta Androidin ilmoituksissa; napautus avaa Tarkista päivitykset.
 PÄÄNÄYTTÖ
 - Alapainikkeet: niiden nimet näkyvät alla 3 sekuntia näytön avautuessa, sitten vain painikkeet; vedä kapselia ylös nähdäksesi ne uudelleen. Päällä oleva painike näyttää painetulta, renkaan kanssa.
+- Biometeo: painelaatikossa huomautus, kun paine muuttuu nopeasti (3 hPa tai enemmän) tai huomenna on 8° kylmempää tai lämpimämpää; vain suuntaa antava.
 - Kirkkaus: näyttää kirkkauspalkin vasemmalla; napautus ☀:hen sen päässä palauttaa ruudulle automaattisen kirkkauden (☀ muuttuu keltaiseksi, ilmoitus vahvistaa sen).
 - Maanjäristyksen tiedot: Maanjäristys-ruudun napautus avaa ne päänäytölle: kartta, sen alla tuntuvuusvyöhykkeet ja arvon historia; värillinen neliö tai kartta avaa ne koko näytölle, kuten järistyksen kohdasta ⚙︎ › Maanjäristykset. Romaniassa, Ranskassa, Italiassa, Alankomaissa, Sveitsissä ja Kreikassa viralliset arvot tulevat ensin maan laitokselta (INFP, BCSF, INGV, KNMI, SED, NOA), sitten EMSC:ltä. Romaniassa myös maan ympäristön maanjäristykset saavat INFP:n arvon (infp.ro:sta).
 - Paikkakunnat-painike: pyöreä talokuvakkeella varustettu painike (pystyssä nimen oikealla puolella, vaakana yläpalkissa ennen sen kulmaa) avaa paikkakuntaluettelon.
 - Painikkeiden nimet: pyöreä painike, joka jää näytölle napautettaessa, näyttää nimensä pienessä kuplassa noin 1,5 sekunnin ajan.
+- Parhaat tunnit ulkona: sadekaavion kuplassa: kaksi päivänvalotuntia, joina on vähiten sadetta ja tuulta ja leudoin lämpötila.
 - Päänäkymät: välilehdet nimen alla (vaakatasossa alhaalla): paikkakunta ja yksi kutakin lohkoa kohden; napautus tai sivuttainen pyyhkäisy vaihtaa näkymää, + avaa uuden lohkon ruudun. Kun kaikki eivät mahdu, rivi siirtyy yhden eteenpäin 3 sekunnin välein; sormi sen päällä pysäyttää sen hetkeksi.
-- Sääkartta: pääruudun lopussa (vaakatasossa laatikoiden arkilla): OpenStreetMap katutasolla ruudun paikkakunnan tarkan paikan ympärillä (ensimmäiselle GPS) tai lohkon ruudulla lohko ääriviivoineen; taso läpikuultava. Kartta pysyy paikallaan; tiedot: Open-Meteo. Pilvet, Lämpötilat ja Sade, yksi kerrallaan; napautus päällä olevaan sammuttaa sen. Sade on harmaa ja yliviivattu, kun lähellä ei sada nyt eikä seuraavien 2 tunnin aikana. ▶ toistaa tunnit (6 ennen ja 6 jälkeen nykyhetken) yksi kerrallaan; tunnin napautus näyttää sen.
+- Sääkartta: pääruudun lopussa (vaakatasossa laatikoiden arkilla): OpenStreetMap katutasolla ruudun paikkakunnan tarkan paikan ympärillä (ensimmäiselle GPS) tai lohkon ruudulla lohko ääriviivoineen; taso läpikuultava. Kartta pysyy paikallaan; tiedot: Open-Meteo. Pilvet, Lämpötilat ja Sade (Lumisade, kun sataa lunta), yksi kerrallaan; päällä olevan napauttaminen sammuttaa sen. Sade on harmaa, kun lähellä ei sada nyt eikä seuraavan 2 tunnin aikana; merkintä kertoo sen. Sininen piste on puhelin ja sen tarkkuuden ympyrä (sekä sen ikä, jos yli 10 minuuttia). Paikannetun paikkakunnan kartta on keskitetty siihen; pyöreä painike keskittää kartan sinuun tai takaisin paikkakuntaan. Tason kellonaika ja kartan vaihteluväli kehystettynä väripalkkiin. ▶ toistaa tunnit (6 ennen ja 6 jälkeen nykyhetken) yksi kerrallaan; tunnin napautus näyttää sen.
 - Useampi paikkakunta: jokaisella luettelon paikkakunnalla on oma päänäkymänsä; pyyhkäisy vasemmalle tai oikealle nykyisen sään päällä siirtyy seuraavaan luettelon järjestyksessä.
 - ”Päivitetty”-painike: kelluu sivun päällä oikealla: pystyssä varoitusten alla (ilman niitä paikkakuntarivin alla), vaakatasossa kellon alla. Päivityksen aikana sen nuoli pyörii, myös pienenä ympyränä; sitten aika näkyy 4 sekuntia ja se taittuu ⟳:ksi. Napautus päivittää.
 - ”Maanjäristys”-painike: Kelluu vasemmalla ”Päivitetty”-painikkeen rivillä: vain päivänä, jona maassasi oli maanjäristys tai toisen maan järistys todennäköisesti tuntui paikkakunnallasi; katoaa päivän päättyessä. Se näyttää nimensä ja tärisee niin kauan kuin ”Päivitetty” näyttää kellonajan, sitten se jää pyöreäksi. Napautus avaa ⚙︎ › Maanjäristykset.
@@ -30,6 +34,7 @@ PAIKKAKUNNAT
 - Paikkakuntakortit: tabletilla ja vaaka-asennossa ne ovat tekstinsä levyisiä ja ovat riveissä ja sarakkeissa; pystyasennossa puhelimessa liian pitkä nimi saa pienemmät kirjaimet; vaaka-asennossa haku pitää pystykoon.
 - Paikkakuntaluettelo: Paikkakunnat-painike avaa luettelon teeman värissä; Valitse poistaa yhden tai useamman (viimeinen jää), ja ⌃⌄-merkkiä painettuna pitäen ja ylös tai alas vetäen järjestys muuttuu; jokainen paikkakunta säilyttää tallennetun säänsä.
 PÄIVITYKSET
+- Tarkista päivitykset tai ⚙︎:n yläosan ruutu, kun uusi versio on löytynyt. Lataa: puhelin lataa sen Latauksiin ja sovellus tarkistaa sen; Asenna avaa Lataukset, jossa napautat tiedostoa. Ohita tämä versio: siitä ei enää ilmoiteta. Sovellus tarkistaa ladatun tiedoston: tämä sovellus, uudempi versio, sama allekirjoitus; muuten se poistaa tiedoston. Samsungilla se muistuttaa poistamaan Auto Blockerin käytöstä; Suojaus avaa sen sivun.
 - Uusi versio -ruutu: lyhyt ruutu ⚙︎:n yläreunassa, kun uusi versio on olemassa; napautus aloittaa latauksen.
 PELTOLOHKOT
 - Historia ja ennuste: vedä osoitin menneelle päivälle; sen arvot näkyvät ruudussa kaavion alla ja 10 s jälkeen se palaa tähän päivään.
@@ -45,6 +50,8 @@ PELTOLOHKOT
 - Ulkoasun parannuksia ja ilmoitettujen virheiden korjauksia.
 WIDGETIT
 - Sovelluksen teema: paina widgetiä pitkään › Asetukset, tai ⚙︎ › Widgetit: paikkakunta, tausta, värit (sään mukaan, puhelimen, sovelluksen teema tai tumma).
+- Sään mukainen koriste: widgetin taustalla nykyisen sään mukaan: lunta reunalla, jääpuikkoja, sumua, kuuraa, sadetta, ukkosta, tuulta, helle tai aurinko. Liikkumaton, piirretään jokaisella päivityksellä; kytkin widgetin asetuksissa.
+- Widgetin napautus: widgetin asetuksissa: avaa sovelluksen, päivittää sään tai avaa kompassin.
 
 Versio 1.4 (v.1.400 – v.1.520)
 ASETUKSET

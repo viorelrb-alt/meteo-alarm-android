@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Camadas
 Legend	Legenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Nuvens, Temperaturas e Chuva, uma de cada vez; um toque na ligada desliga-a. Chuva fica cinzento e riscado quando não chove perto agora nem nas próximas 2 horas.
-The layer's time and, for temperatures, the range on the map.	A hora da camada e, nas temperaturas, o intervalo no mapa.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ reproduz as horas (6 antes e 6 depois de agora) uma a uma; um toque numa hora mostra-a.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ abre as definições por secções; um interruptor liga ou desliga uma função de imediato. Fecha com X ou com um toque fora. Em paisagem abre à esquerda em 2 colunas: arraste a barra da borda direita para a esquerda para uma coluna, para a direita para duas; o botão ao lado de X repõe as 2 colunas. Visualização fica no fim. Sistema e Suporte mostra os nomes 3 segundos, depois só os botões.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	No cartão das notificações: uma breve visita ao que mostra cada zona dos ecrãs. Em breve (cinzento por agora).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Sismo hoje. Abre a página Sismos.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Flutua à esquerda, na linha do botão «atualizado»: só no dia de um sismo no teu país, ou de um de outro país provavelmente sentido na tua localidade; desaparece no fim do dia. Mostra o nome e treme enquanto «atualizado» mostra a hora, depois fica redondo. Um toque abre ⚙︎ › Sismos.
 The page is of the town of the screen shown.	A página é da localidade do ecrã mostrado.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	A atualização não foi instalada.
+Samsung's Auto Blocker may have stopped it.	Talvez o Auto Blocker da Samsung a tenha bloqueado.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Desative-o em Definições › Segurança e privacidade › Auto Blocker e tente novamente. Depois pode voltar a ativá-lo.
+Open Settings	Abrir Definições
+Download again	Transferir novamente
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Abra o ficheiro transferido a partir da notificação ou de Transferências e confirme a instalação, ou transfira-o novamente.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	A app só verifica quando toca em Procurar atualizações; Transferir coloca a nova versão em Transferências, a app verifica-a e instala-a a partir daí.
+Your position is not known yet.	A sua posição ainda não é conhecida.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Não está a nevar no mapa agora nem nas próximas 2 horas. O botão Neve liga-se sozinho quando a neve chegar.
+Checking for snow on the map…	A procurar neve no mapa…
+Best hours outside	Melhores horas ao ar livre
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	menos chuva e vento, a temperatura mais amena com luz do dia (próximas 16 horas).
+No good daylight window in the next 16 hours.	Nenhum bom intervalo com luz do dia nas próximas 16 horas.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Barras na cor do tema: chuva prevista (probabilidade de 50% ou mais, ou pelo menos 0,1 mm); um tom mais claro: neve. Uma linha baixa: seco.
+Morning summary	Resumo da manhã
+Once a morning, between 6 and 10	Uma vez de manhã, entre as 6 e as 10
+Morning summary ON	Resumo da manhã LIGADO
+Morning summary OFF	Resumo da manhã DESLIGADO
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Mostrado apenas enquanto o modo de teste está ativo. Desligado: a app volta à Europa e este cartão desaparece.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Na bolha do gráfico de precipitação: as duas horas com luz do dia com menos chuva e vento e a temperatura mais amena.
+Your position	A sua posição
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Nuvens, Temperaturas e Chuva (Neve quando neva), uma de cada vez; tocar na que está ligada desliga-a. Chuva fica a cinzento quando não chove perto agora nem nas próximas 2 horas; uma etiqueta indica-o.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	O ponto azul é o telemóvel, com o círculo da sua precisão (e a sua idade, se tiver mais de 10 minutos). Na localidade localizada o mapa fica centrado nele; o botão redondo centra-o em si ou de volta na localidade.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Interruptor em ⚙︎, desligado de início: uma vez de manhã (6–10) um aviso discreto com a máxima e a mínima do dia, a chuva, as melhores horas ao ar livre e, quando a pressão ou a temperatura mudam depressa, uma nota biometeorológica (apenas indicativa).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Faz parte das notificações: uma vez de manhã (6–10) um aviso discreto com a máxima e a mínima do dia, a chuva, as melhores horas ao ar livre e, quando a pressão ou a temperatura mudam depressa, uma nota biometeorológica (apenas indicativa). Pode ser silenciado nas definições de notificações do telemóvel.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Em mm por hora, agora e nas próximas 2 horas; cinzento quando não chove no mapa.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Botões em ⚙︎, 2 por linha: inglês e a língua do país; Outras línguas: as outras línguas do país, as grandes línguas da UE, o romeno e a do telemóvel.
+In the US only English and Spanish.	Nos EUA apenas inglês e espanhol.
+Weather decoration	Decoração conforme o tempo
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	No fundo do widget, conforme o tempo atual: neve na borda, pingentes de gelo, nevoeiro, geada, chuva, trovoada, vento, calor ou sol. Estática, desenhada a cada atualização; um interruptor nas definições do widget.
+Tap on the widget	Toque no widget
+In the widget's settings: opens the app, updates the weather or opens the compass.	Nas definições do widget: abre a app, atualiza o tempo ou abre a bússola.
+Before you start	Antes de começar
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	No primeiro arranque e após uma atualização, enquanto faltar algo: Localização, Notificações e Executar em segundo plano numa só página, cada um com Permitir; Permitir tudo pede-os um após o outro.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Procurar atualizações, ou a caixa no topo de ⚙︎ quando foi encontrada uma nova versão. Transferir: o telemóvel transfere-a para Transferências e a app verifica-a; Instalar abre Transferências, onde toca no ficheiro. Ignorar esta versão: deixa de ser anunciada.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	A app verifica o ficheiro transferido: esta app, uma versão mais recente, a mesma assinatura; caso contrário, apaga-o. Na Samsung lembra-o de desligar o Auto Blocker; Segurança abre a sua página.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	A app verifica primeiro a internet e depois procura no GitHub, num segundo servidor GitHub e no Google Drive. Se a transferência falhar: Tentar de novo, ou Navegador.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	O Meteo Alarm funciona melhor com estas permissões. Cada uma pode ser alterada mais tarde nas definições do telemóvel.
+The forecast and the warnings for the exact place where you are.	A previsão e os avisos para o local exato onde está.
+Rain, warnings and earthquakes, even with the app closed.	Chuva, avisos e sismos, mesmo com a app fechada.
+Run in the background	Executar em segundo plano
+So the rain alerts come on time, not late.	Para que os alertas de chuva cheguem a tempo, não tarde.
+Android no longer asks: allow it in the settings.	O Android já não pergunta: permita nas definições.
+Allowed	Permitido
+allowed	permitido
+not allowed	não permitido
+Allow all	Permitir tudo
+Updates the weather	Atualiza o tempo
+Opens the compass	Abre a bússola
+Opens the app	Abre a app
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	O Meteo Alarm não vem do Google Play. As suas novas versões são publicadas no GitHub (github.com/viorelrb-alt/meteo-alarm-android). A app procura uma nova versão apenas quando escolhe Procurar atualizações; mostra as novidades e, quando toca em Transferir, o telemóvel transfere-a para Transferências e a app verifica-a. É você que a instala a partir do ficheiro transferido.\n\nPermite que a app procure atualizações no GitHub? Sem o seu consentimento não verifica nada; pode aceitar mais tarde em ⚙︎ › Procurar atualizações.
+Skip this version	Ignorar esta versão
+Version v	A versão v
+ will not be announced again. Check for updates still shows it.	 não voltará a ser anunciada. Procurar atualizações continua a mostrá-la.
+The download failed. Try again, or download it in the browser.	A transferência falhou. Tente de novo ou transfira-a no navegador.
+Browser	Navegador
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	O ficheiro transferido não é uma atualização válida desta app, por isso foi apagado. Tente mais tarde.
+Downloaded and checked: it is this app, newer and signed by the same author.	Transferida e verificada: é esta app, mais recente e assinada pelo mesmo autor.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Toque em Instalar: abre-se Transferências; toque no ficheiro e confirme. Na primeira vez, o telemóvel pede para permitir instalações a partir dessa app.
+Install	Instalar
+%d min ago	há %d min
+%d h ago	há %d h
+Tap to update the weather.	Toque para atualizar o tempo.
+Tap to open the compass.	Toque para abrir a bússola.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Uma vez de manhã: o tempo do dia, as melhores horas ao ar livre e a nota biometeorológica.
+Best hours outside: 	Melhores horas ao ar livre: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	A pressão está a descer depressa
+The pressure is rising fast	A pressão está a subir depressa
+tomorrow is much colder	amanhã estará muito mais frio
+tomorrow is much warmer	amanhã estará muito mais quente
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	As pessoas sensíveis podem senti-lo (dores de cabeça, cansaço, dores nas articulações). Apenas indicativo, não é um conselho médico.
+Snow: not snowing nearby	Neve: não neva perto
+Rain: not raining nearby	Chuva: não chove perto
+Biometeo (for guidance)	Biometeo (indicativo)
+Weather map: centred on your position; tap to centre on the town	Mapa meteorológico: centrado na sua posição; toque para centrar na localidade
+Weather map: centre on my position	Mapa meteorológico: centrar na minha posição
+, no snow near now	, sem neve perto agora
+no rain	sem chuva
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	A hora da camada e o intervalo no mapa, enquadrado na barra de cores.

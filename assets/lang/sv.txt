@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Lager
 Legend	Teckenförklaring
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Moln, Temperaturer och Regn, ett i taget; ett tryck på det som är på stänger av det. Regn är grått och överstruket när det inte regnar i närheten nu eller de närmaste 2 timmarna.
-The layer's time and, for temperatures, the range on the map.	Lagrets tid och, för temperaturer, intervallet på kartan.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ spelar upp timmarna (6 före och 6 efter nu) en i taget; ett tryck på en timme visar den.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ öppnar inställningarna i avsnitt; en brytare slår på eller av en funktion direkt. Stängs med X eller ett tryck utanför. Liggande öppnas den till vänster i 2 kolumner: dra listen i högra kanten åt vänster för en kolumn, åt höger för två; knappen vid X ger tillbaka 2 kolumner. Visning ligger sist. System och support visar namnen i 3 sekunder, sedan bara knapparna.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	I kortet för aviseringar: en kort rundtur i vad varje del av skärmarna visar. Kommer snart (grått tills vidare).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Jordbävning i dag. Öppnar sidan Jordbävningar.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Svävar till vänster, på raden med knappen ”uppdaterad”: bara en dag med en jordbävning i ditt land, eller en från ett annat land som troligen kändes på din ort; den försvinner vid dagens slut. Den visar sitt namn och skakar så länge ”uppdaterad” visar tiden, sedan förblir den rund. Ett tryck öppnar ⚙︎ › Jordbävningar.
 The page is of the town of the screen shown.	Sidan gäller orten på den visade skärmen.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Uppdateringen installerades inte.
+Samsung's Auto Blocker may have stopped it.	Samsungs Auto Blocker kan ha stoppat den.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Stäng av den i Inställningar › Säkerhet och integritet › Auto Blocker och försök igen. Du kan slå på den igen efteråt.
+Open Settings	Öppna Inställningar
+Download again	Ladda ner igen
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Öppna den nedladdade filen från aviseringen eller från Nedladdningar och bekräfta installationen, eller ladda ner den igen.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Appen kontrollerar bara när du trycker på Sök efter uppdateringar; Ladda ned hämtar den nya versionen till Nedladdningar, appen kontrollerar den och du installerar den därifrån.
+Your position is not known yet.	Din position är inte känd än.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Det snöar inte på kartan nu och inte heller de närmaste 2 timmarna. Knappen Snö slås på av sig själv när snön kommer.
+Checking for snow on the map…	Söker snö på kartan…
+Best hours outside	Bästa timmarna utomhus
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	minst regn och vind, den mildaste temperaturen i dagsljus (närmaste 16 timmarna).
+No good daylight window in the next 16 hours.	Inget bra tidsfönster i dagsljus de närmaste 16 timmarna.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Staplar i temats färg: regn väntas (en chans på 50 % eller mer, eller minst 0,1 mm); en ljusare nyans: snö. En låg linje: torrt.
+Morning summary	Morgonsammanfattning
+Once a morning, between 6 and 10	En gång på morgonen, mellan 6 och 10
+Morning summary ON	Morgonsammanfattning PÅ
+Morning summary OFF	Morgonsammanfattning AV
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Visas bara medan testläget är på. Av: appen går tillbaka till Europa och det här kortet försvinner.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	I nederbördsdiagrammets bubbla: de två timmarna i dagsljus med minst regn och vind och den mildaste temperaturen.
+Your position	Din position
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Moln, Temperaturer och Regn (Snö när det snöar), ett i taget; ett tryck på det som är på slår av det. Regn är grått när det inte regnar i närheten nu eller de närmaste 2 timmarna; en etikett säger det.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Den blå pricken är telefonen, med cirkeln för dess noggrannhet (och dess ålder, om den är äldre än 10 minuter). På den lokaliserade orten är kartan centrerad på den; den runda knappen centrerar den på dig eller tillbaka på orten.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Reglage i ⚙︎, avslaget från början: en gång på morgonen (6–10) en tyst avisering med dagens högsta och lägsta temperatur, regn, de bästa timmarna utomhus och, när trycket eller temperaturen ändras snabbt, en biometeo-anteckning (endast vägledande).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	En del av aviseringarna: en gång på morgonen (6–10) en tyst avisering med dagens högsta och lägsta temperatur, regn, de bästa timmarna utomhus och, när trycket eller temperaturen ändras snabbt, en biometeo-anteckning (endast vägledande). Den kan stängas av i telefonens aviseringsinställningar.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	I mm per timme, nu och de närmaste 2 timmarna; grått när det inte regnar på kartan.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Knappar i ⚙︎, 2 per rad: engelska och landets språk; Andra språk: landets övriga språk, de stora EU-språken, rumänska och telefonens.
+In the US only English and Spanish.	I USA bara engelska och spanska.
+Weather decoration	Dekoration efter vädret
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	På widgetens bakgrund, efter vädret nu: snö på kanten, istappar, dimma, frost, regn, åska, vind, hetta eller sol. Stilla, ritas vid varje uppdatering; ett reglage i widgetens inställningar.
+Tap on the widget	Tryck på widgeten
+In the widget's settings: opens the app, updates the weather or opens the compass.	I widgetens inställningar: öppnar appen, uppdaterar vädret eller öppnar kompassen.
+Before you start	Innan du börjar
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Vid första starten och efter en uppdatering, så länge något saknas: Plats, Aviseringar och Kör i bakgrunden på en sida, var och en med Tillåt; Tillåt alla frågar om dem i tur och ordning.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Sök efter uppdateringar, eller rutan överst i ⚙︎ när en ny version har hittats. Ladda ned: telefonen hämtar den till Nedladdningar och appen kontrollerar den; Installera öppnar Nedladdningar, där du trycker på filen. Hoppa över den här versionen: den meddelas inte längre.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Appen kontrollerar den nedladdade filen: den här appen, en nyare version, samma signatur; annars raderar den filen. På Samsung påminner den dig om att stänga av Auto Blocker; Säkerhet öppnar dess sida.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Appen kontrollerar först internet och söker sedan på GitHub, på en andra GitHub-server och på Google Drive. Om nedladdningen misslyckas: Försök igen, eller Webbläsare.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm fungerar bäst med dessa. Var och en kan ändras senare i telefonens inställningar.
+The forecast and the warnings for the exact place where you are.	Prognosen och varningarna för exakt den plats där du är.
+Rain, warnings and earthquakes, even with the app closed.	Regn, varningar och jordbävningar, även när appen är stängd.
+Run in the background	Kör i bakgrunden
+So the rain alerts come on time, not late.	Så att regnvarningarna kommer i tid, inte för sent.
+Android no longer asks: allow it in the settings.	Android frågar inte längre: tillåt det i inställningarna.
+Allowed	Tillåtet
+allowed	tillåtet
+not allowed	inte tillåtet
+Allow all	Tillåt alla
+Updates the weather	Uppdaterar vädret
+Opens the compass	Öppnar kompassen
+Opens the app	Öppnar appen
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm kommer inte från Google Play. Nya versioner publiceras på GitHub (github.com/viorelrb-alt/meteo-alarm-android). Appen söker bara efter en ny version när du väljer Sök efter uppdateringar; den visar vad som är nytt och när du trycker på Ladda ned hämtar telefonen den till Nedladdningar och appen kontrollerar den. Du installerar den själv från den nedladdade filen.\n\nTillåter du att appen söker efter uppdateringar på GitHub? Utan ditt samtycke kontrollerar den ingenting; du kan godkänna senare under ⚙︎ › Sök efter uppdateringar.
+Skip this version	Hoppa över den här versionen
+Version v	Version v
+ will not be announced again. Check for updates still shows it.	 meddelas inte igen. Sök efter uppdateringar visar den fortfarande.
+The download failed. Try again, or download it in the browser.	Nedladdningen misslyckades. Försök igen, eller ladda ned den i webbläsaren.
+Browser	Webbläsare
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Den nedladdade filen är inte en giltig uppdatering av den här appen, så den raderades. Försök igen senare.
+Downloaded and checked: it is this app, newer and signed by the same author.	Nedladdad och kontrollerad: det är den här appen, nyare och signerad av samma upphovsperson.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Tryck på Installera: Nedladdningar öppnas; tryck på filen och bekräfta. Första gången ber telefonen dig tillåta installationer från den appen.
+Install	Installera
+%d min ago	för %d min sedan
+%d h ago	för %d tim sedan
+Tap to update the weather.	Tryck för att uppdatera vädret.
+Tap to open the compass.	Tryck för att öppna kompassen.
+Once a morning: today's weather, the best hours outside and the biometeo note.	En gång på morgonen: dagens väder, de bästa timmarna utomhus och biometeo-anteckningen.
+Best hours outside: 	Bästa timmarna utomhus: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Lufttrycket sjunker snabbt
+The pressure is rising fast	Lufttrycket stiger snabbt
+tomorrow is much colder	i morgon blir det mycket kallare
+tomorrow is much warmer	i morgon blir det mycket varmare
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Känsliga personer kan märka det (huvudvärk, trötthet, ledvärk). Endast vägledande, inte medicinsk rådgivning.
+Snow: not snowing nearby	Snö: det snöar inte i närheten
+Rain: not raining nearby	Regn: det regnar inte i närheten
+Biometeo (for guidance)	Biometeo (vägledande)
+Weather map: centred on your position; tap to centre on the town	Väderkarta: centrerad på din position; tryck för att centrera på orten
+Weather map: centre on my position	Väderkarta: centrera på min position
+, no snow near now	, ingen snö i närheten nu
+no rain	inget regn
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Lagrets tid och intervallet på kartan, inramat på färgfältet.

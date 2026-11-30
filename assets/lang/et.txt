@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Kihid
 Legend	Legend
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Pilved, Temperatuurid ja Vihm, korraga üks; sisselülitatu puudutus lülitab selle välja. Vihm on hall ja läbi kriipsutatud, kui lähedal ei saja praegu ega järgmise 2 tunni jooksul.
-The layer's time and, for temperatures, the range on the map.	Kihi aeg ja temperatuuride puhul vahemik kaardil.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ mängib tunnid (6 enne ja 6 pärast praegust) ükshaaval läbi; tunni puudutus näitab seda.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ avab seaded jaotistena; lüliti lülitab funktsiooni kohe sisse või välja. Sulgub X-ga või väljapoole puudutades. Rõhtpaigutuses avaneb vasakul 2 veerus: lohista parema serva riba vasakule ühe veeru jaoks, paremale kahe jaoks; X kõrval olev nupp toob 2 veergu tagasi. Kuva on viimane. Süsteem ja tugi näitab nimesid 3 sekundit, siis ainult nuppe.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Teavituste kaardil: lühike tutvustus sellest, mida iga ekraaniosa näitab. Peagi (praegu hall).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Täna maavärin. Avab lehe Maavärinad.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Hõljub vasakul, nupu „uuendatud” real: ainult päeval, mil sinu riigis oli maavärin või teisest riigist pärit maavärin oli sinu asulas tõenäoliselt tuntav; päeva lõpus kaob. See näitab oma nime ja väriseb seni, kuni „uuendatud” näitab kellaaega, siis jääb ümmarguseks. Puudutus avab ⚙︎ › Maavärinad.
 The page is of the town of the screen shown.	Leht on kuvatud ekraani asula kohta.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Uuendust ei paigaldatud.
+Samsung's Auto Blocker may have stopped it.	Võib-olla peatas selle Samsungi Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Lülita see välja: Seaded › Turvalisus ja privaatsus › Auto Blocker, ja proovi uuesti. Pärast võid selle uuesti sisse lülitada.
+Open Settings	Ava seaded
+Download again	Laadi uuesti alla
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Ava allalaaditud fail teavitusest või kaustast Allalaadimised ja kinnita paigaldus, või laadi see uuesti alla.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Rakendus kontrollib ainult siis, kui puudutad Kontrolli uuendusi; Laadi alla toob uue versiooni allalaadimiste kausta, rakendus kontrollib seda ja sina paigaldad selle sealt.
+Your position is not known yet.	Sinu asukoht pole veel teada.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Kaardil ei saja praegu lund ega ka järgmise 2 tunni jooksul. Nupp Lumi lülitub ise sisse, kui lumi tuleb.
+Checking for snow on the map…	Kontrollin kaardil lund…
+Best hours outside	Parimad tunnid õues
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	kõige vähem vihma ja tuult, kõige mahedam temperatuur päevavalges (järgmised 16 tundi).
+No good daylight window in the next 16 hours.	Järgmise 16 tunni jooksul pole head päevavalgusakent.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Tulbad teema värvis: oodata vihma (tõenäosus 50% või rohkem või vähemalt 0,1 mm); heledam toon: lumi. Madal joon: kuiv.
+Morning summary	Hommikune kokkuvõte
+Once a morning, between 6 and 10	Kord hommikul, kella 6 ja 10 vahel
+Morning summary ON	Hommikune kokkuvõte SEES
+Morning summary OFF	Hommikune kokkuvõte VÄLJAS
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Näidatakse ainult siis, kui testrežiim on sees. Väljas: rakendus läheb tagasi Euroopasse ja see kaart kaob.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Sademete graafiku mullis: kaks päevavalgustundi kõige väiksema vihma ja tuulega ning kõige mahedama temperatuuriga.
+Your position	Sinu asukoht
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Pilved, Temperatuurid ja Vihm (Lumi, kui sajab lund), korraga üks; sisselülitatud kihi puudutamine lülitab selle välja. Vihm on hall, kui läheduses ei saja praegu ega järgmise 2 tunni jooksul; silt ütleb seda.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Sinine täpp on telefon koos täpsuse ringiga (ja vanusega, kui see on üle 10 minuti). Tuvastatud asula puhul on kaart selle järgi tsentreeritud; ümar nupp tsentreerib selle sinule või tagasi asulale.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Lüliti menüüs ⚙︎, alguses väljas: kord hommikul (6–10) vaikne teade päeva kõrgeima ja madalaima temperatuuri, vihma, parimate õuetundide ja, kui rõhk või temperatuur muutub kiiresti, biometeo märkusega (ainult suunav).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Osa teavitustest: kord hommikul (6–10) vaikne teade päeva kõrgeima ja madalaima temperatuuri, vihma, parimate õuetundide ja, kui rõhk või temperatuur muutub kiiresti, biometeo märkusega (ainult suunav). Selle saab vaigistada telefoni teavituste seadetes.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Millimeetrites tunnis, praegu ja järgmise 2 tunni jooksul; hall, kui kaardil ei saja.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Nupud menüüs ⚙︎, 2 reas: inglise ja riigi keel; Muud keeled: riigi teised keeled, suured ELi keeled, rumeenia ja telefoni keel.
+In the US only English and Spanish.	USA-s ainult inglise ja hispaania keel.
+Weather decoration	Kaunistus ilma järgi
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Vidina taustal praeguse ilma järgi: lumi serval, jääpurikad, udu, härmatis, vihm, äike, tuul, kuumus või päike. Liikumatu, joonistatakse igal värskendusel; lüliti vidina seadetes.
+Tap on the widget	Vidina puudutus
+In the widget's settings: opens the app, updates the weather or opens the compass.	Vidina seadetes: avab rakenduse, värskendab ilma või avab kompassi.
+Before you start	Enne alustamist
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Esimesel käivitamisel ja pärast uuendust, kuni midagi puudub: Asukoht, Teavitused ja Töö taustal ühel lehel, igaüks nupuga Luba; Luba kõik küsib neid üksteise järel.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Kontrolli uuendusi või kast ⚙︎ ülaosas, kui leiti uus versioon. Laadi alla: telefon laadib selle allalaadimiste kausta ja rakendus kontrollib seda; Paigalda avab allalaadimised, kus puudutad faili. Jäta see versioon vahele: sellest enam ei teatata.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Rakendus kontrollib allalaaditud faili: see rakendus, uuem versioon, sama allkiri; muidu kustutab selle. Samsungil tuletab meelde Auto Blocker välja lülitada; Turvalisus avab selle lehe.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Rakendus kontrollib esmalt internetti, seejärel otsib GitHubist, teisest GitHubi serverist ja Google Drive'ist. Kui allalaadimine ebaõnnestub: Proovi uuesti või Brauser.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm töötab nendega kõige paremini. Igaüht saab hiljem telefoni seadetes muuta.
+The forecast and the warnings for the exact place where you are.	Prognoos ja hoiatused täpselt selle koha jaoks, kus sa oled.
+Rain, warnings and earthquakes, even with the app closed.	Vihm, hoiatused ja maavärinad ka suletud rakenduse korral.
+Run in the background	Töö taustal
+So the rain alerts come on time, not late.	Et vihmahoiatused tuleksid õigel ajal, mitte hilja.
+Android no longer asks: allow it in the settings.	Android enam ei küsi: luba see seadetes.
+Allowed	Lubatud
+allowed	lubatud
+not allowed	pole lubatud
+Allow all	Luba kõik
+Updates the weather	Värskendab ilma
+Opens the compass	Avab kompassi
+Opens the app	Avab rakenduse
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm ei tule Google Playst. Selle uued versioonid avaldatakse GitHubis (github.com/viorelrb-alt/meteo-alarm-android). Rakendus otsib uut versiooni ainult siis, kui valid Kontrolli uuendusi; see näitab, mis on uut, ja kui puudutad Laadi alla, laadib telefon selle allalaadimiste kausta ja rakendus kontrollib seda. Paigaldad selle ise allalaaditud failist.\n\nKas lubad rakendusel GitHubist uuendusi kontrollida? Ilma sinu nõusolekuta ei kontrolli see midagi; saad hiljem nõustuda menüüs ⚙︎ › Kontrolli uuendusi.
+Skip this version	Jäta see versioon vahele
+Version v	Versioonist v
+ will not be announced again. Check for updates still shows it.	 enam ei teatata. Kontrolli uuendusi näitab seda endiselt.
+The download failed. Try again, or download it in the browser.	Allalaadimine ebaõnnestus. Proovi uuesti või laadi see alla brauseris.
+Browser	Brauser
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Allalaaditud fail ei ole selle rakenduse kehtiv uuendus, seega see kustutati. Proovi hiljem uuesti.
+Downloaded and checked: it is this app, newer and signed by the same author.	Alla laaditud ja kontrollitud: see on see rakendus, uuem ja sama autori allkirjastatud.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Puuduta Paigalda: avanevad allalaadimised; puuduta faili ja kinnita. Esimesel korral palub telefon lubada paigaldused sellest rakendusest.
+Install	Paigalda
+%d min ago	%d min tagasi
+%d h ago	%d h tagasi
+Tap to update the weather.	Puuduta ilma värskendamiseks.
+Tap to open the compass.	Puuduta kompassi avamiseks.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Kord hommikul: tänane ilm, parimad tunnid õues ja biometeo märkus.
+Best hours outside: 	Parimad tunnid õues: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Õhurõhk langeb kiiresti
+The pressure is rising fast	Õhurõhk tõuseb kiiresti
+tomorrow is much colder	homme on palju külmem
+tomorrow is much warmer	homme on palju soojem
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Tundlikud inimesed võivad seda tunda (peavalu, väsimus, liigesevalu). Ainult suunav, mitte meditsiiniline nõuanne.
+Snow: not snowing nearby	Lumi: läheduses lund ei saja
+Rain: not raining nearby	Vihm: läheduses ei saja
+Biometeo (for guidance)	Biometeo (suunav)
+Weather map: centred on your position; tap to centre on the town	Ilmakaart: tsentreeritud sinu asukohale; puuduta, et tsentreerida asulale
+Weather map: centre on my position	Ilmakaart: tsentreeri minu asukohale
+, no snow near now	, praegu läheduses lund pole
+no rain	vihma pole
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Kihi kellaaeg ja kaardi vahemik, raamitud värviribal.

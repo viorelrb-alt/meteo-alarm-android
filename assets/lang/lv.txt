@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Slāņi
 Legend	Leģenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Mākoņi, Temperatūras un Lietus, pa vienam; pieskāriens ieslēgtajam to izslēdz. Lietus ir pelēks un pārsvītrots, kad tuvumā nelīst tagad un arī nākamajās 2 stundās.
-The layer's time and, for temperatures, the range on the map.	Slāņa laiks un, temperatūrām, diapazons kartē.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ atskaņo stundas (6 pirms un 6 pēc tagad) pa vienai; pieskāriens stundai to parāda.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ atver iestatījumus pa sadaļām; slēdzis uzreiz ieslēdz vai izslēdz funkciju. Aizveras ar X vai pieskārienu ārpusē. Ainavā atveras pa kreisi 2 kolonnās: velciet labās malas joslu pa kreisi vienai kolonnai, pa labi divām; poga blakus X atjauno 2 kolonnas. Displejs ir pēdējais. Sistēma un atbalsts 3 sekundes rāda nosaukumus, pēc tam tikai pogas.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Paziņojumu kartītē: īss apskats par to, ko rāda katra ekrānu daļa. Drīzumā (pagaidām pelēks).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Šodien zemestrīce. Atver lapu Zemestrīces.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Peld kreisajā pusē, pogas “atjaunināts” rindā: tikai dienā, kad tavā valstī bija zemestrīce vai citas valsts zemestrīce, visticamāk, bija jūtama tavā apdzīvotajā vietā; dienas beigās pazūd. Tā rāda savu nosaukumu un trīc, kamēr “atjaunināts” rāda laiku, pēc tam paliek apaļa. Pieskāriens atver ⚙︎ › Zemestrīces.
 The page is of the town of the screen shown.	Lapa attiecas uz parādītā ekrāna apdzīvoto vietu.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Atjauninājums netika instalēts.
+Samsung's Auto Blocker may have stopped it.	Iespējams, to apturēja Samsung Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Izslēdziet to sadaļā Iestatījumi › Drošība un konfidencialitāte › Auto Blocker un mēģiniet vēlreiz. Pēc tam to var atkal ieslēgt.
+Open Settings	Atvērt iestatījumus
+Download again	Lejupielādēt vēlreiz
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Atveriet lejupielādēto failu no paziņojuma vai mapes Lejupielādes un apstipriniet instalēšanu, vai lejupielādējiet to vēlreiz.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Lietotne pārbauda tikai tad, kad pieskaraties Pārbaudīt atjauninājumus; Lejupielādēt ievieto jauno versiju Lejupielādēs, lietotne to pārbauda, un jūs to instalējat no turienes.
+Your position is not known yet.	Jūsu atrašanās vieta vēl nav zināma.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Kartē tagad nesnieg un nesnigs arī nākamās 2 stundas. Poga Sniegs ieslēdzas pati, kad sāk snigt.
+Checking for snow on the map…	Pārbauda sniegu kartē…
+Best hours outside	Labākās stundas ārā
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	vismazāk lietus un vēja, maigākā temperatūra dienasgaismā (nākamās 16 stundas).
+No good daylight window in the next 16 hours.	Nākamajās 16 stundās nav laba laika loga dienasgaismā.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Stabiņi tēmas krāsā: gaidāms lietus (iespēja 50% vai vairāk, vai vismaz 0,1 mm); gaišāks tonis: sniegs. Zema līnija: sauss.
+Morning summary	Rīta kopsavilkums
+Once a morning, between 6 and 10	Reizi rītā, no 6 līdz 10
+Morning summary ON	Rīta kopsavilkums IESLĒGTS
+Morning summary OFF	Rīta kopsavilkums IZSLĒGTS
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Redzama tikai, kamēr ieslēgts testa režīms. Izslēgts: lietotne atgriežas Eiropā un šī kartīte pazūd.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Nokrišņu diagrammas burbulī: divas dienasgaismas stundas ar vismazāko lietu un vēju un maigāko temperatūru.
+Your position	Jūsu atrašanās vieta
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Mākoņi, Temperatūras un Lietus (Sniegs, kad snieg), pa vienam; pieskāriens ieslēgtajam to izslēdz. Lietus ir pelēks, kad tuvumā nelīst ne tagad, ne nākamās 2 stundas; to saka uzraksts.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Zilais punkts ir tālrunis ar tā precizitātes apli (un vecumu, ja tas ir vecāks par 10 minūtēm). Noteiktajai apdzīvotajai vietai karte ir centrēta uz to; apaļā poga to centrē uz jums vai atpakaļ uz vietu.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Slēdzis sadaļā ⚙︎, sākumā izslēgts: reizi rītā (6–10) kluss paziņojums ar dienas augstāko un zemāko temperatūru, lietu, labākajām stundām ārā un, ja spiediens vai temperatūra strauji mainās, biometeo piezīmi (tikai orientējoši).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Daļa no paziņojumiem: reizi rītā (6–10) kluss paziņojums ar dienas augstāko un zemāko temperatūru, lietu, labākajām stundām ārā un, ja spiediens vai temperatūra strauji mainās, biometeo piezīmi (tikai orientējoši). To var izslēgt tālruņa paziņojumu iestatījumos.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Milimetros stundā, tagad un nākamās 2 stundas; pelēks, kad kartē nelīst.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Pogas sadaļā ⚙︎, 2 rindā: angļu un valsts valoda; Citas valodas: pārējās valsts valodas, lielās ES valodas, rumāņu un tālruņa valoda.
+In the US only English and Spanish.	ASV tikai angļu un spāņu valoda.
+Weather decoration	Rotājums pēc laikapstākļiem
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Logrīka fonā pēc pašreizējiem laikapstākļiem: sniegs malā, lāstekas, migla, sarma, lietus, negaiss, vējš, karstums vai saule. Nekustīgs, tiek zīmēts katrā atsvaidzināšanā; slēdzis logrīka iestatījumos.
+Tap on the widget	Pieskāriens logrīkam
+In the widget's settings: opens the app, updates the weather or opens the compass.	Logrīka iestatījumos: atver lietotni, atsvaidzina laikapstākļus vai atver kompasu.
+Before you start	Pirms sākat
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Pirmajā palaišanā un pēc atjauninājuma, kamēr kaut kā trūkst: Atrašanās vieta, Paziņojumi un Darbība fonā vienā lapā, katram poga Atļaut; Atļaut visu tos prasa vienu pēc otra.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Pārbaudīt atjauninājumus vai lodziņš ⚙︎ augšā, kad atrasta jauna versija. Lejupielādēt: tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda; Instalēt atver Lejupielādes, kur pieskaraties failam. Izlaist šo versiju: par to vairs neziņo.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Lietotne pārbauda lejupielādēto failu: šī lietotne, jaunāka versija, tas pats paraksts; citādi to izdzēš. Samsung tālrunī atgādina izslēgt Auto Blocker; Drošība atver tā lapu.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Lietotne vispirms pārbauda internetu, tad meklē GitHub, otrā GitHub serverī un Google Drive. Ja lejupielāde neizdodas: Mēģināt vēlreiz vai Pārlūks.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm vislabāk darbojas ar šīm atļaujām. Katru var vēlāk mainīt tālruņa iestatījumos.
+The forecast and the warnings for the exact place where you are.	Prognoze un brīdinājumi tieši tai vietai, kur atrodaties.
+Rain, warnings and earthquakes, even with the app closed.	Lietus, brīdinājumi un zemestrīces, arī tad, kad lietotne ir aizvērta.
+Run in the background	Darbība fonā
+So the rain alerts come on time, not late.	Lai lietus brīdinājumi pienāktu laikā, nevis par vēlu.
+Android no longer asks: allow it in the settings.	Android vairs nejautā: atļaujiet to iestatījumos.
+Allowed	Atļauts
+allowed	atļauts
+not allowed	nav atļauts
+Allow all	Atļaut visu
+Updates the weather	Atsvaidzina laikapstākļus
+Opens the compass	Atver kompasu
+Opens the app	Atver lietotni
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm nenāk no Google Play. Tās jaunās versijas tiek publicētas GitHub (github.com/viorelrb-alt/meteo-alarm-android). Lietotne meklē jaunu versiju tikai tad, kad izvēlaties Pārbaudīt atjauninājumus; tā parāda jaunumus, un, kad pieskaraties Lejupielādēt, tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda. Jūs to instalējat pats no lejupielādētā faila.\n\nVai atļaujat lietotnei pārbaudīt atjauninājumus GitHub? Bez jūsu piekrišanas tā neko nepārbauda; piekrist varat vēlāk sadaļā ⚙︎ › Pārbaudīt atjauninājumus.
+Skip this version	Izlaist šo versiju
+Version v	Par versiju v
+ will not be announced again. Check for updates still shows it.	 vairs neziņos. Pārbaudīt atjauninājumus to joprojām rāda.
+The download failed. Try again, or download it in the browser.	Lejupielāde neizdevās. Mēģiniet vēlreiz vai lejupielādējiet to pārlūkā.
+Browser	Pārlūks
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Lejupielādētais fails nav derīgs šīs lietotnes atjauninājums, tāpēc tas tika izdzēsts. Mēģiniet vēlāk.
+Downloaded and checked: it is this app, newer and signed by the same author.	Lejupielādēts un pārbaudīts: tā ir šī lietotne, jaunāka un tā paša autora parakstīta.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Pieskarieties Instalēt: atveras Lejupielādes; pieskarieties failam un apstipriniet. Pirmajā reizē tālrunis lūgs atļaut instalēšanu no šīs lietotnes.
+Install	Instalēt
+%d min ago	pirms %d min
+%d h ago	pirms %d h
+Tap to update the weather.	Pieskarieties, lai atsvaidzinātu laikapstākļus.
+Tap to open the compass.	Pieskarieties, lai atvērtu kompasu.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Reizi rītā: šodienas laikapstākļi, labākās stundas ārā un biometeo piezīme.
+Best hours outside: 	Labākās stundas ārā: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Spiediens strauji krītas
+The pressure is rising fast	Spiediens strauji ceļas
+tomorrow is much colder	rīt būs daudz aukstāks
+tomorrow is much warmer	rīt būs daudz siltāks
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Jutīgi cilvēki to var just (galvassāpes, nogurums, locītavu sāpes). Tikai orientējoši, nav medicīnisks padoms.
+Snow: not snowing nearby	Sniegs: tuvumā nesnieg
+Rain: not raining nearby	Lietus: tuvumā nelīst
+Biometeo (for guidance)	Biometeo (orientējoši)
+Weather map: centred on your position; tap to centre on the town	Laikapstākļu karte: centrēta uz jūsu atrašanās vietu; pieskarieties, lai centrētu uz apdzīvoto vietu
+Weather map: centre on my position	Laikapstākļu karte: centrēt uz manu atrašanās vietu
+, no snow near now	, tagad tuvumā nav sniega
+no rain	bez lietus
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Slāņa laiks un diapazons kartē, ierāmēts uz krāsu joslas.

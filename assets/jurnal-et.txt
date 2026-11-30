@@ -1,18 +1,20 @@
-Praegune versioon: v.2.231 · 25.11.2026
+Praegune versioon: v.2.240 · 30.11.2026
 ASULAD
 - Asulakaardid: tahvelarvutis ja rõhtpaigutuses on need oma teksti laiused ning seisavad ridades ja veergudes; püstpaigutuses telefonis saab liiga pikk nimi väiksemad tähed; rõhtpaigutuses säilitab otsing püstpaigutuse suuruse.
 - Asulate loend: nupp Asulad avab loendi teema värvis; Vali kustutab ühe või mitu (viimane jääb), ning märk ⌃⌄ all hoituna ja üles või alla lohistatuna muudab järjekorda; iga asula säilitab salvestatud ilma.
 - Otsing kaardil: luup avab kaardi, otsing all; koha või asula nime puudutus näitab selle temperatuuri, Üksikasjad (järgmised päevad) ja Lisa. Kaart on lihtne ja hele, asulate nimed on kirjutatud suurelt (ka põldude kaardil). Teised asulad ilmuvad ainult siis, kui need algavad nagu sisestatud nimi (vähemalt 6 tähte või 60% sellest).
 PÕHIEKRAAN
 - Alumised nupud: nende nimed on ekraani avamisel 3 sekundit nende all, siis ainult nupud; tõmba kapsel üles, et neid uuesti näha. Sisselülitatud nupp paistab sissevajutatuna, rõngaga.
+- Biometeo: rõhu kastis märkus, kui rõhk muutub kiiresti (3 hPa või rohkem) või homme on 8° külmem või soojem; ainult suunav.
 - Heledus: näitab heleduse riba vasakul; puudutus ☀-le selle otsas annab ekraanile tagasi automaatse heleduse (☀ muutub kollaseks, teade kinnitab seda).
-- Ilmakaart: pealehe lõpus (rõhtpaigutuses kastidega lehel): OpenStreetMap tänavatasandil ekraani asula täpse koha ümber (esimesel GPS) või põllu ekraanil põld koos piirjoonega; kiht läbipaistev. Kaart seisab paigal; andmed: Open-Meteo. Pilved, Temperatuurid ja Vihm, korraga üks; sisselülitatu puudutus lülitab selle välja. Vihm on hall ja läbi kriipsutatud, kui lähedal ei saja praegu ega järgmise 2 tunni jooksul. ▶ mängib tunnid (6 enne ja 6 pärast praegust) ükshaaval läbi; tunni puudutus näitab seda.
+- Ilmakaart: pealehe lõpus (rõhtpaigutuses kastidega lehel): OpenStreetMap tänavatasandil ekraani asula täpse koha ümber (esimesel GPS) või põllu ekraanil põld koos piirjoonega; kiht läbipaistev. Kaart seisab paigal; andmed: Open-Meteo. Pilved, Temperatuurid ja Vihm (Lumi, kui sajab lund), korraga üks; sisselülitatud kihi puudutamine lülitab selle välja. Vihm on hall, kui läheduses ei saja praegu ega järgmise 2 tunni jooksul; silt ütleb seda. Sinine täpp on telefon koos täpsuse ringiga (ja vanusega, kui see on üle 10 minuti). Tuvastatud asula puhul on kaart selle järgi tsentreeritud; ümar nupp tsentreerib selle sinule või tagasi asulale. Kihi kellaaeg ja kaardi vahemik, raamitud värviribal. ▶ mängib tunnid (6 enne ja 6 pärast praegust) ükshaaval läbi; tunni puudutus näitab seda.
 - Maavärina teave: puudutus väljal Maavärin avab selle põhiekraanil: kaart, selle all tuntavuse tsoonid ja väärtuse ajalugu; värviline ruut või kaart avab selle täisekraanil, nagu värina menüüst ⚙︎ › Maavärinad. Rumeenias, Prantsusmaal, Itaalias, Hollandis, Šveitsis ja Kreekas tulevad ametlikud väärtused esmalt riigi instituudilt (INFP, BCSF, INGV, KNMI, SED, NOA), seejärel EMSC-lt. Rumeenias saavad ka riigi ümbruse maavärinad INFP väärtuse (infp.ro-st).
 - Mitu asulat: igal loendi asulal on oma põhiekraan; pühkimine vasakule või paremale praegusel ilmal viib järgmisele, loendi järjekorras.
 - Nupp Asulad: ümmargune majaikooniga nupp (püstpaigutuses nimest paremal, rõhtpaigutuses ülemisel ribal enne selle nurka) avab asulate loendi.
 - Nupp „uuendatud”: hõljub lehe kohal paremal: püstpaigutuses hoiatuste all (ilma nendeta asulate rea all), rõhtpaigutuses kella all. Uuendamise ajal nool pöörleb, ka väikese ringina; siis näidatakse 4 sekundit aega ja see voldib end ⟳-ks. Puudutus uuendab.
 - Nupp „Maavärin”: Hõljub vasakul, nupu „uuendatud” real: ainult päeval, mil sinu riigis oli maavärin või teisest riigist pärit maavärin oli sinu asulas tõenäoliselt tuntav; päeva lõpus kaob. See näitab oma nime ja väriseb seni, kuni „uuendatud” näitab kellaaega, siis jääb ümmarguseks. Puudutus avab ⚙︎ › Maavärinad.
 - Nuppude nimed: ümmargune nupp, mis jääb puudutamisel ekraanile, näitab oma nime väikeses mullis umbes 1,5 sekundit.
+- Parimad tunnid õues: sademete graafiku mullis: kaks päevavalgustundi kõige väiksema vihma ja tuulega ning kõige mahedama temperatuuriga.
 - Põhiekraanid: sakid nime all (rõhtsas all): asula ja üks iga põllu kohta; puudutus või külgsuunas libistus vahetab ekraani, + avab uue põllu kasti. Kui kõik ei mahu, liigub rida iga 3 sekundi järel ühe võrra; sõrm selle peal peatab selle mõneks ajaks.
 PÕLLULAPID
 - Ajalugu ja prognoos: lohista näidik möödunud päevale; selle väärtused ilmuvad graafiku all olevasse kasti ja 10 s pärast naaseb see tänasele.
@@ -30,6 +32,7 @@ SEADED
 - Aken Seaded: ⚙︎ avab seaded jaotistena; lüliti lülitab funktsiooni kohe sisse või välja. Sulgub X-iga või puudutusega väljaspool. Rõhtpaigutuses avaneb vasakul 2 veerus, pealkiri ühel real: lohista parema serva riba vasakule ühe veeru jaoks, paremale kahe jaoks; X kõrval olev nupp toob 2 veergu tagasi. Kuva on viimane. Süsteem & Tugi näitab nimesid 3 sekundit, siis ainult nuppe; telefonis rõhtpaigutuses on see allservas hõljuv kast, mis voldib end ⋯-ks (sang laiendab seda), tahvlis üks rida.
 - Asulad: ⚙︎ esimene kaart (põllumehe režiimis: Asulad & Põllud, koos põldudega). Üks rida näidatava asulaga; ▾ avab teised pealehega asulad. Tähe eemaldamine kustutab asula ja selle ekraani (kuni alles on 2 või rohkem; viimane on hall ja jääb). Selle kohal olev rida Kohad avab nimekirja; selle kaardil otsib Maakond ▾ ühest maakonnast.
 - Eksport / Import: lülitid faili sisu jaoks (ka kultuurid ja kasvatusandmed, põldude teavitused, põldude prügikast, teavitused, kaart, vidinad, maavärinate ajalugu, logi); Ekspordis ja Impordis märgitakse kohad ja põllud ükshaaval; nupp Aa muudab teksti suurust.
+- Enne alustamist: esimesel käivitamisel ja pärast uuendust, kuni midagi puudub: Asukoht, Teavitused ja Töö taustal ühel lehel, igaüks nupuga Luba; Luba kõik küsib neid üksteise järel.
 - Kuvakeel: ⚙︎ all inglise keel ja riigi keel; Muud keeled: riigi teised keeled, suured ELi keeled, rumeenia keel ja telefoni keel (USAs ainult inglise ja hispaania keel).
 - Leht Maavärinad: avaneb kohe telefoni viimati salvestatud loenditega ja uuendab neid taustal.
 - Logi: suurus, read ja vead kaardil; Vaata logi avab read (Kõik, Vead, Täna, Eile; pikk puudutus kopeerib rea); Jaga ja Salvesta ekraani allosas. Parandatud vead on logi lõpus ja neid ei loeta; võrguprobleemid on hoiatused.
@@ -37,14 +40,18 @@ SEADED
 - Õpetus: kaardil Märguanded: lühike õpetus selle kohta, mida iga ekraaniosa näitab. Peagi (praegu hall).
 - Täiendavad funktsioonid: kaart Asulate all: Põllumehe režiim ja Maavärinate leht.
 TEAVITUSED
+- Hommikune kokkuvõte: kord hommikul (6–10) vaikne teade päeva kõrgeima ja madalaima temperatuuri, vihma, parimate õuetundide ja, kui rõhk või temperatuur muutub kiiresti, biometeo märkusega (ainult suunav). Selle saab vaigistada telefoni teavituste seadetes.
 - Maavärinad: kontrollitakse iga 10 minuti järel, ka öösel kustunud ekraaniga; täpsustatud magnituud uuendab teadet ja selle puudutus avab kaardi.
 - Oma kanalid: ilmahoiatustel, vihmal ja lumel, maavärinatel, põldudel ja uuendustel on igaühel oma kanal telefoni seadetes; saad ühe välja lülitada ja teised alles jätta.
 - Uus versioon: kui teated on sees, kontrollib rakendus GitHubi iga päev 2 nädalat pärast uuendust, siis kord 7 päeva jooksul, ja teatab uuest versioonist Androidi teadetes; puudutus avab Kontrolli uuendusi.
 UUENDUSED
 - Kast Uus versioon: lühike kast ⚙︎ ülaosas, kui uus versioon on olemas; selle puudutus alustab allalaadimist.
 - Disainiparandused ja teatatud vigade parandused.
+- Kontrolli uuendusi või kast ⚙︎ ülaosas, kui leiti uus versioon. Laadi alla: telefon laadib selle allalaadimiste kausta ja rakendus kontrollib seda; Paigalda avab allalaadimised, kus puudutad faili. Jäta see versioon vahele: sellest enam ei teatata. Rakendus kontrollib allalaaditud faili: see rakendus, uuem versioon, sama allkiri; muidu kustutab selle. Samsungil tuletab meelde Auto Blocker välja lülitada; Turvalisus avab selle lehe.
 VIDINAD
+- Kaunistus ilma järgi: vidina taustal praeguse ilma järgi: lumi serval, jääpurikad, udu, härmatis, vihm, äike, tuul, kuumus või päike. Liikumatu, joonistatakse igal värskendusel; lüliti vidina seadetes.
 - Rakenduse teema: hoia vidinat › Seaded, või ⚙︎ › Vidinad: asula, taust, värvid (ilma järgi, telefoni, rakenduse teema või tume).
+- Vidina puudutus: vidina seadetes: avab rakenduse, värskendab ilma või avab kompassi.
 
 Versioon 1.4 (v.1.400 – v.1.520)
 PÕHIEKRAAN

@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Sluoksniai
 Legend	Legenda
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Debesys, Temperatūros ir Lietus, po vieną; palietus įjungtą jis išjungiamas. Lietus pilkas ir perbrauktas, kai netoliese nelyja dabar ir per artimiausias 2 valandas.
-The layer's time and, for temperatures, the range on the map.	Sluoksnio laikas ir, temperatūroms, intervalas žemėlapyje.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ paeiliui rodo valandas (6 prieš ir 6 po dabar); palietus valandą ji parodoma.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ atveria nustatymus skyriais; jungiklis iškart įjungia ar išjungia funkciją. Užsidaro X arba palietus išorėje. Gulsčiai atsiveria kairėje 2 stulpeliais: dešiniojo krašto juostą tempkite į kairę, kad liktų vienas stulpelis, į dešinę – du; mygtukas šalia X grąžina 2 stulpelius. Rodinys yra paskutinis. Sistema ir pagalba 3 sekundes rodo pavadinimus, paskui tik mygtukus.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Pranešimų kortelėje: trumpa apžvalga, ką rodo kiekviena ekranų dalis. Netrukus (kol kas pilka).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Šiandien žemės drebėjimas. Atveria puslapį Žemės drebėjimai.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Plūduriuoja kairėje, mygtuko „atnaujinta“ eilutėje: tik tą dieną, kai tavo šalyje buvo žemės drebėjimas arba kitos šalies drebėjimas tikriausiai buvo jaučiamas tavo vietovėje; dienos pabaigoje dingsta. Rodo savo pavadinimą ir dreba, kol „atnaujinta“ rodo laiką, paskui lieka apvalus. Bakstelėjimas atveria ⚙︎ › Žemės drebėjimai.
 The page is of the town of the screen shown.	Puslapis skirtas rodomo ekrano vietovei.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Atnaujinimas nebuvo įdiegtas.
+Samsung's Auto Blocker may have stopped it.	Galbūt jį sustabdė Samsung Auto Blocker.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Išjunkite jį: Nustatymai › Sauga ir privatumas › Auto Blocker, tada bandykite dar kartą. Vėliau galite vėl jį įjungti.
+Open Settings	Atidaryti nustatymus
+Download again	Atsisiųsti dar kartą
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Atidarykite atsisiųstą failą iš pranešimo arba iš Atsisiuntimų ir patvirtinkite diegimą, arba atsisiųskite jį dar kartą.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Programa tikrina tik tada, kai paliečiate Tikrinti atnaujinimus; Atsisiųsti perkelia naują versiją į Atsisiuntimus, programa ją patikrina, o jūs ją įdiegiate iš ten.
+Your position is not known yet.	Jūsų buvimo vieta dar nežinoma.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Žemėlapyje dabar nesninga ir nesnigs artimiausias 2 valandas. Mygtukas Sniegas įsijungs pats, kai ateis sniegas.
+Checking for snow on the map…	Tikrinamas sniegas žemėlapyje…
+Best hours outside	Geriausios valandos lauke
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	mažiausiai lietaus ir vėjo, švelniausia temperatūra dienos šviesoje (artimiausios 16 valandų).
+No good daylight window in the next 16 hours.	Artimiausias 16 valandų nėra gero laiko lango dienos šviesoje.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Stulpeliai temos spalva: tikėtinas lietus (tikimybė 50 % ar daugiau arba bent 0,1 mm); šviesesnis atspalvis: sniegas. Žema linija: sausa.
+Morning summary	Rytinė suvestinė
+Once a morning, between 6 and 10	Kartą ryte, tarp 6 ir 10 val.
+Morning summary ON	Rytinė suvestinė ĮJUNGTA
+Morning summary OFF	Rytinė suvestinė IŠJUNGTA
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Rodoma tik kol įjungtas bandomasis režimas. Išjungta: programa grįžta į Europą, o ši kortelė dingsta.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Kritulių diagramos burbule: dvi dienos šviesos valandos su mažiausiu lietumi ir vėju bei švelniausia temperatūra.
+Your position	Jūsų buvimo vieta
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Debesys, Temperatūros ir Lietus (Sniegas, kai sninga), po vieną; palietus įjungtą, ji išjungiama. Lietus pilkas, kai netoliese nelyja nei dabar, nei artimiausias 2 valandas; tai nurodo užrašas.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Mėlynas taškas yra telefonas su jo tikslumo apskritimu (ir amžiumi, jei senesnis nei 10 minučių). Nustatytai gyvenvietei žemėlapis centruojamas pagal jį; apvalus mygtukas centruoja jį pagal jus arba atgal pagal gyvenvietę.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Jungiklis ⚙︎, iš pradžių išjungtas: kartą ryte (6–10) tylus pranešimas su dienos aukščiausia ir žemiausia temperatūra, lietumi, geriausiomis valandomis lauke ir, kai slėgis ar temperatūra greitai keičiasi, biometeo pastaba (tik orientacinė).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Pranešimų dalis: kartą ryte (6–10) tylus pranešimas su dienos aukščiausia ir žemiausia temperatūra, lietumi, geriausiomis valandomis lauke ir, kai slėgis ar temperatūra greitai keičiasi, biometeo pastaba (tik orientacinė). Jį galima nutildyti telefono pranešimų nustatymuose.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Milimetrais per valandą, dabar ir artimiausias 2 valandas; pilka, kai žemėlapyje nelyja.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Mygtukai ⚙︎, po 2 eilutėje: anglų ir šalies kalba; Kitos kalbos: kitos šalies kalbos, didžiosios ES kalbos, rumunų ir telefono kalba.
+In the US only English and Spanish.	JAV tik anglų ir ispanų kalbos.
+Weather decoration	Puošmena pagal orą
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Valdiklio fone pagal dabartinį orą: sniegas krašte, varvekliai, rūkas, šerkšnas, lietus, audra, vėjas, karštis ar saulė. Nejudanti, piešiama kiekvieno atnaujinimo metu; jungiklis valdiklio nustatymuose.
+Tap on the widget	Valdiklio palietimas
+In the widget's settings: opens the app, updates the weather or opens the compass.	Valdiklio nustatymuose: atidaro programą, atnaujina orą arba atidaro kompasą.
+Before you start	Prieš pradėdami
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Pirmą kartą paleidus ir po atnaujinimo, kol kažko trūksta: Vieta, Pranešimai ir Veikimas fone viename puslapyje, kiekvienas su Leisti; Leisti viską jų klausia vieną po kito.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Tikrinti atnaujinimus arba langelis ⚙︎ viršuje, kai rasta nauja versija. Atsisiųsti: telefonas ją atsisiunčia į Atsisiuntimus, o programa ją patikrina; Įdiegti atidaro Atsisiuntimus, kur paliečiate failą. Praleisti šią versiją: apie ją nebeskelbiama.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Programa patikrina atsisiųstą failą: ši programa, naujesnė versija, tas pats parašas; kitaip jį ištrina. Samsung telefone primena išjungti Auto Blocker; Sauga atidaro jo puslapį.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Programa pirmiausia patikrina internetą, tada ieško GitHub, antrame GitHub serveryje ir Google Drive. Jei atsisiųsti nepavyksta: Bandyti dar kartą arba Naršyklė.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm geriausiai veikia su šiais leidimais. Kiekvieną galima vėliau pakeisti telefono nustatymuose.
+The forecast and the warnings for the exact place where you are.	Prognozė ir įspėjimai tiksliai toje vietoje, kur esate.
+Rain, warnings and earthquakes, even with the app closed.	Lietus, įspėjimai ir žemės drebėjimai, net kai programa uždaryta.
+Run in the background	Veikimas fone
+So the rain alerts come on time, not late.	Kad įspėjimai apie lietų ateitų laiku, o ne per vėlai.
+Android no longer asks: allow it in the settings.	Android nebeklausia: leiskite tai nustatymuose.
+Allowed	Leista
+allowed	leista
+not allowed	neleista
+Allow all	Leisti viską
+Updates the weather	Atnaujina orą
+Opens the compass	Atidaro kompasą
+Opens the app	Atidaro programą
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm nėra iš Google Play. Naujos jos versijos skelbiamos GitHub (github.com/viorelrb-alt/meteo-alarm-android). Programa ieško naujos versijos tik tada, kai pasirenkate Tikrinti atnaujinimus; ji parodo, kas nauja, o kai paliečiate Atsisiųsti, telefonas ją atsisiunčia į Atsisiuntimus ir programa ją patikrina. Įdiegiate ją patys iš atsisiųsto failo.\n\nAr leidžiate programai tikrinti atnaujinimus GitHub? Be jūsų sutikimo ji nieko netikrina; sutikti galite vėliau ⚙︎ › Tikrinti atnaujinimus.
+Skip this version	Praleisti šią versiją
+Version v	Apie versiją v
+ will not be announced again. Check for updates still shows it.	 daugiau nebus skelbiama. Tikrinti atnaujinimus ją vis dar rodo.
+The download failed. Try again, or download it in the browser.	Atsisiųsti nepavyko. Bandykite dar kartą arba atsisiųskite ją naršyklėje.
+Browser	Naršyklė
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Atsisiųstas failas nėra tinkamas šios programos atnaujinimas, todėl jis ištrintas. Bandykite vėliau.
+Downloaded and checked: it is this app, newer and signed by the same author.	Atsisiųsta ir patikrinta: tai ši programa, naujesnė ir pasirašyta to paties autoriaus.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Palieskite Įdiegti: atsidaro Atsisiuntimai; palieskite failą ir patvirtinkite. Pirmą kartą telefonas paprašys leisti diegti iš tos programos.
+Install	Įdiegti
+%d min ago	prieš %d min.
+%d h ago	prieš %d val.
+Tap to update the weather.	Palieskite, kad atnaujintumėte orą.
+Tap to open the compass.	Palieskite, kad atidarytumėte kompasą.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Kartą ryte: šiandienos oras, geriausios valandos lauke ir biometeo pastaba.
+Best hours outside: 	Geriausios valandos lauke: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Slėgis sparčiai krinta
+The pressure is rising fast	Slėgis sparčiai kyla
+tomorrow is much colder	rytoj bus daug šalčiau
+tomorrow is much warmer	rytoj bus daug šilčiau
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Jautrūs žmonės gali tai pajusti (galvos skausmas, nuovargis, sąnarių skausmas). Tik orientacinė informacija, ne medicininis patarimas.
+Snow: not snowing nearby	Sniegas: netoliese nesninga
+Rain: not raining nearby	Lietus: netoliese nelyja
+Biometeo (for guidance)	Biometeo (orientacinė)
+Weather map: centred on your position; tap to centre on the town	Orų žemėlapis: centruotas pagal jūsų vietą; palieskite, kad centruotumėte pagal gyvenvietę
+Weather map: centre on my position	Orų žemėlapis: centruoti pagal mano vietą
+, no snow near now	, dabar netoliese nėra sniego
+no rain	be lietaus
+mm/h	mm/val.
+The layer's time and the range on the map, framed on the colour bar.	Sluoksnio laikas ir intervalas žemėlapyje, pažymėtas rėmeliu spalvų juostoje.

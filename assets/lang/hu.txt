@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Rétegek
 Legend	Jelmagyarázat
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Felhők, Hőmérséklet és Eső, egyszerre egy; a bekapcsoltra koppintva kikapcsol. Az Eső szürke és áthúzott, ha a közelben nem esik most és a következő 2 órában sem.
-The layer's time and, for temperatures, the range on the map.	A réteg ideje és hőmérsékletnél a térképen látható tartomány.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	A ▶ egymás után lejátssza az órákat (6 a mostani előtt és 6 utána); egy órára koppintva megmutatja.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	A ⚙︎ szakaszokban nyitja meg a beállításokat; egy kapcsoló azonnal be- vagy kikapcsol egy funkciót. X-szel vagy kívülre koppintva zárul. Fekvőben balra, 2 oszlopban nyílik: a jobb szélén lévő sávot balra húzva egy oszlop lesz, jobbra húzva kettő; az X melletti gomb visszahozza a 2 oszlopot. A Megjelenítés a végén van. A Rendszer és támogatás 3 másodpercig mutatja a neveket, utána csak a gombokat.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Az értesítések kártyáján: rövid bemutató arról, mit mutat a képernyők egyes részei. Hamarosan (egyelőre szürke).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Ma földrengés volt. Megnyitja a Földrengések oldalt.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Bal oldalon lebeg, a „Frissítve” gomb sorában: csak azon a napon, amikor földrengés volt az országodban, vagy egy másik ország rengését valószínűleg érezni lehetett a településeden; a nap végén eltűnik. Mutatja a nevét és remeg, amíg a „Frissítve” az időt mutatja, aztán kerek marad. Egy érintés megnyitja: ⚙︎ › Földrengések.
 The page is of the town of the screen shown.	Az oldal a megjelenített képernyő településéé.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	A frissítés nem lett telepítve.
+Samsung's Auto Blocker may have stopped it.	Lehet, hogy a Samsung Auto Blocker állította le.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Kapcsold ki itt: Beállítások › Biztonság és adatvédelem › Auto Blocker, majd próbáld újra. Utána újra bekapcsolhatod.
+Open Settings	Beállítások megnyitása
+Download again	Letöltés újra
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Nyisd meg a letöltött fájlt az értesítésből vagy a Letöltések közül, és erősítsd meg a telepítést, vagy töltsd le újra.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Az alkalmazás csak akkor ellenőriz, ha a Frissítések keresése gombra koppintasz; a Letöltés a Letöltések mappába tölti az új verziót, az alkalmazás ellenőrzi, és onnan telepíted.
+Your position is not known yet.	A pozíciód még nem ismert.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	A térképen most nem havazik, és a következő 2 órában sem. A Hó gomb magától bekapcsol, amikor jön a hó.
+Checking for snow on the map…	Hó keresése a térképen…
+Best hours outside	A legjobb órák a szabadban
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	a legkevesebb eső és szél, a legenyhébb hőmérséklet nappal (következő 16 óra).
+No good daylight window in the next 16 hours.	A következő 16 órában nincs jó nappali időszak.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Oszlopok a téma színében: eső várható (50% vagy nagyobb esély, vagy legalább 0,1 mm); világosabb árnyalat: hó. Alacsony vonal: száraz.
+Morning summary	Reggeli összefoglaló
+Once a morning, between 6 and 10	Reggelente egyszer, 6 és 10 óra között
+Morning summary ON	Reggeli összefoglaló BE
+Morning summary OFF	Reggeli összefoglaló KI
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Csak akkor látható, ha a tesztmód be van kapcsolva. Ki: az alkalmazás visszatér Európába, és ez a kártya eltűnik.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	A csapadékdiagram buborékjában: az a két nappali óra, amikor a legkevesebb az eső és a szél, és a legenyhébb a hőmérséklet.
+Your position	A pozíciód
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Felhők, Hőmérsékletek és Eső (Hó, ha havazik), egyszerre egy; a bekapcsoltra koppintva kikapcsol. Az Eső szürke, ha a közelben most és a következő 2 órában sem esik; egy címke jelzi.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	A kék pont a telefon, a pontossága körével (és a korával, ha 10 percnél régebbi). A meghatározott településnél a térkép rá van középre igazítva; a kerek gomb rád vagy vissza a településre igazítja.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Kapcsoló a ⚙︎ menüben, kezdetben kikapcsolva: reggelente egyszer (6–10) csendes értesítés a nap legmagasabb és legalacsonyabb hőmérsékletével, esővel, a szabadban töltendő legjobb órákkal és, ha a légnyomás vagy a hőmérséklet gyorsan változik, egy biometeo megjegyzéssel (csak tájékoztató jellegű).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Az értesítések része: reggelente egyszer (6–10) csendes értesítés a nap legmagasabb és legalacsonyabb hőmérsékletével, esővel, a szabadban töltendő legjobb órákkal és, ha a légnyomás vagy a hőmérséklet gyorsan változik, egy biometeo megjegyzéssel (csak tájékoztató jellegű). A telefon értesítési beállításaiban elnémítható.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Mm/órában, most és a következő 2 órában; szürke, ha a térképen nem esik.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Gombok a ⚙︎ menüben, soronként 2: angol és az ország nyelve; Más nyelvek: az ország többi nyelve, a nagy uniós nyelvek, a román és a telefon nyelve.
+In the US only English and Spanish.	Az USA-ban csak angol és spanyol.
+Weather decoration	Díszítés az időjárás szerint
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	A widget hátterén az aktuális időjárás szerint: hó a szélén, jégcsapok, köd, dér, eső, vihar, szél, hőség vagy nap. Mozdulatlan, minden frissítéskor újrarajzolva; kapcsoló a widget beállításaiban.
+Tap on the widget	Koppintás a widgetre
+In the widget's settings: opens the app, updates the weather or opens the compass.	A widget beállításaiban: megnyitja az alkalmazást, frissíti az időjárást vagy megnyitja az iránytűt.
+Before you start	Mielőtt elkezded
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Az első indításkor és frissítés után, amíg valami hiányzik: Helymeghatározás, Értesítések és Futás a háttérben egy oldalon, mindegyik Engedélyezés gombbal; az Összes engedélyezése egymás után kéri őket.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Frissítések keresése, vagy a ⚙︎ tetején lévő doboz, ha új verziót talált. Letöltés: a telefon a Letöltések mappába tölti, az alkalmazás pedig ellenőrzi; a Telepítés megnyitja a Letöltéseket, ahol a fájlra koppintasz. Verzió kihagyása: többé nem jelzi.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Az alkalmazás ellenőrzi a letöltött fájlt: ez az alkalmazás, újabb verzió, ugyanaz az aláírás; különben törli. Samsungon emlékeztet az Auto Blocker kikapcsolására; a Biztonság megnyitja az oldalát.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Az alkalmazás először az internetet ellenőrzi, majd a GitHubon, egy második GitHub-szerveren és a Google Drive-on keres. Ha a letöltés nem sikerül: Újra, vagy Böngésző.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	A Meteo Alarm ezekkel működik a legjobban. Mindegyik később módosítható a telefon beállításaiban.
+The forecast and the warnings for the exact place where you are.	Az előrejelzés és a figyelmeztetések pontosan arra a helyre, ahol vagy.
+Rain, warnings and earthquakes, even with the app closed.	Eső, figyelmeztetések és földrengések, akkor is, ha az alkalmazás be van zárva.
+Run in the background	Futás a háttérben
+So the rain alerts come on time, not late.	Hogy az esőriasztások időben érkezzenek, ne későn.
+Android no longer asks: allow it in the settings.	Az Android már nem kérdez rá: engedélyezd a beállításokban.
+Allowed	Engedélyezve
+allowed	engedélyezve
+not allowed	nincs engedélyezve
+Allow all	Összes engedélyezése
+Updates the weather	Frissíti az időjárást
+Opens the compass	Megnyitja az iránytűt
+Opens the app	Megnyitja az alkalmazást
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	A Meteo Alarm nem a Google Playről származik. Új verziói a GitHubon jelennek meg (github.com/viorelrb-alt/meteo-alarm-android). Az alkalmazás csak akkor keres új verziót, ha a Frissítések keresése lehetőséget választod; megmutatja az újdonságokat, és ha a Letöltésre koppintasz, a telefon a Letöltések mappába tölti, az alkalmazás pedig ellenőrzi. A letöltött fájlból te magad telepíted.\n\nEngedélyezed, hogy az alkalmazás frissítéseket keressen a GitHubon? A beleegyezésed nélkül semmit sem ellenőriz; később is beleegyezhetsz itt: ⚙︎ › Frissítések keresése.
+Skip this version	Verzió kihagyása
+Version v	A(z) v
+ will not be announced again. Check for updates still shows it.	 verziót többé nem jelzi. A Frissítések keresése továbbra is mutatja.
+The download failed. Try again, or download it in the browser.	A letöltés nem sikerült. Próbáld újra, vagy töltsd le a böngészőben.
+Browser	Böngésző
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	A letöltött fájl nem érvényes frissítése ennek az alkalmazásnak, ezért törölve lett. Próbáld újra később.
+Downloaded and checked: it is this app, newer and signed by the same author.	Letöltve és ellenőrizve: ez az alkalmazás, újabb, és ugyanaz a szerző írta alá.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Koppints a Telepítésre: megnyílnak a Letöltések; koppints a fájlra és erősítsd meg. Első alkalommal a telefon kéri, hogy engedélyezd a telepítést abból az alkalmazásból.
+Install	Telepítés
+%d min ago	%d perce
+%d h ago	%d órája
+Tap to update the weather.	Koppints az időjárás frissítéséhez.
+Tap to open the compass.	Koppints az iránytű megnyitásához.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Reggelente egyszer: a napi időjárás, a szabadban töltendő legjobb órák és a biometeo megjegyzés.
+Best hours outside: 	A legjobb órák a szabadban: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	A légnyomás gyorsan csökken
+The pressure is rising fast	A légnyomás gyorsan emelkedik
+tomorrow is much colder	holnap sokkal hidegebb lesz
+tomorrow is much warmer	holnap sokkal melegebb lesz
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Az érzékeny emberek megérezhetik (fejfájás, fáradtság, ízületi fájdalom). Csak tájékoztató jellegű, nem orvosi tanács.
+Snow: not snowing nearby	Hó: a közelben nem havazik
+Rain: not raining nearby	Eső: a közelben nem esik
+Biometeo (for guidance)	Biometeo (tájékoztató)
+Weather map: centred on your position; tap to centre on the town	Időjárási térkép: a pozíciódra igazítva; koppints, hogy a településre igazítsa
+Weather map: centre on my position	Időjárási térkép: igazítás a pozíciómra
+, no snow near now	, most nincs hó a közelben
+no rain	nincs eső
+mm/h	mm/óra
+The layer's time and the range on the map, framed on the colour bar.	A réteg időpontja és a térképen látható tartomány, keretben a színsávon.

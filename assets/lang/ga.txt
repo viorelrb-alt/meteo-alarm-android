@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Sraitheanna
 Legend	Eochair
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Scamaill, Teochtaí agus Báisteach, ceann ag an am; múchann tapáil ar an gceann atá ar siúl é. Tá Báisteach liath le líne tríd nuair nach bhfuil sé ag cur in aice láimhe anois ná sna 2 uair an chloig eile.
-The layer's time and, for temperatures, the range on the map.	Am na sraithe agus, do theochtaí, an raon ar an léarscáil.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	Seinneann ▶ na huaireanta (6 roimh anois agus 6 ina dhiaidh) ceann ar cheann; taispeánann tapáil ar uair í.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	Osclaíonn ⚙︎ na socruithe ina gcodanna; casann lasc feidhm air nó as láithreach. Dúntar é le X nó le tapáil lasmuigh. Ina luí osclaíonn sé ar chlé i 2 cholún: tarraing an barra ar an imeall deas ar chlé do cholún amháin, ar dheis do dhá cheann; tugann an cnaipe in aice le X an 2 cholún ar ais. Tá Taispeáint ar deireadh. Taispeánann Córas & Tacaíocht na hainmneacha ar feadh 3 soicind, ansin na cnaipí amháin.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	I gcárta na bhfógraí: turas gearr ar a dtaispeánann gach cuid de na scáileáin. Go luath (liath faoi láthair).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Crith talún inniu. Osclaíonn sé an leathanach Creathanna talún.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Snámhann sé ar chlé, ar líne an chnaipe “nuashonraithe”: ach amháin ar lá a raibh crith talún i do thír, nó ceann ó thír eile a mhothaigh do bhaile is dócha; imíonn sé ag deireadh an lae. Taispeánann sé a ainm agus croitheann sé fad a thaispeánann “nuashonraithe” an t-am, ansin fanann sé cruinn. Osclaíonn tapáil ⚙︎ › Creathanna talún.
 The page is of the town of the screen shown.	Baineann an leathanach le baile an scáileáin a thaispeántar.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Níor suiteáladh an nuashonrú.
+Samsung's Auto Blocker may have stopped it.	B'fhéidir gur stop Auto Blocker Samsung é.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Múch é i Socruithe › Slándáil agus príobháideacht › Auto Blocker, ansin bain triail eile as. Is féidir leat é a chasadh air arís ina dhiaidh sin.
+Open Settings	Oscail Socruithe
+Download again	Íoslódáil arís
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Oscail an comhad íoslódáilte ón bhfógra nó ó Íoslódálacha agus deimhnigh an suiteáil, nó íoslódáil arís é.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Ní sheiceálann an aip ach nuair a thapálann tú Seiceáil le haghaidh nuashonruithe; tugann Íoslódáil an leagan nua chuig Íoslódálacha, seiceálann an aip é agus suiteálann tú é as sin.
+Your position is not known yet.	Níl do shuíomh ar eolas fós.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Níl sé ag cur sneachta ar an léarscáil anois ná sa 2 uair an chloig atá le teacht. Casfaidh an cnaipe Sneachta air leis féin nuair a thiocfaidh sneachta.
+Checking for snow on the map…	Ag seiceáil sneachta ar an léarscáil…
+Best hours outside	Na huaireanta is fearr amuigh
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	an bháisteach agus an ghaoth is lú, an teocht is séimhe i solas an lae (an 16 uair an chloig atá le teacht).
+No good daylight window in the next 16 hours.	Níl tréimhse mhaith i solas an lae sa 16 uair an chloig atá le teacht.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Barraí i ndath an téama: báisteach ag súil léi (seans 50% nó níos mó, nó 0.1 mm ar a laghad); scáth níos éadroime: sneachta. Líne íseal: tirim.
+Morning summary	Achoimre na maidine
+Once a morning, between 6 and 10	Uair amháin ar maidin, idir 6 agus 10
+Morning summary ON	Achoimre na maidine AR SIÚL
+Morning summary OFF	Achoimre na maidine MÚCHTA
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Ní thaispeántar é ach fad atá an mód tástála ar siúl. Múchta: filleann an aip ar an Eoraip agus imíonn an cárta seo.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	I mboilgeog chairt na deascadh: an dá uair i solas an lae leis an mbáisteach agus an ghaoth is lú agus an teocht is séimhe.
+Your position	Do shuíomh
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Scamaill, Teochtaí agus Báisteach (Sneachta nuair a bhíonn sé ag cur sneachta), ceann amháin ag an am; múchann tapáil ar an gceann atá ar siúl é. Bíonn Báisteach liath nuair nach bhfuil sé ag cur báistí in aice láimhe anois ná sa 2 uair an chloig atá le teacht; deir lipéad é sin.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Is é an ponc gorm an fón, le ciorcal a chruinnis (agus a aois, má tá sé níos sine ná 10 nóiméad). Ar an mbaile aimsithe tá an léarscáil láraithe air; láraíonn an cnaipe cruinn í ort féin nó ar ais ar an mbaile.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Lasc i ⚙︎, múchta ar dtús: uair amháin ar maidin (6–10) fógra ciúin le teocht uasta agus íosta an lae, báisteach, na huaireanta is fearr amuigh agus, nuair a athraíonn an brú nó an teocht go tapa, nóta bithaimsire (treoir amháin).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Cuid de na fógraí: uair amháin ar maidin (6–10) fógra ciúin le teocht uasta agus íosta an lae, báisteach, na huaireanta is fearr amuigh agus, nuair a athraíonn an brú nó an teocht go tapa, nóta bithaimsire (treoir amháin). Is féidir é a chiúnú i socruithe fógraí an fhóin.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	I mm san uair, anois agus sa 2 uair an chloig atá le teacht; liath nuair nach bhfuil sé ag cur báistí ar an léarscáil.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Cnaipí i ⚙︎, 2 i ngach ró: Béarla agus teanga na tíre; Teangacha eile: teangacha eile na tíre, mórtheangacha an AE, an Rómáinis agus teanga an fhóin.
+In the US only English and Spanish.	Sna SA, Béarla agus Spáinnis amháin.
+Weather decoration	Maisiú de réir na haimsire
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Ar chúlra na giuirléide, de réir na haimsire anois: sneachta ar an imeall, coinnle oighir, ceo, sioc, báisteach, stoirm, gaoth, teas nó grian. Socair, tarraingthe ag gach athnuachan; lasc i socruithe na giuirléide.
+Tap on the widget	Tapáil ar an ngiuirléid
+In the widget's settings: opens the app, updates the weather or opens the compass.	I socruithe na giuirléide: osclaíonn sé an aip, nuashonraíonn sé an aimsir nó osclaíonn sé an compás.
+Before you start	Sula dtosaíonn tú
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Ag an gcéad tosú agus tar éis nuashonraithe, fad atá rud éigin in easnamh: Suíomh, Fógraí agus Rith sa chúlra ar leathanach amháin, gach ceann le Ceadaigh; iarrann Ceadaigh gach rud iad ceann i ndiaidh a chéile.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Seiceáil le haghaidh nuashonruithe, nó an bosca ag barr ⚙︎ nuair a aimsíodh leagan nua. Íoslódáil: íoslódálann an fón é chuig Íoslódálacha agus seiceálann an aip é; osclaíonn Suiteáil Íoslódálacha, áit a dtapálann tú an comhad. Scipeáil an leagan seo: ní fhógraítear é a thuilleadh.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Seiceálann an aip an comhad íoslódáilte: an aip seo, leagan níos nuaí, an síniú céanna; murach sin scriosann sí é. Ar Samsung meabhraíonn sí duit Auto Blocker a mhúchadh; osclaíonn Slándáil a leathanach.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Seiceálann an aip an t-idirlíon ar dtús, ansin cuardaíonn sí ar GitHub, ar dhara freastalaí GitHub agus ar Google Drive. Má theipeann ar an íoslódáil: Bain triail eile as, nó Brabhsálaí.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Is fearr a oibríonn Meteo Alarm leo seo. Is féidir gach ceann a athrú níos déanaí i socruithe an fhóin.
+The forecast and the warnings for the exact place where you are.	An réamhaisnéis agus na rabhaidh don áit chruinn ina bhfuil tú.
+Rain, warnings and earthquakes, even with the app closed.	Báisteach, rabhaidh agus creathanna talún, fiú nuair atá an aip dúnta.
+Run in the background	Rith sa chúlra
+So the rain alerts come on time, not late.	Ionas go dtiocfaidh na foláirimh bháistí in am, ní go déanach.
+Android no longer asks: allow it in the settings.	Ní fhiafraíonn Android a thuilleadh: ceadaigh é sna socruithe.
+Allowed	Ceadaithe
+allowed	ceadaithe
+not allowed	gan cead
+Allow all	Ceadaigh gach rud
+Updates the weather	Nuashonraíonn sé an aimsir
+Opens the compass	Osclaíonn sé an compás
+Opens the app	Osclaíonn sé an aip
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Ní thagann Meteo Alarm ó Google Play. Foilsítear a leaganacha nua ar GitHub (github.com/viorelrb-alt/meteo-alarm-android). Ní lorgaíonn an aip leagan nua ach nuair a roghnaíonn tú Seiceáil le haghaidh nuashonruithe; taispeánann sí cad atá nua agus, nuair a thapálann tú Íoslódáil, íoslódálann an fón é chuig Íoslódálacha agus seiceálann an aip é. Suiteálann tú féin é ón gcomhad íoslódáilte.\n\nAn gceadaíonn tú don aip GitHub a sheiceáil le haghaidh nuashonruithe? Gan do thoiliú ní sheiceálann sí faic; is féidir leat aontú níos déanaí ó ⚙︎ › Seiceáil le haghaidh nuashonruithe.
+Skip this version	Scipeáil an leagan seo
+Version v	Ní fhógrófar leagan v
+ will not be announced again. Check for updates still shows it.	 arís. Taispeánann Seiceáil le haghaidh nuashonruithe fós é.
+The download failed. Try again, or download it in the browser.	Theip ar an íoslódáil. Bain triail eile as, nó íoslódáil sa bhrabhsálaí é.
+Browser	Brabhsálaí
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Ní nuashonrú bailí den aip seo é an comhad íoslódáilte, mar sin scriosadh é. Bain triail eile as níos déanaí.
+Downloaded and checked: it is this app, newer and signed by the same author.	Íoslódáilte agus seiceáilte: is í an aip seo í, níos nuaí agus sínithe ag an údar céanna.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Tapáil Suiteáil: osclaíonn Íoslódálacha; tapáil an comhad agus deimhnigh. An chéad uair, iarrann an fón ort suiteálacha ón aip sin a cheadú.
+Install	Suiteáil
+%d min ago	%d nóim ó shin
+%d h ago	%d u ó shin
+Tap to update the weather.	Tapáil chun an aimsir a nuashonrú.
+Tap to open the compass.	Tapáil chun an compás a oscailt.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Uair amháin ar maidin: aimsir an lae, na huaireanta is fearr amuigh agus an nóta bithaimsire.
+Best hours outside: 	Na huaireanta is fearr amuigh: 
+Biometeo: 	Bithaimsir: 
+The pressure is falling fast	Tá an brú ag titim go tapa
+The pressure is rising fast	Tá an brú ag ardú go tapa
+tomorrow is much colder	beidh sé i bhfad níos fuaire amárach
+tomorrow is much warmer	beidh sé i bhfad níos teo amárach
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	D'fhéadfadh daoine íogaire é a mhothú (tinneas cinn, tuirse, pian sna hailt). Treoir amháin, ní comhairle leighis é.
+Snow: not snowing nearby	Sneachta: níl sé ag cur sneachta in aice láimhe
+Rain: not raining nearby	Báisteach: níl sé ag cur báistí in aice láimhe
+Biometeo (for guidance)	Bithaimsir (treoir)
+Weather map: centred on your position; tap to centre on the town	Léarscáil aimsire: láraithe ar do shuíomh; tapáil chun lárú ar an mbaile
+Weather map: centre on my position	Léarscáil aimsire: láraigh ar mo shuíomh
+, no snow near now	, gan sneachta in aice láimhe anois
+no rain	gan bháisteach
+mm/h	mm/u
+The layer's time and the range on the map, framed on the colour bar.	Am an chiseal agus an raon ar an léarscáil, i bhfráma ar an mbarra dathanna.

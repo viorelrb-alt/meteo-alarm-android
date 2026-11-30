@@ -74,7 +74,7 @@ public class Widget extends AppWidgetProvider {
 	public void onDeleted(Context ctx, int[] ids) {
 		SharedPreferences.Editor e = prefs(ctx).edit();
 		for (int id : ids) {
-			for (String k : new String[] { "town", "bg", "alpha", "colors", "font", "seen", "mode", "cell" }) e.remove("w" + id + "_" + k);
+			for (String k : new String[] { "town", "bg", "alpha", "colors", "font", "seen", "mode", "cell", "decor", "tap" }) e.remove("w" + id + "_" + k);
 			Log.i(ctx, "WIDGET", "#" + id + " șters de pe ecran");
 		}
 		e.apply();
@@ -131,6 +131,10 @@ public class Widget extends AppWidgetProvider {
 		String font = "auto";
 		/** v4.10, the list widget: "days" or "hours". */
 		String mode = "days";
+		/** v2.240 (Viorel 2026-11-30, inventar §11): the static decoration by the weather on the background. */
+		boolean decor = true;
+		/** v2.240 (Nimbus idea 12.7): what a tap does: "app", "refresh" or "compass". */
+		String tap = "app";
 
 		static Set of(Context ctx, int id) {
 			SharedPreferences p = prefs(ctx);
@@ -144,17 +148,19 @@ public class Widget extends AppWidgetProvider {
 			s.colors = p.getString(k + "colors", old > 0 ? "dark" : "weather");
 			s.font = p.getString(k + "font", "auto");
 			s.mode = p.getString(k + "mode", "days");
+			s.decor = p.getBoolean(k + "decor", true);
+			s.tap = p.getString(k + "tap", "app");
 			return s;
 		}
 
 		void save(Context ctx, int id) {
 			String k = "w" + id + "_";
 			prefs(ctx).edit().putString(k + "town", town).putBoolean(k + "bg", bg).putInt(k + "alpha", alpha)
-					.putString(k + "colors", colors).putString(k + "font", font).putString(k + "mode", mode).apply();
+					.putString(k + "colors", colors).putString(k + "font", font).putString(k + "mode", mode).putBoolean(k + "decor", decor).putString(k + "tap", tap).apply();
 		}
 
 		String describe() {
-			return "oraș=" + (town.length() == 0 ? "aplicație" : town) + " fundal=" + (bg ? alpha + "%" : "nu") + " culori=" + colors + " font=" + font + " mod=" + mode;
+			return "oraș=" + (town.length() == 0 ? "aplicație" : town) + " fundal=" + (bg ? alpha + "%" : "nu") + " culori=" + colors + " font=" + font + " mod=" + mode + " decor=" + (decor ? "da" : "nu") + " atingere=" + tap;
 		}
 	}
 
@@ -460,13 +466,13 @@ public class Widget extends AppWidgetProvider {
 			Log.i(ctx, "WIDGET", line);
 		}
 		try {
-			send(ctx, mgr, id, d, render(ctx, d, st, f[0], f[1], dens, kind, 0));
+			send(ctx, mgr, id, d, st, render(ctx, d, st, f[0], f[1], dens, kind, 0));
 			animate(ctx, mgr, id, d, st, f, dens, kind);
 		} catch (Throwable e) {
 			// Too large a picture for the home screen: half the sharpness, still the same widget.
 			Log.e(ctx, "WIDGET", "#" + id + " imagine prea mare, desenez la jumătate", e);
 			try {
-				send(ctx, mgr, id, d, render(ctx, d, st, f[0], f[1], dens / 2, kind, 1));
+				send(ctx, mgr, id, d, st, render(ctx, d, st, f[0], f[1], dens / 2, kind, 1));
 			} catch (Throwable e2) {
 				Log.e(ctx, "WIDGET", "#" + id + " nu s-a putut desena", e2);
 			}
@@ -495,7 +501,7 @@ public class Widget extends AppWidgetProvider {
 		Runnable r = new Runnable() {
 			public void run() {
 				try {
-					send(ctx, mgr, id, d, render(ctx, d, st, f[0], f[1], dens, kind, k[0] / (float) FRAMES));
+					send(ctx, mgr, id, d, st, render(ctx, d, st, f[0], f[1], dens, kind, k[0] / (float) FRAMES));
 				} catch (Throwable e) {
 					return;
 				}
@@ -515,7 +521,7 @@ public class Widget extends AppWidgetProvider {
 	 * Design audit (2026-11-23): what TalkBack says for the widget: the town, the temperature, the
 	 * weather and the codes in force (it said only the weather before).
 	 */
-	static String speak(Data d) {
+	static String speak(Data d, Set st) {
 		if (d.w == null) return "Meteo Alarm";
 		StringBuilder b = new StringBuilder();
 		if (d.c != null) b.append(d.c.name).append(". ");
@@ -525,18 +531,38 @@ public class Widget extends AppWidgetProvider {
 		String[] code = { "", Tr.t("Yellow code", "Cod galben"), Tr.t("Orange code", "Cod portocaliu"), Tr.t("Red code", "Cod roșu") };
 		for (int l : d.levels) if (l >= 1 && l <= 3) b.append(code[l]).append(". ");
 		if (d.levels.length == 0 && d.event != null) b.append(Tr.t("Information: ", "Informare: ")).append(d.event).append(". ");
-		b.append(Tr.t("Tap to open the app.", "Atinge pentru a deschide aplicația."));
+		b.append("refresh".equals(st.tap) ? Tr.t("Tap to update the weather.", "Atinge pentru a actualiza vremea.") : "compass".equals(st.tap) ? Tr.t("Tap to open the compass.", "Atinge pentru a deschide busola.") : Tr.t("Tap to open the app.", "Atinge pentru a deschide aplicația."));
 		return b.toString();
 	}
 
-	private static void send(Context ctx, AppWidgetManager mgr, int id, Data d, Bitmap bm) {
+	static final String TAP_REFRESH = "ro.meteoalarm.android.WIDGET_TAP_REFRESH";
+
+	private static void send(Context ctx, AppWidgetManager mgr, int id, Data d, Set st, Bitmap bm) {
 		RemoteViews v = new RemoteViews(ctx.getPackageName(), R.layout.widget);
 		v.setImageViewBitmap(R.id.widget_image, bm);
-		v.setContentDescription(R.id.widget_image, speak(d));
-		Intent open = new Intent(ctx, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra(MainActivity.FROM_WIDGET, true);
-		v.setOnClickPendingIntent(R.id.widget_root, PendingIntent.getActivity(ctx, 0, open,
-				PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE));
+		v.setContentDescription(R.id.widget_image, speak(d, st));
+		// v2.240 (Nimbus idea 12.7, Viorel 2026-11-30): the tap does what the widget's settings say.
+		PendingIntent pi;
+		if ("refresh".equals(st.tap)) {
+			pi = PendingIntent.getBroadcast(ctx, id, new Intent(ctx, Widget.class).setAction(TAP_REFRESH).putExtra("id", id), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+		} else {
+			Intent open = new Intent(ctx, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra(MainActivity.FROM_WIDGET, true);
+			if ("compass".equals(st.tap)) open.putExtra(MainActivity.WIDGET_GO, "compass");
+			pi = PendingIntent.getActivity(ctx, "compass".equals(st.tap) ? 1 : 0, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+		}
+		v.setOnClickPendingIntent(R.id.widget_root, pi);
 		mgr.updateAppWidget(id, v);
+	}
+
+	@Override
+	public void onReceive(Context ctx, Intent i) {
+		if (i != null && TAP_REFRESH.equals(i.getAction())) {
+			Log.i(ctx, "WIDGET", "#" + i.getIntExtra("id", -1) + " atins: reîmprospătez vremea");
+			android.widget.Toast.makeText(ctx, Tr.t("Updating the weather…", "Actualizez vremea…"), android.widget.Toast.LENGTH_SHORT).show();
+			RefreshJob.start(ctx, "atingere widget");
+			return;
+		}
+		super.onReceive(ctx, i);
 	}
 
 	// --- Colours -------------------------------------------------------------------------------
@@ -634,6 +660,14 @@ public class Widget extends AppWidgetProvider {
 			eg.setColor(blackText(ctx, st, w) ? 0x22000000 : 0x38FFFFFF);
 			float h0 = eg.getStrokeWidth() / 2;
 			cv.drawRoundRect(new RectF(h0, t0 + h0, W - h0, H - t0 - h0), r, r, eg);
+			if (st.decor && w != null) {
+				cv.save();
+				android.graphics.Path clip = new android.graphics.Path();
+				clip.addRoundRect(new RectF(0, t0, W, H - t0), r, r, android.graphics.Path.Direction.CW);
+				cv.clipPath(clip);
+				Decor.draw(cv, Decor.kind(w), 0, t0, W, H - 2 * t0, dens, a);
+				cv.restore();
+			}
 		}
 		float k = s * dens;
 		// Taller than the layout needs (a 4x3 frame for the 4x2): a little of the extra height

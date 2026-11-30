@@ -1,11 +1,14 @@
-Súčasná verzia: v.2.231 · 25.11.2026
+Súčasná verzia: v.2.240 · 30.11.2026
 AKTUALIZÁCIE
 - Pole Nová verzia: krátke pole hore v ⚙︎, keď existuje nová verzia; ťuknutie naň spustí sťahovanie.
+- Skontrolovať aktualizácie alebo rámček hore v ⚙︎, keď sa našla nová verzia. Stiahnuť: telefón ju stiahne do Stiahnutých a aplikácia ju skontroluje; Inštalovať otvorí Stiahnuté, kde ťuknete na súbor. Preskočiť túto verziu: už sa neohlasuje. Aplikácia skontroluje stiahnutý súbor: táto aplikácia, novšia verzia, rovnaký podpis; inak ho vymaže. Na Samsungu pripomenie vypnúť Auto Blocker; Zabezpečenie otvorí jeho stránku.
 HLAVNÁ OBRAZOVKA
+- Biometeo: v rámčeku tlaku poznámka, keď sa tlak rýchlo mení (3 hPa a viac) alebo bude zajtra o 8° chladnejšie či teplejšie; len orientačne.
 - Hlavné obrazovky: karty pod názvom (na šírku dole): obec a jedna na každý pozemok; ťuknutie alebo posun do strany mení obrazovku, + otvorí pole nového pozemku. Keď sa všetky nezmestia, rad sa každé 3 sekundy posunie o jeden; prst na ňom ho na chvíľu zastaví.
 - Informácie o zemetrasení: ťuknutie na pole Zemetrasenie ich otvorí na hlavnej obrazovke: mapa, pod ňou zóny pocitu a história hodnoty; farebný štvorec alebo mapa ich otvorí na celej obrazovke, ako zemetrasenie z ⚙︎ › Zemetrasenia. V Rumunsku, Francúzsku, Taliansku, Holandsku, Švajčiarsku a Grécku pochádzajú oficiálne hodnoty najprv z národného ústavu (INFP, BCSF, INGV, KNMI, SED, NOA), potom z EMSC. V Rumunsku dostávajú hodnotu INFP (z infp.ro) aj zemetrasenia v okolí krajiny.
 - Jas: ukáže lištu jasu vľavo; ťuknutie na ☀ na jej konci vráti obrazovke automatický jas (☀ zožltne, správa to potvrdí).
-- Mapa počasia: na konci hlavnej obrazovky (na šírku na liste s rámčekmi): OpenStreetMap na úrovni ulíc okolo presného miesta obce tejto obrazovky (GPS pre prvú) alebo, na obrazovke pozemku, pozemok s obrysom; vrstva priesvitná. Mapa stojí; údaje: Open-Meteo. Oblaky, Teploty a Dážď, vždy jedna; ťuknutie na zapnutú ju vypne. Dážď je sivý a prečiarknutý, keď nablízku neprší teraz ani v najbližších 2 hodinách. ▶ prehrá hodiny (6 pred a 6 po teraz) jednu po druhej; ťuknutie na hodinu ju ukáže.
+- Mapa počasia: na konci hlavnej obrazovky (na šírku na liste s rámčekmi): OpenStreetMap na úrovni ulíc okolo presného miesta obce tejto obrazovky (GPS pre prvú) alebo, na obrazovke pozemku, pozemok s obrysom; vrstva priesvitná. Mapa stojí; údaje: Open-Meteo. Oblačnosť, Teploty a Dážď (Sneh, keď sneží), vždy len jedna; ťuknutím na zapnutú ju vypnete. Dážď je sivý, keď v okolí neprší teraz ani v najbližších 2 hodinách; hovorí to štítok. Modrá bodka je telefón s kruhom svojej presnosti (a vekom, ak je starší ako 10 minút). Pri zistenom mieste je mapa vycentrovaná naň; okrúhle tlačidlo ju vycentruje na vás alebo späť na miesto. Čas vrstvy a rozsah na mape, orámovaný na farebnom pruhu. ▶ prehrá hodiny (6 pred a 6 po teraz) jednu po druhej; ťuknutie na hodinu ju ukáže.
+- Najlepšie hodiny vonku: V bubline grafu zrážok: dve hodiny za denného svetla s najmenším dažďom a vetrom a najmiernejšou teplotou.
 - Názvy tlačidiel: okrúhle tlačidlo, ktoré po ťuknutí zostane na obrazovke, ukáže svoj názov v malej bubline asi na 1,5 sekundy.
 - Spodné tlačidlá: ich názvy sa pri otvorení obrazovky ukážu pod nimi na 3 sekundy, potom zostanú len tlačidlá; potiahni kapsulu nahor a uvidíš ich znova. Zapnuté tlačidlo vyzerá stlačené, s krúžkom.
 - Tlačidlo Obce: okrúhle tlačidlo s ikonou domčekov (na výšku vpravo od názvu, na šírku na hornom páse, pred jeho rohom) otvorí zoznam obcí.
@@ -13,7 +16,9 @@ HLAVNÁ OBRAZOVKA
 - Tlačidlo „Zemetrasenie“: Pláva vľavo, v riadku tlačidla „aktualizované“: len v deň so zemetrasením v tvojej krajine alebo s otrasom z inej krajiny, ktorý bolo v tvojej obci pravdepodobne cítiť; na konci dňa zmizne. Ukazuje svoj názov a chveje sa, kým „aktualizované“ ukazuje čas, potom zostane okrúhle. Ťuknutie otvorí ⚙︎ › Zemetrasenia.
 - Viac obcí: každá obec zo zoznamu má svoju hlavnú obrazovku; potiahnutie doľava alebo doprava po aktuálnom počasí prejde na ďalšiu, v poradí zoznamu.
 MINIAPLIKÁCIE
+- Dekorácia podľa počasia: na pozadí widgetu podľa aktuálneho počasia: sneh na okraji, cencúle, hmla, inovať, dážď, búrka, vietor, horúčava alebo slnko. Nehybná, kreslí sa pri každej aktualizácii; prepínač v nastaveniach widgetu.
 - Motív aplikácie: podrž miniaplikáciu › Nastavenia, alebo ⚙︎ › Miniaplikácie: obec, pozadie, farby (podľa počasia, telefónu, motív aplikácie alebo tmavé).
+- Ťuknutie na widget: V nastaveniach widgetu: otvorí aplikáciu, aktualizuje počasie alebo otvorí kompas.
 NASTAVENIA
 - Denník: veľkosť, riadky a chyby na karte; Zobraziť denník otvorí riadky (Všetko, Chyby, Dnes, Včera; dlhé ťuknutie skopíruje riadok); Zdieľať a Uložiť dole na obrazovke. Opravené chyby sú na konci denníka a nepočítajú sa; problémy siete sú upozornenia.
 - Export / Import: prepínače pre obsah súboru (aj plodiny a údaje o pestovaní, oznámenia pozemkov, kôš pozemkov, oznámenia, mapa, widgety, história zemetrasení, denník); pri Exporte a Importe sa obce a pozemky zaškrtávajú jednotlivo; tlačidlo Aa mení veľkosť textu.
@@ -24,6 +29,7 @@ NASTAVENIA
 - Pokročilé funkcie: karta pod Obcami: Režim farmára a stránka Zemetrasenia.
 - Pomocník: dlhé texty sú rozdelené na časti s vlastnými ikonami alebo ukazujú 2 riadky a Zobraziť všetko ▾; na šírku v 2 stĺpcoch a ťuknutie na tlačidlo sekcie dvakrát rozbliká jej obrys.
 - Návod: v karte Upozornenia: krátky návod, čo ukazuje každá časť obrazoviek. Čoskoro (zatiaľ sivé).
+- Skôr než začnete: pri prvom spustení a po aktualizácii, kým niečo chýba: Poloha, Upozornenia a Spustenie na pozadí na jednej stránke, každé s Povoliť; Povoliť všetko sa na ne opýta jedno po druhom.
 - Stránka Zemetrasenia: otvorí sa hneď s naposledy uloženými zoznamami v telefóne a aktualizuje ich na pozadí.
 OBCE
 - Hľadanie na mape: lupa otvorí mapu s hľadaním dole; ťuknutie na miesto alebo na názov obce ukáže jej teplotu, Podrobnosti (ďalšie dni) a Pridať. Mapa je jednoduchá a svetlá, s názvami obcí písanými veľkým písmom (aj na mape pozemkov). Iné obce sa ukážu, len keď začínajú ako zadaný názov (aspoň 6 písmen alebo 60 % z neho).
@@ -42,6 +48,7 @@ POZEMKY
 - Štatistika: pre každý pozemok Úloha dňa a 4 karty: Prevádzka (okno postreku hodinu po hodine, vysychanie kvapiek (ΔT), vietor, mokrý list), Voda a pôda (dážď, výpar, pôda v 6 a 18 cm), Sezóna (stupňodni oproti minulému roku, odhadovaná fáza) a Riziká 72 h (hubové choroby, prízemný mráz, horúčava, vietor a krupobitie); uloženie do PDF alebo CSV.
 UPOZORNENIA
 - Nová verzia: so zapnutými upozorneniami aplikácia kontroluje GitHub 2 týždne po aktualizácii každý deň, potom raz za 7 dní, a oznámi novú verziu v upozorneniach Androidu; ťuknutie otvorí Skontrolovať aktualizácie.
+- Ranný súhrn: raz ráno (6–10) tiché oznámenie s najvyššou a najnižšou teplotou dňa, dažďom, najlepšími hodinami vonku a pri rýchlej zmene tlaku alebo teploty poznámkou o biometeo (len orientačne). Dá sa stlmiť v nastaveniach upozornení telefónu.
 - Vlastné kanály: výstrahy pred počasím, dážď a sneh, zemetrasenia, pozemky a aktualizácie majú každý svoj kanál v nastaveniach telefónu; jeden môžete vypnúť a ostatné nechať.
 - Zemetrasenia: kontrolované každých 10 minút, aj v noci s vypnutou obrazovkou; revidovaná magnitúda aktualizuje oznámenie a ťuknutie naň otvorí mapu.
 - Vylepšenia vzhľadu a opravy nahlásených chýb.

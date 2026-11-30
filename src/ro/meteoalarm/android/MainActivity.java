@@ -52,6 +52,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	static final String VERSION = "Meteo Alarm Android v2.231";
 	/** v5.25: the widget opened the app (its windows close, the town's main screen shows). */
 	static final String FROM_WIDGET = "fromWidget";
+	/** v2.240 (Nimbus idea 12.7): where a widget's tap leads ("compass"). */
+	static final String WIDGET_GO = "widgetGo";
 	/** v2.030: an earthquake notice opened the app: its bubble with the map shows. */
 	static final String OPEN_QUAKE = "openQuake";
 	/** v2.110: opened from the new-version notice: ⚙︎ › Check for updates. */
@@ -226,6 +228,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		root.addView(foot, new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		root.addView(sheet);
 		quakeWanted = getIntent() != null && getIntent().getBooleanExtra(OPEN_QUAKE, false);
+		widgetGo(getIntent());
 		if (getIntent() != null && getIntent().getBooleanExtra(OPEN_UPDATE, false)) {
 			getIntent().removeExtra(OPEN_UPDATE);
 			Log.i(this, "APP", "deschisă din notificarea de versiune nouă");
@@ -397,8 +400,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("Sensors: the app reads the battery state (night clock while charging), the phone's light sensor with ⚙︎ › Theme › Automatic (phone sensor), and the compass, which turns the wind arrow with the phone. What the phone does not have is turned off. Nothing leaves the phone.",
 						"Senzori: aplicația citește starea bateriei (ceasul de noapte la încărcare), senzorul de lumină al telefonului cu ⚙︎ › Temă › Automat (senzor telefon) și busola, care rotește săgeata vântului după telefon. Ce nu are telefonul se dezactivează. Nimic nu pleacă de pe telefon.") + "\n\n"
 				+ Tr.t("Updates: ", "Actualizări: ") + Updater.howTo(en) + " "
-				+ Tr.t("The app checks only when you tap Check for updates; Download opens the new version in the browser and you install it from the downloaded file.",
-						"Aplicația verifică doar când apeși Verifică actualizări; Descarcă deschide versiunea nouă în browser, iar tu o instalezi din fișierul descărcat.") + "\n\n"
+				+ Tr.t("The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.",
+						"Aplicația verifică doar când apeși Verifică actualizări; Descarcă aduce versiunea nouă în Descărcări, aplicația o verifică, iar tu o instalezi de acolo.") + "\n\n"
 				+ Updater.protectNote(en) + "\n\n" + Updater.autoBlocker();
 	}
 
@@ -950,20 +953,84 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.200 (Viorel): on a parcel's screen the map shows the parcel with its outline.
 		Parcels.Parcel pp = s.parcel != null && pageId > 0 ? Parcels.get(this, pageId) : null;
 		double[] poly = pp != null ? pp.corners : null;
-		wx.set(w, h, r, pp != null ? pp.lat : s.city.lat, pp != null ? pp.lon : s.city.lon, poly, s.dark, Region.imperial(this, s.city), s.wxLayer);
+		android.location.Location me = hereFresh();
+		boolean onMe = me != null && pp == null && wxOnMe();
+		wx.set(w, h, r, pp != null ? pp.lat : s.city.lat, pp != null ? pp.lon : s.city.lon, poly, s.dark, Region.imperial(this, s.city), s.wxLayer, me, onMe);
+		wx.snow(s.wxSnow());
+		// v2.240 (Viorel's log 30.11): written only when the dot moved ~50 m or the centring changed, not at every redraw.
+		String how = onMe ? "me" : pp != null ? "p" + pp.id : s.city.name;
+		if (me != null && (!how.equals(wxLogHow) || Math.abs(me.getLatitude() - wxLogLa) > 4.5e-4 || Math.abs(me.getLongitude() - wxLogLo) > 6e-4)) {
+			wxLogHow = how;
+			wxLogLa = me.getLatitude();
+			wxLogLo = me.getLongitude();
+			Log.i(this, "ECRAN", "harta meteo: punct GPS " + String.format(java.util.Locale.US, "%.5f, %.5f", me.getLatitude(), me.getLongitude())
+				+ (onMe ? ", harta centrată pe el" : ", harta centrată pe " + (pp != null ? "parcelă" : s.city.name)));
+		}
+	}
+
+	private String wxLogHow = "";
+	private double wxLogLa, wxLogLo;
+
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §4): the map is centred on the phone on the screen of the
+	 * located town (automatic location on); elsewhere on the town. The round button switches it.
+	 */
+	private Boolean wxMeSet;
+	private long wxMePage = -1;
+
+	private boolean wxOnMe() {
+		if (wxMePage != pageId) {
+			wxMePage = pageId;
+			wxMeSet = null;
+		}
+		return wxMeSet != null ? wxMeSet : pageId == 0 && autoLoc();
+	}
+
+	/** The phone's position for the map: the last fix, if not older than 3 hours; null when location is off. */
+	private android.location.Location hereFresh() {
+		android.location.Location l = herePos;
+		if (l == null || !Locator.allowed(this) || System.currentTimeMillis() - l.getTime() > 3 * 3600000L) return null;
+		return l;
+	}
+
+	/** v2.240: the map's "on me" button: centred on the phone, or on the town again. */
+	public void onWxMe() {
+		if (hereFresh() == null) {
+			toast(Tr.t("Your position is not known yet.", "Poziția ta nu e cunoscută încă."));
+			return;
+		}
+		Parcels.Parcel pp = s.parcel != null && pageId > 0 ? Parcels.get(this, pageId) : null;
+		boolean on = !(wxOnMe() && pp == null);
+		wxMeSet = on;
+		wxMePage = pageId;
+		Log.i(this, "ECRAN", "harta meteo: " + (on ? "centrată pe poziția mea" : "centrată pe localitate"));
+		wxMeState();
+	}
+
+	/** v2.240: the screen knows the dot and the centring; a new key makes the map again. */
+	private void wxMeState() {
+		if (s == null) return;
+		android.location.Location me = hereFresh();
+		Parcels.Parcel pp = s.parcel != null && pageId > 0 ? Parcels.get(this, pageId) : null;
+		s.wxMeKnown = me != null;
+		s.wxOnMe = me != null && pp == null && wxOnMe();
+		s.wxMeKey = me == null ? "" : String.format(java.util.Locale.US, "%.4f,%.4f,%d,%b", me.getLatitude(), me.getLongitude(), me.hasAccuracy() ? Math.round(me.getAccuracy() / 10) : 0, s.wxOnMe);
+		if (view != null) view.invalidate();
 	}
 
 	/** A tap on the map's button K: that layer (one at a time; the one on turns off). Rain only when it rains near. */
 	public void onWxLayer(int k) {
 		if (k == 3 && s.wxLayer != 3 && (wx == null || !wx.rainNear())) {
-			if (wx != null && wx.gridKnown()) toast(Tr.t("It is not raining on the map now nor in the next 2 hours. The Rain button turns on by itself when rain comes.", "Nu plouă în zona hărții acum și nici în următoarele 2 ore. Butonul Ploi se activează singur când vine ploaia."));
-			else toast(Tr.t("Checking for rain on the map…", "Se verifică ploaia în zona hărții…"));
+			boolean sn = s.wxSnow(); // v2.240 (inventar §3)
+			if (wx != null && wx.gridKnown()) toast(sn ? Tr.t("It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.", "Nu ninge în zona hărții acum și nici în următoarele 2 ore. Butonul Zăpadă se activează singur când vine ninsoarea.")
+					: Tr.t("It is not raining on the map now nor in the next 2 hours. The Rain button turns on by itself when rain comes.", "Nu plouă în zona hărții acum și nici în următoarele 2 ore. Butonul Ploi se activează singur când vine ploaia."));
+			else toast(sn ? Tr.t("Checking for snow on the map…", "Se verifică ninsoarea în zona hărții…") : Tr.t("Checking for rain on the map…", "Se verifică ploaia în zona hărții…"));
 			if (wx != null) wx.refresh();
 			return;
 		}
 		s.wxLayer = s.wxLayer == k ? 0 : k;
 		prefs.edit().putInt("homeMapLayer", s.wxLayer).apply();
-		Log.i(this, "ECRAN", "harta meteo: " + (s.wxLayer == 0 ? "strat oprit" : k == 1 ? "nori" : k == 2 ? "temperaturi" : "ploi"));
+		Log.i(this, "ECRAN", "harta meteo: " + (s.wxLayer == 0 ? "strat oprit" : k == 1 ? "nori" : k == 2 ? "temperaturi" : s.wxSnow() ? "zăpadă" : "ploi"));
 		view.wxReset();
 		view.invalidate();
 	}
@@ -1713,6 +1780,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		}
 		// Back from the phone's settings, where the user went to allow location or notifications.
 		backFromSettings();
+		if (firstAsks != null) firstAsks.refresh(); // v2.240: back from the settings or the battery question
 		quakesAfterUpdate();
 		// Just updated: what is new in this version, once (instead of the update check this time).
 		String cur = updater.installed();
@@ -1727,6 +1795,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			return;
 		}
 		// v5.31 (Viorel 2026-11-14): no automatic update check; only ⚙︎ › Check for updates.
+		// v2.232 (Viorel 2026-11-30, as KoLib 3.6): back from the browser and the new version is
+		// still not installed: the window says so (on Samsung, Auto Blocker and Open Settings).
+		updater.resumeDownload(); // v2.240: a download started before the app closed
+		updater.afterDownload();
 	}
 
 	// --- Location ----------------------------------------------------------------------
@@ -1744,6 +1816,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private android.location.Location followFrom;
 	private final android.location.LocationListener follow = new android.location.LocationListener() {
 		public void onLocationChanged(android.location.Location l) {
+			herePos(l, "urmărire");
 			if (!autoLoc() || s.locating) return;
 			if (followFrom == null) {
 				followFrom = l;
@@ -1763,6 +1836,28 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		public void onProviderDisabled(String p) {}
 	};
 
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §4/§5): the phone's real position for the weather map's
+	 * dot, from the same source as the compass. A fix older than 2 minutes is not taken, nor one
+	 * much less exact than the one we have from the last 2 minutes.
+	 */
+	android.location.Location herePos;
+	private static final long HERE_FRESH = 2 * 60000L;
+
+	private void herePos(android.location.Location l, String how) {
+		if (l == null) return;
+		long now = System.currentTimeMillis(), age = now - l.getTime();
+		if (age > HERE_FRESH) return;
+		android.location.Location o = herePos;
+		if (o != null && o.getTime() >= l.getTime()) return;
+		if (o != null && now - o.getTime() < HERE_FRESH && l.hasAccuracy() && o.hasAccuracy() && l.getAccuracy() > 4 * Math.max(20, o.getAccuracy())) return;
+		boolean log = o == null || distKm(o.getLatitude(), o.getLongitude(), l.getLatitude(), l.getLongitude()) > 0.1;
+		herePos = l;
+		wxMeState();
+		if (log) Log.i(this, "LOC", "punct GPS pe hartă (" + how + ", " + l.getProvider() + (l.hasAccuracy() ? ", precizie " + Math.round(l.getAccuracy()) + " m" : "") + "): "
+				+ String.format(java.util.Locale.US, "%.5f, %.5f", l.getLatitude(), l.getLongitude()));
+	}
+
 	private void listenMove(boolean on) {
 		android.location.LocationManager lm = (android.location.LocationManager) getSystemService(LOCATION_SERVICE);
 		if (lm == null) return;
@@ -1770,8 +1865,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			lm.removeUpdates(follow);
 			if (!on || !autoLoc() || !Locator.allowed(this)) return;
 			followFrom = null;
-			if (lm.isProviderEnabled(android.location.LocationManager.GPS_PROVIDER)) lm.requestLocationUpdates(android.location.LocationManager.GPS_PROVIDER, 5000, 200, follow);
-			else if (lm.isProviderEnabled(android.location.LocationManager.NETWORK_PROVIDER)) lm.requestLocationUpdates(android.location.LocationManager.NETWORK_PROVIDER, 10000, 200, follow);
+			// v2.240: every 25 m (was 200 m), so the map's dot follows the phone like the compass.
+			if (lm.isProviderEnabled(android.location.LocationManager.GPS_PROVIDER)) lm.requestLocationUpdates(android.location.LocationManager.GPS_PROVIDER, 5000, 25, follow);
+			else if (lm.isProviderEnabled(android.location.LocationManager.NETWORK_PROVIDER)) lm.requestLocationUpdates(android.location.LocationManager.NETWORK_PROVIDER, 10000, 25, follow);
+			// the dot at once from the phone's last fix, if it is fresh (§5: never an old one)
+			for (String pv : new String[] { android.location.LocationManager.GPS_PROVIDER, "fused", android.location.LocationManager.NETWORK_PROVIDER })
+				try {
+					android.location.Location l = lm.getLastKnownLocation(pv);
+					if (l != null) herePos(l, "ultima cunoscută");
+				} catch (Exception e) {
+					// a provider without permission or missing
+				}
 		} catch (Exception e) {
 			Log.w(this, "LOC", "urmărirea poziției nu a pornit: " + e.getClass().getSimpleName());
 		}
@@ -1794,9 +1898,76 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/** The consents asked one after the other (location, then notifications). */
 	private boolean chain;
 
-	/** Asks what is still missing, in the bottom window (it closes when nothing is). */
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §6): at the first start and after an update, while
+	 * something is missing, the "Before you start" window with all the permissions on one page.
+	 */
+	private FirstAsks firstAsks;
+
+	private FirstAsks firstAsks() {
+		if (firstAsks == null) firstAsks = new FirstAsks(this, new FirstAsks.Host() {
+			public boolean missing(int row) {
+				if (row == FirstAsks.LOC) return !Locator.allowed(MainActivity.this);
+				if (row == FirstAsks.NOTIFY) return !Notifier.on(MainActivity.this) && !prefs.getBoolean("notifyUserOff", false);
+				return !batteryFree();
+			}
+
+			public boolean blocked(int row) {
+				if (row == FirstAsks.LOC) return prefs.getBoolean("locBlocked", false);
+				if (row == FirstAsks.NOTIFY) return prefs.getBoolean("notifyBlocked", false) || hasNotifyPermission() && !Notifier.allowed(MainActivity.this);
+				return false;
+			}
+
+			public void allow(int row) {
+				chain = false;
+				if (row == FirstAsks.LOC) {
+					if (prefs.getBoolean("locBlocked", false)) {
+						prefs.edit().putBoolean("locWant", true).apply();
+						openSettings(false);
+					} else {
+						Log.i(MainActivity.this, "ACORD", "localizare: cerere sistem");
+						requestPermissions(new String[] { Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION }, REQ_LOC);
+					}
+				} else if (row == FirstAsks.NOTIFY) askNotify();
+				else askBattery();
+			}
+
+			public void closed(boolean all) {
+				if (!Locator.allowed(MainActivity.this)) setAutoLoc(false);
+			}
+		});
+		return firstAsks;
+	}
+
+	/** v2.240: the phone does not hold the app back to save the battery (Android 6+). */
+	private boolean batteryFree() {
+		if (Build.VERSION.SDK_INT < 23) return true;
+		android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE);
+		return pm == null || pm.isIgnoringBatteryOptimizations(getPackageName());
+	}
+
+	/** v2.240: the phone's question to let the app run in the background (else its battery settings). */
+	private void askBattery() {
+		Log.i(this, "ACORD", "rulare în fundal: cerere sistem");
+		try {
+			startActivity(new Intent(android.provider.Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, android.net.Uri.parse("package:" + getPackageName())));
+		} catch (Exception e) {
+			try {
+				startActivity(new Intent(android.provider.Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+			} catch (Exception e2) {
+				Log.e(this, "ACORD", "setările bateriei nu s-au deschis", e2);
+			}
+		}
+	}
+
+	/** Asks what is still missing (v2.240: in the "Before you start" window). */
 	private void consents() {
 		prefs.edit().putString("consentVer", updater.installed()).apply();
+		if (firstAsks().anyMissing()) {
+			sheet.hide();
+			firstAsks().show(s.dark);
+			return;
+		}
 		chain = true;
 		if (!Locator.allowed(this)) {
 			explainLocation();
@@ -1951,6 +2122,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
+		if (firstAsks != null && firstAsks.isOpen()) {
+			// v2.240: the answer inside "Before you start": remember a final refusal, then the rows again.
+			permResult(code);
+			firstAsks.refresh();
+			return;
+		}
+		permResult(code);
+	}
+
+	private void permResult(int code) {
 		if (code == REQ_NOTIFY) {
 			if (hasNotifyPermission()) {
 				askNotify();
@@ -2528,6 +2709,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (added && say) toast((Tr.t("Added to the list: ", "Adăugată în listă: ")) + here.label());
 				if (!keep) fetchArea(here, town, null, lat, lon);
 				boolean moved = cur == null || !here.same(cur) || distKm(cur.lat, cur.lon, la, lo) > 1;
+				// v2.240 (Viorel 2026-11-30, inventar §5): an old fix (> 2 min) never moves the point
+				// of the same town; a fresh one moves it from ~100 m on, without a new download.
+				boolean stale = locator.lastAge > HERE_FRESH;
+				if (stale && cur != null && here.same(cur) && moved) {
+					moved = false;
+					here = cur;
+				}
+				boolean nudge = !moved && !stale && cur != null && here.same(cur) && distKm(cur.lat, cur.lon, la, lo) > 0.1;
+				if (!stale) herePos(locator.lastFix, "căutarea localității");
 				// The first town found (first install): it becomes the town shown and a favourite,
 				// even when it is the town shown by default (Viorel 2026-11-04, tablet log).
 				boolean first = !prefs.getBoolean("firstFound", false) || prefs.getString(Region.favsKey(here), "").length() == 0;
@@ -2539,8 +2729,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (moved && cur != null && !here.same(cur)) Log.i(MainActivity.this, "LOC", "LOCALITATE SCHIMBATĂ: " + was + " -> " + now + tail);
 				else if (keep && !found.same(cur)) Log.i(MainActivity.this, "LOC", "rămâne " + was + ": încă în limitele ei (+" + Math.round(EDGE_M) + " m), deși harta spune " + town + tail);
 				else if (moved || first) Log.i(MainActivity.this, "LOC", "localitate setată: " + now + tail);
-				else Log.i(MainActivity.this, "LOC", "fără schimbare: " + now + tail);
-				if (moved || first) {
+				else if (nudge) Log.i(MainActivity.this, "LOC", "punct actualizat (aceeași localitate, fără descărcare): " + now + tail);
+				else Log.i(MainActivity.this, "LOC", "fără schimbare" + (stale ? " (poziție veche, punctul rămâne)" : "") + ": " + now + tail);
+				if (moved || first || nudge) {
 					setCity(here, false);
 					if (first) {
 						prefs.edit().putBoolean("firstFound", true).apply();
@@ -2821,6 +3012,19 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (sheet != null && sheet.isOpen() && sheet.isCancelable()) sheet.hide();
 		if (s != null && pageId != 0) showPage(0);
 		if (view != null) view.invalidate();
+		widgetGo(i);
+	}
+
+	/** v2.240: the widget set to open the compass. */
+	private void widgetGo(Intent i) {
+		if (i == null || !"compass".equals(i.getStringExtra(WIDGET_GO))) return;
+		i.removeExtra(WIDGET_GO);
+		Log.i(this, "APP", "widget: deschid busola");
+		handler.postDelayed(new Runnable() {
+			public void run() {
+				if (!isFinishing() && s != null) onCompass();
+			}
+		}, 600);
 	}
 
 	/** v5.23 (Viorel): a bubble open when the screen turns off (or the app leaves) closes; it came back empty. */
@@ -3163,11 +3367,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v3.91 (Viorel): a box of 4 hours is "Precipitation (from–to)"; first each hour's chance and amount, then the help.
 		info.add(new String[] { "", part >= 0 ? s.T.precipUp + " (" + s.partRange(part) + ")" : s.T.precipUp + " · " + s.T.next12 });
 		if (s.w != null) info.add(s.partTable(part));
+		// v2.240 (Nimbus idea 12.2): the best two hours to be outside, for everyone.
+		String best = s.w == null ? null : ro.meteoalarm.android.core.Outdoor.bestText(s.w, ro.meteoalarm.android.core.Outdoor.best(s.w), s.clk12, s.unitF);
+		info.add(new String[] { "h", Tr.t("Best hours outside", "Cele mai bune ore afară") });
+		info.add(new String[] { "t", best != null ? best + " · " + Tr.t("the least rain and wind, the mildest temperature in daylight (next 16 hours).", "cea mai puțină ploaie și vânt, temperatura cea mai plăcută, pe lumină (următoarele 16 ore).")
+				: Tr.t("No good daylight window in the next 16 hours.", "Nicio fereastră bună pe lumină în următoarele 16 ore.") });
 		info.add(new String[] { "h", Tr.t("What the chart shows", "Ce arată graficul") });
 		info.add(new String[] { "t", Tr.t("One bar for each of the next 12 hours; its height is the chance of rain or snow in that hour (0–100%).",
 				"O bară pentru fiecare din următoarele 12 ore; înălțimea ei e probabilitatea de ploaie sau ninsoare în acea oră (0–100%).") });
-		info.add(new String[] { "t", Tr.t("Coloured bars: precipitation expected (a chance of 50% or more, or at least 0.1 mm), in the snow colour when it snows. Grey bars: dry.",
-				"Barele colorate: precipitații așteptate (probabilitate de 50% sau mai mult, ori cel puțin 0,1 mm), în culoarea zăpezii când ninge. Barele gri: fără precipitații.") });
+		info.add(new String[] { "t", Tr.t("Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.",
+				"Barele în culoarea temei: ploaie așteptată (probabilitate de 50% sau mai mult, ori cel puțin 0,1 mm); o nuanță mai deschisă: ninsoare. O linie joasă: fără precipitații.") });
 		info.add(new String[] { "t", Tr.t("The dotted line marks 50%; “now” shows the current time. On top: when it rains (from–to) and the highest chance.",
 				"Linia punctată arată 50%; „acum” arată ora curentă. Sus: când plouă (de la–până la) și probabilitatea cea mai mare.") });
 		info.add(new String[] { "s", ro.meteoalarm.android.core.Screen.srcOM() });
@@ -3730,8 +3939,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					testMode();
 				}
 			});
-			p.note(Tr.t("Shown only while the test mode is on (turned on with 7 taps on the About title). Off: the app goes back to Europe and this card goes away.",
-					"Apare doar cât timp modul de test e pornit (se pornește cu 7 atingeri pe titlul Despre). Oprit = aplicația revine la Europa, iar cardul dispare."));
+			// v2.240 (Viorel 2026-11-30): no word on how the hidden mode is turned on.
+			p.note(Tr.t("Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.",
+					"Apare doar cât timp modul de test e pornit. Oprit = aplicația revine la Europa, iar cardul dispare."));
 		}
 		// The fixed bar.
 		p.footTitle(Tr.t("System & support", "Sistem & Suport"));
@@ -4703,7 +4913,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		});
 		help.begin(Tr.t("Help", "Ajutor"), Tr.t("Close", "Închide"), s.dark);
 		// Short texts (v2.80, Viorel 2026-11-07): one or two sentences per function.
-		boolean us = shownTown().us() || Region.usPhone(this);
+		// v2.240 (Viorel 2026-11-30): the US and the EU texts only where the phone is (or in the hidden mode).
+		boolean us = Region.showUS(this), eu = Region.showEU(this);
 		if (us) {
 			help.section(Tr.t("United States", "Statele Unite"));
 			help.entry(mini("mph"), Tr.t("Imperial units", "Unități imperiale"), Tr.t("°F, mph, miles, inHg and the 12-hour clock for US towns.", "°F, mph, mile, inHg și ceasul de 12 ore pentru localitățile din SUA."));
@@ -4722,6 +4933,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Mâine și poimâine sus; dedesubt zilele 3–5 trec singure la 3 secunde până le atingi. Rândul Detalii meteo se mișcă puțin după 6 secunde. Atingerea casetei Mâine sau Poimâine îi arată bula."));
 		help.entry(mini("row"), Tr.t("The row of boxes at the bottom", "Rândul de casete de jos"), Tr.t("Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.",
 				"Soare / Lună, UV, Polen, Umiditate, Calitatea aerului, Presiune, Vânt, Vizibilitate, Busolă. Atingerea oricărei casete (și a orelor și zilelor) arată valoarea sus și explicațiile dedesubt."));
+		help.entry(mini("chart"), Tr.t("Best hours outside", "Cele mai bune ore afară"), Tr.t("In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.", "În bula graficului de precipitații: cele două ore pe lumină cu cea mai puțină ploaie și vânt și temperatura cea mai plăcută."));
 		help.entry(mini("chart"), Tr.t("Precipitation chart", "Graficul de precipitații"), Tr.t("A tap on the precipitation chart or on a 4-hour box shows each hour's chance and amount (mm), then explains the chart.",
 				"Atingerea graficului de precipitații sau a unei casete de 4 ore arată probabilitatea și cantitatea (mm) pentru fiecare oră, apoi explică graficul."));
 		help.entry(mini("swipe"), Tr.t("Left / right on the boxes", "Stânga / dreapta pe casete"), Tr.t("The rows of boxes follow the finger.", "Rândurile de casete urmează degetul."));
@@ -4760,10 +4972,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Weather map", "Hartă meteo"));
 		help.steps(mini("map"), Tr.t("Weather map", "Hartă meteo"), Tr.t("At the end of the main screen (in landscape on the sheet with the boxes): OpenStreetMap at street level round the exact place of the screen's town (GPS for the first one) or, on a parcel's screen, the parcel with its outline; the layer see-through. The map stays still; data: Open-Meteo.",
 				"La sfârșitul ecranului principal (în peisaj pe foaia cu casetele): OpenStreetMap la nivel de stradă, pe locul exact al localității ecranului (GPS pentru prima) sau, pe ecranul unei parcele, parcela cu conturul ei; stratul transparent. Harta stă pe loc; date: Open-Meteo."),
-				new android.graphics.Bitmap[] { mini("layers"), mini("chart"), mini("play") },
-				new String[] { Tr.t("Layers", "Straturi"), Tr.t("Legend", "Legenda"), Tr.t("Hours", "Orele") },
-				new String[] { Tr.t("Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.", "Nori, Temperaturi și Ploi, câte unul; atingerea celui pornit îl oprește. Ploi e gri și tăiat când nu plouă în zonă acum și nici în următoarele 2 ore."),
-						Tr.t("The layer's time and, for temperatures, the range on the map.", "Ora stratului și, la temperaturi, intervalul de pe hartă."),
+				new android.graphics.Bitmap[] { mini("layers"), mini("locate"), mini("chart"), mini("play") },
+				new String[] { Tr.t("Layers", "Straturi"), Tr.t("Your position", "Poziția ta"), Tr.t("Legend", "Legenda"), Tr.t("Hours", "Orele") },
+				new String[] { Tr.t("Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.", "Nori, Temperaturi și Ploi (Zăpadă când ninge), câte unul; atingerea celui pornit îl oprește. Ploi e gri când nu plouă în zonă acum și nici în următoarele 2 ore; o etichetă spune asta."),
+						Tr.t("The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.", "Punctul albastru e telefonul, cu cercul preciziei (și vechimea, dacă e mai veche de 10 minute). Pe localitatea găsită, harta e centrată pe el; butonul rotund o centrează pe tine sau înapoi pe localitate."),
+						Tr.t("The layer's time and the range on the map, framed on the colour bar.", "Ora stratului și intervalul de pe hartă, încadrat pe bara de culori."),
 						Tr.t("▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.", "▶ redă orele (6 dinainte și 6 de după acum) una după alta; atingerea unei ore o arată.") });
 		help.entry(mini("map"), Tr.t("The map", "Harta"), Tr.t("Towns and earthquakes: a plain light map (Esri) with the towns' names written big; parcels: OpenStreetMap with all the details and the names written big too; the weather map of the main screen: OpenStreetMap at street level, without the big names. The big names: Romania's localities only. Move it with one finger, zoom with two; it needs internet.",
 				"Localități și cutremure: o hartă simplă și luminoasă (Esri) cu numele localităților scrise mare; parcele: OpenStreetMap cu toate detaliile și numele scrise tot mare; harta meteo din ecranul principal: OpenStreetMap la nivel de stradă, fără numele mari. Numele mari: doar localitățile din România. O muți cu un deget, o mărești cu două; are nevoie de internet."));
@@ -4771,9 +4984,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("roll"), Tr.t("Warnings and earthquake", "Avertizări și cutremur"), Tr.t("One row under the town: the earthquake, then the warnings by colour. A tap shows the values (gusts, amounts, temperatures) on top, then the details.",
 				"Un rând sub localitate: cutremurul, apoi avertizările pe culori. Atingerea arată sus valorile (rafale, cantități, temperaturi), apoi detaliile.")
 				+ " " + Tr.t("In landscape each warning box takes half the row.", "În peisaj, fiecare casetă de avertizare ocupă jumătate din rând."));
-		if (!us) help.entry(mini("info"), Tr.t("Information boxes", "Casete de informare"), Tr.t("Blue INFORMATION boxes after the warnings: frost, freeze (spring and autumn), fog, freezing rain, strong wind in the next 24 hours. Worked out by the app from the forecast; not official. They also come as a notification of their own.",
+		if (eu) help.entry(mini("info"), Tr.t("Information boxes", "Casete de informare"), Tr.t("Blue INFORMATION boxes after the warnings: frost, freeze (spring and autumn), fog, freezing rain, strong wind in the next 24 hours. Worked out by the app from the forecast; not official. They also come as a notification of their own.",
 				"Casetele albastre INFORMARE, după avertizări: brumă, îngheț (primăvara și toamna), ceață, polei, vânt tare în următoarele 24 de ore. Calculate de aplicație din prognoză; nu sunt oficiale. Vin și ca notificare separată."));
-		help.entry(mini("quakebox"), Tr.t("Earthquake box", "Caseta Cutremur"), (us ? Tr.t("One box for each earthquake of the last 24 hours within 300 miles (USGS), the newest first.", "Câte o casetă pentru fiecare cutremur din ultimele 24 de ore, pe o rază de 300 de mile (USGS), cel mai nou primul.")
+		help.entry(mini("quakebox"), Tr.t("Earthquake box", "Caseta Cutremur"), (us && !eu ? Tr.t("One box for each earthquake of the last 24 hours within 300 miles (USGS), the newest first.", "Câte o casetă pentru fiecare cutremur din ultimele 24 de ore, pe o rază de 300 de mile (USGS), cel mai nou primul.")
 				: Tr.t("One box for each earthquake of the last 24 hours in your country, the newest first, and how it was likely felt (EMSC and the country's institute).", "Câte o casetă pentru fiecare cutremur din ultimele 24 de ore din țara ta, cel mai nou primul, și cum s-a simțit probabil (EMSC și institutul țării).")) + " " + Tr.t("The stripe at the left has the colour of the map zone your town is in; brown outside the zones.", "Banda din stânga are culoarea zonei de pe hartă în care e localitatea ta; maro în afara zonelor."));
 		help.entry(mini("quake"), Tr.t("“Earthquake” button", "Butonul „Cutremur”"), Tr.t("Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.",
 				"Plutește în stânga, pe rândul butonului „actualizat”: doar în ziua cu un cutremur în țara ta sau unul din altă țară resimțit probabil în localitatea ta; dispare la sfârșitul zilei. Își arată numele și tremură cât timp „actualizat” arată ora, apoi rămâne rotund. Atingerea deschide ⚙︎ › Cutremure."));
@@ -4783,13 +4996,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ " " + Tr.t("⚙︎ › Earthquakes: a tap on a quake's square or title opens it on the whole screen; in landscape the map at the left, the information at the right.", "⚙︎ › Cutremure: atingerea pătratului sau a titlului unui cutremur îl deschide pe tot ecranul; în peisaj harta în stânga, informațiile în dreapta.")
 				+ " " + Tr.t("On the whole screen: ☀ shows the brightness bar.", "Pe tot ecranul: ☀ arată bara de luminozitate.")
 				+ " " + Tr.t("The square's colour shows the magnitude: green under 3, yellow, amber, orange to red from 5.", "Culoarea pătratului arată magnitudinea: verde sub 3, galben, chihlimbar, portocaliu spre roșu de la 5.")
-				+ " " + Tr.t("In Romania, ↻ INFP asks for the official value again.", "În România, ↻ INFP cere din nou valoarea oficială.")
+				+ (eu ? " " + Tr.t("In Romania, ↻ INFP asks for the official value again.", "În România, ↻ INFP cere din nou valoarea oficială.") : "")
 				+ " " + Tr.t("The Earthquakes page opens at once with the last saved lists; ↻ turns while they update.", "Pagina Cutremure se deschide imediat cu ultimele liste salvate; ↻ se rotește cât timp se actualizează.")
-				+ " " + Tr.t("Romania, France, Italy, the Netherlands, Switzerland, Greece: the country's institute first, EMSC second.", "România, Franța, Italia, Olanda, Elveția, Grecia: întâi institutul țării, apoi EMSC.") + " " + Tr.t("In Romania, the quakes around the country also get INFP's value (from infp.ro).", "În România, și cutremurele din jurul țării primesc valoarea INFP (de pe infp.ro)."));
+				+ (eu ? " " + Tr.t("Romania, France, Italy, the Netherlands, Switzerland, Greece: the country's institute first, EMSC second.", "România, Franța, Italia, Olanda, Elveția, Grecia: întâi institutul țării, apoi EMSC.") + " " + Tr.t("In Romania, the quakes around the country also get INFP's value (from infp.ro).", "În România, și cutremurele din jurul țării primesc valoarea INFP (de pe infp.ro).") : ""));
 		help.entry(mini("quake"), Tr.t("Earthquakes", "Cutremure"), Tr.t("The switch: notifications of earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice. Under it, the page of the recent earthquakes around.",
 				"Comutatorul: notificări pentru cutremurele pe o rază de 300 km de locul tău, verificate la 10 minute, și noaptea cu ecranul stins; o magnitudine revizuită actualizează notificarea. Sub el, pagina cutremurelor recente din jur.") + " " + Tr.t("The page is of the town of the screen shown.", "Pagina e a localității ecranului afișat."));
-		if (Region.showUS(this)) help.entry(mini("tornado"), Tr.t("Tornadoes", "Tornade"), Tr.t("The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.",
+		if (us) help.entry(mini("tornado"), Tr.t("Tornadoes", "Tornade"), Tr.t("The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.",
 				"Comutatorul: notificări pentru avertizările de tornadă ale localității tale (NWS). Sub el, alertele și raportările din jur și ce faci.") + " " + Tr.t("The page is of the town of the screen shown.", "Pagina e a localității ecranului afișat."));
+		help.entry(mini("normal"), Tr.t("Morning summary", "Rezumat de dimineață"), Tr.t("Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.",
+				"Face parte din notificări: o dată dimineața (6–10) o notificare discretă cu maxima și minima de azi, ploaia, cele mai bune ore afară și, când presiunea sau temperatura se schimbă brusc, o notă biometeo (orientativă). Se poate opri din setările de notificări ale telefonului."));
 		help.entry(mini("bell"), Tr.t("Notifications", "Notificări"), Tr.t("Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.", "Ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, avertizări noi și cutremure, fiecare o singură dată.")
 				+ " " + Tr.t("Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).", "Și o versiune nouă a aplicației, dacă există (verificată zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile).")
 				+ " " + Tr.t("Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.",
@@ -4808,7 +5023,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Apa reținută acum în stratul de sol de 3–9 cm și schimbarea ei în 24 de ore; atingerea arată orele cu precipitații. Estimare Open-Meteo."));
 		help.entry(mini("grid4"), Tr.t("Farmer boxes", "Casetele fermierului"), Tr.t("After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.",
 				"După Apa în sol: STROPIT (vânt, ploaie, căldură), BILANȚ APĂ (ploaie minus evaporare, 7 zile), FURTUNI, GRADE-ZILE, 16 ZILE. Atingerea explică fiecare casetă."));
-		help.entry(mini("us"), Tr.t("Farmer boxes in the US", "Casetele fermierului în SUA"), Tr.t("For a US town also: NWS (official forecast), DROUGHT (US Drought Monitor), FIRE and HAIL (reports within 50 km).",
+		if (us) help.entry(mini("us"), Tr.t("Farmer boxes in the US", "Casetele fermierului în SUA"), Tr.t("For a US town also: NWS (official forecast), DROUGHT (US Drought Monitor), FIRE and HAIL (reports within 50 km).",
 				"Pentru o localitate din SUA în plus: NWS (prognoza oficială), SECETĂ (US Drought Monitor), INCENDIU și GRINDINĂ (rapoarte pe 50 km)."));
 		// v2.001 (Viorel): Parcels in short paragraphs, each button with its icon.
 		help.steps(mini("parcel"), Tr.t("Parcels", "Parcele"), Tr.t("⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.",
@@ -4835,7 +5050,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						Tr.t("Satellite (Esri) or the detailed map (OpenStreetMap).", "Satelit (Esri) sau harta detaliată (OpenStreetMap)."),
 						Tr.t("Grey where there are clouds; a tap on the layer that is on turns it off.", "Gri unde sunt nori; atingerea stratului pornit îl oprește."),
 						Tr.t("Colours: violet cold, green mild, red hot; the bar at the bottom frames the range seen on the map.", "Culori: violet rece, verde blând, roșu cald; bara de jos încadrează intervalul văzut pe hartă."),
-						Tr.t("In mm per hour, now and in the next 2 hours; grey and struck through when it does not rain on the map.", "În mm pe oră, acum și în următoarele 2 ore; gri și tăiat când nu plouă în zona hărții.") });
+						Tr.t("In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.", "În mm pe oră, acum și în următoarele 2 ore; gri când nu plouă în zona hărții.") });
 		help.entry(mini("parcel"), Tr.t("Bin", "Coș de gunoi"), Tr.t("A deleted parcel goes to the bin with ↺ next to the GPS button (the red dot counts them) and is kept 15 days; the round button restores it (if a saved parcel has its name: a new name or replace it).",
 				"O parcelă ștearsă trece în coșul cu ↺ de lângă butonul GPS (bulina roșie le numără) și se păstrează 15 zile; butonul rotund o restaurează (dacă o parcelă salvată are același nume: nume nou sau înlocuire)."));
 		help.entry(mini("bubble"), Tr.t("Info bubbles", "Bulele de informații"), Tr.t("A frosted-glass window in the middle of the screen (the screen stays sharp); it closes with X or a tap outside it. Under the title, the place; ▲ and ▼ scroll; the source is at the bottom.",
@@ -4865,8 +5080,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("sensor"), Tr.t("Automatic theme (phone sensor)", "Temă automată (senzor telefon)"), Tr.t("Light theme in the light, dark in the dark (needs a light sensor).", "Tema luminoasă la lumină, cea întunecată pe întuneric (are nevoie de senzor de lumină)."));
 		help.entry(mini("bright"), Tr.t("Brightness", "Luminozitate"), Tr.t("Shows the brightness bar on the left; a tap on ☀ at its end gives the screen back to the automatic brightness (☀ turns yellow, a notice confirms it).", "Arată bara de luminozitate din stânga; atingerea ☀ de la capătul ei redă luminozitatea automată (☀ devine galben, un mesaj o confirmă)."));
 		help.entry(mini("edge"), Tr.t("Left edge", "Marginea din stânga"), Tr.t("Slide up or down: brightness.", "Glisează sus-jos: luminozitatea."));
-		help.entry(mini("lang-" + s.T.lang), Tr.t("Display language", "Limbă afișaj"), Tr.t("Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's. In the US only English and Spanish.",
-				"Butoane în ⚙︎, câte 2 pe rând: engleza și limba țării; Alte limbi: celelalte limbi ale țării, marile limbi din UE, româna și limba telefonului. În SUA doar engleza și spaniola."));
+		help.entry(mini("lang-" + s.T.lang), Tr.t("Display language", "Limbă afișaj"), (eu ? Tr.t("Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.",
+				"Butoane în ⚙︎, câte 2 pe rând: engleza și limba țării; Alte limbi: celelalte limbi ale țării, marile limbi din UE, româna și limba telefonului.") + (us ? " " : "") : "")
+				+ (us ? Tr.t("In the US only English and Spanish.", "În SUA doar engleza și spaniola.") : ""));
 		help.entry(mini("degf"), Tr.t("Temperature and clock", "Temperatură și ceas"), Tr.t("°C or °F, 12 h or 24 h: a tap on the choice.", "°C sau °F, 12 h sau 24 h: atingi alegerea."));
 		help.entry(mini("sleep"), Tr.t("Night clock", "Ceasul de noapte"), Tr.t("A big dim clock while the phone charges at night.", "Un ceas mare și estompat când telefonul se încarcă noaptea."));
 		help.entry(mini("night"), Tr.t("Night clock", "Ceas noapte"), Tr.t("Turns the night clock on or off.", "Pornește sau oprește ceasul de noapte."));
@@ -4880,6 +5096,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Trei linii colorate pentru codurile de avertizare, pe toate widget-urile. Fără coduri: o linie albastră cu prima informare încă valabilă (ex. Brumă)."));
 		help.entry(mini("gear"), Tr.t("Widget settings", "Setările widget-ului"), Tr.t("Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).",
 				"Ține apăsat pe widget › Setări sau ⚙︎ › Widget-uri: localitatea, fundalul, culorile (după vreme, ale telefonului, tema aplicației sau închis)."));
+		help.entry(mini("widget"), Tr.t("Weather decoration", "Decor după vreme"), Tr.t("On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.",
+				"Pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului."));
+		help.entry(mini("tap"), Tr.t("Tap on the widget", "Atingerea widget-ului"), Tr.t("In the widget's settings: opens the app, updates the weather or opens the compass.", "În setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola."));
 		help.entry(mini("auto"), Tr.t("Refreshing by itself", "Reîmprospătare automată"), Tr.t("Every 15 minutes with the screen on, 30 with it off; MET Norway when Open-Meteo is busy.",
 				"La 15 minute cu ecranul aprins, la 30 cu el stins; MET Norway când Open-Meteo e ocupat."));
 		help.section(Tr.t("Settings & System", "Setări & Sistem"));
@@ -4902,12 +5121,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp."));
 		help.entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its data and what's new.", "Despre aplicație, datele ei și ce e nou."));
 		help.section(Tr.t("Updates", "Actualizări"));
-		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found; Download opens the new version in the browser and you install it from the downloaded file.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă; Descarcă deschide versiunea nouă în browser, iar tu o instalezi din fișierul descărcat."));
+		help.entry(mini("check"), Tr.t("Before you start", "Înainte să începi"), Tr.t("At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.",
+				"La prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând."));
+		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată."));
 		help.entry(mini("shield"), Tr.t("Samsung: Auto Blocker", "Samsung: Auto Blocker"), Updater.autoBlocker());
-		help.entry(mini("check"), Tr.t("Before an update", "Înainte de actualizare"), Tr.t("The app first checks that it may install updates (else it opens that setting). On Samsung it reminds you to turn off Auto Blocker; Settings opens its page.",
-				"Aplicația verifică întâi dacă are voie să instaleze actualizări (altfel deschide setarea). Pe Samsung amintește să oprești Auto Blocker; Setări îi deschide pagina."));
-		help.entry(mini("retry"), Tr.t("When the download fails", "Când descărcarea nu merge"), Tr.t("The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive, and downloads from the first that answers. A version already downloaded is installed at once.",
-				"Aplicația verifică întâi internetul, apoi caută pe GitHub, pe un server secundar GitHub și pe Google Drive și descarcă de la primul care răspunde. O versiune deja descărcată se instalează direct."));
+		// v2.240 (inventar §13): the app installs nothing itself since v5.31; the text said otherwise.
+		help.entry(mini("check"), Tr.t("Before an update", "Înainte de actualizare"), Tr.t("The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.",
+				"Aplicația verifică fișierul descărcat: aceeași aplicație, versiune mai nouă, aceeași semnătură; altfel îl șterge. Pe Samsung amintește să oprești Auto Blocker; Securitate îi deschide pagina."));
+		help.entry(mini("retry"), Tr.t("When the download fails", "Când descărcarea nu merge"), Tr.t("The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.",
+				"Aplicația verifică întâi internetul, apoi caută pe GitHub, pe un server secundar GitHub și pe Google Drive. Dacă descărcarea eșuează: Încearcă din nou sau Browser."));
 		help.show();
 	}
 

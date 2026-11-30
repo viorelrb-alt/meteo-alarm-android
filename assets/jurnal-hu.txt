@@ -1,6 +1,7 @@
-Jelenlegi verzió: v.2.231 · 25.11.2026
+Jelenlegi verzió: v.2.240 · 30.11.2026
 BEÁLLÍTÁSOK
 - A Beállítások ablak: a ⚙︎ szakaszokban nyitja a beállításokat; egy kapcsoló azonnal be- vagy kikapcsol egy funkciót. X-szel vagy kívülre koppintva zárul. Fekvőben balra nyílik 2 oszlopban, a címe egy sorban: húzd a jobb szélén lévő sávot balra egy oszlophoz, jobbra kettőhöz; az X melletti gomb visszahozza a 2 oszlopot. A Megjelenítés az utolsó. A Rendszer & Támogatás 3 másodpercig mutatja a neveket, aztán csak a gombokat; telefonon fekvőben alul lebegő doboz, amely ⋯-vé csukódik (a fogantyúja szélesíti), tableten egy sor.
+- Mielőtt elkezded: az első indításkor és frissítés után, amíg valami hiányzik: Helymeghatározás, Értesítések és Futás a háttérben egy oldalon, mindegyik Engedélyezés gombbal; az Összes engedélyezése egymás után kéri őket.
 - Útmutató: a Riasztások kártyán: rövid útmutató arról, mit mutat a képernyők egyes része. Hamarosan (egyelőre szürke).
 - Exportálás / Importálás: kapcsolók a fájl tartalmához (a növények és termesztési adatok, parcella-értesítések, parcellakuka, értesítések, térkép, widgetek, földrengés-előzmények, napló is); Exportálásnál és Importálásnál a települések és parcellák egyenként jelölhetők; az Aa gomb a szöveg méretét állítja.
 - Földrengések oldal: azonnal megnyílik a telefonon utoljára mentett listákkal, és a háttérben frissíti őket.
@@ -12,22 +13,28 @@ BEÁLLÍTÁSOK
 - Témák: 6 téma saját háttérrel, kártyákkal és színnel (Grafit, Bazsarózsa, Méz, Erdő, Óceán, Levendula), mind világos és sötét; a ⚙︎ › Téma pöttyei a téma színét viselik.
 WIDGETEK
 - Az alkalmazás témája: tartsd lenyomva a widgetet › Beállítások, vagy ⚙︎ › Widgetek: település, háttér, színek (időjárás szerint, a telefoné, az alkalmazás témája vagy sötét).
+- Díszítés az időjárás szerint: A widget hátterén az aktuális időjárás szerint: hó a szélén, jégcsapok, köd, dér, eső, vihar, szél, hőség vagy nap. Mozdulatlan, minden frissítéskor újrarajzolva; kapcsoló a widget beállításaiban.
+- Koppintás a widgetre: A widget beállításaiban: megnyitja az alkalmazást, frissíti az időjárást vagy megnyitja az iránytűt.
 ÉRTESÍTÉSEK
 - Földrengések: 10 percenként ellenőrizve, éjjel kikapcsolt képernyővel is; a felülvizsgált magnitúdó frissíti az értesítést, és arra koppintva megnyílik a térkép.
+- Reggeli összefoglaló: reggelente egyszer (6–10) csendes értesítés a nap legmagasabb és legalacsonyabb hőmérsékletével, esővel, a szabadban töltendő legjobb órákkal és, ha a légnyomás vagy a hőmérséklet gyorsan változik, egy biometeo megjegyzéssel (csak tájékoztató jellegű). A telefon értesítési beállításaiban elnémítható.
 - Saját csatornák: az időjárási figyelmeztetések, eső és hó, földrengések, parcellák és frissítések mind saját csatornát kapnak a telefon beállításaiban; egyet kikapcsolhatsz, a többit megtartva.
 - Új verzió: bekapcsolt értesítésekkel az app frissítés után 2 hétig naponta, utána 7 naponta megnézi a GitHubot, és az Android-értesítésekben jelzi az új verziót; koppintásra megnyílik a Frissítések keresése.
 FŐKÉPERNYŐ
+- A legjobb órák a szabadban: A csapadékdiagram buborékjában: az a két nappali óra, amikor a legkevesebb az eső és a szél, és a legenyhébb a hőmérséklet.
 - Alsó gombok: a nevük a képernyő megnyitásakor 3 másodpercig alattuk látszik, utána csak a gombok; húzd fel a kapszulát, hogy újra lásd őket. A bekapcsolt gomb benyomottnak látszik, gyűrűvel.
+- Biometeo: a légnyomás dobozában megjegyzés, ha a nyomás gyorsan változik (3 hPa vagy több), vagy holnap 8°-kal hidegebb vagy melegebb lesz; csak tájékoztató.
 - Fényerő: megmutatja a fényerősávot bal oldalt; a végén lévő ☀ megérintése visszaadja a képernyőnek az automatikus fényerőt (a ☀ sárga lesz, egy üzenet megerősíti).
 - Földrengés adatai: a Földrengés mezőre koppintva a főképernyőn nyílik meg: a térkép, alatta az érezhetőségi zónák és az érték története; a színes négyzet vagy a térkép teljes képernyőn nyitja meg, mint egy rengést a ⚙︎ › Földrengések menüből. Romániában, Franciaországban, Olaszországban, Hollandiában, Svájcban és Görögországban a hivatalos értékek először az ország intézetétől jönnek (INFP, BCSF, INGV, KNMI, SED, NOA), utána az EMSC-től. Romániában az ország körüli földrengések is megkapják az INFP értékét (az infp.ro-ról).
 - Főképernyők: fülek a név alatt (fekvőben lent): a település és parcellánként egy; egy koppintás vagy oldalra húzás képernyőt vált, a + új parcella mezőjét nyitja meg. Ha nem fér ki mind, a sor 3 másodpercenként eggyel továbblép; egy ujj rajta egy időre megállítja.
 - Gombnevek: a koppintás után a képernyőn maradó kerek gomb kb. 1,5 másodpercig kis buborékban mutatja a nevét.
-- Időjárási térkép: a főképernyő végén (fekvőben a dobozos lapon): OpenStreetMap utcaszinten a képernyő településének pontos helye körül (az elsőnél GPS) vagy egy parcella képernyőjén a parcella a körvonalával; a réteg áttetsző. A térkép áll; adatok: Open-Meteo. Felhők, Hőmérséklet és Eső, egyszerre egy; a bekapcsoltra koppintva kikapcsol. Az Eső szürke és áthúzott, ha a közelben nem esik most és a következő 2 órában sem. A ▶ egymás után lejátssza az órákat (6 a mostani előtt és 6 utána); egy órára koppintva megmutatja.
+- Időjárási térkép: a főképernyő végén (fekvőben a dobozos lapon): OpenStreetMap utcaszinten a képernyő településének pontos helye körül (az elsőnél GPS) vagy egy parcella képernyőjén a parcella a körvonalával; a réteg áttetsző. A térkép áll; adatok: Open-Meteo. Felhők, Hőmérsékletek és Eső (Hó, ha havazik), egyszerre egy; a bekapcsoltra koppintva kikapcsol. Az Eső szürke, ha a közelben most és a következő 2 órában sem esik; egy címke jelzi. A kék pont a telefon, a pontossága körével (és a korával, ha 10 percnél régebbi). A meghatározott településnél a térkép rá van középre igazítva; a kerek gomb rád vagy vissza a településre igazítja. A A réteg időpontja és a térképen látható tartomány, keretben a színsávon. ▶ egymás után lejátssza az órákat (6 a mostani előtt és 6 utána); egy órára koppintva megmutatja.
 - Települések gomb: a házas ikonú kerek gomb (állóban a név jobb oldalán, fekvőben a felső sávon, a sarka előtt) megnyitja a települések listáját.
 - Több település: a lista minden településének saját főképernyője van; balra vagy jobbra lapozva a mostani időjáráson a következőre lépsz, a lista sorrendjében.
 - „Frissítve” gomb: az oldal fölött lebeg, jobbra: állóban a figyelmeztetések alatt (nélkülük a települések sora alatt), fekvőben az óra alatt. Frissítés közben a nyila forog, kis körként is; aztán 4 másodpercig az idő látszik, majd ⟳-vé csukódik. Koppintás frissít.
 - „Földrengés” gomb: Bal oldalon lebeg, a „Frissítve” gomb sorában: csak azon a napon, amikor földrengés volt az országodban, vagy egy másik ország rengését valószínűleg érezni lehetett a településeden; a nap végén eltűnik. Mutatja a nevét és remeg, amíg a „Frissítve” az időt mutatja, aztán kerek marad. Egy érintés megnyitja: ⚙︎ › Földrengések.
 FRISSÍTÉSEK
+- Frissítések keresése, vagy a ⚙︎ tetején lévő doboz, ha új verziót talált. Letöltés: a telefon a Letöltések mappába tölti, az alkalmazás pedig ellenőrzi; a Telepítés megnyitja a Letöltéseket, ahol a fájlra koppintasz. Verzió kihagyása: többé nem jelzi. Az alkalmazás ellenőrzi a letöltött fájlt: ez az alkalmazás, újabb verzió, ugyanaz az aláírás; különben törli. Samsungon emlékeztet az Auto Blocker kikapcsolására; a Biztonság megnyitja az oldalát.
 - Új verzió doboz: rövid doboz a ⚙︎ tetején, ha van új verzió; koppintásra indul a letöltés.
 PARCELLÁK
 - A parcella koordinátái: a szerkesztő oldalon minden pont GPS-koordinátája beírható, alatta a műholdas nézet mutatja a parcellát.

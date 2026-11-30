@@ -1,10 +1,13 @@
-Pašreizējā versija: v.2.231 · 25.11.2026
+Pašreizējā versija: v.2.240 · 30.11.2026
 ATJAUNINĀJUMI
 - Lodziņš Jauna versija: īss lodziņš ⚙︎ augšā, kad ir jauna versija; pieskāriens tam sāk lejupielādi.
+- Pārbaudīt atjauninājumus vai lodziņš ⚙︎ augšā, kad atrasta jauna versija. Lejupielādēt: tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda; Instalēt atver Lejupielādes, kur pieskaraties failam. Izlaist šo versiju: par to vairs neziņo. Lietotne pārbauda lejupielādēto failu: šī lietotne, jaunāka versija, tas pats paraksts; citādi to izdzēš. Samsung tālrunī atgādina izslēgt Auto Blocker; Drošība atver tā lapu.
 GALVENAIS EKRĀNS
 - Apakšējās pogas: to nosaukumi, atverot ekrānu, 3 sekundes redzami zem tām, pēc tam tikai pogas; pavelciet kapsulu uz augšu, lai tos redzētu atkal. Ieslēgtā poga izskatās nospiesta, ar gredzenu.
+- Biometeo: spiediena lodziņā piezīme, kad spiediens strauji mainās (3 hPa vai vairāk) vai rīt būs par 8° aukstāks vai siltāks; tikai orientējoši.
 - Galvenie ekrāni: cilnes zem nosaukuma (horizontāli apakšā): apdzīvotā vieta un pa vienai katram laukam; pieskāriens vai vilkšana uz sāniem maina ekrānu, + atver jauna lauka lodziņu. Kad visi neietilpst, rinda ik pēc 3 sekundēm pavirzās par vienu; pirksts uz tās to uz brīdi aptur.
-- Laikapstākļu karte: galvenā ekrāna beigās (ainavā uz lapas ar lodziņiem): OpenStreetMap ielu līmenī ap ekrāna vietas precīzo atrašanās vietu (pirmajai GPS) vai lauka ekrānā lauks ar kontūru; slānis caurspīdīgs. Karte stāv uz vietas; dati: Open-Meteo. Mākoņi, Temperatūras un Lietus, pa vienam; pieskāriens ieslēgtajam to izslēdz. Lietus ir pelēks un pārsvītrots, kad tuvumā nelīst tagad un arī nākamajās 2 stundās. ▶ atskaņo stundas (6 pirms un 6 pēc tagad) pa vienai; pieskāriens stundai to parāda.
+- Labākās stundas ārā: nokrišņu diagrammas burbulī: divas dienasgaismas stundas ar vismazāko lietu un vēju un maigāko temperatūru.
+- Laikapstākļu karte: galvenā ekrāna beigās (ainavā uz lapas ar lodziņiem): OpenStreetMap ielu līmenī ap ekrāna vietas precīzo atrašanās vietu (pirmajai GPS) vai lauka ekrānā lauks ar kontūru; slānis caurspīdīgs. Karte stāv uz vietas; dati: Open-Meteo. Mākoņi, Temperatūras un Lietus (Sniegs, kad snieg), pa vienam; pieskāriens ieslēgtajam to izslēdz. Lietus ir pelēks, kad tuvumā nelīst ne tagad, ne nākamās 2 stundas; to saka uzraksts. Zilais punkts ir tālrunis ar tā precizitātes apli (un vecumu, ja tas ir vecāks par 10 minūtēm). Noteiktajai apdzīvotajai vietai karte ir centrēta uz to; apaļā poga to centrē uz jums vai atpakaļ uz vietu. Slāņa laiks un diapazons kartē, ierāmēts uz krāsu joslas. ▶ atskaņo stundas (6 pirms un 6 pēc tagad) pa vienai; pieskāriens stundai to parāda.
 - Poga Vietas: apaļā poga ar māju ikonu (portretā pa labi no nosaukuma, ainavā augšējā joslā pirms tās stūra) atver vietu sarakstu.
 - Poga “atjaunināts”: peld virs lapas labajā pusē: portretā zem brīdinājumiem (bez tiem zem vietu rindas), ainavā zem pulksteņa. Atjaunināšanas laikā bulta griežas, arī kā mazs aplis; pēc tam 4 sekundes redzams laiks un tā sakļaujas par ⟳. Pieskāriens atjaunina.
 - Poga “Zemestrīce”: Peld kreisajā pusē, pogas “atjaunināts” rindā: tikai dienā, kad tavā valstī bija zemestrīce vai citas valsts zemestrīce, visticamāk, bija jūtama tavā apdzīvotajā vietā; dienas beigās pazūd. Tā rāda savu nosaukumu un trīc, kamēr “atjaunināts” rāda laiku, pēc tam paliek apaļa. Pieskāriens atver ⚙︎ › Zemestrīces.
@@ -21,6 +24,7 @@ IESTATĪJUMI
 - Motīvi: 6 motīvi ar savu fonu, kartītēm un krāsu (Grafīts, Peonija, Medus, Mežs, Okeāns, Lavanda), katrs gaišs un tumšs; punktiem ⚙︎ › Motīvs ir motīva krāsa.
 - Palīdzība: garie teksti ir sadalīti daļās ar savām ikonām vai rāda 2 rindas un Rādīt visu ▾; ainavā 2 kolonnās, un pieskāriens sadaļas pogai divreiz liek mirgot tās kontūrai.
 - Papildu funkcijas: kartīte zem Vietām: Lauksaimnieka režīms un Zemestrīču lapa.
+- Pirms sākat: pirmajā palaišanā un pēc atjauninājuma, kamēr kaut kā trūkst: Atrašanās vieta, Paziņojumi un Darbība fonā vienā lapā, katram poga Atļaut; Atļaut visu tos prasa vienu pēc otra.
 - Vietas: ⚙︎ pirmā kartīte (lauksaimnieka režīmā: Vietas & Lauki, ar laukiem tajā). Viena rinda ar parādīto vietu; ▾ atver citas vietas ar galveno ekrānu. Zvaigznes noņemšana izdzēš vietu un tās ekrānu (kamēr paliek 2 vai vairāk; pēdējā ir pelēka un paliek). Rinda Vietas virs tās atver sarakstu; tā kartē Novads ▾ meklē vienā novadā.
 - Žurnāls: izmērs, rindas un kļūdas kartītē; Skatīt žurnālu atver rindas (Visas, Kļūdas, Šodien, Vakar; ilgs pieskāriens nokopē rindu); Kopīgot un Saglabāt ekrāna apakšā. Novērstās kļūdas ir žurnāla beigās un netiek skaitītas; tīkla problēmas ir brīdinājumi.
 LAUKI
@@ -36,8 +40,11 @@ LAUKI
 - Vēsture un prognoze: velciet rādītāju uz pagājušu dienu; tās vērtības parādās lodziņā zem grafika, un pēc 10 s tas atgriežas uz šodienu.
 LOGRĪKI
 - Lietotnes tēma: turi logrīku › Iestatījumi, vai ⚙︎ › Logrīki: vieta, fons, krāsas (pēc laikapstākļiem, tālruņa, lietotnes tēma vai tumšas).
+- Pieskāriens logrīkam: logrīka iestatījumos: atver lietotni, atsvaidzina laikapstākļus vai atver kompasu.
+- Rotājums pēc laikapstākļiem: logrīka fonā pēc pašreizējiem laikapstākļiem: sniegs malā, lāstekas, migla, sarma, lietus, negaiss, vējš, karstums vai saule. Nekustīgs, tiek zīmēts katrā atsvaidzināšanā; slēdzis logrīka iestatījumos.
 PAZIŅOJUMI
 - Jauna versija: ar ieslēgtiem paziņojumiem lietotne pārbauda GitHub katru dienu 2 nedēļas pēc atjaunināšanas, tad reizi 7 dienās, un paziņo par jaunu versiju Android paziņojumos; pieskāriens atver Pārbaudīt atjauninājumus.
+- Rīta kopsavilkums: reizi rītā (6–10) kluss paziņojums ar dienas augstāko un zemāko temperatūru, lietu, labākajām stundām ārā un, ja spiediens vai temperatūra strauji mainās, biometeo piezīmi (tikai orientējoši). To var izslēgt tālruņa paziņojumu iestatījumos.
 - Savi kanāli: laikapstākļu brīdinājumiem, lietum un sniegam, zemestrīcēm, laukiem un atjauninājumiem katram ir savs kanāls tālruņa iestatījumos; varat izslēgt vienu un paturēt pārējos.
 - Zemestrīces: pārbaudītas ik pēc 10 minūtēm, arī naktī ar izslēgtu ekrānu; precizēta magnitūda atjaunina paziņojumu, un pieskāriens tam atver karti.
 VIETAS

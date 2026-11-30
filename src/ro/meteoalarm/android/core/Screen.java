@@ -567,7 +567,7 @@ public final class Screen {
 				st.area[1] += dy;
 				keepIn(st.area, top, bot);
 			}
-		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine })
+		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine, wxMe })
 			if (a[2] > 0) a[1] += dy;
 		for (int j = 0; j < parts; j++) partArea[j][1] += dy;
 		keepIn(nowArea, top, bot);
@@ -727,6 +727,31 @@ public final class Screen {
 	public int wxNow = -1, wxFrame = -1;
 	public boolean wxPlaying;
 	public final float[] wxPlay = new float[4], wxLine = new float[4];
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §4): the phone's real position is known (the map shows
+	 * its dot), the map is centred on it, the round "on me" button's place; WX_ME_KEY changes when
+	 * the dot moves (the map is made again).
+	 */
+	public boolean wxMeKnown, wxOnMe;
+	public String wxMeKey = "";
+	public final float[] wxMe = new float[4];
+
+	/**
+	 * v2.240 (Viorel 2026-11-30, inventar §3): snow rather than rain: most of the wet hours from
+	 * now to +2 h are snow (none wet then: most of the 12 hours').
+	 */
+	public boolean wxSnow() {
+		if (w == null || w.wet.length == 0) return false;
+		int sn = 0, rn = 0;
+		for (int k = 0; k < Math.min(3, w.wet.length); k++)
+			if (w.wet[k]) { if (w.snowy[k]) sn++; else rn++; }
+		return sn + rn > 0 ? sn > rn : w.snowMaj;
+	}
+
+	/** v2.240: the name of the map's third layer: Snow when it snows, else Rain. */
+	public String wxRainName() {
+		return wxSnow() ? Tr.t("Snow", "Zăpadă") : Tr.t("Rain", "Ploi");
+	}
 
 	/** The map's card (the picture with its legend, made by the app) and the Clouds / Temperatures / Rain buttons over it. */
 	private float drawWxMap(float x, float y, float wd) {
@@ -740,30 +765,68 @@ public final class Screen {
 			String wait = Tr.t("Loading the map…", "Se încarcă harta…");
 			ctext(false, 24, y + h / 2 - 14, x + wd / 2, wait, c.dim);
 		}
-		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), Tr.t("Rain", "Ploi") };
-		float cp = 28, chH = 84, pad = 7, gx = 28;
+		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
+		// v2.240 (Viorel, propunerea 03 / inventar §16.2): each button with its icon; Rain is no
+		// longer struck through: grey, with a small label under the bar that says why.
+		float cp = 28, chH = 84, pad = 7, gx = 22, isz = 34, igap = 8;
 		float[] ws = new float[3];
 		float tot = 2 * pad;
 		for (int k = 0; k < 3; k++) {
-			ws[k] = g.width(true, cp, nm[k]) + 2 * gx;
+			ws[k] = g.width(true, cp, nm[k]) + 2 * gx + isz + igap;
 			tot += ws[k];
 		}
 		float k0 = Math.min(1, (wd - 32) / tot);
 		float px = x + 16, py = y + 16;
+		int barBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
 		g.roundRect(px, py, tot * k0, chH, chH / 2, edge());
-		g.roundRect(px + 1.5f, py + 1.5f, tot * k0 - 3, chH - 3, chH / 2 - 1.5f, dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f));
+		g.roundRect(px + 1.5f, py + 1.5f, tot * k0 - 3, chH - 3, chH / 2 - 1.5f, barBg);
 		float cx = px + pad * k0;
+		boolean snowL = wxSnow();
 		for (int k = 0; k < 3; k++) {
 			float bw = ws[k] * k0;
 			boolean on = wxLayer == k + 1, off = k == 2 && !wxRain && !on;
 			if (on) g.roundRect(cx, py + pad, bw, chH - 2 * pad, (chH - 2 * pad) / 2, c.accent);
 			int col = on ? onAccent() : off ? c.dim : c.ink;
-			float tp = fit(true, cp, bw - 12, nm[k]), tw = g.width(true, tp, nm[k]);
-			ltext(true, tp, py + chH / 2 - tp * 0.56f, cx + (bw - tw) / 2, nm[k], col);
-			// Rain with no rain near: struck through (it turns on by itself when rain comes).
-			if (off) g.poly(new float[] { cx + (bw - tw) / 2 - 3, py + chH / 2 + 3, cx + (bw + tw) / 2 + 3, py + chH / 2 - 6, cx + (bw + tw) / 2 + 3, py + chH / 2 - 3, cx + (bw - tw) / 2 - 3, py + chH / 2 + 6 }, c.dim);
+			float is = isz * k0, tp = fit(true, cp, bw - 12 - is - igap * k0, nm[k]), tw = g.width(true, tp, nm[k]);
+			float ix = cx + (bw - (is + igap * k0 + tw)) / 2, iy = py + (chH - is) / 2;
+			if (k == 1) {
+				// a thermometer: stem and bulb
+				float sx = ix + is / 2;
+				g.roundRect(sx - is * 0.13f, iy + is * 0.04f, is * 0.26f, is * 0.66f, is * 0.13f, col);
+				g.roundRect(sx - is * 0.24f, iy + is * 0.52f, is * 0.48f, is * 0.48f, is * 0.24f, col);
+			} else g.icon("icons/" + (k == 0 ? "cloudy" : snowL ? "snow" : "rain") + ".png", ix, iy, is, is, col);
+			ltext(true, tp, py + chH / 2 - tp * 0.56f, ix + is + igap * k0, nm[k], col);
 			wxChip[k][0] = cx * hs; wxChip[k][1] = py * hs; wxChip[k][2] = bw * hs; wxChip[k][3] = chH * hs;
 			cx += bw;
+		}
+		// v2.240: why Rain / Snow cannot be turned on, in a small label under the bar.
+		if (!wxRain && wxLayer != 3 && wxPicW > 0) {
+			String why = snowL ? Tr.t("Snow: not snowing nearby", "Zăpadă: nu ninge în zonă") : Tr.t("Rain: not raining nearby", "Ploi: nu plouă în zonă");
+			float lt = 22, lh = 44, lw = Math.min(g.width(false, lt, why) + 32, wd - 32 - 84 - 30);
+			lt = fit(false, lt, lw - 32, why);
+			float ly = py + chH + 14 + (84 - lh) / 2;
+			g.roundRect(px, ly, lw, lh, lh / 2, edge());
+			g.roundRect(px + 1.5f, ly + 1.5f, lw - 3, lh - 3, lh / 2 - 1.5f, barBg);
+			ltext(false, lt, ly + lh / 2 - lt * 0.56f, px + 16, why, c.ink);
+		}
+		// v2.240 (inventar §4): the round "on me" button at the right, under the layer buttons, only
+		// when the phone's position is known; filled when the map is centred on the phone.
+		wxMe[2] = 0;
+		if (wxMeKnown && wxPicW > 0) {
+			float d = chH, bx = x + wd - 16 - d, by = py + chH + 14;
+			g.roundRect(bx, by, d, d, d / 2, edge());
+			g.roundRect(bx + 1.5f, by + 1.5f, d - 3, d - 3, d / 2 - 1.5f, wxOnMe ? c.accent : dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f));
+			int ic = wxOnMe ? onAccent() : c.ink, bg = wxOnMe ? c.accent : dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
+			float cx2 = bx + d / 2, cy2 = by + d / 2, r1 = 17, r2 = 12.5f;
+			// a target: ring, dot and four short lines
+			g.roundRect(cx2 - r1, cy2 - r1, 2 * r1, 2 * r1, r1, ic);
+			g.roundRect(cx2 - r2, cy2 - r2, 2 * r2, 2 * r2, r2, bg);
+			g.roundRect(cx2 - 6, cy2 - 6, 12, 12, 6, ic);
+			g.rect(cx2 - 2, cy2 - r1 - 9, 4, 11, ic);
+			g.rect(cx2 - 2, cy2 + r1 - 2, 4, 11, ic);
+			g.rect(cx2 - r1 - 9, cy2 - 2, 11, 4, ic);
+			g.rect(cx2 + r1 - 2, cy2 - 2, 11, 4, ic);
+			wxMe[0] = bx * hs; wxMe[1] = by * hs; wxMe[2] = d * hs; wxMe[3] = d * hs;
 		}
 		if (wxLayer > 0 && wxHours != null && wxHours.length > 1) return drawWxHours(x, y + h + 16, wd);
 		return y + h;
@@ -822,6 +885,11 @@ public final class Screen {
 	/** v2.180: the map's play button is under X, Y. */
 	public boolean wxPlayAt(float x, float y) {
 		return wxPlay[2] > 0 && x >= wxPlay[0] - 8 && x <= wxPlay[0] + wxPlay[2] + 8 && y >= wxPlay[1] - 8 && y <= wxPlay[1] + wxPlay[3] + 8;
+	}
+
+	/** v2.240: the map's "on me" button is under X, Y. */
+	public boolean wxMeAt(float x, float y) {
+		return wxOn && wxMe[2] > 0 && x >= wxMe[0] - 8 && x <= wxMe[0] + wxMe[2] + 8 && y >= wxMe[1] - 8 && y <= wxMe[1] + wxMe[3] + 8;
 	}
 
 	/** v2.170: the map's button under X, Y: 0 clouds, 1 temperatures, 2 rain; -1 none. */
@@ -1942,7 +2010,7 @@ public final class Screen {
 			ctext(true, pp, rt, rx, pc, p >= Weather.RAIN_PROBABILITY ? c.ink : c.dim);
 			float by = rt + pp + 16, bl = bx + half + 14, bwid = half - 28;
 			g.roundRect(bl, by, bwid, 12, 6, c.dry);
-			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? c.snow : c.rain);
+			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? snowBar() : rainBar());
 			ctext(false, fit(false, 28, half - 14, amt), by + 24, rx, amt, c.ink);
 		} else {
 			// Low and wide (landscape): icon beside temperature; chance beside bar and mm.
@@ -1957,7 +2025,7 @@ public final class Screen {
 			float ml = rl + pw + 12, mw = rw - pw - 12, mc = ml + mw / 2;
 			float mt = y + hd + (room - (12 + 10 + 28)) / 2;
 			g.roundRect(ml, mt, mw, 12, 6, c.dry);
-			if (p > 0) g.roundRect(ml, mt, Math.max(12, mw * p / 100), 12, 6, kind == 3 ? c.snow : c.rain);
+			if (p > 0) g.roundRect(ml, mt, Math.max(12, mw * p / 100), 12, 6, kind == 3 ? snowBar() : rainBar());
 			ctext(false, fit(false, 28, mw, amt), mt + 22, mc, amt, c.ink);
 		}
 	}
@@ -2133,7 +2201,7 @@ public final class Screen {
 			ctext(true, fit(true, pp, bw - 16, pc), top, cx, pc, p >= Weather.RAIN_PROBABILITY ? c.ink : c.dim);
 			float by = top + pp + 8, bl = bx + 14, bwid = bw - 28;
 			g.roundRect(bl, by, bwid, 12, 6, c.dry);
-			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? c.snow : c.rain);
+			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? snowBar() : rainBar());
 			double a = mmAt(k);
 			String amt = a >= 0.05 ? mm(a) : "0 " + (unitF ? "in" : "mm");
 			ctext(false, fit(false, 24, bw - 12, amt), by + 22, cx, amt, c.ink);
@@ -3905,10 +3973,21 @@ public final class Screen {
 		}
 	}
 
-	/** Design audit (2026-11-23): the bars of the dry hours at least 3:1 on the page (they were 1.4–2.3). */
-	private int dryBar() {
-		return Theme.atLeast(c.dry, c.page, c.ink, 3.0);
+	/** v2.240 (Viorel 2026-11-30): ploaia în culoarea temei, ninsoarea o nuanță din aceeași familie (Theme). */
+	private int rainBar() {
+		return theme != null ? c.rain : Theme.rainBar(dark);
 	}
+
+	private int snowBar() {
+		return theme != null ? c.snow : Theme.snowBar(dark);
+	}
+
+	/** v2.240: „fără precipitații” e o linie joasă în dim, nu o bară (barele rămân doar pentru ploaie și ninsoare). */
+	private int dryLine() {
+		return Theme.atLeast(c.dim, c.card, c.ink, 3.0);
+	}
+
+	private static final float DRY_H = 4;
 
 	/** Design audit: a chip's label in STRONG's shade, at least 4.5:1 on the chip CHIP. */
 	private int chipInk(int strong, int chip) {
@@ -3916,10 +3995,11 @@ public final class Screen {
 	}
 
 	private void drawLegend(float x, float y) {
-		int[] cs = { c.snow, c.rain, dryBar() };
+		int[] cs = { snowBar(), rainBar(), dryLine() };
 		String[] ls = { T.legSnow, T.legRain, T.legDry };
 		for (int k = 0; k < 3; k++) {
-			g.rect(x, y, 16, 16, cs[k]);
+			if (k == 2) g.rect(x, y + 6, 16, DRY_H, cs[k]); // v2.240: liniuță, ca linia joasă din grafic
+			else g.rect(x, y, 16, 16, cs[k]);
 			ltext(false, 20, y - 2, x + 23, ls[k], c.dim);
 			x += 23 + g.width(false, 20, ls[k]) + 22;
 		}
@@ -3993,15 +4073,15 @@ public final class Screen {
 		float ty = ct + ch - Weather.RAIN_PROBABILITY * ch / 100;
 		for (float d = cl; d < cl + cw2; d += 10) g.rect(d, ty, 5, 2, c.dim);
 		for (int k = from; k < to; k++) {
-			float bh = Math.max(4, w.probs[k] * ch / 100), bx = cl + (k - from) * pitch + (pitch - bw) / 2;
-			g.rect(bx, ct + ch - bh, bw, bh, !w.wet[k] ? dryBar() : w.snowy[k] ? c.snow : c.rain);
+			float bh = !w.wet[k] ? DRY_H : Math.max(4, w.probs[k] * ch / 100), bx = cl + (k - from) * pitch + (pitch - bw) / 2;
+			g.rect(bx, ct + ch - bh, bw, bh, !w.wet[k] ? dryLine() : w.snowy[k] ? snowBar() : rainBar());
 			String hr = w.hours.get(k);
 			String lab = clk12 ? Texts.clock(hr, true).replace(":00", "") : hr.length() >= 2 ? hr.substring(0, 2) : hr;
 			ctext(false, fit(false, 22, pitch, lab), ct + ch + 8, bx + bw / 2, lab, c.dim);
 		}
 	}
 
-	/** One bar per hour, height = probability: black rain, dark gray snow, light gray dry. */
+	/** One bar per hour, height = probability: rain in the theme colour, snow a lighter shade, dry a low line (v2.240). */
 	private void drawChart(float cl, float cw, float ct, float ch) {
 		int n = w.probs.length;
 		if (n == 0) return;
@@ -4009,8 +4089,8 @@ public final class Screen {
 		float ty = ct + ch - Weather.RAIN_PROBABILITY * ch / 100;
 		for (float x = cl; x < cl + cw; x += 10) g.rect(x, ty, 5, 2, c.dim);
 		for (int k = 0; k < n; k++) {
-			float bh = Math.max(4, w.probs[k] * ch / 100);
-			int color = !w.wet[k] ? dryBar() : w.snowy[k] ? c.snow : c.rain;
+			float bh = !w.wet[k] ? DRY_H : Math.max(4, w.probs[k] * ch / 100);
+			int color = !w.wet[k] ? dryLine() : w.snowy[k] ? snowBar() : rainBar();
 			float x = cl + k * pitch + (pitch - bw) / 2;
 			g.rect(x, ct + ch - bh, bw, bh, color);
 			if (k % 3 == 0) ltext(false, 23, ct + ch + 8, x, Texts.clock(w.hours.get(k), clk12), c.dim);
@@ -4023,7 +4103,7 @@ public final class Screen {
 		float nx = cl + o * pitch + now.get(Calendar.MINUTE) * pitch / 60;
 		g.poly(new float[] { nx - 8, ct - 8, nx + 8, ct - 8, nx, ct + 3 }, c.accent);
 		ctext(true, 15, ct - 25, nx, T.nowMark, c.accent);
-		float end = ct + ch - Math.max(4, w.probs[o] * ch / 100) - 2;
+		float end = ct + ch - (!w.wet[o] ? DRY_H : Math.max(4, w.probs[o] * ch / 100)) - 2;
 		for (float y = ct + 6; y < end; y += 10) g.rect(nx - 1, y, 2, Math.min(6, end - y), c.accent);
 	}
 
@@ -4409,6 +4489,12 @@ public final class Screen {
 			out.add(new String[] { "V", Double.isNaN(pr) ? "–" : (unitF ? String.format(java.util.Locale.US, "%.2f inHg", pr * 0.0295300).replace('.', Tr.dot()) : Math.round(pr) + " hPa") + MEAN + pm });
 			out.add(new String[] { "t", Tr.t("Air pressure at sea level: under 1000 hPa low, 1000–1013 slightly low, 1013–1020 normal, over 1020 high.",
 					"Presiunea aerului la nivelul mării: sub 1000 hPa joasă, 1000–1013 ușor scăzută, 1013–1020 normală, peste 1020 ridicată.") });
+			// v2.240 (Nimbus idea 12.5): a careful biometeo note when the pressure or the temperature changes fast.
+			String bio = Outdoor.bio(w);
+			if (bio != null) {
+				out.add(new String[] { "h", Tr.t("Biometeo (for guidance)", "Biometeo (orientativ)") });
+				out.add(new String[] { "t", bio });
+			}
 		} else if (id.equals("wind")) {
 			double ws = w.wind;
 			String wm = ws < 2 ? Tr.t("Calm", "Calm") : ws < 12 ? Tr.t("Light wind", "Vânt slab") : ws < 29 ? Tr.t("Moderate wind", "Vânt moderat")
@@ -5598,13 +5684,16 @@ public final class Screen {
 		}
 		if (page && wxArea[2] > 0) {
 			// v2.170: the weather map's buttons (only where the page shows them).
-			String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), Tr.t("Rain", "Ploi") };
+			String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
 			float[] pa = pageS.area;
+			if (wxMe[2] > 0 && pa[2] > 0 && wxMe[1] >= pa[1] && wxMe[1] + wxMe[3] <= pa[1] + pa[3])
+				say(out, wxMe, wxOnMe ? Tr.t("Weather map: centred on your position; tap to centre on the town", "Harta meteo: centrată pe poziția ta; atinge pentru a o centra pe localitate")
+						: Tr.t("Weather map: centre on my position", "Harta meteo: centrează pe poziția mea"));
 			for (int k = 0; k < 3; k++) {
 				float[] b = wxChip[k];
 				if (b[2] <= 0 || pa[2] <= 0 || b[1] < pa[1] || b[1] + b[3] > pa[1] + pa[3]) continue;
 				boolean on = wxLayer == k + 1;
-				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + nm[k] + (on ? Tr.t(", on", ", pornit") : k == 2 && !wxRain ? Tr.t(", no rain near now", ", nu plouă în zonă acum") : ""));
+				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + nm[k] + (on ? Tr.t(", on", ", pornit") : k == 2 && !wxRain ? (wxSnow() ? Tr.t(", no snow near now", ", nu ninge în zonă acum") : Tr.t(", no rain near now", ", nu plouă în zonă acum")) : ""));
 			}
 			// v2.180: the play button of the hours.
 			if (wxPlay[2] > 0 && pa[2] > 0 && wxPlay[1] >= pa[1] && wxPlay[1] + wxPlay[3] <= pa[1] + pa[3])

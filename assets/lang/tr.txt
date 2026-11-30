@@ -1727,7 +1727,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Katmanlar
 Legend	Gösterge
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Bulutlar, Sıcaklıklar ve Yağmur, tek tek; açık olana dokunmak onu kapatır. Yakında şimdi ve sonraki 2 saatte yağmur yoksa Yağmur gri ve üstü çizilidir.
-The layer's time and, for temperatures, the range on the map.	Katmanın saati ve sıcaklıklarda haritadaki aralık.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ saatleri (şimdiden 6 önce ve 6 sonra) tek tek oynatır; bir saate dokunmak onu gösterir.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ ayarları bölümler hâlinde açar; bir anahtar bir işlevi hemen açar veya kapatır. X ile ya da dışına dokunarak kapanır. Yatayda solda 2 sütun hâlinde açılır: sağ kenardaki çubuğu tek sütun için sola, iki sütun için sağa sürükleyin; X'in yanındaki düğme 2 sütunu geri getirir. Görünüm en sondadır. Sistem ve Destek adlarını 3 saniye gösterir, sonra yalnızca düğmeleri.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Bildirimler kartında: ekranların her bölümünün ne gösterdiğine dair kısa bir tur. Yakında (şimdilik gri).
@@ -1787,3 +1786,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Bugün deprem oldu. Depremler sayfasını açar.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Solda, “Güncellendi” düğmesinin satırında yüzer: yalnızca ülkende deprem olan ya da başka bir ülkedeki depremin yerleşim yerinde muhtemelen hissedildiği gün; gün bitince kaybolur. “Güncellendi” saati gösterdiği sürece adını gösterir ve titrer, sonra yuvarlak kalır. Dokunmak ⚙︎ › Depremler’i açar.
 The page is of the town of the screen shown.	Sayfa, gösterilen ekrandaki yerleşim yerine aittir.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Güncelleme yüklenmedi.
+Samsung's Auto Blocker may have stopped it.	Samsung'un Auto Blocker özelliği durdurmuş olabilir.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Ayarlar › Güvenlik ve gizlilik › Auto Blocker bölümünden kapatın, sonra yeniden deneyin. Daha sonra yeniden açabilirsiniz.
+Open Settings	Ayarları aç
+Download again	Yeniden indir
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	İndirilen dosyayı bildirimden veya İndirilenler'den açıp yüklemeyi onaylayın ya da yeniden indirin.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Uygulama yalnızca Güncellemeleri denetle'ye dokunduğunuzda denetler; İndir yeni sürümü İndirilenler'e getirir, uygulama onu denetler ve oradan siz yüklersiniz.
+Your position is not known yet.	Konumunuz henüz bilinmiyor.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Haritada şu an kar yağmıyor, sonraki 2 saatte de yağmayacak. Kar düğmesi kar geldiğinde kendiliğinden açılır.
+Checking for snow on the map…	Haritada kar denetleniyor…
+Best hours outside	Dışarıda en iyi saatler
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	en az yağmur ve rüzgâr, gün ışığında en ılıman sıcaklık (sonraki 16 saat).
+No good daylight window in the next 16 hours.	Sonraki 16 saatte gün ışığında iyi bir zaman aralığı yok.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Tema renginde çubuklar: yağmur bekleniyor (%50 veya üzeri olasılık ya da en az 0,1 mm); daha açık ton: kar. Alçak çizgi: kuru.
+Morning summary	Sabah özeti
+Once a morning, between 6 and 10	Sabah bir kez, 6 ile 10 arası
+Morning summary ON	Sabah özeti AÇIK
+Morning summary OFF	Sabah özeti KAPALI
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Yalnızca test modu açıkken gösterilir. Kapalı: uygulama Avrupa'ya döner ve bu kart kaybolur.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Yağış grafiğinin balonunda: en az yağmur ve rüzgârlı, en ılıman sıcaklıktaki iki gün ışığı saati.
+Your position	Konumunuz
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Bulutlar, Sıcaklıklar ve Yağmur (kar yağarken Kar), bir seferde biri; açık olana dokunmak onu kapatır. Yakında şu an ve sonraki 2 saatte yağmur yoksa Yağmur gridir; bir etiket bunu söyler.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Mavi nokta telefondur, doğruluk dairesiyle (ve 10 dakikadan eskiyse yaşıyla). Konumu bulunan yerleşimde harita ona ortalanır; yuvarlak düğme haritayı size ya da yeniden yerleşime ortalar.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	⚙︎ içinde anahtar, başta kapalı: sabah bir kez (6–10) günün en yüksek ve en düşük sıcaklığı, yağmur, dışarıda en iyi saatler ve basınç ya da sıcaklık hızla değiştiğinde bir biyometeoroloji notu içeren sessiz bir bildirim (yalnızca bilgi amaçlı).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Bildirimlerin bir parçası: sabah bir kez (6–10) günün en yüksek ve en düşük sıcaklığı, yağmur, dışarıda en iyi saatler ve basınç ya da sıcaklık hızla değiştiğinde bir biyometeoroloji notu içeren sessiz bir bildirim (yalnızca bilgi amaçlı). Telefonun bildirim ayarlarından sessize alınabilir.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Saatte mm olarak, şimdi ve sonraki 2 saatte; haritada yağmur yoksa gri.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	⚙︎ içinde düğmeler, satırda 2: İngilizce ve ülkenin dili; Diğer diller: ülkenin diğer dilleri, büyük AB dilleri, Rumence ve telefonun dili.
+In the US only English and Spanish.	ABD'de yalnızca İngilizce ve İspanyolca.
+Weather decoration	Havaya göre süsleme
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Widget'ın arka planında, şu anki havaya göre: kenarda kar, buz sarkıtları, sis, kırağı, yağmur, fırtına, rüzgâr, sıcak ya da güneş. Hareketsiz, her yenilemede çizilir; widget ayarlarında bir anahtar.
+Tap on the widget	Widget'a dokunma
+In the widget's settings: opens the app, updates the weather or opens the compass.	Widget ayarlarında: uygulamayı açar, havayı günceller ya da pusulayı açar.
+Before you start	Başlamadan önce
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	İlk açılışta ve bir güncellemeden sonra, bir şey eksik oldukça: Konum, Bildirimler ve Arka planda çalışma tek sayfada, her biri İzin ver ile; Tümüne izin ver bunları sırayla ister.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Güncellemeleri denetle ya da yeni sürüm bulunduğunda ⚙︎ üstündeki kutu. İndir: telefon onu İndirilenler'e indirir ve uygulama denetler; Yükle İndirilenler'i açar, orada dosyaya dokunursunuz. Bu sürümü atla: artık duyurulmaz.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Uygulama indirilen dosyayı denetler: bu uygulama, daha yeni sürüm, aynı imza; aksi halde siler. Samsung'da Auto Blocker'ı kapatmanızı hatırlatır; Güvenlik onun sayfasını açar.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Uygulama önce interneti denetler, sonra GitHub'da, ikinci bir GitHub sunucusunda ve Google Drive'da arar. İndirme başarısız olursa: Tekrar dene ya da Tarayıcı.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm bunlarla en iyi çalışır. Her biri daha sonra telefonun ayarlarından değiştirilebilir.
+The forecast and the warnings for the exact place where you are.	Bulunduğunuz yerin tam tahmini ve uyarıları.
+Rain, warnings and earthquakes, even with the app closed.	Yağmur, uyarılar ve depremler, uygulama kapalıyken bile.
+Run in the background	Arka planda çalışma
+So the rain alerts come on time, not late.	Yağmur uyarıları geç değil, zamanında gelsin diye.
+Android no longer asks: allow it in the settings.	Android artık sormuyor: ayarlardan izin verin.
+Allowed	İzin verildi
+allowed	izin verildi
+not allowed	izin verilmedi
+Allow all	Tümüne izin ver
+Updates the weather	Havayı günceller
+Opens the compass	Pusulayı açar
+Opens the app	Uygulamayı açar
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm Google Play'den gelmez. Yeni sürümleri GitHub'da yayımlanır (github.com/viorelrb-alt/meteo-alarm-android). Uygulama yalnızca Güncellemeleri denetle'yi seçtiğinizde yeni sürüm arar; yenilikleri gösterir ve İndir'e dokunduğunuzda telefon onu İndirilenler'e indirir, uygulama da denetler. İndirilen dosyadan kendiniz yüklersiniz.\n\nUygulamanın güncellemeler için GitHub'ı denetlemesine izin veriyor musunuz? İzniniz olmadan hiçbir şeyi denetlemez; daha sonra ⚙︎ › Güncellemeleri denetle'den kabul edebilirsiniz.
+Skip this version	Bu sürümü atla
+Version v	v
+ will not be announced again. Check for updates still shows it.	 sürümü bir daha duyurulmayacak. Güncellemeleri denetle onu yine gösterir.
+The download failed. Try again, or download it in the browser.	İndirme başarısız oldu. Tekrar deneyin ya da tarayıcıda indirin.
+Browser	Tarayıcı
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	İndirilen dosya bu uygulamanın geçerli bir güncellemesi değil, bu yüzden silindi. Daha sonra tekrar deneyin.
+Downloaded and checked: it is this app, newer and signed by the same author.	İndirildi ve denetlendi: bu uygulama, daha yeni ve aynı yazar tarafından imzalanmış.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Yükle'ye dokunun: İndirilenler açılır; dosyaya dokunun ve onaylayın. İlk seferde telefon o uygulamadan yüklemelere izin vermenizi ister.
+Install	Yükle
+%d min ago	%d dk önce
+%d h ago	%d sa önce
+Tap to update the weather.	Havayı güncellemek için dokunun.
+Tap to open the compass.	Pusulayı açmak için dokunun.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Sabah bir kez: günün havası, dışarıda en iyi saatler ve biyometeoroloji notu.
+Best hours outside: 	Dışarıda en iyi saatler: 
+Biometeo: 	Biyometeoroloji: 
+The pressure is falling fast	Basınç hızla düşüyor
+The pressure is rising fast	Basınç hızla yükseliyor
+tomorrow is much colder	yarın çok daha soğuk
+tomorrow is much warmer	yarın çok daha sıcak
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Hassas kişiler bunu hissedebilir (baş ağrısı, yorgunluk, eklem ağrısı). Yalnızca bilgi amaçlıdır, tıbbi tavsiye değildir.
+Snow: not snowing nearby	Kar: yakında kar yok
+Rain: not raining nearby	Yağmur: yakında yağmur yok
+Biometeo (for guidance)	Biyometeoroloji (bilgi amaçlı)
+Weather map: centred on your position; tap to centre on the town	Hava haritası: konumunuza ortalandı; yerleşime ortalamak için dokunun
+Weather map: centre on my position	Hava haritası: konumuma ortala
+, no snow near now	, şu an yakında kar yok
+no rain	yağmur yok
+mm/h	mm/sa
+The layer's time and the range on the map, framed on the colour bar.	Katmanın saati ve haritadaki aralık, renk çubuğunda çerçeveli.

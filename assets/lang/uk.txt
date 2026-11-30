@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Шари
 Legend	Легенда
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Хмари, Температури й Дощ, по одному; дотик увімкненого вимикає його. Дощ сірий і перекреслений, коли поруч немає дощу зараз і в наступні 2 години.
-The layer's time and, for temperatures, the range on the map.	Час шару і, для температур, діапазон на мапі.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ відтворює години (6 до й 6 після поточної) по черзі; дотик години показує її.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ відкриває налаштування за розділами; перемикач одразу вмикає або вимикає функцію. Закривається X або дотиком поза ним. В альбомній орієнтації відкривається ліворуч у 2 колонки: потягніть смугу біля правого краю ліворуч для однієї колонки, праворуч для двох; кнопка поруч з X повертає 2 колонки. Відображення в кінці. Система й підтримка показує назви 3 секунди, потім лише кнопки.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	У картці сповіщень: коротка екскурсія тим, що показує кожна частина екранів. Незабаром (поки сірим).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Сьогодні землетрус. Відкриває сторінку Землетруси.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Плаває ліворуч, у ряду кнопки «оновлено»: лише в день землетрусу у твоїй країні або землетрусу з іншої країни, який, імовірно, відчувався у твоєму населеному пункті; зникає наприкінці дня. Показує свою назву й тремтить, доки «оновлено» показує час, потім залишається круглою. Дотик відкриває ⚙︎ › Землетруси.
 The page is of the town of the screen shown.	Сторінка стосується населеного пункту показаного екрана.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Оновлення не встановлено.
+Samsung's Auto Blocker may have stopped it.	Можливо, його зупинив Auto Blocker від Samsung.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Вимкніть його в Налаштування › Безпека і конфіденційність › Auto Blocker і спробуйте ще раз. Потім його можна знову ввімкнути.
+Open Settings	Відкрити налаштування
+Download again	Завантажити знову
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Відкрийте завантажений файл зі сповіщення або з Завантажень і підтвердьте встановлення, або завантажте його знову.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Застосунок перевіряє лише тоді, коли ви натискаєте Перевірити оновлення; Завантажити зберігає нову версію в Завантаження, застосунок її перевіряє, і ви встановлюєте її звідти.
+Your position is not known yet.	Ваше місцезнаходження ще невідоме.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	На мапі зараз не йде сніг і не йтиме найближчі 2 години. Кнопка Сніг увімкнеться сама, коли прийде сніг.
+Checking for snow on the map…	Перевірка снігу на мапі…
+Best hours outside	Найкращі години надворі
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	найменше дощу й вітру, найм'якша температура у світлу пору (найближчі 16 годин).
+No good daylight window in the next 16 hours.	Найближчі 16 годин немає гарного світлого проміжку.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Стовпчики кольору теми: очікується дощ (імовірність 50% і більше або щонайменше 0,1 мм); світліший відтінок: сніг. Низька лінія: сухо.
+Morning summary	Ранкове зведення
+Once a morning, between 6 and 10	Раз на ранок, з 6 до 10
+Morning summary ON	Ранкове зведення УВІМК
+Morning summary OFF	Ранкове зведення ВИМК
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Показується лише коли увімкнено тестовий режим. Вимк: застосунок повертається до Європи, і ця картка зникає.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	У бульбашці графіка опадів: дві світлі години з найменшим дощем і вітром та найм'якшою температурою.
+Your position	Ваше місцезнаходження
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Хмари, Температури й Дощ (Сніг, коли йде сніг), по одному; дотик до увімкненого вимикає його. Дощ сірий, коли поблизу не йде дощ ні зараз, ні найближчі 2 години; про це каже напис.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Синя точка — це телефон, із колом його точності (і віком, якщо старше 10 хвилин). Для визначеного населеного пункту мапа відцентрована на ній; кругла кнопка центрує її на вас або назад на пункт.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Перемикач у ⚙︎, спочатку вимкнений: раз на ранок (6–10) тихе сповіщення з максимумом і мінімумом дня, дощем, найкращими годинами надворі та, коли тиск або температура швидко змінюються, біометео-приміткою (лише орієнтовно).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Частина сповіщень: раз на ранок (6–10) тихе сповіщення з максимумом і мінімумом дня, дощем, найкращими годинами надворі та, коли тиск або температура швидко змінюються, біометео-приміткою (лише орієнтовно). Його можна вимкнути в налаштуваннях сповіщень телефона.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	У мм за годину, зараз і найближчі 2 години; сірий, коли на мапі немає дощу.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Кнопки в ⚙︎, по 2 в рядку: англійська та мова країни; Інші мови: інші мови країни, великі мови ЄС, румунська та мова телефона.
+In the US only English and Spanish.	У США лише англійська та іспанська.
+Weather decoration	Прикраса за погодою
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На тлі віджета, за поточною погодою: сніг по краю, бурульки, туман, іній, дощ, гроза, вітер, спека або сонце. Нерухома, малюється під час кожного оновлення; перемикач у налаштуваннях віджета.
+Tap on the widget	Дотик до віджета
+In the widget's settings: opens the app, updates the weather or opens the compass.	У налаштуваннях віджета: відкриває застосунок, оновлює погоду або відкриває компас.
+Before you start	Перед початком
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Під час першого запуску та після оновлення, поки чогось бракує: Місцезнаходження, Сповіщення й Робота у фоні на одній сторінці, кожне з кнопкою Дозволити; Дозволити все запитує їх по черзі.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Перевірити оновлення або блок угорі ⚙︎, коли знайдено нову версію. Завантажити: телефон завантажує її в Завантаження, а застосунок перевіряє; Встановити відкриває Завантаження, де ви торкаєтеся файлу. Пропустити цю версію: про неї більше не повідомляється.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Застосунок перевіряє завантажений файл: цей застосунок, новіша версія, той самий підпис; інакше видаляє його. На Samsung нагадує вимкнути Auto Blocker; Безпека відкриває його сторінку.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Застосунок спершу перевіряє інтернет, потім шукає на GitHub, на другому сервері GitHub і на Google Диску. Якщо завантаження не вдалося: Спробувати знову або Браузер.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm найкраще працює з цими дозволами. Кожен можна пізніше змінити в налаштуваннях телефона.
+The forecast and the warnings for the exact place where you are.	Прогноз і попередження для точного місця, де ви є.
+Rain, warnings and earthquakes, even with the app closed.	Дощ, попередження й землетруси, навіть коли застосунок закрито.
+Run in the background	Робота у фоні
+So the rain alerts come on time, not late.	Щоб сповіщення про дощ приходили вчасно, а не пізно.
+Android no longer asks: allow it in the settings.	Android більше не питає: дозвольте це в налаштуваннях.
+Allowed	Дозволено
+allowed	дозволено
+not allowed	не дозволено
+Allow all	Дозволити все
+Updates the weather	Оновлює погоду
+Opens the compass	Відкриває компас
+Opens the app	Відкриває застосунок
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm не з Google Play. Його нові версії публікуються на GitHub (github.com/viorelrb-alt/meteo-alarm-android). Застосунок шукає нову версію лише тоді, коли ви обираєте Перевірити оновлення; він показує, що нового, а коли ви натискаєте Завантажити, телефон завантажує її в Завантаження, і застосунок її перевіряє. Встановлюєте ви її самі із завантаженого файлу.\n\nДозволяєте застосунку перевіряти оновлення на GitHub? Без вашої згоди він нічого не перевіряє; погодитися можна пізніше в ⚙︎ › Перевірити оновлення.
+Skip this version	Пропустити цю версію
+Version v	Про версію v
+ will not be announced again. Check for updates still shows it.	 більше не повідомлятиметься. Перевірити оновлення й далі її показує.
+The download failed. Try again, or download it in the browser.	Завантаження не вдалося. Спробуйте знову або завантажте її в браузері.
+Browser	Браузер
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Завантажений файл не є дійсним оновленням цього застосунку, тому його видалено. Спробуйте пізніше.
+Downloaded and checked: it is this app, newer and signed by the same author.	Завантажено й перевірено: це цей застосунок, новіший і підписаний тим самим автором.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Натисніть Встановити: відкриються Завантаження; торкніться файлу й підтвердьте. Першого разу телефон попросить дозволити встановлення з цього застосунку.
+Install	Встановити
+%d min ago	%d хв тому
+%d h ago	%d год тому
+Tap to update the weather.	Торкніться, щоб оновити погоду.
+Tap to open the compass.	Торкніться, щоб відкрити компас.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Раз на ранок: погода на сьогодні, найкращі години надворі та біометео-примітка.
+Best hours outside: 	Найкращі години надворі: 
+Biometeo: 	Біометео: 
+The pressure is falling fast	Тиск швидко падає
+The pressure is rising fast	Тиск швидко зростає
+tomorrow is much colder	завтра буде значно холодніше
+tomorrow is much warmer	завтра буде значно тепліше
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Чутливі люди можуть це відчути (головний біль, втома, біль у суглобах). Лише орієнтовно, не медична порада.
+Snow: not snowing nearby	Сніг: поблизу немає снігу
+Rain: not raining nearby	Дощ: поблизу немає дощу
+Biometeo (for guidance)	Біометео (орієнтовно)
+Weather map: centred on your position; tap to centre on the town	Мапа погоди: по центру ваше місцезнаходження; торкніться, щоб центрувати на пункті
+Weather map: centre on my position	Мапа погоди: центрувати на моєму місцезнаходженні
+, no snow near now	, зараз поблизу немає снігу
+no rain	без дощу
+mm/h	мм/год
+The layer's time and the range on the map, framed on the colour bar.	Час шару й діапазон на мапі, позначений рамкою на кольоровій смузі.

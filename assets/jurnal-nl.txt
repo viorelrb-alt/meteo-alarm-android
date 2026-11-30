@@ -1,6 +1,8 @@
-Huidige versie: v.2.231 · 25.11.2026
+Huidige versie: v.2.240 · 30.11.2026
 HOOFDSCHERM
 - Aardbevingsinformatie: een tik op het vak Aardbeving opent ze in het hoofdscherm: de kaart, daaronder de voelbare zones en de geschiedenis van de waarde; het gekleurde vierkant of de kaart opent ze op het hele scherm, zoals een beving uit ⚙︎ › Aardbevingen. In Roemenië, Frankrijk, Italië, Nederland, Zwitserland en Griekenland komen de officiële waarden eerst van het instituut van het land (INFP, BCSF, INGV, KNMI, SED, NOA), daarna van EMSC. In Roemenië krijgen ook de bevingen rond het land de waarde van INFP (van infp.ro).
+- Beste uren buiten: in de ballon van de neerslaggrafiek: de twee uren bij daglicht met de minste regen en wind en de mildste temperatuur.
+- Biometeo: in het luchtdrukvak een opmerking als de druk snel verandert (3 hPa of meer) of het morgen 8° kouder of warmer is; alleen ter indicatie.
 - Helderheid: toont de helderheidsbalk links; een tik op ☀ aan het eind geeft het scherm de automatische helderheid terug (☀ wordt geel, een melding bevestigt het).
 - Hoofdschermen: tabbladen onder de naam (liggend onderaan): de plaats en één per perceel; een tik of een veeg opzij wisselt het scherm, + opent het vak van een nieuw perceel. Als ze niet allemaal passen, schuift de rij elke 3 seconden één op; een vinger erop stopt haar even.
 - Knop Plaatsen: de ronde knop met het huisjespictogram (staand rechts van de naam, liggend op de bovenste band, vóór de hoek) opent de lijst met plaatsen.
@@ -9,7 +11,7 @@ HOOFDSCHERM
 - Meer plaatsen: elke plaats in de lijst heeft een eigen hoofdscherm; links of rechts vegen over het weer nu gaat naar de volgende, in de volgorde van de lijst.
 - Namen van de knoppen: een ronde knop die na een tik op het scherm blijft, toont zijn naam ongeveer 1,5 seconde in een kleine ballon.
 - Onderste knoppen: hun namen staan bij het openen van het scherm 3 seconden eronder, daarna alleen de knoppen; trek de capsule omhoog om ze weer te zien. De knop die aan staat lijkt ingedrukt, met een ring.
-- Weerkaart: aan het einde van het hoofdscherm (liggend op het blad met de vakken): OpenStreetMap op straatniveau op de exacte plek van de plaats van het scherm (GPS voor de eerste) of, op het scherm van een perceel, het perceel met zijn omtrek; de laag doorschijnend. De kaart staat stil; gegevens: Open-Meteo. Wolken, Temperaturen en Regen, één tegelijk; een tik op die aan staat zet haar uit. Regen is grijs en doorgestreept als het nu en de komende 2 uur in de buurt niet regent. ▶ speelt de uren (6 voor en 6 na nu) één voor één af; een tik op een uur toont het.
+- Weerkaart: aan het einde van het hoofdscherm (liggend op het blad met de vakken): OpenStreetMap op straatniveau op de exacte plek van de plaats van het scherm (GPS voor de eerste) of, op het scherm van een perceel, het perceel met zijn omtrek; de laag doorschijnend. De kaart staat stil; gegevens: Open-Meteo. Wolken, Temperaturen en Regen (Sneeuw als het sneeuwt), één tegelijk; tikken op de actieve zet die uit. Regen is grijs als het nu en in de komende 2 uur niet in de buurt regent; een label meldt het. De blauwe stip is de telefoon, met de cirkel van zijn nauwkeurigheid (en zijn ouderdom, als die ouder is dan 10 minuten). Bij de gelokaliseerde plaats is de kaart erop gecentreerd; de ronde knop centreert op jou of terug op de plaats. Het tijdstip van de laag en het bereik op de kaart, omkaderd op de kleurenbalk. ▶ speelt de uren (6 voor en 6 na nu) één voor één af; een tik op een uur toont het.
 INSTELLINGEN
 - Exporteren / Importeren: schakelaars voor wat in het bestand gaat (ook gewassen en teeltgegevens, perceelmeldingen, prullenbak van percelen, meldingen, kaart, widgets, aardbevingsgeschiedenis, logboek); bij Exporteren en Importeren worden plaatsen en percelen één voor één aangevinkt; de knop Aa verandert de tekstgrootte.
 - Geavanceerde functies: de kaart onder Plaatsen: Boerenmodus en de pagina Aardbevingen.
@@ -20,11 +22,13 @@ INSTELLINGEN
 - Plaatsen: de eerste kaart van ⚙︎ (in boerenmodus: Plaatsen & Percelen, met de percelen erin). Eén rij met de getoonde plaats; ▾ opent de andere plaatsen met een hoofdscherm. Een ster uitvinken verwijdert de plaats en haar scherm (zolang er 2 of meer over zijn; de laatste is grijs en blijft). De rij Plaatsen erboven opent de lijst; op haar kaart zoekt Provincie ▾ in één provincie.
 - Tutorial: in de kaart Meldingen: een korte tutorial van wat elk deel van de schermen toont. Binnenkort (voorlopig grijs).
 - Thema's: 6 thema's met een eigen achtergrond, kaarten en kleur (Grafiet, Pioen, Honing, Woud, Oceaan, Lavendel), elk licht en donker; de stippen in ⚙︎ › Thema hebben de kleur van het thema.
+- Voordat je begint: bij de eerste start en na een update, zolang er iets ontbreekt: Locatie, Meldingen en Op de achtergrond uitvoeren op één pagina, elk met Toestaan; Alles toestaan vraagt ze na elkaar.
 - Weergavetaal: in ⚙︎ Engels en de taal van het land; Andere talen: de andere talen van het land, de grote EU-talen, Roemeens en die van de telefoon (in de VS alleen Engels en Spaans).
 MELDINGEN
 - Aardbevingen: elke 10 minuten gecontroleerd, ook 's nachts met het scherm uit; een herziene magnitude werkt de melding bij en een tik erop opent de kaart.
 - Eigen kanalen: weerwaarschuwingen, regen en sneeuw, aardbevingen, percelen en updates hebben elk een eigen kanaal in de instellingen van de telefoon; je kunt er één uitzetten en de andere houden.
 - Nieuwe versie: met meldingen aan controleert de app GitHub na een update 2 weken elke dag, daarna eens per 7 dagen, en meldt een nieuwe versie in de Android-meldingen; een tik opent Zoeken naar updates.
+- Ochtendoverzicht: één keer per ochtend (6–10 uur) een stille melding met de hoogste en laagste temperatuur van de dag, regen, de beste uren buiten en, als de luchtdruk of de temperatuur snel verandert, een biometeo-opmerking (alleen ter indicatie). Je kunt hem dempen in de meldingsinstellingen van de telefoon.
 PERCELEN
 - Ballonnen in Statistieken: een tik op een uur van het spuitvenster, een dag in de grafieken of een bodemregel opent een ballon met uitleg; het spuitvenster schuift vanzelf.
 - Coördinaten van het perceel: op de bewerkpagina worden de gps-coördinaten van elk punt getypt, en daaronder toont het satellietbeeld het perceel.
@@ -43,8 +47,11 @@ PLAATSEN
 UPDATES
 - Vak Nieuwe versie: bovenaan ⚙︎ een kort vak als er een nieuwe versie is; een tik erop start de download.
 - Ontwerpverbeteringen en oplossingen voor gemelde fouten.
+- Zoeken naar updates, of het vak bovenaan in ⚙︎ als er een nieuwe versie is gevonden. Downloaden: de telefoon downloadt ze naar Downloads en de app controleert ze; Installeren opent Downloads, waar je op het bestand tikt. Deze versie overslaan: ze wordt niet meer aangekondigd. De app controleert het gedownloade bestand: deze app, een nieuwere versie, dezelfde handtekening; anders verwijdert ze het. Op Samsung herinnert ze je eraan Auto Blocker uit te zetten; Beveiliging opent de pagina ervan.
 WIDGETS
+- Decoratie volgens het weer: op de achtergrond van de widget, volgens het weer nu: sneeuw op de rand, ijspegels, mist, rijp, regen, onweer, wind, hitte of zon. Stilstaand, bij elke verversing opnieuw getekend; een schakelaar in de instellingen van de widget.
 - Thema van de app: houd de widget ingedrukt › Instellingen, of ⚙︎ › Widgets: plaats, achtergrond, kleuren (volgens het weer, van de telefoon, thema van de app of donker).
+- Tikken op de widget: in de instellingen van de widget: opent de app, ververst het weer of opent het kompas.
 
 Versie 1.4 (v.1.400 – v.1.520)
 BOERENMODUS

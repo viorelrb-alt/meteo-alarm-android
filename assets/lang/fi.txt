@@ -1793,7 +1793,6 @@ At the end of the main screen (in landscape on the sheet with the boxes): OpenSt
 Layers	Tasot
 Legend	Selite
 Clouds, Temperatures and Rain, one at a time; a tap on the one that is on turns it off. Rain is grey and struck through when it does not rain near now nor in the next 2 hours.	Pilvet, Lämpötilat ja Sade, yksi kerrallaan; napautus päällä olevaan sammuttaa sen. Sade on harmaa ja yliviivattu, kun lähellä ei sada nyt eikä seuraavien 2 tunnin aikana.
-The layer's time and, for temperatures, the range on the map.	Tason aika ja lämpötiloilla kartan vaihteluväli.
 ▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.	▶ toistaa tunnit (6 ennen ja 6 jälkeen nykyhetken) yksi kerrallaan; tunnin napautus näyttää sen.
 ⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons.	⚙︎ avaa asetukset osioittain; kytkin laittaa toiminnon heti päälle tai pois. Sulkeutuu X:llä tai napauttamalla ulkopuolelle. Vaakana se aukeaa vasemmalle 2 sarakkeeseen: vedä oikean reunan palkkia vasemmalle saadaksesi yhden sarakkeen, oikealle kaksi; X:n vieressä oleva painike palauttaa 2 saraketta. Näyttö on viimeisenä. Järjestelmä ja tuki näyttää nimet 3 sekuntia, sitten vain painikkeet.
 In the notifications card: a short tour of what each part of the screens shows. Coming soon (grey for now).	Ilmoitusten kortissa: lyhyt esittely siitä, mitä kukin näyttöjen osa näyttää. Tulossa pian (toistaiseksi harmaa).
@@ -1853,3 +1852,86 @@ Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (
 Earthquake today. Opens the Earthquakes page.	Maanjäristys tänään. Avaa Maanjäristykset-sivun.
 Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.	Kelluu vasemmalla ”Päivitetty”-painikkeen rivillä: vain päivänä, jona maassasi oli maanjäristys tai toisen maan järistys todennäköisesti tuntui paikkakunnallasi; katoaa päivän päättyessä. Se näyttää nimensä ja tärisee niin kauan kuin ”Päivitetty” näyttää kellonajan, sitten se jää pyöreäksi. Napautus avaa ⚙︎ › Maanjäristykset.
 The page is of the town of the screen shown.	Sivu koskee näytetyn näytön paikkakuntaa.
+# v2.232: update not installed (Samsung Auto Blocker)
+The update was not installed.	Päivitystä ei asennettu.
+Samsung's Auto Blocker may have stopped it.	Samsungin Auto Blocker on ehkä estänyt sen.
+Turn it off in Settings › Security and privacy › Auto Blocker, then try again. You can turn it back on afterwards.	Poista se käytöstä kohdasta Asetukset › Suojaus ja yksityisyys › Auto Blocker ja yritä uudelleen. Voit ottaa sen myöhemmin taas käyttöön.
+Open Settings	Avaa asetukset
+Download again	Lataa uudelleen
+Open the downloaded file from the notification or from Downloads and confirm the install, or download it again.	Avaa ladattu tiedosto ilmoituksesta tai Latauksista ja vahvista asennus, tai lataa se uudelleen.
+# v2.240: inventory (map dot and Snow, precipitation bars, Before you start, updates via Downloads, widget decoration and tap, morning summary, best hours, biometeo)
+The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.	Sovellus tarkistaa vain, kun napautat Tarkista päivitykset; Lataa tuo uuden version Latauksiin, sovellus tarkistaa sen ja asennat sen sieltä.
+Your position is not known yet.	Sijaintiasi ei vielä tiedetä.
+It is not snowing on the map now nor in the next 2 hours. The Snow button turns on by itself when snow comes.	Kartalla ei sada lunta nyt eikä seuraavan 2 tunnin aikana. Lumisade-painike kytkeytyy itsestään, kun lunta tulee.
+Checking for snow on the map…	Tarkistetaan lunta kartalta…
+Best hours outside	Parhaat tunnit ulkona
+the least rain and wind, the mildest temperature in daylight (next 16 hours).	vähiten sadetta ja tuulta, leudoin lämpötila päivänvalossa (seuraavat 16 tuntia).
+No good daylight window in the next 16 hours.	Ei hyvää päivänvaloikkunaa seuraavan 16 tunnin aikana.
+Bars in the theme's colour: rain expected (a chance of 50% or more, or at least 0.1 mm); a lighter shade: snow. A low line: dry.	Pylväät teeman värissä: sadetta odotettavissa (todennäköisyys 50 % tai enemmän tai vähintään 0,1 mm); vaaleampi sävy: lunta. Matala viiva: poutaa.
+Morning summary	Aamukooste
+Once a morning, between 6 and 10	Kerran aamulla, klo 6–10
+Morning summary ON	Aamukooste PÄÄLLÄ
+Morning summary OFF	Aamukooste POIS
+Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Näkyy vain testitilan ollessa päällä. Pois: sovellus palaa Eurooppaan ja tämä kortti katoaa.
+In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	Sadekaavion kuplassa: kaksi päivänvalotuntia, joina on vähiten sadetta ja tuulta ja leudoin lämpötila.
+Your position	Sijaintisi
+Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Pilvet, Lämpötilat ja Sade (Lumisade, kun sataa lunta), yksi kerrallaan; päällä olevan napauttaminen sammuttaa sen. Sade on harmaa, kun lähellä ei sada nyt eikä seuraavan 2 tunnin aikana; merkintä kertoo sen.
+The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Sininen piste on puhelin ja sen tarkkuuden ympyrä (sekä sen ikä, jos yli 10 minuuttia). Paikannetun paikkakunnan kartta on keskitetty siihen; pyöreä painike keskittää kartan sinuun tai takaisin paikkakuntaan.
+⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Kytkin kohdassa ⚙︎, aluksi pois: kerran aamulla (6–10) hiljainen ilmoitus päivän ylimmästä ja alimmasta lämpötilasta, sateesta, parhaista tunneista ulkona ja, kun paine tai lämpötila muuttuu nopeasti, biometeo-huomautus (vain suuntaa antava).
+Part of the notifications: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only). It can be muted in the phone's notification settings.	Osa ilmoituksia: kerran aamulla (6–10) hiljainen ilmoitus päivän ylimmästä ja alimmasta lämpötilasta, sateesta, parhaista tunneista ulkona ja, kun paine tai lämpötila muuttuu nopeasti, biometeo-huomautus (vain suuntaa antava). Sen voi mykistää puhelimen ilmoitusasetuksista.
+In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Millimetreinä tunnissa, nyt ja seuraavan 2 tunnin aikana; harmaa, kun kartalla ei sada.
+Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Painikkeet kohdassa ⚙︎, 2 rivillä: englanti ja maan kieli; Muut kielet: maan muut kielet, suuret EU-kielet, romania ja puhelimen kieli.
+In the US only English and Spanish.	Yhdysvalloissa vain englanti ja espanja.
+Weather decoration	Sään mukainen koriste
+On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Widgetin taustalla nykyisen sään mukaan: lunta reunalla, jääpuikkoja, sumua, kuuraa, sadetta, ukkosta, tuulta, helle tai aurinko. Liikkumaton, piirretään jokaisella päivityksellä; kytkin widgetin asetuksissa.
+Tap on the widget	Widgetin napautus
+In the widget's settings: opens the app, updates the weather or opens the compass.	Widgetin asetuksissa: avaa sovelluksen, päivittää sään tai avaa kompassin.
+Before you start	Ennen kuin aloitat
+At the first start and after an update, while something is missing: Location, Notifications and Run in the background on one page, each with Allow; Allow all asks them one after another.	Ensimmäisellä käynnistyksellä ja päivityksen jälkeen, niin kauan kuin jotain puuttuu: Sijainti, Ilmoitukset ja Toiminta taustalla yhdellä sivulla, kukin Salli-painikkeella; Salli kaikki kysyy ne yksi kerrallaan.
+Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.	Tarkista päivitykset tai ⚙︎:n yläosan ruutu, kun uusi versio on löytynyt. Lataa: puhelin lataa sen Latauksiin ja sovellus tarkistaa sen; Asenna avaa Lataukset, jossa napautat tiedostoa. Ohita tämä versio: siitä ei enää ilmoiteta.
+The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.	Sovellus tarkistaa ladatun tiedoston: tämä sovellus, uudempi versio, sama allekirjoitus; muuten se poistaa tiedoston. Samsungilla se muistuttaa poistamaan Auto Blockerin käytöstä; Suojaus avaa sen sivun.
+The app checks the internet first, then looks on GitHub, on a second GitHub server and on Google Drive. If the download fails: Try again, or Browser.	Sovellus tarkistaa ensin internetin ja etsii sitten GitHubista, toiselta GitHub-palvelimelta ja Google Drivesta. Jos lataus epäonnistuu: Yritä uudelleen tai Selain.
+Meteo Alarm works best with these. Each one can be changed later in the phone's settings.	Meteo Alarm toimii parhaiten näillä. Jokaisen voi muuttaa myöhemmin puhelimen asetuksista.
+The forecast and the warnings for the exact place where you are.	Ennuste ja varoitukset juuri siihen paikkaan, jossa olet.
+Rain, warnings and earthquakes, even with the app closed.	Sade, varoitukset ja maanjäristykset, myös sovelluksen ollessa suljettuna.
+Run in the background	Toiminta taustalla
+So the rain alerts come on time, not late.	Jotta sadehälytykset tulevat ajoissa eivätkä myöhässä.
+Android no longer asks: allow it in the settings.	Android ei enää kysy: salli se asetuksista.
+Allowed	Sallittu
+allowed	sallittu
+not allowed	ei sallittu
+Allow all	Salli kaikki
+Updates the weather	Päivittää sään
+Opens the compass	Avaa kompassin
+Opens the app	Avaa sovelluksen
+Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.	Meteo Alarm ei tule Google Playsta. Sen uudet versiot julkaistaan GitHubissa (github.com/viorelrb-alt/meteo-alarm-android). Sovellus etsii uutta versiota vain, kun valitset Tarkista päivitykset; se näyttää, mitä on uutta, ja kun napautat Lataa, puhelin lataa sen Latauksiin ja sovellus tarkistaa sen. Asennat sen itse ladatusta tiedostosta.\n\nSallitko sovelluksen tarkistaa päivitykset GitHubista? Ilman suostumustasi se ei tarkista mitään; voit suostua myöhemmin kohdassa ⚙︎ › Tarkista päivitykset.
+Skip this version	Ohita tämä versio
+Version v	Versiosta v
+ will not be announced again. Check for updates still shows it.	 ei enää ilmoiteta. Tarkista päivitykset näyttää sen yhä.
+The download failed. Try again, or download it in the browser.	Lataus epäonnistui. Yritä uudelleen tai lataa se selaimessa.
+Browser	Selain
+The downloaded file is not a valid update of this app, so it was deleted. Try again later.	Ladattu tiedosto ei ole tämän sovelluksen kelvollinen päivitys, joten se poistettiin. Yritä myöhemmin uudelleen.
+Downloaded and checked: it is this app, newer and signed by the same author.	Ladattu ja tarkistettu: se on tämä sovellus, uudempi ja saman tekijän allekirjoittama.
+Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.	Napauta Asenna: Lataukset avautuu; napauta tiedostoa ja vahvista. Ensimmäisellä kerralla puhelin pyytää sallimaan asennukset siitä sovelluksesta.
+Install	Asenna
+%d min ago	%d min sitten
+%d h ago	%d t sitten
+Tap to update the weather.	Napauta päivittääksesi sään.
+Tap to open the compass.	Napauta avataksesi kompassin.
+Once a morning: today's weather, the best hours outside and the biometeo note.	Kerran aamulla: päivän sää, parhaat tunnit ulkona ja biometeo-huomautus.
+Best hours outside: 	Parhaat tunnit ulkona: 
+Biometeo: 	Biometeo: 
+The pressure is falling fast	Ilmanpaine laskee nopeasti
+The pressure is rising fast	Ilmanpaine nousee nopeasti
+tomorrow is much colder	huomenna on paljon kylmempää
+tomorrow is much warmer	huomenna on paljon lämpimämpää
+Sensitive people may feel it (headache, tiredness, joint pain). For guidance only, not medical advice.	Herkät ihmiset voivat tuntea sen (päänsärky, väsymys, nivelkivut). Vain suuntaa antava, ei lääketieteellinen neuvo.
+Snow: not snowing nearby	Lumisade: lähellä ei sada lunta
+Rain: not raining nearby	Sade: lähellä ei sada
+Biometeo (for guidance)	Biometeo (suuntaa antava)
+Weather map: centred on your position; tap to centre on the town	Sääkartta: keskitetty sijaintiisi; napauta keskittääksesi paikkakuntaan
+Weather map: centre on my position	Sääkartta: keskitä sijaintiini
+, no snow near now	, nyt ei lunta lähellä
+no rain	ei sadetta
+mm/h	mm/h
+The layer's time and the range on the map, framed on the colour bar.	Tason kellonaika ja kartan vaihteluväli kehystettynä väripalkkiin.

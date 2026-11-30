@@ -415,7 +415,8 @@ public final class PlacesActivity extends Activity {
 				o.level = w.level;
 				String code = w.level >= 3 ? Tr.t("RED CODE", "COD ROȘU") : w.level == 2 ? Tr.t("ORANGE CODE", "COD PORTOCALIU") : Tr.t("YELLOW CODE", "COD GALBEN");
 				if (w.nws) code = w.type;
-				o.warn = (code + (w.nws || w.type == null || w.type.length() == 0 ? "" : " · " + w.type)).toUpperCase();
+				// v2.240 (Viorel): the type in the app's language ("GER", not "LOW-TEMPERATURE").
+				o.warn = (code + (w.nws || w.type == null || w.type.length() == 0 ? "" : " · " + texts.warnType(w.type))).toUpperCase();
 			}
 		} catch (Exception e) {
 			// nothing saved yet: the name alone
@@ -515,8 +516,21 @@ public final class PlacesActivity extends Activity {
 				if (MeasureSpec.getMode(wm) == MeasureSpec.UNSPECIFIED) w = n;
 				else if (!mode.equals("sort") || MeasureSpec.getMode(wm) == MeasureSpec.AT_MOST) w = Math.min(w, n);
 			}
-			float h = px(14) * 2 + sp(21) * 1.25f + sp(14) * 1.3f * 2;
-			setMeasuredDimension(w, (int) Math.max(px(mode.equals("sort") ? 80 : 96), h));
+			// v2.240 (Viorel): taller cards, every line whole: name, place, update time, then the warning on its own line.
+			float h = px(16) + sp(21) + sp(14) * 1.35f + (hasWhen() || mode.equals("sort") ? sp(13) * 1.45f : 0) + sp(6) + px(14);
+			float tsz = sp(mode.equals("select") ? 28 : 34);
+			if (o.temp.length() > 0 && !mode.equals("sort")) h = Math.max(h, tsz * 1.2f + (mode.equals("select") ? 0 : sp(14) * 1.4f) + px(30));
+			h += warnH();
+			setMeasuredDimension(w, (int) Math.max(px(mode.equals("sort") ? 80 : 104), h));
+		}
+
+		private boolean hasWhen() {
+			return o.when.length() > 0 && !mode.equals("sort");
+		}
+
+		/** The height of the warning's line at the bottom (0 without a warning). */
+		private float warnH() {
+			return o.warn.length() > 0 ? sp(11.5f) * 2.2f + px(4) : 0;
 		}
 
 		/** The width the card's texts need: the marks at the left, the name or place line, the weather at the right. */
@@ -658,7 +672,8 @@ public final class PlacesActivity extends Activity {
 				p.setTypeface(Fonts.bold(PlacesActivity.this));
 				p.setTextSize(tsz);
 				float tw = p.measureText(o.temp);
-				float base = mode.equals("select") ? h / 2 + tsz * 0.36f : h / 2 + tsz * 0.1f;
+				float top = (h - warnH()) / 2;
+				float base = mode.equals("select") ? top + tsz * 0.36f : top + tsz * 0.1f;
 				text(c, true, tsz, o.temp, right, base, ink, Paint.Align.RIGHT);
 				float left = right - tw;
 				if (!mode.equals("select")) {
@@ -689,20 +704,23 @@ public final class PlacesActivity extends Activity {
 			y += sp(14) * 1.35f;
 			text(c, false, sp(14), fitText(place(list.get(idx)), right - x, false, sp(14)), x, y, dim, Paint.Align.LEFT);
 			y += sp(14) * 1.35f;
-			if (o.warn.length() > 0) {
-				float fs = sp(11.5f);
-				p.setTypeface(Fonts.bold(PlacesActivity.this));
-				p.setTextSize(fs);
-				String t = fitText(o.warn, right - x - px(16), true, fs);
-				float tw = p.measureText(t);
-				int bg = o.level >= 3 ? warnR : o.level == 2 ? warnO : warnY;
-				p.setColor(dark ? Glass.alpha(bg, 0.22f) : bg);
-				c.drawRoundRect(new RectF(x, y - fs * 1.05f, x + tw + px(16), y + fs * 0.45f), px(9), px(9), p);
-				text(c, true, fs, t, x + px(8), y, dark ? mix(bg, 0xFFFFFFFF, 0.35f) : ink, Paint.Align.LEFT);
-			} else if (o.when.length() > 0 && !mode.equals("sort")) {
+			if (hasWhen()) {
 				text(c, false, sp(13), fitText(o.when, right - x, false, sp(13)), x, y, dim, Paint.Align.LEFT);
 			} else if (mode.equals("sort")) {
 				text(c, false, sp(13), Tr.t("Screen ", "Ecranul ") + (idx + 1), x, y, dim, Paint.Align.LEFT);
+			}
+			if (o.warn.length() > 0) {
+				// the whole width of the card, on the last line
+				float fs = sp(11.5f), wy = h - px(14) - fs * 0.45f;
+				float full = w - px(16) - x;
+				p.setTypeface(Fonts.bold(PlacesActivity.this));
+				p.setTextSize(fs);
+				String t = fitText(o.warn, full - px(16), true, fs);
+				float tw = p.measureText(t);
+				int bg = o.level >= 3 ? warnR : o.level == 2 ? warnO : warnY;
+				p.setColor(dark ? Glass.alpha(bg, 0.22f) : bg);
+				c.drawRoundRect(new RectF(x, wy - fs * 1.05f, x + tw + px(16), wy + fs * 0.45f), px(9), px(9), p);
+				text(c, true, fs, t, x + px(8), wy, dark ? mix(bg, 0xFFFFFFFF, 0.35f) : ink, Paint.Align.LEFT);
 			}
 		}
 
