@@ -1,15 +1,17 @@
-Versiunea curentă: v.2.250 · 30.11.2026
-» Ajutor cu căutare, actualizare din aplicație; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+Versiunea curentă: v.2.260 · 30.11.2026
+» Mod actualizare la alegere, GPS și straturi pe toate hărțile, Ajutor cu căutare; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
 @help AJUTOR
 - O secțiune odată, cu căutare; rezultatul apare în mijlocul ecranului.
 @map HARTĂ METEO
+- Hărțile Parcele, căutare și cutremur: punctul GPS, ⌖ și straturi ≡; ▶ pe harta Parcele.
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
 @bell NOTIFICĂRI
 - Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.
 - ⚙︎ › Notificări › Permisiuni deschide pagina permisiunilor.
 @update ACTUALIZĂRI
-- Opțiune: Actualizare din aplicație, instalare fără Descărcări.
+- Mod actualizare ▾: Din Descărcări sau Din aplicație (cu avertizare Play Protect).
+- După o descărcare nouă, APK-ul vechi trece în coș.
 - Versiunea nouă vine în Descărcări și e verificată înainte de instalare.
 - Poți sări peste o versiune.
 @widget WIDGET-URI

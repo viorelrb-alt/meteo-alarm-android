@@ -1,15 +1,17 @@
-Trenutačna verzija: v.2.250 · 30.11.2026
-» Pomoć s pretragom, ažuriranje iz aplikacije; tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
+Trenutačna verzija: v.2.260 · 30.11.2026
+» Izbor načina ažuriranja, GPS i slojevi na svim kartama, Pomoć s pretragom; tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
 @help POMOĆ
 - Jedan odjeljak odjednom, s pretragom; pronađeno se prikazuje u sredini zaslona.
 @map VREMENSKA KARTA
+- Karte Parcele, pretraga i potres: GPS točka, ⌖ i slojevi ≡; ▶ na karti Parcela.
 - Plava točka je tvoj telefon; gumb ⌖ centrira kartu na tebe.
 - Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
 @bell OBAVIJESTI
 - Jutarnji sažetak (6–10): maks./min., najbolji sati vani, biometeo.
 - ⚙︎ › Obavijesti › Dopuštenja otvara stranicu dopuštenja.
 @update AŽURIRANJA
-- Opcija: Ažuriranje iz aplikacije, instalira bez Preuzimanja.
+- Način ažuriranja ▾: Iz Preuzimanja ili Iz aplikacije (s upozorenjem Play Protecta).
+- Nakon novog preuzimanja stari APK ide u koš.
 - Nova verzija ide u Preuzimanja i provjerava se prije instalacije.
 - Možeš preskočiti verziju.
 @widget WIDGETI

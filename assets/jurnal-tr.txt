@@ -1,15 +1,17 @@
-Geçerli sürüm: v.2.250 · 30.11.2026
-» Aramalı Yardım, uygulamadan güncelleme; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+Geçerli sürüm: v.2.260 · 30.11.2026
+» Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
 @help YARDIM
 - Her seferinde bir bölüm, aramalı; bulunan ekranın ortasında gösterilir.
 @map HAVA HARITASI
+- Parseller, arama ve deprem haritaları: GPS noktası, ⌖ ve katmanlar ≡; Parseller haritasında ▶.
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.
 - ⚙︎ › Bildirimler › İzinler, izinler sayfasını açar.
 @update GÜNCELLEMELER
-- Seçenek: Uygulamadan güncelleme, İndirilenler olmadan yükler.
+- Güncelleme modu ▾: İndirilenler’den veya Uygulamadan (Play Protect uyarısıyla).
+- Yeni bir indirmeden sonra eski APK çöp kutusuna gider.
 - Yeni sürüm İndirilenler'e gelir ve kurulumdan önce denetlenir.
 - Bir sürümü atlayabilirsin.
 @widget WIDGET'LAR

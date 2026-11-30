@@ -1,15 +1,17 @@
-Súčasná verzia: v.2.250 · 30.11.2026
-» Pomocník s hľadaním, aktualizácia z aplikácie; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
+Súčasná verzia: v.2.260 · 30.11.2026
+» Voľba režimu aktualizácie, GPS a vrstvy na všetkých mapách, Pomocník s hľadaním; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
 @help POMOCNÍK
 - Jedna sekcia naraz, s hľadaním; nájdené sa zobrazí v strede obrazovky.
 @map MAPA POČASIA
+- Mapy Parcely, hľadanie a zemetrasenie: bod GPS, ⌖ a vrstvy ≡; ▶ na mape Parcely.
 - Modrá bodka je tvoj telefón; tlačidlo ⌖ vycentruje mapu na teba.
 - Sneh namiesto Dažďa, keď sneží; farebný pruh ukazuje rozsah na mape.
 @bell UPOZORNENIA
 - Ranný súhrn (6–10): max./min., najlepšie hodiny vonku, biometeo.
 - ⚙︎ › Upozornenia › Povolenia otvorí stránku povolení.
 @update AKTUALIZÁCIE
-- Možnosť: Aktualizácia z aplikácie, inštalácia bez Stiahnutých súborov.
+- Režim aktualizácie ▾: Zo Stiahnutých súborov alebo Z aplikácie (s varovaním Play Protect).
+- Po novom stiahnutí ide starý APK do koša.
 - Nová verzia ide do Stiahnutých a pred inštaláciou sa overí.
 - Verziu môžeš preskočiť.
 @widget MINIAPLIKÁCIE

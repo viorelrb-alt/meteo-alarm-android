@@ -1,15 +1,17 @@
-Obecna wersja: v.2.250 · 30.11.2026
-» Pomoc z wyszukiwaniem, aktualizacja z aplikacji; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
+Obecna wersja: v.2.260 · 30.11.2026
+» Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
 @help POMOC
 - Jedna sekcja naraz, z wyszukiwaniem; wynik pojawia się na środku ekranu.
 @map MAPA POGODY
+- Mapy Działki, wyszukiwanie i trzęsienie ziemi: punkt GPS, ⌖ i warstwy ≡; ▶ na mapie Działek.
 - Niebieska kropka to twój telefon; przycisk ⌖ wyśrodkowuje mapę na tobie.
 - Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
 @bell POWIADOMIENIA
 - Poranne podsumowanie (6–10): maks./min., najlepsze godziny na zewnątrz, biometeo.
 - ⚙︎ › Powiadomienia › Uprawnienia otwiera stronę uprawnień.
 @update AKTUALIZACJE
-- Opcja: Aktualizacja z aplikacji, instaluje bez Pobranych.
+- Tryb aktualizacji ▾: Z Pobranych lub Z aplikacji (z ostrzeżeniem Play Protect).
+- Po nowym pobraniu stary APK trafia do kosza.
 - Nowa wersja trafia do Pobranych i jest sprawdzana przed instalacją.
 - Możesz pominąć wersję.
 @widget WIDŻETY

@@ -2068,6 +2068,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	}
 
 	/** ⚙︎ › Notifications: a switch. */
+	/** v2.260: the hidden list of Update mode is open. */
+	private boolean updMore;
+
 	private void toggleNotify() {
 		if (Notifier.on(this)) {
 			prefs.edit().putBoolean("notify", false).putBoolean("notifyUserOff", true).apply();
@@ -3790,14 +3793,43 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		} });
 		// v2.250 (Viorel 30.11): an update option: the app installs the checked new version itself.
-		al.add(new Object[] { Tr.t("Update from the app", "Actualizare din aplicație"), new Runnable() {
+		al.add(new Object[] { Tr.t("Update mode", "Mod actualizare"), new Runnable() {
 			public void run() {
-				p.toggle("download", Tr.t("Update from the app", "Actualizare din aplicație"), Tr.t("Installs the new version itself, without Downloads", "Instalează singură versiunea nouă, fără Descărcări"), Updater.direct(MainActivity.this), new Runnable() {
+				// v2.260 (Viorel 30.11): "Update mode" with a hidden list: From Downloads (the usual APK,
+				// no warning) or From the app (the variant with the install permission; Play Protect warns).
+				final boolean dir = Updater.direct(MainActivity.this);
+				final String[] modes = { Tr.t("From Downloads", "Din Descărcări"), Tr.t("From the app", "Din aplicație") };
+				p.subLink("download", Tr.t("Update mode", "Mod actualizare"), modes[dir ? 1 : 0] + (updMore ? "  ▴" : "  ▾"), new Runnable() {
 					public void run() {
-						boolean on = !Updater.direct(MainActivity.this);
-						prefs.edit().putBoolean("updDirect", on).apply();
-						Log.i(MainActivity.this, "MENIU", "actualizare din aplicație " + on);
+						updMore = !updMore;
 						onMenu();
+					}
+				});
+				if (updMore) p.choiceButtons(modes, dir ? 1 : 0, new SettingsPanel.Choice() {
+					public void chose(int k) {
+						updMore = false;
+						if ((k == 1) == dir) {
+							onMenu();
+							return;
+						}
+						if (k == 0) {
+							prefs.edit().putBoolean("updVariant", false).apply();
+							Log.i(MainActivity.this, "MENIU", "mod actualizare: din Descărcări");
+							onMenu();
+							if (Updater.declared(MainActivity.this)) note(Tr.t("From the next update: the usual version, without the warning", "De la următoarea actualizare: versiunea obișnuită, fără avertizare"), 3500);
+							return;
+						}
+						onMenu();
+						sheet.show(Tr.t("Update from the app", "Actualizare din aplicație"),
+								Tr.t("To install by itself, the app needs the permission to install apps. Google Play Protect reports any app with this permission, outside Google Play, as harmful: at the next update it shows \"Harmful app blocked\". It is the same app, signed by the same author: tap Install anyway. From then on, the updates install from the app. You can turn the option off at any time.",
+										"Ca să instaleze singură, aplicația are nevoie de permisiunea de a instala aplicații. Google Play Protect raportează ca dăunătoare orice aplicație cu această permisiune, din afara Google Play: la următoarea actualizare arată „S-a blocat aplicația dăunătoare”. E aceeași aplicație, semnată de același autor: apasă Instalează oricum. De atunci, actualizările se instalează din aplicație. Poți opri opțiunea oricând."),
+								Tr.t("Turn on", "Pornește"), new Runnable() {
+									public void run() {
+										prefs.edit().putBoolean("updVariant", true).apply();
+										Log.i(MainActivity.this, "MENIU", "mod actualizare: din aplicație (după avertizarea Play Protect)");
+										onMenu();
+									}
+								}, Tr.t("Cancel", "Anulează"));
 					}
 				});
 			}
@@ -3836,7 +3868,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		} });
 		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquake", "Cutremur"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), "tour",
-				Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), Tr.t("Update from the app", "Actualizare din aplicație"));
+				Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), Tr.t("Update mode", "Mod actualizare"));
 		java.util.Collections.sort(al, new java.util.Comparator<Object[]>() {
 			public int compare(Object[] x, Object[] y) {
 				return order.indexOf(x[0]) - order.indexOf(y[0]);
@@ -4974,15 +5006,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Towns", "Localități"));
 		help.entry(mini("city"), Tr.t("Towns button", "Butonul Localități"), Tr.t("The round button with the houses icon: in portrait at the right of the town's name, in landscape on the top band, before its corner. It opens the list of towns.",
 				"Butonul rotund cu iconul cu case: în portret în dreapta numelui localității, în peisaj pe banda de sus, înainte de colț. Deschide lista localităților."));
-		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map (Map / Satellite) with the search at the bottom (your country first, then Europe, the US last), Details and Add; a tap on a town's name picks that town. Select: delete towns (never the last). Reorder: drag the move sign; each town keeps its saved weather. The search shows other towns only when they start like the name typed (at least 6 letters or 60% of it). On a tablet and in landscape the town cards are as wide as their text and stand in rows and columns.",
-				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta (Hartă / Satelit) cu căutarea jos (întâi țara ta, apoi Europa, la sfârșit SUA), Detalii și Adaugă; atingerea numelui unei localități o alege chiar pe ea. Selectare: ștergi localități (niciodată ultima). Reordonare: tragi de semnul de mutare; fiecare localitate își păstrează vremea salvată. Căutarea arată alte localități doar dacă încep ca numele scris (minim 6 litere sau 60% din el). Pe tabletă și în peisaj casetele localităților au lățimea textului și stau pe rânduri și coloane."));
+		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map (Map / Satellite) with the search at the bottom (your country first), Details and Add; a tap on a town's name picks that town. Select: delete towns (never the last). Reorder: drag the move sign; each town keeps its saved weather. The search shows other towns only when they start like the name typed (at least 6 letters or 60% of it). On a tablet and in landscape the town cards are as wide as their text and stand in rows and columns.",
+				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta (Hartă / Satelit) cu căutarea jos (întâi țara ta), Detalii și Adaugă; atingerea numelui unei localități o alege chiar pe ea. Selectare: ștergi localități (niciodată ultima). Reordonare: tragi de semnul de mutare; fiecare localitate își păstrează vremea salvată. Căutarea arată alte localități doar dacă încep ca numele scris (minim 6 litere sau 60% din el). Pe tabletă și în peisaj casetele localităților au lățimea textului și stau pe rânduri și coloane."));
 		help.entry(mini("city"), Tr.t("Towns in ⚙︎", "Localități în ⚙︎"), Tr.t("The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.",
 				"Prima casetă din ⚙︎ (cu modul fermier: Localități & Parcele, cu Parcele în ea). Un rând cu localitatea afișată; ▾ deschide celelalte localități cu ecran principal. Debifarea unei stele șterge localitatea și ecranul ei (cât rămân 2 sau mai multe; ultima e gri și rămâne). Rândul Localități de deasupra deschide lista; pe harta ei, Județ ▾ caută într-un singur județ."));
 		help.entry(mini("swipe"), Tr.t("Left / right on the weather now", "Stânga / dreapta pe vremea de acum"), Tr.t("The next or the previous town of the list (then the parcels); the dots show where you are. With 2 or more towns their tabs show under the name (in farmer mode also the parcels). On another town, a tap on its name opens the list.",
 				"Localitatea următoare sau anterioară din listă (apoi parcelele); punctele arată unde ești. Cu 2 sau mai multe localități, filele lor apar sub nume (în modul fermier și parcelele). Pe altă localitate, atingerea numelui deschide lista."));
 		help.entry(mini("tap"), Tr.t("Tap on the town's name", "Atingerea numelui localității"), Tr.t("Looks once with the GPS.", "Caută o dată poziția cu GPS-ul."));
-		help.entry(mini("locate"), Tr.t("Location", "Localizare"), Tr.t("Turns automatic location on (filled) or off (empty); it shows the weather where you are; while the app is open it follows you like the compass and changes the town after 1.5 km. A village you pass through joins its county's list; it goes after 7 days without passing there and stays if you pass there often (3 days in 2 weeks). The compass shows the villages too. In another country or US state, the small localities are downloaded once, the first time you are there with internet.",
-				"Pornește (plin) sau oprește (gol) localizarea automată; arată vremea unde ești; cât aplicația e deschisă te urmărește ca busola și schimbă localitatea după 1,5 km. Satul prin care treci intră în lista județului; dispare după 7 zile fără să mai treci pe acolo și rămâne dacă treci des (3 zile în 2 săptămâni). Busola arată și satele. În altă țară sau alt stat din SUA, localitățile mici se descarcă o singură dată, prima dată când ești acolo cu internet."));
+		help.entry(mini("locate"), Tr.t("Location", "Localizare"), Tr.t("Turns automatic location on (filled) or off (empty); it shows the weather where you are; while the app is open it follows you like the compass and changes the town when you get to another one. A village you pass through joins its county's list; it goes after 7 days without passing there and stays if you pass there often (3 days in 2 weeks). The compass shows the villages too. In another country or US state, the small localities are downloaded once, the first time you are there with internet.",
+				"Pornește (plin) sau oprește (gol) localizarea automată; arată vremea unde ești; cât aplicația e deschisă te urmărește ca busola și schimbă localitatea când ajungi în alta. Satul prin care treci intră în lista județului; dispare după 7 zile fără să mai treci pe acolo și rămâne dacă treci des (3 zile în 2 săptămâni). Busola arată și satele. În altă țară sau alt stat din SUA, localitățile mici se descarcă o singură dată, prima dată când ești acolo cu internet."));
 		help.entry(mini("autoloc"), Tr.t("Auto location", "Localizare auto"), Tr.t("Turns automatic location on or off (the same as the location button).", "Pornește sau oprește localizarea automată (la fel ca butonul de localizare)."));
 		help.entry(mini("pages"), Tr.t("Main screens", "Ecrane principale"), Tr.t("Tabs under the name (in landscape at the bottom): the town and one per parcel; a tap or a sideways slide changes the screen, + opens a new parcel's box.",
 				"Tab-urile de sub nume (în peisaj, jos): localitatea și câte unul pentru fiecare parcelă; atingerea sau glisarea în lateral schimbă ecranul, + deschide caseta unei parcele noi.")
@@ -4998,6 +5030,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						Tr.t("▶ plays the hours (6 before now and 6 after) one by one; a tap on an hour shows it.", "▶ redă orele (6 dinainte și 6 de după acum) una după alta; atingerea unei ore o arată.") });
 		help.entry(mini("map"), Tr.t("The map", "Harta"), Tr.t("Towns and earthquakes: a plain light map (Esri) with the towns' names written big; parcels: OpenStreetMap with all the details and the names written big too; the weather map of the main screen: OpenStreetMap at street level, without the big names. The big names: Romania's localities only. Move it with one finger, zoom with two; it needs internet.",
 				"Localități și cutremure: o hartă simplă și luminoasă (Esri) cu numele localităților scrise mare; parcele: OpenStreetMap cu toate detaliile și numele scrise tot mare; harta meteo din ecranul principal: OpenStreetMap la nivel de stradă, fără numele mari. Numele mari: doar localitățile din România. O muți cu un deget, o mărești cu două; are nevoie de internet."));
+		help.entry(mini("map"), Tr.t("Other maps", "Celelalte hărți"), Tr.t("The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.",
+				"Hărțile Parcele, căutare și cutremur arată și ele punctul tău albastru; ⌖ centrează harta pe tine, ≡ alege Hartă sau Satelit și un strat meteo. La Parcele, cu un strat pornit, ▶ de jos redă orele."));
 		help.section(Tr.t("Warnings & Earthquakes", "Avertizări & Cutremure"));
 		help.entry(mini("roll"), Tr.t("Warnings and earthquake", "Avertizări și cutremur"), Tr.t("One row under the town: the earthquake, then the warnings by colour. A tap shows the values (gusts, amounts, temperatures) on top, then the details.",
 				"Un rând sub localitate: cutremurul, apoi avertizările pe culori. Atingerea arată sus valorile (rafale, cantități, temperaturi), apoi detaliile.")
@@ -5150,8 +5184,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",
 				"Caută o versiune nouă pe GitHub, cu acordul tău. Aplicația verifică și singură zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile; o versiune nouă apare într-o casetă sus în ⚙︎, iar atingerea ei pornește descărcarea."));
 		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată."));
-		help.entry(mini("update"), Tr.t("Update from the app", "Actualizare din aplicație"), Tr.t("An option in ⚙︎ › Alerts & behaviour: after the check, Install starts the install itself, without Downloads; you only confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.",
-				"Opțiune în ⚙︎ › Alerte & Comportament: după verificare, Instalează pornește singur instalarea, fără Descărcări; tu doar o confirmi. Prima dată, telefonul îți cere să permiți instalarea din Meteo Alarm."));
+		help.entry(mini("update"), Tr.t("Update mode", "Mod actualizare"), Tr.t("⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.",
+				"⚙︎ › Alerte & Comportament › Mod actualizare ▾: Din Descărcări (la început) sau Din aplicație. Din aplicație: următoarea actualizare e versiunea care poate instala aplicații; Play Protect o raportează ca dăunătoare, apasă Instalează oricum. Apoi Instalează pornește singur instalarea; tu doar o confirmi. După o descărcare nouă, APK-ul vechi trece în coșul de gunoi."));
 		help.entry(mini("shield"), Tr.t("Samsung: Auto Blocker", "Samsung: Auto Blocker"), Updater.autoBlocker());
 		// v2.240 (inventar §13): the app installs nothing itself since v5.31; the text said otherwise.
 		help.entry(mini("check"), Tr.t("Before an update", "Înainte de actualizare"), Tr.t("The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.",

@@ -1100,6 +1100,8 @@ final class MapView extends View {
 	private Bitmap gPic;
 	private int gPicKind = -1;
 	private Runnable onGrid;
+	/** v2.260: a second listener of new values (the hours bar of MapTools), next to onGrid. */
+	Runnable onGrid2;
 	private static final int G_N = 7;
 	/**
 	 * v2.180 (Viorel): the hours round now for the main screen's animation: the values of each point
@@ -1297,6 +1299,7 @@ final class MapView extends View {
 							if (hTimes == null || frame >= hTimes.length) frame = -1;
 							invalidate();
 							if (onGrid != null) onGrid.run();
+							if (onGrid2 != null) onGrid2.run();
 						}
 					});
 				} catch (Exception ex) {

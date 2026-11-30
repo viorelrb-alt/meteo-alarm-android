@@ -1,15 +1,17 @@
-Huidige versie: v.2.250 · 30.11.2026
-» Help met zoeken, update vanuit de app; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
+Huidige versie: v.2.260 · 30.11.2026
+» Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
 @help HELP
 - Eén sectie tegelijk, met zoeken; het gevondene staat midden op het scherm.
 @map WEERKAART
+- Kaarten Percelen, zoeken en aardbeving: de GPS-stip, ⌖ en lagen ≡; ▶ op de Percelenkaart.
 - De blauwe stip is je telefoon; de knop ⌖ centreert de kaart op jou.
 - Sneeuw in plaats van Regen als het sneeuwt; de kleurenbalk toont het bereik op de kaart.
 @bell MELDINGEN
 - Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.
 - ⚙︎ › Meldingen › Machtigingen opent de pagina met machtigingen.
 @update UPDATES
-- Optie: Update vanuit de app, installeert zonder Downloads.
+- Updatemodus ▾: Uit Downloads of Uit de app (met waarschuwing van Play Protect).
+- Na een nieuwe download gaat de oude APK naar de prullenbak.
 - De nieuwe versie komt in Downloads en wordt vóór de installatie gecontroleerd.
 - Je kunt een versie overslaan.
 @widget WIDGETS

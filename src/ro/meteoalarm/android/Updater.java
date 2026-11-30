@@ -170,7 +170,7 @@ final class Updater {
 						});
 					}
 					try {
-						r = source(k);
+						r = source(a, k);
 						err = null;
 						ex = null;
 						Log.i(a, "UPDATE", SRC[k] + ": v" + r.version + (r.size > 0 ? ", " + r.size + " octeți" : ""));
@@ -223,7 +223,7 @@ final class Updater {
 		if (!NetJob.online(ctx)) return;
 		p.edit().putLong("updWeek", now).apply();
 		try {
-			Release r = source(0);
+			Release r = source(ctx, 0);
 			if (!r.newerThan(cur, code)) {
 				Log.i(ctx, "UPDATE", "verificare " + (daily ? "zilnică" : "săptămânală") + ": nicio versiune nouă (pe GitHub " + Release.display(r.version) + ")");
 				return;
@@ -271,13 +271,15 @@ final class Updater {
 	private static final String[] SRC = { "GitHub", "serverul secundar GitHub", "Google Drive" };
 
 	/** The newest version as source K tells it (0 GitHub Releases, 1 second GitHub server, 2 Google Drive). */
-	private static Release source(int k) throws Exception {
+	private static Release source(Context c, int k) throws Exception {
+		Release r;
 		if (k == 0) {
-			Release r = Release.parse(get(Release.LATEST));
+			r = Release.parse(get(Release.LATEST));
 			r.src = 0;
-			return r;
-		}
-		return Release.fromText(get(k == 1 ? Release.RAW_LATEST : Release.DRIVE_DOC), k);
+		} else r = Release.fromText(get(k == 1 ? Release.RAW_LATEST : Release.DRIVE_DOC), k);
+		// v2.260 (Viorel 30.11): with the option on, the variant that may install from the app.
+		if (direct(c)) r.useDirect();
+		return r;
 	}
 
 	/** The text of the window while looking (null when not looking). */
@@ -541,7 +543,7 @@ final class Updater {
 			else if (got.versionCode <= installedCode()) bad = "versionCode " + got.versionCode + " nu e mai nou decât " + installedCode();
 			else if (got.signatures == null || mine.signatures == null || got.signatures.length == 0 || !got.signatures[0].equals(mine.signatures[0])) bad = "semnătura diferă de cea a aplicației instalate";
 			// v2.250 (Viorel 30.11): kept for the install from the app (option in ⚙︎)
-			if (bad == null && direct(a)) {
+			if (bad == null && canDirect(a)) {
 				File keep = ApkProvider.file(a);
 				keep.delete();
 				if (!tmp.renameTo(keep)) bad = "nu s-a putut păstra pentru instalare";
@@ -559,10 +561,12 @@ final class Updater {
 		}
 		Log.i(a, "UPDATE", "v" + r.version + " descărcată și verificată (pachet, versionCode, semnătură)");
 		tried(r);
-		final boolean dir = direct(a);
+		trashOld("MeteoAlarmAndroid-v" + r.version + ".apk");
+		final boolean dir = canDirect(a);
 		final String msg = Tr.t("Downloaded and checked: it is this app, newer and signed by the same author.", "Descărcată și verificată: e această aplicație, mai nouă și semnată de același autor.") + "\n\n"
 				+ (dir ? Tr.t("Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.", "Apasă Instalează: aplicația pornește instalarea; confirm-o. Prima dată, telefonul îți cere să permiți instalarea din Meteo Alarm.")
 						: Tr.t("Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.", "Apasă Instalează: se deschid Descărcările; atinge fișierul și confirmă. Prima dată, telefonul îți cere să permiți instalarea din acea aplicație."))
+				+ (direct(a) && !declared(a) ? "\n\n" + Tr.t("This is the version that installs from the app: Play Protect reports it as harmful; tap Install anyway.", "Aceasta e versiunea care se instalează din aplicație: Play Protect o raportează ca dăunătoare; apasă Instalează oricum.") : "")
 				+ (autoBlockerPhone() ? "\n\n" + autoBlocker() : "");
 		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + r.version, msg, Tr.t("Install", "Instalează"), new Runnable() {
 			public void run() {
@@ -577,9 +581,99 @@ final class Updater {
 		});
 	}
 
+	/**
+	 * v2.260 (Viorel 30.11): after a new version is downloaded and checked, the older APKs of the app
+	 * in Downloads go to the bin (Android 11+: the phone asks once for all of them; before, they are
+	 * deleted). KEEP is the new file's name.
+	 */
+	private void trashOld(String keep) {
+		try {
+			if (android.os.Build.VERSION.SDK_INT < 29) {
+				File dir = a.getExternalFilesDir(android.os.Environment.DIRECTORY_DOWNLOADS);
+				File[] fs = dir == null ? null : dir.listFiles();
+				int n = 0;
+				if (fs != null) for (File f : fs)
+					if (f.getName().startsWith("MeteoAlarmAndroid-v") && f.getName().endsWith(".apk") && !f.getName().equals(keep) && f.delete()) n++;
+				if (n > 0) Log.i(a, "UPDATE", n + " APK vechi șterse din Descărcări");
+				return;
+			}
+			android.net.Uri col = android.net.Uri.parse("content://media/external/downloads");
+			java.util.ArrayList<android.net.Uri> old = new java.util.ArrayList<android.net.Uri>();
+			StringBuilder names = new StringBuilder();
+			android.database.Cursor c = a.getContentResolver().query(col, new String[] { "_id", "_display_name" }, "_display_name LIKE ?", new String[] { "MeteoAlarmAndroid-v%.apk" }, null);
+			if (c != null) {
+				try {
+					while (c.moveToNext()) {
+						String name = c.getString(1);
+						if (name == null || name.equals(keep)) continue;
+						old.add(android.content.ContentUris.withAppendedId(col, c.getLong(0)));
+						names.append(names.length() > 0 ? ", " : "").append(name);
+					}
+				} finally {
+					c.close();
+				}
+			}
+			if (old.isEmpty()) return;
+			if (android.os.Build.VERSION.SDK_INT >= 30) {
+				// The APKs this app downloaded are its own: they go to the bin without a question
+				// (IS_TRASHED = 1); only the others (e.g. downloaded with the browser) need the phone's OK.
+				java.util.ArrayList<android.net.Uri> ask = new java.util.ArrayList<android.net.Uri>();
+				int n = 0;
+				for (android.net.Uri u : old)
+					try {
+						android.content.ContentValues v = new android.content.ContentValues();
+						v.put("is_trashed", 1);
+						if (a.getContentResolver().update(u, v, null, null) > 0) n++;
+						else ask.add(u);
+					} catch (Exception e) {
+						ask.add(u);
+					}
+				if (n > 0) Log.i(a, "UPDATE", n + " APK vechi mutate în coșul de gunoi: " + names);
+				if (ask.isEmpty()) return;
+				old = ask;
+				android.app.PendingIntent pi = (android.app.PendingIntent) android.provider.MediaStore.class
+						.getMethod("createTrashRequest", android.content.ContentResolver.class, java.util.Collection.class, boolean.class)
+						.invoke(null, a.getContentResolver(), old, true);
+				a.startIntentSenderForResult(pi.getIntentSender(), 4712, null, 0, 0, 0);
+				Log.i(a, "UPDATE", "APK vechi spre coșul de gunoi (cu acordul tău): " + names);
+			} else {
+				int n = 0;
+				for (android.net.Uri u : old)
+					try {
+						n += a.getContentResolver().delete(u, null, null);
+					} catch (Exception e) {
+						// not ours: left
+					}
+				if (n > 0) Log.i(a, "UPDATE", n + " APK vechi șterse din Descărcări: " + names);
+			}
+		} catch (Exception e) {
+			Log.w(a, "UPDATE", "APK vechi: nu s-au putut muta în coș (" + e.getClass().getSimpleName() + ")");
+		}
+	}
+
 	/** v2.250 (Viorel 30.11): the option ⚙︎ › Update from the app: the app starts the install itself. */
 	static boolean direct(Context c) {
-		return c.getSharedPreferences("settings", Context.MODE_PRIVATE).getBoolean("updDirect", false);
+		return c.getSharedPreferences("settings", Context.MODE_PRIVATE).getBoolean("updVariant", false);
+	}
+
+	/**
+	 * v2.260 (Viorel 30.11): the usual APK has no permission to install apps (Play Protect reports
+	 * an app with it as harmful); only the variant chosen with the option has it.
+	 */
+	static boolean declared(Context c) {
+		try {
+			String[] p = c.getPackageManager().getPackageInfo(c.getPackageName(), android.content.pm.PackageManager.GET_PERMISSIONS).requestedPermissions;
+			if (p != null) for (String x : p)
+				if ("android.permission.REQUEST_INSTALL_PACKAGES".equals(x)) return true;
+		} catch (Exception e) {
+			// not found: as without
+		}
+		return false;
+	}
+
+	/** v2.260: the option is on and this APK may install: the install starts from the app. */
+	static boolean canDirect(Context c) {
+		return direct(c) && declared(c);
 	}
 
 	/** Android 8+: the user has allowed this app to install apps (by reflection: compiled against API 23). */

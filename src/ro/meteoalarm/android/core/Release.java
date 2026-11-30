@@ -9,6 +9,24 @@ public final class Release {
 
 	public String version = "", apkUrl = "", notes = "", page = "";
 	/**
+	 * v2.260 (Viorel 30.11): the second APK of a version, "MeteoAlarmAndroid-vX.direct.apk": the same
+	 * app with the permission to install apps (the option Update from the app); "" when none.
+	 */
+	public String directUrl = "";
+	public long directSize = -1;
+
+	/** v2.260: the variant with the install from the app instead of the usual APK (when there is one). */
+	public void useDirect() {
+		if (directUrl.length() == 0) return;
+		apkUrl = directUrl;
+		size = directSize;
+	}
+
+	/** v2.260: the name of the variant: it sorts after the usual APK, so older versions keep downloading that one. */
+	public static boolean isDirect(String name) {
+		return name.toLowerCase().endsWith(".direct.apk");
+	}
+	/**
 	 * v1.520 (Viorel, new numbering): the tag starts with the app's build number (versionCode),
 	 * e.g. v118.1.520, so the apps of the old numbering (6.10) see it as newer; -1 for old tags.
 	 */
@@ -57,13 +75,21 @@ public final class Release {
 	public static Release fromText(String text, int src) {
 		Release r = new Release();
 		r.src = src;
-		String apk = "";
+		String apk = "", apk2 = "";
 		for (String line : text.replace("\uFEFF", "").split("\n")) {
 			int eq = line.indexOf('=');
 			if (eq <= 0) continue;
 			String k = line.substring(0, eq).trim().toLowerCase(), v = line.substring(eq + 1).trim();
 			if (k.equals("versiune") || k.equals("version")) r.version = v.replaceFirst("^[vV]", "");
 			else if (k.equals("apk")) apk = v;
+			else if (k.equals("apk2")) apk2 = v;
+			else if (k.equals("marime2")) {
+				try {
+					r.directSize = Long.parseLong(v);
+				} catch (NumberFormatException e) {
+					r.directSize = -1;
+				}
+			}
 			else if (k.equals("marime") || k.equals("size")) {
 				try {
 					r.size = Long.parseLong(v);
@@ -77,6 +103,7 @@ public final class Release {
 		if (src == 1) {
 			if (!apk.matches("[A-Za-z0-9._-]+\\.apk")) throw new IllegalArgumentException("source 1: no apk");
 			r.apkUrl = RAW + apk;
+			if (apk2.matches("[A-Za-z0-9._-]+\\.apk")) r.directUrl = RAW + apk2;
 		} else {
 			if (!apk.matches("[A-Za-z0-9_-]{10,}")) throw new IllegalArgumentException("drive: no apk");
 			r.apkUrl = "https://drive.usercontent.google.com/download?id=" + apk + "&export=download&confirm=t";
@@ -119,10 +146,14 @@ public final class Release {
 			Map<String, Object> m = (Map<String, Object>) a;
 			Object name = m.get("name"), dl = m.get("browser_download_url");
 			if (name instanceof String && ((String) name).toLowerCase().endsWith(".apk") && dl instanceof String) {
-				r.apkUrl = (String) dl;
 				double sz = Json.num(m, "size");
-				r.size = Double.isNaN(sz) ? -1 : (long) sz;
-				break;
+				if (isDirect((String) name)) {
+					r.directUrl = (String) dl;
+					r.directSize = Double.isNaN(sz) ? -1 : (long) sz;
+				} else if (r.apkUrl.length() == 0) {
+					r.apkUrl = (String) dl;
+					r.size = Double.isNaN(sz) ? -1 : (long) sz;
+				}
 			}
 		}
 		return r;

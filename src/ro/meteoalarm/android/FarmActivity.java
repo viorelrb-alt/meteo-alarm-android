@@ -211,9 +211,13 @@ public final class FarmActivity extends Activity {
 		finish();
 	}
 
+	/** v2.260: the hours' bar of the Parcels map. */
+	private MapTools farmTools;
+
 	@Override
 	protected void onDestroy() {
 		stopLoc();
+		if (farmTools != null) farmTools.stop();
 		super.onDestroy();
 	}
 
@@ -1444,6 +1448,11 @@ public final class FarmActivity extends Activity {
 		if (all.isEmpty()) m.setPads(0, px(110));
 		else if (land) m.setPads(side + px(4), 0);
 		else m.setPads(0, side + mg + px(14));
+		// v2.260 (Viorel 30.11): as the weather map: with a weather layer on, the hours' bar with ▶ over the map's bottom.
+		farmTools = new MapTools(this, mapBox, m, dark, "farmMap", "FERMIER");
+		if (all.isEmpty()) farmTools.hoursBar(px(110), mg, mg);
+		else if (land) farmTools.hoursBar(mg, mg, side + 2 * mg);
+		else farmTools.hoursBar(side + 2 * mg + px(14), mg, mg);
 		status = text("", 15, false, ink);
 		status.setVisibility(View.GONE);
 
@@ -1672,6 +1681,7 @@ public final class FarmActivity extends Activity {
 			}
 			m.setLayer(m.layer() == want ? MapView.L_NONE : want);
 			Fetcher.prefs(this).edit().putInt("mapLayer", m.layer()).apply();
+			if (farmTools != null && m == listMap) farmTools.bars();
 			Log.i(this, "FERMIER", "harta: strat " + (m.layer() == MapView.L_NONE ? "oprit" : k == K_CLOUD ? "nori" : k == K_TEMP ? "temperaturi" : "ploi"));
 			fold.run();
 			return;

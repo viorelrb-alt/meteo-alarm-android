@@ -1,15 +1,17 @@
-Aktuelle Version: v.2.250 · 30.11.2026
-» Hilfe mit Suche, Update aus der App; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+Aktuelle Version: v.2.260 · 30.11.2026
+» Wahl des Update-Modus, GPS und Ebenen auf allen Karten, Hilfe mit Suche; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
 @help HILFE
 - Ein Abschnitt nach dem anderen, mit Suche; der Treffer erscheint in der Bildschirmmitte.
 @map WETTERKARTE
+- Karten Parzellen, Suche und Erdbeben: der GPS-Punkt, ⌖ und Ebenen ≡; ▶ auf der Parzellenkarte.
 - Der blaue Punkt ist dein Telefon; die Taste ⌖ zentriert die Karte auf dich.
 - Schnee statt Regen, wenn es schneit; der Farbbalken zeigt den Bereich auf der Karte.
 @bell BENACHRICHTIGUNGEN
 - Morgenübersicht (6–10 Uhr): Höchst- und Tiefstwert, die besten Stunden draußen, Biowetter.
 - ⚙︎ › Benachrichtigungen › Berechtigungen öffnet die Seite der Berechtigungen.
 @update AKTUALISIERUNGEN
-- Option: Update aus der App, installiert ohne Downloads.
+- Update-Modus ▾: Aus Downloads oder Aus der App (mit Warnung von Play Protect).
+- Nach einem neuen Download kommt die alte APK in den Papierkorb.
 - Die neue Version landet in Downloads und wird vor der Installation geprüft.
 - Du kannst eine Version überspringen.
 @widget WIDGETS

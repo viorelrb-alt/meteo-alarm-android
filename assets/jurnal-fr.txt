@@ -1,15 +1,17 @@
-Version actuelle : v.2.250 · 30.11.2026
-» Aide avec recherche, mise à jour depuis l'app ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+Version actuelle : v.2.260 · 30.11.2026
+» Mode de mise à jour au choix, GPS et couches sur toutes les cartes, Aide avec recherche ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
 @help AIDE
 - Une section à la fois, avec recherche ; le résultat apparaît au milieu de l'écran.
 @map CARTE MÉTÉO
+- Cartes Parcelles, recherche et séisme : le point GPS, ⌖ et couches ≡ ; ▶ sur la carte Parcelles.
 - Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.
 - Neige au lieu de Pluie quand il neige ; la barre de couleurs marque la plage de la carte.
 @bell NOTIFICATIONS
 - Résumé du matin (6–10 h) : max./min., les meilleures heures dehors, biométéo.
 - ⚙︎ › Notifications › Autorisations ouvre la page des autorisations.
 @update MISES À JOUR
-- Option : Mise à jour depuis l'app, installe sans Téléchargements.
+- Mode de mise à jour ▾ : Depuis Téléchargements ou Depuis l'app (avec avertissement Play Protect).
+- Après un nouveau téléchargement, l'ancien APK va à la corbeille.
 - La nouvelle version va dans Téléchargements et est vérifiée avant l'installation.
 - Tu peux sauter une version.
 @widget WIDGETS

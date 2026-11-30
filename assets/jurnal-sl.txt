@@ -1,15 +1,17 @@
-Trenutna različica: v.2.250 · 30.11.2026
-» Pomoč z iskanjem, posodobitev iz aplikacije; tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
+Trenutna različica: v.2.260 · 30.11.2026
+» Izbira načina posodabljanja, GPS in plasti na vseh zemljevidih, Pomoč z iskanjem; tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
 @help POMOČ
 - En razdelek naenkrat, z iskanjem; najdeno je na sredini zaslona.
 @map VREMENSKI ZEMLJEVID
+- Zemljevidi Parcele, iskanje in potres: GPS-točka, ⌖ in plasti ≡; ▶ na zemljevidu Parcel.
 - Modra pika je tvoj telefon; gumb ⌖ zemljevid usredini nate.
 - Sneg namesto Dežja, ko sneži; barvni trak kaže razpon na zemljevidu.
 @bell OBVESTILA
 - Jutranji povzetek (6–10): najv./najn., najboljše ure zunaj, biovreme.
 - ⚙︎ › Obvestila › Dovoljenja odpre stran dovoljenj.
 @update POSODOBITVE
-- Možnost: Posodobitev iz aplikacije, namesti brez Prenosov.
+- Način posodabljanja ▾: Iz Prenosov ali Iz aplikacije (z opozorilom Play Protect).
+- Po novem prenosu gre stari APK v koš.
 - Nova različica gre v Prenose in se pred namestitvijo preveri.
 - Različico lahko preskočiš.
 @widget PRIPOMOČKI

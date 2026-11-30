@@ -1,15 +1,17 @@
-Nuvarande version: v.2.250 · 30.11.2026
-» Hjälp med sökning, uppdatering från appen; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+Nuvarande version: v.2.260 · 30.11.2026
+» Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
 @help HJÄLP
 - En sektion i taget, med sökning; träffen visas mitt på skärmen.
 @map VÄDERKARTA
+- Kartorna Skiften, sökning och jordbävning: GPS-punkten, ⌖ och lager ≡; ▶ på Skiften-kartan.
 - Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.
 - Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
 @bell AVISERINGAR
 - Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
 - ⚙︎ › Aviseringar › Behörigheter öppnar sidan med behörigheter.
 @update UPPDATERINGAR
-- Alternativ: Uppdatering från appen, installerar utan Nedladdningar.
+- Uppdateringsläge ▾: Från Nedladdningar eller Från appen (med varning från Play Protect).
+- Efter en ny nedladdning hamnar den gamla APK:n i papperskorgen.
 - Den nya versionen hamnar i Hämtade filer och kontrolleras före installationen.
 - Du kan hoppa över en version.
 @widget WIDGETAR

@@ -1,15 +1,17 @@
-Nykyinen versio: v.2.250 · 30.11.2026
-» Ohje hakutoiminnolla, päivitys sovelluksesta; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+Nykyinen versio: v.2.260 · 30.11.2026
+» Päivitystilan valinta, GPS ja tasot kaikilla kartoilla, Ohje haulla; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
 @help OHJE
 - Yksi osio kerrallaan, haulla; löydetty näkyy näytön keskellä.
 @map SÄÄKARTTA
+- Lohkot-, haku- ja maanjäristyskartat: GPS-piste, ⌖ ja tasot ≡; ▶ Lohkot-kartalla.
 - Sininen piste on puhelimesi; ⌖-painike keskittää kartan sinuun.
 - Lumi Sateen sijaan, kun sataa lunta; väripalkki näyttää kartan vaihteluvälin.
 @bell ILMOITUKSET
 - Aamukooste (6–10): ylin ja alin, parhaat tunnit ulkona, biosää.
 - ⚙︎ › Ilmoitukset › Luvat avaa lupasivun.
 @update PÄIVITYKSET
-- Asetus: Päivitys sovelluksesta, asentaa ilman Latauksia.
+- Päivitystila ▾: Latauksista tai Sovelluksesta (Play Protectin varoituksella).
+- Uuden latauksen jälkeen vanha APK siirtyy roskakoriin.
 - Uusi versio menee Latauksiin ja tarkistetaan ennen asennusta.
 - Voit ohittaa version.
 @widget WIDGETIT
