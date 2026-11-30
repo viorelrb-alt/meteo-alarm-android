@@ -232,6 +232,27 @@ public final class Theme {
 		return 0xE6000000 | (c & 0xFFFFFF);
 	}
 
+	/**
+	 * v2.240 (Viorel 2026-11-30, PNG-uri aprobate): barele de ploaie au culoarea temei, cele de
+	 * ninsoare o nuanță mai deschisă din aceeași familie (luminos: 55 % alb; întunecat: 50 % card;
+	 * Grafit: albastru-oțel). Ambele cel puțin 3:1 față de card. Rolurile 7–9 rămân neschimbate.
+	 */
+	public static int rainBar(boolean d) {
+		// Ploaia cel puțin 4.5:1, ca ninsoarea (3:1) să rămână vizibil mai deschisă/mai stinsă.
+		return atLeast(swatch(pal, d), card(d), d ? 0xFFFFFFFF : 0xFF000000, d ? 3.0 : 4.5);
+	}
+
+	public static int snowBar(boolean d) {
+		if (pal <= 0 || pal >= BTN_LIGHT.length) return d ? 0xFF93C5FD : 0xFF60A5FA;
+		int sw = swatch(pal, d), to = d ? card(d) : 0xFFFFFFFF;
+		// Cât mai aproape de amestecul aprobat (55 % alb / 50 % card), dar cel puțin 3:1 față de card.
+		for (float t = d ? 0.5f : 0.55f; t > 0; t -= 0.05f) {
+			int s = mix(sw, to, t);
+			if (contrast(s, card(d)) >= 3.0) return s;
+		}
+		return sw;
+	}
+
 	/** The text on a pastel button. */
 	public static int onPastel(boolean d) {
 		return onAcc(d);

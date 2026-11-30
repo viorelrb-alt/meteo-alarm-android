@@ -1942,7 +1942,7 @@ public final class Screen {
 			ctext(true, pp, rt, rx, pc, p >= Weather.RAIN_PROBABILITY ? c.ink : c.dim);
 			float by = rt + pp + 16, bl = bx + half + 14, bwid = half - 28;
 			g.roundRect(bl, by, bwid, 12, 6, c.dry);
-			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? c.snow : c.rain);
+			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? snowBar() : rainBar());
 			ctext(false, fit(false, 28, half - 14, amt), by + 24, rx, amt, c.ink);
 		} else {
 			// Low and wide (landscape): icon beside temperature; chance beside bar and mm.
@@ -1957,7 +1957,7 @@ public final class Screen {
 			float ml = rl + pw + 12, mw = rw - pw - 12, mc = ml + mw / 2;
 			float mt = y + hd + (room - (12 + 10 + 28)) / 2;
 			g.roundRect(ml, mt, mw, 12, 6, c.dry);
-			if (p > 0) g.roundRect(ml, mt, Math.max(12, mw * p / 100), 12, 6, kind == 3 ? c.snow : c.rain);
+			if (p > 0) g.roundRect(ml, mt, Math.max(12, mw * p / 100), 12, 6, kind == 3 ? snowBar() : rainBar());
 			ctext(false, fit(false, 28, mw, amt), mt + 22, mc, amt, c.ink);
 		}
 	}
@@ -2133,7 +2133,7 @@ public final class Screen {
 			ctext(true, fit(true, pp, bw - 16, pc), top, cx, pc, p >= Weather.RAIN_PROBABILITY ? c.ink : c.dim);
 			float by = top + pp + 8, bl = bx + 14, bwid = bw - 28;
 			g.roundRect(bl, by, bwid, 12, 6, c.dry);
-			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? c.snow : c.rain);
+			if (p > 0) g.roundRect(bl, by, Math.max(12, bwid * p / 100), 12, 6, kind == 3 ? snowBar() : rainBar());
 			double a = mmAt(k);
 			String amt = a >= 0.05 ? mm(a) : "0 " + (unitF ? "in" : "mm");
 			ctext(false, fit(false, 24, bw - 12, amt), by + 22, cx, amt, c.ink);
@@ -3905,10 +3905,21 @@ public final class Screen {
 		}
 	}
 
-	/** Design audit (2026-11-23): the bars of the dry hours at least 3:1 on the page (they were 1.4–2.3). */
-	private int dryBar() {
-		return Theme.atLeast(c.dry, c.page, c.ink, 3.0);
+	/** v2.240 (Viorel 2026-11-30): ploaia în culoarea temei, ninsoarea o nuanță din aceeași familie (Theme). */
+	private int rainBar() {
+		return theme != null ? c.rain : Theme.rainBar(dark);
 	}
+
+	private int snowBar() {
+		return theme != null ? c.snow : Theme.snowBar(dark);
+	}
+
+	/** v2.240: „fără precipitații” e o linie joasă în dim, nu o bară (barele rămân doar pentru ploaie și ninsoare). */
+	private int dryLine() {
+		return Theme.atLeast(c.dim, c.card, c.ink, 3.0);
+	}
+
+	private static final float DRY_H = 4;
 
 	/** Design audit: a chip's label in STRONG's shade, at least 4.5:1 on the chip CHIP. */
 	private int chipInk(int strong, int chip) {
@@ -3916,10 +3927,11 @@ public final class Screen {
 	}
 
 	private void drawLegend(float x, float y) {
-		int[] cs = { c.snow, c.rain, dryBar() };
+		int[] cs = { snowBar(), rainBar(), dryLine() };
 		String[] ls = { T.legSnow, T.legRain, T.legDry };
 		for (int k = 0; k < 3; k++) {
-			g.rect(x, y, 16, 16, cs[k]);
+			if (k == 2) g.rect(x, y + 6, 16, DRY_H, cs[k]); // v2.240: liniuță, ca linia joasă din grafic
+			else g.rect(x, y, 16, 16, cs[k]);
 			ltext(false, 20, y - 2, x + 23, ls[k], c.dim);
 			x += 23 + g.width(false, 20, ls[k]) + 22;
 		}
@@ -3993,15 +4005,15 @@ public final class Screen {
 		float ty = ct + ch - Weather.RAIN_PROBABILITY * ch / 100;
 		for (float d = cl; d < cl + cw2; d += 10) g.rect(d, ty, 5, 2, c.dim);
 		for (int k = from; k < to; k++) {
-			float bh = Math.max(4, w.probs[k] * ch / 100), bx = cl + (k - from) * pitch + (pitch - bw) / 2;
-			g.rect(bx, ct + ch - bh, bw, bh, !w.wet[k] ? dryBar() : w.snowy[k] ? c.snow : c.rain);
+			float bh = !w.wet[k] ? DRY_H : Math.max(4, w.probs[k] * ch / 100), bx = cl + (k - from) * pitch + (pitch - bw) / 2;
+			g.rect(bx, ct + ch - bh, bw, bh, !w.wet[k] ? dryLine() : w.snowy[k] ? snowBar() : rainBar());
 			String hr = w.hours.get(k);
 			String lab = clk12 ? Texts.clock(hr, true).replace(":00", "") : hr.length() >= 2 ? hr.substring(0, 2) : hr;
 			ctext(false, fit(false, 22, pitch, lab), ct + ch + 8, bx + bw / 2, lab, c.dim);
 		}
 	}
 
-	/** One bar per hour, height = probability: black rain, dark gray snow, light gray dry. */
+	/** One bar per hour, height = probability: rain in the theme colour, snow a lighter shade, dry a low line (v2.240). */
 	private void drawChart(float cl, float cw, float ct, float ch) {
 		int n = w.probs.length;
 		if (n == 0) return;
@@ -4009,8 +4021,8 @@ public final class Screen {
 		float ty = ct + ch - Weather.RAIN_PROBABILITY * ch / 100;
 		for (float x = cl; x < cl + cw; x += 10) g.rect(x, ty, 5, 2, c.dim);
 		for (int k = 0; k < n; k++) {
-			float bh = Math.max(4, w.probs[k] * ch / 100);
-			int color = !w.wet[k] ? dryBar() : w.snowy[k] ? c.snow : c.rain;
+			float bh = !w.wet[k] ? DRY_H : Math.max(4, w.probs[k] * ch / 100);
+			int color = !w.wet[k] ? dryLine() : w.snowy[k] ? snowBar() : rainBar();
 			float x = cl + k * pitch + (pitch - bw) / 2;
 			g.rect(x, ct + ch - bh, bw, bh, color);
 			if (k % 3 == 0) ltext(false, 23, ct + ch + 8, x, Texts.clock(w.hours.get(k), clk12), c.dim);
@@ -4023,7 +4035,7 @@ public final class Screen {
 		float nx = cl + o * pitch + now.get(Calendar.MINUTE) * pitch / 60;
 		g.poly(new float[] { nx - 8, ct - 8, nx + 8, ct - 8, nx, ct + 3 }, c.accent);
 		ctext(true, 15, ct - 25, nx, T.nowMark, c.accent);
-		float end = ct + ch - Math.max(4, w.probs[o] * ch / 100) - 2;
+		float end = ct + ch - (!w.wet[o] ? DRY_H : Math.max(4, w.probs[o] * ch / 100)) - 2;
 		for (float y = ct + 6; y < end; y += 10) g.rect(nx - 1, y, 2, Math.min(6, end - y), c.accent);
 	}
 
