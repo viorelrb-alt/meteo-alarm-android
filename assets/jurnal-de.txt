@@ -1,4 +1,4 @@
-Aktuelle Version: v.2.240 · 30.11.2026
+Aktuelle Version: v.2.241 · 30.11.2026
 AKTUALISIERUNGEN
 - Feld Neue Version: oben im ⚙︎ ein kurzes Feld, wenn es eine neue Version gibt; ein Tippen darauf startet den Download.
 - Nach Updates suchen, oder das Feld oben in ⚙︎, wenn eine neue Version gefunden wurde. Herunterladen: Das Telefon lädt sie in die Downloads und die App prüft sie; Installieren öffnet die Downloads, wo du auf die Datei tippst. Diese Version überspringen: Sie wird nicht mehr angekündigt. Die App prüft die heruntergeladene Datei: diese App, eine neuere Version, dieselbe Signatur; sonst löscht sie sie. Auf Samsung erinnert sie daran, Auto Blocker auszuschalten; Sicherheit öffnet seine Seite.

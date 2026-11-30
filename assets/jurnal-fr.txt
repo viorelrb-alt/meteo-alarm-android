@@ -1,4 +1,4 @@
-Version actuelle : v.2.240 · 30.11.2026
+Version actuelle : v.2.241 · 30.11.2026
 WIDGETS
 - Décor selon la météo : sur le fond du widget, selon le temps actuel : neige sur le bord, stalactites de glace, brouillard, givre, pluie, orage, vent, chaleur ou soleil. Immobile, redessiné à chaque actualisation ; un interrupteur dans les réglages du widget.
 - Thème de l'application: appui long sur le widget › Paramètres, ou ⚙︎ › Widgets : ville, fond, couleurs (selon la météo, du téléphone, thème de l'application ou sombre).

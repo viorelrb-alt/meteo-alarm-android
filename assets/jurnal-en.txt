@@ -1,4 +1,4 @@
-Current version: v.2.240 · 30.11.2026
+Current version: v.2.241 · 30.11.2026
 MAIN SCREEN
 - Best hours outside: in the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.
 - Biometeo: in the pressure box, a note when the pressure changes fast (3 hPa or more) or tomorrow is 8° colder or warmer; for guidance only.

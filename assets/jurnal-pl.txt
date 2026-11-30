@@ -1,4 +1,4 @@
-Obecna wersja: v.2.240 · 30.11.2026
+Obecna wersja: v.2.241 · 30.11.2026
 AKTUALIZACJE
 - Pole Nowa wersja: krótkie pole u góry ⚙︎, gdy jest nowa wersja; dotknięcie go rozpoczyna pobieranie.
 - Sprawdź aktualizacje albo pole na górze ⚙︎, gdy znaleziono nową wersję. Pobierz: telefon pobiera ją do Pobranych, a aplikacja ją sprawdza; Zainstaluj otwiera Pobrane, gdzie dotykasz pliku. Pomiń tę wersję: nie jest już ogłaszana. Aplikacja sprawdza pobrany plik: ta aplikacja, nowsza wersja, ten sam podpis; w przeciwnym razie go usuwa. Na Samsungu przypomina o wyłączeniu Auto Blocker; Zabezpieczenia otwiera jego stronę.

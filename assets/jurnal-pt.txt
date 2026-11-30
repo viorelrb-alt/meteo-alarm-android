@@ -1,4 +1,4 @@
-Versão atual: v.2.240 · 30.11.2026
+Versão atual: v.2.241 · 30.11.2026
 ATUALIZAÇÕES
 - Caixa Nova versão: uma caixa curta no topo de ⚙︎ quando existe uma nova versão; tocar nela inicia a transferência.
 - Procurar atualizações, ou a caixa no topo de ⚙︎ quando foi encontrada uma nova versão. Transferir: o telemóvel transfere-a para Transferências e a app verifica-a; Instalar abre Transferências, onde toca no ficheiro. Ignorar esta versão: deixa de ser anunciada. A app verifica o ficheiro transferido: esta app, uma versão mais recente, a mesma assinatura; caso contrário, apaga-o. Na Samsung lembra-o de desligar o Auto Blocker; Segurança abre a sua página.

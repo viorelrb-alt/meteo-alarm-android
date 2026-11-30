@@ -1,4 +1,4 @@
-Súčasná verzia: v.2.240 · 30.11.2026
+Súčasná verzia: v.2.241 · 30.11.2026
 AKTUALIZÁCIE
 - Pole Nová verzia: krátke pole hore v ⚙︎, keď existuje nová verzia; ťuknutie naň spustí sťahovanie.
 - Skontrolovať aktualizácie alebo rámček hore v ⚙︎, keď sa našla nová verzia. Stiahnuť: telefón ju stiahne do Stiahnutých a aplikácia ju skontroluje; Inštalovať otvorí Stiahnuté, kde ťuknete na súbor. Preskočiť túto verziu: už sa neohlasuje. Aplikácia skontroluje stiahnutý súbor: táto aplikácia, novšia verzia, rovnaký podpis; inak ho vymaže. Na Samsungu pripomenie vypnúť Auto Blocker; Zabezpečenie otvorí jeho stránku.
