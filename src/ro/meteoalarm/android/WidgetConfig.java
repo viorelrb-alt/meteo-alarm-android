@@ -355,6 +355,35 @@ public final class WidgetConfig extends Activity {
 				pickFont();
 			}
 		})[1];
+		// v2.240 (Viorel 2026-11-30, inventar §11): the decoration by the weather (snow, icicles, fog…).
+		c.addView(divider());
+		LinearLayout dcRow = new LinearLayout(this);
+		dcRow.setGravity(Gravity.CENTER_VERTICAL);
+		dcRow.setPadding((int) (20 * dp), (int) (10 * dp), (int) (16 * dp), (int) (12 * dp));
+		dcRow.addView(text(Tr.t("Weather decoration", "Decor după vreme"), 18, ink, false), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		final Switch dcSwitch = new Switch(this);
+		dcSwitch.setChecked(set.decor);
+		dcSwitch.setContentDescription(Tr.t("Weather decoration", "Decor după vreme"));
+		if (Build.VERSION.SDK_INT >= 23) {
+			android.content.res.ColorStateList on = new android.content.res.ColorStateList(new int[][] { { android.R.attr.state_checked }, {} }, new int[] { accent, dim });
+			dcSwitch.setThumbTintList(on);
+			dcSwitch.setTrackTintList(on);
+		}
+		dcSwitch.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
+			public void onCheckedChanged(android.widget.CompoundButton b, boolean on) {
+				set.decor = on;
+				refresh();
+			}
+		});
+		dcRow.addView(dcSwitch);
+		c.addView(dcRow);
+		// v2.240 (Nimbus idea 12.7): what a tap on the widget does.
+		c.addView(divider());
+		tapValue = choiceRow(c, Tr.t("Tap on the widget", "Atingerea widget-ului"), new View.OnClickListener() {
+			public void onClick(View v) {
+				pickTap();
+			}
+		})[1];
 		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		cl.topMargin = (int) (14 * dp);
 		col.addView(c, cl);
@@ -449,6 +478,7 @@ public final class WidgetConfig extends Activity {
 		colorsValue.setAlpha(set.bg ? 1f : 0.4f);
 		colorsValue.setText(colorsName(set.colors));
 		fontValue.setText(fontName(set.font));
+		if (tapValue != null) tapValue.setText(tapName(set.tap));
 		try {
 			int w = (int) Widget.RW[kind], h = (int) Widget.RH[kind];
 			Bitmap bm = Widget.render(this, d, set, w, h, dp, kind);
@@ -483,6 +513,29 @@ public final class WidgetConfig extends Activity {
 		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Colours", "Culori")).setSingleChoiceItems(names, cur, new DialogInterface.OnClickListener() {
 			public void onClick(DialogInterface d, int k) {
 				set.colors = keys[k];
+				refresh();
+				d.dismiss();
+			}
+		}));
+	}
+
+	private TextView tapValue;
+
+	static String tapName(String k) {
+		return "refresh".equals(k) ? Tr.t("Updates the weather", "Actualizează vremea") : "compass".equals(k) ? Tr.t("Opens the compass", "Deschide busola") : Tr.t("Opens the app", "Deschide aplicația");
+	}
+
+	private void pickTap() {
+		final String[] keys = { "app", "refresh", "compass" };
+		String[] names = new String[3];
+		int cur = 0;
+		for (int k = 0; k < 3; k++) {
+			names[k] = tapName(keys[k]);
+			if (keys[k].equals(set.tap)) cur = k;
+		}
+		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Tap on the widget", "Atingerea widget-ului")).setSingleChoiceItems(names, cur, new DialogInterface.OnClickListener() {
+			public void onClick(DialogInterface d, int k) {
+				set.tap = keys[k];
 				refresh();
 				d.dismiss();
 			}

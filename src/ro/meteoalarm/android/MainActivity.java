@@ -52,6 +52,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	static final String VERSION = "Meteo Alarm Android v2.231";
 	/** v5.25: the widget opened the app (its windows close, the town's main screen shows). */
 	static final String FROM_WIDGET = "fromWidget";
+	/** v2.240 (Nimbus idea 12.7): where a widget's tap leads ("compass"). */
+	static final String WIDGET_GO = "widgetGo";
 	/** v2.030: an earthquake notice opened the app: its bubble with the map shows. */
 	static final String OPEN_QUAKE = "openQuake";
 	/** v2.110: opened from the new-version notice: ⚙︎ › Check for updates. */
@@ -226,6 +228,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		root.addView(foot, new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		root.addView(sheet);
 		quakeWanted = getIntent() != null && getIntent().getBooleanExtra(OPEN_QUAKE, false);
+		widgetGo(getIntent());
 		if (getIntent() != null && getIntent().getBooleanExtra(OPEN_UPDATE, false)) {
 			getIntent().removeExtra(OPEN_UPDATE);
 			Log.i(this, "APP", "deschisă din notificarea de versiune nouă");
@@ -2999,6 +3002,19 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (sheet != null && sheet.isOpen() && sheet.isCancelable()) sheet.hide();
 		if (s != null && pageId != 0) showPage(0);
 		if (view != null) view.invalidate();
+		widgetGo(i);
+	}
+
+	/** v2.240: the widget set to open the compass. */
+	private void widgetGo(Intent i) {
+		if (i == null || !"compass".equals(i.getStringExtra(WIDGET_GO))) return;
+		i.removeExtra(WIDGET_GO);
+		Log.i(this, "APP", "widget: deschid busola");
+		handler.postDelayed(new Runnable() {
+			public void run() {
+				if (!isFinishing() && s != null) onCompass();
+			}
+		}, 600);
 	}
 
 	/** v5.23 (Viorel): a bubble open when the screen turns off (or the app leaves) closes; it came back empty. */
@@ -5062,6 +5078,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Trei linii colorate pentru codurile de avertizare, pe toate widget-urile. Fără coduri: o linie albastră cu prima informare încă valabilă (ex. Brumă)."));
 		help.entry(mini("gear"), Tr.t("Widget settings", "Setările widget-ului"), Tr.t("Hold the widget › Settings, or ⚙︎ › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).",
 				"Ține apăsat pe widget › Setări sau ⚙︎ › Widget-uri: localitatea, fundalul, culorile (după vreme, ale telefonului, tema aplicației sau închis)."));
+		help.entry(mini("widget"), Tr.t("Weather decoration", "Decor după vreme"), Tr.t("On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.",
+				"Pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului."));
+		help.entry(mini("tap"), Tr.t("Tap on the widget", "Atingerea widget-ului"), Tr.t("In the widget's settings: opens the app, updates the weather or opens the compass.", "În setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola."));
 		help.entry(mini("auto"), Tr.t("Refreshing by itself", "Reîmprospătare automată"), Tr.t("Every 15 minutes with the screen on, 30 with it off; MET Norway when Open-Meteo is busy.",
 				"La 15 minute cu ecranul aprins, la 30 cu el stins; MET Norway când Open-Meteo e ocupat."));
 		help.section(Tr.t("Settings & System", "Setări & Sistem"));
