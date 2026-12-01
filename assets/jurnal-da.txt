@@ -1,4 +1,4 @@
-Nuværende version: v.2.281 · 01.12.2026
+Nuværende version: v.2.282 · 01.12.2026
 » Siden Marker med afgrøder pr. delmark, registreringer og høst; ens kort overalt; enklere menu Indstillinger; etiketter og flytning i Byer, Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
 @parcel MARKER
 - Siden Marker som Byer: +, kort, papirkurv, flyt og ⇄ Eksport / Import.

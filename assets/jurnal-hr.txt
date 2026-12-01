@@ -1,4 +1,4 @@
-Trenutačna verzija: v.2.281 · 01.12.2026
+Trenutačna verzija: v.2.282 · 01.12.2026
 » Stranica Parcele s kulturama po podparcelama, zapisima i žetvom; iste karte posvuda; jednostavniji izbornik Postavke; oznake i premještanje u Mjestima, Izbor načina ažuriranja, GPS i slojevi na svim kartama, Pomoć s pretragom; tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
 @parcel PARCELE
 - Stranica Parcele kao Mjesta: +, karta, koš, pomicanje i ⇄ Izvoz / Uvoz.

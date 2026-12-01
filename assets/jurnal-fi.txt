@@ -1,4 +1,4 @@
-Nykyinen versio: v.2.281 · 01.12.2026
+Nykyinen versio: v.2.282 · 01.12.2026
 » Lohkot-sivu osalohkokohtaisine kasveineen, kirjauksineen ja satoineen; samat kartat kaikkialla; yksinkertaisempi Asetukset-valikko; tunnisteet ja siirtäminen Paikkakunnissa, Päivitystilan valinta, GPS ja tasot kaikilla kartoilla, Ohje haulla; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
 @parcel PELTOLOHKOT
 - Lohkot-sivu kuten Paikkakunnat: +, kartta, roskakori, siirto ja ⇄ Vienti / Tuonti.

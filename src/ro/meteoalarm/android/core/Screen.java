@@ -567,7 +567,10 @@ public final class Screen {
 				st.area[1] += dy;
 				keepIn(st.area, top, bot);
 			}
-		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine, wxMe })
+		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine, wxMe, wxLegArea })
+			if (a[2] > 0) a[1] += dy;
+		// v2.282 (Viorel's log 01.12): the layer column moves with the page too, or its taps missed.
+		for (float[] a : wxBox)
 			if (a[2] > 0) a[1] += dy;
 		for (int j = 0; j < parts; j++) partArea[j][1] += dy;
 		keepIn(nowArea, top, bot);
