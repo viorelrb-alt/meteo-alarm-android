@@ -1,5 +1,9 @@
-Nuvarande version: v.2.283 · 01.12.2026
-» Sidan Skiften med grödor per delskifte, registreringar och skörd; samma kartor överallt; enklare menyn Inställningar; etiketter och flytt i Orter, Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+Nuvarande version: v.2.284 · 01.12.2026
+» Kort sagt, vad version 2.280 – 2.284 ger:
+»@parcel Skiften|Grödor per delskifte, registreringar och skörd.
+»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
+»@gear Inställningar|En enklare meny.
+»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen.
 @parcel SKIFTEN
 - Sidan Skiften som Orter: +, karta, papperskorg, flytta och ⇄ Export / Import.
 - Skiftets sida: nuvarande gröda per delskifte, Bevattning, Mätning, Behandling, Anteckning och hela historiken.
@@ -16,9 +20,8 @@ Nuvarande version: v.2.283 · 01.12.2026
 @bell AVISERINGAR
 - Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
 @update UPPDATERINGAR
-- Uppdateringsläge ▾: Från Nedladdningar eller Från appen (med varning från Play Protect).
+- Uppdateringsläge ▾: Från webbläsaren eller Från appen (med varning från Play Protect).
 - Efter en ny nedladdning hamnar den gamla APK:n i papperskorgen.
-- Den nya versionen hamnar i Hämtade filer och kontrolleras före installationen.
 - Du kan hoppa över en version.
 @widget WIDGETAR
 - Dekor efter vädret: snö, dimma, regn, sol…

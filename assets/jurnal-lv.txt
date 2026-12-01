@@ -1,5 +1,9 @@
-Pašreizējā versija: v.2.283 · 01.12.2026
-» Lapa Lauki ar kultūrām pa apakšlaukiem, ierakstiem un ražu; vienādas kartes visur; vienkāršāka izvēlne Iestatījumi; etiķetes un pārvietošana Vietās, Atjaunināšanas režīma izvēle, GPS un slāņi visās kartēs, Palīdzība ar meklēšanu; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+Pašreizējā versija: v.2.284 · 01.12.2026
+» Īsumā, ko sniedz versijas 2.280 – 2.284:
+»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža.
+»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
+»@gear Iestatījumi|Vienkāršāka izvēlne.
+»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu.
 @parcel LAUKI
 - Lapa Lauki kā Vietas: +, karte, atkritne, pārvietošana un ⇄ Eksports / Imports.
 - Lauka lapa: pašreizējā kultūra pa apakšlaukiem, Apūdeņošana, Mērījums, Apstrāde, Piezīme un visa vēsture.
@@ -16,9 +20,8 @@ Pašreizējā versija: v.2.283 · 01.12.2026
 @bell PAZIŅOJUMI
 - Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.
 @update ATJAUNINĀJUMI
-- Atjaunināšanas režīms ▾: No Lejupielādēm vai No lietotnes (ar Play Protect brīdinājumu).
+- Atjaunināšanas režīms ▾: No pārlūka vai No lietotnes (ar Play Protect brīdinājumu).
 - Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
-- Jaunā versija nonāk Lejupielādēs un tiek pārbaudīta pirms instalēšanas.
 - Versiju var izlaist.
 @widget LOGRĪKI
 - Rotājums pēc laikapstākļiem: sniegs, migla, lietus, saule…

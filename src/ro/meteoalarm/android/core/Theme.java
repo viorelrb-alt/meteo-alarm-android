@@ -190,7 +190,7 @@ public final class Theme {
 		return fg;
 	}
 
-	private static int mix(int a, int b, float t) {
+	public static int mix(int a, int b, float t) {
 		int r = Math.round(((a >> 16) & 255) * (1 - t) + ((b >> 16) & 255) * t), g = Math.round(((a >> 8) & 255) * (1 - t) + ((b >> 8) & 255) * t),
 				bl = Math.round((a & 255) * (1 - t) + (b & 255) * t);
 		return 0xFF000000 | r << 16 | g << 8 | bl;

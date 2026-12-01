@@ -1,5 +1,9 @@
-Huidige versie: v.2.283 · 01.12.2026
-» Pagina Percelen met gewassen per deelperceel, registraties en oogst; kaarten overal gelijk; eenvoudiger instellingenmenu; labels en verplaatsen bij Plaatsen, Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
+Huidige versie: v.2.284 · 01.12.2026
+» Kort gezegd, wat versies 2.280 – 2.284 brengen:
+»@parcel Percelen|Gewassen per deelperceel, registraties en oogst.
+»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
+»@gear Instellingen|Een eenvoudiger menu.
+»@update Updates|Download in de browser; zijn Openen start de installatie.
 @parcel PERCELEN
 - De pagina Percelen zoals Plaatsen: +, kaart, prullenbak, verplaatsen en ⇄ Export / Import.
 - De perceelpagina: huidig gewas per deelperceel, Beregening, Meting, Behandeling, Notitie en de hele geschiedenis.
@@ -16,9 +20,8 @@ Huidige versie: v.2.283 · 01.12.2026
 @bell MELDINGEN
 - Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.
 @update UPDATES
-- Updatemodus ▾: Uit Downloads of Uit de app (met waarschuwing van Play Protect).
+- Updatemodus ▾: Uit de browser of Uit de app (met waarschuwing van Play Protect).
 - Na een nieuwe download gaat de oude APK naar de prullenbak.
-- De nieuwe versie komt in Downloads en wordt vóór de installatie gecontroleerd.
 - Je kunt een versie overslaan.
 @widget WIDGETS
 - Decoratie naar het weer: sneeuw, mist, regen, zon…

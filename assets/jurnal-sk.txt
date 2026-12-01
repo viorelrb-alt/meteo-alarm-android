@@ -1,5 +1,9 @@
-Súčasná verzia: v.2.283 · 01.12.2026
-» Stránka Pozemky s plodinami na čiastkových parcelách, záznamami a zberom; mapy všade rovnaké; jednoduchšie menu Nastavenia; štítky a presúvanie v Obciach, Voľba režimu aktualizácie, GPS a vrstvy na všetkých mapách, Pomocník s hľadaním; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
+Súčasná verzia: v.2.284 · 01.12.2026
+» Stručne, čo prinášajú verzie 2.280 – 2.284:
+»@parcel Pozemky|Plodiny na čiastkových pozemkoch, záznamy a zber.
+»@map Mapy|Vrstvy, legenda a ▶ rovnaké na všetkých mapách.
+»@gear Nastavenia|Jednoduchšia ponuka.
+»@update Aktualizácie|Stiahnutie v prehliadači; jeho Otvoriť spustí inštaláciu.
 @parcel POZEMKY
 - Stránka Pozemky ako Obce: +, mapa, kôš, presun a ⇄ Export / Import.
 - Stránka parcely: súčasná plodina na čiastkových parcelách, Zavlažovanie, Meranie, Ošetrenie, Poznámka a celá história.
@@ -16,9 +20,8 @@ Súčasná verzia: v.2.283 · 01.12.2026
 @bell UPOZORNENIA
 - Ranný súhrn (6–10): max./min., najlepšie hodiny vonku, biometeo.
 @update AKTUALIZÁCIE
-- Režim aktualizácie ▾: Zo Stiahnutých súborov alebo Z aplikácie (s varovaním Play Protect).
+- Režim aktualizácie ▾: Z prehliadača alebo Z aplikácie (s varovaním Play Protect).
 - Po novom stiahnutí ide starý APK do koša.
-- Nová verzia ide do Stiahnutých a pred inštaláciou sa overí.
 - Verziu môžeš preskočiť.
 @widget MINIAPLIKÁCIE
 - Ozdoba podľa počasia: sneh, hmla, dážď, slnko…

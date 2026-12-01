@@ -1,5 +1,9 @@
-Versión actual: v.2.283 · 01.12.2026
-» Página Parcelas con cultivos por subparcela, registros y cosecha; mapas iguales en todas partes; menú Ajustes más simple; etiquetas y mover en Localidades, Modo de actualización a elegir, GPS y capas en todos los mapas, Ayuda con búsqueda; tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
+Versión actual: v.2.284 · 01.12.2026
+» En resumen, lo que traen las versiones 2.280 – 2.284:
+»@parcel Parcelas|Cultivos por subparcela, registros y cosecha.
+»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas.
+»@gear Ajustes|Un menú más sencillo.
+»@update Actualizaciones|Descarga en el navegador; su Abrir inicia la instalación.
 @parcel PARCELAS
 - La página Parcelas como Localidades: +, mapa, papelera, mover y ⇄ Exportar / Importar.
 - La página de la parcela: cultivo actual por subparcela, Riego, Medición, Tratamiento, Nota y todo el historial.
@@ -16,9 +20,8 @@ Versión actual: v.2.283 · 01.12.2026
 @bell NOTIFICACIONES
 - Resumen matinal (6–10): máx./mín., las mejores horas al aire libre, biometeo.
 @update ACTUALIZACIONES
-- Modo de actualización ▾: Desde Descargas o Desde la app (con aviso de Play Protect).
+- Modo de actualización ▾: Desde el navegador o Desde la app (con aviso de Play Protect).
 - Tras una descarga nueva, el APK antiguo va a la papelera.
-- La nueva versión va a Descargas y se comprueba antes de instalarla.
 - Puedes saltarte una versión.
 @widget WIDGETS
 - Decoración según el tiempo: nieve, niebla, lluvia, sol…

@@ -1,5 +1,9 @@
-Versão atual: v.2.283 · 01.12.2026
-» Página Parcelas com culturas por subparcela, registos e colheita; mapas iguais em todo o lado; menu Definições mais simples; etiquetas e mover nas Localidades, Modo de atualização à escolha, GPS e camadas em todos os mapas, Ajuda com pesquisa; a tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+Versão atual: v.2.284 · 01.12.2026
+» Em resumo, o que trazem as versões 2.280 – 2.284:
+»@parcel Parcelas|Culturas por subparcela, registos e colheita.
+»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas.
+»@gear Definições|Um menu mais simples.
+»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação.
 @parcel PARCELAS
 - A página Parcelas como Localidades: +, mapa, lixo, mover e ⇄ Exportar / Importar.
 - A página da parcela: cultura atual por subparcela, Rega, Medição, Tratamento, Nota e todo o histórico.
@@ -16,9 +20,8 @@ Versão atual: v.2.283 · 01.12.2026
 @bell NOTIFICAÇÕES
 - Resumo da manhã (6–10): máx./mín., as melhores horas ao ar livre, biometeo.
 @update ATUALIZAÇÕES
-- Modo de atualização ▾: Das Transferências ou Da app (com aviso do Play Protect).
+- Modo de atualização ▾: Do navegador ou Da app (com aviso do Play Protect).
 - Após uma nova transferência, o APK antigo vai para o lixo.
-- A nova versão vai para Transferências e é verificada antes de instalar.
 - Podes saltar uma versão.
 @widget WIDGETS
 - Decoração conforme o tempo: neve, nevoeiro, chuva, sol…

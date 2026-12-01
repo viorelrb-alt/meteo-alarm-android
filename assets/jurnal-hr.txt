@@ -1,5 +1,9 @@
-Trenutačna verzija: v.2.283 · 01.12.2026
-» Stranica Parcele s kulturama po podparcelama, zapisima i žetvom; iste karte posvuda; jednostavniji izbornik Postavke; oznake i premještanje u Mjestima, Izbor načina ažuriranja, GPS i slojevi na svim kartama, Pomoć s pretragom; tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
+Trenutačna verzija: v.2.284 · 01.12.2026
+» Ukratko, što donose verzije 2.280 – 2.284:
+»@parcel Parcele|Kulture po podparcelama, zapisi i berba.
+»@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
+»@gear Postavke|Jednostavniji izbornik.
+»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju.
 @parcel PARCELE
 - Stranica Parcele kao Mjesta: +, karta, koš, pomicanje i ⇄ Izvoz / Uvoz.
 - Stranica parcele: trenutačna kultura po podparcelama, Navodnjavanje, Mjerenje, Tretman, Bilješka i cijela povijest.
@@ -16,9 +20,8 @@ Trenutačna verzija: v.2.283 · 01.12.2026
 @bell OBAVIJESTI
 - Jutarnji sažetak (6–10): maks./min., najbolji sati vani, biometeo.
 @update AŽURIRANJA
-- Način ažuriranja ▾: Iz Preuzimanja ili Iz aplikacije (s upozorenjem Play Protecta).
+- Način ažuriranja ▾: Iz preglednika ili Iz aplikacije (s upozorenjem Play Protecta).
 - Nakon novog preuzimanja stari APK ide u koš.
-- Nova verzija ide u Preuzimanja i provjerava se prije instalacije.
 - Možeš preskočiti verziju.
 @widget WIDGETI
 - Ukras prema vremenu: snijeg, magla, kiša, sunce…

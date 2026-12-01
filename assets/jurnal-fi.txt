@@ -1,5 +1,9 @@
-Nykyinen versio: v.2.283 · 01.12.2026
-» Lohkot-sivu osalohkokohtaisine kasveineen, kirjauksineen ja satoineen; samat kartat kaikkialla; yksinkertaisempi Asetukset-valikko; tunnisteet ja siirtäminen Paikkakunnissa, Päivitystilan valinta, GPS ja tasot kaikilla kartoilla, Ohje haulla; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+Nykyinen versio: v.2.284 · 01.12.2026
+» Lyhyesti, mitä versiot 2.280 – 2.284 tuovat:
+»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato.
+»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
+»@gear Asetukset|Yksinkertaisempi valikko.
+»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen.
 @parcel PELTOLOHKOT
 - Lohkot-sivu kuten Paikkakunnat: +, kartta, roskakori, siirto ja ⇄ Vienti / Tuonti.
 - Lohkon sivu: nykyinen kasvi osalohkoittain, Kastelu, Mittaus, Käsittely, Muistiinpano ja koko historia.
@@ -16,9 +20,8 @@ Nykyinen versio: v.2.283 · 01.12.2026
 @bell ILMOITUKSET
 - Aamukooste (6–10): ylin ja alin, parhaat tunnit ulkona, biosää.
 @update PÄIVITYKSET
-- Päivitystila ▾: Latauksista tai Sovelluksesta (Play Protectin varoituksella).
+- Päivitystila ▾: Selaimesta tai Sovelluksesta (Play Protectin varoituksella).
 - Uuden latauksen jälkeen vanha APK siirtyy roskakoriin.
-- Uusi versio menee Latauksiin ja tarkistetaan ennen asennusta.
 - Voit ohittaa version.
 @widget WIDGETIT
 - Koristelu sään mukaan: lunta, sumua, sadetta, aurinkoa…
