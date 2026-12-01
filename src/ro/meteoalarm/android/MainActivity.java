@@ -3808,7 +3808,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (us) seedUSFavs();
 		// v2.200 (Viorel): "Towns", with farmer mode "Towns & Parcels" (the parcels in the same card).
 		final boolean farmer = prefs.getBoolean("farmer", false);
-		p.section(farmer ? Tr.t("Towns & Parcels", "Localități & Parcele") : Tr.t("Towns", "Localități"), false);
+		// v2.281 (Viorel 01.12): the section is called "Locații".
+		p.section(farmer ? Tr.t("Towns & Parcels", "Locații & Parcele") : Tr.t("Towns", "Locații"), false);
 		final Runnable towns = new Runnable() {
 			public void run() {
 				onCity(s.btnMenu);

@@ -1,4 +1,4 @@
-Versión actual: v.2.280 · 01.12.2026
+Versión actual: v.2.281 · 01.12.2026
 » Página Parcelas con cultivos por subparcela, registros y cosecha; mapas iguales en todas partes; menú Ajustes más simple; etiquetas y mover en Localidades, Modo de actualización a elegir, GPS y capas en todos los mapas, Ayuda con búsqueda; tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
 @parcel PARCELAS
 - La página Parcelas como Localidades: +, mapa, papelera, mover y ⇄ Exportar / Importar.

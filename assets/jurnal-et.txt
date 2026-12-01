@@ -1,4 +1,4 @@
-Praegune versioon: v.2.280 · 01.12.2026
+Praegune versioon: v.2.281 · 01.12.2026
 » Leht Põllud osapõldude kultuuride, kirjete ja koristusega; kõikjal ühesugused kaardid; lihtsam Seadete menüü; sildid ja teisaldamine asulates, Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
 @parcel PÕLLULAPID
 - Leht Põllud nagu Asulad: +, kaart, prügikast, liigutamine ja ⇄ Eksport / Import.
