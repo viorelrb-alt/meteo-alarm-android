@@ -1,4 +1,4 @@
-Versiunea curentă: v.2.281 · 01.12.2026
+Versiunea curentă: v.2.282 · 01.12.2026
 » Pagina Parcele cu culturi pe subparcele, înregistrări și recoltă; hărți la fel peste tot; meniul Setări simplificat; etichete și mutare în Localități, Mod actualizare la alegere, GPS și straturi pe toate hărțile, Ajutor cu căutare; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
 @parcel PARCELE
 - Pagina Parcele ca Localități: +, hartă, coș, mutare și ⇄ Export / Import.

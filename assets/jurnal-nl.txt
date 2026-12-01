@@ -1,4 +1,4 @@
-Huidige versie: v.2.281 · 01.12.2026
+Huidige versie: v.2.282 · 01.12.2026
 » Pagina Percelen met gewassen per deelperceel, registraties en oogst; kaarten overal gelijk; eenvoudiger instellingenmenu; labels en verplaatsen bij Plaatsen, Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
 @parcel PERCELEN
 - De pagina Percelen zoals Plaatsen: +, kaart, prullenbak, verplaatsen en ⇄ Export / Import.

@@ -1,4 +1,4 @@
-Současná verze: v.2.281 · 01.12.2026
+Současná verze: v.2.282 · 01.12.2026
 » Stránka Pozemky s plodinami na dílčích parcelách, záznamy a sklizní; mapy všude stejné; jednodušší menu Nastavení; štítky a přesouvání v Obcích, Volba režimu aktualizace, GPS a vrstvy na všech mapách, Nápověda s hledáním; tvoje poloha GPS na mapě, ranní souhrn, ověřené aktualizace a widgety se zdobením podle počasí.
 @parcel POZEMKY
 - Stránka Pozemky jako Obce: +, mapa, koš, přesun a ⇄ Export / Import.

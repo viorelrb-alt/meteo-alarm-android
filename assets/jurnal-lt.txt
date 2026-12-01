@@ -1,4 +1,4 @@
-Dabartinė versija: v.2.281 · 01.12.2026
+Dabartinė versija: v.2.282 · 01.12.2026
 » Puslapis Laukai su kultūromis daliniuose laukuose, įrašais ir derliumi; vienodi žemėlapiai visur; paprastesnis meniu Nustatymai; žymės ir perkėlimas Vietovėse, Atnaujinimo būdo pasirinkimas, GPS ir sluoksniai visuose žemėlapiuose, Pagalba su paieška; tavo GPS vieta žemėlapyje, rytinė santrauka, patikrinti atnaujinimai ir pagal orus papuošti valdikliai.
 @parcel SKLYPAI
 - Puslapis Laukai kaip Vietovės: +, žemėlapis, šiukšlinė, perkėlimas ir ⇄ Eksportas / Importas.
