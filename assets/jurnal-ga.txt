@@ -1,16 +1,20 @@
-Leagan reatha: v.2.270 · 30.11.2026
-» Lipéid agus bogadh i mBailte, Rogha an mhóid nuashonraithe, GPS agus sraitheanna ar gach léarscáil, Cabhair le cuardach; do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
+Leagan reatha: v.2.280 · 01.12.2026
+» Leathanach na bPáirceanna le barra in aghaidh na fophháirce, taifid agus fómhar; na léarscáileanna céanna i ngach áit; roghchlár Socruithe níos simplí; lipéid agus bogadh i mBailte, Rogha an mhóid nuashonraithe, GPS agus sraitheanna ar gach léarscáil, Cabhair le cuardach; do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
+@parcel CEAPACHA
+- Leathanach na bPáirceanna mar Bailte: +, léarscáil, bosca bruscair, bogadh agus ⇄ Easpórtáil / Iompórtáil.
+- Leathanach na páirce: an barr reatha in aghaidh na fophháirce, Uisciú, Tomhas, Cóireáil, Nóta agus an stair ar fad.
+- Roinnt i suas le 4 fhophháirc, daite de réir an bhairr; "Bainte?" nuair a bhíonn an barr aibí.
 @help CABHAIR
 - Rannóg amháin ag an am, le cuardach; taispeántar an toradh i lár an scáileáin.
 @map LÉARSCÁIL AIMSIRE
 - Léarscáileanna Ceapach, cuardaigh agus crith talún: ponc GPS, ⌖ agus sraitheanna ≡; ▶ ar léarscáil na gCeapach.
 - Is é an ponc gorm do ghuthán; láraíonn an cnaipe ⌖ an léarscáil ort.
 - Sneachta in áit Báistí nuair a bhíonn sé ag cur sneachta; taispeánann an barra dathanna an raon ar an léarscáil.
+- Colún na gciseal, an eochair agus ▶ mar ar léarscáil na bPáirceanna; seinneann ▶ na huaireanta timpeall ar an nóiméad a bhrúnn tú é.
 @city BAILTE
 - Brú fada: tic, bog leis an gcomhartha bogtha, Lipéad (Baile, Feirm nó d’ainm féin) agus Scrios.
 @bell FÓGRAÍ
 - Achoimre na maidine (6–10): uas./íos., na huaireanta is fearr amuigh, bithaimsir.
-- Osclaíonn ⚙︎ › Fógraí › Ceadanna leathanach na gceadanna.
 @update NUASHONRUITHE
 - Mód nuashonraithe ▾: Ó Íoslódálacha nó Ón aip (le rabhadh Play Protect).
 - Tar éis íoslódáil nua, téann an sean-APK sa bhruscar.
@@ -21,6 +25,8 @@ Leagan reatha: v.2.270 · 30.11.2026
 - Tapáil: an aip, athnuachan nó an compás.
 @check SULA DTOSAÍONN TÚ
 - Na ceadanna go léir ar leathanach amháin.
+@gear SOCRUITHE
+- Gan Feidhmeanna casta: Feirmeoir agus Ceadanna i gCóras agus tacaíocht; Creathanna talún agus Giuirléidí i bhFoláirimh agus iompar.
 = Feabhsuithe dearaidh agus ceartúcháin ar fhabhtanna a tuairiscíodh.
 
 Leagan 2 (v.2.000 – v.2.241)

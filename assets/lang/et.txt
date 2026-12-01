@@ -1983,3 +1983,212 @@ unavailable	pole saadaval
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Nupud näitavad oma nimesid 3 sekundit, siis ainult ikoone; ‹ voldib need kokku, › näitab nimesid uuesti.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legend ja tunnid on kaardi all ühes reas, rõhtpaigutuses sama laiad kui püstpaigutuses.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avab asulate loendi; igal asulal on oma pea-ekraan loendi järjekorras (esimene: vidinad ja teated). Luup: kaart otsinguga (kõigepealt sinu riik), Üksikasjad ja Lisa. Pikk vajutus asulal või ülal olev teisaldusmärk avab muutmise: märgid asulaid, lohistad kaardi teisaldusmärki üles või alla, Silt (Kodu, Talu või sinu enda nimi) ja Kustuta (mitte kunagi viimane asula).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Praegune kultuur
+ subparcels	 osapõldu
+Record	Salvesta
+Irrigation	Niisutus
+Measurement	Mõõtmine
+Treatment	Pritsimine
+Note	Märkus
+Last records	Viimased kirjed
+All the history ›	Kogu ajalugu ›
+no crop yet	veel kultuurita
+variety 	sort 
+day 	päev 
+to be sown 	külvata 
+not sown yet	veel külvamata
+sown in 	külvatud: 
+choose it with the pencil (Edit)	vali see pliiatsiga (Muuda)
+Phase: 	Faas: 
+before emergence	enne tärkamist
+seen in the field	nähtud põllul
+harvest ~	koristus ~
+Tap for the phase	Puuduta faasi nägemiseks
+Have you harvested the 	Koristatud: 
+Ripening estimated from 	Valmimine hinnanguliselt alates 
+Not yet	Veel mitte
+Later	Hiljem
+Where	Kus
+Whole parcel	Kogu põld
+change	muuda
+Time	Aeg
+Saved in the parcel's history	Salvestatud põllu ajalukku
+Delete this record	Kustuta see kirje
+Deleted; it can be brought back from the history's bin.	Kustutatud; saab ajaloo prügikastist tagasi tuua.
+Note (optional)	Märkus (valikuline)
+drip, 6 hours	tilkniisutus, 6 tundi
+The same as last time	Sama mis eelmisel korral
+whole parcel	kogu põld
+1 mm on 1 ha = 10 m³ of water.	1 mm 1 ha kohta = 10 m³ vett.
+Write the amount	Kirjuta kogus
+m³ needs the parcel's area; write mm	m³ jaoks on vaja põllu pindala; kirjuta mm
+Rain (gauge), mm	Vihm (mõõtur), mm
+Soil moisture, %	Mulla niiskus, %
+Low temp., °C	Min temp., °C
+High temp., °C	Max temp., °C
+You saw	Nägid
+Hail	Rahe
+Glaze ice	Jäide
+Pooling	Liigniiskus
+The estimate for today: rain 	Tänane hinnang: vihm 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Täida ainult see, mida mõõtsid. Sinu väärtused asendavad selle päeva hinnangu statistikas ja näidatakse kui „mõõdetud“.
+Fill in at least one value	Täida vähemalt üks väärtus
+Product	Preparaat
+e.g. Fungicide X	nt Fungitsiid X
+Used before:	Varem kasutatud:
+Fungicide	Fungitsiid
+Insecticide	Insektitsiid
+Herbicide	Herbitsiid
+Foliar	Lehekaudne
+Dose (optional)	Doos (valikuline)
+Write the product	Kirjuta preparaat
+No hourly weather kept for that time.	Selle aja kohta pole tunnipõhist ilma salvestatud.
+At 	Kell 
+no rain in 12 h	12 h vihmata
+rain in 12 h: 	vihm 12 h jooksul: 
+good for spraying	sobib pritsimiseks
+only with care	ainult ettevaatlikult
+not good for spraying	ei sobi pritsimiseks
+what you saw or did	mida nägid või tegid
+Write the note	Kirjuta märkus
+Phase · 	Faas · 
+Estimated: 	Hinnanguline: 
+Have you seen another phase?	Kas nägid teist faasi?
+Date seen	Nägemise kuupäev
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Nähtud faas kuvatakse sinise täpiga ja läheb ajalukku; järgmised hinnangud lähtuvad sellest.
+Harvest date	Koristuse kuupäev
+Yield (optional), t/ha	Saak (valikuline), t/ha
+Total	Kokku
+moisture 14%	niiskus 14%
+ The other subparcels keep their crops.	 Teised osapõllud jätavad oma kultuurid.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Pärast salvestamist läheb kultuur põllu ajalukku ja põld puhkab järgmise kultuurini.
+estimated 	hinnanguline 
+hoarfrost	härmatis
+hail	rahe
+glaze ice	jäide
+pooling	liigniiskus
+Measured	Mõõdetud
+Phase seen	Faas nähtud
+Sown	Külvatud
+Crop chosen	Kultuur valitud
+Harvested	Koristatud
+Parcel split	Põld jagatud
+Parcel joined back	Põld uuesti ühendatud
+History started	Ajalugu alustatud
+from the parcel's earlier data	põllu varasematest andmetest
+History · 	Ajalugu · 
+Nothing recorded yet.	Veel pole midagi salvestatud.
+Deleted · tap to bring back	Kustutatud · puuduta tagasi toomiseks
+A tap on a record changes its date or values, or deletes it.	Kirje puudutamine muudab selle kuupäeva või väärtusi või kustutab selle.
+Loading the hours…	Tundide laadimine…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Veerg vasakul, nagu kaardil Põllud: kokkuvolditult näitab see vaadet (Kaart või Satelliit), sisselülitatud kihti (rõngaga) ja ⌄; puudutus avab selle. Pilved, Temperatuurid ja Vihm (Lumi, kui sajab lund), üks korraga; sisselülitatu puudutus lülitab selle välja. Vihm on hall, kui lähedal ei saja praegu ega järgmise 2 tunni jooksul.
+A choice, ⌃ or 5 seconds without a touch fold it.	Valik, ⌃ või 5 sekundit puudutuseta voldivad selle kokku.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Legend ja tunnid on ühes reas kaardi allosas, samade ümarate nurkadega nagu teised kastid. Need jäävad kokkuvolditult õhukeseks jooneks; puudutus avab need mõneks sekundiks.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, teema värvi, avab mõlemad kastid ja mängib tunnid ükshaaval: 6 enne ja 6 pärast vajutamise hetke (vanemad tunnid laaditakse esmalt uuesti). Pärast ühte ringi volditakse need kokku. Kõigil kaartidel sama.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kaardid Põllud, otsing ja maavärinad näitavad samuti sinu sinist täppi; ⌖ tsentreerib kaardi sinule, ≡ valib Kaardi või Satelliidi ja ilmakihi. Sisselülitatud kihiga töötavad legend ja ▶ nagu ilmakaardil.
+Parcels page	Leht Põllud
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Põllud avab põldude loendi, nagu Asulad. Iga kaart: nimi, pindala, osapõllud, kultuuride värvid, temperatuur, pritsimise hinnang ja hoiatus.
+＋ adds a parcel on the map.	＋ lisab põllu kaardile.
+The map shows all the parcels (see Parcels below).	Kaart näitab kõiki põlde (vt Põllud allpool).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Prügikast hoiab kustutatud põlde 15 päeva; punane täpp loeb neid.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Liigutamismärk või pikk vajutus kaardil avab muutmise: märgi põllud, lohista kaarti üles või alla, all Muuda ja Kustuta.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksport / Import: viib asulad, põllud koos kultuuride ajalooga ja seaded faili kaudu teise telefoni.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Kaardi puudutus avab põllu lehe; „Koristatud? ›“ küsib koristuse kohta.
+Parcel page: crops	Põllu leht: kultuurid
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	PRAEGUNE KULTUUR: kaart iga osapõllu kohta faasi, hooaja riba ja hinnangulise koristusega.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Kultuurikaardi puudutus näitab faase; nähtud faas asendab hinnangu (sinine täpp).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Niisutus: mm või m³, kus ja „sama mis eelmisel korral“; läheb veebilanssi.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Mõõtmine: sinu mõõdetud vihm, mulla niiskus või temperatuur; asendab selle päeva hinnangud.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Pritsimine: preparaat (sinu loendist), tüüp ja doos; kontroll ütleb, kas ilm seda lubab.
+Note: any text, with its date.	Märkus: mis tahes tekst kuupäevaga.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Nende all viimased kirjed; Kogu ajalugu näitab neid aastate kaupa, muudab neid ja toob kustutatud tagasi.
+Split into subparcels	Jagamine osapõldudeks
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Pliiats › JAGAMINE: kuni 4 osapõldu (nt 4A–4D), igaühel oma kultuur, sort, külvikuupäev ja hinnanguline koristus.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Lohista satelliitvaates joone 2 punkti mööda serva; Pikuti / Risti pöörab seda, ± Teine joon lisab kolmanda ja neljanda tüki; ✎ kirjutab punktid.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Iga tükk saab oma kultuuritüübi värvi (teravili kuldne, reakultuurid roheline, köögiviljad oranž, viljapuuaiad ja viinamarjad lilla, söödakultuurid türkiis).
+The shares can be corrected by hand; the declared area is shared out by them.	Osakaale saab käsitsi parandada; deklareeritud pindala jagatakse nende järgi.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Valmis, siis Salvesta muutmislehel; Ühenda uuesti teeb jälle ühe põllu. Statistikat saab vaadata osapõldude kaupa.
+Did you harvest?	Koristatud?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Kui kultuur peaks olema valmis (soojasumma külvist või sinu määratud kuupäev), küsivad põllu leht ja teavitus üks kord; Veel mitte küsib uuesti 7 päeva pärast. Jah salvestab koristuse ja osapõld on valmis uueks kultuuriks.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kaardinupp lehel Põllud: kaart põldude kaartidega (püstises rida all, rõhtsas veerg paremal). Hoitakse ainult selles telefonis.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Akna allosa riba: Vidinad, Load, Logi, Uuendus, Jaga, Abi, Teave. Üles tõmmatuna näitab see nimesid ikoonide all.
+Location, Notifications and Run in the background on one page, each with Allow.	Asukoht, Teavitused ja Taustal töötamine ühel lehel, igaüks nupuga Luba.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lehel Põllud ülemine nupp ⇄: viib sinu asulad, lemmikud, põllud (koos kultuuride ajalooga) ja seaded faili kaudu teise seadmesse.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › ⇄ Eksport / Import.
+Area from the corners	Pindala nurkadest
+Declared area	Deklareeritud pindala
+ha, optional	ha, valikuline
+Declared area, hectares	Deklareeritud pindala, hektarit
+The statistics use the declared area when there is one.	Statistika kasutab deklareeritud pindala, kui see on olemas.
+Split	Jagamine
+Not split	Jagamata
+one crop on the whole parcel	üks kultuur kogu põllul
+Put the parcel's corners on the map first.	Pane esmalt põllu nurgad kaardile.
+Join back	Ühenda uuesti
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kultuuri või külvikuupäeva muutus kirjutatakse põllu ajalukku; varasemad andmed jäävad sinna.
+Crop · 	Kultuur · 
+Variety / hybrid	Sort / hübriid
+optional	valikuline
+Harvest (set by you)	Koristus (sinu määratud)
+Estimated harvest (from degree-days)	Hinnanguline koristus (soojasummast)
+Auto	Auto
+Join the parcel back?	Kas ühendada põld uuesti?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Jagamisjooned kaovad; põld jätab esimese osapõllu kultuuri. Ajalugu hoiab iga osapõllu andmeid.
+Join	Ühenda
+the crop should be ripe. Record the harvest on the parcel's page.	kultuur peaks olema valmis. Salvesta koristus põllu lehel.
+Show the legend	Näita legendi
+Select parcels	Vali põllud
+1 selected	1 valitud
+The parcels on the map	Põllud kaardil
+Bin: deleted parcels, restore	Prügikast: kustutatud põllud, taasta
+Edit the parcels: move, edit, delete	Muuda põlde: liiguta, muuda, kustuta
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Põlde veel pole. Lisa esimene: selle koht kaardil, nurgad, siis kultuur.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Puuduta põldu selle märkimiseks. Hoia paremal liigutamismärki ja lohista üles või alla: loendi järjekord on põldude ekraanide järjekord.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Puuduta põldu selle avamiseks; hoia seda põldude liigutamiseks, muutmiseks või kustutamiseks.
+Tick one parcel to edit it.	Märgi muutmiseks üks põld.
+Tick the parcels to delete.	Märgi kustutatavad põllud.
+no crop	kultuurita
+Good 	Hea 
+wind	tuul
+frost	külm
+cold	jahe
+heat	kuumus
+No spraying: 	Mitte pritsida: 
+No spraying	Mitte pritsida
+Have you harvested?	Koristatud?
+Have you harvested? ›	Koristatud? ›
++ irrigation 	+ niisutus 
+Moved to the bin: 	Viidud prügikasti: 
+Back without changes	Tagasi muutmata
+Split 	Jaga: 
+Split points	Jagamispunktid
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Lohista punkti mööda serva või kirjuta selle koordinaadid (✎). Värvid järgivad iga osapõllu kultuuritüüpi.
+Shares	Osakaalud
+Length + width	Pikkus + laius
+Along the length	Pikuti
+Across	Risti
+Second line	Teine joon
+winter cereals	taliteravili
+row crops	reakultuurid
+vegetables	köögiviljad
+orchard / vine	viljapuuaed / viinamarjad
+forage	söödakultuurid
+Type the coordinates of point 	Kirjuta punkti koordinaadid: 
+Correct the share	Paranda osakaalu
+Share of 	Osakaal: 
+Share of the parcel (%)	Osakaal põllust (%)
+empty: from the lines	tühi: joontest
+Leave it empty to work it out from the lines.	Jäta tühjaks, et arvutada joontest.
+Point 	Punkt 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Punkt pannakse põllu servale, nendele koordinaatidele lähimasse kohta.
+Check the numbers	Kontrolli numbreid
+The line does not cut the parcel: move its points onto two different sides.	Joon ei lõika põldu: pane selle punktid kahele erinevale küljele.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Asula, taust, värvid
+Rain, snow, warnings, earthquakes, updates	Vihm, lumi, hoiatused, maavärinad, uuendused
+Farmer	Põllumees
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Hoiatused ja käitumine, esimene rida, nähtav, kuni Teavitused on sees: lähiümbruse hiljutiste maavärinate leht. Teavitused annavad teada ka maavärinatest kuni 300 km kaugusel, kontroll iga 10 minuti järel, ka öösel ekraan väljas; parandatud magnituud uuendab teadet.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Põllumees kohas ⚙︎ › Süsteem ja tugi lülitab režiimi sisse või välja (täidetud, kui sees); nuppude kõrval olev lehenupp lülitab selle välja. Iga tund on lai kast oma ilma ja vihmaga. Teise asula valimine jätab põllumehe režiimi alles.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Hoia vidinat › Seaded või ⚙︎ › Hoiatused ja käitumine › Vidinad: asula, taust, värvid (ilma järgi, telefoni, rakenduse teema või tume).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Akna allosa riba: Põllumees, Load, Logi, Uuendus, Jaga, Abi, Teave. Üles tõmmatuna näitab see nimesid ikoonide all.

@@ -1,16 +1,20 @@
-Jelenlegi verzió: v.2.270 · 30.11.2026
-» Címkék és áthelyezés a Településekben, Választható frissítési mód, GPS és rétegek minden térképen, Súgó kereséssel; a GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
+Jelenlegi verzió: v.2.280 · 01.12.2026
+» Parcellák oldal részparcellánkénti kultúrákkal, bejegyzésekkel és betakarítással; mindenhol egyforma térképek; egyszerűbb Beállítások menü; címkék és áthelyezés a Településekben, Választható frissítési mód, GPS és rétegek minden térképen, Súgó kereséssel; a GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
+@parcel PARCELLÁK
+- A Parcellák oldal, mint a Települések: +, térkép, kuka, áthelyezés és ⇄ Export / Import.
+- A parcella oldala: jelenlegi kultúra részparcellánként, Öntözés, Mérés, Kezelés, Jegyzet és a teljes előzmény.
+- Felosztás legfeljebb 4 részparcellára, kultúra szerint színezve; „Betakarítottál?”, amikor a kultúra érett.
 @help SÚGÓ
 - Egyszerre egy szakasz, kereséssel; a találat a képernyő közepén látszik.
 @map IDŐJÁRÁSI TÉRKÉP
 - Parcellák, keresés és földrengés térképek: GPS-pont, ⌖ és rétegek ≡; ▶ a Parcellák térképen.
 - A kék pont a telefonod; a ⌖ gomb rád igazítja a térképet.
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
+- Rétegoszlop, jelmagyarázat és ▶, mint a Parcellák térképen; a ▶ a megnyomás pillanata körüli órákat játssza le.
 @city TELEPÜLÉSEK
 - Hosszú nyomás: kijelölés, áthelyezés az áthelyezés jellel, Címke (Otthon, Tanya vagy saját név) és Törlés.
 @bell ÉRTESÍTÉSEK
 - Reggeli összefoglaló (6–10): max./min., a legjobb órák a szabadban, biometeo.
-- A ⚙︎ › Értesítések › Engedélyek megnyitja az engedélyek oldalát.
 @update FRISSÍTÉSEK
 - Frissítési mód ▾: A Letöltésekből vagy Az alkalmazásból (Play Protect figyelmeztetéssel).
 - Új letöltés után a régi APK a kukába kerül.
@@ -21,6 +25,8 @@ Jelenlegi verzió: v.2.270 · 30.11.2026
 - Érintés: az alkalmazás, frissítés vagy iránytű.
 @check MIELŐTT ELKEZDED
 - Minden engedély egy oldalon.
+@gear BEÁLLÍTÁSOK
+- Nincs több Speciális funkciók: Gazda és Engedélyek a Rendszer és támogatásban; Földrengések és Widgetek a Riasztások és működésben.
 = Témák: 6 téma saját háttérrel, kártyákkal és színnel (Grafit, Bazsarózsa, Méz, Erdő, Óceán, Levendula), mind világos és sötét; a ⚙︎ › Téma pöttyei a téma színét viselik.
 
 2. verzió (v.2.000 – v.2.241)

@@ -1,16 +1,20 @@
-Dabartinė versija: v.2.270 · 30.11.2026
-» Žymės ir perkėlimas Vietovėse, Atnaujinimo būdo pasirinkimas, GPS ir sluoksniai visuose žemėlapiuose, Pagalba su paieška; tavo GPS vieta žemėlapyje, rytinė santrauka, patikrinti atnaujinimai ir pagal orus papuošti valdikliai.
+Dabartinė versija: v.2.280 · 01.12.2026
+» Puslapis Laukai su kultūromis daliniuose laukuose, įrašais ir derliumi; vienodi žemėlapiai visur; paprastesnis meniu Nustatymai; žymės ir perkėlimas Vietovėse, Atnaujinimo būdo pasirinkimas, GPS ir sluoksniai visuose žemėlapiuose, Pagalba su paieška; tavo GPS vieta žemėlapyje, rytinė santrauka, patikrinti atnaujinimai ir pagal orus papuošti valdikliai.
+@parcel SKLYPAI
+- Puslapis Laukai kaip Vietovės: +, žemėlapis, šiukšlinė, perkėlimas ir ⇄ Eksportas / Importas.
+- Lauko puslapis: dabartinė kultūra daliniuose laukuose, Laistymas, Matavimas, Purškimas, Pastaba ir visa istorija.
+- Padalijimas iki 4 dalinių laukų, nuspalvintų pagal kultūrą; „Nuimta?“, kai kultūra subrendusi.
 @help PAGALBA
 - Po vieną skyrių, su paieška; rasta rodoma ekrano viduryje.
 @map ORŲ ŽEMĖLAPIS
 - Sklypų, paieškos ir žemės drebėjimo žemėlapiai: GPS taškas, ⌖ ir sluoksniai ≡; ▶ sklypų žemėlapyje.
 - Mėlynas taškas – tavo telefonas; mygtukas ⌖ centruoja žemėlapį ties tavimi.
 - Sniegas vietoj Lietaus, kai sninga; spalvų juosta rodo intervalą žemėlapyje.
+- Sluoksnių stulpelis, legenda ir ▶ kaip žemėlapyje Laukai; ▶ rodo valandas aplink paspaudimo momentą.
 @city VIETOVĖS
 - Ilgas paspaudimas: pažymėk, perkelk perkėlimo ženklu, Žymė (Namai, Ūkis ar savo pavadinimas) ir Ištrinti.
 @bell PRANEŠIMAI
 - Rytinė santrauka (6–10): maks./min., geriausios valandos lauke, biometeo.
-- ⚙︎ › Pranešimai › Leidimai atidaro leidimų puslapį.
 @update ATNAUJINIMAI
 - Atnaujinimo būdas ▾: Iš Atsisiuntimų arba Iš programėlės (su Play Protect įspėjimu).
 - Po naujo atsisiuntimo senas APK keliauja į šiukšlinę.
@@ -21,6 +25,8 @@ Dabartinė versija: v.2.270 · 30.11.2026
 - Palietimas: programa, atnaujinimas arba kompasas.
 @check PRIEŠ PRADĖDAMI
 - Visi leidimai viename puslapyje.
+@gear NUSTATYMAI
+- Nebėra Išplėstinių funkcijų: Ūkininkas ir Leidimai skiltyje Sistema ir pagalba; Žemės drebėjimai ir Valdikliai skiltyje Įspėjimai ir elgsena.
 = Žurnalas: dydis, eilutės ir klaidos kortelėje; Žiūrėti žurnalą atveria eilutes (Visos, Klaidos, Šiandien, Vakar; ilgas palietimas nukopijuoja eilutę); Bendrinti ir Išsaugoti ekrano apačioje. Ištaisytos klaidos yra žurnalo pabaigoje ir neskaičiuojamos; tinklo problemos yra įspėjimai.
 
 2 versija (v.2.000 – v.2.241)

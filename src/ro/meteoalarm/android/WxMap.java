@@ -39,6 +39,12 @@ final class WxMap {
 	private double[] poly;
 	/** v2.270: the compact legend's box as parts of the map's width (Screen.wxLeg), null = the usual legend. */
 	float[] leg;
+	/** v2.280 (Viorel 01.12): a split parcel's lines and its subparcels' colours (null: not split). */
+	java.util.List<double[]> cuts;
+	int[] cols;
+	private String splitSig = "";
+	/** v2.280 (Viorel 01.12): the map's look (MapView.setStyle: 0 map, 1 satellite). */
+	int style;
 
 	/** v2.200 (Viorel): POLY = a parcel's corners: the map shows the parcel with its outline. */
 	void set(int w, int h, int r, double la, double lo, double[] poly, boolean dark, boolean imperial, int k) {
@@ -105,6 +111,13 @@ final class WxMap {
 			onMe = useMe;
 			again = true;
 		}
+		StringBuilder sig = new StringBuilder();
+		if (cuts != null) for (double[] c : cuts) sig.append(java.util.Arrays.toString(c));
+		if (cols != null) sig.append(java.util.Arrays.toString(cols));
+		if (!sig.toString().equals(splitSig)) {
+			splitSig = sig.toString();
+			again = true;
+		}
 		if (Double.isNaN(lat) || (useMe ? Math.abs(la - lat) > 1.5e-4 || Math.abs(lo - lon) > 2e-4 : Math.abs(la - lat) > 1e-4 || Math.abs(lo - lon) > 1e-4) || !java.util.Arrays.equals(poly, this.poly) || again) {
 			lat = la;
 			lon = lo;
@@ -113,6 +126,8 @@ final class WxMap {
 				// the parcel: its pin and outline, fitted under the layer buttons and above the legend
 				MapView.Pin pin = new MapView.Pin(-1, la, lo, "");
 				pin.poly = poly;
+				pin.cuts = cuts;
+				pin.cols = cols;
 				java.util.List<MapView.Pin> ps = new java.util.ArrayList<MapView.Pin>();
 				ps.add(pin);
 				m.setPins(ps, null);
@@ -139,6 +154,15 @@ final class WxMap {
 				m.legBottom = nb;
 				again = true;
 			}
+		}
+		boolean thin = leg != null && leg.length > 4 && leg[4] > 0;
+		if (m.legThin != thin) {
+			m.legThin = thin;
+			again = true;
+		}
+		if (m.style() != style) {
+			m.setStyle(style);
+			again = true;
 		}
 		if (Math.abs(m.legendLift - lift) > 0.5f) {
 			m.legendLift = lift;
@@ -188,6 +212,16 @@ final class WxMap {
 		if (m == null || m.frame() == k) return;
 		m.setFrame(k);
 		later();
+	}
+
+	/** v2.280: the hours do not start from the current hour (or are unknown). */
+	boolean hoursOld() {
+		return m == null || m.hoursOld();
+	}
+
+	/** v2.280: new values now (Play pressed with old hours). */
+	void refreshNow() {
+		if (m != null) m.refreshNow();
 	}
 
 	/** Asks for new values when they are old (the screen came back). */

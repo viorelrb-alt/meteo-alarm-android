@@ -1983,3 +1983,212 @@ unavailable	niet beschikbaar
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	De knoppen tonen hun namen 3 seconden, daarna alleen hun pictogrammen; ‹ klapt ze in, › toont de namen weer.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	De legenda en de uren staan op één rij onderaan de kaart, in liggend net zo breed als in staand.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Opent de lijst met plaatsen; elke plaats heeft een eigen hoofdscherm, in de volgorde van de lijst (de eerste: widgets en meldingen). Vergrootglas: de kaart met zoeken (eerst je eigen land), Details en Toevoegen. Lang drukken op een plaats of het verplaatsteken bovenaan opent het bewerken: plaatsen aanvinken, het verplaatsteken van een kaart omhoog of omlaag slepen, Label (Thuis, Boerderij of een eigen naam) en Verwijderen (nooit de laatste plaats).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Huidig gewas
+ subparcels	 deelpercelen
+Record	Vastleggen
+Irrigation	Beregening
+Measurement	Meting
+Treatment	Behandeling
+Note	Notitie
+Last records	Laatste registraties
+All the history ›	Hele geschiedenis ›
+no crop yet	nog geen gewas
+variety 	ras 
+day 	dag 
+to be sown 	te zaaien 
+not sown yet	nog niet gezaaid
+sown in 	gezaaid in 
+choose it with the pencil (Edit)	kies het met het potlood (Bewerken)
+Phase: 	Stadium: 
+before emergence	voor opkomst
+seen in the field	gezien op het veld
+harvest ~	oogst ~
+Tap for the phase	Tik voor het stadium
+Have you harvested the 	Geoogst: 
+Ripening estimated from 	Rijping geschat vanaf 
+Not yet	Nog niet
+Later	Later
+Where	Waar
+Whole parcel	Heel perceel
+change	wijzigen
+Time	Tijd
+Saved in the parcel's history	Opgeslagen in de geschiedenis van het perceel
+Delete this record	Deze registratie verwijderen
+Deleted; it can be brought back from the history's bin.	Verwijderd; terug te halen uit de prullenbak van de geschiedenis.
+Note (optional)	Notitie (optioneel)
+drip, 6 hours	druppel, 6 uur
+The same as last time	Zelfde als vorige keer
+whole parcel	heel perceel
+1 mm on 1 ha = 10 m³ of water.	1 mm op 1 ha = 10 m³ water.
+Write the amount	Vul de hoeveelheid in
+m³ needs the parcel's area; write mm	m³ vraagt de oppervlakte van het perceel; vul mm in
+Rain (gauge), mm	Regen (meter), mm
+Soil moisture, %	Bodemvocht, %
+Low temp., °C	Min. temp., °C
+High temp., °C	Max. temp., °C
+You saw	Je zag
+Hail	Hagel
+Glaze ice	IJzel
+Pooling	Wateroverlast
+The estimate for today: rain 	De schatting voor vandaag: regen 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Vul alleen in wat je gemeten hebt. Jouw waarden vervangen de schatting van die dag in de statistieken en staan als „gemeten”.
+Fill in at least one value	Vul minstens één waarde in
+Product	Middel
+e.g. Fungicide X	bv. Fungicide X
+Used before:	Eerder gebruikt:
+Fungicide	Fungicide
+Insecticide	Insecticide
+Herbicide	Herbicide
+Foliar	Bladvoeding
+Dose (optional)	Dosis (optioneel)
+Write the product	Vul het middel in
+No hourly weather kept for that time.	Geen uurweer bewaard voor dat moment.
+At 	Om 
+no rain in 12 h	geen regen in 12 u
+rain in 12 h: 	regen in 12 u: 
+good for spraying	goed om te spuiten
+only with care	alleen met zorg
+not good for spraying	niet goed om te spuiten
+what you saw or did	wat je zag of deed
+Write the note	Schrijf de notitie
+Phase · 	Stadium · 
+Estimated: 	Geschat: 
+Have you seen another phase?	Heb je een ander stadium gezien?
+Date seen	Datum gezien
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Het geziene stadium staat met een blauwe stip en gaat in de geschiedenis; de volgende schattingen gaan ervan uit.
+Harvest date	Oogstdatum
+Yield (optional), t/ha	Opbrengst (optioneel), t/ha
+Total	Totaal
+moisture 14%	vocht 14%
+ The other subparcels keep their crops.	 De andere deelpercelen houden hun gewassen.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Na het opslaan gaat het gewas in de geschiedenis van het perceel en rust het veld tot het volgende gewas.
+estimated 	geschat 
+hoarfrost	rijp
+hail	hagel
+glaze ice	ijzel
+pooling	wateroverlast
+Measured	Gemeten
+Phase seen	Stadium gezien
+Sown	Gezaaid
+Crop chosen	Gewas gekozen
+Harvested	Geoogst
+Parcel split	Perceel gesplitst
+Parcel joined back	Perceel weer samengevoegd
+History started	Geschiedenis gestart
+from the parcel's earlier data	uit de eerdere gegevens van het perceel
+History · 	Geschiedenis · 
+Nothing recorded yet.	Nog niets vastgelegd.
+Deleted · tap to bring back	Verwijderd · tik om terug te halen
+A tap on a record changes its date or values, or deletes it.	Een tik op een registratie wijzigt de datum of waarden, of verwijdert haar.
+Loading the hours…	De uren laden…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Een kolom links, zoals op de kaart Percelen: ingeklapt toont ze de weergave (Kaart of Satelliet), de actieve laag (met een ring) en ⌄; een tik opent haar. Wolken, Temperaturen en Regen (Sneeuw als het sneeuwt), één tegelijk; een tik op de actieve zet haar uit. Regen is grijs als het nu en de komende 2 uur in de buurt niet regent.
+A choice, ⌃ or 5 seconds without a touch fold it.	Een keuze, ⌃ of 5 seconden zonder aanraking klappen haar in.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Legenda en uren staan op één rij onderaan de kaart, met dezelfde afgeronde hoeken als de andere vakken. Ze blijven ingeklapt tot een dunne lijn; een tik opent ze een paar seconden.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, in de kleur van het thema, opent beide vakken en speelt de uren na elkaar af: 6 voor en 6 na het moment dat je drukt (oudere uren worden eerst opnieuw geladen). Na één ronde klappen ze weer in. Op elke kaart hetzelfde.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	De kaarten Percelen, zoeken en aardbevingen tonen ook je blauwe stip; ⌖ centreert de kaart op jou, ≡ kiest Kaart of Satelliet en een weerlaag. Met een actieve laag werken legenda en ▶ zoals op de weerkaart.
+Parcels page	Pagina Percelen
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Percelen opent de lijst van percelen, zoals Plaatsen. Elke kaart: naam, oppervlakte, deelpercelen, kleuren van de gewassen, temperatuur, spuitoordeel en waarschuwing.
+＋ adds a parcel on the map.	＋ voegt een perceel toe op de kaart.
+The map shows all the parcels (see Parcels below).	De kaart toont alle percelen (zie Percelen hieronder).
+The bin keeps deleted parcels 15 days; its red dot counts them.	De prullenbak bewaart verwijderde percelen 15 dagen; de rode stip telt ze.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Het verplaatsteken, of lang drukken op een kaart, opent het bewerken: percelen aanvinken, een kaart omhoog of omlaag slepen, Bewerken en Verwijderen onderaan.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: zet plaatsen, percelen met hun gewasgeschiedenis en instellingen via een bestand over naar een andere telefoon.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Een tik op een kaart opent de pagina van het perceel; „Geoogst? ›” vraagt naar de oogst.
+Parcel page: crops	Perceelpagina: gewassen
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	HUIDIG GEWAS: een kaart per deelperceel met stadium, seizoensbalk en geschatte oogst.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Een tik op een gewaskaart toont de stadia; een gezien stadium vervangt de schatting (blauwe stip).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Beregening: mm of m³, waar, en „zelfde als vorige keer”; telt mee in de waterbalans.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Meting: regen, bodemvocht of -temperatuur door jou gemeten; vervangt de schattingen van die dag.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Behandeling: het middel (uit je lijst), soort en dosis; de spuitcheck zegt of het weer het toelaat.
+Note: any text, with its date.	Notitie: elke tekst, met datum.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Eronder de laatste registraties; Hele geschiedenis toont ze per jaar, bewerkt ze en haalt verwijderde terug.
+Split into subparcels	Splitsen in deelpercelen
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Potlood › SPLITSING: tot 4 deelpercelen (bv. 4A–4D), elk met gewas, ras, zaaidatum en geschatte oogst.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Sleep op de satellietweergave de 2 punten van een lijn langs de rand; In de lengte / In de breedte draait haar, ± Tweede lijn voegt een derde en vierde stuk toe; ✎ typt de punten.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Elk stuk krijgt de kleur van zijn gewastype (granen goud, rijgewassen groen, groenten oranje, fruit en wijn violet, voedergewassen turkoois).
+The shares can be corrected by hand; the declared area is shared out by them.	De aandelen kun je met de hand corrigeren; de opgegeven oppervlakte wordt erover verdeeld.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Klaar, dan Opslaan op de bewerkpagina; Weer samenvoegen maakt er weer één perceel van. Statistieken zijn per deelperceel te zien.
+Did you harvest?	Geoogst?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Als het gewas rijp zou moeten zijn (graaddagen sinds zaaien of jouw datum), vragen de perceelpagina en een melding het één keer; Nog niet vraagt het over 7 dagen opnieuw. Ja legt de oogst vast en het deelperceel is klaar voor een nieuw gewas.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	De kaartknop op de pagina Percelen: de kaart met de kaarten van de percelen (staand een rij onderaan, liggend een kolom rechts). Alleen op deze telefoon bewaard.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	De balk onderaan het venster: Widgets, Machtigingen, Logboek, Update, Delen, Help, Over. Omhoog getrokken toont hij de namen onder de iconen.
+Location, Notifications and Run in the background on one page, each with Allow.	Locatie, Meldingen en Op de achtergrond uitvoeren op één pagina, elk met Toestaan.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Op de pagina Percelen, de knop ⇄ bovenaan: zet je plaatsen, favorieten, percelen (met hun gewasgeschiedenis) en instellingen via een bestand over naar een ander apparaat.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › ⇄ Export / Import.
+Area from the corners	Oppervlakte uit de hoeken
+Declared area	Opgegeven oppervlakte
+ha, optional	ha, optioneel
+Declared area, hectares	Opgegeven oppervlakte, hectare
+The statistics use the declared area when there is one.	De statistieken gebruiken de opgegeven oppervlakte als die er is.
+Split	Splitsing
+Not split	Niet gesplitst
+one crop on the whole parcel	één gewas op het hele perceel
+Put the parcel's corners on the map first.	Zet eerst de hoeken van het perceel op de kaart.
+Join back	Weer samenvoegen
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Een wijziging van gewas of zaaidatum wordt in de geschiedenis van het perceel geschreven; de eerdere feiten blijven daar.
+Crop · 	Gewas · 
+Variety / hybrid	Ras / hybride
+optional	optioneel
+Harvest (set by you)	Oogst (door jou gezet)
+Estimated harvest (from degree-days)	Geschatte oogst (uit graaddagen)
+Auto	Auto
+Join the parcel back?	Perceel weer samenvoegen?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	De splitslijnen verdwijnen; het perceel houdt het gewas van het eerste deelperceel. De geschiedenis bewaart de feiten van elk deelperceel.
+Join	Samenvoegen
+the crop should be ripe. Record the harvest on the parcel's page.	het gewas zou rijp moeten zijn. Leg de oogst vast op de pagina van het perceel.
+Show the legend	Legenda tonen
+Select parcels	Percelen selecteren
+1 selected	1 geselecteerd
+The parcels on the map	De percelen op de kaart
+Bin: deleted parcels, restore	Prullenbak: verwijderde percelen, terugzetten
+Edit the parcels: move, edit, delete	Percelen bewerken: verplaatsen, bewerken, verwijderen
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Nog geen percelen. Voeg je eerste perceel toe: de plek op de kaart, de hoeken en dan het gewas.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Tik op een perceel om het aan te vinken. Houd het verplaatsteken rechts vast en sleep omhoog of omlaag: de volgorde van de lijst is die van de perceelschermen.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Tik op een perceel om het te openen; houd het vast om percelen te verplaatsen, bewerken of verwijderen.
+Tick one parcel to edit it.	Vink één perceel aan om het te bewerken.
+Tick the parcels to delete.	Vink de te verwijderen percelen aan.
+no crop	geen gewas
+Good 	Goed 
+wind	wind
+frost	vorst
+cold	kou
+heat	hitte
+No spraying: 	Niet spuiten: 
+No spraying	Niet spuiten
+Have you harvested?	Geoogst?
+Have you harvested? ›	Geoogst? ›
++ irrigation 	+ beregening 
+Moved to the bin: 	Naar de prullenbak: 
+Back without changes	Terug zonder wijzigingen
+Split 	Splitsen: 
+Split points	Splitspunten
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Sleep een punt langs de rand of typ de coördinaten (✎). De kleuren volgen het gewastype van elk deelperceel.
+Shares	Aandelen
+Length + width	Lengte + breedte
+Along the length	In de lengte
+Across	In de breedte
+Second line	Tweede lijn
+winter cereals	wintergranen
+row crops	rijgewassen
+vegetables	groenten
+orchard / vine	boomgaard / wijngaard
+forage	voedergewassen
+Type the coordinates of point 	Typ de coördinaten van punt 
+Correct the share	Aandeel corrigeren
+Share of 	Aandeel van 
+Share of the parcel (%)	Aandeel van het perceel (%)
+empty: from the lines	leeg: uit de lijnen
+Leave it empty to work it out from the lines.	Laat leeg om het uit de lijnen te berekenen.
+Point 	Punt 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Het punt komt op de rand van het perceel, op de plek die het dichtst bij deze coördinaten ligt.
+Check the numbers	Controleer de getallen
+The line does not cut the parcel: move its points onto two different sides.	De lijn snijdt het perceel niet: zet de punten op twee verschillende zijden.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Plaats, achtergrond, kleuren
+Rain, snow, warnings, earthquakes, updates	Regen, sneeuw, waarschuwingen, aardbevingen, updates
+Farmer	Boer
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Meldingen en gedrag, de eerste rij, zichtbaar zolang Meldingen aan staat: de pagina met recente aardbevingen in de buurt. Meldingen meldt ook aardbevingen binnen 300 km, elke 10 minuten gecontroleerd, ook 's nachts met het scherm uit; een herziene magnitude werkt de melding bij.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Boer in ⚙︎ › Systeem en ondersteuning zet hem aan of uit (gevuld zolang hij aan is); de bladknop naast de knoppen zet hem uit. Elk uur is een breed vak met zijn weer en zijn regen. Een andere plaats kiezen houdt de boerenmodus.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Houd de widget ingedrukt › Instellingen, of ⚙︎ › Meldingen en gedrag › Widgets: plaats, achtergrond, kleuren (naar het weer, die van de telefoon, het thema van de app of donker).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	De balk onderaan het venster: Boer, Machtigingen, Logboek, Update, Delen, Help, Over. Omhoog getrokken toont hij de namen onder de iconen.

@@ -1983,3 +1983,212 @@ unavailable	nedostupné
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Tlačítka ukazují své názvy 3 sekundy, pak jen ikony; ‹ je sbalí, › znovu ukáže názvy.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legenda a hodiny jsou v jednom řádku dole na mapě, na šířku stejně široké jako na výšku.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otevře seznam obcí; každá má svou hlavní obrazovku v pořadí seznamu (první: widgety a oznámení). Lupa: mapa s hledáním (nejdřív tvoje země), Podrobnosti a Přidat. Dlouhé podržení obce nebo značka přesunu nahoře otevře úpravy: zaškrtáváš obce, táhneš značku přesunu karty nahoru nebo dolů, Štítek (Domov, Farma nebo vlastní název) a Smazat (nikdy poslední obec).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Současná plodina
+ subparcels	 dílčích parcel
+Record	Zaznamenat
+Irrigation	Závlaha
+Measurement	Měření
+Treatment	Ošetření
+Note	Poznámka
+Last records	Poslední záznamy
+All the history ›	Celá historie ›
+no crop yet	zatím bez plodiny
+variety 	odrůda 
+day 	den 
+to be sown 	k setí 
+not sown yet	zatím nezaseto
+sown in 	zaseto v 
+choose it with the pencil (Edit)	vyber ji tužkou (Upravit)
+Phase: 	Fáze: 
+before emergence	před vzejitím
+seen in the field	viděno na poli
+harvest ~	sklizeň ~
+Tap for the phase	Klepni pro fázi
+Have you harvested the 	Sklizeno: 
+Ripening estimated from 	Zralost odhadnuta od 
+Not yet	Ještě ne
+Later	Později
+Where	Kde
+Whole parcel	Celá parcela
+change	změnit
+Time	Čas
+Saved in the parcel's history	Uloženo v historii parcely
+Delete this record	Smazat tento záznam
+Deleted; it can be brought back from the history's bin.	Smazáno; lze vrátit z koše historie.
+Note (optional)	Poznámka (nepovinná)
+drip, 6 hours	kapková, 6 hodin
+The same as last time	Stejně jako minule
+whole parcel	celá parcela
+1 mm on 1 ha = 10 m³ of water.	1 mm na 1 ha = 10 m³ vody.
+Write the amount	Zadej množství
+m³ needs the parcel's area; write mm	m³ potřebuje výměru parcely; zadej mm
+Rain (gauge), mm	Déšť (srážkoměr), mm
+Soil moisture, %	Vlhkost půdy, %
+Low temp., °C	Min. tepl., °C
+High temp., °C	Max. tepl., °C
+You saw	Viděl jsi
+Hail	Kroupy
+Glaze ice	Náledí
+Pooling	Zamokření
+The estimate for today: rain 	Odhad na dnes: déšť 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Vyplň jen to, co jsi naměřil. Tvé hodnoty nahradí odhad toho dne ve statistikách a zobrazí se jako „naměřeno“.
+Fill in at least one value	Vyplň aspoň jednu hodnotu
+Product	Přípravek
+e.g. Fungicide X	např. Fungicid X
+Used before:	Dříve použité:
+Fungicide	Fungicid
+Insecticide	Insekticid
+Herbicide	Herbicid
+Foliar	Listový
+Dose (optional)	Dávka (nepovinná)
+Write the product	Zadej přípravek
+No hourly weather kept for that time.	Pro ten čas není uloženo hodinové počasí.
+At 	V 
+no rain in 12 h	bez deště za 12 h
+rain in 12 h: 	déšť za 12 h: 
+good for spraying	vhodné k postřiku
+only with care	jen opatrně
+not good for spraying	nevhodné k postřiku
+what you saw or did	co jsi viděl nebo udělal
+Write the note	Napiš poznámku
+Phase · 	Fáze · 
+Estimated: 	Odhad: 
+Have you seen another phase?	Viděl jsi jinou fázi?
+Date seen	Datum pozorování
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Pozorovaná fáze se zobrazí s modrou tečkou a jde do historie; další odhady vycházejí z ní.
+Harvest date	Datum sklizně
+Yield (optional), t/ha	Výnos (nepovinný), t/ha
+Total	Celkem
+moisture 14%	vlhkost 14 %
+ The other subparcels keep their crops.	 Ostatní dílčí parcely si ponechají své plodiny.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Po uložení jde plodina do historie parcely a pole odpočívá do další plodiny.
+estimated 	odhad 
+hoarfrost	jinovatka
+hail	kroupy
+glaze ice	náledí
+pooling	zamokření
+Measured	Naměřeno
+Phase seen	Fáze pozorována
+Sown	Zaseto
+Crop chosen	Plodina zvolena
+Harvested	Sklizeno
+Parcel split	Parcela rozdělena
+Parcel joined back	Parcela znovu spojena
+History started	Historie zahájena
+from the parcel's earlier data	z dřívějších údajů parcely
+History · 	Historie · 
+Nothing recorded yet.	Zatím nic nezaznamenáno.
+Deleted · tap to bring back	Smazané · klepni pro obnovení
+A tap on a record changes its date or values, or deletes it.	Klepnutí na záznam změní jeho datum či hodnoty, nebo ho smaže.
+Loading the hours…	Načítání hodin…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Sloupec vlevo, jako na mapě Pozemky: sbalený ukazuje pohled (Mapa nebo Satelit), zapnutou vrstvu (s kroužkem) a ⌄; klepnutí ho otevře. Oblačnost, Teploty a Déšť (Sníh, když sněží), vždy jedna; klepnutí na zapnutou ji vypne. Déšť je šedý, když v okolí neprší teď ani v příštích 2 hodinách.
+A choice, ⌃ or 5 seconds without a touch fold it.	Volba, ⌃ nebo 5 sekund bez dotyku ho sbalí.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Legenda a hodiny jsou v jedné řadě dole na mapě, se stejně zaoblenými rohy jako ostatní pole. Zůstávají sbalené do tenké čáry; klepnutí je na pár sekund otevře.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, v barvě motivu, otevře obě pole a přehraje hodiny jednu po druhé: 6 před a 6 po okamžiku stisknutí (starší hodiny se nejdřív stáhnou znovu). Po jednom průchodu se sbalí. Stejně na všech mapách.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Mapy Pozemky, hledání a zemětřesení také ukazují tvou modrou tečku; ⌖ vystředí mapu na tebe, ≡ volí Mapu nebo Satelit a vrstvu počasí. Se zapnutou vrstvou fungují legenda a ▶ jako na mapě počasí.
+Parcels page	Stránka Pozemky
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Pozemky otevře seznam parcel, jako Obce. Každá karta: název, výměra, dílčí parcely, barvy plodin, teplota, verdikt postřiku a výstraha.
+＋ adds a parcel on the map.	＋ přidá parcelu na mapě.
+The map shows all the parcels (see Parcels below).	Mapa ukazuje všechny parcely (viz Pozemky níže).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Koš uchovává smazané parcely 15 dní; červená tečka je počítá.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Značka přesunu nebo dlouhé stisknutí karty otevře úpravy: zaškrtni parcely, přetáhni kartu nahoru či dolů, Upravit a Smazat dole.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: přenese obce, parcely s historií plodin a nastavení do jiného telefonu přes soubor.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Klepnutí na kartu otevře stránku parcely; „Sklizeno? ›“ se ptá na sklizeň.
+Parcel page: crops	Stránka parcely: plodiny
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	SOUČASNÁ PLODINA: karta pro každou dílčí parcelu s fází, pruhem sezóny a odhadem sklizně.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Klepnutí na kartu plodiny ukáže fáze; pozorovaná fáze nahradí odhad (modrá tečka).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Závlaha: mm nebo m³, kde a „stejně jako minule“; vstupuje do vodní bilance.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Měření: déšť, vlhkost nebo teplota půdy naměřené tebou; nahradí odhady toho dne.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Ošetření: přípravek (z tvého seznamu), druh a dávka; kontrola řekne, zda to počasí dovolí.
+Note: any text, with its date.	Poznámka: libovolný text s datem.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Pod nimi poslední záznamy; Celá historie je ukáže po letech, upraví je a vrátí smazané.
+Split into subparcels	Rozdělení na dílčí parcely
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Tužka › ROZDĚLENÍ: až 4 dílčí parcely (např. 4A–4D), každá s plodinou, odrůdou, datem setí a odhadem sklizně.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Na satelitním pohledu přetáhni 2 body čáry podél okraje; Podélně / Napříč ji otočí, ± Druhá čára přidá třetí a čtvrtý díl; ✎ zadá body.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Každý díl má barvu svého typu plodiny (obiloviny zlatá, okopaniny zelená, zelenina oranžová, sady a vinice fialová, pícniny tyrkysová).
+The shares can be corrected by hand; the declared area is shared out by them.	Podíly lze opravit ručně; deklarovaná výměra se podle nich rozdělí.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Hotovo, pak Uložit na stránce úprav; Znovu spojit udělá zase jednu parcelu. Statistiky lze vidět po dílčích parcelách.
+Did you harvest?	Sklizeno?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Když by plodina měla být zralá (denní stupně od setí nebo tvé datum), stránka parcely a oznámení se zeptají jednou; Ještě ne se zeptá znovu za 7 dní. Ano zaznamená sklizeň a dílčí parcela je připravena na novou plodinu.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Tlačítko mapy na stránce Pozemky: mapa s kartami parcel (na výšku řada dole, na šířku sloupec vpravo). Uloženo jen v tomto telefonu.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Lišta dole v okně: Widgety, Oprávnění, Protokol, Aktualizace, Sdílet, Nápověda, O aplikaci. Vytažená nahoru ukazuje názvy pod ikonami.
+Location, Notifications and Run in the background on one page, each with Allow.	Poloha, Oznámení a Běh na pozadí na jedné stránce, každé s Povolit.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Na stránce Pozemky tlačítko ⇄ nahoře: přenese tvé obce, oblíbené, parcely (s historií plodin) a nastavení do jiného zařízení přes soubor.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Nastavení aplikace můžeš exportovat (obce, oblíbené, parcely a předvolby, vše, co jsi nastavil na jednom zařízení) a snadno je importovat do druhého zařízení Android nebo při přechodu na nový telefon: ⚙︎ › Pozemky › ⇄ Export / Import.
+Area from the corners	Výměra z rohů
+Declared area	Deklarovaná výměra
+ha, optional	ha, nepovinné
+Declared area, hectares	Deklarovaná výměra, hektary
+The statistics use the declared area when there is one.	Statistiky použijí deklarovanou výměru, pokud je zadána.
+Split	Rozdělení
+Not split	Nerozděleno
+one crop on the whole parcel	jedna plodina na celé parcele
+Put the parcel's corners on the map first.	Nejdřív umísti rohy parcely na mapu.
+Join back	Znovu spojit
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Změna plodiny nebo data setí se zapíše do historie parcely; dřívější údaje tam zůstanou.
+Crop · 	Plodina · 
+Variety / hybrid	Odrůda / hybrid
+optional	nepovinné
+Harvest (set by you)	Sklizeň (nastavená tebou)
+Estimated harvest (from degree-days)	Odhad sklizně (z denních stupňů)
+Auto	Auto
+Join the parcel back?	Znovu spojit parcelu?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Dělicí čáry zmizí; parcela si ponechá plodinu první dílčí parcely. Historie uchová údaje každé dílčí parcely.
+Join	Spojit
+the crop should be ripe. Record the harvest on the parcel's page.	plodina by měla být zralá. Zaznamenej sklizeň na stránce parcely.
+Show the legend	Zobrazit legendu
+Select parcels	Vybrat parcely
+1 selected	1 vybraná
+The parcels on the map	Pozemky na mapě
+Bin: deleted parcels, restore	Koš: smazané parcely, obnovit
+Edit the parcels: move, edit, delete	Upravit parcely: přesunout, upravit, smazat
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Zatím žádné parcely. Přidej první: její místo na mapě, rohy a pak plodinu.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Klepnutím parcelu zaškrtneš. Podrž značku přesunu vpravo a táhni nahoru či dolů: pořadí seznamu je pořadí obrazovek parcel.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Klepnutím parcelu otevřeš; podržením parcely přesouváš, upravuješ nebo mažeš.
+Tick one parcel to edit it.	Zaškrtni jednu parcelu k úpravě.
+Tick the parcels to delete.	Zaškrtni parcely ke smazání.
+no crop	bez plodiny
+Good 	Vhodné 
+wind	vítr
+frost	mráz
+cold	chlad
+heat	horko
+No spraying: 	Nestříkat: 
+No spraying	Nestříkat
+Have you harvested?	Sklizeno?
+Have you harvested? ›	Sklizeno? ›
++ irrigation 	+ závlaha 
+Moved to the bin: 	Přesunuto do koše: 
+Back without changes	Zpět beze změn
+Split 	Rozdělit: 
+Split points	Dělicí body
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Přetáhni bod podél okraje nebo zadej jeho souřadnice (✎). Barvy odpovídají typu plodiny každé dílčí parcely.
+Shares	Podíly
+Length + width	Délka + šířka
+Along the length	Podélně
+Across	Napříč
+Second line	Druhá čára
+winter cereals	ozimé obiloviny
+row crops	okopaniny
+vegetables	zelenina
+orchard / vine	sad / vinice
+forage	pícniny
+Type the coordinates of point 	Zadej souřadnice bodu 
+Correct the share	Opravit podíl
+Share of 	Podíl 
+Share of the parcel (%)	Podíl na parcele (%)
+empty: from the lines	prázdné: podle čar
+Leave it empty to work it out from the lines.	Nech prázdné pro výpočet podle čar.
+Point 	Bod 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Bod se umístí na okraj parcely, na místo nejbližší těmto souřadnicím.
+Check the numbers	Zkontroluj čísla
+The line does not cut the parcel: move its points onto two different sides.	Čára parcelu neprotíná: umísti její body na dvě různé strany.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Obec, pozadí, barvy
+Rain, snow, warnings, earthquakes, updates	Déšť, sníh, výstrahy, zemětřesení, aktualizace
+Farmer	Zemědělec
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Upozornění a chování, první řádek, viditelný, dokud jsou Oznámení zapnutá: stránka nedávných zemětřesení v okolí. Oznámení hlásí i zemětřesení do 300 km, kontrolovaná každých 10 minut, i v noci se zhasnutou obrazovkou; opravená magnituda oznámení aktualizuje.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Zemědělec v ⚙︎ › Systém a podpora ho zapíná nebo vypíná (plný, když je zapnutý); tlačítko s listem vedle tlačítek ho vypne. Každá hodina je široké pole s počasím a deštěm. Volba jiné obce režim zemědělce ponechá.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Podrž widget › Nastavení, nebo ⚙︎ › Upozornění a chování › Widgety: obec, pozadí, barvy (podle počasí, telefonu, motivu aplikace nebo tmavé).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Lišta dole v okně: Zemědělec, Oprávnění, Protokol, Aktualizace, Sdílet, Nápověda, O aplikaci. Vytažená nahoru ukazuje názvy pod ikonami.

@@ -1,0 +1,606 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
+import android.text.InputType;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.HorizontalScrollView;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import ro.meteoalarm.android.core.Theme;
+import ro.meteoalarm.android.core.Tr;
+
+/**
+ * v2.280 (Viorel 01.12): the building blocks of the farmer's new pages (the Parcels list, the
+ * crops, the split, the records): the app's theme colours, glass cards, pills, round icon
+ * buttons, fields with a small label, and the sheet that slides up from the bottom. Touch targets
+ * are 48 dp at least.
+ */
+final class UiKit {
+	final Activity a;
+	final boolean dark;
+	final float dp, ts;
+	final int page, ink, dim, accent, onAcc, pastel, onPastel, card, edge, sel, warnY, warnO, warnR, good;
+
+	UiKit(Activity a, boolean dark) {
+		this.a = a;
+		this.dark = dark;
+		dp = a.getResources().getDisplayMetrics().density;
+		ts = TextSize.get(a);
+		page = Theme.page(dark);
+		ink = Theme.ink(dark);
+		dim = Theme.dim(dark);
+		accent = Theme.accent(dark);
+		onAcc = Theme.onAcc(dark);
+		pastel = Theme.pastel(dark);
+		onPastel = Theme.onPastel(dark);
+		card = dark ? mix(page, 0xFFFFFFFF, 0.06f) : Theme.card(false);
+		edge = mix(page, ink, dark ? 0.16f : 0.14f);
+		sel = mix(page, accent, dark ? 0.18f : 0.12f);
+		int[] col = Theme.colors(dark);
+		warnY = col[11];
+		warnO = col[12];
+		warnR = col[13];
+		good = dark ? 0xFF4ADE80 : 0xFF15803D;
+	}
+
+	int px(float v) {
+		return Math.round(v * dp);
+	}
+
+	static int mix(int a, int b, float t) {
+		int ar = (a >> 16) & 255, ag = (a >> 8) & 255, ab = a & 255, br = (b >> 16) & 255, bg = (b >> 8) & 255, bb = b & 255;
+		return 0xFF000000 | Math.round(ar + (br - ar) * t) << 16 | Math.round(ag + (bg - ag) * t) << 8 | Math.round(ab + (bb - ab) * t);
+	}
+
+	GradientDrawable round(int fill, float r, int stroke) {
+		GradientDrawable d = new GradientDrawable();
+		d.setColor(fill);
+		d.setCornerRadius(r);
+		if (stroke != 0) d.setStroke(Math.max(1, px(1)), stroke);
+		return d;
+	}
+
+	TextView text(String t, float sp, int color, boolean bold) {
+		TextView v = new TextView(a);
+		v.setText(t);
+		v.setTextColor(color);
+		v.setTypeface(Fonts.of(a, bold));
+		TextSize.size(v, sp, ts);
+		return v;
+	}
+
+	/** A one-line text that gets smaller (down to 60%) instead of breaking. */
+	TextView line(String t, float sp, int color, boolean bold) {
+		FitText v = new FitText(a, 1, 0.6f);
+		v.setText(t);
+		v.setTextColor(color);
+		v.setTypeface(Fonts.of(a, bold));
+		TextSize.size(v, sp, ts);
+		v.one(0.6f);
+		return v;
+	}
+
+	/** A section's title in small capitals. */
+	TextView caps(String t) {
+		TextView v = text(t.toUpperCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang())), 12, dim, true);
+		v.setLetterSpacing(0.08f);
+		v.setPadding(px(2), px(16), 0, px(6));
+		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
+		return v;
+	}
+
+	LinearLayout col() {
+		LinearLayout l = new LinearLayout(a);
+		l.setOrientation(LinearLayout.VERTICAL);
+		return l;
+	}
+
+	LinearLayout row() {
+		LinearLayout l = new LinearLayout(a);
+		l.setOrientation(LinearLayout.HORIZONTAL);
+		l.setGravity(Gravity.CENTER_VERTICAL);
+		return l;
+	}
+
+	LinearLayout cardBox() {
+		LinearLayout l = col();
+		l.setBackground(round(card, px(16), edge));
+		l.setPadding(px(14), px(12), px(14), px(12));
+		return l;
+	}
+
+	LinearLayout.LayoutParams lp(int w, int h, int top) {
+		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(w, h);
+		l.topMargin = px(top);
+		return l;
+	}
+
+	LinearLayout.LayoutParams weight(int left) {
+		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+		l.leftMargin = px(left);
+		return l;
+	}
+
+	/** A pill (chip): ON filled in the theme's pastel. */
+	TextView pill(String t, boolean on) {
+		TextView v = text(t, 14.5f, on ? onPastel : ink, on);
+		v.setGravity(Gravity.CENTER);
+		v.setMinHeight(px(44));
+		v.setPadding(px(14), 0, px(14), 0);
+		v.setBackground(round(on ? pastel : 0, px(22), on ? accent : edge));
+		v.setSelected(on);
+		return v;
+	}
+
+	/** A big button: FILLED in the theme's accent, or framed. */
+	TextView button(String t, boolean filled) {
+		TextView v = text(t, 16, filled ? onAcc : ink, true);
+		v.setGravity(Gravity.CENTER);
+		v.setMinHeight(px(50));
+		v.setPadding(px(12), 0, px(12), 0);
+		v.setBackground(filled ? round(accent, px(25), 0) : round(Glass.disc(dark), px(25), edge));
+		return v;
+	}
+
+	/** A row of pills of which one (or none, -1) is picked; PICK gets the index. */
+	View chips(final String[] labels, final int on, final Pick pick) {
+		HorizontalScrollView hs = new HorizontalScrollView(a);
+		hs.setHorizontalScrollBarEnabled(false);
+		final LinearLayout r = row();
+		final List<TextView> all = new ArrayList<TextView>();
+		for (int k = 0; k < labels.length; k++) {
+			final int i = k;
+			final TextView t = pill(labels[k], k == on);
+			all.add(t);
+			t.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					boolean was = t.isSelected();
+					for (int j = 0; j < all.size(); j++) restyle(all.get(j), j == i && !was);
+					pick.pick(was ? -1 : i);
+				}
+			});
+			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			l.rightMargin = px(8);
+			r.addView(t, l);
+		}
+		hs.addView(r);
+		return hs;
+	}
+
+	/** Pills that wrap on several lines (the phases, what was seen). */
+	View chipsWrap(final String[] labels, final boolean[] on, final boolean multi, final Pick pick) {
+		Wrap w = new Wrap(a, px(8));
+		final List<TextView> all = new ArrayList<TextView>();
+		for (int k = 0; k < labels.length; k++) {
+			final int i = k;
+			final TextView t = pill(labels[k], on != null && on[k]);
+			all.add(t);
+			t.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					boolean was = t.isSelected();
+					if (multi) restyle(t, !was);
+					else for (int j = 0; j < all.size(); j++) restyle(all.get(j), j == i && !was);
+					pick.pick(was && !multi ? -1 : i);
+				}
+			});
+			w.addView(t);
+		}
+		return w;
+	}
+
+	void restyle(TextView t, boolean on) {
+		t.setSelected(on);
+		t.setTextColor(on ? onPastel : ink);
+		t.setTypeface(Fonts.of(a, on));
+		t.setBackground(round(on ? pastel : 0, px(22), on ? accent : edge));
+	}
+
+	interface Pick {
+		void pick(int k);
+	}
+
+	/** A field: a small label above an input (NUMBER: digits, comma or point), in a rounded box. */
+	EditText field(LinearLayout into, String label, String value, String hint, boolean number) {
+		LinearLayout b = col();
+		b.setBackground(round(card, px(14), edge));
+		b.setPadding(px(14), px(8), px(14), px(6));
+		b.addView(text(label, 12.5f, dim, false));
+		EditText e = new EditText(a);
+		e.setText(value);
+		e.setHint(hint);
+		e.setTextColor(ink);
+		e.setHintTextColor(Glass.alpha(dim, 0.7f));
+		e.setTypeface(Fonts.bold(a));
+		TextSize.size(e, 18, ts);
+		e.setBackground(null);
+		e.setPadding(0, px(2), 0, px(4));
+		e.setSingleLine(true);
+		if (number) e.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL | InputType.TYPE_NUMBER_FLAG_SIGNED);
+		e.setMinHeight(px(40));
+		b.addView(e, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		if (into != null) into.addView(b, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 8));
+		e.setTag(b);
+		return e;
+	}
+
+	/** A box like a field that opens something on a tap (a date, a list): LABEL, VALUE and a small RIGHT word. */
+	LinearLayout tapBox(String label, String value, String right, View.OnClickListener tap) {
+		LinearLayout b = row();
+		b.setBackground(round(card, px(14), edge));
+		b.setPadding(px(14), px(8), px(14), px(8));
+		b.setMinimumHeight(px(56));
+		LinearLayout c = col();
+		c.addView(text(label, 12.5f, dim, false));
+		TextView v = line(value, 18, ink, true);
+		v.setTag("value");
+		c.addView(v);
+		b.addView(c, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		if (right != null) b.addView(text(right, 13, dim, false));
+		b.setOnClickListener(tap);
+		b.setContentDescription(label + ": " + value);
+		return b;
+	}
+
+	static void setValue(View box, String v) {
+		View t = box.findViewWithTag("value");
+		if (t instanceof TextView) ((TextView) t).setText(v);
+	}
+
+	/** A number from the field (comma or point), NaN when empty or wrong. */
+	static double num(EditText e) {
+		String s = e.getText().toString().trim().replace(',', '.').replace('−', '-');
+		if (s.length() == 0) return Double.NaN;
+		try {
+			return Double.parseDouble(s);
+		} catch (Exception x) {
+			return Double.NaN;
+		}
+	}
+
+	// --- Icons -----------------------------------------------------------------------------------
+
+	/** A round button with icon NAME (48 dp), its background a disc of the theme. */
+	View iconBtn(String name, String desc, final Runnable r) {
+		final IconView v = new IconView(name, ink);
+		v.setContentDescription(desc);
+		v.setClickable(true);
+		v.setFocusable(true);
+		v.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View x) {
+				r.run();
+			}
+		});
+		v.setLayoutParams(new LinearLayout.LayoutParams(px(48), px(48)));
+		return v;
+	}
+
+	/** A line icon in the middle of its box (24 units drawn at half the box, or the whole box when small). */
+	final class IconView extends View {
+		final String name;
+		int color, badge;
+		boolean disc;
+
+		IconView(String name, int color) {
+			super(a);
+			this.name = name;
+			this.color = color;
+		}
+
+		@Override
+		protected void onDraw(Canvas c) {
+			float w = getWidth(), h = getHeight();
+			if (disc) {
+				Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+				p.setColor(Glass.disc(dark));
+				c.drawCircle(w / 2, h / 2, Math.min(w, h) / 2, p);
+			}
+			icon(c, name, w / 2f, h / 2f, Math.min(w, h) * (w > px(40) ? 0.5f : 0.9f), isEnabled() ? color : Glass.alpha(dim, 0.5f));
+			if (badge > 0) {
+				Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+				p.setColor(warnR);
+				float r = px(8);
+				c.drawCircle(w - r - px(4), r + px(4), r, p);
+				p.setColor(0xFFFFFFFF);
+				p.setTextSize(px(10.5f));
+				p.setTypeface(Fonts.bold(a));
+				p.setTextAlign(Paint.Align.CENTER);
+				c.drawText(String.valueOf(badge), w - r - px(4), r + px(4) + px(3.8f), p);
+			}
+		}
+	}
+
+	/** Icon NAME (24 × 24 lines) centred at CX, CY, SIZE wide. */
+	static void icon(Canvas c, String name, float cx, float cy, float size, int color) {
+		Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+		p.setColor(color);
+		p.setStyle(Paint.Style.STROKE);
+		p.setStrokeWidth(1.9f);
+		p.setStrokeCap(Paint.Cap.ROUND);
+		p.setStrokeJoin(Paint.Join.ROUND);
+		c.save();
+		float s = size / 24f;
+		c.translate(cx - 12 * s, cy - 12 * s);
+		c.scale(s, s);
+		Path h = new Path();
+		switch (name) {
+		case "back":
+			h.moveTo(14.5f, 6); h.lineTo(8.5f, 12); h.lineTo(14.5f, 18);
+			break;
+		case "x":
+			h.moveTo(7, 7); h.lineTo(17, 17); h.moveTo(17, 7); h.lineTo(7, 17);
+			break;
+		case "check":
+			h.moveTo(5, 12.5f); h.lineTo(9.5f, 17); h.lineTo(19, 7.5f);
+			break;
+		case "plus":
+			h.moveTo(12, 5); h.lineTo(12, 19); h.moveTo(5, 12); h.lineTo(19, 12);
+			break;
+		case "map":
+			h.moveTo(3, 6); h.lineTo(9, 3.5f); h.lineTo(15, 6); h.lineTo(21, 3.5f); h.lineTo(21, 18); h.lineTo(15, 20.5f); h.lineTo(9, 18); h.lineTo(3, 20.5f); h.close();
+			h.moveTo(9, 3.5f); h.lineTo(9, 18); h.moveTo(15, 6); h.lineTo(15, 20.5f);
+			break;
+		case "list":
+			for (int i = 0; i < 3; i++) {
+				h.moveTo(9, 7 + i * 5); h.lineTo(20, 7 + i * 5);
+				h.addCircle(4.5f, 7 + i * 5, 0.8f, Path.Direction.CW);
+			}
+			break;
+		case "trash":
+			h.moveTo(4, 6.5f); h.lineTo(20, 6.5f);
+			h.moveTo(9.5f, 6.5f); h.lineTo(10, 4); h.lineTo(14, 4); h.lineTo(14.5f, 6.5f);
+			h.moveTo(6, 6.5f); h.lineTo(7, 20); h.lineTo(17, 20); h.lineTo(18, 6.5f);
+			h.moveTo(10, 10); h.lineTo(10.3f, 16.5f); h.moveTo(14, 10); h.lineTo(13.7f, 16.5f);
+			break;
+		case "move":
+			h.moveTo(6, 4); h.lineTo(6, 20);
+			h.moveTo(3, 7); h.lineTo(6, 4); h.lineTo(9, 7);
+			h.moveTo(3, 17); h.lineTo(6, 20); h.lineTo(9, 17);
+			for (int dy = 0; dy < 3; dy++) for (int dx = 0; dx < 2; dx++) h.addCircle(14 + dx * 6, 6 + dy * 6, 0.9f, Path.Direction.CW);
+			break;
+		case "transfer":
+			h.moveTo(8, 4); h.lineTo(8, 18); h.moveTo(4.5f, 14.5f); h.lineTo(8, 18); h.lineTo(11.5f, 14.5f);
+			h.moveTo(16, 20); h.lineTo(16, 6); h.moveTo(12.5f, 9.5f); h.lineTo(16, 6); h.lineTo(19.5f, 9.5f);
+			break;
+		case "pencil":
+			h.moveTo(4, 20); h.lineTo(5, 15.5f); h.lineTo(16, 4.5f); h.lineTo(19.5f, 8); h.lineTo(8.5f, 19); h.close();
+			h.moveTo(13.5f, 7); h.lineTo(17, 10.5f);
+			break;
+		case "drop": // irrigation
+			h.moveTo(12, 3.5f); h.cubicTo(12, 3.5f, 5.5f, 11, 5.5f, 14.5f); h.cubicTo(5.5f, 18.1f, 8.4f, 21, 12, 21); h.cubicTo(15.6f, 21, 18.5f, 18.1f, 18.5f, 14.5f); h.cubicTo(18.5f, 11, 12, 3.5f, 12, 3.5f); h.close();
+			break;
+		case "gauge": // a rain gauge (measurement)
+			h.addRoundRect(new RectF(8, 3, 16, 21), 2.5f, 2.5f, Path.Direction.CW);
+			h.moveTo(8, 8); h.lineTo(11, 8); h.moveTo(8, 12); h.lineTo(11, 12); h.moveTo(8, 16); h.lineTo(11, 16);
+			break;
+		case "spray": // a sprayer (treatment)
+			h.addRoundRect(new RectF(6, 9, 14, 21), 2, 2, Path.Direction.CW);
+			h.moveTo(8, 9); h.lineTo(8, 6); h.lineTo(12, 6); h.lineTo(12, 9); h.moveTo(12, 7); h.lineTo(15, 7);
+			h.addCircle(18, 5, 0.7f, Path.Direction.CW); h.addCircle(19.5f, 8, 0.7f, Path.Direction.CW); h.addCircle(17.5f, 10, 0.7f, Path.Direction.CW);
+			break;
+		case "note":
+			h.addRoundRect(new RectF(5, 3, 19, 21), 2.5f, 2.5f, Path.Direction.CW);
+			h.moveTo(8.5f, 8); h.lineTo(15.5f, 8); h.moveTo(8.5f, 12); h.lineTo(15.5f, 12); h.moveTo(8.5f, 16); h.lineTo(13, 16);
+			break;
+		case "eye": // a phase seen
+			h.moveTo(2.5f, 12); h.cubicTo(5, 7, 8.5f, 5, 12, 5); h.cubicTo(15.5f, 5, 19, 7, 21.5f, 12); h.cubicTo(19, 17, 15.5f, 19, 12, 19); h.cubicTo(8.5f, 19, 5, 17, 2.5f, 12); h.close();
+			h.addCircle(12, 12, 3, Path.Direction.CW);
+			break;
+		case "wheat": // harvest
+			h.moveTo(12, 21); h.lineTo(12, 5);
+			for (int i = 0; i < 3; i++) {
+				float y = 7 + i * 4;
+				h.moveTo(12, y + 3); h.cubicTo(9, y + 3, 8, y + 1, 8, y - 1); h.cubicTo(10.5f, y - 1, 12, y + 1, 12, y + 3);
+				h.moveTo(12, y + 3); h.cubicTo(15, y + 3, 16, y + 1, 16, y - 1); h.cubicTo(13.5f, y - 1, 12, y + 1, 12, y + 3);
+			}
+			break;
+		case "sprout": // sown, crop
+			h.moveTo(12, 21); h.lineTo(12, 11);
+			h.moveTo(12, 13); h.cubicTo(12, 9, 9, 7, 5, 7); h.cubicTo(5, 11, 8, 13, 12, 13);
+			h.moveTo(12, 11); h.cubicTo(12, 7, 15, 4, 19, 4); h.cubicTo(19, 8, 16, 11, 12, 11);
+			break;
+		case "split":
+			h.addRoundRect(new RectF(3.5f, 4.5f, 20.5f, 19.5f), 2, 2, Path.Direction.CW);
+			h.moveTo(12, 4.5f); h.lineTo(12, 7); h.moveTo(12, 9.5f); h.lineTo(12, 12); h.moveTo(12, 14.5f); h.lineTo(12, 17); h.moveTo(12, 19); h.lineTo(12, 19.5f);
+			break;
+		case "flag": // the parcel made
+			h.moveTo(6, 21); h.lineTo(6, 4); h.lineTo(18, 7.5f); h.lineTo(6, 11);
+			break;
+		case "restore":
+			h.addArc(new RectF(4.5f, 4.5f, 19.5f, 19.5f), 200, 290);
+			h.moveTo(4, 5.5f); h.lineTo(4.8f, 10); h.lineTo(9.2f, 9);
+			break;
+		case "history":
+			h.addCircle(12, 12, 8.5f, Path.Direction.CW);
+			h.moveTo(12, 7); h.lineTo(12, 12); h.lineTo(15.5f, 14);
+			break;
+		default:
+			break;
+		}
+		c.drawPath(h, p);
+		c.restore();
+	}
+
+	// --- The sheet from the bottom -----------------------------------------------------------------
+
+	/** An open sheet over ROOT; close() takes it away. */
+	final class Sheet {
+		final FrameLayout scrim;
+		final LinearLayout body;
+		final FrameLayout root;
+		Runnable onClose;
+
+		Sheet(FrameLayout root, String icon, String title) {
+			this.root = root;
+			scrim = new FrameLayout(a);
+			scrim.setBackgroundColor(Glass.scrim(dark));
+			scrim.setClickable(true);
+			body = col();
+			body.setBackground(Glass.paneBg(dark, px(26), dp));
+			body.setPadding(px(18), px(10), px(18), px(18));
+			body.setClickable(true);
+			View grip = new View(a);
+			grip.setBackground(round(edge, px(3), 0));
+			LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(px(40), px(5));
+			gl.gravity = Gravity.CENTER_HORIZONTAL;
+			gl.bottomMargin = px(8);
+			body.addView(grip, gl);
+			LinearLayout top = row();
+			if (icon != null) {
+				IconView iv = new IconView(icon, accent);
+				top.addView(iv, new LinearLayout.LayoutParams(px(28), px(28)));
+			}
+			TextView t = line(title, 21, ink, true);
+			if (Build.VERSION.SDK_INT >= 28) t.setAccessibilityHeading(true);
+			top.addView(t, weight(icon != null ? 10 : 0));
+			View x = new View(a);
+			x.setBackground(Glass.closeIcon(dark, dp));
+			x.setContentDescription(Tr.t("Close", "Închide"));
+			x.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					close();
+				}
+			});
+			top.addView(x, new LinearLayout.LayoutParams(px(44), px(44)));
+			body.addView(top);
+			scrim.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					close();
+				}
+			});
+		}
+
+		/** Shows it with CONTENT (scrolls when long). */
+		void show(View content) {
+			ScrollView sv = new ScrollView(a);
+			sv.setFillViewport(false);
+			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			sv.addView(body);
+			int w = a.getResources().getDisplayMetrics().widthPixels;
+			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			sl.topMargin = px(40);
+			scrim.addView(sv, sl);
+			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+			if (!Motion.off(a)) {
+				sv.setTranslationY(px(300));
+				sv.setAlpha(0);
+				sv.animate().translationY(0).alpha(1).setDuration(220).start();
+			}
+		}
+
+		void close() {
+			hideKeys(scrim);
+			root.removeView(scrim);
+			if (onClose != null) onClose.run();
+		}
+
+		boolean open() {
+			return scrim.getParent() != null;
+		}
+
+		/** Cancel and Save at the bottom; SAVE runs on Save. */
+		void buttons(LinearLayout into, String saveLabel, final Runnable save) {
+			LinearLayout r = row();
+			TextView c = button(Tr.t("Cancel", "Renunță"), false);
+			c.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					close();
+				}
+			});
+			r.addView(c, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+			TextView s = button(saveLabel, true);
+			s.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					save.run();
+				}
+			});
+			r.addView(s, weight(10));
+			into.addView(r, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
+		}
+	}
+
+	void hideKeys(View v) {
+		android.view.inputmethod.InputMethodManager im = (android.view.inputmethod.InputMethodManager) a.getSystemService(android.content.Context.INPUT_METHOD_SERVICE);
+		if (im != null) im.hideSoftInputFromWindow(v.getWindowToken(), 0);
+	}
+
+	/** Views laid out left to right, wrapping to the next line. */
+	static final class Wrap extends ViewGroup {
+		private final int gap;
+
+		Wrap(android.content.Context c, int gap) {
+			super(c);
+			this.gap = gap;
+		}
+
+		@Override
+		protected void onMeasure(int wm, int hm) {
+			int max = MeasureSpec.getSize(wm), x = 0, y = 0, lineH = 0;
+			for (int k = 0; k < getChildCount(); k++) {
+				View v = getChildAt(k);
+				v.measure(MeasureSpec.makeMeasureSpec(max, MeasureSpec.AT_MOST), MeasureSpec.UNSPECIFIED);
+				if (x > 0 && x + v.getMeasuredWidth() > max) {
+					x = 0;
+					y += lineH + gap;
+					lineH = 0;
+				}
+				x += v.getMeasuredWidth() + gap;
+				lineH = Math.max(lineH, v.getMeasuredHeight());
+			}
+			setMeasuredDimension(max, y + lineH);
+		}
+
+		@Override
+		protected void onLayout(boolean ch, int l, int t, int r, int b) {
+			int max = r - l, x = 0, y = 0, lineH = 0;
+			for (int k = 0; k < getChildCount(); k++) {
+				View v = getChildAt(k);
+				int w = v.getMeasuredWidth(), h = v.getMeasuredHeight();
+				if (x > 0 && x + w > max) {
+					x = 0;
+					y += lineH + gap;
+					lineH = 0;
+				}
+				v.layout(x, y, x + w, y + h);
+				x += w + gap;
+				lineH = Math.max(lineH, h);
+			}
+		}
+	}
+
+	/** A small square of colour (a subparcel's crop). */
+	View swatch(final int color, final String label) {
+		View v = new View(a) {
+			@Override
+			protected void onDraw(Canvas c) {
+				Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+				p.setColor(color);
+				float s = Math.min(getWidth(), getHeight());
+				c.drawRoundRect(new RectF((getWidth() - s) / 2, (getHeight() - s) / 2, (getWidth() + s) / 2, (getHeight() + s) / 2), s * 0.25f, s * 0.25f, p);
+				if (label != null) {
+					p.setColor(0xFF1A1A1A);
+					p.setTypeface(Fonts.bold(a));
+					p.setTextSize(s * 0.36f);
+					p.setTextAlign(Paint.Align.CENTER);
+					c.drawText(label, getWidth() / 2f, getHeight() / 2f + s * 0.13f, p);
+				}
+			}
+		};
+		v.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		return v;
+	}
+}

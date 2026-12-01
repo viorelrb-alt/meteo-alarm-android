@@ -35,7 +35,8 @@ final class Notifier {
 
 	/** ⚙︎ › Cutremure: notices of earthquakes near your place (on unless turned off). */
 	static boolean quakes(Context ctx) {
-		return prefs(ctx).getBoolean("quakeNotify", true);
+		// v2.280 (Viorel 01.12): the earthquakes are part of Notifications, no switch of their own.
+		return on(ctx);
 	}
 
 	/** ⚙︎ › Tornade (US): tornado notices for your town (on unless turned off). */

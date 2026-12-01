@@ -1,16 +1,20 @@
-Current version: v.2.270 · 30.11.2026
-» Labels and moving in Towns, Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
+Current version: v.2.280 · 01.12.2026
+» Parcels page with crops per subparcel, records and harvest; maps alike everywhere; a simpler Settings menu; labels and moving in Towns, Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
+@parcel PARCELS
+- The Parcels page like Towns: +, map, bin, move and ⇄ Export / Import.
+- The parcel's page: the current crop per subparcel, Irrigation, Measurement, Treatment, Note and all the history.
+- Split into up to 4 subparcels, coloured by crop; “Did you harvest?” when the crop is ripe.
 @help HELP
 - One section at a time, with search; the find shows in the middle of the screen.
 @map WEATHER MAP
 - Parcels, search and earthquake maps: the GPS dot, ⌖ and ≡ layers; ▶ on the Parcels map.
 - The blue dot is your phone; the ⌖ button centres the map on you.
 - Snow instead of Rain when it snows; the colour bar marks the range on the map.
+- The layer column, the legend and ▶ as on the Parcels map; ▶ plays the hours round the moment you press it.
 @city TOWNS
 - Long press: tick, move with the move sign, Label (Home, Farm or your own name) and Delete.
 @bell NOTIFICATIONS
 - Morning summary (6–10): high and low, the best hours outside, biometeo.
-- ⚙︎ › Notifications › Permissions opens the permissions page.
 @update UPDATES
 - Update mode ▾: From Downloads or From the app (with a Play Protect warning).
 - After a new download, the old APK goes to the bin.
@@ -21,6 +25,8 @@ Current version: v.2.270 · 30.11.2026
 - A tap opens the app, refreshes or opens the compass.
 @check BEFORE YOU START
 - All the permissions on one page.
+@gear SETTINGS
+- No Advanced functions: Farmer and Permissions in System & support; Earthquakes and Widgets in Alerts & behaviour.
 = Towns: the first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.
 
 Version 2 (v.2.000 – v.2.241)

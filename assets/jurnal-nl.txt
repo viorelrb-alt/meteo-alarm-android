@@ -1,16 +1,20 @@
-Huidige versie: v.2.270 · 30.11.2026
-» Labels en verplaatsen bij Plaatsen, Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
+Huidige versie: v.2.280 · 01.12.2026
+» Pagina Percelen met gewassen per deelperceel, registraties en oogst; kaarten overal gelijk; eenvoudiger instellingenmenu; labels en verplaatsen bij Plaatsen, Keuze van updatemodus, GPS en lagen op alle kaarten, Help met zoeken; je GPS-positie op de kaart, ochtendoverzicht, gecontroleerde updates en widgets met weerdecoratie.
+@parcel PERCELEN
+- De pagina Percelen zoals Plaatsen: +, kaart, prullenbak, verplaatsen en ⇄ Export / Import.
+- De perceelpagina: huidig gewas per deelperceel, Beregening, Meting, Behandeling, Notitie en de hele geschiedenis.
+- Splitsen in tot 4 deelpercelen, gekleurd per gewas; „Geoogst?” als het gewas rijp is.
 @help HELP
 - Eén sectie tegelijk, met zoeken; het gevondene staat midden op het scherm.
 @map WEERKAART
 - Kaarten Percelen, zoeken en aardbeving: de GPS-stip, ⌖ en lagen ≡; ▶ op de Percelenkaart.
 - De blauwe stip is je telefoon; de knop ⌖ centreert de kaart op jou.
 - Sneeuw in plaats van Regen als het sneeuwt; de kleurenbalk toont het bereik op de kaart.
+- Lagenkolom, legenda en ▶ zoals op de kaart Percelen; ▶ speelt de uren rond het moment dat je drukt.
 @city PLAATSEN
 - Lang drukken: aanvinken, verplaatsen met het verplaatsteken, Label (Thuis, Boerderij of een eigen naam) en Verwijderen.
 @bell MELDINGEN
 - Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.
-- ⚙︎ › Meldingen › Machtigingen opent de pagina met machtigingen.
 @update UPDATES
 - Updatemodus ▾: Uit Downloads of Uit de app (met waarschuwing van Play Protect).
 - Na een nieuwe download gaat de oude APK naar de prullenbak.
@@ -21,6 +25,8 @@ Huidige versie: v.2.270 · 30.11.2026
 - Tikken: de app, vernieuwen of het kompas.
 @check VOORDAT JE BEGINT
 - Alle machtigingen op één pagina.
+@gear INSTELLINGEN
+- Geen Geavanceerde functies meer: Boer en Machtigingen in Systeem en ondersteuning; Aardbevingen en Widgets in Meldingen en gedrag.
 = Weergavetaal: in ⚙︎ Engels en de taal van het land; Andere talen: de andere talen van het land, de grote EU-talen, Roemeens en die van de telefoon (in de VS alleen Engels en Spaans).
 
 Versie 2 (v.2.000 – v.2.241)

@@ -1983,3 +1983,212 @@ unavailable	недоступно
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Кнопки показують назви 3 секунди, потім лише значки; ‹ згортає їх, › знову показує назви.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Легенда й години стоять в одному ряду внизу карти, у горизонтальному вигляді такої ж ширини, як у вертикальному.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Відкриває список населених пунктів; кожен має свій головний екран, у порядку списку (перший: віджети й сповіщення). Лупа: карта з пошуком (спершу ваша країна), Докладніше й Додати. Довге натискання на населений пункт або знак переміщення вгорі відкриває редагування: позначайте пункти, тягніть знак переміщення картки вгору чи вниз, Мітка (Дім, Ферма або власна назва) і Видалити (ніколи останній пункт).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Поточна культура
+ subparcels	 підділянки
+Record	Записати
+Irrigation	Полив
+Measurement	Вимірювання
+Treatment	Обробка
+Note	Нотатка
+Last records	Останні записи
+All the history ›	Уся історія ›
+no crop yet	культури ще немає
+variety 	сорт 
+day 	день 
+to be sown 	до сівби 
+not sown yet	ще не посіяно
+sown in 	посіяно в 
+choose it with the pencil (Edit)	вибери її олівцем (Змінити)
+Phase: 	Фаза: 
+before emergence	до сходів
+seen in the field	помічено в полі
+harvest ~	збирання ~
+Tap for the phase	Торкнись, щоб побачити фазу
+Have you harvested the 	Зібрав урожай: 
+Ripening estimated from 	Достигання за оцінкою з 
+Not yet	Ще ні
+Later	Пізніше
+Where	Де
+Whole parcel	Уся ділянка
+change	змінити
+Time	Час
+Saved in the parcel's history	Збережено в історії ділянки
+Delete this record	Видалити цей запис
+Deleted; it can be brought back from the history's bin.	Видалено; можна повернути з кошика історії.
+Note (optional)	Нотатка (необов'язково)
+drip, 6 hours	крапельний, 6 годин
+The same as last time	Як минулого разу
+whole parcel	уся ділянка
+1 mm on 1 ha = 10 m³ of water.	1 мм на 1 га = 10 м³ води.
+Write the amount	Введи кількість
+m³ needs the parcel's area; write mm	Для м³ потрібна площа ділянки; введи мм
+Rain (gauge), mm	Дощ (опадомір), мм
+Soil moisture, %	Вологість ґрунту, %
+Low temp., °C	Мін. темп., °C
+High temp., °C	Макс. темп., °C
+You saw	Ти бачив
+Hail	Град
+Glaze ice	Ожеледь
+Pooling	Застій води
+The estimate for today: rain 	Оцінка на сьогодні: дощ 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Заповни лише те, що виміряв. Твої значення замінюють оцінку цього дня в статистиці й показуються як «виміряно».
+Fill in at least one value	Заповни хоча б одне значення
+Product	Препарат
+e.g. Fungicide X	напр. Фунгіцид X
+Used before:	Використовувались раніше:
+Fungicide	Фунгіцид
+Insecticide	Інсектицид
+Herbicide	Гербіцид
+Foliar	Листковий
+Dose (optional)	Доза (необов'язково)
+Write the product	Введи препарат
+No hourly weather kept for that time.	Для цього часу немає збереженої погодинної погоди.
+At 	О 
+no rain in 12 h	без дощу 12 год
+rain in 12 h: 	дощ за 12 год: 
+good for spraying	добре для обприскування
+only with care	лише обережно
+not good for spraying	погано для обприскування
+what you saw or did	що ти бачив або зробив
+Write the note	Напиши нотатку
+Phase · 	Фаза · 
+Estimated: 	За оцінкою: 
+Have you seen another phase?	Ти бачив іншу фазу?
+Date seen	Дата спостереження
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Помічена фаза показується синьою крапкою і потрапляє в історію; наступні оцінки йдуть від неї.
+Harvest date	Дата збирання
+Yield (optional), t/ha	Урожайність (необов'язково), т/га
+Total	Усього
+moisture 14%	вологість 14%
+ The other subparcels keep their crops.	 Інші підділянки зберігають свої культури.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Після збереження культура потрапляє в історію ділянки, а поле відпочиває до наступної культури.
+estimated 	за оцінкою 
+hoarfrost	паморозь
+hail	град
+glaze ice	ожеледь
+pooling	застій води
+Measured	Виміряно
+Phase seen	Помічено фазу
+Sown	Посіяно
+Crop chosen	Вибрано культуру
+Harvested	Зібрано
+Parcel split	Ділянку поділено
+Parcel joined back	Ділянку знову об'єднано
+History started	Історію розпочато
+from the parcel's earlier data	з попередніх даних ділянки
+History · 	Історія · 
+Nothing recorded yet.	Поки нічого не записано.
+Deleted · tap to bring back	Видалені · торкнись, щоб повернути
+A tap on a record changes its date or values, or deletes it.	Дотик до запису змінює його дату чи значення або видаляє його.
+Loading the hours…	Завантаження годин…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Стовпчик ліворуч, як на мапі Ділянки: згорнутий показує вигляд (Мапа або Супутник), увімкнений шар (з кільцем) і ⌄; дотик відкриває його. Хмари, Температура і Дощ (Сніг, коли падає сніг), по одному; дотик до увімкненого вимикає його. Дощ сірий, коли поблизу немає дощу ні зараз, ні в найближчі 2 години.
+A choice, ⌃ or 5 seconds without a touch fold it.	Вибір, ⌃ або 5 секунд без дотику згортають його.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Легенда й години стоять в одному ряду внизу мапи, з такими самими заокругленими кутами, як інші поля. Вони лишаються згорнутими в тонку лінію; дотик відкриває їх на кілька секунд.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, у кольорі теми, відкриває обидва поля й програє години одну за одною: 6 до і 6 після моменту натискання (старі години спершу завантажуються знову). Після одного проходу згортаються. Так само на всіх мапах.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Мапи Ділянки, пошуку й землетрусів теж показують твою синю крапку; ⌖ центрує мапу на тобі, ≡ вибирає Мапу або Супутник і шар погоди. З увімкненим шаром легенда й ▶ працюють як на мапі погоди.
+Parcels page	Сторінка Ділянки
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Ділянки відкриває список ділянок, як Пункти. Кожна картка: назва, площа, підділянки, кольори культур, температура, вердикт обприскування й попередження.
+＋ adds a parcel on the map.	＋ додає ділянку на мапі.
+The map shows all the parcels (see Parcels below).	Мапа показує всі ділянки (див. Ділянки нижче).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Кошик зберігає видалені ділянки 15 днів; червона крапка їх рахує.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Знак переміщення або довге натискання картки відкриває редагування: познач ділянки, перетягни картку вгору чи вниз, Змінити й Видалити внизу.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Експорт / Імпорт: переносить пункти, ділянки з історією культур і налаштування на інший телефон через файл.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Дотик до картки відкриває сторінку ділянки; «Зібрав урожай? ›» питає про збирання.
+Parcel page: crops	Сторінка ділянки: культури
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ПОТОЧНА КУЛЬТУРА: картка для кожної підділянки з фазою, смугою сезону й очікуваним збиранням.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Дотик до картки культури показує фази; помічена фаза замінює оцінку (синя крапка).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Полив: мм або м³, де, і «як минулого разу»; входить у водний баланс.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Вимірювання: дощ, вологість чи температура ґрунту, виміряні тобою; замінює оцінки цього дня.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Обробка: препарат (з твого списку), тип і доза; перевірка каже, чи дозволяє погода.
+Note: any text, with its date.	Нотатка: будь-який текст із датою.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Під ними останні записи; Уся історія показує їх за роками, редагує й повертає видалені.
+Split into subparcels	Поділ на підділянки
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Олівець › ПОДІЛ: до 4 підділянок (напр. 4A–4D), кожна зі своєю культурою, сортом, датою сівби й очікуваним збиранням.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	На супутниковому вигляді перетягни 2 точки лінії вздовж краю; Уздовж / Поперек повертає її, ± Друга лінія додає третю й четверту частину; ✎ вводить точки.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Кожна частина отримує колір свого типу культури (зернові золотий, просапні зелений, овочі помаранчевий, сади й виноградники фіолетовий, кормові бірюзовий).
+The shares can be corrected by hand; the declared area is shared out by them.	Частки можна виправити вручну; заявлена площа ділиться за ними.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Готово, потім Зберегти на сторінці редагування; Об'єднати знову робить знову одну ділянку. Статистику можна дивитися за підділянками.
+Did you harvest?	Зібрав урожай?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Коли культура мала б достигнути (сума температур від сівби або задана тобою дата), сторінка ділянки й сповіщення питають один раз; Ще ні питає знову через 7 днів. Так записує збирання, і підділянка готова до нової культури.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Кнопка мапи на сторінці Ділянки: мапа з картками ділянок (у портреті ряд унизу, в ландшафті стовпчик праворуч). Зберігаються лише на цьому телефоні.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Панель унизу вікна: Віджети, Дозволи, Журнал, Оновлення, Поділитися, Довідка, Про застосунок. Якщо потягнути вгору, показує назви під значками.
+Location, Notifications and Run in the background on one page, each with Allow.	Місцезнаходження, Сповіщення й Робота у фоні на одній сторінці, кожне з кнопкою Дозволити.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	На сторінці Ділянки кнопка ⇄ угорі: переносить твої пункти, обране, ділянки (з історією культур) і налаштування на інший пристрій через файл.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Ти можеш експортувати налаштування застосунку (пункти, обране, ділянки й уподобання, усе налаштоване на одному пристрої) і легко імпортувати їх на другий пристрій Android або при зміні телефона: ⚙︎ › Ділянки › ⇄ Експорт / Імпорт.
+Area from the corners	Площа за кутами
+Declared area	Заявлена площа
+ha, optional	га, необов'язково
+Declared area, hectares	Заявлена площа, гектари
+The statistics use the declared area when there is one.	Статистика використовує заявлену площу, якщо вона є.
+Split	Поділ
+Not split	Не поділена
+one crop on the whole parcel	одна культура на всій ділянці
+Put the parcel's corners on the map first.	Спершу постав кути ділянки на мапі.
+Join back	Об'єднати знову
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Зміна культури чи дати сівби записується в історію ділянки; попередні факти лишаються там.
+Crop · 	Культура · 
+Variety / hybrid	Сорт / гібрид
+optional	необов'язково
+Harvest (set by you)	Збирання (задане тобою)
+Estimated harvest (from degree-days)	Очікуване збирання (за сумою температур)
+Auto	Авто
+Join the parcel back?	Об'єднати ділянку знову?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Лінії поділу зникнуть; ділянка збереже культуру першої підділянки. Історія зберігає факти кожної підділянки.
+Join	Об'єднати
+the crop should be ripe. Record the harvest on the parcel's page.	культура мала б достигнути. Запиши збирання на сторінці ділянки.
+Show the legend	Показати легенду
+Select parcels	Вибрати ділянки
+1 selected	1 вибрано
+The parcels on the map	Ділянки на мапі
+Bin: deleted parcels, restore	Кошик: видалені ділянки, відновити
+Edit the parcels: move, edit, delete	Редагувати ділянки: перемістити, змінити, видалити
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Ділянок поки немає. Додай першу: її місце на мапі, кути, потім культуру.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Торкнись ділянки, щоб позначити її. Утримуй знак переміщення праворуч і тягни вгору чи вниз: порядок списку — це порядок екранів ділянок.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Торкнись ділянки, щоб відкрити її; утримуй, щоб переміщувати, змінювати чи видаляти ділянки.
+Tick one parcel to edit it.	Познач одну ділянку, щоб змінити її.
+Tick the parcels to delete.	Познач ділянки для видалення.
+no crop	без культури
+Good 	Добре 
+wind	вітер
+frost	приморозок
+cold	холод
+heat	спека
+No spraying: 	Не обприскувати: 
+No spraying	Не обприскувати
+Have you harvested?	Зібрав урожай?
+Have you harvested? ›	Зібрав урожай? ›
++ irrigation 	+ полив 
+Moved to the bin: 	Переміщено в кошик: 
+Back without changes	Назад без змін
+Split 	Поділити: 
+Split points	Точки поділу
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Перетягни точку вздовж краю або введи її координати (✎). Кольори відповідають типу культури кожної підділянки.
+Shares	Частки
+Length + width	Довжина + ширина
+Along the length	Уздовж
+Across	Поперек
+Second line	Друга лінія
+winter cereals	озимі зернові
+row crops	просапні
+vegetables	овочі
+orchard / vine	сад / виноградник
+forage	кормові
+Type the coordinates of point 	Введи координати точки 
+Correct the share	Виправити частку
+Share of 	Частка 
+Share of the parcel (%)	Частка ділянки (%)
+empty: from the lines	порожньо: за лініями
+Leave it empty to work it out from the lines.	Залиш порожнім, щоб обчислити за лініями.
+Point 	Точка 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Точка ставиться на край ділянки, у місце, найближче до цих координат.
+Check the numbers	Перевір числа
+The line does not cut the parcel: move its points onto two different sides.	Лінія не перетинає ділянку: постав її точки на дві різні сторони.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Пункт, фон, кольори
+Rain, snow, warnings, earthquakes, updates	Дощ, сніг, попередження, землетруси, оновлення
+Farmer	Фермер
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Сповіщення та поведінка, перший рядок, видно, поки Сповіщення увімкнено: сторінка останніх землетрусів навколо. Сповіщення повідомляють і про землетруси в радіусі 300 км, перевірка кожні 10 хвилин, і вночі з вимкненим екраном; уточнена магнітуда оновлює сповіщення.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Фермер у ⚙︎ › Система та підтримка вмикає або вимикає його (заповнений, поки увімкнений); кнопка з листком біля кнопок вимикає його. Кожна година — широке поле з погодою й дощем. Вибір іншого пункту зберігає режим фермера.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Утримуй віджет › Налаштування або ⚙︎ › Сповіщення та поведінка › Віджети: пункт, фон, кольори (за погодою, телефона, теми застосунку або темні).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Панель унизу вікна: Фермер, Дозволи, Журнал, Оновлення, Поділитися, Довідка, Про застосунок. Якщо потягнути вгору, показує назви під значками.

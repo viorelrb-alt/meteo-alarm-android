@@ -1983,3 +1983,212 @@ unavailable	ikke tilgængelig
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Knapperne viser deres navne i 3 sekunder, derefter kun ikonerne; ‹ folder dem sammen, › viser navnene igen.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Signaturforklaringen og timerne står på én række nederst på kortet, lige så brede i liggende som i stående format.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Åbner listen over byer; hver har sin egen hovedskærm i listens rækkefølge (den første: widgets og meddelelser). Lup: kortet med søgning (dit land først), Detaljer og Tilføj. Et langt tryk på en by eller flyttetegnet øverst åbner redigeringen: markér byer, træk et korts flyttetegn op eller ned, Etiket (Hjem, Gård eller dit eget navn) og Slet (aldrig den sidste by).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Nuværende afgrøde
+ subparcels	 delmarker
+Record	Registrér
+Irrigation	Vanding
+Measurement	Måling
+Treatment	Behandling
+Note	Note
+Last records	Seneste registreringer
+All the history ›	Hele historikken ›
+no crop yet	endnu ingen afgrøde
+variety 	sort 
+day 	dag 
+to be sown 	skal sås 
+not sown yet	endnu ikke sået
+sown in 	sået i 
+choose it with the pencil (Edit)	vælg den med blyanten (Rediger)
+Phase: 	Stadie: 
+before emergence	før fremspiring
+seen in the field	set i marken
+harvest ~	høst ~
+Tap for the phase	Tryk for stadiet
+Have you harvested the 	Høstet: 
+Ripening estimated from 	Modning anslået fra 
+Not yet	Ikke endnu
+Later	Senere
+Where	Hvor
+Whole parcel	Hele marken
+change	ændr
+Time	Tid
+Saved in the parcel's history	Gemt i markens historik
+Delete this record	Slet denne registrering
+Deleted; it can be brought back from the history's bin.	Slettet; kan hentes tilbage fra historikkens papirkurv.
+Note (optional)	Note (valgfri)
+drip, 6 hours	drypvanding, 6 timer
+The same as last time	Som sidste gang
+whole parcel	hele marken
+1 mm on 1 ha = 10 m³ of water.	1 mm på 1 ha = 10 m³ vand.
+Write the amount	Skriv mængden
+m³ needs the parcel's area; write mm	m³ kræver markens areal; skriv mm
+Rain (gauge), mm	Regn (måler), mm
+Soil moisture, %	Jordfugtighed, %
+Low temp., °C	Min. temp., °C
+High temp., °C	Maks. temp., °C
+You saw	Du så
+Hail	Hagl
+Glaze ice	Isslag
+Pooling	Vandlidende
+The estimate for today: rain 	Skønnet for i dag: regn 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Udfyld kun det, du har målt. Dine værdier erstatter dagens skøn i statistikken og vises som "målt".
+Fill in at least one value	Udfyld mindst én værdi
+Product	Middel
+e.g. Fungicide X	fx Fungicid X
+Used before:	Brugt før:
+Fungicide	Fungicid
+Insecticide	Insekticid
+Herbicide	Herbicid
+Foliar	Bladgødning
+Dose (optional)	Dosis (valgfri)
+Write the product	Skriv midlet
+No hourly weather kept for that time.	Intet timevejr gemt for det tidspunkt.
+At 	Kl. 
+no rain in 12 h	ingen regn i 12 t
+rain in 12 h: 	regn i 12 t: 
+good for spraying	godt til sprøjtning
+only with care	kun med forsigtighed
+not good for spraying	ikke godt til sprøjtning
+what you saw or did	hvad du så eller gjorde
+Write the note	Skriv noten
+Phase · 	Stadie · 
+Estimated: 	Anslået: 
+Have you seen another phase?	Har du set et andet stadie?
+Date seen	Dato set
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Det sete stadie vises med en blå prik og kommer i historikken; de næste skøn starter fra det.
+Harvest date	Høstdato
+Yield (optional), t/ha	Udbytte (valgfrit), t/ha
+Total	I alt
+moisture 14%	vandindhold 14 %
+ The other subparcels keep their crops.	 De andre delmarker beholder deres afgrøder.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Efter gemning kommer afgrøden i markens historik, og marken hviler til næste afgrøde.
+estimated 	anslået 
+hoarfrost	rimfrost
+hail	hagl
+glaze ice	isslag
+pooling	vandlidende
+Measured	Målt
+Phase seen	Stadie set
+Sown	Sået
+Crop chosen	Afgrøde valgt
+Harvested	Høstet
+Parcel split	Mark delt
+Parcel joined back	Mark samlet igen
+History started	Historik startet
+from the parcel's earlier data	fra markens tidligere data
+History · 	Historik · 
+Nothing recorded yet.	Intet registreret endnu.
+Deleted · tap to bring back	Slettet · tryk for at hente tilbage
+A tap on a record changes its date or values, or deletes it.	Et tryk på en registrering ændrer dato eller værdier eller sletter den.
+Loading the hours…	Henter timerne…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	En kolonne til venstre, som på kortet Marker: foldet viser den visningen (Kort eller Satellit), det aktive lag (med ring) og ⌄; et tryk åbner den. Skyer, Temperaturer og Regn (Sne når det sner), ét ad gangen; et tryk på det aktive slår det fra. Regn er grå, når det ikke regner i nærheden nu eller de næste 2 timer.
+A choice, ⌃ or 5 seconds without a touch fold it.	Et valg, ⌃ eller 5 sekunder uden berøring folder den.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Signaturen og timerne står på én række nederst på kortet, med samme runde hjørner som de andre bokse. De forbliver foldet til en tynd linje; et tryk åbner dem et par sekunder.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, i temaets farve, åbner begge bokse og afspiller timerne én efter én: 6 før og 6 efter det øjeblik, du trykker (ældre timer hentes først igen). Efter én gennemgang folder de sig. Ens på alle kort.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kortene Marker, søgning og jordskælv viser også din blå prik; ⌖ centrerer kortet på dig, ≡ vælger Kort eller Satellit og et vejrlag. Med et aktivt lag virker signaturen og ▶ som på vejrkortet.
+Parcels page	Siden Marker
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Marker åbner listen over marker, som Byer. Hvert kort: navn, areal, delmarker, afgrødernes farver, temperatur, sprøjtedom og varsel.
+＋ adds a parcel on the map.	＋ tilføjer en mark på kortet.
+The map shows all the parcels (see Parcels below).	Kortet viser alle marker (se Marker nedenfor).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Papirkurven gemmer slettede marker i 15 dage; den røde prik tæller dem.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Flyttetegnet eller et langt tryk på et kort åbner redigering: sæt flueben ved marker, træk et kort op eller ned, Rediger og Slet nederst.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksport / Import: flytter byer, marker med deres afgrødehistorik og indstillinger til en anden telefon via en fil.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Et tryk på et kort åbner markens side; "Høstet? ›" spørger til høsten.
+Parcel page: crops	Markside: afgrøder
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NUVÆRENDE AFGRØDE: et kort for hver delmark med stadie, sæsonbjælke og anslået høst.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Et tryk på et afgrødekort viser stadierne; et set stadie erstatter skønnet (blå prik).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Vanding: mm eller m³, hvor, og "som sidste gang"; den indgår i vandbalancen.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Måling: regn, jordfugtighed eller -temperatur målt af dig; den erstatter dagens skøn.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Behandling: midlet (fra din liste), type og dosis; tjekket siger, om vejret tillader det.
+Note: any text, with its date.	Note: enhver tekst med dato.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Under dem de seneste registreringer; Hele historikken viser dem pr. år, redigerer dem og henter slettede tilbage.
+Split into subparcels	Opdel i delmarker
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Blyant › OPDELING: op til 4 delmarker (fx 4A–4D), hver med afgrøde, sort, sådato og anslået høst.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Træk på satellitvisningen linjens 2 punkter langs kanten; På langs / På tværs drejer den, ± Anden linje tilføjer et tredje og fjerde stykke; ✎ skriver punkterne.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Hvert stykke får farven på sin afgrødetype (korn guld, rækkeafgrøder grøn, grøntsager orange, frugt og vin violet, foder turkis).
+The shares can be corrected by hand; the declared area is shared out by them.	Andelene kan rettes i hånden; det oplyste areal fordeles efter dem.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Færdig, derefter Gem på redigeringssiden; Saml igen gør det til én mark igen. Statistikken kan ses pr. delmark.
+Did you harvest?	Høstet?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Når afgrøden burde være moden (graddage siden såning eller din dato), spørger markens side og en notifikation én gang; Ikke endnu spørger igen om 7 dage. Ja registrerer høsten, og delmarken er klar til en ny afgrøde.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kortknappen på siden Marker: kortet med markernes kort (stående en række nederst, liggende en kolonne til højre). Gemmes kun på denne telefon.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Bjælken nederst i vinduet: Widgets, Tilladelser, Log, Opdatering, Del, Hjælp, Om. Trukket op viser den navnene under ikonerne.
+Location, Notifications and Run in the background on one page, each with Allow.	Placering, Notifikationer og Kør i baggrunden på én side, hver med Tillad.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	På siden Marker, knappen ⇄ øverst: flytter dine byer, favoritter, marker (med deres afgrødehistorik) og indstillinger til en anden enhed via en fil.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › ⇄ Eksport / Import.
+Area from the corners	Areal ud fra hjørnerne
+Declared area	Oplyst areal
+ha, optional	ha, valgfrit
+Declared area, hectares	Oplyst areal, hektar
+The statistics use the declared area when there is one.	Statistikken bruger det oplyste areal, når der er et.
+Split	Opdeling
+Not split	Ikke opdelt
+one crop on the whole parcel	én afgrøde på hele marken
+Put the parcel's corners on the map first.	Sæt først markens hjørner på kortet.
+Join back	Saml igen
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	En ændring af afgrøde eller sådato skrives i markens historik; de tidligere fakta bliver der.
+Crop · 	Afgrøde · 
+Variety / hybrid	Sort / hybrid
+optional	valgfrit
+Harvest (set by you)	Høst (sat af dig)
+Estimated harvest (from degree-days)	Anslået høst (ud fra graddage)
+Auto	Auto
+Join the parcel back?	Saml marken igen?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Delelinjerne forsvinder; marken beholder den første delmarks afgrøde. Historikken gemmer hver delmarks fakta.
+Join	Saml
+the crop should be ripe. Record the harvest on the parcel's page.	afgrøden burde være moden. Registrér høsten på markens side.
+Show the legend	Vis signaturen
+Select parcels	Vælg marker
+1 selected	1 valgt
+The parcels on the map	Markerne på kortet
+Bin: deleted parcels, restore	Papirkurv: slettede marker, gendan
+Edit the parcels: move, edit, delete	Rediger markerne: flyt, rediger, slet
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Endnu ingen marker. Tilføj din første: dens sted på kortet, hjørnerne og så afgrøden.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Tryk på en mark for at sætte flueben. Hold flyttetegnet til højre og træk op eller ned: listens rækkefølge er rækkefølgen af markernes skærme.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Tryk på en mark for at åbne den; hold den for at flytte, redigere eller slette marker.
+Tick one parcel to edit it.	Sæt flueben ved én mark for at redigere den.
+Tick the parcels to delete.	Sæt flueben ved de marker, der skal slettes.
+no crop	ingen afgrøde
+Good 	Godt 
+wind	vind
+frost	frost
+cold	kulde
+heat	hede
+No spraying: 	Ingen sprøjtning: 
+No spraying	Ingen sprøjtning
+Have you harvested?	Høstet?
+Have you harvested? ›	Høstet? ›
++ irrigation 	+ vanding 
+Moved to the bin: 	Flyttet til papirkurven: 
+Back without changes	Tilbage uden ændringer
+Split 	Opdel: 
+Split points	Delepunkter
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Træk et punkt langs kanten, eller skriv dets koordinater (✎). Farverne følger hver delmarks afgrødetype.
+Shares	Andele
+Length + width	Længde + bredde
+Along the length	På langs
+Across	På tværs
+Second line	Anden linje
+winter cereals	vintersæd
+row crops	rækkeafgrøder
+vegetables	grøntsager
+orchard / vine	frugt / vin
+forage	foder
+Type the coordinates of point 	Skriv koordinaterne for punkt 
+Correct the share	Ret andelen
+Share of 	Andel for 
+Share of the parcel (%)	Andel af marken (%)
+empty: from the lines	tom: ud fra linjerne
+Leave it empty to work it out from the lines.	Lad den være tom for at beregne den ud fra linjerne.
+Point 	Punkt 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Punktet sættes på markens kant, på stedet nærmest disse koordinater.
+Check the numbers	Tjek tallene
+The line does not cut the parcel: move its points onto two different sides.	Linjen skærer ikke marken: sæt dens punkter på to forskellige sider.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	By, baggrund, farver
+Rain, snow, warnings, earthquakes, updates	Regn, sne, varsler, jordskælv, opdateringer
+Farmer	Landmand
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Advarsler og adfærd, første række, vist mens Notifikationer er slået til: siden med de seneste jordskælv i nærheden. Notifikationer melder også jordskælv inden for 300 km, tjekket hvert 10. minut, også om natten med slukket skærm; en rettet størrelse opdaterer meddelelsen.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Landmand i ⚙︎ › System og support slår den til eller fra (udfyldt, mens den er til); bladknappen ved siden af knapperne slår den fra. Hver time er en bred boks med dens vejr og regn. Valg af en anden by bevarer landmandstilstanden.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Hold widgetten › Indstillinger, eller ⚙︎ › Advarsler og adfærd › Widgets: by, baggrund, farver (efter vejret, telefonens, appens tema eller mørk).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Bjælken nederst i vinduet: Landmand, Tilladelser, Log, Opdatering, Del, Hjælp, Om. Trukket op viser den navnene under ikonerne.

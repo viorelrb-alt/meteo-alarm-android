@@ -1983,3 +1983,212 @@ unavailable	níl ar fáil
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Taispeánann na cnaipí a n-ainmneacha ar feadh 3 soicind, ansin na deilbhíní amháin; filleann ‹ iad, taispeánann › na hainmneacha arís.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Tá an eochair agus na huaireanta i ndiaidh a chéile ag bun na léarscáile, chomh leathan i dtírdhreach is atá i bportráid.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Osclaíonn sé liosta na mbailte; tá a phríomhscáileán féin ag gach ceann, in ord an liosta (an chéad cheann: giuirléidí agus fógraí). Gloine formhéadúcháin: an léarscáil leis an gcuardach (do thír féin ar dtús), Sonraí agus Cuir leis. Le brú fada ar bhaile nó ar an gcomhartha bogtha thuas osclaítear an t-eagarthóireacht: cuir tic le bailte, tarraing comhartha bogtha cárta suas nó síos, Lipéad (Baile, Feirm nó d'ainm féin) agus Scrios (ní an baile deireanach riamh).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Barr reatha
+ subparcels	 fophháirc
+Record	Taifead
+Irrigation	Uisciú
+Measurement	Tomhas
+Treatment	Cóireáil
+Note	Nóta
+Last records	Taifid is déanaí
+All the history ›	An stair ar fad ›
+no crop yet	gan bharr fós
+variety 	cineál 
+day 	lá 
+to be sown 	le cur 
+not sown yet	gan cur fós
+sown in 	curtha i 
+choose it with the pencil (Edit)	roghnaigh é leis an bpeann luaidhe (Cuir in eagar)
+Phase: 	Céim: 
+before emergence	roimh theacht aníos
+seen in the field	feicthe sa pháirc
+harvest ~	fómhar ~
+Tap for the phase	Tapáil don chéim
+Have you harvested the 	Bainte: 
+Ripening estimated from 	Aibiú measta ó 
+Not yet	Ní fós
+Later	Níos déanaí
+Where	Cá háit
+Whole parcel	An pháirc ar fad
+change	athraigh
+Time	Am
+Saved in the parcel's history	Sábháilte i stair na páirce
+Delete this record	Scrios an taifead seo
+Deleted; it can be brought back from the history's bin.	Scriosta; is féidir é a thabhairt ar ais ó bhosca bruscair na staire.
+Note (optional)	Nóta (roghnach)
+drip, 6 hours	braon, 6 uair
+The same as last time	Mar an uair dheireanach
+whole parcel	an pháirc ar fad
+1 mm on 1 ha = 10 m³ of water.	1 mm ar 1 ha = 10 m³ uisce.
+Write the amount	Scríobh an méid
+m³ needs the parcel's area; write mm	Teastaíonn achar na páirce le haghaidh m³; scríobh mm
+Rain (gauge), mm	Báisteach (tomhsaire), mm
+Soil moisture, %	Taise na hithreach, %
+Low temp., °C	Teocht íosta, °C
+High temp., °C	Teocht uasta, °C
+You saw	Chonaic tú
+Hail	Clocha sneachta
+Glaze ice	Oighear dubh
+Pooling	Uisce ina sheasamh
+The estimate for today: rain 	An meastachán don lá inniu: báisteach 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Líon isteach an méid a thomhais tú amháin. Cuirtear do luachanna in áit mheastachán an lae sin sna staitisticí agus taispeántar iad mar "tomhaiste".
+Fill in at least one value	Líon luach amháin ar a laghad
+Product	Táirge
+e.g. Fungicide X	m.sh. Fungicíd X
+Used before:	Úsáidte roimhe:
+Fungicide	Fungicíd
+Insecticide	Feithidicíd
+Herbicide	Luibhicíd
+Foliar	Duilleach
+Dose (optional)	Dáileog (roghnach)
+Write the product	Scríobh an táirge
+No hourly weather kept for that time.	Níl aimsir in aghaidh na huaire sábháilte don am sin.
+At 	Ag 
+no rain in 12 h	gan bháisteach i 12 u
+rain in 12 h: 	báisteach i 12 u: 
+good for spraying	go maith le spraeáil
+only with care	go cúramach amháin
+not good for spraying	ní maith le spraeáil
+what you saw or did	an rud a chonaic nó a rinne tú
+Write the note	Scríobh an nóta
+Phase · 	Céim · 
+Estimated: 	Measta: 
+Have you seen another phase?	An bhfaca tú céim eile?
+Date seen	Dáta feicthe
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Taispeántar an chéim a chonaic tú le ponc gorm agus téann sí isteach sa stair; tosaíonn na meastacháin eile uaithi.
+Harvest date	Dáta an fhómhair
+Yield (optional), t/ha	Toradh (roghnach), t/ha
+Total	Iomlán
+moisture 14%	taise 14%
+ The other subparcels keep their crops.	 Coinníonn na fophháirceanna eile a mbarra.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Tar éis sábhála téann an barr isteach i stair na páirce agus ligeann an pháirc a scíth go dtí an chéad bharr eile.
+estimated 	measta 
+hoarfrost	sioc bán
+hail	clocha sneachta
+glaze ice	oighear dubh
+pooling	uisce ina sheasamh
+Measured	Tomhaiste
+Phase seen	Céim feicthe
+Sown	Curtha
+Crop chosen	Barr roghnaithe
+Harvested	Bainte
+Parcel split	Páirc roinnte
+Parcel joined back	Páirc athcheangailte
+History started	Stair tosaithe
+from the parcel's earlier data	ó shonraí roimhe seo na páirce
+History · 	Stair · 
+Nothing recorded yet.	Níl aon rud taifeadta fós.
+Deleted · tap to bring back	Scriosta · tapáil chun iad a thabhairt ar ais
+A tap on a record changes its date or values, or deletes it.	Athraíonn tapáil ar thaifead a dháta nó a luachanna, nó scriosann sé é.
+Loading the hours…	Na huaireanta á lódáil…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Colún ar chlé, mar ar léarscáil na bPáirceanna: fillte taispeánann sé an t-amharc (Léarscáil nó Satailít), an ciseal atá ar siúl (le fáinne) agus ⌄; osclaíonn tapáil é. Scamaill, Teochtaí agus Báisteach (Sneachta nuair a bhíonn sé ag cur sneachta), ceann amháin ag an am; múchann tapáil ar an gceann atá ar siúl é. Bíonn Báisteach liath nuair nach bhfuil sé ag cur báistí in aice láimhe anois ná sna 2 uair an chloig atá romhainn.
+A choice, ⌃ or 5 seconds without a touch fold it.	Fillann rogha, ⌃ nó 5 soicind gan teagmháil é.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Tá an eochair agus na huaireanta ar aon líne amháin ag bun na léarscáile, leis na coirnéil chruinne chéanna leis na boscaí eile. Fanann siad fillte ina líne chaol; osclaíonn tapáil iad ar feadh cúpla soicind.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	Osclaíonn ▶, i ndath an téama, an dá bhosca agus seinneann sé na huaireanta ceann ar cheann: 6 roimh agus 6 tar éis na huaire a bhrúnn tú é (íoslódáiltear na huaireanta níos sine arís ar dtús). Tar éis babhta amháin filleann siad. Mar an gcéanna ar gach léarscáil.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Taispeánann léarscáileanna na bPáirceanna, an chuardaigh agus na gcrith talún do phonc gorm freisin; láraíonn ⌖ an léarscáil ort, roghnaíonn ≡ Léarscáil nó Satailít agus ciseal aimsire. Le ciseal ar siúl oibríonn an eochair agus ▶ mar ar léarscáil na haimsire.
+Parcels page	Leathanach na bPáirceanna
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	Osclaíonn ⚙︎ › Páirceanna liosta na bpáirceanna, mar Bailte. Gach cárta: ainm, achar, fophháirceanna, dathanna na mbarr, teocht, breith ar spraeáil agus rabhadh.
+＋ adds a parcel on the map.	Cuireann ＋ páirc leis ar an léarscáil.
+The map shows all the parcels (see Parcels below).	Taispeánann an léarscáil na páirceanna go léir (féach Páirceanna thíos).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Coinníonn an bosca bruscair páirceanna scriosta 15 lá; comhaireann a phonc dearg iad.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Osclaíonn an comhartha bogtha, nó brú fada ar chárta, an t-eagarthóireacht: cuir tic le páirceanna, tarraing cárta suas nó síos, Cuir in eagar agus Scrios thíos.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Easpórtáil / Iompórtáil: aistríonn sé bailte, páirceanna lena stair bharr agus socruithe chuig fón eile trí chomhad.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Osclaíonn tapáil ar chárta leathanach na páirce; fiafraíonn "Bainte? ›" faoin bhfómhar.
+Parcel page: crops	Leathanach na páirce: barra
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	BARR REATHA: cárta do gach fophháirc lena céim, barra an tséasúir agus an fómhar measta.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Taispeánann tapáil ar chárta barr na céimeanna; cuirtear céim a chonacthas in áit an mheastacháin (ponc gorm).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Uisciú: mm nó m³, cá háit, agus "mar an uair dheireanach"; téann sé isteach sa chothromaíocht uisce.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Tomhas: báisteach, taise nó teocht na hithreach a thomhais tú; cuirtear é in áit mheastacháin an lae sin.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Cóireáil: an táirge (ó do liosta), a chineál agus a dháileog; deir an tseiceáil an gceadaíonn an aimsir é.
+Note: any text, with its date.	Nóta: aon téacs, lena dháta.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Fúthu na taifid is déanaí; taispeánann An stair ar fad iad de réir bliana, cuireann sé in eagar iad agus tugann sé na cinn scriosta ar ais.
+Split into subparcels	Roinnt i bhfophháirceanna
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Peann luaidhe › ROINNT: suas le 4 fhophháirc (m.sh. 4A–4D), gach ceann lena barr, a cineál, a dáta curtha agus a fómhar measta.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Ar an amharc satailíte tarraing 2 phointe líne feadh an imill; casann Ar fad / Trasna í, cuireann ± Dara líne an tríú agus an ceathrú píosa leis; scríobhann ✎ na pointí.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Faigheann gach píosa dath a chineáil bhairr (gránbharra ór, barra sraithe glas, glasraí oráiste, úlloird agus fíniúnacha corcra, farae turcaid).
+The shares can be corrected by hand; the declared area is shared out by them.	Is féidir na scaireanna a cheartú de láimh; roinntear an t-achar dearbhaithe dá réir.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Déanta, ansin Sábháil ar leathanach an eagarthóireachta; déanann Ceangail arís páirc amháin arís. Is féidir na staitisticí a fheiceáil in aghaidh na fophháirce.
+Did you harvest?	Bainte?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Nuair ba chóir don bharr a bheith aibí (céimlaethanta ón gcur nó an dáta a shocraigh tú), fiafraíonn leathanach na páirce agus fógra uair amháin; fiafraíonn Ní fós arís i gceann 7 lá. Taifeadann Is ea an fómhar agus bíonn an fhophháirc réidh do bharr nua.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Cnaipe na léarscáile ar leathanach na bPáirceanna: an léarscáil le cártaí na bpáirceanna (portráid líne thíos, tírdhreach colún ar dheis). Coinnithe ar an bhfón seo amháin.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	An barra ag bun na fuinneoige: Giuirléidí, Ceadanna, Logáil, Nuashonrú, Comhroinn, Cabhair, Faoi. Tarraingthe suas taispeánann sé na hainmneacha faoi na deilbhíní.
+Location, Notifications and Run in the background on one page, each with Allow.	Suíomh, Fógraí agus Rith sa chúlra ar leathanach amháin, gach ceann le Ceadaigh.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Ar leathanach na bPáirceanna, an cnaipe ⇄ thuas: aistríonn sé do bhailte, do cheanáin, do pháirceanna (lena stair bharr) agus do shocruithe chuig gléas eile trí chomhad.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › ⇄ Easpórtáil / Iompórtáil.
+Area from the corners	Achar ó na coirnéil
+Declared area	Achar dearbhaithe
+ha, optional	ha, roghnach
+Declared area, hectares	Achar dearbhaithe, heicteáir
+The statistics use the declared area when there is one.	Úsáideann na staitisticí an t-achar dearbhaithe nuair atá ceann ann.
+Split	Roinnt
+Not split	Gan roinnt
+one crop on the whole parcel	barr amháin ar an bpáirc ar fad
+Put the parcel's corners on the map first.	Cuir coirnéil na páirce ar an léarscáil ar dtús.
+Join back	Ceangail arís
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Scríobhtar athrú barr nó dáta curtha i stair na páirce; fanann na fíricí roimhe sin ann.
+Crop · 	Barr · 
+Variety / hybrid	Cineál / hibrid
+optional	roghnach
+Harvest (set by you)	Fómhar (socraithe agat)
+Estimated harvest (from degree-days)	Fómhar measta (ó chéimlaethanta)
+Auto	Uath
+Join the parcel back?	An bpáirc a cheangal arís?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Imíonn na línte roinnte; coinníonn an pháirc barr na chéad fhophháirce. Coinníonn an stair fíricí gach fophháirce.
+Join	Ceangail
+the crop should be ripe. Record the harvest on the parcel's page.	ba chóir don bharr a bheith aibí. Taifead an fómhar ar leathanach na páirce.
+Show the legend	Taispeáin an eochair
+Select parcels	Roghnaigh páirceanna
+1 selected	1 roghnaithe
+The parcels on the map	Na páirceanna ar an léarscáil
+Bin: deleted parcels, restore	Bosca bruscair: páirceanna scriosta, athchóirigh
+Edit the parcels: move, edit, delete	Cuir na páirceanna in eagar: bog, cuir in eagar, scrios
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Níl páirceanna ann fós. Cuir do chéad pháirc leis: a háit ar an léarscáil, a coirnéil, ansin a barr.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Tapáil páirc chun tic a chur léi. Coinnigh an comhartha bogtha ar dheis agus tarraing suas nó síos: is é ord an liosta ord scáileáin na bpáirceanna.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Tapáil páirc chun í a oscailt; coinnigh í chun páirceanna a bhogadh, a chur in eagar nó a scriosadh.
+Tick one parcel to edit it.	Cuir tic le páirc amháin chun í a chur in eagar.
+Tick the parcels to delete.	Cuir tic leis na páirceanna le scriosadh.
+no crop	gan bharr
+Good 	Go maith 
+wind	gaoth
+frost	sioc
+cold	fuacht
+heat	teas
+No spraying: 	Gan spraeáil: 
+No spraying	Gan spraeáil
+Have you harvested?	Bainte?
+Have you harvested? ›	Bainte? ›
++ irrigation 	+ uisciú 
+Moved to the bin: 	Bogtha go dtí an bosca bruscair: 
+Back without changes	Ar ais gan athruithe
+Split 	Roinn: 
+Split points	Pointí roinnte
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Tarraing pointe feadh an imill nó scríobh a chomhordanáidí (✎). Leanann na dathanna cineál bhairr gach fophháirce.
+Shares	Scaireanna
+Length + width	Fad + leithead
+Along the length	Ar fad
+Across	Trasna
+Second line	Dara líne
+winter cereals	gránbharra geimhridh
+row crops	barra sraithe
+vegetables	glasraí
+orchard / vine	úllord / fíonghort
+forage	farae
+Type the coordinates of point 	Scríobh comhordanáidí an phointe 
+Correct the share	Ceartaigh an scair
+Share of 	Scair 
+Share of the parcel (%)	Scair den pháirc (%)
+empty: from the lines	folamh: ó na línte
+Leave it empty to work it out from the lines.	Fág folamh é chun é a ríomh ó na línte.
+Point 	Pointe 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Cuirtear an pointe ar imeall na páirce, san áit is gaire do na comhordanáidí seo.
+Check the numbers	Seiceáil na huimhreacha
+The line does not cut the parcel: move its points onto two different sides.	Ní ghearrann an líne an pháirc: cuir a pointí ar dhá thaobh éagsúla.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Baile, cúlra, dathanna
+Rain, snow, warnings, earthquakes, updates	Báisteach, sneachta, rabhaidh, creathanna talún, nuashonruithe
+Farmer	Feirmeoir
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Foláirimh agus iompar, an chéad líne, le feiceáil fad atá Fógraí ar siúl: leathanach na gcreathanna talún le déanaí thart timpeall. Tugann Fógraí creathanna talún laistigh de 300 km freisin, seiceáilte gach 10 nóiméad, istoíche freisin leis an scáileán múchta; nuashonraíonn méid athbhreithnithe an fógra.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Cuireann Feirmeoir i ⚙︎ › Córas agus tacaíocht ar siúl nó as é (lán fad atá sé ar siúl); múchann an cnaipe duille in aice leis na cnaipí é. Is bosca leathan gach uair lena aimsir agus a bháisteach. Coinníonn baile eile a roghnú mód feirmeora.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Coinnigh an ghiuirléid › Socruithe, nó ⚙︎ › Foláirimh agus iompar › Giuirléidí: baile, cúlra, dathanna (de réir na haimsire, an fhóin, théama na haipe nó dorcha).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	An barra ag bun na fuinneoige: Feirmeoir, Ceadanna, Logáil, Nuashonrú, Comhroinn, Cabhair, Faoi. Tarraingthe suas taispeánann sé na hainmneacha faoi na deilbhíní.

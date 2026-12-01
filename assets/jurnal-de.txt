@@ -1,16 +1,20 @@
-Aktuelle Version: v.2.270 · 30.11.2026
-» Etiketten und Verschieben bei Orten, Wahl des Update-Modus, GPS und Ebenen auf allen Karten, Hilfe mit Suche; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+Aktuelle Version: v.2.280 · 01.12.2026
+» Seite Parzellen mit Kulturen je Teilparzelle, Einträgen und Ernte; Karten überall gleich; einfacheres Einstellungsmenü; Etiketten und Verschieben bei Orten, Wahl des Update-Modus, GPS und Ebenen auf allen Karten, Hilfe mit Suche; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+@parcel PARZELLEN
+- Die Seite Parzellen wie Orte: +, Karte, Papierkorb, Verschieben und ⇄ Export / Import.
+- Die Parzellenseite: aktuelle Kultur je Teilparzelle, Bewässerung, Messung, Behandlung, Notiz und der gesamte Verlauf.
+- Teilung in bis zu 4 Teilparzellen, nach Kultur gefärbt; „Schon geerntet?“, wenn die Kultur reif ist.
 @help HILFE
 - Ein Abschnitt nach dem anderen, mit Suche; der Treffer erscheint in der Bildschirmmitte.
 @map WETTERKARTE
 - Karten Parzellen, Suche und Erdbeben: der GPS-Punkt, ⌖ und Ebenen ≡; ▶ auf der Parzellenkarte.
 - Der blaue Punkt ist dein Telefon; die Taste ⌖ zentriert die Karte auf dich.
 - Schnee statt Regen, wenn es schneit; der Farbbalken zeigt den Bereich auf der Karte.
+- Ebenenspalte, Legende und ▶ wie auf der Parzellenkarte; ▶ spielt die Stunden um den Moment des Drückens ab.
 @city ORTE
 - Langes Drücken: abhaken, mit dem Verschiebezeichen verschieben, Etikett (Zuhause, Hof oder eigener Name) und Löschen.
 @bell BENACHRICHTIGUNGEN
 - Morgenübersicht (6–10 Uhr): Höchst- und Tiefstwert, die besten Stunden draußen, Biowetter.
-- ⚙︎ › Benachrichtigungen › Berechtigungen öffnet die Seite der Berechtigungen.
 @update AKTUALISIERUNGEN
 - Update-Modus ▾: Aus Downloads oder Aus der App (mit Warnung von Play Protect).
 - Nach einem neuen Download kommt die alte APK in den Papierkorb.
@@ -21,6 +25,8 @@ Aktuelle Version: v.2.270 · 30.11.2026
 - Tippen: App, Aktualisieren oder Kompass.
 @check BEVOR DU BEGINNST
 - Alle Berechtigungen auf einer Seite.
+@gear EINSTELLUNGEN
+- Keine Erweiterten Funktionen mehr: Landwirt und Berechtigungen in System & Support; Erdbeben und Widgets in Warnungen & Verhalten.
 = Tutorial: In der Karte Warnungen: ein kurzes Tutorial dazu, was jeder Teil der Bildschirme zeigt. Demnächst (vorerst grau).
 
 Version 2 (v.2.000 – v.2.241)

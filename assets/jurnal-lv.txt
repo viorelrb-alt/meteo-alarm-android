@@ -1,16 +1,20 @@
-Pašreizējā versija: v.2.270 · 30.11.2026
-» Etiķetes un pārvietošana Vietās, Atjaunināšanas režīma izvēle, GPS un slāņi visās kartēs, Palīdzība ar meklēšanu; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+Pašreizējā versija: v.2.280 · 01.12.2026
+» Lapa Lauki ar kultūrām pa apakšlaukiem, ierakstiem un ražu; vienādas kartes visur; vienkāršāka izvēlne Iestatījumi; etiķetes un pārvietošana Vietās, Atjaunināšanas režīma izvēle, GPS un slāņi visās kartēs, Palīdzība ar meklēšanu; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
+@parcel LAUKI
+- Lapa Lauki kā Vietas: +, karte, atkritne, pārvietošana un ⇄ Eksports / Imports.
+- Lauka lapa: pašreizējā kultūra pa apakšlaukiem, Apūdeņošana, Mērījums, Apstrāde, Piezīme un visa vēsture.
+- Sadalīšana līdz 4 apakšlaukiem, iekrāsotiem pēc kultūras; “Novākts?”, kad kultūra ir gatava.
 @help PALĪDZĪBA
 - Pa vienai sadaļai, ar meklēšanu; atrastais redzams ekrāna vidū.
 @map LAIKAPSTĀKĻU KARTE
 - Parcelu, meklēšanas un zemestrīces kartes: GPS punkts, ⌖ un slāņi ≡; ▶ Parcelu kartē.
 - Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.
 - Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
+- Slāņu kolonna, leģenda un ▶ kā kartē Lauki; ▶ atskaņo stundas ap nospiešanas brīdi.
 @city VIETAS
 - Ilgs spiediens: atzīmē, pārvieto ar pārvietošanas zīmi, Etiķete (Mājas, Saimniecība vai savs nosaukums) un Dzēst.
 @bell PAZIŅOJUMI
 - Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.
-- ⚙︎ › Paziņojumi › Atļaujas atver atļauju lapu.
 @update ATJAUNINĀJUMI
 - Atjaunināšanas režīms ▾: No Lejupielādēm vai No lietotnes (ar Play Protect brīdinājumu).
 - Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
@@ -21,6 +25,8 @@ Pašreizējā versija: v.2.270 · 30.11.2026
 - Pieskāriens: lietotne, atjaunošana vai kompass.
 @check PIRMS SĀKAT
 - Visas atļaujas vienā lapā.
+@gear IESTATĪJUMI
+- Vairs nav Papildu funkciju: Lauksaimnieks un Atļaujas sadaļā Sistēma un atbalsts; Zemestrīces un Logrīki sadaļā Brīdinājumi un darbība.
 = Žurnāls: izmērs, rindas un kļūdas kartītē; Skatīt žurnālu atver rindas (Visas, Kļūdas, Šodien, Vakar; ilgs pieskāriens nokopē rindu); Kopīgot un Saglabāt ekrāna apakšā. Novērstās kļūdas ir žurnāla beigās un netiek skaitītas; tīkla problēmas ir brīdinājumi.
 
 Versija 2 (v.2.000 – v.2.241)

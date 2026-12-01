@@ -1,16 +1,20 @@
-Súčasná verzia: v.2.270 · 30.11.2026
-» Štítky a presúvanie v Obciach, Voľba režimu aktualizácie, GPS a vrstvy na všetkých mapách, Pomocník s hľadaním; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
+Súčasná verzia: v.2.280 · 01.12.2026
+» Stránka Pozemky s plodinami na čiastkových parcelách, záznamami a zberom; mapy všade rovnaké; jednoduchšie menu Nastavenia; štítky a presúvanie v Obciach, Voľba režimu aktualizácie, GPS a vrstvy na všetkých mapách, Pomocník s hľadaním; tvoja poloha GPS na mape, ranný súhrn, overené aktualizácie a miniaplikácie s ozdobou podľa počasia.
+@parcel POZEMKY
+- Stránka Pozemky ako Obce: +, mapa, kôš, presun a ⇄ Export / Import.
+- Stránka parcely: súčasná plodina na čiastkových parcelách, Zavlažovanie, Meranie, Ošetrenie, Poznámka a celá história.
+- Rozdelenie až na 4 čiastkové parcely, zafarbené podľa plodiny; „Zozbierané?“, keď je plodina zrelá.
 @help POMOCNÍK
 - Jedna sekcia naraz, s hľadaním; nájdené sa zobrazí v strede obrazovky.
 @map MAPA POČASIA
 - Mapy Parcely, hľadanie a zemetrasenie: bod GPS, ⌖ a vrstvy ≡; ▶ na mape Parcely.
 - Modrá bodka je tvoj telefón; tlačidlo ⌖ vycentruje mapu na teba.
 - Sneh namiesto Dažďa, keď sneží; farebný pruh ukazuje rozsah na mape.
+- Stĺpec vrstiev, legenda a ▶ ako na mape Pozemky; ▶ prehrá hodiny okolo okamihu stlačenia.
 @city OBCE
 - Dlhé podržanie: označiť, presunúť značkou presunu, Štítok (Domov, Farma alebo vlastný názov) a Odstrániť.
 @bell UPOZORNENIA
 - Ranný súhrn (6–10): max./min., najlepšie hodiny vonku, biometeo.
-- ⚙︎ › Upozornenia › Povolenia otvorí stránku povolení.
 @update AKTUALIZÁCIE
 - Režim aktualizácie ▾: Zo Stiahnutých súborov alebo Z aplikácie (s varovaním Play Protect).
 - Po novom stiahnutí ide starý APK do koša.
@@ -21,6 +25,8 @@ Súčasná verzia: v.2.270 · 30.11.2026
 - Ťuknutie: aplikácia, obnovenie alebo kompas.
 @check SKÔR NEŽ ZAČNETE
 - Všetky povolenia na jednej stránke.
+@gear NASTAVENIA
+- Bez Pokročilých funkcií: Farmár a Povolenia v Systém a podpora; Zemetrasenia a Miniaplikácie v Upozornenia a správanie.
 = Stránka Zemetrasenia: otvorí sa hneď s naposledy uloženými zoznamami v telefóne a aktualizuje ich na pozadí.
 
 Verzia 2 (v.2.000 – v.2.241)

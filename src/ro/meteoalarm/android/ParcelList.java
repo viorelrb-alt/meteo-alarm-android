@@ -1,0 +1,658 @@
+package ro.meteoalarm.android;
+
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.os.Build;
+import android.os.Bundle;
+import android.view.Gravity;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+
+import java.util.ArrayList;
+import java.util.Calendar;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.Crops;
+import ro.meteoalarm.android.core.Farm;
+import ro.meteoalarm.android.core.Texts;
+import ro.meteoalarm.android.core.Tr;
+import ro.meteoalarm.android.core.Warnings;
+
+/**
+ * v2.280 (Viorel 01.12, mockup 04): the Parcels page as a list, like the Towns page. At the top:
+ * + a new parcel, the map (the parcels' map as before), the bin (with restoring), the move sign
+ * and Export / Import. A card: name, area, subparcels, the crops with their colours, the
+ * temperature and whether to spray, the warning and "Have you harvested?". A tap opens the
+ * parcel; a long press ticks it: move by dragging the sign at the right, Edit (one parcel) and
+ * Delete (to the bin) in a frosted bar at the bottom. The order is the order of the parcels' tabs.
+ */
+final class ParcelList {
+	interface Host {
+		void back();
+
+		void open(long id);
+
+		void add();
+
+		void map();
+
+		void bin();
+
+		int binCount();
+
+		void porter();
+
+		void edit(long id);
+
+		void trash(List<Long> ids);
+
+		void harvest(long id);
+	}
+
+	private final FarmActivity act;
+	private final UiKit k;
+	private final Host host;
+	private final FrameLayout root;
+	private final List<Parcels.Parcel> list = new ArrayList<Parcels.Parcel>();
+	private final Set<Long> ticked = new HashSet<Long>();
+	private boolean select;
+	private LinearLayout rows;
+	private final boolean imp;
+	private final Texts texts = new Texts(Tr.lang());
+	private Cities.City home;
+
+	ParcelList(FarmActivity act, UiKit k, FrameLayout root, Host host, boolean imp) {
+		this.act = act;
+		this.k = k;
+		this.root = root;
+		this.host = host;
+		this.imp = imp;
+		home = Cities.City.fromKey(Fetcher.prefs(act).getString("city", ""));
+	}
+
+	/** True when back was used here (leaving the ticking). */
+	boolean back() {
+		if (!select) return false;
+		select = false;
+		ticked.clear();
+		show();
+		return true;
+	}
+
+	void show() {
+		list.clear();
+		list.addAll(Parcels.sorted(act));
+		ticked.retainAll(ids());
+		root.removeAllViews();
+		LinearLayout col = k.col();
+		root.addView(col, new FrameLayout.LayoutParams(-1, -1));
+		LinearLayout hdr = k.row();
+		hdr.setPadding(k.px(6), k.px(4), k.px(6), k.px(4));
+		col.addView(hdr, new LinearLayout.LayoutParams(-1, k.px(60)));
+		if (select) {
+			hdr.addView(k.iconBtn("x", Tr.t("Cancel", "Anulează"), new Runnable() {
+				public void run() {
+					back();
+				}
+			}));
+			hdr.addView(title(ticked.size() == 0 ? Tr.t("Select parcels", "Selectează parcele") : ticked.size() == 1 ? Tr.t("1 selected", "1 selectată") : ticked.size() + " " + Tr.t("selected", "selectate")),
+					new LinearLayout.LayoutParams(0, -2, 1));
+			final boolean all = ticked.size() == list.size() && list.size() > 0;
+			TextView a = k.text((all ? "☑ " : "☐ ") + Tr.t("All", "Toate"), 15, k.ink, true);
+			a.setGravity(Gravity.CENTER);
+			a.setMinHeight(k.px(48));
+			a.setPadding(k.px(10), 0, k.px(10), 0);
+			a.setContentDescription(Tr.t("Select all", "Selectează toate") + (all ? ", " + Tr.t("ticked", "bifat") : ""));
+			a.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					if (all) ticked.clear();
+					else ticked.addAll(ids());
+					show();
+				}
+			});
+			hdr.addView(a);
+		} else {
+			hdr.addView(k.iconBtn("back", Tr.t("Back", "Înapoi"), new Runnable() {
+				public void run() {
+					host.back();
+				}
+			}));
+			hdr.addView(title(Tr.t("Parcels", "Parcele")), new LinearLayout.LayoutParams(0, -2, 1));
+			hdr.addView(k.iconBtn("plus", Tr.t("New parcel", "Parcelă nouă"), new Runnable() {
+				public void run() {
+					host.add();
+				}
+			}));
+			hdr.addView(k.iconBtn("map", Tr.t("The parcels on the map", "Parcelele pe hartă"), new Runnable() {
+				public void run() {
+					host.map();
+				}
+			}));
+			View bin = k.iconBtn("trash", Tr.t("Bin: deleted parcels, restore", "Coș: parcele șterse, restaurare"), new Runnable() {
+				public void run() {
+					host.bin();
+				}
+			});
+			((UiKit.IconView) bin).badge = host.binCount();
+			hdr.addView(bin);
+			View mv = k.iconBtn("move", Tr.t("Edit the parcels: move, edit, delete", "Editează parcelele: mută, editează, șterge"), new Runnable() {
+				public void run() {
+					select = true;
+					ticked.clear();
+					show();
+				}
+			});
+			mv.setEnabled(list.size() > 0);
+			hdr.addView(mv);
+			hdr.addView(k.iconBtn("transfer", Tr.t("Export / Import", "Export / Import"), new Runnable() {
+				public void run() {
+					host.porter();
+				}
+			}));
+		}
+		final ScrollView sv = new ScrollView(act);
+		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
+		LinearLayout inner = k.col();
+		inner.setPadding(k.px(16), k.px(4), k.px(16), k.px(16));
+		sv.addView(inner);
+		rows = k.col();
+		int maxW = k.px(640);
+		FrameLayout centre = new FrameLayout(act);
+		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(act.getResources().getDisplayMetrics().widthPixels - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
+		inner.addView(centre);
+		for (int i = 0; i < list.size(); i++) rows.addView(new Row(i), k.lp(-1, -2, i == 0 ? 0 : 12));
+		if (list.isEmpty()) {
+			LinearLayout e = k.cardBox();
+			e.addView(k.text(Tr.t("No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.",
+					"Încă nu ai parcele. Adaugă prima parcelă: locul ei pe hartă, colțurile, apoi cultura."), 15, k.ink, false));
+			TextView add = k.button("+ " + Tr.t("New parcel", "Parcelă nouă"), true);
+			add.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					host.add();
+				}
+			});
+			e.addView(add, k.lp(-1, -2, 12));
+			inner.addView(e);
+		}
+		TextView note = k.text(select ? Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
+				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
+				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
+		note.setPadding(k.px(20), k.px(6), k.px(20), k.px(14));
+		col.addView(note);
+		if (select) {
+			LinearLayout bar = k.row();
+			bar.setGravity(Gravity.CENTER);
+			bar.setPadding(k.px(10), k.px(8), k.px(10), k.px(8));
+			bar.setBackground(k.round(Glass.alpha(k.card, 0.88f), k.px(32), k.edge));
+			if (Build.VERSION.SDK_INT >= 21) bar.setElevation(k.px(6));
+			final boolean one = ticked.size() == 1;
+			bar.addView(footBtn("pencil", Tr.t("Edit", "Editează"), one, k.ink, new Runnable() {
+				public void run() {
+					if (ticked.size() == 1) host.edit(ticked.iterator().next());
+				}
+			}, Tr.t("Tick one parcel to edit it.", "Bifează o singură parcelă ca s-o editezi.")), new LinearLayout.LayoutParams(k.px(132), -2));
+			final boolean ok = ticked.size() > 0;
+			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.warnR, new Runnable() {
+				public void run() {
+					List<Long> l = new ArrayList<Long>(ticked);
+					ticked.clear();
+					select = false;
+					host.trash(l);
+				}
+			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(k.px(132), -2));
+			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
+			bl.gravity = Gravity.CENTER_HORIZONTAL;
+			bl.setMargins(0, k.px(4), 0, k.px(18));
+			col.addView(bar, bl);
+		}
+	}
+
+	private List<Long> ids() {
+		List<Long> l = new ArrayList<Long>();
+		for (Parcels.Parcel p : list) l.add(p.id);
+		return l;
+	}
+
+	private TextView title(String t) {
+		TextView v = k.line(t, 22, k.ink, true);
+		v.setPadding(k.px(8), 0, k.px(8), 0);
+		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
+		return v;
+	}
+
+	/** A round icon with its name under it, for the frosted bar (greyed and explaining WHY when not ON). */
+	private View footBtn(String icon, String name, final boolean on, int col, final Runnable r, final String why) {
+		LinearLayout c = k.col();
+		c.setGravity(Gravity.CENTER_HORIZONTAL);
+		c.setPadding(0, k.px(4), 0, k.px(4));
+		UiKit.IconView iv = k.new IconView(icon, on ? col : k.dim);
+		iv.disc = true;
+		c.addView(iv, new LinearLayout.LayoutParams(k.px(48), k.px(48)));
+		TextView t = k.text(name, 14, on ? k.ink : k.dim, false);
+		t.setGravity(Gravity.CENTER);
+		c.addView(t, k.lp(-2, -2, 4));
+		c.setAlpha(on ? 1f : 0.55f);
+		c.setContentDescription(name);
+		c.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				if (on) r.run();
+				else android.widget.Toast.makeText(act, why, android.widget.Toast.LENGTH_SHORT).show();
+			}
+		});
+		return c;
+	}
+
+	/** Moves the parcel at FROM to TO and keeps the order. */
+	private void move(int from, int to) {
+		if (from == to || to < 0 || to >= list.size()) return;
+		Parcels.Parcel p = list.remove(from);
+		list.add(to, p);
+		View v = rows.getChildAt(from);
+		rows.removeViewAt(from);
+		rows.addView(v, to);
+		for (int i = 0; i < rows.getChildCount(); i++) {
+			Row r = (Row) rows.getChildAt(i);
+			r.idx = i;
+			((LinearLayout.LayoutParams) r.getLayoutParams()).topMargin = i == 0 ? 0 : k.px(12);
+		}
+		rows.requestLayout();
+	}
+
+	private void saveOrder() {
+		Parcels.order(act, ids());
+	}
+
+	// --- What a card shows -----------------------------------------------------------------------
+
+	static final class Look {
+		String temp = "", verdict = "", warn = "", line2 = "";
+		boolean good;
+		int level;
+		final List<String> crops = new ArrayList<String>();
+		final List<Integer> cols = new ArrayList<Integer>();
+		/** The subparcel waiting for "Have you harvested?" (its index), -1 none. */
+		int due = -1;
+	}
+
+	private Look look(Parcels.Parcel p) {
+		Look o = new Look();
+		try {
+			Crops.State st = CropStore.state(act, p);
+			double ha = CropStore.hectares(p, st);
+			StringBuilder l2 = new StringBuilder();
+			if (!Double.isNaN(ha)) l2.append(ha(ha));
+			if (st.split()) l2.append(l2.length() > 0 ? " · " : "").append(st.subs.size()).append(Tr.t(" subparcels", " subparcele"));
+			o.line2 = l2.toString();
+			String today = Crops.today();
+			Agro.Days days = CropStore.days(act, p.id);
+			int[] cols = Crops.colors(st);
+			for (int i = 0; i < st.subs.size(); i++) {
+				Crops.Sub s = st.subs.get(i);
+				Agro.Crop c = s.crop();
+				String name = c != null ? c.name() : Tr.t("no crop", "fără cultură");
+				if (st.split()) name = Crops.code(p.name, s.code, true) + " " + name;
+				else if (c != null && s.sow.length() == 10) {
+					int[] stg = Crops.stage(s, Crops.sum(c, s.sow, today, days));
+					if (stg[0] >= 0) name += " · " + Agro.stageNames(c.type)[stg[0]].toLowerCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang()));
+				}
+				o.crops.add(name);
+				o.cols.add(cols[i]);
+				if (o.due < 0 && c != null && Crops.harvestDue(s, Crops.harvestEst(c, s.sow, today, days, p.lat), today)) o.due = i;
+			}
+			Farm.Data d = Parcels.data(act, p.id);
+			if (d != null) {
+				int cur = d.nowIndex(Calendar.getInstance());
+				double t = cur >= 0 && d.has(cur) ? d.temp[cur] : d.cTemp;
+				if (!Double.isNaN(t)) o.temp = Math.round(imp ? t * 9 / 5 + 32 : t) + "°";
+				if (cur >= 0) {
+					int[] w = Agro.window(d, cur, 24);
+					if (w != null && Agro.level(w[2]) == 0) {
+						o.good = true;
+						String a = d.hourOf(w[0]), b = d.hourOf(Math.min(d.size() - 1, w[1]));
+						o.verdict = Tr.t("Good ", "Bun ") + hh(a) + "–" + hh(b);
+					} else {
+						int[] n = new int[7];
+						for (int i = cur; i < Math.min(d.size(), cur + 24); i++) {
+							int bl = Agro.block(d, i);
+							if (bl > 0) n[bl]++;
+						}
+						int best = 0;
+						for (int i = 1; i < 7; i++) if (n[i] > n[best]) best = i;
+						String why = best == 1 ? Tr.t("rain", "ploaie") : best == 2 ? Tr.t("wind", "vânt") : best == 3 ? (!Double.isNaN(t) && t <= 0 ? Tr.t("frost", "ger") : Tr.t("cold", "frig"))
+								: best == 4 ? Tr.t("heat", "caniculă") : best >= 5 ? "ΔT" : "";
+						o.verdict = why.length() > 0 ? Tr.t("No spraying: ", "Nu stropi: ") + why : Tr.t("No spraying", "Nu stropi");
+					}
+				}
+			}
+			if (home != null) {
+				List<Warnings.Warn> ws = Fetcher.parcelWarnings(act, p.id, home);
+				if (ws != null && !ws.isEmpty()) {
+					Warnings.Warn w = ws.get(0);
+					for (Warnings.Warn x : ws) if (x.level > w.level) w = x;
+					o.level = w.level;
+					String code = w.level >= 3 ? Tr.t("RED CODE", "COD ROȘU") : w.level == 2 ? Tr.t("ORANGE CODE", "COD PORTOCALIU") : Tr.t("YELLOW CODE", "COD GALBEN");
+					if (w.nws) code = w.type;
+					o.warn = (code + (w.nws || w.type == null || w.type.length() == 0 ? "" : " · " + texts.warnType(w.type))).toUpperCase();
+				}
+			}
+		} catch (Exception e) {
+			Log.e(act, "FERMIER", "lista parcelelor: " + p.name, e);
+		}
+		return o;
+	}
+
+	private static String hh(String hm) {
+		return hm.length() >= 2 && hm.endsWith(":00") ? String.valueOf(Integer.parseInt(hm.substring(0, 2))) : hm;
+	}
+
+	String ha(double v) {
+		return String.format(java.util.Locale.ROOT, "%.2f", v).replace('.', ',') + " ha";
+	}
+
+	// --- A card ----------------------------------------------------------------------------------
+
+	private final class Row extends View {
+		int idx;
+		final Look o;
+		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+		private float dragY, startTop;
+		private boolean dragging;
+		/** The "Have you harvested?" pill's place (for the tap). */
+		private final RectF duePill = new RectF();
+
+		Row(int i) {
+			super(act);
+			idx = i;
+			o = look(list.get(i));
+			setClickable(true);
+			setFocusable(true);
+			setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					long id = list.get(idx).id;
+					if (select) {
+						if (!ticked.remove(id)) ticked.add(id);
+						show();
+					} else host.open(id);
+				}
+			});
+			setOnLongClickListener(new View.OnLongClickListener() {
+				public boolean onLongClick(View v) {
+					if (select) return false;
+					select = true;
+					ticked.clear();
+					ticked.add(list.get(idx).id);
+					show();
+					return true;
+				}
+			});
+			if (Build.VERSION.SDK_INT >= 21) setAccessibilityDelegate(new View.AccessibilityDelegate() {
+				public void onInitializeAccessibilityNodeInfo(View h, AccessibilityNodeInfo n) {
+					super.onInitializeAccessibilityNodeInfo(h, n);
+					n.setContentDescription(speak());
+					if (select) {
+						if (idx > 0) n.addAction(new AccessibilityNodeInfo.AccessibilityAction(R.id.widget_root + 1, Tr.t("Move up", "Mută mai sus")));
+						if (idx < list.size() - 1) n.addAction(new AccessibilityNodeInfo.AccessibilityAction(R.id.widget_root + 2, Tr.t("Move down", "Mută mai jos")));
+						n.setCheckable(true);
+						n.setChecked(ticked.contains(list.get(idx).id));
+					} else if (o.due >= 0) n.addAction(new AccessibilityNodeInfo.AccessibilityAction(R.id.widget_root + 3, Tr.t("Have you harvested?", "Ai recoltat?")));
+				}
+
+				public boolean performAccessibilityAction(View h, int action, Bundle args) {
+					if (action == R.id.widget_root + 1 || action == R.id.widget_root + 2) {
+						int to = idx + (action == R.id.widget_root + 1 ? -1 : 1);
+						move(idx, to);
+						saveOrder();
+						announceForAccessibility(list.get(to).name + ", " + (to + 1));
+						return true;
+					}
+					if (action == R.id.widget_root + 3) {
+						host.harvest(list.get(idx).id);
+						return true;
+					}
+					return super.performAccessibilityAction(h, action, args);
+				}
+			});
+		}
+
+		String speak() {
+			StringBuilder b = new StringBuilder(list.get(idx).name);
+			if (o.line2.length() > 0) b.append(", ").append(o.line2);
+			for (String c : o.crops) b.append(", ").append(c);
+			if (o.temp.length() > 0) b.append(", ").append(o.temp.replace("°", " " + Tr.t("degrees", "grade")));
+			if (o.verdict.length() > 0) b.append(", ").append(o.verdict);
+			if (o.warn.length() > 0) b.append(", ").append(o.warn.toLowerCase());
+			if (o.due >= 0) b.append(", ").append(Tr.t("Have you harvested?", "Ai recoltat?"));
+			return b.toString();
+		}
+
+		private float sp(float s) {
+			return s * k.ts * getResources().getDisplayMetrics().scaledDensity;
+		}
+
+		private boolean bottomLine() {
+			return o.warn.length() > 0 || o.due >= 0 && !select;
+		}
+
+		@Override
+		protected void onMeasure(int wm, int hm) {
+			int w = MeasureSpec.getSize(wm);
+			float h = k.px(14) + sp(22) + sp(14) * 1.45f + (o.crops.isEmpty() ? 0 : sp(14.5f) * 1.6f) + k.px(14);
+			if (bottomLine()) h += sp(13) * 2.3f + k.px(4);
+			setMeasuredDimension(w, (int) Math.max(k.px(96), h));
+		}
+
+		private boolean onHandle(float x) {
+			return x > getWidth() - k.px(64);
+		}
+
+		@Override
+		public boolean onTouchEvent(MotionEvent e) {
+			if (!select) {
+				if (e.getActionMasked() == MotionEvent.ACTION_UP && o.due >= 0 && duePill.contains(e.getX(), e.getY())) {
+					host.harvest(list.get(idx).id);
+					return true;
+				}
+				return super.onTouchEvent(e);
+			}
+			switch (e.getActionMasked()) {
+			case MotionEvent.ACTION_DOWN:
+				if (!onHandle(e.getX())) return super.onTouchEvent(e);
+				dragging = true;
+				dragY = e.getRawY();
+				startTop = 0;
+				getParent().requestDisallowInterceptTouchEvent(true);
+				if (Build.VERSION.SDK_INT >= 21) setElevation(k.px(8));
+				setScaleX(1.02f);
+				setScaleY(1.02f);
+				invalidate();
+				return true;
+			case MotionEvent.ACTION_MOVE:
+				if (!dragging) return super.onTouchEvent(e);
+				float dy = e.getRawY() - dragY + startTop;
+				setTranslationY(dy);
+				float step = getHeight() + k.px(12);
+				if (dy < -step / 2 && idx > 0) {
+					move(idx, idx - 1);
+					startTop += step;
+					setTranslationY(e.getRawY() - dragY + startTop);
+				} else if (dy > step / 2 && idx < list.size() - 1) {
+					move(idx, idx + 1);
+					startTop -= step;
+					setTranslationY(e.getRawY() - dragY + startTop);
+				}
+				return true;
+			case MotionEvent.ACTION_UP:
+			case MotionEvent.ACTION_CANCEL:
+				if (!dragging) return super.onTouchEvent(e);
+				dragging = false;
+				animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(act) ? 0 : 150).start();
+				if (Build.VERSION.SDK_INT >= 21) setElevation(0);
+				saveOrder();
+				Log.i(act, "FERMIER", "lista parcelelor: " + list.get(idx).name + " mutată pe locul " + (idx + 1));
+				invalidate();
+				return true;
+			default:
+				return super.onTouchEvent(e);
+			}
+		}
+
+		@Override
+		protected void onDraw(Canvas c) {
+			float w = getWidth(), h = getHeight(), r = k.px(16);
+			boolean sel = select && ticked.contains(list.get(idx).id);
+			RectF rf = new RectF(k.px(1), k.px(1), w - k.px(1), h - k.px(1));
+			p.setStyle(Paint.Style.FILL);
+			p.setColor(dragging ? k.page : sel ? k.sel : k.card);
+			c.drawRoundRect(rf, r, r, p);
+			if (o.warn.length() > 0) {
+				c.save();
+				Path clip = new Path();
+				clip.addRoundRect(rf, r, r, Path.Direction.CW);
+				c.clipPath(clip);
+				p.setColor(o.level >= 3 ? k.warnR : o.level == 2 ? k.warnO : k.warnY);
+				c.drawRect(0, 0, k.px(5), h, p);
+				c.restore();
+			}
+			p.setStyle(Paint.Style.STROKE);
+			p.setStrokeWidth(sel || dragging ? k.px(2) : k.px(1));
+			p.setColor(sel || dragging ? k.accent : k.edge);
+			c.drawRoundRect(rf, r, r, p);
+			p.setStyle(Paint.Style.FILL);
+			float x = k.px(18);
+			if (select) {
+				float cr = k.px(14), cx = x + cr, cy = h / 2;
+				if (sel) {
+					p.setColor(k.pastel);
+					c.drawCircle(cx, cy, cr, p);
+					UiKit.icon(c, "check", cx, cy, k.px(18), k.onPastel);
+				} else {
+					p.setStyle(Paint.Style.STROKE);
+					p.setStrokeWidth(k.px(2));
+					p.setColor(k.dim);
+					c.drawCircle(cx, cy, cr - k.px(1), p);
+					p.setStyle(Paint.Style.FILL);
+				}
+				x += cr * 2 + k.px(12);
+			}
+			float right = w - k.px(16);
+			float top = k.px(14);
+			if (select) {
+				UiKit.icon(c, "move", w - k.px(36), h / 2, k.px(28), dragging ? k.accent : k.dim);
+				right = w - k.px(64);
+			} else if (o.temp.length() > 0 || o.verdict.length() > 0) {
+				float tsz = sp(32), rw = 0;
+				if (o.temp.length() > 0) {
+					text(c, true, tsz, o.temp, right, top + tsz * 0.82f, k.ink, Paint.Align.RIGHT);
+					p.setTypeface(Fonts.bold(act));
+					p.setTextSize(tsz);
+					rw = p.measureText(o.temp);
+				}
+				if (o.verdict.length() > 0) {
+					float fs = sp(13);
+					p.setTypeface(Fonts.bold(act));
+					p.setTextSize(fs);
+					String v = fit(o.verdict, w * 0.42f, true, fs);
+					float vw = p.measureText(v) + k.px(16), vy = top + tsz * 0.82f + k.px(10);
+					int bg = o.good ? k.good : k.warnR;
+					p.setColor(Glass.alpha(bg, dark() ? 0.22f : 0.14f));
+					c.drawRoundRect(new RectF(right - vw, vy, right, vy + fs * 1.7f), fs * 0.85f, fs * 0.85f, p);
+					text(c, true, fs, v, right - k.px(8), vy + fs * 1.22f, dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : bg, Paint.Align.RIGHT);
+					rw = Math.max(rw, vw);
+				}
+				right -= rw + k.px(10);
+			}
+			float y = top + sp(22) * 0.95f;
+			String name = list.get(idx).name;
+			float ns = sp(22);
+			p.setTypeface(Fonts.bold(act));
+			p.setTextSize(ns);
+			float nw = p.measureText(name);
+			if (nw > right - x && nw > 0) ns = Math.max(sp(14), ns * (right - x) / nw);
+			text(c, true, ns, fit(name, right - x, true, ns), x, y, k.ink, Paint.Align.LEFT);
+			y += sp(14) * 1.45f;
+			if (o.line2.length() > 0) text(c, false, sp(14), fit(o.line2, right - x, false, sp(14)), x, y, k.dim, Paint.Align.LEFT);
+			if (!o.crops.isEmpty()) {
+				y += sp(14.5f) * 1.6f;
+				float cx = x, fs = sp(14.5f), sw = fs * 0.85f;
+				for (int i = 0; i < o.crops.size(); i++) {
+					if (cx > right - k.px(30)) break;
+					p.setColor(o.cols.get(i));
+					c.drawRoundRect(new RectF(cx, y - sw * 0.95f, cx + sw, y - sw * 0.95f + sw), k.px(3), k.px(3), p);
+					cx += sw + k.px(6);
+					String t = fit(o.crops.get(i), right - cx, false, fs);
+					text(c, false, fs, t, cx, y, k.ink, Paint.Align.LEFT);
+					p.setTypeface(Fonts.reg(act));
+					p.setTextSize(fs);
+					cx += p.measureText(t) + k.px(14);
+				}
+			}
+			duePill.setEmpty();
+			if (bottomLine()) {
+				float fs = sp(13), by = h - k.px(14);
+				float bx = x;
+				if (o.warn.length() > 0) {
+					p.setTypeface(Fonts.bold(act));
+					p.setTextSize(fs);
+					String t = fit(o.warn, w * 0.55f, true, fs);
+					float tw = p.measureText(t);
+					int bg = o.level >= 3 ? k.warnR : o.level == 2 ? k.warnO : k.warnY;
+					p.setColor(dark() ? Glass.alpha(bg, 0.22f) : bg);
+					c.drawRoundRect(new RectF(bx, by - fs * 1.75f, bx + tw + k.px(16), by), k.px(10), k.px(10), p);
+					text(c, true, fs, t, bx + k.px(8), by - fs * 0.55f, dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : k.ink, Paint.Align.LEFT);
+					bx += tw + k.px(24);
+				}
+				if (o.due >= 0 && !select) {
+					String t = Tr.t("Have you harvested? ›", "Ai recoltat? ›");
+					p.setTypeface(Fonts.bold(act));
+					p.setTextSize(fs);
+					float tw = p.measureText(t);
+					if (bx + tw + k.px(16) > w - k.px(16)) bx = x;
+					p.setColor(Glass.alpha(k.warnY, dark() ? 0.25f : 0.35f));
+					RectF pr = new RectF(bx, by - fs * 1.75f, bx + tw + k.px(16), by);
+					c.drawRoundRect(pr, k.px(10), k.px(10), p);
+					p.setStyle(Paint.Style.STROKE);
+					p.setStrokeWidth(k.px(1));
+					p.setColor(k.warnY);
+					c.drawRoundRect(pr, k.px(10), k.px(10), p);
+					p.setStyle(Paint.Style.FILL);
+					text(c, true, fs, t, bx + k.px(8), by - fs * 0.55f, k.ink, Paint.Align.LEFT);
+					duePill.set(pr.left - k.px(6), pr.top - k.px(10), pr.right + k.px(6), h);
+				}
+			}
+		}
+
+		private boolean dark() {
+			return k.dark;
+		}
+
+		private void text(Canvas c, boolean bold, float size, String s, float x, float base, int color, Paint.Align a) {
+			p.setTypeface(Fonts.of(act, bold));
+			p.setTextSize(size);
+			p.setColor(color);
+			p.setTextAlign(a);
+			c.drawText(s, x, base, p);
+			p.setTextAlign(Paint.Align.LEFT);
+		}
+
+		private String fit(String s, float max, boolean bold, float size) {
+			p.setTypeface(Fonts.of(act, bold));
+			p.setTextSize(size);
+			if (max <= 0) return "";
+			if (p.measureText(s) <= max) return s;
+			int n = p.breakText(s, true, max - p.measureText("…"), null);
+			return s.substring(0, Math.max(0, n)) + "…";
+		}
+	}
+}

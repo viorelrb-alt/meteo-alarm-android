@@ -1983,3 +1983,212 @@ unavailable	ei käytettävissä
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Painikkeet näyttävät nimensä 3 sekuntia, sitten vain kuvakkeet; ‹ taittaa ne, › näyttää nimet uudelleen.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Selite ja tunnit ovat yhdellä rivillä kartan alareunassa, vaakatilassa yhtä leveinä kuin pystytilassa.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avaa paikkakuntien luettelon; jokaisella on oma päänäyttönsä luettelon järjestyksessä (ensimmäinen: widgetit ja ilmoitukset). Suurennuslasi: kartta hakuineen (ensin oma maasi), Tiedot ja Lisää. Pitkä painallus paikkakunnalla tai ylhäällä oleva siirtomerkki avaa muokkauksen: merkitset paikkakuntia, vedät kortin siirtomerkkiä ylös tai alas, Tunniste (Koti, Tila tai oma nimesi) ja Poista (ei koskaan viimeistä paikkakuntaa).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Nykyinen viljelykasvi
+ subparcels	 osalohkoa
+Record	Kirjaa
+Irrigation	Kastelu
+Measurement	Mittaus
+Treatment	Käsittely
+Note	Muistiinpano
+Last records	Viimeisimmät kirjaukset
+All the history ›	Koko historia ›
+no crop yet	ei vielä viljelykasvia
+variety 	lajike 
+day 	päivä 
+to be sown 	kylvettävä 
+not sown yet	ei vielä kylvetty
+sown in 	kylvetty: 
+choose it with the pencil (Edit)	valitse se kynällä (Muokkaa)
+Phase: 	Kehitysvaihe: 
+before emergence	ennen taimettumista
+seen in the field	nähty pellolla
+harvest ~	sato ~
+Tap for the phase	Napauta nähdäksesi vaiheen
+Have you harvested the 	Korjattu: 
+Ripening estimated from 	Tuleentuminen arvioitu alkaen 
+Not yet	Ei vielä
+Later	Myöhemmin
+Where	Missä
+Whole parcel	Koko lohko
+change	muuta
+Time	Aika
+Saved in the parcel's history	Tallennettu lohkon historiaan
+Delete this record	Poista tämä kirjaus
+Deleted; it can be brought back from the history's bin.	Poistettu; voidaan palauttaa historian roskakorista.
+Note (optional)	Muistiinpano (valinnainen)
+drip, 6 hours	tihkukastelu, 6 tuntia
+The same as last time	Sama kuin viime kerralla
+whole parcel	koko lohko
+1 mm on 1 ha = 10 m³ of water.	1 mm 1 ha:lle = 10 m³ vettä.
+Write the amount	Kirjoita määrä
+m³ needs the parcel's area; write mm	m³ vaatii lohkon pinta-alan; kirjoita mm
+Rain (gauge), mm	Sade (mittari), mm
+Soil moisture, %	Maan kosteus, %
+Low temp., °C	Alin lämpö, °C
+High temp., °C	Ylin lämpö, °C
+You saw	Näit
+Hail	Rakeet
+Glaze ice	Jäätävä sade
+Pooling	Seisova vesi
+The estimate for today: rain 	Arvio tälle päivälle: sade 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Täytä vain se, minkä mittasit. Arvosi korvaavat sen päivän arvion tilastoissa ja näkyvät merkinnällä ”mitattu”.
+Fill in at least one value	Täytä vähintään yksi arvo
+Product	Valmiste
+e.g. Fungicide X	esim. Sienitautiaine X
+Used before:	Käytetty aiemmin:
+Fungicide	Sienitautiaine
+Insecticide	Hyönteismyrkky
+Herbicide	Rikkakasvien torjunta-aine
+Foliar	Lehtilannoite
+Dose (optional)	Annos (valinnainen)
+Write the product	Kirjoita valmiste
+No hourly weather kept for that time.	Sille ajalle ei ole tallennettua tuntisäätä.
+At 	Klo 
+no rain in 12 h	ei sadetta 12 h
+rain in 12 h: 	sadetta 12 h: 
+good for spraying	hyvä ruiskutukseen
+only with care	vain varoen
+not good for spraying	ei hyvä ruiskutukseen
+what you saw or did	mitä näit tai teit
+Write the note	Kirjoita muistiinpano
+Phase · 	Vaihe · 
+Estimated: 	Arvio: 
+Have you seen another phase?	Oletko nähnyt toisen vaiheen?
+Date seen	Havaintopäivä
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Nähty vaihe näkyy sinisellä pisteellä ja menee historiaan; seuraavat arviot lähtevät siitä.
+Harvest date	Sadonkorjuupäivä
+Yield (optional), t/ha	Sato (valinnainen), t/ha
+Total	Yhteensä
+moisture 14%	kosteus 14 %
+ The other subparcels keep their crops.	 Muut osalohkot pitävät viljelykasvinsa.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Tallennuksen jälkeen viljelykasvi menee lohkon historiaan ja pelto lepää seuraavaan kasviin asti.
+estimated 	arvio 
+hoarfrost	kuura
+hail	rakeet
+glaze ice	jäätävä sade
+pooling	seisova vesi
+Measured	Mitattu
+Phase seen	Vaihe nähty
+Sown	Kylvetty
+Crop chosen	Viljelykasvi valittu
+Harvested	Korjattu
+Parcel split	Lohko jaettu
+Parcel joined back	Lohko yhdistetty taas
+History started	Historia aloitettu
+from the parcel's earlier data	lohkon aiemmista tiedoista
+History · 	Historia · 
+Nothing recorded yet.	Ei vielä kirjauksia.
+Deleted · tap to bring back	Poistetut · palauta napauttamalla
+A tap on a record changes its date or values, or deletes it.	Kirjauksen napautus muuttaa sen päivää tai arvoja tai poistaa sen.
+Loading the hours…	Ladataan tunteja…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Sarake vasemmalla, kuten Lohkot-kartalla: suljettuna se näyttää näkymän (Kartta tai Satelliitti), päällä olevan tason (renkaalla) ja ⌄; napautus avaa sen. Pilvet, Lämpötilat ja Sade (Lumi kun sataa lunta), yksi kerrallaan; päällä olevan napautus sammuttaa sen. Sade on harmaa, kun lähellä ei sada nyt eikä seuraavan 2 tunnin aikana.
+A choice, ⌃ or 5 seconds without a touch fold it.	Valinta, ⌃ tai 5 sekuntia ilman kosketusta sulkee sen.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Selite ja tunnit ovat yhdellä rivillä kartan alareunassa, samoin pyöristetyin kulmin kuin muut laatikot. Ne pysyvät suljettuina ohueksi viivaksi; napautus avaa ne muutamaksi sekunniksi.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, teeman värissä, avaa molemmat laatikot ja toistaa tunnit yksi kerrallaan: 6 ennen ja 6 jälkeen painamishetken (vanhemmat tunnit ladataan ensin uudelleen). Yhden kierroksen jälkeen ne sulkeutuvat. Sama kaikilla kartoilla.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Lohkot-, haku- ja maanjäristyskartat näyttävät myös sinisen pisteesi; ⌖ keskittää kartan sinuun, ≡ valitsee Kartan tai Satelliitin ja säätason. Kun taso on päällä, selite ja ▶ toimivat kuten säkartalla.
+Parcels page	Lohkot-sivu
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Lohkot avaa lohkojen luettelon, kuten Paikkakunnat. Jokainen kortti: nimi, pinta-ala, osalohkot, kasvien värit, lämpötila, ruiskutusarvio ja varoitus.
+＋ adds a parcel on the map.	＋ lisää lohkon kartalle.
+The map shows all the parcels (see Parcels below).	Kartta näyttää kaikki lohkot (katso Lohkot alla).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Roskakori säilyttää poistettuja lohkoja 15 päivää; punainen piste laskee ne.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Siirtomerkki tai pitkä painallus kortilla avaa muokkauksen: valitse lohkoja, vedä korttia ylös tai alas, Muokkaa ja Poista alhaalla.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Vienti / Tuonti: siirtää paikkakunnat, lohkot viljelyhistorioineen ja asetukset toiseen puhelimeen tiedoston avulla.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Kortin napautus avaa lohkon sivun; ”Korjattu? ›” kysyy sadonkorjuusta.
+Parcel page: crops	Lohkon sivu: viljelykasvit
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NYKYINEN VILJELYKASVI: kortti jokaiselle osalohkolle, jossa vaihe, kauden palkki ja arvioitu sadonkorjuu.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Kasvikortin napautus näyttää vaiheet; nähty vaihe korvaa arvion (sininen piste).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Kastelu: mm tai m³, missä ja ”sama kuin viime kerralla”; se lasketaan vesitaseeseen.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Mittaus: itse mittaamasi sade, maan kosteus tai lämpötila; korvaa sen päivän arviot.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Käsittely: valmiste (listaltasi), tyyppi ja annos; tarkistus kertoo, salliiko sää sen.
+Note: any text, with its date.	Muistiinpano: mikä tahansa teksti päivämäärällä.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Niiden alla viimeisimmät kirjaukset; Koko historia näyttää ne vuosittain, muokkaa niitä ja palauttaa poistetut.
+Split into subparcels	Jako osalohkoihin
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Kynä › JAKO: enintään 4 osalohkoa (esim. 4A–4D), kullakin oma viljelykasvi, lajike, kylvöpäivä ja arvioitu sadonkorjuu.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Vedä satelliittinäkymässä viivan 2 pistettä reunaa pitkin; Pituussuunnassa / Poikittain kääntää sen, ± Toinen viiva lisää kolmannen ja neljännen palan; ✎ kirjoittaa pisteet.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Jokainen pala saa kasvityyppinsä värin (viljat kulta, rivikasvit vihreä, vihannekset oranssi, hedelmätarhat ja viinitarhat violetti, rehukasvit turkoosi).
+The shares can be corrected by hand; the declared area is shared out by them.	Osuuksia voi korjata käsin; ilmoitettu pinta-ala jaetaan niiden mukaan.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Valmis, sitten Tallenna muokkaussivulla; Yhdistä taas tekee taas yhden lohkon. Tilastot näkyvät osalohkoittain.
+Did you harvest?	Korjattu?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Kun kasvin pitäisi olla kypsä (lämpösumma kylvöstä tai asettamasi päivä), lohkon sivu ja ilmoitus kysyvät kerran; Ei vielä kysyy uudelleen 7 päivän päästä. Kyllä kirjaa sadonkorjuun ja osalohko on valmis uudelle kasville.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Karttapainike Lohkot-sivulla: kartta lohkojen korteilla (pystyssä rivi alhaalla, vaakatasossa sarake oikealla). Tallessa vain tässä puhelimessa.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Ikkunan alareunan palkki: Widgetit, Luvat, Loki, Päivitys, Jaa, Ohje, Tietoja. Ylös vedettynä se näyttää nimet kuvakkeiden alla.
+Location, Notifications and Run in the background on one page, each with Allow.	Sijainti, Ilmoitukset ja Taustalla toiminta yhdellä sivulla, kukin Salli-painikkeella.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lohkot-sivulla ylhäällä oleva ⇄-painike: siirtää paikkakuntasi, suosikkisi, lohkosi (viljelyhistorioineen) ja asetuksesi toiseen laitteeseen tiedoston avulla.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Voit viedä sovelluksen asetukset (paikkakunnat, suosikit, lohkot ja valinnat, kaiken mitä olet asettanut yhdellä laitteella) ja tuoda ne helposti toiseen Android-laitteeseen tai uuteen puhelimeen: ⚙︎ › Lohkot › ⇄ Vienti / Tuonti.
+Area from the corners	Pinta-ala kulmista
+Declared area	Ilmoitettu pinta-ala
+ha, optional	ha, valinnainen
+Declared area, hectares	Ilmoitettu pinta-ala, hehtaaria
+The statistics use the declared area when there is one.	Tilastot käyttävät ilmoitettua pinta-alaa, kun sellainen on.
+Split	Jako
+Not split	Ei jaettu
+one crop on the whole parcel	yksi kasvi koko lohkolla
+Put the parcel's corners on the map first.	Aseta ensin lohkon kulmat kartalle.
+Join back	Yhdistä taas
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kasvin tai kylvöpäivän muutos kirjataan lohkon historiaan; aiemmat tiedot jäävät sinne.
+Crop · 	Kasvi · 
+Variety / hybrid	Lajike / hybridi
+optional	valinnainen
+Harvest (set by you)	Sadonkorjuu (asettamasi)
+Estimated harvest (from degree-days)	Arvioitu sadonkorjuu (lämpösummasta)
+Auto	Auto
+Join the parcel back?	Yhdistetäänkö lohko taas?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Jakoviivat poistuvat; lohko pitää ensimmäisen osalohkon kasvin. Historia säilyttää jokaisen osalohkon tiedot.
+Join	Yhdistä
+the crop should be ripe. Record the harvest on the parcel's page.	kasvin pitäisi olla kypsä. Kirjaa sadonkorjuu lohkon sivulle.
+Show the legend	Näytä selite
+Select parcels	Valitse lohkot
+1 selected	1 valittu
+The parcels on the map	Lohkot kartalla
+Bin: deleted parcels, restore	Roskakori: poistetut lohkot, palauta
+Edit the parcels: move, edit, delete	Muokkaa lohkoja: siirrä, muokkaa, poista
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Ei vielä lohkoja. Lisää ensimmäinen: sen paikka kartalla, kulmat ja sitten kasvi.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Napauta lohkoa valitaksesi sen. Pidä siirtomerkkiä oikealla ja vedä ylös tai alas: luettelon järjestys on lohkojen näyttöjen järjestys.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Napauta lohkoa avataksesi sen; pidä sitä painettuna siirtääksesi, muokataksesi tai poistaaksesi lohkoja.
+Tick one parcel to edit it.	Valitse yksi lohko muokattavaksi.
+Tick the parcels to delete.	Valitse poistettavat lohkot.
+no crop	ei kasvia
+Good 	Hyvä 
+wind	tuuli
+frost	halla
+cold	kylmä
+heat	helle
+No spraying: 	Ei ruiskutusta: 
+No spraying	Ei ruiskutusta
+Have you harvested?	Korjattu?
+Have you harvested? ›	Korjattu? ›
++ irrigation 	+ kastelu 
+Moved to the bin: 	Siirretty roskakoriin: 
+Back without changes	Takaisin ilman muutoksia
+Split 	Jaa: 
+Split points	Jakopisteet
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Vedä pistettä reunaa pitkin tai kirjoita sen koordinaatit (✎). Värit seuraavat kunkin osalohkon kasvityyppiä.
+Shares	Osuudet
+Length + width	Pituus + leveys
+Along the length	Pituussuunnassa
+Across	Poikittain
+Second line	Toinen viiva
+winter cereals	syysviljat
+row crops	rivikasvit
+vegetables	vihannekset
+orchard / vine	hedelmä- / viinitarha
+forage	rehukasvit
+Type the coordinates of point 	Kirjoita pisteen koordinaatit: 
+Correct the share	Korjaa osuus
+Share of 	Osuus: 
+Share of the parcel (%)	Osuus lohkosta (%)
+empty: from the lines	tyhjä: viivoista
+Leave it empty to work it out from the lines.	Jätä tyhjäksi, niin se lasketaan viivoista.
+Point 	Piste 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Piste asetetaan lohkon reunalle, näitä koordinaatteja lähimpään kohtaan.
+Check the numbers	Tarkista luvut
+The line does not cut the parcel: move its points onto two different sides.	Viiva ei leikkaa lohkoa: aseta sen pisteet kahdelle eri sivulle.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Paikkakunta, tausta, värit
+Rain, snow, warnings, earthquakes, updates	Sade, lumi, varoitukset, maanjäristykset, päivitykset
+Farmer	Viljelijä
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Varoitukset ja toiminta, ensimmäinen rivi, näkyy kun Ilmoitukset on päällä: lähialueen viimeaikaisten maanjäristysten sivu. Ilmoitukset kertovat myös 300 km:n säteellä olevista maanjäristyksistä, tarkistus 10 minuutin välein, myös yöllä näyttö pimeänä; tarkistettu magnitudi päivittää ilmoituksen.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Viljelijä kohdassa ⚙︎ › Järjestelmä ja tuki kytkee tilan päälle tai pois (täytetty kun päällä); painikkeiden vieressä oleva lehtipainike kytkee sen pois. Jokainen tunti on leveä laatikko säineen ja sateineen. Toisen paikkakunnan valinta säilyttää viljelijätilan.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Pidä widgetiä painettuna › Asetukset, tai ⚙︎ › Varoitukset ja toiminta › Widgetit: paikkakunta, tausta, värit (sään mukaan, puhelimen, sovelluksen teeman tai tumma).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Ikkunan alareunan palkki: Viljelijä, Luvat, Loki, Päivitys, Jaa, Ohje, Tietoja. Ylös vedettynä se näyttää nimet kuvakkeiden alla.

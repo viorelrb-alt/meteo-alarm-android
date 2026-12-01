@@ -1983,3 +1983,212 @@ unavailable	nepasiekiama
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Mygtukai 3 sekundes rodo pavadinimus, paskui tik piktogramas; ‹ juos suskleidžia, › vėl rodo pavadinimus.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Legenda ir valandos yra vienoje eilutėje žemėlapio apačioje, gulsčiai tokio pat pločio kaip stačiai.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atveria vietovių sąrašą; kiekviena turi savo pagrindinį ekraną sąrašo tvarka (pirmoji: valdikliai ir pranešimai). Lupa: žemėlapis su paieška (pirmiausia tavo šalis), Išsamiau ir Pridėti. Ilgas paspaudimas ant vietovės arba perkėlimo ženklas viršuje atveria redagavimą: žymi vietoves, vilki kortelės perkėlimo ženklą aukštyn ar žemyn, Žymė (Namai, Ūkis ar tavo pavadinimas) ir Ištrinti (niekada paskutinės vietovės).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Dabartinė kultūra
+ subparcels	 dalinių laukų
+Record	Įrašyti
+Irrigation	Laistymas
+Measurement	Matavimas
+Treatment	Purškimas
+Note	Pastaba
+Last records	Paskutiniai įrašai
+All the history ›	Visa istorija ›
+no crop yet	dar be kultūros
+variety 	veislė 
+day 	diena 
+to be sown 	sėti 
+not sown yet	dar nepasėta
+sown in 	pasėta: 
+choose it with the pencil (Edit)	pasirink ją pieštuku (Redaguoti)
+Phase: 	Fazė: 
+before emergence	prieš sudygimą
+seen in the field	matyta lauke
+harvest ~	derlius ~
+Tap for the phase	Paliesk, kad matytum fazę
+Have you harvested the 	Nuimta: 
+Ripening estimated from 	Brendimas apytiksliai nuo 
+Not yet	Dar ne
+Later	Vėliau
+Where	Kur
+Whole parcel	Visas laukas
+change	keisti
+Time	Laikas
+Saved in the parcel's history	Išsaugota lauko istorijoje
+Delete this record	Ištrinti šį įrašą
+Deleted; it can be brought back from the history's bin.	Ištrinta; galima grąžinti iš istorijos šiukšlinės.
+Note (optional)	Pastaba (nebūtina)
+drip, 6 hours	lašelinis, 6 valandos
+The same as last time	Kaip praėjusį kartą
+whole parcel	visas laukas
+1 mm on 1 ha = 10 m³ of water.	1 mm 1 ha = 10 m³ vandens.
+Write the amount	Įrašyk kiekį
+m³ needs the parcel's area; write mm	m³ reikia lauko ploto; įrašyk mm
+Rain (gauge), mm	Lietus (matuoklis), mm
+Soil moisture, %	Dirvos drėgmė, %
+Low temp., °C	Min. temp., °C
+High temp., °C	Maks. temp., °C
+You saw	Matei
+Hail	Kruša
+Glaze ice	Lijundra
+Pooling	Užmirkimas
+The estimate for today: rain 	Šiandienos įvertis: lietus 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Užpildyk tik tai, ką išmatavai. Tavo reikšmės pakeičia tos dienos įvertį statistikoje ir rodomos kaip „išmatuota“.
+Fill in at least one value	Užpildyk bent vieną reikšmę
+Product	Produktas
+e.g. Fungicide X	pvz., Fungicidas X
+Used before:	Naudoti anksčiau:
+Fungicide	Fungicidas
+Insecticide	Insekticidas
+Herbicide	Herbicidas
+Foliar	Lapų trąša
+Dose (optional)	Dozė (nebūtina)
+Write the product	Įrašyk produktą
+No hourly weather kept for that time.	Tam laikui nėra išsaugotų valandinių orų.
+At 	Laikas 
+no rain in 12 h	be lietaus 12 h
+rain in 12 h: 	lietus per 12 h: 
+good for spraying	tinka purkšti
+only with care	tik atsargiai
+not good for spraying	netinka purkšti
+what you saw or did	ką matei ar darei
+Write the note	Parašyk pastabą
+Phase · 	Fazė · 
+Estimated: 	Įvertinta: 
+Have you seen another phase?	Ar matei kitą fazę?
+Date seen	Matymo data
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Matyta fazė rodoma mėlynu tašku ir patenka į istoriją; kiti įverčiai prasideda nuo jos.
+Harvest date	Derliaus nuėmimo data
+Yield (optional), t/ha	Derlius (nebūtina), t/ha
+Total	Iš viso
+moisture 14%	drėgmė 14 %
+ The other subparcels keep their crops.	 Kiti daliniai laukai išlaiko savo kultūras.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Išsaugojus kultūra patenka į lauko istoriją, o laukas ilsisi iki kitos kultūros.
+estimated 	įvertinta 
+hoarfrost	šerkšnas
+hail	kruša
+glaze ice	lijundra
+pooling	užmirkimas
+Measured	Išmatuota
+Phase seen	Matyta fazė
+Sown	Pasėta
+Crop chosen	Pasirinkta kultūra
+Harvested	Nuimta
+Parcel split	Laukas padalytas
+Parcel joined back	Laukas vėl sujungtas
+History started	Istorija pradėta
+from the parcel's earlier data	iš ankstesnių lauko duomenų
+History · 	Istorija · 
+Nothing recorded yet.	Dar nieko neįrašyta.
+Deleted · tap to bring back	Ištrinti · paliesk, kad grąžintum
+A tap on a record changes its date or values, or deletes it.	Palietus įrašą keičiama jo data ar reikšmės arba jis ištrinamas.
+Loading the hours…	Įkeliamos valandos…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Stulpelis kairėje, kaip žemėlapyje Laukai: suskleistas rodo vaizdą (Žemėlapis ar Palydovas), įjungtą sluoksnį (su žiedu) ir ⌄; palietus atsidaro. Debesys, Temperatūros ir Lietus (Sniegas, kai sninga), po vieną; palietus įjungtą jis išjungiamas. Lietus pilkas, kai netoliese nelyja nei dabar, nei per artimiausias 2 valandas.
+A choice, ⌃ or 5 seconds without a touch fold it.	Pasirinkimas, ⌃ arba 5 sekundės be prisilietimo jį suskleidžia.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Legenda ir valandos yra vienoje eilutėje žemėlapio apačioje, su tokiais pat suapvalintais kampais kaip kiti langeliai. Jos lieka suskleistos į ploną liniją; palietus atsidaro kelioms sekundėms.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, temos spalvos, atidaro abu langelius ir paeiliui rodo valandas: 6 prieš ir 6 po paspaudimo momento (senesnės valandos pirmiausia atsiunčiamos iš naujo). Po vieno praėjimo jos susiskleidžia. Taip pat visuose žemėlapiuose.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Žemėlapiai Laukai, paieška ir žemės drebėjimai taip pat rodo tavo mėlyną tašką; ⌖ centruoja žemėlapį į tave, ≡ pasirenka Žemėlapį ar Palydovą ir orų sluoksnį. Su įjungtu sluoksniu legenda ir ▶ veikia kaip orų žemėlapyje.
+Parcels page	Puslapis Laukai
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Laukai atidaro laukų sąrašą, kaip Vietovės. Kiekviena kortelė: pavadinimas, plotas, daliniai laukai, kultūrų spalvos, temperatūra, purškimo įvertinimas ir įspėjimas.
+＋ adds a parcel on the map.	＋ prideda lauką žemėlapyje.
+The map shows all the parcels (see Parcels below).	Žemėlapis rodo visus laukus (žr. Laukai žemiau).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Šiukšlinė laiko ištrintus laukus 15 dienų; raudonas taškas juos skaičiuoja.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Perkėlimo ženklas arba ilgas kortelės paspaudimas atidaro redagavimą: pažymėk laukus, vilk kortelę aukštyn ar žemyn, apačioje Redaguoti ir Ištrinti.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksportas / Importas: perkelia vietoves, laukus su jų kultūrų istorija ir nustatymus į kitą telefoną per failą.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Palietus kortelę atidaromas lauko puslapis; „Nuimta? ›“ klausia apie derlių.
+Parcel page: crops	Lauko puslapis: kultūros
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	DABARTINĖ KULTŪRA: kortelė kiekvienam daliniam laukui su faze, sezono juosta ir numatomu derliaus nuėmimu.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Palietus kultūros kortelę rodomos fazės; matyta fazė pakeičia įvertį (mėlynas taškas).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Laistymas: mm ar m³, kur ir „kaip praėjusį kartą“; įeina į vandens balansą.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Matavimas: tavo išmatuotas lietus, dirvos drėgmė ar temperatūra; pakeičia tos dienos įverčius.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Purškimas: produktas (iš tavo sąrašo), tipas ir dozė; patikra pasako, ar orai leidžia.
+Note: any text, with its date.	Pastaba: bet koks tekstas su data.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Po jomis paskutiniai įrašai; Visa istorija rodo juos pagal metus, redaguoja ir grąžina ištrintus.
+Split into subparcels	Padalijimas į dalinius laukus
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Pieštukas › PADALIJIMAS: iki 4 dalinių laukų (pvz., 4A–4D), kiekvienas su savo kultūra, veisle, sėjos data ir numatomu derliumi.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Palydovo vaizde vilk 2 linijos taškus palei kraštą; Išilgai / Skersai ją pasuka, ± Antra linija prideda trečią ir ketvirtą dalį; ✎ įrašo taškus.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Kiekviena dalis gauna savo kultūros tipo spalvą (javai auksinė, kaupiamieji žalia, daržovės oranžinė, sodai ir vynuogynai violetinė, pašariniai turkio).
+The shares can be corrected by hand; the declared area is shared out by them.	Dalis galima pataisyti ranka; deklaruotas plotas padalijamas pagal jas.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Atlikta, tada Išsaugoti redagavimo puslapyje; Vėl sujungti vėl padaro vieną lauką. Statistiką galima matyti pagal dalinius laukus.
+Did you harvest?	Nuimta?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Kai kultūra turėtų būti subrendusi (temperatūrų suma nuo sėjos arba tavo nustatyta data), lauko puslapis ir pranešimas paklausia kartą; Dar ne paklaus vėl po 7 dienų. Taip įrašo derlių, ir dalinis laukas paruoštas naujai kultūrai.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Žemėlapio mygtukas puslapyje Laukai: žemėlapis su laukų kortelėmis (stačiai eilutė apačioje, gulsčiai stulpelis dešinėje). Laikoma tik šiame telefone.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Juosta lango apačioje: Valdikliai, Leidimai, Žurnalas, Atnaujinimas, Bendrinti, Pagalba, Apie. Patraukta aukštyn rodo pavadinimus po piktogramomis.
+Location, Notifications and Run in the background on one page, each with Allow.	Vietovė, Pranešimai ir Veikimas fone viename puslapyje, kiekvienas su Leisti.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Puslapyje Laukai viršutinis mygtukas ⇄: perkelia tavo vietoves, mėgstamas, laukus (su jų kultūrų istorija) ir nustatymus į kitą įrenginį per failą.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Gali eksportuoti programos nustatymus (vietoves, mėgstamas, laukus ir nuostatas, viską, ką nustatei viename įrenginyje) ir lengvai importuoti juos į antrą Android įrenginį arba keisdamas telefoną: ⚙︎ › Laukai › ⇄ Eksportas / Importas.
+Area from the corners	Plotas pagal kampus
+Declared area	Deklaruotas plotas
+ha, optional	ha, nebūtina
+Declared area, hectares	Deklaruotas plotas, hektarai
+The statistics use the declared area when there is one.	Statistika naudoja deklaruotą plotą, kai jis yra.
+Split	Padalijimas
+Not split	Nepadalyta
+one crop on the whole parcel	viena kultūra visame lauke
+Put the parcel's corners on the map first.	Pirmiausia pažymėk lauko kampus žemėlapyje.
+Join back	Vėl sujungti
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kultūros ar sėjos datos pakeitimas įrašomas į lauko istoriją; ankstesni faktai ten lieka.
+Crop · 	Kultūra · 
+Variety / hybrid	Veislė / hibridas
+optional	nebūtina
+Harvest (set by you)	Derlius (tavo nustatytas)
+Estimated harvest (from degree-days)	Numatomas derlius (pagal temperatūrų sumą)
+Auto	Auto
+Join the parcel back?	Vėl sujungti lauką?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Dalijimo linijos išnyksta; laukas išlaiko pirmojo dalinio lauko kultūrą. Istorija saugo kiekvieno dalinio lauko faktus.
+Join	Sujungti
+the crop should be ripe. Record the harvest on the parcel's page.	kultūra turėtų būti subrendusi. Įrašyk derlių lauko puslapyje.
+Show the legend	Rodyti legendą
+Select parcels	Pasirinkti laukus
+1 selected	1 pasirinktas
+The parcels on the map	Laukai žemėlapyje
+Bin: deleted parcels, restore	Šiukšlinė: ištrinti laukai, atkurti
+Edit the parcels: move, edit, delete	Redaguoti laukus: perkelti, redaguoti, ištrinti
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Laukų dar nėra. Pridėk pirmąjį: jo vietą žemėlapyje, kampus, tada kultūrą.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Paliesk lauką, kad pažymėtum. Laikyk perkėlimo ženklą dešinėje ir vilk aukštyn ar žemyn: sąrašo tvarka yra laukų ekranų tvarka.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Paliesk lauką, kad atidarytum; laikyk jį, kad perkeltum, redaguotum ar ištrintum laukus.
+Tick one parcel to edit it.	Pažymėk vieną lauką redagavimui.
+Tick the parcels to delete.	Pažymėk trinamus laukus.
+no crop	be kultūros
+Good 	Tinka 
+wind	vėjas
+frost	šalna
+cold	šaltis
+heat	karštis
+No spraying: 	Nepurkšti: 
+No spraying	Nepurkšti
+Have you harvested?	Nuimta?
+Have you harvested? ›	Nuimta? ›
++ irrigation 	+ laistymas 
+Moved to the bin: 	Perkelta į šiukšlinę: 
+Back without changes	Atgal be pakeitimų
+Split 	Padalyti: 
+Split points	Dalijimo taškai
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Vilk tašką palei kraštą arba įrašyk jo koordinates (✎). Spalvos atitinka kiekvieno dalinio lauko kultūros tipą.
+Shares	Dalys
+Length + width	Ilgis + plotis
+Along the length	Išilgai
+Across	Skersai
+Second line	Antra linija
+winter cereals	žiemkenčiai javai
+row crops	kaupiamieji
+vegetables	daržovės
+orchard / vine	sodas / vynuogynas
+forage	pašariniai
+Type the coordinates of point 	Įrašyk taško koordinates: 
+Correct the share	Pataisyti dalį
+Share of 	Dalis: 
+Share of the parcel (%)	Lauko dalis (%)
+empty: from the lines	tuščia: pagal linijas
+Leave it empty to work it out from the lines.	Palik tuščią, kad būtų apskaičiuota pagal linijas.
+Point 	Taškas 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Taškas dedamas ant lauko krašto, vietoje, artimiausioje šioms koordinatėms.
+Check the numbers	Patikrink skaičius
+The line does not cut the parcel: move its points onto two different sides.	Linija nekerta lauko: padėk jos taškus ant dviejų skirtingų kraštų.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Vietovė, fonas, spalvos
+Rain, snow, warnings, earthquakes, updates	Lietus, sniegas, įspėjimai, žemės drebėjimai, atnaujinimai
+Farmer	Ūkininkas
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Įspėjimai ir elgsena, pirma eilutė, matoma, kol Pranešimai įjungti: aplinkinių naujausių žemės drebėjimų puslapis. Pranešimai praneša ir apie žemės drebėjimus iki 300 km, tikrinama kas 10 minučių, ir naktį išjungus ekraną; patikslintas stiprumas atnaujina pranešimą.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Ūkininkas skiltyje ⚙︎ › Sistema ir pagalba jį įjungia arba išjungia (užpildytas, kol įjungtas); lapo mygtukas šalia mygtukų jį išjungia. Kiekviena valanda yra platus langelis su jos orais ir lietumi. Pasirinkus kitą vietovę ūkininko režimas lieka.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Laikyk valdiklį › Nustatymai arba ⚙︎ › Įspėjimai ir elgsena › Valdikliai: vietovė, fonas, spalvos (pagal orą, telefono, programos temos ar tamsios).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Juosta lango apačioje: Ūkininkas, Leidimai, Žurnalas, Atnaujinimas, Bendrinti, Pagalba, Apie. Patraukta aukštyn rodo pavadinimus po piktogramomis.

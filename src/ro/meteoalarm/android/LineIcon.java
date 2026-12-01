@@ -154,6 +154,10 @@ final class LineIcon extends Drawable {
 			h.moveTo(8, 4); h.lineTo(8, 18); h.moveTo(4.5f, 14.5f); h.lineTo(8, 18); h.lineTo(11.5f, 14.5f);
 			h.moveTo(16, 20); h.lineTo(16, 6); h.moveTo(12.5f, 9.5f); h.lineTo(16, 6); h.lineTo(19.5f, 9.5f);
 			break;
+		case "shield": // v2.280 (Viorel 01.12): Permissions, a shield with a tick
+			h.moveTo(12, 2.8f); h.lineTo(19.5f, 5.8f); h.lineTo(19.5f, 11); h.cubicTo(19.5f, 15.8f, 16.4f, 19.4f, 12, 21.2f); h.cubicTo(7.6f, 19.4f, 4.5f, 15.8f, 4.5f, 11); h.lineTo(4.5f, 5.8f); h.close();
+			h.moveTo(8.6f, 12); h.lineTo(11, 14.4f); h.lineTo(15.6f, 9.6f);
+			break;
 		case "log":
 			h.addRoundRect(new RectF(5, 3, 19, 21), 2.5f, 2.5f, Path.Direction.CW);
 			h.moveTo(8.5f, 8); h.lineTo(15.5f, 8); h.moveTo(8.5f, 12); h.lineTo(15.5f, 12); h.moveTo(8.5f, 16); h.lineTo(13, 16);

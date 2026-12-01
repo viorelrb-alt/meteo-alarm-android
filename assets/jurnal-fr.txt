@@ -1,16 +1,20 @@
-Version actuelle : v.2.270 · 30.11.2026
-» Étiquettes et déplacement dans Localités, Mode de mise à jour au choix, GPS et couches sur toutes les cartes, Aide avec recherche ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+Version actuelle : v.2.280 · 01.12.2026
+» Page Parcelles avec cultures par sous-parcelle, enregistrements et récolte ; cartes pareilles partout ; menu Paramètres simplifié ; étiquettes et déplacement dans Localités, Mode de mise à jour au choix, GPS et couches sur toutes les cartes, Aide avec recherche ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
+@parcel PARCELLES
+- La page Parcelles comme Localités : +, carte, corbeille, déplacer et ⇄ Export / Import.
+- La page de la parcelle : culture actuelle par sous-parcelle, Irrigation, Mesure, Traitement, Note et tout l'historique.
+- Division en jusqu'à 4 sous-parcelles, colorées selon la culture ; « Récolté ? » quand la culture est mûre.
 @help AIDE
 - Une section à la fois, avec recherche ; le résultat apparaît au milieu de l'écran.
 @map CARTE MÉTÉO
 - Cartes Parcelles, recherche et séisme : le point GPS, ⌖ et couches ≡ ; ▶ sur la carte Parcelles.
 - Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.
 - Neige au lieu de Pluie quand il neige ; la barre de couleurs marque la plage de la carte.
+- Colonne des couches, légende et ▶ comme sur la carte Parcelles ; ▶ joue les heures autour du moment où tu appuies.
 @city LOCALITÉS
 - Appui long : cocher, déplacer avec le signe de déplacement, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer.
 @bell NOTIFICATIONS
 - Résumé du matin (6–10 h) : max./min., les meilleures heures dehors, biométéo.
-- ⚙︎ › Notifications › Autorisations ouvre la page des autorisations.
 @update MISES À JOUR
 - Mode de mise à jour ▾ : Depuis Téléchargements ou Depuis l'app (avec avertissement Play Protect).
 - Après un nouveau téléchargement, l'ancien APK va à la corbeille.
@@ -21,6 +25,8 @@ Version actuelle : v.2.270 · 30.11.2026
 - Un appui : l'appli, l'actualisation ou la boussole.
 @check AVANT DE COMMENCER
 - Toutes les autorisations sur une page.
+@gear PARAMÈTRES
+- Plus de Fonctions avancées : Agriculteur et Autorisations dans Système et assistance ; Séismes et Widgets dans Alertes et comportement.
 = Tutoriel: dans la carte Alertes : un court tutoriel de ce que montre chaque partie des écrans. Bientôt (gris pour l'instant).
 
 Version 2 (v.2.000 – v.2.241)

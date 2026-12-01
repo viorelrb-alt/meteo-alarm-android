@@ -99,6 +99,9 @@ final class MapTools {
 		}
 		listening = false;
 		ui.removeCallbacks(step);
+		ui.removeCallbacks(giveUp);
+		ui.removeCallbacks(fold);
+		waitPlay = false;
 	}
 
 	private void feed(Location l) {
@@ -318,9 +321,35 @@ final class MapTools {
 			public void run() {
 				if (prev != null) prev.run();
 				bars();
+				gotHours();
 			}
 		};
 		bars();
+	}
+
+	/**
+	 * v2.280 (Viorel 01.12): the legend and the hours fold to a thin line (32 dp, inside a 48 dp touch
+	 * area) and open (54 dp) while the hours play, as on the main screen's map; a tap on either opens
+	 * both for a few seconds.
+	 */
+	private boolean wide, waitPlay;
+	private View legTap;
+
+	private final Runnable fold = new Runnable() {
+		public void run() {
+			if (playing || waitPlay || !wide) return;
+			wide = false;
+			bars();
+		}
+	};
+
+	private void wide(long foldIn) {
+		ui.removeCallbacks(fold);
+		if (!wide) {
+			wide = true;
+			bars();
+		}
+		if (foldIn > 0) ui.postDelayed(fold, foldIn);
 	}
 
 	/** Shows or hides the bar after a change of the layer (also when the map's own box changed it). */
@@ -328,17 +357,37 @@ final class MapTools {
 		boolean layerOn = barBottom > 0 && m.layer() != MapView.L_NONE;
 		boolean want = layerOn && m.hours() != null && m.hours().length > 1;
 		// v2.270 (Viorel 30.11, machetele 01-04): one row at the bottom: the compact legend at the left, the hours
-		// at the right, 54 dp high; in landscape as wide as in portrait.
+		// at the right, 54 dp high; in landscape as wide as in portrait. v2.280: 32 dp while folded.
 		android.util.DisplayMetrics dm = c.getResources().getDisplayMetrics();
 		int scr = Math.min(dm.widthPixels, dm.heightPixels);
 		int bw = box.getWidth() > 0 ? box.getWidth() : dm.widthPixels;
 		int gap = px(8), total = Math.min(scr - 2 * barSide, bw - barSide - barRight), half = (total - gap) / 2;
+		int rowH = px(54), vh = wide ? rowH : px(32);
 		if (layerOn) {
 			m.legLeft = barSide;
 			m.legW = half;
-			m.legH = px(54);
-			m.legBottom = barBottom;
-		} else m.legW = 0;
+			m.legH = vh;
+			m.legBottom = barBottom + (rowH - vh) / 2;
+			m.legThin = !wide;
+			FrameLayout.LayoutParams tl = new FrameLayout.LayoutParams(half, rowH, Gravity.BOTTOM | Gravity.LEFT);
+			tl.setMargins(barSide, 0, 0, barBottom);
+			if (legTap == null) {
+				legTap = new View(c);
+				legTap.setContentDescription(Tr.t("Show the legend", "Arată legenda"));
+				legTap.setOnClickListener(new View.OnClickListener() {
+					public void onClick(View v) {
+						wide(6000);
+					}
+				});
+				box.addView(legTap, tl);
+			} else legTap.setLayoutParams(tl);
+		} else {
+			m.legW = 0;
+			if (legTap != null) {
+				box.removeView(legTap);
+				legTap = null;
+			}
+		}
 		m.legendLift = 0;
 		if (!want) {
 			if (bar != null) {
@@ -349,7 +398,7 @@ final class MapTools {
 			m.invalidate();
 			return;
 		}
-		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(half, px(54), Gravity.BOTTOM | Gravity.LEFT);
+		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(half, rowH, Gravity.BOTTOM | Gravity.LEFT);
 		lp.setMargins(barSide + half + gap, 0, 0, barBottom);
 		if (bar == null) {
 			bar = new Hours(c);
@@ -359,6 +408,7 @@ final class MapTools {
 		bar.invalidate();
 	}
 
+	/** v2.280: one pass from the first hour to the last, then back to now; both boxes fold 3 s later. */
 	private final Runnable step = new Runnable() {
 		public void run() {
 			String[] hs = m.hours();
@@ -367,7 +417,11 @@ final class MapTools {
 				return;
 			}
 			int k = m.frame() + 1;
-			if (k >= hs.length) k = 0;
+			if (k >= hs.length) {
+				stopPlay(true);
+				Log.i(c, tag, "hartă: redarea orelor s-a terminat");
+				return;
+			}
 			m.setFrame(k);
 			if (bar != null) bar.invalidate();
 			ui.postDelayed(this, k == hs.length - 1 ? 2000 : 1000);
@@ -375,11 +429,43 @@ final class MapTools {
 	};
 
 	private void play() {
-		if (playing) {
+		if (playing || waitPlay) {
+			waitPlay = false;
 			stopPlay(true);
 			Log.i(c, tag, "hartă: redarea orelor oprită");
 			return;
 		}
+		wide(0);
+		if (m.hoursOld()) {
+			// v2.280 (Viorel 01.12): the hours round the moment of the tap: new values first
+			waitPlay = true;
+			m.refreshNow();
+			toast(Tr.t("Loading the hours…", "Se încarcă orele…"));
+			ui.removeCallbacks(giveUp);
+			ui.postDelayed(giveUp, 20000);
+			return;
+		}
+		startPlay();
+	}
+
+	private final Runnable giveUp = new Runnable() {
+		public void run() {
+			if (!waitPlay) return;
+			waitPlay = false;
+			String[] hs = m.hours();
+			if (hs != null && hs.length > 1) startPlay();
+			else ui.postDelayed(fold, 3000);
+		}
+	};
+
+	/** New values came: a play that waited for them starts. */
+	private void gotHours() {
+		if (waitPlay && !m.hoursOld() && m.hours() != null && m.hours().length > 1) startPlay();
+	}
+
+	private void startPlay() {
+		waitPlay = false;
+		ui.removeCallbacks(giveUp);
 		playing = true;
 		m.setFrame(0);
 		ui.removeCallbacks(step);
@@ -393,6 +479,8 @@ final class MapTools {
 		playing = false;
 		if (now) m.setFrame(-1);
 		if (bar != null) bar.invalidate();
+		ui.removeCallbacks(fold);
+		if (wide) ui.postDelayed(fold, 3000);
 	}
 
 	/** The bar: ▶ / ❚❚ at the left, the hours with ticks, filled up to the hour shown, its time under the marker. */
@@ -418,11 +506,38 @@ final class MapTools {
 			String[] hs = m.hours();
 			if (hs == null || hs.length < 2) return;
 			int w = getWidth(), h = getHeight();
-			r.set(0, 0, w, h);
-			Glass.drawPanel(cv, p, r, h / 2f, dark, dp);
-			int ink = Theme.ink(dark), dim = Theme.dim(dark), acc = Theme.swatch(Theme.pal, dark);
+			// v2.280 (Viorel 01.12): the same corners as every box of the map (16 dp); folded to a 32 dp line.
+			float vh = wide ? h : px(32), top = (h - vh) / 2;
+			r.set(0, top, w, top + vh);
+			Glass.drawPanel(cv, p, r, Math.min(vh / 2, px(16)), dark, dp);
+			// v2.280 (Viorel 01.12): Play in the theme's colour
+			int ink = Theme.ink(dark), dim = Theme.dim(dark), acc = Theme.accent(dark);
 			// ▶ / ❚❚ in a disc.
-			float cx = px(28), cy = h / 2f, rr = px(19);
+			float cx = px(28), cy = h / 2f, rr = wide ? px(19) : px(12);
+			if (!wide) {
+				p.setStyle(Paint.Style.FILL);
+				p.setColor(acc);
+				cv.drawCircle(cx, cy, rr, p);
+				p.setColor(Theme.onAcc(dark));
+				android.graphics.Path t = new android.graphics.Path();
+				t.moveTo(cx - px(3.5f), cy - px(5.5f));
+				t.lineTo(cx + px(6), cy);
+				t.lineTo(cx - px(3.5f), cy + px(5.5f));
+				t.close();
+				cv.drawPath(t, p);
+				int n = hs.length, now = m.hourNow(), f = m.frame() < 0 ? now : m.frame();
+				float a = x0(), b = x1(), fx = a + (b - a) * Math.max(0, f) / (n - 1);
+				p.setStrokeCap(Paint.Cap.ROUND);
+				p.setStrokeWidth(px(4));
+				p.setColor(Glass.alpha(ink, 0.18f));
+				cv.drawLine(a, cy, b, cy, p);
+				p.setColor(acc);
+				cv.drawLine(a, cy, fx, cy, p);
+				cv.drawCircle(fx, cy, px(6), p);
+				p.setColor(Theme.page(dark));
+				cv.drawCircle(fx, cy, px(2.5f), p);
+				return;
+			}
 			p.setStyle(Paint.Style.FILL);
 			p.setColor(acc);
 			cv.drawCircle(cx, cy, rr, p);
@@ -480,6 +595,11 @@ final class MapTools {
 			if (e.getAction() == MotionEvent.ACTION_DOWN) return true;
 			if (e.getAction() != MotionEvent.ACTION_UP && e.getAction() != MotionEvent.ACTION_MOVE) return true;
 			float x = e.getX();
+			if (!wide && x >= px(52)) {
+				// folded: a tap opens the boxes; the hours are picked once they are open
+				if (e.getAction() == MotionEvent.ACTION_UP) wide(6000);
+				return true;
+			}
 			if (x < px(52)) {
 				if (e.getAction() == MotionEvent.ACTION_UP) play();
 				return true;
@@ -489,6 +609,7 @@ final class MapTools {
 			k = Math.max(0, Math.min(n - 1, k));
 			stopPlay(false);
 			m.setFrame(k == m.hourNow() ? -1 : k);
+			wide(6000);
 			invalidate();
 			return true;
 		}

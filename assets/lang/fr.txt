@@ -1983,3 +1983,212 @@ unavailable	indisponible
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Les boutons affichent leur nom 3 secondes, puis seulement leurs icônes ; ‹ les replie, › réaffiche les noms.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	La légende et les heures sont sur une ligne en bas de la carte, aussi larges en paysage qu'en portrait.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ouvre la liste des localités ; chacune a son propre écran principal, dans l'ordre de la liste (la première : widgets et notifications). Loupe : la carte avec la recherche (ton pays d'abord), Détails et Ajouter. Un appui long sur une localité ou le signe de déplacement en haut ouvre la modification : cocher des localités, faire glisser le signe de déplacement d'une carte vers le haut ou le bas, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer (jamais la dernière localité).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Culture actuelle
+ subparcels	 sous-parcelles
+Record	Enregistrer
+Irrigation	Irrigation
+Measurement	Mesure
+Treatment	Traitement
+Note	Note
+Last records	Derniers enregistrements
+All the history ›	Tout l'historique ›
+no crop yet	pas encore de culture
+variety 	variété 
+day 	jour 
+to be sown 	à semer 
+not sown yet	pas encore semé
+sown in 	semé en 
+choose it with the pencil (Edit)	choisis-la avec le crayon (Modifier)
+Phase: 	Stade : 
+before emergence	avant la levée
+seen in the field	vu au champ
+harvest ~	récolte ~
+Tap for the phase	Touche pour le stade
+Have you harvested the 	Récolté : 
+Ripening estimated from 	Maturité estimée dès le 
+Not yet	Pas encore
+Later	Plus tard
+Where	Où
+Whole parcel	Parcelle entière
+change	changer
+Time	Heure
+Saved in the parcel's history	Enregistré dans l'historique de la parcelle
+Delete this record	Supprimer cet enregistrement
+Deleted; it can be brought back from the history's bin.	Supprimé ; il peut être récupéré depuis la corbeille de l'historique.
+Note (optional)	Note (facultatif)
+drip, 6 hours	goutte-à-goutte, 6 heures
+The same as last time	Comme la dernière fois
+whole parcel	parcelle entière
+1 mm on 1 ha = 10 m³ of water.	1 mm sur 1 ha = 10 m³ d'eau.
+Write the amount	Saisis la quantité
+m³ needs the parcel's area; write mm	m³ nécessite la surface de la parcelle ; saisis des mm
+Rain (gauge), mm	Pluie (pluviomètre), mm
+Soil moisture, %	Humidité du sol, %
+Low temp., °C	Temp. min., °C
+High temp., °C	Temp. max., °C
+You saw	Tu as vu
+Hail	Grêle
+Glaze ice	Verglas
+Pooling	Stagnation d'eau
+The estimate for today: rain 	L'estimation pour aujourd'hui : pluie 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Remplis seulement ce que tu as mesuré. Tes valeurs remplacent l'estimation de ce jour dans les statistiques et apparaissent comme « mesuré ».
+Fill in at least one value	Remplis au moins une valeur
+Product	Produit
+e.g. Fungicide X	ex. Fongicide X
+Used before:	Déjà utilisés :
+Fungicide	Fongicide
+Insecticide	Insecticide
+Herbicide	Herbicide
+Foliar	Foliaire
+Dose (optional)	Dose (facultatif)
+Write the product	Saisis le produit
+No hourly weather kept for that time.	Aucune météo horaire gardée pour cette heure.
+At 	À 
+no rain in 12 h	pas de pluie en 12 h
+rain in 12 h: 	pluie en 12 h : 
+good for spraying	bon pour traiter
+only with care	seulement avec prudence
+not good for spraying	pas bon pour traiter
+what you saw or did	ce que tu as vu ou fait
+Write the note	Écris la note
+Phase · 	Stade · 
+Estimated: 	Estimé : 
+Have you seen another phase?	As-tu vu un autre stade ?
+Date seen	Date observée
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Le stade observé s'affiche avec un point bleu et entre dans l'historique ; les estimations suivantes partent de lui.
+Harvest date	Date de récolte
+Yield (optional), t/ha	Rendement (facultatif), t/ha
+Total	Total
+moisture 14%	humidité 14 %
+ The other subparcels keep their crops.	 Les autres sous-parcelles gardent leurs cultures.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Après l'enregistrement, la culture entre dans l'historique de la parcelle et le champ se repose jusqu'à la prochaine culture.
+estimated 	estimé 
+hoarfrost	givre
+hail	grêle
+glaze ice	verglas
+pooling	stagnation d'eau
+Measured	Mesuré
+Phase seen	Stade observé
+Sown	Semé
+Crop chosen	Culture choisie
+Harvested	Récolté
+Parcel split	Parcelle divisée
+Parcel joined back	Parcelle réunie
+History started	Historique commencé
+from the parcel's earlier data	à partir des données antérieures de la parcelle
+History · 	Historique · 
+Nothing recorded yet.	Rien d'enregistré pour l'instant.
+Deleted · tap to bring back	Supprimé · touche pour récupérer
+A tap on a record changes its date or values, or deletes it.	Toucher un enregistrement change sa date ou ses valeurs, ou le supprime.
+Loading the hours…	Chargement des heures…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Une colonne à gauche, comme sur la carte Parcelles : repliée, elle montre la vue (Carte ou Satellite), la couche active (avec un anneau) et ⌄ ; un toucher l'ouvre. Nuages, Températures et Pluie (Neige quand il neige), une à la fois ; toucher la couche active l'éteint. Pluie est grise quand il ne pleut pas aux alentours maintenant ni dans les 2 prochaines heures.
+A choice, ⌃ or 5 seconds without a touch fold it.	Un choix, ⌃ ou 5 secondes sans toucher la replient.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	La légende et les heures sont sur une ligne en bas de la carte, avec les mêmes coins arrondis que les autres cases. Elles restent repliées en une fine ligne ; un toucher les ouvre quelques secondes.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, à la couleur du thème, ouvre les deux cases et joue les heures une à une : 6 avant et 6 après le moment où tu appuies (les heures anciennes sont d'abord retéléchargées). Après un passage, elles se replient. Pareil sur toutes les cartes.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Les cartes Parcelles, recherche et séismes montrent aussi ton point bleu ; ⌖ centre la carte sur toi, ≡ choisit Carte ou Satellite et une couche météo. Avec une couche active, la légende et ▶ fonctionnent comme sur la carte météo.
+Parcels page	Page Parcelles
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Parcelles ouvre la liste des parcelles, comme Localités. Chaque carte : nom, surface, sous-parcelles, couleurs des cultures, température, verdict de traitement et alerte.
+＋ adds a parcel on the map.	＋ ajoute une parcelle sur la carte.
+The map shows all the parcels (see Parcels below).	La carte montre toutes les parcelles (voir Parcelles ci-dessous).
+The bin keeps deleted parcels 15 days; its red dot counts them.	La corbeille garde les parcelles supprimées 15 jours ; son point rouge les compte.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Le signe de déplacement, ou un appui long sur une carte, ouvre l'édition : coche des parcelles, fais glisser une carte vers le haut ou le bas, Modifier et Supprimer en bas.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import : transfère localités, parcelles avec leur historique de cultures et réglages vers un autre téléphone par un fichier.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Toucher une carte ouvre la page de la parcelle ; « Récolté ? › » demande pour la récolte.
+Parcel page: crops	Page de la parcelle : cultures
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	CULTURE ACTUELLE : une carte par sous-parcelle avec son stade, la barre de la saison et la récolte estimée.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Toucher une carte de culture montre ses stades ; un stade observé remplace l'estimation (point bleu).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Irrigation : mm ou m³, où, et « comme la dernière fois » ; elle entre dans le bilan hydrique.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Mesure : pluie, humidité ou température du sol mesurées par toi ; elle remplace les estimations de ce jour.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Traitement : le produit (de ta liste), son type et sa dose ; le contrôle dit si la météo le permet.
+Note: any text, with its date.	Note : n'importe quel texte, avec sa date.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Les derniers enregistrements en dessous ; Tout l'historique les montre par année, les modifie et récupère ceux supprimés.
+Split into subparcels	Diviser en sous-parcelles
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Crayon › DIVISION : jusqu'à 4 sous-parcelles (ex. 4A–4D), chacune avec sa culture, sa variété, sa date de semis et sa récolte estimée.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Sur la vue satellite, fais glisser les 2 points d'une ligne le long du bord ; En longueur / En largeur la tourne, ± Deuxième ligne ajoute une troisième et une quatrième pièce ; ✎ saisit les points.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Chaque pièce prend la couleur de son type de culture (céréales or, sarclées vert, légumes orange, vergers et vignes violet, fourrages turquoise).
+The shares can be corrected by hand; the declared area is shared out by them.	Les parts peuvent être corrigées à la main ; la surface déclarée est répartie selon elles.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Terminé, puis Enregistrer sur la page d'édition ; Réunir refait une seule parcelle. Les statistiques se voient par sous-parcelle.
+Did you harvest?	Récolté ?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Quand la culture devrait être mûre (degrés-jours depuis le semis, ou la date que tu as fixée), la page de la parcelle et une notification demandent une fois ; Pas encore redemande dans 7 jours. Oui enregistre la récolte et la sous-parcelle est prête pour une nouvelle culture.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Le bouton carte de la page Parcelles : la carte avec les cartes des parcelles (portrait une ligne en bas, paysage une colonne à droite). Gardées seulement sur ce téléphone.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	La barre en bas de la fenêtre : Widgets, Autorisations, Journal, Mise à jour, Partager, Aide, À propos. Tirée vers le haut, elle montre les noms sous les icônes.
+Location, Notifications and Run in the background on one page, each with Allow.	Localisation, Notifications et Exécution en arrière-plan sur une page, chacune avec Autoriser.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Sur la page Parcelles, le bouton ⇄ en haut : transfère tes localités, favoris, parcelles (avec leur historique de cultures) et réglages vers un autre appareil par un fichier.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Tu peux exporter les réglages de l'appli (localités, favoris, parcelles et préférences, tout ce que tu as configuré sur un appareil) et les importer facilement sur un deuxième appareil Android ou quand tu changes de téléphone : ⚙︎ › Parcelles › ⇄ Export / Import.
+Area from the corners	Surface d'après les coins
+Declared area	Surface déclarée
+ha, optional	ha, facultatif
+Declared area, hectares	Surface déclarée, hectares
+The statistics use the declared area when there is one.	Les statistiques utilisent la surface déclarée quand il y en a une.
+Split	Division
+Not split	Non divisée
+one crop on the whole parcel	une culture sur toute la parcelle
+Put the parcel's corners on the map first.	Place d'abord les coins de la parcelle sur la carte.
+Join back	Réunir
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Le changement de culture ou de date de semis est noté dans l'historique de la parcelle ; les faits antérieurs y restent.
+Crop · 	Culture · 
+Variety / hybrid	Variété / hybride
+optional	facultatif
+Harvest (set by you)	Récolte (fixée par toi)
+Estimated harvest (from degree-days)	Récolte estimée (d'après les degrés-jours)
+Auto	Auto
+Join the parcel back?	Réunir la parcelle ?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Les lignes de division disparaissent ; la parcelle garde la culture de la première sous-parcelle. L'historique garde les faits de chaque sous-parcelle.
+Join	Réunir
+the crop should be ripe. Record the harvest on the parcel's page.	la culture devrait être mûre. Enregistre la récolte sur la page de la parcelle.
+Show the legend	Afficher la légende
+Select parcels	Sélectionner des parcelles
+1 selected	1 sélectionnée
+The parcels on the map	Les parcelles sur la carte
+Bin: deleted parcels, restore	Corbeille : parcelles supprimées, restaurer
+Edit the parcels: move, edit, delete	Modifier les parcelles : déplacer, modifier, supprimer
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Pas encore de parcelles. Ajoute ta première parcelle : sa place sur la carte, ses coins, puis sa culture.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Touche une parcelle pour la cocher. Maintiens le signe de déplacement à droite et fais glisser vers le haut ou le bas : l'ordre de la liste est celui des écrans des parcelles.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Touche une parcelle pour l'ouvrir ; maintiens-la pour déplacer, modifier ou supprimer des parcelles.
+Tick one parcel to edit it.	Coche une parcelle pour la modifier.
+Tick the parcels to delete.	Coche les parcelles à supprimer.
+no crop	pas de culture
+Good 	Bon 
+wind	vent
+frost	gel
+cold	froid
+heat	chaleur
+No spraying: 	Pas de traitement : 
+No spraying	Pas de traitement
+Have you harvested?	Récolté ?
+Have you harvested? ›	Récolté ? ›
++ irrigation 	+ irrigation 
+Moved to the bin: 	Mises à la corbeille : 
+Back without changes	Retour sans changements
+Split 	Diviser 
+Split points	Points de division
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Fais glisser un point le long du bord ou saisis ses coordonnées (✎). Les couleurs suivent le type de culture de chaque sous-parcelle.
+Shares	Parts
+Length + width	Longueur + largeur
+Along the length	En longueur
+Across	En largeur
+Second line	Deuxième ligne
+winter cereals	céréales d'hiver
+row crops	cultures sarclées
+vegetables	légumes
+orchard / vine	verger / vigne
+forage	fourrages
+Type the coordinates of point 	Saisis les coordonnées du point 
+Correct the share	Corriger la part
+Share of 	Part de 
+Share of the parcel (%)	Part de la parcelle (%)
+empty: from the lines	vide : d'après les lignes
+Leave it empty to work it out from the lines.	Laisse vide pour la calculer d'après les lignes.
+Point 	Point 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Le point est placé sur le bord de la parcelle, à l'endroit le plus proche de ces coordonnées.
+Check the numbers	Vérifie les nombres
+The line does not cut the parcel: move its points onto two different sides.	La ligne ne coupe pas la parcelle : place ses points sur deux côtés différents.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Localité, fond, couleurs
+Rain, snow, warnings, earthquakes, updates	Pluie, neige, alertes, séismes, mises à jour
+Farmer	Agriculteur
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Alertes et comportement, la première ligne, visible tant que Notifications est activé : la page des séismes récents aux alentours. Notifications signale aussi les séismes à moins de 300 km, vérifiés toutes les 10 minutes, même la nuit écran éteint ; une magnitude révisée met à jour la notification.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Agriculteur dans ⚙︎ › Système et assistance l'active ou le désactive (plein tant qu'il est actif) ; le bouton feuille à côté des boutons le désactive. Chaque heure est une case large avec sa météo et sa pluie. Choisir une autre localité garde le mode agriculteur.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Appui long sur le widget › Paramètres, ou ⚙︎ › Alertes et comportement › Widgets : localité, fond, couleurs (selon la météo, celles du téléphone, le thème de l'appli ou sombre).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	La barre en bas de la fenêtre : Agriculteur, Autorisations, Journal, Mise à jour, Partager, Aide, À propos. Tirée vers le haut, elle montre les noms sous les icônes.

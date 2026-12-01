@@ -49,6 +49,11 @@ final class WeatherView extends View {
 		/** v2.170: a tap on the weather map's button K (1 clouds, 2 temperatures, 3 rain). */
 		void onWxLayer(int k);
 
+		/** v2.280: a tap on the map's layer column (Screen.WB_…); on the folded legend (opens both boxes a while). */
+		void onWxBox(int k);
+
+		void onWxLeg();
+
 		/** v2.240: the map's "on me" button. */
 		void onWxMe();
 
@@ -544,6 +549,7 @@ final class WeatherView extends View {
 		int bp = bandUsed();
 		float[] f = Screen.fit(w, h - bp, screen.tablet);
 		scale = f[0];
+		screen.wxDpPx = dp / scale;
 		float lift = lift(), cw = f[1], ch = f[2] + lift;
 		ox = f[3];
 		oy = f[4] + bp - lift * scale;
@@ -708,7 +714,7 @@ final class WeatherView extends View {
 		if (a[2] <= 0 || scale <= 0) return;
 		final int w = Math.round((a[2] - 3) * scale), h = Math.round((a[3] - 3) * scale), r = Math.round(24.5f * scale);
 		// Again when the size, the town, the theme or the layer changed.
-		String key = w + "/" + h + "/" + (screen.city != null ? screen.city.lat + "," + screen.city.lon : "") + "/" + screen.dark + "/" + screen.wxLayer + "/" + screen.wxMeKey + "/" + screen.wxSnow();
+		String key = w + "/" + h + "/" + (screen.city != null ? screen.city.lat + "," + screen.city.lon : "") + "/" + screen.dark + "/" + screen.wxLayer + "/" + screen.wxStyle + "/" + screen.wxWide + "/" + screen.wxMeKey + "/" + screen.wxSnow();
 		if (key.equals(wxKey)) return;
 		wxKey = key;
 		wxLastW = w;
@@ -1257,14 +1263,13 @@ final class WeatherView extends View {
 			taps.onWxMe();
 			return true;
 		}
-		if (onPage && screen.wxMoreAt(x, y)) {
-			screen.wxOpenAt = screen.wxNamesOpen() ? 1 : System.currentTimeMillis();
-			invalidate();
+		int wk = onPage ? screen.wxBoxAt(x, y) : -1;
+		if (wk >= 0) {
+			taps.onWxBox(wk);
 			return true;
 		}
-		int wk = onPage ? screen.wxChipAt(x, y) : -1;
-		if (wk >= 0) {
-			taps.onWxLayer(wk + 1);
+		if (onPage && !screen.wxWide && screen.wxLegAt(x, y)) {
+			taps.onWxLeg();
 			return true;
 		}
 		int ik = onPage ? screen.infoAt(x, y) : -1;

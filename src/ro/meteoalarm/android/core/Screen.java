@@ -728,7 +728,89 @@ public final class Screen {
 	public boolean wxPlaying;
 	public final float[] wxPlay = new float[4], wxLine = new float[4];
 	/** v2.270: the compact legend's box in the map's picture, as parts of its width: left, width, height, distance from the bottom. */
-	public final float[] wxLeg = new float[4];
+	public final float[] wxLeg = new float[5];
+	/** v2.280 (Viorel 01.12): the legend and the hours are open (while the hours play); folded they are a thin line. */
+	public boolean wxWide;
+	/** v2.280: where the legend's box is, for a tap that opens both boxes for a while. */
+	public final float[] wxLegArea = new float[4];
+	/** v2.280: the map's view (0 map, 1 satellite), the layer column is open, its rows (x, y, w, h) and their kinds. */
+	public int wxStyle;
+	public boolean wxBoxOpen;
+	public final float[][] wxBox = new float[6][4];
+	public final int[] wxBoxKind = new int[6];
+	public static final int WB_CLOSE = 0, WB_SAT = 1, WB_MAP = 2, WB_CLOUD = 3, WB_TEMP = 4, WB_RAIN = 5, WB_OPEN = 6;
+	/** v2.280: device pixels per dp over the screen's units (set by the view), for corners of the same size as on the other maps. */
+	public float wxDpPx = 2.8f;
+
+	/** v2.280: the row of the map's layer column under X, Y (WB_…), -1 none. */
+	public int wxBoxAt(float x, float y) {
+		if (!wxOn || wxArea[2] <= 0) return -1;
+		for (int i = 0; i < wxBox.length; i++) {
+			float[] b = wxBox[i];
+			if (b[2] > 0 && x >= b[0] - 6 && x <= b[0] + b[2] + 10 && y >= b[1] && y <= b[1] + b[3]) return wxBoxKind[i];
+		}
+		return -1;
+	}
+
+	/** v2.280: the legend's box is under X, Y (a layer is on). */
+	public boolean wxLegAt(float x, float y) {
+		float[] b = wxLegArea;
+		return wxOn && b[2] > 0 && x >= b[0] && x <= b[0] + b[2] && y >= b[1] && y <= b[1] + b[3];
+	}
+
+	/** A straight line from (X1, Y1) to (X2, Y2), W wide, with round ends. */
+	private void wxLine(float x1, float y1, float x2, float y2, float w, int col) {
+		float dx = x2 - x1, dy = y2 - y1, l = (float) Math.sqrt(dx * dx + dy * dy);
+		if (l < 0.01f) return;
+		float nx = -dy / l * w / 2, ny = dx / l * w / 2;
+		g.poly(new float[] { x1 + nx, y1 + ny, x2 + nx, y2 + ny, x2 - nx, y2 - ny, x1 - nx, y1 - ny }, col);
+		g.roundRect(x1 - w / 2, y1 - w / 2, w, w, w / 2, col);
+		g.roundRect(x2 - w / 2, y2 - w / 2, w, w, w / 2, col);
+	}
+
+	/** v2.280: the icon of the layer column's row K at (CX, CY) in a row CW wide (a ring when in use, grey when Rain cannot be on). */
+	private void wxBoxIcon(int k, float cx, float cy, float cw, int bg, boolean snowL) {
+		boolean on = k == WB_SAT ? wxStyle == 1 : k == WB_MAP ? wxStyle == 0 : k == WB_CLOUD ? wxLayer == 1 : k == WB_TEMP ? wxLayer == 2 : k == WB_RAIN && wxLayer == 3;
+		boolean off = k == WB_RAIN && !on && !wxRain;
+		int col = off ? c.dim : on ? c.accent : c.ink;
+		float r = cw * 0.24f, sw = 4.5f;
+		if (on && k != WB_OPEN && k != WB_CLOSE) g.arc(cx, cy, cw / 2 - 8, 0, 360, 6, c.accent);
+		if (k == WB_OPEN || k == WB_CLOSE) {
+			float a = cw * 0.13f, d = k == WB_OPEN ? 1 : -1;
+			wxLine(cx - a, cy - a * 0.5f * d, cx, cy + a * 0.5f * d, sw, c.dim);
+			wxLine(cx, cy + a * 0.5f * d, cx + a, cy - a * 0.5f * d, sw, c.dim);
+		} else if (k == WB_SAT) {
+			// the globe: a circle, its meridian (an ellipse) and three parallels
+			g.arc(cx, cy, r, 0, 360, sw, col);
+			int n = 24;
+			float[] e = new float[2 * n];
+			for (int i = 0; i < n; i++) {
+				double t = 2 * Math.PI * i / n;
+				e[2 * i] = cx + (float) Math.cos(t) * r * 0.45f;
+				e[2 * i + 1] = cy + (float) Math.sin(t) * r;
+			}
+			for (int i = 0; i < n; i++) wxLine(e[2 * i], e[2 * i + 1], e[(2 * i + 2) % (2 * n)], e[(2 * i + 3) % (2 * n)], sw * 0.8f, col);
+			wxLine(cx - r, cy, cx + r, cy, sw * 0.8f, col);
+			wxLine(cx - r * 0.85f, cy - r * 0.5f, cx + r * 0.85f, cy - r * 0.5f, sw * 0.8f, col);
+			wxLine(cx - r * 0.85f, cy + r * 0.5f, cx + r * 0.85f, cy + r * 0.5f, sw * 0.8f, col);
+		} else if (k == WB_MAP) {
+			// a folded map in three panels
+			float w = r * 2.1f, h = r * 1.7f, x0 = cx - w / 2, y0 = cy - h / 2, t = w / 3;
+			float[] q = { x0, y0 + h * 0.12f, x0 + t, y0, x0 + 2 * t, y0 + h * 0.12f, x0 + w, y0, x0 + w, y0 + h * 0.88f, x0 + 2 * t, y0 + h, x0 + t, y0 + h * 0.88f, x0, y0 + h };
+			for (int i = 0; i < 8; i++) wxLine(q[2 * i], q[2 * i + 1], q[(2 * i + 2) % 16], q[(2 * i + 3) % 16], sw * 0.8f, col);
+			wxLine(x0 + t, y0, x0 + t, y0 + h * 0.88f, sw * 0.8f, col);
+			wxLine(x0 + 2 * t, y0 + h * 0.12f, x0 + 2 * t, y0 + h, sw * 0.8f, col);
+		} else if (k == WB_TEMP) {
+			// a thermometer: stem and bulb
+			float is = r * 2.2f, ix = cx - is / 2, iy = cy - is / 2;
+			g.roundRect(cx - is * 0.13f, iy + is * 0.04f, is * 0.26f, is * 0.66f, is * 0.13f, col);
+			g.roundRect(cx - is * 0.24f, iy + is * 0.52f, is * 0.48f, is * 0.48f, is * 0.24f, col);
+		} else {
+			float is = r * 2.4f;
+			g.icon("icons/" + (k == WB_CLOUD ? "cloudy" : snowL ? "snow" : "rain") + ".png", cx - is / 2, cy - is / 2, is, is, col);
+			if (off) wxLine(cx - r * 1.05f, cy + r * 1.05f, cx + r * 1.05f, cy - r * 1.05f, sw, c.dim);
+		}
+	}
 	/** v2.270: when the map's buttons showed their names (0: not yet seen, they show them); the ‹ › button's place. */
 	public long wxOpenAt;
 	public final float[] wxMore = new float[4];
@@ -781,62 +863,37 @@ public final class Screen {
 			String wait = Tr.t("Loading the map…", "Se încarcă harta…");
 			ctext(false, 24, y + h / 2 - 14, x + wd / 2, wait, c.dim);
 		}
-		String[] nm = { Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), wxRainName() };
-		// v2.240 (Viorel, propunerea 03 / inventar §16.2): each button with its icon; Rain is no
-		// longer struck through: grey, with a small label under the bar that says why.
-		float cp = 28, chH = 84, pad = 7, gx = 22, isz = 34, igap = 8, arw = 46;
-		// v2.270 (Viorel 30.11, macheta 05): the buttons show their names for 3 s when the map comes on the
-		// screen, then only their icons; ‹ folds them at once, › shows the names again.
-		boolean open = wxNamesOpen();
-		float[] ws = new float[3];
-		float tot = 2 * pad + arw;
-		for (int k = 0; k < 3; k++) {
-			ws[k] = open ? g.width(true, cp, nm[k]) + 2 * gx + isz + igap : chH - 2 * pad + 18;
-			tot += ws[k];
-		}
-		// v2.242 (Viorel's mockup 2): the "on me" button on the same row, at the right of the layer buttons.
+		// v2.280 (Viorel 01.12): the layer buttons as on the Parcels map: a column at the left that
+		// shows, folded, the view in use (map or satellite), the layer that is on (ringed) and ⌄;
+		// open: ⌃, Satellite, Map, Clouds, Temperatures, Rain. A choice folds it; so do ⌃ and 5 s idle.
+		float px = x + 16, py = y + 16, chH = 96;
 		boolean me = wxMeKnown && wxPicW > 0;
-		float k0 = Math.min(1, (wd - 32 - (me ? chH + 12 : 0)) / tot);
-		float px = x + 16, py = y + 16;
 		int barBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
-		g.roundRect(px, py, tot * k0, chH, chH / 2, edge());
-		g.roundRect(px + 1.5f, py + 1.5f, tot * k0 - 3, chH - 3, chH / 2 - 1.5f, barBg);
-		float cx = px + pad * k0;
-		boolean snowL = wxSnow();
-		for (int k = 0; k < 3; k++) {
-			float bw = ws[k] * k0;
-			boolean on = wxLayer == k + 1, off = k == 2 && !wxRain && !on;
-			if (on) g.roundRect(cx, py + pad, bw, chH - 2 * pad, (chH - 2 * pad) / 2, c.accent);
-			int col = on ? onAccent() : off ? c.dim : c.ink;
-			float is = isz * k0, tp = open ? fit(true, cp, bw - 12 - is - igap * k0, nm[k]) : cp, tw = open ? g.width(true, tp, nm[k]) : -igap * k0;
-			float ix = cx + (bw - (is + igap * k0 + tw)) / 2, iy = py + (chH - is) / 2;
-			if (k == 1) {
-				// a thermometer: stem and bulb
-				float sx = ix + is / 2;
-				g.roundRect(sx - is * 0.13f, iy + is * 0.04f, is * 0.26f, is * 0.66f, is * 0.13f, col);
-				g.roundRect(sx - is * 0.24f, iy + is * 0.52f, is * 0.48f, is * 0.48f, is * 0.24f, col);
-			} else g.icon("icons/" + (k == 0 ? "cloudy" : snowL ? "snow" : "rain") + ".png", ix, iy, is, is, col);
-			if (open) ltext(true, tp, py + chH / 2 - tp * 0.56f, ix + is + igap * k0, nm[k], col);
-			wxChip[k][0] = cx * hs; wxChip[k][1] = py * hs; wxChip[k][2] = bw * hs; wxChip[k][3] = chH * hs;
-			cx += bw;
-		}
-		// ‹ (fold) or › (unfold) at the end of the bar
+		for (float[] b : wxChip) b[2] = 0;
+		wxMore[2] = 0;
+		for (float[] b : wxBox) b[2] = 0;
 		{
-			float aw = arw * k0, ax = cx + aw / 2 - 4, ay = py + chH / 2, a = 11, dir = open ? -1 : 1;
-			int ac = c.dim;
-			g.poly(new float[] { ax - dir * a / 2 - dir * 4.5f, ay - a - 1, ax + dir * a / 2 + dir * 4.5f, ay, ax - dir * a / 2 - dir * 4.5f, ay + a + 1, ax - dir * a / 2 + dir * 0.5f, ay + a + 1, ax + dir * a / 2 - dir * 0.5f, ay, ax - dir * a / 2 + dir * 0.5f, ay - a - 1 }, ac);
-			wxMore[0] = cx * hs; wxMore[1] = py * hs; wxMore[2] = aw * hs; wxMore[3] = chH * hs;
+			float cw = 96, arH = 60;
+			int[] kinds;
+			if (wxBoxOpen) kinds = new int[] { WB_CLOSE, WB_SAT, WB_MAP, WB_CLOUD, WB_TEMP, WB_RAIN };
+			else if (wxLayer == 0) kinds = new int[] { wxStyle == 1 ? WB_SAT : WB_MAP, WB_OPEN };
+			else kinds = new int[] { wxStyle == 1 ? WB_SAT : WB_MAP, wxLayer == 1 ? WB_CLOUD : wxLayer == 2 ? WB_TEMP : WB_RAIN, WB_OPEN };
+			float tot = 0;
+			for (int k : kinds) tot += k == WB_OPEN || k == WB_CLOSE ? arH : cw;
+			g.roundRect(px, py, cw, tot, cw / 2, edge());
+			g.roundRect(px + 1.5f, py + 1.5f, cw - 3, tot - 3, cw / 2 - 1.5f, barBg);
+			float ry = py;
+			boolean snowL = wxSnow();
+			for (int i = 0; i < kinds.length; i++) {
+				int k = kinds[i];
+				float rh = k == WB_OPEN || k == WB_CLOSE ? arH : cw;
+				wxBoxKind[i] = k;
+				wxBox[i][0] = px * hs; wxBox[i][1] = ry * hs; wxBox[i][2] = cw * hs; wxBox[i][3] = rh * hs;
+				wxBoxIcon(k, px + cw / 2, ry + rh / 2, cw, barBg, snowL);
+				ry += rh;
+			}
 		}
-		// v2.240: why Rain / Snow cannot be turned on, in a small label under the bar.
-		if (!wxRain && wxLayer != 3 && wxPicW > 0) {
-			String why = snowL ? Tr.t("Snow: not snowing nearby", "Zăpadă: nu ninge în zonă") : Tr.t("Rain: not raining nearby", "Ploi: nu plouă în zonă");
-			float lt = 22, lh = 44, lw = Math.min(g.width(false, lt, why) + 32, wd - 32);
-			lt = fit(false, lt, lw - 32, why);
-			float ly = py + chH + 14 + (84 - lh) / 2;
-			g.roundRect(px, ly, lw, lh, lh / 2, edge());
-			g.roundRect(px + 1.5f, ly + 1.5f, lw - 3, lh - 3, lh / 2 - 1.5f, barBg);
-			ltext(false, lt, ly + lh / 2 - lt * 0.56f, px + 16, why, c.ink);
-		}
+
 		// v2.240 (inventar §4): the round "on me" button at the right, under the layer buttons, only
 		// when the phone's position is known; filled when the map is centred on the phone.
 		wxMe[2] = 0;
@@ -861,9 +918,13 @@ public final class Screen {
 		wxLine[2] = 0;
 		// v2.270 (Viorel 30.11, macheta 04): one row at the bottom: the compact legend (drawn in the map's
 		// picture, at the left) and the hours (at the right), each half of the map's width.
-		float rowH = 136, gap2 = 12, half = (wd - 32 - gap2) / 2;
-		wxLeg[0] = 16 / (wd - 3); wxLeg[1] = half / (wd - 3); wxLeg[2] = rowH / (wd - 3); wxLeg[3] = 16 / (wd - 3);
-		if (wxLayer > 0 && wxHours != null && wxHours.length > 1 && wxPicW > 0) drawWxHours(x + 16 + half + gap2, y + h - 16 - rowH, half, rowH);
+		// v2.280 (Viorel 01.12): both boxes folded to a thin line; they open while the hours play.
+		float rowH = 136, thinH = 84, gap2 = 12, half = (wd - 32 - gap2) / 2;
+		float vh = wxWide ? rowH : thinH, vb = 16 + (rowH - vh) / 2;
+		wxLeg[0] = 16 / (wd - 3); wxLeg[1] = half / (wd - 3); wxLeg[2] = vh / (wd - 3); wxLeg[3] = vb / (wd - 3);
+		wxLeg[4] = wxWide ? 0 : 1;
+		wxLegArea[0] = (x + 16) * hs; wxLegArea[1] = (y + h - 16 - rowH) * hs; wxLegArea[2] = (wxLayer > 0 ? half : 0) * hs; wxLegArea[3] = rowH * hs;
+		if (wxLayer > 0 && wxHours != null && wxHours.length > 1 && wxPicW > 0) drawWxHours(x + 16 + half + gap2, y + h - vb - vh, half, vh);
 		return y + h;
 	}
 
@@ -872,11 +933,32 @@ public final class Screen {
 	 * play button runs the hours one after another on the map; a tap on an hour shows that hour.
 	 */
 	private float drawWxHours(float x, float y, float wd, float h) {
-		float d = h * 0.64f;
+		float d = h * (wxWide ? 0.64f : 0.62f);
 		int glassBg = dark ? mix(c.page, c.ink, 0.1f) : mix(c.page, Gfx.WHITE, 0.9f);
-		g.roundRect(x, y, wd, h, h / 2, edge() & 0x00FFFFFF | 0xB0000000);
-		g.roundRect(x + 1.5f, y + 1.5f, wd - 3, h - 3, h / 2 - 1.5f, glassBg & 0x00FFFFFF | 0xD8000000);
+		// v2.280 (Viorel 01.12): the same corners as the legend's box (16 dp, as on the other maps).
+		float rad = Math.min(h / 2, 16 * wxDpPx / hs);
+		g.roundRect(x, y, wd, h, rad, edge() & 0x00FFFFFF | 0xB0000000);
+		g.roundRect(x + 1.5f, y + 1.5f, wd - 3, h - 3, rad - 1.5f, glassBg & 0x00FFFFFF | 0xD8000000);
 		float bx = x + (h - d) / 2, by = y + (h - d) / 2;
+		if (!wxWide) {
+			// folded: a small ▶ and the line of the hours, nothing else; the whole box plays
+			g.roundRect(bx, by, d, d, d / 2, c.accent);
+			float cx = bx + d / 2, cy = by + d / 2, k = d / 80;
+			g.poly(new float[] { cx - 11 * k, cy - 19 * k, cx + 19 * k, cy, cx - 11 * k, cy + 19 * k }, onAccent());
+			float lx = bx + d + 18, rx = x + wd - 26, ly = y + h / 2;
+			int n = wxHours.length, cur = wxFrame >= 0 ? wxFrame : wxNow;
+			g.roundRect(lx - 4, ly - 5, rx - lx + 8, 10, 5, mix(glassBg, c.ink, 0.18f));
+			if (cur >= 0 && n > 1) {
+				float cxp = lx + cur * (rx - lx) / (n - 1);
+				g.roundRect(lx - 4, ly - 5, cxp - lx + 8, 10, 5, c.accent);
+				g.roundRect(cxp - 13, ly - 13, 26, 26, 13, c.accent);
+				g.roundRect(cxp - 5, ly - 5, 10, 10, 5, glassBg);
+			}
+			float sl = Math.max(0, (136 - h) / 2);
+			wxPlay[0] = x * hs; wxPlay[1] = (y - sl) * hs; wxPlay[2] = wd * hs; wxPlay[3] = (h + 2 * sl) * hs;
+			wxLine[2] = 0;
+			return y + h;
+		}
 		g.roundRect(bx, by, d, d, d / 2, c.accent);
 		int on = onAccent();
 		float cx = bx + d / 2, cy = by + d / 2, k = d / 80;
@@ -5828,14 +5910,15 @@ public final class Screen {
 			if (wxMe[2] > 0 && pa[2] > 0 && wxMe[1] >= pa[1] && wxMe[1] + wxMe[3] <= pa[1] + pa[3])
 				say(out, wxMe, wxOnMe ? Tr.t("Weather map: centred on your position; tap to centre on the town", "Harta meteo: centrată pe poziția ta; atinge pentru a o centra pe localitate")
 						: Tr.t("Weather map: centre on my position", "Harta meteo: centrează pe poziția mea"));
-			for (int k = 0; k < 3; k++) {
-				float[] b = wxChip[k];
+			// v2.280: the layer column's rows.
+			String[] bn = { Tr.t("Hide the map's buttons", "Ascunde butoanele hărții"), Tr.t("Satellite view", "Vedere din satelit"), Tr.t("Map view", "Vedere hartă"), nm[0], nm[1], nm[2], Tr.t("Show the map's buttons", "Arată butoanele hărții") };
+			for (int i = 0; i < wxBox.length; i++) {
+				float[] b = wxBox[i];
 				if (b[2] <= 0 || pa[2] <= 0 || b[1] < pa[1] || b[1] + b[3] > pa[1] + pa[3]) continue;
-				boolean on = wxLayer == k + 1;
-				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + nm[k] + (on ? Tr.t(", on", ", pornit") : k == 2 && !wxRain ? (wxSnow() ? Tr.t(", no snow near now", ", nu ninge în zonă acum") : Tr.t(", no rain near now", ", nu plouă în zonă acum")) : ""));
+				int k = wxBoxKind[i];
+				boolean on = k == WB_SAT ? wxStyle == 1 : k == WB_MAP ? wxStyle == 0 : k == WB_CLOUD ? wxLayer == 1 : k == WB_TEMP ? wxLayer == 2 : k == WB_RAIN && wxLayer == 3;
+				say(out, b, Tr.t("Weather map: ", "Harta meteo: ") + bn[k] + (on ? Tr.t(", on", ", pornit") : k == WB_RAIN && !wxRain ? (wxSnow() ? Tr.t(", no snow near now", ", nu ninge în zonă acum") : Tr.t(", no rain near now", ", nu plouă în zonă acum")) : ""));
 			}
-			if (wxMore[2] > 0 && pa[2] > 0 && wxMore[1] >= pa[1] && wxMore[1] + wxMore[3] <= pa[1] + pa[3])
-				say(out, wxMore, wxNamesOpen() ? Tr.t("Weather map: show only the buttons' icons", "Harta meteo: arată doar iconurile butoanelor") : Tr.t("Weather map: show the buttons' names", "Harta meteo: arată numele butoanelor"));
 			// v2.180: the play button of the hours.
 			if (wxPlay[2] > 0 && pa[2] > 0 && wxPlay[1] >= pa[1] && wxPlay[1] + wxPlay[3] <= pa[1] + pa[3])
 				say(out, wxPlay, wxPlaying ? Tr.t("Weather map: stop the hours", "Harta meteo: oprește orele") : Tr.t("Weather map: play the hours before and after now", "Harta meteo: redă orele dinainte și de după acum"));

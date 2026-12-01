@@ -1983,3 +1983,212 @@ unavailable	μη διαθέσιμο
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Τα κουμπιά δείχνουν τα ονόματά τους για 3 δευτερόλεπτα, μετά μόνο τα εικονίδια· το ‹ τα μαζεύει, το › δείχνει ξανά τα ονόματα.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Το υπόμνημα και οι ώρες βρίσκονται σε μία σειρά στο κάτω μέρος του χάρτη, ίδιου πλάτους σε οριζόντια και κάθετη θέση.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ανοίγει τη λίστα των τοποθεσιών· καθεμία έχει τη δική της κύρια οθόνη, με τη σειρά της λίστας (η πρώτη: γραφικά στοιχεία και ειδοποιήσεις). Μεγεθυντικός φακός: ο χάρτης με την αναζήτηση (πρώτα η χώρα σου), Λεπτομέρειες και Προσθήκη. Το παρατεταμένο πάτημα σε μια τοποθεσία ή το σήμα μετακίνησης πάνω ανοίγει την επεξεργασία: επιλέγεις τοποθεσίες, σέρνεις το σήμα μετακίνησης μιας κάρτας πάνω ή κάτω, Ετικέτα (Σπίτι, Αγρόκτημα ή δικό σου όνομα) και Διαγραφή (ποτέ η τελευταία τοποθεσία).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Τρέχουσα καλλιέργεια
+ subparcels	 υποτεμάχια
+Record	Καταγραφή
+Irrigation	Άρδευση
+Measurement	Μέτρηση
+Treatment	Επέμβαση
+Note	Σημείωση
+Last records	Τελευταίες καταγραφές
+All the history ›	Όλο το ιστορικό ›
+no crop yet	ακόμη χωρίς καλλιέργεια
+variety 	ποικιλία 
+day 	ημέρα 
+to be sown 	για σπορά 
+not sown yet	δεν έχει σπαρθεί ακόμη
+sown in 	σπάρθηκε τον 
+choose it with the pencil (Edit)	διάλεξέ την με το μολύβι (Επεξεργασία)
+Phase: 	Στάδιο: 
+before emergence	πριν το φύτρωμα
+seen in the field	παρατηρήθηκε στο χωράφι
+harvest ~	συγκομιδή ~
+Tap for the phase	Πάτησε για το στάδιο
+Have you harvested the 	Συγκόμισες: 
+Ripening estimated from 	Ωρίμανση κατά εκτίμηση από 
+Not yet	Όχι ακόμη
+Later	Αργότερα
+Where	Πού
+Whole parcel	Όλο το αγροτεμάχιο
+change	αλλαγή
+Time	Ώρα
+Saved in the parcel's history	Αποθηκεύτηκε στο ιστορικό του αγροτεμαχίου
+Delete this record	Διαγραφή αυτής της καταγραφής
+Deleted; it can be brought back from the history's bin.	Διαγράφηκε· μπορεί να επανέλθει από τον κάδο του ιστορικού.
+Note (optional)	Σημείωση (προαιρετικά)
+drip, 6 hours	στάγδην, 6 ώρες
+The same as last time	Όπως την τελευταία φορά
+whole parcel	όλο το αγροτεμάχιο
+1 mm on 1 ha = 10 m³ of water.	1 mm σε 1 ha = 10 m³ νερό.
+Write the amount	Γράψε την ποσότητα
+m³ needs the parcel's area; write mm	Τα m³ χρειάζονται την έκταση του αγροτεμαχίου· γράψε mm
+Rain (gauge), mm	Βροχή (βροχόμετρο), mm
+Soil moisture, %	Υγρασία εδάφους, %
+Low temp., °C	Ελάχ. θερμ., °C
+High temp., °C	Μέγ. θερμ., °C
+You saw	Είδες
+Hail	Χαλάζι
+Glaze ice	Παγετός (γλάσο)
+Pooling	Λιμνάζοντα νερά
+The estimate for today: rain 	Η εκτίμηση για σήμερα: βροχή 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Συμπλήρωσε μόνο ό,τι μέτρησες. Οι τιμές σου αντικαθιστούν την εκτίμηση εκείνης της ημέρας στα στατιστικά και εμφανίζονται ως «μετρημένο».
+Fill in at least one value	Συμπλήρωσε τουλάχιστον μία τιμή
+Product	Σκεύασμα
+e.g. Fungicide X	π.χ. Μυκητοκτόνο X
+Used before:	Χρησιμοποιήθηκαν πριν:
+Fungicide	Μυκητοκτόνο
+Insecticide	Εντομοκτόνο
+Herbicide	Ζιζανιοκτόνο
+Foliar	Διαφυλλικό
+Dose (optional)	Δόση (προαιρετικά)
+Write the product	Γράψε το σκεύασμα
+No hourly weather kept for that time.	Δεν υπάρχει αποθηκευμένος ωριαίος καιρός για εκείνη την ώρα.
+At 	Στις 
+no rain in 12 h	χωρίς βροχή σε 12 ώρες
+rain in 12 h: 	βροχή σε 12 ώρες: 
+good for spraying	καλό για ψεκασμό
+only with care	μόνο με προσοχή
+not good for spraying	όχι καλό για ψεκασμό
+what you saw or did	τι είδες ή έκανες
+Write the note	Γράψε τη σημείωση
+Phase · 	Στάδιο · 
+Estimated: 	Εκτίμηση: 
+Have you seen another phase?	Είδες άλλο στάδιο;
+Date seen	Ημερομηνία παρατήρησης
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Το στάδιο που είδες εμφανίζεται με μπλε τελεία και μπαίνει στο ιστορικό· οι επόμενες εκτιμήσεις ξεκινούν από αυτό.
+Harvest date	Ημερομηνία συγκομιδής
+Yield (optional), t/ha	Απόδοση (προαιρετικά), t/ha
+Total	Σύνολο
+moisture 14%	υγρασία 14%
+ The other subparcels keep their crops.	 Τα άλλα υποτεμάχια κρατούν τις καλλιέργειές τους.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Μετά την αποθήκευση η καλλιέργεια μπαίνει στο ιστορικό του αγροτεμαχίου και το χωράφι ξεκουράζεται ως την επόμενη καλλιέργεια.
+estimated 	εκτίμηση 
+hoarfrost	πάχνη
+hail	χαλάζι
+glaze ice	παγετός (γλάσο)
+pooling	λιμνάζοντα νερά
+Measured	Μετρημένο
+Phase seen	Στάδιο που παρατηρήθηκε
+Sown	Σπάρθηκε
+Crop chosen	Επιλέχθηκε καλλιέργεια
+Harvested	Συγκομίστηκε
+Parcel split	Το αγροτεμάχιο χωρίστηκε
+Parcel joined back	Το αγροτεμάχιο ενώθηκε ξανά
+History started	Το ιστορικό ξεκίνησε
+from the parcel's earlier data	από τα προηγούμενα δεδομένα του αγροτεμαχίου
+History · 	Ιστορικό · 
+Nothing recorded yet.	Δεν έχει καταγραφεί τίποτα ακόμη.
+Deleted · tap to bring back	Διαγραμμένα · πάτησε για επαναφορά
+A tap on a record changes its date or values, or deletes it.	Ένα πάτημα σε καταγραφή αλλάζει την ημερομηνία ή τις τιμές της ή τη διαγράφει.
+Loading the hours…	Φόρτωση των ωρών…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Μια στήλη αριστερά, όπως στον χάρτη Αγροτεμάχια: κλειστή δείχνει την προβολή (Χάρτης ή Δορυφόρος), το ενεργό επίπεδο (με δαχτυλίδι) και ⌄· ένα πάτημα την ανοίγει. Σύννεφα, Θερμοκρασίες και Βροχή (Χιόνι όταν χιονίζει), ένα κάθε φορά· πάτημα στο ενεργό το σβήνει. Η Βροχή είναι γκρι όταν δεν βρέχει κοντά ούτε τώρα ούτε τις επόμενες 2 ώρες.
+A choice, ⌃ or 5 seconds without a touch fold it.	Μια επιλογή, το ⌃ ή 5 δευτερόλεπτα χωρίς άγγιγμα την κλείνουν.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Το υπόμνημα και οι ώρες είναι σε μία σειρά στο κάτω μέρος του χάρτη, με τις ίδιες στρογγυλεμένες γωνίες με τα άλλα πλαίσια. Μένουν κλειστά σε μια λεπτή γραμμή· ένα πάτημα τα ανοίγει για λίγα δευτερόλεπτα.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	Το ▶, στο χρώμα του θέματος, ανοίγει και τα δύο πλαίσια και παίζει τις ώρες μία μία: 6 πριν και 6 μετά τη στιγμή που το πατάς (οι παλιές ώρες κατεβαίνουν πρώτα ξανά). Μετά από ένα πέρασμα κλείνουν. Το ίδιο σε όλους τους χάρτες.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Οι χάρτες Αγροτεμάχια, αναζήτηση και σεισμοί δείχνουν κι αυτοί τη μπλε τελεία σου· το ⌖ κεντράρει τον χάρτη σε σένα, το ≡ επιλέγει Χάρτη ή Δορυφόρο και ένα επίπεδο καιρού. Με ενεργό επίπεδο, το υπόμνημα και το ▶ λειτουργούν όπως στον χάρτη καιρού.
+Parcels page	Σελίδα Αγροτεμάχια
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	Το ⚙︎ › Αγροτεμάχια ανοίγει τη λίστα των αγροτεμαχίων, όπως οι Τοποθεσίες. Κάθε κάρτα: όνομα, έκταση, υποτεμάχια, χρώματα καλλιεργειών, θερμοκρασία, ετυμηγορία ψεκασμού και προειδοποίηση.
+＋ adds a parcel on the map.	Το ＋ προσθέτει αγροτεμάχιο στον χάρτη.
+The map shows all the parcels (see Parcels below).	Ο χάρτης δείχνει όλα τα αγροτεμάχια (δες Αγροτεμάχια πιο κάτω).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Ο κάδος κρατά τα διαγραμμένα αγροτεμάχια 15 ημέρες· η κόκκινη τελεία τα μετρά.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Το σήμα μετακίνησης ή ένα παρατεταμένο πάτημα σε κάρτα ανοίγει την επεξεργασία: σημείωσε αγροτεμάχια, σύρε μια κάρτα πάνω ή κάτω, Επεξεργασία και Διαγραφή κάτω.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Εξαγωγή / Εισαγωγή: μεταφέρει τοποθεσίες, αγροτεμάχια με το ιστορικό καλλιεργειών και ρυθμίσεις σε άλλο τηλέφωνο μέσω αρχείου.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Ένα πάτημα σε κάρτα ανοίγει τη σελίδα του αγροτεμαχίου· το «Συγκόμισες; ›» ρωτά για τη συγκομιδή.
+Parcel page: crops	Σελίδα αγροτεμαχίου: καλλιέργειες
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ΤΡΕΧΟΥΣΑ ΚΑΛΛΙΕΡΓΕΙΑ: μια κάρτα για κάθε υποτεμάχιο με το στάδιο, τη μπάρα της σεζόν και την εκτιμώμενη συγκομιδή.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Ένα πάτημα σε κάρτα καλλιέργειας δείχνει τα στάδια· ένα στάδιο που είδες αντικαθιστά την εκτίμηση (μπλε τελεία).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Άρδευση: mm ή m³, πού, και «όπως την τελευταία φορά»· μπαίνει στο υδατικό ισοζύγιο.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Μέτρηση: βροχή, υγρασία ή θερμοκρασία εδάφους που μέτρησες· αντικαθιστά τις εκτιμήσεις εκείνης της ημέρας.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Επέμβαση: το σκεύασμα (από τη λίστα σου), ο τύπος και η δόση· ο έλεγχος λέει αν ο καιρός το επιτρέπει.
+Note: any text, with its date.	Σημείωση: οποιοδήποτε κείμενο, με ημερομηνία.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Από κάτω οι τελευταίες καταγραφές· το Όλο το ιστορικό τις δείχνει ανά έτος, τις επεξεργάζεται και επαναφέρει τις διαγραμμένες.
+Split into subparcels	Διαχωρισμός σε υποτεμάχια
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Μολύβι › ΔΙΑΧΩΡΙΣΜΟΣ: έως 4 υποτεμάχια (π.χ. 4A–4D), καθένα με καλλιέργεια, ποικιλία, ημερομηνία σποράς και εκτιμώμενη συγκομιδή.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Στη δορυφορική προβολή σύρε τα 2 σημεία μιας γραμμής κατά μήκος της άκρης· το Κατά μήκος / Κατά πλάτος τη στρίβει, το ± Δεύτερη γραμμή προσθέτει τρίτο και τέταρτο κομμάτι· το ✎ γράφει τα σημεία.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Κάθε κομμάτι παίρνει το χρώμα του τύπου καλλιέργειάς του (σιτηρά χρυσό, σκαλιστικά πράσινο, λαχανικά πορτοκαλί, οπωρώνες και αμπέλια μωβ, κτηνοτροφικά τιρκουάζ).
+The shares can be corrected by hand; the declared area is shared out by them.	Τα μερίδια διορθώνονται με το χέρι· η δηλωμένη έκταση μοιράζεται με βάση αυτά.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Έτοιμο, μετά Αποθήκευση στη σελίδα επεξεργασίας· το Ένωση ξανά το κάνει πάλι ένα αγροτεμάχιο. Τα στατιστικά φαίνονται ανά υποτεμάχιο.
+Did you harvest?	Συγκόμισες;
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Όταν η καλλιέργεια θα έπρεπε να έχει ωριμάσει (βαθμοημέρες από τη σπορά ή η ημερομηνία που έβαλες), η σελίδα του αγροτεμαχίου και μια ειδοποίηση ρωτούν μία φορά· το Όχι ακόμη ρωτά ξανά σε 7 ημέρες. Το Ναι καταγράφει τη συγκομιδή και το υποτεμάχιο είναι έτοιμο για νέα καλλιέργεια.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Το κουμπί χάρτη στη σελίδα Αγροτεμάχια: ο χάρτης με τις κάρτες των αγροτεμαχίων (κατακόρυφα μια σειρά κάτω, οριζόντια μια στήλη δεξιά). Αποθηκεύονται μόνο σε αυτό το τηλέφωνο.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Η μπάρα στο κάτω μέρος του παραθύρου: Widget, Άδειες, Αρχείο, Ενημέρωση, Κοινοποίηση, Βοήθεια, Σχετικά. Τραβηγμένη πάνω δείχνει τα ονόματα κάτω από τα εικονίδια.
+Location, Notifications and Run in the background on one page, each with Allow.	Τοποθεσία, Ειδοποιήσεις και Εκτέλεση στο παρασκήνιο σε μία σελίδα, το καθένα με Να επιτρέπεται.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Στη σελίδα Αγροτεμάχια, το κουμπί ⇄ πάνω: μεταφέρει τις τοποθεσίες, τα αγαπημένα, τα αγροτεμάχια (με το ιστορικό καλλιεργειών) και τις ρυθμίσεις σου σε άλλη συσκευή μέσω αρχείου.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Μπορείς να εξαγάγεις τις ρυθμίσεις της εφαρμογής (τοποθεσίες, αγαπημένα, αγροτεμάχια και προτιμήσεις, ό,τι ρύθμισες σε μια συσκευή) και να τις εισαγάγεις εύκολα σε δεύτερη συσκευή Android ή όταν αλλάζεις τηλέφωνο: ⚙︎ › Αγροτεμάχια › ⇄ Εξαγωγή / Εισαγωγή.
+Area from the corners	Έκταση από τις γωνίες
+Declared area	Δηλωμένη έκταση
+ha, optional	ha, προαιρετικά
+Declared area, hectares	Δηλωμένη έκταση, εκτάρια
+The statistics use the declared area when there is one.	Τα στατιστικά χρησιμοποιούν τη δηλωμένη έκταση όταν υπάρχει.
+Split	Διαχωρισμός
+Not split	Χωρίς διαχωρισμό
+one crop on the whole parcel	μία καλλιέργεια σε όλο το αγροτεμάχιο
+Put the parcel's corners on the map first.	Βάλε πρώτα τις γωνίες του αγροτεμαχίου στον χάρτη.
+Join back	Ένωση ξανά
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Η αλλαγή καλλιέργειας ή ημερομηνίας σποράς γράφεται στο ιστορικό του αγροτεμαχίου· τα προηγούμενα στοιχεία μένουν εκεί.
+Crop · 	Καλλιέργεια · 
+Variety / hybrid	Ποικιλία / υβρίδιο
+optional	προαιρετικά
+Harvest (set by you)	Συγκομιδή (από σένα)
+Estimated harvest (from degree-days)	Εκτιμώμενη συγκομιδή (από βαθμοημέρες)
+Auto	Αυτόματα
+Join the parcel back?	Ένωση του αγροτεμαχίου ξανά;
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Οι γραμμές διαχωρισμού φεύγουν· το αγροτεμάχιο κρατά την καλλιέργεια του πρώτου υποτεμαχίου. Το ιστορικό κρατά τα στοιχεία κάθε υποτεμαχίου.
+Join	Ένωση
+the crop should be ripe. Record the harvest on the parcel's page.	η καλλιέργεια θα έπρεπε να έχει ωριμάσει. Κατάγραψε τη συγκομιδή στη σελίδα του αγροτεμαχίου.
+Show the legend	Εμφάνιση υπομνήματος
+Select parcels	Επιλογή αγροτεμαχίων
+1 selected	1 επιλεγμένο
+The parcels on the map	Τα αγροτεμάχια στον χάρτη
+Bin: deleted parcels, restore	Κάδος: διαγραμμένα αγροτεμάχια, επαναφορά
+Edit the parcels: move, edit, delete	Επεξεργασία αγροτεμαχίων: μετακίνηση, επεξεργασία, διαγραφή
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Δεν υπάρχουν ακόμη αγροτεμάχια. Πρόσθεσε το πρώτο: τη θέση του στον χάρτη, τις γωνίες του και μετά την καλλιέργεια.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Πάτησε ένα αγροτεμάχιο για να το σημειώσεις. Κράτα το σήμα μετακίνησης δεξιά και σύρε πάνω ή κάτω: η σειρά της λίστας είναι η σειρά των οθονών των αγροτεμαχίων.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Πάτησε ένα αγροτεμάχιο για να το ανοίξεις· κράτησέ το για μετακίνηση, επεξεργασία ή διαγραφή αγροτεμαχίων.
+Tick one parcel to edit it.	Σημείωσε ένα αγροτεμάχιο για επεξεργασία.
+Tick the parcels to delete.	Σημείωσε τα αγροτεμάχια προς διαγραφή.
+no crop	χωρίς καλλιέργεια
+Good 	Καλό 
+wind	άνεμος
+frost	παγετός
+cold	κρύο
+heat	καύσωνας
+No spraying: 	Όχι ψεκασμός: 
+No spraying	Όχι ψεκασμός
+Have you harvested?	Συγκόμισες;
+Have you harvested? ›	Συγκόμισες; ›
++ irrigation 	+ άρδευση 
+Moved to the bin: 	Μεταφέρθηκαν στον κάδο: 
+Back without changes	Πίσω χωρίς αλλαγές
+Split 	Διαχωρισμός: 
+Split points	Σημεία διαχωρισμού
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Σύρε ένα σημείο κατά μήκος της άκρης ή γράψε τις συντεταγμένες του (✎). Τα χρώματα ακολουθούν τον τύπο καλλιέργειας κάθε υποτεμαχίου.
+Shares	Μερίδια
+Length + width	Μήκος + πλάτος
+Along the length	Κατά μήκος
+Across	Κατά πλάτος
+Second line	Δεύτερη γραμμή
+winter cereals	χειμερινά σιτηρά
+row crops	σκαλιστικά
+vegetables	λαχανικά
+orchard / vine	οπωρώνας / αμπέλι
+forage	κτηνοτροφικά
+Type the coordinates of point 	Γράψε τις συντεταγμένες του σημείου 
+Correct the share	Διόρθωση μεριδίου
+Share of 	Μερίδιο του 
+Share of the parcel (%)	Μερίδιο του αγροτεμαχίου (%)
+empty: from the lines	κενό: από τις γραμμές
+Leave it empty to work it out from the lines.	Άφησέ το κενό για υπολογισμό από τις γραμμές.
+Point 	Σημείο 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Το σημείο μπαίνει στην άκρη του αγροτεμαχίου, στη θέση που είναι πιο κοντά σε αυτές τις συντεταγμένες.
+Check the numbers	Έλεγξε τους αριθμούς
+The line does not cut the parcel: move its points onto two different sides.	Η γραμμή δεν κόβει το αγροτεμάχιο: βάλε τα σημεία της σε δύο διαφορετικές πλευρές.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Τοποθεσία, φόντο, χρώματα
+Rain, snow, warnings, earthquakes, updates	Βροχή, χιόνι, προειδοποιήσεις, σεισμοί, ενημερώσεις
+Farmer	Αγρότης
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Ειδοποιήσεις και συμπεριφορά, η πρώτη γραμμή, ορατή όσο οι Ειδοποιήσεις είναι ενεργές: η σελίδα των πρόσφατων σεισμών γύρω. Οι Ειδοποιήσεις φέρνουν και τους σεισμούς σε ακτίνα 300 km, με έλεγχο κάθε 10 λεπτά, και τη νύχτα με σβηστή οθόνη· αναθεωρημένο μέγεθος ενημερώνει την ειδοποίηση.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Το Αγρότης στο ⚙︎ › Σύστημα και υποστήριξη την ενεργοποιεί ή την απενεργοποιεί (γεμάτο όσο είναι ενεργή)· το κουμπί με το φύλλο δίπλα στα κουμπιά την απενεργοποιεί. Κάθε ώρα είναι ένα φαρδύ πλαίσιο με τον καιρό και τη βροχή της. Η επιλογή άλλης τοποθεσίας κρατά τη λειτουργία αγρότη.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Κράτα πατημένο το γραφικό στοιχείο › Ρυθμίσεις ή ⚙︎ › Ειδοποιήσεις και συμπεριφορά › Γραφικά στοιχεία: τοποθεσία, φόντο, χρώματα (κατά τον καιρό, του τηλεφώνου, του θέματος ή σκούρα).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Η μπάρα στο κάτω μέρος του παραθύρου: Αγρότης, Άδειες, Αρχείο, Ενημέρωση, Κοινοποίηση, Βοήθεια, Σχετικά. Τραβηγμένη πάνω δείχνει τα ονόματα κάτω από τα εικονίδια.

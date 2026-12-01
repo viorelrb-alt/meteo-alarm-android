@@ -1,16 +1,20 @@
-Obecna wersja: v.2.270 · 30.11.2026
-» Etykiety i przenoszenie w Miejscowościach, Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
+Obecna wersja: v.2.280 · 01.12.2026
+» Strona Działki z uprawami na poddziałkach, wpisami i zbiorem; mapy wszędzie takie same; prostsze menu Ustawienia; etykiety i przenoszenie w Miejscowościach, Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
+@parcel DZIAŁKI
+- Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
+- Strona działki: obecna uprawa na poddziałkach, Nawadnianie, Pomiar, Zabieg, Notatka i cała historia.
+- Podział na maksymalnie 4 poddziałki, kolorowane według uprawy; „Zebrane?”, gdy uprawa dojrzała.
 @help POMOC
 - Jedna sekcja naraz, z wyszukiwaniem; wynik pojawia się na środku ekranu.
 @map MAPA POGODY
 - Mapy Działki, wyszukiwanie i trzęsienie ziemi: punkt GPS, ⌖ i warstwy ≡; ▶ na mapie Działek.
 - Niebieska kropka to twój telefon; przycisk ⌖ wyśrodkowuje mapę na tobie.
 - Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
+- Kolumna warstw, legenda i ▶ jak na mapie Działki; ▶ odtwarza godziny wokół chwili naciśnięcia.
 @city MIEJSCOWOŚCI
 - Długie naciśnięcie: zaznacz, przenieś znakiem przenoszenia, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń.
 @bell POWIADOMIENIA
 - Poranne podsumowanie (6–10): maks./min., najlepsze godziny na zewnątrz, biometeo.
-- ⚙︎ › Powiadomienia › Uprawnienia otwiera stronę uprawnień.
 @update AKTUALIZACJE
 - Tryb aktualizacji ▾: Z Pobranych lub Z aplikacji (z ostrzeżeniem Play Protect).
 - Po nowym pobraniu stary APK trafia do kosza.
@@ -21,6 +25,8 @@ Obecna wersja: v.2.270 · 30.11.2026
 - Dotknięcie: aplikacja, odświeżenie lub kompas.
 @check ZANIM ZACZNIESZ
 - Wszystkie uprawnienia na jednej stronie.
+@gear USTAWIENIA
+- Bez Funkcji zaawansowanych: Rolnik i Uprawnienia w System i pomoc; Trzęsienia ziemi i Widżety w Alerty i zachowanie.
 = Ulepszenia wyglądu i poprawki zgłoszonych błędów.
 
 Wersja 2 (v.2.000 – v.2.241)

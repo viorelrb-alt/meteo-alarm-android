@@ -1,16 +1,20 @@
-Versiunea curentă: v.2.270 · 30.11.2026
-» Etichete și mutare în Localități, Mod actualizare la alegere, GPS și straturi pe toate hărțile, Ajutor cu căutare; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+Versiunea curentă: v.2.280 · 01.12.2026
+» Pagina Parcele cu culturi pe subparcele, înregistrări și recoltă; hărți la fel peste tot; meniul Setări simplificat; etichete și mutare în Localități, Mod actualizare la alegere, GPS și straturi pe toate hărțile, Ajutor cu căutare; poziția ta GPS pe hartă, rezumat de dimineață, actualizări verificate și widget-uri cu decor după vreme.
+@parcel PARCELE
+- Pagina Parcele ca Localități: +, hartă, coș, mutare și ⇄ Export / Import.
+- Pagina parcelei: cultura actuală pe subparcele, Irigare, Măsurătoare, Tratament, Notă și tot istoricul.
+- Împărțire în până la 4 subparcele, colorate după cultură; „Ai recoltat?” când cultura e coaptă.
 @help AJUTOR
 - O secțiune odată, cu căutare; rezultatul apare în mijlocul ecranului.
 @map HARTĂ METEO
 - Hărțile Parcele, căutare și cutremur: punctul GPS, ⌖ și straturi ≡; ▶ pe harta Parcele.
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
+- Coloana de straturi, legenda și ▶ ca pe harta Parcele; ▶ redă orele din jurul momentului apăsat.
 @city LOCALITĂȚI
 - Apăsare lungă: bifezi, muți cu semnul de mutare, Etichetă (Acasă, Fermă sau numele tău) și Șterge.
 @bell NOTIFICĂRI
 - Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.
-- ⚙︎ › Notificări › Permisiuni deschide pagina permisiunilor.
 @update ACTUALIZĂRI
 - Mod actualizare ▾: Din Descărcări sau Din aplicație (cu avertizare Play Protect).
 - După o descărcare nouă, APK-ul vechi trece în coș.
@@ -21,6 +25,8 @@ Versiunea curentă: v.2.270 · 30.11.2026
 - Atingerea: aplicația, actualizare sau busolă.
 @check ÎNAINTE SĂ ÎNCEPI
 - Toate permisiunile pe o pagină.
+@gear SETĂRI
+- Fără Funcții avansate: Fermier și Permisiuni în Sistem & Suport; Cutremure și Widget-uri în Alerte & Comportament.
 = Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 Versiunea 2 (v.2.000 – v.2.241)
