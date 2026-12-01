@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="ro.meteoalarm.android"
-    android:versionCode="202"
-    android:versionName="2.282">
+    android:versionCode="203"
+    android:versionName="2.283">
 
     <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
+    <!-- v2.283: Samsung My Files, opened by its launcher for installing an update. -->
+    <queries>
+        <package android:name="com.sec.android.app.myfiles" />
+        <!-- v2.283: the default browser, for downloading an update -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />

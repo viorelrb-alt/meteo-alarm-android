@@ -1,4 +1,4 @@
-Pašreizējā versija: v.2.282 · 01.12.2026
+Pašreizējā versija: v.2.283 · 01.12.2026
 » Lapa Lauki ar kultūrām pa apakšlaukiem, ierakstiem un ražu; vienādas kartes visur; vienkāršāka izvēlne Iestatījumi; etiķetes un pārvietošana Vietās, Atjaunināšanas režīma izvēle, GPS un slāņi visās kartēs, Palīdzība ar meklēšanu; tava GPS atrašanās vieta kartē, rīta kopsavilkums, pārbaudīti atjauninājumi un logrīki ar laikapstākļu rotājumu.
 @parcel LAUKI
 - Lapa Lauki kā Vietas: +, karte, atkritne, pārvietošana un ⇄ Eksports / Imports.

@@ -1,4 +1,4 @@
-Versione attuale: v.2.282 · 01.12.2026
+Versione attuale: v.2.283 · 01.12.2026
 » Pagina Appezzamenti con colture per sottoparcella, registrazioni e raccolta; mappe uguali ovunque; menu Impostazioni semplificato; etichette e spostamento in Località, Modalità di aggiornamento a scelta, GPS e livelli su tutte le mappe, Aiuto con ricerca; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
 @parcel PARTICELLE
 - La pagina Appezzamenti come Località: +, mappa, cestino, sposta e ⇄ Esporta / Importa.

@@ -99,8 +99,8 @@ final class Updater {
 	 * time while refused. Without it nothing is checked or downloaded. THEN runs after "I agree".
 	 */
 	private void askConsent(final Runnable then) {
-		String msg = Tr.t("Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, the phone downloads it to Downloads and the app checks it. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.",
-				"Meteo Alarm nu vine din Google Play. Versiunile noi sunt publicate pe GitHub (github.com/viorelrb-alt/meteo-alarm-android). Aplicația caută o versiune nouă doar când alegi Verifică actualizări; arată ce e nou și, când apeși Descarcă, telefonul o descarcă în Descărcări, iar aplicația o verifică. O instalezi tu din fișierul descărcat.\n\nEști de acord ca aplicația să verifice actualizările pe GitHub? Fără acordul tău nu verifică nimic; îți poți da acordul mai târziu din ⚙︎ › Verifică actualizări.");
+		String msg = Tr.t("Meteo Alarm does not come from Google Play. Its new versions are published on GitHub (github.com/viorelrb-alt/meteo-alarm-android). The app looks for a new version only when you choose Check for updates; it shows what is new and, when you tap Download, opens the download in the browser. You install it yourself from the downloaded file.\n\nDo you allow the app to check GitHub for updates? Without your consent it checks nothing; you can agree later from ⚙︎ › Check for updates.",
+				"Meteo Alarm nu vine din Google Play. Versiunile noi sunt publicate pe GitHub (github.com/viorelrb-alt/meteo-alarm-android). Aplicația caută o versiune nouă doar când alegi Verifică actualizări; arată ce e nou și, când apeși Descarcă, deschide descărcarea în browser. O instalezi tu din fișierul descărcat.\n\nEști de acord ca aplicația să verifice actualizările pe GitHub? Fără acordul tău nu verifică nimic; îți poți da acordul mai târziu din ⚙︎ › Verifică actualizări.");
 		Log.i(a, "UPDATE", "informare actualizare din GitHub afișată");
 		sheet.show(Tr.t("Updates from GitHub", "Actualizări din GitHub"), msg, Tr.t("I agree", "Sunt de acord"), new Runnable() {
 			public void run() {
@@ -418,6 +418,14 @@ final class Updater {
 
 	void download(Release r) {
 		android.app.DownloadManager dm = (android.app.DownloadManager) a.getSystemService(Context.DOWNLOAD_SERVICE);
+		// v2.283 (Viorel 01.12): the phone's default browser downloads it; at the end its "Open" brings the
+		// install window (the browser may install, Meteo Alarm may not). The .direct version keeps the
+		// download manager and starts the install itself.
+		if (!canDirect(a)) {
+			Log.i(a, "UPDATE", "descărcare prin browserul implicit");
+			browse(r);
+			return;
+		}
 		if (dm == null || r.apkUrl.length() == 0 || !r.apkUrl.startsWith("https://")) {
 			Log.i(a, "UPDATE", "fără manager de descărcări sau link direct: browserul");
 			browse(r);
@@ -565,6 +573,8 @@ final class Updater {
 		final boolean dir = canDirect(a);
 		final String msg = Tr.t("Downloaded and checked: it is this app, newer and signed by the same author.", "Descărcată și verificată: e această aplicație, mai nouă și semnată de același autor.") + "\n\n"
 				+ (dir ? Tr.t("Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.", "Apasă Instalează: aplicația pornește instalarea; confirm-o. Prima dată, telefonul îți cere să permiți instalarea din Meteo Alarm.")
+						: myFiles(a) != null ? Tr.t("Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Installation files) and confirm. The first time, the phone asks you to allow installs from My Files.",
+								"Apasă Instalează: se deschide Fișierele mele; atinge fișierul Meteo Alarm din Fișiere recente (sau Fișiere de instalare) și confirmă. Prima dată, telefonul îți cere să permiți instalarea din Fișierele mele.")
 						: Tr.t("Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.", "Apasă Instalează: se deschid Descărcările; atinge fișierul și confirmă. Prima dată, telefonul îți cere să permiți instalarea din acea aplicație."))
 				+ (direct(a) && !declared(a) ? "\n\n" + Tr.t("This is the version that installs from the app: Play Protect reports it as harmful; tap Install anyway.", "Aceasta e versiunea care se instalează din aplicație: Play Protect o raportează ca dăunătoare; apasă Instalează oricum.") : "")
 				+ (autoBlockerPhone() ? "\n\n" + autoBlocker() : "");
@@ -723,14 +733,22 @@ final class Updater {
 		}
 	}
 
+	/** v2.283: Samsung's My Files, by its launcher; null when the phone has none. */
+	static Intent myFiles(Activity a) {
+		if (!"samsung".equalsIgnoreCase(android.os.Build.MANUFACTURER)) return null;
+		try {
+			return a.getPackageManager().getLaunchIntentForPackage("com.sec.android.app.myfiles");
+		} catch (Exception e) {
+			return null;
+		}
+	}
+
 	/** v2.240: the phone's Downloads (the user installs the file from there). */
 	private void openDownloads() {
-		// v2.282 (Viorel 01.12): on Samsung, My Files straight in Download (no "choose the Files app" step).
-		if ("samsung".equalsIgnoreCase(android.os.Build.MANUFACTURER) && android.os.Build.VERSION.SDK_INT >= 29) {
-			Intent mf = new Intent("samsung.myfiles.intent.action.LAUNCH_MY_FILES");
-			mf.putExtra("samsung.myfiles.intent.extra.START_PATH", android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS).getPath());
-			if (open(a, mf, "Fișierele mele (Download)")) return;
-		}
+		// v2.283 (Viorel 01.12, A54): My Files opened by its own launcher (the LAUNCH_MY_FILES action showed
+		// its About page); its home lists the new APK under Recent files and Installation files.
+		Intent mf = myFiles(a);
+		if (mf != null && open(a, mf, "Fișierele mele")) return;
 		Intent i = new Intent(android.app.DownloadManager.ACTION_VIEW_DOWNLOADS);
 		if (!open(a, i, "Descărcări")) open(a, new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("content://com.android.externalstorage.documents/root/primary")), "fișiere");
 	}
@@ -745,6 +763,18 @@ final class Updater {
 		String url = r.apkUrl.length() > 0 ? r.apkUrl : r.page.length() > 0 ? r.page : "https://github.com/" + Release.REPO + "/releases/latest";
 		Intent i = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url));
 		i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+		// v2.283: straight to the default browser (not the GitHub app or a chooser).
+		try {
+			android.content.pm.ResolveInfo ri = a.getPackageManager().resolveActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://example.com/")), android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
+			String pk = ri != null && ri.activityInfo != null ? ri.activityInfo.packageName : null;
+			if (pk != null && !pk.equals("android") && !pk.contains("resolver")) {
+				i.setPackage(pk);
+				if (i.resolveActivity(a.getPackageManager()) == null) i.setPackage(null);
+				else Log.i(a, "UPDATE", "browserul implicit: " + pk);
+			}
+		} catch (Exception e) {
+			i.setPackage(null);
+		}
 		try {
 			a.startActivity(i);
 			tried(r);

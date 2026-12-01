@@ -1,4 +1,4 @@
-Verżjoni attwali: v.2.282 · 01.12.2026
+Verżjoni attwali: v.2.283 · 01.12.2026
 » Paġna Għelieqi b'għelejjel għal kull sub-għalqa, reġistrazzjonijiet u ħsad; mapep l-istess kullimkien; menu tas-Settings aktar sempliċi; tikketti u ċaqliq fil-Lokalitajiet, Għażla tal-mod tal-aġġornament, GPS u saffi fuq il-mapep kollha, Għajnuna b'tfittxija; il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
 @parcel GĦELIEQI
 - Il-paġna Għelieqi bħal Lokalitajiet: +, mappa, barmil, ċaqliq u ⇄ Esporta / Importa.

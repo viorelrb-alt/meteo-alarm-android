@@ -1,4 +1,4 @@
-Leagan reatha: v.2.282 · 01.12.2026
+Leagan reatha: v.2.283 · 01.12.2026
 » Leathanach na bPáirceanna le barra in aghaidh na fophháirce, taifid agus fómhar; na léarscáileanna céanna i ngach áit; roghchlár Socruithe níos simplí; lipéid agus bogadh i mBailte, Rogha an mhóid nuashonraithe, GPS agus sraitheanna ar gach léarscáil, Cabhair le cuardach; do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
 @parcel CEAPACHA
 - Leathanach na bPáirceanna mar Bailte: +, léarscáil, bosca bruscair, bogadh agus ⇄ Easpórtáil / Iompórtáil.

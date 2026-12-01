@@ -1,4 +1,4 @@
-Nuvarande version: v.2.282 · 01.12.2026
+Nuvarande version: v.2.283 · 01.12.2026
 » Sidan Skiften med grödor per delskifte, registreringar och skörd; samma kartor överallt; enklare menyn Inställningar; etiketter och flytt i Orter, Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
 @parcel SKIFTEN
 - Sidan Skiften som Orter: +, karta, papperskorg, flytta och ⇄ Export / Import.
