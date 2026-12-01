@@ -1983,3 +1983,212 @@ unavailable	mhux disponibbli
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Il-buttuni juru isimhom għal 3 sekondi, imbagħad l-ikoni biss; ‹ jitwihom, › jerġa' juri l-ismijiet.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Il-leġġenda u s-sigħat huma f'ringiela waħda fil-qiegħ tal-mappa, wiesgħa fil-pajsaġġ daqs fir-ritratt.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Tiftaħ il-lista tal-lokalitajiet; kull waħda għandha l-iskrin ewlieni tagħha, fl-ordni tal-lista (l-ewwel waħda: widgets u avviżi). Lenti: il-mappa bit-tfittxija (l-ewwel pajjiżek), Dettalji u Żid. Għafsa twila fuq lokalità jew is-sinjal taċ-ċaqliq fuq jiftaħ l-editjar: timmarka lokalitajiet, tkaxkar is-sinjal taċ-ċaqliq ta' karta 'l fuq jew 'l isfel, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar (qatt l-aħħar lokalità).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Għalla attwali
+ subparcels	 sub-għelieqi
+Record	Irreġistra
+Irrigation	Irrigazzjoni
+Measurement	Kejl
+Treatment	Trattament
+Note	Nota
+Last records	L-aħħar reġistrazzjonijiet
+All the history ›	L-istorja kollha ›
+no crop yet	għad m'hemmx għalla
+variety 	varjetà 
+day 	jum 
+to be sown 	biex tinżera' 
+not sown yet	għadha ma nżergħetx
+sown in 	miżrugħa f' 
+choose it with the pencil (Edit)	agħżilha bil-lapes (Editja)
+Phase: 	Fażi: 
+before emergence	qabel ma tinbet
+seen in the field	tidher fl-għalqa
+harvest ~	ħsad ~
+Tap for the phase	Agħfas għall-fażi
+Have you harvested the 	Ħsadt: 
+Ripening estimated from 	Il-misjar stmat minn 
+Not yet	Mhux għadu
+Later	Aktar tard
+Where	Fejn
+Whole parcel	L-għalqa kollha
+change	ibdel
+Time	Ħin
+Saved in the parcel's history	Issejvjat fl-istorja tal-għalqa
+Delete this record	Ħassar din ir-reġistrazzjoni
+Deleted; it can be brought back from the history's bin.	Imħassra; tista' terġa' ġġibha mill-barmil tal-istorja.
+Note (optional)	Nota (mhux obbligatorja)
+drip, 6 hours	qatra qatra, 6 sigħat
+The same as last time	L-istess bħall-aħħar darba
+whole parcel	l-għalqa kollha
+1 mm on 1 ha = 10 m³ of water.	1 mm fuq 1 ha = 10 m³ ilma.
+Write the amount	Ikteb il-kwantità
+m³ needs the parcel's area; write mm	Il-m³ jeħtieġu l-erja tal-għalqa; ikteb mm
+Rain (gauge), mm	Xita (miżura), mm
+Soil moisture, %	Umdità tal-ħamrija, %
+Low temp., °C	Temp. min., °C
+High temp., °C	Temp. mass., °C
+You saw	Rajt
+Hail	Silġ
+Glaze ice	Silġ fuq it-triq
+Pooling	Ilma miġbur
+The estimate for today: rain 	L-istima għal-lum: xita 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Imla biss dak li kejjilt. Il-valuri tiegħek jieħdu post l-istima ta' dak il-jum fl-istatistika u jidhru bħala "imkejjel".
+Fill in at least one value	Imla mill-inqas valur wieħed
+Product	Prodott
+e.g. Fungicide X	eż. Fungiċida X
+Used before:	Użati qabel:
+Fungicide	Fungiċida
+Insecticide	Insettiċida
+Herbicide	Erbiċida
+Foliar	Fuq il-weraq
+Dose (optional)	Doża (mhux obbligatorja)
+Write the product	Ikteb il-prodott
+No hourly weather kept for that time.	M'hemmx temp kull siegħa salvat għal dak il-ħin.
+At 	Fil-ħin 
+no rain in 12 h	ebda xita fi 12-il siegħa
+rain in 12 h: 	xita fi 12-il siegħa: 
+good for spraying	tajjeb għall-irxix
+only with care	biss b'attenzjoni
+not good for spraying	mhux tajjeb għall-irxix
+what you saw or did	x'rajt jew x'għamilt
+Write the note	Ikteb in-nota
+Phase · 	Fażi · 
+Estimated: 	Stmata: 
+Have you seen another phase?	Rajt fażi oħra?
+Date seen	Data meta dehret
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Il-fażi li rajt tidher b'tikka blu u tidħol fl-istorja; l-istimi li jmiss jibdew minnha.
+Harvest date	Data tal-ħsad
+Yield (optional), t/ha	Rendiment (mhux obbligatorju), t/ha
+Total	Total
+moisture 14%	umdità 14%
+ The other subparcels keep their crops.	 Is-sub-għelieqi l-oħra jżommu l-għelejjel tagħhom.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Wara li ssalva, l-għalla tidħol fl-istorja tal-għalqa u l-għalqa tistrieħ sal-għalla li jmiss.
+estimated 	stmat 
+hoarfrost	ġlata bajda
+hail	silġ
+glaze ice	silġ fuq it-triq
+pooling	ilma miġbur
+Measured	Imkejjel
+Phase seen	Fażi li dehret
+Sown	Miżrugħa
+Crop chosen	Għalla magħżula
+Harvested	Maħsuda
+Parcel split	Għalqa maqsuma
+Parcel joined back	Għalqa magħquda mill-ġdid
+History started	Storja bdiet
+from the parcel's earlier data	mid-dejta ta' qabel tal-għalqa
+History · 	Storja · 
+Nothing recorded yet.	Għad m'hemm xejn irreġistrat.
+Deleted · tap to bring back	Imħassra · agħfas biex terġa' ġġibhom
+A tap on a record changes its date or values, or deletes it.	Tagħfisa fuq reġistrazzjoni tibdel id-data jew il-valuri tagħha, jew tħassarha.
+Loading the hours…	Qed jitgħabbew is-sigħat…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Kolonna fuq ix-xellug, bħal fuq il-mappa Għelieqi: magħluqa turi l-veduta (Mappa jew Satellita), is-saff mixgħul (b'ċirku) u ⌄; tagħfisa tiftaħha. Sħab, Temperaturi u Xita (Silġ meta tagħmel is-silġ), wieħed kull darba; tagħfisa fuq dak mixgħul titfih. Ix-Xita hija griża meta ma tagħmilx xita fil-qrib la issa u lanqas fis-sagħtejn li ġejjin.
+A choice, ⌃ or 5 seconds without a touch fold it.	Għażla, ⌃ jew 5 sekondi mingħajr mess jagħlquha.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Il-leġenda u s-sigħat qegħdin f'ringiela waħda fil-qiegħ tal-mappa, bl-istess kantunieri ttundjati bħall-kaxxi l-oħra. Jibqgħu magħluqa f'linja rqiqa; tagħfisa tiftaħhom għal ftit sekondi.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, bil-kulur tat-tema, jiftaħ iż-żewġ kaxxi u jdoqq is-sigħat waħda wara l-oħra: 6 qabel u 6 wara l-mument li tagħfsu (is-sigħat qodma jitniżżlu mill-ġdid l-ewwel). Wara dawra waħda jingħalqu. L-istess fuq kull mappa.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Il-mapep Għelieqi, tfittxija u terremoti juru wkoll it-tikka blu tiegħek; ⌖ iċċentra l-mappa fuqek, ≡ jagħżel Mappa jew Satellita u saff tat-temp. B'saff mixgħul, il-leġenda u ▶ jaħdmu bħal fuq il-mappa tat-temp.
+Parcels page	Paġna Għelieqi
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Għelieqi tiftaħ il-lista tal-għelieqi, bħal Lokalitajiet. Kull karta: isem, erja, sub-għelieqi, il-kuluri tal-għelejjel, temperatura, verdett tal-irxix u twissija.
+＋ adds a parcel on the map.	＋ iżżid għalqa fuq il-mappa.
+The map shows all the parcels (see Parcels below).	Il-mappa turi l-għelieqi kollha (ara Għelieqi hawn taħt).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Il-barmil iżomm l-għelieqi mħassra għal 15-il jum; it-tikka ħamra tgħoddhom.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Is-sinjal taċ-ċaqliq jew tagħfisa twila fuq karta tiftaħ l-editjar: immarka għelieqi, kaxkar karta 'l fuq jew 'l isfel, Editja u Ħassar isfel.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Esporta / Importa: tgħaddi l-lokalitajiet, l-għelieqi bl-istorja tal-għelejjel tagħhom u s-settings għal telefon ieħor permezz ta' fajl.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Tagħfisa fuq karta tiftaħ il-paġna tal-għalqa; "Ħsadt? ›" tistaqsi dwar il-ħsad.
+Parcel page: crops	Paġna tal-għalqa: għelejjel
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	GĦALLA ATTWALI: karta għal kull sub-għalqa bil-fażi, il-linja tal-istaġun u l-ħsad stmat.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Tagħfisa fuq karta tal-għalla turi l-fażijiet; fażi li rajt tieħu post l-istima (tikka blu).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Irrigazzjoni: mm jew m³, fejn, u "l-istess bħall-aħħar darba"; tidħol fil-bilanċ tal-ilma.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Kejl: xita, umdità jew temperatura tal-ħamrija mkejla minnek; jieħu post l-istimi ta' dak il-jum.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Trattament: il-prodott (mil-lista tiegħek), it-tip u d-doża; il-kontroll jgħid jekk it-temp iħallix.
+Note: any text, with its date.	Nota: kwalunkwe test, bid-data.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Taħthom l-aħħar reġistrazzjonijiet; L-istorja kollha turihom skont is-sena, teditjahom u ġġib lura dawk imħassra.
+Split into subparcels	Qsim f'sub-għelieqi
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Lapes › QSIM: sa 4 sub-għelieqi (eż. 4A–4D), kull waħda bl-għalla, il-varjetà, id-data taż-żriegħ u l-ħsad stmat tagħha.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Fuq il-veduta satellitari kaxkar iż-żewġ punti ta' linja mat-tarf; Fit-tul / Fil-wisa' iddawwarha, ± It-tieni linja żżid biċċa tielet u raba'; ✎ jikteb il-punti.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Kull biċċa tieħu l-kulur tat-tip tal-għalla tagħha (ċereali deheb, għelejjel tal-ringiela aħdar, ħxejjex oranġjo, frott u dwieli vjola, għalf turkważ).
+The shares can be corrected by hand; the declared area is shared out by them.	L-ishma jistgħu jiġu kkoreġuti bl-idejn; l-erja ddikjarata tinqasam skonthom.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Lest, imbagħad Issejvja fil-paġna tal-editjar; Għaqqad mill-ġdid terġa' tagħmel għalqa waħda. L-istatistika tidher skont is-sub-għalqa.
+Did you harvest?	Ħsadt?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Meta l-għalla suppost tkun misjura (gradi-jiem miż-żriegħ jew id-data li tajt), il-paġna tal-għalqa u notifika jistaqsu darba; Mhux għadu jerġa' jistaqsi wara 7 ijiem. Iva tirreġistra l-ħsad u s-sub-għalqa tkun lesta għal għalla ġdida.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Il-buttuna tal-mappa fil-paġna Għelieqi: il-mappa bil-karti tal-għelieqi (wieqfa ringiela isfel, mimduda kolonna fuq il-lemin). Miżmuma biss f'dan it-telefon.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Il-bar fil-qiegħ tat-tieqa: Widgets, Permessi, Ġurnal, Aġġornament, Aqsam, Għajnuna, Dwar. Miġbud 'il fuq juri l-ismijiet taħt l-ikoni.
+Location, Notifications and Run in the background on one page, each with Allow.	Post, Notifiki u Ħdim fl-isfond f'paġna waħda, kull wieħed b'Ippermetti.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Fil-paġna Għelieqi, il-buttuna ⇄ fuq: tgħaddi l-lokalitajiet, il-favoriti, l-għelieqi (bl-istorja tal-għelejjel tagħhom) u s-settings tiegħek għal apparat ieħor permezz ta' fajl.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Tista' tesporta s-settings tal-app (lokalitajiet, favoriti, għelieqi u preferenzi, dak kollu li rranġajt fuq apparat wieħed) u timportahom faċilment fuq apparat Android ieħor jew meta tibdel it-telefon: ⚙︎ › Għelieqi › ⇄ Esporta / Importa.
+Area from the corners	Erja mill-kantunieri
+Declared area	Erja ddikjarata
+ha, optional	ha, mhux obbligatorja
+Declared area, hectares	Erja ddikjarata, ettari
+The statistics use the declared area when there is one.	L-istatistika tuża l-erja ddikjarata meta jkun hemm waħda.
+Split	Qsim
+Not split	Mhux maqsuma
+one crop on the whole parcel	għalla waħda fuq l-għalqa kollha
+Put the parcel's corners on the map first.	L-ewwel poġġi l-kantunieri tal-għalqa fuq il-mappa.
+Join back	Għaqqad mill-ġdid
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Bidla fl-għalla jew fid-data taż-żriegħ tinkiteb fl-istorja tal-għalqa; il-fatti ta' qabel jibqgħu hemm.
+Crop · 	Għalla · 
+Variety / hybrid	Varjetà / ibridu
+optional	mhux obbligatorju
+Harvest (set by you)	Ħsad (issettjat minnek)
+Estimated harvest (from degree-days)	Ħsad stmat (mill-gradi-jiem)
+Auto	Awto
+Join the parcel back?	Terġa' tgħaqqad l-għalqa?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Il-linji tal-qsim jitneħħew; l-għalqa żżomm l-għalla tal-ewwel sub-għalqa. L-istorja żżomm il-fatti ta' kull sub-għalqa.
+Join	Għaqqad
+the crop should be ripe. Record the harvest on the parcel's page.	l-għalla suppost hija misjura. Irreġistra l-ħsad fil-paġna tal-għalqa.
+Show the legend	Uri l-leġenda
+Select parcels	Agħżel għelieqi
+1 selected	1 magħżula
+The parcels on the map	L-għelieqi fuq il-mappa
+Bin: deleted parcels, restore	Barmil: għelieqi mħassra, irrestawra
+Edit the parcels: move, edit, delete	Editja l-għelieqi: ċaqlaq, editja, ħassar
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Għad m'hemmx għelieqi. Żid l-ewwel waħda: posta fuq il-mappa, il-kantunieri, imbagħad l-għalla.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Agħfas għalqa biex timmarkaha. Żomm is-sinjal taċ-ċaqliq fuq il-lemin u kaxkar 'il fuq jew 'l isfel: l-ordni tal-lista hija l-ordni tal-iskrins tal-għelieqi.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Agħfas għalqa biex tiftaħha; żommha biex iċċaqlaq, teditja jew tħassar għelieqi.
+Tick one parcel to edit it.	Immarka għalqa waħda biex teditjaha.
+Tick the parcels to delete.	Immarka l-għelieqi li trid tħassar.
+no crop	ebda għalla
+Good 	Tajjeb 
+wind	riħ
+frost	ġlata
+cold	kesħa
+heat	sħana
+No spraying: 	Tirrixxjax: 
+No spraying	Tirrixxjax
+Have you harvested?	Ħsadt?
+Have you harvested? ›	Ħsadt? ›
++ irrigation 	+ irrigazzjoni 
+Moved to the bin: 	Imċaqalqa fil-barmil: 
+Back without changes	Lura mingħajr bidliet
+Split 	Aqsam: 
+Split points	Punti tal-qsim
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Kaxkar punt mat-tarf jew ikteb il-koordinati tiegħu (✎). Il-kuluri jsegwu t-tip tal-għalla ta' kull sub-għalqa.
+Shares	Ishma
+Length + width	Tul + wisa'
+Along the length	Fit-tul
+Across	Fil-wisa'
+Second line	It-tieni linja
+winter cereals	ċereali tax-xitwa
+row crops	għelejjel tal-ringiela
+vegetables	ħxejjex
+orchard / vine	ġnien tal-frott / dwieli
+forage	għalf
+Type the coordinates of point 	Ikteb il-koordinati tal-punt 
+Correct the share	Ikkoreġi s-sehem
+Share of 	Sehem ta' 
+Share of the parcel (%)	Sehem tal-għalqa (%)
+empty: from the lines	vojt: mil-linji
+Leave it empty to work it out from the lines.	Ħallih vojt biex jinħadem mil-linji.
+Point 	Punt 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Il-punt jitpoġġa fuq it-tarf tal-għalqa, fil-post l-eqreb lejn dawn il-koordinati.
+Check the numbers	Iċċekkja n-numri
+The line does not cut the parcel: move its points onto two different sides.	Il-linja ma taqsamx l-għalqa: poġġi l-punti tagħha fuq żewġ naħat differenti.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Lokalità, sfond, kuluri
+Rain, snow, warnings, earthquakes, updates	Xita, silġ, twissijiet, terremoti, aġġornamenti
+Farmer	Bidwi
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Twissijiet u mġiba, l-ewwel ringiela, tidher sakemm in-Notifiki huma mixgħula: il-paġna tat-terremoti riċenti fil-qrib. In-Notifiki jgħarrfu wkoll it-terremoti sa 300 km, iċċekkjati kull 10 minuti, anki bil-lejl bl-iskrin mitfi; manjitudni riveduta taġġorna n-notifika.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Bidwi f'⚙︎ › Sistema u appoġġ jixgħelha jew jitfiha (mimli meta tkun mixgħula); il-buttuna tal-werqa ħdejn il-buttuni titfiha. Kull siegħa hija kaxxa wiesgħa bit-temp u x-xita tagħha. L-għażla ta' lokalità oħra żżomm il-modalità tal-bidwi.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Żomm il-widget › Settings, jew ⚙︎ › Twissijiet u mġiba › Widgets: lokalità, sfond, kuluri (skont it-temp, tat-telefon, tat-tema tal-app jew skuri).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Il-bar fil-qiegħ tat-tieqa: Bidwi, Permessi, Ġurnal, Aġġornament, Aqsam, Għajnuna, Dwar. Miġbud 'il fuq juri l-ismijiet taħt l-ikoni.

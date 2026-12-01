@@ -1,16 +1,20 @@
-Nuværende version: v.2.270 · 30.11.2026
-» Etiketter og flytning i Byer, Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+Nuværende version: v.2.280 · 01.12.2026
+» Siden Marker med afgrøder pr. delmark, registreringer og høst; ens kort overalt; enklere menu Indstillinger; etiketter og flytning i Byer, Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+@parcel MARKER
+- Siden Marker som Byer: +, kort, papirkurv, flyt og ⇄ Eksport / Import.
+- Markens side: nuværende afgrøde pr. delmark, Vanding, Måling, Behandling, Note og hele historikken.
+- Opdeling i op til 4 delmarker, farvet efter afgrøde; "Høstet?" når afgrøden er moden.
 @help HJÆLP
 - Én sektion ad gangen, med søgning; fundet vises midt på skærmen.
 @map VEJRKORT
 - Kortene Marker, søgning og jordskælv: GPS-prikken, ⌖ og lag ≡; ▶ på Marker-kortet.
 - Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.
 - Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
+- Lagkolonne, signatur og ▶ som på kortet Marker; ▶ afspiller timerne omkring det øjeblik, du trykker.
 @city BYER
 - Langt tryk: markér, flyt med flyttetegnet, Etiket (Hjem, Gård eller dit eget navn) og Slet.
 @bell NOTIFIKATIONER
 - Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
-- ⚙︎ › Notifikationer › Tilladelser åbner siden med tilladelser.
 @update OPDATERINGER
 - Opdateringstilstand ▾: Fra Overførsler eller Fra appen (med advarsel fra Play Protect).
 - Efter en ny overførsel ryger den gamle APK i papirkurven.
@@ -21,6 +25,8 @@ Nuværende version: v.2.270 · 30.11.2026
 - Tryk: appen, opdatering eller kompas.
 @check FØR DU STARTER
 - Alle tilladelser på én side.
+@gear INDSTILLINGER
+- Ingen Avancerede funktioner: Landmand og Tilladelser i System og support; Jordskælv og Widgets i Advarsler og adfærd.
 = Visningssprog: i ⚙︎ engelsk og landets sprog; Andre sprog: landets øvrige sprog, de store EU-sprog, rumænsk og telefonens (i USA kun engelsk og spansk).
 
 Version 2 (v.2.000 – v.2.241)

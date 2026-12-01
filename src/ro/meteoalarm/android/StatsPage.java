@@ -57,6 +57,9 @@ final class StatsPage {
 
 		/** v2.020: a touch on the room above the Statistics, for the main screen under it. */
 		void forward(MotionEvent e, View from);
+
+		/** v2.280 (Viorel 01.12): the current crop's block of parcel P (its subparcels, the records), null: none. */
+		View crops(Parcels.Parcel p, FrameLayout root);
 	}
 
 	private final Activity a;
@@ -72,6 +75,10 @@ final class StatsPage {
 
 	// The data of the page being shown.
 	Parcels.Parcel p;
+	/** v2.280: the parcel itself (P may be one of its subparcels), its crops, the subparcel shown (-1: the whole parcel). */
+	Parcels.Parcel whole;
+	ro.meteoalarm.android.core.Crops.State cst;
+	int sub = -1;
 	Farm.Data d;
 	Agro.Days days;
 	Agro.Crop crop;
@@ -113,7 +120,13 @@ final class StatsPage {
 		if (this.p == null || this.p.id != p.id) {
 			sel = -1;
 			chartPick = -1;
+			sub = -1;
 		}
+		// v2.280 (Viorel 01.12): the statistics of the whole parcel or of one subparcel.
+		whole = p;
+		cst = CropStore.state(a, p);
+		if (!cst.split() || sub >= cst.subs.size()) sub = -1;
+		if (sub >= 0) p = CropStore.asParcel(p, cst, sub);
 		this.p = p;
 		this.d = d;
 		crop = p.crop();
@@ -128,6 +141,9 @@ final class StatsPage {
 			// a broken answer: the forecast's days only
 		}
 		if (d != null) for (int k = 0; k < d.dDate.length; k++) days.put(d.dDate[k], d.dMax[k], d.dMin[k], d.dRain[k]);
+		// v2.280: the parcel's daily weather kept from the sowing on; the farmer's measurements replace the estimates.
+		if (season != null) CropStore.keepDays(a, whole, days);
+		CropStore.measured(a, whole.id, days);
 		seasonStart = Parcels.seasonStart(p, today);
 		seasonMissing = season == null && seasonStart.length() > 0;
 	}
@@ -381,6 +397,7 @@ final class StatsPage {
 		top.setBackground(Glass.panelBg(dark, 0, dp));
 		top.addView(header());
 		top.addView(picker(), wide(10));
+		if (cst != null && cst.split()) top.addView(subChips(), wide(8));
 		top.addView(tabs(), wide(10));
 
 		LinearLayout body = col();
@@ -390,11 +407,13 @@ final class StatsPage {
 					"Încă nu sunt date pentru această parcelă. Deschide-o o dată cu internet: aplicația descarcă datele de la Open-Meteo."), 15, false, ink));
 		} else {
 			body.addView(actionCard());
+			if (tab == 0) cropBlock(body, root);
 			if (tab == 0) operational(body);
 			else if (tab == 1) water(body);
 			else if (tab == 2) season(body);
 			else risks(body);
 		}
+		if (d == null) cropBlock(body, root);
 		TextView src = tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
 				+ (status != null ? status : ""), 11.5f, false, dim);
 		body.addView(src, wide(16));
@@ -447,6 +466,7 @@ final class StatsPage {
 			all.addView(room, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, spacer));
 		}
 		all.addView(header());
+		if (cst != null && cst.split()) all.addView(subChips(), wide(10));
 		all.addView(tabs(), wide(12));
 		LinearLayout body = col();
 		body.setPadding(0, px(12), 0, px(18));
@@ -455,11 +475,13 @@ final class StatsPage {
 					"Încă nu sunt date pentru această parcelă. Deschide-o o dată cu internet: aplicația descarcă datele de la Open-Meteo."), 15, false, ink));
 		} else {
 			body.addView(actionCard());
+			if (tab == 0) cropBlock(body, root);
 			if (tab == 0) operational(body);
 			else if (tab == 1) water(body);
 			else if (tab == 2) season(body);
 			else risks(body);
 		}
+		if (d == null) cropBlock(body, root);
 		body.addView(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
 				+ (status != null ? status : ""), 11.5f, false, dim), wide(16));
 		all.addView(body);
@@ -607,6 +629,48 @@ final class StatsPage {
 		Dlg.show(b);
 	}
 
+	/** v2.280 (Viorel 01.12): the current crop's block (CULTURA ACTUALĂ, ÎNREGISTREAZĂ, the last records). */
+	private void cropBlock(LinearLayout body, FrameLayout root) {
+		View v = host.crops(whole, root);
+		if (v != null) body.addView(v, wide(4));
+	}
+
+	/** v2.280: the whole parcel or one subparcel, for the statistics. */
+	private View subChips() {
+		String[] l = new String[cst.subs.size() + 1];
+		l[0] = Tr.t("Whole parcel", "Toată parcela");
+		for (int k = 0; k < cst.subs.size(); k++) {
+			ro.meteoalarm.android.core.Crops.Sub u = cst.subs.get(k);
+			Agro.Crop c = u.crop();
+			l[k + 1] = ro.meteoalarm.android.core.Crops.code(whole.name, u.code, true) + (c != null ? " " + c.name() : "");
+		}
+		android.widget.HorizontalScrollView hs = new android.widget.HorizontalScrollView(a);
+		hs.setHorizontalScrollBarEnabled(false);
+		LinearLayout r = row();
+		for (int k = 0; k < l.length; k++) {
+			final int i = k - 1;
+			boolean on = i == sub;
+			FitText t = tv(l[k], 14, on, on ? Theme.onPastel(dark) : ink);
+			t.setGravity(Gravity.CENTER);
+			t.setPadding(px(14), px(10), px(14), px(10));
+			t.setMinHeight(px(44));
+			t.setBackground(Glass.pill(on ? Theme.pastel(dark) : Glass.disc(dark), on ? 0 : Glass.edge(dark), px(22), dp));
+			t.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					if (sub == i) return;
+					sub = i;
+					Log.i(a, "FERMIER", "statistici: " + (i < 0 ? "toată parcela" : "subparcela " + cst.subs.get(i).code));
+					host.redraw();
+				}
+			});
+			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			lp.rightMargin = px(8);
+			r.addView(t, lp);
+		}
+		hs.addView(r);
+		return hs;
+	}
+
 	/** The parcel's name with its crop, the sowing date and the area. */
 	private View picker() {
 		LinearLayout r = row();
@@ -614,13 +678,13 @@ final class StatsPage {
 		r.setPadding(px(10), px(9), px(12), px(9));
 		r.addView(sprout(accent), new LinearLayout.LayoutParams(px(34), px(34)));
 		LinearLayout t = col();
-		FitText n = tv(p.name + (crop != null ? " · " + crop.name() : ""), 17, true, ink);
+		FitText n = tv((p.subCode.length() > 0 ? p.subCode : p.name) + (crop != null ? " · " + crop.name() : ""), 17, true, ink);
 		n.one(0.6f);
 		t.addView(n);
 		StringBuilder s = new StringBuilder();
 		if (p.sow.length() == 10) s.append(Tr.t("sown ", "semănat ")).append(dayMonth(p.sow)).append(" · ").append(Agro.between(p.sow, today)).append(Tr.t(" days", " zile"));
 		else s.append(Tr.t("no crop or sowing date yet", "fără cultură sau dată de semănat"));
-		double ha = p.hectares();
+		double ha = sub >= 0 ? CropStore.hectares(whole, cst, sub) : CropStore.hectares(whole, cst);
 		if (!Double.isNaN(ha)) s.append(" · ").append(hectares(ha));
 		FitText sub = tv(s.toString(), 13.5f, false, dim);
 		sub.one(0.6f);
@@ -1391,10 +1455,13 @@ final class StatsPage {
 		double e7 = 0;
 		if (t >= 0) for (int k = Math.max(0, t - 6); k <= t; k++) e7 += nz(Agro.et0(d, k, p.lat));
 		else e7 = Double.NaN;
-		double bal = r7 - e7;
+		// v2.280 (Viorel 01.12): the water given by irrigation counts in the balance.
+		double irr7 = CropStore.irrigated(a, whole.id, sub >= 0 ? String.valueOf(cst.subs.get(sub).code) : null, Agro.plus(today, -6));
+		double bal = r7 + irr7 - e7;
 		LinearLayout kp = new LinearLayout(a);
 		kp.setBaselineAligned(false);
-		kp.addView(kpi(Tr.t("Rain 7 days", "Ploi 7 zile"), mm(r7), Tr.t("28 days: ", "28 zile: ") + mm(r28), ink), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+		kp.addView(kpi(Tr.t("Rain 7 days", "Ploi 7 zile"), mm(r7), irr7 > 0 ? Tr.t("+ irrigation ", "+ irigare ") + mm(irr7) : Tr.t("28 days: ", "28 zile: ") + mm(r28), ink),
+				new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
 		kp.addView(kpi(Tr.t("Evaporation", "Evaporare"), "−" + mm(e7), "ET₀ " + Tr.t("7 days", "7 zile"), ink), weight(8));
 		String bw = Double.isNaN(bal) ? "" : bal > 0 ? Tr.t("surplus", "excedent") : bal < -15 ? Tr.t("deficit, irrigate", "deficit, irigă") : Tr.t("slight deficit", "deficit ușor");
 		kp.addView(kpi(Tr.t("Balance", "Bilanț"), Double.isNaN(bal) ? "–" : (bal >= 0 ? "+" : "−") + mm(Math.abs(bal)), bw, bal >= 0 ? B : bal < -15 ? R : AMB), weight(8));

@@ -40,6 +40,9 @@ final class EditPage {
 		void save(Parcels.Parcel p);
 
 		void map(Parcels.Parcel p);
+
+		/** v2.280: the split of parcel P (the crops ST as edited; they come back to this page). */
+		void split(Parcels.Parcel p, ro.meteoalarm.android.core.Crops.State st);
 	}
 
 	private final Activity a;
@@ -158,7 +161,11 @@ final class EditPage {
 		if (p == null || p.id != src.id) {
 			p = Parcels.Parcel.of(src.line());
 			if (p == null) p = src;
-		}
+			st = CropStore.state(a, src);
+			st0 = st.copy();
+			cs = st.subs.get(0);
+		} else keepAll();
+		if (cs == null || !st.subs.contains(cs)) cs = st.subs.get(0);
 		draw();
 	}
 
@@ -186,6 +193,7 @@ final class EditPage {
 			public void onClick(View v) {
 				String n = name.getText().toString().trim();
 				if (n.length() > 0) p.name = n;
+				saveCrops();
 				host.save(p);
 			}
 		}));
@@ -209,73 +217,86 @@ final class EditPage {
 		nc.addView(name);
 		body.addView(nc);
 
-		// v2.020 (Viorel): the parcel's information first: sowing date, area, crop, thresholds.
+		// v2.280 (Viorel 01.12, mockup 01 ecranul 2): the area from the corners and the one declared.
 		body.addView(section(Tr.t("Parcel information", "Informații parcelă"), null));
 		LinearLayout two = new LinearLayout(a);
 		two.setBaselineAligned(false);
-		LinearLayout dc = card();
-		dc.addView(caps(Tr.t("Sowing date", "Data semănatului"), dim));
-		FitText dt = tv(p.sow.length() == 10 ? fmt.longDate(p.sow) : Tr.t("choose…", "alege…"), 17, true, p.sow.length() == 10 ? ink : accent);
-		dt.one(0.6f);
-		dc.addView(dt, wide(6));
-		dc.setOnClickListener(new View.OnClickListener() {
-			public void onClick(View v) {
-				pickDate();
-			}
-		});
-		two.addView(dc, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 3));
 		LinearLayout ac = card();
-		ac.addView(caps(Tr.t("Area", "Suprafață"), dim));
-		// v2.010: the value on one row, under it where it comes from.
+		ac.addView(caps(Tr.t("Area from the corners", "Suprafață din colțuri"), dim));
 		areaV = tv(fmt.hectares(p.hectares()), 17, true, ink);
 		areaV.one(0.6f);
 		ac.addView(areaV, wide(6));
-		FitText as = tv(Tr.t("from the corners", "din colțuri"), 12.5f, false, dim);
-		as.one(0.7f);
-		ac.addView(as, wide(3));
-		LinearLayout.LayoutParams al = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 2);
-		al.leftMargin = px(10);
-		two.addView(ac, al);
+		two.addView(ac, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+		LinearLayout dc = card();
+		dc.setBackground(Glass.pill(Glass.card(dark), accent, px(14), dp));
+		dc.addView(caps(Tr.t("Declared area", "Suprafață declarată"), dim));
+		declared = new EditText(a);
+		declared.setText(Double.isNaN(st.declared) ? "" : ro.meteoalarm.android.core.Crops.num(st.declared).replace('.', ','));
+		declared.setHint(Tr.t("ha, optional", "ha, opțional"));
+		declared.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL);
+		declared.setTextColor(ink);
+		declared.setHintTextColor(dim);
+		declared.setTextSize(17 * fs * wk);
+		declared.setTypeface(Fonts.bold(a));
+		declared.setBackground(null);
+		declared.setPadding(0, px(4), 0, 0);
+		declared.setSingleLine(true);
+		declared.setContentDescription(Tr.t("Declared area, hectares", "Suprafață declarată, hectare"));
+		dc.addView(declared);
+		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
+		dl.leftMargin = px(10);
+		two.addView(dc, dl);
 		body.addView(two);
+		body.addView(tv(Tr.t("The statistics use the declared area when there is one.", "Statisticile folosesc suprafața declarată, dacă există."), 13, false, dim), wide(6));
 
-		// The crop.
-		Agro.Crop c = p.crop();
-		LinearLayout cc = card();
-		LinearLayout cr = row();
-		cr.addView(fmt.sprout(accent), new LinearLayout.LayoutParams(px(36), px(36)));
-		LinearLayout ct = col();
-		ct.addView(caps(Tr.t("Crop", "Cultura"), dim));
-		FitText cn = tv(c == null ? Tr.t("choose…", "alege…") : c.name() + "  ·  " + Agro.typeName(c.type), 16, true, c == null ? accent : ink);
-		cn.rows(2);
-		ct.addView(cn, wide(4));
-		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
-		cl.leftMargin = px(12);
-		cr.addView(ct, cl);
-		if (c != null && p.sow.length() == 10) {
-			boolean ok = c.fits(month(p.sow));
-			TextView b = tv(ok ? Tr.t("IN SEASON", "POTRIVITĂ ACUM") : Tr.t("OUT OF SEASON", "NU E SEZONUL"), 11.5f, true, ok ? G : Y);
-			b.setPadding(px(8), px(3), px(8), px(3));
-			b.setBackground(Glass.pill(Glass.alpha(ok ? G : Y, 0.16f), 0, px(10), dp));
-			cr.addView(b);
-		}
-		cr.addView(tv("  ▾", 15, true, dim));
-		cc.addView(cr);
-		cc.setOnClickListener(new View.OnClickListener() {
+		// v2.280: the split (mockup 02): its drawing, the subparcels and their areas, Split / Change.
+		body.addView(section(Tr.t("Split", "Împărțire"), null));
+		LinearLayout sc = card();
+		LinearLayout sr = row();
+		sr.addView(splitDrawing(), new LinearLayout.LayoutParams(px(64), px(52)));
+		LinearLayout stc = col();
+		FitText sn = tv(st.split() ? st.subs.size() + Tr.t(" subparcels", " subparcele") : Tr.t("Not split", "Neîmpărțită"), 16, true, ink);
+		sn.one(0.6f);
+		stc.addView(sn);
+		StringBuilder sizes = new StringBuilder();
+		if (st.split()) for (int k = 0; k < st.subs.size(); k++) {
+			double ha = subHa(k);
+			sizes.append(k > 0 ? " · " : "").append(ro.meteoalarm.android.core.Crops.code(p.name, st.subs.get(k).code, true)).append(' ')
+					.append(Double.isNaN(ha) ? "" : String.format(Locale.ROOT, "%.2f", ha).replace('.', ','));
+		} else sizes.append(Tr.t("one crop on the whole parcel", "o cultură pe toată parcela"));
+		FitText ss = tv(sizes.toString(), 13, false, dim);
+		ss.rows(2);
+		stc.addView(ss, wide(3));
+		LinearLayout.LayoutParams scl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+		scl.leftMargin = px(12);
+		sr.addView(stc, scl);
+		sr.addView(pill(st.split() ? Tr.t("Change", "Modifică") : Tr.t("Split", "Împarte"), false, new View.OnClickListener() {
 			public void onClick(View v) {
-				picker();
+				keepAll();
+				if (p.corners == null || p.corners.length < 6) {
+					android.widget.Toast.makeText(a, Tr.t("Put the parcel's corners on the map first.", "Pune întâi colțurile parcelei pe hartă."), android.widget.Toast.LENGTH_LONG).show();
+					return;
+				}
+				host.split(p, st);
 			}
-		});
-		body.addView(cc, wide(12));
-
-		// The thresholds.
-		if (c != null) {
-			LinearLayout th = card();
-			th.addView(caps(Tr.t("Thresholds for ", "Praguri pentru ") + c.name(), dim));
-			th.addView(tv(Tr.t("GDD base ", "GDD bază ") + Math.round(c.base) + " °C" + Tr.t(", ceiling ", ", plafon ") + Math.round(c.cap) + " °C · "
-					+ Tr.t("disease watched: ", "boală urmărită: ") + c.disease().toLowerCase(Locale.getDefault()) + " · " + Tr.t("critical heat at ", "arșiță critică la ")
-					+ c.heatStage() + " (> 32 °C) · " + Tr.t("sowing soil ", "sol pentru semănat ") + Math.round(c.soilMin) + " °C", 13.5f, false, dim), wide(6));
-			body.addView(th, wide(12));
+		}));
+		sc.addView(sr);
+		if (st.split()) {
+			TextView join = pill(Tr.t("Join back", "Unește la loc"), false, new View.OnClickListener() {
+				public void onClick(View v) {
+					keepAll();
+					joinAsk();
+				}
+			});
+			sc.addView(join, wide(10));
 		}
+		body.addView(sc);
+
+		// v2.280: the crop of each subparcel: the crop, the variety, the sowing date, the harvest estimated from the degree-days.
+		varieties.clear();
+		for (int k = 0; k < st.subs.size(); k++) cropSection(body, k);
+		body.addView(tv(Tr.t("Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.",
+				"Schimbarea culturii sau a datei semănatului se scrie în istoricul parcelei; faptele de dinainte rămân acolo."), 12.5f, false, dim), wide(8));
 
 		// v2.020 (Viorel): the parcel's coordinates: the outline, each point's GPS, the satellite view.
 		body.addView(section(Tr.t("Parcel coordinates", "Coordonatele parcelei"), null));
@@ -307,6 +328,7 @@ final class EditPage {
 
 	private void toMap() {
 		keepName();
+		saveCrops();
 		host.map(p);
 	}
 
@@ -504,6 +526,276 @@ final class EditPage {
 		return wrap;
 	}
 
+	// --- v2.280 (Viorel 01.12): the subparcels' crops ------------------------------------------------
+
+	/** The crops as edited (saved with Save), the subparcel the pickers change, the varieties typed. */
+	ro.meteoalarm.android.core.Crops.State st, st0;
+	private ro.meteoalarm.android.core.Crops.Sub cs;
+	private EditText declared;
+	private final List<EditText> varieties = new ArrayList<EditText>();
+
+	/** Keeps what was typed (the name, the declared area, the varieties). */
+	private void keepAll() {
+		keepName();
+		if (declared != null) {
+			String t = declared.getText().toString().trim().replace(',', '.');
+			try {
+				st.declared = t.length() == 0 ? Double.NaN : Double.parseDouble(t);
+			} catch (Exception e) {
+				// the old value stays
+			}
+		}
+		for (int k = 0; k < varieties.size() && k < st.subs.size(); k++) st.subs.get(k).variety = varieties.get(k).getText().toString().trim();
+	}
+
+	private double subHa(int k) {
+		return CropStore.hectares(p, st, k);
+	}
+
+	/** The parcel drawn small with its split lines and the subparcels' colours. */
+	private View splitDrawing() {
+		final double[] c = p.corners;
+		final List<double[]> pcs = c == null ? new ArrayList<double[]>() : ro.meteoalarm.android.core.Crops.pieces(c, st.cuts);
+		final int[] cols = ro.meteoalarm.android.core.Crops.colors(st);
+		View v = new View(a) {
+			final Paint pt = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+			@Override
+			protected void onDraw(Canvas cv) {
+				if (c == null || c.length < 6) {
+					pt.setColor(Glass.alpha(dim, 0.3f));
+					cv.drawRoundRect(new android.graphics.RectF(0, 0, getWidth(), getHeight()), px(6), px(6), pt);
+					return;
+				}
+				double la0 = 90, la1 = -90, lo0 = 180, lo1 = -180, cos = Math.cos(Math.toRadians(c[0]));
+				for (int k = 0; k < c.length / 2; k++) {
+					la0 = Math.min(la0, c[2 * k]);
+					la1 = Math.max(la1, c[2 * k]);
+					lo0 = Math.min(lo0, c[2 * k + 1]);
+					lo1 = Math.max(lo1, c[2 * k + 1]);
+				}
+				float w = getWidth() - px(4), h = getHeight() - px(4);
+				double sx = (lo1 - lo0) * cos, sy = la1 - la0, sc = Math.min(w / Math.max(1e-9, sx), h / Math.max(1e-9, sy));
+				float ox = (float) (px(2) + (w - sx * sc) / 2), oy = (float) (px(2) + (h - sy * sc) / 2);
+				List<double[]> draw = pcs.isEmpty() ? java.util.Collections.singletonList(c) : pcs;
+				for (int i = 0; i < draw.size(); i++) {
+					double[] q = draw.get(i);
+					android.graphics.Path pa = new android.graphics.Path();
+					for (int k = 0; k < q.length / 2; k++) {
+						float x = (float) (ox + (q[2 * k + 1] - lo0) * cos * sc), y = (float) (oy + (la1 - q[2 * k]) * sc);
+						if (k == 0) pa.moveTo(x, y);
+						else pa.lineTo(x, y);
+					}
+					pa.close();
+					pt.setStyle(Paint.Style.FILL);
+					pt.setColor(i < cols.length ? cols[i] : 0xFFB0B0A8);
+					cv.drawPath(pa, pt);
+				}
+				pt.setStyle(Paint.Style.STROKE);
+				pt.setStrokeWidth(px(1.6f));
+				pt.setColor(0xFFFFFFFF);
+				pt.setPathEffect(new android.graphics.DashPathEffect(new float[] { px(3), px(2.5f) }, 0));
+				for (double[] k : st.cuts)
+					cv.drawLine((float) (ox + (k[1] - lo0) * cos * sc), (float) (oy + (la1 - k[0]) * sc), (float) (ox + (k[3] - lo0) * cos * sc), (float) (oy + (la1 - k[2]) * sc), pt);
+				pt.setPathEffect(null);
+				pt.setStyle(Paint.Style.FILL);
+			}
+		};
+		v.setContentDescription(st.split() ? st.subs.size() + Tr.t(" subparcels", " subparcele") : Tr.t("Not split", "Neîmpărțită"));
+		return v;
+	}
+
+	/** The crop's section of subparcel K: crop, variety, sowing date, estimated harvest. */
+	private void cropSection(LinearLayout body, final int k) {
+		final ro.meteoalarm.android.core.Crops.Sub u = st.subs.get(k);
+		String code = ro.meteoalarm.android.core.Crops.code(p.name, u.code, st.split());
+		body.addView(section(st.split() ? Tr.t("Crop · ", "Cultura · ") + code : Tr.t("Crop", "Cultura"), null));
+		Agro.Crop c = u.crop();
+		LinearLayout cc = card();
+		LinearLayout cr = row();
+		if (st.split()) cr.addView(swatch(ro.meteoalarm.android.core.Crops.colors(st)[k]), new LinearLayout.LayoutParams(px(22), px(22)));
+		else cr.addView(fmt.sprout(accent), new LinearLayout.LayoutParams(px(36), px(36)));
+		LinearLayout ct = col();
+		ct.addView(caps(Tr.t("Crop", "Cultura"), dim));
+		FitText cn = tv(c == null ? Tr.t("choose…", "alege…") : c.name() + "  ·  " + Agro.typeName(c.type), 16, true, c == null ? accent : ink);
+		cn.rows(2);
+		ct.addView(cn, wide(4));
+		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+		cl.leftMargin = px(12);
+		cr.addView(ct, cl);
+		if (c != null && u.sow.length() == 10) {
+			boolean ok = c.fits(month(u.sow));
+			TextView b = tv(ok ? Tr.t("IN SEASON", "POTRIVITĂ ACUM") : Tr.t("OUT OF SEASON", "NU E SEZONUL"), 11.5f, true, ok ? G : Y);
+			b.setPadding(px(8), px(3), px(8), px(3));
+			b.setBackground(Glass.pill(Glass.alpha(ok ? G : Y, 0.16f), 0, px(10), dp));
+			cr.addView(b);
+		}
+		cr.addView(tv("  ▾", 15, true, dim));
+		cc.addView(cr);
+		cc.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				keepAll();
+				cs = u;
+				picker();
+			}
+		});
+		body.addView(cc);
+		LinearLayout two = new LinearLayout(a);
+		two.setBaselineAligned(false);
+		LinearLayout vc = card();
+		vc.addView(caps(Tr.t("Variety / hybrid", "Soi / hibrid"), dim));
+		EditText ve = new EditText(a);
+		ve.setText(u.variety);
+		ve.setHint(Tr.t("optional", "opțional"));
+		ve.setSingleLine(true);
+		ve.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+		ve.setTextColor(ink);
+		ve.setHintTextColor(dim);
+		ve.setTextSize(17 * fs * wk);
+		ve.setTypeface(Fonts.bold(a));
+		ve.setBackground(null);
+		ve.setPadding(0, px(4), 0, 0);
+		ve.setContentDescription(Tr.t("Variety / hybrid", "Soi / hibrid") + " " + code);
+		varieties.add(ve);
+		vc.addView(ve);
+		two.addView(vc, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+		LinearLayout dc = card();
+		dc.addView(caps(Tr.t("Sowing date", "Data semănatului"), dim));
+		FitText dt = tv(u.sow.length() == 10 ? fmt.longDate(u.sow) : Tr.t("choose…", "alege…"), 17, true, u.sow.length() == 10 ? ink : accent);
+		dt.one(0.6f);
+		dc.addView(dt, wide(6));
+		dc.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				keepAll();
+				cs = u;
+				pickDate();
+			}
+		});
+		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
+		dl.leftMargin = px(10);
+		two.addView(dc, dl);
+		body.addView(two, wide(10));
+		if (c != null && u.sow.length() == 10) {
+			String est = ro.meteoalarm.android.core.Crops.harvestEst(c, u.sow, ro.meteoalarm.android.core.Crops.today(), CropStore.days(a, p.id), p.lat);
+			boolean set = u.harvestSet.length() == 10;
+			LinearLayout hc = card();
+			LinearLayout hr = row();
+			LinearLayout hcol = col();
+			hcol.addView(caps(set ? Tr.t("Harvest (set by you)", "Recoltare (setată de tine)") : Tr.t("Estimated harvest (from degree-days)", "Recoltare estimată (din grade-zile)"), dim));
+			String hv = set ? fmt.longDate(u.harvestSet) : est.length() == 10 ? "~" + fmt.longDate(est) : "–";
+			FitText ht = tv(hv, 17, true, ink);
+			ht.one(0.6f);
+			hcol.addView(ht, wide(6));
+			hr.addView(hcol, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+			if (set) hr.addView(pill(Tr.t("Auto", "Automat"), false, new View.OnClickListener() {
+				public void onClick(View v) {
+					keepAll();
+					u.harvestSet = "";
+					draw();
+				}
+			}));
+			hr.addView(tv("  " + Tr.t("change", "schimbă"), 13, false, dim));
+			hc.addView(hr);
+			final String start = set ? u.harvestSet : est;
+			hc.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					keepAll();
+					pickHarvest(u, start);
+				}
+			});
+			body.addView(hc, wide(10));
+		}
+		if (c != null && k == 0 || c != null && st.split()) {
+			LinearLayout th = card();
+			th.addView(caps(Tr.t("Thresholds for ", "Praguri pentru ") + c.name(), dim));
+			th.addView(tv(Tr.t("GDD base ", "GDD bază ") + Math.round(c.base) + " °C" + Tr.t(", ceiling ", ", plafon ") + Math.round(c.cap) + " °C · "
+					+ Tr.t("disease watched: ", "boală urmărită: ") + c.disease().toLowerCase(Locale.getDefault()) + " · " + Tr.t("critical heat at ", "arșiță critică la ")
+					+ c.heatStage() + " (> 32 °C) · " + Tr.t("sowing soil ", "sol pentru semănat ") + Math.round(c.soilMin) + " °C", 13, false, dim), wide(6));
+			body.addView(th, wide(10));
+		}
+	}
+
+	private View swatch(final int color) {
+		return new View(a) {
+			final Paint pt = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+			@Override
+			protected void onDraw(Canvas c) {
+				pt.setColor(color);
+				c.drawRoundRect(new android.graphics.RectF(0, 0, getWidth(), getHeight()), px(5), px(5), pt);
+			}
+		};
+	}
+
+	private void pickHarvest(final ro.meteoalarm.android.core.Crops.Sub u, String start) {
+		Calendar now = Calendar.getInstance();
+		int y = now.get(Calendar.YEAR), m = now.get(Calendar.MONTH), dd = now.get(Calendar.DAY_OF_MONTH);
+		if (start != null && start.length() == 10) {
+			y = Integer.parseInt(start.substring(0, 4));
+			m = Integer.parseInt(start.substring(5, 7)) - 1;
+			dd = Integer.parseInt(start.substring(8, 10));
+		}
+		DatePickerDialog d = new DatePickerDialog(a, new DatePickerDialog.OnDateSetListener() {
+			public void onDateSet(DatePicker v, int yy, int mm, int day) {
+				u.harvestSet = String.format(Locale.US, "%04d-%02d-%02d", yy, mm + 1, day);
+				Log.i(a, "FERMIER", "recoltarea setată de mână: " + u.harvestSet);
+				draw();
+			}
+		}, y, m, dd);
+		Dlg.show(d);
+	}
+
+	/** "Join back?": the subparcels become one parcel again; the crop of the first one stays (the history keeps all). */
+	private void joinAsk() {
+		Ask.show(a, dark, Tr.t("Join the parcel back?", "Unești parcela la loc?"), Tr.t("The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.",
+				"Liniile de împărțire dispar; parcela păstrează cultura primei subparcele. Istoricul păstrează faptele fiecărei subparcele."), null, Tr.t("Join", "Unește"), Tr.t("Cancel", "Renunță"), false, -1,
+				new Ask.Pick() {
+					public void pick(int b) {
+						if (b != 1) return;
+						ro.meteoalarm.android.core.Crops.Sub first = st.subs.get(0);
+						st.subs.clear();
+						first.code = 'A';
+						first.pct = Double.NaN;
+						st.subs.add(first);
+						st.cuts.clear();
+						Log.i(a, "FERMIER", "parcela unită la loc (se salvează cu Salvează)");
+						draw();
+					}
+				});
+	}
+
+	/** Writes the changes of the crops in the parcel's history and keeps the state. */
+	void saveCrops() {
+		keepAll();
+		ro.meteoalarm.android.core.Crops.State old = st0;
+		if (old.split() != st.split() || old.cuts.size() != st.cuts.size() || !old.text().split("\nsub")[0].equals(st.text().split("\nsub")[0]) && (st.split() || old.split())) {
+			ro.meteoalarm.android.core.Crops.Ev e = CropStore.ev(st.split() ? ro.meteoalarm.android.core.Crops.SPLIT : ro.meteoalarm.android.core.Crops.MERGE, "");
+			e.put("n", String.valueOf(st.subs.size())).put("lines", String.valueOf(st.cuts.size()));
+			if (st.split()) for (int k = 0; k < st.subs.size(); k++) {
+				double ha = subHa(k);
+				e.put(String.valueOf(st.subs.get(k).code), Double.isNaN(ha) ? "" : ro.meteoalarm.android.core.Crops.num(Math.round(ha * 100) / 100.0));
+			}
+			CropStore.add(a, p.id, e);
+		}
+		for (ro.meteoalarm.android.core.Crops.Sub u : st.subs) {
+			ro.meteoalarm.android.core.Crops.Sub was = old.sub(u.code);
+			String where = st.split() ? String.valueOf(u.code) : "";
+			boolean cropCh = was == null || !was.crop.equals(u.crop) || was.ctype != u.ctype, sowCh = was == null || !was.sow.equals(u.sow);
+			if ((cropCh || sowCh) && u.crop.length() > 0) {
+				ro.meteoalarm.android.core.Crops.Ev e = CropStore.ev(u.sow.length() == 10 ? ro.meteoalarm.android.core.Crops.SOW : ro.meteoalarm.android.core.Crops.CROP, where);
+				if (u.sow.length() == 10) e.date = u.sow;
+				e.put("crop", u.crop).put("type", String.valueOf(u.ctype)).put("variety", u.variety);
+				CropStore.add(a, p.id, e);
+				// a new crop: no phase seen and no harvest asked yet
+				u.seen = -1;
+				u.seenOn = "";
+				u.askAfter = "";
+			}
+		}
+		CropStore.save(a, p, st);
+		st0 = st.copy();
+	}
+
 	private static int month(String iso) {
 		return Integer.parseInt(iso.substring(5, 7));
 	}
@@ -518,15 +810,15 @@ final class EditPage {
 		keepName();
 		Calendar now = Calendar.getInstance();
 		int y = now.get(Calendar.YEAR), m = now.get(Calendar.MONTH), dd = now.get(Calendar.DAY_OF_MONTH);
-		if (p.sow.length() == 10) {
-			y = Integer.parseInt(p.sow.substring(0, 4));
-			m = Integer.parseInt(p.sow.substring(5, 7)) - 1;
-			dd = Integer.parseInt(p.sow.substring(8, 10));
+		if (cs.sow.length() == 10) {
+			y = Integer.parseInt(cs.sow.substring(0, 4));
+			m = Integer.parseInt(cs.sow.substring(5, 7)) - 1;
+			dd = Integer.parseInt(cs.sow.substring(8, 10));
 		}
 		DatePickerDialog d = new DatePickerDialog(a, new DatePickerDialog.OnDateSetListener() {
 			public void onDateSet(DatePicker v, int yy, int mm, int day) {
-				p.sow = String.format(Locale.US, "%04d-%02d-%02d", yy, mm + 1, day);
-				Log.i(a, "FERMIER", "data semănatului: " + p.sow);
+				cs.sow = String.format(Locale.US, "%04d-%02d-%02d", yy, mm + 1, day);
+				Log.i(a, "FERMIER", "data semănatului: " + cs.sow + (st.split() ? " (" + cs.code + ")" : ""));
 				draw();
 			}
 		}, y, m, dd);
@@ -541,7 +833,7 @@ final class EditPage {
 
 	/** The month the list is ordered by: the sowing date's, else this one. */
 	private int sowMonth() {
-		return p.sow.length() == 10 ? month(p.sow) : Calendar.getInstance().get(Calendar.MONTH) + 1;
+		return cs.sow.length() == 10 ? month(cs.sow) : Calendar.getInstance().get(Calendar.MONTH) + 1;
 	}
 
 	private void picker() {
@@ -567,7 +859,7 @@ final class EditPage {
 		LinearLayout top = row();
 		LinearLayout tt = col();
 		tt.addView(tv(Tr.t("Choose the crop", "Alege cultura"), 20, true, ink));
-		tt.addView(tv(p.sow.length() == 10 ? Tr.t("ordered by the sowing date: ", "ordonată după data semănatului: ") + fmt.dayMonth(p.sow)
+		tt.addView(tv(cs.sow.length() == 10 ? Tr.t("ordered by the sowing date: ", "ordonată după data semănatului: ") + fmt.dayMonth(cs.sow)
 				: Tr.t("ordered by this month", "ordonată după luna aceasta"), 13, false, dim), wide(3));
 		top.addView(tt, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		View x = new View(a);
@@ -596,7 +888,7 @@ final class EditPage {
 			LinearLayout r = row();
 			r.setPadding(px(14), px(10), px(14), px(10));
 			LinearLayout t = col();
-			boolean on = c.key.equals(p.crop);
+			boolean on = c.key.equals(cs.crop);
 			t.addView(tv(c.name(), 16, true, on ? accent : ink));
 			t.addView(tv(Agro.typeName(c.type).toLowerCase(Locale.getDefault()) + " · " + fmt.season(c), 12.5f, false, dim), wide(2));
 			r.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
@@ -617,10 +909,10 @@ final class EditPage {
 		sh.addView(caps(Tr.t("Other crops · in another season", "Alte culturi · în alt sezon"), dim), wide(16));
 		Flow chips = new Flow(a, px(8));
 		for (final Agro.Crop c : other) {
-			TextView ch = chip(c.name(), fmt.season(c), c.key.equals(p.crop));
+			TextView ch = chip(c.name(), fmt.season(c), c.key.equals(cs.crop));
 			ch.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
-					if (c.fits(sowMonth()) || p.sow.length() != 10) choose(c.key, c.type);
+					if (c.fits(sowMonth()) || cs.sow.length() != 10) choose(c.key, c.type);
 					else warn(c);
 				}
 			});
@@ -641,7 +933,7 @@ final class EditPage {
 		et.setHintTextColor(dim);
 		et.setTextSize(16 * fs);
 		et.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
-		if (p.crop.length() > 0 && Agro.crop(p.crop) == null) et.setText(p.crop);
+		if (cs.crop.length() > 0 && Agro.crop(cs.crop) == null) et.setText(cs.crop);
 		GradientDrawable eb = new GradientDrawable();
 		eb.setCornerRadius(px(12));
 		eb.setStroke(Math.max(1, px(1.5f)), accent);
@@ -652,7 +944,7 @@ final class EditPage {
 		Flow types = new Flow(a, px(8));
 		for (int k = 0; k <= Agro.FORAGE; k++) {
 			final int type = k;
-			boolean on = Agro.crop(p.crop) == null && p.crop.length() > 0 && p.ctype == k;
+			boolean on = Agro.crop(cs.crop) == null && cs.crop.length() > 0 && cs.ctype == k;
 			TextView ch = chip(Agro.typeName(k), null, on);
 			ch.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
@@ -704,9 +996,9 @@ final class EditPage {
 	}
 
 	private void choose(String crop, int type) {
-		p.crop = crop;
-		p.ctype = type;
-		Log.i(a, "FERMIER", "cultura aleasă: " + crop + " (tip " + type + ")");
+		cs.crop = crop;
+		cs.ctype = type;
+		Log.i(a, "FERMIER", "cultura aleasă: " + crop + " (tip " + type + ")" + (st.split() ? " pe " + cs.code : ""));
 		closeSheet();
 		draw();
 	}
@@ -742,13 +1034,13 @@ final class EditPage {
 		x.setBackground(Glass.closeIcon(dark, dp));
 		top.addView(x, new LinearLayout.LayoutParams(px(36), px(36)));
 		box.addView(top);
-		box.addView(tv(c.name() + Tr.t(" sown on ", " semănat pe ") + fmt.dayMonth(p.sow) + "?", 20, true, ink), wide(10));
+		box.addView(tv(c.name() + Tr.t(" sown on ", " semănat pe ") + fmt.dayMonth(cs.sow) + "?", 20, true, ink), wide(10));
 		String months = c.from == c.to ? fmt.monthName(c.from) : fmt.monthName(c.from) + "–" + fmt.monthName(c.to);
 		box.addView(tv(c.name() + Tr.t(" is usually sown in ", " se seamănă de obicei în ") + months + Tr.t(", when the soil has ", ", când solul are ") + Math.round(c.soilMin)
 				+ "–" + Math.round(c.soilMin + 2) + " °C. " + Tr.t("With this date the degree days and the risks can come out wrong.",
 						"Cu data aceasta, gradele-zile și riscurile pot ieși greșit."), 14.5f, false, dim), wide(8));
 		StringBuilder now = new StringBuilder();
-		for (Agro.Crop k : Agro.CROPS) if (k.from != 0 && k.fits(month(p.sow))) now.append(now.length() > 0 ? " · " : "").append(k.name());
+		for (Agro.Crop k : Agro.CROPS) if (k.from != 0 && k.fits(month(cs.sow))) now.append(now.length() > 0 ? " · " : "").append(k.name());
 		if (now.length() > 0) {
 			LinearLayout nb = col();
 			nb.setBackground(Glass.cardBg(dark, px(12), dp));

@@ -1,16 +1,20 @@
-Nykyinen versio: v.2.270 · 30.11.2026
-» Tunnisteet ja siirtäminen Paikkakunnissa, Päivitystilan valinta, GPS ja tasot kaikilla kartoilla, Ohje haulla; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+Nykyinen versio: v.2.280 · 01.12.2026
+» Lohkot-sivu osalohkokohtaisine kasveineen, kirjauksineen ja satoineen; samat kartat kaikkialla; yksinkertaisempi Asetukset-valikko; tunnisteet ja siirtäminen Paikkakunnissa, Päivitystilan valinta, GPS ja tasot kaikilla kartoilla, Ohje haulla; gPS-sijaintisi kartalla, aamukooste, tarkistetut päivitykset ja sään mukaan koristellut widgetit.
+@parcel PELTOLOHKOT
+- Lohkot-sivu kuten Paikkakunnat: +, kartta, roskakori, siirto ja ⇄ Vienti / Tuonti.
+- Lohkon sivu: nykyinen kasvi osalohkoittain, Kastelu, Mittaus, Käsittely, Muistiinpano ja koko historia.
+- Jako enintään 4 osalohkoon, väritetty kasvin mukaan; ”Korjattu?” kun kasvi on kypsä.
 @help OHJE
 - Yksi osio kerrallaan, haulla; löydetty näkyy näytön keskellä.
 @map SÄÄKARTTA
 - Lohkot-, haku- ja maanjäristyskartat: GPS-piste, ⌖ ja tasot ≡; ▶ Lohkot-kartalla.
 - Sininen piste on puhelimesi; ⌖-painike keskittää kartan sinuun.
 - Lumi Sateen sijaan, kun sataa lunta; väripalkki näyttää kartan vaihteluvälin.
+- Tasosarake, selite ja ▶ kuten Lohkot-kartalla; ▶ toistaa tunnit painamishetken ympäriltä.
 @city PAIKKAKUNNAT
 - Pitkä painallus: merkitse, siirrä siirtomerkillä, Tunniste (Koti, Tila tai oma nimi) ja Poista.
 @bell ILMOITUKSET
 - Aamukooste (6–10): ylin ja alin, parhaat tunnit ulkona, biosää.
-- ⚙︎ › Ilmoitukset › Luvat avaa lupasivun.
 @update PÄIVITYKSET
 - Päivitystila ▾: Latauksista tai Sovelluksesta (Play Protectin varoituksella).
 - Uuden latauksen jälkeen vanha APK siirtyy roskakoriin.
@@ -21,6 +25,8 @@ Nykyinen versio: v.2.270 · 30.11.2026
 - Napautus: sovellus, päivitys tai kompassi.
 @check ENNEN KUIN ALOITAT
 - Kaikki luvat yhdellä sivulla.
+@gear ASETUKSET
+- Ei enää Lisätoimintoja: Viljelijä ja Luvat kohdassa Järjestelmä ja tuki; Maanjäristykset ja Widgetit kohdassa Varoitukset ja toiminta.
 = Vienti / Tuonti: kytkimet tiedoston sisällölle (myös viljelykasvit ja viljelytiedot, lohkojen ilmoitukset, lohkojen roskakori, ilmoitukset, kartta, widgetit, maanjäristyshistoria, loki); Viennissä ja Tuonnissa paikkakunnat ja lohkot valitaan yksitellen; Aa-painike muuttaa tekstin kokoa.
 
 Versio 2 (v.2.000 – v.2.241)

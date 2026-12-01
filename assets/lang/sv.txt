@@ -1983,3 +1983,212 @@ unavailable	inte tillgänglig
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Knapparna visar sina namn i 3 sekunder, sedan bara ikonerna; ‹ fäller ihop dem, › visar namnen igen.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Teckenförklaringen och timmarna står på en rad längst ned på kartan, lika breda liggande som stående.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öppnar listan över orter; varje ort har sin egen huvudskärm, i listans ordning (den första: widgetar och aviseringar). Förstoringsglas: kartan med sökning (ditt land först), Detaljer och Lägg till. Ett långt tryck på en ort eller flyttecknet överst öppnar redigeringen: bocka för orter, dra ett korts flyttecken uppåt eller nedåt, Etikett (Hem, Gård eller ett eget namn) och Ta bort (aldrig den sista orten).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Nuvarande gröda
+ subparcels	 delskiften
+Record	Registrera
+Irrigation	Bevattning
+Measurement	Mätning
+Treatment	Behandling
+Note	Anteckning
+Last records	Senaste registreringar
+All the history ›	Hela historiken ›
+no crop yet	ingen gröda än
+variety 	sort 
+day 	dag 
+to be sown 	ska sås 
+not sown yet	inte sått än
+sown in 	sått i 
+choose it with the pencil (Edit)	välj den med pennan (Redigera)
+Phase: 	Stadium: 
+before emergence	före uppkomst
+seen in the field	sett i fält
+harvest ~	skörd ~
+Tap for the phase	Tryck för stadiet
+Have you harvested the 	Skördat: 
+Ripening estimated from 	Mognad uppskattad från 
+Not yet	Inte än
+Later	Senare
+Where	Var
+Whole parcel	Hela skiftet
+change	ändra
+Time	Tid
+Saved in the parcel's history	Sparat i skiftets historik
+Delete this record	Radera denna registrering
+Deleted; it can be brought back from the history's bin.	Raderad; kan hämtas tillbaka från historikens papperskorg.
+Note (optional)	Anteckning (valfri)
+drip, 6 hours	droppbevattning, 6 timmar
+The same as last time	Samma som förra gången
+whole parcel	hela skiftet
+1 mm on 1 ha = 10 m³ of water.	1 mm på 1 ha = 10 m³ vatten.
+Write the amount	Skriv mängden
+m³ needs the parcel's area; write mm	m³ kräver skiftets areal; skriv mm
+Rain (gauge), mm	Regn (mätare), mm
+Soil moisture, %	Markfukt, %
+Low temp., °C	Min. temp., °C
+High temp., °C	Max. temp., °C
+You saw	Du såg
+Hail	Hagel
+Glaze ice	Isbark
+Pooling	Vattensjukt
+The estimate for today: rain 	Uppskattningen för i dag: regn 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Fyll bara i det du har mätt. Dina värden ersätter dagens uppskattning i statistiken och visas som ”uppmätt”.
+Fill in at least one value	Fyll i minst ett värde
+Product	Medel
+e.g. Fungicide X	t.ex. Fungicid X
+Used before:	Använt tidigare:
+Fungicide	Fungicid
+Insecticide	Insekticid
+Herbicide	Herbicid
+Foliar	Bladgödsel
+Dose (optional)	Dos (valfri)
+Write the product	Skriv medlet
+No hourly weather kept for that time.	Inget timväder sparat för den tiden.
+At 	Kl. 
+no rain in 12 h	inget regn på 12 h
+rain in 12 h: 	regn på 12 h: 
+good for spraying	bra för sprutning
+only with care	bara med försiktighet
+not good for spraying	inte bra för sprutning
+what you saw or did	vad du såg eller gjorde
+Write the note	Skriv anteckningen
+Phase · 	Stadium · 
+Estimated: 	Uppskattat: 
+Have you seen another phase?	Har du sett ett annat stadium?
+Date seen	Datum sett
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Det sedda stadiet visas med en blå prick och går in i historiken; nästa uppskattningar utgår från det.
+Harvest date	Skördedatum
+Yield (optional), t/ha	Skörd (valfri), t/ha
+Total	Totalt
+moisture 14%	vattenhalt 14 %
+ The other subparcels keep their crops.	 De andra delskiftena behåller sina grödor.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Efter sparandet går grödan in i skiftets historik och fältet vilar till nästa gröda.
+estimated 	uppskattat 
+hoarfrost	rimfrost
+hail	hagel
+glaze ice	isbark
+pooling	vattensjukt
+Measured	Uppmätt
+Phase seen	Stadium sett
+Sown	Sått
+Crop chosen	Gröda vald
+Harvested	Skördat
+Parcel split	Skiftet delat
+Parcel joined back	Skiftet ihopslaget igen
+History started	Historik startad
+from the parcel's earlier data	från skiftets tidigare data
+History · 	Historik · 
+Nothing recorded yet.	Inget registrerat än.
+Deleted · tap to bring back	Raderade · tryck för att hämta tillbaka
+A tap on a record changes its date or values, or deletes it.	Ett tryck på en registrering ändrar datum eller värden, eller raderar den.
+Loading the hours…	Hämtar timmarna…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	En kolumn till vänster, som på kartan Skiften: hopfälld visar den vyn (Karta eller Satellit), det aktiva lagret (med ring) och ⌄; ett tryck öppnar den. Moln, Temperaturer och Regn (Snö när det snöar), ett i taget; ett tryck på det aktiva stänger av det. Regn är grått när det inte regnar i närheten nu eller de kommande 2 timmarna.
+A choice, ⌃ or 5 seconds without a touch fold it.	Ett val, ⌃ eller 5 sekunder utan beröring fäller ihop den.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Teckenförklaringen och timmarna står på en rad längst ner på kartan, med samma rundade hörn som de andra rutorna. De förblir hopfällda till en tunn linje; ett tryck öppnar dem några sekunder.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, i temats färg, öppnar båda rutorna och spelar timmarna en efter en: 6 före och 6 efter ögonblicket du trycker (äldre timmar hämtas först på nytt). Efter ett varv fälls de ihop. Likadant på alla kartor.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kartorna Skiften, sökning och jordbävningar visar också din blå prick; ⌖ centrerar kartan på dig, ≡ väljer Karta eller Satellit och ett väderlager. Med ett aktivt lager fungerar teckenförklaringen och ▶ som på väderkartan.
+Parcels page	Sidan Skiften
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Skiften öppnar listan över skiften, som Orter. Varje kort: namn, areal, delskiften, grödornas färger, temperatur, sprutbedömning och varning.
+＋ adds a parcel on the map.	＋ lägger till ett skifte på kartan.
+The map shows all the parcels (see Parcels below).	Kartan visar alla skiften (se Skiften nedan).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Papperskorgen sparar raderade skiften i 15 dagar; den röda pricken räknar dem.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Flyttecknet eller ett långt tryck på ett kort öppnar redigeringen: bocka för skiften, dra ett kort upp eller ner, Redigera och Radera längst ner.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: flyttar orter, skiften med sin grödhistorik och inställningar till en annan telefon via en fil.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Ett tryck på ett kort öppnar skiftets sida; ”Skördat? ›” frågar om skörden.
+Parcel page: crops	Skiftessida: grödor
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NUVARANDE GRÖDA: ett kort för varje delskifte med stadium, säsongsstapel och uppskattad skörd.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Ett tryck på ett grödkort visar stadierna; ett sett stadium ersätter uppskattningen (blå prick).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Bevattning: mm eller m³, var, och ”samma som förra gången”; den ingår i vattenbalansen.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Mätning: regn, markfukt eller marktemperatur uppmätt av dig; den ersätter dagens uppskattningar.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Behandling: medlet (från din lista), typ och dos; kontrollen säger om vädret tillåter det.
+Note: any text, with its date.	Anteckning: valfri text med datum.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Under dem de senaste registreringarna; Hela historiken visar dem per år, redigerar dem och hämtar tillbaka raderade.
+Split into subparcels	Dela i delskiften
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Penna › DELNING: upp till 4 delskiften (t.ex. 4A–4D), vart och ett med gröda, sort, sådatum och uppskattad skörd.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Dra på satellitvyn linjens 2 punkter längs kanten; På längden / På tvären vrider den, ± Andra linjen lägger till en tredje och fjärde bit; ✎ skriver punkterna.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Varje bit får färgen på sin grödtyp (spannmål guld, radgrödor grön, grönsaker orange, frukt och vin violett, foder turkos).
+The shares can be corrected by hand; the declared area is shared out by them.	Andelarna kan rättas för hand; den angivna arealen fördelas efter dem.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Klar, sedan Spara på redigeringssidan; Slå ihop igen gör ett skifte igen. Statistiken kan ses per delskifte.
+Did you harvest?	Skördat?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	När grödan borde vara mogen (graddagar sedan sådd eller ditt datum) frågar skiftets sida och en avisering en gång; Inte än frågar igen om 7 dagar. Ja registrerar skörden och delskiftet är redo för en ny gröda.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kartknappen på sidan Skiften: kartan med skiftenas kort (stående en rad längst ner, liggande en kolumn till höger). Sparas bara i den här telefonen.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Fältet längst ner i fönstret: Widgetar, Behörigheter, Logg, Uppdatering, Dela, Hjälp, Om. Uppdraget visar det namnen under ikonerna.
+Location, Notifications and Run in the background on one page, each with Allow.	Plats, Aviseringar och Kör i bakgrunden på en sida, var och en med Tillåt.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	På sidan Skiften, knappen ⇄ överst: flyttar dina orter, favoriter, skiften (med sin grödhistorik) och inställningar till en annan enhet via en fil.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Du kan exportera appens inställningar (orter, favoriter, skiften och preferenser, allt du har ställt in på en enhet) och enkelt importera dem på en andra Android-enhet eller när du byter telefon: ⚙︎ › Skiften › ⇄ Export / Import.
+Area from the corners	Areal från hörnen
+Declared area	Angiven areal
+ha, optional	ha, valfritt
+Declared area, hectares	Angiven areal, hektar
+The statistics use the declared area when there is one.	Statistiken använder den angivna arealen när det finns en.
+Split	Delning
+Not split	Inte delat
+one crop on the whole parcel	en gröda på hela skiftet
+Put the parcel's corners on the map first.	Sätt först skiftets hörn på kartan.
+Join back	Slå ihop igen
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	En ändring av gröda eller sådatum skrivs i skiftets historik; tidigare uppgifter finns kvar där.
+Crop · 	Gröda · 
+Variety / hybrid	Sort / hybrid
+optional	valfritt
+Harvest (set by you)	Skörd (satt av dig)
+Estimated harvest (from degree-days)	Uppskattad skörd (från graddagar)
+Auto	Auto
+Join the parcel back?	Slå ihop skiftet igen?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Delningslinjerna försvinner; skiftet behåller det första delskiftets gröda. Historiken sparar varje delskiftes uppgifter.
+Join	Slå ihop
+the crop should be ripe. Record the harvest on the parcel's page.	grödan borde vara mogen. Registrera skörden på skiftets sida.
+Show the legend	Visa teckenförklaringen
+Select parcels	Välj skiften
+1 selected	1 valt
+The parcels on the map	Skiftena på kartan
+Bin: deleted parcels, restore	Papperskorg: raderade skiften, återställ
+Edit the parcels: move, edit, delete	Redigera skiftena: flytta, redigera, radera
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Inga skiften än. Lägg till ditt första: dess plats på kartan, hörnen och sedan grödan.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Tryck på ett skifte för att bocka för det. Håll flyttecknet till höger och dra upp eller ner: listans ordning är ordningen på skiftenas skärmar.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Tryck på ett skifte för att öppna det; håll det för att flytta, redigera eller radera skiften.
+Tick one parcel to edit it.	Bocka för ett skifte för att redigera det.
+Tick the parcels to delete.	Bocka för skiftena som ska raderas.
+no crop	ingen gröda
+Good 	Bra 
+wind	vind
+frost	frost
+cold	kyla
+heat	värme
+No spraying: 	Ingen sprutning: 
+No spraying	Ingen sprutning
+Have you harvested?	Skördat?
+Have you harvested? ›	Skördat? ›
++ irrigation 	+ bevattning 
+Moved to the bin: 	Flyttade till papperskorgen: 
+Back without changes	Tillbaka utan ändringar
+Split 	Dela: 
+Split points	Delningspunkter
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Dra en punkt längs kanten eller skriv dess koordinater (✎). Färgerna följer varje delskiftes grödtyp.
+Shares	Andelar
+Length + width	Längd + bredd
+Along the length	På längden
+Across	På tvären
+Second line	Andra linjen
+winter cereals	höstsäd
+row crops	radgrödor
+vegetables	grönsaker
+orchard / vine	frukt / vin
+forage	foder
+Type the coordinates of point 	Skriv koordinaterna för punkt 
+Correct the share	Rätta andelen
+Share of 	Andel för 
+Share of the parcel (%)	Andel av skiftet (%)
+empty: from the lines	tomt: från linjerna
+Leave it empty to work it out from the lines.	Lämna tomt för att räkna ut den från linjerna.
+Point 	Punkt 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Punkten sätts på skiftets kant, på platsen närmast dessa koordinater.
+Check the numbers	Kontrollera talen
+The line does not cut the parcel: move its points onto two different sides.	Linjen skär inte skiftet: sätt dess punkter på två olika sidor.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Ort, bakgrund, färger
+Rain, snow, warnings, earthquakes, updates	Regn, snö, varningar, jordbävningar, uppdateringar
+Farmer	Lantbrukare
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Varningar och beteende, första raden, visas medan Aviseringar är på: sidan med de senaste jordbävningarna i närheten. Aviseringar meddelar också jordbävningar inom 300 km, kontrollerade var 10:e minut, även på natten med skärmen av; en reviderad magnitud uppdaterar aviseringen.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Lantbrukare i ⚙︎ › System och support slår på eller av det (fyllt medan det är på); bladknappen bredvid knapparna slår av det. Varje timme är en bred ruta med sitt väder och sitt regn. Att välja en annan ort behåller lantbruksläget.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Håll in widgeten › Inställningar, eller ⚙︎ › Varningar och beteende › Widgetar: ort, bakgrund, färger (efter vädret, telefonens, appens tema eller mörk).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Fältet längst ner i fönstret: Lantbrukare, Behörigheter, Logg, Uppdatering, Dela, Hjälp, Om. Uppdraget visar det namnen under ikonerna.

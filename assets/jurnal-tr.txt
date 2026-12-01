@@ -1,16 +1,20 @@
-Geçerli sürüm: v.2.270 · 30.11.2026
-» Yerlerde etiketler ve taşıma, Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+Geçerli sürüm: v.2.280 · 01.12.2026
+» Alt parsel başına ürünler, kayıtlar ve hasatla Parseller sayfası; her yerde aynı haritalar; daha sade Ayarlar menüsü; yerlerde etiketler ve taşıma, Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+@parcel PARSELLER
+- Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.
+- Parsel sayfası: alt parsel başına mevcut ürün, Sulama, Ölçüm, İlaçlama, Not ve tüm geçmiş.
+- En fazla 4 alt parsele bölme, ürüne göre renkli; ürün olgunlaşınca "Hasat ettin mi?".
 @help YARDIM
 - Her seferinde bir bölüm, aramalı; bulunan ekranın ortasında gösterilir.
 @map HAVA HARITASI
 - Parseller, arama ve deprem haritaları: GPS noktası, ⌖ ve katmanlar ≡; Parseller haritasında ▶.
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
+- Parseller haritasındaki gibi katman sütunu, lejant ve ▶; ▶ bastığın anın çevresindeki saatleri oynatır.
 @city YERLER
 - Uzun basma: işaretle, taşıma işaretiyle taşı, Etiket (Ev, Çiftlik veya kendi adın) ve Sil.
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.
-- ⚙︎ › Bildirimler › İzinler, izinler sayfasını açar.
 @update GÜNCELLEMELER
 - Güncelleme modu ▾: İndirilenler’den veya Uygulamadan (Play Protect uyarısıyla).
 - Yeni bir indirmeden sonra eski APK çöp kutusuna gider.
@@ -21,6 +25,8 @@ Geçerli sürüm: v.2.270 · 30.11.2026
 - Dokunma: uygulama, yenileme veya pusula.
 @check BAŞLAMADAN ÖNCE
 - Tüm izinler tek sayfada.
+@gear AYARLAR
+- Gelişmiş işlevler yok: Çiftçi ve İzinler Sistem ve destek'te; Depremler ve Widget'lar Uyarılar ve davranış'ta.
 = Yerler: ⚙︎ menüsünün ilk kartı (çiftçi modunda: Yerler & Parseller, parseller de içinde). Gösterilen yerle tek satır; ▾ ana ekranı olan diğer yerleri açar. Bir yıldızı kaldırmak yeri ve ekranını siler (2 veya daha fazla kaldıkça; sonuncusu gridir ve kalır). Üstündeki Yerler satırı listeyi açar; haritasında İl ▾ tek bir ilde arar.
 
 Sürüm 2 (v.2.000 – v.2.241)

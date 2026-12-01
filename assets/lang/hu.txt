@@ -1983,3 +1983,212 @@ unavailable	nem elérhető
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	A gombok 3 másodpercig mutatják a nevüket, aztán csak az ikonjukat; a ‹ összecsukja őket, a › újra mutatja a neveket.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	A jelmagyarázat és az órák egy sorban vannak a térkép alján, fekvő nézetben ugyanolyan szélesek, mint állóban.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Megnyitja a települések listáját; mindegyiknek saját főképernyője van a lista sorrendjében (az első: modulok és értesítések). Nagyító: a térkép kereséssel (először a saját országod), Részletek és Hozzáadás. Egy településen hosszan nyomva vagy a fenti áthelyezés jellel nyílik a szerkesztés: településeket jelölsz ki, egy kártya áthelyezés jelét felfelé vagy lefelé húzod, Címke (Otthon, Tanya vagy saját név) és Törlés (soha az utolsó települést).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Jelenlegi kultúra
+ subparcels	 részparcella
+Record	Rögzítés
+Irrigation	Öntözés
+Measurement	Mérés
+Treatment	Kezelés
+Note	Jegyzet
+Last records	Utolsó bejegyzések
+All the history ›	Teljes előzmények ›
+no crop yet	még nincs kultúra
+variety 	fajta 
+day 	nap 
+to be sown 	vetendő 
+not sown yet	még nincs vetve
+sown in 	vetve: 
+choose it with the pencil (Edit)	válaszd ki a ceruzával (Szerkesztés)
+Phase: 	Fenofázis: 
+before emergence	kelés előtt
+seen in the field	a táblán látva
+harvest ~	betakarítás ~
+Tap for the phase	Koppints a fázisért
+Have you harvested the 	Betakarítva: 
+Ripening estimated from 	Érés becsülve ettől: 
+Not yet	Még nem
+Later	Később
+Where	Hol
+Whole parcel	Egész parcella
+change	módosítás
+Time	Idő
+Saved in the parcel's history	Mentve a parcella előzményeibe
+Delete this record	Bejegyzés törlése
+Deleted; it can be brought back from the history's bin.	Törölve; az előzmények kukájából visszahozható.
+Note (optional)	Jegyzet (nem kötelező)
+drip, 6 hours	csepegtető, 6 óra
+The same as last time	Mint legutóbb
+whole parcel	egész parcella
+1 mm on 1 ha = 10 m³ of water.	1 mm 1 ha-on = 10 m³ víz.
+Write the amount	Írd be a mennyiséget
+m³ needs the parcel's area; write mm	Az m³-hez kell a parcella területe; írj mm-t
+Rain (gauge), mm	Eső (csapadékmérő), mm
+Soil moisture, %	Talajnedvesség, %
+Low temp., °C	Min. hőm., °C
+High temp., °C	Max. hőm., °C
+You saw	Láttál
+Hail	Jégeső
+Glaze ice	Ónos jég
+Pooling	Belvíz
+The estimate for today: rain 	A mai becslés: eső 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Csak azt töltsd ki, amit mértél. Az értékeid felülírják az aznapi becslést a statisztikában, és „mért”-ként jelennek meg.
+Fill in at least one value	Tölts ki legalább egy értéket
+Product	Szer
+e.g. Fungicide X	pl. X gombaölő
+Used before:	Korábban használt:
+Fungicide	Gombaölő
+Insecticide	Rovarölő
+Herbicide	Gyomirtó
+Foliar	Lombtrágya
+Dose (optional)	Dózis (nem kötelező)
+Write the product	Írd be a szert
+No hourly weather kept for that time.	Arra az időre nincs mentett óránkénti időjárás.
+At 	Ekkor: 
+no rain in 12 h	12 órán belül nincs eső
+rain in 12 h: 	eső 12 órán belül: 
+good for spraying	jó a permetezésre
+only with care	csak óvatosan
+not good for spraying	nem jó a permetezésre
+what you saw or did	amit láttál vagy tettél
+Write the note	Írd meg a jegyzetet
+Phase · 	Fenofázis · 
+Estimated: 	Becsült: 
+Have you seen another phase?	Láttál más fázist?
+Date seen	Látás dátuma
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	A látott fázis kék ponttal jelenik meg és bekerül az előzményekbe; a következő becslések ebből indulnak.
+Harvest date	Betakarítás dátuma
+Yield (optional), t/ha	Termés (nem kötelező), t/ha
+Total	Összesen
+moisture 14%	nedvesség 14%
+ The other subparcels keep their crops.	 A többi részparcella megtartja a kultúráját.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Mentés után a kultúra bekerül a parcella előzményeibe, és a tábla pihen a következő kultúráig.
+estimated 	becsült 
+hoarfrost	dér
+hail	jégeső
+glaze ice	ónos jég
+pooling	belvíz
+Measured	Mért
+Phase seen	Látott fázis
+Sown	Vetve
+Crop chosen	Kultúra kiválasztva
+Harvested	Betakarítva
+Parcel split	Parcella felosztva
+Parcel joined back	Parcella újraegyesítve
+History started	Előzmények indítva
+from the parcel's earlier data	a parcella korábbi adataiból
+History · 	Előzmények · 
+Nothing recorded yet.	Még nincs rögzítve semmi.
+Deleted · tap to bring back	Törölve · koppints a visszahozáshoz
+A tap on a record changes its date or values, or deletes it.	Egy bejegyzésre koppintva módosíthatod a dátumát vagy értékeit, vagy törölheted.
+Loading the hours…	Órák betöltése…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Egy oszlop bal oldalt, mint a Parcellák térképen: összecsukva mutatja a nézetet (Térkép vagy Műhold), a bekapcsolt réteget (gyűrűvel) és a ⌄ jelet; koppintásra kinyílik. Felhők, Hőmérsékletek és Eső (Hó, ha havazik), egyszerre egy; a bekapcsoltra koppintva kikapcsol. Az Eső szürke, ha a közelben most és a következő 2 órában sem esik.
+A choice, ⌃ or 5 seconds without a touch fold it.	Egy választás, a ⌃ vagy 5 másodperc érintés nélkül összecsukja.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	A jelmagyarázat és az órák egy sorban vannak a térkép alján, ugyanolyan lekerekített sarkokkal, mint a többi doboz. Vékony vonallá csukva maradnak; koppintásra néhány másodpercre kinyílnak.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	A ▶, a téma színében, kinyitja mindkét dobozt és egymás után lejátssza az órákat: 6-ot a megnyomás pillanata előtt és 6-ot utána (a régebbi órákat előbb újra letölti). Egy kör után összecsukódnak. Minden térképen ugyanígy.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	A Parcellák, a keresés és a földrengések térképe is mutatja a kék pontodat; a ⌖ rád állítja a térképet, a ≡ Térképet vagy Műholdat és időjárási réteget választ. Bekapcsolt réteggel a jelmagyarázat és a ▶ úgy működik, mint az időjárási térképen.
+Parcels page	Parcellák oldal
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	A ⚙︎ › Parcellák megnyitja a parcellák listáját, mint a Települések. Minden kártya: név, terület, részparcellák, a kultúrák színei, hőmérséklet, permetezési ítélet és figyelmeztetés.
+＋ adds a parcel on the map.	A ＋ parcellát ad hozzá a térképen.
+The map shows all the parcels (see Parcels below).	A térkép mutatja az összes parcellát (lásd lent: Parcellák).
+The bin keeps deleted parcels 15 days; its red dot counts them.	A kuka 15 napig őrzi a törölt parcellákat; piros pontja számolja őket.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Az áthelyezés jele vagy egy kártya hosszú megnyomása megnyitja a szerkesztést: jelöld be a parcellákat, húzz egy kártyát fel vagy le, lent Szerkesztés és Törlés.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: fájlon keresztül átviszi a településeket, a parcellákat a kultúra-előzményeikkel és a beállításokat egy másik telefonra.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Egy kártyára koppintva megnyílik a parcella oldala; a „Betakarítottál? ›” a betakarításra kérdez.
+Parcel page: crops	Parcella oldala: kultúrák
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	JELENLEGI KULTÚRA: részparcellánként egy kártya a fázissal, a szezon sávjával és a becsült betakarítással.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Egy kultúrakártyára koppintva látod a fázisokat; a látott fázis felülírja a becslést (kék pont).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Öntözés: mm vagy m³, hol, és „mint legutóbb”; beleszámít a vízmérlegbe.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Mérés: általad mért eső, talajnedvesség vagy -hőmérséklet; felülírja az aznapi becsléseket.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Kezelés: a szer (a listádból), típusa és dózisa; az ellenőrzés megmondja, engedi-e az időjárás.
+Note: any text, with its date.	Jegyzet: bármilyen szöveg, dátummal.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Alattuk az utolsó bejegyzések; a Teljes előzmények évenként mutatja, szerkeszti őket és visszahozza a törölteket.
+Split into subparcels	Felosztás részparcellákra
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Ceruza › FELOSZTÁS: legfeljebb 4 részparcella (pl. 4A–4D), mindegyik saját kultúrával, fajtával, vetési dátummal és becsült betakarítással.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	A műholdas nézeten húzd a vonal 2 pontját a szél mentén; a Hosszában / Keresztben elforgatja, a ± Második vonal harmadik és negyedik részt ad; a ✎ beírja a pontokat.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Minden rész a kultúratípusa színét kapja (gabonák arany, kapások zöld, zöldségek narancs, gyümölcs és szőlő lila, takarmány türkiz).
+The shares can be corrected by hand; the declared area is shared out by them.	Az arányok kézzel javíthatók; a bejelentett terület ezek szerint oszlik el.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Kész, majd Mentés a szerkesztő oldalon; az Újraegyesítés ismét egy parcellát csinál. A statisztika részparcellánként is megnézhető.
+Did you harvest?	Betakarítottál?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Amikor a kultúrának érettnek kellene lennie (hőösszeg a vetéstől vagy az általad megadott dátum), a parcella oldala és egy értesítés egyszer megkérdezi; a Még nem 7 nap múlva újra kérdez. Az Igen rögzíti a betakarítást, és a részparcella kész egy új kultúrára.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	A térkép gomb a Parcellák oldalon: a térkép a parcellák kártyáival (állóban egy sor lent, fekvőben egy oszlop jobbra). Csak ezen a telefonon tárolva.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Az ablak alján lévő sáv: Widgetek, Engedélyek, Napló, Frissítés, Megosztás, Súgó, Névjegy. Felhúzva mutatja a neveket az ikonok alatt.
+Location, Notifications and Run in the background on one page, each with Allow.	Helymeghatározás, Értesítések és Futás a háttérben egy oldalon, mindegyik Engedélyezés gombbal.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	A Parcellák oldalon a fenti ⇄ gomb: fájlon keresztül átviszi a településeidet, kedvenceidet, parcelláidat (kultúra-előzményeikkel) és beállításaidat egy másik eszközre.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › ⇄ Export / Import.
+Area from the corners	Terület a sarkokból
+Declared area	Bejelentett terület
+ha, optional	ha, nem kötelező
+Declared area, hectares	Bejelentett terület, hektár
+The statistics use the declared area when there is one.	A statisztika a bejelentett területet használja, ha van.
+Split	Felosztás
+Not split	Nincs felosztva
+one crop on the whole parcel	egy kultúra az egész parcellán
+Put the parcel's corners on the map first.	Előbb tedd fel a parcella sarkait a térképre.
+Join back	Újraegyesítés
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	A kultúra vagy a vetési dátum változása bekerül a parcella előzményeibe; a korábbi adatok ott maradnak.
+Crop · 	Kultúra · 
+Variety / hybrid	Fajta / hibrid
+optional	nem kötelező
+Harvest (set by you)	Betakarítás (általad megadva)
+Estimated harvest (from degree-days)	Becsült betakarítás (hőösszegből)
+Auto	Auto
+Join the parcel back?	Újraegyesíted a parcellát?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	A felosztó vonalak eltűnnek; a parcella az első részparcella kultúráját tartja meg. Az előzmények minden részparcella adatait megőrzik.
+Join	Egyesítés
+the crop should be ripe. Record the harvest on the parcel's page.	a kultúrának érettnek kellene lennie. Rögzítsd a betakarítást a parcella oldalán.
+Show the legend	Jelmagyarázat mutatása
+Select parcels	Parcellák kijelölése
+1 selected	1 kijelölve
+The parcels on the map	A parcellák a térképen
+Bin: deleted parcels, restore	Kuka: törölt parcellák, visszaállítás
+Edit the parcels: move, edit, delete	Parcellák szerkesztése: áthelyezés, szerkesztés, törlés
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Még nincs parcella. Add hozzá az elsőt: a helyét a térképen, a sarkait, aztán a kultúráját.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Koppints egy parcellára a bejelöléshez. Tartsd nyomva jobbra az áthelyezés jelét, és húzd fel vagy le: a lista sorrendje a parcellák képernyőinek sorrendje.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Koppints egy parcellára a megnyitáshoz; tartsd nyomva parcellák áthelyezéséhez, szerkesztéséhez vagy törléséhez.
+Tick one parcel to edit it.	Jelölj be egy parcellát a szerkesztéshez.
+Tick the parcels to delete.	Jelöld be a törlendő parcellákat.
+no crop	nincs kultúra
+Good 	Jó 
+wind	szél
+frost	fagy
+cold	hideg
+heat	hőség
+No spraying: 	Ne permetezz: 
+No spraying	Ne permetezz
+Have you harvested?	Betakarítottál?
+Have you harvested? ›	Betakarítottál? ›
++ irrigation 	+ öntözés 
+Moved to the bin: 	Kukába helyezve: 
+Back without changes	Vissza módosítás nélkül
+Split 	Felosztás: 
+Split points	Felosztó pontok
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Húzz egy pontot a szél mentén, vagy írd be a koordinátáit (✎). A színek az egyes részparcellák kultúratípusát követik.
+Shares	Arányok
+Length + width	Hossz + szélesség
+Along the length	Hosszában
+Across	Keresztben
+Second line	Második vonal
+winter cereals	őszi gabonák
+row crops	kapások
+vegetables	zöldségek
+orchard / vine	gyümölcsös / szőlő
+forage	takarmány
+Type the coordinates of point 	Írd be a pont koordinátáit: 
+Correct the share	Arány javítása
+Share of 	Arány: 
+Share of the parcel (%)	Arány a parcellából (%)
+empty: from the lines	üres: a vonalakból
+Leave it empty to work it out from the lines.	Hagyd üresen, hogy a vonalakból számolja.
+Point 	Pont 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	A pont a parcella szélére kerül, az ezekhez a koordinátákhoz legközelebbi helyre.
+Check the numbers	Ellenőrizd a számokat
+The line does not cut the parcel: move its points onto two different sides.	A vonal nem metszi a parcellát: tedd a pontjait két különböző oldalra.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Település, háttér, színek
+Rain, snow, warnings, earthquakes, updates	Eső, hó, figyelmeztetések, földrengések, frissítések
+Farmer	Gazda
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Riasztások és működés, az első sor, amíg az Értesítések be vannak kapcsolva: a környék legutóbbi földrengéseinek oldala. Az Értesítések a 300 km-en belüli földrengéseket is jelzik, 10 percenként ellenőrizve, éjjel kikapcsolt képernyővel is; a módosított magnitúdó frissíti az értesítést.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	A ⚙︎ › Rendszer és támogatás Gazda gombja be- vagy kikapcsolja (kitöltött, amíg be van kapcsolva); a gombok melletti levél gomb kikapcsolja. Minden óra egy széles doboz az időjárásával és esőjével. Másik település választása megtartja a gazda módot.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Tartsd nyomva a widgetet › Beállítások, vagy ⚙︎ › Riasztások és működés › Widgetek: település, háttér, színek (az időjárás szerint, a telefoné, az alkalmazás témája vagy sötét).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Az ablak alján lévő sáv: Gazda, Engedélyek, Napló, Frissítés, Megosztás, Súgó, Névjegy. Felhúzva mutatja a neveket az ikonok alatt.

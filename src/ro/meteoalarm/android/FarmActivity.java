@@ -167,10 +167,12 @@ public final class FarmActivity extends Activity {
 		Log.i(this, "FERMIER", "pagina Parcele deschisă (" + Parcels.all(this).size() + " parcele)");
 		// v5.50 (Viorel): the farmer's "+" tab opens the new parcel's box at once.
 		newOpen = getIntent().getBooleanExtra("add", false);
-		showList();
-		// v2.91 (Viorel): the GPS starts with the page, the blue dot shows where the farmer is.
-		centerMe = false;
-		locate();
+		// v2.280: the list of parcels first; the map (with the GPS) only for a new parcel.
+		if (newOpen) {
+			showList();
+			centerMe = false;
+			locate();
+		} else home();
 	}
 
 	@Override
@@ -178,9 +180,10 @@ public final class FarmActivity extends Activity {
 		if (closeOverlay()) return;
 		// v2.001: the Statistics and the parcel's edit page.
 		if (screen.equals("stats")) {
+			if (crops != null && crops.closeSheet()) return;
 			if (stats != null && stats.closeSheet()) return;
 			if (entry != null) finish();
-			else showList();
+			else home();
 			return;
 		}
 		if (screen.equals("pedit")) {
@@ -188,10 +191,27 @@ public final class FarmActivity extends Activity {
 			editor = null;
 			if (editBack == 2) finish();
 			else if (editBack == 1) showStats(curId);
-			else showList();
+			else home();
+			return;
+		}
+		if (screen.equals("split")) {
+			if (splitPage != null && splitPage.back()) return;
+			splitPage = null;
+			showEdit(Parcels.get(this, curId));
 			return;
 		}
 		if (screen.equals("list") && closeNew()) return;
+		// v2.280: the parcels' map goes back to the list of parcels; the list closes the page.
+		if (screen.equals("plist")) {
+			if (plist != null && plist.back()) return;
+			super.onBackPressed();
+			return;
+		}
+		if (screen.equals("list")) {
+			if (entry != null) finish();
+			else home();
+			return;
+		}
 		if (screen.equals("map")) {
 			stopLoc();
 			if (mapBack.equals("finish")) finish();
@@ -200,9 +220,121 @@ public final class FarmActivity extends Activity {
 			else showList();
 		} else if (screen.equals("parcel")) {
 			if (entry != null) finish();
-			else showList();
-		} else if (screen.equals("delete") || screen.equals("edit")) showList();
+			else home();
+		} else if (screen.equals("delete") || screen.equals("edit")) home();
 		else super.onBackPressed();
+	}
+
+	/** v2.280 (Viorel 01.12): Export / Import on the Parcels page (was in ⚙︎ › Sistem și suport). */
+	private DataPorter porter;
+
+	private DataPorter porter() {
+		if (porter == null) porter = new DataPorter(this, dark, 31, 32, new Runnable() {
+			public void run() {
+				// the main screen starts again with the file's data when it comes back
+				setResult(RESULT_OK, new android.content.Intent().putExtra("imported", true));
+				CropStore.migrate(FarmActivity.this);
+				showParcels();
+			}
+		});
+		return porter;
+	}
+
+	// --- v2.280 (Viorel 01.12, mockup 04): the Parcels page as a list, the map behind its button -------
+
+	private ParcelList plist;
+	private UiKit kit;
+
+	UiKit kit() {
+		if (kit == null) kit = new UiKit(this, dark);
+		return kit;
+	}
+
+	/** The Parcels page: the list of parcels. */
+	private void home() {
+		showParcels();
+	}
+
+	/** The page shown again (after the bin): the list, or the map when it is open. */
+	private void refreshPage() {
+		if (screen.equals("list")) showList();
+		else home();
+	}
+
+	private void showParcels() {
+		if (!"plist".equals(screen)) Log.i(this, "FERMIER", "lista parcelelor (" + Parcels.all(this).size() + ")");
+		stopLoc();
+		if (farmTools != null) {
+			farmTools.stop();
+			farmTools = null;
+		}
+		screen = "plist";
+		bandOn(false);
+		overlay = null;
+		newBox = null;
+		if (plist == null) plist = new ParcelList(this, kit(), root, new ParcelList.Host() {
+			public void back() {
+				finish();
+			}
+
+			public void open(long id) {
+				Log.i(FarmActivity.this, "FERMIER", "din listă: parcela " + id);
+				showStats(id);
+			}
+
+			public void add() {
+				newOpen = true;
+				showList();
+				centerMe = false;
+				locate();
+			}
+
+			public void map() {
+				Log.i(FarmActivity.this, "FERMIER", "lista parcelelor: harta");
+				showList();
+				centerMe = false;
+				locate();
+			}
+
+			public void bin() {
+				showBin();
+			}
+
+			public int binCount() {
+				return Parcels.bin(FarmActivity.this).size();
+			}
+
+			public void porter() {
+				FarmActivity.this.porter().open();
+			}
+
+			public void edit(long id) {
+				Parcels.Parcel p = Parcels.get(FarmActivity.this, id);
+				if (p == null) return;
+				editBack = 0;
+				showEdit(p);
+			}
+
+			public void trash(List<Long> ids) {
+				StringBuilder names = new StringBuilder();
+				for (long id : ids) {
+					Parcels.Parcel p = Parcels.get(FarmActivity.this, id);
+					if (p == null) continue;
+					names.append(names.length() > 0 ? ", " : "").append(p.name);
+					Parcels.trash(FarmActivity.this, id);
+				}
+				Log.i(FarmActivity.this, "FERMIER", "parcele mutate în coș: " + names);
+				toast(Tr.t("Moved to the bin: ", "Mutate în coș: ") + names);
+				listLat = Double.NaN;
+				home();
+			}
+
+			public void harvest(long id) {
+				showStats(id);
+				crops().harvestAsk(Parcels.get(FarmActivity.this, id), -1);
+			}
+		}, imp);
+		plist.show();
 	}
 
 	/** Parcel ID picked: its main screen (v2.60). */
@@ -1403,6 +1535,12 @@ public final class FarmActivity extends Activity {
 		for (Parcels.Parcel p : all) {
 			MapView.Pin pin = new MapView.Pin(p.id, p.lat, p.lon, p.name);
 			pin.poly = p.corners;
+			// v2.280 (Viorel 01.12): the subparcels coloured by their crop, the dotted split lines.
+			ro.meteoalarm.android.core.Crops.State cst = CropStore.state(this, p);
+			if (cst.split()) {
+				pin.cuts = cst.cuts;
+				pin.cols = ro.meteoalarm.android.core.Crops.colors(cst);
+			}
 			pins.add(pin);
 		}
 		m.setPins(pins, new MapView.PinTap() {
@@ -2495,7 +2633,7 @@ public final class FarmActivity extends Activity {
 				listLat = Double.NaN;
 				newGps = null;
 				newReset();
-				showList();
+				home();
 			}
 		});
 	}
@@ -3067,7 +3205,7 @@ public final class FarmActivity extends Activity {
 		overlay = null;
 		listLat = Double.NaN;
 		fetchNow(back);
-		showList();
+		refreshPage();
 	}
 
 	/** Two views side by side with GAP between them (the tablet's 2 columns of cards). */
@@ -3525,11 +3663,11 @@ public final class FarmActivity extends Activity {
 				}
 				else if (id >= 0) {
 					toast(Tr.t("Saved: ", "Salvată: ") + n);
-					showList();
+					home();
 				}
 				else {
 					toast(Tr.t("Saved: ", "Salvată: ") + n);
-					showList();
+					home();
 				}
 			}
 		});
@@ -3620,7 +3758,7 @@ public final class FarmActivity extends Activity {
 						Log.i(FarmActivity.this, "FERMIER", "parcele șterse: " + names);
 						toast(Tr.t("Deleted: ", "Șterse: ") + ticked.size());
 						ticked.clear();
-						showList();
+						home();
 					}
 				});
 				// No: back to the ticks, as they were.
@@ -3656,7 +3794,7 @@ public final class FarmActivity extends Activity {
 	private void showParcel(final long id) {
 		final Parcels.Parcel p = Parcels.get(this, id);
 		if (p == null) {
-			showList();
+			home();
 			return;
 		}
 		// v3.50 (Viorel): the same page again (another period, new data): it stays where it was scrolled.
@@ -3898,6 +4036,10 @@ public final class FarmActivity extends Activity {
 				exportStats(p, pdf);
 			}
 
+			public View crops(Parcels.Parcel p, FrameLayout root) {
+				return FarmActivity.this.crops().block(p, root);
+			}
+
 			public void redraw() {
 				showStats(curId);
 			}
@@ -3915,7 +4057,7 @@ public final class FarmActivity extends Activity {
 	private void showStats(final long id) {
 		final Parcels.Parcel p = Parcels.get(this, id);
 		if (p == null) {
-			showList();
+			home();
 			return;
 		}
 		if (!"stats".equals(screen) || curId != id) Log.i(this, "FERMIER", "statistici: " + p.name);
@@ -3961,7 +4103,7 @@ public final class FarmActivity extends Activity {
 	/** v2.001 (Viorel, mockups 6–8): the parcel's edit page (crop, sowing date, area). */
 	private void showEdit(Parcels.Parcel p) {
 		if (p == null) {
-			showList();
+			home();
 			return;
 		}
 		screen = "pedit";
@@ -3981,6 +4123,7 @@ public final class FarmActivity extends Activity {
 					old.crop = q.crop;
 					old.ctype = q.ctype;
 					old.sow = q.sow;
+					old.seasonSow = q.seasonSow;
 					// v2.020: the corners typed on the edit page.
 					old.corners = q.corners;
 					q = old;
@@ -3992,7 +4135,7 @@ public final class FarmActivity extends Activity {
 				listLat = Double.NaN;
 				if (editBack == 2) finish();
 				else if (editBack == 1) showStats(q.id);
-				else showList();
+				else home();
 			}
 
 			public void map(Parcels.Parcel q) {
@@ -4002,6 +4145,7 @@ public final class FarmActivity extends Activity {
 					old.crop = q.crop;
 					old.ctype = q.ctype;
 					old.sow = q.sow;
+					old.seasonSow = q.seasonSow;
 					old.corners = q.corners;
 					Parcels.put(FarmActivity.this, old);
 					q = old;
@@ -4019,8 +4163,47 @@ public final class FarmActivity extends Activity {
 				newOpen = true;
 				showList();
 			}
+
+			public void split(Parcels.Parcel q, ro.meteoalarm.android.core.Crops.State st) {
+				showSplit(q, st);
+			}
 		}, statsPage(), dark);
 		editor.show(root, p);
+	}
+
+	private SplitPage splitPage;
+
+	/** v2.280: the parcel split into subparcels; Done and back go back to the edit page (saved there). */
+	private void showSplit(Parcels.Parcel q, ro.meteoalarm.android.core.Crops.State st) {
+		screen = "split";
+		bandOn(false);
+		overlay = null;
+		curId = q.id;
+		Log.i(this, "FERMIER", "împărțire: " + q.name);
+		splitPage = new SplitPage(this, kit(), root, q, st, new SplitPage.Host() {
+			public void done() {
+				splitPage = null;
+				showEdit(Parcels.get(FarmActivity.this, curId));
+			}
+
+			public void cancel() {
+				splitPage = null;
+				showEdit(Parcels.get(FarmActivity.this, curId));
+			}
+		});
+		splitPage.show();
+	}
+
+	private CropUi crops;
+
+	/** v2.280: the crops of the parcel page (records, phases, harvest). */
+	CropUi crops() {
+		if (crops == null) crops = new CropUi(this, kit(), new Runnable() {
+			public void run() {
+				if (screen.equals("stats")) showStats(curId);
+			}
+		});
+		return crops;
 	}
 
 	/** v2.001: the Statistics as a PDF report or a CSV table, in Downloads. */
@@ -4224,7 +4407,7 @@ public final class FarmActivity extends Activity {
 				stopLoc();
 				listLat = Double.NaN;
 				if (entry != null) finish();
-				else showList();
+				else home();
 			}
 		});
 		d.setNegativeButton(Tr.t("Cancel", "Anulează"), null);
@@ -4300,6 +4483,7 @@ public final class FarmActivity extends Activity {
 
 	@Override
 	protected void onActivityResult(int code, int res, Intent data) {
+		if (porter().result(code, res, data)) return;
 		if (code != SAVE_PDF || res != RESULT_OK || data == null || data.getData() == null || pdfBytes == null) return;
 		try {
 			OutputStream out = getContentResolver().openOutputStream(data.getData());

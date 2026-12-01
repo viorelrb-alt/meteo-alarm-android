@@ -1,16 +1,20 @@
-Nuvarande version: v.2.270 · 30.11.2026
-» Etiketter och flytt i Orter, Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+Nuvarande version: v.2.280 · 01.12.2026
+» Sidan Skiften med grödor per delskifte, registreringar och skörd; samma kartor överallt; enklare menyn Inställningar; etiketter och flytt i Orter, Val av uppdateringsläge, GPS och lager på alla kartor, Hjälp med sökning; din GPS-position på kartan, morgonsammanfattning, kontrollerade uppdateringar och widgetar med väderdekor.
+@parcel SKIFTEN
+- Sidan Skiften som Orter: +, karta, papperskorg, flytta och ⇄ Export / Import.
+- Skiftets sida: nuvarande gröda per delskifte, Bevattning, Mätning, Behandling, Anteckning och hela historiken.
+- Delning i upp till 4 delskiften, färgade efter gröda; ”Skördat?” när grödan är mogen.
 @help HJÄLP
 - En sektion i taget, med sökning; träffen visas mitt på skärmen.
 @map VÄDERKARTA
 - Kartorna Skiften, sökning och jordbävning: GPS-punkten, ⌖ och lager ≡; ▶ på Skiften-kartan.
 - Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.
 - Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
+- Lagerkolumn, teckenförklaring och ▶ som på kartan Skiften; ▶ spelar timmarna runt ögonblicket du trycker.
 @city ORTER
 - Långt tryck: bocka för, flytta med flyttecknet, Etikett (Hem, Gård eller ett eget namn) och Ta bort.
 @bell AVISERINGAR
 - Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
-- ⚙︎ › Aviseringar › Behörigheter öppnar sidan med behörigheter.
 @update UPPDATERINGAR
 - Uppdateringsläge ▾: Från Nedladdningar eller Från appen (med varning från Play Protect).
 - Efter en ny nedladdning hamnar den gamla APK:n i papperskorgen.
@@ -21,6 +25,8 @@ Nuvarande version: v.2.270 · 30.11.2026
 - Ett tryck: appen, uppdatering eller kompassen.
 @check INNAN DU BÖRJAR
 - Alla behörigheter på en sida.
+@gear INSTÄLLNINGAR
+- Inga Avancerade funktioner: Lantbrukare och Behörigheter i System och support; Jordbävningar och Widgetar i Varningar och beteende.
 = Visningsspråk: i ⚙︎ engelska och landets språk; Andra språk: landets övriga språk, de stora EU-språken, rumänska och telefonens (i USA bara engelska och spanska).
 
 Version 2 (v.2.000 – v.2.241)

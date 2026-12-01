@@ -1,16 +1,20 @@
-Versão atual: v.2.270 · 30.11.2026
-» Etiquetas e mover nas Localidades, Modo de atualização à escolha, GPS e camadas em todos os mapas, Ajuda com pesquisa; a tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+Versão atual: v.2.280 · 01.12.2026
+» Página Parcelas com culturas por subparcela, registos e colheita; mapas iguais em todo o lado; menu Definições mais simples; etiquetas e mover nas Localidades, Modo de atualização à escolha, GPS e camadas em todos os mapas, Ajuda com pesquisa; a tua posição GPS no mapa, resumo da manhã, atualizações verificadas e widgets decorados conforme o tempo.
+@parcel PARCELAS
+- A página Parcelas como Localidades: +, mapa, lixo, mover e ⇄ Exportar / Importar.
+- A página da parcela: cultura atual por subparcela, Rega, Medição, Tratamento, Nota e todo o histórico.
+- Divisão em até 4 subparcelas, coloridas pela cultura; «Colheste?» quando a cultura está madura.
 @help AJUDA
 - Uma secção de cada vez, com pesquisa; o resultado aparece no centro do ecrã.
 @map MAPA METEOROLÓGICO
 - Mapas de Parcelas, pesquisa e sismo: o ponto GPS, ⌖ e camadas ≡; ▶ no mapa de Parcelas.
 - O ponto azul é o teu telemóvel; o botão ⌖ centra o mapa em ti.
 - Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
+- Coluna de camadas, legenda e ▶ como no mapa Parcelas; ▶ reproduz as horas à volta do momento em que o premes.
 @city LOCALIDADES
 - Toque longo: marcar, mover com o sinal de mover, Etiqueta (Casa, Quinta ou um nome teu) e Apagar.
 @bell NOTIFICAÇÕES
 - Resumo da manhã (6–10): máx./mín., as melhores horas ao ar livre, biometeo.
-- ⚙︎ › Notificações › Permissões abre a página de permissões.
 @update ATUALIZAÇÕES
 - Modo de atualização ▾: Das Transferências ou Da app (com aviso do Play Protect).
 - Após uma nova transferência, o APK antigo vai para o lixo.
@@ -21,6 +25,8 @@ Versão atual: v.2.270 · 30.11.2026
 - Um toque: a app, atualizar ou a bússola.
 @check ANTES DE COMEÇAR
 - Todas as permissões numa página.
+@gear DEFINIÇÕES
+- Sem Funções avançadas: Agricultor e Permissões em Sistema e suporte; Sismos e Widgets em Alertas e comportamento.
 = Tutorial: no cartão Alertas: um tutorial curto do que mostra cada parte dos ecrãs. Em breve (cinzento por agora).
 
 Versão 2 (v.2.000 – v.2.241)

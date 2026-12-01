@@ -1,16 +1,20 @@
-Praegune versioon: v.2.270 · 30.11.2026
-» Sildid ja teisaldamine asulates, Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+Praegune versioon: v.2.280 · 01.12.2026
+» Leht Põllud osapõldude kultuuride, kirjete ja koristusega; kõikjal ühesugused kaardid; lihtsam Seadete menüü; sildid ja teisaldamine asulates, Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+@parcel PÕLLULAPID
+- Leht Põllud nagu Asulad: +, kaart, prügikast, liigutamine ja ⇄ Eksport / Import.
+- Põllu leht: praegune kultuur osapõldude kaupa, Niisutus, Mõõtmine, Pritsimine, Märkus ja kogu ajalugu.
+- Jagamine kuni 4 osapõlluks, värvitud kultuuri järgi; „Koristatud?“, kui kultuur on valmis.
 @help ABI
 - Üks jaotis korraga, otsinguga; leitu on ekraani keskel.
 @map ILMAKAART
 - Põldude, otsingu ja maavärina kaardid: GPS-punkt, ⌖ ja kihid ≡; ▶ põldude kaardil.
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
+- Kihtide veerg, legend ja ▶ nagu kaardil Põllud; ▶ mängib tunde vajutamise hetke ümber.
 @city ASULAD
 - Pikk vajutus: märgi, teisalda teisaldusmärgiga, Silt (Kodu, Talu või oma nimi) ja Kustuta.
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
-- ⚙︎ › Teavitused › Load avab lubade lehe.
 @update UUENDUSED
 - Uuendusrežiim ▾: Allalaadimistest või Rakendusest (Play Protecti hoiatusega).
 - Pärast uut allalaadimist läheb vana APK prügikasti.
@@ -21,6 +25,8 @@ Praegune versioon: v.2.270 · 30.11.2026
 - Puudutus: rakendus, värskendus või kompass.
 @check ENNE ALUSTAMIST
 - Kõik load ühel lehel.
+@gear SEADED
+- Täpsemaid funktsioone pole: Põllumees ja Load kohas Süsteem ja tugi; Maavärinad ja Vidinad kohas Hoiatused ja käitumine.
 = Täiendavad funktsioonid: kaart Asulate all: Põllumehe režiim ja Maavärinate leht.
 
 Versioon 2 (v.2.000 – v.2.241)

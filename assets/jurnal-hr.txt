@@ -1,16 +1,20 @@
-Trenutačna verzija: v.2.270 · 30.11.2026
-» Oznake i premještanje u Mjestima, Izbor načina ažuriranja, GPS i slojevi na svim kartama, Pomoć s pretragom; tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
+Trenutačna verzija: v.2.280 · 01.12.2026
+» Stranica Parcele s kulturama po podparcelama, zapisima i žetvom; iste karte posvuda; jednostavniji izbornik Postavke; oznake i premještanje u Mjestima, Izbor načina ažuriranja, GPS i slojevi na svim kartama, Pomoć s pretragom; tvoj GPS položaj na karti, jutarnji sažetak, provjerena ažuriranja i widgeti s ukrasom prema vremenu.
+@parcel PARCELE
+- Stranica Parcele kao Mjesta: +, karta, koš, pomicanje i ⇄ Izvoz / Uvoz.
+- Stranica parcele: trenutačna kultura po podparcelama, Navodnjavanje, Mjerenje, Tretman, Bilješka i cijela povijest.
+- Podjela na do 4 podparcele, obojene prema kulturi; „Jesi li obrao?” kad je kultura zrela.
 @help POMOĆ
 - Jedan odjeljak odjednom, s pretragom; pronađeno se prikazuje u sredini zaslona.
 @map VREMENSKA KARTA
 - Karte Parcele, pretraga i potres: GPS točka, ⌖ i slojevi ≡; ▶ na karti Parcela.
 - Plava točka je tvoj telefon; gumb ⌖ centrira kartu na tebe.
 - Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
+- Stupac slojeva, legenda i ▶ kao na karti Parcele; ▶ pušta sate oko trenutka pritiska.
 @city MJESTA
 - Dugi pritisak: označi, premjesti znakom za premještanje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši.
 @bell OBAVIJESTI
 - Jutarnji sažetak (6–10): maks./min., najbolji sati vani, biometeo.
-- ⚙︎ › Obavijesti › Dopuštenja otvara stranicu dopuštenja.
 @update AŽURIRANJA
 - Način ažuriranja ▾: Iz Preuzimanja ili Iz aplikacije (s upozorenjem Play Protecta).
 - Nakon novog preuzimanja stari APK ide u koš.
@@ -21,6 +25,8 @@ Trenutačna verzija: v.2.270 · 30.11.2026
 - Dodir: aplikacija, osvježavanje ili kompas.
 @check PRIJE POČETKA
 - Sva dopuštenja na jednoj stranici.
+@gear POSTAVKE
+- Bez Naprednih funkcija: Poljoprivrednik i Dopuštenja u Sustav i podrška; Potresi i Widgeti u Upozorenja i ponašanje.
 = Poboljšanja dizajna i ispravci prijavljenih pogrešaka.
 
 Verzija 2 (v.2.000 – v.2.241)

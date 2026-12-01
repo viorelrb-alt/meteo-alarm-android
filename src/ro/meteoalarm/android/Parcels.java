@@ -32,13 +32,17 @@ final class Parcels {
 		 */
 		String crop = "", sow = "";
 		int ctype = -1;
+		/** v2.280: the earliest sowing of its subparcels (the season's archive starts there), null: SOW. */
+		String seasonSow;
+		/** v2.280: as a subparcel ("4A"; "" the whole parcel). Not kept. */
+		String subCode = "";
 
 		String line() {
 			String c = "";
 			if (corners != null || crop.length() > 0 || sow.length() > 0) {
 				StringBuilder b = new StringBuilder("\t");
 				if (corners != null) for (int k = 0; k < corners.length / 2; k++) b.append(k > 0 ? ";" : "").append(corners[2 * k]).append(',').append(corners[2 * k + 1]);
-				if (crop.length() > 0 || sow.length() > 0) b.append('\t').append(crop.replace('\t', ' ').replace('\n', ' ')).append('\t').append(ctype).append('\t').append(sow);
+				if (crop.length() > 0 || sow.length() > 0) b.append('\t').append(crop.replace('\t', ' ').replace('\n', ' ')).append('\t').append(ctype).append('\t').append(sow).append(seasonSow != null ? "\t" + seasonSow : "");
 				c = b.toString();
 			}
 			return id + "\t" + name.replace('\t', ' ').replace('\n', ' ') + "\t" + lat + "\t" + lon + "\t" + (alerts ? 1 : 0) + c;
@@ -122,6 +126,7 @@ final class Parcels {
 						x.ctype = -1;
 					}
 					x.sow = p[8].length() == 10 ? p[8] : "";
+					if (p.length > 9 && p[9].length() == 10) x.seasonSow = p[9];
 				}
 				return x;
 			} catch (Exception e) {
@@ -161,13 +166,30 @@ final class Parcels {
 	 */
 	static List<Parcel> sorted(Context ctx) {
 		List<Parcel> l = all(ctx);
+		// v2.280 (Viorel 01.12): the order set on the Parcels page (moved by hand) first; the others after, by name.
+		final java.util.Map<Long, Integer> at = new java.util.HashMap<Long, Integer>();
+		String[] ord = prefs(ctx).getString("parcelOrder", "").split(",");
+		for (int k = 0; k < ord.length; k++) try {
+			if (ord[k].length() > 0) at.put(Long.parseLong(ord[k]), k);
+		} catch (NumberFormatException e) {
+			// skip
+		}
 		java.util.Collections.sort(l, new java.util.Comparator<Parcel>() {
 			public int compare(Parcel a, Parcel b) {
+				Integer x = at.get(a.id), y = at.get(b.id);
+				if (x != null || y != null) return x == null ? 1 : y == null ? -1 : x - y;
 				int c = natural(a.name, b.name);
 				return c != 0 ? c : Long.compare(a.id, b.id);
 			}
 		});
 		return l;
+	}
+
+	/** v2.280: the parcels' order (their ids) as moved on the Parcels page. */
+	static void order(Context ctx, List<Long> ids) {
+		StringBuilder b = new StringBuilder();
+		for (long id : ids) b.append(b.length() > 0 ? "," : "").append(id);
+		prefs(ctx).edit().putString("parcelOrder", b.toString()).apply();
 	}
 
 	static int natural(String a, String b) {
@@ -226,6 +248,7 @@ final class Parcels {
 		ctx.deleteFile(dataFile(id));
 		ctx.deleteFile(statsFile(id));
 		ctx.deleteFile(seasonFile(id));
+		CropStore.forget(ctx, id);
 		for (String part : new String[] { "forecast.json", "uv.json", "air.json", "warn.xml" }) ctx.deleteFile(Fetcher.parcelFile(id, part));
 		prefs(ctx).edit().remove("pmf_" + id).remove("pms_" + id).remove("pf_" + id).remove("pa_" + id).remove("pn_" + id + "_r").remove("pn_" + id + "_w").remove("pn_" + id + "_s").remove("pd_" + id).remove("pt_" + id).remove("pp_" + id).apply();
 	}
@@ -320,6 +343,7 @@ final class Parcels {
 		ctx.deleteFile(dataFile(id));
 		ctx.deleteFile(statsFile(id));
 		ctx.deleteFile(seasonFile(id));
+		CropStore.forget(ctx, id);
 		for (String part : new String[] { "forecast.json", "uv.json", "air.json", "warn.xml" }) ctx.deleteFile(Fetcher.parcelFile(id, part));
 		prefs(ctx).edit().remove("pmf_" + id).remove("pms_" + id).remove("pf_" + id).remove("pa_" + id).remove("pn_" + id + "_r").remove("pn_" + id + "_w").remove("pn_" + id + "_s").remove("pd_" + id).remove("pt_" + id).remove("pp_" + id).apply();
 	}
@@ -356,8 +380,8 @@ final class Parcels {
 	 * 1st of January, when planted before), at most a year back; "" without a sowing date.
 	 */
 	static String seasonStart(Parcel p, String today) {
-		if (p.sow.length() != 10) return "";
-		String s = p.sow;
+		String s = p.seasonSow != null && p.seasonSow.length() == 10 ? p.seasonSow : p.sow;
+		if (s.length() != 10) return "";
 		ro.meteoalarm.android.core.Agro.Crop c = p.crop();
 		if (c != null && c.type == ro.meteoalarm.android.core.Agro.TREES && s.compareTo(today.substring(0, 4) + "-01-01") < 0) s = today.substring(0, 4) + "-01-01";
 		String min = ro.meteoalarm.android.core.Agro.plus(today, -365);
@@ -440,7 +464,9 @@ final class Parcels {
 			Lang.apply(ctx);
 			SharedPreferences sp = prefs(ctx);
 			long now = System.currentTimeMillis();
+			if (farmer(ctx)) CropStore.migrate(ctx);
 			for (Parcel p : all(ctx)) {
+				if (farmer(ctx)) harvestAsk(ctx, p);
 				boolean pend = sp.getBoolean("pp_" + p.id, false);
 				// v3.30 (Viorel): a parcel's notifications only in farmer mode.
 				boolean due = p.alerts && farmer(ctx) && now - sp.getLong("pa_" + p.id, 0) >= ALERT_MS - 60000L;
@@ -474,6 +500,38 @@ final class Parcels {
 			}
 		} catch (Exception e) {
 			Log.e(ctx, "FERMIER", "verificarea parcelelor", e);
+		}
+	}
+
+	/**
+	 * v2.280: "Did you harvest?" as a notice, once a day at most, when a subparcel's crop is ripe (the
+	 * estimated or the farmer's harvest date has come); "Not yet" on the parcel page puts it off 7 days.
+	 */
+	static void harvestAsk(Context ctx, Parcel p) {
+		try {
+			String today = ro.meteoalarm.android.core.Crops.today();
+			SharedPreferences sp = prefs(ctx);
+			if (today.equals(sp.getString("ph_" + p.id, ""))) return;
+			ro.meteoalarm.android.core.Crops.State st = CropStore.state(ctx, p);
+			ro.meteoalarm.android.core.Agro.Days days = null;
+			for (int i = 0; i < st.subs.size(); i++) {
+				ro.meteoalarm.android.core.Crops.Sub s = st.subs.get(i);
+				ro.meteoalarm.android.core.Agro.Crop c = s.crop();
+				if (c == null) continue;
+				if (days == null) days = CropStore.days(ctx, p.id);
+				if (!ro.meteoalarm.android.core.Crops.harvestDue(s, ro.meteoalarm.android.core.Crops.harvestEst(c, s.sow, today, days, p.lat), today)) continue;
+				sp.edit().putString("ph_" + p.id, today).apply();
+				// Asked again in 7 days, unless the farmer answers sooner on the parcel page.
+				s.askAfter = ro.meteoalarm.android.core.Agro.plus(today, 7);
+				CropStore.save(ctx, p, st);
+				String where = st.split() ? ro.meteoalarm.android.core.Crops.code(p.name, s.code, true) : p.name;
+				Notifier.post(ctx, 3600 + (int) (p.id & 0xFFF), where + " | " + Tr.t("Did you harvest?", "Ai recoltat?"),
+						Tr.t(c.en, c.ro) + ": " + Tr.t("the crop should be ripe. Record the harvest on the parcel's page.", "cultura ar trebui să fie coaptă. Notează recolta pe pagina parcelei."));
+				Log.i(ctx, "FERMIER", "notificare recoltare: " + where + " (" + c.ro + ")");
+				return;
+			}
+		} catch (Exception e) {
+			Log.e(ctx, "FERMIER", "întrebarea de recoltare", e);
 		}
 	}
 

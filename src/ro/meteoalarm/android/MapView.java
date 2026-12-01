@@ -80,6 +80,9 @@ final class MapView extends View {
 		final String name;
 		/** v6.00: the parcel's 4 corners (lat, lon × 4), or null. */
 		double[] poly;
+		/** v2.280 (Viorel 01.12): the split lines (lat1, lon1, lat2, lon2) and the subparcels' colours, or null. */
+		java.util.List<double[]> cuts;
+		int[] cols;
 
 		Pin(long id, double lat, double lon, String name) {
 			this.id = id;
@@ -515,6 +518,7 @@ final class MapView extends View {
 		getParent().requestDisallowInterceptTouchEvent(true);
 		// v6.00: a finger on a corner of the new parcel moves that corner.
 		int am = e.getActionMasked();
+		if (splitPoly != null && splitTouch(e, am)) return true;
 		if (am == MotionEvent.ACTION_DOWN && corners != null) {
 			drag = -1;
 			float bd = 30 * dp;
@@ -689,7 +693,10 @@ final class MapView extends View {
 		else {
 			paint.setTextSize(13 * dp);
 			paint.setFakeBoldText(true);
-			for (Pin p : pins) if (p.poly != null) drawPoly(c, p.poly, world, left, top, false);
+			for (Pin p : pins) if (p.poly != null) {
+				if (p.cuts != null && !p.cuts.isEmpty() && p.cols != null) drawSplit(c, p.poly, p.cuts, p.cols, null, world, left, top, false);
+				else drawPoly(c, p.poly, world, left, top, false);
+			}
 			for (Pin p : pins) {
 				float px = (float) (wx(p.lon, world) - left), py = (float) (wy(p.lat, world) - top);
 				if (px < -60 * dp || px > w + 60 * dp || py < -10 * dp || py > h + 50 * dp) continue;
@@ -711,6 +718,7 @@ final class MapView extends View {
 			paint.setFakeBoldText(false);
 		}
 		if (corners != null) drawPoly(c, corners, world, left, top, true);
+		if (splitPoly != null) drawSplit(c, splitPoly, splitCuts, splitCols, splitLabels, world, left, top, true);
 		if (!Double.isNaN(markLat)) drawPin(c, (float) (wx(markLon, world) - left), (float) (wy(markLat, world) - top));
 		// The attribution the OpenStreetMap licence asks for.
 		drawLayerInfo(c, w, h, world, left, top);
@@ -1033,6 +1041,138 @@ final class MapView extends View {
 			c.drawCircle(x, y, 10 * dp, paint);
 		}
 		paint.setStyle(Paint.Style.FILL);
+	}
+
+	// --- v2.280 (Viorel 01.12, mockup 02): a parcel split in subparcels ------------------------------
+
+	/** The split being made: the parcel, its lines (moved with a finger along the edge), colours, labels. */
+	private double[] splitPoly;
+	private java.util.List<double[]> splitCuts;
+	private int[] splitCols;
+	private String[] splitLabels;
+	private SplitMoved splitMoved;
+	private int splitDrag = -1;
+
+	interface SplitMoved {
+		/** A point moved (LIVE: still under the finger). */
+		void moved(boolean live);
+	}
+
+	/** Shows parcel POLY with the split lines CUTS (changed here in place) and the pieces' COLS and LABELS. */
+	void setSplit(double[] poly, java.util.List<double[]> cuts, int[] cols, String[] labels, SplitMoved cb) {
+		splitPoly = poly;
+		splitCuts = cuts;
+		splitCols = cols;
+		splitLabels = labels;
+		splitMoved = cb;
+		invalidate();
+	}
+
+	void splitLook(int[] cols, String[] labels) {
+		splitCols = cols;
+		splitLabels = labels;
+		invalidate();
+	}
+
+	private boolean splitTouch(MotionEvent e, int am) {
+		if (am == MotionEvent.ACTION_DOWN) {
+			splitDrag = -1;
+			float bd = 32 * dp;
+			for (int k = 0; k < splitCuts.size() * 2; k++) {
+				double[] cut = splitCuts.get(k / 2);
+				float[] pp = pixelOf(cut[(k % 2) * 2], cut[(k % 2) * 2 + 1]);
+				float d = (float) Math.hypot(pp[0] - e.getX(), pp[1] - e.getY());
+				if (d < bd) {
+					bd = d;
+					splitDrag = k;
+				}
+			}
+			return splitDrag >= 0;
+		}
+		if (splitDrag < 0) return false;
+		if (am == MotionEvent.ACTION_MOVE && e.getPointerCount() == 1) {
+			double[] ll = latLonAt(e.getX(), e.getY());
+			double[] on = ro.meteoalarm.android.core.Crops.onEdge(splitPoly, ll[0], ll[1]);
+			double[] cut = splitCuts.get(splitDrag / 2);
+			cut[(splitDrag % 2) * 2] = on[0];
+			cut[(splitDrag % 2) * 2 + 1] = on[1];
+			if (splitMoved != null) splitMoved.moved(true);
+			invalidate();
+			return true;
+		}
+		if (am == MotionEvent.ACTION_UP || am == MotionEvent.ACTION_CANCEL || am == MotionEvent.ACTION_POINTER_DOWN) {
+			splitDrag = -1;
+			if (splitMoved != null) splitMoved.moved(false);
+			invalidate();
+			return true;
+		}
+		return true;
+	}
+
+	private android.graphics.Path pathOf(double[] q, double world, double left, double top) {
+		android.graphics.Path p = new android.graphics.Path();
+		for (int k = 0; k < q.length / 2; k++) {
+			float x = (float) (wx(q[2 * k + 1], world) - left), y = (float) (wy(q[2 * k], world) - top);
+			if (k == 0) p.moveTo(x, y);
+			else p.lineTo(x, y);
+		}
+		p.close();
+		return p;
+	}
+
+	/** The parcel's pieces in their colours, its outline, the dotted white lines; EDIT: the numbered points and the labels. */
+	private void drawSplit(Canvas c, double[] poly, java.util.List<double[]> cuts, int[] cols, String[] labels, double world, double left, double top, boolean edit) {
+		java.util.List<double[]> pcs = ro.meteoalarm.android.core.Crops.pieces(poly, cuts);
+		paint.setStyle(Paint.Style.FILL);
+		for (int i = 0; i < pcs.size(); i++) {
+			int col = cols != null && i < cols.length ? cols[i] : 0xFFB0B0A8;
+			paint.setColor((col & 0x00FFFFFF) | (edit ? 0xC8000000 : 0xA0000000));
+			c.drawPath(pathOf(pcs.get(i), world, left, top), paint);
+		}
+		paint.setStyle(Paint.Style.STROKE);
+		paint.setStrokeWidth(2.5f * dp);
+		paint.setColor(0xFFFFFFFF);
+		c.drawPath(pathOf(poly, world, left, top), paint);
+		paint.setStrokeWidth(2.2f * dp);
+		paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 7 * dp, 5 * dp }, 0));
+		for (double[] k : cuts) {
+			c.drawLine((float) (wx(k[1], world) - left), (float) (wy(k[0], world) - top), (float) (wx(k[3], world) - left), (float) (wy(k[2], world) - top), paint);
+		}
+		paint.setPathEffect(null);
+		paint.setStyle(Paint.Style.FILL);
+		if (!edit) return;
+		if (labels != null) for (int i = 0; i < pcs.size() && i < labels.length; i++) {
+			double[] ce = ro.meteoalarm.android.core.Crops.centre(pcs.get(i));
+			float x = (float) (wx(ce[1], world) - left), y = (float) (wy(ce[0], world) - top);
+			String[] two = labels[i].split("\n");
+			paint.setFakeBoldText(true);
+			paint.setTextAlign(Paint.Align.CENTER);
+			paint.setTextSize(19 * dp);
+			paint.setColor(0xFF1A1A1A);
+			c.drawText(two[0], x, y, paint);
+			if (two.length > 1) {
+				paint.setFakeBoldText(false);
+				paint.setTextSize(12.5f * dp);
+				c.drawText(two[1], x, y + 17 * dp, paint);
+			}
+			paint.setTextAlign(Paint.Align.LEFT);
+			paint.setFakeBoldText(false);
+		}
+		for (int k = 0; k < cuts.size() * 2; k++) {
+			double[] cut = cuts.get(k / 2);
+			float x = (float) (wx(cut[(k % 2) * 2 + 1], world) - left), y = (float) (wy(cut[(k % 2) * 2], world) - top);
+			paint.setColor(0x55000000);
+			c.drawCircle(x, y + 1.5f * dp, 14 * dp, paint);
+			paint.setColor(0xFFFFFFFF);
+			c.drawCircle(x, y, 14 * dp, paint);
+			paint.setColor(0xFF1A1A1A);
+			paint.setFakeBoldText(true);
+			paint.setTextSize(13 * dp);
+			paint.setTextAlign(Paint.Align.CENTER);
+			c.drawText(String.valueOf(k + 1), x, y + 4.6f * dp, paint);
+			paint.setTextAlign(Paint.Align.LEFT);
+			paint.setFakeBoldText(false);
+		}
 	}
 
 	/** The pin with its tip at X, Y: the terracotta of the app with a white middle. */

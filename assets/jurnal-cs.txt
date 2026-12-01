@@ -1,16 +1,20 @@
-Současná verze: v.2.270 · 30.11.2026
-» Štítky a přesouvání v Obcích, Volba režimu aktualizace, GPS a vrstvy na všech mapách, Nápověda s hledáním; tvoje poloha GPS na mapě, ranní souhrn, ověřené aktualizace a widgety se zdobením podle počasí.
+Současná verze: v.2.280 · 01.12.2026
+» Stránka Pozemky s plodinami na dílčích parcelách, záznamy a sklizní; mapy všude stejné; jednodušší menu Nastavení; štítky a přesouvání v Obcích, Volba režimu aktualizace, GPS a vrstvy na všech mapách, Nápověda s hledáním; tvoje poloha GPS na mapě, ranní souhrn, ověřené aktualizace a widgety se zdobením podle počasí.
+@parcel POZEMKY
+- Stránka Pozemky jako Obce: +, mapa, koš, přesun a ⇄ Export / Import.
+- Stránka parcely: současná plodina na dílčích parcelách, Závlaha, Měření, Ošetření, Poznámka a celá historie.
+- Rozdělení až na 4 dílčí parcely, obarvené podle plodiny; „Sklizeno?“, když je plodina zralá.
 @help NÁPOVĚDA
 - Jedna sekce najednou, s hledáním; nalezené se zobrazí uprostřed obrazovky.
 @map MAPA POČASÍ
 - Mapy Parcely, hledání a zemětřesení: bod GPS, ⌖ a vrstvy ≡; ▶ na mapě Parcely.
 - Modrá tečka je tvůj telefon; tlačítko ⌖ vystředí mapu na tebe.
 - Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
+- Sloupec vrstev, legenda a ▶ jako na mapě Pozemky; ▶ přehraje hodiny kolem okamžiku stisknutí.
 @city OBCE
 - Dlouhé podržení: zaškrtnutí, přesun značkou přesunu, Štítek (Domov, Farma nebo vlastní název) a Smazat.
 @bell OZNÁMENÍ
 - Ranní souhrn (6–10): max./min., nejlepší hodiny venku, biometeo.
-- ⚙︎ › Oznámení › Oprávnění otevře stránku oprávnění.
 @update AKTUALIZACE
 - Režim aktualizace ▾: Ze Stažených souborů nebo Z aplikace (s varováním Play Protect).
 - Po novém stažení jde starý APK do koše.
@@ -21,6 +25,8 @@ Současná verze: v.2.270 · 30.11.2026
 - Klepnutí: aplikace, aktualizace nebo kompas.
 @check NEŽ ZAČNETE
 - Všechna oprávnění na jedné stránce.
+@gear NASTAVENÍ
+- Bez Pokročilých funkcí: Zemědělec a Oprávnění v Systém a podpora; Zemětřesení a Widgety v Upozornění a chování.
 = Stránka Zemětřesení: otevře se hned s naposledy uloženými seznamy v telefonu a aktualizuje je na pozadí.
 
 Verze 2 (v.2.000 – v.2.241)

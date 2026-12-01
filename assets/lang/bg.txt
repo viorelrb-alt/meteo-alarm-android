@@ -1983,3 +1983,212 @@ unavailable	недостъпно
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Бутоните показват имената си 3 секунди, после само иконите; ‹ ги свива, › показва отново имената.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Легендата и часовете стоят на един ред долу на картата, еднакво широки в хоризонтален и вертикален изглед.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Отваря списъка с населени места; всяко има свой основен екран, в реда на списъка (първото: уиджети и известия). Лупа: картата с търсене (първо твоята държава), Подробности и Добави. Продължително натискане върху населено място или знакът за преместване горе отваря редактирането: отмяташ места, плъзгаш знака за преместване на карта нагоре или надолу, Етикет (Вкъщи, Ферма или твое име) и Изтрий (никога последното място).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Текуща култура
+ subparcels	 подпарцела
+Record	Запиши
+Irrigation	Напояване
+Measurement	Измерване
+Treatment	Третиране
+Note	Бележка
+Last records	Последни записи
+All the history ›	Цялата история ›
+no crop yet	още без култура
+variety 	сорт 
+day 	ден 
+to be sown 	за сеитба 
+not sown yet	още не е засято
+sown in 	засято през 
+choose it with the pencil (Edit)	избери я с молива (Редактиране)
+Phase: 	Фаза: 
+before emergence	преди поникване
+seen in the field	видяна на полето
+harvest ~	жътва ~
+Tap for the phase	Докосни за фазата
+Have you harvested the 	Ожъна ли: 
+Ripening estimated from 	Узряване по оценка от 
+Not yet	Още не
+Later	По-късно
+Where	Къде
+Whole parcel	Цялата парцела
+change	промени
+Time	Час
+Saved in the parcel's history	Записано в историята на парцелата
+Delete this record	Изтрий този запис
+Deleted; it can be brought back from the history's bin.	Изтрито; може да се върне от кошчето на историята.
+Note (optional)	Бележка (по избор)
+drip, 6 hours	капково, 6 часа
+The same as last time	Както миналия път
+whole parcel	цялата парцела
+1 mm on 1 ha = 10 m³ of water.	1 mm на 1 ha = 10 m³ вода.
+Write the amount	Въведи количеството
+m³ needs the parcel's area; write mm	За m³ трябва площта на парцелата; въведи mm
+Rain (gauge), mm	Дъжд (дъждомер), mm
+Soil moisture, %	Влажност на почвата, %
+Low temp., °C	Мин. темп., °C
+High temp., °C	Макс. темп., °C
+You saw	Видя
+Hail	Градушка
+Glaze ice	Поледица
+Pooling	Застояла вода
+The estimate for today: rain 	Оценката за днес: дъжд 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Попълни само това, което си измерил. Твоите стойности заменят оценката за този ден в статистиката и се показват като „измерено“.
+Fill in at least one value	Попълни поне една стойност
+Product	Препарат
+e.g. Fungicide X	напр. Фунгицид X
+Used before:	Използвани преди:
+Fungicide	Фунгицид
+Insecticide	Инсектицид
+Herbicide	Хербицид
+Foliar	Листен
+Dose (optional)	Доза (по избор)
+Write the product	Въведи препарата
+No hourly weather kept for that time.	Няма запазено почасово време за този момент.
+At 	В 
+no rain in 12 h	без дъжд за 12 ч
+rain in 12 h: 	дъжд за 12 ч: 
+good for spraying	добре за пръскане
+only with care	само внимателно
+not good for spraying	не е добре за пръскане
+what you saw or did	какво видя или направи
+Write the note	Напиши бележката
+Phase · 	Фаза · 
+Estimated: 	По оценка: 
+Have you seen another phase?	Видя ли друга фаза?
+Date seen	Дата на наблюдение
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Видяната фаза се показва със синя точка и влиза в историята; следващите оценки тръгват от нея.
+Harvest date	Дата на жътвата
+Yield (optional), t/ha	Добив (по избор), t/ha
+Total	Общо
+moisture 14%	влажност 14%
+ The other subparcels keep their crops.	 Другите подпарцели запазват културите си.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	След записа културата влиза в историята на парцелата, а нивата почива до следващата култура.
+estimated 	по оценка 
+hoarfrost	скреж
+hail	градушка
+glaze ice	поледица
+pooling	застояла вода
+Measured	Измерено
+Phase seen	Видяна фаза
+Sown	Засято
+Crop chosen	Избрана култура
+Harvested	Ожънато
+Parcel split	Парцелата е разделена
+Parcel joined back	Парцелата е обединена
+History started	Историята започна
+from the parcel's earlier data	от предишните данни на парцелата
+History · 	История · 
+Nothing recorded yet.	Още нищо не е записано.
+Deleted · tap to bring back	Изтрити · докосни за връщане
+A tap on a record changes its date or values, or deletes it.	Докосване на запис променя датата или стойностите му или го изтрива.
+Loading the hours…	Зареждане на часовете…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Колона вляво, както на картата Парцели: прибрана показва изгледа (Карта или Сателит), включения слой (с пръстен) и ⌄; докосване я отваря. Облаци, Температури и Дъжд (Сняг, когато вали сняг), по един; докосване на включения го изключва. Дъжд е сив, когато наблизо не вали сега, нито в следващите 2 часа.
+A choice, ⌃ or 5 seconds without a touch fold it.	Избор, ⌃ или 5 секунди без докосване я прибират.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Легендата и часовете са на един ред в долната част на картата, със същите заоблени ъгли като другите полета. Остават прибрани в тънка линия; докосване ги отваря за няколко секунди.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, в цвета на темата, отваря двете полета и пуска часовете един след друг: 6 преди и 6 след момента, в който го натиснеш (старите часове първо се изтеглят отново). След едно минаване се прибират. Еднакво на всички карти.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Картите Парцели, търсене и земетресения също показват синята ти точка; ⌖ центрира картата върху теб, ≡ избира Карта или Сателит и метеослой. С включен слой легендата и ▶ работят както на метеокартата.
+Parcels page	Страница Парцели
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Парцели отваря списъка с парцели, както Места. Всяка карта: име, площ, подпарцели, цветовете на културите, температура, оценка за пръскане и предупреждение.
+＋ adds a parcel on the map.	＋ добавя парцела на картата.
+The map shows all the parcels (see Parcels below).	Картата показва всички парцели (виж Парцели по-долу).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Кошчето пази изтритите парцели 15 дни; червената точка ги брои.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Знакът за местене или дълго натискане на карта отваря редакцията: отметни парцели, плъзни карта нагоре или надолу, Редактиране и Изтриване долу.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Експорт / Импорт: пренася места, парцели с историята на културите и настройки на друг телефон чрез файл.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Докосване на карта отваря страницата на парцелата; „Ожъна ли? ›“ пита за жътвата.
+Parcel page: crops	Страница на парцелата: култури
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ТЕКУЩА КУЛТУРА: карта за всяка подпарцела с фазата, лентата на сезона и очакваната жътва.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Докосване на карта на култура показва фазите; видяна фаза заменя оценката (синя точка).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Напояване: mm или m³, къде и „както миналия път“; влиза във водния баланс.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Измерване: дъжд, влажност или температура на почвата, измерени от теб; заменя оценките за този ден.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Третиране: препаратът (от твоя списък), видът и дозата; проверката казва дали времето позволява.
+Note: any text, with its date.	Бележка: всякакъв текст, с дата.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Под тях последните записи; Цялата история ги показва по години, редактира ги и връща изтритите.
+Split into subparcels	Разделяне на подпарцели
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Молив › РАЗДЕЛЯНЕ: до 4 подпарцели (напр. 4A–4D), всяка с култура, сорт, дата на сеитба и очаквана жътва.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	В сателитния изглед плъзни 2-те точки на линията по ръба; По дължина / По ширина я завърта, ± Втора линия добавя трето и четвърто парче; ✎ въвежда точките.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Всяко парче приема цвета на типа си култура (житни златисто, окопни зелено, зеленчуци оранжево, овощни и лозя виолетово, фуражни тюркоазено).
+The shares can be corrected by hand; the declared area is shared out by them.	Дяловете могат да се коригират на ръка; декларираната площ се разпределя по тях.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Готово, после Запиши на страницата за редакция; Обедини отново прави пак една парцела. Статистиката може да се види по подпарцели.
+Did you harvest?	Ожъна ли?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Когато културата би трябвало да е узряла (градусо-дни от сеитбата или датата, която си задал), страницата на парцелата и известие питат веднъж; Още не пита отново след 7 дни. Да записва жътвата и подпарцелата е готова за нова култура.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Бутонът карта на страницата Парцели: картата с картите на парцелите (портрет ред долу, пейзаж колона вдясно). Пазят се само на този телефон.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Лентата в долната част на прозореца: Уиджети, Разрешения, Дневник, Актуализация, Сподели, Помощ, Относно. Издърпана нагоре показва имената под иконите.
+Location, Notifications and Run in the background on one page, each with Allow.	Местоположение, Известия и Работа във фон на една страница, всяко с Разреши.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	На страницата Парцели бутонът ⇄ горе: пренася твоите места, любими, парцели (с историята на културите) и настройки на друго устройство чрез файл.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Можеш да експортираш настройките на приложението (места, любими, парцели и предпочитания, всичко настроено на едно устройство) и лесно да ги импортираш на второ устройство с Android или при смяна на телефона: ⚙︎ › Парцели › ⇄ Експорт / Импорт.
+Area from the corners	Площ от ъглите
+Declared area	Декларирана площ
+ha, optional	ha, по избор
+Declared area, hectares	Декларирана площ, хектари
+The statistics use the declared area when there is one.	Статистиката използва декларираната площ, когато има такава.
+Split	Разделяне
+Not split	Неразделена
+one crop on the whole parcel	една култура на цялата парцела
+Put the parcel's corners on the map first.	Първо постави ъглите на парцелата на картата.
+Join back	Обедини отново
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Промяната на културата или датата на сеитба се записва в историята на парцелата; предишните факти остават там.
+Crop · 	Култура · 
+Variety / hybrid	Сорт / хибрид
+optional	по избор
+Harvest (set by you)	Жътва (зададена от теб)
+Estimated harvest (from degree-days)	Очаквана жътва (по градусо-дни)
+Auto	Авто
+Join the parcel back?	Обединяване на парцелата?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Разделителните линии изчезват; парцелата запазва културата на първата подпарцела. Историята пази фактите на всяка подпарцела.
+Join	Обедини
+the crop should be ripe. Record the harvest on the parcel's page.	културата би трябвало да е узряла. Запиши жътвата на страницата на парцелата.
+Show the legend	Покажи легендата
+Select parcels	Избери парцели
+1 selected	1 избрана
+The parcels on the map	Парцелите на картата
+Bin: deleted parcels, restore	Кошче: изтрити парцели, възстановяване
+Edit the parcels: move, edit, delete	Редактиране на парцелите: местене, редакция, изтриване
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Още няма парцели. Добави първата: мястото ѝ на картата, ъглите, после културата.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Докосни парцела, за да я отметнеш. Задръж знака за местене вдясно и плъзни нагоре или надолу: редът на списъка е редът на екраните на парцелите.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Докосни парцела, за да я отвориш; задръж я, за да местиш, редактираш или триеш парцели.
+Tick one parcel to edit it.	Отметни една парцела, за да я редактираш.
+Tick the parcels to delete.	Отметни парцелите за изтриване.
+no crop	без култура
+Good 	Добре 
+wind	вятър
+frost	слана
+cold	студ
+heat	жега
+No spraying: 	Без пръскане: 
+No spraying	Без пръскане
+Have you harvested?	Ожъна ли?
+Have you harvested? ›	Ожъна ли? ›
++ irrigation 	+ напояване 
+Moved to the bin: 	Преместени в кошчето: 
+Back without changes	Назад без промени
+Split 	Раздели: 
+Split points	Точки на разделяне
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Плъзни точка по ръба или въведи координатите ѝ (✎). Цветовете следват типа култура на всяка подпарцела.
+Shares	Дялове
+Length + width	Дължина + ширина
+Along the length	По дължина
+Across	По ширина
+Second line	Втора линия
+winter cereals	есенни житни
+row crops	окопни
+vegetables	зеленчуци
+orchard / vine	овощни / лозя
+forage	фуражни
+Type the coordinates of point 	Въведи координатите на точка 
+Correct the share	Коригирай дяла
+Share of 	Дял на 
+Share of the parcel (%)	Дял от парцелата (%)
+empty: from the lines	празно: по линиите
+Leave it empty to work it out from the lines.	Остави празно, за да се изчисли по линиите.
+Point 	Точка 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Точката се поставя на ръба на парцелата, на мястото, най-близо до тези координати.
+Check the numbers	Провери числата
+The line does not cut the parcel: move its points onto two different sides.	Линията не пресича парцелата: постави точките ѝ на две различни страни.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Място, фон, цветове
+Rain, snow, warnings, earthquakes, updates	Дъжд, сняг, предупреждения, земетресения, актуализации
+Farmer	Фермер
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Сигнали и поведение, първият ред, показан докато Известия е включено: страницата с последните земетресения наоколо. Известия съобщава и за земетресения до 300 km, проверявани на 10 минути, и нощем при изгасен екран; ревизирана магнитуд обновява известието.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Фермер в ⚙︎ › Система и поддръжка го включва или изключва (запълнен, докато е включен); бутонът с листо до бутоните го изключва. Всеки час е широко поле с времето и дъжда му. Изборът на друго място запазва режим фермер.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Задръж уиджета › Настройки или ⚙︎ › Сигнали и поведение › Уиджети: място, фон, цветове (според времето, на телефона, темата на приложението или тъмни).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Лентата в долната част на прозореца: Фермер, Разрешения, Дневник, Актуализация, Сподели, Помощ, Относно. Издърпана нагоре показва имената под иконите.

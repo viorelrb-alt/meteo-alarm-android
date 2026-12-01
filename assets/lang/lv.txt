@@ -1983,3 +1983,212 @@ unavailable	nav pieejams
 The buttons show their names for 3 seconds, then only their icons; ‹ folds them, › shows the names again.	Pogas 3 sekundes rāda nosaukumus, pēc tam tikai ikonas; ‹ tās sakļauj, › atkal rāda nosaukumus.
 The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.	Leģenda un stundas ir vienā rindā kartes apakšā, ainavas režīmā tikpat platas kā portreta.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atver apdzīvoto vietu sarakstu; katrai ir savs galvenais ekrāns saraksta secībā (pirmajai: logrīki un paziņojumi). Lupa: karte ar meklēšanu (vispirms tava valsts), Sīkāk un Pievienot. Ilgs spiediens uz vietas vai pārvietošanas zīme augšā atver rediģēšanu: atzīmē vietas, velc kartītes pārvietošanas zīmi augšup vai lejup, Etiķete (Mājas, Saimniecība vai tavs nosaukums) un Dzēst (nekad pēdējo vietu).
+# v2.280: Parcels page, crops per subparcel, records, harvest, split, maps like Parcels, Permissions
+Current crop	Pašreizējā kultūra
+ subparcels	 apakšlauki
+Record	Reģistrēt
+Irrigation	Apūdeņošana
+Measurement	Mērījums
+Treatment	Apstrāde
+Note	Piezīme
+Last records	Pēdējie ieraksti
+All the history ›	Visa vēsture ›
+no crop yet	vēl nav kultūras
+variety 	šķirne 
+day 	diena 
+to be sown 	jāsēj 
+not sown yet	vēl nav iesēts
+sown in 	iesēts: 
+choose it with the pencil (Edit)	izvēlies to ar zīmuli (Rediģēt)
+Phase: 	Fāze: 
+before emergence	pirms sadīgšanas
+seen in the field	redzēts laukā
+harvest ~	raža ~
+Tap for the phase	Pieskaries, lai redzētu fāzi
+Have you harvested the 	Novākts: 
+Ripening estimated from 	Gatavība aplēsta no 
+Not yet	Vēl nē
+Later	Vēlāk
+Where	Kur
+Whole parcel	Viss lauks
+change	mainīt
+Time	Laiks
+Saved in the parcel's history	Saglabāts lauka vēsturē
+Delete this record	Dzēst šo ierakstu
+Deleted; it can be brought back from the history's bin.	Izdzēsts; to var atgūt no vēstures atkritnes.
+Note (optional)	Piezīme (nav obligāta)
+drip, 6 hours	pilienveida, 6 stundas
+The same as last time	Tāpat kā iepriekš
+whole parcel	viss lauks
+1 mm on 1 ha = 10 m³ of water.	1 mm uz 1 ha = 10 m³ ūdens.
+Write the amount	Ieraksti daudzumu
+m³ needs the parcel's area; write mm	m³ vajag lauka platību; ieraksti mm
+Rain (gauge), mm	Lietus (mērītājs), mm
+Soil moisture, %	Augsnes mitrums, %
+Low temp., °C	Min. temp., °C
+High temp., °C	Maks. temp., °C
+You saw	Tu redzēji
+Hail	Krusa
+Glaze ice	Apledojums
+Pooling	Pārmitrums
+The estimate for today: rain 	Šodienas aplēse: lietus 
+Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as "measured".	Aizpildi tikai to, ko izmērīji. Tavas vērtības aizstāj tās dienas aplēsi statistikā un tiek rādītas kā “izmērīts”.
+Fill in at least one value	Aizpildi vismaz vienu vērtību
+Product	Līdzeklis
+e.g. Fungicide X	piem., Fungicīds X
+Used before:	Lietoti iepriekš:
+Fungicide	Fungicīds
+Insecticide	Insekticīds
+Herbicide	Herbicīds
+Foliar	Lapu
+Dose (optional)	Deva (nav obligāta)
+Write the product	Ieraksti līdzekli
+No hourly weather kept for that time.	Šim laikam nav saglabāti stundu laikapstākļi.
+At 	Plkst. 
+no rain in 12 h	nav lietus 12 h
+rain in 12 h: 	lietus 12 h laikā: 
+good for spraying	piemērots smidzināšanai
+only with care	tikai uzmanīgi
+not good for spraying	nav piemērots smidzināšanai
+what you saw or did	ko redzēji vai darīji
+Write the note	Uzraksti piezīmi
+Phase · 	Fāze · 
+Estimated: 	Aplēsts: 
+Have you seen another phase?	Vai redzēji citu fāzi?
+Date seen	Redzēšanas datums
+The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.	Redzētā fāze tiek rādīta ar zilu punktu un nonāk vēsturē; nākamās aplēses sākas no tās.
+Harvest date	Ražas novākšanas datums
+Yield (optional), t/ha	Raža (nav obligāta), t/ha
+Total	Kopā
+moisture 14%	mitrums 14%
+ The other subparcels keep their crops.	 Pārējie apakšlauki saglabā savas kultūras.
+After saving, the crop goes into the parcel's history and the field rests until the next crop.	Pēc saglabāšanas kultūra nonāk lauka vēsturē, un lauks atpūšas līdz nākamajai kultūrai.
+estimated 	aplēsts 
+hoarfrost	sarma
+hail	krusa
+glaze ice	apledojums
+pooling	pārmitrums
+Measured	Izmērīts
+Phase seen	Redzēta fāze
+Sown	Iesēts
+Crop chosen	Izvēlēta kultūra
+Harvested	Novākts
+Parcel split	Lauks sadalīts
+Parcel joined back	Lauks atkal apvienots
+History started	Vēsture sākta
+from the parcel's earlier data	no lauka iepriekšējiem datiem
+History · 	Vēsture · 
+Nothing recorded yet.	Vēl nekas nav reģistrēts.
+Deleted · tap to bring back	Izdzēstie · pieskaries, lai atgūtu
+A tap on a record changes its date or values, or deletes it.	Pieskāriens ierakstam maina tā datumu vai vērtības vai to izdzēš.
+Loading the hours…	Ielādē stundas…
+A column at the left, as on the Parcels map: folded it shows the view (Map or Satellite), the layer that is on (with a ring) and ⌄; a tap opens it. Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours.	Kolonna pa kreisi, kā kartē Lauki: sakļauta tā rāda skatu (Karte vai Satelīts), ieslēgto slāni (ar gredzenu) un ⌄; pieskāriens to atver. Mākoņi, Temperatūras un Lietus (Sniegs, kad snieg), pa vienam; pieskāriens ieslēgtajam to izslēdz. Lietus ir pelēks, ja tuvumā nelīst ne tagad, ne nākamajās 2 stundās.
+A choice, ⌃ or 5 seconds without a touch fold it.	Izvēle, ⌃ vai 5 sekundes bez pieskāriena to sakļauj.
+The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.	Leģenda un stundas ir vienā rindā kartes apakšā, ar tādiem pašiem noapaļotiem stūriem kā citiem lodziņiem. Tās paliek sakļautas tievā līnijā; pieskāriens tās atver uz dažām sekundēm.
+▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, tēmas krāsā, atver abus lodziņus un atskaņo stundas vienu pēc otras: 6 pirms un 6 pēc brīža, kad to nospied (vecākās stundas vispirms lejupielādē no jauna). Pēc viena gājiena tās sakļaujas. Vienādi visās kartēs.
+The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kartes Lauki, meklēšana un zemestrīces arī rāda tavu zilo punktu; ⌖ centrē karti uz tevi, ≡ izvēlas Karti vai Satelītu un laikapstākļu slāni. Ar ieslēgtu slāni leģenda un ▶ darbojas kā laikapstākļu kartē.
+Parcels page	Lapa Lauki
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Lauki atver lauku sarakstu, kā Vietas. Katra kartīte: nosaukums, platība, apakšlauki, kultūru krāsas, temperatūra, smidzināšanas vērtējums un brīdinājums.
+＋ adds a parcel on the map.	＋ pievieno lauku kartē.
+The map shows all the parcels (see Parcels below).	Karte rāda visus laukus (sk. Lauki zemāk).
+The bin keeps deleted parcels 15 days; its red dot counts them.	Atkritne glabā izdzēstos laukus 15 dienas; sarkanais punkts tos skaita.
+The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Pārvietošanas zīme vai ilgs spiediens uz kartītes atver rediģēšanu: atzīmē laukus, velc kartīti uz augšu vai leju, apakšā Rediģēt un Dzēst.
+⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksports / Imports: pārnes vietas, laukus ar to kultūru vēsturi un iestatījumus uz citu tālruni ar failu.
+A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Pieskāriens kartītei atver lauka lapu; “Novākts? ›” jautā par ražu.
+Parcel page: crops	Lauka lapa: kultūras
+CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	PAŠREIZĒJĀ KULTŪRA: kartīte katram apakšlaukam ar fāzi, sezonas joslu un aplēsto ražu.
+A tap on a crop card shows its phases; a seen phase replaces the estimate (blue dot).	Pieskāriens kultūras kartītei rāda fāzes; redzēta fāze aizstāj aplēsi (zils punkts).
+Irrigation: mm or m³, where, and “same as last time”; it enters the water balance.	Apūdeņošana: mm vai m³, kur un “tāpat kā iepriekš”; tā ieiet ūdens bilancē.
+Measurement: rain, soil moisture or temperature measured by you; it replaces the estimates for that day.	Mērījums: tevis izmērīts lietus, augsnes mitrums vai temperatūra; tas aizstāj tās dienas aplēses.
+Treatment: the product (from your list), its type and dose; the spray check says if the weather allows it.	Apstrāde: līdzeklis (no tava saraksta), veids un deva; pārbaude pasaka, vai laikapstākļi to atļauj.
+Note: any text, with its date.	Piezīme: jebkurš teksts ar datumu.
+Last records under them; All history shows them by year, edits them and restores deleted ones.	Zem tām pēdējie ieraksti; Visa vēsture tos rāda pa gadiem, rediģē tos un atgūst izdzēstos.
+Split into subparcels	Sadalīšana apakšlaukos
+Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.	Zīmulis › SADALĪŠANA: līdz 4 apakšlaukiem (piem., 4A–4D), katram sava kultūra, šķirne, sējas datums un aplēstā raža.
+On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.	Satelīta skatā velc līnijas 2 punktus gar malu; Gareniski / Šķērsām to pagriež, ± Otrā līnija pievieno trešo un ceturto gabalu; ✎ ieraksta punktus.
+Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).	Katrs gabals iegūst sava kultūras veida krāsu (graudaugi zelta, rušināmie zaļa, dārzeņi oranža, augļudārzi un vīnogulāji violeta, lopbarības kultūras tirkīza).
+The shares can be corrected by hand; the declared area is shared out by them.	Daļas var labot ar roku; deklarētā platība tiek sadalīta pēc tām.
+Done, then Save on the edit page; Join again makes one parcel back. Statistics can be seen per subparcel.	Gatavs, tad Saglabāt rediģēšanas lapā; Apvienot atkal atkal izveido vienu lauku. Statistiku var skatīt pa apakšlaukiem.
+Did you harvest?	Novākts?
+When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.	Kad kultūrai vajadzētu būt gatavai (siltuma summa kopš sējas vai tevis noteiktais datums), lauka lapa un paziņojums pajautā vienreiz; Vēl nē jautā vēlreiz pēc 7 dienām. Jā reģistrē ražu, un apakšlauks ir gatavs jaunai kultūrai.
+The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kartes poga lapā Lauki: karte ar lauku kartītēm (vertikāli rinda apakšā, horizontāli kolonna pa labi). Glabājas tikai šajā tālrunī.
+The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Josla loga apakšā: Logrīki, Atļaujas, Žurnāls, Atjaunināšana, Kopīgot, Palīdzība, Par. Pavilkta uz augšu, tā rāda nosaukumus zem ikonām.
+Location, Notifications and Run in the background on one page, each with Allow.	Atrašanās vieta, Paziņojumi un Darbība fonā vienā lapā, katram poga Atļaut.
+On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lapā Lauki augšējā poga ⇄: pārnes tavas vietas, izlasi, laukus (ar to kultūru vēsturi) un iestatījumus uz citu ierīci ar failu.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › ⇄ Eksports / Imports.
+Area from the corners	Platība no stūriem
+Declared area	Deklarētā platība
+ha, optional	ha, nav obligāta
+Declared area, hectares	Deklarētā platība, hektāri
+The statistics use the declared area when there is one.	Statistika izmanto deklarēto platību, ja tāda ir.
+Split	Sadalīšana
+Not split	Nav sadalīts
+one crop on the whole parcel	viena kultūra visā laukā
+Put the parcel's corners on the map first.	Vispirms novieto lauka stūrus kartē.
+Join back	Apvienot atkal
+Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kultūras vai sējas datuma maiņa tiek ierakstīta lauka vēsturē; iepriekšējie fakti tur paliek.
+Crop · 	Kultūra · 
+Variety / hybrid	Šķirne / hibrīds
+optional	nav obligāts
+Harvest (set by you)	Raža (tevis noteikta)
+Estimated harvest (from degree-days)	Aplēstā raža (no siltuma summas)
+Auto	Auto
+Join the parcel back?	Apvienot lauku atkal?
+The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Dalīšanas līnijas pazūd; lauks saglabā pirmā apakšlauka kultūru. Vēsture glabā katra apakšlauka faktus.
+Join	Apvienot
+the crop should be ripe. Record the harvest on the parcel's page.	kultūrai vajadzētu būt gatavai. Reģistrē ražu lauka lapā.
+Show the legend	Rādīt leģendu
+Select parcels	Atlasīt laukus
+1 selected	1 atlasīts
+The parcels on the map	Lauki kartē
+Bin: deleted parcels, restore	Atkritne: izdzēstie lauki, atjaunot
+Edit the parcels: move, edit, delete	Rediģēt laukus: pārvietot, rediģēt, dzēst
+No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.	Vēl nav lauku. Pievieno pirmo: tā vietu kartē, stūrus, tad kultūru.
+Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.	Pieskaries laukam, lai to atzīmētu. Turi pārvietošanas zīmi pa labi un velc uz augšu vai leju: saraksta secība ir lauku ekrānu secība.
+Tap a parcel to open it; hold it to move, edit or delete parcels.	Pieskaries laukam, lai to atvērtu; turi to, lai pārvietotu, rediģētu vai dzēstu laukus.
+Tick one parcel to edit it.	Atzīmē vienu lauku, lai to rediģētu.
+Tick the parcels to delete.	Atzīmē dzēšamos laukus.
+no crop	nav kultūras
+Good 	Labi 
+wind	vējš
+frost	salna
+cold	aukstums
+heat	karstums
+No spraying: 	Nesmidzināt: 
+No spraying	Nesmidzināt
+Have you harvested?	Novākts?
+Have you harvested? ›	Novākts? ›
++ irrigation 	+ apūdeņošana 
+Moved to the bin: 	Pārvietoti uz atkritni: 
+Back without changes	Atpakaļ bez izmaiņām
+Split 	Sadalīt: 
+Split points	Dalīšanas punkti
+Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Velc punktu gar malu vai ieraksti tā koordinātas (✎). Krāsas atbilst katra apakšlauka kultūras veidam.
+Shares	Daļas
+Length + width	Garums + platums
+Along the length	Gareniski
+Across	Šķērsām
+Second line	Otrā līnija
+winter cereals	ziemāji
+row crops	rušināmās kultūras
+vegetables	dārzeņi
+orchard / vine	augļudārzs / vīnogulāji
+forage	lopbarības kultūras
+Type the coordinates of point 	Ieraksti punkta koordinātas: 
+Correct the share	Labot daļu
+Share of 	Daļa: 
+Share of the parcel (%)	Daļa no lauka (%)
+empty: from the lines	tukšs: no līnijām
+Leave it empty to work it out from the lines.	Atstāj tukšu, lai aprēķinātu no līnijām.
+Point 	Punkts 
+The point is put on the parcel's edge, at the place nearest to these coordinates.	Punkts tiek novietots uz lauka malas, vietā, kas ir vistuvāk šīm koordinātām.
+Check the numbers	Pārbaudi skaitļus
+The line does not cut the parcel: move its points onto two different sides.	Līnija nešķērso lauku: novieto tās punktus uz divām dažādām malām.
+# v2.280: settings menu without Advanced functions (Farmer, Earthquakes, Widgets)
+Town, background, colours	Vieta, fons, krāsas
+Rain, snow, warnings, earthquakes, updates	Lietus, sniegs, brīdinājumi, zemestrīces, atjauninājumi
+Farmer	Lauksaimnieks
+⚙︎ › Alerts & behaviour, the first row, shown while Notifications is on: the page of the recent earthquakes around. Notifications also brings the earthquakes within 300 km of your place, checked every 10 minutes, also at night with the screen off; a revised magnitude updates the notice.	⚙︎ › Brīdinājumi un darbība, pirmā rinda, redzama, kamēr Paziņojumi ir ieslēgti: apkārtnes neseno zemestrīču lapa. Paziņojumi ziņo arī par zemestrīcēm 300 km rādiusā, pārbaude ik pēc 10 minūtēm, arī naktī ar izslēgtu ekrānu; precizēts magnitūds atjaunina paziņojumu.
+Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.	Lauksaimnieks sadaļā ⚙︎ › Sistēma un atbalsts to ieslēdz vai izslēdz (aizpildīts, kamēr ieslēgts); lapas poga blakus pogām to izslēdz. Katra stunda ir plats lodziņš ar tās laikapstākļiem un lietu. Citas vietas izvēle saglabā lauksaimnieka režīmu.
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).	Turi logrīku › Iestatījumi vai ⚙︎ › Brīdinājumi un darbība › Logrīki: vieta, fons, krāsas (pēc laikapstākļiem, tālruņa, lietotnes tēmas vai tumšas).
+The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Josla loga apakšā: Lauksaimnieks, Atļaujas, Žurnāls, Atjaunināšana, Kopīgot, Palīdzība, Par. Pavilkta uz augšu, tā rāda nosaukumus zem ikonām.

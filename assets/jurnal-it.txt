@@ -1,16 +1,20 @@
-Versione attuale: v.2.270 · 30.11.2026
-» Etichette e spostamento in Località, Modalità di aggiornamento a scelta, GPS e livelli su tutte le mappe, Aiuto con ricerca; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+Versione attuale: v.2.280 · 01.12.2026
+» Pagina Appezzamenti con colture per sottoparcella, registrazioni e raccolta; mappe uguali ovunque; menu Impostazioni semplificato; etichette e spostamento in Località, Modalità di aggiornamento a scelta, GPS e livelli su tutte le mappe, Aiuto con ricerca; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+@parcel PARTICELLE
+- La pagina Appezzamenti come Località: +, mappa, cestino, sposta e ⇄ Esporta / Importa.
+- La pagina della parcella: coltura attuale per sottoparcella, Irrigazione, Misurazione, Trattamento, Nota e tutta la cronologia.
+- Divisione fino a 4 sottoparcelle, colorate secondo la coltura; «Raccolto?» quando la coltura è matura.
 @help AIUTO
 - Una sezione alla volta, con ricerca; il risultato appare al centro dello schermo.
 @map MAPPA METEO
 - Mappe Appezzamenti, ricerca e terremoto: il punto GPS, ⌖ e livelli ≡; ▶ sulla mappa Appezzamenti.
 - Il punto blu è il tuo telefono; il pulsante ⌖ centra la mappa su di te.
 - Neve al posto di Pioggia quando nevica; la barra dei colori segna l'intervallo sulla mappa.
+- Colonna dei livelli, legenda e ▶ come sulla mappa Appezzamenti; ▶ riproduce le ore attorno al momento in cui lo premi.
 @city LOCALITÀ
 - Pressione lunga: spunta, sposta con il segno di spostamento, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina.
 @bell NOTIFICHE
 - Riepilogo del mattino (6–10): max/min, le ore migliori all'aperto, biometeo.
-- ⚙︎ › Notifiche › Autorizzazioni apre la pagina delle autorizzazioni.
 @update AGGIORNAMENTI
 - Modalità di aggiornamento ▾: Dai Download o Dall'app (con avviso di Play Protect).
 - Dopo un nuovo download, il vecchio APK va nel cestino.
@@ -21,6 +25,8 @@ Versione attuale: v.2.270 · 30.11.2026
 - Un tocco: l'app, l'aggiornamento o la bussola.
 @check PRIMA DI INIZIARE
 - Tutti i permessi in una pagina.
+@gear IMPOSTAZIONI
+- Niente più Funzioni avanzate: Agricoltore e Autorizzazioni in Sistema e assistenza; Terremoti e Widget in Allerte e comportamento.
 = Tutorial: nella scheda Allerte: un breve tutorial di ciò che mostra ogni parte delle schermate. Prossimamente (per ora grigio).
 
 Versione 2 (v.2.000 – v.2.241)

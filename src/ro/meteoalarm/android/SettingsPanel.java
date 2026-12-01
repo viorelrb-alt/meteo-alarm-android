@@ -1215,6 +1215,21 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** A row of the fixed bar: plain icons with their name under them. ICONS: one name, or "a>b" for two with › between. */
+	/** v2.280 (Viorel 01.12): the bar's button that is on (Farmer), drawn full in the theme's colour; null none. */
+	private String footOn;
+
+	void footOn(String icon) {
+		footOn = icon;
+	}
+
+	/** The disc behind a bar button that is on. */
+	private android.graphics.drawable.Drawable onDisc() {
+		GradientDrawable g = new GradientDrawable();
+		g.setShape(GradientDrawable.OVAL);
+		g.setColor(Theme.accent(dark));
+		return g;
+	}
+
 	void footRow(String[] icons, String[] labels, final Runnable[] taps) {
 		LinearLayout r = footMode == 2 && oneRow != null ? oneRow : new LinearLayout(getContext());
 		r.setGravity(footMode == 2 ? Gravity.CENTER_VERTICAL : Gravity.TOP);
@@ -1236,10 +1251,15 @@ final class SettingsPanel extends FrameLayout {
 					ic.addView(ch, new LinearLayout.LayoutParams(px(13 * zk), px(13 * zk)));
 				}
 				View v = new View(getContext());
-				v.setBackground(AnimIcon.of(getContext().getAssets(), parts[j], accent()));
+				boolean on = icons[i].equals(footOn);
+				v.setBackground(AnimIcon.of(getContext().getAssets(), parts[j], on ? Theme.onAcc(dark) : accent()));
 				ic.addView(v, new LinearLayout.LayoutParams(is, is));
 			}
-			col.addView(ic, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, is));
+			if (icons[i].equals(footOn)) {
+				ic.setBackground(onDisc());
+				ic.setPadding(px(6), px(6), px(6), px(6));
+			}
+			col.addView(ic, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, icons[i].equals(footOn) ? is + px(12) : is));
 			TextView t = role("foot", text(getContext(), 12 * zk, false));
 			t.setText(labels[i]);
 			t.setTextColor(ink());
@@ -1258,8 +1278,16 @@ final class SettingsPanel extends FrameLayout {
 			if (compact != null) {
 				// The same in the one row: one icon each (Export / Import: two arrows).
 				View v = new View(getContext());
-				v.setBackground(AnimIcon.of(getContext().getAssets(), icons[i].contains(">") ? "transfer" : icons[i], accent()));
+				boolean on = icons[i].equals(footOn);
+				v.setBackground(AnimIcon.of(getContext().getAssets(), icons[i].contains(">") ? "transfer" : icons[i], on ? Theme.onAcc(dark) : accent()));
 				FrameLayout cell = new FrameLayout(getContext());
+				if (on) {
+					View d = new View(getContext());
+					d.setBackground(onDisc());
+					FrameLayout.LayoutParams dl = new FrameLayout.LayoutParams(is + px(12), is + px(12));
+					dl.gravity = Gravity.CENTER;
+					cell.addView(d, dl);
+				}
 				cell.setPadding(0, px(8), 0, px(8));
 				cell.setContentDescription(labels[i]);
 				FrameLayout.LayoutParams vl = new FrameLayout.LayoutParams(is, is);

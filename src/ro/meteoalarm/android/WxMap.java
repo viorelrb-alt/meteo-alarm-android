@@ -39,6 +39,10 @@ final class WxMap {
 	private double[] poly;
 	/** v2.270: the compact legend's box as parts of the map's width (Screen.wxLeg), null = the usual legend. */
 	float[] leg;
+	/** v2.280 (Viorel 01.12): a split parcel's lines and its subparcels' colours (null: not split). */
+	java.util.List<double[]> cuts;
+	int[] cols;
+	private String splitSig = "";
 	/** v2.280 (Viorel 01.12): the map's look (MapView.setStyle: 0 map, 1 satellite). */
 	int style;
 
@@ -107,6 +111,13 @@ final class WxMap {
 			onMe = useMe;
 			again = true;
 		}
+		StringBuilder sig = new StringBuilder();
+		if (cuts != null) for (double[] c : cuts) sig.append(java.util.Arrays.toString(c));
+		if (cols != null) sig.append(java.util.Arrays.toString(cols));
+		if (!sig.toString().equals(splitSig)) {
+			splitSig = sig.toString();
+			again = true;
+		}
 		if (Double.isNaN(lat) || (useMe ? Math.abs(la - lat) > 1.5e-4 || Math.abs(lo - lon) > 2e-4 : Math.abs(la - lat) > 1e-4 || Math.abs(lo - lon) > 1e-4) || !java.util.Arrays.equals(poly, this.poly) || again) {
 			lat = la;
 			lon = lo;
@@ -115,6 +126,8 @@ final class WxMap {
 				// the parcel: its pin and outline, fitted under the layer buttons and above the legend
 				MapView.Pin pin = new MapView.Pin(-1, la, lo, "");
 				pin.poly = poly;
+				pin.cuts = cuts;
+				pin.cols = cols;
 				java.util.List<MapView.Pin> ps = new java.util.ArrayList<MapView.Pin>();
 				ps.add(pin);
 				m.setPins(ps, null);

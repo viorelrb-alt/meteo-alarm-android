@@ -1,16 +1,20 @@
-Versión actual: v.2.270 · 30.11.2026
-» Etiquetas y mover en Localidades, Modo de actualización a elegir, GPS y capas en todos los mapas, Ayuda con búsqueda; tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
+Versión actual: v.2.280 · 01.12.2026
+» Página Parcelas con cultivos por subparcela, registros y cosecha; mapas iguales en todas partes; menú Ajustes más simple; etiquetas y mover en Localidades, Modo de actualización a elegir, GPS y capas en todos los mapas, Ayuda con búsqueda; tu posición GPS en el mapa, resumen matinal, actualizaciones comprobadas y widgets decorados según el tiempo.
+@parcel PARCELAS
+- La página Parcelas como Localidades: +, mapa, papelera, mover y ⇄ Exportar / Importar.
+- La página de la parcela: cultivo actual por subparcela, Riego, Medición, Tratamiento, Nota y todo el historial.
+- División en hasta 4 subparcelas, coloreadas según el cultivo; «¿Cosechado?» cuando el cultivo está maduro.
 @help AYUDA
 - Una sección cada vez, con búsqueda; lo encontrado aparece en el centro de la pantalla.
 @map MAPA METEOROLÓGICO
 - Mapas de Parcelas, búsqueda y terremoto: el punto GPS, ⌖ y capas ≡; ▶ en el mapa de Parcelas.
 - El punto azul es tu teléfono; el botón ⌖ centra el mapa en ti.
 - Nieve en lugar de Lluvia cuando nieva; la barra de colores marca el intervalo del mapa.
+- Columna de capas, leyenda y ▶ como en el mapa Parcelas; ▶ reproduce las horas alrededor del momento en que lo pulsas.
 @city LOCALIDADES
 - Pulsación larga: marcar, mover con el signo de mover, Etiqueta (Casa, Granja o un nombre tuyo) y Borrar.
 @bell NOTIFICACIONES
 - Resumen matinal (6–10): máx./mín., las mejores horas al aire libre, biometeo.
-- ⚙︎ › Notificaciones › Permisos abre la página de permisos.
 @update ACTUALIZACIONES
 - Modo de actualización ▾: Desde Descargas o Desde la app (con aviso de Play Protect).
 - Tras una descarga nueva, el APK antiguo va a la papelera.
@@ -21,6 +25,8 @@ Versión actual: v.2.270 · 30.11.2026
 - Al tocarlo: la app, actualizar o la brújula.
 @check ANTES DE EMPEZAR
 - Todos los permisos en una página.
+@gear AJUSTES
+- Sin Funciones avanzadas: Agricultor y Permisos en Sistema y soporte; Terremotos y Widgets en Alertas y comportamiento.
 = Temas: 6 temas con su propio fondo, tarjetas y color (Grafito, Peonía, Miel, Bosque, Océano, Lavanda), cada uno claro y oscuro; los puntos de ⚙︎ › Tema tienen el color del tema.
 
 Versión 2 (v.2.000 – v.2.241)

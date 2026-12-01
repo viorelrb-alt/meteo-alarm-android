@@ -5,6 +5,8 @@ import android.content.SharedPreferences;
 
 import org.json.JSONObject;
 
+import ro.meteoalarm.android.core.Crops;
+
 import java.io.File;
 import java.io.FileOutputStream;
 import java.util.ArrayList;
@@ -146,6 +148,19 @@ final class Backup {
 			for (Parcels.Parcel x : Parcels.all(ctx))
 				if (!sel.offParcels.contains(x.id) && hasCrop(x)) cr.put(String.valueOf(x.id), x.crop + "\t" + x.ctype + "\t" + x.sow);
 			o.put("crops", cr);
+			// v2.280 (Viorel 01.12): each parcel's crops and history (its subparcels, its log of facts, its daily weather).
+			JSONObject cf = new JSONObject();
+			for (Parcels.Parcel x : Parcels.all(ctx)) {
+				if (sel.offParcels.contains(x.id)) continue;
+				JSONObject one = new JSONObject();
+				String[] fs = CropStore.files(x.id), keys = { "state", "log", "days", "bin" };
+				for (int k = 0; k < fs.length; k++) {
+					String t = Fetcher.read(ctx, fs[k]);
+					if (t != null && t.length() > 0) one.put(keys[k], t);
+				}
+				if (one.length() > 0) cf.put(String.valueOf(x.id), one);
+			}
+			if (cf.length() > 0) o.put("cropFiles", cf);
 		}
 		if (sel.on[BELLS] && ids.size() > 0) {
 			JSONObject pp = new JSONObject();
@@ -400,10 +415,33 @@ final class Backup {
 				}
 				list.add(x);
 			}
+			// v2.280: the crops' files of the same parcels (Add: only where this phone has no history of its own yet)
+			JSONObject cf = o.optJSONObject("cropFiles");
+			int nf = 0;
+			if (cf != null) for (Parcels.Parcel x : list) {
+				JSONObject one = cf.optJSONObject(String.valueOf(x.id));
+				if (one == null || sel.offParcels.contains(x.id)) continue;
+				String mine = Fetcher.read(ctx, CropStore.logFile(x.id));
+				if (!replace && mine != null && mine.split("\n").length > 2) continue;
+				String[] fs = CropStore.files(x.id), keys = { "state", "log", "days", "bin" };
+				for (int k = 0; k < fs.length; k++) {
+					if (one.has(keys[k])) Fetcher.write(ctx, fs[k], one.optString(keys[k]));
+					else if (replace) ctx.deleteFile(fs[k]);
+				}
+				Crops.State st = Crops.State.of(one.optString("state", ""));
+				Crops.Sub first = null;
+				for (Crops.Sub u : st.subs) if (first == null && u.crop.length() > 0) first = u;
+				if (first != null) {
+					x.crop = first.crop;
+					x.ctype = first.ctype;
+					x.sow = first.sow;
+				}
+				nf++;
+			}
 			StringBuilder b = new StringBuilder();
 			for (Parcels.Parcel x : list) b.append(x.line()).append('\n');
 			e.putString("parcels", b.toString());
-			Log.i(ctx, "IMPORT", "culturi puse pe " + n + " parcele");
+			Log.i(ctx, "IMPORT", "culturi puse pe " + n + " parcele" + (nf > 0 ? ", istoricul a " + nf + " parcele" : ""));
 		}
 		if (on[BELLS]) put(e, p, o.optJSONObject("parcelPrefs"), null, replace);
 		if (on[BIN] && o.has("parcelBin")) {
