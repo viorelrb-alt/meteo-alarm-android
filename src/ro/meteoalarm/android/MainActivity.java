@@ -403,8 +403,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("Sensors: the app reads the battery state (night clock while charging), the phone's light sensor with ⚙︎ › Theme › Automatic (phone sensor), and the compass, which turns the wind arrow with the phone. What the phone does not have is turned off. Nothing leaves the phone.",
 						"Senzori: aplicația citește starea bateriei (ceasul de noapte la încărcare), senzorul de lumină al telefonului cu ⚙︎ › Temă › Automat (senzor telefon) și busola, care rotește săgeata vântului după telefon. Ce nu are telefonul se dezactivează. Nimic nu pleacă de pe telefon.") + "\n\n"
 				+ Tr.t("Updates: ", "Actualizări: ") + Updater.howTo(en) + " "
-				+ Tr.t("The app checks only when you tap Check for updates; Download brings the new version to Downloads, the app checks it and you install it from there.",
-						"Aplicația verifică doar când apeși Verifică actualizări; Descarcă aduce versiunea nouă în Descărcări, aplicația o verifică, iar tu o instalezi de acolo.") + "\n\n"
+				+ Tr.t("The app checks only when you tap Check for updates; Download opens the new version in the browser and you install it from the downloaded file.",
+						"Aplicația verifică doar când apeși Verifică actualizări; Descarcă deschide versiunea nouă în browser, iar tu o instalezi din fișierul descărcat.") + "\n\n"
 				+ Updater.protectNote(en) + "\n\n" + Updater.autoBlocker();
 	}
 
@@ -3920,7 +3920,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				// v2.260 (Viorel 30.11): "Update mode" with a hidden list: From Downloads (the usual APK,
 				// no warning) or From the app (the variant with the install permission; Play Protect warns).
 				final boolean dir = Updater.direct(MainActivity.this);
-				final String[] modes = { Tr.t("From Downloads", "Din Descărcări"), Tr.t("From the app", "Din aplicație") };
+				final String[] modes = { Tr.t("From the browser", "Din browser"), Tr.t("From the app", "Din aplicație") };
 				p.subLink("download", Tr.t("Update mode", "Mod actualizare"), modes[dir ? 1 : 0] + (updMore ? "  ▴" : "  ▾"), new Runnable() {
 					public void run() {
 						updMore = !updMore;
@@ -3936,7 +3936,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						}
 						if (k == 0) {
 							prefs.edit().putBoolean("updVariant", false).apply();
-							Log.i(MainActivity.this, "MENIU", "mod actualizare: din Descărcări");
+							Log.i(MainActivity.this, "MENIU", "mod actualizare: din browser");
 							onMenu();
 							if (Updater.declared(MainActivity.this)) note(Tr.t("From the next update: the usual version, without the warning", "De la următoarea actualizare: versiunea obișnuită, fără avertizare"), 3500);
 							return;
@@ -5217,9 +5217,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Updates", "Actualizări"));
 		help.entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",
 				"Caută o versiune nouă pe GitHub, cu acordul tău. Aplicația verifică și singură zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile; o versiune nouă apare într-o casetă sus în ⚙︎, iar atingerea ei pornește descărcarea."));
-		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found. Download: the phone downloads it to Downloads and the app checks it; Install opens Downloads, where you tap the file. Skip this version: it is no longer announced.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată."));
-		help.entry(mini("update"), Tr.t("Update mode", "Mod actualizare"), Tr.t("⚙︎ › Alerts & behaviour › Update mode ▾: From Downloads (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.",
-				"⚙︎ › Alerte & Comportament › Mod actualizare ▾: Din Descărcări (la început) sau Din aplicație. Din aplicație: următoarea actualizare e versiunea care poate instala aplicații; Play Protect o raportează ca dăunătoare, apasă Instalează oricum. Apoi Instalează pornește singur instalarea; tu doar o confirmi. După o descărcare nouă, APK-ul vechi trece în coșul de gunoi."));
+		help.entry(mini("update"), Tr.t("How to update", "Cum actualizezi"), Updater.howTo(en) + " " + Tr.t("Check for updates, or the box at the top of ⚙︎ when a new version was found; Download opens the new version in the browser and you install it from the downloaded file.", "Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă; Descarcă deschide versiunea nouă în browser, iar tu o instalezi din fișierul descărcat."));
+		help.entry(mini("update"), Tr.t("Update mode", "Mod actualizare"), Tr.t("⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.",
+				"⚙︎ › Alerte & Comportament › Mod actualizare ▾: Din browser (la început) sau Din aplicație. Din aplicație: următoarea actualizare e versiunea care poate instala aplicații; Play Protect o raportează ca dăunătoare, apasă Instalează oricum. Apoi Instalează pornește singur instalarea; tu doar o confirmi. După o descărcare nouă, APK-ul vechi trece în coșul de gunoi."));
 		help.entry(mini("shield"), Tr.t("Samsung: Auto Blocker", "Samsung: Auto Blocker"), Updater.autoBlocker());
 		// v2.240 (inventar §13): the app installs nothing itself since v5.31; the text said otherwise.
 		help.entry(mini("check"), Tr.t("Before an update", "Înainte de actualizare"), Tr.t("The app checks the downloaded file: this app, a newer version, the same signature; otherwise it deletes it. On Samsung it reminds you to turn off Auto Blocker; Security opens its page.",
