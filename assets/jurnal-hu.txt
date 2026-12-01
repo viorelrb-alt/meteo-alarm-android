@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.2.282 · 01.12.2026
+Jelenlegi verzió: v.2.283 · 01.12.2026
 » Parcellák oldal részparcellánkénti kultúrákkal, bejegyzésekkel és betakarítással; mindenhol egyforma térképek; egyszerűbb Beállítások menü; címkék és áthelyezés a Településekben, Választható frissítési mód, GPS és rétegek minden térképen, Súgó kereséssel; a GPS-helyzeted a térképen, reggeli összefoglaló, ellenőrzött frissítések és időjárás szerint díszített widgetek.
 @parcel PARCELLÁK
 - A Parcellák oldal, mint a Települések: +, térkép, kuka, áthelyezés és ⇄ Export / Import.

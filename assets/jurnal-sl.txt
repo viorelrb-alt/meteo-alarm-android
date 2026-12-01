@@ -1,4 +1,4 @@
-Trenutna različica: v.2.282 · 01.12.2026
+Trenutna različica: v.2.283 · 01.12.2026
 » Stran Parcele s kulturami po podparcelah, zapisi in žetvijo; enaki zemljevidi povsod; preprostejši meni Nastavitve; oznake in premikanje v Krajih, Izbira načina posodabljanja, GPS in plasti na vseh zemljevidih, Pomoč z iskanjem; tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
 @parcel PARCELE
 - Stran Parcele kot Kraji: +, zemljevid, koš, premik in ⇄ Izvoz / Uvoz.

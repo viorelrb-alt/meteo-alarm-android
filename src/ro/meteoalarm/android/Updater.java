@@ -565,6 +565,8 @@ final class Updater {
 		final boolean dir = canDirect(a);
 		final String msg = Tr.t("Downloaded and checked: it is this app, newer and signed by the same author.", "Descărcată și verificată: e această aplicație, mai nouă și semnată de același autor.") + "\n\n"
 				+ (dir ? Tr.t("Tap Install: the app starts the install; confirm it. The first time, the phone asks you to allow installs from Meteo Alarm.", "Apasă Instalează: aplicația pornește instalarea; confirm-o. Prima dată, telefonul îți cere să permiți instalarea din Meteo Alarm.")
+						: myFiles(a) != null ? Tr.t("Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Installation files) and confirm. The first time, the phone asks you to allow installs from My Files.",
+								"Apasă Instalează: se deschide Fișierele mele; atinge fișierul Meteo Alarm din Fișiere recente (sau Fișiere de instalare) și confirmă. Prima dată, telefonul îți cere să permiți instalarea din Fișierele mele.")
 						: Tr.t("Tap Install: Downloads opens; tap the file and confirm. The first time, the phone asks you to allow installs from that app.", "Apasă Instalează: se deschid Descărcările; atinge fișierul și confirmă. Prima dată, telefonul îți cere să permiți instalarea din acea aplicație."))
 				+ (direct(a) && !declared(a) ? "\n\n" + Tr.t("This is the version that installs from the app: Play Protect reports it as harmful; tap Install anyway.", "Aceasta e versiunea care se instalează din aplicație: Play Protect o raportează ca dăunătoare; apasă Instalează oricum.") : "")
 				+ (autoBlockerPhone() ? "\n\n" + autoBlocker() : "");
@@ -723,14 +725,22 @@ final class Updater {
 		}
 	}
 
+	/** v2.283: Samsung's My Files, by its launcher; null when the phone has none. */
+	static Intent myFiles(Activity a) {
+		if (!"samsung".equalsIgnoreCase(android.os.Build.MANUFACTURER)) return null;
+		try {
+			return a.getPackageManager().getLaunchIntentForPackage("com.sec.android.app.myfiles");
+		} catch (Exception e) {
+			return null;
+		}
+	}
+
 	/** v2.240: the phone's Downloads (the user installs the file from there). */
 	private void openDownloads() {
-		// v2.282 (Viorel 01.12): on Samsung, My Files straight in Download (no "choose the Files app" step).
-		if ("samsung".equalsIgnoreCase(android.os.Build.MANUFACTURER) && android.os.Build.VERSION.SDK_INT >= 29) {
-			Intent mf = new Intent("samsung.myfiles.intent.action.LAUNCH_MY_FILES");
-			mf.putExtra("samsung.myfiles.intent.extra.START_PATH", android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS).getPath());
-			if (open(a, mf, "Fișierele mele (Download)")) return;
-		}
+		// v2.283 (Viorel 01.12, A54): My Files opened by its own launcher (the LAUNCH_MY_FILES action showed
+		// its About page); its home lists the new APK under Recent files and Installation files.
+		Intent mf = myFiles(a);
+		if (mf != null && open(a, mf, "Fișierele mele")) return;
 		Intent i = new Intent(android.app.DownloadManager.ACTION_VIEW_DOWNLOADS);
 		if (!open(a, i, "Descărcări")) open(a, new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("content://com.android.externalstorage.documents/root/primary")), "fișiere");
 	}

@@ -1,4 +1,4 @@
-Aktuelle Version: v.2.282 · 01.12.2026
+Aktuelle Version: v.2.283 · 01.12.2026
 » Seite Parzellen mit Kulturen je Teilparzelle, Einträgen und Ernte; Karten überall gleich; einfacheres Einstellungsmenü; Etiketten und Verschieben bei Orten, Wahl des Update-Modus, GPS und Ebenen auf allen Karten, Hilfe mit Suche; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
 @parcel PARZELLEN
 - Die Seite Parzellen wie Orte: +, Karte, Papierkorb, Verschieben und ⇄ Export / Import.

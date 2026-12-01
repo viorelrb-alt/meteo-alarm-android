@@ -1,4 +1,4 @@
-Current version: v.2.282 · 01.12.2026
+Current version: v.2.283 · 01.12.2026
 » Parcels page with crops per subparcel, records and harvest; maps alike everywhere; a simpler Settings menu; labels and moving in Towns, Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
 @parcel PARCELS
 - The Parcels page like Towns: +, map, bin, move and ⇄ Export / Import.
