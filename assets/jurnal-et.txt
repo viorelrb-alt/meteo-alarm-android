@@ -1,5 +1,9 @@
-Praegune versioon: v.2.283 · 01.12.2026
-» Leht Põllud osapõldude kultuuride, kirjete ja koristusega; kõikjal ühesugused kaardid; lihtsam Seadete menüü; sildid ja teisaldamine asulates, Uuendusrežiimi valik, GPS ja kihid kõigil kaartidel, Abi otsinguga; sinu GPS-asukoht kaardil, hommikune kokkuvõte, kontrollitud uuendused ja ilmaga kaunistatud vidinad.
+Praegune versioon: v.2.284 · 01.12.2026
+» Lühidalt, mida toovad versioonid 2.280 – 2.284:
+»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak.
+»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
+»@gear Seaded|Lihtsam menüü.
+»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist.
 @parcel PÕLLULAPID
 - Leht Põllud nagu Asulad: +, kaart, prügikast, liigutamine ja ⇄ Eksport / Import.
 - Põllu leht: praegune kultuur osapõldude kaupa, Niisutus, Mõõtmine, Pritsimine, Märkus ja kogu ajalugu.
@@ -16,9 +20,8 @@ Praegune versioon: v.2.283 · 01.12.2026
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
 @update UUENDUSED
-- Uuendusrežiim ▾: Allalaadimistest või Rakendusest (Play Protecti hoiatusega).
+- Uuendusrežiim ▾: Brauserist või Rakendusest (Play Protecti hoiatusega).
 - Pärast uut allalaadimist läheb vana APK prügikasti.
-- Uus versioon läheb Allalaadimistesse ja seda kontrollitakse enne paigaldamist.
 - Versiooni saab vahele jätta.
 @widget VIDINAD
 - Kaunistus ilma järgi: lumi, udu, vihm, päike…

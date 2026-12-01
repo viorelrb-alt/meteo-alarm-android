@@ -1,5 +1,9 @@
-Obecna wersja: v.2.283 · 01.12.2026
-» Strona Działki z uprawami na poddziałkach, wpisami i zbiorem; mapy wszędzie takie same; prostsze menu Ustawienia; etykiety i przenoszenie w Miejscowościach, Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
+Obecna wersja: v.2.284 · 01.12.2026
+» W skrócie, co przynoszą wersje 2.280 – 2.284:
+»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory.
+»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
+»@gear Ustawienia|Prostsze menu.
+»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację.
 @parcel DZIAŁKI
 - Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
 - Strona działki: obecna uprawa na poddziałkach, Nawadnianie, Pomiar, Zabieg, Notatka i cała historia.
@@ -16,9 +20,8 @@ Obecna wersja: v.2.283 · 01.12.2026
 @bell POWIADOMIENIA
 - Poranne podsumowanie (6–10): maks./min., najlepsze godziny na zewnątrz, biometeo.
 @update AKTUALIZACJE
-- Tryb aktualizacji ▾: Z Pobranych lub Z aplikacji (z ostrzeżeniem Play Protect).
+- Tryb aktualizacji ▾: Z przeglądarki lub Z aplikacji (z ostrzeżeniem Play Protect).
 - Po nowym pobraniu stary APK trafia do kosza.
-- Nowa wersja trafia do Pobranych i jest sprawdzana przed instalacją.
 - Możesz pominąć wersję.
 @widget WIDŻETY
 - Ozdoba zależna od pogody: śnieg, mgła, deszcz, słońce…

@@ -1,5 +1,9 @@
-Aktuelle Version: v.2.283 · 01.12.2026
-» Seite Parzellen mit Kulturen je Teilparzelle, Einträgen und Ernte; Karten überall gleich; einfacheres Einstellungsmenü; Etiketten und Verschieben bei Orten, Wahl des Update-Modus, GPS und Ebenen auf allen Karten, Hilfe mit Suche; deine GPS-Position auf der Karte, Morgenübersicht, geprüfte Updates und Widgets mit Wetterdekoration.
+Aktuelle Version: v.2.284 · 01.12.2026
+» Kurz gesagt, was die Versionen 2.280 – 2.284 bringen:
+»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte.
+»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
+»@gear Einstellungen|Ein einfacheres Menü.
+»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation.
 @parcel PARZELLEN
 - Die Seite Parzellen wie Orte: +, Karte, Papierkorb, Verschieben und ⇄ Export / Import.
 - Die Parzellenseite: aktuelle Kultur je Teilparzelle, Bewässerung, Messung, Behandlung, Notiz und der gesamte Verlauf.
@@ -16,9 +20,8 @@ Aktuelle Version: v.2.283 · 01.12.2026
 @bell BENACHRICHTIGUNGEN
 - Morgenübersicht (6–10 Uhr): Höchst- und Tiefstwert, die besten Stunden draußen, Biowetter.
 @update AKTUALISIERUNGEN
-- Update-Modus ▾: Aus Downloads oder Aus der App (mit Warnung von Play Protect).
+- Update-Modus ▾: Aus dem Browser oder Aus der App (mit Warnung von Play Protect).
 - Nach einem neuen Download kommt die alte APK in den Papierkorb.
-- Die neue Version landet in Downloads und wird vor der Installation geprüft.
 - Du kannst eine Version überspringen.
 @widget WIDGETS
 - Dekoration nach Wetter: Schnee, Nebel, Regen, Sonne…

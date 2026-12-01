@@ -1,5 +1,9 @@
-Geçerli sürüm: v.2.283 · 01.12.2026
-» Alt parsel başına ürünler, kayıtlar ve hasatla Parseller sayfası; her yerde aynı haritalar; daha sade Ayarlar menüsü; yerlerde etiketler ve taşıma, Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
+Geçerli sürüm: v.2.284 · 01.12.2026
+» Kısaca, 2.280 – 2.284 sürümlerinin getirdikleri:
+»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat.
+»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
+»@gear Ayarlar|Daha sade bir menü.
+»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır.
 @parcel PARSELLER
 - Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.
 - Parsel sayfası: alt parsel başına mevcut ürün, Sulama, Ölçüm, İlaçlama, Not ve tüm geçmiş.
@@ -16,9 +20,8 @@ Geçerli sürüm: v.2.283 · 01.12.2026
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.
 @update GÜNCELLEMELER
-- Güncelleme modu ▾: İndirilenler’den veya Uygulamadan (Play Protect uyarısıyla).
+- Güncelleme modu ▾: Tarayıcıdan veya Uygulamadan (Play Protect uyarısıyla).
 - Yeni bir indirmeden sonra eski APK çöp kutusuna gider.
-- Yeni sürüm İndirilenler'e gelir ve kurulumdan önce denetlenir.
 - Bir sürümü atlayabilirsin.
 @widget WIDGET'LAR
 - Havaya göre süs: kar, sis, yağmur, güneş…

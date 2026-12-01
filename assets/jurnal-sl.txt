@@ -1,5 +1,9 @@
-Trenutna različica: v.2.283 · 01.12.2026
-» Stran Parcele s kulturami po podparcelah, zapisi in žetvijo; enaki zemljevidi povsod; preprostejši meni Nastavitve; oznake in premikanje v Krajih, Izbira načina posodabljanja, GPS in plasti na vseh zemljevidih, Pomoč z iskanjem; tvoj položaj GPS na zemljevidu, jutranji povzetek, preverjene posodobitve in pripomočki z okrasom po vremenu.
+Trenutna različica: v.2.284 · 01.12.2026
+» Na kratko, kaj prinašajo različice 2.280 – 2.284:
+»@parcel Parcele|Posevki po podparcelah, zapisi in žetev.
+»@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih.
+»@gear Nastavitve|Preprostejši meni.
+»@update Posodobitve|Prenos v brskalniku; njegov Odpri zažene namestitev.
 @parcel PARCELE
 - Stran Parcele kot Kraji: +, zemljevid, koš, premik in ⇄ Izvoz / Uvoz.
 - Stran parcele: trenutna kultura po podparcelah, Namakanje, Meritev, Tretiranje, Opomba in vsa zgodovina.
@@ -16,9 +20,8 @@ Trenutna različica: v.2.283 · 01.12.2026
 @bell OBVESTILA
 - Jutranji povzetek (6–10): najv./najn., najboljše ure zunaj, biovreme.
 @update POSODOBITVE
-- Način posodabljanja ▾: Iz Prenosov ali Iz aplikacije (z opozorilom Play Protect).
+- Način posodabljanja ▾: Iz brskalnika ali Iz aplikacije (z opozorilom Play Protect).
 - Po novem prenosu gre stari APK v koš.
-- Nova različica gre v Prenose in se pred namestitvijo preveri.
 - Različico lahko preskočiš.
 @widget PRIPOMOČKI
 - Okras po vremenu: sneg, megla, dež, sonce…

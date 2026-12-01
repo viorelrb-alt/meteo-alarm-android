@@ -528,8 +528,16 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 			in.setPadding(0, 0, 0, (int) (14 * dp));
 			rich.addView(in);
 		}
-		rich.addView(summary(c, first[0], first[1].substring(2), z), new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
-		areas(c, rich, first, 2, icons, z);
+		// v2.284 (Viorel 01.12, machete-ce-e-nou-v2284): "»@key Name|text" lines after the summary are its rows.
+		int n1 = 2;
+		while (n1 < first.length && first[n1].startsWith("»@")) n1++;
+		String[] rows = new String[n1 - 2];
+		System.arraycopy(first, 2, rows, 0, rows.length);
+		LinearLayout sb = summary(c, first[0], first[1].substring(2), z, rows, icons);
+		LinearLayout.LayoutParams sp0 = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+		sp0.bottomMargin = (int) (8 * dp);
+		rich.addView(sb, sp0);
+		areas(c, rich, first, n1, icons, z);
 		// v2.250: the older versions: a row each (at least 48 dp high), a tap opens or closes the
 		// same layout as above (summary box, areas with icons, items, closing line).
 		for (int k = 1; k < blocks.length; k++) {
@@ -546,7 +554,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 			more.setPadding(0, 0, 0, (int) (12 * dp));
 			int from = 1;
 			if (ls.length > 1 && ls[1].startsWith("» ")) {
-				more.addView(summary(c, null, ls[1].substring(2), z), new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+				more.addView(summary(c, null, ls[1].substring(2), z, null, null), new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 				from = 2;
 			}
 			areas(c, more, ls, from, icons, z);
@@ -563,10 +571,16 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		}
 	}
 
-	/** The summary box: a rounded card over a slightly larger one in the theme's colour (the line on its left). */
-	private LinearLayout summary(Context c, String head, String sum, float z) {
+	/**
+	 * The summary box: a rounded card over a slightly larger one in the theme's colour (the line on its left).
+	 * v2.284 (Viorel 01.12): with ROWS ("»@key Name|text"), HEAD "Version… · date" shows the version in bold
+	 * with the date in a pill at the right, SUM is a short dim lead and each row is an icon, the area's name
+	 * in bold and one plain sentence, with thin lines between them.
+	 */
+	private LinearLayout summary(Context c, String head, String sum, float z, String[] rows, Icons icons) {
 		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark);
 		int acc = ro.meteoalarm.android.core.Theme.swatch(ro.meteoalarm.android.core.Theme.pal, dark);
+		int tint = ro.meteoalarm.android.core.Theme.tint(dark);
 		LinearLayout box = new LinearLayout(c);
 		box.setOrientation(LinearLayout.VERTICAL);
 		android.graphics.drawable.LayerDrawable bg = new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
@@ -574,10 +588,65 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		bg.setLayerInset(1, (int) (4 * dp), 0, 0, 0);
 		box.setBackground(bg);
 		box.setPadding((int) (20 * dp), (int) (12 * dp), (int) (14 * dp), (int) (14 * dp));
-		if (head != null) box.addView(label(c, head, dim, 14 * z, false));
-		TextView t = label(c, sum, ink, (head != null ? 18 : 16.5f) * z, true);
-		if (head != null) t.setPadding(0, (int) (4 * dp), 0, 0);
-		box.addView(t);
+		if (rows == null || rows.length == 0) {
+			if (head != null) box.addView(label(c, head, dim, 14 * z, false));
+			TextView t = label(c, sum, ink, (head != null ? 18 : 16.5f) * z, true);
+			if (head != null) t.setPadding(0, (int) (4 * dp), 0, 0);
+			box.addView(t);
+			return box;
+		}
+		if (head != null) {
+			int dot = head.lastIndexOf(" · ");
+			LinearLayout hr = new LinearLayout(c);
+			hr.setGravity(Gravity.CENTER_VERTICAL);
+			TextView v = label(c, dot > 0 ? head.substring(0, dot) : head, ink, 17 * z, true);
+			hr.addView(v, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
+			if (dot > 0) {
+				TextView d = label(c, head.substring(dot + 3), dim, 13 * z, false);
+				d.setPadding((int) (9 * dp), (int) (2 * dp), (int) (9 * dp), (int) (2 * dp));
+				d.setBackground(shape(ro.meteoalarm.android.core.Theme.mix(ro.meteoalarm.android.core.Theme.card(dark), dim, 0.16f), 0, 10 * dp, dp, false));
+				LinearLayout.LayoutParams dp0 = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
+				dp0.leftMargin = (int) (8 * dp);
+				hr.addView(d, dp0);
+			}
+			box.addView(hr);
+		}
+		TextView lead = label(c, sum, dim, 14 * z, false);
+		lead.setPadding(0, (int) (4 * dp), 0, (int) (8 * dp));
+		box.addView(lead);
+		for (String r : rows) {
+			String l = r.substring(2).trim();
+			int sp = l.indexOf(' '), bar = l.indexOf('|');
+			String key = sp < 0 ? l : l.substring(0, sp);
+			String name = sp < 0 ? "" : bar > sp ? l.substring(sp + 1, bar).trim() : l.substring(sp + 1).trim();
+			String txt = bar > 0 ? l.substring(bar + 1).trim() : "";
+			box.addView(rule(c));
+			LinearLayout row = new LinearLayout(c);
+			row.setPadding(0, (int) (9 * dp), 0, (int) (9 * dp));
+			android.widget.ImageView ic = new android.widget.ImageView(c);
+			android.graphics.Bitmap b = icons == null ? null : icons.get(key);
+			if (b != null) ic.setImageBitmap(b);
+			ic.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
+			int pad = (int) (7 * dp);
+			ic.setPadding(pad, pad, pad, pad);
+			GradientDrawable disc = new GradientDrawable();
+			disc.setShape(GradientDrawable.OVAL);
+			disc.setColor(ro.meteoalarm.android.core.Theme.mix(ro.meteoalarm.android.core.Theme.card(dark), tint, 0.14f));
+			ic.setBackground(disc);
+			LinearLayout.LayoutParams ip = new LinearLayout.LayoutParams((int) (34 * dp), (int) (34 * dp));
+			ip.rightMargin = (int) (12 * dp);
+			row.addView(ic, ip);
+			LinearLayout col = new LinearLayout(c);
+			col.setOrientation(LinearLayout.VERTICAL);
+			col.addView(label(c, name, tint, 15.5f * z, true));
+			if (txt.length() > 0) {
+				TextView t = label(c, txt, ink, 15 * z, false);
+				t.setPadding(0, (int) (2 * dp), 0, 0);
+				col.addView(t);
+			}
+			row.addView(col, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
+			box.addView(row);
+		}
 		return box;
 	}
 

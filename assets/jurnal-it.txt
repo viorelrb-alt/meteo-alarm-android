@@ -1,5 +1,9 @@
-Versione attuale: v.2.283 · 01.12.2026
-» Pagina Appezzamenti con colture per sottoparcella, registrazioni e raccolta; mappe uguali ovunque; menu Impostazioni semplificato; etichette e spostamento in Località, Modalità di aggiornamento a scelta, GPS e livelli su tutte le mappe, Aiuto con ricerca; la tua posizione GPS sulla mappa, riepilogo del mattino, aggiornamenti verificati e widget decorati secondo il meteo.
+Versione attuale: v.2.284 · 01.12.2026
+» In breve, cosa portano le versioni 2.280 – 2.284:
+»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto.
+»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
+»@gear Impostazioni|Un menu più semplice.
+»@update Aggiornamenti|Download nel browser; il suo Apri avvia l’installazione.
 @parcel PARTICELLE
 - La pagina Appezzamenti come Località: +, mappa, cestino, sposta e ⇄ Esporta / Importa.
 - La pagina della parcella: coltura attuale per sottoparcella, Irrigazione, Misurazione, Trattamento, Nota e tutta la cronologia.
@@ -16,9 +20,8 @@ Versione attuale: v.2.283 · 01.12.2026
 @bell NOTIFICHE
 - Riepilogo del mattino (6–10): max/min, le ore migliori all'aperto, biometeo.
 @update AGGIORNAMENTI
-- Modalità di aggiornamento ▾: Dai Download o Dall'app (con avviso di Play Protect).
+- Modalità di aggiornamento ▾: Dal browser o Dall'app (con avviso di Play Protect).
 - Dopo un nuovo download, il vecchio APK va nel cestino.
-- La nuova versione va in Download e viene verificata prima dell'installazione.
 - Puoi saltare una versione.
 @widget WIDGET
 - Decorazione secondo il meteo: neve, nebbia, pioggia, sole…

@@ -1,5 +1,9 @@
-Nuværende version: v.2.283 · 01.12.2026
-» Siden Marker med afgrøder pr. delmark, registreringer og høst; ens kort overalt; enklere menu Indstillinger; etiketter og flytning i Byer, Valg af opdateringstilstand, GPS og lag på alle kort, Hjælp med søgning; din GPS-position på kortet, morgenoversigt, kontrollerede opdateringer og widgets med pynt efter vejret.
+Nuværende version: v.2.284 · 01.12.2026
+» Kort fortalt, hvad version 2.280 – 2.284 bringer:
+»@parcel Marker|Afgrøder pr. delmark, registreringer og høst.
+»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
+»@gear Indstillinger|En enklere menu.
+»@update Opdateringer|Hentes i browseren; Åbn starter installationen.
 @parcel MARKER
 - Siden Marker som Byer: +, kort, papirkurv, flyt og ⇄ Eksport / Import.
 - Markens side: nuværende afgrøde pr. delmark, Vanding, Måling, Behandling, Note og hele historikken.
@@ -16,9 +20,8 @@ Nuværende version: v.2.283 · 01.12.2026
 @bell NOTIFIKATIONER
 - Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
 @update OPDATERINGER
-- Opdateringstilstand ▾: Fra Overførsler eller Fra appen (med advarsel fra Play Protect).
+- Opdateringstilstand ▾: Fra browseren eller Fra appen (med advarsel fra Play Protect).
 - Efter en ny overførsel ryger den gamle APK i papirkurven.
-- Den nye version havner i Downloads og kontrolleres før installation.
 - Du kan springe en version over.
 @widget WIDGETS
 - Pynt efter vejret: sne, tåge, regn, sol…

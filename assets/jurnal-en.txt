@@ -1,5 +1,9 @@
-Current version: v.2.283 · 01.12.2026
-» Parcels page with crops per subparcel, records and harvest; maps alike everywhere; a simpler Settings menu; labels and moving in Towns, Choice of update mode, GPS and layers on all maps, Help with search; your GPS position on the map, a morning summary, checked updates and widgets decorated by the weather.
+Current version: v.2.284 · 01.12.2026
+» In short, what versions 2.280 – 2.284 bring:
+»@parcel Parcels|Crops per subparcel, records and harvest.
+»@map Maps|Layers, legend and ▶ the same on all maps.
+»@gear Settings|A simpler menu.
+»@update Updates|Downloaded in the browser; its Open starts the install.
 @parcel PARCELS
 - The Parcels page like Towns: +, map, bin, move and ⇄ Export / Import.
 - The parcel's page: the current crop per subparcel, Irrigation, Measurement, Treatment, Note and all the history.
@@ -16,9 +20,8 @@ Current version: v.2.283 · 01.12.2026
 @bell NOTIFICATIONS
 - Morning summary (6–10): high and low, the best hours outside, biometeo.
 @update UPDATES
-- Update mode ▾: From Downloads or From the app (with a Play Protect warning).
+- Update mode ▾: From the browser or From the app (with a Play Protect warning).
 - After a new download, the old APK goes to the bin.
-- The new version goes to Downloads and is checked before installing.
 - You can skip a version.
 @widget WIDGETS
 - Weather decoration: snow, fog, rain, sun…

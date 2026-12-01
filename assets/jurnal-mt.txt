@@ -1,5 +1,9 @@
-Verżjoni attwali: v.2.283 · 01.12.2026
-» Paġna Għelieqi b'għelejjel għal kull sub-għalqa, reġistrazzjonijiet u ħsad; mapep l-istess kullimkien; menu tas-Settings aktar sempliċi; tikketti u ċaqliq fil-Lokalitajiet, Għażla tal-mod tal-aġġornament, GPS u saffi fuq il-mapep kollha, Għajnuna b'tfittxija; il-pożizzjoni GPS tiegħek fuq il-mappa, sommarju ta' filgħodu, aġġornamenti ivverifikati u widgets imżejna skont it-temp.
+Verżjoni attwali: v.2.284 · 01.12.2026
+» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.284:
+»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad.
+»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha.
+»@gear Settings|Menu aktar sempliċi.
+»@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni.
 @parcel GĦELIEQI
 - Il-paġna Għelieqi bħal Lokalitajiet: +, mappa, barmil, ċaqliq u ⇄ Esporta / Importa.
 - Il-paġna tal-għalqa: l-għalla attwali għal kull sub-għalqa, Irrigazzjoni, Kejl, Trattament, Nota u l-istorja kollha.
@@ -16,9 +20,8 @@ Verżjoni attwali: v.2.283 · 01.12.2026
 @bell NOTIFIKI
 - Sommarju ta' filgħodu (6–10): massimu/minimu, l-aqwa sigħat barra, bijometeo.
 @update AĠĠORNAMENTI
-- Mod tal-aġġornament ▾: Mid-Downloads jew Mill-app (b'twissija ta' Play Protect).
+- Mod tal-aġġornament ▾: Mill-browser jew Mill-app (b'twissija ta' Play Protect).
 - Wara download ġdid, l-APK il-qadim imur fil-landa.
-- Il-verżjoni l-ġdida tmur f'Downloads u tiġi vverifikata qabel l-installazzjoni.
 - Tista' taqbeż verżjoni.
 @widget WIDGETS
 - Żina skont it-temp: borra, ċpar, xita, xemx…

@@ -1,5 +1,9 @@
-Leagan reatha: v.2.283 · 01.12.2026
-» Leathanach na bPáirceanna le barra in aghaidh na fophháirce, taifid agus fómhar; na léarscáileanna céanna i ngach áit; roghchlár Socruithe níos simplí; lipéid agus bogadh i mBailte, Rogha an mhóid nuashonraithe, GPS agus sraitheanna ar gach léarscáil, Cabhair le cuardach; do shuíomh GPS ar an léarscáil, achoimre na maidine, nuashonruithe seiceáilte agus giuirléidí maisithe de réir na haimsire.
+Leagan reatha: v.2.284 · 01.12.2026
+» Go hachomair, cad a thugann leaganacha 2.280 – 2.284:
+»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar.
+»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
+»@gear Socruithe|Roghchlár níos simplí.
+»@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil.
 @parcel CEAPACHA
 - Leathanach na bPáirceanna mar Bailte: +, léarscáil, bosca bruscair, bogadh agus ⇄ Easpórtáil / Iompórtáil.
 - Leathanach na páirce: an barr reatha in aghaidh na fophháirce, Uisciú, Tomhas, Cóireáil, Nóta agus an stair ar fad.
@@ -16,9 +20,8 @@ Leagan reatha: v.2.283 · 01.12.2026
 @bell FÓGRAÍ
 - Achoimre na maidine (6–10): uas./íos., na huaireanta is fearr amuigh, bithaimsir.
 @update NUASHONRUITHE
-- Mód nuashonraithe ▾: Ó Íoslódálacha nó Ón aip (le rabhadh Play Protect).
+- Mód nuashonraithe ▾: Ón mbrabhsálaí nó Ón aip (le rabhadh Play Protect).
 - Tar éis íoslódáil nua, téann an sean-APK sa bhruscar.
-- Téann an leagan nua chuig Íoslódálacha agus seiceáiltear é roimh shuiteáil.
 - Is féidir leat leagan a scipeáil.
 @widget GIUIRLÉIDÍ
 - Maisiú de réir na haimsire: sneachta, ceo, báisteach, grian…
