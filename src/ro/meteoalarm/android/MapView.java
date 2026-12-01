@@ -280,6 +280,8 @@ final class MapView extends View {
 	float legendLift;
 	/** v2.270 (Viorel 30.11): the compact legend's box (pixels): its left, width, height and distance from the map's bottom; width 0 = the usual legend. */
 	float legLeft, legW, legH, legBottom;
+	/** v2.280 (Viorel 01.12): the compact legend folded to a thin line: only its bar and the values' frame. */
+	boolean legThin;
 
 	void setPads(float right, float bottom) {
 		rightPad = right;
@@ -1125,6 +1127,20 @@ final class MapView extends View {
 		return hNow;
 	}
 
+	/** v2.280 (Viorel 01.12): true when the hours are unknown or do not start from the current hour (Play then asks anew). */
+	boolean hoursOld() {
+		if (hTimes == null || hNow < 0 || hNow >= hTimes.length) return true;
+		String now = new java.text.SimpleDateFormat("HH", java.util.Locale.ROOT).format(new java.util.Date()) + ":00";
+		return !now.equals(hTimes[hNow]) || System.currentTimeMillis() - gAt > 15 * 60000L;
+	}
+
+	/** v2.280: asks for new values now, whatever their age. */
+	void refreshNow() {
+		gAt = 0;
+		ui.removeCallbacks(gAsk);
+		ui.post(gAsk);
+	}
+
 	/** Shows hour K of hours() (-1: now). */
 	void setFrame(int k) {
 		if (hTimes == null || k >= hTimes.length) k = -1;
@@ -1409,6 +1425,10 @@ final class MapView extends View {
 			float tw = paint.measureText(wait);
 			if (small) {
 				pill(c, new RectF(sl, st, sl + legW, st + sh));
+				if (legThin) {
+					paint.setFakeBoldText(false);
+					return;
+				}
 				paint.setColor(ink);
 				while (tw > legW - 20 * dp && paint.getTextSize() > 8 * dp) {
 					paint.setTextSize(paint.getTextSize() - dp);
@@ -1437,7 +1457,7 @@ final class MapView extends View {
 		float tw = paint.measureText(t);
 		if (!small) c.drawText(t, cx - tw / 2, lt + 20 * dp, paint);
 		paint.setFakeBoldText(false);
-		float by = small ? lt + sh * 0.50f : lt + 44 * dp;
+		float by = small ? (legThin ? lt + (sh - bh) / 2 : lt + sh * 0.50f) : lt + 44 * dp;
 		paint.setTextSize((small ? 10 : 11) * dp);
 		paint.setColor(dark ? 0xFFFAF9F5 : 0xFF1A1A1A);
 		String head;
@@ -1507,6 +1527,7 @@ final class MapView extends View {
 		else if (layer == L_CLOUD) head = on + Math.round(lo) + "%" + (Math.round(lo) == Math.round(hi) ? "" : " … " + Math.round(hi) + "%");
 		else head = hi < 0.1f ? on + Tr.t("no rain", "fără ploaie") : on + mm(Math.max(0, lo)) + " … " + mm(hi) + " " + Tr.t("mm/h", "mm/oră");
 		paint.setColor(ink);
+		if (small && legThin) return;
 		if (small) {
 			// one line: the layer, its time and the values on the map; the bar; its first, middle and last marks
 			String range = lo > hi ? "" : layer == L_TEMP ? deg(lo) + (Math.round(lo) == Math.round(hi) ? "" : "…" + deg(hi))

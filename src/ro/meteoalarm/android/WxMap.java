@@ -39,6 +39,8 @@ final class WxMap {
 	private double[] poly;
 	/** v2.270: the compact legend's box as parts of the map's width (Screen.wxLeg), null = the usual legend. */
 	float[] leg;
+	/** v2.280 (Viorel 01.12): the map's look (MapView.setStyle: 0 map, 1 satellite). */
+	int style;
 
 	/** v2.200 (Viorel): POLY = a parcel's corners: the map shows the parcel with its outline. */
 	void set(int w, int h, int r, double la, double lo, double[] poly, boolean dark, boolean imperial, int k) {
@@ -140,6 +142,15 @@ final class WxMap {
 				again = true;
 			}
 		}
+		boolean thin = leg != null && leg.length > 4 && leg[4] > 0;
+		if (m.legThin != thin) {
+			m.legThin = thin;
+			again = true;
+		}
+		if (m.style() != style) {
+			m.setStyle(style);
+			again = true;
+		}
 		if (Math.abs(m.legendLift - lift) > 0.5f) {
 			m.legendLift = lift;
 			again = true;
@@ -188,6 +199,16 @@ final class WxMap {
 		if (m == null || m.frame() == k) return;
 		m.setFrame(k);
 		later();
+	}
+
+	/** v2.280: the hours do not start from the current hour (or are unknown). */
+	boolean hoursOld() {
+		return m == null || m.hoursOld();
+	}
+
+	/** v2.280: new values now (Play pressed with old hours). */
+	void refreshNow() {
+		if (m != null) m.refreshNow();
 	}
 
 	/** Asks for new values when they are old (the screen came back). */

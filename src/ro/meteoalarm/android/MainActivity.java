@@ -443,6 +443,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
 		s.dark = theme.equals("dark") || (theme.equals("auto") && night) || (theme.equals("sensor") && roomDark);
 		s.wxLayer = prefs.getInt("homeMapLayer", 2);
+		s.wxStyle = prefs.getInt("homeMapStyle", 0);
 		listenLight(theme.equals("sensor") && resumed);
 		applyBrightness();
 		s.autoLoc = autoLoc();
@@ -947,6 +948,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				s.wxHours = wx.hours();
 				s.wxNow = wx.hourNow();
 				s.wxFrame = wx.frame();
+				wxGot();
 				view.invalidate();
 			}
 		});
@@ -956,6 +958,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		android.location.Location me = hereFresh();
 		boolean onMe = me != null && pp == null && wxOnMe();
 		wx.leg = s.wxLeg;
+		wx.style = s.wxStyle;
 		wx.set(w, h, r, pp != null ? pp.lat : s.city.lat, pp != null ? pp.lon : s.city.lon, poly, s.dark, Region.imperial(this, s.city), s.wxLayer, me, onMe);
 		wx.snow(s.wxSnow());
 		// v2.240 (Viorel's log 30.11): written only when the dot moved ~50 m or the centring changed, not at every redraw.
@@ -1038,9 +1041,12 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/**
 	 * v2.180 (Viorel): the play button under the map runs the hours (6 before now, now, 6 after) one
-	 * after another, about one a second, and again from the first; a second tap stops and goes back to now.
+	 * after another, about one a second. v2.280 (Viorel 01.12): the legend and the hours open while
+	 * they play; the hours are those round the moment of the tap (new values when the hour changed);
+	 * one pass, then back to now, and 3 s later both boxes fold to their thin line again.
 	 */
 	private final android.os.Handler wxUi = new android.os.Handler(android.os.Looper.getMainLooper());
+	private boolean wxWaitPlay;
 	private final Runnable wxStep = new Runnable() {
 		public void run() {
 			if (s == null || wx == null || !s.wxPlaying) return;
@@ -1050,27 +1056,76 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				return;
 			}
 			int k = wx.frame() + 1;
-			if (k >= hs.length) k = 0;
+			if (k >= hs.length) {
+				wxStop(true);
+				Log.i(MainActivity.this, "ECRAN", "harta meteo: redarea orelor s-a terminat");
+				return;
+			}
 			wx.frame(k);
 			s.wxFrame = k;
 			view.invalidate();
 			wxUi.postDelayed(this, k == hs.length - 1 ? 2000 : 1000);
 		}
 	};
+	private final Runnable wxFold = new Runnable() {
+		public void run() {
+			if (s == null || s.wxPlaying || wxWaitPlay) return;
+			if (s.wxWide) {
+				s.wxWide = false;
+				view.invalidate();
+			}
+		}
+	};
+
+	private void wxWide(long foldIn) {
+		if (s == null) return;
+		wxUi.removeCallbacks(wxFold);
+		if (!s.wxWide) {
+			s.wxWide = true;
+			view.invalidate();
+		}
+		if (foldIn > 0) wxUi.postDelayed(wxFold, foldIn);
+	}
 
 	public void onWxPlay() {
 		if (s == null || wx == null) return;
-		if (s.wxPlaying) {
+		if (s.wxPlaying || wxWaitPlay) {
+			wxWaitPlay = false;
 			wxStop(true);
 			Log.i(this, "ECRAN", "harta meteo: redarea orelor oprită");
 			return;
 		}
+		wxWide(0);
 		String[] hs = wx.hours();
-		if (hs == null || hs.length < 2) {
-			wx.refresh();
-			toast(Tr.t("Loading the map…", "Se încarcă harta…"));
+		if (hs == null || hs.length < 2 || wx.hoursOld()) {
+			// the hours round the tap: new values first, then it plays
+			wxWaitPlay = true;
+			wx.refreshNow();
+			toast(Tr.t("Loading the hours…", "Se încarcă orele…"));
+			wxUi.removeCallbacks(wxWaitGiveUp);
+			wxUi.postDelayed(wxWaitGiveUp, 20000);
 			return;
 		}
+		wxStart();
+	}
+
+	private final Runnable wxWaitGiveUp = new Runnable() {
+		public void run() {
+			if (!wxWaitPlay) return;
+			wxWaitPlay = false;
+			// no new values (no net): the hours known play as they are
+			if (wx != null && wx.hours() != null && wx.hours().length > 1) {
+				wxStart();
+				return;
+			}
+			wxUi.removeCallbacks(wxFold);
+			wxUi.postDelayed(wxFold, 3000);
+		}
+	};
+
+	private void wxStart() {
+		wxWaitPlay = false;
+		wxUi.removeCallbacks(wxWaitGiveUp);
 		s.wxPlaying = true;
 		wx.frame(0);
 		s.wxFrame = 0;
@@ -1080,16 +1135,68 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		Log.i(this, "ECRAN", "harta meteo: redarea orelor");
 	}
 
+	/** v2.280: new values arrived; a play that waited for them starts now. */
+	private void wxGot() {
+		if (wxWaitPlay && wx != null && wx.hours() != null && wx.hours().length > 1 && !wx.hoursOld()) wxStart();
+	}
+
 	public void onWxHour(int k) {
 		if (s == null || wx == null) return;
 		wxStop(false);
 		int f = k == wx.hourNow() ? -1 : k;
 		wx.frame(f);
 		s.wxFrame = f;
+		wxWide(6000);
 		view.invalidate();
 	}
 
-	/** Stops the hours; NOW: back to the current values. */
+	/** v2.280: a tap on the folded legend opens both boxes for 6 s. */
+	public void onWxLeg() {
+		wxWide(6000);
+	}
+
+	/** v2.280 (Viorel 01.12): the map's layer column, as on the Parcels map. */
+	private final Runnable wxBoxIdle = new Runnable() {
+		public void run() {
+			if (s != null && s.wxBoxOpen) {
+				s.wxBoxOpen = false;
+				view.invalidate();
+			}
+		}
+	};
+
+	public void onWxBox(int k) {
+		if (s == null) return;
+		wxUi.removeCallbacks(wxBoxIdle);
+		if (k == ro.meteoalarm.android.core.Screen.WB_OPEN) {
+			s.wxBoxOpen = true;
+			if (wx != null) wx.refresh();
+			wxUi.postDelayed(wxBoxIdle, 5000);
+			Log.i(this, "ECRAN", "harta meteo: caseta butoanelor deschisă");
+		} else if (k == ro.meteoalarm.android.core.Screen.WB_CLOSE) {
+			s.wxBoxOpen = false;
+		} else if (k == ro.meteoalarm.android.core.Screen.WB_SAT || k == ro.meteoalarm.android.core.Screen.WB_MAP) {
+			s.wxStyle = k == ro.meteoalarm.android.core.Screen.WB_SAT ? 1 : 0;
+			prefs.edit().putInt("homeMapStyle", s.wxStyle).apply();
+			s.wxBoxOpen = false;
+			Log.i(this, "ECRAN", "harta meteo: " + (s.wxStyle == 1 ? "satelit" : "hartă"));
+		} else {
+			int ly = k == ro.meteoalarm.android.core.Screen.WB_CLOUD ? 1 : k == ro.meteoalarm.android.core.Screen.WB_TEMP ? 2 : 3;
+			int was = s.wxLayer;
+			onWxLayer(ly);
+			if (ly == 3 && was != 3 && s.wxLayer != 3) {
+				// no rain near: the column stays open a little more
+				wxUi.postDelayed(wxBoxIdle, 5000);
+				view.invalidate();
+				return;
+			}
+			s.wxBoxOpen = false;
+		}
+		view.wxReset();
+		view.invalidate();
+	}
+
+	/** Stops the hours; NOW: back to the current values. Both boxes fold 3 s later. */
 	private void wxStop(boolean now) {
 		wxUi.removeCallbacks(wxStep);
 		if (s == null) return;
@@ -1098,6 +1205,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			wx.frame(-1);
 			s.wxFrame = -1;
 		}
+		wxUi.removeCallbacks(wxFold);
+		wxUi.postDelayed(wxFold, 3000);
 		view.invalidate();
 	}
 
