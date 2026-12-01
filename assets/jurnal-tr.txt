@@ -1,4 +1,4 @@
-Geçerli sürüm: v.2.280 · 01.12.2026
+Geçerli sürüm: v.2.281 · 01.12.2026
 » Alt parsel başına ürünler, kayıtlar ve hasatla Parseller sayfası; her yerde aynı haritalar; daha sade Ayarlar menüsü; yerlerde etiketler ve taşıma, Seçilebilir güncelleme modu, tüm haritalarda GPS ve katmanlar, aramalı Yardım; haritada GPS konumun, sabah özeti, denetlenen güncellemeler ve havaya göre süslenen widget'lar.
 @parcel PARSELLER
 - Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.

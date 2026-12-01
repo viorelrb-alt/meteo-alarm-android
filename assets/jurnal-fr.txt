@@ -1,4 +1,4 @@
-Version actuelle : v.2.280 · 01.12.2026
+Version actuelle : v.2.281 · 01.12.2026
 » Page Parcelles avec cultures par sous-parcelle, enregistrements et récolte ; cartes pareilles partout ; menu Paramètres simplifié ; étiquettes et déplacement dans Localités, Mode de mise à jour au choix, GPS et couches sur toutes les cartes, Aide avec recherche ; ta position GPS sur la carte, résumé du matin, mises à jour vérifiées et widgets décorés selon la météo.
 @parcel PARCELLES
 - La page Parcelles comme Localités : +, carte, corbeille, déplacer et ⇄ Export / Import.

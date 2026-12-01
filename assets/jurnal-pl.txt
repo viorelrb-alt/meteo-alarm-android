@@ -1,4 +1,4 @@
-Obecna wersja: v.2.280 · 01.12.2026
+Obecna wersja: v.2.281 · 01.12.2026
 » Strona Działki z uprawami na poddziałkach, wpisami i zbiorem; mapy wszędzie takie same; prostsze menu Ustawienia; etykiety i przenoszenie w Miejscowościach, Wybór trybu aktualizacji, GPS i warstwy na wszystkich mapach, Pomoc z wyszukiwaniem; twoja pozycja GPS na mapie, poranne podsumowanie, sprawdzane aktualizacje i widżety z ozdobą zależną od pogody.
 @parcel DZIAŁKI
 - Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
