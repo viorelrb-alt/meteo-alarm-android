@@ -725,6 +725,12 @@ final class Updater {
 
 	/** v2.240: the phone's Downloads (the user installs the file from there). */
 	private void openDownloads() {
+		// v2.282 (Viorel 01.12): on Samsung, My Files straight in Download (no "choose the Files app" step).
+		if ("samsung".equalsIgnoreCase(android.os.Build.MANUFACTURER) && android.os.Build.VERSION.SDK_INT >= 29) {
+			Intent mf = new Intent("samsung.myfiles.intent.action.LAUNCH_MY_FILES");
+			mf.putExtra("samsung.myfiles.intent.extra.START_PATH", android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS).getPath());
+			if (open(a, mf, "Fișierele mele (Download)")) return;
+		}
 		Intent i = new Intent(android.app.DownloadManager.ACTION_VIEW_DOWNLOADS);
 		if (!open(a, i, "Descărcări")) open(a, new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("content://com.android.externalstorage.documents/root/primary")), "fișiere");
 	}
