@@ -48,13 +48,29 @@ final class DataPorter {
 				android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Bold.ttf"), null);
 	}
 
+	/** v2.285 (Viorel 01.12): the parcels whose crops and history go into the file too (their own crop files). */
+	private int withHistory() {
+		int n = 0;
+		for (Parcels.Parcel x : Parcels.all(a)) {
+			for (String f : CropStore.files(x.id)) {
+				String t = Fetcher.read(a, f);
+				if (t != null && t.trim().length() > 0) {
+					n++;
+					break;
+				}
+			}
+		}
+		return n;
+	}
+
 	/** ⚙︎ › Export / Import (Viorel 2026-11-10): Save or Share this phone's data, or Import a file. */
 	void open() {
 		Log.i(a, "EXPORT", "fereastra Export / Import");
 		// v2.140 (Viorel): the app's own matte window, not the phone's dialog.
 		int[] n = Backup.counts(a, null);
 		String[][] rows = { { Tr.t("Towns", "Localități"), String.valueOf(n[0]) }, { Tr.t("Favourites", "Favorite"), String.valueOf(n[1]) },
-				{ Tr.t("Parcels", "Parcele"), String.valueOf(n[2]) }, { Tr.t("Settings", "Setări"), n[3] > 0 ? "✓" : "—" } };
+				{ Tr.t("Parcels", "Parcele"), String.valueOf(n[2]) }, { Tr.t("Crops and history", "Culturi și istoric"), String.valueOf(withHistory()) },
+				{ Tr.t("Settings", "Setări"), n[3] > 0 ? "✓" : "—" } };
 		Ask.show(a, dark, Tr.t("Export / Import", "Export / Import"), Tr.t("Moves your towns, favourites, parcels and settings to another device through a file.",
 				"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), rows, Tr.t("Export", "Export"), Tr.t("Import", "Import"), true, -1,
 				new Ask.Pick() {

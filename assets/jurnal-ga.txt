@@ -1,5 +1,5 @@
-Leagan reatha: v.2.284 · 01.12.2026
-» Go hachomair, cad a thugann leaganacha 2.280 – 2.284:
+Leagan reatha: v.2.285 · 01.12.2026
+» Go hachomair, cad a thugann leaganacha 2.280 – 2.285:
 »@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar.
 »@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
 »@gear Socruithe|Roghchlár níos simplí.

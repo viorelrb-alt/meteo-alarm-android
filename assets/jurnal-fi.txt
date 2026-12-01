@@ -1,5 +1,5 @@
-Nykyinen versio: v.2.284 · 01.12.2026
-» Lyhyesti, mitä versiot 2.280 – 2.284 tuovat:
+Nykyinen versio: v.2.285 · 01.12.2026
+» Lyhyesti, mitä versiot 2.280 – 2.285 tuovat:
 »@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato.
 »@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
 »@gear Asetukset|Yksinkertaisempi valikko.

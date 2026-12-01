@@ -1,5 +1,5 @@
-Versione attuale: v.2.284 · 01.12.2026
-» In breve, cosa portano le versioni 2.280 – 2.284:
+Versione attuale: v.2.285 · 01.12.2026
+» In breve, cosa portano le versioni 2.280 – 2.285:
 »@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto.
 »@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
 »@gear Impostazioni|Un menu più semplice.

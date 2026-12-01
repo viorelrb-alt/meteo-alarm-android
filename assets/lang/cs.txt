@@ -2197,3 +2197,5 @@ Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Ins
 # v2.283: update through the default browser
 From the browser	Z prohlížeče
 ⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Upozornění a chování › Režim aktualizace ▾: Z prohlížeče (na začátku) nebo Z aplikace. Z aplikace: příští aktualizace je verze, která smí instalovat aplikace; Play Protect ji hlásí jako škodlivou, klepni na „Přesto nainstalovat“. Pak Instalovat spustí instalaci sám; ty ji jen potvrdíš. Po novém stažení jde starý APK do koše.
+# v2.285: Export / Import row
+Crops and history	Plodiny a historie

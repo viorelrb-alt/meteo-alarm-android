@@ -1,5 +1,5 @@
-Versión actual: v.2.284 · 01.12.2026
-» En resumen, lo que traen las versiones 2.280 – 2.284:
+Versión actual: v.2.285 · 01.12.2026
+» En resumen, lo que traen las versiones 2.280 – 2.285:
 »@parcel Parcelas|Cultivos por subparcela, registros y cosecha.
 »@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas.
 »@gear Ajustes|Un menú más sencillo.

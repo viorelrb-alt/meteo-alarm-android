@@ -1,5 +1,5 @@
-Jelenlegi verzió: v.2.284 · 01.12.2026
-» Röviden, mit hoznak a 2.280 – 2.284 verziók:
+Jelenlegi verzió: v.2.285 · 01.12.2026
+» Röviden, mit hoznak a 2.280 – 2.285 verziók:
 »@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás.
 »@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »@gear Beállítások|Egyszerűbb menü.

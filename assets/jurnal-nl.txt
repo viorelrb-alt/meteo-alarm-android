@@ -1,5 +1,5 @@
-Huidige versie: v.2.284 · 01.12.2026
-» Kort gezegd, wat versies 2.280 – 2.284 brengen:
+Huidige versie: v.2.285 · 01.12.2026
+» Kort gezegd, wat versies 2.280 – 2.285 brengen:
 »@parcel Percelen|Gewassen per deelperceel, registraties en oogst.
 »@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
 »@gear Instellingen|Een eenvoudiger menu.

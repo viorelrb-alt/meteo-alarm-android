@@ -1,5 +1,5 @@
-Geçerli sürüm: v.2.284 · 01.12.2026
-» Kısaca, 2.280 – 2.284 sürümlerinin getirdikleri:
+Geçerli sürüm: v.2.285 · 01.12.2026
+» Kısaca, 2.280 – 2.285 sürümlerinin getirdikleri:
 »@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat.
 »@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
 »@gear Ayarlar|Daha sade bir menü.
