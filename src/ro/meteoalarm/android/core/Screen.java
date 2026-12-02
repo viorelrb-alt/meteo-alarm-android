@@ -1484,7 +1484,20 @@ public final class Screen {
 	private float capsules(float fb) {
 		// v2.190 (Viorel): the names under the buttons for 3 seconds (at the start, or pulled up), then only the buttons.
 		boolean lb = labelsShown();
-		float lab = lb ? 30 : 0, bf = fb - lab;
+		// v2.286 (Viorel 02.12): while the names show, the capsule widens (the buttons stand further apart)
+		// so the names are large and whole; after, it goes back (SP: 0 closed ... 1 open, eased).
+		float sp = labelsSpread();
+		float lab = lb ? 34 : 0, bf = fb - lab;
+		float step = TARGET;
+		if (lb || sp > 0) {
+			float need = 0;
+			for (String n : footNames()) need = Math.max(need, g.width(false, 22, n) + 14);
+			step = TARGET + sp * (Math.min(Math.max(need, TARGET), 150) - TARGET);
+		}
+		btnCity[0] = 40;
+		btnLocate[0] = 40 + step;
+		btnBright[0] = 40 + 2 * step;
+		btnSensor[0] = 40 + 3 * step;
 		btnLocate[1] = bf;
 		btnBright[1] = bf;
 		btnSensor[1] = bf;
@@ -1501,9 +1514,9 @@ public final class Screen {
 		if (lb) {
 			String[] nm = footNames();
 			float[][] bs = { btnCity, btnLocate, btnBright, btnSensor };
-			float lp = 19;
-			for (String n : nm) lp = Math.min(lp, fit(false, 19, TARGET - 8, n));
-			for (int k = 0; k < 4; k++) ctext(false, lp, bf + 64 + 4, bs[k][0] + bs[k][2] / 2, nm[k], c.ink);
+			float lp = 22;
+			for (String n : nm) lp = Math.min(lp, fit(false, 22, step - 6, n));
+			for (int k = 0; k < 4; k++) ctext(false, lp, bf + 64 + 6, bs[k][0] + bs[k][2] / 2, nm[k], c.ink);
 		}
 		btnFarm[2] = 0;
 		float x = pr + 24;
@@ -5182,7 +5195,20 @@ public final class Screen {
 	public long updOpenUntil;
 
 	public boolean labelsShown() {
-		return System.currentTimeMillis() < labelsUntil;
+		return System.currentTimeMillis() < labelsUntil + LABEL_EASE;
+	}
+
+	/** v2.286: when the names began to show (ms). */
+	public long labelsFrom;
+	private static final long LABEL_EASE = 240;
+
+	/** v2.286: how open the capsule is, 0-1: eases open when the names begin, closed again as they end. */
+	public float labelsSpread() {
+		long now = System.currentTimeMillis();
+		float in = Math.min(1f, Math.max(0f, (now - labelsFrom) / (float) LABEL_EASE));
+		float out = Math.min(1f, Math.max(0f, (labelsUntil + LABEL_EASE - now) / (float) LABEL_EASE));
+		float v = Math.min(in, out);
+		return v * v * (3 - 2 * v);
 	}
 
 	/** The names of the capsule's four buttons. */

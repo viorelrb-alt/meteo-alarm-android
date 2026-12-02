@@ -1,5 +1,5 @@
-Obecna wersja: v.2.285 · 02.12.2026
-» W skrócie, co przynoszą wersje 2.280 – 2.285:
+Obecna wersja: v.2.286 · 02.12.2026
+» W skrócie, co przynoszą wersje 2.280 – 2.286:
 »@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory.
 »@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
 »@gear Ustawienia|Prostsze menu.

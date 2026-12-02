@@ -153,9 +153,14 @@ public final class Weather {
 	static String fmt(double v) { return String.format(Locale.US, "%.4f", v); }
 
 	public static String get(String url) throws Exception {
+		return get(url, 20000, 30000);
+	}
+
+	/** v2.286: the same with the waits given (the second try of a slow server is shorter). */
+	public static String get(String url, int connectMs, int readMs) throws Exception {
 		HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
-		c.setConnectTimeout(20000);
-		c.setReadTimeout(30000);
+		c.setConnectTimeout(connectMs);
+		c.setReadTimeout(readMs);
 		c.setRequestProperty("User-Agent", "MeteoAlarmAndroid/1.92 github.com/viorelrb-alt/meteo-alarm-android");
 		try {
 			int code = c.getResponseCode();

@@ -336,12 +336,24 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					// window reaches under the phone's navigation too (the three buttons or the gesture
 					// line), so the page keeps clear of it here: below it in portrait, at its side in
 					// landscape. The decor's page colour fills the bar's room. Before, the window did it.
+					// v2.286 (Viorel, A52s 02.12: a white box under the three buttons): before Android 15 the
+					// window now also reaches under the bar (hideBars: transparent bar, no scrim), so the
+					// same padding applies from Android 9 and the page's colour fills the bar's room.
 					int nl = 0, nr = 0, nb = 0;
-					if (Build.VERSION.SDK_INT >= 35) {
-						android.graphics.Insets nav = in.getInsets(android.view.WindowInsets.Type.navigationBars());
+					if (Build.VERSION.SDK_INT >= 30 || Build.VERSION.SDK_INT == 29) {
+						// Android 15+: the whole bar (the window always reaches under it); before: only the
+						// part that can be tapped (the three buttons), so a gesture line takes no room.
+						android.graphics.Insets nav = Build.VERSION.SDK_INT >= 35 ? in.getInsets(android.view.WindowInsets.Type.navigationBars())
+								: Build.VERSION.SDK_INT >= 30 ? in.getInsets(android.view.WindowInsets.Type.tappableElement()) : in.getTappableElementInsets();
 						nl = nav.left;
 						nr = nav.right;
 						nb = nav.bottom;
+					} else {
+						@SuppressWarnings("deprecation")
+						int sl = in.getSystemWindowInsetLeft(), sr = in.getSystemWindowInsetRight(), sb = in.getSystemWindowInsetBottom();
+						nl = sl;
+						nr = sr;
+						nb = sb;
 					}
 					l = Math.max(l, nl);
 					r = Math.max(r, nr);
@@ -350,7 +362,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						cutLogged = t * 10000 + stable;
 						navLogged = navKey;
 						Log.i(MainActivity.this, "APP", "margini ecran: decupaj sus " + t + " px, bara de stare " + stable + " px" + (band > 0 ? " -> banda camerei folosită" : "")
-								+ (Build.VERSION.SDK_INT >= 35 ? "; bara de navigare jos " + nb + " px" + (nl + nr > 0 ? ", stânga " + nl + ", dreapta " + nr + " px" : "") : ""));
+								+ ("; bara de navigare jos " + nb + " px" + (nl + nr > 0 ? ", stânga " + nl + ", dreapta " + nr + " px" : "")));
 					}
 					if (v.getPaddingTop() != pt || v.getPaddingLeft() != l || v.getPaddingRight() != r || v.getPaddingBottom() != nb || band != lastBand) {
 						v.setPadding(l, pt, r, nb);
@@ -3231,9 +3243,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v3.71: on Android 9+ the page is laid out under the hidden status bar (LAYOUT_FULLSCREEN), so
 		// the cutout's insets reach cutout(); before, LAYOUT_STABLE alone kept a bar's height free on top
 		// and the camera band was never used (A54 log 2026-11-09: no "decupaj cameră" line).
-		int lay = Build.VERSION.SDK_INT >= 28 ? View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN : 0;
+		// v2.286 (Viorel 02.12): from Android 9 the window reaches under the phone's navigation (as it
+		// always does from Android 15) and the bar is transparent, without the system's white scrim;
+		// the page's colour fills its room and the screen's own padding keeps the content above it.
+		int lay = Build.VERSION.SDK_INT >= 28 ? View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION : 0;
 		view.setSystemUiVisibility(View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_STABLE | lay | (s.dark ? 0 : 0x10));
-		getWindow().setNavigationBarColor(ro.meteoalarm.android.core.Theme.page(s.dark));
+		if (Build.VERSION.SDK_INT >= 28) {
+			getWindow().setNavigationBarColor(0);
+			getWindow().setNavigationBarDividerColor(0);
+			if (Build.VERSION.SDK_INT >= 29) getWindow().setNavigationBarContrastEnforced(false);
+		} else getWindow().setNavigationBarColor(ro.meteoalarm.android.core.Theme.page(s.dark));
 	}
 
 	// --- Data --------------------------------------------------------------------------

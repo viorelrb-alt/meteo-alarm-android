@@ -1,5 +1,5 @@
-Current version: v.2.285 · 02.12.2026
-» In short, what versions 2.280 – 2.285 bring:
+Current version: v.2.286 · 02.12.2026
+» In short, what versions 2.280 – 2.286 bring:
 »@parcel Parcels|Crops per subparcel, records and harvest.
 »@map Maps|Layers, legend and ▶ the same on all maps.
 »@gear Settings|A simpler menu.

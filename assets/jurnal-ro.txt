@@ -1,5 +1,5 @@
-Versiunea curentă: v.2.285 · 02.12.2026
-» Pe scurt, ce aduce versiunea 2.280 – 2.285:
+Versiunea curentă: v.2.286 · 02.12.2026
+» Pe scurt, ce aduce versiunea 2.280 – 2.286:
 »@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă.
 »@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
 »@gear Setări|Meniu mai simplu; secțiunea Locații.

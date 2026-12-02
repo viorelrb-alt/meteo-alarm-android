@@ -1,5 +1,5 @@
-Nuværende version: v.2.285 · 02.12.2026
-» Kort fortalt, hvad version 2.280 – 2.285 bringer:
+Nuværende version: v.2.286 · 02.12.2026
+» Kort fortalt, hvad version 2.280 – 2.286 bringer:
 »@parcel Marker|Afgrøder pr. delmark, registreringer og høst.
 »@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
 »@gear Indstillinger|En enklere menu.

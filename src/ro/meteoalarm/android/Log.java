@@ -56,11 +56,27 @@ final class Log {
 		return d;
 	}
 
+	/** v2.286: the network warnings seen lately: text -> {when written, how many left out since}. */
+	private static final java.util.HashMap<String, long[]> netSeen = new java.util.HashMap<String, long[]>();
+
 	private static synchronized void write(Context ctx, char lvl, String cat, String msg) {
 		// v2.151 (Viorel): a failure of the network is written as a warning, never as an error of the app.
 		if (lvl == 'E' && msg != null && network(msg)) lvl = 'W';
 		init(ctx);
 		if (app == null) return;
+		if (lvl == 'W' && msg != null && network(msg)) {
+			// v2.286 (Viorel, Xiaomi log 02.12: 301 warnings): the same network warning is written once
+			// in 30 minutes; the next one says how many like it were left out.
+			String key = cat + msg.replaceAll("[0-9]+", "#");
+			long t0 = System.currentTimeMillis();
+			long[] st = netSeen.get(key);
+			if (st != null && t0 - st[0] < 30 * 60000L) {
+				st[1]++;
+				return;
+			}
+			if (st != null && st[1] > 0) msg = msg + " (încă " + st[1] + " la fel în ultimele 30 min)";
+			netSeen.put(key, new long[] { t0, 0 });
+		}
 		try {
 			Date now = new Date();
 			String day = DAY.format(now);

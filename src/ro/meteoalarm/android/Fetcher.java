@@ -185,7 +185,7 @@ final class Fetcher {
 			offErr = e;
 		}
 		try {
-			r.quake = Weather.get(Quakes.url(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
+			r.quake = quakeGet(ctx, Quakes.url(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
 			Log.i(ctx, "DATE", "cutremure EMSC OK: " + Quakes.parse(r.quake, countryEn(ctx, c), c.lat, c.lon, System.currentTimeMillis()).size() + " în țară în 24 h");
 		} catch (Exception e) {
 			r.quake = null;
@@ -215,6 +215,22 @@ final class Fetcher {
 		}
 	}
 
+	/**
+	 * v2.286 (Viorel, Xiaomi log 02.12: EMSC timed out in 35% of the tries, INFP in 24%): when the
+	 * server does not answer in time, one more try at once on a new connection, with shorter waits.
+	 */
+	static String quakeGet(Context ctx, String url) throws Exception {
+		try {
+			return Weather.get(url);
+		} catch (Exception e) {
+			Throwable t = e;
+			while (t.getCause() != null && t.getCause() != t && !(t instanceof java.io.IOException)) t = t.getCause();
+			if (!(t instanceof java.net.SocketTimeoutException)) throw e;
+			Log.i(ctx, "DATE", "cutremure: serverul nu a răspuns la timp, încerc încă o dată");
+			return Weather.get(url, 10000, 15000);
+		}
+	}
+
 	/** v2.030: towns in Romania get INFP's values; v2.040: every country with its own institute. */
 	static boolean infpFor(Cities.City c) {
 		return officialOf(c) != null;
@@ -232,9 +248,9 @@ final class Fetcher {
 			f.setTimeZone(java.util.TimeZone.getTimeZone("UTC"));
 			url = url.replace("{start}", f.format(new java.util.Date(System.currentTimeMillis() - 3 * 86400000L)));
 		}
-		String raw = Weather.get(url);
+		String raw = quakeGet(ctx, url);
 		if (o.web != null) try {
-			String w = Weather.get(o.web);
+			String w = quakeGet(ctx, o.web);
 			String t = Quakes.infpFromWeb(w);
 			int n = t == null ? 0 : t.split("\n").length - 1;
 			Log.i(ctx, "DATE", "cutremure " + o.name + " de pe " + o.site + ": " + n + " în pagină" + (n > 0 ? ", ultimul " + t.split("\n")[1].replaceAll("^[^|]*\\|([^|]*)\\|.*\\|INFP\\|", "$1 UTC ") : ""));

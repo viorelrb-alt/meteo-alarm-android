@@ -1,5 +1,5 @@
-Současná verze: v.2.285 · 02.12.2026
-» Stručně, co přinášejí verze 2.280 – 2.285:
+Současná verze: v.2.286 · 02.12.2026
+» Stručně, co přinášejí verze 2.280 – 2.286:
 »@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň.
 »@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách.
 »@gear Nastavení|Jednodušší nabídka.
