@@ -1,9 +1,10 @@
-Nuværende version: v.2.284 · 01.12.2026
-» Kort fortalt, hvad version 2.280 – 2.284 bringer:
+Nuværende version: v.2.285 · 02.12.2026
+» Kort fortalt, hvad version 2.280 – 2.285 bringer:
 »@parcel Marker|Afgrøder pr. delmark, registreringer og høst.
 »@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
 »@gear Indstillinger|En enklere menu.
 »@update Opdateringer|Hentes i browseren; Åbn starter installationen.
+»@layers Hovedskærm|Telefonens knapper dækker den ikke længere.
 @parcel MARKER
 - Siden Marker som Byer: +, kort, papirkurv, flyt og ⇄ Eksport / Import.
 - Markens side: nuværende afgrøde pr. delmark, Vanding, Måling, Behandling, Note og hele historikken.

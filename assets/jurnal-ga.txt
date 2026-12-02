@@ -1,9 +1,10 @@
-Leagan reatha: v.2.284 · 01.12.2026
-» Go hachomair, cad a thugann leaganacha 2.280 – 2.284:
+Leagan reatha: v.2.285 · 02.12.2026
+» Go hachomair, cad a thugann leaganacha 2.280 – 2.285:
 »@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar.
 »@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
 »@gear Socruithe|Roghchlár níos simplí.
 »@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil.
+»@layers Príomhscáileán|Ní chlúdaíonn cnaipí an fhóin é a thuilleadh.
 @parcel CEAPACHA
 - Leathanach na bPáirceanna mar Bailte: +, léarscáil, bosca bruscair, bogadh agus ⇄ Easpórtáil / Iompórtáil.
 - Leathanach na páirce: an barr reatha in aghaidh na fophháirce, Uisciú, Tomhas, Cóireáil, Nóta agus an stair ar fad.

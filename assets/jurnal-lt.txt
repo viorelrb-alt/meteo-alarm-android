@@ -1,9 +1,10 @@
-Dabartinė versija: v.2.284 · 01.12.2026
-» Trumpai, ką atneša 2.280 – 2.284 versijos:
+Dabartinė versija: v.2.285 · 02.12.2026
+» Trumpai, ką atneša 2.280 – 2.285 versijos:
 »@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius.
 »@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
 »@gear Nustatymai|Paprastesnis meniu.
 »@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą.
+»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
 @parcel SKLYPAI
 - Puslapis Laukai kaip Vietovės: +, žemėlapis, šiukšlinė, perkėlimas ir ⇄ Eksportas / Importas.
 - Lauko puslapis: dabartinė kultūra daliniuose laukuose, Laistymas, Matavimas, Purškimas, Pastaba ir visa istorija.
