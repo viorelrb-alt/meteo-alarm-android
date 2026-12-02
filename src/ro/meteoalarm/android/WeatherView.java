@@ -860,12 +860,22 @@ final class WeatherView extends View {
 		}
 	};
 
+	private final Runnable labelTick = new Runnable() {
+		public void run() {
+			invalidate();
+			if (screen.labelsShown()) postDelayed(this, 16);
+		}
+	};
+
 	/** v2.190 (Viorel): the capsule's names for MS milliseconds, then only the buttons. */
 	void showLabels(long ms) {
-		screen.labelsUntil = System.currentTimeMillis() + ms;
+		long now = System.currentTimeMillis();
+		if (!screen.labelsShown()) screen.labelsFrom = now;
+		screen.labelsUntil = now + ms;
 		invalidate();
 		removeCallbacks(redraw);
-		postDelayed(redraw, ms + 60);
+		removeCallbacks(labelTick);
+		post(labelTick); // v2.286: redraws while the capsule opens and closes
 	}
 
 	/** v2.190 (Viorel): "updated" with its text for MS milliseconds, then only the round ⟳. */

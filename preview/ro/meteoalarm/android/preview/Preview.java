@@ -274,6 +274,7 @@ public final class Preview {
 		s.unitF = opts.contains(" F") || (usa && !opts.contains(" metric"));
 		s.clk12 = opts.contains(" 12h") || (usa && !opts.contains(" metric"));
 		s.dark = opts.contains(" dark");
+		if (opts.contains(" names")) { s.labelsFrom = System.currentTimeMillis() - 1000; s.labelsUntil = System.currentTimeMillis() + 600000; }
 		java.util.regex.Matcher tm = java.util.regex.Pattern.compile(" theme=([0-9A-Fa-f,]+)").matcher(opts);
 		if (tm.find()) {
 			String[] hx = tm.group(1).split(",");

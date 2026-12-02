@@ -1,5 +1,5 @@
-Trenutna različica: v.2.285 · 02.12.2026
-» Na kratko, kaj prinašajo različice 2.280 – 2.285:
+Trenutna različica: v.2.286 · 02.12.2026
+» Na kratko, kaj prinašajo različice 2.280 – 2.286:
 »@parcel Parcele|Posevki po podparcelah, zapisi in žetev.
 »@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih.
 »@gear Nastavitve|Preprostejši meni.

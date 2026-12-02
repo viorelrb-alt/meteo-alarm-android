@@ -1,5 +1,5 @@
-Trenutačna verzija: v.2.285 · 02.12.2026
-» Ukratko, što donose verzije 2.280 – 2.285:
+Trenutačna verzija: v.2.286 · 02.12.2026
+» Ukratko, što donose verzije 2.280 – 2.286:
 »@parcel Parcele|Kulture po podparcelama, zapisi i berba.
 »@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
 »@gear Postavke|Jednostavniji izbornik.
