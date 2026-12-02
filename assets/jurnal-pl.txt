@@ -1,9 +1,10 @@
-Obecna wersja: v.2.284 · 01.12.2026
-» W skrócie, co przynoszą wersje 2.280 – 2.284:
+Obecna wersja: v.2.285 · 02.12.2026
+» W skrócie, co przynoszą wersje 2.280 – 2.285:
 »@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory.
 »@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
 »@gear Ustawienia|Prostsze menu.
 »@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację.
+»@layers Ekran główny|Przyciski telefonu już go nie zasłaniają.
 @parcel DZIAŁKI
 - Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
 - Strona działki: obecna uprawa na poddziałkach, Nawadnianie, Pomiar, Zabieg, Notatka i cała historia.

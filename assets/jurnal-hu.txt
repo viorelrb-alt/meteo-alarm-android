@@ -1,9 +1,10 @@
-Jelenlegi verzió: v.2.284 · 01.12.2026
-» Röviden, mit hoznak a 2.280 – 2.284 verziók:
+Jelenlegi verzió: v.2.285 · 02.12.2026
+» Röviden, mit hoznak a 2.280 – 2.285 verziók:
 »@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás.
 »@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »@gear Beállítások|Egyszerűbb menü.
 »@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést.
+»@layers Főképernyő|A telefon gombjai már nem takarják el.
 @parcel PARCELLÁK
 - A Parcellák oldal, mint a Települések: +, térkép, kuka, áthelyezés és ⇄ Export / Import.
 - A parcella oldala: jelenlegi kultúra részparcellánként, Öntözés, Mérés, Kezelés, Jegyzet és a teljes előzmény.

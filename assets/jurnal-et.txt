@@ -1,9 +1,10 @@
-Praegune versioon: v.2.284 · 01.12.2026
-» Lühidalt, mida toovad versioonid 2.280 – 2.284:
+Praegune versioon: v.2.285 · 02.12.2026
+» Lühidalt, mida toovad versioonid 2.280 – 2.285:
 »@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak.
 »@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »@gear Seaded|Lihtsam menüü.
 »@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist.
+»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
 @parcel PÕLLULAPID
 - Leht Põllud nagu Asulad: +, kaart, prügikast, liigutamine ja ⇄ Eksport / Import.
 - Põllu leht: praegune kultuur osapõldude kaupa, Niisutus, Mõõtmine, Pritsimine, Märkus ja kogu ajalugu.

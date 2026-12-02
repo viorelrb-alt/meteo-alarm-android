@@ -302,6 +302,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	 */
 	private int lastBand = -1;
 	private int cutLogged = -1;
+	private int navLogged = -1;
 
 	private void cutout(final android.widget.FrameLayout root) {
 		if (Build.VERSION.SDK_INT < 28) return;
@@ -331,12 +332,28 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					@SuppressWarnings("deprecation")
 					int stable = in.getStableInsetTop();
 					int pt = band > 0 ? 0 : t;
-					if (cutLogged != t * 10000 + stable) {
-						cutLogged = t * 10000 + stable;
-						Log.i(MainActivity.this, "APP", "margini ecran: decupaj sus " + t + " px, bara de stare " + stable + " px" + (band > 0 ? " -> banda camerei folosită" : ""));
+					// v2.285 (Viorel, Motorola Edge 50 Fusion log 02.12): from Android 15 (targetSdk 36) the
+					// window reaches under the phone's navigation too (the three buttons or the gesture
+					// line), so the page keeps clear of it here: below it in portrait, at its side in
+					// landscape. The decor's page colour fills the bar's room. Before, the window did it.
+					int nl = 0, nr = 0, nb = 0;
+					if (Build.VERSION.SDK_INT >= 35) {
+						android.graphics.Insets nav = in.getInsets(android.view.WindowInsets.Type.navigationBars());
+						nl = nav.left;
+						nr = nav.right;
+						nb = nav.bottom;
 					}
-					if (v.getPaddingTop() != pt || v.getPaddingLeft() != l || v.getPaddingRight() != r || band != lastBand) {
-						v.setPadding(l, pt, r, 0);
+					l = Math.max(l, nl);
+					r = Math.max(r, nr);
+					int navKey = nl * 1000000 + nr * 1000 + nb;
+					if (cutLogged != t * 10000 + stable || navLogged != navKey) {
+						cutLogged = t * 10000 + stable;
+						navLogged = navKey;
+						Log.i(MainActivity.this, "APP", "margini ecran: decupaj sus " + t + " px, bara de stare " + stable + " px" + (band > 0 ? " -> banda camerei folosită" : "")
+								+ (Build.VERSION.SDK_INT >= 35 ? "; bara de navigare jos " + nb + " px" + (nl + nr > 0 ? ", stânga " + nl + ", dreapta " + nr + " px" : "") : ""));
+					}
+					if (v.getPaddingTop() != pt || v.getPaddingLeft() != l || v.getPaddingRight() != r || v.getPaddingBottom() != nb || band != lastBand) {
+						v.setPadding(l, pt, r, nb);
 						lastBand = band;
 						view.band(band);
 						View[] panels = { sheet, help, sizer, settings };
@@ -348,7 +365,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 								p.setLayoutParams(mp);
 							}
 						}
-						Log.i(MainActivity.this, "APP", "decupaj cameră: stânga " + l + ", sus " + t + ", dreapta " + r + " px" + (band > 0 ? "; ceas, rețea și dată în banda camerei" : ""));
+						Log.i(MainActivity.this, "APP", "decupaj cameră: stânga " + l + ", sus " + t + ", dreapta " + r + ", jos " + nb + " px" + (band > 0 ? "; ceas, rețea și dată în banda camerei" : ""));
 						// v2.115: after the layout (before it, the sizes were the old side's).
 						handler.postDelayed(new Runnable() {
 							public void run() {
@@ -2633,6 +2650,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						cl = in.getDisplayCutout().getSafeInsetLeft();
 						cr = in.getDisplayCutout().getSafeInsetRight();
 					}
+					// v2.285: in landscape the three buttons stand at a side; the sun and the battery keep clear of them.
+					cl = Math.max(cl, in.getSystemWindowInsetLeft());
+					cr = Math.max(cr, in.getSystemWindowInsetRight());
 				}
 				// The sun: as big as ‹, its left at the same place.
 				sr = QuakeCard.BACK * quakeZk() * dp / 2;

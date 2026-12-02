@@ -1,9 +1,10 @@
-Version actuelle : v.2.284 · 01.12.2026
-» En bref, ce qu’apportent les versions 2.280 – 2.284 :
+Version actuelle : v.2.285 · 02.12.2026
+» En bref, ce qu’apportent les versions 2.280 – 2.285 :
 »@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte.
 »@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »@gear Paramètres|Un menu plus simple.
 »@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation.
+»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
 @parcel PARCELLES
 - La page Parcelles comme Localités : +, carte, corbeille, déplacer et ⇄ Export / Import.
 - La page de la parcelle : culture actuelle par sous-parcelle, Irrigation, Mesure, Traitement, Note et tout l'historique.

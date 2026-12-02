@@ -1,9 +1,10 @@
-Versione attuale: v.2.284 · 01.12.2026
-» In breve, cosa portano le versioni 2.280 – 2.284:
+Versione attuale: v.2.285 · 02.12.2026
+» In breve, cosa portano le versioni 2.280 – 2.285:
 »@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto.
 »@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
 »@gear Impostazioni|Un menu più semplice.
 »@update Aggiornamenti|Download nel browser; il suo Apri avvia l’installazione.
+»@layers Schermata principale|I tasti del telefono non la coprono più.
 @parcel PARTICELLE
 - La pagina Appezzamenti come Località: +, mappa, cestino, sposta e ⇄ Esporta / Importa.
 - La pagina della parcella: coltura attuale per sottoparcella, Irrigazione, Misurazione, Trattamento, Nota e tutta la cronologia.

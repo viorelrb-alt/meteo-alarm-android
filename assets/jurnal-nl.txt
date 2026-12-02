@@ -1,9 +1,10 @@
-Huidige versie: v.2.284 · 01.12.2026
-» Kort gezegd, wat versies 2.280 – 2.284 brengen:
+Huidige versie: v.2.285 · 02.12.2026
+» Kort gezegd, wat versies 2.280 – 2.285 brengen:
 »@parcel Percelen|Gewassen per deelperceel, registraties en oogst.
 »@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
 »@gear Instellingen|Een eenvoudiger menu.
 »@update Updates|Download in de browser; zijn Openen start de installatie.
+»@layers Hoofdscherm|De knoppen van de telefoon bedekken het niet meer.
 @parcel PERCELEN
 - De pagina Percelen zoals Plaatsen: +, kaart, prullenbak, verplaatsen en ⇄ Export / Import.
 - De perceelpagina: huidig gewas per deelperceel, Beregening, Meting, Behandeling, Notitie en de hele geschiedenis.

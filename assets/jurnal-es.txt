@@ -1,9 +1,10 @@
-Versión actual: v.2.284 · 01.12.2026
-» En resumen, lo que traen las versiones 2.280 – 2.284:
+Versión actual: v.2.285 · 02.12.2026
+» En resumen, lo que traen las versiones 2.280 – 2.285:
 »@parcel Parcelas|Cultivos por subparcela, registros y cosecha.
 »@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas.
 »@gear Ajustes|Un menú más sencillo.
 »@update Actualizaciones|Descarga en el navegador; su Abrir inicia la instalación.
+»@layers Pantalla principal|Los botones del teléfono ya no la tapan.
 @parcel PARCELAS
 - La página Parcelas como Localidades: +, mapa, papelera, mover y ⇄ Exportar / Importar.
 - La página de la parcela: cultivo actual por subparcela, Riego, Medición, Tratamiento, Nota y todo el historial.

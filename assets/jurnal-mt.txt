@@ -1,9 +1,10 @@
-Verżjoni attwali: v.2.284 · 01.12.2026
-» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.284:
+Verżjoni attwali: v.2.285 · 02.12.2026
+» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.285:
 »@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad.
 »@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha.
 »@gear Settings|Menu aktar sempliċi.
 »@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni.
+»@layers Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
 @parcel GĦELIEQI
 - Il-paġna Għelieqi bħal Lokalitajiet: +, mappa, barmil, ċaqliq u ⇄ Esporta / Importa.
 - Il-paġna tal-għalqa: l-għalla attwali għal kull sub-għalqa, Irrigazzjoni, Kejl, Trattament, Nota u l-istorja kollha.

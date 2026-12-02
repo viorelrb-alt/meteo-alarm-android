@@ -1,9 +1,10 @@
-Geçerli sürüm: v.2.284 · 01.12.2026
-» Kısaca, 2.280 – 2.284 sürümlerinin getirdikleri:
+Geçerli sürüm: v.2.285 · 02.12.2026
+» Kısaca, 2.280 – 2.285 sürümlerinin getirdikleri:
 »@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat.
 »@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
 »@gear Ayarlar|Daha sade bir menü.
 »@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır.
+»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
 @parcel PARSELLER
 - Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.
 - Parsel sayfası: alt parsel başına mevcut ürün, Sulama, Ölçüm, İlaçlama, Not ve tüm geçmiş.

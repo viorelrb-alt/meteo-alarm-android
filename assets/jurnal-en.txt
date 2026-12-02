@@ -1,9 +1,10 @@
-Current version: v.2.284 · 01.12.2026
-» In short, what versions 2.280 – 2.284 bring:
+Current version: v.2.285 · 02.12.2026
+» In short, what versions 2.280 – 2.285 bring:
 »@parcel Parcels|Crops per subparcel, records and harvest.
 »@map Maps|Layers, legend and ▶ the same on all maps.
 »@gear Settings|A simpler menu.
 »@update Updates|Downloaded in the browser; its Open starts the install.
+»@layers Main screen|The phone’s buttons no longer cover it.
 @parcel PARCELS
 - The Parcels page like Towns: +, map, bin, move and ⇄ Export / Import.
 - The parcel's page: the current crop per subparcel, Irrigation, Measurement, Treatment, Note and all the history.

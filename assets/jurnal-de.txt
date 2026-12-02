@@ -1,9 +1,10 @@
-Aktuelle Version: v.2.284 · 01.12.2026
-» Kurz gesagt, was die Versionen 2.280 – 2.284 bringen:
+Aktuelle Version: v.2.285 · 02.12.2026
+» Kurz gesagt, was die Versionen 2.280 – 2.285 bringen:
 »@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte.
 »@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »@gear Einstellungen|Ein einfacheres Menü.
 »@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation.
+»@layers Hauptbildschirm|Die Tasten des Telefons verdecken ihn nicht mehr.
 @parcel PARZELLEN
 - Die Seite Parzellen wie Orte: +, Karte, Papierkorb, Verschieben und ⇄ Export / Import.
 - Die Parzellenseite: aktuelle Kultur je Teilparzelle, Bewässerung, Messung, Behandlung, Notiz und der gesamte Verlauf.

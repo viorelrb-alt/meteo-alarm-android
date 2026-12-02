@@ -1,9 +1,10 @@
-Versiunea curentă: v.2.284 · 01.12.2026
-» Pe scurt, ce aduce versiunea 2.280 – 2.284:
+Versiunea curentă: v.2.285 · 02.12.2026
+» Pe scurt, ce aduce versiunea 2.280 – 2.285:
 »@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă.
 »@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
 »@gear Setări|Meniu mai simplu; secțiunea Locații.
 »@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”.
+»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
 @parcel PARCELE
 - Pagina Parcele ca Localități: +, hartă, coș, mutare și ⇄ Export / Import.
 - Pagina parcelei: cultura actuală pe subparcele, Irigare, Măsurătoare, Tratament, Notă și tot istoricul.
