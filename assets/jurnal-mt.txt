@@ -1,5 +1,5 @@
-Verżjoni attwali: v.2.286 · 02.12.2026
-» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.286:
+Verżjoni attwali: v.2.287 · 11.12.2026
+» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.287:
 »@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad.
 »@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha.
 »@gear Settings|Menu aktar sempliċi.
