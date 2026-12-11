@@ -1,5 +1,5 @@
-Dabartinė versija: v.2.286 · 02.12.2026
-» Trumpai, ką atneša 2.280 – 2.286 versijos:
+Dabartinė versija: v.2.287 · 11.12.2026
+» Trumpai, ką atneša 2.280 – 2.287 versijos:
 »@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius.
 »@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
 »@gear Nustatymai|Paprastesnis meniu.

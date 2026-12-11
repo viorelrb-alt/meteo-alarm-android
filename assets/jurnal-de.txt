@@ -1,5 +1,5 @@
-Aktuelle Version: v.2.286 · 02.12.2026
-» Kurz gesagt, was die Versionen 2.280 – 2.286 bringen:
+Aktuelle Version: v.2.287 · 11.12.2026
+» Kurz gesagt, was die Versionen 2.280 – 2.287 bringen:
 »@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte.
 »@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »@gear Einstellungen|Ein einfacheres Menü.

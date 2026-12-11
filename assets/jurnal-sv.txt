@@ -1,5 +1,5 @@
-Nuvarande version: v.2.286 · 02.12.2026
-» Kort sagt, vad version 2.280 – 2.286 ger:
+Nuvarande version: v.2.287 · 11.12.2026
+» Kort sagt, vad version 2.280 – 2.287 ger:
 »@parcel Skiften|Grödor per delskifte, registreringar och skörd.
 »@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
 »@gear Inställningar|En enklare meny.

@@ -515,12 +515,15 @@ public final class Quakes {
 		return list;
 	}
 
-	/** EU countries, Ukraine and Moldova as EMSC names them (and the European seas and ranges between them). */
+	/** Europe's countries (EU, Balkans, east, Turkey, Norway, UK…) as EMSC names them (and the European seas and ranges between them). */
 	public static final String[] EUROPE = { "AUSTRIA", "BELGIUM", "BULGARIA", "CROATIA", "CYPRUS", "CZECH", "DENMARK", "ESTONIA", "FINLAND",
 			"FRANCE", "GERMANY", "GREECE", "HUNGARY", "IRELAND", "ITALY", "LATVIA", "LITHUANIA", "LUXEMBOURG", "MALTA", "NETHERLANDS",
 			"POLAND", "PORTUGAL", "ROMANIA", "SLOVAKIA", "SLOVENIA", "SPAIN", "SWEDEN", "UKRAINE", "MOLDOVA", "SICILY", "SARDINIA",
 			"CORSICA", "CRETE", "DODECANESE", "AZORES", "CANARY", "BALEARIC", "MADEIRA", "PYRENEES", "ADRIATIC", "IONIAN", "AEGEAN",
-			"TYRRHENIAN", "LIGURIAN", "BALTIC", "BLACK SEA" };
+			"TYRRHENIAN", "LIGURIAN", "BALTIC", "BLACK SEA",
+			// v2.287 (Viorel): the rest of continental Europe (Iceland and the Caucasus stay out).
+			"SWITZERLAND", "NORWAY", "UNITED KINGDOM", "SERBIA", "BOSNIA", "MONTENEGRO", "MACEDONIA", "ALBANIA", "KOSOVO", "BELARUS",
+			"RUSSIA", "TURKEY", "ANDORRA", "LIECHTENSTEIN", "MONACO", "SAN MARINO", "VATICAN", "FAROE", "NORTH SEA", "NORWEGIAN SEA" };
 
 	/** The query for Europe (the EU, Ukraine, Moldova and around) since SINCE. */
 	public static String europeUrl(long since) {
