@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad.
 In landscape the parcels are in two columns.	I dtreo thírdhreacha tá na paircéil in dhá cholún.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Gach rud a dhéanann an aip, leis an am: íoslódálacha aimsire, rabhadh agus crith talún, fógraí, tapáil agus gothaí, braiteoirí, giuirléidí agus earráidí, lena gcúis.
+Widget theme	Téama an widget
+Warnings as of	Rabhaidh ó
+Delete analysed errors	Scrios earráidí anailísithe
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Coinnigh an widget síos › Socruithe, nó ⚙︎ › Rabhaidh agus iompar › Widgeoga: baile, cúlra, dathanna, dath téacs, maisiúchán agus tapáil.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Dath amháin agus Éadrom nó Dorcha do na widgeoga uile atá ar „Téama an widget“, inathraithe ó cheann ar bith; ní athraíonn téama na haipe iad.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Fad is nach bhfuil na rabhaidh ar fáil, taispeánann an widget am na rabhaidh dheireanacha mhaithe.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Imíonn an teachtaireacht „níl na freastalaithe ag freagairt“ léi féin nuair a thagann na rabhaidh ar ais.
+Delete analysed errors removes for good the errors already looked into.	Baineann „Scrios earráidí anailísithe“ na hearráidí a bhí scrúdaithe cheana go buan.

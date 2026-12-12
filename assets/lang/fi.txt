@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
 In landscape the parcels are in two columns.	Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Kaikki, mitä sovellus tekee, kellonajan kanssa: sään, varoitusten ja maanjäristysten lataukset, ilmoitukset, napautukset ja eleet, anturit, widgetit ja virheet syineen.
+Widget theme	Widgetin teema
+Warnings as of	Varoitukset kello
+Delete analysed errors	Poista analysoidut virheet
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Pidä widgetiä painettuna › Asetukset, tai ⚙︎ › Hälytykset ja toiminta › Widgetit: paikkakunta, tausta, värit, tekstin väri, koriste ja napautus.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Yksi väri ja Vaalea tai Tumma kaikille widgeteille, joilla on „Widgetin teema“; vaihdettavissa miltä tahansa niistä, sovelluksen teema ei muuta niitä.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Kun varoitukset eivät ole saatavilla, widget näyttää viimeisten hyvien ajan.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Ilmoitus „palvelimet eivät vastaa“ poistuu itsestään, kun varoitukset palaavat.
+Delete analysed errors removes for good the errors already looked into.	„Poista analysoidut virheet“ poistaa jo tarkistetut virheet pysyvästi.

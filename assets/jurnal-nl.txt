@@ -1,18 +1,19 @@
-Huidige versie: v.2.290 · 12.12.2026
+Huidige versie: v.2.291 · 12.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@parcel Percelen|In liggende stand staan de percelen in twee kolommen.
-»@roll Waarschuwingen|Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd.
-»@log Logboek|Bewaart de laatste 14 dagen; test de nieuwe MeteoAlarm-dienst.
+»@widget Widgets|Eén kleur en Licht of Donker voor alle widgets met „Widgetthema”, vanuit elk ervan te wijzigen; het thema van de app verandert ze niet. Zolang de waarschuwingen niet beschikbaar zijn, toont de widget de tijd van de laatste goede.
+»@roll Waarschuwingen|De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
+»@log Logboek|„Geanalyseerde fouten wissen” verwijdert de al bekeken fouten voorgoed.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.290
-»» Kort gezegd, wat versies 2.280 – 2.290 brengen:
+»? Bekijk alle details|Details · v.2.291
+»» Kort gezegd, wat versies 2.280 – 2.291 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
 »»@gear Instellingen|Een eenvoudiger menu.
 »»@update Updates|Download in de browser; zijn Openen start de installatie.
 »»@layers Hoofdscherm|De knoppen van de telefoon bedekken het niet meer.
-»»@log Logboek|Na een update worden al bekeken fouten niet meer geteld. Bewaart de laatste 14 dagen; test de nieuwe MeteoAlarm-dienst.
-»»@roll Waarschuwingen|Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd.
+»»@widget Widgets|Eén kleur en Licht of Donker voor alle widgets met „Widgetthema”, vanuit elk ervan te wijzigen; het thema van de app verandert ze niet. Zolang de waarschuwingen niet beschikbaar zijn, toont de widget de tijd van de laatste goede.
+»»@log Logboek|Na een update worden al bekeken fouten niet meer geteld. Bewaart de laatste 14 dagen; test de nieuwe MeteoAlarm-dienst. „Geanalyseerde fouten wissen” verwijdert de al bekeken fouten voorgoed.
+»»@roll Waarschuwingen|Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd. De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
 »»@quake Aardbevingen|De opgeslagen lijst verschijnt meteen; bij een serverfout blijft de laatste goede lijst staan.
 »»@info Wat is er nieuw|Een korte samenvatting van de versie en, op verzoek, alle details.
 @parcel PERCELEN

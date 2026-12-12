@@ -1,18 +1,19 @@
-Jelenlegi verzió: v.2.290 · 12.12.2026
+Jelenlegi verzió: v.2.291 · 12.12.2026
 » Röviden, mit hoz ez a verzió:
-»@parcel Parcellák|Fekvő tájolásban a parcellák két oszlopban vannak.
-»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
-»@log Napló|Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását.
+»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja.
+»@roll Figyelmeztetések|A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
+»@log Napló|Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.290
-»» Röviden, mit hoznak a 2.280 – 2.290 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.291
+»» Röviden, mit hoznak a 2.280 – 2.291 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
-»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását.
-»»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
+»»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja.
+»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását. Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat.
+»»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
 »»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
 @parcel PARCELLÁK

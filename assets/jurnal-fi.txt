@@ -1,18 +1,19 @@
-Nykyinen versio: v.2.290 · 12.12.2026
+Nykyinen versio: v.2.291 · 12.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@parcel Lohkot|Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
-»@roll Varoitukset|Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
-»@log Loki|Säilyttää viimeiset 14 päivää; kokeilee MeteoAlarmin uutta palvelua.
+»@widget Widgetit|Yksi väri ja Vaalea tai Tumma kaikille widgeteille, joilla on „Widgetin teema“; vaihdettavissa miltä tahansa niistä, sovelluksen teema ei muuta niitä. Kun varoitukset eivät ole saatavilla, widget näyttää viimeisten hyvien ajan.
+»@roll Varoitukset|Ilmoitus „palvelimet eivät vastaa“ poistuu itsestään, kun varoitukset palaavat.
+»@log Loki|„Poista analysoidut virheet“ poistaa jo tarkistetut virheet pysyvästi.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.290
-»» Lyhyesti, mitä versiot 2.280 – 2.290 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.291
+»» Lyhyesti, mitä versiot 2.280 – 2.291 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
 »»@gear Asetukset|Yksinkertaisempi valikko.
 »»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen.
 »»@layers Päänäyttö|Puhelimen painikkeet eivät enää peitä sitä.
-»»@log Loki|Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa. Säilyttää viimeiset 14 päivää; kokeilee MeteoAlarmin uutta palvelua.
-»»@roll Varoitukset|Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
+»»@widget Widgetit|Yksi väri ja Vaalea tai Tumma kaikille widgeteille, joilla on „Widgetin teema“; vaihdettavissa miltä tahansa niistä, sovelluksen teema ei muuta niitä. Kun varoitukset eivät ole saatavilla, widget näyttää viimeisten hyvien ajan.
+»»@log Loki|Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa. Säilyttää viimeiset 14 päivää; kokeilee MeteoAlarmin uutta palvelua. „Poista analysoidut virheet“ poistaa jo tarkistetut virheet pysyvästi.
+»»@roll Varoitukset|Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua. Ilmoitus „palvelimet eivät vastaa“ poistuu itsestään, kun varoitukset palaavat.
 »»@quake Maanjäristykset|Tallennettu luettelo näkyy heti; palvelinvirheen sattuessa viimeinen hyvä luettelo säilyy.
 »»@info Mitä uutta|Lyhyt yhteenveto versiosta ja pyydettäessä kaikki yksityiskohdat.
 @parcel PELTOLOHKOT

@@ -1,18 +1,19 @@
-Versione attuale: v.2.290 · 12.12.2026
+Versione attuale: v.2.291 · 12.12.2026
 » In breve, cosa porta questa versione:
-»@parcel Appezzamenti|In orizzontale le parcelle sono su due colonne.
-»@roll Avvisi|Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti.
-»@log Registro|Conserva gli ultimi 14 giorni; prova il nuovo servizio MeteoAlarm.
+»@widget Widget|Un colore e Chiaro o Scuro per tutti i widget con «Tema widget», modificabili da uno qualsiasi; il tema dell'app non li cambia. Finché le allerte non sono disponibili, il widget mostra l'ora delle ultime buone.
+»@roll Avvisi|Il messaggio «i server non rispondono» sparisce da solo quando tornano le allerte.
+»@log Registro|«Elimina errori analizzati» rimuove per sempre gli errori già esaminati.
 =- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.290
-»» In breve, cosa portano le versioni 2.280 – 2.290:
+»? Vedi tutti i dettagli|Dettagli · v.2.291
+»» In breve, cosa portano le versioni 2.280 – 2.291:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto. In orizzontale le parcelle sono su due colonne.
 »»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
 »»@gear Impostazioni|Un menu più semplice.
 »»@update Aggiornamenti|Download nel browser; il suo Apri avvia l’installazione.
 »»@layers Schermata principale|I tasti del telefono non la coprono più.
-»»@log Registro|Dopo un aggiornamento, gli errori già esaminati non vengono più contati. Conserva gli ultimi 14 giorni; prova il nuovo servizio MeteoAlarm.
-»»@roll Avvisi|Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti.
+»»@widget Widget|Un colore e Chiaro o Scuro per tutti i widget con «Tema widget», modificabili da uno qualsiasi; il tema dell'app non li cambia. Finché le allerte non sono disponibili, il widget mostra l'ora delle ultime buone.
+»»@log Registro|Dopo un aggiornamento, gli errori già esaminati non vengono più contati. Conserva gli ultimi 14 giorni; prova il nuovo servizio MeteoAlarm. «Elimina errori analizzati» rimuove per sempre gli errori già esaminati.
+»»@roll Avvisi|Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti. Il messaggio «i server non rispondono» sparisce da solo quando tornano le allerte.
 »»@quake Terremoti|L’elenco salvato appare subito; se il server non risponde, resta l’ultimo elenco valido.
 »»@info Novità|Un breve riassunto della versione e, a richiesta, tutti i dettagli.
 @parcel PARTICELLE

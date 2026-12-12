@@ -1,18 +1,19 @@
-Verżjoni attwali: v.2.290 · 12.12.2026
+Verżjoni attwali: v.2.291 · 12.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@parcel Għelieqi|B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
-»@roll Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti.
-»@log Log|Iżżomm l-aħħar 14-il jum; tittestja s-servizz il-ġdid ta' MeteoAlarm.
+»@widget Widgets|Kulur wieħed u Ċar jew Skur għall-widgets kollha b'“Tema tal-widget”, li jinbidel minn kwalunkwe wieħed; it-tema tal-app ma tbiddilhomx. Sakemm it-twissijiet ma jkunux disponibbli, il-widget juri l-ħin tal-aħħar tajbin.
+»@roll Twissijiet|Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
+»@log Log|“Neħħi l-iżbalji analizzati” ineħħi għal dejjem l-iżbalji li diġà ġew eżaminati.
 =- Disinn|titjib żgħir.
-»? Ara d-dettalji kollha|Dettalji · v.2.290
-»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.290:
+»? Ara d-dettalji kollha|Dettalji · v.2.291
+»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.291:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 »»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha.
 »»@gear Settings|Menu aktar sempliċi.
 »»@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni.
 »»@layers Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
-»»@log Log|Wara aġġornament, l-iżbalji li diġà ġew eżaminati ma jibqgħux jingħaddu. Iżżomm l-aħħar 14-il jum; tittestja s-servizz il-ġdid ta' MeteoAlarm.
-»»@roll Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti.
+»»@widget Widgets|Kulur wieħed u Ċar jew Skur għall-widgets kollha b'“Tema tal-widget”, li jinbidel minn kwalunkwe wieħed; it-tema tal-app ma tbiddilhomx. Sakemm it-twissijiet ma jkunux disponibbli, il-widget juri l-ħin tal-aħħar tajbin.
+»»@log Log|Wara aġġornament, l-iżbalji li diġà ġew eżaminati ma jibqgħux jingħaddu. Iżżomm l-aħħar 14-il jum; tittestja s-servizz il-ġdid ta' MeteoAlarm. “Neħħi l-iżbalji analizzati” ineħħi għal dejjem l-iżbalji li diġà ġew eżaminati.
+»»@roll Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti. Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
 »»@quake Terremoti|Il-lista ssejvjata tidher mill-ewwel; jekk is-server jonqos, tibqa’ l-aħħar lista tajba.
 »»@info X'hemm ġdid|Sommarju qasir tal-verżjoni u, meta titlob, id-dettalji kollha.
 @parcel GĦELIEQI

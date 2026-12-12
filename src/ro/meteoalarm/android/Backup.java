@@ -26,7 +26,7 @@ final class Backup {
 	/** Lists of lines: the towns found by location, the favourites (EU, US). */
 	static final String[] LINES = { "myCities", "favs", "favsUS" };
 	/** The settings carried over (not notifications or location: those need the phone's permission). */
-	static final String[] SETTINGS = { "theme", "palette", "lang", "textScale", "keepOn", "nightClock", "farmer", "compassTowns",
+	static final String[] SETTINGS = { "theme", "palette", "widget_pal", "widget_mode", "lang", "textScale", "keepOn", "nightClock", "farmer", "compassTowns",
 			"imp_eu", "imp_us", "clk_eu", "clk_us", "widgetBg", "iconTheme", "luxIcons", "clk12", "unitF" };
 	/** v2.120: the notification switches (the phone still asks its own permission). */
 	static final String[] ALERTS = { "notify", "quakeNotify", "tornadoNotify" };

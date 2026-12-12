@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute.
 In landscape the parcels are in two columns.	U položenom prikazu parcele su u dva stupca.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Sve što aplikacija radi, s vremenom: preuzimanja vremena, upozorenja i potresa, obavijesti, dodiri i pokreti, senzori, widgeti i pogreške s razlogom.
+Widget theme	Tema widgeta
+Warnings as of	Upozorenja od
+Delete analysed errors	Obriši analizirane pogreške
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Dugo pritisnite widget › Postavke, ili ⚙︎ › Upozorenja i ponašanje › Widgeti: mjesto, pozadina, boje, boja teksta, ukras i dodir.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Jedna boja i Svijetla ili Tamna za sve widgete s „Temom widgeta“, mijenja se iz bilo kojeg; tema aplikacije ih ne mijenja.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Dok upozorenja nisu dostupna, widget prikazuje vrijeme posljednjih dobrih.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Poruka „poslužitelji ne odgovaraju“ nestaje sama kad se upozorenja vrate.
+Delete analysed errors removes for good the errors already looked into.	„Obriši analizirane pogreške“ trajno uklanja već provjerene pogreške.

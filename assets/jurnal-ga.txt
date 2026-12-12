@@ -1,18 +1,19 @@
-Leagan reatha: v.2.290 · 12.12.2026
+Leagan reatha: v.2.291 · 12.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@parcel Ceapacha|I dtreo thírdhreacha tá na paircéil in dhá cholún.
-»@roll Rabhaidh|Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad.
-»@log Logchomhad|Coinníonn sí na 14 lá seo caite; tástálann sí seirbhís nua MeteoAlarm.
+»@widget Giuirléidí|Dath amháin agus Éadrom nó Dorcha do na widgeoga uile atá ar „Téama an widget“, inathraithe ó cheann ar bith; ní athraíonn téama na haipe iad. Fad is nach bhfuil na rabhaidh ar fáil, taispeánann an widget am na rabhaidh dheireanacha mhaithe.
+»@roll Rabhaidh|Imíonn an teachtaireacht „níl na freastalaithe ag freagairt“ léi féin nuair a thagann na rabhaidh ar ais.
+»@log Logchomhad|Baineann „Scrios earráidí anailísithe“ na hearráidí a bhí scrúdaithe cheana go buan.
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.290
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.290:
+»? Féach ar gach sonra|Sonraí · v.2.291
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.291:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
 »»@gear Socruithe|Roghchlár níos simplí.
 »»@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil.
 »»@layers Príomhscáileán|Ní chlúdaíonn cnaipí an fhóin é a thuilleadh.
-»»@log Logchomhad|Tar éis nuashonraithe, ní chuirtear na hearráidí a ndearnadh scrúdú orthu cheana san áireamh a thuilleadh. Coinníonn sí na 14 lá seo caite; tástálann sí seirbhís nua MeteoAlarm.
-»»@roll Rabhaidh|Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad.
+»»@widget Giuirléidí|Dath amháin agus Éadrom nó Dorcha do na widgeoga uile atá ar „Téama an widget“, inathraithe ó cheann ar bith; ní athraíonn téama na haipe iad. Fad is nach bhfuil na rabhaidh ar fáil, taispeánann an widget am na rabhaidh dheireanacha mhaithe.
+»»@log Logchomhad|Tar éis nuashonraithe, ní chuirtear na hearráidí a ndearnadh scrúdú orthu cheana san áireamh a thuilleadh. Coinníonn sí na 14 lá seo caite; tástálann sí seirbhís nua MeteoAlarm. Baineann „Scrios earráidí anailísithe“ na hearráidí a bhí scrúdaithe cheana go buan.
+»»@roll Rabhaidh|Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad. Imíonn an teachtaireacht „níl na freastalaithe ag freagairt“ léi féin nuair a thagann na rabhaidh ar ais.
 »»@quake Creathanna talún|Taispeántar an liosta sábháilte láithreach; má theipeann ar an bhfreastalaí, fanann an liosta maith deireanach.
 »»@info Cad atá nua|Achoimre ghearr ar an leagan agus, ar iarratas, na sonraí go léir.
 @parcel CEAPACHA

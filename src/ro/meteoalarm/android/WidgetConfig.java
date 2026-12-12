@@ -492,7 +492,7 @@ public final class WidgetConfig extends Activity {
 	private String colorsName(String c) {
 		if (c.equals("phone")) return Tr.t("Match the phone's settings", "Potrivire la setările telefonului");
 		if (c.equals("dark")) return Tr.t("Dark", "Închis");
-		if (c.equals("theme")) return Tr.t("The app's theme", "Tema aplicației");
+		if (c.equals("theme")) return Tr.t("Widget theme", "Temă widget");
 		return Tr.t("By the weather", "După vreme");
 	}
 
@@ -515,8 +515,90 @@ public final class WidgetConfig extends Activity {
 				set.colors = keys[k];
 				refresh();
 				d.dismiss();
+				if (keys[k].equals("theme")) pickWidgetTheme();
 			}
 		}));
+	}
+
+	/**
+	 * v2.291 (Viorel 12.12): the widgets' own theme: the 6 colour dots and Light / Dark (no Automatic).
+	 * One choice for all the widgets set to "Widget theme"; the app's theme does not touch it.
+	 */
+	private void pickWidgetTheme() {
+		final int nt = ro.meteoalarm.android.core.Theme.NAMES.length;
+		final boolean[] dk = { Widget.widgetDark(this) };
+		final int[] sel = { Widget.widgetPal(this) };
+		final LinearLayout box = new LinearLayout(this);
+		box.setOrientation(LinearLayout.VERTICAL);
+		box.setPadding((int) (20 * dp), (int) (12 * dp), (int) (20 * dp), (int) (4 * dp));
+		final TextView name = new TextView(this);
+		name.setTextSize(15);
+		name.setPadding(0, (int) (8 * dp), 0, (int) (8 * dp));
+		final LinearLayout dots = new LinearLayout(this);
+		dots.setOrientation(LinearLayout.HORIZONTAL);
+		final View[] dv = new View[nt];
+		final Runnable paint = new Runnable() {
+			public void run() {
+				name.setText(Tr.t(ro.meteoalarm.android.core.Theme.NAMES[sel[0]][0], ro.meteoalarm.android.core.Theme.NAMES[sel[0]][1]));
+				for (int k = 0; k < nt; k++) {
+					android.graphics.drawable.GradientDrawable g = new android.graphics.drawable.GradientDrawable();
+					g.setShape(android.graphics.drawable.GradientDrawable.OVAL);
+					g.setColor(ro.meteoalarm.android.core.Theme.swatch(k, dk[0]));
+					g.setStroke((int) ((k == sel[0] ? 3 : 1) * dp), k == sel[0] ? ink : dim);
+					dv[k].setBackground(g);
+				}
+			}
+		};
+		for (int k = 0; k < nt; k++) {
+			final int kk = k;
+			View v = new View(this);
+			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams((int) (36 * dp), (int) (36 * dp));
+			lp.setMargins((int) (4 * dp), 0, (int) (4 * dp), 0);
+			v.setLayoutParams(lp);
+			v.setContentDescription(Tr.t(ro.meteoalarm.android.core.Theme.NAMES[k][0], ro.meteoalarm.android.core.Theme.NAMES[k][1]));
+			v.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View x) {
+					sel[0] = kk;
+					prefs.edit().putInt("widget_pal", kk).apply();
+					paint.run();
+					widgetThemeChanged();
+				}
+			});
+			dv[k] = v;
+			dots.addView(v);
+		}
+		final android.widget.RadioGroup rg = new android.widget.RadioGroup(this);
+		rg.setOrientation(android.widget.RadioGroup.HORIZONTAL);
+		String[] mn = { Tr.t("Light", "Luminos"), Tr.t("Dark", "Întunecat") };
+		for (int k = 0; k < 2; k++) {
+			android.widget.RadioButton rb = new android.widget.RadioButton(this);
+			rb.setId(100 + k);
+			rb.setText(mn[k]);
+			rb.setTextColor(ink);
+			rb.setPadding(0, 0, (int) (16 * dp), 0);
+			rg.addView(rb);
+		}
+		rg.check(dk[0] ? 101 : 100);
+		rg.setOnCheckedChangeListener(new android.widget.RadioGroup.OnCheckedChangeListener() {
+			public void onCheckedChanged(android.widget.RadioGroup g, int id) {
+				dk[0] = id == 101;
+				prefs.edit().putString("widget_mode", dk[0] ? "dark" : "light").apply();
+				paint.run();
+				widgetThemeChanged();
+			}
+		});
+		box.addView(dots);
+		box.addView(name);
+		box.addView(rg);
+		paint.run();
+		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Widget theme", "Temă widget")).setView(box)
+				.setPositiveButton("OK", null));
+	}
+
+	/** The widgets' theme changed: this preview and every other widget on the screen follow. */
+	private void widgetThemeChanged() {
+		refresh();
+		Widget.show(this);
 	}
 
 	private TextView tapValue;

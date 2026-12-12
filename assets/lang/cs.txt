@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu.
 In landscape the parcels are in two columns.	Na šířku jsou parcely ve dvou sloupcích.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Vše, co aplikace dělá, s časem: stahování počasí, výstrah a zemětřesení, oznámení, klepnutí a gesta, senzory, widgety a chyby s jejich důvodem.
+Widget theme	Motiv widgetu
+Warnings as of	Výstrahy k
+Delete analysed errors	Smazat analyzované chyby
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Podržte widget › Nastavení, nebo ⚙︎ › Upozornění a chování › Widgety: obec, pozadí, barvy, barva textu, dekorace a klepnutí.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Jedna barva a Světlý nebo Tmavý pro všechny widgety s „Motiv widgetu“, měnitelné z kteréhokoli; motiv aplikace je nemění.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Dokud výstrahy nejsou dostupné, widget ukazuje čas posledních dobrých.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
+Delete analysed errors removes for good the errors already looked into.	„Smazat analyzované chyby“ navždy odstraní již prověřené chyby.

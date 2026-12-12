@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
 In landscape the parcels are in two columns.	Fekvő tájolásban a parcellák két oszlopban vannak.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Minden, amit az alkalmazás tesz, időponttal: időjárás-, figyelmeztetés- és földrengés-letöltések, értesítések, érintések és mozdulatok, érzékelők, widgetek és hibák az okukkal.
+Widget theme	Widget téma
+Warnings as of	Figyelmeztetések ekkor:
+Delete analysed errors	Elemzett hibák törlése
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Tartsd nyomva a widgetet › Beállítások, vagy ⚙︎ › Riasztások és működés › Widgetek: település, háttér, színek, szövegszín, dísz és koppintás.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja.
+The “servers are not answering” notice goes away by itself when the warnings are back.	A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
+Delete analysed errors removes for good the errors already looked into.	Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat.

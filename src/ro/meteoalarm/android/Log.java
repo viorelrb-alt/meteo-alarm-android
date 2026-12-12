@@ -267,6 +267,40 @@ final class Log {
 		return stamp.compareTo(base) < 0;
 	}
 
+	/** v2.291 (Viorel 12.12): deletes for good the errors and warnings already looked into (the ANALIZATE part); the rest stays. Returns how many lines went. */
+	static synchronized int clearAnalyzed(Context c) {
+		int gone = 0;
+		try {
+			init(c);
+			String base = base(c);
+			if (base.length() == 0) return 0;
+			File d = dir(c);
+			String[] names = d.list();
+			List<File> files = new ArrayList<File>();
+			files.add(new File(d, "erori.txt"));
+			if (names != null) for (String n : names) if (n.matches("\\d{4}-\\d{2}-\\d{2}\\.txt")) files.add(new File(d, n));
+			for (File f : files) {
+				if (!f.exists()) continue;
+				String day = f.getName().matches("\\d{4}-.*") ? f.getName().substring(0, 10) : "";
+				StringBuilder keep = new StringBuilder();
+				int n = 0;
+				for (String l : read(f).split("\n")) {
+					if (l.length() == 0) continue;
+					if (before(base, day, l)) n++;
+					else keep.append(l).append('\n');
+				}
+				if (n == 0) continue;
+				gone += n;
+				Writer w = new OutputStreamWriter(new FileOutputStream(f, false), "UTF-8");
+				w.write(keep.toString());
+				w.close();
+			}
+		} catch (Throwable e) {
+			// the diary must never stop the app
+		}
+		return gone;
+	}
+
 	/** {lines, errors, warnings} of an export: errors = the real ones not yet fixed; the fixed ones are not counted. */
 	static int[] tally(String text) {
 		int[] n = new int[3];

@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd.
 In landscape the parcels are in two columns.	In liggende stand staan de percelen in twee kolommen.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Alles wat de app doet, met de tijd: downloads van weer, waarschuwingen en aardbevingen, meldingen, tikken en gebaren, sensoren, widgets en fouten, met hun reden.
+Widget theme	Widgetthema
+Warnings as of	Waarschuwingen van
+Delete analysed errors	Geanalyseerde fouten wissen
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Houd de widget ingedrukt › Instellingen, of ⚙︎ › Meldingen & gedrag › Widgets: plaats, achtergrond, kleuren, tekstkleur, decoratie en tik.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Eén kleur en Licht of Donker voor alle widgets met „Widgetthema”, vanuit elk ervan te wijzigen; het thema van de app verandert ze niet.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Zolang de waarschuwingen niet beschikbaar zijn, toont de widget de tijd van de laatste goede.
+The “servers are not answering” notice goes away by itself when the warnings are back.	De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
+Delete analysed errors removes for good the errors already looked into.	„Geanalyseerde fouten wissen” verwijdert de al bekeken fouten voorgoed.

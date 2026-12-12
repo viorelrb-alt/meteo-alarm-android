@@ -1,18 +1,19 @@
-Obecna wersja: v.2.290 · 12.12.2026
+Obecna wersja: v.2.291 · 12.12.2026
 » W skrócie, co przynosi ta wersja:
-»@parcel Działki|W poziomie działki są w dwóch kolumnach.
-»@roll Ostrzeżenia|Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty.
-»@log Dziennik|Przechowuje ostatnie 14 dni; testuje nową usługę MeteoAlarm.
+»@widget Widżety|Jeden kolor oraz Jasny lub Ciemny dla wszystkich widżetów z „Motywem widżetu”, zmieniany z dowolnego z nich; motyw aplikacji ich nie zmienia. Gdy ostrzeżenia są niedostępne, widżet pokazuje godzinę ostatnich dobrych.
+»@roll Ostrzeżenia|Komunikat „serwery nie odpowiadają” znika sam, gdy ostrzeżenia wrócą.
+»@log Dziennik|„Usuń przeanalizowane błędy” trwale usuwa błędy już sprawdzone.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.290
-»» W skrócie, co przynoszą wersje 2.280 – 2.290:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.291
+»» W skrócie, co przynoszą wersje 2.280 – 2.291:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
 »»@gear Ustawienia|Prostsze menu.
 »»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację.
 »»@layers Ekran główny|Przyciski telefonu już go nie zasłaniają.
-»»@log Dziennik|Po aktualizacji błędy już przejrzane nie są liczone. Przechowuje ostatnie 14 dni; testuje nową usługę MeteoAlarm.
-»»@roll Ostrzeżenia|Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty.
+»»@widget Widżety|Jeden kolor oraz Jasny lub Ciemny dla wszystkich widżetów z „Motywem widżetu”, zmieniany z dowolnego z nich; motyw aplikacji ich nie zmienia. Gdy ostrzeżenia są niedostępne, widżet pokazuje godzinę ostatnich dobrych.
+»»@log Dziennik|Po aktualizacji błędy już przejrzane nie są liczone. Przechowuje ostatnie 14 dni; testuje nową usługę MeteoAlarm. „Usuń przeanalizowane błędy” trwale usuwa błędy już sprawdzone.
+»»@roll Ostrzeżenia|Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty. Komunikat „serwery nie odpowiadają” znika sam, gdy ostrzeżenia wrócą.
 »»@quake Trzęsienia ziemi|Zapisana lista pokazuje się od razu; przy błędzie serwera zostaje ostatnia dobra lista.
 »»@info Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
 @parcel DZIAŁKI

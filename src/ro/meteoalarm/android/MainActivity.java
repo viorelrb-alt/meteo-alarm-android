@@ -2338,6 +2338,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	private final Runnable clearNote = new Runnable() {
 		public void run() {
+			warnMsgUp = false;
 			s.note = "";
 			s.noteLow = false;
 			view.invalidate();
@@ -2359,13 +2360,26 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			if (ok > 0 && !s.warns.isEmpty()) m += "\n" + Tr.t("Warnings valid as of", "Avertizări valabile la") + " " + hm(ok);
 			note(m, 5000);
 			s.noteLow = true;
+			warnMsgUp = true;
 		}
+		if (!down) dropWarnMsg();
 		warnsNoted = down;
 		if (down) warnRetrySoon();
 		else if (warnTry != null) {
 			handler.removeCallbacks(warnTry);
 			warnTry = null;
 		}
+	}
+
+	/** v2.291 (Viorel 12.12): the "servers are not answering" notice goes away by itself once the warnings are back. */
+	private boolean warnMsgUp;
+
+	private void dropWarnMsg() {
+		if (!warnMsgUp) return;
+		warnMsgUp = false;
+		if (!s.noteLow) return;
+		handler.removeCallbacks(clearNote);
+		clearNote.run();
 	}
 
 	private static String hm(long ms) {
@@ -2394,6 +2408,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 									s.warns = parcel != 0 ? Fetcher.parcelWarnings(MainActivity.this, parcel, c) : Fetcher.warnings(MainActivity.this, c);
 									s.warnsDown = false;
 									warnsNoted = false;
+									dropWarnMsg();
 									view.invalidate();
 								} else warnRetrySoon();
 							}
@@ -5313,8 +5328,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Temperatura mare și, în dreapta, următoarele 4 zile (câte un icon) sau ore, după alegerea din setări: Afișare starea vremii. Pe un singur rând devine widgetul 4x1."));
 		help.entry(mini("warn"), Tr.t("Codes on widgets", "Coduri pe widget-uri"), Tr.t("Three coloured lines for the warning codes, on every widget. Without codes: one blue line with the first information still in force (e.g. Frost).",
 				"Trei linii colorate pentru codurile de avertizare, pe toate widget-urile. Fără coduri: o linie albastră cu prima informare încă valabilă (ex. Brumă)."));
-		help.entry(mini("gear"), Tr.t("Widget settings", "Setările widget-ului"), Tr.t("Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours (by the weather, the phone's, the app's theme or dark).",
-				"Ține apăsat pe widget › Setări sau ⚙︎ › Alerte & Comportament › Widget-uri: localitatea, fundalul, culorile (după vreme, ale telefonului, tema aplicației sau închis)."));
+		help.entry(mini("gear"), Tr.t("Widget settings", "Setările widget-ului"), Tr.t("Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.",
+				"Ține apăsat pe widget › Setări sau ⚙︎ › Alerte & Comportament › Widget-uri: localitatea, fundalul, culorile, culoarea fontului, decorul și atingerea."));
+		help.entry(mini("palette"), Tr.t("Widget theme", "Temă widget"), Tr.t("One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.",
+				"O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă."));
 		help.entry(mini("widget"), Tr.t("Weather decoration", "Decor după vreme"), Tr.t("On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.",
 				"Pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului."));
 		help.entry(mini("tap"), Tr.t("Tap on the widget", "Atingerea widget-ului"), Tr.t("In the widget's settings: opens the app, updates the weather or opens the compass.", "În setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola."));
@@ -5334,6 +5351,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						"Export și Import: comutatoarele aleg ce intră; ▾ deschide localitățile și parcelele, ca să le bifezi pe rând. Culturile și datele de cultivare au comutatorul lor. Aa schimbă mărimea textului."));
 		help.entry(mini("log"), Tr.t("Log", "Jurnal"), Tr.t("What the app did, with the time: its size, lines and errors. See the log opens the lines (All, Errors, Today, Yesterday; a long touch copies a line); Share and Save are at the bottom.",
 				"Ce a făcut aplicația, cu ora: mărimea, liniile și erorile. Vezi jurnalul deschide liniile (Toate, Erori, Azi, Ieri; atingerea lungă copiază o linie); Trimite și Salvează sunt jos.") + " "
+				+ Tr.t("Delete analysed errors removes for good the errors already looked into.", "Șterge erorile analizate elimină definitiv erorile deja analizate.") + " "
 				+ Tr.t("Errors counts only the real errors not yet fixed; the fixed ones go to their own section at the end of the log, and the network's problems are warnings.",
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
 				+ Tr.t("After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.",

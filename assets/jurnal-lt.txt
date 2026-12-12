@@ -1,18 +1,19 @@
-Dabartinė versija: v.2.290 · 12.12.2026
+Dabartinė versija: v.2.291 · 12.12.2026
 » Trumpai, ką atneša ši versija:
-»@parcel Sklypai|Gulsčiai sklypai rodomi dviem stulpeliais.
-»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių.
-»@log Žurnalas|Išsaugo pastarąsias 14 dienų; išbando naują „MeteoAlarm“ paslaugą.
+»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką.
+»@roll Perspėjimai|Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
+»@log Žurnalas|„Ištrinti išanalizuotas klaidas“ visam laikui pašalina jau peržiūrėtas klaidas.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.290
-»» Trumpai, ką atneša 2.280 – 2.290 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.291
+»» Trumpai, ką atneša 2.280 – 2.291 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
 »»@gear Nustatymai|Paprastesnis meniu.
 »»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą.
 »»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
-»»@log Žurnalas|Po atnaujinimo jau peržiūrėtos klaidos nebeskaičiuojamos. Išsaugo pastarąsias 14 dienų; išbando naują „MeteoAlarm“ paslaugą.
-»»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių.
+»»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką.
+»»@log Žurnalas|Po atnaujinimo jau peržiūrėtos klaidos nebeskaičiuojamos. Išsaugo pastarąsias 14 dienų; išbando naują „MeteoAlarm“ paslaugą. „Ištrinti išanalizuotas klaidas“ visam laikui pašalina jau peržiūrėtas klaidas.
+»»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių. Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
 »»@quake Žemės drebėjimai|Išsaugotas sąrašas rodomas iš karto; serveriui nepavykus, lieka paskutinis geras sąrašas.
 »»@info Kas naujo|Trumpa versijos santrauka ir, pageidaujant, visos detalės.
 @parcel SKLYPAI

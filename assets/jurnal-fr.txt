@@ -1,18 +1,19 @@
-Version actuelle : v.2.290 · 12.12.2026
+Version actuelle : v.2.291 · 12.12.2026
 » En bref, ce qu’apporte cette version :
-»@parcel Parcelles|En paysage, les parcelles sont sur deux colonnes.
-»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes.
-»@log Journal|Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm.
+»@widget Widgets|Une couleur et Clair ou Sombre pour tous les widgets réglés sur « Thème du widget », modifiables depuis n'importe lequel ; le thème de l'appli ne les change pas. Tant que les alertes ne sont pas disponibles, le widget affiche l'heure des dernières bonnes.
+»@roll Alertes|Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
+»@log Journal|« Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.290
-»» En bref, ce qu’apportent les versions 2.280 – 2.290 :
+»? Voir tous les détails|Détails · v.2.291
+»» En bref, ce qu’apportent les versions 2.280 – 2.291 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »»@gear Paramètres|Un menu plus simple.
 »»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation.
 »»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
-»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées. Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm.
-»»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes.
+»»@widget Widgets|Une couleur et Clair ou Sombre pour tous les widgets réglés sur « Thème du widget », modifiables depuis n'importe lequel ; le thème de l'appli ne les change pas. Tant que les alertes ne sont pas disponibles, le widget affiche l'heure des dernières bonnes.
+»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées. Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm. « Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées.
+»»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes. Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
 »»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
 »»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
 @parcel PARCELLES

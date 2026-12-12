@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ако MeteoAlarm не отговаря, последните добри предупреждения остават и се искат отново след 3 минути.
 In landscape the parcels are in two columns.	В пейзажен вид парцелите са в две колони.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Всичко, което прави приложението, с часа: изтегляне на времето, предупрежденията и земетресенията, известията, докосванията и жестовете, сензорите, уиджетите и грешките с причината им.
+Widget theme	Тема на уиджета
+Warnings as of	Предупреждения към
+Delete analysed errors	Изтрий анализираните грешки
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Задръжте уиджета › Настройки, или ⚙︎ › Известия и поведение › Уиджети: населено място, фон, цветове, цвят на текста, декорация и докосване.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Един цвят и Светла или Тъмна за всички уиджети с „Тема на уиджета“, сменяни от всеки от тях; темата на приложението не ги променя.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Докато предупрежденията не са налични, уиджетът показва часа на последните добри.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Съобщението „сървърите не отговарят“ изчезва само, когато предупрежденията се върнат.
+Delete analysed errors removes for good the errors already looked into.	„Изтрий анализираните грешки“ премахва завинаги вече проверените грешки.

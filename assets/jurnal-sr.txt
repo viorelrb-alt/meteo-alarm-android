@@ -1,18 +1,19 @@
-Тренутна верзија: v.2.290 · 12.12.2026
+Тренутна верзија: v.2.291 · 12.12.2026
 » Укратко, шта доноси ова верзија:
-»@parcel Парцеле|U horizontalnom prikazu parcele su u dve kolone.
-»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju poslednja dobra upozorenja i traže se ponovo za 3 minuta.
-»@log Записник|Čuva poslednjih 14 dana; testira novu uslugu MeteoAlarm.
+»@widget Виџети|Jedna boja i Svetla ili Tamna za sve vidžete sa „Temom vidžeta“, menja se iz bilo kog; tema aplikacije ih ne menja. Dok upozorenja nisu dostupna, vidžet prikazuje vreme poslednjih dobrih.
+»@roll Upozorenja|Poruka „serveri ne odgovaraju“ nestaje sama kad se upozorenja vrate.
+»@log Записник|„Obriši analizirane greške“ trajno uklanja već proverene greške.
 =- Дизајн|мања побољшања.
-»? Прикажи све појединости|Појединости · v.2.290
-»» Укратко, шта доносе верзије 2.280 – 2.290:
+»? Прикажи све појединости|Појединости · v.2.291
+»» Укратко, шта доносе верзије 2.280 – 2.291:
 »»@parcel Парцеле|Културе по подпарцелама, записи и жетва. U horizontalnom prikazu parcele su u dve kolone.
 »»@map Карте|Слојеви, легенда и ▶ исти на свим картама.
 »»@gear Подешавања|Једноставнији мени.
 »»@update Ажурирања|Преузимање у прегледачу; његово Отвори покреће инсталацију.
 »»@layers Главни екран|Дугмад телефона га више не прекривају.
-»»@log Записник|После ажурирања већ прегледане грешке се више не броје. Čuva poslednjih 14 dana; testira novu uslugu MeteoAlarm.
-»»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju poslednja dobra upozorenja i traže se ponovo za 3 minuta.
+»»@widget Виџети|Jedna boja i Svetla ili Tamna za sve vidžete sa „Temom vidžeta“, menja se iz bilo kog; tema aplikacije ih ne menja. Dok upozorenja nisu dostupna, vidžet prikazuje vreme poslednjih dobrih.
+»»@log Записник|После ажурирања већ прегледане грешке се више не броје. Čuva poslednjih 14 dana; testira novu uslugu MeteoAlarm. „Obriši analizirane greške“ trajno uklanja već proverene greške.
+»»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju poslednja dobra upozorenja i traže se ponovo za 3 minuta. Poruka „serveri ne odgovaraju“ nestaje sama kad se upozorenja vrate.
 »»@quake Земљотреси|Сачувани списак се види одмах; при грешци сервера остаје последњи добар списак.
 »»@info Шта је ново|Кратак резиме верзије и, на захтев, све појединости.
 @parcel ПАРЦЕЛЕ

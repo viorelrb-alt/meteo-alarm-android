@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti.
 In landscape the parcels are in two columns.	In orizzontale le parcelle sono su due colonne.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Tutto ciò che fa l'app, con l'ora: download di meteo, allerte e terremoti, notifiche, tocchi e gesti, sensori, widget ed errori, con il loro motivo.
+Widget theme	Tema widget
+Warnings as of	Allerte delle
+Delete analysed errors	Elimina errori analizzati
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Tieni premuto il widget › Impostazioni, oppure ⚙︎ › Avvisi e comportamento › Widget: località, sfondo, colori, colore del testo, decorazione e tocco.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Un colore e Chiaro o Scuro per tutti i widget con «Tema widget», modificabili da uno qualsiasi; il tema dell'app non li cambia.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Finché le allerte non sono disponibili, il widget mostra l'ora delle ultime buone.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Il messaggio «i server non rispondono» sparisce da solo quando tornano le allerte.
+Delete analysed errors removes for good the errors already looked into.	«Elimina errori analizzati» rimuove per sempre gli errori già esaminati.

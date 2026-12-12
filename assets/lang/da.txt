@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter.
 In landscape the parcels are in two columns.	I landskab står parcellerne i to kolonner.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Alt, hvad appen gør, med klokkeslæt: hentning af vejr, varsler og jordskælv, notifikationer, tryk og bevægelser, sensorer, widgets og fejl med deres årsag.
+Widget theme	Widget-tema
+Warnings as of	Advarsler fra kl.
+Delete analysed errors	Slet analyserede fejl
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Hold widget'en nede › Indstillinger, eller ⚙︎ › Alarmer og adfærd › Widgets: by, baggrund, farver, tekstfarve, dekoration og tryk.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Én farve og Lys eller Mørk for alle widgets med „Widget-tema“, ændres fra enhver af dem; appens tema ændrer dem ikke.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Så længe advarslerne ikke er tilgængelige, viser widget'en tidspunktet for de sidste gode.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
+Delete analysed errors removes for good the errors already looked into.	„Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået.
