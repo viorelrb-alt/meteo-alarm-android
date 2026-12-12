@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Varoitukset eivät ole tilapäisesti saatavilla: MeteoAlarmin palvelin ei vastaa.
 warnings unavailable	varoitukset eivät saatavilla
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	Sivu näyttää tallennetut luettelot heti; jos palvelin ei vastaa, viimeinen hyvä luettelo säilyy.
+After an update, the errors already looked into are no longer counted.	Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Pystyasennossa olevassa puhelimessa jokaisella sivulla on sama ylärivi (päivä, yhteys, kello): myös Lohkot, Tilastot, Paikat ja Loki.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Päivityksen jälkeen jo tarkastetut virheet ja varoitukset (päivitystä tai viimeistä Lähetystä tai Tallennusta vanhemmat) siirtyvät omaan osioonsa eikä niitä lasketa.

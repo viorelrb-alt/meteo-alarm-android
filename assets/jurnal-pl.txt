@@ -1,15 +1,17 @@
-Obecna wersja: v.2.288 · 12.12.2026
+Obecna wersja: v.2.289 · 12.12.2026
 » W skrócie, co przynosi ta wersja:
-»@quake Trzęsienia ziemi|Zapisana lista pokazuje się od razu; przy błędzie serwera zostaje ostatnia dobra lista.
-»@info Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
+»@log Dziennik|Po aktualizacji błędy już przejrzane nie są liczone.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.288
-»» W skrócie, co przynoszą wersje 2.280 – 2.288:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.289
+»» W skrócie, co przynoszą wersje 2.280 – 2.289:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
 »»@gear Ustawienia|Prostsze menu.
 »»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację.
 »»@layers Ekran główny|Przyciski telefonu już go nie zasłaniają.
+»»@log Dziennik|Po aktualizacji błędy już przejrzane nie są liczone.
+»»@quake Trzęsienia ziemi|Zapisana lista pokazuje się od razu; przy błędzie serwera zostaje ostatnia dobra lista.
+»»@info Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
 @parcel DZIAŁKI
 - Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
 - Strona działki: obecna uprawa na poddziałkach, Nawadnianie, Pomiar, Zabieg, Notatka i cała historia.

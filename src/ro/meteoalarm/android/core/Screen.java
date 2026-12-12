@@ -857,8 +857,8 @@ public final class Screen {
 
 	/** The map's card (the picture with its legend, made by the app) and the Clouds / Temperatures / Rain buttons over it. */
 	private float drawWxMap(float x, float y, float wd) {
-		// v2.242: taller while a layer is on (the hours' bar floats on its bottom, the legend above it).
-		float h = Math.round(wxLayer > 0 ? Math.min(wd * 1.25f, 860) : Math.min(wd * 0.92f, 640));
+		// v2.242: the hours' bar floats on its bottom, the legend above it; v2.289: the map is this tall also with no layer.
+		float h = Math.round(Math.min(wd * 1.25f, 860)); // v2.289 (Viorel 12.12): the same height with the layer on or off
 		wxArea[0] = x * hs; wxArea[1] = y * hs; wxArea[2] = wd * hs; wxArea[3] = h * hs;
 		if (wxPicW > 0 && wxPicH > 0) {
 			g.roundRect(x, y, wd, h, 26, edge());

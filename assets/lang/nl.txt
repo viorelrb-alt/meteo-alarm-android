@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Waarschuwingen tijdelijk niet beschikbaar: de MeteoAlarm-server antwoordt niet.
 warnings unavailable	waarschuwingen niet beschikbaar
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	De pagina toont meteen de opgeslagen lijsten; antwoordt de server niet, dan blijft de laatste goede lijst staan.
+After an update, the errors already looked into are no longer counted.	Na een update worden al bekeken fouten niet meer geteld.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Op een rechtopgehouden telefoon heeft elke pagina dezelfde bovenregel (dag, verbinding, klok): ook Percelen, Statistieken, Plaatsen en Logboek.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Na een update gaan al bekeken fouten en waarschuwingen (ouder dan de update of de laatste keer Verzenden of Opslaan) naar een eigen sectie en worden ze niet geteld.

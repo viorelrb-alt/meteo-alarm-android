@@ -125,8 +125,10 @@ public final class PlacesActivity extends Activity {
 		if (Build.VERSION.SDK_INT >= 23 && !dark) getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
 		root = new FrameLayout(this);
 		root.setBackgroundColor(page);
-		root.setFitsSystemWindows(true);
-		setContentView(root);
+		// v2.289: the same top zone as on every page (portrait phone, Android 11+); otherwise the window keeps the bars clear.
+		View zone = TopBand.zone(this, root, dark, Region.clk12(this, first));
+		if (zone == root) root.setFitsSystemWindows(true);
+		setContentView(zone);
 		Log.i(this, "LOC", "lista localităților: " + list.size());
 		if (getIntent().getBooleanExtra("search", false)) showMap();
 		else showList();

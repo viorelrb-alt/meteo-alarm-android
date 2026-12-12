@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Výstrahy sú dočasne nedostupné: server MeteoAlarm neodpovedá.
 warnings unavailable	výstrahy nedostupné
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	Stránka hneď ukáže uložené zoznamy; keď server neodpovedá, zostane posledný dobrý zoznam.
+After an update, the errors already looked into are no longer counted.	Po aktualizácii sa už skontrolované chyby nepočítajú.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Na telefóne držanom na výšku má každá stránka rovnaký horný riadok (deň, pripojenie, hodiny): aj Parcely, Štatistiky, Obce a Denník.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po aktualizácii sa už skontrolované chyby a upozornenia (staršie ako aktualizácia alebo posledné Odoslanie či Uloženie) presunú do vlastnej časti a nepočítajú sa.

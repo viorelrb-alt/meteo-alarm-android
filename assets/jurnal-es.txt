@@ -1,15 +1,17 @@
-Versión actual: v.2.288 · 12.12.2026
+Versión actual: v.2.289 · 12.12.2026
 » En resumen, lo que trae esta versión:
-»@quake Terremotos|La lista guardada se ve al instante; si el servidor falla, se mantiene la última lista buena.
-»@info Novedades|Un breve resumen de la versión y, si lo pides, todos los detalles.
+»@log Registro|Tras una actualización, los errores ya revisados dejan de contarse.
 =- Diseño|mejoras menores.
-»? Ver todos los detalles|Detalles · v.2.288
-»» En resumen, lo que traen las versiones 2.280 – 2.288:
+»? Ver todos los detalles|Detalles · v.2.289
+»» En resumen, lo que traen las versiones 2.280 – 2.289:
 »»@parcel Parcelas|Cultivos por subparcela, registros y cosecha.
 »»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas.
 »»@gear Ajustes|Un menú más sencillo.
 »»@update Actualizaciones|Descarga en el navegador; su Abrir inicia la instalación.
 »»@layers Pantalla principal|Los botones del teléfono ya no la tapan.
+»»@log Registro|Tras una actualización, los errores ya revisados dejan de contarse.
+»»@quake Terremotos|La lista guardada se ve al instante; si el servidor falla, se mantiene la última lista buena.
+»»@info Novedades|Un breve resumen de la versión y, si lo pides, todos los detalles.
 @parcel PARCELAS
 - La página Parcelas como Localidades: +, mapa, papelera, mover y ⇄ Exportar / Importar.
 - La página de la parcela: cultivo actual por subparcela, Riego, Medición, Tratamiento, Nota y todo el historial.

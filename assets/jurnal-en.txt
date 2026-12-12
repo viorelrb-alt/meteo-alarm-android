@@ -1,15 +1,17 @@
-Current version: v.2.288 · 12.12.2026
+Current version: v.2.289 · 12.12.2026
 » In short, what this version brings:
-»@quake Earthquakes|The saved list shows at once; if the server fails, the last good list stays.
-»@info What's new|A short summary of the version and, on request, all the details.
+»@log Log|After an update, the errors already looked into are no longer counted.
 =- Design|minor improvements.
-»? See all details|Details · v.2.288
-»» In short, what versions 2.280 – 2.288 bring:
+»? See all details|Details · v.2.289
+»» In short, what versions 2.280 – 2.289 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest.
 »»@map Maps|Layers, legend and ▶ the same on all maps.
 »»@gear Settings|A simpler menu.
 »»@update Updates|Downloaded in the browser; its Open starts the install.
 »»@layers Main screen|The phone’s buttons no longer cover it.
+»»@log Log|After an update, the errors already looked into are no longer counted.
+»»@quake Earthquakes|The saved list shows at once; if the server fails, the last good list stays.
+»»@info What's new|A short summary of the version and, on request, all the details.
 @parcel PARCELS
 - The Parcels page like Towns: +, map, bin, move and ⇄ Export / Import.
 - The parcel's page: the current crop per subparcel, Irrigation, Measurement, Treatment, Note and all the history.

@@ -139,7 +139,7 @@ public final class FarmActivity extends Activity {
 					if ("list".equals(screen)) {
 						root.setPadding(0, 0, 0, Math.max(nav.bottom, ime.bottom));
 						applySides();
-					} else root.setPadding(sideL, 0, sideR, Math.max(nav.bottom, ime.bottom));
+					} else root.setPadding(sideL, zoneH, sideR, Math.max(nav.bottom, ime.bottom));
 					topBand.setPadding(Math.max(nav.left, cut.left), 0, Math.max(nav.right, cut.right), 0);
 				} else if (Build.VERSION.SDK_INT >= 35) {
 					// v2.240 (targetSdk 36): edge to edge is forced; without the band the page stays clear of the bars.
@@ -1483,16 +1483,26 @@ public final class FarmActivity extends Activity {
 		listMap.requestLayout();
 	}
 
-	/** ON: the Parcels page without the status bar, the band over the map; else the phone's status bar. */
-	private void bandOn(boolean on) {
+	/**
+	 * v2.289 (Viorel 12.12): the top zone (the day, the network, the clock) is the same on every page of
+	 * this activity, portrait phone: TopBand over the page, the phone's status bar hidden, the page's
+	 * content under the zone (zoneH). LIST: the Parcels map page, where the map goes under the zone
+	 * and the buttons are placed by hand (topIn). Landscape and tablets: the band only over the
+	 * Parcels map page, the other pages keep the phone's status bar.
+	 */
+	private int zoneH;
+
+	private void bandOn(boolean list) {
 		// Android 11+ (the window's insets by kind); before, the phone's status bar stays.
 		if (topBand == null || Build.VERSION.SDK_INT < 30) return;
+		boolean on = list || TopBand.phonePortrait(this);
 		View dv = getWindow().getDecorView();
 		getWindow().setDecorFitsSystemWindows(!on);
 		android.view.WindowInsetsController wc = getWindow().getInsetsController();
 		if (on) {
-			topIn = TopBand.height(this, dv);
-			topBand.getLayoutParams().height = topIn;
+			zoneH = TopBand.height(this, dv);
+			topIn = list ? zoneH : 0;
+			topBand.getLayoutParams().height = zoneH;
 			topBand.setVisibility(View.VISIBLE);
 			topBand.requestLayout();
 			if (wc != null) {
@@ -1501,6 +1511,7 @@ public final class FarmActivity extends Activity {
 			}
 			dv.requestApplyInsets();
 		} else {
+			zoneH = 0;
 			topIn = 0;
 			topBand.setVisibility(View.GONE);
 			root.setPadding(0, 0, 0, 0);

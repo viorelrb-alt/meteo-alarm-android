@@ -1,15 +1,17 @@
-Jelenlegi verzió: v.2.288 · 12.12.2026
+Jelenlegi verzió: v.2.289 · 12.12.2026
 » Röviden, mit hoz ez a verzió:
-»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
-»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
+»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.288
-»» Röviden, mit hoznak a 2.280 – 2.288 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.289
+»» Röviden, mit hoznak a 2.280 – 2.289 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
+»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább.
+»»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
+»»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
 @parcel PARCELLÁK
 - A Parcellák oldal, mint a Települések: +, térkép, kuka, áthelyezés és ⇄ Export / Import.
 - A parcella oldala: jelenlegi kultúra részparcellánként, Öntözés, Mérés, Kezelés, Jegyzet és a teljes előzmény.

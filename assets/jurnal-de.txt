@@ -1,15 +1,17 @@
-Aktuelle Version: v.2.288 · 12.12.2026
+Aktuelle Version: v.2.289 · 12.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@quake Erdbeben|Die gespeicherte Liste erscheint sofort; bei einem Serverfehler bleibt die letzte gute Liste erhalten.
-»@info Was ist neu|Eine kurze Zusammenfassung der Version und auf Wunsch alle Details.
+»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.288
-»» Kurz gesagt, was die Versionen 2.280 – 2.288 bringen:
+»? Alle Details ansehen|Details · v.2.289
+»» Kurz gesagt, was die Versionen 2.280 – 2.289 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »»@gear Einstellungen|Ein einfacheres Menü.
 »»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation.
 »»@layers Hauptbildschirm|Die Tasten des Telefons verdecken ihn nicht mehr.
+»»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt.
+»»@quake Erdbeben|Die gespeicherte Liste erscheint sofort; bei einem Serverfehler bleibt die letzte gute Liste erhalten.
+»»@info Was ist neu|Eine kurze Zusammenfassung der Version und auf Wunsch alle Details.
 @parcel PARZELLEN
 - Die Seite Parzellen wie Orte: +, Karte, Papierkorb, Verschieben und ⇄ Export / Import.
 - Die Parzellenseite: aktuelle Kultur je Teilparzelle, Bewässerung, Messung, Behandlung, Notiz und der gesamte Verlauf.

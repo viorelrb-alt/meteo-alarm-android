@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Níl rabhaidh ar fáil faoi láthair: níl freastalaí MeteoAlarm ag freagairt.
 warnings unavailable	rabhaidh gan a bheith ar fáil
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	Taispeánann an leathanach na liostaí sábháilte láithreach; mura bhfreagraíonn an freastalaí, fanann an liosta maith deireanach.
+After an update, the errors already looked into are no longer counted.	Tar éis nuashonraithe, ní chuirtear na hearráidí a ndearnadh scrúdú orthu cheana san áireamh a thuilleadh.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Ar fhón a choinnítear ina sheasamh, tá an líne uachtair chéanna ar gach leathanach (lá, nasc, clog): freisin Paistí, Staitisticí, Áiteanna agus Logchomhad.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Tar éis nuashonraithe, téann na hearráidí agus rabhaidh a ndearnadh scrúdú orthu cheana (níos sine ná an nuashonrú nó ná an Seoladh nó Sábháil is déanaí) isteach i rannóg dá gcuid féin agus ní chuirtear san áireamh iad.

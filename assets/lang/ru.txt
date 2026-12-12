@@ -2137,3 +2137,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Предупреждения временно недоступны: сервер MeteoAlarm не отвечает.
 warnings unavailable	предупреждения недоступны
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	Страница сразу показывает сохранённые списки; если сервер не отвечает, остаётся последний хороший список.
+After an update, the errors already looked into are no longer counted.	После обновления уже просмотренные ошибки больше не считаются.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	На телефоне в вертикальном положении у каждой страницы одна и та же верхняя строка (день, связь, часы): и у Участков, Статистики, Населённых пунктов и Журнала.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	После обновления уже просмотренные ошибки и предупреждения (старше обновления или последней Отправки или Сохранения) переходят в отдельный раздел и не считаются.

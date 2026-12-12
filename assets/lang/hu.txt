@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	A figyelmeztetések átmenetileg nem elérhetők: a MeteoAlarm szervere nem válaszol.
 warnings unavailable	figyelmeztetések nem elérhetők
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	Az oldal azonnal mutatja a mentett listákat; ha a szerver nem válaszol, az utolsó jó lista marad.
+After an update, the errors already looked into are no longer counted.	Frissítés után a már átnézett hibákat nem számolja tovább.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Függőlegesen tartott telefonon minden oldalnak ugyanaz a felső sora (nap, kapcsolat, óra): a Parcellák, a Statisztika, a Települések és a Napló is.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Frissítés után a már átnézett hibák és figyelmeztetések (a frissítésnél vagy az utolsó Küldésnél vagy Mentésnél régebbiek) külön szakaszba kerülnek, és nem számítanak.

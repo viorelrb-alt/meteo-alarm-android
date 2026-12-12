@@ -1,15 +1,17 @@
-Versão atual: v.2.288 · 12.12.2026
+Versão atual: v.2.289 · 12.12.2026
 » Em resumo, o que traz esta versão:
-»@quake Sismos|A lista guardada aparece logo; se o servidor falhar, mantém-se a última lista boa.
-»@info Novidades|Um breve resumo da versão e, a pedido, todos os detalhes.
+»@log Registo|Após uma atualização, os erros já analisados deixam de ser contados.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.288
-»» Em resumo, o que trazem as versões 2.280 – 2.288:
+»? Ver todos os detalhes|Detalhes · v.2.289
+»» Em resumo, o que trazem as versões 2.280 – 2.289:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas.
 »»@gear Definições|Um menu mais simples.
 »»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação.
 »»@layers Ecrã principal|Os botões do telemóvel já não o tapam.
+»»@log Registo|Após uma atualização, os erros já analisados deixam de ser contados.
+»»@quake Sismos|A lista guardada aparece logo; se o servidor falhar, mantém-se a última lista boa.
+»»@info Novidades|Um breve resumo da versão e, a pedido, todos os detalhes.
 @parcel PARCELAS
 - A página Parcelas como Localidades: +, mapa, lixo, mover e ⇄ Exportar / Importar.
 - A página da parcela: cultura atual por subparcela, Rega, Medição, Tratamento, Nota e todo o histórico.

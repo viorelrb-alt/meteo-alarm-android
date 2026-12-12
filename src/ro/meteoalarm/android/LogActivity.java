@@ -98,8 +98,10 @@ public final class LogActivity extends Activity {
 			}
 		}), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		col.addView(row);
-		setContentView(col);
-		Edge.pad(col); // v2.240: targetSdk 36, edge to edge
+		// v2.289: the same top zone as on every page; before Android 11 the plain page (Edge.pad).
+		View zone = TopBand.zone(this, col, dark, Region.clk12(this, ro.meteoalarm.android.core.Cities.City.fromKey(Fetcher.prefs(this).getString("city", ""))));
+		setContentView(zone);
+		if (zone == col) Edge.pad(col);
 		// Each label on one line in its button (Viorel 2026-11-04, A52s: "Salvează" broke in two):
 		// smaller letters for a long word or large phone fonts.
 		final LinearLayout r = row;
@@ -172,6 +174,7 @@ public final class LogActivity extends Activity {
 		if (req != SAVE || res != RESULT_OK || data == null || data.getData() == null) return;
 		try {
 			OutputStream out = getContentResolver().openOutputStream(data.getData());
+			Log.markSeen(this);
 			out.write(Log.export(this).getBytes("UTF-8"));
 			out.close();
 			Log.i(this, "JURNAL", "salvat pe telefon");
