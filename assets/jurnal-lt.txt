@@ -1,10 +1,15 @@
-Dabartinė versija: v.2.287 · 11.12.2026
-» Trumpai, ką atneša 2.280 – 2.287 versijos:
-»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius.
-»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
-»@gear Nustatymai|Paprastesnis meniu.
-»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą.
-»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
+Dabartinė versija: v.2.288 · 12.12.2026
+» Trumpai, ką atneša ši versija:
+»@quake Žemės drebėjimai|Išsaugotas sąrašas rodomas iš karto; serveriui nepavykus, lieka paskutinis geras sąrašas.
+»@info Kas naujo|Trumpa versijos santrauka ir, pageidaujant, visos detalės.
+=- Dizainas|smulkūs patobulinimai.
+»? Žiūrėti visas detales|Detalės · v.2.288
+»» Trumpai, ką atneša 2.280 – 2.288 versijos:
+»»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius.
+»»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
+»»@gear Nustatymai|Paprastesnis meniu.
+»»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą.
+»»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
 @parcel SKLYPAI
 - Puslapis Laukai kaip Vietovės: +, žemėlapis, šiukšlinė, perkėlimas ir ⇄ Eksportas / Importas.
 - Lauko puslapis: dabartinė kultūra daliniuose laukuose, Laistymas, Matavimas, Purškimas, Pastaba ir visa istorija.

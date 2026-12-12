@@ -1,10 +1,15 @@
-Současná verze: v.2.287 · 11.12.2026
-» Stručně, co přinášejí verze 2.280 – 2.287:
-»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň.
-»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách.
-»@gear Nastavení|Jednodušší nabídka.
-»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít.
-»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
+Současná verze: v.2.288 · 12.12.2026
+» Stručně, co přináší tato verze:
+»@quake Zemětřesení|Uložený seznam se zobrazí hned; při chybě serveru zůstane poslední dobrý seznam.
+»@info Co je nového|Krátké shrnutí verze a na požádání všechny podrobnosti.
+=- Design|drobná vylepšení.
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.288
+»» Stručně, co přinášejí verze 2.280 – 2.288:
+»»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň.
+»»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách.
+»»@gear Nastavení|Jednodušší nabídka.
+»»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít.
+»»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
 @parcel POZEMKY
 - Stránka Pozemky jako Obce: +, mapa, koš, přesun a ⇄ Export / Import.
 - Stránka parcely: současná plodina na dílčích parcelách, Závlaha, Měření, Ošetření, Poznámka a celá historie.

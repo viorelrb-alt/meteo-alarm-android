@@ -41,6 +41,9 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	/** v2.242 (Viorel's mockup 1): "Ce e nou" drawn as a summary box and areas with lines between them. */
 	private final LinearLayout rich;
 	private String newsLog, newsIntro;
+	/** v2.288: the "Ce e nou" details page (the link "Vezi toate detaliile") is open; the title to bring back. */
+	private boolean detailsOpen;
+	private CharSequence newsTitle;
 	private Icons newsIcons;
 
 	/** The icon of an area of "Ce e nou" (the key after @ in the change log). */
@@ -333,6 +336,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		left.setTextColor(ink);
 		size.setBackground(shape(bg, line, 22 * dp, dp, false));
 		size.setTextColor(ink);
+		// v2.288 (Viorel, A54 11.12: the text above the card unreadable): the colours of "Ce e nou" are chosen when it is built, so a change of theme builds it again.
+		if (rich != null && newsLog != null && rich.getVisibility() == VISIBLE) buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
 	}
 
 	/** The text-size bar over every window (made by MainActivity). */
@@ -491,6 +496,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		if (h > 0) scroll.getLayoutParams().height = h;
 		title.setText(t);
 		newsIntro = null;
+		detailsOpen = false;
 		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();
@@ -499,6 +505,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	/** After show (with the Aa bar): INTRO, then LOG drawn as in replaceNews. */
 	void news(String intro, String log, Icons icons) {
 		newsIntro = intro;
+		detailsOpen = false;
 		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
 	}
 
@@ -523,10 +530,28 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		rich.removeAllViews();
 		rich.setVisibility(VISIBLE);
 		int dim = ro.meteoalarm.android.core.Theme.dim(dark);
+		// v2.288 (Viorel 11.12): the first block with a "»» " line is the short summary (this version only,
+		// the design line, the link) and the details page behind the link.
+		int dd = -1;
+		for (int k = 2; k < first.length; k++) if (first[k].startsWith("»» ")) {
+			dd = k;
+			break;
+		}
+		if (dd > 0 && detailsOpen) {
+			buildDetails(c, first, dd, icons, z);
+			return;
+		}
 		if (newsIntro != null) {
-			TextView in = label(c, newsIntro, dim, 16 * z, false);
+			// v2.288: ink at 80%, not the "dim" colour of the theme before it was applied (contrast about 2:1 on the dark sheet).
+			int ink0 = ro.meteoalarm.android.core.Theme.ink(dark);
+			TextView in = label(c, newsIntro, (ink0 & 0xFFFFFF) | 0xCC000000, 16 * z, false);
 			in.setPadding(0, 0, 0, (int) (14 * dp));
 			rich.addView(in);
+		}
+		if (dd > 0) {
+			buildShort(c, first, dd, icons, z);
+			olderBlocks(c, blocks, icons, z, dim);
+			return;
 		}
 		// v2.284 (Viorel 01.12, machete-ce-e-nou-v2284): "»@key Name|text" lines after the summary are its rows.
 		int n1 = 2;
@@ -538,6 +563,10 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		sp0.bottomMargin = (int) (8 * dp);
 		rich.addView(sb, sp0);
 		areas(c, rich, first, n1, icons, z);
+		olderBlocks(c, blocks, icons, z, dim);
+	}
+
+	private void olderBlocks(Context c, String[] blocks, Icons icons, float z, int dim) {
 		// v2.250: the older versions: a row each (at least 48 dp high), a tap opens or closes the
 		// same layout as above (summary box, areas with icons, items, closing line).
 		for (int k = 1; k < blocks.length; k++) {
@@ -569,6 +598,109 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 			rich.addView(row, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 			rich.addView(more, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 		}
+	}
+
+	/** v2.288: the short summary: the card (the version and date, the rows of this version, the design line, the link) and nothing else. */
+	private void buildShort(Context c, String[] first, int dd, Icons icons, float z) {
+		int n1 = 2;
+		while (n1 < dd && first[n1].startsWith("»@")) n1++;
+		String[] rows = new String[n1 - 2];
+		System.arraycopy(first, 2, rows, 0, rows.length);
+		LinearLayout sb = summary(c, first[0], first[1].substring(2), z, rows, icons);
+		int ink = ro.meteoalarm.android.core.Theme.ink(dark), acc = ro.meteoalarm.android.core.Theme.tint(dark);
+		String link = null;
+		for (int k = n1; k < dd; k++) {
+			String l = first[k].trim();
+			if (l.startsWith("=- ") || l.startsWith("=+ ")) {
+				// "Design|minor improvements." : the first word group in bold.
+				String t = l.substring(3);
+				int bar = t.indexOf('|');
+				android.text.SpannableString sp = new android.text.SpannableString(bar > 0 ? t.substring(0, bar) + " " + t.substring(bar + 1) : t);
+				if (bar > 0) sp.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD), 0, bar, 0);
+				sb.addView(rule(c));
+				TextView d = label(c, "", ink, 15.5f * z, false);
+				d.setText(sp);
+				d.setPadding(0, (int) (10 * dp), 0, (int) (4 * dp));
+				sb.addView(d);
+			} else if (l.startsWith("»? ")) link = l.substring(3);
+		}
+		LinearLayout.LayoutParams sp0 = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+		sp0.bottomMargin = (int) (8 * dp);
+		if (link != null) {
+			final String[] lk = link.split("\\|", -1);
+			final TextView a = label(c, lk[0] + " ›", acc, 16.5f * z, true);
+			a.setPaintFlags(a.getPaintFlags() | android.graphics.Paint.UNDERLINE_TEXT_FLAG);
+			a.setMinHeight((int) (48 * dp));
+			a.setGravity(Gravity.CENTER_VERTICAL);
+			a.setPadding(0, (int) (6 * dp), 0, 0);
+			a.setContentDescription(lk[0]);
+			a.setOnClickListener(new OnClickListener() {
+				public void onClick(View v) {
+					newsTitle = title.getText();
+					if (lk.length > 1 && lk[1].length() > 0) title.setText(lk[1]);
+					detailsOpen = true;
+					buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
+					scroll.scrollTo(0, 0);
+				}
+			});
+			sb.addView(a);
+		}
+		rich.addView(sb, sp0);
+	}
+
+	/** v2.288: the details page: "Back", what moved ("»~ Name|Before: …|Now: …"), then everything new since the last big version. */
+	private void buildDetails(Context c, String[] first, int dd, Icons icons, float z) {
+		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark), acc = ro.meteoalarm.android.core.Theme.tint(dark);
+		TextView back = label(c, "‹ " + ro.meteoalarm.android.core.Tr.t("Back", "Înapoi"), acc, 16.5f * z, true);
+		back.setMinHeight((int) (48 * dp));
+		back.setGravity(Gravity.CENTER_VERTICAL);
+		back.setOnClickListener(new OnClickListener() {
+			public void onClick(View v) {
+				detailsOpen = false;
+				if (newsTitle != null) title.setText(newsTitle);
+				buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
+				scroll.scrollTo(0, 0);
+			}
+		});
+		rich.addView(back);
+		// What moved, was removed or was made better: a card with "Before → now" lines.
+		java.util.List<String[]> moves = new java.util.ArrayList<String[]>();
+		for (int k = 2; k < dd; k++) if (first[k].startsWith("»~ ")) moves.add(first[k].substring(3).split("\\|", -1));
+		if (!moves.isEmpty()) {
+			LinearLayout box = new LinearLayout(c);
+			box.setOrientation(LinearLayout.VERTICAL);
+			android.graphics.drawable.LayerDrawable bg = new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
+					shape(ro.meteoalarm.android.core.Theme.swatch(ro.meteoalarm.android.core.Theme.pal, dark), 0, 16 * dp, dp, false), shape(ro.meteoalarm.android.core.Theme.card(dark), 0, 16 * dp, dp, false) });
+			bg.setLayerInset(1, (int) (4 * dp), 0, 0, 0);
+			box.setBackground(bg);
+			box.setPadding((int) (20 * dp), (int) (8 * dp), (int) (14 * dp), (int) (8 * dp));
+			for (int k = 0; k < moves.size(); k++) {
+				String[] m = moves.get(k);
+				if (k > 0) box.addView(rule(c));
+				LinearLayout col = new LinearLayout(c);
+				col.setOrientation(LinearLayout.VERTICAL);
+				col.setPadding(0, (int) (9 * dp), 0, (int) (9 * dp));
+				col.addView(label(c, m[0], ink, 16 * z, true));
+				for (int j = 1; j < m.length; j++) {
+					TextView t = label(c, m[j], ink, 15 * z, false);
+					t.setPadding(0, (int) (2 * dp), 0, 0);
+					col.addView(t);
+				}
+				box.addView(col);
+			}
+			LinearLayout.LayoutParams bp = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+			bp.bottomMargin = (int) (12 * dp);
+			rich.addView(box, bp);
+		}
+		int n1 = dd + 1;
+		while (n1 < first.length && first[n1].startsWith("»»@")) n1++;
+		String[] rows = new String[n1 - dd - 1];
+		for (int k = 0; k < rows.length; k++) rows[k] = first[dd + 1 + k].substring(1);
+		LinearLayout sb = summary(c, null, first[dd].substring(3), z, rows, icons);
+		LinearLayout.LayoutParams sp0 = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+		sp0.bottomMargin = (int) (8 * dp);
+		rich.addView(sb, sp0);
+		areas(c, rich, first, n1, icons, z);
 	}
 
 	/**

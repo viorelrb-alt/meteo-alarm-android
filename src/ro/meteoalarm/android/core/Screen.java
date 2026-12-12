@@ -82,6 +82,8 @@ public final class Screen {
 	public String error = "";
 	/** Why the last download failed ("no internet", "certificate error", "HTTP 503"...), empty after one that worked. */
 	public String failReason = "";
+	/** v2.288: the warnings feed did not answer (said in the update line). */
+	public boolean warnsDown;
 	/** Where the forecast came from when not Open-Meteo (MET Norway), shown after "updated". */
 	public String source = "";
 	/** Dark theme with the Claude app's colours; otherwise black and white like the Kindle. */
@@ -1563,7 +1565,7 @@ public final class Screen {
 			Calendar cal = Zone.now();
 			cal.setTimeInMillis(fetched);
 			String when = Texts.clock(String.format("%02d:%02d", cal.get(Calendar.HOUR_OF_DAY), cal.get(Calendar.MINUTE)), clk12);
-			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "");
+			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "") + (warnsDown ? " · " + Tr.t("warnings unavailable", "avertizări indisponibile") : "");
 			if (offline) {
 				upd = "! " + T.noData + " " + when + (failReason.length() > 0 ? " · " + failReason : "");
 				bold = true;
@@ -5669,7 +5671,7 @@ public final class Screen {
 			Calendar cal = Zone.now();
 			cal.setTimeInMillis(fetched);
 			String when = Texts.clock(String.format("%02d:%02d", cal.get(Calendar.HOUR_OF_DAY), cal.get(Calendar.MINUTE)), clk12);
-			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "");
+			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "") + (warnsDown ? " · " + Tr.t("warnings unavailable", "avertizări indisponibile") : "");
 			if (offline) {
 				upd = "! " + T.noData + " " + when;
 				bold = true;
@@ -5831,7 +5833,7 @@ public final class Screen {
 			Calendar cal = Zone.now();
 			cal.setTimeInMillis(fetched);
 			String when = Texts.clock(String.format("%02d:%02d", cal.get(Calendar.HOUR_OF_DAY), cal.get(Calendar.MINUTE)), clk12);
-			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "");
+			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "") + (warnsDown ? " · " + Tr.t("warnings unavailable", "avertizări indisponibile") : "");
 			if (offline) {
 				upd = "! " + T.noData + " " + when + (failReason.length() > 0 ? " · " + failReason : "");
 				bold = true;

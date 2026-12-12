@@ -2197,3 +2197,9 @@ Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Ins
 # v2.283: update through the default browser
 From the browser	Fra browseren
 ⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Advarsler og adfærd › Opdateringstilstand ▾: Fra browseren (først) eller Fra appen. Fra appen: næste opdatering er versionen, der må installere apps; Play Protect melder den som skadelig, tryk på "Installer alligevel". Derefter starter Installer selv installationen; du bekræfter den bare. Efter en ny overførsel ryger den gamle APK i papirkurven.
+# v2.288
+Last 48 hours · Europe and Turkey	Seneste 48 timer · Europa og Tyrkiet
+The EMSC server does not answer now. Not your phone: try again in a few minutes.	EMSC-serveren svarer ikke lige nu. Det er ikke telefonen: prøv igen om nogle minutter.
+Warnings unavailable for now: the MeteoAlarm server does not answer.	Advarsler er midlertidigt utilgængelige: MeteoAlarm-serveren svarer ikke.
+warnings unavailable	advarsler utilgængelige
+The page shows the saved lists at once; if the server does not answer, the last good list stays.	Siden viser straks de gemte lister; svarer serveren ikke, bliver den sidste gode liste stående.

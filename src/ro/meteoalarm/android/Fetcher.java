@@ -197,7 +197,7 @@ final class Fetcher {
 			List<Quakes.Quake> em = r.quake != null ? Quakes.parse(r.quake, countryEn(ctx, c), c.lat, c.lon, System.currentTimeMillis()) : null;
 			r.infp = Quakes.officialText(o, offRaw, em);
 			if (r.infp == null) throw new Exception("răspuns necunoscut (" + (offRaw == null ? 0 : offRaw.length()) + " B)");
-			int n = 0, all = 0;
+			int n = 0, big = 0, all = 0;
 			long now = System.currentTimeMillis();
 			String newest = "";
 			for (String l : r.infp.split("\n")) {
@@ -206,9 +206,16 @@ final class Fetcher {
 				String[] f = l.split("\\|", -1);
 				if (newest.length() == 0 && f.length > 10) newest = f[1].trim() + " UTC M" + f[10].trim() + (f.length > 12 ? " " + f[12].trim() : "");
 				long tm = f.length > 1 ? Quakes.infpTime(f[1].trim()) : 0;
-				if (tm > 0 && now - tm <= Quakes.WINDOW_MS) n++;
+				if (tm > 0 && now - tm <= Quakes.WINDOW_MS) {
+					n++;
+					try {
+						if (f.length > 10 && Double.parseDouble(f[10].trim()) >= Quakes.MIN_MAG) big++;
+					} catch (Exception e) {
+						// no magnitude
+					}
+				}
 			}
-			Log.i(ctx, "DATE", "cutremure " + o.name + " OK: " + n + " în 24 h (" + all + " în listă" + (r.infp.contains("|local\n") ? ", ora locală" : "") + (newest.length() > 0 ? ", ultimul " + newest : "") + ")");
+			Log.i(ctx, "DATE", "cutremure " + o.name + " OK: " + n + " în 24 h, din care " + big + " de magnitudine " + Quakes.MIN_MAG + " sau mai mare, cele din listă (" + all + " în listă" + (r.infp.contains("|local\n") ? ", ora locală" : "") + (newest.length() > 0 ? ", ultimul " + newest : "") + ")");
 		} catch (Exception e) {
 			r.infp = null;
 			Log.e(ctx, "DATE", "cutremure " + o.name + " a eșuat: " + reason(e, false) + " (rămân valorile EMSC)");
@@ -218,16 +225,27 @@ final class Fetcher {
 	/**
 	 * v2.286 (Viorel, Xiaomi log 02.12: EMSC timed out in 35% of the tries, INFP in 24%): when the
 	 * server does not answer in time, one more try at once on a new connection, with shorter waits.
+	 * v2.288 (Viorel, A54 log 12.12: EMSC HTTP 500/502 for days): a server error (5xx, 429) is asked
+	 * again twice, after 1.5 s and 3 s, with the short waits.
 	 */
 	static String quakeGet(Context ctx, String url) throws Exception {
-		try {
-			return Weather.get(url);
-		} catch (Exception e) {
-			Throwable t = e;
-			while (t.getCause() != null && t.getCause() != t && !(t instanceof java.io.IOException)) t = t.getCause();
-			if (!(t instanceof java.net.SocketTimeoutException)) throw e;
-			Log.i(ctx, "DATE", "cutremure: serverul nu a răspuns la timp, încerc încă o dată");
-			return Weather.get(url, 10000, 15000);
+		int timeouts = 0;
+		for (int i = 0;; i++) {
+			try {
+				return i == 0 ? Weather.get(url) : Weather.get(url, 10000, 15000);
+			} catch (Exception e) {
+				Throwable t = e;
+				while (t.getCause() != null && t.getCause() != t && !(t instanceof java.io.IOException)) t = t.getCause();
+				boolean slow = t instanceof java.net.SocketTimeoutException, busy = Weather.busy(e);
+				if (slow) timeouts++;
+				if (!(slow && timeouts < 2 || busy && i < 2)) throw e;
+				Log.i(ctx, "DATE", "cutremure: " + (busy ? reason(e, false) : "serverul nu a răspuns la timp") + ", încerc încă o dată");
+				if (busy) try {
+					Thread.sleep(1500L * (i + 1));
+				} catch (InterruptedException ie) {
+					throw e;
+				}
+			}
 		}
 	}
 

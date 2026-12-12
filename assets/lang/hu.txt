@@ -2197,3 +2197,9 @@ Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Ins
 # v2.283: update through the default browser
 From the browser	A böngészőből
 ⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Riasztások és működés › Frissítési mód ▾: A böngészőből (kezdetben) vagy Az alkalmazásból. Az alkalmazásból: a következő frissítés az a verzió, amely telepíthet alkalmazásokat; a Play Protect károsnak jelzi, koppints a „Telepítés mindenképp” gombra. Ezután a Telepítés maga indítja a telepítést; te csak megerősíted. Új letöltés után a régi APK a kukába kerül.
+# v2.288
+Last 48 hours · Europe and Turkey	Utolsó 48 óra · Európa és Törökország
+The EMSC server does not answer now. Not your phone: try again in a few minutes.	Az EMSC szervere most nem válaszol. Nem a telefon hibája: próbáld újra néhány perc múlva.
+Warnings unavailable for now: the MeteoAlarm server does not answer.	A figyelmeztetések átmenetileg nem elérhetők: a MeteoAlarm szervere nem válaszol.
+warnings unavailable	figyelmeztetések nem elérhetők
+The page shows the saved lists at once; if the server does not answer, the last good list stays.	Az oldal azonnal mutatja a mentett listákat; ha a szerver nem válaszol, az utolsó jó lista marad.
