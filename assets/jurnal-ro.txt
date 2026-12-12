@@ -1,10 +1,15 @@
-Versiunea curentă: v.2.287 · 11.12.2026
-» Pe scurt, ce aduce versiunea 2.280 – 2.287:
-»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă.
-»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
-»@gear Setări|Meniu mai simplu; secțiunea Locații.
-»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”.
-»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
+Versiunea curentă: v.2.288 · 12.12.2026
+» Pe scurt, ce aduce această versiune:
+»@quake Cutremure|Lista salvată se vede imediat; la o eroare de server rămâne ultima listă bună.
+»@info Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.
+=- Design|îmbunătățiri minore.
+»? Vezi toate detaliile|Detalii · v.2.288
+»» Pe scurt, ce aduce versiunea 2.280 – 2.288:
+»»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă.
+»»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
+»»@gear Setări|Meniu mai simplu; secțiunea Locații.
+»»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”.
+»»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
 @parcel PARCELE
 - Pagina Parcele ca Localități: +, hartă, coș, mutare și ⇄ Export / Import.
 - Pagina parcelei: cultura actuală pe subparcele, Irigare, Măsurătoare, Tratament, Notă și tot istoricul.

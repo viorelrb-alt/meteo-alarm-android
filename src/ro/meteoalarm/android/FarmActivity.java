@@ -1505,6 +1505,28 @@ public final class FarmActivity extends Activity {
 			topBand.setVisibility(View.GONE);
 			root.setPadding(0, 0, 0, 0);
 			if (wc != null) wc.show(android.view.WindowInsets.Type.statusBars());
+			// v2.288 (Viorel, A54 12.12): back from a parcel the phone's status bar came back with light
+			// icons on the light page (clock, network and date unseen until the phone was turned).
+			bars();
+			dv.requestApplyInsets();
+		}
+	}
+
+	/** v2.288: the phone's status and navigation bars with dark icons on the light page, light ones on the dark page, set again at each return. */
+	private void bars() {
+		if (Build.VERSION.SDK_INT < 30) return;
+		android.view.WindowInsetsController wc = getWindow().getInsetsController();
+		if (wc == null) return;
+		int m = android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS | android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+		wc.setSystemBarsAppearance(dark ? 0 : m, m);
+	}
+
+	@Override
+	protected void onResume() {
+		super.onResume();
+		if (topBand != null && topBand.getVisibility() != View.VISIBLE) {
+			bars();
+			getWindow().getDecorView().requestApplyInsets();
 		}
 	}
 

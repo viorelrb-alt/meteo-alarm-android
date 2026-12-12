@@ -1,10 +1,15 @@
-Nykyinen versio: v.2.287 · 11.12.2026
-» Lyhyesti, mitä versiot 2.280 – 2.287 tuovat:
-»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato.
-»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
-»@gear Asetukset|Yksinkertaisempi valikko.
-»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen.
-»@layers Päänäyttö|Puhelimen painikkeet eivät enää peitä sitä.
+Nykyinen versio: v.2.288 · 12.12.2026
+» Lyhyesti, mitä tämä versio tuo:
+»@quake Maanjäristykset|Tallennettu luettelo näkyy heti; palvelinvirheen sattuessa viimeinen hyvä luettelo säilyy.
+»@info Mitä uutta|Lyhyt yhteenveto versiosta ja pyydettäessä kaikki yksityiskohdat.
+=- Ulkoasu|pieniä parannuksia.
+»? Näytä kaikki tiedot|Tiedot · v.2.288
+»» Lyhyesti, mitä versiot 2.280 – 2.288 tuovat:
+»»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato.
+»»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
+»»@gear Asetukset|Yksinkertaisempi valikko.
+»»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen.
+»»@layers Päänäyttö|Puhelimen painikkeet eivät enää peitä sitä.
 @parcel PELTOLOHKOT
 - Lohkot-sivu kuten Paikkakunnat: +, kartta, roskakori, siirto ja ⇄ Vienti / Tuonti.
 - Lohkon sivu: nykyinen kasvi osalohkoittain, Kastelu, Mittaus, Käsittely, Muistiinpano ja koko historia.

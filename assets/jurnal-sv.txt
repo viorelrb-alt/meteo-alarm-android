@@ -1,10 +1,15 @@
-Nuvarande version: v.2.287 · 11.12.2026
-» Kort sagt, vad version 2.280 – 2.287 ger:
-»@parcel Skiften|Grödor per delskifte, registreringar och skörd.
-»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
-»@gear Inställningar|En enklare meny.
-»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen.
-»@layers Huvudskärm|Telefonens knappar täcker den inte längre.
+Nuvarande version: v.2.288 · 12.12.2026
+» Kort sagt, vad den här versionen ger:
+»@quake Jordbävningar|Den sparade listan visas direkt; vid serverfel finns den senaste goda listan kvar.
+»@info Nyheter|En kort sammanfattning av versionen och, vid behov, alla detaljer.
+=- Design|mindre förbättringar.
+»? Visa alla detaljer|Detaljer · v.2.288
+»» Kort sagt, vad version 2.280 – 2.288 ger:
+»»@parcel Skiften|Grödor per delskifte, registreringar och skörd.
+»»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
+»»@gear Inställningar|En enklare meny.
+»»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen.
+»»@layers Huvudskärm|Telefonens knappar täcker den inte längre.
 @parcel SKIFTEN
 - Sidan Skiften som Orter: +, karta, papperskorg, flytta och ⇄ Export / Import.
 - Skiftets sida: nuvarande gröda per delskifte, Bevattning, Mätning, Behandling, Anteckning och hela historiken.

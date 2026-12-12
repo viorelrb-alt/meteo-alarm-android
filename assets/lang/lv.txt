@@ -2197,3 +2197,9 @@ Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Ins
 # v2.283: update through the default browser
 From the browser	No pārlūka
 ⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Brīdinājumi un darbība › Atjaunināšanas režīms ▾: No pārlūka (sākumā) vai No lietotnes. No lietotnes: nākamais atjauninājums ir versija, kas drīkst instalēt lietotnes; Play Protect to ziņo kā kaitīgu, pieskaries “Tomēr instalēt”. Pēc tam Instalēt pats sāk instalēšanu; tu to tikai apstiprini. Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
+# v2.288
+Last 48 hours · Europe and Turkey	Pēdējās 48 stundas · Eiropa un Turcija
+The EMSC server does not answer now. Not your phone: try again in a few minutes.	EMSC serveris pašlaik neatbild. Vaina nav tālrunī: mēģini vēlreiz pēc dažām minūtēm.
+Warnings unavailable for now: the MeteoAlarm server does not answer.	Brīdinājumi īslaicīgi nav pieejami: MeteoAlarm serveris neatbild.
+warnings unavailable	brīdinājumi nav pieejami
+The page shows the saved lists at once; if the server does not answer, the last good list stays.	Lapa uzreiz rāda saglabātos sarakstus; ja serveris neatbild, paliek pēdējais labais saraksts.

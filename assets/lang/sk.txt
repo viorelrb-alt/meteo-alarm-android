@@ -2197,3 +2197,9 @@ Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Ins
 # v2.283: update through the default browser
 From the browser	Z prehliadača
 ⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Upozornenia a správanie › Režim aktualizácie ▾: Z prehliadača (na začiatku) alebo Z aplikácie. Z aplikácie: ďalšia aktualizácia je verzia, ktorá smie inštalovať aplikácie; Play Protect ju hlási ako škodlivú, ťukni na „Napriek tomu nainštalovať“. Potom Inštalovať sám spustí inštaláciu; ty ju len potvrdíš. Po novom stiahnutí ide starý APK do koša.
+# v2.288
+Last 48 hours · Europe and Turkey	Posledných 48 hodín · Európa a Turecko
+The EMSC server does not answer now. Not your phone: try again in a few minutes.	Server EMSC teraz neodpovedá. Chyba nie je v telefóne: skús to o pár minút.
+Warnings unavailable for now: the MeteoAlarm server does not answer.	Výstrahy sú dočasne nedostupné: server MeteoAlarm neodpovedá.
+warnings unavailable	výstrahy nedostupné
+The page shows the saved lists at once; if the server does not answer, the last good list stays.	Stránka hneď ukáže uložené zoznamy; keď server neodpovedá, zostane posledný dobrý zoznam.

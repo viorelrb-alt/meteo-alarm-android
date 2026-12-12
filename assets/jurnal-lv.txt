@@ -1,10 +1,15 @@
-Pašreizējā versija: v.2.287 · 11.12.2026
-» Īsumā, ko sniedz versijas 2.280 – 2.287:
-»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža.
-»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
-»@gear Iestatījumi|Vienkāršāka izvēlne.
-»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu.
-»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
+Pašreizējā versija: v.2.288 · 12.12.2026
+» Īsumā, ko sniedz šī versija:
+»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
+»@info Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
+=- Dizains|nelieli uzlabojumi.
+»? Skatīt visas detaļas|Detaļas · v.2.288
+»» Īsumā, ko sniedz versijas 2.280 – 2.288:
+»»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža.
+»»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
+»»@gear Iestatījumi|Vienkāršāka izvēlne.
+»»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu.
+»»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
 @parcel LAUKI
 - Lapa Lauki kā Vietas: +, karte, atkritne, pārvietošana un ⇄ Eksports / Imports.
 - Lauka lapa: pašreizējā kultūra pa apakšlaukiem, Apūdeņošana, Mērījums, Apstrāde, Piezīme un visa vēsture.

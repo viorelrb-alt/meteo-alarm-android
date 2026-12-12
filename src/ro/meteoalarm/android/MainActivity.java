@@ -893,6 +893,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		}
 		if (r.warn != null) s.warns = Fetcher.parcelWarnings(this, p.id, c);
+		warnsNote(r);
 		if (r.farm != null) {
 			try {
 				s.farm = ro.meteoalarm.android.core.Farm.parse(r.farm);
@@ -1920,6 +1921,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		listenMove(true);
 		lastTouch = System.currentTimeMillis();
 		hideBars();
+		// v2.288 (Viorel, A54 12.12): the margins and the camera band are made again at each return (from Parcels too), not only at the start and when the phone turns.
+		getWindow().getDecorView().requestApplyInsets();
 		registerReceiver(battery, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
 		watchScreen(true); // v5.24: stays on until the app closes, to catch the screen turning off
 		listenNet(true);
@@ -2340,6 +2343,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	};
 
 	/** A short notice over the status row after a button; it goes away after 1.5 seconds. */
+	/** v2.288 (Viorel, A54 12.12: MeteoAlarm HTTP 500 all day): the warnings feed did not answer: said in the update line (and once in a notice), not an empty page of warnings. */
+	private boolean warnsNoted;
+
+	private void warnsNote(Fetcher.Result r) {
+		if (r.forecast == null) return;
+		boolean down = r.warn == null && Fetcher.feedFail.length() > 0;
+		s.warnsDown = down;
+		if (down && !warnsNoted && resumed) note(Tr.t("Warnings unavailable for now: the MeteoAlarm server does not answer.", "Avertizări indisponibile temporar: serverul MeteoAlarm nu răspunde."), 4000);
+		warnsNoted = down;
+	}
+
 	private void note(String msg) {
 		note(msg, 1500);
 	}
@@ -3388,6 +3402,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		}
 		if (r.warn != null) s.warns = Fetcher.warnings(this, c);
+		warnsNote(r);
 		if (r.quake != null || r.infp != null) {
 			s.quakes = Fetcher.quakes(this, c);
 			s.quakesFelt = Fetcher.quakesFelt(this, c);
@@ -4406,6 +4421,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private String quakesInfp;
 	private long quakesAt;
 	private boolean quakesBusy;
+	/** v2.288: why the last download failed (for the page's text), null when it came. */
+	private String quakesWhy;
 	/** v2.109: the other institutes' lists for the EU list (country code -> answer). */
 	private java.util.Map<String, String> quakesForeign = new java.util.HashMap<String, String>();
 
@@ -4556,7 +4573,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		new Thread(new Runnable() {
 			public void run() {
 				final long now = System.currentTimeMillis();
-				final String[] r = new String[3];
+				final String[] r = new String[3], why = new String[1];
 				// v2.120 (Viorel): the lists are asked all at once (one after another took ~12 s).
 				// v2.035 (Viorel): in Romania INFP's official values, next to EMSC's.
 				Thread ti = quakeJob(new Runnable() {
@@ -4571,18 +4588,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Thread ta = quakeJob(new Runnable() {
 					public void run() {
 						try {
-							r[1] = Weather.get(c.us() ? ro.meteoalarm.android.core.Quakes.usgsUrl(c.lat, c.lon, now - 7 * 86400000L)
+							r[1] = Fetcher.quakeGet(ctx, c.us() ? ro.meteoalarm.android.core.Quakes.usgsUrl(c.lat, c.lon, now - 7 * 86400000L)
 									: ro.meteoalarm.android.core.Quakes.url(c.lat, c.lon, now - 7 * 86400000L));
 						} catch (Exception e) {
-							Log.e(ctx, "CUTREMUR", "lista țării (7 zile) a eșuat: " + Fetcher.reason(e, false));
+							why[0] = Fetcher.reason(e, false);
+							Log.e(ctx, "CUTREMUR", "lista țării (7 zile) a eșuat: " + why[0]);
 						}
 					}
 				});
 				Thread tb = quakeJob(new Runnable() {
 					public void run() {
 						try {
-							r[2] = Weather.get(c.us() ? ro.meteoalarm.android.core.Quakes.usUrl(now - 2 * 86400000L) : ro.meteoalarm.android.core.Quakes.europeUrl(now - 2 * 86400000L));
+							r[2] = Fetcher.quakeGet(ctx, c.us() ? ro.meteoalarm.android.core.Quakes.usUrl(now - 2 * 86400000L) : ro.meteoalarm.android.core.Quakes.europeUrl(now - 2 * 86400000L));
 						} catch (Exception e) {
+							why[0] = why[0] == null ? Fetcher.reason(e, false) : why[0];
 							Log.e(ctx, "CUTREMUR", "lista Europei (48 h) a eșuat: " + Fetcher.reason(e, false));
 						}
 					}
@@ -4628,15 +4647,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						if (!c.key().equals(quakesKey)) return;
 						boolean ok = fa != null || fb != null;
 						Log.i(MainActivity.this, "CUTREMUR", "liste " + (ok ? "descărcate" : "nedescărcate") + " în " + (System.currentTimeMillis() - t0) / 100 / 10.0 + " s");
-						if (ok || quakesCountry == null) {
-							quakesCountry = fa == null ? "" : fa;
-							quakesEurope = fb == null ? "" : fb;
-							quakesInfp = fi;
-							quakesForeign = ff;
-							if (ok) {
-								quakesAt = System.currentTimeMillis();
-								quakesSave();
-							}
+						// v2.288 (Viorel): a list that did not come keeps the saved one (never replaced by an empty one).
+						if (fa != null) quakesCountry = fa;
+						else if (quakesCountry == null) quakesCountry = "";
+						if (fb != null) quakesEurope = fb;
+						else if (quakesEurope == null) quakesEurope = "";
+						if (fi != null) quakesInfp = fi;
+						if (!ff.isEmpty()) quakesForeign.putAll(ff);
+						quakesWhy = ok ? null : why[0];
+						if (ok) {
+							quakesAt = System.currentTimeMillis();
+							quakesSave();
 						}
 						quakesEnd = ok ? 2 : 3;
 						if (help.isOpen() && quakesOpen) showQuakes();
@@ -4648,6 +4669,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	}
 
 	private boolean quakesOpen;
+
+	/** v2.288 (Viorel): the text of a list that could not be downloaded: the server's fault is told as such. */
+	private String quakesFailText() {
+		if (quakesWhy != null && quakesWhy.startsWith("eroare server"))
+			return Tr.t("The EMSC server does not answer now. Not your phone: try again in a few minutes.", "Serverul EMSC nu răspunde acum. Nu e de la telefon: încearcă peste câteva minute.") + " (" + quakesWhy + ")";
+		return Tr.t("The list could not be downloaded. Is the internet on?", "Lista nu a putut fi descărcată. Ai internet?");
+	}
 
 	private void showQuakes() {
 		quakesOpen = true;
@@ -4669,7 +4697,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		long now = System.currentTimeMillis();
 		help.section(Tr.t("Last 7 days · ", "Ultimele 7 zile · ") + country, true);
 		if (quakesCountry == null) help.text(Tr.t("Downloading from EMSC…", "Se descarcă de la EMSC…"));
-		else if (quakesCountry.length() == 0 && quakesInfp == null) help.text(Tr.t("The list could not be downloaded. Is the internet on?", "Lista nu a putut fi descărcată. Ai internet?"));
+		else if (quakesCountry.length() == 0 && quakesInfp == null) help.text(quakesFailText());
 		else {
 			List<ro.meteoalarm.android.core.Quakes.Quake> l;
 			try {
@@ -4697,9 +4725,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 			Log.i(this, "CUTREMUR", country + ", 7 zile: " + l.size() + (quakesInfp != null && Fetcher.infpFor(c) ? " (" + matched + " cu valoarea " + Fetcher.officialOf(c).name + ")" : ""));
 		}
-		help.section(Tr.t("Last 48 hours · EU, Ukraine, Moldova", "Ultimele 48 de ore · UE, Ucraina, Moldova"), true);
+		help.section(Tr.t("Last 48 hours · Europe and Turkey", "Ultimele 48 de ore · Europa și Turcia"), true);
 		if (quakesEurope == null) help.text(Tr.t("Downloading from EMSC…", "Se descarcă de la EMSC…"));
-		else if (quakesEurope.length() == 0) help.text(Tr.t("The list could not be downloaded. Is the internet on?", "Lista nu a putut fi descărcată. Ai internet?"));
+		else if (quakesEurope.length() == 0) help.text(quakesFailText());
 		else {
 			List<ro.meteoalarm.android.core.Quakes.Quake> l;
 			try {
@@ -4770,7 +4798,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		}
 		help.section(Tr.t("Last 48 hours · United States", "Ultimele 48 de ore · Statele Unite"), true);
 		if (quakesEurope == null) help.text(Tr.t("Downloading from USGS…", "Se descarcă de la USGS…"));
-		else if (quakesEurope.length() == 0) help.text(Tr.t("The list could not be downloaded. Is the internet on?", "Lista nu a putut fi descărcată. Ai internet?"));
+		else if (quakesEurope.length() == 0) help.text(quakesFailText());
 		else {
 			List<ro.meteoalarm.android.core.Quakes.Quake> l;
 			try {
@@ -5083,6 +5111,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				: Tr.t("One box for each earthquake of the last 24 hours in your country, the newest first, and how it was likely felt (EMSC and the country's institute).", "Câte o casetă pentru fiecare cutremur din ultimele 24 de ore din țara ta, cel mai nou primul, și cum s-a simțit probabil (EMSC și institutul țării).")) + " " + Tr.t("The stripe at the left has the colour of the map zone your town is in; brown outside the zones.", "Banda din stânga are culoarea zonei de pe hartă în care e localitatea ta; maro în afara zonelor."));
 		help.entry(mini("quake"), Tr.t("“Earthquake” button", "Butonul „Cutremur”"), Tr.t("Floats at the left, on the row of the “updated” button: only on a day with an earthquake in your country, or one from another country probably felt in your town; it goes at the end of the day. It shows its name and shakes as long as “updated” shows its time, then stays round. A tap opens ⚙︎ › Earthquakes.",
 				"Plutește în stânga, pe rândul butonului „actualizat”: doar în ziua cu un cutremur în țara ta sau unul din altă țară resimțit probabil în localitatea ta; dispare la sfârșitul zilei. Își arată numele și tremură cât timp „actualizat” arată ora, apoi rămâne rotund. Atingerea deschide ⚙︎ › Cutremure."));
+		help.entry(mini("quake"), Tr.t("Earthquakes", "Cutremure"), Tr.t("The page shows the saved lists at once; if the server does not answer, the last good list stays.", "Pagina arată imediat listele salvate; dacă serverul nu răspunde, rămâne ultima listă bună."));
 		help.entry(mini("quake"), Tr.t("Earthquake information", "Informații cutremur"), Tr.t("A tap on the Earthquake box opens its information in the main screen (portrait under Feels like, landscape at the left): the map, under it the felt zones and the value's history, then the details; ‹ closes it.",
 				"Atingerea casetei Cutremur deschide informațiile în ecranul principal (în portret sub Resimțit, în peisaj în stânga): harta, sub ea zonele resimțite și istoricul valorii, apoi detaliile; ‹ le închide.")
 				+ " " + Tr.t("The coloured square or the map opens it on the whole screen.", "Pătratul colorat sau harta le deschid pe tot ecranul.")
@@ -5288,6 +5317,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					}
 				});
 		sheet.sizeBar(true);
+		// v2.288 (Viorel, A54 11.12): the sheet takes the theme before its content is built (the colours were the light theme's).
+		sheet.setDark(s.dark);
 		// v2.242 (Viorel's mockup 1): the short summary on top, the areas with lines between them.
 		sheet.news(Updater.howTo(s.T.en), log, newsIcons());
 	}
@@ -5405,7 +5436,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 			public void run() {
 				onNews = !onNews;
-				if (onNews) sheet.replaceNews(newsL, changeLog(), newsIcons());
+				if (onNews) {
+					sheet.setDark(s.dark);
+					sheet.replaceNews(newsL, changeLog(), newsIcons());
+				}
 				else sheet.replace(VERSION, aboutMsg);
 				sheet.setLeft(onNews ? aboutL : newsL, this);
 			}

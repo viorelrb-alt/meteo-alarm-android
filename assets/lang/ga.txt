@@ -2197,3 +2197,9 @@ Tap Install: My Files opens; tap the Meteo Alarm file under Recent files (or Ins
 # v2.283: update through the default browser
 From the browser	Ón mbrabhsálaí
 ⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.	⚙︎ › Foláirimh agus iompar › Mód nuashonraithe ▾: Ón mbrabhsálaí (ar dtús) nó Ón aip. Ón aip: is é an chéad nuashonrú eile an leagan a fhéadann aipeanna a shuiteáil; tuairiscíonn Play Protect é mar dhíobhálach, tapáil "Suiteáil ar aon nós". Ansin tosaíonn Suiteáil an tsuiteáil é féin; ní dhéanann tú ach í a dheimhniú. Tar éis íoslódáil nua, téann an sean-APK sa bhruscar.
+# v2.288
+Last 48 hours · Europe and Turkey	Na 48 uair is déanaí · An Eoraip agus an Tuirc
+The EMSC server does not answer now. Not your phone: try again in a few minutes.	Níl freastalaí EMSC ag freagairt anois. Ní fadhb den ghuthán é: bain triail eile as i gceann cúpla nóiméad.
+Warnings unavailable for now: the MeteoAlarm server does not answer.	Níl rabhaidh ar fáil faoi láthair: níl freastalaí MeteoAlarm ag freagairt.
+warnings unavailable	rabhaidh gan a bheith ar fáil
+The page shows the saved lists at once; if the server does not answer, the last good list stays.	Taispeánann an leathanach na liostaí sábháilte láithreach; mura bhfreagraíonn an freastalaí, fanann an liosta maith deireanach.
