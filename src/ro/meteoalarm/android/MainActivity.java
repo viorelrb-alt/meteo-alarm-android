@@ -919,6 +919,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			public void run() {
 				Fetcher.Result r = Fetcher.download(ctx, c);
 				Fetcher.save(ctx, c, r);
+				Fetcher.finish(ctx, c, r);
 				if (r.forecast != null) Widget.show(ctx);
 				handler.post(new Runnable() {
 					public void run() {
@@ -2351,6 +2352,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	private void warnsNote(Fetcher.Result r) {
 		if (r.forecast == null) return;
+		if (r.warnSkipped) return; // not asked this time (v2.292): nothing changes on the screen
 		boolean down = r.warn == null && Fetcher.feedFail.length() > 0;
 		s.warnsDown = down;
 		if (down && !warnsNoted && resumed) {
@@ -3419,12 +3421,23 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final Context ctx = getApplicationContext();
 		new Thread(new Runnable() {
 			public void run() {
-				final Fetcher.Result r = Fetcher.download(ctx, c);
+				// v2.292: the forecast first (screen at once), then the warnings and the earthquakes on this same thread, so the screen never waits for MeteoAlarm.
+				final boolean force = Fetcher.forceWarn;
+				final Fetcher.Result r = Fetcher.fast(ctx, c);
 				handler.post(new Runnable() {
 					public void run() {
+						r.screenAt = System.currentTimeMillis();
 						done(c, r);
 					}
 				});
+				Fetcher.slow(ctx, c, r, force);
+				Fetcher.saveSlow(ctx, c, r);
+				handler.post(new Runnable() {
+					public void run() {
+						doneSlow(c, r);
+					}
+				});
+				Fetcher.finish(ctx, c, r);
 				// Farmer mode (v2.50): the parcels' alerts and the data promised, while the app is open.
 				if (Parcels.anything(ctx)) Parcels.background(ctx);
 			}
@@ -3438,14 +3451,14 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		view.updateEnded(); // v2.190: the text 4 s, then only ⟳
 		if (c != s.city) { // the town (or the main screen) changed meanwhile
 			if (c == town) {
-				Fetcher.save(this, c, r);
+				Fetcher.saveFast(this, c, r);
 				if (r.forecast != null) Widget.show(this);
 			}
 			fetch();
 			return;
 		}
 		long now = System.currentTimeMillis();
-		Fetcher.save(this, c, r);
+		Fetcher.saveFast(this, c, r);
 		if (r.forecast != null) {
 			s.w = Weather.parse(r.forecast);
 			if (r.uv != null) Weather.addExtra(s.w, r.uv);
@@ -3472,14 +3485,6 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				// keep the last pollen
 			}
 		}
-		if (r.warn != null) s.warns = Fetcher.warnings(this, c);
-		warnsNote(r);
-		if (r.quake != null || r.infp != null) {
-			s.quakes = Fetcher.quakes(this, c);
-			s.quakesFelt = Fetcher.quakesFelt(this, c);
-		}
-		if (r.quake != null || r.infp != null) openQuakeIfWanted();
-		if (r.quake != null || r.infp != null) refreshQuakeInfo();
 		if (r.farm != null) {
 			try {
 				s.farm = ro.meteoalarm.android.core.Farm.parse(r.farm);
@@ -3491,6 +3496,21 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			Parcels.pendingMain(this);
 			if (resumed) note(Tr.t("Farmer's data: Open-Meteo is not answering; they are downloaded when it answers again", "Date fermier: Open-Meteo nu răspunde; se descarcă atunci când răspunde din nou"), 3500);
 		}
+		view.invalidate();
+	}
+
+	/** v2.292: the slow part came (warnings, earthquakes); the forecast is already on the screen. */
+	private void doneSlow(Cities.City c, Fetcher.Result r) {
+		if (c != s.city) return; // the town changed meanwhile; the files are saved
+		if (r.warn != null) s.warns = Fetcher.warnings(this, c);
+		warnsNote(r);
+		if (r.quake != null || r.infp != null) {
+			s.quakes = Fetcher.quakes(this, c);
+			s.quakesFelt = Fetcher.quakesFelt(this, c);
+		}
+		if (r.quake != null || r.infp != null) openQuakeIfWanted();
+		if (r.quake != null || r.infp != null) refreshQuakeInfo();
+		if (r.warn != null || r.warnFailed) Widget.show(this);
 		view.invalidate();
 	}
 
@@ -3690,6 +3710,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		}
 		Log.i(this, "GEST", "reîmprospătare cerută");
 		note(Tr.t("Updating the weather…", "Actualizez vremea…"));
+		Fetcher.forceWarn = true; // v2.292: a pull-down asks the warnings again at once
 		fetch();
 	}
 
@@ -5335,8 +5356,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("widget"), Tr.t("Weather decoration", "Decor după vreme"), Tr.t("On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.",
 				"Pe fundalul widget-ului, după vremea de acum: zăpadă pe margine, țurțuri, ceață, brumă, ploaie, furtună, vânt, caniculă sau soare. Fix, desenat la fiecare reîmprospătare; un comutator în setările widget-ului."));
 		help.entry(mini("tap"), Tr.t("Tap on the widget", "Atingerea widget-ului"), Tr.t("In the widget's settings: opens the app, updates the weather or opens the compass.", "În setările widget-ului: deschide aplicația, actualizează vremea sau deschide busola."));
-		help.entry(mini("auto"), Tr.t("Refreshing by itself", "Reîmprospătare automată"), Tr.t("Every 15 minutes with the screen on, 30 with it off; MET Norway when Open-Meteo is busy.",
-				"La 15 minute cu ecranul aprins, la 30 cu el stins; MET Norway când Open-Meteo e ocupat."));
+		help.entry(mini("auto"), Tr.t("Refreshing by itself", "Reîmprospătare automată"), Tr.t("Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.",
+				"La 15 minute cu ecranul aprins, la 30 cu el stins, o dată pe oră noaptea; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute. Întâi apare prognoza, apoi avertizările (cel mult din 15 în 15 minute) și cutremurele. MET Norway când Open-Meteo e ocupat."));
 		help.section(Tr.t("Settings & System", "Setări & Sistem"));
 		help.entry(mini("gear"), Tr.t("The Settings window", "Fereastra Setări"), Tr.t("⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns, its title on one row: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons; on a phone in landscape it is a floating box at the bottom that folds into ⋯ (its grip widens it), on a tablet one row.",
 				"⚙︎ deschide setările pe secțiuni; un comutator pornește sau oprește o funcție pe loc. Se închide cu X sau cu o atingere în afara ei. În peisaj se deschide la stânga, pe 2 coloane, cu titlul pe un rând: tragi bara de pe marginea dreaptă spre stânga pentru o coloană, spre dreapta pentru două; butonul de lângă X readuce 2 coloanele. Afișaj e la sfârșit. Sistem & Suport arată numele 3 secunde, apoi doar butoanele; pe telefon în peisaj e o casetă plutitoare jos care se strânge în ⋯ (mânerul ei o lărgește), pe tabletă un singur rând."));

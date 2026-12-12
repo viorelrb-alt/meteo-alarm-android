@@ -1,18 +1,17 @@
-Version actuelle : v.2.291 · 12.12.2026
+Version actuelle : v.2.292 · 12.12.2026
 » En bref, ce qu’apporte cette version :
-»@widget Widgets|Une couleur et Clair ou Sombre pour tous les widgets réglés sur « Thème du widget », modifiables depuis n'importe lequel ; le thème de l'appli ne les change pas. Tant que les alertes ne sont pas disponibles, le widget affiche l'heure des dernières bonnes.
-»@roll Alertes|Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
-»@log Journal|« Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées.
+»@update Mises à jour|Les prévisions s’affichent tout de suite ; les alertes et les séismes arrivent ensuite. Les alertes sont demandées au plus toutes les 15 minutes. La nuit, une mise à jour par heure ; aussi au déverrouillage du téléphone, si la météo date de plus de 15 minutes.
+»@log Journal|La durée de chaque partie d’un téléchargement.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.291
-»» En bref, ce qu’apportent les versions 2.280 – 2.291 :
+»? Voir tous les détails|Détails · v.2.292
+»» En bref, ce qu’apportent les versions 2.280 – 2.292 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »»@gear Paramètres|Un menu plus simple.
-»»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation.
+»»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation. Les prévisions s’affichent tout de suite ; les alertes et les séismes arrivent ensuite. Les alertes sont demandées au plus toutes les 15 minutes. La nuit, une mise à jour par heure ; aussi au déverrouillage du téléphone, si la météo date de plus de 15 minutes.
 »»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
 »»@widget Widgets|Une couleur et Clair ou Sombre pour tous les widgets réglés sur « Thème du widget », modifiables depuis n'importe lequel ; le thème de l'appli ne les change pas. Tant que les alertes ne sont pas disponibles, le widget affiche l'heure des dernières bonnes.
-»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées. Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm. « Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées.
+»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées. Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm. « Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées. La durée de chaque partie d’un téléchargement.
 »»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes. Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
 »»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
 »»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.

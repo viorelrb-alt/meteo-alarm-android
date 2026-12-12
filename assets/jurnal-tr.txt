@@ -1,18 +1,17 @@
-Geçerli sürüm: v.2.291 · 12.12.2026
+Geçerli sürüm: v.2.292 · 12.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@widget Widget'lar|„Widget teması” olan tüm widget'lar için tek renk ve Açık ya da Koyu; herhangi birinden değiştirilir, uygulama teması onları değiştirmez. Uyarılar kullanılamazken widget, son iyi uyarıların saatini gösterir.
-»@roll Uyarılar|„Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
-»@log Günlük|„Çözümlenen hataları sil” zaten incelenmiş hataları kalıcı olarak kaldırır.
+»@update Güncellemeler|Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
+»@log Günlük|İndirmenin her bölümünün süresi.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.291
-»» Kısaca, 2.280 – 2.291 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.292
+»» Kısaca, 2.280 – 2.292 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
 »»@gear Ayarlar|Daha sade bir menü.
-»»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır.
+»»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
 »»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
 »»@widget Widget'lar|„Widget teması” olan tüm widget'lar için tek renk ve Açık ya da Koyu; herhangi birinden değiştirilir, uygulama teması onları değiştirmez. Uyarılar kullanılamazken widget, son iyi uyarıların saatini gösterir.
-»»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz. Son 14 günü saklar; MeteoAlarm'ın yeni hizmetini dener. „Çözümlenen hataları sil” zaten incelenmiş hataları kalıcı olarak kaldırır.
+»»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz. Son 14 günü saklar; MeteoAlarm'ın yeni hizmetini dener. „Çözümlenen hataları sil” zaten incelenmiş hataları kalıcı olarak kaldırır. İndirmenin her bölümünün süresi.
 »»@roll Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir. „Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
 »»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
 »»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.

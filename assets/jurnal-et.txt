@@ -1,18 +1,17 @@
-Praegune versioon: v.2.291 · 12.12.2026
+Praegune versioon: v.2.292 · 12.12.2026
 » Lühidalt, mida see versioon toob:
-»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega.
-»@roll Hoiatused|Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
-»@log Logi|„Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt.
+»@update Uuendused|Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
+»@log Logi|Allalaadimise iga osa kestus.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.291
-»» Lühidalt, mida toovad versioonid 2.280 – 2.291:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.292
+»» Lühidalt, mida toovad versioonid 2.280 – 2.292:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »»@gear Seaded|Lihtsam menüü.
-»»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist.
+»»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
 »»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
 »»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega.
-»»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust. „Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt.
+»»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust. „Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt. Allalaadimise iga osa kestus.
 »»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast. Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
 »»@quake Maavärinad|Salvestatud nimekiri on kohe nähtav; serveri vea korral jääb alles viimane hea nimekiri.
 »»@info Mis on uut|Versiooni lühikokkuvõte ja soovi korral kõik üksikasjad.

@@ -1,18 +1,17 @@
-Současná verze: v.2.291 · 12.12.2026
+Současná verze: v.2.292 · 12.12.2026
 » Stručně, co přináší tato verze:
-»@widget Widgety|Jedna barva a Světlý nebo Tmavý pro všechny widgety s „Motiv widgetu“, měnitelné z kteréhokoli; motiv aplikace je nemění. Dokud výstrahy nejsou dostupné, widget ukazuje čas posledních dobrých.
-»@roll Výstrahy|Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
-»@log Deník|„Smazat analyzované chyby“ navždy odstraní již prověřené chyby.
+»@update Aktualizace|Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
+»@log Deník|Doba trvání každé části stahování.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.291
-»» Stručně, co přinášejí verze 2.280 – 2.291:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.292
+»» Stručně, co přinášejí verze 2.280 – 2.292:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách.
 »»@gear Nastavení|Jednodušší nabídka.
-»»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít.
+»»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
 »»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
 »»@widget Widgety|Jedna barva a Světlý nebo Tmavý pro všechny widgety s „Motiv widgetu“, měnitelné z kteréhokoli; motiv aplikace je nemění. Dokud výstrahy nejsou dostupné, widget ukazuje čas posledních dobrých.
-»»@log Deník|Po aktualizaci se již prověřené chyby nepočítají. Uchovává posledních 14 dní; zkouší novou službu MeteoAlarm. „Smazat analyzované chyby“ navždy odstraní již prověřené chyby.
+»»@log Deník|Po aktualizaci se již prověřené chyby nepočítají. Uchovává posledních 14 dní; zkouší novou službu MeteoAlarm. „Smazat analyzované chyby“ navždy odstraní již prověřené chyby. Doba trvání každé části stahování.
 »»@roll Výstrahy|Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu. Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
 »»@quake Zemětřesení|Uložený seznam se zobrazí hned; při chybě serveru zůstane poslední dobrý seznam.
 »»@info Co je nového|Krátké shrnutí verze a na požádání všechny podrobnosti.
