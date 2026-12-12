@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Brīdinājumi īslaicīgi nav pieejami: MeteoAlarm serveris neatbild.
 warnings unavailable	brīdinājumi nav pieejami
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	Lapa uzreiz rāda saglabātos sarakstus; ja serveris neatbild, paliek pēdējais labais saraksts.
+After an update, the errors already looked into are no longer counted.	Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Telefonā, kas turēts vertikāli, katrai lapai ir viena un tā pati augšējā rinda (diena, savienojums, pulkstenis): arī Parcelēm, Statistikai, Vietām un Žurnālam.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Pēc atjaunināšanas jau pārbaudītās kļūdas un brīdinājumi (vecāki par atjauninājumu vai pēdējo Sūtīšanu vai Saglabāšanu) pāriet atsevišķā sadaļā un netiek skaitīti.

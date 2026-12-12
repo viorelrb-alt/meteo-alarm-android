@@ -1,15 +1,17 @@
-Geçerli sürüm: v.2.288 · 12.12.2026
+Geçerli sürüm: v.2.289 · 12.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
-»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
+»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.288
-»» Kısaca, 2.280 – 2.288 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.289
+»» Kısaca, 2.280 – 2.289 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
 »»@gear Ayarlar|Daha sade bir menü.
 »»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır.
 »»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
+»»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz.
+»»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
+»»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
 @parcel PARSELLER
 - Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.
 - Parsel sayfası: alt parsel başına mevcut ürün, Sulama, Ölçüm, İlaçlama, Not ve tüm geçmiş.

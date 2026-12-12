@@ -64,6 +64,7 @@ final class Log {
 		if (lvl == 'E' && msg != null && network(msg)) lvl = 'W';
 		init(ctx);
 		if (app == null) return;
+		newVersion(app);
 		if (lvl == 'W' && msg != null && network(msg)) {
 			// v2.286 (Viorel, Xiaomi log 02.12: 301 warnings): the same network warning is written once
 			// in 30 minutes; the next one says how many like it were left out.
@@ -219,13 +220,60 @@ final class Log {
 				|| l.contains("Unable to resolve host") || l.contains("nu au venit");
 	}
 
+	/**
+	 * v2.289 (Viorel 12.12): after an update the errors and warnings already looked into do not count any
+	 * more. At the first start of a new version the line is drawn at the last time the diary was shared
+	 * or saved (LOG_SEEN; never: now). What is older goes to ANALIZATE and is not counted; what the
+	 * new version wrote, and what was written after the last share, stays and counts.
+	 */
+	static final String ANALYZED = "===== ANALIZATE (înainte de actualizare, nenumărate) =====";
+	private static boolean versionChecked;
+
+	private static void newVersion(Context c) {
+		if (versionChecked) return;
+		versionChecked = true;
+		try {
+			android.content.SharedPreferences p = Fetcher.prefs(c);
+			String ver = MainActivity.VERSION;
+			if (ver.equals(p.getString("logVer", ""))) return;
+			long seen = p.getLong("logSeen", 0), t = seen > 0 ? seen : System.currentTimeMillis();
+			p.edit().putString("logVer", ver).putLong("logBase", t).apply();
+		} catch (Throwable e) {
+			// the diary must never stop the app
+		}
+	}
+
+	/** The diary was shared or saved: what is in it now has been looked into. */
+	static void markSeen(Context c) {
+		try {
+			Fetcher.prefs(c).edit().putLong("logSeen", System.currentTimeMillis()).apply();
+		} catch (Throwable e) {
+			// nothing
+		}
+	}
+
+	/** The moment of the last update's line, as "yyyy-MM-dd HH:mm:ss.SSS" (empty: none). */
+	private static String base(Context c) {
+		long t = Fetcher.prefs(c).getLong("logBase", 0);
+		return t > 0 ? new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.US).format(new Date(t)) : "";
+	}
+
+	/** An error or a warning written before BASE (the day, "yyyy-MM-dd", and the line's "HH:mm:ss.SSS L ..." or a full stamp). */
+	private static boolean before(String base, String day, String l) {
+		if (base.length() == 0) return false;
+		char v = level(l);
+		if (v != 'E' && v != 'W') return false;
+		String stamp = l.length() > 25 && l.charAt(4) == '-' ? l.substring(0, 23) : day + " " + l.substring(0, 12);
+		return stamp.compareTo(base) < 0;
+	}
+
 	/** {lines, errors, warnings} of an export: errors = the real ones not yet fixed; the fixed ones are not counted. */
 	static int[] tally(String text) {
 		int[] n = new int[3];
 		boolean fixed = false;
 		for (String l : text.split("\n")) {
 			if (l.startsWith("=====")) {
-				fixed = l.equals(RESOLVED);
+				fixed = l.equals(RESOLVED) || l.equals(ANALYZED);
 				continue;
 			}
 			char v = level(l);
@@ -241,13 +289,15 @@ final class Log {
 	/** The whole diary in one text: the header, the errors section (10 days), the 5 days, then the fixed errors. */
 	static synchronized String export(Context c) {
 		init(c);
-		StringBuilder b = new StringBuilder(header(c)), fixed = new StringBuilder();
+		StringBuilder b = new StringBuilder(header(c)), fixed = new StringBuilder(), done = new StringBuilder();
+		String base = base(c);
 		File d = dir(c);
 		StringBuilder old = new StringBuilder();
 		for (String l : read(new File(d, "erori.txt")).split("\n")) {
 			if (l.length() == 0) continue;
 			String f = fixedIn(l, null);
 			if (f != null) fixed.append(l).append("  → rezolvată în v").append(f).append('\n');
+			else if (before(base, "", l)) done.append(l).append('\n');
 			else old.append(l).append('\n');
 		}
 		b.append("\n===== ERORI (zilele mai vechi, păstrate 10 zile) =====\n").append(old.length() > 0 ? old : "(niciuna)\n");
@@ -266,9 +316,11 @@ final class Log {
 				if (m.find()) ver = m.group(1);
 				String f = level(l) == 'E' ? fixedIn(l, ver) : null;
 				if (f != null) fixed.append(day).append(' ').append(l).append("  → rezolvată în v").append(f).append('\n');
+				else if (before(base, day, l)) done.append(day).append(' ').append(l).append('\n');
 				else b.append(l).append('\n');
 			}
 		}
+		if (done.length() > 0) b.append('\n').append(ANALYZED).append('\n').append(done);
 		if (fixed.length() > 0) b.append('\n').append(RESOLVED).append('\n').append(fixed);
 		return b.toString();
 	}
@@ -279,6 +331,7 @@ final class Log {
 		dir.mkdirs();
 		for (File o : dir.listFiles()) o.delete();
 		File f = new File(dir, exportName());
+		markSeen(c);
 		try {
 			FileOutputStream out = new FileOutputStream(f);
 			out.write(export(c).getBytes("UTF-8"));

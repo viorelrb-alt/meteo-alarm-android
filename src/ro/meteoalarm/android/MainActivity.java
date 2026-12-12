@@ -1453,6 +1453,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (code == REQ_SAVE_LOG) {
 			if (res == RESULT_OK && data != null && data.getData() != null) try {
 				java.io.OutputStream out = getContentResolver().openOutputStream(data.getData());
+				Log.markSeen(this);
 				out.write(Log.export(this).getBytes("UTF-8"));
 				out.close();
 				Log.i(this, "JURNAL", "salvat pe telefon");
@@ -5066,7 +5067,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("camera"), Tr.t("Camera band", "Banda camerei"), Tr.t("In portrait, on phones with the camera in the screen (Android 9+), the clock, the connection and the date sit next to the camera; the town gets the whole row.",
 				"În portret, pe telefoanele cu camera în ecran (Android 9+), ceasul, conexiunea și data stau lângă cameră; localitatea are tot rândul.")
 				+ " " + Tr.t("The same band shows over Parcels and the earthquake screen; the Export, Import and Log windows leave the main screen's band in sight.",
-						"Aceeași bandă apare și peste Parcele și ecranul cutremurului; ferestrele Export, Import și Jurnal lasă banda ecranului principal la vedere."));
+						"Aceeași bandă apare și peste Parcele și ecranul cutremurului; ferestrele Export, Import și Jurnal lasă banda ecranului principal la vedere.")
+				+ " " + Tr.t("On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.",
+						"Pe un telefon ținut vertical, fiecare pagină are aceeași linie de sus (ziua, conexiunea, ceasul): și Parcele, Statistici, Localități și Jurnal."));
 		help.entry(mini("textsize"), Tr.t("Text size", "Mărimea textului"), Tr.t("The Aa button on the pages shows the text-size bar.", "Butonul Aa de pe pagini arată bara de mărime a textului."));
 		help.entry(mini("sleep"), Tr.t("Screen off", "Ecran stins"), Tr.t("With the phone's screen off, the app's windows close after 3 seconds and the app after 10.", "Cu ecranul telefonului stins, ferestrele aplicației se închid după 3 secunde, iar aplicația după 10."));
 		help.section(Tr.t("Towns", "Localități"));
@@ -5277,6 +5280,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Ce a făcut aplicația, cu ora: mărimea, liniile și erorile. Vezi jurnalul deschide liniile (Toate, Erori, Azi, Ieri; atingerea lungă copiază o linie); Trimite și Salvează sunt jos.") + " "
 				+ Tr.t("Errors counts only the real errors not yet fixed; the fixed ones go to their own section at the end of the log, and the network's problems are warnings.",
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
+				+ Tr.t("After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.",
+						"După o actualizare, erorile și avertizările deja analizate (mai vechi decât actualizarea sau decât ultima Trimitere ori Salvare) trec într-o zonă separată și nu se numără.") + " "
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));
 		help.entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.",
 				"O secțiune odată: un buton de sus o deschide și rămâne colorat. Căutare: scrii 2 litere sau mai multe; se deschide secțiunea cu textul, textul e marcat în mijlocul ecranului, iar › trece la următorul."));

@@ -1,15 +1,17 @@
-Leagan reatha: v.2.288 · 12.12.2026
+Leagan reatha: v.2.289 · 12.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@quake Creathanna talún|Taispeántar an liosta sábháilte láithreach; má theipeann ar an bhfreastalaí, fanann an liosta maith deireanach.
-»@info Cad atá nua|Achoimre ghearr ar an leagan agus, ar iarratas, na sonraí go léir.
+»@log Logchomhad|Tar éis nuashonraithe, ní chuirtear na hearráidí a ndearnadh scrúdú orthu cheana san áireamh a thuilleadh.
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.288
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.288:
+»? Féach ar gach sonra|Sonraí · v.2.289
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.289:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
 »»@gear Socruithe|Roghchlár níos simplí.
 »»@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil.
 »»@layers Príomhscáileán|Ní chlúdaíonn cnaipí an fhóin é a thuilleadh.
+»»@log Logchomhad|Tar éis nuashonraithe, ní chuirtear na hearráidí a ndearnadh scrúdú orthu cheana san áireamh a thuilleadh.
+»»@quake Creathanna talún|Taispeántar an liosta sábháilte láithreach; má theipeann ar an bhfreastalaí, fanann an liosta maith deireanach.
+»»@info Cad atá nua|Achoimre ghearr ar an leagan agus, ar iarratas, na sonraí go léir.
 @parcel CEAPACHA
 - Leathanach na bPáirceanna mar Bailte: +, léarscáil, bosca bruscair, bogadh agus ⇄ Easpórtáil / Iompórtáil.
 - Leathanach na páirce: an barr reatha in aghaidh na fophháirce, Uisciú, Tomhas, Cóireáil, Nóta agus an stair ar fad.

@@ -2203,3 +2203,6 @@ The EMSC server does not answer now. Not your phone: try again in a few minutes.
 Warnings unavailable for now: the MeteoAlarm server does not answer.	Avvisi temporaneamente non disponibili: il server MeteoAlarm non risponde.
 warnings unavailable	avvisi non disponibili
 The page shows the saved lists at once; if the server does not answer, the last good list stays.	La pagina mostra subito gli elenchi salvati; se il server non risponde, resta l’ultimo elenco valido.
+After an update, the errors already looked into are no longer counted.	Dopo un aggiornamento, gli errori già esaminati non vengono più contati.
+On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Su un telefono tenuto in verticale, ogni pagina ha la stessa riga in alto (giorno, connessione, ora): anche Parcelle, Statistiche, Località e Registro.
+After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Dopo un aggiornamento, gli errori e gli avvisi già esaminati (precedenti all'aggiornamento o all'ultimo Invia o Salva) passano in una sezione a parte e non vengono contati.

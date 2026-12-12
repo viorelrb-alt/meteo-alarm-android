@@ -1,15 +1,17 @@
-Trenutačna verzija: v.2.288 · 12.12.2026
+Trenutačna verzija: v.2.289 · 12.12.2026
 » Ukratko, što donosi ova verzija:
-»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
-»@info Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
+»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.288
-»» Ukratko, što donose verzije 2.280 – 2.288:
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.289
+»» Ukratko, što donose verzije 2.280 – 2.289:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
 »»@gear Postavke|Jednostavniji izbornik.
 »»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju.
 »»@layers Glavni zaslon|Tipke telefona ga više ne prekrivaju.
+»»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje.
+»»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
+»»@info Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
 @parcel PARCELE
 - Stranica Parcele kao Mjesta: +, karta, koš, pomicanje i ⇄ Izvoz / Uvoz.
 - Stranica parcele: trenutačna kultura po podparcelama, Navodnjavanje, Mjerenje, Tretman, Bilješka i cijela povijest.

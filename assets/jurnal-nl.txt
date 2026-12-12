@@ -1,15 +1,17 @@
-Huidige versie: v.2.288 · 12.12.2026
+Huidige versie: v.2.289 · 12.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@quake Aardbevingen|De opgeslagen lijst verschijnt meteen; bij een serverfout blijft de laatste goede lijst staan.
-»@info Wat is er nieuw|Een korte samenvatting van de versie en, op verzoek, alle details.
+»@log Logboek|Na een update worden al bekeken fouten niet meer geteld.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.288
-»» Kort gezegd, wat versies 2.280 – 2.288 brengen:
+»? Bekijk alle details|Details · v.2.289
+»» Kort gezegd, wat versies 2.280 – 2.289 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
 »»@gear Instellingen|Een eenvoudiger menu.
 »»@update Updates|Download in de browser; zijn Openen start de installatie.
 »»@layers Hoofdscherm|De knoppen van de telefoon bedekken het niet meer.
+»»@log Logboek|Na een update worden al bekeken fouten niet meer geteld.
+»»@quake Aardbevingen|De opgeslagen lijst verschijnt meteen; bij een serverfout blijft de laatste goede lijst staan.
+»»@info Wat is er nieuw|Een korte samenvatting van de versie en, op verzoek, alle details.
 @parcel PERCELEN
 - De pagina Percelen zoals Plaatsen: +, kaart, prullenbak, verplaatsen en ⇄ Export / Import.
 - De perceelpagina: huidig gewas per deelperceel, Beregening, Meting, Behandeling, Notitie en de hele geschiedenis.

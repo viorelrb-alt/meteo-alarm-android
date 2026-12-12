@@ -1,15 +1,17 @@
-Versione attuale: v.2.288 · 12.12.2026
+Versione attuale: v.2.289 · 12.12.2026
 » In breve, cosa porta questa versione:
-»@quake Terremoti|L’elenco salvato appare subito; se il server non risponde, resta l’ultimo elenco valido.
-»@info Novità|Un breve riassunto della versione e, a richiesta, tutti i dettagli.
+»@log Registro|Dopo un aggiornamento, gli errori già esaminati non vengono più contati.
 =- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.288
-»» In breve, cosa portano le versioni 2.280 – 2.288:
+»? Vedi tutti i dettagli|Dettagli · v.2.289
+»» In breve, cosa portano le versioni 2.280 – 2.289:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto.
 »»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
 »»@gear Impostazioni|Un menu più semplice.
 »»@update Aggiornamenti|Download nel browser; il suo Apri avvia l’installazione.
 »»@layers Schermata principale|I tasti del telefono non la coprono più.
+»»@log Registro|Dopo un aggiornamento, gli errori già esaminati non vengono più contati.
+»»@quake Terremoti|L’elenco salvato appare subito; se il server non risponde, resta l’ultimo elenco valido.
+»»@info Novità|Un breve riassunto della versione e, a richiesta, tutti i dettagli.
 @parcel PARTICELLE
 - La pagina Appezzamenti come Località: +, mappa, cestino, sposta e ⇄ Esporta / Importa.
 - La pagina della parcella: coltura attuale per sottoparcella, Irrigazione, Misurazione, Trattamento, Nota e tutta la cronologia.

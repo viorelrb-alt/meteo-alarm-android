@@ -1,15 +1,17 @@
-Version actuelle : v.2.288 · 12.12.2026
+Version actuelle : v.2.289 · 12.12.2026
 » En bref, ce qu’apporte cette version :
-»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
-»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
+»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.288
-»» En bref, ce qu’apportent les versions 2.280 – 2.288 :
+»? Voir tous les détails|Détails · v.2.289
+»» En bref, ce qu’apportent les versions 2.280 – 2.289 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »»@gear Paramètres|Un menu plus simple.
 »»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation.
 »»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
+»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées.
+»»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
+»»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
 @parcel PARCELLES
 - La page Parcelles comme Localités : +, carte, corbeille, déplacer et ⇄ Export / Import.
 - La page de la parcelle : culture actuelle par sous-parcelle, Irrigation, Mesure, Traitement, Note et tout l'historique.

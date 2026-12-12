@@ -80,6 +80,82 @@ final class TopBand extends View {
 		return height(ctx, root);
 	}
 
+	/** v2.289: the phone (not a tablet) held upright: where every page shows the same top zone. */
+	static boolean phonePortrait(Context ctx) {
+		android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
+		return m.heightPixels > m.widthPixels && !TextSize.tablet(ctx);
+	}
+
+	/**
+	 * v2.289 (Viorel 12.12): THE top zone of a page (the day, the network and the clock on the same line,
+	 * the same on every screen). Put CONTENT in the returned view instead of in the window: in portrait
+	 * on a phone (Android 11+) the phone's status bar is hidden, the band is drawn over the page and
+	 * the content starts under it; otherwise the page is as before (the status bar). The content's own
+	 * padding is kept; the bars' and the keyboard's room is added here.
+	 */
+	static View zone(final android.app.Activity a, final View content, final boolean dark, boolean clk12) {
+		if (android.os.Build.VERSION.SDK_INT < 30) return content;
+		final android.widget.FrameLayout outer = new android.widget.FrameLayout(a), box = new android.widget.FrameLayout(a);
+		box.addView(content, new android.widget.FrameLayout.LayoutParams(-1, -1));
+		outer.addView(box, new android.widget.FrameLayout.LayoutParams(-1, -1));
+		Typeface fr = Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Regular.ttf"), fbd = Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Bold.ttf");
+		final TopBand band = new TopBand(a, null, new Texts(ro.meteoalarm.android.core.Tr.lang()), clk12, dark, fr, fbd, 0, 0, true);
+		band.setVisibility(View.GONE);
+		outer.addView(band, new android.widget.FrameLayout.LayoutParams(-1, height(a, null), android.view.Gravity.TOP));
+		final int[] state = { -1 };
+		outer.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+			public android.view.WindowInsets onApplyWindowInsets(final View v, android.view.WindowInsets in) {
+				boolean on = phonePortrait(a);
+				android.view.Window w = a.getWindow();
+				android.view.WindowInsetsController wc = w.getInsetsController();
+				if (state[0] != (on ? 1 : 0)) {
+					state[0] = on ? 1 : 0;
+					if (android.os.Build.VERSION.SDK_INT >= 28) {
+						android.view.WindowManager.LayoutParams lp = w.getAttributes();
+						lp.layoutInDisplayCutoutMode = on ? (android.os.Build.VERSION.SDK_INT >= 30 ? 3 : 1) : 0;
+						w.setAttributes(lp);
+					}
+					w.setDecorFitsSystemWindows(!on);
+					if (wc != null) {
+						if (on) {
+							wc.setSystemBarsBehavior(android.view.WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+							wc.hide(android.view.WindowInsets.Type.statusBars());
+						} else wc.show(android.view.WindowInsets.Type.statusBars());
+						int mk = android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS | android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+						wc.setSystemBarsAppearance(dark ? 0 : mk, mk);
+					}
+					v.post(new Runnable() {
+						public void run() {
+							v.requestApplyInsets();
+						}
+					});
+				}
+				android.graphics.Insets nav = in.getInsets(android.view.WindowInsets.Type.navigationBars()), ime = in.getInsets(android.view.WindowInsets.Type.ime()),
+						cut = in.getInsets(android.view.WindowInsets.Type.displayCutout());
+				if (on) {
+					int h = height(a, v);
+					band.getLayoutParams().height = h;
+					band.setVisibility(View.VISIBLE);
+					band.setPadding(Math.max(nav.left, cut.left), 0, Math.max(nav.right, cut.right), 0);
+					box.setPadding(Math.max(nav.left, cut.left), h, Math.max(nav.right, cut.right), Math.max(nav.bottom, ime.bottom));
+				} else {
+					band.setVisibility(View.GONE);
+					if (android.os.Build.VERSION.SDK_INT >= 35) {
+						android.graphics.Insets s = in.getInsets(android.view.WindowInsets.Type.systemBars() | android.view.WindowInsets.Type.displayCutout());
+						box.setPadding(s.left, s.top, s.right, Math.max(s.bottom, ime.bottom));
+					} else box.setPadding(0, 0, 0, 0);
+				}
+				return in;
+			}
+		});
+		outer.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				if (state[0] != -1 && state[0] != (phonePortrait(a) ? 1 : 0)) v.requestApplyInsets();
+			}
+		});
+		return outer;
+	}
+
 	private void readNet() {
 		try {
 			net = NetJob.kind(getContext());
