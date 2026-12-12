@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Pystyasennossa olevassa puhelimessa jokaisella sivulla on sama ylärivi (päivä, yhteys, kello): myös Lohkot, Tilastot, Paikat ja Loki.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Päivityksen jälkeen jo tarkastetut virheet ja varoitukset (päivitystä tai viimeistä Lähetystä tai Tallennusta vanhemmat) siirtyvät omaan osioonsa eikä niitä lasketa.
+The servers are not answering, trying again in 3 minutes	Palvelimet eivät vastaa, yritetään uudelleen 3 minuutin kuluttua
+Warnings valid as of	Varoitukset voimassa klo
+Everything the app did in the last 14 days; errors stay longer.	Kaikki, mitä sovellus on tehnyt viimeisten 14 päivän aikana; virheet säilyvät pidempään.
+last 14 days, for troubleshooting	viimeiset 14 päivää, vianetsintään
+It keeps the last 14 days; errors stay longer.	Se säilyttää viimeiset 14 päivää; virheet säilyvät pidempään.
+The window shows the latest part; Share and Save give the whole log.	Ikkuna näyttää viimeisen osan; Jaa ja Tallenna antavat koko lokin.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-rivit vertaavat MeteoAlarmin uutta palvelua käytössä olevaan; näyttö ei käytä sitä vielä.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
+In landscape the parcels are in two columns.	Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Kaikki, mitä sovellus tekee, kellonajan kanssa: sään, varoitusten ja maanjäristysten lataukset, ilmoitukset, napautukset ja eleet, anturit, widgetit ja virheet syineen.

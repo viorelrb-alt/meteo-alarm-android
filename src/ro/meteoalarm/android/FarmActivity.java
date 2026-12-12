@@ -1084,6 +1084,7 @@ public final class FarmActivity extends Activity {
 		super.onConfigurationChanged(c);
 		// The list and the edit list change their layout with the phone's position (v2.80).
 		if (screen.equals("list")) showList();
+		else if (screen.equals("plist") && plist != null) plist.show(); // v2.290: the Parcels page changes its columns
 		else if (screen.equals("edit")) showEditList();
 		// v3.11: the square boxes and the tables take the new width.
 		else if (screen.equals("parcel")) showParcel(curId);

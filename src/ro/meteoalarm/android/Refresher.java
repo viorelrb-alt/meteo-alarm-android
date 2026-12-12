@@ -28,6 +28,8 @@ public final class Refresher extends BroadcastReceiver {
 	/** v2.030 (Viorel): the light earthquake check, every 10 minutes, also at night with the screen off. */
 	private static final String QUAKE = "ro.meteoalarm.android.QUAKE";
 	static final long QUAKE_MS = 10 * 60000L;
+	/** v2.290 (Viorel 12.12): the warnings again 3 minutes after MeteoAlarm did not answer (at most 10 tries in a row). */
+	private static final String WARN = "ro.meteoalarm.android.WARN";
 
 	@Override
 	public void onReceive(final Context ctx, Intent intent) {
@@ -54,6 +56,21 @@ public final class Refresher extends BroadcastReceiver {
 					} finally {
 						scheduleQuake(app);
 						qd.finish();
+					}
+				}
+			}).start();
+			return;
+		}
+		if (WARN.equals(act)) {
+			final PendingResult wd = goAsync();
+			new Thread(new Runnable() {
+				public void run() {
+					try {
+						warnAgain(app);
+					} catch (Exception e) {
+						Log.e(app, "FUNDAL", "reîncercarea avertizărilor", e);
+					} finally {
+						wd.finish();
 					}
 				}
 			}).start();
@@ -164,6 +181,10 @@ public final class Refresher extends BroadcastReceiver {
 				Log.i(ctx, "FUNDAL", why + " · " + state + " · descarc pentru " + c.name);
 				Fetcher.Result r = Fetcher.download(ctx, c);
 				Fetcher.save(ctx, c, r);
+				if (r.forecast != null && !c.us() && r.warn == null) {
+					p.edit().putInt("warnTries", 0).apply();
+					scheduleWarn(ctx);
+				}
 				// Failed: the next try after the usual time, not in a minute (a lost network is
 				// caught by NetJob).
 				p.edit().putLong("bgTried", r.error != null ? System.currentTimeMillis() : 0).apply();
@@ -209,6 +230,36 @@ public final class Refresher extends BroadcastReceiver {
 		boolean[] st = state(ctx);
 		Log.i(ctx, "FUNDAL", "cutremure · verificare ușoară · " + (st[0] ? "ecran aprins" : "ecran stins") + (st[2] ? ", noapte" : ", zi"));
 		Fetcher.quakesOnly(ctx, c);
+	}
+
+	private static void warnAgain(Context ctx) {
+		SharedPreferences p = Fetcher.prefs(ctx);
+		if (MainActivity.onScreen || !NetJob.online(ctx)) return;
+		Cities.City c = Cities.City.fromKey(p.getString("city", ""));
+		if (c == null) c = Cities.City.fromKey(p.getString("cacheCity", ""));
+		if (c == null || c.us()) return;
+		int tries = p.getInt("warnTries", 0) + 1;
+		Log.i(ctx, "FUNDAL", "avertizări MeteoAlarm · reîncercare " + tries + " (la 3 minute)");
+		if (Fetcher.warnsOnly(ctx, c, 0)) {
+			p.edit().putInt("warnTries", 0).apply();
+			Widget.show(ctx);
+		} else if (tries < 10) {
+			p.edit().putInt("warnTries", tries).apply();
+			scheduleWarn(ctx);
+		} else p.edit().putInt("warnTries", 0).apply();
+	}
+
+	/** v2.290: the next try of the warnings in 3 minutes. */
+	static void scheduleWarn(Context ctx) {
+		AlarmManager am = (AlarmManager) ctx.getSystemService(Context.ALARM_SERVICE);
+		if (am == null) return;
+		Intent i = new Intent(ctx, Refresher.class).setAction(WARN);
+		PendingIntent pi = PendingIntent.getBroadcast(ctx, 9, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+		try {
+			am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, System.currentTimeMillis() + Fetcher.WARN_RETRY_MS, pi);
+		} catch (Exception e) {
+			Log.e(ctx, "FUNDAL", "alarma pentru avertizări nu a putut fi pusă", e);
+		}
 	}
 
 	/** v2.030: the next light earthquake check in 10 minutes (none while their notices are off). */

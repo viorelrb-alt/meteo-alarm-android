@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Po aktualizaci se již prověřené chyby nepočítají.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Na telefonu drženém na výšku má každá stránka stejný horní řádek (den, připojení, hodiny): také Parcely, Statistiky, Města a Deník.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po aktualizaci se již prověřené chyby a varování (starší než aktualizace nebo než poslední Odeslání či Uložení) přesunou do vlastní části a nepočítají se.
+The servers are not answering, trying again in 3 minutes	Servery neodpovídají, zkusíme to znovu za 3 minuty
+Warnings valid as of	Výstrahy platné k
+Everything the app did in the last 14 days; errors stay longer.	Vše, co aplikace dělala za posledních 14 dní; chyby se uchovávají déle.
+last 14 days, for troubleshooting	posledních 14 dní, pro hledání potíží
+It keeps the last 14 days; errors stay longer.	Uchovává posledních 14 dní; chyby zůstávají déle.
+The window shows the latest part; Share and Save give the whole log.	Okno ukazuje poslední část; Sdílet a Uložit dají celý deník.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Řádky TEST porovnávají novou službu MeteoAlarm s tou, která se používá; obrazovka ji zatím nepoužívá.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu.
+In landscape the parcels are in two columns.	Na šířku jsou parcely ve dvou sloupcích.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Vše, co aplikace dělá, s časem: stahování počasí, výstrah a zemětřesení, oznámení, klepnutí a gesta, senzory, widgety a chyby s jejich důvodem.

@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Telefonā, kas turēts vertikāli, katrai lapai ir viena un tā pati augšējā rinda (diena, savienojums, pulkstenis): arī Parcelēm, Statistikai, Vietām un Žurnālam.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Pēc atjaunināšanas jau pārbaudītās kļūdas un brīdinājumi (vecāki par atjauninājumu vai pēdējo Sūtīšanu vai Saglabāšanu) pāriet atsevišķā sadaļā un netiek skaitīti.
+The servers are not answering, trying again in 3 minutes	Serveri neatbild, mēģināsim vēlreiz pēc 3 minūtēm
+Warnings valid as of	Brīdinājumi derīgi no
+Everything the app did in the last 14 days; errors stay longer.	Viss, ko lietotne darījusi pēdējās 14 dienās; kļūdas paliek ilgāk.
+last 14 days, for troubleshooting	pēdējās 14 dienas, problēmu novēršanai
+It keeps the last 14 days; errors stay longer.	Glabā pēdējās 14 dienas; kļūdas paliek ilgāk.
+The window shows the latest part; Share and Save give the whole log.	Logā redzama pēdējā daļa; Kopīgot un Saglabāt dod visu žurnālu.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST rindas salīdzina jauno MeteoAlarm pakalpojumu ar izmantoto; ekrāns to vēl neizmanto.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
+In landscape the parcels are in two columns.	Ainavas orientācijā parcelas ir divās kolonnās.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Viss, ko dara lietotne, ar laiku: laika apstākļu, brīdinājumu un zemestrīču lejupielādes, paziņojumi, pieskārieni un žesti, sensori, logrīki un kļūdas ar iemeslu.

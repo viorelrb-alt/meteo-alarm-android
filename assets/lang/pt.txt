@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Após uma atualização, os erros já analisados deixam de ser contados.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Num telemóvel na vertical, todas as páginas têm a mesma linha de cima (dia, ligação, relógio): também Parcelas, Estatísticas, Localidades e Registo.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Após uma atualização, os erros e avisos já analisados (anteriores à atualização ou ao último Enviar ou Guardar) passam para uma secção própria e não são contados.
+The servers are not answering, trying again in 3 minutes	Os servidores não respondem, nova tentativa em 3 minutos
+Warnings valid as of	Avisos válidos às
+Everything the app did in the last 14 days; errors stay longer.	Tudo o que a app fez nos últimos 14 dias; os erros ficam mais tempo.
+last 14 days, for troubleshooting	últimos 14 dias, para resolução de problemas
+It keeps the last 14 days; errors stay longer.	Guarda os últimos 14 dias; os erros ficam mais tempo.
+The window shows the latest part; Share and Save give the whole log.	A janela mostra a parte mais recente; Partilhar e Guardar dão o registo completo.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	As linhas TEST comparam o novo serviço do MeteoAlarm com o que está em uso; o ecrã ainda não o usa.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Se o MeteoAlarm não responder, ficam os últimos avisos bons e são pedidos de novo em 3 minutos.
+In landscape the parcels are in two columns.	Na horizontal, as parcelas ficam em duas colunas.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Tudo o que a aplicação faz, com a hora: transferências de meteorologia, avisos e sismos, notificações, toques e gestos, sensores, widgets e erros, com o seu motivo.

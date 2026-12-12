@@ -2140,3 +2140,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	После ажурирања већ прегледане грешке се више не броје.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	На телефону у усправном положају свака страница има исти горњи ред (дан, веза, сат): и Парцеле, Статистика, Места и Записник.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	После ажурирања већ прегледане грешке и упозорења (старији од ажурирања или од последњег Слања или Чувања) прелазе у посебан одељак и не броје се.
+The servers are not answering, trying again in 3 minutes	Serveri ne odgovaraju, ponovni pokušaj za 3 minuta
+Warnings valid as of	Upozorenja važe u
+Everything the app did in the last 14 days; errors stay longer.	Sve što je aplikacija radila u poslednjih 14 dana; greške ostaju duže.
+last 14 days, for troubleshooting	poslednjih 14 dana, za otklanjanje problema
+It keeps the last 14 days; errors stay longer.	Čuva poslednjih 14 dana; greške ostaju duže.
+The window shows the latest part; Share and Save give the whole log.	Prozor prikazuje najnoviji deo; Podeli i Sačuvaj daju ceo dnevnik.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Redovi TEST upoređuju novu uslugu MeteoAlarm sa onom koja se koristi; ekran je još ne koristi.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ako MeteoAlarm ne odgovara, ostaju poslednja dobra upozorenja i traže se ponovo za 3 minuta.
+In landscape the parcels are in two columns.	U horizontalnom prikazu parcele su u dve kolone.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Sve što aplikacija radi, sa vremenom: preuzimanja vremena, upozorenja i zemljotresa, obaveštenja, dodiri i pokreti, senzori, vidžeti i greške sa razlogom.

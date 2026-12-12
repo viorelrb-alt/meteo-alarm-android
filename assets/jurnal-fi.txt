@@ -1,15 +1,18 @@
-Nykyinen versio: v.2.289 · 12.12.2026
+Nykyinen versio: v.2.290 · 12.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@log Loki|Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa.
+»@parcel Lohkot|Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
+»@roll Varoitukset|Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
+»@log Loki|Säilyttää viimeiset 14 päivää; kokeilee MeteoAlarmin uutta palvelua.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.289
-»» Lyhyesti, mitä versiot 2.280 – 2.289 tuovat:
-»»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato.
+»? Näytä kaikki tiedot|Tiedot · v.2.290
+»» Lyhyesti, mitä versiot 2.280 – 2.290 tuovat:
+»»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
 »»@gear Asetukset|Yksinkertaisempi valikko.
 »»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen.
 »»@layers Päänäyttö|Puhelimen painikkeet eivät enää peitä sitä.
-»»@log Loki|Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa.
+»»@log Loki|Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa. Säilyttää viimeiset 14 päivää; kokeilee MeteoAlarmin uutta palvelua.
+»»@roll Varoitukset|Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
 »»@quake Maanjäristykset|Tallennettu luettelo näkyy heti; palvelinvirheen sattuessa viimeinen hyvä luettelo säilyy.
 »»@info Mitä uutta|Lyhyt yhteenveto versiosta ja pyydettäessä kaikki yksityiskohdat.
 @parcel PELTOLOHKOT

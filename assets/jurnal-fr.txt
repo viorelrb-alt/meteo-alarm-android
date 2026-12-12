@@ -1,15 +1,18 @@
-Version actuelle : v.2.289 · 12.12.2026
+Version actuelle : v.2.290 · 12.12.2026
 » En bref, ce qu’apporte cette version :
-»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées.
+»@parcel Parcelles|En paysage, les parcelles sont sur deux colonnes.
+»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes.
+»@log Journal|Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.289
-»» En bref, ce qu’apportent les versions 2.280 – 2.289 :
-»»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte.
+»? Voir tous les détails|Détails · v.2.290
+»» En bref, ce qu’apportent les versions 2.280 – 2.290 :
+»»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »»@gear Paramètres|Un menu plus simple.
 »»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation.
 »»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
-»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées.
+»»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées. Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm.
+»»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes.
 »»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
 »»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
 @parcel PARCELLES

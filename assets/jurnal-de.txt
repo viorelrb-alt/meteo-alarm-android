@@ -1,15 +1,18 @@
-Aktuelle Version: v.2.289 · 12.12.2026
+Aktuelle Version: v.2.290 · 12.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt.
+»@parcel Parzellen|Im Querformat stehen die Parzellen in zwei Spalten.
+»@roll Warnungen|Antwortet MeteoAlarm nicht, bleiben die letzten guten Warnungen und werden in 3 Minuten neu abgefragt.
+»@log Protokoll|Behält die letzten 14 Tage; testet den neuen MeteoAlarm-Dienst.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.289
-»» Kurz gesagt, was die Versionen 2.280 – 2.289 bringen:
-»»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte.
+»? Alle Details ansehen|Details · v.2.290
+»» Kurz gesagt, was die Versionen 2.280 – 2.290 bringen:
+»»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »»@gear Einstellungen|Ein einfacheres Menü.
 »»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation.
 »»@layers Hauptbildschirm|Die Tasten des Telefons verdecken ihn nicht mehr.
-»»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt.
+»»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt. Behält die letzten 14 Tage; testet den neuen MeteoAlarm-Dienst.
+»»@roll Warnungen|Antwortet MeteoAlarm nicht, bleiben die letzten guten Warnungen und werden in 3 Minuten neu abgefragt.
 »»@quake Erdbeben|Die gespeicherte Liste erscheint sofort; bei einem Serverfehler bleibt die letzte gute Liste erhalten.
 »»@info Was ist neu|Eine kurze Zusammenfassung der Version und auf Wunsch alle Details.
 @parcel PARZELLEN

@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Po atnaujinimo jau peržiūrėtos klaidos nebeskaičiuojamos.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Telefone, laikomame stačiai, kiekvienas puslapis turi tą pačią viršutinę eilutę (diena, ryšys, laikrodis): taip pat Sklypai, Statistika, Vietovės ir Žurnalas.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po atnaujinimo jau peržiūrėtos klaidos ir įspėjimai (senesni už atnaujinimą arba paskutinį Siuntimą ar Išsaugojimą) perkeliami į atskirą skyrių ir neskaičiuojami.
+The servers are not answering, trying again in 3 minutes	Serveriai neatsako, bandysime dar kartą po 3 minučių
+Warnings valid as of	Perspėjimai galioja nuo
+Everything the app did in the last 14 days; errors stay longer.	Viskas, ką programa darė per pastarąsias 14 dienų; klaidos išlieka ilgiau.
+last 14 days, for troubleshooting	pastarosios 14 dienų, problemoms šalinti
+It keeps the last 14 days; errors stay longer.	Išsaugo pastarąsias 14 dienų; klaidos išlieka ilgiau.
+The window shows the latest part; Share and Save give the whole log.	Languje rodoma naujausia dalis; Bendrinti ir Įrašyti pateikia visą žurnalą.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST eilutės lygina naują „MeteoAlarm“ paslaugą su naudojama; ekranas jos dar nenaudoja.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių.
+In landscape the parcels are in two columns.	Gulsčiai sklypai rodomi dviem stulpeliais.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Viskas, ką daro programėlė, su laiku: orų, įspėjimų ir žemės drebėjimų atsisiuntimai, pranešimai, palietimai ir gestai, jutikliai, valdikliai ir klaidos su priežastimi.

@@ -165,6 +165,7 @@ final class Fetcher {
 		r.warn = warningsFeed(ctx, c.country);
 		if (r.warn == null) Log.e(ctx, "DATE", "avertizările MeteoAlarm (" + c.country + ") nu au venit" + (feedFail.length() > 0 ? ": " + feedFail : ""));
 		else Log.i(ctx, "DATE", "avertizări MeteoAlarm OK " + r.warn.length() / 1024 + " KB");
+		probeNewApi(ctx, c, r.warn);
 		quakesInto(ctx, c, r);
 		return r;
 	}
@@ -613,6 +614,86 @@ final class Fetcher {
 		return null;
 	}
 
+	/**
+	 * v2.290 (Viorel 12.12): TEST, only for the Log: the new MeteoAlarm API is asked at every update, whether the legacy feed
+	 * answered or not, and the two are compared (code, time, size, how many warnings for the town). Nothing on the screen
+	 * or in the saved files changes. On its own thread, so it never delays the update; every error is only logged.
+	 */
+	static void probeNewApi(final Context ctx, final Cities.City c, final String legacy) {
+		final String slug = countries(ctx).slug(c.country);
+		if (slug == null) return;
+		final String[] names = c.warnNames();
+		Thread t = new Thread(new Runnable() {
+			public void run() {
+				long t0 = System.currentTimeMillis();
+				String url = ro.meteoalarm.android.core.WarnProbe.url(slug);
+				try {
+					java.net.HttpURLConnection h = (java.net.HttpURLConnection) new java.net.URL(url).openConnection();
+					h.setConnectTimeout(15000);
+					h.setReadTimeout(30000);
+					h.setRequestProperty("User-Agent", "MeteoAlarmAndroid/1.92 github.com/viorelrb-alt/meteo-alarm-android");
+					int code = h.getResponseCode();
+					String body = "";
+					try {
+						java.io.InputStream in = code / 100 == 2 ? h.getInputStream() : h.getErrorStream();
+						if (in != null) {
+							java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
+							byte[] buf = new byte[16384];
+							int n;
+							while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+							in.close();
+							body = new String(out.toByteArray(), "UTF-8");
+						}
+					} finally {
+						h.disconnect();
+					}
+					long ms = System.currentTimeMillis() - t0;
+					String head = "API nou MeteoAlarm (test) HTTP " + code + " · " + ms + " ms · " + body.length() / 1024 + " KB";
+					if (code / 100 != 2) {
+						Log.i(ctx, "TEST", head + " · legacy: " + (legacy == null ? "nu a răspuns" : "OK"));
+						return;
+					}
+					long now = System.currentTimeMillis();
+					ro.meteoalarm.android.core.WarnProbe.Result nw = ro.meteoalarm.android.core.WarnProbe.parse(body, names, now);
+					ro.meteoalarm.android.core.WarnProbe.Result old = legacy == null ? null : ro.meteoalarm.android.core.WarnProbe.legacy(legacy, names, now);
+					String cmp = old == null ? "legacy nu a răspuns, fără comparație" : "legacy: " + old.text() + " · " + (nw.same(old) ? "SE POTRIVESC" : "DIFERĂ");
+					Log.i(ctx, "TEST", head + " · nou: " + nw.text() + " · " + cmp);
+				} catch (Throwable e) {
+					Log.i(ctx, "TEST", "API nou MeteoAlarm (test) a eșuat după " + (System.currentTimeMillis() - t0) + " ms: " + reason(e instanceof Exception ? (Exception) e : new Exception(e), false) + " · legacy: " + (legacy == null ? "nu a răspuns" : "OK"));
+				}
+			}
+		});
+		t.setDaemon(true);
+		t.start();
+	}
+
+	/** v2.290 (Viorel 12.12, MeteoAlarm HTTP 500 up to 14 times a day): the warnings are asked again after this long. */
+	static final long WARN_RETRY_MS = 3 * 60000L;
+
+	/** When (ms) the last good warnings came, 0 when never. */
+	static long warnOkAt(Context ctx) {
+		return prefs(ctx).getLong("warnOk", 0);
+	}
+
+	/**
+	 * v2.290: only the warnings (a few KB), again after a failure; the last good ones stay on the phone
+	 * until new ones come. PARCEL: also the file of that parcel (0 none). True when they came (or none are needed).
+	 */
+	static synchronized boolean warnsOnly(Context ctx, Cities.City c, long parcel) {
+		if (c == null || c.us()) return true;
+		String x = warningsFeed(ctx, c.country);
+		if (x == null) {
+			Log.e(ctx, "DATE", "avertizările MeteoAlarm (" + c.country + "): reîncercarea nu a mers" + (feedFail.length() > 0 ? ": " + feedFail : ""));
+			return false;
+		}
+		write(ctx, "warn.xml", x);
+		if (parcel != 0) write(ctx, parcelFile(parcel, "warn.xml"), x);
+		prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", System.currentTimeMillis()).apply();
+		Log.i(ctx, "DATE", "avertizări MeteoAlarm OK la reîncercare " + x.length() / 1024 + " KB");
+		Notifier.check(ctx, c);
+		return true;
+	}
+
 	/** Keeps on the phone the parts of R that came (for town C). */
 	static synchronized void save(Context ctx, Cities.City c, Result r) {
 		long now = System.currentTimeMillis();
@@ -627,7 +708,7 @@ final class Fetcher {
 		if (r.farm != null) saveFarm(ctx, c, r.farm);
 		if (r.warn != null) {
 			write(ctx, "warn.xml", r.warn);
-			prefs(ctx).edit().putString("warnCity", c.key()).apply();
+			prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", now).apply();
 		}
 		saveQuakes(ctx, c, r);
 		// Rain or snow starting, new warnings, earthquakes: notified once (when the user agreed).

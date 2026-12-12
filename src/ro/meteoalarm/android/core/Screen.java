@@ -1565,7 +1565,7 @@ public final class Screen {
 			Calendar cal = Zone.now();
 			cal.setTimeInMillis(fetched);
 			String when = Texts.clock(String.format("%02d:%02d", cal.get(Calendar.HOUR_OF_DAY), cal.get(Calendar.MINUTE)), clk12);
-			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "") + (warnsDown ? " · " + Tr.t("warnings unavailable", "avertizări indisponibile") : "");
+			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "");
 			if (offline) {
 				upd = "! " + T.noData + " " + when + (failReason.length() > 0 ? " · " + failReason : "");
 				bold = true;
@@ -1624,6 +1624,7 @@ public final class Screen {
 				top += boxH + 22;
 			}
 			float bot = pageBody(40, top, cw - 80, nowH);
+			noteLowY = top + nowH - 4; // the notice about the warnings feed: its bottom, in the gap above the feels-like card
 			g = g0;
 			g.unclip();
 			if ((statsOn || quakeOn) && statsY > 0) {
@@ -5635,16 +5636,27 @@ public final class Screen {
 	/** The notice under the line under the town (after a tap on the town's name). */
 	public boolean noteTop;
 
+	/** v2.290 (Viorel 12.12): the notice about the warnings feed goes in the free space under the earthquake button, not over the boxes. */
+	public boolean noteLow;
+	private float noteLowY = -1;
+
 	private void drawNote(float fb) {
+		float ly = noteLowY;
+		noteLowY = -1;
 		if (note.length() == 0) return;
-		float p = fit(true, 30, cw - 160, note), w = g.width(true, p, note) + 56, h = 66, x = (cw - w) / 2, y = fb - h - 18;
+		String[] ln = note.split("\n");
+		float p = 30;
+		for (String l : ln) p = Math.min(p, fit(true, 30, cw - 160, l));
+		float tw = 0;
+		for (String l : ln) tw = Math.max(tw, g.width(true, p, l));
+		float w = tw + 56, h = 66 + (ln.length - 1) * p * 1.25f, x = (cw - w) / 2, y = fb - h - 18;
 		if (noteTop) {
 			x = 40;
 			y = 116;
-		}
+		} else if (noteLow && ly > 0) y = ly - h;
 		g.roundRect(x, y, w, h, 33, edge());
 		g.roundRect(x + 1.5f, y + 1.5f, w - 3, h - 3, 31.5f, mix(glass(), c.page, dark ? 0f : 0.2f));
-		ctext(true, p, y + (h - p * 1.12f) / 2, x + w / 2, note, c.ink);
+		for (int i = 0; i < ln.length; i++) ctext(true, p, y + (66 - p * 1.12f) / 2 + i * p * 1.25f, x + w / 2, ln[i], c.ink);
 	}
 
 	/** v5.00: where the "updated" pill is (a tap refreshes); W 0 when not shown. */
@@ -5671,7 +5683,7 @@ public final class Screen {
 			Calendar cal = Zone.now();
 			cal.setTimeInMillis(fetched);
 			String when = Texts.clock(String.format("%02d:%02d", cal.get(Calendar.HOUR_OF_DAY), cal.get(Calendar.MINUTE)), clk12);
-			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "") + (warnsDown ? " · " + Tr.t("warnings unavailable", "avertizări indisponibile") : "");
+			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "");
 			if (offline) {
 				upd = "! " + T.noData + " " + when;
 				bold = true;
@@ -5833,7 +5845,7 @@ public final class Screen {
 			Calendar cal = Zone.now();
 			cal.setTimeInMillis(fetched);
 			String when = Texts.clock(String.format("%02d:%02d", cal.get(Calendar.HOUR_OF_DAY), cal.get(Calendar.MINUTE)), clk12);
-			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "") + (warnsDown ? " · " + Tr.t("warnings unavailable", "avertizări indisponibile") : "");
+			upd = T.updated + " " + when + (source.length() > 0 && !source.equals("Open-Meteo") ? " · " + source : "");
 			if (offline) {
 				upd = "! " + T.noData + " " + when + (failReason.length() > 0 ? " · " + failReason : "");
 				bold = true;

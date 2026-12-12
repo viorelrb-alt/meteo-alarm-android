@@ -42,7 +42,7 @@ public final class Warnings {
 	}
 
 	/** "2026-10-25T13:00:00+00:00" in epoch ms (0 when empty). */
-	static long epoch(String s) {
+	public static long epoch(String s) {
 		if (s.length() < 19) return 0;
 		Calendar c = Calendar.getInstance(TimeZone.getTimeZone("UTC"));
 		c.clear();

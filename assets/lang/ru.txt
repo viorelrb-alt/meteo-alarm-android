@@ -2140,3 +2140,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	После обновления уже просмотренные ошибки больше не считаются.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	На телефоне в вертикальном положении у каждой страницы одна и та же верхняя строка (день, связь, часы): и у Участков, Статистики, Населённых пунктов и Журнала.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	После обновления уже просмотренные ошибки и предупреждения (старше обновления или последней Отправки или Сохранения) переходят в отдельный раздел и не считаются.
+The servers are not answering, trying again in 3 minutes	Серверы не отвечают, повтор через 3 минуты
+Warnings valid as of	Предупреждения действительны на
+Everything the app did in the last 14 days; errors stay longer.	Всё, что приложение делало за последние 14 дней; ошибки хранятся дольше.
+last 14 days, for troubleshooting	последние 14 дней, для поиска неполадок
+It keeps the last 14 days; errors stay longer.	Хранит последние 14 дней; ошибки хранятся дольше.
+The window shows the latest part; Share and Save give the whole log.	В окне видна последняя часть; «Отправить» и «Сохранить» дают весь журнал.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Строки TEST сравнивают новую службу MeteoAlarm с используемой; экран её пока не использует.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Если MeteoAlarm не отвечает, остаются последние хорошие предупреждения, их запросят снова через 3 минуты.
+In landscape the parcels are in two columns.	В альбомной ориентации участки идут в два столбца.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Всё, что делает приложение, со временем: загрузки погоды, предупреждений и землетрясений, уведомления, касания и жесты, датчики, виджеты и ошибки с их причиной.

@@ -1,15 +1,18 @@
-Jelenlegi verzió: v.2.289 · 12.12.2026
+Jelenlegi verzió: v.2.290 · 12.12.2026
 » Röviden, mit hoz ez a verzió:
-»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább.
+»@parcel Parcellák|Fekvő tájolásban a parcellák két oszlopban vannak.
+»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
+»@log Napló|Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.289
-»» Röviden, mit hoznak a 2.280 – 2.289 verziók:
-»»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás.
+»? Az összes részlet megtekintése|Részletek · v.2.290
+»» Röviden, mit hoznak a 2.280 – 2.290 verziók:
+»»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
-»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább.
+»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását.
+»»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
 »»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
 @parcel PARCELLÁK

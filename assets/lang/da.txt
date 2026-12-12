@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Efter en opdatering tælles fejl, der allerede er gennemgået, ikke mere.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	På en telefon i opretstående stilling har hver side den samme øverste linje (dag, forbindelse, ur): også Parceller, Statistik, Byer og Log.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Efter en opdatering flyttes fejl og advarsler, der allerede er gennemgået (ældre end opdateringen eller den sidste Send eller Gem), til et afsnit for sig og tælles ikke.
+The servers are not answering, trying again in 3 minutes	Serverne svarer ikke, prøver igen om 3 minutter
+Warnings valid as of	Varsler gyldige fra kl.
+Everything the app did in the last 14 days; errors stay longer.	Alt, hvad appen har gjort de seneste 14 dage; fejl gemmes længere.
+last 14 days, for troubleshooting	seneste 14 dage, til fejlfinding
+It keeps the last 14 days; errors stay longer.	Gemmer de seneste 14 dage; fejl gemmes længere.
+The window shows the latest part; Share and Save give the whole log.	Vinduet viser den seneste del; Del og Gem giver hele loggen.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-linjer sammenligner den nye MeteoAlarm-tjeneste med den, der bruges; skærmen bruger den ikke endnu.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter.
+In landscape the parcels are in two columns.	I landskab står parcellerne i to kolonner.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Alt, hvad appen gør, med klokkeslæt: hentning af vejr, varsler og jordskælv, notifikationer, tryk og bevægelser, sensorer, widgets og fejl med deres årsag.

@@ -17,13 +17,13 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * The app's diary on the phone (Viorel 2026-11-02): everything it does, one file a day for 5 days
+ * The app's diary on the phone (Viorel 2026-11-02): everything it does, one file a day for 14 days
  * (files/log/2026-11-02.txt); each day the oldest goes, and its errors move to files/log/erori.txt,
- * kept 10 days. A line: "14:20:03.512 I DATE  forecast OK 41 KB" (I = information, W = warning, E = error).
+ * kept 21 days. A line: "14:20:03.512 I DATE  forecast OK 41 KB" (I = information, W = warning, E = error).
  * Exported as one text file named after the phone, to read on the phone or share.
  */
 final class Log {
-	static final int DAYS = 5, ERROR_DAYS = 10;
+	static final int DAYS = 14, ERROR_DAYS = 21;
 	private static Context app;
 	private static String today = "";
 	private static final SimpleDateFormat DAY = new SimpleDateFormat("yyyy-MM-dd", Locale.US),
@@ -122,7 +122,7 @@ final class Log {
 		}
 	}
 
-	/** Keeps the last 5 days; the errors of an older day go to erori.txt, which keeps 10 days. */
+	/** v2.290 (Viorel 12.12): keeps the last 14 days (about 1 MB); the errors of an older day go to erori.txt, which keeps 21 days. */
 	private static void rotate(Context c, String day) {
 		File d = dir(c);
 		String first = dayBefore(day, DAYS - 1), firstErr = dayBefore(day, ERROR_DAYS - 1);
@@ -286,7 +286,7 @@ final class Log {
 		return n;
 	}
 
-	/** The whole diary in one text: the header, the errors section (10 days), the 5 days, then the fixed errors. */
+	/** The whole diary in one text: the header, the errors section (21 days), the 14 days, then the fixed errors. */
 	static synchronized String export(Context c) {
 		init(c);
 		StringBuilder b = new StringBuilder(header(c)), fixed = new StringBuilder(), done = new StringBuilder();
@@ -300,7 +300,7 @@ final class Log {
 			else if (before(base, "", l)) done.append(l).append('\n');
 			else old.append(l).append('\n');
 		}
-		b.append("\n===== ERORI (zilele mai vechi, păstrate 10 zile) =====\n").append(old.length() > 0 ? old : "(niciuna)\n");
+		b.append("\n===== ERORI (zilele mai vechi, păstrate 21 de zile) =====\n").append(old.length() > 0 ? old : "(niciuna)\n");
 		String[] names = d.list();
 		List<String> days = new ArrayList<String>();
 		if (names != null) for (String n : names) if (n.matches("\\d{4}-\\d{2}-\\d{2}\\.txt")) days.add(n);

@@ -1,15 +1,18 @@
-Nuvarande version: v.2.289 · 12.12.2026
+Nuvarande version: v.2.290 · 12.12.2026
 » Kort sagt, vad den här versionen ger:
-»@log Logg|Efter en uppdatering räknas fel som redan granskats inte längre.
+»@parcel Skiften|I liggande läge ligger skiftena i två kolumner.
+»@roll Varningar|Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter.
+»@log Logg|Sparar de senaste 14 dagarna; testar den nya MeteoAlarm-tjänsten.
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.289
-»» Kort sagt, vad version 2.280 – 2.289 ger:
-»»@parcel Skiften|Grödor per delskifte, registreringar och skörd.
+»? Visa alla detaljer|Detaljer · v.2.290
+»» Kort sagt, vad version 2.280 – 2.290 ger:
+»»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
 »»@gear Inställningar|En enklare meny.
 »»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen.
 »»@layers Huvudskärm|Telefonens knappar täcker den inte längre.
-»»@log Logg|Efter en uppdatering räknas fel som redan granskats inte längre.
+»»@log Logg|Efter en uppdatering räknas fel som redan granskats inte längre. Sparar de senaste 14 dagarna; testar den nya MeteoAlarm-tjänsten.
+»»@roll Varningar|Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter.
 »»@quake Jordbävningar|Den sparade listan visas direkt; vid serverfel finns den senaste goda listan kvar.
 »»@info Nyheter|En kort sammanfattning av versionen och, vid behov, alla detaljer.
 @parcel SKIFTEN

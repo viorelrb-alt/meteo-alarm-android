@@ -1,15 +1,18 @@
-Versiunea curentă: v.2.289 · 12.12.2026
+Versiunea curentă: v.2.290 · 12.12.2026
 » Pe scurt, ce aduce această versiune:
-»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără.
+»@parcel Parcele|În peisaj, parcelele sunt pe două coloane.
+»@roll Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute.
+»@log Jurnal|Păstrează ultimele 14 zile; testează noul serviciu MeteoAlarm.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.289
-»» Pe scurt, ce aduce versiunea 2.280 – 2.289:
-»»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă.
+»? Vezi toate detaliile|Detalii · v.2.290
+»» Pe scurt, ce aduce versiunea 2.280 – 2.290:
+»»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
 »»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”.
 »»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
-»»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără.
+»»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără. Păstrează ultimele 14 zile; testează noul serviciu MeteoAlarm.
+»»@roll Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute.
 »»@quake Cutremure|Lista salvată se vede imediat; la o eroare de server rămâne ultima listă bună.
 »»@info Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.
 @parcel PARCELE

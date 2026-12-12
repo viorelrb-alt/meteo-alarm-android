@@ -2339,6 +2339,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private final Runnable clearNote = new Runnable() {
 		public void run() {
 			s.note = "";
+			s.noteLow = false;
 			view.invalidate();
 		}
 	};
@@ -2351,8 +2352,57 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (r.forecast == null) return;
 		boolean down = r.warn == null && Fetcher.feedFail.length() > 0;
 		s.warnsDown = down;
-		if (down && !warnsNoted && resumed) note(Tr.t("Warnings unavailable for now: the MeteoAlarm server does not answer.", "Avertizări indisponibile temporar: serverul MeteoAlarm nu răspunde."), 4000);
+		if (down && !warnsNoted && resumed) {
+			// v2.290 (Viorel 12.12): the real wording, in the free space under the earthquake button; the last good warnings keep their time.
+			String m = Tr.t("The servers are not answering, trying again in 3 minutes", "Serverele nu răspund, se va reîncerca în 3 minute");
+			long ok = Fetcher.warnOkAt(this);
+			if (ok > 0 && !s.warns.isEmpty()) m += "\n" + Tr.t("Warnings valid as of", "Avertizări valabile la") + " " + hm(ok);
+			note(m, 5000);
+			s.noteLow = true;
+		}
 		warnsNoted = down;
+		if (down) warnRetrySoon();
+		else if (warnTry != null) {
+			handler.removeCallbacks(warnTry);
+			warnTry = null;
+		}
+	}
+
+	private static String hm(long ms) {
+		Calendar c = Calendar.getInstance();
+		c.setTimeInMillis(ms);
+		return String.format(java.util.Locale.US, "%02d:%02d", c.get(Calendar.HOUR_OF_DAY), c.get(Calendar.MINUTE));
+	}
+
+	/** v2.290: the warnings again in 3 minutes, while the app is open and the feed does not answer. */
+	private Runnable warnTry;
+
+	private void warnRetrySoon() {
+		if (warnTry != null) return;
+		final Context ctx = getApplicationContext();
+		final Cities.City c = s.city;
+		final long parcel = pageId > 0 && s.parcel != null ? pageId : 0;
+		warnTry = new Runnable() {
+			public void run() {
+				warnTry = null;
+				new Thread(new Runnable() {
+					public void run() {
+						final boolean ok = Fetcher.warnsOnly(ctx, c, parcel);
+						handler.post(new Runnable() {
+							public void run() {
+								if (ok) {
+									s.warns = parcel != 0 ? Fetcher.parcelWarnings(MainActivity.this, parcel, c) : Fetcher.warnings(MainActivity.this, c);
+									s.warnsDown = false;
+									warnsNoted = false;
+									view.invalidate();
+								} else warnRetrySoon();
+							}
+						});
+					}
+				}).start();
+			}
+		};
+		handler.postDelayed(warnTry, Fetcher.WARN_RETRY_MS);
 	}
 
 	private void note(String msg) {
@@ -2361,6 +2411,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	private void note(String msg, long ms) {
 		s.note = msg;
+		s.noteLow = false;
 		s.noteTop = noteTop;
 		view.invalidate();
 		handler.removeCallbacks(clearNote);
@@ -3220,6 +3271,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	protected void onPause() {
+		if (warnTry != null) {
+			handler.removeCallbacks(warnTry);
+			warnTry = null;
+		}
 		super.onPause();
 		if (s != null && s.wxPlaying) wxStop(true);
 		Log.i(this, "APP", "în fundal" + (isFinishing() ? " (se închide)" : ""));
@@ -5107,7 +5162,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Warnings & Earthquakes", "Avertizări & Cutremure"));
 		help.entry(mini("roll"), Tr.t("Warnings and earthquake", "Avertizări și cutremur"), Tr.t("One row under the town: the earthquake, then the warnings by colour. A tap shows the values (gusts, amounts, temperatures) on top, then the details.",
 				"Un rând sub localitate: cutremurul, apoi avertizările pe culori. Atingerea arată sus valorile (rafale, cantități, temperaturi), apoi detaliile.")
-				+ " " + Tr.t("In landscape each warning box takes half the row.", "În peisaj, fiecare casetă de avertizare ocupă jumătate din rând."));
+				+ " " + Tr.t("In landscape each warning box takes half the row.", "În peisaj, fiecare casetă de avertizare ocupă jumătate din rând.")
+				+ " " + Tr.t("If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.", "Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute."));
 		if (eu) help.entry(mini("info"), Tr.t("Information boxes", "Casete de informare"), Tr.t("Blue INFORMATION boxes after the warnings: frost, freeze (spring and autumn), fog, freezing rain, strong wind in the next 24 hours. Worked out by the app from the forecast; not official. They also come as a notification of their own.",
 				"Casetele albastre INFORMARE, după avertizări: brumă, îngheț (primăvara și toamna), ceață, polei, vânt tare în următoarele 24 de ore. Calculate de aplicație din prognoză; nu sunt oficiale. Vin și ca notificare separată."));
 		help.entry(mini("quakebox"), Tr.t("Earthquake box", "Caseta Cutremur"), (us && !eu ? Tr.t("One box for each earthquake of the last 24 hours within 300 miles (USGS), the newest first.", "Câte o casetă pentru fiecare cutremur din ultimele 24 de ore, pe o rază de 300 de mile (USGS), cel mai nou primul.")
@@ -5159,7 +5215,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Pentru o localitate din SUA în plus: NWS (prognoza oficială), SECETĂ (US Drought Monitor), INCENDIU și GRINDINĂ (rapoarte pe 50 km)."));
 		// v2.280 (Viorel 01.12): the Parcels page, the parcel's crops, the split and the records.
 		help.steps(mini("parcel"), Tr.t("Parcels page", "Pagina Parcele"), Tr.t("⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.",
-				"⚙︎ › Parcele deschide lista parcelelor, ca la Localități. Fiecare casetă: nume, suprafață, subparcele, culorile culturilor, temperatura, verdictul de stropit și avertizarea."),
+				"⚙︎ › Parcele deschide lista parcelelor, ca la Localități. Fiecare casetă: nume, suprafață, subparcele, culorile culturilor, temperatura, verdictul de stropit și avertizarea.") + " " + Tr.t("In landscape the parcels are in two columns.", "În peisaj, parcelele sunt pe două coloane."),
 				new android.graphics.Bitmap[] { glyph("plus"), mini("map"), glyph("bin"), mini("pages"), mini("transfer"), mini("tap") },
 				new String[] {
 						Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."),
@@ -5282,6 +5338,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
 				+ Tr.t("After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.",
 						"După o actualizare, erorile și avertizările deja analizate (mai vechi decât actualizarea sau decât ultima Trimitere ori Salvare) trec într-o zonă separată și nu se numără.") + " "
+				+ Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult.") + " "
+				+ Tr.t("The window shows the latest part; Share and Save give the whole log.", "Fereastra arată ultima parte; Trimite și Salvează dau tot jurnalul.") + " "
+				+ Tr.t("TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.", "Rândurile TEST compară noul serviciu MeteoAlarm cu cel folosit; ecranul nu-l folosește încă.") + " "
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));
 		help.entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.",
 				"O secțiune odată: un buton de sus o deschide și rămâne colorat. Căutare: scrii 2 litere sau mai multe; se deschide secțiunea cu textul, textul e marcat în mijlocul ecranului, iar › trece la următorul."));

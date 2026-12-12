@@ -38,6 +38,12 @@ public final class Countries {
 		return n == null || n.length() == 0 || n.equalsIgnoreCase(cc) ? name(cc, true) : n;
 	}
 
+	/** The country's name in the new API's URLs ("romania"), the first legacy feed's end; null when none. */
+	public String slug(String cc) {
+		String[] p = byCode.get(cc);
+		return p == null || p[3].trim().length() == 0 ? null : p[3].split(",")[0].trim();
+	}
+
 	/** The feed URLs to try for CC, in order (none outside MeteoAlarm). */
 	public List<String> feeds(String cc) {
 		List<String> l = new ArrayList<String>();

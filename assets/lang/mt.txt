@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Wara aġġornament, l-iżbalji li diġà ġew eżaminati ma jibqgħux jingħaddu.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Fuq telefon miżmum wieqaf, kull paġna għandha l-istess linja ta’ fuq (jum, konnessjoni, arloġġ): anki Appezzamenti, Statistika, Lokalitajiet u Log.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Wara aġġornament, l-iżbalji u t-twissijiet li diġà ġew eżaminati (eqdem mill-aġġornament jew mill-aħħar Ibgħat jew Issejvja) imorru f’sezzjoni għalihom u ma jingħaddux.
+The servers are not answering, trying again in 3 minutes	Is-servers mhumiex qed jirrispondu, ser nerġgħu nipprovaw wara 3 minuti
+Warnings valid as of	Twissijiet validi sa
+Everything the app did in the last 14 days; errors stay longer.	Dak kollu li għamlet l-app fl-aħħar 14-il jum; l-iżbalji jibqgħu aktar.
+last 14 days, for troubleshooting	l-aħħar 14-il jum, għat-tiswija tal-problemi
+It keeps the last 14 days; errors stay longer.	Iżżomm l-aħħar 14-il jum; l-iżbalji jibqgħu aktar.
+The window shows the latest part; Share and Save give the whole log.	It-tieqa turi l-aħħar parti; Aqsam u Ħrex jagħtu r-reġistru sħiħ.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Linji TEST jqabblu s-servizz il-ġdid ta' MeteoAlarm ma' dak użat; l-iskrin għadu ma jużahx.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti.
+In landscape the parcels are in two columns.	B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Kull ma tagħmel l-app, bil-ħin: it-tniżżil tat-temp, tat-twissijiet u tat-terremoti, in-notifiki, il-messiet u l-ġesti, is-sensuri, il-widgets u l-iżbalji, bir-raġuni tagħhom.
