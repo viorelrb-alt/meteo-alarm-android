@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Auf einem hochgehaltenen Telefon hat jede Seite dieselbe obere Zeile (Tag, Verbindung, Uhr): auch Parzellen, Statistik, Orte und Protokoll.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Nach einem Update kommen bereits geprüfte Fehler und Warnungen (älter als das Update oder als das letzte Senden oder Speichern) in einen eigenen Abschnitt und werden nicht gezählt.
+The servers are not answering, trying again in 3 minutes	Die Server antworten nicht, neuer Versuch in 3 Minuten
+Warnings valid as of	Warnungen gültig um
+Everything the app did in the last 14 days; errors stay longer.	Alles, was die App in den letzten 14 Tagen getan hat; Fehler bleiben länger.
+last 14 days, for troubleshooting	letzte 14 Tage, zur Fehlersuche
+It keeps the last 14 days; errors stay longer.	Sie behält die letzten 14 Tage; Fehler bleiben länger.
+The window shows the latest part; Share and Save give the whole log.	Das Fenster zeigt den letzten Teil; Senden und Speichern liefern das ganze Protokoll.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-Zeilen vergleichen den neuen MeteoAlarm-Dienst mit dem genutzten; der Bildschirm nutzt ihn noch nicht.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Antwortet MeteoAlarm nicht, bleiben die letzten guten Warnungen und werden in 3 Minuten neu abgefragt.
+In landscape the parcels are in two columns.	Im Querformat stehen die Parzellen in zwei Spalten.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Alles, was die App tut, mit Uhrzeit: Downloads von Wetter, Warnungen und Erdbeben, Benachrichtigungen, Tippen und Gesten, Sensoren, Widgets und Fehler mit ihrem Grund.

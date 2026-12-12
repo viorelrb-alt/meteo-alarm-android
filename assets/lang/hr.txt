@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Nakon ažuriranja već pregledane pogreške više se ne broje.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Na telefonu u uspravnom položaju svaka stranica ima isti gornji redak (dan, veza, sat): i Parcele, Statistika, Mjesta i Dnevnik.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Nakon ažuriranja već pregledane pogreške i upozorenja (starije od ažuriranja ili od zadnjeg Slanja ili Spremanja) prelaze u zaseban odjeljak i ne broje se.
+The servers are not answering, trying again in 3 minutes	Poslužitelji ne odgovaraju, ponovni pokušaj za 3 minute
+Warnings valid as of	Upozorenja vrijede u
+Everything the app did in the last 14 days; errors stay longer.	Sve što je aplikacija radila u posljednjih 14 dana; greške ostaju dulje.
+last 14 days, for troubleshooting	posljednjih 14 dana, za otklanjanje problema
+It keeps the last 14 days; errors stay longer.	Čuva posljednjih 14 dana; greške ostaju dulje.
+The window shows the latest part; Share and Save give the whole log.	Prozor prikazuje najnoviji dio; Podijeli i Spremi daju cijeli dnevnik.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Retci TEST uspoređuju novu uslugu MeteoAlarma s onom koja se koristi; zaslon je još ne koristi.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute.
+In landscape the parcels are in two columns.	U položenom prikazu parcele su u dva stupca.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Sve što aplikacija radi, s vremenom: preuzimanja vremena, upozorenja i potresa, obavijesti, dodiri i pokreti, senzori, widgeti i pogreške s razlogom.

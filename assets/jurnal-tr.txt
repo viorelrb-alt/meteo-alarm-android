@@ -1,15 +1,18 @@
-Geçerli sürüm: v.2.289 · 12.12.2026
+Geçerli sürüm: v.2.290 · 12.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz.
+»@parcel Parseller|Yatay konumda parseller iki sütunda durur.
+»@roll Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir.
+»@log Günlük|Son 14 günü saklar; MeteoAlarm'ın yeni hizmetini dener.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.289
-»» Kısaca, 2.280 – 2.289 sürümlerinin getirdikleri:
-»»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat.
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.290
+»» Kısaca, 2.280 – 2.290 sürümlerinin getirdikleri:
+»»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
 »»@gear Ayarlar|Daha sade bir menü.
 »»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır.
 »»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
-»»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz.
+»»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz. Son 14 günü saklar; MeteoAlarm'ın yeni hizmetini dener.
+»»@roll Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir.
 »»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
 »»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
 @parcel PARSELLER

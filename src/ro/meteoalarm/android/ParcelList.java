@@ -68,7 +68,7 @@ final class ParcelList {
 	private final List<Parcels.Parcel> list = new ArrayList<Parcels.Parcel>();
 	private final Set<Long> ticked = new HashSet<Long>();
 	private boolean select;
-	private LinearLayout rows;
+	private Grid rows;
 	private final boolean imp;
 	private final Texts texts = new Texts(Tr.lang());
 	private Cities.City home;
@@ -167,12 +167,14 @@ final class ParcelList {
 		LinearLayout inner = k.col();
 		inner.setPadding(k.px(16), k.px(4), k.px(16), k.px(16));
 		sv.addView(inner);
-		rows = k.col();
-		int maxW = k.px(640);
+		// v2.290 (Viorel): in landscape the cards are in TWO columns, as on the Towns page; portrait unchanged.
+		boolean two = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		rows = new Grid(act, two ? 2 : 1, k.px(12));
+		int maxW = two ? k.px(1292) : k.px(640);
 		FrameLayout centre = new FrameLayout(act);
 		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(act.getResources().getDisplayMetrics().widthPixels - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);
-		for (int i = 0; i < list.size(); i++) rows.addView(new Row(i), k.lp(-1, -2, i == 0 ? 0 : 12));
+		for (int i = 0; i < list.size(); i++) rows.addView(new Row(i));
 		if (list.isEmpty()) {
 			LinearLayout e = k.cardBox();
 			e.addView(k.text(Tr.t("No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.",
@@ -265,9 +267,8 @@ final class ParcelList {
 		for (int i = 0; i < rows.getChildCount(); i++) {
 			Row r = (Row) rows.getChildAt(i);
 			r.idx = i;
-			((LinearLayout.LayoutParams) r.getLayoutParams()).topMargin = i == 0 ? 0 : k.px(12);
 		}
-		rows.requestLayout();
+		rows.settle();
 	}
 
 	private void saveOrder() {
@@ -363,11 +364,88 @@ final class ParcelList {
 
 	// --- A card ----------------------------------------------------------------------------------
 
+	/** v2.290: the cards in COLS columns (1 in portrait, 2 in landscape), rows as high as their tallest card. */
+	private static final class Grid extends android.view.ViewGroup {
+		final int cols, gap;
+		private int[] lefts = new int[0], tops = new int[0], widths = new int[0], heights = new int[0];
+
+		Grid(android.content.Context c, int cols, int gap) {
+			super(c);
+			this.cols = cols;
+			this.gap = gap;
+		}
+
+		@Override
+		protected LayoutParams generateDefaultLayoutParams() {
+			return new LayoutParams(-1, -2);
+		}
+
+		/** Measures every card at the cell width; fills the places. Returns the total height. */
+		private int plan(int width, boolean measure) {
+			int n = getChildCount();
+			if (lefts.length != n) {
+				lefts = new int[n];
+				tops = new int[n];
+				widths = new int[n];
+				heights = new int[n];
+			}
+			int cw = (width - gap * (cols - 1)) / cols, y = 0;
+			for (int r = 0; r * cols < n; r++) {
+				int h = 0;
+				for (int c = 0; c < cols && r * cols + c < n; c++) {
+					View v = getChildAt(r * cols + c);
+					if (measure) v.measure(MeasureSpec.makeMeasureSpec(cw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
+					h = Math.max(h, v.getMeasuredHeight());
+				}
+				for (int c = 0; c < cols && r * cols + c < n; c++) {
+					int i = r * cols + c;
+					lefts[i] = c * (cw + gap);
+					tops[i] = y;
+					widths[i] = cw;
+					heights[i] = h;
+				}
+				y += h + gap;
+			}
+			return Math.max(0, y - gap);
+		}
+
+		@Override
+		protected void onMeasure(int wm, int hm) {
+			int w = MeasureSpec.getSize(wm);
+			setMeasuredDimension(w, plan(w, true));
+		}
+
+		@Override
+		protected void onLayout(boolean ch, int l, int t, int r, int b) {
+			put();
+		}
+
+		private void put() {
+			for (int i = 0; i < getChildCount(); i++) getChildAt(i).layout(lefts[i], tops[i], lefts[i] + widths[i], tops[i] + heights[i]);
+		}
+
+		/** After a card moved: the places again at once, so the dragged card has its new place. */
+		void settle() {
+			if (getWidth() > 0) {
+				plan(getWidth(), true);
+				put();
+			}
+			requestLayout();
+		}
+
+		/** The index of the cell under the point (grid coordinates), or -1. */
+		int cellAt(float x, float y) {
+			for (int i = 0; i < getChildCount(); i++)
+				if (x >= lefts[i] && x < lefts[i] + widths[i] && y >= tops[i] && y < tops[i] + heights[i] + gap) return i;
+			return -1;
+		}
+	}
+
 	private final class Row extends View {
 		int idx;
 		final Look o;
 		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-		private float dragY, startTop;
+		private float dragY, startTop, dragX, startX;
 		private boolean dragging;
 		/** The "Have you harvested?" pill's place (for the tap). */
 		private final RectF duePill = new RectF();
@@ -471,7 +549,9 @@ final class ParcelList {
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
 				dragging = true;
 				dragY = e.getRawY();
+				dragX = e.getRawX();
 				startTop = 0;
+				startX = 0;
 				getParent().requestDisallowInterceptTouchEvent(true);
 				if (Build.VERSION.SDK_INT >= 21) setElevation(k.px(8));
 				setScaleX(1.02f);
@@ -480,6 +560,21 @@ final class ParcelList {
 				return true;
 			case MotionEvent.ACTION_MOVE:
 				if (!dragging) return super.onTouchEvent(e);
+				if (rows.cols > 1) {
+					// Two columns: the card goes where the finger is (the cell under it), in reading order.
+					int x0 = getLeft(), y0 = getTop();
+					setTranslationX(e.getRawX() - dragX + startX);
+					setTranslationY(e.getRawY() - dragY + startTop);
+					int to = rows.cellAt(getLeft() + getWidth() / 2f + getTranslationX(), getTop() + getHeight() / 2f + getTranslationY());
+					if (to >= 0 && to != idx && to < list.size()) {
+						move(idx, to);
+						startX -= getLeft() - x0;
+						startTop -= getTop() - y0;
+						setTranslationX(e.getRawX() - dragX + startX);
+						setTranslationY(e.getRawY() - dragY + startTop);
+					}
+					return true;
+				}
 				float dy = e.getRawY() - dragY + startTop;
 				setTranslationY(dy);
 				float step = getHeight() + k.px(12);
@@ -497,7 +592,7 @@ final class ParcelList {
 			case MotionEvent.ACTION_CANCEL:
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
-				animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(act) ? 0 : 150).start();
+				animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(act) ? 0 : 150).start();
 				if (Build.VERSION.SDK_INT >= 21) setElevation(0);
 				saveOrder();
 				Log.i(act, "FERMIER", "lista parcelelor: " + list.get(idx).name + " mutată pe locul " + (idx + 1));

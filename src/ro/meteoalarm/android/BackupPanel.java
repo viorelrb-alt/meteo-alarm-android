@@ -83,7 +83,7 @@ final class BackupPanel {
 				"", Tr.t("theme, colours, icons, language, text size, units", "temă, culori, iconuri, limbă, mărimea textului, unități"),
 				Tr.t("rain, warnings, earthquakes, tornadoes", "ploaie, avertizări, cutremure, tornade"), Tr.t("satellite or map, weather layer", "satelit sau hartă, stratul meteo"),
 				Tr.t("background, colours, days or hours", "fundal, culori, zile sau ore"), Tr.t("EMSC and institute values", "valorile EMSC și ale institutelor"),
-				Tr.t("last 5 days, for troubleshooting", "ultimele 5 zile, pentru depanare"),
+				Tr.t("last 14 days, for troubleshooting", "ultimele 14 zile, pentru depanare"),
 				Tr.t("crop, sowing date, area, thresholds", "cultura, data semănatului, suprafața, pragurile") };
 	}
 
@@ -610,8 +610,9 @@ final class BackupPanel {
 		h.setText(Tr.t("What the log is", "Ce este jurnalul"));
 		info.addView(h);
 		TextView a = text(13, false, dim());
-		a.setText(Tr.t("Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason. It keeps the last 5 days; errors stay 10 days.",
-				"Tot ce face aplicația, cu ora: descărcările de vreme, avertizări și cutremure, notificările, atingerile și gesturile, senzorii, widget-urile și erorile, cu motivul lor. Păstrează ultimele 5 zile; erorile rămân 10 zile."));
+		a.setText(Tr.t("Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.",
+				"Tot ce face aplicația, cu ora: descărcările de vreme, avertizări și cutremure, notificările, atingerile și gesturile, senzorii, widget-urile și erorile, cu motivul lor.")
+				+ " " + Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult."));
 		a.setPadding(0, px(6), 0, 0);
 		info.addView(a);
 		TextView b = text(13, false, dim());

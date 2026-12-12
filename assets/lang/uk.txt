@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Після оновлення вже переглянуті помилки більше не рахуються.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	На телефоні у вертикальному положенні кожна сторінка має той самий верхній рядок (день, зв’язок, годинник): і Ділянки, Статистика, Населені пункти та Журнал.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Після оновлення вже переглянуті помилки й попередження (старіші за оновлення або за останнє Надсилання чи Збереження) переходять в окремий розділ і не рахуються.
+The servers are not answering, trying again in 3 minutes	Сервери не відповідають, повторна спроба через 3 хвилини
+Warnings valid as of	Попередження дійсні на
+Everything the app did in the last 14 days; errors stay longer.	Усе, що робила програма за останні 14 днів; помилки зберігаються довше.
+last 14 days, for troubleshooting	останні 14 днів, для усунення проблем
+It keeps the last 14 days; errors stay longer.	Зберігає останні 14 днів; помилки зберігаються довше.
+The window shows the latest part; Share and Save give the whole log.	У вікні видно останню частину; «Надіслати» і «Зберегти» дають весь журнал.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Рядки TEST порівнюють нову службу MeteoAlarm з тією, що використовується; екран її ще не використовує.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Якщо MeteoAlarm не відповідає, лишаються останні добрі попередження, їх запитають знову через 3 хвилини.
+In landscape the parcels are in two columns.	В альбомній орієнтації ділянки йдуть у два стовпці.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Усе, що робить застосунок, з часом: завантаження погоди, попереджень і землетрусів, сповіщення, дотики та жести, датчики, віджети й помилки з їхньою причиною.

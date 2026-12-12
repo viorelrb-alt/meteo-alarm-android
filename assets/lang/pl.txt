@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Po aktualizacji błędy już przejrzane nie są liczone.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Na telefonie trzymanym pionowo każda strona ma ten sam górny wiersz (dzień, połączenie, zegar): także Parcele, Statystyki, Miejscowości i Dziennik.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po aktualizacji błędy i ostrzeżenia już przejrzane (starsze niż aktualizacja lub ostatnie Wysłanie albo Zapis) trafiają do osobnej sekcji i nie są liczone.
+The servers are not answering, trying again in 3 minutes	Serwery nie odpowiadają, ponowna próba za 3 minuty
+Warnings valid as of	Ostrzeżenia ważne o
+Everything the app did in the last 14 days; errors stay longer.	Wszystko, co aplikacja robiła przez ostatnie 14 dni; błędy zostają dłużej.
+last 14 days, for troubleshooting	ostatnie 14 dni, do rozwiązywania problemów
+It keeps the last 14 days; errors stay longer.	Przechowuje ostatnie 14 dni; błędy zostają dłużej.
+The window shows the latest part; Share and Save give the whole log.	Okno pokazuje najnowszą część; Udostępnij i Zapisz dają cały dziennik.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Wiersze TEST porównują nową usługę MeteoAlarm z używaną; ekran jeszcze jej nie używa.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty.
+In landscape the parcels are in two columns.	W poziomie działki są w dwóch kolumnach.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Wszystko, co robi aplikacja, z godziną: pobieranie pogody, ostrzeżeń i trzęsień ziemi, powiadomienia, dotknięcia i gesty, czujniki, widżety i błędy z ich przyczyną.

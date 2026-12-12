@@ -1,15 +1,18 @@
-Versión actual: v.2.289 · 12.12.2026
+Versión actual: v.2.290 · 12.12.2026
 » En resumen, lo que trae esta versión:
-»@log Registro|Tras una actualización, los errores ya revisados dejan de contarse.
+»@parcel Parcelas|En horizontal, las parcelas van en dos columnas.
+»@roll Avisos|Si MeteoAlarm no responde, se conservan los últimos avisos buenos y se piden de nuevo en 3 minutos.
+»@log Registro|Guarda los últimos 14 días; prueba el nuevo servicio de MeteoAlarm.
 =- Diseño|mejoras menores.
-»? Ver todos los detalles|Detalles · v.2.289
-»» En resumen, lo que traen las versiones 2.280 – 2.289:
-»»@parcel Parcelas|Cultivos por subparcela, registros y cosecha.
+»? Ver todos los detalles|Detalles · v.2.290
+»» En resumen, lo que traen las versiones 2.280 – 2.290:
+»»@parcel Parcelas|Cultivos por subparcela, registros y cosecha. En horizontal, las parcelas van en dos columnas.
 »»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas.
 »»@gear Ajustes|Un menú más sencillo.
 »»@update Actualizaciones|Descarga en el navegador; su Abrir inicia la instalación.
 »»@layers Pantalla principal|Los botones del teléfono ya no la tapan.
-»»@log Registro|Tras una actualización, los errores ya revisados dejan de contarse.
+»»@log Registro|Tras una actualización, los errores ya revisados dejan de contarse. Guarda los últimos 14 días; prueba el nuevo servicio de MeteoAlarm.
+»»@roll Avisos|Si MeteoAlarm no responde, se conservan los últimos avisos buenos y se piden de nuevo en 3 minutos.
 »»@quake Terremotos|La lista guardada se ve al instante; si el servidor falla, se mantiene la última lista buena.
 »»@info Novedades|Un breve resumen de la versión y, si lo pides, todos los detalles.
 @parcel PARCELAS

@@ -1,15 +1,18 @@
-Praegune versioon: v.2.289 · 12.12.2026
+Praegune versioon: v.2.290 · 12.12.2026
 » Lühidalt, mida see versioon toob:
-»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam.
+»@parcel Põllud|Rõhtpaigutuses on põllud kahes veerus.
+»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast.
+»@log Logi|Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.289
-»» Lühidalt, mida toovad versioonid 2.280 – 2.289:
-»»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak.
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.290
+»» Lühidalt, mida toovad versioonid 2.280 – 2.290:
+»»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »»@gear Seaded|Lihtsam menüü.
 »»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist.
 »»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
-»»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam.
+»»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust.
+»»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast.
 »»@quake Maavärinad|Salvestatud nimekiri on kohe nähtav; serveri vea korral jääb alles viimane hea nimekiri.
 »»@info Mis on uut|Versiooni lühikokkuvõte ja soovi korral kõik üksikasjad.
 @parcel PÕLLULAPID

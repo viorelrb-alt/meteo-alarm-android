@@ -2140,3 +2140,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Dik tutulan bir telefonda her sayfanın aynı üst satırı vardır (gün, bağlantı, saat): Parseller, İstatistikler, Yerler ve Günlük de.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Güncellemeden sonra daha önce incelenen hatalar ve uyarılar (güncellemeden veya son Gönder ya da Kaydet işleminden eski olanlar) ayrı bir bölüme geçer ve sayılmaz.
+The servers are not answering, trying again in 3 minutes	Sunucular yanıt vermiyor, 3 dakika sonra yeniden denenecek
+Warnings valid as of	Uyarılar geçerli: saat
+Everything the app did in the last 14 days; errors stay longer.	Uygulamanın son 14 günde yaptığı her şey; hatalar daha uzun kalır.
+last 14 days, for troubleshooting	son 14 gün, sorun giderme için
+It keeps the last 14 days; errors stay longer.	Son 14 günü saklar; hatalar daha uzun kalır.
+The window shows the latest part; Share and Save give the whole log.	Pencere en son bölümü gösterir; Paylaş ve Kaydet günlüğün tamamını verir.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST satırları MeteoAlarm'ın yeni hizmetini kullanılanla karşılaştırır; ekran onu henüz kullanmaz.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir.
+In landscape the parcels are in two columns.	Yatay konumda parseller iki sütunda durur.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Uygulamanın yaptığı her şey, saatiyle: hava durumu, uyarı ve deprem indirmeleri, bildirimler, dokunmalar ve hareketler, sensörler, widget'lar ve hatalar, nedenleriyle.

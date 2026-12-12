@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	След актуализация вече прегледаните грешки не се броят.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	На телефон в изправено положение всяка страница има същия горен ред (ден, връзка, час): и Парцели, Статистика, Населени места и Дневник.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	След актуализация вече прегледаните грешки и предупреждения (по-стари от актуализацията или от последното Изпращане или Запазване) отиват в отделен раздел и не се броят.
+The servers are not answering, trying again in 3 minutes	Сървърите не отговарят, ще опитаме отново след 3 минути
+Warnings valid as of	Предупреждения, валидни към
+Everything the app did in the last 14 days; errors stay longer.	Всичко, което приложението е правило през последните 14 дни; грешките се пазят по-дълго.
+last 14 days, for troubleshooting	последните 14 дни, за отстраняване на проблеми
+It keeps the last 14 days; errors stay longer.	Пази последните 14 дни; грешките се пазят по-дълго.
+The window shows the latest part; Share and Save give the whole log.	Прозорецът показва последната част; „Изпрати“ и „Запази“ дават целия дневник.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Редовете TEST сравняват новата услуга на MeteoAlarm с използваната; екранът още не я ползва.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ако MeteoAlarm не отговаря, последните добри предупреждения остават и се искат отново след 3 минути.
+In landscape the parcels are in two columns.	В пейзажен вид парцелите са в две колони.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Всичко, което прави приложението, с часа: изтегляне на времето, предупрежденията и земетресенията, известията, докосванията и жестовете, сензорите, уиджетите и грешките с причината им.

@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Μετά από ενημέρωση, τα σφάλματα που έχουν ήδη εξεταστεί δεν μετρούνται πια.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Σε τηλέφωνο σε όρθια θέση, κάθε σελίδα έχει την ίδια επάνω γραμμή (ημέρα, σύνδεση, ρολόι): και τα Αγροτεμάχια, τα Στατιστικά, οι Τοποθεσίες και το Ημερολόγιο.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Μετά από ενημέρωση, τα σφάλματα και οι προειδοποιήσεις που έχουν ήδη εξεταστεί (παλαιότερα από την ενημέρωση ή από την τελευταία Αποστολή ή Αποθήκευση) πηγαίνουν σε δική τους ενότητα και δεν μετρούνται.
+The servers are not answering, trying again in 3 minutes	Οι διακομιστές δεν απαντούν, νέα προσπάθεια σε 3 λεπτά
+Warnings valid as of	Προειδοποιήσεις ισχύουν από
+Everything the app did in the last 14 days; errors stay longer.	Ό,τι έκανε η εφαρμογή τις τελευταίες 14 ημέρες· τα σφάλματα μένουν περισσότερο.
+last 14 days, for troubleshooting	τελευταίες 14 ημέρες, για αντιμετώπιση προβλημάτων
+It keeps the last 14 days; errors stay longer.	Κρατά τις τελευταίες 14 ημέρες· τα σφάλματα μένουν περισσότερο.
+The window shows the latest part; Share and Save give the whole log.	Το παράθυρο δείχνει το τελευταίο μέρος· το Κοινοποίηση και το Αποθήκευση δίνουν ολόκληρο το αρχείο.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Οι γραμμές TEST συγκρίνουν τη νέα υπηρεσία MeteoAlarm με αυτήν που χρησιμοποιείται· η οθόνη δεν τη χρησιμοποιεί ακόμη.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Αν το MeteoAlarm δεν απαντά, μένουν οι τελευταίες καλές προειδοποιήσεις και ζητούνται ξανά σε 3 λεπτά.
+In landscape the parcels are in two columns.	Σε οριζόντια θέση τα αγροτεμάχια είναι σε δύο στήλες.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Ό,τι κάνει η εφαρμογή, με την ώρα: λήψεις καιρού, προειδοποιήσεων και σεισμών, ειδοποιήσεις, αγγίγματα και χειρονομίες, αισθητήρες, widget και σφάλματα, με την αιτία τους.

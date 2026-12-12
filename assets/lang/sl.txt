@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Po posodobitvi se že pregledane napake ne štejejo več.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Na pokonci držanem telefonu ima vsaka stran isto zgornjo vrstico (dan, povezava, ura): tudi Parcele, Statistika, Kraji in Dnevnik.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po posodobitvi se že pregledane napake in opozorila (starejša od posodobitve ali zadnjega Pošiljanja ali Shranjevanja) premaknejo v poseben razdelek in se ne štejejo.
+The servers are not answering, trying again in 3 minutes	Strežniki ne odgovarjajo, ponoven poskus čez 3 minute
+Warnings valid as of	Opozorila veljajo ob
+Everything the app did in the last 14 days; errors stay longer.	Vse, kar je aplikacija počela zadnjih 14 dni; napake ostanejo dlje.
+last 14 days, for troubleshooting	zadnjih 14 dni, za odpravljanje težav
+It keeps the last 14 days; errors stay longer.	Hrani zadnjih 14 dni; napake ostanejo dlje.
+The window shows the latest part; Share and Save give the whole log.	Okno prikazuje zadnji del; Deli in Shrani dasta ves dnevnik.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Vrstice TEST primerjajo novo storitev MeteoAlarm s tisto, ki je v uporabi; zaslon je še ne uporablja.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Če MeteoAlarm ne odgovarja, ostanejo zadnja dobra opozorila in se čez 3 minute znova zahtevajo.
+In landscape the parcels are in two columns.	V ležečem načinu so parcele v dveh stolpcih.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Vse, kar aplikacija naredi, s časom: prenosi vremena, opozoril in potresov, obvestila, dotiki in kretnje, senzorji, pripomočki in napake z razlogom.

@@ -1,15 +1,18 @@
-Trenutačna verzija: v.2.289 · 12.12.2026
+Trenutačna verzija: v.2.290 · 12.12.2026
 » Ukratko, što donosi ova verzija:
-»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje.
+»@parcel Parcele|U položenom prikazu parcele su u dva stupca.
+»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute.
+»@log Dnevnik|Čuva posljednjih 14 dana; testira novu uslugu MeteoAlarma.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.289
-»» Ukratko, što donose verzije 2.280 – 2.289:
-»»@parcel Parcele|Kulture po podparcelama, zapisi i berba.
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.290
+»» Ukratko, što donose verzije 2.280 – 2.290:
+»»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
 »»@gear Postavke|Jednostavniji izbornik.
 »»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju.
 »»@layers Glavni zaslon|Tipke telefona ga više ne prekrivaju.
-»»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje.
+»»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje. Čuva posljednjih 14 dana; testira novu uslugu MeteoAlarma.
+»»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute.
 »»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
 »»@info Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
 @parcel PARCELE

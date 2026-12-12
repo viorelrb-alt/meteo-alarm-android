@@ -2206,3 +2206,13 @@ The page shows the saved lists at once; if the server does not answer, the last 
 After an update, the errors already looked into are no longer counted.	Dopo un aggiornamento, gli errori già esaminati non vengono più contati.
 On a phone held upright, every page has this same top line (day, connection, clock): Parcels, Statistics, Towns and Log too.	Su un telefono tenuto in verticale, ogni pagina ha la stessa riga in alto (giorno, connessione, ora): anche Parcelle, Statistiche, Località e Registro.
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Dopo un aggiornamento, gli errori e gli avvisi già esaminati (precedenti all'aggiornamento o all'ultimo Invia o Salva) passano in una sezione a parte e non vengono contati.
+The servers are not answering, trying again in 3 minutes	I server non rispondono, nuovo tentativo tra 3 minuti
+Warnings valid as of	Avvisi validi alle
+Everything the app did in the last 14 days; errors stay longer.	Tutto ciò che l'app ha fatto negli ultimi 14 giorni; gli errori restano più a lungo.
+last 14 days, for troubleshooting	ultimi 14 giorni, per la risoluzione dei problemi
+It keeps the last 14 days; errors stay longer.	Conserva gli ultimi 14 giorni; gli errori restano più a lungo.
+The window shows the latest part; Share and Save give the whole log.	La finestra mostra la parte più recente; Condividi e Salva danno tutto il registro.
+TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Le righe TEST confrontano il nuovo servizio MeteoAlarm con quello in uso; lo schermo non lo usa ancora.
+If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti.
+In landscape the parcels are in two columns.	In orizzontale le parcelle sono su due colonne.
+Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Tutto ciò che fa l'app, con l'ora: download di meteo, allerte e terremoti, notifiche, tocchi e gesti, sensori, widget ed errori, con il loro motivo.

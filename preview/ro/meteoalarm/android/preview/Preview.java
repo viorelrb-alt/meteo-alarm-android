@@ -333,6 +333,11 @@ public final class Preview {
 			s.quakes = Quakes.parse(js, "Romania", s.city.lat, s.city.lon, now);
 			for (String[] r : s.alertInfo(0)) System.out.println(r[0] + ": " + r[1]);
 		}
+		// v2.290: the notice of the warnings feed (" warnsnote"; "warnsnote1": the first line only).
+		if (opts.contains(" warnsnote")) {
+			s.note = "Serverele nu răspund, se va reîncerca în 3 minute" + (opts.contains(" warnsnote1") ? "" : "\nAvertizări valabile la 13:16");
+			s.noteLow = true;
+		}
 		if (opts.contains(" farm")) {
 			// Farmer mode (v2.50) with a made-up farmer's forecast from today 00:00, 3 days.
 			s.farmer = true;

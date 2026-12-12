@@ -1,15 +1,18 @@
-Pašreizējā versija: v.2.289 · 12.12.2026
+Pašreizējā versija: v.2.290 · 12.12.2026
 » Īsumā, ko sniedz šī versija:
-»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas.
+»@parcel Lauki|Ainavas orientācijā parcelas ir divās kolonnās.
+»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
+»@log Žurnāls|Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.289
-»» Īsumā, ko sniedz versijas 2.280 – 2.289:
-»»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža.
+»? Skatīt visas detaļas|Detaļas · v.2.290
+»» Īsumā, ko sniedz versijas 2.280 – 2.290:
+»»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
 »»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu.
 »»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
-»»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas.
+»»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas. Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu.
+»»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
 »»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
 »»@info Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
 @parcel LAUKI
