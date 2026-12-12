@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti.
 In landscape the parcels are in two columns.	B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Kull ma tagħmel l-app, bil-ħin: it-tniżżil tat-temp, tat-twissijiet u tat-terremoti, in-notifiki, il-messiet u l-ġesti, is-sensuri, il-widgets u l-iżbalji, bir-raġuni tagħhom.
+Widget theme	Tema tal-widget
+Warnings as of	Twissijiet minn
+Delete analysed errors	Neħħi l-iżbalji analizzati
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Żomm il-widget magħfus › Settings, jew ⚙︎ › Twissijiet u mgħiba › Widgets: belt, sfond, kuluri, kulur tat-test, dekorazzjoni u tap.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Kulur wieħed u Ċar jew Skur għall-widgets kollha b'“Tema tal-widget”, li jinbidel minn kwalunkwe wieħed; it-tema tal-app ma tbiddilhomx.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Sakemm it-twissijiet ma jkunux disponibbli, il-widget juri l-ħin tal-aħħar tajbin.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
+Delete analysed errors removes for good the errors already looked into.	“Neħħi l-iżbalji analizzati” ineħħi għal dejjem l-iżbalji li diġà ġew eżaminati.

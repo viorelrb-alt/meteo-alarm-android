@@ -1,18 +1,19 @@
-Súčasná verzia: v.2.290 · 12.12.2026
+Súčasná verzia: v.2.291 · 12.12.2026
 » Stručne, čo prináša táto verzia:
-»@parcel Pozemky|Na šírku sú parcely v dvoch stĺpcoch.
-»@roll Výstrahy|Ak MeteoAlarm neodpovedá, zostanú posledné dobré výstrahy a o 3 minúty sa vyžiadajú znova.
-»@log Denník|Uchováva posledných 14 dní; skúša novú službu MeteoAlarm.
+»@widget Miniaplikácie|Jedna farba a Svetlý alebo Tmavý pre všetky widgety s „Motív widgetu“, menený z ktoréhokoľvek; motív aplikácie ich nemení. Kým výstrahy nie sú dostupné, widget ukazuje čas posledných dobrých.
+»@roll Výstrahy|Správa „servery neodpovedajú“ sama zmizne, keď sa výstrahy vrátia.
+»@log Denník|„Zmazať analyzované chyby“ navždy odstráni už preverené chyby.
 =- Dizajn|drobné vylepšenia.
-»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.290
-»» Stručne, čo prinášajú verzie 2.280 – 2.290:
+»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.291
+»» Stručne, čo prinášajú verzie 2.280 – 2.291:
 »»@parcel Pozemky|Plodiny na čiastkových pozemkoch, záznamy a zber. Na šírku sú parcely v dvoch stĺpcoch.
 »»@map Mapy|Vrstvy, legenda a ▶ rovnaké na všetkých mapách.
 »»@gear Nastavenia|Jednoduchšia ponuka.
 »»@update Aktualizácie|Stiahnutie v prehliadači; jeho Otvoriť spustí inštaláciu.
 »»@layers Hlavná obrazovka|Tlačidlá telefónu ju už nezakrývajú.
-»»@log Denník|Po aktualizácii sa už skontrolované chyby nepočítajú. Uchováva posledných 14 dní; skúša novú službu MeteoAlarm.
-»»@roll Výstrahy|Ak MeteoAlarm neodpovedá, zostanú posledné dobré výstrahy a o 3 minúty sa vyžiadajú znova.
+»»@widget Miniaplikácie|Jedna farba a Svetlý alebo Tmavý pre všetky widgety s „Motív widgetu“, menený z ktoréhokoľvek; motív aplikácie ich nemení. Kým výstrahy nie sú dostupné, widget ukazuje čas posledných dobrých.
+»»@log Denník|Po aktualizácii sa už skontrolované chyby nepočítajú. Uchováva posledných 14 dní; skúša novú službu MeteoAlarm. „Zmazať analyzované chyby“ navždy odstráni už preverené chyby.
+»»@roll Výstrahy|Ak MeteoAlarm neodpovedá, zostanú posledné dobré výstrahy a o 3 minúty sa vyžiadajú znova. Správa „servery neodpovedajú“ sama zmizne, keď sa výstrahy vrátia.
 »»@quake Zemetrasenia|Uložený zoznam sa zobrazí hneď; pri chybe servera zostane posledný dobrý zoznam.
 »»@info Čo je nové|Krátke zhrnutie verzie a na požiadanie všetky podrobnosti.
 @parcel POZEMKY

@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
 In landscape the parcels are in two columns.	Ainavas orientācijā parcelas ir divās kolonnās.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Viss, ko dara lietotne, ar laiku: laika apstākļu, brīdinājumu un zemestrīču lejupielādes, paziņojumi, pieskārieni un žesti, sensori, logrīki un kļūdas ar iemeslu.
+Widget theme	Logrīka motīvs
+Warnings as of	Brīdinājumi no
+Delete analysed errors	Dzēst analizētās kļūdas
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Turiet logrīku › Iestatījumi vai ⚙︎ › Brīdinājumi un darbība › Logrīki: vieta, fons, krāsas, teksta krāsa, rotājums un pieskāriens.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
+Delete analysed errors removes for good the errors already looked into.	„Dzēst analizētās kļūdas“ neatgriezeniski noņem jau pārbaudītās kļūdas.

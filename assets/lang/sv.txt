@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter.
 In landscape the parcels are in two columns.	I liggande läge ligger skiftena i två kolumner.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Allt appen gör, med klockslag: hämtning av väder, varningar och jordbävningar, aviseringar, tryck och gester, sensorer, widgetar och fel med deras orsak.
+Widget theme	Widgettema
+Warnings as of	Varningar från kl.
+Delete analysed errors	Radera analyserade fel
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Håll in widgeten › Inställningar, eller ⚙︎ › Larm och beteende › Widgetar: ort, bakgrund, färger, textfärg, dekor och tryck.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	En färg och Ljus eller Mörk för alla widgetar med ”Widgettema”, ändras från vilken som helst; appens tema ändrar dem inte.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Så länge varningarna inte är tillgängliga visar widgeten tiden för de senaste goda.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Meddelandet ”servrarna svarar inte” försvinner av sig självt när varningarna är tillbaka.
+Delete analysed errors removes for good the errors already looked into.	”Radera analyserade fel” tar bort de redan granskade felen för gott.

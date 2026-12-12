@@ -1,18 +1,19 @@
-Trenutna različica: v.2.290 · 12.12.2026
+Trenutna različica: v.2.291 · 12.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@parcel Parcele|V ležečem načinu so parcele v dveh stolpcih.
-»@roll Opozorila|Če MeteoAlarm ne odgovarja, ostanejo zadnja dobra opozorila in se čez 3 minute znova zahtevajo.
-»@log Dnevnik|Hrani zadnjih 14 dni; preizkuša novo storitev MeteoAlarm.
+»@widget Pripomočki|Ena barva ter Svetla ali Temna za vse pripomočke s „Temo pripomočka“, spremenljivo iz katerega koli; tema aplikacije jih ne spremeni. Dokler opozorila niso na voljo, pripomoček kaže uro zadnjih dobrih.
+»@roll Opozorila|Sporočilo „strežniki ne odgovarjajo“ samo izgine, ko se opozorila vrnejo.
+»@log Dnevnik|„Izbriši analizirane napake“ za vedno odstrani že pregledane napake.
 =- Oblikovanje|manjše izboljšave.
-»? Prikaži vse podrobnosti|Podrobnosti · v.2.290
-»» Na kratko, kaj prinašajo različice 2.280 – 2.290:
+»? Prikaži vse podrobnosti|Podrobnosti · v.2.291
+»» Na kratko, kaj prinašajo različice 2.280 – 2.291:
 »»@parcel Parcele|Posevki po podparcelah, zapisi in žetev. V ležečem načinu so parcele v dveh stolpcih.
 »»@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih.
 »»@gear Nastavitve|Preprostejši meni.
 »»@update Posodobitve|Prenos v brskalniku; njegov Odpri zažene namestitev.
 »»@layers Glavni zaslon|Gumbi telefona ga ne prekrivajo več.
-»»@log Dnevnik|Po posodobitvi se že pregledane napake ne štejejo več. Hrani zadnjih 14 dni; preizkuša novo storitev MeteoAlarm.
-»»@roll Opozorila|Če MeteoAlarm ne odgovarja, ostanejo zadnja dobra opozorila in se čez 3 minute znova zahtevajo.
+»»@widget Pripomočki|Ena barva ter Svetla ali Temna za vse pripomočke s „Temo pripomočka“, spremenljivo iz katerega koli; tema aplikacije jih ne spremeni. Dokler opozorila niso na voljo, pripomoček kaže uro zadnjih dobrih.
+»»@log Dnevnik|Po posodobitvi se že pregledane napake ne štejejo več. Hrani zadnjih 14 dni; preizkuša novo storitev MeteoAlarm. „Izbriši analizirane napake“ za vedno odstrani že pregledane napake.
+»»@roll Opozorila|Če MeteoAlarm ne odgovarja, ostanejo zadnja dobra opozorila in se čez 3 minute znova zahtevajo. Sporočilo „strežniki ne odgovarjajo“ samo izgine, ko se opozorila vrnejo.
 »»@quake Potresi|Shranjeni seznam se prikaže takoj; ob napaki strežnika ostane zadnji dober seznam.
 »»@info Kaj je novega|Kratek povzetek različice in po želji vse podrobnosti.
 @parcel PARCELE

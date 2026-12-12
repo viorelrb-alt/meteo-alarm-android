@@ -686,9 +686,10 @@ final class BackupPanel {
 		sv.addView(info);
 		body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 		// The buttons at the bottom of the screen (Viorel): See the log, Share, Save.
-		String[] names = { Tr.t("See the log", "Vezi jurnalul"), Tr.t("Share", "Trimite"), Tr.t("Save", "Salvează") };
-		String[] icons = { "⚙︎", "➚", "⤓" };
-		for (int i = 0; i < 3; i++) {
+		final boolean analyzed = text.contains(Log.ANALYZED);
+		String[] names = { Tr.t("See the log", "Vezi jurnalul"), Tr.t("Share", "Trimite"), Tr.t("Save", "Salvează"), Tr.t("Delete analysed errors", "Șterge erorile analizate") };
+		String[] icons = { "⚙︎", "➚", "⤓", "✕" };
+		for (int i = 0; i < (analyzed ? 4 : 3); i++) {
 			final int k = i;
 			FitText bt = new FitText(ctx, 1, 0.5f);
 			bt.setTypeface(bold);
@@ -704,6 +705,12 @@ final class BackupPanel {
 					if (k == 0) {
 						Log.i(ctx, "JURNAL", "vezi jurnalul");
 						new BackupPanel(ctx, dark, reg, bold, screen).lines(text);
+					} else if (k == 3) {
+						// v2.291 (Viorel 12.12): what was already looked into goes for good; the window opens again without it.
+						int gone = Log.clearAnalyzed(ctx);
+						Log.i(ctx, "JURNAL", "șterse erorile analizate: " + gone + " linii");
+						d.dismiss();
+						new BackupPanel(ctx, dark, reg, bold, screen).log(Log.export(ctx), done);
 					} else done.run(null, k);
 				}
 			});

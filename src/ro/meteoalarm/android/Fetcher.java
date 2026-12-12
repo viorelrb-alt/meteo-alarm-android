@@ -688,7 +688,7 @@ final class Fetcher {
 		}
 		write(ctx, "warn.xml", x);
 		if (parcel != 0) write(ctx, parcelFile(parcel, "warn.xml"), x);
-		prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", System.currentTimeMillis()).apply();
+		prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", System.currentTimeMillis()).putBoolean("warnDown", false).apply();
 		Log.i(ctx, "DATE", "avertizări MeteoAlarm OK la reîncercare " + x.length() / 1024 + " KB");
 		Notifier.check(ctx, c);
 		return true;
@@ -708,7 +708,9 @@ final class Fetcher {
 		if (r.farm != null) saveFarm(ctx, c, r.farm);
 		if (r.warn != null) {
 			write(ctx, "warn.xml", r.warn);
-			prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", now).apply();
+			prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", now).putBoolean("warnDown", false).apply();
+		} else if (r.forecast != null && c != null && !c.us() && feedFail.length() > 0) {
+			prefs(ctx).edit().putBoolean("warnDown", true).apply(); // v2.291: the widgets show the time of the last good warnings
 		}
 		saveQuakes(ctx, c, r);
 		// Rain or snow starting, new warnings, earthquakes: notified once (when the user agreed).

@@ -1,18 +1,19 @@
-Praegune versioon: v.2.290 · 12.12.2026
+Praegune versioon: v.2.291 · 12.12.2026
 » Lühidalt, mida see versioon toob:
-»@parcel Põllud|Rõhtpaigutuses on põllud kahes veerus.
-»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast.
-»@log Logi|Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust.
+»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega.
+»@roll Hoiatused|Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
+»@log Logi|„Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.290
-»» Lühidalt, mida toovad versioonid 2.280 – 2.290:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.291
+»» Lühidalt, mida toovad versioonid 2.280 – 2.291:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »»@gear Seaded|Lihtsam menüü.
 »»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist.
 »»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
-»»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust.
-»»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast.
+»»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega.
+»»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust. „Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt.
+»»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast. Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
 »»@quake Maavärinad|Salvestatud nimekiri on kohe nähtav; serveri vea korral jääb alles viimane hea nimekiri.
 »»@info Mis on uut|Versiooni lühikokkuvõte ja soovi korral kõik üksikasjad.
 @parcel PÕLLULAPID

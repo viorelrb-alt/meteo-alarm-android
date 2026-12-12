@@ -125,7 +125,7 @@ public class Widget extends AppWidgetProvider {
 		boolean bg;
 		/** How solid the background is, 0–100 %. */
 		int alpha = 60;
-		/** "weather" (by the weather, Viorel's item 20), "phone" (the phone's colours), "theme" (the app's, v2.220), "dark". */
+		/** "weather" (by the weather, Viorel's item 20), "phone" (the phone's colours), "theme" (the widgets' own theme, v2.291), "dark". */
 		String colors = "weather";
 		/** "auto", "white", "black". */
 		String font = "auto";
@@ -575,19 +575,44 @@ public class Widget extends AppWidgetProvider {
 			int c = systemColor(ctx, night ? "system_accent1_800" : "system_accent1_100", night ? 0xFF2D2D30 : 0xFFF2F2F2);
 			return new int[] { c, c };
 		}
-		// v2.220 (Viorel): "theme": the app's theme (light or dark as in the app); "dark" in the theme's hue too.
-		int pal = Fetcher.prefs(ctx).getInt("palette", 0);
+		// v2.291 (Viorel 12.12): "theme" = the widgets' own theme (one colour + light/dark for all, independent of the app).
+		int pal = palFor(ctx, st);
 		ro.meteoalarm.android.core.Theme.pal = pal;
 		if (st.colors.equals("theme")) {
-			String th = Fetcher.prefs(ctx).getString("theme", "auto");
-			boolean night = (ctx.getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
-					== android.content.res.Configuration.UI_MODE_NIGHT_YES;
-			boolean d = th.equals("dark") || (!th.equals("light") && night);
+			boolean d = widgetDark(ctx);
 			return new int[] { ro.meteoalarm.android.core.Theme.card(d), ro.meteoalarm.android.core.Theme.page(d) };
 		}
 		if (st.colors.equals("dark") || w == null)
 			return new int[] { ro.meteoalarm.android.core.Theme.hued(0xFF2A2A2D, pal), ro.meteoalarm.android.core.Theme.hued(0xFF1C1C1E, pal) };
 		return weatherColors(w.code, w.isDay);
+	}
+
+	/** v2.291: the widgets' own colour (global, "widget_pal"); first time = the app's colour now. */
+	static int widgetPal(Context ctx) {
+		SharedPreferences p = prefs(ctx);
+		if (!p.contains("widget_pal")) {
+			p.edit().putInt("widget_pal", p.getInt("palette", 0)).apply();
+			widgetDark(ctx);
+		}
+		return p.getInt("widget_pal", 0);
+	}
+
+	/** v2.291: the widgets' own mode (global, "widget_mode" = "light"/"dark"); first time = the app's mode now (Automatic: the phone's). */
+	static boolean widgetDark(Context ctx) {
+		SharedPreferences p = prefs(ctx);
+		if (!p.contains("widget_mode")) {
+			String th = p.getString("theme", "auto");
+			boolean night = (ctx.getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+					== android.content.res.Configuration.UI_MODE_NIGHT_YES;
+			boolean d = th.equals("dark") || (!th.equals("light") && !th.equals("sensor") && night);
+			p.edit().putString("widget_mode", d ? "dark" : "light").apply();
+		}
+		return "dark".equals(p.getString("widget_mode", "light"));
+	}
+
+	/** The colour theme a widget is drawn in. */
+	static int palFor(Context ctx, Set st) {
+		return st.colors.equals("theme") ? widgetPal(ctx) : prefs(ctx).getInt("palette", 0);
 	}
 
 	/** The background by the weather (Viorel's item 20): sun, moon, clouds, rain, snow, storm, fog. */
@@ -639,6 +664,14 @@ public class Widget extends AppWidgetProvider {
 
 	/** T: the moment of the icons' movement (0–1, 1 = still). */
 	static Bitmap render(Context ctx, Data d, Set st, int wdp, int hdp, float dens, int kind, float t) {
+		try {
+			return render0(ctx, d, st, wdp, hdp, dens, kind, t);
+		} finally {
+			ro.meteoalarm.android.core.Theme.pal = prefs(ctx).getInt("palette", 0); // v2.291: Theme.pal is shared with the app
+		}
+	}
+
+	private static Bitmap render0(Context ctx, Data d, Set st, int wdp, int hdp, float dens, int kind, float t) {
 		float rw = RW[kind], rh = RH[kind];
 		float s = Math.min(wdp / rw, hdp / rh);
 		int W = Math.max(1, Math.round(wdp * dens)), H = Math.max(1, Math.round(hdp * dens));
@@ -675,7 +708,7 @@ public class Widget extends AppWidgetProvider {
 		float ey = H / k - rh, keep = Math.min(ey, rh * MAX_SPREAD), top = (ey - keep) / 2 * k;
 		cv.translate(0, top);
 		cv.scale(k, k);
-		ro.meteoalarm.android.core.Theme.pal = Fetcher.prefs(ctx).getInt("palette", 0);
+		ro.meteoalarm.android.core.Theme.pal = palFor(ctx, st);
 		ro.meteoalarm.android.core.WxIcon.set = Fetcher.iconTheme(Fetcher.prefs(ctx)); // v5.20: as in the app
 		Pen pen = new Pen(ctx, cv, blackText(ctx, st, w), W / k - rw, keep);
 		pen.t = t;
@@ -683,6 +716,13 @@ public class Widget extends AppWidgetProvider {
 		String icon = w == null ? null : d.T.describe(w.code, w.isDay)[0];
 		String town = d.c != null ? d.c.name : "";
 		String sun = w == null ? (Tr.t("Open the app", "Deschide aplicația")) : sunLine(w, d.en);
+		// v2.291 (Viorel 12.12): while the warnings feed does not answer, the time of the last good ones, small, on the widget.
+		if (w != null && prefs(ctx).getBoolean("warnDown", false) && Fetcher.warnOkAt(ctx) > 0) {
+			Calendar wc = Calendar.getInstance();
+			wc.setTimeInMillis(Fetcher.warnOkAt(ctx));
+			String wm = Tr.t("Warnings as of", "Avertizări la") + " " + String.format("%02d:%02d", wc.get(Calendar.HOUR_OF_DAY), wc.get(Calendar.MINUTE));
+			sun = sun.length() == 0 ? wm : sun + " · " + wm;
+		}
 		String desc = w == null ? "" : d.T.describe(w.code, w.isDay)[1];
 		if (kind == 6) {
 			listLayout(pen, d, st, icon, temp, desc, town);

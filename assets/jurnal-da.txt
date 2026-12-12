@@ -1,18 +1,19 @@
-Nuværende version: v.2.290 · 12.12.2026
+Nuværende version: v.2.291 · 12.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@parcel Marker|I landskab står parcellerne i to kolonner.
-»@roll Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter.
-»@log Log|Gemmer de seneste 14 dage; tester den nye MeteoAlarm-tjeneste.
+»@widget Widgets|Én farve og Lys eller Mørk for alle widgets med „Widget-tema“, ændres fra enhver af dem; appens tema ændrer dem ikke. Så længe advarslerne ikke er tilgængelige, viser widget'en tidspunktet for de sidste gode.
+»@roll Varsler|Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
+»@log Log|„Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.290
-»» Kort fortalt, hvad version 2.280 – 2.290 bringer:
+»? Se alle detaljer|Detaljer · v.2.291
+»» Kort fortalt, hvad version 2.280 – 2.291 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
 »»@gear Indstillinger|En enklere menu.
 »»@update Opdateringer|Hentes i browseren; Åbn starter installationen.
 »»@layers Hovedskærm|Telefonens knapper dækker den ikke længere.
-»»@log Log|Efter en opdatering tælles fejl, der allerede er gennemgået, ikke mere. Gemmer de seneste 14 dage; tester den nye MeteoAlarm-tjeneste.
-»»@roll Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter.
+»»@widget Widgets|Én farve og Lys eller Mørk for alle widgets med „Widget-tema“, ændres fra enhver af dem; appens tema ændrer dem ikke. Så længe advarslerne ikke er tilgængelige, viser widget'en tidspunktet for de sidste gode.
+»»@log Log|Efter en opdatering tælles fejl, der allerede er gennemgået, ikke mere. Gemmer de seneste 14 dage; tester den nye MeteoAlarm-tjeneste. „Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået.
+»»@roll Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter. Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
 »»@quake Jordskælv|Den gemte liste vises med det samme; ved serverfejl bliver den sidste gode liste stående.
 »»@info Nyheder|Et kort resumé af versionen og, ved behov, alle detaljerne.
 @parcel MARKER

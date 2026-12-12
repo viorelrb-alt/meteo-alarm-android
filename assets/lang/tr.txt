@@ -2150,3 +2150,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir.
 In landscape the parcels are in two columns.	Yatay konumda parseller iki sütunda durur.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Uygulamanın yaptığı her şey, saatiyle: hava durumu, uyarı ve deprem indirmeleri, bildirimler, dokunmalar ve hareketler, sensörler, widget'lar ve hatalar, nedenleriyle.
+Widget theme	Widget teması
+Warnings as of	Uyarılar saat
+Delete analysed errors	Çözümlenen hataları sil
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Widget'a basılı tutun › Ayarlar veya ⚙︎ › Uyarılar ve davranış › Widget'lar: yer, arka plan, renkler, yazı rengi, süs ve dokunma.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	„Widget teması” olan tüm widget'lar için tek renk ve Açık ya da Koyu; herhangi birinden değiştirilir, uygulama teması onları değiştirmez.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Uyarılar kullanılamazken widget, son iyi uyarıların saatini gösterir.
+The “servers are not answering” notice goes away by itself when the warnings are back.	„Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
+Delete analysed errors removes for good the errors already looked into.	„Çözümlenen hataları sil” zaten incelenmiş hataları kalıcı olarak kaldırır.

@@ -1,18 +1,19 @@
-Pašreizējā versija: v.2.290 · 12.12.2026
+Pašreizējā versija: v.2.291 · 12.12.2026
 » Īsumā, ko sniedz šī versija:
-»@parcel Lauki|Ainavas orientācijā parcelas ir divās kolonnās.
-»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
-»@log Žurnāls|Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu.
+»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku.
+»@roll Brīdinājumi|Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
+»@log Žurnāls|„Dzēst analizētās kļūdas“ neatgriezeniski noņem jau pārbaudītās kļūdas.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.290
-»» Īsumā, ko sniedz versijas 2.280 – 2.290:
+»? Skatīt visas detaļas|Detaļas · v.2.291
+»» Īsumā, ko sniedz versijas 2.280 – 2.291:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
 »»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu.
 »»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
-»»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas. Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu.
-»»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
+»»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku.
+»»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas. Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu. „Dzēst analizētās kļūdas“ neatgriezeniski noņem jau pārbaudītās kļūdas.
+»»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm. Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
 »»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
 »»@info Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
 @parcel LAUKI

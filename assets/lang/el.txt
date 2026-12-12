@@ -2216,3 +2216,11 @@ TEST lines compare the new MeteoAlarm warnings service with the one in use; the 
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Αν το MeteoAlarm δεν απαντά, μένουν οι τελευταίες καλές προειδοποιήσεις και ζητούνται ξανά σε 3 λεπτά.
 In landscape the parcels are in two columns.	Σε οριζόντια θέση τα αγροτεμάχια είναι σε δύο στήλες.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Ό,τι κάνει η εφαρμογή, με την ώρα: λήψεις καιρού, προειδοποιήσεων και σεισμών, ειδοποιήσεις, αγγίγματα και χειρονομίες, αισθητήρες, widget και σφάλματα, με την αιτία τους.
+Widget theme	Θέμα widget
+Warnings as of	Προειδοποιήσεις από
+Delete analysed errors	Διαγραφή αναλυμένων σφαλμάτων
+Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.	Πατήστε παρατεταμένα το widget › Ρυθμίσεις, ή ⚙︎ › Ειδοποιήσεις & συμπεριφορά › Widgets: πόλη, φόντο, χρώματα, χρώμα κειμένου, διακόσμηση και πάτημα.
+One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.	Ένα χρώμα και Φωτεινό ή Σκούρο για όλα τα widgets με «Θέμα widget», αλλάζει από οποιοδήποτε· το θέμα της εφαρμογής δεν τα αλλάζει.
+While the warnings are unavailable, the widget shows the time of the last good ones.	Όσο οι προειδοποιήσεις δεν είναι διαθέσιμες, το widget δείχνει την ώρα των τελευταίων καλών.
+The “servers are not answering” notice goes away by itself when the warnings are back.	Το μήνυμα «οι διακομιστές δεν απαντούν» φεύγει μόνο του όταν επιστρέψουν οι προειδοποιήσεις.
+Delete analysed errors removes for good the errors already looked into.	Η «Διαγραφή αναλυμένων σφαλμάτων» αφαιρεί οριστικά τα σφάλματα που έχουν ήδη εξεταστεί.
