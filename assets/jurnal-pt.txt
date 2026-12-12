@@ -1,18 +1,17 @@
-Versão atual: v.2.291 · 12.12.2026
+Versão atual: v.2.292 · 12.12.2026
 » Em resumo, o que traz esta versão:
-»@widget Widgets|Uma cor e Claro ou Escuro para todos os widgets com «Tema do widget», alterável a partir de qualquer um; o tema da app não os altera. Enquanto os avisos não estão disponíveis, o widget mostra a hora dos últimos bons.
-»@roll Avisos|A mensagem «os servidores não respondem» desaparece sozinha quando os avisos voltam.
-»@log Registo|«Apagar erros analisados» remove para sempre os erros já examinados.
+»@update Atualizações|A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
+»@log Registo|A duração de cada parte de uma transferência.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.291
-»» Em resumo, o que trazem as versões 2.280 – 2.291:
+»? Ver todos os detalhes|Detalhes · v.2.292
+»» Em resumo, o que trazem as versões 2.280 – 2.292:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas.
 »»@gear Definições|Um menu mais simples.
-»»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação.
+»»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação. A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
 »»@layers Ecrã principal|Os botões do telemóvel já não o tapam.
 »»@widget Widgets|Uma cor e Claro ou Escuro para todos os widgets com «Tema do widget», alterável a partir de qualquer um; o tema da app não os altera. Enquanto os avisos não estão disponíveis, o widget mostra a hora dos últimos bons.
-»»@log Registo|Após uma atualização, os erros já analisados deixam de ser contados. Guarda os últimos 14 dias; testa o novo serviço do MeteoAlarm. «Apagar erros analisados» remove para sempre os erros já examinados.
+»»@log Registo|Após uma atualização, os erros já analisados deixam de ser contados. Guarda os últimos 14 dias; testa o novo serviço do MeteoAlarm. «Apagar erros analisados» remove para sempre os erros já examinados. A duração de cada parte de uma transferência.
 »»@roll Avisos|Se o MeteoAlarm não responder, ficam os últimos avisos bons e são pedidos de novo em 3 minutos. A mensagem «os servidores não respondem» desaparece sozinha quando os avisos voltam.
 »»@quake Sismos|A lista guardada aparece logo; se o servidor falhar, mantém-se a última lista boa.
 »»@info Novidades|Um breve resumo da versão e, a pedido, todos os detalhes.

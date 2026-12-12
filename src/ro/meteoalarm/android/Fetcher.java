@@ -37,6 +37,12 @@ final class Fetcher {
 		String source = "";
 		/** Why the forecast did not come (null when it came). */
 		Exception error;
+		/** v2.292: the slow part (warnings, earthquakes) is not done yet / was done; the warnings were not asked (asked less than 15 min ago) / were asked and did not come. */
+		volatile boolean slowPending = true, slowDone, finished;
+		boolean warnSkipped, warnFailed;
+		/** v2.292: the times (ms) of each part, for the "durate" line of the Log; SCREENAT = when the screen showed the forecast. */
+		long t0 = System.currentTimeMillis(), msForecast = -1, msUv = -1, msPollen = -1, msFarm = -1, msWarn = -1, msQuake = -1, fastAt;
+		volatile long screenAt;
 	}
 
 	/** EX in a few words, so the screen can say why the weather did not come. */
@@ -90,13 +96,28 @@ final class Fetcher {
 	 * the first one's result.
 	 */
 	static Result download(Context ctx, Cities.City c) {
+		Result r = fast(ctx, c);
+		slow(ctx, c, r, false);
+		return r;
+	}
+
+	/** v2.292: the slow part (warnings, earthquakes) waits here, never on LOCK, so a slow MeteoAlarm does not hold the next fast part. */
+	private static final Object SLOW_LOCK = new Object();
+	/** v2.292: MeteoAlarm warnings are asked at most this often (pull-down, a new town and the 3-minute retries excepted). */
+	static final long WARN_EVERY_MS = 15 * 60000L;
+
+	/**
+	 * v2.292: the FAST part: forecast, UV, pollen / air, farmer's data. One at a time for the whole app;
+	 * a result of this town newer than 60 s is used again. SLOWPENDING stays true until slow() is done.
+	 */
+	static Result fast(Context ctx, Cities.City c) {
 		synchronized (LOCK) {
 			long now = System.currentTimeMillis();
 			if (last != null && c.key().equals(lastKey) && now - lastAt < SHARE_MS) {
 				Log.i(ctx, "DATE", "descărcarea pentru " + c.name + " tocmai s-a făcut (acum " + (now - lastAt) / 1000 + " s), o folosesc");
 				return last;
 			}
-			Result r = downloadNow(ctx, c);
+			Result r = fastNow(ctx, c);
 			last = r;
 			lastKey = c.key();
 			lastAt = System.currentTimeMillis();
@@ -104,9 +125,14 @@ final class Fetcher {
 		}
 	}
 
-	private static Result downloadNow(Context ctx, Cities.City c) {
+	private static String sec(long ms) {
+		return ms < 0 ? "-" : String.format(java.util.Locale.US, "%.1f", ms / 1000.0).replace('.', ',') + " s";
+	}
+
+	private static Result fastNow(Context ctx, Cities.City c) {
 		Result r = new Result();
 		String tz = tz(c);
+		long t = System.currentTimeMillis();
 		try {
 			String[] f = forecast(ctx, c, tz);
 			r.forecast = f[0];
@@ -118,6 +144,8 @@ final class Fetcher {
 			r.error = e;
 			Log.e(ctx, "DATE", "prognoza " + c.name + " a eșuat: " + reason(e, false), e);
 		}
+		r.msForecast = System.currentTimeMillis() - t;
+		t = System.currentTimeMillis();
 		try {
 			// The extra boxes (UV, humidity, pressure, visibility): from Open-Meteo, unless MET Norway gave them.
 			if (r.forecast != null && r.uv == null) r.uv = Weather.get(Weather.uvUrl(c.lat, c.lon, tz));
@@ -125,7 +153,9 @@ final class Fetcher {
 			r.uv = null;
 			Log.e(ctx, "DATE", "UV a eșuat: " + reason(e, false));
 		}
+		r.msUv = System.currentTimeMillis() - t;
 		if (Parcels.farmer(ctx)) {
+			t = System.currentTimeMillis();
 			try {
 				r.farm = Weather.get(Farm.url(c.lat, c.lon, tz, Farm.KEEP_DAYS, Farm.AHEAD));
 				Farm.parse(r.farm);
@@ -134,40 +164,109 @@ final class Fetcher {
 				r.farm = null;
 				Log.e(ctx, "FERMIER", "prognoza pentru fermieri a eșuat: " + reason(e, false));
 			}
+			r.msFarm = System.currentTimeMillis() - t;
 		}
+		t = System.currentTimeMillis();
 		try {
 			r.pollen = Weather.get(Weather.pollenUrl(c.lat, c.lon));
 		} catch (Exception e) {
 			r.pollen = null;
 			Log.e(ctx, "DATE", "polen / aer a eșuat: " + reason(e, false));
 		}
-		if (c.us()) {
-			// United States (v2.30): the National Weather Service for the town's point.
-			try {
-				r.warn = Weather.get(Nws.url(c.lat, c.lon));
-				List<Warnings.Warn> ws = Nws.parse(r.warn, System.currentTimeMillis());
-				StringBuilder b = new StringBuilder();
-				for (Warnings.Warn w : ws) b.append(b.length() > 0 ? ", " : "").append(w.type);
-				Log.i(ctx, "US", "avertizări NWS OK: " + ws.size() + (ws.isEmpty() ? "" : " (" + b + ")"));
-			} catch (Exception e) {
-				r.warn = null;
-				Log.e(ctx, "US", "avertizările NWS au eșuat: " + reason(e, false));
-			}
-			try {
-				r.quake = Weather.get(Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
-				Log.i(ctx, "US", "cutremure USGS OK: " + quakesOf(r.quake, c).size() + " în 24 h");
-			} catch (Exception e) {
-				r.quake = null;
-				Log.e(ctx, "US", "cutremure USGS a eșuat: " + reason(e, false));
-			}
-			return r;
-		}
-		r.warn = warningsFeed(ctx, c.country);
-		if (r.warn == null) Log.e(ctx, "DATE", "avertizările MeteoAlarm (" + c.country + ") nu au venit" + (feedFail.length() > 0 ? ": " + feedFail : ""));
-		else Log.i(ctx, "DATE", "avertizări MeteoAlarm OK " + r.warn.length() / 1024 + " KB");
-		probeNewApi(ctx, c, r.warn);
-		quakesInto(ctx, c, r);
+		r.msPollen = System.currentTimeMillis() - t;
+		r.fastAt = System.currentTimeMillis();
 		return r;
+	}
+
+	/** v2.292: set by a pull-down: the warnings are asked even if they came less than 15 minutes ago. */
+	static volatile boolean forceWarn;
+
+	/** True when the MeteoAlarm warnings of town C are due: 15 minutes since the last good ones, a new town, or a failure 3 minutes ago. */
+	private static boolean warnDue(Context ctx, Cities.City c, boolean force) {
+		SharedPreferences p = prefs(ctx);
+		long now = System.currentTimeMillis(), ok = p.getLong("warnOk", 0), tried = p.getLong("warnTried", 0);
+		if (force || ok == 0 || !c.key().equals(p.getString("warnCity", "")) || read(ctx, "warn.xml") == null) return true;
+		if (p.getBoolean("warnDown", false)) return now - tried >= WARN_RETRY_MS - 5000L;
+		return now - ok >= WARN_EVERY_MS - 30000L;
+	}
+
+	/**
+	 * v2.292: the SLOW part, on its own thread (never on the screen's): warnings (NWS in the US; MeteoAlarm at most every 15 minutes) and
+	 * earthquakes; then the "durate" line of the Log and the test of the new MeteoAlarm API. Done once per result (FORCE: a pull-down asks the warnings again).
+	 */
+	static void slow(Context ctx, Cities.City c, Result r, boolean force) {
+		synchronized (SLOW_LOCK) {
+			if (r.slowDone && !(force && r.warnSkipped)) return;
+			boolean again = r.slowDone;
+			long t0 = System.currentTimeMillis();
+			if (c.us()) {
+				// United States (v2.30): the National Weather Service for the town's point.
+				try {
+					r.warn = Weather.get(Nws.url(c.lat, c.lon));
+					List<Warnings.Warn> ws = Nws.parse(r.warn, System.currentTimeMillis());
+					StringBuilder b = new StringBuilder();
+					for (Warnings.Warn w : ws) b.append(b.length() > 0 ? ", " : "").append(w.type);
+					Log.i(ctx, "US", "avertizări NWS OK: " + ws.size() + (ws.isEmpty() ? "" : " (" + b + ")"));
+				} catch (Exception e) {
+					r.warn = null;
+					Log.e(ctx, "US", "avertizările NWS au eșuat: " + reason(e, false));
+				}
+				r.msWarn = System.currentTimeMillis() - t0;
+				t0 = System.currentTimeMillis();
+				try {
+					r.quake = Weather.get(Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
+					Log.i(ctx, "US", "cutremure USGS OK: " + quakesOf(r.quake, c).size() + " în 24 h");
+				} catch (Exception e) {
+					r.quake = null;
+					Log.e(ctx, "US", "cutremure USGS a eșuat: " + reason(e, false));
+				}
+				r.msQuake = System.currentTimeMillis() - t0;
+			} else {
+				boolean f = force || forceWarn;
+				forceWarn = false;
+				if (warnDue(ctx, c, f)) {
+					r.warnSkipped = false;
+					prefs(ctx).edit().putLong("warnTried", System.currentTimeMillis()).apply();
+					r.warn = warningsFeed(ctx, c.country, shortWait(ctx, c));
+					r.warnFailed = r.warn == null;
+					if (r.warn == null) Log.e(ctx, "DATE", "avertizările MeteoAlarm (" + c.country + ") nu au venit" + (feedFail.length() > 0 ? ": " + feedFail : ""));
+					else Log.i(ctx, "DATE", "avertizări MeteoAlarm OK " + r.warn.length() / 1024 + " KB");
+				} else {
+					r.warnSkipped = true;
+					Log.i(ctx, "DATE", "avertizările MeteoAlarm sunt de acum " + (System.currentTimeMillis() - prefs(ctx).getLong("warnOk", 0)) / 60000 + " min, le cer din nou după 15 min");
+				}
+				r.msWarn = System.currentTimeMillis() - t0;
+				t0 = System.currentTimeMillis();
+				if (!again) {
+					quakesInto(ctx, c, r);
+					r.msQuake = System.currentTimeMillis() - t0;
+				}
+			}
+			r.slowDone = true;
+			r.slowPending = false;
+		}
+	}
+
+	/** v2.292: good warnings of this town are saved: a short wait (8 s connecting, 15 s reading), else 20 / 30 s. */
+	static boolean shortWait(Context ctx, Cities.City c) {
+		SharedPreferences p = prefs(ctx);
+		return p.getLong("warnOk", 0) > 0 && c.key().equals(p.getString("warnCity", "")) && read(ctx, "warn.xml") != null;
+	}
+
+	/** v2.292: the "durate" line (after the slow part) and the test of the new API, which never delays the screen. */
+	static void finish(Context ctx, Cities.City c, Result r) {
+		if (!r.slowDone || r.finished) return;
+		r.finished = true;
+		{
+			long total = System.currentTimeMillis() - r.t0;
+			StringBuilder b = new StringBuilder("durate: prognoza " + sec(r.msForecast) + " · UV " + sec(r.msUv) + " · polen " + sec(r.msPollen));
+			if (r.msFarm >= 0) b.append(" · fermier ").append(sec(r.msFarm));
+			b.append(" · avertizări ").append(r.warnSkipped ? "sărite" : sec(r.msWarn)).append(" · cutremure ").append(sec(r.msQuake));
+			if (r.screenAt > 0) b.append(" · ecran actualizat după ").append(sec(r.screenAt - r.t0));
+			b.append(" · total ").append(sec(total));
+			Log.i(ctx, "DATE", b.toString());
+		}
+		if (!c.us()) probeNewApi(ctx, c, r.warnFailed ? null : r.warn != null ? r.warn : read(ctx, "warn.xml"));
 	}
 
 	/**
@@ -594,6 +693,10 @@ final class Fetcher {
 	static volatile String feedFail = "";
 
 	static String warningsFeed(Context ctx, String cc) {
+		return warningsFeed(ctx, cc, false);
+	}
+
+	static String warningsFeed(Context ctx, String cc, boolean shortWait) {
 		SharedPreferences prefs = prefs(ctx);
 		List<String> urls = countries(ctx).feeds(cc);
 		String known = prefs.getString("feed_" + cc, null);
@@ -604,7 +707,7 @@ final class Fetcher {
 		feedFail = "";
 		for (String u : urls) {
 			try {
-				String x = Weather.get(u);
+				String x = shortWait ? Weather.get(u, 8000, 15000) : Weather.get(u);
 				if (!u.equals(known)) prefs.edit().putString("feed_" + cc, u).apply();
 				return x;
 			} catch (Exception e) {
@@ -681,8 +784,10 @@ final class Fetcher {
 	 */
 	static synchronized boolean warnsOnly(Context ctx, Cities.City c, long parcel) {
 		if (c == null || c.us()) return true;
-		String x = warningsFeed(ctx, c.country);
+		prefs(ctx).edit().putLong("warnTried", System.currentTimeMillis()).apply();
+		String x = warningsFeed(ctx, c.country, shortWait(ctx, c));
 		if (x == null) {
+			prefs(ctx).edit().putBoolean("warnDown", true).apply();
 			Log.e(ctx, "DATE", "avertizările MeteoAlarm (" + c.country + "): reîncercarea nu a mers" + (feedFail.length() > 0 ? ": " + feedFail : ""));
 			return false;
 		}
@@ -694,8 +799,27 @@ final class Fetcher {
 		return true;
 	}
 
-	/** Keeps on the phone the parts of R that came (for town C). */
+	/** Keeps on the phone the parts of R that came (for town C): the fast and the slow part. */
 	static synchronized void save(Context ctx, Cities.City c, Result r) {
+		writeFast(ctx, c, r);
+		writeSlow(ctx, c, r);
+		// Rain or snow starting, new warnings, earthquakes: notified once (when the user agreed).
+		if (r.forecast != null || r.warn != null || r.quake != null || r.infp != null) Notifier.check(ctx, c);
+	}
+
+	/** v2.292: only the fast part (forecast, UV, pollen, farmer). */
+	static synchronized void saveFast(Context ctx, Cities.City c, Result r) {
+		writeFast(ctx, c, r);
+		if (r.forecast != null) Notifier.check(ctx, c);
+	}
+
+	/** v2.292: only the slow part (warnings, earthquakes). */
+	static synchronized void saveSlow(Context ctx, Cities.City c, Result r) {
+		writeSlow(ctx, c, r);
+		if (r.warn != null || r.quake != null || r.infp != null) Notifier.check(ctx, c);
+	}
+
+	private static void writeFast(Context ctx, Cities.City c, Result r) {
 		long now = System.currentTimeMillis();
 		if (r.forecast != null) {
 			if (r.uv != null) write(ctx, "uv.json", r.uv);
@@ -706,15 +830,17 @@ final class Fetcher {
 		}
 		if (r.pollen != null) write(ctx, "pollen.json", r.pollen);
 		if (r.farm != null) saveFarm(ctx, c, r.farm);
+	}
+
+	private static void writeSlow(Context ctx, Cities.City c, Result r) {
+		long now = System.currentTimeMillis();
 		if (r.warn != null) {
 			write(ctx, "warn.xml", r.warn);
 			prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", now).putBoolean("warnDown", false).apply();
-		} else if (r.forecast != null && c != null && !c.us() && feedFail.length() > 0) {
+		} else if (r.warnFailed && r.forecast != null && c != null && !c.us()) {
 			prefs(ctx).edit().putBoolean("warnDown", true).apply(); // v2.291: the widgets show the time of the last good warnings
 		}
 		saveQuakes(ctx, c, r);
-		// Rain or snow starting, new warnings, earthquakes: notified once (when the user agreed).
-		if (r.forecast != null || r.warn != null || r.quake != null || r.infp != null) Notifier.check(ctx, c);
 	}
 
 	/** The time zone of town C: a US town's own (v2.50, its local time), else the phone's. */

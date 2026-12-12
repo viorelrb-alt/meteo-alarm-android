@@ -1,18 +1,17 @@
-Current version: v.2.291 · 12.12.2026
+Current version: v.2.292 · 12.12.2026
 » In short, what this version brings:
-»@widget Widgets|One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them. While the warnings are unavailable, the widget shows the time of the last good ones.
-»@roll Warnings|The “servers are not answering” notice goes away by itself when the warnings are back.
-»@log Log|Delete analysed errors removes for good the errors already looked into.
+»@update Updates|The forecast shows at once; warnings and earthquakes follow. Warnings are asked at most every 15 minutes. At night, one update an hour; also when the phone is unlocked, if the weather is older than 15 minutes.
+»@log Log|The time taken by each part of a download.
 =- Design|minor improvements.
-»? See all details|Details · v.2.291
-»» In short, what versions 2.280 – 2.291 bring:
+»? See all details|Details · v.2.292
+»» In short, what versions 2.280 – 2.292 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@map Maps|Layers, legend and ▶ the same on all maps.
 »»@gear Settings|A simpler menu.
-»»@update Updates|Downloaded in the browser; its Open starts the install.
+»»@update Updates|Downloaded in the browser; its Open starts the install. The forecast shows at once; warnings and earthquakes follow. Warnings are asked at most every 15 minutes. At night, one update an hour; also when the phone is unlocked, if the weather is older than 15 minutes.
 »»@layers Main screen|The phone’s buttons no longer cover it.
 »»@widget Widgets|One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them. While the warnings are unavailable, the widget shows the time of the last good ones.
-»»@log Log|After an update, the errors already looked into are no longer counted. Keeps the last 14 days; tests the new MeteoAlarm service. Delete analysed errors removes for good the errors already looked into.
+»»@log Log|After an update, the errors already looked into are no longer counted. Keeps the last 14 days; tests the new MeteoAlarm service. Delete analysed errors removes for good the errors already looked into. The time taken by each part of a download.
 »»@roll Warnings|If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes. The “servers are not answering” notice goes away by itself when the warnings are back.
 »»@quake Earthquakes|The saved list shows at once; if the server fails, the last good list stays.
 »»@info What's new|A short summary of the version and, on request, all the details.

@@ -17,12 +17,14 @@ import ro.meteoalarm.android.core.Weather;
 
 /**
  * Brings the weather in the background (Viorel 2026-11-02), for the widgets and so the app opens
- * fresh: every 15 minutes while the screen is on, every 30 minutes with the screen off, not at all
- * between sunset and sunrise while the screen is off (it waits for the screen to come on), and
+ * fresh: every 15 minutes while the screen is on, every 30 minutes with the screen off, once an hour
+ * between sunset and sunrise while the screen is off (v2.292), when the phone is unlocked if the weather is older than 15 minutes, and
  * every hour below 25% battery when not charging. With the app open, the app refreshes itself.
  */
 public final class Refresher extends BroadcastReceiver {
 	static final long SCREEN_ON_MS = 15 * 60000L, SCREEN_OFF_MS = 30 * 60000L, LOW_BATTERY_MS = 60 * 60000L;
+	/** v2.292 (Viorel 12.12): at night with the screen off, once an hour (it was a full pause until the screen came on). */
+	static final long NIGHT_MS = 60 * 60000L;
 	static final int LOW_BATTERY = 25;
 	private static final String ACTION = "ro.meteoalarm.android.REFRESH";
 	/** v2.030 (Viorel): the light earthquake check, every 10 minutes, also at night with the screen off. */
@@ -79,6 +81,25 @@ public final class Refresher extends BroadcastReceiver {
 		// v2.151: the work runs in RefreshJob (a broadcast is stopped by Android after a short while).
 		schedule(app);
 		RefreshJob.start(app, act.endsWith("REFRESH") ? "alarmă" : act.endsWith(".NET") ? "rețea revenită" : act.endsWith("REPLACED") ? "actualizare" : act.endsWith("COMPLETED") ? "pornire" : act);
+	}
+
+	/** v2.292 (Viorel 12.12): the phone was unlocked; if the weather is older than 15 minutes and the app is not open, a refresh now. */
+	static void onUnlock(Context app) {
+		try {
+			if (MainActivity.onScreen) return;
+			SharedPreferences p = Fetcher.prefs(app);
+			long now = System.currentTimeMillis();
+			long age = now - p.getLong("fetched", 0);
+			if (age < SCREEN_ON_MS) {
+				Log.i(app, "FUNDAL", "deblocare · vremea are " + age / 60000 + " min, nu descarc");
+				return;
+			}
+			if (now - p.getLong("bgTried", 0) < Fetcher.WARN_RETRY_MS) return; // a try failed a moment ago
+			Log.i(app, "FUNDAL", "deblocare · vremea are " + (p.getLong("fetched", 0) == 0 ? "?" : String.valueOf(age / 60000)) + " min, descarc");
+			RefreshJob.start(app, "deblocare");
+		} catch (Exception e) {
+			Log.e(app, "FUNDAL", "deblocare", e);
+		}
 	}
 
 	/** v2.151: the background work, run by RefreshJob. */
@@ -143,10 +164,10 @@ public final class Refresher extends BroadcastReceiver {
 		return false;
 	}
 
-	/** How often now (ms), 0 = paused (night, screen off). */
+	/** How often now (ms). */
 	private static long every(boolean[] st) {
 		if (st.length > 3 && st[3]) return STORM_MS;
-		if (!st[0] && st[2]) return 0;
+		if (!st[0] && st[2]) return NIGHT_MS;
 		if (st[1]) return LOW_BATTERY_MS;
 		return st[0] ? SCREEN_ON_MS : SCREEN_OFF_MS;
 	}
@@ -155,13 +176,9 @@ public final class Refresher extends BroadcastReceiver {
 	private static void refresh(Context ctx, String why) {
 		boolean[] st = state(ctx);
 		long every = every(st);
-		String state = (st[0] ? "ecran aprins" : "ecran stins") + (st[1] ? ", baterie sub 25%" : "") + (st[2] ? ", noapte" : ", zi") + (st[3] ? ", TORNADĂ: la 5 min" : "");
+		String state = (st[0] ? "ecran aprins" : "ecran stins") + (st[1] ? ", baterie sub 25%" : "") + (st[2] ? (st[0] ? ", noapte" : ", noapte, la 60 min") : ", zi") + (st[3] ? ", TORNADĂ: la 5 min" : "");
 		if (MainActivity.onScreen) {
 			Log.i(ctx, "FUNDAL", why + " · " + state + " · aplicația e deschisă, se ocupă ea");
-			return;
-		}
-		if (every == 0) {
-			Log.i(ctx, "FUNDAL", why + " · " + state + " · pauză până se aprinde ecranul");
 			return;
 		}
 		SharedPreferences p = Fetcher.prefs(ctx);
@@ -179,9 +196,12 @@ public final class Refresher extends BroadcastReceiver {
 			if (age < every - 60000L) Log.i(ctx, "FUNDAL", why + " · " + state + " · vremea are " + age / 60000 + " min, următoarea la " + every / 60000 + " min");
 			else {
 				Log.i(ctx, "FUNDAL", why + " · " + state + " · descarc pentru " + c.name);
+				long t0 = System.currentTimeMillis();
 				Fetcher.Result r = Fetcher.download(ctx, c);
 				Fetcher.save(ctx, c, r);
-				if (r.forecast != null && !c.us() && r.warn == null) {
+				Fetcher.finish(ctx, c, r);
+				Log.i(ctx, "FUNDAL", why + " · descărcare din fundal gata în " + (System.currentTimeMillis() - t0) / 1000 + "," + (System.currentTimeMillis() - t0) / 100 % 10 + " s" + (r.forecast == null ? " (prognoza nu a venit)" : ""));
+				if (r.forecast != null && !c.us() && r.warnFailed) {
 					p.edit().putInt("warnTries", 0).apply();
 					scheduleWarn(ctx);
 				}
@@ -280,8 +300,7 @@ public final class Refresher extends BroadcastReceiver {
 	}
 
 	/**
-	 * The next look. Paused (night, screen off): an alarm that does not wake the phone, so it comes
-	 * as soon as the phone is woken (the screen on), then it fetches if the weather is old.
+	 * The next look (v2.292: also at night with the screen off, once an hour).
 	 */
 	static void schedule(Context ctx) {
 		AlarmManager am = (AlarmManager) ctx.getSystemService(Context.ALARM_SERVICE);
@@ -292,14 +311,11 @@ public final class Refresher extends BroadcastReceiver {
 		boolean[] st = state(ctx);
 		long every = every(st), at = System.currentTimeMillis();
 		try {
-			if (every == 0) am.set(AlarmManager.RTC, at + SCREEN_ON_MS, pi);
-			else {
-				// When the weather was fetched counts: the next one when it is due.
-				SharedPreferences p = Fetcher.prefs(ctx);
-				long due = Math.max(at + 60000L, Math.max(p.getLong("fetched", 0), p.getLong("bgTried", 0)) + every);
-				if (!NetJob.online(ctx)) due = at + every;
-				am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, Math.min(due, at + every), pi);
-			}
+			// When the weather was fetched counts: the next one when it is due.
+			SharedPreferences p = Fetcher.prefs(ctx);
+			long due = Math.max(at + 60000L, Math.max(p.getLong("fetched", 0), p.getLong("bgTried", 0)) + every);
+			if (!NetJob.online(ctx)) due = at + every;
+			am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, Math.min(due, at + every), pi);
 		} catch (Exception e) {
 			Log.e(ctx, "FUNDAL", "alarma nu a putut fi pusă", e);
 		}

@@ -1,18 +1,17 @@
-Nuværende version: v.2.291 · 12.12.2026
+Nuværende version: v.2.292 · 12.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@widget Widgets|Én farve og Lys eller Mørk for alle widgets med „Widget-tema“, ændres fra enhver af dem; appens tema ændrer dem ikke. Så længe advarslerne ikke er tilgængelige, viser widget'en tidspunktet for de sidste gode.
-»@roll Varsler|Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
-»@log Log|„Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået.
+»@update Opdateringer|Vejrudsigten vises med det samme; advarsler og jordskælv kommer bagefter. Advarsler hentes højst hvert 15. minut. Om natten én opdatering i timen; også når telefonen låses op, hvis vejret er ældre end 15 minutter.
+»@log Log|Tiden for hver del af en hentning.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.291
-»» Kort fortalt, hvad version 2.280 – 2.291 bringer:
+»? Se alle detaljer|Detaljer · v.2.292
+»» Kort fortalt, hvad version 2.280 – 2.292 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
 »»@gear Indstillinger|En enklere menu.
-»»@update Opdateringer|Hentes i browseren; Åbn starter installationen.
+»»@update Opdateringer|Hentes i browseren; Åbn starter installationen. Vejrudsigten vises med det samme; advarsler og jordskælv kommer bagefter. Advarsler hentes højst hvert 15. minut. Om natten én opdatering i timen; også når telefonen låses op, hvis vejret er ældre end 15 minutter.
 »»@layers Hovedskærm|Telefonens knapper dækker den ikke længere.
 »»@widget Widgets|Én farve og Lys eller Mørk for alle widgets med „Widget-tema“, ændres fra enhver af dem; appens tema ændrer dem ikke. Så længe advarslerne ikke er tilgængelige, viser widget'en tidspunktet for de sidste gode.
-»»@log Log|Efter en opdatering tælles fejl, der allerede er gennemgået, ikke mere. Gemmer de seneste 14 dage; tester den nye MeteoAlarm-tjeneste. „Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået.
+»»@log Log|Efter en opdatering tælles fejl, der allerede er gennemgået, ikke mere. Gemmer de seneste 14 dage; tester den nye MeteoAlarm-tjeneste. „Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået. Tiden for hver del af en hentning.
 »»@roll Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter. Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
 »»@quake Jordskælv|Den gemte liste vises med det samme; ved serverfejl bliver den sidste gode liste stående.
 »»@info Nyheder|Et kort resumé af versionen og, ved behov, alle detaljerne.

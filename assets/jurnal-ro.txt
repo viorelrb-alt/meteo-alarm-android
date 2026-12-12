@@ -1,18 +1,17 @@
-Versiunea curentă: v.2.291 · 12.12.2026
+Versiunea curentă: v.2.292 · 12.12.2026
 » Pe scurt, ce aduce această versiune:
-»@widget Widget-uri|O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă. Cât timp avertizările nu sunt disponibile, widgetul arată ora ultimelor avertizări bune.
-»@roll Avertizări|Mesajul „serverele nu răspund” dispare singur când avertizările revin.
-»@log Jurnal|Șterge erorile analizate elimină definitiv erorile deja analizate.
+»@update Actualizări|Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
+»@log Jurnal|Durata fiecărei părți a descărcării.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.291
-»» Pe scurt, ce aduce versiunea 2.280 – 2.291:
+»? Vezi toate detaliile|Detalii · v.2.292
+»» Pe scurt, ce aduce versiunea 2.280 – 2.292:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
-»»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”.
+»»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
 »»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
 »»@widget Widget-uri|O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă. Cât timp avertizările nu sunt disponibile, widgetul arată ora ultimelor avertizări bune.
-»»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără. Păstrează ultimele 14 zile; testează noul serviciu MeteoAlarm. Șterge erorile analizate elimină definitiv erorile deja analizate.
+»»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără. Păstrează ultimele 14 zile; testează noul serviciu MeteoAlarm. Șterge erorile analizate elimină definitiv erorile deja analizate. Durata fiecărei părți a descărcării.
 »»@roll Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute. Mesajul „serverele nu răspund” dispare singur când avertizările revin.
 »»@quake Cutremure|Lista salvată se vede imediat; la o eroare de server rămâne ultima listă bună.
 »»@info Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.

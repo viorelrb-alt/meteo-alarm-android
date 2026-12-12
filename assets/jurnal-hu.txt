@@ -1,18 +1,17 @@
-Jelenlegi verzió: v.2.291 · 12.12.2026
+Jelenlegi verzió: v.2.292 · 12.12.2026
 » Röviden, mit hoz ez a verzió:
-»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja.
-»@roll Figyelmeztetések|A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
-»@log Napló|Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat.
+»@update Frissítések|Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
+»@log Napló|A letöltés egyes részeinek időtartama.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.291
-»» Röviden, mit hoznak a 2.280 – 2.291 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.292
+»» Röviden, mit hoznak a 2.280 – 2.292 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.
-»»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést.
+»»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
 »»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja.
-»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását. Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat.
+»»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását. Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat. A letöltés egyes részeinek időtartama.
 »»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
 »»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.

@@ -1,18 +1,17 @@
-Nuvarande version: v.2.291 · 12.12.2026
+Nuvarande version: v.2.292 · 12.12.2026
 » Kort sagt, vad den här versionen ger:
-»@widget Widgetar|En färg och Ljus eller Mörk för alla widgetar med ”Widgettema”, ändras från vilken som helst; appens tema ändrar dem inte. Så länge varningarna inte är tillgängliga visar widgeten tiden för de senaste goda.
-»@roll Varningar|Meddelandet ”servrarna svarar inte” försvinner av sig självt när varningarna är tillbaka.
-»@log Logg|”Radera analyserade fel” tar bort de redan granskade felen för gott.
+»@update Uppdateringar|Prognosen visas direkt; varningar och jordbävningar kommer efteråt. Varningar hämtas högst var 15:e minut. På natten en uppdatering i timmen; också när telefonen låses upp, om vädret är äldre än 15 minuter.
+»@log Logg|Tiden för varje del av en hämtning.
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.291
-»» Kort sagt, vad version 2.280 – 2.291 ger:
+»? Visa alla detaljer|Detaljer · v.2.292
+»» Kort sagt, vad version 2.280 – 2.292 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
 »»@gear Inställningar|En enklare meny.
-»»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen.
+»»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen. Prognosen visas direkt; varningar och jordbävningar kommer efteråt. Varningar hämtas högst var 15:e minut. På natten en uppdatering i timmen; också när telefonen låses upp, om vädret är äldre än 15 minuter.
 »»@layers Huvudskärm|Telefonens knappar täcker den inte längre.
 »»@widget Widgetar|En färg och Ljus eller Mörk för alla widgetar med ”Widgettema”, ändras från vilken som helst; appens tema ändrar dem inte. Så länge varningarna inte är tillgängliga visar widgeten tiden för de senaste goda.
-»»@log Logg|Efter en uppdatering räknas fel som redan granskats inte längre. Sparar de senaste 14 dagarna; testar den nya MeteoAlarm-tjänsten. ”Radera analyserade fel” tar bort de redan granskade felen för gott.
+»»@log Logg|Efter en uppdatering räknas fel som redan granskats inte längre. Sparar de senaste 14 dagarna; testar den nya MeteoAlarm-tjänsten. ”Radera analyserade fel” tar bort de redan granskade felen för gott. Tiden för varje del av en hämtning.
 »»@roll Varningar|Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter. Meddelandet ”servrarna svarar inte” försvinner av sig självt när varningarna är tillbaka.
 »»@quake Jordbävningar|Den sparade listan visas direkt; vid serverfel finns den senaste goda listan kvar.
 »»@info Nyheter|En kort sammanfattning av versionen och, vid behov, alla detaljer.
