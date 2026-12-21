@@ -1,16 +1,17 @@
-Trenutačna verzija: v.2.292 · 12.12.2026
+Trenutačna verzija: v.2.300 · 21.12.2026
 » Ukratko, što donosi ova verzija:
-»@update Ažuriranja|Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
-»@log Dnevnik|Trajanje svakog dijela preuzimanja.
+»@widget Widgeti|Mjesto prati položaj telefona (zadano) ili ostaje na odabranom, za svaki widget. Sve postavke u jednom prozoru, s pregledom uvijek na vidiku.
+»@check Dopuštenja|„Dopusti cijelo vrijeme”, da widgeti prate vaš položaj dok je aplikacija zatvorena.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.292
-»» Ukratko, što donose verzije 2.280 – 2.292:
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.300
+»» Ukratko, što donose verzije 2.280 – 2.300:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
 »»@gear Postavke|Jednostavniji izbornik.
 »»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju. Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
 »»@layers Glavni zaslon|Tipke telefona ga više ne prekrivaju.
-»»@widget Widgeti|Jedna boja i Svijetla ili Tamna za sve widgete s „Temom widgeta“, mijenja se iz bilo kojeg; tema aplikacije ih ne mijenja. Dok upozorenja nisu dostupna, widget prikazuje vrijeme posljednjih dobrih.
+»»@widget Widgeti|Jedna boja i Svijetla ili Tamna za sve widgete s „Temom widgeta“, mijenja se iz bilo kojeg; tema aplikacije ih ne mijenja. Dok upozorenja nisu dostupna, widget prikazuje vrijeme posljednjih dobrih. Mjesto prati položaj telefona (zadano) ili ostaje na odabranom, za svaki widget. Sve postavke u jednom prozoru, s pregledom uvijek na vidiku.
+»»@check Dopuštenja|„Dopusti cijelo vrijeme”, da widgeti prate vaš položaj dok je aplikacija zatvorena.
 »»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje. Čuva posljednjih 14 dana; testira novu uslugu MeteoAlarma. „Obriši analizirane pogreške“ trajno uklanja već provjerene pogreške. Trajanje svakog dijela preuzimanja.
 »»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute. Poruka „poslužitelji ne odgovaraju“ nestaje sama kad se upozorenja vrate.
 »»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
@@ -35,9 +36,11 @@ Trenutačna verzija: v.2.292 · 12.12.2026
 - Nakon novog preuzimanja stari APK ide u koš.
 - Možeš preskočiti verziju.
 @widget WIDGETI
+- Mjesto: prati vaš položaj ili ostaje na odabranom; postavke se otvaraju na mjestu.
 - Ukras prema vremenu: snijeg, magla, kiša, sunce…
 - Dodir: aplikacija, osvježavanje ili kompas.
 @check PRIJE POČETKA
+- Dopusti cijelo vrijeme: lokacija u pozadini, za widgete.
 - Sva dopuštenja na jednoj stranici.
 @gear POSTAVKE
 - Bez Naprednih funkcija: Poljoprivrednik i Dopuštenja u Sustav i podrška; Potresi i Widgeti u Upozorenja i ponašanje.

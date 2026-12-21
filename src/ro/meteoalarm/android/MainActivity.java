@@ -2062,7 +2062,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	// and, while refused, again only after an app update (never at every start). After two refusals
 	// Android no longer shows its question: then the button opens the phone's settings.
 
-	private static final int REQ_LOC = 1, REQ_NOTIFY = 2;
+	private static final int REQ_LOC = 1, REQ_NOTIFY = 2, REQ_BGLOC = 3;
 	/** The consents asked one after the other (location, then notifications). */
 	private boolean chain;
 
@@ -2077,12 +2077,14 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			public boolean missing(int row) {
 				if (row == FirstAsks.LOC) return !Locator.allowed(MainActivity.this);
 				if (row == FirstAsks.NOTIFY) return !Notifier.on(MainActivity.this) && !prefs.getBoolean("notifyUserOff", false);
+				if (row == FirstAsks.BGLOC) return !Locator.background(MainActivity.this);
 				return !batteryFree();
 			}
 
 			public boolean blocked(int row) {
 				if (row == FirstAsks.LOC) return prefs.getBoolean("locBlocked", false);
 				if (row == FirstAsks.NOTIFY) return prefs.getBoolean("notifyBlocked", false) || hasNotifyPermission() && !Notifier.allowed(MainActivity.this);
+				if (row == FirstAsks.BGLOC) return prefs.getBoolean("bgLocBlocked", false);
 				return false;
 			}
 
@@ -2097,6 +2099,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						requestPermissions(new String[] { Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION }, REQ_LOC);
 					}
 				} else if (row == FirstAsks.NOTIFY) askNotify();
+				else if (row == FirstAsks.BGLOC) askBackgroundLocation();
 				else askBattery();
 			}
 
@@ -2105,6 +2108,25 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 		});
 		return firstAsks;
+	}
+
+	/**
+	 * v2.300 (Viorel 21.12): "Allow all the time", for the widgets that follow the position. The
+	 * location while using the app comes first; then Android's question (on Android 11+ its
+	 * settings page); after a refusal, the app's settings (Permissions › Location).
+	 */
+	private void askBackgroundLocation() {
+		if (!Locator.allowed(this)) {
+			Log.i(this, "ACORD", "localizare tot timpul: întâi localizarea cât folosești aplicația");
+			requestPermissions(new String[] { Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION }, REQ_LOC);
+			return;
+		}
+		if (prefs.getBoolean("bgLocBlocked", false)) {
+			openSettings(false);
+			return;
+		}
+		Log.i(this, "ACORD", "localizare tot timpul: cerere sistem");
+		requestPermissions(new String[] { "android.permission.ACCESS_BACKGROUND_LOCATION" }, REQ_BGLOC);
 	}
 
 	/** v2.240: the phone does not hold the app back to save the battery (Android 6+). */
@@ -2303,6 +2325,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	}
 
 	private void permResult(int code) {
+		if (code == REQ_BGLOC) {
+			boolean ok = Locator.background(this);
+			// Not allowed: the next time straight to the app's settings (Android may not ask again).
+			prefs.edit().putBoolean("bgLocBlocked", !ok).apply();
+			Log.i(this, "ACORD", "localizare tot timpul: " + (ok ? "permisă" : "nepermisă"));
+			return;
+		}
 		if (code == REQ_NOTIFY) {
 			if (hasNotifyPermission()) {
 				askNotify();
@@ -2985,6 +3014,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				else Log.i(MainActivity.this, "LOC", "fără schimbare" + (stale ? " (poziție veche, punctul rămâne)" : "") + ": " + now + tail);
 				if (moved || first || nudge) {
 					setCity(here, false);
+					Follow.fromApp(MainActivity.this, here); // v2.300: the widgets that follow the position too
 					if (first) {
 						prefs.edit().putBoolean("firstFound", true).apply();
 						Log.i(MainActivity.this, "LOC", "prima localitate găsită: " + here.label() + " setată + adăugată la favorite");
@@ -5351,6 +5381,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Trei linii colorate pentru codurile de avertizare, pe toate widget-urile. Fără coduri: o linie albastră cu prima informare încă valabilă (ex. Brumă)."));
 		help.entry(mini("gear"), Tr.t("Widget settings", "Setările widget-ului"), Tr.t("Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.",
 				"Ține apăsat pe widget › Setări sau ⚙︎ › Alerte & Comportament › Widget-uri: localitatea, fundalul, culorile, culoarea fontului, decorul și atingerea."));
+		help.entry(mini("locate"), Tr.t("Widget town", "Localitatea widgetului"), Tr.t("In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.",
+				"În setările widget-ului: Urmează poziția mea (implicit) sau Rămâne pe localitatea aleasă. Urmând poziția, la fiecare reîmprospătare widgetul ia localitatea ultimei poziții a telefonului, ca la busolă; cu aplicația închisă are nevoie de Permisiuni › Permite tot timpul."));
+		help.entry(mini("gear"), Tr.t("Settings in one window", "Setări într-o singură fereastră"), Tr.t("Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.",
+				"Fiecare setare se deschide pe loc, iar restul coboară; ▲ o restrânge, sau se restrânge singură la 7 secunde după alegere. Previzualizarea rămâne la vedere."));
 		help.entry(mini("palette"), Tr.t("Widget theme", "Temă widget"), Tr.t("One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.",
 				"O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă."));
 		help.entry(mini("widget"), Tr.t("Weather decoration", "Decor după vreme"), Tr.t("On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.",

@@ -1,16 +1,17 @@
-Versão atual: v.2.292 · 12.12.2026
+Versão atual: v.2.300 · 21.12.2026
 » Em resumo, o que traz esta versão:
-»@update Atualizações|A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
-»@log Registo|A duração de cada parte de uma transferência.
+»@widget Widgets|A localidade segue a posição do telefone (predefinido) ou fica na escolhida, para cada widget. Todas as definições numa só janela, com a pré-visualização sempre à vista.
+»@check Permissões|«Permitir o tempo todo», para os widgets seguirem a tua posição com a app fechada.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.292
-»» Em resumo, o que trazem as versões 2.280 – 2.292:
+»? Ver todos os detalhes|Detalhes · v.2.300
+»» Em resumo, o que trazem as versões 2.280 – 2.300:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas.
 »»@gear Definições|Um menu mais simples.
 »»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação. A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
 »»@layers Ecrã principal|Os botões do telemóvel já não o tapam.
-»»@widget Widgets|Uma cor e Claro ou Escuro para todos os widgets com «Tema do widget», alterável a partir de qualquer um; o tema da app não os altera. Enquanto os avisos não estão disponíveis, o widget mostra a hora dos últimos bons.
+»»@widget Widgets|Uma cor e Claro ou Escuro para todos os widgets com «Tema do widget», alterável a partir de qualquer um; o tema da app não os altera. Enquanto os avisos não estão disponíveis, o widget mostra a hora dos últimos bons. A localidade segue a posição do telefone (predefinido) ou fica na escolhida, para cada widget. Todas as definições numa só janela, com a pré-visualização sempre à vista.
+»»@check Permissões|«Permitir o tempo todo», para os widgets seguirem a tua posição com a app fechada.
 »»@log Registo|Após uma atualização, os erros já analisados deixam de ser contados. Guarda os últimos 14 dias; testa o novo serviço do MeteoAlarm. «Apagar erros analisados» remove para sempre os erros já examinados. A duração de cada parte de uma transferência.
 »»@roll Avisos|Se o MeteoAlarm não responder, ficam os últimos avisos bons e são pedidos de novo em 3 minutos. A mensagem «os servidores não respondem» desaparece sozinha quando os avisos voltam.
 »»@quake Sismos|A lista guardada aparece logo; se o servidor falhar, mantém-se a última lista boa.
@@ -35,9 +36,11 @@ Versão atual: v.2.292 · 12.12.2026
 - Após uma nova transferência, o APK antigo vai para o lixo.
 - Podes saltar uma versão.
 @widget WIDGETS
+- Localidade: segue a tua posição ou fica na escolhida; as definições abrem no próprio lugar.
 - Decoração conforme o tempo: neve, nevoeiro, chuva, sol…
 - Um toque: a app, atualizar ou a bússola.
 @check ANTES DE COMEÇAR
+- Permitir o tempo todo: localização em segundo plano, para os widgets.
 - Todas as permissões numa página.
 @gear DEFINIÇÕES
 - Sem Funções avançadas: Agricultor e Permissões em Sistema e suporte; Sismos e Widgets em Alertas e comportamento.

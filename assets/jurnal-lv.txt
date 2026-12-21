@@ -1,16 +1,17 @@
-Pašreizējā versija: v.2.292 · 12.12.2026
+Pašreizējā versija: v.2.300 · 21.12.2026
 » Īsumā, ko sniedz šī versija:
-»@update Atjauninājumi|Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
-»@log Žurnāls|Katras lejupielādes daļas ilgums.
+»@widget Logrīki|Vieta seko tālruņa pozīcijai (noklusējums) vai paliek izvēlētajā, katram logrīkam. Visi iestatījumi vienā logā, priekšskatījums vienmēr redzams.
+»@check Atļaujas|“Atļaut vienmēr”, lai logrīki sekotu jūsu pozīcijai ar aizvērtu lietotni.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.292
-»» Īsumā, ko sniedz versijas 2.280 – 2.292:
+»? Skatīt visas detaļas|Detaļas · v.2.300
+»» Īsumā, ko sniedz versijas 2.280 – 2.300:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
 »»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu. Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
 »»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
-»»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku.
+»»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku. Vieta seko tālruņa pozīcijai (noklusējums) vai paliek izvēlētajā, katram logrīkam. Visi iestatījumi vienā logā, priekšskatījums vienmēr redzams.
+»»@check Atļaujas|“Atļaut vienmēr”, lai logrīki sekotu jūsu pozīcijai ar aizvērtu lietotni.
 »»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas. Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu. „Dzēst analizētās kļūdas“ neatgriezeniski noņem jau pārbaudītās kļūdas. Katras lejupielādes daļas ilgums.
 »»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm. Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
 »»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
@@ -35,9 +36,11 @@ Pašreizējā versija: v.2.292 · 12.12.2026
 - Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
 - Versiju var izlaist.
 @widget LOGRĪKI
+- Vieta: seko jūsu pozīcijai vai paliek izvēlētajā; iestatījumi atveras savā vietā.
 - Rotājums pēc laikapstākļiem: sniegs, migla, lietus, saule…
 - Pieskāriens: lietotne, atjaunošana vai kompass.
 @check PIRMS SĀKAT
+- Atļaut vienmēr: atrašanās vieta fonā, logrīkiem.
 - Visas atļaujas vienā lapā.
 @gear IESTATĪJUMI
 - Vairs nav Papildu funkciju: Lauksaimnieks un Atļaujas sadaļā Sistēma un atbalsts; Zemestrīces un Logrīki sadaļā Brīdinājumi un darbība.

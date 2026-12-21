@@ -1,16 +1,17 @@
-Dabartinė versija: v.2.292 · 12.12.2026
+Dabartinė versija: v.2.300 · 21.12.2026
 » Trumpai, ką atneša ši versija:
-»@update Atnaujinimai|Prognozė rodoma iškart; įspėjimai ir žemės drebėjimai ateina vėliau. Įspėjimų prašoma ne dažniau kaip kas 15 minučių. Naktį – vienas atnaujinimas per valandą; taip pat atrakinus telefoną, jei orų duomenys senesni nei 15 minučių.
-»@log Žurnalas|Kiekvienos atsisiuntimo dalies trukmė.
+»@widget Valdikliai|Vietovė seka telefono padėtį (numatyta) arba lieka pasirinktoje, kiekvienam valdikliui. Visi nustatymai viename lange, peržiūra visada matoma.
+»@check Leidimai|„Leisti visada“, kad valdikliai sektų jūsų padėtį uždarius programą.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.292
-»» Trumpai, ką atneša 2.280 – 2.292 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.300
+»» Trumpai, ką atneša 2.280 – 2.300 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
 »»@gear Nustatymai|Paprastesnis meniu.
 »»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą. Prognozė rodoma iškart; įspėjimai ir žemės drebėjimai ateina vėliau. Įspėjimų prašoma ne dažniau kaip kas 15 minučių. Naktį – vienas atnaujinimas per valandą; taip pat atrakinus telefoną, jei orų duomenys senesni nei 15 minučių.
 »»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
-»»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką.
+»»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką. Vietovė seka telefono padėtį (numatyta) arba lieka pasirinktoje, kiekvienam valdikliui. Visi nustatymai viename lange, peržiūra visada matoma.
+»»@check Leidimai|„Leisti visada“, kad valdikliai sektų jūsų padėtį uždarius programą.
 »»@log Žurnalas|Po atnaujinimo jau peržiūrėtos klaidos nebeskaičiuojamos. Išsaugo pastarąsias 14 dienų; išbando naują „MeteoAlarm“ paslaugą. „Ištrinti išanalizuotas klaidas“ visam laikui pašalina jau peržiūrėtas klaidas. Kiekvienos atsisiuntimo dalies trukmė.
 »»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių. Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
 »»@quake Žemės drebėjimai|Išsaugotas sąrašas rodomas iš karto; serveriui nepavykus, lieka paskutinis geras sąrašas.
@@ -35,9 +36,11 @@ Dabartinė versija: v.2.292 · 12.12.2026
 - Po naujo atsisiuntimo senas APK keliauja į šiukšlinę.
 - Versiją gali praleisti.
 @widget VALDIKLIAI
+- Vietovė: seka jūsų padėtį arba lieka pasirinktoje; nustatymai atsidaro vietoje.
 - Papuošimas pagal orus: sniegas, rūkas, lietus, saulė…
 - Palietimas: programa, atnaujinimas arba kompasas.
 @check PRIEŠ PRADĖDAMI
+- Leisti visada: vietovė fone, valdikliams.
 - Visi leidimai viename puslapyje.
 @gear NUSTATYMAI
 - Nebėra Išplėstinių funkcijų: Ūkininkas ir Leidimai skiltyje Sistema ir pagalba; Žemės drebėjimai ir Valdikliai skiltyje Įspėjimai ir elgsena.

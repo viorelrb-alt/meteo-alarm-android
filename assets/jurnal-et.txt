@@ -1,16 +1,17 @@
-Praegune versioon: v.2.292 · 12.12.2026
+Praegune versioon: v.2.300 · 21.12.2026
 » Lühidalt, mida see versioon toob:
-»@update Uuendused|Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
-»@log Logi|Allalaadimise iga osa kestus.
+»@widget Vidinad|Asula järgib telefoni asukohta (vaikimisi) või jääb valitule, iga vidina jaoks. Kõik seaded ühes aknas, eelvaade alati nähtaval.
+»@check Load|„Luba alati“, et vidinad järgiksid sinu asukohta suletud rakendusega.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.292
-»» Lühidalt, mida toovad versioonid 2.280 – 2.292:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.300
+»» Lühidalt, mida toovad versioonid 2.280 – 2.300:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »»@gear Seaded|Lihtsam menüü.
 »»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
 »»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
-»»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega.
+»»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega. Asula järgib telefoni asukohta (vaikimisi) või jääb valitule, iga vidina jaoks. Kõik seaded ühes aknas, eelvaade alati nähtaval.
+»»@check Load|„Luba alati“, et vidinad järgiksid sinu asukohta suletud rakendusega.
 »»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust. „Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt. Allalaadimise iga osa kestus.
 »»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast. Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
 »»@quake Maavärinad|Salvestatud nimekiri on kohe nähtav; serveri vea korral jääb alles viimane hea nimekiri.
@@ -35,9 +36,11 @@ Praegune versioon: v.2.292 · 12.12.2026
 - Pärast uut allalaadimist läheb vana APK prügikasti.
 - Versiooni saab vahele jätta.
 @widget VIDINAD
+- Asula: järgib sinu asukohta või jääb valitule; seaded avanevad omal kohal.
 - Kaunistus ilma järgi: lumi, udu, vihm, päike…
 - Puudutus: rakendus, värskendus või kompass.
 @check ENNE ALUSTAMIST
+- Luba alati: asukoht taustal, vidinate jaoks.
 - Kõik load ühel lehel.
 @gear SEADED
 - Täpsemaid funktsioone pole: Põllumees ja Load kohas Süsteem ja tugi; Maavärinad ja Vidinad kohas Hoiatused ja käitumine.

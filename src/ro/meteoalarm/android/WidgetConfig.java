@@ -44,7 +44,7 @@ public final class WidgetConfig extends Activity {
 	private boolean en, dark;
 	private float dp;
 	private ImageView preview;
-	private TextView townText, colorsValue, fontValue, alphaText;
+	private TextView alphaText;
 	private SeekBar alpha;
 	private Switch bgSwitch;
 	private Cities cities;
@@ -120,7 +120,7 @@ public final class WidgetConfig extends Activity {
 		AppWidgetManager m = AppWidgetManager.getInstance(this);
 		int[] f = Widget.frame(this, m, wid, new StringBuilder());
 		int k = Widget.kind(this, m, wid, f[0], f[1]);
-		Widget.Data d = Widget.data(this, Widget.Set.of(this, wid).town);
+		Widget.Data d = Widget.data(this, Widget.townKey(this, Widget.Set.of(this, wid)));
 		String n = Widget.NAMES[k] + (k == 4 ? Tr.t(" · days", " · zile") : k == 6 ? Tr.t(" · list", " · listă") : "");
 		return n + (d.c != null ? " · " + d.c.name : "");
 	}
@@ -203,10 +203,31 @@ public final class WidgetConfig extends Activity {
 		return new TextView[] { t, v };
 	}
 
-	private TextView colorsTitle;
-
 	private static int lastOpenId = -1;
 	private static long lastOpenAt;
+
+	/**
+	 * v2.300 (Viorel 21.12): everything in this one window. The preview stays in sight (on top, at
+	 * the left in landscape); each setting opens in place (the rest moves down), with ▲ to close it,
+	 * and closes by itself 7 seconds after a choice.
+	 */
+	private String opened = "";
+	/** The town's list: 0 the app's town and the favourites, 1 the counties / countries, 2 the towns of one. */
+	private int townStep;
+	private List<Cities.City> townsIn;
+	private LinearLayout opts;
+	private ScrollView optScroll;
+	private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
+	private static final long CLOSE_MS = 7000;
+	private final Runnable autoClose = new Runnable() {
+		public void run() {
+			if (opened.length() == 0) return;
+			Log.i(WidgetConfig.this, "WIDGET", "#" + id + " setări: " + opened + " restrâns singur după 7 s");
+			opened = "";
+			townStep = 0;
+			rebuild();
+		}
+	};
 
 	private void open(int widgetId) {
 		id = widgetId;
@@ -221,191 +242,58 @@ public final class WidgetConfig extends Activity {
 		lastOpenId = id;
 		lastOpenAt = now;
 		loadCities();
+		opened = "";
+		townStep = 0;
+		ui.removeCallbacks(autoClose);
 		int pad = (int) (16 * dp);
+		boolean land = getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE;
 
-		LinearLayout col = new LinearLayout(this);
-		col.setOrientation(LinearLayout.VERTICAL);
-		col.setPadding(pad, (int) (24 * dp), pad, pad);
-		col.addView(text(Tr.t("Widget settings", "Setări widget"), 24, ink, true));
+		LinearLayout head = new LinearLayout(this);
+		head.setOrientation(LinearLayout.VERTICAL);
+		head.setPadding(pad, (int) (20 * dp), pad, 0);
+		TextView title = text(Tr.t("Widget settings", "Setări widget"), 24, ink, true);
+		if (Build.VERSION.SDK_INT >= 28) title.setAccessibilityHeading(true);
+		head.addView(title);
 		if (choices != null && choices.size() > 1) {
 			TextView q = text(Tr.t("Which widget?", "Care widget?"), 15, dim, false);
-			q.setPadding(0, (int) (12 * dp), 0, (int) (8 * dp));
-			col.addView(q);
-			col.addView(chooser());
+			q.setPadding(0, (int) (10 * dp), 0, (int) (8 * dp));
+			head.addView(q);
+			head.addView(chooser());
 		}
 
-		// The preview on a wallpaper-like background.
+		// The preview on a wallpaper-like background, always in sight.
 		FrameLayout wall = new FrameLayout(this);
 		GradientDrawable g = new GradientDrawable(GradientDrawable.Orientation.TL_BR, new int[] { 0xFF4B5A6B, 0xFF22262C, 0xFF6B4A55 });
 		g.setCornerRadius(22 * dp);
 		wall.setBackground(g);
-		wall.setPadding(pad * 2, pad * 2, pad * 2, pad * 2);
+		wall.setPadding(pad, pad, pad, pad);
 		preview = new ImageView(this);
 		preview.setScaleType(ImageView.ScaleType.FIT_CENTER);
+		preview.setContentDescription(Tr.t("Widget preview", "Previzualizare widget"));
 		wall.addView(preview, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.CENTER));
-		LinearLayout.LayoutParams wl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (int) (230 * dp));
-		wl.topMargin = (int) (14 * dp);
-		col.addView(wall, wl);
+		LinearLayout.LayoutParams wl = land ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1)
+				: new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (int) (190 * dp));
+		wl.topMargin = (int) (12 * dp);
+		wl.bottomMargin = (int) ((land ? 24 : 6) * dp);
+		head.addView(wall, wl);
 
-		// The town and "Change".
-		LinearLayout town = new LinearLayout(this);
-		town.setGravity(Gravity.CENTER_VERTICAL);
-		town.setBackground(round(card, 26));
-		town.setPadding((int) (22 * dp), (int) (16 * dp), (int) (22 * dp), (int) (16 * dp));
-		// v4.11 (Viorel): the compass's town mark, the name (one line), "Change" at the right.
-		town.addView(new View(this) {
-			final android.graphics.Paint hp = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+		opts = new LinearLayout(this);
+		opts.setOrientation(LinearLayout.VERTICAL);
+		opts.setPadding(pad, (int) ((land ? 20 : 4) * dp), pad, (int) (110 * dp));
+		optScroll = new ScrollView(this);
+		optScroll.setBackgroundColor(page);
+		optScroll.addView(opts);
+		buildOptions();
 
-			@Override
-			protected void onDraw(android.graphics.Canvas c) {
-				float r = Math.min(getWidth(), getHeight()) / 2f;
-				CompassPanel.houseMark(c, hp, getWidth() / 2f, getHeight() / 2f, r, CompassPanel.TOWN_COL[0], 0xFFFFFFFF);
-			}
-		}, new LinearLayout.LayoutParams((int) (24 * dp), (int) (24 * dp)));
-		townText = text("", 19, ink, false);
-		townText.setSingleLine(true);
-		townText.setEllipsize(android.text.TextUtils.TruncateAt.END);
-		townText.setPadding((int) (12 * dp), 0, (int) (12 * dp), 0);
-		town.addView(townText, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		TextView change = text(Tr.t("Change", "Schimbă"), 19, accent, true);
-		change.setSingleLine(true);
-		town.addView(change, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-		change.setOnClickListener(new View.OnClickListener() {
-			public void onClick(View v) {
-				pickTown();
-			}
-		});
-		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-		tl.topMargin = (int) (14 * dp);
-		col.addView(town, tl);
-
-		// v4.10 (Viorel): the list widget shows the next days or the next hours.
-		if (kind == 6) {
-			TextView h = text(Tr.t("Show the weather", "Afișare starea vremii"), 17, dim, true);
-			h.setPadding((int) (8 * dp), (int) (22 * dp), 0, (int) (8 * dp));
-			col.addView(h);
-			android.widget.RadioGroup rg = new android.widget.RadioGroup(this);
-			rg.setBackground(round(card, 26));
-			rg.setPadding((int) (16 * dp), (int) (6 * dp), (int) (16 * dp), (int) (6 * dp));
-			final String[] keys = { "days", "hours" };
-			String[] names = { Tr.t("Daily forecast", "Prognoză zilnică"), Tr.t("Hourly forecast", "Prognoză orară") };
-			for (int i = 0; i < 2; i++) {
-				final int k = i;
-				android.widget.RadioButton rb = new android.widget.RadioButton(this);
-				rb.setText(names[i]);
-				rb.setTextSize(18);
-				rb.setTextColor(ink);
-				rb.setPadding((int) (12 * dp), (int) (14 * dp), 0, (int) (14 * dp));
-				rb.setId(1000 + i);
-				// The tick in the accent colour (on the dark page it hardly showed, v4.11).
-				if (Build.VERSION.SDK_INT >= 21) rb.setButtonTintList(new android.content.res.ColorStateList(new int[][] { { android.R.attr.state_checked }, {} }, new int[] { accent, dim }));
-				rg.addView(rb);
-				if (keys[i].equals(set.mode)) rb.setChecked(true);
-				rb.setOnClickListener(new View.OnClickListener() {
-					public void onClick(View v) {
-						set.mode = keys[k];
-						refresh();
-					}
-				});
-				if (i == 0) rg.addView(divider());
-			}
-			col.addView(rg, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		LinearLayout body = new LinearLayout(this);
+		body.setOrientation(land ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+		if (land) {
+			body.addView(head, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.45f));
+			body.addView(optScroll, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.55f));
+		} else {
+			body.addView(head, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			body.addView(optScroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		}
-
-		// The card: background, transparency, colours, text colour.
-		LinearLayout c = new LinearLayout(this);
-		c.setOrientation(LinearLayout.VERTICAL);
-		c.setBackground(round(card, 26));
-		LinearLayout bgRow = new LinearLayout(this);
-		bgRow.setGravity(Gravity.CENTER_VERTICAL);
-		bgRow.setPadding((int) (20 * dp), (int) (14 * dp), (int) (16 * dp), (int) (6 * dp));
-		bgRow.addView(text(Tr.t("Background", "Fundal"), 18, ink, false), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		bgSwitch = new Switch(this);
-		bgSwitch.setChecked(set.bg);
-		if (Build.VERSION.SDK_INT >= 23) {
-			android.content.res.ColorStateList on = new android.content.res.ColorStateList(new int[][] { { android.R.attr.state_checked }, {} }, new int[] { accent, dim });
-			bgSwitch.setThumbTintList(on);
-			bgSwitch.setTrackTintList(on);
-		}
-		bgRow.addView(bgSwitch);
-		c.addView(bgRow);
-		alphaText = text("", 14, dim, false);
-		alphaText.setPadding((int) (20 * dp), 0, (int) (20 * dp), 0);
-		c.addView(alphaText);
-		alpha = new SeekBar(this);
-		alpha.setMax(100);
-		alpha.setProgress(100 - set.alpha);
-		if (Build.VERSION.SDK_INT >= 21) {
-			alpha.setProgressTintList(android.content.res.ColorStateList.valueOf(accent));
-			alpha.setThumbTintList(android.content.res.ColorStateList.valueOf(accent));
-		}
-		alpha.setPadding((int) (24 * dp), (int) (10 * dp), (int) (24 * dp), (int) (12 * dp));
-		c.addView(alpha);
-		c.addView(divider());
-		TextView[] cr = choiceRow(c, Tr.t("Colours", "Culori"), new View.OnClickListener() {
-			public void onClick(View v) {
-				if (set.bg) pickColors();
-			}
-		});
-		colorsTitle = cr[0];
-		colorsValue = cr[1];
-		c.addView(divider());
-		fontValue = choiceRow(c, Tr.t("Text colour", "Culoare font"), new View.OnClickListener() {
-			public void onClick(View v) {
-				pickFont();
-			}
-		})[1];
-		// v2.240 (Viorel 2026-11-30, inventar §11): the decoration by the weather (snow, icicles, fog…).
-		c.addView(divider());
-		LinearLayout dcRow = new LinearLayout(this);
-		dcRow.setGravity(Gravity.CENTER_VERTICAL);
-		dcRow.setPadding((int) (20 * dp), (int) (10 * dp), (int) (16 * dp), (int) (12 * dp));
-		dcRow.addView(text(Tr.t("Weather decoration", "Decor după vreme"), 18, ink, false), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		final Switch dcSwitch = new Switch(this);
-		dcSwitch.setChecked(set.decor);
-		dcSwitch.setContentDescription(Tr.t("Weather decoration", "Decor după vreme"));
-		if (Build.VERSION.SDK_INT >= 23) {
-			android.content.res.ColorStateList on = new android.content.res.ColorStateList(new int[][] { { android.R.attr.state_checked }, {} }, new int[] { accent, dim });
-			dcSwitch.setThumbTintList(on);
-			dcSwitch.setTrackTintList(on);
-		}
-		dcSwitch.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
-			public void onCheckedChanged(android.widget.CompoundButton b, boolean on) {
-				set.decor = on;
-				refresh();
-			}
-		});
-		dcRow.addView(dcSwitch);
-		c.addView(dcRow);
-		// v2.240 (Nimbus idea 12.7): what a tap on the widget does.
-		c.addView(divider());
-		tapValue = choiceRow(c, Tr.t("Tap on the widget", "Atingerea widget-ului"), new View.OnClickListener() {
-			public void onClick(View v) {
-				pickTap();
-			}
-		})[1];
-		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-		cl.topMargin = (int) (14 * dp);
-		col.addView(c, cl);
-
-		bgSwitch.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
-			public void onCheckedChanged(android.widget.CompoundButton b, boolean on) {
-				set.bg = on;
-				refresh();
-			}
-		});
-		alpha.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
-			public void onProgressChanged(SeekBar s, int p, boolean user) {
-				set.alpha = 100 - p;
-				refresh();
-			}
-
-			public void onStartTrackingTouch(SeekBar s) {
-			}
-
-			public void onStopTrackingTouch(SeekBar s) {
-			}
-		});
 
 		// Cancel | Save, as a pill at the bottom.
 		LinearLayout bar = new LinearLayout(this);
@@ -414,7 +302,8 @@ public final class WidgetConfig extends Activity {
 		TextView cancel = text(Tr.t("Cancel", "Anulare"), 19, ink, true), save = text(Tr.t("Save", "Salvare"), 19, ink, true);
 		for (TextView t : new TextView[] { cancel, save }) {
 			t.setGravity(Gravity.CENTER);
-			t.setPadding((int) (28 * dp), (int) (14 * dp), (int) (28 * dp), (int) (14 * dp));
+			t.setMinHeight((int) (48 * dp));
+			t.setPadding((int) (28 * dp), (int) (12 * dp), (int) (28 * dp), (int) (12 * dp));
 		}
 		bar.addView(cancel);
 		View sep = new View(this);
@@ -432,18 +321,14 @@ public final class WidgetConfig extends Activity {
 				save();
 			}
 		});
-		// v4.10 (Viorel): the pill floats at the bottom of the screen, like the phone's own widget
-		// settings; the settings scroll under it (room left at the end so the last row clears it).
 		if (Build.VERSION.SDK_INT >= 21) bar.setElevation(8 * dp);
-		col.setPadding(pad, (int) (24 * dp), pad, (int) (110 * dp));
-		ScrollView sv = new ScrollView(this);
-		sv.setBackgroundColor(page);
-		sv.addView(col);
 		FrameLayout root = new FrameLayout(this);
 		root.setBackgroundColor(page);
-		root.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+		root.addView(body, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT,
+				Gravity.BOTTOM | (land ? Gravity.RIGHT : Gravity.CENTER_HORIZONTAL));
 		bl.bottomMargin = (int) (24 * dp);
+		if (land) bl.rightMargin = (int) (40 * dp);
 		root.addView(bar, bl);
 		getWindow().setStatusBarColor(page);
 		getWindow().setNavigationBarColor(page);
@@ -466,19 +351,531 @@ public final class WidgetConfig extends Activity {
 		}
 	}
 
+	// --- The settings, each opening in place --------------------------------------------------
+
+	/** The settings again (after a choice), at the same scroll, and the preview. */
+	private void rebuild() {
+		final int y = optScroll.getScrollY();
+		buildOptions();
+		optScroll.post(new Runnable() {
+			public void run() {
+				optScroll.scrollTo(0, y);
+			}
+		});
+		refresh();
+	}
+
+	/** A choice was made in the setting opened: it closes by itself after 7 seconds. */
+	private void picked() {
+		ui.removeCallbacks(autoClose);
+		ui.postDelayed(autoClose, CLOSE_MS);
+		rebuild();
+	}
+
+	private interface Pick {
+		void at(int k);
+	}
+
+	private void buildOptions() {
+		opts.removeAllViews();
+		// The town: follow the position or stay on the one chosen.
+		LinearLayout tc = card();
+		Widget.Data d = Widget.data(this, Widget.townKey(this, set));
+		String tn = d.c != null ? d.c.name : "–";
+		header(tc, "town", Tr.t("Widget town", "Localitatea widgetului"),
+				(set.follow ? Tr.t("Follows my position", "Urmează poziția mea") : Tr.t("Stays on the town chosen", "Rămâne pe localitatea aleasă")) + " · " + tn);
+		if (opened.equals("town")) {
+			segments(tc, new String[] { Tr.t("Follow my position", "Urmează poziția mea"), Tr.t("Stay on the town chosen", "Rămâne pe localitatea aleasă") }, set.follow ? 0 : 1,
+					new Pick() {
+						public void at(int k) {
+							set.follow = k == 0;
+							townStep = 0;
+							Log.i(WidgetConfig.this, "WIDGET", "#" + id + " setări: localitate " + (set.follow ? "urmează poziția" : "rămâne pe cea aleasă"));
+							picked();
+						}
+					});
+			if (set.follow) followInfo(tc);
+			else townList(tc);
+		}
+		addCard(tc);
+
+		// v4.10 (Viorel): the list widget shows the next days or the next hours.
+		if (kind == 6) {
+			LinearLayout mc = card();
+			final String[] keys = { "days", "hours" };
+			String[] names = { Tr.t("Daily forecast", "Prognoză zilnică"), Tr.t("Hourly forecast", "Prognoză orară") };
+			int cur = set.mode.equals("hours") ? 1 : 0;
+			header(mc, "mode", Tr.t("Show the weather", "Afișare starea vremii"), names[cur]);
+			if (opened.equals("mode")) segments(mc, names, cur, new Pick() {
+				public void at(int k) {
+					set.mode = keys[k];
+					picked();
+				}
+			});
+			addCard(mc);
+		}
+
+		// The background, its transparency, the colours, the text colour, the decoration and the tap.
+		LinearLayout c = card();
+		LinearLayout bgRow = new LinearLayout(this);
+		bgRow.setGravity(Gravity.CENTER_VERTICAL);
+		bgRow.setPadding((int) (20 * dp), (int) (10 * dp), (int) (16 * dp), (int) (4 * dp));
+		bgRow.addView(text(Tr.t("Background", "Fundal"), 18, ink, false), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		bgSwitch = new Switch(this);
+		bgSwitch.setChecked(set.bg);
+		bgSwitch.setContentDescription(Tr.t("Background", "Fundal"));
+		tint(bgSwitch);
+		bgSwitch.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
+			public void onCheckedChanged(android.widget.CompoundButton b, boolean on) {
+				set.bg = on;
+				if (!on && opened.equals("colors")) opened = "";
+				rebuild();
+			}
+		});
+		bgRow.addView(bgSwitch);
+		c.addView(bgRow);
+		alphaText = text("", 14, dim, false);
+		alphaText.setPadding((int) (20 * dp), 0, (int) (20 * dp), 0);
+		c.addView(alphaText);
+		alpha = new SeekBar(this);
+		alpha.setMax(100);
+		alpha.setProgress(100 - set.alpha);
+		alpha.setContentDescription(Tr.t("Transparency", "Transparență"));
+		if (Build.VERSION.SDK_INT >= 21) {
+			alpha.setProgressTintList(android.content.res.ColorStateList.valueOf(accent));
+			alpha.setThumbTintList(android.content.res.ColorStateList.valueOf(accent));
+		}
+		alpha.setPadding((int) (24 * dp), (int) (10 * dp), (int) (24 * dp), (int) (12 * dp));
+		alpha.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+			public void onProgressChanged(SeekBar s, int p, boolean user) {
+				set.alpha = 100 - p;
+				refresh();
+			}
+
+			public void onStartTrackingTouch(SeekBar s) {
+			}
+
+			public void onStopTrackingTouch(SeekBar s) {
+			}
+		});
+		c.addView(alpha);
+		c.addView(divider());
+		final String[] ck = { "weather", "phone", "theme", "dark" };
+		String[] cn = new String[ck.length];
+		int cc = 0;
+		for (int k = 0; k < ck.length; k++) {
+			cn[k] = colorsName(ck[k]);
+			if (ck[k].equals(set.colors)) cc = k;
+		}
+		View ch = header(c, "colors", Tr.t("Colours", "Culori"), set.bg ? cn[cc] : cn[cc] + " · " + Tr.t("with the background on", "cu fundalul pornit"));
+		ch.setAlpha(set.bg ? 1f : 0.45f);
+		if (opened.equals("colors") && set.bg) {
+			options(c, cn, cc, new Pick() {
+				public void at(int k) {
+					set.colors = ck[k];
+					picked();
+				}
+			});
+			if (set.colors.equals("theme")) widgetTheme(c);
+		}
+		c.addView(divider());
+		final String[] fk = { "auto", "white", "black" };
+		String[] fn = new String[3];
+		int fc = 0;
+		for (int k = 0; k < 3; k++) {
+			fn[k] = fontName(fk[k]);
+			if (fk[k].equals(set.font)) fc = k;
+		}
+		header(c, "font", Tr.t("Text colour", "Culoare font"), fn[fc]);
+		if (opened.equals("font")) options(c, fn, fc, new Pick() {
+			public void at(int k) {
+				set.font = fk[k];
+				picked();
+			}
+		});
+		// v2.240 (Viorel 2026-11-30, inventar §11): the decoration by the weather (snow, icicles, fog…).
+		c.addView(divider());
+		LinearLayout dcRow = new LinearLayout(this);
+		dcRow.setGravity(Gravity.CENTER_VERTICAL);
+		dcRow.setPadding((int) (20 * dp), (int) (10 * dp), (int) (16 * dp), (int) (10 * dp));
+		dcRow.addView(text(Tr.t("Weather decoration", "Decor după vreme"), 18, ink, false), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		final Switch dcSwitch = new Switch(this);
+		dcSwitch.setChecked(set.decor);
+		dcSwitch.setContentDescription(Tr.t("Weather decoration", "Decor după vreme"));
+		tint(dcSwitch);
+		dcSwitch.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
+			public void onCheckedChanged(android.widget.CompoundButton b, boolean on) {
+				set.decor = on;
+				refresh();
+			}
+		});
+		dcRow.addView(dcSwitch);
+		c.addView(dcRow);
+		// v2.240 (Nimbus idea 12.7): what a tap on the widget does.
+		c.addView(divider());
+		final String[] tk = { "app", "refresh", "compass" };
+		String[] tn2 = new String[3];
+		int tc2 = 0;
+		for (int k = 0; k < 3; k++) {
+			tn2[k] = tapName(tk[k]);
+			if (tk[k].equals(set.tap)) tc2 = k;
+		}
+		header(c, "tap", Tr.t("Tap on the widget", "Atingerea widget-ului"), tn2[tc2]);
+		if (opened.equals("tap")) options(c, tn2, tc2, new Pick() {
+			public void at(int k) {
+				set.tap = tk[k];
+				picked();
+			}
+		});
+		addCard(c);
+	}
+
+	private LinearLayout card() {
+		LinearLayout c = new LinearLayout(this);
+		c.setOrientation(LinearLayout.VERTICAL);
+		c.setBackground(round(card, 26));
+		c.setPadding(0, (int) (4 * dp), 0, (int) (4 * dp));
+		return c;
+	}
+
+	private void addCard(LinearLayout c) {
+		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+		cl.topMargin = (int) (10 * dp);
+		opts.addView(c, cl);
+	}
+
+	private void tint(Switch s) {
+		if (Build.VERSION.SDK_INT >= 23) {
+			android.content.res.ColorStateList on = new android.content.res.ColorStateList(new int[][] { { android.R.attr.state_checked }, {} }, new int[] { accent, dim });
+			s.setThumbTintList(on);
+			s.setTrackTintList(on);
+		}
+	}
+
+	/** A setting's row: its title, its value in the accent colour and ▼ / ▲; a tap opens or closes it in place. */
+	private View header(LinearLayout parent, final String key, String title, String value) {
+		final boolean on = opened.equals(key);
+		LinearLayout r = new LinearLayout(this);
+		r.setGravity(Gravity.CENTER_VERTICAL);
+		r.setMinimumHeight((int) (56 * dp));
+		r.setPadding((int) (20 * dp), (int) (10 * dp), (int) (16 * dp), (int) (10 * dp));
+		LinearLayout tx = new LinearLayout(this);
+		tx.setOrientation(LinearLayout.VERTICAL);
+		tx.addView(text(title, 18, ink, false));
+		TextView v = text(value, 15, accent, false);
+		tx.addView(v);
+		r.addView(tx, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		TextView arrow = text(on ? "▲" : "▼", 16, on ? accent : dim, true);
+		arrow.setPadding((int) (12 * dp), 0, (int) (4 * dp), 0);
+		arrow.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		r.addView(arrow);
+		r.setBackgroundResource(android.R.drawable.list_selector_background);
+		r.setContentDescription(title + ", " + value + ", " + (on ? Tr.t("open, tap to close", "deschis, atinge ca să restrângi") : Tr.t("tap to open", "atinge ca să deschizi")));
+		r.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View x) {
+				if (key.equals("colors") && !set.bg) return;
+				ui.removeCallbacks(autoClose);
+				opened = on ? "" : key;
+				townStep = 0;
+				rebuild();
+			}
+		});
+		parent.addView(r);
+		return r;
+	}
+
+	/** Two choices side by side: the chosen one filled, with a tick (not only the colour says it). */
+	private void segments(LinearLayout parent, String[] names, int cur, final Pick p) {
+		LinearLayout row = new LinearLayout(this);
+		row.setPadding((int) (16 * dp), (int) (2 * dp), (int) (16 * dp), (int) (12 * dp));
+		for (int i = 0; i < names.length; i++) {
+			final int k = i;
+			boolean on = i == cur;
+			TextView t = text((on ? "✓ " : "") + names[i], 16, on ? onAcc() : ink, on);
+			t.setGravity(Gravity.CENTER);
+			t.setMinHeight((int) (48 * dp));
+			t.setPadding((int) (10 * dp), (int) (8 * dp), (int) (10 * dp), (int) (8 * dp));
+			GradientDrawable g = new GradientDrawable();
+			g.setCornerRadius(24 * dp);
+			g.setColor(on ? accent : 0);
+			g.setStroke(Math.max(1, (int) (1.5f * dp)), on ? accent : dim);
+			t.setBackground(g);
+			t.setContentDescription(names[i] + ", " + (on ? Tr.t("selected", "selectat") : Tr.t("not selected", "neselectat")));
+			t.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					p.at(k);
+				}
+			});
+			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+			if (i > 0) lp.leftMargin = (int) (10 * dp);
+			row.addView(t, lp);
+		}
+		parent.addView(row);
+	}
+
+	/** The text on the accent colour, readable in both looks. */
+	private int onAcc() {
+		return ro.meteoalarm.android.core.Theme.contrast(0xFFFFFFFF, accent) >= ro.meteoalarm.android.core.Theme.contrast(0xFF000000, accent) ? 0xFFFFFFFF : 0xFF000000;
+	}
+
+	/** The choices one under the other: a ring, filled for the chosen one, and its name. */
+	private void options(LinearLayout parent, String[] names, int cur, final Pick p) {
+		LinearLayout box = new LinearLayout(this);
+		box.setOrientation(LinearLayout.VERTICAL);
+		box.setPadding((int) (12 * dp), 0, (int) (12 * dp), (int) (8 * dp));
+		for (int i = 0; i < names.length; i++) {
+			final int k = i;
+			final boolean on = i == cur;
+			LinearLayout r = new LinearLayout(this);
+			r.setGravity(Gravity.CENTER_VERTICAL);
+			r.setMinimumHeight((int) (48 * dp));
+			r.setPadding((int) (10 * dp), (int) (6 * dp), (int) (10 * dp), (int) (6 * dp));
+			View ring = new View(this) {
+				final android.graphics.Paint pt = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+
+				@Override
+				protected void onDraw(android.graphics.Canvas cv) {
+					float r0 = Math.min(getWidth(), getHeight()) / 2f - dp;
+					pt.setStyle(android.graphics.Paint.Style.STROKE);
+					pt.setStrokeWidth(2 * dp);
+					pt.setColor(on ? accent : dim);
+					cv.drawCircle(getWidth() / 2f, getHeight() / 2f, r0, pt);
+					if (on) {
+						pt.setStyle(android.graphics.Paint.Style.FILL);
+						cv.drawCircle(getWidth() / 2f, getHeight() / 2f, r0 * 0.55f, pt);
+					}
+				}
+			};
+			ring.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams((int) (22 * dp), (int) (22 * dp));
+			rl.rightMargin = (int) (14 * dp);
+			r.addView(ring, rl);
+			r.addView(text(names[i], 17, ink, on), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+			if (on) {
+				GradientDrawable g = new GradientDrawable();
+				g.setCornerRadius(14 * dp);
+				g.setColor(ro.meteoalarm.android.core.Theme.veil(dark, dark ? 0.10f : 0.07f));
+				r.setBackground(g);
+			} else r.setBackgroundResource(android.R.drawable.list_selector_background);
+			r.setContentDescription(names[i] + ", " + (on ? Tr.t("selected", "selectat") : Tr.t("not selected", "neselectat")));
+			r.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					p.at(k);
+				}
+			});
+			box.addView(r);
+		}
+		parent.addView(box);
+	}
+
+	/** Following the position: where the town comes from, and "Allow all the time" when it is missing. */
+	private void followInfo(LinearLayout parent) {
+		boolean fg = Locator.allowed(this), bg = Locator.background(this);
+		TextView t = text(!fg ? Tr.t("Location is not allowed: the widget stays on the app's town.", "Locația nu e permisă: widgetul rămâne pe localitatea aplicației.")
+				: bg ? Tr.t("At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.",
+						"La fiecare reîmprospătare, localitatea ultimei poziții a telefonului, ca la busolă. Lista de localități nu se schimbă.")
+						: Tr.t("With the app closed, Android gives the position only with \"Allow all the time\".", "Cu aplicația închisă, Android dă poziția doar cu „Permite tot timpul”."),
+				14, dim, false);
+		t.setPadding((int) (20 * dp), 0, (int) (20 * dp), (int) (10 * dp));
+		parent.addView(t);
+		if (fg && bg) return;
+		TextView b = text(fg ? Tr.t("Allow all the time", "Permite tot timpul") : Tr.t("Allow location", "Permite locația"), 16, onAcc(), true);
+		b.setGravity(Gravity.CENTER);
+		b.setMinHeight((int) (48 * dp));
+		b.setPadding((int) (18 * dp), 0, (int) (18 * dp), 0);
+		b.setBackground(round(accent, 24));
+		b.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				if (!Locator.allowed(WidgetConfig.this)) {
+					Log.i(WidgetConfig.this, "ACORD", "widget: localizare, cerere sistem");
+					requestPermissions(new String[] { android.Manifest.permission.ACCESS_FINE_LOCATION, android.Manifest.permission.ACCESS_COARSE_LOCATION }, 1);
+				} else if (prefs.getBoolean("bgLocBlocked", false)) {
+					Log.i(WidgetConfig.this, "ACORD", "widget: localizare tot timpul, deschid setările aplicației");
+					try {
+						startActivity(new Intent("android.settings.APPLICATION_DETAILS_SETTINGS", android.net.Uri.parse("package:" + getPackageName())));
+					} catch (Exception e) {
+						Log.e(WidgetConfig.this, "ACORD", "setările nu s-au deschis", e);
+					}
+				} else {
+					Log.i(WidgetConfig.this, "ACORD", "widget: localizare tot timpul, cerere sistem");
+					requestPermissions(new String[] { "android.permission.ACCESS_BACKGROUND_LOCATION" }, 3);
+				}
+			}
+		});
+		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+		lp.leftMargin = (int) (20 * dp);
+		lp.bottomMargin = (int) (12 * dp);
+		parent.addView(b, lp);
+	}
+
+	@Override
+	public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
+		if (code == 3) {
+			boolean ok = Locator.background(this);
+			prefs.edit().putBoolean("bgLocBlocked", !ok).apply();
+			Log.i(this, "ACORD", "widget: localizare tot timpul " + (ok ? "permisă" : "nepermisă"));
+		} else Log.i(this, "ACORD", "widget: localizare " + (Locator.allowed(this) ? "permisă" : "nepermisă"));
+		if (opts != null) rebuild();
+	}
+
+	@Override
+	protected void onResume() {
+		super.onResume();
+		if (opts != null && opened.equals("town")) rebuild(); // back from the phone's settings
+	}
+
+	@Override
+	protected void onDestroy() {
+		ui.removeCallbacks(autoClose);
+		super.onDestroy();
+	}
+
+	/** Staying on a town: the app's town, the favourites, or a town from a county (another country), in place. */
+	private void townList(LinearLayout parent) {
+		final List<String> keys = new ArrayList<String>();
+		List<String> names = new ArrayList<String>();
+		int cur = -1;
+		if (townStep == 0) {
+			Cities.City app = Widget.data(this, "").c;
+			keys.add("");
+			names.add(Tr.t("As in the app", "Ca în aplicație") + (app != null ? " (" + app.name + ")" : ""));
+			for (String k : prefs.getString("favs", "").split("\n")) {
+				Cities.City c = Cities.City.fromKey(k);
+				if (c != null && !keys.contains(c.key())) {
+					keys.add(c.key());
+					names.add(c.label());
+				}
+			}
+			cur = keys.indexOf(set.town);
+			if (cur < 0 && set.town.length() > 0) {
+				Cities.City own = Cities.City.fromKey(set.town);
+				if (own != null) {
+					keys.add(set.town);
+					names.add(own.label());
+					cur = keys.size() - 1;
+				}
+			}
+			options(parent, names.toArray(new String[0]), cur, new Pick() {
+				public void at(int k) {
+					set.town = keys.get(k);
+					picked();
+				}
+			});
+			link(parent, Tr.t("Choose the county / country ›", "Alege județul / țara ›"), new Runnable() {
+				public void run() {
+					townStep = 1;
+					rebuild();
+				}
+			});
+			return;
+		}
+		link(parent, Tr.t("‹ Back", "‹ Înapoi"), new Runnable() {
+			public void run() {
+				townStep = townStep - 1;
+				rebuild();
+			}
+		});
+		if (townStep == 1) {
+			final List<List<Cities.City>> lists = new ArrayList<List<Cities.City>>();
+			for (Map.Entry<String, List<Cities.City>> e : cities.byCounty.entrySet()) {
+				names.add(e.getKey());
+				lists.add(e.getValue());
+			}
+			Countries cs = Fetcher.countries(this);
+			for (Map.Entry<String, List<Cities.City>> e : cities.abroad.entrySet()) {
+				names.add(cs.name(e.getKey(), en));
+				lists.add(e.getValue());
+			}
+			options(parent, names.toArray(new String[0]), -1, new Pick() {
+				public void at(int k) {
+					townsIn = lists.get(k);
+					townStep = 2;
+					ui.removeCallbacks(autoClose);
+					rebuild();
+				}
+			});
+			return;
+		}
+		final List<Cities.City> towns = townsIn == null ? new ArrayList<Cities.City>() : townsIn;
+		for (Cities.City c : towns) {
+			names.add(c.name);
+			if (c.key().equals(set.town)) cur = names.size() - 1;
+		}
+		options(parent, names.toArray(new String[0]), cur, new Pick() {
+			public void at(int k) {
+				set.town = towns.get(k).key();
+				townStep = 0;
+				picked();
+			}
+		});
+	}
+
+	/** A plain line that leads somewhere (a list), in the accent colour. */
+	private void link(LinearLayout parent, String s, final Runnable r) {
+		TextView t = text(s, 16, accent, true);
+		t.setMinHeight((int) (48 * dp));
+		t.setGravity(Gravity.CENTER_VERTICAL);
+		t.setPadding((int) (22 * dp), 0, (int) (20 * dp), 0);
+		t.setBackgroundResource(android.R.drawable.list_selector_background);
+		t.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				r.run();
+			}
+		});
+		parent.addView(t);
+	}
+
+	/**
+	 * v2.291 (Viorel 12.12): the widgets' own theme: the 6 colour dots and Light / Dark (no Automatic),
+	 * in place under the colours. One choice for all the widgets set to "Widget theme"; the app's
+	 * theme does not touch it.
+	 */
+	private void widgetTheme(LinearLayout parent) {
+		final int nt = ro.meteoalarm.android.core.Theme.NAMES.length;
+		boolean dk = Widget.widgetDark(this);
+		int sel = Widget.widgetPal(this);
+		TextView h = text(Tr.t("Widget theme", "Temă widget") + " · " + Tr.t(ro.meteoalarm.android.core.Theme.NAMES[sel][0], ro.meteoalarm.android.core.Theme.NAMES[sel][1]), 15, dim, true);
+		h.setPadding((int) (20 * dp), (int) (4 * dp), (int) (20 * dp), (int) (8 * dp));
+		parent.addView(h);
+		LinearLayout dots = new LinearLayout(this);
+		dots.setPadding((int) (16 * dp), 0, (int) (16 * dp), (int) (8 * dp));
+		for (int k = 0; k < nt; k++) {
+			final int kk = k;
+			View v = new View(this);
+			GradientDrawable g = new GradientDrawable();
+			g.setShape(GradientDrawable.OVAL);
+			g.setColor(ro.meteoalarm.android.core.Theme.swatch(k, dk));
+			g.setStroke((int) ((k == sel ? 3 : 1) * dp), k == sel ? ink : dim);
+			v.setBackground(g);
+			v.setContentDescription(Tr.t(ro.meteoalarm.android.core.Theme.NAMES[k][0], ro.meteoalarm.android.core.Theme.NAMES[k][1]) + ", "
+					+ (k == sel ? Tr.t("selected", "selectat") : Tr.t("not selected", "neselectat")));
+			v.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View x) {
+					prefs.edit().putInt("widget_pal", kk).apply();
+					Widget.show(WidgetConfig.this);
+					picked();
+				}
+			});
+			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams((int) (40 * dp), (int) (40 * dp));
+			lp.setMargins((int) (4 * dp), (int) (4 * dp), (int) (4 * dp), (int) (4 * dp));
+			dots.addView(v, lp);
+		}
+		parent.addView(dots);
+		segments(parent, new String[] { Tr.t("Light", "Luminos"), Tr.t("Dark", "Întunecat") }, dk ? 1 : 0, new Pick() {
+			public void at(int k) {
+				prefs.edit().putString("widget_mode", k == 1 ? "dark" : "light").apply();
+				Widget.show(WidgetConfig.this);
+				picked();
+			}
+		});
+	}
+
 	/** Shows the settings as they are now, in the preview too. */
 	private void refresh() {
-		Widget.Data d = Widget.data(this, set.town);
-		Cities.City app = Widget.data(this, "").c;
-		townText.setText(d.c != null ? d.c.name : "–");
+		Widget.Data d = Widget.data(this, Widget.townKey(this, set));
 		alphaText.setText((Tr.t("Transparency: ", "Transparență: ")) + (100 - set.alpha) + "%");
 		alpha.setEnabled(set.bg);
 		alphaText.setAlpha(set.bg ? 1f : 0.4f);
-		colorsTitle.setAlpha(set.bg ? 1f : 0.4f);
-		colorsValue.setAlpha(set.bg ? 1f : 0.4f);
-		colorsValue.setText(colorsName(set.colors));
-		fontValue.setText(fontName(set.font));
-		if (tapValue != null) tapValue.setText(tapName(set.tap));
 		try {
 			int w = (int) Widget.RW[kind], h = (int) Widget.RH[kind];
 			Bitmap bm = Widget.render(this, d, set, w, h, dp, kind);
@@ -486,7 +883,6 @@ public final class WidgetConfig extends Activity {
 		} catch (Throwable e) {
 			Log.e(this, "WIDGET", "previzualizare", e);
 		}
-		if (app == null) app = d.c;
 	}
 
 	private String colorsName(String c) {
@@ -502,216 +898,28 @@ public final class WidgetConfig extends Activity {
 		return Tr.t("Automatic", "Automat");
 	}
 
-	private void pickColors() {
-		final String[] keys = { "weather", "phone", "theme", "dark" };
-		String[] names = new String[keys.length];
-		int cur = 0;
-		for (int k = 0; k < keys.length; k++) {
-			names[k] = colorsName(keys[k]);
-			if (keys[k].equals(set.colors)) cur = k;
-		}
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Colours", "Culori")).setSingleChoiceItems(names, cur, new DialogInterface.OnClickListener() {
-			public void onClick(DialogInterface d, int k) {
-				set.colors = keys[k];
-				refresh();
-				d.dismiss();
-				if (keys[k].equals("theme")) pickWidgetTheme();
-			}
-		}));
-	}
-
-	/**
-	 * v2.291 (Viorel 12.12): the widgets' own theme: the 6 colour dots and Light / Dark (no Automatic).
-	 * One choice for all the widgets set to "Widget theme"; the app's theme does not touch it.
-	 */
-	private void pickWidgetTheme() {
-		final int nt = ro.meteoalarm.android.core.Theme.NAMES.length;
-		final boolean[] dk = { Widget.widgetDark(this) };
-		final int[] sel = { Widget.widgetPal(this) };
-		final LinearLayout box = new LinearLayout(this);
-		box.setOrientation(LinearLayout.VERTICAL);
-		box.setPadding((int) (20 * dp), (int) (12 * dp), (int) (20 * dp), (int) (4 * dp));
-		final TextView name = new TextView(this);
-		name.setTextSize(15);
-		name.setPadding(0, (int) (8 * dp), 0, (int) (8 * dp));
-		final LinearLayout dots = new LinearLayout(this);
-		dots.setOrientation(LinearLayout.HORIZONTAL);
-		final View[] dv = new View[nt];
-		final Runnable paint = new Runnable() {
-			public void run() {
-				name.setText(Tr.t(ro.meteoalarm.android.core.Theme.NAMES[sel[0]][0], ro.meteoalarm.android.core.Theme.NAMES[sel[0]][1]));
-				for (int k = 0; k < nt; k++) {
-					android.graphics.drawable.GradientDrawable g = new android.graphics.drawable.GradientDrawable();
-					g.setShape(android.graphics.drawable.GradientDrawable.OVAL);
-					g.setColor(ro.meteoalarm.android.core.Theme.swatch(k, dk[0]));
-					g.setStroke((int) ((k == sel[0] ? 3 : 1) * dp), k == sel[0] ? ink : dim);
-					dv[k].setBackground(g);
-				}
-			}
-		};
-		for (int k = 0; k < nt; k++) {
-			final int kk = k;
-			View v = new View(this);
-			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams((int) (36 * dp), (int) (36 * dp));
-			lp.setMargins((int) (4 * dp), 0, (int) (4 * dp), 0);
-			v.setLayoutParams(lp);
-			v.setContentDescription(Tr.t(ro.meteoalarm.android.core.Theme.NAMES[k][0], ro.meteoalarm.android.core.Theme.NAMES[k][1]));
-			v.setOnClickListener(new View.OnClickListener() {
-				public void onClick(View x) {
-					sel[0] = kk;
-					prefs.edit().putInt("widget_pal", kk).apply();
-					paint.run();
-					widgetThemeChanged();
-				}
-			});
-			dv[k] = v;
-			dots.addView(v);
-		}
-		final android.widget.RadioGroup rg = new android.widget.RadioGroup(this);
-		rg.setOrientation(android.widget.RadioGroup.HORIZONTAL);
-		String[] mn = { Tr.t("Light", "Luminos"), Tr.t("Dark", "Întunecat") };
-		for (int k = 0; k < 2; k++) {
-			android.widget.RadioButton rb = new android.widget.RadioButton(this);
-			rb.setId(100 + k);
-			rb.setText(mn[k]);
-			rb.setTextColor(ink);
-			rb.setPadding(0, 0, (int) (16 * dp), 0);
-			rg.addView(rb);
-		}
-		rg.check(dk[0] ? 101 : 100);
-		rg.setOnCheckedChangeListener(new android.widget.RadioGroup.OnCheckedChangeListener() {
-			public void onCheckedChanged(android.widget.RadioGroup g, int id) {
-				dk[0] = id == 101;
-				prefs.edit().putString("widget_mode", dk[0] ? "dark" : "light").apply();
-				paint.run();
-				widgetThemeChanged();
-			}
-		});
-		box.addView(dots);
-		box.addView(name);
-		box.addView(rg);
-		paint.run();
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Widget theme", "Temă widget")).setView(box)
-				.setPositiveButton("OK", null));
-	}
-
-	/** The widgets' theme changed: this preview and every other widget on the screen follow. */
-	private void widgetThemeChanged() {
-		refresh();
-		Widget.show(this);
-	}
-
-	private TextView tapValue;
-
 	static String tapName(String k) {
 		return "refresh".equals(k) ? Tr.t("Updates the weather", "Actualizează vremea") : "compass".equals(k) ? Tr.t("Opens the compass", "Deschide busola") : Tr.t("Opens the app", "Deschide aplicația");
 	}
 
-	private void pickTap() {
-		final String[] keys = { "app", "refresh", "compass" };
-		String[] names = new String[3];
-		int cur = 0;
-		for (int k = 0; k < 3; k++) {
-			names[k] = tapName(keys[k]);
-			if (keys[k].equals(set.tap)) cur = k;
-		}
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Tap on the widget", "Atingerea widget-ului")).setSingleChoiceItems(names, cur, new DialogInterface.OnClickListener() {
-			public void onClick(DialogInterface d, int k) {
-				set.tap = keys[k];
-				refresh();
-				d.dismiss();
-			}
-		}));
-	}
-
-	private void pickFont() {
-		final String[] keys = { "auto", "white", "black" };
-		String[] names = new String[3];
-		int cur = 0;
-		for (int k = 0; k < 3; k++) {
-			names[k] = fontName(keys[k]);
-			if (keys[k].equals(set.font)) cur = k;
-		}
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Text colour", "Culoare font")).setSingleChoiceItems(names, cur, new DialogInterface.OnClickListener() {
-			public void onClick(DialogInterface d, int k) {
-				set.font = keys[k];
-				refresh();
-				d.dismiss();
-			}
-		}));
-	}
-
-	/** The app's town, the favourites, or a town from a county (another country). */
-	private void pickTown() {
-		final List<String> keys = new ArrayList<String>();
-		List<String> names = new ArrayList<String>();
-		Cities.City app = Widget.data(this, "").c;
-		keys.add("");
-		names.add((Tr.t("As in the app", "Ca în aplicație")) + (app != null ? " (" + app.name + ")" : ""));
-		for (String k : prefs.getString("favs", "").split("\n")) {
-			Cities.City c = Cities.City.fromKey(k);
-			if (c != null && !keys.contains(c.key())) {
-				keys.add(c.key());
-				names.add(c.label());
-			}
-		}
-		keys.add("*");
-		names.add(Tr.t("Choose the county / country…", "Alege județul / țara…"));
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Town", "Localitate"))
-				.setItems(names.toArray(new String[0]), new DialogInterface.OnClickListener() {
-					public void onClick(DialogInterface d, int k) {
-						if (keys.get(k).equals("*")) pickCounty();
-						else {
-							set.town = keys.get(k);
-							refresh();
-						}
-					}
-				}));
-	}
-
-	private void pickCounty() {
-		final List<List<Cities.City>> lists = new ArrayList<List<Cities.City>>();
-		List<String> names = new ArrayList<String>();
-		for (Map.Entry<String, List<Cities.City>> e : cities.byCounty.entrySet()) {
-			names.add(e.getKey());
-			lists.add(e.getValue());
-		}
-		Countries cs = Fetcher.countries(this);
-		for (Map.Entry<String, List<Cities.City>> e : cities.abroad.entrySet()) {
-			names.add(cs.name(e.getKey(), en));
-			lists.add(e.getValue());
-		}
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("County / country", "Județ / țară"))
-				.setItems(names.toArray(new String[0]), new DialogInterface.OnClickListener() {
-					public void onClick(DialogInterface d, int k) {
-						pickIn(lists.get(k));
-					}
-				}));
-	}
-
-	private void pickIn(final List<Cities.City> towns) {
-		String[] names = new String[towns.size()];
-		for (int k = 0; k < names.length; k++) names[k] = towns.get(k).name;
-		Dlg.show(new AlertDialog.Builder(this, theme()).setTitle(Tr.t("Town", "Localitate"))
-				.setItems(names, new DialogInterface.OnClickListener() {
-					public void onClick(DialogInterface d, int k) {
-						set.town = towns.get(k).key();
-						refresh();
-					}
-				}));
-	}
-
 	private void save() {
+		ui.removeCallbacks(autoClose);
 		set.save(this, id);
 		Log.i(this, "WIDGET", "#" + id + " setări salvate · " + set.describe());
 		Widget.show(this);
-		// A town of its own: its forecast now (then with the refresh in the background).
-		final Cities.City own = Cities.City.fromKey(set.town);
-		if (own != null) {
-			final android.content.Context app = getApplicationContext();
+		final android.content.Context app = getApplicationContext();
+		// Following the position: the town now; a town of its own: its forecast now (then with the refresh in the background).
+		final Cities.City own = set.follow ? null : Cities.City.fromKey(set.town);
+		final boolean follow = set.follow;
+		if (own != null || follow) {
 			new Thread(new Runnable() {
 				public void run() {
-					Refresher.fetchTown(app, own, true);
+					try {
+						if (follow) Follow.refresh(app, "setări widget");
+						else Refresher.fetchTown(app, own, true);
+					} catch (Exception e) {
+						Log.e(app, "WIDGET", "după salvare", e);
+					}
 					Widget.show(app);
 				}
 			}).start();

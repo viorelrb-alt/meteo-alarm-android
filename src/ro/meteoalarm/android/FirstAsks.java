@@ -25,7 +25,7 @@ import ro.meteoalarm.android.core.Tr;
  * from Android each time the window is drawn (after an answer and when the app comes back).
  */
 final class FirstAsks {
-	static final int LOC = 0, NOTIFY = 1, BATTERY = 2;
+	static final int LOC = 0, NOTIFY = 1, BATTERY = 2, BGLOC = 3, ROWS = 4;
 
 	interface Host {
 		/** The row's permission is still missing. */
@@ -47,7 +47,7 @@ final class FirstAsks {
 	private boolean dark;
 	/** "Allow all" is going through the rows; the rows already tried once (so no loop). */
 	private boolean all;
-	private final boolean[] tried = new boolean[3];
+	private final boolean[] tried = new boolean[ROWS];
 	private long askedAt;
 
 	FirstAsks(Activity a, Host h) {
@@ -57,12 +57,22 @@ final class FirstAsks {
 
 	/** The rows that apply on this phone. */
 	static boolean applies(int row) {
+		if (row == BGLOC) return Build.VERSION.SDK_INT >= 29; // v2.300: "Allow all the time" exists from Android 10
 		return row != BATTERY || Build.VERSION.SDK_INT >= 23;
 	}
 
-	/** Something is missing (the window is worth showing). */
+	/**
+	 * Something is missing (the window is worth showing at the start). v2.300: location all the
+	 * time does not open the window by itself (only the widgets that follow the position need it).
+	 */
 	boolean anyMissing() {
 		for (int k = 0; k < 3; k++) if (applies(k) && h.missing(k)) return true;
+		return false;
+	}
+
+	/** Some row of the window is missing (location all the time too). */
+	private boolean anyRowMissing() {
+		for (int k = 0; k < ROWS; k++) if (applies(k) && h.missing(k)) return true;
 		return false;
 	}
 
@@ -86,7 +96,7 @@ final class FirstAsks {
 			return;
 		}
 		if (all) {
-			for (int k = 0; k < 3; k++)
+			for (int k = 0; k < ROWS; k++)
 				if (applies(k) && h.missing(k) && !tried[k]) {
 					tried[k] = true;
 					askedAt = System.currentTimeMillis();
@@ -96,7 +106,7 @@ final class FirstAsks {
 					return;
 				}
 			all = false;
-			if (!anyMissing()) {
+			if (!anyRowMissing()) {
 				Log.i(a, "ACORD", "Permite tot: totul e permis");
 				close(true);
 				return;
@@ -112,7 +122,7 @@ final class FirstAsks {
 	}
 
 	private static String name(int k) {
-		return k == LOC ? "localizare" : k == NOTIFY ? "notificări" : "rulare în fundal";
+		return k == LOC ? "localizare" : k == NOTIFY ? "notificări" : k == BGLOC ? "localizare tot timpul" : "rulare în fundal";
 	}
 
 	private void build() {
@@ -161,9 +171,10 @@ final class FirstAsks {
 		card.setPadding(Math.round(14 * dp), Math.round(4 * dp), Math.round(10 * dp), Math.round(4 * dp));
 		String[][] rows = { { "locate", Tr.t("Location", "Localizare"), Tr.t("The forecast and the warnings for the exact place where you are.", "Prognoza și avertizările pentru locul exact în care ești.") },
 				{ "bell", Tr.t("Notifications", "Notificări"), Tr.t("Rain, warnings and earthquakes, even with the app closed.", "Ploaie, avertizări și cutremure, chiar cu aplicația închisă.") },
-				{ "sync", Tr.t("Run in the background", "Rulare în fundal"), Tr.t("So the rain alerts come on time, not late.", "Ca alertele de ploaie să vină la timp, nu cu întârziere.") } };
+				{ "sync", Tr.t("Run in the background", "Rulare în fundal"), Tr.t("So the rain alerts come on time, not late.", "Ca alertele de ploaie să vină la timp, nu cu întârziere.") },
+				{ "locate", Tr.t("Allow all the time", "Permite tot timpul"), Tr.t("Location also with the app closed, so the widgets follow your position.", "Locația și cu aplicația închisă, ca widgeturile să urmeze poziția ta.") } };
 		boolean first = true;
-		for (int k = 0; k < 3; k++) {
+		for (int k = 0; k < ROWS; k++) {
 			if (!applies(k)) continue;
 			final int row = k;
 			boolean miss = h.missing(k), blk = miss && h.blocked(k);
@@ -230,7 +241,7 @@ final class FirstAsks {
 		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		cl.topMargin = Math.round(8 * dp);
 		col.addView(card, cl);
-		final boolean missing = anyMissing();
+		final boolean missing = anyRowMissing();
 		boolean triedAny = false;
 		for (boolean x : tried) triedAny |= x;
 		LinearLayout bs = new LinearLayout(a);

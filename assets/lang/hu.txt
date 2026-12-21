@@ -2225,3 +2225,24 @@ While the warnings are unavailable, the widget shows the time of the last good o
 The “servers are not answering” notice goes away by itself when the warnings are back.	A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
 Delete analysed errors removes for good the errors already looked into.	Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat.
 Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.	15 percenként bekapcsolt képernyővel, 30 percenként kikapcsolttal, éjjel óránként egyszer; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi. Először az előrejelzés jelenik meg, utána a figyelmeztetések (legfeljebb 15 percenként) és a földrengések. MET Norway, ha az Open-Meteo foglalt.
+Allow all the time	Mindig engedélyezett
+Location also with the app closed, so the widgets follow your position.	Helyadat bezárt alkalmazásnál is, hogy a widgetek kövessék a helyzetedet.
+Widget town	A widget települése
+Follows my position	Követi a helyzetemet
+Stays on the town chosen	A választott településen marad
+Follow my position	Kövesse a helyzetemet
+Stay on the town chosen	Maradjon a választott településen
+with the background on	bekapcsolt háttérrel
+open, tap to close	nyitva, koppints a bezáráshoz
+tap to open	koppints a megnyitáshoz
+not selected	nincs kiválasztva
+Location is not allowed: the widget stays on the app's town.	A helyadat nem engedélyezett: a widget az alkalmazás településén marad.
+At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.	Minden frissítéskor a telefon utolsó helyzetének települése, ahogy az iránytű nevezi. A települések listája nem változik.
+With the app closed, Android gives the position only with "Allow all the time".	Bezárt alkalmazásnál az Android csak a „Mindig engedélyezett” beállítással adja meg a helyzetet.
+Allow location	Helyadat engedélyezése
+‹ Back	‹ Vissza
+Widget preview	Widget előnézet
+Transparency	Átlátszóság
+In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	A widget beállításaiban: Kövesse a helyzetemet (alapértelmezett) vagy Maradjon a választott településen. Követéskor a widget minden frissítéskor a telefon utolsó helyzetének települését veszi, ahogy az iránytű nevezi; bezárt alkalmazásnál kell az Engedélyek › Mindig engedélyezett.
+Settings in one window	Beállítások egy ablakban
+Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Minden beállítás helyben nyílik meg, a többi lejjebb csúszik; a ▲ bezárja, vagy egy választás után 7 másodperccel magától bezárul. Az előnézet mindig látható.

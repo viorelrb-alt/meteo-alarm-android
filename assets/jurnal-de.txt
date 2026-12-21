@@ -1,16 +1,17 @@
-Aktuelle Version: v.2.292 · 12.12.2026
+Aktuelle Version: v.2.300 · 21.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@update Aktualisierungen|Die Vorhersage erscheint sofort; Warnungen und Erdbeben folgen danach. Warnungen werden höchstens alle 15 Minuten abgefragt. Nachts eine Aktualisierung pro Stunde; auch beim Entsperren des Telefons, wenn das Wetter älter als 15 Minuten ist.
-»@log Protokoll|Die Dauer jedes Teils eines Downloads.
+»@widget Widgets|Der Ort folgt der Position des Telefons (Standard) oder bleibt beim gewählten, für jedes Widget. Alle Einstellungen in einem Fenster, die Vorschau immer im Blick.
+»@check Berechtigungen|„Immer zulassen“, damit die Widgets bei geschlossener App deiner Position folgen.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.292
-»» Kurz gesagt, was die Versionen 2.280 – 2.292 bringen:
+»? Alle Details ansehen|Details · v.2.300
+»» Kurz gesagt, was die Versionen 2.280 – 2.300 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »»@gear Einstellungen|Ein einfacheres Menü.
 »»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation. Die Vorhersage erscheint sofort; Warnungen und Erdbeben folgen danach. Warnungen werden höchstens alle 15 Minuten abgefragt. Nachts eine Aktualisierung pro Stunde; auch beim Entsperren des Telefons, wenn das Wetter älter als 15 Minuten ist.
 »»@layers Hauptbildschirm|Die Tasten des Telefons verdecken ihn nicht mehr.
-»»@widget Widgets|Eine Farbe und Hell oder Dunkel für alle Widgets mit „Widget-Design“, von jedem aus änderbar; das Design der App ändert sie nicht. Solange die Warnungen nicht verfügbar sind, zeigt das Widget die Uhrzeit der letzten guten.
+»»@widget Widgets|Eine Farbe und Hell oder Dunkel für alle Widgets mit „Widget-Design“, von jedem aus änderbar; das Design der App ändert sie nicht. Solange die Warnungen nicht verfügbar sind, zeigt das Widget die Uhrzeit der letzten guten. Der Ort folgt der Position des Telefons (Standard) oder bleibt beim gewählten, für jedes Widget. Alle Einstellungen in einem Fenster, die Vorschau immer im Blick.
+»»@check Berechtigungen|„Immer zulassen“, damit die Widgets bei geschlossener App deiner Position folgen.
 »»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt. Behält die letzten 14 Tage; testet den neuen MeteoAlarm-Dienst. „Geprüfte Fehler löschen“ entfernt die bereits geprüften Fehler endgültig. Die Dauer jedes Teils eines Downloads.
 »»@roll Warnungen|Antwortet MeteoAlarm nicht, bleiben die letzten guten Warnungen und werden in 3 Minuten neu abgefragt. Der Hinweis „Server antworten nicht“ verschwindet von selbst, wenn die Warnungen wieder da sind.
 »»@quake Erdbeben|Die gespeicherte Liste erscheint sofort; bei einem Serverfehler bleibt die letzte gute Liste erhalten.
@@ -35,9 +36,11 @@ Aktuelle Version: v.2.292 · 12.12.2026
 - Nach einem neuen Download kommt die alte APK in den Papierkorb.
 - Du kannst eine Version überspringen.
 @widget WIDGETS
+- Ort: folgt deiner Position oder bleibt beim gewählten; die Einstellungen öffnen sich an Ort und Stelle.
 - Dekoration nach Wetter: Schnee, Nebel, Regen, Sonne…
 - Tippen: App, Aktualisieren oder Kompass.
 @check BEVOR DU BEGINNST
+- Immer zulassen: Standort im Hintergrund, für die Widgets.
 - Alle Berechtigungen auf einer Seite.
 @gear EINSTELLUNGEN
 - Keine Erweiterten Funktionen mehr: Landwirt und Berechtigungen in System & Support; Erdbeben und Widgets in Warnungen & Verhalten.

@@ -46,6 +46,27 @@ final class Locator {
 				|| c.checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED;
 	}
 
+	/** v2.300: location also in the background ("Allow all the time"; always true before Android 10). */
+	static boolean background(Context c) {
+		return android.os.Build.VERSION.SDK_INT < 29 || c.checkSelfPermission("android.permission.ACCESS_BACKGROUND_LOCATION") == PackageManager.PERMISSION_GRANTED;
+	}
+
+	/** v2.300: the newest position the phone already has (no new fix), or null. */
+	static Location lastKnown(Context c) {
+		LocationManager lm = (LocationManager) c.getSystemService(Context.LOCATION_SERVICE);
+		if (lm == null) return null;
+		Location last = null;
+		for (String p : lm.getAllProviders()) {
+			try {
+				Location l = lm.getLastKnownLocation(p);
+				if (l != null && (last == null || l.getTime() > last.getTime())) last = l;
+			} catch (Exception e) {
+				// this provider needs the precise location
+			}
+		}
+		return last;
+	}
+
 	private final Context ctx;
 	private final Handler handler = new Handler(Looper.getMainLooper());
 	private boolean busy;
