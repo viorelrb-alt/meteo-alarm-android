@@ -2225,3 +2225,24 @@ While the warnings are unavailable, the widget shows the time of the last good o
 The “servers are not answering” notice goes away by itself when the warnings are back.	De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
 Delete analysed errors removes for good the errors already looked into.	„Geanalyseerde fouten wissen” verwijdert de al bekeken fouten voorgoed.
 Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.	Elke 15 minuten met het scherm aan, 30 met het scherm uit, ’s nachts eens per uur; ook bij het ontgrendelen van de telefoon als het weer ouder is dan 15 minuten. Eerst verschijnt de voorspelling, dan de waarschuwingen (hoogstens elke 15 minuten) en de aardbevingen. MET Norway als Open-Meteo bezet is.
+Allow all the time	Altijd toestaan
+Location also with the app closed, so the widgets follow your position.	Locatie ook met de app gesloten, zodat de widgets je positie volgen.
+Widget town	Plaats van de widget
+Follows my position	Volgt mijn positie
+Stays on the town chosen	Blijft op de gekozen plaats
+Follow my position	Mijn positie volgen
+Stay on the town chosen	Op de gekozen plaats blijven
+with the background on	met de achtergrond aan
+open, tap to close	open, tik om te sluiten
+tap to open	tik om te openen
+not selected	niet geselecteerd
+Location is not allowed: the widget stays on the app's town.	Locatie is niet toegestaan: de widget blijft op de plaats van de app.
+At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.	Bij elke verversing de plaats van de laatste positie van de telefoon, zoals het kompas die noemt. De lijst met plaatsen verandert niet.
+With the app closed, Android gives the position only with "Allow all the time".	Met de app gesloten geeft Android de positie alleen met „Altijd toestaan”.
+Allow location	Locatie toestaan
+‹ Back	‹ Terug
+Widget preview	Widgetvoorbeeld
+Transparency	Transparantie
+In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	In de instellingen van de widget: Mijn positie volgen (standaard) of Op de gekozen plaats blijven. Bij volgen neemt de widget bij elke verversing de plaats van de laatste positie van de telefoon, zoals het kompas die noemt; met de app gesloten is Rechten › Altijd toestaan nodig.
+Settings in one window	Instellingen in één venster
+Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Elke instelling opent ter plekke en de rest schuift omlaag; ▲ sluit haar, of ze sluit vanzelf 7 seconden na een keuze. Het voorbeeld blijft in zicht.

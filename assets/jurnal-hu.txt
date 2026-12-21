@@ -1,16 +1,17 @@
-Jelenlegi verzió: v.2.292 · 12.12.2026
+Jelenlegi verzió: v.2.300 · 21.12.2026
 » Röviden, mit hoz ez a verzió:
-»@update Frissítések|Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
-»@log Napló|A letöltés egyes részeinek időtartama.
+»@widget Widgetek|A település követi a telefon helyzetét (alapértelmezett) vagy a választotton marad, minden widgetnél. Minden beállítás egy ablakban, az előnézet mindig látható.
+»@check Engedélyek|„Mindig engedélyezett”, hogy a widgetek bezárt alkalmazásnál is kövessék a helyzetedet.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.292
-»» Röviden, mit hoznak a 2.280 – 2.292 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.300
+»» Röviden, mit hoznak a 2.280 – 2.300 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
-»»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja.
+»»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja. A település követi a telefon helyzetét (alapértelmezett) vagy a választotton marad, minden widgetnél. Minden beállítás egy ablakban, az előnézet mindig látható.
+»»@check Engedélyek|„Mindig engedélyezett”, hogy a widgetek bezárt alkalmazásnál is kövessék a helyzetedet.
 »»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását. Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat. A letöltés egyes részeinek időtartama.
 »»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
@@ -35,9 +36,11 @@ Jelenlegi verzió: v.2.292 · 12.12.2026
 - Új letöltés után a régi APK a kukába kerül.
 - Egy verziót kihagyhatsz.
 @widget WIDGETEK
+- Település: követi a helyzetedet vagy a választotton marad; a beállítások helyben nyílnak meg.
 - Díszítés az időjárás szerint: hó, köd, eső, nap…
 - Érintés: az alkalmazás, frissítés vagy iránytű.
 @check MIELŐTT ELKEZDED
+- Mindig engedélyezett: helyadat a háttérben, a widgeteknek.
 - Minden engedély egy oldalon.
 @gear BEÁLLÍTÁSOK
 - Nincs több Speciális funkciók: Gazda és Engedélyek a Rendszer és támogatásban; Földrengések és Widgetek a Riasztások és működésben.

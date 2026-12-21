@@ -74,7 +74,7 @@ public class Widget extends AppWidgetProvider {
 	public void onDeleted(Context ctx, int[] ids) {
 		SharedPreferences.Editor e = prefs(ctx).edit();
 		for (int id : ids) {
-			for (String k : new String[] { "town", "bg", "alpha", "colors", "font", "seen", "mode", "cell", "decor", "tap" }) e.remove("w" + id + "_" + k);
+			for (String k : new String[] { "town", "bg", "alpha", "colors", "font", "seen", "mode", "cell", "decor", "tap", "follow" }) e.remove("w" + id + "_" + k);
 			Log.i(ctx, "WIDGET", "#" + id + " șters de pe ecran");
 		}
 		e.apply();
@@ -101,10 +101,11 @@ public class Widget extends AppWidgetProvider {
 		Map<String, Data> byTown = new HashMap<String, Data>();
 		for (int id : all(ctx).keySet()) {
 			Set st = Set.of(ctx, id);
-			Data d = byTown.get(st.town);
+			String tk = townKey(ctx, st);
+			Data d = byTown.get(tk);
 			if (d == null) {
-				d = data(ctx, st.town);
-				byTown.put(st.town, d);
+				d = data(ctx, tk);
+				byTown.put(tk, d);
 			}
 			draw(ctx, mgr, id, d, st);
 		}
@@ -113,7 +114,15 @@ public class Widget extends AppWidgetProvider {
 	@Override
 	public void onAppWidgetOptionsChanged(Context ctx, AppWidgetManager mgr, int id, android.os.Bundle opts) {
 		Set st = Set.of(ctx, id);
-		draw(ctx, mgr, id, data(ctx, st.town), st);
+		draw(ctx, mgr, id, data(ctx, townKey(ctx, st)), st);
+	}
+
+	/**
+	 * v2.300 (Viorel 21.12): the town a widget shows: following the position, the town found for
+	 * the position (empty until the first one: the app's town); else its own town (empty = the app's).
+	 */
+	static String townKey(Context ctx, Set st) {
+		return st.follow ? prefs(ctx).getString(Follow.KEY, "") : st.town;
 	}
 
 	// --- Settings of one widget ----------------------------------------------------------------
@@ -135,6 +144,8 @@ public class Widget extends AppWidgetProvider {
 		boolean decor = true;
 		/** v2.240 (Nimbus idea 12.7): what a tap does: "app", "refresh" or "compass". */
 		String tap = "app";
+		/** v2.300 (Viorel 21.12): the town follows the phone's position (the default) or stays on the one chosen. */
+		boolean follow = true;
 
 		static Set of(Context ctx, int id) {
 			SharedPreferences p = prefs(ctx);
@@ -150,17 +161,19 @@ public class Widget extends AppWidgetProvider {
 			s.mode = p.getString(k + "mode", "days");
 			s.decor = p.getBoolean(k + "decor", true);
 			s.tap = p.getString(k + "tap", "app");
+			// v2.300: new widgets and those on the app's town follow the position; a town chosen before stays.
+			s.follow = p.getBoolean(k + "follow", s.town.length() == 0);
 			return s;
 		}
 
 		void save(Context ctx, int id) {
 			String k = "w" + id + "_";
 			prefs(ctx).edit().putString(k + "town", town).putBoolean(k + "bg", bg).putInt(k + "alpha", alpha)
-					.putString(k + "colors", colors).putString(k + "font", font).putString(k + "mode", mode).putBoolean(k + "decor", decor).putString(k + "tap", tap).apply();
+					.putString(k + "colors", colors).putString(k + "font", font).putString(k + "mode", mode).putBoolean(k + "decor", decor).putString(k + "tap", tap).putBoolean(k + "follow", follow).apply();
 		}
 
 		String describe() {
-			return "oraș=" + (town.length() == 0 ? "aplicație" : town) + " fundal=" + (bg ? alpha + "%" : "nu") + " culori=" + colors + " font=" + font + " mod=" + mode + " decor=" + (decor ? "da" : "nu") + " atingere=" + tap;
+			return "oraș=" + (follow ? "urmează poziția" : town.length() == 0 ? "aplicație" : town) + " fundal=" + (bg ? alpha + "%" : "nu") + " culori=" + colors + " font=" + font + " mod=" + mode + " decor=" + (decor ? "da" : "nu") + " atingere=" + tap;
 		}
 	}
 
@@ -168,7 +181,7 @@ public class Widget extends AppWidgetProvider {
 	static List<Cities.City> ownTowns(Context ctx) {
 		List<Cities.City> l = new ArrayList<Cities.City>();
 		for (int id : all(ctx).keySet()) {
-			Cities.City c = Cities.City.fromKey(Set.of(ctx, id).town);
+			Cities.City c = Cities.City.fromKey(townKey(ctx, Set.of(ctx, id)));
 			if (c == null) continue;
 			boolean dup = false;
 			for (Cities.City o : l) dup |= o.key().equals(c.key());

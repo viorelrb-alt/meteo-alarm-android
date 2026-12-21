@@ -2225,3 +2225,24 @@ While the warnings are unavailable, the widget shows the time of the last good o
 The “servers are not answering” notice goes away by itself when the warnings are back.	Το μήνυμα «οι διακομιστές δεν απαντούν» φεύγει μόνο του όταν επιστρέψουν οι προειδοποιήσεις.
 Delete analysed errors removes for good the errors already looked into.	Η «Διαγραφή αναλυμένων σφαλμάτων» αφαιρεί οριστικά τα σφάλματα που έχουν ήδη εξεταστεί.
 Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.	Κάθε 15 λεπτά με αναμμένη οθόνη, 30 με σβηστή, μία φορά την ώρα τη νύχτα· επίσης όταν ξεκλειδώνεται το τηλέφωνο και ο καιρός είναι παλαιότερος από 15 λεπτά. Πρώτα εμφανίζεται η πρόγνωση, μετά οι προειδοποιήσεις (το πολύ κάθε 15 λεπτά) και οι σεισμοί. MET Norway όταν το Open-Meteo είναι απασχολημένο.
+Allow all the time	Να επιτρέπεται πάντα
+Location also with the app closed, so the widgets follow your position.	Τοποθεσία και με την εφαρμογή κλειστή, ώστε τα widget να ακολουθούν τη θέση σας.
+Widget town	Τοποθεσία του widget
+Follows my position	Ακολουθεί τη θέση μου
+Stays on the town chosen	Μένει στην επιλεγμένη τοποθεσία
+Follow my position	Ακολούθηση της θέσης μου
+Stay on the town chosen	Παραμονή στην επιλεγμένη τοποθεσία
+with the background on	με ενεργό φόντο
+open, tap to close	ανοιχτό, πατήστε για κλείσιμο
+tap to open	πατήστε για άνοιγμα
+not selected	μη επιλεγμένο
+Location is not allowed: the widget stays on the app's town.	Η τοποθεσία δεν επιτρέπεται: το widget μένει στην τοποθεσία της εφαρμογής.
+At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.	Σε κάθε ανανέωση, η τοποθεσία της τελευταίας θέσης του τηλεφώνου, όπως την ονομάζει η πυξίδα. Η λίστα τοποθεσιών δεν αλλάζει.
+With the app closed, Android gives the position only with "Allow all the time".	Με την εφαρμογή κλειστή, το Android δίνει τη θέση μόνο με «Να επιτρέπεται πάντα».
+Allow location	Να επιτρέπεται η τοποθεσία
+‹ Back	‹ Πίσω
+Widget preview	Προεπισκόπηση widget
+Transparency	Διαφάνεια
+In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Στις ρυθμίσεις του widget: Ακολούθηση της θέσης μου (προεπιλογή) ή Παραμονή στην επιλεγμένη τοποθεσία. Όταν ακολουθεί, το widget παίρνει σε κάθε ανανέωση την τοποθεσία της τελευταίας θέσης του τηλεφώνου, όπως την ονομάζει η πυξίδα· με την εφαρμογή κλειστή χρειάζεται Άδειες › Να επιτρέπεται πάντα.
+Settings in one window	Ρυθμίσεις σε ένα παράθυρο
+Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Κάθε ρύθμιση ανοίγει επί τόπου και τα υπόλοιπα μετακινούνται κάτω· το ▲ την κλείνει, ή κλείνει μόνη της 7 δευτερόλεπτα μετά από μια επιλογή. Η προεπισκόπηση μένει ορατή.

@@ -213,6 +213,12 @@ public final class Refresher extends BroadcastReceiver {
 		}
 		// Farmer mode (v2.50): the parcels' alerts and the data promised when Open-Meteo did not answer.
 		if (Parcels.anything(ctx)) Parcels.background(ctx);
+		// v2.300: the widgets that follow the position: the town of the last known position.
+		try {
+			Follow.refresh(ctx, why);
+		} catch (Exception e) {
+			Log.e(ctx, "WIDGET", "urmează poziția", e);
+		}
 		// The widgets' own towns.
 		for (Cities.City o : Widget.ownTowns(ctx)) if (c == null || !o.same(c)) fetchTown(ctx, o, false);
 		Widget.show(ctx);

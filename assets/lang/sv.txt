@@ -2225,3 +2225,24 @@ While the warnings are unavailable, the widget shows the time of the last good o
 The “servers are not answering” notice goes away by itself when the warnings are back.	Meddelandet ”servrarna svarar inte” försvinner av sig självt när varningarna är tillbaka.
 Delete analysed errors removes for good the errors already looked into.	”Radera analyserade fel” tar bort de redan granskade felen för gott.
 Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.	Var 15:e minut med skärmen på, var 30:e med den av, en gång i timmen på natten; också när telefonen låses upp och vädret är äldre än 15 minuter. Först visas prognosen, sedan varningarna (högst var 15:e minut) och jordbävningarna. MET Norway när Open-Meteo är upptaget.
+Allow all the time	Tillåt alltid
+Location also with the app closed, so the widgets follow your position.	Plats även när appen är stängd, så att widgetarna följer din position.
+Widget town	Widgetens ort
+Follows my position	Följer min position
+Stays on the town chosen	Stannar på vald ort
+Follow my position	Följ min position
+Stay on the town chosen	Stanna på vald ort
+with the background on	med bakgrunden på
+open, tap to close	öppen, tryck för att stänga
+tap to open	tryck för att öppna
+not selected	inte vald
+Location is not allowed: the widget stays on the app's town.	Plats är inte tillåten: widgeten stannar på appens ort.
+At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.	Vid varje uppdatering orten för telefonens senaste position, som kompassen kallar den. Listan med orter ändras inte.
+With the app closed, Android gives the position only with "Allow all the time".	När appen är stängd ger Android positionen bara med ”Tillåt alltid”.
+Allow location	Tillåt plats
+‹ Back	‹ Tillbaka
+Widget preview	Förhandsvisning av widget
+Transparency	Genomskinlighet
+In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	I widgetens inställningar: Följ min position (standard) eller Stanna på vald ort. När den följer tar widgeten vid varje uppdatering orten för telefonens senaste position, som kompassen kallar den; när appen är stängd behövs Behörigheter › Tillåt alltid.
+Settings in one window	Inställningar i ett fönster
+Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Varje inställning öppnas på plats och resten flyttas ned; ▲ stänger den, eller så stängs den själv 7 sekunder efter ett val. Förhandsvisningen syns hela tiden.

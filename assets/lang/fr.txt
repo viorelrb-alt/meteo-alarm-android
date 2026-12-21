@@ -2225,3 +2225,24 @@ While the warnings are unavailable, the widget shows the time of the last good o
 The “servers are not answering” notice goes away by itself when the warnings are back.	Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
 Delete analysed errors removes for good the errors already looked into.	« Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées.
 Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.	Toutes les 15 minutes écran allumé, 30 écran éteint, une fois par heure la nuit ; aussi au déverrouillage du téléphone si la météo date de plus de 15 minutes. Les prévisions s’affichent d’abord, puis les alertes (au plus toutes les 15 minutes) et les séismes. MET Norway quand Open-Meteo est occupé.
+Allow all the time	Toujours autoriser
+Location also with the app closed, so the widgets follow your position.	La position aussi avec l'appli fermée, pour que les widgets suivent ta position.
+Widget town	Localité du widget
+Follows my position	Suit ma position
+Stays on the town chosen	Reste sur la localité choisie
+Follow my position	Suivre ma position
+Stay on the town chosen	Rester sur la localité choisie
+with the background on	avec le fond activé
+open, tap to close	ouvert, touchez pour fermer
+tap to open	touchez pour ouvrir
+not selected	non sélectionné
+Location is not allowed: the widget stays on the app's town.	La position n'est pas autorisée : le widget reste sur la localité de l'appli.
+At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.	À chaque actualisation, la localité de la dernière position du téléphone, comme la nomme la boussole. La liste des localités ne change pas.
+With the app closed, Android gives the position only with "Allow all the time".	Appli fermée, Android ne donne la position qu'avec « Toujours autoriser ».
+Allow location	Autoriser la position
+‹ Back	‹ Retour
+Widget preview	Aperçu du widget
+Transparency	Transparence
+In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Dans les réglages du widget : Suivre ma position (par défaut) ou Rester sur la localité choisie. En suivant, le widget prend à chaque actualisation la localité de la dernière position du téléphone, comme la nomme la boussole ; appli fermée, il faut Autorisations › Toujours autoriser.
+Settings in one window	Réglages dans une seule fenêtre
+Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Chaque réglage s'ouvre sur place et le reste descend ; ▲ le ferme, ou il se ferme seul 7 secondes après un choix. L'aperçu reste visible.

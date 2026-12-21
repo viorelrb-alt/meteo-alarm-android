@@ -2225,3 +2225,24 @@ While the warnings are unavailable, the widget shows the time of the last good o
 The “servers are not answering” notice goes away by itself when the warnings are back.	Повідомлення «сервери не відповідають» зникає саме, коли попередження повертаються.
 Delete analysed errors removes for good the errors already looked into.	«Видалити проаналізовані помилки» назавжди прибирає вже переглянуті помилки.
 Every 15 minutes with the screen on, 30 with it off, once an hour at night; also when the phone is unlocked and the weather is older than 15 minutes. The forecast shows first, then the warnings (at most every 15 minutes) and the earthquakes. MET Norway when Open-Meteo is busy.	Кожні 15 хвилин при ввімкненому екрані, 30 при вимкненому, вночі раз на годину; також при розблокуванні телефона, якщо погода старша за 15 хвилин. Спершу з’являється прогноз, потім попередження (не частіше ніж раз на 15 хвилин) і землетруси. MET Norway, коли Open-Meteo зайнятий.
+Allow all the time	Дозволяти завжди
+Location also with the app closed, so the widgets follow your position.	Місцезнаходження і коли застосунок закритий, щоб віджети стежили за вашим положенням.
+Widget town	Населений пункт віджета
+Follows my position	Стежить за моїм положенням
+Stays on the town chosen	Залишається на вибраному місці
+Follow my position	Стежити за моїм положенням
+Stay on the town chosen	Залишатися на вибраному місці
+with the background on	з увімкненим фоном
+open, tap to close	відкрито, торкніться, щоб закрити
+tap to open	торкніться, щоб відкрити
+not selected	не вибрано
+Location is not allowed: the widget stays on the app's town.	Місцезнаходження не дозволено: віджет залишається на місці із застосунку.
+At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.	Під час кожного оновлення — населений пункт останнього положення телефона, як його називає компас. Список місць не змінюється.
+With the app closed, Android gives the position only with "Allow all the time".	Коли застосунок закритий, Android дає положення лише з «Дозволяти завжди».
+Allow location	Дозволити місцезнаходження
+‹ Back	‹ Назад
+Widget preview	Попередній перегляд віджета
+Transparency	Прозорість
+In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	У налаштуваннях віджета: Стежити за моїм положенням (типово) або Залишатися на вибраному місці. Під час стеження віджет при кожному оновленні бере місце останнього положення телефона, як його називає компас; коли застосунок закритий, потрібно Дозволи › Дозволяти завжди.
+Settings in one window	Налаштування в одному вікні
+Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Кожне налаштування відкривається на місці, решта зсувається вниз; ▲ закриває його, або воно закривається саме через 7 секунд після вибору. Попередній перегляд завжди на виду.
