@@ -131,11 +131,19 @@ final class OffMaps {
 		return h;
 	}
 
+	/** The 27 countries of the European Union (ISO codes). */
+	private static final String EU = " at be bg hr cy cz dk ee fi fr de gr hu ie it lv lt lu mt nl pl pt ro sk si es se ";
+
+	static boolean eu(String cc) {
+		return EU.contains(" " + cc + " ");
+	}
+
 	/** C is in another country than the user's: its maps are offered. */
 	static boolean offered(Context ctx, Cities.City c) {
-		// v2.323 (Viorel 24.12): a US town is offered maps only while the phone is in the US (OpenStreetMap, as before);
-		// from afar nothing is offered. To offer them again, drop the second condition.
-		return !c.country.equals(home(ctx)) && (!c.us() || here(ctx, c));
+		// v2.323/v2.324 (Viorel 24.12): only the countries of the European Union are offered maps from afar (our maps);
+		// the US and the other European countries only while the phone is there (OpenStreetMap, as before).
+		// To offer a country from afar again, add it to EU.
+		return !c.country.equals(home(ctx)) && (eu(c.country) || here(ctx, c));
 	}
 
 	/** Both maps of town C are on the phone. */
@@ -175,7 +183,7 @@ final class OffMaps {
 		}
 		for (String k : lines(Fetcher.prefs(ctx).getString(WANT, ""))) {
 			Cities.City c = Cities.City.fromKey(k);
-			if (c != null && (!c.us() || here(ctx, c))) start(ctx, c);
+			if (c != null && (eu(c.country) || here(ctx, c))) start(ctx, c);
 		}
 	}
 

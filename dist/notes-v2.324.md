@@ -4,7 +4,7 @@
 - Drumurile zonei se descarcă singure când apare internetul.
 - Căutarea trece singură la țara localității; indiciu la butonul țării.
 - Caseta de descărcare spune ce se descarcă; Reîncearcă.
-- Hărți pregătite: Italia și România de pe GitHub; celelalte țări: harta regiunii din Google Drive, străzile de pe OpenStreetMap sau, dacă nu răspunde în 2 minute, din Drive. Dacă harta nu vine, se descarcă singură la sosire. Pentru SUA, harta fără internet se oferă doar când ești acolo.
+- Hărți pregătite: Italia și România de pe GitHub; celelalte țări: harta regiunii din Google Drive, străzile de pe OpenStreetMap sau, dacă nu răspunde în 2 minute, din Drive. Dacă harta nu vine, se descarcă singură la sosire. De la distanță se oferă doar țările din UE; SUA și restul Europei, doar când ești acolo.
 - Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 ## English
@@ -13,5 +13,5 @@
 - The roads of the area download by themselves when internet appears.
 - Search switches to the town's country; a hint on the country button.
 - The download box says what is downloading; Retry.
-- Prepared maps: Italy and Romania from GitHub; other countries: the region map from Google Drive, the streets from OpenStreetMap or, if it does not answer in 2 minutes, from Drive. A map that did not come downloads by itself on arrival. For the US, the offline map is offered only while you are there.
+- Prepared maps: Italy and Romania from GitHub; other countries: the region map from Google Drive, the streets from OpenStreetMap or, if it does not answer in 2 minutes, from Drive. A map that did not come downloads by itself on arrival. From afar only EU countries are offered; the US and the rest of Europe only while you are there.
 - Design improvements and fixes for reported bugs.
