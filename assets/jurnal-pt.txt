@@ -1,8 +1,8 @@
-Versão atual: v.2.301 · 24.12.2026
+Versão atual: v.2.302 · 24.12.2026
 » Em resumo, o que traz esta versão:
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.301
-»» Em resumo, o que trazem as versões 2.280 – 2.301:
+»? Ver todos os detalhes|Detalhes · v.2.302
+»» Em resumo, o que trazem as versões 2.280 – 2.302:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas.
 »»@gear Definições|Um menu mais simples.
