@@ -1,10 +1,10 @@
-Dabartinė versija: v.2.327 · 24.12.2026
+Dabartinė versija: v.2.328 · 24.12.2026
 » Trumpai, ką atneša ši versija:
 »@map Navigacija|Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas. Didelis stiklinis skydelis su kitu posūkiu; žemėlapis priartėja prie tavo gatvės ir seka tave; maršrutai skaičiuojami iš mūsų žemėlapių; paieška rodo tik Europą arba tik JAV.
-»@city Vietovės|Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
+»@city Vietovės|Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą. Sąrašas lieka vietoje, kai pažymi vietovę ar sklypą. Pagalbos numeriai ne ES šalyse patikrinti oficialiuose šaltiniuose.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.327
-»» Trumpai, ką atneša 2.280 – 2.327 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.328
+»» Trumpai, ką atneša 2.280 – 2.328 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose. Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę. Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.

@@ -1014,7 +1014,7 @@ final class NavPanel extends View {
 			String n = Emergency.of(country)[0];
 			Log.i(ctx, "NAVIGARE", "apel de urgență " + n + " (" + country + ")");
 			try {
-				ctx.startActivity(new Intent(Intent.ACTION_DIAL, android.net.Uri.parse("tel:" + n)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+				ctx.startActivity(new Intent(Intent.ACTION_DIAL, android.net.Uri.parse("tel:" + n.replace(" ", ""))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
 			} catch (Exception ex) {
 				Log.w(ctx, "NAVIGARE", "formarea numărului nu a pornit: " + ex);
 			}

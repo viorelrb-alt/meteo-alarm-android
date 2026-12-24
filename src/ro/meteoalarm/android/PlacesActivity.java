@@ -267,7 +267,11 @@ public final class PlacesActivity extends Activity {
 
 	// --- the list -----------------------------------------------------------------------------
 
+	/** v2.328 (Viorel 24.12): the page stays where it is when a town is ticked (the list is built again, not scrolled). */
+	private ScrollView listSv;
+
 	private void showList() {
+		final int keepY = listSv != null && listSv.isAttachedToWindow() ? listSv.getScrollY() : -1;
 		root.removeAllViews();
 		LinearLayout col = new LinearLayout(this);
 		col.setOrientation(LinearLayout.VERTICAL);
@@ -342,11 +346,19 @@ public final class PlacesActivity extends Activity {
 			hdr.addView(so);
 		}
 		final ScrollView sv = new ScrollView(this);
+		listSv = sv;
 		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
 		LinearLayout inner = new LinearLayout(this);
 		inner.setOrientation(LinearLayout.VERTICAL);
 		inner.setPadding(px(16), px(4), px(16), px(16));
 		sv.addView(inner);
+		if (keepY > 0) sv.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				sv.getViewTreeObserver().removeOnPreDrawListener(this);
+				sv.scrollTo(0, keepY);
+				return true;
+			}
+		});
 		if (sort) inner.addView(hint("✋", Tr.t("Press the move sign at the right and drag up or down. The number is the screen the town will have.",
 				"Apasă pe semnul de mutare din dreapta și trage în sus sau în jos. Numărul este ecranul pe care îl va avea localitatea.")), lp(-1, -2, 0, 12));
 		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
