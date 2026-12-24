@@ -1,12 +1,14 @@
-Nuværende version: v.2.313 · 24.12.2026
+Nuværende version: v.2.320 · 24.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@map Kort|En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
+»@map Navigation|Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
+»@city Byer|Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.313
-»» Kort fortalt, hvad version 2.280 – 2.313 bringer:
+»? Se alle detaljer|Detaljer · v.2.320
+»» Kort fortalt, hvad version 2.280 – 2.320 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
-»»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag.
+»»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by. En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
+»»@map Navigation|Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
 »»@gear Indstillinger|En enklere menu.
 »»@update Opdateringer|Hentes i browseren; Åbn starter installationen. Vejrudsigten vises med det samme; advarsler og jordskælv kommer bagefter. Advarsler hentes højst hvert 15. minut. Om natten én opdatering i timen; også når telefonen låses op, hvis vejret er ældre end 15 minutter.
 »»@layers Hovedskærm|Telefonens knapper dækker den ikke længere.
@@ -16,6 +18,10 @@ Nuværende version: v.2.313 · 24.12.2026
 »»@roll Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter. Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
 »»@quake Jordskælv|Den gemte liste vises med det samme; ved serverfejl bliver den sidste gode liste stående.
 »»@info Nyheder|Et kort resumé af versionen og, ved behov, alle detaljerne.
+@map NAVIGATION
+- Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
+- Lyde og vibrationer fortæller, hvornår du skal dreje, og når du er væk fra vejen; tillad placering altid.
+- Ring til nødnummeret i det land, du er i, eller send din position.
 @parcel MARKER
 - Siden Marker som Byer: +, kort, papirkurv, flyt og ⇄ Eksport / Import.
 - Markens side: nuværende afgrøde pr. delmark, Vanding, Måling, Behandling, Note og hele historikken.
@@ -30,6 +36,7 @@ Nuværende version: v.2.313 · 24.12.2026
 - Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
 - Lagkolonne, signatur og ▶ som på kortet Marker; ▶ afspiller timerne omkring det øjeblik, du trykker.
 @city BYER
+- Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 - Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag.
 - Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem.
 - Langt tryk: markér, flyt med flyttetegnet, Etiket (Hjem, Gård eller dit eget navn) og Slet.

@@ -2308,3 +2308,61 @@ Downloads	Изтегляния
 No internet: it downloads by itself when the internet is back.	Няма интернет: ще се изтегли само, когато интернетът се върне.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Изтеглянето показва процента, продължава извън приложението с известие и се подновява само, когато интернетът се върне.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Отваря списъка с населени места; всяко има свой основен екран, в реда на списъка (първото: уиджети и известия). Лупа: картата с търсене (първо твоята държава), Добави; докосване на името на мястото показва прогнозата. Продължително натискане върху населено място или знакът за преместване горе отваря редактирането: отмяташ места, плъзгаш знака за преместване на карта нагоре или надолу, Етикет (Вкъщи, Ферма или твое име) и Изтрий (никога последното място).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Пътищата в тази зона още не са в телефона. Засега само компасът може да те води. Когато има интернет, приложението ги сваля само и ти показва път.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	НАВИГАЦИЯ: върви по пътищата към най-близкото селище и поискай помощ. Извън пътищата може да има диви животни, дълбоки реки, пропасти.
+GPS COORDINATES	GPS КООРДИНАТИ
+the town (no GPS yet)	населеното място (още няма GPS)
+accuracy 	точност 
+You are off the way	Отклонил си се от пътя
+You are going the wrong way	Вървиш в грешна посока
+toward 	към 
+No way on roads yet	Още няма път по пътища
+Straight line: 	Права линия: 
+No town near	Няма населено място наблизо
+on the way	по пътя
+on foot	пеша
+direction	посока
+Call 	Звъни на 
+Send position	Изпрати позицията
+Stop the guidance	Спри насочването
+Guidance with the screen off	Насочване с изключен екран
+Download the roads of this area	Свали пътищата на зоната
+Downloading roads 	Сваляне на пътищата 
+no internet · map saved	няма интернет · картата е запазена
+no internet · no roads saved	няма интернет · няма запазени пътища
+the roads did not come	пътищата не дойдоха
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	За насочване с изключен екран разреши местоположението през цялото време (Настройки › Разрешения).
+NAVIGATION	НАВИГАЦИЯ
+Send the position	Изпрати позицията
+Choose the country here	Избери държавата тук
+Not in %s. The name exists in several countries:	Не е в %s. Името съществува в няколко държави:
+Country changed to %s	Държавата е сменена на %s
+NAVIGATION: roads around you	НАВИГАЦИЯ: пътища около теб
+The localities of the country	Населените места на държавата
+The streets of the town	Улиците на града
+The map of the region	Картата на региона
+ of 3	 от 3
+Waiting to download	Чака сваляне
+The maps are not on the phone	Картите не са в телефона
+Navigation	Навигация
+Off the way	Извън пътя
+Wrong direction	Грешна посока
+No way found: use the compass	Няма намерен път: използвай компаса
+Stop	Стоп
+bear right	леко надясно
+turn right	завий надясно
+sharp right	рязко надясно
+bear left	леко наляво
+turn left	завий наляво
+sharp left	рязко наляво
+turn around	обърни се
+go straight	продължи направо
+You have arrived	Пристигна
+Go on	Продължи
+In %s you arrive	След %s пристигаш
+In %s, %t	След %s, %t
+on 	по 
+Navigation, to the nearest towns, with the compass	Навигация, към най-близките градове, с компаса
+ambulance	линейка
+fire	пожарна
+police	полиция

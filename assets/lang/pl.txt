@@ -2308,3 +2308,61 @@ Downloads	Pobrane
 No internet: it downloads by itself when the internet is back.	Brak internetu: pobierze się samo po powrocie internetu.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otwiera listę miejscowości; każda ma swój ekran główny, w kolejności listy (pierwsza: widżety i powiadomienia). Lupa: mapa z wyszukiwaniem (najpierw twój kraj), Dodaj; dotknięcie nazwy miejscowości pokazuje prognozę. Długie naciśnięcie miejscowości lub znak przenoszenia u góry otwiera edycję: zaznaczasz miejscowości, przeciągasz znak przenoszenia karty w górę lub w dół, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń (nigdy ostatniej miejscowości).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Dróg tego obszaru nie ma jeszcze w telefonie. Na razie poprowadzi cię tylko kompas. Gdy będzie internet, aplikacja sama je pobierze i pokaże drogę.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAWIGACJA: idź drogami do najbliższej miejscowości i poproś o pomoc. Poza drogami mogą być dzikie zwierzęta, głębokie rzeki, urwiska.
+GPS COORDINATES	WSPÓŁRZĘDNE GPS
+the town (no GPS yet)	miejscowość (jeszcze bez GPS)
+accuracy 	dokładność 
+You are off the way	Zboczyłeś z drogi
+You are going the wrong way	Idziesz w złą stronę
+toward 	w stronę 
+No way on roads yet	Jeszcze brak drogi po drogach
+Straight line: 	W linii prostej: 
+No town near	Brak miejscowości w pobliżu
+on the way	po drodze
+on foot	pieszo
+direction	kierunek
+Call 	Zadzwoń 
+Send position	Wyślij pozycję
+Stop the guidance	Zatrzymaj prowadzenie
+Guidance with the screen off	Prowadzenie z wyłączonym ekranem
+Download the roads of this area	Pobierz drogi obszaru
+Downloading roads 	Pobieranie dróg 
+no internet · map saved	brak internetu · mapa zapisana
+no internet · no roads saved	brak internetu · brak zapisanych dróg
+the roads did not come	drogi nie dotarły
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Aby prowadzić z wyłączonym ekranem, zezwól na lokalizację zawsze (Ustawienia › Uprawnienia).
+NAVIGATION	NAWIGACJA
+Send the position	Wyślij pozycję
+Choose the country here	Wybierz kraj tutaj
+Not in %s. The name exists in several countries:	Nie w %s. Nazwa istnieje w kilku krajach:
+Country changed to %s	Kraj zmieniony na %s
+NAVIGATION: roads around you	NAWIGACJA: drogi wokół ciebie
+The localities of the country	Miejscowości kraju
+The streets of the town	Ulice miasta
+The map of the region	Mapa regionu
+ of 3	 z 3
+Waiting to download	Czeka na pobranie
+The maps are not on the phone	Map nie ma w telefonie
+Navigation	Nawigacja
+Off the way	Poza drogą
+Wrong direction	Zły kierunek
+No way found: use the compass	Nie znaleziono drogi: użyj kompasu
+Stop	Stop
+bear right	lekko w prawo
+turn right	skręć w prawo
+sharp right	ostro w prawo
+bear left	lekko w lewo
+turn left	skręć w lewo
+sharp left	ostro w lewo
+turn around	zawróć
+go straight	jedź prosto
+You have arrived	Dotarłeś
+Go on	Jedź dalej
+In %s you arrive	Za %s dotrzesz
+In %s, %t	Za %s, %t
+on 	po 
+Navigation, to the nearest towns, with the compass	Nawigacja do najbliższych miast z kompasem
+ambulance	pogotowie
+fire	straż pożarna
+police	policja

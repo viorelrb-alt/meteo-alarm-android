@@ -2308,3 +2308,61 @@ Downloads	Downloads
 No internet: it downloads by itself when the internet is back.	Geen internet: het downloaden start vanzelf zodra er weer internet is.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Opent de lijst met plaatsen; elke plaats heeft een eigen hoofdscherm, in de volgorde van de lijst (de eerste: widgets en meldingen). Vergrootglas: de kaart met zoeken (eerst je eigen land), Toevoegen; tik op de plaatsnaam voor de verwachting. Lang drukken op een plaats of het verplaatsteken bovenaan opent het bewerken: plaatsen aanvinken, het verplaatsteken van een kaart omhoog of omlaag slepen, Label (Thuis, Boerderij of een eigen naam) en Verwijderen (nooit de laatste plaats).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	De wegen van dit gebied staan nog niet op de telefoon. Nu kan alleen het kompas je leiden. Als er internet is, downloadt de app ze zelf en toont je een weg.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGATIE: volg de wegen naar de dichtstbijzijnde plaats en vraag om hulp. Buiten de wegen kunnen wilde dieren, diepe rivieren en kliffen zijn.
+GPS COORDINATES	GPS-COÖRDINATEN
+the town (no GPS yet)	de plaats (nog geen GPS)
+accuracy 	nauwkeurigheid 
+You are off the way	Je bent van de weg af
+You are going the wrong way	Je gaat de verkeerde kant op
+toward 	richting 
+No way on roads yet	Nog geen route over wegen
+Straight line: 	Hemelsbreed: 
+No town near	Geen plaats in de buurt
+on the way	onderweg
+on foot	te voet
+direction	richting
+Call 	Bel 
+Send position	Positie versturen
+Stop the guidance	Begeleiding stoppen
+Guidance with the screen off	Begeleiding met scherm uit
+Download the roads of this area	Wegen van het gebied downloaden
+Downloading roads 	Wegen downloaden 
+no internet · map saved	geen internet · kaart opgeslagen
+no internet · no roads saved	geen internet · geen wegen opgeslagen
+the roads did not come	de wegen kwamen niet
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Voor begeleiding met scherm uit sta je locatie altijd toe (Instellingen › Machtigingen).
+NAVIGATION	NAVIGATIE
+Send the position	Positie versturen
+Choose the country here	Kies hier het land
+Not in %s. The name exists in several countries:	Niet in %s. De naam bestaat in meerdere landen:
+Country changed to %s	Land gewijzigd naar %s
+NAVIGATION: roads around you	NAVIGATIE: wegen om je heen
+The localities of the country	De plaatsen van het land
+The streets of the town	De straten van de stad
+The map of the region	De kaart van de regio
+ of 3	 van 3
+Waiting to download	Wacht op download
+The maps are not on the phone	De kaarten staan niet op de telefoon
+Navigation	Navigatie
+Off the way	Van de weg af
+Wrong direction	Verkeerde richting
+No way found: use the compass	Geen route gevonden: gebruik het kompas
+Stop	Stop
+bear right	lichtjes rechts
+turn right	sla rechtsaf
+sharp right	scherp rechts
+bear left	lichtjes links
+turn left	sla linksaf
+sharp left	scherp links
+turn around	keer om
+go straight	ga rechtdoor
+You have arrived	Je bent aangekomen
+Go on	Ga door
+In %s you arrive	Over %s ben je er
+In %s, %t	Over %s, %t
+on 	op 
+Navigation, to the nearest towns, with the compass	Navigatie naar de dichtstbijzijnde plaatsen met het kompas
+ambulance	ambulance
+fire	brandweer
+police	politie

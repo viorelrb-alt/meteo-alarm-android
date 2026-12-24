@@ -2308,3 +2308,61 @@ Downloads	Transferências
 No internet: it downloads by itself when the internet is back.	Sem internet: transfere sozinho quando a internet voltar.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Abre a lista das localidades; cada uma tem o seu ecrã principal, pela ordem da lista (a primeira: widgets e avisos). Lupa: o mapa com a pesquisa (primeiro o teu país), Adicionar; tocar no nome da localidade mostra a previsão. Um toque longo numa localidade ou o sinal de mover em cima abre a edição: marcas localidades, arrastas o sinal de mover de um cartão para cima ou para baixo, Etiqueta (Casa, Quinta ou um nome teu) e Apagar (nunca a última localidade).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	As estradas desta zona ainda não estão no telemóvel. Por agora só a bússola pode guiar-te. Quando houver internet, a app descarrega-as sozinha e mostra-te um caminho.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVEGAÇÃO: segue as estradas até à localidade mais próxima e pede ajuda. Fora das estradas pode haver animais selvagens, rios fundos, precipícios.
+GPS COORDINATES	COORDENADAS GPS
+the town (no GPS yet)	a localidade (ainda sem GPS)
+accuracy 	precisão 
+You are off the way	Saíste do caminho
+You are going the wrong way	Vais no sentido errado
+toward 	para 
+No way on roads yet	Ainda sem caminho por estrada
+Straight line: 	Em linha reta: 
+No town near	Nenhuma localidade perto
+on the way	no caminho
+on foot	a pé
+direction	direção
+Call 	Ligar para 
+Send position	Enviar a posição
+Stop the guidance	Parar a orientação
+Guidance with the screen off	Orientação com o ecrã desligado
+Download the roads of this area	Descarregar as estradas da zona
+Downloading roads 	A descarregar estradas 
+no internet · map saved	sem internet · mapa guardado
+no internet · no roads saved	sem internet · sem estradas guardadas
+the roads did not come	as estradas não chegaram
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Para a orientação com o ecrã desligado, permite a localização sempre (Definições › Permissões).
+NAVIGATION	NAVEGAÇÃO
+Send the position	Enviar a posição
+Choose the country here	Escolhe aqui o país
+Not in %s. The name exists in several countries:	Não em %s. O nome existe em vários países:
+Country changed to %s	País alterado para %s
+NAVIGATION: roads around you	NAVEGAÇÃO: estradas à tua volta
+The localities of the country	As localidades do país
+The streets of the town	As ruas da cidade
+The map of the region	O mapa da região
+ of 3	 de 3
+Waiting to download	À espera de descarregar
+The maps are not on the phone	Os mapas não estão no telemóvel
+Navigation	Navegação
+Off the way	Fora do caminho
+Wrong direction	Sentido errado
+No way found: use the compass	Nenhum caminho encontrado: usa a bússola
+Stop	Parar
+bear right	ligeiramente à direita
+turn right	vira à direita
+sharp right	fechado à direita
+bear left	ligeiramente à esquerda
+turn left	vira à esquerda
+sharp left	fechado à esquerda
+turn around	faz inversão de marcha
+go straight	segue em frente
+You have arrived	Chegaste
+Go on	Continua
+In %s you arrive	Em %s chegas
+In %s, %t	Em %s, %t
+on 	por 
+Navigation, to the nearest towns, with the compass	Navegação até às localidades mais próximas, com a bússola
+ambulance	ambulância
+fire	bombeiros
+police	polícia

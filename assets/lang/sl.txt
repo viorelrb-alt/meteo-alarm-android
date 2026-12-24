@@ -2308,3 +2308,61 @@ Downloads	Prenosi
 No internet: it downloads by itself when the internet is back.	Ni interneta: preneslo se bo samo, ko se internet vrne.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Prenos kaže odstotek, se zunaj aplikacije nadaljuje z obvestilom in se sam znova začne, ko se internet vrne.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Odpre seznam krajev; vsak ima svoj glavni zaslon, po vrstnem redu seznama (prvi: pripomočki in obvestila). Povečevalo: zemljevid z iskanjem (najprej tvoja država), Dodaj; dotik imena kraja pokaže napoved. Dolg pritisk na kraj ali znak za premik zgoraj odpre urejanje: označuješ kraje, vlečeš znak za premik kartice gor ali dol, Oznaka (Dom, Kmetija ali tvoje ime) in Izbriši (nikoli zadnjega kraja).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Cest tega območja še ni v telefonu. Zaenkrat te lahko vodi le kompas. Ko bo internet, jih aplikacija sama prenese in ti pokaže pot.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGACIJA: hodi po cestah do najbližjega naselja in prosi za pomoč. Zunaj cest so lahko divje živali, globoke reke, prepadi.
+GPS COORDINATES	GPS KOORDINATE
+the town (no GPS yet)	naselje (še brez GPS)
+accuracy 	natančnost 
+You are off the way	Zašel si s poti
+You are going the wrong way	Greš v napačno smer
+toward 	proti 
+No way on roads yet	Še ni poti po cestah
+Straight line: 	Zračna črta: 
+No town near	V bližini ni naselja
+on the way	na poti
+on foot	peš
+direction	smer
+Call 	Pokliči 
+Send position	Pošlji položaj
+Stop the guidance	Ustavi vodenje
+Guidance with the screen off	Vodenje z ugasnjenim zaslonom
+Download the roads of this area	Prenesi ceste območja
+Downloading roads 	Prenašanje cest 
+no internet · map saved	ni interneta · zemljevid shranjen
+no internet · no roads saved	ni interneta · cest ni shranjenih
+the roads did not come	ceste niso prispele
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Za vodenje z ugasnjenim zaslonom dovoli lokacijo vedno (Nastavitve › Dovoljenja).
+NAVIGATION	NAVIGACIJA
+Send the position	Pošlji položaj
+Choose the country here	Tukaj izberi državo
+Not in %s. The name exists in several countries:	Ne v %s. Ime obstaja v več državah:
+Country changed to %s	Država spremenjena v %s
+NAVIGATION: roads around you	NAVIGACIJA: ceste okoli tebe
+The localities of the country	Naselja države
+The streets of the town	Ulice mesta
+The map of the region	Zemljevid regije
+ of 3	 od 3
+Waiting to download	Čaka na prenos
+The maps are not on the phone	Zemljevidov ni v telefonu
+Navigation	Navigacija
+Off the way	S poti
+Wrong direction	Napačna smer
+No way found: use the compass	Pot ni najdena: uporabi kompas
+Stop	Stop
+bear right	rahlo desno
+turn right	zavij desno
+sharp right	ostro desno
+bear left	rahlo levo
+turn left	zavij levo
+sharp left	ostro levo
+turn around	obrni se
+go straight	pelji naravnost
+You have arrived	Prispel si
+Go on	Nadaljuj
+In %s you arrive	Čez %s prispeš
+In %s, %t	Čez %s, %t
+on 	na 
+Navigation, to the nearest towns, with the compass	Navigacija do najbližjih mest s kompasom
+ambulance	reševalci
+fire	gasilci
+police	policija

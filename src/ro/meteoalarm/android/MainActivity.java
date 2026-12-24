@@ -97,6 +97,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private HelpPanel help;
 	/** v4.00: the big compass over the screen (a tap on the Compass box). */
 	private CompassPanel compassPanel;
+	/** v2.320: NAVIGARE's window. */
+	private NavPanel navPanel;
 	/** v5.00: the ⚙︎ Settings window. */
 	private SettingsPanel settings;
 	/** The text-size bar over the pages (SizeOverlay, v2.12). */
@@ -273,7 +275,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				hideBars();
 			}
 		});
+		compassPanel.setOnNavigate(new Runnable() {
+			public void run() {
+				openNav();
+			}
+		});
 		root.addView(compassPanel, new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		navPanel = new NavPanel(this, android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Regular.ttf"),
+				android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"));
+		navPanel.setOnClose(new Runnable() {
+			public void run() {
+				hideBars();
+			}
+		});
+		root.addView(navPanel, new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		settings = new SettingsPanel(this, android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Regular.ttf"),
 				android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"));
 		settings.setOnClose(new Runnable() {
@@ -402,6 +417,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	@Override
 	public void onBackPressed() {
 		if (sizer != null && sizer.isOpen()) sizer.hide();
+		else if (navPanel != null && navPanel.isOpen()) navPanel.hide();
 		else if (compassPanel != null && compassPanel.isOpen()) compassPanel.hide();
 		else if (bubble.isOpen()) bubble.hide();
 		else if (settings != null && settings.isOpen()) settings.hide();
@@ -1585,6 +1601,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (!s.nightClock) view.invalidate();
 			}
 			if (compassPanel != null) compassPanel.heading(headSmooth);
+			if (navPanel != null) navPanel.heading(headSmooth);
 		}
 
 		public void onAccuracyChanged(Sensor sn, int acc) {
@@ -3288,6 +3305,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/** Every open window closes (not a window that must be answered, such as the first start's). */
 	private void closeWindows() {
 		if (sizer != null && sizer.isOpen()) sizer.hide();
+		if (navPanel != null && navPanel.isOpen()) navPanel.hide();
 		if (compassPanel != null && compassPanel.isOpen()) compassPanel.hide();
 		if (bubble != null && bubble.isOpen()) bubble.hide();
 		if (settings != null && settings.isOpen()) settings.hide();
@@ -3317,6 +3335,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			i.removeExtra(OPEN_UPDATE);
 			closeWindows();
 			updater.check(true);
+			return;
+		}
+		if (i != null && i.getBooleanExtra("nav", false)) {
+			Log.i(this, "APP", "deschisă din notificarea NAVIGARE");
+			i.removeExtra("nav");
+			closeWindows();
+			openNav();
 			return;
 		}
 		if (i != null && i.getBooleanExtra(OPEN_QUAKE, false)) {
@@ -3374,6 +3399,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		listenCompass(false);
 		listenMove(false);
 		if (compassPanel != null) compassPanel.hide();
+		if (navPanel != null) navPanel.hide();
 		handler.removeCallbacks(tick);
 		listenNet(false);
 		try {
@@ -3672,6 +3698,19 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		double la = s.city != null ? s.city.lat : Double.NaN, lo = s.city != null ? s.city.lon : Double.NaN;
 		compassPanel.place = s.place();
 		compassPanel.show(cities, la, lo, s.heading, s.dark, s.unitF, s.w);
+	}
+
+	/** v2.320 (Viorel 24.12): the round compass button next to Towns, and Compass's NAVIGARE button: NAVIGARE's window. */
+	public void onNav() {
+		Log.i(this, "BUTON", "NAVIGARE");
+		openNav();
+	}
+
+	private void openNav() {
+		if (compassPanel != null && compassPanel.isOpen()) compassPanel.hide();
+		bubble.hide();
+		double la = s.city != null ? s.city.lat : Double.NaN, lo = s.city != null ? s.city.lon : Double.NaN;
+		navPanel.show(cities, la, lo, s.heading, s.dark, s.unitF);
 	}
 
 	/** v4.00 (Viorel): a tap on a box of the bottom row: its value on top, the explanations under it. */
@@ -5308,6 +5347,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"La prima pornire și după o actualizare, cât timp lipsește ceva: Localizare, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite; Permite tot le cere pe rând.")
 				+ " " + Tr.t("⚙︎ › Notifications › Permissions opens this page at any time.", "⚙︎ › Notificări › Permisiuni deschide oricând această pagină."));
 		if (s.hasCompass) help.section(Tr.t("Compass", "Busolă"));
+		help.entry(mini("bigcompass"), Tr.t("NAVIGATION", "NAVIGARE"), Tr.t("The round compass button next to Towns, or NAVIGATION in the compass window: routes on roads to the 3 nearest towns, with an arrow, the distance, the walking time and your GPS coordinates. Under them: Call the emergency number of the country you are in (Europe and the US), Send position, and Guidance with the screen off (beeps and vibration for the turns; allow the location all the time). When the internet comes, even a hotspot, the roads around you download by themselves, first toward the 3 towns; what arrived is kept. Without roads, the compass guides you in a straight line.",
+				"Butonul rotund cu busolă de lângă Localități, sau NAVIGARE din fereastra busolei: trasee pe drumuri spre cele mai apropiate 3 localități, cu săgeată, distanță, timp de mers pe jos și coordonatele GPS. Dedesubt: Sună la numărul de urgență al țării în care ești (Europa și SUA), Trimite poziția și Ghidare cu ecranul stins (sunete și vibrații la viraje; permite locația tot timpul). Când apare internetul, chiar și printr-un hotspot, drumurile din jur se descarcă singure, întâi spre cele 3 localități; ce a venit rămâne. Fără drumuri, busola te duce în linie dreaptă."));
 		if (s.hasCompass) help.entry(mini("bigcompass"), Tr.t("Big compass", "Busola mare"), Tr.t("A tap on the Compass box: a big compass, the GPS coordinates, the town you are in (grey) and the 3 nearest towns, each in its colour. A tap on a town in the list or on its mark shows its name and distance on the dial; towns in the same direction are drawn side by side. Share sends a picture of the window with the place, direction, towns, battery, temperatures and wind; Towns shows or hides the marks.",
 				"Atingerea casetei Busolă: o busolă mare, coordonatele GPS, localitatea în care ești (gri) și cele mai apropiate 3 localități, fiecare în culoarea ei. Atingerea unei localități din listă sau a semnului ei arată pe busolă numele și distanța; localitățile din aceeași direcție stau una lângă alta. Partajare trimite o imagine a ferestrei cu locul, direcția, localitățile, bateria, temperaturile și vântul; Localități arată sau ascunde semnele."));
 		help.section(Tr.t("Farmer mode", "Mod Fermier"));

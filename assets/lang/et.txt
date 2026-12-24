@@ -2308,3 +2308,61 @@ Downloads	Allalaadimised
 No internet: it downloads by itself when the internet is back.	Internetti pole: laaditakse ise, kui internet on tagasi.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avab asulate loendi; igal asulal on oma pea-ekraan loendi järjekorras (esimene: vidinad ja teated). Luup: kaart otsinguga (kõigepealt sinu riik), Lisa; asula nime puudutus näitab ilmateadet. Pikk vajutus asulal või ülal olev teisaldusmärk avab muutmise: märgid asulaid, lohistad kaardi teisaldusmärki üles või alla, Silt (Kodu, Talu või sinu enda nimi) ja Kustuta (mitte kunagi viimane asula).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Selle ala teed pole veel telefonis. Praegu saab sind juhtida ainult kompass. Kui internet tekib, laeb rakendus need ise alla ja näitab sulle tee.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGEERIMINE: mine mööda teid lähima asulani ja palu abi. Väljaspool teid võib olla metsloomi, sügavaid jõgesid, kaljusid.
+GPS COORDINATES	GPS-KOORDINAADID
+the town (no GPS yet)	asula (GPS veel puudub)
+accuracy 	täpsus 
+You are off the way	Oled teelt kõrvale läinud
+You are going the wrong way	Lähed vales suunas
+toward 	suunas 
+No way on roads yet	Teedepidi teed veel pole
+Straight line: 	Õhujoon: 
+No town near	Lähedal pole asulat
+on the way	teel
+on foot	jalgsi
+direction	suund
+Call 	Helista 
+Send position	Saada asukoht
+Stop the guidance	Lõpeta juhatamine
+Guidance with the screen off	Juhatamine väljalülitatud ekraaniga
+Download the roads of this area	Laadi ala teed alla
+Downloading roads 	Teid laaditakse 
+no internet · map saved	internetti pole · kaart salvestatud
+no internet · no roads saved	internetti pole · teid pole salvestatud
+the roads did not come	teed ei tulnud
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Juhatamiseks väljalülitatud ekraaniga luba asukoht alati (Seaded › Load).
+NAVIGATION	NAVIGEERIMINE
+Send the position	Saada asukoht
+Choose the country here	Vali riik siit
+Not in %s. The name exists in several countries:	Pole riigis %s. Nimi on mitmes riigis:
+Country changed to %s	Riigiks muudeti %s
+NAVIGATION: roads around you	NAVIGEERIMINE: teed sinu ümber
+The localities of the country	Riigi asulad
+The streets of the town	Linna tänavad
+The map of the region	Piirkonna kaart
+ of 3	 / 3
+Waiting to download	Ootab allalaadimist
+The maps are not on the phone	Kaardid pole telefonis
+Navigation	Navigeerimine
+Off the way	Teelt väljas
+Wrong direction	Vale suund
+No way found: use the compass	Teed ei leitud: kasuta kompassi
+Stop	Stopp
+bear right	veidi paremale
+turn right	pööra paremale
+sharp right	järsult paremale
+bear left	veidi vasakule
+turn left	pööra vasakule
+sharp left	järsult vasakule
+turn around	pööra ringi
+go straight	mine otse
+You have arrived	Oled kohal
+Go on	Mine edasi
+In %s you arrive	%s pärast oled kohal
+In %s, %t	%s pärast, %t
+on 	teel 
+Navigation, to the nearest towns, with the compass	Navigeerimine lähimate asulateni kompassiga
+ambulance	kiirabi
+fire	tuletõrje
+police	politsei

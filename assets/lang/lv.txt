@@ -2308,3 +2308,61 @@ Downloads	Lejupielādes
 No internet: it downloads by itself when the internet is back.	Nav interneta: lejupielādēsies pats, kad atgriezīsies internets.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atver apdzīvoto vietu sarakstu; katrai ir savs galvenais ekrāns saraksta secībā (pirmajai: logrīki un paziņojumi). Lupa: karte ar meklēšanu (vispirms tava valsts), Pievienot; pieskaroties vietas nosaukumam, redzama prognoze. Ilgs spiediens uz vietas vai pārvietošanas zīme augšā atver rediģēšanu: atzīmē vietas, velc kartītes pārvietošanas zīmi augšup vai lejup, Etiķete (Mājas, Saimniecība vai tavs nosaukums) un Dzēst (nekad pēdējo vietu).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Šīs apvidus ceļu vēl nav tālrunī. Pagaidām vadīt var tikai kompass. Kad būs internets, lietotne tos lejupielādēs pati un parādīs ceļu.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGĀCIJA: ej pa ceļiem uz tuvāko apdzīvoto vietu un lūdz palīdzību. Ārpus ceļiem var būt savvaļas dzīvnieki, dziļas upes, klintis.
+GPS COORDINATES	GPS KOORDINĀTAS
+the town (no GPS yet)	apdzīvotā vieta (vēl nav GPS)
+accuracy 	precizitāte 
+You are off the way	Esi nogriezies no ceļa
+You are going the wrong way	Ej nepareizā virzienā
+toward 	uz 
+No way on roads yet	Pa ceļiem ceļa vēl nav
+Straight line: 	Taisnā līnijā: 
+No town near	Tuvumā nav apdzīvotas vietas
+on the way	pa ceļam
+on foot	kājām
+direction	virziens
+Call 	Zvanīt 
+Send position	Sūtīt atrašanās vietu
+Stop the guidance	Apturēt vadību
+Guidance with the screen off	Vadība ar izslēgtu ekrānu
+Download the roads of this area	Lejupielādēt apvidus ceļus
+Downloading roads 	Ceļu lejupielāde 
+no internet · map saved	nav interneta · karte saglabāta
+no internet · no roads saved	nav interneta · ceļi nav saglabāti
+the roads did not come	ceļi nenāca
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Lai vadītu ar izslēgtu ekrānu, vienmēr atļauj atrašanās vietu (Iestatījumi › Atļaujas).
+NAVIGATION	NAVIGĀCIJA
+Send the position	Sūtīt atrašanās vietu
+Choose the country here	Izvēlies valsti šeit
+Not in %s. The name exists in several countries:	Nav %s. Nosaukums ir vairākās valstīs:
+Country changed to %s	Valsts nomainīta uz %s
+NAVIGATION: roads around you	NAVIGĀCIJA: ceļi ap tevi
+The localities of the country	Valsts apdzīvotās vietas
+The streets of the town	Pilsētas ielas
+The map of the region	Reģiona karte
+ of 3	 no 3
+Waiting to download	Gaida lejupielādi
+The maps are not on the phone	Kartes nav tālrunī
+Navigation	Navigācija
+Off the way	Nost no ceļa
+Wrong direction	Nepareizs virziens
+No way found: use the compass	Ceļš nav atrasts: izmanto kompasu
+Stop	Stop
+bear right	nedaudz pa labi
+turn right	pagriezies pa labi
+sharp right	strauji pa labi
+bear left	nedaudz pa kreisi
+turn left	pagriezies pa kreisi
+sharp left	strauji pa kreisi
+turn around	apgriezies
+go straight	brauc taisni
+You have arrived	Tu esi ieradies
+Go on	Turpini
+In %s you arrive	Pēc %s tu ieradīsies
+In %s, %t	Pēc %s, %t
+on 	pa 
+Navigation, to the nearest towns, with the compass	Navigācija uz tuvākajām pilsētām ar kompasu
+ambulance	ātrā palīdzība
+fire	ugunsdzēsēji
+police	policija

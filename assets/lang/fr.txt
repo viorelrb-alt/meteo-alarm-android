@@ -2308,3 +2308,61 @@ Downloads	Téléchargements
 No internet: it downloads by itself when the internet is back.	Pas d'internet : le téléchargement se fera tout seul au retour d'internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ouvre la liste des localités ; chacune a son propre écran principal, dans l'ordre de la liste (la première : widgets et notifications). Loupe : la carte avec la recherche (ton pays d'abord), Ajouter ; toucher le nom de la localité affiche les prévisions. Un appui long sur une localité ou le signe de déplacement en haut ouvre la modification : cocher des localités, faire glisser le signe de déplacement d'une carte vers le haut ou le bas, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer (jamais la dernière localité).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Les routes de cette zone ne sont pas encore dans le téléphone. Pour l'instant, seule la boussole peut te guider. Quand il y a internet, l'appli les télécharge seule et te montre un chemin.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGATION : suis les routes jusqu'à la localité la plus proche et demande de l'aide. Hors des routes, il peut y avoir des animaux sauvages, des rivières profondes, des falaises.
+GPS COORDINATES	COORDONNÉES GPS
+the town (no GPS yet)	la localité (pas encore de GPS)
+accuracy 	précision 
+You are off the way	Tu es hors du chemin
+You are going the wrong way	Tu vas dans le mauvais sens
+toward 	vers 
+No way on roads yet	Pas encore de chemin par les routes
+Straight line: 	Ligne droite : 
+No town near	Aucune localité proche
+on the way	en chemin
+on foot	à pied
+direction	direction
+Call 	Appeler le 
+Send position	Envoyer la position
+Stop the guidance	Arrêter le guidage
+Guidance with the screen off	Guidage écran éteint
+Download the roads of this area	Télécharger les routes de la zone
+Downloading roads 	Téléchargement des routes 
+no internet · map saved	pas d'internet · carte enregistrée
+no internet · no roads saved	pas d'internet · aucune route enregistrée
+the roads did not come	les routes ne sont pas arrivées
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Pour le guidage écran éteint, autorise la localisation en permanence (Réglages › Autorisations).
+NAVIGATION	NAVIGATION
+Send the position	Envoyer la position
+Choose the country here	Choisis le pays ici
+Not in %s. The name exists in several countries:	Pas en %s. Le nom existe dans plusieurs pays :
+Country changed to %s	Pays changé en %s
+NAVIGATION: roads around you	NAVIGATION : routes autour de toi
+The localities of the country	Les localités du pays
+The streets of the town	Les rues de la ville
+The map of the region	La carte de la région
+ of 3	 sur 3
+Waiting to download	En attente de téléchargement
+The maps are not on the phone	Les cartes ne sont pas dans le téléphone
+Navigation	Navigation
+Off the way	Hors du chemin
+Wrong direction	Mauvais sens
+No way found: use the compass	Aucun chemin trouvé : utilise la boussole
+Stop	Arrêter
+bear right	légèrement à droite
+turn right	tourne à droite
+sharp right	fortement à droite
+bear left	légèrement à gauche
+turn left	tourne à gauche
+sharp left	fortement à gauche
+turn around	fais demi-tour
+go straight	va tout droit
+You have arrived	Tu es arrivé
+Go on	Continue
+In %s you arrive	Dans %s tu arrives
+In %s, %t	Dans %s, %t
+on 	sur 
+Navigation, to the nearest towns, with the compass	Navigation vers les localités les plus proches, avec la boussole
+ambulance	ambulance
+fire	pompiers
+police	police

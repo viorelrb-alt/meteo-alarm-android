@@ -1,12 +1,14 @@
-Dabartinė versija: v.2.313 · 24.12.2026
+Dabartinė versija: v.2.320 · 24.12.2026
 » Trumpai, ką atneša ši versija:
-»@map Žemėlapiai|Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.
+»@map Navigacija|Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
+»@city Vietovės|Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.313
-»» Trumpai, ką atneša 2.280 – 2.313 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.320
+»» Trumpai, ką atneša 2.280 – 2.320 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
-»»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai.
+»»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose. Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę. Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.
+»»@map Navigacija|Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
 »»@gear Nustatymai|Paprastesnis meniu.
 »»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą. Prognozė rodoma iškart; įspėjimai ir žemės drebėjimai ateina vėliau. Įspėjimų prašoma ne dažniau kaip kas 15 minučių. Naktį – vienas atnaujinimas per valandą; taip pat atrakinus telefoną, jei orų duomenys senesni nei 15 minučių.
 »»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
@@ -16,6 +18,10 @@ Dabartinė versija: v.2.313 · 24.12.2026
 »»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių. Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
 »»@quake Žemės drebėjimai|Išsaugotas sąrašas rodomas iš karto; serveriui nepavykus, lieka paskutinis geras sąrašas.
 »»@info Kas naujo|Trumpa versijos santrauka ir, pageidaujant, visos detalės.
+@map NAVIGACIJA
+- Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
+- Garsai ir vibracija pasako, kada sukti ir kada esi nuklydęs nuo kelio; leisk vietą visada.
+- Skambink šalies, kurioje esi, pagalbos numeriu arba siųsk savo vietą.
 @parcel SKLYPAI
 - Puslapis Laukai kaip Vietovės: +, žemėlapis, šiukšlinė, perkėlimas ir ⇄ Eksportas / Importas.
 - Lauko puslapis: dabartinė kultūra daliniuose laukuose, Laistymas, Matavimas, Purškimas, Pastaba ir visa istorija.
@@ -30,6 +36,7 @@ Dabartinė versija: v.2.313 · 24.12.2026
 - Sniegas vietoj Lietaus, kai sninga; spalvų juosta rodo intervalą žemėlapyje.
 - Sluoksnių stulpelis, legenda ir ▶ kaip žemėlapyje Laukai; ▶ rodo valandas aplink paspaudimo momentą.
 @city VIETOVĖS
+- Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 - Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai.
 - Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini.
 - Ilgas paspaudimas: pažymėk, perkelk perkėlimo ženklu, Žymė (Namai, Ūkis ar savo pavadinimas) ir Ištrinti.

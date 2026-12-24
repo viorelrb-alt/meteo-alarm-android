@@ -2308,3 +2308,61 @@ Downloads	Downloads
 No internet: it downloads by itself when the internet is back.	Kein Internet: es wird von selbst geladen, sobald das Internet wieder da ist.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Ein Download zeigt den Prozentsatz, läuft außerhalb der App mit einer Meldung weiter und startet von selbst neu, sobald das Internet wieder da ist.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öffnet die Liste der Orte; jeder hat seinen eigenen Hauptbildschirm, in der Reihenfolge der Liste (der erste: Widgets und Mitteilungen). Lupe: die Karte mit der Suche (zuerst dein Land), Hinzufügen; Tippen auf den Ortsnamen zeigt die Vorhersage. Langes Drücken auf einen Ort oder das Verschiebezeichen oben öffnet die Bearbeitung: Orte abhaken, das Verschiebezeichen einer Karte nach oben oder unten ziehen, Etikett (Zuhause, Hof oder ein eigener Name) und Löschen (nie der letzte Ort).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Die Straßen dieses Gebiets sind noch nicht auf dem Handy. Jetzt kann nur der Kompass dich führen. Mit Internet lädt die App sie selbst und zeigt dir einen Weg.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGATION: Folge den Straßen zur nächsten Ortschaft und bitte um Hilfe. Abseits der Straßen drohen wilde Tiere, tiefe Flüsse, Felsen.
+GPS COORDINATES	GPS-KOORDINATEN
+the town (no GPS yet)	der Ort (noch kein GPS)
+accuracy 	Genauigkeit 
+You are off the way	Du bist vom Weg ab
+You are going the wrong way	Du gehst in die falsche Richtung
+toward 	nach 
+No way on roads yet	Noch kein Weg über Straßen
+Straight line: 	Luftlinie: 
+No town near	Kein Ort in der Nähe
+on the way	unterwegs
+on foot	zu Fuß
+direction	Richtung
+Call 	Anrufen 
+Send position	Position senden
+Stop the guidance	Führung beenden
+Guidance with the screen off	Führung bei ausgeschaltetem Bildschirm
+Download the roads of this area	Straßen des Gebiets laden
+Downloading roads 	Straßen werden geladen 
+no internet · map saved	kein Internet · Karte gespeichert
+no internet · no roads saved	kein Internet · keine Straßen gespeichert
+the roads did not come	die Straßen kamen nicht
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Für die Führung bei ausgeschaltetem Bildschirm erlaube den Standort immer (Einstellungen › Berechtigungen).
+NAVIGATION	NAVIGATION
+Send the position	Position senden
+Choose the country here	Land hier wählen
+Not in %s. The name exists in several countries:	Nicht in %s. Der Name existiert in mehreren Ländern:
+Country changed to %s	Land geändert auf %s
+NAVIGATION: roads around you	NAVIGATION: Straßen um dich
+The localities of the country	Die Orte des Landes
+The streets of the town	Die Straßen der Stadt
+The map of the region	Die Karte der Region
+ of 3	 von 3
+Waiting to download	Wartet auf Download
+The maps are not on the phone	Die Karten sind nicht auf dem Handy
+Navigation	Navigation
+Off the way	Vom Weg ab
+Wrong direction	Falsche Richtung
+No way found: use the compass	Kein Weg gefunden: nutze den Kompass
+Stop	Stopp
+bear right	leicht rechts
+turn right	rechts abbiegen
+sharp right	scharf rechts
+bear left	leicht links
+turn left	links abbiegen
+sharp left	scharf links
+turn around	wenden
+go straight	geradeaus
+You have arrived	Du bist angekommen
+Go on	Weiter
+In %s you arrive	In %s bist du da
+In %s, %t	In %s, %t
+on 	auf 
+Navigation, to the nearest towns, with the compass	Navigation zu den nächsten Orten mit dem Kompass
+ambulance	Rettungsdienst
+fire	Feuerwehr
+police	Polizei

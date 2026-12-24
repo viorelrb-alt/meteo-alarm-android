@@ -26,6 +26,9 @@ final class WeatherView extends View {
 		/** The town picker, opened from the button at B (canvas units). */
 		void onCity(float[] b);
 
+		/** v2.320: the NAVIGARE button (compass) next to the Towns button. */
+		void onNav();
+
 		/** The sun button showed the brightness bar. */
 		void onBright();
 
@@ -1308,6 +1311,7 @@ final class WeatherView extends View {
 		}
 		else if (inBtn(screen.btnCity, x, y)) taps.onCity(screen.btnCity);
 		else if (screen.btnTowns[2] > 0 && inBtn(screen.btnTowns, x, y)) taps.onCity(screen.btnTowns);
+		else if (screen.btnNav[2] > 0 && inBtn(screen.btnNav, x, y)) taps.onNav();
 		else if (screen.btnStats[2] > 0 && in(screen.btnStats, x, y) && (screen.tablet || onPage)) taps.onStats();
 		else if (in(screen.cityArea, x, y)) taps.onTownName();
 		else if (screen.updArea[2] > 0 && in(screen.updArea, x, y)) taps.onRefresh(); // v5.00: the "updated" pill

@@ -2308,3 +2308,61 @@ Downloads	Downloads
 No internet: it downloads by itself when the internet is back.	Ingen internet: det hentes af sig selv, når internettet er tilbage.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Åbner listen over byer; hver har sin egen hovedskærm i listens rækkefølge (den første: widgets og meddelelser). Lup: kortet med søgning (dit land først), Tilføj; tryk på stedets navn viser prognosen. Et langt tryk på en by eller flyttetegnet øverst åbner redigeringen: markér byer, træk et korts flyttetegn op eller ned, Etiket (Hjem, Gård eller dit eget navn) og Slet (aldrig den sidste by).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Vejene i dette område er ikke på telefonen endnu. Nu kan kun kompasset guide dig. Når der er internet, henter appen dem selv og viser dig en vej.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGATION: følg vejene til den nærmeste by og bed om hjælp. Uden for vejene kan der være vilde dyr, dybe floder, klipper.
+GPS COORDINATES	GPS-KOORDINATER
+the town (no GPS yet)	byen (endnu ingen GPS)
+accuracy 	nøjagtighed 
+You are off the way	Du er væk fra vejen
+You are going the wrong way	Du går den forkerte vej
+toward 	mod 
+No way on roads yet	Ingen vej på veje endnu
+Straight line: 	Luftlinje: 
+No town near	Ingen by i nærheden
+on the way	på vej
+on foot	til fods
+direction	retning
+Call 	Ring 
+Send position	Send position
+Stop the guidance	Stop vejledningen
+Guidance with the screen off	Vejledning med slukket skærm
+Download the roads of this area	Hent vejene i området
+Downloading roads 	Henter veje 
+no internet · map saved	intet internet · kort gemt
+no internet · no roads saved	intet internet · ingen veje gemt
+the roads did not come	vejene kom ikke
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Til vejledning med slukket skærm skal du tillade placering altid (Indstillinger › Tilladelser).
+NAVIGATION	NAVIGATION
+Send the position	Send positionen
+Choose the country here	Vælg land her
+Not in %s. The name exists in several countries:	Ikke i %s. Navnet findes i flere lande:
+Country changed to %s	Land ændret til %s
+NAVIGATION: roads around you	NAVIGATION: veje omkring dig
+The localities of the country	Landets byer
+The streets of the town	Byens gader
+The map of the region	Regionens kort
+ of 3	 af 3
+Waiting to download	Venter på download
+The maps are not on the phone	Kortene er ikke på telefonen
+Navigation	Navigation
+Off the way	Væk fra vejen
+Wrong direction	Forkert retning
+No way found: use the compass	Ingen vej fundet: brug kompasset
+Stop	Stop
+bear right	hold til højre
+turn right	drej til højre
+sharp right	skarpt til højre
+bear left	hold til venstre
+turn left	drej til venstre
+sharp left	skarpt til venstre
+turn around	vend om
+go straight	kør ligeud
+You have arrived	Du er fremme
+Go on	Fortsæt
+In %s you arrive	Om %s er du fremme
+In %s, %t	Om %s, %t
+on 	på 
+Navigation, to the nearest towns, with the compass	Navigation til de nærmeste byer med kompasset
+ambulance	ambulance
+fire	brand
+police	politi

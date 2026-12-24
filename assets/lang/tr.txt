@@ -2242,3 +2242,61 @@ Downloads	İndirilenler
 No internet: it downloads by itself when the internet is back.	İnternet yok: internet geri gelince kendiliğinden indirilir.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Yerleşim yerleri listesini açar; her birinin liste sırasına göre kendi ana ekranı vardır (ilki: widget'lar ve bildirimler). Büyüteç: arama ile harita (önce kendi ülken), Ekle; yerin adına dokununca tahmin görünür. Bir yerleşim yerine uzun basmak veya üstteki taşıma işareti düzenlemeyi açar: yerleri işaretlersin, bir kartın taşıma işaretini yukarı ya da aşağı sürüklersin, Etiket (Ev, Çiftlik veya kendi adın) ve Sil (son yer asla).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Bu bölgenin yolları henüz telefonda değil. Şimdilik yalnızca pusula sana yol gösterebilir. İnternet olunca uygulama onları kendisi indirir ve sana bir yol gösterir.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVİGASYON: yollardan en yakın yerleşime git ve yardım iste. Yolların dışında yabani hayvanlar, derin nehirler, uçurumlar olabilir.
+GPS COORDINATES	GPS KOORDİNATLARI
+the town (no GPS yet)	yerleşim (henüz GPS yok)
+accuracy 	doğruluk 
+You are off the way	Yoldan çıktın
+You are going the wrong way	Yanlış yöne gidiyorsun
+toward 	yönü 
+No way on roads yet	Yollardan henüz yol yok
+Straight line: 	Kuş uçuşu: 
+No town near	Yakında yerleşim yok
+on the way	yolda
+on foot	yürüyerek
+direction	yön
+Call 	Ara 
+Send position	Konumu gönder
+Stop the guidance	Yönlendirmeyi durdur
+Guidance with the screen off	Ekran kapalıyken yönlendirme
+Download the roads of this area	Bölgenin yollarını indir
+Downloading roads 	Yollar indiriliyor 
+no internet · map saved	internet yok · harita kaydedildi
+no internet · no roads saved	internet yok · kayıtlı yol yok
+the roads did not come	yollar gelmedi
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Ekran kapalıyken yönlendirme için konuma her zaman izin ver (Ayarlar › İzinler).
+NAVIGATION	NAVİGASYON
+Send the position	Konumu gönder
+Choose the country here	Ülkeyi buradan seç
+Not in %s. The name exists in several countries:	%s içinde değil. Ad birkaç ülkede var:
+Country changed to %s	Ülke %s olarak değiştirildi
+NAVIGATION: roads around you	NAVİGASYON: çevrendeki yollar
+The localities of the country	Ülkenin yerleşimleri
+The streets of the town	Şehrin sokakları
+The map of the region	Bölgenin haritası
+ of 3	 / 3
+Waiting to download	İndirme bekleniyor
+The maps are not on the phone	Haritalar telefonda değil
+Navigation	Navigasyon
+Off the way	Yoldan çıktın
+Wrong direction	Yanlış yön
+No way found: use the compass	Yol bulunamadı: pusulayı kullan
+Stop	Dur
+bear right	hafif sağa
+turn right	sağa dön
+sharp right	keskin sağa
+bear left	hafif sola
+turn left	sola dön
+sharp left	keskin sola
+turn around	geri dön
+go straight	düz git
+You have arrived	Vardın
+Go on	Devam et
+In %s you arrive	%s sonra varırsın
+In %s, %t	%s sonra, %t
+on 	şu yolda: 
+Navigation, to the nearest towns, with the compass	En yakın şehirlere pusulayla navigasyon
+ambulance	ambulans
+fire	itfaiye
+police	polis

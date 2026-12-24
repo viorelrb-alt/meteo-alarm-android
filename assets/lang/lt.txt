@@ -2308,3 +2308,61 @@ Downloads	Atsisiuntimai
 No internet: it downloads by itself when the internet is back.	Nėra interneto: atsisiųs savaime, kai grįš internetas.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atveria vietovių sąrašą; kiekviena turi savo pagrindinį ekraną sąrašo tvarka (pirmoji: valdikliai ir pranešimai). Lupa: žemėlapis su paieška (pirmiausia tavo šalis), Pridėti; palietus vietovės pavadinimą rodoma prognozė. Ilgas paspaudimas ant vietovės arba perkėlimo ženklas viršuje atveria redagavimą: žymi vietoves, vilki kortelės perkėlimo ženklą aukštyn ar žemyn, Žymė (Namai, Ūkis ar tavo pavadinimas) ir Ištrinti (niekada paskutinės vietovės).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Šios vietovės kelių dar nėra telefone. Kol kas gali vesti tik kompasas. Atsiradus internetui, programa juos pati atsisiunčia ir parodo kelią.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGACIJA: eik keliais į artimiausią gyvenvietę ir prašyk pagalbos. Už kelių gali būti laukinių gyvūnų, gilių upių, uolų.
+GPS COORDINATES	GPS KOORDINATĖS
+the town (no GPS yet)	gyvenvietė (dar nėra GPS)
+accuracy 	tikslumas 
+You are off the way	Nukrypai nuo kelio
+You are going the wrong way	Eini ne ta kryptimi
+toward 	link 
+No way on roads yet	Kelio keliais dar nėra
+Straight line: 	Tiesia linija: 
+No town near	Netoli nėra gyvenvietės
+on the way	pakeliui
+on foot	pėsčiomis
+direction	kryptis
+Call 	Skambinti 
+Send position	Siųsti vietą
+Stop the guidance	Sustabdyti vedimą
+Guidance with the screen off	Vedimas išjungus ekraną
+Download the roads of this area	Atsisiųsti vietovės kelius
+Downloading roads 	Siunčiami keliai 
+no internet · map saved	nėra interneto · žemėlapis išsaugotas
+no internet · no roads saved	nėra interneto · kelių neišsaugota
+the roads did not come	keliai neatėjo
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Kad vestų išjungus ekraną, leisk vietą visada (Nustatymai › Leidimai).
+NAVIGATION	NAVIGACIJA
+Send the position	Siųsti vietą
+Choose the country here	Pasirink šalį čia
+Not in %s. The name exists in several countries:	Ne %s. Pavadinimas yra keliose šalyse:
+Country changed to %s	Šalis pakeista į %s
+NAVIGATION: roads around you	NAVIGACIJA: keliai aplink tave
+The localities of the country	Šalies gyvenvietės
+The streets of the town	Miesto gatvės
+The map of the region	Regiono žemėlapis
+ of 3	 iš 3
+Waiting to download	Laukia atsisiuntimo
+The maps are not on the phone	Žemėlapių nėra telefone
+Navigation	Navigacija
+Off the way	Nuo kelio
+Wrong direction	Netinkama kryptis
+No way found: use the compass	Kelias nerastas: naudok kompasą
+Stop	Stop
+bear right	šiek tiek į dešinę
+turn right	sukti į dešinę
+sharp right	staigiai į dešinę
+bear left	šiek tiek į kairę
+turn left	sukti į kairę
+sharp left	staigiai į kairę
+turn around	apsisukti
+go straight	važiuoti tiesiai
+You have arrived	Atvykai
+Go on	Tęsk
+In %s you arrive	Po %s atvyksi
+In %s, %t	Po %s, %t
+on 	keliu 
+Navigation, to the nearest towns, with the compass	Navigacija į artimiausius miestus su kompasu
+ambulance	greitoji
+fire	ugniagesiai
+police	policija

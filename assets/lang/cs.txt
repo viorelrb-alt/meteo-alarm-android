@@ -2308,3 +2308,61 @@ Downloads	Stahování
 No internet: it downloads by itself when the internet is back.	Bez internetu: stáhne se samo, až se vrátí internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otevře seznam obcí; každá má svou hlavní obrazovku v pořadí seznamu (první: widgety a oznámení). Lupa: mapa s hledáním (nejdřív tvoje země), Přidat; klepnutí na název místa ukáže předpověď. Dlouhé podržení obce nebo značka přesunu nahoře otevře úpravy: zaškrtáváš obce, táhneš značku přesunu karty nahoru nebo dolů, Štítek (Domov, Farma nebo vlastní název) a Smazat (nikdy poslední obec).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Silnice této oblasti ještě nejsou v telefonu. Zatím vás může vést jen kompas. Až bude internet, aplikace je stáhne sama a ukáže cestu.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGACE: jděte po silnicích k nejbližší obci a požádejte o pomoc. Mimo silnice mohou být divoká zvířata, hluboké řeky, útesy.
+GPS COORDINATES	GPS SOUŘADNICE
+the town (no GPS yet)	obec (zatím bez GPS)
+accuracy 	přesnost 
+You are off the way	Jste mimo cestu
+You are going the wrong way	Jdete špatným směrem
+toward 	směr 
+No way on roads yet	Zatím žádná cesta po silnicích
+Straight line: 	Vzdušnou čarou: 
+No town near	Žádná obec poblíž
+on the way	na cestě
+on foot	pěšky
+direction	směr
+Call 	Volat 
+Send position	Poslat polohu
+Stop the guidance	Zastavit navádění
+Guidance with the screen off	Navádění s vypnutou obrazovkou
+Download the roads of this area	Stáhnout silnice oblasti
+Downloading roads 	Stahuji silnice 
+no internet · map saved	bez internetu · mapa uložena
+no internet · no roads saved	bez internetu · žádné silnice uloženy
+the roads did not come	silnice nepřišly
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Pro navádění s vypnutou obrazovkou povolte polohu pořád (Nastavení › Oprávnění).
+NAVIGATION	NAVIGACE
+Send the position	Poslat polohu
+Choose the country here	Zde vyberte zemi
+Not in %s. The name exists in several countries:	Ne v %s. Název existuje ve více zemích:
+Country changed to %s	Země změněna na %s
+NAVIGATION: roads around you	NAVIGACE: silnice kolem vás
+The localities of the country	Obce země
+The streets of the town	Ulice města
+The map of the region	Mapa regionu
+ of 3	 ze 3
+Waiting to download	Čeká na stažení
+The maps are not on the phone	Mapy nejsou v telefonu
+Navigation	Navigace
+Off the way	Mimo cestu
+Wrong direction	Špatný směr
+No way found: use the compass	Cesta nenalezena: použijte kompas
+Stop	Stop
+bear right	mírně doprava
+turn right	odbočte doprava
+sharp right	ostře doprava
+bear left	mírně doleva
+turn left	odbočte doleva
+sharp left	ostře doleva
+turn around	otočte se
+go straight	jeďte rovně
+You have arrived	Dorazili jste
+Go on	Pokračujte
+In %s you arrive	Za %s dorazíte
+In %s, %t	Za %s, %t
+on 	na 
+Navigation, to the nearest towns, with the compass	Navigace k nejbližším městům s kompasem
+ambulance	záchranka
+fire	hasiči
+police	policie

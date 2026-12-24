@@ -2308,3 +2308,61 @@ Downloads	Λήψεις
 No internet: it downloads by itself when the internet is back.	Χωρίς internet: θα κατέβει μόνο του όταν επιστρέψει το internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Η λήψη δείχνει το ποσοστό, συνεχίζεται εκτός εφαρμογής με ειδοποίηση και ξαναρχίζει μόνη της όταν επιστρέψει το internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ανοίγει τη λίστα των τοποθεσιών· καθεμία έχει τη δική της κύρια οθόνη, με τη σειρά της λίστας (η πρώτη: γραφικά στοιχεία και ειδοποιήσεις). Μεγεθυντικός φακός: ο χάρτης με την αναζήτηση (πρώτα η χώρα σου), Προσθήκη· άγγιγμα στο όνομα της τοποθεσίας δείχνει την πρόγνωση. Το παρατεταμένο πάτημα σε μια τοποθεσία ή το σήμα μετακίνησης πάνω ανοίγει την επεξεργασία: επιλέγεις τοποθεσίες, σέρνεις το σήμα μετακίνησης μιας κάρτας πάνω ή κάτω, Ετικέτα (Σπίτι, Αγρόκτημα ή δικό σου όνομα) και Διαγραφή (ποτέ η τελευταία τοποθεσία).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Οι δρόμοι της περιοχής δεν είναι ακόμη στο τηλέφωνο. Προς το παρόν μόνο η πυξίδα μπορεί να σε καθοδηγήσει. Όταν υπάρξει internet, η εφαρμογή τους κατεβάζει μόνη της και σου δείχνει δρόμο.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	ΠΛΟΗΓΗΣΗ: ακολούθησε τους δρόμους προς τον κοντινότερο οικισμό και ζήτησε βοήθεια. Εκτός δρόμων υπάρχουν άγρια ζώα, βαθιά ποτάμια, γκρεμοί.
+GPS COORDINATES	ΣΥΝΤΕΤΑΓΜΕΝΕΣ GPS
+the town (no GPS yet)	η πόλη (ακόμη χωρίς GPS)
+accuracy 	ακρίβεια 
+You are off the way	Είσαι εκτός διαδρομής
+You are going the wrong way	Πηγαίνεις προς τη λάθος κατεύθυνση
+toward 	προς 
+No way on roads yet	Δεν υπάρχει ακόμη διαδρομή σε δρόμους
+Straight line: 	Ευθεία γραμμή: 
+No town near	Καμία πόλη κοντά
+on the way	στη διαδρομή
+on foot	με τα πόδια
+direction	κατεύθυνση
+Call 	Κάλεσε 
+Send position	Αποστολή θέσης
+Stop the guidance	Διακοπή καθοδήγησης
+Guidance with the screen off	Καθοδήγηση με σβηστή οθόνη
+Download the roads of this area	Λήψη των δρόμων της περιοχής
+Downloading roads 	Λήψη δρόμων 
+no internet · map saved	χωρίς internet · ο χάρτης αποθηκεύτηκε
+no internet · no roads saved	χωρίς internet · δεν υπάρχουν αποθηκευμένοι δρόμοι
+the roads did not come	οι δρόμοι δεν ήρθαν
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Για καθοδήγηση με σβηστή οθόνη, επίτρεψε την τοποθεσία πάντα (Ρυθμίσεις › Άδειες).
+NAVIGATION	ΠΛΟΗΓΗΣΗ
+Send the position	Αποστολή της θέσης
+Choose the country here	Επίλεξε τη χώρα εδώ
+Not in %s. The name exists in several countries:	Όχι στη χώρα %s. Το όνομα υπάρχει σε πολλές χώρες:
+Country changed to %s	Η χώρα άλλαξε σε %s
+NAVIGATION: roads around you	ΠΛΟΗΓΗΣΗ: δρόμοι γύρω σου
+The localities of the country	Οι οικισμοί της χώρας
+The streets of the town	Οι δρόμοι της πόλης
+The map of the region	Ο χάρτης της περιοχής
+ of 3	 από 3
+Waiting to download	Αναμονή λήψης
+The maps are not on the phone	Οι χάρτες δεν είναι στο τηλέφωνο
+Navigation	Πλοήγηση
+Off the way	Εκτός διαδρομής
+Wrong direction	Λάθος κατεύθυνση
+No way found: use the compass	Δεν βρέθηκε διαδρομή: χρησιμοποίησε την πυξίδα
+Stop	Στοπ
+bear right	ελαφρά δεξιά
+turn right	στρίψε δεξιά
+sharp right	απότομα δεξιά
+bear left	ελαφρά αριστερά
+turn left	στρίψε αριστερά
+sharp left	απότομα αριστερά
+turn around	κάνε αναστροφή
+go straight	πήγαινε ευθεία
+You have arrived	Έφτασες
+Go on	Συνέχισε
+In %s you arrive	Σε %s φτάνεις
+In %s, %t	Σε %s, %t
+on 	στην 
+Navigation, to the nearest towns, with the compass	Πλοήγηση προς τις κοντινότερες πόλεις με την πυξίδα
+ambulance	ασθενοφόρο
+fire	πυροσβεστική
+police	αστυνομία

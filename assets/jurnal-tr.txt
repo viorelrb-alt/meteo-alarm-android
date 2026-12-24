@@ -1,12 +1,14 @@
-Geçerli sürüm: v.2.313 · 24.12.2026
+Geçerli sürüm: v.2.320 · 24.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@map Haritalar|İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
+»@map Navigasyon|Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
+»@city Yerler|Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.313
-»» Kısaca, 2.280 – 2.313 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.320
+»» Kısaca, 2.280 – 2.320 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
-»»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
+»»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün. İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
+»»@map Navigasyon|Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
 »»@gear Ayarlar|Daha sade bir menü.
 »»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
 »»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
@@ -16,6 +18,10 @@ Geçerli sürüm: v.2.313 · 24.12.2026
 »»@roll Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir. „Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
 »»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
 »»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
+@map NAVİGASYON
+- Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
+- Sesler ve titreşim ne zaman döneceğini ve yoldan çıktığını söyler; konuma her zaman izin ver.
+- Bulunduğun ülkenin acil durum numarasını ara veya konumunu gönder.
 @parcel PARSELLER
 - Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.
 - Parsel sayfası: alt parsel başına mevcut ürün, Sulama, Ölçüm, İlaçlama, Not ve tüm geçmiş.
@@ -30,6 +36,7 @@ Geçerli sürüm: v.2.313 · 24.12.2026
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
 - Parseller haritasındaki gibi katman sütunu, lejant ve ▶; ▶ bastığın anın çevresindeki saatleri oynatır.
 @city YERLER
+- Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 - Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
 - Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır.
 - Uzun basma: işaretle, taşıma işaretiyle taşı, Etiket (Ev, Çiftlik veya kendi adın) ve Sil.
