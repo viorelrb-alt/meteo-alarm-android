@@ -1,8 +1,8 @@
-Versiunea curentă: v.2.302 · 24.12.2026
+Versiunea curentă: v.2.303 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.302
-»» Pe scurt, ce aduce versiunea 2.280 – 2.302:
+»? Vezi toate detaliile|Detalii · v.2.303
+»» Pe scurt, ce aduce versiunea 2.280 – 2.303:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.

@@ -1,8 +1,8 @@
-Praegune versioon: v.2.302 · 24.12.2026
+Praegune versioon: v.2.303 · 24.12.2026
 » Lühidalt, mida see versioon toob:
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.302
-»» Lühidalt, mida toovad versioonid 2.280 – 2.302:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.303
+»» Lühidalt, mida toovad versioonid 2.280 – 2.303:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »»@gear Seaded|Lihtsam menüü.
