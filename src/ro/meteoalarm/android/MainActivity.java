@@ -5499,7 +5499,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
 				+ Tr.t("After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.",
 						"După o actualizare, erorile și avertizările deja analizate (mai vechi decât actualizarea sau decât ultima Trimitere ori Salvare) trec într-o zonă separată și nu se numără.") + " "
-				+ Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult.") + " "
+				+ Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile.") + " "
 				+ Tr.t("The window shows the latest part; Share and Save give the whole log.", "Fereastra arată ultima parte; Trimite și Salvează dau tot jurnalul.") + " "
 				+ Tr.t("TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.", "Rândurile TEST compară noul serviciu MeteoAlarm cu cel folosit; ecranul nu-l folosește încă.") + " "
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));

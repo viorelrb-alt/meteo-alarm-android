@@ -2367,3 +2367,4 @@ ambulance	ātrā palīdzība
 fire	ugunsdzēsēji
 police	policija
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Karti tagad neizdevās lejupielādēt. Tā lejupielādēsies pati, kad nonāksi apvidū %s.
+The trip diary (country, internet, maps) stays 60 days.	Ceļojuma žurnāls (valsts, internets, kartes) tiek glabāts 60 dienas.

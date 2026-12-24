@@ -2367,3 +2367,4 @@ ambulance	kiirabi
 fire	tuletõrje
 police	politsei
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Kaarti ei saanud praegu alla laadida. See laaditakse ise alla, kui jõuad piirkonda %s.
+The trip diary (country, internet, maps) stays 60 days.	Reisipäevik (riik, internet, kaardid) säilib 60 päeva.

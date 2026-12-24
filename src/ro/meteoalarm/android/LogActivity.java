@@ -56,7 +56,7 @@ public final class LogActivity extends Activity {
 		col.addView(title);
 		TextView sub = new TextView(this);
 		sub.setTypeface(Fonts.reg(this));
-		sub.setText(Tr.t("Everything the app did in the last 14 days; errors stay longer.", "Tot ce a făcut aplicația în ultimele 14 zile; erorile rămân mai mult."));
+		sub.setText(Tr.t("Everything the app did in the last 14 days; errors stay longer.", "Tot ce a făcut aplicația în ultimele 14 zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile."));
 		sub.setTextSize(13);
 		sub.setTextColor(ro.meteoalarm.android.core.Theme.dim(dark));
 		sub.setPadding(0, (int) (2 * dp), 0, (int) (8 * dp));

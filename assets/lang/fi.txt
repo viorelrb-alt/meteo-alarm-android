@@ -2367,3 +2367,4 @@ ambulance	ambulanssi
 fire	palokunta
 police	poliisi
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Karttaa ei voitu ladata nyt. Se latautuu itse, kun saavut alueelle %s.
+The trip diary (country, internet, maps) stays 60 days.	Matkapäiväkirja (maa, internet, kartat) säilyy 60 päivää.

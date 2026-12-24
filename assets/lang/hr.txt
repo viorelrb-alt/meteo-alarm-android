@@ -2367,3 +2367,4 @@ ambulance	hitna pomoć
 fire	vatrogasci
 police	policija
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Karta se sada nije mogla preuzeti. Preuzet će se sama kad stigneš u područje %s.
+The trip diary (country, internet, maps) stays 60 days.	Dnevnik putovanja (država, internet, karte) čuva se 60 dana.

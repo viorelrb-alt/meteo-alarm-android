@@ -54,6 +54,7 @@ public final class NavService extends Service {
 	}
 
 	static void begin(Context app) {
+		Log.i(app, "NAVIGARE", "ghidarea cu ecranul stins a pornit");
 		try {
 			Intent i = new Intent(app, NavService.class);
 			if (Build.VERSION.SDK_INT >= 26) app.startForegroundService(i);
@@ -64,6 +65,7 @@ public final class NavService extends Service {
 	}
 
 	static void end(Context app) {
+		Log.i(app, "NAVIGARE", "ghidarea cu ecranul stins s-a oprit");
 		app.stopService(new Intent(app, NavService.class));
 	}
 

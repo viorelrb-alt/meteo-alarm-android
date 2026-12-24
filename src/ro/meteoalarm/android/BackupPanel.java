@@ -612,7 +612,7 @@ final class BackupPanel {
 		TextView a = text(13, false, dim());
 		a.setText(Tr.t("Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.",
 				"Tot ce face aplicația, cu ora: descărcările de vreme, avertizări și cutremure, notificările, atingerile și gesturile, senzorii, widget-urile și erorile, cu motivul lor.")
-				+ " " + Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult."));
+				+ " " + Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile."));
 		a.setPadding(0, px(6), 0, 0);
 		info.addView(a);
 		TextView b = text(13, false, dim());
