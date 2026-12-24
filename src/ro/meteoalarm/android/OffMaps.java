@@ -359,7 +359,7 @@ final class OffMaps {
 		Cities.City c = j.c;
 		File f = new File(dir(ctx), townFile(c));
 		if (f.exists() && !dry(ctx, f)) return true;
-		String pid = Prepared.id(ctx, c.country, c.lat, c.lon);
+		String pid = Prepared.id(ctx, c);
 		String sname = pid + "-s.map";
 		boolean prep = pid != null && Prepared.has(sname);
 		// v2.322 (Viorel 24.12): Italy and Romania: GitHub first. The other countries: OpenStreetMap first, and
@@ -444,7 +444,7 @@ final class OffMaps {
 			}
 		}
 		// v2.320: the map we prepared (GitHub, then Google Drive); OpenStreetMap only where we have none.
-		String pid = Prepared.id(ctx, c.country, c.lat, c.lon);
+		String pid = Prepared.id(ctx, c);
 		if (pid != null && Prepared.has(pid + ".map")) {
 			String file = "r-" + c.country + "-p_" + pid + ".map";
 			File f = new File(dir(ctx), file);

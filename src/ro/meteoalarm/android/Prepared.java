@@ -12,6 +12,7 @@ import java.security.MessageDigest;
 import java.util.HashMap;
 import java.util.Map;
 
+import ro.meteoalarm.android.core.Cities;
 import ro.meteoalarm.android.core.Warnings;
 
 /**
@@ -20,7 +21,7 @@ import ro.meteoalarm.android.core.Warnings;
  * to OpenStreetMap only where we have no map. The size is known from index.txt, so the percentage is exact.
  */
 final class Prepared {
-	static final String BASE = "https://github.com/viorelrb-alt/meteo-alarm-android/releases/download/harti-v1/";
+	static final String BASE = "https://raw.githubusercontent.com/viorelrb-alt/meteo-alarm-android/main/harti/";
 	/** The Google Doc with "file=id" lines (the Drive back-up); empty until it is made. */
 	static final String DRIVE_DOC = "";
 	/** The Drive document id given by index.txt ("#drive=ID" line), so it can change without a new version. */
@@ -34,6 +35,12 @@ final class Prepared {
 	}
 
 	/** The id of the region of the country CC that holds LA, LO ("it-toscana"), null when it is not in regions.txt. */
+	static String id(Context ctx, Cities.City c) {
+		// Romania: one file per county, ro-<county> (regions.txt has no rows for it).
+		if (c.country.equals("ro")) return "ro-" + Warnings.fold(c.county).replaceAll("[^a-z0-9]+", "_").replaceAll("^_+|_+$", "");
+		return id(ctx, c.country, c.lat, c.lon);
+	}
+
 	static String id(Context ctx, String cc, double la, double lo) {
 		String best = null;
 		double bestA = 1e18;
