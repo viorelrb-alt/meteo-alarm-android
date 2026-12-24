@@ -1,0 +1,3 @@
+Hărți pe regiuni (Italia: regiuni; România: județe) pentru aplicație.
+Date: © OpenStreetMap contributors, Overture Maps Foundation (ODbL, https://opendatacommons.org/licenses/odbl/).
+Generator: tools/harti.py. Format: core/OffMap (MAO1, gzip).
