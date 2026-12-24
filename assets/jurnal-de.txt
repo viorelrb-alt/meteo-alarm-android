@@ -1,12 +1,11 @@
-Aktuelle Version: v.2.310 · 24.12.2026
+Aktuelle Version: v.2.311 · 24.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst.
-»@map Karte ohne Internet|Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
+»@city Orte|Wählst du ein Land, werden seine Orte geladen; wählst du eine Region, erscheinen sie in der Liste. Bei einem falschen Namen gibt es Vorschläge.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.310
-»» Kurz gesagt, was die Versionen 2.280 – 2.310 bringen:
+»? Alle Details ansehen|Details · v.2.311
+»» Kurz gesagt, was die Versionen 2.280 – 2.311 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
-»»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst.
+»»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst. Wählst du ein Land, werden seine Orte geladen; wählst du eine Region, erscheinen sie in der Liste. Bei einem falschen Namen gibt es Vorschläge.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich. Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
 »»@gear Einstellungen|Ein einfacheres Menü.
 »»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation. Die Vorhersage erscheint sofort; Warnungen und Erdbeben folgen danach. Warnungen werden höchstens alle 15 Minuten abgefragt. Nachts eine Aktualisierung pro Stunde; auch beim Entsperren des Telefons, wenn das Wetter älter als 15 Minuten ist.
@@ -30,6 +29,7 @@ Aktuelle Version: v.2.310 · 24.12.2026
 - Schnee statt Regen, wenn es schneit; der Farbbalken zeigt den Bereich auf der Karte.
 - Ebenenspalte, Legende und ▶ wie auf der Parzellenkarte; ▶ spielt die Stunden um den Moment des Drückens ab.
 @city ORTE
+- Wählst du ein Land, werden seine Orte geladen; wählst du eine Region, erscheinen sie in der Liste. Bei einem falschen Namen gibt es Vorschläge.
 - Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst.
 - Langes Drücken: abhaken, mit dem Verschiebezeichen verschieben, Etikett (Zuhause, Hof oder eigener Name) und Löschen.
 @bell BENACHRICHTIGUNGEN

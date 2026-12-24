@@ -1,12 +1,11 @@
-Nuvarande version: v.2.310 · 24.12.2026
+Nuvarande version: v.2.311 · 24.12.2026
 » Kort sagt, vad den här versionen ger:
-»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem.
-»@map Karta utan internet|Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort.
+»@city Orter|När du väljer ett land laddas dess orter ned; väljer du en region visas de i listan. Vid fel namn får du förslag.
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.310
-»» Kort sagt, vad version 2.280 – 2.310 ger:
+»? Visa alla detaljer|Detaljer · v.2.311
+»» Kort sagt, vad version 2.280 – 2.311 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
-»»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem.
+»»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. När du väljer ett land laddas dess orter ned; väljer du en region visas de i listan. Vid fel namn får du förslag.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor. Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort.
 »»@gear Inställningar|En enklare meny.
 »»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen. Prognosen visas direkt; varningar och jordbävningar kommer efteråt. Varningar hämtas högst var 15:e minut. På natten en uppdatering i timmen; också när telefonen låses upp, om vädret är äldre än 15 minuter.
@@ -30,6 +29,7 @@ Nuvarande version: v.2.310 · 24.12.2026
 - Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
 - Lagerkolumn, teckenförklaring och ▶ som på kartan Skiften; ▶ spelar timmarna runt ögonblicket du trycker.
 @city ORTER
+- När du väljer ett land laddas dess orter ned; väljer du en region visas de i listan. Vid fel namn får du förslag.
 - Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem.
 - Långt tryck: bocka för, flytta med flyttecknet, Etikett (Hem, Gård eller ett eget namn) och Ta bort.
 @bell AVISERINGAR

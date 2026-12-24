@@ -2219,3 +2219,11 @@ Voivodeship	Воеводство
 Community	Сообщество
 Municipality	Муниципалитет
 Region	Регион
+Not in %s. Found elsewhere:	Не в %s. Найдено в другом месте:
+Did you mean:	Возможно, ты ищешь:
+No locality with this name	Нет населённого пункта с таким названием
+The online search did not answer	Онлайн-поиск не ответил
+No internet: the localities of %s are not on the phone.	Нет интернета: населённых пунктов (%s) нет в телефоне.
+Downloading the localities of %s…	Скачиваются населённые пункты: %s…
+The list of localities did not come.	Список населённых пунктов не пришёл.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	При выборе страны скачиваются её населённые пункты; при выборе региона они появляются в списке. При ошибке в названии есть подсказки.

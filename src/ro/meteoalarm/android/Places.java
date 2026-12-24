@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Map;
 
 import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.Tr;
 import ro.meteoalarm.android.core.Villages;
 
 /**
@@ -198,6 +199,30 @@ final class Places {
 		return "_" + (int) Math.floor(lat / CELL) + "_" + (int) Math.floor(lon / CELL);
 	}
 
+	private static String named() {
+		return "\"name:" + (Tr.lang().equals("us") ? "en" : Tr.lang()) + "\"";
+	}
+
+	private static final Object ONE = new Object();
+
+	/** Whether AREA's list is on the phone. */
+	static synchronized boolean has(Context ctx, String a) {
+		areas(ctx);
+		return areas.containsKey(a);
+	}
+
+	/**
+	 * v2.311 (Viorel 24.12, on the phone: no locality after the country was chosen): the list of the
+	 * area chosen in the search, one download at a time. It is deleted like the other lists when it
+	 * is not used. Not on the main thread; an error is thrown.
+	 */
+	static void browse(Context ctx, String a) throws Exception {
+		Fetcher.prefs(ctx).edit().putLong("plUsed_" + a, System.currentTimeMillis()).remove("plGone_" + a).apply();
+		synchronized (ONE) {
+			if (!has(ctx, a)) download(ctx, a);
+		}
+	}
+
 	/**
 	 * v2.310 (Viorel 24.12): the localities of the area of a town the user saved, down to the
 	 * communes, on the phone before the trip. Not on the main thread; an error is thrown.
@@ -210,7 +235,9 @@ final class Places {
 			areas(ctx);
 			if (areas.containsKey(a)) return;
 		}
-		download(ctx, a);
+		synchronized (ONE) {
+			if (!has(ctx, a)) download(ctx, a);
+		}
 	}
 
 	/**
@@ -251,7 +278,7 @@ final class Places {
 	private static void download(Context c, String a) throws Exception {
 		boolean us = a.startsWith("us-");
 		// US states: hamlets too (few); a whole European country: villages, towns and cities.
-		String q = "[out:csv(place,name,::lat,::lon;false;\"|\")][timeout:180];"
+		String q = "[out:csv(place,name,::lat,::lon," + named() + ";false;\"|\")][timeout:180];"
 				+ (us ? "area[\"ISO3166-2\"=\"US-" + a.substring(3) + "\"][admin_level=4]->.a;node(area.a)[place~\"^(city|town|village|hamlet)$\"][name];"
 						: "area[\"ISO3166-1\"=\"" + a.toUpperCase() + "\"][admin_level=2]->.a;node(area.a)[place~\"^(city|town|village)$\"][name];")
 				+ "out;";
@@ -265,7 +292,7 @@ final class Places {
 
 	/** The hamlets of the cell of CELL degrees from S, W. */
 	private static void around(Context c, String cell, double s, double w) throws Exception {
-		String q = String.format(java.util.Locale.US, "[out:csv(place,name,::lat,::lon;false;\"|\")][timeout:60];node(%.2f,%.2f,%.2f,%.2f)[place~\"^(hamlet|isolated_dwelling)$\"][name];out;", s, w, s + CELL, w + CELL);
+		String q = String.format(java.util.Locale.US, "[out:csv(place,name,::lat,::lon,%s;false;\"|\")][timeout:60];node(%.2f,%.2f,%.2f,%.2f)[place~\"^(hamlet|isolated_dwelling)$\"][name];out;", named(), s, w, s + CELL, w + CELL);
 		keep(c, cell, "", q);
 	}
 
@@ -276,19 +303,23 @@ final class Places {
 		StringBuilder[] by = { new StringBuilder(), new StringBuilder(), new StringBuilder(), new StringBuilder() };
 		int n = 0;
 		for (String line : body.split("\n")) {
-			String[] f = line.split("\\|");
-			if (f.length != 4 || f[1].trim().length() == 0) continue;
+			String[] f = line.split("\\|", -1);
+			if (f.length != 5 || f[1].trim().length() == 0) continue;
+			// v2.311: the name in the app's language first (Florența), the town's own after it (Firenze).
+			String own = f[1].trim(), said = f[4].trim();
+			String names = said.length() == 0 || said.equalsIgnoreCase(own) ? own : said;
+			String after = names.equals(own) ? "" : "|" + own;
 			int k = 0;
 			while (k < 3 && !kinds[k].equals(f[0])) k++;
 			try {
 				double la = Double.parseDouble(f[2]), lo = Double.parseDouble(f[3]);
-				by[k].append(st).append('|').append(f[1].trim()).append('|').append(Math.round(la * 10000) / 10000.0).append('|').append(Math.round(lo * 10000) / 10000.0).append('|').append(k).append('\n');
+				by[k].append(st).append('|').append(names).append('|').append(Math.round(la * 10000) / 10000.0).append('|').append(Math.round(lo * 10000) / 10000.0).append('|').append(k).append(after).append('\n');
 				n++;
 			} catch (NumberFormatException e) {
 				// a line without coordinates
 			}
 		}
-		StringBuilder b = new StringBuilder("# " + a + " din OpenStreetMap (© contribuitorii OpenStreetMap, ODbL). Format: zonă|localitate|lat|lon|mărime\n");
+		StringBuilder b = new StringBuilder("# " + a + " din OpenStreetMap (© contribuitorii OpenStreetMap, ODbL). Format: zonă|localitate|lat|lon|mărime|nume local\n");
 		for (StringBuilder x : by) b.append(x);
 		File tmp = new File(dir(c), a + ".part"), f = new File(dir(c), a + ".txt");
 		FileOutputStream out = new FileOutputStream(tmp);

@@ -1,12 +1,11 @@
-Obecna wersja: v.2.310 · 24.12.2026
+Obecna wersja: v.2.311 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
-»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz.
-»@map Mapa bez internetu|Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości.
+»@city Miejscowości|Po wybraniu kraju pobierają się jego miejscowości; po wybraniu regionu pojawiają się na liście. Przy błędnej nazwie dostajesz podpowiedzi.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.310
-»» W skrócie, co przynoszą wersje 2.280 – 2.310:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.311
+»» W skrócie, co przynoszą wersje 2.280 – 2.311:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
-»»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz.
+»»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Po wybraniu kraju pobierają się jego miejscowości; po wybraniu regionu pojawiają się na liście. Przy błędnej nazwie dostajesz podpowiedzi.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości.
 »»@gear Ustawienia|Prostsze menu.
 »»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację. Prognoza pojawia się od razu; ostrzeżenia i trzęsienia ziemi przychodzą później. Ostrzeżenia są pobierane najwyżej co 15 minut. W nocy jedna aktualizacja na godzinę; także po odblokowaniu telefonu, jeśli pogoda jest starsza niż 15 minut.
@@ -30,6 +29,7 @@ Obecna wersja: v.2.310 · 24.12.2026
 - Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
 - Kolumna warstw, legenda i ▶ jak na mapie Działki; ▶ odtwarza godziny wokół chwili naciśnięcia.
 @city MIEJSCOWOŚCI
+- Po wybraniu kraju pobierają się jego miejscowości; po wybraniu regionu pojawiają się na liście. Przy błędnej nazwie dostajesz podpowiedzi.
 - Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz.
 - Długie naciśnięcie: zaznacz, przenieś znakiem przenoszenia, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń.
 @bell POWIADOMIENIA

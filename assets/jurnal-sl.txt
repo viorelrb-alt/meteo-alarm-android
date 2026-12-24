@@ -1,12 +1,11 @@
-Trenutna različica: v.2.310 · 24.12.2026
+Trenutna različica: v.2.311 · 24.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@city Kraji|Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš.
-»@map Zemljevid brez interneta|Dodaj kraj v tujini in aplikacija prenese njegove ulice, regijo in kraje države. Brez interneta vidiš, kje si, in smer do najbližjega kraja.
+»@city Kraji|Ko izbereš državo, se prenesejo njeni kraji; ko izbereš regijo, so na seznamu. Pri napačnem imenu dobiš predloge.
 =- Oblikovanje|manjše izboljšave.
-»? Prikaži vse podrobnosti|Podrobnosti · v.2.310
-»» Na kratko, kaj prinašajo različice 2.280 – 2.310:
+»? Prikaži vse podrobnosti|Podrobnosti · v.2.311
+»» Na kratko, kaj prinašajo različice 2.280 – 2.311:
 »»@parcel Parcele|Posevki po podparcelah, zapisi in žetev. V ležečem načinu so parcele v dveh stolpcih.
-»»@city Kraji|Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš.
+»»@city Kraji|Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš. Ko izbereš državo, se prenesejo njeni kraji; ko izbereš regijo, so na seznamu. Pri napačnem imenu dobiš predloge.
 »»@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih. Dodaj kraj v tujini in aplikacija prenese njegove ulice, regijo in kraje države. Brez interneta vidiš, kje si, in smer do najbližjega kraja.
 »»@gear Nastavitve|Preprostejši meni.
 »»@update Posodobitve|Prenos v brskalniku; njegov Odpri zažene namestitev. Napoved se prikaže takoj; opozorila in potresi pridejo za njo. Opozorila se zahtevajo največ vsakih 15 minut. Ponoči ena posodobitev na uro; tudi ob odklepu telefona, če so podatki o vremenu starejši od 15 minut.
@@ -30,6 +29,7 @@ Trenutna različica: v.2.310 · 24.12.2026
 - Sneg namesto Dežja, ko sneži; barvni trak kaže razpon na zemljevidu.
 - Stolpec plasti, legenda in ▶ kot na zemljevidu Parcele; ▶ predvaja ure okoli trenutka pritiska.
 @city KRAJI
+- Ko izbereš državo, se prenesejo njeni kraji; ko izbereš regijo, so na seznamu. Pri napačnem imenu dobiš predloge.
 - Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš.
 - Dolg pritisk: označi, premakni z znakom za premik, Oznaka (Dom, Kmetija ali tvoje ime) in Izbriši.
 @bell OBVESTILA

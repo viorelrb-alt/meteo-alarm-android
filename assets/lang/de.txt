@@ -2285,3 +2285,11 @@ Voivodeship	Woiwodschaft
 Community	Gemeinschaft
 Municipality	Gemeinde
 Region	Region
+Not in %s. Found elsewhere:	Nicht in %s. Anderswo gefunden:
+Did you mean:	Meintest du:
+No locality with this name	Kein Ort mit diesem Namen
+The online search did not answer	Die Online-Suche hat nicht geantwortet
+No internet: the localities of %s are not on the phone.	Kein Internet: die Orte von %s sind nicht auf dem Telefon.
+Downloading the localities of %s…	Orte von %s werden heruntergeladen…
+The list of localities did not come.	Die Ortsliste ist nicht angekommen.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Wählst du ein Land, werden seine Orte geladen; wählst du eine Region, erscheinen sie in der Liste. Bei einem falschen Namen gibt es Vorschläge.

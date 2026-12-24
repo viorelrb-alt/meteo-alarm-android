@@ -2285,3 +2285,11 @@ Voivodeship	Vóivóideacht
 Community	Comhphobal
 Municipality	Bardas
 Region	Réigiún
+Not in %s. Found elsewhere:	Níl sé i %s. Aimsíodh in áit eile é:
+Did you mean:	An raibh tú ag lorg:
+No locality with this name	Níl baile ar bith leis an ainm sin
+The online search did not answer	Níor fhreagair an cuardach ar líne
+No internet: the localities of %s are not on the phone.	Gan idirlíon: níl bailte %s ar an bhfón.
+Downloading the localities of %s…	Bailte %s á n-íoslódáil…
+The list of localities did not come.	Níor tháinig liosta na mbailte.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Nuair a roghnaíonn tú tír, íoslódáiltear a bailte; nuair a roghnaíonn tú réigiún, taispeántar iad. Faigheann tú moltaí d'ainm mícheart.

@@ -2285,3 +2285,11 @@ Voivodeship	Voïvodie
 Community	Communauté
 Municipality	Municipalité
 Region	Région
+Not in %s. Found elsewhere:	Pas en %s. Trouvé ailleurs :
+Did you mean:	Tu cherches peut-être :
+No locality with this name	Aucune localité de ce nom
+The online search did not answer	La recherche en ligne n'a pas répondu
+No internet: the localities of %s are not on the phone.	Pas d'internet : les localités de %s ne sont pas dans le téléphone.
+Downloading the localities of %s…	Téléchargement des localités de %s…
+The list of localities did not come.	La liste des localités n'est pas arrivée.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Quand tu choisis un pays, ses localités sont téléchargées ; quand tu choisis une région, elles s'affichent. Pour un nom erroné, des suggestions apparaissent.

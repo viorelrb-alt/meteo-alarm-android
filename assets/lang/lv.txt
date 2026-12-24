@@ -2285,3 +2285,11 @@ Voivodeship	Vojevodiste
 Community	Kopiena
 Municipality	Pašvaldība
 Region	Reģions
+Not in %s. Found elsewhere:	Nav šeit: %s. Atrasts citur:
+Did you mean:	Varbūt meklē:
+No locality with this name	Vietas ar šādu nosaukumu nav
+The online search did not answer	Tiešsaistes meklēšana neatbildēja
+No internet: the localities of %s are not on the phone.	Nav interneta: %s vietas nav tālrunī.
+Downloading the localities of %s…	Lejupielādē vietas: %s…
+The list of localities did not come.	Vietu saraksts nepienāca.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Izvēloties valsti, lejupielādējas tās vietas; izvēloties reģionu, tās parādās sarakstā. Nepareizam nosaukumam saņem ieteikumus.

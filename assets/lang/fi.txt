@@ -2285,3 +2285,11 @@ Voivodeship	Voivodikunta
 Community	Yhteisö
 Municipality	Kunta
 Region	Alue
+Not in %s. Found elsewhere:	Ei ole alueella %s. Löytyi muualta:
+Did you mean:	Tarkoititko:
+No locality with this name	Tämännimistä paikkakuntaa ei ole
+The online search did not answer	Verkkohaku ei vastannut
+No internet: the localities of %s are not on the phone.	Ei internetiä: alueen %s paikkakunnat eivät ole puhelimessa.
+Downloading the localities of %s…	Ladataan paikkakuntia: %s…
+The list of localities did not come.	Paikkakuntaluetteloa ei saatu.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Kun valitset maan, sen paikkakunnat ladataan; kun valitset alueen, ne näkyvät luettelossa. Väärästä nimestä saat ehdotuksia.

@@ -1,12 +1,11 @@
-Versão atual: v.2.310 · 24.12.2026
+Versão atual: v.2.311 · 24.12.2026
 » Em resumo, o que traz esta versão:
-»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
-»@map Mapa sem internet|Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
+»@city Localidades|Ao escolheres um país, as suas localidades são transferidas; ao escolheres uma região, aparecem na lista. Se o nome estiver errado, recebes sugestões.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.310
-»» Em resumo, o que trazem as versões 2.280 – 2.310:
+»? Ver todos os detalhes|Detalhes · v.2.311
+»» Em resumo, o que trazem as versões 2.280 – 2.311:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
-»»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
+»»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. Ao escolheres um país, as suas localidades são transferidas; ao escolheres uma região, aparecem na lista. Se o nome estiver errado, recebes sugestões.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
 »»@gear Definições|Um menu mais simples.
 »»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação. A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
@@ -30,6 +29,7 @@ Versão atual: v.2.310 · 24.12.2026
 - Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
 - Coluna de camadas, legenda e ▶ como no mapa Parcelas; ▶ reproduz as horas à volta do momento em que o premes.
 @city LOCALIDADES
+- Ao escolheres um país, as suas localidades são transferidas; ao escolheres uma região, aparecem na lista. Se o nome estiver errado, recebes sugestões.
 - Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
 - Toque longo: marcar, mover com o sinal de mover, Etiqueta (Casa, Quinta ou um nome teu) e Apagar.
 @bell NOTIFICAÇÕES

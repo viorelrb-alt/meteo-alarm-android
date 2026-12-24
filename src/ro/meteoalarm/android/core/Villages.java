@@ -9,7 +9,7 @@ import java.util.List;
  * from: a village joins the town list only when the phone passes through it (see Visits).
  */
 public final class Villages {
-	private final String[] county, name;
+	private final String[] county, name, alt;
 	private final float[] lat, lon;
 	/** v2.310: 0 a city, 1 a town, 2 a village (also when the list does not say), 3 smaller. */
 	private final byte[] rank;
@@ -28,11 +28,12 @@ public final class Villages {
 		for (String line : text.split("\n")) {
 			if (line.length() == 0 || line.charAt(0) == '#') continue;
 			String[] p = line.trim().split("\\|");
-			if (p.length == 4 || p.length == 5) rows.add(p);
+			if (p.length >= 4 && p.length <= 6) rows.add(p);
 		}
 		int n = 0;
 		county = new String[rows.size()];
 		name = new String[rows.size()];
+		alt = new String[rows.size()];
 		lat = new float[rows.size()];
 		lon = new float[rows.size()];
 		rank = new byte[rows.size()];
@@ -42,7 +43,8 @@ public final class Villages {
 				lon[n] = Float.parseFloat(p[3]);
 				county[n] = p[0].intern();
 				name[n] = p[1];
-				rank[n] = p.length == 5 ? Byte.parseByte(p[4]) : 2;
+				rank[n] = p.length >= 5 ? Byte.parseByte(p[4]) : 2;
+				alt[n] = p.length == 6 ? p[5] : "";
 				minLa = Math.min(minLa, lat[n]);
 				maxLa = Math.max(maxLa, lat[n]);
 				minLo = Math.min(minLo, lon[n]);
@@ -58,6 +60,11 @@ public final class Villages {
 	/** v2.161: locality I's name and place (for the names drawn over the maps). */
 	public String name(int i) {
 		return name[i];
+	}
+
+	/** v2.311: the name in its own country when name() is the one in the app's language, else "". */
+	public String alt(int i) {
+		return alt[i];
 	}
 
 	public int rank(int i) {

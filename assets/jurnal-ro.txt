@@ -1,12 +1,11 @@
-Versiunea curentă: v.2.310 · 24.12.2026
+Versiunea curentă: v.2.311 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
-»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
-»@map Harta fără internet|Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
+»@city Localități|La alegerea țării, localitățile ei se descarcă; la alegerea regiunii apar în listă. La un nume greșit primești sugestii.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.310
-»» Pe scurt, ce aduce versiunea 2.280 – 2.310:
+»? Vezi toate detaliile|Detalii · v.2.311
+»» Pe scurt, ce aduce versiunea 2.280 – 2.311:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
-»»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
+»»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. La alegerea țării, localitățile ei se descarcă; la alegerea regiunii apar în listă. La un nume greșit primești sugestii.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
 »»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
@@ -30,6 +29,7 @@ Versiunea curentă: v.2.310 · 24.12.2026
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
 - Coloana de straturi, legenda și ▶ ca pe harta Parcele; ▶ redă orele din jurul momentului apăsat.
 @city LOCALITĂȚI
+- La alegerea țării, localitățile ei se descarcă; la alegerea regiunii apar în listă. La un nume greșit primești sugestii.
 - Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
 - Apăsare lungă: bifezi, muți cu semnul de mutare, Etichetă (Acasă, Fermă sau numele tău) și Șterge.
 @bell NOTIFICĂRI
