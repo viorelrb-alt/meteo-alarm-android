@@ -1,8 +1,8 @@
-Version actuelle : v.2.302 · 24.12.2026
+Version actuelle : v.2.303 · 24.12.2026
 » En bref, ce qu’apporte cette version :
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.302
-»» En bref, ce qu’apportent les versions 2.280 – 2.302 :
+»? Voir tous les détails|Détails · v.2.303
+»» En bref, ce qu’apportent les versions 2.280 – 2.303 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »»@gear Paramètres|Un menu plus simple.

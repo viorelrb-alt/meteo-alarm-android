@@ -1,8 +1,8 @@
-Huidige versie: v.2.302 · 24.12.2026
+Huidige versie: v.2.303 · 24.12.2026
 » Kort gezegd, wat deze versie brengt:
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.302
-»» Kort gezegd, wat versies 2.280 – 2.302 brengen:
+»? Bekijk alle details|Details · v.2.303
+»» Kort gezegd, wat versies 2.280 – 2.303 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
 »»@gear Instellingen|Een eenvoudiger menu.

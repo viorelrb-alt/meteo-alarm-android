@@ -1,8 +1,8 @@
-Jelenlegi verzió: v.2.302 · 24.12.2026
+Jelenlegi verzió: v.2.303 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.302
-»» Röviden, mit hoznak a 2.280 – 2.302 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.303
+»» Röviden, mit hoznak a 2.280 – 2.303 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.

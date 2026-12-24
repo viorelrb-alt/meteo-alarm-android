@@ -1,8 +1,8 @@
-Nuværende version: v.2.302 · 24.12.2026
+Nuværende version: v.2.303 · 24.12.2026
 » Kort fortalt, hvad denne version bringer:
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.302
-»» Kort fortalt, hvad version 2.280 – 2.302 bringer:
+»? Se alle detaljer|Detaljer · v.2.303
+»» Kort fortalt, hvad version 2.280 – 2.303 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
 »»@gear Indstillinger|En enklere menu.

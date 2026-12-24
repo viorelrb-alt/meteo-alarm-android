@@ -1,8 +1,8 @@
-Aktuelle Version: v.2.302 · 24.12.2026
+Aktuelle Version: v.2.303 · 24.12.2026
 » Kurz gesagt, was diese Version bringt:
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.302
-»» Kurz gesagt, was die Versionen 2.280 – 2.302 bringen:
+»? Alle Details ansehen|Details · v.2.303
+»» Kurz gesagt, was die Versionen 2.280 – 2.303 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »»@gear Einstellungen|Ein einfacheres Menü.

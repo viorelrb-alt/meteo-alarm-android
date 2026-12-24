@@ -852,8 +852,8 @@ public class Widget extends AppWidgetProvider {
 	/**
 	 * v4.10 (Viorel), the list widget, after the phone's weather widget. v5.33 (Viorel): in five
 	 * equal columns: the right two the list of the next 4 days (each day's short name, also for
-	 * tomorrow) or hours; the left three in six rows. v2.301 (Viorel): rows 1–4 in two columns, the
-	 * temperature centred at the left, the icon centred at the right (ListPlace); row 5 the weather at
+	 * tomorrow) or hours; the left three in six rows. v2.303 (Viorel): in rows 1–4 the icon at the
+	 * right edge and the temperature, large, right-aligned before it (ListPlace); row 5 the weather at
 	 * the right, row 6 the town at the left and high / low at the right (smaller to leave the town
 	 * room, or none).
 	 */
@@ -863,10 +863,11 @@ public class Widget extends AppWidgetProvider {
 		float tw = RW[6] + pen.ex, th = RH[6] + pen.ey, c5 = (tw - 2 * PAD) / 5, side = 3 * c5 + LIST_IN, lw = side - 8f;
 		float L = PAD, R = PAD + lw, r6 = (th - 2 * PAD) / 6, y0 = PAD;
 		boolean warn = d.levels.length > 0 || d.event != null;
-		// Rows 1–4, from the widget's edge to the list, in two columns (ListPlace): the temperature
-		// centred in the first, the code lines under it; the icon centred in the second.
+		// Rows 1–4 (ListPlace): the icon at the right edge, the large temperature right-aligned before
+		// it, the code lines under it. Measured at size 100: at size 1 the phone rounds the widths to
+		// whole pixels ("9" = 1, "°" = 0), which put v2.301 and v2.302 too far left and too small.
 		float wh = warn ? 13f : 0;
-		ListPlace at = new ListPlace(0, y0, PAD + side, 4 * r6, wh, pen.measure(1, temp), pen.measure(1, "°"), box(icon));
+		ListPlace at = new ListPlace(R, y0, 4 * r6, wh, pen.measure(100, temp) / 100, pen.measure(100, "°") / 100, box(icon));
 		pen.temp(temp, at.left, at.base, at.size, at.size * 0.55f, at.base - at.size * 0.29f, 100000, false);
 		if (warn) pen.warnings(d, d.levels.length > 0 ? at.mid - (2 * 38.4f + 30.9f) / 2 : L + 2f, at.base + 5f, false);
 		if (icon != null) pen.icon(icon, at.iconX, at.iconY, at.iconSize);

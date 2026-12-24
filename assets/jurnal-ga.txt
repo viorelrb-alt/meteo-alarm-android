@@ -1,8 +1,8 @@
-Leagan reatha: v.2.302 · 24.12.2026
+Leagan reatha: v.2.303 · 24.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.302
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.302:
+»? Féach ar gach sonra|Sonraí · v.2.303
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.303:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
 »»@gear Socruithe|Roghchlár níos simplí.

@@ -1,8 +1,8 @@
-Nuvarande version: v.2.302 · 24.12.2026
+Nuvarande version: v.2.303 · 24.12.2026
 » Kort sagt, vad den här versionen ger:
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.302
-»» Kort sagt, vad version 2.280 – 2.302 ger:
+»? Visa alla detaljer|Detaljer · v.2.303
+»» Kort sagt, vad version 2.280 – 2.303 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
 »»@gear Inställningar|En enklare meny.
