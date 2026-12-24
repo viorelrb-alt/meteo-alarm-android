@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Πλοήγηση προς τ�
 ambulance	ασθενοφόρο
 fire	πυροσβεστική
 police	αστυνομία
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Ο χάρτης δεν κατέβηκε τώρα. Θα κατέβει μόνος όταν φτάσεις στην περιοχή %s.

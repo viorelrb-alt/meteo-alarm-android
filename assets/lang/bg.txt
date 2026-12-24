@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Навигация, към н
 ambulance	линейка
 fire	пожарна
 police	полиция
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Картата не можа да се свали сега. Ще се свали сама, когато стигнеш в района на %s.

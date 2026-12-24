@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navigace k nejbližším měs
 ambulance	záchranka
 fire	hasiči
 police	policie
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Mapu se teď nepodařilo stáhnout. Stáhne se sama, až dorazíte do oblasti %s.

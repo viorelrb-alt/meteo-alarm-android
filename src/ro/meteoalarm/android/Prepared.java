@@ -102,6 +102,12 @@ final class Prepared {
 		return (m != null && m.containsKey(name)) || driveId(name) != null;
 	}
 
+	/** NAME is on GitHub (Italy and Romania); the other countries are on Drive only. */
+	static boolean onGithub(String name) {
+		Map<String, String[]> m = index();
+		return m != null && m.containsKey(name);
+	}
+
 	/** The Drive id of NAME (from the back-up document), null when none. */
 	private static synchronized String driveId(String name) {
 		if (driveDoc.length() == 0) return null;

@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navigering till närmaste ort
 ambulance	ambulans
 fire	brandkår
 police	polis
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Kartan kunde inte hämtas nu. Den hämtas av sig själv när du kommer till området %s.

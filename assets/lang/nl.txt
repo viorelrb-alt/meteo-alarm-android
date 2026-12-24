@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navigatie naar de dichtstbijz
 ambulance	ambulance
 fire	brandweer
 police	politie
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	De kaart kon nu niet worden gedownload. Hij downloadt zelf zodra je in het gebied %s aankomt.
