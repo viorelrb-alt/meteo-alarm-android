@@ -2992,7 +2992,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				learn(here);
 				if (added) Log.i(MainActivity.this, "LOC", here.name + ": adăugată în lista " + (here.country.equals("ro") ? "județului " : "regiunii ") + here.county);
 				// v4.40: the first time in another country or US state, its small localities are downloaded.
-				if (!locator.lastOffline) Places.located(MainActivity.this, here.country, here.county, lat, lon);
+				if (!locator.lastOffline) Places.located(MainActivity.this, here.country, here.county);
 				if (added && say) toast((Tr.t("Added to the list: ", "Adăugată în listă: ")) + here.label());
 				if (!keep) fetchArea(here, town, null, lat, lon);
 				boolean moved = cur == null || !here.same(cur) || distKm(cur.lat, cur.lon, la, lo) > 1;
@@ -5212,7 +5212,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta cu căutarea (întâi țara ta), Detalii și Adaugă. Apăsarea lungă pe o localitate sau semnul de mutare de sus deschide editarea: bifezi localități, tragi în sus sau în jos de semnul de mutare al unui card, Etichetă (Acasă, Fermă sau un nume al tău) și Șterge (niciodată ultima localitate)."));
 		help.entry(mini("locate"), Tr.t("Other countries", "Alte țări"), Tr.t("On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.",
 				"Pe harta de căutare, EU / US schimbă continentul; sub el alegi țara (IT) sau statul (TX). Harta merge la capitală. Scrie numele în limba aplicației sau în cea locală; 5 secunde vezi cum se scrie acolo."
-				+ " " + Tr.t("When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.", "La alegerea țării, localitățile ei se descarcă; la alegerea regiunii apar în listă. La un nume greșit primești sugestii.")));
+				+ " " + Tr.t("The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.", "Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.")));
 		help.entry(mini("map"), Tr.t("Map without internet", "Harta fără internet"), Tr.t("When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.",
 				"Când adaugi o localitate din altă țară, aplicația întreabă dacă descarcă străzile ei, harta regiunii și localitățile țării. Fără internet îți vezi poziția pe harta desenată și direcția spre cea mai apropiată localitate, în linie dreaptă. Se șterg odată cu localitatea."));
 		help.entry(mini("city"), Tr.t("Towns that stay", "Localități care rămân"), Tr.t("The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.",

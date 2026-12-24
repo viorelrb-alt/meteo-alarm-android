@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Nincs internet: %s telep
 Downloading the localities of %s…	%s településeinek letöltése…
 The list of localities did not come.	A településlista nem jött meg.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Ország választásakor letöltődnek a települései; régió választásakor megjelennek a listában. Hibás névnél javaslatokat kapsz.
+No internet: only the towns and villages of %s are on the phone.	Nincs internet: innen: %s csak a városok és falvak vannak a telefonon.
+Downloading the smaller localities of %s…	Kisebb települések letöltése: %s…
+The smaller localities did not come. Towns and villages are in the app.	A kisebb települések nem jöttek meg. A városok és falvak az alkalmazásban vannak.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.

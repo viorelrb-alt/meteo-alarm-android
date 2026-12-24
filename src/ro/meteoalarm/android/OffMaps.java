@@ -262,13 +262,16 @@ final class OffMaps {
 		}
 	}
 
-	/** Asks Overpass (twice more when it is busy) and adds the answer to M; returns how many shapes came. */
+	private static final String[] SERVERS = { "https://overpass.private.coffee/api/interpreter", "https://overpass-api.de/api/interpreter" };
+
+	/** Asks Overpass (twice more, at another server, when one fails) and adds the answer to M; returns how many shapes came. */
 	private static int ask(Context ctx, String q, OffMap m, double tol, Area hold) throws Exception {
 		Exception why = null;
 		for (int k = 0; k < 3; k++) {
-			if (k > 0) Thread.sleep(k * 15000L);
+			if (k > 0) Thread.sleep(k == 1 ? 1000L : 30000L);
 			int had = m.shapes.size();
-			HttpURLConnection c = (HttpURLConnection) new URL("https://overpass-api.de/api/interpreter?data=" + URLEncoder.encode(q, "UTF-8")).openConnection();
+			// v2.312: two public servers in turn (the second when the first one answers with an error).
+			HttpURLConnection c = (HttpURLConnection) new URL(SERVERS[k % SERVERS.length] + "?data=" + URLEncoder.encode(q, "UTF-8")).openConnection();
 			c.setConnectTimeout(20000);
 			c.setReadTimeout(200000);
 			c.setRequestProperty("User-Agent", "MeteoAlarmAndroid github.com/viorelrb-alt/meteo-alarm-android");
@@ -279,7 +282,6 @@ final class OffMaps {
 					return m.read(in, tol, hold);
 				}
 				why = new IOException("HTTP " + code);
-				if (code != 429 && code / 100 != 5) break;
 			} catch (Exception e) {
 				why = e;
 			} finally {

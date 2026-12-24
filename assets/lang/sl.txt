@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Ni interneta: kraji iz %
 Downloading the localities of %s…	Prenašam kraje: %s…
 The list of localities did not come.	Seznam krajev ni prispel.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Ko izbereš državo, se prenesejo njeni kraji; ko izbereš regijo, so na seznamu. Pri napačnem imenu dobiš predloge.
+No internet: only the towns and villages of %s are on the phone.	Ni interneta: iz %s so v telefonu le mesta in vasi.
+Downloading the smaller localities of %s…	Prenašam manjše kraje: %s…
+The smaller localities did not come. Towns and villages are in the app.	Manjši kraji niso prispeli. Mesta in vasi so v aplikaciji.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Mesta in vasi Evrope in ZDA so v aplikaciji (Overture Maps, OpenStreetMap); ko izbereš državo, se prenesejo le manjši kraji. Pri napačnem imenu dobiš predloge.

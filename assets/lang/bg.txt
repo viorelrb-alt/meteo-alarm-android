@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Няма интерне�
 Downloading the localities of %s…	Изтеглят се населените места в %s…
 The list of localities did not come.	Списъкът с населени места не дойде.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Като избереш държава, населените ѝ места се изтеглят; като избереш регион, се появяват в списъка. При грешно име получаваш предложения.
+No internet: only the towns and villages of %s are on the phone.	Няма интернет: от %s в телефона са само градовете и селата.
+Downloading the smaller localities of %s…	Изтеглят се по-малките населени места в %s…
+The smaller localities did not come. Towns and villages are in the app.	По-малките населени места не дойдоха. Градовете и селата са в приложението.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Градовете и селата в Европа и САЩ са в приложението (Overture Maps, OpenStreetMap); като избереш държава, се изтеглят само по-малките населени места. При грешно име получаваш предложения.

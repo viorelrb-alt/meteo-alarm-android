@@ -1,11 +1,11 @@
-Nykyinen versio: v.2.311 · 24.12.2026
+Nykyinen versio: v.2.312 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@city Paikkakunnat|Kun valitset maan, sen paikkakunnat ladataan; kun valitset alueen, ne näkyvät luettelossa. Väärästä nimestä saat ehdotuksia.
+»@city Paikkakunnat|Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.311
-»» Lyhyesti, mitä versiot 2.280 – 2.311 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.312
+»» Lyhyesti, mitä versiot 2.280 – 2.312 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
-»»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne. Kun valitset maan, sen paikkakunnat ladataan; kun valitset alueen, ne näkyvät luettelossa. Väärästä nimestä saat ehdotuksia.
+»»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne. Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan.
 »»@gear Asetukset|Yksinkertaisempi valikko.
 »»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen. Ennuste näkyy heti; varoitukset ja maanjäristykset tulevat perässä. Varoituksia pyydetään enintään 15 minuutin välein. Yöllä yksi päivitys tunnissa; myös puhelimen avauksen yhteydessä, jos sää on yli 15 minuuttia vanha.
@@ -29,7 +29,7 @@ Nykyinen versio: v.2.311 · 24.12.2026
 - Lumi Sateen sijaan, kun sataa lunta; väripalkki näyttää kartan vaihteluvälin.
 - Tasosarake, selite ja ▶ kuten Lohkot-kartalla; ▶ toistaa tunnit painamishetken ympäriltä.
 @city PAIKKAKUNNAT
-- Kun valitset maan, sen paikkakunnat ladataan; kun valitset alueen, ne näkyvät luettelossa. Väärästä nimestä saat ehdotuksia.
+- Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia.
 - Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne.
 - Pitkä painallus: merkitse, siirrä siirtomerkillä, Tunniste (Koti, Tila tai oma nimi) ja Poista.
 @bell ILMOITUKSET

@@ -1,11 +1,11 @@
-Praegune versioon: v.2.311 · 24.12.2026
+Praegune versioon: v.2.312 · 24.12.2026
 » Lühidalt, mida see versioon toob:
-»@city Asulad|Riigi valimisel laaditakse alla selle asulad; piirkonna valimisel kuvatakse need loendis. Vale nime korral saad soovitusi.
+»@city Asulad|Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.311
-»» Lühidalt, mida toovad versioonid 2.280 – 2.311:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.312
+»» Lühidalt, mida toovad versioonid 2.280 – 2.312:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
-»»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Riigi valimisel laaditakse alla selle asulad; piirkonna valimisel kuvatakse need loendis. Vale nime korral saad soovitusi.
+»»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani.
 »»@gear Seaded|Lihtsam menüü.
 »»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
@@ -29,7 +29,7 @@ Praegune versioon: v.2.311 · 24.12.2026
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
 - Kihtide veerg, legend ja ▶ nagu kaardil Põllud; ▶ mängib tunde vajutamise hetke ümber.
 @city ASULAD
-- Riigi valimisel laaditakse alla selle asulad; piirkonna valimisel kuvatakse need loendis. Vale nime korral saad soovitusi.
+- Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
 - Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad.
 - Pikk vajutus: märgi, teisalda teisaldusmärgiga, Silt (Kodu, Talu või oma nimi) ja Kustuta.
 @bell TEAVITUSED

@@ -1,11 +1,11 @@
-Jelenlegi verzió: v.2.311 · 24.12.2026
+Jelenlegi verzió: v.2.312 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
-»@city Települések|Ország választásakor letöltődnek a települései; régió választásakor megjelennek a listában. Hibás névnél javaslatokat kapsz.
+»@city Települések|Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.311
-»» Röviden, mit hoznak a 2.280 – 2.311 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.312
+»» Röviden, mit hoznak a 2.280 – 2.312 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
-»»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Ország választásakor letöltődnek a települései; régió választásakor megjelennek a listában. Hibás névnél javaslatokat kapsz.
+»»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy. Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
@@ -29,7 +29,7 @@ Jelenlegi verzió: v.2.311 · 24.12.2026
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
 - Rétegoszlop, jelmagyarázat és ▶, mint a Parcellák térképen; a ▶ a megnyomás pillanata körüli órákat játssza le.
 @city TELEPÜLÉSEK
-- Ország választásakor letöltődnek a települései; régió választásakor megjelennek a listában. Hibás névnél javaslatokat kapsz.
+- Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
 - Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket.
 - Hosszú nyomás: kijelölés, áthelyezés az áthelyezés jellel, Címke (Otthon, Tanya vagy saját név) és Törlés.
 @bell ÉRTESÍTÉSEK
