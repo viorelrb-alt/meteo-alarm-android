@@ -1,8 +1,8 @@
-Současná verze: v.2.301 · 24.12.2026
+Současná verze: v.2.302 · 24.12.2026
 » Stručně, co přináší tato verze:
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.301
-»» Stručně, co přinášejí verze 2.280 – 2.301:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.302
+»» Stručně, co přinášejí verze 2.280 – 2.302:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách.
 »»@gear Nastavení|Jednodušší nabídka.

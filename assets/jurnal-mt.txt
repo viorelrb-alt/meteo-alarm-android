@@ -1,8 +1,8 @@
-Verżjoni attwali: v.2.301 · 24.12.2026
+Verżjoni attwali: v.2.302 · 24.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 =- Disinn|titjib żgħir.
-»? Ara d-dettalji kollha|Dettalji · v.2.301
-»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.301:
+»? Ara d-dettalji kollha|Dettalji · v.2.302
+»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.302:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 »»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha.
 »»@gear Settings|Menu aktar sempliċi.

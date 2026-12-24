@@ -1,8 +1,8 @@
-Current version: v.2.301 · 24.12.2026
+Current version: v.2.302 · 24.12.2026
 » In short, what this version brings:
 =- Design|minor improvements.
-»? See all details|Details · v.2.301
-»» In short, what versions 2.280 – 2.301 bring:
+»? See all details|Details · v.2.302
+»» In short, what versions 2.280 – 2.302 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@map Maps|Layers, legend and ▶ the same on all maps.
 »»@gear Settings|A simpler menu.

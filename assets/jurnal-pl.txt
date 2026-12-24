@@ -1,8 +1,8 @@
-Obecna wersja: v.2.301 · 24.12.2026
+Obecna wersja: v.2.302 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.301
-»» W skrócie, co przynoszą wersje 2.280 – 2.301:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.302
+»» W skrócie, co przynoszą wersje 2.280 – 2.302:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
 »»@gear Ustawienia|Prostsze menu.

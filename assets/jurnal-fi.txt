@@ -1,8 +1,8 @@
-Nykyinen versio: v.2.301 · 24.12.2026
+Nykyinen versio: v.2.302 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.301
-»» Lyhyesti, mitä versiot 2.280 – 2.301 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.302
+»» Lyhyesti, mitä versiot 2.280 – 2.302 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
 »»@gear Asetukset|Yksinkertaisempi valikko.

@@ -1,8 +1,8 @@
-Pašreizējā versija: v.2.301 · 24.12.2026
+Pašreizējā versija: v.2.302 · 24.12.2026
 » Īsumā, ko sniedz šī versija:
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.301
-»» Īsumā, ko sniedz versijas 2.280 – 2.301:
+»? Skatīt visas detaļas|Detaļas · v.2.302
+»» Īsumā, ko sniedz versijas 2.280 – 2.302:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.

@@ -846,25 +846,27 @@ public class Widget extends AppWidgetProvider {
 		return b != null ? b : new float[] { 14, 14, 186, 186 };
 	}
 
+	/** v2.302: the list starts this much after three fifths, for the big temperature and icon. */
+	private static final float LIST_IN = 16f;
+
 	/**
 	 * v4.10 (Viorel), the list widget, after the phone's weather widget. v5.33 (Viorel): in five
 	 * equal columns: the right two the list of the next 4 days (each day's short name, also for
 	 * tomorrow) or hours; the left three in six rows. v2.301 (Viorel): rows 1–4 in two columns, the
-	 * temperature centred at the left, the large icon at the right (ListPlace); row 5 the weather at
+	 * temperature centred at the left, the icon centred at the right (ListPlace); row 5 the weather at
 	 * the right, row 6 the town at the left and high / low at the right (smaller to leave the town
 	 * room, or none).
 	 */
 	private static void listLayout(Pen pen, Data d, Set st, String icon, String temp, String desc, String town) {
 		Weather w = d.w;
 		pen.at(0, 0);
-		float tw = RW[6] + pen.ex, th = RH[6] + pen.ey, c5 = (tw - 2 * PAD) / 5, lw = 3 * c5 - 8f;
+		float tw = RW[6] + pen.ex, th = RH[6] + pen.ey, c5 = (tw - 2 * PAD) / 5, side = 3 * c5 + LIST_IN, lw = side - 8f;
 		float L = PAD, R = PAD + lw, r6 = (th - 2 * PAD) / 6, y0 = PAD;
 		boolean warn = d.levels.length > 0 || d.event != null;
-		// Rows 1–4, in two columns (ListPlace): the temperature centred in the first, the code lines
-		// under it; the icon, as large as fits, centred in the second.
+		// Rows 1–4, from the widget's edge to the list, in two columns (ListPlace): the temperature
+		// centred in the first, the code lines under it; the icon centred in the second.
 		float wh = warn ? 13f : 0;
-		ListPlace at = new ListPlace(L, y0, lw, 4 * r6, wh, (3 * r6 - wh) * 0.86f,
-				pen.measure(1, temp), pen.measure(1, "°"), box(icon));
+		ListPlace at = new ListPlace(0, y0, PAD + side, 4 * r6, wh, pen.measure(1, temp), pen.measure(1, "°"), box(icon));
 		pen.temp(temp, at.left, at.base, at.size, at.size * 0.55f, at.base - at.size * 0.29f, 100000, false);
 		if (warn) pen.warnings(d, d.levels.length > 0 ? at.mid - (2 * 38.4f + 30.9f) / 2 : L + 2f, at.base + 5f, false);
 		if (icon != null) pen.icon(icon, at.iconX, at.iconY, at.iconSize);
@@ -880,7 +882,7 @@ public class Widget extends AppWidgetProvider {
 		}
 		if (w == null) return;
 		boolean hours = st.mode.equals("hours");
-		float x0 = PAD + 3 * c5 + 8f, x1 = tw - PAD - 13f, rh = (th - 8f) / 4, ry = 4f;
+		float x0 = PAD + side + 8f, x1 = tw - PAD - 13f, rh = (th - 8f) / 4, ry = 4f;
 		// v5.04 (Viorel): the rows in one glass card.
 		pen.card(x0 - 8f, ry, tw - PAD + 3f - x0, th - 8f, 12f);
 		float lsz = Math.min(14f, rh * 0.32f), vsz = Math.min(15f, rh * 0.34f), isz = Math.min(28f, rh * 0.62f);

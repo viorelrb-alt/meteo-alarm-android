@@ -1,8 +1,8 @@
-Dabartinė versija: v.2.301 · 24.12.2026
+Dabartinė versija: v.2.302 · 24.12.2026
 » Trumpai, ką atneša ši versija:
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.301
-»» Trumpai, ką atneša 2.280 – 2.301 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.302
+»» Trumpai, ką atneša 2.280 – 2.302 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
 »»@gear Nustatymai|Paprastesnis meniu.
