@@ -2246,3 +2246,42 @@ Transparency	Genomskinlighet
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	I widgetens inställningar: Följ min position (standard) eller Stanna på vald ort. När den följer tar widgeten vid varje uppdatering orten för telefonens senaste position, som kompassen kallar den; när appen är stängd behövs Behörigheter › Tillåt alltid.
 Settings in one window	Inställningar i ett fönster
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Varje inställning öppnas på plats och resten flyttas ned; ▲ stänger den, eller så stängs den själv 7 sekunder efter ett val. Förhandsvisningen syns hela tiden.
+You are in 	Du är i 
+You are near 	Du är nära 
+The blue dot comes from the GPS	Den blå pricken kommer från GPS
+The nearest locality	Närmaste ort
+Straight line, not a route.	Rak linje, ingen rutt.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	På sökkartan byter EU / US kontinent; under den väljer du landet (IT) eller delstaten (TX). Kartan går till huvudstaden. Skriv namnet på appens språk eller på det lokala; i 5 sekunder ser du hur det skrivs där.
+Map without internet	Karta utan internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	När du lägger till en ort i ett annat land frågar appen om den får ladda ned ortens gator, kartan över regionen och landets orter. Utan internet ser du din position på den ritade kartan och riktningen till närmaste ort, i rak linje. De raderas tillsammans med orten.
+Towns that stay	Orter som stannar
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Den första orten är alltid den du är i. Orterna du har lagt till och de där du har varit sammanlagt 24 timmar stannar i listan; bara du raderar dem.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Orter och jordbävningar: en enkel ljus karta (Esri) med namnen skrivna stort; skiften och väderkartan: OpenStreetMap. De stora namnen: Rumänien och de länder vars orter finns i telefonen. Flytta med ett finger, zooma med två.
+Abroad, with internet, the widget finds the name of the town online.	Utomlands hittar widgeten ortens namn online när det finns internet.
+Europe	Europa
+Choose the country	Välj land
+The local name: 	Det lokala namnet: 
+Map of the region %s	Karta över regionen %s
+Map of the area around it	Karta över omgivningen
+Localities of %s, down to the communes	Orter: %s, ned till kommunerna
+Streets of %s	Gator i %s
+Download the map for %s?	Ladda ned kartan för %s?
+You see where you are without internet too. It keeps on the phone:	Du ser var du är även utan internet. I telefonen sparas:
+No internet: it downloads by itself when the app starts with internet.	Inget internet: det laddas ned av sig självt när appen öppnas med internet.
+The 5-day forecast	5-dygnsprognosen
+All kept. The map works without internet too.	Allt är sparat. Kartan fungerar även utan internet.
+What did not come is taken up by itself at the next start with internet.	Det som inte kom hämtas av sig självt nästa gång appen öppnas med internet.
+kept	sparat
+did not come	kom inte
+downloading…	laddar ned…
+waiting	väntar
+Only the localities	Bara orterna
+Drawn map: 	Ritad karta: 
+No internet	Inget internet
+Province	Provins
+Canton	Kanton
+District	Distrikt
+Voivodeship	Vojvodskap
+Community	Gemenskap
+Municipality	Kommun
+Region	Region

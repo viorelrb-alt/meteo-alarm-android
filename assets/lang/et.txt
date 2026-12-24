@@ -2246,3 +2246,42 @@ Transparency	Läbipaistvus
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Vidina seadetes: Järgi minu asukohta (vaikimisi) või Jää valitud asulasse. Järgides võtab vidin igal värskendusel telefoni viimase asukoha asula, nagu kompass seda nimetab; suletud rakendusega on vaja Load › Luba alati.
 Settings in one window	Seaded ühes aknas
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Iga seade avaneb omal kohal ja ülejäänu liigub alla; ▲ sulgeb selle või see sulgub ise 7 sekundit pärast valikut. Eelvaade jääb nähtavale.
+You are in 	Oled siin: 
+You are near 	Oled lähedal: 
+The blue dot comes from the GPS	Sinine punkt tuleb GPS-ist
+The nearest locality	Lähim asula
+Straight line, not a route.	Sirgjoon, mitte marsruut.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Otsingukaardil vahetab EU / US mandrit; selle all valid riigi (IT) või osariigi (TX). Kaart läheb pealinna. Kirjuta nimi rakenduse keeles või kohalikus keeles; 5 sekundit näed, kuidas seda seal kirjutatakse.
+Map without internet	Kaart ilma internetita
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Kui lisad teise riigi asula, küsib rakendus, kas tohib alla laadida selle tänavad, piirkonna kaardi ja riigi asulad. Ilma internetita näed joonistatud kaardil oma asukohta ja suunda lähima asulani, sirgjoones. Need kustutatakse koos asulaga.
+Towns that stay	Asulad, mis jäävad
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Esimene asula on alati see, kus sa oled. Sinu lisatud asulad ja need, kus oled olnud kokku 24 tundi, jäävad loendisse; neid kustutad ainult sina.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Asulad ja maavärinad: lihtne hele kaart (Esri) suurte nimedega; põllud ja ilmakaart: OpenStreetMap. Suured nimed: Rumeenia ja riigid, mille asulad on telefonis. Liiguta ühe sõrmega, suurenda kahega.
+Abroad, with internet, the widget finds the name of the town online.	Välismaal leiab vidin asula nime internetiga veebist.
+Europe	Euroopa
+Choose the country	Vali riik
+The local name: 	Kohalik nimi: 
+Map of the region %s	Piirkonna kaart: %s
+Map of the area around it	Ümbruse kaart
+Localities of %s, down to the communes	Asulad: %s, kuni vallani
+Streets of %s	Tänavad: %s
+Download the map for %s?	Kas laadida kaart alla: %s?
+You see where you are without internet too. It keeps on the phone:	Näed ka ilma internetita, kus oled. Telefoni salvestatakse:
+No internet: it downloads by itself when the app starts with internet.	Internetti pole: laaditakse ise alla, kui rakendus avatakse internetiga.
+The 5-day forecast	5 päeva prognoos
+All kept. The map works without internet too.	Kõik on salvestatud. Kaart töötab ka ilma internetita.
+What did not come is taken up by itself at the next start with internet.	Mis ei tulnud, laaditakse ise alla järgmisel avamisel internetiga.
+kept	salvestatud
+did not come	ei tulnud
+downloading…	laadib alla…
+waiting	ootab
+Only the localities	Ainult asulad
+Drawn map: 	Joonistatud kaart: 
+No internet	Internetti pole
+Province	Provints
+Canton	Kanton
+District	Ringkond
+Voivodeship	Vojevoodkond
+Community	Kogukond
+Municipality	Vald
+Region	Piirkond

@@ -2180,3 +2180,42 @@ Transparency	Saydamlık
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Widget ayarlarında: Konumumu izle (varsayılan) veya Seçilen yerde kal. İzlerken widget her yenilemede telefonun son konumunun yerleşim yerini, pusulanın adlandırdığı gibi alır; uygulama kapalıyken İzinler › Her zaman izin ver gerekir.
 Settings in one window	Ayarlar tek pencerede
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Her ayar yerinde açılır ve geri kalanı aşağı kayar; ▲ onu kapatır ya da bir seçimden 7 saniye sonra kendiliğinden kapanır. Önizleme hep görünür kalır.
+You are in 	Buradasın: 
+You are near 	Yakınındasın: 
+The blue dot comes from the GPS	Mavi nokta GPS'ten gelir
+The nearest locality	En yakın yerleşim yeri
+Straight line, not a route.	Düz çizgi, rota değil.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Arama haritasında EU / US kıtayı değiştirir; altından ülkeyi (IT) veya eyaleti (TX) seçersin. Harita başkente gider. Adı uygulamanın dilinde veya yerel dilde yaz; 5 saniye boyunca orada nasıl yazıldığını görürsün.
+Map without internet	İnternetsiz harita
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Başka bir ülkeden yer eklediğinde uygulama sokaklarını, bölge haritasını ve ülkenin yerleşim yerlerini indirip indiremeyeceğini sorar. İnternet yokken çizilmiş haritada konumunu ve en yakın yerleşim yerinin yönünü düz çizgi olarak görürsün. Yerle birlikte silinirler.
+Towns that stay	Kalan yerler
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	İlk yer her zaman bulunduğun yerdir. Eklediğin yerler ve toplam 24 saat geçirdiğin yerler listede kalır; onları yalnızca sen silersin.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Yerler ve depremler: adları büyük yazılmış sade, açık renkli bir harita (Esri); parseller ve hava haritası: OpenStreetMap. Büyük adlar: Romanya ve yerleşim yerleri telefonda olan ülkeler. Tek parmakla kaydır, iki parmakla yakınlaştır.
+Abroad, with internet, the widget finds the name of the town online.	Yurt dışında, internet varken, widget yerin adını çevrimiçi bulur.
+Europe	Avrupa
+Choose the country	Ülkeyi seç
+The local name: 	Yerel adı: 
+Map of the region %s	Bölge haritası: %s
+Map of the area around it	Çevrenin haritası
+Localities of %s, down to the communes	Yerleşim yerleri: %s, belediye düzeyine kadar
+Streets of %s	Sokaklar: %s
+Download the map for %s?	Harita indirilsin mi: %s?
+You see where you are without internet too. It keeps on the phone:	İnternet yokken de nerede olduğunu görürsün. Telefona kaydedilir:
+No internet: it downloads by itself when the app starts with internet.	İnternet yok: uygulama internetle açıldığında kendiliğinden iner.
+The 5-day forecast	5 günlük tahmin
+All kept. The map works without internet too.	Hepsi kaydedildi. Harita internetsiz de çalışır.
+What did not come is taken up by itself at the next start with internet.	Gelmeyenler, internetle bir sonraki açılışta kendiliğinden iner.
+kept	kaydedildi
+did not come	gelmedi
+downloading…	indiriliyor…
+waiting	bekliyor
+Only the localities	Yalnızca yerleşim yerleri
+Drawn map: 	Çizilmiş harita: 
+No internet	İnternet yok
+Province	İl
+Canton	Kanton
+District	İlçe
+Voivodeship	Voyvodalık
+Community	Topluluk
+Municipality	Belediye
+Region	Bölge

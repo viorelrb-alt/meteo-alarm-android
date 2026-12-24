@@ -2246,3 +2246,42 @@ Transparency	Läpinäkyvyys
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Widgetin asetuksissa: Seuraa sijaintiani (oletus) tai Pysy valitulla paikkakunnalla. Seuratessaan widget ottaa jokaisella päivityksellä puhelimen viimeisimmän sijainnin paikkakunnan, kuten kompassi sen nimeää; sovelluksen ollessa suljettuna tarvitaan Luvat › Salli aina.
 Settings in one window	Asetukset yhdessä ikkunassa
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Jokainen asetus avautuu paikallaan ja muut siirtyvät alas; ▲ sulkee sen, tai se sulkeutuu itsestään 7 sekuntia valinnan jälkeen. Esikatselu pysyy näkyvissä.
+You are in 	Olet täällä: 
+You are near 	Olet lähellä: 
+The blue dot comes from the GPS	Sininen piste tulee GPS:stä
+The nearest locality	Lähin paikkakunta
+Straight line, not a route.	Suora linja, ei reitti.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Hakukartalla EU / US vaihtaa mannerta; sen alta valitset maan (IT) tai osavaltion (TX). Kartta siirtyy pääkaupunkiin. Kirjoita nimi sovelluksen kielellä tai paikallisella kielellä; 5 sekunnin ajan näet, miten se siellä kirjoitetaan.
+Map without internet	Kartta ilman internetiä
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Kun lisäät toisen maan paikkakunnan, sovellus kysyy, saako se ladata sen kadut, alueen kartan ja maan paikkakunnat. Ilman internetiä näet sijaintisi piirretyllä kartalla ja suunnan lähimpään paikkakuntaan linnuntietä. Ne poistetaan paikkakunnan mukana.
+Towns that stay	Paikkakunnat, jotka säilyvät
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Ensimmäinen paikkakunta on aina se, jossa olet. Lisäämäsi paikkakunnat ja ne, joissa olet ollut yhteensä 24 tuntia, säilyvät luettelossa; vain sinä poistat ne.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Paikkakunnat ja maanjäristykset: yksinkertainen vaalea kartta (Esri) suurilla nimillä; lohkot ja sääkartta: OpenStreetMap. Suuret nimet: Romania ja maat, joiden paikkakunnat ovat puhelimessa. Siirrä yhdellä sormella, zoomaa kahdella.
+Abroad, with internet, the widget finds the name of the town online.	Ulkomailla widget hakee paikkakunnan nimen verkosta, kun internet toimii.
+Europe	Eurooppa
+Choose the country	Valitse maa
+The local name: 	Paikallinen nimi: 
+Map of the region %s	Alueen kartta: %s
+Map of the area around it	Lähiseudun kartta
+Localities of %s, down to the communes	Paikkakunnat: %s, kuntatasolle asti
+Streets of %s	Kadut: %s
+Download the map for %s?	Ladataanko kartta: %s?
+You see where you are without internet too. It keeps on the phone:	Näet sijaintisi myös ilman internetiä. Puhelimeen tallennetaan:
+No internet: it downloads by itself when the app starts with internet.	Ei internetiä: lataus alkaa itsestään, kun sovellus avataan internetin kanssa.
+The 5-day forecast	5 päivän ennuste
+All kept. The map works without internet too.	Kaikki tallennettu. Kartta toimii myös ilman internetiä.
+What did not come is taken up by itself at the next start with internet.	Puuttuvat osat ladataan itsestään, kun sovellus seuraavan kerran avataan internetin kanssa.
+kept	tallennettu
+did not come	ei saatu
+downloading…	ladataan…
+waiting	odottaa
+Only the localities	Vain paikkakunnat
+Drawn map: 	Piirretty kartta: 
+No internet	Ei internetiä
+Province	Provinssi
+Canton	Kantoni
+District	Piirikunta
+Voivodeship	Voivodikunta
+Community	Yhteisö
+Municipality	Kunta
+Region	Alue

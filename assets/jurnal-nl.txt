@@ -1,14 +1,17 @@
-Huidige versie: v.2.303 · 24.12.2026
+Huidige versie: v.2.310 · 24.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert.
+»@map Kaart zonder internet|Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.303
-»» Kort gezegd, wat versies 2.280 – 2.303 brengen:
+»? Bekijk alle details|Details · v.2.310
+»» Kort gezegd, wat versies 2.280 – 2.310 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
-»»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
+»»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert.
+»»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk. Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats.
 »»@gear Instellingen|Een eenvoudiger menu.
 »»@update Updates|Download in de browser; zijn Openen start de installatie. De voorspelling verschijnt meteen; waarschuwingen en aardbevingen volgen daarna. Waarschuwingen worden hoogstens elke 15 minuten opgevraagd. ’s Nachts één update per uur; ook bij het ontgrendelen van de telefoon, als het weer ouder is dan 15 minuten.
 »»@layers Hoofdscherm|De knoppen van de telefoon bedekken het niet meer.
-»»@widget Widgets|Eén kleur en Licht of Donker voor alle widgets met „Widgetthema”, vanuit elk ervan te wijzigen; het thema van de app verandert ze niet. Zolang de waarschuwingen niet beschikbaar zijn, toont de widget de tijd van de laatste goede. De plaats volgt de positie van de telefoon (standaard) of blijft op de gekozen, per widget. Alle instellingen in één venster, met het voorbeeld altijd in zicht.
+»»@widget Widgets|Eén kleur en Licht of Donker voor alle widgets met „Widgetthema”, vanuit elk ervan te wijzigen; het thema van de app verandert ze niet. Zolang de waarschuwingen niet beschikbaar zijn, toont de widget de tijd van de laatste goede. De plaats volgt de positie van de telefoon (standaard) of blijft op de gekozen, per widget. Alle instellingen in één venster, met het voorbeeld altijd in zicht. In het buitenland zoekt de widget met internet de naam van de plaats online op.
 »»@check Rechten|„Altijd toestaan”, zodat de widgets je positie volgen met de app gesloten.
 »»@log Logboek|Na een update worden al bekeken fouten niet meer geteld. Bewaart de laatste 14 dagen; test de nieuwe MeteoAlarm-dienst. „Geanalyseerde fouten wissen” verwijdert de al bekeken fouten voorgoed. De duur van elk deel van een download.
 »»@roll Waarschuwingen|Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd. De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
@@ -21,11 +24,13 @@ Huidige versie: v.2.303 · 24.12.2026
 @help HELP
 - Eén sectie tegelijk, met zoeken; het gevondene staat midden op het scherm.
 @map WEERKAART
+- Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats.
 - Kaarten Percelen, zoeken en aardbeving: de GPS-stip, ⌖ en lagen ≡; ▶ op de Percelenkaart.
 - De blauwe stip is je telefoon; de knop ⌖ centreert de kaart op jou.
 - Sneeuw in plaats van Regen als het sneeuwt; de kleurenbalk toont het bereik op de kaart.
 - Lagenkolom, legenda en ▶ zoals op de kaart Percelen; ▶ speelt de uren rond het moment dat je drukt.
 @city PLAATSEN
+- Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert.
 - Lang drukken: aanvinken, verplaatsen met het verplaatsteken, Label (Thuis, Boerderij of een eigen naam) en Verwijderen.
 @bell MELDINGEN
 - Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.

@@ -1,14 +1,17 @@
-Praegune versioon: v.2.303 · 24.12.2026
+Praegune versioon: v.2.310 · 24.12.2026
 » Lühidalt, mida see versioon toob:
+»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad.
+»@map Kaart ilma internetita|Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.303
-»» Lühidalt, mida toovad versioonid 2.280 – 2.303:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.310
+»» Lühidalt, mida toovad versioonid 2.280 – 2.310:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
-»»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
+»»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad.
+»»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani.
 »»@gear Seaded|Lihtsam menüü.
 »»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
 »»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
-»»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega. Asula järgib telefoni asukohta (vaikimisi) või jääb valitule, iga vidina jaoks. Kõik seaded ühes aknas, eelvaade alati nähtaval.
+»»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega. Asula järgib telefoni asukohta (vaikimisi) või jääb valitule, iga vidina jaoks. Kõik seaded ühes aknas, eelvaade alati nähtaval. Välismaal leiab vidin asula nime internetiga veebist.
 »»@check Load|„Luba alati“, et vidinad järgiksid sinu asukohta suletud rakendusega.
 »»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust. „Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt. Allalaadimise iga osa kestus.
 »»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast. Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
@@ -21,11 +24,13 @@ Praegune versioon: v.2.303 · 24.12.2026
 @help ABI
 - Üks jaotis korraga, otsinguga; leitu on ekraani keskel.
 @map ILMAKAART
+- Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani.
 - Põldude, otsingu ja maavärina kaardid: GPS-punkt, ⌖ ja kihid ≡; ▶ põldude kaardil.
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
 - Kihtide veerg, legend ja ▶ nagu kaardil Põllud; ▶ mängib tunde vajutamise hetke ümber.
 @city ASULAD
+- Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad.
 - Pikk vajutus: märgi, teisalda teisaldusmärgiga, Silt (Kodu, Talu või oma nimi) ja Kustuta.
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.

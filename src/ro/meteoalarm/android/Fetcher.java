@@ -583,22 +583,14 @@ final class Fetcher {
 	static synchronized void swapFirst(Context ctx, Cities.City was, Cities.City now) {
 		SharedPreferences p = prefs(ctx);
 		SharedPreferences.Editor e = p.edit();
-		String[][] parts = { { "forecast.json", "forecast.json" }, { "uv.json", "uv.json" }, { "pollen.json", "air.json" }, { "warn.xml", "warn.xml" }, { "farm.json", "farm.json" } };
+		String[][] parts = PARTS;
 		// The new first's saved screen, read before anything is overwritten.
 		long nid = placeId(now);
 		String[] in = new String[parts.length];
 		for (int k = 0; k < parts.length; k++) in[k] = read(ctx, parcelFile(nid, parts[k][1]));
 		long nFetched = p.getLong("pmf_" + nid, 0);
 		String nSource = p.getString("pms_" + nid, "");
-		if (was != null && was.key().equals(p.getString("cacheCity", "")) && read(ctx, "forecast.json") != null) {
-			long wid = placeId(was);
-			for (String[] pt : parts) {
-				String x = read(ctx, pt[0]);
-				if (x != null && (!pt[0].equals("warn.xml") || was.key().equals(p.getString("warnCity", was.key()))) && (!pt[0].equals("farm.json") || was.key().equals(p.getString("farmCity", ""))))
-					write(ctx, parcelFile(wid, pt[1]), x);
-			}
-			e.putLong("pmf_" + wid, p.getLong("fetched", 0)).putString("pms_" + wid, p.getString("source", ""));
-		}
+		stash(ctx, was, was);
 		if (in[0] != null) {
 			for (int k = 0; k < parts.length; k++) if (in[k] != null) write(ctx, parts[k][0], in[k]);
 			e.putString("cacheCity", now.key()).putLong("fetched", nFetched).putString("source", nSource).putString("warnCity", now.key());
@@ -606,6 +598,22 @@ final class Fetcher {
 			Log.i(ctx, "LOC", "prima localitate " + now.label() + ": datele ei salvate trec în ecranul principal, fără descărcare");
 		}
 		e.apply();
+	}
+
+	/** The first town's files and the names they have on a screen of its own. */
+	private static final String[][] PARTS = { { "forecast.json", "forecast.json" }, { "uv.json", "uv.json" }, { "pollen.json", "air.json" }, { "warn.xml", "warn.xml" }, { "farm.json", "farm.json" } };
+
+	/** The data of WAS, the first town until now, kept as the data of the screen of AS (the same town, as the list has it). */
+	static synchronized void stash(Context ctx, Cities.City was, Cities.City as) {
+		SharedPreferences p = prefs(ctx);
+		if (was == null || !was.key().equals(p.getString("cacheCity", "")) || read(ctx, "forecast.json") == null) return;
+		long wid = placeId(as);
+		for (String[] pt : PARTS) {
+			String x = read(ctx, pt[0]);
+			if (x != null && (!pt[0].equals("warn.xml") || was.key().equals(p.getString("warnCity", was.key()))) && (!pt[0].equals("farm.json") || was.key().equals(p.getString("farmCity", ""))))
+				write(ctx, parcelFile(wid, pt[1]), x);
+		}
+		p.edit().putLong("pmf_" + wid, p.getLong("fetched", 0)).putString("pms_" + wid, p.getString("source", "")).apply();
 	}
 
 	/** v2.150: forgets the files of the screen of a town taken out of the list. */

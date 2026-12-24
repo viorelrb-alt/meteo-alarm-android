@@ -2246,3 +2246,42 @@ Transparency	Прозрачност
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	В настройките на уиджета: Следване на позицията ми (по подразбиране) или Оставане на избраното място. При следване уиджетът при всяко опресняване взема мястото на последната позиция на телефона, както го назовава компасът; при затворено приложение е нужно Разрешения › Разрешаване през цялото време.
 Settings in one window	Настройки в един прозорец
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Всяка настройка се отваря на място, а останалото се измества надолу; ▲ я затваря, или се затваря сама 7 секунди след избор. Прегледът остава видим.
+You are in 	Ти си тук: 
+You are near 	Ти си близо до 
+The blue dot comes from the GPS	Синята точка идва от GPS
+The nearest locality	Най-близкото населено място
+Straight line, not a route.	Права линия, не маршрут.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	На картата за търсене EU / US сменя континента; под него избираш държавата (IT) или щата (TX). Картата отива на столицата. Напиши името на езика на приложението или на местния; 5 секунди виждаш как се пише там.
+Map without internet	Карта без интернет
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Когато добавиш място от друга държава, приложението пита дали може да изтегли улиците му, картата на региона и населените места в държавата. Без интернет виждаш позицията си на начертаната карта и посоката към най-близкото място, по права линия. Изтриват се заедно с мястото.
+Towns that stay	Места, които остават
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Първото място винаги е това, в което си. Добавените от теб и тези, където прекараш общо 24 часа, остават в списъка; само ти ги изтриваш.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Места и земетресения: проста светла карта (Esri) с големи имена; парцели и карта на времето: OpenStreetMap. Големите имена: Румъния и държавите, чиито населени места са в телефона. Движи я с един пръст, увеличавай с два.
+Abroad, with internet, the widget finds the name of the town online.	В чужбина, с интернет, уиджетът намира името на мястото онлайн.
+Europe	Европа
+Choose the country	Избери държава
+The local name: 	Местното име: 
+Map of the region %s	Карта на региона %s
+Map of the area around it	Карта на околността
+Localities of %s, down to the communes	Населени места: %s, до ниво община
+Streets of %s	Улици: %s
+Download the map for %s?	Да се изтегли ли картата за %s?
+You see where you are without internet too. It keeps on the phone:	Виждаш къде си и без интернет. В телефона се запазват:
+No internet: it downloads by itself when the app starts with internet.	Няма интернет: изтегля се само, когато приложението се отвори с интернет.
+The 5-day forecast	Прогноза за 5 дни
+All kept. The map works without internet too.	Всичко е запазено. Картата работи и без интернет.
+What did not come is taken up by itself at the next start with internet.	Каквото не е дошло, се изтегля само при следващото отваряне с интернет.
+kept	запазено
+did not come	не дойде
+downloading…	изтегля се…
+waiting	чака
+Only the localities	Само населените места
+Drawn map: 	Начертана карта: 
+No internet	Няма интернет
+Province	Провинция
+Canton	Кантон
+District	Окръг
+Voivodeship	Войводство
+Community	Общност
+Municipality	Община
+Region	Регион

@@ -1,14 +1,17 @@
-Jelenlegi verzió: v.2.303 · 24.12.2026
+Jelenlegi verzió: v.2.310 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
+»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket.
+»@map Térkép internet nélkül|Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.303
-»» Röviden, mit hoznak a 2.280 – 2.303 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.310
+»» Röviden, mit hoznak a 2.280 – 2.310 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
-»»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
+»»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket.
+»»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy. Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
-»»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja. A település követi a telefon helyzetét (alapértelmezett) vagy a választotton marad, minden widgetnél. Minden beállítás egy ablakban, az előnézet mindig látható.
+»»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja. A település követi a telefon helyzetét (alapértelmezett) vagy a választotton marad, minden widgetnél. Minden beállítás egy ablakban, az előnézet mindig látható. Külföldön, internettel, a widget online keresi meg a település nevét.
 »»@check Engedélyek|„Mindig engedélyezett”, hogy a widgetek bezárt alkalmazásnál is kövessék a helyzetedet.
 »»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását. Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat. A letöltés egyes részeinek időtartama.
 »»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
@@ -21,11 +24,13 @@ Jelenlegi verzió: v.2.303 · 24.12.2026
 @help SÚGÓ
 - Egyszerre egy szakasz, kereséssel; a találat a képernyő közepén látszik.
 @map IDŐJÁRÁSI TÉRKÉP
+- Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez.
 - Parcellák, keresés és földrengés térképek: GPS-pont, ⌖ és rétegek ≡; ▶ a Parcellák térképen.
 - A kék pont a telefonod; a ⌖ gomb rád igazítja a térképet.
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
 - Rétegoszlop, jelmagyarázat és ▶, mint a Parcellák térképen; a ▶ a megnyomás pillanata körüli órákat játssza le.
 @city TELEPÜLÉSEK
+- Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket.
 - Hosszú nyomás: kijelölés, áthelyezés az áthelyezés jellel, Címke (Otthon, Tanya vagy saját név) és Törlés.
 @bell ÉRTESÍTÉSEK
 - Reggeli összefoglaló (6–10): max./min., a legjobb órák a szabadban, biometeo.

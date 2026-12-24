@@ -2246,3 +2246,42 @@ Transparency	Átlátszóság
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	A widget beállításaiban: Kövesse a helyzetemet (alapértelmezett) vagy Maradjon a választott településen. Követéskor a widget minden frissítéskor a telefon utolsó helyzetének települését veszi, ahogy az iránytű nevezi; bezárt alkalmazásnál kell az Engedélyek › Mindig engedélyezett.
 Settings in one window	Beállítások egy ablakban
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Minden beállítás helyben nyílik meg, a többi lejjebb csúszik; a ▲ bezárja, vagy egy választás után 7 másodperccel magától bezárul. Az előnézet mindig látható.
+You are in 	Itt vagy: 
+You are near 	Közel vagy: 
+The blue dot comes from the GPS	A kék pont a GPS-ből jön
+The nearest locality	A legközelebbi település
+Straight line, not a route.	Egyenes vonal, nem útvonal.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	A keresőtérképen az EU / US kontinenst vált; alatta választod az országot (IT) vagy az államot (TX). A térkép a fővárosra ugrik. Írd a nevet az alkalmazás nyelvén vagy a helyi nyelven; 5 másodpercig látod, hogyan írják ott.
+Map without internet	Térkép internet nélkül
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Ha más ország települését adod hozzá, az alkalmazás megkérdezi, letöltheti-e az utcáit, a régió térképét és az ország településeit. Internet nélkül látod a helyzetedet a rajzolt térképen és az irányt a legközelebbi településhez, légvonalban. A településsel együtt törlődnek.
+Towns that stay	Települések, amelyek megmaradnak
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Az első település mindig az, ahol vagy. Az általad hozzáadottak és azok, ahol összesen 24 órát töltöttél, a listában maradnak; csak te törlöd őket.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Települések és földrengések: egyszerű, világos térkép (Esri) nagy nevekkel; parcellák és időjárási térkép: OpenStreetMap. A nagy nevek: Románia és azok az országok, amelyek települései a telefonon vannak. Egy ujjal mozgatod, kettővel nagyítasz.
+Abroad, with internet, the widget finds the name of the town online.	Külföldön, internettel, a widget online keresi meg a település nevét.
+Europe	Európa
+Choose the country	Válassz országot
+The local name: 	A helyi név: 
+Map of the region %s	A régió térképe: %s
+Map of the area around it	A környék térképe
+Localities of %s, down to the communes	Települések: %s, községi szintig
+Streets of %s	Utcák: %s
+Download the map for %s?	Letöltöd a térképet: %s?
+You see where you are without internet too. It keeps on the phone:	Internet nélkül is látod, hol vagy. A telefonra kerül:
+No internet: it downloads by itself when the app starts with internet.	Nincs internet: magától letöltődik, amikor az alkalmazás internettel indul.
+The 5-day forecast	5 napos előrejelzés
+All kept. The map works without internet too.	Minden elmentve. A térkép internet nélkül is működik.
+What did not come is taken up by itself at the next start with internet.	Ami nem jött meg, magától letöltődik a következő, internetes indításkor.
+kept	elmentve
+did not come	nem jött meg
+downloading…	letöltés…
+waiting	vár
+Only the localities	Csak a települések
+Drawn map: 	Rajzolt térkép: 
+No internet	Nincs internet
+Province	Tartomány
+Canton	Kanton
+District	Körzet
+Voivodeship	Vajdaság
+Community	Közösség
+Municipality	Község
+Region	Régió

@@ -16,6 +16,7 @@ import android.view.MotionEvent;
 import android.view.ScaleGestureDetector;
 import android.view.View;
 
+import ro.meteoalarm.android.core.OffMap;
 import ro.meteoalarm.android.core.Tr;
 
 import java.io.ByteArrayOutputStream;
@@ -60,7 +61,7 @@ final class MapView extends View {
 
 	/** v2.162 (Viorel): a tap on a town's name written over the map picks that very town. */
 	interface TownTap {
-		void town(String name, String county, double lat, double lon);
+		void town(String country, String name, String county, double lat, double lon);
 	}
 
 	private TownTap townTap;
@@ -152,7 +153,7 @@ final class MapView extends View {
 					for (int k = tBoxes.size() - 1; k >= 0; k--) {
 						if (!tBoxes.get(k).contains(e.getX(), e.getY())) continue;
 						int i = tIdx.get(k);
-						townTap.town(tName[i], tCounty[i], tLat[i], tLon[i]);
+						townTap.town(tCountry[i], tName[i], tCounty[i], tLat[i], tLon[i]);
 						return true;
 					}
 				}
@@ -438,7 +439,204 @@ final class MapView extends View {
 	void setMark(double la, double lo) {
 		markLat = la;
 		markLon = lo;
+		markName = null;
 		invalidate();
+	}
+
+	/** v2.310: the name written big under the pin (the capital of the country chosen). */
+	private String markName;
+
+	void setMarkName(String n) {
+		markName = n;
+		invalidate();
+	}
+
+	private RectF markBox(float mx, float my) {
+		paint.setTextSize(26 * getResources().getDisplayMetrics().scaledDensity);
+		paint.setTypeface(Fonts.bold(getContext()));
+		float tw = paint.measureText(markName), th = paint.getTextSize();
+		paint.setTypeface(null);
+		return new RectF(mx - tw / 2, my + 4 * dp, mx + tw / 2, my + 4 * dp + th * 1.2f);
+	}
+
+	private void drawMarkName(Canvas c, float mx, float my) {
+		RectF r = markBox(mx, my);
+		boolean light = offline ? !dark : style != 1;
+		paint.setTypeface(Fonts.bold(getContext()));
+		paint.setStrokeJoin(Paint.Join.ROUND);
+		paint.setStyle(Paint.Style.STROKE);
+		paint.setStrokeWidth(4 * dp);
+		paint.setColor(light ? 0xE6FFFFFF : 0xCC000000);
+		c.drawText(markName, r.left, r.bottom - r.height() * 0.25f, paint);
+		paint.setStyle(Paint.Style.FILL);
+		paint.setColor(light ? 0xFF05090F : 0xFFFFFFFF);
+		c.drawText(markName, r.left, r.bottom - r.height() * 0.25f, paint);
+		paint.setTypeface(null);
+	}
+
+	// --- v2.310 (Viorel 24.12): without internet the map is drawn by the app from what is kept on the phone ---
+
+	/** This map may be drawn without internet (the town search). */
+	private boolean keptOn;
+	private boolean offline;
+	private long offAt, probeAt;
+	/** The tiles in a row that did not come. */
+	private volatile int misses;
+	private final OffDraw off = new OffDraw();
+	private java.util.List<OffMap> offMaps = new java.util.ArrayList<OffMap>();
+	/** Runs (on the main thread) when the map starts or stops being drawn, or another kept map lies under its middle. */
+	Runnable onDrawn;
+	private String offWas = "";
+
+	void setKept(boolean on) {
+		keptOn = on;
+		invalidate();
+	}
+
+	/** The drawn map is shown now. */
+	boolean isDrawn() {
+		return keptOn && offline;
+	}
+
+	/** The kept map under the middle: a town's streets, else a region's; null: only the localities. */
+	OffMap under() {
+		OffMap r = null;
+		for (OffMap m : offMaps) {
+			if (!m.covers(lat, lon)) continue;
+			if (m.type == OffMap.TOWN && zoom >= 12) return m;
+			if (m.type == OffMap.REGION) r = m;
+		}
+		return r;
+	}
+
+	private final Runnable recheck = new Runnable() {
+		public void run() {
+			offAt = 0;
+			invalidate();
+		}
+	};
+
+	/** Without internet (or while no tile comes) the map is drawn, unless the tiles of this place are on the phone. */
+	private boolean drawnNow() {
+		if (!keptOn) return false;
+		long now = System.currentTimeMillis();
+		if (now - offAt >= 4000) {
+			offAt = now;
+			boolean net = NetJob.online(getContext()), none = !net || misses >= 3;
+			if (!none) offline = false;
+			else if (!offline) offline = !tileHere() || keptHere();
+			ui.removeCallbacks(recheck);
+			if (none) {
+				ui.postDelayed(recheck, 4100);
+				// The network is there but no tile came: one is asked for every half minute.
+				if (net && now - probeAt > 30000) {
+					probeAt = now;
+					get(centreKey());
+				}
+			}
+		}
+		return offline;
+	}
+
+	private String centreKey() {
+		int z = (int) Math.round(Math.max(MIN_Z, Math.min(MAX_Z, zoom)));
+		double n = Math.pow(2, z);
+		return pre() + z + "/" + (int) Math.floor(wx(lon, n)) + "/" + (int) Math.floor(wy(lat, n));
+	}
+
+	private boolean tileHere() {
+		String k = centreKey();
+		return mem.get(k) != null || new File(dir, k.replace('/', '_') + ".png").exists();
+	}
+
+	private boolean keptHere() {
+		for (OffMap m : OffMaps.in(getContext().getApplicationContext(), lat, lon, lat, lon, recheck)) if (m.covers(lat, lon)) return true;
+		return false;
+	}
+
+	private final Runnable again = new Runnable() {
+		public void run() {
+			invalidate();
+		}
+	};
+
+	private void drawKept(Canvas c, int w, int h, double world, double left, double top) {
+		Context app = getContext().getApplicationContext();
+		offMaps = OffMaps.in(app, latOf(Math.min(world, top + h), world), lonOf(left, world), latOf(Math.max(0, top), world), lonOf(left + w, world), again);
+		off.draw(c, w, h, world, left, top, zoom, dp, dark, OffMaps.land(app, again), offMaps);
+	}
+
+	/** Tells the page when the drawn map starts, stops or another one lies under the middle. */
+	private void tellDrawn() {
+		if (!keptOn || onDrawn == null) return;
+		OffMap u = offline ? under() : null;
+		String is = offline + "|" + (zoom < 9.5) + "|" + (u == null ? "" : u.type + u.name);
+		if (is.equals(offWas)) return;
+		offWas = is;
+		ui.post(onDrawn);
+	}
+
+	/** v2.310: the nearest localities, marked with the compass's houses; the first one tied to the phone's dot. */
+	private java.util.List<CompassPanel.Town> near;
+
+	void setNear(java.util.List<CompassPanel.Town> l) {
+		near = l;
+		invalidate();
+	}
+
+	private void drawNear(Canvas c, double world, double left, double top) {
+		if (near == null || near.isEmpty() || Double.isNaN(meLat) || !isDrawn() || zoom < 9.5) return;
+		float sp = getResources().getDisplayMetrics().scaledDensity;
+		float mx = (float) (wx(meLon, world) - left), my = (float) (wy(meLat, world) - top);
+		float nx = (float) (wx(near.get(0).lon, world) - left), ny = (float) (wy(near.get(0).lat, world) - top);
+		paint.setStyle(Paint.Style.STROKE);
+		paint.setStrokeWidth(3 * dp);
+		paint.setColor(CompassPanel.TOWN_COL[0]);
+		paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 6 * dp, 5 * dp }, 0));
+		c.drawLine(mx, my, nx, ny, paint);
+		paint.setPathEffect(null);
+		for (int i = Math.min(near.size(), 3) - 1; i >= 0; i--) {
+			float x = (float) (wx(near.get(i).lon, world) - left), y = (float) (wy(near.get(i).lat, world) - top);
+			paint.setStyle(Paint.Style.FILL);
+			paint.setColor(OffDraw.color(OffDraw.HALO, dark));
+			c.drawCircle(x, y, 13 * dp, paint);
+			CompassPanel.houseMark(c, paint, x, y, 11 * dp, CompassPanel.TOWN_COL[i], 0xFFFFFFFF);
+		}
+		// The names: under the house, else over it or beside it, where they cover nothing of the others.
+		java.util.List<RectF> taken = new java.util.ArrayList<RectF>();
+		taken.add(new RectF(mx - 12 * dp, my - 12 * dp, mx + 12 * dp, my + 12 * dp));
+		for (int i = 0; i < Math.min(near.size(), 3); i++) {
+			float x = (float) (wx(near.get(i).lon, world) - left), y = (float) (wy(near.get(i).lat, world) - top);
+			taken.add(new RectF(x - 12 * dp, y - 12 * dp, x + 12 * dp, y + 12 * dp));
+		}
+		paint.setTextSize(16 * sp);
+		paint.setTypeface(Fonts.bold(getContext()));
+		for (int i = 0; i < Math.min(near.size(), 3); i++) {
+			float x = (float) (wx(near.get(i).lon, world) - left), y = (float) (wy(near.get(i).lat, world) - top), tw = paint.measureText(near.get(i).name), th = 16 * sp;
+			float[][] at = { { x - tw / 2, y + 14 * dp }, { x - tw / 2, y - 14 * dp - th }, { x + 16 * dp, y - th / 2 }, { x - 16 * dp - tw, y - th / 2 } };
+			for (float[] a : at) {
+				RectF r = new RectF(a[0], a[1], a[0] + tw, a[1] + th);
+				boolean free = true;
+				for (RectF u : taken) free &= !RectF.intersects(u, r);
+				if (!free) continue;
+				taken.add(r);
+				halo(c, near.get(i).name, a[0], a[1] + th * 0.82f);
+				break;
+			}
+		}
+		paint.setTypeface(null);
+	}
+
+	/** S in the drawn map's label colours. */
+	private void halo(Canvas c, String s, float x, float y) {
+		paint.setStrokeJoin(Paint.Join.ROUND);
+		paint.setStyle(Paint.Style.STROKE);
+		paint.setStrokeWidth(3 * dp);
+		paint.setColor(OffDraw.color(OffDraw.HALO, dark));
+		c.drawText(s, x, y, paint);
+		paint.setStyle(Paint.Style.FILL);
+		paint.setColor(OffDraw.color(OffDraw.LABEL, dark));
+		c.drawText(s, x, y, paint);
 	}
 
 	void setOnMoved(Moved m) {
@@ -637,18 +835,22 @@ final class MapView extends View {
 	@Override
 	protected void onDraw(Canvas c) {
 		int w = getWidth(), h = getHeight();
-		drawTiles(c, w, h, false);
+		boolean drawn = drawnNow();
+		if (!drawn) drawTiles(c, w, h, false);
 		int z = (int) Math.round(Math.max(MIN_Z, Math.min(MAX_Z, zoom)));
 		float ts = (float) (tile * Math.pow(2, zoom - z));
 		double world = ts * Math.pow(2, z);
 		double cx = wx(lon, world), cy = wy(lat, world);
 		double left = cx - w / 2.0, top = cy - h / 2.0;
+		if (drawn) drawKept(c, w, h, world, left, top);
 		drawLayer(c, w, h, world, left, top);
 		if (townNames) drawTowns(c, w, h, world, left, top);
 		else {
 			tBoxes.clear();
 			tIdx.clear();
 		}
+		if (drawn) off.streets(c, w, h, world, left, top, zoom, getResources().getDisplayMetrics().scaledDensity, dark, offMaps, tUsed);
+		drawNear(c, world, left, top);
 		// The phone's position.
 		if (!Double.isNaN(meLat)) {
 			float mx = (float) (wx(meLon, world) - left), my = (float) (wy(meLat, world) - top);
@@ -688,7 +890,8 @@ final class MapView extends View {
 		}
 		if (quake != null) drawQuake(c, world, left, top);
 		else if (pins == null) {
-			if (centrePin) drawPin(c, w / 2f, h / 2f);
+			// v2.310: on the drawn map the phone's own dot shows the place.
+			if (centrePin && !(drawn && !Double.isNaN(meLat))) drawPin(c, w / 2f, h / 2f);
 		}
 		else {
 			paint.setTextSize(13 * dp);
@@ -719,10 +922,14 @@ final class MapView extends View {
 		}
 		if (corners != null) drawPoly(c, corners, world, left, top, true);
 		if (splitPoly != null) drawSplit(c, splitPoly, splitCuts, splitCols, splitLabels, world, left, top, true);
-		if (!Double.isNaN(markLat)) drawPin(c, (float) (wx(markLon, world) - left), (float) (wy(markLat, world) - top));
+		if (!Double.isNaN(markLat)) {
+			float mx = (float) (wx(markLon, world) - left), my = (float) (wy(markLat, world) - top);
+			drawPin(c, mx, my);
+			if (markName != null) drawMarkName(c, mx, my);
+		}
 		// The attribution the OpenStreetMap licence asks for.
 		drawLayerInfo(c, w, h, world, left, top);
-		String att = (style == 1 ? "Imagery © Esri, Maxar, Earthstar Geographics" : names ? "Esri, HERE, Garmin, © OpenStreetMap contributors" : "© OpenStreetMap contributors") + (layer != 0 ? Tr.t(" · Weather: Open-Meteo", " · Vremea: Open-Meteo") : "");
+		String att = (drawn ? "© OpenStreetMap contributors" : style == 1 ? "Imagery © Esri, Maxar, Earthstar Geographics" : names ? "Esri, HERE, Garmin, © OpenStreetMap contributors" : "© OpenStreetMap contributors") + (layer != 0 ? Tr.t(" · Weather: Open-Meteo", " · Vremea: Open-Meteo") : "");
 		paint.setTextSize(11 * dp);
 		float aw = paint.measureText(att);
 		paint.setColor(0xCCFFFFFF);
@@ -1736,18 +1943,27 @@ final class MapView extends View {
 
 	// --- v2.161 (Viorel): the towns' names big and clear over the map (the tiles' own are too small) ---
 
-	/** Every locality of Romania: the towns of the app's list first, then the villages. */
-	private static String[] tName, tCounty;
+	/**
+	 * Every locality of Romania (the towns of the app's list, then the villages) and, v2.310, those
+	 * of the other countries that are on the phone; the big ones first.
+	 */
+	private static String[] tName, tCounty, tCountry;
 	private static float[] tLat, tLon;
-	private static int tCities;
+	/** 0 a city, 1 a town, 2 a village, 3 smaller. */
+	private static byte[] tRank;
+	private static int tVersion = -1;
 	private static volatile boolean tBusy;
 
 	private void loadTowns() {
-		if (tName != null || tBusy) return;
+		if (tBusy) return;
 		tBusy = true;
 		final Context ctx = getContext().getApplicationContext();
+		final int version = Places.version;
 		new Thread(new Runnable() {
 			public void run() {
+				// By size: country, county, name, latitude, longitude.
+				final java.util.List<java.util.List<Object[]>> by = new java.util.ArrayList<java.util.List<Object[]>>();
+				for (int i = 0; i < 4; i++) by.add(new java.util.ArrayList<Object[]>());
 				try {
 					java.util.LinkedHashMap<String, float[]> m = new java.util.LinkedHashMap<String, float[]>();
 					java.util.HashMap<String, String> mc = new java.util.HashMap<String, String>();
@@ -1762,44 +1978,65 @@ final class MapView extends View {
 							// a bad line
 						}
 					}
-					int nc = m.size();
 					ro.meteoalarm.android.core.Villages v = Places.villages(ctx);
-					String[] n = new String[nc + v.size], cn = new String[nc + v.size];
-					float[] la = new float[n.length], lo = new float[n.length];
-					int k = 0;
-					for (java.util.Map.Entry<String, float[]> e : m.entrySet()) {
-						n[k] = e.getKey();
-						cn[k] = mc.containsKey(e.getKey()) ? mc.get(e.getKey()) : "";
-						la[k] = e.getValue()[0];
-						lo[k++] = e.getValue()[1];
-					}
 					for (int i = 0; i < v.size; i++) {
 						// The towns of the list are there already (a village of the same name far away stays).
 						float[] c = m.get(v.name(i));
 						if (c != null && Math.abs(c[0] - v.lat(i)) < 0.05f && Math.abs(c[1] - v.lon(i)) < 0.05f) {
 							// A favourite ("*") gets its county from the full list.
-							for (int j = 0; j < nc; j++)
-								if (n[j].equals(v.name(i)) && cn[j].length() == 0) cn[j] = v.county(i);
+							if (!mc.containsKey(v.name(i))) mc.put(v.name(i), v.county(i));
 							continue;
 						}
-						n[k] = v.name(i);
-						cn[k] = v.county(i);
-						la[k] = v.lat(i);
-						lo[k++] = v.lon(i);
+						by.get(2).add(new Object[] { "ro", v.county(i), v.name(i), v.lat(i), v.lon(i) });
 					}
-					tLat = java.util.Arrays.copyOf(la, k);
-					tLon = java.util.Arrays.copyOf(lo, k);
-					tCities = nc;
-					tCounty = java.util.Arrays.copyOf(cn, k);
-					tName = java.util.Arrays.copyOf(n, k);
+					for (java.util.Map.Entry<String, float[]> e : m.entrySet())
+						by.get(1).add(new Object[] { "ro", mc.containsKey(e.getKey()) ? mc.get(e.getKey()) : "", e.getKey(), e.getValue()[0], e.getValue()[1] });
+					// The other countries: the lists on the phone, else the few cities of the app's own list.
+					java.util.Map<String, ro.meteoalarm.android.core.Villages> areas = Places.lists(ctx);
+					for (java.util.Map.Entry<String, ro.meteoalarm.android.core.Villages> a : areas.entrySet()) {
+						String cc = Places.country(a.getKey());
+						v = a.getValue();
+						for (int i = 0; i < v.size; i++) by.get(Math.max(0, Math.min(3, v.rank(i)))).add(new Object[] { cc, v.county(i), v.name(i), v.lat(i), v.lon(i) });
+					}
+					for (String line : Fetcher.readAll(ctx.getAssets().open("world.txt")).split("\n")) {
+						String[] p = line.trim().split("\\|");
+						if (p.length < 5 || line.startsWith("#") || areas.containsKey(p[0])) continue;
+						try {
+							by.get(0).add(new Object[] { p[0], p[1], p[2], Float.parseFloat(p[3]), Float.parseFloat(p[4]) });
+						} catch (NumberFormatException e) {
+							// a bad line
+						}
+					}
 				} catch (Exception e) {
-					tCounty = new String[0];
-					tLat = tLon = new float[0];
-					tName = new String[0];
+					Log.e(ctx, "LOC", "numele de pe hartă", e);
 				}
-				tBusy = false;
+				int k = 0;
+				for (java.util.List<Object[]> l : by) k += l.size();
+				final String[] n = new String[k], cn = new String[k], cc = new String[k];
+				final float[] la = new float[k], lo = new float[k];
+				final byte[] rk = new byte[k];
+				k = 0;
+				for (int r = 0; r < 4; r++) for (Object[] o : by.get(r)) {
+					cc[k] = (String) o[0];
+					cn[k] = (String) o[1];
+					n[k] = (String) o[2];
+					la[k] = (Float) o[3];
+					lo[k] = (Float) o[4];
+					rk[k++] = (byte) r;
+				}
+				// All at once, on the main thread, where they are drawn and tapped.
 				ui.post(new Runnable() {
 					public void run() {
+						tName = n;
+						tCounty = cn;
+						tCountry = cc;
+						tLat = la;
+						tLon = lo;
+						tRank = rk;
+						tVersion = version;
+						tBusy = false;
+						tBoxes.clear();
+						tIdx.clear();
 						invalidate();
 					}
 				});
@@ -1807,33 +2044,57 @@ final class MapView extends View {
 		}).start();
 	}
 
+	/** The places taken by the names drawn last. */
+	private final java.util.List<RectF> tUsed = new java.util.ArrayList<RectF>();
+
 	/**
 	 * The names, big, with a light edge: the towns of the list from zoom 8, the villages from
-	 * zoom 11; a name that would cover one already drawn is left out.
+	 * zoom 11; a name that would cover one already drawn is left out. On the drawn map (v2.310)
+	 * each has its dot, and the cities show from zoom 5.
 	 */
 	private void drawTowns(Canvas c, int w, int h, double world, double left, double top) {
 		tBoxes.clear();
 		tIdx.clear();
-		if (zoom < 8) return;
-		if (tName == null) {
-			loadTowns();
-			return;
-		}
+		tUsed.clear();
+		boolean drawn = isDrawn();
+		tellDrawn();
+		if (zoom < (drawn ? 5 : 8)) return;
+		if (tName == null || tVersion != Places.version) loadTowns();
+		if (tName == null) return;
 		double n = latAt(top, world), s = latAt(top + h, world), we = lon - w / 2.0 / world * 360, e = lon + w / 2.0 / world * 360;
 		float sp = getResources().getDisplayMetrics().scaledDensity;
-		java.util.List<RectF> used = new java.util.ArrayList<RectF>();
+		java.util.List<RectF> used = tUsed;
+		// v2.310: the pin's big name, the compass's marks and the phone's dot keep their places.
+		if (markName != null && !Double.isNaN(markLat)) {
+			float x = (float) (wx(markLon, world) - left), y = (float) (wy(markLat, world) - top);
+			used.add(markBox(x, y));
+			used.add(new RectF(x - 16 * dp, y - 44 * dp, x + 16 * dp, y + 6 * dp));
+		}
+		if (drawn && near != null && zoom >= 9.5) {
+			paint.setTextSize(16 * sp);
+			for (CompassPanel.Town t : near) {
+				float x = (float) (wx(t.lon, world) - left), y = (float) (wy(t.lat, world) - top), hw = Math.max(13 * dp, paint.measureText(t.name) * 0.55f);
+				used.add(new RectF(x - hw, y - 13 * dp, x + hw, y + 34 * dp));
+			}
+			if (!Double.isNaN(meLat)) {
+				float x = (float) (wx(meLon, world) - left), y = (float) (wy(meLat, world) - top);
+				used.add(new RectF(x - 14 * dp, y - 14 * dp, x + 14 * dp, y + 14 * dp));
+			}
+		}
 		paint.setFakeBoldText(false);
 		paint.setStrokeJoin(Paint.Join.ROUND);
-		int end = zoom >= 11 ? tName.length : tCities, drawn = 0;
-		for (int i = 0; i < end && drawn < 90; i++) {
+		int small = drawn ? (zoom >= 13 ? 3 : zoom >= 10.5 ? 2 : zoom >= 7.5 ? 1 : 0) : zoom >= 13 ? 3 : zoom >= 11 ? 2 : 1;
+		int put = 0;
+		for (int i = 0; i < tName.length && put < 90 && tRank[i] <= small; i++) {
 			float la = tLat[i], lo = tLon[i];
 			if (la > n || la < s || lo < we || lo > e) continue;
 			float sx = (float) (wx(lo, world) - left), sy = (float) (wy(la, world) - top);
-			paint.setTextSize((i < tCities ? 19 : 17) * sp);
+			paint.setTextSize((drawn ? (tRank[i] == 0 ? 20 : tRank[i] == 1 ? 17 : 15) : tRank[i] < 2 ? 19 : 17) * sp);
+			paint.setTypeface(drawn ? Fonts.of(getContext(), tRank[i] < 2) : null);
 			float tw = paint.measureText(tName[i]), th = paint.getTextSize();
 			// Room round each name, so the map stays airy.
 			// v2.162: under the town's point, so a pin set on the town leaves its name readable.
-			float my = sy + th * 0.6f + 2 * dp;
+			float my = sy + th * 0.6f + (drawn ? 6 : 2) * dp;
 			RectF r = new RectF(sx - tw / 2 - 10 * dp, my - th * 0.6f - 8 * dp, sx + tw / 2 + 10 * dp, my + th * 0.6f + 8 * dp);
 			boolean free = true;
 			for (RectF u : used)
@@ -1845,8 +2106,17 @@ final class MapView extends View {
 			used.add(r);
 			tBoxes.add(new RectF(r.left + 4 * dp, r.top + 4 * dp, r.right - 4 * dp, r.bottom - 4 * dp));
 			tIdx.add(i);
-			drawn++;
+			put++;
 			float by = my + th * 0.35f;
+			if (drawn) {
+				paint.setStyle(Paint.Style.FILL);
+				paint.setColor(OffDraw.color(OffDraw.HALO, dark));
+				c.drawCircle(sx, sy, 5 * dp, paint);
+				paint.setColor(OffDraw.color(OffDraw.LABEL, dark));
+				c.drawCircle(sx, sy, (tRank[i] < 2 ? 3.6f : 2.6f) * dp, paint);
+				halo(c, tName[i], sx - tw / 2, by);
+				continue;
+			}
 			paint.setStyle(Paint.Style.STROKE);
 			paint.setStrokeWidth(3 * dp);
 			// v2.162 (Viorel): the names look the same in the dark theme too.
@@ -1856,11 +2126,13 @@ final class MapView extends View {
 			paint.setColor(0xFF2E3330);
 			c.drawText(tName[i], sx - tw / 2, by, paint);
 		}
+		paint.setTypeface(null);
 	}
 
 	@Override
 	protected void onDetachedFromWindow() {
 		super.onDetachedFromWindow();
+		ui.removeCallbacks(recheck);
 		ui.removeCallbacks(gAsk);
 	}
 
@@ -1887,6 +2159,8 @@ final class MapView extends View {
 				new Thread(new Runnable() {
 					public void run() {
 						Bitmap b = load(key);
+						if (b != null) misses = 0;
+						else if (misses < 100) misses++;
 						synchronized (queue) {
 							running--;
 							loading.remove(key);

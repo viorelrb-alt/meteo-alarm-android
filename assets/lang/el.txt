@@ -2246,3 +2246,42 @@ Transparency	Διαφάνεια
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Στις ρυθμίσεις του widget: Ακολούθηση της θέσης μου (προεπιλογή) ή Παραμονή στην επιλεγμένη τοποθεσία. Όταν ακολουθεί, το widget παίρνει σε κάθε ανανέωση την τοποθεσία της τελευταίας θέσης του τηλεφώνου, όπως την ονομάζει η πυξίδα· με την εφαρμογή κλειστή χρειάζεται Άδειες › Να επιτρέπεται πάντα.
 Settings in one window	Ρυθμίσεις σε ένα παράθυρο
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Κάθε ρύθμιση ανοίγει επί τόπου και τα υπόλοιπα μετακινούνται κάτω· το ▲ την κλείνει, ή κλείνει μόνη της 7 δευτερόλεπτα μετά από μια επιλογή. Η προεπισκόπηση μένει ορατή.
+You are in 	Είσαι εδώ: 
+You are near 	Είσαι κοντά: 
+The blue dot comes from the GPS	Η μπλε κουκκίδα προέρχεται από το GPS
+The nearest locality	Η πλησιέστερη τοποθεσία
+Straight line, not a route.	Ευθεία γραμμή, όχι διαδρομή.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Στον χάρτη αναζήτησης, το EU / US αλλάζει ήπειρο· από κάτω επιλέγεις τη χώρα (IT) ή την πολιτεία (TX). Ο χάρτης πηγαίνει στην πρωτεύουσα. Γράψε το όνομα στη γλώσσα της εφαρμογής ή στην τοπική· για 5 δευτερόλεπτα βλέπεις πώς γράφεται εκεί.
+Map without internet	Χάρτης χωρίς internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Όταν προσθέτεις τοποθεσία άλλης χώρας, η εφαρμογή ρωτά αν μπορεί να κατεβάσει τους δρόμους της, τον χάρτη της περιφέρειας και τις τοποθεσίες της χώρας. Χωρίς internet βλέπεις τη θέση σου στον σχεδιασμένο χάρτη και την κατεύθυνση προς την πλησιέστερη τοποθεσία, σε ευθεία γραμμή. Διαγράφονται μαζί με την τοποθεσία.
+Towns that stay	Τοποθεσίες που μένουν
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Η πρώτη τοποθεσία είναι πάντα αυτή όπου βρίσκεσαι. Όσες πρόσθεσες και όσες έμεινες συνολικά 24 ώρες παραμένουν στη λίστα· μόνο εσύ τις διαγράφεις.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Τοποθεσίες και σεισμοί: ένας απλός φωτεινός χάρτης (Esri) με μεγάλα ονόματα· αγροτεμάχια και χάρτης καιρού: OpenStreetMap. Τα μεγάλα ονόματα: η Ρουμανία και οι χώρες που οι τοποθεσίες τους είναι στο τηλέφωνο. Μετακίνησέ τον με ένα δάχτυλο, κάνε ζουμ με δύο.
+Abroad, with internet, the widget finds the name of the town online.	Στο εξωτερικό, με internet, το widget βρίσκει το όνομα της τοποθεσίας online.
+Europe	Ευρώπη
+Choose the country	Επίλεξε χώρα
+The local name: 	Το τοπικό όνομα: 
+Map of the region %s	Χάρτης της περιφέρειας %s
+Map of the area around it	Χάρτης της γύρω περιοχής
+Localities of %s, down to the communes	Τοποθεσίες: %s, έως τις κοινότητες
+Streets of %s	Δρόμοι: %s
+Download the map for %s?	Λήψη του χάρτη: %s;
+You see where you are without internet too. It keeps on the phone:	Βλέπεις πού είσαι και χωρίς internet. Στο τηλέφωνο αποθηκεύονται:
+No internet: it downloads by itself when the app starts with internet.	Χωρίς internet: θα κατέβει μόνο του όταν η εφαρμογή ανοίξει με internet.
+The 5-day forecast	Πρόγνωση 5 ημερών
+All kept. The map works without internet too.	Όλα αποθηκεύτηκαν. Ο χάρτης λειτουργεί και χωρίς internet.
+What did not come is taken up by itself at the next start with internet.	Ό,τι δεν ήρθε θα κατέβει μόνο του στο επόμενο άνοιγμα με internet.
+kept	αποθηκεύτηκε
+did not come	δεν ήρθε
+downloading…	γίνεται λήψη…
+waiting	σε αναμονή
+Only the localities	Μόνο οι τοποθεσίες
+Drawn map: 	Σχεδιασμένος χάρτης: 
+No internet	Χωρίς internet
+Province	Επαρχία
+Canton	Καντόνι
+District	Διαμέρισμα
+Voivodeship	Βοεβοδάτο
+Community	Κοινότητα
+Municipality	Δήμος
+Region	Περιφέρεια

@@ -84,13 +84,32 @@ final class Follow {
 		Cities.City cur = Cities.City.fromKey(p.getString(KEY, ""));
 		if (cur == null) cur = Cities.City.fromKey(p.getString("city", ""));
 		Cities.City near = nearest(ctx, lat, lon);
+		// v2.310 (Viorel 24.12): abroad, or where the phone has no list, the name is asked online.
+		if (near == null || !near.country.equals("ro")) {
+			String[] was = p.getString("wfollowAsked", "").split(" ");
+			boolean moved = was.length != 2 || CompassPanel.km(Double.parseDouble(was[0]), Double.parseDouble(was[1]), lat, lon) > 0.5;
+			if (!moved && cur != null && (near == null || near.country.equals(cur.country))) {
+				if (Fetcher.prefs(ctx).getBoolean("autoLoc", true)) Kept.seen(ctx, cur); // still there: its time adds up
+				return false;
+			}
+			Cities.City on = NetJob.online(ctx) ? Locator.online(lat, lon) : null;
+			if (on != null) {
+				near = on;
+				p.edit().putString("wfollowAsked", lat + " " + lon).apply();
+				Places.located(ctx, on.country, on.county, lat, lon);
+			}
+			near = Kept.asListed(ctx, near, lat, lon);
+		}
 		String at = String.format(java.util.Locale.US, "%.4f, %.4f, de acum %d min", lat, lon, age / 60000);
 		if (near == null) {
 			Log.i(ctx, "WIDGET", "urmează poziția: nicio localitate la cel mult " + Math.round(CompassPanel.HERE_KM) + " km (" + at + "), rămâne "
 					+ (cur == null ? "localitatea aplicației" : cur.name));
 			return false;
 		}
+		if (Fetcher.prefs(ctx).getBoolean("autoLoc", true)) Kept.seen(ctx, near);
 		if (near.same(cur)) return false;
+		// The list on the phone has no region: the same name in the same country is the same town.
+		if (cur != null && near.county.length() == 0 && near.country.equals(cur.country) && Warnings.fold(near.name).equals(Warnings.fold(cur.name))) return false;
 		// Still within the old town's boundary (+150 m): it stays.
 		if (cur != null) {
 			Area a = area(ctx, cur);

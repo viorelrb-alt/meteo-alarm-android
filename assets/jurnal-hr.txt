@@ -1,14 +1,17 @@
-Trenutačna verzija: v.2.303 · 24.12.2026
+Trenutačna verzija: v.2.310 · 24.12.2026
 » Ukratko, što donosi ova verzija:
+»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
+»@map Karta bez interneta|Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.303
-»» Ukratko, što donose verzije 2.280 – 2.303:
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.310
+»» Ukratko, što donose verzije 2.280 – 2.310:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
-»»@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
+»»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
+»»@map Karte|Slojevi, legenda i ▶ isti na svim kartama. Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu.
 »»@gear Postavke|Jednostavniji izbornik.
 »»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju. Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
 »»@layers Glavni zaslon|Tipke telefona ga više ne prekrivaju.
-»»@widget Widgeti|Jedna boja i Svijetla ili Tamna za sve widgete s „Temom widgeta“, mijenja se iz bilo kojeg; tema aplikacije ih ne mijenja. Dok upozorenja nisu dostupna, widget prikazuje vrijeme posljednjih dobrih. Mjesto prati položaj telefona (zadano) ili ostaje na odabranom, za svaki widget. Sve postavke u jednom prozoru, s pregledom uvijek na vidiku.
+»»@widget Widgeti|Jedna boja i Svijetla ili Tamna za sve widgete s „Temom widgeta“, mijenja se iz bilo kojeg; tema aplikacije ih ne mijenja. Dok upozorenja nisu dostupna, widget prikazuje vrijeme posljednjih dobrih. Mjesto prati položaj telefona (zadano) ili ostaje na odabranom, za svaki widget. Sve postavke u jednom prozoru, s pregledom uvijek na vidiku. U inozemstvu widget uz internet pronalazi ime mjesta online.
 »»@check Dopuštenja|„Dopusti cijelo vrijeme”, da widgeti prate vaš položaj dok je aplikacija zatvorena.
 »»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje. Čuva posljednjih 14 dana; testira novu uslugu MeteoAlarma. „Obriši analizirane pogreške“ trajno uklanja već provjerene pogreške. Trajanje svakog dijela preuzimanja.
 »»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute. Poruka „poslužitelji ne odgovaraju“ nestaje sama kad se upozorenja vrate.
@@ -21,11 +24,13 @@ Trenutačna verzija: v.2.303 · 24.12.2026
 @help POMOĆ
 - Jedan odjeljak odjednom, s pretragom; pronađeno se prikazuje u sredini zaslona.
 @map VREMENSKA KARTA
+- Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu.
 - Karte Parcele, pretraga i potres: GPS točka, ⌖ i slojevi ≡; ▶ na karti Parcela.
 - Plava točka je tvoj telefon; gumb ⌖ centrira kartu na tebe.
 - Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
 - Stupac slojeva, legenda i ▶ kao na karti Parcele; ▶ pušta sate oko trenutka pritiska.
 @city MJESTA
+- Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
 - Dugi pritisak: označi, premjesti znakom za premještanje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši.
 @bell OBAVIJESTI
 - Jutarnji sažetak (6–10): maks./min., najbolji sati vani, biometeo.

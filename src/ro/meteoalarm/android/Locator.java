@@ -237,12 +237,7 @@ final class Locator {
 						Thread.sleep(1100); // OpenStreetMap asks for at most one request a second
 						String u = "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=10&addressdetails=1&lat=" + lat + "&lon=" + lon;
 						Map<String, Object> ad = Json.obj(Json.parse(Weather.get(u)), "address");
-						StringBuilder b = new StringBuilder();
-						if (ad != null) for (String k : new String[] { "state", "state_district", "county", "city", "town", "municipality", "village" }) {
-							Object v = ad.get(k);
-							if (v instanceof String && ((String) v).trim().length() > 0) b.append(b.length() > 0 ? "/" : "").append(((String) v).trim());
-						}
-						match = b.toString();
+						match = local(ad);
 					} catch (Exception e) {
 						match = "";
 					}
@@ -266,6 +261,44 @@ final class Locator {
 	 * The boundary of TOWN (and DISTRICT in it) in COUNTY from OpenStreetMap, checked to hold
 	 * LAT LON; null when OpenStreetMap has no boundary for it. Blocking: call it off the main thread.
 	 */
+	/**
+	 * v2.310 (Viorel 24.12, the widget in any country): the town at LAT, LON asked from OpenStreetMap,
+	 * named as the app names it (its local names in the match); null without an answer. Off the main thread.
+	 */
+	static ro.meteoalarm.android.core.Cities.City online(double lat, double lon) {
+		try {
+			String at = "&lat=" + lat + "&lon=" + lon;
+			Map<String, Object> ad = Json.obj(Json.parse(Weather.get("https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=16&addressdetails=1&accept-language=ro" + at)), "address");
+			if (ad == null) return null;
+			String town = first((String) ad.get("city"), (String) ad.get("town"), (String) ad.get("village"), (String) ad.get("municipality"));
+			String cc = (String) ad.get("country_code");
+			if (town == null || cc == null) return null;
+			cc = cc.toLowerCase();
+			String county = first((String) ad.get("county"), (String) ad.get("state")), match = "";
+			if (cc.equals("us")) {
+				String st = ro.meteoalarm.android.core.Cities.stateName(String.valueOf(ad.get("state")));
+				if (st.length() > 0) county = st;
+			}
+			if (!cc.equals("ro")) {
+				Thread.sleep(1100); // OpenStreetMap asks for at most one request a second
+				match = local(Json.obj(Json.parse(Weather.get("https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=10&addressdetails=1" + at)), "address"));
+			}
+			return new ro.meteoalarm.android.core.Cities.City(cc, county == null ? town : county, town, lat, lon, match);
+		} catch (Exception e) {
+			return null;
+		}
+	}
+
+	/** The local names in the address AD, from the region to the town, separated by /. */
+	private static String local(Map<String, Object> ad) {
+		StringBuilder b = new StringBuilder();
+		if (ad != null) for (String k : new String[] { "state", "state_district", "county", "city", "town", "municipality", "village" }) {
+			Object v = ad.get(k);
+			if (v instanceof String && ((String) v).trim().length() > 0) b.append(b.length() > 0 ? "/" : "").append(((String) v).trim());
+		}
+		return b.toString();
+	}
+
 	/** v4.40: the last place came from the app's own lists (no map service answered). */
 	volatile boolean lastOffline;
 	/** v2.143: the source, kind, age and accuracy of the last fix, for the log. */

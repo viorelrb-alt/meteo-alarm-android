@@ -1,14 +1,17 @@
-Geçerli sürüm: v.2.303 · 24.12.2026
+Geçerli sürüm: v.2.310 · 24.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır.
+»@map İnternetsiz harita|Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.303
-»» Kısaca, 2.280 – 2.303 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.310
+»» Kısaca, 2.280 – 2.310 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
-»»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
+»»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır.
+»»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün.
 »»@gear Ayarlar|Daha sade bir menü.
 »»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
 »»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
-»»@widget Widget'lar|„Widget teması” olan tüm widget'lar için tek renk ve Açık ya da Koyu; herhangi birinden değiştirilir, uygulama teması onları değiştirmez. Uyarılar kullanılamazken widget, son iyi uyarıların saatini gösterir. Yerleşim yeri telefonun konumunu izler (varsayılan) veya seçilende kalır, her widget için. Tüm ayarlar tek pencerede, önizleme hep görünür.
+»»@widget Widget'lar|„Widget teması” olan tüm widget'lar için tek renk ve Açık ya da Koyu; herhangi birinden değiştirilir, uygulama teması onları değiştirmez. Uyarılar kullanılamazken widget, son iyi uyarıların saatini gösterir. Yerleşim yeri telefonun konumunu izler (varsayılan) veya seçilende kalır, her widget için. Tüm ayarlar tek pencerede, önizleme hep görünür. Yurt dışında, internet varken, widget yerin adını çevrimiçi bulur.
 »»@check İzinler|“Her zaman izin ver”, böylece widget'lar uygulama kapalıyken konumunu izler.
 »»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz. Son 14 günü saklar; MeteoAlarm'ın yeni hizmetini dener. „Çözümlenen hataları sil” zaten incelenmiş hataları kalıcı olarak kaldırır. İndirmenin her bölümünün süresi.
 »»@roll Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir. „Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
@@ -21,11 +24,13 @@ Geçerli sürüm: v.2.303 · 24.12.2026
 @help YARDIM
 - Her seferinde bir bölüm, aramalı; bulunan ekranın ortasında gösterilir.
 @map HAVA HARITASI
+- Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün.
 - Parseller, arama ve deprem haritaları: GPS noktası, ⌖ ve katmanlar ≡; Parseller haritasında ▶.
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
 - Parseller haritasındaki gibi katman sütunu, lejant ve ▶; ▶ bastığın anın çevresindeki saatleri oynatır.
 @city YERLER
+- Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır.
 - Uzun basma: işaretle, taşıma işaretiyle taşı, Etiket (Ev, Çiftlik veya kendi adın) ve Sil.
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.

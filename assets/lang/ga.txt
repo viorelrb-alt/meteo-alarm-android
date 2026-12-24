@@ -2246,3 +2246,42 @@ Transparency	Trédhearcacht
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	I socruithe na giuirléide: Lean mo shuíomh (réamhshocrú) nó Fan ar an mbaile roghnaithe. Ag leanúint, glacann an ghiuirléid ag gach athnuachan baile an tsuímh dheireanaigh den fhón, mar a ainmníonn an compás é; leis an aip dúnta tá Ceadanna › Ceadaigh an t-am ar fad de dhíth.
 Settings in one window	Socruithe in aon fhuinneog amháin
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Osclaíonn gach socrú ina áit féin agus bogann an chuid eile síos; dúnann ▲ é, nó dúnann sé leis féin 7 soicind tar éis rogha. Fanann an réamhamharc le feiceáil.
+You are in 	Tá tú i: 
+You are near 	Tá tú gar do: 
+The blue dot comes from the GPS	Ón GPS a thagann an ponc gorm
+The nearest locality	An baile is gaire
+Straight line, not a route.	Líne dhíreach, ní bealach.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Ar an léarscáil chuardaigh, athraíonn EU / US an mhór-roinn; faoi sin roghnaíonn tú an tír (IT) nó an stát (TX). Téann an léarscáil go dtí an phríomhchathair. Scríobh an t-ainm i dteanga na haipe nó sa teanga áitiúil; ar feadh 5 soicind feiceann tú conas a scríobhtar ansin é.
+Map without internet	Léarscáil gan idirlíon
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Nuair a chuireann tú baile i dtír eile leis, fiafraíonn an aip an féidir léi a shráideanna, léarscáil an réigiúin agus bailte na tíre a íoslódáil. Gan idirlíon feiceann tú do shuíomh ar an léarscáil tarraingthe agus an treo chuig an mbaile is gaire, i líne dhíreach. Scriostar iad in éineacht leis an mbaile.
+Towns that stay	Bailte a fhanann
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú. Fanann na bailte a chuir tú leis agus iad siúd inar chaith tú 24 uair an chloig san iomlán ar an liosta; is tusa amháin a scriosann iad.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Bailte agus creathanna talún: léarscáil shimplí gheal (Esri) leis na hainmneacha scríofa go mór; dáileachtaí agus léarscáil aimsire: OpenStreetMap. Na hainmneacha móra: an Rómáin agus na tíortha a bhfuil a mbailte ar an bhfón. Bog le méar amháin, zúmáil le dhá cheann.
+Abroad, with internet, the widget finds the name of the town online.	Thar lear, le hidirlíon, aimsíonn an ghiuirléid ainm an bhaile ar líne.
+Europe	An Eoraip
+Choose the country	Roghnaigh an tír
+The local name: 	An t-ainm áitiúil: 
+Map of the region %s	Léarscáil an réigiúin %s
+Map of the area around it	Léarscáil an cheantair máguaird
+Localities of %s, down to the communes	Bailte: %s, síos go dtí na comúin
+Streets of %s	Sráideanna: %s
+Download the map for %s?	An léarscáil a íoslódáil: %s?
+You see where you are without internet too. It keeps on the phone:	Feiceann tú cá bhfuil tú gan idirlíon freisin. Coimeádtar ar an bhfón:
+No internet: it downloads by itself when the app starts with internet.	Gan idirlíon: íoslódálfar uaithi féin é nuair a osclófar an aip le hidirlíon.
+The 5-day forecast	Réamhaisnéis 5 lá
+All kept. The map works without internet too.	Gach rud sábháilte. Oibríonn an léarscáil gan idirlíon freisin.
+What did not come is taken up by itself at the next start with internet.	An rud nár tháinig, íoslódálfar é an chéad uair eile a osclófar an aip le hidirlíon.
+kept	sábháilte
+did not come	níor tháinig
+downloading…	ag íoslódáil…
+waiting	ag fanacht
+Only the localities	Na bailte amháin
+Drawn map: 	Léarscáil tarraingthe: 
+No internet	Gan idirlíon
+Province	Cúige
+Canton	Cantún
+District	Ceantar
+Voivodeship	Vóivóideacht
+Community	Comhphobal
+Municipality	Bardas
+Region	Réigiún

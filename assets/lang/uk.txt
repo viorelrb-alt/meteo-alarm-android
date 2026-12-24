@@ -2246,3 +2246,42 @@ Transparency	Прозорість
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	У налаштуваннях віджета: Стежити за моїм положенням (типово) або Залишатися на вибраному місці. Під час стеження віджет при кожному оновленні бере місце останнього положення телефона, як його називає компас; коли застосунок закритий, потрібно Дозволи › Дозволяти завжди.
 Settings in one window	Налаштування в одному вікні
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Кожне налаштування відкривається на місці, решта зсувається вниз; ▲ закриває його, або воно закривається саме через 7 секунд після вибору. Попередній перегляд завжди на виду.
+You are in 	Ти тут: 
+You are near 	Ти поруч: 
+The blue dot comes from the GPS	Синя крапка — за даними GPS
+The nearest locality	Найближчий населений пункт
+Straight line, not a route.	Пряма лінія, не маршрут.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	На мапі пошуку EU / US змінює континент; під ним вибираєш країну (IT) або штат (TX). Мапа переходить до столиці. Напиши назву мовою застосунку або місцевою; 5 секунд видно, як вона пишеться там.
+Map without internet	Мапа без інтернету
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Коли додаєш пункт з іншої країни, застосунок питає, чи можна завантажити його вулиці, мапу регіону й населені пункти країни. Без інтернету видно твоє положення на намальованій мапі та напрямок до найближчого пункту, по прямій. Вони видаляються разом із пунктом.
+Towns that stay	Пункти, що залишаються
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Перший пункт — завжди той, де ти перебуваєш. Додані тобою й ті, де ти проводиш разом 24 години, залишаються у списку; видаляєш їх лише ти.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Пункти й землетруси: проста світла мапа (Esri) з великими назвами; ділянки й мапа погоди: OpenStreetMap. Великі назви: Румунія та країни, чиї населені пункти є в телефоні. Рухай одним пальцем, збільшуй двома.
+Abroad, with internet, the widget finds the name of the town online.	За кордоном, з інтернетом, віджет знаходить назву пункту онлайн.
+Europe	Європа
+Choose the country	Вибери країну
+The local name: 	Місцева назва: 
+Map of the region %s	Мапа регіону %s
+Map of the area around it	Мапа околиць
+Localities of %s, down to the communes	Населені пункти: %s, до рівня громади
+Streets of %s	Вулиці: %s
+Download the map for %s?	Завантажити мапу: %s?
+You see where you are without internet too. It keeps on the phone:	Видно, де ти, і без інтернету. У телефоні зберігаються:
+No internet: it downloads by itself when the app starts with internet.	Немає інтернету: завантажиться саме, коли застосунок відкриється з інтернетом.
+The 5-day forecast	Прогноз на 5 днів
+All kept. The map works without internet too.	Усе збережено. Мапа працює і без інтернету.
+What did not come is taken up by itself at the next start with internet.	Що не надійшло, завантажиться саме під час наступного запуску з інтернетом.
+kept	збережено
+did not come	не надійшло
+downloading…	завантажується…
+waiting	очікує
+Only the localities	Лише населені пункти
+Drawn map: 	Намальована мапа: 
+No internet	Немає інтернету
+Province	Провінція
+Canton	Кантон
+District	Округ
+Voivodeship	Воєводство
+Community	Спільнота
+Municipality	Муніципалітет
+Region	Регіон

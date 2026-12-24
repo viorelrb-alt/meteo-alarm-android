@@ -2246,3 +2246,42 @@ Transparency	Prozirnost
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	U postavkama widgeta: Prati moj položaj (zadano) ili Ostani na odabranom mjestu. Kad prati, widget pri svakom osvježavanju uzima mjesto posljednjeg položaja telefona, kako ga naziva kompas; dok je aplikacija zatvorena treba Dopuštenja › Dopusti cijelo vrijeme.
 Settings in one window	Postavke u jednom prozoru
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Svaka se postavka otvara na mjestu, a ostalo se pomiče dolje; ▲ je zatvara, ili se zatvara sama 7 sekundi nakon odabira. Pregled ostaje vidljiv.
+You are in 	Ovdje si: 
+You are near 	Blizu si: 
+The blue dot comes from the GPS	Plava točka dolazi iz GPS-a
+The nearest locality	Najbliže mjesto
+Straight line, not a route.	Ravna crta, ne ruta.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Na karti pretraživanja EU / US mijenja kontinent; ispod njega biraš državu (IT) ili saveznu državu (TX). Karta ide na glavni grad. Napiši ime na jeziku aplikacije ili na mjesnom; 5 sekundi vidiš kako se ondje piše.
+Map without internet	Karta bez interneta
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Kad dodaš mjesto iz druge države, aplikacija pita smije li preuzeti njegove ulice, kartu regije i mjesta te države. Bez interneta vidiš svoj položaj na nacrtanoj karti i smjer prema najbližem mjestu, u ravnoj crti. Brišu se zajedno s mjestom.
+Towns that stay	Mjesta koja ostaju
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Prvo mjesto uvijek je ono u kojem si. Mjesta koja dodaš i ona u kojima provedeš ukupno 24 sata ostaju na popisu; samo ih ti brišeš.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Mjesta i potresi: jednostavna svijetla karta (Esri) s velikim imenima; parcele i vremenska karta: OpenStreetMap. Velika imena: Rumunjska i države čija su mjesta u telefonu. Pomiči jednim prstom, povećaj s dva.
+Abroad, with internet, the widget finds the name of the town online.	U inozemstvu widget uz internet pronalazi ime mjesta online.
+Europe	Europa
+Choose the country	Odaberi državu
+The local name: 	Mjesno ime: 
+Map of the region %s	Karta regije %s
+Map of the area around it	Karta okolice
+Localities of %s, down to the communes	Mjesta: %s, do razine općine
+Streets of %s	Ulice: %s
+Download the map for %s?	Preuzeti kartu: %s?
+You see where you are without internet too. It keeps on the phone:	Vidiš gdje si i bez interneta. U telefonu se sprema:
+No internet: it downloads by itself when the app starts with internet.	Nema interneta: preuzet će se samo kad se aplikacija pokrene s internetom.
+The 5-day forecast	Prognoza za 5 dana
+All kept. The map works without internet too.	Sve je spremljeno. Karta radi i bez interneta.
+What did not come is taken up by itself at the next start with internet.	Što nije stiglo, preuzet će se samo pri sljedećem pokretanju s internetom.
+kept	spremljeno
+did not come	nije stiglo
+downloading…	preuzima se…
+waiting	čeka
+Only the localities	Samo mjesta
+Drawn map: 	Nacrtana karta: 
+No internet	Nema interneta
+Province	Provincija
+Canton	Kanton
+District	Okrug
+Voivodeship	Vojvodstvo
+Community	Zajednica
+Municipality	Općina
+Region	Regija

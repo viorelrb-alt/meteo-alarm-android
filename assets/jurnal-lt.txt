@@ -1,14 +1,17 @@
-Dabartinė versija: v.2.303 · 24.12.2026
+Dabartinė versija: v.2.310 · 24.12.2026
 » Trumpai, ką atneša ši versija:
+»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini.
+»@map Žemėlapis be interneto|Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.303
-»» Trumpai, ką atneša 2.280 – 2.303 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.310
+»» Trumpai, ką atneša 2.280 – 2.310 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
-»»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
+»»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini.
+»»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose. Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę.
 »»@gear Nustatymai|Paprastesnis meniu.
 »»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą. Prognozė rodoma iškart; įspėjimai ir žemės drebėjimai ateina vėliau. Įspėjimų prašoma ne dažniau kaip kas 15 minučių. Naktį – vienas atnaujinimas per valandą; taip pat atrakinus telefoną, jei orų duomenys senesni nei 15 minučių.
 »»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
-»»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką. Vietovė seka telefono padėtį (numatyta) arba lieka pasirinktoje, kiekvienam valdikliui. Visi nustatymai viename lange, peržiūra visada matoma.
+»»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką. Vietovė seka telefono padėtį (numatyta) arba lieka pasirinktoje, kiekvienam valdikliui. Visi nustatymai viename lange, peržiūra visada matoma. Užsienyje, su internetu, valdiklis vietovės pavadinimą randa internete.
 »»@check Leidimai|„Leisti visada“, kad valdikliai sektų jūsų padėtį uždarius programą.
 »»@log Žurnalas|Po atnaujinimo jau peržiūrėtos klaidos nebeskaičiuojamos. Išsaugo pastarąsias 14 dienų; išbando naują „MeteoAlarm“ paslaugą. „Ištrinti išanalizuotas klaidas“ visam laikui pašalina jau peržiūrėtas klaidas. Kiekvienos atsisiuntimo dalies trukmė.
 »»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių. Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
@@ -21,11 +24,13 @@ Dabartinė versija: v.2.303 · 24.12.2026
 @help PAGALBA
 - Po vieną skyrių, su paieška; rasta rodoma ekrano viduryje.
 @map ORŲ ŽEMĖLAPIS
+- Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę.
 - Sklypų, paieškos ir žemės drebėjimo žemėlapiai: GPS taškas, ⌖ ir sluoksniai ≡; ▶ sklypų žemėlapyje.
 - Mėlynas taškas – tavo telefonas; mygtukas ⌖ centruoja žemėlapį ties tavimi.
 - Sniegas vietoj Lietaus, kai sninga; spalvų juosta rodo intervalą žemėlapyje.
 - Sluoksnių stulpelis, legenda ir ▶ kaip žemėlapyje Laukai; ▶ rodo valandas aplink paspaudimo momentą.
 @city VIETOVĖS
+- Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini.
 - Ilgas paspaudimas: pažymėk, perkelk perkėlimo ženklu, Žymė (Namai, Ūkis ar savo pavadinimas) ir Ištrinti.
 @bell PRANEŠIMAI
 - Rytinė santrauka (6–10): maks./min., geriausios valandos lauke, biometeo.

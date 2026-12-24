@@ -2246,3 +2246,42 @@ Transparency	Trasparenza
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Nelle impostazioni del widget: Segui la mia posizione (predefinito) o Resta sulla località scelta. Seguendo, il widget prende a ogni aggiornamento la località dell'ultima posizione del telefono, come la chiama la bussola; con l'app chiusa serve Autorizzazioni › Consenti sempre.
 Settings in one window	Impostazioni in una sola finestra
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Ogni impostazione si apre sul posto e il resto scende; ▲ la chiude, oppure si chiude da sola 7 secondi dopo una scelta. L'anteprima resta in vista.
+You are in 	Sei a 
+You are near 	Sei vicino a 
+The blue dot comes from the GPS	Il punto blu viene dal GPS
+The nearest locality	La località più vicina
+Straight line, not a route.	Linea retta, non un percorso.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Sulla mappa di ricerca, EU / US cambia continente; sotto scegli il paese (IT) o lo stato (TX). La mappa va alla capitale. Scrivi il nome nella lingua dell'app o in quella locale; per 5 secondi vedi come si scrive lì.
+Map without internet	Mappa senza internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Quando aggiungi una località di un altro paese, l'app chiede se può scaricare le sue strade, la mappa della regione e le località del paese. Senza internet vedi la tua posizione sulla mappa disegnata e la direzione verso la località più vicina, in linea retta. Si cancellano insieme alla località.
+Towns that stay	Località che restano
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	La prima località è sempre quella in cui sei. Quelle che hai aggiunto e quelle in cui hai passato in tutto 24 ore restano nella lista; solo tu le elimini.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Località e terremoti: una mappa semplice e chiara (Esri), con i nomi scritti grandi; particelle e mappa meteo: OpenStreetMap. I nomi grandi: la Romania e i paesi le cui località sono nel telefono. Spostala con un dito, ingrandisci con due.
+Abroad, with internet, the widget finds the name of the town online.	All'estero, con internet, il widget trova online il nome della località.
+Europe	Europa
+Choose the country	Scegli il paese
+The local name: 	Il nome locale: 
+Map of the region %s	Mappa della regione %s
+Map of the area around it	Mappa dei dintorni
+Localities of %s, down to the communes	Località: %s, fino al comune
+Streets of %s	Strade di %s
+Download the map for %s?	Scaricare la mappa per %s?
+You see where you are without internet too. It keeps on the phone:	Vedi dove sei anche senza internet. Nel telefono si salvano:
+No internet: it downloads by itself when the app starts with internet.	Niente internet: si scarica da sola quando l'app si apre con internet.
+The 5-day forecast	Previsioni a 5 giorni
+All kept. The map works without internet too.	Tutto salvato. La mappa funziona anche senza internet.
+What did not come is taken up by itself at the next start with internet.	Quello che non è arrivato si riprende da solo alla prossima apertura con internet.
+kept	salvato
+did not come	non arrivato
+downloading…	si scarica…
+waiting	in attesa
+Only the localities	Solo le località
+Drawn map: 	Mappa disegnata: 
+No internet	Niente internet
+Province	Provincia
+Canton	Cantone
+District	Distretto
+Voivodeship	Voivodato
+Community	Comunità
+Municipality	Municipalità
+Region	Regione
