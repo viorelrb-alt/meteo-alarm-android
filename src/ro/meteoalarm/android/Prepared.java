@@ -30,6 +30,8 @@ final class Prepared {
 	private static Map<String, String[]> ix;
 	private static long ixAt;
 	private static Map<String, String> drive;
+	/** v2.327: how far the file now downloaded is (0..1), for the percentage of NAVIGARE; -1 when none. */
+	static volatile float pct = -1;
 
 	private Prepared() {
 	}
@@ -166,6 +168,7 @@ final class Prepared {
 					o.write(b, 0, n);
 					md.update(b, 0, n);
 					got += n;
+					pct = size > 0 ? Math.min(0.99f, (float) got / size) : Math.min(0.9f, got / 20e6f);
 					if (j != null) {
 						j.bytes[part] = got;
 						j.done[part] = size > 0 ? Math.min(0.99f, (float) got / size) : Math.min(0.9f, got / 20e6f);

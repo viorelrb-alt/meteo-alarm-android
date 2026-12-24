@@ -50,13 +50,29 @@ final class NavPanel extends View {
 	private int pick;
 	/** The zoom the user chose (1 = the way and the phone fit the map). */
 	private float zoom = 1;
+	/** v2.327: 0 the way and the phone fit the map, 1 the map follows the phone close up, 2 the user moved it. */
+	private int mode;
+	private float fixedMpp = 0.9f, freeMpp = 3;
+	private double freeLa, freeLo;
+	private float downX, downY, lastX, lastY;
+	private boolean dragging;
+	private String street = "";
+	private String note = "";
+	private long noteUntil;
+	private NavGuide curG;
+	private CompassPanel.Town curTo;
+	private NavRoute.Route curRoute;
+	private final RectF sheet = new RectF(), bHome = new RectF();
+	private final List<RectF> used = new ArrayList<RectF>();
 	private NavGuide shown;
 	private NavRoute.Route shownFor;
 	private LocationManager lm;
 	private double asked = Double.NaN, askedLo = Double.NaN;
 	private final Runnable again = new Runnable() {
 		public void run() {
-			if (open) invalidate();
+			if (!open) return;
+			if (!Double.isNaN(lat)) street = Nav.streetAt(lat, lon);
+			invalidate();
 		}
 	};
 	// Where the parts are, for the taps.
@@ -116,6 +132,25 @@ final class NavPanel extends View {
 		townOnly = true;
 		banner = true;
 		zoom = 1;
+		mode = NavService.running() ? 1 : 0;
+		street = "";
+		NavFetch.listener = new Runnable() {
+			public void run() {
+				post(new Runnable() {
+					public void run() {
+						if (!open) return;
+						if (Nav.working) {
+							postDelayed(this, 600);
+							return;
+						}
+						asked = Double.NaN;
+						askedLo = Double.NaN;
+						refresh(false);
+						invalidate();
+					}
+				});
+			}
+		};
 		pick = Nav.guiding.length() > 0 ? Nav.picked : 0;
 		open = true;
 		Context ctx = getContext();
@@ -139,6 +174,7 @@ final class NavPanel extends View {
 	void hide() {
 		if (!open) return;
 		open = false;
+		NavFetch.listener = null;
 		try {
 			if (lm != null) lm.removeUpdates(fix);
 		} catch (RuntimeException e) {
@@ -154,6 +190,7 @@ final class NavPanel extends View {
 		acc = l.hasAccuracy() ? l.getAccuracy() : Float.NaN;
 		townOnly = false;
 		refresh(false);
+		street = Nav.streetAt(lat, lon);
 		NavGuide g = guide();
 		if (g != null && !NavService.running()) g.update(lat, lon, l.hasBearing() && l.hasSpeed() && l.getSpeed() > 0.7f ? l.getBearing() : -1, l.hasSpeed() ? l.getSpeed() : 0, System.currentTimeMillis());
 		invalidate();
@@ -174,12 +211,30 @@ final class NavPanel extends View {
 					post(again);
 				}
 			});
-			if (!townOnly && (first || !NavFetch.has(getContext(), lat, lon, 4))) {
-				List<double[]> t = new ArrayList<double[]>();
-				for (CompassPanel.Town x : near.towns) if (!Double.isNaN(x.lat)) t.add(new double[] { x.lat, x.lon });
-				if (!NavFetch.busy()) NavFetch.ensure(getContext(), lat, lon, t);
-			}
+			if (!townOnly) autoGet(false);
 		}
+	}
+
+	/**
+	 * The map of our own (county / region, from GitHub or Drive) first; the roads of OpenStreetMap only where we
+	 * have none. FORCE: the user pressed the button, so everything is asked again.
+	 */
+	private void autoGet(final boolean force) {
+		final Context ctx = getContext();
+		if (Double.isNaN(lat) || NavFetch.hasPrepared(ctx, lat, lon)) return;
+		NavFetch.warm(ctx, cities, lat, lon, force, new Runnable() {
+			public void run() {
+				post(new Runnable() {
+					public void run() {
+						if (!open || Double.isNaN(lat) || NavFetch.busy()) return;
+						if (!force && NavFetch.has(getContext(), lat, lon, 4)) return;
+						List<double[]> t = new ArrayList<double[]>();
+						for (CompassPanel.Town x : near.towns) if (!Double.isNaN(x.lat)) t.add(new double[] { x.lat, x.lon });
+						NavFetch.ensure(getContext(), lat, lon, t);
+					}
+				});
+			}
+		});
 	}
 
 	/** The follower of the way shown: the one the screen-off guidance uses, else one made here. */
@@ -288,6 +343,9 @@ final class NavPanel extends View {
 		CompassPanel.Town to = pick < near.towns.size() ? near.towns.get(pick) : null;
 		NavRoute.Route route = pick < 3 ? Nav.routes[pick] : null;
 		NavGuide g = guide();
+		curG = g;
+		curTo = to;
+		curRoute = route;
 		String[] em = Emergency.of(country);
 		// What the lower part needs.
 		String warn = !has ? Tr.t("The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.",
@@ -312,11 +370,11 @@ final class NavPanel extends View {
 			bl = wrap(warn, fs, false, colW - 190 * u);
 			bannerH = (36 + bl.size() * 42) * u + 20 * u;
 		}
-		float gpsH = 112 * u, tabsH = 96 * u, insH = 128 * u, statH = 50 * u, btnH = 98 * u, gap = 16 * u;
+		float gpsH = 112 * u, tabsH = 96 * u, insH = 0, statH = 50 * u, btnH = 98 * u, gap = 16 * u;
 		boolean routeOk = route != null && g != null;
 		boolean guideBtn = routeOk;
 		boolean getBtn = !routeOk && !NavFetch.busy() && NetJob.online(getContext());
-		float lowH = gpsH + gap + tabsH + gap + insH + gap + statH + gap + btnH + (guideBtn || getBtn ? gap + btnH : 0);
+		float lowH = gpsH + gap + tabsH + gap + statH + gap + btnH + (guideBtn || getBtn ? gap + btnH : 0);
 		float y = top;
 		if (land) {
 			float need = lowH + (banner ? bannerH + gap : 0);
@@ -331,7 +389,7 @@ final class NavPanel extends View {
 			if (lowTop < y + 360 * u) {
 				f = Math.max(0.6f, (bot - y - 360 * u) / lowH);
 				gpsH *= f; tabsH *= f; insH *= f; statH *= f; btnH *= f; gap *= f;
-				lowH = gpsH + gap + tabsH + gap + insH + gap + statH + gap + btnH + (guideBtn || getBtn ? gap + btnH : 0);
+				lowH = gpsH + gap + tabsH + gap + statH + gap + btnH + (guideBtn || getBtn ? gap + btnH : 0);
 				lowTop = bot - lowH;
 			}
 			map.set(m, y, W - m, lowTop - gap);
@@ -387,28 +445,7 @@ final class NavPanel extends View {
 			text(c, d, tx, tab[i].top + tabsH * 0.7f, fit(d, 27 * u * f, false, mw), dim, false, Paint.Align.LEFT);
 		}
 		yy += tabsH + gap;
-		// The next turn
-		float ir = insH * 0.4f;
-		fill(Glass.card(dark));
-		c.drawCircle(x + ir + 6 * u, yy + insH / 2, ir, p);
-		int turn = g != null && g.next != null ? g.next.turn : NavRoute.Step.START;
-		arrow(c, x + ir + 6 * u, yy + insH / 2, ir * 0.62f, routeOk ? (g.arrived || (g.next != null && g.next.turn == NavRoute.Step.ARRIVE) ? NavRoute.Step.ARRIVE : turn) : 99, ink, red);
-		float lx = x + 2 * ir + 34 * u;
-		String l1, l2;
-		if (routeOk) {
-			l1 = g.offRoute ? Tr.t("You are off the way", "Ești în afara traseului") : g.reversed ? Tr.t("You are going the wrong way", "Mergi în direcția greșită") : g.line(imperial);
-			String ow = g.onWay();
-			l2 = (ow.length() > 0 ? ow + " · " : "") + Tr.t("toward ", "spre ") + (to == null ? "" : to.name);
-		} else if (to != null) {
-			l1 = Tr.t("No way on roads yet", "Încă fără traseu pe drumuri");
-			l2 = Tr.t("Straight line: ", "Linie dreaptă: ") + CompassPanel.dir8(to.bearing) + " " + Math.round(to.bearing) + "° · " + dist(to.km * 1000);
-		} else {
-			l1 = Tr.t("No town near", "Nicio localitate aproape");
-			l2 = "";
-		}
-		text(c, l1, lx, yy + insH * 0.36f, fit(l1, 40 * u * f, true, x + w - lx), g != null && (g.offRoute || g.reversed) ? red : ink, true, Paint.Align.LEFT);
-		text(c, l2, lx, yy + insH * 0.7f, fit(l2, 29 * u * f, false, x + w - lx), dim, false, Paint.Align.LEFT);
-		yy += insH + gap;
+		// (the next turn is in the glass sheet over the map)
 		// The numbers
 		fill(Glass.edge(dark));
 		c.drawRect(x, yy - gap / 2, x + w, yy - gap / 2 + Math.max(1, dp), p);
@@ -464,7 +501,7 @@ final class NavPanel extends View {
 	}
 
 	private float lowTopOf(float bot, float gpsH, float tabsH, float insH, float statH, float btnH, float gap, boolean second) {
-		return bot - (gpsH + gap + tabsH + gap + insH + gap + statH + gap + btnH + (second ? gap + btnH : 0));
+		return bot - (gpsH + gap + tabsH + gap + statH + gap + btnH + (second ? gap + btnH : 0));
 	}
 
 	private List<String> wrapFor(String s, float size, float maxW) {
@@ -536,6 +573,20 @@ final class NavPanel extends View {
 
 	/** Centres the map: the phone, the town and the way fit, times the user's zoom. */
 	private void fitMap(NavRoute.Route r, CompassPanel.Town to) {
+		if (mode == 1 && !Double.isNaN(lat)) {
+			mLa = lat;
+			mLo = lon;
+			mCos = Math.cos(Math.toRadians(mLa));
+			mpp = fixedMpp;
+			return;
+		}
+		if (mode == 2) {
+			mLa = freeLa;
+			mLo = freeLo;
+			mCos = Math.cos(Math.toRadians(mLa));
+			mpp = freeMpp;
+			return;
+		}
 		double a = lat, b = lon, c = lat, d = lon;
 		if (r != null) for (int i = 0; i < r.lat.length; i++) {
 			a = Math.min(a, r.lat[i]);
@@ -598,6 +649,8 @@ final class NavPanel extends View {
 			}
 			if (n4 > 0) c.drawLines(buf, 0, n4, p);
 		}
+		used.clear();
+		if (mpp < 2.6) streetNames(c, ws, s, n, w, e, u, ink);
 		// The way: blue with a light edge; a dashed line from the phone to where it starts.
 		if (r != null) {
 			Path path = new Path();
@@ -619,21 +672,29 @@ final class NavPanel extends View {
 			c.drawLine(px(lon), py(lat), px(to.lon), py(to.lat), p);
 			p.setPathEffect(null);
 		}
-		// The towns.
-		for (int i = 0; i < near.towns.size(); i++) {
+		// The towns (the chosen one first, a name that would cover another is left out).
+		for (int pass = 0; pass < 2; pass++) for (int i = 0; i < near.towns.size(); i++) {
+			boolean sel = i == pick;
+			if (sel != (pass == 0)) continue;
 			CompassPanel.Town t = near.towns.get(i);
 			if (Double.isNaN(t.lat)) continue;
 			float x = px(t.lon), y = py(t.lat);
-			boolean sel = i == pick;
 			if (x < map.left - 40 * u || x > map.right + 40 * u || y < map.top - 40 * u || y > map.bottom + 40 * u) {
-				// off the map: a mark on the edge, toward the town
+				// off the map: a mark on the edge, toward the town (not under the buttons or the sheet)
 				float cx = Math.max(map.left + 36 * u, Math.min(map.right - 36 * u, x)), cy = Math.max(map.top + 36 * u, Math.min(map.bottom - 36 * u, y));
+				if (!bIn.isEmpty() && cx > bIn.left - 40 * u && cy > bIn.top - 50 * u) cx = bIn.left - 50 * u;
+				if (!sheet.isEmpty() && cy < sheet.bottom + 40 * u) cy = sheet.bottom + 40 * u;
 				CompassPanel.houseMark(c, p, cx, cy, 20 * u, CompassPanel.TOWN_COL[i], dark ? 0xFF0A1020 : 0xFFFFFFFF);
 				continue;
 			}
 			CompassPanel.houseMark(c, p, x, y, (sel ? 26 : 20) * u, CompassPanel.TOWN_COL[i], dark ? 0xFF0A1020 : 0xFFFFFFFF);
 			float ts = 32 * u;
-			// the name with a halo
+			float tw = width(t.name, ts, true);
+			RectF lb = new RectF(x - tw / 2, y - 36 * u - ts * 0.6f, x + tw / 2, y - 36 * u + ts * 0.6f);
+			boolean hit = false;
+			for (RectF o : used) hit |= RectF.intersects(o, lb);
+			if (hit && !sel) continue;
+			used.add(lb);
 			halo(c, t.name, x, y - 36 * u, ts, ink, dark ? 0xFF0A1020 : 0xFFFFFFFF, 7 * u);
 		}
 		// The phone: a blue dot, with the direction it is held.
@@ -653,6 +714,49 @@ final class NavPanel extends View {
 		c.drawCircle(ux, uy, 22 * u, p);
 		fill(0xFF3B82F6);
 		c.drawCircle(ux, uy, 15 * u, p);
+	}
+
+	/** The names of the streets along them, the big ones first; a name that would cover another is left out. */
+	private void streetNames(Canvas c, List<NavRoute.Way> ws, double s, double n, double w, double e, float u, int ink) {
+		float ts = 25 * u, th = ts * 1.2f;
+		int edge = dark ? 0xFF0A1020 : 0xFFEEF1F5;
+		int drawn = 0;
+		for (int cls = 6; cls >= 0 && drawn < 45; cls--) for (int i = 0; i < ws.size() && drawn < 45; i++) {
+			NavRoute.Way y = ws.get(i);
+			if (y.cls != cls || y.name == null || y.name.length() == 0) continue;
+			if (wayBox[4 * i + 2] < s || wayBox[4 * i] > n || wayBox[4 * i + 3] < w || wayBox[4 * i + 1] > e) continue;
+			float tw = width(y.name, ts, false);
+			int bj = -1;
+			float bl = 0;
+			for (int j = 0; j + 1 < y.lat.length; j++) {
+				float ax = px(y.lon[j]), ay = py(y.lat[j]), bx = px(y.lon[j + 1]), by = py(y.lat[j + 1]);
+				if (Math.max(ax, bx) < map.left || Math.min(ax, bx) > map.right || Math.max(ay, by) < map.top || Math.min(ay, by) > map.bottom) continue;
+				float L = (float) Math.hypot(bx - ax, by - ay);
+				if (L > bl) {
+					bl = L;
+					bj = j;
+				}
+			}
+			if (bj < 0 || bl < tw * 0.9f) continue;
+			float ax = px(y.lon[bj]), ay = py(y.lat[bj]), bx = px(y.lon[bj + 1]), by = py(y.lat[bj + 1]);
+			float mx = (ax + bx) / 2, my = (ay + by) / 2;
+			if (mx < map.left + tw / 2 || mx > map.right - tw / 2 || my < map.top + th || my > map.bottom - th) continue;
+			float ang = (float) Math.toDegrees(Math.atan2(by - ay, bx - ax));
+			if (ang > 90) ang -= 180;
+			if (ang < -90) ang += 180;
+			double ca = Math.abs(Math.cos(Math.toRadians(ang))), sa = Math.abs(Math.sin(Math.toRadians(ang)));
+			float hw = (float) (tw / 2 * ca + th / 2 * sa), hh = (float) (tw / 2 * sa + th / 2 * ca);
+			RectF lb = new RectF(mx - hw, my - hh, mx + hw, my + hh);
+			boolean hit = false;
+			for (RectF o : used) hit |= RectF.intersects(o, lb);
+			if (hit) continue;
+			used.add(lb);
+			drawn++;
+			c.save();
+			c.rotate(ang, mx, my);
+			halo(c, y.name, mx, my, ts, ink, edge, 6 * u);
+			c.restore();
+		}
 	}
 
 	/** Without roads: the compass with a mark toward each town, in the map's place. */
@@ -693,34 +797,63 @@ final class NavPanel extends View {
 		text(c, s, cx, cy, R * 0.2f, ink, true, Paint.Align.CENTER);
 	}
 
-	/** The mini compass, the status pill, the close and zoom buttons over the map. */
+	/** The glass sheet with the next turn, the status pill, the mini compass, the close, zoom and "back to me" buttons over the map. */
 	private void overlays(Canvas c, float u, int ink, int dim, int red, boolean has) {
 		float r = 44 * u;
+		int bg = Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.92f);
 		// close
 		bClose.set(map.right - 2 * r - 14 * u, map.top + 14 * u, map.right - 14 * u, map.top + 14 * u + 2 * r);
 		Glass.drawClose(c, p, bClose.centerX(), bClose.centerY(), r, dark);
-		// the status
-		String st = null;
-		if (NavFetch.busy()) st = Tr.t("Downloading roads ", "Descărcare drumuri ") + Math.max(0, NavFetch.percent()) + "%";
-		else if (!NetJob.online(getContext())) st = has ? Tr.t("no internet · map saved", "fără internet · hartă salvată") : Tr.t("no internet · no roads saved", "fără internet · fără drumuri salvate");
-		else if (!has && NavFetch.error().length() > 0) st = Tr.t("the roads did not come", "drumurile nu au venit");
-		if (st != null) {
-			float ts = 27 * u, tw = width(st, ts, true) + 40 * u;
-			RectF pill = new RectF(bClose.left - 14 * u - tw, map.top + 14 * u + r - 25 * u, bClose.left - 14 * u, map.top + 14 * u + r + 25 * u);
-			fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.92f));
-			c.drawRoundRect(pill, 25 * u, 25 * u, p);
-			stroke(Glass.edge(dark), 2 * u);
-			c.drawRoundRect(pill, 25 * u, 25 * u, p);
-			text(c, st, pill.centerX(), pill.centerY(), ts, ink, true, Paint.Align.CENTER);
-		}
-		// the mini compass: the phone's direction
+		// the glass sheet: the next turn, big (Viorel 24.12)
+		sheet.setEmpty();
 		if (has) {
-			float cx = map.left + 82 * u, cy = map.top + 82 * u, R = 60 * u;
+			float sh = Math.min(200 * u, map.height() * 0.3f);
+			sheet.set(map.left + 14 * u, map.top + 14 * u, bClose.left - 14 * u, map.top + 14 * u + sh);
+			float rad = 30 * u;
+			fill(Glass.alpha(dark ? 0xFF0F1830 : 0xFFFFFFFF, dark ? 0.80f : 0.84f));
+			c.drawRoundRect(sheet, rad, rad, p);
+			stroke(Glass.edge(dark), 2 * u);
+			c.drawRoundRect(sheet, rad, rad, p);
+			stroke(alpha(0xFFFFFFFF, dark ? 0.16f : 0.7f), 2 * u);
+			c.drawLine(sheet.left + rad, sheet.top + 3 * u, sheet.right - rad, sheet.top + 3 * u, p);
+			NavGuide g = curG;
+			boolean ok = curRoute != null && g != null;
+			float tile = sh - 28 * u;
+			RectF tr = new RectF(sheet.left + 14 * u, sheet.top + 14 * u, sheet.left + 14 * u + tile, sheet.top + 14 * u + tile);
+			fill(Glass.card(dark));
+			c.drawRoundRect(tr, 22 * u, 22 * u, p);
+			int turn = g != null && g.next != null ? g.next.turn : NavRoute.Step.START;
+			arrow(c, tr.centerX(), tr.centerY(), tile * 0.36f, ok ? (g.arrived || (g.next != null && g.next.turn == NavRoute.Step.ARRIVE) ? NavRoute.Step.ARRIVE : turn) : 99, ink, red);
+			float tx = tr.right + 22 * u, mw = sheet.right - 20 * u - tx;
+			String l1, l2, l3;
+			boolean bad = false;
+			if (ok) {
+				l1 = g.arrived ? "" : dist(g.next != null && g.next.turn != NavRoute.Step.ARRIVE ? g.toNext : g.next != null ? g.toNext : g.remaining);
+				bad = g.offRoute || g.reversed;
+				l2 = g.arrived ? Tr.t("You have arrived", "Ai ajuns") : g.offRoute ? Tr.t("You are off the way", "Ești în afara traseului") : g.reversed ? Tr.t("You are going the wrong way", "Mergi în direcția greșită")
+						: g.next == null ? Tr.t("Go on", "Mergi înainte") : g.next.turn == NavRoute.Step.ARRIVE ? Tr.t("you arrive", "ajungi") : NavGuide.turnWord(g.next.turn);
+			} else if (curTo != null) {
+				l1 = "≈ " + dist(curTo.km * 1000);
+				l2 = Tr.t("Straight line", "Linie dreaptă") + " · " + CompassPanel.dir8(curTo.bearing) + " " + Math.round(curTo.bearing) + "°";
+			} else {
+				l1 = "";
+				l2 = Tr.t("No town near", "Nicio localitate aproape");
+			}
+			String sn = street.length() > 0 ? street : ok ? g.onWay() : "";
+			l3 = (sn.length() > 0 ? Tr.t("on ", "pe ") + sn + " · " : "") + (curTo == null ? "" : Tr.t("toward ", "spre ") + curTo.name);
+			if (l1.length() > 0) text(c, l1, tx, sheet.top + sh * 0.30f, fit(l1, 66 * u, true, mw), ink, true, Paint.Align.LEFT);
+			text(c, l2, tx, sheet.top + sh * (l1.length() > 0 ? 0.60f : 0.42f), fit(l2, 36 * u, true, mw), bad ? red : ink, true, Paint.Align.LEFT);
+			text(c, l3, tx, sheet.top + sh * (l1.length() > 0 ? 0.85f : 0.74f), fit(l3, 27 * u, false, mw), dim, false, Paint.Align.LEFT);
+		}
+		// the mini compass: the phone's direction (bottom left)
+		float left = map.left + 14 * u;
+		if (has) {
+			float R = 52 * u, cx = left + R, cy = map.bottom - 14 * u - R;
 			fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.88f));
 			c.drawCircle(cx, cy, R, p);
 			stroke(Glass.edge(dark), 2 * u);
 			c.drawCircle(cx, cy, R, p);
-			text(c, Tr.dirs8()[0], cx, cy - R * 0.62f, 22 * u, red, true, Paint.Align.CENTER);
+			text(c, Tr.dirs8()[0], cx, cy - R * 0.62f, 20 * u, red, true, Paint.Align.CENTER);
 			if (!Float.isNaN(heading)) {
 				double a = Math.toRadians(heading);
 				Path ar = new Path();
@@ -732,12 +865,53 @@ final class NavPanel extends View {
 				fill(0xFF4F9BE0);
 				c.drawPath(ar, p);
 			}
+			left = cx + R + 14 * u;
+			// "back to me": the map was moved or zoomed out by the user
+			bHome.setEmpty();
+			if (mode == 2) {
+				float hr = 40 * u, hx = left + hr, hy = cy;
+				bHome.set(hx - hr, hy - hr, hx + hr, hy + hr);
+				fill(bg);
+				c.drawCircle(hx, hy, hr, p);
+				stroke(0xFF4F9BE0, 2 * u);
+				c.drawCircle(hx, hy, hr, p);
+				stroke(0xFF4F9BE0, 4 * u);
+				c.drawCircle(hx, hy, 12 * u, p);
+				c.drawLine(hx - 26 * u, hy, hx - 17 * u, hy, p);
+				c.drawLine(hx + 17 * u, hy, hx + 26 * u, hy, p);
+				c.drawLine(hx, hy - 26 * u, hx, hy - 17 * u, p);
+				c.drawLine(hx, hy + 17 * u, hx, hy + 26 * u, p);
+				left = hx + hr + 14 * u;
+			}
+		} else bHome.setEmpty();
+		// the status, at the bottom, beside the compass
+		String st = null;
+		if (NavFetch.busy()) {
+			int pc = NavFetch.percent();
+			st = Tr.t("Downloading roads ", "Descărcare drumuri ") + (pc > 0 ? pc + "%" : "…");
+		} else if (Nav.working) st = Tr.t("Working out the way…", "Se calculează traseul…");
+		else if (note.length() > 0 && System.currentTimeMillis() < noteUntil) st = note;
+		else if (!NetJob.online(getContext())) st = has ? Tr.t("no internet · map saved", "fără internet · hartă salvată") : Tr.t("no internet · no roads saved", "fără internet · fără drumuri salvate");
+		else if (!has && NavFetch.error().length() > 0) st = Tr.t("the roads did not come", "drumurile nu au venit");
+		if (st != null) {
+			float ts = 27 * u, zr0 = 40 * u;
+			float maxW = map.right - 14 * u - 2 * zr0 - 14 * u - left;
+			float tw = Math.min(maxW, width(st, ts, true) + 40 * u);
+			float cyp = map.bottom - 14 * u - 25 * u;
+			RectF pill = new RectF(left, cyp - 25 * u, left + tw, cyp + 25 * u);
+			fill(bg);
+			c.drawRoundRect(pill, 25 * u, 25 * u, p);
+			stroke(Glass.edge(dark), 2 * u);
+			c.drawRoundRect(pill, 25 * u, 25 * u, p);
+			text(c, st, pill.centerX(), pill.centerY(), fit(st, ts, true, tw - 30 * u), ink, true, Paint.Align.CENTER);
+		}
+		if (has) {
 			// zoom
 			float zr = 40 * u;
 			bIn.set(map.right - 2 * zr - 14 * u, map.bottom - 4 * zr - 28 * u, map.right - 14 * u, map.bottom - 2 * zr - 28 * u);
 			bOut.set(map.right - 2 * zr - 14 * u, map.bottom - 2 * zr - 14 * u, map.right - 14 * u, map.bottom - 14 * u);
 			for (RectF z : new RectF[] { bIn, bOut }) {
-				fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.92f));
+				fill(bg);
 				c.drawCircle(z.centerX(), z.centerY(), zr, p);
 				stroke(Glass.edge(dark), 2 * u);
 				c.drawCircle(z.centerX(), z.centerY(), zr, p);
@@ -798,8 +972,39 @@ final class NavPanel extends View {
 	@Override
 	public boolean onTouchEvent(MotionEvent e) {
 		if (!open) return false;
-		if (e.getAction() != MotionEvent.ACTION_UP) return true;
+		int act = e.getAction();
 		float x = e.getX(), y = e.getY();
+		if (act == MotionEvent.ACTION_DOWN) {
+			downX = lastX = x;
+			downY = lastY = y;
+			dragging = false;
+			return true;
+		}
+		if (act == MotionEvent.ACTION_MOVE) {
+			boolean onBtn = bClose.contains(downX, downY) || bIn.contains(downX, downY) || bOut.contains(downX, downY) || bHome.contains(downX, downY);
+			if (!dragging && map.contains(downX, downY) && !onBtn && !Nav.ways.isEmpty() && Math.hypot(x - downX, y - downY) > 14 * dp) {
+				dragging = true;
+				if (mode != 2) {
+					freeLa = mLa;
+					freeLo = mLo;
+					freeMpp = (float) mpp;
+					mode = 2;
+				}
+			}
+			if (dragging) {
+				freeLo -= (x - lastX) * freeMpp / (111320 * Math.max(0.05, Math.cos(Math.toRadians(freeLa))));
+				freeLa += (y - lastY) * freeMpp / 110540;
+				lastX = x;
+				lastY = y;
+				invalidate();
+			}
+			return true;
+		}
+		if (act != MotionEvent.ACTION_UP) return true;
+		if (dragging) {
+			dragging = false;
+			return true;
+		}
 		Context ctx = getContext();
 		if (bClose.contains(x, y)) hide();
 		else if (banner && bBanner.contains(x, y)) {
@@ -823,6 +1028,9 @@ final class NavPanel extends View {
 			} else if (pick < 3 && Nav.routes[pick] != null) {
 				Nav.follow(pick);
 				NavService.begin(ctx.getApplicationContext());
+				// the guidance starts: the map comes close on the phone, to see the street
+				mode = 1;
+				fixedMpp = 0.9f;
 				if (!Locator.background(ctx)) android.widget.Toast.makeText(ctx, Tr.t("For the guidance with the screen off, allow the location all the time (Settings › Permissions).",
 						"Pentru ghidarea cu ecranul stins permite locația tot timpul (Setări › Permisiuni)."), android.widget.Toast.LENGTH_LONG).show();
 			}
@@ -831,20 +1039,53 @@ final class NavPanel extends View {
 		} else if (bGet.contains(x, y)) {
 			List<double[]> t = new ArrayList<double[]>();
 			for (CompassPanel.Town q : near.towns) if (!Double.isNaN(q.lat)) t.add(new double[] { q.lat, q.lon });
-			if (!Double.isNaN(lat)) NavFetch.ensure(ctx, lat, lon, t);
 			Log.i(ctx, "NAVIGARE", "descărcare drumuri cerută de utilizator");
+			// v2.327: the ways are worked out again at once, then our map and the roads are asked again
+			note = Tr.t("Looking for the roads…", "Caut drumurile…");
+			noteUntil = System.currentTimeMillis() + 4000;
+			if (!Double.isNaN(lat)) {
+				asked = Double.NaN;
+				askedLo = Double.NaN;
+				refresh(false);
+				autoGet(true);
+				if (NavFetch.hasPrepared(ctx, lat, lon) == false && !NavFetch.busy()) NavFetch.ensure(ctx, lat, lon, t);
+			}
 			postDelayed(again, 800);
 			invalidate();
+		} else if (bHome.contains(x, y)) {
+			mode = 1;
+			Log.i(ctx, "NAVIGARE", "harta revine la poziția telefonului");
+			invalidate();
 		} else if (bIn.contains(x, y)) {
-			zoom = Math.min(16, zoom * 1.6f);
+			if (mode == 0) zoom = Math.min(16, zoom * 1.6f);
+			else {
+				if (mode == 1) {
+					freeLa = mLa;
+					freeLo = mLo;
+					freeMpp = fixedMpp;
+					mode = 2;
+				}
+				freeMpp = Math.max(0.15f, freeMpp / 1.6f);
+			}
 			invalidate();
 		} else if (bOut.contains(x, y)) {
-			zoom = Math.max(0.5f, zoom / 1.6f);
-			if (zoom < 1.1f) zoom = 1;
+			if (mode == 0) {
+				zoom = Math.max(0.5f, zoom / 1.6f);
+				if (zoom < 1.1f) zoom = 1;
+			} else {
+				if (mode == 1) {
+					freeLa = mLa;
+					freeLo = mLo;
+					freeMpp = fixedMpp;
+					mode = 2;
+				}
+				freeMpp = Math.min(60, freeMpp * 1.6f);
+			}
 			invalidate();
 		} else for (int i = 0; i < 3; i++) if (tab[i].contains(x, y) && i < near.towns.size() && i != pick) {
 			pick = i;
 			zoom = 1;
+			if (mode == 2) mode = 0;
 			if (NavService.running() && Nav.routes[i] != null) Nav.follow(i);
 			Log.i(ctx, "NAVIGARE", "localitate aleasă: " + near.towns.get(i).name);
 			invalidate();

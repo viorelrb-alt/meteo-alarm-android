@@ -2368,3 +2368,6 @@ fire	пожарна
 police	полиция
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Картата не можа да се свали сега. Ще се свали сама, когато стигнеш в района на %s.
 The trip diary (country, internet, maps) stays 60 days.	Дневникът на пътуването (държава, интернет, карти) се пази 60 дни.
+Working out the way…	Изчислява се маршрутът…
+Looking for the roads…	Търся пътищата…
+Straight line	Права линия

@@ -90,7 +90,20 @@ final class Nav {
 				List<NavRoute.Way> w = new ArrayList<NavRoute.Way>();
 				NavRoute.Route[] r = new NavRoute.Route[3];
 				try {
-					w = NavFetch.load(app, la, lo, 3);
+					// v2.327: the maps we prepared first (the streets of the county / region), then the roads of OpenStreetMap
+					double s0 = la, n0 = la, w0 = lo, e0 = lo;
+					for (CompassPanel.Town t : to) if (!Double.isNaN(t.lat)) {
+						s0 = Math.min(s0, t.lat);
+						n0 = Math.max(n0, t.lat);
+						w0 = Math.min(w0, t.lon);
+						e0 = Math.max(e0, t.lon);
+					}
+					s0 = Math.max(la - 0.35, s0 - 0.02);
+					n0 = Math.min(la + 0.35, n0 + 0.02);
+					w0 = Math.max(lo - 0.5, w0 - 0.03);
+					e0 = Math.min(lo + 0.5, e0 + 0.03);
+					w = NavFetch.loadPrepared(app, la, lo, s0, w0, n0, e0);
+					if (w.isEmpty()) w = NavFetch.load(app, la, lo, 3);
 					if (!w.isEmpty()) {
 						NavRoute g = new NavRoute(w);
 						for (int i = 0; i < to.size() && i < 3; i++) {
@@ -117,6 +130,28 @@ final class Nav {
 				if (done != null) done.run();
 			}
 		}, "nav-route").start();
+	}
+
+	/** The name of the street the place is on (within 45 m), "" when none is known. */
+	static String streetAt(double la, double lo) {
+		List<NavRoute.Way> l = ways;
+		double cos = Math.cos(Math.toRadians(la)), best = 45;
+		String name = "";
+		for (int i = 0; i < l.size(); i++) {
+			NavRoute.Way y = l.get(i);
+			if (y.name == null || y.name.length() == 0) continue;
+			for (int j = 0; j + 1 < y.lat.length; j++) {
+				double ax = (y.lon[j] - lo) * 111320 * cos, ay = (y.lat[j] - la) * 110540, bx = (y.lon[j + 1] - lo) * 111320 * cos, by = (y.lat[j + 1] - la) * 110540;
+				if (Math.min(ax, bx) > best || Math.max(ax, bx) < -best || Math.min(ay, by) > best || Math.max(ay, by) < -best) continue;
+				double dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy, t = L == 0 ? 0 : Math.max(0, Math.min(1, -(ax * dx + ay * dy) / L));
+				double d = Math.hypot(ax + t * dx, ay + t * dy);
+				if (d < best) {
+					best = d;
+					name = y.name;
+				}
+			}
+		}
+		return name;
 	}
 
 	/** A new way from the place when the old one is lost (not more often than every 20 s). */

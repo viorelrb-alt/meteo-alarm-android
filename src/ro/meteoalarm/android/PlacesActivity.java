@@ -2039,7 +2039,7 @@ public final class PlacesActivity extends Activity {
 							org.json.JSONObject o = a.getJSONObject(k);
 							if (!isTown(o.optString("addresstype", o.optString("type", "")))) continue;
 							Cities.City c = fromOsm(o);
-							if (c == null || c.country.equals(from.country()) && !from.us()) continue;
+							if (c == null || c.country.equals(from.country()) && !from.us() || !zoneOk(c)) continue;
 							if (!contains(got, c)) got.add(c);
 						}
 					} catch (Exception e) {
@@ -2669,7 +2669,16 @@ public final class PlacesActivity extends Activity {
 		results.setVisibility(View.VISIBLE);
 	}
 
-	private void showResults(final List<Cities.City> l, String note, int max) {
+	/** v2.327 (Viorel 24.12): on EU only the places of continental Europe, on US only those of the USA. */
+	private boolean zoneOk(Cities.City c) {
+		boolean us = land != null ? land.us() : usHome();
+		if (us) return c.us();
+		return !c.us() && lands().get(c.country) != null;
+	}
+
+	private void showResults(List<Cities.City> all, String note, int max) {
+		final List<Cities.City> l = new ArrayList<Cities.City>();
+		for (Cities.City c : all) if (zoneOk(c)) l.add(c);
 		if (note != null) sayName(note);
 		offline();
 		results.removeAllViews();
@@ -2857,6 +2866,7 @@ public final class PlacesActivity extends Activity {
 		if (found == null) return;
 		Cities.City c = found;
 		hideKeys();
+		followCity(c);
 		if (has(c)) {
 			askMaps(c);
 			return;
@@ -2873,6 +2883,21 @@ public final class PlacesActivity extends Activity {
 			return;
 		}
 		added(c);
+	}
+
+	/** v2.327 (Viorel 24.12): a town of another country was chosen (Milan with RO selected): the circle goes to its country. */
+	private void followCity(Cities.City c) {
+		Lands.Land l = c.us() ? lands().get("us-" + Cities.stateCode(c.county)) : lands().get(c.country);
+		if (l == null || land == null || l.area.equals(land.area)) return;
+		land = l;
+		chosen = true;
+		div = null;
+		countyF = null;
+		prefs.edit().putString(l.us() ? "landUs" : "landEu", l.area).apply();
+		chipText();
+		ring();
+		fetchList(l);
+		Log.i(this, "LOC", "cercul țării a trecut la " + l.area + " (localitatea aleasă: " + c.name + ")");
 	}
 
 	private void added(Cities.City c) {

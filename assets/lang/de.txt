@@ -2368,3 +2368,6 @@ fire	Feuerwehr
 police	Polizei
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Die Karte konnte jetzt nicht geladen werden. Sie lädt sich selbst, wenn du im Gebiet %s ankommst.
 The trip diary (country, internet, maps) stays 60 days.	Das Reisetagebuch (Land, Internet, Karten) bleibt 60 Tage.
+Working out the way…	Route wird berechnet…
+Looking for the roads…	Suche die Straßen…
+Straight line	Luftlinie

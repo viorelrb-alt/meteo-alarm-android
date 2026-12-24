@@ -2368,3 +2368,6 @@ fire	tűzoltó
 police	rendőrség
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	A térképet most nem sikerült letölteni. Magától letöltődik, ha megérkezel %s környékére.
 The trip diary (country, internet, maps) stays 60 days.	Az útinapló (ország, internet, térképek) 60 napig megmarad.
+Working out the way…	Útvonal számítása…
+Looking for the roads…	Utak keresése…
+Straight line	Légvonal

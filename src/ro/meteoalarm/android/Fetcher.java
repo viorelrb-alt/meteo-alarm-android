@@ -267,6 +267,7 @@ final class Fetcher {
 			Log.i(ctx, "DATE", b.toString());
 		}
 		if (!c.us()) probeNewApi(ctx, c, r.warnFailed ? null : r.warn != null ? r.warn : read(ctx, "warn.xml"));
+		probeList(ctx, c);
 	}
 
 	/**
@@ -723,6 +724,81 @@ final class Fetcher {
 			}
 		}
 		return null;
+	}
+
+	private static final java.util.Map<String, Long> listProbed = new java.util.HashMap<String, Long>();
+
+	/**
+	 * v2.327 (Viorel 24.12, before the trip to Italy): the same TEST for the other towns of the list (Rome...), only in the
+	 * Log: one request per country (both systems), then a line for each town with its country, the answers, the levels it
+	 * found in each system and, when the new feed has no zone for the town, the zones it does name. Not more than once in 30 min per country.
+	 */
+	static void probeList(final Context ctx, final Cities.City main) {
+		final java.util.Map<String, List<Cities.City>> by = new java.util.LinkedHashMap<String, List<Cities.City>>();
+		for (String k : prefs(ctx).getString("screens", "").split("\n")) {
+			Cities.City c = Cities.City.fromKey(k);
+			if (c == null || c.us() || c.key().equals(main.key())) continue;
+			List<Cities.City> l = by.get(c.country);
+			if (l == null) by.put(c.country, l = new java.util.ArrayList<Cities.City>());
+			l.add(c);
+		}
+		if (by.isEmpty()) return;
+		Thread t = new Thread(new Runnable() {
+			public void run() {
+				for (java.util.Map.Entry<String, List<Cities.City>> e : by.entrySet()) {
+					String cc = e.getKey();
+					synchronized (listProbed) {
+						Long at = listProbed.get(cc);
+						if (at != null && System.currentTimeMillis() - at < 30 * 60000L) continue;
+						listProbed.put(cc, System.currentTimeMillis());
+					}
+					String slug = countries(ctx).slug(cc);
+					if (slug == null) continue;
+					long t0 = System.currentTimeMillis();
+					String body = null, legacy = null, head;
+					try {
+						java.net.HttpURLConnection h = (java.net.HttpURLConnection) new java.net.URL(ro.meteoalarm.android.core.WarnProbe.url(slug)).openConnection();
+						h.setConnectTimeout(15000);
+						h.setReadTimeout(30000);
+						h.setRequestProperty("User-Agent", "MeteoAlarmAndroid/1.92 github.com/viorelrb-alt/meteo-alarm-android");
+						int code = h.getResponseCode();
+						java.io.InputStream in = code / 100 == 2 ? h.getInputStream() : h.getErrorStream();
+						java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
+						if (in != null) {
+							byte[] buf = new byte[16384];
+							int n;
+							while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+							in.close();
+						}
+						h.disconnect();
+						if (code / 100 == 2) body = new String(out.toByteArray(), "UTF-8");
+						head = "HTTP " + code + " · " + (System.currentTimeMillis() - t0) + " ms · " + out.size() / 1024 + " KB";
+					} catch (Throwable x) {
+						head = "a eșuat: " + reason(x instanceof Exception ? (Exception) x : new Exception(x), false);
+					}
+					legacy = warningsFeed(ctx, cc, true);
+					long now = System.currentTimeMillis();
+					for (Cities.City c : e.getValue()) {
+						try {
+							String[] names = c.warnNames();
+							ro.meteoalarm.android.core.WarnProbe.Result nw = body == null ? null : ro.meteoalarm.android.core.WarnProbe.parse(body, names, now);
+							ro.meteoalarm.android.core.WarnProbe.Result old = legacy == null ? null : ro.meteoalarm.android.core.WarnProbe.legacy(legacy, names, now);
+							StringBuilder b = new StringBuilder("API nou MeteoAlarm (test, din listă) " + c.name + " (" + cc + ", nume căutate: " + java.util.Arrays.toString(names) + ") · " + head);
+							b.append(" · nou: ").append(nw == null ? "fără răspuns" : nw.text());
+							b.append(" · legacy: ").append(old == null ? "nu a răspuns" : old.text());
+							if (nw != null && old != null) b.append(" · ").append(nw.same(old) ? "SE POTRIVESC" : "DIFERĂ");
+							if (nw != null && nw.error.length() == 0 && nw.levels.isEmpty() && nw.alerts > 0)
+								b.append(" · zonele din feedul nou: ").append(ro.meteoalarm.android.core.WarnProbe.areas(body, 30));
+							Log.i(ctx, "TEST", b.toString());
+						} catch (Throwable x) {
+							Log.i(ctx, "TEST", "test din listă " + c.name + ": " + x);
+						}
+					}
+				}
+			}
+		});
+		t.setDaemon(true);
+		t.start();
 	}
 
 	/**

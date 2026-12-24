@@ -2368,3 +2368,6 @@ fire	brand
 police	politi
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Kortet kunne ikke hentes nu. Det hentes af sig selv, når du kommer til området %s.
 The trip diary (country, internet, maps) stays 60 days.	Rejsedagbogen (land, internet, kort) gemmes i 60 dage.
+Working out the way…	Beregner ruten…
+Looking for the roads…	Leder efter veje…
+Straight line	Lige linje

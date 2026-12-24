@@ -417,6 +417,7 @@ final class OffMaps {
 		}
 		copy(big, f);
 		setDry(ctx, f, false);
+		forgetLoaded();
 	}
 
 	private static void copy(File a, File b) throws IOException {
@@ -458,6 +459,7 @@ final class OffMaps {
 					j.done[REGION] = 0.01f;
 					Prepared.get(ctx, pid + ".map", f, j, REGION);
 					setDry(ctx, f, false);
+					forgetLoaded();
 				} catch (IOException x) {
 					if (!here(ctx, c)) throw x; // away from there: it downloads on arrival, from OpenStreetMap
 					got = false; // our map did not come: OpenStreetMap below
@@ -692,6 +694,16 @@ final class OffMaps {
 
 	private static synchronized void forgetLoaded() {
 		kept = null;
+	}
+
+	/** v2.327: a file came from outside save(): the list of the maps read is made again. */
+	static void forget() {
+		forgetLoaded();
+	}
+
+	/** v2.327: a kept map read (HEAD: only its name and box). */
+	static OffMap readMap(InputStream in, boolean head) throws IOException {
+		return read(in, head);
 	}
 
 	/** The kept maps that reach into the box S, W, N, E, the region's before the towns'; R runs when one more is read. */

@@ -2043,6 +2043,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		boolean log = o == null || distKm(o.getLatitude(), o.getLongitude(), l.getLatitude(), l.getLongitude()) > 0.1;
 		herePos = l;
 		wxMeState();
+		// v2.327: the streets of the county / region we prepared, taken in advance for NAVIGARE (once, with internet)
+		if (log && l.getAccuracy() < 500) NavFetch.warm(this, cities, l.getLatitude(), l.getLongitude(), false, null);
 		if (log) Log.i(this, "LOC", "punct GPS pe hartă (" + how + ", " + l.getProvider() + (l.hasAccuracy() ? ", precizie " + Math.round(l.getAccuracy()) + " m" : "") + "): "
 				+ String.format(java.util.Locale.US, "%.5f, %.5f", l.getLatitude(), l.getLongitude()));
 	}

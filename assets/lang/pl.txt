@@ -2368,3 +2368,6 @@ fire	straż pożarna
 police	policja
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Nie udało się teraz pobrać mapy. Pobierze się sama, gdy dotrzesz w okolice %s.
 The trip diary (country, internet, maps) stays 60 days.	Dziennik podróży (kraj, internet, mapy) jest przechowywany 60 dni.
+Working out the way…	Obliczanie trasy…
+Looking for the roads…	Szukam dróg…
+Straight line	Linia prosta
