@@ -1,10 +1,10 @@
-Současná verze: v.2.323 · 24.12.2026
+Současná verze: v.2.324 · 24.12.2026
 » Stručně, co přináší tato verze:
 »@map Navigace|Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
 »@city Obce|Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.323
-»» Stručně, co přinášejí verze 2.280 – 2.323:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.324
+»» Stručně, co přinášejí verze 2.280 – 2.324:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
 »»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy. Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci. Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
