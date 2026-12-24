@@ -2415,3 +2415,14 @@ No internet: only the towns and villages of %s are on the phone.	Sin internet: d
 Downloading the smaller localities of %s…	Descargando las localidades pequeñas de %s…
 The smaller localities did not come. Towns and villages are in the app.	Las localidades pequeñas no llegaron. Las ciudades y los pueblos están en la app.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Las ciudades y los pueblos de Europa y EE. UU. están en la app (Overture Maps, OpenStreetMap); al elegir un país solo se descargan sus localidades pequeñas. Si el nombre está mal, recibes sugerencias.
+Downloading	Descargando
+Maps of %s	Mapas de %s
+The download did not come	La descarga no llegó
+Waiting for the internet	Esperando internet
+What did not come is taken up by itself when the internet is back.	Lo que falta se reanuda solo cuando vuelve internet.
+kept without the waters	guardado sin las aguas
+waiting for the server	esperando al servidor
+Downloads	Descargas
+No internet: it downloads by itself when the internet is back.	Sin internet: se descarga solo cuando vuelva internet.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Abre la lista de localidades; cada una tiene su propia pantalla principal, en el orden de la lista (la primera: widgets y avisos). Lupa: el mapa con la búsqueda (primero tu país), Añadir; al tocar el nombre de la localidad se ve el pronóstico. Una pulsación larga sobre una localidad o el signo de mover de arriba abre la edición: marcas localidades, arrastras el signo de mover de una tarjeta arriba o abajo, Etiqueta (Casa, Granja o un nombre tuyo) y Borrar (nunca la última localidad).

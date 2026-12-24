@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Niente internet
 Downloading the smaller localities of %s…	Scarico le località più piccole di %s…
 The smaller localities did not come. Towns and villages are in the app.	Le località più piccole non sono arrivate. Città e paesi sono nell'app.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Città e paesi d'Europa e degli Stati Uniti sono nell'app (Overture Maps, OpenStreetMap); quando scegli un paese, si scaricano solo le sue località più piccole. Per un nome errato ricevi suggerimenti.
+Downloading	Download
+Maps of %s	Mappe di %s
+The download did not come	Il download non è arrivato
+Waiting for the internet	In attesa di internet
+What did not come is taken up by itself when the internet is back.	Ciò che manca riprende da solo quando torna internet.
+kept without the waters	salvata senza le acque
+waiting for the server	attendo il server
+Downloads	Download
+No internet: it downloads by itself when the internet is back.	Niente internet: si scarica da solo quando torna internet.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Un download mostra la percentuale, continua fuori dall'app con una notifica e riparte da solo quando torna internet.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Apre la lista delle località; ognuna ha la sua schermata principale, nell'ordine della lista (la prima: widget e notifiche). Lente: la mappa con la ricerca (prima il tuo paese), Aggiungi; toccando il nome della località vedi le previsioni. Una pressione lunga su una località o il segno di spostamento in alto apre la modifica: spunti le località, trascini il segno di spostamento di una scheda su o giù, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina (mai l'ultima località).

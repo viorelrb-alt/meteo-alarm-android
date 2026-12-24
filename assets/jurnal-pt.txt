@@ -1,12 +1,12 @@
-Versão atual: v.2.312 · 24.12.2026
+Versão atual: v.2.313 · 24.12.2026
 » Em resumo, o que traz esta versão:
-»@city Localidades|As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões.
+»@map Mapas|Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.312
-»» Em resumo, o que trazem as versões 2.280 – 2.312:
+»? Ver todos os detalhes|Detalhes · v.2.313
+»» Em resumo, o que trazem as versões 2.280 – 2.313:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões.
-»»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
+»»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima. Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
 »»@gear Definições|Um menu mais simples.
 »»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação. A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
 »»@layers Ecrã principal|Os botões do telemóvel já não o tapam.
@@ -23,6 +23,7 @@ Versão atual: v.2.312 · 24.12.2026
 @help AJUDA
 - Uma secção de cada vez, com pesquisa; o resultado aparece no centro do ecrã.
 @map MAPA METEOROLÓGICO
+- Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
 - Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
 - Mapas de Parcelas, pesquisa e sismo: o ponto GPS, ⌖ e camadas ≡; ▶ no mapa de Parcelas.
 - O ponto azul é o teu telemóvel; o botão ⌖ centra o mapa em ti.

@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Nincs internet:
 Downloading the smaller localities of %s…	Kisebb települések letöltése: %s…
 The smaller localities did not come. Towns and villages are in the app.	A kisebb települések nem jöttek meg. A városok és falvak az alkalmazásban vannak.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
+Downloading	Letöltés
+Maps of %s	Térképek: %s
+The download did not come	A letöltés nem jött meg
+Waiting for the internet	Várakozás az internetre
+What did not come is taken up by itself when the internet is back.	Ami hiányzik, magától folytatódik, amint visszajön az internet.
+kept without the waters	vizek nélkül mentve
+waiting for the server	várok a szerverre
+Downloads	Letöltések
+No internet: it downloads by itself when the internet is back.	Nincs internet: magától letöltődik, amint visszajön az internet.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Megnyitja a települések listáját; mindegyiknek saját főképernyője van a lista sorrendjében (az első: modulok és értesítések). Nagyító: a térkép kereséssel (először a saját országod), Hozzáadás; a hely nevét megérintve látod az előrejelzést. Egy településen hosszan nyomva vagy a fenti áthelyezés jellel nyílik a szerkesztés: településeket jelölsz ki, egy kártya áthelyezés jelét felfelé vagy lefelé húzod, Címke (Otthon, Tanya vagy saját név) és Törlés (soha az utolsó települést).

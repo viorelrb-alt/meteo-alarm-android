@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Χωρίς inte
 Downloading the smaller localities of %s…	Λήψη των μικρότερων τοποθεσιών: %s…
 The smaller localities did not come. Towns and villages are in the app.	Οι μικρότερες τοποθεσίες δεν ήρθαν. Οι πόλεις και τα χωριά είναι στην εφαρμογή.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Οι πόλεις και τα χωριά της Ευρώπης και των ΗΠΑ είναι στην εφαρμογή (Overture Maps, OpenStreetMap)· όταν επιλέγεις χώρα, κατεβαίνουν μόνο οι μικρότερες τοποθεσίες. Σε λάθος όνομα λαμβάνεις προτάσεις.
+Downloading	Λήψη
+Maps of %s	Χάρτες: %s
+The download did not come	Η λήψη δεν ήρθε
+Waiting for the internet	Αναμονή για internet
+What did not come is taken up by itself when the internet is back.	Ό,τι λείπει κατεβαίνει μόνο του όταν επιστρέψει το internet.
+kept without the waters	αποθηκεύτηκε χωρίς τα νερά
+waiting for the server	περιμένω τον διακομιστή
+Downloads	Λήψεις
+No internet: it downloads by itself when the internet is back.	Χωρίς internet: θα κατέβει μόνο του όταν επιστρέψει το internet.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Η λήψη δείχνει το ποσοστό, συνεχίζεται εκτός εφαρμογής με ειδοποίηση και ξαναρχίζει μόνη της όταν επιστρέψει το internet.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ανοίγει τη λίστα των τοποθεσιών· καθεμία έχει τη δική της κύρια οθόνη, με τη σειρά της λίστας (η πρώτη: γραφικά στοιχεία και ειδοποιήσεις). Μεγεθυντικός φακός: ο χάρτης με την αναζήτηση (πρώτα η χώρα σου), Προσθήκη· άγγιγμα στο όνομα της τοποθεσίας δείχνει την πρόγνωση. Το παρατεταμένο πάτημα σε μια τοποθεσία ή το σήμα μετακίνησης πάνω ανοίγει την επεξεργασία: επιλέγεις τοποθεσίες, σέρνεις το σήμα μετακίνησης μιας κάρτας πάνω ή κάτω, Ετικέτα (Σπίτι, Αγρόκτημα ή δικό σου όνομα) και Διαγραφή (ποτέ η τελευταία τοποθεσία).

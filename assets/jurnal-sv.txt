@@ -1,12 +1,12 @@
-Nuvarande version: v.2.312 · 24.12.2026
+Nuvarande version: v.2.313 · 24.12.2026
 » Kort sagt, vad den här versionen ger:
-»@city Orter|Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag.
+»@map Kartor|En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.312
-»» Kort sagt, vad version 2.280 – 2.312 ger:
+»? Visa alla detaljer|Detaljer · v.2.313
+»» Kort sagt, vad version 2.280 – 2.313 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag.
-»»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor. Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort.
+»»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor. Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort. En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
 »»@gear Inställningar|En enklare meny.
 »»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen. Prognosen visas direkt; varningar och jordbävningar kommer efteråt. Varningar hämtas högst var 15:e minut. På natten en uppdatering i timmen; också när telefonen låses upp, om vädret är äldre än 15 minuter.
 »»@layers Huvudskärm|Telefonens knappar täcker den inte längre.
@@ -23,6 +23,7 @@ Nuvarande version: v.2.312 · 24.12.2026
 @help HJÄLP
 - En sektion i taget, med sökning; träffen visas mitt på skärmen.
 @map VÄDERKARTA
+- En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
 - Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort.
 - Kartorna Skiften, sökning och jordbävning: GPS-punkten, ⌖ och lager ≡; ▶ på Skiften-kartan.
 - Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.

@@ -287,7 +287,13 @@ final class Places {
 	private static void download(Context c, String a) throws Exception {
 		if (a.equals("ro") || inApp(c, a)) {
 			Log.i(c, "LOCALITĂȚI", "descarc localitățile mici pentru " + a + " (GitHub)");
-			build(c, a, get(Release.RAW + "locuri/" + a + ".bin"));
+			byte[] small = null;
+			try {
+				small = get(Release.RAW + "locuri/" + a + ".bin");
+			} catch (Exception e) {
+				if (!"HTTP 404".equals(e.getMessage())) throw e; // no smaller localities there
+			}
+			build(c, a, small);
 			Fetcher.prefs(c).edit().putBoolean("plFull_" + a, true).apply();
 			return;
 		}
@@ -309,7 +315,7 @@ final class Places {
 		int n = 0;
 		if (!a.equals("ro")) n += add(b, c.getAssets().open("towns/" + a + ".bin"), lang, state);
 		if (small != null) n += add(b, new ByteArrayInputStream(small), lang, state);
-		if (n < 10 && !a.equals("ro")) throw new Exception("doar " + n + " localități");
+		if (n < 1 && !a.equals("ro")) throw new Exception("doar " + n + " localități");
 		save(c, a, b, n);
 	}
 

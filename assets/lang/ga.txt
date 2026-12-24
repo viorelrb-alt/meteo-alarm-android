@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Gan idirlíon: 
 Downloading the smaller localities of %s…	Áiteanna beaga %s á n-íoslódáil…
 The smaller localities did not come. Towns and villages are in the app.	Níor tháinig na háiteanna beaga. Tá na bailte agus na sráidbhailte san aip.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
+Downloading	Á íoslódáil
+Maps of %s	Léarscáileanna %s
+The download did not come	Níor tháinig an íoslódáil
+Waiting for the internet	Ag fanacht leis an idirlíon
+What did not come is taken up by itself when the internet is back.	Tógtar suas arís go huathoibríoch a bhfuil ar iarraidh nuair a fhilleann an t-idirlíon.
+kept without the waters	sábháilte gan na huiscí
+waiting for the server	ag fanacht leis an bhfreastalaí
+Downloads	Íoslódálacha
+No internet: it downloads by itself when the internet is back.	Gan idirlíon: íoslódálfar é leis féin nuair a fhilleann an t-idirlíon.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Osclaíonn sé liosta na mbailte; tá a phríomhscáileán féin ag gach ceann, in ord an liosta (an chéad cheann: giuirléidí agus fógraí). Gloine formhéadúcháin: an léarscáil leis an gcuardach (do thír féin ar dtús), Cuir leis; taispeánann tapáil ar ainm na háite an réamhaisnéis. Le brú fada ar bhaile nó ar an gcomhartha bogtha thuas osclaítear an t-eagarthóireacht: cuir tic le bailte, tarraing comhartha bogtha cárta suas nó síos, Lipéad (Baile, Feirm nó d'ainm féin) agus Scrios (ní an baile deireanach riamh).

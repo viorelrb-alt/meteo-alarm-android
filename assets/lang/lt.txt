@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Nėra interneto
 Downloading the smaller localities of %s…	Atsisiunčiamos mažesnės vietovės: %s…
 The smaller localities did not come. Towns and villages are in the app.	Mažesnės vietovės neatėjo. Miestai ir kaimai yra programėlėje.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai.
+Downloading	Atsisiunčiama
+Maps of %s	Žemėlapiai: %s
+The download did not come	Atsisiuntimas neatėjo
+Waiting for the internet	Laukiama interneto
+What did not come is taken up by itself when the internet is back.	Ko trūksta, bus atsiųsta savaime, kai grįš internetas.
+kept without the waters	išsaugota be vandenų
+waiting for the server	laukiu serverio
+Downloads	Atsisiuntimai
+No internet: it downloads by itself when the internet is back.	Nėra interneto: atsisiųs savaime, kai grįš internetas.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atveria vietovių sąrašą; kiekviena turi savo pagrindinį ekraną sąrašo tvarka (pirmoji: valdikliai ir pranešimai). Lupa: žemėlapis su paieška (pirmiausia tavo šalis), Pridėti; palietus vietovės pavadinimą rodoma prognozė. Ilgas paspaudimas ant vietovės arba perkėlimo ženklas viršuje atveria redagavimą: žymi vietoves, vilki kortelės perkėlimo ženklą aukštyn ar žemyn, Žymė (Namai, Ūkis ar tavo pavadinimas) ir Ištrinti (niekada paskutinės vietovės).

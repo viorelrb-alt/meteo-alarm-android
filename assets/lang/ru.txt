@@ -2231,3 +2231,14 @@ No internet: only the towns and villages of %s are on the phone.	Нет инте
 Downloading the smaller localities of %s…	Скачиваются малые населённые пункты: %s…
 The smaller localities did not come. Towns and villages are in the app.	Малые населённые пункты не пришли. Города и сёла есть в приложении.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Города и сёла Европы и США есть в приложении (Overture Maps, OpenStreetMap); при выборе страны скачиваются только малые населённые пункты. При ошибке в названии есть подсказки.
+Downloading	Загрузка
+Maps of %s	Карты: %s
+The download did not come	Загрузка не пришла
+Waiting for the internet	Ожидание интернета
+What did not come is taken up by itself when the internet is back.	То, чего не хватает, загрузится само, когда вернётся интернет.
+kept without the waters	сохранено без водоёмов
+waiting for the server	жду сервер
+Downloads	Загрузки
+No internet: it downloads by itself when the internet is back.	Нет интернета: загрузится само, когда вернётся интернет.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Загрузка показывает процент, продолжается вне приложения с уведомлением и сама возобновляется, когда вернётся интернет.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Открывает список населённых пунктов; у каждого свой главный экран, в порядке списка (первый: виджеты и уведомления). Лупа: карта с поиском (сначала ваша страна), Добавить; нажатие на название места показывает прогноз. Долгое нажатие на населённый пункт или знак перемещения вверху открывает редактирование: отмечайте пункты, тяните знак перемещения карточки вверх или вниз, Метка (Дом, Ферма или своё название) и Удалить (никогда последний пункт).

@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Geen internet: 
 Downloading the smaller localities of %s…	Kleinere plaatsen van %s worden gedownload…
 The smaller localities did not come. Towns and villages are in the app.	De kleinere plaatsen zijn niet aangekomen. Steden en dorpen zitten in de app.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties.
+Downloading	Downloaden
+Maps of %s	Kaarten van %s
+The download did not come	De download is niet aangekomen
+Waiting for the internet	Wachten op internet
+What did not come is taken up by itself when the internet is back.	Wat ontbreekt wordt vanzelf hervat zodra er weer internet is.
+kept without the waters	bewaard zonder water
+waiting for the server	wachten op de server
+Downloads	Downloads
+No internet: it downloads by itself when the internet is back.	Geen internet: het downloaden start vanzelf zodra er weer internet is.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Opent de lijst met plaatsen; elke plaats heeft een eigen hoofdscherm, in de volgorde van de lijst (de eerste: widgets en meldingen). Vergrootglas: de kaart met zoeken (eerst je eigen land), Toevoegen; tik op de plaatsnaam voor de verwachting. Lang drukken op een plaats of het verplaatsteken bovenaan opent het bewerken: plaatsen aanvinken, het verplaatsteken van een kaart omhoog of omlaag slepen, Label (Thuis, Boerderij of een eigen naam) en Verwijderen (nooit de laatste plaats).

@@ -119,6 +119,7 @@ public final class NetJob extends JobService {
 	public boolean onStartJob(JobParameters p) {
 		Log.i(this, "FUNDAL", "rețeaua a revenit");
 		sendBroadcast(new Intent(this, Refresher.class).setAction(ACTION));
+		OffMaps.resume(getApplicationContext());
 		return false;
 	}
 

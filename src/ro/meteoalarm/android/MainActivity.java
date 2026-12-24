@@ -1916,6 +1916,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	protected void onResume() {
+		handler.removeCallbacks(loading);
+		handler.post(loading);
 		super.onResume();
 		Log.i(this, "APP", "pe ecran");
 		resumed = true;
@@ -2368,6 +2370,29 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		Toast.makeText(this, msg, Toast.LENGTH_LONG).show();
 	}
 
+	/** v2.313 (Viorel 24.12): the download box of the main screen, as the maps come. */
+	private final Runnable loading = new Runnable() {
+		public void run() {
+			if (s != null && view != null) {
+				ro.meteoalarm.android.core.Cities.City c = OffMaps.active(MainActivity.this);
+				String text = c == null ? null : OffMaps.status(MainActivity.this, c);
+				String town = c == null || text == null ? null : c.name;
+				if (!same(text, s.loadText) || !same(town, s.loadTown)) {
+					// A new box is the first one: the row goes back to its start.
+					if (s.loadText == null && text != null) s.alerts.scroll = 0;
+					s.loadText = text;
+					s.loadTown = town;
+					view.invalidate();
+				}
+			}
+			handler.postDelayed(this, 1000);
+		}
+	};
+
+	private static boolean same(String a, String b) {
+		return a == null ? b == null : a.equals(b);
+	}
+
 	private final Runnable clearNote = new Runnable() {
 		public void run() {
 			warnMsgUp = false;
@@ -2482,14 +2507,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (k < s.alertCount()) onAlert(k, s.alertRect(k));
 			}
 		};
-		if (k < s.quakeCount()) {
+		final int q = k - s.loadCount(); // v2.313: the download box comes first
+		if (q >= 0 && q < s.quakeCount()) {
 			// v2.100 (Viorel): the earthquake's information inside the main screen, not a bubble;
 			// v2.112: each earthquake has its own box.
 			reopen = null;
-			boolean other = s.quakeOn && s.quakeSel != k;
-			s.quakeSel = k;
+			boolean other = s.quakeOn && s.quakeSel != q;
+			s.quakeSel = q;
 			if (other && quakeSpacer >= 0) {
-				Log.i(this, "CUTREMUR", "informații: alt cutremur, caseta " + (k + 1));
+				Log.i(this, "CUTREMUR", "informații: alt cutremur, caseta " + (q + 1));
 				int sp = quakeSpacer;
 				quakeSpacer = -2; // built again from its top
 				showQuakeInfo(sp, quakeW);
@@ -3330,6 +3356,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	protected void onPause() {
+		handler.removeCallbacks(loading);
 		if (warnTry != null) {
 			handler.removeCallbacks(warnTry);
 			warnTry = null;
@@ -5208,11 +5235,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Towns", "Localități"));
 		help.entry(mini("city"), Tr.t("Towns button", "Butonul Localități"), Tr.t("The round button with the houses icon: in portrait at the right of the town's name, in landscape on the top band, before its corner. It opens the list of towns.",
 				"Butonul rotund cu iconul cu case: în portret în dreapta numelui localității, în peisaj pe banda de sus, înainte de colț. Deschide lista localităților."));
-		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).",
-				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta cu căutarea (întâi țara ta), Detalii și Adaugă. Apăsarea lungă pe o localitate sau semnul de mutare de sus deschide editarea: bifezi localități, tragi în sus sau în jos de semnul de mutare al unui card, Etichetă (Acasă, Fermă sau un nume al tău) și Șterge (niciodată ultima localitate)."));
+		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).",
+				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta cu căutarea (întâi țara ta), Adaugă; atingerea numelui localității arată prognoza. Apăsarea lungă pe o localitate sau semnul de mutare de sus deschide editarea: bifezi localități, tragi în sus sau în jos de semnul de mutare al unui card, Etichetă (Acasă, Fermă sau un nume al tău) și Șterge (niciodată ultima localitate)."));
 		help.entry(mini("locate"), Tr.t("Other countries", "Alte țări"), Tr.t("On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.",
 				"Pe harta de căutare, EU / US schimbă continentul; sub el alegi țara (IT) sau statul (TX). Harta merge la capitală. Scrie numele în limba aplicației sau în cea locală; 5 secunde vezi cum se scrie acolo."
-				+ " " + Tr.t("The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.", "Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.")));
+				+ " " + Tr.t("The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.", "Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.") + " " + Tr.t("A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.", "Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.")));
 		help.entry(mini("map"), Tr.t("Map without internet", "Harta fără internet"), Tr.t("When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.",
 				"Când adaugi o localitate din altă țară, aplicația întreabă dacă descarcă străzile ei, harta regiunii și localitățile țării. Fără internet îți vezi poziția pe harta desenată și direcția spre cea mai apropiată localitate, în linie dreaptă. Se șterg odată cu localitatea."));
 		help.entry(mini("city"), Tr.t("Towns that stay", "Localități care rămân"), Tr.t("The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.",

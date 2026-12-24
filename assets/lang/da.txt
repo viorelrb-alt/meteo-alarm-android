@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Ingen internet:
 Downloading the smaller localities of %s…	Henter de mindre steder i %s…
 The smaller localities did not come. Towns and villages are in the app.	De mindre steder kom ikke. Byer og landsbyer er i appen.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag.
+Downloading	Henter
+Maps of %s	Kort over %s
+The download did not come	Download kom ikke
+Waiting for the internet	Venter på internet
+What did not come is taken up by itself when the internet is back.	Det, der mangler, hentes af sig selv, når internettet er tilbage.
+kept without the waters	gemt uden vand
+waiting for the server	venter på serveren
+Downloads	Downloads
+No internet: it downloads by itself when the internet is back.	Ingen internet: det hentes af sig selv, når internettet er tilbage.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Åbner listen over byer; hver har sin egen hovedskærm i listens rækkefølge (den første: widgets og meddelelser). Lup: kortet med søgning (dit land først), Tilføj; tryk på stedets navn viser prognosen. Et langt tryk på en by eller flyttetegnet øverst åbner redigeringen: markér byer, træk et korts flyttetegn op eller ned, Etiket (Hjem, Gård eller dit eget navn) og Slet (aldrig den sidste by).

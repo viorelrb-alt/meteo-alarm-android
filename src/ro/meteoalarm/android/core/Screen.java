@@ -129,6 +129,13 @@ public final class Screen {
 	/** Where the warning boxes are (for the swipe) and the first one shown; set by draw. */
 	public final float[] warnArea = { 0, 0, 0, 0 };
 	public int warnStart, warnBoxes;
+	/** v2.313 (Viorel 24.12): the maps being downloaded ("Downloading 45%") and the town; null when none. */
+	public String loadText, loadTown;
+
+	/** How many download boxes start the row (0 or 1). */
+	public int loadCount() {
+		return loadText == null ? 0 : 1;
+	}
 	/** Where the hour boxes are (for the swipe) and the page shown; set by draw. */
 	/** The rows moved by the finger: next hours, five days (landscape), info boxes, info grid (landscape). */
 	public final Strip hours = new Strip(false), days = new Strip(false), info = new Strip(false), grid = new Strip(true),
@@ -481,7 +488,7 @@ public final class Screen {
 	}
 
 	private int warnCount() {
-		return warnGroups().size() + quakeBoxes().size();
+		return loadCount() + warnGroups().size() + quakeBoxes().size();
 	}
 
 	/** ⚙︎ at X, Y. */
@@ -3728,7 +3735,7 @@ public final class Screen {
 
 	/** How many boxes the row of warnings has (the earthquake counts). */
 	public int alertCount() {
-		return warnGroups().size() + quakeBoxes().size();
+		return loadCount() + warnGroups().size() + quakeBoxes().size();
 	}
 
 	/** The box of the row at X Y (canvas units), -1 when none. */
@@ -3770,8 +3777,8 @@ public final class Screen {
 		compact = compactBoxes;
 		List<WarnGroup> gs = warnGroups();
 		List<Quakes.Quake> qs = quakeBoxes();
-		int nq = qs.size();
-		int n = gs.size() + nq, vis = Math.min(cols, n);
+		int nq = qs.size(), nl = loadCount();
+		int n = nl + gs.size() + nq, vis = Math.min(cols, n);
 		warnBoxes = n;
 		alerts.area[2] = 0;
 		if (n == 0) return 0;
@@ -3786,7 +3793,7 @@ public final class Screen {
 		// v2.242: the period on the code's line only when it fits there; else on a third line (all boxes alike).
 		tight = false;
 		if (compact) for (int k = 0; k < n && !tight; k++) {
-			String[] t = compactTexts(gs, qs, k);
+			String[] t = k < nl ? loadTexts() : compactTexts(gs, qs, k - nl);
 			float chipW = g.width(true, 22 * f, t[0]) + 26;
 			tight = chipW + 14 + g.width(false, 20 * f, t[1]) > bw - 24 - 16;
 		}
@@ -3801,9 +3808,10 @@ public final class Screen {
 		for (int i = 0; i < n; i++) {
 			float x = x0 + i * step - alerts.scroll;
 			if (x + bw < x0 - 4 || x > x0 + wd + 4) continue;
-			compactIdx = i;
-			if (i < nq) drawQuakeBox(qs.get(i), x, y, bw, h, f);
-			else drawWarnBox(gs.get(i - nq), x, y, bw, h, f);
+			compactIdx = i - nl;
+			if (i < nl) drawLoadBox(x, y, bw, h, f);
+			else if (i - nl < nq) drawQuakeBox(qs.get(i - nl), x, y, bw, h, f);
+			else drawWarnBox(gs.get(i - nl - nq), x, y, bw, h, f);
 		}
 		g.unclip();
 		return y + h;
@@ -3865,7 +3873,7 @@ public final class Screen {
 
 	/** v2.242: the width one compact box needs for its texts. */
 	private float compactNeed(List<WarnGroup> gs, List<Quakes.Quake> qs, float f) {
-		String[] t = compactTexts(gs, qs, 0);
+		String[] t = loadText != null ? loadTexts() : compactTexts(gs, qs, 0);
 		float hp = 22 * f, chipW = g.width(true, hp, t[0]) + 26;
 		float l1 = chipW + 14 + g.width(false, 24 * f, t[1]), l2 = g.width(true, 28 * f, t[2]) + (t[3] != null ? 44 * f : 0);
 		return Math.max(l1, l2) + 24 + 24 + 8;
@@ -3884,6 +3892,26 @@ public final class Screen {
 		String name = T.warn[gr.level - 1];
 		String title = gr.nws ? Nws.levelUp(gr.level) : T.en ? name + " " + T.warnCode : T.warnCode + " " + name;
 		return new String[] { title, per, gr.nws ? gr.types.toUpperCase() : T.warnType(gr.types), gr.level >= 3 ? "!" : null };
+	}
+
+	/** v2.313: the download box's chip, first line, second line. */
+	private String[] loadTexts() {
+		String word = Tr.t("Downloading", "Descărcare");
+		// The chip already says the word: the second line keeps only the percentage (or why it waits).
+		String v = loadText.startsWith(word + " ") ? loadText.substring(word.length() + 1) : loadText;
+		return new String[] { word.toUpperCase(), loadTown, v, null };
+	}
+
+	private void drawLoadBox(float x, float y, float bw, float h, float f) {
+		String[] t = loadTexts();
+		if (compact) {
+			compactBox(x, y, bw, h, f, Theme.INFO, t[0], t[1], t[2], false);
+			return;
+		}
+		float hb = alertFrame(x, y, bw, h, f, Theme.infoTint(dark), t[0]);
+		float room = bw - 30;
+		ltext(true, fit(true, 30 * f, room, t[2]), y + hb + 12 * f, x + 24, t[2], c.ink);
+		ltext(false, fit(false, 26 * f, room, t[1]), y + hb + 50 * f, x + 24, t[1], c.dim);
 	}
 
 	private void drawWarnBox(WarnGroup gr, float x, float y, float bw, float h, float f) {
@@ -4007,6 +4035,12 @@ public final class Screen {
 	 */
 	public List<String[]> alertInfo(int k) {
 		List<String[]> out = new ArrayList<String[]>();
+		if (k >= 0 && k < loadCount()) {
+			out.add(new String[] { "title", Tr.t("Downloading", "Descărcare") });
+			out.add(new String[] { "t", loadTown + ": " + loadText });
+			return out;
+		}
+		k -= loadCount();
 		List<Quakes.Quake> qs = quakeBoxes();
 		Quakes.Quake q = k >= 0 && k < qs.size() ? qs.get(k) : null;
 		boolean en = T.en;

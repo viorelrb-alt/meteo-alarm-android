@@ -1,12 +1,12 @@
-Versión actual: v.2.312 · 24.12.2026
+Versión actual: v.2.313 · 24.12.2026
 » En resumen, lo que trae esta versión:
-»@city Localidades|Las ciudades y los pueblos de Europa y EE. UU. están en la app (Overture Maps, OpenStreetMap); al elegir un país solo se descargan sus localidades pequeñas. Si el nombre está mal, recibes sugerencias.
+»@map Mapas|Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.
 =- Diseño|mejoras menores.
-»? Ver todos los detalles|Detalles · v.2.312
-»» En resumen, lo que traen las versiones 2.280 – 2.312:
+»? Ver todos los detalles|Detalles · v.2.313
+»» En resumen, lo que traen las versiones 2.280 – 2.313:
 »»@parcel Parcelas|Cultivos por subparcela, registros y cosecha. En horizontal, las parcelas van en dos columnas.
 »»@city Localidades|Búsqueda en toda Europa y en Estados Unidos: el círculo EU / US, luego el país o el estado. Escribe el nombre en tu idioma o en el local. La primera localidad es siempre aquella en la que estás; las que añadiste se quedan hasta que las borres. Las ciudades y los pueblos de Europa y EE. UU. están en la app (Overture Maps, OpenStreetMap); al elegir un país solo se descargan sus localidades pequeñas. Si el nombre está mal, recibes sugerencias.
-»»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas. Añade una localidad en el extranjero y la aplicación descarga sus calles, la región y las localidades del país. Sin internet ves dónde estás y la dirección a la localidad más cercana.
+»»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas. Añade una localidad en el extranjero y la aplicación descarga sus calles, la región y las localidades del país. Sin internet ves dónde estás y la dirección a la localidad más cercana. Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.
 »»@gear Ajustes|Un menú más sencillo.
 »»@update Actualizaciones|Descarga en el navegador; su Abrir inicia la instalación. El pronóstico aparece al instante; los avisos y los terremotos llegan después. Los avisos se piden como máximo cada 15 minutos. De noche, una actualización por hora; también al desbloquear el teléfono, si el tiempo tiene más de 15 minutos.
 »»@layers Pantalla principal|Los botones del teléfono ya no la tapan.
@@ -23,6 +23,7 @@ Versión actual: v.2.312 · 24.12.2026
 @help AYUDA
 - Una sección cada vez, con búsqueda; lo encontrado aparece en el centro de la pantalla.
 @map MAPA METEOROLÓGICO
+- Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.
 - Añade una localidad en el extranjero y la aplicación descarga sus calles, la región y las localidades del país. Sin internet ves dónde estás y la dirección a la localidad más cercana.
 - Mapas de Parcelas, búsqueda y terremoto: el punto GPS, ⌖ y capas ≡; ▶ en el mapa de Parcelas.
 - El punto azul es tu teléfono; el botón ⌖ centra el mapa en ti.

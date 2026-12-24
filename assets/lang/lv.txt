@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Nav interneta: 
 Downloading the smaller localities of %s…	Lejupielādē mazākās vietas: %s…
 The smaller localities did not come. Towns and villages are in the app.	Mazākās vietas nepienāca. Pilsētas un ciemi ir lietotnē.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.
+Downloading	Lejupielādē
+Maps of %s	Kartes: %s
+The download did not come	Lejupielāde nepienāca
+Waiting for the internet	Gaida internetu
+What did not come is taken up by itself when the internet is back.	Trūkstošais tiks ielādēts pats, kad atgriezīsies internets.
+kept without the waters	saglabāts bez ūdeņiem
+waiting for the server	gaidu serveri
+Downloads	Lejupielādes
+No internet: it downloads by itself when the internet is back.	Nav interneta: lejupielādēsies pats, kad atgriezīsies internets.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Atver apdzīvoto vietu sarakstu; katrai ir savs galvenais ekrāns saraksta secībā (pirmajai: logrīki un paziņojumi). Lupa: karte ar meklēšanu (vispirms tava valsts), Pievienot; pieskaroties vietas nosaukumam, redzama prognoze. Ilgs spiediens uz vietas vai pārvietošanas zīme augšā atver rediģēšanu: atzīmē vietas, velc kartītes pārvietošanas zīmi augšup vai lejup, Etiķete (Mājas, Saimniecība vai tavs nosaukums) un Dzēst (nekad pēdējo vietu).

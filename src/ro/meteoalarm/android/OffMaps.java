@@ -2,6 +2,9 @@ package ro.meteoalarm.android;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.net.ConnectivityManager;
+import android.net.Network;
+import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 
@@ -12,9 +15,11 @@ import java.io.DataOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
+import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
+import java.net.SocketTimeoutException;
 import java.net.URL;
 import java.net.URLEncoder;
 import java.util.ArrayList;
@@ -45,7 +50,11 @@ import ro.meteoalarm.android.core.Weather;
 final class OffMaps {
 	/** The parts of a download, in their order. */
 	static final int PLACES = 0, STREETS = 1, REGION = 2;
-	static final int WAIT = 0, RUN = 1, OK = 2, FAIL = 3;
+	static final int WAIT = 0, RUN = 1, OK = 2, FAIL = 3, DRY = 4;
+	/** v2.313: the maps kept without their waters (asked again). */
+	private static final String DRIED = "offDry";
+	/** v2.313: a request waits this long for a server's answer, all tries together; a silent stream this long. */
+	private static final long ANSWER_MS = 120000, SILENT_MS = 60000, LONGEST_MS = 300000;
 	private static final String WANT = "offWant", INDEX = "offMaps";
 	/** The streets are kept this far from the town's middle (km). */
 	private static final double TOWN_KM = 4.5;
@@ -56,6 +65,10 @@ final class OffMaps {
 	static final class Job {
 		final Cities.City c;
 		final int[] st = new int[3];
+		/** v2.313: how much of each part is done (0..1), the bytes received, since when it runs, why it failed. */
+		final float[] done = new float[3];
+		final long[] bytes = new long[3], since = new long[3];
+		final String[] why = new String[3];
 
 		Job(Cities.City c) {
 			this.c = c;
@@ -69,6 +82,14 @@ final class OffMaps {
 		boolean ok() {
 			for (int s : st) if (s != OK) return false;
 			return true;
+		}
+
+		/** v2.313: how far the whole download is: the list a tenth, the streets and the region the rest. */
+		int percent() {
+			float[] w = { 0.1f, 0.45f, 0.45f };
+			float p = 0;
+			for (int i = 0; i < 3; i++) p += w[i] * (st[i] == OK || st[i] == DRY ? 1 : done[i]);
+			return Math.max(0, Math.min(99, Math.round(p * 100)));
 		}
 	}
 
@@ -134,17 +155,94 @@ final class OffMaps {
 		Job j = new Job(c);
 		last.put(c.key(), j);
 		jobs.add(j);
+		watch(ctx.getApplicationContext());
 		pump(ctx.getApplicationContext());
+		MapService.begin(ctx.getApplicationContext());
 		return j;
 	}
 
-	/** At the start, with internet: the downloads that did not finish. */
+	/** At the start, and when the internet is back: the downloads that did not finish. */
 	static void resume(Context ctx) {
-		if (!NetJob.online(ctx)) return;
+		watch(ctx.getApplicationContext());
+		if (!NetJob.online(ctx)) {
+			if (!lines(Fetcher.prefs(ctx).getString(WANT, "")).isEmpty()) NetJob.waitForNet(ctx);
+			return;
+		}
 		for (String k : lines(Fetcher.prefs(ctx).getString(WANT, ""))) {
 			Cities.City c = Cities.City.fromKey(k);
 			if (c != null) start(ctx, c);
 		}
+	}
+
+	private static boolean watching, lost;
+
+	/** v2.313 (Viorel 24.12): while the app lives, the network coming back takes the downloads up again. */
+	private static synchronized void watch(final Context app) {
+		if (watching || Build.VERSION.SDK_INT < 24) return;
+		try {
+			ConnectivityManager cm = (ConnectivityManager) app.getSystemService(Context.CONNECTIVITY_SERVICE);
+			if (cm == null) return;
+			cm.registerDefaultNetworkCallback(new ConnectivityManager.NetworkCallback() {
+				@Override
+				public void onLost(Network n) {
+					lost = true;
+				}
+
+				@Override
+				public void onAvailable(Network n) {
+					if (!lost) return;
+					lost = false;
+					new Handler(Looper.getMainLooper()).postDelayed(new Runnable() {
+						public void run() {
+							Log.i(app, "HĂRȚI", "internetul a revenit: reiau descărcările");
+							resume(app);
+						}
+					}, 3000);
+				}
+			});
+			watching = true;
+		} catch (RuntimeException e) {
+			Log.w(app, "HĂRȚI", "nu pot urmări rețeaua: " + e);
+		}
+	}
+
+	/** Whether a town still waits for its maps. */
+	private static boolean wants(Context ctx, Cities.City c) {
+		for (String k : lines(Fetcher.prefs(ctx).getString(WANT, ""))) if (c.same(Cities.City.fromKey(k))) return true;
+		return false;
+	}
+
+	/** v2.313: what town C's download says now ("Downloading 45%"), null when there is nothing to say. */
+	static String status(Context ctx, Cities.City c) {
+		Job j = job(c);
+		boolean running = j != null && !j.done();
+		if (!running && !wants(ctx, c)) return null;
+		if (!NetJob.online(ctx)) return Tr.t("Waiting for the internet", "Așteaptă internetul");
+		if (running) return Tr.t("Downloading", "Descărcare") + " " + j.percent() + "%";
+		return j == null ? null : Tr.t("The download did not come", "Descărcarea nu a venit");
+	}
+
+	/** v2.313: the town whose download runs, else one that waits; null when none. */
+	static Cities.City active(Context ctx) {
+		synchronized (OffMaps.class) {
+			for (Job j : last.values()) for (int i = 0; i < 3; i++) if (j.st[i] == RUN) return j.c;
+		}
+		for (String k : lines(Fetcher.prefs(ctx).getString(WANT, ""))) {
+			Cities.City c = Cities.City.fromKey(k);
+			if (c != null) return c;
+		}
+		return null;
+	}
+
+	/** Whether a download runs or is next. */
+	static synchronized boolean busy() {
+		return running || !jobs.isEmpty();
+	}
+
+	/** The running download, for the notification. */
+	static synchronized Job current() {
+		for (Job j : last.values()) if (!j.done()) return j;
+		return null;
 	}
 
 	private static synchronized void pump(final Context ctx) {
@@ -170,13 +268,16 @@ final class OffMaps {
 		Log.i(ctx, "HĂRȚI", "salvez hărțile pentru " + j.c.label());
 		for (int part = 0; part < 3; part++) {
 			j.st[part] = RUN;
+			j.since[part] = System.currentTimeMillis();
 			try {
+				boolean whole = true;
 				if (part == PLACES) {
 					Places.fetch(ctx, j.c.country, j.c.county);
-				} else if (part == STREETS) streets(ctx, j.c);
-				else region(ctx, j.c);
-				j.st[part] = OK;
+				} else if (part == STREETS) whole = streets(ctx, j);
+				else whole = region(ctx, j);
+				j.st[part] = whole ? OK : DRY;
 			} catch (Throwable e) {
+				j.why[part] = Fetcher.reason(e instanceof Exception ? (Exception) e : new Exception(e), !Tr.lang().equals("ro"));
 				j.st[part] = FAIL;
 				Log.w(ctx, "HĂRȚI", j.c.name + ": " + (part == PLACES ? "localitățile" : part == STREETS ? "străzile" : "regiunea") + " nu au venit: " + e);
 			}
@@ -187,29 +288,65 @@ final class OffMaps {
 				Set<String> want = lines(p.getString(WANT, ""));
 				if (want.remove(j.c.key())) p.edit().putString(WANT, join(want)).apply();
 			}
+		} else if (!NetJob.online(ctx)) {
+			lost = true;
+			NetJob.waitForNet(ctx);
 		}
 		// Deleted from the list meanwhile: nothing stays behind.
 		if (!wanted(ctx, j.c)) erase(ctx, j.c);
-		Log.i(ctx, "HĂRȚI", j.c.name + (j.ok() ? ": salvate" : ": incomplete, se reiau la următoarea pornire") + " în " + (System.currentTimeMillis() - t0) / 1000 + " s, " + size(ctx) / 1024 + " KB în total");
+		Log.i(ctx, "HĂRȚI", j.c.name + (j.ok() ? ": salvate" : ": incomplete, se reiau când revine internetul sau la următoarea pornire") + " în " + (System.currentTimeMillis() - t0) / 1000 + " s, " + size(ctx) / 1024 + " KB în total");
 	}
 
-	private static void streets(Context ctx, Cities.City c) throws Exception {
+	private static boolean dry(Context ctx, File f) {
+		return lines(Fetcher.prefs(ctx).getString(DRIED, "")).contains(f.getName());
+	}
+
+	private static synchronized void setDry(Context ctx, File f, boolean dry) {
+		Set<String> l = lines(Fetcher.prefs(ctx).getString(DRIED, ""));
+		if (dry ? l.add(f.getName()) : l.remove(f.getName())) Fetcher.prefs(ctx).edit().putString(DRIED, join(l)).apply();
+	}
+
+	/** The town's streets; false when they are kept without the waters. */
+	private static boolean streets(Context ctx, Job j) throws Exception {
+		Cities.City c = j.c;
 		File f = new File(dir(ctx), townFile(c));
-		if (f.exists()) return;
+		if (f.exists() && !dry(ctx, f)) return true;
 		double dla = TOWN_KM / 111.2, dlo = dla / Math.cos(Math.toRadians(c.lat));
 		OffMap m = new OffMap(OffMap.TOWN, c.name, c.lat - dla, c.lon - dlo, c.lat + dla, c.lon + dlo);
 		String bb = box(m);
-		int n = ask(ctx, "[out:xml][timeout:120];(way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|motorway_link|trunk_link|primary_link|secondary_link)$\"]"
-				+ bb + ";way[\"railway\"=\"rail\"][!\"service\"]" + bb + ";);out geom;", m, 3, null);
-		if (n < 5) throw new IOException("only " + n + " streets");
-		waters(ctx, "(way[\"waterway\"~\"^(river|canal)$\"]" + bb + ";way[\"natural\"~\"^(water|coastline)$\"]" + bb + ";relation[\"natural\"=\"water\"]" + bb + ";);", m, 5, null);
+		try {
+			int n = ask(ctx, "[out:xml][timeout:120];(way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|motorway_link|trunk_link|primary_link|secondary_link)$\"]"
+					+ bb + ";way[\"railway\"=\"rail\"][!\"service\"]" + bb + ";);out geom;", m, 3, null, j, STREETS);
+			if (n < 5) throw new IOException("only " + n + " streets");
+		} catch (Exception e) {
+			if (f.exists()) return false; // the streets kept before stay
+			throw e;
+		}
+		j.done[STREETS] = 0.8f;
+		boolean wet = waters(ctx, "(way[\"waterway\"~\"^(river|canal)$\"]" + bb + ";way[\"natural\"~\"^(water|coastline)$\"]" + bb + ";relation[\"natural\"=\"water\"]" + bb + ";);", m, 5, null, j, STREETS);
 		save(ctx, m, f);
+		setDry(ctx, f, !wet);
+		return wet;
 	}
 
-	private static void region(Context ctx, Cities.City c) throws Exception {
+	private static boolean region(Context ctx, Job j) throws Exception {
+		Cities.City c = j.c;
 		org.json.JSONObject ix = index(ctx);
 		String have = ix.optString(c.key(), "");
-		if (have.length() > 0 && new File(dir(ctx), have).exists()) return;
+		if (have.length() > 0 && new File(dir(ctx), have).exists() && !dry(ctx, new File(dir(ctx), have))) return true;
+		// v2.313 (Viorel 24.12, Siena after Florence): a region kept already that holds the town serves it too.
+		File[] kept = dir(ctx).listFiles();
+		if (kept != null) for (File k : kept) {
+			if (!k.getName().startsWith("r-" + c.country + "-") || !k.getName().endsWith(".map") || dry(ctx, k)) continue;
+			try {
+				if (read(new FileInputStream(k), false).covers(c.lat, c.lon)) {
+					index(ctx, c, k.getName());
+					return true;
+				}
+			} catch (IOException x) {
+				// read again from the server
+			}
+		}
 		Map<String, Object> o = null;
 		// The region the town lies in; its county when the region is as large as a country (always in the US).
 		for (int zoom : c.us() ? new int[] { 8 } : new int[] { 5, 8 }) {
@@ -229,7 +366,8 @@ final class OffMaps {
 		String name = String.valueOf(o.get("name"));
 		String file = "r-" + c.country + "-" + slug(name) + ".map";
 		File f = new File(dir(ctx), file);
-		if (!f.exists()) {
+		boolean wet = true;
+		if (!f.exists() || dry(ctx, f)) {
 			OffMap m = new OffMap(OffMap.REGION, name, b[0], b[1], b[2], b[3]);
 			for (double[] r : a.rings) {
 				double[] la = new double[r.length / 2], lo = new double[la.length];
@@ -241,45 +379,69 @@ final class OffMaps {
 			}
 			String bb = box(m);
 			boolean small = km2(b) < 12000;
-			int n = ask(ctx, "[out:xml][timeout:180];way[\"highway\"~\"^(motorway|trunk|primary" + (small ? "|secondary" : "") + ")$\"]" + bb + ";out geom;", m, 25, a);
+			j.done[REGION] = 0.1f;
+			int n = ask(ctx, "[out:xml][timeout:180];way[\"highway\"~\"^(motorway|trunk|primary" + (small ? "|secondary" : "") + ")$\"]" + bb + ";out geom;", m, 25, a, j, REGION);
 			if (n < 1) throw new IOException("no roads");
-			waters(ctx, "(way[\"waterway\"=\"river\"][\"name\"]" + bb + ";way[\"natural\"=\"coastline\"]" + bb + ";);", m, 60, a);
+			j.done[REGION] = 0.8f;
+			wet = waters(ctx, "(way[\"waterway\"=\"river\"][\"name\"]" + bb + ";way[\"natural\"=\"coastline\"]" + bb + ";);", m, 60, a, j, REGION);
 			save(ctx, m, f);
+			setDry(ctx, f, !wet);
 		}
-		synchronized (OffMaps.class) {
-			ix = index(ctx);
-			ix.put(c.key(), file);
-			Fetcher.prefs(ctx).edit().putString(INDEX, ix.toString()).apply();
-		}
+		index(ctx, c, file);
+		return wet;
 	}
 
-	/** The rivers, lakes and coast: the map is good without them too. */
-	private static void waters(Context ctx, String q, OffMap m, double tol, Area hold) {
+	private static synchronized void index(Context ctx, Cities.City c, String file) throws org.json.JSONException {
+		org.json.JSONObject ix = index(ctx);
+		ix.put(c.key(), file);
+		Fetcher.prefs(ctx).edit().putString(INDEX, ix.toString()).apply();
+	}
+
+	/** The rivers, lakes and coast: the map is good without them too; false when they did not come. */
+	private static boolean waters(Context ctx, String q, OffMap m, double tol, Area hold, Job j, int part) {
 		try {
-			ask(ctx, "[out:xml][timeout:120];" + q + "out geom;", m, tol, hold);
+			ask(ctx, "[out:xml][timeout:120];" + q + "out geom;", m, tol, hold, j, part);
+			return true;
 		} catch (Exception e) {
 			Log.w(ctx, "HĂRȚI", m.name + ": fără ape (" + e + ")");
+			return false;
 		}
 	}
 
 	private static final String[] SERVERS = { "https://overpass.private.coffee/api/interpreter", "https://overpass-api.de/api/interpreter" };
 
-	/** Asks Overpass (twice more, at another server, when one fails) and adds the answer to M; returns how many shapes came. */
-	private static int ask(Context ctx, String q, OffMap m, double tol, Area hold) throws Exception {
+	/**
+	 * Asks Overpass (twice more, at another server, when one fails) and adds the answer to M; returns
+	 * how many shapes came. v2.313: all the tries wait at most ANSWER_MS for an answer.
+	 */
+	private static int ask(Context ctx, String q, OffMap m, double tol, Area hold, final Job j, final int part) throws Exception {
 		Exception why = null;
+		long until = System.currentTimeMillis() + ANSWER_MS;
 		for (int k = 0; k < 3; k++) {
-			if (k > 0) Thread.sleep(k == 1 ? 1000L : 30000L);
+			if (k > 0) Thread.sleep(k == 1 ? 1000L : 5000L);
+			long left = until - System.currentTimeMillis();
+			if (left < 5000) break;
 			int had = m.shapes.size();
 			// v2.312: two public servers in turn (the second when the first one answers with an error).
 			HttpURLConnection c = (HttpURLConnection) new URL(SERVERS[k % SERVERS.length] + "?data=" + URLEncoder.encode(q, "UTF-8")).openConnection();
-			c.setConnectTimeout(20000);
-			c.setReadTimeout(200000);
+			c.setConnectTimeout((int) Math.min(20000, left));
+			// The first server gets most of the time (a big region is worked out before anything is sent).
+			c.setReadTimeout((int) Math.min(k == 0 ? 75000 : SILENT_MS, left));
 			c.setRequestProperty("User-Agent", "MeteoAlarmAndroid github.com/viorelrb-alt/meteo-alarm-android");
 			try {
 				int code = c.getResponseCode();
 				if (code == 200) {
-					InputStream in = new BufferedInputStream(c.getInputStream(), 65536);
-					return m.read(in, tol, hold);
+					final long end = System.currentTimeMillis() + LONGEST_MS;
+					InputStream in = new FilterInputStream(c.getInputStream()) {
+						@Override
+						public int read(byte[] b, int off, int len) throws IOException {
+							if (System.currentTimeMillis() > end) throw new SocketTimeoutException("too long");
+							int n = super.read(b, off, len);
+							if (n > 0) j.bytes[part] += n;
+							return n;
+						}
+					};
+					return m.read(new BufferedInputStream(in, 65536), tol, hold);
 				}
 				why = new IOException("HTTP " + code);
 			} catch (Exception e) {
@@ -290,7 +452,7 @@ final class OffMaps {
 			while (m.shapes.size() > had) m.shapes.remove(m.shapes.size() - 1);
 			if (!NetJob.online(ctx)) break;
 		}
-		throw why;
+		throw why != null ? why : new SocketTimeoutException("no answer");
 	}
 
 	private static String box(OffMap m) {

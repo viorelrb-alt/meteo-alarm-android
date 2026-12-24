@@ -1,12 +1,12 @@
-Verżjoni attwali: v.2.312 · 24.12.2026
+Verżjoni attwali: v.2.313 · 24.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@city Lokalitajiet|L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti.
+»@map Mapep|Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
 =- Disinn|titjib żgħir.
-»? Ara d-dettalji kollha|Dettalji · v.2.312
-»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.312:
+»? Ara d-dettalji kollha|Dettalji · v.2.313
+»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.313:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 »»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti.
-»»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha. Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità.
+»»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha. Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità. Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
 »»@gear Settings|Menu aktar sempliċi.
 »»@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni. It-tbassir jidher minnufih; twissijiet u terrimoti jiġu wara. It-twissijiet jintalbu l-aktar kull 15-il minuta. Bil-lejl, aġġornament wieħed fis-siegħa; u meta jinfetaħ it-telefon, jekk it-temp ikun eqdem minn 15-il minuta.
 »»@layers Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
@@ -23,6 +23,7 @@ Verżjoni attwali: v.2.312 · 24.12.2026
 @help GĦAJNUNA
 - Taqsima waħda kull darba, b'tfittxija; dak li jinstab jidher f'nofs l-iskrin.
 @map MAPPA TAT-TEMP
+- Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
 - Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità.
 - Mapep tal-Parċelli, tfittxija u terremot: it-tikka GPS, ⌖ u saffi ≡; ▶ fuq il-mappa tal-Parċelli.
 - It-tikka l-blu hija t-telefown tiegħek; il-buttuna ⌖ tiċċentra l-mappa fuqek.

@@ -1,12 +1,12 @@
-Pašreizējā versija: v.2.312 · 24.12.2026
+Pašreizējā versija: v.2.313 · 24.12.2026
 » Īsumā, ko sniedz šī versija:
-»@city Vietas|Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.
+»@map Kartes|Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.312
-»» Īsumā, ko sniedz versijas 2.280 – 2.312:
+»? Skatīt visas detaļas|Detaļas · v.2.313
+»» Īsumā, ko sniedz versijas 2.280 – 2.313:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.
-»»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu.
+»»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu. Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
 »»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu. Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
 »»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
@@ -23,6 +23,7 @@ Pašreizējā versija: v.2.312 · 24.12.2026
 @help PALĪDZĪBA
 - Pa vienai sadaļai, ar meklēšanu; atrastais redzams ekrāna vidū.
 @map LAIKAPSTĀKĻU KARTE
+- Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
 - Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu.
 - Parcelu, meklēšanas un zemestrīces kartes: GPS punkts, ⌖ un slāņi ≡; ▶ Parcelu kartē.
 - Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.

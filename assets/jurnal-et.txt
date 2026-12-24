@@ -1,12 +1,12 @@
-Praegune versioon: v.2.312 · 24.12.2026
+Praegune versioon: v.2.313 · 24.12.2026
 » Lühidalt, mida see versioon toob:
-»@city Asulad|Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
+»@map Kaardid|Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.312
-»» Lühidalt, mida toovad versioonid 2.280 – 2.312:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.313
+»» Lühidalt, mida toovad versioonid 2.280 – 2.313:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
-»»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani.
+»»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani. Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.
 »»@gear Seaded|Lihtsam menüü.
 »»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
 »»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
@@ -23,6 +23,7 @@ Praegune versioon: v.2.312 · 24.12.2026
 @help ABI
 - Üks jaotis korraga, otsinguga; leitu on ekraani keskel.
 @map ILMAKAART
+- Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.
 - Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani.
 - Põldude, otsingu ja maavärina kaardid: GPS-punkt, ⌖ ja kihid ≡; ▶ põldude kaardil.
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.

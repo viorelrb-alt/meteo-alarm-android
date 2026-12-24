@@ -1,12 +1,12 @@
-Leagan reatha: v.2.312 · 24.12.2026
+Leagan reatha: v.2.313 · 24.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@city Bailte|Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
+»@map Léarscáileanna|Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.312
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.312:
+»? Féach ar gach sonra|Sonraí · v.2.313
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.313:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@city Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
-»»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil. Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire.
+»»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil. Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire. Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
 »»@gear Socruithe|Roghchlár níos simplí.
 »»@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil. Taispeántar an réamhaisnéis láithreach; tagann na rabhaidh agus na crith talún ina dhiaidh. Iarrtar na rabhaidh gach 15 nóiméad ar a mhéad. San oíche, nuashonrú amháin san uair; agus nuair a dhíghlasáiltear an fón, má tá an aimsir níos sine ná 15 nóiméad.
 »»@layers Príomhscáileán|Ní chlúdaíonn cnaipí an fhóin é a thuilleadh.
@@ -23,6 +23,7 @@ Leagan reatha: v.2.312 · 24.12.2026
 @help CABHAIR
 - Rannóg amháin ag an am, le cuardach; taispeántar an toradh i lár an scáileáin.
 @map LÉARSCÁIL AIMSIRE
+- Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
 - Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire.
 - Léarscáileanna Ceapach, cuardaigh agus crith talún: ponc GPS, ⌖ agus sraitheanna ≡; ▶ ar léarscáil na gCeapach.
 - Is é an ponc gorm do ghuthán; láraíonn an cnaipe ⌖ an léarscáil ort.

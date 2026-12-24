@@ -1,12 +1,12 @@
-Aktuelle Version: v.2.312 · 24.12.2026
+Aktuelle Version: v.2.313 · 24.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@city Orte|Städte und Dörfer Europas und der USA sind in der App (Overture Maps, OpenStreetMap); wählst du ein Land, werden nur seine kleineren Orte geladen. Bei einem falschen Namen gibt es Vorschläge.
+»@map Karten|Ein Download zeigt den Prozentsatz, läuft außerhalb der App mit einer Meldung weiter und startet von selbst neu, sobald das Internet wieder da ist.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.312
-»» Kurz gesagt, was die Versionen 2.280 – 2.312 bringen:
+»? Alle Details ansehen|Details · v.2.313
+»» Kurz gesagt, was die Versionen 2.280 – 2.313 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst. Städte und Dörfer Europas und der USA sind in der App (Overture Maps, OpenStreetMap); wählst du ein Land, werden nur seine kleineren Orte geladen. Bei einem falschen Namen gibt es Vorschläge.
-»»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich. Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
+»»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich. Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort. Ein Download zeigt den Prozentsatz, läuft außerhalb der App mit einer Meldung weiter und startet von selbst neu, sobald das Internet wieder da ist.
 »»@gear Einstellungen|Ein einfacheres Menü.
 »»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation. Die Vorhersage erscheint sofort; Warnungen und Erdbeben folgen danach. Warnungen werden höchstens alle 15 Minuten abgefragt. Nachts eine Aktualisierung pro Stunde; auch beim Entsperren des Telefons, wenn das Wetter älter als 15 Minuten ist.
 »»@layers Hauptbildschirm|Die Tasten des Telefons verdecken ihn nicht mehr.
@@ -23,6 +23,7 @@ Aktuelle Version: v.2.312 · 24.12.2026
 @help HILFE
 - Ein Abschnitt nach dem anderen, mit Suche; der Treffer erscheint in der Bildschirmmitte.
 @map WETTERKARTE
+- Ein Download zeigt den Prozentsatz, läuft außerhalb der App mit einer Meldung weiter und startet von selbst neu, sobald das Internet wieder da ist.
 - Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
 - Karten Parzellen, Suche und Erdbeben: der GPS-Punkt, ⌖ und Ebenen ≡; ▶ auf der Parzellenkarte.
 - Der blaue Punkt ist dein Telefon; die Taste ⌖ zentriert die Karte auf dich.
