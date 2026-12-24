@@ -1,10 +1,8 @@
-Nuværende version: v.2.300 · 21.12.2026
+Nuværende version: v.2.301 · 24.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@widget Widgets|Byen følger telefonens position (standard) eller bliver på den valgte, for hver widget. Alle indstillinger i ét vindue, med forhåndsvisningen altid synlig.
-»@check Tilladelser|„Tillad altid“, så widgets følger din position med appen lukket.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.300
-»» Kort fortalt, hvad version 2.280 – 2.300 bringer:
+»? Se alle detaljer|Detaljer · v.2.301
+»» Kort fortalt, hvad version 2.280 – 2.301 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort.
 »»@gear Indstillinger|En enklere menu.

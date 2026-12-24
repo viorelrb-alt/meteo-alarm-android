@@ -1,10 +1,8 @@
-Version actuelle : v.2.300 · 21.12.2026
+Version actuelle : v.2.301 · 24.12.2026
 » En bref, ce qu’apporte cette version :
-»@widget Widgets|La localité suit la position du téléphone (par défaut) ou reste sur celle choisie, pour chaque widget. Tous les réglages dans une seule fenêtre, l'aperçu toujours visible.
-»@check Autorisations|« Toujours autoriser », pour que les widgets suivent ta position avec l'appli fermée.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.300
-»» En bref, ce qu’apportent les versions 2.280 – 2.300 :
+»? Voir tous les détails|Détails · v.2.301
+»» En bref, ce qu’apportent les versions 2.280 – 2.301 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes.
 »»@gear Paramètres|Un menu plus simple.

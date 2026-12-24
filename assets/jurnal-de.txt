@@ -1,10 +1,8 @@
-Aktuelle Version: v.2.300 · 21.12.2026
+Aktuelle Version: v.2.301 · 24.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@widget Widgets|Der Ort folgt der Position des Telefons (Standard) oder bleibt beim gewählten, für jedes Widget. Alle Einstellungen in einem Fenster, die Vorschau immer im Blick.
-»@check Berechtigungen|„Immer zulassen“, damit die Widgets bei geschlossener App deiner Position folgen.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.300
-»» Kurz gesagt, was die Versionen 2.280 – 2.300 bringen:
+»? Alle Details ansehen|Details · v.2.301
+»» Kurz gesagt, was die Versionen 2.280 – 2.301 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
 »»@gear Einstellungen|Ein einfacheres Menü.

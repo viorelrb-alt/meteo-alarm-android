@@ -1,10 +1,8 @@
-Praegune versioon: v.2.300 · 21.12.2026
+Praegune versioon: v.2.301 · 24.12.2026
 » Lühidalt, mida see versioon toob:
-»@widget Vidinad|Asula järgib telefoni asukohta (vaikimisi) või jääb valitule, iga vidina jaoks. Kõik seaded ühes aknas, eelvaade alati nähtaval.
-»@check Load|„Luba alati“, et vidinad järgiksid sinu asukohta suletud rakendusega.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.300
-»» Lühidalt, mida toovad versioonid 2.280 – 2.300:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.301
+»» Lühidalt, mida toovad versioonid 2.280 – 2.301:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused.
 »»@gear Seaded|Lihtsam menüü.

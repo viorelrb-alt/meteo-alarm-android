@@ -1,10 +1,8 @@
-Nykyinen versio: v.2.300 · 21.12.2026
+Nykyinen versio: v.2.301 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@widget Widgetit|Paikkakunta seuraa puhelimen sijaintia (oletus) tai pysyy valitulla, jokaisessa widgetissä. Kaikki asetukset yhdessä ikkunassa, esikatselu aina näkyvissä.
-»@check Luvat|”Salli aina”, jotta widgetit seuraavat sijaintiasi sovelluksen ollessa suljettuna.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.300
-»» Lyhyesti, mitä versiot 2.280 – 2.300 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.301
+»» Lyhyesti, mitä versiot 2.280 – 2.301 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
 »»@gear Asetukset|Yksinkertaisempi valikko.

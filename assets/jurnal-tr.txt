@@ -1,10 +1,8 @@
-Geçerli sürüm: v.2.300 · 21.12.2026
+Geçerli sürüm: v.2.301 · 24.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@widget Widget'lar|Yerleşim yeri telefonun konumunu izler (varsayılan) veya seçilende kalır, her widget için. Tüm ayarlar tek pencerede, önizleme hep görünür.
-»@check İzinler|“Her zaman izin ver”, böylece widget'lar uygulama kapalıyken konumunu izler.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.300
-»» Kısaca, 2.280 – 2.300 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.301
+»» Kısaca, 2.280 – 2.301 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı.
 »»@gear Ayarlar|Daha sade bir menü.

@@ -1,10 +1,8 @@
-Obecna wersja: v.2.300 · 21.12.2026
+Obecna wersja: v.2.301 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
-»@widget Widżety|Miejscowość podąża za pozycją telefonu (domyślnie) lub zostaje przy wybranej, dla każdego widżetu. Wszystkie ustawienia w jednym oknie, z podglądem zawsze widocznym.
-»@check Uprawnienia|„Zezwalaj zawsze”, aby widżety podążały za Twoją pozycją przy zamkniętej aplikacji.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.300
-»» W skrócie, co przynoszą wersje 2.280 – 2.300:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.301
+»» W skrócie, co przynoszą wersje 2.280 – 2.301:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach.
 »»@gear Ustawienia|Prostsze menu.

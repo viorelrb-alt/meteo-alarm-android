@@ -29,6 +29,7 @@ import java.util.Map;
 
 import ro.meteoalarm.android.core.Tr;
 import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.ListPlace;
 import ro.meteoalarm.android.core.Texts;
 import ro.meteoalarm.android.core.Warnings;
 import ro.meteoalarm.android.core.Weather;
@@ -848,10 +849,10 @@ public class Widget extends AppWidgetProvider {
 	/**
 	 * v4.10 (Viorel), the list widget, after the phone's weather widget. v5.33 (Viorel): in five
 	 * equal columns: the right two the list of the next 4 days (each day's short name, also for
-	 * tomorrow) or hours; the left three in six rows: the icon in rows 1–2 at the top right, the
-	 * temperature in rows 2–4 at the left (the icon gets smaller rather than touch it; the code
-	 * lines under it, the temperature smaller to make room), row 5 the weather at the right, row 6
-	 * the town at the left and high / low at the right (smaller to leave the town room, or none).
+	 * tomorrow) or hours; the left three in six rows. v2.301 (Viorel): rows 1–4 in two columns, the
+	 * temperature centred at the left, the large icon at the right (ListPlace); row 5 the weather at
+	 * the right, row 6 the town at the left and high / low at the right (smaller to leave the town
+	 * room, or none).
 	 */
 	private static void listLayout(Pen pen, Data d, Set st, String icon, String temp, String desc, String town) {
 		Weather w = d.w;
@@ -859,21 +860,14 @@ public class Widget extends AppWidgetProvider {
 		float tw = RW[6] + pen.ex, th = RH[6] + pen.ey, c5 = (tw - 2 * PAD) / 5, lw = 3 * c5 - 8f;
 		float L = PAD, R = PAD + lw, r6 = (th - 2 * PAD) / 6, y0 = PAD;
 		boolean warn = d.levels.length > 0 || d.event != null;
-		// Rows 2–4: the temperature (and the code lines under it).
-		float wh = warn ? 13f : 0, tTop = y0 + r6, tBot = y0 + 4 * r6 - wh;
-		float[] tb = pen.tempFitLeft(temp, L, (tTop + tBot) / 2, lw - 4f, (tBot - tTop) * 0.86f);
-		if (warn) pen.warnings(d, L + 2f, tb[2] + 5f, false);
-		// Rows 1–2: the icon at the top right, smaller when it would touch the temperature.
-		if (icon != null) {
-			float[] bx = box(icon);
-			float sz = Math.min(2 * r6 * 200 / (bx[3] - bx[1]), (lw / 2) * 200 / (bx[2] - bx[0]));
-			for (int k = 0; k < 40; k++) {
-				float left = R - sz * (bx[2] - bx[0]) / 200, bot = y0 + sz * (bx[3] - bx[1]) / 200;
-				if (left >= tb[0] + 3f || bot <= tb[1] - 3f || sz < 20f) break;
-				sz *= 0.95f;
-			}
-			pen.icon(icon, R - sz * bx[2] / 200, y0 - sz * bx[1] / 200, sz);
-		}
+		// Rows 1–4, in two columns (ListPlace): the temperature centred in the first, the code lines
+		// under it; the icon, as large as fits, centred in the second.
+		float wh = warn ? 13f : 0;
+		ListPlace at = new ListPlace(L, y0, lw, 4 * r6, wh, (3 * r6 - wh) * 0.86f,
+				pen.measure(1, temp), pen.measure(1, "°"), box(icon));
+		pen.temp(temp, at.left, at.base, at.size, at.size * 0.55f, at.base - at.size * 0.29f, 100000, false);
+		if (warn) pen.warnings(d, d.levels.length > 0 ? at.mid - (2 * 38.4f + 30.9f) / 2 : L + 2f, at.base + 5f, false);
+		if (icon != null) pen.icon(icon, at.iconX, at.iconY, at.iconSize);
 		// Rows 5–6: the weather; the town and high / low.
 		float ts = Math.max(9f, Math.min(15f, r6 * 0.62f)), b5 = y0 + 5 * r6 - r6 * 0.28f, b6 = y0 + 6 * r6 - r6 * 0.28f;
 		pen.text(desc, R, b5, ts, 1, 1f, 3, lw);
@@ -1102,16 +1096,6 @@ public class Widget extends AppWidgetProvider {
 			if (name == null || name.length() == 0) return 0;
 			float rr = size * 0.55f;
 			return rr * 2 + 4f + Math.min(measure(size, name), maxw - rr * 2 - 4f);
-		}
-
-		/** v5.33: the temperature as large as fits MAXW x MAXH, starting at LEFT, the digits' middle at CY. Returns { right, top, bottom }. */
-		float[] tempFitLeft(String t, float left, float cy, float maxw, float maxh) {
-			float sz = maxh / 0.72f;
-			float tw = measure(sz, t), dw = measure(sz * 0.55f, "°"), all = tw + dw + 1.5f;
-			if (all > maxw) sz = sz * maxw / all;
-			float base = cy + sz * 0.36f;
-			temp(t, left, base, sz, sz * 0.55f, base - sz * 0.29f, 100000, false);
-			return new float[] { left + Math.min(all, maxw), base - sz * 0.72f, base };
 		}
 
 		/** v5.32: the icon's drawing as large as fits MAXW x MAXH, its middle at CX CY. */

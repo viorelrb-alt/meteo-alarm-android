@@ -1,10 +1,8 @@
-Versiunea curentă: v.2.300 · 21.12.2026
+Versiunea curentă: v.2.301 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
-»@widget Widget-uri|Localitatea urmează poziția telefonului (implicit) sau rămâne pe cea aleasă, pentru fiecare widget. Toate setările într-o singură fereastră, cu previzualizarea mereu la vedere.
-»@check Permisiuni|„Permite tot timpul”, ca widgeturile să urmeze poziția cu aplicația închisă.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.300
-»» Pe scurt, ce aduce versiunea 2.280 – 2.300:
+»? Vezi toate detaliile|Detalii · v.2.301
+»» Pe scurt, ce aduce versiunea 2.280 – 2.301:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.

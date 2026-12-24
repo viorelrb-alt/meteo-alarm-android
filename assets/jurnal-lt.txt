@@ -1,10 +1,8 @@
-Dabartinė versija: v.2.300 · 21.12.2026
+Dabartinė versija: v.2.301 · 24.12.2026
 » Trumpai, ką atneša ši versija:
-»@widget Valdikliai|Vietovė seka telefono padėtį (numatyta) arba lieka pasirinktoje, kiekvienam valdikliui. Visi nustatymai viename lange, peržiūra visada matoma.
-»@check Leidimai|„Leisti visada“, kad valdikliai sektų jūsų padėtį uždarius programą.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.300
-»» Trumpai, ką atneša 2.280 – 2.300 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.301
+»» Trumpai, ką atneša 2.280 – 2.301 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose.
 »»@gear Nustatymai|Paprastesnis meniu.

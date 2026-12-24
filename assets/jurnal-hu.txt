@@ -1,10 +1,8 @@
-Jelenlegi verzió: v.2.300 · 21.12.2026
+Jelenlegi verzió: v.2.301 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
-»@widget Widgetek|A település követi a telefon helyzetét (alapértelmezett) vagy a választotton marad, minden widgetnél. Minden beállítás egy ablakban, az előnézet mindig látható.
-»@check Engedélyek|„Mindig engedélyezett”, hogy a widgetek bezárt alkalmazásnál is kövessék a helyzetedet.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.300
-»» Röviden, mit hoznak a 2.280 – 2.300 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.301
+»» Röviden, mit hoznak a 2.280 – 2.301 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy.
 »»@gear Beállítások|Egyszerűbb menü.

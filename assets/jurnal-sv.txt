@@ -1,10 +1,8 @@
-Nuvarande version: v.2.300 · 21.12.2026
+Nuvarande version: v.2.301 · 24.12.2026
 » Kort sagt, vad den här versionen ger:
-»@widget Widgetar|Orten följer telefonens position (standard) eller stannar på den valda, för varje widget. Alla inställningar i ett fönster, med förhandsvisningen alltid synlig.
-»@check Behörigheter|”Tillåt alltid”, så att widgetarna följer din position när appen är stängd.
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.300
-»» Kort sagt, vad version 2.280 – 2.300 ger:
+»? Visa alla detaljer|Detaljer · v.2.301
+»» Kort sagt, vad version 2.280 – 2.301 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor.
 »»@gear Inställningar|En enklare meny.
