@@ -1,12 +1,12 @@
-Nykyinen versio: v.2.312 · 24.12.2026
+Nykyinen versio: v.2.313 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@city Paikkakunnat|Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia.
+»@map Kartat|Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.312
-»» Lyhyesti, mitä versiot 2.280 – 2.312 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.313
+»» Lyhyesti, mitä versiot 2.280 – 2.313 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne. Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia.
-»»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan.
+»»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan. Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.
 »»@gear Asetukset|Yksinkertaisempi valikko.
 »»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen. Ennuste näkyy heti; varoitukset ja maanjäristykset tulevat perässä. Varoituksia pyydetään enintään 15 minuutin välein. Yöllä yksi päivitys tunnissa; myös puhelimen avauksen yhteydessä, jos sää on yli 15 minuuttia vanha.
 »»@layers Päänäyttö|Puhelimen painikkeet eivät enää peitä sitä.
@@ -23,6 +23,7 @@ Nykyinen versio: v.2.312 · 24.12.2026
 @help OHJE
 - Yksi osio kerrallaan, haulla; löydetty näkyy näytön keskellä.
 @map SÄÄKARTTA
+- Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.
 - Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan.
 - Lohkot-, haku- ja maanjäristyskartat: GPS-piste, ⌖ ja tasot ≡; ▶ Lohkot-kartalla.
 - Sininen piste on puhelimesi; ⌖-painike keskittää kartan sinuun.

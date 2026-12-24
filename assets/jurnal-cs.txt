@@ -1,12 +1,12 @@
-Současná verze: v.2.312 · 24.12.2026
+Současná verze: v.2.313 · 24.12.2026
 » Stručně, co přináší tato verze:
-»@city Obce|Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.
+»@map Mapy|Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.312
-»» Stručně, co přinášejí verze 2.280 – 2.312:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.313
+»» Stručně, co přinášejí verze 2.280 – 2.313:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
 »»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.
-»»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
+»»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci. Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
 »»@gear Nastavení|Jednodušší nabídka.
 »»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
 »»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
@@ -23,6 +23,7 @@ Současná verze: v.2.312 · 24.12.2026
 @help NÁPOVĚDA
 - Jedna sekce najednou, s hledáním; nalezené se zobrazí uprostřed obrazovky.
 @map MAPA POČASÍ
+- Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
 - Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
 - Mapy Parcely, hledání a zemětřesení: bod GPS, ⌖ a vrstvy ≡; ▶ na mapě Parcely.
 - Modrá tečka je tvůj telefon; tlačítko ⌖ vystředí mapu na tebe.

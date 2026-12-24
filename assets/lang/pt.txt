@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Sem internet: d
 Downloading the smaller localities of %s…	A transferir as localidades mais pequenas de %s…
 The smaller localities did not come. Towns and villages are in the app.	As localidades mais pequenas não chegaram. As cidades e aldeias estão na aplicação.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões.
+Downloading	A transferir
+Maps of %s	Mapas de %s
+The download did not come	A transferência não chegou
+Waiting for the internet	A aguardar internet
+What did not come is taken up by itself when the internet is back.	O que falta é retomado sozinho quando a internet voltar.
+kept without the waters	guardado sem as águas
+waiting for the server	a aguardar o servidor
+Downloads	Transferências
+No internet: it downloads by itself when the internet is back.	Sem internet: transfere sozinho quando a internet voltar.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Abre a lista das localidades; cada uma tem o seu ecrã principal, pela ordem da lista (a primeira: widgets e avisos). Lupa: o mapa com a pesquisa (primeiro o teu país), Adicionar; tocar no nome da localidade mostra a previsão. Um toque longo numa localidade ou o sinal de mover em cima abre a edição: marcas localidades, arrastas o sinal de mover de um cartão para cima ou para baixo, Etiqueta (Casa, Quinta ou um nome teu) e Apagar (nunca a última localidade).

@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Kein Internet: 
 Downloading the smaller localities of %s…	Kleinere Orte von %s werden heruntergeladen…
 The smaller localities did not come. Towns and villages are in the app.	Die kleineren Orte sind nicht angekommen. Städte und Dörfer sind in der App.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Städte und Dörfer Europas und der USA sind in der App (Overture Maps, OpenStreetMap); wählst du ein Land, werden nur seine kleineren Orte geladen. Bei einem falschen Namen gibt es Vorschläge.
+Downloading	Herunterladen
+Maps of %s	Karten von %s
+The download did not come	Der Download ist nicht angekommen
+Waiting for the internet	Warten auf Internet
+What did not come is taken up by itself when the internet is back.	Was fehlt, wird von selbst nachgeladen, sobald das Internet wieder da ist.
+kept without the waters	ohne Gewässer gespeichert
+waiting for the server	warte auf den Server
+Downloads	Downloads
+No internet: it downloads by itself when the internet is back.	Kein Internet: es wird von selbst geladen, sobald das Internet wieder da ist.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Ein Download zeigt den Prozentsatz, läuft außerhalb der App mit einer Meldung weiter und startet von selbst neu, sobald das Internet wieder da ist.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öffnet die Liste der Orte; jeder hat seinen eigenen Hauptbildschirm, in der Reihenfolge der Liste (der erste: Widgets und Mitteilungen). Lupe: die Karte mit der Suche (zuerst dein Land), Hinzufügen; Tippen auf den Ortsnamen zeigt die Vorhersage. Langes Drücken auf einen Ort oder das Verschiebezeichen oben öffnet die Bearbeitung: Orte abhaken, das Verschiebezeichen einer Karte nach oben oder unten ziehen, Etikett (Zuhause, Hof oder ein eigener Name) und Löschen (nie der letzte Ort).

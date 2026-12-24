@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Bez internetu: 
 Downloading the smaller localities of %s…	Stahují se menší obce: %s…
 The smaller localities did not come. Towns and villages are in the app.	Menší obce nepřišly. Města a vesnice jsou v aplikaci.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.
+Downloading	Stahování
+Maps of %s	Mapy: %s
+The download did not come	Stahování nepřišlo
+Waiting for the internet	Čekám na internet
+What did not come is taken up by itself when the internet is back.	Co chybí, se samo stáhne, až se vrátí internet.
+kept without the waters	uloženo bez vod
+waiting for the server	čekám na server
+Downloads	Stahování
+No internet: it downloads by itself when the internet is back.	Bez internetu: stáhne se samo, až se vrátí internet.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otevře seznam obcí; každá má svou hlavní obrazovku v pořadí seznamu (první: widgety a oznámení). Lupa: mapa s hledáním (nejdřív tvoje země), Přidat; klepnutí na název místa ukáže předpověď. Dlouhé podržení obce nebo značka přesunu nahoře otevře úpravy: zaškrtáváš obce, táhneš značku přesunu karty nahoru nebo dolů, Štítek (Domov, Farma nebo vlastní název) a Smazat (nikdy poslední obec).

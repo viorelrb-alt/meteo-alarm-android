@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Няма инт
 Downloading the smaller localities of %s…	Изтеглят се по-малките населени места в %s…
 The smaller localities did not come. Towns and villages are in the app.	По-малките населени места не дойдоха. Градовете и селата са в приложението.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Градовете и селата в Европа и САЩ са в приложението (Overture Maps, OpenStreetMap); като избереш държава, се изтеглят само по-малките населени места. При грешно име получаваш предложения.
+Downloading	Изтегляне
+Maps of %s	Карти на %s
+The download did not come	Изтеглянето не дойде
+Waiting for the internet	Чака се интернет
+What did not come is taken up by itself when the internet is back.	Липсващото се изтегля само, когато интернетът се върне.
+kept without the waters	запазено без водите
+waiting for the server	чакам сървъра
+Downloads	Изтегляния
+No internet: it downloads by itself when the internet is back.	Няма интернет: ще се изтегли само, когато интернетът се върне.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Изтеглянето показва процента, продължава извън приложението с известие и се подновява само, когато интернетът се върне.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Отваря списъка с населени места; всяко има свой основен екран, в реда на списъка (първото: уиджети и известия). Лупа: картата с търсене (първо твоята държава), Добави; докосване на името на мястото показва прогнозата. Продължително натискане върху населено място или знакът за преместване горе отваря редактирането: отмяташ места, плъзгаш знака за преместване на карта нагоре или надолу, Етикет (Вкъщи, Ферма или твое име) и Изтрий (никога последното място).

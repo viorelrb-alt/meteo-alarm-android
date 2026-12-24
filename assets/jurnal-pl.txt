@@ -1,12 +1,12 @@
-Obecna wersja: v.2.312 · 24.12.2026
+Obecna wersja: v.2.313 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
-»@city Miejscowości|Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi.
+»@map Mapy|Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.312
-»» W skrócie, co przynoszą wersje 2.280 – 2.312:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.313
+»» W skrócie, co przynoszą wersje 2.280 – 2.313:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi.
-»»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości.
+»»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości. Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
 »»@gear Ustawienia|Prostsze menu.
 »»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację. Prognoza pojawia się od razu; ostrzeżenia i trzęsienia ziemi przychodzą później. Ostrzeżenia są pobierane najwyżej co 15 minut. W nocy jedna aktualizacja na godzinę; także po odblokowaniu telefonu, jeśli pogoda jest starsza niż 15 minut.
 »»@layers Ekran główny|Przyciski telefonu już go nie zasłaniają.
@@ -23,6 +23,7 @@ Obecna wersja: v.2.312 · 24.12.2026
 @help POMOC
 - Jedna sekcja naraz, z wyszukiwaniem; wynik pojawia się na środku ekranu.
 @map MAPA POGODY
+- Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
 - Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości.
 - Mapy Działki, wyszukiwanie i trzęsienie ziemi: punkt GPS, ⌖ i warstwy ≡; ▶ na mapie Działek.
 - Niebieska kropka to twój telefon; przycisk ⌖ wyśrodkowuje mapę na tobie.

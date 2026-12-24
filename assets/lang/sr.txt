@@ -2231,3 +2231,14 @@ No internet: only the towns and villages of %s are on the phone.	Нема инт
 Downloading the smaller localities of %s…	Преузимају се мања места: %s…
 The smaller localities did not come. Towns and villages are in the app.	Мања места нису стигла. Градови и села су у апликацији.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Градови и села Европе и САД су у апликацији (Overture Maps, OpenStreetMap); кад изабереш земљу, преузимају се само мања места. За погрешно име добијаш предлоге.
+Downloading	Преузимање
+Maps of %s	Карте: %s
+The download did not come	Преузимање није стигло
+Waiting for the internet	Чекам интернет
+What did not come is taken up by itself when the internet is back.	Оно што недостаје преузима се само кад се интернет врати.
+kept without the waters	сачувано без вода
+waiting for the server	чекам сервер
+Downloads	Преузимања
+No internet: it downloads by itself when the internet is back.	Нема интернета: преузеће се само кад се интернет врати.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Преузимање показује проценат, наставља се ван апликације уз обавештење и само се покреће кад се интернет врати.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Отвара листу места; свако има свој главни екран, редоследом листе (прво: виџети и обавештења). Лупа: карта са претрагом (прво твоја земља), Додај; додир на име места приказује прогнозу. Дуги притисак на место или знак за премештање горе отвара уређивање: означаваш места, превлачиш знак за премештање картице горе или доле, Ознака (Кућа, Фарма или твој назив) и Обриши (никад последње место).

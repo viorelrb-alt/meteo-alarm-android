@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Nema interneta:
 Downloading the smaller localities of %s…	Preuzimaju se manja mjesta: %s…
 The smaller localities did not come. Towns and villages are in the app.	Manja mjesta nisu stigla. Gradovi i sela su u aplikaciji.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge.
+Downloading	Preuzimanje
+Maps of %s	Karte: %s
+The download did not come	Preuzimanje nije stiglo
+Waiting for the internet	Čekam internet
+What did not come is taken up by itself when the internet is back.	Ono što nedostaje samo se preuzima kad se internet vrati.
+kept without the waters	spremljeno bez voda
+waiting for the server	čekam poslužitelj
+Downloads	Preuzimanja
+No internet: it downloads by itself when the internet is back.	Nema interneta: preuzet će se samo kad se internet vrati.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Preuzimanje pokazuje postotak, nastavlja se izvan aplikacije uz obavijest i samo se pokreće kad se internet vrati.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otvara popis mjesta; svako ima svoj glavni zaslon, redoslijedom popisa (prvo: widgeti i obavijesti). Povećalo: karta s pretraživanjem (prvo tvoja zemlja), Dodaj; dodir na ime mjesta prikazuje prognozu. Dugi pritisak na mjesto ili znak za premještanje gore otvara uređivanje: označavaš mjesta, povlačiš znak za premještanje kartice gore ili dolje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši (nikad posljednje mjesto).

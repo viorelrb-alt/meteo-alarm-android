@@ -1,12 +1,12 @@
-Nuværende version: v.2.312 · 24.12.2026
+Nuværende version: v.2.313 · 24.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@city Byer|Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag.
+»@map Kort|En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.312
-»» Kort fortalt, hvad version 2.280 – 2.312 bringer:
+»? Se alle detaljer|Detaljer · v.2.313
+»» Kort fortalt, hvad version 2.280 – 2.313 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag.
-»»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by.
+»»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by. En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
 »»@gear Indstillinger|En enklere menu.
 »»@update Opdateringer|Hentes i browseren; Åbn starter installationen. Vejrudsigten vises med det samme; advarsler og jordskælv kommer bagefter. Advarsler hentes højst hvert 15. minut. Om natten én opdatering i timen; også når telefonen låses op, hvis vejret er ældre end 15 minutter.
 »»@layers Hovedskærm|Telefonens knapper dækker den ikke længere.
@@ -23,6 +23,7 @@ Nuværende version: v.2.312 · 24.12.2026
 @help HJÆLP
 - Én sektion ad gangen, med søgning; fundet vises midt på skærmen.
 @map VEJRKORT
+- En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
 - Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by.
 - Kortene Marker, søgning og jordskælv: GPS-prikken, ⌖ og lag ≡; ▶ på Marker-kortet.
 - Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.

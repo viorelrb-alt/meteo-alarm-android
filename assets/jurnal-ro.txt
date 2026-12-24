@@ -1,12 +1,12 @@
-Versiunea curentă: v.2.312 · 24.12.2026
+Versiunea curentă: v.2.313 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
-»@city Localități|Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.
+»@map Hărți|Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.312
-»» Pe scurt, ce aduce versiunea 2.280 – 2.312:
+»? Vezi toate detaliile|Detalii · v.2.313
+»» Pe scurt, ce aduce versiunea 2.280 – 2.313:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.
-»»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
+»»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate. Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
 »»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
 »»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
@@ -23,6 +23,7 @@ Versiunea curentă: v.2.312 · 24.12.2026
 @help AJUTOR
 - O secțiune odată, cu căutare; rezultatul apare în mijlocul ecranului.
 @map HARTĂ METEO
+- Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
 - Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
 - Hărțile Parcele, căutare și cutremur: punctul GPS, ⌖ și straturi ≡; ▶ pe harta Parcele.
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.

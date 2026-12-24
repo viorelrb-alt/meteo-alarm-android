@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Inget internet:
 Downloading the smaller localities of %s…	Laddar ned de mindre orterna i %s…
 The smaller localities did not come. Towns and villages are in the app.	De mindre orterna kom inte. Städer och byar finns i appen.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag.
+Downloading	Laddar ned
+Maps of %s	Kartor över %s
+The download did not come	Nedladdningen kom inte
+Waiting for the internet	Väntar på internet
+What did not come is taken up by itself when the internet is back.	Det som saknas hämtas av sig självt när internet är tillbaka.
+kept without the waters	sparad utan vatten
+waiting for the server	väntar på servern
+Downloads	Nedladdningar
+No internet: it downloads by itself when the internet is back.	Inget internet: det laddas ned av sig självt när internet är tillbaka.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öppnar listan över orter; varje ort har sin egen huvudskärm, i listans ordning (den första: widgetar och aviseringar). Förstoringsglas: kartan med sökning (ditt land först), Lägg till; tryck på ortens namn visar prognosen. Ett långt tryck på en ort eller flyttecknet överst öppnar redigeringen: bocka för orter, dra ett korts flyttecken uppåt eller nedåt, Etikett (Hem, Gård eller ett eget namn) och Ta bort (aldrig den sista orten).

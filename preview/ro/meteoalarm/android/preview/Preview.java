@@ -441,6 +441,7 @@ public final class Preview {
 		for (String o : a) if (o.startsWith("font=")) s.textBoost = Float.parseFloat(o.substring(5));
 		int bp = 0;
 		for (String o : a) if (o.startsWith("band=")) bp = Integer.parseInt(o.substring(5));
+		for (String o : a) if (o.equals("load")) { s.loadText = "Descărcare 45%"; s.loadTown = "Florența"; }
 		float[] f = Screen.fit(pw, ph - bp, s.tablet);
 		float lift = s.tablet || opts.contains(" nolift") ? 0 : bp > 0 && pw < ph ? 22 : 16;
 		float scale = f[0], cw = f[1], ch = f[2] + lift, ox = f[3], oy = f[4] + bp - lift * scale;

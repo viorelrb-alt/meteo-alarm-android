@@ -1,12 +1,12 @@
-Geçerli sürüm: v.2.312 · 24.12.2026
+Geçerli sürüm: v.2.313 · 24.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@city Yerler|Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
+»@map Haritalar|İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.312
-»» Kısaca, 2.280 – 2.312 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.313
+»» Kısaca, 2.280 – 2.313 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
-»»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün.
+»»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün. İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
 »»@gear Ayarlar|Daha sade bir menü.
 »»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
 »»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
@@ -23,6 +23,7 @@ Geçerli sürüm: v.2.312 · 24.12.2026
 @help YARDIM
 - Her seferinde bir bölüm, aramalı; bulunan ekranın ortasında gösterilir.
 @map HAVA HARITASI
+- İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
 - Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün.
 - Parseller, arama ve deprem haritaları: GPS noktası, ⌖ ve katmanlar ≡; Parseller haritasında ▶.
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.

@@ -1,12 +1,12 @@
-Version actuelle : v.2.312 · 24.12.2026
+Version actuelle : v.2.313 · 24.12.2026
 » En bref, ce qu’apporte cette version :
-»@city Localités|Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent.
+»@map Cartes|Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.312
-»» En bref, ce qu’apportent les versions 2.280 – 2.312 :
+»? Voir tous les détails|Détails · v.2.313
+»» En bref, ce qu’apportent les versions 2.280 – 2.313 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@city Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent.
-»»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes. Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche.
+»»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes. Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche. Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
 »»@gear Paramètres|Un menu plus simple.
 »»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation. Les prévisions s’affichent tout de suite ; les alertes et les séismes arrivent ensuite. Les alertes sont demandées au plus toutes les 15 minutes. La nuit, une mise à jour par heure ; aussi au déverrouillage du téléphone, si la météo date de plus de 15 minutes.
 »»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
@@ -23,6 +23,7 @@ Version actuelle : v.2.312 · 24.12.2026
 @help AIDE
 - Une section à la fois, avec recherche ; le résultat apparaît au milieu de l'écran.
 @map CARTE MÉTÉO
+- Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
 - Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche.
 - Cartes Parcelles, recherche et séisme : le point GPS, ⌖ et couches ≡ ; ▶ sur la carte Parcelles.
 - Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.

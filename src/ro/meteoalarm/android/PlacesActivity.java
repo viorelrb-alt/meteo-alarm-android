@@ -202,6 +202,7 @@ public final class PlacesActivity extends Activity {
 	@Override
 	protected void onPause() {
 		super.onPause();
+		ui.removeCallbacks(loadTick);
 		if (tools != null) tools.stop();
 		if (near != null) near.stop();
 	}
@@ -209,9 +210,32 @@ public final class PlacesActivity extends Activity {
 	@Override
 	protected void onResume() {
 		super.onResume();
+		ui.removeCallbacks(loadTick);
+		ui.post(loadTick);
 		if (tools != null && "map".equals(mode)) {
 			tools.start();
 			offline();
+		}
+	}
+
+	/** v2.313: the download lines of the Localities window, drawn again while the maps come. */
+	private boolean loadShown;
+	private final Runnable loadTick = new Runnable() {
+		public void run() {
+			boolean on = OffMaps.active(PlacesActivity.this) != null;
+			if ((on || loadShown) && "list".equals(mode)) redraw(root);
+			loadShown = on;
+			ui.postDelayed(this, 1000);
+		}
+	};
+
+	private void redraw(View v) {
+		if (v instanceof Row) {
+			v.requestLayout();
+			v.invalidate();
+		} else if (v instanceof android.view.ViewGroup) {
+			android.view.ViewGroup g = (android.view.ViewGroup) v;
+			for (int k = 0; k < g.getChildCount(); k++) redraw(g.getChildAt(k));
 		}
 	}
 
@@ -556,6 +580,7 @@ public final class PlacesActivity extends Activity {
 			if (o.temp.length() > 0) b.append(", ").append(o.temp.replace("°", " " + Tr.t("degrees", "grade")));
 			if (o.desc.length() > 0) b.append(", ").append(o.desc);
 			if (o.warn.length() > 0) b.append(", ").append(o.warn.toLowerCase());
+			if (load() != null) b.append(", ").append(load());
 			b.append(". ").append(Tr.t("Screen ", "Ecranul ")).append(idx + 1).append(Tr.t(" of ", " din ")).append(list.size());
 			if (mode.equals("sort") || mode.equals("select")) b.append(". ").append(Tr.t("Move: drag up or down", "Mută: trage în sus sau în jos"));
 			return b.toString();
@@ -578,12 +603,21 @@ public final class PlacesActivity extends Activity {
 			float h = px(16) + sp(21) + sp(14) * 1.35f + (hasWhen() || mode.equals("sort") ? sp(13) * 1.45f : 0) + sp(6) + px(14);
 			float tsz = sp(mode.equals("select") ? 28 : 34);
 			if (o.temp.length() > 0 && mode.equals("list")) h = Math.max(h, tsz * 1.2f + sp(14) * 1.4f + px(30));
-			h += warnH();
+			h += warnH() + loadH();
 			setMeasuredDimension(w, (int) Math.max(px(mode.equals("sort") ? 80 : 104), h));
 		}
 
 		private boolean hasWhen() {
 			return o.when.length() > 0 && !mode.equals("sort");
+		}
+
+		/** v2.313: what the town's download says, under its card (null: nothing). */
+		String load() {
+			return mode.equals("list") && idx < list.size() ? OffMaps.status(PlacesActivity.this, list.get(idx)) : null;
+		}
+
+		private float loadH() {
+			return load() != null ? sp(13) * 1.5f + px(8) : 0;
 		}
 
 		/** The height of the warning's line at the bottom (0 without a warning). */
@@ -731,7 +765,7 @@ public final class PlacesActivity extends Activity {
 				p.setTypeface(Fonts.bold(PlacesActivity.this));
 				p.setTextSize(tsz);
 				float tw = p.measureText(o.temp);
-				float top = (h - warnH()) / 2;
+				float top = (h - warnH() - loadH()) / 2;
 				float base = mode.equals("select") ? top + tsz * 0.36f : top + tsz * 0.1f;
 				text(c, true, tsz, o.temp, right, base, ink, Paint.Align.RIGHT);
 				float left = right - tw;
@@ -775,7 +809,7 @@ public final class PlacesActivity extends Activity {
 			}
 			if (o.warn.length() > 0) {
 				// the whole width of the card, on the last line
-				float fs = sp(11.5f), wy = h - px(14) - fs * 0.45f;
+				float fs = sp(11.5f), wy = h - px(14) - fs * 0.45f - loadH();
 				float full = w - px(16) - x;
 				p.setTypeface(Fonts.bold(PlacesActivity.this));
 				p.setTextSize(fs);
@@ -786,6 +820,21 @@ public final class PlacesActivity extends Activity {
 				c.drawRoundRect(new RectF(x, wy - fs * 1.05f, x + tw + px(16), wy + fs * 0.45f), px(9), px(9), p);
 				text(c, true, fs, t, x + px(8), wy, dark ? mix(bg, 0xFFFFFFFF, 0.35f) : ink, Paint.Align.LEFT);
 			}
+			drawLoad(c, x, w, h);
+		}
+
+		private void drawLoad(Canvas c, float x, float w, float h) {
+			String s = load();
+			if (s == null) return;
+			float base = h - px(16);
+			text(c, true, sp(13), fitText(s, w - x - px(16), true, sp(13)), x, base, ink, Paint.Align.LEFT);
+			Cities.City t = list.get(idx);
+			OffMaps.Job j = OffMaps.job(t);
+			if (j == null || j.done()) return;
+			p.setColor(edge);
+			c.drawRoundRect(new RectF(x, h - px(10), w - px(16), h - px(6)), px(2), px(2), p);
+			p.setColor(accent);
+			c.drawRoundRect(new RectF(x, h - px(10), x + (w - px(16) - x) * j.percent() / 100f, h - px(6)), px(2), px(2), p);
 		}
 
 		private void text(Canvas c, boolean bold, float size, String s, float x, float base, int color, Paint.Align a) {
@@ -1580,6 +1629,12 @@ public final class PlacesActivity extends Activity {
 		lowWatch = new View.OnLayoutChangeListener() {
 			public void onLayoutChange(View v, int l, int t, int r2, int b2, int ol, int ot, int or, int ob) {
 				if (!"map".equals(mode) || regionFab == null) return;
+				final boolean up = b2 - t < getResources().getDisplayMetrics().heightPixels * 0.72f;
+				if (up != keysUp) ui.post(new Runnable() {
+					public void run() {
+						compact(up);
+					}
+				});
 				final int vis = b2 - t < px(300) ? View.GONE : View.VISIBLE;
 				if (regionFab.getVisibility() == vis) return;
 				ui.post(new Runnable() {
@@ -2150,10 +2205,13 @@ public final class PlacesActivity extends Activity {
 
 	/** The button of a town already in the list; abroad without its maps, it offers them. */
 	private void listed(Cities.City c) {
-		boolean offer = OffMaps.offered(this, c) && !OffMaps.has(this, c) && (OffMaps.job(c) == null || OffMaps.job(c).done());
-		addBtn.setText(offer ? Tr.t("Download", "Descarcă") : "✓ " + Tr.t("In the list", "În listă"));
+		// After a failed try the "Try again" of the card stands for it.
+		boolean offer = OffMaps.offered(this, c) && !OffMaps.has(this, c) && OffMaps.job(c) == null;
+		// v2.313 (Viorel 24.12): a town already in the list needs no buttons; only missing maps are offered.
+		addBtn.setText(Tr.t("Download", "Descarcă"));
 		addBtn.setEnabled(offer);
-		addBtn.setAlpha(offer ? 1f : 0.6f);
+		addBtn.setAlpha(1f);
+		((View) addBtn.getParent()).setVisibility(offer && !keysUp ? View.VISIBLE : View.GONE);
 		addBtn.requestLayout(); // the new text is fitted again
 	}
 
@@ -2227,7 +2285,10 @@ public final class PlacesActivity extends Activity {
 			if (highlightAfter()) added(askFor);
 			return;
 		}
-		if (!NetJob.online(this)) toast(Tr.t("No internet: it downloads by itself when the app starts with internet.", "Fără internet: se descarcă singură când pornești aplicația cu internet."));
+		if (!NetJob.online(this)) toast(Tr.t("No internet: it downloads by itself when the internet is back.", "Fără internet: se descarcă singură când revine internetul."));
+		// Android 13: the notification with the percentage needs a yes.
+		if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED)
+			requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, 41);
 		job = OffMaps.start(this, askFor);
 		listed(askFor);
 		steps();
@@ -2240,27 +2301,44 @@ public final class PlacesActivity extends Activity {
 
 	/** The lines of the download on the card, drawn again while it runs. */
 	private void steps() {
+		ui.removeCallbacks(again);
 		if (job == null || !"map".equals(mode) || found == null || !found.same(job.c)) return;
+		job = OffMaps.job(job.c) != null ? OffMaps.job(job.c) : job;
 		String[] p = parts(job.c);
 		steps.removeAllViews();
 		steps.setPadding(0, px(8), 0, 0);
-		steps.setVisibility(View.VISIBLE);
-		step(Tr.t("The 5-day forecast", "Prognoza pe 5 zile"), foundData != null && foundData.forecast != null ? OffMaps.OK : foundData == null ? OffMaps.RUN : OffMaps.FAIL);
-		for (int i = 0; i < 3; i++) step(p[i], job.st[i]);
+		steps.setVisibility(keysUp ? View.GONE : View.VISIBLE);
+		step(Tr.t("The 5-day forecast", "Prognoza pe 5 zile"), foundData != null && foundData.forecast != null ? OffMaps.OK : foundData == null ? OffMaps.RUN : OffMaps.FAIL, -1);
+		for (int i = 0; i < 3; i++) step(p[i], job.st[i], i);
+		mini();
 		if (job.done()) {
-			steps.addView(text(job.ok() ? Tr.t("All kept. The map works without internet too.", "Totul e salvat. Harta merge și fără internet.")
-					: Tr.t("What did not come is taken up by itself at the next start with internet.", "Ce nu a venit se reia singur la următoarea pornire cu internet."), 14.5f, dim, false), lp(-1, -2, 6, 0));
+			boolean ok = job.ok();
+			steps.addView(text(ok ? Tr.t("All kept. The map works without internet too.", "Totul e salvat. Harta merge și fără internet.")
+					: Tr.t("What did not come is taken up by itself when the internet is back.", "Ce nu a venit se reia singur când revine internetul."), 14.5f, dim, false), lp(-1, -2, 6, 0));
+			if (!ok) {
+				final Cities.City c = job.c;
+				TextView retry = bigButton(Tr.t("Try again", "Reîncearcă"), false);
+				retry.setOnClickListener(new View.OnClickListener() {
+					public void onClick(View v) {
+						job = OffMaps.start(PlacesActivity.this, c);
+						steps();
+					}
+				});
+				steps.addView(retry, new LinearLayout.LayoutParams(-1, px(48)));
+			}
 			listed(job.c);
 			return;
 		}
-		ui.postDelayed(new Runnable() {
-			public void run() {
-				steps();
-			}
-		}, 800);
+		ui.postDelayed(again, 800);
 	}
 
-	private void step(String what, int st) {
+	private final Runnable again = new Runnable() {
+		public void run() {
+			steps();
+		}
+	};
+
+	private void step(String what, int st, int part) {
 		LinearLayout l = new LinearLayout(this);
 		l.setGravity(Gravity.CENTER_VERTICAL);
 		l.setMinimumHeight(px(32));
@@ -2269,16 +2347,60 @@ public final class PlacesActivity extends Activity {
 			android.widget.ProgressBar b = new android.widget.ProgressBar(this);
 			if (Build.VERSION.SDK_INT >= 21) b.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(accent));
 			i = b;
-		} else i = new IconView(st == OffMaps.OK ? "check" : st == OffMaps.FAIL ? "x" : "search", st == OffMaps.OK ? accent : dim);
+		} else i = new IconView(st == OffMaps.OK ? "check" : st == OffMaps.FAIL || st == OffMaps.DRY ? "x" : "search", st == OffMaps.OK ? accent : dim);
 		if (st == OffMaps.WAIT) i.setVisibility(View.INVISIBLE);
 		l.addView(i, new LinearLayout.LayoutParams(px(20), px(20)));
 		TextView a = fit(what, 15, ink, false, 3);
 		a.setPadding(px(10), 0, px(8), 0);
 		l.addView(a, new LinearLayout.LayoutParams(0, -2, 1));
-		String s = st == OffMaps.OK ? Tr.t("kept", "salvat") : st == OffMaps.FAIL ? Tr.t("did not come", "nu a venit") : st == OffMaps.RUN ? Tr.t("downloading…", "se descarcă…") : Tr.t("waiting", "așteaptă");
-		l.addView(text(s, 13.5f, dim, false));
+		String s = st == OffMaps.OK ? Tr.t("kept", "salvat") : st == OffMaps.DRY ? Tr.t("kept without the waters", "salvat fără ape")
+				: st == OffMaps.FAIL ? Tr.t("did not come", "nu a venit") : st == OffMaps.RUN ? running(part) : Tr.t("waiting", "așteaptă");
+		TextView state = text(s, 13.5f, dim, false);
+		state.setMaxWidth(px(150));
+		state.setGravity(Gravity.RIGHT);
+		l.addView(state);
 		l.setContentDescription(what + ", " + s);
 		steps.addView(l, lp(-1, -2, 2, 2));
+		if (st == OffMaps.FAIL && part >= 0 && job.why[part] != null) {
+			TextView w = text(job.why[part], 13f, dim, false);
+			w.setPadding(px(30), 0, 0, 0);
+			steps.addView(w, lp(-1, -2, 0, 2));
+		}
+	}
+
+	/** v2.313: what the running part does: waiting for the server, or how much came and for how long. */
+	private String running(int part) {
+		if (part < 0 || job.since[part] == 0) return Tr.t("downloading…", "se descarcă…");
+		long secs = (System.currentTimeMillis() - job.since[part]) / 1000;
+		if (part == OffMaps.PLACES) return Tr.t("downloading…", "se descarcă…") + " " + secs + " s";
+		if (job.bytes[part] == 0) return Tr.t("waiting for the server", "aștept serverul") + " " + secs + " s";
+		String mb = job.bytes[part] < 104858 ? Math.max(1, job.bytes[part] / 1024) + " KB" : String.format(Locale.US, "%.1f MB", job.bytes[part] / 1048576.0).replace('.', Tr.dot());
+		return mb + " · " + secs + " s";
+	}
+
+	/** v2.313: the keyboard is open (portrait or landscape). */
+	private boolean keysUp;
+	/** The one line of the card while the keyboard is open. */
+	private TextView mini;
+
+	private void mini() {
+		if (mini == null) return;
+		String s = found == null ? null : OffMaps.status(this, found);
+		mini.setText(s == null ? "" : s);
+		mini.setVisibility(keysUp && s != null ? View.VISIBLE : View.GONE);
+	}
+
+	/** v2.313 (Viorel 24.12): with the keyboard open the card holds only the name and the download. */
+	private void compact(boolean up) {
+		keysUp = up;
+		if (!"map".equals(mode) || card == null || found == null || card.getChildCount() == 0) return;
+		for (int k = 1; k < card.getChildCount(); k++) card.getChildAt(k).setVisibility(View.GONE);
+		if (!up) {
+			if (has(found)) listed(found);
+			else if (addBtn != null) ((View) addBtn.getParent()).setVisibility(View.VISIBLE);
+			if (job != null) steps();
+		}
+		mini();
 	}
 
 	// --- v2.310: the map without internet -------------------------------------------------------------
@@ -2449,7 +2571,12 @@ public final class PlacesActivity extends Activity {
 		final TextView now = text("…", 34, ink, true);
 		now.setGravity(Gravity.RIGHT);
 		top.addView(now);
+		top.setMinimumHeight(px(48));
 		card.addView(top);
+		mini = text("", 15, ink, false);
+		mini.setPadding(0, px(6), 0, 0);
+		mini.setVisibility(View.GONE);
+		card.addView(mini);
 		final TextView more = text("", 14, dim, false);
 		more.setVisibility(View.GONE);
 		more.setPadding(0, px(8), 0, 0);
@@ -2460,24 +2587,24 @@ public final class PlacesActivity extends Activity {
 		card.addView(steps);
 		LinearLayout two = new LinearLayout(this);
 		two.setPadding(0, px(14), 0, 0);
-		final TextView det = bigButton(Tr.t("Details", "Detalii"), false);
 		final TextView add = bigButton("+ " + Tr.t("Add", "Adaugă"), true);
 		final boolean already = has(c);
 		addBtn = add;
-		if (already) listed(c);
-		LinearLayout.LayoutParams l1 = new LinearLayout.LayoutParams(0, px(48), 1);
-		l1.setMargins(0, 0, px(10), 0);
-		two.addView(det, l1);
 		two.addView(add, new LinearLayout.LayoutParams(0, px(48), 1));
 		card.addView(two);
+		if (already) listed(c);
 		card.setVisibility(View.VISIBLE);
 		job = OffMaps.job(c);
 		if (job != null && !job.done()) steps();
 		else job = null;
+		if (keysUp) compact(true);
 		offline();
-		det.setOnClickListener(new View.OnClickListener() {
+		// v2.313: a tap on the name shows the forecast of the next days.
+		top.setClickable(true);
+		top.setFocusable(true);
+		top.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
-				more.setVisibility(more.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
+				if (!keysUp) more.setVisibility(more.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
 			}
 		});
 		add.setOnClickListener(new View.OnClickListener() {

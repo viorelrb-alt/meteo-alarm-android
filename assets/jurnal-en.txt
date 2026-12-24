@@ -1,12 +1,12 @@
-Current version: v.2.312 · 24.12.2026
+Current version: v.2.313 · 24.12.2026
 » In short, what this version brings:
-»@city Towns|The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.
+»@map Maps|A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.
 =- Design|minor improvements.
-»? See all details|Details · v.2.312
-»» In short, what versions 2.280 – 2.312 bring:
+»? See all details|Details · v.2.313
+»» In short, what versions 2.280 – 2.313 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them. The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.
-»»@map Maps|Layers, legend and ▶ the same on all maps. Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality.
+»»@map Maps|Layers, legend and ▶ the same on all maps. Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality. A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.
 »»@gear Settings|A simpler menu.
 »»@update Updates|Downloaded in the browser; its Open starts the install. The forecast shows at once; warnings and earthquakes follow. Warnings are asked at most every 15 minutes. At night, one update an hour; also when the phone is unlocked, if the weather is older than 15 minutes.
 »»@layers Main screen|The phone’s buttons no longer cover it.
@@ -23,6 +23,7 @@ Current version: v.2.312 · 24.12.2026
 @help HELP
 - One section at a time, with search; the find shows in the middle of the screen.
 @map WEATHER MAP
+- A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.
 - Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality.
 - Parcels, search and earthquake maps: the GPS dot, ⌖ and ≡ layers; ▶ on the Parcels map.
 - The blue dot is your phone; the ⌖ button centres the map on you.

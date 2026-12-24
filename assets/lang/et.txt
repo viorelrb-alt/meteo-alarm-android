@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Internetti pole
 Downloading the smaller localities of %s…	Laaditakse väiksemaid asulaid: %s…
 The smaller localities did not come. Towns and villages are in the app.	Väiksemad asulad ei jõudnud kohale. Linnad ja külad on rakenduses.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
+Downloading	Allalaadimine
+Maps of %s	Kaardid: %s
+The download did not come	Allalaadimine ei jõudnud kohale
+Waiting for the internet	Ootan internetti
+What did not come is taken up by itself when the internet is back.	Puuduv laaditakse ise, kui internet on tagasi.
+kept without the waters	salvestatud ilma veekogudeta
+waiting for the server	ootan serverit
+Downloads	Allalaadimised
+No internet: it downloads by itself when the internet is back.	Internetti pole: laaditakse ise, kui internet on tagasi.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avab asulate loendi; igal asulal on oma pea-ekraan loendi järjekorras (esimene: vidinad ja teated). Luup: kaart otsinguga (kõigepealt sinu riik), Lisa; asula nime puudutus näitab ilmateadet. Pikk vajutus asulal või ülal olev teisaldusmärk avab muutmise: märgid asulaid, lohistad kaardi teisaldusmärki üles või alla, Silt (Kodu, Talu või sinu enda nimi) ja Kustuta (mitte kunagi viimane asula).

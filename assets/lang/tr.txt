@@ -2231,3 +2231,14 @@ No internet: only the towns and villages of %s are on the phone.	İnternet yok: 
 Downloading the smaller localities of %s…	%s küçük yerleşim yerleri indiriliyor…
 The smaller localities did not come. Towns and villages are in the app.	Küçük yerleşim yerleri gelmedi. Şehirler ve köyler uygulamada.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
+Downloading	İndiriliyor
+Maps of %s	%s haritaları
+The download did not come	İndirme gelmedi
+Waiting for the internet	İnternet bekleniyor
+What did not come is taken up by itself when the internet is back.	Eksik kalanlar internet geri gelince kendiliğinden indirilir.
+kept without the waters	sular olmadan kaydedildi
+waiting for the server	sunucu bekleniyor
+Downloads	İndirilenler
+No internet: it downloads by itself when the internet is back.	İnternet yok: internet geri gelince kendiliğinden indirilir.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Yerleşim yerleri listesini açar; her birinin liste sırasına göre kendi ana ekranı vardır (ilki: widget'lar ve bildirimler). Büyüteç: arama ile harita (önce kendi ülken), Ekle; yerin adına dokununca tahmin görünür. Bir yerleşim yerine uzun basmak veya üstteki taşıma işareti düzenlemeyi açar: yerleri işaretlersin, bir kartın taşıma işaretini yukarı ya da aşağı sürüklersin, Etiket (Ev, Çiftlik veya kendi adın) ve Sil (son yer asla).

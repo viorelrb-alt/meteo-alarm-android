@@ -2297,3 +2297,14 @@ No internet: only the towns and villages of %s are on the phone.	Pas d'internet 
 Downloading the smaller localities of %s…	Téléchargement des petites localités de %s…
 The smaller localities did not come. Towns and villages are in the app.	Les petites localités ne sont pas arrivées. Les villes et villages sont dans l'application.
 The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent.
+Downloading	Téléchargement
+Maps of %s	Cartes de %s
+The download did not come	Le téléchargement n'est pas arrivé
+Waiting for the internet	En attente d'internet
+What did not come is taken up by itself when the internet is back.	Ce qui manque reprend tout seul quand internet revient.
+kept without the waters	enregistré sans les eaux
+waiting for the server	en attente du serveur
+Downloads	Téléchargements
+No internet: it downloads by itself when the internet is back.	Pas d'internet : le téléchargement se fera tout seul au retour d'internet.
+A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
+Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Ouvre la liste des localités ; chacune a son propre écran principal, dans l'ordre de la liste (la première : widgets et notifications). Loupe : la carte avec la recherche (ton pays d'abord), Ajouter ; toucher le nom de la localité affiche les prévisions. Un appui long sur une localité ou le signe de déplacement en haut ouvre la modification : cocher des localités, faire glisser le signe de déplacement d'une carte vers le haut ou le bas, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer (jamais la dernière localité).
