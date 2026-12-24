@@ -2285,3 +2285,11 @@ Voivodeship	Vojvodskap
 Community	Gemenskap
 Municipality	Kommun
 Region	Region
+Not in %s. Found elsewhere:	Inte i %s. Hittad någon annanstans:
+Did you mean:	Menade du:
+No locality with this name	Ingen ort med det namnet
+The online search did not answer	Sökningen online svarade inte
+No internet: the localities of %s are not on the phone.	Inget internet: orterna i %s finns inte i telefonen.
+Downloading the localities of %s…	Laddar ned orterna i %s…
+The list of localities did not come.	Ortslistan kom inte.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	När du väljer ett land laddas dess orter ned; väljer du en region visas de i listan. Vid fel namn får du förslag.

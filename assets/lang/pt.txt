@@ -2285,3 +2285,11 @@ Voivodeship	Voivodato
 Community	Comunidade
 Municipality	Município
 Region	Região
+Not in %s. Found elsewhere:	Não fica em %s. Encontrado noutro lugar:
+Did you mean:	Talvez procures:
+No locality with this name	Nenhuma localidade com este nome
+The online search did not answer	A pesquisa online não respondeu
+No internet: the localities of %s are not on the phone.	Sem internet: as localidades de %s não estão no telemóvel.
+Downloading the localities of %s…	A transferir as localidades de %s…
+The list of localities did not come.	A lista de localidades não chegou.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Ao escolheres um país, as suas localidades são transferidas; ao escolheres uma região, aparecem na lista. Se o nome estiver errado, recebes sugestões.

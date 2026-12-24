@@ -2285,3 +2285,11 @@ Voivodeship	Vojevoodkond
 Community	Kogukond
 Municipality	Vald
 Region	Piirkond
+Not in %s. Found elsewhere:	Pole piirkonnas %s. Leitud mujalt:
+Did you mean:	Kas mõtlesid:
+No locality with this name	Selle nimega asulat pole
+The online search did not answer	Veebiotsing ei vastanud
+No internet: the localities of %s are not on the phone.	Internetti pole: piirkonna %s asulaid telefonis pole.
+Downloading the localities of %s…	Laaditakse asulaid: %s…
+The list of localities did not come.	Asulate loend ei jõudnud kohale.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Riigi valimisel laaditakse alla selle asulad; piirkonna valimisel kuvatakse need loendis. Vale nime korral saad soovitusi.

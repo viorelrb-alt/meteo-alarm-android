@@ -2285,3 +2285,11 @@ Voivodeship	Vojvodstvo
 Community	Skupnost
 Municipality	Občina
 Region	Regija
+Not in %s. Found elsewhere:	Ni v %s. Najdeno drugje:
+Did you mean:	Si mislil(a):
+No locality with this name	Ni kraja s tem imenom
+The online search did not answer	Spletno iskanje ni odgovorilo
+No internet: the localities of %s are not on the phone.	Ni interneta: kraji iz %s niso v telefonu.
+Downloading the localities of %s…	Prenašam kraje: %s…
+The list of localities did not come.	Seznam krajev ni prispel.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Ko izbereš državo, se prenesejo njeni kraji; ko izbereš regijo, so na seznamu. Pri napačnem imenu dobiš predloge.

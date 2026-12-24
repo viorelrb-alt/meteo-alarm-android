@@ -1,12 +1,11 @@
-Současná verze: v.2.310 · 24.12.2026
+Současná verze: v.2.311 · 24.12.2026
 » Stručně, co přináší tato verze:
-»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
-»@map Mapa bez internetu|Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
+»@city Obce|Po výběru země se stáhnou její obce; po výběru regionu se zobrazí v seznamu. Při chybném názvu dostaneš návrhy.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.310
-»» Stručně, co přinášejí verze 2.280 – 2.310:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.311
+»» Stručně, co přinášejí verze 2.280 – 2.311:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
-»»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
+»»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Po výběru země se stáhnou její obce; po výběru regionu se zobrazí v seznamu. Při chybném názvu dostaneš návrhy.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
 »»@gear Nastavení|Jednodušší nabídka.
 »»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
@@ -30,6 +29,7 @@ Současná verze: v.2.310 · 24.12.2026
 - Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
 - Sloupec vrstev, legenda a ▶ jako na mapě Pozemky; ▶ přehraje hodiny kolem okamžiku stisknutí.
 @city OBCE
+- Po výběru země se stáhnou její obce; po výběru regionu se zobrazí v seznamu. Při chybném názvu dostaneš návrhy.
 - Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
 - Dlouhé podržení: zaškrtnutí, přesun značkou přesunu, Štítek (Domov, Farma nebo vlastní název) a Smazat.
 @bell OZNÁMENÍ

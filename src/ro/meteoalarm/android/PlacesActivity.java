@@ -1199,6 +1199,16 @@ public final class PlacesActivity extends Activity {
 		LinearLayout.LayoutParams nl = lp(-2, -2, 0, 10);
 		nl.gravity = Gravity.CENTER_HORIZONTAL;
 		bottom.addView(nameNote, nl);
+		// v2.311: while the localities of the country chosen are coming.
+		listPill = text("", 15, ink, true);
+		listPill.setGravity(Gravity.CENTER);
+		listPill.setPadding(px(18), px(10), px(18), px(10));
+		listPill.setBackground(round(Glass.alpha(page, 0.97f), px(22), edge));
+		listPill.setVisibility(View.GONE);
+		if (Build.VERSION.SDK_INT >= 19) listPill.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+		LinearLayout.LayoutParams lpl = lp(-2, -2, 0, 10);
+		lpl.gravity = Gravity.CENTER_HORIZONTAL;
+		bottom.addView(listPill, lpl);
 		results = new LinearLayout(this);
 		results.setOrientation(LinearLayout.VERTICAL);
 		results.setBackground(round(Glass.alpha(page, 0.97f), px(20), edge));
@@ -1487,7 +1497,7 @@ public final class PlacesActivity extends Activity {
 	private boolean chosen;
 	private Lands.Div div;
 	private View meFab;
-	private TextView regionFab, landFab, offPill, nameNote;
+	private TextView regionFab, landFab, offPill, nameNote, listPill;
 	/** The list open over the search: 0 none, 1 the countries (or states), 2 the divisions. */
 	private int listOpen;
 	private NearPanel near;
@@ -1627,6 +1637,7 @@ public final class PlacesActivity extends Activity {
 		map.setZoom(12);
 		map.center(l.lat, l.lon);
 		Log.i(this, "LOC", "căutare în țara: " + l.area + ", harta la " + l.en);
+		fetchList(l);
 	}
 
 	private void chipText() {
@@ -1730,14 +1741,13 @@ public final class PlacesActivity extends Activity {
 			// The whole division on the screen.
 			double span = Math.max(d.e - d.w, (d.n - d.s) * 1.4);
 			map.setMark(Double.NaN, Double.NaN);
-			map.setZoom(Math.max(5, Math.min(12, Math.log(360 / Math.max(0.05, span)) / Math.log(2) + 1)));
+			// v2.311: never farther than where the names are written.
+			map.setZoom(Math.max(8.05, Math.min(12, Math.log(360 / Math.max(0.05, span)) / Math.log(2) + 1)));
 			map.center((d.s + d.n) / 2, (d.w + d.e) / 2);
 		}
-		String t = q.getText().toString();
-		if (t.trim().length() >= 2) {
-			++searchSeq;
-			search(t, true);
-		}
+		++searchSeq;
+		if (d != null) fetchShape(land, d);
+		if (d != null || q.getText().toString().trim().length() >= 2) search(q.getText().toString(), true);
 	}
 
 	private static boolean isTown(String cls) {
@@ -1764,72 +1774,287 @@ public final class PlacesActivity extends Activity {
 			showResults(got, null, 200);
 			return;
 		}
+		final Lands.Land in = land;
+		final Lands.Div part = div;
 		if (t.length() < 2) {
-			results.setVisibility(View.GONE);
-			offline();
+			// v2.311: a region, province or state chosen lists its localities, the big ones first.
+			if (part != null) showResults(inDivision(in, part), null, 150);
+			else {
+				results.setVisibility(View.GONE);
+				offline();
+			}
 			return;
 		}
 		final String f = stem(Warnings.fold(t));
-		final Lands.Land in = land;
-		final Lands.Div part = div;
-		final List<Cities.City> local = new ArrayList<Cities.City>();
-		List<List<Cities.City>> own = new ArrayList<List<Cities.City>>();
-		if (in.us()) own.addAll(cities.usStates.values());
-		else if (in.area.equals("ro")) own.addAll(cities.byCounty.values());
-		else own.addAll(cities.abroad.values());
-		String st = in.us() ? Cities.stateName(in.area.substring(3)) : "";
-		for (List<Cities.City> l : own) for (Cities.City c : l) {
-			if (c.lat == 0 && c.lon == 0 || !c.country.equals(in.country()) || in.us() && !c.county.equals(st) || part != null && !part.holds(c.lat, c.lon)) continue;
-			if (Warnings.fold(c.name).startsWith(f) && !contains(local, c)) local.add(c);
-		}
-		ro.meteoalarm.android.core.Villages v = in.area.equals("ro") ? Places.villages(this) : Places.lists(this).get(in.area);
-		if (v != null) for (int i = 0; i < v.size && local.size() < 12; i++) {
-			if (part != null && !part.holds(v.lat(i), v.lon(i)) || !Warnings.fold(v.name(i)).startsWith(f)) continue;
-			Cities.City c = new Cities.City(in.country(), v.county(i), v.name(i), Math.round(v.lat(i) * 10000) / 10000.0, Math.round(v.lon(i) * 10000) / 10000.0, "");
-			if (!contains(local, c)) local.add(c);
+		final List<Cities.City> local = new ArrayList<Cities.City>(), far = new ArrayList<Cities.City>();
+		for (Cities.City c : onPhone(in)) {
+			if (!Warnings.fold(c.name).startsWith(f) && !Warnings.fold(c.match).startsWith(f)) continue;
+			List<Cities.City> to = part == null || inPart(part, c.lat, c.lon) ? local : far;
+			if (to.size() < 12 && !contains(to, c)) to.add(c);
 		}
 		showResults(local, null, 12);
 		if (!online || t.length() < 3) return;
 		final int seq = searchSeq;
 		new Thread(new Runnable() {
 			public void run() {
-				final List<Cities.City> got = new ArrayList<Cities.City>();
+				final List<Cities.City> got = new ArrayList<Cities.City>(), other = new ArrayList<Cities.City>();
 				String note = null;
+				boolean answered = false;
 				try {
 					String lang = Tr.lang().equals("us") ? "en" : Tr.lang();
 					String u = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&limit=20&accept-language=" + lang + "&countrycodes=" + in.country()
 							+ "&q=" + URLEncoder.encode(in.us() && !in.area.equals("us-DC") ? t + ", " + Cities.stateName(in.area.substring(3)) : t, "UTF-8");
-					if (part != null) u += "&bounded=1&viewbox=" + part.w + "," + part.n + "," + part.e + "," + part.s;
-					org.json.JSONArray a = new org.json.JSONArray(get(u));
-					for (int k = 0; k < a.length(); k++) {
-						org.json.JSONObject o = a.getJSONObject(k);
-						if (!isTown(o.optString("addresstype", o.optString("type", "")))) continue;
-						Cities.City c = fromOsm(o);
-						String own = localName(o);
-						if (c == null || !Warnings.fold(c.name).startsWith(f) && !Warnings.fold(own).startsWith(f) || contains(got, c)) continue;
-						if (got.isEmpty() && own.length() > 0 && !in.lang.equals(lang) && !own.equalsIgnoreCase(c.name)) note = own;
-						got.add(c);
+					// First inside the division; nothing there: the whole country, shown as elsewhere.
+					for (int go = part == null ? 1 : 0; go < 2 && got.isEmpty(); go++) {
+						if (go == 1 && part != null) Thread.sleep(1100); // at most one search a second
+						if (seq != searchSeq) return;
+						org.json.JSONArray a = new org.json.JSONArray(get(go == 0 ? u + "&bounded=1&viewbox=" + part.w + "," + part.n + "," + part.e + "," + part.s : u));
+						answered = true;
+						for (int k = 0; k < a.length(); k++) {
+							org.json.JSONObject o = a.getJSONObject(k);
+							if (!isTown(o.optString("addresstype", o.optString("type", "")))) continue;
+							Cities.City c = fromOsm(o);
+							String own = localName(o);
+							if (c == null || !Warnings.fold(c.name).startsWith(f) && !Warnings.fold(own).startsWith(f)) continue;
+							List<Cities.City> to = part == null || inPart(part, c.lat, c.lon) ? got : other;
+							if (contains(to, c)) continue;
+							if (to.isEmpty() && got.isEmpty() && own.length() > 0 && !in.lang.equals(lang) && !own.equalsIgnoreCase(c.name)) note = own;
+							to.add(c);
+						}
 					}
-					Log.i(PlacesActivity.this, "LOC", "căutare „" + t + "” în " + in.area + (part == null ? "" : ", " + part.name) + ": " + got.size() + " locuri (OpenStreetMap)");
+					Log.i(PlacesActivity.this, "LOC", "căutare „" + t + "” în " + in.area + (part == null ? "" : ", " + part.name) + ": " + got.size() + " locuri"
+							+ (other.isEmpty() ? "" : ", " + other.size() + " în altă parte") + " (OpenStreetMap)");
 				} catch (Exception e) {
 					Log.w(PlacesActivity.this, "LOC", "căutarea pe OpenStreetMap a eșuat: " + Fetcher.reason(e, false));
 				}
 				final String say = note;
+				final boolean heard = answered;
 				ui.post(new Runnable() {
 					public void run() {
 						if (seq != searchSeq || !"map".equals(mode)) return;
 						// OpenStreetMap's come first: they have the region and the app's language.
-						List<Cities.City> l = new ArrayList<Cities.City>(got);
-						for (Cities.City c : local) {
-							boolean dup = contains(l, c);
-							for (Cities.City o : got) dup |= CompassPanel.km(o.lat, o.lon, c.lat, c.lon) < 6 && (Warnings.fold(o.name).equals(Warnings.fold(c.name)) || Warnings.fold(o.match).endsWith("/" + Warnings.fold(c.name)));
-							if (!dup) l.add(c);
+						List<Cities.City> l = join(got, local);
+						if (!l.isEmpty()) {
+							showResults(l, say, 12);
+							return;
 						}
-						showResults(l, say, 12);
+						List<Cities.City> away = join(other, far);
+						if (!away.isEmpty() && part != null) {
+							showResults(away, say, 12);
+							head(Tr.t("Not in %s. Found elsewhere:", "Nu e în %s. E în altă parte:").replace("%s", part.name));
+							return;
+						}
+						List<Cities.City> like = likes(in, t);
+						showResults(like, null, 3);
+						if (!like.isEmpty()) head(Tr.t("Did you mean:", "Poate cauți:"));
+						head(heard ? Tr.t("No locality with this name", "Nicio localitate cu acest nume") : Tr.t("The online search did not answer", "Căutarea online nu a răspuns"));
 					}
 				});
 			}
 		}).start();
+	}
+
+	/** FIRST, then those of MORE that are not the same place. */
+	private List<Cities.City> join(List<Cities.City> first, List<Cities.City> more) {
+		List<Cities.City> l = new ArrayList<Cities.City>(first);
+		for (Cities.City c : more) {
+			boolean dup = contains(l, c);
+			for (Cities.City o : first)
+				dup |= CompassPanel.km(o.lat, o.lon, c.lat, c.lon) < 6 && (Warnings.fold(o.name).equals(Warnings.fold(c.name))
+						|| Warnings.fold(o.match).endsWith("/" + Warnings.fold(c.name)) || c.match.length() > 0 && Warnings.fold(o.match).endsWith("/" + Warnings.fold(c.match)));
+			if (!dup) l.add(c);
+		}
+		return l;
+	}
+
+	/** A grey row above the results (the last added is on top). */
+	private void head(String s) {
+		TextView v = text(s, 14.5f, dim, true);
+		v.setPadding(px(18), px(12), px(16), px(8));
+		results.addView(v, 0, new LinearLayout.LayoutParams(-1, -2));
+		results.setVisibility(View.VISIBLE);
+	}
+
+	/**
+	 * The localities of the country (or US state) L on the phone, the big ones first; each one's
+	 * match is its name in its own country, when that is another one.
+	 */
+	private List<Cities.City> onPhone(Lands.Land l) {
+		// Kept while the same lists are there: a whole country has many thousand localities.
+		if (l == phoneLand && phoneVersion == Places.version) return phone;
+		Places.lists(this);
+		phoneLand = l;
+		phoneVersion = Places.version;
+		return phone = read(l);
+	}
+
+	private Lands.Land phoneLand;
+	private int phoneVersion;
+	private List<Cities.City> phone;
+
+	private List<Cities.City> read(Lands.Land l) {
+		List<Cities.City> out = new ArrayList<Cities.City>();
+		List<List<Cities.City>> own = new ArrayList<List<Cities.City>>();
+		if (l.us()) own.addAll(cities.usStates.values());
+		else if (l.area.equals("ro")) own.addAll(cities.byCounty.values());
+		else own.addAll(cities.abroad.values());
+		String st = l.us() ? Cities.stateName(l.area.substring(3)) : "";
+		ro.meteoalarm.android.core.Villages v = l.area.equals("ro") ? Places.villages(this) : Places.lists(this).get(l.area);
+		for (List<Cities.City> x : own) for (Cities.City c : x)
+			if ((c.lat != 0 || c.lon != 0) && c.country.equals(l.country()) && (!l.us() || c.county.equals(st))) out.add(c);
+		if (v != null) for (int r = 0; r < 4; r++) for (int i = 0; i < v.size; i++)
+			if (v.rank(i) == r) out.add(new Cities.City(l.country(), v.county(i), v.name(i), Math.round(v.lat(i) * 10000) / 10000.0, Math.round(v.lon(i) * 10000) / 10000.0, v.alt(i)));
+		return out;
+	}
+
+	private List<Cities.City> inDivision(Lands.Land l, Lands.Div d) {
+		List<Cities.City> out = new ArrayList<Cities.City>();
+		java.util.Set<String> seen = new java.util.HashSet<String>();
+		for (Cities.City c : onPhone(l))
+			if (inPart(d, c.lat, c.lon) && seen.add(Warnings.fold(c.name))) {
+				out.add(c);
+				if (out.size() >= 150) break;
+			}
+		return out;
+	}
+
+	/** The names on the phone close to what was typed (a letter or two apart), the closest first. */
+	private List<Cities.City> likes(Lands.Land l, String typed) {
+		String f = Warnings.fold(typed);
+		int most = f.length() >= 6 ? 2 : f.length() >= 4 ? 1 : 0;
+		List<List<Cities.City>> by = new ArrayList<List<Cities.City>>();
+		for (int i = 0; i <= most; i++) by.add(new ArrayList<Cities.City>());
+		if (most > 0) for (Cities.City c : onPhone(l)) {
+			int d = apart(f, Warnings.fold(c.name), most);
+			if (c.match.length() > 0 && c.match.indexOf('/') < 0) d = Math.min(d, apart(f, Warnings.fold(c.match), most));
+			if (d <= most && !contains(by.get(d), c)) by.get(d).add(c);
+		}
+		List<Cities.City> out = new ArrayList<Cities.City>();
+		for (List<Cities.City> x : by) for (Cities.City c : x) if (out.size() < 3 && !contains(out, c)) out.add(c);
+		return out;
+	}
+
+	/** How many letters to add, take out or change to get from A to B; more than MOST counts as MOST + 1. */
+	static int apart(String a, String b, int most) {
+		if (Math.abs(a.length() - b.length()) > most) return most + 1;
+		int[] was = new int[b.length() + 1], now = new int[b.length() + 1];
+		for (int j = 0; j <= b.length(); j++) was[j] = j;
+		for (int i = 1; i <= a.length(); i++) {
+			now[0] = i;
+			int low = i;
+			for (int j = 1; j <= b.length(); j++) {
+				now[j] = Math.min(Math.min(was[j] + 1, now[j - 1] + 1), was[j - 1] + (a.charAt(i - 1) == b.charAt(j - 1) ? 0 : 1));
+				low = Math.min(low, now[j]);
+			}
+			if (low > most) return most + 1;
+			int[] x = was;
+			was = now;
+			now = x;
+		}
+		return Math.min(was[b.length()], most + 1);
+	}
+
+	// --- v2.311: the list of the country chosen, and the division's boundary -------------------------
+
+	private ro.meteoalarm.android.core.Area shape;
+	private Lands.Div shapeOf;
+
+	/** Inside the division D: by its boundary when it came, else by its box. */
+	private boolean inPart(Lands.Div d, double lat, double lon) {
+		if (!d.holds(lat, lon)) return false;
+		ro.meteoalarm.android.core.Area a = shapeOf == d ? shape : null;
+		return a == null || a.holds(lat, lon, 0);
+	}
+
+	private void fetchShape(final Lands.Land l, final Lands.Div d) {
+		if (shapeOf == d || !NetJob.online(this)) return;
+		new Thread(new Runnable() {
+			public void run() {
+				try {
+					org.json.JSONArray a = new org.json.JSONArray(get("https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.005&limit=1&featureType=state&countrycodes="
+							+ l.country() + "&q=" + URLEncoder.encode(d.name, "UTF-8")));
+					if (a.length() == 0) return;
+					@SuppressWarnings("unchecked")
+					java.util.Map<String, Object> g = (java.util.Map<String, Object>) ro.meteoalarm.android.core.Json.parse(a.getJSONObject(0).getJSONObject("geojson").toString());
+					final ro.meteoalarm.android.core.Area got = ro.meteoalarm.android.core.Area.fromGeoJson(g);
+					// Another place of the same name is not taken: the box's middle part must be in it.
+					final org.json.JSONObject o = a.getJSONObject(0);
+					if (got == null || !d.holds(o.optDouble("lat", 0), o.optDouble("lon", 0))) return;
+					ui.post(new Runnable() {
+						public void run() {
+							if (div != d || !"map".equals(mode)) return;
+							shape = got;
+							shapeOf = d;
+							if (listOpen == 0 && q.getText().toString().trim().length() < 2 && results.getVisibility() == View.VISIBLE) search("", false);
+						}
+					});
+				} catch (Exception e) {
+					Log.w(PlacesActivity.this, "LOC", "limita " + d.name + " nu a venit: " + Fetcher.reason(e, false));
+				}
+			}
+		}).start();
+	}
+
+	/** The pill that says the list of the country is coming (or did not). */
+	private void listNote(String s, int ms) {
+		ui.removeCallbacks(listOff);
+		if (listPill == null) return;
+		listPill.setText(s);
+		listPill.setVisibility(s.length() == 0 ? View.GONE : View.VISIBLE);
+		if (ms > 0) ui.postDelayed(listOff, ms);
+	}
+
+	private final Runnable listOff = new Runnable() {
+		public void run() {
+			listPill.setVisibility(View.GONE);
+		}
+	};
+
+	private Runnable listLater;
+
+	/** v2.311: the country or state chosen: its localities come to the phone, when they are not there. */
+	private void fetchList(final Lands.Land l) {
+		listNote("", 0);
+		if (listLater != null) ui.removeCallbacks(listLater);
+		final String a = Places.area(l.country(), l.us() ? Cities.stateName(l.area.substring(3)) : "");
+		if (a == null || Places.has(this, a)) return;
+		final String name = landName(l);
+		if (!NetJob.online(this)) {
+			listNote(Tr.t("No internet: the localities of %s are not on the phone.", "Fără internet: localitățile din %s nu sunt în telefon.").replace("%s", name), 5000);
+			return;
+		}
+		listNote(Tr.t("Downloading the localities of %s…", "Se descarcă localitățile din %s…").replace("%s", name), 0);
+		final android.content.Context app = getApplicationContext();
+		// A country only passed by while looking through the list is not downloaded.
+		listLater = new Runnable() {
+			public void run() {
+				new Thread(new Runnable() {
+					public void run() {
+						boolean ok = false;
+						try {
+							Places.browse(app, a);
+							ok = true;
+						} catch (Exception e) {
+							Log.w(app, "LOCALITĂȚI", "lista " + a + " nu a venit: " + Fetcher.reason(e, false));
+						}
+						final boolean done = ok;
+						ui.post(new Runnable() {
+							public void run() {
+								if (land != l || !"map".equals(mode)) return;
+								if (!done) {
+									listNote(Tr.t("The list of localities did not come.", "Lista localităților nu a venit."), 5000);
+									return;
+								}
+								listNote("", 0);
+								map.invalidate();
+								if (listOpen == 0 && card.getVisibility() != View.VISIBLE && (div != null || q.getText().toString().trim().length() >= 2)) search(q.getText().toString(), true);
+							}
+						});
+					}
+				}).start();
+			}
+		};
+		ui.postDelayed(listLater, 1200);
 	}
 
 	/** For 5 seconds: "În italiană: Firenze". */
@@ -1880,7 +2105,7 @@ public final class PlacesActivity extends Activity {
 						county = d.name;
 					}
 				}
-				final Cities.City got = new Cities.City(c.country, county.length() > 0 ? county : c.name, c.name, c.lat, c.lon, county + "/" + c.name);
+				final Cities.City got = new Cities.City(c.country, county.length() > 0 ? county : c.name, c.name, c.lat, c.lon, county + "/" + (c.match.length() > 0 && c.match.indexOf('/') < 0 ? c.match : c.name));
 				ui.post(new Runnable() {
 					public void run() {
 						if (seq == searchSeq && "map".equals(mode)) showPlace(got);

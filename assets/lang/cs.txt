@@ -2285,3 +2285,11 @@ Voivodeship	Vojvodství
 Community	Společenství
 Municipality	Obec
 Region	Region
+Not in %s. Found elsewhere:	Není v %s. Nalezeno jinde:
+Did you mean:	Měl(a) jsi na mysli:
+No locality with this name	Žádná obec s tímto názvem
+The online search did not answer	Online hledání neodpovědělo
+No internet: the localities of %s are not on the phone.	Bez internetu: obce z %s nejsou v telefonu.
+Downloading the localities of %s…	Stahují se obce: %s…
+The list of localities did not come.	Seznam obcí nepřišel.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Po výběru země se stáhnou její obce; po výběru regionu se zobrazí v seznamu. Při chybném názvu dostaneš návrhy.

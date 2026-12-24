@@ -2285,3 +2285,11 @@ Voivodeship	Vaivadija
 Community	Bendruomenė
 Municipality	Savivaldybė
 Region	Regionas
+Not in %s. Found elsewhere:	Ne %s. Rasta kitur:
+Did you mean:	Gal ieškai:
+No locality with this name	Vietovės tokiu pavadinimu nėra
+The online search did not answer	Paieška internete neatsakė
+No internet: the localities of %s are not on the phone.	Nėra interneto: %s vietovių telefone nėra.
+Downloading the localities of %s…	Atsisiunčiamos vietovės: %s…
+The list of localities did not come.	Vietovių sąrašas neatėjo.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Pasirinkus šalį, atsisiunčiamos jos vietovės; pasirinkus regioną, jos rodomos sąraše. Klaidingam pavadinimui siūlomi variantai.

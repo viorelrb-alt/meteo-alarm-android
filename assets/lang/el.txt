@@ -2285,3 +2285,11 @@ Voivodeship	Βοεβοδάτο
 Community	Κοινότητα
 Municipality	Δήμος
 Region	Περιφέρεια
+Not in %s. Found elsewhere:	Όχι στην περιοχή %s. Βρέθηκε αλλού:
+Did you mean:	Μήπως εννοείς:
+No locality with this name	Καμία τοποθεσία με αυτό το όνομα
+The online search did not answer	Η αναζήτηση online δεν απάντησε
+No internet: the localities of %s are not on the phone.	Χωρίς internet: οι τοποθεσίες (%s) δεν είναι στο τηλέφωνο.
+Downloading the localities of %s…	Λήψη των τοποθεσιών: %s…
+The list of localities did not come.	Ο κατάλογος των τοποθεσιών δεν ήρθε.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Όταν επιλέγεις χώρα, κατεβαίνουν οι τοποθεσίες της· όταν επιλέγεις περιφέρεια, εμφανίζονται στη λίστα. Σε λάθος όνομα λαμβάνεις προτάσεις.

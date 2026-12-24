@@ -2285,3 +2285,11 @@ Voivodeship	Vojvodat
 Community	Komunità
 Municipality	Muniċipalità
 Region	Reġjun
+Not in %s. Found elsewhere:	Mhux f'%s. Instab x'imkien ieħor:
+Did you mean:	Forsi qed tfittex:
+No locality with this name	M'hemmx lokalità b'dan l-isem
+The online search did not answer	It-tiftix online ma weġibx
+No internet: the localities of %s are not on the phone.	Bla internet: il-lokalitajiet ta' %s mhumiex fit-telefon.
+Downloading the localities of %s…	Qed jitniżżlu l-lokalitajiet ta' %s…
+The list of localities did not come.	Il-lista tal-lokalitajiet ma waslitx.
+When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Meta tagħżel pajjiż, jitniżżlu l-lokalitajiet tiegħu; meta tagħżel reġjun, jidhru fil-lista. Għal isem żbaljat tirċievi suġġerimenti.

@@ -1,12 +1,11 @@
-Trenutačna verzija: v.2.310 · 24.12.2026
+Trenutačna verzija: v.2.311 · 24.12.2026
 » Ukratko, što donosi ova verzija:
-»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
-»@map Karta bez interneta|Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu.
+»@city Mjesta|Kad odabereš državu, preuzimaju se njezina mjesta; kad odabereš regiju, pojavljuju se na popisu. Za pogrešno ime dobiješ prijedloge.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.310
-»» Ukratko, što donose verzije 2.280 – 2.310:
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.311
+»» Ukratko, što donose verzije 2.280 – 2.311:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
-»»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
+»»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Kad odabereš državu, preuzimaju se njezina mjesta; kad odabereš regiju, pojavljuju se na popisu. Za pogrešno ime dobiješ prijedloge.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama. Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu.
 »»@gear Postavke|Jednostavniji izbornik.
 »»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju. Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
@@ -30,6 +29,7 @@ Trenutačna verzija: v.2.310 · 24.12.2026
 - Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
 - Stupac slojeva, legenda i ▶ kao na karti Parcele; ▶ pušta sate oko trenutka pritiska.
 @city MJESTA
+- Kad odabereš državu, preuzimaju se njezina mjesta; kad odabereš regiju, pojavljuju se na popisu. Za pogrešno ime dobiješ prijedloge.
 - Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
 - Dugi pritisak: označi, premjesti znakom za premještanje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši.
 @bell OBAVIJESTI
