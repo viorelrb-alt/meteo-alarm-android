@@ -23,6 +23,8 @@ final class Prepared {
 	static final String BASE = "https://github.com/viorelrb-alt/meteo-alarm-android/releases/download/harti-v1/";
 	/** The Google Doc with "file=id" lines (the Drive back-up); empty until it is made. */
 	static final String DRIVE_DOC = "";
+	/** The Drive document id given by index.txt ("#drive=ID" line), so it can change without a new version. */
+	private static String driveDoc = DRIVE_DOC;
 	private static final long INDEX_MS = 6L * 3600 * 1000;
 	private static Map<String, String[]> ix;
 	private static long ixAt;
@@ -80,6 +82,7 @@ final class Prepared {
 		try {
 			Map<String, String[]> m = new HashMap<String, String[]>();
 			for (String l : new String(bytes(BASE + "index.txt", 4 << 20), "UTF-8").split("\n")) {
+				if (l.startsWith("#drive=")) driveDoc = l.substring(7).trim();
 				String[] p = l.trim().split("\\|");
 				if (p.length >= 3) m.put(p[0], new String[] { p[1], p[2] });
 			}
@@ -96,16 +99,16 @@ final class Prepared {
 	/** True when we have the prepared file NAME. */
 	static boolean has(String name) {
 		Map<String, String[]> m = index();
-		return m != null && m.containsKey(name);
+		return (m != null && m.containsKey(name)) || driveId(name) != null;
 	}
 
 	/** The Drive id of NAME (from the back-up document), null when none. */
 	private static synchronized String driveId(String name) {
-		if (DRIVE_DOC.length() == 0) return null;
+		if (driveDoc.length() == 0) return null;
 		try {
 			if (drive == null) {
 				Map<String, String> m = new HashMap<String, String>();
-				for (String l : new String(bytes("https://docs.google.com/document/d/" + DRIVE_DOC + "/export?format=txt", 1 << 20), "UTF-8").split("\n")) {
+				for (String l : new String(bytes("https://docs.google.com/document/d/" + driveDoc + "/export?format=txt", 1 << 20), "UTF-8").split("\n")) {
 					int k = l.indexOf('=');
 					if (k > 0) m.put(l.substring(0, k).trim(), l.substring(k + 1).trim());
 				}
@@ -124,11 +127,11 @@ final class Prepared {
 	static boolean get(Context ctx, String name, File dest, OffMaps.Job j, int part) throws IOException {
 		Map<String, String[]> m = index();
 		String[] e = m == null ? null : m.get(name);
-		if (e == null) return false;
-		long total = Long.parseLong(e[0]);
-		IOException last = null;
-		String[] urls = { BASE + name, null };
 		String id = driveId(name);
+		if (e == null && id == null) return false;
+		long total = e == null ? -1 : Long.parseLong(e[0]);
+		IOException last = null;
+		String[] urls = { e == null ? null : BASE + name, null };
 		if (id != null) urls[1] = "https://drive.google.com/uc?export=download&id=" + id;
 		for (String u : urls) {
 			if (u == null) continue;
@@ -138,6 +141,7 @@ final class Prepared {
 				c.setConnectTimeout(15000);
 				c.setReadTimeout(30000);
 				if (c.getResponseCode() != 200) throw new IOException("HTTP " + c.getResponseCode());
+				long size = e != null && u.startsWith(BASE) ? total : c.getContentLengthLong();
 				MessageDigest md = MessageDigest.getInstance("SHA-256");
 				InputStream in = c.getInputStream();
 				FileOutputStream o = new FileOutputStream(tmp);
@@ -150,14 +154,15 @@ final class Prepared {
 					got += n;
 					if (j != null) {
 						j.bytes[part] = got;
-						j.done[part] = total > 0 ? Math.min(0.99f, (float) got / total) : 0f;
+						j.done[part] = size > 0 ? Math.min(0.99f, (float) got / size) : Math.min(0.9f, got / 20e6f);
 					}
 				}
 				o.close();
 				c.disconnect();
 				StringBuilder h = new StringBuilder();
 				for (byte x : md.digest()) h.append(String.format("%02x", x & 255));
-				if (got != total || !h.toString().equalsIgnoreCase(e[1])) throw new IOException("the file " + name + " is not whole");
+				boolean github = e != null && u.startsWith(BASE);
+				if (github ? (got != total || !h.toString().equalsIgnoreCase(e[1])) : got < 1000) throw new IOException("the file " + name + " is not whole");
 				dest.delete();
 				if (!tmp.renameTo(dest)) throw new IOException("cannot save " + name);
 				if (j != null) j.done[part] = 1f;
