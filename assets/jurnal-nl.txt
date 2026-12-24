@@ -1,10 +1,10 @@
-Huidige versie: v.2.321 · 24.12.2026
+Huidige versie: v.2.322 · 24.12.2026
 » Kort gezegd, wat deze versie brengt:
 »@map Navigatie|Routes over wegen naar de 3 dichtstbijzijnde plaatsen, met pijl, afstand en coördinaten, vanaf de kompasknop; begeleiding met scherm uit; het alarmnummer van je land; de wegen van het gebied downloaden zichzelf zodra er internet is.
 »@city Plaatsen|Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.321
-»» Kort gezegd, wat versies 2.280 – 2.321 brengen:
+»? Bekijk alle details|Details · v.2.322
+»» Kort gezegd, wat versies 2.280 – 2.322 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk. Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats. Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.

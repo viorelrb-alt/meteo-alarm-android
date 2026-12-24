@@ -1,10 +1,10 @@
-Version actuelle : v.2.321 · 24.12.2026
+Version actuelle : v.2.322 · 24.12.2026
 » En bref, ce qu’apporte cette version :
 »@map Navigation|Itinéraires par les routes vers les 3 localités les plus proches, avec flèche, distance et coordonnées, depuis le bouton boussole ; guidage écran éteint ; le numéro d'urgence de ton pays ; les routes de la zone se téléchargent seules quand internet apparaît.
 »@city Localités|Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.321
-»» En bref, ce qu’apportent les versions 2.280 – 2.321 :
+»? Voir tous les détails|Détails · v.2.322
+»» En bref, ce qu’apportent les versions 2.280 – 2.322 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@city Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent. Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes. Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche. Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.

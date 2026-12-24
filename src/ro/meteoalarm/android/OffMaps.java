@@ -352,9 +352,11 @@ final class OffMaps {
 		String pid = Prepared.id(ctx, c.country, c.lat, c.lon);
 		String sname = pid + "-s.map";
 		boolean prep = pid != null && Prepared.has(sname);
-		// v2.321 (Viorel 24.12): our maps first (GitHub for Italy and Romania, else Google Drive); OpenStreetMap
-		// only where we have none, or when the phone is in that country and ours did not come.
-		if (prep) {
+		// v2.322 (Viorel 24.12): Italy and Romania: GitHub first. The other countries: OpenStreetMap first, and
+		// our file from Google Drive when it does not answer in 2 minutes. Away from the country, when ours
+		// did not come, nothing more is asked: the map downloads on arrival.
+		boolean gh = prep && Prepared.onGithub(sname);
+		if (gh) {
 			try {
 				prepared(ctx, j, pid, sname, f);
 				return true;
@@ -362,7 +364,7 @@ final class OffMaps {
 				if (!here(ctx, c)) throw x;
 				j.done[STREETS] = 0f;
 			}
-		}
+		} else if (prep) j.limit = 120000;
 		double dla = TOWN_KM / 111.2, dlo = dla / Math.cos(Math.toRadians(c.lat));
 		OffMap m = new OffMap(OffMap.TOWN, c.name, c.lat - dla, c.lon - dlo, c.lat + dla, c.lon + dlo);
 		String bb = box(m);
@@ -371,9 +373,16 @@ final class OffMaps {
 					+ bb + ";way[\"railway\"=\"rail\"][!\"service\"]" + bb + ";);out geom;", m, 3, null, j, STREETS);
 			if (n < 5) throw new IOException("only " + n + " streets");
 		} catch (Exception e) {
+			if (prep && !gh) {
+				j.limit = 0;
+				j.done[STREETS] = 0f;
+				prepared(ctx, j, pid, sname, f); // OpenStreetMap did not answer: our file from Drive
+				return true;
+			}
 			if (f.exists()) return false; // the streets kept before stay
 			throw e;
 		}
+		j.limit = 0;
 		j.done[STREETS] = 0.8f;
 		boolean wet = waters(ctx, "(way[\"waterway\"~\"^(river|canal)$\"]" + bb + ";way[\"natural\"~\"^(water|coastline)$\"]" + bb + ";relation[\"natural\"=\"water\"]" + bb + ";);", m, 5, null, j, STREETS);
 		save(ctx, m, f);
