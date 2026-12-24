@@ -2368,3 +2368,6 @@ fire	brandkår
 police	polis
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Kartan kunde inte hämtas nu. Den hämtas av sig själv när du kommer till området %s.
 The trip diary (country, internet, maps) stays 60 days.	Resedagboken (land, internet, kartor) sparas i 60 dagar.
+Working out the way…	Beräknar rutten…
+Looking for the roads…	Letar efter vägar…
+Straight line	Fågelvägen

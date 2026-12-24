@@ -2368,3 +2368,6 @@ fire	gasilci
 police	policija
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Zemljevida zdaj ni bilo mogoče prenesti. Prenesel se bo sam, ko prispeš na območje %s.
 The trip diary (country, internet, maps) stays 60 days.	Dnevnik potovanja (država, internet, zemljevidi) se hrani 60 dni.
+Working out the way…	Izračun poti…
+Looking for the roads…	Iščem ceste…
+Straight line	Zračna črta

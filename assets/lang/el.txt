@@ -2368,3 +2368,6 @@ fire	πυροσβεστική
 police	αστυνομία
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Ο χάρτης δεν κατέβηκε τώρα. Θα κατέβει μόνος όταν φτάσεις στην περιοχή %s.
 The trip diary (country, internet, maps) stays 60 days.	Το ημερολόγιο ταξιδιού (χώρα, internet, χάρτες) μένει 60 ημέρες.
+Working out the way…	Υπολογισμός διαδρομής…
+Looking for the roads…	Αναζήτηση δρόμων…
+Straight line	Ευθεία γραμμή

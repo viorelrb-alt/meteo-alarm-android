@@ -2368,3 +2368,6 @@ fire	dóiteán
 police	póilíní
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Níorbh fhéidir an mapa a íoslódáil anois. Íoslódálfar é féin nuair a shroichfidh tú limistéar %s.
 The trip diary (country, internet, maps) stays 60 days.	Coinnítear dialann an turais (tír, idirlíon, mapaí) ar feadh 60 lá.
+Working out the way…	Bealach á ríomh…
+Looking for the roads…	Ag lorg bóithre…
+Straight line	Líne dhíreach

@@ -30,7 +30,10 @@ import org.json.JSONObject;
 import org.xml.sax.Attributes;
 import org.xml.sax.helpers.DefaultHandler;
 
+import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.NavMapWays;
 import ro.meteoalarm.android.core.NavRoute;
+import ro.meteoalarm.android.core.OffMap;
 
 /**
  * v2.320 (Viorel 24.12): the roads and paths around the phone for NAVIGARE, downloaded whenever
@@ -104,10 +107,154 @@ final class NavFetch {
 		}
 	}
 
+
+	// --- v2.327 (Viorel 24.12): the streets of the maps we prepared (the county / region file on the phone) ----------
+
+	/** Called (in any thread) when a download ends or a map arrives, so that the window works out the ways again. */
+	static volatile Runnable listener;
+	private static volatile boolean pBusy, warming, newData;
+	private static volatile String pError = "";
+	private static final java.util.Set<String> asked = new java.util.HashSet<String>();
+	private static OffMap bigMap;
+	private static String bigName = "";
+	private static long bigStamp;
+	private static final java.util.Map<String, OffMap> heads = new java.util.HashMap<String, OffMap>();
+
+	private static void changed() {
+		Runnable r = listener;
+		if (r != null) r.run();
+	}
+
+	private static File offDir(Context c) {
+		return new File(c.getFilesDir(), "offmaps");
+	}
+
+	/** The street files of prepared maps on the phone (s-<id>.map). */
+	private static List<File> streetFiles(Context c) {
+		List<File> l = new ArrayList<File>();
+		File[] fs = offDir(c).listFiles();
+		if (fs != null) for (File f : fs) if (f.getName().startsWith("s-") && f.getName().endsWith(".map")) l.add(f);
+		return l;
+	}
+
+	/** The file of the streets of a prepared map that holds LA, LO, null when none is on the phone. */
+	private static synchronized File preparedFile(Context c, double la, double lo) {
+		for (File f : streetFiles(c)) {
+			String k = f.getName() + f.length();
+			OffMap h = heads.get(k);
+			try {
+				if (h == null) {
+					h = OffMaps.readMap(new FileInputStream(f), true);
+					heads.put(k, h);
+				}
+				if (h.covers(la, lo)) return f;
+			} catch (IOException e) {
+				// unreadable: not used
+			}
+		}
+		return null;
+	}
+
+	static boolean hasPrepared(Context c, double la, double lo) {
+		return preparedFile(c, la, lo) != null;
+	}
+
+	/** The ways of the prepared map inside the box S, W, N, E, empty when the phone has no such map there. */
+	static synchronized List<NavRoute.Way> loadPrepared(Context c, double la, double lo, double s, double w, double n, double e) {
+		List<NavRoute.Way> out = new ArrayList<NavRoute.Way>();
+		File f = preparedFile(c, la, lo);
+		if (f == null) return out;
+		try {
+			if (bigMap == null || !bigName.equals(f.getName()) || bigStamp != f.lastModified()) {
+				bigMap = OffMaps.readMap(new FileInputStream(f), false);
+				bigName = f.getName();
+				bigStamp = f.lastModified();
+			}
+			NavMapWays.add(bigMap, s, w, n, e, out);
+		} catch (IOException | RuntimeException x) {
+			Log.w(c, "NAVIGARE", "harta pregătită nu s-a putut citi: " + f.getName() + " (" + x + ")");
+			bigMap = null;
+		}
+		return out;
+	}
+
+	/** The prepared map is being downloaded. */
+	static boolean preparedBusy() {
+		return pBusy;
+	}
+
+	/** How far the prepared map comes (0..99); -1 when none comes. */
+	static int preparedPercent() {
+		return pBusy ? Math.max(0, Math.min(99, Math.round(Math.max(0, Prepared.pct) * 100))) : -1;
+	}
+
+	/**
+	 * The map of the county / region that holds LA, LO is downloaded from the files we prepared (GitHub, then
+	 * Drive), once, when it is not on the phone. FORCE: the user asked (the same file is not asked twice otherwise).
+	 */
+	static void warm(final Context ctx, final Cities cities, final double la, final double lo, final boolean force, final Runnable orElse) {
+		if (pBusy || warming || Double.isNaN(la)) return;
+		final Context app = ctx.getApplicationContext();
+		if (preparedFile(app, la, lo) != null) return;
+		if (!NetJob.online(app)) return;
+		warming = true;
+		new Thread(new Runnable() {
+			public void run() {
+				String pid = null;
+				boolean got = false, tryOther = true;
+				try {
+					String cc = Nav.country(app, cities, la, lo);
+					if (cc.equals("ro")) {
+						List<Cities.City> l = cities == null ? null : cities.nearest(la, lo, 1);
+						pid = l == null || l.isEmpty() ? null : Prepared.id(app, l.get(0));
+					} else pid = Prepared.id(app, cc, la, lo);
+					File f = pid == null ? null : new File(offDir(app), "s-" + pid + ".map");
+					// A far country is asked only from the EU, or when the phone is there (the rule of the maps).
+					boolean allowed = pid != null && (cc.equals(Fetcher.prefs(app).getString("locCountry", "")) || OffMaps.eu(cc));
+					if (pid != null && allowed && Prepared.has(pid + "-s.map")) {
+						boolean again;
+						synchronized (asked) {
+							again = !force && asked.contains(pid);
+							asked.add(pid);
+						}
+						if (again) {
+							tryOther = false; // asked before, and it did not come: OpenStreetMap is asked by the caller's other path
+						} else {
+							offDir(app).mkdirs();
+							pBusy = true;
+							pError = "";
+							Prepared.pct = 0.01f;
+							long t0 = System.currentTimeMillis();
+							try {
+								Prepared.get(app, pid + "-s.map", f, null, 0);
+								OffMaps.forget();
+								got = true;
+								tryOther = false;
+								Log.i(app, "NAVIGARE", "harta străzilor " + pid + " luată din hărțile noastre în " + (System.currentTimeMillis() - t0) / 1000 + " s");
+							} catch (Throwable x) {
+								pError = String.valueOf(x);
+								Log.w(app, "NAVIGARE", "harta " + pid + " nu a venit din hărțile noastre: " + x);
+							}
+						}
+					}
+				} catch (Throwable x) {
+					Log.w(app, "NAVIGARE", "harta pregătită nu s-a căutat: " + x);
+				} finally {
+					pBusy = false;
+					warming = false;
+					Prepared.pct = -1;
+				}
+				if (got) changed();
+				else if (orElse != null) orElse.run();
+			}
+		}, "nav-prepared").start();
+	}
+
 	// --- What is on the phone -------------------------------------------------------------------------
 
 	/** Roads on the phone within KM of LA, LO (any stage). */
 	static boolean has(Context c, double la, double lo, double km) {
+		if (preparedFile(c, la, lo) != null) return true;
 		for (Area r : areas(c)) if (r.stage != 1 && CompassPanel.km(la, lo, r.lat, r.lon) < r.km - km) return true;
 		for (Area r : areas(c)) if (r.stage == 1 && CompassPanel.km(la, lo, r.lat, r.lon) < r.km + 0.2) return true;
 		return false;
@@ -144,11 +291,12 @@ final class NavFetch {
 	// --- Downloading ----------------------------------------------------------------------------------
 
 	static synchronized boolean busy() {
-		return running;
+		return running || pBusy;
 	}
 
 	/** How far the download is (0..99); -1 when none runs. */
 	static int percent() {
+		if (pBusy) return preparedPercent();
 		if (!running) return -1;
 		float total = 0.4f + 0.4f + 0.2f;
 		float w = stageNow == 0 ? 0.4f : stageNow == 1 ? 0.4f : 0.2f;
@@ -183,6 +331,10 @@ final class NavFetch {
 					synchronized (NavFetch.class) {
 						running = false;
 						stageNow = -1;
+					}
+					if (newData) {
+						newData = false;
+						changed();
 					}
 				}
 			}
@@ -282,6 +434,7 @@ final class NavFetch {
 			a.time = System.currentTimeMillis();
 			kept.add(a);
 			keep(ctx, kept);
+			newData = true;
 			Log.i(ctx, "NAVIGARE", "etapa " + stage + ": " + ways.size() + " drumuri, " + new File(dir(ctx), file).length() / 1024 + " KB");
 			return true;
 		} catch (Exception e) {

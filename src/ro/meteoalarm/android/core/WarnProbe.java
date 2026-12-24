@@ -99,6 +99,27 @@ public final class WarnProbe {
 		return r;
 	}
 
+	/** v2.327: the zones (areaDesc) that the new feed names, each once, at most MAX, for the Log when no zone fits the town. */
+	@SuppressWarnings("unchecked")
+	public static List<String> areas(String json, int max) {
+		List<String> out = new ArrayList<String>();
+		try {
+			Object root = Json.parse(json);
+			if (!(root instanceof Map)) return out;
+			for (Object o : Json.arr((Map<String, Object>) root, "warnings")) {
+				for (Object io : Json.arr(Json.obj(o, "alert"), "info")) {
+					for (Object ao : Json.arr((Map<String, Object>) io, "area")) {
+						String d = String.valueOf(((Map<String, Object>) ao).get("areaDesc")).trim();
+						if (d.length() > 0 && !out.contains(d) && out.size() < max) out.add(d);
+					}
+				}
+			}
+		} catch (Exception e) {
+			// nothing to list
+		}
+		return out;
+	}
+
 	/** The kind of warning, the same in every language: "awareness_type" ("1; Wind" gives 1), else the event's words. */
 	@SuppressWarnings("unchecked")
 	private static String type(Map<String, Object> info) {

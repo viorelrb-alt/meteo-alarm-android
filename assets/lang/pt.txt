@@ -2368,3 +2368,6 @@ fire	bombeiros
 police	polícia
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Não foi possível descarregar o mapa agora. Descarrega-se sozinho quando chegares à zona de %s.
 The trip diary (country, internet, maps) stays 60 days.	O diário da viagem (país, internet, mapas) fica 60 dias.
+Working out the way…	A calcular o trajeto…
+Looking for the roads…	A procurar as estradas…
+Straight line	Linha reta

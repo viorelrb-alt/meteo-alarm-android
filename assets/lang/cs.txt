@@ -2368,3 +2368,6 @@ fire	hasiči
 police	policie
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Mapu se teď nepodařilo stáhnout. Stáhne se sama, až dorazíte do oblasti %s.
 The trip diary (country, internet, maps) stays 60 days.	Deník cesty (země, internet, mapy) se uchovává 60 dní.
+Working out the way…	Počítá se trasa…
+Looking for the roads…	Hledám cesty…
+Straight line	Přímá čára
