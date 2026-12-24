@@ -6054,6 +6054,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			Log.i(this, "US", "telefonul e în " + country.toUpperCase() + (state.length() > 0 ? ", statul " + state : "") + (was.length() > 0 ? " (înainte " + was.toUpperCase() + (wasSt.length() > 0 ? ", " + wasSt : "") + ")" : ""));
 		if (country.equals("us")) seedUSFavs();
 		applyUnits();
+		// v2.321 (Viorel 24.12): arrived in another country: the maps that did not come from home download now.
+		if (!country.equals(was)) OffMaps.resume(this);
 	}
 
 	/** The towns of another country (CC): the starting ones and the ones found by the location. */

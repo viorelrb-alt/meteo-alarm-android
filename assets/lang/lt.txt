@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navigacija į artimiausius mi
 ambulance	greitoji
 fire	ugniagesiai
 police	policija
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Žemėlapio dabar atsisiųsti nepavyko. Jis atsisiųs pats, kai atvyksi į %s apylinkes.

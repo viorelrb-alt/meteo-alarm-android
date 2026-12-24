@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navegação até às localida
 ambulance	ambulância
 fire	bombeiros
 police	polícia
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Não foi possível descarregar o mapa agora. Descarrega-se sozinho quando chegares à zona de %s.

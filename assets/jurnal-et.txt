@@ -1,10 +1,10 @@
-Praegune versioon: v.2.320 · 24.12.2026
+Praegune versioon: v.2.321 · 24.12.2026
 » Lühidalt, mida see versioon toob:
 »@map Navigeerimine|Marsruudid teedepidi 3 lähima asulani koos noole, kauguse ja koordinaatidega kompassinupust; juhatamine väljalülitatud ekraaniga; sinu riigi hädaabinumber; ala teed laaditakse ise alla, kui internet tekib.
 »@city Asulad|Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.320
-»» Lühidalt, mida toovad versioonid 2.280 – 2.320:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.321
+»» Lühidalt, mida toovad versioonid 2.280 – 2.321:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi. Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani. Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.

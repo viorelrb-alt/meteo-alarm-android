@@ -69,6 +69,8 @@ final class OffMaps {
 		final float[] done = new float[3];
 		final long[] bytes = new long[3], since = new long[3];
 		final String[] why = new String[3];
+		/** v2.321: how long OpenStreetMap may answer (ms); 0 = the usual time. */
+		long limit;
 
 		Job(Cities.City c) {
 			this.c = c;
@@ -241,7 +243,9 @@ final class OffMaps {
 		}
 		if (wants(ctx, c)) {
 			if (!NetJob.online(ctx)) return Tr.t("Waiting for the internet", "Așteaptă internetul");
-			return j == null ? Tr.t("Waiting to download", "Așteaptă descărcarea") : Tr.t("The download did not come", "Descărcarea nu a venit");
+			if (j == null) return Tr.t("Waiting to download", "Așteaptă descărcarea");
+			if (offered(ctx, c) && !here(ctx, c)) return Tr.t("The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.", "Harta nu a putut fi descărcată acum. Se descarcă singură când ajungi în zona %s.").replace("%s", c.name);
+			return Tr.t("The download did not come", "Descărcarea nu a venit");
 		}
 		if (offered(ctx, c) && !has(ctx, c)) return Tr.t("The maps are not on the phone", "Hărțile nu sunt în telefon");
 		return null;
@@ -346,15 +350,18 @@ final class OffMaps {
 		File f = new File(dir(ctx), townFile(c));
 		if (f.exists() && !dry(ctx, f)) return true;
 		String pid = Prepared.id(ctx, c.country, c.lat, c.lon);
-		if (pid != null && Prepared.has(pid + "-s.map")) {
-			File big = new File(dir(ctx), "s-" + pid + ".map");
-			if (!big.exists()) {
-				j.done[STREETS] = 0.01f;
-				Prepared.get(ctx, pid + "-s.map", big, j, STREETS);
+		String sname = pid + "-s.map";
+		boolean prep = pid != null && Prepared.has(sname);
+		// v2.321 (Viorel 24.12): our maps first (GitHub for Italy and Romania, else Google Drive); OpenStreetMap
+		// only where we have none, or when the phone is in that country and ours did not come.
+		if (prep) {
+			try {
+				prepared(ctx, j, pid, sname, f);
+				return true;
+			} catch (IOException x) {
+				if (!here(ctx, c)) throw x;
+				j.done[STREETS] = 0f;
 			}
-			copy(big, f);
-			setDry(ctx, f, false);
-			return true;
 		}
 		double dla = TOWN_KM / 111.2, dlo = dla / Math.cos(Math.toRadians(c.lat));
 		OffMap m = new OffMap(OffMap.TOWN, c.name, c.lat - dla, c.lon - dlo, c.lat + dla, c.lon + dlo);
@@ -372,6 +379,21 @@ final class OffMaps {
 		save(ctx, m, f);
 		setDry(ctx, f, !wet);
 		return wet;
+	}
+
+	/** v2.321: the phone is in the country of town C now (OpenStreetMap is asked only there, or where we have no map). */
+	private static boolean here(Context ctx, Cities.City c) {
+		return c.country.equals(Fetcher.prefs(ctx).getString("locCountry", ""));
+	}
+
+	private static void prepared(Context ctx, Job j, String pid, String sname, File f) throws IOException {
+		File big = new File(dir(ctx), "s-" + pid + ".map");
+		if (!big.exists()) {
+			j.done[STREETS] = 0.01f;
+			Prepared.get(ctx, sname, big, j, STREETS);
+		}
+		copy(big, f);
+		setDry(ctx, f, false);
 	}
 
 	private static void copy(File a, File b) throws IOException {
@@ -407,13 +429,22 @@ final class OffMaps {
 		if (pid != null && Prepared.has(pid + ".map")) {
 			String file = "r-" + c.country + "-p_" + pid + ".map";
 			File f = new File(dir(ctx), file);
+			boolean got = true;
 			if (!f.exists() || dry(ctx, f)) {
-				j.done[REGION] = 0.01f;
-				Prepared.get(ctx, pid + ".map", f, j, REGION);
-				setDry(ctx, f, false);
+				try {
+					j.done[REGION] = 0.01f;
+					Prepared.get(ctx, pid + ".map", f, j, REGION);
+					setDry(ctx, f, false);
+				} catch (IOException x) {
+					if (!here(ctx, c)) throw x; // away from there: it downloads on arrival, from OpenStreetMap
+					got = false; // our map did not come: OpenStreetMap below
+					j.done[REGION] = 0f;
+				}
 			}
-			index(ctx, c, file);
-			return true;
+			if (got) {
+				index(ctx, c, file);
+				return true;
+			}
 		}
 		Map<String, Object> o = null;
 		// The region the town lies in; its county when the region is as large as a country (always in the US).
@@ -484,7 +515,7 @@ final class OffMaps {
 	 */
 	private static int ask(Context ctx, String q, OffMap m, double tol, Area hold, final Job j, final int part) throws Exception {
 		Exception why = null;
-		long until = System.currentTimeMillis() + ANSWER_MS;
+		long until = System.currentTimeMillis() + (j.limit > 0 ? j.limit : ANSWER_MS);
 		for (int k = 0; k < 3; k++) {
 			if (k > 0) Thread.sleep(k == 1 ? 1000L : 5000L);
 			long left = until - System.currentTimeMillis();

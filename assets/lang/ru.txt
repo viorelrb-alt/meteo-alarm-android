@@ -2300,3 +2300,4 @@ Navigation, to the nearest towns, with the compass	Навигация к бли�
 ambulance	скорая
 fire	пожарные
 police	полиция
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Карту сейчас скачать не удалось. Она скачается сама, когда ты приедешь в район %s.

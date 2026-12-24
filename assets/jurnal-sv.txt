@@ -1,10 +1,10 @@
-Nuvarande version: v.2.320 · 24.12.2026
+Nuvarande version: v.2.321 · 24.12.2026
 » Kort sagt, vad den här versionen ger:
 »@map Navigering|Rutter på vägar till de 3 närmaste orterna med pil, avstånd och koordinater, från kompassknappen; vägledning med skärmen av; landets nödnummer; områdets vägar hämtas själva när internet dyker upp.
 »@city Orter|Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.
 =- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.320
-»» Kort sagt, vad version 2.280 – 2.320 ger:
+»? Visa alla detaljer|Detaljer · v.2.321
+»» Kort sagt, vad version 2.280 – 2.321 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag. Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor. Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort. En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.

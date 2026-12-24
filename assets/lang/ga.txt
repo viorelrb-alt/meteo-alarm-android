@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Loingseoireacht chuig na bail
 ambulance	otharcharr
 fire	dóiteán
 police	póilíní
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Níorbh fhéidir an mapa a íoslódáil anois. Íoslódálfar é féin nuair a shroichfidh tú limistéar %s.

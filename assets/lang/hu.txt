@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navigáció a legközelebbi v
 ambulance	mentő
 fire	tűzoltó
 police	rendőrség
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	A térképet most nem sikerült letölteni. Magától letöltődik, ha megérkezel %s környékére.

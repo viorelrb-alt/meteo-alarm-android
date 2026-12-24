@@ -1,10 +1,10 @@
-Versão atual: v.2.320 · 24.12.2026
+Versão atual: v.2.321 · 24.12.2026
 » Em resumo, o que traz esta versão:
 »@map Navegação|Percursos por estrada até às 3 localidades mais próximas, com seta, distância e coordenadas, a partir do botão da bússola; orientação com o ecrã desligado; o número de emergência do teu país; as estradas da zona descarregam-se sozinhas quando há internet.
 »@city Localidades|Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.320
-»» Em resumo, o que trazem as versões 2.280 – 2.320:
+»? Ver todos os detalhes|Detalhes · v.2.321
+»» Em resumo, o que trazem as versões 2.280 – 2.321:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões. Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima. Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.

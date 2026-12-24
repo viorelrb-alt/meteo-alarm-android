@@ -2366,3 +2366,4 @@ Navigation, to the nearest towns, with the compass	Navigazzjoni lejn l-eqreb bli
 ambulance	ambulanza
 fire	dipartiment tan-nar
 police	pulizija
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Il-mappa ma setgħetx titniżżel issa. Titniżżel weħidha meta tasal fiż-żona ta' %s.

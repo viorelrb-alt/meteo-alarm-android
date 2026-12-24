@@ -2300,3 +2300,4 @@ Navigation, to the nearest towns, with the compass	Навигација до н�
 ambulance	хитна помоћ
 fire	ватрогасци
 police	полиција
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Мапа се сада није могла преузети. Преузеће се сама када стигнеш у област %s.

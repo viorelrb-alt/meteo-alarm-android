@@ -2300,3 +2300,4 @@ Navigation, to the nearest towns, with the compass	En yakın şehirlere pusulayl
 ambulance	ambulans
 fire	itfaiye
 police	polis
+The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Harita şimdi indirilemedi. %s bölgesine vardığında kendiliğinden iner.
