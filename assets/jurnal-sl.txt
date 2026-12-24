@@ -1,10 +1,8 @@
-Trenutna različica: v.2.300 · 21.12.2026
+Trenutna različica: v.2.301 · 24.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@widget Pripomočki|Kraj sledi položaju telefona (privzeto) ali ostane na izbranem, za vsak gradnik. Vse nastavitve v enem oknu, predogled vedno na očeh.
-»@check Dovoljenja|»Dovoli ves čas«, da gradniki sledijo vašemu položaju pri zaprti aplikaciji.
 =- Oblikovanje|manjše izboljšave.
-»? Prikaži vse podrobnosti|Podrobnosti · v.2.300
-»» Na kratko, kaj prinašajo različice 2.280 – 2.300:
+»? Prikaži vse podrobnosti|Podrobnosti · v.2.301
+»» Na kratko, kaj prinašajo različice 2.280 – 2.301:
 »»@parcel Parcele|Posevki po podparcelah, zapisi in žetev. V ležečem načinu so parcele v dveh stolpcih.
 »»@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih.
 »»@gear Nastavitve|Preprostejši meni.

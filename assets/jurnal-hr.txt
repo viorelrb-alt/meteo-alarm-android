@@ -1,10 +1,8 @@
-Trenutačna verzija: v.2.300 · 21.12.2026
+Trenutačna verzija: v.2.301 · 24.12.2026
 » Ukratko, što donosi ova verzija:
-»@widget Widgeti|Mjesto prati položaj telefona (zadano) ili ostaje na odabranom, za svaki widget. Sve postavke u jednom prozoru, s pregledom uvijek na vidiku.
-»@check Dopuštenja|„Dopusti cijelo vrijeme”, da widgeti prate vaš položaj dok je aplikacija zatvorena.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.300
-»» Ukratko, što donose verzije 2.280 – 2.300:
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.301
+»» Ukratko, što donose verzije 2.280 – 2.301:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama.
 »»@gear Postavke|Jednostavniji izbornik.

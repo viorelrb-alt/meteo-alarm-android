@@ -1,10 +1,8 @@
-Leagan reatha: v.2.300 · 21.12.2026
+Leagan reatha: v.2.301 · 24.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@widget Giuirléidí|Leanann an baile suíomh an fhóin (réamhshocrú) nó fanann sé ar an gceann roghnaithe, do gach giuirléid. Na socruithe uile in aon fhuinneog amháin, an réamhamharc le feiceáil i gcónaí.
-»@check Ceadanna|„Ceadaigh an t-am ar fad“, ionas go leanfaidh na giuirléidí do shuíomh leis an aip dúnta.
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.300
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.300:
+»? Féach ar gach sonra|Sonraí · v.2.301
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.301:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil.
 »»@gear Socruithe|Roghchlár níos simplí.

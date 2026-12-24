@@ -1,10 +1,8 @@
-Versione attuale: v.2.300 · 21.12.2026
+Versione attuale: v.2.301 · 24.12.2026
 » In breve, cosa porta questa versione:
-»@widget Widget|La località segue la posizione del telefono (predefinito) o resta su quella scelta, per ogni widget. Tutte le impostazioni in una sola finestra, con l'anteprima sempre in vista.
-»@check Autorizzazioni|«Consenti sempre», perché i widget seguano la tua posizione con l'app chiusa.
 =- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.300
-»» In breve, cosa portano le versioni 2.280 – 2.300:
+»? Vedi tutti i dettagli|Dettagli · v.2.301
+»» In breve, cosa portano le versioni 2.280 – 2.301:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto. In orizzontale le parcelle sono su due colonne.
 »»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
 »»@gear Impostazioni|Un menu più semplice.

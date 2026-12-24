@@ -1,10 +1,8 @@
-Current version: v.2.300 · 21.12.2026
+Current version: v.2.301 · 24.12.2026
 » In short, what this version brings:
-»@widget Widgets|The town follows the phone's position (the default) or stays on the one chosen, for each widget. All the settings in one window, the preview always in sight.
-»@check Permissions|“Allow all the time”, so the widgets follow your position with the app closed.
 =- Design|minor improvements.
-»? See all details|Details · v.2.300
-»» In short, what versions 2.280 – 2.300 bring:
+»? See all details|Details · v.2.301
+»» In short, what versions 2.280 – 2.301 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@map Maps|Layers, legend and ▶ the same on all maps.
 »»@gear Settings|A simpler menu.

@@ -1,10 +1,8 @@
-Súčasná verzia: v.2.300 · 21.12.2026
+Súčasná verzia: v.2.301 · 24.12.2026
 » Stručne, čo prináša táto verzia:
-»@widget Miniaplikácie|Miesto sleduje polohu telefónu (predvolené) alebo zostáva na zvolenom, pre každý widget. Všetky nastavenia v jednom okne, náhľad vždy na očiach.
-»@check Povolenia|„Povoliť vždy“, aby widgety sledovali vašu polohu aj pri zatvorenej aplikácii.
 =- Dizajn|drobné vylepšenia.
-»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.300
-»» Stručne, čo prinášajú verzie 2.280 – 2.300:
+»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.301
+»» Stručne, čo prinášajú verzie 2.280 – 2.301:
 »»@parcel Pozemky|Plodiny na čiastkových pozemkoch, záznamy a zber. Na šírku sú parcely v dvoch stĺpcoch.
 »»@map Mapy|Vrstvy, legenda a ▶ rovnaké na všetkých mapách.
 »»@gear Nastavenia|Jednoduchšia ponuka.

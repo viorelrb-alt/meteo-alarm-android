@@ -1,10 +1,8 @@
-Huidige versie: v.2.300 · 21.12.2026
+Huidige versie: v.2.301 · 24.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@widget Widgets|De plaats volgt de positie van de telefoon (standaard) of blijft op de gekozen, per widget. Alle instellingen in één venster, met het voorbeeld altijd in zicht.
-»@check Rechten|„Altijd toestaan”, zodat de widgets je positie volgen met de app gesloten.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.300
-»» Kort gezegd, wat versies 2.280 – 2.300 brengen:
+»? Bekijk alle details|Details · v.2.301
+»» Kort gezegd, wat versies 2.280 – 2.301 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk.
 »»@gear Instellingen|Een eenvoudiger menu.
