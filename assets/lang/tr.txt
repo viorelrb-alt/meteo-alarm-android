@@ -2227,3 +2227,7 @@ No internet: the localities of %s are not on the phone.	İnternet yok: %s yerle�
 Downloading the localities of %s…	%s yerleşim yerleri indiriliyor…
 The list of localities did not come.	Yerleşim yeri listesi gelmedi.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Ülke seçtiğinde yerleşim yerleri indirilir; bölge seçtiğinde listede görünür. Yanlış adda öneriler alırsın.
+No internet: only the towns and villages of %s are on the phone.	İnternet yok: %s için telefonda yalnızca şehirler ve köyler var.
+Downloading the smaller localities of %s…	%s küçük yerleşim yerleri indiriliyor…
+The smaller localities did not come. Towns and villages are in the app.	Küçük yerleşim yerleri gelmedi. Şehirler ve köyler uygulamada.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.

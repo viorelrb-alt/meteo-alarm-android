@@ -370,7 +370,8 @@ final class Locator {
 	}
 
 	private static String first(String... v) {
-		for (String s : v) if (s != null && s.trim().length() > 0) return s.trim();
+		// v2.312 (Viorel 24.12): a borough of Rome is named Rome, not "Municipio Roma III".
+		for (String s : v) if (s != null && s.trim().length() > 0) return s.trim().startsWith("Municipio Roma") ? "Roma" : s.trim();
 		return null;
 	}
 }

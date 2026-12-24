@@ -1904,6 +1904,8 @@ public final class PlacesActivity extends Activity {
 			if ((c.lat != 0 || c.lon != 0) && c.country.equals(l.country()) && (!l.us() || c.county.equals(st))) out.add(c);
 		if (v != null) for (int r = 0; r < 4; r++) for (int i = 0; i < v.size; i++)
 			if (v.rank(i) == r) out.add(new Cities.City(l.country(), v.county(i), v.name(i), Math.round(v.lat(i) * 10000) / 10000.0, Math.round(v.lon(i) * 10000) / 10000.0, v.alt(i)));
+		ro.meteoalarm.android.core.Villages more = l.area.equals("ro") ? Places.lists(this).get("ro") : null;
+		if (more != null) for (int i = 0; i < more.size; i++) out.add(new Cities.City("ro", more.county(i), more.name(i), Math.round(more.lat(i) * 10000) / 10000.0, Math.round(more.lon(i) * 10000) / 10000.0, ""));
 		return out;
 	}
 
@@ -1925,6 +1927,7 @@ public final class PlacesActivity extends Activity {
 		List<List<Cities.City>> by = new ArrayList<List<Cities.City>>();
 		for (int i = 0; i <= most; i++) by.add(new ArrayList<Cities.City>());
 		if (most > 0) for (Cities.City c : onPhone(l)) {
+			if (Math.abs(c.name.length() - f.length()) > most && c.match.length() == 0) continue;
 			int d = apart(f, Warnings.fold(c.name), most);
 			if (c.match.length() > 0 && c.match.indexOf('/') < 0) d = Math.min(d, apart(f, Warnings.fold(c.match), most));
 			if (d <= most && !contains(by.get(d), c)) by.get(d).add(c);
@@ -2016,15 +2019,31 @@ public final class PlacesActivity extends Activity {
 	private void fetchList(final Lands.Land l) {
 		listNote("", 0);
 		if (listLater != null) ui.removeCallbacks(listLater);
-		final String a = Places.area(l.country(), l.us() ? Cities.stateName(l.area.substring(3)) : "");
+		final String a = l.area.equals("ro") ? "ro" : Places.area(l.country(), l.us() ? Cities.stateName(l.area.substring(3)) : "");
 		if (a == null || Places.has(this, a)) return;
 		final String name = landName(l);
-		if (!NetJob.online(this)) {
-			listNote(Tr.t("No internet: the localities of %s are not on the phone.", "Fără internet: localitățile din %s nu sunt în telefon.").replace("%s", name), 5000);
+		final boolean online = NetJob.online(this);
+		final android.content.Context app = getApplicationContext();
+		// v2.312: the towns and villages come from the app at once.
+		new Thread(new Runnable() {
+			public void run() {
+				try {
+					Places.base(app, a);
+				} catch (Exception e) {
+					Log.w(app, "LOCALITĂȚI", "lista " + a + " din aplicație: " + e);
+				}
+				ui.post(new Runnable() {
+					public void run() {
+						listCame(l);
+					}
+				});
+			}
+		}).start();
+		if (!online) {
+			listNote(Tr.t("No internet: only the towns and villages of %s are on the phone.", "Fără internet: din %s sunt în telefon doar orașele și satele.").replace("%s", name), 5000);
 			return;
 		}
-		listNote(Tr.t("Downloading the localities of %s…", "Se descarcă localitățile din %s…").replace("%s", name), 0);
-		final android.content.Context app = getApplicationContext();
+		listNote(Tr.t("Downloading the smaller localities of %s…", "Se descarcă localitățile mici din %s…").replace("%s", name), 0);
 		// A country only passed by while looking through the list is not downloaded.
 		listLater = new Runnable() {
 			public void run() {
@@ -2042,12 +2061,11 @@ public final class PlacesActivity extends Activity {
 							public void run() {
 								if (land != l || !"map".equals(mode)) return;
 								if (!done) {
-									listNote(Tr.t("The list of localities did not come.", "Lista localităților nu a venit."), 5000);
+									listNote(Tr.t("The smaller localities did not come. Towns and villages are in the app.", "Localitățile mici nu au venit. Orașele și satele sunt în aplicație."), 5000);
 									return;
 								}
 								listNote("", 0);
-								map.invalidate();
-								if (listOpen == 0 && card.getVisibility() != View.VISIBLE && (div != null || q.getText().toString().trim().length() >= 2)) search(q.getText().toString(), true);
+								listCame(l);
 							}
 						});
 					}
@@ -2055,6 +2073,13 @@ public final class PlacesActivity extends Activity {
 			}
 		};
 		ui.postDelayed(listLater, 1200);
+	}
+
+	/** More of L's localities are on the phone: the map and an open search take them. */
+	private void listCame(Lands.Land l) {
+		if (land != l || !"map".equals(mode)) return;
+		map.invalidate();
+		if (listOpen == 0 && card.getVisibility() != View.VISIBLE && (div != null || q.getText().toString().trim().length() >= 2)) search(q.getText().toString(), true);
 	}
 
 	/** For 5 seconds: "În italiană: Firenze". */

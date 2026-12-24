@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Bez internetu: obce z %s
 Downloading the localities of %s…	Stahují se obce: %s…
 The list of localities did not come.	Seznam obcí nepřišel.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Po výběru země se stáhnou její obce; po výběru regionu se zobrazí v seznamu. Při chybném názvu dostaneš návrhy.
+No internet: only the towns and villages of %s are on the phone.	Bez internetu: z %s jsou v telefonu jen města a vesnice.
+Downloading the smaller localities of %s…	Stahují se menší obce: %s…
+The smaller localities did not come. Towns and villages are in the app.	Menší obce nepřišly. Města a vesnice jsou v aplikaci.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.

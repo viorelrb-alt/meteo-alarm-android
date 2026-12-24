@@ -1,11 +1,11 @@
-Current version: v.2.311 · 24.12.2026
+Current version: v.2.312 · 24.12.2026
 » In short, what this version brings:
-»@city Towns|When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.
+»@city Towns|The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.
 =- Design|minor improvements.
-»? See all details|Details · v.2.311
-»» In short, what versions 2.280 – 2.311 bring:
+»? See all details|Details · v.2.312
+»» In short, what versions 2.280 – 2.312 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
-»»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them. When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.
+»»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them. The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.
 »»@map Maps|Layers, legend and ▶ the same on all maps. Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality.
 »»@gear Settings|A simpler menu.
 »»@update Updates|Downloaded in the browser; its Open starts the install. The forecast shows at once; warnings and earthquakes follow. Warnings are asked at most every 15 minutes. At night, one update an hour; also when the phone is unlocked, if the weather is older than 15 minutes.
@@ -29,7 +29,7 @@ Current version: v.2.311 · 24.12.2026
 - Snow instead of Rain when it snows; the colour bar marks the range on the map.
 - The layer column, the legend and ▶ as on the Parcels map; ▶ plays the hours round the moment you press it.
 @city TOWNS
-- When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.
+- The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.
 - Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them.
 - Long press: tick, move with the move sign, Label (Home, Farm or your own name) and Delete.
 @bell NOTIFICATIONS

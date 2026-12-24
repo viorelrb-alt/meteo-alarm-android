@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Χωρίς internet: ο�
 Downloading the localities of %s…	Λήψη των τοποθεσιών: %s…
 The list of localities did not come.	Ο κατάλογος των τοποθεσιών δεν ήρθε.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Όταν επιλέγεις χώρα, κατεβαίνουν οι τοποθεσίες της· όταν επιλέγεις περιφέρεια, εμφανίζονται στη λίστα. Σε λάθος όνομα λαμβάνεις προτάσεις.
+No internet: only the towns and villages of %s are on the phone.	Χωρίς internet: στο τηλέφωνο υπάρχουν μόνο οι πόλεις και τα χωριά (%s).
+Downloading the smaller localities of %s…	Λήψη των μικρότερων τοποθεσιών: %s…
+The smaller localities did not come. Towns and villages are in the app.	Οι μικρότερες τοποθεσίες δεν ήρθαν. Οι πόλεις και τα χωριά είναι στην εφαρμογή.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Οι πόλεις και τα χωριά της Ευρώπης και των ΗΠΑ είναι στην εφαρμογή (Overture Maps, OpenStreetMap)· όταν επιλέγεις χώρα, κατεβαίνουν μόνο οι μικρότερες τοποθεσίες. Σε λάθος όνομα λαμβάνεις προτάσεις.

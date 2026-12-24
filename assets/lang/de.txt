@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Kein Internet: die Orte 
 Downloading the localities of %s…	Orte von %s werden heruntergeladen…
 The list of localities did not come.	Die Ortsliste ist nicht angekommen.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Wählst du ein Land, werden seine Orte geladen; wählst du eine Region, erscheinen sie in der Liste. Bei einem falschen Namen gibt es Vorschläge.
+No internet: only the towns and villages of %s are on the phone.	Kein Internet: von %s sind nur Städte und Dörfer auf dem Telefon.
+Downloading the smaller localities of %s…	Kleinere Orte von %s werden heruntergeladen…
+The smaller localities did not come. Towns and villages are in the app.	Die kleineren Orte sind nicht angekommen. Städte und Dörfer sind in der App.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Städte und Dörfer Europas und der USA sind in der App (Overture Maps, OpenStreetMap); wählst du ein Land, werden nur seine kleineren Orte geladen. Bei einem falschen Namen gibt es Vorschläge.

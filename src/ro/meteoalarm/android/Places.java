@@ -3,10 +3,14 @@ package ro.meteoalarm.android;
 import android.content.Context;
 import android.content.SharedPreferences;
 
+import java.io.BufferedReader;
+import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileOutputStream;
+import java.io.IOException;
 import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.net.URLEncoder;
@@ -14,8 +18,10 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.zip.GZIPInputStream;
 
 import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.Release;
 import ro.meteoalarm.android.core.Tr;
 import ro.meteoalarm.android.core.Villages;
 
@@ -33,9 +39,6 @@ final class Places {
 	private static volatile boolean busy;
 	/** v2.310: changes with the lists on the phone (the maps then read the names again). */
 	static volatile int version;
-	/** v2.310 (Viorel 24.12): the smallest localities round the phone in another country, one file per cell of CELL degrees. */
-	private static final double CELL = 0.5;
-
 	static final String BUNDLED = "us-OK", BUNDLED_FILE = "places-us-OK.txt";
 	static final long DAY = 86400000L;
 	static final int UNUSED_DAYS = 60, BUNDLED_DAYS = 7, RETRY_DAYS = 3;
@@ -144,7 +147,7 @@ final class Places {
 			// v2.310: a list asked for with a town of the user's list goes only with the last town there.
 			if (p.getBoolean("plKeep_" + a, false)) continue;
 			if (now - used > UNUSED_DAYS * DAY && f.delete()) {
-				p.edit().remove("plUsed_" + a).apply();
+				p.edit().remove("plUsed_" + a).remove("plFull_" + a).apply();
 				synchronized (Places.class) {
 					loaded = false;
 					version++;
@@ -155,39 +158,26 @@ final class Places {
 	}
 
 	/**
-	 * The phone was located in COUNTRY (COUNTY = the US state): the first time there, with internet,
-	 * the area's small localities are downloaded in the background, then (v2.310) the smallest ones
-	 * round LAT, LON. Call it after a location found online.
+	 * The phone was located in COUNTRY (COUNTY = the US state): the first time there, the area's
+	 * localities are put on the phone, in the background. Call it after a location found online.
 	 */
-	static void located(final Context ctx, String country, String county, double lat, double lon) {
-		final String a = area(country, county);
+	static void located(final Context ctx, String country, String county) {
+		final String a = "ro".equals(country) ? "ro" : area(country, county);
 		if (a == null) return;
 		final SharedPreferences p = Fetcher.prefs(ctx);
-		final long now = System.currentTimeMillis();
-		final String cell = a.startsWith("us-") ? null : a + cell(lat, lon);
-		SharedPreferences.Editor e = p.edit().putLong("plUsed_" + a, now);
-		if (cell != null) e.putLong("plUsed_" + cell, now);
-		e.apply();
-		final boolean all, near;
+		p.edit().putLong("plUsed_" + a, System.currentTimeMillis()).apply();
 		synchronized (Places.class) {
-			areas(ctx);
-			all = !areas.containsKey(a) && now - p.getLong("plTry_" + a, 0) >= RETRY_DAYS * DAY;
-			near = cell != null && !new File(dir(ctx), cell + ".txt").exists() && now - p.getLong("plTry_" + cell, 0) >= RETRY_DAYS * DAY;
-			if (!all && !near || busy) return;
+			if (has(ctx, a) || System.currentTimeMillis() - p.getLong("plTry_" + a, 0) < RETRY_DAYS * DAY || busy) return;
 			busy = true;
 		}
 		final Context app = ctx.getApplicationContext();
-		final double s = Math.floor(lat / CELL) * CELL, w = Math.floor(lon / CELL) * CELL;
 		new Thread(new Runnable() {
 			public void run() {
-				String what = a;
 				try {
-					if (all) download(app, a);
-					what = cell;
-					if (near) around(app, cell, s, w);
+					browse(app, a);
 				} catch (Exception e) {
-					p.edit().putLong("plTry_" + what, System.currentTimeMillis()).apply();
-					Log.e(app, "LOCALITĂȚI", "descărcare " + what, e);
+					p.edit().putLong("plTry_" + a, System.currentTimeMillis()).apply();
+					Log.w(app, "LOCALITĂȚI", "descărcare " + a + ": " + Fetcher.reason(e, false));
 				} finally {
 					busy = false;
 				}
@@ -195,20 +185,41 @@ final class Places {
 		}).start();
 	}
 
-	private static String cell(double lat, double lon) {
-		return "_" + (int) Math.floor(lat / CELL) + "_" + (int) Math.floor(lon / CELL);
-	}
-
 	private static String named() {
 		return "\"name:" + (Tr.lang().equals("us") ? "en" : Tr.lang()) + "\"";
 	}
 
-	private static final Object ONE = new Object();
+	private static final Object ONE = new Object(), BASE = new Object();
 
-	/** Whether AREA's list is on the phone. */
+	/**
+	 * Whether AREA's whole list is on the phone: the towns and villages (from the app) with the
+	 * smaller localities (from GitHub). Outside Europe and the US, the list from OpenStreetMap.
+	 */
 	static synchronized boolean has(Context ctx, String a) {
 		areas(ctx);
+		if (a.equals("ro") || inApp(ctx, a)) return Fetcher.prefs(ctx).getBoolean("plFull_" + a, false) && areas.containsKey(a);
 		return areas.containsKey(a);
+	}
+
+	/** Whether the app holds AREA's towns and villages (assets/towns/AREA.bin). */
+	private static boolean inApp(Context c, String a) {
+		try {
+			c.getAssets().open("towns/" + a + ".bin").close();
+			return true;
+		} catch (IOException e) {
+			return false;
+		}
+	}
+
+	/**
+	 * v2.312 (Viorel 24.12): the towns and villages of AREA, from the app's own list, without
+	 * internet; a list already on the phone stays. Romania's are always in the app.
+	 */
+	static void base(Context c, String a) throws Exception {
+		Fetcher.prefs(c).edit().putLong("plUsed_" + a, System.currentTimeMillis()).remove("plGone_" + a).apply();
+		synchronized (BASE) {
+			if (inApp(c, a) && !new File(dir(c), a + ".txt").exists()) build(c, a, null);
+		}
 	}
 
 	/**
@@ -217,27 +228,21 @@ final class Places {
 	 * is not used. Not on the main thread; an error is thrown.
 	 */
 	static void browse(Context ctx, String a) throws Exception {
-		Fetcher.prefs(ctx).edit().putLong("plUsed_" + a, System.currentTimeMillis()).remove("plGone_" + a).apply();
+		base(ctx, a);
 		synchronized (ONE) {
 			if (!has(ctx, a)) download(ctx, a);
 		}
 	}
 
 	/**
-	 * v2.310 (Viorel 24.12): the localities of the area of a town the user saved, down to the
-	 * communes, on the phone before the trip. Not on the main thread; an error is thrown.
+	 * v2.310 (Viorel 24.12): the localities of the area of a town the user saved, on the phone before
+	 * the trip. Not on the main thread; an error is thrown.
 	 */
 	static void fetch(Context ctx, String country, String county) throws Exception {
-		String a = area(country, county);
+		String a = "ro".equals(country) ? "ro" : area(country, county);
 		if (a == null) return;
-		Fetcher.prefs(ctx).edit().putBoolean("plKeep_" + a, true).remove("plGone_" + a).apply();
-		synchronized (Places.class) {
-			areas(ctx);
-			if (areas.containsKey(a)) return;
-		}
-		synchronized (ONE) {
-			if (!has(ctx, a)) download(ctx, a);
-		}
+		Fetcher.prefs(ctx).edit().putBoolean("plKeep_" + a, true).apply();
+		browse(ctx, a);
 	}
 
 	/**
@@ -264,7 +269,7 @@ final class Places {
 			int n = 0;
 			File[] fs = dir(ctx).listFiles();
 			if (fs != null) for (File f : fs) if ((f.getName().equals(a + ".txt") || f.getName().startsWith(a + "_")) && f.delete()) n++;
-			p.edit().remove(k).remove("plUsed_" + a).remove("plTry_" + a).apply();
+			p.edit().remove(k).remove("plUsed_" + a).remove("plTry_" + a).remove("plFull_" + a).apply();
 			if (n > 0) {
 				synchronized (Places.class) {
 					loaded = false;
@@ -275,30 +280,91 @@ final class Places {
 		}
 	}
 
+	/**
+	 * v2.312 (Viorel 24.12: OpenStreetMap's server answered HTTP 502): the smaller localities come
+	 * from our own files on GitHub; the towns and villages are in the app.
+	 */
 	private static void download(Context c, String a) throws Exception {
-		boolean us = a.startsWith("us-");
-		// US states: hamlets too (few); a whole European country: villages, towns and cities.
+		if (a.equals("ro") || inApp(c, a)) {
+			Log.i(c, "LOCALITĂȚI", "descarc localitățile mici pentru " + a + " (GitHub)");
+			build(c, a, get(Release.RAW + "locuri/" + a + ".bin"));
+			Fetcher.prefs(c).edit().putBoolean("plFull_" + a, true).apply();
+			return;
+		}
 		String q = "[out:csv(place,name,::lat,::lon," + named() + ";false;\"|\")][timeout:180];"
-				+ (us ? "area[\"ISO3166-2\"=\"US-" + a.substring(3) + "\"][admin_level=4]->.a;node(area.a)[place~\"^(city|town|village|hamlet)$\"][name];"
-						: "area[\"ISO3166-1\"=\"" + a.toUpperCase() + "\"][admin_level=2]->.a;node(area.a)[place~\"^(city|town|village)$\"][name];")
-				+ "out;";
-		Log.i(c, "LOCALITĂȚI", "descarc localitățile mici pentru " + a + " (OpenStreetMap)");
-		int n = keep(c, a, us ? Cities.stateName(a.substring(3)) : "", q);
+				+ "area[\"ISO3166-1\"=\"" + a.toUpperCase() + "\"][admin_level=2]->.a;node(area.a)[place~\"^(city|town|village)$\"][name];out;";
+		Log.i(c, "LOCALITĂȚI", "descarc localitățile pentru " + a + " (OpenStreetMap)");
+		int n = keep(c, a, q);
 		if (n < 10) {
 			new File(dir(c), a + ".txt").delete();
 			throw new Exception("doar " + n + " localități");
 		}
 	}
 
-	/** The hamlets of the cell of CELL degrees from S, W. */
-	private static void around(Context c, String cell, double s, double w) throws Exception {
-		String q = String.format(java.util.Locale.US, "[out:csv(place,name,::lat,::lon,%s;false;\"|\")][timeout:60];node(%.2f,%.2f,%.2f,%.2f)[place~\"^(hamlet|isolated_dwelling)$\"][name];out;", named(), s, w, s + CELL, w + CELL);
-		keep(c, cell, "", q);
+	/** Writes AREA's list: the app's towns and villages, then SMALL (the GitHub file), when given. */
+	private static void build(Context c, String a, byte[] small) throws Exception {
+		String lang = Tr.lang().equals("us") ? "en" : Tr.lang();
+		String state = a.startsWith("us-") ? Cities.stateName(a.substring(3)) : "";
+		StringBuilder b = new StringBuilder("# " + a + " (© OpenStreetMap contributors, Overture Maps Foundation, ODbL). Format: zonă|localitate|lat|lon|mărime|nume local\n");
+		int n = 0;
+		if (!a.equals("ro")) n += add(b, c.getAssets().open("towns/" + a + ".bin"), lang, state);
+		if (small != null) n += add(b, new ByteArrayInputStream(small), lang, state);
+		if (n < 10 && !a.equals("ro")) throw new Exception("doar " + n + " localități");
+		save(c, a, b, n);
+	}
+
+	/** The lines "name|lat|lon|size|names by language[|zone]" of the packed list IN, as the phone keeps them. */
+	private static int add(StringBuilder b, InputStream in, String lang, String state) throws IOException {
+		BufferedReader r = new BufferedReader(new InputStreamReader(new GZIPInputStream(in), "UTF-8"));
+		int n = 0;
+		try {
+			boolean latin = !(lang.equals("bg") || lang.equals("el") || lang.equals("ru") || lang.equals("uk") || lang.equals("sr"));
+			for (String line; (line = r.readLine()) != null;) {
+				if (line.startsWith("#")) continue;
+				String[] p = line.split("\\|", -1);
+				if (p.length < 5) continue;
+				String own = p[0], said = named(p[4], lang);
+				// A name in Greek or Cyrillic letters: the English one, for a language with Latin letters.
+				if (said == null && latin && own.length() > 0 && own.charAt(0) >= 0x370 && own.charAt(0) < 0x530) said = named(p[4], "en");
+				if (said == null) said = own;
+				b.append(p.length > 5 ? p[5] : state).append('|').append(said).append('|').append(p[1]).append('|').append(p[2]).append('|').append(p[3]);
+				if (!said.equalsIgnoreCase(own)) b.append('|').append(own);
+				b.append('\n');
+				n++;
+			}
+		} finally {
+			r.close();
+		}
+		return n;
+	}
+
+	/** The name for LANG in "bg=…;ro=…", or null. */
+	private static String named(String names, String lang) {
+		int i = (";" + names).indexOf(";" + lang + "=");
+		if (i < 0) return null;
+		int from = i + lang.length() + 1, to = names.indexOf(';', from);
+		return names.substring(from, to < 0 ? names.length() : to);
+	}
+
+	private static void save(Context c, String a, StringBuilder b, int n) throws Exception {
+		File f = new File(dir(c), a + ".txt"), tmp = File.createTempFile("lista-" + a, ".part", dir(c));
+		FileOutputStream out = new FileOutputStream(tmp);
+		try {
+			out.write(b.toString().getBytes("UTF-8"));
+		} finally {
+			out.close();
+		}
+		if (!tmp.renameTo(f)) throw new Exception("redenumire");
+		synchronized (Places.class) {
+			loaded = false;
+			version++;
+		}
+		Log.i(c, "LOCALITĂȚI", a + ": " + n + " localități salvate (" + f.length() / 1024 + " KB)");
 	}
 
 	/** Asks Q ("place|name|lat|lon" lines) and keeps the list as AREA's, the big ones first; returns how many. */
-	private static int keep(Context c, String a, String st, String q) throws Exception {
-		String body = get("https://overpass-api.de/api/interpreter?data=" + URLEncoder.encode(q, "UTF-8"));
+	private static int keep(Context c, String a, String q) throws Exception {
+		String body = new String(get("https://overpass-api.de/api/interpreter?data=" + URLEncoder.encode(q, "UTF-8")), "UTF-8");
 		String[] kinds = { "city", "town", "village" };
 		StringBuilder[] by = { new StringBuilder(), new StringBuilder(), new StringBuilder(), new StringBuilder() };
 		int n = 0;
@@ -313,7 +379,7 @@ final class Places {
 			while (k < 3 && !kinds[k].equals(f[0])) k++;
 			try {
 				double la = Double.parseDouble(f[2]), lo = Double.parseDouble(f[3]);
-				by[k].append(st).append('|').append(names).append('|').append(Math.round(la * 10000) / 10000.0).append('|').append(Math.round(lo * 10000) / 10000.0).append('|').append(k).append(after).append('\n');
+				by[k].append('|').append(names).append('|').append(Math.round(la * 10000) / 10000.0).append('|').append(Math.round(lo * 10000) / 10000.0).append('|').append(k).append(after).append('\n');
 				n++;
 			} catch (NumberFormatException e) {
 				// a line without coordinates
@@ -321,16 +387,7 @@ final class Places {
 		}
 		StringBuilder b = new StringBuilder("# " + a + " din OpenStreetMap (© contribuitorii OpenStreetMap, ODbL). Format: zonă|localitate|lat|lon|mărime|nume local\n");
 		for (StringBuilder x : by) b.append(x);
-		File tmp = new File(dir(c), a + ".part"), f = new File(dir(c), a + ".txt");
-		FileOutputStream out = new FileOutputStream(tmp);
-		out.write(b.toString().getBytes("UTF-8"));
-		out.close();
-		if (!tmp.renameTo(f)) throw new Exception("redenumire");
-		synchronized (Places.class) {
-			loaded = false;
-			version++;
-		}
-		Log.i(c, "LOCALITĂȚI", a + ": " + n + " localități salvate (" + f.length() / 1024 + " KB)");
+		save(c, a, b, n);
 		return n;
 	}
 
@@ -340,7 +397,7 @@ final class Places {
 		return new LinkedHashMap<String, Villages>(areas);
 	}
 
-	private static String get(String url) throws Exception {
+	private static byte[] get(String url) throws Exception {
 		HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
 		c.setConnectTimeout(20000);
 		c.setReadTimeout(200000);
@@ -353,7 +410,7 @@ final class Places {
 			int n;
 			while ((n = in.read(buf)) > 0 && out.size() < 40 * 1024 * 1024) out.write(buf, 0, n);
 			in.close();
-			return new String(out.toByteArray(), "UTF-8");
+			return out.toByteArray();
 		} finally {
 			c.disconnect();
 		}

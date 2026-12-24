@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Nav interneta: %s vietas
 Downloading the localities of %s…	Lejupielādē vietas: %s…
 The list of localities did not come.	Vietu saraksts nepienāca.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Izvēloties valsti, lejupielādējas tās vietas; izvēloties reģionu, tās parādās sarakstā. Nepareizam nosaukumam saņem ieteikumus.
+No internet: only the towns and villages of %s are on the phone.	Nav interneta: tālrunī ir tikai pilsētas un ciemi (%s).
+Downloading the smaller localities of %s…	Lejupielādē mazākās vietas: %s…
+The smaller localities did not come. Towns and villages are in the app.	Mazākās vietas nepienāca. Pilsētas un ciemi ir lietotnē.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.

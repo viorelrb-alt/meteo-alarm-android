@@ -96,7 +96,7 @@ final class Follow {
 			if (on != null) {
 				near = on;
 				p.edit().putString("wfollowAsked", lat + " " + lon).apply();
-				Places.located(ctx, on.country, on.county, lat, lon);
+				Places.located(ctx, on.country, on.county);
 			}
 			near = Kept.asListed(ctx, near, lat, lon);
 		}

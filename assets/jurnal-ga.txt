@@ -1,11 +1,11 @@
-Leagan reatha: v.2.311 · 24.12.2026
+Leagan reatha: v.2.312 · 24.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@city Bailte|Nuair a roghnaíonn tú tír, íoslódáiltear a bailte; nuair a roghnaíonn tú réigiún, taispeántar iad. Faigheann tú moltaí d'ainm mícheart.
+»@city Bailte|Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.311
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.311:
+»? Féach ar gach sonra|Sonraí · v.2.312
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.312:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
-»»@city Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Nuair a roghnaíonn tú tír, íoslódáiltear a bailte; nuair a roghnaíonn tú réigiún, taispeántar iad. Faigheann tú moltaí d'ainm mícheart.
+»»@city Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil. Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire.
 »»@gear Socruithe|Roghchlár níos simplí.
 »»@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil. Taispeántar an réamhaisnéis láithreach; tagann na rabhaidh agus na crith talún ina dhiaidh. Iarrtar na rabhaidh gach 15 nóiméad ar a mhéad. San oíche, nuashonrú amháin san uair; agus nuair a dhíghlasáiltear an fón, má tá an aimsir níos sine ná 15 nóiméad.
@@ -29,7 +29,7 @@ Leagan reatha: v.2.311 · 24.12.2026
 - Sneachta in áit Báistí nuair a bhíonn sé ag cur sneachta; taispeánann an barra dathanna an raon ar an léarscáil.
 - Colún na gciseal, an eochair agus ▶ mar ar léarscáil na bPáirceanna; seinneann ▶ na huaireanta timpeall ar an nóiméad a bhrúnn tú é.
 @city BAILTE
-- Nuair a roghnaíonn tú tír, íoslódáiltear a bailte; nuair a roghnaíonn tú réigiún, taispeántar iad. Faigheann tú moltaí d'ainm mícheart.
+- Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
 - Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad.
 - Brú fada: tic, bog leis an gcomhartha bogtha, Lipéad (Baile, Feirm nó d’ainm féin) agus Scrios.
 @bell FÓGRAÍ

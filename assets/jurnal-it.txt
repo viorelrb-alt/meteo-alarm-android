@@ -1,11 +1,11 @@
-Versione attuale: v.2.311 · 24.12.2026
+Versione attuale: v.2.312 · 24.12.2026
 » In breve, cosa porta questa versione:
-»@city Località|Quando scegli un paese, si scaricano le sue località; scegliendo una regione, compaiono nella lista. Per un nome errato ricevi suggerimenti.
+»@city Località|Città e paesi d'Europa e degli Stati Uniti sono nell'app (Overture Maps, OpenStreetMap); quando scegli un paese, si scaricano solo le sue località più piccole. Per un nome errato ricevi suggerimenti.
 =- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.311
-»» In breve, cosa portano le versioni 2.280 – 2.311:
+»? Vedi tutti i dettagli|Dettagli · v.2.312
+»» In breve, cosa portano le versioni 2.280 – 2.312:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto. In orizzontale le parcelle sono su due colonne.
-»»@city Località|Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini. Quando scegli un paese, si scaricano le sue località; scegliendo una regione, compaiono nella lista. Per un nome errato ricevi suggerimenti.
+»»@city Località|Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini. Città e paesi d'Europa e degli Stati Uniti sono nell'app (Overture Maps, OpenStreetMap); quando scegli un paese, si scaricano solo le sue località più piccole. Per un nome errato ricevi suggerimenti.
 »»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe. Aggiungi una località all'estero e l'app scarica le sue strade, la regione e le località del paese. Senza internet vedi dove sei e la direzione verso la località più vicina.
 »»@gear Impostazioni|Un menu più semplice.
 »»@update Aggiornamenti|Download nel browser; il suo Apri avvia l’installazione. Le previsioni compaiono subito; avvisi e terremoti arrivano dopo. Gli avvisi vengono richiesti al massimo ogni 15 minuti. Di notte, un aggiornamento all’ora; anche allo sblocco del telefono, se il meteo ha più di 15 minuti.
@@ -29,7 +29,7 @@ Versione attuale: v.2.311 · 24.12.2026
 - Neve al posto di Pioggia quando nevica; la barra dei colori segna l'intervallo sulla mappa.
 - Colonna dei livelli, legenda e ▶ come sulla mappa Appezzamenti; ▶ riproduce le ore attorno al momento in cui lo premi.
 @city LOCALITÀ
-- Quando scegli un paese, si scaricano le sue località; scegliendo una regione, compaiono nella lista. Per un nome errato ricevi suggerimenti.
+- Città e paesi d'Europa e degli Stati Uniti sono nell'app (Overture Maps, OpenStreetMap); quando scegli un paese, si scaricano solo le sue località più piccole. Per un nome errato ricevi suggerimenti.
 - Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini.
 - Pressione lunga: spunta, sposta con il segno di spostamento, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina.
 @bell NOTIFICHE

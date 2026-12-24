@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Geen internet: de plaats
 Downloading the localities of %s…	Plaatsen van %s worden gedownload…
 The list of localities did not come.	De plaatsenlijst is niet aangekomen.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Als je een land kiest, worden de plaatsen gedownload; kies je een regio, dan staan ze in de lijst. Bij een verkeerde naam krijg je suggesties.
+No internet: only the towns and villages of %s are on the phone.	Geen internet: van %s staan alleen de steden en dorpen op de telefoon.
+Downloading the smaller localities of %s…	Kleinere plaatsen van %s worden gedownload…
+The smaller localities did not come. Towns and villages are in the app.	De kleinere plaatsen zijn niet aangekomen. Steden en dorpen zitten in de app.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties.

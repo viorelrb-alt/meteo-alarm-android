@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Inget internet: orterna 
 Downloading the localities of %s…	Laddar ned orterna i %s…
 The list of localities did not come.	Ortslistan kom inte.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	När du väljer ett land laddas dess orter ned; väljer du en region visas de i listan. Vid fel namn får du förslag.
+No internet: only the towns and villages of %s are on the phone.	Inget internet: bara städer och byar i %s finns i telefonen.
+Downloading the smaller localities of %s…	Laddar ned de mindre orterna i %s…
+The smaller localities did not come. Towns and villages are in the app.	De mindre orterna kom inte. Städer och byar finns i appen.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag.

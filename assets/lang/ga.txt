@@ -2293,3 +2293,7 @@ No internet: the localities of %s are not on the phone.	Gan idirlíon: níl bail
 Downloading the localities of %s…	Bailte %s á n-íoslódáil…
 The list of localities did not come.	Níor tháinig liosta na mbailte.
 When you choose a country, its localities are downloaded; choosing a region lists them. A wrong name gets suggestions.	Nuair a roghnaíonn tú tír, íoslódáiltear a bailte; nuair a roghnaíonn tú réigiún, taispeántar iad. Faigheann tú moltaí d'ainm mícheart.
+No internet: only the towns and villages of %s are on the phone.	Gan idirlíon: níl ar an bhfón ach bailte móra agus sráidbhailte %s.
+Downloading the smaller localities of %s…	Áiteanna beaga %s á n-íoslódáil…
+The smaller localities did not come. Towns and villages are in the app.	Níor tháinig na háiteanna beaga. Tá na bailte agus na sráidbhailte san aip.
+The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.	Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.

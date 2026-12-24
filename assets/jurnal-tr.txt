@@ -1,11 +1,11 @@
-Geçerli sürüm: v.2.311 · 24.12.2026
+Geçerli sürüm: v.2.312 · 24.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@city Yerler|Ülke seçtiğinde yerleşim yerleri indirilir; bölge seçtiğinde listede görünür. Yanlış adda öneriler alırsın.
+»@city Yerler|Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.311
-»» Kısaca, 2.280 – 2.311 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.312
+»» Kısaca, 2.280 – 2.312 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
-»»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Ülke seçtiğinde yerleşim yerleri indirilir; bölge seçtiğinde listede görünür. Yanlış adda öneriler alırsın.
+»»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün.
 »»@gear Ayarlar|Daha sade bir menü.
 »»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
@@ -29,7 +29,7 @@ Geçerli sürüm: v.2.311 · 24.12.2026
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
 - Parseller haritasındaki gibi katman sütunu, lejant ve ▶; ▶ bastığın anın çevresindeki saatleri oynatır.
 @city YERLER
-- Ülke seçtiğinde yerleşim yerleri indirilir; bölge seçtiğinde listede görünür. Yanlış adda öneriler alırsın.
+- Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
 - Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır.
 - Uzun basma: işaretle, taşıma işaretiyle taşı, Etiket (Ev, Çiftlik veya kendi adın) ve Sil.
 @bell BILDIRIMLER
