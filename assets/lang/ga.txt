@@ -2308,3 +2308,61 @@ Downloads	Íoslódálacha
 No internet: it downloads by itself when the internet is back.	Gan idirlíon: íoslódálfar é leis féin nuair a fhilleann an t-idirlíon.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Osclaíonn sé liosta na mbailte; tá a phríomhscáileán féin ag gach ceann, in ord an liosta (an chéad cheann: giuirléidí agus fógraí). Gloine formhéadúcháin: an léarscáil leis an gcuardach (do thír féin ar dtús), Cuir leis; taispeánann tapáil ar ainm na háite an réamhaisnéis. Le brú fada ar bhaile nó ar an gcomhartha bogtha thuas osclaítear an t-eagarthóireacht: cuir tic le bailte, tarraing comhartha bogtha cárta suas nó síos, Lipéad (Baile, Feirm nó d'ainm féin) agus Scrios (ní an baile deireanach riamh).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Níl bóithre an limistéir seo ar an bhfón go fóill. Faoi láthair ní féidir ach leis an gcompás tú a threorú. Nuair a bhíonn idirlíon ann, íoslódálann an aip iad í féin agus taispeánann sí bealach duit.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	loingseoireacht: lean na bóithre go dtí an lonnaíocht is gaire agus iarr cabhair. As na bóithre, d'fhéadfadh ainmhithe fiáine, aibhneacha doimhne, aillte a bheith ann.
+GPS COORDINATES	comhordanáidí GPS
+the town (no GPS yet)	an baile (gan GPS go fóill)
+accuracy 	cruinneas 
+You are off the way	Tá tú as an mbealach
+You are going the wrong way	Tá tú ag dul an bealach mícheart
+toward 	i dtreo 
+No way on roads yet	Gan bealach ar bhóithre go fóill
+Straight line: 	Líne dhíreach: 
+No town near	Gan baile in aice láimhe
+on the way	ar an mbealach
+on foot	de shiúl na gcos
+direction	treo
+Call 	Glaoigh ar 
+Send position	Seol an suíomh
+Stop the guidance	Stop an treoir
+Guidance with the screen off	Treoir le scáileán múchta
+Download the roads of this area	Íoslódáil bóithre an limistéir
+Downloading roads 	Bóithre á n-íoslódáil 
+no internet · map saved	gan idirlíon · mapa sábháilte
+no internet · no roads saved	gan idirlíon · gan bóithre sábháilte
+the roads did not come	níor tháinig na bóithre
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Chun treorú le scáileán múchta, ceadaigh an suíomh i gcónaí (Socruithe › Ceadanna).
+NAVIGATION	LOINGSEOIREACHT
+Send the position	Seol an suíomh
+Choose the country here	Roghnaigh an tír anseo
+Not in %s. The name exists in several countries:	Ní i %s. Tá an t-ainm i roinnt tíortha:
+Country changed to %s	Athraíodh an tír go %s
+NAVIGATION: roads around you	LOINGSEOIREACHT: bóithre timpeall ort
+The localities of the country	Lonnaíochtaí na tíre
+The streets of the town	Sráideanna an bhaile
+The map of the region	Mapa an réigiúin
+ of 3	 as 3
+Waiting to download	Ag fanacht le híoslódáil
+The maps are not on the phone	Níl na mapaí ar an bhfón
+Navigation	Loingseoireacht
+Off the way	As an mbealach
+Wrong direction	Treo mícheart
+No way found: use the compass	Níor aimsíodh bealach: úsáid an compás
+Stop	Stop
+bear right	beagán ar dheis
+turn right	tabhair cas ar dheis
+sharp right	géar ar dheis
+bear left	beagán ar chlé
+turn left	tabhair cas ar chlé
+sharp left	géar ar chlé
+turn around	iompaigh timpeall
+go straight	téigh díreach ar aghaidh
+You have arrived	Tá tú tagtha
+Go on	Lean ort
+In %s you arrive	I gceann %s beidh tú ann
+In %s, %t	I gceann %s, %t
+on 	ar 
+Navigation, to the nearest towns, with the compass	Loingseoireacht chuig na bailte is gaire leis an gcompás
+ambulance	otharcharr
+fire	dóiteán
+police	póilíní

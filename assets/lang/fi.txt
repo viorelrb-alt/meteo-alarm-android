@@ -2308,3 +2308,61 @@ Downloads	Lataukset
 No internet: it downloads by itself when the internet is back.	Ei internetiä: ladataan itsestään, kun internet palaa.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Avaa paikkakuntien luettelon; jokaisella on oma päänäyttönsä luettelon järjestyksessä (ensimmäinen: widgetit ja ilmoitukset). Suurennuslasi: kartta hakuineen (ensin oma maasi), Lisää; paikan nimen napautus näyttää ennusteen. Pitkä painallus paikkakunnalla tai ylhäällä oleva siirtomerkki avaa muokkauksen: merkitset paikkakuntia, vedät kortin siirtomerkkiä ylös tai alas, Tunniste (Koti, Tila tai oma nimesi) ja Poista (ei koskaan viimeistä paikkakuntaa).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Tämän alueen teitä ei ole vielä puhelimessa. Nyt vain kompassi voi opastaa. Kun internet on käytettävissä, sovellus lataa ne itse ja näyttää reitin.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGOINTI: seuraa teitä lähimpään asutukseen ja pyydä apua. Teiden ulkopuolella voi olla villieläimiä, syviä jokia, kallioita.
+GPS COORDINATES	GPS-KOORDINAATIT
+the town (no GPS yet)	paikkakunta (ei vielä GPS:ää)
+accuracy 	tarkkuus 
+You are off the way	Olet pois reitiltä
+You are going the wrong way	Menet väärään suuntaan
+toward 	suuntaan 
+No way on roads yet	Ei vielä reittiä teitä pitkin
+Straight line: 	Linnuntietä: 
+No town near	Ei paikkakuntaa lähellä
+on the way	matkalla
+on foot	kävellen
+direction	suunta
+Call 	Soita 
+Send position	Lähetä sijainti
+Stop the guidance	Lopeta opastus
+Guidance with the screen off	Opastus näyttö sammutettuna
+Download the roads of this area	Lataa alueen tiet
+Downloading roads 	Ladataan teitä 
+no internet · map saved	ei internetiä · kartta tallennettu
+no internet · no roads saved	ei internetiä · teitä ei ole tallennettu
+the roads did not come	tiet eivät tulleet
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Opastusta varten näyttö sammutettuna salli sijainti aina (Asetukset › Käyttöoikeudet).
+NAVIGATION	NAVIGOINTI
+Send the position	Lähetä sijainti
+Choose the country here	Valitse maa tästä
+Not in %s. The name exists in several countries:	Ei maassa %s. Nimi on useassa maassa:
+Country changed to %s	Maaksi vaihdettiin %s
+NAVIGATION: roads around you	NAVIGOINTI: tiet ympärilläsi
+The localities of the country	Maan paikkakunnat
+The streets of the town	Kaupungin kadut
+The map of the region	Alueen kartta
+ of 3	 / 3
+Waiting to download	Odottaa latausta
+The maps are not on the phone	Karttoja ei ole puhelimessa
+Navigation	Navigointi
+Off the way	Pois reitiltä
+Wrong direction	Väärä suunta
+No way found: use the compass	Reittiä ei löytynyt: käytä kompassia
+Stop	Pysäytä
+bear right	loivasti oikealle
+turn right	käänny oikealle
+sharp right	jyrkästi oikealle
+bear left	loivasti vasemmalle
+turn left	käänny vasemmalle
+sharp left	jyrkästi vasemmalle
+turn around	käänny ympäri
+go straight	jatka suoraan
+You have arrived	Olet perillä
+Go on	Jatka
+In %s you arrive	%s päästä olet perillä
+In %s, %t	%s päästä, %t
+on 	tiellä 
+Navigation, to the nearest towns, with the compass	Navigointi lähimpiin kaupunkeihin kompassilla
+ambulance	ambulanssi
+fire	palokunta
+police	poliisi

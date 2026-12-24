@@ -1,12 +1,14 @@
-Obecna wersja: v.2.313 · 24.12.2026
+Obecna wersja: v.2.320 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
-»@map Mapy|Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
+»@map Nawigacja|Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
+»@city Miejscowości|Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.313
-»» W skrócie, co przynoszą wersje 2.280 – 2.313:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.320
+»» W skrócie, co przynoszą wersje 2.280 – 2.320:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
-»»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi.
+»»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości. Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
+»»@map Nawigacja|Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
 »»@gear Ustawienia|Prostsze menu.
 »»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację. Prognoza pojawia się od razu; ostrzeżenia i trzęsienia ziemi przychodzą później. Ostrzeżenia są pobierane najwyżej co 15 minut. W nocy jedna aktualizacja na godzinę; także po odblokowaniu telefonu, jeśli pogoda jest starsza niż 15 minut.
 »»@layers Ekran główny|Przyciski telefonu już go nie zasłaniają.
@@ -16,6 +18,10 @@ Obecna wersja: v.2.313 · 24.12.2026
 »»@roll Ostrzeżenia|Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty. Komunikat „serwery nie odpowiadają” znika sam, gdy ostrzeżenia wrócą.
 »»@quake Trzęsienia ziemi|Zapisana lista pokazuje się od razu; przy błędzie serwera zostaje ostatnia dobra lista.
 »»@info Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
+@map NAWIGACJA
+- Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
+- Dźwięki i wibracje mówią, kiedy skręcić i kiedy zboczysz z drogi; zezwól na lokalizację zawsze.
+- Zadzwoń pod numer alarmowy kraju, w którym jesteś, lub wyślij swoją pozycję.
 @parcel DZIAŁKI
 - Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
 - Strona działki: obecna uprawa na poddziałkach, Nawadnianie, Pomiar, Zabieg, Notatka i cała historia.
@@ -30,6 +36,7 @@ Obecna wersja: v.2.313 · 24.12.2026
 - Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
 - Kolumna warstw, legenda i ▶ jak na mapie Działki; ▶ odtwarza godziny wokół chwili naciśnięcia.
 @city MIEJSCOWOŚCI
+- Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 - Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi.
 - Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz.
 - Długie naciśnięcie: zaznacz, przenieś znakiem przenoszenia, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń.

@@ -1,12 +1,14 @@
-Současná verze: v.2.313 · 24.12.2026
+Současná verze: v.2.320 · 24.12.2026
 » Stručně, co přináší tato verze:
-»@map Mapy|Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
+»@map Navigace|Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
+»@city Obce|Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.313
-»» Stručně, co přinášejí verze 2.280 – 2.313:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.320
+»» Stručně, co přinášejí verze 2.280 – 2.320:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
-»»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.
+»»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy. Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci. Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
+»»@map Navigace|Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
 »»@gear Nastavení|Jednodušší nabídka.
 »»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
 »»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
@@ -16,6 +18,10 @@ Současná verze: v.2.313 · 24.12.2026
 »»@roll Výstrahy|Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu. Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
 »»@quake Zemětřesení|Uložený seznam se zobrazí hned; při chybě serveru zůstane poslední dobrý seznam.
 »»@info Co je nového|Krátké shrnutí verze a na požádání všechny podrobnosti.
+@map NAVIGACE
+- Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
+- Zvuky a vibrace vám řeknou, kdy odbočit a kdy jste mimo cestu; povolte polohu pořád.
+- Zavolejte na tísňové číslo země, kde jste, nebo pošlete polohu.
 @parcel POZEMKY
 - Stránka Pozemky jako Obce: +, mapa, koš, přesun a ⇄ Export / Import.
 - Stránka parcely: současná plodina na dílčích parcelách, Závlaha, Měření, Ošetření, Poznámka a celá historie.
@@ -30,6 +36,7 @@ Současná verze: v.2.313 · 24.12.2026
 - Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
 - Sloupec vrstev, legenda a ▶ jako na mapě Pozemky; ▶ přehraje hodiny kolem okamžiku stisknutí.
 @city OBCE
+- Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 - Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.
 - Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
 - Dlouhé podržení: zaškrtnutí, přesun značkou přesunu, Štítek (Domov, Farma nebo vlastní název) a Smazat.

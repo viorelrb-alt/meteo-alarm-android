@@ -2308,3 +2308,61 @@ Downloads	Preuzimanja
 No internet: it downloads by itself when the internet is back.	Nema interneta: preuzet će se samo kad se internet vrati.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Preuzimanje pokazuje postotak, nastavlja se izvan aplikacije uz obavijest i samo se pokreće kad se internet vrati.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otvara popis mjesta; svako ima svoj glavni zaslon, redoslijedom popisa (prvo: widgeti i obavijesti). Povećalo: karta s pretraživanjem (prvo tvoja zemlja), Dodaj; dodir na ime mjesta prikazuje prognozu. Dugi pritisak na mjesto ili znak za premještanje gore otvara uređivanje: označavaš mjesta, povlačiš znak za premještanje kartice gore ili dolje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši (nikad posljednje mjesto).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Ceste ovog područja još nisu u telefonu. Za sada te može voditi samo kompas. Kad ima interneta, aplikacija ih sama preuzme i pokaže ti put.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGACIJA: idi cestama do najbližeg naselja i zatraži pomoć. Izvan cesta mogu biti divlje životinje, duboke rijeke, litice.
+GPS COORDINATES	GPS KOORDINATE
+the town (no GPS yet)	naselje (još nema GPS-a)
+accuracy 	točnost 
+You are off the way	Skrenuo si s puta
+You are going the wrong way	Ideš u krivom smjeru
+toward 	prema 
+No way on roads yet	Još nema puta cestama
+Straight line: 	Zračna linija: 
+No town near	Nema naselja u blizini
+on the way	na putu
+on foot	pješice
+direction	smjer
+Call 	Nazovi 
+Send position	Pošalji položaj
+Stop the guidance	Zaustavi navođenje
+Guidance with the screen off	Navođenje s ugašenim zaslonom
+Download the roads of this area	Preuzmi ceste područja
+Downloading roads 	Preuzimanje cesta 
+no internet · map saved	nema interneta · karta spremljena
+no internet · no roads saved	nema interneta · nema spremljenih cesta
+the roads did not come	ceste nisu stigle
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Za navođenje s ugašenim zaslonom dopusti lokaciju stalno (Postavke › Dopuštenja).
+NAVIGATION	NAVIGACIJA
+Send the position	Pošalji položaj
+Choose the country here	Odaberi državu ovdje
+Not in %s. The name exists in several countries:	Nije u %s. Naziv postoji u više država:
+Country changed to %s	Država promijenjena u %s
+NAVIGATION: roads around you	NAVIGACIJA: ceste oko tebe
+The localities of the country	Naselja države
+The streets of the town	Ulice grada
+The map of the region	Karta regije
+ of 3	 od 3
+Waiting to download	Čeka preuzimanje
+The maps are not on the phone	Karte nisu u telefonu
+Navigation	Navigacija
+Off the way	S puta
+Wrong direction	Krivi smjer
+No way found: use the compass	Put nije pronađen: koristi kompas
+Stop	Stop
+bear right	blago desno
+turn right	skreni desno
+sharp right	oštro desno
+bear left	blago lijevo
+turn left	skreni lijevo
+sharp left	oštro lijevo
+turn around	okreni se
+go straight	idi ravno
+You have arrived	Stigao si
+Go on	Nastavi
+In %s you arrive	Za %s stižeš
+In %s, %t	Za %s, %t
+on 	na 
+Navigation, to the nearest towns, with the compass	Navigacija do najbližih gradova s kompasom
+ambulance	hitna pomoć
+fire	vatrogasci
+police	policija

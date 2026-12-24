@@ -2308,3 +2308,61 @@ Downloads	Nedladdningar
 No internet: it downloads by itself when the internet is back.	Inget internet: det laddas ned av sig självt när internet är tillbaka.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Öppnar listan över orter; varje ort har sin egen huvudskärm, i listans ordning (den första: widgetar och aviseringar). Förstoringsglas: kartan med sökning (ditt land först), Lägg till; tryck på ortens namn visar prognosen. Ett långt tryck på en ort eller flyttecknet överst öppnar redigeringen: bocka för orter, dra ett korts flyttecken uppåt eller nedåt, Etikett (Hem, Gård eller ett eget namn) och Ta bort (aldrig den sista orten).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Vägarna i detta område finns ännu inte i telefonen. Just nu kan bara kompassen guida dig. När det finns internet hämtar appen dem själv och visar dig en väg.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGERING: följ vägarna till närmaste ort och be om hjälp. Utanför vägarna kan det finnas vilda djur, djupa floder, stup.
+GPS COORDINATES	GPS-KOORDINATER
+the town (no GPS yet)	orten (ännu ingen GPS)
+accuracy 	noggrannhet 
+You are off the way	Du är utanför vägen
+You are going the wrong way	Du går åt fel håll
+toward 	mot 
+No way on roads yet	Ingen väg på vägar ännu
+Straight line: 	Fågelvägen: 
+No town near	Ingen ort i närheten
+on the way	på vägen
+on foot	till fots
+direction	riktning
+Call 	Ring 
+Send position	Skicka position
+Stop the guidance	Stoppa vägledningen
+Guidance with the screen off	Vägledning med skärmen av
+Download the roads of this area	Hämta områdets vägar
+Downloading roads 	Hämtar vägar 
+no internet · map saved	inget internet · karta sparad
+no internet · no roads saved	inget internet · inga vägar sparade
+the roads did not come	vägarna kom inte
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	För vägledning med skärmen av, tillåt plats alltid (Inställningar › Behörigheter).
+NAVIGATION	NAVIGERING
+Send the position	Skicka positionen
+Choose the country here	Välj land här
+Not in %s. The name exists in several countries:	Inte i %s. Namnet finns i flera länder:
+Country changed to %s	Land ändrat till %s
+NAVIGATION: roads around you	NAVIGERING: vägar runt dig
+The localities of the country	Landets orter
+The streets of the town	Stadens gator
+The map of the region	Regionens karta
+ of 3	 av 3
+Waiting to download	Väntar på nedladdning
+The maps are not on the phone	Kartorna finns inte i telefonen
+Navigation	Navigering
+Off the way	Utanför vägen
+Wrong direction	Fel riktning
+No way found: use the compass	Ingen väg hittades: använd kompassen
+Stop	Stopp
+bear right	håll åt höger
+turn right	sväng höger
+sharp right	skarpt höger
+bear left	håll åt vänster
+turn left	sväng vänster
+sharp left	skarpt vänster
+turn around	vänd
+go straight	kör rakt fram
+You have arrived	Du är framme
+Go on	Fortsätt
+In %s you arrive	Om %s är du framme
+In %s, %t	Om %s, %t
+on 	på 
+Navigation, to the nearest towns, with the compass	Navigering till närmaste orter med kompassen
+ambulance	ambulans
+fire	brandkår
+police	polis

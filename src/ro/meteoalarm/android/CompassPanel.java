@@ -76,7 +76,7 @@ final class CompassPanel extends View {
 	private boolean showTowns = true;
 	private int picked = -1;
 	// Where the parts are, for the taps (pixels).
-	private final RectF card = new RectF(), bShare = new RectF(), bTowns = new RectF(), bClose = new RectF();
+	private final RectF card = new RectF(), bShare = new RectF(), bTowns = new RectF(), bNav = new RectF(), bClose = new RectF();
 	private final float[][] marks = new float[3][3];
 	private LocationManager lm;
 	private final LocationListener fix = new LocationListener() {
@@ -110,6 +110,13 @@ final class CompassPanel extends View {
 
 	void setOnClose(Runnable r) {
 		onClose = r;
+	}
+
+	/** v2.320: the NAVIGARE button. */
+	private Runnable onNavigate;
+
+	void setOnNavigate(Runnable r) {
+		onNavigate = r;
 	}
 
 	void heading(float h) {
@@ -525,17 +532,21 @@ final class CompassPanel extends View {
 
 	/** v5.00: Share (glass) and Towns (filled while the marks show); no Close: X on top, or a tap outside. */
 	private void buttons(Canvas c, float x, float y, float w, float h, float u, int ink, int page, int box, int accent) {
-		String[] labels = { Tr.t("Share", "Partajare"), Tr.t("Towns", "Localități") };
-		RectF[] rs = { bShare, bTowns };
-		float g = 26 * u, bw = Math.min((w - g) / 2, 340 * u), fs = h * 0.34f;
-		float left = x + (w - 2 * bw - g) / 2;
+		String[] labels = { Tr.t("Share", "Partajare"), Tr.t("Towns", "Localități"), Tr.t("NAVIGATION", "NAVIGARE") };
+		RectF[] rs = { bShare, bTowns, bNav };
+		float g = 18 * u, bw = Math.min((w - 2 * g) / 3, 330 * u), fs = h * 0.3f;
+		float left = x + (w - 3 * bw - 2 * g) / 2;
 		for (String l : labels) while (fs > 8 && width(l, fs, true) + h * 0.7f > bw - 30 * u) fs *= 0.94f;
-		for (int i = 0; i < 2; i++) {
+		for (int i = 0; i < 3; i++) {
 			RectF r = rs[i];
 			r.set(left + i * (bw + g), y, left + i * (bw + g) + bw, y + h);
 			boolean on = i == 1 && showTowns;
-			int fg = on ? 0xFFFFFFFF : ink;
-			if (on) {
+			boolean red = i == 2;
+			int fg = on ? 0xFFFFFFFF : red ? 0xFF1A0A0A : ink;
+			if (red) {
+				fill(c, dark ? 0xFFF87171 : 0xFFE0524E);
+				c.drawRoundRect(r, h / 2, h / 2, p);
+			} else if (on) {
 				fill(c, accent);
 				c.drawRoundRect(r, h / 2, h / 2, p);
 			} else Glass.drawCard(c, p, r, h / 2, dark, dp);
@@ -549,6 +560,17 @@ final class CompassPanel extends View {
 				c.drawCircle(sx + s * 0.3f, cy - s * 0.32f, s * 0.13f, p);
 				c.drawCircle(sx - s * 0.3f, cy, s * 0.13f, p);
 				c.drawCircle(sx + s * 0.3f, cy + s * 0.32f, s * 0.13f, p);
+			} else if (i == 2) {
+				// a way between two points
+				p.setStyle(Paint.Style.STROKE);
+				p.setStrokeWidth(s * 0.09f);
+				p.setColor(fg);
+				Path rt = new Path();
+				rt.moveTo(sx - s * 0.3f, cy + s * 0.38f);
+				rt.cubicTo(sx + s * 0.5f, cy + s * 0.38f, sx - s * 0.5f, cy - s * 0.1f, sx + s * 0.3f, cy - s * 0.38f);
+				c.drawPath(rt, p);
+				c.drawCircle(sx - s * 0.3f, cy + s * 0.38f, s * 0.13f, p);
+				c.drawCircle(sx + s * 0.3f, cy - s * 0.38f, s * 0.13f, p);
 			} else {
 				p.setStyle(Paint.Style.STROKE);
 				p.setStrokeWidth(s * 0.09f);
@@ -613,6 +635,10 @@ final class CompassPanel extends View {
 			Log.i(getContext(), "GEST", "busolă: închidere");
 			hide();
 		} else if (bShare.contains(x, y)) share();
+		else if (bNav.contains(x, y)) {
+			Log.i(getContext(), "GEST", "busolă: NAVIGARE");
+			if (onNavigate != null) onNavigate.run();
+		}
 		else if (bTowns.contains(x, y)) {
 			showTowns = !showTowns;
 			picked = -1;

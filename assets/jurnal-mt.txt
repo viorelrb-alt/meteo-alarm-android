@@ -1,12 +1,14 @@
-Verżjoni attwali: v.2.313 · 24.12.2026
+Verżjoni attwali: v.2.320 · 24.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@map Mapep|Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
+»@map Navigazzjoni|Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
+»@city Lokalitajiet|Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
 =- Disinn|titjib żgħir.
-»? Ara d-dettalji kollha|Dettalji · v.2.313
-»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.313:
+»? Ara d-dettalji kollha|Dettalji · v.2.320
+»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.320:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
-»»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti.
+»»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti. Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
 »»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha. Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità. Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
+»»@map Navigazzjoni|Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
 »»@gear Settings|Menu aktar sempliċi.
 »»@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni. It-tbassir jidher minnufih; twissijiet u terrimoti jiġu wara. It-twissijiet jintalbu l-aktar kull 15-il minuta. Bil-lejl, aġġornament wieħed fis-siegħa; u meta jinfetaħ it-telefon, jekk it-temp ikun eqdem minn 15-il minuta.
 »»@layers Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
@@ -16,6 +18,10 @@ Verżjoni attwali: v.2.313 · 24.12.2026
 »»@roll Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti. Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
 »»@quake Terremoti|Il-lista ssejvjata tidher mill-ewwel; jekk is-server jonqos, tibqa’ l-aħħar lista tajba.
 »»@info X'hemm ġdid|Sommarju qasir tal-verżjoni u, meta titlob, id-dettalji kollha.
+@map NAVIGAZZJONI
+- Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
+- Ħsejjes u vibrazzjoni jgħidulek meta ddur u meta tkun barra mit-triq; ippermetti l-pożizzjoni dejjem.
+- Sejjaħ in-numru tal-emerġenza tal-pajjiż li fih int jew ibgħat il-pożizzjoni tiegħek.
 @parcel GĦELIEQI
 - Il-paġna Għelieqi bħal Lokalitajiet: +, mappa, barmil, ċaqliq u ⇄ Esporta / Importa.
 - Il-paġna tal-għalqa: l-għalla attwali għal kull sub-għalqa, Irrigazzjoni, Kejl, Trattament, Nota u l-istorja kollha.
@@ -30,6 +36,7 @@ Verżjoni attwali: v.2.313 · 24.12.2026
 - Borra minflok Xita meta tagħmel il-borra; il-medda tal-kuluri turi l-firxa fuq il-mappa.
 - Kolonna tas-saffi, leġenda u ▶ bħal fuq il-mappa Għelieqi; ▶ idoqq is-sigħat madwar il-mument li tagħfsu.
 @city LOKALITAJIET
+- Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
 - L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti.
 - Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom.
 - Għafsa twila: immarka, ċaqlaq bis-sinjal taċ-ċaqliq, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar.

@@ -2308,3 +2308,61 @@ Downloads	Download
 No internet: it downloads by itself when the internet is back.	Niente internet: si scarica da solo quando torna internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Un download mostra la percentuale, continua fuori dall'app con una notifica e riparte da solo quando torna internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Apre la lista delle località; ognuna ha la sua schermata principale, nell'ordine della lista (la prima: widget e notifiche). Lente: la mappa con la ricerca (prima il tuo paese), Aggiungi; toccando il nome della località vedi le previsioni. Una pressione lunga su una località o il segno di spostamento in alto apre la modifica: spunti le località, trascini il segno di spostamento di una scheda su o giù, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina (mai l'ultima località).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Le strade di questa zona non sono ancora nel telefono. Per ora solo la bussola può guidarti. Quando c'è internet, l'app le scarica da sola e ti mostra un percorso.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGAZIONE: segui le strade fino alla località più vicina e chiedi aiuto. Fuori dalle strade possono esserci animali selvatici, fiumi profondi, dirupi.
+GPS COORDINATES	COORDINATE GPS
+the town (no GPS yet)	la località (ancora senza GPS)
+accuracy 	precisione 
+You are off the way	Sei fuori strada
+You are going the wrong way	Stai andando nella direzione sbagliata
+toward 	verso 
+No way on roads yet	Ancora nessun percorso su strada
+Straight line: 	In linea d'aria: 
+No town near	Nessuna località vicina
+on the way	sul percorso
+on foot	a piedi
+direction	direzione
+Call 	Chiama il 
+Send position	Invia la posizione
+Stop the guidance	Ferma la guida
+Guidance with the screen off	Guida a schermo spento
+Download the roads of this area	Scarica le strade della zona
+Downloading roads 	Scarico le strade 
+no internet · map saved	niente internet · mappa salvata
+no internet · no roads saved	niente internet · nessuna strada salvata
+the roads did not come	le strade non sono arrivate
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Per la guida a schermo spento, consenti la posizione sempre (Impostazioni › Autorizzazioni).
+NAVIGATION	NAVIGAZIONE
+Send the position	Invia la posizione
+Choose the country here	Scegli qui il paese
+Not in %s. The name exists in several countries:	Non in %s. Il nome esiste in più paesi:
+Country changed to %s	Paese cambiato in %s
+NAVIGATION: roads around you	NAVIGAZIONE: strade intorno a te
+The localities of the country	Le località del paese
+The streets of the town	Le strade della città
+The map of the region	La mappa della regione
+ of 3	 di 3
+Waiting to download	In attesa di scaricare
+The maps are not on the phone	Le mappe non sono nel telefono
+Navigation	Navigazione
+Off the way	Fuori strada
+Wrong direction	Direzione sbagliata
+No way found: use the compass	Nessun percorso trovato: usa la bussola
+Stop	Stop
+bear right	leggermente a destra
+turn right	gira a destra
+sharp right	stretto a destra
+bear left	leggermente a sinistra
+turn left	gira a sinistra
+sharp left	stretto a sinistra
+turn around	inverti la marcia
+go straight	vai dritto
+You have arrived	Sei arrivato
+Go on	Prosegui
+In %s you arrive	Tra %s arrivi
+In %s, %t	Tra %s, %t
+on 	su 
+Navigation, to the nearest towns, with the compass	Navigazione verso le località più vicine, con la bussola
+ambulance	ambulanza
+fire	vigili del fuoco
+police	polizia

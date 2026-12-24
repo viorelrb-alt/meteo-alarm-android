@@ -2308,3 +2308,61 @@ Downloads	Stiahnuté súbory
 No internet: it downloads by itself when the internet is back.	Bez internetu: stiahne sa samo, keď sa vráti internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Sťahovanie ukazuje percentá, pokračuje mimo aplikácie s upozornením a samo sa obnoví, keď sa vráti internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Otvorí zoznam obcí; každá má svoju hlavnú obrazovku v poradí zoznamu (prvá: miniaplikácie a oznámenia). Lupa: mapa s hľadaním (najprv tvoja krajina), Pridať; ťuknutie na názov miesta ukáže predpoveď. Dlhé podržanie obce alebo značka presunu hore otvorí úpravy: označuješ obce, ťaháš značku presunu karty hore alebo dole, Štítok (Domov, Farma alebo vlastný názov) a Odstrániť (nikdy poslednú obec).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Cesty tejto oblasti ešte nie sú v telefóne. Zatiaľ vás môže viesť len kompas. Keď bude internet, aplikácia ich stiahne sama a ukáže cestu.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGÁCIA: choďte po cestách k najbližšej obci a požiadajte o pomoc. Mimo ciest môžu byť divoké zvieratá, hlboké rieky, útesy.
+GPS COORDINATES	GPS SÚRADNICE
+the town (no GPS yet)	obec (zatiaľ bez GPS)
+accuracy 	presnosť 
+You are off the way	Ste mimo cesty
+You are going the wrong way	Idete zlým smerom
+toward 	smerom 
+No way on roads yet	Zatiaľ žiadna cesta po cestách
+Straight line: 	Vzdušnou čiarou: 
+No town near	Žiadna obec v blízkosti
+on the way	na ceste
+on foot	pešo
+direction	smer
+Call 	Zavolať 
+Send position	Poslať polohu
+Stop the guidance	Zastaviť navigovanie
+Guidance with the screen off	Navigovanie s vypnutou obrazovkou
+Download the roads of this area	Stiahnuť cesty oblasti
+Downloading roads 	Sťahujem cesty 
+no internet · map saved	bez internetu · mapa uložená
+no internet · no roads saved	bez internetu · žiadne cesty uložené
+the roads did not come	cesty neprišli
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Na navigovanie s vypnutou obrazovkou povoľte polohu stále (Nastavenia › Povolenia).
+NAVIGATION	NAVIGÁCIA
+Send the position	Poslať polohu
+Choose the country here	Tu vyberte krajinu
+Not in %s. The name exists in several countries:	Nie v %s. Názov existuje vo viacerých krajinách:
+Country changed to %s	Krajina zmenená na %s
+NAVIGATION: roads around you	NAVIGÁCIA: cesty okolo vás
+The localities of the country	Obce krajiny
+The streets of the town	Ulice mesta
+The map of the region	Mapa regiónu
+ of 3	 z 3
+Waiting to download	Čaká na stiahnutie
+The maps are not on the phone	Mapy nie sú v telefóne
+Navigation	Navigácia
+Off the way	Mimo cesty
+Wrong direction	Zlý smer
+No way found: use the compass	Cesta sa nenašla: použite kompas
+Stop	Stop
+bear right	mierne doprava
+turn right	odbočte doprava
+sharp right	ostro doprava
+bear left	mierne doľava
+turn left	odbočte doľava
+sharp left	ostro doľava
+turn around	otočte sa
+go straight	choďte rovno
+You have arrived	Dorazili ste
+Go on	Pokračujte
+In %s you arrive	Za %s dorazíte
+In %s, %t	Za %s, %t
+on 	na 
+Navigation, to the nearest towns, with the compass	Navigácia k najbližším mestám s kompasom
+ambulance	záchranka
+fire	hasiči
+police	polícia

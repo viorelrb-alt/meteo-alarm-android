@@ -2308,3 +2308,61 @@ Downloads	Letöltések
 No internet: it downloads by itself when the internet is back.	Nincs internet: magától letöltődik, amint visszajön az internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Megnyitja a települések listáját; mindegyiknek saját főképernyője van a lista sorrendjében (az első: modulok és értesítések). Nagyító: a térkép kereséssel (először a saját országod), Hozzáadás; a hely nevét megérintve látod az előrejelzést. Egy településen hosszan nyomva vagy a fenti áthelyezés jellel nyílik a szerkesztés: településeket jelölsz ki, egy kártya áthelyezés jelét felfelé vagy lefelé húzod, Címke (Otthon, Tanya vagy saját név) és Törlés (soha az utolsó települést).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	A terület útjai még nincsenek a telefonon. Egyelőre csak az iránytű tud vezetni. Ha lesz internet, az alkalmazás magától letölti őket, és utat mutat.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGÁCIÓ: kövesd az utakat a legközelebbi településig, és kérj segítséget. Az utakon kívül vadállatok, mély folyók, sziklák lehetnek.
+GPS COORDINATES	GPS-KOORDINÁTÁK
+the town (no GPS yet)	a település (még nincs GPS)
+accuracy 	pontosság 
+You are off the way	Letértél az útról
+You are going the wrong way	Rossz irányba mész
+toward 	felé 
+No way on roads yet	Még nincs út az utakon
+Straight line: 	Légvonal: 
+No town near	Nincs település a közelben
+on the way	úton
+on foot	gyalog
+direction	irány
+Call 	Hívás: 
+Send position	Pozíció küldése
+Stop the guidance	Vezetés leállítása
+Guidance with the screen off	Vezetés kikapcsolt képernyővel
+Download the roads of this area	A terület útjainak letöltése
+Downloading roads 	Utak letöltése 
+no internet · map saved	nincs internet · térkép mentve
+no internet · no roads saved	nincs internet · nincsenek mentett utak
+the roads did not come	az utak nem érkeztek meg
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	A kikapcsolt képernyős vezetéshez engedélyezd a helyet mindig (Beállítások › Engedélyek).
+NAVIGATION	NAVIGÁCIÓ
+Send the position	Pozíció küldése
+Choose the country here	Válaszd ki itt az országot
+Not in %s. The name exists in several countries:	Nem itt: %s. A név több országban létezik:
+Country changed to %s	Az ország módosítva: %s
+NAVIGATION: roads around you	NAVIGÁCIÓ: utak körülötted
+The localities of the country	Az ország települései
+The streets of the town	A város utcái
+The map of the region	A régió térképe
+ of 3	 / 3
+Waiting to download	Letöltésre vár
+The maps are not on the phone	A térképek nincsenek a telefonon
+Navigation	Navigáció
+Off the way	Úton kívül
+Wrong direction	Rossz irány
+No way found: use the compass	Nem található út: használd az iránytűt
+Stop	Állj
+bear right	enyhén jobbra
+turn right	fordulj jobbra
+sharp right	élesen jobbra
+bear left	enyhén balra
+turn left	fordulj balra
+sharp left	élesen balra
+turn around	fordulj vissza
+go straight	menj egyenesen
+You have arrived	Megérkeztél
+Go on	Folytasd
+In %s you arrive	%s múlva megérkezel
+In %s, %t	%s múlva, %t
+on 	ezen: 
+Navigation, to the nearest towns, with the compass	Navigáció a legközelebbi városokhoz iránytűvel
+ambulance	mentő
+fire	tűzoltó
+police	rendőrség

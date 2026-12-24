@@ -1,12 +1,14 @@
-Versão atual: v.2.313 · 24.12.2026
+Versão atual: v.2.320 · 24.12.2026
 » Em resumo, o que traz esta versão:
-»@map Mapas|Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
+»@map Navegação|Percursos por estrada até às 3 localidades mais próximas, com seta, distância e coordenadas, a partir do botão da bússola; orientação com o ecrã desligado; o número de emergência do teu país; as estradas da zona descarregam-se sozinhas quando há internet.
+»@city Localidades|Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.313
-»» Em resumo, o que trazem as versões 2.280 – 2.313:
+»? Ver todos os detalhes|Detalhes · v.2.320
+»» Em resumo, o que trazem as versões 2.280 – 2.320:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
-»»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões.
+»»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões. Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima. Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
+»»@map Navegação|Percursos por estrada até às 3 localidades mais próximas, com seta, distância e coordenadas, a partir do botão da bússola; orientação com o ecrã desligado; o número de emergência do teu país; as estradas da zona descarregam-se sozinhas quando há internet.
 »»@gear Definições|Um menu mais simples.
 »»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação. A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
 »»@layers Ecrã principal|Os botões do telemóvel já não o tapam.
@@ -16,6 +18,10 @@ Versão atual: v.2.313 · 24.12.2026
 »»@roll Avisos|Se o MeteoAlarm não responder, ficam os últimos avisos bons e são pedidos de novo em 3 minutos. A mensagem «os servidores não respondem» desaparece sozinha quando os avisos voltam.
 »»@quake Sismos|A lista guardada aparece logo; se o servidor falhar, mantém-se a última lista boa.
 »»@info Novidades|Um breve resumo da versão e, a pedido, todos os detalhes.
+@map NAVEGAÇÃO
+- Percursos por estrada até às 3 localidades mais próximas, com seta, distância e coordenadas, a partir do botão da bússola; orientação com o ecrã desligado; o número de emergência do teu país; as estradas da zona descarregam-se sozinhas quando há internet.
+- Sons e vibrações dizem-te quando virar e quando estás fora do caminho; permite a localização sempre.
+- Liga para o número de emergência do país onde estás ou envia a tua posição.
 @parcel PARCELAS
 - A página Parcelas como Localidades: +, mapa, lixo, mover e ⇄ Exportar / Importar.
 - A página da parcela: cultura atual por subparcela, Rega, Medição, Tratamento, Nota e todo o histórico.
@@ -30,6 +36,7 @@ Versão atual: v.2.313 · 24.12.2026
 - Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
 - Coluna de camadas, legenda e ▶ como no mapa Parcelas; ▶ reproduz as horas à volta do momento em que o premes.
 @city LOCALIDADES
+- Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.
 - As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões.
 - Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
 - Toque longo: marcar, mover com o sinal de mover, Etiqueta (Casa, Quinta ou um nome teu) e Apagar.

@@ -123,7 +123,7 @@ public final class Screen {
 	public static final float TARGET = 104;
 
 	// Buttons (x, y, w, h in canvas units), set by draw.
-	public final float[] btnMenu = { 40, 24, 64, 64 }, btnCity = { 40, 0, 64, 64 }, btnTowns = { 0, 0, 0, 0 },
+	public final float[] btnMenu = { 40, 24, 64, 64 }, btnCity = { 40, 0, 64, 64 }, btnTowns = { 0, 0, 0, 0 }, btnNav = { 0, 0, 0, 0 },
 			btnLocate = { 40 + TARGET, 0, 64, 64 }, btnBright = { 40 + 2 * TARGET, 0, 64, 64 }, btnSensor = { 40 + 3 * TARGET, 0, 64, 64 },
 			cityArea = { 40, 104, 380, 56 };
 	/** Where the warning boxes are (for the swipe) and the first one shown; set by draw. */
@@ -491,6 +491,37 @@ public final class Screen {
 		return loadCount() + warnGroups().size() + quakeBoxes().size();
 	}
 
+	/**
+	 * v2.320 (Viorel 24.12): a row that scrolls fades out at the edge where more boxes wait (they were
+	 * cut off straight): strips of the page colour, thinner and thinner, over the box at the edge.
+	 */
+	private void fadeH(Strip st, float x, float y, float wd, float h) {
+		float fw = Math.min(34, wd / 6);
+		if (st.max <= 1 || fw < 8) return;
+		for (int side = 0; side < 2; side++) {
+			if (side == 0 ? st.scroll <= 2 : st.scroll >= st.max - 2) continue;
+			for (int i = 0; i < 12; i++) {
+				float a = 0.96f * (1 - i / 12f) * (1 - i / 12f), sw = fw / 12;
+				float sx = side == 0 ? x + i * sw : x + wd - (i + 1) * sw;
+				g.rect(sx, y - 2, sw + 0.6f, h + 4, (c.page & 0xFFFFFF) | ((int) (a * 255) << 24));
+			}
+		}
+	}
+
+	/** As fadeH(), for a column that scrolls up and down. */
+	private void fadeV(Strip st, float x, float y, float wd, float h) {
+		float fh = Math.min(34, h / 6);
+		if (st.max <= 1 || fh < 8) return;
+		for (int side = 0; side < 2; side++) {
+			if (side == 0 ? st.scroll <= 2 : st.scroll >= st.max - 2) continue;
+			for (int i = 0; i < 12; i++) {
+				float a = 0.96f * (1 - i / 12f) * (1 - i / 12f), sh = fh / 12;
+				float sy = side == 0 ? y + i * sh : y + h - (i + 1) * sh;
+				g.rect(x - 2, sy, wd + 4, sh + 0.6f, (c.page & 0xFFFFFF) | ((int) (a * 255) << 24));
+			}
+		}
+	}
+
 	/** ⚙︎ at X, Y. */
 	private void menuButton(float x, float y) {
 		btnMenu[0] = x; btnMenu[1] = y; btnMenu[2] = HB; btnMenu[3] = HB;
@@ -530,6 +561,18 @@ public final class Screen {
 		float cx = x + HB / 2, cy = y + HB / 2;
 		house(cx - 11, cy + 11, 19, c.ink, 0);
 		house(cx + 4, cy + 15, 26, c.ink, discColor());
+	}
+
+	/** v2.320 (Viorel 24.12, mockup): the round NAVIGATION button (a compass), left of the Towns button; opens NAVIGARE. */
+	private void navButton(float x, float y) {
+		btnNav[0] = x; btnNav[1] = y; btnNav[2] = HB; btnNav[3] = HB;
+		disc(btnNav);
+		float cx = x + HB / 2, cy = y + HB / 2, r = 22;
+		g.arc(cx, cy, r, 0, 360, 4.2f, c.ink);
+		float s = r * 0.62f, k = 0.707f;
+		// the needle points north-east: a bright half and a dim half
+		g.poly(new float[] { cx + s * k, cy - s * k, cx - s * 0.32f, cy - s * 0.1f, cx + s * 0.1f, cy + s * 0.32f }, c.ink);
+		g.poly(new float[] { cx - s * k, cy + s * k, cx - s * 0.32f, cy - s * 0.1f, cx + s * 0.1f, cy + s * 0.32f }, c.dim);
 	}
 
 	/** A house W wide standing on BASE at its middle CX: a roof and the walls with a door; GAP: an edge of that colour round it (0: none). */
@@ -1368,6 +1411,7 @@ public final class Screen {
 			tabHits.add(new float[] { k, bx, y, ws[k], h });
 		}
 		g.unclip();
+		fadeH(tabs, x, y, wd, h);
 	}
 
 	/** v5.30: the tab at X, Y: 0 the town, 1.. the parcels, the parcels' count + 1 the "+"; -1 for none. */
@@ -1655,7 +1699,8 @@ public final class Screen {
 		lift = sl;
 		menuButton(40, rowY);
 		townsButton(cw - 40 - HB, rowY);
-		float lw = cw - 138 - 40 - HB - 16;
+		navButton(cw - 40 - HB - 16 - HB, rowY);
+		float lw = cw - 138 - 40 - HB - 16 - HB - 16;
 		String label = headName(lw);
 		float lp = fit(true, 40, lw, label);
 		ltext(true, lp, rowY + HB / 2 - lp * 0.5f, 138, label, c.ink);
@@ -1731,7 +1776,8 @@ public final class Screen {
 		// v2.160 (Viorel): bigger, inside the narrow band, ending before the L corner.
 		float tx = Math.min(zL - 14 - HB, ul - 30 - HB);
 		townsButton(tx, by);
-		float nw = tx - 16 - 134;
+		navButton(tx - 14 - HB, by);
+		float nw = tx - 14 - HB - 16 - 134;
 		String label = headName(nw);
 		float lp = fit(true, 40, nw, label);
 		ltext(true, lp, by + HB / 2 - lp * 0.5f, 134, label, c.ink);
@@ -1793,6 +1839,7 @@ public final class Screen {
 			ctext(false, 22, ty + p + 40, cx, T.pop + " " + w.dayPop.get(k) + "%", c.dim);
 		}
 		g.unclip();
+		fadeH(days, x, top, wd, h);
 	}
 
 	/**
@@ -2012,6 +2059,7 @@ public final class Screen {
 			drawHourBox(k, bx, y, bw, bh, tp, dp);
 		}
 		g.unclip();
+		fadeH(hours, x, y, wd, bh);
 		// v5.00: no lines between the rows (cards on the page).
 	}
 
@@ -2104,6 +2152,7 @@ public final class Screen {
 			drawMergedBox(k, bx, y, bw, h);
 		}
 		g.unclip();
+		fadeH(hours, x, y, wd, h);
 	}
 
 	/** Landscape, proposal: the same boxes as wide as the middle part, two one over the other, moved up and down. */
@@ -2126,6 +2175,7 @@ public final class Screen {
 			drawMergedBox(k, x, by, wd, bh);
 		}
 		g.unclip();
+		fadeV(hours, x, y, wd, h);
 	}
 
 	/** The hours move sideways, or up and down (landscape, merged boxes); turning starts again at the first hour. */
@@ -2370,6 +2420,7 @@ public final class Screen {
 			ctext(false, fit(false, 22, bw - 12, kw), by + 52, cx, kw, c.dim);
 		}
 		g.unclip();
+		fadeH(rain, x, y, wd, h);
 	}
 
 	/** Farmer mode: the box under X, Y: { 0 hour box / 1 rain box, hour index }; null for none. */
@@ -3814,6 +3865,7 @@ public final class Screen {
 			else drawWarnBox(gs.get(i - nl - nq), x, y, bw, h, f);
 		}
 		g.unclip();
+		fadeH(alerts, x0, y, wd, h);
 		return y + h;
 	}
 
@@ -4431,6 +4483,7 @@ public final class Screen {
 			drawDayCard(bx, top, k, k == 0 ? T.day1 : k == 1 ? T.day2 : T.weekdayUp(w.dayDates.get(k), true));
 		}
 		g.unclip();
+		fadeH(days, x, top, wd, h);
 	}
 
 	/** Three more days: weekday and date, icon, high / low, chance of rain. */
@@ -4530,6 +4583,7 @@ public final class Screen {
 			drawInfoBox(ids.get(i), bx, top, bw, h, tp);
 		}
 		g.unclip();
+		fadeH(info, x, top, wd, h);
 	}
 
 	/**
@@ -4557,6 +4611,7 @@ public final class Screen {
 			drawInfoBox(ids.get(i), x + (i % 2) * (bw + gap), by, bw, bh, tp);
 		}
 		g.unclip();
+		fadeV(grid, x, top, wd, h);
 	}
 
 	private String infoTitle(String id) {
@@ -5956,6 +6011,7 @@ public final class Screen {
 		List<Object[]> out = new ArrayList<Object[]>();
 		if (cw <= 0) return out;
 		say(out, btnMenu, Tr.t("Menu: settings", "Meniu: setări"));
+		if (btnNav[2] > 0) say(out, btnNav, Tr.t("Navigation, to the nearest towns, with the compass", "Navigare, spre cele mai apropiate localități, cu busola"));
 		if (btnTowns[2] > 0) say(out, btnTowns, Tr.t("Towns, opens the list", "Localități, deschide lista"));
 		if (city != null || parcel != null) say(out, cityArea, (parcel != null ? Tr.t("Parcel: ", "Parcela: ") : Tr.t("Town: ", "Localitatea: ")) + place());
 		if (updArea[2] > 0 && fetched > 0) {

@@ -1,12 +1,14 @@
-Jelenlegi verzió: v.2.313 · 24.12.2026
+Jelenlegi verzió: v.2.320 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
-»@map Térképek|A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.
+»@map Navigáció|Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
+»@city Települések|Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.313
-»» Röviden, mit hoznak a 2.280 – 2.313 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.320
+»» Röviden, mit hoznak a 2.280 – 2.320 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
-»»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
+»»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz. Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy. Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez. A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.
+»»@map Navigáció|Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
 »»@gear Beállítások|Egyszerűbb menü.
 »»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
 »»@layers Főképernyő|A telefon gombjai már nem takarják el.
@@ -16,6 +18,10 @@ Jelenlegi verzió: v.2.313 · 24.12.2026
 »»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
 »»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
+@map NAVIGÁCIÓ
+- Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
+- Hangok és rezgés jelzik, mikor kanyarodj és mikor tértél le az útról; engedélyezd a helyet mindig.
+- Hívd az ország segélyhívó számát, ahol vagy, vagy küldd el a pozíciód.
 @parcel PARCELLÁK
 - A Parcellák oldal, mint a Települések: +, térkép, kuka, áthelyezés és ⇄ Export / Import.
 - A parcella oldala: jelenlegi kultúra részparcellánként, Öntözés, Mérés, Kezelés, Jegyzet és a teljes előzmény.
@@ -30,6 +36,7 @@ Jelenlegi verzió: v.2.313 · 24.12.2026
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
 - Rétegoszlop, jelmagyarázat és ▶, mint a Parcellák térképen; a ▶ a megnyomás pillanata körüli órákat játssza le.
 @city TELEPÜLÉSEK
+- Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 - Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
 - Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket.
 - Hosszú nyomás: kijelölés, áthelyezés az áthelyezés jellel, Címke (Otthon, Tanya vagy saját név) és Törlés.

@@ -1,12 +1,14 @@
-Pašreizējā versija: v.2.313 · 24.12.2026
+Pašreizējā versija: v.2.320 · 24.12.2026
 » Īsumā, ko sniedz šī versija:
-»@map Kartes|Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
+»@map Navigācija|Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
+»@city Vietas|Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.313
-»» Īsumā, ko sniedz versijas 2.280 – 2.313:
+»? Skatīt visas detaļas|Detaļas · v.2.320
+»» Īsumā, ko sniedz versijas 2.280 – 2.320:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
-»»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.
+»»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus. Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu. Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
+»»@map Navigācija|Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
 »»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu. Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
 »»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
@@ -16,6 +18,10 @@ Pašreizējā versija: v.2.313 · 24.12.2026
 »»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm. Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
 »»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
 »»@info Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
+@map NAVIGĀCIJA
+- Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
+- Skaņas un vibrācija pasaka, kad pagriezties un kad esi nogriezies no ceļa; vienmēr atļauj atrašanās vietu.
+- Zvani valsts, kurā esi, ārkārtas numuram vai sūti savu atrašanās vietu.
 @parcel LAUKI
 - Lapa Lauki kā Vietas: +, karte, atkritne, pārvietošana un ⇄ Eksports / Imports.
 - Lauka lapa: pašreizējā kultūra pa apakšlaukiem, Apūdeņošana, Mērījums, Apstrāde, Piezīme un visa vēsture.
@@ -30,6 +36,7 @@ Pašreizējā versija: v.2.313 · 24.12.2026
 - Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
 - Slāņu kolonna, leģenda un ▶ kā kartē Lauki; ▶ atskaņo stundas ap nospiešanas brīdi.
 @city VIETAS
+- Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 - Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.
 - Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs.
 - Ilgs spiediens: atzīmē, pārvieto ar pārvietošanas zīmi, Etiķete (Mājas, Saimniecība vai savs nosaukums) un Dzēst.

@@ -201,6 +201,7 @@ public final class PlacesActivity extends Activity {
 
 	@Override
 	protected void onPause() {
+		hintOff(false);
 		super.onPause();
 		ui.removeCallbacks(loadTick);
 		if (tools != null) tools.stop();
@@ -664,8 +665,20 @@ public final class PlacesActivity extends Activity {
 			return x > getWidth() - px(64);
 		}
 
+		/** v2.320: where the "Try again" / "Download" of the download line is (empty: none). */
+		private final RectF act = new RectF();
+
 		@Override
 		public boolean onTouchEvent(MotionEvent e) {
+			if (mode.equals("list") && !act.isEmpty() && act.contains(e.getX(), e.getY()) && idx < list.size()) {
+				if (e.getActionMasked() == MotionEvent.ACTION_UP) {
+					Cities.City t = list.get(idx);
+					Log.i(PlacesActivity.this, "HĂRȚI", "reîncercare cerută pentru " + t.name);
+					OffMaps.start(PlacesActivity.this, t);
+					invalidate();
+				}
+				return true;
+			}
 			if (!mode.equals("sort") && !mode.equals("select")) return super.onTouchEvent(e);
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
@@ -827,8 +840,19 @@ public final class PlacesActivity extends Activity {
 			String s = load();
 			if (s == null) return;
 			float base = h - px(16);
-			text(c, true, sp(13), fitText(s, w - x - px(16), true, sp(13)), x, base, ink, Paint.Align.LEFT);
 			Cities.City t = list.get(idx);
+			String a = OffMaps.action(PlacesActivity.this, t);
+			act.setEmpty();
+			float room = w - x - px(16);
+			if (a != null) {
+				p.setTypeface(Fonts.bold(PlacesActivity.this));
+				p.setTextSize(sp(13));
+				float aw = p.measureText(a) + px(24);
+				act.set(w - px(16) - aw, base - sp(13) - px(12), w, h);
+				text(c, true, sp(13), a, w - px(16) - px(6), base, accent, Paint.Align.RIGHT);
+				room -= aw + px(6);
+			}
+			text(c, true, sp(13), fitText(s, room, true, sp(13)), x, base, ink, Paint.Align.LEFT);
 			OffMaps.Job j = OffMaps.job(t);
 			if (j == null || j.done()) return;
 			p.setColor(edge);
@@ -1610,6 +1634,7 @@ public final class PlacesActivity extends Activity {
 		});
 		landFab = roundText("", new Runnable() {
 			public void run() {
+				hintOff(true);
 				hideKeys();
 				card.setVisibility(View.GONE);
 				if (listOpen == 1 && results.getVisibility() == View.VISIBLE) closeList();
@@ -1623,6 +1648,7 @@ public final class PlacesActivity extends Activity {
 		b.setMargins(0, px(12 + 3 * 56), px(16), 0);
 		root.addView(landFab, b);
 		ring();
+		landHint();
 		// In landscape with the keyboard open only ≡ stays, so the results have room.
 		final FrameLayout r = root;
 		if (lowWatch != null) r.removeOnLayoutChangeListener(lowWatch);
@@ -1652,6 +1678,63 @@ public final class PlacesActivity extends Activity {
 
 	private View.OnLayoutChangeListener lowWatch;
 
+	// --- v2.320 (Viorel 24.12): the country button teaches itself ------------------------------------------
+
+	private android.animation.ObjectAnimator hintPulse;
+	private TextView hintBubble;
+	private boolean hintRan;
+	private final Runnable hintShow = new Runnable() {
+		public void run() {
+			if (hintBubble != null && landFab != null) hintBubble.setVisibility(View.VISIBLE);
+		}
+	}, hintHide = new Runnable() {
+		public void run() {
+			hintOff(false);
+		}
+	};
+
+	/**
+	 * The round country button pulses for 10 seconds, and after 5 seconds a bubble "Choose the country
+	 * here" shows for 5 seconds, so that a new user sees that the country is changed there. Until the
+	 * button is used once (or the phone asks for no animations: then only the bubble).
+	 */
+	private void landHint() {
+		if (hintRan || prefs.getBoolean("landHintDone", false) || landFab == null) return;
+		hintRan = true;
+		hintBubble = text(Tr.t("Choose the country here", "Selectează țara de aici"), 15, 0xFFFFFFFF, true);
+		hintBubble.setPadding(px(14), px(10), px(14), px(10));
+		hintBubble.setBackground(round(accent, px(16), 0));
+		hintBubble.setVisibility(View.GONE);
+		FrameLayout.LayoutParams a = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT);
+		a.setMargins(0, px(12 + 3 * 56 + 2), px(16 + 48 + 10), 0);
+		root.addView(hintBubble, a);
+		if (!Motion.off(this)) {
+			hintPulse = android.animation.ObjectAnimator.ofPropertyValuesHolder(landFab, android.animation.PropertyValuesHolder.ofFloat("scaleX", 1f, 1.25f, 1f),
+					android.animation.PropertyValuesHolder.ofFloat("scaleY", 1f, 1.25f, 1f));
+			hintPulse.setDuration(1000);
+			hintPulse.setRepeatCount(9);
+			hintPulse.start();
+		}
+		ui.postDelayed(hintShow, 5000);
+		ui.postDelayed(hintHide, 10000);
+	}
+
+	/** The hint goes (at its end, or when the button is used: DONE, then it does not come again). */
+	private void hintOff(boolean done) {
+		ui.removeCallbacks(hintShow);
+		ui.removeCallbacks(hintHide);
+		if (hintPulse != null) {
+			hintPulse.cancel();
+			hintPulse = null;
+		}
+		if (landFab != null) {
+			landFab.setScaleX(1f);
+			landFab.setScaleY(1f);
+		}
+		if (hintBubble != null) hintBubble.setVisibility(View.GONE);
+		if (done) prefs.edit().putBoolean("landHintDone", true).apply();
+	}
+
 	/** The two round buttons as they are now; a ring in the theme's colour while the list of countries is open. */
 	private void ring() {
 		if (regionFab == null || land == null) return;
@@ -1675,6 +1758,7 @@ public final class PlacesActivity extends Activity {
 
 	/** The country or state L: the map goes to its capital, the search stays in it. */
 	private void setLand(Lands.Land l) {
+		hintOff(true);
 		land = l;
 		chosen = true;
 		div = null;
@@ -1848,6 +1932,7 @@ public final class PlacesActivity extends Activity {
 			if (to.size() < 12 && !contains(to, c)) to.add(c);
 		}
 		showResults(local, null, 12);
+		if (local.isEmpty() && t.length() >= 3 && !online && part == null) elsewhere(t, searchSeq, false);
 		if (!online || t.length() < 3) return;
 		final int seq = searchSeq;
 		new Thread(new Runnable() {
@@ -1900,6 +1985,7 @@ public final class PlacesActivity extends Activity {
 							return;
 						}
 						List<Cities.City> like = likes(in, t);
+						if (like.isEmpty() && part == null) elsewhere(t, seq, true);
 						showResults(like, null, 3);
 						if (!like.isEmpty()) head(Tr.t("Did you mean:", "Poate cauți:"));
 						head(heard ? Tr.t("No locality with this name", "Nicio localitate cu acest nume") : Tr.t("The online search did not answer", "Căutarea online nu a răspuns"));
@@ -1907,6 +1993,112 @@ public final class PlacesActivity extends Activity {
 				});
 			}
 		}).start();
+	}
+
+	// --- v2.320 (Viorel 24.12): a name that is not in the country chosen ---------------------------------
+
+	private String hopped = "";
+
+	/**
+	 * Nothing with this name in the country chosen: a country or region typed ("Italia", "Toscana"), or
+	 * a locality of another country ("Firenze", online also "Florența"). One country holds it: the
+	 * search goes there by itself and says so; several (Roma): all are listed with their country.
+	 */
+	private void elsewhere(final String t, final int seq, final boolean online) {
+		final String f = stem(Warnings.fold(t));
+		if (f.length() < 3 || (f + "|" + land.area).equals(hopped)) return;
+		// A country or a state named: the search goes there.
+		List<Lands.Land> all = new ArrayList<Lands.Land>(lands().list(false));
+		all.addAll(lands().list(true));
+		for (Lands.Land l : all) {
+			if (l == land) continue;
+			if (Warnings.fold(landName(l)).startsWith(f)) {
+				hop(l, null, "", t);
+				return;
+			}
+		}
+		for (Lands.Land l : all) for (Lands.Div d : lands().divs(l.area)) {
+			if (Warnings.fold(d.name).startsWith(f) && d.name.length() <= t.length() + 6) {
+				if (l == land) pickDiv(d);
+				else hop(l, d, "", t);
+				return;
+			}
+		}
+		final Lands.Land from = land;
+		new Thread(new Runnable() {
+			public void run() {
+				final List<Cities.City> got = new ArrayList<Cities.City>();
+				for (java.util.Map.Entry<String, ro.meteoalarm.android.core.Villages> e : Places.lists(PlacesActivity.this).entrySet()) scan(e.getValue(), from, f, got);
+				scan(Places.villages(PlacesActivity.this), from, f, got);
+				if (got.isEmpty() && online) {
+					try {
+						String lang = Tr.lang().equals("us") ? "en" : Tr.lang();
+						org.json.JSONArray a = new org.json.JSONArray(get("https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&limit=15&accept-language=" + lang
+								+ "&q=" + URLEncoder.encode(t, "UTF-8")));
+						for (int k = 0; k < a.length(); k++) {
+							org.json.JSONObject o = a.getJSONObject(k);
+							if (!isTown(o.optString("addresstype", o.optString("type", "")))) continue;
+							Cities.City c = fromOsm(o);
+							if (c == null || c.country.equals(from.country()) && !from.us()) continue;
+							if (!contains(got, c)) got.add(c);
+						}
+					} catch (Exception e) {
+						Log.w(PlacesActivity.this, "LOC", "căutarea în alte țări a eșuat: " + Fetcher.reason(e, false));
+					}
+				}
+				final List<Cities.City> found = got;
+				ui.post(new Runnable() {
+					public void run() {
+						if (seq != searchSeq || !"map".equals(mode) || found.isEmpty()) return;
+						java.util.Set<String> countries = new java.util.LinkedHashSet<String>();
+						for (Cities.City c : found) countries.add(c.us() ? "us-" + Cities.stateCode(c.county) : c.country);
+						Log.i(PlacesActivity.this, "LOC", "„" + t + "” nu e în " + from.area + ": " + found.size() + " locuri în " + countries);
+						if (countries.size() == 1) {
+							Lands.Land to = lands().get(countries.iterator().next());
+							if (to != null) {
+								hop(to, null, found.get(0).name, t);
+								return;
+							}
+						}
+						showResults(found, null, 12);
+						head(Tr.t("Not in %s. The name exists in several countries:", "Nu e în %s. Numele există în mai multe țări:").replace("%s", landName(from)));
+					}
+				});
+			}
+		}, "search-elsewhere").start();
+	}
+
+	/** The localities of V that start with F, outside the country FROM: at most 12 in OUT. */
+	private void scan(ro.meteoalarm.android.core.Villages v, Lands.Land from, String f, List<Cities.City> out) {
+		if (v == null || out.size() >= 12) return;
+		for (int r = 0; r < 4; r++) for (int i = 0; i < v.size && out.size() < 12; i++) {
+			if (v.rank(i) != r) continue;
+			String c = v.county(i);
+			if (from.us() ? false : v.country.equals(from.country())) return;
+			if (!Warnings.fold(v.name(i)).startsWith(f)) continue;
+			Cities.City x = new Cities.City(v.country, c, v.name(i), Math.round(v.lat(i) * 10000) / 10000.0, Math.round(v.lon(i) * 10000) / 10000.0, v.alt(i));
+			if (!contains(out, x)) out.add(x);
+		}
+	}
+
+	/** The search goes to TO (its division D) by itself, with TYPED kept (when a name was found: NAME, the local one), and says so. */
+	private void hop(Lands.Land to, Lands.Div d, String name, String typed) {
+		hopped = stem(Warnings.fold(typed)) + "|" + to.area;
+		boolean place = name.length() > 0;
+		setLand(to);
+		if (d != null) pickDiv(d);
+		if (place) q.setText(typed);
+		sayHop(to, d, place ? name : "");
+		Log.i(this, "LOC", "căutarea a trecut singură la " + to.area + (d != null ? ", " + d.name : "") + " pentru „" + typed + "”");
+	}
+
+	private void sayHop(Lands.Land to, Lands.Div d, String own) {
+		String s = Tr.t("Country changed to %s", "Țara a fost schimbată în %s").replace("%s", landName(to) + (d != null ? ", " + d.name : ""));
+		if (own.length() > 0) s += "\n" + Tr.t("The local name: ", "Numele local: ") + own;
+		nameNote.setText(s);
+		nameNote.setVisibility(View.VISIBLE);
+		ui.removeCallbacks(noteOff);
+		ui.postDelayed(noteOff, 5000);
 	}
 
 	/** FIRST, then those of MORE that are not the same place. */

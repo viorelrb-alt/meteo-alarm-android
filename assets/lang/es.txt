@@ -2426,3 +2426,61 @@ Downloads	Descargas
 No internet: it downloads by itself when the internet is back.	Sin internet: se descarga solo cuando vuelva internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Abre la lista de localidades; cada una tiene su propia pantalla principal, en el orden de la lista (la primera: widgets y avisos). Lupa: el mapa con la búsqueda (primero tu país), Añadir; al tocar el nombre de la localidad se ve el pronóstico. Una pulsación larga sobre una localidad o el signo de mover de arriba abre la edición: marcas localidades, arrastras el signo de mover de una tarjeta arriba o abajo, Etiqueta (Casa, Granja o un nombre tuyo) y Borrar (nunca la última localidad).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Las carreteras de esta zona aún no están en el teléfono. Ahora solo la brújula puede guiarte. Cuando haya internet, la app las descarga sola y te muestra un camino.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVEGACIÓN: sigue las carreteras hasta la localidad más cercana y pide ayuda. Fuera de ellas puede haber animales salvajes, ríos profundos, acantilados.
+GPS COORDINATES	COORDENADAS GPS
+the town (no GPS yet)	la localidad (aún sin GPS)
+accuracy 	precisión 
+You are off the way	Te has salido del camino
+You are going the wrong way	Vas en sentido contrario
+toward 	hacia 
+No way on roads yet	Aún no hay camino por carretera
+Straight line: 	Línea recta: 
+No town near	Ninguna localidad cerca
+on the way	en el camino
+on foot	a pie
+direction	dirección
+Call 	Llamar al 
+Send position	Enviar posición
+Stop the guidance	Detener la guía
+Guidance with the screen off	Guía con la pantalla apagada
+Download the roads of this area	Descargar las carreteras de la zona
+Downloading roads 	Descargando carreteras 
+no internet · map saved	sin internet · mapa guardado
+no internet · no roads saved	sin internet · sin carreteras guardadas
+the roads did not come	las carreteras no llegaron
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Para la guía con la pantalla apagada, permite la ubicación siempre (Ajustes › Permisos).
+NAVIGATION	NAVEGACIÓN
+Send the position	Enviar la posición
+Choose the country here	Elige el país aquí
+Not in %s. The name exists in several countries:	No en %s. El nombre existe en varios países:
+Country changed to %s	País cambiado a %s
+NAVIGATION: roads around you	NAVEGACIÓN: carreteras a tu alrededor
+The localities of the country	Las localidades del país
+The streets of the town	Las calles de la ciudad
+The map of the region	El mapa de la región
+ of 3	 de 3
+Waiting to download	Esperando la descarga
+The maps are not on the phone	Los mapas no están en el teléfono
+Navigation	Navegación
+Off the way	Fuera del camino
+Wrong direction	Sentido contrario
+No way found: use the compass	No se encontró camino: usa la brújula
+Stop	Parar
+bear right	gira ligeramente a la derecha
+turn right	gira a la derecha
+sharp right	gira bruscamente a la derecha
+bear left	gira ligeramente a la izquierda
+turn left	gira a la izquierda
+sharp left	gira bruscamente a la izquierda
+turn around	da la vuelta
+go straight	sigue recto
+You have arrived	Has llegado
+Go on	Sigue
+In %s you arrive	En %s llegas
+In %s, %t	En %s, %t
+on 	por 
+Navigation, to the nearest towns, with the compass	Navegación hacia las localidades más cercanas, con la brújula
+ambulance	ambulancia
+fire	bomberos
+police	policía

@@ -1,12 +1,14 @@
-Versiunea curentă: v.2.313 · 24.12.2026
+Versiunea curentă: v.2.320 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
-»@map Hărți|Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
+»@map Navigare|Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
+»@city Localități|Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.313
-»» Pe scurt, ce aduce versiunea 2.280 – 2.313:
+»? Vezi toate detaliile|Detalii · v.2.320
+»» Pe scurt, ce aduce versiunea 2.280 – 2.320:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
-»»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.
+»»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate. Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
+»»@map Navigare|Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
 »»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
 »»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
@@ -16,6 +18,10 @@ Versiunea curentă: v.2.313 · 24.12.2026
 »»@roll Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute. Mesajul „serverele nu răspund” dispare singur când avertizările revin.
 »»@quake Cutremure|Lista salvată se vede imediat; la o eroare de server rămâne ultima listă bună.
 »»@info Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.
+@map NAVIGARE
+- Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
+- Sunete și vibrații îți spun când să virezi și când ești în afara drumului; permite locația tot timpul.
+- Sună la numărul de urgență al țării în care ești sau trimite poziția.
 @parcel PARCELE
 - Pagina Parcele ca Localități: +, hartă, coș, mutare și ⇄ Export / Import.
 - Pagina parcelei: cultura actuală pe subparcele, Irigare, Măsurătoare, Tratament, Notă și tot istoricul.
@@ -30,6 +36,7 @@ Versiunea curentă: v.2.313 · 24.12.2026
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
 - Coloana de straturi, legenda și ▶ ca pe harta Parcele; ▶ redă orele din jurul momentului apăsat.
 @city LOCALITĂȚI
+- Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 - Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.
 - Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
 - Apăsare lungă: bifezi, muți cu semnul de mutare, Etichetă (Acasă, Fermă sau numele tău) și Șterge.

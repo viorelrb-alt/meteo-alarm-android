@@ -2308,3 +2308,61 @@ Downloads	Tniżżil
 No internet: it downloads by itself when the internet is back.	Bla internet: jitniżżel waħdu meta jerġa' jiġi l-internet.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Tiftaħ il-lista tal-lokalitajiet; kull waħda għandha l-iskrin ewlieni tagħha, fl-ordni tal-lista (l-ewwel waħda: widgets u avviżi). Lenti: il-mappa bit-tfittxija (l-ewwel pajjiżek), Żid; tektek fuq isem il-lokalità juri t-tbassir. Għafsa twila fuq lokalità jew is-sinjal taċ-ċaqliq fuq jiftaħ l-editjar: timmarka lokalitajiet, tkaxkar is-sinjal taċ-ċaqliq ta' karta 'l fuq jew 'l isfel, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar (qatt l-aħħar lokalità).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	It-toroq ta' din iż-żona għadhom mhumiex fuq it-telefon. Għalissa l-kumpass biss jista' jiggwidak. Meta jkun hemm l-internet, l-app tniżżilhom weħidha u turik triq.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	NAVIGAZZJONI: segwi t-toroq lejn l-eqreb lokalità u itlob l-għajnuna. Barra mit-toroq jista' jkun hemm annimali selvaġġi, xmajjar fondi, rdumijiet.
+GPS COORDINATES	KOORDINATI GPS
+the town (no GPS yet)	il-lokalità (għad m'hemmx GPS)
+accuracy 	preċiżjoni 
+You are off the way	Int barra mit-triq
+You are going the wrong way	Qed tmur fid-direzzjoni ħażina
+toward 	lejn 
+No way on roads yet	Għad m'hemm l-ebda triq fuq toroq
+Straight line: 	Linja dritta: 
+No town near	L-ebda lokalità qrib
+on the way	fit-triq
+on foot	bil-mixi
+direction	direzzjoni
+Call 	Sejjaħ 
+Send position	Ibgħat il-pożizzjoni
+Stop the guidance	Waqqaf il-gwida
+Guidance with the screen off	Gwida bi skrin mitfi
+Download the roads of this area	Niżżel it-toroq taż-żona
+Downloading roads 	Qed jitniżżlu t-toroq 
+no internet · map saved	l-ebda internet · mappa maħżuna
+no internet · no roads saved	l-ebda internet · l-ebda toroq maħżuna
+the roads did not come	it-toroq ma waslux
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Għall-gwida bi skrin mitfi, ippermetti l-pożizzjoni dejjem (Settings › Permessi).
+NAVIGATION	NAVIGAZZJONI
+Send the position	Ibgħat il-pożizzjoni
+Choose the country here	Agħżel il-pajjiż hawn
+Not in %s. The name exists in several countries:	Mhux f'%s. L-isem jeżisti f'diversi pajjiżi:
+Country changed to %s	Il-pajjiż inbidel għal %s
+NAVIGATION: roads around you	NAVIGAZZJONI: toroq madwarek
+The localities of the country	Il-lokalitajiet tal-pajjiż
+The streets of the town	It-toroq tal-belt
+The map of the region	Il-mappa tar-reġjun
+ of 3	 minn 3
+Waiting to download	Qed tistenna t-tniżżil
+The maps are not on the phone	Il-mapep mhumiex fuq it-telefon
+Navigation	Navigazzjoni
+Off the way	Barra mit-triq
+Wrong direction	Direzzjoni ħażina
+No way found: use the compass	Ma nstabet l-ebda triq: uża l-kumpass
+Stop	Waqqaf
+bear right	ftit lejn il-lemin
+turn right	dur lejn il-lemin
+sharp right	dur bil-qawwa lejn il-lemin
+bear left	ftit lejn ix-xellug
+turn left	dur lejn ix-xellug
+sharp left	dur bil-qawwa lejn ix-xellug
+turn around	dur lura
+go straight	mur dritt
+You have arrived	Wasalt
+Go on	Kompli
+In %s you arrive	Wara %s tasal
+In %s, %t	Wara %s, %t
+on 	fi 
+Navigation, to the nearest towns, with the compass	Navigazzjoni lejn l-eqreb bliet bil-kumpass
+ambulance	ambulanza
+fire	dipartiment tan-nar
+police	pulizija

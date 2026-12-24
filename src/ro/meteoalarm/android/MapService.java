@@ -40,7 +40,7 @@ public final class MapService extends Service {
 
 	private final Runnable tick = new Runnable() {
 		public void run() {
-			if (!OffMaps.busy()) {
+			if (!OffMaps.busy() && !NavFetch.busy()) {
 				stopForeground(true);
 				stopSelf();
 				return;
@@ -75,7 +75,7 @@ public final class MapService extends Service {
 
 	private void show() {
 		OffMaps.Job j = OffMaps.current();
-		String now = j == null ? "" : j.c.name + " " + j.percent();
+		String now = j == null ? "nav " + NavFetch.percent() : j.c.name + " " + j.percent();
 		if (now.equals(shown)) return;
 		shown = now;
 		NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
@@ -88,11 +88,11 @@ public final class MapService extends Service {
 		if (Build.VERSION.SDK_INT >= 26 && nm != null) nm.createNotificationChannel(new NotificationChannel(CHANNEL, Tr.t("Downloads", "Descărcări"), NotificationManager.IMPORTANCE_LOW));
 		Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(this, CHANNEL) : new Notification.Builder(this);
 		OffMaps.Job j = OffMaps.current();
-		int p = j == null ? 0 : j.percent();
+		int p = j == null ? Math.max(0, NavFetch.percent()) : j.percent();
 		PendingIntent open = PendingIntent.getActivity(this, ID, new Intent(this, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 23 ? PendingIntent.FLAG_IMMUTABLE : 0));
 		b.setSmallIcon(R.drawable.ic_notify)
-				.setContentTitle(j == null ? Tr.t("Downloading", "Descărcare") : Tr.t("Maps of %s", "Hărțile pentru %s").replace("%s", j.c.name))
-				.setContentText(Tr.t("Downloading", "Descărcare") + " " + p + "%")
+				.setContentTitle(j == null ? Tr.t("NAVIGATION: roads around you", "NAVIGARE: drumurile din jurul tău") : Tr.t("Maps of %s", "Hărțile pentru %s").replace("%s", j.c.name))
+				.setContentText(j == null ? Tr.t("Downloading", "Descărcare") + " " + p + "%" : OffMaps.status(this, j.c))
 				.setContentIntent(open).setOngoing(true).setOnlyAlertOnce(true)
 				.setProgress(100, p, false);
 		return b.build();

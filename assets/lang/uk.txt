@@ -2308,3 +2308,61 @@ Downloads	Завантаження
 No internet: it downloads by itself when the internet is back.	Немає інтернету: завантажиться саме, коли повернеться інтернет.
 A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.	Завантаження показує відсоток, триває поза застосунком зі сповіщенням і саме відновлюється, коли повернеться інтернет.
 Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).	Відкриває список населених пунктів; кожен має свій головний екран, у порядку списку (перший: віджети й сповіщення). Лупа: карта з пошуком (спершу ваша країна), Додати; дотик до назви місця показує прогноз. Довге натискання на населений пункт або знак переміщення вгорі відкриває редагування: позначайте пункти, тягніть знак переміщення картки вгору чи вниз, Мітка (Дім, Ферма або власна назва) і Видалити (ніколи останній пункт).
+The roads of this area are not on the phone yet. Now only the compass can guide you. When there is internet, the app downloads them by itself and shows you a way.	Доріг цієї місцевості ще немає в телефоні. Поки що вести може лише компас. Коли з'явиться інтернет, застосунок сам їх завантажить і покаже шлях.
+NAVIGATION: go along roads to the nearest settlement and ask for help. Off the roads there can be wild animals, deep rivers, cliffs.	НАВІГАЦІЯ: йди дорогами до найближчого населеного пункту й проси допомоги. Поза дорогами можуть бути дикі тварини, глибокі річки, урвища.
+GPS COORDINATES	GPS-КООРДИНАТИ
+the town (no GPS yet)	населений пункт (GPS ще немає)
+accuracy 	точність 
+You are off the way	Ти зійшов зі шляху
+You are going the wrong way	Ти йдеш не в той бік
+toward 	до 
+No way on roads yet	Шляху дорогами ще немає
+Straight line: 	По прямій: 
+No town near	Поруч немає населених пунктів
+on the way	дорогою
+on foot	пішки
+direction	напрямок
+Call 	Подзвонити 
+Send position	Надіслати позицію
+Stop the guidance	Зупинити ведення
+Guidance with the screen off	Ведення з вимкненим екраном
+Download the roads of this area	Завантажити дороги місцевості
+Downloading roads 	Завантаження доріг 
+no internet · map saved	немає інтернету · карту збережено
+no internet · no roads saved	немає інтернету · доріг не збережено
+the roads did not come	дороги не прийшли
+For the guidance with the screen off, allow the location all the time (Settings › Permissions).	Для ведення з вимкненим екраном дозволь доступ до місцезнаходження завжди (Налаштування › Дозволи).
+NAVIGATION	НАВІГАЦІЯ
+Send the position	Надіслати позицію
+Choose the country here	Обери країну тут
+Not in %s. The name exists in several countries:	Не в %s. Назва є в кількох країнах:
+Country changed to %s	Країну змінено на %s
+NAVIGATION: roads around you	НАВІГАЦІЯ: дороги навколо тебе
+The localities of the country	Населені пункти країни
+The streets of the town	Вулиці міста
+The map of the region	Карта регіону
+ of 3	 з 3
+Waiting to download	Очікує завантаження
+The maps are not on the phone	Карт немає в телефоні
+Navigation	Навігація
+Off the way	Поза шляхом
+Wrong direction	Не той напрямок
+No way found: use the compass	Шлях не знайдено: використай компас
+Stop	Стоп
+bear right	злегка праворуч
+turn right	поверни праворуч
+sharp right	різко праворуч
+bear left	злегка ліворуч
+turn left	поверни ліворуч
+sharp left	різко ліворуч
+turn around	розвернись
+go straight	іди прямо
+You have arrived	Ти прибув
+Go on	Продовжуй
+In %s you arrive	Через %s ти на місці
+In %s, %t	Через %s, %t
+on 	по 
+Navigation, to the nearest towns, with the compass	Навігація до найближчих міст з компасом
+ambulance	швидка
+fire	пожежна
+police	поліція

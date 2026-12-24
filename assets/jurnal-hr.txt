@@ -1,12 +1,14 @@
-Trenutačna verzija: v.2.313 · 24.12.2026
+Trenutačna verzija: v.2.320 · 24.12.2026
 » Ukratko, što donosi ova verzija:
-»@map Karte|Preuzimanje pokazuje postotak, nastavlja se izvan aplikacije uz obavijest i samo se pokreće kad se internet vrati.
+»@map Navigacija|Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
+»@city Mjesta|Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
 =- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.313
-»» Ukratko, što donose verzije 2.280 – 2.313:
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.320
+»» Ukratko, što donose verzije 2.280 – 2.320:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
-»»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge.
+»»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge. Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama. Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu. Preuzimanje pokazuje postotak, nastavlja se izvan aplikacije uz obavijest i samo se pokreće kad se internet vrati.
+»»@map Navigacija|Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
 »»@gear Postavke|Jednostavniji izbornik.
 »»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju. Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
 »»@layers Glavni zaslon|Tipke telefona ga više ne prekrivaju.
@@ -16,6 +18,10 @@ Trenutačna verzija: v.2.313 · 24.12.2026
 »»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute. Poruka „poslužitelji ne odgovaraju“ nestaje sama kad se upozorenja vrate.
 »»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
 »»@info Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
+@map NAVIGACIJA
+- Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
+- Zvukovi i vibracije kažu ti kada skrenuti i kada si s puta; dopusti lokaciju stalno.
+- Nazovi broj za hitne slučajeve države u kojoj si ili pošalji položaj.
 @parcel PARCELE
 - Stranica Parcele kao Mjesta: +, karta, koš, pomicanje i ⇄ Izvoz / Uvoz.
 - Stranica parcele: trenutačna kultura po podparcelama, Navodnjavanje, Mjerenje, Tretman, Bilješka i cijela povijest.
@@ -30,6 +36,7 @@ Trenutačna verzija: v.2.313 · 24.12.2026
 - Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
 - Stupac slojeva, legenda i ▶ kao na karti Parcele; ▶ pušta sate oko trenutka pritiska.
 @city MJESTA
+- Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
 - Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge.
 - Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
 - Dugi pritisak: označi, premjesti znakom za premještanje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši.

@@ -54,7 +54,7 @@ final class OffMaps {
 	/** v2.313: the maps kept without their waters (asked again). */
 	private static final String DRIED = "offDry";
 	/** v2.313: a request waits this long for a server's answer, all tries together; a silent stream this long. */
-	private static final long ANSWER_MS = 120000, SILENT_MS = 60000, LONGEST_MS = 300000;
+	private static final long ANSWER_MS = 75000, SILENT_MS = 60000, LONGEST_MS = 300000;
 	private static final String WANT = "offWant", INDEX = "offMaps";
 	/** The streets are kept this far from the town's middle (km). */
 	private static final double TOWN_KM = 4.5;
@@ -164,6 +164,7 @@ final class OffMaps {
 	/** At the start, and when the internet is back: the downloads that did not finish. */
 	static void resume(Context ctx) {
 		watch(ctx.getApplicationContext());
+		NavFetch.resume(ctx);
 		if (!NetJob.online(ctx)) {
 			if (!lines(Fetcher.prefs(ctx).getString(WANT, "")).isEmpty()) NetJob.waitForNet(ctx);
 			return;
@@ -212,14 +213,47 @@ final class OffMaps {
 		return false;
 	}
 
-	/** v2.313: what town C's download says now ("Downloading 45%"), null when there is nothing to say. */
+	/** v2.320 (Viorel 24.12): the part of the download that runs, in words ("Streets of the town (2 of 3)"). */
+	static String partName(Job j) {
+		int part = -1;
+		for (int i = 0; i < 3; i++) if (j.st[i] == RUN) part = i;
+		if (part < 0) for (int i = 0; i < 3; i++) if (j.st[i] == WAIT) {
+			part = i;
+			break;
+		}
+		if (part < 0) return "";
+		String w = part == PLACES ? Tr.t("The localities of the country", "Localitățile țării") : part == STREETS ? Tr.t("The streets of the town", "Străzile orașului")
+				: Tr.t("The map of the region", "Harta regiunii");
+		return w + " (" + (part + 1) + Tr.t(" of 3", " din 3") + ")";
+	}
+
+	/**
+	 * v2.313: what town C's download says now ("Downloading 45% · The streets of the town (2 of 3)"), null
+	 * when there is nothing to say. v2.320: it says what comes; a town of another country without its
+	 * maps says so, and its action (see action()) starts them.
+	 */
 	static String status(Context ctx, Cities.City c) {
 		Job j = job(c);
 		boolean running = j != null && !j.done();
-		if (!running && !wants(ctx, c)) return null;
-		if (!NetJob.online(ctx)) return Tr.t("Waiting for the internet", "Așteaptă internetul");
-		if (running) return Tr.t("Downloading", "Descărcare") + " " + j.percent() + "%";
-		return j == null ? null : Tr.t("The download did not come", "Descărcarea nu a venit");
+		if (running) {
+			if (!NetJob.online(ctx)) return Tr.t("Waiting for the internet", "Așteaptă internetul");
+			return Tr.t("Downloading", "Descărcare") + " " + j.percent() + "% · " + partName(j);
+		}
+		if (wants(ctx, c)) {
+			if (!NetJob.online(ctx)) return Tr.t("Waiting for the internet", "Așteaptă internetul");
+			return j == null ? Tr.t("Waiting to download", "Așteaptă descărcarea") : Tr.t("The download did not come", "Descărcarea nu a venit");
+		}
+		if (offered(ctx, c) && !has(ctx, c)) return Tr.t("The maps are not on the phone", "Hărțile nu sunt în telefon");
+		return null;
+	}
+
+	/** v2.320: the button beside the status: "Try again" after a failure, "Download" when the maps were never asked for; null: none. */
+	static String action(Context ctx, Cities.City c) {
+		Job j = job(c);
+		if (j != null && !j.done()) return null;
+		if (has(ctx, c)) return null;
+		if (wants(ctx, c) || (j != null && !j.ok())) return Tr.t("Try again", "Reîncearcă");
+		return offered(ctx, c) ? Tr.t("Download", "Descarcă") : null;
 	}
 
 	/** v2.313: the town whose download runs, else one that waits; null when none. */
@@ -311,6 +345,17 @@ final class OffMaps {
 		Cities.City c = j.c;
 		File f = new File(dir(ctx), townFile(c));
 		if (f.exists() && !dry(ctx, f)) return true;
+		String pid = Prepared.id(ctx, c.country, c.lat, c.lon);
+		if (pid != null && Prepared.has(pid + "-s.map")) {
+			File big = new File(dir(ctx), "s-" + pid + ".map");
+			if (!big.exists()) {
+				j.done[STREETS] = 0.01f;
+				Prepared.get(ctx, pid + "-s.map", big, j, STREETS);
+			}
+			copy(big, f);
+			setDry(ctx, f, false);
+			return true;
+		}
 		double dla = TOWN_KM / 111.2, dlo = dla / Math.cos(Math.toRadians(c.lat));
 		OffMap m = new OffMap(OffMap.TOWN, c.name, c.lat - dla, c.lon - dlo, c.lat + dla, c.lon + dlo);
 		String bb = box(m);
@@ -327,6 +372,16 @@ final class OffMaps {
 		save(ctx, m, f);
 		setDry(ctx, f, !wet);
 		return wet;
+	}
+
+	private static void copy(File a, File b) throws IOException {
+		java.io.InputStream in = new FileInputStream(a);
+		java.io.OutputStream o = new java.io.FileOutputStream(b);
+		byte[] buf = new byte[16384];
+		int n;
+		while ((n = in.read(buf)) > 0) o.write(buf, 0, n);
+		in.close();
+		o.close();
 	}
 
 	private static boolean region(Context ctx, Job j) throws Exception {
@@ -346,6 +401,19 @@ final class OffMaps {
 			} catch (IOException x) {
 				// read again from the server
 			}
+		}
+		// v2.320: the map we prepared (GitHub, then Google Drive); OpenStreetMap only where we have none.
+		String pid = Prepared.id(ctx, c.country, c.lat, c.lon);
+		if (pid != null && Prepared.has(pid + ".map")) {
+			String file = "r-" + c.country + "-p_" + pid + ".map";
+			File f = new File(dir(ctx), file);
+			if (!f.exists() || dry(ctx, f)) {
+				j.done[REGION] = 0.01f;
+				Prepared.get(ctx, pid + ".map", f, j, REGION);
+				setDry(ctx, f, false);
+			}
+			index(ctx, c, file);
+			return true;
 		}
 		Map<String, Object> o = null;
 		// The region the town lies in; its county when the region is as large as a country (always in the US).
