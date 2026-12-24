@@ -1,10 +1,10 @@
-Aktuelle Version: v.2.322 · 24.12.2026
+Aktuelle Version: v.2.323 · 24.12.2026
 » Kurz gesagt, was diese Version bringt:
 »@map Navigation|Routen auf Straßen zu den 3 nächsten Orten mit Pfeil, Entfernung und Koordinaten, über die Kompass-Taste; Führung bei ausgeschaltetem Bildschirm; die Notrufnummer deines Landes; die Straßen des Gebiets laden sich selbst, sobald Internet da ist.
 »@city Orte|Wenn du einen Ort aus einem anderen Land eingibst, wechselt die App selbst das Land; die Landestaste zeigt einen Hinweis; das Download-Feld sagt, was geladen wird, und hat Erneut versuchen.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.322
-»» Kurz gesagt, was die Versionen 2.280 – 2.322 bringen:
+»? Alle Details ansehen|Details · v.2.323
+»» Kurz gesagt, was die Versionen 2.280 – 2.323 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst. Städte und Dörfer Europas und der USA sind in der App (Overture Maps, OpenStreetMap); wählst du ein Land, werden nur seine kleineren Orte geladen. Bei einem falschen Namen gibt es Vorschläge. Wenn du einen Ort aus einem anderen Land eingibst, wechselt die App selbst das Land; die Landestaste zeigt einen Hinweis; das Download-Feld sagt, was geladen wird, und hat Erneut versuchen.
 »»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich. Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort. Ein Download zeigt den Prozentsatz, läuft außerhalb der App mit einer Meldung weiter und startet von selbst neu, sobald das Internet wieder da ist.
