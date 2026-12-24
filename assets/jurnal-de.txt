@@ -1,14 +1,17 @@
-Aktuelle Version: v.2.303 · 24.12.2026
+Aktuelle Version: v.2.310 · 24.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst.
+»@map Karte ohne Internet|Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
 =- Design|kleine Verbesserungen.
-»? Alle Details ansehen|Details · v.2.303
-»» Kurz gesagt, was die Versionen 2.280 – 2.303 bringen:
+»? Alle Details ansehen|Details · v.2.310
+»» Kurz gesagt, was die Versionen 2.280 – 2.310 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
-»»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich.
+»»@city Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst.
+»»@map Karten|Ebenen, Legende und ▶ auf allen Karten gleich. Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
 »»@gear Einstellungen|Ein einfacheres Menü.
 »»@update Aktualisierungen|Download im Browser; sein Öffnen startet die Installation. Die Vorhersage erscheint sofort; Warnungen und Erdbeben folgen danach. Warnungen werden höchstens alle 15 Minuten abgefragt. Nachts eine Aktualisierung pro Stunde; auch beim Entsperren des Telefons, wenn das Wetter älter als 15 Minuten ist.
 »»@layers Hauptbildschirm|Die Tasten des Telefons verdecken ihn nicht mehr.
-»»@widget Widgets|Eine Farbe und Hell oder Dunkel für alle Widgets mit „Widget-Design“, von jedem aus änderbar; das Design der App ändert sie nicht. Solange die Warnungen nicht verfügbar sind, zeigt das Widget die Uhrzeit der letzten guten. Der Ort folgt der Position des Telefons (Standard) oder bleibt beim gewählten, für jedes Widget. Alle Einstellungen in einem Fenster, die Vorschau immer im Blick.
+»»@widget Widgets|Eine Farbe und Hell oder Dunkel für alle Widgets mit „Widget-Design“, von jedem aus änderbar; das Design der App ändert sie nicht. Solange die Warnungen nicht verfügbar sind, zeigt das Widget die Uhrzeit der letzten guten. Der Ort folgt der Position des Telefons (Standard) oder bleibt beim gewählten, für jedes Widget. Alle Einstellungen in einem Fenster, die Vorschau immer im Blick. Im Ausland findet das Widget mit Internet den Ortsnamen online.
 »»@check Berechtigungen|„Immer zulassen“, damit die Widgets bei geschlossener App deiner Position folgen.
 »»@log Protokoll|Nach einem Update werden bereits geprüfte Fehler nicht mehr gezählt. Behält die letzten 14 Tage; testet den neuen MeteoAlarm-Dienst. „Geprüfte Fehler löschen“ entfernt die bereits geprüften Fehler endgültig. Die Dauer jedes Teils eines Downloads.
 »»@roll Warnungen|Antwortet MeteoAlarm nicht, bleiben die letzten guten Warnungen und werden in 3 Minuten neu abgefragt. Der Hinweis „Server antworten nicht“ verschwindet von selbst, wenn die Warnungen wieder da sind.
@@ -21,11 +24,13 @@ Aktuelle Version: v.2.303 · 24.12.2026
 @help HILFE
 - Ein Abschnitt nach dem anderen, mit Suche; der Treffer erscheint in der Bildschirmmitte.
 @map WETTERKARTE
+- Fügst du einen Ort im Ausland hinzu, lädt die App seine Straßen, die Region und die Orte des Landes. Ohne Internet siehst du, wo du bist, und die Richtung zum nächsten Ort.
 - Karten Parzellen, Suche und Erdbeben: der GPS-Punkt, ⌖ und Ebenen ≡; ▶ auf der Parzellenkarte.
 - Der blaue Punkt ist dein Telefon; die Taste ⌖ zentriert die Karte auf dich.
 - Schnee statt Regen, wenn es schneit; der Farbbalken zeigt den Bereich auf der Karte.
 - Ebenenspalte, Legende und ▶ wie auf der Parzellenkarte; ▶ spielt die Stunden um den Moment des Drückens ab.
 @city ORTE
+- Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst.
 - Langes Drücken: abhaken, mit dem Verschiebezeichen verschieben, Etikett (Zuhause, Hof oder eigener Name) und Löschen.
 @bell BENACHRICHTIGUNGEN
 - Morgenübersicht (6–10 Uhr): Höchst- und Tiefstwert, die besten Stunden draußen, Biowetter.

@@ -183,6 +183,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		for (List<Cities.City> l : cities.abroad.values()) for (Cities.City c : l) builtIn.add(Visits.key(c));
 		for (List<Cities.City> l : cities.usStates.values()) for (Cities.City c : l) builtIn.add(Visits.key(c));
 		Places.tidy(this);
+		Kept.begin(this);
+		OffMaps.resume(this);
 		cleanNeighbourhoods();
 		expirePlaces();
 		for (String k : prefs.getString("myCities", "").split("\n")) {
@@ -2970,7 +2972,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (county.length() == 0) county = town;
 				// The neighbourhood is only shown, never kept: the town keeps its name in the list.
 				String name = town;
-				Cities.City found = new Cities.City(country, county, name, 0, 0, match);
+				// v2.310: a town of the list is taken as the list has it (Firenze is the saved Florența).
+				Cities.City found = Kept.asListed(MainActivity.this, new Cities.City(country, county, name, 0, 0, match), lat, lon);
+				name = found.name;
+				county = found.county;
+				match = found.match;
 				Cities.City listed = cities.find(found);
 				if (listed != null) name = listed.name;
 				double la = Math.round(lat * 10000) / 10000.0, lo = Math.round(lon * 10000) / 10000.0;
@@ -2986,7 +2992,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				learn(here);
 				if (added) Log.i(MainActivity.this, "LOC", here.name + ": adăugată în lista " + (here.country.equals("ro") ? "județului " : "regiunii ") + here.county);
 				// v4.40: the first time in another country or US state, its small localities are downloaded.
-				if (!locator.lastOffline) Places.located(MainActivity.this, here.country, here.county);
+				if (!locator.lastOffline) Places.located(MainActivity.this, here.country, here.county, lat, lon);
 				if (added && say) toast((Tr.t("Added to the list: ", "Adăugată în listă: ")) + here.label());
 				if (!keep) fetchArea(here, town, null, lat, lon);
 				boolean moved = cur == null || !here.same(cur) || distKm(cur.lat, cur.lon, la, lo) > 1;
@@ -3012,6 +3018,12 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				else if (moved || first) Log.i(MainActivity.this, "LOC", "localitate setată: " + now + tail);
 				else if (nudge) Log.i(MainActivity.this, "LOC", "punct actualizat (aceeași localitate, fără descărcare): " + now + tail);
 				else Log.i(MainActivity.this, "LOC", "fără schimbare" + (stale ? " (poziție veche, punctul rămâne)" : "") + ": " + now + tail);
+				Kept.seen(MainActivity.this, here);
+				if (cur != null && !here.same(cur)) {
+					// v2.310 (Viorel 24.12): the towns saved and those of a long stay are not lost when the first one changes.
+					Kept.moved(MainActivity.this, cur, here);
+					pageState();
+				}
 				if (moved || first || nudge) {
 					setCity(here, false);
 					Follow.fromApp(MainActivity.this, here); // v2.300: the widgets that follow the position too
@@ -5198,6 +5210,12 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Butonul rotund cu iconul cu case: în portret în dreapta numelui localității, în peisaj pe banda de sus, înainte de colț. Deschide lista localităților."));
 		help.entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Details and Add. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).",
 				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta cu căutarea (întâi țara ta), Detalii și Adaugă. Apăsarea lungă pe o localitate sau semnul de mutare de sus deschide editarea: bifezi localități, tragi în sus sau în jos de semnul de mutare al unui card, Etichetă (Acasă, Fermă sau un nume al tău) și Șterge (niciodată ultima localitate)."));
+		help.entry(mini("locate"), Tr.t("Other countries", "Alte țări"), Tr.t("On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.",
+				"Pe harta de căutare, EU / US schimbă continentul; sub el alegi țara (IT) sau statul (TX). Harta merge la capitală. Scrie numele în limba aplicației sau în cea locală; 5 secunde vezi cum se scrie acolo."));
+		help.entry(mini("map"), Tr.t("Map without internet", "Harta fără internet"), Tr.t("When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.",
+				"Când adaugi o localitate din altă țară, aplicația întreabă dacă descarcă străzile ei, harta regiunii și localitățile țării. Fără internet îți vezi poziția pe harta desenată și direcția spre cea mai apropiată localitate, în linie dreaptă. Se șterg odată cu localitatea."));
+		help.entry(mini("city"), Tr.t("Towns that stay", "Localități care rămân"), Tr.t("The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.",
+				"Prima localitate e mereu cea în care te afli. Localitățile adăugate de tine și cele în care ai stat în total 24 de ore rămân în listă; doar tu le ștergi."));
 		help.entry(mini("city"), Tr.t("Towns in ⚙︎", "Localități în ⚙︎"), Tr.t("The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.",
 				"Prima casetă din ⚙︎ (cu modul fermier: Localități & Parcele, cu Parcele în ea). Un rând cu localitatea afișată; ▾ deschide celelalte localități cu ecran principal. Debifarea unei stele șterge localitatea și ecranul ei (cât rămân 2 sau mai multe; ultima e gri și rămâne). Rândul Localități de deasupra deschide lista; pe harta ei, Județ ▾ caută într-un singur județ."));
 		help.entry(mini("swipe"), Tr.t("Left / right on the weather now", "Stânga / dreapta pe vremea de acum"), Tr.t("The next or the previous town of the list (then the parcels); the dots show where you are. With 2 or more towns their tabs show under the name (in farmer mode also the parcels). On another town, a tap on its name opens the list.",
@@ -5220,8 +5238,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						Tr.t("The layer's time and the range on the map, framed on the colour bar.", "Ora stratului și intervalul de pe hartă, încadrat pe bara de culori.") + " "
 								+ Tr.t("The legend and the hours stand in one row at the bottom of the map, with the same rounded corners as the other boxes. They stay folded to a thin line; a tap on it opens them for a few seconds.", "Legenda și orele stau pe un rând jos pe hartă, cu aceleași colțuri rotunjite ca celelalte casete. Stau strânse într-o linie subțire; atingerea ei le deschide câteva secunde."),
 						Tr.t("▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.", "▶, în culoarea temei, deschide ambele casete și redă orele una după alta: 6 dinainte și 6 de după momentul în care îl apeși (orele vechi se descarcă întâi din nou). După o trecere se strâng la loc. La fel pe toate hărțile.") });
-		help.entry(mini("map"), Tr.t("The map", "Harta"), Tr.t("Towns and earthquakes: a plain light map (Esri) with the towns' names written big; parcels: OpenStreetMap with all the details and the names written big too; the weather map of the main screen: OpenStreetMap at street level, without the big names. The big names: Romania's localities only. Move it with one finger, zoom with two; it needs internet.",
-				"Localități și cutremure: o hartă simplă și luminoasă (Esri) cu numele localităților scrise mare; parcele: OpenStreetMap cu toate detaliile și numele scrise tot mare; harta meteo din ecranul principal: OpenStreetMap la nivel de stradă, fără numele mari. Numele mari: doar localitățile din România. O muți cu un deget, o mărești cu două; are nevoie de internet."));
+		help.entry(mini("map"), Tr.t("The map", "Harta"), Tr.t("Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.",
+				"Localități și cutremure: o hartă simplă și luminoasă (Esri), cu numele scrise mare; parcele și harta meteo: OpenStreetMap. Numele mari: România și țările ale căror localități sunt în telefon. O muți cu un deget, o mărești cu două."));
 		help.entry(mini("map"), Tr.t("Other maps", "Celelalte hărți"), Tr.t("The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.",
 				"Hărțile Parcele, căutare și cutremur arată și ele punctul tău albastru; ⌖ centrează harta pe tine, ≡ alege Hartă sau Satelit și un strat meteo. Cu un strat pornit, legenda și ▶ merg ca pe harta meteo.")
 				+ " " + Tr.t("The legend and the hours stand in one row at the bottom of the map, as wide in landscape as in portrait.", "Legenda și orele stau pe un rând jos pe hartă, la fel de late în peisaj ca în portret."));
@@ -5382,7 +5400,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("gear"), Tr.t("Widget settings", "Setările widget-ului"), Tr.t("Hold the widget › Settings, or ⚙︎ › Alerts & behaviour › Widgets: town, background, colours, text colour, decoration and tap.",
 				"Ține apăsat pe widget › Setări sau ⚙︎ › Alerte & Comportament › Widget-uri: localitatea, fundalul, culorile, culoarea fontului, decorul și atingerea."));
 		help.entry(mini("locate"), Tr.t("Widget town", "Localitatea widgetului"), Tr.t("In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.",
-				"În setările widget-ului: Urmează poziția mea (implicit) sau Rămâne pe localitatea aleasă. Urmând poziția, la fiecare reîmprospătare widgetul ia localitatea ultimei poziții a telefonului, ca la busolă; cu aplicația închisă are nevoie de Permisiuni › Permite tot timpul."));
+				"În setările widget-ului: Urmează poziția mea (implicit) sau Rămâne pe localitatea aleasă. Urmând poziția, la fiecare reîmprospătare widgetul ia localitatea ultimei poziții a telefonului, ca la busolă; cu aplicația închisă are nevoie de Permisiuni › Permite tot timpul.")
+				+ " " + Tr.t("Abroad, with internet, the widget finds the name of the town online.", "În altă țară, cu internet, widgetul află online numele localității."));
 		help.entry(mini("gear"), Tr.t("Settings in one window", "Setări într-o singură fereastră"), Tr.t("Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.",
 				"Fiecare setare se deschide pe loc, iar restul coboară; ▲ o restrânge, sau se restrânge singură la 7 secunde după alegere. Previzualizarea rămâne la vedere."));
 		help.entry(mini("palette"), Tr.t("Widget theme", "Temă widget"), Tr.t("One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them.",
@@ -5815,6 +5834,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/** v2.210 (Viorel): a star unticked in ⚙︎: the town is deleted with its main screen. */
 	private void starDelete(Cities.City c, String key) {
 		List<Cities.City> pl = places();
+		if (town != null && c.same(town) && pl.isEmpty()) return;
+		gone(c);
 		StringBuilder f = new StringBuilder();
 		for (Cities.City o : favList(key)) if (!o.same(c)) f.append(f.length() > 0 ? "\n" : "").append(o.key());
 		if (town != null && c.same(town)) {
@@ -5846,8 +5867,19 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		}
 	}
 
+	/** v2.310: the user took C out of the list: the app no longer keeps it, nor its maps and its country's localities. */
+	private void gone(Cities.City c) {
+		Kept.forget(this, c);
+		List<Cities.City> left = new java.util.ArrayList<Cities.City>();
+		if (town != null && !town.same(c)) left.add(town);
+		for (Cities.City o : places()) if (!o.same(c)) left.add(o);
+		Places.deleted(this, c, left);
+		OffMaps.erase(this, c);
+	}
+
 	/** v2.152: town C gets a main screen, as screen 2, and it is shown. */
 	private void starOn(Cities.City c) {
+		Kept.add(this, c);
 		List<Cities.City> pl = places();
 		StringBuilder b = new StringBuilder(c.key());
 		for (Cities.City o : pl) if (!o.same(c)) b.append('\n').append(o.key());
@@ -5863,6 +5895,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (town != null && c.same(town)) {
 			// v2.190 (Viorel): the first town unticked: the next starred one becomes the first (main) screen.
 			if (pl.isEmpty()) return;
+			gone(c);
 			Cities.City nf = pl.get(0);
 			StringBuilder b = new StringBuilder();
 			for (int k = 1; k < pl.size(); k++) b.append(b.length() > 0 ? "\n" : "").append(pl.get(k).key());
@@ -5879,6 +5912,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			showPage(0);
 			return;
 		}
+		gone(c);
 		StringBuilder b = new StringBuilder();
 		for (Cities.City o : pl) if (!o.same(c)) b.append(b.length() > 0 ? "\n" : "").append(o.key());
 		StringBuilder f = new StringBuilder(c.key());

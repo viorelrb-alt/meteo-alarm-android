@@ -1,14 +1,17 @@
-Verżjoni attwali: v.2.303 · 24.12.2026
+Verżjoni attwali: v.2.310 · 24.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom.
+»@map Mappa bla internet|Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità.
 =- Disinn|titjib żgħir.
-»? Ara d-dettalji kollha|Dettalji · v.2.303
-»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.303:
+»? Ara d-dettalji kollha|Dettalji · v.2.310
+»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.310:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
-»»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha.
+»»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom.
+»»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha. Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità.
 »»@gear Settings|Menu aktar sempliċi.
 »»@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni. It-tbassir jidher minnufih; twissijiet u terrimoti jiġu wara. It-twissijiet jintalbu l-aktar kull 15-il minuta. Bil-lejl, aġġornament wieħed fis-siegħa; u meta jinfetaħ it-telefon, jekk it-temp ikun eqdem minn 15-il minuta.
 »»@layers Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
-»»@widget Widgets|Kulur wieħed u Ċar jew Skur għall-widgets kollha b'“Tema tal-widget”, li jinbidel minn kwalunkwe wieħed; it-tema tal-app ma tbiddilhomx. Sakemm it-twissijiet ma jkunux disponibbli, il-widget juri l-ħin tal-aħħar tajbin. Il-lokalità ssegwi l-pożizzjoni tat-telefon (default) jew tibqa' fil-magħżula, għal kull widget. Is-settings kollha f'tieqa waħda, bid-dehra minn qabel dejjem tidher.
+»»@widget Widgets|Kulur wieħed u Ċar jew Skur għall-widgets kollha b'“Tema tal-widget”, li jinbidel minn kwalunkwe wieħed; it-tema tal-app ma tbiddilhomx. Sakemm it-twissijiet ma jkunux disponibbli, il-widget juri l-ħin tal-aħħar tajbin. Il-lokalità ssegwi l-pożizzjoni tat-telefon (default) jew tibqa' fil-magħżula, għal kull widget. Is-settings kollha f'tieqa waħda, bid-dehra minn qabel dejjem tidher. Barra mill-pajjiż, bl-internet, il-widget isib l-isem tal-lokalità online.
 »»@check Permessi|“Ippermetti l-ħin kollu”, biex il-widgets isegwu l-pożizzjoni tiegħek bl-app magħluqa.
 »»@log Log|Wara aġġornament, l-iżbalji li diġà ġew eżaminati ma jibqgħux jingħaddu. Iżżomm l-aħħar 14-il jum; tittestja s-servizz il-ġdid ta' MeteoAlarm. “Neħħi l-iżbalji analizzati” ineħħi għal dejjem l-iżbalji li diġà ġew eżaminati. Id-durata ta’ kull parti tat-tniżżil.
 »»@roll Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti. Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
@@ -21,11 +24,13 @@ Verżjoni attwali: v.2.303 · 24.12.2026
 @help GĦAJNUNA
 - Taqsima waħda kull darba, b'tfittxija; dak li jinstab jidher f'nofs l-iskrin.
 @map MAPPA TAT-TEMP
+- Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità.
 - Mapep tal-Parċelli, tfittxija u terremot: it-tikka GPS, ⌖ u saffi ≡; ▶ fuq il-mappa tal-Parċelli.
 - It-tikka l-blu hija t-telefown tiegħek; il-buttuna ⌖ tiċċentra l-mappa fuqek.
 - Borra minflok Xita meta tagħmel il-borra; il-medda tal-kuluri turi l-firxa fuq il-mappa.
 - Kolonna tas-saffi, leġenda u ▶ bħal fuq il-mappa Għelieqi; ▶ idoqq is-sigħat madwar il-mument li tagħfsu.
 @city LOKALITAJIET
+- Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom.
 - Għafsa twila: immarka, ċaqlaq bis-sinjal taċ-ċaqliq, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar.
 @bell NOTIFIKI
 - Sommarju ta' filgħodu (6–10): massimu/minimu, l-aqwa sigħat barra, bijometeo.

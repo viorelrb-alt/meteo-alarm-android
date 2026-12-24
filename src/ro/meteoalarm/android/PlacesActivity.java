@@ -40,9 +40,12 @@ import java.net.URLEncoder;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Set;
 
 import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.Lands;
+import ro.meteoalarm.android.core.OffMap;
 import ro.meteoalarm.android.core.Texts;
 import ro.meteoalarm.android.core.Theme;
 import ro.meteoalarm.android.core.Tr;
@@ -177,7 +180,12 @@ public final class PlacesActivity extends Activity {
 		e.apply();
 		for (String k : dropped) {
 			Cities.City c = Cities.City.fromKey(k);
-			if (c != null && !has(c)) Fetcher.dropPlace(this, Fetcher.placeId(c));
+			if (c == null || has(c)) continue;
+			Fetcher.dropPlace(this, Fetcher.placeId(c));
+			// v2.310 (Viorel 24.12): only the user deletes a town; its maps and, with the last town of a country, that country's localities go too.
+			Kept.forget(this, c);
+			Places.deleted(this, c, list);
+			OffMaps.erase(this, c);
 		}
 		dropped.clear();
 		Intent r = new Intent().putExtra("firstChanged", changedFirst);
@@ -195,16 +203,25 @@ public final class PlacesActivity extends Activity {
 	protected void onPause() {
 		super.onPause();
 		if (tools != null) tools.stop();
+		if (near != null) near.stop();
 	}
 
 	@Override
 	protected void onResume() {
 		super.onResume();
-		if (tools != null && "map".equals(mode)) tools.start();
+		if (tools != null && "map".equals(mode)) {
+			tools.start();
+			offline();
+		}
 	}
 
 	@Override
 	public void onBackPressed() {
+		if (ask != null) {
+			// v2.310: Back over the question about the maps is "Not now".
+			askDone(false);
+			return;
+		}
 		if (mode.equals("select") || mode.equals("sort")) {
 			ticked.clear();
 			mode = "list";
@@ -837,6 +854,11 @@ public final class PlacesActivity extends Activity {
 		try {
 			org.json.JSONObject o = new org.json.JSONObject(prefs.getString("townLabels", "{}"));
 			String l = o.optString(c.key(), "");
+			// v2.310: the first town follows the phone, so its point changes: the same town keeps its label.
+			for (java.util.Iterator<String> it = o.keys(); l.length() == 0 && it.hasNext();) {
+				String k = it.next();
+				if (c.same(Cities.City.fromKey(k))) l = o.optString(k, "");
+			}
 			return l.length() > 0 ? l : null;
 		} catch (Exception e) {
 			return null;
@@ -846,6 +868,12 @@ public final class PlacesActivity extends Activity {
 	private void setLabel(Cities.City c, String l) {
 		try {
 			org.json.JSONObject o = new org.json.JSONObject(prefs.getString("townLabels", "{}"));
+			List<String> same = new ArrayList<String>();
+			for (java.util.Iterator<String> it = o.keys(); it.hasNext();) {
+				String k = it.next();
+				if (c.same(Cities.City.fromKey(k))) same.add(k);
+			}
+			for (String k : same) o.remove(k);
 			if (l == null || l.trim().length() == 0) o.remove(c.key());
 			else o.put(c.key(), l.trim());
 			prefs.edit().putString("townLabels", o.toString()).apply();
@@ -1047,6 +1075,9 @@ public final class PlacesActivity extends Activity {
 		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
 		int w = Math.min(dm.widthPixels, dm.heightPixels);
 		boolean wide = dm.widthPixels > w + px(40);
+		// v2.310: without internet the nearest locality's card stands at the left of it.
+		boolean beside = wide && near != null && near.card.getVisibility() == View.VISIBLE;
+		if (beside) return new FrameLayout.LayoutParams(Math.min(w, dm.widthPixels - px(330)), -2, Gravity.BOTTOM | Gravity.RIGHT);
 		return new FrameLayout.LayoutParams(wide ? w : -1, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 	}
 
@@ -1056,6 +1087,7 @@ public final class PlacesActivity extends Activity {
 		// The screen turned: the list is laid out again, the map keeps its place and search.
 		if ("map".equals(mode)) {
 			if (mapBottom != null) mapBottom.setLayoutParams(bottomLp());
+			placeNear();
 		} else showList();
 	}
 	private EditText q;
@@ -1073,6 +1105,17 @@ public final class PlacesActivity extends Activity {
 		map.setNames(true);
 		map.setDark(dark);
 		map.setNight(dark);
+		map.setKept(true); // v2.310: drawn from what is on the phone when there is no internet
+		map.onDrawn = new Runnable() {
+			public void run() {
+				offline();
+			}
+		};
+		map.setOnMoved(new MapView.Moved() {
+			public void moved(double la, double lo) {
+				if (map.isDrawn()) offline();
+			}
+		});
 		Cities.City c = list.isEmpty() ? null : list.get(0);
 		if (c != null) {
 			map.center(c.lat, c.lon);
@@ -1087,12 +1130,12 @@ public final class PlacesActivity extends Activity {
 		});
 		// v2.162 (Viorel): a tap on a town's name picks that very town (no guessing from the point).
 		map.setOnTownTap(new MapView.TownTap() {
-			public void town(String name, String county, double la, double lo) {
+			public void town(String cc, String name, String county, double la, double lo) {
 				hideKeys();
 				results.setVisibility(View.GONE);
 				++searchSeq;
 				Log.i(PlacesActivity.this, "LOC", "hartă: atins numele " + name);
-				showPlace(new Cities.City(county, name, Math.round(la * 10000) / 10000.0, Math.round(lo * 10000) / 10000.0));
+				whole(new Cities.City(cc, county, name, Math.round(la * 10000) / 10000.0, Math.round(lo * 10000) / 10000.0, ""));
 			}
 		});
 		root.addView(map, new FrameLayout.LayoutParams(-1, -1));
@@ -1118,14 +1161,44 @@ public final class PlacesActivity extends Activity {
 		root.addView(tools.layersButton(px(12), px(16)), sl);
 		FrameLayout.LayoutParams ml = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		ml.setMargins(0, px(12 + 56), px(16), 0);
-		root.addView(tools.meButton(), ml);
-		tools.start();
+		meFab = tools.meButton();
+		root.addView(meFab, ml);
+		// v2.310 (Viorel 24.12): under ⌖ the round EU / US button, then the country's (or the state's) two letters.
+		landFabs();
+		near = new NearPanel(this, map, cities, dark, ts);
+		FrameLayout.LayoutParams dl = new FrameLayout.LayoutParams(px(116), px(116), Gravity.TOP | Gravity.LEFT);
+		dl.setMargins(px(10), px(68), 0, 0);
+		root.addView(near.dial, dl);
+		offPill = text("", 15, ink, true);
+		offPill.setGravity(Gravity.CENTER);
+		offPill.setPadding(px(16), px(6), px(16), px(6));
+		offPill.setBackground(round(Glass.alpha(page, 0.94f), px(22), edge));
+		offPill.setVisibility(View.GONE);
+		FrameLayout.LayoutParams ol = new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL);
+		ol.setMargins(px(72), px(12), px(72), 0);
+		root.addView(offPill, ol);
+		tools.onMe = new Runnable() {
+			public void run() {
+				near.at(tools.me());
+				offline();
+			}
+		};
 		// The search box at the bottom (reached with the thumb), the results and the place above it.
 		LinearLayout bottom = new LinearLayout(this);
 		bottom.setOrientation(LinearLayout.VERTICAL);
 		bottom.setPadding(px(16), 0, px(16), px(20));
 		mapBottom = bottom;
 		root.addView(bottom, bottomLp());
+		// v2.310: for 5 seconds, how the name is written in the country's own language.
+		nameNote = text("", 16, 0xFFFFFFFF, false);
+		nameNote.setGravity(Gravity.CENTER);
+		nameNote.setPadding(px(18), px(10), px(18), px(10));
+		nameNote.setBackground(round(0xE6202A3A, px(22), 0));
+		nameNote.setVisibility(View.GONE);
+		if (Build.VERSION.SDK_INT >= 19) nameNote.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+		LinearLayout.LayoutParams nl = lp(-2, -2, 0, 10);
+		nl.gravity = Gravity.CENTER_HORIZONTAL;
+		bottom.addView(nameNote, nl);
 		results = new LinearLayout(this);
 		results.setOrientation(LinearLayout.VERTICAL);
 		results.setBackground(round(Glass.alpha(page, 0.97f), px(20), edge));
@@ -1147,6 +1220,8 @@ public final class PlacesActivity extends Activity {
 		card.setPadding(px(18), px(16), px(18), px(12));
 		card.setVisibility(View.GONE);
 		bottom.addView(card, lp(-1, -2, 0, 10));
+		placeNear();
+		tools.start(); // after the page is whole: a known position comes at once
 		LinearLayout bar = new LinearLayout(this);
 		bar.setGravity(Gravity.CENTER_VERTICAL);
 		bar.setBackground(round(Glass.alpha(page, 0.94f), px(28), edge));
@@ -1176,7 +1251,9 @@ public final class PlacesActivity extends Activity {
 			public void onClick(View v) {
 				hideKeys();
 				card.setVisibility(View.GONE);
-				showCounties();
+				if (listOpen == 2 && results.getVisibility() == View.VISIBLE) closeList();
+				else if (land != null && !land.area.equals("ro")) showDivs();
+				else showCounties();
 			}
 		});
 		chipText();
@@ -1231,6 +1308,12 @@ public final class PlacesActivity extends Activity {
 	/** The towns matching TEXT: the app's own list at once, then OpenStreetMap (ONLINE). */
 	private void search(final String text, boolean online) {
 		final String t = text.trim();
+		listOpen = 0;
+		ring();
+		if (chosen) {
+			searchLand(t, online);
+			return;
+		}
 		if (countyF != null) {
 			// v2.200: only the towns of the county chosen (all of them while nothing is typed).
 			List<Cities.City> in = (usHome() ? cities.usStates : cities.byCounty).get(countyF);
@@ -1275,7 +1358,7 @@ public final class PlacesActivity extends Activity {
 				final List<String> subs = new ArrayList<String>();
 				try {
 					String lang = Tr.lang().equals("us") ? "en" : Tr.lang();
-					String base = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&accept-language=" + lang + "&q=" + URLEncoder.encode(t, "UTF-8");
+					String base = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&accept-language=" + lang + "&q=" + URLEncoder.encode(t, "UTF-8");
 					// v2.151 (Viorel): in Europe, first the home country, then the rest of Europe, the US last.
 					org.json.JSONArray a = new org.json.JSONArray();
 					if (EUROPE.contains(home)) {
@@ -1289,11 +1372,10 @@ public final class PlacesActivity extends Activity {
 					for (int k = 0; k < a.length(); k++) {
 						org.json.JSONObject o = a.getJSONObject(k);
 						String cls = o.optString("addresstype", o.optString("type", ""));
-						if (!(cls.equals("city") || cls.equals("town") || cls.equals("village") || cls.equals("hamlet") || cls.equals("municipality") || cls.equals("suburb")
-								|| cls.equals("administrative") || cls.equals("locality") || cls.equals("neighbourhood") || cls.equals("quarter"))) continue;
+						if (!isTown(cls)) continue;
 						Cities.City c = fromOsm(o);
-						// v2.152 (Viorel): other places only when their name starts like the one searched.
-						if (c != null && !Warnings.fold(c.name).startsWith(f)) continue;
+						// v2.152 (Viorel): other places only when their name starts like the one searched (v2.310: or their own name there).
+						if (c != null && !Warnings.fold(c.name).startsWith(f) && !Warnings.fold(localName(o)).startsWith(f)) continue;
 						if (c != null && !contains(got, c)) {
 							got.add(c);
 							subs.add(o.optString("display_name", ""));
@@ -1382,7 +1464,8 @@ public final class PlacesActivity extends Activity {
 			county = st.length() > 0 ? st : ad.optString("state", "");
 		} else {
 			county = ad.optString("state", rawCounty);
-			match = (ad.optString("state", "") + "/" + ad.optString("county", "")).replaceAll("^/|/$", "");
+			// v2.310: the town's own name last (Florența, Firenze), so the town is known again there.
+			match = (ad.optString("state", "") + "/" + ad.optString("county", "") + "/" + localName(o)).replaceAll("/+", "/").replaceAll("^/|/$", "");
 		}
 		if (county.length() == 0) county = name;
 		return new Cities.City(cc, county, name, la, lo, match);
@@ -1396,14 +1479,602 @@ public final class PlacesActivity extends Activity {
 		return !list.isEmpty() && list.get(0).us();
 	}
 
+	// --- v2.310 (Viorel 24.12, before a trip to Italy): the search in one country of Europe or one US state ---
+
+	private static Lands lands;
+	/** The country or the state on the round button; CHOSEN: the user picked it, the search stays in it. */
+	private Lands.Land land;
+	private boolean chosen;
+	private Lands.Div div;
+	private View meFab;
+	private TextView regionFab, landFab, offPill, nameNote;
+	/** The list open over the search: 0 none, 1 the countries (or states), 2 the divisions. */
+	private int listOpen;
+	private NearPanel near;
+
+	private Lands lands() {
+		if (lands == null) try {
+			lands = new Lands(readAll(getAssets().open("lands.txt")), readAll(getAssets().open("regions.txt")));
+		} catch (Exception e) {
+			lands = new Lands("", "");
+		}
+		return lands;
+	}
+
+	private Locale tongue() {
+		return new Locale(Tr.lang().equals("us") ? "en" : Tr.lang());
+	}
+
+	/** "Italia", "Texas" in the app's language. */
+	private String landName(Lands.Land l) {
+		if (l.us()) return l.area.equals("us-DC") ? "Washington, D.C." : Cities.stateName(l.area.substring(3));
+		return new Locale("", l.area.toUpperCase()).getDisplayCountry(tongue());
+	}
+
+	/** The capital in the app's language: the phone's own names of the time zones have it. */
+	private String capital(Lands.Land l) {
+		if (Tr.ro()) return l.ro;
+		if (Tr.english() || l.tz.length() == 0 || Build.VERSION.SDK_INT < 24) return l.en;
+		String n = android.icu.text.TimeZoneNames.getInstance(tongue()).getExemplarLocationName(l.tz);
+		return n == null || n.length() == 0 ? l.en : n;
+	}
+
+	private TextView roundText(String what, final Runnable r) {
+		TextView v = text("", 16, ink, true);
+		v.setTextSize(16); // two letters in a round button of a fixed size
+		v.setGravity(Gravity.CENTER);
+		v.setIncludeFontPadding(false);
+		v.setContentDescription(what);
+		if (Build.VERSION.SDK_INT >= 21) v.setElevation(px(4));
+		v.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View x) {
+				r.run();
+			}
+		});
+		return v;
+	}
+
+	private void landFabs() {
+		chosen = false;
+		countyF = null;
+		div = null;
+		Cities.City c = list.isEmpty() ? null : list.get(0);
+		land = c == null ? lands().get("ro") : c.us() ? lands().get("us-" + Cities.stateCode(c.county)) : lands().get(c.country);
+		if (land == null) land = lands().get(c != null && c.us() ? "us-DC" : "ro");
+		regionFab = roundText("", new Runnable() {
+			public void run() {
+				hideKeys();
+				if (land == null) return;
+				Lands.Land to = lands().get(prefs.getString(land.us() ? "landEu" : "landUs", land.us() ? "ro" : "us-DC"));
+				if (to != null) setLand(to);
+			}
+		});
+		landFab = roundText("", new Runnable() {
+			public void run() {
+				hideKeys();
+				card.setVisibility(View.GONE);
+				if (listOpen == 1 && results.getVisibility() == View.VISIBLE) closeList();
+				else showLands();
+			}
+		});
+		FrameLayout.LayoutParams a = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
+		a.setMargins(0, px(12 + 2 * 56), px(16), 0);
+		root.addView(regionFab, a);
+		FrameLayout.LayoutParams b = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
+		b.setMargins(0, px(12 + 3 * 56), px(16), 0);
+		root.addView(landFab, b);
+		ring();
+		// In landscape with the keyboard open only ≡ stays, so the results have room.
+		final FrameLayout r = root;
+		if (lowWatch != null) r.removeOnLayoutChangeListener(lowWatch);
+		lowWatch = new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r2, int b2, int ol, int ot, int or, int ob) {
+				if (!"map".equals(mode) || regionFab == null) return;
+				final int vis = b2 - t < px(300) ? View.GONE : View.VISIBLE;
+				if (regionFab.getVisibility() == vis) return;
+				ui.post(new Runnable() {
+					public void run() {
+						meFab.setVisibility(vis);
+						regionFab.setVisibility(vis);
+						landFab.setVisibility(vis);
+						offline();
+					}
+				});
+			}
+		};
+		r.addOnLayoutChangeListener(lowWatch);
+	}
+
+	private View.OnLayoutChangeListener lowWatch;
+
+	/** The two round buttons as they are now; a ring in the theme's colour while the list of countries is open. */
+	private void ring() {
+		if (regionFab == null || land == null) return;
+		boolean us = land.us(), open = listOpen == 1;
+		regionFab.setText(us ? "US" : "EU");
+		regionFab.setContentDescription(us ? new Locale("", "US").getDisplayCountry(tongue()) : Tr.t("Europe", "Europa"));
+		landFab.setText(land.code());
+		landFab.setContentDescription((us ? Tr.t("Choose the state", "Alegeți statul") : Tr.t("Choose the country", "Alegeți țara")) + ", " + landName(land));
+		regionFab.setBackground(round(Glass.alpha(page, 0.9f), px(24), edge));
+		GradientDrawable d = round(Glass.alpha(page, open ? 1f : 0.9f), px(24), edge);
+		if (open) d.setStroke(px(3), accent);
+		landFab.setBackground(d);
+	}
+
+	private void closeList() {
+		listOpen = 0;
+		results.setVisibility(View.GONE);
+		ring();
+		offline();
+	}
+
+	/** The country or state L: the map goes to its capital, the search stays in it. */
+	private void setLand(Lands.Land l) {
+		land = l;
+		chosen = true;
+		div = null;
+		countyF = null;
+		prefs.edit().putString(l.us() ? "landUs" : "landEu", l.area).apply();
+		job = null;
+		card.setVisibility(View.GONE);
+		nameNote.setVisibility(View.GONE);
+		q.setText("");
+		++searchSeq;
+		closeList();
+		chipText();
+		map.setMark(l.lat, l.lon);
+		map.setMarkName(capital(l));
+		map.setZoom(12);
+		map.center(l.lat, l.lon);
+		Log.i(this, "LOC", "căutare în țara: " + l.area + ", harta la " + l.en);
+	}
+
 	private void chipText() {
-		countyChip.setText((countyF == null ? (usHome() ? Tr.t("State", "Stat") : Tr.t("County", "Județ")) : countyF) + " ▾");
-		countyChip.setContentDescription(usHome() ? Tr.t("Choose the state", "Alegeți statul") : Tr.t("Choose the county", "Alegeți județul"));
+		boolean ro = land == null || land.area.equals("ro");
+		boolean none = !ro && lands().divs(land.area).isEmpty();
+		countyChip.setVisibility(none ? View.GONE : View.VISIBLE);
+		String kind = Lands.kind(land), n = ro ? countyF : div == null ? null : div.name;
+		countyChip.setMaxWidth(px(170));
+		countyChip.setEllipsize(android.text.TextUtils.TruncateAt.MIDDLE);
+		countyChip.setText((n == null ? kind : n) + " ▾");
+		countyChip.setContentDescription(ro ? Tr.t("Choose the county", "Alegeți județul") : kind + (n == null ? "" : ", " + n));
+	}
+
+	/** One line of a list over the search; ON: the one chosen now. */
+	private void line(String n, boolean on, final Runnable r) {
+		if (results.getChildCount() > 0) {
+			View l = new View(this);
+			l.setBackgroundColor(edge);
+			results.addView(l, new LinearLayout.LayoutParams(-1, Math.max(1, px(1))));
+		}
+		TextView it = text((on ? "✓  " : "") + n, 17, on ? Theme.accent(dark) : ink, true);
+		it.setGravity(Gravity.CENTER_VERTICAL);
+		it.setPadding(px(18), px(6), px(16), px(6));
+		it.setMinHeight(px(50));
+		it.setBackground(ripple());
+		it.setSelected(on);
+		it.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				r.run();
+			}
+		});
+		results.addView(it, new LinearLayout.LayoutParams(-1, -2));
+	}
+
+	/** The list comes up scrolled to its line ON. */
+	private void listShown(int which, final int on) {
+		++searchSeq; // a search that waits does not close the list
+		listOpen = which;
+		ring();
+		nameNote.setVisibility(View.GONE);
+		results.setVisibility(View.VISIBLE);
+		offline();
+		results.post(new Runnable() {
+			public void run() {
+				View v = results.getChildAt(on * 2);
+				if (v != null) ((ScrollView) results.getParent()).scrollTo(0, Math.max(0, v.getTop() - px(50)));
+			}
+		});
+	}
+
+	/** The countries of Europe, or the US states, in the app's language. */
+	private void showLands() {
+		results.removeAllViews();
+		final List<Lands.Land> l = lands().list(land != null && land.us());
+		final java.text.Collator co = java.text.Collator.getInstance(tongue());
+		java.util.Collections.sort(l, new java.util.Comparator<Lands.Land>() {
+			public int compare(Lands.Land a, Lands.Land b) {
+				return co.compare(landName(a), landName(b));
+			}
+		});
+		int on = 0;
+		for (final Lands.Land x : l) {
+			if (x == land) on = l.indexOf(x);
+			line(landName(x), x == land, new Runnable() {
+				public void run() {
+					setLand(x);
+				}
+			});
+		}
+		listShown(1, on);
+	}
+
+	/** The country's divisions (regions, provinces, counties); one of them narrows the search. */
+	private void showDivs() {
+		results.removeAllViews();
+		List<Lands.Div> l = lands().divs(land.area);
+		line(Tr.t("All", "Toate"), div == null, new Runnable() {
+			public void run() {
+				pickDiv(null);
+			}
+		});
+		int on = 0;
+		for (final Lands.Div d : l) {
+			if (d == div) on = l.indexOf(d) + 1;
+			line(d.name, d == div, new Runnable() {
+				public void run() {
+					pickDiv(d);
+				}
+			});
+		}
+		listShown(2, on);
+	}
+
+	private void pickDiv(Lands.Div d) {
+		div = d;
+		chosen = true;
+		closeList();
+		chipText();
+		Log.i(this, "LOC", "căutare în: " + (d == null ? "toată țara " + land.area : d.name));
+		if (d != null) {
+			// The whole division on the screen.
+			double span = Math.max(d.e - d.w, (d.n - d.s) * 1.4);
+			map.setMark(Double.NaN, Double.NaN);
+			map.setZoom(Math.max(5, Math.min(12, Math.log(360 / Math.max(0.05, span)) / Math.log(2) + 1)));
+			map.center((d.s + d.n) / 2, (d.w + d.e) / 2);
+		}
+		String t = q.getText().toString();
+		if (t.trim().length() >= 2) {
+			++searchSeq;
+			search(t, true);
+		}
+	}
+
+	private static boolean isTown(String cls) {
+		return cls.equals("city") || cls.equals("town") || cls.equals("village") || cls.equals("hamlet") || cls.equals("municipality") || cls.equals("suburb")
+				|| cls.equals("administrative") || cls.equals("locality") || cls.equals("neighbourhood") || cls.equals("quarter");
+	}
+
+	/** The place's name in the language of its country ("Firenze"). */
+	private String localName(org.json.JSONObject o) {
+		org.json.JSONObject nd = o.optJSONObject("namedetails"), ad = o.optJSONObject("address");
+		if (nd == null) return "";
+		Lands.Land l = ad == null ? null : lands().get(ad.optString("country_code", ""));
+		String n = l == null || l.lang.length() == 0 ? "" : nd.optString("name:" + l.lang, "");
+		return (n.length() > 0 ? n : nd.optString("name", "")).replace("/", "-").trim();
+	}
+
+	/** v2.310: the search in the country (and division) chosen: the lists on the phone at once, then OpenStreetMap. */
+	private void searchLand(final String t, boolean online) {
+		if (land.area.equals("ro") && countyF != null) {
+			List<Cities.City> got = new ArrayList<Cities.City>(), in = cities.byCounty.get(countyF);
+			String f0 = stem(Warnings.fold(t));
+			if (in != null) for (Cities.City c : in)
+				if ((c.lat != 0 || c.lon != 0) && (Warnings.fold(c.name).startsWith(f0) || Warnings.fold(c.name).contains(" " + f0))) got.add(c);
+			showResults(got, null, 200);
+			return;
+		}
+		if (t.length() < 2) {
+			results.setVisibility(View.GONE);
+			offline();
+			return;
+		}
+		final String f = stem(Warnings.fold(t));
+		final Lands.Land in = land;
+		final Lands.Div part = div;
+		final List<Cities.City> local = new ArrayList<Cities.City>();
+		List<List<Cities.City>> own = new ArrayList<List<Cities.City>>();
+		if (in.us()) own.addAll(cities.usStates.values());
+		else if (in.area.equals("ro")) own.addAll(cities.byCounty.values());
+		else own.addAll(cities.abroad.values());
+		String st = in.us() ? Cities.stateName(in.area.substring(3)) : "";
+		for (List<Cities.City> l : own) for (Cities.City c : l) {
+			if (c.lat == 0 && c.lon == 0 || !c.country.equals(in.country()) || in.us() && !c.county.equals(st) || part != null && !part.holds(c.lat, c.lon)) continue;
+			if (Warnings.fold(c.name).startsWith(f) && !contains(local, c)) local.add(c);
+		}
+		ro.meteoalarm.android.core.Villages v = in.area.equals("ro") ? Places.villages(this) : Places.lists(this).get(in.area);
+		if (v != null) for (int i = 0; i < v.size && local.size() < 12; i++) {
+			if (part != null && !part.holds(v.lat(i), v.lon(i)) || !Warnings.fold(v.name(i)).startsWith(f)) continue;
+			Cities.City c = new Cities.City(in.country(), v.county(i), v.name(i), Math.round(v.lat(i) * 10000) / 10000.0, Math.round(v.lon(i) * 10000) / 10000.0, "");
+			if (!contains(local, c)) local.add(c);
+		}
+		showResults(local, null, 12);
+		if (!online || t.length() < 3) return;
+		final int seq = searchSeq;
+		new Thread(new Runnable() {
+			public void run() {
+				final List<Cities.City> got = new ArrayList<Cities.City>();
+				String note = null;
+				try {
+					String lang = Tr.lang().equals("us") ? "en" : Tr.lang();
+					String u = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&namedetails=1&limit=20&accept-language=" + lang + "&countrycodes=" + in.country()
+							+ "&q=" + URLEncoder.encode(in.us() && !in.area.equals("us-DC") ? t + ", " + Cities.stateName(in.area.substring(3)) : t, "UTF-8");
+					if (part != null) u += "&bounded=1&viewbox=" + part.w + "," + part.n + "," + part.e + "," + part.s;
+					org.json.JSONArray a = new org.json.JSONArray(get(u));
+					for (int k = 0; k < a.length(); k++) {
+						org.json.JSONObject o = a.getJSONObject(k);
+						if (!isTown(o.optString("addresstype", o.optString("type", "")))) continue;
+						Cities.City c = fromOsm(o);
+						String own = localName(o);
+						if (c == null || !Warnings.fold(c.name).startsWith(f) && !Warnings.fold(own).startsWith(f) || contains(got, c)) continue;
+						if (got.isEmpty() && own.length() > 0 && !in.lang.equals(lang) && !own.equalsIgnoreCase(c.name)) note = own;
+						got.add(c);
+					}
+					Log.i(PlacesActivity.this, "LOC", "căutare „" + t + "” în " + in.area + (part == null ? "" : ", " + part.name) + ": " + got.size() + " locuri (OpenStreetMap)");
+				} catch (Exception e) {
+					Log.w(PlacesActivity.this, "LOC", "căutarea pe OpenStreetMap a eșuat: " + Fetcher.reason(e, false));
+				}
+				final String say = note;
+				ui.post(new Runnable() {
+					public void run() {
+						if (seq != searchSeq || !"map".equals(mode)) return;
+						// OpenStreetMap's come first: they have the region and the app's language.
+						List<Cities.City> l = new ArrayList<Cities.City>(got);
+						for (Cities.City c : local) {
+							boolean dup = contains(l, c);
+							for (Cities.City o : got) dup |= CompassPanel.km(o.lat, o.lon, c.lat, c.lon) < 6 && (Warnings.fold(o.name).equals(Warnings.fold(c.name)) || Warnings.fold(o.match).endsWith("/" + Warnings.fold(c.name)));
+							if (!dup) l.add(c);
+						}
+						showResults(l, say, 12);
+					}
+				});
+			}
+		}).start();
+	}
+
+	/** For 5 seconds: "În italiană: Firenze". */
+	private void sayName(String own) {
+		String lang = land == null || land.lang.length() == 0 ? "" : new Locale(land.lang).getDisplayLanguage(tongue());
+		String a;
+		if (lang.length() == 0) a = Tr.t("The local name: ", "Numele local: ");
+		else if (Tr.ro()) a = "În " + lang + ": ";
+		else if (Tr.english()) a = "In " + lang + ": ";
+		else a = lang.substring(0, 1).toUpperCase(tongue()) + lang.substring(1) + ": ";
+		android.text.SpannableString t = new android.text.SpannableString(a + own);
+		t.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD), a.length(), t.length(), 0);
+		nameNote.setText(t);
+		nameNote.setVisibility(View.VISIBLE);
+		ui.removeCallbacks(noteOff);
+		ui.postDelayed(noteOff, 5000);
+	}
+
+	private final Runnable noteOff = new Runnable() {
+		public void run() {
+			nameNote.setVisibility(View.GONE);
+		}
+	};
+
+	/** The town C of a list on the phone, which has no region abroad: asked for online, else from the regions' boxes. */
+	private void whole(final Cities.City c) {
+		if (c.county.length() > 0) {
+			showPlace(c);
+			return;
+		}
+		map.setMark(c.lat, c.lon);
+		final int seq = ++searchSeq;
+		new Thread(new Runnable() {
+			public void run() {
+				Cities.City r = null;
+				try {
+					r = fromOsm(new org.json.JSONObject(get("https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=10&addressdetails=1&namedetails=1&accept-language="
+							+ (Tr.lang().equals("us") ? "en" : Tr.lang()) + "&lat=" + c.lat + "&lon=" + c.lon)));
+				} catch (Exception e) {
+					// without internet: the region whose box is the smallest round the town
+				}
+				String county = r != null && r.country.equals(c.country) ? r.county : "";
+				double best = Double.MAX_VALUE;
+				if (county.length() == 0) for (Lands.Div d : lands().divs(c.country)) {
+					double a = (d.n - d.s) * (d.e - d.w);
+					if (d.holds(c.lat, c.lon) && a < best) {
+						best = a;
+						county = d.name;
+					}
+				}
+				final Cities.City got = new Cities.City(c.country, county.length() > 0 ? county : c.name, c.name, c.lat, c.lon, county + "/" + c.name);
+				ui.post(new Runnable() {
+					public void run() {
+						if (seq == searchSeq && "map".equals(mode)) showPlace(got);
+					}
+				});
+			}
+		}).start();
+	}
+
+	// --- v2.310: the maps for the road -----------------------------------------------------------------
+
+	private View ask;
+	private Cities.City askFor;
+	private OffMaps.Job job;
+	private LinearLayout steps;
+	private TextView addBtn;
+
+	/** The button of a town already in the list; abroad without its maps, it offers them. */
+	private void listed(Cities.City c) {
+		boolean offer = OffMaps.offered(this, c) && !OffMaps.has(this, c) && (OffMaps.job(c) == null || OffMaps.job(c).done());
+		addBtn.setText(offer ? Tr.t("Download", "Descarcă") : "✓ " + Tr.t("In the list", "În listă"));
+		addBtn.setEnabled(offer);
+		addBtn.setAlpha(offer ? 1f : 0.6f);
+		addBtn.requestLayout(); // the new text is fitted again
+	}
+
+	private String countryOf(Cities.City c) {
+		return c.us() ? c.county : new Locale("", c.country.toUpperCase()).getDisplayCountry(tongue());
+	}
+
+	/** "harta regiunii Toscana"; where the region is too large (or in the US) its county is kept. */
+	private String regionText(Cities.City c) {
+		boolean whole = !c.us() && !c.county.equals(c.name);
+		for (Lands.Div d : lands().divs(c.country)) if (d.name.equals(c.county) && (d.n - d.s) * 111 * (d.e - d.w) * 111 * Math.cos(Math.toRadians(c.lat)) > 130000) whole = false;
+		return whole ? Tr.t("Map of the region %s", "Harta regiunii %s").replace("%s", c.county) : Tr.t("Map of the area around it", "Harta zonei din jur");
+	}
+
+	private String[] parts(Cities.City c) {
+		return new String[] { Tr.t("Localities of %s, down to the communes", "Localitățile din %s, până la comună").replace("%s", countryOf(c)), Tr.t("Streets of %s", "Străzile din %s").replace("%s", c.name), regionText(c) };
+	}
+
+	/** The question before anything is downloaded. */
+	private void askMaps(final Cities.City c) {
+		askFor = c;
+		FrameLayout shade = new FrameLayout(this);
+		shade.setBackgroundColor(0x99000000);
+		shade.setClickable(true);
+		if (Build.VERSION.SDK_INT >= 21) shade.setElevation(px(12));
+		LinearLayout box = new LinearLayout(this);
+		box.setOrientation(LinearLayout.VERTICAL);
+		box.setPadding(px(20), px(20), px(20), px(18));
+		box.setBackground(round(page, px(24), edge));
+		box.setClickable(true);
+		TextView h = text(Tr.t("Download the map for %s?", "Descarci harta pentru %s?").replace("%s", c.name), 20, ink, true);
+		if (Build.VERSION.SDK_INT >= 28) h.setAccessibilityHeading(true);
+		box.addView(h);
+		box.addView(text(Tr.t("You see where you are without internet too. It keeps on the phone:", "Vezi unde ești și fără internet. Se salvează în telefon:"), 16, ink, false), lp(-1, -2, 10, 6));
+		String[] p = parts(c);
+		for (String x : new String[] { p[1], p[2], p[0] }) box.addView(text("• " + x, 15.5f, dim, false), lp(-1, -2, 2, 2));
+		LinearLayout two = new LinearLayout(this);
+		TextView no = bigButton(Tr.t("Not now", "Nu acum"), false), yes = bigButton(Tr.t("Download", "Descarcă"), true);
+		no.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				askDone(false);
+			}
+		});
+		yes.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				askDone(true);
+			}
+		});
+		LinearLayout.LayoutParams l1 = new LinearLayout.LayoutParams(0, -2, 1);
+		l1.rightMargin = px(10);
+		two.addView(no, l1);
+		two.addView(yes, new LinearLayout.LayoutParams(0, -2, 1));
+		box.addView(two, lp(-1, -2, 16, 0));
+		// Large text on a small screen: the window scrolls.
+		ScrollView sv = new ScrollView(this);
+		sv.addView(box);
+		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
+		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(Math.min(px(420), Math.min(dm.widthPixels, dm.heightPixels) - px(32)), -2, Gravity.CENTER);
+		bl.setMargins(0, px(12), 0, px(12));
+		shade.addView(sv, bl);
+		ask = shade;
+		root.addView(shade, new FrameLayout.LayoutParams(-1, -1));
+		Log.i(this, "HĂRȚI", "întreb: harta pentru " + c.label());
+	}
+
+	private void askDone(boolean yes) {
+		root.removeView(ask);
+		ask = null;
+		Log.i(this, "HĂRȚI", askFor.name + (yes ? ": acceptat" : ": nu acum"));
+		if (!yes) {
+			if (highlightAfter()) added(askFor);
+			return;
+		}
+		if (!NetJob.online(this)) toast(Tr.t("No internet: it downloads by itself when the app starts with internet.", "Fără internet: se descarcă singură când pornești aplicația cu internet."));
+		job = OffMaps.start(this, askFor);
+		listed(askFor);
+		steps();
+	}
+
+	/** The town was added just now (not opened again from the map for its maps). */
+	private boolean highlightAfter() {
+		return !list.isEmpty() && list.get(list.size() - 1).same(askFor);
+	}
+
+	/** The lines of the download on the card, drawn again while it runs. */
+	private void steps() {
+		if (job == null || !"map".equals(mode) || found == null || !found.same(job.c)) return;
+		String[] p = parts(job.c);
+		steps.removeAllViews();
+		steps.setPadding(0, px(8), 0, 0);
+		steps.setVisibility(View.VISIBLE);
+		step(Tr.t("The 5-day forecast", "Prognoza pe 5 zile"), foundData != null && foundData.forecast != null ? OffMaps.OK : foundData == null ? OffMaps.RUN : OffMaps.FAIL);
+		for (int i = 0; i < 3; i++) step(p[i], job.st[i]);
+		if (job.done()) {
+			steps.addView(text(job.ok() ? Tr.t("All kept. The map works without internet too.", "Totul e salvat. Harta merge și fără internet.")
+					: Tr.t("What did not come is taken up by itself at the next start with internet.", "Ce nu a venit se reia singur la următoarea pornire cu internet."), 14.5f, dim, false), lp(-1, -2, 6, 0));
+			listed(job.c);
+			return;
+		}
+		ui.postDelayed(new Runnable() {
+			public void run() {
+				steps();
+			}
+		}, 800);
+	}
+
+	private void step(String what, int st) {
+		LinearLayout l = new LinearLayout(this);
+		l.setGravity(Gravity.CENTER_VERTICAL);
+		l.setMinimumHeight(px(32));
+		View i;
+		if (st == OffMaps.RUN) {
+			android.widget.ProgressBar b = new android.widget.ProgressBar(this);
+			if (Build.VERSION.SDK_INT >= 21) b.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(accent));
+			i = b;
+		} else i = new IconView(st == OffMaps.OK ? "check" : st == OffMaps.FAIL ? "x" : "search", st == OffMaps.OK ? accent : dim);
+		if (st == OffMaps.WAIT) i.setVisibility(View.INVISIBLE);
+		l.addView(i, new LinearLayout.LayoutParams(px(20), px(20)));
+		TextView a = fit(what, 15, ink, false, 3);
+		a.setPadding(px(10), 0, px(8), 0);
+		l.addView(a, new LinearLayout.LayoutParams(0, -2, 1));
+		String s = st == OffMaps.OK ? Tr.t("kept", "salvat") : st == OffMaps.FAIL ? Tr.t("did not come", "nu a venit") : st == OffMaps.RUN ? Tr.t("downloading…", "se descarcă…") : Tr.t("waiting", "așteaptă");
+		l.addView(text(s, 13.5f, dim, false));
+		l.setContentDescription(what + ", " + s);
+		steps.addView(l, lp(-1, -2, 2, 2));
+	}
+
+	// --- v2.310: the map without internet -------------------------------------------------------------
+
+	/** The nearest locality's card: above the search in portrait, at the bottom left in landscape. */
+	private void placeNear() {
+		if (near == null || mapBottom == null) return;
+		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
+		boolean wide = dm.widthPixels > dm.heightPixels + px(40);
+		if (near.card.getParent() != null) ((android.view.ViewGroup) near.card.getParent()).removeView(near.card);
+		if (wide) {
+			FrameLayout.LayoutParams l = new FrameLayout.LayoutParams(px(310), -2, Gravity.BOTTOM | Gravity.LEFT);
+			l.setMargins(px(16), 0, 0, px(20));
+			root.addView(near.card, l);
+		} else {
+			LinearLayout b = (LinearLayout) mapBottom;
+			b.addView(near.card, Math.min(b.getChildCount(), 3), lp(-1, -2, 0, 10));
+		}
+	}
+
+	/** The pill at the top, the dial and the nearest locality's card, as the map is now. */
+	private void offline() {
+		if (near == null || map == null || offPill == null || !"map".equals(mode)) return;
+		boolean on = map.isDrawn(), low = regionFab.getVisibility() != View.VISIBLE;
+		if (on) {
+			OffMap u = map.under();
+			String b = u == null ? Tr.t("Only the localities", "Doar localitățile") : u.type == OffMap.TOWN ? Tr.t("Streets of %s", "Străzile din %s").replace("%s", u.name) : Tr.t("Drawn map: ", "Harta desenată: ") + u.name;
+			String a = Tr.t("No internet", "Fără internet");
+			if (!(a + "\n" + b).equals(offPill.getText().toString())) {
+				android.text.SpannableString t = new android.text.SpannableString(a + "\n" + b);
+				t.setSpan(new android.text.style.RelativeSizeSpan(0.88f), a.length(), t.length(), 0);
+				t.setSpan(new android.text.style.ForegroundColorSpan(dim), a.length(), t.length(), 0);
+				offPill.setText(t);
+			}
+		}
+		offPill.setVisibility(on && !low ? View.VISIBLE : View.GONE);
+		int was = near.card.getVisibility();
+		near.update(!low && results.getVisibility() != View.VISIBLE && card.getVisibility() != View.VISIBLE);
+		if (was != near.card.getVisibility()) mapBottom.setLayoutParams(bottomLp());
 	}
 
 	/** The counties (or states) as a list over the search; a tap searches only in that one. */
 	private void showCounties() {
 		results.removeAllViews();
+		listOpen = 2;
+		ring();
 		List<String> names = new ArrayList<String>();
 		names.add(null);
 		names.addAll((usHome() ? cities.usStates : cities.byCounty).keySet());
@@ -1417,6 +2088,7 @@ public final class PlacesActivity extends Activity {
 			it.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					countyF = n;
+					listOpen = 0;
 					chipText();
 					Log.i(PlacesActivity.this, "LOC", "căutare în: " + (n == null ? "toate" : n));
 					search(q.getText().toString(), false);
@@ -1434,6 +2106,8 @@ public final class PlacesActivity extends Activity {
 	}
 
 	private void showResults(final List<Cities.City> l, String note, int max) {
+		if (note != null) sayName(note);
+		offline();
 		results.removeAllViews();
 		if (l.isEmpty()) {
 			results.setVisibility(View.GONE);
@@ -1460,7 +2134,7 @@ public final class PlacesActivity extends Activity {
 				public void onClick(View v) {
 					hideKeys();
 					results.setVisibility(View.GONE);
-					showPlace(c);
+					whole(c);
 				}
 			});
 			if (k > 0) {
@@ -1482,7 +2156,7 @@ public final class PlacesActivity extends Activity {
 				Cities.City c = null;
 				try {
 					String lang = Tr.lang().equals("us") ? "en" : Tr.lang();
-					String u = "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&addressdetails=1&accept-language=" + lang + "&lat=" + la + "&lon=" + lo;
+					String u = "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&addressdetails=1&namedetails=1&accept-language=" + lang + "&lat=" + la + "&lon=" + lo;
 					org.json.JSONObject o = new org.json.JSONObject(get(u));
 					c = fromOsm(o);
 					if (c != null) c = new Cities.City(c.country, c.county, c.name, Math.round(la * 10000) / 10000.0, Math.round(lo * 10000) / 10000.0, c.match);
@@ -1506,9 +2180,12 @@ public final class PlacesActivity extends Activity {
 
 	/** The place's card over the map: name, region, its weather now, Details and Add. */
 	private void showPlace(final Cities.City c) {
+		job = null;
+		nameNote.setVisibility(View.GONE);
 		found = c;
 		foundData = null;
 		map.setMark(c.lat, c.lon);
+		if (c.abroad()) map.setMarkName(c.name);
 		map.center(c.lat, c.lon);
 		if (map.zoom() < 13) map.setZoom(13); // v2.151 (Viorel): closer to the pin
 		card.removeAllViews();
@@ -1527,22 +2204,27 @@ public final class PlacesActivity extends Activity {
 		more.setVisibility(View.GONE);
 		more.setPadding(0, px(8), 0, 0);
 		card.addView(more);
+		steps = new LinearLayout(this);
+		steps.setOrientation(LinearLayout.VERTICAL);
+		steps.setVisibility(View.GONE);
+		card.addView(steps);
 		LinearLayout two = new LinearLayout(this);
 		two.setPadding(0, px(14), 0, 0);
 		final TextView det = bigButton(Tr.t("Details", "Detalii"), false);
 		final TextView add = bigButton("+ " + Tr.t("Add", "Adaugă"), true);
 		final boolean already = has(c);
-		if (already) {
-			add.setText("✓ " + Tr.t("In the list", "În listă"));
-			add.setEnabled(false);
-			add.setAlpha(0.6f);
-		}
+		addBtn = add;
+		if (already) listed(c);
 		LinearLayout.LayoutParams l1 = new LinearLayout.LayoutParams(0, px(48), 1);
 		l1.setMargins(0, 0, px(10), 0);
 		two.addView(det, l1);
 		two.addView(add, new LinearLayout.LayoutParams(0, px(48), 1));
 		card.addView(two);
 		card.setVisibility(View.VISIBLE);
+		job = OffMaps.job(c);
+		if (job != null && !job.done()) steps();
+		else job = null;
+		offline();
 		det.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				more.setVisibility(more.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
@@ -1603,13 +2285,28 @@ public final class PlacesActivity extends Activity {
 
 	/** Add: the town goes at the end of the list, with a main screen of its own (its weather kept already). */
 	private void addFound() {
-		if (found == null || has(found)) return;
+		if (found == null) return;
 		Cities.City c = found;
+		hideKeys();
+		if (has(c)) {
+			askMaps(c);
+			return;
+		}
 		list.add(c);
 		if (foundData != null) Fetcher.savePlace(this, Fetcher.placeId(c), foundData);
 		save();
+		Kept.add(this, c);
 		Log.i(this, "LOC", "adăugată în listă: " + c.label() + " (ecranul " + list.size() + ")");
-		hideKeys();
+		// v2.310 (Viorel 24.12): a town of another country: its maps for the road, if the user agrees.
+		if (OffMaps.offered(this, c) && !OffMaps.has(this, c)) {
+			listed(c);
+			askMaps(c);
+			return;
+		}
+		added(c);
+	}
+
+	private void added(Cities.City c) {
 		mode = "list";
 		if (tools != null) tools.stop();
 		highlight = Tr.t("Added ", "Am adăugat ") + c.name + Tr.t(". Its screen is number ", ". Ecranul ei este al ") + list.size() + Tr.t(": swipe to it.", "-lea: glisează până la el.");
@@ -1657,6 +2354,16 @@ public final class PlacesActivity extends Activity {
 
 	private TextView text(String t, float sp, int color, boolean bold) {
 		TextView v = new TextView(this);
+		v.setText(t);
+		v.setTextColor(color);
+		v.setTypeface(Fonts.of(this, bold));
+		TextSize.size(v, sp, ts);
+		return v;
+	}
+
+	/** As text(), on at most ROWS rows: smaller when a word does not fit. */
+	private TextView fit(String t, float sp, int color, boolean bold, int rows) {
+		FitText v = new FitText(this, rows, 0.6f);
 		v.setText(t);
 		v.setTextColor(color);
 		v.setTypeface(Fonts.of(this, bold));
@@ -1715,7 +2422,8 @@ public final class PlacesActivity extends Activity {
 	}
 
 	private TextView bigButton(String t, boolean filled) {
-		TextView v = text(t, 17, filled ? priInk : ink, true);
+		TextView v = fit(t, 17, filled ? priInk : ink, true, 1); // v2.310: a long word gets smaller, it is not cut
+		v.setPadding(px(10), 0, px(10), 0);
 		v.setGravity(Gravity.CENTER);
 		v.setBackground(filled ? round(pri, px(26), 0) : round(0x00000000, px(26), edge));
 		v.setMinHeight(px(48));

@@ -1,14 +1,17 @@
-Versiunea curentă: v.2.303 · 24.12.2026
+Versiunea curentă: v.2.310 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
+»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
+»@map Harta fără internet|Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.303
-»» Pe scurt, ce aduce versiunea 2.280 – 2.303:
+»? Vezi toate detaliile|Detalii · v.2.310
+»» Pe scurt, ce aduce versiunea 2.280 – 2.310:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
-»»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile.
+»»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
+»»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
 »»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
 »»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
-»»@widget Widget-uri|O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă. Cât timp avertizările nu sunt disponibile, widgetul arată ora ultimelor avertizări bune. Localitatea urmează poziția telefonului (implicit) sau rămâne pe cea aleasă, pentru fiecare widget. Toate setările într-o singură fereastră, cu previzualizarea mereu la vedere.
+»»@widget Widget-uri|O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă. Cât timp avertizările nu sunt disponibile, widgetul arată ora ultimelor avertizări bune. Localitatea urmează poziția telefonului (implicit) sau rămâne pe cea aleasă, pentru fiecare widget. Toate setările într-o singură fereastră, cu previzualizarea mereu la vedere. În altă țară, cu internet, widgetul află online numele localității.
 »»@check Permisiuni|„Permite tot timpul”, ca widgeturile să urmeze poziția cu aplicația închisă.
 »»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără. Păstrează ultimele 14 zile; testează noul serviciu MeteoAlarm. Șterge erorile analizate elimină definitiv erorile deja analizate. Durata fiecărei părți a descărcării.
 »»@roll Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute. Mesajul „serverele nu răspund” dispare singur când avertizările revin.
@@ -21,11 +24,13 @@ Versiunea curentă: v.2.303 · 24.12.2026
 @help AJUTOR
 - O secțiune odată, cu căutare; rezultatul apare în mijlocul ecranului.
 @map HARTĂ METEO
+- Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate.
 - Hărțile Parcele, căutare și cutremur: punctul GPS, ⌖ și straturi ≡; ▶ pe harta Parcele.
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
 - Coloana de straturi, legenda și ▶ ca pe harta Parcele; ▶ redă orele din jurul momentului apăsat.
 @city LOCALITĂȚI
+- Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
 - Apăsare lungă: bifezi, muți cu semnul de mutare, Etichetă (Acasă, Fermă sau numele tău) și Șterge.
 @bell NOTIFICĂRI
 - Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.

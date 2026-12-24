@@ -2246,3 +2246,42 @@ Transparency	Skaidrumas
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Valdiklio nustatymuose: Sekti mano padėtį (numatyta) arba Likti pasirinktoje vietovėje. Sekdamas valdiklis kiekvieno atnaujinimo metu ima paskutinės telefono padėties vietovę, kaip ją pavadina kompasas; uždarius programą reikia Leidimai › Leisti visada.
 Settings in one window	Nustatymai viename lange
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Kiekvienas nustatymas atsidaro vietoje, o kita pasislenka žemyn; ▲ jį uždaro, arba jis užsidaro pats praėjus 7 sekundėms po pasirinkimo. Peržiūra lieka matoma.
+You are in 	Esi čia: 
+You are near 	Esi netoli: 
+The blue dot comes from the GPS	Mėlynas taškas ateina iš GPS
+The nearest locality	Artimiausia vietovė
+Straight line, not a route.	Tiesi linija, ne maršrutas.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Paieškos žemėlapyje EU / US keičia žemyną; po juo renkiesi šalį (IT) arba valstiją (TX). Žemėlapis pereina į sostinę. Rašyk pavadinimą programos arba vietine kalba; 5 sekundes matai, kaip jis ten rašomas.
+Map without internet	Žemėlapis be interneto
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Kai pridedi kitos šalies vietovę, programa klausia, ar gali atsisiųsti jos gatves, regiono žemėlapį ir šalies vietoves. Be interneto matai savo padėtį nupieštame žemėlapyje ir kryptį į artimiausią vietovę, tiesia linija. Jie ištrinami kartu su vietove.
+Towns that stay	Vietovės, kurios lieka
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Pirmoji vietovė visada yra ta, kurioje esi. Tavo pridėtos ir tos, kuriose iš viso praleidai 24 valandas, lieka sąraše; jas ištrini tik tu.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Vietovės ir žemės drebėjimai: paprastas šviesus žemėlapis (Esri) su dideliais pavadinimais; sklypai ir orų žemėlapis: OpenStreetMap. Dideli pavadinimai: Rumunija ir šalys, kurių vietovės yra telefone. Stumk vienu pirštu, didink dviem.
+Abroad, with internet, the widget finds the name of the town online.	Užsienyje, su internetu, valdiklis vietovės pavadinimą randa internete.
+Europe	Europa
+Choose the country	Pasirink šalį
+The local name: 	Vietinis pavadinimas: 
+Map of the region %s	Regiono žemėlapis: %s
+Map of the area around it	Apylinkių žemėlapis
+Localities of %s, down to the communes	Vietovės: %s, iki savivaldybės lygio
+Streets of %s	Gatvės: %s
+Download the map for %s?	Atsisiųsti žemėlapį: %s?
+You see where you are without internet too. It keeps on the phone:	Matai, kur esi, ir be interneto. Telefone išsaugoma:
+No internet: it downloads by itself when the app starts with internet.	Nėra interneto: atsisiųs savaime, kai programa bus paleista su internetu.
+The 5-day forecast	5 dienų prognozė
+All kept. The map works without internet too.	Viskas išsaugota. Žemėlapis veikia ir be interneto.
+What did not come is taken up by itself at the next start with internet.	Kas neatėjo, atsisiųs savaime kitą kartą paleidus su internetu.
+kept	išsaugota
+did not come	neatėjo
+downloading…	atsisiunčiama…
+waiting	laukia
+Only the localities	Tik vietovės
+Drawn map: 	Nupieštas žemėlapis: 
+No internet	Nėra interneto
+Province	Provincija
+Canton	Kantonas
+District	Rajonas
+Voivodeship	Vaivadija
+Community	Bendruomenė
+Municipality	Savivaldybė
+Region	Regionas

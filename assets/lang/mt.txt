@@ -2246,3 +2246,42 @@ Transparency	Trasparenza
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Fis-settings tal-widget: Segwi l-pożizzjoni tiegħi (default) jew Ibqa' fil-lokalità magħżula. Meta jsegwi, il-widget f'kull aġġornament jieħu l-lokalità tal-aħħar pożizzjoni tat-telefon, kif issejħilha l-boxxla; bl-app magħluqa jeħtieġ Permessi › Ippermetti l-ħin kollu.
 Settings in one window	Settings f'tieqa waħda
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Kull setting jinfetaħ f'postu u l-bqija jinżel 'l isfel; ▲ jagħlqu, jew jagħlaq waħdu 7 sekondi wara għażla. Id-dehra minn qabel tibqa' tidher.
+You are in 	Qiegħed hawn: 
+You are near 	Qiegħed qrib: 
+The blue dot comes from the GPS	It-tikka l-blu ġejja mill-GPS
+The nearest locality	L-eqreb lokalità
+Straight line, not a route.	Linja dritta, mhux rotta.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Fuq il-mappa tat-tiftix, EU / US ibiddel il-kontinent; taħtu tagħżel il-pajjiż (IT) jew l-istat (TX). Il-mappa tmur għall-belt kapitali. Ikteb l-isem bil-lingwa tal-app jew b'dik lokali; għal 5 sekondi tara kif jinkiteb hemmhekk.
+Map without internet	Mappa bla internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Meta żżid lokalità ta' pajjiż ieħor, l-app tistaqsi jekk tistax tniżżel it-toroq tagħha, il-mappa tar-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara l-pożizzjoni tiegħek fuq il-mappa mpinġija u d-direzzjoni lejn l-eqreb lokalità, f'linja dritta. Jitħassru flimkien mal-lokalità.
+Towns that stay	Lokalitajiet li jibqgħu
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	L-ewwel lokalità hija dejjem dik li tinsab fiha. Dawk li żidt u dawk fejn għaddejt 24 siegħa b'kollox jibqgħu fil-lista; int biss tħassarhom.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Lokalitajiet u terremoti: mappa sempliċi u ċara (Esri) bl-ismijiet miktuba kbar; għelieqi u mappa tat-temp: OpenStreetMap. L-ismijiet il-kbar: ir-Rumanija u l-pajjiżi li l-lokalitajiet tagħhom qegħdin fit-telefon. Ċaqlaqha b'saba' wieħed, kabbar bi tnejn.
+Abroad, with internet, the widget finds the name of the town online.	Barra mill-pajjiż, bl-internet, il-widget isib l-isem tal-lokalità online.
+Europe	Ewropa
+Choose the country	Agħżel il-pajjiż
+The local name: 	L-isem lokali: 
+Map of the region %s	Mappa tar-reġjun %s
+Map of the area around it	Mappa tal-madwar
+Localities of %s, down to the communes	Lokalitajiet: %s, sal-livell tal-komun
+Streets of %s	Toroq: %s
+Download the map for %s?	Tniżżel il-mappa: %s?
+You see where you are without internet too. It keeps on the phone:	Tara fejn qiegħed anke bla internet. Fit-telefon jinżammu:
+No internet: it downloads by itself when the app starts with internet.	Bla internet: titniżżel waħedha meta l-app tinfetaħ bl-internet.
+The 5-day forecast	It-tbassir ta' 5 ijiem
+All kept. The map works without internet too.	Kollox miżmum. Il-mappa taħdem ukoll bla internet.
+What did not come is taken up by itself at the next start with internet.	Dak li ma wasalx jitniżżel waħdu meta l-app terġa' tinfetaħ bl-internet.
+kept	miżmum
+did not come	ma wasalx
+downloading…	qed jitniżżel…
+waiting	qed jistenna
+Only the localities	Il-lokalitajiet biss
+Drawn map: 	Mappa mpinġija: 
+No internet	Bla internet
+Province	Provinċja
+Canton	Kanton
+District	Distrett
+Voivodeship	Vojvodat
+Community	Komunità
+Municipality	Muniċipalità
+Region	Reġjun

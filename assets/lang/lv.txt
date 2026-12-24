@@ -2246,3 +2246,42 @@ Transparency	Caurspīdīgums
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Logrīka iestatījumos: Sekot manai pozīcijai (noklusējums) vai Palikt izvēlētajā vietā. Sekojot logrīks katrā atsvaidzināšanā ņem tālruņa pēdējās pozīcijas vietu, kā to nosauc kompass; ar aizvērtu lietotni vajag Atļaujas › Atļaut vienmēr.
 Settings in one window	Iestatījumi vienā logā
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Katrs iestatījums atveras savā vietā, pārējais pārvietojas uz leju; ▲ to aizver, vai tas aizveras pats 7 sekundes pēc izvēles. Priekšskatījums paliek redzams.
+You are in 	Tu esi šeit: 
+You are near 	Tu esi netālu: 
+The blue dot comes from the GPS	Zilais punkts nāk no GPS
+The nearest locality	Tuvākā vieta
+Straight line, not a route.	Taisna līnija, nevis maršruts.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Meklēšanas kartē EU / US maina kontinentu; zem tā izvēlies valsti (IT) vai štatu (TX). Karte pāriet uz galvaspilsētu. Raksti nosaukumu lietotnes valodā vai vietējā; 5 sekundes redzi, kā to raksta tur.
+Map without internet	Karte bez interneta
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Kad pievieno vietu citā valstī, lietotne jautā, vai drīkst lejupielādēt tās ielas, reģiona karti un valsts apdzīvotās vietas. Bez interneta redzi savu pozīciju uzzīmētajā kartē un virzienu uz tuvāko vietu, taisnā līnijā. Tās tiek dzēstas kopā ar vietu.
+Towns that stay	Vietas, kas paliek
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Pirmā vieta vienmēr ir tā, kurā esi. Tevis pievienotās un tās, kurās kopā pavadītas 24 stundas, paliek sarakstā; tās dzēs tikai tu.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Vietas un zemestrīces: vienkārša gaiša karte (Esri) ar lieliem nosaukumiem; lauki un laika karte: OpenStreetMap. Lielie nosaukumi: Rumānija un valstis, kuru vietas ir tālrunī. Pārvieto ar vienu pirkstu, tuvini ar diviem.
+Abroad, with internet, the widget finds the name of the town online.	Ārzemēs, ar internetu, logrīks atrod vietas nosaukumu tiešsaistē.
+Europe	Eiropa
+Choose the country	Izvēlies valsti
+The local name: 	Vietējais nosaukums: 
+Map of the region %s	Reģiona karte: %s
+Map of the area around it	Apkārtnes karte
+Localities of %s, down to the communes	Vietas: %s, līdz pagastam
+Streets of %s	Ielas: %s
+Download the map for %s?	Lejupielādēt karti: %s?
+You see where you are without internet too. It keeps on the phone:	Redzi, kur esi, arī bez interneta. Tālrunī tiek saglabāts:
+No internet: it downloads by itself when the app starts with internet.	Nav interneta: lejupielādēsies pati, kad lietotne tiks atvērta ar internetu.
+The 5-day forecast	5 dienu prognoze
+All kept. The map works without internet too.	Viss saglabāts. Karte darbojas arī bez interneta.
+What did not come is taken up by itself at the next start with internet.	Kas nepienāca, lejupielādēsies pats nākamajā atvēršanas reizē ar internetu.
+kept	saglabāts
+did not come	nepienāca
+downloading…	lejupielādē…
+waiting	gaida
+Only the localities	Tikai vietas
+Drawn map: 	Uzzīmētā karte: 
+No internet	Nav interneta
+Province	Province
+Canton	Kantons
+District	Rajons
+Voivodeship	Vojevodiste
+Community	Kopiena
+Municipality	Pašvaldība
+Region	Reģions

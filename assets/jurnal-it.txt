@@ -1,14 +1,17 @@
-Versione attuale: v.2.303 · 24.12.2026
+Versione attuale: v.2.310 · 24.12.2026
 » In breve, cosa porta questa versione:
+»@city Località|Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini.
+»@map Mappa senza internet|Aggiungi una località all'estero e l'app scarica le sue strade, la regione e le località del paese. Senza internet vedi dove sei e la direzione verso la località più vicina.
 =- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.303
-»» In breve, cosa portano le versioni 2.280 – 2.303:
+»? Vedi tutti i dettagli|Dettagli · v.2.310
+»» In breve, cosa portano le versioni 2.280 – 2.310:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto. In orizzontale le parcelle sono su due colonne.
-»»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe.
+»»@city Località|Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini.
+»»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe. Aggiungi una località all'estero e l'app scarica le sue strade, la regione e le località del paese. Senza internet vedi dove sei e la direzione verso la località più vicina.
 »»@gear Impostazioni|Un menu più semplice.
 »»@update Aggiornamenti|Download nel browser; il suo Apri avvia l’installazione. Le previsioni compaiono subito; avvisi e terremoti arrivano dopo. Gli avvisi vengono richiesti al massimo ogni 15 minuti. Di notte, un aggiornamento all’ora; anche allo sblocco del telefono, se il meteo ha più di 15 minuti.
 »»@layers Schermata principale|I tasti del telefono non la coprono più.
-»»@widget Widget|Un colore e Chiaro o Scuro per tutti i widget con «Tema widget», modificabili da uno qualsiasi; il tema dell'app non li cambia. Finché le allerte non sono disponibili, il widget mostra l'ora delle ultime buone. La località segue la posizione del telefono (predefinito) o resta su quella scelta, per ogni widget. Tutte le impostazioni in una sola finestra, con l'anteprima sempre in vista.
+»»@widget Widget|Un colore e Chiaro o Scuro per tutti i widget con «Tema widget», modificabili da uno qualsiasi; il tema dell'app non li cambia. Finché le allerte non sono disponibili, il widget mostra l'ora delle ultime buone. La località segue la posizione del telefono (predefinito) o resta su quella scelta, per ogni widget. Tutte le impostazioni in una sola finestra, con l'anteprima sempre in vista. All'estero, con internet, il widget trova online il nome della località.
 »»@check Autorizzazioni|«Consenti sempre», perché i widget seguano la tua posizione con l'app chiusa.
 »»@log Registro|Dopo un aggiornamento, gli errori già esaminati non vengono più contati. Conserva gli ultimi 14 giorni; prova il nuovo servizio MeteoAlarm. «Elimina errori analizzati» rimuove per sempre gli errori già esaminati. La durata di ogni parte di un download.
 »»@roll Avvisi|Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti. Il messaggio «i server non rispondono» sparisce da solo quando tornano le allerte.
@@ -21,11 +24,13 @@ Versione attuale: v.2.303 · 24.12.2026
 @help AIUTO
 - Una sezione alla volta, con ricerca; il risultato appare al centro dello schermo.
 @map MAPPA METEO
+- Aggiungi una località all'estero e l'app scarica le sue strade, la regione e le località del paese. Senza internet vedi dove sei e la direzione verso la località più vicina.
 - Mappe Appezzamenti, ricerca e terremoto: il punto GPS, ⌖ e livelli ≡; ▶ sulla mappa Appezzamenti.
 - Il punto blu è il tuo telefono; il pulsante ⌖ centra la mappa su di te.
 - Neve al posto di Pioggia quando nevica; la barra dei colori segna l'intervallo sulla mappa.
 - Colonna dei livelli, legenda e ▶ come sulla mappa Appezzamenti; ▶ riproduce le ore attorno al momento in cui lo premi.
 @city LOCALITÀ
+- Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini.
 - Pressione lunga: spunta, sposta con il segno di spostamento, Etichetta (Casa, Fattoria o un nome tuo) ed Elimina.
 @bell NOTIFICHE
 - Riepilogo del mattino (6–10): max/min, le ore migliori all'aperto, biometeo.

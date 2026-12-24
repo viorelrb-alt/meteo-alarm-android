@@ -11,6 +11,8 @@ import java.util.List;
 public final class Villages {
 	private final String[] county, name;
 	private final float[] lat, lon;
+	/** v2.310: 0 a city, 1 a town, 2 a village (also when the list does not say), 3 smaller. */
+	private final byte[] rank;
 	public final int size;
 	/** v4.40: the country of the list ("ro", "us", "de"...) and the box its places lie in. */
 	public final String country;
@@ -26,19 +28,21 @@ public final class Villages {
 		for (String line : text.split("\n")) {
 			if (line.length() == 0 || line.charAt(0) == '#') continue;
 			String[] p = line.trim().split("\\|");
-			if (p.length == 4) rows.add(p);
+			if (p.length == 4 || p.length == 5) rows.add(p);
 		}
 		int n = 0;
 		county = new String[rows.size()];
 		name = new String[rows.size()];
 		lat = new float[rows.size()];
 		lon = new float[rows.size()];
+		rank = new byte[rows.size()];
 		for (String[] p : rows) {
 			try {
 				lat[n] = Float.parseFloat(p[2]);
 				lon[n] = Float.parseFloat(p[3]);
 				county[n] = p[0].intern();
 				name[n] = p[1];
+				rank[n] = p.length == 5 ? Byte.parseByte(p[4]) : 2;
 				minLa = Math.min(minLa, lat[n]);
 				maxLa = Math.max(maxLa, lat[n]);
 				minLo = Math.min(minLo, lon[n]);
@@ -54,6 +58,10 @@ public final class Villages {
 	/** v2.161: locality I's name and place (for the names drawn over the maps). */
 	public String name(int i) {
 		return name[i];
+	}
+
+	public int rank(int i) {
+		return rank[i];
 	}
 
 	public String county(int i) {

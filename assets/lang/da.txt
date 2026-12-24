@@ -2246,3 +2246,42 @@ Transparency	Gennemsigtighed
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	I widgettens indstillinger: Følg min position (standard) eller Bliv på den valgte by. Når den følger, tager widgetten ved hver opdatering byen for telefonens sidste position, som kompasset kalder den; med appen lukket kræver det Tilladelser › Tillad altid.
 Settings in one window	Indstillinger i ét vindue
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Hver indstilling åbner på stedet, og resten rykker ned; ▲ lukker den, eller den lukker selv 7 sekunder efter et valg. Forhåndsvisningen forbliver synlig.
+You are in 	Du er i 
+You are near 	Du er nær 
+The blue dot comes from the GPS	Den blå prik kommer fra GPS
+The nearest locality	Den nærmeste by
+Straight line, not a route.	Lige linje, ikke en rute.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	På søgekortet skifter EU / US kontinent; under den vælger du landet (IT) eller staten (TX). Kortet går til hovedstaden. Skriv navnet på appens sprog eller på det lokale; i 5 sekunder ser du, hvordan det skrives dér.
+Map without internet	Kort uden internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Når du tilføjer en by i et andet land, spørger appen, om den må hente byens gader, kortet over regionen og landets byer. Uden internet ser du din position på det tegnede kort og retningen til den nærmeste by, i lige linje. De slettes sammen med byen.
+Towns that stay	Byer, der bliver
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Den første by er altid den, du er i. De byer, du har tilføjet, og dem, hvor du i alt har været 24 timer, bliver på listen; kun du sletter dem.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Byer og jordskælv: et enkelt lyst kort (Esri) med navnene skrevet stort; marker og vejrkort: OpenStreetMap. De store navne: Rumænien og de lande, hvis byer ligger på telefonen. Flyt med én finger, zoom med to.
+Abroad, with internet, the widget finds the name of the town online.	I udlandet finder widgetten byens navn online, når der er internet.
+Europe	Europa
+Choose the country	Vælg landet
+The local name: 	Det lokale navn: 
+Map of the region %s	Kort over regionen %s
+Map of the area around it	Kort over området omkring
+Localities of %s, down to the communes	Byer: %s, ned til kommunerne
+Streets of %s	Gader i %s
+Download the map for %s?	Hent kortet for %s?
+You see where you are without internet too. It keeps on the phone:	Du ser også uden internet, hvor du er. På telefonen gemmes:
+No internet: it downloads by itself when the app starts with internet.	Ingen internet: det hentes af sig selv, når appen åbnes med internet.
+The 5-day forecast	5-døgnsprognosen
+All kept. The map works without internet too.	Alt er gemt. Kortet virker også uden internet.
+What did not come is taken up by itself at the next start with internet.	Det, der ikke kom, hentes af sig selv, næste gang appen åbnes med internet.
+kept	gemt
+did not come	kom ikke
+downloading…	henter…
+waiting	venter
+Only the localities	Kun byerne
+Drawn map: 	Tegnet kort: 
+No internet	Ingen internet
+Province	Provins
+Canton	Kanton
+District	Distrikt
+Voivodeship	Voivodskab
+Community	Fællesskab
+Municipality	Kommune
+Region	Region

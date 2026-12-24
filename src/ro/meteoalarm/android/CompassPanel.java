@@ -33,6 +33,15 @@ final class CompassPanel extends View {
 	static final class Town {
 		final String name;
 		final double bearing, km;
+		/** v2.310: where it is (for the map drawn without internet). */
+		double lat = Double.NaN, lon = Double.NaN;
+
+		/** Town C seen from LA, LO. */
+		Town(Cities.City c, double la, double lo) {
+			this(c.name, CompassPanel.bearing(la, lo, c.lat, c.lon), CompassPanel.km(la, lo, c.lat, c.lon));
+			lat = c.lat;
+			lon = c.lon;
+		}
 
 		Town(String name, double bearing, double km) {
 			this.name = name;
@@ -214,7 +223,7 @@ final class CompassPanel extends View {
 		return (Math.toDegrees(Math.atan2(y, x)) + 360) % 360;
 	}
 
-	private static String dir8(double deg) {
+	static String dir8(double deg) {
 		return Tr.dirs8()[(int) Math.round(((deg % 360) + 360) % 360 / 45.0) % 8];
 	}
 
@@ -223,7 +232,7 @@ final class CompassPanel extends View {
 		return (km < 10 ? String.format(java.util.Locale.US, "%.1f", km) : Long.toString(Math.round(km))).replace('.', Tr.dot()) + " km";
 	}
 
-	private static String coord(double v, boolean latitude) {
+	static String coord(double v, boolean latitude) {
 		String h = latitude ? (v >= 0 ? "N" : "S") : (v >= 0 ? "E" : "W");
 		if (!latitude && Tr.ro() && v < 0) h = "V";
 		return String.format(java.util.Locale.US, "%.4f° %s", Math.abs(v), h).replace('.', Tr.dot());

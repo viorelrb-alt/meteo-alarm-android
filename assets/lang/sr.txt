@@ -2180,3 +2180,42 @@ Transparency	Провидност
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	У подешавањима виџета: Прати мој положај (подразумевано) или Остани на изабраном месту. Када прати, виџет при сваком освежавању узима место последњег положаја телефона, како га назива компас; када је апликација затворена треба Дозволе › Дозволи све време.
 Settings in one window	Подешавања у једном прозору
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Свако подешавање се отвара на месту, а остало се помера доле; ▲ га затвара, или се затвара само 7 секунди после избора. Преглед остаје видљив.
+You are in 	Овде си: 
+You are near 	Близу си: 
+The blue dot comes from the GPS	Плава тачка долази са GPS-а
+The nearest locality	Најближе место
+Straight line, not a route.	Права линија, не рута.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	На мапи претраге EU / US мења континент; испод њега бираш земљу (IT) или савезну државу (TX). Мапа иде на главни град. Напиши име на језику апликације или на месном; 5 секунди видиш како се тамо пише.
+Map without internet	Мапа без интернета
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Кад додаш место из друге земље, апликација пита да ли сме да преузме његове улице, мапу региона и места те земље. Без интернета видиш свој положај на нацртаној мапи и смер ка најближем месту, правом линијом. Бришу се заједно са местом.
+Towns that stay	Места која остају
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Прво место је увек оно у коме си. Места која додаш и она у којима проведеш укупно 24 сата остају на списку; само их ти бришеш.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Места и земљотреси: једноставна светла мапа (Esri) са великим именима; парцеле и временска мапа: OpenStreetMap. Велика имена: Румунија и земље чија су места у телефону. Помери једним прстом, увећај са два.
+Abroad, with internet, the widget finds the name of the town online.	У иностранству виџет уз интернет налази име места на мрежи.
+Europe	Европа
+Choose the country	Изабери земљу
+The local name: 	Месно име: 
+Map of the region %s	Мапа региона %s
+Map of the area around it	Мапа околине
+Localities of %s, down to the communes	Места: %s, до нивоа општине
+Streets of %s	Улице: %s
+Download the map for %s?	Преузети мапу: %s?
+You see where you are without internet too. It keeps on the phone:	Видиш где си и без интернета. У телефону се чува:
+No internet: it downloads by itself when the app starts with internet.	Нема интернета: преузеће се само кад се апликација покрене са интернетом.
+The 5-day forecast	Прогноза за 5 дана
+All kept. The map works without internet too.	Све је сачувано. Мапа ради и без интернета.
+What did not come is taken up by itself at the next start with internet.	Што није стигло, преузеће се само при следећем покретању са интернетом.
+kept	сачувано
+did not come	није стигло
+downloading…	преузима се…
+waiting	чека
+Only the localities	Само места
+Drawn map: 	Нацртана мапа: 
+No internet	Нема интернета
+Province	Провинција
+Canton	Кантон
+District	Округ
+Voivodeship	Војводство
+Community	Заједница
+Municipality	Општина
+Region	Регион

@@ -2246,3 +2246,42 @@ Transparency	Priehľadnosť
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	V nastaveniach widgetu: Sledovať moju polohu (predvolené) alebo Zostať na zvolenom mieste. Pri sledovaní widget pri každom obnovení vezme miesto poslednej polohy telefónu, ako ho pomenuje kompas; pri zatvorenej aplikácii potrebuje Povolenia › Povoliť vždy.
 Settings in one window	Nastavenia v jednom okne
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Každé nastavenie sa otvorí na mieste a zvyšok sa posunie nadol; ▲ ho zatvorí, alebo sa zatvorí samo 7 sekúnd po voľbe. Náhľad zostáva na očiach.
+You are in 	Si tu: 
+You are near 	Si blízko: 
+The blue dot comes from the GPS	Modrá bodka pochádza z GPS
+The nearest locality	Najbližšia obec
+Straight line, not a route.	Priama čiara, nie trasa.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Na mape hľadania prepína EU / US kontinent; pod ním vyberieš krajinu (IT) alebo štát (TX). Mapa prejde na hlavné mesto. Napíš názov v jazyku aplikácie alebo v miestnom; 5 sekúnd vidíš, ako sa tam píše.
+Map without internet	Mapa bez internetu
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Keď pridáš obec z inej krajiny, aplikácia sa opýta, či smie stiahnuť jej ulice, mapu regiónu a obce krajiny. Bez internetu vidíš svoju polohu na nakreslenej mape a smer k najbližšej obci, vzdušnou čiarou. Vymažú sa spolu s obcou.
+Towns that stay	Obce, ktoré zostávajú
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	Prvá obec je vždy tá, v ktorej si. Obce, ktoré si pridal(a), a tie, kde si bol(a) spolu 24 hodín, zostávajú v zozname; mažeš ich len ty.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Obce a zemetrasenia: jednoduchá svetlá mapa (Esri) s veľkými názvami; parcely a mapa počasia: OpenStreetMap. Veľké názvy: Rumunsko a krajiny, ktorých obce sú v telefóne. Posúvaj jedným prstom, približuj dvoma.
+Abroad, with internet, the widget finds the name of the town online.	V zahraničí widget s internetom nájde názov obce online.
+Europe	Európa
+Choose the country	Vyber krajinu
+The local name: 	Miestny názov: 
+Map of the region %s	Mapa regiónu %s
+Map of the area around it	Mapa okolia
+Localities of %s, down to the communes	Obce: %s, až po obecnú úroveň
+Streets of %s	Ulice: %s
+Download the map for %s?	Stiahnuť mapu: %s?
+You see where you are without internet too. It keeps on the phone:	Vidíš, kde si, aj bez internetu. V telefóne sa uloží:
+No internet: it downloads by itself when the app starts with internet.	Bez internetu: stiahne sa samo, keď sa aplikácia spustí s internetom.
+The 5-day forecast	Predpoveď na 5 dní
+All kept. The map works without internet too.	Všetko uložené. Mapa funguje aj bez internetu.
+What did not come is taken up by itself at the next start with internet.	Čo neprišlo, stiahne sa samo pri ďalšom spustení s internetom.
+kept	uložené
+did not come	neprišlo
+downloading…	sťahuje sa…
+waiting	čaká
+Only the localities	Len obce
+Drawn map: 	Nakreslená mapa: 
+No internet	Bez internetu
+Province	Provincia
+Canton	Kantón
+District	Okres
+Voivodeship	Vojvodstvo
+Community	Spoločenstvo
+Municipality	Obec
+Region	Región

@@ -40,6 +40,12 @@ final class MapTools {
 	private final String key, tag;
 	private final Handler ui = new Handler(Looper.getMainLooper());
 	private Location me;
+	/** v2.310: runs at each new position; the last one is me(). */
+	Runnable onMe;
+
+	Location me() {
+		return me;
+	}
 	/** Runs after the view (Map / Satellite) changed, e.g. for the night colours. */
 	Runnable onStyle;
 
@@ -113,6 +119,7 @@ final class MapTools {
 		m.setMe(l.getLatitude(), l.getLongitude(), l.hasAccuracy() ? l.getAccuracy() : 0, l.getTime());
 		if (first) Log.i(c, tag, "hartă: punctul GPS (" + l.getProvider() + (l.hasAccuracy() ? ", precizie " + Math.round(l.getAccuracy()) + " m" : "") + ")");
 		if (first && wantCentre) centreOnMe();
+		if (onMe != null) onMe.run();
 	}
 
 	private boolean wantCentre;

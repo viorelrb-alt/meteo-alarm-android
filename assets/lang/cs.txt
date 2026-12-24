@@ -2246,3 +2246,42 @@ Transparency	Průhlednost
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	V nastavení widgetu: Sledovat mou polohu (výchozí) nebo Zůstat na zvoleném místě. Při sledování widget při každém obnovení vezme místo poslední polohy telefonu, jak ho pojmenuje kompas; při zavřené aplikaci potřebuje Oprávnění › Povolit vždy.
 Settings in one window	Nastavení v jednom okně
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Každé nastavení se otevře na místě a zbytek se posune dolů; ▲ ho zavře, nebo se zavře samo 7 sekund po volbě. Náhled zůstává na očích.
+You are in 	Jsi zde: 
+You are near 	Jsi blízko: 
+The blue dot comes from the GPS	Modrá tečka pochází z GPS
+The nearest locality	Nejbližší obec
+Straight line, not a route.	Přímá linie, ne trasa.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Na mapě hledání přepíná EU / US kontinent; pod ním vybereš zemi (IT) nebo stát (TX). Mapa přejde na hlavní město. Napiš název v jazyce aplikace nebo v místním; 5 sekund vidíš, jak se tam píše.
+Map without internet	Mapa bez internetu
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Když přidáš obec z jiné země, aplikace se zeptá, zda smí stáhnout její ulice, mapu regionu a obce země. Bez internetu vidíš svou polohu na nakreslené mapě a směr k nejbližší obci, vzdušnou čarou. Smažou se spolu s obcí.
+Towns that stay	Obce, které zůstávají
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	První obec je vždy ta, ve které jsi. Obce, které jsi přidal(a), a ty, kde jsi byl(a) celkem 24 hodin, zůstávají v seznamu; mažeš je jen ty.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Obce a zemětřesení: jednoduchá světlá mapa (Esri) s velkými názvy; parcely a mapa počasí: OpenStreetMap. Velké názvy: Rumunsko a země, jejichž obce jsou v telefonu. Posouvej jedním prstem, přibližuj dvěma.
+Abroad, with internet, the widget finds the name of the town online.	V zahraničí widget s internetem najde název obce online.
+Europe	Evropa
+Choose the country	Vyber zemi
+The local name: 	Místní název: 
+Map of the region %s	Mapa regionu %s
+Map of the area around it	Mapa okolí
+Localities of %s, down to the communes	Obce: %s, až po obecní úroveň
+Streets of %s	Ulice: %s
+Download the map for %s?	Stáhnout mapu: %s?
+You see where you are without internet too. It keeps on the phone:	Vidíš, kde jsi, i bez internetu. V telefonu se uloží:
+No internet: it downloads by itself when the app starts with internet.	Bez internetu: stáhne se samo, až se aplikace spustí s internetem.
+The 5-day forecast	Předpověď na 5 dní
+All kept. The map works without internet too.	Vše uloženo. Mapa funguje i bez internetu.
+What did not come is taken up by itself at the next start with internet.	Co nepřišlo, stáhne se samo při příštím spuštění s internetem.
+kept	uloženo
+did not come	nepřišlo
+downloading…	stahuje se…
+waiting	čeká
+Only the localities	Jen obce
+Drawn map: 	Nakreslená mapa: 
+No internet	Bez internetu
+Province	Provincie
+Canton	Kanton
+District	Okres
+Voivodeship	Vojvodství
+Community	Společenství
+Municipality	Obec
+Region	Region

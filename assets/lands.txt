@@ -1,0 +1,101 @@
+# v2.310: Europe for the town search. cc|lat|lon|capital (English)|capital (Romanian)|time zone (its city name in the other languages)|language|kind of division
+# Capitals and divisions: Natural Earth (public domain).
+ad|42.5000|1.5165|Andorra la Vella|Andorra la Vella||ca|
+al|41.3275|19.8189|Tirana|Tirana|Europe/Tirane|sq|county
+at|48.2020|16.3647|Vienna|Viena|Europe/Vienna|de|state
+ba|43.8500|18.3830|Sarajevo|Sarajevo|Europe/Sarajevo||canton
+be|50.8353|4.3314|Brussels|Bruxelles|Europe/Brussels||province
+bg|42.6853|23.3147|Sofia|Sofia|Europe/Sofia|bg|province
+by|53.9019|27.5647|Minsk|Minsk|Europe/Minsk|be|region
+ch|46.9167|7.4670|Bern|Berna|||canton
+cy|35.1667|33.3666|Nicosia|Nicosia|Asia/Nicosia|el|district
+cz|50.0853|14.4640|Prague|Praga|Europe/Prague|cs|region
+de|52.5238|13.3996|Berlin|Berlin|Europe/Berlin|de|state
+dk|55.6805|12.5615|Copenhagen|Copenhaga|Europe/Copenhagen|da|region
+ee|59.4339|24.7280|Tallinn|Tallinn|Europe/Tallinn|et|county
+es|40.4020|-3.6853|Madrid|Madrid|Europe/Madrid|es|community
+fi|60.1775|24.9322|Helsinki|Helsinki|Europe/Helsinki|fi|region
+fr|48.8686|2.3314|Paris|Paris|Europe/Paris|fr|region
+gb|51.5019|-0.1187|London|Londra|Europe/London|en|region
+gr|37.9853|23.7314|Athens|Atena|Europe/Athens|el|region
+hr|45.8000|16.0000|Zagreb|Zagreb|Europe/Zagreb|hr|county
+hu|47.5020|19.0814|Budapest|Budapesta|Europe/Budapest|hu|county
+ie|53.3350|-6.2509|Dublin|Dublin|Europe/Dublin|en|county
+is|64.1500|-21.9500|Reykjavik|Reykjavik|Atlantic/Reykjavik|is|region
+it|41.8979|12.4813|Rome|Roma|Europe/Rome|it|region
+li|47.1337|9.5167|Vaduz|Vaduz|Europe/Vaduz|de|
+lt|54.6834|25.3166|Vilnius|Vilnius|Europe/Vilnius|lt|county
+lu|49.6117|6.1300|Luxembourg|Luxemburg|Europe/Luxembourg||district
+lv|56.9500|24.1000|Riga|Riga|Europe/Riga|lv|region
+mc|43.7396|7.4069|Monaco|Monaco|Europe/Monaco|fr|
+md|47.0050|28.8577|Chisinau|Chișinău|Europe/Chisinau|ro|district
+me|42.4660|19.2663|Podgorica|Podgorica|Europe/Podgorica||municipality
+mk|42.0000|21.4335|Skopje|Skopje|Europe/Skopje|mk|region
+mt|35.8997|14.5147|Valletta|Valletta||mt|
+nl|52.3519|4.9147|Amsterdam|Amsterdam|Europe/Amsterdam|nl|province
+no|59.9186|10.7480|Oslo|Oslo|Europe/Oslo|no|county
+pl|52.2519|20.9981|Warsaw|Varșovia|Europe/Warsaw|pl|voivodeship
+pt|38.7247|-9.1468|Lisbon|Lisabona|Europe/Lisbon|pt|district
+ro|44.4353|26.0980|Bucharest|București|Europe/Bucharest|ro|judet
+rs|44.8206|20.4660|Belgrade|Belgrad|Europe/Belgrade|sr|district
+ru|55.7541|37.6136|Moscow|Moscova|Europe/Moscow|ru|region
+se|59.3527|18.0954|Stockholm|Stockholm|Europe/Stockholm|sv|county
+si|46.0553|14.5150|Ljubljana|Ljubljana|Europe/Ljubljana|sl|region
+sk|48.1500|17.1170|Bratislava|Bratislava|Europe/Bratislava|sk|region
+sm|43.9361|12.4418|San Marino|San Marino|Europe/San_Marino|it|
+tr|39.9292|32.8624|Ankara|Ankara||tr|province
+ua|50.4353|30.5147|Kyiv|Kiev|Europe/Kiev|uk|region
+va|41.9033|12.4534|Vatican City|Vatican|Europe/Vatican|it|
+xk|42.6667|21.1660|Pristina|Priștina||sq|district
+# The US states: us-ST|lat|lon|capital
+us-AL|32.3616|-86.2792|Montgomery
+us-AK|58.3141|-134.4200|Juneau
+us-AZ|33.5419|-112.0719|Phoenix
+us-AR|34.7361|-92.3311|Little Rock
+us-CA|38.5770|-121.4720|Sacramento
+us-CO|39.7411|-104.9860|Denver
+us-CT|41.7720|-72.6819|Hartford
+us-DE|39.1581|-75.5247|Dover
+us-DC|38.9015|-77.0114|Washington
+us-FL|30.4500|-84.2800|Tallahassee
+us-GA|33.8320|-84.4019|Atlanta
+us-HI|21.3088|-157.8599|Honolulu
+us-ID|43.6086|-116.2275|Boise
+us-IL|39.8200|-89.6500|Springfield
+us-IN|39.7519|-86.1720|Indianapolis
+us-IA|41.5800|-93.6200|Des Moines
+us-KS|39.0500|-95.6700|Topeka
+us-KY|38.2008|-84.8734|Frankfort
+us-LA|30.4579|-91.1402|Baton Rouge
+us-ME|44.3106|-69.7800|Augusta
+us-MD|38.9783|-76.4925|Annapolis
+us-MA|42.3319|-71.0720|Boston
+us-MI|42.7335|-84.5467|Lansing
+us-MN|44.9440|-93.0850|St.  Paul
+us-MS|32.2988|-90.1850|Jackson
+us-MO|38.5766|-92.1733|Jefferson City
+us-MT|46.5927|-112.0353|Helena
+us-NE|40.8200|-96.6800|Lincoln
+us-NV|39.1638|-119.7664|Carson City
+us-NH|43.2081|-71.5380|Concord
+us-NJ|40.2170|-74.7434|Trenton
+us-NM|35.6869|-105.9372|Santa Fe
+us-NY|42.6700|-73.8199|Albany
+us-NC|35.8188|-78.6447|Raleigh
+us-ND|46.8083|-100.7833|Bismarck
+us-OH|39.9819|-82.9920|Columbus
+us-OK|35.4720|-97.5206|Oklahoma City
+us-OR|44.9281|-123.0239|Salem
+us-PA|40.2736|-76.8847|Harrisburg
+us-RI|41.8230|-71.4169|Providence
+us-SC|34.0400|-80.9000|Columbia
+us-SD|44.3683|-100.3506|Pierre
+us-TN|36.1719|-86.7819|Nashville
+us-TX|30.2689|-97.7447|Austin
+us-UT|40.7770|-111.9320|Salt Lake City
+us-VT|44.2600|-72.5758|Montpelier
+us-VA|37.5520|-77.4519|Richmond
+us-WA|47.0380|-122.8994|Olympia
+us-WV|38.3497|-81.6327|Charleston
+us-WI|43.0730|-89.4011|Madison
+us-WY|41.1400|-104.8197|Cheyenne

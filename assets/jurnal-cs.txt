@@ -1,14 +1,17 @@
-Současná verze: v.2.303 · 24.12.2026
+Současná verze: v.2.310 · 24.12.2026
 » Stručně, co přináší tato verze:
+»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
+»@map Mapa bez internetu|Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.303
-»» Stručně, co přinášejí verze 2.280 – 2.303:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.310
+»» Stručně, co přinášejí verze 2.280 – 2.310:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
-»»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách.
+»»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
+»»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
 »»@gear Nastavení|Jednodušší nabídka.
 »»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
 »»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
-»»@widget Widgety|Jedna barva a Světlý nebo Tmavý pro všechny widgety s „Motiv widgetu“, měnitelné z kteréhokoli; motiv aplikace je nemění. Dokud výstrahy nejsou dostupné, widget ukazuje čas posledních dobrých. Místo sleduje polohu telefonu (výchozí) nebo zůstává na zvoleném, pro každý widget. Všechna nastavení v jednom okně, náhled vždy na očích.
+»»@widget Widgety|Jedna barva a Světlý nebo Tmavý pro všechny widgety s „Motiv widgetu“, měnitelné z kteréhokoli; motiv aplikace je nemění. Dokud výstrahy nejsou dostupné, widget ukazuje čas posledních dobrých. Místo sleduje polohu telefonu (výchozí) nebo zůstává na zvoleném, pro každý widget. Všechna nastavení v jednom okně, náhled vždy na očích. V zahraničí widget s internetem najde název obce online.
 »»@check Oprávnění|„Povolit vždy“, aby widgety sledovaly vaši polohu i při zavřené aplikaci.
 »»@log Deník|Po aktualizaci se již prověřené chyby nepočítají. Uchovává posledních 14 dní; zkouší novou službu MeteoAlarm. „Smazat analyzované chyby“ navždy odstraní již prověřené chyby. Doba trvání každé části stahování.
 »»@roll Výstrahy|Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu. Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
@@ -21,11 +24,13 @@ Současná verze: v.2.303 · 24.12.2026
 @help NÁPOVĚDA
 - Jedna sekce najednou, s hledáním; nalezené se zobrazí uprostřed obrazovky.
 @map MAPA POČASÍ
+- Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci.
 - Mapy Parcely, hledání a zemětřesení: bod GPS, ⌖ a vrstvy ≡; ▶ na mapě Parcely.
 - Modrá tečka je tvůj telefon; tlačítko ⌖ vystředí mapu na tebe.
 - Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
 - Sloupec vrstev, legenda a ▶ jako na mapě Pozemky; ▶ přehraje hodiny kolem okamžiku stisknutí.
 @city OBCE
+- Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
 - Dlouhé podržení: zaškrtnutí, přesun značkou přesunu, Štítek (Domov, Farma nebo vlastní název) a Smazat.
 @bell OZNÁMENÍ
 - Ranní souhrn (6–10): max./min., nejlepší hodiny venku, biometeo.

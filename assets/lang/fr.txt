@@ -2246,3 +2246,42 @@ Transparency	Transparence
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	Dans les réglages du widget : Suivre ma position (par défaut) ou Rester sur la localité choisie. En suivant, le widget prend à chaque actualisation la localité de la dernière position du téléphone, comme la nomme la boussole ; appli fermée, il faut Autorisations › Toujours autoriser.
 Settings in one window	Réglages dans une seule fenêtre
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Chaque réglage s'ouvre sur place et le reste descend ; ▲ le ferme, ou il se ferme seul 7 secondes après un choix. L'aperçu reste visible.
+You are in 	Tu es à 
+You are near 	Tu es près de 
+The blue dot comes from the GPS	Le point bleu vient du GPS
+The nearest locality	La localité la plus proche
+Straight line, not a route.	Ligne droite, pas un itinéraire.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Sur la carte de recherche, EU / US change de continent ; en dessous, tu choisis le pays (IT) ou l'État (TX). La carte va à la capitale. Écris le nom dans la langue de l'application ou dans la langue locale ; pendant 5 secondes, tu vois comment il s'écrit là-bas.
+Map without internet	Carte sans internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Quand tu ajoutes une localité d'un autre pays, l'application demande si elle peut télécharger ses rues, la carte de la région et les localités du pays. Sans internet, tu vois ta position sur la carte dessinée et la direction vers la localité la plus proche, en ligne droite. Tout est supprimé avec la localité.
+Towns that stay	Localités qui restent
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	La première localité est toujours celle où tu es. Celles que tu as ajoutées et celles où tu as passé 24 heures au total restent dans la liste ; toi seul peux les supprimer.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Localités et séismes : une carte simple et claire (Esri), avec les noms écrits en grand ; parcelles et carte météo : OpenStreetMap. Les grands noms : la Roumanie et les pays dont les localités sont dans le téléphone. Déplace-la avec un doigt, zoome avec deux.
+Abroad, with internet, the widget finds the name of the town online.	À l'étranger, avec internet, le widget trouve en ligne le nom de la localité.
+Europe	Europe
+Choose the country	Choisis le pays
+The local name: 	Le nom local : 
+Map of the region %s	Carte de la région %s
+Map of the area around it	Carte des environs
+Localities of %s, down to the communes	Localités : %s, jusqu'à la commune
+Streets of %s	Rues de %s
+Download the map for %s?	Télécharger la carte pour %s ?
+You see where you are without internet too. It keeps on the phone:	Tu vois où tu es même sans internet. Sont gardés dans le téléphone :
+No internet: it downloads by itself when the app starts with internet.	Pas d'internet : le téléchargement se fera tout seul quand l'application s'ouvrira avec internet.
+The 5-day forecast	Prévisions sur 5 jours
+All kept. The map works without internet too.	Tout est enregistré. La carte marche aussi sans internet.
+What did not come is taken up by itself at the next start with internet.	Ce qui n'est pas arrivé sera repris tout seul à la prochaine ouverture avec internet.
+kept	enregistré
+did not come	pas arrivé
+downloading…	téléchargement…
+waiting	en attente
+Only the localities	Seulement les localités
+Drawn map: 	Carte dessinée : 
+No internet	Pas d'internet
+Province	Province
+Canton	Canton
+District	District
+Voivodeship	Voïvodie
+Community	Communauté
+Municipality	Municipalité
+Region	Région

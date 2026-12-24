@@ -2246,3 +2246,42 @@ Transparency	Transparantie
 In the widget's settings: Follow my position (the default) or Stay on the town chosen. Following, the widget takes at each refresh the town of the phone's last position, as the compass names it; with the app closed it needs Permissions › Allow all the time.	In de instellingen van de widget: Mijn positie volgen (standaard) of Op de gekozen plaats blijven. Bij volgen neemt de widget bij elke verversing de plaats van de laatste positie van de telefoon, zoals het kompas die noemt; met de app gesloten is Rechten › Altijd toestaan nodig.
 Settings in one window	Instellingen in één venster
 Each setting opens in place and the rest moves down; ▲ closes it, or it closes by itself 7 seconds after a choice. The preview stays in sight.	Elke instelling opent ter plekke en de rest schuift omlaag; ▲ sluit haar, of ze sluit vanzelf 7 seconden na een keuze. Het voorbeeld blijft in zicht.
+You are in 	Je bent in 
+You are near 	Je bent bij 
+The blue dot comes from the GPS	De blauwe stip komt van de gps
+The nearest locality	De dichtstbijzijnde plaats
+Straight line, not a route.	Rechte lijn, geen route.
+On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.	Op de zoekkaart wisselt EU / US van continent; daaronder kies je het land (IT) of de staat (TX). De kaart gaat naar de hoofdstad. Schrijf de naam in de taal van de app of in de plaatselijke; 5 seconden lang zie je hoe hij daar geschreven wordt.
+Map without internet	Kaart zonder internet
+When you add a town of another country, the app asks if it may download its streets, the region's map and the country's localities. Without internet you see your position on the drawn map and the direction to the nearest locality, in a straight line. They are deleted with the town.	Als je een plaats in een ander land toevoegt, vraagt de app of ze de straten, de kaart van de regio en de plaatsen van het land mag downloaden. Zonder internet zie je je positie op de getekende kaart en de richting naar de dichtstbijzijnde plaats, in rechte lijn. Ze worden samen met de plaats verwijderd.
+Towns that stay	Plaatsen die blijven
+The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.	De eerste plaats is altijd die waar je bent. De plaatsen die je hebt toegevoegd en die waar je in totaal 24 uur was, blijven in de lijst; alleen jij verwijdert ze.
+Towns and earthquakes: a plain light map (Esri) with the names written big; parcels and the weather map: OpenStreetMap. The big names: Romania and the countries whose localities are on the phone. Move it with one finger, zoom with two.	Plaatsen en aardbevingen: een eenvoudige lichte kaart (Esri) met grote namen; percelen en weerkaart: OpenStreetMap. De grote namen: Roemenië en de landen waarvan de plaatsen op de telefoon staan. Verschuif met één vinger, zoom met twee.
+Abroad, with internet, the widget finds the name of the town online.	In het buitenland zoekt de widget met internet de naam van de plaats online op.
+Europe	Europa
+Choose the country	Kies het land
+The local name: 	De plaatselijke naam: 
+Map of the region %s	Kaart van de regio %s
+Map of the area around it	Kaart van de omgeving
+Localities of %s, down to the communes	Plaatsen: %s, tot op gemeenteniveau
+Streets of %s	Straten van %s
+Download the map for %s?	Kaart voor %s downloaden?
+You see where you are without internet too. It keeps on the phone:	Je ziet ook zonder internet waar je bent. Op de telefoon wordt bewaard:
+No internet: it downloads by itself when the app starts with internet.	Geen internet: het downloaden begint vanzelf als de app met internet wordt geopend.
+The 5-day forecast	De 5-daagse verwachting
+All kept. The map works without internet too.	Alles bewaard. De kaart werkt ook zonder internet.
+What did not come is taken up by itself at the next start with internet.	Wat niet aankwam, wordt bij de volgende start met internet vanzelf opgehaald.
+kept	bewaard
+did not come	niet aangekomen
+downloading…	downloaden…
+waiting	wacht
+Only the localities	Alleen de plaatsen
+Drawn map: 	Getekende kaart: 
+No internet	Geen internet
+Province	Provincie
+Canton	Kanton
+District	District
+Voivodeship	Woiwodschap
+Community	Gemeenschap
+Municipality	Gemeente
+Region	Regio

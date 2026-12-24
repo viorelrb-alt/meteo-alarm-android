@@ -1,14 +1,17 @@
-Current version: v.2.303 · 24.12.2026
+Current version: v.2.310 · 24.12.2026
 » In short, what this version brings:
+»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them.
+»@map Map without internet|Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality.
 =- Design|minor improvements.
-»? See all details|Details · v.2.303
-»» In short, what versions 2.280 – 2.303 bring:
+»? See all details|Details · v.2.310
+»» In short, what versions 2.280 – 2.310 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
-»»@map Maps|Layers, legend and ▶ the same on all maps.
+»»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them.
+»»@map Maps|Layers, legend and ▶ the same on all maps. Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality.
 »»@gear Settings|A simpler menu.
 »»@update Updates|Downloaded in the browser; its Open starts the install. The forecast shows at once; warnings and earthquakes follow. Warnings are asked at most every 15 minutes. At night, one update an hour; also when the phone is unlocked, if the weather is older than 15 minutes.
 »»@layers Main screen|The phone’s buttons no longer cover it.
-»»@widget Widgets|One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them. While the warnings are unavailable, the widget shows the time of the last good ones. The town follows the phone's position (the default) or stays on the one chosen, for each widget. All the settings in one window, the preview always in sight.
+»»@widget Widgets|One colour and Light or Dark for all the widgets set to Widget theme, changed from any of them; the app's theme does not change them. While the warnings are unavailable, the widget shows the time of the last good ones. The town follows the phone's position (the default) or stays on the one chosen, for each widget. All the settings in one window, the preview always in sight. Abroad, with internet, the widget finds the name of the town online.
 »»@check Permissions|“Allow all the time”, so the widgets follow your position with the app closed.
 »»@log Log|After an update, the errors already looked into are no longer counted. Keeps the last 14 days; tests the new MeteoAlarm service. Delete analysed errors removes for good the errors already looked into. The time taken by each part of a download.
 »»@roll Warnings|If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes. The “servers are not answering” notice goes away by itself when the warnings are back.
@@ -21,11 +24,13 @@ Current version: v.2.303 · 24.12.2026
 @help HELP
 - One section at a time, with search; the find shows in the middle of the screen.
 @map WEATHER MAP
+- Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality.
 - Parcels, search and earthquake maps: the GPS dot, ⌖ and ≡ layers; ▶ on the Parcels map.
 - The blue dot is your phone; the ⌖ button centres the map on you.
 - Snow instead of Rain when it snows; the colour bar marks the range on the map.
 - The layer column, the legend and ▶ as on the Parcels map; ▶ plays the hours round the moment you press it.
 @city TOWNS
+- Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them.
 - Long press: tick, move with the move sign, Label (Home, Farm or your own name) and Delete.
 @bell NOTIFICATIONS
 - Morning summary (6–10): high and low, the best hours outside, biometeo.

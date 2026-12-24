@@ -1,14 +1,17 @@
-Versão atual: v.2.303 · 24.12.2026
+Versão atual: v.2.310 · 24.12.2026
 » Em resumo, o que traz esta versão:
+»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
+»@map Mapa sem internet|Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.303
-»» Em resumo, o que trazem as versões 2.280 – 2.303:
+»? Ver todos os detalhes|Detalhes · v.2.310
+»» Em resumo, o que trazem as versões 2.280 – 2.310:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
-»»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas.
+»»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
+»»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
 »»@gear Definições|Um menu mais simples.
 »»@update Atualizações|Transferência no navegador; o seu Abrir inicia a instalação. A previsão aparece logo; os avisos e os sismos chegam depois. Os avisos são pedidos no máximo a cada 15 minutos. À noite, uma atualização por hora; também ao desbloquear o telemóvel, se o tempo tiver mais de 15 minutos.
 »»@layers Ecrã principal|Os botões do telemóvel já não o tapam.
-»»@widget Widgets|Uma cor e Claro ou Escuro para todos os widgets com «Tema do widget», alterável a partir de qualquer um; o tema da app não os altera. Enquanto os avisos não estão disponíveis, o widget mostra a hora dos últimos bons. A localidade segue a posição do telefone (predefinido) ou fica na escolhida, para cada widget. Todas as definições numa só janela, com a pré-visualização sempre à vista.
+»»@widget Widgets|Uma cor e Claro ou Escuro para todos os widgets com «Tema do widget», alterável a partir de qualquer um; o tema da app não os altera. Enquanto os avisos não estão disponíveis, o widget mostra a hora dos últimos bons. A localidade segue a posição do telefone (predefinido) ou fica na escolhida, para cada widget. Todas as definições numa só janela, com a pré-visualização sempre à vista. No estrangeiro, com internet, o widget procura online o nome da localidade.
 »»@check Permissões|«Permitir o tempo todo», para os widgets seguirem a tua posição com a app fechada.
 »»@log Registo|Após uma atualização, os erros já analisados deixam de ser contados. Guarda os últimos 14 dias; testa o novo serviço do MeteoAlarm. «Apagar erros analisados» remove para sempre os erros já examinados. A duração de cada parte de uma transferência.
 »»@roll Avisos|Se o MeteoAlarm não responder, ficam os últimos avisos bons e são pedidos de novo em 3 minutos. A mensagem «os servidores não respondem» desaparece sozinha quando os avisos voltam.
@@ -21,11 +24,13 @@ Versão atual: v.2.303 · 24.12.2026
 @help AJUDA
 - Uma secção de cada vez, com pesquisa; o resultado aparece no centro do ecrã.
 @map MAPA METEOROLÓGICO
+- Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima.
 - Mapas de Parcelas, pesquisa e sismo: o ponto GPS, ⌖ e camadas ≡; ▶ no mapa de Parcelas.
 - O ponto azul é o teu telemóvel; o botão ⌖ centra o mapa em ti.
 - Neve em vez de Chuva quando neva; a barra de cores marca o intervalo do mapa.
 - Coluna de camadas, legenda e ▶ como no mapa Parcelas; ▶ reproduz as horas à volta do momento em que o premes.
 @city LOCALIDADES
+- Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares.
 - Toque longo: marcar, mover com o sinal de mover, Etiqueta (Casa, Quinta ou um nome teu) e Apagar.
 @bell NOTIFICAÇÕES
 - Resumo da manhã (6–10): máx./mín., as melhores horas ao ar livre, biometeo.

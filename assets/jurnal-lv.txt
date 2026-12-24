@@ -1,14 +1,17 @@
-Pašreizējā versija: v.2.303 · 24.12.2026
+Pašreizējā versija: v.2.310 · 24.12.2026
 » Īsumā, ko sniedz šī versija:
+»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs.
+»@map Karte bez interneta|Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.303
-»» Īsumā, ko sniedz versijas 2.280 – 2.303:
+»? Skatīt visas detaļas|Detaļas · v.2.310
+»» Īsumā, ko sniedz versijas 2.280 – 2.310:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
-»»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs.
+»»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs.
+»»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
 »»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu. Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
 »»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
-»»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku. Vieta seko tālruņa pozīcijai (noklusējums) vai paliek izvēlētajā, katram logrīkam. Visi iestatījumi vienā logā, priekšskatījums vienmēr redzams.
+»»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku. Vieta seko tālruņa pozīcijai (noklusējums) vai paliek izvēlētajā, katram logrīkam. Visi iestatījumi vienā logā, priekšskatījums vienmēr redzams. Ārzemēs, ar internetu, logrīks atrod vietas nosaukumu tiešsaistē.
 »»@check Atļaujas|“Atļaut vienmēr”, lai logrīki sekotu jūsu pozīcijai ar aizvērtu lietotni.
 »»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas. Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu. „Dzēst analizētās kļūdas“ neatgriezeniski noņem jau pārbaudītās kļūdas. Katras lejupielādes daļas ilgums.
 »»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm. Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
@@ -21,11 +24,13 @@ Pašreizējā versija: v.2.303 · 24.12.2026
 @help PALĪDZĪBA
 - Pa vienai sadaļai, ar meklēšanu; atrastais redzams ekrāna vidū.
 @map LAIKAPSTĀKĻU KARTE
+- Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu.
 - Parcelu, meklēšanas un zemestrīces kartes: GPS punkts, ⌖ un slāņi ≡; ▶ Parcelu kartē.
 - Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.
 - Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
 - Slāņu kolonna, leģenda un ▶ kā kartē Lauki; ▶ atskaņo stundas ap nospiešanas brīdi.
 @city VIETAS
+- Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs.
 - Ilgs spiediens: atzīmē, pārvieto ar pārvietošanas zīmi, Etiķete (Mājas, Saimniecība vai savs nosaukums) un Dzēst.
 @bell PAZIŅOJUMI
 - Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.

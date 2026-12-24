@@ -1,14 +1,17 @@
-Nykyinen versio: v.2.303 · 24.12.2026
+Nykyinen versio: v.2.310 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne.
+»@map Kartta ilman internetiä|Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.303
-»» Lyhyesti, mitä versiot 2.280 – 2.303 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.310
+»» Lyhyesti, mitä versiot 2.280 – 2.310 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
-»»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla.
+»»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne.
+»»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan.
 »»@gear Asetukset|Yksinkertaisempi valikko.
 »»@update Päivitykset|Lataus selaimessa; sen Avaa käynnistää asennuksen. Ennuste näkyy heti; varoitukset ja maanjäristykset tulevat perässä. Varoituksia pyydetään enintään 15 minuutin välein. Yöllä yksi päivitys tunnissa; myös puhelimen avauksen yhteydessä, jos sää on yli 15 minuuttia vanha.
 »»@layers Päänäyttö|Puhelimen painikkeet eivät enää peitä sitä.
-»»@widget Widgetit|Yksi väri ja Vaalea tai Tumma kaikille widgeteille, joilla on „Widgetin teema“; vaihdettavissa miltä tahansa niistä, sovelluksen teema ei muuta niitä. Kun varoitukset eivät ole saatavilla, widget näyttää viimeisten hyvien ajan. Paikkakunta seuraa puhelimen sijaintia (oletus) tai pysyy valitulla, jokaisessa widgetissä. Kaikki asetukset yhdessä ikkunassa, esikatselu aina näkyvissä.
+»»@widget Widgetit|Yksi väri ja Vaalea tai Tumma kaikille widgeteille, joilla on „Widgetin teema“; vaihdettavissa miltä tahansa niistä, sovelluksen teema ei muuta niitä. Kun varoitukset eivät ole saatavilla, widget näyttää viimeisten hyvien ajan. Paikkakunta seuraa puhelimen sijaintia (oletus) tai pysyy valitulla, jokaisessa widgetissä. Kaikki asetukset yhdessä ikkunassa, esikatselu aina näkyvissä. Ulkomailla widget hakee paikkakunnan nimen verkosta, kun internet toimii.
 »»@check Luvat|”Salli aina”, jotta widgetit seuraavat sijaintiasi sovelluksen ollessa suljettuna.
 »»@log Loki|Päivityksen jälkeen jo tarkastettuja virheitä ei enää lasketa. Säilyttää viimeiset 14 päivää; kokeilee MeteoAlarmin uutta palvelua. „Poista analysoidut virheet“ poistaa jo tarkistetut virheet pysyvästi. Latauksen jokaisen osan kesto.
 »»@roll Varoitukset|Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua. Ilmoitus „palvelimet eivät vastaa“ poistuu itsestään, kun varoitukset palaavat.
@@ -21,11 +24,13 @@ Nykyinen versio: v.2.303 · 24.12.2026
 @help OHJE
 - Yksi osio kerrallaan, haulla; löydetty näkyy näytön keskellä.
 @map SÄÄKARTTA
+- Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan.
 - Lohkot-, haku- ja maanjäristyskartat: GPS-piste, ⌖ ja tasot ≡; ▶ Lohkot-kartalla.
 - Sininen piste on puhelimesi; ⌖-painike keskittää kartan sinuun.
 - Lumi Sateen sijaan, kun sataa lunta; väripalkki näyttää kartan vaihteluvälin.
 - Tasosarake, selite ja ▶ kuten Lohkot-kartalla; ▶ toistaa tunnit painamishetken ympäriltä.
 @city PAIKKAKUNNAT
+- Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne.
 - Pitkä painallus: merkitse, siirrä siirtomerkillä, Tunniste (Koti, Tila tai oma nimi) ja Poista.
 @bell ILMOITUKSET
 - Aamukooste (6–10): ylin ja alin, parhaat tunnit ulkona, biosää.
