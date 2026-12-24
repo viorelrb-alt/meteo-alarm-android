@@ -2367,3 +2367,4 @@ ambulance	ambulanza
 fire	dipartiment tan-nar
 police	pulizija
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Il-mappa ma setgħetx titniżżel issa. Titniżżel weħidha meta tasal fiż-żona ta' %s.
+The trip diary (country, internet, maps) stays 60 days.	Id-djarju tal-vjaġġ (pajjiż, internet, mapep) jinżamm 60 jum.

@@ -2367,3 +2367,4 @@ ambulance	швидка
 fire	пожежна
 police	поліція
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Карту зараз завантажити не вдалося. Вона завантажиться сама, коли ти приїдеш у район %s.
+The trip diary (country, internet, maps) stays 60 days.	Щоденник подорожі (країна, інтернет, карти) зберігається 60 днів.

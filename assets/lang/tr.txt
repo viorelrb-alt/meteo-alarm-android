@@ -2301,3 +2301,4 @@ ambulance	ambulans
 fire	itfaiye
 police	polis
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Harita şimdi indirilemedi. %s bölgesine vardığında kendiliğinden iner.
+The trip diary (country, internet, maps) stays 60 days.	Yolculuk günlüğü (ülke, internet, haritalar) 60 gün saklanır.

@@ -1,10 +1,10 @@
-Leagan reatha: v.2.325 · 24.12.2026
+Leagan reatha: v.2.326 · 24.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »@map Loingseoireacht|Bealaí ar bhóithre chuig an 3 bhaile is gaire, le saighead, achar agus comhordanáidí, ón gcnaipe compáis; treoir le scáileán múchta; uimhir éigeandála do thíre; íoslódálann bóithre an limistéir iad féin nuair a thagann an t-idirlíon.
 »@city Bailte|Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.
 =- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.325
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.325:
+»? Féach ar gach sonra|Sonraí · v.2.326
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.326:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@city Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart. Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil. Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire. Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.

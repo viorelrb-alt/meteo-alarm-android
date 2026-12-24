@@ -2367,3 +2367,4 @@ ambulance	ambulanza
 fire	vigili del fuoco
 police	polizia
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	La mappa non è stata scaricata ora. Si scarica da sola quando arrivi nella zona di %s.
+The trip diary (country, internet, maps) stays 60 days.	Il diario del viaggio (paese, internet, mappe) resta 60 giorni.

@@ -2367,3 +2367,4 @@ ambulance	greitoji
 fire	ugniagesiai
 police	policija
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Žemėlapio dabar atsisiųsti nepavyko. Jis atsisiųs pats, kai atvyksi į %s apylinkes.
+The trip diary (country, internet, maps) stays 60 days.	Kelionės žurnalas (šalis, internetas, žemėlapiai) saugomas 60 dienų.

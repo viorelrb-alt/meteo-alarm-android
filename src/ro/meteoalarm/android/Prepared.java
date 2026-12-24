@@ -146,6 +146,7 @@ final class Prepared {
 		IOException last = null;
 		String[] urls = { e == null ? null : BASE + name, null };
 		if (id != null) urls[1] = "https://drive.google.com/uc?export=download&id=" + id;
+		long t0 = System.currentTimeMillis();
 		for (String u : urls) {
 			if (u == null) continue;
 			File tmp = new File(dest.getPath() + ".part");
@@ -179,6 +180,7 @@ final class Prepared {
 				dest.delete();
 				if (!tmp.renameTo(dest)) throw new IOException("cannot save " + name);
 				if (j != null) j.done[part] = 1f;
+				Log.i(ctx, "HĂRȚI", name + ": de pe " + (u.startsWith(BASE) ? "GitHub" : "Drive") + ", " + got / 1024 + " KB, " + (System.currentTimeMillis() - t0) / 1000 + " s");
 				return true;
 			} catch (Exception x) {
 				last = x instanceof IOException ? (IOException) x : new IOException(x);

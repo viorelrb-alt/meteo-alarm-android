@@ -2301,3 +2301,4 @@ ambulance	скорая
 fire	пожарные
 police	полиция
 The map could not be downloaded now. It downloads by itself when you arrive in the area of %s.	Карту сейчас скачать не удалось. Она скачается сама, когда ты приедешь в район %s.
+The trip diary (country, internet, maps) stays 60 days.	Дневник поездки (страна, интернет, карты) хранится 60 дней.

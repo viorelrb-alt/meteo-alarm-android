@@ -92,9 +92,65 @@ final class Log {
 			b.append(' ');
 			b.append(msg.replace('\n', ' ')).append('\n');
 			append(new File(dir(app), day + ".txt"), b.toString());
+			if (tripLine(lvl, cat, msg)) trip(app, now, lvl, cat, msg);
 		} catch (Throwable t) {
 			// the diary must never stop the app
 		}
+	}
+
+	// --- v2.326 (Viorel 24.12): the trip diary -------------------------------------------------------
+	/** Short lines, only on change, kept TRIP_DAYS days apart from the 14-day diary: where the phone was, the internet, the map downloads, the widget town, the warnings, NAVIGARE, the errors. */
+	static final int TRIP_DAYS = 60;
+	private static final int TRIP_MAX = 300 * 1024;
+	private static String tripLast = "", tripDay = "";
+	private static final java.util.HashSet<String> tripOnce = new java.util.HashSet<String>();
+
+	private static boolean tripLine(char lvl, String cat, String msg) {
+		if (msg == null) return false;
+		if (lvl == 'E') return true;
+		if (cat.equals("HĂRȚI") || cat.equals("NAVIGARE") || cat.equals("RETEA") || cat.equals("US")) return true;
+		if (cat.equals("LOC")) return msg.contains("LOCALITATE SCHIMBATĂ") || msg.startsWith("prima localitate") || msg.contains("adăugată în lista");
+		if (cat.equals("WIDGET")) return msg.contains(" -> ");
+		if (cat.equals("DATE") || cat.equals("FUNDAL")) return msg.contains("avertizări MeteoAlarm OK") || msg.contains("Android a oprit");
+		return false;
+	}
+
+	private static File tripFile(Context c) {
+		return new File(dir(c), "calatorie.txt");
+	}
+
+	private static void trip(Context c, Date now, char lvl, String cat, String msg) throws Exception {
+		String day = DAY.format(now);
+		String norm = cat + msg.replaceAll("[0-9]+", "#");
+		if (norm.equals(tripLast)) return;
+		// the warnings of a country are written once a day (they come every 15 minutes)
+		if (msg.contains("avertizări") && msg.contains("OK")) {
+			String where = Fetcher.prefs(c).getString("locCountry", "?");
+			if (!tripOnce.add(day + where)) return;
+			msg = "avertizări primite în " + where.toUpperCase();
+		}
+		tripLast = norm;
+		File f = tripFile(c);
+		if (!day.equals(tripDay)) {
+			tripDay = day;
+			tripOnce.clear();
+			String first = dayBefore(day, TRIP_DAYS - 1);
+			StringBuilder keep = new StringBuilder();
+			for (String l : read(f).split("\n")) if (l.length() >= 10 && l.substring(0, 10).compareTo(first) >= 0) keep.append(l).append('\n');
+			FileOutputStream o = new FileOutputStream(f);
+			o.write(keep.toString().getBytes("UTF-8"));
+			o.close();
+		}
+		if (f.length() > TRIP_MAX) {
+			String all = read(f);
+			FileOutputStream o = new FileOutputStream(f);
+			o.write(all.substring(all.length() / 2).getBytes("UTF-8"));
+			o.close();
+		}
+		String loc = Fetcher.prefs(c).getString("locCountry", "");
+		String m = msg.replace('\n', ' ');
+		if (m.length() > 200) m = m.substring(0, 200);
+		append(f, new SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US).format(now) + " [" + (loc.length() == 0 ? "--" : loc.toUpperCase()) + "] " + (lvl == 'I' ? "" : lvl + " ") + m + "\n");
 	}
 
 	private static void append(File f, String s) throws Exception {
@@ -334,6 +390,8 @@ final class Log {
 			else if (before(base, "", l)) done.append(l).append('\n');
 			else old.append(l).append('\n');
 		}
+		String tr = read(tripFile(c)).trim();
+		b.append("\n===== CĂLĂTORIE (țara, internetul, hărțile, widgetul, avertizările, NAVIGARE; ").append(TRIP_DAYS).append(" de zile) =====\n").append(tr.length() > 0 ? tr + "\n" : "(nimic)\n");
 		b.append("\n===== ERORI (zilele mai vechi, păstrate 21 de zile) =====\n").append(old.length() > 0 ? old : "(niciuna)\n");
 		String[] names = d.list();
 		List<String> days = new ArrayList<String>();

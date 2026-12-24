@@ -198,11 +198,13 @@ final class OffMaps {
 			cm.registerDefaultNetworkCallback(new ConnectivityManager.NetworkCallback() {
 				@Override
 				public void onLost(Network n) {
+					if (!lost) Log.i(app, "RETEA", "internetul s-a pierdut");
 					lost = true;
 				}
 
 				@Override
 				public void onAvailable(Network n) {
+					Log.i(app, "RETEA", "internet disponibil");
 					if (!lost) return;
 					lost = false;
 					new Handler(Looper.getMainLooper()).postDelayed(new Runnable() {
@@ -375,6 +377,7 @@ final class OffMaps {
 				j.done[STREETS] = 0f;
 			}
 		} else if (prep) j.limit = 120000;
+		long t0s = System.currentTimeMillis();
 		double dla = TOWN_KM / 111.2, dlo = dla / Math.cos(Math.toRadians(c.lat));
 		OffMap m = new OffMap(OffMap.TOWN, c.name, c.lat - dla, c.lon - dlo, c.lat + dla, c.lon + dlo);
 		String bb = box(m);
@@ -394,6 +397,7 @@ final class OffMaps {
 		}
 		j.limit = 0;
 		j.done[STREETS] = 0.8f;
+		Log.i(ctx, "HĂRȚI", c.name + ": străzile de pe OpenStreetMap, " + (System.currentTimeMillis() - t0s) / 1000 + " s");
 		boolean wet = waters(ctx, "(way[\"waterway\"~\"^(river|canal)$\"]" + bb + ";way[\"natural\"~\"^(water|coastline)$\"]" + bb + ";relation[\"natural\"=\"water\"]" + bb + ";);", m, 5, null, j, STREETS);
 		save(ctx, m, f);
 		setDry(ctx, f, !wet);

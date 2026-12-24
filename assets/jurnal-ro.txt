@@ -1,10 +1,10 @@
-Versiunea curentă: v.2.325 · 24.12.2026
+Versiunea curentă: v.2.326 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
 »@map Navigare|Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
 »@city Localități|Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.325
-»» Pe scurt, ce aduce versiunea 2.280 – 2.325:
+»? Vezi toate detaliile|Detalii · v.2.326
+»» Pe scurt, ce aduce versiunea 2.280 – 2.326:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate. Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
