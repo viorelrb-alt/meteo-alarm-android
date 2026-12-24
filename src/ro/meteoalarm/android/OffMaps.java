@@ -133,7 +133,9 @@ final class OffMaps {
 
 	/** C is in another country than the user's: its maps are offered. */
 	static boolean offered(Context ctx, Cities.City c) {
-		return !c.country.equals(home(ctx));
+		// v2.323 (Viorel 24.12): a US town is offered maps only while the phone is in the US (OpenStreetMap, as before);
+		// from afar nothing is offered. To offer them again, drop the second condition.
+		return !c.country.equals(home(ctx)) && (!c.us() || here(ctx, c));
 	}
 
 	/** Both maps of town C are on the phone. */
@@ -173,7 +175,7 @@ final class OffMaps {
 		}
 		for (String k : lines(Fetcher.prefs(ctx).getString(WANT, ""))) {
 			Cities.City c = Cities.City.fromKey(k);
-			if (c != null) start(ctx, c);
+			if (c != null && (!c.us() || here(ctx, c))) start(ctx, c);
 		}
 	}
 

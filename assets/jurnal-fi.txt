@@ -1,10 +1,10 @@
-Nykyinen versio: v.2.322 · 24.12.2026
+Nykyinen versio: v.2.323 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@map Navigointi|Reitit teitä pitkin 3 lähimpään paikkakuntaan nuolen, etäisyyden ja koordinaattien kanssa kompassipainikkeesta; opastus näyttö sammutettuna; maasi hätänumero; alueen tiet latautuvat itse, kun internet ilmestyy.
 »@city Paikkakunnat|Kun kirjoitat toisen maan paikkakunnan, sovellus vaihtaa maan itse; maapainike näyttää vihjeen; latausruutu kertoo, mitä ladataan, ja siinä on Yritä uudelleen.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.322
-»» Lyhyesti, mitä versiot 2.280 – 2.322 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.323
+»» Lyhyesti, mitä versiot 2.280 – 2.323 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne. Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia. Kun kirjoitat toisen maan paikkakunnan, sovellus vaihtaa maan itse; maapainike näyttää vihjeen; latausruutu kertoo, mitä ladataan, ja siinä on Yritä uudelleen.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan. Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.
