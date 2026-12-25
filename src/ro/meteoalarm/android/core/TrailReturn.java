@@ -17,6 +17,8 @@ public final class TrailReturn {
 	public final int target;
 	/** The point being walked to, the last one reached (-1: none yet). */
 	public int next, passed = -1;
+	/** The point the way back started from (for the row of points shown). */
+	public int from;
 	public int state = OK;
 	public double distNext = Double.NaN, best = Double.NaN;
 	/** How many good fixes in a row were away from the next point. */
@@ -27,6 +29,7 @@ public final class TrailReturn {
 		trail = t;
 		this.target = target;
 		next = Math.max(target, t.size() - 1);
+		from = next;
 	}
 
 	/** Starts from the point nearest to the place (a user in the middle of the trail starts there). */
@@ -42,6 +45,7 @@ public final class TrailReturn {
 			}
 		}
 		next = bestI;
+		from = bestI;
 		best = Double.NaN;
 		away = 0;
 		state = OK;

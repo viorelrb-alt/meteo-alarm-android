@@ -50,4 +50,8 @@ final class BoostGfx implements Gfx {
 	public void clip(float x, float y, float w, float h) { g.clip(x, y, w, h); }
 
 	public void unclip() { g.unclip(); }
+
+	public void layerBegin(float x, float y, float w, float h) { g.layerBegin(x, y, w, h); }
+
+	public void layerFade(float x, float y, float w, float h, boolean horizontal, float len, boolean start, boolean end) { g.layerFade(x, y, w, h, horizontal, len, start, end); }
 }

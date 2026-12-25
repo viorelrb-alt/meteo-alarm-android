@@ -45,4 +45,13 @@ public interface Gfx {
 	void clip(float x, float y, float w, float h);
 
 	void unclip();
+
+	/**
+	 * v2.340: from now on draw into a separate transparent layer over X Y W H (inside a clip); layerFade() puts it
+	 * back on the screen with the chosen edges melting into transparent (the boxes themselves become transparent).
+	 */
+	void layerBegin(float x, float y, float w, float h);
+
+	/** Ends the layer of layerBegin(): the edges START (left or top) and END (right or bottom) fade over LEN units. */
+	void layerFade(float x, float y, float w, float h, boolean horizontal, float len, boolean start, boolean end);
 }

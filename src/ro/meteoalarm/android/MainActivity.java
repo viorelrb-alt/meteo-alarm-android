@@ -1949,6 +1949,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.288 (Viorel, A54 12.12): the margins and the camera band are made again at each return (from Parcels too), not only at the start and when the phone turns.
 		getWindow().getDecorView().requestApplyInsets();
 		registerReceiver(battery, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
+		if (navPanel != null && navPanel.isOpen()) navPanel.resume();
 		watchScreen(true); // v5.24: stays on until the app closes, to catch the screen turning off
 		listenNet(true);
 		view.replayIcon();
@@ -3309,7 +3310,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/** Every open window closes (not a window that must be answered, such as the first start's). */
 	private void closeWindows() {
 		if (sizer != null && sizer.isOpen()) sizer.hide();
-		if (navPanel != null && navPanel.isOpen()) navPanel.hide();
+		if (navPanel != null && navPanel.isOpen() && !navActive()) navPanel.hide();
 		if (compassPanel != null && compassPanel.isOpen()) compassPanel.hide();
 		if (bubble != null && bubble.isOpen()) bubble.hide();
 		if (settings != null && settings.isOpen()) settings.hide();
@@ -3318,9 +3319,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (s != null && s.quakeOn) closeQuakeInfo();
 	}
 
+	/** v2.340: the emergency navigation is running (or paused with its trail kept): the screen and the app stay. */
+	private boolean navActive() {
+		return NavService.running();
+	}
+
 	private void quitAfterScreenOff() {
 		screenOffAt = 0;
 		closeWindows();
+		if (navActive()) return; // the navigation goes on: the app does not close, the window stays
 		if (updater != null && updater.working()) return; // an update being downloaded goes on
 		Log.i(this, "APP", "închisă: ecranul a fost stins 10 s");
 		finish();
@@ -3403,7 +3410,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		listenCompass(false);
 		listenMove(false);
 		if (compassPanel != null) compassPanel.hide();
-		if (navPanel != null) navPanel.hide();
+		// v2.340 (Viorel): with the navigation on, the window stays as it is (only its GPS rests); it comes back the same
+		if (navPanel != null) {
+			navPanel.pause(); // open in any state (position, trail, way back, stopped): same screen on return
+		}
 		handler.removeCallbacks(tick);
 		listenNet(false);
 		try {

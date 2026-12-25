@@ -445,6 +445,14 @@ public final class Screen {
 		public void unclip() {
 			g.unclip();
 		}
+
+		public void layerBegin(float x, float y, float w, float h) {
+			g.layerBegin(x + dx, y + dy, w, h);
+		}
+
+		public void layerFade(float x, float y, float w, float h, boolean horizontal, float len, boolean start, boolean end) {
+			g.layerFade(x + dx, y + dy, w, h, horizontal, len, start, end);
+		}
 	}
 
 	/** The polygon XY (corners) with each corner rounded by R[k] (a quadratic curve), as points. */
@@ -492,34 +500,21 @@ public final class Screen {
 	}
 
 	/**
-	 * v2.320 (Viorel 24.12): a row that scrolls fades out at the edge where more boxes wait (they were
-	 * cut off straight): strips of the page colour, thinner and thinner, over the box at the edge.
+	 * v2.340 (Viorel 25.12): a row that scrolls fades out at the edge where more boxes wait: the boxes themselves melt
+	 * into transparent (a layer with a gradient), no strips of the page colour. Called inside the clip of the row,
+	 * after layerBegin() (see fadeStart).
 	 */
 	private void fadeH(Strip st, float x, float y, float wd, float h) {
 		float fw = Math.min(34, wd / 6);
-		if (st.max <= 1 || fw < 8) return;
-		for (int side = 0; side < 2; side++) {
-			if (side == 0 ? st.scroll <= 2 : st.scroll >= st.max - 2) continue;
-			for (int i = 0; i < 12; i++) {
-				float a = 0.96f * (1 - i / 12f) * (1 - i / 12f), sw = fw / 12;
-				float sx = side == 0 ? x + i * sw : x + wd - (i + 1) * sw;
-				g.rect(sx, y - 2, sw + 0.6f, h + 4, (c.page & 0xFFFFFF) | ((int) (a * 255) << 24));
-			}
-		}
+		boolean on = st.max > 1 && fw >= 8;
+		g.layerFade(x, y - 2, wd, h + 4, true, fw, on && st.scroll > 2, on && st.scroll < st.max - 2);
 	}
 
 	/** As fadeH(), for a column that scrolls up and down. */
 	private void fadeV(Strip st, float x, float y, float wd, float h) {
 		float fh = Math.min(34, h / 6);
-		if (st.max <= 1 || fh < 8) return;
-		for (int side = 0; side < 2; side++) {
-			if (side == 0 ? st.scroll <= 2 : st.scroll >= st.max - 2) continue;
-			for (int i = 0; i < 12; i++) {
-				float a = 0.96f * (1 - i / 12f) * (1 - i / 12f), sh = fh / 12;
-				float sy = side == 0 ? y + i * sh : y + h - (i + 1) * sh;
-				g.rect(x - 2, sy, wd + 4, sh + 0.6f, (c.page & 0xFFFFFF) | ((int) (a * 255) << 24));
-			}
-		}
+		boolean on = st.max > 1 && fh >= 8;
+		g.layerFade(x - 2, y, wd + 4, h, false, fh, on && st.scroll > 2, on && st.scroll < st.max - 2);
 	}
 
 	/** ⚙︎ at X, Y. */
@@ -1110,7 +1105,7 @@ public final class Screen {
 		days2.area[0] = x; days2.area[1] = y; days2.area[2] = wd; days2.area[3] = h2;
 		float sc = days2.scroll;
 		int first = (int) Math.floor(sc / step);
-		g.clip(x - 2, y - 2, wd + 4, h2 + 4);
+		g.clip(x, y - 2, wd, h2 + 4);
 		for (int j = first - 1; j <= first + 3; j++) {
 			float bx = x + j * step - sc;
 			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
@@ -1391,7 +1386,8 @@ public final class Screen {
 			lastTabPage = page;
 		}
 		tabs.area[0] = x; tabs.area[1] = y; tabs.area[2] = wd; tabs.area[3] = h;
-		g.clip(x - 2, y - 2, wd + 4, h + 4);
+		g.clip(x, y - 2, wd, h + 4);
+		g.layerBegin(x, y - 2, wd, h + 4);
 		for (int k = 0; k < n; k++) {
 			float bx = x + starts[k] - tabs.scroll;
 			if (bx + ws[k] < x - 4 || bx > x + wd + 4) continue;
@@ -1410,8 +1406,8 @@ public final class Screen {
 			}
 			tabHits.add(new float[] { k, bx, y, ws[k], h });
 		}
-		g.unclip();
 		fadeH(tabs, x, y, wd, h);
+		g.unclip();
 	}
 
 	/** v5.30: the tab at X, Y: 0 the town, 1.. the parcels, the parcels' count + 1 the "+"; -1 for none. */
@@ -1821,7 +1817,8 @@ public final class Screen {
 		for (int k = 0; k < n; k++) starts[k] = k * step;
 		days.set(starts, n * step - gap - wd);
 		days.area[0] = x; days.area[1] = top; days.area[2] = wd; days.area[3] = h;
-		g.clip(x - 2, top - 2, wd + 4, h + 4);
+		g.clip(x, top - 2, wd, h + 4);
+		g.layerBegin(x, top - 2, wd, h + 4);
 		for (int k = 0; k < n; k++) {
 			float bx = x + k * step - days.scroll, cx = bx + dw / 2;
 			if (bx + dw < x - 4 || bx > x + wd + 4) continue;
@@ -1838,8 +1835,8 @@ public final class Screen {
 			ctext(false, fit(false, 25, dw - 14, dd[1]), ty + p + 6, cx, dd[1], c.ink);
 			ctext(false, 22, ty + p + 40, cx, T.pop + " " + w.dayPop.get(k) + "%", c.dim);
 		}
-		g.unclip();
 		fadeH(days, x, top, wd, h);
+		g.unclip();
 	}
 
 	/**
@@ -2003,6 +2000,14 @@ public final class Screen {
 		public void unclip() {
 			g.unclip();
 		}
+
+		public void layerBegin(float x, float y, float w, float h) {
+			g.layerBegin(x * s, y * s, w * s, h * s);
+		}
+
+		public void layerFade(float x, float y, float w, float h, boolean horizontal, float len, boolean start, boolean end) {
+			g.layerFade(x * s, y * s, w * s, h * s, horizontal, len * s, start, end);
+		}
 	}
 
 	/**
@@ -2042,7 +2047,8 @@ public final class Screen {
 			dp = fit(false, dp, bw - 12, T.describe(w.tileCode[k], w.tileDay[k])[1]);
 		}
 		float sc = hours.scroll;
-		g.clip(x - 2, y - 2, wd + 4, bh + 4);
+		g.clip(x, y - 2, wd, bh + 4);
+		g.layerBegin(x, y - 2, wd, bh + 4);
 		if (split) {
 			for (int j = 0; j < segs.length; j++) {
 				float sx = x - sc + j * (sw + gap);
@@ -2058,8 +2064,8 @@ public final class Screen {
 			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
 			drawHourBox(k, bx, y, bw, bh, tp, dp);
 		}
-		g.unclip();
 		fadeH(hours, x, y, wd, bh);
+		g.unclip();
 		// v5.00: no lines between the rows (cards on the page).
 	}
 
@@ -2145,14 +2151,15 @@ public final class Screen {
 		for (int i = 0; i < avail; i++) starts[i] = i * step;
 		hours.set(starts, avail * step - gap - wd);
 		hours.area[0] = x; hours.area[1] = y; hours.area[2] = wd; hours.area[3] = h;
-		g.clip(x - 2, y - 2, wd + 4, h + 4);
+		g.clip(x, y - 2, wd, h + 4);
+		g.layerBegin(x, y - 2, wd, h + 4);
 		for (int k = 1; k <= avail; k++) {
 			float bx = x + (k - 1) * step - hours.scroll;
 			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
 			drawMergedBox(k, bx, y, bw, h);
 		}
-		g.unclip();
 		fadeH(hours, x, y, wd, h);
+		g.unclip();
 	}
 
 	/** Landscape, proposal: the same boxes as wide as the middle part, two one over the other, moved up and down. */
@@ -2168,14 +2175,15 @@ public final class Screen {
 		for (int i = 0; i < avail; i++) starts[i] = i * step;
 		hours.set(starts, avail * step - gap - h);
 		hours.area[0] = x; hours.area[1] = y; hours.area[2] = wd; hours.area[3] = h;
-		g.clip(x - 2, y - 2, wd + 4, h + 4);
+		g.clip(x - 2, y, wd + 4, h);
+		g.layerBegin(x - 2, y, wd + 4, h);
 		for (int k = 1; k <= avail; k++) {
 			float by = y + (k - 1) * step - hours.scroll;
 			if (by + bh < y - 4 || by > y + h + 4) continue;
 			drawMergedBox(k, x, by, wd, bh);
 		}
-		g.unclip();
 		fadeV(hours, x, y, wd, h);
+		g.unclip();
 	}
 
 	/** The hours move sideways, or up and down (landscape, merged boxes); turning starts again at the first hour. */
@@ -2399,7 +2407,8 @@ public final class Screen {
 		rain.set(starts, avail * step - gap - wd);
 		rain.area[0] = x; rain.area[1] = y; rain.area[2] = wd; rain.area[3] = h;
 		float hd = 44, pp = Math.min(54, (h - hd) * 0.34f);
-		g.clip(x - 2, y - 2, wd + 4, h + 4);
+		g.clip(x, y - 2, wd, h + 4);
+		g.layerBegin(x, y - 2, wd, h + 4);
 		for (int k = 1; k <= avail; k++) {
 			float bx = x + (k - 1) * step - rain.scroll, cx = bx + bw / 2;
 			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
@@ -2419,8 +2428,8 @@ public final class Screen {
 			String kw = kindWord(kind);
 			ctext(false, fit(false, 22, bw - 12, kw), by + 52, cx, kw, c.dim);
 		}
-		g.unclip();
 		fadeH(rain, x, y, wd, h);
+		g.unclip();
 	}
 
 	/** Farmer mode: the box under X, Y: { 0 hour box / 1 rain box, hour index }; null for none. */
@@ -3855,7 +3864,8 @@ public final class Screen {
 		alerts.set(starts, n * step - gap - wd);
 		alerts.area[0] = x0; alerts.area[1] = y; alerts.area[2] = wd; alerts.area[3] = h;
 		warnArea[0] = x0; warnArea[1] = y; warnArea[2] = wd; warnArea[3] = h;
-		g.clip(x0 - 2, y - 2, wd + 4, h + 4);
+		g.clip(x0, y - 2, wd, h + 4);
+		g.layerBegin(x0, y - 2, wd, h + 4);
 		for (int i = 0; i < n; i++) {
 			float x = x0 + i * step - alerts.scroll;
 			if (x + bw < x0 - 4 || x > x0 + wd + 4) continue;
@@ -3864,8 +3874,8 @@ public final class Screen {
 			else if (i - nl < nq) drawQuakeBox(qs.get(i - nl), x, y, bw, h, f);
 			else drawWarnBox(gs.get(i - nl - nq), x, y, bw, h, f);
 		}
-		g.unclip();
 		fadeH(alerts, x0, y, wd, h);
+		g.unclip();
 		return y + h;
 	}
 
@@ -4476,14 +4486,15 @@ public final class Screen {
 		for (int k = 0; k < n; k++) starts[k] = k * step;
 		days.set(starts, n * step - gap - wd);
 		days.area[0] = x; days.area[1] = top; days.area[2] = wd; days.area[3] = h;
-		g.clip(x - 2, top - 2, wd + 4, h + 4);
+		g.clip(x, top - 2, wd, h + 4);
+		g.layerBegin(x, top - 2, wd, h + 4);
 		for (int k = 0; k < n; k++) {
 			float bx = x + k * step - days.scroll;
 			if (bx + dw < x - 4 || bx > x + wd + 4) continue;
 			drawDayCard(bx, top, k, k == 0 ? T.day1 : k == 1 ? T.day2 : T.weekdayUp(w.dayDates.get(k), true));
 		}
-		g.unclip();
 		fadeH(days, x, top, wd, h);
+		g.unclip();
 	}
 
 	/** Three more days: weekday and date, icon, high / low, chance of rain. */
@@ -4573,7 +4584,8 @@ public final class Screen {
 		info.area[0] = x; info.area[1] = top; info.area[2] = wd; info.area[3] = h;
 		float tp = 31;
 		for (String id : ids) if (!id.equals("r24") && !xbox(id)) tp = fit(true, tp, bw - 16, infoTitle(id));
-		g.clip(x - 2, top - 2, wd + 4, h + 4);
+		g.clip(x, top - 2, wd, h + 4);
+		g.layerBegin(x, top - 2, wd, h + 4);
 		int base = infoIds.size();
 		infoIds.addAll(ids);
 		for (int i = 0; i < ids.size(); i++) {
@@ -4582,8 +4594,8 @@ public final class Screen {
 			infoHits.add(new float[] { base + i, bx * hs, top * hs, bw * hs, h * hs });
 			drawInfoBox(ids.get(i), bx, top, bw, h, tp);
 		}
-		g.unclip();
 		fadeH(info, x, top, wd, h);
+		g.unclip();
 	}
 
 	/**
@@ -4602,7 +4614,8 @@ public final class Screen {
 		grid.area[0] = x; grid.area[1] = top; grid.area[2] = wd; grid.area[3] = h;
 		float tp = 31;
 		for (String id : ids) if (!id.equals("r24") && !xbox(id)) tp = fit(true, tp, bw - 16, infoTitle(id));
-		g.clip(x - 2, top - 2, wd + 4, h + 4);
+		g.clip(x - 2, top, wd + 4, h);
+		g.layerBegin(x - 2, top, wd + 4, h);
 		infoIds = new ArrayList<String>(ids);
 		for (int i = 0; i < ids.size(); i++) {
 			float by = top + (i / 2) * step - grid.scroll;
@@ -4610,8 +4623,8 @@ public final class Screen {
 			infoHits.add(new float[] { i, (x + (i % 2) * (bw + gap)) * hs, by * hs, bw * hs, bh * hs });
 			drawInfoBox(ids.get(i), x + (i % 2) * (bw + gap), by, bw, bh, tp);
 		}
-		g.unclip();
 		fadeV(grid, x, top, wd, h);
+		g.unclip();
 	}
 
 	private String infoTitle(String id) {
