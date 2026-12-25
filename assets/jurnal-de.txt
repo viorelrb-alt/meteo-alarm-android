@@ -1,4 +1,4 @@
-Aktuelle Version: v.2.341 · 25.12.2026
+Aktuelle Version: v.2.342 · 25.12.2026
 » Kurz gesagt, was diese Version bringt:
 »@map Meine Spur|Alle 10 Minuten ein Punkt.
 »@map Geführte Rückkehr|Zurück auf deiner eigenen Spur.

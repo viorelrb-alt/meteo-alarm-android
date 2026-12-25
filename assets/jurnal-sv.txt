@@ -1,4 +1,4 @@
-Nuvarande version: v.2.341 · 25.12.2026
+Nuvarande version: v.2.342 · 25.12.2026
 » Kort sagt, vad den här versionen ger:
 »@map Mitt spår|En punkt var 10:e minut.
 »@map Guidad återfärd|Tillbaka längs ditt eget spår.

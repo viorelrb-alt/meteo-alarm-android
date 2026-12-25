@@ -17,6 +17,15 @@ public final class App extends Application {
 	@Override
 	public void onCreate() {
 		super.onCreate();
+		// v2.342: an exception nobody caught goes into the log (with its place in the code) before the system stops the app
+		final Thread.UncaughtExceptionHandler old = Thread.getDefaultUncaughtExceptionHandler();
+		final Context ap = this;
+		Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() {
+			public void uncaughtException(Thread t, Throwable e) {
+				Log.crash(ap, t, e);
+				if (old != null) old.uncaughtException(t, e);
+			}
+		});
 		try {
 			final Context app = this;
 			BroadcastReceiver r = new BroadcastReceiver() {

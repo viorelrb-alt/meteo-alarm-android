@@ -1,4 +1,4 @@
-Geçerli sürüm: v.2.341 · 25.12.2026
+Geçerli sürüm: v.2.342 · 25.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@map İzim|Her 10 dakikada bir nokta.
 »@map Yönlendirmeli dönüş|Kendi izinden geri.
