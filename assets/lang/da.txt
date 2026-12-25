@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Rejsedagbogen (land, int
 Working out the way…	Beregner ruten…
 Looking for the roads…	Leder efter veje…
 Straight line	Lige linje
+NAVIGATION: the map	NAVIGATION: kortet
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Et stort glaspanel med næste sving; kortet zoomer ind på din gade og følger dig; ruterne beregnes ud fra vores egne kort; søgningen viser kun Europa eller kun USA.
+Ambulance	Ambulance
+Police	Politi
+Fire brigade	Brandvæsen
+Emergency 112	Nødopkald 112
+Gendarmerie	Gendarmeri
+Civil police	Civilpoliti
+The operation of this number is currently uncertain.	Det er i øjeblikket usikkert, om dette nummer virker.
+Emergency numbers	Nødnumre
+Call…	Ring…
+Emergency navigation	Nødnavigation
+Search a street or a place	Søg efter vej eller sted
+It finds streets, not house numbers.	Finder veje, ikke husnumre.
+Name (25 letters at most)	Navn (højst 25 tegn)
+Save the place	Gem stedet
+Saved place	Gemt sted
+Street	Vej
+Car	Bilen
+YOU ARE ON	DU ER PÅ
+Position found	Position fundet
+Waiting for the GPS…	Venter på GPS…
+Waiting for the GPS position…	Venter på GPS-position…
+the map follows you	kortet følger dig
+WALKING WAY	GÅRUTE
+No way found on the roads on the phone	Ingen rute fundet på vejene i telefonen
+Start the guidance	Start vejledning
+Screen off: on	Slukket skærm: til
+Chosen place	Valgt sted
+saved	gemt
+deleted	slettet
+saved here	gemt her
+No internet · the map is on the phone	Intet internet · kortet er på telefonen
+No internet · no map saved	Intet internet · intet gemt kort
+Downloading the map 	Henter kortet 
+Download the map of this area	Hent kortet over området
+The map of this area is not on the phone yet	Kortet over området er endnu ikke på telefonen
+The map comes by itself when there is internet.	Kortet kommer af sig selv, når der er internet.
+Along 	Ad 
+, then 	, derefter 
+no internet	uden internet
+Map and emergency navigation	Kort og nødnavigation
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Den runde kompasknap ved siden af Steder åbner kortet: vejene i telefonen, dit sted, søgning, gårute med vejledning, gemte steder. To fingre zoomer. Den røde SOS-knap åbner nødnavigationen: koordinater, de 3 nærmeste steder, opkald til nødnummeret og Send position.

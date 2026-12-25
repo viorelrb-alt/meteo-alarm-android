@@ -2305,3 +2305,46 @@ The trip diary (country, internet, maps) stays 60 days.	Дневник путо�
 Working out the way…	Рачуна се рута…
 Looking for the roads…	Тражим путеве…
 Straight line	Ваздушна линија
+NAVIGATION: the map	НАВИГАЦИЈА: мапа
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Велики стаклени панел са следећим скретањем; мапа се приближава твојој улици и прати те; руте се рачунају из наших мапа; претрага приказује само Европу или само САД.
+Ambulance	Хитна помоћ
+Police	Полиција
+Fire brigade	Ватрогасци
+Emergency 112	Хитан позив 112
+Gendarmerie	Жандармерија
+Civil police	Цивилна полиција
+The operation of this number is currently uncertain.	Рад овог броја тренутно је неизвестан.
+Emergency numbers	Бројеви за хитне случајеве
+Call…	Позови…
+Emergency navigation	Хитна навигација
+Search a street or a place	Тражи улицу или место
+It finds streets, not house numbers.	Налази улице, не и кућне бројеве.
+Name (25 letters at most)	Назив (највише 25 слова)
+Save the place	Сачувај место
+Saved place	Сачувано место
+Street	Улица
+Car	Ауто
+YOU ARE ON	НАЛАЗИШ СЕ НА
+Position found	Положај пронађен
+Waiting for the GPS…	Чекам GPS…
+Waiting for the GPS position…	Чекам GPS положај…
+the map follows you	мапа те прати
+WALKING WAY	РУТА ПЕШКЕ
+No way found on the roads on the phone	На путевима у телефону није пронађена рута
+Start the guidance	Покрени навигацију
+Screen off: on	Искључен екран: укључено
+Chosen place	Изабрано место
+saved	сачувано
+deleted	обрисано
+saved here	сачувано овде
+No internet · the map is on the phone	Нема интернета · мапа је у телефону
+No internet · no map saved	Нема интернета · нема сачуване мапе
+Downloading the map 	Преузимање мапе 
+Download the map of this area	Преузми мапу подручја
+The map of this area is not on the phone yet	Мапа подручја још није у телефону
+The map comes by itself when there is internet.	Мапа стиже сама кад буде интернета.
+Along 	По 
+, then 	, затим 
+no internet	без интернета
+Map and emergency navigation	Мапа и хитна навигација
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Округло дугме компаса поред Места отвара мапу: улице у телефону, твој положај, претрагу, руту пешке са навигацијом, сачувана места. Два прста зумирају. Црвено дугме SOS отвара хитну навигацију: координате, 3 најближа места, позив на број за хитне случајеве и Пошаљи положај.

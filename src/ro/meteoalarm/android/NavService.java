@@ -137,7 +137,7 @@ public final class NavService extends Service {
 		int ev = NavGuide.NONE;
 		if (g != null) {
 			ev = g.update(lastLa, lastLo, lastBearing, l.hasSpeed() ? l.getSpeed() : 0, lastTime);
-			if (g.offRoute && Nav.mayRetry() && !Nav.towns.isEmpty()) {
+			if (g.offRoute && Nav.picked < 3 && Nav.mayRetry() && !Nav.towns.isEmpty()) {
 				Log.i(this, "NAVIGARE", "în afara traseului: traseu nou");
 				final int again = Nav.picked;
 				Nav.prepare(this, lastLa, lastLo, Nav.towns, null);

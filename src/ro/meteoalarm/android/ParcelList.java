@@ -91,7 +91,11 @@ final class ParcelList {
 		return true;
 	}
 
+	/** v2.328 (Viorel 24.12): the page stays where it is when a parcel is ticked. */
+	private ScrollView listSv;
+
 	void show() {
+		final int keepY = listSv != null && listSv.isAttachedToWindow() ? listSv.getScrollY() : -1;
 		list.clear();
 		list.addAll(Parcels.sorted(act));
 		ticked.retainAll(ids());
@@ -163,10 +167,18 @@ final class ParcelList {
 			}));
 		}
 		final ScrollView sv = new ScrollView(act);
+		listSv = sv;
 		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
 		LinearLayout inner = k.col();
 		inner.setPadding(k.px(16), k.px(4), k.px(16), k.px(16));
 		sv.addView(inner);
+		if (keepY > 0) sv.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				sv.getViewTreeObserver().removeOnPreDrawListener(this);
+				sv.scrollTo(0, keepY);
+				return true;
+			}
+		});
 		// v2.290 (Viorel): in landscape the cards are in TWO columns, as on the Towns page; portrait unchanged.
 		boolean two = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		rows = new Grid(act, two ? 2 : 1, k.px(12));

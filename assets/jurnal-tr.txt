@@ -1,10 +1,10 @@
-Geçerli sürüm: v.2.327 · 24.12.2026
+Geçerli sürüm: v.2.330 · 24.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@map Navigasyon|Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner. Bir sonraki dönüşü gösteren büyük cam panel; harita sokağına yaklaşır ve seni izler; rotalar kendi haritalarımızdan hesaplanır; arama yalnızca Avrupa'yı veya yalnızca ABD'yi gösterir.
-»@city Yerler|Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
+»@map Navigasyon|Yerler'in yanındaki yuvarlak pusula düğmesi haritayı açar: telefondaki sokaklar, yeriniz, arama, yönlendirmeli yürüme rotası, kayıtlı yerler. İki parmak yakınlaştırır. Kırmızı SOS düğmesi acil durum navigasyonunu açar: koordinatlar, en yakın 3 yer, acil durum numarasını arama ve Konumu gönder.
+»@city Yerler|Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir. Bir yeri veya parseli işaretlediğinde liste yerinde kalır. AB dışındaki acil durum numaraları resmî kaynaklarda doğrulandı.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.327
-»» Kısaca, 2.280 – 2.327 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.330
+»» Kısaca, 2.280 – 2.330 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün. İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.

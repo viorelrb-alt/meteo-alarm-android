@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Deník cesty (země, int
 Working out the way…	Počítá se trasa…
 Looking for the roads…	Hledám cesty…
 Straight line	Přímá čára
+NAVIGATION: the map	NAVIGACE: mapa
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Velký skleněný panel s dalším odbočením; mapa se přiblíží na ulici a sleduje vás; trasy se počítají z našich map; hledání ukazuje jen Evropu, nebo jen USA.
+Ambulance	Záchranka
+Police	Policie
+Fire brigade	Hasiči
+Emergency 112	Tísňová linka 112
+Gendarmerie	Četnictvo
+Civil police	Civilní policie
+The operation of this number is currently uncertain.	Funkčnost tohoto čísla je momentálně nejistá.
+Emergency numbers	Tísňová čísla
+Call…	Volat…
+Emergency navigation	Nouzová navigace
+Search a street or a place	Hledat ulici nebo místo
+It finds streets, not house numbers.	Najde ulice, ne čísla domů.
+Name (25 letters at most)	Název (nejvýše 25 znaků)
+Save the place	Uložit místo
+Saved place	Uložené místo
+Street	Ulice
+Car	Auto
+YOU ARE ON	JSTE NA
+Position found	Poloha nalezena
+Waiting for the GPS…	Čekám na GPS…
+Waiting for the GPS position…	Čekám na polohu GPS…
+the map follows you	mapa vás sleduje
+WALKING WAY	TRASA PĚŠKY
+No way found on the roads on the phone	Na silnicích v telefonu nebyla nalezena trasa
+Start the guidance	Spustit navigaci
+Screen off: on	Zhasnutý displej: zap.
+Chosen place	Vybrané místo
+saved	uloženo
+deleted	smazáno
+saved here	uloženo zde
+No internet · the map is on the phone	Bez internetu · mapa je v telefonu
+No internet · no map saved	Bez internetu · žádná uložená mapa
+Downloading the map 	Stahuji mapu 
+Download the map of this area	Stáhnout mapu této oblasti
+The map of this area is not on the phone yet	Mapa této oblasti zatím není v telefonu
+The map comes by itself when there is internet.	Mapa se stáhne sama, až bude internet.
+Along 	Po 
+, then 	, poté 
+no internet	bez internetu
+Map and emergency navigation	Mapa a nouzová navigace
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Kulaté tlačítko s kompasem vedle Míst otevře mapu: ulice v telefonu, vaši polohu, hledání, trasu pěšky s navigací, uložená místa. Dva prsty přibližují. Červené tlačítko SOS otevře nouzovou navigaci: souřadnice, 3 nejbližší místa, volání na tísňové číslo a Odeslat polohu.

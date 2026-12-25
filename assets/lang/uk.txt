@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Щоденник под�
 Working out the way…	Розраховується маршрут…
 Looking for the roads…	Шукаю дороги…
 Straight line	Пряма лінія
+NAVIGATION: the map	НАВІГАЦІЯ: карта
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Велика скляна панель із наступним поворотом; карта наближається до твоєї вулиці й слідує за тобою; маршрути рахуються з наших мап; пошук показує лише Європу або лише США.
+Ambulance	Швидка допомога
+Police	Поліція
+Fire brigade	Пожежна служба
+Emergency 112	Екстрений 112
+Gendarmerie	Жандармерія
+Civil police	Цивільна поліція
+The operation of this number is currently uncertain.	Робота цього номера наразі не гарантована.
+Emergency numbers	Екстрені номери
+Call…	Подзвонити…
+Emergency navigation	Екстрена навігація
+Search a street or a place	Знайти вулицю або місце
+It finds streets, not house numbers.	Знаходить вулиці, а не номери будинків.
+Name (25 letters at most)	Назва (не більше 25 літер)
+Save the place	Зберегти місце
+Saved place	Збережене місце
+Street	Вулиця
+Car	Авто
+YOU ARE ON	ВИ НА
+Position found	Позицію знайдено
+Waiting for the GPS…	Чекаю GPS…
+Waiting for the GPS position…	Чекаю позицію GPS…
+the map follows you	карта слідує за вами
+WALKING WAY	МАРШРУТ ПІШКИ
+No way found on the roads on the phone	На дорогах у телефоні маршрут не знайдено
+Start the guidance	Почати навігацію
+Screen off: on	Екран вимкнено: увімк.
+Chosen place	Вибране місце
+saved	збережено
+deleted	видалено
+saved here	збережено тут
+No internet · the map is on the phone	Немає інтернету · карта в телефоні
+No internet · no map saved	Немає інтернету · немає збереженої карти
+Downloading the map 	Завантаження карти 
+Download the map of this area	Завантажити карту району
+The map of this area is not on the phone yet	Карти району ще немає в телефоні
+The map comes by itself when there is internet.	Карта прийде сама, коли з'явиться інтернет.
+Along 	По 
+, then 	, потім 
+no internet	без інтернету
+Map and emergency navigation	Карта й екстрена навігація
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Кругла кнопка компаса поруч із Місцями відкриває карту: вулиці в телефоні, ваше місце, пошук, маршрут пішки з навігацією, збережені місця. Два пальці змінюють масштаб. Червона кнопка SOS відкриває екстрену навігацію: координати, 3 найближчі місця, дзвінок на екстрений номер і Надіслати позицію.

@@ -2305,3 +2305,46 @@ The trip diary (country, internet, maps) stays 60 days.	Yolculuk günlüğü (ü
 Working out the way…	Rota hesaplanıyor…
 Looking for the roads…	Yollar aranıyor…
 Straight line	Düz çizgi
+NAVIGATION: the map	NAVİGASYON: harita
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Bir sonraki dönüşü gösteren büyük cam panel; harita sokağına yaklaşır ve seni izler; rotalar kendi haritalarımızdan hesaplanır; arama yalnızca Avrupa'yı veya yalnızca ABD'yi gösterir.
+Ambulance	Ambulans
+Police	Polis
+Fire brigade	İtfaiye
+Emergency 112	Acil durum 112
+Gendarmerie	Jandarma
+Civil police	Sivil polis
+The operation of this number is currently uncertain.	Bu numaranın çalışıp çalışmadığı şu anda belirsiz.
+Emergency numbers	Acil numaralar
+Call…	Ara…
+Emergency navigation	Acil durum navigasyonu
+Search a street or a place	Sokak veya yer ara
+It finds streets, not house numbers.	Sokakları bulur, kapı numaralarını bulmaz.
+Name (25 letters at most)	Ad (en fazla 25 harf)
+Save the place	Yeri kaydet
+Saved place	Kayıtlı yer
+Street	Sokak
+Car	Araba
+YOU ARE ON	BULUNDUĞUN YER
+Position found	Konum bulundu
+Waiting for the GPS…	GPS bekleniyor…
+Waiting for the GPS position…	GPS konumu bekleniyor…
+the map follows you	harita seni izler
+WALKING WAY	YÜRÜME ROTASI
+No way found on the roads on the phone	Telefondaki yollarda rota bulunamadı
+Start the guidance	Yönlendirmeyi başlat
+Screen off: on	Ekran kapalı: açık
+Chosen place	Seçilen yer
+saved	kaydedildi
+deleted	silindi
+saved here	buraya kaydedildi
+No internet · the map is on the phone	İnternet yok · harita telefonda
+No internet · no map saved	İnternet yok · kayıtlı harita yok
+Downloading the map 	Harita indiriliyor 
+Download the map of this area	Bölgenin haritasını indir
+The map of this area is not on the phone yet	Bölgenin haritası henüz telefonda değil
+The map comes by itself when there is internet.	Harita, internet olunca kendiliğinden gelir.
+Along 	Boyunca 
+, then 	, sonra 
+no internet	internetsiz
+Map and emergency navigation	Harita ve acil durum navigasyonu
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Yerler'in yanındaki yuvarlak pusula düğmesi haritayı açar: telefondaki sokaklar, yeriniz, arama, yönlendirmeli yürüme rotası, kayıtlı yerler. İki parmak yakınlaştırır. Kırmızı SOS düğmesi acil durum navigasyonunu açar: koordinatlar, en yakın 3 yer, acil durum numarasını arama ve Konumu gönder.

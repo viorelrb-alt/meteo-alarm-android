@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Ceļojuma žurnāls (val
 Working out the way…	Aprēķina maršrutu…
 Looking for the roads…	Meklēju ceļus…
 Straight line	Taisna līnija
+NAVIGATION: the map	NAVIGĀCIJA: karte
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Liels stikla panelis ar nākamo pagriezienu; karte pietuvinās tavai ielai un seko tev; maršruti tiek aprēķināti no mūsu kartēm; meklēšana rāda tikai Eiropu vai tikai ASV.
+Ambulance	Ātrā palīdzība
+Police	Policija
+Fire brigade	Ugunsdzēsēji
+Emergency 112	Ārkārtas numurs 112
+Gendarmerie	Žandarmērija
+Civil police	Civilā policija
+The operation of this number is currently uncertain.	Šī numura darbība pašlaik nav droša.
+Emergency numbers	Ārkārtas numuri
+Call…	Zvanīt…
+Emergency navigation	Ārkārtas navigācija
+Search a street or a place	Meklēt ielu vai vietu
+It finds streets, not house numbers.	Atrod ielas, nevis mājas numurus.
+Name (25 letters at most)	Nosaukums (ne vairāk kā 25 burti)
+Save the place	Saglabāt vietu
+Saved place	Saglabāta vieta
+Street	Iela
+Car	Auto
+YOU ARE ON	TU ESI
+Position found	Atrašanās vieta atrasta
+Waiting for the GPS…	Gaida GPS…
+Waiting for the GPS position…	Gaida GPS pozīciju…
+the map follows you	karte seko tev
+WALKING WAY	MARŠRUTS GĀJĒJIEM
+No way found on the roads on the phone	Telefonā esošajos ceļos maršruts nav atrasts
+Start the guidance	Sākt vadīšanu
+Screen off: on	Izslēgts ekrāns: ieslēgts
+Chosen place	Izvēlētā vieta
+saved	saglabāts
+deleted	dzēsts
+saved here	saglabāts šeit
+No internet · the map is on the phone	Nav interneta · karte ir telefonā
+No internet · no map saved	Nav interneta · nav saglabātas kartes
+Downloading the map 	Lejupielādē karti 
+Download the map of this area	Lejupielādēt apvidus karti
+The map of this area is not on the phone yet	Apvidus kartes telefonā vēl nav
+The map comes by itself when there is internet.	Karte ienāks pati, kad būs internets.
+Along 	Pa 
+, then 	, pēc tam 
+no internet	bez interneta
+Map and emergency navigation	Karte un ārkārtas navigācija
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Apaļā kompasa poga blakus Vietām atver karti: telefonā esošās ielas, tavu atrašanās vietu, meklēšanu, maršrutu gājējiem ar vadīšanu, saglabātās vietas. Divi pirksti maina mērogu. Sarkanā SOS poga atver ārkārtas navigāciju: koordinātas, 3 tuvākās vietas, zvanu uz ārkārtas numuru un Sūtīt pozīciju.

@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Das Reisetagebuch (Land,
 Working out the way…	Route wird berechnet…
 Looking for the roads…	Suche die Straßen…
 Straight line	Luftlinie
+NAVIGATION: the map	NAVIGATION: die Karte
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Ein großes Glasfeld mit der nächsten Abbiegung; die Karte zoomt auf deine Straße und folgt dir; Routen werden aus unseren eigenen Karten berechnet; die Suche zeigt nur Europa oder nur die USA.
+Ambulance	Rettungsdienst
+Police	Polizei
+Fire brigade	Feuerwehr
+Emergency 112	Notruf 112
+Gendarmerie	Gendarmerie
+Civil police	Zivilpolizei
+The operation of this number is currently uncertain.	Ob diese Nummer funktioniert, ist derzeit unsicher.
+Emergency numbers	Notrufnummern
+Call…	Anrufen…
+Emergency navigation	Notfall-Navigation
+Search a street or a place	Straße oder Ort suchen
+It finds streets, not house numbers.	Findet Straßen, keine Hausnummern.
+Name (25 letters at most)	Name (höchstens 25 Zeichen)
+Save the place	Ort speichern
+Saved place	Gespeicherter Ort
+Street	Straße
+Car	Auto
+YOU ARE ON	DU BIST AUF
+Position found	Position gefunden
+Waiting for the GPS…	Warte auf GPS…
+Waiting for the GPS position…	Warte auf die GPS-Position…
+the map follows you	die Karte folgt dir
+WALKING WAY	FUSSWEG
+No way found on the roads on the phone	Auf den Straßen im Telefon wurde kein Weg gefunden
+Start the guidance	Navigation starten
+Screen off: on	Bildschirm aus: an
+Chosen place	Gewählter Ort
+saved	gespeichert
+deleted	gelöscht
+saved here	hier gespeichert
+No internet · the map is on the phone	Kein Internet · die Karte ist im Telefon
+No internet · no map saved	Kein Internet · keine Karte gespeichert
+Downloading the map 	Karte wird geladen 
+Download the map of this area	Karte dieser Gegend laden
+The map of this area is not on the phone yet	Die Karte dieser Gegend ist noch nicht im Telefon
+The map comes by itself when there is internet.	Die Karte kommt von selbst, sobald es Internet gibt.
+Along 	Auf 
+, then 	, dann 
+no internet	ohne Internet
+Map and emergency navigation	Karte und Notfall-Navigation
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Der runde Kompass-Knopf neben Orte öffnet die Karte: die Straßen im Telefon, dein Standort, Suche, Fußweg mit Navigation, gespeicherte Orte. Zwei Finger zoomen. Der rote SOS-Knopf öffnet die Notfall-Navigation: Koordinaten, die 3 nächsten Orte, der Anruf bei der Notrufnummer und Position senden.

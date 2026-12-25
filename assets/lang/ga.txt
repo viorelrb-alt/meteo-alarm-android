@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Coinnítear dialann an t
 Working out the way…	Bealach á ríomh…
 Looking for the roads…	Ag lorg bóithre…
 Straight line	Líne dhíreach
+NAVIGATION: the map	LOINGSEOIREACHT: an léarscáil
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Painéal mór gloine leis an chéad chas eile; zúmálann an léarscáil ar do shráid agus leanann sí thú; ríomhtar na bealaí as ár léarscáileanna féin; ní thaispeánann an cuardach ach an Eoraip nó SAM amháin.
+Ambulance	Otharcharr
+Police	Póilíní
+Fire brigade	Briogáid dóiteáin
+Emergency 112	Éigeandáil 112
+Gendarmerie	Gendarmerie
+Civil police	Póilíní sibhialta
+The operation of this number is currently uncertain.	Níl a fhios an bhfuil an uimhir seo ag obair faoi láthair.
+Emergency numbers	Uimhreacha éigeandála
+Call…	Glaoigh…
+Emergency navigation	Loingseoireacht éigeandála
+Search a street or a place	Cuardaigh sráid nó áit
+It finds streets, not house numbers.	Aimsíonn sé sráideanna, ní uimhreacha tithe.
+Name (25 letters at most)	Ainm (25 litir ar a mhéad)
+Save the place	Sábháil an áit
+Saved place	Áit shábháilte
+Street	Sráid
+Car	Carr
+YOU ARE ON	TÁ TÚ AR
+Position found	Suíomh aimsithe
+Waiting for the GPS…	Ag fanacht leis an GPS…
+Waiting for the GPS position…	Ag fanacht le suíomh GPS…
+the map follows you	leanann an mapa thú
+WALKING WAY	SLÍ ÓN GCOS
+No way found on the roads on the phone	Níor aimsíodh slí ar bhóithre an ghutháin
+Start the guidance	Tosaigh an treoir
+Screen off: on	Scáileán múchta: ar siúl
+Chosen place	Áit roghnaithe
+saved	sábháilte
+deleted	scriosta
+saved here	sábháilte anseo
+No internet · the map is on the phone	Gan idirlíon · tá an mapa ar an nguthán
+No internet · no map saved	Gan idirlíon · gan mapa sábháilte
+Downloading the map 	Ag íoslódáil an mhapa 
+Download the map of this area	Íoslódáil mapa an cheantair
+The map of this area is not on the phone yet	Níl mapa an cheantair ar an nguthán go fóill
+The map comes by itself when there is internet.	Tagann an mapa leis féin nuair a bhíonn idirlíon ann.
+Along 	Ar 
+, then 	, ansin 
+no internet	gan idirlíon
+Map and emergency navigation	Mapa agus loingseoireacht éigeandála
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Osclaíonn an cnaipe cuarach compáis in aice le Bailte an mapa: sráideanna an ghutháin, d'áit, cuardach, slí siúil le treoir, áiteanna sábháilte. Zúmálann dhá mhéar. Osclaíonn an cnaipe dearg SOS an loingseoireacht éigeandála: comhordanáidí, na 3 bhaile is gaire, glaoch ar an uimhir éigeandála agus Seol an suíomh.

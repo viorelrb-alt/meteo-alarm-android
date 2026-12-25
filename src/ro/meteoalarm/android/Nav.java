@@ -167,6 +167,13 @@ final class Nav {
 		guiding = r == null ? "" : towns.get(i).name;
 	}
 
+	/** v2.330: the guidance goes to a place chosen on the map (not one of the 3 towns): the way R, called NAME. */
+	static void followRoute(NavRoute.Route r, String name) {
+		picked = 3;
+		guide = r == null ? null : new NavGuide(r);
+		guiding = r == null ? "" : name;
+	}
+
 	static boolean following() {
 		return NavService.running();
 	}

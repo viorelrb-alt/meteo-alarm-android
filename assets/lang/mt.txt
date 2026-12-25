@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	Id-djarju tal-vjaġġ (p
 Working out the way…	Qed jinħadem ir-rotta…
 Looking for the roads…	Qed infittex it-toroq…
 Straight line	Linja dritta
+NAVIGATION: the map	NAVIGAZZJONI: il-mappa
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Pannell kbir tal-ħġieġ bil-liwja li jmiss; il-mappa toqrob lejn it-triq tiegħek u ssegwik; ir-rotot jinħadmu mill-mapep tagħna; it-tfittxija turi biss l-Ewropa jew biss l-Istati Uniti.
+Ambulance	Ambulanza
+Police	Pulizija
+Fire brigade	Vigili tan-nar
+Emergency 112	Emerġenza 112
+Gendarmerie	Ġendarmerija
+Civil police	Pulizija ċivili
+The operation of this number is currently uncertain.	Il-funzjonament ta' dan in-numru bħalissa mhuwiex ċert.
+Emergency numbers	Numri tal-emerġenza
+Call…	Ċempel…
+Emergency navigation	Navigazzjoni ta' emerġenza
+Search a street or a place	Fittex triq jew post
+It finds streets, not house numbers.	Isib toroq, mhux numri tad-djar.
+Name (25 letters at most)	Isem (massimu 25 ittra)
+Save the place	Issejvja l-post
+Saved place	Post issejvjat
+Street	Triq
+Car	Karozza
+YOU ARE ON	INT FUQ
+Position found	Pożizzjoni misjuba
+Waiting for the GPS…	Nistenna l-GPS…
+Waiting for the GPS position…	Nistenna l-pożizzjoni GPS…
+the map follows you	il-mappa issegwik
+WALKING WAY	ROTTA MIXJA
+No way found on the roads on the phone	Ma nstabet ebda rotta fit-toroq tat-telefon
+Start the guidance	Ibda l-gwida
+Screen off: on	Skrin mitfi: attiv
+Chosen place	Post magħżul
+saved	issejvjat
+deleted	mneħħi
+saved here	issejvjat hawn
+No internet · the map is on the phone	Bla internet · il-mappa hi fit-telefon
+No internet · no map saved	Bla internet · ebda mappa maħżuna
+Downloading the map 	Qed titniżżel il-mappa 
+Download the map of this area	Niżżel il-mappa taż-żona
+The map of this area is not on the phone yet	Il-mappa taż-żona għadha mhix fit-telefon
+The map comes by itself when there is internet.	Il-mappa tiġi weħidha meta jkun hemm internet.
+Along 	Fuq 
+, then 	, imbagħad 
+no internet	bla internet
+Map and emergency navigation	Mappa u navigazzjoni ta' emerġenza
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Il-buttuna tonda tal-boxxla ħdejn Lokalitajiet tiftaħ il-mappa: it-toroq fit-telefon, il-pożizzjoni tiegħek, tfittxija, rotta mixja bil-gwida, postijiet maħżuna. Żewġ swabaʼ jiżżumjaw. Il-buttuna ħamra SOS tiftaħ in-navigazzjoni ta' emerġenza: koordinati, l-eqreb 3 lokalitajiet, it-telefonata lin-numru ta' emerġenza u Ibgħat il-pożizzjoni.

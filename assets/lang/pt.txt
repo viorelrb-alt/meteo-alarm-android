@@ -2371,3 +2371,46 @@ The trip diary (country, internet, maps) stays 60 days.	O diário da viagem (pa�
 Working out the way…	A calcular o trajeto…
 Looking for the roads…	A procurar as estradas…
 Straight line	Linha reta
+NAVIGATION: the map	NAVEGAÇÃO: o mapa
+A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Um grande painel de vidro com a próxima curva; o mapa aproxima-se da tua rua e segue-te; os trajetos são calculados com os nossos mapas; a pesquisa mostra só a Europa ou só os EUA.
+Ambulance	Ambulância
+Police	Polícia
+Fire brigade	Bombeiros
+Emergency 112	Emergência 112
+Gendarmerie	Gendarmaria
+Civil police	Polícia civil
+The operation of this number is currently uncertain.	O funcionamento deste número é incerto neste momento.
+Emergency numbers	Números de emergência
+Call…	Ligar…
+Emergency navigation	Navegação de emergência
+Search a street or a place	Procurar uma rua ou um local
+It finds streets, not house numbers.	Encontra ruas, não números de porta.
+Name (25 letters at most)	Nome (no máximo 25 letras)
+Save the place	Guardar o local
+Saved place	Local guardado
+Street	Rua
+Car	Carro
+YOU ARE ON	ESTÁS EM
+Position found	Posição encontrada
+Waiting for the GPS…	À espera do GPS…
+Waiting for the GPS position…	À espera da posição GPS…
+the map follows you	o mapa segue-te
+WALKING WAY	ROTA A PÉ
+No way found on the roads on the phone	Nenhuma rota nas estradas do telemóvel
+Start the guidance	Iniciar a orientação
+Screen off: on	Ecrã desligado: ativo
+Chosen place	Local escolhido
+saved	guardado
+deleted	apagado
+saved here	guardado aqui
+No internet · the map is on the phone	Sem internet · o mapa está no telemóvel
+No internet · no map saved	Sem internet · sem mapa guardado
+Downloading the map 	A transferir o mapa 
+Download the map of this area	Transferir o mapa da zona
+The map of this area is not on the phone yet	O mapa da zona ainda não está no telemóvel
+The map comes by itself when there is internet.	O mapa chega sozinho quando houver internet.
+Along 	Por 
+, then 	, depois 
+no internet	sem internet
+Map and emergency navigation	Mapa e navegação de emergência
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	O botão redondo da bússola junto a Locais abre o mapa: as ruas do telemóvel, a tua posição, pesquisa, rota a pé com orientação, locais guardados. Dois dedos fazem zoom. O botão vermelho SOS abre a navegação de emergência: coordenadas, os 3 locais mais próximos, a chamada para o número de emergência e Enviar posição.

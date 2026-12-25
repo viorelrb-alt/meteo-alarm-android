@@ -1,10 +1,10 @@
-Versione attuale: v.2.327 · 24.12.2026
+Versione attuale: v.2.330 · 24.12.2026
 » In breve, cosa porta questa versione:
-»@map Navigazione|Percorsi su strada verso le 3 località più vicine, con freccia, distanza e coordinate, dal pulsante della bussola; guida a schermo spento; il numero di emergenza del tuo paese; le strade della zona si scaricano da sole quando c'è internet. Un grande pannello di vetro con la prossima svolta; la mappa si avvicina alla tua strada e ti segue; i percorsi sono calcolati dalle nostre mappe; la ricerca mostra solo l'Europa o solo gli USA.
-»@city Località|Se scrivi una località di un altro paese, l'app cambia paese da sola; il pulsante del paese mostra un suggerimento; la casella di download dice cosa si scarica e ha Riprova.
+»@map Navigazione|Il pulsante rotondo con la bussola accanto a Luoghi apre la mappa: le vie nel telefono, la tua posizione, la ricerca, un percorso a piedi con guida, i luoghi salvati. Due dita fanno zoom. Il pulsante rosso SOS apre la navigazione di emergenza: coordinate, i 3 luoghi più vicini, la chiamata al numero di emergenza e Invia la posizione.
+»@city Località|Se scrivi una località di un altro paese, l'app cambia paese da sola; il pulsante del paese mostra un suggerimento; la casella di download dice cosa si scarica e ha Riprova. L'elenco resta fermo quando spunti una località o una parcella. I numeri di emergenza fuori dall'UE sono verificati su fonti ufficiali.
 =- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.327
-»» In breve, cosa portano le versioni 2.280 – 2.327:
+»? Vedi tutti i dettagli|Dettagli · v.2.330
+»» In breve, cosa portano le versioni 2.280 – 2.330:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto. In orizzontale le parcelle sono su due colonne.
 »»@city Località|Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini. Città e paesi d'Europa e degli Stati Uniti sono nell'app (Overture Maps, OpenStreetMap); quando scegli un paese, si scaricano solo le sue località più piccole. Per un nome errato ricevi suggerimenti. Se scrivi una località di un altro paese, l'app cambia paese da sola; il pulsante del paese mostra un suggerimento; la casella di download dice cosa si scarica e ha Riprova.
 »»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe. Aggiungi una località all'estero e l'app scarica le sue strade, la regione e le località del paese. Senza internet vedi dove sei e la direzione verso la località più vicina. Un download mostra la percentuale, continua fuori dall'app con una notifica e riparte da solo quando torna internet.
