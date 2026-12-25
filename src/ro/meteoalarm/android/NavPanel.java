@@ -443,7 +443,8 @@ final class NavPanel extends View {
 		if (ordinary) return activeGuide();
 		NavRoute.Route r = pick < 3 ? Nav.routes[pick] : null;
 		if (r == null) return null;
-		if (Nav.guide != null && Nav.picked == pick && Nav.guide.route == r) return Nav.guide;
+		NavGuide gd = Nav.guide; // v2.343: one read (another thread can clear it)
+		if (gd != null && Nav.picked == pick && gd.route == r) return gd;
 		if (shown == null || shownFor != r) {
 			shown = new NavGuide(r);
 			shownFor = r;
@@ -817,13 +818,16 @@ final class NavPanel extends View {
 
 	// --- The map ----------------------------------------------------------------------------------------------
 
+	/** only for the probes (v2.343) */
+	static Runnable midDraw;
 	private double[] wayBox;
 	private List<NavRoute.Way> boxFor;
 
-	private void boxes() {
+	/** v2.343: gives back the list the boxes were made for; the drawing uses THIS list, never Nav.ways again (another thread swaps it while the relief is drawn) */
+	private List<NavRoute.Way> boxes() {
 		List<NavRoute.Way> w = Nav.ways;
-		if (w == boxFor && wayBox != null) return;
-		wayBox = new double[w.size() * 4];
+		if (w == boxFor && wayBox != null) return w;
+		double[] bx = new double[w.size() * 4];
 		for (int i = 0; i < w.size(); i++) {
 			NavRoute.Way y = w.get(i);
 			double a = 90, b = 180, c = -90, d = -180;
@@ -833,12 +837,14 @@ final class NavPanel extends View {
 				b = Math.min(b, y.lon[j]);
 				d = Math.max(d, y.lon[j]);
 			}
-			wayBox[4 * i] = a;
-			wayBox[4 * i + 1] = b;
-			wayBox[4 * i + 2] = c;
-			wayBox[4 * i + 3] = d;
+			bx[4 * i] = a;
+			bx[4 * i + 1] = b;
+			bx[4 * i + 2] = c;
+			bx[4 * i + 3] = d;
 		}
+		wayBox = bx;
 		boxFor = w;
+		return w;
 	}
 
 	private double mLa, mLo, mpp, mCos;
@@ -874,7 +880,8 @@ final class NavPanel extends View {
 			b = Math.min(b, r.lon[i]);
 			d = Math.max(d, r.lon[i]);
 		}
-		if (ordinary && (scr == S_TRAIL || scr == S_STOP) && Nav.trail != null) for (Trail.Pt q : Nav.trail.pts) {
+		Trail tq = Nav.trail; // v2.343: one read
+		if (ordinary && (scr == S_TRAIL || scr == S_STOP) && tq != null) for (Trail.Pt q : tq.pts) {
 			a = Math.min(a, q.la);
 			c = Math.max(c, q.la);
 			b = Math.min(b, q.lo);
@@ -919,7 +926,7 @@ final class NavPanel extends View {
 	private void drawMap(Canvas c, NavRoute.Route r, CompassPanel.Town to, float u, int ink, int dim, int accent, int red) {
 		if (Double.isNaN(lat)) return;
 		fitMap(r, to);
-		boxes();
+		List<NavRoute.Way> ws = boxes();
 		double s = mLa - map.height() / 2 * mpp / 110540, n = mLa + map.height() / 2 * mpp / 110540;
 		double w = mLo - map.width() / 2 * mpp / (111320 * mCos), e = mLo + map.width() / 2 * mpp / (111320 * mCos);
 		try {
@@ -927,7 +934,7 @@ final class NavPanel extends View {
 		} catch (Throwable x) {
 			drawFail("relieful", x); // v2.342: a failure of the relief must not stop the app: the map is drawn without it
 		}
-		List<NavRoute.Way> ws = Nav.ways;
+		if (midDraw != null) midDraw.run(); // only for the probes: lets another thread swap Nav.ways here
 		int[] colors = dark ? new int[] { 0xFF39465C, 0xFF46546C, 0xFF4B5A74, 0xFF5B6B86, 0xFF6A7B97, 0xFF7C8DAA, 0xFF8EA0BD }
 				: new int[] { 0xFFB9C2D0, 0xFFA9B4C6, 0xFFB4BFD0, 0xFF9AA7BC, 0xFF8895AE, 0xFF7886A1, 0xFF687892 };
 		float[] widths = { 3, 4, 4, 6, 8, 10, 12 };

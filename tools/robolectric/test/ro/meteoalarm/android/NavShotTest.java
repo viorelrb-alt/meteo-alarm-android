@@ -125,8 +125,20 @@ public class NavShotTest {
 					for (int k = 0; k < 40 && Nav.working; k++) Thread.sleep(100);
 					org.robolectric.shadows.ShadowLooper.idleMainLooper();
 				}
-				if (sc.equals("pos")) {
+				if (sc.equals("pos") || sc.equals("race")) {
 					set(p, "scr", 0);
+					if (sc.equals("race")) {
+						// v2.343: the roads arrive from another thread while the relief is being drawn (the stop of 25.12 16:06)
+						final java.util.List<ro.meteoalarm.android.core.NavRoute.Way> real = Nav.ways;
+						if (real.isEmpty()) throw new IllegalStateException("race needs -Dstreets");
+						Nav.ways = new java.util.ArrayList<ro.meteoalarm.android.core.NavRoute.Way>();
+						NavPanel.midDraw = new Runnable() {
+							public void run() {
+								Nav.ways = real;
+								NavPanel.midDraw = null;
+							}
+						};
+					}
 				} else if (sc.equals("nav")) {
 					set(NavService.class, "on", true);
 					Nav.setOn(ctx, true);

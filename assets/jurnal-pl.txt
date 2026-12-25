@@ -1,4 +1,4 @@
-Obecna wersja: v.2.342 · 25.12.2026
+Obecna wersja: v.2.343 · 25.12.2026
 » W skrócie, co przynosi ta wersja:
 »@map Mój ślad|Punkt co 10 minut.
 »@map Prowadzony powrót|Z powrotem własnym śladem.
