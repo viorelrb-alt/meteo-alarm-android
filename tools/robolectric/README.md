@@ -1,0 +1,27 @@
+# Robolectric: draw the app's screens on a PC
+
+Not part of the app (nothing here goes into the APK). It draws a window of the app on a PC, as PNG, so layout
+errors show before a phone is needed. Used for "Liste de localități" (v2.334): portrait, landscape, large text, light and dark.
+
+## Once
+```
+cd tools/robolectric
+mvn -B dependency:copy-dependencies -DoutputDirectory=lib     # needs repo1.maven.org (Robolectric 4.14.1, android-all 13 and 15)
+```
+`maven.google.com` / `dl.google.com` are not reachable from the cloud, so `androidx.test` is not downloaded: the few classes
+Robolectric asks for are small stand-ins in `stub/` (compiled by `run.sh`). `pom.xml` excludes the androidx.test artifacts.
+
+## Each time
+```
+./build.sh                      # in the repo root: build/classes and the APK (assets are read from the APK)
+tools/robolectric/run.sh /tmp/a 1080 2340 2.75 1 false     # out, width px, height px, density, text scale, dark
+```
+Writes `/tmp/a-1main.png` (the window) and `/tmp/a-2pick.png` (the "Add a country" sheet). For landscape pass 2340 1080.
+
+## What it does and does not draw
+- Draws: layouts, columns, text sizes, themes, the dialogs of `ListsPanel`; sample data (a report, two lists) is put in `ShotTest`.
+- Does not draw: the main screen, the map and compass canvases, GPS/sensors, real downloads, TalkBack.
+- The density of the test is always xxhdpi (3.0), whatever DENSITY says: tablets must be given a larger width in px.
+- A window turned while open is not reliable in the test (Robolectric lays the window out twice at different sizes);
+  to see landscape start the test in landscape.
+- `ShotTest.java` is a template: for another screen replace `ListsPanel` and the data.
