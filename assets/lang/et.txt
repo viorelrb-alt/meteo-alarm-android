@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Kustuta koht
 Delete the place?	Kas kustutada koht?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Salvestatud koht kustutatakse prügikastiga pärast küsimust. Kohtade loendid uuenevad ise GitHubist.
+Town lists	Kohtade nimekirjad
+Check, add and delete the lists of countries	Kontrolli, lisa ja kustuta riikide nimekirju
+Checked and saved on the phone	Kontrollitud ja telefoni salvestatud
+Delete the list: 	Kustuta nimekiri: 
+Check now	Kontrolli kohe
+Checking the lists…	Kontrollin nimekirju…
+checked	kontrollitud
+The lists on the phone work now too. The check runs by itself when the internet is back.	Telefoni nimekirjad töötavad ka praegu. Kontroll tehakse ise, kui internet tagasi tuleb.
+A download is going on	Allalaadimine käib
+Try again in a moment.	Proovi hetke pärast uuesti.
+The check did not work	Kontroll ei õnnestunud
+Checked now, 	Just kontrollitud, 
+could not be taken	ei õnnestunud kätte saada
+new list	uus nimekiri
+All the lists are up to date.	Kõik nimekirjad on ajakohased.
+Check again	Kontrolli uuesti
+The lists are up to date	Nimekirjad on ajakohased
+Last check: 	Viimane kontroll: 
+source: the project's GitHub	allikas: projekti GitHub
+The lists on the phone	Telefoni nimekirjad
+Download failed: 	Allalaadimine ebaõnnestus: 
+Checking…	Kontrollin…
+Add a country	Lisa riik
+On the phone	Telefonis
+country	riik
+countries	riiki
+downloading · 	laen alla · 
+places	kohta
+list from 	nimekiri kuupäevast 
+In the app · not deleted	Rakenduses · ei kustutata
+Added by you	Sinu lisatud
+Downloaded on arrival · 60 days	Alla laaditud saabumisel · 60 päeva
+Delete the list of 	Kustuta nimekiri: 
+The towns you saved stay. The list does not come back by itself.	Sinu salvestatud kohad jäävad. Nimekiri ei tule ise tagasi.
+Download automatically when I arrive in another country	Laadi automaatselt alla, kui jõuan teise riiki
+Only with internet. A list is deleted after 60 days without use.	Ainult internetiga. Nimekiri kustutatakse 60 päeva kasutamata jätmise järel.
+Search the country	Otsi riiki
+The list is downloaded now, so you have it without internet	Nimekiri laaditakse nüüd alla, et see oleks ka ilma internetita
+Best on Wi-Fi.	Parim Wi-Fi kaudu.
+The list of countries comes with internet.	Riikide nimekiri tuleb internetiga.
+No country with this name.	Sellise nimega riiki pole.
+on the phone	telefonis
+Choose the countries	Vali riigid
+United States	Ameerika Ühendriigid
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Kohad › Kohtade nimekirjad: riigid, mille nimekirjad on telefonis. Kontrolli kohe loeb GitHubi otsekohe ja ütleb, mis muutus. Lisa riik laadib nimekirja alla enne reisi; prügikast kustutab selle (sinu salvestatud kohad jäävad). Saabumisel ise tulnud nimekiri kustutatakse 60 päeva kasutamata jätmise järel; lüliti lülitab selle allalaadimise välja.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Kohtade nimekirjad: Overture Maps Foundation, OpenStreetMapi kaasautorid (ODbL); asukohad kontrollitud GeoNamesi (CC BY 4.0) ja Wikidataga (CC0).

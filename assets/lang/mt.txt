@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Ħassar il-post
 Delete the place?	Tħassar il-post?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Post salvat jitħassar bil-borża tal-iskart, wara mistoqsija. Il-listi tal-postijiet jaġġornaw lilhom infushom minn GitHub.
+Town lists	Listi tal-postijiet
+Check, add and delete the lists of countries	Iċċekkja, żid u neħħi l-listi tal-pajjiżi
+Checked and saved on the phone	Iċċekkjati u ssejvjati fuq it-telefon
+Delete the list: 	Neħħi l-lista: 
+Check now	Iċċekkja issa
+Checking the lists…	Qed nikkontrolla l-listi…
+checked	iċċekkjati
+The lists on the phone work now too. The check runs by itself when the internet is back.	Il-listi fuq it-telefon jaħdmu wkoll issa. Iċ-ċekk isir weħdu meta jerġa' jiġi l-internet.
+A download is going on	Download għaddej
+Try again in a moment.	Erġa' pprova mhux dalwaqt.
+The check did not work	Iċ-ċekk ma ħadimx
+Checked now, 	Iċċekkjat issa stess, 
+could not be taken	ma setgħetx tinkiseb
+new list	lista ġdida
+All the lists are up to date.	Il-listi kollha huma aġġornati.
+Check again	Iċċekkja mill-ġdid
+The lists are up to date	Il-listi huma aġġornati
+Last check: 	L-aħħar ċekk: 
+source: the project's GitHub	sors: il-GitHub tal-proġett
+The lists on the phone	Il-listi fuq it-telefon
+Download failed: 	Id-download falla: 
+Checking…	Qed niċċekkja…
+Add a country	Żid pajjiż
+On the phone	Fuq it-telefon
+country	pajjiż
+countries	pajjiżi
+downloading · 	qed jitniżżel · 
+places	postijiet
+list from 	lista minn 
+In the app · not deleted	Fl-app · ma titneħħiex
+Added by you	Miżjud minnek
+Downloaded on arrival · 60 days	Imniżżel mal-wasla · 60 jum
+Delete the list of 	Neħħi l-lista ta' 
+The towns you saved stay. The list does not come back by itself.	Il-postijiet li ssejvjajt jibqgħu. Il-lista ma terġax tiġi weħidha.
+Download automatically when I arrive in another country	Niżżel awtomatikament meta nasal f'pajjiż ieħor
+Only with internet. A list is deleted after 60 days without use.	Bl-internet biss. Lista titneħħa wara 60 jum bla użu.
+Search the country	Fittex il-pajjiż
+The list is downloaded now, so you have it without internet	Il-lista qed titniżżel issa, biex ikollok anke mingħajr internet
+Best on Wi-Fi.	L-aħjar bil-Wi-Fi.
+The list of countries comes with internet.	Il-lista tal-pajjiżi tiġi mal-internet.
+No country with this name.	L-ebda pajjiż b'dan l-isem.
+on the phone	fuq it-telefon
+Choose the countries	Agħżel il-pajjiżi
+United States	L-Istati Uniti
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Postijiet › Listi tal-postijiet: il-pajjiżi li l-listi tagħhom huma fuq it-telefon. Iċċekkja issa taqra l-GitHub minnufih u tgħid x'inbidel. Żid pajjiż iniżżel lista qabel vjaġġ; il-kodar tal-iskart ineħħiha (il-postijiet issejvjati tiegħek jibqgħu). Lista li waslet weħidha mal-wasla titneħħa wara 60 jum bla użu; il-bidla tqafflu dan id-download.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listi tal-postijiet: Overture Maps Foundation, kontributuri ta' OpenStreetMap (ODbL); pożizzjonijiet iċċekkjati b'GeoNames (CC BY 4.0) u Wikidata (CC0).

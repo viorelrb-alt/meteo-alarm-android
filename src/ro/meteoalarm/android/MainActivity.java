@@ -447,6 +447,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("Language: at the first start the phone's language (when the app has it, else English), then the one chosen in ⚙︎ › Language.",
 						"Limba: la prima pornire limba telefonului (dacă aplicația o are, altfel engleza), apoi cea aleasă în ⚙︎ › Limba.") + "\n\n"
 				+ Tr.t("Weather icons: Classic: “Coloured weather icons collection”, titusurya (magnific.com), free vectors. Glossy, Flat, Realistic, Atmospheric and Outline: made with Google Gemini, adapted for the app.", "Iconurile vremii: Clasic: “Coloured weather icons collection”, titusurya (magnific.com), vectori gratuiți. Lucios, Plat, Realist, Atmosferic și Contur: create cu Google Gemini, adaptate pentru aplicație.") + "\n\n"
+				+ Tr.t("Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).",
+						"Listele de localități: Overture Maps Foundation, contribuitorii OpenStreetMap (ODbL); pozițiile verificate cu GeoNames (CC BY 4.0) și Wikidata (CC0).") + "\n\n"
 				+ Tr.t("Sensors: the app reads the battery state (night clock while charging), the phone's light sensor with ⚙︎ › Theme › Automatic (phone sensor), and the compass, which turns the wind arrow with the phone. What the phone does not have is turned off. Nothing leaves the phone.",
 						"Senzori: aplicația citește starea bateriei (ceasul de noapte la încărcare), senzorul de lumină al telefonului cu ⚙︎ › Temă › Automat (senzor telefon) și busola, care rotește săgeata vântului după telefon. Ce nu are telefonul se dezactivează. Nimic nu pleacă de pe telefon.") + "\n\n"
 				+ Tr.t("Updates: ", "Actualizări: ") + Updater.howTo(en) + " "
@@ -4073,6 +4075,14 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		};
 		// v2.211 (Viorel): "Towns" is a menu row (as Earthquakes), above the starred towns.
 		p.subLink("houses", Tr.t("Towns", "Localități"), Tr.t("Search, add and delete towns", "Caută, adaugă și șterge localități"), towns);
+		// v2.333 (Viorel 25.12): the lists of localities of the countries, checked and kept on the phone
+		p.subLink("list", Tr.t("Town lists", "Liste de localități"), Tr.t("Check, add and delete the lists of countries", "Verifică, adaugă și șterge listele țărilor"), new Runnable() {
+			public void run() {
+				settings.hide();
+				new ListsPanel(MainActivity.this, s.dark, android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Regular.ttf"),
+						android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"), view.screen).show();
+			}
+		});
 		if (eu) {
 			favStars(p, "favs", towns);
 		}
@@ -5285,6 +5295,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Când adaugi o localitate din altă țară, aplicația întreabă dacă descarcă străzile ei, harta regiunii și localitățile țării. Fără internet îți vezi poziția pe harta desenată și direcția spre cea mai apropiată localitate, în linie dreaptă. Se șterg odată cu localitatea."));
 		help.entry(mini("city"), Tr.t("Towns that stay", "Localități care rămân"), Tr.t("The first town is always the one you are in. The towns you added and those where you spent 24 hours in all stay in the list; only you delete them.",
 				"Prima localitate e mereu cea în care te afli. Localitățile adăugate de tine și cele în care ai stat în total 24 de ore rămân în listă; doar tu le ștergi."));
+		help.entry(mini("city"), Tr.t("Town lists", "Liste de localități"), Tr.t("⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.",
+				"⚙︎ › Locații › Liste de localități: țările ale căror liste sunt în telefon. Verifică acum citește GitHub pe loc și spune ce s-a schimbat. Adaugă o țară descarcă o listă înainte de drum; coșul o șterge (localitățile tale salvate rămân). O listă venită singură la sosire se șterge după 60 de zile fără folosire; comutatorul oprește acea descărcare."));
 		help.entry(mini("city"), Tr.t("Towns in ⚙︎", "Localități în ⚙︎"), Tr.t("The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.",
 				"Prima casetă din ⚙︎ (cu modul fermier: Localități & Parcele, cu Parcele în ea). Un rând cu localitatea afișată; ▾ deschide celelalte localități cu ecran principal. Debifarea unei stele șterge localitatea și ecranul ei (cât rămân 2 sau mai multe; ultima e gri și rămâne). Rândul Localități de deasupra deschide lista; pe harta ei, Județ ▾ caută într-un singur județ."));
 		help.entry(mini("swipe"), Tr.t("Left / right on the weather now", "Stânga / dreapta pe vremea de acum"), Tr.t("The next or the previous town of the list (then the parcels); the dots show where you are. With 2 or more towns their tabs show under the name (in farmer mode also the parcels). On another town, a tap on its name opens the list.",

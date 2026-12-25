@@ -1,10 +1,9 @@
-Current version: v.2.332 · 25.12.2026
+Current version: v.2.333 · 25.12.2026
 » In short, what this version brings:
-»@map Navigation|The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position. The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there. A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.
-»@city Towns|Typing a town of another country switches the country by itself; the country button shows a hint; the download box says what is downloading and has Retry. The list stays in place when you tick a town or a parcel. The emergency numbers outside the EU, checked on official sources.
+»@city Town lists|Settings › Locations › Town lists: the countries on the phone with each list's date; Check now looks on GitHub at once; Add a country downloads a list before a trip; the bin deletes it. The download on arrival can be turned off.
 =- Design|minor improvements.
-»? See all details|Details · v.2.331
-»» In short, what versions 2.280 – 2.331 bring:
+»? See all details|Details · v.2.332
+»» In short, what versions 2.280 – 2.332 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them. The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions. Typing a town of another country switches the country by itself; the country button shows a hint; the download box says what is downloading and has Retry.
 »»@map Maps|Layers, legend and ▶ the same on all maps. Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality. A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.

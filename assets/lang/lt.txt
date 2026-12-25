@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Ištrinti vietą
 Delete the place?	Ištrinti vietą?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Išsaugota vieta ištrinama šiukšliadėže po klausimo. Vietovių sąrašai atsinaujina patys iš GitHub.
+Town lists	Vietovių sąrašai
+Check, add and delete the lists of countries	Tikrink, pridėk ir ištrink šalių sąrašus
+Checked and saved on the phone	Patikrinta ir išsaugota telefone
+Delete the list: 	Ištrinti sąrašą: 
+Check now	Tikrinti dabar
+Checking the lists…	Tikrinu sąrašus…
+checked	patikrinta
+The lists on the phone work now too. The check runs by itself when the internet is back.	Sąrašai telefone veikia ir dabar. Patikra įvyks pati, kai grįš internetas.
+A download is going on	Vyksta atsisiuntimas
+Try again in a moment.	Pabandyk dar kartą po akimirkos.
+The check did not work	Patikra nepavyko
+Checked now, 	Ką tik patikrinta, 
+could not be taken	nepavyko gauti
+new list	naujas sąrašas
+All the lists are up to date.	Visi sąrašai atnaujinti.
+Check again	Tikrinti iš naujo
+The lists are up to date	Sąrašai atnaujinti
+Last check: 	Paskutinė patikra: 
+source: the project's GitHub	šaltinis: projekto GitHub
+The lists on the phone	Sąrašai telefone
+Download failed: 	Atsisiuntimas nepavyko: 
+Checking…	Tikrinu…
+Add a country	Pridėti šalį
+On the phone	Telefone
+country	šalis
+countries	šalys
+downloading · 	siunčiama · 
+places	vietovių
+list from 	sąrašas iš 
+In the app · not deleted	Programėlėje · netrinama
+Added by you	Pridėjai tu
+Downloaded on arrival · 60 days	Atsisiųsta atvykus · 60 dienų
+Delete the list of 	Ištrinti sąrašą: 
+The towns you saved stay. The list does not come back by itself.	Tavo išsaugotos vietos lieka. Sąrašas pats negrįš.
+Download automatically when I arrive in another country	Atsisiųsti automatiškai, kai atvykstu į kitą šalį
+Only with internet. A list is deleted after 60 days without use.	Tik su internetu. Sąrašas ištrinamas po 60 dienų be naudojimo.
+Search the country	Ieškoti šalies
+The list is downloaded now, so you have it without internet	Sąrašas siunčiamas dabar, kad turėtum jį ir be interneto
+Best on Wi-Fi.	Geriausia per Wi-Fi.
+The list of countries comes with internet.	Šalių sąrašas ateina su internetu.
+No country with this name.	Šalies tokiu pavadinimu nėra.
+on the phone	telefone
+Choose the countries	Pasirinkti šalis
+United States	Jungtinės Valstijos
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Vietos › Vietovių sąrašai: šalys, kurių sąrašai yra telefone. „Tikrinti dabar“ iškart perskaito GitHub ir pasako, kas pasikeitė. „Pridėti šalį“ atsisiunčia sąrašą prieš kelionę; šiukšlinė jį ištrina (tavo išsaugotos vietos lieka). Atvykus pats atėjęs sąrašas ištrinamas po 60 dienų be naudojimo; jungiklis išjungia šį atsisiuntimą.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Vietovių sąrašai: Overture Maps Foundation, OpenStreetMap bendradarbiai (ODbL); padėtys patikrintos su GeoNames (CC BY 4.0) ir Wikidata (CC0).

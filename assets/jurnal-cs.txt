@@ -1,10 +1,9 @@
-Současná verze: v.2.332 · 25.12.2026
+Současná verze: v.2.333 · 25.12.2026
 » Stručně, co přináší tato verze:
-»@map Navigace|Kulaté tlačítko s kompasem vedle Míst otevře mapu: ulice v telefonu, vaši polohu, hledání, trasu pěšky s navigací, uložená místa. Dva prsty přibližují. Červené tlačítko SOS otevře nouzovou navigaci: souřadnice, 3 nejbližší místa, volání na tísňové číslo a Odeslat polohu. Zobrazí se i budovy, kde je máme. Z obrazovky obce otevře tlačítko mapy její mapu, i když tam nejsi. Uložené místo se smaže košem po potvrzení. Seznamy obcí se samy aktualizují z GitHubu.
-»@city Obce|Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu. Seznam zůstane na místě, když zaškrtnete obec nebo parcelu. Tísňová čísla mimo EU jsou ověřena v oficiálních zdrojích.
+»@city Seznamy míst|Nastavení › Místa › Seznamy míst: země v telefonu s datem každého seznamu; Zkontrolovat teď se hned podívá na GitHub; Přidat zemi stáhne seznam před cestou; koš ho smaže. Stahování po příjezdu lze vypnout.
 =- Design|drobná vylepšení.
-»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.331
-»» Stručně, co přinášejí verze 2.280 – 2.331:
+»? Zobrazit všechny podrobnosti|Podrobnosti · v.2.332
+»» Stručně, co přinášejí verze 2.280 – 2.332:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
 »»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy. Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci. Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.

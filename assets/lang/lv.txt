@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Dzēst vietu
 Delete the place?	Vai dzēst vietu?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Saglabāto vietu dzēš ar miskasti pēc jautājuma. Vietu saraksti paši atjaunojas no GitHub.
+Town lists	Vietu saraksti
+Check, add and delete the lists of countries	Pārbaudi, pievieno un dzēs valstu sarakstus
+Checked and saved on the phone	Pārbaudīti un saglabāti tālrunī
+Delete the list: 	Dzēst sarakstu: 
+Check now	Pārbaudīt tagad
+Checking the lists…	Pārbaudu sarakstus…
+checked	pārbaudīti
+The lists on the phone work now too. The check runs by itself when the internet is back.	Saraksti tālrunī darbojas arī tagad. Pārbaude notiks pati, kad atgriezīsies internets.
+A download is going on	Notiek lejupielāde
+Try again in a moment.	Mēģini vēlreiz pēc brīža.
+The check did not work	Pārbaude neizdevās
+Checked now, 	Tikko pārbaudīts, 
+could not be taken	neizdevās iegūt
+new list	jauns saraksts
+All the lists are up to date.	Visi saraksti ir aktuāli.
+Check again	Pārbaudīt vēlreiz
+The lists are up to date	Saraksti ir aktuāli
+Last check: 	Pēdējā pārbaude: 
+source: the project's GitHub	avots: projekta GitHub
+The lists on the phone	Saraksti tālrunī
+Download failed: 	Lejupielāde neizdevās: 
+Checking…	Pārbaudu…
+Add a country	Pievienot valsti
+On the phone	Tālrunī
+country	valsts
+countries	valstis
+downloading · 	lejupielādē · 
+places	vietas
+list from 	saraksts no 
+In the app · not deleted	Lietotnē · netiek dzēsts
+Added by you	Pievienoji tu
+Downloaded on arrival · 60 days	Lejupielādēts ierodoties · 60 dienas
+Delete the list of 	Dzēst sarakstu: 
+The towns you saved stay. The list does not come back by itself.	Tevis saglabātās vietas paliek. Saraksts pats neatgriežas.
+Download automatically when I arrive in another country	Lejupielādēt automātiski, kad ierodos citā valstī
+Only with internet. A list is deleted after 60 days without use.	Tikai ar internetu. Saraksts tiek dzēsts pēc 60 dienām bez lietošanas.
+Search the country	Meklēt valsti
+The list is downloaded now, so you have it without internet	Saraksts tiek lejupielādēts tagad, lai tas būtu arī bez interneta
+Best on Wi-Fi.	Labāk, izmantojot Wi-Fi.
+The list of countries comes with internet.	Valstu saraksts atnāk ar internetu.
+No country with this name.	Nav valsts ar šādu nosaukumu.
+on the phone	tālrunī
+Choose the countries	Izvēlēties valstis
+United States	Amerikas Savienotās Valstis
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Vietas › Vietu saraksti: valstis, kuru saraksti ir tālrunī. Pārbaudīt tagad uzreiz nolasa GitHub un pasaka, kas mainījies. Pievienot valsti lejupielādē sarakstu pirms ceļojuma; atkritne to dzēš (tevis saglabātās vietas paliek). Saraksts, kas ierodoties atnāca pats, tiek dzēsts pēc 60 dienām bez lietošanas; slēdzis izslēdz šo lejupielādi.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Vietu saraksti: Overture Maps Foundation, OpenStreetMap devēji (ODbL); pozīcijas pārbaudītas ar GeoNames (CC BY 4.0) un Wikidata (CC0).

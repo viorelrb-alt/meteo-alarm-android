@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Видалити місце
 Delete the place?	Видалити місце?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Збережене місце видаляється кошиком після запитання. Списки населених пунктів оновлюються самі з GitHub.
+Town lists	Списки населених пунктів
+Check, add and delete the lists of countries	Перевіряти, додавати й видаляти списки країн
+Checked and saved on the phone	Перевірено й збережено в телефоні
+Delete the list: 	Видалити список: 
+Check now	Перевірити зараз
+Checking the lists…	Перевіряю списки…
+checked	перевірено
+The lists on the phone work now too. The check runs by itself when the internet is back.	Списки в телефоні працюють і зараз. Перевірка відбудеться сама, коли повернеться інтернет.
+A download is going on	Триває завантаження
+Try again in a moment.	Спробуй ще раз трохи пізніше.
+The check did not work	Перевірка не вдалася
+Checked now, 	Щойно перевірено, 
+could not be taken	не вдалося отримати
+new list	новий список
+All the lists are up to date.	Усі списки актуальні.
+Check again	Перевірити знову
+The lists are up to date	Списки актуальні
+Last check: 	Остання перевірка: 
+source: the project's GitHub	джерело: GitHub проєкту
+The lists on the phone	Списки в телефоні
+Download failed: 	Завантаження не вдалося: 
+Checking…	Перевіряю…
+Add a country	Додати країну
+On the phone	У телефоні
+country	країна
+countries	країни
+downloading · 	завантаження · 
+places	пунктів
+list from 	список від 
+In the app · not deleted	У застосунку · не видаляється
+Added by you	Додано тобою
+Downloaded on arrival · 60 days	Завантажено після прибуття · 60 днів
+Delete the list of 	Видалити список для 
+The towns you saved stay. The list does not come back by itself.	Збережені тобою місця залишаються. Список сам не повернеться.
+Download automatically when I arrive in another country	Завантажувати автоматично, коли я приїду в іншу країну
+Only with internet. A list is deleted after 60 days without use.	Лише з інтернетом. Список видаляється через 60 днів без використання.
+Search the country	Знайти країну
+The list is downloaded now, so you have it without internet	Список завантажується зараз, щоб він був і без інтернету
+Best on Wi-Fi.	Краще через Wi-Fi.
+The list of countries comes with internet.	Список країн приходить з інтернетом.
+No country with this name.	Немає країни з такою назвою.
+on the phone	у телефоні
+Choose the countries	Вибрати країни
+United States	Сполучені Штати
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Місця › Списки населених пунктів: країни, списки яких є в телефоні. «Перевірити зараз» одразу читає GitHub і каже, що змінилося. «Додати країну» завантажує список перед поїздкою; кошик видаляє його (збережені тобою місця залишаються). Список, що прийшов сам після прибуття, видаляється через 60 днів без використання; перемикач вимикає це завантаження.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Списки населених пунктів: Overture Maps Foundation, учасники OpenStreetMap (ODbL); положення перевірено за допомогою GeoNames (CC BY 4.0) і Wikidata (CC0).

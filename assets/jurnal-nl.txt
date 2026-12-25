@@ -1,10 +1,9 @@
-Huidige versie: v.2.332 · 25.12.2026
+Huidige versie: v.2.333 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@map Navigatie|De ronde kompasknop naast Plaatsen opent de kaart: de straten in de telefoon, je plaats, zoeken, een looproute met begeleiding, opgeslagen plaatsen. Twee vingers zoomen. De rode SOS-knop opent de noodnavigatie: coördinaten, de 3 dichtstbijzijnde plaatsen, het bellen naar het noodnummer en Positie sturen. Ook de gebouwen zijn te zien, waar we ze hebben. Vanaf het scherm van een plaats opent de kaartknop de kaart ervan, ook als je er niet bent. Een bewaarde plaats verwijder je met de prullenbak, na een vraag. De plaatslijsten werken zichzelf bij vanaf GitHub.
-»@city Plaatsen|Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen. De lijst blijft op zijn plaats als je een plaats of perceel aanvinkt. De alarmnummers buiten de EU zijn gecontroleerd op officiële bronnen.
+»@city Plaatslijsten|Instellingen › Plaatsen › Plaatslijsten: de landen op de telefoon met de datum van elke lijst; Nu controleren kijkt meteen op GitHub; Land toevoegen downloadt een lijst vóór een reis; de prullenbak verwijdert hem. De download bij aankomst kan uit.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.331
-»» Kort gezegd, wat versies 2.280 – 2.331 brengen:
+»? Bekijk alle details|Details · v.2.332
+»» Kort gezegd, wat versies 2.280 – 2.332 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk. Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats. Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.

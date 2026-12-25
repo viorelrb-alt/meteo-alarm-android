@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Изтриване на мястото
 Delete the place?	Да се изтрие ли мястото?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Запазеното място се изтрива с кошчето, след въпрос. Списъците с места се обновяват сами от GitHub.
+Town lists	Списъци с населени места
+Check, add and delete the lists of countries	Проверка, добавяне и изтриване на списъците на държавите
+Checked and saved on the phone	Проверени и запазени в телефона
+Delete the list: 	Изтрий списъка: 
+Check now	Провери сега
+Checking the lists…	Проверявам списъците…
+checked	проверени
+The lists on the phone work now too. The check runs by itself when the internet is back.	Списъците в телефона работят и сега. Проверката става сама, когато се върне интернет.
+A download is going on	Тече изтегляне
+Try again in a moment.	Опитай пак след малко.
+The check did not work	Проверката не стана
+Checked now, 	Проверено току-що, 
+could not be taken	не можа да се вземе
+new list	нов списък
+All the lists are up to date.	Всички списъци са актуални.
+Check again	Провери отново
+The lists are up to date	Списъците са актуални
+Last check: 	Последна проверка: 
+source: the project's GitHub	източник: GitHub на проекта
+The lists on the phone	Списъците в телефона
+Download failed: 	Изтеглянето не успя: 
+Checking…	Проверявам…
+Add a country	Добави държава
+On the phone	В телефона
+country	държава
+countries	държави
+downloading · 	изтегля се · 
+places	места
+list from 	списък от 
+In the app · not deleted	В приложението · не се изтрива
+Added by you	Добавена от теб
+Downloaded on arrival · 60 days	Изтеглена при пристигане · 60 дни
+Delete the list of 	Изтрий списъка на 
+The towns you saved stay. The list does not come back by itself.	Местата, които си запазил, остават. Списъкът не се връща сам.
+Download automatically when I arrive in another country	Изтегляй автоматично, когато пристигна в друга държава
+Only with internet. A list is deleted after 60 days without use.	Само с интернет. Списък се изтрива след 60 дни без употреба.
+Search the country	Търси държава
+The list is downloaded now, so you have it without internet	Списъкът се изтегля сега, за да го имаш и без интернет
+Best on Wi-Fi.	Най-добре през Wi-Fi.
+The list of countries comes with internet.	Списъкът с държави идва с интернет.
+No country with this name.	Няма държава с това име.
+on the phone	в телефона
+Choose the countries	Избери държави
+United States	Съединени щати
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Места › Списъци с населени места: държавите, чиито списъци са в телефона. „Провери сега“ чете GitHub веднага и казва какво се е променило. „Добави държава“ изтегля списък преди път; кошчето го изтрива (запазените ти места остават). Списък, дошъл сам при пристигане, се изтрива след 60 дни без употреба; превключвателят спира това изтегляне.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Списъци с населени места: Overture Maps Foundation, сътрудници на OpenStreetMap (ODbL); позициите са проверени с GeoNames (CC BY 4.0) и Wikidata (CC0).

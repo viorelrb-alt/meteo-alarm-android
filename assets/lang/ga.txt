@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Scrios an áit
 Delete the place?	An scriosfar an áit?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Scriostar áit shábháilte leis an mbin, tar éis ceiste. Nuashonraíonn liostaí na mbailte iad féin ó GitHub.
+Town lists	Liostaí áiteanna
+Check, add and delete the lists of countries	Seiceáil, cuir leis agus scrios liostaí na dtíortha
+Checked and saved on the phone	Seiceáilte agus sábháilte ar an bhfón
+Delete the list: 	Scrios an liosta: 
+Check now	Seiceáil anois
+Checking the lists…	Liostaí á seiceáil…
+checked	seiceáilte
+The lists on the phone work now too. The check runs by itself when the internet is back.	Oibríonn na liostaí ar an bhfón anois freisin. Tarlaíonn an seiceáil léi féin nuair a fhilleann an t-idirlíon.
+A download is going on	Tá íoslódáil ar siúl
+Try again in a moment.	Bain triail eile as i gceann tamaillín.
+The check did not work	Níor oibrigh an tseiceáil
+Checked now, 	Seiceáilte anois díreach, 
+could not be taken	níorbh fhéidir é a fháil
+new list	liosta nua
+All the lists are up to date.	Tá na liostaí go léir cothrom le dáta.
+Check again	Seiceáil arís
+The lists are up to date	Tá na liostaí cothrom le dáta
+Last check: 	An tseiceáil dheireanach: 
+source: the project's GitHub	foinse: GitHub an tionscadail
+The lists on the phone	Na liostaí ar an bhfón
+Download failed: 	Theip ar an íoslódáil: 
+Checking…	Á seiceáil…
+Add a country	Cuir tír leis
+On the phone	Ar an bhfón
+country	tír
+countries	tíortha
+downloading · 	á íoslódáil · 
+places	áit
+list from 	liosta ó 
+In the app · not deleted	San aip · ní scriostar
+Added by you	Curtha leis agat
+Downloaded on arrival · 60 days	Íoslódáilte ar theacht · 60 lá
+Delete the list of 	Scrios liosta na tíre 
+The towns you saved stay. The list does not come back by itself.	Fanann na háiteanna a shábháil tú. Ní fhillfidh an liosta léi féin.
+Download automatically when I arrive in another country	Íoslódáil go huathoibríoch nuair a thagaim go tír eile
+Only with internet. A list is deleted after 60 days without use.	Leis an idirlíon amháin. Scriostar liosta tar éis 60 lá gan úsáid.
+Search the country	Cuardaigh an tír
+The list is downloaded now, so you have it without internet	Tá an liosta á híoslódáil anois, le go mbeadh sé agat gan idirlíon freisin
+Best on Wi-Fi.	Is fearr ar Wi-Fi.
+The list of countries comes with internet.	Tagann liosta na dtíortha leis an idirlíon.
+No country with this name.	Níl tír ar bith leis an ainm seo.
+on the phone	ar an bhfón
+Choose the countries	Roghnaigh tíortha
+United States	Stáit Aontaithe Mheiriceá
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Áiteanna › Liostaí áiteanna: na tíortha a bhfuil a liostaí ar an bhfón. Léann Seiceáil anois GitHub láithreach agus insíonn sé cad a athraigh. Íoslódálann Cuir tír leis liosta roimh thuras; scriosann an bosca bruscair é (fanann na háiteanna a shábháil tú). Scriostar liosta a tháinig léi féin ar theacht tar éis 60 lá gan úsáid; múchann an lascadh an íoslódáil sin.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Liostaí áiteanna: Overture Maps Foundation, rannpháirtithe OpenStreetMap (ODbL); seiceáilte le GeoNames (CC BY 4.0) agus Wikidata (CC0).

@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Supprimer le lieu
 Delete the place?	Supprimer le lieu ?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Un lieu enregistré se supprime avec la corbeille, après une question. Les listes de localités se mettent à jour seules depuis GitHub.
+Town lists	Listes de localités
+Check, add and delete the lists of countries	Vérifier, ajouter et supprimer les listes des pays
+Checked and saved on the phone	Vérifiées et enregistrées sur le téléphone
+Delete the list: 	Supprimer la liste : 
+Check now	Vérifier maintenant
+Checking the lists…	Vérification des listes…
+checked	vérifiées
+The lists on the phone work now too. The check runs by itself when the internet is back.	Les listes du téléphone fonctionnent aussi maintenant. La vérification se fait toute seule au retour d'internet.
+A download is going on	Un téléchargement est en cours
+Try again in a moment.	Réessaie dans un instant.
+The check did not work	La vérification n'a pas marché
+Checked now, 	Vérifié à l'instant, 
+could not be taken	n'a pas pu être récupérée
+new list	nouvelle liste
+All the lists are up to date.	Toutes les listes sont à jour.
+Check again	Vérifier à nouveau
+The lists are up to date	Les listes sont à jour
+Last check: 	Dernière vérification : 
+source: the project's GitHub	source : le GitHub du projet
+The lists on the phone	Les listes du téléphone
+Download failed: 	Le téléchargement a échoué : 
+Checking…	Vérification…
+Add a country	Ajouter un pays
+On the phone	Sur le téléphone
+country	pays
+countries	pays
+downloading · 	téléchargement · 
+places	localités
+list from 	liste du 
+In the app · not deleted	Dans l'appli · non supprimée
+Added by you	Ajoutée par toi
+Downloaded on arrival · 60 days	Téléchargée à l'arrivée · 60 jours
+Delete the list of 	Supprimer la liste de 
+The towns you saved stay. The list does not come back by itself.	Les localités que tu as enregistrées restent. La liste ne revient pas toute seule.
+Download automatically when I arrive in another country	Télécharger automatiquement quand j'arrive dans un autre pays
+Only with internet. A list is deleted after 60 days without use.	Seulement avec internet. Une liste est supprimée après 60 jours sans utilisation.
+Search the country	Chercher le pays
+The list is downloaded now, so you have it without internet	La liste se télécharge maintenant, pour l'avoir aussi sans internet
+Best on Wi-Fi.	De préférence en Wi-Fi.
+The list of countries comes with internet.	La liste des pays vient avec internet.
+No country with this name.	Aucun pays de ce nom.
+on the phone	sur le téléphone
+Choose the countries	Choisir les pays
+United States	États-Unis
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Localités › Listes de localités : les pays dont les listes sont sur le téléphone. Vérifier maintenant lit GitHub tout de suite et dit ce qui a changé. Ajouter un pays télécharge une liste avant un voyage ; la corbeille la supprime (tes localités enregistrées restent). Une liste venue toute seule à l'arrivée est supprimée après 60 jours sans utilisation ; l'interrupteur coupe ce téléchargement.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listes de localités : Overture Maps Foundation, contributeurs OpenStreetMap (ODbL) ; positions vérifiées avec GeoNames (CC BY 4.0) et Wikidata (CC0).

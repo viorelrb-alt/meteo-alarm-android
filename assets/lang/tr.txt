@@ -2361,3 +2361,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Yeri sil
 Delete the place?	Yer silinsin mi?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Kayıtlı bir yer, bir soru sorulduktan sonra çöp kutusuyla silinir. Yer listeleri GitHub'dan kendiliğinden güncellenir.
+Town lists	Yer listeleri
+Check, add and delete the lists of countries	Ülke listelerini kontrol et, ekle ve sil
+Checked and saved on the phone	Kontrol edildi ve telefona kaydedildi
+Delete the list: 	Listeyi sil: 
+Check now	Şimdi kontrol et
+Checking the lists…	Listeler kontrol ediliyor…
+checked	kontrol edildi
+The lists on the phone work now too. The check runs by itself when the internet is back.	Telefondaki listeler şimdi de çalışır. İnternet geri gelince kontrol kendiliğinden yapılır.
+A download is going on	Bir indirme sürüyor
+Try again in a moment.	Biraz sonra tekrar dene.
+The check did not work	Kontrol başarısız oldu
+Checked now, 	Az önce kontrol edildi, 
+could not be taken	alınamadı
+new list	yeni liste
+All the lists are up to date.	Tüm listeler güncel.
+Check again	Tekrar kontrol et
+The lists are up to date	Listeler güncel
+Last check: 	Son kontrol: 
+source: the project's GitHub	kaynak: projenin GitHub'ı
+The lists on the phone	Telefondaki listeler
+Download failed: 	İndirme başarısız: 
+Checking…	Kontrol ediliyor…
+Add a country	Ülke ekle
+On the phone	Telefonda
+country	ülke
+countries	ülke
+downloading · 	indiriliyor · 
+places	yer
+list from 	liste tarihi: 
+In the app · not deleted	Uygulamada · silinmez
+Added by you	Senin eklediğin
+Downloaded on arrival · 60 days	Varışta indirildi · 60 gün
+Delete the list of 	Şu listeyi sil: 
+The towns you saved stay. The list does not come back by itself.	Kaydettiğin yerler kalır. Liste kendiliğinden geri gelmez.
+Download automatically when I arrive in another country	Başka bir ülkeye varınca otomatik indir
+Only with internet. A list is deleted after 60 days without use.	Yalnızca internetle. Liste 60 gün kullanılmazsa silinir.
+Search the country	Ülke ara
+The list is downloaded now, so you have it without internet	Liste şimdi indiriliyor, böylece internetsiz de elinde olur
+Best on Wi-Fi.	En iyisi Wi-Fi ile.
+The list of countries comes with internet.	Ülke listesi internetle gelir.
+No country with this name.	Bu adda bir ülke yok.
+on the phone	telefonda
+Choose the countries	Ülkeleri seç
+United States	Amerika Birleşik Devletleri
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Yerler › Yer listeleri: listeleri telefonda olan ülkeler. Şimdi kontrol et GitHub'ı hemen okur ve neyin değiştiğini söyler. Ülke ekle, yolculuktan önce bir liste indirir; çöp kutusu onu siler (kaydettiğin yerler kalır). Varışta kendiliğinden gelen liste 60 gün kullanılmazsa silinir; anahtar bu indirmeyi kapatır.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Yer listeleri: Overture Maps Foundation, OpenStreetMap katkıda bulunanlar (ODbL); konumlar GeoNames (CC BY 4.0) ve Wikidata (CC0) ile kontrol edildi.

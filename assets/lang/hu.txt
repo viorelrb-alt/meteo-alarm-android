@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Hely törlése
 Delete the place?	Törli a helyet?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	A mentett helyet a kuka törli, egy kérdés után. A helységlisták maguktól frissülnek a GitHubról.
+Town lists	Helységlisták
+Check, add and delete the lists of countries	Országlisták ellenőrzése, hozzáadása és törlése
+Checked and saved on the phone	Ellenőrizve és elmentve a telefonon
+Delete the list: 	Lista törlése: 
+Check now	Ellenőrzés most
+Checking the lists…	Listák ellenőrzése…
+checked	ellenőrizve
+The lists on the phone work now too. The check runs by itself when the internet is back.	A telefonon lévő listák most is működnek. Az ellenőrzés magától lefut, ha visszatér az internet.
+A download is going on	Letöltés folyamatban
+Try again in a moment.	Próbáld újra egy kicsit később.
+The check did not work	Az ellenőrzés nem sikerült
+Checked now, 	Épp most ellenőrizve, 
+could not be taken	nem sikerült letölteni
+new list	új lista
+All the lists are up to date.	Minden lista naprakész.
+Check again	Ellenőrzés újra
+The lists are up to date	A listák naprakészek
+Last check: 	Utolsó ellenőrzés: 
+source: the project's GitHub	forrás: a projekt GitHubja
+The lists on the phone	A telefonon lévő listák
+Download failed: 	A letöltés nem sikerült: 
+Checking…	Ellenőrzés…
+Add a country	Ország hozzáadása
+On the phone	A telefonon
+country	ország
+countries	ország
+downloading · 	letöltés · 
+places	helység
+list from 	lista ekkorról: 
+In the app · not deleted	Az alkalmazásban · nem törlődik
+Added by you	Te adtad hozzá
+Downloaded on arrival · 60 days	Érkezéskor letöltve · 60 nap
+Delete the list of 	Lista törlése: 
+The towns you saved stay. The list does not come back by itself.	A mentett helységeid megmaradnak. A lista nem jön vissza magától.
+Download automatically when I arrive in another country	Automatikus letöltés, ha másik országba érkezem
+Only with internet. A list is deleted after 60 days without use.	Csak internettel. A lista 60 nap használat nélkül törlődik.
+Search the country	Ország keresése
+The list is downloaded now, so you have it without internet	A lista most töltődik le, hogy internet nélkül is meglegyen
+Best on Wi-Fi.	Wi-Fin a legjobb.
+The list of countries comes with internet.	Az országlista internettel érkezik.
+No country with this name.	Nincs ilyen nevű ország.
+on the phone	a telefonon
+Choose the countries	Országok kiválasztása
+United States	Egyesült Államok
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Helységek › Helységlisták: azok az országok, amelyek listája a telefonon van. Az Ellenőrzés most azonnal beolvassa a GitHubot, és megmondja, mi változott. Az Ország hozzáadása út előtt tölt le listát; a kuka törli (a mentett helységeid megmaradnak). Az érkezéskor magától jött lista 60 nap használat nélkül törlődik; a kapcsoló kikapcsolja ezt a letöltést.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Helységlisták: Overture Maps Foundation, OpenStreetMap-közreműködők (ODbL); a pozíciókat a GeoNames (CC BY 4.0) és a Wikidata (CC0) segítségével ellenőriztük.

@@ -1,10 +1,9 @@
-Nuværende version: v.2.332 · 25.12.2026
+Nuværende version: v.2.333 · 25.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@map Navigation|Den runde kompasknap ved siden af Steder åbner kortet: vejene i telefonen, dit sted, søgning, gårute med vejledning, gemte steder. To fingre zoomer. Den røde SOS-knap åbner nødnavigationen: koordinater, de 3 nærmeste steder, opkald til nødnummeret og Send position. Bygningerne vises også, hvor vi har dem. Fra en bys skærm åbner kortknappen byens kort, selv om du ikke er der. Et gemt sted slettes med skraldespanden efter et spørgsmål. Listerne over byer opdateres selv fra GitHub.
-»@city Byer|Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen. Listen bliver stående, når du markerer en by eller en parcel. Alarmnumrene uden for EU er kontrolleret på officielle kilder.
+»@city Stedlister|Indstillinger › Steder › Stedlister: landene på telefonen med datoen for hver liste; Tjek nu kigger straks på GitHub; Tilføj et land henter en liste før en rejse; skraldespanden sletter den. Downloaden ved ankomst kan slås fra.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.331
-»» Kort fortalt, hvad version 2.280 – 2.331 bringer:
+»? Se alle detaljer|Detaljer · v.2.332
+»» Kort fortalt, hvad version 2.280 – 2.332 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by. En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.

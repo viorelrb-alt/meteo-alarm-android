@@ -2361,3 +2361,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Obriši mesto
 Delete the place?	Obrisati mesto?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Sačuvano mesto se briše korpom, nakon pitanja. Spiskovi mesta sami se ažuriraju sa GitHuba.
+Town lists	Спискови места
+Check, add and delete the lists of countries	Провери, додај и обриши спискове земаља
+Checked and saved on the phone	Проверено и сачувано на телефону
+Delete the list: 	Обриши списак: 
+Check now	Провери сада
+Checking the lists…	Проверавам спискове…
+checked	проверено
+The lists on the phone work now too. The check runs by itself when the internet is back.	Спискови на телефону раде и сада. Провера се покреће сама када се врати интернет.
+A download is going on	Преузимање је у току
+Try again in a moment.	Покушај поново за тренутак.
+The check did not work	Провера није успела
+Checked now, 	Управо проверено, 
+could not be taken	није могло да се преузме
+new list	нови списак
+All the lists are up to date.	Сви спискови су ажурни.
+Check again	Провери поново
+The lists are up to date	Спискови су ажурни
+Last check: 	Последња провера: 
+source: the project's GitHub	извор: GitHub пројекта
+The lists on the phone	Спискови на телефону
+Download failed: 	Преузимање није успело: 
+Checking…	Проверавам…
+Add a country	Додај земљу
+On the phone	На телефону
+country	земља
+countries	земље
+downloading · 	преузима се · 
+places	места
+list from 	списак од 
+In the app · not deleted	У апликацији · не брише се
+Added by you	Додао си ти
+Downloaded on arrival · 60 days	Преузето по доласку · 60 дана
+Delete the list of 	Обриши списак за 
+The towns you saved stay. The list does not come back by itself.	Места која си сачувао остају. Списак се не враћа сам.
+Download automatically when I arrive in another country	Преузимај аутоматски када стигнем у другу земљу
+Only with internet. A list is deleted after 60 days without use.	Само уз интернет. Списак се брише после 60 дана без употребе.
+Search the country	Тражи земљу
+The list is downloaded now, so you have it without internet	Списак се преузима сада, да га имаш и без интернета
+Best on Wi-Fi.	Најбоље преко Wi-Fi-ја.
+The list of countries comes with internet.	Списак земаља долази уз интернет.
+No country with this name.	Нема земље с тим именом.
+on the phone	на телефону
+Choose the countries	Изабери земље
+United States	Сједињене Америчке Државе
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Места › Спискови места: земље чији су спискови на телефону. „Провери сада“ одмах чита GitHub и каже шта се променило. „Додај земљу“ преузима списак пре пута; корпа га брише (твоја сачувана места остају). Списак који је дошао сам по доласку брише се после 60 дана без употребе; прекидач искључује то преузимање.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Спискови места: Overture Maps Foundation, сарадници OpenStreetMap-а (ODbL); положаји проверени помоћу GeoNames (CC BY 4.0) и Wikidata (CC0).

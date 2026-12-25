@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Slet stedet
 Delete the place?	Slette stedet?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Et gemt sted slettes med skraldespanden efter et spørgsmål. Listerne over byer opdateres selv fra GitHub.
+Town lists	Stedlister
+Check, add and delete the lists of countries	Tjek, tilføj og slet landenes lister
+Checked and saved on the phone	Tjekket og gemt på telefonen
+Delete the list: 	Slet listen: 
+Check now	Tjek nu
+Checking the lists…	Tjekker listerne…
+checked	tjekket
+The lists on the phone work now too. The check runs by itself when the internet is back.	Listerne på telefonen virker også nu. Tjekket kører af sig selv, når internettet er tilbage.
+A download is going on	Der er en download i gang
+Try again in a moment.	Prøv igen om lidt.
+The check did not work	Tjekket virkede ikke
+Checked now, 	Tjekket lige nu, 
+could not be taken	kunne ikke hentes
+new list	ny liste
+All the lists are up to date.	Alle lister er opdaterede.
+Check again	Tjek igen
+The lists are up to date	Listerne er opdaterede
+Last check: 	Sidste tjek: 
+source: the project's GitHub	kilde: projektets GitHub
+The lists on the phone	Listerne på telefonen
+Download failed: 	Download mislykkedes: 
+Checking…	Tjekker…
+Add a country	Tilføj et land
+On the phone	På telefonen
+country	land
+countries	lande
+downloading · 	henter · 
+places	steder
+list from 	liste fra 
+In the app · not deleted	I appen · slettes ikke
+Added by you	Tilføjet af dig
+Downloaded on arrival · 60 days	Hentet ved ankomst · 60 dage
+Delete the list of 	Slet listen for 
+The towns you saved stay. The list does not come back by itself.	De steder, du har gemt, bliver. Listen kommer ikke tilbage af sig selv.
+Download automatically when I arrive in another country	Hent automatisk, når jeg ankommer til et andet land
+Only with internet. A list is deleted after 60 days without use.	Kun med internet. En liste slettes efter 60 dage uden brug.
+Search the country	Søg efter land
+The list is downloaded now, so you have it without internet	Listen hentes nu, så du har den også uden internet
+Best on Wi-Fi.	Bedst på Wi-Fi.
+The list of countries comes with internet.	Landelisten kommer med internet.
+No country with this name.	Intet land med dette navn.
+on the phone	på telefonen
+Choose the countries	Vælg lande
+United States	USA
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Steder › Stedlister: de lande, hvis lister er på telefonen. Tjek nu læser GitHub med det samme og siger, hvad der er ændret. Tilføj et land henter en liste før en rejse; skraldespanden sletter den (dine gemte steder bliver). En liste, der kom af sig selv ved ankomst, slettes efter 60 dage uden brug; kontakten slår den download fra.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Stedlister: Overture Maps Foundation, OpenStreetMap-bidragydere (ODbL); positioner tjekket med GeoNames (CC BY 4.0) og Wikidata (CC0).
