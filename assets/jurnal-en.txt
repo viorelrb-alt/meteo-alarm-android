@@ -1,5 +1,6 @@
-Current version: v.2.346 · 25.12.2026
+Current version: v.2.347 · 26.12.2026
 » In short, what this version brings:
+»@parcel Pre-harvest interval|After a treatment the parcel shows until when not to harvest.
 »@map My trail|A point every 10 minutes.
 »@map Guided return|Back along your own trail.
 »@map Saved zone|Works without internet, with relief.
@@ -27,6 +28,7 @@ Current version: v.2.346 · 25.12.2026
 - Beeps and vibration tell you when to turn and when you are off the way; allow the location all the time.
 - Call the emergency number of the country you are in or send your position.
 @parcel PARCELS
+- Pre-harvest interval on a treatment: write the days from the label; the parcel and “Harvest” tell you until when not to harvest. The weather of that hour is kept too.
 - The Parcels page like Towns: +, map, bin, move and ⇄ Export / Import.
 - The parcel's page: the current crop per subparcel, Irrigation, Measurement, Treatment, Note and all the history.
 - Split into up to 4 subparcels, coloured by crop; “Did you harvest?” when the crop is ripe.

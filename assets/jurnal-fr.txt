@@ -1,5 +1,6 @@
-Version actuelle : v.2.346 · 25.12.2026
+Version actuelle : v.2.347 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Délai avant récolte|Après un traitement, la parcelle indique jusqu’à quand ne pas récolter.
 »@map Ma trace|Un point toutes les 10 minutes.
 »@map Retour guidé|Retour par ta propre trace.
 »@map Zone enregistrée|Fonctionne sans internet, avec le relief.
@@ -27,6 +28,7 @@ Version actuelle : v.2.346 · 25.12.2026
 - Des sons et des vibrations te disent quand tourner et quand tu es hors du chemin ; autorise la localisation en permanence.
 - Appelle le numéro d'urgence du pays où tu es ou envoie ta position.
 @parcel PARCELLES
+- Délai avant récolte sur un traitement : écris les jours de l’étiquette ; la parcelle et « Récolte » indiquent jusqu’à quand ne pas récolter. La météo de cette heure est aussi gardée.
 - La page Parcelles comme Localités : +, carte, corbeille, déplacer et ⇄ Export / Import.
 - La page de la parcelle : culture actuelle par sous-parcelle, Irrigation, Mesure, Traitement, Note et tout l'historique.
 - Division en jusqu'à 4 sous-parcelles, colorées selon la culture ; « Récolté ? » quand la culture est mûre.

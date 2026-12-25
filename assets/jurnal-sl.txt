@@ -1,5 +1,6 @@
-Trenutna različica: v.2.346 · 25.12.2026
+Trenutna različica: v.2.347 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Karenca|Po škropljenju parcela pokaže, do kdaj ne spravljati pridelka.
 »@map Moja sled|Točka vsakih 10 minut.
 »@map Voden povratek|Nazaj po lastni sledi.
 »@map Shranjeno območje|Deluje brez interneta, z reliefom.
@@ -27,6 +28,7 @@ Trenutna različica: v.2.346 · 25.12.2026
 - Zvoki in vibracije ti povedo, kdaj zaviti in kdaj si s poti; dovoli lokacijo vedno.
 - Pokliči številko za nujne primere države, v kateri si, ali pošlji položaj.
 @parcel PARCELE
+- Karenca pri tretiranju: vpiši dneve z etikete; parcela in „Žetev“ pokažeta, do kdaj ne spravljati. Shrani se tudi vreme tiste ure.
 - Stran Parcele kot Kraji: +, zemljevid, koš, premik in ⇄ Izvoz / Uvoz.
 - Stran parcele: trenutna kultura po podparcelah, Namakanje, Meritev, Tretiranje, Opomba in vsa zgodovina.
 - Razdelitev na do 4 podparcele, obarvane po kulturi; »Si požel?«, ko je kultura zrela.

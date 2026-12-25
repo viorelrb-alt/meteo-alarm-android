@@ -298,6 +298,28 @@ final class CropStore {
 		return s;
 	}
 
+	/**
+	 * v2.347: the last day a pre-harvest interval still runs for WHERE ("" = the whole parcel), "" when none. A treatment
+	 * on the whole parcel counts for every subparcel; a harvest recorded after the treatment's day ends it.
+	 */
+	static String phiUntil(Context ctx, long id, String where, String today) {
+		List<Crops.Ev> all = events(ctx, id);
+		String until = "";
+		for (Crops.Ev e : all) {
+			if (!e.kind.equals(Crops.TREAT) || e.date.length() != 10) continue;
+			if (where.length() > 0 && e.where.length() > 0 && !e.where.equals(where)) continue;
+			double days = e.num("phi");
+			if (!(days > 0)) continue;
+			boolean harvested = false;
+			for (Crops.Ev h : all)
+				if (h.kind.equals(Crops.HARVEST) && h.date.compareTo(e.date) > 0 && (h.where.length() == 0 || h.where.equals(where.length() > 0 ? where : e.where))) harvested = true;
+			if (harvested) continue;
+			String end = Agro.plus(e.date, (int) days);
+			if (end.compareTo(today) >= 0 && end.compareTo(until) > 0) until = end;
+		}
+		return until;
+	}
+
 	// --- The products used (the treatment's list) -------------------------------------------------
 
 	static List<String> products(Context ctx) {

@@ -1,5 +1,6 @@
-Huidige versie: v.2.346 · 25.12.2026
+Huidige versie: v.2.347 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Wachttijd|Na een behandeling toont het perceel tot wanneer niet geoogst mag worden.
 »@map Mijn spoor|Elke 10 minuten een punt.
 »@map Begeleide terugweg|Terug langs je eigen spoor.
 »@map Opgeslagen gebied|Werkt zonder internet, met reliëf.
@@ -27,6 +28,7 @@ Huidige versie: v.2.346 · 25.12.2026
 - Geluiden en trillingen zeggen wanneer je moet afslaan en wanneer je van de weg af bent; sta locatie altijd toe.
 - Bel het alarmnummer van het land waar je bent of stuur je positie.
 @parcel PERCELEN
+- Wachttijd bij een behandeling: vul de dagen van het etiket in; het perceel en „Oogst” tonen tot wanneer je niet mag oogsten. Ook het weer van dat uur wordt bewaard.
 - De pagina Percelen zoals Plaatsen: +, kaart, prullenbak, verplaatsen en ⇄ Export / Import.
 - De perceelpagina: huidig gewas per deelperceel, Beregening, Meting, Behandeling, Notitie en de hele geschiedenis.
 - Splitsen in tot 4 deelpercelen, gekleurd per gewas; „Geoogst?” als het gewas rijp is.

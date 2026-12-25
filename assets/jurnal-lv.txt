@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.346 · 25.12.2026
+Pašreizējā versija: v.2.347 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Nogaidīšanas laiks|Pēc apstrādes lauks rāda, līdz kuram laikam nenovākt ražu.
 »@map Mana pēda|Punkts ik pēc 10 minūtēm.
 »@map Vadīta atgriešanās|Atpakaļ pa savu pēdu.
 »@map Saglabātā zona|Darbojas bez interneta, ar reljefu.
@@ -27,6 +28,7 @@ Pašreizējā versija: v.2.346 · 25.12.2026
 - Skaņas un vibrācija pasaka, kad pagriezties un kad esi nogriezies no ceļa; vienmēr atļauj atrašanās vietu.
 - Zvani valsts, kurā esi, ārkārtas numuram vai sūti savu atrašanās vietu.
 @parcel LAUKI
+- Nogaidīšanas laiks apstrādē: ieraksti dienas no etiķetes; lauks un „Raža“ rāda, līdz kuram laikam nenovākt. Saglabājas arī tās stundas laikapstākļi.
 - Lapa Lauki kā Vietas: +, karte, atkritne, pārvietošana un ⇄ Eksports / Imports.
 - Lauka lapa: pašreizējā kultūra pa apakšlaukiem, Apūdeņošana, Mērījums, Apstrāde, Piezīme un visa vēsture.
 - Sadalīšana līdz 4 apakšlaukiem, iekrāsotiem pēc kultūras; “Novākts?”, kad kultūra ir gatava.

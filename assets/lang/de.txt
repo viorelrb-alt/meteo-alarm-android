@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Ein Bild der App wird mitgeschickt.
 By email, the author's address is already filled in.	Bei E-Mail ist die Adresse des Autors schon eingetragen.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Hilf uns beim Testen: installiere die App und schick uns ab und zu das Protokoll oder Ideen für neue Funktionen.
 If your phone warns you, choose “Install anyway”.	Wenn das Telefon warnt, wähle „Trotzdem installieren“.
+Pre-harvest interval (days)	Wartezeit (Tage bis zur Ernte)
+From 0 to 365 days	Von 0 bis 365 Tagen
+Pre-harvest interval active: harvest after 	Wartezeit läuft: Ernte nach dem 
+d	T
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Wartezeit: die Tage vom Etikett des Mittels; die App speichert das Wetter dieser Stunde und zeigt bei der Parzelle, bis wann nicht geerntet werden darf.

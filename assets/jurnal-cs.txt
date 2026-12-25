@@ -1,5 +1,6 @@
-Současná verze: v.2.346 · 25.12.2026
+Současná verze: v.2.347 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Ochranná lhůta|Po ošetření pozemek ukazuje, do kdy nesklízet.
 »@map Moje stopa|Bod každých 10 minut.
 »@map Vedený návrat|Zpět po vlastní stopě.
 »@map Uložená oblast|Funguje bez internetu, s reliéfem.
@@ -27,6 +28,7 @@ Současná verze: v.2.346 · 25.12.2026
 - Zvuky a vibrace vám řeknou, kdy odbočit a kdy jste mimo cestu; povolte polohu pořád.
 - Zavolejte na tísňové číslo země, kde jste, nebo pošlete polohu.
 @parcel POZEMKY
+- Ochranná lhůta u ošetření: zapiš dny z etikety; pozemek a „Sklizeň“ ukážou, do kdy nesklízet. Uloží se i počasí z té hodiny.
 - Stránka Pozemky jako Obce: +, mapa, koš, přesun a ⇄ Export / Import.
 - Stránka parcely: současná plodina na dílčích parcelách, Závlaha, Měření, Ošetření, Poznámka a celá historie.
 - Rozdělení až na 4 dílčí parcely, obarvené podle plodiny; „Sklizeno?“, když je plodina zralá.

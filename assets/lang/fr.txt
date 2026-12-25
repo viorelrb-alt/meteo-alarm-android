@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Une image de l'application est jointe.
 By email, the author's address is already filled in.	Par e-mail, l'adresse de l'auteur est déjà remplie.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Aidez-nous à la tester : installez-la et envoyez-nous de temps en temps le journal ou des idées de nouvelles fonctions.
 If your phone warns you, choose “Install anyway”.	Si votre téléphone vous avertit, choisissez « Installer quand même ».
+Pre-harvest interval (days)	Délai avant récolte (jours)
+From 0 to 365 days	De 0 à 365 jours
+Pre-harvest interval active: harvest after 	Délai avant récolte en cours : récolte après le 
+d	j
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Délai avant récolte : les jours indiqués sur l’étiquette du produit ; l’appli garde la météo de cette heure et indique sur la parcelle jusqu’à quand ne pas récolter.

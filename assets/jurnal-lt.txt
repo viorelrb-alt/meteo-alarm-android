@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.346 · 25.12.2026
+Dabartinė versija: v.2.347 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Laukimo laikas|Po purškimo sklypas rodo, iki kada neimti derliaus.
 »@map Mano pėdsakas|Taškas kas 10 minučių.
 »@map Vedamas grįžimas|Atgal savo pėdsaku.
 »@map Išsaugota zona|Veikia be interneto, su reljefu.
@@ -27,6 +28,7 @@ Dabartinė versija: v.2.346 · 25.12.2026
 - Garsai ir vibracija pasako, kada sukti ir kada esi nuklydęs nuo kelio; leisk vietą visada.
 - Skambink šalies, kurioje esi, pagalbos numeriu arba siųsk savo vietą.
 @parcel SKLYPAI
+- Laukimo laikas purškiant: įrašyk dienas iš etiketės; sklypas ir „Derliaus nuėmimas“ rodo, iki kada neimti derliaus. Išsaugomas ir tos valandos oras.
 - Puslapis Laukai kaip Vietovės: +, žemėlapis, šiukšlinė, perkėlimas ir ⇄ Eksportas / Importas.
 - Lauko puslapis: dabartinė kultūra daliniuose laukuose, Laistymas, Matavimas, Purškimas, Pastaba ir visa istorija.
 - Padalijimas iki 4 dalinių laukų, nuspalvintų pagal kultūrą; „Nuimta?“, kai kultūra subrendusi.

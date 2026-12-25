@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.346 · 25.12.2026
+Versiunea curentă: v.2.347 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Timp de pauză|După un tratament, parcela arată până când nu recoltezi.
 »@map Urma mea|Un punct la 10 minute.
 »@map Întoarcere ghidată|Înapoi pe urma ta.
 »@map Zona salvată|Merge fără internet, cu relief.
@@ -27,6 +28,7 @@ Versiunea curentă: v.2.346 · 25.12.2026
 - Sunete și vibrații îți spun când să virezi și când ești în afara drumului; permite locația tot timpul.
 - Sună la numărul de urgență al țării în care ești sau trimite poziția.
 @parcel PARCELE
+- Timp de pauză la tratament: scrii zilele de pe etichetă; parcela și „Recoltare” te anunță până când să nu recoltezi. Se păstrează și vremea de la ora tratamentului.
 - Pagina Parcele ca Localități: +, hartă, coș, mutare și ⇄ Export / Import.
 - Pagina parcelei: cultura actuală pe subparcele, Irigare, Măsurătoare, Tratament, Notă și tot istoricul.
 - Împărțire în până la 4 subparcele, colorate după cultură; „Ai recoltat?” când cultura e coaptă.

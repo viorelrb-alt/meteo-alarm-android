@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Μαζί στέλνεται και μια ε�
 By email, the author's address is already filled in.	Στο email η διεύθυνση του δημιουργού είναι ήδη συμπληρωμένη.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Βοηθήστε μας να τη δοκιμάσουμε: εγκαταστήστε την και στέλνετέ μας πότε πότε το ημερολόγιο ή ιδέες για νέες λειτουργίες.
 If your phone warns you, choose “Install anyway”.	Αν το τηλέφωνο σας προειδοποιήσει, επιλέξτε «Εγκατάσταση παρ’ όλα αυτά».
+Pre-harvest interval (days)	Διάστημα πριν τη συγκομιδή (ημέρες)
+From 0 to 365 days	Από 0 έως 365 ημέρες
+Pre-harvest interval active: harvest after 	Ισχύει το διάστημα αναμονής: συγκομιδή μετά τις 
+d	ημ.
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Διάστημα πριν τη συγκομιδή: οι ημέρες από την ετικέτα του προϊόντος· η εφαρμογή κρατά τον καιρό εκείνης της ώρας και δείχνει στο αγροτεμάχιο ως πότε να μη θερίσεις.

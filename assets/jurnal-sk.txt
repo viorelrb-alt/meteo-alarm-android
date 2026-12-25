@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.346 · 25.12.2026
+Súčasná verzia: v.2.347 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Ochranná lehota|Po ošetrení pozemok ukazuje, dokedy nezberať.
 »@map Moja stopa|Bod každých 10 minút.
 »@map Vedený návrat|Späť po vlastnej stope.
 »@map Uložená oblasť|Funguje bez internetu, s reliéfom.
@@ -27,6 +28,7 @@ Súčasná verzia: v.2.346 · 25.12.2026
 - Zvuky a vibrácie vám povedia, kedy odbočiť a kedy ste mimo cesty; povoľte polohu stále.
 - Zavolajte na tiesňové číslo krajiny, kde ste, alebo pošlite polohu.
 @parcel POZEMKY
+- Ochranná lehota pri ošetrení: zapíš dni z etikety; pozemok a „Zber“ ukážu, dokedy nezberať. Uloží sa aj počasie z tej hodiny.
 - Stránka Pozemky ako Obce: +, mapa, kôš, presun a ⇄ Export / Import.
 - Stránka parcely: súčasná plodina na čiastkových parcelách, Zavlažovanie, Meranie, Ošetrenie, Poznámka a celá história.
 - Rozdelenie až na 4 čiastkové parcely, zafarbené podľa plodiny; „Zozbierané?“, keď je plodina zrelá.

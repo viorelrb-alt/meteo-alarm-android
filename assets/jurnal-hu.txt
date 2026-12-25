@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.346 · 25.12.2026
+Jelenlegi verzió: v.2.347 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.
 »@map Nyomvonalam|Pont 10 percenként.
 »@map Vezetett visszaút|Vissza a saját nyomodon.
 »@map Mentett terület|Internet nélkül is működik, domborzattal.
@@ -27,6 +28,7 @@ Jelenlegi verzió: v.2.346 · 25.12.2026
 - Hangok és rezgés jelzik, mikor kanyarodj és mikor tértél le az útról; engedélyezd a helyet mindig.
 - Hívd az ország segélyhívó számát, ahol vagy, vagy küldd el a pozíciód.
 @parcel PARCELLÁK
+- Várakozási idő a kezelésnél: írd be a címke szerinti napokat; a parcella és a „Betakarítás” jelzi, meddig nem szabad betakarítani. Annak az órának az időjárása is megmarad.
 - A Parcellák oldal, mint a Települések: +, térkép, kuka, áthelyezés és ⇄ Export / Import.
 - A parcella oldala: jelenlegi kultúra részparcellánként, Öntözés, Mérés, Kezelés, Jegyzet és a teljes előzmény.
 - Felosztás legfeljebb 4 részparcellára, kultúra szerint színezve; „Betakarítottál?”, amikor a kultúra érett.

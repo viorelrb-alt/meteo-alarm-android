@@ -730,9 +730,13 @@ final class NavPanel extends View {
 		String s1 = routeOk ? dist(g.remaining) + " " + Tr.t("on the way", "pe drum") : to != null ? "≈ " + dist(to.km * 1000) : "–";
 		String s2 = routeOk ? NavGuide.walk(g.remaining) + " " + Tr.t("on foot", "pe jos") : "";
 		String s3 = to == null ? "" : CompassPanel.dir8(to.bearing) + " " + Math.round(to.bearing) + "° " + Tr.t("direction", "direcția");
-		float sw = fit(s1 + s2 + s3, 28 * u * f, false, w) ;
+		// v2.347: measured as drawn (the first one bold), with room between; the middle one sits between its neighbours
+		float sw = 28 * u * f, gp = 24 * u;
+		float used = width(s1, sw, true) + width(s2, sw, false) + width(s3, sw, false);
+		if (used > w - 2 * gp) sw *= (w - 2 * gp) / used;
+		float w1 = width(s1, sw, true), w3 = width(s3, sw, false);
 		text(c, s1, x, yy + statH / 2, sw, ink, true, Paint.Align.LEFT);
-		text(c, s2, x + w / 2, yy + statH / 2, sw, dim, false, Paint.Align.CENTER);
+		text(c, s2, x + w1 + (w - w1 - w3) / 2, yy + statH / 2, sw, dim, false, Paint.Align.CENTER);
 		text(c, s3, x + w, yy + statH / 2, sw, dim, false, Paint.Align.RIGHT);
 		yy += statH + gap;
 		if (navOn) {
@@ -1217,6 +1221,14 @@ final class NavPanel extends View {
 		float cr = 62 * u;
 		bCall.set(map.left + 14 * u, map.bottom - 14 * u - 2 * cr, map.left + 14 * u + 2 * cr, map.bottom - 14 * u);
 		bSend.set(bCall.left, bCall.top - 14 * u - 2 * cr, bCall.right, bCall.top - 14 * u);
+		// v2.347: a low map has no room for both one over the other under the turn sheet: side by side
+		float under = Math.max(sheet.isEmpty() ? map.top : sheet.bottom, map.top) + 14 * u;
+		boolean low = bSend.top < under;
+		if (low) { // side by side and a little smaller, to leave room for the compass at their right
+			cr = 48 * u;
+			bCall.set(map.left + 14 * u, map.bottom - 14 * u - 2 * cr, map.left + 14 * u + 2 * cr, map.bottom - 14 * u);
+			bSend.set(bCall.right + 14 * u, bCall.top, bCall.right + 14 * u + 2 * cr, bCall.bottom);
+		}
 		fill(SOS_RED);
 		c.drawCircle(bCall.centerX(), bCall.centerY(), cr, p);
 		phone(c, bCall.centerX() + 6 * u, bCall.centerY(), 38 * u, 0xFFFFFFFF);
@@ -1225,11 +1237,18 @@ final class NavPanel extends View {
 		stroke(Glass.edge(dark), 2 * u);
 		c.drawCircle(bSend.centerX(), bSend.centerY(), cr, p);
 		shareMark(c, bSend.centerX(), bSend.centerY(), 22 * u, ink);
-		float left = bCall.right + 14 * u;
+		float left = (low ? bSend.right : bCall.right) + 14 * u;
 		bHome.setEmpty();
 		if (has) {
 			float R = 52 * u, cx = map.right - 14 * u - 40 * u, zr0 = 40 * u;
 			float cy = map.bottom - 14 * u - 4 * zr0 - 28 * u - 14 * u - R;
+			// v2.347: it would cover the close button: beside the plus button instead
+			boolean beside = cy - R < Math.max(bClose.bottom, under - 14 * u) + 8 * u;
+			if (beside) {
+				R = 40 * u;
+				cx = map.right - 14 * u - 2 * zr0 - 14 * u - R;
+				cy = map.bottom - 14 * u - 2 * zr0 - 14 * u - zr0;
+			}
 			fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.88f));
 			c.drawCircle(cx, cy, R, p);
 			stroke(Glass.edge(dark), 2 * u);
@@ -1249,6 +1268,10 @@ final class NavPanel extends View {
 			// "back to me": the map was moved or zoomed by the user
 			if (mode == 2) {
 				float hr = 40 * u, hx = cx, hy = cy - R - 14 * u - hr;
+				if (beside) {
+					hx = cx - R - 14 * u - hr;
+					hy = cy;
+				}
 				bHome.set(hx - hr, hy - hr, hx + hr, hy + hr);
 				fill(bg);
 				c.drawCircle(hx, hy, hr, p);
@@ -1337,12 +1360,15 @@ final class NavPanel extends View {
 			l1 = "";
 			l2 = Tr.t("No town near", "Nicio localitate aproape");
 		}
-		String sn = street.length() > 0 ? street : ok ? g.onWay() : "";
+		// v2.347: the bare name; onWay() already says "on …", which gave "on on …"
+		String sn = street.length() > 0 ? street : ok && g.next != null ? g.next.name : "";
 		String toward = curTo != null ? curTo.name : ordinary ? toName : "";
 		l3 = (sn.length() > 0 ? Tr.t("on ", "pe ") + sn + " · " : "") + (toward.length() == 0 ? "" : Tr.t("toward ", "spre ") + toward);
-		if (l1.length() > 0) text(c, l1, tx, sheet.top + sh * 0.30f, fit(l1, 66 * u, true, mw), ink, true, Paint.Align.LEFT);
-		text(c, l2, tx, sheet.top + sh * (l1.length() > 0 ? 0.60f : 0.42f), fit(l2, 36 * u, true, mw), bad ? red : ink, true, Paint.Align.LEFT);
-		text(c, l3, tx, sheet.top + sh * (l1.length() > 0 ? 0.85f : 0.74f), fit(l3, 27 * u, false, mw), dim, false, Paint.Align.LEFT);
+		// v2.347: on a low map the sheet is lower than 200 units, and its lines shrink with it (they ran into each other)
+		float k = Math.min(1f, sh / (200 * u));
+		if (l1.length() > 0) text(c, l1, tx, sheet.top + sh * 0.30f, fit(l1, 66 * u * k, true, mw), ink, true, Paint.Align.LEFT);
+		text(c, l2, tx, sheet.top + sh * (l1.length() > 0 ? 0.60f : 0.42f), fit(l2, 36 * u * k, true, mw), bad ? red : ink, true, Paint.Align.LEFT);
+		text(c, l3, tx, sheet.top + sh * (l1.length() > 0 ? 0.85f : 0.74f), fit(l3, 27 * u * k, false, mw), dim, false, Paint.Align.LEFT);
 	}
 
 	/** The arrow of a turn in a disc at CX, CY (R: its size); 99: no way (a dash), ARRIVE: a flag. */

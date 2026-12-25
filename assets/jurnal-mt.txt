@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.346 · 25.12.2026
+Verżjoni attwali: v.2.347 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Intervall qabel il-ħsad|Wara trattament l-għalqa turi sa meta m’għandekx taħsad.
 »@map Il-marka tiegħi|Punt kull 10 minuti.
 »@map Ritorn gwidat|Lura mal-marka tiegħek.
 »@map Żona ssejvjata|Taħdem mingħajr internet, bir-rilievo.
@@ -27,6 +28,7 @@ Verżjoni attwali: v.2.346 · 25.12.2026
 - Ħsejjes u vibrazzjoni jgħidulek meta ddur u meta tkun barra mit-triq; ippermetti l-pożizzjoni dejjem.
 - Sejjaħ in-numru tal-emerġenza tal-pajjiż li fih int jew ibgħat il-pożizzjoni tiegħek.
 @parcel GĦELIEQI
+- Intervall qabel il-ħsad fit-trattament: ikteb il-jiem mit-tikketta; l-għalqa u „Ħsad“ juruk sa meta m’għandekx taħsad. Jinżamm ukoll it-temp ta’ dik is-siegħa.
 - Il-paġna Għelieqi bħal Lokalitajiet: +, mappa, barmil, ċaqliq u ⇄ Esporta / Importa.
 - Il-paġna tal-għalqa: l-għalla attwali għal kull sub-għalqa, Irrigazzjoni, Kejl, Trattament, Nota u l-istorja kollha.
 - Qsim f'sa 4 sub-għelieqi, ikkulurite skont l-għalla; "Ħsadt?" meta l-għalla tkun misjura.

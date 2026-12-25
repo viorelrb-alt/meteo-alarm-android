@@ -100,6 +100,7 @@ final class UiKit {
 		TextView v = text(t.toUpperCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang())), 12, dim, true);
 		v.setLetterSpacing(0.08f);
 		v.setPadding(px(2), px(16), 0, px(6));
+		v.setTag(Columns.KEEP); // a heading stays with what follows it
 		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
 		return v;
 	}
@@ -245,12 +246,19 @@ final class UiKit {
 		b.setPadding(px(14), px(8), px(14), px(8));
 		b.setMinimumHeight(px(56));
 		LinearLayout c = col();
-		c.addView(text(label, 12.5f, dim, false));
+		TextView lt = text(label, 12.5f, dim, false);
+		lt.setTag("label");
+		c.addView(lt);
 		TextView v = line(value, 18, ink, true);
 		v.setTag("value");
 		c.addView(v);
 		b.addView(c, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		if (right != null) b.addView(text(right, 13, dim, false));
+		if (right != null) {
+			TextView rt = text(right, 13, dim, false);
+			rt.setTag("right");
+			rt.setPadding(px(8), 0, 0, 0); // v2.347: the word does not touch a long value
+			b.addView(rt);
+		}
 		b.setOnClickListener(tap);
 		b.setContentDescription(label + ": " + value);
 		return b;
@@ -443,6 +451,9 @@ final class UiKit {
 		final LinearLayout body;
 		final FrameLayout root;
 		Runnable onClose;
+		private LinearLayout head;
+		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
+		private final boolean two = a.getResources().getDisplayMetrics().widthPixels >= px(600);
 
 		Sheet(FrameLayout root, String icon, String title) {
 			this.root = root;
@@ -450,7 +461,9 @@ final class UiKit {
 			scrim.setBackgroundColor(Glass.scrim(dark));
 			scrim.setClickable(true);
 			body = col();
-			body.setBackground(Glass.paneBg(dark, px(26), dp));
+			android.graphics.drawable.GradientDrawable pane = Glass.paneBg(dark, px(26), dp);
+			pane.setColor(page); // v2.347 (Viorel's rule): opaque, the parcel's page no longer shows through the form
+			body.setBackground(pane);
 			body.setPadding(px(18), px(10), px(18), px(18));
 			body.setClickable(true);
 			View grip = new View(a);
@@ -476,7 +489,10 @@ final class UiKit {
 				}
 			});
 			top.addView(x, new LinearLayout.LayoutParams(px(44), px(44)));
-			body.addView(top);
+			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			tl.bottomMargin = px(10); // the buttons and ✕ must not touch the box under them
+			body.addView(top, tl);
+			head = top;
 			scrim.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					close();
@@ -486,13 +502,15 @@ final class UiKit {
 
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
+			// v2.347: as many columns as the width holds, in the form's order
+			if (content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(300) * Math.max(1f, ts * 0.85f)), px(14));
 			ScrollView sv = new ScrollView(a);
 			sv.setFillViewport(false);
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
 			int w = a.getResources().getDisplayMetrics().widthPixels;
-			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-			sl.topMargin = px(40);
+			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(w - px(32), px(1100)) : Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			sl.topMargin = two ? px(8) : px(40);
 			scrim.addView(sv, sl);
 			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 			if (!Motion.off(a)) {
@@ -529,6 +547,16 @@ final class UiKit {
 				}
 			});
 			r.addView(s, weight(10));
+			if (two) { // beside the ✕, each as wide as its text
+				r.removeAllViews();
+				LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+				l.rightMargin = px(10);
+				c.setPadding(px(22), c.getPaddingTop(), px(22), c.getPaddingBottom());
+				s.setPadding(px(22), s.getPaddingTop(), px(22), s.getPaddingBottom());
+				head.addView(c, head.getChildCount() - 1, l);
+				head.addView(s, head.getChildCount() - 1, l);
+				return;
+			}
 			into.addView(r, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 		}
 	}

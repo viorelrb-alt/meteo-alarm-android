@@ -1,5 +1,6 @@
-Praegune versioon: v.2.346 · 25.12.2026
+Praegune versioon: v.2.347 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Ooteaeg|Pärast pritsimist näitab põld, mis ajani mitte koristada.
 »@map Minu jälg|Punkt iga 10 minuti järel.
 »@map Juhitud tagasitee|Tagasi mööda oma jälge.
 »@map Salvestatud ala|Töötab ilma internetita, reljeefiga.
@@ -27,6 +28,7 @@ Praegune versioon: v.2.346 · 25.12.2026
 - Helid ja vibratsioon ütlevad, millal pöörata ja millal oled teelt väljas; luba asukoht alati.
 - Helista riigi hädaabinumbril, kus oled, või saada oma asukoht.
 @parcel PÕLLULAPID
+- Ooteaeg pritsimisel: kirjuta päevad etiketilt; põld ja „Koristus“ näitavad, mis ajani mitte koristada. Ka selle tunni ilm salvestatakse.
 - Leht Põllud nagu Asulad: +, kaart, prügikast, liigutamine ja ⇄ Eksport / Import.
 - Põllu leht: praegune kultuur osapõldude kaupa, Niisutus, Mõõtmine, Pritsimine, Märkus ja kogu ajalugu.
 - Jagamine kuni 4 osapõlluks, värvitud kultuuri järgi; „Koristatud?“, kui kultuur on valmis.

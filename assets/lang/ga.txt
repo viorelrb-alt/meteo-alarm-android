@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Téann pictiúr den aip leis.
 By email, the author's address is already filled in.	Ar ríomhphost tá seoladh an údair líonta cheana féin.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Cabhraigh linn í a thástáil: suiteáil í agus seol chugainn an logchomhad nó smaointe do ghnéithe nua ó am go ham.
 If your phone warns you, choose “Install anyway”.	Má thugann do ghuthán rabhadh duit, roghnaigh “Suiteáil mar sin féin”.
+Pre-harvest interval (days)	Eatramh roimh fhómhar (laethanta)
+From 0 to 365 days	Ó 0 go 365 lá
+Pre-harvest interval active: harvest after 	Eatramh roimh fhómhar fós ar siúl: bain an fómhar tar éis 
+d	l
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Eatramh roimh fhómhar: na laethanta ar lipéad an táirge; coinníonn an aip aimsir na huaire sin agus taispeánann sí ar an gceapach cé go dtí nach cóir an fómhar a bhaint.
