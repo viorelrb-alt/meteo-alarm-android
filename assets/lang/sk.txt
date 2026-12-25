@@ -2373,3 +2373,44 @@ Looking for the roads…	Hľadám cesty…
 Straight line	Priama čiara
 NAVIGATION: the map	NAVIGÁCIA: mapa
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Veľký sklenený panel s ďalším odbočením; mapa sa priblíži na ulicu a sleduje vás; trasy sa počítajú z našich máp; vyhľadávanie ukazuje len Európu, alebo len USA.
+Ambulance	Záchranka
+Police	Polícia
+Fire brigade	Hasiči
+Emergency 112	Tiesňová linka 112
+Gendarmerie	Žandárstvo
+Civil police	Civilná polícia
+The operation of this number is currently uncertain.	Fungovanie tohto čísla je momentálne neisté.
+Emergency numbers	Tiesňové čísla
+Call…	Zavolať…
+Emergency navigation	Núdzová navigácia
+Search a street or a place	Hľadať ulicu alebo miesto
+It finds streets, not house numbers.	Nájde ulice, nie čísla domov.
+Name (25 letters at most)	Názov (najviac 25 znakov)
+Save the place	Uložiť miesto
+Saved place	Uložené miesto
+Street	Ulica
+Car	Auto
+YOU ARE ON	NACHÁDZATE SA NA
+Position found	Poloha nájdená
+Waiting for the GPS…	Čakám na GPS…
+Waiting for the GPS position…	Čakám na polohu GPS…
+the map follows you	mapa vás sleduje
+WALKING WAY	TRASA PEŠO
+No way found on the roads on the phone	Na cestách v telefóne sa nenašla trasa
+Start the guidance	Spustiť navigáciu
+Screen off: on	Vypnutý displej: zap.
+Chosen place	Vybrané miesto
+saved	uložené
+deleted	zmazané
+saved here	uložené tu
+No internet · the map is on the phone	Bez internetu · mapa je v telefóne
+No internet · no map saved	Bez internetu · žiadna uložená mapa
+Downloading the map 	Sťahujem mapu 
+Download the map of this area	Stiahnuť mapu oblasti
+The map of this area is not on the phone yet	Mapa oblasti ešte nie je v telefóne
+The map comes by itself when there is internet.	Mapa sa stiahne sama, keď bude internet.
+Along 	Po 
+, then 	, potom 
+no internet	bez internetu
+Map and emergency navigation	Mapa a núdzová navigácia
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Okrúhle tlačidlo s kompasom vedľa Miest otvorí mapu: ulice v telefóne, vašu polohu, hľadanie, trasu peši s navigáciou, uložené miesta. Dva prsty približujú. Červené tlačidlo SOS otvorí núdzovú navigáciu: súradnice, 3 najbližšie miesta, volanie na tiesňové číslo a Odoslať polohu.

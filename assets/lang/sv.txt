@@ -2373,3 +2373,44 @@ Looking for the roads…	Letar efter vägar…
 Straight line	Fågelvägen
 NAVIGATION: the map	NAVIGERING: kartan
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	En stor glaspanel med nästa sväng; kartan zoomar in på din gata och följer dig; rutterna beräknas från våra egna kartor; sökningen visar bara Europa eller bara USA.
+Ambulance	Ambulans
+Police	Polis
+Fire brigade	Brandkår
+Emergency 112	Nödnummer 112
+Gendarmerie	Gendarmeri
+Civil police	Civilpolis
+The operation of this number is currently uncertain.	Det är för närvarande osäkert om numret fungerar.
+Emergency numbers	Nödnummer
+Call…	Ring…
+Emergency navigation	Nödnavigering
+Search a street or a place	Sök gata eller plats
+It finds streets, not house numbers.	Hittar gator, inte husnummer.
+Name (25 letters at most)	Namn (högst 25 tecken)
+Save the place	Spara platsen
+Saved place	Sparad plats
+Street	Gata
+Car	Bilen
+YOU ARE ON	DU ÄR PÅ
+Position found	Position hittad
+Waiting for the GPS…	Väntar på GPS…
+Waiting for the GPS position…	Väntar på GPS-position…
+the map follows you	kartan följer dig
+WALKING WAY	GÅNGRUTT
+No way found on the roads on the phone	Ingen rutt hittades på vägarna i telefonen
+Start the guidance	Starta vägledning
+Screen off: on	Skärm av: på
+Chosen place	Vald plats
+saved	sparad
+deleted	raderad
+saved here	sparad här
+No internet · the map is on the phone	Inget internet · kartan finns i telefonen
+No internet · no map saved	Inget internet · ingen sparad karta
+Downloading the map 	Hämtar kartan 
+Download the map of this area	Hämta kartan över området
+The map of this area is not on the phone yet	Kartan över området finns inte i telefonen än
+The map comes by itself when there is internet.	Kartan kommer av sig själv när det finns internet.
+Along 	Längs 
+, then 	, sedan 
+no internet	utan internet
+Map and emergency navigation	Karta och nödnavigering
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Den runda kompassknappen bredvid Orter öppnar kartan: gatorna i telefonen, din plats, sökning, en gångrutt med vägledning, sparade platser. Två fingrar zoomar. Den röda SOS-knappen öppnar nödnavigeringen: koordinater, de 3 närmaste orterna, samtalet till nödnumret och Skicka position.

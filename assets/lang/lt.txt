@@ -2373,3 +2373,44 @@ Looking for the roads…	Ieškau kelių…
 Straight line	Tiesi linija
 NAVIGATION: the map	NAVIGACIJA: žemėlapis
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Didelis stiklinis skydelis su kitu posūkiu; žemėlapis priartėja prie tavo gatvės ir seka tave; maršrutai skaičiuojami iš mūsų žemėlapių; paieška rodo tik Europą arba tik JAV.
+Ambulance	Greitoji pagalba
+Police	Policija
+Fire brigade	Ugniagesiai
+Emergency 112	Pagalbos tarnyba 112
+Gendarmerie	Žandarmerija
+Civil police	Civilinė policija
+The operation of this number is currently uncertain.	Šio numerio veikimas šiuo metu neaiškus.
+Emergency numbers	Pagalbos numeriai
+Call…	Skambinti…
+Emergency navigation	Skubi navigacija
+Search a street or a place	Ieškoti gatvės ar vietos
+It finds streets, not house numbers.	Randa gatves, o ne namų numerius.
+Name (25 letters at most)	Pavadinimas (iki 25 raidžių)
+Save the place	Išsaugoti vietą
+Saved place	Išsaugota vieta
+Street	Gatvė
+Car	Automobilis
+YOU ARE ON	ESATE
+Position found	Vieta rasta
+Waiting for the GPS…	Laukiama GPS…
+Waiting for the GPS position…	Laukiama GPS vietos…
+the map follows you	žemėlapis seka jus
+WALKING WAY	MARŠRUTAS PĖSČIOMIS
+No way found on the roads on the phone	Telefone esančiais keliais maršruto nerasta
+Start the guidance	Pradėti vedimą
+Screen off: on	Išjungtas ekranas: įjungta
+Chosen place	Pasirinkta vieta
+saved	išsaugota
+deleted	ištrinta
+saved here	išsaugota čia
+No internet · the map is on the phone	Nėra interneto · žemėlapis telefone
+No internet · no map saved	Nėra interneto · žemėlapis neišsaugotas
+Downloading the map 	Atsisiunčiamas žemėlapis 
+Download the map of this area	Atsisiųsti vietovės žemėlapį
+The map of this area is not on the phone yet	Vietovės žemėlapio telefone dar nėra
+The map comes by itself when there is internet.	Žemėlapis atsiranda pats, kai bus internetas.
+Along 	Per 
+, then 	, paskui 
+no internet	be interneto
+Map and emergency navigation	Žemėlapis ir skubi navigacija
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Apvalus kompaso mygtukas šalia Vietų atidaro žemėlapį: telefone esančias gatves, jūsų vietą, paiešką, maršrutą pėsčiomis su vedimu, išsaugotas vietas. Du pirštai keičia mastelį. Raudonas SOS mygtukas atidaro skubią navigaciją: koordinates, 3 artimiausias vietas, skambutį pagalbos numeriu ir Siųsti vietą.

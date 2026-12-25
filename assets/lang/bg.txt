@@ -2373,3 +2373,44 @@ Looking for the roads…	Търся пътищата…
 Straight line	Права линия
 NAVIGATION: the map	НАВИГАЦИЯ: картата
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Голям стъклен панел със следващия завой; картата се приближава до улицата и те следва; маршрутите се изчисляват от нашите карти; търсенето показва само Европа или само САЩ.
+Ambulance	Линейка
+Police	Полиция
+Fire brigade	Пожарна
+Emergency 112	Спешен 112
+Gendarmerie	Жандармерия
+Civil police	Гражданска полиция
+The operation of this number is currently uncertain.	Работата на този номер в момента е несигурна.
+Emergency numbers	Спешни номера
+Call…	Обади се…
+Emergency navigation	Аварийна навигация
+Search a street or a place	Търси улица или място
+It finds streets, not house numbers.	Намира улици, не и номера на къщи.
+Name (25 letters at most)	Име (най-много 25 букви)
+Save the place	Запази мястото
+Saved place	Запазено място
+Street	Улица
+Car	Колата
+YOU ARE ON	НАХОДИШ СЕ НА
+Position found	Намерена позиция
+Waiting for the GPS…	Чакам GPS…
+Waiting for the GPS position…	Чакам GPS позицията…
+the map follows you	картата те следва
+WALKING WAY	МАРШРУТ ПЕШКОМ
+No way found on the roads on the phone	Няма намерен маршрут по пътищата в телефона
+Start the guidance	Започни навигацията
+Screen off: on	Изключен екран: вкл.
+Chosen place	Избрано място
+saved	запазено
+deleted	изтрито
+saved here	запазено тук
+No internet · the map is on the phone	Няма интернет · картата е в телефона
+No internet · no map saved	Няма интернет · няма запазена карта
+Downloading the map 	Изтегляне на картата 
+Download the map of this area	Изтегли картата на района
+The map of this area is not on the phone yet	Картата на този район още не е в телефона
+The map comes by itself when there is internet.	Картата идва сама, когато има интернет.
+Along 	По 
+, then 	, после 
+no internet	без интернет
+Map and emergency navigation	Карта и аварийна навигация
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Кръглото копче с компас до Места отваря картата: улиците в телефона, мястото ти, търсене, маршрут пешком с навигация, запазени места. Два пръста увеличават. Червеното копче SOS отваря аварийната навигация: координати, 3-те най-близки места, обаждане на спешния номер и Изпрати позицията.

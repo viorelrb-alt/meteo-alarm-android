@@ -21,6 +21,8 @@ public final class Emergency {
 		if (cc.startsWith("us")) return new String[] { "911", "" };
 		if (cc.equals("gb")) return new String[] { "999", "112" };
 		if (cc.equals("ie")) return new String[] { "112", "999" };
+		if (cc.equals("mk")) return new String[] { "112", "192 (" + Tr.t("police", "poliție") + ")" + " · " + "194 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "193 (" + Tr.t("fire", "pompieri") + ")" };
+		if (cc.equals("me")) return new String[] { "112", "122 (" + Tr.t("police", "poliție") + ")" + " · " + "124 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "123 (" + Tr.t("fire", "pompieri") + ")" };
 		if (cc.equals("ba")) return new String[] { "122", "124 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "123 (" + Tr.t("fire", "pompieri") + ")" };
 		if (cc.equals("by")) return new String[] { "102", "112" + " · " + "103 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "101 (" + Tr.t("fire", "pompieri") + ")" };
 		if (cc.equals("xk")) return new String[] { "112", "192 (" + Tr.t("police", "poliție") + ")" + " · " + "194 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "193 (" + Tr.t("fire", "pompieri") + ")" };
@@ -37,5 +39,32 @@ public final class Emergency {
 		if (cc.equals("va")) return new String[] { "+39 06 698112", "" };
 		// The EU, the countries that have taken 112, and the small states around.
 		return new String[] { "112", "" };
+	}
+
+	/**
+	 * v2.330 (Viorel 24.12): the numbers of a country outside the EU that has several, for the box the Call button opens:
+	 * { label, number, note } (the note is "" when there is none); police, ambulance, fire, then 112 last. Null: one number
+	 * only, dialled at once (the EU always: 112). Where 112 is not confirmed (Serbia, Bosnia, Albania) it keeps its place at
+	 * the end with a note. Numbers as in Viorel's list, the official ones kept where the two differ (San Marino).
+	 */
+	public static String[][] list(String cc) {
+		if (cc == null) return null;
+		cc = cc.toLowerCase();
+		String po = Tr.t("Police", "Poliție"), am = Tr.t("Ambulance", "Ambulanță"), fi = Tr.t("Fire brigade", "Pompieri"), eu = Tr.t("Emergency 112", "Urgențe 112");
+		String unsure = Tr.t("The operation of this number is currently uncertain.", "Funcționarea acestui număr este incertă momentan.");
+		if (cc.equals("al")) return new String[][] { { po, "129", "" }, { am, "127", "" }, { fi, "128", "" }, { eu, "112", unsure } };
+		if (cc.equals("ba")) return new String[][] { { po, "122", "" }, { am, "124", "" }, { fi, "123", "" }, { eu, "112", unsure } };
+		if (cc.equals("rs")) return new String[][] { { po, "192", "" }, { am, "194", "" }, { fi, "193", "" }, { eu, "112", unsure } };
+		if (cc.equals("xk")) return new String[][] { { po, "192", "" }, { am, "194", "" }, { fi, "193", "" }, { eu, "112", "" } };
+		if (cc.equals("mk")) return new String[][] { { po, "192", "" }, { am, "194", "" }, { fi, "193", "" }, { eu, "112", "" } };
+		if (cc.equals("me")) return new String[][] { { po, "122", "" }, { am, "124", "" }, { fi, "123", "" }, { eu, "112", "" } };
+		if (cc.equals("by")) return new String[][] { { po, "102", "" }, { am, "103", "" }, { fi, "101", "" }, { eu, "112", "" } };
+		if (cc.equals("ua") || cc.equals("ru")) return new String[][] { { po, "102", "" }, { am, "103", "" }, { fi, "101", "" }, { eu, "112", "" } };
+		if (cc.equals("ch") || cc.equals("li")) return new String[][] { { po, "117", "" }, { am, "144", "" }, { fi, "118", "" }, { eu, "112", "" } };
+		if (cc.equals("no")) return new String[][] { { po, "112", "" }, { am, "113", "" }, { fi, "110", "" } };
+		if (cc.equals("ad")) return new String[][] { { po, "110", "" }, { am, "116", "" }, { fi, "118", "" }, { eu, "112", "" } };
+		if (cc.equals("sm")) return new String[][] { { Tr.t("Gendarmerie", "Jandarmerie"), "113", "" }, { Tr.t("Civil police", "Poliție civilă"), "115", "" }, { am, "118", "" }, { eu, "112", "" } };
+		if (cc.equals("mc")) return new String[][] { { po, "17", "" }, { am + " / " + fi, "18", "" }, { eu, "112", "" } };
+		return null;
 	}
 }

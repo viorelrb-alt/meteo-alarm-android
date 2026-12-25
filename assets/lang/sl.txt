@@ -2373,3 +2373,44 @@ Looking for the roads…	Iščem ceste…
 Straight line	Zračna črta
 NAVIGATION: the map	NAVIGACIJA: zemljevid
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Velika steklena plošča z naslednjim zavojem; zemljevid se približa tvoji ulici in te spremlja; poti se računajo iz naših zemljevidov; iskanje prikaže samo Evropo ali samo ZDA.
+Ambulance	Reševalci
+Police	Policija
+Fire brigade	Gasilci
+Emergency 112	Klic v sili 112
+Gendarmerie	Žandarmerija
+Civil police	Civilna policija
+The operation of this number is currently uncertain.	Delovanje te številke je trenutno negotovo.
+Emergency numbers	Številke za klic v sili
+Call…	Pokliči…
+Emergency navigation	Nujna navigacija
+Search a street or a place	Poišči ulico ali kraj
+It finds streets, not house numbers.	Najde ulice, ne hišnih številk.
+Name (25 letters at most)	Ime (največ 25 črk)
+Save the place	Shrani kraj
+Saved place	Shranjen kraj
+Street	Ulica
+Car	Avto
+YOU ARE ON	NAHAJATE SE NA
+Position found	Položaj najden
+Waiting for the GPS…	Čakam na GPS…
+Waiting for the GPS position…	Čakam na položaj GPS…
+the map follows you	zemljevid vam sledi
+WALKING WAY	POT PEŠ
+No way found on the roads on the phone	Na cestah v telefonu ni najdena nobena pot
+Start the guidance	Začni vodenje
+Screen off: on	Ugasnjen zaslon: vklopljeno
+Chosen place	Izbran kraj
+saved	shranjeno
+deleted	izbrisano
+saved here	shranjeno tukaj
+No internet · the map is on the phone	Brez interneta · zemljevid je v telefonu
+No internet · no map saved	Brez interneta · ni shranjenega zemljevida
+Downloading the map 	Prenašam zemljevid 
+Download the map of this area	Prenesi zemljevid območja
+The map of this area is not on the phone yet	Zemljevida območja še ni v telefonu
+The map comes by itself when there is internet.	Zemljevid pride sam, ko bo internet.
+Along 	Po 
+, then 	, nato 
+no internet	brez interneta
+Map and emergency navigation	Zemljevid in nujna navigacija
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Okrogli gumb kompasa ob Krajih odpre zemljevid: ulice v telefonu, vaš položaj, iskanje, pot peš z vodenjem, shranjene kraje. Dva prsta povečata. Rdeči gumb SOS odpre nujno navigacijo: koordinate, 3 najbližje kraje, klic na številko za klic v sili in Pošlji položaj.

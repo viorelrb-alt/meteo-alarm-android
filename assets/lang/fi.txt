@@ -2373,3 +2373,44 @@ Looking for the roads…	Haetaan teitä…
 Straight line	Suora viiva
 NAVIGATION: the map	NAVIGOINTI: kartta
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Suuri lasipaneeli seuraavalla käännöksellä; kartta zoomaa kadullesi ja seuraa sinua; reitit lasketaan omista kartoistamme; haku näyttää vain Euroopan tai vain Yhdysvallat.
+Ambulance	Ambulanssi
+Police	Poliisi
+Fire brigade	Palokunta
+Emergency 112	Hätänumero 112
+Gendarmerie	Santarmi
+Civil police	Siviilipoliisi
+The operation of this number is currently uncertain.	Tämän numeron toiminta on tällä hetkellä epävarmaa.
+Emergency numbers	Hätänumerot
+Call…	Soita…
+Emergency navigation	Hätänavigointi
+Search a street or a place	Hae katua tai paikkaa
+It finds streets, not house numbers.	Löytää katuja, ei talonnumeroita.
+Name (25 letters at most)	Nimi (enintään 25 merkkiä)
+Save the place	Tallenna paikka
+Saved place	Tallennettu paikka
+Street	Katu
+Car	Auto
+YOU ARE ON	OLET
+Position found	Sijainti löytyi
+Waiting for the GPS…	Odotetaan GPS:ää…
+Waiting for the GPS position…	Odotetaan GPS-sijaintia…
+the map follows you	kartta seuraa sinua
+WALKING WAY	KÄVELYREITTI
+No way found on the roads on the phone	Puhelimen teillä ei löytynyt reittiä
+Start the guidance	Aloita opastus
+Screen off: on	Näyttö pois: päällä
+Chosen place	Valittu paikka
+saved	tallennettu
+deleted	poistettu
+saved here	tallennettu tähän
+No internet · the map is on the phone	Ei internetiä · kartta on puhelimessa
+No internet · no map saved	Ei internetiä · ei tallennettua karttaa
+Downloading the map 	Ladataan karttaa 
+Download the map of this area	Lataa alueen kartta
+The map of this area is not on the phone yet	Alueen karttaa ei ole vielä puhelimessa
+The map comes by itself when there is internet.	Kartta tulee itse, kun internet on käytettävissä.
+Along 	Pitkin 
+, then 	, sitten 
+no internet	ei internetiä
+Map and emergency navigation	Kartta ja hätänavigointi
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Pyöreä kompassipainike Paikkojen vieressä avaa kartan: puhelimen kadut, sijaintisi, haun, kävelyreitin opastuksella ja tallennetut paikat. Kaksi sormea zoomaa. Punainen SOS-painike avaa hätänavigoinnin: koordinaatit, 3 lähintä paikkaa, soiton hätänumeroon ja Lähetä sijainti.

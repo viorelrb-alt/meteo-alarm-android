@@ -2491,3 +2491,44 @@ Looking for the roads…	Buscando las carreteras…
 Straight line	Línea recta
 NAVIGATION: the map	NAVEGACIÓN: el mapa
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Un panel de cristal grande con el siguiente giro; el mapa se acerca a tu calle y te sigue; las rutas se calculan con nuestros propios mapas; la búsqueda muestra solo Europa o solo EE. UU.
+Ambulance	Ambulancia
+Police	Policía
+Fire brigade	Bomberos
+Emergency 112	Emergencias 112
+Gendarmerie	Gendarmería
+Civil police	Policía civil
+The operation of this number is currently uncertain.	El funcionamiento de este número es incierto por ahora.
+Emergency numbers	Números de emergencia
+Call…	Llamar…
+Emergency navigation	Navegación de emergencia
+Search a street or a place	Buscar una calle o un lugar
+It finds streets, not house numbers.	Encuentra calles, no números de casa.
+Name (25 letters at most)	Nombre (máximo 25 letras)
+Save the place	Guardar el lugar
+Saved place	Lugar guardado
+Street	Calle
+Car	Coche
+YOU ARE ON	ESTÁS EN
+Position found	Posición encontrada
+Waiting for the GPS…	Esperando el GPS…
+Waiting for the GPS position…	Esperando la posición GPS…
+the map follows you	el mapa te sigue
+WALKING WAY	RUTA A PIE
+No way found on the roads on the phone	No hay ruta en las carreteras del teléfono
+Start the guidance	Iniciar la guía
+Screen off: on	Pantalla apagada: sí
+Chosen place	Lugar elegido
+saved	guardado
+deleted	borrado
+saved here	guardado aquí
+No internet · the map is on the phone	Sin internet · el mapa está en el teléfono
+No internet · no map saved	Sin internet · sin mapa guardado
+Downloading the map 	Descargando el mapa 
+Download the map of this area	Descargar el mapa de la zona
+The map of this area is not on the phone yet	El mapa de la zona aún no está en el teléfono
+The map comes by itself when there is internet.	El mapa llega solo cuando hay internet.
+Along 	Por 
+, then 	, luego 
+no internet	sin internet
+Map and emergency navigation	Mapa y navegación de emergencia
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	El botón redondo de brújula junto a Lugares abre el mapa: las calles del teléfono, tu posición, búsqueda, ruta a pie con guía, lugares guardados. Dos dedos hacen zoom. El botón rojo SOS abre la navegación de emergencia: coordenadas, los 3 lugares más cercanos, la llamada al número de emergencia y Enviar posición.

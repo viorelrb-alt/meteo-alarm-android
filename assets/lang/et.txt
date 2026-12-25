@@ -2373,3 +2373,44 @@ Looking for the roads…	Otsin teid…
 Straight line	Sirgjoon
 NAVIGATION: the map	NAVIGATSIOON: kaart
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Suur klaaspaneel järgmise pöördega; kaart suumib sinu tänavale ja järgib sind; marsruudid arvutatakse meie enda kaartidelt; otsing näitab ainult Euroopat või ainult USA-d.
+Ambulance	Kiirabi
+Police	Politsei
+Fire brigade	Päästeamet
+Emergency 112	Hädaabi 112
+Gendarmerie	Žandarmeeria
+Civil police	Tsiviilpolitsei
+The operation of this number is currently uncertain.	Selle numbri toimimine on praegu ebakindel.
+Emergency numbers	Hädaabinumbrid
+Call…	Helista…
+Emergency navigation	Hädaolukorra navigeerimine
+Search a street or a place	Otsi tänavat või kohta
+It finds streets, not house numbers.	Leiab tänavaid, mitte majanumbreid.
+Name (25 letters at most)	Nimi (kuni 25 tähemärki)
+Save the place	Salvesta koht
+Saved place	Salvestatud koht
+Street	Tänav
+Car	Auto
+YOU ARE ON	SA OLED
+Position found	Asukoht leitud
+Waiting for the GPS…	Ootan GPS-i…
+Waiting for the GPS position…	Ootan GPS-asukohta…
+the map follows you	kaart järgib sind
+WALKING WAY	JALGSI TEE
+No way found on the roads on the phone	Telefonis olevatel teedel marsruuti ei leitud
+Start the guidance	Alusta juhatamist
+Screen off: on	Ekraan väljas: sees
+Chosen place	Valitud koht
+saved	salvestatud
+deleted	kustutatud
+saved here	salvestatud siia
+No internet · the map is on the phone	Internetti pole · kaart on telefonis
+No internet · no map saved	Internetti pole · kaarti pole salvestatud
+Downloading the map 	Kaarti laaditakse 
+Download the map of this area	Laadi piirkonna kaart
+The map of this area is not on the phone yet	Piirkonna kaarti pole veel telefonis
+The map comes by itself when there is internet.	Kaart tuleb ise, kui internet on olemas.
+Along 	Mööda 
+, then 	, siis 
+no internet	internetita
+Map and emergency navigation	Kaart ja hädaolukorra navigeerimine
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Ümar kompassinupp Kohtade kõrval avab kaardi: telefonis olevad tänavad, sinu asukoht, otsing, jalgsitee juhatamisega, salvestatud kohad. Kaks sõrme suumivad. Punane SOS-nupp avab hädaolukorra navigeerimise: koordinaadid, 3 lähimat kohta, kõne hädaabinumbril ja Saada asukoht.

@@ -2373,3 +2373,44 @@ Looking for the roads…	Wegen zoeken…
 Straight line	Hemelsbreed
 NAVIGATION: the map	NAVIGATIE: de kaart
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Een groot glazen paneel met de volgende afslag; de kaart zoomt in op je straat en volgt je; routes worden berekend uit onze eigen kaarten; zoeken toont alleen Europa of alleen de VS.
+Ambulance	Ambulance
+Police	Politie
+Fire brigade	Brandweer
+Emergency 112	Alarmnummer 112
+Gendarmerie	Marechaussee
+Civil police	Burgerpolitie
+The operation of this number is currently uncertain.	Of dit nummer werkt, is op dit moment onzeker.
+Emergency numbers	Noodnummers
+Call…	Bel…
+Emergency navigation	Noodnavigatie
+Search a street or a place	Zoek een straat of plaats
+It finds streets, not house numbers.	Vindt straten, geen huisnummers.
+Name (25 letters at most)	Naam (maximaal 25 letters)
+Save the place	Plaats opslaan
+Saved place	Opgeslagen plaats
+Street	Straat
+Car	Auto
+YOU ARE ON	JE BENT OP
+Position found	Positie gevonden
+Waiting for the GPS…	Wachten op GPS…
+Waiting for the GPS position…	Wachten op GPS-positie…
+the map follows you	de kaart volgt je
+WALKING WAY	LOOPROUTE
+No way found on the roads on the phone	Geen route op de wegen in de telefoon
+Start the guidance	Navigatie starten
+Screen off: on	Scherm uit: aan
+Chosen place	Gekozen plaats
+saved	opgeslagen
+deleted	verwijderd
+saved here	hier opgeslagen
+No internet · the map is on the phone	Geen internet · de kaart staat in de telefoon
+No internet · no map saved	Geen internet · geen kaart opgeslagen
+Downloading the map 	Kaart wordt gedownload 
+Download the map of this area	Download de kaart van dit gebied
+The map of this area is not on the phone yet	De kaart van dit gebied staat nog niet in de telefoon
+The map comes by itself when there is internet.	De kaart komt vanzelf als er internet is.
+Along 	Via 
+, then 	, dan 
+no internet	zonder internet
+Map and emergency navigation	Kaart en noodnavigatie
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	De ronde kompasknop naast Plaatsen opent de kaart: de straten in de telefoon, je plaats, zoeken, een looproute met begeleiding, opgeslagen plaatsen. Twee vingers zoomen. De rode SOS-knop opent de noodnavigatie: coördinaten, de 3 dichtstbijzijnde plaatsen, het bellen naar het noodnummer en Positie sturen.

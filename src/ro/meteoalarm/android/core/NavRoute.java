@@ -224,7 +224,54 @@ public final class NavRoute {
 			path[--i] = v;
 			arcs[i] = prevArc[v];
 		}
-		return build(path, arcs, la, lo);
+		return startOnStreet(build(path, arcs, la, lo), la, lo);
+	}
+
+	/**
+	 * v2.330: the way starts where the phone is on its street (the nearest point of a road within 60 m), not at the
+	 * first crossing, so the phone is on the line and is not taken as off the way.
+	 */
+	private Route startOnStreet(Route r, double la, double lo) {
+		double cl = Math.cos(Math.toRadians(la)), best = 60;
+		double bla = Double.NaN, blo = Double.NaN;
+		for (int i = 0; i < ways.size(); i++) {
+			Way w = ways.get(i);
+			for (int j = 0; j + 1 < w.lat.length; j++) {
+				double ax = (w.lon[j] - lo) * 111320 * cl, ay = (w.lat[j] - la) * 110540, bx = (w.lon[j + 1] - lo) * 111320 * cl, by = (w.lat[j + 1] - la) * 110540;
+				if (Math.min(ax, bx) > best || Math.max(ax, bx) < -best || Math.min(ay, by) > best || Math.max(ay, by) < -best) continue;
+				double dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy, t = l2 == 0 ? 0 : Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2));
+				double d = Math.hypot(ax + t * dx, ay + t * dy);
+				if (d < best) {
+					best = d;
+					bla = w.lat[j] + t * (w.lat[j + 1] - w.lat[j]);
+					blo = w.lon[j] + t * (w.lon[j + 1] - w.lon[j]);
+				}
+			}
+		}
+		if (Double.isNaN(bla)) return r;
+		double lead = dist(bla, blo, r.lat[0], r.lon[0]);
+		if (lead < 3) {
+			r.lead = dist(la, lo, bla, blo);
+			return r;
+		}
+		int n = r.lat.length;
+		double[] nla = new double[n + 1], nlo = new double[n + 1], ncum = new double[n + 1];
+		nla[0] = bla;
+		nlo[0] = blo;
+		for (int i = 0; i < n; i++) {
+			nla[i + 1] = r.lat[i];
+			nlo[i + 1] = r.lon[i];
+			ncum[i + 1] = r.cum[i] + lead;
+		}
+		List<Step> old = new ArrayList<Step>(r.steps);
+		r.steps.clear();
+		for (Step s : old) r.steps.add(new Step(s.turn == Step.START ? 0 : s.at + 1, s.turn == Step.START ? 0 : s.meters + lead, s.turn, s.name));
+		r.lat = nla;
+		r.lon = nlo;
+		r.cum = ncum;
+		r.meters += lead;
+		r.lead = dist(la, lo, bla, blo);
+		return r;
 	}
 
 	private double h(int v, double tla, double tlo, double reach) {

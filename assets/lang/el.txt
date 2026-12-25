@@ -2373,3 +2373,44 @@ Looking for the roads…	Αναζήτηση δρόμων…
 Straight line	Ευθεία γραμμή
 NAVIGATION: the map	ΠΛΟΗΓΗΣΗ: ο χάρτης
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Μεγάλο γυάλινο πάνελ με την επόμενη στροφή· ο χάρτης πλησιάζει στον δρόμο σου και σε ακολουθεί· οι διαδρομές υπολογίζονται από τους δικούς μας χάρτες· η αναζήτηση δείχνει μόνο Ευρώπη ή μόνο ΗΠΑ.
+Ambulance	Ασθενοφόρο
+Police	Αστυνομία
+Fire brigade	Πυροσβεστική
+Emergency 112	Έκτακτη ανάγκη 112
+Gendarmerie	Χωροφυλακή
+Civil police	Πολιτική αστυνομία
+The operation of this number is currently uncertain.	Η λειτουργία αυτού του αριθμού είναι προς το παρόν αβέβαιη.
+Emergency numbers	Αριθμοί έκτακτης ανάγκης
+Call…	Κλήση…
+Emergency navigation	Πλοήγηση έκτακτης ανάγκης
+Search a street or a place	Αναζήτηση οδού ή τόπου
+It finds streets, not house numbers.	Βρίσκει οδούς, όχι αριθμούς σπιτιών.
+Name (25 letters at most)	Όνομα (έως 25 χαρακτήρες)
+Save the place	Αποθήκευση τόπου
+Saved place	Αποθηκευμένος τόπος
+Street	Οδός
+Car	Αυτοκίνητο
+YOU ARE ON	ΒΡΙΣΚΕΣΤΕ ΣΤΗΝ
+Position found	Βρέθηκε θέση
+Waiting for the GPS…	Αναμονή GPS…
+Waiting for the GPS position…	Αναμονή θέσης GPS…
+the map follows you	ο χάρτης σε ακολουθεί
+WALKING WAY	ΔΙΑΔΡΟΜΗ ΕΠΙ ΠΟΔΟΣ
+No way found on the roads on the phone	Δεν βρέθηκε διαδρομή στους δρόμους του τηλεφώνου
+Start the guidance	Έναρξη καθοδήγησης
+Screen off: on	Σβηστή οθόνη: ενεργό
+Chosen place	Επιλεγμένος τόπος
+saved	αποθηκεύτηκε
+deleted	διαγράφηκε
+saved here	αποθηκεύτηκε εδώ
+No internet · the map is on the phone	Χωρίς ίντερνετ · ο χάρτης είναι στο τηλέφωνο
+No internet · no map saved	Χωρίς ίντερνετ · χωρίς αποθηκευμένο χάρτη
+Downloading the map 	Λήψη χάρτη 
+Download the map of this area	Λήψη χάρτη της περιοχής
+The map of this area is not on the phone yet	Ο χάρτης της περιοχής δεν είναι ακόμη στο τηλέφωνο
+The map comes by itself when there is internet.	Ο χάρτης έρχεται μόνος του όταν υπάρχει ίντερνετ.
+Along 	Στην 
+, then 	, μετά 
+no internet	χωρίς ίντερνετ
+Map and emergency navigation	Χάρτης και πλοήγηση έκτακτης ανάγκης
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Το στρογγυλό κουμπί πυξίδας δίπλα στα Μέρη ανοίγει τον χάρτη: οι δρόμοι στο τηλέφωνο, η θέση σας, αναζήτηση, διαδρομή με καθοδήγηση, αποθηκευμένα μέρη. Δύο δάχτυλα κάνουν ζουμ. Το κόκκινο κουμπί SOS ανοίγει την πλοήγηση έκτακτης ανάγκης: συντεταγμένες, τα 3 κοντινότερα μέρη, κλήση στον αριθμό έκτακτης ανάγκης και Αποστολή θέσης.

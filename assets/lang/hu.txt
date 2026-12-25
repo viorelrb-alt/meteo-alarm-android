@@ -2373,3 +2373,44 @@ Looking for the roads…	Utak keresése…
 Straight line	Légvonal
 NAVIGATION: the map	NAVIGÁCIÓ: a térkép
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Nagy üvegpanel a következő kanyarral; a térkép ráközelít az utcádra és követ; az útvonalakat saját térképeinkből számoljuk; a keresés csak Európát vagy csak az USA-t mutatja.
+Ambulance	Mentők
+Police	Rendőrség
+Fire brigade	Tűzoltók
+Emergency 112	Segélyhívó 112
+Gendarmerie	Csendőrség
+Civil police	Polgári rendőrség
+The operation of this number is currently uncertain.	Ennek a számnak a működése jelenleg bizonytalan.
+Emergency numbers	Segélyhívó számok
+Call…	Hívás…
+Emergency navigation	Vészhelyzeti navigáció
+Search a street or a place	Utca vagy hely keresése
+It finds streets, not house numbers.	Utcákat talál, házszámokat nem.
+Name (25 letters at most)	Név (legfeljebb 25 betű)
+Save the place	Hely mentése
+Saved place	Mentett hely
+Street	Utca
+Car	Autó
+YOU ARE ON	EZEN VAGY
+Position found	Pozíció megvan
+Waiting for the GPS…	GPS-re várok…
+Waiting for the GPS position…	A GPS-pozícióra várok…
+the map follows you	a térkép követ téged
+WALKING WAY	GYALOGOS ÚTVONAL
+No way found on the roads on the phone	A telefonon lévő utakon nincs útvonal
+Start the guidance	Navigáció indítása
+Screen off: on	Kikapcsolt képernyő: be
+Chosen place	Kiválasztott hely
+saved	mentve
+deleted	törölve
+saved here	itt mentve
+No internet · the map is on the phone	Nincs internet · a térkép a telefonon van
+No internet · no map saved	Nincs internet · nincs mentett térkép
+Downloading the map 	Térkép letöltése 
+Download the map of this area	A környék térképének letöltése
+The map of this area is not on the phone yet	A környék térképe még nincs a telefonon
+The map comes by itself when there is internet.	A térkép magától megjön, ha lesz internet.
+Along 	Rajta: 
+, then 	, majd 
+no internet	internet nélkül
+Map and emergency navigation	Térkép és vészhelyzeti navigáció
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	A Helyek melletti kerek iránytű gomb megnyitja a térképet: a telefonon lévő utcákat, a helyzetedet, keresést, gyalogos útvonalat vezetéssel, mentett helyeket. Két ujjal nagyíthatsz. A piros SOS gomb a vészhelyzeti navigációt nyitja: koordináták, a 3 legközelebbi hely, hívás a segélyhívó számra és Pozíció küldése.

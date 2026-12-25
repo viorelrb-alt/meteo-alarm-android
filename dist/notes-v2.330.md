@@ -1,0 +1,19 @@
+## Română
+- Harta cu străzi: butonul cu busolă de pe ecranul principal deschide harta. Vezi străzile din telefon cu numele lor, locul tău, și harta te urmărește; merge fără internet.
+- Cauți o stradă sau o localitate, sau atingi harta: primești traseul pe jos, distanța și timpul, apoi ghidarea cu săgeată. Două degete fac zoom.
+- Locuri salvate: Hotel, Mașina și Salvează.
+- SOS deschide navigarea de urgență: coordonatele, cele mai apropiate 3 localități, un cerc roșu pentru apel și un cerc pentru trimiterea poziției. În țările din afara UE cu mai multe numere se deschide o casetă cu ele.
+- Traseul pornește de pe strada pe care ești, nu mai ești „în afara traseului” de la început.
+- Localități și Parcele: lista rămâne pe loc când bifezi o casetă.
+- Numerele de urgență din afara UE, verificate pe surse oficiale; la Serbia, Bosnia și Albania, 112 e ultimul, cu nota că funcționarea lui e incertă.
+- Îmbunătățirea designului și rezolvarea bug-urilor raportate.
+
+## English
+- The street map: the compass button on the main screen opens the map. You see the streets on the phone with their names and your place, and the map follows you; it works without internet.
+- Search a street or a place, or tap the map: you get the walking way, its distance and time, then guidance with an arrow. Two fingers zoom.
+- Saved places: Hotel, Car and Save.
+- SOS opens the emergency navigation: the coordinates, the 3 nearest towns, a red circle to call and a circle to send the position. In countries outside the EU with several numbers a box lists them.
+- The way starts on the street you are on, so you are no longer "off the way" from the start.
+- Towns and Parcels: the list stays in place when you tick a box.
+- Emergency numbers outside the EU, checked on official sources; for Serbia, Bosnia and Albania 112 comes last, with a note that it may not work.
+- Design improvements and fixes for reported bugs.

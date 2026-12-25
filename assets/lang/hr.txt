@@ -2373,3 +2373,44 @@ Looking for the roads…	Tražim ceste…
 Straight line	Zračna linija
 NAVIGATION: the map	NAVIGACIJA: karta
 A big glass sheet with the next turn; the map zooms to your street and follows you; ways are worked out from our own maps, the county downloads by itself; the search shows only Europe or only the USA.	Velika staklena ploča sa sljedećim skretanjem; karta se približi tvojoj ulici i prati te; rute se računaju iz naših karata; pretraga prikazuje samo Europu ili samo SAD.
+Ambulance	Hitna pomoć
+Police	Policija
+Fire brigade	Vatrogasci
+Emergency 112	Hitni broj 112
+Gendarmerie	Žandarmerija
+Civil police	Civilna policija
+The operation of this number is currently uncertain.	Rad ovog broja trenutačno je neizvjestan.
+Emergency numbers	Brojevi za hitne slučajeve
+Call…	Nazovi…
+Emergency navigation	Hitna navigacija
+Search a street or a place	Traži ulicu ili mjesto
+It finds streets, not house numbers.	Pronalazi ulice, ne i kućne brojeve.
+Name (25 letters at most)	Naziv (najviše 25 slova)
+Save the place	Spremi mjesto
+Saved place	Spremljeno mjesto
+Street	Ulica
+Car	Auto
+YOU ARE ON	NALAZITE SE NA
+Position found	Položaj pronađen
+Waiting for the GPS…	Čekam GPS…
+Waiting for the GPS position…	Čekam GPS položaj…
+the map follows you	karta vas prati
+WALKING WAY	PJEŠAČKA RUTA
+No way found on the roads on the phone	Na cestama u telefonu nije pronađena ruta
+Start the guidance	Pokreni navođenje
+Screen off: on	Ugašen zaslon: uključeno
+Chosen place	Odabrano mjesto
+saved	spremljeno
+deleted	izbrisano
+saved here	spremljeno ovdje
+No internet · the map is on the phone	Nema interneta · karta je u telefonu
+No internet · no map saved	Nema interneta · nema spremljene karte
+Downloading the map 	Preuzimanje karte 
+Download the map of this area	Preuzmi kartu područja
+The map of this area is not on the phone yet	Karta područja još nije u telefonu
+The map comes by itself when there is internet.	Karta stiže sama kad ima interneta.
+Along 	Uz 
+, then 	, zatim 
+no internet	bez interneta
+Map and emergency navigation	Karta i hitna navigacija
+The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Okrugli gumb kompasa pored Mjesta otvara kartu: ulice u telefonu, vaš položaj, traženje, pješačku rutu s navođenjem, spremljena mjesta. Dva prsta zumiraju. Crveni gumb SOS otvara hitnu navigaciju: koordinate, 3 najbliža mjesta, poziv na broj za hitne slučajeve i Pošalji položaj.
