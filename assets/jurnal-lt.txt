@@ -1,4 +1,4 @@
-Dabartinė versija: v.2.344 · 25.12.2026
+Dabartinė versija: v.2.345 · 25.12.2026
 » Trumpai, ką atneša ši versija:
 »@map Mano pėdsakas|Taškas kas 10 minučių.
 »@map Vedamas grįžimas|Atgal savo pėdsaku.

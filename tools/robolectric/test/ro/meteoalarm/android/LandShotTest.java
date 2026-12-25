@@ -85,7 +85,7 @@ public class LandShotTest {
 		String[] q = System.getProperty("cfg").split("x");
 		int w = Integer.parseInt(q[0]), h = Integer.parseInt(q[1]);
 		boolean dark = q[3].equals("1");
-		RuntimeEnvironment.setQualifiers("ro-rRO-" + "sw" + h / 3 + "dp-w" + w / 3 + "dp-h" + h / 3 + "dp-land" + (dark ? "-night" : "-notnight") + "-xxhdpi");
+		RuntimeEnvironment.setQualifiers("ro-rRO-" + "sw" + h / 3 + "dp-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port") + (dark ? "-night" : "-notnight") + "-xxhdpi");
 		BottomSheet.probe = true;
 		String all = "main,settings,log,help,news,about,quakes,lang,theme,perm,compass,test,places,parcels,widget";
 		for (String sc : System.getProperty("only", all).split(",")) {
