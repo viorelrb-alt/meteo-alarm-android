@@ -2475,3 +2475,66 @@ United States	L-Istati Uniti
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listi tal-postijiet: Overture Maps Foundation, kontributuri ta' OpenStreetMap (ODbL); pożizzjonijiet iċċekkjati b'GeoNames (CC BY 4.0) u Wikidata (CC0).
 In the app	Fl-app
 On arrival	Meta tasal
+%s h ago	%s siegħa ilu
+%s min ago	%s min ilu
+%s points · %s	%s punti · %s
+Added	Miżjuda
+All the points saved on this trail are lost.	In-Nuqqat kollha ssejvjati f'din it-traċċa se jintilfu.
+Back to 	Lura lejn 
+Back to the navigation	Lura għan-navigazzjoni
+Delete the trail	Ħassar it-traċċa
+Delete the trail?	Taħsar it-traċċa?
+For addresses and streets use Google Maps. This is only an emergency help.	Għall-indirizzi u t-toroq uża Google Maps. Hawnhekk hemm biss għajnuna tal-emerġenza.
+It seems you left the trail · reading the GPS again (%s of %s)	Jidher li ħriġt mit-traċċa · qed naqra l-GPS mill-ġdid (%s minn %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	L-aħħar punt %s. Waqt li n-navigazzjoni kienet waqfet, ma tfaċċaw punti (linja ta' tikek).
+My trail	It-traċċa tiegħi
+My trail · %s points	It-traċċa tiegħi · %s punti
+My trail · none yet	It-traċċa tiegħi · għad m'hemm xejn
+Navigation to the nearest town	Navigazzjoni lejn l-eqreb belt
+New point every 10 min if you moved over 100 m	Punt ġdid kull 10 min jekk mxejt aktar minn 100 m
+No point saved.	Ebda punt issejvjat.
+No trail yet: it starts when you press the navigation.	Għad m'hemm l-ebda traċċa: tibda meta tagħfas in-navigazzjoni.
+On the right way	Fit-triq it-tajba
+On the way:	Fit-triq:
+Position checked (%s readings) · you are %s from %s. Turn around.	Pożizzjoni vverifikata (%s qari) · int %s minn %s. Dur lura.
+Start a new one	Ibda waħda ġdida
+Start the navigation	Ibda n-navigazzjoni
+Stop going back	Waqqaf ir-ritorn
+Touch a point to go back to it	Mess punt biex terġa' lura lejh
+Trail: %s points	Traċċa: %s punti
+Trail: %s points · last %s	Traċċa: %s punti · l-aħħar %s
+Trail: the first point is being saved	Traċċa: qed jissejvja l-ewwel punt
+You are back at 	Int lura f'
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Tista' tintefa l-iskrin: in-navigazzjoni tkompli u l-GPS jorqod bejn il-kontrolli.
+You reached %s · %s to %s	Wasalt f'%s · %s sa %s
+You went off the trail: turn around	Ħriġt mit-traċċa: dur lura
+"Start a new one" keeps the old trail. Only you can delete it.	„Ibda waħda ġdida“ iżomm it-traċċa l-qadima. Inti biss tista' tħassarha.
+altitude 	għoli 
+from %s · last point %s	minn %s · l-aħħar punt %s
+gap (navigation off)	nuqqas (navigazzjoni mitfija)
+just now	għadni kif
+on roads	fuq it-toroq
+point 	punt 
+saved point	punt issejvjat
+straight line	linja dritta
+The trail is kept on the phone	It-traċċa tibqa' fuq it-telefon
+The trail is kept on the phone.	It-traċċa tibqa' fuq it-telefon.
+Checking your position…	Qed niċċekkja l-pożizzjoni tiegħek…
+BACK TO 	LURA LEJN 
+CHECKING YOUR POSITION	QED NIĊĊEKKJA L-POŻIZZJONI TIEGĦEK
+MY TRAIL	IT-TRAĊĊA TIEGĦI
+NAVIGATION STOPPED	IN-NAVIGAZZJONI WAQFET
+TARGET · YOUR TRAIL	MIRA · IT-TRAĊĊA TIEGĦEK
+YOU ARE BACK AT 	INT LURA F'
+YOU ARE ON THE RIGHT WAY	INT FIT-TRIQ IT-TAJBA
+YOU WENT OFF THE TRAIL	ĦRIĠT MIT-TRAĊĊA
+YOUR TRAIL	IT-TRAĊĊA TIEGĦEK
+YOUR TRAIL · SAVED ON THE PHONE	IT-TRAĊĊA TIEGĦEK · ISSEJVJATA FUQ IT-TELEFON
+Emergency navigation and the trail	Navigazzjoni tal-emerġenza u t-traċċa
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Il-buttuna tonda tal-kumpass ħdejn Bliet tiftaħ il-mappa fil-pożizzjoni vera tiegħek, b'SOS. „Navigazzjoni lejn l-eqreb belt“ tibda n-navigazzjoni tal-emerġenza: koordinati, it-3 bliet l-eqreb u sejħa lin-numru tal-emerġenza. Sakemm tkun għaddejja, l-app tisejvja punt kull 10 minuti jekk mxejt aktar minn 100 m (it-traċċa). „It-traċċa tiegħi“ turi l-punti; mess wieħed biex tiġi gwidat lura lejh, b'twissija jekk tmur ħażin. It-traċċa tibqa' fuq it-telefon sakemm tħassarha. Għall-indirizzi u t-toroq uża Google Maps.
+No internet now: the zone is saved when there is internet.	Bħalissa m'hemmx internet: iż-żona tissejvja meta jkun hemm internet.
+Save the zone (offline)	Issejvja ż-żona (mingħajr internet)
+Save the zone · about %s	Issejvja ż-żona · madwar %s
+Saving the zone… %s of %s · %s	Qed tissejvja ż-żona… %s minn %s · %s
+The zone could not be saved · try again	Iż-żona ma setgħetx tissejvja · erġa' pprova
+Zone saved · %s km · %s	Iż-żona ssejvjata · %s km · %s

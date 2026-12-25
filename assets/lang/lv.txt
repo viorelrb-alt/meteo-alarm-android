@@ -2475,3 +2475,66 @@ United States	Amerikas Savienotās Valstis
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Vietu saraksti: Overture Maps Foundation, OpenStreetMap devēji (ODbL); pozīcijas pārbaudītas ar GeoNames (CC BY 4.0) un Wikidata (CC0).
 In the app	Lietotnē
 On arrival	Ierodoties
+%s h ago	pirms %s h
+%s min ago	pirms %s min
+%s points · %s	%s punkti · %s
+Added	Pievienota
+All the points saved on this trail are lost.	Visi šajā pēdā saglabātie punkti tiks zaudēti.
+Back to 	Atpakaļ uz 
+Back to the navigation	Atpakaļ uz navigāciju
+Delete the trail	Dzēst pēdu
+Delete the trail?	Dzēst pēdu?
+For addresses and streets use Google Maps. This is only an emergency help.	Adresēm un ielām izmanto Google Maps. Šeit ir tikai palīdzība ārkārtas situācijā.
+It seems you left the trail · reading the GPS again (%s of %s)	Šķiet, ka esi atstājis pēdu · vēlreiz nolasu GPS (%s no %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Pēdējais punkts %s. Kamēr navigācija bija apturēta, punkti netika saglabāti (punktēta līnija).
+My trail	Mana pēda
+My trail · %s points	Mana pēda · %s punkti
+My trail · none yet	Mana pēda · vēl nav
+Navigation to the nearest town	Navigācija uz tuvāko apdzīvoto vietu
+New point every 10 min if you moved over 100 m	Jauns punkts ik pēc 10 min, ja esi pārvietojies vairāk nekā 100 m
+No point saved.	Nav saglabāta neviena punkta.
+No trail yet: it starts when you press the navigation.	Pēdas vēl nav: tā sākas, kad ieslēdz navigāciju.
+On the right way	Uz pareizā ceļa
+On the way:	Ceļā:
+Position checked (%s readings) · you are %s from %s. Turn around.	Atrašanās vieta pārbaudīta (%s nolasījumi) · esi %s no %s. Apgriezies.
+Start a new one	Sākt jaunu
+Start the navigation	Sākt navigāciju
+Stop going back	Beigt atgriešanos
+Touch a point to go back to it	Pieskaries punktam, lai atgrieztos pie tā
+Trail: %s points	Pēda: %s punkti
+Trail: %s points · last %s	Pēda: %s punkti · pēdējais %s
+Trail: the first point is being saved	Pēda: tiek saglabāts pirmais punkts
+You are back at 	Esi atgriezies pie 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Vari izslēgt ekrānu: navigācija turpinās, un GPS starp pārbaudēm guļ.
+You reached %s · %s to %s	Tu sasniedzi %s · %s līdz %s
+You went off the trail: turn around	Tu atstāji pēdu: apgriezies
+"Start a new one" keeps the old trail. Only you can delete it.	„Sākt jaunu“ saglabā veco pēdu. Dzēst to var tikai tu.
+altitude 	augstums 
+from %s · last point %s	no %s · pēdējais punkts %s
+gap (navigation off)	sprauga (navigācija izslēgta)
+just now	tikko
+on roads	pa ceļiem
+point 	punkts 
+saved point	saglabāts punkts
+straight line	taisna līnija
+The trail is kept on the phone	Pēda paliek tālrunī
+The trail is kept on the phone.	Pēda paliek tālrunī.
+Checking your position…	Pārbaudu tavu atrašanās vietu…
+BACK TO 	ATPAKAĻ UZ 
+CHECKING YOUR POSITION	PĀRBAUDU TAVU ATRAŠANĀS VIETU
+MY TRAIL	MANA PĒDA
+NAVIGATION STOPPED	NAVIGĀCIJA APTURĒTA
+TARGET · YOUR TRAIL	MĒRĶIS · TAVA PĒDA
+YOU ARE BACK AT 	ESI ATGRIEZIES PIE 
+YOU ARE ON THE RIGHT WAY	ESI UZ PAREIZĀ CEĻA
+YOU WENT OFF THE TRAIL	TU ATSTĀJI PĒDU
+YOUR TRAIL	TAVA PĒDA
+YOUR TRAIL · SAVED ON THE PHONE	TAVA PĒDA · SAGLABĀTA TĀLRUNĪ
+Emergency navigation and the trail	Ārkārtas navigācija un pēda
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Apaļā kompasa poga līdzās Apdzīvotajām vietām atver karti tavā īstajā atrašanās vietā ar SOS. „Navigācija uz tuvāko apdzīvoto vietu“ sāk ārkārtas navigāciju: koordinātas, 3 tuvākās apdzīvotās vietas un zvanu uz ārkārtas numuru. Kamēr tā darbojas, lietotne ik pēc 10 minūtēm saglabā punktu, ja esi pārvietojies vairāk nekā 100 m (pēda). „Mana pēda“ rāda punktus; pieskaries vienam, un tevi vedīs atpakaļ uz to, brīdinot, ja ej nepareizi. Pēda paliek tālrunī, līdz to izdzēs. Adresēm un ielām izmanto Google Maps.
+No internet now: the zone is saved when there is internet.	Šobrīd nav interneta: zona tiks saglabāta, kad internets būs pieejams.
+Save the zone (offline)	Saglabāt zonu (bez interneta)
+Save the zone · about %s	Saglabāt zonu · apmēram %s
+Saving the zone… %s of %s · %s	Saglabāju zonu… %s no %s · %s
+The zone could not be saved · try again	Zonu neizdevās saglabāt · mēģini vēlreiz
+Zone saved · %s km · %s	Zona saglabāta · %s km · %s

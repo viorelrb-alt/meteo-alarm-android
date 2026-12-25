@@ -2409,3 +2409,66 @@ United States	Сједињене Америчке Државе
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Спискови места: Overture Maps Foundation, сарадници OpenStreetMap-а (ODbL); положаји проверени помоћу GeoNames (CC BY 4.0) и Wikidata (CC0).
 In the app	У апликацији
 On arrival	По доласку
+%s h ago	пре %s ч
+%s min ago	пре %s мин
+%s points · %s	%s тачака · %s
+Added	Додато
+All the points saved on this trail are lost.	Све тачке сачуване на овом трагу биће изгубљене.
+Back to 	Назад на 
+Back to the navigation	Назад на навигацију
+Delete the trail	Обриши траг
+Delete the trail?	Обрисати траг?
+For addresses and streets use Google Maps. This is only an emergency help.	За адресе и улице користи Google Maps. Овде је само помоћ у ванредној ситуацији.
+It seems you left the trail · reading the GPS again (%s of %s)	Изгледа да си напустио траг · поново читам GPS (%s од %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Последња тачка %s. Док је навигација била заустављена, тачке се нису чувале (испрекидана линија).
+My trail	Мој траг
+My trail · %s points	Мој траг · %s тачака
+My trail · none yet	Мој траг · још га нема
+Navigation to the nearest town	Навигација до најближег места
+New point every 10 min if you moved over 100 m	Нова тачка на сваких 10 мин ако си прешао више од 100 м
+No point saved.	Нема сачуване тачке.
+No trail yet: it starts when you press the navigation.	Трага још нема: почиње када покренеш навигацију.
+On the right way	На правом путу
+On the way:	На путу:
+Position checked (%s readings) · you are %s from %s. Turn around.	Положај проверен (%s очитавања) · на %s си од %s. Окрени се.
+Start a new one	Почни нови
+Start the navigation	Покрени навигацију
+Stop going back	Прекини повратак
+Touch a point to go back to it	Додирни тачку да се вратиш до ње
+Trail: %s points	Траг: %s тачака
+Trail: %s points · last %s	Траг: %s тачака · последња %s
+Trail: the first point is being saved	Траг: чува се прва тачка
+You are back at 	Вратио си се на 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Можеш да угасиш екран: навигација се наставља, а GPS спава између провера.
+You reached %s · %s to %s	Стигао си до %s · %s до %s
+You went off the trail: turn around	Напустио си траг: окрени се
+"Start a new one" keeps the old trail. Only you can delete it.	„Почни нови“ чува стари траг. Обрисати га можеш само ти.
+altitude 	надморска висина 
+from %s · last point %s	од %s · последња тачка %s
+gap (navigation off)	празнина (навигација искључена)
+just now	управо сада
+on roads	путевима
+point 	тачка 
+saved point	сачувана тачка
+straight line	права линија
+The trail is kept on the phone	Траг остаје у телефону
+The trail is kept on the phone.	Траг остаје у телефону.
+Checking your position…	Проверавам твој положај…
+BACK TO 	НАЗАД НА 
+CHECKING YOUR POSITION	ПРОВЕРАВАМ ТВОЈ ПОЛОЖАЈ
+MY TRAIL	МОЈ ТРАГ
+NAVIGATION STOPPED	НАВИГАЦИЈА ЗАУСТАВЉЕНА
+TARGET · YOUR TRAIL	ЦИЉ · ТВОЈ ТРАГ
+YOU ARE BACK AT 	ВРАТИО СИ СЕ НА 
+YOU ARE ON THE RIGHT WAY	НА ПРАВОМ СИ ПУТУ
+YOU WENT OFF THE TRAIL	НАПУСТИО СИ ТРАГ
+YOUR TRAIL	ТВОЈ ТРАГ
+YOUR TRAIL · SAVED ON THE PHONE	ТВОЈ ТРАГ · САЧУВАН У ТЕЛЕФОНУ
+Emergency navigation and the trail	Навигација у невољи и траг
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Округло дугме са компасом поред Места отвара мапу на твом стварном положају, са SOS-ом. „Навигација до најближег места“ покреће навигацију у невољи: координате, 3 најближа места и позив на број за хитне случајеве. Док ради, апликација чува тачку на сваких 10 минута ако си прешао више од 100 м (траг). „Мој траг“ приказује тачке; додирни једну да те води назад до ње, уз упозорење при погрешном смеру. Траг остаје у телефону док га не обришеш. За адресе и улице користи Google Maps.
+No internet now: the zone is saved when there is internet.	Тренутно нема интернета: зона се чува када интернет буде доступан.
+Save the zone (offline)	Сачувај зону (без интернета)
+Save the zone · about %s	Сачувај зону · око %s
+Saving the zone… %s of %s · %s	Чувам зону… %s од %s · %s
+The zone could not be saved · try again	Зона није могла да се сачува · покушај поново
+Zone saved · %s km · %s	Зона сачувана · %s км · %s

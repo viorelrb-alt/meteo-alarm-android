@@ -1,9 +1,9 @@
-Versión actual: v.2.334 · 25.12.2026
+Versión actual: v.2.340 · 25.12.2026
 » En resumen, lo que trae esta versión:
-»@city Listas de localidades|Correcciones: los países muestran su nombre, no el de la capital; Rumanía una sola vez; la ventana se ajusta al ancho de la pantalla al girar; el botón «Elegir países» tiene el tamaño de su texto; la brújula ya no muestra distancia para el lugar donde estás.
-=- Diseño|mejoras menores.
-»? Ver todos los detalles|Detalles · v.2.333
-»» En resumen, lo que traen las versiones 2.280 – 2.333:
+»@map Navegación|Se acabó la búsqueda de calles: mientras funciona la navegación de emergencia, la app guarda un punto cada 10 minutos si te has movido más de 100 m. «Mi rastro» los muestra y te guía de vuelta al que toques, con aviso si vas en sentido contrario. Al salir de la app la pantalla no cambia y no se pierden datos. Guardas la zona (25 km, 40 km en montaña) y el mapa muestra el relieve, también sin internet.
+=- Diseño|Desvanecimiento real en los bordes de las cajas que se desplazan, la ventana Listas de localidades es opaca, la brújula abre siempre tu posición real.
+»? Ver todos los detalles|Detalles · v.2.334
+»» En resumen, lo que traen las versiones 2.280 – 2.334:
 »»@parcel Parcelas|Cultivos por subparcela, registros y cosecha. En horizontal, las parcelas van en dos columnas.
 »»@city Localidades|Búsqueda en toda Europa y en Estados Unidos: el círculo EU / US, luego el país o el estado. Escribe el nombre en tu idioma o en el local. La primera localidad es siempre aquella en la que estás; las que añadiste se quedan hasta que las borres. Las ciudades y los pueblos de Europa y EE. UU. están en la app (Overture Maps, OpenStreetMap); al elegir un país solo se descargan sus localidades pequeñas. Si el nombre está mal, recibes sugerencias. Si escribes una localidad de otro país, la app cambia sola de país; el botón del país muestra una pista; el recuadro de descarga dice qué se descarga y tiene Reintentar.
 »»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas. Añade una localidad en el extranjero y la aplicación descarga sus calles, la región y las localidades del país. Sin internet ves dónde estás y la dirección a la localidad más cercana. Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.
@@ -18,6 +18,7 @@ Versión actual: v.2.334 · 25.12.2026
 »»@quake Terremotos|La lista guardada se ve al instante; si el servidor falla, se mantiene la última lista buena.
 »»@info Novedades|Un breve resumen de la versión y, si lo pides, todos los detalles.
 @map NAVEGACIÓN
+- Se acabó la búsqueda de calles: mientras funciona la navegación de emergencia, la app guarda un punto cada 10 minutos si te has movido más de 100 m. «Mi rastro» los muestra y te guía de vuelta al que toques, con aviso si vas en sentido contrario. Al salir de la app la pantalla no cambia y no se pierden datos. Guardas la zona (25 km, 40 km en montaña) y el mapa muestra el relieve, también sin internet.
 - Rutas por carretera a las 3 localidades más cercanas, con flecha, distancia y coordenadas, desde el botón de la brújula; guía con la pantalla apagada; el número de emergencias de tu país; las carreteras de la zona se descargan solas cuando hay internet.
 - Sonidos y vibraciones te dicen cuándo girar y cuándo te sales del camino; permite la ubicación siempre.
 - Llama al número de emergencias del país en que estás o envía tu posición.

@@ -1,9 +1,9 @@
-Leagan reatha: v.2.334 · 25.12.2026
+Leagan reatha: v.2.340 · 25.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@city Liostaí áiteanna|Ceartúcháin: taispeántar tíortha faoina n-ainmneacha féin, ní ainm an phríomhchathair; an Rómáin uair amháin; leanann an fhuinneog leithead an scáileáin tar éis é a rothlú; tá an cnaipe „Roghnaigh tíortha“ chomh leathan lena théacs; ní thaispeánann an compás achar don áit ina bhfuil tú a thuilleadh.
-=- Dearadh|feabhsúcháin bheaga.
-»? Féach ar gach sonra|Sonraí · v.2.333
-»» Go hachomair, cad a thugann leaganacha 2.280 – 2.333:
+»@map Loingseoireacht|Níl cuardach sráideanna ann a thuilleadh: fad a bhíonn an nascleanúint éigeandála ar siúl, sábhálann an aip pointe gach 10 nóiméad má bhog tú níos mó ná 100 m. Taispeánann „Mo rian“ iad agus treoraíonn sé ar ais thú chuig an gceann a bhainfidh tú leis, le rabhadh má théann tú an bealach mícheart. Nuair a fhágann tú an aip, ní athraíonn an scáileán agus ní chailltear sonraí. Sábhálann tú an limistéar (25 km, 40 km sna sléibhte) agus taispeánann an mapa an cruth tíre, fiú gan idirlíon.
+=- Dearadh|Céimniú fíor ag imill na mbosca scrollaithe, tá fuinneog Liostaí bailte as cuimse, osclaíonn an compás do shuíomh fíor i gcónaí.
+»? Féach ar gach sonra|Sonraí · v.2.334
+»» Go hachomair, cad a thugann leaganacha 2.280 – 2.334:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@city Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart. Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil. Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire. Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
@@ -18,6 +18,7 @@ Leagan reatha: v.2.334 · 25.12.2026
 »»@quake Creathanna talún|Taispeántar an liosta sábháilte láithreach; má theipeann ar an bhfreastalaí, fanann an liosta maith deireanach.
 »»@info Cad atá nua|Achoimre ghearr ar an leagan agus, ar iarratas, na sonraí go léir.
 @map LOINGSEOIREACHT
+- Níl cuardach sráideanna ann a thuilleadh: fad a bhíonn an nascleanúint éigeandála ar siúl, sábhálann an aip pointe gach 10 nóiméad má bhog tú níos mó ná 100 m. Taispeánann „Mo rian“ iad agus treoraíonn sé ar ais thú chuig an gceann a bhainfidh tú leis, le rabhadh má théann tú an bealach mícheart. Nuair a fhágann tú an aip, ní athraíonn an scáileán agus ní chailltear sonraí. Sábhálann tú an limistéar (25 km, 40 km sna sléibhte) agus taispeánann an mapa an cruth tíre, fiú gan idirlíon.
 - Bealaí ar bhóithre chuig an 3 bhaile is gaire, le saighead, achar agus comhordanáidí, ón gcnaipe compáis; treoir le scáileán múchta; uimhir éigeandála do thíre; íoslódálann bóithre an limistéir iad féin nuair a thagann an t-idirlíon.
 - Insíonn fuaimeanna agus creathadh duit cathain a thiocfaidh tú casadh agus cathain atá tú as an mbealach; ceadaigh an suíomh i gcónaí.
 - Glaoigh ar uimhir éigeandála na tíre ina bhfuil tú nó seol do shuíomh.

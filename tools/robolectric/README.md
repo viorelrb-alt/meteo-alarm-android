@@ -25,3 +25,9 @@ Writes `/tmp/a-1main.png` (the window) and `/tmp/a-2pick.png` (the "Add a countr
 - A window turned while open is not reliable in the test (Robolectric lays the window out twice at different sizes);
   to see landscape start the test in landscape.
 - `ShotTest.java` is a template: for another screen replace `ListsPanel` and the data.
+
+## Fereastra de navigare (NavPanel)
+`TILES=/tmp/tiles tools/robolectric/run-nav.sh <prefix> "WxHxDENSxTSxDARK,..." [ecrane]`
+Ecrane: pos, nav, trail, ret-ok, ret-verify, ret-dev, stop. `TILES` = folder cu plăci de relief (opțional).
+La prima rulare copiază jar-ul android-all 13: `mvn -B dependency:copy -Dartifact=org.robolectric:android-all-instrumented:13-robolectric-9030017-i7 -DoutputDirectory=lib`.
+Nu desenează GPS, busolă, descărcări reale, TalkBack.

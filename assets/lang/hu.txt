@@ -2475,3 +2475,66 @@ United States	Egyesült Államok
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Helységlisták: Overture Maps Foundation, OpenStreetMap-közreműködők (ODbL); a pozíciókat a GeoNames (CC BY 4.0) és a Wikidata (CC0) segítségével ellenőriztük.
 In the app	Az alkalmazásban
 On arrival	Érkezéskor
+%s h ago	%s órája
+%s min ago	%s perce
+%s points · %s	%s pont · %s
+Added	Hozzáadva
+All the points saved on this trail are lost.	A nyomvonalon mentett összes pont elvész.
+Back to 	Vissza ide: 
+Back to the navigation	Vissza a navigációhoz
+Delete the trail	Nyomvonal törlése
+Delete the trail?	Törlöd a nyomvonalat?
+For addresses and streets use Google Maps. This is only an emergency help.	Címekhez és utcákhoz használd a Google Térképet. Itt csak vészhelyzeti segítség van.
+It seems you left the trail · reading the GPS again (%s of %s)	Úgy tűnik, elhagytad a nyomvonalat · újra olvasom a GPS-t (%s / %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Utolsó pont: %s. Amíg a navigáció le volt állítva, nem mentettem pontokat (szaggatott vonal).
+My trail	Az én nyomvonalam
+My trail · %s points	Az én nyomvonalam · %s pont
+My trail · none yet	Az én nyomvonalam · még nincs
+Navigation to the nearest town	Navigáció a legközelebbi településre
+New point every 10 min if you moved over 100 m	Új pont 10 percenként, ha 100 m-nél többet mozogtál
+No point saved.	Nincs mentett pont.
+No trail yet: it starts when you press the navigation.	Még nincs nyomvonal: a navigáció indításakor kezdődik.
+On the right way	Jó úton
+On the way:	Útközben:
+Position checked (%s readings) · you are %s from %s. Turn around.	Helyzet ellenőrizve (%s leolvasás) · %s-re vagy innen: %s. Fordulj meg.
+Start a new one	Új kezdése
+Start the navigation	Navigáció indítása
+Stop going back	Visszatérés vége
+Touch a point to go back to it	Érints meg egy pontot, hogy visszamenj hozzá
+Trail: %s points	Nyomvonal: %s pont
+Trail: %s points · last %s	Nyomvonal: %s pont · utolsó %s
+Trail: the first point is being saved	Nyomvonal: az első pont mentése folyamatban
+You are back at 	Visszaértél ide: 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Kikapcsolhatod a képernyőt: a navigáció megy tovább, a GPS pedig alszik az ellenőrzések között.
+You reached %s · %s to %s	Elérted ezt: %s · %s ide: %s
+You went off the trail: turn around	Elhagytad a nyomvonalat: fordulj meg
+"Start a new one" keeps the old trail. Only you can delete it.	Az „Új kezdése” megtartja a régi nyomvonalat. Csak te törölheted.
+altitude 	tengerszint feletti magasság 
+from %s · last point %s	%s óta · utolsó pont %s
+gap (navigation off)	hézag (navigáció kikapcsolva)
+just now	épp most
+on roads	utakon
+point 	pont 
+saved point	mentett pont
+straight line	légvonal
+The trail is kept on the phone	A nyomvonal a telefonon marad
+The trail is kept on the phone.	A nyomvonal a telefonon marad.
+Checking your position…	A helyzeted ellenőrzése…
+BACK TO 	VISSZA IDE: 
+CHECKING YOUR POSITION	A HELYZETED ELLENŐRZÉSE
+MY TRAIL	AZ ÉN NYOMVONALAM
+NAVIGATION STOPPED	A NAVIGÁCIÓ LEÁLLT
+TARGET · YOUR TRAIL	CÉL · A NYOMVONALAD
+YOU ARE BACK AT 	VISSZAÉRTÉL IDE: 
+YOU ARE ON THE RIGHT WAY	JÓ ÚTON VAGY
+YOU WENT OFF THE TRAIL	ELHAGYTAD A NYOMVONALAT
+YOUR TRAIL	A NYOMVONALAD
+YOUR TRAIL · SAVED ON THE PHONE	A NYOMVONALAD · A TELEFONON MENTVE
+Emergency navigation and the trail	Vészhelyzeti navigáció és a nyomvonal
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	A Települések melletti kerek iránytű gomb a valódi helyzetedhez nyitja a térképet, SOS-sel. A „Navigáció a legközelebbi településre” elindítja a vészhelyzeti navigációt: koordináták, a 3 legközelebbi település és a hívás a segélyhívó számra. Amíg fut, az alkalmazás 10 percenként elment egy pontot, ha 100 m-nél többet mozogtál (a nyomvonal). Az „Az én nyomvonalam” megmutatja a pontokat; érints meg egyet, és visszavezet hozzá, figyelmeztetéssel, ha rossz irányba mész. A nyomvonal a telefonon marad, amíg nem törlöd. Címekhez és utcákhoz használd a Google Térképet.
+No internet now: the zone is saved when there is internet.	Most nincs internet: a zóna akkor mentődik, amikor lesz internet.
+Save the zone (offline)	Zóna mentése (internet nélkül)
+Save the zone · about %s	Zóna mentése · kb. %s
+Saving the zone… %s of %s · %s	Zóna mentése… %s / %s · %s
+The zone could not be saved · try again	A zónát nem sikerült menteni · próbáld újra
+Zone saved · %s km · %s	Zóna mentve · %s km · %s

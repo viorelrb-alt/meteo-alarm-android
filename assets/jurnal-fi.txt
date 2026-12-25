@@ -1,9 +1,9 @@
-Nykyinen versio: v.2.334 · 25.12.2026
+Nykyinen versio: v.2.340 · 25.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@city Paikkaluettelot|Korjauksia: maat näkyvät omilla nimillään, ei pääkaupungin nimellä; Romania vain kerran; ikkuna seuraa näytön leveyttä kääntämisen jälkeen; „Valitse maat“ -painike on tekstinsä levyinen; kompassi ei enää näytä etäisyyttä paikkaan, jossa olet.
-=- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.333
-»» Lyhyesti, mitä versiot 2.280 – 2.333 tuovat:
+»@map Navigointi|Katuhakua ei enää ole: hätänavigoinnin aikana sovellus tallentaa pisteen 10 minuutin välein, jos olet liikkunut yli 100 m. „Jälkeni“ näyttää ne ja opastaa takaisin koskettamaasi pisteeseen, ja varoittaa, jos menet väärään suuntaan. Sovelluksesta poistuminen ei muuta näyttöä eikä hävitä tietoja. Tallenna alue (25 km, vuoristossa 40 km), niin kartta näyttää maaston myös ilman internetiä.
+=- Ulkoasu|Todellinen häivytys vierivien laatikoiden reunoissa, Paikkaluettelot-ikkuna on läpinäkymätön, kompassi avaa aina todellisen sijaintisi.
+»? Näytä kaikki tiedot|Tiedot · v.2.334
+»» Lyhyesti, mitä versiot 2.280 – 2.334 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne. Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia. Kun kirjoitat toisen maan paikkakunnan, sovellus vaihtaa maan itse; maapainike näyttää vihjeen; latausruutu kertoo, mitä ladataan, ja siinä on Yritä uudelleen.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan. Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.
@@ -18,6 +18,7 @@ Nykyinen versio: v.2.334 · 25.12.2026
 »»@quake Maanjäristykset|Tallennettu luettelo näkyy heti; palvelinvirheen sattuessa viimeinen hyvä luettelo säilyy.
 »»@info Mitä uutta|Lyhyt yhteenveto versiosta ja pyydettäessä kaikki yksityiskohdat.
 @map NAVIGOINTI
+- Katuhakua ei enää ole: hätänavigoinnin aikana sovellus tallentaa pisteen 10 minuutin välein, jos olet liikkunut yli 100 m. „Jälkeni“ näyttää ne ja opastaa takaisin koskettamaasi pisteeseen, ja varoittaa, jos menet väärään suuntaan. Sovelluksesta poistuminen ei muuta näyttöä eikä hävitä tietoja. Tallenna alue (25 km, vuoristossa 40 km), niin kartta näyttää maaston myös ilman internetiä.
 - Reitit teitä pitkin 3 lähimpään paikkakuntaan nuolen, etäisyyden ja koordinaattien kanssa kompassipainikkeesta; opastus näyttö sammutettuna; maasi hätänumero; alueen tiet latautuvat itse, kun internet ilmestyy.
 - Äänet ja värinä kertovat, milloin käännyt ja milloin olet pois reitiltä; salli sijainti aina.
 - Soita maan hätänumeroon tai lähetä sijaintisi.

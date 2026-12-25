@@ -67,6 +67,14 @@ public class NavShotTest {
 		String[] cfg = System.getProperty("cfg", "1080x2340x2.75x1x0").split(",");
 		String[] only = System.getProperty("screens", "pos,nav,trail,ret-ok,ret-verify,ret-dev,stop").split(",");
 		double la0 = 44.2030, lo0 = 27.3250;
+		String tilesDir = System.getProperty("tiles");
+		if (tilesDir != null) {
+			la0 = 45.36;
+			lo0 = 22.90;
+			File rd = new File(ctx.getFilesDir(), "relief");
+			rd.mkdirs();
+			for (File f : new File(tilesDir).listFiles()) java.nio.file.Files.copy(f.toPath(), new File(rd, f.getName()).toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+		}
 		for (String cf : cfg) {
 			String[] q = cf.split("x");
 			int w = Integer.parseInt(q[0]), h = Integer.parseInt(q[1]);
@@ -79,6 +87,7 @@ public class NavShotTest {
 			for (String sc : only) {
 				// a trail: 12 points 800 m apart going north-east, one every 10 minutes
 				Fetcher.prefs(ctx).edit().clear().apply();
+				TextSize.set(ctx, ts, false);
 				Nav.trail = null;
 				Nav.ret = null;
 				Trail t = Nav.newTrail(ctx);

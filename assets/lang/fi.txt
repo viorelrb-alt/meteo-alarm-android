@@ -2475,3 +2475,66 @@ United States	Yhdysvallat
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Paikkaluettelot: Overture Maps Foundation, OpenStreetMapin tekijät (ODbL); sijainnit tarkistettu GeoNamesilla (CC BY 4.0) ja Wikidatalla (CC0).
 In the app	Sovelluksessa
 On arrival	Saapuessa
+%s h ago	%s t sitten
+%s min ago	%s min sitten
+%s points · %s	%s pistettä · %s
+Added	Lisätty
+All the points saved on this trail are lost.	Kaikki tälle jäljelle tallennetut pisteet menetetään.
+Back to 	Takaisin kohteeseen 
+Back to the navigation	Takaisin navigointiin
+Delete the trail	Poista jälki
+Delete the trail?	Poistetaanko jälki?
+For addresses and streets use Google Maps. This is only an emergency help.	Osoitteisiin ja katuihin käytä Google Mapsia. Tämä on vain hätäapua.
+It seems you left the trail · reading the GPS again (%s of %s)	Näyttää siltä, että poistuit jäljeltä · luen GPS:n uudelleen (%s / %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Viimeinen piste %s. Kun navigointi oli pysäytettynä, pisteitä ei tallennettu (katkoviiva).
+My trail	Jälkeni
+My trail · %s points	Jälkeni · %s pistettä
+My trail · none yet	Jälkeni · ei vielä yhtään
+Navigation to the nearest town	Navigointi lähimpään kaupunkiin
+New point every 10 min if you moved over 100 m	Uusi piste 10 min välein, jos olet liikkunut yli 100 m
+No point saved.	Pistettä ei ole tallennettu.
+No trail yet: it starts when you press the navigation.	Ei vielä jälkeä: se alkaa, kun käynnistät navigoinnin.
+On the right way	Oikealla tiellä
+On the way:	Matkalla:
+Position checked (%s readings) · you are %s from %s. Turn around.	Sijainti tarkistettu (%s lukemaa) · olet %s päässä kohteesta %s. Käänny takaisin.
+Start a new one	Aloita uusi
+Start the navigation	Käynnistä navigointi
+Stop going back	Lopeta paluu
+Touch a point to go back to it	Napauta pistettä palataksesi sinne
+Trail: %s points	Jälki: %s pistettä
+Trail: %s points · last %s	Jälki: %s pistettä · viimeisin %s
+Trail: the first point is being saved	Jälki: ensimmäistä pistettä tallennetaan
+You are back at 	Olet takaisin kohteessa 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Voit sammuttaa näytön: navigointi jatkuu ja GPS nukkuu tarkistusten välillä.
+You reached %s · %s to %s	Saavuit kohteeseen %s · %s kohteeseen %s
+You went off the trail: turn around	Poistuit jäljeltä: käänny takaisin
+"Start a new one" keeps the old trail. Only you can delete it.	„Aloita uusi“ säilyttää vanhan jäljen. Vain sinä voit poistaa sen.
+altitude 	korkeus 
+from %s · last point %s	%s alkaen · viimeinen piste %s
+gap (navigation off)	aukko (navigointi pois)
+just now	juuri nyt
+on roads	teitä pitkin
+point 	piste 
+saved point	tallennettu piste
+straight line	suora viiva
+The trail is kept on the phone	Jälki pysyy puhelimessa
+The trail is kept on the phone.	Jälki pysyy puhelimessa.
+Checking your position…	Tarkistetaan sijaintiasi…
+BACK TO 	TAKAISIN KOHTEESEEN 
+CHECKING YOUR POSITION	TARKISTETAAN SIJAINTIASI
+MY TRAIL	JÄLKENI
+NAVIGATION STOPPED	NAVIGOINTI PYSÄYTETTY
+TARGET · YOUR TRAIL	KOHDE · JÄLKESI
+YOU ARE BACK AT 	OLET TAKAISIN KOHTEESSA 
+YOU ARE ON THE RIGHT WAY	OLET OIKEALLA TIELLÄ
+YOU WENT OFF THE TRAIL	POISTUIT JÄLJELTÄ
+YOUR TRAIL	JÄLKESI
+YOUR TRAIL · SAVED ON THE PHONE	JÄLKESI · TALLENNETTU PUHELIMEEN
+Emergency navigation and the trail	Hätänavigointi ja jälki
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Paikkakuntien vieressä oleva pyöreä kompassipainike avaa kartan todellisessa sijainnissasi, SOS mukana. „Navigointi lähimpään kaupunkiin“ käynnistää hätänavigoinnin: koordinaatit, 3 lähintä paikkakuntaa ja soitto hätänumeroon. Sen aikana sovellus tallentaa pisteen 10 minuutin välein, jos olet liikkunut yli 100 m (jälki). „Jälkeni“ näyttää pisteet; kosketa yhtä, niin sinut opastetaan takaisin sinne, ja väärästä suunnasta varoitetaan. Jälki pysyy puhelimessa, kunnes poistat sen. Osoitteisiin ja katuihin käytä Google Mapsia.
+No internet now: the zone is saved when there is internet.	Ei internetiä juuri nyt: alue tallennetaan, kun internet on käytössä.
+Save the zone (offline)	Tallenna alue (ilman internetiä)
+Save the zone · about %s	Tallenna alue · noin %s
+Saving the zone… %s of %s · %s	Tallennetaan aluetta… %s / %s · %s
+The zone could not be saved · try again	Aluetta ei voitu tallentaa · yritä uudelleen
+Zone saved · %s km · %s	Alue tallennettu · %s km · %s

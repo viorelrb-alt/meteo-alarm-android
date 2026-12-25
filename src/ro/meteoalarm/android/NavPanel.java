@@ -142,15 +142,16 @@ final class NavPanel extends View {
 		if (!open) return l;
 		named(l, bClose, ordinary ? (walk || !Double.isNaN(destLa) ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide")) : fromMap ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide"));
 		if (ordinary) {
-			named(l, bSearch, Tr.t("Search a street or a place", "Caută stradă sau localitate"));
 			named(l, bSos, Tr.t("Emergency navigation", "Navigare de urgență"));
-			named(l, bHotel, Tr.t("Hotel", "Hotel"));
-			named(l, bCar, Tr.t("Car", "Mașina"));
-			named(l, bSave, Tr.t("Save", "Salvează"));
-			named(l, bGo, Tr.t("Start the guidance", "Pornește ghidarea"));
-			named(l, bOff, Tr.t("Screen off", "Ecran stins"));
-			named(l, bStop, Tr.t("Stop the guidance", "Oprește ghidarea"));
-			named(l, bSend2, Tr.t("Send the position", "Trimite poziția"));
+			named(l, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"));
+			named(l, bTrailBtn, Tr.t("My trail", "Urma mea"));
+			named(l, bZone, Tr.t("Save the zone (offline)", "Salvează zona (fără internet)"));
+			named(l, bCont, Tr.t("Continue", "Continuă"));
+			named(l, bNew, Tr.t("Start a new one", "Începe una nouă"));
+			named(l, bTrailClose, Tr.t("Close", "Închide"));
+			named(l, bTrailDel, Tr.t("Delete the trail", "Șterge urma"));
+			named(l, bQuiet, Tr.t("Screen off", "Ecran stins"));
+			named(l, bStop, Tr.t("Stop going back", "Oprește întoarcerea"));
 		} else {
 			boolean several = !OffMaps.eu(country) && Emergency.list(country) != null;
 			named(l, bCall, several ? Tr.t("Emergency numbers", "Numere de urgență") : Tr.t("Call ", "Sună ") + Emergency.of(country)[0]);
@@ -604,7 +605,7 @@ final class NavPanel extends View {
 		c.clipRect(map);
 		fill(dark ? 0xFF0A1020 : 0xFFEEF1F5);
 		c.drawRect(map, p);
-		if (has) drawMap(c, route, to, u, ink, dim, accent, red);
+		if (has || (!Double.isNaN(lat) && Relief.covers(getContext(), lat, lon))) drawMap(c, route, to, u, ink, dim, accent, red); // v2.340: the relief is a map too
 		else drawDial(c, map, u, ink, dim, accent, red);
 		c.restore();
 		stroke(Glass.edge(dark), 2 * u);
@@ -626,7 +627,11 @@ final class NavPanel extends View {
 		float cs = fit(co, 48 * u * f, true, w - 56 * u);
 		text(c, co, x + 28 * u, yy + gpsH * 0.66f, cs, ink, true, Paint.Align.LEFT);
 		String pr = townOnly ? Tr.t("the town (no GPS yet)", "localitatea (fără GPS)") : Float.isNaN(acc) ? "" : Tr.t("accuracy ", "precizie ") + "±" + Math.round(imperial ? acc * 3.28084 : acc) + (imperial ? " ft" : " m");
-		text(c, pr, x + w - 28 * u, yy + gpsH * 0.27f, 26 * u * f, dim, false, Paint.Align.RIGHT);
+		String gl = Tr.t("GPS COORDINATES", "COORDONATE GPS");
+		float gls = 26 * u * f, free = w - 56 * u - width(gl, gls, true) - 20 * u;
+		if (free < 80 * u) { // big text: the second label would run into the first one
+			text(c, pr, x + 28 * u, yy + gpsH * 0.27f + 0f, 0.1f, dim, false, Paint.Align.LEFT);
+		} else text(c, pr, x + w - 28 * u, yy + gpsH * 0.27f, fit(pr, gls, false, free), dim, false, Paint.Align.RIGHT);
 		yy += gpsH + gap;
 		// The three towns
 		float tw = (w - 2 * 14 * u) / 3;
@@ -672,7 +677,7 @@ final class NavPanel extends View {
 			c.drawRoundRect(tb, 22 * u, 22 * u, p);
 			int np = trl == null ? 0 : trl.size();
 			String l1 = np == 0 ? Tr.t("Trail: the first point is being saved", "Urma: se salvează primul punct")
-					: Tr.t("Trail: " + np + " points · last " + ago(trl.pts.get(np - 1).time), "Urma: " + np + " puncte · ultimul " + ago(trl.pts.get(np - 1).time));
+					: fmt("Trail: %s points · last %s", "Urma: %s puncte · ultimul %s", np, ago(trl.pts.get(np - 1).time));
 			text(c, l1, tb.left + 22 * u, tb.top + trH * 0.36f, fit(l1, 29 * u * f, true, tb.width() - 44 * u), ink, true, Paint.Align.LEFT);
 			String l2 = Tr.t("New point every 10 min if you moved over 100 m", "Punct nou la 10 min, dacă te miști peste 100 m");
 			text(c, l2, tb.left + 22 * u, tb.top + trH * 0.76f, fit(l2, 24 * u * f, false, tb.width() - 44 * u), dim, false, Paint.Align.LEFT);
@@ -839,6 +844,7 @@ final class NavPanel extends View {
 		boxes();
 		double s = mLa - map.height() / 2 * mpp / 110540, n = mLa + map.height() / 2 * mpp / 110540;
 		double w = mLo - map.width() / 2 * mpp / (111320 * mCos), e = mLo + map.width() / 2 * mpp / (111320 * mCos);
+		Relief.draw(getContext(), c, p, map, mLa, mLo, mpp, dark, dp);
 		List<NavRoute.Way> ws = Nav.ways;
 		int[] colors = dark ? new int[] { 0xFF39465C, 0xFF46546C, 0xFF4B5A74, 0xFF5B6B86, 0xFF6A7B97, 0xFF7C8DAA, 0xFF8EA0BD }
 				: new int[] { 0xFFB9C2D0, 0xFFA9B4C6, 0xFFB4BFD0, 0xFF9AA7BC, 0xFF8895AE, 0xFF7886A1, 0xFF687892 };
@@ -1446,7 +1452,7 @@ final class NavPanel extends View {
 	private int scr = S_POS;
 	private int chosen = -1, passedSeen = -2;
 	private long okUntil;
-	private final RectF bGoNav = new RectF(), bTrailBtn = new RectF(), bTrailClose = new RectF(), bTrailDel = new RectF(), bCont = new RectF(), bNew = new RectF(), bQuiet = new RectF();
+	private final RectF bGoNav = new RectF(), bTrailBtn = new RectF(), bTrailClose = new RectF(), bTrailDel = new RectF(), bCont = new RectF(), bNew = new RectF(), bQuiet = new RectF(), bZone = new RectF();
 	private final List<Object[]> ptHit = new ArrayList<Object[]>();
 
 	/**
@@ -1483,6 +1489,23 @@ final class NavPanel extends View {
 	}
 
 	/** "Navigare spre cea mai apropiată localitate" (and SOS): the navigation and the trail start. */
+	/** Saves the zone round the place (relief for the emergency map, kept on the phone): 25 km, 40 km in the mountains. */
+	private void saveZone() {
+		Context ctx = getContext();
+		if (Double.isNaN(lat) || Relief.working) return;
+		if (!NetJob.online(ctx)) {
+			android.widget.Toast.makeText(ctx, Tr.t("No internet now: the zone is saved when there is internet.", "Fără internet acum: zona se salvează când ai internet."), android.widget.Toast.LENGTH_LONG).show();
+			return;
+		}
+		Log.i(ctx, "RELIEF", "salvare zonă cerută de utilizator");
+		Relief.saveZone(ctx.getApplicationContext(), lat, lon, new Runnable() {
+			public void run() {
+				postInvalidate();
+			}
+		});
+		invalidate();
+	}
+
 	private void startNav() {
 		Context ctx = getContext();
 		if (NavService.running()) {
@@ -1511,6 +1534,7 @@ final class NavPanel extends View {
 		Nav.setOn(ctx, true);
 		if (Nav.ret == null && pick < 3 && Nav.routes[pick] != null) Nav.follow(pick);
 		NavService.begin(ctx.getApplicationContext());
+		if (!Double.isNaN(lat) && !Relief.covers(ctx, lat, lon) && !Relief.working && NetJob.online(ctx)) saveZone(); // the relief of the place, taken now if it is not on the phone
 		if (!Locator.background(ctx)) android.widget.Toast.makeText(ctx, Tr.t("For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).",
 				"Pentru urmă și ghidare cu ecranul stins permite locația tot timpul (Setări › Permisiuni)."), android.widget.Toast.LENGTH_LONG).show();
 		Log.i(ctx, "URMA", fresh ? "urmă nouă: navigarea a pornit" : "navigarea continuă pe urma veche (" + t.size() + " puncte)");
@@ -1599,13 +1623,22 @@ final class NavPanel extends View {
 		return near.towns.isEmpty() ? "" : near.towns.get(0).name;
 	}
 
+	private static String mb(long b) {
+		if (b < 1000000) return Math.max(1, Math.round(b / 1000f)) + " KB";
+		return String.format(Locale.US, "%.1f MB", b / 1e6).replace('.', Tr.dot());
+	}
+
+	private static String fmt(String en, String ro, Object... a) {
+		return String.format(Locale.US, Tr.t(en, ro), a);
+	}
+
 	private static String hhmm(long t) {
 		return new java.text.SimpleDateFormat("HH:mm", Locale.US).format(new java.util.Date(t));
 	}
 
 	private static String ago(long t) {
 		long min = Math.max(0, (System.currentTimeMillis() - t) / 60000);
-		return min < 1 ? Tr.t("just now", "chiar acum") : min < 60 ? Tr.t(min + " min ago", "acum " + min + " min") : Tr.t((min / 60) + " h ago", "acum " + (min / 60) + " h");
+		return min < 1 ? Tr.t("just now", "chiar acum") : min < 60 ? fmt("%s min ago", "acum %s min", min) : fmt("%s h ago", "acum %s h", min / 60);
 	}
 
 	/** A banner under the top row: a title in COLOR and a line or two under it; returns its bottom. */
@@ -1641,6 +1674,7 @@ final class NavPanel extends View {
 		clearOrdinaryRects();
 		bGoNav.setEmpty();
 		bTrailBtn.setEmpty();
+		bZone.setEmpty();
 		bTrailClose.setEmpty();
 		bTrailDel.setEmpty();
 		bCont.setEmpty();
@@ -1662,18 +1696,20 @@ final class NavPanel extends View {
 			if (passedSeen != -2 && rt.passed >= 0) okUntil = System.currentTimeMillis() + 25000;
 			passedSeen = rt.passed;
 		}
-		float m = 28 * u, top = 52 * u, bot = H - 24 * u;
-		float r = 44 * u;
-		float shWanted = (scr == S_POS ? 560 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
+		float ug = Math.min(u, Math.min(W, H) / 1080f * 1.7f); // the geometry (buttons, rows) stops growing with the text; the text goes on, and is fitted
+		float m = 28 * ug, top = 52 * ug, bot = H - 24 * ug;
+		float r = 44 * ug;
+		float shWanted = (scr == S_POS ? 660 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
 		float sh = shWanted;
 		float sw = land ? Math.min(W * 0.46f, 700 * u) : W - 2 * m;
 		float sx = land ? W - m - sw : m;
 		if (land) sh = Math.min(sh, bot - top);
+		else sh = Math.min(sh, (scr == S_RET ? 0.47f : 0.52f) * H);
 		float su = u * Math.min(1f, sh / shWanted);
 		float sTop = bot - sh;
 		box.set(sx, sTop, sx + sw, bot);
 		float mapRight = land ? sx - m : W;
-		map.set(0, 0, mapRight, land ? H : sTop + 30 * u);
+		map.set(0, 0, mapRight, land ? H : sTop + 30 * ug);
 		curG = g;
 		curRoute = g != null ? g.route : null;
 		curTo = null;
@@ -1700,7 +1736,7 @@ final class NavPanel extends View {
 		float rowBottom = top + 2 * r;
 		if (ret) {
 			float tr0 = topRight - 2 * r - 14 * u;
-			glassSheet(c, u, ink, dim, red, m, top, tr0, 200 * u);
+			glassSheet(c, ug, ink, dim, red, m, top, tr0, 200 * ug);
 			bClose.set(topRight - 2 * r, top, topRight, top + 2 * r);
 			Glass.drawClose(c, p, bClose.centerX(), bClose.centerY(), r, dark);
 			rowBottom = sheet.bottom;
@@ -1733,22 +1769,21 @@ final class NavPanel extends View {
 					rt.distNext = ro.meteoalarm.android.core.NavRoute.dist(lat, lon, np0.la, np0.lo);
 				}
 				ttl = Tr.t("YOU WENT OFF THE TRAIL", "AI DEVIAT DE LA URMĂ");
-				sub = Tr.t("Position checked (" + TrailReturn.CONFIRM + " readings) · you are " + dist(rt.distNext) + " from " + Nav.pointName(rt.next) + ". Turn around.",
-						"Poziție verificată (" + TrailReturn.CONFIRM + " citiri) · ești la " + dist(rt.distNext) + " de " + Nav.pointName(rt.next) + ". Întoarce-te.");
+				sub = fmt("Position checked (%s readings) · you are %s from %s. Turn around.", "Poziție verificată (%s citiri) · ești la %s de %s. Întoarce-te.", TrailReturn.CONFIRM, dist(rt.distNext), Nav.pointName(rt.next));
 			} else if (rt.state == TrailReturn.VERIFY) {
 				col = warn;
 				ttl = Tr.t("CHECKING YOUR POSITION", "VERIFIC POZIȚIA");
-				sub = Tr.t("It seems you left the trail · reading the GPS again (" + rt.away + " of " + TrailReturn.CONFIRM + ")", "Pare că ai ieșit de pe urmă · citesc GPS-ul din nou (" + rt.away + " din " + TrailReturn.CONFIRM + ")");
+				sub = fmt("It seems you left the trail · reading the GPS again (%s of %s)", "Pare că ai ieșit de pe urmă · citesc GPS-ul din nou (%s din %s)", rt.away, TrailReturn.CONFIRM);
 			} else if (okNow && rt.passed >= 0) {
 				col = okc;
 				ttl = Tr.t("YOU ARE ON THE RIGHT WAY", "EȘTI PE CALEA CORECTĂ");
-				sub = Tr.t("You reached " + Nav.pointName(rt.passed) + " · " + dist(rem) + " to " + Nav.pointName(rt.target), "Ai ajuns la " + Nav.pointName(rt.passed) + " · mai ai " + dist(rem) + " până la " + Nav.pointName(rt.target));
+				sub = fmt("You reached %s · %s to %s", "Ai ajuns la %s · mai ai %s până la %s", Nav.pointName(rt.passed), dist(rem), Nav.pointName(rt.target));
 			} else {
 				col = teal;
 				ttl = Tr.t("BACK TO ", "ÎNTOARCERE LA ") + Nav.pointName(rt.target).toUpperCase(Locale.getDefault());
 				sub = "";
 			}
-			below = bannerBox(c, m, below, topRight - m, col, ttl, sub, u, false) + 14 * u;
+			below = bannerBox(c, m, below, topRight - m, col, ttl, sub, Math.min(u, ug * 1.25f), false) + 14 * ug;
 		} else if (scr == S_TRAIL) {
 			String hn = Tr.t("Touch a point to go back to it", "Atinge un punct ca să te întorci la el");
 			float hs = 38 * u, hw = topRight - m - 90 * u;
@@ -1781,11 +1816,16 @@ final class NavPanel extends View {
 			text(c, st, pill.centerX(), pill.centerY(), fit(st, ts, true, tw - 30 * u), ink, true, Paint.Align.CENTER);
 		}
 		// the round buttons: zoom, back to the phone, SOS
-		float zr = 40 * u, sx0 = mapRight - m;
-		float yb = (land ? bot : sTop) - 14 * u;
+		float zr = 40 * ug, sx0 = mapRight - m;
+		float yb = (land ? bot : sTop) - 14 * ug;
 		bOut.set(sx0 - 2 * zr, yb - 2 * zr, sx0, yb);
-		bIn.set(sx0 - 2 * zr, bOut.top - 14 * u - 2 * zr, sx0, bOut.top - 14 * u);
-		bHome.set(sx0 - 2 * zr, bIn.top - 14 * u - 2 * zr, sx0, bIn.top - 14 * u);
+		bIn.set(sx0 - 2 * zr, bOut.top - 14 * ug - 2 * zr, sx0, bOut.top - 14 * ug);
+		bHome.set(sx0 - 2 * zr, bIn.top - 14 * ug - 2 * zr, sx0, bIn.top - 14 * ug);
+		if (!land && bHome.top < below) { // little room above the sheet (big text, small phone): the three buttons go in a row
+			bOut.set(sx0 - 2 * zr, yb - 2 * zr, sx0, yb);
+			bIn.set(bOut.left - 14 * ug - 2 * zr, yb - 2 * zr, bOut.left - 14 * ug, yb);
+			bHome.set(bIn.left - 14 * ug - 2 * zr, yb - 2 * zr, bIn.left - 14 * ug, yb);
+		}
 		int bg = Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.92f);
 		for (RectF z : new RectF[] { bIn, bOut, bHome }) {
 			fill(bg);
@@ -1808,8 +1848,8 @@ final class NavPanel extends View {
 		}
 		if (scr == S_TRAIL) bSos.setEmpty();
 		else {
-			float sr = (ret ? 36 : 48) * u;
-			bSos.set(m, (land ? bot : sTop) - 14 * u - 2 * sr, m + 2 * sr, (land ? bot : sTop) - 14 * u);
+			float sr = (ret ? 36 : 48) * ug;
+			bSos.set(m, (land ? bot : sTop) - 14 * ug - 2 * sr, m + 2 * sr, (land ? bot : sTop) - 14 * ug);
 			fill(SOS_RED);
 			c.drawCircle(bSos.centerX(), bSos.centerY(), sr, p);
 			text(c, "SOS", bSos.centerX(), bSos.centerY(), sr * 0.62f, 0xFFFFFFFF, true, Paint.Align.CENTER);
@@ -1847,16 +1887,31 @@ final class NavPanel extends View {
 			y += 104 * su + gapB;
 			bTrailBtn.set(x, y, x + w, y + bh);
 			boolean have = npts > 0;
-			pillButton(c, bTrailBtn, have ? Tr.t("My trail · " + npts + " points", "Urma mea · " + npts + " puncte") : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă"), su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
+			pillButton(c, bTrailBtn, have ? fmt("My trail · %s points", "Urma mea · %s puncte", npts) : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă"), su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
+			y += bh + gapB;
+			bZone.set(x, y, x + w, y + bh);
+			boolean cov = !Double.isNaN(lat) && Relief.covers(ctx, lat, lon);
+			String zt;
+			int zc = dim;
+			if (Relief.working) zt = fmt("Saving the zone… %s of %s · %s", "Salvez zona… %s din %s · %s", Relief.done, Relief.total, mb(Relief.bytes));
+			else if (Relief.failed) {
+				zt = Tr.t("The zone could not be saved · try again", "Zona nu s-a putut salva · încearcă din nou");
+				zc = warn;
+			} else if (cov) zt = fmt("Zone saved · %s km · %s", "Zonă salvată · %s km · %s", Math.round("mountain".equals(Relief.result) ? Relief.MOUNTAIN_KM : Relief.PLAIN_KM), mb(Relief.size(ctx)));
+			else {
+				zt = Double.isNaN(lat) ? Tr.t("Save the zone (offline)", "Salvează zona (fără internet)") : fmt("Save the zone · about %s", "Salvează zona · circa %s", mb(Relief.tiles(lat, lon, Relief.PLAIN_KM).size() * 122000L));
+				zc = ink;
+			}
+			pillButton(c, bZone, zt, su, zc, Glass.card(dark), cov ? okc : Glass.edge(dark), 0);
 			if (box.bottom - y - bh > 40 * su) text(c, Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), x, y + bh + 36 * su, fit(Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), 25 * su, false, w), dim, false, Paint.Align.LEFT);
 		} else if (scr == S_TRAIL || scr == S_STOP) {
 			text(c, scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
 			String km = tl == null ? "0" : dist(tl.meters());
-			String big = npts + Tr.t(" points · ", " puncte · ") + km;
+			String big = fmt("%s points · %s", "%s puncte · %s", npts, km);
 			text(c, big, x, y + 74 * su, fit(big, 60 * su, true, w), ink, true, Paint.Align.LEFT);
 			y += 132 * su;
 			if (scr == S_TRAIL) {
-				String s2 = npts == 0 ? "" : Tr.t("from ", "din ") + hhmm(tl.pts.get(0).time) + Tr.t(" · last point ", " · ultimul punct ") + ago(tl.pts.get(npts - 1).time);
+				String s2 = npts == 0 ? "" : fmt("from %s · last point %s", "din %s · ultimul punct %s", hhmm(tl.pts.get(0).time), ago(tl.pts.get(npts - 1).time));
 				text(c, s2, x, y, fit(s2, 29 * su, false, w), dim, false, Paint.Align.LEFT);
 				y += 50 * su;
 				// the legend: a point, a gap
@@ -1879,8 +1934,7 @@ final class NavPanel extends View {
 				pillButton(c, bTrailClose, Tr.t("Close", "Închide"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 				pillButton(c, bTrailDel, Tr.t("Delete the trail", "Șterge urma"), su, red, 0, red, 0);
 			} else {
-				String s2 = npts == 0 ? Tr.t("No point saved.", "Niciun punct salvat.") : Tr.t("Last point " + ago(tl.pts.get(npts - 1).time) + ". No points were saved while the navigation was off (dotted line).",
-						"Ultimul punct " + ago(tl.pts.get(npts - 1).time) + ". Cât timp navigarea a fost oprită nu s-au salvat puncte (linie punctată).");
+				String s2 = npts == 0 ? Tr.t("No point saved.", "Niciun punct salvat.") : fmt("Last point %s. No points were saved while the navigation was off (dotted line).", "Ultimul punct %s. Cât timp navigarea a fost oprită nu s-au salvat puncte (linie punctată).", ago(tl.pts.get(npts - 1).time));
 				List<String> l2 = wrap(s2, 28 * su, false, w);
 				for (int i = 0; i < l2.size() && i < 3; i++) text(c, l2.get(i), x, y + i * 36 * su, 28 * su, dim, false, Paint.Align.LEFT);
 				y = box.bottom - 26 * su - 3 * bh - 2 * gapB - 44 * su;
@@ -1907,11 +1961,11 @@ final class NavPanel extends View {
 			if (d1.length() > 0) {
 				text(c, d1, x, y + 150 * su, ds, ink, true, Paint.Align.LEFT);
 				text(c, NavGuide.walk(rem), x + width(d1, ds, true) + 18 * su, y + 150 * su, 36 * su, dim, true, Paint.Align.LEFT);
-				text(c, Nav.roadLeg ? Tr.t("on roads", "pe drum") : Tr.t("straight line", "linie dreaptă"), x + w, y + 150 * su, 26 * su, dim, false, Paint.Align.RIGHT);
+				text(c, Nav.roadLeg ? Tr.t("on roads", "pe drum") : Tr.t("straight line", "linie dreaptă"), x, y + 190 * su, 26 * su, dim, false, Paint.Align.LEFT);
 			}
 			// the points on the way: 4 → 3 → 2
 			float cx = x;
-			float cy = y + 218 * su;
+			float cy = y + 250 * su;
 			text(c, Tr.t("On the way:", "Pe drum:"), cx, cy, 26 * su, dim, false, Paint.Align.LEFT);
 			cx += width(Tr.t("On the way:", "Pe drum:"), 26 * su, false) + 16 * su;
 			int from = rt.from, to = rt.target, count = from - to + 1;
@@ -1998,6 +2052,10 @@ final class NavPanel extends View {
 		}
 		if (bTrailBtn.contains(x, y)) {
 			openTrail(false);
+			return true;
+		}
+		if (bZone.contains(x, y)) {
+			saveZone();
 			return true;
 		}
 		if (bTrailClose.contains(x, y)) {

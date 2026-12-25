@@ -1,9 +1,9 @@
-Trenutna različica: v.2.334 · 25.12.2026
+Trenutna različica: v.2.340 · 25.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@city Seznami krajev|Popravki: države imajo svoja imena, ne imen prestolnic; Romunija samo enkrat; okno po obračanju sledi širini zaslona; gumb „Izberi države“ ustreza širini besedila; kompas ne kaže več razdalje za kraj, kjer si.
-=- Oblikovanje|manjše izboljšave.
-»? Prikaži vse podrobnosti|Podrobnosti · v.2.333
-»» Na kratko, kaj prinašajo različice 2.280 – 2.333:
+»@map Navigacija|Iskanja ulic ni več: ko teče navigacija v sili, aplikacija vsakih 10 minut shrani točko, če si se premaknil več kot 100 m. „Moja sled“ jih prikaže in te vodi nazaj do točke, ki se je dotakneš, z opozorilom, če greš v napačno smer. Ob izhodu iz aplikacije se zaslon ne spremeni in podatki se ne izgubijo. Shrani območje (25 km, v gorah 40 km) in zemljevid pokaže relief, tudi brez interneta.
+=- Oblikovanje|Pravo bledenje na robovih drsečih polj, okno Seznami krajev je neprozorno, kompas vedno odpre tvoj pravi položaj.
+»? Prikaži vse podrobnosti|Podrobnosti · v.2.334
+»» Na kratko, kaj prinašajo različice 2.280 – 2.334:
 »»@parcel Parcele|Posevki po podparcelah, zapisi in žetev. V ležečem načinu so parcele v dveh stolpcih.
 »»@city Kraji|Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš. Mesta in vasi Evrope in ZDA so v aplikaciji (Overture Maps, OpenStreetMap); ko izbereš državo, se prenesejo le manjši kraji. Pri napačnem imenu dobiš predloge. Če vneseš naselje iz druge države, aplikacija sama zamenja državo; gumb države prikaže namig; okno prenosa pove, kaj se prenaša, in ima Poskusi znova.
 »»@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih. Dodaj kraj v tujini in aplikacija prenese njegove ulice, regijo in kraje države. Brez interneta vidiš, kje si, in smer do najbližjega kraja. Prenos kaže odstotek, se zunaj aplikacije nadaljuje z obvestilom in se sam znova začne, ko se internet vrne.
@@ -18,6 +18,7 @@ Trenutna različica: v.2.334 · 25.12.2026
 »»@quake Potresi|Shranjeni seznam se prikaže takoj; ob napaki strežnika ostane zadnji dober seznam.
 »»@info Kaj je novega|Kratek povzetek različice in po želji vse podrobnosti.
 @map NAVIGACIJA
+- Iskanja ulic ni več: ko teče navigacija v sili, aplikacija vsakih 10 minut shrani točko, če si se premaknil več kot 100 m. „Moja sled“ jih prikaže in te vodi nazaj do točke, ki se je dotakneš, z opozorilom, če greš v napačno smer. Ob izhodu iz aplikacije se zaslon ne spremeni in podatki se ne izgubijo. Shrani območje (25 km, v gorah 40 km) in zemljevid pokaže relief, tudi brez interneta.
 - Poti po cestah do 3 najbližjih naselij s puščico, razdaljo in koordinatami, z gumba kompasa; vodenje z ugasnjenim zaslonom; številka za nujne primere tvoje države; ceste območja se prenesejo same, ko se pojavi internet.
 - Zvoki in vibracije ti povedo, kdaj zaviti in kdaj si s poti; dovoli lokacijo vedno.
 - Pokliči številko za nujne primere države, v kateri si, ali pošlji položaj.

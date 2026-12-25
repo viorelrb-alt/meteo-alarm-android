@@ -2475,3 +2475,66 @@ United States	Združene države Amerike
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Seznami krajev: Overture Maps Foundation, sodelavci OpenStreetMap (ODbL); položaji preverjeni z GeoNames (CC BY 4.0) in Wikidata (CC0).
 In the app	V aplikaciji
 On arrival	Ob prihodu
+%s h ago	pred %s h
+%s min ago	pred %s min
+%s points · %s	%s točk · %s
+Added	Dodano
+All the points saved on this trail are lost.	Vse točke, shranjene v tej sledi, bodo izgubljene.
+Back to 	Nazaj na 
+Back to the navigation	Nazaj na navigacijo
+Delete the trail	Izbriši sled
+Delete the trail?	Izbrišem sled?
+For addresses and streets use Google Maps. This is only an emergency help.	Za naslove in ulice uporabi Google Maps. Tu je le pomoč v sili.
+It seems you left the trail · reading the GPS again (%s of %s)	Videti je, da si zapustil sled · znova berem GPS (%s od %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Zadnja točka %s. Medtem ko je bila navigacija ustavljena, se točke niso shranjevale (črtkana črta).
+My trail	Moja sled
+My trail · %s points	Moja sled · %s točk
+My trail · none yet	Moja sled · še je ni
+Navigation to the nearest town	Navigacija do najbližjega kraja
+New point every 10 min if you moved over 100 m	Nova točka vsakih 10 min, če si se premaknil več kot 100 m
+No point saved.	Ni shranjene točke.
+No trail yet: it starts when you press the navigation.	Sledi še ni: začne se, ko zaženeš navigacijo.
+On the right way	Na pravi poti
+On the way:	Na poti:
+Position checked (%s readings) · you are %s from %s. Turn around.	Položaj preverjen (%s odčitkov) · si %s od %s. Obrni se.
+Start a new one	Začni novo
+Start the navigation	Zaženi navigacijo
+Stop going back	Končaj vračanje
+Touch a point to go back to it	Dotakni se točke, da se vrneš do nje
+Trail: %s points	Sled: %s točk
+Trail: %s points · last %s	Sled: %s točk · zadnja %s
+Trail: the first point is being saved	Sled: shranjuje se prva točka
+You are back at 	Vrnil si se na 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Zaslon lahko ugasneš: navigacija teče naprej, GPS pa med preverjanji spi.
+You reached %s · %s to %s	Prišel si do %s · %s do %s
+You went off the trail: turn around	Zapustil si sled: obrni se
+"Start a new one" keeps the old trail. Only you can delete it.	„Začni novo“ ohrani staro sled. Izbrišeš jo lahko samo ti.
+altitude 	nadmorska višina 
+from %s · last point %s	od %s · zadnja točka %s
+gap (navigation off)	vrzel (navigacija izklopljena)
+just now	pravkar
+on roads	po cestah
+point 	točka 
+saved point	shranjena točka
+straight line	ravna črta
+The trail is kept on the phone	Sled ostane v telefonu
+The trail is kept on the phone.	Sled ostane v telefonu.
+Checking your position…	Preverjam tvoj položaj…
+BACK TO 	NAZAJ NA 
+CHECKING YOUR POSITION	PREVERJAM TVOJ POLOŽAJ
+MY TRAIL	MOJA SLED
+NAVIGATION STOPPED	NAVIGACIJA USTAVLJENA
+TARGET · YOUR TRAIL	CILJ · TVOJA SLED
+YOU ARE BACK AT 	VRNIL SI SE NA 
+YOU ARE ON THE RIGHT WAY	NA PRAVI POTI SI
+YOU WENT OFF THE TRAIL	ZAPUSTIL SI SLED
+YOUR TRAIL	TVOJA SLED
+YOUR TRAIL · SAVED ON THE PHONE	TVOJA SLED · SHRANJENA V TELEFONU
+Emergency navigation and the trail	Navigacija v sili in sled
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Okrogli gumb s kompasom ob Krajih odpre zemljevid na tvojem pravem položaju s SOS. „Navigacija do najbližjega kraja“ zažene navigacijo v sili: koordinate, 3 najbližje kraje in klic na številko za nujne primere. Medtem ko teče, aplikacija vsakih 10 minut shrani točko, če si se premaknil več kot 100 m (sled). „Moja sled“ prikaže točke; dotakni se ene in vodila te bo nazaj do nje, z opozorilom ob napačni smeri. Sled ostane v telefonu, dokler je ne izbrišeš. Za naslove in ulice uporabi Google Maps.
+No internet now: the zone is saved when there is internet.	Zdaj ni interneta: območje se shrani, ko bo internet.
+Save the zone (offline)	Shrani območje (brez interneta)
+Save the zone · about %s	Shrani območje · približno %s
+Saving the zone… %s of %s · %s	Shranjujem območje… %s od %s · %s
+The zone could not be saved · try again	Območja ni bilo mogoče shraniti · poskusi znova
+Zone saved · %s km · %s	Območje shranjeno · %s km · %s

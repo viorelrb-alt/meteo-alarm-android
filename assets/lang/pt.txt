@@ -2475,3 +2475,66 @@ United States	Estados Unidos
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listas de localidades: Overture Maps Foundation, colaboradores do OpenStreetMap (ODbL); posições verificadas com GeoNames (CC BY 4.0) e Wikidata (CC0).
 In the app	Na app
 On arrival	À chegada
+%s h ago	há %s h
+%s min ago	há %s min
+%s points · %s	%s pontos · %s
+Added	Adicionada
+All the points saved on this trail are lost.	Todos os pontos guardados neste trilho serão perdidos.
+Back to 	Voltar a 
+Back to the navigation	Voltar à navegação
+Delete the trail	Apagar o trilho
+Delete the trail?	Apagar o trilho?
+For addresses and streets use Google Maps. This is only an emergency help.	Para moradas e ruas usa o Google Maps. Aqui há apenas ajuda de emergência.
+It seems you left the trail · reading the GPS again (%s of %s)	Parece que saíste do trilho · a ler o GPS outra vez (%s de %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Último ponto %s. Enquanto a navegação esteve parada, não foram guardados pontos (linha tracejada).
+My trail	O meu trilho
+My trail · %s points	O meu trilho · %s pontos
+My trail · none yet	O meu trilho · ainda nenhum
+Navigation to the nearest town	Navegação até à localidade mais próxima
+New point every 10 min if you moved over 100 m	Um ponto novo a cada 10 min se te moveste mais de 100 m
+No point saved.	Nenhum ponto guardado.
+No trail yet: it starts when you press the navigation.	Ainda não há trilho: começa quando iniciares a navegação.
+On the right way	No caminho certo
+On the way:	No caminho:
+Position checked (%s readings) · you are %s from %s. Turn around.	Posição verificada (%s leituras) · estás a %s de %s. Volta para trás.
+Start a new one	Começar um novo
+Start the navigation	Iniciar a navegação
+Stop going back	Parar o regresso
+Touch a point to go back to it	Toca num ponto para voltar a ele
+Trail: %s points	Trilho: %s pontos
+Trail: %s points · last %s	Trilho: %s pontos · último %s
+Trail: the first point is being saved	Trilho: a guardar o primeiro ponto
+You are back at 	Voltaste a 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Podes desligar o ecrã: a navegação continua e o GPS dorme entre verificações.
+You reached %s · %s to %s	Chegaste a %s · %s até %s
+You went off the trail: turn around	Saíste do trilho: volta para trás
+"Start a new one" keeps the old trail. Only you can delete it.	«Começar um novo» mantém o trilho antigo. Só tu o podes apagar.
+altitude 	altitude 
+from %s · last point %s	desde %s · último ponto %s
+gap (navigation off)	falha (navegação desligada)
+just now	agora mesmo
+on roads	por estradas
+point 	ponto 
+saved point	ponto guardado
+straight line	linha reta
+The trail is kept on the phone	O trilho fica no telemóvel
+The trail is kept on the phone.	O trilho fica no telemóvel.
+Checking your position…	A verificar a tua posição…
+BACK TO 	VOLTAR A 
+CHECKING YOUR POSITION	A VERIFICAR A TUA POSIÇÃO
+MY TRAIL	O MEU TRILHO
+NAVIGATION STOPPED	NAVEGAÇÃO PARADA
+TARGET · YOUR TRAIL	DESTINO · O TEU TRILHO
+YOU ARE BACK AT 	VOLTASTE A 
+YOU ARE ON THE RIGHT WAY	ESTÁS NO CAMINHO CERTO
+YOU WENT OFF THE TRAIL	SAÍSTE DO TRILHO
+YOUR TRAIL	O TEU TRILHO
+YOUR TRAIL · SAVED ON THE PHONE	O TEU TRILHO · GUARDADO NO TELEMÓVEL
+Emergency navigation and the trail	Navegação de emergência e o trilho
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	O botão redondo da bússola ao lado de Localidades abre o mapa na tua posição real, com SOS. «Navegação até à localidade mais próxima» inicia a navegação de emergência: coordenadas, as 3 localidades mais próximas e a chamada para o número de emergência. Enquanto está ativa, a app guarda um ponto a cada 10 minutos se te moveste mais de 100 m (o trilho). «O meu trilho» mostra os pontos; toca num para seres guiado de volta, com aviso se fores mal. O trilho fica no telemóvel até o apagares. Para moradas e ruas usa o Google Maps.
+No internet now: the zone is saved when there is internet.	Sem internet agora: a zona é guardada quando houver internet.
+Save the zone (offline)	Guardar a zona (sem internet)
+Save the zone · about %s	Guardar a zona · cerca de %s
+Saving the zone… %s of %s · %s	A guardar a zona… %s de %s · %s
+The zone could not be saved · try again	Não foi possível guardar a zona · tenta de novo
+Zone saved · %s km · %s	Zona guardada · %s km · %s

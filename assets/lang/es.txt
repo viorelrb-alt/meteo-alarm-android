@@ -2592,3 +2592,66 @@ Choose the countries	Elegir los países
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listas de localidades: Overture Maps Foundation, colaboradores de OpenStreetMap (ODbL); posiciones comprobadas con GeoNames (CC BY 4.0) y Wikidata (CC0).
 In the app	En la app
 On arrival	Al llegar
+%s h ago	hace %s h
+%s min ago	hace %s min
+%s points · %s	%s puntos · %s
+Added	Añadida
+All the points saved on this trail are lost.	Se perderán todos los puntos guardados en este rastro.
+Back to 	Volver a 
+Back to the navigation	Volver a la navegación
+Delete the trail	Borrar el rastro
+Delete the trail?	¿Borrar el rastro?
+For addresses and streets use Google Maps. This is only an emergency help.	Para direcciones y calles usa Google Maps. Aquí solo hay ayuda de emergencia.
+It seems you left the trail · reading the GPS again (%s of %s)	Parece que te has salido del rastro · leo el GPS otra vez (%s de %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Último punto %s. Mientras la navegación estuvo parada no se guardaron puntos (línea de puntos).
+My trail	Mi rastro
+My trail · %s points	Mi rastro · %s puntos
+My trail · none yet	Mi rastro · aún ninguno
+Navigation to the nearest town	Navegación a la localidad más cercana
+New point every 10 min if you moved over 100 m	Un punto nuevo cada 10 min si te has movido más de 100 m
+No point saved.	Ningún punto guardado.
+No trail yet: it starts when you press the navigation.	Aún no hay rastro: empieza al pulsar la navegación.
+On the right way	Por buen camino
+On the way:	En el camino:
+Position checked (%s readings) · you are %s from %s. Turn around.	Posición comprobada (%s lecturas) · estás a %s de %s. Da la vuelta.
+Start a new one	Empezar uno nuevo
+Start the navigation	Iniciar la navegación
+Stop going back	Dejar de volver
+Touch a point to go back to it	Toca un punto para volver a él
+Trail: %s points	Rastro: %s puntos
+Trail: %s points · last %s	Rastro: %s puntos · último %s
+Trail: the first point is being saved	Rastro: se está guardando el primer punto
+You are back at 	Has vuelto a 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Puedes apagar la pantalla: la navegación sigue y el GPS duerme entre comprobaciones.
+You reached %s · %s to %s	Has llegado a %s · %s hasta %s
+You went off the trail: turn around	Te has salido del rastro: da la vuelta
+"Start a new one" keeps the old trail. Only you can delete it.	«Empezar uno nuevo» conserva el rastro anterior. Solo tú puedes borrarlo.
+altitude 	altitud 
+from %s · last point %s	desde %s · último punto %s
+gap (navigation off)	hueco (navegación apagada)
+just now	ahora mismo
+on roads	por carreteras
+point 	punto 
+saved point	punto guardado
+straight line	línea recta
+The trail is kept on the phone	El rastro se queda en el teléfono
+The trail is kept on the phone.	El rastro se queda en el teléfono.
+Checking your position…	Comprobando tu posición…
+BACK TO 	VOLVER A 
+CHECKING YOUR POSITION	COMPROBANDO TU POSICIÓN
+MY TRAIL	MI RASTRO
+NAVIGATION STOPPED	NAVEGACIÓN DETENIDA
+TARGET · YOUR TRAIL	DESTINO · TU RASTRO
+YOU ARE BACK AT 	HAS VUELTO A 
+YOU ARE ON THE RIGHT WAY	VAS POR BUEN CAMINO
+YOU WENT OFF THE TRAIL	TE HAS SALIDO DEL RASTRO
+YOUR TRAIL	TU RASTRO
+YOUR TRAIL · SAVED ON THE PHONE	TU RASTRO · GUARDADO EN EL TELÉFONO
+Emergency navigation and the trail	Navegación de emergencia y el rastro
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	El botón redondo de la brújula junto a Localidades abre el mapa en tu posición real, con SOS. «Navegación a la localidad más cercana» inicia la navegación de emergencia: coordenadas, las 3 localidades más cercanas y la llamada al número de emergencia. Mientras funciona, la app guarda un punto cada 10 minutos si te has movido más de 100 m (el rastro). «Mi rastro» muestra los puntos; toca uno para que te guíe de vuelta, con aviso si vas mal. El rastro se queda en el teléfono hasta que lo borres. Para direcciones y calles usa Google Maps.
+No internet now: the zone is saved when there is internet.	Ahora no hay internet: la zona se guarda cuando haya internet.
+Save the zone (offline)	Guardar la zona (sin internet)
+Save the zone · about %s	Guardar la zona · unos %s
+Saving the zone… %s of %s · %s	Guardando la zona… %s de %s · %s
+The zone could not be saved · try again	No se pudo guardar la zona · inténtalo de nuevo
+Zone saved · %s km · %s	Zona guardada · %s km · %s

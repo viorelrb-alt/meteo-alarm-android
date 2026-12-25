@@ -2475,3 +2475,66 @@ United States	Spojené státy
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Seznamy míst: Overture Maps Foundation, přispěvatelé OpenStreetMap (ODbL); polohy ověřeny pomocí GeoNames (CC BY 4.0) a Wikidata (CC0).
 In the app	V aplikaci
 On arrival	Při příjezdu
+%s h ago	před %s h
+%s min ago	před %s min
+%s points · %s	%s bodů · %s
+Added	Přidáno
+All the points saved on this trail are lost.	Všechny body uložené v této stopě budou ztraceny.
+Back to 	Zpět k 
+Back to the navigation	Zpět do navigace
+Delete the trail	Smazat stopu
+Delete the trail?	Smazat stopu?
+For addresses and streets use Google Maps. This is only an emergency help.	Pro adresy a ulice použij Google Maps. Tady je jen pomoc v nouzi.
+It seems you left the trail · reading the GPS again (%s of %s)	Vypadá to, že jsi opustil stopu · znovu čtu GPS (%s z %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Poslední bod %s. Když byla navigace zastavená, nic se neukládalo (čárkovaná čára).
+My trail	Moje stopa
+My trail · %s points	Moje stopa · %s bodů
+My trail · none yet	Moje stopa · zatím žádná
+Navigation to the nearest town	Navigace k nejbližšímu městu
+New point every 10 min if you moved over 100 m	Nový bod každých 10 min, pokud ses pohnul o víc než 100 m
+No point saved.	Žádný uložený bod.
+No trail yet: it starts when you press the navigation.	Zatím žádná stopa: začne se zapisovat po spuštění navigace.
+On the right way	Správným směrem
+On the way:	Cestou:
+Position checked (%s readings) · you are %s from %s. Turn around.	Poloha ověřena (%s čtení) · jsi %s od %s. Otoč se.
+Start a new one	Začít novou
+Start the navigation	Spustit navigaci
+Stop going back	Ukončit návrat
+Touch a point to go back to it	Dotkni se bodu a vrať se k němu
+Trail: %s points	Stopa: %s bodů
+Trail: %s points · last %s	Stopa: %s bodů · poslední %s
+Trail: the first point is being saved	Stopa: ukládá se první bod
+You are back at 	Jsi zpět u 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Můžeš vypnout displej: navigace běží dál a GPS mezi kontrolami spí.
+You reached %s · %s to %s	Došel jsi k %s · zbývá %s do %s
+You went off the trail: turn around	Opustil jsi stopu: otoč se
+"Start a new one" keeps the old trail. Only you can delete it.	„Začít novou“ zachová starou stopu. Smazat ji můžeš jen ty.
+altitude 	nadmořská výška 
+from %s · last point %s	od %s · poslední bod %s
+gap (navigation off)	mezera (navigace vypnutá)
+just now	právě teď
+on roads	po silnicích
+point 	bod 
+saved point	uložený bod
+straight line	přímá čára
+The trail is kept on the phone	Stopa zůstává v telefonu
+The trail is kept on the phone.	Stopa zůstává v telefonu.
+Checking your position…	Ověřuji tvou polohu…
+BACK TO 	ZPĚT K 
+CHECKING YOUR POSITION	OVĚŘUJI TVOU POLOHU
+MY TRAIL	MOJE STOPA
+NAVIGATION STOPPED	NAVIGACE ZASTAVENA
+TARGET · YOUR TRAIL	CÍL · TVOJE STOPA
+YOU ARE BACK AT 	JSI ZPĚT U 
+YOU ARE ON THE RIGHT WAY	JSI NA SPRÁVNÉ CESTĚ
+YOU WENT OFF THE TRAIL	OPUSTIL JSI STOPU
+YOUR TRAIL	TVOJE STOPA
+YOUR TRAIL · SAVED ON THE PHONE	TVOJE STOPA · ULOŽENÁ V TELEFONU
+Emergency navigation and the trail	Nouzová navigace a stopa
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Kulaté tlačítko s kompasem vedle Obcí otevře mapu na tvé skutečné poloze, se SOS. „Navigace k nejbližšímu městu“ spustí nouzovou navigaci: souřadnice, 3 nejbližší obce a volání na tísňové číslo. Za běhu aplikace každých 10 minut uloží bod, pokud ses pohnul o víc než 100 m (stopa). „Moje stopa“ body ukáže; dotkni se jednoho a budeš k němu veden zpět, s varováním při špatném směru. Stopa zůstává v telefonu, dokud ji nesmažeš. Na adresy a ulice použij Google Maps.
+No internet now: the zone is saved when there is internet.	Teď není internet: zóna se uloží, až bude internet.
+Save the zone (offline)	Uložit zónu (offline)
+Save the zone · about %s	Uložit zónu · asi %s
+Saving the zone… %s of %s · %s	Ukládám zónu… %s z %s · %s
+The zone could not be saved · try again	Zónu se nepodařilo uložit · zkus to znovu
+Zone saved · %s km · %s	Zóna uložena · %s km · %s

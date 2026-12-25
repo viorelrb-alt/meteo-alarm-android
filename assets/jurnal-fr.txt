@@ -1,9 +1,9 @@
-Version actuelle : v.2.334 · 25.12.2026
+Version actuelle : v.2.340 · 25.12.2026
 » En bref, ce qu’apporte cette version :
-»@city Listes de localités|Corrections : les pays portent leur nom, pas celui de la capitale ; la Roumanie une seule fois ; la fenêtre suit la largeur de l’écran après rotation ; le bouton « Choisir les pays » épouse son texte ; la boussole n’indique plus de distance pour le lieu où tu es.
-=- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.333
-»» En bref, ce qu’apportent les versions 2.280 – 2.333 :
+»@map Navigation|Plus de recherche de rues : pendant la navigation d'urgence, l'appli enregistre un point toutes les 10 minutes si tu as bougé de plus de 100 m. « Ma trace » les montre et te guide en retour vers celui que tu touches, avec un avertissement si tu pars dans le mauvais sens. Quitter l'appli ne change pas l'écran et ne fait perdre aucune donnée. Tu enregistres la zone (25 km, 40 km en montagne) et la carte montre le relief, même sans internet.
+=- Design|Vrai fondu aux bords des boîtes qui défilent, la fenêtre Listes de localités est opaque, la boussole ouvre toujours ta position réelle.
+»? Voir tous les détails|Détails · v.2.334
+»» En bref, ce qu’apportent les versions 2.280 – 2.334 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@city Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent. Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes. Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche. Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
@@ -18,6 +18,7 @@ Version actuelle : v.2.334 · 25.12.2026
 »»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
 »»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
 @map NAVIGATION
+- Plus de recherche de rues : pendant la navigation d'urgence, l'appli enregistre un point toutes les 10 minutes si tu as bougé de plus de 100 m. « Ma trace » les montre et te guide en retour vers celui que tu touches, avec un avertissement si tu pars dans le mauvais sens. Quitter l'appli ne change pas l'écran et ne fait perdre aucune donnée. Tu enregistres la zone (25 km, 40 km en montagne) et la carte montre le relief, même sans internet.
 - Itinéraires par les routes vers les 3 localités les plus proches, avec flèche, distance et coordonnées, depuis le bouton boussole ; guidage écran éteint ; le numéro d'urgence de ton pays ; les routes de la zone se téléchargent seules quand internet apparaît.
 - Des sons et des vibrations te disent quand tourner et quand tu es hors du chemin ; autorise la localisation en permanence.
 - Appelle le numéro d'urgence du pays où tu es ou envoie ta position.

@@ -2475,3 +2475,66 @@ United States	USA
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Ortlistor: Overture Maps Foundation, OpenStreetMap-bidragsgivare (ODbL); positionerna kontrollerade med GeoNames (CC BY 4.0) och Wikidata (CC0).
 In the app	I appen
 On arrival	Vid ankomst
+%s h ago	för %s tim sedan
+%s min ago	för %s min sedan
+%s points · %s	%s punkter · %s
+Added	Tillagd
+All the points saved on this trail are lost.	Alla punkter som sparats på det här spåret går förlorade.
+Back to 	Tillbaka till 
+Back to the navigation	Tillbaka till navigeringen
+Delete the trail	Ta bort spåret
+Delete the trail?	Ta bort spåret?
+For addresses and streets use Google Maps. This is only an emergency help.	Använd Google Maps för adresser och gator. Här finns bara nödhjälp.
+It seems you left the trail · reading the GPS again (%s of %s)	Det verkar som att du lämnat spåret · läser GPS igen (%s av %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Senaste punkt %s. Medan navigeringen var stoppad sparades inga punkter (streckad linje).
+My trail	Mitt spår
+My trail · %s points	Mitt spår · %s punkter
+My trail · none yet	Mitt spår · inget än
+Navigation to the nearest town	Navigering till närmaste ort
+New point every 10 min if you moved over 100 m	Ny punkt var 10:e minut om du rört dig mer än 100 m
+No point saved.	Ingen punkt sparad.
+No trail yet: it starts when you press the navigation.	Inget spår än: det börjar när du startar navigeringen.
+On the right way	På rätt väg
+On the way:	På vägen:
+Position checked (%s readings) · you are %s from %s. Turn around.	Position kontrollerad (%s avläsningar) · du är %s från %s. Vänd om.
+Start a new one	Börja ett nytt
+Start the navigation	Starta navigeringen
+Stop going back	Avsluta återvägen
+Touch a point to go back to it	Tryck på en punkt för att gå tillbaka till den
+Trail: %s points	Spår: %s punkter
+Trail: %s points · last %s	Spår: %s punkter · senaste %s
+Trail: the first point is being saved	Spår: den första punkten sparas
+You are back at 	Du är tillbaka vid 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Du kan släcka skärmen: navigeringen fortsätter och GPS:en sover mellan kontrollerna.
+You reached %s · %s to %s	Du nådde %s · %s till %s
+You went off the trail: turn around	Du lämnade spåret: vänd om
+"Start a new one" keeps the old trail. Only you can delete it.	„Börja ett nytt“ behåller det gamla spåret. Bara du kan ta bort det.
+altitude 	höjd 
+from %s · last point %s	från %s · senaste punkt %s
+gap (navigation off)	lucka (navigering av)
+just now	nyss
+on roads	på vägar
+point 	punkt 
+saved point	sparad punkt
+straight line	rak linje
+The trail is kept on the phone	Spåret finns kvar i telefonen
+The trail is kept on the phone.	Spåret finns kvar i telefonen.
+Checking your position…	Kontrollerar din position…
+BACK TO 	TILLBAKA TILL 
+CHECKING YOUR POSITION	KONTROLLERAR DIN POSITION
+MY TRAIL	MITT SPÅR
+NAVIGATION STOPPED	NAVIGERINGEN STOPPAD
+TARGET · YOUR TRAIL	MÅL · DITT SPÅR
+YOU ARE BACK AT 	DU ÄR TILLBAKA VID 
+YOU ARE ON THE RIGHT WAY	DU ÄR PÅ RÄTT VÄG
+YOU WENT OFF THE TRAIL	DU LÄMNADE SPÅRET
+YOUR TRAIL	DITT SPÅR
+YOUR TRAIL · SAVED ON THE PHONE	DITT SPÅR · SPARAT I TELEFONEN
+Emergency navigation and the trail	Nödnavigering och spåret
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Den runda kompasknappen bredvid Orter öppnar kartan vid din verkliga position, med SOS. „Navigering till närmaste ort“ startar nödnavigeringen: koordinater, de 3 närmaste orterna och samtal till nödnumret. Medan den pågår sparar appen en punkt var 10:e minut om du rört dig mer än 100 m (spåret). „Mitt spår“ visar punkterna; tryck på en för att guidas tillbaka till den, med en varning om du går fel. Spåret finns kvar i telefonen tills du tar bort det. Använd Google Maps för adresser och gator.
+No internet now: the zone is saved when there is internet.	Inget internet just nu: zonen sparas när det finns internet.
+Save the zone (offline)	Spara zonen (offline)
+Save the zone · about %s	Spara zonen · ungefär %s
+Saving the zone… %s of %s · %s	Sparar zonen… %s av %s · %s
+The zone could not be saved · try again	Zonen kunde inte sparas · försök igen
+Zone saved · %s km · %s	Zon sparad · %s km · %s

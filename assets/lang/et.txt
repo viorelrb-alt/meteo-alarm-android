@@ -2475,3 +2475,66 @@ United States	Ameerika Ühendriigid
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Kohtade nimekirjad: Overture Maps Foundation, OpenStreetMapi kaasautorid (ODbL); asukohad kontrollitud GeoNamesi (CC BY 4.0) ja Wikidataga (CC0).
 In the app	Rakenduses
 On arrival	Saabumisel
+%s h ago	%s t tagasi
+%s min ago	%s min tagasi
+%s points · %s	%s punkti · %s
+Added	Lisatud
+All the points saved on this trail are lost.	Kõik sellel jäljel salvestatud punktid lähevad kaotsi.
+Back to 	Tagasi punkti 
+Back to the navigation	Tagasi navigeerimise juurde
+Delete the trail	Kustuta jälg
+Delete the trail?	Kas kustutada jälg?
+For addresses and streets use Google Maps. This is only an emergency help.	Aadresside ja tänavate jaoks kasuta Google Mapsi. Siin on ainult hädaabi.
+It seems you left the trail · reading the GPS again (%s of %s)	Paistab, et lahkusid jäljelt · loen GPS-i uuesti (%s / %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Viimane punkt %s. Kui navigeerimine oli peatatud, punkte ei salvestatud (punktiirjoon).
+My trail	Minu jälg
+My trail · %s points	Minu jälg · %s punkti
+My trail · none yet	Minu jälg · veel pole
+Navigation to the nearest town	Navigeerimine lähima asulani
+New point every 10 min if you moved over 100 m	Uus punkt iga 10 min tagant, kui liikusid üle 100 m
+No point saved.	Punkti pole salvestatud.
+No trail yet: it starts when you press the navigation.	Jälge veel pole: see algab, kui vajutad navigeerimist.
+On the right way	Õigel teel
+On the way:	Teel:
+Position checked (%s readings) · you are %s from %s. Turn around.	Asukoht kontrollitud (%s lugemit) · oled %s kaugusel punktist %s. Pööra ümber.
+Start a new one	Alusta uut
+Start the navigation	Alusta navigeerimist
+Stop going back	Lõpeta tagasitee
+Touch a point to go back to it	Puuduta punkti, et sinna tagasi minna
+Trail: %s points	Jälg: %s punkti
+Trail: %s points · last %s	Jälg: %s punkti · viimane %s
+Trail: the first point is being saved	Jälg: esimest punkti salvestatakse
+You are back at 	Oled tagasi punktis 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Võid ekraani välja lülitada: navigeerimine jätkub ja GPS magab kontrollide vahel.
+You reached %s · %s to %s	Jõudsid punkti %s · %s kuni %s
+You went off the trail: turn around	Lahkusid jäljelt: pööra ümber
+"Start a new one" keeps the old trail. Only you can delete it.	„Alusta uut“ jätab vana jälje alles. Kustutada saad seda ainult sina.
+altitude 	kõrgus 
+from %s · last point %s	alates %s · viimane punkt %s
+gap (navigation off)	lünk (navigeerimine väljas)
+just now	just praegu
+on roads	teedel
+point 	punkt 
+saved point	salvestatud punkt
+straight line	sirgjoon
+The trail is kept on the phone	Jälg jääb telefoni
+The trail is kept on the phone.	Jälg jääb telefoni.
+Checking your position…	Kontrollin sinu asukohta…
+BACK TO 	TAGASI PUNKTI 
+CHECKING YOUR POSITION	KONTROLLIN SINU ASUKOHTA
+MY TRAIL	MINU JÄLG
+NAVIGATION STOPPED	NAVIGEERIMINE PEATATUD
+TARGET · YOUR TRAIL	SIHT · SINU JÄLG
+YOU ARE BACK AT 	OLED TAGASI PUNKTIS 
+YOU ARE ON THE RIGHT WAY	OLED ÕIGEL TEEL
+YOU WENT OFF THE TRAIL	LAHKUSID JÄLJELT
+YOUR TRAIL	SINU JÄLG
+YOUR TRAIL · SAVED ON THE PHONE	SINU JÄLG · SALVESTATUD TELEFONI
+Emergency navigation and the trail	Hädanavigeerimine ja jälg
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Ümar kompassinupp Asulate kõrval avab kaardi sinu tegelikus asukohas koos SOS-iga. „Navigeerimine lähima asulani“ käivitab hädanavigeerimise: koordinaadid, 3 lähimat asulat ja kõne hädaabinumbril. Kui see töötab, salvestab rakendus iga 10 minuti tagant punkti, kui liikusid üle 100 m (jälg). „Minu jälg“ näitab punkte; puuduta ühte, et sind sinna tagasi juhitaks, valel teel hoiatusega. Jälg jääb telefoni, kuni selle kustutad. Aadresside ja tänavate jaoks kasuta Google Mapsi.
+No internet now: the zone is saved when there is internet.	Praegu pole internetti: tsoon salvestatakse, kui internet on olemas.
+Save the zone (offline)	Salvesta tsoon (ilma internetita)
+Save the zone · about %s	Salvesta tsoon · umbes %s
+Saving the zone… %s of %s · %s	Tsooni salvestamine… %s / %s · %s
+The zone could not be saved · try again	Tsooni ei õnnestunud salvestada · proovi uuesti
+Zone saved · %s km · %s	Tsoon salvestatud · %s km · %s

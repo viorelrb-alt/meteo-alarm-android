@@ -2475,3 +2475,66 @@ United States	Jungtinės Valstijos
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Vietovių sąrašai: Overture Maps Foundation, OpenStreetMap bendradarbiai (ODbL); padėtys patikrintos su GeoNames (CC BY 4.0) ir Wikidata (CC0).
 In the app	Programoje
 On arrival	Atvykus
+%s h ago	prieš %s val.
+%s min ago	prieš %s min.
+%s points · %s	%s taškų · %s
+Added	Pridėta
+All the points saved on this trail are lost.	Visi šiame take išsaugoti taškai bus prarasti.
+Back to 	Atgal į 
+Back to the navigation	Atgal į navigaciją
+Delete the trail	Ištrinti taką
+Delete the trail?	Ištrinti taką?
+For addresses and streets use Google Maps. This is only an emergency help.	Adresams ir gatvėms naudok „Google Maps“. Čia tik pagalba nelaimės atveju.
+It seems you left the trail · reading the GPS again (%s of %s)	Atrodo, nuklydai nuo tako · vėl skaitau GPS (%s iš %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Paskutinis taškas %s. Kol navigacija buvo sustabdyta, taškai nebuvo saugomi (punktyrinė linija).
+My trail	Mano takas
+My trail · %s points	Mano takas · %s taškų
+My trail · none yet	Mano takas · dar nėra
+Navigation to the nearest town	Navigacija į artimiausią gyvenvietę
+New point every 10 min if you moved over 100 m	Naujas taškas kas 10 min., jei pajudėjai daugiau nei 100 m
+No point saved.	Nėra išsaugoto taško.
+No trail yet: it starts when you press the navigation.	Tako dar nėra: jis prasideda paleidus navigaciją.
+On the right way	Teisingu keliu
+On the way:	Kelyje:
+Position checked (%s readings) · you are %s from %s. Turn around.	Vieta patikrinta (%s rodmenys) · esi %s nuo %s. Apsisuk.
+Start a new one	Pradėti naują
+Start the navigation	Paleisti navigaciją
+Stop going back	Baigti grįžimą
+Touch a point to go back to it	Palieski tašką, kad grįžtum į jį
+Trail: %s points	Takas: %s taškų
+Trail: %s points · last %s	Takas: %s taškų · paskutinis %s
+Trail: the first point is being saved	Takas: saugomas pirmasis taškas
+You are back at 	Grįžai į 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Gali išjungti ekraną: navigacija tęsiasi, o GPS tarp patikrų miega.
+You reached %s · %s to %s	Pasiekei %s · %s iki %s
+You went off the trail: turn around	Nuklydai nuo tako: apsisuk
+"Start a new one" keeps the old trail. Only you can delete it.	„Pradėti naują“ palieka seną taką. Ištrinti jį gali tik tu.
+altitude 	aukštis 
+from %s · last point %s	nuo %s · paskutinis taškas %s
+gap (navigation off)	tarpas (navigacija išjungta)
+just now	ką tik
+on roads	keliais
+point 	taškas 
+saved point	išsaugotas taškas
+straight line	tiesi linija
+The trail is kept on the phone	Takas lieka telefone
+The trail is kept on the phone.	Takas lieka telefone.
+Checking your position…	Tikrinu tavo vietą…
+BACK TO 	ATGAL Į 
+CHECKING YOUR POSITION	TIKRINU TAVO VIETĄ
+MY TRAIL	MANO TAKAS
+NAVIGATION STOPPED	NAVIGACIJA SUSTABDYTA
+TARGET · YOUR TRAIL	TIKSLAS · TAVO TAKAS
+YOU ARE BACK AT 	GRĮŽAI Į 
+YOU ARE ON THE RIGHT WAY	ESI TEISINGU KELIU
+YOU WENT OFF THE TRAIL	NUKLYDAI NUO TAKO
+YOUR TRAIL	TAVO TAKAS
+YOUR TRAIL · SAVED ON THE PHONE	TAVO TAKAS · IŠSAUGOTAS TELEFONE
+Emergency navigation and the trail	Avarinė navigacija ir takas
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Apvalus kompaso mygtukas šalia Gyvenviečių atveria žemėlapį tavo tikrojoje vietoje su SOS. „Navigacija į artimiausią gyvenvietę“ paleidžia avarinę navigaciją: koordinates, 3 artimiausias gyvenvietes ir skambutį pagalbos numeriu. Kol ji veikia, programa kas 10 minučių išsaugo tašką, jei pajudėjai daugiau nei 100 m (takas). „Mano takas“ rodo taškus; palies vieną, ir būsi nuvestas atgal, įspėjant, jei eini ne ta kryptimi. Takas lieka telefone, kol jo neištrinsi. Adresams ir gatvėms naudok „Google Maps“.
+No internet now: the zone is saved when there is internet.	Dabar nėra interneto: zona bus išsaugota, kai atsiras internetas.
+Save the zone (offline)	Išsaugoti zoną (be interneto)
+Save the zone · about %s	Išsaugoti zoną · apie %s
+Saving the zone… %s of %s · %s	Saugoma zona… %s iš %s · %s
+The zone could not be saved · try again	Zonos nepavyko išsaugoti · bandyk dar kartą
+Zone saved · %s km · %s	Zona išsaugota · %s km · %s

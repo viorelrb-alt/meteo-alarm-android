@@ -2475,3 +2475,66 @@ United States	Vereinigte Staaten
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Ortslisten: Overture Maps Foundation, OpenStreetMap-Mitwirkende (ODbL); Positionen geprüft mit GeoNames (CC BY 4.0) und Wikidata (CC0).
 In the app	In der App
 On arrival	Bei Ankunft
+%s h ago	vor %s Std.
+%s min ago	vor %s Min.
+%s points · %s	%s Punkte · %s
+Added	Hinzugefügt
+All the points saved on this trail are lost.	Alle auf dieser Spur gespeicherten Punkte gehen verloren.
+Back to 	Zurück zu 
+Back to the navigation	Zurück zur Navigation
+Delete the trail	Spur löschen
+Delete the trail?	Spur löschen?
+For addresses and streets use Google Maps. This is only an emergency help.	Für Adressen und Straßen nimm Google Maps. Hier gibt es nur Notfallhilfe.
+It seems you left the trail · reading the GPS again (%s of %s)	Du scheinst die Spur verlassen zu haben · GPS wird erneut gelesen (%s von %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Letzter Punkt %s. Solange die Navigation gestoppt war, wurden keine Punkte gespeichert (gestrichelte Linie).
+My trail	Meine Spur
+My trail · %s points	Meine Spur · %s Punkte
+My trail · none yet	Meine Spur · noch keine
+Navigation to the nearest town	Navigation zum nächsten Ort
+New point every 10 min if you moved over 100 m	Alle 10 Min. ein neuer Punkt, wenn du dich über 100 m bewegt hast
+No point saved.	Kein Punkt gespeichert.
+No trail yet: it starts when you press the navigation.	Noch keine Spur: sie beginnt, wenn du die Navigation startest.
+On the right way	Auf dem richtigen Weg
+On the way:	Unterwegs:
+Position checked (%s readings) · you are %s from %s. Turn around.	Position geprüft (%s Messungen) · du bist %s von %s entfernt. Dreh um.
+Start a new one	Neue beginnen
+Start the navigation	Navigation starten
+Stop going back	Rückweg beenden
+Touch a point to go back to it	Tippe auf einen Punkt, um dorthin zurückzugehen
+Trail: %s points	Spur: %s Punkte
+Trail: %s points · last %s	Spur: %s Punkte · zuletzt %s
+Trail: the first point is being saved	Spur: der erste Punkt wird gespeichert
+You are back at 	Du bist zurück bei 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Du kannst den Bildschirm ausschalten: Die Navigation läuft weiter, das GPS schläft zwischen den Prüfungen.
+You reached %s · %s to %s	Du hast %s erreicht · noch %s bis %s
+You went off the trail: turn around	Du hast die Spur verlassen: dreh um
+"Start a new one" keeps the old trail. Only you can delete it.	„Neue beginnen“ behält die alte Spur. Nur du kannst sie löschen.
+altitude 	Höhe 
+from %s · last point %s	ab %s · letzter Punkt %s
+gap (navigation off)	Lücke (Navigation aus)
+just now	gerade eben
+on roads	auf Straßen
+point 	Punkt 
+saved point	gespeicherter Punkt
+straight line	Luftlinie
+The trail is kept on the phone	Die Spur bleibt auf dem Telefon
+The trail is kept on the phone.	Die Spur bleibt auf dem Telefon.
+Checking your position…	Deine Position wird geprüft…
+BACK TO 	ZURÜCK ZU 
+CHECKING YOUR POSITION	DEINE POSITION WIRD GEPRÜFT
+MY TRAIL	MEINE SPUR
+NAVIGATION STOPPED	NAVIGATION GESTOPPT
+TARGET · YOUR TRAIL	ZIEL · DEINE SPUR
+YOU ARE BACK AT 	DU BIST ZURÜCK BEI 
+YOU ARE ON THE RIGHT WAY	DU BIST AUF DEM RICHTIGEN WEG
+YOU WENT OFF THE TRAIL	DU HAST DIE SPUR VERLASSEN
+YOUR TRAIL	DEINE SPUR
+YOUR TRAIL · SAVED ON THE PHONE	DEINE SPUR · AUF DEM TELEFON GESPEICHERT
+Emergency navigation and the trail	Notfallnavigation und die Spur
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Die runde Kompasstaste neben Orte öffnet die Karte an deiner echten Position, mit SOS. „Navigation zum nächsten Ort“ startet die Notfallnavigation: Koordinaten, die 3 nächsten Orte und der Anruf der Notrufnummer. Solange sie läuft, speichert die App alle 10 Minuten einen Punkt, wenn du dich über 100 m bewegt hast (die Spur). „Meine Spur“ zeigt die Punkte; tippe einen an, um dorthin zurückgeführt zu werden, mit Warnung bei falscher Richtung. Die Spur bleibt auf dem Telefon, bis du sie löschst. Für Adressen und Straßen nimm Google Maps.
+No internet now: the zone is saved when there is internet.	Gerade kein Internet: Die Zone wird gespeichert, sobald du Internet hast.
+Save the zone (offline)	Zone speichern (offline)
+Save the zone · about %s	Zone speichern · etwa %s
+Saving the zone… %s of %s · %s	Zone wird gespeichert… %s von %s · %s
+The zone could not be saved · try again	Die Zone konnte nicht gespeichert werden · versuch es erneut
+Zone saved · %s km · %s	Zone gespeichert · %s km · %s

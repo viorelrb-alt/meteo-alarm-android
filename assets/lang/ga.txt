@@ -2475,3 +2475,66 @@ United States	Stáit Aontaithe Mheiriceá
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Liostaí áiteanna: Overture Maps Foundation, rannpháirtithe OpenStreetMap (ODbL); seiceáilte le GeoNames (CC BY 4.0) agus Wikidata (CC0).
 In the app	San aip
 On arrival	Ar theacht
+%s h ago	%s u. ó shin
+%s min ago	%s nóim. ó shin
+%s points · %s	%s pointe · %s
+Added	Curtha leis
+All the points saved on this trail are lost.	Caillfear na pointí uile atá sábháilte ar an rian seo.
+Back to 	Ar ais go 
+Back to the navigation	Ar ais go dtí an nascleanúint
+Delete the trail	Scrios an rian
+Delete the trail?	An scriosfar an rian?
+For addresses and streets use Google Maps. This is only an emergency help.	Úsáid Google Maps le haghaidh seoltaí agus sráideanna. Níl anseo ach cabhair éigeandála.
+It seems you left the trail · reading the GPS again (%s of %s)	Is cosúil gur fhág tú an rian · GPS á léamh arís (%s as %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	An pointe deireanach %s. Cé go raibh an nascleanúint stoptha, níor sábháladh pointí (líne dotáilte).
+My trail	Mo rian
+My trail · %s points	Mo rian · %s pointe
+My trail · none yet	Mo rian · ceann ar bith fós
+Navigation to the nearest town	Nascleanúint go dtí an baile is gaire
+New point every 10 min if you moved over 100 m	Pointe nua gach 10 nóiméad má bhog tú níos mó ná 100 m
+No point saved.	Níor sábháladh pointe ar bith.
+No trail yet: it starts when you press the navigation.	Níl rian ann fós: tosaíonn sé nuair a bhrúnn tú an nascleanúint.
+On the right way	Ar an mbealach ceart
+On the way:	Ar an mbealach:
+Position checked (%s readings) · you are %s from %s. Turn around.	Suíomh seiceáilte (%s léamh) · tá tú %s ó %s. Cas timpeall.
+Start a new one	Tosaigh ceann nua
+Start the navigation	Tosaigh an nascleanúint
+Stop going back	Stop an filleadh
+Touch a point to go back to it	Teagmháil le pointe chun filleadh air
+Trail: %s points	Rian: %s pointe
+Trail: %s points · last %s	Rian: %s pointe · an ceann deireanach %s
+Trail: the first point is being saved	Rian: tá an chéad phointe á shábháil
+You are back at 	Tá tú ar ais ag 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Is féidir leat an scáileán a mhúchadh: leanann an nascleanúint ar aghaidh agus codlaíonn an GPS idir seiceálacha.
+You reached %s · %s to %s	Shroich tú %s · %s go %s
+You went off the trail: turn around	D'fhág tú an rian: cas timpeall
+"Start a new one" keeps the old trail. Only you can delete it.	Coinníonn „Tosaigh ceann nua“ an seanrian. Ní féidir ach leatsa é a scriosadh.
+altitude 	airde 
+from %s · last point %s	ó %s · an pointe deireanach %s
+gap (navigation off)	bearna (nascleanúint múchta)
+just now	díreach anois
+on roads	ar bhóithre
+point 	pointe 
+saved point	pointe sábháilte
+straight line	líne dhíreach
+The trail is kept on the phone	Fanann an rian ar an bhfón
+The trail is kept on the phone.	Fanann an rian ar an bhfón.
+Checking your position…	Do shuíomh á sheiceáil…
+BACK TO 	AR AIS GO 
+CHECKING YOUR POSITION	DO SHUÍOMH Á SHEICEÁIL
+MY TRAIL	MO RIAN
+NAVIGATION STOPPED	NASCLEANÚINT STOPTHA
+TARGET · YOUR TRAIL	SPRIOC · DO RIAN
+YOU ARE BACK AT 	TÁ TÚ AR AIS AG 
+YOU ARE ON THE RIGHT WAY	TÁ TÚ AR AN MBEALACH CEART
+YOU WENT OFF THE TRAIL	D'FHÁG TÚ AN RIAN
+YOUR TRAIL	DO RIAN
+YOUR TRAIL · SAVED ON THE PHONE	DO RIAN · SÁBHÁILTE AR AN BHFÓN
+Emergency navigation and the trail	Nascleanúint éigeandála agus an rian
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Osclaíonn an cnaipe cruinn compáis in aice le Bailte an mapa ag do shuíomh fíor, le SOS. Cuireann „Nascleanúint go dtí an baile is gaire“ tús leis an nascleanúint éigeandála: comhordanáidí, an 3 bhaile is gaire agus glao ar an uimhir éigeandála. Fad a bhíonn sí ar siúl, sábhálann an aip pointe gach 10 nóiméad má bhog tú níos mó ná 100 m (an rian). Taispeánann „Mo rian“ na pointí; bain le ceann amháin le do threorú ar ais chuige, le rabhadh má théann tú an bealach mícheart. Fanann an rian ar an bhfón go scriosfaidh tú é. Úsáid Google Maps le haghaidh seoltaí agus sráideanna.
+No internet now: the zone is saved when there is internet.	Gan idirlíon anois: sábhálfar an limistéar nuair a bheidh idirlíon ann.
+Save the zone (offline)	Sábháil an limistéar (as líne)
+Save the zone · about %s	Sábháil an limistéar · thart ar %s
+Saving the zone… %s of %s · %s	An limistéar á shábháil… %s as %s · %s
+The zone could not be saved · try again	Níorbh fhéidir an limistéar a shábháil · bain triail eile as
+Zone saved · %s km · %s	Limistéar sábháilte · %s km · %s

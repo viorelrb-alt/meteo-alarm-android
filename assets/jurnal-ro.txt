@@ -1,9 +1,9 @@
-Versiunea curentă: v.2.334 · 25.12.2026
+Versiunea curentă: v.2.340 · 25.12.2026
 » Pe scurt, ce aduce această versiune:
-»@city Liste de localități|Corecturi: țările apar cu numele lor, nu al capitalei; România o singură dată; fereastra urmează lățimea ecranului după rotire; butonul „Alege țările” are mărimea textului; busola nu mai arată distanța la locul în care ești.
-=- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.333
-»» Pe scurt, ce aduce versiunea 2.280 – 2.333:
+»@map Navigare|Fără căutare de străzi: cât timp rulează navigarea de avarie, aplicația salvează un punct la 10 minute, dacă te-ai mișcat peste 100 m. „Urma mea” le arată și te ghidează înapoi spre cel atins, cu avertizare dacă o iei în sens greșit. La ieșirea din aplicație ecranul nu se schimbă și datele nu se pierd. Salvezi zona (25 km, 40 km la munte) și harta arată relieful, și fără internet.
+=- Design|Estompare reală la marginea casetelor care se derulează, fereastra Liste de localități e opacă, busola deschide mereu poziția ta reală.
+»? Vezi toate detaliile|Detalii · v.2.334
+»» Pe scurt, ce aduce versiunea 2.280 – 2.334:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate. Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
@@ -18,6 +18,7 @@ Versiunea curentă: v.2.334 · 25.12.2026
 »»@quake Cutremure|Lista salvată se vede imediat; la o eroare de server rămâne ultima listă bună.
 »»@info Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.
 @map NAVIGARE
+- Fără căutare de străzi: cât timp rulează navigarea de avarie, aplicația salvează un punct la 10 minute, dacă te-ai mișcat peste 100 m. „Urma mea” le arată și te ghidează înapoi spre cel atins, cu avertizare dacă o iei în sens greșit. La ieșirea din aplicație ecranul nu se schimbă și datele nu se pierd. Salvezi zona (25 km, 40 km la munte) și harta arată relieful, și fără internet.
 - Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
 - Sunete și vibrații îți spun când să virezi și când ești în afara drumului; permite locația tot timpul.
 - Sună la numărul de urgență al țării în care ești sau trimite poziția.

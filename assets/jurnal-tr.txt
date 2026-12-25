@@ -1,9 +1,9 @@
-Geçerli sürüm: v.2.334 · 25.12.2026
+Geçerli sürüm: v.2.340 · 25.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@city Yer listeleri|Düzeltmeler: ülkeler başkentin değil kendi adlarıyla görünür; Romanya yalnızca bir kez; pencere döndürmeden sonra ekran genişliğine uyar; „Ülkeleri seç“ düğmesi metni kadardır; pusula artık bulunduğun yer için mesafe göstermez.
-=- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.333
-»» Kısaca, 2.280 – 2.333 sürümlerinin getirdikleri:
+»@map Navigasyon|Artık sokak araması yok: acil durum navigasyonu çalışırken uygulama, 100 m'den fazla hareket ettiysen her 10 dakikada bir nokta kaydeder. „İzim“ onları gösterir ve dokunduğun noktaya geri götürür; yanlış yöne gidersen uyarır. Uygulamadan çıkmak ekranı değiştirmez ve veri kaybettirmez. Bölgeyi kaydet (25 km, dağlarda 40 km) ve harita, internet olmadan da kabartıyı gösterir.
+=- Tasarım|Kayan kutuların kenarlarında gerçek solma, Yerleşim listeleri penceresi opak, pusula her zaman gerçek konumunu açar.
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.334
+»» Kısaca, 2.280 – 2.334 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün. İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
@@ -18,6 +18,7 @@ Geçerli sürüm: v.2.334 · 25.12.2026
 »»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
 »»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
 @map NAVİGASYON
+- Artık sokak araması yok: acil durum navigasyonu çalışırken uygulama, 100 m'den fazla hareket ettiysen her 10 dakikada bir nokta kaydeder. „İzim“ onları gösterir ve dokunduğun noktaya geri götürür; yanlış yöne gidersen uyarır. Uygulamadan çıkmak ekranı değiştirmez ve veri kaybettirmez. Bölgeyi kaydet (25 km, dağlarda 40 km) ve harita, internet olmadan da kabartıyı gösterir.
 - Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
 - Sesler ve titreşim ne zaman döneceğini ve yoldan çıktığını söyler; konuma her zaman izin ver.
 - Bulunduğun ülkenin acil durum numarasını ara veya konumunu gönder.

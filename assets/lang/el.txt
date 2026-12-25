@@ -2475,3 +2475,66 @@ United States	Ηνωμένες Πολιτείες
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Λίστες τοποθεσιών: Overture Maps Foundation, συνεισφέροντες του OpenStreetMap (ODbL)· οι θέσεις ελέγχθηκαν με το GeoNames (CC BY 4.0) και το Wikidata (CC0).
 In the app	Στην εφαρμογή
 On arrival	Κατά την άφιξη
+%s h ago	πριν από %s ώρ.
+%s min ago	πριν από %s λεπτά
+%s points · %s	%s σημεία · %s
+Added	Προστέθηκε
+All the points saved on this trail are lost.	Όλα τα σημεία που έχουν αποθηκευτεί σε αυτό το ίχνος θα χαθούν.
+Back to 	Επιστροφή σε 
+Back to the navigation	Επιστροφή στην πλοήγηση
+Delete the trail	Διαγραφή ίχνους
+Delete the trail?	Να διαγραφεί το ίχνος;
+For addresses and streets use Google Maps. This is only an emergency help.	Για διευθύνσεις και δρόμους χρησιμοποίησε το Google Maps. Εδώ υπάρχει μόνο βοήθεια έκτακτης ανάγκης.
+It seems you left the trail · reading the GPS again (%s of %s)	Φαίνεται ότι βγήκες από το ίχνος · διαβάζω ξανά το GPS (%s από %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Τελευταίο σημείο %s. Όσο η πλοήγηση ήταν σταματημένη, δεν αποθηκεύτηκαν σημεία (διακεκομμένη γραμμή).
+My trail	Το ίχνος μου
+My trail · %s points	Το ίχνος μου · %s σημεία
+My trail · none yet	Το ίχνος μου · κανένα ακόμη
+Navigation to the nearest town	Πλοήγηση προς την κοντινότερη πόλη
+New point every 10 min if you moved over 100 m	Νέο σημείο κάθε 10 λεπτά, αν κινήθηκες πάνω από 100 μ.
+No point saved.	Δεν αποθηκεύτηκε σημείο.
+No trail yet: it starts when you press the navigation.	Δεν υπάρχει ίχνος ακόμη: ξεκινά όταν πατήσεις την πλοήγηση.
+On the right way	Στον σωστό δρόμο
+On the way:	Στη διαδρομή:
+Position checked (%s readings) · you are %s from %s. Turn around.	Η θέση ελέγχθηκε (%s μετρήσεις) · είσαι %s από %s. Γύρνα πίσω.
+Start a new one	Νέο ίχνος
+Start the navigation	Έναρξη πλοήγησης
+Stop going back	Τέλος επιστροφής
+Touch a point to go back to it	Άγγιξε ένα σημείο για να γυρίσεις σε αυτό
+Trail: %s points	Ίχνος: %s σημεία
+Trail: %s points · last %s	Ίχνος: %s σημεία · τελευταίο %s
+Trail: the first point is being saved	Ίχνος: αποθηκεύεται το πρώτο σημείο
+You are back at 	Επέστρεψες στο 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Μπορείς να σβήσεις την οθόνη: η πλοήγηση συνεχίζει και το GPS κοιμάται ανάμεσα στους ελέγχους.
+You reached %s · %s to %s	Έφτασες στο %s · %s μέχρι το %s
+You went off the trail: turn around	Βγήκες από το ίχνος: γύρνα πίσω
+"Start a new one" keeps the old trail. Only you can delete it.	Το «Νέο ίχνος» κρατά το παλιό. Μόνο εσύ μπορείς να το διαγράψεις.
+altitude 	υψόμετρο 
+from %s · last point %s	από %s · τελευταίο σημείο %s
+gap (navigation off)	κενό (πλοήγηση σβηστή)
+just now	μόλις τώρα
+on roads	σε δρόμους
+point 	σημείο 
+saved point	αποθηκευμένο σημείο
+straight line	ευθεία γραμμή
+The trail is kept on the phone	Το ίχνος μένει στο τηλέφωνο
+The trail is kept on the phone.	Το ίχνος μένει στο τηλέφωνο.
+Checking your position…	Έλεγχος της θέσης σου…
+BACK TO 	ΕΠΙΣΤΡΟΦΉ ΣΕ 
+CHECKING YOUR POSITION	ΈΛΕΓΧΟΣ ΤΗΣ ΘΈΣΗΣ ΣΟΥ
+MY TRAIL	ΤΟ ΊΧΝΟΣ ΜΟΥ
+NAVIGATION STOPPED	Η ΠΛΟΉΓΗΣΗ ΣΤΑΜΆΤΗΣΕ
+TARGET · YOUR TRAIL	ΣΤΌΧΟΣ · ΤΟ ΊΧΝΟΣ ΣΟΥ
+YOU ARE BACK AT 	ΕΠΈΣΤΡΕΨΕΣ ΣΤΟ 
+YOU ARE ON THE RIGHT WAY	ΕΊΣΑΙ ΣΤΟΝ ΣΩΣΤΌ ΔΡΌΜΟ
+YOU WENT OFF THE TRAIL	ΒΓΉΚΕΣ ΑΠΌ ΤΟ ΊΧΝΟΣ
+YOUR TRAIL	ΤΟ ΊΧΝΟΣ ΣΟΥ
+YOUR TRAIL · SAVED ON THE PHONE	ΤΟ ΊΧΝΟΣ ΣΟΥ · ΑΠΟΘΗΚΕΥΜΈΝΟ ΣΤΟ ΤΗΛΈΦΩΝΟ
+Emergency navigation and the trail	Πλοήγηση έκτακτης ανάγκης και το ίχνος
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Το στρογγυλό κουμπί με πυξίδα δίπλα στις Πόλεις ανοίγει τον χάρτη στην πραγματική σου θέση, με SOS. Η «Πλοήγηση προς την κοντινότερη πόλη» ξεκινά την πλοήγηση έκτακτης ανάγκης: συντεταγμένες, οι 3 κοντινότερες πόλεις και κλήση στον αριθμό έκτακτης ανάγκης. Όσο τρέχει, η εφαρμογή αποθηκεύει ένα σημείο κάθε 10 λεπτά, αν κινήθηκες πάνω από 100 μ. (το ίχνος). Το «Ίχνος μου» δείχνει τα σημεία· άγγιξε ένα για να οδηγηθείς πίσω σε αυτό, με προειδοποίηση αν πας λάθος. Το ίχνος μένει στο τηλέφωνο μέχρι να το διαγράψεις. Για διευθύνσεις και δρόμους χρησιμοποίησε το Google Maps.
+No internet now: the zone is saved when there is internet.	Δεν υπάρχει internet τώρα: η ζώνη αποθηκεύεται όταν υπάρξει internet.
+Save the zone (offline)	Αποθήκευση ζώνης (χωρίς internet)
+Save the zone · about %s	Αποθήκευση ζώνης · περίπου %s
+Saving the zone… %s of %s · %s	Αποθήκευση ζώνης… %s από %s · %s
+The zone could not be saved · try again	Η ζώνη δεν αποθηκεύτηκε · δοκίμασε ξανά
+Zone saved · %s km · %s	Η ζώνη αποθηκεύτηκε · %s χλμ. · %s

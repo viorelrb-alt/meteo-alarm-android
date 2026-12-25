@@ -1,9 +1,9 @@
-Current version: v.2.334 · 25.12.2026
+Current version: v.2.340 · 25.12.2026
 » In short, what this version brings:
-»@city Town lists|Fixes: countries show their own names, not the capital’s; Romania once; the window follows the screen width after turning the phone; the “Choose countries” button fits its text; the compass no longer shows a distance for the place you are in.
-=- Design|minor improvements.
-»? See all details|Details · v.2.333
-»» In short, what versions 2.280 – 2.333 bring:
+»@map Navigation|No more street search: while the emergency navigation runs, the app saves a point every 10 minutes if you moved over 100 m. “My trail” shows them and guides you back to the one you touch, with a warning if you go the wrong way. Leaving the app changes nothing on the screen and loses no data. Save the zone (25 km, 40 km in the mountains) and the map shows the relief, also without internet.
+=- Design|True fade at the edges of scrolling boxes, the town lists window is opaque, the compass always opens at your real position.
+»? See all details|Details · v.2.334
+»» In short, what versions 2.280 – 2.334 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@city Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them. The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions. Typing a town of another country switches the country by itself; the country button shows a hint; the download box says what is downloading and has Retry.
 »»@map Maps|Layers, legend and ▶ the same on all maps. Add a town abroad and the app downloads its streets, the region and the country's localities. Without internet you see where you are and the direction to the nearest locality. A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.
@@ -18,6 +18,7 @@ Current version: v.2.334 · 25.12.2026
 »»@quake Earthquakes|The saved list shows at once; if the server fails, the last good list stays.
 »»@info What's new|A short summary of the version and, on request, all the details.
 @map NAVIGATION
+- No more street search: while the emergency navigation runs, the app saves a point every 10 minutes if you moved over 100 m. “My trail” shows them and guides you back to the one you touch, with a warning if you go the wrong way. Leaving the app changes nothing on the screen and loses no data. Save the zone (25 km, 40 km in the mountains) and the map shows the relief, also without internet.
 - Routes on roads to the 3 nearest towns, with arrow, distance and coordinates, from the compass button; guidance with the screen off; the emergency number of your country; the roads of the area download by themselves when internet appears.
 - Beeps and vibration tell you when to turn and when you are off the way; allow the location all the time.
 - Call the emergency number of the country you are in or send your position.
