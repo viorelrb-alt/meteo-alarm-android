@@ -1,5 +1,6 @@
-Leagan reatha: v.2.346 · 25.12.2026
+Leagan reatha: v.2.347 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Eatramh roimh fhómhar|Tar éis cóireála taispeánann an cheapach cé go dtí nach cóir an fómhar a bhaint.
 »@map Mo rian|Pointe gach 10 nóiméad.
 »@map Filleadh treoraithe|Ar ais ar do rian féin.
 »@map Limistéar sábháilte|Oibríonn gan idirlíon, le hurlabhra.
@@ -27,6 +28,7 @@ Leagan reatha: v.2.346 · 25.12.2026
 - Insíonn fuaimeanna agus creathadh duit cathain a thiocfaidh tú casadh agus cathain atá tú as an mbealach; ceadaigh an suíomh i gcónaí.
 - Glaoigh ar uimhir éigeandála na tíre ina bhfuil tú nó seol do shuíomh.
 @parcel CEAPACHA
+- Eatramh roimh fhómhar ar chóireáil: scríobh na laethanta ón lipéad; insíonn an cheapach agus „Fómhar“ duit cé go dtí nach cóir an fómhar a bhaint. Coinnítear aimsir na huaire sin freisin.
 - Leathanach na bPáirceanna mar Bailte: +, léarscáil, bosca bruscair, bogadh agus ⇄ Easpórtáil / Iompórtáil.
 - Leathanach na páirce: an barr reatha in aghaidh na fophháirce, Uisciú, Tomhas, Cóireáil, Nóta agus an stair ar fad.
 - Roinnt i suas le 4 fhophháirc, daite de réir an bhairr; "Bainte?" nuair a bhíonn an barr aibí.

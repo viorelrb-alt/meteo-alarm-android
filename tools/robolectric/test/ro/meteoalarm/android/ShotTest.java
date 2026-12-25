@@ -96,6 +96,16 @@ public class ShotTest {
 			org.robolectric.shadows.ShadowLooper.idleMainLooper();
 		}
 		shot(pick, w, h, out + "-2pick.png");
+		// v2.347: two countries ticked, so the download button (over the end of the list) is drawn too
+		java.lang.reflect.Field ch = ListsPanel.class.getDeclaredField("chosen"), fp = ListsPanel.class.getDeclaredField("fillPicker");
+		ch.setAccessible(true);
+		fp.setAccessible(true);
+		@SuppressWarnings("unchecked")
+		java.util.Set<String> chosen = (java.util.Set<String>) ch.get(p);
+		chosen.add("de");
+		chosen.add("es");
+		((Runnable) fp.get(p)).run();
+		shot(ShadowDialog.getLatestDialog(), w, h, out + "-3tick.png"); // the sheet may have been built again
 		pick.dismiss();
 		ShadowLooper.idleMainLooper();
 		if (Boolean.getBoolean("large")) {

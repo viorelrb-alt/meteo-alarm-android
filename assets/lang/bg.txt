@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	С него се изпраща и карти
 By email, the author's address is already filled in.	При имейл адресът на автора вече е попълнен.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Помогнете ни да го изпробваме: инсталирайте го и от време на време ни изпращайте дневника или идеи за нови функции.
 If your phone warns you, choose “Install anyway”.	Ако телефонът ви предупреди, изберете „Инсталиране въпреки това“.
+Pre-harvest interval (days)	Карантинен срок (дни до жътва)
+From 0 to 365 days	От 0 до 365 дни
+Pre-harvest interval active: harvest after 	Карантинен срок в сила: жътва след 
+d	дн.
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Карантинен срок: дните от етикета на продукта; приложението запазва времето от този час и показва на парцела до кога да не се жъне.

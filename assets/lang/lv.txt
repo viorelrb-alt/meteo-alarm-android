@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Līdzi tiek sūtīts lietotnes attēls.
 By email, the author's address is already filled in.	E-pastā autora adrese jau ir ierakstīta.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Palīdzi mums to pārbaudīt: instalē un laiku pa laikam atsūti mums žurnālu vai idejas jaunām funkcijām.
 If your phone warns you, choose “Install anyway”.	Ja tālrunis brīdina, izvēlies “Tik un tā instalēt”.
+Pre-harvest interval (days)	Nogaidīšanas laiks (dienas līdz ražai)
+From 0 to 365 days	No 0 līdz 365 dienām
+Pre-harvest interval active: harvest after 	Nogaidīšanas laiks vēl nav beidzies: ražu novākt pēc 
+d	d.
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Nogaidīšanas laiks: dienas no līdzekļa etiķetes; lietotne saglabā tās stundas laikapstākļus un pie lauka rāda, līdz kuram laikam nenovākt.

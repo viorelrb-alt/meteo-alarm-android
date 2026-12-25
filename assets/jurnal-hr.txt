@@ -1,5 +1,6 @@
-Trenutačna verzija: v.2.346 · 25.12.2026
+Trenutačna verzija: v.2.347 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Karenca|Nakon tretiranja parcela pokazuje do kada ne žeti.
 »@map Moj trag|Točka svakih 10 minuta.
 »@map Vođeni povratak|Natrag svojim tragom.
 »@map Spremljeno područje|Radi bez interneta, s reljefom.
@@ -27,6 +28,7 @@ Trenutačna verzija: v.2.346 · 25.12.2026
 - Zvukovi i vibracije kažu ti kada skrenuti i kada si s puta; dopusti lokaciju stalno.
 - Nazovi broj za hitne slučajeve države u kojoj si ili pošalji položaj.
 @parcel PARCELE
+- Karenca kod tretiranja: upiši dane s etikete; parcela i „Žetva“ pokazuju do kada ne žeti. Sprema se i vrijeme tog sata.
 - Stranica Parcele kao Mjesta: +, karta, koš, pomicanje i ⇄ Izvoz / Uvoz.
 - Stranica parcele: trenutačna kultura po podparcelama, Navodnjavanje, Mjerenje, Tretman, Bilješka i cijela povijest.
 - Podjela na do 4 podparcele, obojene prema kulturi; „Jesi li obrao?” kad je kultura zrela.

@@ -2482,3 +2482,8 @@ A picture of the app goes with it.	Вместе отправляется кар�
 By email, the author's address is already filled in.	В письме адрес автора уже указан.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Помогите нам её проверить: установите и время от времени присылайте нам журнал или идеи новых функций.
 If your phone warns you, choose “Install anyway”.	Если телефон предупредит, выберите «Всё равно установить».
+Pre-harvest interval (days)	Срок ожидания (дней до уборки)
+From 0 to 365 days	От 0 до 365 дней
+Pre-harvest interval active: harvest after 	Идёт срок ожидания: уборка после 
+d	дн.
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Срок ожидания: дни с этикетки препарата; приложение сохраняет погоду того часа и показывает на участке, до какого дня не убирать урожай.

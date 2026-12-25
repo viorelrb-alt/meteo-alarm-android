@@ -1,5 +1,6 @@
-Versione attuale: v.2.346 · 25.12.2026
+Versione attuale: v.2.347 · 26.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Intervallo di sicurezza|Dopo un trattamento la particella mostra fino a quando non raccogliere.
 »@map La mia traccia|Un punto ogni 10 minuti.
 »@map Ritorno guidato|Indietro sulla tua traccia.
 »@map Zona salvata|Funziona senza internet, con il rilievo.
@@ -27,6 +28,7 @@ Versione attuale: v.2.346 · 25.12.2026
 - Suoni e vibrazioni ti dicono quando svoltare e quando sei fuori strada; consenti la posizione sempre.
 - Chiama il numero di emergenza del paese in cui sei o invia la tua posizione.
 @parcel PARTICELLE
+- Intervallo di sicurezza nel trattamento: scrivi i giorni dell’etichetta; la particella e «Raccolta» indicano fino a quando non raccogliere. Si salva anche il meteo di quell’ora.
 - La pagina Appezzamenti come Località: +, mappa, cestino, sposta e ⇄ Esporta / Importa.
 - La pagina della parcella: coltura attuale per sottoparcella, Irrigazione, Misurazione, Trattamento, Nota e tutta la cronologia.
 - Divisione fino a 4 sottoparcelle, colorate secondo la coltura; «Raccolto?» quando la coltura è matura.

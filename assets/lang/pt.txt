@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Segue também uma imagem da app.
 By email, the author's address is already filled in.	No e-mail, o endereço do autor já vem preenchido.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Ajuda-nos a testar: instala a app e envia-nos de vez em quando o registo ou ideias de novas funções.
 If your phone warns you, choose “Install anyway”.	Se o telemóvel te avisar, escolhe «Instalar mesmo assim».
+Pre-harvest interval (days)	Intervalo de segurança (dias até à colheita)
+From 0 to 365 days	De 0 a 365 dias
+Pre-harvest interval active: harvest after 	Intervalo de segurança ativo: colher depois de 
+d	d
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Intervalo de segurança: os dias do rótulo do produto; a app guarda o tempo dessa hora e mostra na parcela até quando não colher.

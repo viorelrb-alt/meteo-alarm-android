@@ -714,6 +714,7 @@ final class ListsPanel {
 	private Dialog picker, mainD;
 	private LinearLayout mainBody, mainCol;
 	private Runnable fillPicker;
+	private LinearLayout pickList;
 	private final Set<String> chosen = new HashSet<String>();
 	private String query = "";
 
@@ -750,7 +751,9 @@ final class ListsPanel {
 			extra.add(q);
 			extra.add(dl);
 		}
-		frame(Tr.t("Add a country", "Adaugă o țară"), Tr.t("The list is downloaded now, so you have it without internet", "Lista se descarcă acum, ca s-o ai și fără internet"), extra);
+		// v2.347: "Best on Wi-Fi" sits under the title, so the list reaches the bottom edge of the window
+		frame(Tr.t("Add a country", "Adaugă o țară"), Tr.t("The list is downloaded now, so you have it without internet", "Lista se descarcă acum, ca s-o ai și fără internet") + ". " + Tr.t("Best on Wi-Fi.", "Recomandat pe Wi-Fi."), extra);
+		col.setPadding(px(18), px(12), px(18), 0);
 		opaque = false;
 		picker = d;
 		d.setOnDismissListener(new android.content.DialogInterface.OnDismissListener() {
@@ -783,15 +786,14 @@ final class ListsPanel {
 		svBox.addView(fTop, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(18), Gravity.TOP));
 		svBox.addView(fBot, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(18), Gravity.BOTTOM));
 		host.addView(svBox, svl);
-		TextView note = text(13, false, dim());
-		note.setText(Tr.t("Best on Wi-Fi.", "Recomandat pe Wi-Fi."));
-		note.setGravity(Gravity.CENTER);
-		note.setPadding(0, px(6), 0, 0);
+		// the button floats over the end of the list, once a country is ticked; the list can scroll above it
+		pickList = cardHost;
+		cardHost.setPadding(0, 0, 0, px(14));
 		if (!wide) {
-			host.addView(dl, centered());
-			host.addView(note);
+			FrameLayout.LayoutParams over = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			over.bottomMargin = px(14);
+			svBox.addView(dl, over);
 		}
-		if (wide) host.addView(note);
 		body.addView(host, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		final Runnable fill = new Runnable() {
 			public void run() {
@@ -907,6 +909,11 @@ final class ListsPanel {
 		for (Places.Option o : opts) if (chosen.contains(o.area) && !o.have) {
 			ch.add(o.area);
 			bytes += o.bytes;
+		}
+		// portrait: the button is there only with a tick (it lies over the list); wide: it stays in the title row
+		if (!wide) {
+			dl.setVisibility(ch.isEmpty() ? View.GONE : View.VISIBLE);
+			pickList.setPadding(0, 0, 0, px(ch.isEmpty() ? 14 : 90));
 		}
 		if (ch.isEmpty()) {
 			dl.setText(Tr.t("Choose the countries", "Alege țările"));

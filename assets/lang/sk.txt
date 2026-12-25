@@ -2548,3 +2548,8 @@ A picture of the app goes with it.	Priloží sa aj obrázok aplikácie.
 By email, the author's address is already filled in.	Pri e-maile je adresa autora už vyplnená.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Pomôžte nám aplikáciu otestovať: nainštalujte ju a občas nám pošlite denník alebo nápady na nové funkcie.
 If your phone warns you, choose “Install anyway”.	Ak vás telefón varuje, zvoľte „Napriek tomu inštalovať“.
+Pre-harvest interval (days)	Ochranná lehota (dni do zberu)
+From 0 to 365 days	Od 0 do 365 dní
+Pre-harvest interval active: harvest after 	Plynie ochranná lehota: zber po 
+d	d
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Ochranná lehota: dni z etikety prípravku; aplikácia uloží počasie z tej hodiny a pri pozemku ukáže, dokedy nezberať.

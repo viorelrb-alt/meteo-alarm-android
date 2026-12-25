@@ -1,5 +1,6 @@
-Nuværende version: v.2.346 · 25.12.2026
+Nuværende version: v.2.347 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Behandlingsfrist|Efter en behandling viser marken, hvornår du tidligst må høste.
 »@map Mit spor|Et punkt hvert 10. minut.
 »@map Guidet tilbagevenden|Tilbage ad dit eget spor.
 »@map Gemt område|Virker uden internet, med terræn.
@@ -27,6 +28,7 @@ Nuværende version: v.2.346 · 25.12.2026
 - Lyde og vibrationer fortæller, hvornår du skal dreje, og når du er væk fra vejen; tillad placering altid.
 - Ring til nødnummeret i det land, du er i, eller send din position.
 @parcel MARKER
+- Behandlingsfrist ved behandling: skriv dagene fra etiketten; marken og „Høst“ viser, hvornår du tidligst må høste. Vejret i den time gemmes også.
 - Siden Marker som Byer: +, kort, papirkurv, flyt og ⇄ Eksport / Import.
 - Markens side: nuværende afgrøde pr. delmark, Vanding, Måling, Behandling, Note og hele historikken.
 - Opdeling i op til 4 delmarker, farvet efter afgrøde; "Høstet?" når afgrøden er moden.

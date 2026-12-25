@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.346 · 25.12.2026
+Geçerli sürüm: v.2.347 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Bekleme süresi|İlaçlamadan sonra parsel, ne zamana kadar hasat edilmeyeceğini gösterir.
 »@map İzim|Her 10 dakikada bir nokta.
 »@map Yönlendirmeli dönüş|Kendi izinden geri.
 »@map Kayıtlı bölge|İnternetsiz çalışır, rölyefle birlikte.
@@ -27,6 +28,7 @@ Geçerli sürüm: v.2.346 · 25.12.2026
 - Sesler ve titreşim ne zaman döneceğini ve yoldan çıktığını söyler; konuma her zaman izin ver.
 - Bulunduğun ülkenin acil durum numarasını ara veya konumunu gönder.
 @parcel PARSELLER
+- İlaçlamada bekleme süresi: etiketteki günü yaz; parsel ve „Hasat” ne zamana kadar hasat edilmeyeceğini gösterir. O saatin havası da kaydedilir.
 - Yerler gibi Parseller sayfası: +, harita, çöp kutusu, taşıma ve ⇄ Dışa / İçe aktar.
 - Parsel sayfası: alt parsel başına mevcut ürün, Sulama, Ölçüm, İlaçlama, Not ve tüm geçmiş.
 - En fazla 4 alt parsele bölme, ürüne göre renkli; ürün olgunlaşınca "Hasat ettin mi?".

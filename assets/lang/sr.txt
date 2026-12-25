@@ -2482,3 +2482,8 @@ A picture of the app goes with it.	Уз то се шаље и слика апл�
 By email, the author's address is already filled in.	У имејлу је адреса аутора већ уписана.
 Help us test it: install it and, now and then, send us the log or ideas for new features.	Помозите нам да је испробамо: инсталирајте је и повремено нам пошаљите записник или идеје за нове функције.
 If your phone warns you, choose “Install anyway”.	Ако вас телефон упозори, изаберите „Ипак инсталирај“.
+Pre-harvest interval (days)	Каренца (дана до жетве)
+From 0 to 365 days	Од 0 до 365 дана
+Pre-harvest interval active: harvest after 	Каренца траје: жетва после 
+d	д
+Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Каренца: дани са етикете средства; апликација чува време тог сата и на парцели показује до када не жњети.

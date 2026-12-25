@@ -450,7 +450,9 @@ final class UiKit {
 			scrim.setBackgroundColor(Glass.scrim(dark));
 			scrim.setClickable(true);
 			body = col();
-			body.setBackground(Glass.paneBg(dark, px(26), dp));
+			android.graphics.drawable.GradientDrawable pane = Glass.paneBg(dark, px(26), dp);
+			pane.setColor(page); // v2.347 (Viorel's rule): opaque, the parcel's page no longer shows through the form
+			body.setBackground(pane);
 			body.setPadding(px(18), px(10), px(18), px(18));
 			body.setClickable(true);
 			View grip = new View(a);

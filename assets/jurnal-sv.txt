@@ -1,5 +1,6 @@
-Nuvarande version: v.2.346 · 25.12.2026
+Nuvarande version: v.2.347 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Karenstid|Efter en behandling visar skiftet hur länge du inte får skörda.
 »@map Mitt spår|En punkt var 10:e minut.
 »@map Guidad återfärd|Tillbaka längs ditt eget spår.
 »@map Sparat område|Fungerar utan internet, med terräng.
@@ -27,6 +28,7 @@ Nuvarande version: v.2.346 · 25.12.2026
 - Ljud och vibrationer säger när du ska svänga och när du är utanför vägen; tillåt plats alltid.
 - Ring nödnumret i landet där du är eller skicka din position.
 @parcel SKIFTEN
+- Karenstid vid behandling: skriv dagarna från etiketten; skiftet och „Skörd” visar hur länge du inte får skörda. Vädret den timmen sparas också.
 - Sidan Skiften som Orter: +, karta, papperskorg, flytta och ⇄ Export / Import.
 - Skiftets sida: nuvarande gröda per delskifte, Bevattning, Mätning, Behandling, Anteckning och hela historiken.
 - Delning i upp till 4 delskiften, färgade efter gröda; ”Skördat?” när grödan är mogen.

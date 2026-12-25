@@ -1,5 +1,6 @@
-Obecna wersja: v.2.346 · 25.12.2026
+Obecna wersja: v.2.347 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Karencja|Po zabiegu działka pokazuje, do kiedy nie zbierać.
 »@map Mój ślad|Punkt co 10 minut.
 »@map Prowadzony powrót|Z powrotem własnym śladem.
 »@map Zapisany obszar|Działa bez internetu, z rzeźbą terenu.
@@ -27,6 +28,7 @@ Obecna wersja: v.2.346 · 25.12.2026
 - Dźwięki i wibracje mówią, kiedy skręcić i kiedy zboczysz z drogi; zezwól na lokalizację zawsze.
 - Zadzwoń pod numer alarmowy kraju, w którym jesteś, lub wyślij swoją pozycję.
 @parcel DZIAŁKI
+- Karencja przy zabiegu: wpisz dni z etykiety; działka i „Zbiór” pokazują, do kiedy nie zbierać. Zapisuje się też pogodę z tej godziny.
 - Strona Działki jak Miejscowości: +, mapa, kosz, przesuwanie i ⇄ Eksport / Import.
 - Strona działki: obecna uprawa na poddziałkach, Nawadnianie, Pomiar, Zabieg, Notatka i cała historia.
 - Podział na maksymalnie 4 poddziałki, kolorowane według uprawy; „Zebrane?”, gdy uprawa dojrzała.

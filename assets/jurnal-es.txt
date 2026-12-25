@@ -1,5 +1,6 @@
-Versión actual: v.2.346 · 25.12.2026
+Versión actual: v.2.347 · 26.12.2026
 » En resumen, lo que trae esta versión:
+»@parcel Plazo de seguridad|Tras un tratamiento la parcela muestra hasta cuándo no cosechar.
 »@map Mi rastro|Un punto cada 10 minutos.
 »@map Regreso guiado|De vuelta por tu propio rastro.
 »@map Zona guardada|Funciona sin internet, con relieve.
@@ -27,6 +28,7 @@ Versión actual: v.2.346 · 25.12.2026
 - Sonidos y vibraciones te dicen cuándo girar y cuándo te sales del camino; permite la ubicación siempre.
 - Llama al número de emergencias del país en que estás o envía tu posición.
 @parcel PARCELAS
+- Plazo de seguridad en el tratamiento: escribe los días de la etiqueta; la parcela y «Cosecha» avisan hasta cuándo no cosechar. Se guarda también el tiempo de esa hora.
 - La página Parcelas como Localidades: +, mapa, papelera, mover y ⇄ Exportar / Importar.
 - La página de la parcela: cultivo actual por subparcela, Riego, Medición, Tratamiento, Nota y todo el historial.
 - División en hasta 4 subparcelas, coloreadas según el cultivo; «¿Cosechado?» cuando el cultivo está maduro.

@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.346 · 25.12.2026
+Nykyinen versio: v.2.347 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Varoaika|Käsittelyn jälkeen lohko näyttää, mihin asti ei saa korjata.
 »@map Jälkeni|Piste 10 minuutin välein.
 »@map Opastettu paluu|Takaisin omaa jälkeäsi.
 »@map Tallennettu alue|Toimii ilman internetiä, korkeuksineen.
@@ -27,6 +28,7 @@ Nykyinen versio: v.2.346 · 25.12.2026
 - Äänet ja värinä kertovat, milloin käännyt ja milloin olet pois reitiltä; salli sijainti aina.
 - Soita maan hätänumeroon tai lähetä sijaintisi.
 @parcel PELTOLOHKOT
+- Varoaika käsittelyssä: kirjoita päivät etiketistä; lohko ja „Sadonkorjuu“ näyttävät, mihin asti ei saa korjata. Myös sen tunnin sää tallentuu.
 - Lohkot-sivu kuten Paikkakunnat: +, kartta, roskakori, siirto ja ⇄ Vienti / Tuonti.
 - Lohkon sivu: nykyinen kasvi osalohkoittain, Kastelu, Mittaus, Käsittely, Muistiinpano ja koko historia.
 - Jako enintään 4 osalohkoon, väritetty kasvin mukaan; ”Korjattu?” kun kasvi on kypsä.
