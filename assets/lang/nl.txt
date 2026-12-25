@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Plaats verwijderen
 Delete the place?	Plaats verwijderen?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Een bewaarde plaats verwijder je met de prullenbak, na een vraag. De plaatslijsten werken zichzelf bij vanaf GitHub.
+Town lists	Plaatslijsten
+Check, add and delete the lists of countries	Lijsten van landen controleren, toevoegen en verwijderen
+Checked and saved on the phone	Gecontroleerd en op de telefoon bewaard
+Delete the list: 	Lijst verwijderen: 
+Check now	Nu controleren
+Checking the lists…	Lijsten controleren…
+checked	gecontroleerd
+The lists on the phone work now too. The check runs by itself when the internet is back.	De lijsten op de telefoon werken nu ook. De controle gebeurt vanzelf als internet terug is.
+A download is going on	Er loopt een download
+Try again in a moment.	Probeer het zo meteen opnieuw.
+The check did not work	De controle is mislukt
+Checked now, 	Zojuist gecontroleerd, 
+could not be taken	kon niet worden opgehaald
+new list	nieuwe lijst
+All the lists are up to date.	Alle lijsten zijn actueel.
+Check again	Opnieuw controleren
+The lists are up to date	De lijsten zijn actueel
+Last check: 	Laatste controle: 
+source: the project's GitHub	bron: de GitHub van het project
+The lists on the phone	De lijsten op de telefoon
+Download failed: 	Download mislukt: 
+Checking…	Controleren…
+Add a country	Land toevoegen
+On the phone	Op de telefoon
+country	land
+countries	landen
+downloading · 	downloaden · 
+places	plaatsen
+list from 	lijst van 
+In the app · not deleted	In de app · blijft staan
+Added by you	Door jou toegevoegd
+Downloaded on arrival · 60 days	Bij aankomst gedownload · 60 dagen
+Delete the list of 	Lijst verwijderen van 
+The towns you saved stay. The list does not come back by itself.	De plaatsen die je bewaarde blijven. De lijst komt niet vanzelf terug.
+Download automatically when I arrive in another country	Automatisch downloaden als ik in een ander land aankom
+Only with internet. A list is deleted after 60 days without use.	Alleen met internet. Een lijst wordt na 60 dagen zonder gebruik verwijderd.
+Search the country	Zoek het land
+The list is downloaded now, so you have it without internet	De lijst wordt nu gedownload, zodat je hem ook zonder internet hebt
+Best on Wi-Fi.	Het best via wifi.
+The list of countries comes with internet.	De landenlijst komt met internet.
+No country with this name.	Geen land met deze naam.
+on the phone	op de telefoon
+Choose the countries	Kies de landen
+United States	Verenigde Staten
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Plaatsen › Plaatslijsten: de landen waarvan de lijsten op de telefoon staan. Nu controleren leest GitHub meteen en zegt wat er veranderd is. Land toevoegen downloadt een lijst vóór een reis; de prullenbak verwijdert hem (je bewaarde plaatsen blijven). Een lijst die vanzelf bij aankomst kwam, wordt na 60 dagen zonder gebruik verwijderd; de schakelaar zet die download uit.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Plaatslijsten: Overture Maps Foundation, OpenStreetMap-bijdragers (ODbL); posities gecontroleerd met GeoNames (CC BY 4.0) en Wikidata (CC0).

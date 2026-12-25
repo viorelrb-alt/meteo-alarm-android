@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Poista paikka
 Delete the place?	Poistetaanko paikka?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Tallennettu paikka poistetaan roskakorilla kysymyksen jälkeen. Paikkaluettelot päivittyvät itse GitHubista.
+Town lists	Paikkaluettelot
+Check, add and delete the lists of countries	Tarkista, lisää ja poista maiden luettelot
+Checked and saved on the phone	Tarkistettu ja tallennettu puhelimeen
+Delete the list: 	Poista luettelo: 
+Check now	Tarkista nyt
+Checking the lists…	Tarkistetaan luetteloita…
+checked	tarkistettu
+The lists on the phone work now too. The check runs by itself when the internet is back.	Puhelimen luettelot toimivat nytkin. Tarkistus tehdään itsestään, kun internet palaa.
+A download is going on	Lataus on käynnissä
+Try again in a moment.	Yritä hetken päästä uudelleen.
+The check did not work	Tarkistus ei onnistunut
+Checked now, 	Juuri tarkistettu, 
+could not be taken	ei saatu haettua
+new list	uusi luettelo
+All the lists are up to date.	Kaikki luettelot ovat ajan tasalla.
+Check again	Tarkista uudelleen
+The lists are up to date	Luettelot ovat ajan tasalla
+Last check: 	Viimeisin tarkistus: 
+source: the project's GitHub	lähde: projektin GitHub
+The lists on the phone	Puhelimen luettelot
+Download failed: 	Lataus epäonnistui: 
+Checking…	Tarkistetaan…
+Add a country	Lisää maa
+On the phone	Puhelimessa
+country	maa
+countries	maata
+downloading · 	ladataan · 
+places	paikkaa
+list from 	luettelo 
+In the app · not deleted	Sovelluksessa · ei poisteta
+Added by you	Lisäsit itse
+Downloaded on arrival · 60 days	Ladattu saapuessa · 60 päivää
+Delete the list of 	Poista luettelo: 
+The towns you saved stay. The list does not come back by itself.	Tallentamasi paikat säilyvät. Luettelo ei palaa itsestään.
+Download automatically when I arrive in another country	Lataa automaattisesti, kun saavun toiseen maahan
+Only with internet. A list is deleted after 60 days without use.	Vain internetillä. Luettelo poistetaan 60 päivän käyttämättömyyden jälkeen.
+Search the country	Hae maata
+The list is downloaded now, so you have it without internet	Luettelo ladataan nyt, jotta se on myös ilman internetiä
+Best on Wi-Fi.	Parasta Wi-Fillä.
+The list of countries comes with internet.	Maaluettelo tulee internetillä.
+No country with this name.	Ei maata tällä nimellä.
+on the phone	puhelimessa
+Choose the countries	Valitse maat
+United States	Yhdysvallat
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Paikat › Paikkaluettelot: maat, joiden luettelot ovat puhelimessa. Tarkista nyt lukee GitHubin heti ja kertoo, mikä muuttui. Lisää maa lataa luettelon ennen matkaa; roskakori poistaa sen (tallentamasi paikat säilyvät). Itsestään saapuessa tullut luettelo poistetaan 60 päivän käyttämättömyyden jälkeen; kytkin poistaa tämän latauksen käytöstä.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Paikkaluettelot: Overture Maps Foundation, OpenStreetMapin tekijät (ODbL); sijainnit tarkistettu GeoNamesilla (CC BY 4.0) ja Wikidatalla (CC0).

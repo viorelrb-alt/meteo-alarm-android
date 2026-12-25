@@ -1,10 +1,9 @@
-Version actuelle : v.2.332 · 25.12.2026
+Version actuelle : v.2.333 · 25.12.2026
 » En bref, ce qu’apporte cette version :
-»@map Navigation|Le bouton rond boussole à côté de Lieux ouvre la carte : les rues du téléphone, votre position, une recherche, un itinéraire à pied avec guidage, des lieux enregistrés. Deux doigts zooment. Le bouton rouge SOS ouvre la navigation d'urgence : coordonnées, les 3 lieux les plus proches, l'appel au numéro d'urgence et Envoyer la position. Les bâtiments s'affichent aussi, là où nous les avons. Depuis l'écran d'une localité, le bouton de carte ouvre sa carte, même si tu n'y es pas. Un lieu enregistré se supprime avec la corbeille, après une question. Les listes de localités se mettent à jour seules depuis GitHub.
-»@city Localités|Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer. La liste reste en place quand tu coches une localité ou une parcelle. Les numéros d'urgence hors UE sont vérifiés sur des sources officielles.
+»@city Listes de localités|Réglages › Localités › Listes de localités : les pays sur le téléphone avec la date de chaque liste ; Vérifier maintenant regarde GitHub tout de suite ; Ajouter un pays télécharge une liste avant un voyage ; la corbeille la supprime. Le téléchargement à l'arrivée peut être coupé.
 =- Design|petites améliorations.
-»? Voir tous les détails|Détails · v.2.331
-»» En bref, ce qu’apportent les versions 2.280 – 2.331 :
+»? Voir tous les détails|Détails · v.2.332
+»» En bref, ce qu’apportent les versions 2.280 – 2.332 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@city Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent. Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes. Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche. Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.

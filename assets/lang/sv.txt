@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Ta bort platsen
 Delete the place?	Ta bort platsen?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	En sparad plats tas bort med papperskorgen, efter en fråga. Ortlistorna uppdateras av sig själva från GitHub.
+Town lists	Ortlistor
+Check, add and delete the lists of countries	Kontrollera, lägg till och ta bort ländernas listor
+Checked and saved on the phone	Kontrollerade och sparade på telefonen
+Delete the list: 	Ta bort listan: 
+Check now	Kontrollera nu
+Checking the lists…	Kontrollerar listorna…
+checked	kontrollerade
+The lists on the phone work now too. The check runs by itself when the internet is back.	Listorna på telefonen fungerar också nu. Kontrollen körs av sig själv när internet är tillbaka.
+A download is going on	En nedladdning pågår
+Try again in a moment.	Försök igen om en stund.
+The check did not work	Kontrollen fungerade inte
+Checked now, 	Nyss kontrollerad, 
+could not be taken	kunde inte hämtas
+new list	ny lista
+All the lists are up to date.	Alla listor är aktuella.
+Check again	Kontrollera igen
+The lists are up to date	Listorna är aktuella
+Last check: 	Senaste kontroll: 
+source: the project's GitHub	källa: projektets GitHub
+The lists on the phone	Listorna på telefonen
+Download failed: 	Nedladdningen misslyckades: 
+Checking…	Kontrollerar…
+Add a country	Lägg till ett land
+On the phone	På telefonen
+country	land
+countries	länder
+downloading · 	laddar ner · 
+places	orter
+list from 	lista från 
+In the app · not deleted	I appen · tas inte bort
+Added by you	Tillagd av dig
+Downloaded on arrival · 60 days	Nedladdad vid ankomst · 60 dagar
+Delete the list of 	Ta bort listan för 
+The towns you saved stay. The list does not come back by itself.	Orterna du sparat finns kvar. Listan kommer inte tillbaka av sig själv.
+Download automatically when I arrive in another country	Ladda ner automatiskt när jag kommer till ett annat land
+Only with internet. A list is deleted after 60 days without use.	Bara med internet. En lista tas bort efter 60 dagar utan användning.
+Search the country	Sök land
+The list is downloaded now, so you have it without internet	Listan laddas ner nu, så du har den även utan internet
+Best on Wi-Fi.	Bäst på Wi-Fi.
+The list of countries comes with internet.	Landslistan kommer med internet.
+No country with this name.	Inget land med det namnet.
+on the phone	på telefonen
+Choose the countries	Välj länder
+United States	USA
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Orter › Ortlistor: länderna vars listor finns på telefonen. Kontrollera nu läser GitHub direkt och säger vad som ändrats. Lägg till ett land laddar ner en lista före en resa; papperskorgen tar bort den (dina sparade orter finns kvar). En lista som kom av sig själv vid ankomst tas bort efter 60 dagar utan användning; reglaget stänger av nedladdningen.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Ortlistor: Overture Maps Foundation, OpenStreetMap-bidragsgivare (ODbL); positionerna kontrollerade med GeoNames (CC BY 4.0) och Wikidata (CC0).

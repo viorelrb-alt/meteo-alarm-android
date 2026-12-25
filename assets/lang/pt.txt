@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Eliminar o local
 Delete the place?	Eliminar o local?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Um local guardado elimina-se com o caixote, após uma pergunta. As listas de localidades atualizam-se sozinhas a partir do GitHub.
+Town lists	Listas de localidades
+Check, add and delete the lists of countries	Verificar, adicionar e apagar as listas dos países
+Checked and saved on the phone	Verificadas e guardadas no telemóvel
+Delete the list: 	Apagar a lista: 
+Check now	Verificar agora
+Checking the lists…	A verificar as listas…
+checked	verificadas
+The lists on the phone work now too. The check runs by itself when the internet is back.	As listas do telemóvel funcionam também agora. A verificação faz-se sozinha quando a internet voltar.
+A download is going on	Há uma transferência em curso
+Try again in a moment.	Tenta de novo daqui a pouco.
+The check did not work	A verificação não funcionou
+Checked now, 	Verificado agora, 
+could not be taken	não foi possível obter
+new list	lista nova
+All the lists are up to date.	Todas as listas estão atualizadas.
+Check again	Verificar outra vez
+The lists are up to date	As listas estão atualizadas
+Last check: 	Última verificação: 
+source: the project's GitHub	fonte: o GitHub do projeto
+The lists on the phone	As listas do telemóvel
+Download failed: 	A transferência falhou: 
+Checking…	A verificar…
+Add a country	Adicionar um país
+On the phone	No telemóvel
+country	país
+countries	países
+downloading · 	a transferir · 
+places	localidades
+list from 	lista de 
+In the app · not deleted	Na app · não se apaga
+Added by you	Adicionada por ti
+Downloaded on arrival · 60 days	Transferida à chegada · 60 dias
+Delete the list of 	Apagar a lista de 
+The towns you saved stay. The list does not come back by itself.	As localidades que guardaste ficam. A lista não volta sozinha.
+Download automatically when I arrive in another country	Transferir automaticamente quando chegar a outro país
+Only with internet. A list is deleted after 60 days without use.	Só com internet. Uma lista é apagada após 60 dias sem uso.
+Search the country	Procurar o país
+The list is downloaded now, so you have it without internet	A lista é transferida agora, para a teres também sem internet
+Best on Wi-Fi.	Melhor com Wi-Fi.
+The list of countries comes with internet.	A lista de países vem com internet.
+No country with this name.	Nenhum país com este nome.
+on the phone	no telemóvel
+Choose the countries	Escolher os países
+United States	Estados Unidos
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Localidades › Listas de localidades: os países cujas listas estão no telemóvel. Verificar agora lê o GitHub logo e diz o que mudou. Adicionar um país transfere uma lista antes de uma viagem; o caixote apaga-a (as tuas localidades guardadas ficam). Uma lista que veio sozinha à chegada é apagada após 60 dias sem uso; o interruptor desliga essa transferência.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listas de localidades: Overture Maps Foundation, colaboradores do OpenStreetMap (ODbL); posições verificadas com GeoNames (CC BY 4.0) e Wikidata (CC0).

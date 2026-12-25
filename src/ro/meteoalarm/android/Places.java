@@ -21,6 +21,7 @@ import java.util.Map;
 import java.util.zip.GZIPInputStream;
 
 import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.Lands;
 import ro.meteoalarm.android.core.Release;
 import ro.meteoalarm.android.core.Tr;
 import ro.meteoalarm.android.core.Villages;
@@ -177,6 +178,8 @@ final class Places {
 		if (a == null) return;
 		final SharedPreferences p = Fetcher.prefs(ctx);
 		p.edit().putLong("plUsed_" + a, System.currentTimeMillis()).apply();
+		// v2.333 (Viorel 25.12): the switch "Download automatically when I arrive in another country", and a list the user deleted
+		if (!p.getBoolean("plAuto", true) || p.getBoolean("plOff_" + a, false)) return;
 		synchronized (Places.class) {
 			if (has(ctx, a) || System.currentTimeMillis() - p.getLong("plTry_" + a, 0) < RETRY_DAYS * DAY || busy) return;
 			busy = true;
@@ -244,6 +247,8 @@ final class Places {
 		synchronized (ONE) {
 			if (!has(ctx, a)) download(ctx, a);
 		}
+		String d = date(remote(ctx), a);
+		if (d.length() > 0) Fetcher.prefs(ctx).edit().putString("plDate_" + a, d).apply();
 	}
 
 	/**
@@ -504,6 +509,62 @@ final class Places {
 		return c.getAssets().open("towns/" + a + ".bin");
 	}
 
+	/** v2.333: something changed (a download, a check): the window redraws itself. */
+	interface Listener {
+		void changed();
+	}
+
+	/** The result of "Check now": STATE "done", "net" (no internet), "busy" (another download) or "err"; ROWS {area, "ok" / "new" / "err", old date, new date}. */
+	static final class Report {
+		final long at;
+		final String state, err;
+		final List<String[]> rows;
+
+		Report(String state, List<String[]> rows, String err) {
+			this.at = System.currentTimeMillis();
+			this.state = state;
+			this.rows = rows;
+			this.err = err;
+		}
+	}
+
+	static volatile Report report;
+	static volatile boolean checking;
+	/** The check in progress: how many areas are done of how many, and the one being read. */
+	static volatile int stepDone, stepTotal;
+	static volatile String stepArea;
+	/** The download of the countries added by hand: the one in progress, its percentage, the ones waiting, the last error. */
+	static volatile String dlArea, addErr;
+	static volatile int dlPct;
+	static final List<String> queued = new ArrayList<String>();
+	private static volatile Listener tick;
+
+	static boolean busy() {
+		return busy;
+	}
+
+	/** "2026-12-25" of FILE's line in the index, or "" (older index without dates). */
+	private static String fileDate(Map<String, String[]> idx, String file) {
+		String[] e = idx.get(file);
+		return e != null && e.length >= 4 ? e[3].trim() : "";
+	}
+
+	/** The date of AREA's lists in the index: the newest of its files. */
+	static String date(Map<String, String[]> idx, String a) {
+		String best = "";
+		String[] names = a.equals("ro") ? new String[] { "ro.bin", "villages-ro.txt.gz" } : new String[] { a + ".bin", "towns-" + a + ".bin" };
+		for (String f : names) {
+			String d = fileDate(idx, f);
+			if (d.compareTo(best) > 0) best = d;
+		}
+		return best;
+	}
+
+	/** "25.12" from "2026-12-25"; "" when it is not a date. */
+	static String shortDate(String iso) {
+		return iso != null && iso.length() == 10 && iso.charAt(4) == '-' ? iso.substring(8) + "." + iso.substring(5, 7) : "";
+	}
+
 	/**
 	 * Once a day, with internet: the index on GitHub is read again; a list that changed there (corrected or new) is
 	 * taken and the area's list on the phone is made again. It works for any country, also one added later.
@@ -516,50 +577,7 @@ final class Places {
 		new Thread(new Runnable() {
 			public void run() {
 				try {
-					byte[] ix = get(Release.RAW + "locuri/index.txt");
-					FileOutputStream o = new FileOutputStream(new File(srcDir(app), "index.txt"));
-					try {
-						o.write(ix);
-					} finally {
-						o.close();
-					}
-					synchronized (Places.class) {
-						rix = null;
-					}
-					p.edit().putLong("lstAt", System.currentTimeMillis()).apply();
-					Map<String, String[]> idx = remote(app);
-					java.util.Set<String> now = new java.util.LinkedHashSet<String>();
-					now.add("ro");
-					File[] fs = dir(app).listFiles();
-					if (fs != null) for (File f : fs) if (f.getName().endsWith(".txt")) now.add(f.getName().replace(".txt", ""));
-					boolean roChanged = false;
-					for (String a : now) {
-						boolean changed = false;
-						String[] names = a.equals("ro") ? new String[] { "ro.bin", "villages-ro.txt.gz" } : new String[] { a + ".bin", "towns-" + a + ".bin" };
-						for (String file : names) {
-							String[] e = idx.get(file);
-							if (e == null) continue;
-							File f = new File(srcDir(app), file);
-							if (f.exists() && sha(readFile(f)).equals(e[2])) continue;
-							if (fromGit(app, file) != null && f.exists() && sha(readFile(f)).equals(e[2])) {
-								changed = true;
-								Log.i(app, "LOCALITĂȚI", "listă nouă de pe GitHub: " + file);
-							}
-						}
-						if (!changed) continue;
-						if (a.equals("ro")) roChanged = true;
-						byte[] small = fromGit(app, a + ".bin");
-						if (a.equals("ro") && small == null && !new File(dir(app), "ro.txt").exists()) continue;
-						try {
-							build(app, a, small);
-						} catch (Exception x) {
-							Log.w(app, "LOCALITĂȚI", "lista " + a + " nu s-a putut face din nou: " + x);
-						}
-					}
-					if (roChanged) synchronized (Places.class) {
-						all = null;
-						version++;
-					}
+					sync(app);
 				} catch (Exception e) {
 					Log.w(app, "LOCALITĂȚI", "verificarea listelor de pe GitHub: " + Fetcher.reason(e, false));
 				} finally {
@@ -567,6 +585,323 @@ final class Places {
 				}
 			}
 		}, "lists").start();
+	}
+
+	/**
+	 * v2.333 (Viorel 25.12): "Check now" in Settings > Town lists: the same check at once, whatever the hour, with a
+	 * report of what changed. L is told at every step (any thread).
+	 */
+	static void check(final Context ctx, final Listener l) {
+		final Context app = ctx.getApplicationContext();
+		if (checking) return;
+		if (busy) {
+			report = new Report("busy", null, null);
+			l.changed();
+			return;
+		}
+		if (!NetJob.online(app)) {
+			report = new Report("net", null, null);
+			l.changed();
+			return;
+		}
+		busy = true;
+		checking = true;
+		report = null;
+		tick = l;
+		stepDone = 0;
+		stepTotal = 0;
+		stepArea = null;
+		l.changed();
+		new Thread(new Runnable() {
+			public void run() {
+				try {
+					report = new Report("done", sync(app), null);
+				} catch (Exception e) {
+					Log.w(app, "LOCALITĂȚI", "verificarea listelor: " + Fetcher.reason(e, false));
+					report = new Report("err", null, Fetcher.reason(e, false));
+				} finally {
+					busy = false;
+					checking = false;
+					tick = null;
+					l.changed();
+				}
+			}
+		}, "lists-check").start();
+	}
+
+	private static void tick() {
+		Listener t = tick;
+		if (t != null) t.changed();
+	}
+
+	/** Reads the index again and takes the lists that changed; the rows of the report (see Report). */
+	private static List<String[]> sync(Context app) throws Exception {
+		SharedPreferences p = Fetcher.prefs(app);
+		List<String[]> rows = new ArrayList<String[]>();
+		byte[] ix = get(Release.RAW + "locuri/index.txt");
+		FileOutputStream o = new FileOutputStream(new File(srcDir(app), "index.txt"));
+		try {
+			o.write(ix);
+		} finally {
+			o.close();
+		}
+		synchronized (Places.class) {
+			rix = null;
+		}
+		p.edit().putLong("lstAt", System.currentTimeMillis()).apply();
+		Map<String, String[]> idx = remote(app);
+		java.util.Set<String> now = new java.util.LinkedHashSet<String>();
+		now.add("ro");
+		File[] fs = dir(app).listFiles();
+		if (fs != null) for (File f : fs) if (f.getName().endsWith(".txt")) now.add(f.getName().replace(".txt", ""));
+		stepTotal = now.size();
+		stepDone = 0;
+		boolean roChanged = false;
+		for (String a : now) {
+			stepArea = a;
+			tick();
+			boolean changed = false;
+			String err = null;
+			String[] names = a.equals("ro") ? new String[] { "ro.bin", "villages-ro.txt.gz" } : new String[] { a + ".bin", "towns-" + a + ".bin" };
+			for (String file : names) {
+				String[] e = idx.get(file);
+				if (e == null) continue;
+				File f = new File(srcDir(app), file);
+				if (f.exists() && sha(readFile(f)).equals(e[2])) continue;
+				if (fromGit(app, file) != null && f.exists() && sha(readFile(f)).equals(e[2])) {
+					changed = true;
+					Log.i(app, "LOCALITĂȚI", "listă nouă de pe GitHub: " + file);
+				}
+			}
+			String old = p.getString("plDate_" + a, ""), cur = date(idx, a);
+			if (changed) {
+				if (a.equals("ro")) roChanged = true;
+				byte[] small = fromGit(app, a + ".bin");
+				if (a.equals("ro") && small == null && !new File(dir(app), "ro.txt").exists()) changed = false;
+				else try {
+					build(app, a, small);
+				} catch (Exception x) {
+					err = "" + x;
+					Log.w(app, "LOCALITĂȚI", "lista " + a + " nu s-a putut face din nou: " + x);
+				}
+			}
+			if (cur.length() > 0 && err == null) p.edit().putString("plDate_" + a, cur).apply();
+			rows.add(new String[] { a, err != null ? "err" : changed ? "new" : "ok", old, cur });
+			stepDone++;
+		}
+		stepArea = null;
+		if (roChanged) synchronized (Places.class) {
+			all = null;
+			version++;
+		}
+		return rows;
+	}
+
+	// --- v2.333 (Viorel 25.12): Settings > Town lists -------------------------------------------------------------------
+
+	/** A list on the phone: KIND 0 in the app (stays), 1 added by the user (stays), 2 downloaded on arrival (60 days). */
+	static final class Entry {
+		String area, name, date;
+		int count, kind;
+		long bytes;
+	}
+
+	/** A country or state that can be added: its download size (both files) and whether the phone has it. */
+	static final class Option {
+		String area, name;
+		long bytes;
+		boolean have;
+	}
+
+	private static Lands landsC;
+
+	private static synchronized Lands lands(Context c) {
+		if (landsC == null) {
+			try {
+				landsC = new Lands(Fetcher.readAll(c.getAssets().open("lands.txt")), Fetcher.readAll(c.getAssets().open("regions.txt")));
+			} catch (Exception e) {
+				landsC = new Lands("", "");
+			}
+		}
+		return landsC;
+	}
+
+	/** The name of AREA ("it", "us-TX") for the lists: "Italia", "Statele Unite · Texas". */
+	static String name(Context c, String a) {
+		Lands.Land l = lands(c).get(a);
+		if (l == null) return a.toUpperCase();
+		String n = Tr.ro() ? l.ro : l.en;
+		return l.us() ? Tr.t("United States", "Statele Unite") + " · " + n : n;
+	}
+
+	/** The lists on the phone, Romania first, then by name. */
+	static List<Entry> entries(Context c) {
+		SharedPreferences p = Fetcher.prefs(c);
+		Map<String, String[]> idx = remote(c);
+		List<Entry> out = new ArrayList<Entry>();
+		Entry ro = new Entry();
+		ro.area = "ro";
+		ro.name = name(c, "ro");
+		ro.count = villages(c).size;
+		ro.kind = 0;
+		File g = new File(srcDir(c), "villages-ro.txt.gz");
+		ro.bytes = g.exists() ? g.length() : 0;
+		ro.date = shortDate(p.getString("plDate_ro", date(idx, "ro")));
+		out.add(ro);
+		List<Entry> rest = new ArrayList<Entry>();
+		for (Map.Entry<String, Villages> e : lists(c).entrySet()) {
+			String a = e.getKey();
+			Entry x = new Entry();
+			x.area = a;
+			x.name = name(c, a);
+			x.count = e.getValue().size;
+			File f = new File(dir(c), a + ".txt");
+			x.bytes = f.length();
+			x.kind = !f.exists() ? 0 : p.getBoolean("plKeep_" + a, false) ? 1 : 2;
+			String d = p.getString("plDate_" + a, date(idx, a));
+			if (d.length() == 0 && f.exists()) d = new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).format(new java.util.Date(f.lastModified()));
+			x.date = shortDate(d);
+			rest.add(x);
+		}
+		java.util.Collections.sort(rest, new java.util.Comparator<Entry>() {
+			public int compare(Entry a, Entry b) {
+				return a.name.compareToIgnoreCase(b.name);
+			}
+		});
+		out.addAll(rest);
+		return out;
+	}
+
+	/** The countries and states that GitHub has a list for (countries first, by name). Empty until the index came once. */
+	static List<Option> options(Context c) {
+		Map<String, String[]> idx = remote(c);
+		Map<String, Villages> have = lists(c);
+		List<Option> countries = new ArrayList<Option>(), states = new ArrayList<Option>();
+		for (String k : idx.keySet()) {
+			if (!k.matches("([a-z]{2}|us-[A-Z]{2})\\.bin")) continue;
+			Option o = new Option();
+			o.area = k.substring(0, k.length() - 4);
+			if (!o.area.equals("ro") && !inApp(c, o.area)) continue; // without the towns in the app the list would come from OpenStreetMap, which is not reliable
+			o.name = name(c, o.area);
+			o.have = o.area.equals("ro") || have.containsKey(o.area) && new File(dir(c), o.area + ".txt").exists();
+			try {
+				o.bytes = Long.parseLong(idx.get(k)[1]);
+				String[] t = idx.get("towns-" + o.area + ".bin");
+				if (t != null) o.bytes += Long.parseLong(t[1]);
+			} catch (NumberFormatException e) {
+				// no size
+			}
+			(o.area.startsWith("us-") ? states : countries).add(o);
+		}
+		java.util.Comparator<Option> by = new java.util.Comparator<Option>() {
+			public int compare(Option a, Option b) {
+				return a.name.compareToIgnoreCase(b.name);
+			}
+		};
+		java.util.Collections.sort(countries, by);
+		java.util.Collections.sort(states, by);
+		countries.addAll(states);
+		return countries;
+	}
+
+	/** Reads the index from GitHub when the phone has none yet (the picker needs it). Not on the main thread. */
+	static void loadIndex(Context ctx) {
+		Context app = ctx.getApplicationContext();
+		if (!remote(app).isEmpty() || !NetJob.online(app)) return;
+		try {
+			byte[] ix = get(Release.RAW + "locuri/index.txt");
+			FileOutputStream o = new FileOutputStream(new File(srcDir(app), "index.txt"));
+			try {
+				o.write(ix);
+			} finally {
+				o.close();
+			}
+			synchronized (Places.class) {
+				rix = null;
+			}
+		} catch (Exception e) {
+			Log.w(app, "LOCALITĂȚI", "indexul listelor: " + Fetcher.reason(e, false));
+		}
+	}
+
+	/**
+	 * Downloads the lists of AREAS (the user's choice), one after the other: they stay until the user deletes them.
+	 * Returns false when another download is going on.
+	 */
+	static boolean add(final Context ctx, final List<String> areas, final Listener l) {
+		final Context app = ctx.getApplicationContext();
+		synchronized (Places.class) {
+			if (busy) return false;
+			busy = true;
+		}
+		final SharedPreferences p = Fetcher.prefs(app);
+		synchronized (queued) {
+			queued.clear();
+			queued.addAll(areas);
+		}
+		addErr = null;
+		tick = l;
+		l.changed();
+		new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (String a : areas) {
+						dlArea = a;
+						dlPct = 0;
+						l.changed();
+						p.edit().putBoolean("plKeep_" + a, true).remove("plOff_" + a).remove("plGone_" + a).apply();
+						try {
+							browse(app, a);
+							Log.i(app, "LOCALITĂȚI", "țară adăugată de utilizator: " + a);
+						} catch (Exception e) {
+							addErr = name(app, a) + ": " + Fetcher.reason(e, false);
+							Log.w(app, "LOCALITĂȚI", "adăugarea " + a + ": " + Fetcher.reason(e, false));
+						}
+						synchronized (queued) {
+							queued.remove(a);
+						}
+						synchronized (Places.class) {
+							loaded = false;
+							version++;
+						}
+					}
+				} finally {
+					dlArea = null;
+					synchronized (queued) {
+						queued.clear();
+					}
+					busy = false;
+					tick = null;
+					l.changed();
+				}
+			}
+		}, "lists-add").start();
+		return true;
+	}
+
+	/** Deletes the list of AREA (not Romania's): the towns the user saved stay, the lists do not come back by themselves. */
+	static void remove(Context ctx, String a) {
+		if (a.equals("ro")) return;
+		SharedPreferences p = Fetcher.prefs(ctx);
+		File[] fs = dir(ctx).listFiles();
+		if (fs != null) for (File f : fs) if (f.getName().equals(a + ".txt") || f.getName().startsWith(a + "_")) f.delete();
+		new File(srcDir(ctx), a + ".bin").delete();
+		if (a.equals(BUNDLED)) p.edit().putBoolean("okDropped", true).apply();
+		p.edit().remove("plKeep_" + a).remove("plUsed_" + a).remove("plTry_" + a).remove("plFull_" + a).remove("plGone_" + a).remove("plDate_" + a)
+				.putBoolean("plOff_" + a, true).apply();
+		synchronized (Places.class) {
+			loaded = false;
+			version++;
+		}
+		Log.i(ctx, "LOCALITĂȚI", "lista " + a + " ștearsă de utilizator");
+	}
+
+	static boolean auto(Context ctx) {
+		return Fetcher.prefs(ctx).getBoolean("plAuto", true);
+	}
+
+	static void auto(Context ctx, boolean on) {
+		Fetcher.prefs(ctx).edit().putBoolean("plAuto", on).apply();
 	}
 
 	private static byte[] get(String url) throws Exception {
@@ -579,8 +914,17 @@ final class Places {
 			InputStream in = c.getInputStream();
 			ByteArrayOutputStream out = new ByteArrayOutputStream();
 			byte[] buf = new byte[16384];
-			int n;
-			while ((n = in.read(buf)) > 0 && out.size() < 40 * 1024 * 1024) out.write(buf, 0, n);
+			int n, len = c.getContentLength();
+			while ((n = in.read(buf)) > 0 && out.size() < 40 * 1024 * 1024) {
+				out.write(buf, 0, n);
+				if (len > 0 && dlArea != null) {
+					int pct = (int) (out.size() * 100L / len);
+					if (pct != dlPct) {
+						dlPct = pct;
+						tick();
+					}
+				}
+			}
 			in.close();
 			return out.toByteArray();
 		} finally {

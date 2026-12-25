@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Smazat místo
 Delete the place?	Smazat místo?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Uložené místo se smaže košem po potvrzení. Seznamy obcí se samy aktualizují z GitHubu.
+Town lists	Seznamy míst
+Check, add and delete the lists of countries	Kontrolovat, přidávat a mazat seznamy zemí
+Checked and saved on the phone	Zkontrolované a uložené v telefonu
+Delete the list: 	Smazat seznam: 
+Check now	Zkontrolovat teď
+Checking the lists…	Kontroluji seznamy…
+checked	zkontrolováno
+The lists on the phone work now too. The check runs by itself when the internet is back.	Seznamy v telefonu fungují i teď. Kontrola proběhne sama, až se vrátí internet.
+A download is going on	Probíhá stahování
+Try again in a moment.	Zkus to za chvíli.
+The check did not work	Kontrola se nepovedla
+Checked now, 	Zkontrolováno právě teď, 
+could not be taken	nepodařilo se získat
+new list	nový seznam
+All the lists are up to date.	Všechny seznamy jsou aktuální.
+Check again	Zkontrolovat znovu
+The lists are up to date	Seznamy jsou aktuální
+Last check: 	Poslední kontrola: 
+source: the project's GitHub	zdroj: GitHub projektu
+The lists on the phone	Seznamy v telefonu
+Download failed: 	Stahování se nezdařilo: 
+Checking…	Kontroluji…
+Add a country	Přidat zemi
+On the phone	V telefonu
+country	země
+countries	země
+downloading · 	stahuje se · 
+places	míst
+list from 	seznam z 
+In the app · not deleted	V aplikaci · nemaže se
+Added by you	Přidáno tebou
+Downloaded on arrival · 60 days	Staženo po příjezdu · 60 dní
+Delete the list of 	Smazat seznam: 
+The towns you saved stay. The list does not come back by itself.	Místa, která jsi uložil, zůstanou. Seznam se sám nevrátí.
+Download automatically when I arrive in another country	Stahovat automaticky, když přijedu do jiné země
+Only with internet. A list is deleted after 60 days without use.	Jen s internetem. Seznam se smaže po 60 dnech bez použití.
+Search the country	Hledat zemi
+The list is downloaded now, so you have it without internet	Seznam se stahuje teď, abys ho měl i bez internetu
+Best on Wi-Fi.	Nejlépe přes Wi-Fi.
+The list of countries comes with internet.	Seznam zemí přijde s internetem.
+No country with this name.	Žádná země s tímto názvem.
+on the phone	v telefonu
+Choose the countries	Vybrat země
+United States	Spojené státy
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Místa › Seznamy míst: země, jejichž seznamy jsou v telefonu. Zkontrolovat teď hned přečte GitHub a řekne, co se změnilo. Přidat zemi stáhne seznam před cestou; koš ho smaže (tvá uložená místa zůstanou). Seznam, který přišel sám po příjezdu, se smaže po 60 dnech bez použití; přepínač toto stahování vypne.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Seznamy míst: Overture Maps Foundation, přispěvatelé OpenStreetMap (ODbL); polohy ověřeny pomocí GeoNames (CC BY 4.0) a Wikidata (CC0).

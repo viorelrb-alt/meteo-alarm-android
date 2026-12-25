@@ -2427,3 +2427,49 @@ The buildings show too, where we have them. From the screen of a town, the map b
 Delete the place	Διαγραφή τοποθεσίας
 Delete the place?	Διαγραφή τοποθεσίας;
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Μια αποθηκευμένη τοποθεσία διαγράφεται με τον κάδο, μετά από ερώτηση. Οι λίστες τοποθεσιών ενημερώνονται μόνες τους από το GitHub.
+Town lists	Λίστες τοποθεσιών
+Check, add and delete the lists of countries	Έλεγχος, προσθήκη και διαγραφή των λιστών χωρών
+Checked and saved on the phone	Ελεγμένες και αποθηκευμένες στο τηλέφωνο
+Delete the list: 	Διαγραφή λίστας: 
+Check now	Έλεγχος τώρα
+Checking the lists…	Έλεγχος των λιστών…
+checked	ελέγχθηκαν
+The lists on the phone work now too. The check runs by itself when the internet is back.	Οι λίστες στο τηλέφωνο λειτουργούν και τώρα. Ο έλεγχος γίνεται μόνος του όταν επιστρέψει το ίντερνετ.
+A download is going on	Γίνεται λήψη
+Try again in a moment.	Δοκίμασε ξανά σε λίγο.
+The check did not work	Ο έλεγχος δεν πέτυχε
+Checked now, 	Ελέγχθηκε μόλις τώρα, 
+could not be taken	δεν μπόρεσε να ληφθεί
+new list	νέα λίστα
+All the lists are up to date.	Όλες οι λίστες είναι ενημερωμένες.
+Check again	Έλεγχος ξανά
+The lists are up to date	Οι λίστες είναι ενημερωμένες
+Last check: 	Τελευταίος έλεγχος: 
+source: the project's GitHub	πηγή: το GitHub του έργου
+The lists on the phone	Οι λίστες στο τηλέφωνο
+Download failed: 	Η λήψη απέτυχε: 
+Checking…	Έλεγχος…
+Add a country	Προσθήκη χώρας
+On the phone	Στο τηλέφωνο
+country	χώρα
+countries	χώρες
+downloading · 	λήψη · 
+places	τοποθεσίες
+list from 	λίστα από 
+In the app · not deleted	Στην εφαρμογή · δεν διαγράφεται
+Added by you	Προστέθηκε από εσένα
+Downloaded on arrival · 60 days	Λήψη κατά την άφιξη · 60 ημέρες
+Delete the list of 	Διαγραφή της λίστας για 
+The towns you saved stay. The list does not come back by itself.	Οι τοποθεσίες που αποθήκευσες μένουν. Η λίστα δεν επιστρέφει μόνη της.
+Download automatically when I arrive in another country	Αυτόματη λήψη όταν φτάνω σε άλλη χώρα
+Only with internet. A list is deleted after 60 days without use.	Μόνο με ίντερνετ. Μια λίστα διαγράφεται μετά από 60 ημέρες χωρίς χρήση.
+Search the country	Αναζήτηση χώρας
+The list is downloaded now, so you have it without internet	Η λίστα κατεβαίνει τώρα, για να την έχεις και χωρίς ίντερνετ
+Best on Wi-Fi.	Καλύτερα με Wi-Fi.
+The list of countries comes with internet.	Η λίστα χωρών έρχεται με ίντερνετ.
+No country with this name.	Καμία χώρα με αυτό το όνομα.
+on the phone	στο τηλέφωνο
+Choose the countries	Επιλογή χωρών
+United States	Ηνωμένες Πολιτείες
+⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Τοποθεσίες › Λίστες τοποθεσιών: οι χώρες των οποίων οι λίστες είναι στο τηλέφωνο. Το Έλεγχος τώρα διαβάζει αμέσως το GitHub και λέει τι άλλαξε. Η Προσθήκη χώρας κατεβάζει μια λίστα πριν από ταξίδι· ο κάδος τη διαγράφει (οι αποθηκευμένες τοποθεσίες σου μένουν). Μια λίστα που ήρθε μόνη της κατά την άφιξη διαγράφεται μετά από 60 ημέρες χωρίς χρήση· ο διακόπτης σβήνει αυτή τη λήψη.
+Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Λίστες τοποθεσιών: Overture Maps Foundation, συνεισφέροντες του OpenStreetMap (ODbL)· οι θέσεις ελέγχθηκαν με το GeoNames (CC BY 4.0) και το Wikidata (CC0).
