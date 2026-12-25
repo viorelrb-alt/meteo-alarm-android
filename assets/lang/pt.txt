@@ -2414,3 +2414,6 @@ Along 	Por
 no internet	sem internet
 Map and emergency navigation	Mapa e navegação de emergência
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	O botão redondo da bússola junto a Locais abre o mapa: as ruas do telemóvel, a tua posição, pesquisa, rota a pé com orientação, locais guardados. Dois dedos fazem zoom. O botão vermelho SOS abre a navegação de emergência: coordenadas, os 3 locais mais próximos, a chamada para o número de emergência e Enviar posição.
+Zoom in	Ampliar
+Zoom out	Reduzir
+Back to my position	Voltar à minha posição

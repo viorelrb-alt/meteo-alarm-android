@@ -2414,3 +2414,6 @@ Along 	Fuq
 no internet	bla internet
 Map and emergency navigation	Mappa u navigazzjoni ta' emerġenza
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Il-buttuna tonda tal-boxxla ħdejn Lokalitajiet tiftaħ il-mappa: it-toroq fit-telefon, il-pożizzjoni tiegħek, tfittxija, rotta mixja bil-gwida, postijiet maħżuna. Żewġ swabaʼ jiżżumjaw. Il-buttuna ħamra SOS tiftaħ in-navigazzjoni ta' emerġenza: koordinati, l-eqreb 3 lokalitajiet, it-telefonata lin-numru ta' emerġenza u Ibgħat il-pożizzjoni.
+Zoom in	Żomm 'il ġewwa
+Zoom out	Żomm 'il barra
+Back to my position	Lura għall-pożizzjoni tiegħi

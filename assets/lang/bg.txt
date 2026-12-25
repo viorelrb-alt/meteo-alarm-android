@@ -2414,3 +2414,6 @@ Along 	По
 no internet	без интернет
 Map and emergency navigation	Карта и аварийна навигация
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Кръглото копче с компас до Места отваря картата: улиците в телефона, мястото ти, търсене, маршрут пешком с навигация, запазени места. Два пръста увеличават. Червеното копче SOS отваря аварийната навигация: координати, 3-те най-близки места, обаждане на спешния номер и Изпрати позицията.
+Zoom in	Увеличи
+Zoom out	Намали
+Back to my position	Обратно към позицията ми

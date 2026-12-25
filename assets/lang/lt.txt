@@ -2414,3 +2414,6 @@ Along 	Per
 no internet	be interneto
 Map and emergency navigation	Žemėlapis ir skubi navigacija
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Apvalus kompaso mygtukas šalia Vietų atidaro žemėlapį: telefone esančias gatves, jūsų vietą, paiešką, maršrutą pėsčiomis su vedimu, išsaugotas vietas. Du pirštai keičia mastelį. Raudonas SOS mygtukas atidaro skubią navigaciją: koordinates, 3 artimiausias vietas, skambutį pagalbos numeriu ir Siųsti vietą.
+Zoom in	Priartinti
+Zoom out	Nutolinti
+Back to my position	Grįžti į mano vietą

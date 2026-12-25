@@ -2414,3 +2414,6 @@ Along 	Längs
 no internet	utan internet
 Map and emergency navigation	Karta och nödnavigering
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Den runda kompassknappen bredvid Orter öppnar kartan: gatorna i telefonen, din plats, sökning, en gångrutt med vägledning, sparade platser. Två fingrar zoomar. Den röda SOS-knappen öppnar nödnavigeringen: koordinater, de 3 närmaste orterna, samtalet till nödnumret och Skicka position.
+Zoom in	Zooma in
+Zoom out	Zooma ut
+Back to my position	Tillbaka till min position

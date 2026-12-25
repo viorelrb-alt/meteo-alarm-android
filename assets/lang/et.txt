@@ -2414,3 +2414,6 @@ Along 	Mööda
 no internet	internetita
 Map and emergency navigation	Kaart ja hädaolukorra navigeerimine
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Ümar kompassinupp Kohtade kõrval avab kaardi: telefonis olevad tänavad, sinu asukoht, otsing, jalgsitee juhatamisega, salvestatud kohad. Kaks sõrme suumivad. Punane SOS-nupp avab hädaolukorra navigeerimise: koordinaadid, 3 lähimat kohta, kõne hädaabinumbril ja Saada asukoht.
+Zoom in	Suumi sisse
+Zoom out	Suumi välja
+Back to my position	Tagasi minu asukohta

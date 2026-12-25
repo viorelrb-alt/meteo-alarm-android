@@ -1,10 +1,10 @@
-Jelenlegi verzió: v.2.330 · 24.12.2026
+Jelenlegi verzió: v.2.331 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
 »@map Navigáció|A Helyek melletti kerek iránytű gomb megnyitja a térképet: a telefonon lévő utcákat, a helyzetedet, keresést, gyalogos útvonalat vezetéssel, mentett helyeket. Két ujjal nagyíthatsz. A piros SOS gomb a vészhelyzeti navigációt nyitja: koordináták, a 3 legközelebbi hely, hívás a segélyhívó számra és Pozíció küldése.
 »@city Települések|Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja. A lista a helyén marad, amikor kipipálsz egy helyet vagy parcellát. Az EU-n kívüli segélyhívó számokat hivatalos forrásokon ellenőriztük.
 =- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.330
-»» Röviden, mit hoznak a 2.280 – 2.330 verziók:
+»? Az összes részlet megtekintése|Részletek · v.2.331
+»» Röviden, mit hoznak a 2.280 – 2.331 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz. Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy. Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez. A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.

@@ -2414,3 +2414,6 @@ Along 	Auf
 no internet	ohne Internet
 Map and emergency navigation	Karte und Notfall-Navigation
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Der runde Kompass-Knopf neben Orte öffnet die Karte: die Straßen im Telefon, dein Standort, Suche, Fußweg mit Navigation, gespeicherte Orte. Zwei Finger zoomen. Der rote SOS-Knopf öffnet die Notfall-Navigation: Koordinaten, die 3 nächsten Orte, der Anruf bei der Notrufnummer und Position senden.
+Zoom in	Vergrößern
+Zoom out	Verkleinern
+Back to my position	Zurück zu meiner Position

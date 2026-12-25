@@ -2414,3 +2414,6 @@ Along 	Ulicą
 no internet	bez internetu
 Map and emergency navigation	Mapa i nawigacja awaryjna
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Okrągły przycisk kompasu obok Miejscowości otwiera mapę: ulice w telefonie, twoje położenie, wyszukiwanie, trasę pieszo z prowadzeniem, zapisane miejsca. Dwa palce powiększają. Czerwony przycisk SOS otwiera nawigację awaryjną: współrzędne, 3 najbliższe miejscowości, połączenie z numerem alarmowym i Wyślij pozycję.
+Zoom in	Powiększ
+Zoom out	Pomniejsz
+Back to my position	Wróć do mojej pozycji

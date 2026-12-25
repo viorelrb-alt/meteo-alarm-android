@@ -2414,3 +2414,6 @@ Along 	Pitkin
 no internet	ei internetiä
 Map and emergency navigation	Kartta ja hätänavigointi
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Pyöreä kompassipainike Paikkojen vieressä avaa kartan: puhelimen kadut, sijaintisi, haun, kävelyreitin opastuksella ja tallennetut paikat. Kaksi sormea zoomaa. Punainen SOS-painike avaa hätänavigoinnin: koordinaatit, 3 lähintä paikkaa, soiton hätänumeroon ja Lähetä sijainti.
+Zoom in	Lähennä
+Zoom out	Loitonna
+Back to my position	Takaisin sijaintiini

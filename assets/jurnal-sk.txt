@@ -1,10 +1,10 @@
-Súčasná verzia: v.2.330 · 24.12.2026
+Súčasná verzia: v.2.331 · 24.12.2026
 » Stručne, čo prináša táto verzia:
 »@map Navigácia|Okrúhle tlačidlo s kompasom vedľa Miest otvorí mapu: ulice v telefóne, vašu polohu, hľadanie, trasu peši s navigáciou, uložené miesta. Dva prsty približujú. Červené tlačidlo SOS otvorí núdzovú navigáciu: súradnice, 3 najbližšie miesta, volanie na tiesňové číslo a Odoslať polohu.
 »@city Obce|Keď napíšete obec z inej krajiny, aplikácia sama prepne krajinu; tlačidlo krajiny ukáže nápovedu; okno sťahovania hovorí, čo sa sťahuje, a má Skúsiť znova. Zoznam zostane na mieste, keď zaškrtnete obec alebo parcelu. Tiesňové čísla mimo EÚ sú overené v oficiálnych zdrojoch.
 =- Dizajn|drobné vylepšenia.
-»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.330
-»» Stručne, čo prinášajú verzie 2.280 – 2.330:
+»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.331
+»» Stručne, čo prinášajú verzie 2.280 – 2.331:
 »»@parcel Pozemky|Plodiny na čiastkových pozemkoch, záznamy a zber. Na šírku sú parcely v dvoch stĺpcoch.
 »»@city Obce|Hľadanie v celej Európe a v USA: kruh EU / US, potom krajina alebo štát. Napíš názov vo svojom jazyku alebo v miestnom. Prvá obec je vždy tá, v ktorej si; pridané zostávajú, kým ich nevymažeš. Mestá a dediny Európy a USA sú v aplikácii (Overture Maps, OpenStreetMap); po výbere krajiny sa stiahnu len menšie obce. Pri chybnom názve dostaneš návrhy. Keď napíšete obec z inej krajiny, aplikácia sama prepne krajinu; tlačidlo krajiny ukáže nápovedu; okno sťahovania hovorí, čo sa sťahuje, a má Skúsiť znova.
 »»@map Mapy|Vrstvy, legenda a ▶ rovnaké na všetkých mapách. Pridaj obec v zahraničí a aplikácia stiahne jej ulice, región a obce krajiny. Bez internetu vidíš, kde si, a smer k najbližšej obci. Sťahovanie ukazuje percentá, pokračuje mimo aplikácie s upozornením a samo sa obnoví, keď sa vráti internet.

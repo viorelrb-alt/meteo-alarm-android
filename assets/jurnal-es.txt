@@ -1,10 +1,10 @@
-Versión actual: v.2.330 · 24.12.2026
+Versión actual: v.2.331 · 24.12.2026
 » En resumen, lo que trae esta versión:
 »@map Navegación|El botón redondo de brújula junto a Lugares abre el mapa: las calles del teléfono, tu posición, búsqueda, ruta a pie con guía, lugares guardados. Dos dedos hacen zoom. El botón rojo SOS abre la navegación de emergencia: coordenadas, los 3 lugares más cercanos, la llamada al número de emergencia y Enviar posición.
 »@city Localidades|Si escribes una localidad de otro país, la app cambia sola de país; el botón del país muestra una pista; el recuadro de descarga dice qué se descarga y tiene Reintentar. La lista se queda en su sitio al marcar una localidad o una parcela. Los números de emergencia fuera de la UE, comprobados en fuentes oficiales.
 =- Diseño|mejoras menores.
-»? Ver todos los detalles|Detalles · v.2.330
-»» En resumen, lo que traen las versiones 2.280 – 2.330:
+»? Ver todos los detalles|Detalles · v.2.331
+»» En resumen, lo que traen las versiones 2.280 – 2.331:
 »»@parcel Parcelas|Cultivos por subparcela, registros y cosecha. En horizontal, las parcelas van en dos columnas.
 »»@city Localidades|Búsqueda en toda Europa y en Estados Unidos: el círculo EU / US, luego el país o el estado. Escribe el nombre en tu idioma o en el local. La primera localidad es siempre aquella en la que estás; las que añadiste se quedan hasta que las borres. Las ciudades y los pueblos de Europa y EE. UU. están en la app (Overture Maps, OpenStreetMap); al elegir un país solo se descargan sus localidades pequeñas. Si el nombre está mal, recibes sugerencias. Si escribes una localidad de otro país, la app cambia sola de país; el botón del país muestra una pista; el recuadro de descarga dice qué se descarga y tiene Reintentar.
 »»@map Mapas|Capas, leyenda y ▶ iguales en todos los mapas. Añade una localidad en el extranjero y la aplicación descarga sus calles, la región y las localidades del país. Sin internet ves dónde estás y la dirección a la localidad más cercana. Una descarga muestra el porcentaje, sigue fuera de la app con una notificación y se reanuda sola cuando vuelve internet.

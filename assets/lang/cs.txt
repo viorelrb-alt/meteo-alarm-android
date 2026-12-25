@@ -2414,3 +2414,6 @@ Along 	Po
 no internet	bez internetu
 Map and emergency navigation	Mapa a nouzová navigace
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Kulaté tlačítko s kompasem vedle Míst otevře mapu: ulice v telefonu, vaši polohu, hledání, trasu pěšky s navigací, uložená místa. Dva prsty přibližují. Červené tlačítko SOS otevře nouzovou navigaci: souřadnice, 3 nejbližší místa, volání na tísňové číslo a Odeslat polohu.
+Zoom in	Přiblížit
+Zoom out	Oddálit
+Back to my position	Zpět na mou polohu

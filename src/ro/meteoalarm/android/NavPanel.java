@@ -116,7 +116,106 @@ final class NavPanel extends View {
 		dp = c.getResources().getDisplayMetrics().density;
 		setVisibility(GONE);
 		setClickable(true);
+		setAccessibilityDelegate(new View.AccessibilityDelegate() {
+			@Override
+			public android.view.accessibility.AccessibilityNodeProvider getAccessibilityNodeProvider(View host) {
+				return provider;
+			}
+		});
 	}
+
+	// --- v2.331: the buttons drawn on the canvas, named for TalkBack ----------------------------------------------
+
+	private void named(List<Object[]> l, RectF r, String label) {
+		if (!r.isEmpty()) l.add(new Object[] { r, label });
+	}
+
+	private List<Object[]> a11yItems() {
+		List<Object[]> l = new ArrayList<Object[]>();
+		if (!open) return l;
+		named(l, bClose, ordinary ? (walk || !Double.isNaN(destLa) ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide")) : fromMap ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide"));
+		if (ordinary) {
+			named(l, bSearch, Tr.t("Search a street or a place", "Caută stradă sau localitate"));
+			named(l, bSos, Tr.t("Emergency navigation", "Navigare de urgență"));
+			named(l, bHotel, Tr.t("Hotel", "Hotel"));
+			named(l, bCar, Tr.t("Car", "Mașina"));
+			named(l, bSave, Tr.t("Save", "Salvează"));
+			named(l, bGo, Tr.t("Start the guidance", "Pornește ghidarea"));
+			named(l, bOff, Tr.t("Screen off", "Ecran stins"));
+			named(l, bStop, Tr.t("Stop the guidance", "Oprește ghidarea"));
+			named(l, bSend2, Tr.t("Send the position", "Trimite poziția"));
+		} else {
+			boolean several = !OffMaps.eu(country) && Emergency.list(country) != null;
+			named(l, bCall, several ? Tr.t("Emergency numbers", "Numere de urgență") : Tr.t("Call ", "Sună ") + Emergency.of(country)[0]);
+			named(l, bSend, Tr.t("Send the position", "Trimite poziția"));
+			for (int i = 0; i < 3 && i < near.towns.size(); i++) named(l, tab[i], near.towns.get(i).name);
+			named(l, bGuide, NavService.running() ? Tr.t("Stop the guidance", "Oprește ghidarea") : Tr.t("Guidance with the screen off", "Ghidare cu ecranul stins"));
+		}
+		named(l, bGet, Tr.t("Download the map of this area", "Descarcă harta zonei"));
+		named(l, bIn, Tr.t("Zoom in", "Mărește"));
+		named(l, bOut, Tr.t("Zoom out", "Micșorează"));
+		named(l, bHome, Tr.t("Back to my position", "Înapoi la poziția mea"));
+		return l;
+	}
+
+	private final android.view.accessibility.AccessibilityNodeProvider provider = new android.view.accessibility.AccessibilityNodeProvider() {
+		@Override
+		public android.view.accessibility.AccessibilityNodeInfo createAccessibilityNodeInfo(int id) {
+			List<Object[]> l = a11yItems();
+			if (id == android.view.accessibility.AccessibilityNodeProvider.HOST_VIEW_ID) {
+				android.view.accessibility.AccessibilityNodeInfo info = android.view.accessibility.AccessibilityNodeInfo.obtain(NavPanel.this);
+				onInitializeAccessibilityNodeInfo(info);
+				for (int i = 0; i < l.size(); i++) info.addChild(NavPanel.this, i + 1);
+				return info;
+			}
+			if (id < 1 || id > l.size()) return null;
+			RectF rf = (RectF) l.get(id - 1)[0];
+			android.view.accessibility.AccessibilityNodeInfo info = android.view.accessibility.AccessibilityNodeInfo.obtain(NavPanel.this, id);
+			info.setPackageName(getContext().getPackageName());
+			info.setClassName("android.widget.Button");
+			info.setContentDescription((String) l.get(id - 1)[1]);
+			info.setParent(NavPanel.this);
+			android.graphics.Rect r = new android.graphics.Rect();
+			rf.roundOut(r);
+			info.setBoundsInParent(r);
+			int[] loc = new int[2];
+			getLocationOnScreen(loc);
+			r.offset(loc[0], loc[1]);
+			info.setBoundsInScreen(r);
+			info.setClickable(true);
+			info.setEnabled(true);
+			info.setVisibleToUser(true);
+			info.addAction(android.view.accessibility.AccessibilityNodeInfo.ACTION_CLICK);
+			return info;
+		}
+
+		@Override
+		public boolean performAction(int id, int action, Bundle args) {
+			List<Object[]> l = a11yItems();
+			if (id == android.view.accessibility.AccessibilityNodeProvider.HOST_VIEW_ID) return performAccessibilityAction(action, args);
+			if (id < 1 || id > l.size()) return false;
+			if (action == android.view.accessibility.AccessibilityNodeInfo.ACTION_CLICK) {
+				RectF rf = (RectF) l.get(id - 1)[0];
+				long t = android.os.SystemClock.uptimeMillis();
+				MotionEvent d = MotionEvent.obtain(t, t, MotionEvent.ACTION_DOWN, rf.centerX(), rf.centerY(), 0);
+				MotionEvent u = MotionEvent.obtain(t, t + 40, MotionEvent.ACTION_UP, rf.centerX(), rf.centerY(), 0);
+				onTouchEvent(d);
+				onTouchEvent(u);
+				d.recycle();
+				u.recycle();
+				return true;
+			}
+			if (action == android.view.accessibility.AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS || action == android.view.accessibility.AccessibilityNodeInfo.ACTION_CLEAR_ACCESSIBILITY_FOCUS) {
+				android.view.accessibility.AccessibilityEvent e = android.view.accessibility.AccessibilityEvent.obtain(
+						action == android.view.accessibility.AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS ? android.view.accessibility.AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED : android.view.accessibility.AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED);
+				e.setSource(NavPanel.this, id);
+				e.setPackageName(getContext().getPackageName());
+				if (getParent() != null) getParent().requestSendAccessibilityEvent(NavPanel.this, e);
+				return true;
+			}
+			return false;
+		}
+	};
 
 	boolean isOpen() {
 		return open;
@@ -841,7 +940,7 @@ final class NavPanel extends View {
 		bSend.set(bCall.left, bCall.top - 14 * u - 2 * cr, bCall.right, bCall.top - 14 * u);
 		fill(SOS_RED);
 		c.drawCircle(bCall.centerX(), bCall.centerY(), cr, p);
-		phone(c, bCall.centerX(), bCall.centerY(), 30 * u, 0xFFFFFFFF);
+		phone(c, bCall.centerX() + 6 * u, bCall.centerY(), 38 * u, 0xFFFFFFFF);
 		fill(bg);
 		c.drawCircle(bSend.centerX(), bSend.centerY(), cr, p);
 		stroke(Glass.edge(dark), 2 * u);
@@ -1014,18 +1113,22 @@ final class NavPanel extends View {
 		c.drawCircle(dx, dy, dr, p);
 	}
 
+	/** A mobile phone with its screen, and two waves of a call beside it (v2.331, Viorel: not the old handset). */
 	private void phone(Canvas c, float cx, float cy, float r, int color) {
-		// a handset: a thick curved bar with a round piece at each end
-		float ax = cx - r * 0.72f, ay = cy - r * 0.62f, bx = cx + r * 0.72f, by = cy + r * 0.62f;
-		stroke(color, r * 0.5f);
+		float w = r * 0.95f, h = r * 1.7f;
+		RectF b = new RectF(cx - 0.9f * r, cy - h / 2, cx - 0.9f * r + w, cy + h / 2);
 		p.setStrokeCap(Paint.Cap.ROUND);
-		Path h = new Path();
-		h.moveTo(ax, ay);
-		h.quadTo(cx - r * 0.7f, cy + r * 0.8f, bx, by);
-		c.drawPath(h, p);
+		stroke(color, r * 0.17f);
+		c.drawRoundRect(b, r * 0.24f, r * 0.24f, p);
+		fill(alpha(color, 0.38f));
+		c.drawRoundRect(new RectF(b.left + r * 0.19f, b.top + r * 0.3f, b.right - r * 0.19f, b.bottom - r * 0.36f), r * 0.05f, r * 0.05f, p);
 		fill(color);
-		c.drawCircle(ax, ay, r * 0.4f, p);
-		c.drawCircle(bx, by, r * 0.4f, p);
+		c.drawCircle(b.centerX(), b.bottom - r * 0.19f, r * 0.075f, p);
+		stroke(color, r * 0.15f);
+		for (int i = 1; i <= 2; i++) {
+			float rr = r * (0.28f + 0.3f * i);
+			c.drawArc(new RectF(b.right - rr, b.top + r * 0.55f - rr, b.right + rr, b.top + r * 0.55f + rr), -42, 84, false, p);
+		}
 	}
 
 	// --- Taps ---------------------------------------------------------------------------------------------------
@@ -1854,11 +1957,28 @@ final class NavPanel extends View {
 		final String[][] ll = l;
 		String[] items = new String[l.length];
 		for (int i = 0; i < l.length; i++) items[i] = l[i][0] + " · " + l[i][1] + (l[i][2].length() > 0 ? "\n" + l[i][2] : "");
-		dialog().setTitle(Tr.t("Emergency numbers", "Numere de urgență")).setItems(items, new android.content.DialogInterface.OnClickListener() {
+		final android.graphics.drawable.Drawable icon = mobileIcon((int) (38 * dp));
+		android.widget.ArrayAdapter<String> ad = new android.widget.ArrayAdapter<String>(ctx, android.R.layout.simple_list_item_1, items) {
+			@Override
+			public View getView(int i, View v, android.view.ViewGroup parent) {
+				android.widget.TextView t = (android.widget.TextView) super.getView(i, v, parent);
+				t.setCompoundDrawablesWithIntrinsicBounds(icon, null, null, null);
+				t.setCompoundDrawablePadding((int) (14 * dp));
+				t.setMinHeight((int) (56 * dp));
+				return t;
+			}
+		};
+		dialog().setTitle(Tr.t("Emergency numbers", "Numere de urgență")).setAdapter(ad, new android.content.DialogInterface.OnClickListener() {
 			public void onClick(android.content.DialogInterface d, int i) {
 				dial(ll[i][1]);
 			}
 		}).setNegativeButton(Tr.t("Cancel", "Renunță"), null).show();
+	}
+
+	private android.graphics.drawable.Drawable mobileIcon(int px) {
+		android.graphics.Bitmap bm = android.graphics.Bitmap.createBitmap(px, px, android.graphics.Bitmap.Config.ARGB_8888);
+		phone(new Canvas(bm), px * 0.46f, px / 2f, px * 0.26f, SOS_RED);
+		return new android.graphics.drawable.BitmapDrawable(getResources(), bm);
 	}
 
 	private void dial(String n) {

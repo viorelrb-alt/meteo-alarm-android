@@ -2348,3 +2348,6 @@ Along 	Boyunca
 no internet	internetsiz
 Map and emergency navigation	Harita ve acil durum navigasyonu
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Yerler'in yanındaki yuvarlak pusula düğmesi haritayı açar: telefondaki sokaklar, yeriniz, arama, yönlendirmeli yürüme rotası, kayıtlı yerler. İki parmak yakınlaştırır. Kırmızı SOS düğmesi acil durum navigasyonunu açar: koordinatlar, en yakın 3 yer, acil durum numarasını arama ve Konumu gönder.
+Zoom in	Yakınlaştır
+Zoom out	Uzaklaştır
+Back to my position	Konumuma dön

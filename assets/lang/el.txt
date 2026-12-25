@@ -2414,3 +2414,6 @@ Along 	Στην
 no internet	χωρίς ίντερνετ
 Map and emergency navigation	Χάρτης και πλοήγηση έκτακτης ανάγκης
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Το στρογγυλό κουμπί πυξίδας δίπλα στα Μέρη ανοίγει τον χάρτη: οι δρόμοι στο τηλέφωνο, η θέση σας, αναζήτηση, διαδρομή με καθοδήγηση, αποθηκευμένα μέρη. Δύο δάχτυλα κάνουν ζουμ. Το κόκκινο κουμπί SOS ανοίγει την πλοήγηση έκτακτης ανάγκης: συντεταγμένες, τα 3 κοντινότερα μέρη, κλήση στον αριθμό έκτακτης ανάγκης και Αποστολή θέσης.
+Zoom in	Μεγέθυνση
+Zoom out	Σμίκρυνση
+Back to my position	Επιστροφή στη θέση μου
