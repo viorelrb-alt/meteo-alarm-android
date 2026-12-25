@@ -1,4 +1,4 @@
-Huidige versie: v.2.345 · 25.12.2026
+Huidige versie: v.2.346 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
 »@map Mijn spoor|Elke 10 minuten een punt.
 »@map Begeleide terugweg|Terug langs je eigen spoor.

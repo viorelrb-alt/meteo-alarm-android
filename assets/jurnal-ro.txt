@@ -1,4 +1,4 @@
-Versiunea curentă: v.2.345 · 25.12.2026
+Versiunea curentă: v.2.346 · 25.12.2026
 » Pe scurt, ce aduce această versiune:
 »@map Urma mea|Un punct la 10 minute.
 »@map Întoarcere ghidată|Înapoi pe urma ta.

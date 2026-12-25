@@ -10,4 +10,4 @@ CPL="$(ls lib/*.jar | tr '\n' ':')"
 CP="$REPO/build/classes:t_out:stub_out:$CPL"
 javac -nowarn -cp "$CP" -d t_out test/ro/meteoalarm/android/ShotTest.java 2>&1 | grep -v "Picked\|Note:"
 APK=$(ls $REPO/build/MeteoAlarmAndroid-v*.apk | grep -v direct | head -1)
-java -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -Dout=$1 -Dw=$2 -Dh=$3 -Ddens=$4 -Dts=$5 -Ddark=$6 -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.ShotTest 2>&1 | grep -v "Picked up" | grep -i "fail\|exception\|error\|OK ("
+java -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -Dq="${Q:-}" -Dout=$1 -Dw=$2 -Dh=$3 -Ddens=$4 -Dts=$5 -Ddark=$6 -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.ShotTest 2>&1 | grep -v "Picked up" | grep -i "fail\|exception\|error\|OK ("

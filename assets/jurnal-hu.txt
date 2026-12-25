@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.2.345 · 25.12.2026
+Jelenlegi verzió: v.2.346 · 25.12.2026
 » Röviden, mit hoz ez a verzió:
 »@map Nyomvonalam|Pont 10 percenként.
 »@map Vezetett visszaút|Vissza a saját nyomodon.

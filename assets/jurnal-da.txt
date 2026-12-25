@@ -1,4 +1,4 @@
-Nuværende version: v.2.345 · 25.12.2026
+Nuværende version: v.2.346 · 25.12.2026
 » Kort fortalt, hvad denne version bringer:
 »@map Mit spor|Et punkt hvert 10. minut.
 »@map Guidet tilbagevenden|Tilbage ad dit eget spor.

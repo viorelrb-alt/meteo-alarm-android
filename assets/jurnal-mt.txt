@@ -1,4 +1,4 @@
-Verżjoni attwali: v.2.345 · 25.12.2026
+Verżjoni attwali: v.2.346 · 25.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »@map Il-marka tiegħi|Punt kull 10 minuti.
 »@map Ritorn gwidat|Lura mal-marka tiegħek.

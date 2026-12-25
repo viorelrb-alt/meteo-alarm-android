@@ -773,7 +773,16 @@ final class ListsPanel {
 		sv.addView(cardHost);
 		LinearLayout.LayoutParams svl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1);
 		if (!wide) svl.topMargin = px(10);
-		host.addView(sv, svl);
+		// v2.346 (Viorel 25.12): the list fades out at its top and bottom edge, up to the edge of the window, instead of being cut straight
+		FrameLayout svBox = new FrameLayout(ctx);
+		svBox.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		int pageC = Theme.page(dark);
+		View fTop = new View(ctx), fBot = new View(ctx);
+		fTop.setBackground(new android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM, new int[] { pageC, pageC & 0x00FFFFFF }));
+		fBot.setBackground(new android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM, new int[] { pageC & 0x00FFFFFF, pageC }));
+		svBox.addView(fTop, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(18), Gravity.TOP));
+		svBox.addView(fBot, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(18), Gravity.BOTTOM));
+		host.addView(svBox, svl);
 		TextView note = text(13, false, dim());
 		note.setText(Tr.t("Best on Wi-Fi.", "Recomandat pe Wi-Fi."));
 		note.setGravity(Gravity.CENTER);
@@ -790,7 +799,7 @@ final class ListsPanel {
 				String f = query.trim().toLowerCase();
 				List<View> items = new ArrayList<View>();
 				for (final Places.Option o : opts) {
-					if (f.length() > 0 && !o.name.toLowerCase().contains(f)) continue;
+					if (f.length() > 0 && !(o.name.toLowerCase() + (o.area.startsWith("us-") ? Places.USA_ALIASES : "")).contains(f)) continue;
 					items.add(optionRow(o, dl, opts));
 				}
 				LinearLayout c = card();
