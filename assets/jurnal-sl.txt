@@ -1,9 +1,9 @@
-Trenutna različica: v.2.333 · 25.12.2026
+Trenutna različica: v.2.334 · 25.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@city Seznami krajev|Nastavitve › Kraji › Seznami krajev: države v telefonu z datumom vsakega seznama; Preveri zdaj takoj pogleda GitHub; Dodaj državo prenese seznam pred potjo; koš ga izbriše. Prenos ob prihodu je mogoče izklopiti.
+»@city Seznami krajev|Popravki: države imajo svoja imena, ne imen prestolnic; Romunija samo enkrat; okno po obračanju sledi širini zaslona; gumb „Izberi države“ ustreza širini besedila; kompas ne kaže več razdalje za kraj, kjer si.
 =- Oblikovanje|manjše izboljšave.
-»? Prikaži vse podrobnosti|Podrobnosti · v.2.332
-»» Na kratko, kaj prinašajo različice 2.280 – 2.332:
+»? Prikaži vse podrobnosti|Podrobnosti · v.2.333
+»» Na kratko, kaj prinašajo različice 2.280 – 2.333:
 »»@parcel Parcele|Posevki po podparcelah, zapisi in žetev. V ležečem načinu so parcele v dveh stolpcih.
 »»@city Kraji|Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš. Mesta in vasi Evrope in ZDA so v aplikaciji (Overture Maps, OpenStreetMap); ko izbereš državo, se prenesejo le manjši kraji. Pri napačnem imenu dobiš predloge. Če vneseš naselje iz druge države, aplikacija sama zamenja državo; gumb države prikaže namig; okno prenosa pove, kaj se prenaša, in ima Poskusi znova.
 »»@map Zemljevidi|Sloji, legenda in ▶ enaki na vseh zemljevidih. Dodaj kraj v tujini in aplikacija prenese njegove ulice, regijo in kraje države. Brez interneta vidiš, kje si, in smer do najbližjega kraja. Prenos kaže odstotek, se zunaj aplikacije nadaljuje z obvestilom in se sam znova začne, ko se internet vrne.

@@ -2473,3 +2473,5 @@ Choose the countries	Escolher os países
 United States	Estados Unidos
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Localidades › Listas de localidades: os países cujas listas estão no telemóvel. Verificar agora lê o GitHub logo e diz o que mudou. Adicionar um país transfere uma lista antes de uma viagem; o caixote apaga-a (as tuas localidades guardadas ficam). Uma lista que veio sozinha à chegada é apagada após 60 dias sem uso; o interruptor desliga essa transferência.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listas de localidades: Overture Maps Foundation, colaboradores do OpenStreetMap (ODbL); posições verificadas com GeoNames (CC BY 4.0) e Wikidata (CC0).
+In the app	Na app
+On arrival	À chegada

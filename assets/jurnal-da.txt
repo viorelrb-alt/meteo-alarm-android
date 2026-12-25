@@ -1,9 +1,9 @@
-Nuværende version: v.2.333 · 25.12.2026
+Nuværende version: v.2.334 · 25.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@city Stedlister|Indstillinger › Steder › Stedlister: landene på telefonen med datoen for hver liste; Tjek nu kigger straks på GitHub; Tilføj et land henter en liste før en rejse; skraldespanden sletter den. Downloaden ved ankomst kan slås fra.
+»@city Stedlister|Rettelser: lande vises med eget navn, ikke hovedstadens; Rumænien kun én gang; vinduet følger skærmbredden efter drejning; knappen „Vælg lande“ er lige så bred som sin tekst; kompasset viser ikke længere afstand til det sted, du er.
 =- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.332
-»» Kort fortalt, hvad version 2.280 – 2.332 bringer:
+»? Se alle detaljer|Detaljer · v.2.333
+»» Kort fortalt, hvad version 2.280 – 2.333 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by. En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.

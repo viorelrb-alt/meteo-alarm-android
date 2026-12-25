@@ -1,9 +1,9 @@
-Nykyinen versio: v.2.333 · 25.12.2026
+Nykyinen versio: v.2.334 · 25.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@city Paikkaluettelot|Asetukset › Paikat › Paikkaluettelot: puhelimessa olevat maat kunkin luettelon päivämäärällä; Tarkista nyt katsoo heti GitHubista; Lisää maa lataa luettelon ennen matkaa; roskakori poistaa sen. Saapumisen lataus voidaan kytkeä pois.
+»@city Paikkaluettelot|Korjauksia: maat näkyvät omilla nimillään, ei pääkaupungin nimellä; Romania vain kerran; ikkuna seuraa näytön leveyttä kääntämisen jälkeen; „Valitse maat“ -painike on tekstinsä levyinen; kompassi ei enää näytä etäisyyttä paikkaan, jossa olet.
 =- Ulkoasu|pieniä parannuksia.
-»? Näytä kaikki tiedot|Tiedot · v.2.332
-»» Lyhyesti, mitä versiot 2.280 – 2.332 tuovat:
+»? Näytä kaikki tiedot|Tiedot · v.2.333
+»» Lyhyesti, mitä versiot 2.280 – 2.333 tuovat:
 »»@parcel Lohkot|Viljelykasvit osalohkoittain, merkinnät ja sato. Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 »»@city Paikkakunnat|Haku koko Euroopasta ja Yhdysvalloista: ympyrä EU / US, sitten maa tai osavaltio. Kirjoita nimi omalla tai paikallisella kielellä. Ensimmäinen paikkakunta on aina se, jossa olet; lisätyt säilyvät, kunnes poistat ne. Euroopan ja Yhdysvaltain kaupungit ja kylät ovat sovelluksessa (Overture Maps, OpenStreetMap); kun valitset maan, vain sen pienemmät paikkakunnat ladataan. Väärästä nimestä saat ehdotuksia. Kun kirjoitat toisen maan paikkakunnan, sovellus vaihtaa maan itse; maapainike näyttää vihjeen; latausruutu kertoo, mitä ladataan, ja siinä on Yritä uudelleen.
 »»@map Kartat|Tasot, selite ja ▶ samanlaiset kaikilla kartoilla. Lisää paikkakunta ulkomailta, niin sovellus lataa sen kadut, alueen ja maan paikkakunnat. Ilman internetiä näet, missä olet, ja suunnan lähimpään paikkakuntaan. Lataus näyttää prosentin, jatkuu sovelluksen ulkopuolella ilmoituksen kanssa ja alkaa itsestään uudelleen, kun internet palaa.

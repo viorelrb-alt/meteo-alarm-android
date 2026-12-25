@@ -1,9 +1,9 @@
-Pašreizējā versija: v.2.333 · 25.12.2026
+Pašreizējā versija: v.2.334 · 25.12.2026
 » Īsumā, ko sniedz šī versija:
-»@city Vietu saraksti|Iestatījumi › Vietas › Vietu saraksti: valstis tālrunī ar katra saraksta datumu; Pārbaudīt tagad uzreiz skatās GitHub; Pievienot valsti lejupielādē sarakstu pirms ceļojuma; atkritne to dzēš. Lejupielādi ierodoties var izslēgt.
+»@city Vietu saraksti|Labojumi: valstis rāda ar savu, nevis galvaspilsētas nosaukumu; Rumāniju tikai vienu reizi; logs pēc pagriešanas seko ekrāna platumam; poga „Izvēlēties valstis“ ir tikpat plata kā teksts; kompass vairs nerāda attālumu līdz vietai, kurā esi.
 =- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.332
-»» Īsumā, ko sniedz versijas 2.280 – 2.332:
+»? Skatīt visas detaļas|Detaļas · v.2.333
+»» Īsumā, ko sniedz versijas 2.280 – 2.333:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus. Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu. Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.

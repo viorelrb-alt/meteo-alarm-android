@@ -1,9 +1,9 @@
-Geçerli sürüm: v.2.333 · 25.12.2026
+Geçerli sürüm: v.2.334 · 25.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@city Yer listeleri|Ayarlar › Yerler › Yer listeleri: telefondaki ülkeler ve her listenin tarihi; Şimdi kontrol et hemen GitHub'a bakar; Ülke ekle yolculuktan önce bir liste indirir; çöp kutusu onu siler. Varıştaki indirme kapatılabilir.
+»@city Yer listeleri|Düzeltmeler: ülkeler başkentin değil kendi adlarıyla görünür; Romanya yalnızca bir kez; pencere döndürmeden sonra ekran genişliğine uyar; „Ülkeleri seç“ düğmesi metni kadardır; pusula artık bulunduğun yer için mesafe göstermez.
 =- Tasarım|küçük iyileştirmeler.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.332
-»» Kısaca, 2.280 – 2.332 sürümlerinin getirdikleri:
+»? Tüm ayrıntıları gör|Ayrıntılar · v.2.333
+»» Kısaca, 2.280 – 2.333 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün. İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.

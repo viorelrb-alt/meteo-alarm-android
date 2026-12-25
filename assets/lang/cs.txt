@@ -2473,3 +2473,5 @@ Choose the countries	Vybrat země
 United States	Spojené státy
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Místa › Seznamy míst: země, jejichž seznamy jsou v telefonu. Zkontrolovat teď hned přečte GitHub a řekne, co se změnilo. Přidat zemi stáhne seznam před cestou; koš ho smaže (tvá uložená místa zůstanou). Seznam, který přišel sám po příjezdu, se smaže po 60 dnech bez použití; přepínač toto stahování vypne.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Seznamy míst: Overture Maps Foundation, přispěvatelé OpenStreetMap (ODbL); polohy ověřeny pomocí GeoNames (CC BY 4.0) a Wikidata (CC0).
+In the app	V aplikaci
+On arrival	Při příjezdu
