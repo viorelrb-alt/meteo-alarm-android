@@ -1,4 +1,4 @@
-Versiunea curentă: v.2.347 · 26.12.2026
+Versiunea curentă: v.2.348 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
 »@parcel Timp de pauză|După un tratament, parcela arată până când nu recoltezi.
 »@map Urma mea|Un punct la 10 minute.

@@ -1,4 +1,4 @@
-Nuvarande version: v.2.347 · 26.12.2026
+Nuvarande version: v.2.348 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
 »@parcel Karenstid|Efter en behandling visar skiftet hur länge du inte får skörda.
 »@map Mitt spår|En punkt var 10:e minut.

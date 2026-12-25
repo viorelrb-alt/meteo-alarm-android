@@ -2553,3 +2553,7 @@ From 0 to 365 days	От 0 до 365 дни
 Pre-harvest interval active: harvest after 	Карантинен срок в сила: жътва след 
 d	дн.
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Карантинен срок: дните от етикета на продукта; приложението запазва времето от този час и показва на парцела до кога да не се жъне.
+1 point · %s	1 точка · %s
+My trail · 1 point	Следата ми · 1 точка
+Trail: 1 point	Следа: 1 точка
+Trail: 1 point · last %s	Следа: 1 точка · последна %s

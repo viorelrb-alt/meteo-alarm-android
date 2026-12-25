@@ -1,4 +1,4 @@
-Obecna wersja: v.2.347 · 26.12.2026
+Obecna wersja: v.2.348 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
 »@parcel Karencja|Po zabiegu działka pokazuje, do kiedy nie zbierać.
 »@map Mój ślad|Punkt co 10 minut.

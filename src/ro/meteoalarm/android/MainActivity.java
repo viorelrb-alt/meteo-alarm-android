@@ -87,6 +87,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private Bubble bubble;
 	/** v2.020 (Viorel): the parcel's Statistics inside the main screen. */
 	private android.widget.FrameLayout statsBox;
+	/** The screen's position, for the log (v2.348). */
+	private int orient;
 	private StatsPage stats;
 	/** v2.280: the crops of the parcel shown on the main screen. */
 	private CropUi statsCrops;
@@ -152,6 +154,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	@Override
 	protected void onCreate(Bundle b) {
 		super.onCreate(b);
+		orient = getResources().getConfiguration().orientation;
 		Fonts.init(this);
 		Intent st = getIntent();
 		Log.i(this, "APP", "pornită " + VERSION + " · " + Log.device() + " · Android " + android.os.Build.VERSION.RELEASE
@@ -1526,6 +1529,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	@Override
 	public void onConfigurationChanged(Configuration cfg) {
 		super.onConfigurationChanged(cfg);
+		orient = Log.turned(this, orient, cfg.orientation, "ecranul principal");
 		applySettings();
 		view.invalidate();
 		if (firstAsks != null) firstAsks.turned(); // v2.345

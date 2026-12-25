@@ -1,4 +1,4 @@
-Version actuelle : v.2.347 · 26.12.2026
+Version actuelle : v.2.348 · 26.12.2026
 » En bref, ce qu’apporte cette version :
 »@parcel Délai avant récolte|Après un traitement, la parcelle indique jusqu’à quand ne pas récolter.
 »@map Ma trace|Un point toutes les 10 minutes.

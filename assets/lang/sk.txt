@@ -2553,3 +2553,7 @@ From 0 to 365 days	Od 0 do 365 dní
 Pre-harvest interval active: harvest after 	Plynie ochranná lehota: zber po 
 d	d
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Ochranná lehota: dni z etikety prípravku; aplikácia uloží počasie z tej hodiny a pri pozemku ukáže, dokedy nezberať.
+1 point · %s	1 bod · %s
+My trail · 1 point	Moja stopa · 1 bod
+Trail: 1 point	Stopa: 1 bod
+Trail: 1 point · last %s	Stopa: 1 bod · posledný %s

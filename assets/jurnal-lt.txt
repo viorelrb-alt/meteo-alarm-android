@@ -1,4 +1,4 @@
-Dabartinė versija: v.2.347 · 26.12.2026
+Dabartinė versija: v.2.348 · 26.12.2026
 » Trumpai, ką atneša ši versija:
 »@parcel Laukimo laikas|Po purškimo sklypas rodo, iki kada neimti derliaus.
 »@map Mano pėdsakas|Taškas kas 10 minučių.

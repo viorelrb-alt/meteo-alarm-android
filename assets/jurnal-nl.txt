@@ -1,4 +1,4 @@
-Huidige versie: v.2.347 · 26.12.2026
+Huidige versie: v.2.348 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
 »@parcel Wachttijd|Na een behandeling toont het perceel tot wanneer niet geoogst mag worden.
 »@map Mijn spoor|Elke 10 minuten een punt.

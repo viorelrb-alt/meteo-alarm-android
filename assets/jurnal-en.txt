@@ -1,4 +1,4 @@
-Current version: v.2.347 · 26.12.2026
+Current version: v.2.348 · 26.12.2026
 » In short, what this version brings:
 »@parcel Pre-harvest interval|After a treatment the parcel shows until when not to harvest.
 »@map My trail|A point every 10 minutes.

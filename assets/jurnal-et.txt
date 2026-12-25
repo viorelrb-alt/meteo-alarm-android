@@ -1,4 +1,4 @@
-Praegune versioon: v.2.347 · 26.12.2026
+Praegune versioon: v.2.348 · 26.12.2026
 » Lühidalt, mida see versioon toob:
 »@parcel Ooteaeg|Pärast pritsimist näitab põld, mis ajani mitte koristada.
 »@map Minu jälg|Punkt iga 10 minuti järel.

@@ -370,7 +370,7 @@ public final class NavService extends Service {
 			text = (g.offRoute ? Tr.t("Off the way", "În afara traseului") : g.reversed ? Tr.t("Wrong direction", "Direcție greșită") : g.line(false) + (g.onWay().length() > 0 ? " " + g.onWay() : ""));
 		} else if (g == null && Nav.guiding.length() == 0 && !Double.isNaN(lastLa)) text = Tr.t("No way found: use the compass", "Fără traseu: folosește busola");
 		Trail tl = Nav.trail;
-		if (tl != null && tl.size() > 0) text += "\n" + String.format(java.util.Locale.US, Tr.t("Trail: %s points", "Urma: %s puncte"), tl.size());
+		if (tl != null && tl.size() > 0) text += "\n" + (tl.size() == 1 ? Tr.t("Trail: 1 point", "Urma: 1 punct") : String.format(java.util.Locale.US, Tr.t("Trail: %s points", "Urma: %s puncte"), NavPanel.many(tl.size())));
 		if (!Double.isNaN(lastLa)) text += "\nGPS " + Nav.coords(lastLa, lastLo);
 		b.setSmallIcon(R.drawable.ic_notify).setContentTitle(title).setContentText(text.replace("\n", " · "))
 				.setStyle(new Notification.BigTextStyle().bigText(text)).setContentIntent(open).setOngoing(true).setOnlyAlertOnce(true)

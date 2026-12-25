@@ -2487,3 +2487,7 @@ From 0 to 365 days	Од 0 до 365 дана
 Pre-harvest interval active: harvest after 	Каренца траје: жетва после 
 d	д
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Каренца: дани са етикете средства; апликација чува време тог сата и на парцели показује до када не жњети.
+1 point · %s	1 тачка · %s
+My trail · 1 point	Мој траг · 1 тачка
+Trail: 1 point	Траг: 1 тачка
+Trail: 1 point · last %s	Траг: 1 тачка · последња %s

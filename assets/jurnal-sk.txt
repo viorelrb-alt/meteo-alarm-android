@@ -1,4 +1,4 @@
-Súčasná verzia: v.2.347 · 26.12.2026
+Súčasná verzia: v.2.348 · 26.12.2026
 » Stručne, čo prináša táto verzia:
 »@parcel Ochranná lehota|Po ošetrení pozemok ukazuje, dokedy nezberať.
 »@map Moja stopa|Bod každých 10 minút.

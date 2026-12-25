@@ -2553,3 +2553,7 @@ From 0 to 365 days	0 és 365 nap között
 Pre-harvest interval active: harvest after 	Várakozási idő tart: betakarítás ez után: 
 d	n
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Várakozási idő: a szer címkéjén szereplő napok; az alkalmazás elmenti annak az órának az időjárását, és a parcellán mutatja, meddig nem szabad betakarítani.
+1 point · %s	1 pont · %s
+My trail · 1 point	Az én nyomvonalam · 1 pont
+Trail: 1 point	Nyomvonal: 1 pont
+Trail: 1 point · last %s	Nyomvonal: 1 pont · utolsó %s

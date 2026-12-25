@@ -2553,3 +2553,7 @@ From 0 to 365 days	Ó 0 go 365 lá
 Pre-harvest interval active: harvest after 	Eatramh roimh fhómhar fós ar siúl: bain an fómhar tar éis 
 d	l
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Eatramh roimh fhómhar: na laethanta ar lipéad an táirge; coinníonn an aip aimsir na huaire sin agus taispeánann sí ar an gceapach cé go dtí nach cóir an fómhar a bhaint.
+1 point · %s	1 phointe · %s
+My trail · 1 point	Mo rian · 1 phointe
+Trail: 1 point	Rian: 1 phointe
+Trail: 1 point · last %s	Rian: 1 phointe · an ceann deireanach %s

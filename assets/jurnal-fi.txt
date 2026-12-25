@@ -1,4 +1,4 @@
-Nykyinen versio: v.2.347 · 26.12.2026
+Nykyinen versio: v.2.348 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@parcel Varoaika|Käsittelyn jälkeen lohko näyttää, mihin asti ei saa korjata.
 »@map Jälkeni|Piste 10 minuutin välein.

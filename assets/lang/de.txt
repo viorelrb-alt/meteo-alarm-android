@@ -2553,3 +2553,7 @@ From 0 to 365 days	Von 0 bis 365 Tagen
 Pre-harvest interval active: harvest after 	Wartezeit läuft: Ernte nach dem 
 d	T
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Wartezeit: die Tage vom Etikett des Mittels; die App speichert das Wetter dieser Stunde und zeigt bei der Parzelle, bis wann nicht geerntet werden darf.
+1 point · %s	1 Punkt · %s
+My trail · 1 point	Meine Spur · 1 Punkt
+Trail: 1 point	Spur: 1 Punkt
+Trail: 1 point · last %s	Spur: 1 Punkt · zuletzt %s

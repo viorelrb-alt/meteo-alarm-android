@@ -1,4 +1,4 @@
-Versión actual: v.2.347 · 26.12.2026
+Versión actual: v.2.348 · 26.12.2026
 » En resumen, lo que trae esta versión:
 »@parcel Plazo de seguridad|Tras un tratamiento la parcela muestra hasta cuándo no cosechar.
 »@map Mi rastro|Un punto cada 10 minutos.

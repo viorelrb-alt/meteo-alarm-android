@@ -2487,3 +2487,7 @@ From 0 to 365 days	0 ile 365 gün arası
 Pre-harvest interval active: harvest after 	Bekleme süresi devam ediyor: hasat şu tarihten sonra: 
 d	g
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Hasat öncesi bekleme süresi: ürünün etiketindeki gün sayısı; uygulama o saatin hava durumunu kaydeder ve parselde ne zamana kadar hasat edilmeyeceğini gösterir.
+1 point · %s	1 nokta · %s
+My trail · 1 point	İzim · 1 nokta
+Trail: 1 point	İz: 1 nokta
+Trail: 1 point · last %s	İz: 1 nokta · son %s

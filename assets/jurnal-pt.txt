@@ -1,4 +1,4 @@
-Versão atual: v.2.347 · 26.12.2026
+Versão atual: v.2.348 · 26.12.2026
 » Em resumo, o que traz esta versão:
 »@parcel Intervalo de segurança|Depois de um tratamento a parcela mostra até quando não colher.
 »@map O meu rasto|Um ponto a cada 10 minutos.

@@ -84,8 +84,12 @@ public final class PlacesActivity extends Activity {
 	private String highlight;
 	private Texts texts;
 
+	/** The screen's position, for the log (v2.348). */
+	private int orient;
+
 	@Override
 	protected void onCreate(Bundle b) {
+		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
 		prefs = Fetcher.prefs(this);
 		Theme.pal = prefs.getInt("palette", 0);
@@ -1212,6 +1216,7 @@ public final class PlacesActivity extends Activity {
 	@Override
 	public void onConfigurationChanged(android.content.res.Configuration nc) {
 		super.onConfigurationChanged(nc);
+		orient = Log.turned(this, orient, nc.orientation, "localități: " + mode);
 		// The screen turned: the list is laid out again, the map keeps its place and search.
 		if ("map".equals(mode)) {
 			if (mapBottom != null) mapBottom.setLayoutParams(bottomLp());
