@@ -1,8 +1,10 @@
-Praegune versioon: v.2.343 · 25.12.2026
+Praegune versioon: v.2.344 · 25.12.2026
 » Lühidalt, mida see versioon toob:
 »@map Minu jälg|Punkt iga 10 minuti järel.
 »@map Juhitud tagasitee|Tagasi mööda oma jälge.
 »@map Salvestatud ala|Töötab ilma internetita, reljeefiga.
+»@share Saada rakendus|Lühem tekst ja pilt.
+»@log Logi|E-kirjaga läheb otse autorile.
 =- Kujundus|Tõeline hajumine kerivate kastide servades, aken Asulate loendid on läbipaistmatu, kompass avab alati sinu tegeliku asukoha.
 »? Vaata kõiki üksikasju|Üksikasjad · v.2.334
 »» Lühidalt, mida toovad versioonid 2.280 – 2.334:

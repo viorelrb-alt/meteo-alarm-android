@@ -1,8 +1,10 @@
-Dabartinė versija: v.2.343 · 25.12.2026
+Dabartinė versija: v.2.344 · 25.12.2026
 » Trumpai, ką atneša ši versija:
 »@map Mano pėdsakas|Taškas kas 10 minučių.
 »@map Vedamas grįžimas|Atgal savo pėdsaku.
 »@map Išsaugota zona|Veikia be interneto, su reljefu.
+»@share Siųsti programėlę|Trumpesnis tekstas ir paveikslėlis.
+»@log Žurnalas|El. paštu keliauja tiesiai autoriui.
 =- Dizainas|Tikras išblukimas slenkamų langelių pakraščiuose, langas Gyvenviečių sąrašai yra nepermatomas, kompasas visada atveria tikrąją tavo vietą.
 »? Žiūrėti visas detales|Detalės · v.2.334
 »» Trumpai, ką atneša 2.280 – 2.334 versijos:

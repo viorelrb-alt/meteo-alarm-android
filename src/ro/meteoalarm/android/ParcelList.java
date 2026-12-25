@@ -166,6 +166,10 @@ final class ParcelList {
 				}
 			}));
 		}
+		// v2.344: on a narrow phone the five buttons left no room for "Parcele": they stand a little closer.
+		if (!select && act.getResources().getConfiguration().screenWidthDp < 410)
+			for (int i = 0; i < hdr.getChildCount(); i++)
+				if (hdr.getChildAt(i) instanceof UiKit.IconView) hdr.getChildAt(i).getLayoutParams().width = k.px(44);
 		final ScrollView sv = new ScrollView(act);
 		listSv = sv;
 		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
@@ -197,7 +201,15 @@ final class ParcelList {
 					host.add();
 				}
 			});
-			e.addView(add, k.lp(-1, -2, 12));
+			// v2.344 (Viorel 25.12): in landscape the button is as wide as its words.
+			android.content.res.Configuration cf = add.getResources().getConfiguration();
+			boolean wide = cf.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+			LinearLayout.LayoutParams al = k.lp(wide ? -2 : -1, -2, 12);
+			if (wide) {
+				al.gravity = android.view.Gravity.CENTER_HORIZONTAL;
+				add.setPadding(add.getPaddingLeft() * 2, add.getPaddingTop(), add.getPaddingRight() * 2, add.getPaddingBottom());
+			}
+			e.addView(add, al);
 			inner.addView(e);
 		}
 		TextView note = k.text(select ? Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
@@ -241,7 +253,7 @@ final class ParcelList {
 
 	private TextView title(String t) {
 		TextView v = k.line(t, 22, k.ink, true);
-		v.setPadding(k.px(8), 0, k.px(8), 0);
+		v.setPadding(k.px(2), 0, k.px(2), 0);
 		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
 		return v;
 	}

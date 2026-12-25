@@ -314,9 +314,7 @@ destruction	разрушения
 great destruction	большие разрушения
 very great destruction	очень большие разрушения
 complete destruction	полное разрушение
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: погода, метеопредупреждения и землетрясения там, где вы, бесплатно и без рекламы.
 Download the app (Android):	Скачать приложение (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Откройте скачанный файл и установите его. Телефон может предупредить, что приложение не из Google Play: выберите «Всё равно установить». Затем приложение обновляется само с GitHub.
 All versions:	Все версии:
 Send the app	Отправить приложение
 Right edge	Правый край
@@ -2477,3 +2475,10 @@ Make the sheet smaller	Уменьшить окно
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android показывает погоду там, где ты находишься, официальные предупреждения и, когда нужно, аварийную навигацию, работающую без интернета.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	В аварийной ситуации навигация ведёт к ближайшему населённому пункту и каждые 10 минут сохраняет точку твоего следа, чтобы ты мог вернуться; сохранённая зона с рельефом работает без интернета.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Линия вверху нижнего поля уменьшает его: потяни её вниз или коснись, и карта увеличится; потяни вверх, чтобы увидеть всё.
+Meteo Alarm: more than the weather.	Meteo Alarm: больше, чем погода.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Предупреждения, землетрясения, дневник посевов и аварийная навигация без интернета. Бесплатно, без рекламы.
+The log holds your towns and position. By email it goes to the app's author.	В журнале есть ваши населённые пункты и местоположение. По почте он уходит автору приложения.
+A picture of the app goes with it.	Вместе отправляется картинка приложения.
+By email, the author's address is already filled in.	В письме адрес автора уже указан.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Помогите нам её проверить: установите и время от времени присылайте нам журнал или идеи новых функций.
+If your phone warns you, choose “Install anyway”.	Если телефон предупредит, выберите «Всё равно установить».

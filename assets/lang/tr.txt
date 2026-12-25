@@ -314,9 +314,7 @@ destruction	yıkım
 great destruction	büyük yıkım
 very great destruction	çok büyük yıkım
 complete destruction	tam yıkım
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: bulunduğunuz yerin havası, hava uyarıları ve depremler; ücretsiz ve reklamsız.
 Download the app (Android):	Uygulamayı indirin (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	İndirilen dosyayı açın ve yükleyin. Telefon, uygulamanın Google Play'den gelmediği konusunda uyarabilir: "Yine de yükle"yi seçin. Uygulama daha sonra kendini GitHub'dan günceller.
 All versions:	Tüm sürümler:
 Send the app	Uygulamayı gönder
 Right edge	Sağ kenar
@@ -2477,3 +2475,10 @@ Make the sheet smaller	Pencereyi küçült
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android bulunduğun yerdeki havayı, resmî uyarıları ve gerektiğinde internetsiz çalışan bir acil durum navigasyonunu gösterir.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Acil durumda navigasyon seni en yakın yerleşime götürür ve geri dönebilmen için her 10 dakikada izinden bir nokta kaydeder; kaydedilen bölge, rölyefiyle birlikte internetsiz çalışır.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Alt kutunun üstündeki çizgi onu küçültür: aşağı sürükle veya dokun, harita büyür; her şeyi görmek için yukarı sürükle.
+Meteo Alarm: more than the weather.	Meteo Alarm: hava durumundan fazlası.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Uyarılar, depremler, ürün günlüğü ve internetsiz acil durum navigasyonu. Ücretsiz, reklamsız.
+The log holds your towns and position. By email it goes to the app's author.	Günlük, yerleşimlerinizi ve konumunuzu içerir. E-postayla uygulamanın yazarına ulaşır.
+A picture of the app goes with it.	Yanında uygulamanın bir resmi de gider.
+By email, the author's address is already filled in.	E-postada yazarın adresi hazır yazılıdır.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Test etmemize yardım edin: kurun ve ara sıra günlüğü veya yeni özellik fikirlerini bize gönderin.
+If your phone warns you, choose “Install anyway”.	Telefonunuz uyarırsa “Yine de yükle”yi seçin.

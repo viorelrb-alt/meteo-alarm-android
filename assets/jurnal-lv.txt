@@ -1,8 +1,10 @@
-Pašreizējā versija: v.2.343 · 25.12.2026
+Pašreizējā versija: v.2.344 · 25.12.2026
 » Īsumā, ko sniedz šī versija:
 »@map Mana pēda|Punkts ik pēc 10 minūtēm.
 »@map Vadīta atgriešanās|Atpakaļ pa savu pēdu.
 »@map Saglabātā zona|Darbojas bez interneta, ar reljefu.
+»@share Sūtīt lietotni|Īsāks teksts un attēls.
+»@log Žurnāls|E-pastā nonāk tieši pie autora.
 =- Dizains|Īsta izbalēšana ritināmo lodziņu malās, logs Apdzīvoto vietu saraksti ir necaurspīdīgs, kompass vienmēr atver tavu īsto atrašanās vietu.
 »? Skatīt visas detaļas|Detaļas · v.2.334
 »» Īsumā, ko sniedz versijas 2.280 – 2.334:

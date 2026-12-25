@@ -359,9 +359,7 @@ great destruction	große Zerstörung
 very great destruction	sehr große Zerstörung
 complete destruction	völlige Zerstörung
 The phone's own language is in the list too.	Auch die Sprache des Telefons ist in der Liste.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: Wetter, Unwetterwarnungen und Erdbeben dort, wo du bist, kostenlos und ohne Werbung.
 Download the app (Android):	App herunterladen (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Öffne die heruntergeladene Datei und installiere sie. Das Telefon warnt vielleicht, dass die App nicht aus Google Play stammt: wähle „Trotzdem installieren“. Danach aktualisiert sich die App selbst über GitHub.
 All versions:	Alle Versionen:
 Send the app	App senden
 Right edge	Rechter Rand
@@ -2543,3 +2541,10 @@ Make the sheet smaller	Fenster verkleinern
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android zeigt das Wetter dort, wo du bist, die offiziellen Warnungen und, wenn du es brauchst, eine Notfallnavigation, die ohne Internet funktioniert.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Im Notfall führt dich die Navigation zum nächsten Ort und speichert alle 10 Minuten einen Punkt deiner Spur, damit du zurückfindest; das gespeicherte Gebiet mit Relief funktioniert ohne Internet.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Die Linie oben am unteren Feld macht es klein: Zieh sie nach unten oder tippe darauf, dann wird die Karte größer; zieh sie nach oben, um alles zu sehen.
+Meteo Alarm: more than the weather.	Meteo Alarm: mehr als das Wetter.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Warnungen, Erdbeben, ein Anbautagebuch und Notfallnavigation ohne Internet. Kostenlos, ohne Werbung.
+The log holds your towns and position. By email it goes to the app's author.	Das Protokoll enthält deine Orte und Position. Per E-Mail geht es an den Autor der App.
+A picture of the app goes with it.	Ein Bild der App wird mitgeschickt.
+By email, the author's address is already filled in.	Bei E-Mail ist die Adresse des Autors schon eingetragen.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Hilf uns beim Testen: installiere die App und schick uns ab und zu das Protokoll oder Ideen für neue Funktionen.
+If your phone warns you, choose “Install anyway”.	Wenn das Telefon warnt, wähle „Trotzdem installieren“.

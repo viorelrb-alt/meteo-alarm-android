@@ -1,8 +1,10 @@
-Version actuelle : v.2.343 · 25.12.2026
+Version actuelle : v.2.344 · 25.12.2026
 » En bref, ce qu’apporte cette version :
 »@map Ma trace|Un point toutes les 10 minutes.
 »@map Retour guidé|Retour par ta propre trace.
 »@map Zone enregistrée|Fonctionne sans internet, avec le relief.
+»@share Envoyer l'application|Texte plus court et une image.
+»@log Journal|Par e-mail, il va directement à l'auteur.
 =- Design|Vrai fondu aux bords des boîtes qui défilent, la fenêtre Listes de localités est opaque, la boussole ouvre toujours ta position réelle.
 »? Voir tous les détails|Détails · v.2.334
 »» En bref, ce qu’apportent les versions 2.280 – 2.334 :

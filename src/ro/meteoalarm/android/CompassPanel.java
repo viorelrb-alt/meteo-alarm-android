@@ -542,7 +542,7 @@ final class CompassPanel extends View {
 			r.set(left + i * (bw + g), y, left + i * (bw + g) + bw, y + h);
 			boolean on = i == 1 && showTowns;
 			boolean red = i == 2;
-			int fg = on ? 0xFFFFFFFF : red ? 0xFF1A0A0A : ink;
+			int fg = on ? page : red ? 0xFF1A0A0A : ink;
 			if (red) {
 				fill(c, dark ? 0xFFF87171 : 0xFFE0524E);
 				c.drawRoundRect(r, h / 2, h / 2, p);

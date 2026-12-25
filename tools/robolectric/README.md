@@ -31,3 +31,7 @@ Writes `/tmp/a-1main.png` (the window) and `/tmp/a-2pick.png` (the "Add a countr
 Ecrane: pos, nav, trail, ret-ok, ret-verify, ret-dev, stop. `TILES` = folder cu plăci de relief (opțional).
 La prima rulare copiază jar-ul android-all 13: `mvn -B dependency:copy -Dartifact=org.robolectric:android-all-instrumented:13-robolectric-9030017-i7 -DoutputDirectory=lib`.
 Nu desenează GPS, busolă, descărcări reale, TalkBack.
+
+## The picture of "Send the app" and the Log window (v2.344)
+- `share-picture.sh WORKDIR` makes `assets/share_ro.jpg` / `share_en.jpg` from three screens drawn with sample data (see the script).
+- `ShareSendTest` checks what "Send the app" hands to the other app (text and picture); `LogShotTest` draws the Log window.

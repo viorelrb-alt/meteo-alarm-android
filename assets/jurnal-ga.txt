@@ -1,8 +1,10 @@
-Leagan reatha: v.2.343 · 25.12.2026
+Leagan reatha: v.2.344 · 25.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »@map Mo rian|Pointe gach 10 nóiméad.
 »@map Filleadh treoraithe|Ar ais ar do rian féin.
 »@map Limistéar sábháilte|Oibríonn gan idirlíon, le hurlabhra.
+»@share Seol an aip|Téacs níos giorra agus pictiúr.
+»@log Logchomhad|Ar ríomhphost téann sé díreach chuig an údar.
 =- Dearadh|Céimniú fíor ag imill na mbosca scrollaithe, tá fuinneog Liostaí bailte as cuimse, osclaíonn an compás do shuíomh fíor i gcónaí.
 »? Féach ar gach sonra|Sonraí · v.2.334
 »» Go hachomair, cad a thugann leaganacha 2.280 – 2.334:

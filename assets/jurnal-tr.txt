@@ -1,8 +1,10 @@
-Geçerli sürüm: v.2.343 · 25.12.2026
+Geçerli sürüm: v.2.344 · 25.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@map İzim|Her 10 dakikada bir nokta.
 »@map Yönlendirmeli dönüş|Kendi izinden geri.
 »@map Kayıtlı bölge|İnternetsiz çalışır, rölyefle birlikte.
+»@share Uygulamayı gönder|Daha kısa metin ve bir resim.
+»@log Günlük|E-postayla doğrudan yazara gider.
 =- Tasarım|Kayan kutuların kenarlarında gerçek solma, Yerleşim listeleri penceresi opak, pusula her zaman gerçek konumunu açar.
 »? Tüm ayrıntıları gör|Ayrıntılar · v.2.334
 »» Kısaca, 2.280 – 2.334 sürümlerinin getirdikleri:

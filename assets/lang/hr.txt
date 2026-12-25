@@ -359,9 +359,7 @@ great destruction	velika razaranja
 very great destruction	vrlo velika razaranja
 complete destruction	potpuno razaranje
 The phone's own language is in the list too.	Na popisu je i jezik telefona.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: vrijeme, upozorenja na vremenske prilike i potresi ondje gdje jeste, besplatno i bez oglasa.
 Download the app (Android):	Preuzmite aplikaciju (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Otvorite preuzetu datoteku i instalirajte je. Telefon možda upozori da aplikacija nije s Google Playa: odaberite „Ipak instaliraj”. Zatim se aplikacija sama ažurira s GitHuba.
 All versions:	Sve verzije:
 Send the app	Pošalji aplikaciju
 Right edge	Desni rub
@@ -2543,3 +2541,10 @@ Make the sheet smaller	Smanji prozor
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android prikazuje vrijeme tamo gdje jesi, službena upozorenja i, kad ti zatreba, hitnu navigaciju koja radi bez interneta.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	U nuždi te navigacija vodi do najbližeg naselja i svakih 10 minuta sprema točku tvog traga, da se možeš vratiti; spremljeno područje s reljefom radi bez interneta.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Crta na vrhu donjeg okvira smanjuje ga: povuci je prema dolje ili je dodirni i karta se povećava; povuci je prema gore da vidiš sve.
+Meteo Alarm: more than the weather.	Meteo Alarm: više od vremena.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Upozorenja, potresi, dnevnik usjeva i navigacija u nuždi bez interneta. Besplatno, bez oglasa.
+The log holds your towns and position. By email it goes to the app's author.	Dnevnik sadrži vaša mjesta i položaj. E-poštom ide autoru aplikacije.
+A picture of the app goes with it.	Uz to se šalje i slika aplikacije.
+By email, the author's address is already filled in.	Kod e-pošte adresa autora već je upisana.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Pomozite nam testirati: instalirajte je i s vremena na vrijeme pošaljite nam dnevnik ili ideje za nove funkcije.
+If your phone warns you, choose “Install anyway”.	Ako vas telefon upozori, odaberite „Svejedno instaliraj”.

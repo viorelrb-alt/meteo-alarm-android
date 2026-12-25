@@ -359,9 +359,7 @@ great destruction	nagy pusztulás
 very great destruction	nagyon nagy pusztulás
 complete destruction	teljes pusztulás
 The phone's own language is in the list too.	A listában a telefon nyelve is szerepel.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: az időjárás, az időjárási figyelmeztetések és a földrengések ott, ahol vagy, ingyen és reklám nélkül.
 Download the app (Android):	Töltsd le az alkalmazást (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Nyisd meg a letöltött fájlt, és telepítsd. A telefon figyelmeztethet, hogy az alkalmazás nem a Google Playről származik: válaszd a „Telepítés mégis” lehetőséget. Utána az alkalmazás magától frissül a GitHubról.
 All versions:	Minden verzió:
 Send the app	Alkalmazás küldése
 Right edge	Jobb szél
@@ -2543,3 +2541,10 @@ Make the sheet smaller	Ablak kicsinyítése
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	A Meteo Alarm Android megmutatja az időjárást ott, ahol vagy, a hivatalos figyelmeztetéseket és szükség esetén egy internet nélkül is működő vészhelyzeti navigációt.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Vészhelyzetben a navigáció a legközelebbi településre vezet, és 10 percenként elment egy pontot a nyomodból, hogy visszatalálj; a mentett terület domborzattal együtt internet nélkül is működik.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Az alsó doboz tetején lévő vonal kicsinyíti: húzd lefelé vagy koppints rá, és a térkép nő; húzd felfelé, hogy mindent lásd.
+Meteo Alarm: more than the weather.	Meteo Alarm: több, mint időjárás.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Riasztások, földrengések, növénytermesztési napló és vészhelyzeti navigáció internet nélkül. Ingyenes, reklámmentes.
+The log holds your towns and position. By email it goes to the app's author.	A napló tartalmazza a településeidet és a helyzetedet. E-mailben az alkalmazás szerzőjéhez jut.
+A picture of the app goes with it.	Az alkalmazás egy képe is elmegy vele.
+By email, the author's address is already filled in.	E-mailnél a szerző címe már ki van töltve.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Segíts tesztelni: telepítsd, és időnként küldd el nekünk a naplót vagy az új funkciókra vonatkozó ötleteidet.
+If your phone warns you, choose “Install anyway”.	Ha a telefon figyelmeztet, válaszd a „Telepítés mindenképp” lehetőséget.

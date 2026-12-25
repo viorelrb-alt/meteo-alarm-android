@@ -359,9 +359,7 @@ great destruction	qerda kbira
 very great destruction	qerda kbira ħafna
 complete destruction	qerda totali
 The phone's own language is in the list too.	Il-lingwa tat-telefown stess tinsab ukoll fil-lista.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: it-temp, it-twissijiet tat-temp u t-terremoti fejn tinsab, b'xejn u mingħajr reklami.
 Download the app (Android):	Niżżel l-app (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Iftaħ il-fajl imniżżel u installah. It-telefown jista' jwissik li l-app ma tiġix minn Google Play: agħżel "Installa xorta". Imbagħad l-app taġġorna lilha nfisha minn GitHub.
 All versions:	Il-verżjonijiet kollha:
 Send the app	Ibgħat l-app
 Right edge	Tarf tal-lemin
@@ -2543,3 +2541,10 @@ Make the sheet smaller	Żgħir it-tieqa
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android juri t-temp fejn int, twissijiet uffiċjali u, meta jkollok bżonn, navigazzjoni ta’ emerġenza li taħdem mingħajr internet.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	F’emerġenza, in-navigazzjoni twassalek lejn l-eqreb belt u żżomm punt tal-marka tiegħek kull 10 minuti, biex tkun tista’ terġa’ lura; iż-żona ssejvjata, bir-rilievo tagħha, taħdem mingħajr internet.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Il-linja fuq nett tal-kaxxa t’isfel tnaqqasha: ġorrha l-isfel jew żomm it-tapp u l-mapep jikber; ġorrha ’l fuq biex tara kollox.
+Meteo Alarm: more than the weather.	Meteo Alarm: aktar mit-temp.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Twissijiet, terremoti, djarju tal-uċuħ tar-raba' u navigazzjoni ta' emerġenza mingħajr internet. B'xejn, mingħajr reklami.
+The log holds your towns and position. By email it goes to the app's author.	Il-log fih il-lokalitajiet u l-pożizzjoni tiegħek. Bl-email jasal għand l-awtur tal-app.
+A picture of the app goes with it.	Tintbagħat ukoll stampa tal-app.
+By email, the author's address is already filled in.	Fl-email l-indirizz tal-awtur diġà mimli.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Għinna nittestjawha: installaha u kultant ibgħatilna l-log jew ideat għal funzjonijiet ġodda.
+If your phone warns you, choose “Install anyway”.	Jekk it-telefon iwissik, agħżel “Installa xorta waħda”.

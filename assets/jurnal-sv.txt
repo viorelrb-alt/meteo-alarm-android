@@ -1,8 +1,10 @@
-Nuvarande version: v.2.343 · 25.12.2026
+Nuvarande version: v.2.344 · 25.12.2026
 » Kort sagt, vad den här versionen ger:
 »@map Mitt spår|En punkt var 10:e minut.
 »@map Guidad återfärd|Tillbaka längs ditt eget spår.
 »@map Sparat område|Fungerar utan internet, med terräng.
+»@share Skicka appen|Kortare text och en bild.
+»@log Logg|Via e-post går den direkt till utvecklaren.
 =- Design|Äkta toning vid kanterna på rullande rutor, fönstret Ortslistor är ogenomskinligt, kompassen öppnar alltid din verkliga position.
 »? Visa alla detaljer|Detaljer · v.2.334
 »» Kort sagt, vad version 2.280 – 2.334 ger:

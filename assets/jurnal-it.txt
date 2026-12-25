@@ -1,8 +1,10 @@
-Versione attuale: v.2.343 · 25.12.2026
+Versione attuale: v.2.344 · 25.12.2026
 » In breve, cosa porta questa versione:
 »@map La mia traccia|Un punto ogni 10 minuti.
 »@map Ritorno guidato|Indietro sulla tua traccia.
 »@map Zona salvata|Funziona senza internet, con il rilievo.
+»@share Invia l'app|Testo più breve e un'immagine.
+»@log Registro|Per e-mail va direttamente all'autore.
 =- Design|Vera dissolvenza ai bordi delle caselle che scorrono, la finestra Liste di località è opaca, la bussola apre sempre la tua posizione reale.
 »? Vedi tutti i dettagli|Dettagli · v.2.334
 »» In breve, cosa portano le versioni 2.280 – 2.334:

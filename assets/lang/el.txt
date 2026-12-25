@@ -359,9 +359,7 @@ great destruction	μεγάλες καταστροφές
 very great destruction	πολύ μεγάλες καταστροφές
 complete destruction	ολική καταστροφή
 The phone's own language is in the list too.	Στη λίστα είναι και η γλώσσα του τηλεφώνου.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: ο καιρός, οι προειδοποιήσεις καιρού και οι σεισμοί εκεί που είστε, δωρεάν και χωρίς διαφημίσεις.
 Download the app (Android):	Κατεβάστε την εφαρμογή (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Ανοίξτε το αρχείο που κατεβάσατε και εγκαταστήστε το. Το τηλέφωνο μπορεί να προειδοποιήσει ότι η εφαρμογή δεν προέρχεται από το Google Play: επιλέξτε «Εγκατάσταση ούτως ή άλλως». Μετά η εφαρμογή ενημερώνεται μόνη της από το GitHub.
 All versions:	Όλες οι εκδόσεις:
 Send the app	Αποστολή εφαρμογής
 Right edge	Δεξιά άκρη
@@ -2543,3 +2541,10 @@ Make the sheet smaller	Σμίκρυνση παραθύρου
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Το Meteo Alarm Android δείχνει τον καιρό εκεί που βρίσκεσαι, τις επίσημες προειδοποιήσεις και, όταν το χρειάζεσαι, μια πλοήγηση έκτακτης ανάγκης που λειτουργεί χωρίς ίντερνετ.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Σε έκτακτη ανάγκη, η πλοήγηση σε οδηγεί στην πιο κοντινή πόλη και αποθηκεύει ένα σημείο του ίχνους σου κάθε 10 λεπτά, ώστε να βρεις τον δρόμο της επιστροφής· η αποθηκευμένη περιοχή, με το ανάγλυφό της, λειτουργεί χωρίς ίντερνετ.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Η γραμμή στην κορυφή του κάτω πλαισίου το μικραίνει: σύρε την προς τα κάτω ή άγγιξέ την και ο χάρτης μεγαλώνει· σύρε την προς τα πάνω για να τα δεις όλα.
+Meteo Alarm: more than the weather.	Meteo Alarm: κάτι παραπάνω από τον καιρό.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Προειδοποιήσεις, σεισμοί, ημερολόγιο καλλιεργειών και πλοήγηση έκτακτης ανάγκης χωρίς internet. Δωρεάν, χωρίς διαφημίσεις.
+The log holds your towns and position. By email it goes to the app's author.	Το ημερολόγιο περιέχει τους τόπους και τη θέση σας. Με email πηγαίνει στον δημιουργό της εφαρμογής.
+A picture of the app goes with it.	Μαζί στέλνεται και μια εικόνα της εφαρμογής.
+By email, the author's address is already filled in.	Στο email η διεύθυνση του δημιουργού είναι ήδη συμπληρωμένη.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Βοηθήστε μας να τη δοκιμάσουμε: εγκαταστήστε την και στέλνετέ μας πότε πότε το ημερολόγιο ή ιδέες για νέες λειτουργίες.
+If your phone warns you, choose “Install anyway”.	Αν το τηλέφωνο σας προειδοποιήσει, επιλέξτε «Εγκατάσταση παρ’ όλα αυτά».

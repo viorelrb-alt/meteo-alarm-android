@@ -387,9 +387,10 @@ final class SettingsPanel extends FrameLayout {
 		closeX.setBackground(Glass.closeIcon(dark, dp));
 		headLine.setBackgroundColor(Glass.edge(dark));
 		GradientDrawable pb = Glass.panelBg(dark, 30 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.86f : 0.92f)); // v2.108 (Viorel): more matte, readable over the earthquake page; v5.22 (Viorel): frosted glass, the screen shows through
+		// v2.344: in landscape the screen stays sharp round the menu, so the menu itself is opaque.
+		pb.setColor(Glass.alpha(Theme.page(dark), land ? 1f : dark ? 0.86f : 0.92f)); // v2.108 (Viorel): more matte, readable over the earthquake page; v5.22 (Viorel): frosted glass, the screen shows through
 		// v5.40 (Viorel): on a tablet the screen around stays sharp, the panel draws its own frosted glass.
-		panel.setBackground(TextSize.tablet(getContext()) ? Glass.frostBg(panel, 30 * dp, dark, dp, false) : pb);
+		panel.setBackground(TextSize.tablet(getContext()) && !land ? Glass.frostBg(panel, 30 * dp, dark, dp, false) : pb);
 		GradientDrawable fb = new GradientDrawable();
 		fb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.8f : 0.86f));
 		fb.setCornerRadii(new float[] { 0, 0, 0, 0, 30 * dp, 30 * dp, 30 * dp, 30 * dp });
@@ -416,7 +417,7 @@ final class SettingsPanel extends FrameLayout {
 				addView(foot, new LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT));
 			}
 			GradientDrawable fl = new GradientDrawable();
-			fl.setColor(Glass.alpha(Theme.page(dark), dark ? 0.92f : 0.95f));
+			fl.setColor(Theme.page(dark));
 			fl.setCornerRadius(28 * dp);
 			fl.setStroke(Math.max(1, (int) dp), Glass.edge(dark));
 			foot.setBackground(fl);
@@ -605,7 +606,8 @@ final class SettingsPanel extends FrameLayout {
 		}
 		LinearLayout tx = new LinearLayout(c);
 		tx.setOrientation(LinearLayout.VERTICAL);
-		TextView t = role("head", text(c, 16 * zk, true));
+		TextView t = text(c, 16 * zk, true);
+		if (!narrow()) role("head", t); // in a narrow column the name takes a second line instead
 		t.setText(head);
 		t.setTextColor(ink());
 		tx.addView(t);
@@ -716,7 +718,21 @@ final class SettingsPanel extends FrameLayout {
 	/** A row with a choice of 2–3 short options at the right (°C / °F, 12 h / 24 h). */
 	void segmented(String icon, String head, String[] opts, int sel, Choice ch) {
 		sep();
-		row(icon, head, null, seg(opts, sel, ch, false), false, null);
+		if (!narrow()) {
+			row(icon, head, null, seg(opts, sel, ch, false), false, null);
+			return;
+		}
+		// v2.344 (Viorel 25.12): two columns with large text: the choice under the name, nothing cut.
+		row(icon, head, null, null, false, null);
+		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+		l.leftMargin = l.rightMargin = px(4);
+		l.bottomMargin = px(10);
+		card.addView(seg(opts, sel, ch, true), l);
+	}
+
+	/** v2.344: two columns on a phone too narrow for them at this text size. */
+	private boolean narrow() {
+		return land && two && !TextSize.tablet(getContext()) && getResources().getConfiguration().screenWidthDp / zk < 700;
 	}
 
 	/** The options as a pill of segments, the chosen one filled; WIDE: across the whole width. */
@@ -1186,6 +1202,7 @@ final class SettingsPanel extends FrameLayout {
 		ViewGroup tp = (ViewGroup) footTitle.getParent();
 		if (tp != null) tp.removeView(footTitle);
 		if (footMode == 1) {
+			footTitle.setTextSize(12.5f * Math.min(zk, 1f));
 			floatBar();
 			return;
 		}
@@ -1231,6 +1248,8 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	void footRow(String[] icons, String[] labels, final Runnable[] taps) {
+		// v2.344 (Viorel 25.12): the floating bar of the landscape keeps its size with large text (it ran off the screen).
+		float fz = footMode == 1 ? Math.min(zk, 1f) : zk;
 		LinearLayout r = footMode == 2 && oneRow != null ? oneRow : new LinearLayout(getContext());
 		r.setGravity(footMode == 2 ? Gravity.CENTER_VERTICAL : Gravity.TOP);
 		for (int i = 0; i < icons.length; i++) {
@@ -1239,7 +1258,7 @@ final class SettingsPanel extends FrameLayout {
 			col.setOrientation(LinearLayout.VERTICAL);
 			col.setGravity(Gravity.CENTER_HORIZONTAL);
 			col.setPadding(px(2), px(5), px(2), px(5));
-			int is = px(26 * zk);
+			int is = px(26 * fz);
 			LinearLayout ic = new LinearLayout(getContext());
 			ic.setGravity(Gravity.CENTER);
 			// v5.20 (Viorel): the bar's animated icons (Export / Import: one icon with both arrows).
@@ -1248,7 +1267,7 @@ final class SettingsPanel extends FrameLayout {
 				if (j > 0) {
 					View ch = new View(getContext());
 					ch.setBackground(new LineIcon("chevron", dim()));
-					ic.addView(ch, new LinearLayout.LayoutParams(px(13 * zk), px(13 * zk)));
+					ic.addView(ch, new LinearLayout.LayoutParams(px(13 * fz), px(13 * fz)));
 				}
 				View v = new View(getContext());
 				boolean on = icons[i].equals(footOn);
@@ -1299,7 +1318,7 @@ final class SettingsPanel extends FrameLayout {
 						taps[k].run();
 					}
 				});
-				if (footMode == 1) compact.addView(cell, new LinearLayout.LayoutParams(px(46 * zk), ViewGroup.LayoutParams.WRAP_CONTENT));
+				if (footMode == 1) compact.addView(cell, new LinearLayout.LayoutParams(px(46 * fz), ViewGroup.LayoutParams.WRAP_CONTENT));
 				else compact.addView(cell, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 			}
 		}
@@ -1372,6 +1391,26 @@ final class SettingsPanel extends FrameLayout {
 		floatShow();
 	}
 
+	/** v2.344 (25.12): the floating bar stays inside the window: its icons take only the room there is. */
+	private void fitFloat(int room) {
+		if (compact == null || compact.getChildCount() == 0) return;
+		boolean was = footOpen;
+		footOpen = true;
+		floatShow();
+		int any = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
+		foot.measure(any, any);
+		int over = foot.getMeasuredWidth() - room, n = compact.getChildCount();
+		if (over > 0)
+			for (int i = 0; i < n; i++) {
+				View cell = compact.getChildAt(i);
+				ViewGroup.LayoutParams cp = cell.getLayoutParams();
+				cp.width = Math.max(px(32), cp.width - (over + n - 1) / n);
+				cell.setLayoutParams(cp);
+			}
+		footOpen = was;
+		floatShow();
+	}
+
 	private void floatShow() {
 		if (moreBtn == null) return;
 		moreBtn.setVisibility(footOpen ? GONE : VISIBLE);
@@ -1391,6 +1430,8 @@ final class SettingsPanel extends FrameLayout {
 		if (tab) w = Math.min(sw - 2 * m, Math.round(430 * dp * zk));
 		// v2.190 (Viorel): landscape (phone and tablet): at the left edge; two columns only as wide as they need.
 		if (land) w = Math.min(sw - 2 * m - px(30), Math.round((two ? 760 : (tab ? 430 : 400)) * dp * zk));
+		// v2.344 (Viorel 25.12): on a phone the two columns take the whole width the screen gives.
+		if (land && two && !tab) w = Math.min(sw - 2 * m, Math.round(1000 * dp * zk));
 		boolean left = tab || land;
 		LayoutParams lp = (LayoutParams) panel.getLayoutParams();
 		lp.width = w;
@@ -1405,6 +1446,7 @@ final class SettingsPanel extends FrameLayout {
 			fl.bottomMargin = m + px(12);
 			foot.setLayoutParams(fl);
 			foot.bringToFront();
+			fitFloat(w - px(24));
 		}
 		cgrip.setVisibility(land ? VISIBLE : GONE);
 		twoBtn.setVisibility(land && !two ? VISIBLE : GONE);
@@ -1444,7 +1486,7 @@ final class SettingsPanel extends FrameLayout {
 			cgrip.setContentDescription(two ? ro.meteoalarm.android.core.Tr.t("One column", "O coloană") : ro.meteoalarm.android.core.Tr.t("Two columns", "Două coloane"));
 			LayoutParams gl = (LayoutParams) cgrip.getLayoutParams();
 			gl.gravity = Gravity.LEFT | Gravity.CENTER_VERTICAL;
-			gl.leftMargin = m + w - px(4);
+			gl.leftMargin = Math.min(m + w - px(4), sw - px(22)); // v2.344: stays on the screen
 			cgrip.setLayoutParams(gl);
 		}
 		if (!open) {

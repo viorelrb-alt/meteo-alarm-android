@@ -1,8 +1,10 @@
-Verżjoni attwali: v.2.343 · 25.12.2026
+Verżjoni attwali: v.2.344 · 25.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »@map Il-marka tiegħi|Punt kull 10 minuti.
 »@map Ritorn gwidat|Lura mal-marka tiegħek.
 »@map Żona ssejvjata|Taħdem mingħajr internet, bir-rilievo.
+»@share Ibgħat l-app|Test iqsar u stampa.
+»@log Log|Bl-email imur dritt għand l-awtur.
 =- Disinn|Tisfumar vera fit-truf tal-kaxxi li jiskrollaw, it-tieqa Listi tal-bliet hija opaka, il-kumpass dejjem jiftaħ il-pożizzjoni vera tiegħek.
 »? Ara d-dettalji kollha|Dettalji · v.2.334
 »» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.334:

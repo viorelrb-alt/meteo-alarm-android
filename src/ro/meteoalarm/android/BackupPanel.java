@@ -102,7 +102,8 @@ final class BackupPanel {
 		col.setOrientation(LinearLayout.VERTICAL);
 		col.setPadding(px(18), px(12), px(18), px(16));
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 26 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.9f : 0.94f));
+		// v2.344 (Viorel 25.12): fully opaque — nothing blurs the screen under this window, and it showed through.
+		pb.setColor(Theme.page(dark));
 		col.setBackground(pb);
 		final android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
 		// v2.140 (Viorel): no band of its own; the shade starts under the main screen's band,
@@ -195,7 +196,14 @@ final class BackupPanel {
 		} else col.addView(new View(ctx), new LinearLayout.LayoutParams(1, px(10)));
 		body = new LinearLayout(ctx);
 		body.setOrientation(LinearLayout.VERTICAL);
-		col.addView(body, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+		// v2.344 (Viorel 25.12): in landscape the list at the left, the buttons at the right, as wide as their words.
+		final boolean side = b1 != null && m.widthPixels > m.heightPixels;
+		LinearLayout split = null;
+		if (side) {
+			split = new LinearLayout(ctx);
+			split.addView(body, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+			col.addView(split, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+		} else col.addView(body, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		if (sel != null) {
 			ScrollView sv = new ScrollView(ctx);
 			rows = new LinearLayout(ctx);
@@ -205,7 +213,11 @@ final class BackupPanel {
 			body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 		}
 		LinearLayout bs = new LinearLayout(ctx);
-		bs.setPadding(0, px(14), 0, 0);
+		bs.setPadding(side ? px(14) : 0, side ? 0 : px(14), 0, 0);
+		if (side) {
+			bs.setOrientation(LinearLayout.VERTICAL);
+			bs.setGravity(Gravity.CENTER);
+		}
 		for (int i = 0; b1 != null && i < 2; i++) {
 			final int k = i + 1;
 			FitText b = new FitText(ctx, 1, 0.5f);
@@ -215,7 +227,7 @@ final class BackupPanel {
 			b.setTextSize(17);
 			b.setText(i == 0 ? b1 : b2);
 			b.setGravity(Gravity.CENTER);
-			b.setPadding(px(8), 0, px(8), 0);
+			b.setPadding(px(side ? 26 : 8), 0, px(side ? 26 : 8), 0);
 			b.setBackground(Glass.pill(i == 0 ? Theme.pastel(dark) : Glass.disc(dark), i == 0 ? 0 : Glass.edge(dark), 24 * dp, dp));
 			b.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
@@ -223,11 +235,16 @@ final class BackupPanel {
 					done.run(sel, k);
 				}
 			});
-			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, px(48), 1);
-			if (i > 0) bl.leftMargin = px(12);
+			LinearLayout.LayoutParams bl = side ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48))
+					: new LinearLayout.LayoutParams(0, px(48), 1);
+			if (i > 0) {
+				if (side) bl.topMargin = px(12);
+				else bl.leftMargin = px(12);
+			}
 			bs.addView(b, bl);
 		}
-		if (b1 != null) col.addView(bs);
+		if (side) split.addView(bs, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		else if (b1 != null) col.addView(bs);
 		if (foot != null) {
 			TextView f = text(12, false, dim());
 			f.setText(foot);
@@ -284,7 +301,8 @@ final class BackupPanel {
 		final Switch sw = new Switch(on[k] && enabled);
 		r.addView(sw, new LinearLayout.LayoutParams(px(46), px(26)));
 		if (!enabled) {
-			r.setAlpha(0.4f);
+			// v2.344 (Viorel 25.12): only the switch is faded; the words stay readable.
+			sw.setAlpha(0.4f);
 			on[k] = false;
 		} else {
 			View.OnClickListener tap = new View.OnClickListener() {
@@ -682,10 +700,20 @@ final class BackupPanel {
 			wn.setLayoutParams(wl);
 			info.addView(wn);
 		}
-		ScrollView sv = new ScrollView(ctx);
+		final ScrollView sv = new ScrollView(ctx);
 		sv.addView(info);
-		body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		// v2.344 (Viorel 25.12): said before sending, always in sight: what the log holds and where an e-mail goes.
+		// Two short lines that keep their size with Aa: on a small phone the card keeps its room.
+		final FitText who = new FitText(ctx, 2, 0.7f);
+		who.setTypeface(reg);
+		who.setTextColor(ink());
+		who.setIncludeFontPadding(false);
+		who.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 12);
+		who.setText(Tr.t("The log holds your towns and position. By email it goes to the app's author.",
+				"Jurnalul conține localitățile și poziția ta. Pe email ajunge la autorul aplicației."));
+		who.setGravity(Gravity.CENTER);
 		// The buttons at the bottom of the screen (Viorel): See the log, Share, Save.
+		final java.util.List<View> buttons = new java.util.ArrayList<View>();
 		final boolean analyzed = text.contains(Log.ANALYZED);
 		String[] names = { Tr.t("See the log", "Vezi jurnalul"), Tr.t("Share", "Trimite"), Tr.t("Save", "Salvează"), Tr.t("Delete analysed errors", "Șterge erorile analizate") };
 		String[] icons = { "⚙︎", "➚", "⤓", "✕" };
@@ -716,8 +744,64 @@ final class BackupPanel {
 			});
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(50));
 			bl.topMargin = px(10);
-			col.addView(bt, bl);
+			buttons.add(bt);
 		}
+		// v2.344 (Viorel 25.12): upright, the text with the buttons under it; on its side, two columns: the text
+		// at the left, the buttons at the right, each as wide as its words. Done again when the phone turns.
+		final LinearLayout btns = new LinearLayout(ctx), left = new LinearLayout(ctx);
+		btns.setOrientation(LinearLayout.VERTICAL);
+		btns.setGravity(Gravity.CENTER);
+		left.setOrientation(LinearLayout.VERTICAL);
+		final ScrollView side = new ScrollView(ctx);
+		side.setFillViewport(true);
+		final Boolean[] wide = { null };
+		final Runnable arrange = new Runnable() {
+			public void run() {
+				android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
+				boolean land = m.widthPixels > m.heightPixels;
+				if (wide[0] != null && wide[0] == land) return;
+				wide[0] = land;
+				body.removeAllViews();
+				left.removeAllViews();
+				side.removeAllViews();
+				btns.removeAllViews();
+				if (btns.getParent() != null) ((ViewGroup) btns.getParent()).removeView(btns);
+				for (int i = 0; i < buttons.size(); i++) {
+					if (!land && i == 1) {
+						who.setPadding(px(6), px(8), px(6), 0);
+						btns.addView(who, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+					}
+					View bt = buttons.get(i);
+					bt.setPadding(px(land ? 26 : 12), 0, px(land ? 26 : 12), 0);
+					LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(land ? ViewGroup.LayoutParams.WRAP_CONTENT : ViewGroup.LayoutParams.MATCH_PARENT, px(50));
+					bl.topMargin = land ? (i == 0 ? 0 : px(10)) : px(!land && i == 1 ? 6 : 10);
+					btns.addView(bt, bl);
+				}
+				body.setOrientation(land ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+				if (land) {
+					who.setPadding(px(6), 0, px(6), px(8));
+					left.addView(who, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+					left.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+					body.addView(left, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+					side.addView(btns, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_VERTICAL));
+					LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.MATCH_PARENT);
+					sl.leftMargin = px(14);
+					body.addView(side, sl);
+				} else {
+					body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+					col.addView(btns, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				}
+				ViewGroup.LayoutParams cl = col.getLayoutParams();
+				cl.width = Math.min(m.widthPixels - px(24), px(land ? (TextSize.tablet(ctx) ? 700 : 900) : 560)); // v2.344: on a tablet only as wide as needed
+				col.setLayoutParams(cl);
+			}
+		};
+		arrange.run();
+		d.getWindow().getDecorView().addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				if (r - l != or - ol) v.post(arrange);
+			}
+		});
 		show();
 	}
 

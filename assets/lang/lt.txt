@@ -359,9 +359,7 @@ great destruction	dideli griovimai
 very great destruction	labai dideli griovimai
 complete destruction	visiškas sugriovimas
 The phone's own language is in the list too.	Sąraše yra ir paties telefono kalba.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: orai, orų įspėjimai ir žemės drebėjimai ten, kur esate, nemokamai ir be reklamų.
 Download the app (Android):	Atsisiųskite programėlę (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Atidarykite atsisiųstą failą ir jį įdiekite. Telefonas gali įspėti, kad programėlė ne iš Google Play: pasirinkite „Vis tiek įdiegti“. Vėliau programėlė pati atsinaujina iš GitHub.
 All versions:	Visos versijos:
 Send the app	Siųsti programėlę
 Right edge	Dešinysis kraštas
@@ -2543,3 +2541,10 @@ Make the sheet smaller	Sumažinti langą
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android rodo orus ten, kur esi, oficialius perspėjimus ir, kai reikia, avarinę navigaciją, veikiančią be interneto.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Avarijos atveju navigacija nuveda į artimiausią gyvenvietę ir kas 10 minučių išsaugo tavo pėdsako tašką, kad galėtum grįžti; išsaugota zona su reljefu veikia be interneto.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linija apatinio langelio viršuje jį sumažina: patempk ją žemyn arba palieskite ir žemėlapis padidės; patempk aukštyn, kad matytum viską.
+Meteo Alarm: more than the weather.	Meteo Alarm: daugiau nei orai.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Įspėjimai, žemės drebėjimai, pasėlių dienoraštis ir avarinė navigacija be interneto. Nemokama, be reklamų.
+The log holds your towns and position. By email it goes to the app's author.	Žurnale yra jūsų vietovės ir padėtis. El. paštu jis keliauja programėlės autoriui.
+A picture of the app goes with it.	Kartu siunčiamas programėlės paveikslėlis.
+By email, the author's address is already filled in.	Laiške autoriaus adresas jau įrašytas.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Padėkite mums išbandyti: įdiekite ir retkarčiais atsiųskite žurnalą arba idėjų naujoms funkcijoms.
+If your phone warns you, choose “Install anyway”.	Jei telefonas įspėja, pasirinkite „Vis tiek įdiegti“.
