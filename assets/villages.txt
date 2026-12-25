@@ -1,4 +1,4 @@
-# v4.20: toate localitățile din România (sate, comune, orașe) pentru busolă și localizare fără internet. Format: județ|localitate|lat|lon. Sursa: github.com/catalin87/baza-de-date-localitati-romania (Unlicense; INS, Poșta Română, coordonate Google Maps, 2019). Coordonate verificate 25.12.2026 cu OpenStreetMap (Overture Maps, ODbL); al 5-lea câmp 9 = poziție nesigură.
+# v4.20: toate localitățile din România (sate, comune, orașe) pentru busolă și localizare fără internet. Format: județ|localitate|lat|lon. Sursa: github.com/catalin87/baza-de-date-localitati-romania (Unlicense; INS, Poșta Română, coordonate Google Maps, 2019). Coordonate verificate 25.12.2026 cu OpenStreetMap (Overture Maps, ODbL); al 5-lea câmp 9 = poziție nesigură. Verificat și cu GeoNames (CC BY 4.0, geonames.org) și Wikidata (CC0).
 Ilfov|Buftea|44.5598|25.9499
 Ilfov|Buciumeni|44.5468|25.9666
 Ilfov|Otopeni|44.5508|26.0729
@@ -318,7 +318,7 @@ Prahova|Mărunțiș|44.9926|26.2758
 Prahova|Orzoaia de Jos|45.0037|26.2285
 Prahova|Orzoaia de Sus|45.0012|26.2344
 Prahova|Schiau|44.9785|26.2337
-Prahova|Ulmi|45.0892|26.0829
+Prahova|Ulmi|44.9549|26.2554
 Prahova|Valea Bobului|45.0071|26.2286
 Prahova|Valea Crângului|44.9939|26.2593
 Prahova|Valea Mieilor|44.9680|26.2225
@@ -380,14 +380,14 @@ Prahova|Țânțăreni|44.9708|26.0269
 Prahova|Boldești-Grădiștea|44.8667|26.55
 Prahova|Boldești|44.8656|26.5517
 Prahova|Grădiștea|44.8866|26.5158
-Prahova|Brazi|44.8833|26.0|9
+Prahova|Brazi|44.8667|26.0167
 Prahova|Bătești|44.8454|26.0429
 Prahova|Brazii de Jos|44.8501|26.0226
 Prahova|Brazii de Sus|44.8534|26.0146
 Prahova|Negoiești|44.8732|25.9806
 Prahova|Popești|44.8598|25.9949
 Prahova|Stejaru|44.8378|25.9606
-Prahova|Colonia Brazi|44.8833|26.0|9
+Prahova|Colonia Brazi|44.8833|26.0
 Prahova|Brebu|45.1825|25.7695
 Prahova|Brebu Megieșesc|45.1671|25.7748
 Prahova|Pietriceaua|45.2172|25.8063
@@ -1031,7 +1031,7 @@ Argeș|Huluba|45.0679|25.0585
 Argeș|Lespezi|45.1372|25.1260
 Argeș|Lucieni|45.1349|25.1134
 Argeș|Vulturești|45.0660|25.0828
-Argeș|Izvoru|44.7289|24.1732|9
+Argeș|Izvoru|44.4941|25.0647
 Argeș|Leordeni|44.7919|25.1294
 Argeș|Baloteasca|44.7573|25.1695
 Argeș|Băila|44.8030|25.1371
@@ -1661,7 +1661,7 @@ Buzău|Oleșești|45.3223|26.5845
 Buzău|Pârjolești|45.3204|26.5266
 Buzău|Robești|45.2956|26.5848
 Buzău|Runcu|45.3073|26.5781
-Buzău|Târcov|45.1371|26.8171|9
+Buzău|Târcov|45.3396|26.5784
 Buzău|Tocileni|45.3021|26.5269
 Buzău|Trestieni|45.3262|26.5708
 Buzău|Valea Purcarului|45.3130|26.5527
@@ -1817,7 +1817,7 @@ Buzău|Rușavăț|45.2476|26.4233
 Buzău|Tronari|45.2186|26.4379
 Buzău|Ursoaia|45.2472|26.4488
 Buzău|Zărnești|45.2978|26.8709
-Buzău|Comisoaia|45.3351|26.7108|9
+Buzău|Comisoaia|45.3092|26.9322
 Buzău|Fundeni|45.2914|26.8803
 Buzău|Pruneni|45.3330|26.8433
 Buzău|Vadu Sorești|45.3150|26.8775
@@ -2504,7 +2504,7 @@ Dolj|Brândușa|43.9170|23.5637
 Dolj|Plosca|43.8955|23.5535
 Dolj|Botoșești-Paia|44.4041|23.2634
 Dolj|Brabova|44.3676|23.4206
-Dolj|Caraiman|44.1623|23.6325|9
+Dolj|Caraiman|44.3474|23.3811
 Dolj|Mosna|44.3373|23.3690
 Dolj|Răchita de Jos|44.3460|23.4049
 Dolj|Urdinița|44.3891|23.4261
@@ -3311,14 +3311,14 @@ Mehedinți|Dâlma|44.9051|22.7429
 Mehedinți|Iupca|44.8669|22.8637
 Mehedinți|Molani|44.9308|22.8521
 Mehedinți|Rudina|44.8797|22.7955
-Mehedinți|Runcușoru|44.5515|22.9044|9
+Mehedinți|Runcușoru|44.8917|22.7286
 Mehedinți|Sărdănești|44.8787|22.8882
 Mehedinți|Vidimirești|44.8597|22.8254
 Mehedinți|Balta|44.8892|22.6342
 Mehedinți|Coada Cornetului|44.9088|22.6561
 Mehedinți|Costești|44.9256|22.5848
 Mehedinți|Gornovița|44.9341|22.6288
-Mehedinți|Nevățu|44.5515|22.9044|9
+Mehedinți|Nevățu|44.8963|22.6103
 Mehedinți|Prejna|44.9358|22.5985
 Mehedinți|Sfodea|44.8594|22.6025
 Mehedinți|Bălăcița|44.3855|23.1261
@@ -3570,7 +3570,7 @@ Mehedinți|Cearângu|44.2819|22.9818
 Mehedinți|Drincea|44.3046|22.9983
 Mehedinți|Măgurele|44.2706|22.9488
 Mehedinți|Recea|44.3193|22.9165
-Mehedinți|Satu Nou|44.5515|22.9044|9
+Mehedinți|Satu Nou|44.3137|22.9948
 Mehedinți|Rogova|44.4711|22.8075
 Mehedinți|Poroinița|44.4705|22.8515
 Mehedinți|Salcia|44.1400|22.9295
@@ -3879,7 +3879,7 @@ Olt|Albești|44.6851|24.4403
 Olt|Cornățelu|44.6846|24.4705
 Olt|Creți|44.6842|24.5115
 Olt|Seaca|44.7118|24.4530
-Olt|Surpeni|44.2008|24.5023
+Olt|Surpeni|44.6693|24.5318
 Olt|Potcoava|44.4745|24.6311
 Olt|Potcoava-Fălcoeni|44.4948|24.6165
 Olt|Sinești|44.4678|24.6658
@@ -4502,7 +4502,7 @@ Vâlcea|Scundu|44.8391|24.1887
 Vâlcea|Avrămești|44.8559|24.1673
 Vâlcea|Blejani|44.8260|24.2037
 Vâlcea|Crângu|44.8741|24.1589
-Vâlcea|Sinești|44.9947|24.5071|9
+Vâlcea|Sinești|44.9369|23.8417
 Vâlcea|Ciucheți|44.9524|23.8218
 Vâlcea|Dealu Bisericii|44.9204|23.8568
 Vâlcea|Mijlocu|44.9252|23.8510
@@ -5326,7 +5326,7 @@ Caraș-Severin|Petrilova|44.9190|21.6298
 Caraș-Severin|Ciudanovița|45.1566|21.7791
 Caraș-Severin|Jitin|45.1495|21.7290
 Caraș-Severin|Constantin Daicoviciu|45.5450|22.1489
-Caraș-Severin|Căvăran|45.5459|22.1492|9
+Caraș-Severin|Căvăran|45.5459|22.1492
 Caraș-Severin|Maciova|45.5216|22.2045
 Caraș-Severin|Mâtnicu Mare|45.5096|22.1219
 Caraș-Severin|Peștere|45.5290|22.1862
@@ -6236,7 +6236,7 @@ Cluj|Sărădiș|46.7009|23.6635
 Cluj|Vâlcele|46.6801|23.6489
 Cluj|Fizeșu Gherlii|47.0231|23.9880
 Cluj|Bonț|46.9893|23.9255
-Cluj|Lunca Bonțului|46.9885|23.9247|9
+Cluj|Lunca Bonțului|46.9851|23.9603
 Cluj|Nicula|47.0080|23.9418
 Cluj|Săcălaia|46.9645|23.9206
 Cluj|Florești|46.7443|23.4846
@@ -7571,7 +7571,7 @@ Satu Mare|Sânmiclăuș|47.6385|22.6068
 Satu Mare|Odoreu|47.7970|22.9937
 Satu Mare|Berindan|47.7852|23.0122
 Satu Mare|Cucu|47.7862|22.9673
-Satu Mare|Eteni|47.8017|22.8576|9
+Satu Mare|Eteni|47.7810|23.0585
 Satu Mare|Mărtinești|47.7865|22.9405
 Satu Mare|Vânătorești|47.8316|23.0044
 Satu Mare|Orașu Nou|47.8355|23.2917
@@ -8738,7 +8738,7 @@ Alba|Sânmiclăuș|46.2471|24.0555
 Alba|Valea Sasului|46.2856|24.0300
 Alba|Șpring|45.9746|23.7774
 Alba|Carpen|45.9663|23.7087
-Alba|Carpenii de Sus|45.9662|23.7072|9
+Alba|Carpenii de Sus|45.9931|23.7081
 Alba|Cunța|45.9251|23.7225
 Alba|Drașov|45.9376|23.7425
 Alba|Vingard|46.0132|23.7470
@@ -8777,7 +8777,7 @@ Alba|Vidra|46.3706|22.8944
 Alba|Băi|46.3364|22.9159
 Alba|Bobărești|46.3696|22.9860
 Alba|Bogdănești|46.3647|22.9899
-Alba|Bordeștii Poieni|46.3524|22.9265|9
+Alba|Bordeștii Poieni|46.3551|22.9261
 Alba|Culdești|46.3808|22.9521
 Alba|Dealu Goiești|46.3932|22.9203
 Alba|Dos|46.3694|22.9603
@@ -10054,7 +10054,7 @@ Bacău|Bostănești|46.3179|27.3161
 Bacău|Calapodești|46.3444|27.3062
 Bacău|Căuia|46.2815|27.2825
 Bacău|Dorofei|46.3253|27.3107
-Bacău|Ghionoaia|46.567|26.9146|9
+Bacău|Ghionoaia|46.3524|27.2721
 Bacău|Grădești|46.2977|27.2791
 Bacău|Negulești|46.2305|27.2912
 Bacău|Tăvădărești|46.3263|27.2883
@@ -10267,7 +10267,7 @@ Bacău|Ițcani|46.6779|27.2582
 Bacău|Rusenii Răzeși|46.6513|27.2796
 Bacău|Rusenii de Sus|46.6540|27.2646
 Bacău|Străminoasa|46.6462|27.2958
-Bacău|Țâgâra|46.3258|26.6624|9
+Bacău|Țâgâra|46.6629|27.1975
 Bacău|Podu Turcului|46.2020|27.3874
 Bacău|Bălănești|46.1979|27.3590
 Bacău|Căbești|46.2093|27.4364
@@ -10332,7 +10332,7 @@ Bacău|Tisa|46.4338|26.7188
 Bacău|Verșești|46.4490|26.7017
 Bacău|Săucești|46.6185|26.9408
 Bacău|Bogdan Vodă|46.6174|26.9234
-Bacău|Costei|46.3258|26.6624|9
+Bacău|Costei|46.6096|26.9711
 Bacău|Schineni|46.6419|26.9487
 Bacău|Siretu|46.6719|26.9321
 Bacău|Șerbești|46.7019|26.9250
@@ -10351,7 +10351,7 @@ Bacău|Fundeni|46.6559|27.0733
 Bacău|Glodișoarele|46.6209|27.1523
 Bacău|Odobești|46.6759|27.1492
 Bacău|Tisa-Silvestri|46.6535|27.1407
-Bacău|Valea Fânațului|46.567|26.9146|9
+Bacău|Valea Fânațului|46.6145|27.1145
 Bacău|Văleni|46.6927|27.0754
 Bacău|Solonț|46.5514|26.5345
 Bacău|Cucuieți|46.5898|26.5287
@@ -10402,7 +10402,7 @@ Bacău|Zăpodia|46.6463|27.0713
 Bacău|Ungureni|46.5228|27.1119
 Bacău|Bărtășești|46.5907|27.1280
 Bacău|Bibirești|46.5186|27.0775
-Bacău|Bota|46.567|26.9146|9
+Bacău|Bota|46.5213|27.1412
 Bacău|Botești|46.5675|27.0826
 Bacău|Gârla Anei|46.5531|27.0946
 Bacău|Viforeni|46.5812|27.0972
@@ -10443,7 +10443,7 @@ Neamț|Izvoru Muntelui|46.9409|26.0746
 Neamț|Potoci|46.9848|26.1121
 Neamț|Secu|46.9746|26.0315
 Neamț|Târgu Neamț|47.2064|26.3604
-Neamț|Blebea|46.9759|26.3819|9
+Neamț|Blebea|47.1964|26.4085
 Neamț|Humulești|47.1858|26.3335
 Neamț|Humuleștii Noi|47.1858|26.3335
 Neamț|Agapia-Mânăstire|47.1704|26.2352
@@ -11043,7 +11043,7 @@ Vrancea|Valea Beciului|45.4906|27.0425
 Vrancea|Slobozia Ciorăști|45.6167|27.2041
 Vrancea|Armeni|45.6006|27.1940
 Vrancea|Jiliște|45.5997|27.2416
-Vrancea|Soveja|45.9945|26.6687|9
+Vrancea|Soveja|45.9945|26.6687
 Vrancea|Dragosloveni|46.0003|26.6663
 Vrancea|Rucăreni|45.9939|26.6549
 Vrancea|Străoane|45.9349|27.0460
@@ -12661,7 +12661,7 @@ Vaslui|Pungești|46.7086|27.3380
 Vaslui|Armășoaia|46.6879|27.3835
 Vaslui|Cursești-Deal|46.7126|27.3866
 Vaslui|Cursești-Vale|46.7206|27.3778
-Vaslui|Hordila|46.4631|27.7398|9
+Vaslui|Hordila|46.7090|27.4303
 Vaslui|Rapșa|46.7117|27.4152
 Vaslui|Siliștea|46.6915|27.3699
 Vaslui|Stejaru|46.6896|27.3194
@@ -13039,7 +13039,7 @@ Brăila|Brădeanca|45.1429|27.2271
 Brăila|Mărașu|44.8452|27.9689
 Brăila|Băndoiu|44.8666|27.9405
 Brăila|Măgureni|44.7829|27.9260
-Brăila|Nedelcu|45.2652|27.9595|9
+Brăila|Nedelcu|44.8036|27.9010
 Brăila|Plopi|44.7742|27.9881
 Brăila|Țăcău|44.9282|27.9472
 Brăila|Măxineni|45.4107|27.6390
@@ -13581,7 +13581,7 @@ Călărași|Clătești|44.1432|26.6001
 Călărași|Valea Roșie|44.1775|26.6344
 Călărași|Modelu|44.1962|27.3852
 Călărași|Radu Negru|44.2876|27.3554
-Călărași|Stoenești|44.2085|27.3137|9
+Călărași|Stoenești|44.2686|27.3621
 Călărași|Tonea|44.2054|27.4086
 Călărași|Nana|44.2671|26.5912
 Călărași|Nicolae Bălcescu|44.4495|26.7488
