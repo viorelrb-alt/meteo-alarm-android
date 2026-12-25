@@ -26,7 +26,7 @@ public class LogShotTest {
 		for (String cf : System.getProperty("cfg").split(",")) {
 			String[] q = cf.split("x");
 			int w = Integer.parseInt(q[0]), h = Integer.parseInt(q[1]);
-			RuntimeEnvironment.setQualifiers("ro-rRO-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port") + (q[3].equals("1") ? "-night" : "-notnight") + "-xxhdpi");
+			RuntimeEnvironment.setQualifiers("ro-rRO-sw" + Math.min(w, h) / 3 + "dp-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port") + (q[3].equals("1") ? "-night" : "-notnight") + "-xxhdpi");
 			Fetcher.prefs(RuntimeEnvironment.getApplication()).edit().putString("lang", "ro").apply();
 			TextSize.set(RuntimeEnvironment.getApplication(), Float.parseFloat(q[2]), false);
 			org.robolectric.android.controller.ActivityController<MainActivity> c = Robolectric.buildActivity(MainActivity.class);

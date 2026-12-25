@@ -47,6 +47,14 @@ public class LandShotTest {
 		return k == MainActivity.class ? c.create().get() : c.create().start().resume().visible().get();
 	}
 
+	static void unscroll(View v) {
+		if (v instanceof android.widget.TextView) {
+			android.widget.TextView t = (android.widget.TextView) v;
+			if ((t.getGravity() & android.view.Gravity.HORIZONTAL_GRAVITY_MASK) == android.view.Gravity.CENTER_HORIZONTAL) t.setHorizontallyScrolling(false);
+		}
+		if (v instanceof android.view.ViewGroup) for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) unscroll(((android.view.ViewGroup) v).getChildAt(i));
+	}
+
 	static void draw(Activity a, int w, int h, String out) throws Exception {
 		View root = ((android.view.ViewGroup) a.findViewById(android.R.id.content)).getChildAt(0);
 		Dialog d = ShadowDialog.getLatestDialog();
@@ -77,7 +85,7 @@ public class LandShotTest {
 		String[] q = System.getProperty("cfg").split("x");
 		int w = Integer.parseInt(q[0]), h = Integer.parseInt(q[1]);
 		boolean dark = q[3].equals("1");
-		RuntimeEnvironment.setQualifiers("ro-rRO-w" + w / 3 + "dp-h" + h / 3 + "dp-land" + (dark ? "-night" : "-notnight") + "-xxhdpi");
+		RuntimeEnvironment.setQualifiers("ro-rRO-" + "sw" + h / 3 + "dp-w" + w / 3 + "dp-h" + h / 3 + "dp-land" + (dark ? "-night" : "-notnight") + "-xxhdpi");
 		BottomSheet.probe = true;
 		String all = "main,settings,log,help,news,about,quakes,lang,theme,perm,compass,test,places,parcels,widget";
 		for (String sc : System.getProperty("only", all).split(",")) {
@@ -132,6 +140,15 @@ public class LandShotTest {
 						call(a, "showQuakes");
 					}
 					draw(a, w, h, out);
+					// the probe's text engine loses centred one-line labels: let them lay out as on the phone
+					if (sc.equals("settings")) { unscroll((View) ShareShotTest.get(a, "settings")); draw(a, w, h, out); }
+					if (sc.equals("settings") && System.getProperty("fit") != null) {
+						Object sp = ShareShotTest.get(a, "settings");
+						Method fa = SettingsPanel.class.getDeclaredMethod("fitAll");
+						fa.setAccessible(true);
+						fa.invoke(sp);
+						draw(a, w, h, out);
+					}
 				}
 				System.out.println("OK " + sc);
 			} catch (Throwable e) {

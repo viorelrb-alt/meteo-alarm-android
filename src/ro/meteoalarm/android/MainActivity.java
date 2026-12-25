@@ -4080,9 +4080,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		};
 		final SettingsPanel p = settings;
 		float zk = (TextSize.tablet(this) ? 1.11f : 1f) * TextSize.get(this);
-		// v2.344 (Viorel 25.12): two columns only while the names still fit in them (large text on a small phone: one).
-		p.columns(getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE,
-				prefs.getBoolean("menuTwo", true) && getResources().getConfiguration().screenWidthDp / zk >= 600);
+		p.columns(getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE, prefs.getBoolean("menuTwo", true));
 		p.setOnColumns(new SettingsPanel.Columns() {
 			public void set(boolean two) {
 				prefs.edit().putBoolean("menuTwo", two).apply();

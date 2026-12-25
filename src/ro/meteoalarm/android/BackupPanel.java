@@ -102,8 +102,8 @@ final class BackupPanel {
 		col.setOrientation(LinearLayout.VERTICAL);
 		col.setPadding(px(18), px(12), px(18), px(16));
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 26 * dp, dp);
-		// v2.344: nearly opaque — nothing blurs the screen under this window, and it showed through.
-		pb.setColor(Glass.alpha(Theme.page(dark), 0.98f));
+		// v2.344 (Viorel 25.12): fully opaque — nothing blurs the screen under this window, and it showed through.
+		pb.setColor(Theme.page(dark));
 		col.setBackground(pb);
 		final android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
 		// v2.140 (Viorel): no band of its own; the shade starts under the main screen's band,
@@ -301,7 +301,8 @@ final class BackupPanel {
 		final Switch sw = new Switch(on[k] && enabled);
 		r.addView(sw, new LinearLayout.LayoutParams(px(46), px(26)));
 		if (!enabled) {
-			r.setAlpha(0.4f);
+			// v2.344 (Viorel 25.12): only the switch is faded; the words stay readable.
+			sw.setAlpha(0.4f);
 			on[k] = false;
 		} else {
 			View.OnClickListener tap = new View.OnClickListener() {
@@ -791,7 +792,7 @@ final class BackupPanel {
 					col.addView(btns, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 				}
 				ViewGroup.LayoutParams cl = col.getLayoutParams();
-				cl.width = Math.min(m.widthPixels - px(24), px(land ? 900 : 560));
+				cl.width = Math.min(m.widthPixels - px(24), px(land ? (TextSize.tablet(ctx) ? 700 : 900) : 560)); // v2.344: on a tablet only as wide as needed
 				col.setLayoutParams(cl);
 			}
 		};
