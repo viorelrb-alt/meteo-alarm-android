@@ -2424,3 +2424,6 @@ THE MAP OF	LÉARSCÁIL
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Taispeánfar an bealach siúil nuair a bhíonn tú ar an léarscáil seo. Brúigh an cnaipe gorm chun filleadh ar do shuíomh.
 you are not here · the blue button takes you to your position	nílim anseo · tugann an cnaipe gorm chuig do shuíomh thú
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Feictear na foirgnimh freisin, nuair atá siad againn. Ó scáileán baile, osclaíonn an cnaipe léarscáile a léarscáil, fiú mura bhfuil tú ann.
+Delete the place	Scrios an áit
+Delete the place?	An scriosfar an áit?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Scriostar áit shábháilte leis an mbin, tar éis ceiste. Nuashonraíonn liostaí na mbailte iad féin ó GitHub.

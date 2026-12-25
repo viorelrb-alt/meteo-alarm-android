@@ -49,7 +49,17 @@ final class Places {
 	static synchronized Villages villages(Context c) {
 		if (all == null) {
 			try {
-				all = new Villages(Fetcher.readAll(c.getAssets().open("villages.txt")));
+				// v2.332: the list of Romania from GitHub (taken by itself, corrected) when it is on the phone
+				File g = new File(srcDir(c), "villages-ro.txt.gz");
+				String text = null;
+				if (g.exists()) {
+					try {
+						text = new String(Fetcher.readAll(new GZIPInputStream(new java.io.FileInputStream(g))).getBytes("UTF-8"), "UTF-8");
+					} catch (Exception x) {
+						g.delete();
+					}
+				}
+				all = new Villages(text != null ? text : Fetcher.readAll(c.getAssets().open("villages.txt")));
 			} catch (Exception e) {
 				all = new Villages("");
 			}
@@ -140,6 +150,7 @@ final class Places {
 			Log.i(c, "LOCALITĂȚI", "telefon în Europa: lista ascunsă din SUA scoasă după 7 zile");
 		}
 		tidyGone(c);
+		refresh(c);
 		File[] fs = dir(c).listFiles();
 		if (fs != null) for (File f : fs) {
 			String a = f.getName().replace(".txt", "");
@@ -207,7 +218,8 @@ final class Places {
 			c.getAssets().open("towns/" + a + ".bin").close();
 			return true;
 		} catch (IOException e) {
-			return false;
+			// v2.332: a country that comes later: its towns are on GitHub (or already taken from there)
+			return remote(c).containsKey("towns-" + a + ".bin") || new File(srcDir(c), "towns-" + a + ".bin").exists();
 		}
 	}
 
@@ -289,7 +301,8 @@ final class Places {
 			Log.i(c, "LOCALITĂȚI", "descarc localitățile mici pentru " + a + " (GitHub)");
 			byte[] small = null;
 			try {
-				small = get(Release.RAW + "locuri/" + a + ".bin");
+				small = fromGit(c, a + ".bin");
+				if (small == null) small = get(Release.RAW + "locuri/" + a + ".bin");
 			} catch (Exception e) {
 				if (!"HTTP 404".equals(e.getMessage())) throw e; // no smaller localities there
 			}
@@ -313,7 +326,7 @@ final class Places {
 		String state = a.startsWith("us-") ? Cities.stateName(a.substring(3)) : "";
 		StringBuilder b = new StringBuilder("# " + a + " (© OpenStreetMap contributors, Overture Maps Foundation, ODbL). Format: zonă|localitate|lat|lon|mărime|nume local\n");
 		int n = 0;
-		if (!a.equals("ro")) n += add(b, c.getAssets().open("towns/" + a + ".bin"), lang, state);
+		if (!a.equals("ro")) n += add(b, townsIn(c, a), lang, state);
 		if (small != null) n += add(b, new ByteArrayInputStream(small), lang, state);
 		if (n < 1 && !a.equals("ro")) throw new Exception("doar " + n + " localități");
 		save(c, a, b, n);
@@ -401,6 +414,159 @@ final class Places {
 	static synchronized Map<String, Villages> lists(Context c) {
 		areas(c);
 		return new LinkedHashMap<String, Villages>(areas);
+	}
+
+	// --- v2.332 (Viorel 25.12): the lists come from GitHub and are taken again when corrected, without a new version -----
+
+	private static Map<String, String[]> rix;
+	private static long rixAt;
+
+	private static File srcDir(Context c) {
+		File d = new File(c.getFilesDir(), "places-src");
+		d.mkdirs();
+		return d;
+	}
+
+	/** "file|bytes|sha256" lines of dist/locuri/index.txt, from the copy on the phone (asked again once a day, see refresh). */
+	private static synchronized Map<String, String[]> remote(Context c) {
+		if (rix == null) {
+			Map<String, String[]> m = new java.util.HashMap<String, String[]>();
+			try {
+				File f = new File(srcDir(c), "index.txt");
+				if (f.exists()) for (String l : Fetcher.readAll(new java.io.FileInputStream(f)).split("\n")) {
+					String[] p = l.trim().split("\\|");
+					if (p.length >= 3) m.put(p[0], p);
+				}
+			} catch (Exception e) {
+				// no index yet
+			}
+			rix = m;
+		}
+		return rix;
+	}
+
+	private static String sha(byte[] b) throws Exception {
+		java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+		StringBuilder sb = new StringBuilder();
+		for (byte x : md.digest(b)) sb.append(String.format("%02x", x));
+		return sb.toString();
+	}
+
+	private static byte[] readFile(File f) throws IOException {
+		java.io.FileInputStream in = new java.io.FileInputStream(f);
+		try {
+			ByteArrayOutputStream o = new ByteArrayOutputStream();
+			byte[] buf = new byte[16384];
+			int n;
+			while ((n = in.read(buf)) > 0) o.write(buf, 0, n);
+			return o.toByteArray();
+		} finally {
+			in.close();
+		}
+	}
+
+	/**
+	 * FILE of dist/locuri from the phone when it matches the index, else from GitHub (kept on the phone); the copy
+	 * on the phone when there is no internet; null when the index does not list it.
+	 */
+	private static byte[] fromGit(Context c, String file) {
+		String[] e = remote(c).get(file);
+		File f = new File(srcDir(c), file);
+		try {
+			if (f.exists()) {
+				byte[] b = readFile(f);
+				if (e == null || sha(b).equals(e[2])) return b;
+			}
+			if (e == null) return null;
+			byte[] b = get(Release.RAW + "locuri/" + file);
+			if (!sha(b).equals(e[2])) throw new IOException("suma de control");
+			FileOutputStream o = new FileOutputStream(f);
+			try {
+				o.write(b);
+			} finally {
+				o.close();
+			}
+			return b;
+		} catch (Exception x) {
+			try {
+				if (f.exists()) return readFile(f);
+			} catch (Exception y) {
+				// none
+			}
+			return null;
+		}
+	}
+
+	/** The towns and villages of AREA, packed: the newer list from GitHub, else the app's. */
+	private static InputStream townsIn(Context c, String a) throws IOException {
+		byte[] t = fromGit(c, "towns-" + a + ".bin");
+		if (t != null) return new ByteArrayInputStream(t);
+		return c.getAssets().open("towns/" + a + ".bin");
+	}
+
+	/**
+	 * Once a day, with internet: the index on GitHub is read again; a list that changed there (corrected or new) is
+	 * taken and the area's list on the phone is made again. It works for any country, also one added later.
+	 */
+	static void refresh(final Context ctx) {
+		final SharedPreferences p = Fetcher.prefs(ctx);
+		if (busy || System.currentTimeMillis() - p.getLong("lstAt", 0) < DAY || !NetJob.online(ctx)) return;
+		busy = true;
+		final Context app = ctx.getApplicationContext();
+		new Thread(new Runnable() {
+			public void run() {
+				try {
+					byte[] ix = get(Release.RAW + "locuri/index.txt");
+					FileOutputStream o = new FileOutputStream(new File(srcDir(app), "index.txt"));
+					try {
+						o.write(ix);
+					} finally {
+						o.close();
+					}
+					synchronized (Places.class) {
+						rix = null;
+					}
+					p.edit().putLong("lstAt", System.currentTimeMillis()).apply();
+					Map<String, String[]> idx = remote(app);
+					java.util.Set<String> now = new java.util.LinkedHashSet<String>();
+					now.add("ro");
+					File[] fs = dir(app).listFiles();
+					if (fs != null) for (File f : fs) if (f.getName().endsWith(".txt")) now.add(f.getName().replace(".txt", ""));
+					boolean roChanged = false;
+					for (String a : now) {
+						boolean changed = false;
+						String[] names = a.equals("ro") ? new String[] { "ro.bin", "villages-ro.txt.gz" } : new String[] { a + ".bin", "towns-" + a + ".bin" };
+						for (String file : names) {
+							String[] e = idx.get(file);
+							if (e == null) continue;
+							File f = new File(srcDir(app), file);
+							if (f.exists() && sha(readFile(f)).equals(e[2])) continue;
+							if (fromGit(app, file) != null && f.exists() && sha(readFile(f)).equals(e[2])) {
+								changed = true;
+								Log.i(app, "LOCALITĂȚI", "listă nouă de pe GitHub: " + file);
+							}
+						}
+						if (!changed) continue;
+						if (a.equals("ro")) roChanged = true;
+						byte[] small = fromGit(app, a + ".bin");
+						if (a.equals("ro") && small == null && !new File(dir(app), "ro.txt").exists()) continue;
+						try {
+							build(app, a, small);
+						} catch (Exception x) {
+							Log.w(app, "LOCALITĂȚI", "lista " + a + " nu s-a putut face din nou: " + x);
+						}
+					}
+					if (roChanged) synchronized (Places.class) {
+						all = null;
+						version++;
+					}
+				} catch (Exception e) {
+					Log.w(app, "LOCALITĂȚI", "verificarea listelor de pe GitHub: " + Fetcher.reason(e, false));
+				} finally {
+					busy = false;
+				}
+			}
+		}, "lists").start();
 	}
 
 	private static byte[] get(String url) throws Exception {

@@ -2424,3 +2424,6 @@ THE MAP OF	KARTE VON
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Der Fußweg erscheint, wenn du dich auf dieser Karte befindest. Tippe auf die blaue Taste, um zu deiner Position zurückzukehren.
 you are not here · the blue button takes you to your position	du bist nicht hier · die blaue Taste bringt dich zu deiner Position
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Gebäude werden auch gezeigt, wo wir sie haben. Auf dem Bildschirm eines Ortes öffnet die Kartentaste dessen Karte, auch wenn du nicht dort bist.
+Delete the place	Ort löschen
+Delete the place?	Ort löschen?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Ein gespeicherter Ort wird nach einer Rückfrage mit dem Papierkorb gelöscht. Die Ortslisten aktualisieren sich selbst von GitHub.

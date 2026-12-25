@@ -2424,3 +2424,6 @@ THE MAP OF	KARTE:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Ceļš kājām parādās, kad esi šajā kartē. Nospied zilo pogu, lai atgrieztos savā pozīcijā.
 you are not here · the blue button takes you to your position	tevis šeit nav · zilā poga aizved uz tavu pozīciju
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Redzamas arī ēkas, kur tās ir. No apdzīvotas vietas ekrāna kartes poga atver tās karti, pat ja tur neesi.
+Delete the place	Dzēst vietu
+Delete the place?	Vai dzēst vietu?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Saglabāto vietu dzēš ar miskasti pēc jautājuma. Vietu saraksti paši atjaunojas no GitHub.

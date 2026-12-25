@@ -2424,3 +2424,6 @@ THE MAP OF	MAPA
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Trasa pěšky se ukáže, až budeš na této mapě. Stiskni modré tlačítko a vrátíš se na svou polohu.
 you are not here · the blue button takes you to your position	nejsi tady · modré tlačítko tě vrátí na tvou polohu
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Zobrazí se i budovy, kde je máme. Z obrazovky obce otevře tlačítko mapy její mapu, i když tam nejsi.
+Delete the place	Smazat místo
+Delete the place?	Smazat místo?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Uložené místo se smaže košem po potvrzení. Seznamy obcí se samy aktualizují z GitHubu.

@@ -2542,3 +2542,6 @@ THE MAP OF	MAPA DE
 The walking way appears when you are on this map. Press the blue button to go back to your position.	El camino a pie aparece cuando estás en este mapa. Pulsa el botón azul para volver a tu posición.
 you are not here · the blue button takes you to your position	no estás aquí · el botón azul te lleva a tu posición
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	También se ven los edificios, donde los tenemos. Desde la pantalla de una localidad, el botón del mapa abre su mapa, aunque no estés allí.
+Delete the place	Eliminar el lugar
+Delete the place?	¿Eliminar el lugar?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Un lugar guardado se elimina con la papelera, tras una pregunta. Las listas de localidades se actualizan solas desde GitHub.

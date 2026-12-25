@@ -2358,3 +2358,6 @@ THE MAP OF	КАРТА
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Пеший маршрут появится, когда ты будешь на этой карте. Нажми синюю кнопку, чтобы вернуться к своей позиции.
 you are not here · the blue button takes you to your position	тебя здесь нет · синяя кнопка вернёт тебя к твоей позиции
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Видны и здания, где они у нас есть. С экрана населённого пункта кнопка карты открывает его карту, даже если тебя там нет.
+Delete the place	Удалить место
+Delete the place?	Удалить место?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Сохранённое место удаляется корзиной после вопроса. Списки населённых пунктов обновляются сами с GitHub.

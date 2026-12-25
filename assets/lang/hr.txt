@@ -2424,3 +2424,6 @@ THE MAP OF	KARTA:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Pješačka ruta pojavljuje se kad si na ovoj karti. Pritisni plavu tipku za povratak na svoj položaj.
 you are not here · the blue button takes you to your position	nisi ovdje · plava tipka vodi te na tvoj položaj
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Vide se i zgrade, gdje ih imamo. Sa zaslona mjesta gumb karte otvara njegovu kartu, čak i ako nisi tamo.
+Delete the place	Izbriši mjesto
+Delete the place?	Izbrisati mjesto?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Spremljeno mjesto briše se košem, nakon pitanja. Popisi mjesta sami se ažuriraju s GitHuba.

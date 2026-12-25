@@ -2424,3 +2424,6 @@ THE MAP OF	ZEMLJEVID:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Pešpot se prikaže, ko si na tem zemljevidu. Pritisni modri gumb, da se vrneš na svoj položaj.
 you are not here · the blue button takes you to your position	nisi tukaj · modri gumb te popelje na tvoj položaj
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Prikazane so tudi stavbe, kjer jih imamo. Z zaslona kraja gumb zemljevida odpre njegov zemljevid, tudi če nisi tam.
+Delete the place	Izbriši kraj
+Delete the place?	Izbrišem kraj?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Shranjen kraj se izbriše s košem po vprašanju. Seznami krajev se sami posodabljajo z GitHuba.

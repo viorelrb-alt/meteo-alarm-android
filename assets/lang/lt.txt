@@ -2424,3 +2424,6 @@ THE MAP OF	ŽEMĖLAPIS:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Pėsčiųjų kelias atsiranda, kai esi šiame žemėlapyje. Paspausk mėlyną mygtuką, kad grįžtum į savo vietą.
 you are not here · the blue button takes you to your position	tavęs čia nėra · mėlynas mygtukas nuveda į tavo vietą
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Rodomi ir pastatai, kur juos turime. Iš vietovės ekrano žemėlapio mygtukas atidaro jos žemėlapį, net jei ten nesi.
+Delete the place	Ištrinti vietą
+Delete the place?	Ištrinti vietą?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Išsaugota vieta ištrinama šiukšliadėže po klausimo. Vietovių sąrašai atsinaujina patys iš GitHub.

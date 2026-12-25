@@ -186,7 +186,7 @@ public final class PlacesActivity extends Activity {
 			Kept.forget(this, c);
 			Places.deleted(this, c, list);
 			OffMaps.erase(this, c);
-			Bld.forget(this, c.lat, c.lon);
+			Bld.forget(this, c);
 		}
 		dropped.clear();
 		Intent r = new Intent().putExtra("firstChanged", changedFirst);

@@ -1,6 +1,6 @@
-Aktuelle Version: v.2.331 · 24.12.2026
+Aktuelle Version: v.2.332 · 25.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@map Navigation|Der runde Kompass-Knopf neben Orte öffnet die Karte: die Straßen im Telefon, dein Standort, Suche, Fußweg mit Navigation, gespeicherte Orte. Zwei Finger zoomen. Der rote SOS-Knopf öffnet die Notfall-Navigation: Koordinaten, die 3 nächsten Orte, der Anruf bei der Notrufnummer und Position senden. Gebäude werden auch gezeigt, wo wir sie haben. Auf dem Bildschirm eines Ortes öffnet die Kartentaste dessen Karte, auch wenn du nicht dort bist.
+»@map Navigation|Der runde Kompass-Knopf neben Orte öffnet die Karte: die Straßen im Telefon, dein Standort, Suche, Fußweg mit Navigation, gespeicherte Orte. Zwei Finger zoomen. Der rote SOS-Knopf öffnet die Notfall-Navigation: Koordinaten, die 3 nächsten Orte, der Anruf bei der Notrufnummer und Position senden. Gebäude werden auch gezeigt, wo wir sie haben. Auf dem Bildschirm eines Ortes öffnet die Kartentaste dessen Karte, auch wenn du nicht dort bist. Ein gespeicherter Ort wird nach einer Rückfrage mit dem Papierkorb gelöscht. Die Ortslisten aktualisieren sich selbst von GitHub.
 »@city Orte|Wenn du einen Ort aus einem anderen Land eingibst, wechselt die App selbst das Land; die Landestaste zeigt einen Hinweis; das Download-Feld sagt, was geladen wird, und hat Erneut versuchen. Die Liste bleibt stehen, wenn du einen Ort oder eine Parzelle ankreuzt. Die Notrufnummern außerhalb der EU sind auf offiziellen Quellen geprüft.
 =- Design|kleine Verbesserungen.
 »? Alle Details ansehen|Details · v.2.331

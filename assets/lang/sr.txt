@@ -2358,3 +2358,6 @@ THE MAP OF	МАПА
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Пешачка рута се појављује када си на овој мапи. Притисни плаво дугме да се вратиш на свој положај.
 you are not here · the blue button takes you to your position	ниси овде · плаво дугме те води на твој положај
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Приказане су и зграде, где их имамо. Са екрана места дугме мапе отвара његову мапу, чак и ако ниси тамо.
+Delete the place	Obriši mesto
+Delete the place?	Obrisati mesto?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Sačuvano mesto se briše korpom, nakon pitanja. Spiskovi mesta sami se ažuriraju sa GitHuba.

@@ -2424,3 +2424,6 @@ THE MAP OF	KARTAN ÖVER
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Gångvägen visas när du är på den här kartan. Tryck på den blå knappen för att gå tillbaka till din position.
 you are not here · the blue button takes you to your position	du är inte här · den blå knappen tar dig till din position
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Byggnader visas också, där vi har dem. Från en orts skärm öppnar kartknappen ortens karta, även om du inte är där.
+Delete the place	Ta bort platsen
+Delete the place?	Ta bort platsen?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	En sparad plats tas bort med papperskorgen, efter en fråga. Ortlistorna uppdateras av sig själva från GitHub.

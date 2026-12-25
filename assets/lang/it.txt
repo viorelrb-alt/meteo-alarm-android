@@ -2424,3 +2424,6 @@ THE MAP OF	MAPPA DI
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Il percorso a piedi compare quando sei su questa mappa. Premi il pulsante blu per tornare alla tua posizione.
 you are not here · the blue button takes you to your position	non sei qui · il pulsante blu ti porta alla tua posizione
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Si vedono anche gli edifici, dove li abbiamo. Dalla schermata di una località, il pulsante della mappa apre la sua mappa, anche se non sei lì.
+Delete the place	Elimina il luogo
+Delete the place?	Eliminare il luogo?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Un luogo salvato si elimina con il cestino, dopo una domanda. Gli elenchi delle località si aggiornano da soli da GitHub.

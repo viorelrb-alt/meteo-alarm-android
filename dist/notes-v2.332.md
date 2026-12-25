@@ -9,6 +9,10 @@
 - Apelul de urgență: pictogramă de mobil cu ecran, nu receptorul vechi; butoanele de pe hartă au etichete pentru TalkBack.
 - Ghidarea de urgență: două butoane alăturate, „Ecran stins” și „Oprește ghidarea”. San Marino: 115 = poliție civilă și pompieri.
 - Harta: texte, butoane și linia traseului mari, urmează mărimea textului din aplicație; îndemn „Caută o stradă sau atinge harta”; clădirile (acolo unde avem fișierul, acum Călărași) se descarcă singure; din ecranul unei localități, butonul de hartă deschide harta ei (fără SOS dacă nu ești acolo); Hotel/Mașina/Salvează merg din nou; vremea localităților adăugate se descarcă imediat.
+- Listele de localități se iau singure de pe GitHub, o dată pe zi, cu internet: o listă nouă sau corectată vine fără versiune nouă, pentru orice țară. România are lista corectată (Stoenești și Lunca nu mai sunt în oraș); localitățile cu poziție nesigură nu primesc traseu și nu apar între cele 3 de la SOS.
+- Locurile salvate pe hartă: coș lângă fiecare loc în căutare, butonul „Șterge locul” când e ales un loc salvat, cu întrebare înainte; merge și pentru Hotel și Mașina.
+- Bara de sus a hărții arată doar destinația.
+- Clădirile: un singur fișier pe loc (nu se mai descarcă și vecinii), rezervă în Google Drive, desen mai rapid.
 - Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 ## English
@@ -22,4 +26,8 @@
 - The emergency call shows a mobile phone with a screen, not the old handset; the buttons on the map have labels for TalkBack.
 - Emergency guidance: two buttons side by side, "Screen off" and "Stop the guidance". San Marino: 115 = civil police and fire service.
 - Map: bigger texts, buttons and route line that follow the text size of the app; a hint "Search a street or touch the map"; buildings (where we have the file, now Călărași) download by themselves; from the screen of a town the map button opens its map (no SOS when you are not there); Hotel/Car/Save work again; the weather of added towns downloads at once.
+- The lists of towns come by themselves from GitHub, once a day with internet: a new or corrected list arrives without a new version, for any country. Romania has the corrected list (Stoenești and Lunca are no longer in the city); towns with an unsure position get no way and are not among the 3 of the SOS.
+- Saved places on the map: a bin next to each place in the search, a "Delete the place" button when a saved place is chosen, with a question first; also for Hotel and Car.
+- The top bar of the map shows only the destination.
+- Buildings: one file per place (the neighbours are no longer taken), a back-up in Google Drive, faster drawing.
 - Design improvements and fixes for reported bugs.

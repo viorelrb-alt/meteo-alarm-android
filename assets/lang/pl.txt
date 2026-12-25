@@ -2424,3 +2424,6 @@ THE MAP OF	MAPA:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Trasa piesza pojawi się, gdy będziesz na tej mapie. Naciśnij niebieski przycisk, aby wrócić do swojej pozycji.
 you are not here · the blue button takes you to your position	nie jesteś tutaj · niebieski przycisk zabierze cię do twojej pozycji
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Widać też budynki, tam gdzie je mamy. Z ekranu miejscowości przycisk mapy otwiera jej mapę, nawet jeśli cię tam nie ma.
+Delete the place	Usuń miejsce
+Delete the place?	Usunąć miejsce?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Zapisane miejsce usuwa się koszem, po pytaniu. Listy miejscowości aktualizują się same z GitHuba.
