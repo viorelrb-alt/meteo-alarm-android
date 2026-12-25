@@ -138,11 +138,6 @@ Put the signed APK and its notes in `dist/` (`MeteoAlarmAndroid-v<version>.apk`,
 `main`: the Release workflow publishes them as the Release `v<version>`, which the app then offers
 as an update.
 
-## Install on the phone
-
-Download the APK from [Releases](https://github.com/viorelrb-alt/meteo-alarm-android/releases/latest) on the phone, open it from **My Files**, and allow **Install unknown apps** for that
-app when asked. If Play Protect warns about an unknown developer, choose **Install anyway**.
-
 ## Code
 
 - `src/ro/meteoalarm/android/core/`: plain Java, no Android: data (`Weather`, `Warnings`), texts
