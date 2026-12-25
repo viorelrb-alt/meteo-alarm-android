@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.2.347 · 26.12.2026
+Jelenlegi verzió: v.2.348 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
 »@parcel Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.
 »@map Nyomvonalam|Pont 10 percenként.

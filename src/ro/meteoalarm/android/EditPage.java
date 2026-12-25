@@ -159,6 +159,7 @@ final class EditPage {
 		this.root = root;
 		if (p != null && p.id == src.id) keepName();
 		if (p == null || p.id != src.id) {
+			closeSheet();
 			p = Parcels.Parcel.of(src.line());
 			if (p == null) p = src;
 			st = CropStore.state(a, src);
@@ -170,7 +171,7 @@ final class EditPage {
 	}
 
 	private void draw() {
-		root.removeAllViews();
+		UiKit.clearPage(root);
 		LinearLayout page = col();
 		LinearLayout top = row();
 		top.setPadding(px(14), px(10), px(14), px(10));
@@ -316,7 +317,8 @@ final class EditPage {
 		f.addView(body, new FrameLayout.LayoutParams(Math.min(w, px(TextSize.tablet(a) ? 720 : 600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL));
 		sv.addView(f);
 		page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-		root.addView(page, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		root.addView(page, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		UiKit.turnAll(root);
 	}
 
 	/** "5 corners · perimeter 2.61 km", or no corners yet. */
@@ -964,17 +966,28 @@ final class EditPage {
 
 		ScrollView sv = new ScrollView(a);
 		sv.addView(sh);
-		int w = a.getResources().getDisplayMetrics().widthPixels, h = a.getResources().getDisplayMetrics().heightPixels;
-		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-		sl.topMargin = Math.round(h * 0.08f);
-		scrim.addView(sv, sl);
+		final ScrollView list0 = sv;
+		scrim.addView(sv, listPlace());
 		scrim.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				closeSheet();
 			}
 		});
 		sheet = scrim;
+		scrim.setTag(new UiKit.Turn() {
+			public void turned() {
+				list0.setLayoutParams(listPlace());
+			}
+		});
 		root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+	}
+
+	/** The crop list's place for the screen as it is now. */
+	private FrameLayout.LayoutParams listPlace() {
+		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
+		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+		sl.topMargin = Math.round(dm.heightPixels * 0.08f);
+		return sl;
 	}
 
 	private TextView chip(String name, String sub, boolean on) {
@@ -1075,6 +1088,7 @@ final class EditPage {
 		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(Math.min(w - px(32), px(520)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
 		ScrollView sv = new ScrollView(a);
 		sv.addView(box);
+		final ScrollView warning = sv;
 		scrim.addView(sv, bl);
 		View.OnClickListener close = new View.OnClickListener() {
 			public void onClick(View v) {
@@ -1085,6 +1099,12 @@ final class EditPage {
 		x.setOnClickListener(close);
 		scrim.setOnClickListener(close);
 		sheet = scrim;
+		scrim.setTag(new UiKit.Turn() {
+			public void turned() {
+				warning.setLayoutParams(new FrameLayout.LayoutParams(Math.min(a.getResources().getDisplayMetrics().widthPixels - px(32), px(520)),
+						ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+			}
+		});
 		root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 	}
 

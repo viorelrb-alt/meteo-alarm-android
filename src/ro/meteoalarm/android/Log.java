@@ -33,6 +33,12 @@ final class Log {
 		if (app == null && ctx != null) app = ctx.getApplicationContext();
 	}
 
+	/** v2.348: notes in the log that the screen turned; returns the new position (the caller keeps it). */
+	static int turned(Context ctx, int was, int now, String where) {
+		if (was != now) i(ctx, "ECRAN", "rotit în " + (now == android.content.res.Configuration.ORIENTATION_LANDSCAPE ? "peisaj" : "portret") + " · " + where);
+		return now;
+	}
+
 	static void i(Context ctx, String cat, String msg) {
 		write(ctx, 'I', cat, msg);
 	}

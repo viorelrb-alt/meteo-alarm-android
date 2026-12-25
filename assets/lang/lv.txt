@@ -2553,3 +2553,7 @@ From 0 to 365 days	No 0 līdz 365 dienām
 Pre-harvest interval active: harvest after 	Nogaidīšanas laiks vēl nav beidzies: ražu novākt pēc 
 d	d.
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Nogaidīšanas laiks: dienas no līdzekļa etiķetes; lietotne saglabā tās stundas laikapstākļus un pie lauka rāda, līdz kuram laikam nenovākt.
+1 point · %s	1 punkts · %s
+My trail · 1 point	Mana pēda · 1 punkts
+Trail: 1 point	Pēda: 1 punkts
+Trail: 1 point · last %s	Pēda: 1 punkts · pēdējais %s

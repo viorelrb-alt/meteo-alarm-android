@@ -2553,3 +2553,7 @@ From 0 to 365 days	Minn 0 sa 365 jum
 Pre-harvest interval active: harvest after 	Intervall qabel il-ħsad attiv: aħsad wara 
 d	j
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Intervall qabel il-ħsad: il-jiem mit-tikketta tal-prodott; l-app iżżomm it-temp ta’ dik is-siegħa u turi fuq l-għalqa sa meta m’għandekx taħsad.
+1 point · %s	1 punt · %s
+My trail · 1 point	It-traċċa tiegħi · 1 punt
+Trail: 1 point	Traċċa: 1 punt
+Trail: 1 point · last %s	Traċċa: 1 punt · l-aħħar %s

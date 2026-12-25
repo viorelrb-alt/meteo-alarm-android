@@ -2487,3 +2487,7 @@ From 0 to 365 days	От 0 до 365 дней
 Pre-harvest interval active: harvest after 	Идёт срок ожидания: уборка после 
 d	дн.
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Срок ожидания: дни с этикетки препарата; приложение сохраняет погоду того часа и показывает на участке, до какого дня не убирать урожай.
+1 point · %s	1 точка · %s
+My trail · 1 point	Мой след · 1 точка
+Trail: 1 point	След: 1 точка
+Trail: 1 point · last %s	След: 1 точка · последняя %s

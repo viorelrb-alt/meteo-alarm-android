@@ -2553,3 +2553,7 @@ From 0 to 365 days	Van 0 tot 365 dagen
 Pre-harvest interval active: harvest after 	Wachttijd loopt: oogsten na 
 d	d
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Wachttijd: de dagen van het etiket van het middel; de app bewaart het weer van dat uur en toont bij het perceel tot wanneer je niet mag oogsten.
+1 point · %s	1 punt · %s
+My trail · 1 point	Mijn spoor · 1 punt
+Trail: 1 point	Spoor: 1 punt
+Trail: 1 point · last %s	Spoor: 1 punt · laatste %s

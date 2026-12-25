@@ -1,4 +1,4 @@
-Nuværende version: v.2.347 · 26.12.2026
+Nuværende version: v.2.348 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
 »@parcel Behandlingsfrist|Efter en behandling viser marken, hvornår du tidligst må høste.
 »@map Mit spor|Et punkt hvert 10. minut.

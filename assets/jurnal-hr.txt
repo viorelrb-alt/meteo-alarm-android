@@ -1,4 +1,4 @@
-Trenutačna verzija: v.2.347 · 26.12.2026
+Trenutačna verzija: v.2.348 · 26.12.2026
 » Ukratko, što donosi ova verzija:
 »@parcel Karenca|Nakon tretiranja parcela pokazuje do kada ne žeti.
 »@map Moj trag|Točka svakih 10 minuta.

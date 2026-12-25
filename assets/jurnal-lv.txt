@@ -1,4 +1,4 @@
-Pašreizējā versija: v.2.347 · 26.12.2026
+Pašreizējā versija: v.2.348 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
 »@parcel Nogaidīšanas laiks|Pēc apstrādes lauks rāda, līdz kuram laikam nenovākt ražu.
 »@map Mana pēda|Punkts ik pēc 10 minūtēm.

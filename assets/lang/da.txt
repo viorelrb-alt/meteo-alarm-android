@@ -2553,3 +2553,7 @@ From 0 to 365 days	Fra 0 til 365 dage
 Pre-harvest interval active: harvest after 	Behandlingsfrist gælder: høst efter 
 d	d
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Behandlingsfrist: dagene fra midlets etiket; appen gemmer vejret i den time og viser på marken, hvor længe du ikke må høste.
+1 point · %s	1 punkt · %s
+My trail · 1 point	Mit spor · 1 punkt
+Trail: 1 point	Spor: 1 punkt
+Trail: 1 point · last %s	Spor: 1 punkt · sidste %s

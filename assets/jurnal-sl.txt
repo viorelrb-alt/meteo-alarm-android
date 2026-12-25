@@ -1,4 +1,4 @@
-Trenutna različica: v.2.347 · 26.12.2026
+Trenutna različica: v.2.348 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
 »@parcel Karenca|Po škropljenju parcela pokaže, do kdaj ne spravljati pridelka.
 »@map Moja sled|Točka vsakih 10 minut.

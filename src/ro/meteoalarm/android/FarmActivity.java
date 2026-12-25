@@ -88,6 +88,7 @@ public final class FarmActivity extends Activity {
 
 	@Override
 	protected void onCreate(Bundle b) {
+		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
 		ro.meteoalarm.android.core.Theme.pal = Fetcher.prefs(this).getInt("palette", 0);
 		ro.meteoalarm.android.core.WxIcon.set = Fetcher.iconTheme(Fetcher.prefs(this));
@@ -1082,6 +1083,7 @@ public final class FarmActivity extends Activity {
 	@Override
 	public void onConfigurationChanged(android.content.res.Configuration c) {
 		super.onConfigurationChanged(c);
+		orient = Log.turned(this, orient, c.orientation, "fermier: " + screen);
 		// The list and the edit list change their layout with the phone's position (v2.80).
 		if (screen.equals("list")) showList();
 		else if (screen.equals("plist") && plist != null) plist.show(); // v2.290: the Parcels page changes its columns
@@ -1092,7 +1094,11 @@ public final class FarmActivity extends Activity {
 		else if (screen.equals("pedit") && editor != null) editor.show(root, editor.p);
 		else if (screen.equals("map") && map != null && mapNameIn != null)
 			showMap(mapId, mapNameIn.getText().toString(), map.lat(), map.lon(), map.zoom(), mapBack);
+		UiKit.turnAll(root); // v2.348: a window left open takes the turned screen's size
 	}
+
+	/** The screen's position, for the log. */
+	private int orient;
 
 	/** The name box of the map page (kept when the phone turns, v2.91). */
 	private EditText mapNameIn;

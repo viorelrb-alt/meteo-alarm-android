@@ -749,7 +749,8 @@ final class NavPanel extends View {
 			c.drawRoundRect(tb, 22 * u, 22 * u, p);
 			int np = trl == null ? 0 : trl.size();
 			String l1 = np == 0 ? Tr.t("Trail: the first point is being saved", "Urma: se salvează primul punct")
-					: fmt("Trail: %s points · last %s", "Urma: %s puncte · ultimul %s", np, ago(trl.pts.get(np - 1).time));
+					: np == 1 ? fmt("Trail: 1 point · last %s", "Urma: 1 punct · ultimul %s", ago(trl.pts.get(0).time))
+					: fmt("Trail: %s points · last %s", "Urma: %s puncte · ultimul %s", many(np), ago(trl.pts.get(np - 1).time));
 			text(c, l1, tb.left + 22 * u, tb.top + trH * 0.36f, fit(l1, 29 * u * f, true, tb.width() - 44 * u), ink, true, Paint.Align.LEFT);
 			String l2 = Tr.t("New point every 10 min if you moved over 100 m", "Punct nou la 10 min, dacă te miști peste 100 m");
 			text(c, l2, tb.left + 22 * u, tb.top + trH * 0.76f, fit(l2, 24 * u * f, false, tb.width() - 44 * u), dim, false, Paint.Align.LEFT);
@@ -1759,6 +1760,11 @@ final class NavPanel extends View {
 		return String.format(Locale.US, "%.1f MB", b / 1e6).replace('.', Tr.dot());
 	}
 
+	/** v2.348: the number as it stands before "points": Romanian puts "de" from 20 on (20 de puncte, 105 puncte). */
+	static String many(int n) {
+		return Tr.lang().equals("ro") && n >= 20 && (n % 100 >= 20 || n % 100 == 0) ? n + " de" : String.valueOf(n);
+	}
+
 	private static String fmt(String en, String ro, Object... a) {
 		return String.format(Locale.US, Tr.t(en, ro), a);
 	}
@@ -2026,7 +2032,7 @@ final class NavPanel extends View {
 			y += 104 * su + gapB;
 			bTrailBtn.set(x, y, x + w, y + bh);
 			boolean have = npts > 0;
-			pillButton(c, bTrailBtn, have ? fmt("My trail · %s points", "Urma mea · %s puncte", npts) : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă"), su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
+			pillButton(c, bTrailBtn, npts == 1 ? Tr.t("My trail · 1 point", "Urma mea · 1 punct") : have ? fmt("My trail · %s points", "Urma mea · %s puncte", many(npts)) : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă"), su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
 			y += bh + gapB;
 			bZone.set(x, y, x + w, y + bh);
 			boolean cov = !Double.isNaN(lat) && Relief.covers(ctx, lat, lon);
@@ -2047,7 +2053,7 @@ final class NavPanel extends View {
 		} else if (scr == S_TRAIL || scr == S_STOP) {
 			text(c, scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
 			String km = tl == null ? "0" : dist(tl.meters());
-			String big = fmt("%s points · %s", "%s puncte · %s", npts, km);
+			String big = npts == 1 ? fmt("1 point · %s", "1 punct · %s", km) : fmt("%s points · %s", "%s puncte · %s", many(npts), km);
 			text(c, big, x, y + 74 * su, fit(big, 60 * su, true, w), ink, true, Paint.Align.LEFT);
 			y += 132 * su;
 			if (small) {

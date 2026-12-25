@@ -161,6 +161,7 @@ final class CropUi {
 				if (i > 0) list.addView(rule());
 				list.addView(evRow(p, st, shown.get(i)));
 			}
+			list.setTag(Columns.KEEP); // v2.348: "All the history" stays under its records
 			b.addView(list);
 		}
 		TextView all = k.text(Tr.t("All the history ›", "Tot istoricul ›"), 15, k.accent, true);
@@ -649,13 +650,16 @@ final class CropUi {
 		if (!used.isEmpty()) {
 			final String[] us = used.toArray(new String[0]);
 			TextView ub = k.text(Tr.t("Used before:", "Folosite:"), 12.5f, k.dim, false);
-			ub.setTag(Columns.KEEP);
-			c.addView(ub, k.lp(-1, -2, 6));
-			c.addView(k.chipsWrap(us, null, false, new UiKit.Pick() {
+			// v2.348: the word and the products on one row (sideways the types no longer fall under the edge)
+			ViewGroup products = (ViewGroup) k.chipsWrap(us, null, false, new UiKit.Pick() {
 				public void pick(int i) {
 					if (i >= 0) prod.setText(us[i]);
 				}
-			}), k.lp(-1, -2, 4));
+			});
+			ub.setGravity(Gravity.CENTER_VERTICAL);
+			ub.setMinHeight(k.px(44));
+			products.addView(ub, 0);
+			c.addView(products, k.lp(-1, -2, 8));
 		}
 		final String[] typeKeys = { "fungicide", "insecticide", "herbicide", "foliar" };
 		final String[] typeNames = { Tr.t("Fungicide", "Fungicid"), Tr.t("Insecticide", "Insecticid"), Tr.t("Herbicide", "Erbicid"), Tr.t("Foliar", "Foliar") };

@@ -37,6 +37,9 @@ public class CropShotTest {
 			v.layout(0, 0, w, h);
 			ShadowLooper.idleMainLooper();
 		}
+		// the test's own window may lay the view out again at its size: the asked size is set last
+		v.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
+		v.layout(0, 0, w, h);
 		preDraw(v); // centred one-line texts get their place (the window does this on a phone)
 		Bitmap b = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
 		Canvas c = new Canvas(b);

@@ -35,3 +35,7 @@ Nu desenează GPS, busolă, descărcări reale, TalkBack.
 ## The picture of "Send the app" and the Log window (v2.344)
 - `share-picture.sh WORKDIR` makes `assets/share_ro.jpg` / `share_en.jpg` from three screens drawn with sample data (see the script).
 - `ShareSendTest` checks what "Send the app" hands to the other app (text and picture); `LogShotTest` draws the Log window.
+
+## Pagina fermierului și rotirea (v2.348)
+`run-turn.sh <prefix> <scara textului> <întunecat> [tablet|small]` pornește FarmActivity, deschide fiecare fereastră, scrie în ea,
+rotește și verifică să rămână deschisă, cu textul. Jar-ul android-all 13 e necesar (vezi mai sus).

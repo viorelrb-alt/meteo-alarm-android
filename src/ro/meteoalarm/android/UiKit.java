@@ -446,17 +446,38 @@ final class UiKit {
 	// --- The sheet from the bottom -----------------------------------------------------------------
 
 	/** An open sheet over ROOT; close() takes it away. */
-	final class Sheet {
+	/** v2.348: a window open over a page (its scrim's tag). It stays when the page under it is drawn again. */
+	interface Turn {
+		/** The screen may have another size now: arrange the window for it. */
+		void turned();
+	}
+
+	/** v2.348: empties ROOT for a new page, but keeps the windows open over it (their fields and what was written). */
+	static void clearPage(ViewGroup root) {
+		for (int i = root.getChildCount() - 1; i >= 0; i--) if (!(root.getChildAt(i).getTag() instanceof Turn)) root.removeViewAt(i);
+	}
+
+	/** Arranges again the windows open over ROOT. */
+	static void turnAll(ViewGroup root) {
+		for (int i = 0; i < root.getChildCount(); i++) if (root.getChildAt(i).getTag() instanceof Turn) ((Turn) root.getChildAt(i).getTag()).turned();
+	}
+
+	final class Sheet implements Turn {
 		final FrameLayout scrim;
 		final LinearLayout body;
 		final FrameLayout root;
 		Runnable onClose;
 		private LinearLayout head;
 		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
-		private final boolean two = a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		private boolean two;
+		private ScrollView scroll;
+		private TextView cancel, save;
+		private LinearLayout bottom, bottomIn;
+		private int buttonPad;
 
 		Sheet(FrameLayout root, String icon, String title) {
 			this.root = root;
+			two = a.getResources().getDisplayMetrics().widthPixels >= px(600);
 			scrim = new FrameLayout(a);
 			scrim.setBackgroundColor(Glass.scrim(dark));
 			scrim.setClickable(true);
@@ -466,6 +487,7 @@ final class UiKit {
 			body.setBackground(pane);
 			body.setPadding(px(18), px(10), px(18), px(18));
 			body.setClickable(true);
+			scrim.setTag(this);
 			View grip = new View(a);
 			grip.setBackground(round(edge, px(3), 0));
 			LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(px(40), px(5));
@@ -503,20 +525,57 @@ final class UiKit {
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
 			// v2.347: as many columns as the width holds, in the form's order
-			if (content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(300) * Math.max(1f, ts * 0.85f)), px(14));
+			if (content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(270) * Math.max(1f, ts * 0.85f)), px(14));
 			ScrollView sv = new ScrollView(a);
+			scroll = sv;
 			sv.setFillViewport(false);
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
-			int w = a.getResources().getDisplayMetrics().widthPixels;
-			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(w - px(32), px(1100)) : Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-			sl.topMargin = two ? px(8) : px(40);
-			scrim.addView(sv, sl);
+			scrim.addView(sv, place());
 			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 			if (!Motion.off(a)) {
 				sv.setTranslationY(px(300));
 				sv.setAlpha(0);
 				sv.animate().translationY(0).alpha(1).setDuration(220).start();
+			}
+		}
+
+		/** The window's width and place for the screen as it is now. */
+		private FrameLayout.LayoutParams place() {
+			android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
+			two = dm.widthPixels >= px(600);
+			// a phone on its side: less empty room, so more of the form shows
+			boolean low = dm.heightPixels < px(520);
+			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
+			((LinearLayout.LayoutParams) body.getChildAt(0).getLayoutParams()).bottomMargin = px(low ? 2 : 8);
+			((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 4 : 10);
+			arrange();
+			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			sl.topMargin = low ? px(4) : two ? px(8) : px(40);
+			return sl;
+		}
+
+		@Override
+		public void turned() {
+			if (scroll != null) scroll.setLayoutParams(place());
+		}
+
+		/** Cancel and Save in the title row on a wide screen, else at the bottom. */
+		private void arrange() {
+			if (save == null) return;
+			for (View v : new View[] { cancel, save, bottom }) if (v.getParent() != null) ((ViewGroup) v.getParent()).removeView(v);
+			int pad = two ? px(22) : buttonPad; // beside the ✕, each as wide as its text
+			cancel.setPadding(pad, cancel.getPaddingTop(), pad, cancel.getPaddingBottom());
+			save.setPadding(pad, save.getPaddingTop(), pad, save.getPaddingBottom());
+			if (two) {
+				LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+				l.rightMargin = px(10);
+				head.addView(cancel, head.getChildCount() - 1, l);
+				head.addView(save, head.getChildCount() - 1, new LinearLayout.LayoutParams(l));
+			} else {
+				bottom.addView(cancel, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+				bottom.addView(save, weight(10));
+				bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 			}
 		}
 
@@ -531,33 +590,23 @@ final class UiKit {
 		}
 
 		/** Cancel and Save at the bottom; SAVE runs on Save. */
-		void buttons(LinearLayout into, String saveLabel, final Runnable save) {
-			LinearLayout r = row();
-			TextView c = button(Tr.t("Cancel", "Renunță"), false);
-			c.setOnClickListener(new View.OnClickListener() {
+		void buttons(LinearLayout into, String saveLabel, final Runnable run) {
+			bottomIn = into;
+			bottom = row();
+			cancel = button(Tr.t("Cancel", "Renunță"), false);
+			cancel.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					close();
 				}
 			});
-			r.addView(c, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-			TextView s = button(saveLabel, true);
-			s.setOnClickListener(new View.OnClickListener() {
+			save = button(saveLabel, true);
+			save.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
-					save.run();
+					run.run();
 				}
 			});
-			r.addView(s, weight(10));
-			if (two) { // beside the ✕, each as wide as its text
-				r.removeAllViews();
-				LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-				l.rightMargin = px(10);
-				c.setPadding(px(22), c.getPaddingTop(), px(22), c.getPaddingBottom());
-				s.setPadding(px(22), s.getPaddingTop(), px(22), s.getPaddingBottom());
-				head.addView(c, head.getChildCount() - 1, l);
-				head.addView(s, head.getChildCount() - 1, l);
-				return;
-			}
-			into.addView(r, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
+			buttonPad = cancel.getPaddingLeft();
+			arrange(); // show() places them again, once it knows the screen
 		}
 	}
 

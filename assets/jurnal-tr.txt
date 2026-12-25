@@ -1,4 +1,4 @@
-Geçerli sürüm: v.2.347 · 26.12.2026
+Geçerli sürüm: v.2.348 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@parcel Bekleme süresi|İlaçlamadan sonra parsel, ne zamana kadar hasat edilmeyeceğini gösterir.
 »@map İzim|Her 10 dakikada bir nokta.

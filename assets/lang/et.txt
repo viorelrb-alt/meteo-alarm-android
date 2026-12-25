@@ -2553,3 +2553,7 @@ From 0 to 365 days	0 kuni 365 päeva
 Pre-harvest interval active: harvest after 	Ooteaeg kestab: korista pärast 
 d	p
 Pre-harvest interval: the days from the product's label; the app keeps the weather of that hour and shows on the parcel until when not to harvest.	Ooteaeg: päevad vahendi etiketilt; rakendus salvestab selle tunni ilma ja näitab põllu juures, mis ajani mitte koristada.
+1 point · %s	1 punkt · %s
+My trail · 1 point	Minu jälg · 1 punkt
+Trail: 1 point	Jälg: 1 punkt
+Trail: 1 point · last %s	Jälg: 1 punkt · viimane %s

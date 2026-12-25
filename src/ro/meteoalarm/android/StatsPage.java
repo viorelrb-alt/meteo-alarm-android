@@ -217,6 +217,7 @@ final class StatsPage {
 	private View section(String title, View right) {
 		LinearLayout r = row();
 		r.setPadding(0, px(18), 0, px(8));
+		r.setTag(Columns.KEEP); // v2.348: a title stays with what follows it, also in columns
 		// v2.010: with something at the end, the title takes the room left by it (smaller if need be).
 		if (right != null) {
 			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
@@ -381,22 +382,30 @@ final class StatsPage {
 		final List<int[]> keep = new ArrayList<int[]>();
 		ScrollView old = findScroll(root);
 		final int oldY = old != null && root.getTag() instanceof Long && (Long) root.getTag() == p.id * 10 + tab ? old.getScrollY() : 0;
-		root.removeAllViews();
+		// v2.348: a window open over this parcel's page stays (the phone turned, new data came)
+		if (root.getTag() instanceof Long && (Long) root.getTag() / 10 == p.id) UiKit.clearPage(root);
+		else root.removeAllViews();
 		bubble = null;
 		Glass.grab(null);
 		root.setTag(p.id * 10 + tab);
 		if (embed) {
 			showEmbedded(root, status, old != null ? Math.min(old.getScrollY(), spacer) : 0);
+			UiKit.turnAll(root);
 			return;
 		}
 		boolean tablet = TextSize.tablet(a);
-		int maxW = px(tablet ? 720 : 600);
+		// v2.348 (Viorel 26.12): a wide screen (sideways or a tablet) takes its whole width, in columns
+		boolean wide = a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		int maxW = px(wide ? 1100 : tablet ? 720 : 600);
 
 		LinearLayout top = col();
 		top.setPadding(px(14), px(10), px(14), px(10));
-		top.setBackground(Glass.panelBg(dark, 0, dp));
-		top.addView(header());
-		top.addView(picker(), wide(10));
+		if (wide) top.addView(header(picker())); // one row less, and no frame around the top
+		else {
+			top.setBackground(Glass.panelBg(dark, 0, dp));
+			top.addView(header(null));
+			top.addView(picker(), wide(10));
+		}
 		if (cst != null && cst.split()) top.addView(subChips(), wide(8));
 		top.addView(tabs(), wide(10));
 
@@ -417,6 +426,7 @@ final class StatsPage {
 		TextView src = tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
 				+ (status != null ? status : ""), 11.5f, false, dim);
 		body.addView(src, wide(16));
+		if (wide) columns(body);
 
 		final ScrollView sv = new ScrollView(a);
 		sv.setFillViewport(true);
@@ -433,12 +443,18 @@ final class StatsPage {
 			sv.addView(centred(body, maxW));
 			page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		}
-		root.addView(page, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		root.addView(page, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		UiKit.turnAll(root);
 		if (oldY > 0) sv.post(new Runnable() {
 			public void run() {
 				sv.scrollTo(0, oldY);
 			}
 		});
+	}
+
+	/** v2.348: the page's parts in as many columns as the width holds. */
+	private void columns(LinearLayout body) {
+		Columns.spread(body, Math.round(px(280) * Math.max(1f, fs * 0.85f)), px(14));
 	}
 
 	/** v2.020: the page inside the main screen, scrolled to Y0. */
@@ -465,7 +481,7 @@ final class StatsPage {
 			};
 			all.addView(room, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, spacer));
 		}
-		all.addView(header());
+		all.addView(header(null));
 		if (cst != null && cst.split()) all.addView(subChips(), wide(10));
 		all.addView(tabs(), wide(12));
 		LinearLayout body = col();
@@ -484,6 +500,7 @@ final class StatsPage {
 		if (d == null) cropBlock(body, root);
 		body.addView(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
 				+ (status != null ? status : ""), 11.5f, false, dim), wide(16));
+		if (embedW >= px(600)) columns(body);
 		all.addView(body);
 		final ScrollView sv = new ScrollView(a);
 		sv.setVerticalScrollBarEnabled(false);
@@ -494,7 +511,7 @@ final class StatsPage {
 				host.scrolled(y);
 			}
 		});
-		root.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		root.addView(sv, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		host.scrolled(y0);
 		if (y0 > 0) sv.post(new Runnable() {
 			public void run() {
@@ -522,7 +539,8 @@ final class StatsPage {
 		return f;
 	}
 
-	private View header() {
+	/** Back, the page's name (or MIDDLE, the parcel's box, on a wide screen) and the export. */
+	private View header(View middle) {
 		LinearLayout r = row();
 		View back = new View(a) {
 			final Paint pt = new Paint(Paint.ANTI_ALIAS_FLAG);
@@ -568,7 +586,8 @@ final class StatsPage {
 				tc.addView(sub, wide(2));
 			}
 			r.addView(tc, tl);
-		} else {
+		} else if (middle != null) r.addView(middle, tl);
+		else {
 			FitText t = tv(Tr.t("Statistics", "Statistici"), 22, true, ink);
 			t.one(0.6f);
 			r.addView(t, tl);
@@ -632,7 +651,19 @@ final class StatsPage {
 	/** v2.280 (Viorel 01.12): the current crop's block (CULTURA ACTUALĂ, ÎNREGISTREAZĂ, the last records). */
 	private void cropBlock(LinearLayout body, FrameLayout root) {
 		View v = host.crops(whole, root);
-		if (v != null) body.addView(v, wide(4));
+		if (v == null) return;
+		boolean wide = embed ? embedW >= px(600) : a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		ViewGroup parts = wide && v instanceof ViewGroup && ((ViewGroup) v).getChildAt(0) instanceof Columns ? (ViewGroup) ((ViewGroup) v).getChildAt(0) : null;
+		if (parts == null) {
+			body.addView(v, wide(4));
+			return;
+		}
+		// on a wide screen the block's parts go into the page's own columns, so the columns come out even
+		while (parts.getChildCount() > 0) {
+			View part = parts.getChildAt(0);
+			parts.removeViewAt(0);
+			body.addView(part, part.getLayoutParams());
+		}
 	}
 
 	/** v2.280: the whole parcel or one subparcel, for the statistics. */
@@ -2385,6 +2416,13 @@ final class StatsPage {
 		int w = a.getResources().getDisplayMetrics().widthPixels;
 		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 		scrim.addView(sv, sl);
+		final ScrollView box = sv;
+		scrim.setTag(new UiKit.Turn() {
+			public void turned() {
+				box.setLayoutParams(new FrameLayout.LayoutParams(Math.min(a.getResources().getDisplayMetrics().widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT,
+						Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL));
+			}
+		});
 		View.OnClickListener close = new View.OnClickListener() {
 			public void onClick(View v) {
 				root.removeView(scrim);
