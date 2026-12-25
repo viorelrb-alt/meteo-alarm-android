@@ -143,6 +143,7 @@ final class NavPanel extends View {
 		named(l, bClose, ordinary ? (walk || !Double.isNaN(destLa) ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide")) : fromMap ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide"));
 		if (ordinary) {
 			named(l, bSos, Tr.t("Emergency navigation", "Navigare de urgență"));
+			named(l, bGrab, sheetMin ? Tr.t("Make the sheet larger", "Mărește fereastra") : Tr.t("Make the sheet smaller", "Micșorează fereastra"));
 			named(l, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"));
 			named(l, bTrailBtn, Tr.t("My trail", "Urma mea"));
 			named(l, bZone, Tr.t("Save the zone (offline)", "Salvează zona (fără internet)"));
@@ -153,6 +154,7 @@ final class NavPanel extends View {
 			named(l, bQuiet, Tr.t("Screen off", "Ecran stins"));
 			named(l, bStop, Tr.t("Stop going back", "Oprește întoarcerea"));
 		} else {
+			named(l, bGrab, sheetMin ? Tr.t("Make the sheet larger", "Mărește fereastra") : Tr.t("Make the sheet smaller", "Micșorează fereastra"));
 			boolean several = !OffMaps.eu(country) && Emergency.list(country) != null;
 			named(l, bCall, several ? Tr.t("Emergency numbers", "Numere de urgență") : Tr.t("Call ", "Sună ") + Emergency.of(country)[0]);
 			named(l, bSend, Tr.t("Send the position", "Trimite poziția"));
@@ -573,14 +575,16 @@ final class NavPanel extends View {
 			bl = wrap(warn, fs, false, colW - 190 * u);
 			bannerH = (36 + bl.size() * 42) * u + 20 * u;
 		}
-		float gpsH = 112 * u, tabsH = 96 * u, insH = 0, statH = 50 * u, btnH = 98 * u, gap = 16 * u;
+		float gpsH = 112 * u, tabsH = 108 * u, insH = 0, statH = 50 * u, btnH = 98 * u, gap = 16 * u;
 		boolean routeOk = route != null && g != null;
 		boolean navOn = NavService.running();
 		boolean guideBtn = routeOk || navOn;
 		Trail trl = Nav.trail;
 		float trH = navOn ? 78 * u : 0;
 		boolean getBtn = !routeOk && !NavFetch.busy() && NetJob.online(getContext());
-		float lowH = gpsH + gap + tabsH + gap + statH + (navOn ? gap + trH : 0) + (guideBtn || getBtn ? gap + btnH : 0);
+		boolean smallE = sheetMin && !land; // v2.341: the lower part made small: one card with where you go
+		float smallH = 170 * u;
+		float lowH = smallE ? smallH : gpsH + gap + tabsH + gap + statH + (navOn ? gap + trH : 0) + (guideBtn || getBtn ? gap + btnH : 0);
 		float y = top;
 		if (land) {
 			float need = lowH + (banner ? bannerH + gap : 0);
@@ -592,7 +596,7 @@ final class NavPanel extends View {
 				y += bannerH + gap;
 			}
 			float lowTop = bot - lowH;
-			if (lowTop < y + 360 * u) {
+			if (!smallE && lowTop < y + 360 * u) {
 				f = Math.max(0.6f, (bot - y - 360 * u) / lowH);
 				gpsH *= f; tabsH *= f; insH *= f; statH *= f; btnH *= f; gap *= f; trH *= f;
 				lowH = gpsH + gap + tabsH + gap + statH + (navOn ? gap + trH : 0) + (guideBtn || getBtn ? gap + btnH : 0);
@@ -611,6 +615,49 @@ final class NavPanel extends View {
 		stroke(Glass.edge(dark), 2 * u);
 		c.drawRoundRect(map, 30 * u, 30 * u, p);
 		overlays(c, u, ink, dim, red, has);
+		if (!land) {
+			// the line to pull: small / large lower part
+			float hy = map.bottom + (smallE ? 8 : gap / 2) * u - (smallE ? 0 : 4 * u);
+			bGrab.set(map.left, map.bottom - 30 * u, map.right, map.bottom + (smallE ? 40 : gap + 24) * u);
+			fill(Glass.alpha(dim, 0.75f));
+			c.drawRoundRect(new RectF(W / 2f - 42 * u, map.bottom + (smallE ? 10 : 4) * u, W / 2f + 42 * u, map.bottom + (smallE ? 18 : 12) * u), 4 * u, 4 * u, p);
+		}
+		if (smallE) {
+			RectF cd = new RectF(m, map.bottom + 28 * u, W - m, bot);
+			fill(Glass.card(dark));
+			c.drawRoundRect(cd, 34 * u, 34 * u, p);
+			stroke(Glass.edge(dark), 2 * u);
+			c.drawRoundRect(cd, 34 * u, 34 * u, p);
+			float ar = Math.min(60 * u, cd.height() * 0.36f), acx = cd.right - 28 * u - ar, acy = cd.centerY();
+			float tw0 = cd.width() - 56 * u - 2 * ar - 24 * u;
+			String nm = to == null ? Tr.t("Waiting for the position…", "Aștept poziția…") : to.name;
+			text(c, nm, cd.left + 28 * u, cd.top + cd.height() * 0.36f, fit(nm, 50 * u, true, tw0), ink, true, Paint.Align.LEFT);
+			String st = to == null ? "" : routeOk ? dist(g.remaining) + " " + Tr.t("on the way", "pe drum") + " · " + CompassPanel.dir8(to.bearing) + " " + Math.round(to.bearing) + "°" : "≈ " + dist(to.km * 1000) + " · " + CompassPanel.dir8(to.bearing) + " " + Math.round(to.bearing) + "°";
+			text(c, st, cd.left + 28 * u, cd.top + cd.height() * 0.72f, fit(st, 32 * u, false, tw0), dim, false, Paint.Align.LEFT);
+			if (to != null) {
+				// the arrow: toward the town, relative to where the phone points
+				float ang = (float) (to.bearing - (Float.isNaN(heading) ? 0 : heading));
+				fill(alpha(accent, 0.14f));
+				c.drawCircle(acx, acy, ar, p);
+				stroke(accent, 3 * u);
+				c.drawCircle(acx, acy, ar, p);
+				c.save();
+				c.rotate(ang, acx, acy);
+				Path ap = new Path();
+				ap.moveTo(acx, acy - ar * 0.72f);
+				ap.lineTo(acx + ar * 0.42f, acy + ar * 0.5f);
+				ap.lineTo(acx, acy + ar * 0.22f);
+				ap.lineTo(acx - ar * 0.42f, acy + ar * 0.5f);
+				ap.close();
+				fill(accent);
+				c.drawPath(ap, p);
+				c.restore();
+			}
+			bGuide.setEmpty();
+			bGet.setEmpty();
+			bStopG.setEmpty();
+			return;
+		}
 		// The column / the lower part.
 		float x = colX, w = colW;
 		float yy = land ? top : lowTopOf(bot, gpsH, tabsH, insH, statH + (navOn ? gap + trH : 0), btnH, gap, guideBtn || getBtn);
@@ -648,11 +695,23 @@ final class NavPanel extends View {
 			stroke(sel ? accent : Glass.edge(dark), (sel ? 3 : 2) * u);
 			c.drawRoundRect(tab[i], 24 * u, 24 * u, p);
 			CompassPanel.houseMark(c, p, tab[i].left + 38 * u, tab[i].centerY(), 17 * u, CompassPanel.TOWN_COL[i], boxC);
-			float tx = tab[i].left + 66 * u, mw = tab[i].right - tx - 10 * u;
-			text(c, t.name, tx, tab[i].top + tabsH * 0.34f, fit(t.name, 30 * u * f, true, mw), ink, true, Paint.Align.LEFT);
+			float tx = tab[i].left + 58 * u, mw = tab[i].right - tx - 8 * u;
+			float ns = 30 * u * f;
+			List<String> nl = null;
+			if (width(t.name, ns, true) > mw) { // a long name: two lines at the biggest size that fits, not tiny letters
+				for (float kk = 0.85f; kk >= 0.5f && nl == null; kk -= 0.05f) {
+					List<String> tr = wrap(t.name, 30 * u * f * kk, true, mw);
+					boolean ok = tr.size() <= 2;
+					for (String q : tr) if (width(q, 30 * u * f * kk, true) > mw) ok = false;
+					if (ok) { nl = tr; ns = 30 * u * f * kk; }
+				}
+				if (nl == null) ns = fit(t.name, 30 * u * f, true, mw);
+			}
+			if (nl == null) text(c, t.name, tx, tab[i].top + tabsH * 0.34f, ns, ink, true, Paint.Align.LEFT);
+			else for (int q = 0; q < nl.size(); q++) text(c, nl.get(q), tx, tab[i].top + tabsH * (0.25f + 0.25f * q), ns, ink, true, Paint.Align.LEFT);
 			NavRoute.Route r = i < 3 ? Nav.routes[i] : null;
 			String d = r != null ? dist(r.meters) : "≈ " + dist(t.km * 1000);
-			text(c, d, tx, tab[i].top + tabsH * 0.7f, fit(d, 27 * u * f, false, mw), dim, false, Paint.Align.LEFT);
+			text(c, d, tx, tab[i].top + tabsH * 0.82f, fit(d, 25 * u * f, false, mw), dim, false, Paint.Align.LEFT);
 		}
 		yy += tabsH + gap;
 		// (the next turn is in the glass sheet over the map)
@@ -926,9 +985,11 @@ final class NavPanel extends View {
 				float cx = Math.max(map.left + 36 * u, Math.min(map.right - 36 * u, x)), cy = Math.max(map.top + 36 * u, Math.min(map.bottom - 36 * u, y));
 				if (!bIn.isEmpty() && cx > bIn.left - 40 * u && cy > bIn.top - 50 * u) cx = bIn.left - 50 * u;
 				if (!sheet.isEmpty() && cy < sheet.bottom + 40 * u) cy = sheet.bottom + 40 * u;
+				if (cx > map.right - 140 * u && cy < map.top + 140 * u) cy = map.top + 150 * u; // not under the close button
 				CompassPanel.houseMark(c, p, cx, cy, 20 * u, CompassPanel.TOWN_COL[i], dark ? 0xFF0A1020 : 0xFFFFFFFF);
 				continue;
 			}
+			if (!bClose.isEmpty() && Math.abs(x - bClose.centerX()) < bClose.width() * 0.9f && Math.abs(y - bClose.centerY()) < bClose.height() * 0.9f) y = bClose.bottom + 34 * u; // not under the close button
 			CompassPanel.houseMark(c, p, x, y, (sel ? 26 : 20) * u, CompassPanel.TOWN_COL[i], dark ? 0xFF0A1020 : 0xFFFFFFFF);
 			float ts = 32 * u;
 			float tw = width(t.name, ts, true);
@@ -1355,6 +1416,12 @@ final class NavPanel extends View {
 			return true;
 		}
 		Context ctx = getContext();
+		if (bGrab.contains(downX, downY) && !bClose.contains(downX, downY) && !bIn.contains(downX, downY) && !bOut.contains(downX, downY) && !bHome.contains(downX, downY) && !bSos.contains(downX, downY)) { // the line of the sheet: a pull down makes it small, a pull up large, a tap changes it
+			float dy = y - downY;
+			sheetMin = dy > 24 * dp ? true : dy < -24 * dp ? false : !sheetMin;
+			invalidate();
+			return true;
+		}
 		if (ordinary && tapOrdinary(x, y)) return true;
 		if (bClose.contains(x, y)) {
 			if (fromMap) {
@@ -1452,6 +1519,9 @@ final class NavPanel extends View {
 	private int scr = S_POS;
 	private int chosen = -1, passedSeen = -2;
 	private long okUntil;
+	/** v2.341 (Viorel): the lower sheet can be made small, to leave the map room: the line on its top edge. */
+	static boolean sheetMin;
+	private final RectF bGrab = new RectF();
 	private final RectF bGoNav = new RectF(), bTrailBtn = new RectF(), bTrailClose = new RectF(), bTrailDel = new RectF(), bCont = new RectF(), bNew = new RectF(), bQuiet = new RectF(), bZone = new RectF();
 	private final List<Object[]> ptHit = new ArrayList<Object[]>();
 
@@ -1616,6 +1686,7 @@ final class NavPanel extends View {
 		bSend.setEmpty();
 		bBanner.setEmpty();
 		box.setEmpty();
+		bGrab.setEmpty();
 	}
 
 	private String townHere() {
@@ -1700,6 +1771,8 @@ final class NavPanel extends View {
 		float m = 28 * ug, top = 52 * ug, bot = H - 24 * ug;
 		float r = 44 * ug;
 		float shWanted = (scr == S_POS ? 660 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
+		boolean small = sheetMin; // small sheet: only the main line of the screen
+		if (small) shWanted = (scr == S_POS ? 214 : scr == S_RET ? 270 : scr == S_STOP ? 270 : 160) * u;
 		float sh = shWanted;
 		float sw = land ? Math.min(W * 0.46f, 700 * u) : W - 2 * m;
 		float sx = land ? W - m - sw : m;
@@ -1708,6 +1781,7 @@ final class NavPanel extends View {
 		float su = u * Math.min(1f, sh / shWanted);
 		float sTop = bot - sh;
 		box.set(sx, sTop, sx + sw, bot);
+		bGrab.set(box.left, box.top, box.right, box.top + 64 * ug);
 		float mapRight = land ? sx - m : W;
 		map.set(0, 0, mapRight, land ? H : sTop + 30 * ug);
 		curG = g;
@@ -1859,6 +1933,9 @@ final class NavPanel extends View {
 		c.drawRoundRect(box, 40 * u, 40 * u, p);
 		stroke(Glass.edge(dark), 2 * u);
 		c.drawRoundRect(box, 40 * u, 40 * u, p);
+		float gw = 84 * ug, gy = box.top + 14 * ug; // the line to pull: small sheet / large sheet
+		fill(Glass.alpha(dim, 0.75f));
+		c.drawRoundRect(new RectF(box.centerX() - gw / 2, gy, box.centerX() + gw / 2, gy + 8 * ug), 4 * ug, 4 * ug, p);
 		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 26 * su;
 		float bh = 92 * su, gapB = 16 * su;
 		if (scr == S_POS) {
@@ -1875,6 +1952,7 @@ final class NavPanel extends View {
 			}
 			if (mode == 1) sub.append(sub.length() > 0 ? " · " : "").append(Tr.t("the map follows you", "harta te urmează"));
 			text(c, sub.toString(), x, y + 128 * su, fit(sub.toString(), 28 * su, false, w), dim, false, Paint.Align.LEFT);
+			if (!small) {
 			String co = Double.isNaN(lat) ? "–" : String.format(Locale.US, "%.5f° %s  %.5f° %s", Math.abs(lat), lat >= 0 ? "N" : "S", Math.abs(lon), lon >= 0 ? "E" : (Tr.ro() ? "V" : "W")).replace('.', Tr.dot());
 			RectF gb = new RectF(x, y + 152 * su, x + w, y + 152 * su + 100 * su);
 			stroke(Glass.edge(dark), 2 * u);
@@ -1897,20 +1975,28 @@ final class NavPanel extends View {
 			else if (Relief.failed) {
 				zt = Tr.t("The zone could not be saved · try again", "Zona nu s-a putut salva · încearcă din nou");
 				zc = warn;
-			} else if (cov) zt = fmt("Zone saved · %s km · %s", "Zonă salvată · %s km · %s", Math.round("mountain".equals(Relief.result) ? Relief.MOUNTAIN_KM : Relief.PLAIN_KM), mb(Relief.size(ctx)));
+			} else if (cov) zt = fmt("Zone saved · %s km · %s", "Zonă salvată · %s km · %s", Math.round("mountain".equals(Relief.result) ? Relief.MOUNTAIN_KM : Relief.PLAIN_KM), mb(Relief.zoneSize(ctx, lat, lon, "mountain".equals(Relief.result) ? Relief.MOUNTAIN_KM : Relief.PLAIN_KM)));
 			else {
 				zt = Double.isNaN(lat) ? Tr.t("Save the zone (offline)", "Salvează zona (fără internet)") : fmt("Save the zone · about %s", "Salvează zona · circa %s", mb(Relief.tiles(lat, lon, Relief.PLAIN_KM).size() * 122000L));
 				zc = ink;
 			}
 			pillButton(c, bZone, zt, su, zc, Glass.card(dark), cov ? okc : Glass.edge(dark), 0);
-			if (box.bottom - y - bh > 40 * su) text(c, Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), x, y + bh + 36 * su, fit(Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), 25 * su, false, w), dim, false, Paint.Align.LEFT);
+			if (box.bottom - y - bh > 46 * su) paragraph(c, Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), x, y + bh + 36 * su, 25 * su, w, Math.max(1, 1 + (int) ((box.bottom - 30 * su - (y + bh + 36 * su)) / (25 * su * 1.28f))), dim);
+			}
 		} else if (scr == S_TRAIL || scr == S_STOP) {
 			text(c, scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
 			String km = tl == null ? "0" : dist(tl.meters());
 			String big = fmt("%s points · %s", "%s puncte · %s", npts, km);
 			text(c, big, x, y + 74 * su, fit(big, 60 * su, true, w), ink, true, Paint.Align.LEFT);
 			y += 132 * su;
-			if (scr == S_TRAIL) {
+			if (small) {
+				// small sheet: the line above, and "Continue" when the navigation is stopped
+				if (scr == S_STOP) {
+					float cb = 96 * su;
+					bCont.set(x, box.bottom - 24 * su - cb, x + w, box.bottom - 24 * su);
+					pillButton(c, bCont, Tr.t("Continue", "Continuă"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
+				}
+			} else if (scr == S_TRAIL) {
 				String s2 = npts == 0 ? "" : fmt("from %s · last point %s", "din %s · ultimul punct %s", hhmm(tl.pts.get(0).time), ago(tl.pts.get(npts - 1).time));
 				text(c, s2, x, y, fit(s2, 29 * su, false, w), dim, false, Paint.Align.LEFT);
 				y += 50 * su;
@@ -1947,7 +2033,7 @@ final class NavPanel extends View {
 				pillButton(c, bNew, Tr.t("Start a new one", "Începe una nouă"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 				pillButton(c, bTrailBtn, Tr.t("My trail", "Urma mea"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 				String nt = Tr.t("\"Start a new one\" keeps the old trail. Only you can delete it.", "„Începe una nouă” păstrează urma veche. Doar tu o poți șterge.");
-				text(c, nt, x, y + bh + 40 * su, fit(nt, 25 * su, false, w), dim, false, Paint.Align.LEFT);
+				paragraph(c, nt, x, y + bh + 40 * su, 25 * su, w, 2, dim);
 			}
 		} else {
 			// the way back
@@ -1961,11 +2047,12 @@ final class NavPanel extends View {
 			if (d1.length() > 0) {
 				text(c, d1, x, y + 150 * su, ds, ink, true, Paint.Align.LEFT);
 				text(c, NavGuide.walk(rem), x + width(d1, ds, true) + 18 * su, y + 150 * su, 36 * su, dim, true, Paint.Align.LEFT);
-				text(c, Nav.roadLeg ? Tr.t("on roads", "pe drum") : Tr.t("straight line", "linie dreaptă"), x, y + 190 * su, 26 * su, dim, false, Paint.Align.LEFT);
+				text(c, Nav.roadLeg ? Tr.t("on roads", "pe drum") : Tr.t("straight line", "linie dreaptă"), x, y + 198 * su, 26 * su, dim, false, Paint.Align.LEFT);
 			}
+			if (!small) {
 			// the points on the way: 4 → 3 → 2
 			float cx = x;
-			float cy = y + 250 * su;
+			float cy = y + 262 * su;
 			text(c, Tr.t("On the way:", "Pe drum:"), cx, cy, 26 * su, dim, false, Paint.Align.LEFT);
 			cx += width(Tr.t("On the way:", "Pe drum:"), 26 * su, false) + 16 * su;
 			int from = rt.from, to = rt.target, count = from - to + 1;
@@ -1996,6 +2083,7 @@ final class NavPanel extends View {
 			bStop.set(x + bw2 + 18 * su, y, x + w, y + bh);
 			pillButton(c, bQuiet, Tr.t("Screen off", "Ecran stins"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 			pillButton(c, bStop, Tr.t("Stop going back", "Oprește întoarcerea"), su, red, 0, red, 0);
+			}
 		}
 	}
 
@@ -2008,7 +2096,22 @@ final class NavPanel extends View {
 		}
 		stroke(edge, 2 * u);
 		c.drawRoundRect(r, rad, rad, p);
-		text(c, label, r.centerX(), r.centerY(), fit(label, 34 * u, true, r.width() - 36 * u), text, true, Paint.Align.CENTER);
+		float mw = r.width() - 36 * u;
+		if (width(label, 34 * u, true) <= mw) {
+			text(c, label, r.centerX(), r.centerY(), 34 * u, text, true, Paint.Align.CENTER);
+			return;
+		}
+		float sz = 29 * u; // too long for one line: two lines, a little smaller, instead of tiny letters
+		List<String> ls = wrap(label, sz, true, mw);
+		if (ls.size() > 2) { sz = fit(label, 34 * u, true, mw); ls = new ArrayList<String>(); ls.add(label); }
+		float lh = sz * 1.15f, y0 = r.centerY() - (ls.size() - 1) * lh / 2;
+		for (int i = 0; i < ls.size(); i++) text(c, ls.get(i), r.centerX(), y0 + i * lh, sz, text, true, Paint.Align.CENTER);
+	}
+
+	/** Text that wraps to at most MAXLINES lines at the given size (the last line is cut if it still does not fit). */
+	private void paragraph(Canvas c, String s, float x, float y, float size, float w, int maxLines, int color) {
+		List<String> ls = wrap(s, size, false, w);
+		for (int i = 0; i < ls.size() && i < maxLines; i++) text(c, ls.get(i), x, y + i * size * 1.28f, size, color, false, Paint.Align.LEFT);
 	}
 
 	private boolean trailFromNav;

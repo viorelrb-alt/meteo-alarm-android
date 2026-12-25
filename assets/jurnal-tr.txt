@@ -1,6 +1,8 @@
-Geçerli sürüm: v.2.340 · 25.12.2026
+Geçerli sürüm: v.2.341 · 25.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@map Navigasyon|Artık sokak araması yok: acil durum navigasyonu çalışırken uygulama, 100 m'den fazla hareket ettiysen her 10 dakikada bir nokta kaydeder. „İzim“ onları gösterir ve dokunduğun noktaya geri götürür; yanlış yöne gidersen uyarır. Uygulamadan çıkmak ekranı değiştirmez ve veri kaybettirmez. Bölgeyi kaydet (25 km, dağlarda 40 km) ve harita, internet olmadan da kabartıyı gösterir.
+»@map İzim|Her 10 dakikada bir nokta.
+»@map Yönlendirmeli dönüş|Kendi izinden geri.
+»@map Kayıtlı bölge|İnternetsiz çalışır, rölyefle birlikte.
 =- Tasarım|Kayan kutuların kenarlarında gerçek solma, Yerleşim listeleri penceresi opak, pusula her zaman gerçek konumunu açar.
 »? Tüm ayrıntıları gör|Ayrıntılar · v.2.334
 »» Kısaca, 2.280 – 2.334 sürümlerinin getirdikleri:

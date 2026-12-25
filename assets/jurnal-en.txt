@@ -1,6 +1,8 @@
-Current version: v.2.340 · 25.12.2026
+Current version: v.2.341 · 25.12.2026
 » In short, what this version brings:
-»@map Navigation|No more street search: while the emergency navigation runs, the app saves a point every 10 minutes if you moved over 100 m. “My trail” shows them and guides you back to the one you touch, with a warning if you go the wrong way. Leaving the app changes nothing on the screen and loses no data. Save the zone (25 km, 40 km in the mountains) and the map shows the relief, also without internet.
+»@map My trail|A point every 10 minutes.
+»@map Guided return|Back along your own trail.
+»@map Saved zone|Works without internet, with relief.
 =- Design|True fade at the edges of scrolling boxes, the town lists window is opaque, the compass always opens at your real position.
 »? See all details|Details · v.2.334
 »» In short, what versions 2.280 – 2.334 bring:

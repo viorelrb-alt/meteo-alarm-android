@@ -2472,3 +2472,8 @@ Save the zone · about %s	Bölgeyi kaydet · yaklaşık %s
 Saving the zone… %s of %s · %s	Bölge kaydediliyor… %s / %s · %s
 The zone could not be saved · try again	Bölge kaydedilemedi · tekrar dene
 Zone saved · %s km · %s	Bölge kaydedildi · %s km · %s
+Make the sheet larger	Pencereyi büyüt
+Make the sheet smaller	Pencereyi küçült
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android bulunduğun yerdeki havayı, resmî uyarıları ve gerektiğinde internetsiz çalışan bir acil durum navigasyonunu gösterir.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Acil durumda navigasyon seni en yakın yerleşime götürür ve geri dönebilmen için her 10 dakikada izinden bir nokta kaydeder; kaydedilen bölge, rölyefiyle birlikte internetsiz çalışır.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Alt kutunun üstündeki çizgi onu küçültür: aşağı sürükle veya dokun, harita büyür; her şeyi görmek için yukarı sürükle.

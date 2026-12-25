@@ -2538,3 +2538,8 @@ Save the zone · about %s	Zóna mentése · kb. %s
 Saving the zone… %s of %s · %s	Zóna mentése… %s / %s · %s
 The zone could not be saved · try again	A zónát nem sikerült menteni · próbáld újra
 Zone saved · %s km · %s	Zóna mentve · %s km · %s
+Make the sheet larger	Ablak nagyobbítása
+Make the sheet smaller	Ablak kicsinyítése
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	A Meteo Alarm Android megmutatja az időjárást ott, ahol vagy, a hivatalos figyelmeztetéseket és szükség esetén egy internet nélkül is működő vészhelyzeti navigációt.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Vészhelyzetben a navigáció a legközelebbi településre vezet, és 10 percenként elment egy pontot a nyomodból, hogy visszatalálj; a mentett terület domborzattal együtt internet nélkül is működik.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Az alsó doboz tetején lévő vonal kicsinyíti: húzd lefelé vagy koppints rá, és a térkép nő; húzd felfelé, hogy mindent lásd.

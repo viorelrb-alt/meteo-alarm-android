@@ -1,6 +1,8 @@
-Leagan reatha: v.2.340 · 25.12.2026
+Leagan reatha: v.2.341 · 25.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@map Loingseoireacht|Níl cuardach sráideanna ann a thuilleadh: fad a bhíonn an nascleanúint éigeandála ar siúl, sábhálann an aip pointe gach 10 nóiméad má bhog tú níos mó ná 100 m. Taispeánann „Mo rian“ iad agus treoraíonn sé ar ais thú chuig an gceann a bhainfidh tú leis, le rabhadh má théann tú an bealach mícheart. Nuair a fhágann tú an aip, ní athraíonn an scáileán agus ní chailltear sonraí. Sábhálann tú an limistéar (25 km, 40 km sna sléibhte) agus taispeánann an mapa an cruth tíre, fiú gan idirlíon.
+»@map Mo rian|Pointe gach 10 nóiméad.
+»@map Filleadh treoraithe|Ar ais ar do rian féin.
+»@map Limistéar sábháilte|Oibríonn gan idirlíon, le hurlabhra.
 =- Dearadh|Céimniú fíor ag imill na mbosca scrollaithe, tá fuinneog Liostaí bailte as cuimse, osclaíonn an compás do shuíomh fíor i gcónaí.
 »? Féach ar gach sonra|Sonraí · v.2.334
 »» Go hachomair, cad a thugann leaganacha 2.280 – 2.334:

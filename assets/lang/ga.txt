@@ -2538,3 +2538,8 @@ Save the zone · about %s	Sábháil an limistéar · thart ar %s
 Saving the zone… %s of %s · %s	An limistéar á shábháil… %s as %s · %s
 The zone could not be saved · try again	Níorbh fhéidir an limistéar a shábháil · bain triail eile as
 Zone saved · %s km · %s	Limistéar sábháilte · %s km · %s
+Make the sheet larger	Méadaigh an fhuinneog
+Make the sheet smaller	Laghdaigh an fhuinneog
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Taispeánann Meteo Alarm Android an aimsir san áit a bhfuil tú, na rabhaidh oifigiúla agus, nuair a theastaíonn sé, loingseoireacht éigeandála a oibríonn gan idirlíon.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	In éigeandáil, treoraíonn an loingseoireacht thú go dtí an baile is gaire agus sábhálann sí pointe de do rian gach 10 nóiméad, ionas go bhfaighidh tú bealach ar ais; oibríonn an limistéar sábháilte, lena urlabhra, gan idirlíon.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Laghdaíonn an líne ag barr an bhosca íochtair é: tarraing anuas í nó tapáil í agus fásann an léarscáil; tarraing suas í chun gach rud a fheiceáil.

@@ -2538,3 +2538,8 @@ Save the zone · about %s	Zapisz strefę · około %s
 Saving the zone… %s of %s · %s	Zapisuję strefę… %s z %s · %s
 The zone could not be saved · try again	Nie udało się zapisać strefy · spróbuj ponownie
 Zone saved · %s km · %s	Strefa zapisana · %s km · %s
+Make the sheet larger	Powiększ okno
+Make the sheet smaller	Zmniejsz okno
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android pokazuje pogodę tam, gdzie jesteś, oficjalne ostrzeżenia i, gdy trzeba, nawigację awaryjną działającą bez internetu.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	W razie awarii nawigacja prowadzi do najbliższej miejscowości i co 10 minut zapisuje punkt twojego śladu, abyś mógł wrócić; zapisany obszar z rzeźbą terenu działa bez internetu.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linia na górze dolnego pola zmniejsza je: przeciągnij ją w dół lub dotknij, a mapa się powiększy; przeciągnij w górę, aby zobaczyć wszystko.

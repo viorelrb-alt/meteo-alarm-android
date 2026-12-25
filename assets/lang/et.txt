@@ -2538,3 +2538,8 @@ Save the zone · about %s	Salvesta tsoon · umbes %s
 Saving the zone… %s of %s · %s	Tsooni salvestamine… %s / %s · %s
 The zone could not be saved · try again	Tsooni ei õnnestunud salvestada · proovi uuesti
 Zone saved · %s km · %s	Tsoon salvestatud · %s km · %s
+Make the sheet larger	Suurenda akent
+Make the sheet smaller	Vähenda akent
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android näitab ilma seal, kus oled, ametlikke hoiatusi ja vajadusel hädaolukorra navigatsiooni, mis töötab ilma internetita.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Hädaolukorras juhatab navigatsioon sind lähima asulani ja salvestab iga 10 minuti järel punkti sinu jäljest, et leiaksid tagasitee; salvestatud ala koos reljeefiga töötab ilma internetita.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Alumise kasti ülemine joon teeb selle väikeseks: lohista see alla või puuduta seda ja kaart suureneb; lohista üles, et näha kõike.

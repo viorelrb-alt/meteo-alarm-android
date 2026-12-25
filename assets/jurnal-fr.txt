@@ -1,6 +1,8 @@
-Version actuelle : v.2.340 · 25.12.2026
+Version actuelle : v.2.341 · 25.12.2026
 » En bref, ce qu’apporte cette version :
-»@map Navigation|Plus de recherche de rues : pendant la navigation d'urgence, l'appli enregistre un point toutes les 10 minutes si tu as bougé de plus de 100 m. « Ma trace » les montre et te guide en retour vers celui que tu touches, avec un avertissement si tu pars dans le mauvais sens. Quitter l'appli ne change pas l'écran et ne fait perdre aucune donnée. Tu enregistres la zone (25 km, 40 km en montagne) et la carte montre le relief, même sans internet.
+»@map Ma trace|Un point toutes les 10 minutes.
+»@map Retour guidé|Retour par ta propre trace.
+»@map Zone enregistrée|Fonctionne sans internet, avec le relief.
 =- Design|Vrai fondu aux bords des boîtes qui défilent, la fenêtre Listes de localités est opaque, la boussole ouvre toujours ta position réelle.
 »? Voir tous les détails|Détails · v.2.334
 »» En bref, ce qu’apportent les versions 2.280 – 2.334 :

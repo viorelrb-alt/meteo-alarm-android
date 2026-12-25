@@ -499,6 +499,17 @@ public final class Screen {
 		return loadCount() + warnGroups().size() + quakeBoxes().size();
 	}
 
+	/** v2.341 (Viorel): the door of a row that scrolls: the edge of the box that holds it, or of the screen (landscape: of the panel). */
+	private float doorL, doorR;
+
+	private float doorL(float x) {
+		return doorR > doorL ? doorL / hs : x;
+	}
+
+	private float doorR(float x) {
+		return doorR > doorL ? doorR / hs : x;
+	}
+
 	/**
 	 * v2.340 (Viorel 25.12): a row that scrolls fades out at the edge where more boxes wait: the boxes themselves melt
 	 * into transparent (a layer with a gradient), no strips of the page colour. Called inside the clip of the row,
@@ -1105,12 +1116,15 @@ public final class Screen {
 		days2.area[0] = x; days2.area[1] = y; days2.area[2] = wd; days2.area[3] = h2;
 		float sc = days2.scroll;
 		int first = (int) Math.floor(sc / step);
-		g.clip(x, y - 2, wd, h2 + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, y - 2, dr - dl, h2 + 4);
+		g.layerBegin(dl, y - 2, dr - dl, h2 + 4);
 		for (int j = first - 1; j <= first + 3; j++) {
 			float bx = x + j * step - sc;
-			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + bw < dl - 4 || bx > dr + 4) continue;
 			drawDayMini(bx, y, bw, h2, 2 + ((j % 3) + 3) % 3);
 		}
+		g.layerFade(dl, y - 2, dr - dl, h2 + 4, true, Math.min(34, (dr - dl) / 6), true, true); // the carousel is a circle: boxes wait on both sides
 		g.unclip();
 		return y + h2;
 	}
@@ -1386,11 +1400,12 @@ public final class Screen {
 			lastTabPage = page;
 		}
 		tabs.area[0] = x; tabs.area[1] = y; tabs.area[2] = wd; tabs.area[3] = h;
-		g.clip(x, y - 2, wd, h + 4);
-		g.layerBegin(x, y - 2, wd, h + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, y - 2, dr - dl, h + 4);
+		g.layerBegin(dl, y - 2, dr - dl, h + 4);
 		for (int k = 0; k < n; k++) {
 			float bx = x + starts[k] - tabs.scroll;
-			if (bx + ws[k] < x - 4 || bx > x + wd + 4) continue;
+			if (bx + ws[k] < dl - 4 || bx > dr + 4) continue;
 			boolean sel = k == page;
 			g.roundRect(bx, y, ws[k], h, h / 2, sel ? c.accent : edge());
 			g.roundRect(bx + 2, y + 2, ws[k] - 4, h - 4, h / 2 - 2, sel ? mix(glass(), c.accent, dark ? 0.26f : 0.18f) : glass());
@@ -1406,7 +1421,7 @@ public final class Screen {
 			}
 			tabHits.add(new float[] { k, bx, y, ws[k], h });
 		}
-		fadeH(tabs, x, y, wd, h);
+		fadeH(tabs, dl, y, dr - dl, h);
 		g.unclip();
 	}
 
@@ -1629,6 +1644,7 @@ public final class Screen {
 	// --- v5.30: portrait ------------------------------------------------------------------------
 
 	private void drawPortrait(float ch) {
+		doorL = 0; doorR = cw; // the rows that scroll go through the edges of the screen
 		float fb = ch - 84;
 		statsArea[2] = 0;
 		for (Strip st : strips()) st.area[2] = 0;
@@ -1701,7 +1717,11 @@ public final class Screen {
 		float lp = fit(true, 40, lw, label);
 		ltext(true, lp, rowY + HB / 2 - lp * 0.5f, 138, label, c.ink);
 		cityArea[0] = 138; cityArea[1] = rowY; cityArea[2] = Math.max(200, g.width(true, lp, label)); cityArea[3] = 64;
-		if (tabsOn) drawTabs(40, tabsY, cw - 80, 54);
+		if (tabsOn) {
+			doorL = 16; doorR = cw - 16; // the towns' row: the edges of the glass that holds it
+			drawTabs(40, tabsY, cw - 80, 54);
+			doorL = 0; doorR = cw;
+		}
 		else tabs.area[2] = 0;
 		if (w == null) {
 			String msg = error.length() > 0 ? error : T.loading;
@@ -1724,6 +1744,7 @@ public final class Screen {
 	// --- v5.30: landscape --------------------------------------------------------------------------
 
 	private void drawLandscape(float ch) {
+		doorL = 0; doorR = 0;
 		float fb = ch - 84;
 		for (Strip st : strips()) st.area[2] = 0;
 		pageS.area[2] = 0;
@@ -1732,6 +1753,7 @@ public final class Screen {
 		btnStats[2] = 0;
 		// v5.33 (Viorel): on the tablet the screen in 5 columns: the sheet with the weather now the right 2.
 		float zL = Math.round(cw * (tablet ? 0.6f : 0.52f)), bandB = 118, lx = 40, lw = zL - 14 - lx;
+		doorL = 0; doorR = zL; // the left column: from the edge of the screen to the glass of the right column
 		// v2.020 (Viorel): with the Statistics in the left part the glass is narrower (about a third).
 		boolean st = statsOn && parcel != null && farmer;
 		statsArea[2] = 0;
@@ -1757,6 +1779,7 @@ public final class Screen {
 			pageHits(m, -pageS.scroll, bandB, ch);
 		}
 		if (layer == 1) return;
+		doorL = zL; doorR = cw - 16; // the right column: the glass panel
 		float r = 32, x0 = 16, x1 = cw - 16, y0 = lift + 2, y1 = ch - 8;
 		frost(roundPoly(new float[] { x0, y0, x1, y0, x1, y1, zL, y1, zL, bandB, x0, bandB }, new float[] { r, r, r, r, 22, r }));
 		float by = (lift + 2 + bandB) / 2 - HB / 2;
@@ -1800,7 +1823,12 @@ public final class Screen {
 		footFb = fb;
 		footBatt = false;
 		// v2.200 (Viorel): the towns' tabs over the L sheet, up to near the battery.
-		if (tabsShown()) drawTabs(free, fb + 7, bl - 24 - free, 54);
+		if (tabsShown()) {
+			float dl0 = doorL, dr0 = doorR;
+			doorL = 0; doorR = 0;
+			drawTabs(free, fb + 7, bl - 24 - free, 54);
+			doorL = dl0; doorR = dr0;
+		}
 		else tabs.area[2] = 0;
 		drawNote(fb);
 	}
@@ -1817,11 +1845,12 @@ public final class Screen {
 		for (int k = 0; k < n; k++) starts[k] = k * step;
 		days.set(starts, n * step - gap - wd);
 		days.area[0] = x; days.area[1] = top; days.area[2] = wd; days.area[3] = h;
-		g.clip(x, top - 2, wd, h + 4);
-		g.layerBegin(x, top - 2, wd, h + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, top - 2, dr - dl, h + 4);
+		g.layerBegin(dl, top - 2, dr - dl, h + 4);
 		for (int k = 0; k < n; k++) {
 			float bx = x + k * step - days.scroll, cx = bx + dw / 2;
-			if (bx + dw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + dw < dl - 4 || bx > dr + 4) continue;
 			dayHits.add(new float[] { k, bx * hs, top * hs, dw * hs, h * hs });
 			box(bx, top, dw, h, 44);
 			String title = k == 0 ? T.day1 : k == 1 ? T.day2 : T.weekdayUp(w.dayDates.get(k), true);
@@ -1835,7 +1864,7 @@ public final class Screen {
 			ctext(false, fit(false, 25, dw - 14, dd[1]), ty + p + 6, cx, dd[1], c.ink);
 			ctext(false, 22, ty + p + 40, cx, T.pop + " " + w.dayPop.get(k) + "%", c.dim);
 		}
-		fadeH(days, x, top, wd, h);
+		fadeH(days, dl, top, dr - dl, h);
 		g.unclip();
 	}
 
@@ -1847,6 +1876,7 @@ public final class Screen {
 	 */
 	private void drawTablet(float ch) {
 		boolean land = cw > ch;
+		if (land) { doorL = cw / 2; doorR = cw - 16; } else { doorL = 0; doorR = cw; }
 		float fb = ch - 76;
 		btnCity[1] = fb;
 		btnLocate[1] = fb;
@@ -2047,12 +2077,13 @@ public final class Screen {
 			dp = fit(false, dp, bw - 12, T.describe(w.tileCode[k], w.tileDay[k])[1]);
 		}
 		float sc = hours.scroll;
-		g.clip(x, y - 2, wd, bh + 4);
-		g.layerBegin(x, y - 2, wd, bh + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, y - 2, dr - dl, bh + 4);
+		g.layerBegin(dl, y - 2, dr - dl, bh + 4);
 		if (split) {
 			for (int j = 0; j < segs.length; j++) {
 				float sx = x - sc + j * (sw + gap);
-				if (sx + sw >= x - 4 && sx <= x + wd + 4) drawRainPart(sx, y, sw, bh, segs[j]);
+				if (sx + sw >= dl - 4 && sx <= dr + 4) drawRainPart(sx, y, sw, bh, segs[j]);
 				partArea[j][0] = sx * hs; partArea[j][1] = y * hs; partArea[j][2] = sw * hs; partArea[j][3] = bh * hs;
 				partIdx[j] = segs[j];
 			}
@@ -2061,10 +2092,10 @@ public final class Screen {
 		} else if (chart && sc < cwd + 4) drawPrecipBox(x - sc, y, cwd, bh, 46);
 		for (int k = 1; k <= avail; k++) {
 			float bx = x + x0 + (k - 1) * step - sc;
-			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + bw < dl - 4 || bx > dr + 4) continue;
 			drawHourBox(k, bx, y, bw, bh, tp, dp);
 		}
-		fadeH(hours, x, y, wd, bh);
+		fadeH(hours, dl, y, dr - dl, bh);
 		g.unclip();
 		// v5.00: no lines between the rows (cards on the page).
 	}
@@ -2151,14 +2182,15 @@ public final class Screen {
 		for (int i = 0; i < avail; i++) starts[i] = i * step;
 		hours.set(starts, avail * step - gap - wd);
 		hours.area[0] = x; hours.area[1] = y; hours.area[2] = wd; hours.area[3] = h;
-		g.clip(x, y - 2, wd, h + 4);
-		g.layerBegin(x, y - 2, wd, h + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, y - 2, dr - dl, h + 4);
+		g.layerBegin(dl, y - 2, dr - dl, h + 4);
 		for (int k = 1; k <= avail; k++) {
 			float bx = x + (k - 1) * step - hours.scroll;
-			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + bw < dl - 4 || bx > dr + 4) continue;
 			drawMergedBox(k, bx, y, bw, h);
 		}
-		fadeH(hours, x, y, wd, h);
+		fadeH(hours, dl, y, dr - dl, h);
 		g.unclip();
 	}
 
@@ -2407,11 +2439,12 @@ public final class Screen {
 		rain.set(starts, avail * step - gap - wd);
 		rain.area[0] = x; rain.area[1] = y; rain.area[2] = wd; rain.area[3] = h;
 		float hd = 44, pp = Math.min(54, (h - hd) * 0.34f);
-		g.clip(x, y - 2, wd, h + 4);
-		g.layerBegin(x, y - 2, wd, h + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, y - 2, dr - dl, h + 4);
+		g.layerBegin(dl, y - 2, dr - dl, h + 4);
 		for (int k = 1; k <= avail; k++) {
 			float bx = x + (k - 1) * step - rain.scroll, cx = bx + bw / 2;
-			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + bw < dl - 4 || bx > dr + 4) continue;
 			rainHits.add(new float[] { k, bx * hs, y * hs, bw * hs, h * hs });
 			box(bx, y, bw, h, hd);
 			head(y, hd, cx, bw - 12, Texts.clock(w.tileHours.get(k), clk12), 0);
@@ -2428,7 +2461,7 @@ public final class Screen {
 			String kw = kindWord(kind);
 			ctext(false, fit(false, 22, bw - 12, kw), by + 52, cx, kw, c.dim);
 		}
-		fadeH(rain, x, y, wd, h);
+		fadeH(rain, dl, y, dr - dl, h);
 		g.unclip();
 	}
 
@@ -3864,17 +3897,18 @@ public final class Screen {
 		alerts.set(starts, n * step - gap - wd);
 		alerts.area[0] = x0; alerts.area[1] = y; alerts.area[2] = wd; alerts.area[3] = h;
 		warnArea[0] = x0; warnArea[1] = y; warnArea[2] = wd; warnArea[3] = h;
-		g.clip(x0, y - 2, wd, h + 4);
-		g.layerBegin(x0, y - 2, wd, h + 4);
+		float dl = doorL(x0), dr = doorR(x0 + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, y - 2, dr - dl, h + 4);
+		g.layerBegin(dl, y - 2, dr - dl, h + 4);
 		for (int i = 0; i < n; i++) {
 			float x = x0 + i * step - alerts.scroll;
-			if (x + bw < x0 - 4 || x > x0 + wd + 4) continue;
+			if (x + bw < dl - 4 || x > dr + 4) continue;
 			compactIdx = i - nl;
 			if (i < nl) drawLoadBox(x, y, bw, h, f);
 			else if (i - nl < nq) drawQuakeBox(qs.get(i - nl), x, y, bw, h, f);
 			else drawWarnBox(gs.get(i - nl - nq), x, y, bw, h, f);
 		}
-		fadeH(alerts, x0, y, wd, h);
+		fadeH(alerts, dl, y, dr - dl, h);
 		g.unclip();
 		return y + h;
 	}
@@ -4486,14 +4520,15 @@ public final class Screen {
 		for (int k = 0; k < n; k++) starts[k] = k * step;
 		days.set(starts, n * step - gap - wd);
 		days.area[0] = x; days.area[1] = top; days.area[2] = wd; days.area[3] = h;
-		g.clip(x, top - 2, wd, h + 4);
-		g.layerBegin(x, top - 2, wd, h + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, top - 2, dr - dl, h + 4);
+		g.layerBegin(dl, top - 2, dr - dl, h + 4);
 		for (int k = 0; k < n; k++) {
 			float bx = x + k * step - days.scroll;
-			if (bx + dw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + dw < dl - 4 || bx > dr + 4) continue;
 			drawDayCard(bx, top, k, k == 0 ? T.day1 : k == 1 ? T.day2 : T.weekdayUp(w.dayDates.get(k), true));
 		}
-		fadeH(days, x, top, wd, h);
+		fadeH(days, dl, top, dr - dl, h);
 		g.unclip();
 	}
 
@@ -4584,17 +4619,18 @@ public final class Screen {
 		info.area[0] = x; info.area[1] = top; info.area[2] = wd; info.area[3] = h;
 		float tp = 31;
 		for (String id : ids) if (!id.equals("r24") && !xbox(id)) tp = fit(true, tp, bw - 16, infoTitle(id));
-		g.clip(x, top - 2, wd, h + 4);
-		g.layerBegin(x, top - 2, wd, h + 4);
+		float dl = doorL(x), dr = doorR(x + wd); // the door: the edge of the box or of the screen the row goes through
+		g.clip(dl, top - 2, dr - dl, h + 4);
+		g.layerBegin(dl, top - 2, dr - dl, h + 4);
 		int base = infoIds.size();
 		infoIds.addAll(ids);
 		for (int i = 0; i < ids.size(); i++) {
 			float bx = x + i * step - info.scroll;
-			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
+			if (bx + bw < dl - 4 || bx > dr + 4) continue;
 			infoHits.add(new float[] { base + i, bx * hs, top * hs, bw * hs, h * hs });
 			drawInfoBox(ids.get(i), bx, top, bw, h, tp);
 		}
-		fadeH(info, x, top, wd, h);
+		fadeH(info, dl, top, dr - dl, h);
 		g.unclip();
 	}
 

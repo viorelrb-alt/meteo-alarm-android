@@ -1,6 +1,8 @@
-Jelenlegi verzió: v.2.340 · 25.12.2026
+Jelenlegi verzió: v.2.341 · 25.12.2026
 » Röviden, mit hoz ez a verzió:
-»@map Navigáció|Nincs több utcakeresés: amíg a vészhelyzeti navigáció fut, az alkalmazás 10 percenként elment egy pontot, ha 100 m-nél többet mozogtál. Az „Az én nyomvonalam” megmutatja őket, és visszavezet az érintett ponthoz, figyelmeztetéssel, ha rossz irányba mész. Az alkalmazásból kilépve a képernyő nem változik, és nem vész el adat. Mentsd a zónát (25 km, hegyekben 40 km), és a térkép a domborzatot is mutatja, internet nélkül is.
+»@map Nyomvonalam|Pont 10 percenként.
+»@map Vezetett visszaút|Vissza a saját nyomodon.
+»@map Mentett terület|Internet nélkül is működik, domborzattal.
 =- Dizájn|Valódi elhalványulás a görgetett dobozok szélén, a Településlisták ablak átlátszatlan, az iránytű mindig a valódi helyzeted nyitja meg.
 »? Az összes részlet megtekintése|Részletek · v.2.334
 »» Röviden, mit hoznak a 2.280 – 2.334 verziók:

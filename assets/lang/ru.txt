@@ -2472,3 +2472,8 @@ Save the zone · about %s	Сохранить зону · около %s
 Saving the zone… %s of %s · %s	Сохраняю зону… %s из %s · %s
 The zone could not be saved · try again	Не удалось сохранить зону · попробуй ещё раз
 Zone saved · %s km · %s	Зона сохранена · %s км · %s
+Make the sheet larger	Увеличить окно
+Make the sheet smaller	Уменьшить окно
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android показывает погоду там, где ты находишься, официальные предупреждения и, когда нужно, аварийную навигацию, работающую без интернета.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	В аварийной ситуации навигация ведёт к ближайшему населённому пункту и каждые 10 минут сохраняет точку твоего следа, чтобы ты мог вернуться; сохранённая зона с рельефом работает без интернета.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Линия вверху нижнего поля уменьшает его: потяни её вниз или коснись, и карта увеличится; потяни вверх, чтобы увидеть всё.

@@ -2538,3 +2538,8 @@ Save the zone · about %s	Išsaugoti zoną · apie %s
 Saving the zone… %s of %s · %s	Saugoma zona… %s iš %s · %s
 The zone could not be saved · try again	Zonos nepavyko išsaugoti · bandyk dar kartą
 Zone saved · %s km · %s	Zona išsaugota · %s km · %s
+Make the sheet larger	Padidinti langą
+Make the sheet smaller	Sumažinti langą
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android rodo orus ten, kur esi, oficialius perspėjimus ir, kai reikia, avarinę navigaciją, veikiančią be interneto.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Avarijos atveju navigacija nuveda į artimiausią gyvenvietę ir kas 10 minučių išsaugo tavo pėdsako tašką, kad galėtum grįžti; išsaugota zona su reljefu veikia be interneto.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linija apatinio langelio viršuje jį sumažina: patempk ją žemyn arba palieskite ir žemėlapis padidės; patempk aukštyn, kad matytum viską.

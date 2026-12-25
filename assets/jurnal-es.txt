@@ -1,6 +1,8 @@
-Versión actual: v.2.340 · 25.12.2026
+Versión actual: v.2.341 · 25.12.2026
 » En resumen, lo que trae esta versión:
-»@map Navegación|Se acabó la búsqueda de calles: mientras funciona la navegación de emergencia, la app guarda un punto cada 10 minutos si te has movido más de 100 m. «Mi rastro» los muestra y te guía de vuelta al que toques, con aviso si vas en sentido contrario. Al salir de la app la pantalla no cambia y no se pierden datos. Guardas la zona (25 km, 40 km en montaña) y el mapa muestra el relieve, también sin internet.
+»@map Mi rastro|Un punto cada 10 minutos.
+»@map Regreso guiado|De vuelta por tu propio rastro.
+»@map Zona guardada|Funciona sin internet, con relieve.
 =- Diseño|Desvanecimiento real en los bordes de las cajas que se desplazan, la ventana Listas de localidades es opaca, la brújula abre siempre tu posición real.
 »? Ver todos los detalles|Detalles · v.2.334
 »» En resumen, lo que traen las versiones 2.280 – 2.334:

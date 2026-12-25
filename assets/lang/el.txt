@@ -2538,3 +2538,8 @@ Save the zone · about %s	Αποθήκευση ζώνης · περίπου %s
 Saving the zone… %s of %s · %s	Αποθήκευση ζώνης… %s από %s · %s
 The zone could not be saved · try again	Η ζώνη δεν αποθηκεύτηκε · δοκίμασε ξανά
 Zone saved · %s km · %s	Η ζώνη αποθηκεύτηκε · %s χλμ. · %s
+Make the sheet larger	Μεγέθυνση παραθύρου
+Make the sheet smaller	Σμίκρυνση παραθύρου
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Το Meteo Alarm Android δείχνει τον καιρό εκεί που βρίσκεσαι, τις επίσημες προειδοποιήσεις και, όταν το χρειάζεσαι, μια πλοήγηση έκτακτης ανάγκης που λειτουργεί χωρίς ίντερνετ.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Σε έκτακτη ανάγκη, η πλοήγηση σε οδηγεί στην πιο κοντινή πόλη και αποθηκεύει ένα σημείο του ίχνους σου κάθε 10 λεπτά, ώστε να βρεις τον δρόμο της επιστροφής· η αποθηκευμένη περιοχή, με το ανάγλυφό της, λειτουργεί χωρίς ίντερνετ.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Η γραμμή στην κορυφή του κάτω πλαισίου το μικραίνει: σύρε την προς τα κάτω ή άγγιξέ την και ο χάρτης μεγαλώνει· σύρε την προς τα πάνω για να τα δεις όλα.
