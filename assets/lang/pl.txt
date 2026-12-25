@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linia na górze dolnego pola zmniejsza je: przeciągnij ją w dół lub dotknij, a mapa się powiększy; przeciągnij w górę, aby zobaczyć wszystko.
 Meteo Alarm: more than the weather.	Meteo Alarm: więcej niż pogoda.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Ostrzeżenia, trzęsienia ziemi, dziennik upraw i nawigacja awaryjna bez internetu. Za darmo, bez reklam.
-Help us test it: install it and send us the log from the app.	Pomóż nam ją przetestować: zainstaluj i wyślij nam dziennik z aplikacji.
 The log holds your towns and position. By email it goes to the app's author.	Dziennik zawiera twoje miejscowości i położenie. E-mailem trafia do autora aplikacji.
 A picture of the app goes with it.	Dołączany jest obrazek aplikacji.
 By email, the author's address is already filled in.	W e-mailu adres autora jest już wpisany.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Pomóż nam ją przetestować: zainstaluj i od czasu do czasu wyślij nam dziennik lub pomysły na nowe funkcje.
+If your phone warns you, choose “Install anyway”.	Jeśli telefon ostrzega, wybierz „Zainstaluj mimo to”.

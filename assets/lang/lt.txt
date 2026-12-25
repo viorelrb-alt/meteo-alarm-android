@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linija apatinio langelio viršuje jį sumažina: patempk ją žemyn arba palieskite ir žemėlapis padidės; patempk aukštyn, kad matytum viską.
 Meteo Alarm: more than the weather.	Meteo Alarm: daugiau nei orai.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Įspėjimai, žemės drebėjimai, pasėlių dienoraštis ir avarinė navigacija be interneto. Nemokama, be reklamų.
-Help us test it: install it and send us the log from the app.	Padėkite mums išbandyti: įdiekite ir atsiųskite žurnalą iš programėlės.
 The log holds your towns and position. By email it goes to the app's author.	Žurnale yra jūsų vietovės ir padėtis. El. paštu jis keliauja programėlės autoriui.
 A picture of the app goes with it.	Kartu siunčiamas programėlės paveikslėlis.
 By email, the author's address is already filled in.	Laiške autoriaus adresas jau įrašytas.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Padėkite mums išbandyti: įdiekite ir retkarčiais atsiųskite žurnalą arba idėjų naujoms funkcijoms.
+If your phone warns you, choose “Install anyway”.	Jei telefonas įspėja, pasirinkite „Vis tiek įdiegti“.

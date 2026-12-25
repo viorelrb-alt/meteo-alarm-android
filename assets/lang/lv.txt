@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Līnija apakšējā lodziņa augšā to samazina: velc to uz leju vai pieskaries tai un karte kļūs lielāka; velc uz augšu, lai redzētu visu.
 Meteo Alarm: more than the weather.	Meteo Alarm: vairāk nekā laikapstākļi.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Brīdinājumi, zemestrīces, kultūraugu dienasgrāmata un ārkārtas navigācija bez interneta. Bez maksas, bez reklāmām.
-Help us test it: install it and send us the log from the app.	Palīdzi mums to pārbaudīt: instalē un atsūti mums žurnālu no lietotnes.
 The log holds your towns and position. By email it goes to the app's author.	Žurnālā ir tavas apdzīvotās vietas un atrašanās vieta. E-pastā tas nonāk pie lietotnes autora.
 A picture of the app goes with it.	Līdzi tiek sūtīts lietotnes attēls.
 By email, the author's address is already filled in.	E-pastā autora adrese jau ir ierakstīta.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Palīdzi mums to pārbaudīt: instalē un laiku pa laikam atsūti mums žurnālu vai idejas jaunām funkcijām.
+If your phone warns you, choose “Install anyway”.	Ja tālrunis brīdina, izvēlies “Tik un tā instalēt”.

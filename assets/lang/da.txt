@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linjen øverst på den nederste boks gør den lille: træk den ned eller tryk på den, så vokser kortet; træk den op for at se det hele.
 Meteo Alarm: more than the weather.	Meteo Alarm: mere end vejret.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Varsler, jordskælv, afgrødedagbog og nødnavigation uden internet. Gratis, uden reklamer.
-Help us test it: install it and send us the log from the app.	Hjælp os med at teste den: installer den, og send os loggen fra appen.
 The log holds your towns and position. By email it goes to the app's author.	Loggen indeholder dine byer og din position. Via e-mail går den til appens udvikler.
 A picture of the app goes with it.	Et billede af appen sendes med.
 By email, the author's address is already filled in.	Via e-mail er udviklerens adresse allerede udfyldt.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Hjælp os med at teste den: installer den, og send os af og til loggen eller idéer til nye funktioner.
+If your phone warns you, choose “Install anyway”.	Hvis telefonen advarer dig, så vælg »Installer alligevel«.

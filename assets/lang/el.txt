@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Η γραμμή στην κορυφή του κάτω πλαισίου το μικραίνει: σύρε την προς τα κάτω ή άγγιξέ την και ο χάρτης μεγαλώνει· σύρε την προς τα πάνω για να τα δεις όλα.
 Meteo Alarm: more than the weather.	Meteo Alarm: κάτι παραπάνω από τον καιρό.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Προειδοποιήσεις, σεισμοί, ημερολόγιο καλλιεργειών και πλοήγηση έκτακτης ανάγκης χωρίς internet. Δωρεάν, χωρίς διαφημίσεις.
-Help us test it: install it and send us the log from the app.	Βοηθήστε μας να τη δοκιμάσουμε: εγκαταστήστε την και στείλτε μας το ημερολόγιο από την εφαρμογή.
 The log holds your towns and position. By email it goes to the app's author.	Το ημερολόγιο περιέχει τους τόπους και τη θέση σας. Με email πηγαίνει στον δημιουργό της εφαρμογής.
 A picture of the app goes with it.	Μαζί στέλνεται και μια εικόνα της εφαρμογής.
 By email, the author's address is already filled in.	Στο email η διεύθυνση του δημιουργού είναι ήδη συμπληρωμένη.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Βοηθήστε μας να τη δοκιμάσουμε: εγκαταστήστε την και στέλνετέ μας πότε πότε το ημερολόγιο ή ιδέες για νέες λειτουργίες.
+If your phone warns you, choose “Install anyway”.	Αν το τηλέφωνο σας προειδοποιήσει, επιλέξτε «Εγκατάσταση παρ’ όλα αυτά».

@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Il-linja fuq nett tal-kaxxa t’isfel tnaqqasha: ġorrha l-isfel jew żomm it-tapp u l-mapep jikber; ġorrha ’l fuq biex tara kollox.
 Meteo Alarm: more than the weather.	Meteo Alarm: aktar mit-temp.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Twissijiet, terremoti, djarju tal-uċuħ tar-raba' u navigazzjoni ta' emerġenza mingħajr internet. B'xejn, mingħajr reklami.
-Help us test it: install it and send us the log from the app.	Għinna nittestjawha: installaha u ibgħatilna l-log mill-app.
 The log holds your towns and position. By email it goes to the app's author.	Il-log fih il-lokalitajiet u l-pożizzjoni tiegħek. Bl-email jasal għand l-awtur tal-app.
 A picture of the app goes with it.	Tintbagħat ukoll stampa tal-app.
 By email, the author's address is already filled in.	Fl-email l-indirizz tal-awtur diġà mimli.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Għinna nittestjawha: installaha u kultant ibgħatilna l-log jew ideat għal funzjonijiet ġodda.
+If your phone warns you, choose “Install anyway”.	Jekk it-telefon iwissik, agħżel “Installa xorta waħda”.

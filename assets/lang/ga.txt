@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Laghdaíonn an líne ag barr an bhosca íochtair é: tarraing anuas í nó tapáil í agus fásann an léarscáil; tarraing suas í chun gach rud a fheiceáil.
 Meteo Alarm: more than the weather.	Meteo Alarm: níos mó ná an aimsir.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Rabhaidh, creathanna talún, dialann barr agus loingseoireacht éigeandála gan idirlíon. Saor in aisce, gan fógraí.
-Help us test it: install it and send us the log from the app.	Cabhraigh linn í a thástáil: suiteáil í agus seol chugainn an logchomhad ón aip.
 The log holds your towns and position. By email it goes to the app's author.	Tá do bhailte agus do shuíomh sa logchomhad. Ar ríomhphost téann sé chuig údar na haipe.
 A picture of the app goes with it.	Téann pictiúr den aip leis.
 By email, the author's address is already filled in.	Ar ríomhphost tá seoladh an údair líonta cheana féin.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Cabhraigh linn í a thástáil: suiteáil í agus seol chugainn an logchomhad nó smaointe do ghnéithe nua ó am go ham.
+If your phone warns you, choose “Install anyway”.	Má thugann do ghuthán rabhadh duit, roghnaigh “Suiteáil mar sin féin”.

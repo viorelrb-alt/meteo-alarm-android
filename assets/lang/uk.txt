@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Лінія вгорі нижнього поля зменшує його: потягни її вниз або торкнися, і карта збільшиться; потягни вгору, щоб побачити все.
 Meteo Alarm: more than the weather.	Meteo Alarm: більше, ніж погода.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Попередження, землетруси, щоденник посівів і аварійна навігація без інтернету. Безкоштовно, без реклами.
-Help us test it: install it and send us the log from the app.	Допоможіть нам перевірити: встановіть і надішліть нам журнал із застосунку.
 The log holds your towns and position. By email it goes to the app's author.	Журнал містить ваші населені пункти та місцезнаходження. Електронною поштою він іде автору застосунку.
 A picture of the app goes with it.	Разом надсилається зображення застосунку.
 By email, the author's address is already filled in.	У листі адресу автора вже вказано.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Допоможіть нам перевірити: встановіть і час від часу надсилайте нам журнал або ідеї нових функцій.
+If your phone warns you, choose “Install anyway”.	Якщо телефон попередить, виберіть «Все одно встановити».

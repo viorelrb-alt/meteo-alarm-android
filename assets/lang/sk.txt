@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Čiara hore na spodnom poli ho zmenší: potiahni ju nadol alebo na ňu ťukni a mapa sa zväčší; potiahnutím nahor uvidíš všetko.
 Meteo Alarm: more than the weather.	Meteo Alarm: viac než počasie.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Výstrahy, zemetrasenia, denník plodín a núdzová navigácia bez internetu. Zadarmo, bez reklám.
-Help us test it: install it and send us the log from the app.	Pomôžte nám aplikáciu otestovať: nainštalujte ju a pošlite nám denník z aplikácie.
 The log holds your towns and position. By email it goes to the app's author.	Denník obsahuje vaše obce a polohu. E-mailom ide autorovi aplikácie.
 A picture of the app goes with it.	Priloží sa aj obrázok aplikácie.
 By email, the author's address is already filled in.	Pri e-maile je adresa autora už vyplnená.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Pomôžte nám aplikáciu otestovať: nainštalujte ju a občas nám pošlite denník alebo nápady na nové funkcie.
+If your phone warns you, choose “Install anyway”.	Ak vás telefón varuje, zvoľte „Napriek tomu inštalovať“.

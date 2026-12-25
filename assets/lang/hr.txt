@@ -2543,7 +2543,8 @@ In an emergency, the navigation guides you to the nearest town and saves a point
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Crta na vrhu donjeg okvira smanjuje ga: povuci je prema dolje ili je dodirni i karta se povećava; povuci je prema gore da vidiš sve.
 Meteo Alarm: more than the weather.	Meteo Alarm: više od vremena.
 Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Upozorenja, potresi, dnevnik usjeva i navigacija u nuždi bez interneta. Besplatno, bez oglasa.
-Help us test it: install it and send us the log from the app.	Pomozite nam testirati: instalirajte je i pošaljite nam dnevnik iz aplikacije.
 The log holds your towns and position. By email it goes to the app's author.	Dnevnik sadrži vaša mjesta i položaj. E-poštom ide autoru aplikacije.
 A picture of the app goes with it.	Uz to se šalje i slika aplikacije.
 By email, the author's address is already filled in.	Kod e-pošte adresa autora već je upisana.
+Help us test it: install it and, now and then, send us the log or ideas for new features.	Pomozite nam testirati: instalirajte je i s vremena na vrijeme pošaljite nam dnevnik ili ideje za nove funkcije.
+If your phone warns you, choose “Install anyway”.	Ako vas telefon upozori, odaberite „Svejedno instaliraj”.

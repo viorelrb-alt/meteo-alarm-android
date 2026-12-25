@@ -3848,8 +3848,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		String msg = Tr.t("Meteo Alarm: more than the weather.", "Meteo Alarm: mai mult decât vremea.")
 				+ "\n" + Tr.t("Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.",
 						"Avertizări, cutremure, jurnal pentru culturi și navigare de avarie fără internet. Gratuit, fără reclame.")
-				+ "\n" + Tr.t("Help us test it: install it and send us the log from the app.", "Ajută-ne s-o testăm: instaleaz-o și trimite-ne jurnalul din aplicație.")
-				+ "\n\n" + Tr.t("Download the app (Android):", "Descarcă aplicația (Android):") + "\n" + repo + "/releases/download/v" + updater.installedCode() + "." + ver + "/MeteoAlarmAndroid-v" + ver + ".apk";
+				+ "\n" + Tr.t("Help us test it: install it and, now and then, send us the log or ideas for new features.",
+						"Ajută-ne s-o testăm: instaleaz-o și trimite-ne din când în când jurnalul sau idei de funcții noi.")
+				+ "\n\n" + Tr.t("Download the app (Android):", "Descarcă aplicația (Android):") + "\n" + repo + "/releases/download/v" + updater.installedCode() + "." + ver + "/MeteoAlarmAndroid-v" + ver + ".apk"
+				+ "\n" + Tr.t("If your phone warns you, choose “Install anyway”.", "Dacă telefonul te avertizează, alege «Instalează oricum».");
 		Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, msg);
 		try {
 			sharePicture(send);
