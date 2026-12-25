@@ -1,4 +1,4 @@
-Versão atual: v.2.340 · 25.12.2026
+Versão atual: v.2.341 · 25.12.2026
 » Em resumo, o que traz esta versão:
 »@map Navegação|Acabou a pesquisa de ruas: enquanto a navegação de emergência está ativa, a app guarda um ponto a cada 10 minutos se te moveste mais de 100 m. «O meu trilho» mostra-os e guia-te de volta ao que tocares, com aviso se fores no sentido errado. Sair da app não muda o ecrã nem perde dados. Guardas a zona (25 km, 40 km na montanha) e o mapa mostra o relevo, também sem internet.
 =- Design|Desvanecimento real nas margens das caixas que deslizam, a janela Listas de localidades é opaca, a bússola abre sempre a tua posição real.

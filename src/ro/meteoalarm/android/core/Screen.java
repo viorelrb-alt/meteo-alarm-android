@@ -1106,11 +1106,13 @@ public final class Screen {
 		float sc = days2.scroll;
 		int first = (int) Math.floor(sc / step);
 		g.clip(x, y - 2, wd, h2 + 4);
+		g.layerBegin(x, y - 2, wd, h2 + 4);
 		for (int j = first - 1; j <= first + 3; j++) {
 			float bx = x + j * step - sc;
 			if (bx + bw < x - 4 || bx > x + wd + 4) continue;
 			drawDayMini(bx, y, bw, h2, 2 + ((j % 3) + 3) % 3);
 		}
+		g.layerFade(x, y - 2, wd, h2 + 4, true, Math.min(34, wd / 6), true, true); // the carousel is a circle: boxes wait on both sides
 		g.unclip();
 		return y + h2;
 	}

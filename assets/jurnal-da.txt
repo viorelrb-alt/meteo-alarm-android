@@ -1,4 +1,4 @@
-Nuværende version: v.2.340 · 25.12.2026
+Nuværende version: v.2.341 · 25.12.2026
 » Kort fortalt, hvad denne version bringer:
 »@map Navigation|Ingen gadesøgning mere: mens nødnavigationen kører, gemmer appen et punkt hvert 10. minut, hvis du har bevæget dig over 100 m. „Mit spor“ viser dem og guider dig tilbage til det punkt, du rører, med en advarsel, hvis du går den forkerte vej. Når du forlader appen, ændres skærmen ikke, og data går ikke tabt. Gem zonen (25 km, 40 km i bjergene), så viser kortet terrænet, også uden internet.
 =- Design|Ægte udtoning ved kanten af rullende felter, vinduet Lister over byer er uigennemsigtigt, kompasset åbner altid din rigtige position.

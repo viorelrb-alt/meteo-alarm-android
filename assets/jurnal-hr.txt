@@ -1,4 +1,4 @@
-Trenutačna verzija: v.2.340 · 25.12.2026
+Trenutačna verzija: v.2.341 · 25.12.2026
 » Ukratko, što donosi ova verzija:
 »@map Navigacija|Nema više traženja ulica: dok radi navigacija u nuždi, aplikacija sprema točku svakih 10 minuta ako si se pomaknuo više od 100 m. „Moj trag“ ih prikazuje i vodi te natrag do točke koju dodirneš, uz upozorenje ako ideš u krivom smjeru. Izlazak iz aplikacije ne mijenja zaslon i ne gubi podatke. Spremi zonu (25 km, 40 km u planinama) i karta prikazuje reljef, i bez interneta.
 =- Dizajn|Pravo pretapanje na rubovima kutija koje se pomiču, prozor Popisi mjesta je neproziran, kompas uvijek otvara tvoj stvarni položaj.

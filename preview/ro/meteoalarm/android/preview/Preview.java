@@ -27,7 +27,7 @@ import ro.meteoalarm.android.core.Weather;
 /** Desktop preview: draws the phone screen with Java2D to a PNG (java Preview ASSETS OUT.png [W H] [en] [F] [warn] [tab] [bar]). */
 public final class Preview {
 	public static final class J2d implements Gfx {
-		final Graphics2D g;
+		Graphics2D g;
 		final File assets;
 		final Font reg, bold;
 
@@ -176,6 +176,43 @@ public final class Preview {
 
 		/** v5.30: the image drawn so far (for the frosted glass). */
 		BufferedImage img;
+
+		private final java.util.ArrayDeque<Object[]> layers = new java.util.ArrayDeque<Object[]>();
+
+		public void layerBegin(float x, float y, float w, float h) {
+			BufferedImage img = new BufferedImage(this.img.getWidth(), this.img.getHeight(), BufferedImage.TYPE_INT_ARGB);
+			Graphics2D lg = img.createGraphics();
+			lg.setRenderingHints(g.getRenderingHints());
+			lg.setTransform(g.getTransform());
+			lg.setClip(g.getClip());
+			layers.push(new Object[] { g, img, lg });
+			g = lg;
+		}
+
+		public void layerFade(float x, float y, float w, float h, boolean horizontal, float len, boolean start, boolean end) {
+			Object[] l = layers.pop(); if (System.getenv("FADEDBG") != null) System.err.println("fade " + x + " " + w + " len " + len + " " + start + " " + end);
+			Graphics2D parent = (Graphics2D) l[0], lg = (Graphics2D) l[2];
+			BufferedImage img = (BufferedImage) l[1];
+			lg.setComposite(java.awt.AlphaComposite.DstOut);
+			float k = Math.max(1, len);
+			Color on = new Color(0, 0, 0, 255), off = new Color(0, 0, 0, 0);
+			if (start) {
+				lg.setPaint(horizontal ? new java.awt.GradientPaint(x, y, on, x + k, y, off) : new java.awt.GradientPaint(x, y, on, x, y + k, off));
+				if (horizontal) lg.fill(new java.awt.geom.Rectangle2D.Float(x - 2, y - 2, k + 2, h + 4));
+				else lg.fill(new java.awt.geom.Rectangle2D.Float(x - 2, y - 2, w + 4, k + 2));
+			}
+			if (end) {
+				lg.setPaint(horizontal ? new java.awt.GradientPaint(x + w, y, on, x + w - k, y, off) : new java.awt.GradientPaint(x, y + h, on, x, y + h - k, off));
+				if (horizontal) lg.fill(new java.awt.geom.Rectangle2D.Float(x + w - k, y - 2, k + 2, h + 4));
+				else lg.fill(new java.awt.geom.Rectangle2D.Float(x - 2, y + h - k, w + 4, k + 2));
+			}
+			lg.dispose();
+			g = parent;
+			java.awt.geom.AffineTransform t = parent.getTransform();
+			parent.setTransform(new java.awt.geom.AffineTransform());
+			parent.drawImage(img, 0, 0, null);
+			parent.setTransform(t);
+		}
 
 		public void frost(float[] xy, int tint, int edge) {
 			Path2D.Float p = new Path2D.Float();

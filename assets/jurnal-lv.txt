@@ -1,4 +1,4 @@
-Pašreizējā versija: v.2.340 · 25.12.2026
+Pašreizējā versija: v.2.341 · 25.12.2026
 » Īsumā, ko sniedz šī versija:
 »@map Navigācija|Ielu meklēšanas vairs nav: kamēr darbojas ārkārtas navigācija, lietotne ik pēc 10 minūtēm saglabā punktu, ja esi pārvietojies vairāk nekā 100 m. „Mana pēda“ tos parāda un ved atpakaļ uz punktu, kuram pieskaries, brīdinot, ja ej nepareizā virzienā. Izejot no lietotnes, ekrāns nemainās un dati netiek zaudēti. Saglabā zonu (25 km, kalnos 40 km) un karte rādīs reljefu arī bez interneta.
 =- Dizains|Īsta izbalēšana ritināmo lodziņu malās, logs Apdzīvoto vietu saraksti ir necaurspīdīgs, kompass vienmēr atver tavu īsto atrašanās vietu.

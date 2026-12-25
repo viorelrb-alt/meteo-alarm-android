@@ -1,4 +1,4 @@
-Praegune versioon: v.2.340 · 25.12.2026
+Praegune versioon: v.2.341 · 25.12.2026
 » Lühidalt, mida see versioon toob:
 »@map Navigeerimine|Tänavaotsingut enam pole: kui hädanavigeerimine töötab, salvestab rakendus iga 10 minuti tagant punkti, kui liikusid üle 100 m. „Minu jälg“ näitab neid ja juhatab sind tagasi puudutatud punkti juurde, valel teel hoiatades. Rakendusest väljumine ei muuda ekraani ega kaota andmeid. Salvesta tsoon (25 km, mägedes 40 km) ja kaart näitab reljeefi ka ilma internetita.
 =- Kujundus|Tõeline hajumine kerivate kastide servades, aken Asulate loendid on läbipaistmatu, kompass avab alati sinu tegeliku asukoha.

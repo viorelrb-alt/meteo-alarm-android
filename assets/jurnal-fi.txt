@@ -1,4 +1,4 @@
-Nykyinen versio: v.2.340 · 25.12.2026
+Nykyinen versio: v.2.341 · 25.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@map Navigointi|Katuhakua ei enää ole: hätänavigoinnin aikana sovellus tallentaa pisteen 10 minuutin välein, jos olet liikkunut yli 100 m. „Jälkeni“ näyttää ne ja opastaa takaisin koskettamaasi pisteeseen, ja varoittaa, jos menet väärään suuntaan. Sovelluksesta poistuminen ei muuta näyttöä eikä hävitä tietoja. Tallenna alue (25 km, vuoristossa 40 km), niin kartta näyttää maaston myös ilman internetiä.
 =- Ulkoasu|Todellinen häivytys vierivien laatikoiden reunoissa, Paikkaluettelot-ikkuna on läpinäkymätön, kompassi avaa aina todellisen sijaintisi.

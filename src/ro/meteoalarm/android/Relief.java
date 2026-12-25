@@ -96,6 +96,13 @@ final class Relief {
 		return n;
 	}
 
+	/** Size of the saved tiles of one zone (radius RKM round the point), in bytes. */
+	static long zoneSize(Context ctx, double la, double lo, double rkm) {
+		long n = 0;
+		for (int[] t : tiles(la, lo, rkm)) n += file(ctx, t[0], t[1]).length();
+		return n;
+	}
+
 	static void deleteAll(Context ctx) {
 		File[] l = dir(ctx).listFiles();
 		if (l != null) for (File f : l) f.delete();
@@ -284,6 +291,17 @@ final class Relief {
 
 	// --- drawing ----------------------------------------------------------------------------------------------------
 
+	/** Low to high: green, sand, ochre, light grey. */
+	private static int ramp(double t) {
+		int[] k = { 0x9CC79A, 0xCFD79F, 0xE3C98F, 0xC9A57C, 0xEDEAE6 };
+		double f = t * (k.length - 1);
+		int i = Math.min(k.length - 2, (int) f);
+		double u = f - i;
+		int a = k[i], b = k[i + 1], r = 0;
+		for (int sh = 16; sh >= 0; sh -= 8) r |= (int) (((a >> sh) & 255) * (1 - u) + ((b >> sh) & 255) * u) << sh;
+		return r;
+	}
+
 	private static Bitmap shade;
 	private static String shadeKey = "";
 
@@ -308,6 +326,9 @@ final class Relief {
 					hs[(y + 1) * (W + 2) + x + 1] = height(ctx, la, lo);
 				}
 			double cell = Q * mpp;
+			double hlo = 1e9, hhi = -1e9; // the tint follows the heights seen on the screen, so a plain and a high mountain both show their valleys and ridges
+			for (double v : hs) if (!Double.isNaN(v)) { hlo = Math.min(hlo, v); hhi = Math.max(hhi, v); }
+			double span = Math.max(60, hhi - hlo);
 			// the slope is taken over at least one pixel of the data (about 120 m), so the shading is smooth even when the map is zoomed far in
 			int gs = Math.max(1, (int) Math.ceil(120 / cell));
 			for (int y = 0; y < H; y++)
@@ -321,19 +342,20 @@ final class Relief {
 					if (Double.isNaN(hsu)) hsu = h;
 					double dzdx = (he - hw) / (2 * gs * cell), dzdy = (hsu - hn) / (2 * gs * cell); // y grows to the south
 					// light from the north-west, a little exaggerated so low hills show
-					double ex = 3;
+					double ex = 2;
 					double nx = -dzdx * ex, ny = -dzdy * ex, nz = 1, nl = Math.sqrt(nx * nx + ny * ny + 1);
 					double lx = -0.5, ly = -0.6, lz = 0.62, ll = Math.sqrt(lx * lx + ly * ly + lz * lz);
 					double lam = (nx * lx + ny * ly + nz * lz) / (nl * ll);
 					double flat = lz / ll;
-					double d = Math.max(-1, Math.min(1, (lam - flat) * 2.2));
-					int a = (int) Math.min(120, Math.abs(d) * 150);
+					double d = Math.max(-1, Math.min(1, (lam - flat) * 1.6));
+					int a = (int) Math.min(dark ? 90 : 80, Math.abs(d) * (dark ? 110 : 100));
 					int col = d < 0 ? 0x1B2433 : (dark ? 0x7C8DAA : 0xFFFFFF);
 					int shadeC = (a << 24) | col;
 					// the tint by height: green low, sand, grey high
-					int tint = h < 150 ? 0xA8C9A0 : h < 500 ? 0xCBD3A0 : h < 1000 ? 0xDCC79A : h < 1600 ? 0xC9B08E : 0xE4E4E8;
+					double tt = Math.max(0, Math.min(1, (h - hlo) / span));
+					int tint = ramp(tt);
 					if (dark) tint = ((tint & 0xFF0000) >> 17 << 16) | ((tint & 0xFF00) >> 9 << 8) | ((tint & 0xFF) >> 1);
-					int ta = dark ? 70 : 90;
+					int ta = dark ? 120 : 175;
 					pix[y * W + x] = over(shadeC, (ta << 24) | tint);
 				}
 			shade.setPixels(pix, 0, W, 0, 0, W, H);
