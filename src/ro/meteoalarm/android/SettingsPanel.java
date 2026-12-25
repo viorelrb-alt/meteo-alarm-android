@@ -1186,6 +1186,7 @@ final class SettingsPanel extends FrameLayout {
 		ViewGroup tp = (ViewGroup) footTitle.getParent();
 		if (tp != null) tp.removeView(footTitle);
 		if (footMode == 1) {
+			footTitle.setTextSize(12.5f * Math.min(zk, 1f));
 			floatBar();
 			return;
 		}
@@ -1231,6 +1232,8 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	void footRow(String[] icons, String[] labels, final Runnable[] taps) {
+		// v2.344 (Viorel 25.12): the floating bar of the landscape keeps its size with large text (it ran off the screen).
+		float fz = footMode == 1 ? Math.min(zk, 1f) : zk;
 		LinearLayout r = footMode == 2 && oneRow != null ? oneRow : new LinearLayout(getContext());
 		r.setGravity(footMode == 2 ? Gravity.CENTER_VERTICAL : Gravity.TOP);
 		for (int i = 0; i < icons.length; i++) {
@@ -1239,7 +1242,7 @@ final class SettingsPanel extends FrameLayout {
 			col.setOrientation(LinearLayout.VERTICAL);
 			col.setGravity(Gravity.CENTER_HORIZONTAL);
 			col.setPadding(px(2), px(5), px(2), px(5));
-			int is = px(26 * zk);
+			int is = px(26 * fz);
 			LinearLayout ic = new LinearLayout(getContext());
 			ic.setGravity(Gravity.CENTER);
 			// v5.20 (Viorel): the bar's animated icons (Export / Import: one icon with both arrows).
@@ -1248,7 +1251,7 @@ final class SettingsPanel extends FrameLayout {
 				if (j > 0) {
 					View ch = new View(getContext());
 					ch.setBackground(new LineIcon("chevron", dim()));
-					ic.addView(ch, new LinearLayout.LayoutParams(px(13 * zk), px(13 * zk)));
+					ic.addView(ch, new LinearLayout.LayoutParams(px(13 * fz), px(13 * fz)));
 				}
 				View v = new View(getContext());
 				boolean on = icons[i].equals(footOn);

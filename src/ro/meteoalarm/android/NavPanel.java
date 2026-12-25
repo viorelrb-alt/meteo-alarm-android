@@ -1751,7 +1751,7 @@ final class NavPanel extends View {
 		float ts = 31 * u, ss = 28 * u;
 		float inner = w - 56 * u - (closeBtn ? 90 * u : 0);
 		List<String> sl = sub == null || sub.length() == 0 ? new ArrayList<String>() : wrap(sub, ss, false, inner);
-		if (sl.size() > 2) sl = sl.subList(0, 2);
+		if (sl.size() > 3) sl = sl.subList(0, 3);
 		float h = (28 + 38 + sl.size() * 36) * u + 12 * u;
 		RectF r = new RectF(x, y, x + w, y + h);
 		fill(dark ? 0xFF141B2B : 0xFFF4F7FB); // solid under the tint: the map and the position dot do not show through the text
@@ -1891,7 +1891,8 @@ final class NavPanel extends View {
 				ttl = Tr.t("BACK TO ", "ÎNTOARCERE LA ") + Nav.pointName(rt.target).toUpperCase(Locale.getDefault());
 				sub = "";
 			}
-			below = bannerBox(c, m, below, topRight - m, col, ttl, sub, Math.min(u, ug * 1.25f), false) + 14 * ug;
+			// v2.344 (Viorel 25.12): in landscape the box stops before the round buttons at the right (they covered its words).
+			below = bannerBox(c, m, below, topRight - m - (land ? 94 * ug : 0), col, ttl, sub, Math.min(u, ug * 1.25f), false) + 14 * ug;
 		} else if (scr == S_TRAIL) {
 			String hn = Tr.t("Touch a point to go back to it", "Atinge un punct ca să te întorci la el");
 			float hs = 38 * u, hw = topRight - m - 90 * u;
