@@ -2,12 +2,16 @@ package ro.meteoalarm.android;
 
 import android.content.Context;
 
+import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 
 import ro.meteoalarm.android.core.Cities;
 import ro.meteoalarm.android.core.NavGuide;
 import ro.meteoalarm.android.core.NavRoute;
+import ro.meteoalarm.android.core.Trail;
+import ro.meteoalarm.android.core.TrailReturn;
+import ro.meteoalarm.android.core.Tr;
 import ro.meteoalarm.android.core.Warnings;
 
 /**
@@ -172,6 +176,130 @@ final class Nav {
 		picked = 3;
 		guide = r == null ? null : new NavGuide(r);
 		guiding = r == null ? "" : name;
+	}
+
+	// --- v2.340: the trail ------------------------------------------------------------------------------------
+
+	/** The trail being recorded (or the last one), and the way back along it when the user chose a point. */
+	static volatile Trail trail;
+	static volatile TrailReturn ret;
+	private static volatile boolean legWorking;
+	private static long legAt;
+	private static final String K_URMA = "nav_urma", K_TINTA = "nav_tinta", K_ON = "nav_on";
+
+	private static File trailFile(Context c, String id) {
+		return new File(c.getFilesDir(), "urma/" + id + ".txt");
+	}
+
+	/** The last trail, read from its file once (null: there is none). */
+	static synchronized Trail trail(Context ctx) {
+		if (trail == null) {
+			String id = Fetcher.prefs(ctx).getString(K_URMA, "");
+			if (id.length() > 0 && trailFile(ctx, id).exists()) trail = new Trail(trailFile(ctx, id));
+		}
+		return trail;
+	}
+
+	/** A new trail ("Începe una nouă" / the first navigation): the old file stays on the phone, only the user deletes it. */
+	static synchronized Trail newTrail(Context ctx) {
+		String id = "urma-" + System.currentTimeMillis();
+		Fetcher.prefs(ctx).edit().putString(K_URMA, id).remove(K_TINTA).apply();
+		trail = new Trail(trailFile(ctx, id));
+		ret = null;
+		return trail;
+	}
+
+	static boolean hasTrail(Context ctx) {
+		Trail t = trail(ctx);
+		return t != null && t.size() > 0;
+	}
+
+	/** The user deleted the trail (after a question). */
+	static synchronized void deleteTrail(Context ctx) {
+		Trail t = trail(ctx);
+		if (t != null) t.delete();
+		trail = null;
+		ret = null;
+		Fetcher.prefs(ctx).edit().remove(K_URMA).remove(K_TINTA).apply();
+	}
+
+	/** The emergency navigation is on (started and not stopped): kept to find the same screen again after the app was closed. */
+	static void setOn(Context ctx, boolean on) {
+		Fetcher.prefs(ctx).edit().putBoolean(K_ON, on).apply();
+	}
+
+	static boolean isOn(Context ctx) {
+		return Fetcher.prefs(ctx).getBoolean(K_ON, false);
+	}
+
+	/** The way back to point K of the trail begins (from the place LA, LO). */
+	static void returnTo(Context ctx, int k, double la, double lo) {
+		Trail t = trail(ctx);
+		if (t == null || k < 0 || k >= t.size()) return;
+		TrailReturn r = new TrailReturn(t, k);
+		if (!Double.isNaN(la)) r.start(la, lo);
+		ret = r;
+		Fetcher.prefs(ctx).edit().putInt(K_TINTA, k).apply();
+		Log.i(ctx, "URMA", "întoarcere spre punctul " + k + " din " + t.size());
+		legAsync(ctx.getApplicationContext(), la, lo);
+	}
+
+	static void endReturn(Context ctx) {
+		ret = null;
+		Fetcher.prefs(ctx).edit().remove(K_TINTA).apply();
+		guide = null;
+		guiding = "";
+	}
+
+	/** After the app was closed: the way back chosen before is taken up again. */
+	static void restoreReturn(Context ctx) {
+		if (ret != null) return;
+		int k = Fetcher.prefs(ctx).getInt(K_TINTA, -1);
+		Trail t = trail(ctx);
+		if (k >= 0 && t != null && k < t.size()) ret = new TrailReturn(t, k);
+	}
+
+	static String pointName(int k) {
+		return Tr.t("point ", "punctul ") + k;
+	}
+
+	/**
+	 * The way to the next point of the trail: over the roads on the phone when they join, else a straight line. Worked
+	 * out in a thread, not more often than every 20 s; it becomes the way the guidance follows.
+	 */
+	static void legAsync(final Context app, final double la, final double lo) {
+		final TrailReturn r = ret;
+		if (r == null || Double.isNaN(la) || legWorking) return;
+		legWorking = true;
+		legAt = System.currentTimeMillis();
+		final int next = r.next;
+		final Trail.Pt to = r.trail.pts.get(next);
+		final List<NavRoute.Way> ws = ways;
+		new Thread(new Runnable() {
+			public void run() {
+				NavRoute.Route route = null;
+				try {
+					if (!ws.isEmpty()) route = new NavRoute(ws).find(la, lo, to.la, to.lo);
+				} catch (Throwable e) {
+					Log.w(app, "URMA", "traseul spre punct nu s-a putut calcula: " + e);
+				}
+				boolean road = route != null;
+				if (route == null) route = NavRoute.straight(la, lo, to.la, to.lo);
+				synchronized (Nav.class) {
+					if (ret == r && r.next == next) followRoute(route, pointName(next));
+				}
+				roadLeg = road;
+				Log.i(app, "URMA", "spre punctul " + next + ": " + (road ? "pe drumuri " : "linie dreaptă ") + Math.round(route.meters) + " m");
+				legWorking = false;
+			}
+		}, "trail-leg").start();
+	}
+
+	/** Whether the way to the next point goes over roads (else it is the straight line). */
+	static volatile boolean roadLeg;
+
+	static boolean mayLeg() {
+		return !legWorking && System.currentTimeMillis() - legAt > 20000;
 	}
 
 	static boolean following() {

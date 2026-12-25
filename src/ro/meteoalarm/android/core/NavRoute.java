@@ -46,6 +46,21 @@ public final class NavRoute {
 		}
 	}
 
+	/**
+	 * v2.340: a straight line from FROM to TO as a route (no roads known there): start and arrival, no turns. The
+	 * guidance shows the distance and the direction and warns when the phone goes the other way.
+	 */
+	public static Route straight(double la, double lo, double tla, double tlo) {
+		Route r = new Route();
+		r.lat = new double[] { la, tla };
+		r.lon = new double[] { lo, tlo };
+		r.meters = dist(la, lo, tla, tlo);
+		r.cum = new double[] { 0, r.meters };
+		r.steps.add(new Step(0, 0, Step.START, ""));
+		r.steps.add(new Step(1, r.meters, Step.ARRIVE, ""));
+		return r;
+	}
+
 	/** A found way: the line, how far each point is from the start, the turns. */
 	public static final class Route {
 		public double[] lat, lon, cum;
