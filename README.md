@@ -1,33 +1,122 @@
 # Meteo Alarm Android
 
-**Latest version:** see [Releases](https://github.com/viorelrb-alt/meteo-alarm-android/releases/latest) (test versions).
+**More than the weather.** A free Android app with the forecast for exactly where you are, official weather warnings, earthquakes, a farmer's notebook for your land, and an emergency map that works without internet. No account, no ads.
 
-The app has been updated and now includes Farmer Mode, allowing you to monitor the weather and key metrics for your land plots.
+**[Download the latest APK](https://github.com/viorelrb-alt/meteo-alarm-android/releases/latest)** · [Video](#video) · [Features](#features) · [Screens](#screens) · [Install](#install-on-the-phone) · [Română](#în-limba-română)
 
-The main screen shows the weather where you are: the clock, temperature, feels-like, wind, rain and snow for the next hours, the next days, sun, UV and pollen, together with the official weather warnings (MeteoAlarm in the EU, the National Weather Service in the US) and nearby earthquakes. Notifications tell you when rain, snow or a warning is coming. Home-screen widgets in several sizes, six colour themes (light and dark) and 28 languages are included.
+![Meteo Alarm: main screen, parcels and emergency map](assets/share_en.jpg)
 
-If you get lost, the compass works offline and shows nearby towns and villages. You can also send your coordinates, together with a picture of the compass, so others can locate you. The villages you pass through are added to your county's list of towns and shown on the widgets too.
+## Video
 
-In Farmer Mode, the list of monitored indicators and alerts expands significantly. Whether you want to know when wind conditions are right for spraying your crops, soil-level temperature, humidity, or precipitation levels, all of these can be tracked in Farmer Mode for each land plot set up in the app, with statistics that can be saved as PDF.
+[![Watch the 31-second presentation video](docs/video/video-poster.jpg)](docs/video/MeteoAlarmAndroid-promo-16x9.mp4)
 
-All this information stays strictly on your device. No one else has access to it. Each farmer only tracks the locations they are interested in.
+*31 seconds, 16:9, English voice (computer generated). Click the picture to open the video.*
 
-I added an option to export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) so you can easily import them onto a secondary Android device or when you switch to a new phone.
+## Why
 
-The app is currently available only in the EU and the US, and only works on Android devices. It updates itself from this page (☰ › Check for updates).
+It began as [Meteo Alarm Kindle](https://github.com/viorelrb-alt/meteo-alarm-kindle-ro), a weather clock on an old e-reader. On a phone it grew into something much bigger: the same clear screen, plus everything a phone can do when you are on the road, on your land or without signal.
 
-Developed by Viorel-R. B.
+## Features
 
-<p>
-  <img src="docs/preview-a54.png" width="45%" alt="Light theme (Sky palette), v1.300">
-  <img src="docs/preview-a54-dark.png" width="45%" alt="Dark theme (Lavender palette), v1.300">
-</p>
+### Weather and warnings
+- Clock, temperature, feels like, high and low, wind, rain and snow in the next hours, and the next five days.
+- Sun, UV index, pollen, air quality, pressure with a note when it changes fast, and the best hours to be outside.
+- Official warnings on top of the screen: **MeteoAlarm** in the EU, the **National Weather Service** in the US (with tornado notifications).
+- A weather map with clouds, temperatures and rain or snow, playable hour by hour.
+- Notifications for warnings, rain and snow, earthquakes and parcels, each on its own channel, plus a quiet morning summary.
 
-![Landscape, dark theme (Sage palette), v1.300](docs/preview-a54-landscape-dark.png)
+### Earthquakes
+- Your country over the last 7 days, Europe and Turkey (or the United States) over the last 48 hours.
+- Distance, depth and an estimate of whether it was felt where you are.
+- Values from the national institute where available (for example INFP in Romania, INGV in Italy), otherwise from EMSC.
 
-*v1.300 screens in English, PC previews drawn by the same code with sample data (`./build.sh preview [dark] [land] [dry] [warn]`).*
+### Farmer Mode
+- Parcels drawn on a satellite or street map, each with its own weather screen.
+- **Action of the day** and the spray window hour by hour, drop drying (ΔT), wind and wet leaf.
+- Water and soil (rain, evaporation, soil temperature and moisture), growing degree days, and 72-hour risks: fungal diseases, ground frost, heat, wind and hail.
+- A crop diary per parcel or subparcel: irrigation, measurements, treatments, notes and harvest.
+- Statistics saved as PDF or CSV.
 
-**Project evolution:** [docs/project-diagram.png](docs/project-diagram.png) (in Romanian: [docs/project-diagram-ro.png](docs/project-diagram-ro.png)), how the app grew from Meteo Alarm Kindle, version by version, from v0.1 to v2.22. The older timeline of v0.1 to v1.71 by area: [docs/MeteoAlarmAndroid-evolution.pdf](docs/MeteoAlarmAndroid-evolution.pdf).
+### When you are lost or without signal
+- A compass button that always opens at your real position, with your coordinates.
+- Routes on roads to the 3 nearest towns, with guidance by arrow, beeps and vibration, also with the screen off.
+- **My trail**: a point every 10 minutes while you move, and guided return along it.
+- A saved zone with relief, and downloaded streets, that work without internet.
+- SOS: the emergency number of the country you are in, and your position ready to send.
+
+It is an emergency aid, not a navigation app: it does not search for addresses.
+
+### Towns, widgets and more
+- Towns and villages across Europe and the United States; each one has its own screen. Search in your language or the local one.
+- Home-screen widgets in several sizes, which can follow your position or stay on one town.
+- Six colour themes, each light and dark; portrait and landscape; phones and tablets; adjustable text size.
+- 28 languages, °C/°F, 12h/24h.
+- Export and import of everything you set up, to move to another phone.
+- Send the app to a friend, with a picture, from inside the app.
+
+## Screens
+
+| Main screen, light | Main screen, dark | Earthquakes |
+|---|---|---|
+| ![](docs/screens/main-light.jpg) | ![](docs/screens/main-dark.jpg) | ![](docs/screens/earthquakes.jpg) |
+
+| Parcels | Parcel statistics | Parcel statistics, dark |
+|---|---|---|
+| ![](docs/screens/parcels.jpg) | ![](docs/screens/farmer-statistics.jpg) | ![](docs/screens/farmer-statistics-dark.jpg) |
+
+| Your position, with relief | My trail on relief | My trail on streets |
+|---|---|---|
+| ![](docs/screens/map-position.jpg) | ![](docs/screens/map-trail-relief.jpg) | ![](docs/screens/map-trail-streets.jpg) |
+
+![Main screen in landscape](docs/screens/main-landscape.jpg)
+
+*Version 2.346, in English. The screens are drawn on a PC by the app's own code, with sample data.*
+
+## Install on the phone
+
+You need an Android phone or tablet with Android 6.0 or newer.
+
+1. On the phone, open [Releases](https://github.com/viorelrb-alt/meteo-alarm-android/releases/latest).
+2. Download `MeteoAlarmAndroid-v<version>.apk` (the one without `.direct` in its name).
+3. Open the file from **Downloads** or **My Files** and allow **Install unknown apps** when asked.
+4. If Play Protect warns about an unknown developer, choose **Install anyway**. On Samsung you may need to turn off Auto Blocker first.
+5. Allow Location and Notifications when the app asks.
+
+New versions are checked from inside the app (⚙︎ › Check for updates).
+
+## Your data
+
+No account, no ads, no usage statistics. Your towns, parcels, records and trail stay on your phone. The coordinates of a place are sent to the data services to get its forecast; you decide when to share your position or send the log.
+
+## Where it works
+
+The European Union and the United States have official warnings. Other European countries can be searched too, but what is available differs from place to place.
+
+## Testing and feedback
+
+These are test versions. If something looks wrong or you miss a feature, [open an issue](https://github.com/viorelrb-alt/meteo-alarm-android/issues).
+
+**Project evolution:** [how the app grew from Meteo Alarm Kindle](docs/project-diagram.png) (v0.1 to v2.22, [in Romanian](docs/project-diagram-ro.png)) and the [older timeline](docs/MeteoAlarmAndroid-evolution.pdf).
+
+## Credits
+
+Weather and pollen: [Open-Meteo](https://open-meteo.com) and MET Norway. Warnings: [MeteoAlarm](https://meteoalarm.org) and the US National Weather Service. Earthquakes: EMSC, USGS and national institutes. Maps and towns: OpenStreetMap contributors, Overture Maps Foundation, GeoNames, Wikidata. Relief: Mapzen Terrain Tiles. Satellite imagery: Esri.
+
+Design, ideas and testing: **Viorel-R. B.** (Romania). Code: Claude (Anthropic's AI assistant).
+
+## License
+
+[MIT](LICENSE).
+
+---
+
+## În limba română
+
+**Meteo Alarm Android** este o aplicație gratuită, fără cont și fără reclame: vremea exact unde ești, avertizările meteo oficiale, cutremurele din apropiere, Modul Fermier pentru parcele și o hartă de avarie care merge și fără internet. Aplicația are 28 de limbi, inclusiv româna. A pornit de la [Meteo Alarm Kindle](https://github.com/viorelrb-alt/meteo-alarm-kindle-ro).
+
+Instalare: descarci de pe telefon ultimul APK din [Releases](https://github.com/viorelrb-alt/meteo-alarm-android/releases/latest) (cel fără `.direct` în nume), îl deschizi și permiți instalarea. Dacă Play Protect avertizează, alegi „Instalează oricum”. Sunt versiuni de test; problemele le poți scrie la [Issues](https://github.com/viorelrb-alt/meteo-alarm-android/issues).
+
+---
 
 ## Build
 
