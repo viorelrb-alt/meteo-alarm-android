@@ -1,6 +1,8 @@
 Nuvarande version: v.2.341 · 25.12.2026
 » Kort sagt, vad den här versionen ger:
-»@map Navigering|Ingen gatusökning längre: medan nödnavigeringen pågår sparar appen en punkt var 10:e minut om du rört dig mer än 100 m. „Mitt spår“ visar dem och guidar dig tillbaka till den punkt du trycker på, med en varning om du går fel håll. När du lämnar appen ändras inte skärmen och inga data förloras. Spara zonen (25 km, 40 km i bergen) så visar kartan terrängen, även utan internet.
+»@map Mitt spår|En punkt var 10:e minut.
+»@map Guidad återfärd|Tillbaka längs ditt eget spår.
+»@map Sparat område|Fungerar utan internet, med terräng.
 =- Design|Äkta toning vid kanterna på rullande rutor, fönstret Ortslistor är ogenomskinligt, kompassen öppnar alltid din verkliga position.
 »? Visa alla detaljer|Detaljer · v.2.334
 »» Kort sagt, vad version 2.280 – 2.334 ger:

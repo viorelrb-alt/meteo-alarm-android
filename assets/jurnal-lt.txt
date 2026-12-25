@@ -1,6 +1,8 @@
 Dabartinė versija: v.2.341 · 25.12.2026
 » Trumpai, ką atneša ši versija:
-»@map Navigacija|Gatvių paieškos nebėra: kol veikia avarinė navigacija, programa kas 10 minučių išsaugo tašką, jei pajudėjai daugiau nei 100 m. „Mano takas“ juos parodo ir nuveda atgal į paliestą tašką, įspėdamas, jei eini ne ta kryptimi. Išėjus iš programos ekranas nesikeičia ir duomenys neprarandami. Išsaugok zoną (25 km, kalnuose 40 km) ir žemėlapis rodys reljefą net be interneto.
+»@map Mano pėdsakas|Taškas kas 10 minučių.
+»@map Vedamas grįžimas|Atgal savo pėdsaku.
+»@map Išsaugota zona|Veikia be interneto, su reljefu.
 =- Dizainas|Tikras išblukimas slenkamų langelių pakraščiuose, langas Gyvenviečių sąrašai yra nepermatomas, kompasas visada atveria tikrąją tavo vietą.
 »? Žiūrėti visas detales|Detalės · v.2.334
 »» Trumpai, ką atneša 2.280 – 2.334 versijos:

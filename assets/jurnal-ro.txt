@@ -1,6 +1,8 @@
 Versiunea curentă: v.2.341 · 25.12.2026
 » Pe scurt, ce aduce această versiune:
-»@map Navigare|Fără căutare de străzi: cât timp rulează navigarea de avarie, aplicația salvează un punct la 10 minute, dacă te-ai mișcat peste 100 m. „Urma mea” le arată și te ghidează înapoi spre cel atins, cu avertizare dacă o iei în sens greșit. La ieșirea din aplicație ecranul nu se schimbă și datele nu se pierd. Salvezi zona (25 km, 40 km la munte) și harta arată relieful, și fără internet.
+»@map Urma mea|Un punct la 10 minute.
+»@map Întoarcere ghidată|Înapoi pe urma ta.
+»@map Zona salvată|Merge fără internet, cu relief.
 =- Design|Estompare reală la marginea casetelor care se derulează, fereastra Liste de localități e opacă, busola deschide mereu poziția ta reală.
 »? Vezi toate detaliile|Detalii · v.2.334
 »» Pe scurt, ce aduce versiunea 2.280 – 2.334:

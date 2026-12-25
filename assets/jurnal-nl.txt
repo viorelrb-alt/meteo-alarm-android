@@ -1,6 +1,8 @@
 Huidige versie: v.2.341 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@map Navigatie|Geen straten zoeken meer: zolang de noodnavigatie loopt, bewaart de app elke 10 minuten een punt als je meer dan 100 m bent verplaatst. „Mijn spoor” toont ze en leidt je terug naar het punt dat je aanraakt, met een waarschuwing als je de verkeerde kant op gaat. Als je de app verlaat, verandert het scherm niet en gaan er geen gegevens verloren. Sla de zone op (25 km, 40 km in de bergen) en de kaart toont het reliëf, ook zonder internet.
+»@map Mijn spoor|Elke 10 minuten een punt.
+»@map Begeleide terugweg|Terug langs je eigen spoor.
+»@map Opgeslagen gebied|Werkt zonder internet, met reliëf.
 =- Ontwerp|Echt uitfaden aan de randen van scrollende vakken, het venster Plaatsenlijsten is ondoorzichtig, het kompas opent altijd je echte positie.
 »? Bekijk alle details|Details · v.2.334
 »» Kort gezegd, wat versies 2.280 – 2.334 brengen:

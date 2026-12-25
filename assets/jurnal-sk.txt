@@ -1,6 +1,8 @@
 Súčasná verzia: v.2.341 · 25.12.2026
 » Stručne, čo prináša táto verzia:
-»@map Navigácia|Už žiadne hľadanie ulíc: kým beží núdzová navigácia, aplikácia každých 10 minút uloží bod, ak si sa pohol o viac ako 100 m. „Moja stopa“ ich ukáže a vedie ťa späť k bodu, ktorého sa dotkneš, s varovaním, ak ideš zlým smerom. Opustenie aplikácie nemení obrazovku a údaje sa nestratia. Ulož zónu (25 km, v horách 40 km) a mapa ukáže reliéf, aj bez internetu.
+»@map Moja stopa|Bod každých 10 minút.
+»@map Vedený návrat|Späť po vlastnej stope.
+»@map Uložená oblasť|Funguje bez internetu, s reliéfom.
 =- Dizajn|Skutočné vyblednutie na okrajoch posúvaných políčok, okno Zoznamy obcí je nepriehľadné, kompas vždy otvorí tvoju skutočnú polohu.
 »? Zobraziť všetky podrobnosti|Podrobnosti · v.2.334
 »» Stručne, čo prinášajú verzie 2.280 – 2.334:

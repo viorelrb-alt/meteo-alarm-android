@@ -2540,3 +2540,6 @@ The zone could not be saved · try again	Območja ni bilo mogoče shraniti · po
 Zone saved · %s km · %s	Območje shranjeno · %s km · %s
 Make the sheet larger	Povečaj okno
 Make the sheet smaller	Zmanjšaj okno
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android prikaže vreme tam, kjer si, uradna opozorila in po potrebi zasilno navigacijo, ki deluje brez interneta.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	V sili te navigacija pripelje do najbližjega kraja in vsakih 10 minut shrani točko tvoje sledi, da se lahko vrneš; shranjeno območje z reliefom deluje brez interneta.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Črta na vrhu spodnjega okvirja ga zmanjša: povleci jo navzdol ali se je dotakni in zemljevid se poveča; povleci navzgor, da vidiš vse.

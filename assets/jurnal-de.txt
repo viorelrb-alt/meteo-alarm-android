@@ -1,6 +1,8 @@
 Aktuelle Version: v.2.341 · 25.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@map Navigation|Keine Straßensuche mehr: Während die Notfallnavigation läuft, speichert die App alle 10 Minuten einen Punkt, wenn du dich über 100 m bewegt hast. „Meine Spur“ zeigt sie und führt dich zu dem Punkt zurück, den du antippst, mit Warnung bei falscher Richtung. Beim Verlassen der App ändert sich der Bildschirm nicht und es gehen keine Daten verloren. Speichere die Zone (25 km, im Gebirge 40 km), und die Karte zeigt das Relief, auch ohne Internet.
+»@map Meine Spur|Alle 10 Minuten ein Punkt.
+»@map Geführte Rückkehr|Zurück auf deiner eigenen Spur.
+»@map Gespeichertes Gebiet|Funktioniert ohne Internet, mit Relief.
 =- Design|Echtes Ausblenden am Rand scrollender Felder, das Fenster Ortslisten ist undurchsichtig, der Kompass öffnet immer deine echte Position.
 »? Alle Details ansehen|Details · v.2.334
 »» Kurz gesagt, was die Versionen 2.280 – 2.334 bringen:

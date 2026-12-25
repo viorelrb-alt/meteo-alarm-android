@@ -1,6 +1,8 @@
 Trenutna različica: v.2.341 · 25.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@map Navigacija|Iskanja ulic ni več: ko teče navigacija v sili, aplikacija vsakih 10 minut shrani točko, če si se premaknil več kot 100 m. „Moja sled“ jih prikaže in te vodi nazaj do točke, ki se je dotakneš, z opozorilom, če greš v napačno smer. Ob izhodu iz aplikacije se zaslon ne spremeni in podatki se ne izgubijo. Shrani območje (25 km, v gorah 40 km) in zemljevid pokaže relief, tudi brez interneta.
+»@map Moja sled|Točka vsakih 10 minut.
+»@map Voden povratek|Nazaj po lastni sledi.
+»@map Shranjeno območje|Deluje brez interneta, z reliefom.
 =- Oblikovanje|Pravo bledenje na robovih drsečih polj, okno Seznami krajev je neprozorno, kompas vedno odpre tvoj pravi položaj.
 »? Prikaži vse podrobnosti|Podrobnosti · v.2.334
 »» Na kratko, kaj prinašajo različice 2.280 – 2.334:

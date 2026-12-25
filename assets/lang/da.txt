@@ -2540,3 +2540,6 @@ The zone could not be saved · try again	Zonen kunne ikke gemmes · prøv igen
 Zone saved · %s km · %s	Zone gemt · %s km · %s
 Make the sheet larger	Gør vinduet større
 Make the sheet smaller	Gør vinduet mindre
+Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android viser vejret, hvor du er, de officielle varsler og, når du har brug for det, en nødnavigation, der virker uden internet.
+In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	I en nødsituation fører navigationen dig til nærmeste by og gemmer et punkt af dit spor hvert 10. minut, så du kan finde tilbage; det gemte område med terræn virker uden internet.
+The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Linjen øverst på den nederste boks gør den lille: træk den ned eller tryk på den, så vokser kortet; træk den op for at se det hele.

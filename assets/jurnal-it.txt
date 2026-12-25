@@ -1,6 +1,8 @@
 Versione attuale: v.2.341 · 25.12.2026
 » In breve, cosa porta questa versione:
-»@map Navigazione|Niente più ricerca di strade: mentre la navigazione di emergenza è attiva, l'app salva un punto ogni 10 minuti se ti sei mosso di oltre 100 m. «La mia traccia» li mostra e ti guida indietro fino a quello che tocchi, con un avviso se vai nel verso sbagliato. Uscendo dall'app lo schermo non cambia e i dati non si perdono. Salvi la zona (25 km, 40 km in montagna) e la mappa mostra il rilievo, anche senza internet.
+»@map La mia traccia|Un punto ogni 10 minuti.
+»@map Ritorno guidato|Indietro sulla tua traccia.
+»@map Zona salvata|Funziona senza internet, con il rilievo.
 =- Design|Vera dissolvenza ai bordi delle caselle che scorrono, la finestra Liste di località è opaca, la bussola apre sempre la tua posizione reale.
 »? Vedi tutti i dettagli|Dettagli · v.2.334
 »» In breve, cosa portano le versioni 2.280 – 2.334:

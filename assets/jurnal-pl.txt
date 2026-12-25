@@ -1,6 +1,8 @@
 Obecna wersja: v.2.341 · 25.12.2026
 » W skrócie, co przynosi ta wersja:
-»@map Nawigacja|Koniec z wyszukiwaniem ulic: gdy działa nawigacja awaryjna, aplikacja zapisuje punkt co 10 minut, jeśli przemieściłeś się o ponad 100 m. „Mój ślad” je pokazuje i prowadzi z powrotem do dotkniętego punktu, ostrzegając, gdy idziesz w złą stronę. Wyjście z aplikacji nie zmienia ekranu i nie gubi danych. Zapisz strefę (25 km, w górach 40 km), a mapa pokaże rzeźbę terenu, także bez internetu.
+»@map Mój ślad|Punkt co 10 minut.
+»@map Prowadzony powrót|Z powrotem własnym śladem.
+»@map Zapisany obszar|Działa bez internetu, z rzeźbą terenu.
 =- Wygląd|Prawdziwe zanikanie na brzegach przewijanych pól, okno Listy miejscowości jest nieprzezroczyste, kompas zawsze otwiera twoją rzeczywistą pozycję.
 »? Zobacz wszystkie szczegóły|Szczegóły · v.2.334
 »» W skrócie, co przynoszą wersje 2.280 – 2.334:

@@ -67,7 +67,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		sheet = new LinearLayout(c);
 		sheet.setOrientation(LinearLayout.VERTICAL);
 		int pad = (int) (22 * dp);
-		sheet.setPadding(pad, (int) (10 * dp), pad, (int) (18 * dp));
+		sheet.setPadding(pad, (int) (10 * dp), pad, 0);
 		sheet.setClickable(true);
 		// Handle: a short bar on top, the usual sign that the window can be swiped.
 		View handle = new View(c);
@@ -80,7 +80,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		title.setTextSize(20);
 		title.setTypeface(Fonts.bold(title.getContext()));
 		// v5.04 (Viorel): the title on one line, smaller when it does not fit.
-		title.setSingleLine(true);
+		title.setMaxLines(2);
 		title.addOnLayoutChangeListener(new OnLayoutChangeListener() {
 			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
 				int room = r - l - title.getCompoundPaddingLeft() - title.getCompoundPaddingRight();
@@ -210,11 +210,29 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		rich.setVisibility(GONE);
 		body.addView(rich, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 		scroll.addView(body);
+		// v2.341 (Viorel): the text goes down to the lower edge of the window and fades out there; the buttons float over it.
+		FrameLayout mid = new FrameLayout(c);
+		scroll.setClipToPadding(false);
+		mid.addView(scroll, new FrameLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		fadeV = new View(c);
+		fadeV.setClickable(false);
+		mid.addView(fadeV, new FrameLayout.LayoutParams(LayoutParams.MATCH_PARENT, (int) (84 * dp), Gravity.BOTTOM));
+		FrameLayout.LayoutParams rfl = new FrameLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT, Gravity.BOTTOM);
+		rfl.bottomMargin = (int) (18 * dp);
+		mid.addView(row, rfl);
+		row.addOnLayoutChangeListener(new OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				int want = (b - t) + (int) (36 * dp);
+				if (scroll.getPaddingBottom() != want) scroll.post(new Runnable() {
+					public void run() {
+						scroll.setPadding(0, 0, 0, want0(row));
+					}
+				});
+			}
+		});
 		LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
 		sl.topMargin = (int) (12 * dp);
-		sheet.addView(scroll, sl);
-		// v3.00 (Viorel): the buttons under the text.
-		sheet.addView(row, rp);
+		sheet.addView(mid, sl);
 		size.setOnClickListener(new OnClickListener() {
 			public void onClick(View v) {
 				if (sizer == null) return;
@@ -253,6 +271,15 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		setDark(false);
 	}
 
+	/** Set by the Robolectric probe only. */
+	static boolean probe;
+
+	private View fadeV;
+
+	private int want0(View row) {
+		return row.getHeight() + (int) (36 * dp);
+	}
+
 	/** The buttons of ROW in one size, 16 sp or smaller, so that together they fit WIDTH pixels. */
 	private void fitRow(LinearLayout row, int width) {
 		if (width <= 0) return;
@@ -278,7 +305,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 					if (Math.abs(b.getTextSize() - sp * sd) > 0.5f) b.setTextSize(sp);
 					b.setMinWidth(0);
 					b.setMinimumWidth(0);
-					b.setSingleLine(true);
+					if (probe) b.setMaxLines(1); // only the Robolectric probe: it draws a single-line Button's text off its box
+					else b.setSingleLine(true);
 					if (b != size && b.getPaddingLeft() != pad) b.setPadding(pad, 0, pad, 0);
 				}
 				return;
@@ -320,9 +348,37 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		int accent = ro.meteoalarm.android.core.Theme.accent(dark);
 		// v5.00 (Viorel): frosted glass, rounded top, no hard outline.
 		line = Glass.edge(dark);
-		bg = Glass.disc(dark);
+		bg = ro.meteoalarm.android.core.Theme.surface(dark) | 0xFF000000; // v2.341: the buttons float over the fading text, so they are solid
 		// v5.24 (Viorel): the window itself is frosted glass; the screen behind it stays sharp.
-		sheet.setBackground(Glass.frostBg(sheet, 26 * dp, dark, dp, true));
+		final int solid = ro.meteoalarm.android.core.Theme.surface(dark) | 0xFF000000;
+		final int edge = line;
+		final float rad = 26 * dp, dd = dp;
+		sheet.setBackground(new android.graphics.drawable.Drawable() {
+			final android.graphics.Paint pp = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+
+			public void draw(android.graphics.Canvas c) {
+				android.graphics.Rect b = getBounds();
+				android.graphics.RectF r = new android.graphics.RectF(b.left, b.top, b.right, b.bottom + rad + 200 * dd);
+				pp.setStyle(android.graphics.Paint.Style.FILL);
+				pp.setColor(solid);
+				c.drawRoundRect(r, rad, rad, pp);
+				pp.setStyle(android.graphics.Paint.Style.STROKE);
+				pp.setStrokeWidth(Math.max(1, dd));
+				pp.setColor(edge);
+				c.drawRoundRect(new android.graphics.RectF(r.left + dd / 2, r.top + dd / 2, r.right - dd / 2, r.bottom), rad, rad, pp);
+			}
+
+			public void setAlpha(int a) {
+			}
+
+			public void setColorFilter(android.graphics.ColorFilter f) {
+			}
+
+			public int getOpacity() {
+				return android.graphics.PixelFormat.OPAQUE;
+			}
+		});
+		fadeV.setBackground(new android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM, new int[] { solid & 0x00FFFFFF, solid }));
 		sheet.findViewWithTag("handle").setBackground(shape(ro.meteoalarm.android.core.Theme.veil(dark, 0.3f), 0, 2 * dp, dp, false));
 		title.setTextColor(ink);
 		closeX.setBackground(Glass.closeIcon(dark, dp));
@@ -422,6 +478,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		secondary.setVisibility(closeLabel == null || primaryLabel == null ? GONE : VISIBLE);
 		if (closeLabel != null) secondary.setText(closeLabel);
 		onPrimary = action;
+		((LinearLayout.LayoutParams) size.getLayoutParams()).rightMargin = secondary.getVisibility() == VISIBLE || primaryLabel != null ? (int) (8 * dp) : 0; // the Aa lines up with the X above
 		primary.setVisibility(primaryLabel == null ? GONE : VISIBLE);
 		if (primaryLabel != null) primary.setText(primaryLabel);
 		if (open) return;

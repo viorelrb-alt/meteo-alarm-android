@@ -1,6 +1,8 @@
 Verżjoni attwali: v.2.341 · 25.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@map Navigazzjoni|M'hemmx aktar tfittxija ta' toroq: sakemm tkun għaddejja n-navigazzjoni tal-emerġenza, l-app tisejvja punt kull 10 minuti jekk mxejt aktar minn 100 m. „It-traċċa tiegħi“ turihom u twasslek lura lejn dak li tmiss, b'twissija jekk tmur fid-direzzjoni ħażina. Meta toħroġ mill-app, l-iskrin ma jinbidilx u ma jintilfu l-ebda dejta. Issejvja ż-żona (25 km, 40 km fil-muntanji) u l-mappa turi r-relief, anke mingħajr internet.
+»@map Il-marka tiegħi|Punt kull 10 minuti.
+»@map Ritorn gwidat|Lura mal-marka tiegħek.
+»@map Żona ssejvjata|Taħdem mingħajr internet, bir-rilievo.
 =- Disinn|Tisfumar vera fit-truf tal-kaxxi li jiskrollaw, it-tieqa Listi tal-bliet hija opaka, il-kumpass dejjem jiftaħ il-pożizzjoni vera tiegħek.
 »? Ara d-dettalji kollha|Dettalji · v.2.334
 »» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.334:
