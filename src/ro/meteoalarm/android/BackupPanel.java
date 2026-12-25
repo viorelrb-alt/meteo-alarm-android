@@ -102,7 +102,8 @@ final class BackupPanel {
 		col.setOrientation(LinearLayout.VERTICAL);
 		col.setPadding(px(18), px(12), px(18), px(16));
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 26 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.9f : 0.94f));
+		// v2.344: nearly opaque — nothing blurs the screen under this window, and it showed through.
+		pb.setColor(Glass.alpha(Theme.page(dark), 0.98f));
 		col.setBackground(pb);
 		final android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
 		// v2.140 (Viorel): no band of its own; the shade starts under the main screen's band,

@@ -387,7 +387,8 @@ final class SettingsPanel extends FrameLayout {
 		closeX.setBackground(Glass.closeIcon(dark, dp));
 		headLine.setBackgroundColor(Glass.edge(dark));
 		GradientDrawable pb = Glass.panelBg(dark, 30 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.86f : 0.92f)); // v2.108 (Viorel): more matte, readable over the earthquake page; v5.22 (Viorel): frosted glass, the screen shows through
+		// v2.344: in the phone's landscape the screen stays sharp round the menu, so the menu itself is nearly opaque.
+		pb.setColor(Glass.alpha(Theme.page(dark), land && !TextSize.tablet(getContext()) ? 0.98f : dark ? 0.86f : 0.92f)); // v2.108 (Viorel): more matte, readable over the earthquake page; v5.22 (Viorel): frosted glass, the screen shows through
 		// v5.40 (Viorel): on a tablet the screen around stays sharp, the panel draws its own frosted glass.
 		panel.setBackground(TextSize.tablet(getContext()) ? Glass.frostBg(panel, 30 * dp, dark, dp, false) : pb);
 		GradientDrawable fb = new GradientDrawable();
@@ -416,7 +417,7 @@ final class SettingsPanel extends FrameLayout {
 				addView(foot, new LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT));
 			}
 			GradientDrawable fl = new GradientDrawable();
-			fl.setColor(Glass.alpha(Theme.page(dark), dark ? 0.92f : 0.95f));
+			fl.setColor(Glass.alpha(Theme.page(dark), 0.98f));
 			fl.setCornerRadius(28 * dp);
 			fl.setStroke(Math.max(1, (int) dp), Glass.edge(dark));
 			foot.setBackground(fl);
@@ -1302,7 +1303,7 @@ final class SettingsPanel extends FrameLayout {
 						taps[k].run();
 					}
 				});
-				if (footMode == 1) compact.addView(cell, new LinearLayout.LayoutParams(px(46 * zk), ViewGroup.LayoutParams.WRAP_CONTENT));
+				if (footMode == 1) compact.addView(cell, new LinearLayout.LayoutParams(px(46 * fz), ViewGroup.LayoutParams.WRAP_CONTENT));
 				else compact.addView(cell, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 			}
 		}
@@ -1375,6 +1376,26 @@ final class SettingsPanel extends FrameLayout {
 		floatShow();
 	}
 
+	/** v2.344 (25.12): the floating bar stays inside the window: its icons take only the room there is. */
+	private void fitFloat(int room) {
+		if (compact == null || compact.getChildCount() == 0) return;
+		boolean was = footOpen;
+		footOpen = true;
+		floatShow();
+		int any = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
+		foot.measure(any, any);
+		int over = foot.getMeasuredWidth() - room, n = compact.getChildCount();
+		if (over > 0)
+			for (int i = 0; i < n; i++) {
+				View cell = compact.getChildAt(i);
+				ViewGroup.LayoutParams cp = cell.getLayoutParams();
+				cp.width = Math.max(px(32), cp.width - (over + n - 1) / n);
+				cell.setLayoutParams(cp);
+			}
+		footOpen = was;
+		floatShow();
+	}
+
 	private void floatShow() {
 		if (moreBtn == null) return;
 		moreBtn.setVisibility(footOpen ? GONE : VISIBLE);
@@ -1408,6 +1429,7 @@ final class SettingsPanel extends FrameLayout {
 			fl.bottomMargin = m + px(12);
 			foot.setLayoutParams(fl);
 			foot.bringToFront();
+			fitFloat(w - px(24));
 		}
 		cgrip.setVisibility(land ? VISIBLE : GONE);
 		twoBtn.setVisibility(land && !two ? VISIBLE : GONE);
