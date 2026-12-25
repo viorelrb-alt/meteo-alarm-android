@@ -105,6 +105,7 @@ public class CropShotTest {
 		p.sow = Agro.plus(today, -80);
 		p.ctype = Agro.crop("wheat") != null ? Agro.crop("wheat").type : 0;
 		CropStore.state(a, p);
+		CropStore.used(a, "Fungicid X"); // the "Used before" row, as after the first treatment
 		Crops.Ev t = ev(a, 7, Crops.TREAT, "", Agro.plus(today, -2), "product", "Fungicid X", "type", "fungicide", "dose", "0.8", "unit", "l/ha", "phi", "14");
 
 		UiKit k = new UiKit(a, dark);
