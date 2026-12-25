@@ -1,4 +1,4 @@
-Pašreizējā versija: v.2.342 · 25.12.2026
+Pašreizējā versija: v.2.343 · 25.12.2026
 » Īsumā, ko sniedz šī versija:
 »@map Mana pēda|Punkts ik pēc 10 minūtēm.
 »@map Vadīta atgriešanās|Atpakaļ pa savu pēdu.

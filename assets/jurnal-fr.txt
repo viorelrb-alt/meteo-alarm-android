@@ -1,4 +1,4 @@
-Version actuelle : v.2.342 · 25.12.2026
+Version actuelle : v.2.343 · 25.12.2026
 » En bref, ce qu’apporte cette version :
 »@map Ma trace|Un point toutes les 10 minutes.
 »@map Retour guidé|Retour par ta propre trace.
