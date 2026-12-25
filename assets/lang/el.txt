@@ -2424,3 +2424,6 @@ THE MAP OF	ΧΑΡΤΗΣ ΤΟΥ
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Η διαδρομή με τα πόδια εμφανίζεται όταν είσαι σε αυτόν τον χάρτη. Πάτησε το μπλε κουμπί για να γυρίσεις στη θέση σου.
 you are not here · the blue button takes you to your position	δεν είσαι εδώ · το μπλε κουμπί σε πάει στη θέση σου
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Εμφανίζονται και τα κτίρια, όπου τα έχουμε. Από την οθόνη μιας τοποθεσίας το κουμπί χάρτη ανοίγει τον χάρτη της, ακόμη κι αν δεν είσαι εκεί.
+Delete the place	Διαγραφή τοποθεσίας
+Delete the place?	Διαγραφή τοποθεσίας;
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Μια αποθηκευμένη τοποθεσία διαγράφεται με τον κάδο, μετά από ερώτηση. Οι λίστες τοποθεσιών ενημερώνονται μόνες τους από το GitHub.

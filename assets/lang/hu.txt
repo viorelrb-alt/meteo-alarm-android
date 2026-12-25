@@ -2424,3 +2424,6 @@ THE MAP OF	TÉRKÉP:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	A gyalogos útvonal akkor jelenik meg, ha ezen a térképen vagy. Nyomd meg a kék gombot, hogy visszatérj a pozíciódra.
 you are not here · the blue button takes you to your position	nem vagy itt · a kék gomb a pozíciódra visz
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Az épületek is látszanak, ahol megvannak. Egy település képernyőjéről a térképgomb megnyitja annak térképét, akkor is, ha nem vagy ott.
+Delete the place	Hely törlése
+Delete the place?	Törli a helyet?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	A mentett helyet a kuka törli, egy kérdés után. A helységlisták maguktól frissülnek a GitHubról.

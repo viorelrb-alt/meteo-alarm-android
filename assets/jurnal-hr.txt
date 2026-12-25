@@ -1,6 +1,6 @@
-Trenutačna verzija: v.2.331 · 24.12.2026
+Trenutačna verzija: v.2.332 · 25.12.2026
 » Ukratko, što donosi ova verzija:
-»@map Navigacija|Okrugli gumb kompasa pored Mjesta otvara kartu: ulice u telefonu, vaš položaj, traženje, pješačku rutu s navođenjem, spremljena mjesta. Dva prsta zumiraju. Crveni gumb SOS otvara hitnu navigaciju: koordinate, 3 najbliža mjesta, poziv na broj za hitne slučajeve i Pošalji položaj. Vide se i zgrade, gdje ih imamo. Sa zaslona mjesta gumb karte otvara njegovu kartu, čak i ako nisi tamo.
+»@map Navigacija|Okrugli gumb kompasa pored Mjesta otvara kartu: ulice u telefonu, vaš položaj, traženje, pješačku rutu s navođenjem, spremljena mjesta. Dva prsta zumiraju. Crveni gumb SOS otvara hitnu navigaciju: koordinate, 3 najbliža mjesta, poziv na broj za hitne slučajeve i Pošalji položaj. Vide se i zgrade, gdje ih imamo. Sa zaslona mjesta gumb karte otvara njegovu kartu, čak i ako nisi tamo. Spremljeno mjesto briše se košem, nakon pitanja. Popisi mjesta sami se ažuriraju s GitHuba.
 »@city Mjesta|Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno. Popis ostaje na mjestu kad označiš mjesto ili parcelu. Brojevi za hitne slučajeve izvan EU provjereni su na službenim izvorima.
 =- Dizajn|manja poboljšanja.
 »? Prikaži sve pojedinosti|Pojedinosti · v.2.331

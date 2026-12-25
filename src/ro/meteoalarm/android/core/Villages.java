@@ -13,6 +13,8 @@ public final class Villages {
 	private final float[] lat, lon;
 	/** v2.310: 0 a city, 1 a town, 2 a village (also when the list does not say), 3 smaller. */
 	private final byte[] rank;
+	/** v2.332: coordinates not sure (the 5th field is 9): kept for the search, never given as a place near, never a way to it. */
+	private final boolean[] unsure;
 	public final int size;
 	/** v4.40: the country of the list ("ro", "us", "de"...) and the box its places lie in. */
 	public final String country;
@@ -37,6 +39,7 @@ public final class Villages {
 		lat = new float[rows.size()];
 		lon = new float[rows.size()];
 		rank = new byte[rows.size()];
+		unsure = new boolean[rows.size()];
 		for (String[] p : rows) {
 			try {
 				lat[n] = Float.parseFloat(p[2]);
@@ -44,6 +47,10 @@ public final class Villages {
 				county[n] = p[0].intern();
 				name[n] = p[1];
 				rank[n] = p.length >= 5 ? Byte.parseByte(p[4]) : 2;
+				if (rank[n] == 9) {
+					unsure[n] = true;
+					rank[n] = 3;
+				}
 				alt[n] = p.length == 6 ? p[5] : "";
 				minLa = Math.min(minLa, lat[n]);
 				maxLa = Math.max(maxLa, lat[n]);
@@ -65,6 +72,10 @@ public final class Villages {
 	/** v2.311: the name in its own country when name() is the one in the app's language, else "". */
 	public String alt(int i) {
 		return alt[i];
+	}
+
+	public boolean unsure(int i) {
+		return unsure[i];
 	}
 
 	public int rank(int i) {
@@ -90,6 +101,7 @@ public final class Villages {
 		double[] bd = new double[n];
 		int have = 0;
 		for (int i = 0; i < size; i++) {
+			if (unsure[i]) continue;
 			double dy = lat[i] - la, dx = (lon[i] - lo) * k, d = dx * dx + dy * dy;
 			if (have == n && d >= bd[n - 1]) continue;
 			int j = Math.min(have, n - 1);

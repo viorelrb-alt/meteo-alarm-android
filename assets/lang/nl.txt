@@ -2424,3 +2424,6 @@ THE MAP OF	KAART VAN
 The walking way appears when you are on this map. Press the blue button to go back to your position.	De wandelroute verschijnt als je op deze kaart bent. Tik op de blauwe knop om terug te gaan naar je positie.
 you are not here · the blue button takes you to your position	je bent hier niet · de blauwe knop brengt je naar je positie
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Ook de gebouwen zijn te zien, waar we ze hebben. Vanaf het scherm van een plaats opent de kaartknop de kaart ervan, ook als je er niet bent.
+Delete the place	Plaats verwijderen
+Delete the place?	Plaats verwijderen?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Een bewaarde plaats verwijder je met de prullenbak, na een vraag. De plaatslijsten werken zichzelf bij vanaf GitHub.

@@ -2424,3 +2424,6 @@ THE MAP OF	KARTTA:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Kävelyreitti näkyy, kun olet tällä kartalla. Paina sinistä painiketta palataksesi sijaintiisi.
 you are not here · the blue button takes you to your position	et ole täällä · sininen painike vie sijaintiisi
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Myös rakennukset näkyvät, missä ne meillä on. Paikkakunnan näytöltä karttapainike avaa sen kartan, vaikka et olisi siellä.
+Delete the place	Poista paikka
+Delete the place?	Poistetaanko paikka?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Tallennettu paikka poistetaan roskakorilla kysymyksen jälkeen. Paikkaluettelot päivittyvät itse GitHubista.

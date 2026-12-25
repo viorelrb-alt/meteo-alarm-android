@@ -1,6 +1,6 @@
-Nuvarande version: v.2.331 · 24.12.2026
+Nuvarande version: v.2.332 · 25.12.2026
 » Kort sagt, vad den här versionen ger:
-»@map Navigering|Den runda kompassknappen bredvid Orter öppnar kartan: gatorna i telefonen, din plats, sökning, en gångrutt med vägledning, sparade platser. Två fingrar zoomar. Den röda SOS-knappen öppnar nödnavigeringen: koordinater, de 3 närmaste orterna, samtalet till nödnumret och Skicka position. Byggnader visas också, där vi har dem. Från en orts skärm öppnar kartknappen ortens karta, även om du inte är där.
+»@map Navigering|Den runda kompassknappen bredvid Orter öppnar kartan: gatorna i telefonen, din plats, sökning, en gångrutt med vägledning, sparade platser. Två fingrar zoomar. Den röda SOS-knappen öppnar nödnavigeringen: koordinater, de 3 närmaste orterna, samtalet till nödnumret och Skicka position. Byggnader visas också, där vi har dem. Från en orts skärm öppnar kartknappen ortens karta, även om du inte är där. En sparad plats tas bort med papperskorgen, efter en fråga. Ortlistorna uppdateras av sig själva från GitHub.
 »@city Orter|Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen. Listan stannar kvar när du kryssar för en ort eller en parcell. Nödnumren utanför EU är kontrollerade mot officiella källor.
 =- Design|mindre förbättringar.
 »? Visa alla detaljer|Detaljer · v.2.331

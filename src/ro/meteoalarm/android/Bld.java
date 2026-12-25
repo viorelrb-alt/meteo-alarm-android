@@ -33,7 +33,6 @@ final class Bld {
 	private static final int MAGIC = 0x4D414231;
 	private static final long DAY = 24L * 3600 * 1000;
 	private static final Map<String, Bld> loaded = new HashMap<String, Bld>();
-	private static List<String[]> index;
 	private static long indexAt;
 	private static final Map<String, Long> tries = new HashMap<String, Long>();
 	private static boolean busy;
@@ -141,78 +140,240 @@ final class Bld {
 		}
 	}
 
-	/** The index lines (file, bytes, sha256, s, w, n, e), from the copy on the phone or from the net. */
-	private static synchronized List<String[]> lines(Context ctx, boolean fresh) {
-		if (index == null || fresh) {
-			List<String[]> l = new ArrayList<String[]>();
+	/** One line of the index: the file, its size and checksum, and the box of its comune. */
+	private static final class Ent {
+		String file, sha;
+		long bytes;
+		double s, w, n, e;
+
+		boolean inside(double la, double lo) {
+			return la >= s && la <= n && lo >= w && lo <= e;
+		}
+
+		double d2(double la, double lo) {
+			double dy = (s + n) / 2 - la, dx = ((w + e) / 2 - lo) * Math.cos(Math.toRadians(la));
+			return dx * dx + dy * dy;
+		}
+	}
+
+	/** v2.332: the index is read once into this, not four numbers per line at every frame. */
+	private static final class Idx {
+		final List<Ent> all = new ArrayList<Ent>();
+		final Map<String, Ent> byFile = new HashMap<String, Ent>();
+		String drive = "";
+	}
+
+	private static Idx idx;
+	private static Map<String, String> driveIds;
+	/** Names of the files of buildings that are on the phone (null: read the folder again). */
+	private static List<String> local;
+
+	private static String text(File f) throws IOException {
+		byte[] b = new byte[(int) f.length()];
+		FileInputStream in = new FileInputStream(f);
+		try {
+			int off = 0;
+			while (off < b.length) {
+				int k = in.read(b, off, b.length - off);
+				if (k < 0) break;
+				off += k;
+			}
+		} finally {
+			in.close();
+		}
+		return new String(b, "UTF-8");
+	}
+
+	private static void put(File f, byte[] b) throws IOException {
+		File t = new File(f.getPath() + ".part");
+		FileOutputStream o = new FileOutputStream(t);
+		try {
+			o.write(b);
+		} finally {
+			o.close();
+		}
+		t.renameTo(f);
+	}
+
+	/** The index from the copy on the phone, or from GitHub when FRESH; parsed once. */
+	private static synchronized Idx index(Context ctx, boolean fresh) {
+		if (idx == null || fresh) {
+			Idx x = new Idx();
 			File f = new File(dir(ctx), "index.txt");
 			try {
 				if (fresh) {
-					byte[] b = bytes(BASE + "index.txt", 2 << 20);
-					FileOutputStream o = new FileOutputStream(f);
-					o.write(b);
-					o.close();
+					put(f, bytes(BASE + "index.txt", 4 << 20));
 					indexAt = System.currentTimeMillis();
+					driveIds = null;
 				}
-				if (f.exists()) {
-					byte[] b = new byte[(int) f.length()];
-					FileInputStream in = new FileInputStream(f);
-					int off = 0;
-					while (off < b.length) {
-						int k = in.read(b, off, b.length - off);
-						if (k < 0) break;
-						off += k;
+				if (f.exists()) for (String l : text(f).split("\n")) {
+					l = l.trim();
+					if (l.startsWith("#drive=")) {
+						x.drive = l.substring(7).trim();
+						continue;
 					}
-					in.close();
-					for (String x : new String(b, "UTF-8").split("\n")) {
-						String[] p = x.trim().split("\\|");
-						if (p.length >= 7) l.add(p);
+					String[] p = l.split("\\|");
+					if (p.length < 7) continue;
+					try {
+						Ent e = new Ent();
+						e.file = p[0];
+						e.bytes = Long.parseLong(p[1]);
+						e.sha = p[2];
+						e.s = Double.parseDouble(p[3]);
+						e.w = Double.parseDouble(p[4]);
+						e.n = Double.parseDouble(p[5]);
+						e.e = Double.parseDouble(p[6]);
+						x.all.add(e);
+						x.byFile.put(e.file, e);
+					} catch (NumberFormatException ex) {
+						// a bad line
 					}
 				}
-				index = l;
+				idx = x;
 			} catch (Exception e) {
-				if (index == null) index = l;
+				if (idx == null) idx = x;
 			}
 		}
-		return index;
+		return idx;
 	}
 
-	private static boolean inside(String[] p, double la, double lo) {
-		try {
-			return la >= Double.parseDouble(p[3]) && la <= Double.parseDouble(p[5]) && lo >= Double.parseDouble(p[4]) && lo <= Double.parseDouble(p[6]);
-		} catch (NumberFormatException e) {
-			return false;
+	private static String slug(String name) {
+		return ro.meteoalarm.android.core.Warnings.fold(name).replaceAll("[^a-z0-9]+", "_").replaceAll("^_+|_+$", "");
+	}
+
+	/** The id of the lines of Drive: "key=id" (the key is a file name or alias/<region>.txt). */
+	private static synchronized String driveId(Context ctx, String key) {
+		Idx x = index(ctx, false);
+		if (x.drive.length() == 0) return null;
+		if (driveIds == null) {
+			Map<String, String> m = new HashMap<String, String>();
+			File f = new File(dir(ctx), "drive-index.txt");
+			try {
+				if (!f.exists()) put(f, bytes("https://drive.google.com/uc?export=download&id=" + x.drive, 4 << 20));
+				for (String l : text(f).split("\n")) {
+					int i = l.indexOf('=');
+					if (i > 0) m.put(l.substring(0, i).trim(), l.substring(i + 1).trim());
+				}
+			} catch (Exception e) {
+				// Drive does not answer: GitHub only
+			}
+			driveIds = m;
 		}
+		return driveIds.get(key);
+	}
+
+	/** A file of the buildings: GitHub first, then the copy in Google Drive. */
+	private static byte[] fetch(Context ctx, String key, int max) throws IOException {
+		try {
+			return bytes(BASE + key, max);
+		} catch (IOException e) {
+			String id = driveId(ctx, key);
+			if (id == null) throw e;
+			Log.w(ctx, "CLĂDIRI", key + " nu a venit de pe GitHub, încerc Google Drive: " + e);
+			return bytes("https://drive.google.com/uc?export=download&id=" + id, max);
+		}
+	}
+
+	/** Alias lines of a region (key|lat|lon|file): villages and hamlets that belong to a comune with its own file. */
+	private static String aliasFile(Context ctx, String id, double la, double lo, boolean net) {
+		if (id == null) return null;
+		try {
+			File f = new File(dir(ctx), "alias-" + id + ".txt");
+			if (!f.exists()) {
+				if (!net) return null;
+				put(f, fetch(ctx, "alias/" + id + ".txt", 4 << 20));
+			}
+			String best = null;
+			double bd = 0.0001;
+			for (String l : text(f).split("\n")) {
+				String[] p = l.trim().split("\\|");
+				if (p.length < 4) continue;
+				try {
+					double dy = Double.parseDouble(p[1]) - la, dx = Double.parseDouble(p[2]) - lo, d = dx * dx + dy * dy;
+					if (d < bd) {
+						bd = d;
+						best = p[3];
+					}
+				} catch (NumberFormatException e) {
+					// a bad line
+				}
+			}
+			return best;
+		} catch (Exception e) {
+			return null;
+		}
+	}
+
+	/**
+	 * The one file for a place: its alias, else the file named after it (region id + name) when its comune holds the
+	 * place, else the comune whose box holds it (nearest centre). Never several: the neighbours are not taken.
+	 */
+	private static Ent pick(Context ctx, Idx x, String id, String name, double la, double lo, boolean net) {
+		String a = aliasFile(ctx, id, la, lo, net);
+		if (a != null && x.byFile.containsKey(a)) return x.byFile.get(a);
+		if (id != null && name != null) {
+			Ent e = x.byFile.get(id + "-" + slug(name) + ".bld");
+			if (e != null && e.inside(la, lo)) return e;
+		}
+		Ent best = null;
+		double bd = 1e18;
+		for (Ent e : x.all) {
+			if (!e.inside(la, lo)) continue;
+			double d = e.d2(la, lo);
+			if (d < bd) {
+				bd = d;
+				best = e;
+			}
+		}
+		return best;
+	}
+
+	private static synchronized List<String> localFiles(Context ctx) {
+		if (local == null) {
+			List<String> l = new ArrayList<String>();
+			String[] fs = dir(ctx).list();
+			if (fs != null) for (String n : fs) if (n.endsWith(".bld")) l.add(n);
+			local = l;
+		}
+		return local;
 	}
 
 	/** The buildings on the phone that cover LA, LO (none: the map has no buildings). */
 	static synchronized List<Bld> get(Context ctx, double la, double lo) {
 		List<Bld> r = new ArrayList<Bld>();
-		for (String[] p : lines(ctx, false)) {
-			if (!inside(p, la, lo)) continue;
-			Bld b = loaded.get(p[0]);
+		for (String name : localFiles(ctx)) {
+			Bld b = loaded.get(name);
 			if (b == null) {
-				File f = new File(dir(ctx), p[0]);
-				if (!f.exists()) continue;
 				try {
-					b = read(f);
-					loaded.put(p[0], b);
+					b = read(new File(dir(ctx), name));
+					loaded.put(name, b);
 				} catch (Exception e) {
-					Log.w(ctx, "CLĂDIRI", "fișierul " + p[0] + " nu s-a putut citi: " + e);
-					f.delete();
+					Log.w(ctx, "CLĂDIRI", "fișierul " + name + " nu s-a putut citi: " + e);
+					new File(dir(ctx), name).delete();
+					local = null;
 					continue;
 				}
 			}
-			r.add(b);
+			if (la >= b.s - 0.01 && la <= b.n + 0.01 && lo >= b.w - 0.01 && lo <= b.e + 0.01) r.add(b);
 		}
 		return r;
+	}
+
+	/** For the place under the phone: only its coordinates are known. */
+	static void ensure(Context ctx, double la, double lo, Runnable done) {
+		ensure(ctx, null, null, la, lo, done);
+	}
+
+	/** For a town of the list: its region id and name give the file. */
+	static void ensure(Context ctx, ro.meteoalarm.android.core.Cities.City c, Runnable done) {
+		ensure(ctx, Prepared.id(ctx, c), c.name, c.lat, c.lon, done);
 	}
 
 	/**
 	 * Takes the file of the place when it exists and is not on the phone (in the background, with internet);
 	 * the index is asked again once a day, so files that appear later come by themselves. DONE runs when a file came.
 	 */
-	static void ensure(final Context ctx, final double la, final double lo, final Runnable done) {
+	static void ensure(final Context ctx, final String id0, final String name, final double la, final double lo, final Runnable done) {
 		if (Double.isNaN(la) || !NetJob.online(ctx)) return;
 		synchronized (Bld.class) {
 			String key = Math.round(la * 20) + "," + Math.round(lo * 20);
@@ -225,35 +386,30 @@ final class Bld {
 		new Thread(new Runnable() {
 			public void run() {
 				try {
-					List<String[]> l = lines(app, false);
-					boolean stale = l.isEmpty() || System.currentTimeMillis() - indexAt > DAY;
-					if (stale) l = lines(app, true);
-					boolean got = false;
-					for (String[] p : l) {
-						if (!inside(p, la, lo)) continue;
-						File f = new File(dir(app), p[0]);
-						if (f.exists() && f.length() == Long.parseLong(p[1])) continue;
-						try {
-							byte[] b = bytes(BASE + p[0], 8 << 20);
-							MessageDigest md = MessageDigest.getInstance("SHA-256");
-							StringBuilder sb = new StringBuilder();
-							for (byte x : md.digest(b)) sb.append(String.format("%02x", x));
-							if (!sb.toString().equals(p[2])) throw new IOException("suma de control nu se potrivește");
-							File t = new File(f.getPath() + ".part");
-							FileOutputStream o = new FileOutputStream(t);
-							o.write(b);
-							o.close();
-							t.renameTo(f);
-							synchronized (Bld.class) {
-								loaded.remove(p[0]);
-							}
-							got = true;
-							Log.i(app, "CLĂDIRI", "descărcat " + p[0] + " (" + b.length / 1024 + " KB)");
-						} catch (Exception e) {
-							Log.w(app, "CLĂDIRI", "fișierul " + p[0] + " nu a venit: " + e);
+					Idx x = index(app, false);
+					boolean stale = x.all.isEmpty() || System.currentTimeMillis() - indexAt > DAY && new File(dir(app), "index.txt").lastModified() < System.currentTimeMillis() - DAY;
+					if (stale) x = index(app, true);
+					String id = id0 != null ? id0 : regionOf(app, la, lo);
+					Ent e = pick(app, x, id, name, la, lo, true);
+					if (e == null) return;
+					File f = new File(dir(app), e.file);
+					if (f.exists() && f.length() == e.bytes) return;
+					try {
+						byte[] b = fetch(app, e.file, 16 << 20);
+						MessageDigest md = MessageDigest.getInstance("SHA-256");
+						StringBuilder sb = new StringBuilder();
+						for (byte q : md.digest(b)) sb.append(String.format("%02x", q));
+						if (!sb.toString().equals(e.sha)) throw new IOException("suma de control nu se potrivește");
+						put(f, b);
+						synchronized (Bld.class) {
+							loaded.remove(e.file);
+							local = null;
 						}
+						Log.i(app, "CLĂDIRI", "descărcat " + e.file + " (" + b.length / 1024 + " KB)");
+						if (done != null) done.run();
+					} catch (Exception ex) {
+						Log.w(app, "CLĂDIRI", "fișierul " + e.file + " nu a venit: " + ex);
 					}
-					if (got && done != null) done.run();
 				} finally {
 					synchronized (Bld.class) {
 						busy = false;
@@ -263,13 +419,24 @@ final class Bld {
 		}, "bld").start();
 	}
 
-	/** The buildings of the place go with its map (v2.331). */
-	static synchronized void forget(Context ctx, double la, double lo) {
-		for (String[] p : lines(ctx, false)) {
-			if (!inside(p, la, lo)) continue;
-			loaded.remove(p[0]);
-			new File(dir(ctx), p[0]).delete();
+	/** The region id of a point (Italy) from its country; null when not known. */
+	private static String regionOf(Context ctx, double la, double lo) {
+		try {
+			String cc = Nav.country(ctx, null, la, lo);
+			if (cc == null || cc.length() != 2) return null;
+			return Prepared.id(ctx, cc, la, lo);
+		} catch (Exception e) {
+			return null;
 		}
+	}
+
+	/** The buildings of the place go with its map (v2.331). */
+	static synchronized void forget(Context ctx, ro.meteoalarm.android.core.Cities.City c) {
+		Ent e = pick(ctx, index(ctx, false), Prepared.id(ctx, c), c.name, c.lat, c.lon, false);
+		if (e == null) return;
+		loaded.remove(e.file);
+		new File(dir(ctx), e.file).delete();
+		local = null;
 	}
 
 	/**

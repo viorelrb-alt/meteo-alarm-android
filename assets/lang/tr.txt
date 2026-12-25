@@ -2358,3 +2358,6 @@ THE MAP OF	HARİTA:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Yürüyüş yolu bu haritadayken görünür. Konumuna dönmek için mavi düğmeye bas.
 you are not here · the blue button takes you to your position	burada değilsin · mavi düğme seni konumuna götürür
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Elimizde olan yerlerde binalar da görünür. Bir yerleşimin ekranından harita düğmesi onun haritasını açar, orada olmasan bile.
+Delete the place	Yeri sil
+Delete the place?	Yer silinsin mi?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Kayıtlı bir yer, bir soru sorulduktan sonra çöp kutusuyla silinir. Yer listeleri GitHub'dan kendiliğinden güncellenir.

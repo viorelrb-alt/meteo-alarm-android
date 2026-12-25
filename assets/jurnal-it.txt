@@ -1,6 +1,6 @@
-Versione attuale: v.2.331 · 24.12.2026
+Versione attuale: v.2.332 · 25.12.2026
 » In breve, cosa porta questa versione:
-»@map Navigazione|Il pulsante rotondo con la bussola accanto a Luoghi apre la mappa: le vie nel telefono, la tua posizione, la ricerca, un percorso a piedi con guida, i luoghi salvati. Due dita fanno zoom. Il pulsante rosso SOS apre la navigazione di emergenza: coordinate, i 3 luoghi più vicini, la chiamata al numero di emergenza e Invia la posizione. Si vedono anche gli edifici, dove li abbiamo. Dalla schermata di una località, il pulsante della mappa apre la sua mappa, anche se non sei lì.
+»@map Navigazione|Il pulsante rotondo con la bussola accanto a Luoghi apre la mappa: le vie nel telefono, la tua posizione, la ricerca, un percorso a piedi con guida, i luoghi salvati. Due dita fanno zoom. Il pulsante rosso SOS apre la navigazione di emergenza: coordinate, i 3 luoghi più vicini, la chiamata al numero di emergenza e Invia la posizione. Si vedono anche gli edifici, dove li abbiamo. Dalla schermata di una località, il pulsante della mappa apre la sua mappa, anche se non sei lì. Un luogo salvato si elimina con il cestino, dopo una domanda. Gli elenchi delle località si aggiornano da soli da GitHub.
 »@city Località|Se scrivi una località di un altro paese, l'app cambia paese da sola; il pulsante del paese mostra un suggerimento; la casella di download dice cosa si scarica e ha Riprova. L'elenco resta fermo quando spunti una località o una parcella. I numeri di emergenza fuori dall'UE sono verificati su fonti ufficiali.
 =- Design|piccoli miglioramenti.
 »? Vedi tutti i dettagli|Dettagli · v.2.331

@@ -1,6 +1,6 @@
-Huidige versie: v.2.331 · 24.12.2026
+Huidige versie: v.2.332 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@map Navigatie|De ronde kompasknop naast Plaatsen opent de kaart: de straten in de telefoon, je plaats, zoeken, een looproute met begeleiding, opgeslagen plaatsen. Twee vingers zoomen. De rode SOS-knop opent de noodnavigatie: coördinaten, de 3 dichtstbijzijnde plaatsen, het bellen naar het noodnummer en Positie sturen. Ook de gebouwen zijn te zien, waar we ze hebben. Vanaf het scherm van een plaats opent de kaartknop de kaart ervan, ook als je er niet bent.
+»@map Navigatie|De ronde kompasknop naast Plaatsen opent de kaart: de straten in de telefoon, je plaats, zoeken, een looproute met begeleiding, opgeslagen plaatsen. Twee vingers zoomen. De rode SOS-knop opent de noodnavigatie: coördinaten, de 3 dichtstbijzijnde plaatsen, het bellen naar het noodnummer en Positie sturen. Ook de gebouwen zijn te zien, waar we ze hebben. Vanaf het scherm van een plaats opent de kaartknop de kaart ervan, ook als je er niet bent. Een bewaarde plaats verwijder je met de prullenbak, na een vraag. De plaatslijsten werken zichzelf bij vanaf GitHub.
 »@city Plaatsen|Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen. De lijst blijft op zijn plaats als je een plaats of perceel aanvinkt. De alarmnummers buiten de EU zijn gecontroleerd op officiële bronnen.
 =- Ontwerp|kleine verbeteringen.
 »? Bekijk alle details|Details · v.2.331

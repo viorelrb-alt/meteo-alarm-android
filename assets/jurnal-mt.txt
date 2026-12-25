@@ -1,6 +1,6 @@
-Verżjoni attwali: v.2.331 · 24.12.2026
+Verżjoni attwali: v.2.332 · 25.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@map Navigazzjoni|Il-buttuna tonda tal-boxxla ħdejn Lokalitajiet tiftaħ il-mappa: it-toroq fit-telefon, il-pożizzjoni tiegħek, tfittxija, rotta mixja bil-gwida, postijiet maħżuna. Żewġ swabaʼ jiżżumjaw. Il-buttuna ħamra SOS tiftaħ in-navigazzjoni ta' emerġenza: koordinati, l-eqreb 3 lokalitajiet, it-telefonata lin-numru ta' emerġenza u Ibgħat il-pożizzjoni. Jidhru wkoll il-bini, fejn għandna. Mill-iskrin ta' belt, il-buttuna tal-mappa tiftaħ il-mappa tagħha, anke jekk m'intix hemm.
+»@map Navigazzjoni|Il-buttuna tonda tal-boxxla ħdejn Lokalitajiet tiftaħ il-mappa: it-toroq fit-telefon, il-pożizzjoni tiegħek, tfittxija, rotta mixja bil-gwida, postijiet maħżuna. Żewġ swabaʼ jiżżumjaw. Il-buttuna ħamra SOS tiftaħ in-navigazzjoni ta' emerġenza: koordinati, l-eqreb 3 lokalitajiet, it-telefonata lin-numru ta' emerġenza u Ibgħat il-pożizzjoni. Jidhru wkoll il-bini, fejn għandna. Mill-iskrin ta' belt, il-buttuna tal-mappa tiftaħ il-mappa tagħha, anke jekk m'intix hemm. Post salvat jitħassar bil-borża tal-iskart, wara mistoqsija. Il-listi tal-postijiet jaġġornaw lilhom infushom minn GitHub.
 »@city Lokalitajiet|Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova. Il-lista tibqa' f'posta meta timmarka lokalità jew biċċa raba'. In-numri tal-emerġenza barra mill-UE ġew ivverifikati minn sorsi uffiċjali.
 =- Disinn|titjib żgħir.
 »? Ara d-dettalji kollha|Dettalji · v.2.331

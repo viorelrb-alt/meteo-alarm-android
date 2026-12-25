@@ -1,6 +1,6 @@
-Versão atual: v.2.331 · 24.12.2026
+Versão atual: v.2.332 · 25.12.2026
 » Em resumo, o que traz esta versão:
-»@map Navegação|O botão redondo da bússola junto a Locais abre o mapa: as ruas do telemóvel, a tua posição, pesquisa, rota a pé com orientação, locais guardados. Dois dedos fazem zoom. O botão vermelho SOS abre a navegação de emergência: coordenadas, os 3 locais mais próximos, a chamada para o número de emergência e Enviar posição. Também se veem os edifícios, onde os temos. No ecrã de uma localidade, o botão do mapa abre o seu mapa, mesmo que não estejas lá.
+»@map Navegação|O botão redondo da bússola junto a Locais abre o mapa: as ruas do telemóvel, a tua posição, pesquisa, rota a pé com orientação, locais guardados. Dois dedos fazem zoom. O botão vermelho SOS abre a navegação de emergência: coordenadas, os 3 locais mais próximos, a chamada para o número de emergência e Enviar posição. Também se veem os edifícios, onde os temos. No ecrã de uma localidade, o botão do mapa abre o seu mapa, mesmo que não estejas lá. Um local guardado elimina-se com o caixote, após uma pergunta. As listas de localidades atualizam-se sozinhas a partir do GitHub.
 »@city Localidades|Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo. A lista fica no sítio quando marcas uma localidade ou parcela. Os números de emergência fora da UE foram verificados em fontes oficiais.
 =- Design|pequenas melhorias.
 »? Ver todos os detalhes|Detalhes · v.2.331

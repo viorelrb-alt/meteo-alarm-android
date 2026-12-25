@@ -1,6 +1,6 @@
-Leagan reatha: v.2.331 · 24.12.2026
+Leagan reatha: v.2.332 · 25.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@map Loingseoireacht|Osclaíonn an cnaipe cuarach compáis in aice le Bailte an mapa: sráideanna an ghutháin, d'áit, cuardach, slí siúil le treoir, áiteanna sábháilte. Zúmálann dhá mhéar. Osclaíonn an cnaipe dearg SOS an loingseoireacht éigeandála: comhordanáidí, na 3 bhaile is gaire, glaoch ar an uimhir éigeandála agus Seol an suíomh. Feictear na foirgnimh freisin, nuair atá siad againn. Ó scáileán baile, osclaíonn an cnaipe léarscáile a léarscáil, fiú mura bhfuil tú ann.
+»@map Loingseoireacht|Osclaíonn an cnaipe cuarach compáis in aice le Bailte an mapa: sráideanna an ghutháin, d'áit, cuardach, slí siúil le treoir, áiteanna sábháilte. Zúmálann dhá mhéar. Osclaíonn an cnaipe dearg SOS an loingseoireacht éigeandála: comhordanáidí, na 3 bhaile is gaire, glaoch ar an uimhir éigeandála agus Seol an suíomh. Feictear na foirgnimh freisin, nuair atá siad againn. Ó scáileán baile, osclaíonn an cnaipe léarscáile a léarscáil, fiú mura bhfuil tú ann. Scriostar áit shábháilte leis an mbin, tar éis ceiste. Nuashonraíonn liostaí na mbailte iad féin ó GitHub.
 »@city Bailte|Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann. Fanann an liosta ina áit nuair a thicáil tú baile nó paiste. Seiceáladh uimhreacha éigeandála lasmuigh den AE ar fhoinsí oifigiúla.
 =- Dearadh|feabhsúcháin bheaga.
 »? Féach ar gach sonra|Sonraí · v.2.331

@@ -1554,7 +1554,7 @@ final class NavPanel extends View {
 			stroke(dim, 4 * u);
 			c.drawCircle(ix, bSearch.centerY() - 3 * u, 12 * u, p);
 			c.drawLine(ix + 9 * u, bSearch.centerY() + 6 * u, ix + 18 * u, bSearch.centerY() + 15 * u, p);
-			String hint = haveDest ? destName + (townHere().length() > 0 && !destName.endsWith(townHere()) ? " · " + townHere() : "") : Tr.t("Search a street or a place", "Caută stradă sau localitate");
+			String hint = haveDest ? destName : Tr.t("Search a street or a place", "Caută stradă sau localitate");
 			float hs = fit(hint, 33 * u, haveDest, bSearch.right - ix - 60 * u);
 			text(c, hint, ix + 38 * u, bSearch.centerY(), hs, haveDest ? ink : dim, haveDest, Paint.Align.LEFT);
 		}
@@ -1690,7 +1690,7 @@ final class NavPanel extends View {
 			float bh = 92 * u, bw2 = (w - 18 * u) / 2;
 			bSave.set(x, y, x + bw2, y + bh);
 			bSend2.set(x + bw2 + 18 * u, y, x + w, y + bh);
-			pillButton(c, bSave, Tr.t("Save the place", "Salvează locul"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
+			pillButton(c, bSave, savedDest() != null ? Tr.t("Delete the place", "Șterge locul") : Tr.t("Save the place", "Salvează locul"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
 			pillButton(c, bSend2, Tr.t("Send the position", "Trimite poziția"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
 		} else {
 			text(c, viewing ? Tr.t("THE MAP OF", "HARTA LOCALITĂȚII") : Tr.t("YOU ARE ON", "EȘTI PE"), x, y + 12 * u, 26 * u, dim, true, Paint.Align.LEFT);
@@ -1772,7 +1772,13 @@ final class NavPanel extends View {
 			return true;
 		}
 		if (bSave.contains(x, y)) {
-			askName();
+			MapPlaces.Place sd = !Double.isNaN(destLa) ? savedDest() : null;
+			if (sd != null) confirmDelete(sd.name, new Runnable() {
+				public void run() {
+					invalidate();
+				}
+			});
+			else askName();
 			return true;
 		}
 		if (bGo.contains(x, y)) {
@@ -1840,6 +1846,61 @@ final class NavPanel extends View {
 		Log.i(ctx, "HARTA", "loc salvat: " + name);
 		toast(name + " " + Tr.t("saved here", "salvat aici"));
 		invalidate();
+	}
+
+	/** v2.332: the saved place that is the chosen one (same name and the same spot), else null. */
+	private MapPlaces.Place savedDest() {
+		if (Double.isNaN(destLa)) return null;
+		MapPlaces.Place pl = MapPlaces.find(getContext(), destName);
+		return pl != null && Math.abs(pl.lat - destLa) < 0.0003 && Math.abs(pl.lon - destLo) < 0.0003 ? pl : null;
+	}
+
+	/** v2.332 (Viorel 25.12): a saved place is deleted only after a question, also the Hotel and the Car. */
+	private void confirmDelete(final String name, final Runnable after) {
+		final Context ctx = getContext();
+		dialog().setTitle(Tr.t("Delete the place?", "Ștergi locul?")).setMessage(name)
+				.setPositiveButton(Tr.t("Delete", "Șterge"), new android.content.DialogInterface.OnClickListener() {
+					public void onClick(android.content.DialogInterface d, int w) {
+						MapPlaces.delete(ctx, name);
+						Log.i(ctx, "HARTA", "loc salvat șters: " + name);
+						toast(name + " " + Tr.t("deleted", "șters"));
+						if (!Double.isNaN(destLa) && Warnings.fold(destName).equals(Warnings.fold(name))) clearDest();
+						after.run();
+					}
+				}).setNegativeButton(Tr.t("Cancel", "Renunță"), null).show();
+	}
+
+	/** A small bin drawn on a view, for the saved places in the search list. */
+	private final class Bin extends View {
+		private final Paint bp = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+		Bin(Context c) {
+			super(c);
+			setContentDescription(Tr.t("Delete the place", "Șterge locul"));
+		}
+
+		@Override
+		protected void onDraw(Canvas c) {
+			float w = getWidth(), h = getHeight(), s = Math.min(w, h) / 48f;
+			bp.setStyle(Paint.Style.STROKE);
+			bp.setStrokeWidth(2.4f * s);
+			bp.setStrokeCap(Paint.Cap.ROUND);
+			bp.setStrokeJoin(Paint.Join.ROUND);
+			bp.setColor(0xFFD04040);
+			float cx = w / 2, cy = h / 2;
+			c.drawLine(cx - 11 * s, cy - 9 * s, cx + 11 * s, cy - 9 * s, bp);
+			c.drawLine(cx - 4 * s, cy - 9 * s, cx - 4 * s, cy - 13 * s, bp);
+			c.drawLine(cx + 4 * s, cy - 9 * s, cx + 4 * s, cy - 13 * s, bp);
+			c.drawLine(cx - 4 * s, cy - 13 * s, cx + 4 * s, cy - 13 * s, bp);
+			android.graphics.Path q = new android.graphics.Path();
+			q.moveTo(cx - 8 * s, cy - 9 * s);
+			q.lineTo(cx - 7 * s, cy + 13 * s);
+			q.lineTo(cx + 7 * s, cy + 13 * s);
+			q.lineTo(cx + 8 * s, cy - 9 * s);
+			c.drawPath(q, bp);
+			c.drawLine(cx - 3 * s, cy - 4 * s, cx - 3 * s, cy + 8 * s, bp);
+			c.drawLine(cx + 3 * s, cy - 4 * s, cx + 3 * s, cy + 8 * s, bp);
+		}
 	}
 
 	private android.app.AlertDialog.Builder dialog() {
@@ -2002,14 +2063,28 @@ final class NavPanel extends View {
 		col.addView(ed);
 		final android.widget.ListView lv = new android.widget.ListView(ctx);
 		final List<Hit> shown = new ArrayList<Hit>();
+		final Runnable[] again2 = new Runnable[1];
 		final android.widget.ArrayAdapter<String> ad = new android.widget.ArrayAdapter<String>(ctx, android.R.layout.simple_list_item_2, android.R.id.text1, new ArrayList<String>()) {
 			@Override
 			public View getView(int i, View v, android.view.ViewGroup parent) {
-				View r = super.getView(i, v, parent);
-				Hit h = shown.get(i);
+				final Hit h = shown.get(i);
+				android.widget.LinearLayout row = new android.widget.LinearLayout(ctx);
+				row.setOrientation(android.widget.LinearLayout.HORIZONTAL);
+				row.setGravity(android.view.Gravity.CENTER_VERTICAL);
+				View r = super.getView(i, null, parent);
 				((android.widget.TextView) r.findViewById(android.R.id.text1)).setText(h.name);
 				((android.widget.TextView) r.findViewById(android.R.id.text2)).setText(h.sub + " · " + dist(h.d));
-				return r;
+				row.addView(r, new android.widget.LinearLayout.LayoutParams(0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+				if (h.kind == 0) {
+					Bin b = new Bin(ctx);
+					b.setOnClickListener(new View.OnClickListener() {
+						public void onClick(View x) {
+							confirmDelete(h.name, again2[0]);
+						}
+					});
+					row.addView(b, new android.widget.LinearLayout.LayoutParams((int) (52 * dp), (int) (52 * dp)));
+				}
+				return row;
 			}
 		};
 		lv.setAdapter(ad);
@@ -2030,6 +2105,7 @@ final class NavPanel extends View {
 				ad.notifyDataSetChanged();
 			}
 		};
+		again2[0] = refill;
 		ed.addTextChangedListener(new android.text.TextWatcher() {
 			public void beforeTextChanged(CharSequence s, int a, int b, int c) {
 			}
@@ -2052,9 +2128,7 @@ final class NavPanel extends View {
 		lv.setOnItemLongClickListener(new android.widget.AdapterView.OnItemLongClickListener() {
 			public boolean onItemLongClick(android.widget.AdapterView<?> a, View v, int i, long id) {
 				if (i >= shown.size() || shown.get(i).kind != 0) return false;
-				MapPlaces.delete(ctx, shown.get(i).name);
-				toast(shown.get(i).name + " " + Tr.t("deleted", "șters"));
-				refill.run();
+				confirmDelete(shown.get(i).name, refill);
 				return true;
 			}
 		});

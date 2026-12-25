@@ -2424,3 +2424,6 @@ THE MAP OF	MAPPA TA'
 The walking way appears when you are on this map. Press the blue button to go back to your position.	It-triq bil-mixi tidher meta tkun fuq din il-mappa. Agħfas il-buttuna blu biex terġa' lura għall-pożizzjoni tiegħek.
 you are not here · the blue button takes you to your position	mhux hawn · il-buttuna blu teħodok għall-pożizzjoni tiegħek
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Jidhru wkoll il-bini, fejn għandna. Mill-iskrin ta' belt, il-buttuna tal-mappa tiftaħ il-mappa tagħha, anke jekk m'intix hemm.
+Delete the place	Ħassar il-post
+Delete the place?	Tħassar il-post?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Post salvat jitħassar bil-borża tal-iskart, wara mistoqsija. Il-listi tal-postijiet jaġġornaw lilhom infushom minn GitHub.

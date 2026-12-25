@@ -2424,3 +2424,6 @@ THE MAP OF	KORTET OVER
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Gåruten vises, når du er på dette kort. Tryk på den blå knap for at gå tilbage til din position.
 you are not here · the blue button takes you to your position	du er ikke her · den blå knap fører dig til din position
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Bygningerne vises også, hvor vi har dem. Fra en bys skærm åbner kortknappen byens kort, selv om du ikke er der.
+Delete the place	Slet stedet
+Delete the place?	Slette stedet?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Et gemt sted slettes med skraldespanden efter et spørgsmål. Listerne over byer opdateres selv fra GitHub.

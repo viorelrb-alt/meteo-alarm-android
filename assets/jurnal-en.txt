@@ -1,6 +1,6 @@
-Current version: v.2.331 · 24.12.2026
+Current version: v.2.332 · 25.12.2026
 » In short, what this version brings:
-»@map Navigation|The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position. The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.
+»@map Navigation|The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position. The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there. A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.
 »@city Towns|Typing a town of another country switches the country by itself; the country button shows a hint; the download box says what is downloading and has Retry. The list stays in place when you tick a town or a parcel. The emergency numbers outside the EU, checked on official sources.
 =- Design|minor improvements.
 »? See all details|Details · v.2.331

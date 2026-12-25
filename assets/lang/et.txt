@@ -2424,3 +2424,6 @@ THE MAP OF	KAART:
 The walking way appears when you are on this map. Press the blue button to go back to your position.	Jalgsitee ilmub, kui oled sellel kaardil. Vajuta sinist nuppu, et naasta oma asukohta.
 you are not here · the blue button takes you to your position	sa pole siin · sinine nupp viib sind oma asukohta
 The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Näha on ka hooned, kus need meil on. Asula ekraanilt avab kaardinupp selle kaardi, isegi kui sa pole seal.
+Delete the place	Kustuta koht
+Delete the place?	Kas kustutada koht?
+A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Salvestatud koht kustutatakse prügikastiga pärast küsimust. Kohtade loendid uuenevad ise GitHubist.
