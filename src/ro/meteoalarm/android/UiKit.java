@@ -489,7 +489,9 @@ final class UiKit {
 				}
 			});
 			top.addView(x, new LinearLayout.LayoutParams(px(44), px(44)));
-			body.addView(top);
+			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			tl.bottomMargin = px(10); // the buttons and ✕ must not touch the box under them
+			body.addView(top, tl);
 			head = top;
 			scrim.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
