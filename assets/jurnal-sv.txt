@@ -1,9 +1,9 @@
-Nuvarande version: v.2.334 · 25.12.2026
+Nuvarande version: v.2.340 · 25.12.2026
 » Kort sagt, vad den här versionen ger:
-»@city Ortlistor|Rättelser: länder visas med eget namn, inte huvudstadens; Rumänien bara en gång; fönstret följer skärmbredden efter vridning; knappen ”Välj länder” är lika bred som sin text; kompassen visar inte längre avstånd till platsen där du är.
-=- Design|mindre förbättringar.
-»? Visa alla detaljer|Detaljer · v.2.333
-»» Kort sagt, vad version 2.280 – 2.333 ger:
+»@map Navigering|Ingen gatusökning längre: medan nödnavigeringen pågår sparar appen en punkt var 10:e minut om du rört dig mer än 100 m. „Mitt spår“ visar dem och guidar dig tillbaka till den punkt du trycker på, med en varning om du går fel håll. När du lämnar appen ändras inte skärmen och inga data förloras. Spara zonen (25 km, 40 km i bergen) så visar kartan terrängen, även utan internet.
+=- Design|Äkta toning vid kanterna på rullande rutor, fönstret Ortslistor är ogenomskinligt, kompassen öppnar alltid din verkliga position.
+»? Visa alla detaljer|Detaljer · v.2.334
+»» Kort sagt, vad version 2.280 – 2.334 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag. Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor. Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort. En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
@@ -18,6 +18,7 @@ Nuvarande version: v.2.334 · 25.12.2026
 »»@quake Jordbävningar|Den sparade listan visas direkt; vid serverfel finns den senaste goda listan kvar.
 »»@info Nyheter|En kort sammanfattning av versionen och, vid behov, alla detaljer.
 @map NAVIGERING
+- Ingen gatusökning längre: medan nödnavigeringen pågår sparar appen en punkt var 10:e minut om du rört dig mer än 100 m. „Mitt spår“ visar dem och guidar dig tillbaka till den punkt du trycker på, med en varning om du går fel håll. När du lämnar appen ändras inte skärmen och inga data förloras. Spara zonen (25 km, 40 km i bergen) så visar kartan terrängen, även utan internet.
 - Rutter på vägar till de 3 närmaste orterna med pil, avstånd och koordinater, från kompassknappen; vägledning med skärmen av; landets nödnummer; områdets vägar hämtas själva när internet dyker upp.
 - Ljud och vibrationer säger när du ska svänga och när du är utanför vägen; tillåt plats alltid.
 - Ring nödnumret i landet där du är eller skicka din position.

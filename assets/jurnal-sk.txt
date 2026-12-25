@@ -1,9 +1,9 @@
-Súčasná verzia: v.2.334 · 25.12.2026
+Súčasná verzia: v.2.340 · 25.12.2026
 » Stručne, čo prináša táto verzia:
-»@city Zoznamy miest|Opravy: krajiny majú vlastné názvy, nie názvy hlavných miest; Rumunsko len raz; okno po otočení sleduje šírku obrazovky; tlačidlo „Vybrať krajiny“ zodpovedá šírke textu; kompas už neukazuje vzdialenosť pre miesto, kde si.
-=- Dizajn|drobné vylepšenia.
-»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.333
-»» Stručne, čo prinášajú verzie 2.280 – 2.333:
+»@map Navigácia|Už žiadne hľadanie ulíc: kým beží núdzová navigácia, aplikácia každých 10 minút uloží bod, ak si sa pohol o viac ako 100 m. „Moja stopa“ ich ukáže a vedie ťa späť k bodu, ktorého sa dotkneš, s varovaním, ak ideš zlým smerom. Opustenie aplikácie nemení obrazovku a údaje sa nestratia. Ulož zónu (25 km, v horách 40 km) a mapa ukáže reliéf, aj bez internetu.
+=- Dizajn|Skutočné vyblednutie na okrajoch posúvaných políčok, okno Zoznamy obcí je nepriehľadné, kompas vždy otvorí tvoju skutočnú polohu.
+»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.334
+»» Stručne, čo prinášajú verzie 2.280 – 2.334:
 »»@parcel Pozemky|Plodiny na čiastkových pozemkoch, záznamy a zber. Na šírku sú parcely v dvoch stĺpcoch.
 »»@city Obce|Hľadanie v celej Európe a v USA: kruh EU / US, potom krajina alebo štát. Napíš názov vo svojom jazyku alebo v miestnom. Prvá obec je vždy tá, v ktorej si; pridané zostávajú, kým ich nevymažeš. Mestá a dediny Európy a USA sú v aplikácii (Overture Maps, OpenStreetMap); po výbere krajiny sa stiahnu len menšie obce. Pri chybnom názve dostaneš návrhy. Keď napíšete obec z inej krajiny, aplikácia sama prepne krajinu; tlačidlo krajiny ukáže nápovedu; okno sťahovania hovorí, čo sa sťahuje, a má Skúsiť znova.
 »»@map Mapy|Vrstvy, legenda a ▶ rovnaké na všetkých mapách. Pridaj obec v zahraničí a aplikácia stiahne jej ulice, región a obce krajiny. Bez internetu vidíš, kde si, a smer k najbližšej obci. Sťahovanie ukazuje percentá, pokračuje mimo aplikácie s upozornením a samo sa obnoví, keď sa vráti internet.
@@ -18,6 +18,7 @@ Súčasná verzia: v.2.334 · 25.12.2026
 »»@quake Zemetrasenia|Uložený zoznam sa zobrazí hneď; pri chybe servera zostane posledný dobrý zoznam.
 »»@info Čo je nové|Krátke zhrnutie verzie a na požiadanie všetky podrobnosti.
 @map NAVIGÁCIA
+- Už žiadne hľadanie ulíc: kým beží núdzová navigácia, aplikácia každých 10 minút uloží bod, ak si sa pohol o viac ako 100 m. „Moja stopa“ ich ukáže a vedie ťa späť k bodu, ktorého sa dotkneš, s varovaním, ak ideš zlým smerom. Opustenie aplikácie nemení obrazovku a údaje sa nestratia. Ulož zónu (25 km, v horách 40 km) a mapa ukáže reliéf, aj bez internetu.
 - Trasy po cestách k 3 najbližším obciam so šípkou, vzdialenosťou a súradnicami z tlačidla s kompasom; navigovanie s vypnutou obrazovkou; tiesňové číslo vašej krajiny; cesty oblasti sa stiahnu samy, keď sa objaví internet.
 - Zvuky a vibrácie vám povedia, kedy odbočiť a kedy ste mimo cesty; povoľte polohu stále.
 - Zavolajte na tiesňové číslo krajiny, kde ste, alebo pošlite polohu.

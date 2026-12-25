@@ -1,9 +1,9 @@
-Huidige versie: v.2.334 · 25.12.2026
+Huidige versie: v.2.340 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@city Plaatslijsten|Verbeteringen: landen tonen hun eigen naam, niet die van de hoofdstad; Roemenië maar één keer; het venster volgt na het draaien de schermbreedte; de knop „Landen kiezen” past bij zijn tekst; het kompas toont geen afstand meer voor de plek waar je bent.
-=- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.333
-»» Kort gezegd, wat versies 2.280 – 2.333 brengen:
+»@map Navigatie|Geen straten zoeken meer: zolang de noodnavigatie loopt, bewaart de app elke 10 minuten een punt als je meer dan 100 m bent verplaatst. „Mijn spoor” toont ze en leidt je terug naar het punt dat je aanraakt, met een waarschuwing als je de verkeerde kant op gaat. Als je de app verlaat, verandert het scherm niet en gaan er geen gegevens verloren. Sla de zone op (25 km, 40 km in de bergen) en de kaart toont het reliëf, ook zonder internet.
+=- Ontwerp|Echt uitfaden aan de randen van scrollende vakken, het venster Plaatsenlijsten is ondoorzichtig, het kompas opent altijd je echte positie.
+»? Bekijk alle details|Details · v.2.334
+»» Kort gezegd, wat versies 2.280 – 2.334 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk. Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats. Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.
@@ -18,6 +18,7 @@ Huidige versie: v.2.334 · 25.12.2026
 »»@quake Aardbevingen|De opgeslagen lijst verschijnt meteen; bij een serverfout blijft de laatste goede lijst staan.
 »»@info Wat is er nieuw|Een korte samenvatting van de versie en, op verzoek, alle details.
 @map NAVIGATIE
+- Geen straten zoeken meer: zolang de noodnavigatie loopt, bewaart de app elke 10 minuten een punt als je meer dan 100 m bent verplaatst. „Mijn spoor” toont ze en leidt je terug naar het punt dat je aanraakt, met een waarschuwing als je de verkeerde kant op gaat. Als je de app verlaat, verandert het scherm niet en gaan er geen gegevens verloren. Sla de zone op (25 km, 40 km in de bergen) en de kaart toont het reliëf, ook zonder internet.
 - Routes over wegen naar de 3 dichtstbijzijnde plaatsen, met pijl, afstand en coördinaten, vanaf de kompasknop; begeleiding met scherm uit; het alarmnummer van je land; de wegen van het gebied downloaden zichzelf zodra er internet is.
 - Geluiden en trillingen zeggen wanneer je moet afslaan en wanneer je van de weg af bent; sta locatie altijd toe.
 - Bel het alarmnummer van het land waar je bent of stuur je positie.

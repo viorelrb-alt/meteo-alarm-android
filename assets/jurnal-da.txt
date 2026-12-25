@@ -1,9 +1,9 @@
-Nuværende version: v.2.334 · 25.12.2026
+Nuværende version: v.2.340 · 25.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@city Stedlister|Rettelser: lande vises med eget navn, ikke hovedstadens; Rumænien kun én gang; vinduet følger skærmbredden efter drejning; knappen „Vælg lande“ er lige så bred som sin tekst; kompasset viser ikke længere afstand til det sted, du er.
-=- Design|mindre forbedringer.
-»? Se alle detaljer|Detaljer · v.2.333
-»» Kort fortalt, hvad version 2.280 – 2.333 bringer:
+»@map Navigation|Ingen gadesøgning mere: mens nødnavigationen kører, gemmer appen et punkt hvert 10. minut, hvis du har bevæget dig over 100 m. „Mit spor“ viser dem og guider dig tilbage til det punkt, du rører, med en advarsel, hvis du går den forkerte vej. Når du forlader appen, ændres skærmen ikke, og data går ikke tabt. Gem zonen (25 km, 40 km i bjergene), så viser kortet terrænet, også uden internet.
+=- Design|Ægte udtoning ved kanten af rullende felter, vinduet Lister over byer er uigennemsigtigt, kompasset åbner altid din rigtige position.
+»? Se alle detaljer|Detaljer · v.2.334
+»» Kort fortalt, hvad version 2.280 – 2.334 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by. En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
@@ -18,6 +18,7 @@ Nuværende version: v.2.334 · 25.12.2026
 »»@quake Jordskælv|Den gemte liste vises med det samme; ved serverfejl bliver den sidste gode liste stående.
 »»@info Nyheder|Et kort resumé af versionen og, ved behov, alle detaljerne.
 @map NAVIGATION
+- Ingen gadesøgning mere: mens nødnavigationen kører, gemmer appen et punkt hvert 10. minut, hvis du har bevæget dig over 100 m. „Mit spor“ viser dem og guider dig tilbage til det punkt, du rører, med en advarsel, hvis du går den forkerte vej. Når du forlader appen, ændres skærmen ikke, og data går ikke tabt. Gem zonen (25 km, 40 km i bjergene), så viser kortet terrænet, også uden internet.
 - Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
 - Lyde og vibrationer fortæller, hvornår du skal dreje, og når du er væk fra vejen; tillad placering altid.
 - Ring til nødnummeret i det land, du er i, eller send din position.

@@ -2475,3 +2475,66 @@ United States	USA
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Stedlister: Overture Maps Foundation, OpenStreetMap-bidragydere (ODbL); positioner tjekket med GeoNames (CC BY 4.0) og Wikidata (CC0).
 In the app	I appen
 On arrival	Ved ankomst
+%s h ago	for %s t. siden
+%s min ago	for %s min. siden
+%s points · %s	%s punkter · %s
+Added	Tilføjet
+All the points saved on this trail are lost.	Alle punkter gemt i dette spor går tabt.
+Back to 	Tilbage til 
+Back to the navigation	Tilbage til navigationen
+Delete the trail	Slet sporet
+Delete the trail?	Slet sporet?
+For addresses and streets use Google Maps. This is only an emergency help.	Brug Google Maps til adresser og gader. Her er kun nødhjælp.
+It seems you left the trail · reading the GPS again (%s of %s)	Det ser ud til, at du har forladt sporet · læser GPS igen (%s af %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Sidste punkt %s. Mens navigationen var stoppet, blev der ikke gemt punkter (stiplet linje).
+My trail	Mit spor
+My trail · %s points	Mit spor · %s punkter
+My trail · none yet	Mit spor · endnu intet
+Navigation to the nearest town	Navigation til nærmeste by
+New point every 10 min if you moved over 100 m	Nyt punkt hvert 10. min, hvis du har bevæget dig over 100 m
+No point saved.	Intet punkt gemt.
+No trail yet: it starts when you press the navigation.	Intet spor endnu: det starter, når du trykker på navigation.
+On the right way	På rette vej
+On the way:	Undervejs:
+Position checked (%s readings) · you are %s from %s. Turn around.	Position kontrolleret (%s aflæsninger) · du er %s fra %s. Vend om.
+Start a new one	Start et nyt
+Start the navigation	Start navigationen
+Stop going back	Stop tilbagevejen
+Touch a point to go back to it	Tryk på et punkt for at gå tilbage til det
+Trail: %s points	Spor: %s punkter
+Trail: %s points · last %s	Spor: %s punkter · sidste %s
+Trail: the first point is being saved	Spor: det første punkt gemmes
+You are back at 	Du er tilbage ved 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Du kan slukke skærmen: navigationen fortsætter, og GPS'en sover mellem kontrollerne.
+You reached %s · %s to %s	Du nåede %s · %s til %s
+You went off the trail: turn around	Du forlod sporet: vend om
+"Start a new one" keeps the old trail. Only you can delete it.	„Start et nyt“ beholder det gamle spor. Kun du kan slette det.
+altitude 	højde 
+from %s · last point %s	fra %s · sidste punkt %s
+gap (navigation off)	hul (navigation slukket)
+just now	lige nu
+on roads	på veje
+point 	punkt 
+saved point	gemt punkt
+straight line	ret linje
+The trail is kept on the phone	Sporet bliver på telefonen
+The trail is kept on the phone.	Sporet bliver på telefonen.
+Checking your position…	Tjekker din position…
+BACK TO 	TILBAGE TIL 
+CHECKING YOUR POSITION	TJEKKER DIN POSITION
+MY TRAIL	MIT SPOR
+NAVIGATION STOPPED	NAVIGATION STOPPET
+TARGET · YOUR TRAIL	MÅL · DIT SPOR
+YOU ARE BACK AT 	DU ER TILBAGE VED 
+YOU ARE ON THE RIGHT WAY	DU ER PÅ RETTE VEJ
+YOU WENT OFF THE TRAIL	DU FORLOD SPORET
+YOUR TRAIL	DIT SPOR
+YOUR TRAIL · SAVED ON THE PHONE	DIT SPOR · GEMT PÅ TELEFONEN
+Emergency navigation and the trail	Nødnavigation og sporet
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Den runde kompasknap ved siden af Byer åbner kortet ved din rigtige position med SOS. „Navigation til nærmeste by“ starter nødnavigationen: koordinater, de 3 nærmeste byer og opkald til nødnummeret. Mens den kører, gemmer appen et punkt hvert 10. minut, hvis du har bevæget dig over 100 m (sporet). „Mit spor“ viser punkterne; tryk på et for at blive guidet tilbage til det, med en advarsel, hvis du går forkert. Sporet bliver på telefonen, til du sletter det. Brug Google Maps til adresser og gader.
+No internet now: the zone is saved when there is internet.	Intet internet lige nu: zonen gemmes, når der er internet.
+Save the zone (offline)	Gem zonen (offline)
+Save the zone · about %s	Gem zonen · ca. %s
+Saving the zone… %s of %s · %s	Gemmer zonen… %s af %s · %s
+The zone could not be saved · try again	Zonen kunne ikke gemmes · prøv igen
+Zone saved · %s km · %s	Zone gemt · %s km · %s

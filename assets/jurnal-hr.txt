@@ -1,9 +1,9 @@
-Trenutačna verzija: v.2.334 · 25.12.2026
+Trenutačna verzija: v.2.340 · 25.12.2026
 » Ukratko, što donosi ova verzija:
-»@city Popisi mjesta|Ispravci: države imaju vlastite nazive, ne nazive glavnih gradova; Rumunjska samo jednom; prozor nakon rotacije prati širinu zaslona; gumb „Odaberi države“ odgovara širini teksta; kompas više ne pokazuje udaljenost za mjesto u kojem jesi.
-=- Dizajn|manja poboljšanja.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.333
-»» Ukratko, što donose verzije 2.280 – 2.333:
+»@map Navigacija|Nema više traženja ulica: dok radi navigacija u nuždi, aplikacija sprema točku svakih 10 minuta ako si se pomaknuo više od 100 m. „Moj trag“ ih prikazuje i vodi te natrag do točke koju dodirneš, uz upozorenje ako ideš u krivom smjeru. Izlazak iz aplikacije ne mijenja zaslon i ne gubi podatke. Spremi zonu (25 km, 40 km u planinama) i karta prikazuje reljef, i bez interneta.
+=- Dizajn|Pravo pretapanje na rubovima kutija koje se pomiču, prozor Popisi mjesta je neproziran, kompas uvijek otvara tvoj stvarni položaj.
+»? Prikaži sve pojedinosti|Pojedinosti · v.2.334
+»» Ukratko, što donose verzije 2.280 – 2.334:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
 »»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge. Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama. Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu. Preuzimanje pokazuje postotak, nastavlja se izvan aplikacije uz obavijest i samo se pokreće kad se internet vrati.
@@ -18,6 +18,7 @@ Trenutačna verzija: v.2.334 · 25.12.2026
 »»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
 »»@info Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
 @map NAVIGACIJA
+- Nema više traženja ulica: dok radi navigacija u nuždi, aplikacija sprema točku svakih 10 minuta ako si se pomaknuo više od 100 m. „Moj trag“ ih prikazuje i vodi te natrag do točke koju dodirneš, uz upozorenje ako ideš u krivom smjeru. Izlazak iz aplikacije ne mijenja zaslon i ne gubi podatke. Spremi zonu (25 km, 40 km u planinama) i karta prikazuje reljef, i bez interneta.
 - Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
 - Zvukovi i vibracije kažu ti kada skrenuti i kada si s puta; dopusti lokaciju stalno.
 - Nazovi broj za hitne slučajeve države u kojoj si ili pošalji položaj.

@@ -1,9 +1,9 @@
-Pašreizējā versija: v.2.334 · 25.12.2026
+Pašreizējā versija: v.2.340 · 25.12.2026
 » Īsumā, ko sniedz šī versija:
-»@city Vietu saraksti|Labojumi: valstis rāda ar savu, nevis galvaspilsētas nosaukumu; Rumāniju tikai vienu reizi; logs pēc pagriešanas seko ekrāna platumam; poga „Izvēlēties valstis“ ir tikpat plata kā teksts; kompass vairs nerāda attālumu līdz vietai, kurā esi.
-=- Dizains|nelieli uzlabojumi.
-»? Skatīt visas detaļas|Detaļas · v.2.333
-»» Īsumā, ko sniedz versijas 2.280 – 2.333:
+»@map Navigācija|Ielu meklēšanas vairs nav: kamēr darbojas ārkārtas navigācija, lietotne ik pēc 10 minūtēm saglabā punktu, ja esi pārvietojies vairāk nekā 100 m. „Mana pēda“ tos parāda un ved atpakaļ uz punktu, kuram pieskaries, brīdinot, ja ej nepareizā virzienā. Izejot no lietotnes, ekrāns nemainās un dati netiek zaudēti. Saglabā zonu (25 km, kalnos 40 km) un karte rādīs reljefu arī bez interneta.
+=- Dizains|Īsta izbalēšana ritināmo lodziņu malās, logs Apdzīvoto vietu saraksti ir necaurspīdīgs, kompass vienmēr atver tavu īsto atrašanās vietu.
+»? Skatīt visas detaļas|Detaļas · v.2.334
+»» Īsumā, ko sniedz versijas 2.280 – 2.334:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
 »»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus. Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu. Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
@@ -18,6 +18,7 @@ Pašreizējā versija: v.2.334 · 25.12.2026
 »»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
 »»@info Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
 @map NAVIGĀCIJA
+- Ielu meklēšanas vairs nav: kamēr darbojas ārkārtas navigācija, lietotne ik pēc 10 minūtēm saglabā punktu, ja esi pārvietojies vairāk nekā 100 m. „Mana pēda“ tos parāda un ved atpakaļ uz punktu, kuram pieskaries, brīdinot, ja ej nepareizā virzienā. Izejot no lietotnes, ekrāns nemainās un dati netiek zaudēti. Saglabā zonu (25 km, kalnos 40 km) un karte rādīs reljefu arī bez interneta.
 - Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
 - Skaņas un vibrācija pasaka, kad pagriezties un kad esi nogriezies no ceļa; vienmēr atļauj atrašanās vietu.
 - Zvani valsts, kurā esi, ārkārtas numuram vai sūti savu atrašanās vietu.

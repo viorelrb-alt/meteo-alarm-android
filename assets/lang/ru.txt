@@ -2409,3 +2409,66 @@ United States	Соединённые Штаты
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Списки населённых пунктов: Overture Maps Foundation, участники OpenStreetMap (ODbL); положения проверены с помощью GeoNames (CC BY 4.0) и Wikidata (CC0).
 In the app	В приложении
 On arrival	По прибытии
+%s h ago	%s ч назад
+%s min ago	%s мин назад
+%s points · %s	%s точек · %s
+Added	Добавлено
+All the points saved on this trail are lost.	Все точки, сохранённые в этом следе, будут потеряны.
+Back to 	Назад к 
+Back to the navigation	Назад к навигации
+Delete the trail	Удалить след
+Delete the trail?	Удалить след?
+For addresses and streets use Google Maps. This is only an emergency help.	Для адресов и улиц используй Google Maps. Здесь только помощь в аварийной ситуации.
+It seems you left the trail · reading the GPS again (%s of %s)	Похоже, ты сошёл со следа · снова считываю GPS (%s из %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Последняя точка %s. Пока навигация была остановлена, точки не сохранялись (пунктирная линия).
+My trail	Мой след
+My trail · %s points	Мой след · %s точек
+My trail · none yet	Мой след · пока нет
+Navigation to the nearest town	Навигация до ближайшего населённого пункта
+New point every 10 min if you moved over 100 m	Новая точка каждые 10 мин, если ты прошёл более 100 м
+No point saved.	Нет сохранённых точек.
+No trail yet: it starts when you press the navigation.	Следа пока нет: он начинается, когда включишь навигацию.
+On the right way	На верном пути
+On the way:	По пути:
+Position checked (%s readings) · you are %s from %s. Turn around.	Положение проверено (%s замера) · ты в %s от %s. Развернись.
+Start a new one	Начать новый
+Start the navigation	Запустить навигацию
+Stop going back	Закончить возвращение
+Touch a point to go back to it	Коснись точки, чтобы вернуться к ней
+Trail: %s points	След: %s точек
+Trail: %s points · last %s	След: %s точек · последняя %s
+Trail: the first point is being saved	След: сохраняется первая точка
+You are back at 	Ты вернулся к 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Можно выключить экран: навигация продолжится, а GPS будет спать между проверками.
+You reached %s · %s to %s	Ты дошёл до %s · %s до %s
+You went off the trail: turn around	Ты сошёл со следа: развернись
+"Start a new one" keeps the old trail. Only you can delete it.	«Начать новый» сохраняет старый след. Удалить его можешь только ты.
+altitude 	высота 
+from %s · last point %s	с %s · последняя точка %s
+gap (navigation off)	пропуск (навигация выключена)
+just now	только что
+on roads	по дорогам
+point 	точка 
+saved point	сохранённая точка
+straight line	прямая линия
+The trail is kept on the phone	След остаётся в телефоне
+The trail is kept on the phone.	След остаётся в телефоне.
+Checking your position…	Проверяю твоё положение…
+BACK TO 	НАЗАД К 
+CHECKING YOUR POSITION	ПРОВЕРЯЮ ТВОЁ ПОЛОЖЕНИЕ
+MY TRAIL	МОЙ СЛЕД
+NAVIGATION STOPPED	НАВИГАЦИЯ ОСТАНОВЛЕНА
+TARGET · YOUR TRAIL	ЦЕЛЬ · ТВОЙ СЛЕД
+YOU ARE BACK AT 	ТЫ ВЕРНУЛСЯ К 
+YOU ARE ON THE RIGHT WAY	ТЫ НА ВЕРНОМ ПУТИ
+YOU WENT OFF THE TRAIL	ТЫ СОШЁЛ СО СЛЕДА
+YOUR TRAIL	ТВОЙ СЛЕД
+YOUR TRAIL · SAVED ON THE PHONE	ТВОЙ СЛЕД · СОХРАНЁН В ТЕЛЕФОНЕ
+Emergency navigation and the trail	Аварийная навигация и след
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Круглая кнопка с компасом рядом с «Населёнными пунктами» открывает карту в твоём реальном положении, с SOS. «Навигация до ближайшего населённого пункта» запускает аварийную навигацию: координаты, 3 ближайших пункта и звонок на номер экстренной помощи. Пока она работает, приложение сохраняет точку каждые 10 минут, если ты прошёл более 100 м (след). «Мой след» показывает точки; коснись одной, чтобы тебя вели обратно к ней, с предупреждением при неверном направлении. След остаётся в телефоне, пока ты его не удалишь. Для адресов и улиц используй Google Maps.
+No internet now: the zone is saved when there is internet.	Сейчас нет интернета: зона сохранится, когда он появится.
+Save the zone (offline)	Сохранить зону (без интернета)
+Save the zone · about %s	Сохранить зону · около %s
+Saving the zone… %s of %s · %s	Сохраняю зону… %s из %s · %s
+The zone could not be saved · try again	Не удалось сохранить зону · попробуй ещё раз
+Zone saved · %s km · %s	Зона сохранена · %s км · %s

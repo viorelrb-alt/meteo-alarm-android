@@ -2409,3 +2409,66 @@ United States	Amerika Birleşik Devletleri
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Yer listeleri: Overture Maps Foundation, OpenStreetMap katkıda bulunanlar (ODbL); konumlar GeoNames (CC BY 4.0) ve Wikidata (CC0) ile kontrol edildi.
 In the app	Uygulamada
 On arrival	Varışta
+%s h ago	%s sa. önce
+%s min ago	%s dk. önce
+%s points · %s	%s nokta · %s
+Added	Eklendi
+All the points saved on this trail are lost.	Bu izde kayıtlı tüm noktalar kaybolacak.
+Back to 	Geri dön: 
+Back to the navigation	Navigasyona dön
+Delete the trail	İzi sil
+Delete the trail?	İz silinsin mi?
+For addresses and streets use Google Maps. This is only an emergency help.	Adresler ve sokaklar için Google Haritalar'ı kullan. Burada yalnızca acil durum yardımı var.
+It seems you left the trail · reading the GPS again (%s of %s)	İzden çıkmış görünüyorsun · GPS yeniden okunuyor (%s / %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Son nokta %s. Navigasyon durdurulmuşken nokta kaydedilmedi (kesikli çizgi).
+My trail	İzim
+My trail · %s points	İzim · %s nokta
+My trail · none yet	İzim · henüz yok
+Navigation to the nearest town	En yakın yerleşime navigasyon
+New point every 10 min if you moved over 100 m	100 m'den fazla hareket ettiysen her 10 dakikada yeni nokta
+No point saved.	Kaydedilmiş nokta yok.
+No trail yet: it starts when you press the navigation.	Henüz iz yok: navigasyonu başlattığında başlar.
+On the right way	Doğru yolda
+On the way:	Yolda:
+Position checked (%s readings) · you are %s from %s. Turn around.	Konum doğrulandı (%s okuma) · %s uzaklıktasın: %s. Geri dön.
+Start a new one	Yeni başlat
+Start the navigation	Navigasyonu başlat
+Stop going back	Dönüşü bitir
+Touch a point to go back to it	Geri dönmek için bir noktaya dokun
+Trail: %s points	İz: %s nokta
+Trail: %s points · last %s	İz: %s nokta · son %s
+Trail: the first point is being saved	İz: ilk nokta kaydediliyor
+You are back at 	Geri döndün: 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Ekranı kapatabilirsin: navigasyon sürer, GPS kontroller arasında uyur.
+You reached %s · %s to %s	%s noktasına ulaştın · %s kaldı: %s
+You went off the trail: turn around	İzden çıktın: geri dön
+"Start a new one" keeps the old trail. Only you can delete it.	„Yeni başlat” eski izi saklar. Onu yalnızca sen silebilirsin.
+altitude 	yükseklik 
+from %s · last point %s	%s tarihinden beri · son nokta %s
+gap (navigation off)	boşluk (navigasyon kapalı)
+just now	az önce
+on roads	yollarda
+point 	nokta 
+saved point	kaydedilmiş nokta
+straight line	düz çizgi
+The trail is kept on the phone	İz telefonda kalır
+The trail is kept on the phone.	İz telefonda kalır.
+Checking your position…	Konumun kontrol ediliyor…
+BACK TO 	GERİ DÖN: 
+CHECKING YOUR POSITION	KONUMUN KONTROL EDİLİYOR
+MY TRAIL	İZİM
+NAVIGATION STOPPED	NAVİGASYON DURDURULDU
+TARGET · YOUR TRAIL	HEDEF · İZİN
+YOU ARE BACK AT 	GERİ DÖNDÜN: 
+YOU ARE ON THE RIGHT WAY	DOĞRU YOLDASIN
+YOU WENT OFF THE TRAIL	İZDEN ÇIKTIN
+YOUR TRAIL	İZİN
+YOUR TRAIL · SAVED ON THE PHONE	İZİN · TELEFONA KAYDEDİLDİ
+Emergency navigation and the trail	Acil durum navigasyonu ve iz
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Yerleşimler'in yanındaki yuvarlak pusula düğmesi haritayı gerçek konumunda, SOS ile açar. „En yakın yerleşime navigasyon“ acil durum navigasyonunu başlatır: koordinatlar, en yakın 3 yerleşim ve acil durum numarasını arama. Çalışırken uygulama, 100 m'den fazla hareket ettiysen her 10 dakikada bir nokta kaydeder (iz). „İzim“ noktaları gösterir; birine dokun, oraya geri yönlendirilirsin, yanlış yöne gidersen uyarılırsın. İz sen silene kadar telefonda kalır. Adresler ve sokaklar için Google Haritalar'ı kullan.
+No internet now: the zone is saved when there is internet.	Şu an internet yok: bölge, internet olunca kaydedilir.
+Save the zone (offline)	Bölgeyi kaydet (çevrimdışı)
+Save the zone · about %s	Bölgeyi kaydet · yaklaşık %s
+Saving the zone… %s of %s · %s	Bölge kaydediliyor… %s / %s · %s
+The zone could not be saved · try again	Bölge kaydedilemedi · tekrar dene
+Zone saved · %s km · %s	Bölge kaydedildi · %s km · %s

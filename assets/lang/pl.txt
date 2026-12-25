@@ -2475,3 +2475,66 @@ United States	Stany Zjednoczone
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Listy miejscowości: Overture Maps Foundation, współtwórcy OpenStreetMap (ODbL); pozycje sprawdzone w GeoNames (CC BY 4.0) i Wikidata (CC0).
 In the app	W aplikacji
 On arrival	Po przybyciu
+%s h ago	%s godz. temu
+%s min ago	%s min temu
+%s points · %s	%s punktów · %s
+Added	Dodana
+All the points saved on this trail are lost.	Wszystkie punkty zapisane na tym śladzie zostaną utracone.
+Back to 	Powrót do 
+Back to the navigation	Powrót do nawigacji
+Delete the trail	Usuń ślad
+Delete the trail?	Usunąć ślad?
+For addresses and streets use Google Maps. This is only an emergency help.	Adresów i ulic szukaj w Google Maps. Tu jest tylko pomoc awaryjna.
+It seems you left the trail · reading the GPS again (%s of %s)	Wygląda na to, że zszedłeś ze śladu · ponownie odczytuję GPS (%s z %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Ostatni punkt %s. Gdy nawigacja była zatrzymana, punkty nie były zapisywane (linia przerywana).
+My trail	Mój ślad
+My trail · %s points	Mój ślad · %s punktów
+My trail · none yet	Mój ślad · jeszcze brak
+Navigation to the nearest town	Nawigacja do najbliższej miejscowości
+New point every 10 min if you moved over 100 m	Nowy punkt co 10 min, jeśli przemieściłeś się o ponad 100 m
+No point saved.	Brak zapisanego punktu.
+No trail yet: it starts when you press the navigation.	Jeszcze nie ma śladu: zaczyna się po włączeniu nawigacji.
+On the right way	Dobrą drogą
+On the way:	W drodze:
+Position checked (%s readings) · you are %s from %s. Turn around.	Pozycja sprawdzona (%s odczyty) · jesteś %s od %s. Zawróć.
+Start a new one	Zacznij nowy
+Start the navigation	Włącz nawigację
+Stop going back	Zakończ powrót
+Touch a point to go back to it	Dotknij punktu, aby do niego wrócić
+Trail: %s points	Ślad: %s punktów
+Trail: %s points · last %s	Ślad: %s punktów · ostatni %s
+Trail: the first point is being saved	Ślad: zapisuję pierwszy punkt
+You are back at 	Wróciłeś do 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Możesz wyłączyć ekran: nawigacja działa dalej, a GPS śpi między sprawdzeniami.
+You reached %s · %s to %s	Dotarłeś do %s · %s do %s
+You went off the trail: turn around	Zszedłeś ze śladu: zawróć
+"Start a new one" keeps the old trail. Only you can delete it.	„Zacznij nowy” zachowuje stary ślad. Tylko ty możesz go usunąć.
+altitude 	wysokość 
+from %s · last point %s	od %s · ostatni punkt %s
+gap (navigation off)	przerwa (nawigacja wyłączona)
+just now	przed chwilą
+on roads	po drogach
+point 	punkt 
+saved point	zapisany punkt
+straight line	linia prosta
+The trail is kept on the phone	Ślad zostaje w telefonie
+The trail is kept on the phone.	Ślad zostaje w telefonie.
+Checking your position…	Sprawdzam twoją pozycję…
+BACK TO 	POWRÓT DO 
+CHECKING YOUR POSITION	SPRAWDZAM TWOJĄ POZYCJĘ
+MY TRAIL	MÓJ ŚLAD
+NAVIGATION STOPPED	NAWIGACJA ZATRZYMANA
+TARGET · YOUR TRAIL	CEL · TWÓJ ŚLAD
+YOU ARE BACK AT 	WRÓCIŁEŚ DO 
+YOU ARE ON THE RIGHT WAY	JESTEŚ NA DOBREJ DRODZE
+YOU WENT OFF THE TRAIL	ZSZEDŁEŚ ZE ŚLADU
+YOUR TRAIL	TWÓJ ŚLAD
+YOUR TRAIL · SAVED ON THE PHONE	TWÓJ ŚLAD · ZAPISANY W TELEFONIE
+Emergency navigation and the trail	Nawigacja awaryjna i ślad
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	Okrągły przycisk z kompasem obok Miejscowości otwiera mapę w twojej rzeczywistej pozycji, z SOS. „Nawigacja do najbliższej miejscowości” uruchamia nawigację awaryjną: współrzędne, 3 najbliższe miejscowości i połączenie z numerem alarmowym. Gdy działa, aplikacja zapisuje punkt co 10 minut, jeśli przemieściłeś się o ponad 100 m (ślad). „Mój ślad” pokazuje punkty; dotknij jednego, aby być prowadzonym z powrotem, z ostrzeżeniem przy złym kierunku. Ślad zostaje w telefonie, dopóki go nie usuniesz. Adresów i ulic szukaj w Google Maps.
+No internet now: the zone is saved when there is internet.	Teraz nie ma internetu: strefa zapisze się, gdy będzie internet.
+Save the zone (offline)	Zapisz strefę (offline)
+Save the zone · about %s	Zapisz strefę · około %s
+Saving the zone… %s of %s · %s	Zapisuję strefę… %s z %s · %s
+The zone could not be saved · try again	Nie udało się zapisać strefy · spróbuj ponownie
+Zone saved · %s km · %s	Strefa zapisana · %s km · %s

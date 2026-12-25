@@ -1,9 +1,9 @@
-Jelenlegi verzió: v.2.334 · 25.12.2026
+Jelenlegi verzió: v.2.340 · 25.12.2026
 » Röviden, mit hoz ez a verzió:
-»@city Helységlisták|Javítások: az országok a saját nevükön szerepelnek, nem a fővároséén; Románia csak egyszer; az ablak forgatás után követi a képernyő szélességét; az „Országok kiválasztása” gomb a szövegéhez igazodik; az iránytű már nem mutat távolságot arra a helyre, ahol vagy.
-=- Dizájn|kisebb fejlesztések.
-»? Az összes részlet megtekintése|Részletek · v.2.333
-»» Röviden, mit hoznak a 2.280 – 2.333 verziók:
+»@map Navigáció|Nincs több utcakeresés: amíg a vészhelyzeti navigáció fut, az alkalmazás 10 percenként elment egy pontot, ha 100 m-nél többet mozogtál. Az „Az én nyomvonalam” megmutatja őket, és visszavezet az érintett ponthoz, figyelmeztetéssel, ha rossz irányba mész. Az alkalmazásból kilépve a képernyő nem változik, és nem vész el adat. Mentsd a zónát (25 km, hegyekben 40 km), és a térkép a domborzatot is mutatja, internet nélkül is.
+=- Dizájn|Valódi elhalványulás a görgetett dobozok szélén, a Településlisták ablak átlátszatlan, az iránytű mindig a valódi helyzeted nyitja meg.
+»? Az összes részlet megtekintése|Részletek · v.2.334
+»» Röviden, mit hoznak a 2.280 – 2.334 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
 »»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz. Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy. Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez. A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.
@@ -18,6 +18,7 @@ Jelenlegi verzió: v.2.334 · 25.12.2026
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
 »»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
 @map NAVIGÁCIÓ
+- Nincs több utcakeresés: amíg a vészhelyzeti navigáció fut, az alkalmazás 10 percenként elment egy pontot, ha 100 m-nél többet mozogtál. Az „Az én nyomvonalam” megmutatja őket, és visszavezet az érintett ponthoz, figyelmeztetéssel, ha rossz irányba mész. Az alkalmazásból kilépve a képernyő nem változik, és nem vész el adat. Mentsd a zónát (25 km, hegyekben 40 km), és a térkép a domborzatot is mutatja, internet nélkül is.
 - Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
 - Hangok és rezgés jelzik, mikor kanyarodj és mikor tértél le az útról; engedélyezd a helyet mindig.
 - Hívd az ország segélyhívó számát, ahol vagy, vagy küldd el a pozíciód.

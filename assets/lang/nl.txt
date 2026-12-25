@@ -2475,3 +2475,66 @@ United States	Verenigde Staten
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Plaatslijsten: Overture Maps Foundation, OpenStreetMap-bijdragers (ODbL); posities gecontroleerd met GeoNames (CC BY 4.0) en Wikidata (CC0).
 In the app	In de app
 On arrival	Bij aankomst
+%s h ago	%s uur geleden
+%s min ago	%s min geleden
+%s points · %s	%s punten · %s
+Added	Toegevoegd
+All the points saved on this trail are lost.	Alle punten die op dit spoor zijn opgeslagen gaan verloren.
+Back to 	Terug naar 
+Back to the navigation	Terug naar de navigatie
+Delete the trail	Spoor verwijderen
+Delete the trail?	Spoor verwijderen?
+For addresses and streets use Google Maps. This is only an emergency help.	Gebruik Google Maps voor adressen en straten. Hier is alleen noodhulp.
+It seems you left the trail · reading the GPS again (%s of %s)	Het lijkt erop dat je het spoor hebt verlaten · GPS wordt opnieuw gelezen (%s van %s)
+Last point %s. No points were saved while the navigation was off (dotted line).	Laatste punt %s. Terwijl de navigatie gestopt was, zijn er geen punten opgeslagen (stippellijn).
+My trail	Mijn spoor
+My trail · %s points	Mijn spoor · %s punten
+My trail · none yet	Mijn spoor · nog geen
+Navigation to the nearest town	Navigatie naar de dichtstbijzijnde plaats
+New point every 10 min if you moved over 100 m	Elke 10 min een nieuw punt als je meer dan 100 m bent verplaatst
+No point saved.	Geen punt opgeslagen.
+No trail yet: it starts when you press the navigation.	Nog geen spoor: het begint als je de navigatie start.
+On the right way	Op de goede weg
+On the way:	Onderweg:
+Position checked (%s readings) · you are %s from %s. Turn around.	Positie gecontroleerd (%s metingen) · je bent %s van %s. Keer om.
+Start a new one	Een nieuw beginnen
+Start the navigation	Navigatie starten
+Stop going back	Terugweg stoppen
+Touch a point to go back to it	Tik op een punt om ernaar terug te gaan
+Trail: %s points	Spoor: %s punten
+Trail: %s points · last %s	Spoor: %s punten · laatste %s
+Trail: the first point is being saved	Spoor: het eerste punt wordt opgeslagen
+You are back at 	Je bent terug bij 
+You can switch the screen off: the navigation goes on and the GPS sleeps between checks.	Je kunt het scherm uitzetten: de navigatie gaat door en de GPS slaapt tussen de controles.
+You reached %s · %s to %s	Je hebt %s bereikt · %s tot %s
+You went off the trail: turn around	Je hebt het spoor verlaten: keer om
+"Start a new one" keeps the old trail. Only you can delete it.	„Een nieuw beginnen” bewaart het oude spoor. Alleen jij kunt het verwijderen.
+altitude 	hoogte 
+from %s · last point %s	vanaf %s · laatste punt %s
+gap (navigation off)	gat (navigatie uit)
+just now	zojuist
+on roads	over wegen
+point 	punt 
+saved point	opgeslagen punt
+straight line	rechte lijn
+The trail is kept on the phone	Het spoor blijft op de telefoon
+The trail is kept on the phone.	Het spoor blijft op de telefoon.
+Checking your position…	Je positie wordt gecontroleerd…
+BACK TO 	TERUG NAAR 
+CHECKING YOUR POSITION	JE POSITIE WORDT GECONTROLEERD
+MY TRAIL	MIJN SPOOR
+NAVIGATION STOPPED	NAVIGATIE GESTOPT
+TARGET · YOUR TRAIL	DOEL · JOUW SPOOR
+YOU ARE BACK AT 	JE BENT TERUG BIJ 
+YOU ARE ON THE RIGHT WAY	JE BENT OP DE GOEDE WEG
+YOU WENT OFF THE TRAIL	JE HEBT HET SPOOR VERLATEN
+YOUR TRAIL	JOUW SPOOR
+YOUR TRAIL · SAVED ON THE PHONE	JOUW SPOOR · OPGESLAGEN OP DE TELEFOON
+Emergency navigation and the trail	Noodnavigatie en het spoor
+The round compass button next to Towns opens the map at your real position, with SOS. “Navigation to the nearest town” starts the emergency navigation: coordinates, the 3 nearest towns and the call to the emergency number. While it runs, the app saves a point every 10 minutes if you moved over 100 m (the trail). “My trail” shows the points; touch one to be guided back to it, with a warning if you go the wrong way. The trail stays on the phone until you delete it. For addresses and streets use Google Maps.	De ronde kompasknop naast Plaatsen opent de kaart op je echte positie, met SOS. „Navigatie naar de dichtstbijzijnde plaats” start de noodnavigatie: coördinaten, de 3 dichtstbijzijnde plaatsen en het bellen van het alarmnummer. Zolang die loopt, bewaart de app elke 10 minuten een punt als je meer dan 100 m bent verplaatst (het spoor). „Mijn spoor” toont de punten; tik op een punt om ernaartoe terug geleid te worden, met een waarschuwing bij de verkeerde richting. Het spoor blijft op de telefoon tot je het verwijdert. Gebruik Google Maps voor adressen en straten.
+No internet now: the zone is saved when there is internet.	Nu geen internet: de zone wordt opgeslagen zodra er internet is.
+Save the zone (offline)	Zone opslaan (offline)
+Save the zone · about %s	Zone opslaan · ongeveer %s
+Saving the zone… %s of %s · %s	Zone wordt opgeslagen… %s van %s · %s
+The zone could not be saved · try again	De zone kon niet worden opgeslagen · probeer opnieuw
+Zone saved · %s km · %s	Zone opgeslagen · %s km · %s

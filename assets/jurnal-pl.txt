@@ -1,9 +1,9 @@
-Obecna wersja: v.2.334 · 25.12.2026
+Obecna wersja: v.2.340 · 25.12.2026
 » W skrócie, co przynosi ta wersja:
-»@city Listy miejscowości|Poprawki: kraje mają własne nazwy, a nie nazwy stolic; Rumunia tylko raz; okno dopasowuje się do szerokości ekranu po obróceniu; przycisk „Wybierz kraje” ma rozmiar tekstu; kompas nie pokazuje już odległości dla miejsca, w którym jesteś.
-=- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.333
-»» W skrócie, co przynoszą wersje 2.280 – 2.333:
+»@map Nawigacja|Koniec z wyszukiwaniem ulic: gdy działa nawigacja awaryjna, aplikacja zapisuje punkt co 10 minut, jeśli przemieściłeś się o ponad 100 m. „Mój ślad” je pokazuje i prowadzi z powrotem do dotkniętego punktu, ostrzegając, gdy idziesz w złą stronę. Wyjście z aplikacji nie zmienia ekranu i nie gubi danych. Zapisz strefę (25 km, w górach 40 km), a mapa pokaże rzeźbę terenu, także bez internetu.
+=- Wygląd|Prawdziwe zanikanie na brzegach przewijanych pól, okno Listy miejscowości jest nieprzezroczyste, kompas zawsze otwiera twoją rzeczywistą pozycję.
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.334
+»» W skrócie, co przynoszą wersje 2.280 – 2.334:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości. Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
@@ -18,6 +18,7 @@ Obecna wersja: v.2.334 · 25.12.2026
 »»@quake Trzęsienia ziemi|Zapisana lista pokazuje się od razu; przy błędzie serwera zostaje ostatnia dobra lista.
 »»@info Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
 @map NAWIGACJA
+- Koniec z wyszukiwaniem ulic: gdy działa nawigacja awaryjna, aplikacja zapisuje punkt co 10 minut, jeśli przemieściłeś się o ponad 100 m. „Mój ślad” je pokazuje i prowadzi z powrotem do dotkniętego punktu, ostrzegając, gdy idziesz w złą stronę. Wyjście z aplikacji nie zmienia ekranu i nie gubi danych. Zapisz strefę (25 km, w górach 40 km), a mapa pokaże rzeźbę terenu, także bez internetu.
 - Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
 - Dźwięki i wibracje mówią, kiedy skręcić i kiedy zboczysz z drogi; zezwól na lokalizację zawsze.
 - Zadzwoń pod numer alarmowy kraju, w którym jesteś, lub wyślij swoją pozycję.

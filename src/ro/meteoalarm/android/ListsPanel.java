@@ -117,7 +117,7 @@ final class ListsPanel {
 		col.setOrientation(LinearLayout.VERTICAL);
 		col.setPadding(px(18), px(12), px(18), px(14));
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 26 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), opaque ? 1f : dark ? 0.9f : 0.94f)); // the sheet over the main window hides it
+		pb.setColor(Theme.page(dark)); // v2.340: always opaque, the main screen no longer shows through
 		col.setBackground(pb);
 		final android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
 		final View shade = new View(ctx);
@@ -397,6 +397,10 @@ final class ListsPanel {
 			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
 			rl.leftMargin = gap;
 			row.addView(rs, rl);
+			// v2.340 (Viorel 25.12): the title "On the phone" goes up over both columns, so the box of the countries starts at the top, level with the grey box
+			View hd0 = list.getChildAt(0);
+			list.removeViewAt(0);
+			body.addView(hd0, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			body.addView(row, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		} else {
 			LinearLayout all = new LinearLayout(ctx);
@@ -599,7 +603,7 @@ final class ListsPanel {
 		s.setText(num(e.count) + " " + Tr.t("places", "localități") + (e.date.length() > 0 ? " · " + Tr.t("list from ", "lista din ") + e.date : ""));
 		s.setPadding(0, px(2), 0, 0);
 		tx.addView(s);
-		String why = e.kind == 0 ? Tr.t("In the app", "În aplicație") : e.kind == 1 ? Tr.t("Added by you", "Adăugată de tine")
+		String why = e.kind == 0 ? Tr.t("In the app", "În aplicație") : e.kind == 1 ? Tr.t("Added", "Adăugată")
 				: Tr.t("On arrival", "La sosire");
 		TextView tg = tag(why);
 		tx.addView(tg, wrap(5));

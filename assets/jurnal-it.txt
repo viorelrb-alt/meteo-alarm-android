@@ -1,9 +1,9 @@
-Versione attuale: v.2.334 · 25.12.2026
+Versione attuale: v.2.340 · 25.12.2026
 » In breve, cosa porta questa versione:
-»@city Elenchi di località|Correzioni: i paesi mostrano il proprio nome, non quello della capitale; la Romania una sola volta; la finestra segue la larghezza dello schermo dopo la rotazione; il pulsante «Scegli i paesi» è largo quanto il testo; la bussola non mostra più la distanza dal luogo in cui sei.
-=- Design|piccoli miglioramenti.
-»? Vedi tutti i dettagli|Dettagli · v.2.333
-»» In breve, cosa portano le versioni 2.280 – 2.333:
+»@map Navigazione|Niente più ricerca di strade: mentre la navigazione di emergenza è attiva, l'app salva un punto ogni 10 minuti se ti sei mosso di oltre 100 m. «La mia traccia» li mostra e ti guida indietro fino a quello che tocchi, con un avviso se vai nel verso sbagliato. Uscendo dall'app lo schermo non cambia e i dati non si perdono. Salvi la zona (25 km, 40 km in montagna) e la mappa mostra il rilievo, anche senza internet.
+=- Design|Vera dissolvenza ai bordi delle caselle che scorrono, la finestra Liste di località è opaca, la bussola apre sempre la tua posizione reale.
+»? Vedi tutti i dettagli|Dettagli · v.2.334
+»» In breve, cosa portano le versioni 2.280 – 2.334:
 »»@parcel Appezzamenti|Colture per sotto-appezzamento, registrazioni e raccolto. In orizzontale le parcelle sono su due colonne.
 »»@city Località|Ricerca in tutta Europa e negli Stati Uniti: il cerchio EU / US, poi il paese o lo stato. Scrivi il nome nella tua lingua o in quella locale. La prima località è sempre quella in cui sei; quelle aggiunte restano finché non le elimini. Città e paesi d'Europa e degli Stati Uniti sono nell'app (Overture Maps, OpenStreetMap); quando scegli un paese, si scaricano solo le sue località più piccole. Per un nome errato ricevi suggerimenti. Se scrivi una località di un altro paese, l'app cambia paese da sola; il pulsante del paese mostra un suggerimento; la casella di download dice cosa si scarica e ha Riprova.
 »»@map Mappe|Livelli, legenda e ▶ uguali su tutte le mappe. Aggiungi una località all'estero e l'app scarica le sue strade, la regione e le località del paese. Senza internet vedi dove sei e la direzione verso la località più vicina. Un download mostra la percentuale, continua fuori dall'app con una notifica e riparte da solo quando torna internet.
@@ -18,6 +18,7 @@ Versione attuale: v.2.334 · 25.12.2026
 »»@quake Terremoti|L’elenco salvato appare subito; se il server non risponde, resta l’ultimo elenco valido.
 »»@info Novità|Un breve riassunto della versione e, a richiesta, tutti i dettagli.
 @map NAVIGAZIONE
+- Niente più ricerca di strade: mentre la navigazione di emergenza è attiva, l'app salva un punto ogni 10 minuti se ti sei mosso di oltre 100 m. «La mia traccia» li mostra e ti guida indietro fino a quello che tocchi, con un avviso se vai nel verso sbagliato. Uscendo dall'app lo schermo non cambia e i dati non si perdono. Salvi la zona (25 km, 40 km in montagna) e la mappa mostra il rilievo, anche senza internet.
 - Percorsi su strada verso le 3 località più vicine, con freccia, distanza e coordinate, dal pulsante della bussola; guida a schermo spento; il numero di emergenza del tuo paese; le strade della zona si scaricano da sole quando c'è internet.
 - Suoni e vibrazioni ti dicono quando svoltare e quando sei fuori strada; consenti la posizione sempre.
 - Chiama il numero di emergenza del paese in cui sei o invia la tua posizione.

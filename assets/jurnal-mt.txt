@@ -1,9 +1,9 @@
-Verżjoni attwali: v.2.334 · 25.12.2026
+Verżjoni attwali: v.2.340 · 25.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@city Listi tal-postijiet|Korrezzjonijiet: il-pajjiżi juru isimhom, mhux dak tal-kapitali; ir-Rumanija darba biss; it-tieqa ssegwi l-wisa tal-iskrin wara t-tidwir; il-buttuna „Agħżel pajjiżi“ hija kemm it-test tagħha; il-boxxla m’għadhiex turi distanza għall-post fejn int.
-=- Disinn|titjib żgħir.
-»? Ara d-dettalji kollha|Dettalji · v.2.333
-»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.333:
+»@map Navigazzjoni|M'hemmx aktar tfittxija ta' toroq: sakemm tkun għaddejja n-navigazzjoni tal-emerġenza, l-app tisejvja punt kull 10 minuti jekk mxejt aktar minn 100 m. „It-traċċa tiegħi“ turihom u twasslek lura lejn dak li tmiss, b'twissija jekk tmur fid-direzzjoni ħażina. Meta toħroġ mill-app, l-iskrin ma jinbidilx u ma jintilfu l-ebda dejta. Issejvja ż-żona (25 km, 40 km fil-muntanji) u l-mappa turi r-relief, anke mingħajr internet.
+=- Disinn|Tisfumar vera fit-truf tal-kaxxi li jiskrollaw, it-tieqa Listi tal-bliet hija opaka, il-kumpass dejjem jiftaħ il-pożizzjoni vera tiegħek.
+»? Ara d-dettalji kollha|Dettalji · v.2.334
+»» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.334:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 »»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti. Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
 »»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha. Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità. Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
@@ -18,6 +18,7 @@ Verżjoni attwali: v.2.334 · 25.12.2026
 »»@quake Terremoti|Il-lista ssejvjata tidher mill-ewwel; jekk is-server jonqos, tibqa’ l-aħħar lista tajba.
 »»@info X'hemm ġdid|Sommarju qasir tal-verżjoni u, meta titlob, id-dettalji kollha.
 @map NAVIGAZZJONI
+- M'hemmx aktar tfittxija ta' toroq: sakemm tkun għaddejja n-navigazzjoni tal-emerġenza, l-app tisejvja punt kull 10 minuti jekk mxejt aktar minn 100 m. „It-traċċa tiegħi“ turihom u twasslek lura lejn dak li tmiss, b'twissija jekk tmur fid-direzzjoni ħażina. Meta toħroġ mill-app, l-iskrin ma jinbidilx u ma jintilfu l-ebda dejta. Issejvja ż-żona (25 km, 40 km fil-muntanji) u l-mappa turi r-relief, anke mingħajr internet.
 - Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
 - Ħsejjes u vibrazzjoni jgħidulek meta ddur u meta tkun barra mit-triq; ippermetti l-pożizzjoni dejjem.
 - Sejjaħ in-numru tal-emerġenza tal-pajjiż li fih int jew ibgħat il-pożizzjoni tiegħek.

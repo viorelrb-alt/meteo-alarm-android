@@ -192,4 +192,28 @@ final class AndroidGfx implements Gfx {
 	public void unclip() {
 		c.restore();
 	}
+
+
+	public void layerBegin(float x, float y, float w, float h) {
+		c.saveLayer(x, y, x + w, y + h, null);
+	}
+
+	public void layerFade(float x, float y, float w, float h, boolean horizontal, float len, boolean start, boolean end) {
+		Paint mask = new Paint();
+		mask.setXfermode(new android.graphics.PorterDuffXfermode(android.graphics.PorterDuff.Mode.DST_OUT));
+		float l = Math.max(1, len);
+		if (start) {
+			float x2 = horizontal ? x + l : x, y2 = horizontal ? y : y + l;
+			mask.setShader(new android.graphics.LinearGradient(x, y, x2, y2, 0xFF000000, 0x00000000, android.graphics.Shader.TileMode.CLAMP));
+			if (horizontal) c.drawRect(x - 2, y - 2, x + l, y + h + 2, mask);
+			else c.drawRect(x - 2, y - 2, x + w + 2, y + l, mask);
+		}
+		if (end) {
+			float x1 = horizontal ? x + w : x, y1 = horizontal ? y : y + h, x2 = horizontal ? x + w - l : x, y2 = horizontal ? y : y + h - l;
+			mask.setShader(new android.graphics.LinearGradient(x1, y1, x2, y2, 0xFF000000, 0x00000000, android.graphics.Shader.TileMode.CLAMP));
+			if (horizontal) c.drawRect(x + w - l, y - 2, x + w + 2, y + h + 2, mask);
+			else c.drawRect(x - 2, y + h - l, x + w + 2, y + h + 2, mask);
+		}
+		c.restore();
+	}
 }

@@ -23,6 +23,8 @@ import ro.meteoalarm.android.core.Emergency;
 import ro.meteoalarm.android.core.NavGuide;
 import ro.meteoalarm.android.core.NavRoute;
 import ro.meteoalarm.android.core.Theme;
+import ro.meteoalarm.android.core.Trail;
+import ro.meteoalarm.android.core.TrailReturn;
 import ro.meteoalarm.android.core.Warnings;
 import ro.meteoalarm.android.core.Tr;
 
@@ -90,6 +92,7 @@ final class NavPanel extends View {
 		public void run() {
 			if (!open) return;
 			if (!Double.isNaN(lat)) street = Nav.streetAt(lat, lon);
+			if (NavService.running() && Nav.ret == null && Nav.guide == null && pick < 3 && Nav.routes[pick] != null) Nav.follow(pick);
 			invalidate();
 		}
 	};
@@ -139,21 +142,22 @@ final class NavPanel extends View {
 		if (!open) return l;
 		named(l, bClose, ordinary ? (walk || !Double.isNaN(destLa) ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide")) : fromMap ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide"));
 		if (ordinary) {
-			named(l, bSearch, Tr.t("Search a street or a place", "Caută stradă sau localitate"));
 			named(l, bSos, Tr.t("Emergency navigation", "Navigare de urgență"));
-			named(l, bHotel, Tr.t("Hotel", "Hotel"));
-			named(l, bCar, Tr.t("Car", "Mașina"));
-			named(l, bSave, Tr.t("Save", "Salvează"));
-			named(l, bGo, Tr.t("Start the guidance", "Pornește ghidarea"));
-			named(l, bOff, Tr.t("Screen off", "Ecran stins"));
-			named(l, bStop, Tr.t("Stop the guidance", "Oprește ghidarea"));
-			named(l, bSend2, Tr.t("Send the position", "Trimite poziția"));
+			named(l, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"));
+			named(l, bTrailBtn, Tr.t("My trail", "Urma mea"));
+			named(l, bZone, Tr.t("Save the zone (offline)", "Salvează zona (fără internet)"));
+			named(l, bCont, Tr.t("Continue", "Continuă"));
+			named(l, bNew, Tr.t("Start a new one", "Începe una nouă"));
+			named(l, bTrailClose, Tr.t("Close", "Închide"));
+			named(l, bTrailDel, Tr.t("Delete the trail", "Șterge urma"));
+			named(l, bQuiet, Tr.t("Screen off", "Ecran stins"));
+			named(l, bStop, Tr.t("Stop going back", "Oprește întoarcerea"));
 		} else {
 			boolean several = !OffMaps.eu(country) && Emergency.list(country) != null;
 			named(l, bCall, several ? Tr.t("Emergency numbers", "Numere de urgență") : Tr.t("Call ", "Sună ") + Emergency.of(country)[0]);
 			named(l, bSend, Tr.t("Send the position", "Trimite poziția"));
 			for (int i = 0; i < 3 && i < near.towns.size(); i++) named(l, tab[i], near.towns.get(i).name);
-			named(l, bGuide, NavService.running() ? Tr.t("Screen off: on", "Ecran stins: pornit") : Tr.t("Screen off", "Ecran stins"));
+			named(l, bGuide, NavService.running() ? Tr.t("My trail", "Urma mea") : Tr.t("Start the navigation", "Pornește navigarea"));
 			named(l, bStopG, Tr.t("Stop the guidance", "Oprește ghidarea"));
 		}
 		named(l, bGet, Tr.t("Download the map of this area", "Descarcă harta zonei"));
@@ -323,6 +327,35 @@ final class NavPanel extends View {
 		}
 		setVisibility(GONE);
 		if (onClose != null) onClose.run();
+	}
+
+	/** v2.340: the app goes to the background by mistake: the window and its screen stay as they are, only the GPS of the window rests. */
+	void pause() {
+		if (!open) return;
+		try {
+			if (lm != null) lm.removeUpdates(fix);
+		} catch (RuntimeException e) {
+			// nothing to remove
+		}
+		removeCallbacks(again);
+	}
+
+	/** v2.340: back in the app: same screen, same data; the GPS of the window listens again. */
+	void resume() {
+		if (!open) return;
+		Context ctx = getContext();
+		try {
+			if (lm == null) lm = (LocationManager) ctx.getSystemService(Context.LOCATION_SERVICE);
+			if (Locator.allowed(ctx) && lm != null) {
+				lm.removeUpdates(fix);
+				if (lm.isProviderEnabled(LocationManager.GPS_PROVIDER)) lm.requestLocationUpdates(LocationManager.GPS_PROVIDER, 2000, 0, fix);
+				else if (lm.isProviderEnabled(LocationManager.NETWORK_PROVIDER)) lm.requestLocationUpdates(LocationManager.NETWORK_PROVIDER, 2000, 0, fix);
+			}
+		} catch (RuntimeException e) {
+			Log.w(ctx, "NAVIGARE", "GPS-ul ferestrei nu a repornit: " + e);
+		}
+		postDelayed(again, 300);
+		invalidate();
 	}
 
 	private void take(Location l) {
@@ -542,14 +575,17 @@ final class NavPanel extends View {
 		}
 		float gpsH = 112 * u, tabsH = 96 * u, insH = 0, statH = 50 * u, btnH = 98 * u, gap = 16 * u;
 		boolean routeOk = route != null && g != null;
-		boolean guideBtn = routeOk;
+		boolean navOn = NavService.running();
+		boolean guideBtn = routeOk || navOn;
+		Trail trl = Nav.trail;
+		float trH = navOn ? 78 * u : 0;
 		boolean getBtn = !routeOk && !NavFetch.busy() && NetJob.online(getContext());
-		float lowH = gpsH + gap + tabsH + gap + statH + (guideBtn || getBtn ? gap + btnH : 0);
+		float lowH = gpsH + gap + tabsH + gap + statH + (navOn ? gap + trH : 0) + (guideBtn || getBtn ? gap + btnH : 0);
 		float y = top;
 		if (land) {
 			float need = lowH + (banner ? bannerH + gap : 0);
 			f = Math.min(1, (bot - top) / need);
-			gpsH *= f; tabsH *= f; insH *= f; statH *= f; btnH *= f; gap *= f; bannerH *= f;
+			gpsH *= f; tabsH *= f; insH *= f; statH *= f; btnH *= f; gap *= f; bannerH *= f; trH *= f;
 		} else {
 			if (banner) {
 				drawBanner(c, colX, y, colW, bannerH, bl, fs, red, ink, dim, u);
@@ -558,8 +594,8 @@ final class NavPanel extends View {
 			float lowTop = bot - lowH;
 			if (lowTop < y + 360 * u) {
 				f = Math.max(0.6f, (bot - y - 360 * u) / lowH);
-				gpsH *= f; tabsH *= f; insH *= f; statH *= f; btnH *= f; gap *= f;
-				lowH = gpsH + gap + tabsH + gap + statH + (guideBtn || getBtn ? gap + btnH : 0);
+				gpsH *= f; tabsH *= f; insH *= f; statH *= f; btnH *= f; gap *= f; trH *= f;
+				lowH = gpsH + gap + tabsH + gap + statH + (navOn ? gap + trH : 0) + (guideBtn || getBtn ? gap + btnH : 0);
 				lowTop = bot - lowH;
 			}
 			map.set(m, y, W - m, lowTop - gap);
@@ -569,7 +605,7 @@ final class NavPanel extends View {
 		c.clipRect(map);
 		fill(dark ? 0xFF0A1020 : 0xFFEEF1F5);
 		c.drawRect(map, p);
-		if (has) drawMap(c, route, to, u, ink, dim, accent, red);
+		if (has || (!Double.isNaN(lat) && Relief.covers(getContext(), lat, lon))) drawMap(c, route, to, u, ink, dim, accent, red); // v2.340: the relief is a map too
 		else drawDial(c, map, u, ink, dim, accent, red);
 		c.restore();
 		stroke(Glass.edge(dark), 2 * u);
@@ -577,7 +613,7 @@ final class NavPanel extends View {
 		overlays(c, u, ink, dim, red, has);
 		// The column / the lower part.
 		float x = colX, w = colW;
-		float yy = land ? top : lowTopOf(bot, gpsH, tabsH, insH, statH, btnH, gap, guideBtn || getBtn);
+		float yy = land ? top : lowTopOf(bot, gpsH, tabsH, insH, statH + (navOn ? gap + trH : 0), btnH, gap, guideBtn || getBtn);
 		if (land && banner) {
 			drawBanner(c, x, yy, w, bannerH, wrapFor(warn, fs * f, w - 190 * u * f), fs * f, red, ink, dim, u * f);
 			yy += bannerH + gap;
@@ -591,7 +627,11 @@ final class NavPanel extends View {
 		float cs = fit(co, 48 * u * f, true, w - 56 * u);
 		text(c, co, x + 28 * u, yy + gpsH * 0.66f, cs, ink, true, Paint.Align.LEFT);
 		String pr = townOnly ? Tr.t("the town (no GPS yet)", "localitatea (fără GPS)") : Float.isNaN(acc) ? "" : Tr.t("accuracy ", "precizie ") + "±" + Math.round(imperial ? acc * 3.28084 : acc) + (imperial ? " ft" : " m");
-		text(c, pr, x + w - 28 * u, yy + gpsH * 0.27f, 26 * u * f, dim, false, Paint.Align.RIGHT);
+		String gl = Tr.t("GPS COORDINATES", "COORDONATE GPS");
+		float gls = 26 * u * f, free = w - 56 * u - width(gl, gls, true) - 20 * u;
+		if (free < 80 * u) { // big text: the second label would run into the first one
+			text(c, pr, x + 28 * u, yy + gpsH * 0.27f + 0f, 0.1f, dim, false, Paint.Align.LEFT);
+		} else text(c, pr, x + w - 28 * u, yy + gpsH * 0.27f, fit(pr, gls, false, free), dim, false, Paint.Align.RIGHT);
 		yy += gpsH + gap;
 		// The three towns
 		float tw = (w - 2 * 14 * u) / 3;
@@ -627,6 +667,22 @@ final class NavPanel extends View {
 		text(c, s2, x + w / 2, yy + statH / 2, sw, dim, false, Paint.Align.CENTER);
 		text(c, s3, x + w, yy + statH / 2, sw, dim, false, Paint.Align.RIGHT);
 		yy += statH + gap;
+		if (navOn) {
+			// v2.340: the trail line: how many points, when the last was saved, what the GPS does
+			RectF tb = new RectF(x, yy, x + w, yy + trH);
+			int tc = dark ? 0xFF4FD1C5 : 0xFF0E8C8C;
+			fill(alpha(tc, dark ? 0.14f : 0.08f));
+			c.drawRoundRect(tb, 22 * u, 22 * u, p);
+			stroke(tc, 2 * u);
+			c.drawRoundRect(tb, 22 * u, 22 * u, p);
+			int np = trl == null ? 0 : trl.size();
+			String l1 = np == 0 ? Tr.t("Trail: the first point is being saved", "Urma: se salvează primul punct")
+					: fmt("Trail: %s points · last %s", "Urma: %s puncte · ultimul %s", np, ago(trl.pts.get(np - 1).time));
+			text(c, l1, tb.left + 22 * u, tb.top + trH * 0.36f, fit(l1, 29 * u * f, true, tb.width() - 44 * u), ink, true, Paint.Align.LEFT);
+			String l2 = Tr.t("New point every 10 min if you moved over 100 m", "Punct nou la 10 min, dacă te miști peste 100 m");
+			text(c, l2, tb.left + 22 * u, tb.top + trH * 0.76f, fit(l2, 24 * u * f, false, tb.width() - 44 * u), dim, false, Paint.Align.LEFT);
+			yy += trH + gap;
+		}
 		// (the call and the send-position buttons are the round buttons on the map, v2.330)
 		float bw = (w - 18 * u) * 0.5f;
 		bGuide.setEmpty();
@@ -637,7 +693,7 @@ final class NavPanel extends View {
 			bGuide.set(x, yy, x + bw, yy + btnH);
 			bStopG.set(x + bw + 18 * u, yy, x + w, yy + btnH);
 			boolean on = NavService.running();
-			pillButton(c, bGuide, on ? Tr.t("Screen off: on", "Ecran stins: pornit") : Tr.t("Screen off", "Ecran stins"), u, on ? accent : ink, Glass.card(dark), on ? accent : Glass.edge(dark), 0);
+			pillButton(c, bGuide, on ? Tr.t("My trail", "Urma mea") : Tr.t("Start the navigation", "Pornește navigarea"), u, on ? ink : accent, Glass.card(dark), on ? (dark ? 0xFF4FD1C5 : 0xFF0E8C8C) : accent, 0);
 			pillButton(c, bStopG, Tr.t("Stop the guidance", "Oprește ghidarea"), u, on ? red : dim, 0, on ? red : Glass.edge(dark), 0);
 		} else if (getBtn) {
 			bGet.set(x, yy, x + w, yy + btnH);
@@ -751,6 +807,12 @@ final class NavPanel extends View {
 			b = Math.min(b, r.lon[i]);
 			d = Math.max(d, r.lon[i]);
 		}
+		if (ordinary && (scr == S_TRAIL || scr == S_STOP) && Nav.trail != null) for (Trail.Pt q : Nav.trail.pts) {
+			a = Math.min(a, q.la);
+			c = Math.max(c, q.la);
+			b = Math.min(b, q.lo);
+			d = Math.max(d, q.lo);
+		}
 		if (ordinary && r == null && !Double.isNaN(destLa)) {
 			a = Math.min(a, destLa);
 			c = Math.max(c, destLa);
@@ -782,6 +844,7 @@ final class NavPanel extends View {
 		boxes();
 		double s = mLa - map.height() / 2 * mpp / 110540, n = mLa + map.height() / 2 * mpp / 110540;
 		double w = mLo - map.width() / 2 * mpp / (111320 * mCos), e = mLo + map.width() / 2 * mpp / (111320 * mCos);
+		Relief.draw(getContext(), c, p, map, mLa, mLo, mpp, dark, dp);
 		List<NavRoute.Way> ws = Nav.ways;
 		int[] colors = dark ? new int[] { 0xFF39465C, 0xFF46546C, 0xFF4B5A74, 0xFF5B6B86, 0xFF6A7B97, 0xFF7C8DAA, 0xFF8EA0BD }
 				: new int[] { 0xFFB9C2D0, 0xFFA9B4C6, 0xFFB4BFD0, 0xFF9AA7BC, 0xFF8895AE, 0xFF7886A1, 0xFF687892 };
@@ -850,9 +913,9 @@ final class NavPanel extends View {
 			c.drawLine(px(lon), py(lat), px(to.lon), py(to.lat), p);
 			p.setPathEffect(null);
 		}
+		drawTrail(c, u, ink);
 		// The towns (the chosen one first, a name that would cover another is left out).
-		if (ordinary) markPlaces(c, u, ink, red);
-		else for (int pass = 0; pass < 2; pass++) for (int i = 0; i < near.towns.size(); i++) {
+		if (!ordinary) for (int pass = 0; pass < 2; pass++) for (int i = 0; i < near.towns.size(); i++) {
 			boolean sel = i == pick;
 			if (sel != (pass == 0)) continue;
 			CompassPanel.Town t = near.towns.get(i);
@@ -894,6 +957,74 @@ final class NavPanel extends View {
 		c.drawCircle(ux, uy, 22 * u, p);
 		fill(0xFF3B82F6);
 		c.drawCircle(ux, uy, 15 * u, p);
+	}
+
+	/**
+	 * v2.340: the trail on the map: a line from point to point (a dotted amber one where the navigation was off), the
+	 * points (numbered on the trail screens, small dots on the navigation), the target of the way back ringed, the
+	 * ones passed on the way back green with a tick.
+	 */
+	private void drawTrail(Canvas c, float u, int ink) {
+		Trail t = Nav.trail;
+		if (t == null || t.size() == 0 || Double.isNaN(lat)) return;
+		boolean numbered = ordinary && scr != S_POS;
+		if (!numbered && !NavService.running()) return;
+		int teal = dark ? 0xFF4FD1C5 : 0xFF0E8C8C, okc = dark ? 0xFF5CCB8A : 0xFF1F8A4C, warn = dark ? 0xFFF0B35A : 0xFFB7690F;
+		int edge = dark ? 0xFF0A1020 : 0xFFFFFFFF;
+		int n = t.size();
+		p.setStrokeCap(Paint.Cap.ROUND);
+		p.setStrokeJoin(Paint.Join.ROUND);
+		Path solid = new Path(), gap = new Path();
+		for (int i = 1; i < n; i++) {
+			Trail.Pt a = t.pts.get(i - 1), b = t.pts.get(i);
+			Path q = b.gap ? gap : solid;
+			q.moveTo(px(a.lo), py(a.la));
+			q.lineTo(px(b.lo), py(b.la));
+		}
+		boolean live = NavService.running() && !numbered || scr == S_RET;
+		if (live || (ordinary && scr == S_STOP)) {
+			Trail.Pt a = t.pts.get(n - 1);
+			Path q = scr == S_STOP || !live ? gap : solid;
+			q.moveTo(px(a.lo), py(a.la));
+			q.lineTo(px(lon), py(lat));
+		}
+		stroke(edge, 12 * u);
+		c.drawPath(solid, p);
+		stroke(teal, 7 * u);
+		c.drawPath(solid, p);
+		p.setPathEffect(new android.graphics.DashPathEffect(new float[] { 2 * u, 22 * u }, 0));
+		stroke(warn, 11 * u);
+		c.drawPath(gap, p);
+		p.setPathEffect(null);
+		TrailReturn rt = scr == S_RET ? Nav.ret : null;
+		for (int i = 0; i < n; i++) {
+			Trail.Pt q = t.pts.get(i);
+			float x = px(q.lo), y = py(q.la);
+			if (x < map.left - 40 * u || x > map.right + 40 * u || y < map.top - 40 * u || y > map.bottom + 40 * u) continue;
+			boolean target = rt != null && i == rt.target;
+			boolean done = rt != null && rt.passed >= 0 && i >= rt.passed && i > rt.target && i <= rt.from;
+			float rr = numbered ? (target ? 32 : 26) * u : 13 * u;
+			if (target) {
+				stroke(ink, 5 * u);
+				c.drawCircle(x, y, rr + 12 * u, p);
+			}
+			fill(done ? okc : teal);
+			c.drawCircle(x, y, rr, p);
+			stroke(edge, 4 * u);
+			c.drawCircle(x, y, rr, p);
+			if (numbered) {
+				int tc = dark ? 0xFF0E1C2A : 0xFFFFFFFF;
+				if (done) {
+					stroke(tc, 5 * u);
+					c.drawLine(x - 10 * u, y + 1 * u, x - 3 * u, y + 9 * u, p);
+					c.drawLine(x - 3 * u, y + 9 * u, x + 12 * u, y - 8 * u, p);
+				} else text(c, "" + i, x, y, 28 * u, tc, true, Paint.Align.CENTER);
+				if (scr == S_TRAIL) {
+					float hr = Math.max(rr + 14 * u, 40 * u);
+					ptHit.add(new Object[] { new RectF(x - hr, y - hr, x + hr, y + hr), Integer.valueOf(i) });
+				}
+			}
+		}
 	}
 
 	/** The names of the streets along them, the big ones first; a name that would cover another is left out. */
@@ -1228,6 +1359,7 @@ final class NavPanel extends View {
 		if (bClose.contains(x, y)) {
 			if (fromMap) {
 				ordinary = true;
+				scr = S_POS;
 				invalidate();
 			} else hide();
 		} else if (banner && bBanner.contains(x, y)) {
@@ -1236,31 +1368,10 @@ final class NavPanel extends View {
 		} else if (bCall.contains(x, y)) callEmergency();
 		else if (bSend.contains(x, y)) send();
 		else if (bStopG.contains(x, y)) {
-			if (NavService.running()) {
-				NavService.end(ctx);
-				Nav.guide = null;
-				Nav.guiding = "";
-				Log.i(ctx, "NAVIGARE", "ghidare oprită");
-				postDelayed(again, 600);
-				invalidate();
-			}
+			if (NavService.running()) stopNav();
 		} else if (bGuide.contains(x, y)) {
-			if (NavService.running()) {
-				NavService.end(ctx);
-				Nav.guide = null;
-				Nav.guiding = "";
-				Log.i(ctx, "NAVIGARE", "ghidare oprită");
-			} else if (pick < 3 && Nav.routes[pick] != null) {
-				Nav.follow(pick);
-				NavService.begin(ctx.getApplicationContext());
-				// the guidance starts: the map comes close on the phone, to see the street
-				mode = 1;
-				fixedMpp = 0.9f;
-				if (!Locator.background(ctx)) android.widget.Toast.makeText(ctx, Tr.t("For the guidance with the screen off, allow the location all the time (Settings › Permissions).",
-						"Pentru ghidarea cu ecranul stins permite locația tot timpul (Setări › Permisiuni)."), android.widget.Toast.LENGTH_LONG).show();
-			}
-			postDelayed(again, 600);
-			invalidate();
+			if (NavService.running()) openTrail(true);
+			else startNav();
 		} else if (bGet.contains(x, y)) {
 			List<double[]> t = new ArrayList<double[]>();
 			for (CompassPanel.Town q : near.towns) if (!Double.isNaN(q.lat)) t.add(new double[] { q.lat, q.lon });
@@ -1334,46 +1445,149 @@ final class NavPanel extends View {
 
 	// --- v2.330 (Viorel 24.12): the map of the streets --------------------------------------------------------------
 
-	/** Opens the map (the main screen's compass button): the streets on the phone, the phone's place, search, a way on foot, SOS. */
+	// --- v2.340 (Viorel 25.12): the map of your position, the trail and the way back ---------------------------------
+
+	private static final int S_POS = 0, S_TRAIL = 1, S_RET = 2, S_STOP = 3;
+	/** Which screen of the map is shown (when ORDINARY): the position, the trail, the way back, the navigation stopped. */
+	private int scr = S_POS;
+	private int chosen = -1, passedSeen = -2;
+	private long okUntil;
+	private final RectF bGoNav = new RectF(), bTrailBtn = new RectF(), bTrailClose = new RectF(), bTrailDel = new RectF(), bCont = new RectF(), bNew = new RectF(), bQuiet = new RectF(), bZone = new RectF();
+	private final List<Object[]> ptHit = new ArrayList<Object[]>();
+
+	/**
+	 * Opens the map (the main screen's compass button): always the phone's own place (no search, no other town, no
+	 * Hotel / Car), with SOS; when the emergency navigation is on, the screen it was left on: the navigation, the way
+	 * back along the trail, or, after the app was closed, the stopped navigation with "Continuă".
+	 */
 	void showMap(Cities cities, double la, double lo, float head, boolean dark, boolean imperial, String town) {
-		wantView = true;
-		viewName = town == null ? "" : town;
+		wantView = false;
+		viewName = "";
 		show(cities, la, lo, head, dark, imperial);
-		ordinary = true;
-		fromMap = true;
+		Context ctx = getContext();
+		Nav.trail(ctx);
+		Nav.restoreReturn(ctx);
 		banner = false;
-		mode = viewing ? 2 : 1;
-		fixedMpp = 2.0f;
-		walk = false;
-		toName = "";
-		destLa = Double.NaN;
-		destLo = Double.NaN;
-		destRoute = null;
-		destGuide = null;
-		if (NavService.running() && Nav.picked == 3 && Nav.guide != null) {
-			// the guidance with the screen off to a place of the map is still going: it is shown again
-			destRoute = Nav.guide.route;
-			destGuide = Nav.guide;
-			destName = Nav.guiding;
-			toName = destName;
-			int n = destRoute.lat.length;
-			destLa = destRoute.lat[n - 1];
-			destLo = destRoute.lon[n - 1];
-			walk = true;
-			fixedMpp = 0.9f;
-		}
-		Log.i(getContext(), "HARTA", "harta deschisă");
+		fromMap = true;
+		ordinary = true;
+		scr = S_POS;
+		chosen = -1;
+		mode = 1;
+		fixedMpp = 1.5f;
+		if (NavService.running()) {
+			if (Nav.ret != null) scr = S_RET;
+			else ordinary = false;
+			banner = true;
+		} else if (Nav.isOn(ctx) && Nav.hasTrail(ctx)) scr = S_STOP;
+		Log.i(ctx, "HARTA", "harta deschisă (" + (ordinary ? new String[] { "poziția", "urma", "întoarcere", "oprită" }[scr] : "navigarea") + ")");
 		invalidate();
 	}
 
 	private NavGuide activeGuide() {
-		if (destRoute == null) return null;
-		if (Nav.guide != null && Nav.picked == 3 && Nav.guide.route == destRoute) return Nav.guide;
-		if (destGuide == null || destGuide.route != destRoute) {
-			destGuide = new NavGuide(destRoute);
-			if (!Double.isNaN(lat)) destGuide.update(lat, lon, -1, 0, 0);
+		if (Nav.ret != null && Nav.guide != null && Nav.picked == 3) return Nav.guide;
+		return null;
+	}
+
+	/** "Navigare spre cea mai apropiată localitate" (and SOS): the navigation and the trail start. */
+	/** Saves the zone round the place (relief for the emergency map, kept on the phone): 25 km, 40 km in the mountains. */
+	private void saveZone() {
+		Context ctx = getContext();
+		if (Double.isNaN(lat) || Relief.working) return;
+		if (!NetJob.online(ctx)) {
+			android.widget.Toast.makeText(ctx, Tr.t("No internet now: the zone is saved when there is internet.", "Fără internet acum: zona se salvează când ai internet."), android.widget.Toast.LENGTH_LONG).show();
+			return;
 		}
-		return destGuide;
+		Log.i(ctx, "RELIEF", "salvare zonă cerută de utilizator");
+		Relief.saveZone(ctx.getApplicationContext(), lat, lon, new Runnable() {
+			public void run() {
+				postInvalidate();
+			}
+		});
+		invalidate();
+	}
+
+	private void startNav() {
+		Context ctx = getContext();
+		if (NavService.running()) {
+			ordinary = Nav.ret != null;
+			scr = S_RET;
+			banner = true;
+			mode = 0;
+			invalidate();
+			return;
+		}
+		if (Nav.hasTrail(ctx)) {
+			// a trail exists: the user chooses to go on with it or to start a new one
+			scr = S_STOP;
+			ordinary = true;
+			invalidate();
+			return;
+		}
+		begin(true);
+	}
+
+	private void begin(boolean fresh) {
+		Context ctx = getContext();
+		Trail t = fresh ? null : Nav.trail(ctx);
+		if (t == null) t = Nav.newTrail(ctx);
+		else t.resume();
+		Nav.setOn(ctx, true);
+		if (Nav.ret == null && pick < 3 && Nav.routes[pick] != null) Nav.follow(pick);
+		NavService.begin(ctx.getApplicationContext());
+		if (!Double.isNaN(lat) && !Relief.covers(ctx, lat, lon) && !Relief.working && NetJob.online(ctx)) saveZone(); // the relief of the place, taken now if it is not on the phone
+		if (!Locator.background(ctx)) android.widget.Toast.makeText(ctx, Tr.t("For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).",
+				"Pentru urmă și ghidare cu ecranul stins permite locația tot timpul (Setări › Permisiuni)."), android.widget.Toast.LENGTH_LONG).show();
+		Log.i(ctx, "URMA", fresh ? "urmă nouă: navigarea a pornit" : "navigarea continuă pe urma veche (" + t.size() + " puncte)");
+		banner = true;
+		mode = 0;
+		zoom = 1;
+		if (Nav.ret != null) {
+			ordinary = true;
+			scr = S_RET;
+		} else {
+			ordinary = false;
+			scr = S_POS;
+		}
+		postDelayed(again, 600);
+		invalidate();
+	}
+
+	private void stopNav() {
+		Context ctx = getContext();
+		NavService.end(ctx);
+		Nav.guide = null;
+		Nav.guiding = "";
+		Log.i(ctx, "NAVIGARE", "navigarea oprită de utilizator; urma rămâne");
+		ordinary = true;
+		scr = S_STOP;
+		postDelayed(again, 600);
+		invalidate();
+	}
+
+	private void chooseReturn(int k) {
+		Context ctx = getContext();
+		if (!NavService.running()) begin(false);
+		chosen = k;
+		Nav.returnTo(ctx, k, lat, lon);
+		passedSeen = -2;
+		ordinary = true;
+		scr = S_RET;
+		mode = 1;
+		fixedMpp = 1.2f;
+		postDelayed(again, 800);
+		invalidate();
+	}
+
+	private void endReturn() {
+		Context ctx = getContext();
+		Nav.endReturn(ctx);
+		if (pick < 3 && Nav.routes[pick] != null) Nav.follow(pick);
+		Log.i(ctx, "URMA", "întoarcerea oprită; navigarea spre localitate continuă");
+		ordinary = false;
+		scr = S_POS;
+		mode = 0;
+		zoom = 1;
+		invalidate();
 	}
 
 	private void clearEmergencyRects() {
@@ -1404,159 +1618,184 @@ final class NavPanel extends View {
 		box.setEmpty();
 	}
 
-	/** A place is chosen (a search result, a saved place, a tap on the map): the way on foot to it is worked out on the phone. */
-	private void chooseDest(final String name, final double la, final double lo) {
-		if (viewing) {
-			android.widget.Toast.makeText(getContext(), Tr.t("The walking way appears when you are on this map. Press the blue button to go back to your position.", "Traseul pe jos apare când ești pe harta aceasta. Apasă butonul albastru ca să revii la poziția ta."), android.widget.Toast.LENGTH_LONG).show();
-			return;
-		}
-		if (Double.isNaN(lat)) {
-			android.widget.Toast.makeText(getContext(), Tr.t("Waiting for the GPS position…", "Aștept poziția GPS…"), android.widget.Toast.LENGTH_SHORT).show();
-			return;
-		}
-		destName = name;
-		toName = name;
-		destLa = la;
-		destLo = lo;
-		destRoute = null;
-		destGuide = null;
-		walk = false;
-		destWorking = true;
-		mode = 0;
-		zoom = 1;
-		final double fromLa = lat, fromLo = lon;
-		final List<NavRoute.Way> ws = Nav.ways;
-		Log.i(getContext(), "HARTA", "loc ales: " + name);
-		new Thread(new Runnable() {
-			public void run() {
-				NavRoute.Route r = null;
-				try {
-					if (!ws.isEmpty()) r = new NavRoute(ws).find(fromLa, fromLo, la, lo);
-				} catch (Throwable e) {
-					Log.w(getContext(), "HARTA", "traseul nu s-a putut calcula: " + e);
-				}
-				final NavRoute.Route fr = r;
-				post(new Runnable() {
-					public void run() {
-						if (destLa != la || destLo != lo) return;
-						destWorking = false;
-						destRoute = fr;
-						destGuide = null;
-						Log.i(getContext(), "HARTA", fr == null ? "fără traseu pe drumurile din telefon" : String.format(Locale.US, "traseu pe jos %.0f m", fr.meters));
-						invalidate();
-					}
-				});
-			}
-		}, "map-route").start();
-		invalidate();
-	}
-
-	private void clearDest() {
-		destLa = Double.NaN;
-		destLo = Double.NaN;
-		destRoute = null;
-		destGuide = null;
-		destWorking = false;
-		walk = false;
-		toName = "";
-		if (NavService.running() && Nav.picked == 3) {
-			NavService.end(getContext());
-			Nav.guide = null;
-			Nav.guiding = "";
-		}
-		mode = 1;
-		fixedMpp = 2.0f;
-	}
-
 	private String townHere() {
 		if (near.here != null) return near.here.name;
 		return near.towns.isEmpty() ? "" : near.towns.get(0).name;
 	}
 
-	/** The way's street names for the line under the distance: "On A, then B". */
-	private String viaLine() {
-		if (destRoute == null) return "";
-		String a = "", b = "";
-		for (NavRoute.Step st : destRoute.steps) {
-			if (st.name == null || st.name.length() == 0) continue;
-			if (a.length() == 0) a = st.name;
-			else if (!st.name.equals(a)) {
-				b = st.name;
-				break;
-			}
-		}
-		if (a.length() == 0) return "";
-		return b.length() == 0 ? Tr.t("Along ", "Pe ") + a : Tr.t("Along ", "Pe ") + a + Tr.t(", then ", ", apoi ") + b;
+	private static String mb(long b) {
+		if (b < 1000000) return Math.max(1, Math.round(b / 1000f)) + " KB";
+		return String.format(Locale.US, "%.1f MB", b / 1e6).replace('.', Tr.dot());
 	}
 
+	private static String fmt(String en, String ro, Object... a) {
+		return String.format(Locale.US, Tr.t(en, ro), a);
+	}
+
+	private static String hhmm(long t) {
+		return new java.text.SimpleDateFormat("HH:mm", Locale.US).format(new java.util.Date(t));
+	}
+
+	private static String ago(long t) {
+		long min = Math.max(0, (System.currentTimeMillis() - t) / 60000);
+		return min < 1 ? Tr.t("just now", "chiar acum") : min < 60 ? fmt("%s min ago", "acum %s min", min) : fmt("%s h ago", "acum %s h", min / 60);
+	}
+
+	/** A banner under the top row: a title in COLOR and a line or two under it; returns its bottom. */
+	private float bannerBox(Canvas c, float x, float y, float w, int color, String title, String sub, float u, boolean closeBtn) {
+		float ts = 31 * u, ss = 28 * u;
+		float inner = w - 56 * u - (closeBtn ? 90 * u : 0);
+		List<String> sl = sub == null || sub.length() == 0 ? new ArrayList<String>() : wrap(sub, ss, false, inner);
+		if (sl.size() > 2) sl = sl.subList(0, 2);
+		float h = (28 + 38 + sl.size() * 36) * u + 12 * u;
+		RectF r = new RectF(x, y, x + w, y + h);
+		fill(dark ? 0xFF141B2B : 0xFFF4F7FB); // solid under the tint: the map and the position dot do not show through the text
+		c.drawRoundRect(r, 30 * u, 30 * u, p);
+		fill(alpha(color, dark ? 0.16f : 0.1f));
+		c.drawRoundRect(r, 30 * u, 30 * u, p);
+		stroke(color, 3 * u);
+		c.drawRoundRect(r, 30 * u, 30 * u, p);
+		text(c, title, x + 28 * u, y + 44 * u, fit(title, ts, true, inner), color, true, Paint.Align.LEFT);
+		for (int i = 0; i < sl.size(); i++) text(c, sl.get(i), x + 28 * u, y + 44 * u + (i + 1) * 36 * u, ss, dark ? 0xFFEAF0F8 : 0xFF16263A, false, Paint.Align.LEFT);
+		return r.bottom;
+	}
+
+	/** The way back, the trail, the position or the stopped navigation, on the map of the streets and the relief. */
 	private void drawOrdinary(Canvas c) {
 		int W = getWidth(), H = getHeight();
 		int[] k = Theme.colors(dark);
 		int page = k[0], ink = k[1], dim = k[2], accent = k[10];
 		int red = dark ? 0xFFF87171 : 0xFFD64545;
+		int teal = dark ? 0xFF4FD1C5 : 0xFF0E8C8C, okc = dark ? 0xFF5CCB8A : 0xFF1F8A4C, warn = dark ? 0xFFF0B35A : 0xFFB7690F;
 		boolean land = W > H;
 		float u = Math.min(W, H) / 1080f * uk();
 		if (Math.min(W, H) / dp >= 600) u *= 0.85f;
 		clearEmergencyRects();
 		clearOrdinaryRects();
+		bGoNav.setEmpty();
+		bTrailBtn.setEmpty();
+		bZone.setEmpty();
+		bTrailClose.setEmpty();
+		bTrailDel.setEmpty();
+		bCont.setEmpty();
+		bNew.setEmpty();
+		bQuiet.setEmpty();
+		ptHit.clear();
 		fill(page);
 		c.drawRect(0, 0, W, H, p);
+		Context ctx = getContext();
 		boolean has = !Nav.ways.isEmpty();
-		NavGuide g = activeGuide();
-		boolean haveDest = !Double.isNaN(destLa);
-		boolean walking = walk && destRoute != null && g != null;
-		float m = 28 * u, top = 52 * u, bot = H - 24 * u;
-		float r = 44 * u;
-		// the lower sheet's size by what it shows
-		float sh;
-		if (walking) sh = 300 * u;
-		else if (haveDest) sh = destRoute != null ? 590 * u : destWorking ? 330 * u : 470 * u;
-		else sh = has ? 360 * u : 430 * u;
+		Trail tl = Nav.trail;
+		TrailReturn rt = Nav.ret;
+		if (scr == S_RET && rt == null) scr = S_POS;
+		boolean ret = scr == S_RET && rt != null;
+		NavGuide g = ret ? activeGuide() : null;
+		int npts = tl == null ? 0 : tl.size();
+		// the point reached on the way back: a green banner for a while
+		if (ret && rt.passed != passedSeen) {
+			if (passedSeen != -2 && rt.passed >= 0) okUntil = System.currentTimeMillis() + 25000;
+			passedSeen = rt.passed;
+		}
+		float ug = Math.min(u, Math.min(W, H) / 1080f * 1.7f); // the geometry (buttons, rows) stops growing with the text; the text goes on, and is fitted
+		float m = 28 * ug, top = 52 * ug, bot = H - 24 * ug;
+		float r = 44 * ug;
+		float shWanted = (scr == S_POS ? 660 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
+		float sh = shWanted;
 		float sw = land ? Math.min(W * 0.46f, 700 * u) : W - 2 * m;
 		float sx = land ? W - m - sw : m;
 		if (land) sh = Math.min(sh, bot - top);
+		else sh = Math.min(sh, (scr == S_RET ? 0.47f : 0.52f) * H);
+		float su = u * Math.min(1f, sh / shWanted);
 		float sTop = bot - sh;
 		box.set(sx, sTop, sx + sw, bot);
 		float mapRight = land ? sx - m : W;
-		map.set(0, 0, mapRight, land ? H : sTop + 30 * u);
+		map.set(0, 0, mapRight, land ? H : sTop + 30 * ug);
 		curG = g;
-		curRoute = destRoute;
+		curRoute = g != null ? g.route : null;
 		curTo = null;
+		toName = ret ? Nav.guiding : "";
 		// the map
 		c.save();
 		c.clipRect(map);
 		fill(dark ? 0xFF0A1020 : 0xFFEEF1F5);
 		c.drawRect(map, p);
-		if (has) drawMap(c, destRoute, null, u, ink, dim, accent, red);
+		if (!Double.isNaN(lat) && (has || npts > 0 || Relief.has(ctx))) drawMap(c, curRoute, null, u, ink, dim, accent, red);
 		else {
-			text(c, Tr.t("The map of this area is not on the phone yet", "Harta acestei zone nu e încă în telefon"), map.centerX(), map.centerY() - 40 * u, fit(Tr.t("The map of this area is not on the phone yet", "Harta acestei zone nu e încă în telefon"), 36 * u, true, map.width() - 80 * u), dim, true, Paint.Align.CENTER);
+			String nm = Tr.t("The map of this area is not on the phone yet", "Harta acestei zone nu e încă în telefon");
+			text(c, nm, map.centerX(), map.centerY() - 40 * u, fit(nm, 36 * u, true, map.width() - 80 * u), dim, true, Paint.Align.CENTER);
 		}
 		c.restore();
-		// the top: the glass sheet with the next turn while walking, else the close button and the search bar
+		if (!land) {
+			// under the sheet the map colour goes on (the rounded corners of the sheet show no bare page)
+			fill(dark ? 0xFF0A1020 : 0xFFEEF1F5);
+			c.drawRect(0, map.bottom, W, H, p);
+		}
 		float topRight = mapRight - m;
 		sheet.setEmpty();
 		bClose.set(m, top, m + 2 * r, top + 2 * r);
 		float rowBottom = top + 2 * r;
-		if (walking) {
+		if (ret) {
 			float tr0 = topRight - 2 * r - 14 * u;
-			glassSheet(c, u, ink, dim, red, m, top, tr0, 200 * u);
+			glassSheet(c, ug, ink, dim, red, m, top, tr0, 200 * ug);
 			bClose.set(topRight - 2 * r, top, topRight, top + 2 * r);
 			Glass.drawClose(c, p, bClose.centerX(), bClose.centerY(), r, dark);
 			rowBottom = sheet.bottom;
 		} else {
 			Glass.drawClose(c, p, bClose.centerX(), bClose.centerY(), r, dark);
-			bSearch.set(bClose.right + 14 * u, top, topRight, top + 2 * r);
+			RectF chip = new RectF(bClose.right + 14 * u, top, topRight, top + 2 * r);
 			fill(Glass.alpha(dark ? 0xFF0F1830 : 0xFFFFFFFF, 0.92f));
-			c.drawRoundRect(bSearch, r, r, p);
-			stroke(Glass.edge(dark), 2 * u);
-			c.drawRoundRect(bSearch, r, r, p);
-			float ix = bSearch.left + 44 * u;
-			stroke(dim, 4 * u);
-			c.drawCircle(ix, bSearch.centerY() - 3 * u, 12 * u, p);
-			c.drawLine(ix + 9 * u, bSearch.centerY() + 6 * u, ix + 18 * u, bSearch.centerY() + 15 * u, p);
-			String hint = haveDest ? destName : Tr.t("Search a street or a place", "Caută stradă sau localitate");
-			float hs = fit(hint, 33 * u, haveDest, bSearch.right - ix - 60 * u);
-			text(c, hint, ix + 38 * u, bSearch.centerY(), hs, haveDest ? ink : dim, haveDest, Paint.Align.LEFT);
+			c.drawRoundRect(chip, r, r, p);
+			stroke(scr == S_TRAIL ? teal : scr == S_STOP ? teal : Glass.edge(dark), (scr == S_POS ? 2 : 3) * u);
+			c.drawRoundRect(chip, r, r, p);
+			String t0 = scr == S_TRAIL ? Tr.t("MY TRAIL", "URMA MEA") : scr == S_STOP ? Tr.t("NAVIGATION STOPPED", "NAVIGAREA E OPRITĂ") : Tr.t("Your position", "Poziția ta");
+			text(c, t0, chip.left + 34 * u, chip.centerY(), fit(t0, 36 * u, true, chip.width() - 68 * u), scr == S_POS ? ink : teal, true, Paint.Align.LEFT);
+			rowBottom = chip.bottom;
+		}
+		float below = rowBottom + 14 * u;
+		// banners
+		if (ret) {
+			String ttl, sub;
+			int col;
+			double rem = Double.isNaN(lat) ? 0 : rt.remaining(lat, lon);
+			boolean okNow = System.currentTimeMillis() < okUntil && rt.state == TrailReturn.OK;
+			if (rt.state == TrailReturn.ARRIVED) {
+				col = okc;
+				ttl = Tr.t("YOU ARE BACK AT ", "AI AJUNS LA ") + Nav.pointName(rt.target).toUpperCase(Locale.getDefault());
+				sub = Tr.t("The trail is kept on the phone.", "Urma rămâne în telefon.");
+			} else if (rt.state == TrailReturn.DEVIATED) {
+				col = warn;
+				if (Double.isNaN(rt.distNext) && !Double.isNaN(lat)) {
+					Trail.Pt np0 = rt.trail.pts.get(rt.next);
+					rt.distNext = ro.meteoalarm.android.core.NavRoute.dist(lat, lon, np0.la, np0.lo);
+				}
+				ttl = Tr.t("YOU WENT OFF THE TRAIL", "AI DEVIAT DE LA URMĂ");
+				sub = fmt("Position checked (%s readings) · you are %s from %s. Turn around.", "Poziție verificată (%s citiri) · ești la %s de %s. Întoarce-te.", TrailReturn.CONFIRM, dist(rt.distNext), Nav.pointName(rt.next));
+			} else if (rt.state == TrailReturn.VERIFY) {
+				col = warn;
+				ttl = Tr.t("CHECKING YOUR POSITION", "VERIFIC POZIȚIA");
+				sub = fmt("It seems you left the trail · reading the GPS again (%s of %s)", "Pare că ai ieșit de pe urmă · citesc GPS-ul din nou (%s din %s)", rt.away, TrailReturn.CONFIRM);
+			} else if (okNow && rt.passed >= 0) {
+				col = okc;
+				ttl = Tr.t("YOU ARE ON THE RIGHT WAY", "EȘTI PE CALEA CORECTĂ");
+				sub = fmt("You reached %s · %s to %s", "Ai ajuns la %s · mai ai %s până la %s", Nav.pointName(rt.passed), dist(rem), Nav.pointName(rt.target));
+			} else {
+				col = teal;
+				ttl = Tr.t("BACK TO ", "ÎNTOARCERE LA ") + Nav.pointName(rt.target).toUpperCase(Locale.getDefault());
+				sub = "";
+			}
+			below = bannerBox(c, m, below, topRight - m, col, ttl, sub, Math.min(u, ug * 1.25f), false) + 14 * ug;
+		} else if (scr == S_TRAIL) {
+			String hn = Tr.t("Touch a point to go back to it", "Atinge un punct ca să te întorci la el");
+			float hs = 38 * u, hw = topRight - m - 90 * u;
+			List<String> hl = wrap(hn, hs, true, hw);
+			float hh = hl.size() * 1.25f * hs + 36 * u;
+			RectF hb = new RectF(m, below, topRight, below + hh);
+			fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.94f));
+			c.drawRoundRect(hb, 34 * u, 34 * u, p);
+			stroke(accent, 3 * u);
+			c.drawRoundRect(hb, 34 * u, 34 * u, p);
+			for (int i = 0; i < hl.size(); i++) text(c, hl.get(i), hb.left + 36 * u, hb.top + 18 * u + (i + 0.62f) * 1.25f * hs, hs, ink, true, Paint.Align.LEFT);
+			below = hb.bottom + 14 * u;
 		}
 		// what the phone is doing (no internet, roads being fetched)
 		String st = null;
@@ -1565,45 +1804,28 @@ final class NavPanel extends View {
 			st = Tr.t("Downloading the map ", "Descărcare hartă ") + (pc > 0 ? pc + "%" : "…");
 		} else if (Nav.working) st = Tr.t("Working out the way…", "Se calculează traseul…");
 		else if (note.length() > 0 && System.currentTimeMillis() < noteUntil) st = note;
-		else if (!NetJob.online(getContext())) st = has ? Tr.t("No internet · the map is on the phone", "Fără internet · harta e din telefon") : Tr.t("No internet · no map saved", "Fără internet · fără hartă salvată");
-		if (st != null) {
+		else if (!NetJob.online(ctx) && !has && scr != S_TRAIL) st = Tr.t("No internet · no map saved", "Fără internet · fără hartă salvată");
+		if (st != null && !ret) {
 			float ts = 27 * u;
 			float tw = Math.min(topRight - m, width(st, ts, true) + 44 * u);
-			RectF pill = new RectF(m, rowBottom + 14 * u, m + tw, rowBottom + 14 * u + 50 * u);
+			RectF pill = new RectF(m, below, m + tw, below + 50 * u);
 			fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.9f));
 			c.drawRoundRect(pill, 25 * u, 25 * u, p);
 			stroke(Glass.edge(dark), 2 * u);
 			c.drawRoundRect(pill, 25 * u, 25 * u, p);
 			text(c, st, pill.centerX(), pill.centerY(), fit(st, ts, true, tw - 30 * u), ink, true, Paint.Align.CENTER);
 		}
-		// v2.331 (Viorel): the user must know that a street can be searched or a place chosen on the map
-		if (!walking && !haveDest) {
-			String hn = Tr.t("Search a street or touch the map to choose the place", "Caută o stradă sau atinge harta ca să alegi locul");
-			float hs = 40 * u, hw = topRight - m - 90 * u;
-			String l1 = hn, l2 = "";
-			if (width(hn, hs, true) > hw) {
-				int cut = hn.lastIndexOf(' ', hn.length() / 2 + 6);
-				if (cut < 0) cut = hn.indexOf(' ');
-				l1 = hn.substring(0, cut);
-				l2 = hn.substring(cut + 1);
-			}
-			float hy = rowBottom + 14 * u + (st != null ? 64 * u : 0);
-			float hh = (l2.length() > 0 ? 2.2f : 1.4f) * hs + 28 * u;
-			RectF hb = new RectF(m, hy, topRight, hy + hh);
-			fill(Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.94f));
-			c.drawRoundRect(hb, 34 * u, 34 * u, p);
-			stroke(accent, 3 * u);
-			c.drawRoundRect(hb, 34 * u, 34 * u, p);
-			float tx0 = hb.left + 36 * u;
-			text(c, l1, tx0, hb.top + hh / 2 - (l2.length() > 0 ? 0.55f * hs : 0), fit(l1, hs, true, hb.width() - 72 * u), ink, true, Paint.Align.LEFT);
-			if (l2.length() > 0) text(c, l2, tx0, hb.top + hh / 2 + 0.55f * hs, fit(l2, hs, true, hb.width() - 72 * u), ink, true, Paint.Align.LEFT);
-		}
 		// the round buttons: zoom, back to the phone, SOS
-		float zr = 40 * u, sx0 = mapRight - m;
-		float yb = (land ? bot : sTop) - 14 * u;
+		float zr = 40 * ug, sx0 = mapRight - m;
+		float yb = (land ? bot : sTop) - 14 * ug;
 		bOut.set(sx0 - 2 * zr, yb - 2 * zr, sx0, yb);
-		bIn.set(sx0 - 2 * zr, bOut.top - 14 * u - 2 * zr, sx0, bOut.top - 14 * u);
-		bHome.set(sx0 - 2 * zr, bIn.top - 14 * u - 2 * zr, sx0, bIn.top - 14 * u);
+		bIn.set(sx0 - 2 * zr, bOut.top - 14 * ug - 2 * zr, sx0, bOut.top - 14 * ug);
+		bHome.set(sx0 - 2 * zr, bIn.top - 14 * ug - 2 * zr, sx0, bIn.top - 14 * ug);
+		if (!land && bHome.top < below) { // little room above the sheet (big text, small phone): the three buttons go in a row
+			bOut.set(sx0 - 2 * zr, yb - 2 * zr, sx0, yb);
+			bIn.set(bOut.left - 14 * ug - 2 * zr, yb - 2 * zr, bOut.left - 14 * ug, yb);
+			bHome.set(bIn.left - 14 * ug - 2 * zr, yb - 2 * zr, bIn.left - 14 * ug, yb);
+		}
 		int bg = Glass.alpha(dark ? 0xFF0A1020 : 0xFFFFFFFF, 0.92f);
 		for (RectF z : new RectF[] { bIn, bOut, bHome }) {
 			fill(bg);
@@ -1624,108 +1846,156 @@ final class NavPanel extends View {
 				if (z == bIn) c.drawLine(z.centerX(), z.centerY() - 15 * u, z.centerX(), z.centerY() + 15 * u, p);
 			}
 		}
-		float sr = (walking ? 36 : 48) * u;
-		if (viewing) bSos.setEmpty();
+		if (scr == S_TRAIL) bSos.setEmpty();
 		else {
-		bSos.set(m, (land ? bot : sTop) - 14 * u - 2 * sr, m + 2 * sr, (land ? bot : sTop) - 14 * u);
-		fill(SOS_RED);
-		c.drawCircle(bSos.centerX(), bSos.centerY(), sr, p);
-		text(c, "SOS", bSos.centerX(), bSos.centerY(), sr * 0.62f, 0xFFFFFFFF, true, Paint.Align.CENTER);
-		if (!walking) {
-			String sl = Tr.t("Emergency navigation", "Navigare de urgență");
-			float ts = 27 * u, tw = width(sl, ts, true) + 36 * u;
-			RectF pill = new RectF(bSos.right + 12 * u, bSos.centerY() - 26 * u, bSos.right + 12 * u + tw, bSos.centerY() + 26 * u);
-			fill(bg);
-			c.drawRoundRect(pill, 26 * u, 26 * u, p);
-			stroke(Glass.edge(dark), 2 * u);
-			c.drawRoundRect(pill, 26 * u, 26 * u, p);
-			text(c, sl, pill.centerX(), pill.centerY(), ts, ink, true, Paint.Align.CENTER);
-		}
+			float sr = (ret ? 36 : 48) * ug;
+			bSos.set(m, (land ? bot : sTop) - 14 * ug - 2 * sr, m + 2 * sr, (land ? bot : sTop) - 14 * ug);
+			fill(SOS_RED);
+			c.drawCircle(bSos.centerX(), bSos.centerY(), sr, p);
+			text(c, "SOS", bSos.centerX(), bSos.centerY(), sr * 0.62f, 0xFFFFFFFF, true, Paint.Align.CENTER);
 		}
 		// the lower sheet
 		fill(Glass.alpha(dark ? 0xFF0F1830 : 0xFFF4F8FC, 0.97f));
 		c.drawRoundRect(box, 40 * u, 40 * u, p);
 		stroke(Glass.edge(dark), 2 * u);
 		c.drawRoundRect(box, 40 * u, 40 * u, p);
-		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 26 * u;
-		if (walking) {
-			String d1 = g.arrived ? Tr.t("You have arrived", "Ai ajuns") : dist(g.remaining);
-			float ds = fit(d1, 70 * u, true, w * 0.5f);
-			text(c, d1, x, y + 46 * u, ds, ink, true, Paint.Align.LEFT);
-			if (!g.arrived) text(c, NavGuide.walk(g.remaining), x + width(d1, ds, true) + 18 * u, y + 56 * u, 36 * u, dim, true, Paint.Align.LEFT);
-			String to = destName;
-			float tw = w - width(d1, ds, true) - 160 * u;
-			if (tw > 120 * u) text(c, to, x + w, y + 46 * u, fit(to, 29 * u, false, tw), dim, false, Paint.Align.RIGHT);
-			y += 112 * u;
-			float bh = 100 * u, bw2 = (w - 18 * u) / 2;
-			bOff.set(x, y, x + bw2, y + bh);
-			bStop.set(x + bw2 + 18 * u, y, x + w, y + bh);
-			pillButton(c, bOff, NavService.running() ? Tr.t("Screen off: on", "Ecran stins: pornit") : Tr.t("Screen off", "Ecran stins"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
-			pillButton(c, bStop, Tr.t("Stop the guidance", "Oprește ghidarea"), u, red, 0, red, red);
-		} else if (haveDest) {
-			text(c, Tr.t("WALKING WAY", "TRASEU PE JOS"), x, y + 12 * u, 26 * u, dim, true, Paint.Align.LEFT);
-			y += 34 * u;
-			if (destWorking) {
-				text(c, Tr.t("Working out the way…", "Se calculează traseul…"), x, y + 60 * u, 44 * u, ink, true, Paint.Align.LEFT);
-				y += 130 * u;
-			} else if (destRoute != null) {
-				String d1 = dist(destRoute.meters);
-				float ds = fit(d1, 84 * u, true, w * 0.55f);
-				text(c, d1, x, y + 48 * u, ds, ink, true, Paint.Align.LEFT);
-				text(c, NavGuide.walk(destRoute.meters), x + width(d1, ds, true) + 18 * u, y + 58 * u, 38 * u, dim, true, Paint.Align.LEFT);
-				String via = viaLine() + (NetJob.online(getContext()) ? "" : " · " + Tr.t("no internet", "fără internet"));
-				text(c, via, x, y + 118 * u, fit(via, 28 * u, false, w), dim, false, Paint.Align.LEFT);
-				y += 158 * u;
-				bGo.set(x, y, x + w, y + 104 * u);
-				pillButton(c, bGo, Tr.t("Start the guidance", "Pornește ghidarea"), u, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
-				y += 104 * u + 16 * u;
-			} else {
-				double km = CompassPanel.km(lat, lon, destLa, destLo);
-				String l1 = Tr.t("No way found on the roads on the phone", "Niciun traseu pe drumurile din telefon");
-				text(c, l1, x, y + 40 * u, fit(l1, 36 * u, true, w), ink, true, Paint.Align.LEFT);
-				String l2 = Tr.t("Straight line: ", "Linie dreaptă: ") + "≈ " + dist(km * 1000) + " · " + CompassPanel.dir8(CompassPanel.bearing(lat, lon, destLa, destLo));
-				text(c, l2, x, y + 96 * u, fit(l2, 30 * u, false, w), dim, false, Paint.Align.LEFT);
-				y += 150 * u;
-			}
-			float bh = 92 * u, bw2 = (w - 18 * u) / 2;
-			bSave.set(x, y, x + bw2, y + bh);
-			bSend2.set(x + bw2 + 18 * u, y, x + w, y + bh);
-			pillButton(c, bSave, savedDest() != null ? Tr.t("Delete the place", "Șterge locul") : Tr.t("Save the place", "Salvează locul"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
-			pillButton(c, bSend2, Tr.t("Send the position", "Trimite poziția"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
-		} else {
-			text(c, viewing ? Tr.t("THE MAP OF", "HARTA LOCALITĂȚII") : Tr.t("YOU ARE ON", "EȘTI PE"), x, y + 12 * u, 26 * u, dim, true, Paint.Align.LEFT);
-			String sn = viewing ? viewName : street.length() > 0 ? street : townHere().length() > 0 ? townHere() : Double.isNaN(lat) ? Tr.t("Waiting for the GPS…", "Aștept GPS…") : Tr.t("Position found", "Poziție găsită");
-			text(c, sn, x, y + 78 * u, fit(sn, 64 * u, true, w), ink, true, Paint.Align.LEFT);
+		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 26 * su;
+		float bh = 92 * su, gapB = 16 * su;
+		if (scr == S_POS) {
+			text(c, Tr.t("YOU ARE ON", "EȘTI PE"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
+			String sn = street.length() > 0 ? street : townHere().length() > 0 ? townHere() : Double.isNaN(lat) ? Tr.t("Waiting for the GPS…", "Aștept GPS…") : Tr.t("Position found", "Poziție găsită");
+			text(c, sn, x, y + 78 * su, fit(sn, 64 * su, true, w), ink, true, Paint.Align.LEFT);
 			StringBuilder sub = new StringBuilder();
 			if (street.length() > 0 && townHere().length() > 0) sub.append(townHere());
 			if (!townOnly && !Float.isNaN(acc)) sub.append(sub.length() > 0 ? " · " : "").append("±").append(Math.round(imperial ? acc * 3.28084 : acc)).append(imperial ? " ft" : " m");
 			if (!townOnly && speed >= 1) sub.append(sub.length() > 0 ? " · " : "").append(Math.round(imperial ? speed * 0.621371f : speed)).append(imperial ? " mph" : " km/h");
-			if (viewing) sub.append(Tr.t("you are not here · the blue button takes you to your position", "nu ești aici · butonul albastru te duce la poziția ta"));
-			else if (mode == 1) sub.append(sub.length() > 0 ? " · " : "").append(Tr.t("the map follows you", "harta te urmează"));
-			text(c, sub.toString(), x, y + 132 * u, fit(sub.toString(), 28 * u, false, w), dim, false, Paint.Align.LEFT);
-			y = box.bottom - 26 * u - 88 * u;
-			if (has && viewing) {
-				bHotel.setEmpty();
-				bCar.setEmpty();
-				bSave.setEmpty();
-			} else if (has) {
-				float cw = (w - 3 * 14 * u) / 3.6f;
-				bHotel.set(x, y, x + cw, y + 88 * u);
-				bCar.set(bHotel.right + 14 * u, y, bHotel.right + 14 * u + cw, y + 88 * u);
-				bSave.set(x + w - cw * 1.2f, y, x + w, y + 88 * u);
-				pillButton(c, bHotel, Tr.t("Hotel", "Hotel"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
-				pillButton(c, bCar, Tr.t("Car", "Mașina"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
-				pillButton(c, bSave, Tr.t("Save", "Salvează"), u, ink, Glass.card(dark), Glass.edge(dark), ink);
+			if (Relief.has(ctx) && !Double.isNaN(lat)) {
+				double hgt = Relief.height(ctx, lat, lon);
+				if (!Double.isNaN(hgt)) sub.append(sub.length() > 0 ? " · " : "").append(Tr.t("altitude ", "altitudine ")).append(Math.round(imperial ? hgt * 3.28084 : hgt)).append(imperial ? " ft" : " m");
+			}
+			if (mode == 1) sub.append(sub.length() > 0 ? " · " : "").append(Tr.t("the map follows you", "harta te urmează"));
+			text(c, sub.toString(), x, y + 128 * su, fit(sub.toString(), 28 * su, false, w), dim, false, Paint.Align.LEFT);
+			String co = Double.isNaN(lat) ? "–" : String.format(Locale.US, "%.5f° %s  %.5f° %s", Math.abs(lat), lat >= 0 ? "N" : "S", Math.abs(lon), lon >= 0 ? "E" : (Tr.ro() ? "V" : "W")).replace('.', Tr.dot());
+			RectF gb = new RectF(x, y + 152 * su, x + w, y + 152 * su + 100 * su);
+			stroke(Glass.edge(dark), 2 * u);
+			c.drawRoundRect(gb, 24 * su, 24 * su, p);
+			text(c, Tr.t("GPS COORDINATES", "COORDONATE GPS"), gb.left + 24 * su, gb.top + 28 * su, 22 * su, dim, true, Paint.Align.LEFT);
+			text(c, co, gb.left + 24 * su, gb.top + 70 * su, fit(co, 42 * su, true, gb.width() - 48 * su), ink, true, Paint.Align.LEFT);
+			y = gb.bottom + gapB;
+			bGoNav.set(x, y, x + w, y + 104 * su);
+			pillButton(c, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
+			y += 104 * su + gapB;
+			bTrailBtn.set(x, y, x + w, y + bh);
+			boolean have = npts > 0;
+			pillButton(c, bTrailBtn, have ? fmt("My trail · %s points", "Urma mea · %s puncte", npts) : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă"), su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
+			y += bh + gapB;
+			bZone.set(x, y, x + w, y + bh);
+			boolean cov = !Double.isNaN(lat) && Relief.covers(ctx, lat, lon);
+			String zt;
+			int zc = dim;
+			if (Relief.working) zt = fmt("Saving the zone… %s of %s · %s", "Salvez zona… %s din %s · %s", Relief.done, Relief.total, mb(Relief.bytes));
+			else if (Relief.failed) {
+				zt = Tr.t("The zone could not be saved · try again", "Zona nu s-a putut salva · încearcă din nou");
+				zc = warn;
+			} else if (cov) zt = fmt("Zone saved · %s km · %s", "Zonă salvată · %s km · %s", Math.round("mountain".equals(Relief.result) ? Relief.MOUNTAIN_KM : Relief.PLAIN_KM), mb(Relief.size(ctx)));
+			else {
+				zt = Double.isNaN(lat) ? Tr.t("Save the zone (offline)", "Salvează zona (fără internet)") : fmt("Save the zone · about %s", "Salvează zona · circa %s", mb(Relief.tiles(lat, lon, Relief.PLAIN_KM).size() * 122000L));
+				zc = ink;
+			}
+			pillButton(c, bZone, zt, su, zc, Glass.card(dark), cov ? okc : Glass.edge(dark), 0);
+			if (box.bottom - y - bh > 40 * su) text(c, Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), x, y + bh + 36 * su, fit(Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), 25 * su, false, w), dim, false, Paint.Align.LEFT);
+		} else if (scr == S_TRAIL || scr == S_STOP) {
+			text(c, scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
+			String km = tl == null ? "0" : dist(tl.meters());
+			String big = fmt("%s points · %s", "%s puncte · %s", npts, km);
+			text(c, big, x, y + 74 * su, fit(big, 60 * su, true, w), ink, true, Paint.Align.LEFT);
+			y += 132 * su;
+			if (scr == S_TRAIL) {
+				String s2 = npts == 0 ? "" : fmt("from %s · last point %s", "din %s · ultimul punct %s", hhmm(tl.pts.get(0).time), ago(tl.pts.get(npts - 1).time));
+				text(c, s2, x, y, fit(s2, 29 * su, false, w), dim, false, Paint.Align.LEFT);
+				y += 50 * su;
+				// the legend: a point, a gap
+				float lx = x;
+				fill(teal);
+				c.drawCircle(lx + 14 * su, y - 8 * su, 14 * su, p);
+				String l1 = Tr.t("saved point", "punct salvat");
+				text(c, l1, lx + 40 * su, y, 25 * su, dim, false, Paint.Align.LEFT);
+				lx += 40 * su + width(l1, 25 * su, false) + 36 * su;
+				p.setPathEffect(new android.graphics.DashPathEffect(new float[] { 4 * su, 12 * su }, 0));
+				stroke(warn, 6 * su);
+				p.setStrokeCap(Paint.Cap.ROUND);
+				c.drawLine(lx, y - 8 * su, lx + 56 * su, y - 8 * su, p);
+				p.setPathEffect(null);
+				text(c, Tr.t("gap (navigation off)", "gol (navigare oprită)"), lx + 70 * su, y, fit(Tr.t("gap (navigation off)", "gol (navigare oprită)"), 25 * su, false, x + w - lx - 70 * su), dim, false, Paint.Align.LEFT);
+				y = box.bottom - 26 * su - bh;
+				float bw2 = (w - 18 * su) / 2;
+				bTrailClose.set(x, y, x + bw2, y + bh);
+				bTrailDel.set(x + bw2 + 18 * su, y, x + w, y + bh);
+				pillButton(c, bTrailClose, Tr.t("Close", "Închide"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
+				pillButton(c, bTrailDel, Tr.t("Delete the trail", "Șterge urma"), su, red, 0, red, 0);
 			} else {
-				boolean can = !NavFetch.busy() && NetJob.online(getContext());
-				bGet.set(x, y, x + w, y + 88 * u);
-				if (can) pillButton(c, bGet, Tr.t("Download the map of this area", "Descarcă harta zonei"), u, accent, Glass.card(dark), accent, accent);
-				else {
-					bGet.setEmpty();
-					String tx = Tr.t("The map comes by itself when there is internet.", "Harta vine singură când apare internet.");
-					text(c, tx, x, y + 44 * u, fit(tx, 28 * u, false, w), dim, false, Paint.Align.LEFT);
+				String s2 = npts == 0 ? Tr.t("No point saved.", "Niciun punct salvat.") : fmt("Last point %s. No points were saved while the navigation was off (dotted line).", "Ultimul punct %s. Cât timp navigarea a fost oprită nu s-au salvat puncte (linie punctată).", ago(tl.pts.get(npts - 1).time));
+				List<String> l2 = wrap(s2, 28 * su, false, w);
+				for (int i = 0; i < l2.size() && i < 3; i++) text(c, l2.get(i), x, y + i * 36 * su, 28 * su, dim, false, Paint.Align.LEFT);
+				y = box.bottom - 26 * su - 3 * bh - 2 * gapB - 44 * su;
+				bCont.set(x, y, x + w, y + 104 * su);
+				pillButton(c, bCont, Tr.t("Continue", "Continuă"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
+				y += 104 * su + gapB;
+				float bw2 = (w - 18 * su) / 2;
+				bNew.set(x, y, x + bw2, y + bh);
+				bTrailBtn.set(x + bw2 + 18 * su, y, x + w, y + bh);
+				pillButton(c, bNew, Tr.t("Start a new one", "Începe una nouă"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
+				pillButton(c, bTrailBtn, Tr.t("My trail", "Urma mea"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
+				String nt = Tr.t("\"Start a new one\" keeps the old trail. Only you can delete it.", "„Începe una nouă” păstrează urma veche. Doar tu o poți șterge.");
+				text(c, nt, x, y + bh + 40 * su, fit(nt, 25 * su, false, w), dim, false, Paint.Align.LEFT);
+			}
+		} else {
+			// the way back
+			text(c, Tr.t("TARGET · YOUR TRAIL", "ȚINTĂ · URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
+			Trail.Pt tp = rt.trail.pts.get(rt.target);
+			String t1 = Nav.pointName(rt.target).substring(0, 1).toUpperCase(Locale.getDefault()) + Nav.pointName(rt.target).substring(1) + " · " + hhmm(tp.time);
+			text(c, t1, x, y + 70 * su, fit(t1, 54 * su, true, w), ink, true, Paint.Align.LEFT);
+			double rem = Double.isNaN(lat) ? 0 : rt.remaining(lat, lon);
+			String d1 = rt.state == TrailReturn.ARRIVED ? "" : dist(rem);
+			float ds = fit(d1, 66 * su, true, w * 0.5f);
+			if (d1.length() > 0) {
+				text(c, d1, x, y + 150 * su, ds, ink, true, Paint.Align.LEFT);
+				text(c, NavGuide.walk(rem), x + width(d1, ds, true) + 18 * su, y + 150 * su, 36 * su, dim, true, Paint.Align.LEFT);
+				text(c, Nav.roadLeg ? Tr.t("on roads", "pe drum") : Tr.t("straight line", "linie dreaptă"), x, y + 190 * su, 26 * su, dim, false, Paint.Align.LEFT);
+			}
+			// the points on the way: 4 → 3 → 2
+			float cx = x;
+			float cy = y + 250 * su;
+			text(c, Tr.t("On the way:", "Pe drum:"), cx, cy, 26 * su, dim, false, Paint.Align.LEFT);
+			cx += width(Tr.t("On the way:", "Pe drum:"), 26 * su, false) + 16 * su;
+			int from = rt.from, to = rt.target, count = from - to + 1;
+			int[] show = new int[Math.min(count, 5)];
+			for (int i = 0; i < show.length; i++) show[i] = from - i;
+			if (count > 5) show[show.length - 1] = to;
+			for (int i = 0; i < show.length; i++) {
+				int idx = show[i];
+				boolean done = rt.passed >= 0 && idx >= rt.passed && idx != to || rt.state == TrailReturn.ARRIVED;
+				String lab = (done ? "✓ " : "") + idx;
+				float cw = width(lab, 30 * su, true) + 36 * su;
+				if (cx + cw > x + w) break;
+				RectF chip = new RectF(cx, cy - 34 * su, cx + cw, cy + 14 * su);
+				fill(done ? alpha(okc, 0.16f) : Glass.card(dark));
+				c.drawRoundRect(chip, 24 * su, 24 * su, p);
+				stroke(idx == to ? ink : done ? okc : Glass.edge(dark), (idx == to ? 3 : 2) * u);
+				c.drawRoundRect(chip, 24 * su, 24 * su, p);
+				text(c, lab, chip.centerX(), chip.centerY(), 30 * su, done ? okc : ink, true, Paint.Align.CENTER);
+				cx += cw + 6 * su;
+				if (i < show.length - 1) {
+					text(c, "→", cx + 10 * su, cy - 6 * su, 26 * su, dim, false, Paint.Align.CENTER);
+					cx += 26 * su;
 				}
 			}
+			y = box.bottom - 26 * su - bh;
+			float bw2 = (w - 18 * su) / 2;
+			bQuiet.set(x, y, x + bw2, y + bh);
+			bStop.set(x + bw2 + 18 * su, y, x + w, y + bh);
+			pillButton(c, bQuiet, Tr.t("Screen off", "Ecran stins"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
+			pillButton(c, bStop, Tr.t("Stop going back", "Oprește întoarcerea"), su, red, 0, red, 0);
 		}
 	}
 
@@ -1741,400 +2011,102 @@ final class NavPanel extends View {
 		text(c, label, r.centerX(), r.centerY(), fit(label, 34 * u, true, r.width() - 36 * u), text, true, Paint.Align.CENTER);
 	}
 
-	/** Taps of the map's own parts; true when the tap was used (the round buttons and the download go on in onTouchEvent). */
+	private boolean trailFromNav;
+	private int prevScr;
+
+	private void openTrail(boolean fromNav) {
+		Context ctx = getContext();
+		if (!Nav.hasTrail(ctx)) {
+			toast(Tr.t("No trail yet: it starts when you press the navigation.", "Nicio urmă încă: pornește odată cu navigarea."));
+			return;
+		}
+		trailFromNav = fromNav;
+		prevScr = scr;
+		ordinary = true;
+		scr = S_TRAIL;
+		mode = 0;
+		zoom = 1;
+		Log.i(ctx, "URMA", "urma deschisă pe hartă: " + Nav.trail.size() + " puncte");
+		invalidate();
+	}
+
+	/** Taps of the map's own parts; true when the tap was used (the round buttons go on in onTouchEvent). */
 	private boolean tapOrdinary(float x, float y) {
 		Context ctx = getContext();
 		if (bClose.contains(x, y)) {
-			if (walk || !Double.isNaN(destLa)) {
-				clearDest();
-				Log.i(ctx, "HARTA", "traseul închis");
+			if (scr == S_TRAIL) {
+				if (trailFromNav) ordinary = false;
+				else scr = prevScr == S_TRAIL ? S_POS : prevScr;
+				invalidate();
+			} else if (scr == S_STOP) {
+				scr = S_POS;
 				invalidate();
 			} else hide();
 			return true;
 		}
-		if (bHome.contains(x, y) || bIn.contains(x, y) || bOut.contains(x, y) || bGet.contains(x, y)) return false;
-		if (bSearch.contains(x, y)) {
-			openSearch();
+		if (bHome.contains(x, y) || bIn.contains(x, y) || bOut.contains(x, y)) return false;
+		if (bSos.contains(x, y) || bGoNav.contains(x, y)) {
+			Log.i(ctx, "HARTA", bSos.contains(x, y) ? "SOS: navigarea de urgență" : "navigare spre cea mai apropiată localitate");
+			startNav();
 			return true;
 		}
-		if (bSos.contains(x, y)) {
-			ordinary = false;
-			Log.i(ctx, "HARTA", "SOS: navigarea de urgență");
+		if (bTrailBtn.contains(x, y)) {
+			openTrail(false);
+			return true;
+		}
+		if (bZone.contains(x, y)) {
+			saveZone();
+			return true;
+		}
+		if (bTrailClose.contains(x, y)) {
+			if (trailFromNav) ordinary = false;
+			else scr = prevScr == S_TRAIL ? S_POS : prevScr;
 			invalidate();
 			return true;
 		}
-		if (bHotel.contains(x, y)) {
-			quickPlace(Tr.t("Hotel", "Hotel"));
+		if (bTrailDel.contains(x, y)) {
+			dialog().setTitle(Tr.t("Delete the trail?", "Ștergi urma?")).setMessage(Tr.t("All the points saved on this trail are lost.", "Toate punctele salvate ale acestei urme se pierd."))
+					.setPositiveButton(Tr.t("Delete", "Șterge"), new android.content.DialogInterface.OnClickListener() {
+						public void onClick(android.content.DialogInterface d, int w) {
+							Nav.deleteTrail(getContext());
+							Log.i(getContext(), "URMA", "urma ștearsă de utilizator");
+							scr = S_POS;
+							ordinary = !NavService.running();
+							if (NavService.running()) ordinary = false;
+							invalidate();
+						}
+					}).setNegativeButton(Tr.t("Cancel", "Renunță"), null).show();
 			return true;
 		}
-		if (bCar.contains(x, y)) {
-			quickPlace(Tr.t("Car", "Mașina"));
+		if (bCont.contains(x, y)) {
+			begin(false);
 			return true;
 		}
-		if (bSave.contains(x, y)) {
-			MapPlaces.Place sd = !Double.isNaN(destLa) ? savedDest() : null;
-			if (sd != null) confirmDelete(sd.name, new Runnable() {
-				public void run() {
-					invalidate();
-				}
-			});
-			else askName();
+		if (bNew.contains(x, y)) {
+			begin(true);
 			return true;
 		}
-		if (bGo.contains(x, y)) {
-			if (destRoute != null) {
-				walk = true;
-				mode = 1;
-				fixedMpp = 0.9f;
-				Log.i(ctx, "HARTA", "ghidare pe jos pornită spre " + destName);
-			}
-			invalidate();
-			return true;
-		}
-		if (bOff.contains(x, y)) {
-			if (NavService.running()) {
-				NavService.end(ctx);
-				Nav.guide = null;
-				Nav.guiding = "";
-			} else if (destRoute != null) {
-				Nav.followRoute(destRoute, destName);
-				NavService.begin(ctx.getApplicationContext());
-				if (!Locator.background(ctx)) android.widget.Toast.makeText(ctx, Tr.t("For the guidance with the screen off, allow the location all the time (Settings › Permissions).",
-						"Pentru ghidarea cu ecranul stins permite locația tot timpul (Setări › Permisiuni)."), android.widget.Toast.LENGTH_LONG).show();
-			}
-			postDelayed(again, 600);
-			invalidate();
+		if (bQuiet.contains(x, y)) {
+			toast(Tr.t("You can switch the screen off: the navigation goes on and the GPS sleeps between checks.", "Poți stinge ecranul: navigarea merge în fundal, iar GPS-ul doarme între verificări."));
 			return true;
 		}
 		if (bStop.contains(x, y)) {
-			clearDest();
-			Log.i(ctx, "HARTA", "ghidare oprită");
-			invalidate();
+			endReturn();
 			return true;
 		}
-		if (bSend2.contains(x, y)) {
-			send();
+		if (scr == S_TRAIL) for (Object[] h : ptHit) if (((RectF) h[0]).contains(x, y)) {
+			chooseReturn((Integer) h[1]);
 			return true;
 		}
-		if (box.contains(x, y)) return true;
-		if (!walk && !Nav.ways.isEmpty() && map.contains(x, y) && !Double.isNaN(mLa)) {
-			double la = mLa - (y - map.centerY()) * mpp / 110540, lo = mLo + (x - map.centerX()) * mpp / (111320 * mCos);
-			String n = Nav.streetAt(la, lo);
-			chooseDest(n.length() > 0 ? n : Tr.t("Chosen place", "Loc ales"), la, lo);
-			return true;
-		}
-		return false;
-	}
-
-	private void toast(String s) {
-		android.widget.Toast.makeText(getContext(), s, android.widget.Toast.LENGTH_SHORT).show();
-	}
-
-	/** Hotel / Car: saved here when not saved yet, else the way to it. */
-	private void quickPlace(String name) {
-		Context ctx = getContext();
-		MapPlaces.Place pl = MapPlaces.find(ctx, name);
-		if (pl != null) {
-			chooseDest(pl.name, pl.lat, pl.lon);
-			return;
-		}
-		if (Double.isNaN(lat) || townOnly) {
-			toast(Tr.t("Waiting for the GPS position…", "Aștept poziția GPS…"));
-			return;
-		}
-		MapPlaces.save(ctx, name, lat, lon);
-		Log.i(ctx, "HARTA", "loc salvat: " + name);
-		toast(name + " " + Tr.t("saved here", "salvat aici"));
-		invalidate();
-	}
-
-	/** v2.332: the saved place that is the chosen one (same name and the same spot), else null. */
-	private MapPlaces.Place savedDest() {
-		if (Double.isNaN(destLa)) return null;
-		MapPlaces.Place pl = MapPlaces.find(getContext(), destName);
-		return pl != null && Math.abs(pl.lat - destLa) < 0.0003 && Math.abs(pl.lon - destLo) < 0.0003 ? pl : null;
-	}
-
-	/** v2.332 (Viorel 25.12): a saved place is deleted only after a question, also the Hotel and the Car. */
-	private void confirmDelete(final String name, final Runnable after) {
-		final Context ctx = getContext();
-		dialog().setTitle(Tr.t("Delete the place?", "Ștergi locul?")).setMessage(name)
-				.setPositiveButton(Tr.t("Delete", "Șterge"), new android.content.DialogInterface.OnClickListener() {
-					public void onClick(android.content.DialogInterface d, int w) {
-						MapPlaces.delete(ctx, name);
-						Log.i(ctx, "HARTA", "loc salvat șters: " + name);
-						toast(name + " " + Tr.t("deleted", "șters"));
-						if (!Double.isNaN(destLa) && Warnings.fold(destName).equals(Warnings.fold(name))) clearDest();
-						after.run();
-					}
-				}).setNegativeButton(Tr.t("Cancel", "Renunță"), null).show();
-	}
-
-	/** A small bin drawn on a view, for the saved places in the search list. */
-	private final class Bin extends View {
-		private final Paint bp = new Paint(Paint.ANTI_ALIAS_FLAG);
-
-		Bin(Context c) {
-			super(c);
-			setContentDescription(Tr.t("Delete the place", "Șterge locul"));
-		}
-
-		@Override
-		protected void onDraw(Canvas c) {
-			float w = getWidth(), h = getHeight(), s = Math.min(w, h) / 48f;
-			bp.setStyle(Paint.Style.STROKE);
-			bp.setStrokeWidth(2.4f * s);
-			bp.setStrokeCap(Paint.Cap.ROUND);
-			bp.setStrokeJoin(Paint.Join.ROUND);
-			bp.setColor(0xFFD04040);
-			float cx = w / 2, cy = h / 2;
-			c.drawLine(cx - 11 * s, cy - 9 * s, cx + 11 * s, cy - 9 * s, bp);
-			c.drawLine(cx - 4 * s, cy - 9 * s, cx - 4 * s, cy - 13 * s, bp);
-			c.drawLine(cx + 4 * s, cy - 9 * s, cx + 4 * s, cy - 13 * s, bp);
-			c.drawLine(cx - 4 * s, cy - 13 * s, cx + 4 * s, cy - 13 * s, bp);
-			android.graphics.Path q = new android.graphics.Path();
-			q.moveTo(cx - 8 * s, cy - 9 * s);
-			q.lineTo(cx - 7 * s, cy + 13 * s);
-			q.lineTo(cx + 7 * s, cy + 13 * s);
-			q.lineTo(cx + 8 * s, cy - 9 * s);
-			c.drawPath(q, bp);
-			c.drawLine(cx - 3 * s, cy - 4 * s, cx - 3 * s, cy + 8 * s, bp);
-			c.drawLine(cx + 3 * s, cy - 4 * s, cx + 3 * s, cy + 8 * s, bp);
-		}
+		return box.contains(x, y);
 	}
 
 	private android.app.AlertDialog.Builder dialog() {
 		return new android.app.AlertDialog.Builder(getContext(), dark ? android.R.style.Theme_Material_Dialog_Alert : android.R.style.Theme_Material_Light_Dialog_Alert);
 	}
 
-	/** Save (the place chosen, else the phone's place) under a name the user types. */
-	private void askName() {
-		final double la = !Double.isNaN(destLa) ? destLa : lat, lo = !Double.isNaN(destLa) ? destLo : lon;
-		if (Double.isNaN(la)) {
-			toast(Tr.t("Waiting for the GPS position…", "Aștept poziția GPS…"));
-			return;
-		}
-		final android.widget.EditText ed = new android.widget.EditText(getContext());
-		ed.setSingleLine(true);
-		ed.setFilters(new android.text.InputFilter[] { new android.text.InputFilter.LengthFilter(25) });
-		ed.setHint(Tr.t("Name (25 letters at most)", "Nume (cel mult 25 de litere)"));
-		ed.setText(!Double.isNaN(destLa) ? destName : "");
-		ed.setSelectAllOnFocus(true);
-		android.widget.FrameLayout f = new android.widget.FrameLayout(getContext());
-		int pad = (int) (22 * dp);
-		f.setPadding(pad, pad / 2, pad, 0);
-		f.addView(ed);
-		dialog().setTitle(Tr.t("Save the place", "Salvează locul")).setView(f)
-				.setPositiveButton(Tr.t("Save", "Salvează"), new android.content.DialogInterface.OnClickListener() {
-					public void onClick(android.content.DialogInterface d, int w) {
-						String n = ed.getText().toString().trim();
-						if (n.length() == 0) return;
-						MapPlaces.save(getContext(), n, la, lo);
-						Log.i(getContext(), "HARTA", "loc salvat: " + n);
-						toast(n + " " + Tr.t("saved", "salvat"));
-						invalidate();
-					}
-				}).setNegativeButton(Tr.t("Cancel", "Renunță"), null).show();
-	}
-
-	private static final class Hit {
-		String name, sub, fold;
-		double la, lo, d;
-		int kind;
-	}
-
-	private List<Hit> streetIdx;
-	private List<NavRoute.Way> streetIdxFor;
-
-	/** One entry per street name of the roads on the phone, with the point of it nearest to the phone (built once per set of roads). */
-	private List<Hit> streets() {
-		List<NavRoute.Way> ws = Nav.ways;
-		if (streetIdx != null && streetIdxFor == ws) return streetIdx;
-		java.util.Map<String, Hit> best = new java.util.HashMap<String, Hit>();
-		double cos = Math.cos(Math.toRadians(lat));
-		for (int i = 0; i < ws.size(); i++) {
-			NavRoute.Way y = ws.get(i);
-			if (y.name == null || y.name.length() < 2) continue;
-			for (int j = 0; j < y.lat.length; j += 2) {
-				double d = Math.hypot((y.lat[j] - lat) * 110540, (y.lon[j] - lon) * 111320 * cos);
-				String key = y.name;
-				Hit h = best.get(key);
-				if (h == null) {
-					h = new Hit();
-					h.name = y.name;
-					h.fold = Warnings.fold(y.name);
-					h.d = Double.MAX_VALUE;
-					h.kind = 1;
-					best.put(key, h);
-				}
-				if (d < h.d) {
-					h.d = d;
-					h.la = y.lat[j];
-					h.lo = y.lon[j];
-				}
-			}
-		}
-		List<Hit> l = new ArrayList<Hit>(best.values());
-		String here = townHere();
-		for (Hit h : l) h.sub = here;
-		streetIdx = l;
-		streetIdxFor = ws;
-		return l;
-	}
-
-	private List<Hit> find(String q) {
-		Context ctx = getContext();
-		String f = Warnings.fold(q.trim());
-		List<Hit> out = new ArrayList<Hit>();
-		for (MapPlaces.Place pl : MapPlaces.all(ctx)) {
-			if (f.length() > 0 && !Warnings.fold(pl.name).contains(f)) continue;
-			Hit h = new Hit();
-			h.name = pl.name;
-			h.la = pl.lat;
-			h.lo = pl.lon;
-			h.kind = 0;
-			h.d = Double.isNaN(lat) ? 0 : CompassPanel.km(lat, lon, pl.lat, pl.lon) * 1000;
-			h.sub = Tr.t("Saved place", "Loc salvat");
-			out.add(h);
-		}
-		if (f.length() < 2 || Double.isNaN(lat)) return out;
-		List<Hit> st = new ArrayList<Hit>();
-		for (Hit h : streets()) if (h.fold.contains(f)) st.add(h);
-		java.util.Collections.sort(st, new java.util.Comparator<Hit>() {
-			public int compare(Hit a, Hit b) {
-				return Double.compare(a.d, b.d);
-			}
-		});
-		for (int i = 0; i < st.size() && i < 7; i++) {
-			Hit h = st.get(i);
-			Hit n = new Hit();
-			n.name = h.name;
-			n.la = h.la;
-			n.lo = h.lo;
-			n.d = h.d;
-			n.kind = 1;
-			n.sub = Tr.t("Street", "Stradă") + (h.sub.length() > 0 ? " · " + h.sub : "");
-			out.add(n);
-		}
-		List<Hit> tw = new ArrayList<Hit>();
-		List<Cities.City> all = new ArrayList<Cities.City>();
-		if (cities != null) all.addAll(cities.nearest(lat, lon, 600));
-		all.addAll(Places.nearest(ctx, lat, lon, 600));
-		for (Cities.City cy : all) {
-			if (!Warnings.fold(cy.name).contains(f)) continue;
-			boolean dup = false;
-			for (Hit o : tw) dup |= o.fold.equals(Warnings.fold(cy.name)) && Math.abs(o.la - cy.lat) < 0.05;
-			if (dup) continue;
-			Hit h = new Hit();
-			h.name = cy.name;
-			h.fold = Warnings.fold(cy.name);
-			h.la = cy.lat;
-			h.lo = cy.lon;
-			h.d = CompassPanel.km(lat, lon, cy.lat, cy.lon) * 1000;
-			h.kind = 2;
-			h.sub = Tr.t("Place", "Localitate") + " · " + cy.country.toUpperCase(Locale.US);
-			tw.add(h);
-		}
-		java.util.Collections.sort(tw, new java.util.Comparator<Hit>() {
-			public int compare(Hit a, Hit b) {
-				return Double.compare(a.d, b.d);
-			}
-		});
-		for (int i = 0; i < tw.size() && i < 5; i++) out.add(tw.get(i));
-		return out;
-	}
-
-	/** The search box: saved places, streets of the roads on the phone, places; none of it needs internet. */
-	private void openSearch() {
-		final Context ctx = getContext();
-		if (Double.isNaN(lat)) {
-			toast(Tr.t("Waiting for the GPS position…", "Aștept poziția GPS…"));
-			return;
-		}
-		Log.i(ctx, "HARTA", "căutare deschisă");
-		final android.widget.LinearLayout col = new android.widget.LinearLayout(ctx);
-		col.setOrientation(android.widget.LinearLayout.VERTICAL);
-		int pad = (int) (20 * dp);
-		col.setPadding(pad, pad / 2, pad, 0);
-		final android.widget.EditText ed = new android.widget.EditText(ctx);
-		ed.setSingleLine(true);
-		ed.setHint(Tr.t("Search a street or a place", "Caută stradă sau localitate"));
-		ed.setImeOptions(android.view.inputmethod.EditorInfo.IME_FLAG_NO_EXTRACT_UI | android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH);
-		col.addView(ed);
-		final android.widget.ListView lv = new android.widget.ListView(ctx);
-		final List<Hit> shown = new ArrayList<Hit>();
-		final Runnable[] again2 = new Runnable[1];
-		final android.widget.ArrayAdapter<String> ad = new android.widget.ArrayAdapter<String>(ctx, android.R.layout.simple_list_item_2, android.R.id.text1, new ArrayList<String>()) {
-			@Override
-			public View getView(int i, View v, android.view.ViewGroup parent) {
-				final Hit h = shown.get(i);
-				android.widget.LinearLayout row = new android.widget.LinearLayout(ctx);
-				row.setOrientation(android.widget.LinearLayout.HORIZONTAL);
-				row.setGravity(android.view.Gravity.CENTER_VERTICAL);
-				View r = super.getView(i, null, parent);
-				((android.widget.TextView) r.findViewById(android.R.id.text1)).setText(h.name);
-				((android.widget.TextView) r.findViewById(android.R.id.text2)).setText(h.sub + " · " + dist(h.d));
-				row.addView(r, new android.widget.LinearLayout.LayoutParams(0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-				if (h.kind == 0) {
-					Bin b = new Bin(ctx);
-					b.setOnClickListener(new View.OnClickListener() {
-						public void onClick(View x) {
-							confirmDelete(h.name, again2[0]);
-						}
-					});
-					row.addView(b, new android.widget.LinearLayout.LayoutParams((int) (52 * dp), (int) (52 * dp)));
-				}
-				return row;
-			}
-		};
-		lv.setAdapter(ad);
-		col.addView(lv, new android.widget.LinearLayout.LayoutParams(android.view.ViewGroup.LayoutParams.MATCH_PARENT, (int) (330 * dp)));
-		android.widget.TextView note = new android.widget.TextView(ctx);
-		note.setText(Tr.t("It finds streets, not house numbers.", "Găsește străzi, nu și numere de casă."));
-		note.setTextSize(13);
-		note.setAlpha(0.7f);
-		note.setPadding(0, (int) (6 * dp), 0, (int) (6 * dp));
-		col.addView(note);
-		final android.app.AlertDialog dlg = dialog().setView(col).create();
-		final Runnable refill = new Runnable() {
-			public void run() {
-				shown.clear();
-				shown.addAll(find(ed.getText().toString()));
-				ad.clear();
-				for (Hit h : shown) ad.add(h.name);
-				ad.notifyDataSetChanged();
-			}
-		};
-		again2[0] = refill;
-		ed.addTextChangedListener(new android.text.TextWatcher() {
-			public void beforeTextChanged(CharSequence s, int a, int b, int c) {
-			}
-
-			public void onTextChanged(CharSequence s, int a, int b, int c) {
-				refill.run();
-			}
-
-			public void afterTextChanged(android.text.Editable s) {
-			}
-		});
-		lv.setOnItemClickListener(new android.widget.AdapterView.OnItemClickListener() {
-			public void onItemClick(android.widget.AdapterView<?> a, View v, int i, long id) {
-				if (i >= shown.size()) return;
-				Hit h = shown.get(i);
-				dlg.dismiss();
-				chooseDest(h.name, h.la, h.lo);
-			}
-		});
-		lv.setOnItemLongClickListener(new android.widget.AdapterView.OnItemLongClickListener() {
-			public boolean onItemLongClick(android.widget.AdapterView<?> a, View v, int i, long id) {
-				if (i >= shown.size() || shown.get(i).kind != 0) return false;
-				confirmDelete(shown.get(i).name, refill);
-				return true;
-			}
-		});
-		dlg.getWindow().setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_VISIBLE);
-		dlg.show();
-		refill.run();
+	private void toast(String s) {
+		android.widget.Toast.makeText(getContext(), s, android.widget.Toast.LENGTH_SHORT).show();
 	}
 
 	/** The Call button: one number is dialled at once; outside the EU with several numbers a box lists them. */
@@ -2212,39 +2184,6 @@ final class NavPanel extends View {
 		lastY = my;
 		invalidate();
 		return true;
-	}
-
-	/** The saved places and the chosen place on the map. */
-	private void markPlaces(Canvas c, float u, int ink, int red) {
-		int edge = dark ? 0xFF0A1020 : 0xFFFFFFFF;
-		for (MapPlaces.Place pl : MapPlaces.all(getContext())) {
-			float x = px(pl.lon), y = py(pl.lat);
-			if (x < map.left || x > map.right || y < map.top || y > map.bottom) continue;
-			fill(0xFFE0A020);
-			c.drawCircle(x, y, 17 * u, p);
-			stroke(edge, 4 * u);
-			c.drawCircle(x, y, 17 * u, p);
-			float ts = 27 * u, tw = width(pl.name, ts, true);
-			RectF lb = new RectF(x - tw / 2, y - 34 * u - ts * 0.6f, x + tw / 2, y - 34 * u + ts * 0.6f);
-			boolean hit = false;
-			for (RectF o : used) hit |= RectF.intersects(o, lb);
-			if (hit) continue;
-			used.add(lb);
-			halo(c, pl.name, x, y - 34 * u, ts, ink, edge, 6 * u);
-		}
-		if (!Double.isNaN(destLa)) {
-			float x = px(destLo), y = py(destLa);
-			Path pin = new Path();
-			pin.moveTo(x, y);
-			pin.cubicTo(x - 30 * u, y - 38 * u, x - 30 * u, y - 80 * u, x, y - 80 * u);
-			pin.cubicTo(x + 30 * u, y - 80 * u, x + 30 * u, y - 38 * u, x, y);
-			fill(red);
-			c.drawPath(pin, p);
-			stroke(edge, 3 * u);
-			c.drawPath(pin, p);
-			fill(0xFFFFFFFF);
-			c.drawCircle(x, y - 56 * u, 10 * u, p);
-		}
 	}
 
 	private void send() {

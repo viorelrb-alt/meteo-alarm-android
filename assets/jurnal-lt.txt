@@ -1,9 +1,9 @@
-Dabartinė versija: v.2.334 · 25.12.2026
+Dabartinė versija: v.2.340 · 25.12.2026
 » Trumpai, ką atneša ši versija:
-»@city Vietovių sąrašai|Pataisymai: šalys rodomos savo, o ne sostinės vardu; Rumunija tik vieną kartą; langas po pasukimo seka ekrano plotį; mygtukas „Pasirinkti šalis“ tokio pločio kaip tekstas; kompasas nebeparodo atstumo iki vietos, kurioje esi.
-=- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.333
-»» Trumpai, ką atneša 2.280 – 2.333 versijos:
+»@map Navigacija|Gatvių paieškos nebėra: kol veikia avarinė navigacija, programa kas 10 minučių išsaugo tašką, jei pajudėjai daugiau nei 100 m. „Mano takas“ juos parodo ir nuveda atgal į paliestą tašką, įspėdamas, jei eini ne ta kryptimi. Išėjus iš programos ekranas nesikeičia ir duomenys neprarandami. Išsaugok zoną (25 km, kalnuose 40 km) ir žemėlapis rodys reljefą net be interneto.
+=- Dizainas|Tikras išblukimas slenkamų langelių pakraščiuose, langas Gyvenviečių sąrašai yra nepermatomas, kompasas visada atveria tikrąją tavo vietą.
+»? Žiūrėti visas detales|Detalės · v.2.334
+»» Trumpai, ką atneša 2.280 – 2.334 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose. Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę. Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.
@@ -18,6 +18,7 @@ Dabartinė versija: v.2.334 · 25.12.2026
 »»@quake Žemės drebėjimai|Išsaugotas sąrašas rodomas iš karto; serveriui nepavykus, lieka paskutinis geras sąrašas.
 »»@info Kas naujo|Trumpa versijos santrauka ir, pageidaujant, visos detalės.
 @map NAVIGACIJA
+- Gatvių paieškos nebėra: kol veikia avarinė navigacija, programa kas 10 minučių išsaugo tašką, jei pajudėjai daugiau nei 100 m. „Mano takas“ juos parodo ir nuveda atgal į paliestą tašką, įspėdamas, jei eini ne ta kryptimi. Išėjus iš programos ekranas nesikeičia ir duomenys neprarandami. Išsaugok zoną (25 km, kalnuose 40 km) ir žemėlapis rodys reljefą net be interneto.
 - Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
 - Garsai ir vibracija pasako, kada sukti ir kada esi nuklydęs nuo kelio; leisk vietą visada.
 - Skambink šalies, kurioje esi, pagalbos numeriu arba siųsk savo vietą.
