@@ -1,4 +1,4 @@
-Trenutačna verzija: v.2.345 · 25.12.2026
+Trenutačna verzija: v.2.346 · 25.12.2026
 » Ukratko, što donosi ova verzija:
 »@map Moj trag|Točka svakih 10 minuta.
 »@map Vođeni povratak|Natrag svojim tragom.

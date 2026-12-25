@@ -738,11 +738,25 @@ final class Places {
 		return landsC;
 	}
 
+	/** v2.346 (Viorel 25.12): the usual short form of the United States in the app's language (one line, "SUA · Ohio"), USA where there is no clear one. */
+	static String usa() {
+		String l = Tr.lang();
+		if (l.equals("ro")) return "SUA";
+		if (l.equals("es")) return "EE. UU.";
+		if (l.equals("pt")) return "EUA";
+		if (l.equals("fr")) return "É.-U.";
+		if (l.equals("nl")) return "VS";
+		return "USA";
+	}
+
+	/** The other ways to write the United States, for the search box of the picker. */
+	static final String USA_ALIASES = " sua usa statele unite united states ee. uu. eua vs états-unis";
+
 	/** The name of AREA ("it", "us-TX") for the lists, in the app's language: "Italia", "Statele Unite · Texas" (not the capital). */
 	static String name(Context c, String a) {
 		if (a.startsWith("us-")) {
 			String st = a.equals("us-DC") ? "Washington, D.C." : Cities.stateName(a.substring(3));
-			return Tr.t("United States", "Statele Unite") + " · " + st;
+			return usa() + " · " + st;
 		}
 		String code = a.toUpperCase();
 		java.util.Locale tongue = new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang());

@@ -1,4 +1,4 @@
-Current version: v.2.345 · 25.12.2026
+Current version: v.2.346 · 25.12.2026
 » In short, what this version brings:
 »@map My trail|A point every 10 minutes.
 »@map Guided return|Back along your own trail.

@@ -1,4 +1,4 @@
-Trenutna različica: v.2.345 · 25.12.2026
+Trenutna različica: v.2.346 · 25.12.2026
 » Na kratko, kaj prinaša ta različica:
 »@map Moja sled|Točka vsakih 10 minut.
 »@map Voden povratek|Nazaj po lastni sledi.

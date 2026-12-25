@@ -89,6 +89,12 @@ public class ShotTest {
 		pk.setAccessible(true);
 		pk.invoke(p);
 		Dialog pick = ShadowDialog.getLatestDialog();
+		String qq = System.getProperty("q", "");
+		if (qq.length() > 0) {
+			android.widget.EditText et = find(pick.getWindow().getDecorView());
+			if (et != null) et.setText(qq);
+			org.robolectric.shadows.ShadowLooper.idleMainLooper();
+		}
 		shot(pick, w, h, out + "-2pick.png");
 		pick.dismiss();
 		ShadowLooper.idleMainLooper();
@@ -102,5 +108,16 @@ public class ShotTest {
 		RuntimeEnvironment.setQualifiers("w" + (int) (a / dens) + "dp-h" + (int) (b / dens) + "dp-" + (land ? "land" : "port") + "-xxhdpi");
 		ctx.getResources().getDisplayMetrics().widthPixels = a;
 		ctx.getResources().getDisplayMetrics().heightPixels = b;
+	}
+	private static android.widget.EditText find(android.view.View v) {
+		if (v instanceof android.widget.EditText) return (android.widget.EditText) v;
+		if (v instanceof android.view.ViewGroup) {
+			android.view.ViewGroup g = (android.view.ViewGroup) v;
+			for (int i = 0; i < g.getChildCount(); i++) {
+				android.widget.EditText e = find(g.getChildAt(i));
+				if (e != null) return e;
+			}
+		}
+		return null;
 	}
 }
