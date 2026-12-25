@@ -2538,3 +2538,5 @@ Save the zone · about %s	Gem zonen · ca. %s
 Saving the zone… %s of %s · %s	Gemmer zonen… %s af %s · %s
 The zone could not be saved · try again	Zonen kunne ikke gemmes · prøv igen
 Zone saved · %s km · %s	Zone gemt · %s km · %s
+Make the sheet larger	Gør vinduet større
+Make the sheet smaller	Gør vinduet mindre

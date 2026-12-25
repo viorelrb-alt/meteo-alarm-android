@@ -2538,3 +2538,5 @@ Save the zone · about %s	Uložit zónu · asi %s
 Saving the zone… %s of %s · %s	Ukládám zónu… %s z %s · %s
 The zone could not be saved · try again	Zónu se nepodařilo uložit · zkus to znovu
 Zone saved · %s km · %s	Zóna uložena · %s km · %s
+Make the sheet larger	Zvětšit okno
+Make the sheet smaller	Zmenšit okno

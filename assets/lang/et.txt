@@ -2538,3 +2538,5 @@ Save the zone · about %s	Salvesta tsoon · umbes %s
 Saving the zone… %s of %s · %s	Tsooni salvestamine… %s / %s · %s
 The zone could not be saved · try again	Tsooni ei õnnestunud salvestada · proovi uuesti
 Zone saved · %s km · %s	Tsoon salvestatud · %s km · %s
+Make the sheet larger	Suurenda akent
+Make the sheet smaller	Vähenda akent

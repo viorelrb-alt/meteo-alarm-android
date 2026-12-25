@@ -2538,3 +2538,5 @@ Save the zone · about %s	Saglabāt zonu · apmēram %s
 Saving the zone… %s of %s · %s	Saglabāju zonu… %s no %s · %s
 The zone could not be saved · try again	Zonu neizdevās saglabāt · mēģini vēlreiz
 Zone saved · %s km · %s	Zona saglabāta · %s km · %s
+Make the sheet larger	Palielināt logu
+Make the sheet smaller	Samazināt logu

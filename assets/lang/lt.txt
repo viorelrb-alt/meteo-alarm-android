@@ -2538,3 +2538,5 @@ Save the zone · about %s	Išsaugoti zoną · apie %s
 Saving the zone… %s of %s · %s	Saugoma zona… %s iš %s · %s
 The zone could not be saved · try again	Zonos nepavyko išsaugoti · bandyk dar kartą
 Zone saved · %s km · %s	Zona išsaugota · %s km · %s
+Make the sheet larger	Padidinti langą
+Make the sheet smaller	Sumažinti langą

@@ -2472,3 +2472,5 @@ Save the zone · about %s	Сачувај зону · око %s
 Saving the zone… %s of %s · %s	Чувам зону… %s од %s · %s
 The zone could not be saved · try again	Зона није могла да се сачува · покушај поново
 Zone saved · %s km · %s	Зона сачувана · %s км · %s
+Make the sheet larger	Povećaj prozor
+Make the sheet smaller	Smanji prozor

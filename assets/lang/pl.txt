@@ -2538,3 +2538,5 @@ Save the zone · about %s	Zapisz strefę · około %s
 Saving the zone… %s of %s · %s	Zapisuję strefę… %s z %s · %s
 The zone could not be saved · try again	Nie udało się zapisać strefy · spróbuj ponownie
 Zone saved · %s km · %s	Strefa zapisana · %s km · %s
+Make the sheet larger	Powiększ okno
+Make the sheet smaller	Zmniejsz okno

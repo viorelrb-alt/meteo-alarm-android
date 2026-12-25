@@ -2538,3 +2538,5 @@ Save the zone · about %s	Issejvja ż-żona · madwar %s
 Saving the zone… %s of %s · %s	Qed tissejvja ż-żona… %s minn %s · %s
 The zone could not be saved · try again	Iż-żona ma setgħetx tissejvja · erġa' pprova
 Zone saved · %s km · %s	Iż-żona ssejvjata · %s km · %s
+Make the sheet larger	Kabbar it-tieqa
+Make the sheet smaller	Żgħir it-tieqa

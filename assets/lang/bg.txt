@@ -2538,3 +2538,5 @@ Save the zone · about %s	Запази зоната · около %s
 Saving the zone… %s of %s · %s	Запазвам зоната… %s от %s · %s
 The zone could not be saved · try again	Зоната не можа да се запази · опитай пак
 Zone saved · %s km · %s	Зоната е запазена · %s км · %s
+Make the sheet larger	Увеличи прозореца
+Make the sheet smaller	Намали прозореца

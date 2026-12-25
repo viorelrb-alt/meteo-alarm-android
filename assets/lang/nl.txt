@@ -2538,3 +2538,5 @@ Save the zone · about %s	Zone opslaan · ongeveer %s
 Saving the zone… %s of %s · %s	Zone wordt opgeslagen… %s van %s · %s
 The zone could not be saved · try again	De zone kon niet worden opgeslagen · probeer opnieuw
 Zone saved · %s km · %s	Zone opgeslagen · %s km · %s
+Make the sheet larger	Venster vergroten
+Make the sheet smaller	Venster verkleinen

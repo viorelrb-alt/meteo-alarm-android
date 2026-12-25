@@ -2538,3 +2538,5 @@ Save the zone · about %s	Zone speichern · etwa %s
 Saving the zone… %s of %s · %s	Zone wird gespeichert… %s von %s · %s
 The zone could not be saved · try again	Die Zone konnte nicht gespeichert werden · versuch es erneut
 Zone saved · %s km · %s	Zone gespeichert · %s km · %s
+Make the sheet larger	Fenster vergrößern
+Make the sheet smaller	Fenster verkleinern

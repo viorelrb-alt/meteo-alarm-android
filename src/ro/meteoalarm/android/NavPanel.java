@@ -143,6 +143,7 @@ final class NavPanel extends View {
 		named(l, bClose, ordinary ? (walk || !Double.isNaN(destLa) ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide")) : fromMap ? Tr.t("Back", "Înapoi") : Tr.t("Close", "Închide"));
 		if (ordinary) {
 			named(l, bSos, Tr.t("Emergency navigation", "Navigare de urgență"));
+			named(l, bGrab, sheetMin ? Tr.t("Make the sheet larger", "Mărește fereastra") : Tr.t("Make the sheet smaller", "Micșorează fereastra"));
 			named(l, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"));
 			named(l, bTrailBtn, Tr.t("My trail", "Urma mea"));
 			named(l, bZone, Tr.t("Save the zone (offline)", "Salvează zona (fără internet)"));
@@ -1369,6 +1370,12 @@ final class NavPanel extends View {
 			return true;
 		}
 		Context ctx = getContext();
+		if (ordinary && bGrab.contains(downX, downY)) { // the line of the sheet: a pull down makes it small, a pull up large, a tap changes it
+			float dy = y - downY;
+			sheetMin = dy > 24 * dp ? true : dy < -24 * dp ? false : !sheetMin;
+			invalidate();
+			return true;
+		}
 		if (ordinary && tapOrdinary(x, y)) return true;
 		if (bClose.contains(x, y)) {
 			if (fromMap) {
@@ -1466,6 +1473,9 @@ final class NavPanel extends View {
 	private int scr = S_POS;
 	private int chosen = -1, passedSeen = -2;
 	private long okUntil;
+	/** v2.341 (Viorel): the lower sheet can be made small, to leave the map room: the line on its top edge. */
+	static boolean sheetMin;
+	private final RectF bGrab = new RectF();
 	private final RectF bGoNav = new RectF(), bTrailBtn = new RectF(), bTrailClose = new RectF(), bTrailDel = new RectF(), bCont = new RectF(), bNew = new RectF(), bQuiet = new RectF(), bZone = new RectF();
 	private final List<Object[]> ptHit = new ArrayList<Object[]>();
 
@@ -1630,6 +1640,7 @@ final class NavPanel extends View {
 		bSend.setEmpty();
 		bBanner.setEmpty();
 		box.setEmpty();
+		bGrab.setEmpty();
 	}
 
 	private String townHere() {
@@ -1714,6 +1725,8 @@ final class NavPanel extends View {
 		float m = 28 * ug, top = 52 * ug, bot = H - 24 * ug;
 		float r = 44 * ug;
 		float shWanted = (scr == S_POS ? 660 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
+		boolean small = sheetMin; // small sheet: only the main line of the screen
+		if (small) shWanted = (scr == S_POS ? 214 : scr == S_RET ? 270 : 160) * u;
 		float sh = shWanted;
 		float sw = land ? Math.min(W * 0.46f, 700 * u) : W - 2 * m;
 		float sx = land ? W - m - sw : m;
@@ -1722,6 +1735,7 @@ final class NavPanel extends View {
 		float su = u * Math.min(1f, sh / shWanted);
 		float sTop = bot - sh;
 		box.set(sx, sTop, sx + sw, bot);
+		bGrab.set(box.left, box.top, box.right, box.top + 64 * ug);
 		float mapRight = land ? sx - m : W;
 		map.set(0, 0, mapRight, land ? H : sTop + 30 * ug);
 		curG = g;
@@ -1873,6 +1887,9 @@ final class NavPanel extends View {
 		c.drawRoundRect(box, 40 * u, 40 * u, p);
 		stroke(Glass.edge(dark), 2 * u);
 		c.drawRoundRect(box, 40 * u, 40 * u, p);
+		float gw = 84 * ug, gy = box.top + 14 * ug; // the line to pull: small sheet / large sheet
+		fill(Glass.alpha(dim, 0.75f));
+		c.drawRoundRect(new RectF(box.centerX() - gw / 2, gy, box.centerX() + gw / 2, gy + 8 * ug), 4 * ug, 4 * ug, p);
 		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 26 * su;
 		float bh = 92 * su, gapB = 16 * su;
 		if (scr == S_POS) {
@@ -1889,6 +1906,7 @@ final class NavPanel extends View {
 			}
 			if (mode == 1) sub.append(sub.length() > 0 ? " · " : "").append(Tr.t("the map follows you", "harta te urmează"));
 			text(c, sub.toString(), x, y + 128 * su, fit(sub.toString(), 28 * su, false, w), dim, false, Paint.Align.LEFT);
+			if (!small) {
 			String co = Double.isNaN(lat) ? "–" : String.format(Locale.US, "%.5f° %s  %.5f° %s", Math.abs(lat), lat >= 0 ? "N" : "S", Math.abs(lon), lon >= 0 ? "E" : (Tr.ro() ? "V" : "W")).replace('.', Tr.dot());
 			RectF gb = new RectF(x, y + 152 * su, x + w, y + 152 * su + 100 * su);
 			stroke(Glass.edge(dark), 2 * u);
@@ -1918,13 +1936,16 @@ final class NavPanel extends View {
 			}
 			pillButton(c, bZone, zt, su, zc, Glass.card(dark), cov ? okc : Glass.edge(dark), 0);
 			if (box.bottom - y - bh > 46 * su) paragraph(c, Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), x, y + bh + 36 * su, 25 * su, w, Math.max(1, 1 + (int) ((box.bottom - 30 * su - (y + bh + 36 * su)) / (25 * su * 1.28f))), dim);
+			}
 		} else if (scr == S_TRAIL || scr == S_STOP) {
 			text(c, scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
 			String km = tl == null ? "0" : dist(tl.meters());
 			String big = fmt("%s points · %s", "%s puncte · %s", npts, km);
 			text(c, big, x, y + 74 * su, fit(big, 60 * su, true, w), ink, true, Paint.Align.LEFT);
 			y += 132 * su;
-			if (scr == S_TRAIL) {
+			if (small) {
+				// small sheet: the line above is all
+			} else if (scr == S_TRAIL) {
 				String s2 = npts == 0 ? "" : fmt("from %s · last point %s", "din %s · ultimul punct %s", hhmm(tl.pts.get(0).time), ago(tl.pts.get(npts - 1).time));
 				text(c, s2, x, y, fit(s2, 29 * su, false, w), dim, false, Paint.Align.LEFT);
 				y += 50 * su;
@@ -1977,6 +1998,7 @@ final class NavPanel extends View {
 				text(c, NavGuide.walk(rem), x + width(d1, ds, true) + 18 * su, y + 150 * su, 36 * su, dim, true, Paint.Align.LEFT);
 				text(c, Nav.roadLeg ? Tr.t("on roads", "pe drum") : Tr.t("straight line", "linie dreaptă"), x, y + 198 * su, 26 * su, dim, false, Paint.Align.LEFT);
 			}
+			if (!small) {
 			// the points on the way: 4 → 3 → 2
 			float cx = x;
 			float cy = y + 262 * su;
@@ -2010,6 +2032,7 @@ final class NavPanel extends View {
 			bStop.set(x + bw2 + 18 * su, y, x + w, y + bh);
 			pillButton(c, bQuiet, Tr.t("Screen off", "Ecran stins"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 			pillButton(c, bStop, Tr.t("Stop going back", "Oprește întoarcerea"), su, red, 0, red, 0);
+			}
 		}
 	}
 

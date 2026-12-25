@@ -95,6 +95,7 @@ public class NavShotTest {
 				for (int i = 0; i < 12; i++) t.offer(la0 - 0.0075 + i * 0.0006, lo0 - 0.012 + i * 0.0011, 12f, now + i * 600000L);
 				set(NavService.class, "on", false);
 				NavPanel p = new NavPanel(ctx, reg, bold);
+				NavPanel.sheetMin = "1".equals(System.getenv("SHEETMIN"));
 				p.showMap(cities, la0, lo0, 0f, dark, false, "Călărași");
 				if (sc.equals("pos")) {
 					set(p, "scr", 0);

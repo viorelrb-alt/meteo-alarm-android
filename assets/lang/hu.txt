@@ -2538,3 +2538,5 @@ Save the zone · about %s	Zóna mentése · kb. %s
 Saving the zone… %s of %s · %s	Zóna mentése… %s / %s · %s
 The zone could not be saved · try again	A zónát nem sikerült menteni · próbáld újra
 Zone saved · %s km · %s	Zóna mentve · %s km · %s
+Make the sheet larger	Ablak nagyobbítása
+Make the sheet smaller	Ablak kicsinyítése

@@ -2472,3 +2472,5 @@ Save the zone · about %s	Сохранить зону · около %s
 Saving the zone… %s of %s · %s	Сохраняю зону… %s из %s · %s
 The zone could not be saved · try again	Не удалось сохранить зону · попробуй ещё раз
 Zone saved · %s km · %s	Зона сохранена · %s км · %s
+Make the sheet larger	Увеличить окно
+Make the sheet smaller	Уменьшить окно

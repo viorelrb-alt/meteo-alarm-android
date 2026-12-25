@@ -2538,3 +2538,5 @@ Save the zone · about %s	Salva la zona · circa %s
 Saving the zone… %s of %s · %s	Salvo la zona… %s di %s · %s
 The zone could not be saved · try again	Non è stato possibile salvare la zona · riprova
 Zone saved · %s km · %s	Zona salvata · %s km · %s
+Make the sheet larger	Ingrandisci la finestra
+Make the sheet smaller	Riduci la finestra

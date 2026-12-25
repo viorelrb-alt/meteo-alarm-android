@@ -2538,3 +2538,5 @@ Save the zone · about %s	Зберегти зону · близько %s
 Saving the zone… %s of %s · %s	Зберігаю зону… %s з %s · %s
 The zone could not be saved · try again	Зону не вдалося зберегти · спробуй ще раз
 Zone saved · %s km · %s	Зону збережено · %s км · %s
+Make the sheet larger	Збільшити вікно
+Make the sheet smaller	Зменшити вікно

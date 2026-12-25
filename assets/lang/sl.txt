@@ -2538,3 +2538,5 @@ Save the zone · about %s	Shrani območje · približno %s
 Saving the zone… %s of %s · %s	Shranjujem območje… %s od %s · %s
 The zone could not be saved · try again	Območja ni bilo mogoče shraniti · poskusi znova
 Zone saved · %s km · %s	Območje shranjeno · %s km · %s
+Make the sheet larger	Povečaj okno
+Make the sheet smaller	Zmanjšaj okno

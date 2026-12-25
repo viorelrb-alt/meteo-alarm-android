@@ -2538,3 +2538,5 @@ Save the zone · about %s	Sábháil an limistéar · thart ar %s
 Saving the zone… %s of %s · %s	An limistéar á shábháil… %s as %s · %s
 The zone could not be saved · try again	Níorbh fhéidir an limistéar a shábháil · bain triail eile as
 Zone saved · %s km · %s	Limistéar sábháilte · %s km · %s
+Make the sheet larger	Méadaigh an fhuinneog
+Make the sheet smaller	Laghdaigh an fhuinneog

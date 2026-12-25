@@ -2538,3 +2538,5 @@ Save the zone · about %s	Tallenna alue · noin %s
 Saving the zone… %s of %s · %s	Tallennetaan aluetta… %s / %s · %s
 The zone could not be saved · try again	Aluetta ei voitu tallentaa · yritä uudelleen
 Zone saved · %s km · %s	Alue tallennettu · %s km · %s
+Make the sheet larger	Suurenna ikkunaa
+Make the sheet smaller	Pienennä ikkunaa

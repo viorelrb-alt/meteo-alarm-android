@@ -2538,3 +2538,5 @@ Save the zone · about %s	Αποθήκευση ζώνης · περίπου %s
 Saving the zone… %s of %s · %s	Αποθήκευση ζώνης… %s από %s · %s
 The zone could not be saved · try again	Η ζώνη δεν αποθηκεύτηκε · δοκίμασε ξανά
 Zone saved · %s km · %s	Η ζώνη αποθηκεύτηκε · %s χλμ. · %s
+Make the sheet larger	Μεγέθυνση παραθύρου
+Make the sheet smaller	Σμίκρυνση παραθύρου

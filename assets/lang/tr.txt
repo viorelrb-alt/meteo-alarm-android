@@ -2472,3 +2472,5 @@ Save the zone · about %s	Bölgeyi kaydet · yaklaşık %s
 Saving the zone… %s of %s · %s	Bölge kaydediliyor… %s / %s · %s
 The zone could not be saved · try again	Bölge kaydedilemedi · tekrar dene
 Zone saved · %s km · %s	Bölge kaydedildi · %s km · %s
+Make the sheet larger	Pencereyi büyüt
+Make the sheet smaller	Pencereyi küçült

@@ -2538,3 +2538,5 @@ Save the zone · about %s	Spara zonen · ungefär %s
 Saving the zone… %s of %s · %s	Sparar zonen… %s av %s · %s
 The zone could not be saved · try again	Zonen kunde inte sparas · försök igen
 Zone saved · %s km · %s	Zon sparad · %s km · %s
+Make the sheet larger	Förstora fönstret
+Make the sheet smaller	Förminska fönstret

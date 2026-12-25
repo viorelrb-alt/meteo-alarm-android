@@ -2538,3 +2538,5 @@ Save the zone · about %s	Spremi zonu · oko %s
 Saving the zone… %s of %s · %s	Spremam zonu… %s od %s · %s
 The zone could not be saved · try again	Zona se nije mogla spremiti · pokušaj ponovno
 Zone saved · %s km · %s	Zona spremljena · %s km · %s
+Make the sheet larger	Povećaj prozor
+Make the sheet smaller	Smanji prozor
