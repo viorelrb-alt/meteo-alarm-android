@@ -716,6 +716,21 @@ final class BackupPanel {
 			});
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(50));
 			bl.topMargin = px(10);
+			if (i == 1) {
+				// v2.344 (Viorel 25.12): said before sending, always in sight next to Share: what the log holds and where an e-mail goes.
+				// two short lines that keep their size with Aa: on a small phone the card above keeps its room.
+				FitText who = new FitText(ctx, 2, 0.7f);
+				who.setTypeface(reg);
+				who.setTextColor(ink());
+				who.setIncludeFontPadding(false);
+				who.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 12);
+				who.setText(Tr.t("The log holds your towns and position. By email it goes to the app's author.",
+						"Jurnalul conține localitățile și poziția ta. Pe email ajunge la autorul aplicației."));
+				who.setGravity(Gravity.CENTER);
+				who.setPadding(px(6), px(8), px(6), 0);
+				col.addView(who);
+				bl.topMargin = px(6);
+			}
 			col.addView(bt, bl);
 		}
 		show();

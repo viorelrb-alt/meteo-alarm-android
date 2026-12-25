@@ -1,8 +1,10 @@
-Current version: v.2.343 · 25.12.2026
+Current version: v.2.344 · 25.12.2026
 » In short, what this version brings:
 »@map My trail|A point every 10 minutes.
 »@map Guided return|Back along your own trail.
 »@map Saved zone|Works without internet, with relief.
+»@share Send the app|Shorter text and a picture.
+»@log Log|By email it goes straight to the author.
 =- Design|True fade at the edges of scrolling boxes, the town lists window is opaque, the compass always opens at your real position.
 »? See all details|Details · v.2.334
 »» In short, what versions 2.280 – 2.334 bring:

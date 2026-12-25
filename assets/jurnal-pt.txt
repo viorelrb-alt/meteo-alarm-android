@@ -1,8 +1,10 @@
-Versão atual: v.2.343 · 25.12.2026
+Versão atual: v.2.344 · 25.12.2026
 » Em resumo, o que traz esta versão:
 »@map O meu rasto|Um ponto a cada 10 minutos.
 »@map Regresso guiado|De volta pelo teu rasto.
 »@map Zona guardada|Funciona sem internet, com relevo.
+»@share Enviar a app|Texto mais curto e uma imagem.
+»@log Registo|Por e-mail vai direto para o autor.
 =- Design|Desvanecimento real nas margens das caixas que deslizam, a janela Listas de localidades é opaca, a bússola abre sempre a tua posição real.
 »? Ver todos os detalhes|Detalhes · v.2.334
 »» Em resumo, o que trazem as versões 2.280 – 2.334:

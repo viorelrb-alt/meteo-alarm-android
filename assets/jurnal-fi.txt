@@ -1,8 +1,10 @@
-Nykyinen versio: v.2.343 · 25.12.2026
+Nykyinen versio: v.2.344 · 25.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@map Jälkeni|Piste 10 minuutin välein.
 »@map Opastettu paluu|Takaisin omaa jälkeäsi.
 »@map Tallennettu alue|Toimii ilman internetiä, korkeuksineen.
+»@share Lähetä sovellus|Lyhyempi teksti ja kuva.
+»@log Loki|Sähköpostilla se menee suoraan tekijälle.
 =- Ulkoasu|Todellinen häivytys vierivien laatikoiden reunoissa, Paikkaluettelot-ikkuna on läpinäkymätön, kompassi avaa aina todellisen sijaintisi.
 »? Näytä kaikki tiedot|Tiedot · v.2.334
 »» Lyhyesti, mitä versiot 2.280 – 2.334 tuovat:

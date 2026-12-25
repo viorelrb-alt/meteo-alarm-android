@@ -359,9 +359,7 @@ great destruction	lieli postījumi
 very great destruction	ļoti lieli postījumi
 complete destruction	pilnīga sagrāve
 The phone's own language is in the list too.	Sarakstā ir arī paša tālruņa valoda.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: laikapstākļi, brīdinājumi par laikapstākļiem un zemestrīces tur, kur esi, bez maksas un bez reklāmām.
 Download the app (Android):	Lejupielādē lietotni (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Atver lejupielādēto failu un instalē to. Tālrunis var brīdināt, ka lietotne nav no Google Play: izvēlies “Tomēr instalēt”. Pēc tam lietotne pati atjauninās no GitHub.
 All versions:	Visas versijas:
 Send the app	Sūtīt lietotni
 Right edge	Labā mala
@@ -2543,3 +2541,9 @@ Make the sheet smaller	Samazināt logu
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android rāda laiku tur, kur esi, oficiālos brīdinājumus un, kad vajag, avārijas navigāciju, kas darbojas bez interneta.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Ārkārtas situācijā navigācija aizved līdz tuvākajai apdzīvotajai vietai un ik pēc 10 minūtēm saglabā tavas pēdas punktu, lai vari atgriezties; saglabātā zona ar reljefu darbojas bez interneta.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Līnija apakšējā lodziņa augšā to samazina: velc to uz leju vai pieskaries tai un karte kļūs lielāka; velc uz augšu, lai redzētu visu.
+Meteo Alarm: more than the weather.	Meteo Alarm: vairāk nekā laikapstākļi.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Brīdinājumi, zemestrīces, kultūraugu dienasgrāmata un ārkārtas navigācija bez interneta. Bez maksas, bez reklāmām.
+Help us test it: install it and send us the log from the app.	Palīdzi mums to pārbaudīt: instalē un atsūti mums žurnālu no lietotnes.
+The log holds your towns and position. By email it goes to the app's author.	Žurnālā ir tavas apdzīvotās vietas un atrašanās vieta. E-pastā tas nonāk pie lietotnes autora.
+A picture of the app goes with it.	Līdzi tiek sūtīts lietotnes attēls.
+By email, the author's address is already filled in.	E-pastā autora adrese jau ir ierakstīta.

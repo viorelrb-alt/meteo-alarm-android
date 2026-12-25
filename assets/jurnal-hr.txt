@@ -1,8 +1,10 @@
-Trenutačna verzija: v.2.343 · 25.12.2026
+Trenutačna verzija: v.2.344 · 25.12.2026
 » Ukratko, što donosi ova verzija:
 »@map Moj trag|Točka svakih 10 minuta.
 »@map Vođeni povratak|Natrag svojim tragom.
 »@map Spremljeno područje|Radi bez interneta, s reljefom.
+»@share Pošalji aplikaciju|Kraći tekst i slika.
+»@log Dnevnik|E-poštom ide izravno autoru.
 =- Dizajn|Pravo pretapanje na rubovima kutija koje se pomiču, prozor Popisi mjesta je neproziran, kompas uvijek otvara tvoj stvarni položaj.
 »? Prikaži sve pojedinosti|Pojedinosti · v.2.334
 »» Ukratko, što donose verzije 2.280 – 2.334:

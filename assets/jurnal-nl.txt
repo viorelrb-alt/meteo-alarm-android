@@ -1,8 +1,10 @@
-Huidige versie: v.2.343 · 25.12.2026
+Huidige versie: v.2.344 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
 »@map Mijn spoor|Elke 10 minuten een punt.
 »@map Begeleide terugweg|Terug langs je eigen spoor.
 »@map Opgeslagen gebied|Werkt zonder internet, met reliëf.
+»@share App versturen|Kortere tekst en een afbeelding.
+»@log Logboek|Per e-mail gaat het rechtstreeks naar de maker.
 =- Ontwerp|Echt uitfaden aan de randen van scrollende vakken, het venster Plaatsenlijsten is ondoorzichtig, het kompas opent altijd je echte positie.
 »? Bekijk alle details|Details · v.2.334
 »» Kort gezegd, wat versies 2.280 – 2.334 brengen:

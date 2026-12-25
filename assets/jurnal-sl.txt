@@ -1,8 +1,10 @@
-Trenutna različica: v.2.343 · 25.12.2026
+Trenutna različica: v.2.344 · 25.12.2026
 » Na kratko, kaj prinaša ta različica:
 »@map Moja sled|Točka vsakih 10 minut.
 »@map Voden povratek|Nazaj po lastni sledi.
 »@map Shranjeno območje|Deluje brez interneta, z reliefom.
+»@share Pošlji aplikacijo|Krajše besedilo in slika.
+»@log Dnevnik|Po e-pošti gre neposredno avtorju.
 =- Oblikovanje|Pravo bledenje na robovih drsečih polj, okno Seznami krajev je neprozorno, kompas vedno odpre tvoj pravi položaj.
 »? Prikaži vse podrobnosti|Podrobnosti · v.2.334
 »» Na kratko, kaj prinašajo različice 2.280 – 2.334:

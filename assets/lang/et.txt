@@ -359,9 +359,7 @@ great destruction	suured purustused
 very great destruction	väga suured purustused
 complete destruction	täielik hävitus
 The phone's own language is in the list too.	Loendis on ka telefoni enda keel.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: ilm, ilmahoiatused ja maavärinad seal, kus sa oled, tasuta ja reklaamideta.
 Download the app (Android):	Laadi rakendus alla (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Ava allalaaditud fail ja paigalda see. Telefon võib hoiatada, et rakendus ei tule Google Playst: vali „Paigalda ikkagi“. Seejärel uuendab rakendus end ise GitHubist.
 All versions:	Kõik versioonid:
 Send the app	Saada rakendus
 Right edge	Parem serv
@@ -2543,3 +2541,9 @@ Make the sheet smaller	Vähenda akent
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android näitab ilma seal, kus oled, ametlikke hoiatusi ja vajadusel hädaolukorra navigatsiooni, mis töötab ilma internetita.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	Hädaolukorras juhatab navigatsioon sind lähima asulani ja salvestab iga 10 minuti järel punkti sinu jäljest, et leiaksid tagasitee; salvestatud ala koos reljeefiga töötab ilma internetita.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Alumise kasti ülemine joon teeb selle väikeseks: lohista see alla või puuduta seda ja kaart suureneb; lohista üles, et näha kõike.
+Meteo Alarm: more than the weather.	Meteo Alarm: rohkem kui ilm.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Hoiatused, maavärinad, põllupäevik ja hädaolukorra navigeerimine ilma internetita. Tasuta, reklaamideta.
+Help us test it: install it and send us the log from the app.	Aita meil rakendust testida: paigalda see ja saada meile rakendusest logi.
+The log holds your towns and position. By email it goes to the app's author.	Logis on sinu asulad ja asukoht. E-kirjaga läheb see rakenduse autorile.
+A picture of the app goes with it.	Kaasa läheb ka pilt rakendusest.
+By email, the author's address is already filled in.	E-kirjas on autori aadress juba täidetud.

@@ -1,8 +1,10 @@
-Současná verze: v.2.343 · 25.12.2026
+Současná verze: v.2.344 · 25.12.2026
 » Stručně, co přináší tato verze:
 »@map Moje stopa|Bod každých 10 minut.
 »@map Vedený návrat|Zpět po vlastní stopě.
 »@map Uložená oblast|Funguje bez internetu, s reliéfem.
+»@share Poslat aplikaci|Kratší text a obrázek.
+»@log Deník|E-mailem jde přímo autorovi.
 =- Design|Skutečné vyblednutí na okrajích posouvaných polí, okno Seznamy obcí je neprůhledné, kompas vždy otevře tvou skutečnou polohu.
 »? Zobrazit všechny podrobnosti|Podrobnosti · v.2.334
 »» Stručně, co přinášejí verze 2.280 – 2.334:

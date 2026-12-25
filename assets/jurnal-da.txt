@@ -1,8 +1,10 @@
-Nuværende version: v.2.343 · 25.12.2026
+Nuværende version: v.2.344 · 25.12.2026
 » Kort fortalt, hvad denne version bringer:
 »@map Mit spor|Et punkt hvert 10. minut.
 »@map Guidet tilbagevenden|Tilbage ad dit eget spor.
 »@map Gemt område|Virker uden internet, med terræn.
+»@share Send appen|Kortere tekst og et billede.
+»@log Log|Via e-mail går den direkte til udvikleren.
 =- Design|Ægte udtoning ved kanten af rullende felter, vinduet Lister over byer er uigennemsigtigt, kompasset åbner altid din rigtige position.
 »? Se alle detaljer|Detaljer · v.2.334
 »» Kort fortalt, hvad version 2.280 – 2.334 bringer:

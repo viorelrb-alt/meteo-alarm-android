@@ -359,9 +359,7 @@ great destruction	grote verwoesting
 very great destruction	zeer grote verwoesting
 complete destruction	totale verwoesting
 The phone's own language is in the list too.	Ook de taal van de telefoon staat in de lijst.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: het weer, weerwaarschuwingen en aardbevingen waar je bent, gratis en zonder reclame.
 Download the app (Android):	Download de app (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Open het gedownloade bestand en installeer het. De telefoon waarschuwt misschien dat de app niet uit Google Play komt: kies "Toch installeren". Daarna werkt de app zichzelf bij via GitHub.
 All versions:	Alle versies:
 Send the app	App versturen
 Right edge	Rechterrand
@@ -2543,3 +2541,9 @@ Make the sheet smaller	Venster verkleinen
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android toont het weer waar je bent, de officiële waarschuwingen en, als je het nodig hebt, een noodnavigatie die zonder internet werkt.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	In nood leidt de navigatie je naar de dichtstbijzijnde plaats en slaat elke 10 minuten een punt van je spoor op, zodat je de weg terug vindt; het opgeslagen gebied, met reliëf, werkt zonder internet.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	De lijn bovenaan het onderste vak maakt het klein: sleep hem omlaag of tik erop en de kaart wordt groter; sleep omhoog om alles te zien.
+Meteo Alarm: more than the weather.	Meteo Alarm: meer dan het weer.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Waarschuwingen, aardbevingen, een teeltdagboek en noodnavigatie zonder internet. Gratis, zonder reclame.
+Help us test it: install it and send us the log from the app.	Help ons testen: installeer de app en stuur ons het logboek vanuit de app.
+The log holds your towns and position. By email it goes to the app's author.	Het logboek bevat je plaatsen en positie. Per e-mail gaat het naar de maker van de app.
+A picture of the app goes with it.	Er gaat een afbeelding van de app mee.
+By email, the author's address is already filled in.	Bij e-mail is het adres van de maker al ingevuld.

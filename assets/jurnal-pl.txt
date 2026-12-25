@@ -1,8 +1,10 @@
-Obecna wersja: v.2.343 · 25.12.2026
+Obecna wersja: v.2.344 · 25.12.2026
 » W skrócie, co przynosi ta wersja:
 »@map Mój ślad|Punkt co 10 minut.
 »@map Prowadzony powrót|Z powrotem własnym śladem.
 »@map Zapisany obszar|Działa bez internetu, z rzeźbą terenu.
+»@share Wyślij aplikację|Krótszy tekst i obrazek.
+»@log Dziennik|E-mailem trafia prosto do autora.
 =- Wygląd|Prawdziwe zanikanie na brzegach przewijanych pól, okno Listy miejscowości jest nieprzezroczyste, kompas zawsze otwiera twoją rzeczywistą pozycję.
 »? Zobacz wszystkie szczegóły|Szczegóły · v.2.334
 »» W skrócie, co przynoszą wersje 2.280 – 2.334:

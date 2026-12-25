@@ -3840,18 +3840,22 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/**
 	 * ⚙︎ › Trimite aplicația (Viorel 2026-11-04): the download link of the app in a WhatsApp
 	 * message, so someone else can install it; without WhatsApp, the phone's share window.
+	 * v2.344 (Viorel 25.12): a short text that asks for help with testing, and a picture of the app.
 	 */
 	private void shareApp() {
 		String repo = "https://github.com/" + ro.meteoalarm.android.core.Release.REPO;
 		String ver = updater.installed();
-		String msg = Tr.t("Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.",
-				"Meteo Alarm: vremea, avertizările meteo și cutremurele de unde ești, gratuit și fără reclame.")
-				+ "\n\n" + Tr.t("Download the app (Android):", "Descarcă aplicația (Android):") + "\n" + repo + "/releases/download/v" + updater.installedCode() + "." + ver + "/MeteoAlarmAndroid-v" + ver + ".apk"
-				+ "\n\n" + Tr.t("Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose \"Install anyway\". The app then updates itself from GitHub.",
-						"Deschide fișierul descărcat și instalează-l. Telefonul poate avertiza că aplicația nu vine din Google Play: alege „Instalează oricum”. Apoi aplicația se actualizează singură de pe GitHub.")
-				+ "\n" + Updater.autoBlocker()
-				+ "\n" + Tr.t("All versions:", "Toate versiunile:") + " " + repo + "/releases";
+		String msg = Tr.t("Meteo Alarm: more than the weather.", "Meteo Alarm: mai mult decât vremea.")
+				+ "\n" + Tr.t("Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.",
+						"Avertizări, cutremure, jurnal pentru culturi și navigare de avarie fără internet. Gratuit, fără reclame.")
+				+ "\n" + Tr.t("Help us test it: install it and send us the log from the app.", "Ajută-ne s-o testăm: instaleaz-o și trimite-ne jurnalul din aplicație.")
+				+ "\n\n" + Tr.t("Download the app (Android):", "Descarcă aplicația (Android):") + "\n" + repo + "/releases/download/v" + updater.installedCode() + "." + ver + "/MeteoAlarmAndroid-v" + ver + ".apk";
 		Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, msg);
+		try {
+			sharePicture(send);
+		} catch (Exception e) {
+			Log.e(this, "MENIU", "poza de partajare", e); // the text goes alone
+		}
 		for (String pkg : new String[] { "com.whatsapp", "com.whatsapp.w4b" }) {
 			try {
 				startActivity(new Intent(send).setPackage(pkg));
@@ -3867,6 +3871,27 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		} catch (Exception e) {
 			Log.e(this, "MENIU", "partajare", e);
 		}
+	}
+
+	/** v2.344: adds the app's picture (assets/share_ro.jpg, share_en.jpg for the other languages) to SEND. */
+	private void sharePicture(Intent send) throws java.io.IOException {
+		java.io.File f = ApkProvider.pictureFile(this);
+		f.getParentFile().mkdirs();
+		java.io.InputStream in = getAssets().open(Tr.lang().equals("ro") ? "share_ro.jpg" : "share_en.jpg");
+		try {
+			java.io.OutputStream out = new java.io.FileOutputStream(f);
+			try {
+				byte[] buf = new byte[16384];
+				for (int n; (n = in.read(buf)) > 0;) out.write(buf, 0, n);
+			} finally {
+				out.close();
+			}
+		} finally {
+			in.close();
+		}
+		android.net.Uri u = ApkProvider.pictureUri();
+		send.setType("image/jpeg").putExtra(Intent.EXTRA_STREAM, u).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+		send.setClipData(android.content.ClipData.newRawUri(f.getName(), u));
 	}
 
 	/** A menu / help icon (Screen.menuIcon) as a bitmap. */
@@ -4495,6 +4520,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"), view.screen);
 	}
 
+	private static final String LOG_EMAIL = "viorel_rb@yahoo.com";
+
 	/** v2.130 (Viorel): the Log in a matte glass window over the screen (was a page of its own). */
 	private void logPanel() {
 		Log.i(this, "JURNAL", "deschis");
@@ -4504,7 +4531,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					java.io.File f = Log.exportFile(MainActivity.this);
 					Log.i(MainActivity.this, "JURNAL", "trimis " + f.getName() + " " + f.length() / 1024 + " KB");
 					android.net.Uri u = ApkProvider.logUri(f.getName());
+					// v2.344 (Viorel 25.12): an e-mail app gets the author's address already filled in.
 					Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_STREAM, u)
+							.putExtra(Intent.EXTRA_EMAIL, new String[] { LOG_EMAIL })
 							.putExtra(Intent.EXTRA_SUBJECT, "Meteo Alarm — " + Tr.t("log ", "jurnal ") + Log.device()).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
 					send.setClipData(android.content.ClipData.newRawUri(f.getName(), u));
 					try {
@@ -5519,6 +5548,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						"Export și Import: comutatoarele aleg ce intră; ▾ deschide localitățile și parcelele, ca să le bifezi pe rând. Culturile și datele de cultivare au comutatorul lor. Aa schimbă mărimea textului."));
 		help.entry(mini("log"), Tr.t("Log", "Jurnal"), Tr.t("What the app did, with the time: its size, lines and errors. See the log opens the lines (All, Errors, Today, Yesterday; a long touch copies a line); Share and Save are at the bottom.",
 				"Ce a făcut aplicația, cu ora: mărimea, liniile și erorile. Vezi jurnalul deschide liniile (Toate, Erori, Azi, Ieri; atingerea lungă copiază o linie); Trimite și Salvează sunt jos.") + " "
+				+ Tr.t("By email, the author's address is already filled in.", "Pe email, adresa autorului este deja pusă.") + " "
 				+ Tr.t("Delete analysed errors removes for good the errors already looked into.", "Șterge erorile analizate elimină definitiv erorile deja analizate.") + " "
 				+ Tr.t("Errors counts only the real errors not yet fixed; the fixed ones go to their own section at the end of the log, and the network's problems are warnings.",
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
@@ -5530,7 +5560,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));
 		help.entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.",
 				"O secțiune odată: un buton de sus o deschide și rămâne colorat. Căutare: scrii 2 litere sau mai multe; se deschide secțiunea cu textul, textul e marcat în mijlocul ecranului, iar › trece la următorul."));
-		help.entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp."));
+		help.entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp.") + " " + Tr.t("A picture of the app goes with it.", "Merge și o poză a aplicației."));
 		help.entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its data and what's new.", "Despre aplicație, datele ei și ce e nou."));
 		help.section(Tr.t("Updates", "Actualizări"));
 		help.entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",

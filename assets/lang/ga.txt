@@ -359,9 +359,7 @@ great destruction	scrios mór
 very great destruction	scrios an-mhór
 complete destruction	scrios iomlán
 The phone's own language is in the list too.	Tá teanga an fhóin féin sa liosta freisin.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: an aimsir, rabhaidh aimsire agus creathanna talún san áit a bhfuil tú, saor in aisce agus gan fógraí.
 Download the app (Android):	Íoslódáil an aip (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Oscail an comhad íoslódáilte agus suiteáil é. D'fhéadfadh an fón rabhadh a thabhairt nach ó Google Play a thagann an aip: roghnaigh "Suiteáil ar aon nós". Ansin nuashonraíonn an aip í féin ó GitHub.
 All versions:	Gach leagan:
 Send the app	Seol an aip
 Right edge	Imeall deas
@@ -2543,3 +2541,9 @@ Make the sheet smaller	Laghdaigh an fhuinneog
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Taispeánann Meteo Alarm Android an aimsir san áit a bhfuil tú, na rabhaidh oifigiúla agus, nuair a theastaíonn sé, loingseoireacht éigeandála a oibríonn gan idirlíon.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	In éigeandáil, treoraíonn an loingseoireacht thú go dtí an baile is gaire agus sábhálann sí pointe de do rian gach 10 nóiméad, ionas go bhfaighidh tú bealach ar ais; oibríonn an limistéar sábháilte, lena urlabhra, gan idirlíon.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Laghdaíonn an líne ag barr an bhosca íochtair é: tarraing anuas í nó tapáil í agus fásann an léarscáil; tarraing suas í chun gach rud a fheiceáil.
+Meteo Alarm: more than the weather.	Meteo Alarm: níos mó ná an aimsir.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Rabhaidh, creathanna talún, dialann barr agus loingseoireacht éigeandála gan idirlíon. Saor in aisce, gan fógraí.
+Help us test it: install it and send us the log from the app.	Cabhraigh linn í a thástáil: suiteáil í agus seol chugainn an logchomhad ón aip.
+The log holds your towns and position. By email it goes to the app's author.	Tá do bhailte agus do shuíomh sa logchomhad. Ar ríomhphost téann sé chuig údar na haipe.
+A picture of the app goes with it.	Téann pictiúr den aip leis.
+By email, the author's address is already filled in.	Ar ríomhphost tá seoladh an údair líonta cheana féin.

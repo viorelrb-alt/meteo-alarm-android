@@ -55,6 +55,8 @@ public class NavShotTest {
 		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
 		m.setAccessible(true);
 		m.invoke(am, apk);
+		// v2.344: -Dlang=en draws the windows in English (the picture of "Send the app").
+		if ("en".equals(System.getProperty("lang"))) ro.meteoalarm.android.core.Tr.set("en", null);
 		String out = System.getProperty("out", "/tmp/nav");
 		new File(out).getParentFile().mkdirs();
 		java.io.InputStream in = am.open("cities.txt");

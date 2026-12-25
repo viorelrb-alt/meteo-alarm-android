@@ -359,9 +359,7 @@ great destruction	veľké zničenie
 very great destruction	veľmi veľké zničenie
 complete destruction	úplné zničenie
 The phone's own language is in the list too.	V zozname je aj jazyk telefónu.
-Meteo Alarm: the weather, weather warnings and earthquakes where you are, free and without ads.	Meteo Alarm: počasie, výstrahy pred počasím a zemetrasenia tam, kde ste, zadarmo a bez reklám.
 Download the app (Android):	Stiahnite si aplikáciu (Android):
-Open the downloaded file and install it. The phone may warn that the app does not come from Google Play: choose "Install anyway". The app then updates itself from GitHub.	Otvorte stiahnutý súbor a nainštalujte ho. Telefón môže upozorniť, že aplikácia nie je z Google Play: zvoľte „Napriek tomu nainštalovať“. Potom sa aplikácia aktualizuje sama z GitHubu.
 All versions:	Všetky verzie:
 Send the app	Poslať aplikáciu
 Right edge	Pravý okraj
@@ -2543,3 +2541,9 @@ Make the sheet smaller	Zmenšiť okno
 Meteo Alarm Android shows the weather where you are, the official warnings and, when you need it, an emergency navigation that works without internet.	Meteo Alarm Android ukazuje počasie tam, kde si, oficiálne výstrahy a podľa potreby núdzovú navigáciu, ktorá funguje bez internetu.
 In an emergency, the navigation guides you to the nearest town and saves a point of your trail every 10 minutes, so you can find your way back; the zone you saved, with its relief, works without internet.	V núdzi ťa navigácia vedie do najbližšej obce a každých 10 minút uloží bod tvojej stopy, aby si sa mohol vrátiť; uložená oblasť s reliéfom funguje bez internetu.
 The line at the top of the lower box makes it small: drag it down or tap it, and the map grows; drag it up to see everything.	Čiara hore na spodnom poli ho zmenší: potiahni ju nadol alebo na ňu ťukni a mapa sa zväčší; potiahnutím nahor uvidíš všetko.
+Meteo Alarm: more than the weather.	Meteo Alarm: viac než počasie.
+Warnings, earthquakes, a crop diary and emergency navigation without internet. Free, no ads.	Výstrahy, zemetrasenia, denník plodín a núdzová navigácia bez internetu. Zadarmo, bez reklám.
+Help us test it: install it and send us the log from the app.	Pomôžte nám aplikáciu otestovať: nainštalujte ju a pošlite nám denník z aplikácie.
+The log holds your towns and position. By email it goes to the app's author.	Denník obsahuje vaše obce a polohu. E-mailom ide autorovi aplikácie.
+A picture of the app goes with it.	Priloží sa aj obrázok aplikácie.
+By email, the author's address is already filled in.	Pri e-maile je adresa autora už vyplnená.
