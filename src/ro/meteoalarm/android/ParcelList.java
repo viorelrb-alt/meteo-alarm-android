@@ -166,6 +166,10 @@ final class ParcelList {
 				}
 			}));
 		}
+		// v2.344: on a narrow phone the five buttons left no room for "Parcele": they stand a little closer.
+		if (!select && act.getResources().getConfiguration().screenWidthDp < 410)
+			for (int i = 0; i < hdr.getChildCount(); i++)
+				if (hdr.getChildAt(i) instanceof UiKit.IconView) hdr.getChildAt(i).getLayoutParams().width = k.px(44);
 		final ScrollView sv = new ScrollView(act);
 		listSv = sv;
 		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
@@ -249,7 +253,7 @@ final class ParcelList {
 
 	private TextView title(String t) {
 		TextView v = k.line(t, 22, k.ink, true);
-		v.setPadding(k.px(8), 0, k.px(8), 0);
+		v.setPadding(k.px(2), 0, k.px(2), 0);
 		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
 		return v;
 	}
