@@ -1,10 +1,10 @@
-Obecna wersja: v.2.330 · 24.12.2026
+Obecna wersja: v.2.331 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
-»@map Nawigacja|Okrągły przycisk kompasu obok Miejscowości otwiera mapę: ulice w telefonie, twoje położenie, wyszukiwanie, trasę pieszo z prowadzeniem, zapisane miejsca. Dwa palce powiększają. Czerwony przycisk SOS otwiera nawigację awaryjną: współrzędne, 3 najbliższe miejscowości, połączenie z numerem alarmowym i Wyślij pozycję.
+»@map Nawigacja|Okrągły przycisk kompasu obok Miejscowości otwiera mapę: ulice w telefonie, twoje położenie, wyszukiwanie, trasę pieszo z prowadzeniem, zapisane miejsca. Dwa palce powiększają. Czerwony przycisk SOS otwiera nawigację awaryjną: współrzędne, 3 najbliższe miejscowości, połączenie z numerem alarmowym i Wyślij pozycję. Widać też budynki, tam gdzie je mamy. Z ekranu miejscowości przycisk mapy otwiera jej mapę, nawet jeśli cię tam nie ma.
 »@city Miejscowości|Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie. Lista zostaje na miejscu, gdy zaznaczasz miejscowość lub działkę. Numery alarmowe spoza UE sprawdzono w oficjalnych źródłach.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.330
-»» W skrócie, co przynoszą wersje 2.280 – 2.330:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.331
+»» W skrócie, co przynoszą wersje 2.280 – 2.331:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości. Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.

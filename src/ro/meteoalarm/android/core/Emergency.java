@@ -34,7 +34,7 @@ public final class Emergency {
 		if (cc.equals("ua")) return new String[] { "112", "102 (" + Tr.t("police", "poliție") + ")" + " · " + "103 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "101 (" + Tr.t("fire", "pompieri") + ")" };
 		if (cc.equals("ru")) return new String[] { "112", "102 (" + Tr.t("police", "poliție") + ")" + " · " + "103 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "101 (" + Tr.t("fire", "pompieri") + ")" };
 		if (cc.equals("ad")) return new String[] { "112", "110 (" + Tr.t("police", "poliție") + ")" + " · " + "116 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "118 (" + Tr.t("fire", "pompieri") + ")" };
-		if (cc.equals("sm")) return new String[] { "112", "118 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "113 (" + Tr.t("gendarmerie", "jandarmerie") + ")" + " · " + "115 (" + Tr.t("civil police", "poliție civilă") + ")" };
+		if (cc.equals("sm")) return new String[] { "112", "118 (" + Tr.t("ambulance", "ambulanță") + ")" + " · " + "113 (" + Tr.t("gendarmerie", "jandarmerie") + ")" + " · " + "115 (" + Tr.t("civil police and fire service", "poliție civilă și pompieri") + ")" };
 		if (cc.equals("mc")) return new String[] { "112", "18 (" + Tr.t("fire", "pompieri") + ")" };
 		if (cc.equals("va")) return new String[] { "+39 06 698112", "" };
 		// The EU, the countries that have taken 112, and the small states around.
@@ -63,7 +63,7 @@ public final class Emergency {
 		if (cc.equals("ch") || cc.equals("li")) return new String[][] { { po, "117", "" }, { am, "144", "" }, { fi, "118", "" }, { eu, "112", "" } };
 		if (cc.equals("no")) return new String[][] { { po, "112", "" }, { am, "113", "" }, { fi, "110", "" } };
 		if (cc.equals("ad")) return new String[][] { { po, "110", "" }, { am, "116", "" }, { fi, "118", "" }, { eu, "112", "" } };
-		if (cc.equals("sm")) return new String[][] { { Tr.t("Gendarmerie", "Jandarmerie"), "113", "" }, { Tr.t("Civil police", "Poliție civilă"), "115", "" }, { am, "118", "" }, { eu, "112", "" } };
+		if (cc.equals("sm")) return new String[][] { { Tr.t("Gendarmerie", "Jandarmerie"), "113", "" }, { Tr.t("Civil police and fire service", "Poliție civilă și pompieri"), "115", "" }, { am, "118", "" }, { eu, "112", "" } };
 		if (cc.equals("mc")) return new String[][] { { po, "17", "" }, { am + " / " + fi, "18", "" }, { eu, "112", "" } };
 		return null;
 	}

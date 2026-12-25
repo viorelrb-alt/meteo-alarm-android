@@ -1,10 +1,10 @@
-Praegune versioon: v.2.330 · 24.12.2026
+Praegune versioon: v.2.331 · 24.12.2026
 » Lühidalt, mida see versioon toob:
-»@map Navigeerimine|Ümar kompassinupp Kohtade kõrval avab kaardi: telefonis olevad tänavad, sinu asukoht, otsing, jalgsitee juhatamisega, salvestatud kohad. Kaks sõrme suumivad. Punane SOS-nupp avab hädaolukorra navigeerimise: koordinaadid, 3 lähimat kohta, kõne hädaabinumbril ja Saada asukoht.
+»@map Navigeerimine|Ümar kompassinupp Kohtade kõrval avab kaardi: telefonis olevad tänavad, sinu asukoht, otsing, jalgsitee juhatamisega, salvestatud kohad. Kaks sõrme suumivad. Punane SOS-nupp avab hädaolukorra navigeerimise: koordinaadid, 3 lähimat kohta, kõne hädaabinumbril ja Saada asukoht. Näha on ka hooned, kus need meil on. Asula ekraanilt avab kaardinupp selle kaardi, isegi kui sa pole seal.
 »@city Asulad|Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti. Loend jääb paigale, kui märgid asula või kruntki. ELi-välised hädaabinumbrid on kontrollitud ametlikest allikatest.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.330
-»» Lühidalt, mida toovad versioonid 2.280 – 2.330:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.331
+»» Lühidalt, mida toovad versioonid 2.280 – 2.331:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi. Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani. Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.

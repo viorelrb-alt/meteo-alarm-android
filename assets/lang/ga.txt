@@ -2414,3 +2414,13 @@ Along 	Ar
 no internet	gan idirlíon
 Map and emergency navigation	Mapa agus loingseoireacht éigeandála
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Osclaíonn an cnaipe cuarach compáis in aice le Bailte an mapa: sráideanna an ghutháin, d'áit, cuardach, slí siúil le treoir, áiteanna sábháilte. Zúmálann dhá mhéar. Osclaíonn an cnaipe dearg SOS an loingseoireacht éigeandála: comhordanáidí, na 3 bhaile is gaire, glaoch ar an uimhir éigeandála agus Seol an suíomh.
+Zoom in	Zúmáil isteach
+Zoom out	Zúmáil amach
+Back to my position	Ar ais go dtí mo shuíomh
+Civil police and fire service	Póilíní sibhialta agus briogáid dóiteáin
+civil police and fire service	Póilíní sibhialta agus briogáid dóiteáin
+Search a street or touch the map to choose the place	Cuardaigh sráid nó tapáil an léarscáil chun an áit a roghnú
+THE MAP OF	LÉARSCÁIL
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Taispeánfar an bealach siúil nuair a bhíonn tú ar an léarscáil seo. Brúigh an cnaipe gorm chun filleadh ar do shuíomh.
+you are not here · the blue button takes you to your position	nílim anseo · tugann an cnaipe gorm chuig do shuíomh thú
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Feictear na foirgnimh freisin, nuair atá siad againn. Ó scáileán baile, osclaíonn an cnaipe léarscáile a léarscáil, fiú mura bhfuil tú ann.

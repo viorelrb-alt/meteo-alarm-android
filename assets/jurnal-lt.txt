@@ -1,10 +1,10 @@
-Dabartinė versija: v.2.330 · 24.12.2026
+Dabartinė versija: v.2.331 · 24.12.2026
 » Trumpai, ką atneša ši versija:
-»@map Navigacija|Apvalus kompaso mygtukas šalia Vietų atidaro žemėlapį: telefone esančias gatves, jūsų vietą, paiešką, maršrutą pėsčiomis su vedimu, išsaugotas vietas. Du pirštai keičia mastelį. Raudonas SOS mygtukas atidaro skubią navigaciją: koordinates, 3 artimiausias vietas, skambutį pagalbos numeriu ir Siųsti vietą.
+»@map Navigacija|Apvalus kompaso mygtukas šalia Vietų atidaro žemėlapį: telefone esančias gatves, jūsų vietą, paiešką, maršrutą pėsčiomis su vedimu, išsaugotas vietas. Du pirštai keičia mastelį. Raudonas SOS mygtukas atidaro skubią navigaciją: koordinates, 3 artimiausias vietas, skambutį pagalbos numeriu ir Siųsti vietą. Rodomi ir pastatai, kur juos turime. Iš vietovės ekrano žemėlapio mygtukas atidaro jos žemėlapį, net jei ten nesi.
 »@city Vietovės|Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą. Sąrašas lieka vietoje, kai pažymi vietovę ar sklypą. Pagalbos numeriai ne ES šalyse patikrinti oficialiuose šaltiniuose.
 =- Dizainas|smulkūs patobulinimai.
-»? Žiūrėti visas detales|Detalės · v.2.330
-»» Trumpai, ką atneša 2.280 – 2.330 versijos:
+»? Žiūrėti visas detales|Detalės · v.2.331
+»» Trumpai, ką atneša 2.280 – 2.331 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose. Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę. Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.

@@ -2414,3 +2414,13 @@ Along 	Pa
 no internet	bez interneta
 Map and emergency navigation	Karte un ārkārtas navigācija
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Apaļā kompasa poga blakus Vietām atver karti: telefonā esošās ielas, tavu atrašanās vietu, meklēšanu, maršrutu gājējiem ar vadīšanu, saglabātās vietas. Divi pirksti maina mērogu. Sarkanā SOS poga atver ārkārtas navigāciju: koordinātas, 3 tuvākās vietas, zvanu uz ārkārtas numuru un Sūtīt pozīciju.
+Zoom in	Pietuvināt
+Zoom out	Attālināt
+Back to my position	Atpakaļ uz manu atrašanās vietu
+Civil police and fire service	Civilā policija un ugunsdzēsēji
+civil police and fire service	Civilā policija un ugunsdzēsēji
+Search a street or touch the map to choose the place	Meklē ielu vai pieskaries kartei, lai izvēlētos vietu
+THE MAP OF	KARTE:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Ceļš kājām parādās, kad esi šajā kartē. Nospied zilo pogu, lai atgrieztos savā pozīcijā.
+you are not here · the blue button takes you to your position	tevis šeit nav · zilā poga aizved uz tavu pozīciju
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Redzamas arī ēkas, kur tās ir. No apdzīvotas vietas ekrāna kartes poga atver tās karti, pat ja tur neesi.

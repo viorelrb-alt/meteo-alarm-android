@@ -2414,3 +2414,13 @@ Along 	Ad
 no internet	uden internet
 Map and emergency navigation	Kort og nødnavigation
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Den runde kompasknap ved siden af Steder åbner kortet: vejene i telefonen, dit sted, søgning, gårute med vejledning, gemte steder. To fingre zoomer. Den røde SOS-knap åbner nødnavigationen: koordinater, de 3 nærmeste steder, opkald til nødnummeret og Send position.
+Zoom in	Zoom ind
+Zoom out	Zoom ud
+Back to my position	Tilbage til min position
+Civil police and fire service	Civilpoliti og brandvæsen
+civil police and fire service	Civilpoliti og brandvæsen
+Search a street or touch the map to choose the place	Søg efter en gade, eller tryk på kortet for at vælge stedet
+THE MAP OF	KORTET OVER
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Gåruten vises, når du er på dette kort. Tryk på den blå knap for at gå tilbage til din position.
+you are not here · the blue button takes you to your position	du er ikke her · den blå knap fører dig til din position
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Bygningerne vises også, hvor vi har dem. Fra en bys skærm åbner kortknappen byens kort, selv om du ikke er der.

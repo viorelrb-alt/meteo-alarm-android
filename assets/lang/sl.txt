@@ -2414,3 +2414,13 @@ Along 	Po
 no internet	brez interneta
 Map and emergency navigation	Zemljevid in nujna navigacija
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Okrogli gumb kompasa ob Krajih odpre zemljevid: ulice v telefonu, vaš položaj, iskanje, pot peš z vodenjem, shranjene kraje. Dva prsta povečata. Rdeči gumb SOS odpre nujno navigacijo: koordinate, 3 najbližje kraje, klic na številko za klic v sili in Pošlji položaj.
+Zoom in	Povečaj
+Zoom out	Pomanjšaj
+Back to my position	Nazaj na moj položaj
+Civil police and fire service	Civilna policija in gasilci
+civil police and fire service	Civilna policija in gasilci
+Search a street or touch the map to choose the place	Poišči ulico ali se dotakni zemljevida in izberi kraj
+THE MAP OF	ZEMLJEVID:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Pešpot se prikaže, ko si na tem zemljevidu. Pritisni modri gumb, da se vrneš na svoj položaj.
+you are not here · the blue button takes you to your position	nisi tukaj · modri gumb te popelje na tvoj položaj
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Prikazane so tudi stavbe, kjer jih imamo. Z zaslona kraja gumb zemljevida odpre njegov zemljevid, tudi če nisi tam.

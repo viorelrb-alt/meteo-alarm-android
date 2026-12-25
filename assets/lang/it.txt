@@ -2414,3 +2414,13 @@ Along 	Su
 no internet	senza internet
 Map and emergency navigation	Mappa e navigazione di emergenza
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Il pulsante rotondo con la bussola accanto a Luoghi apre la mappa: le vie nel telefono, la tua posizione, la ricerca, un percorso a piedi con guida, i luoghi salvati. Due dita fanno zoom. Il pulsante rosso SOS apre la navigazione di emergenza: coordinate, i 3 luoghi più vicini, la chiamata al numero di emergenza e Invia la posizione.
+Zoom in	Ingrandisci
+Zoom out	Riduci
+Back to my position	Torna alla mia posizione
+Civil police and fire service	Polizia civile e vigili del fuoco
+civil police and fire service	Polizia civile e vigili del fuoco
+Search a street or touch the map to choose the place	Cerca una via o tocca la mappa per scegliere il luogo
+THE MAP OF	MAPPA DI
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Il percorso a piedi compare quando sei su questa mappa. Premi il pulsante blu per tornare alla tua posizione.
+you are not here · the blue button takes you to your position	non sei qui · il pulsante blu ti porta alla tua posizione
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Si vedono anche gli edifici, dove li abbiamo. Dalla schermata di una località, il pulsante della mappa apre la sua mappa, anche se non sei lì.

@@ -2414,3 +2414,13 @@ Along 	Mööda
 no internet	internetita
 Map and emergency navigation	Kaart ja hädaolukorra navigeerimine
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Ümar kompassinupp Kohtade kõrval avab kaardi: telefonis olevad tänavad, sinu asukoht, otsing, jalgsitee juhatamisega, salvestatud kohad. Kaks sõrme suumivad. Punane SOS-nupp avab hädaolukorra navigeerimise: koordinaadid, 3 lähimat kohta, kõne hädaabinumbril ja Saada asukoht.
+Zoom in	Suumi sisse
+Zoom out	Suumi välja
+Back to my position	Tagasi minu asukohta
+Civil police and fire service	Tsiviilpolitsei ja tuletõrje
+civil police and fire service	Tsiviilpolitsei ja tuletõrje
+Search a street or touch the map to choose the place	Otsi tänavat või puuduta kaarti, et valida koht
+THE MAP OF	KAART:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Jalgsitee ilmub, kui oled sellel kaardil. Vajuta sinist nuppu, et naasta oma asukohta.
+you are not here · the blue button takes you to your position	sa pole siin · sinine nupp viib sind oma asukohta
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Näha on ka hooned, kus need meil on. Asula ekraanilt avab kaardinupp selle kaardi, isegi kui sa pole seal.

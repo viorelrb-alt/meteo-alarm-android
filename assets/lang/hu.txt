@@ -2414,3 +2414,13 @@ Along 	Rajta:
 no internet	internet nélkül
 Map and emergency navigation	Térkép és vészhelyzeti navigáció
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	A Helyek melletti kerek iránytű gomb megnyitja a térképet: a telefonon lévő utcákat, a helyzetedet, keresést, gyalogos útvonalat vezetéssel, mentett helyeket. Két ujjal nagyíthatsz. A piros SOS gomb a vészhelyzeti navigációt nyitja: koordináták, a 3 legközelebbi hely, hívás a segélyhívó számra és Pozíció küldése.
+Zoom in	Nagyítás
+Zoom out	Kicsinyítés
+Back to my position	Vissza a pozíciómra
+Civil police and fire service	Polgári rendőrség és tűzoltóság
+civil police and fire service	Polgári rendőrség és tűzoltóság
+Search a street or touch the map to choose the place	Keress utcát, vagy érintsd meg a térképet a hely kiválasztásához
+THE MAP OF	TÉRKÉP:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	A gyalogos útvonal akkor jelenik meg, ha ezen a térképen vagy. Nyomd meg a kék gombot, hogy visszatérj a pozíciódra.
+you are not here · the blue button takes you to your position	nem vagy itt · a kék gomb a pozíciódra visz
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Az épületek is látszanak, ahol megvannak. Egy település képernyőjéről a térképgomb megnyitja annak térképét, akkor is, ha nem vagy ott.

@@ -2414,3 +2414,13 @@ Along 	Via
 no internet	zonder internet
 Map and emergency navigation	Kaart en noodnavigatie
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	De ronde kompasknop naast Plaatsen opent de kaart: de straten in de telefoon, je plaats, zoeken, een looproute met begeleiding, opgeslagen plaatsen. Twee vingers zoomen. De rode SOS-knop opent de noodnavigatie: coördinaten, de 3 dichtstbijzijnde plaatsen, het bellen naar het noodnummer en Positie sturen.
+Zoom in	Inzoomen
+Zoom out	Uitzoomen
+Back to my position	Terug naar mijn positie
+Civil police and fire service	Burgerpolitie en brandweer
+civil police and fire service	Burgerpolitie en brandweer
+Search a street or touch the map to choose the place	Zoek een straat of tik op de kaart om de plek te kiezen
+THE MAP OF	KAART VAN
+The walking way appears when you are on this map. Press the blue button to go back to your position.	De wandelroute verschijnt als je op deze kaart bent. Tik op de blauwe knop om terug te gaan naar je positie.
+you are not here · the blue button takes you to your position	je bent hier niet · de blauwe knop brengt je naar je positie
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Ook de gebouwen zijn te zien, waar we ze hebben. Vanaf het scherm van een plaats opent de kaartknop de kaart ervan, ook als je er niet bent.

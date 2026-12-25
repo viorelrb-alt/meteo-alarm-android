@@ -2414,3 +2414,13 @@ Along 	По
 no internet	без інтернету
 Map and emergency navigation	Карта й екстрена навігація
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Кругла кнопка компаса поруч із Місцями відкриває карту: вулиці в телефоні, ваше місце, пошук, маршрут пішки з навігацією, збережені місця. Два пальці змінюють масштаб. Червона кнопка SOS відкриває екстрену навігацію: координати, 3 найближчі місця, дзвінок на екстрений номер і Надіслати позицію.
+Zoom in	Збільшити
+Zoom out	Зменшити
+Back to my position	Повернутися до моєї позиції
+Civil police and fire service	Цивільна поліція та пожежники
+civil police and fire service	Цивільна поліція та пожежники
+Search a street or touch the map to choose the place	Знайди вулицю або торкнися карти, щоб вибрати місце
+THE MAP OF	КАРТА
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Пішохідний маршрут з'явиться, коли ти будеш на цій карті. Натисни синю кнопку, щоб повернутися до своєї позиції.
+you are not here · the blue button takes you to your position	тебе тут немає · синя кнопка поверне тебе до твоєї позиції
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Видно й будівлі, де вони в нас є. З екрана населеного пункту кнопка карти відкриває його карту, навіть якщо тебе там немає.

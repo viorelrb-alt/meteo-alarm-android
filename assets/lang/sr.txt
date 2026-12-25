@@ -2348,3 +2348,13 @@ Along 	По
 no internet	без интернета
 Map and emergency navigation	Мапа и хитна навигација
 The round compass button next to Towns opens the map: the streets on the phone, your place, a search, a walking way with guidance, saved places. Two fingers zoom. The red SOS button opens the emergency navigation: coordinates, the 3 nearest towns, the call to the emergency number and Send the position.	Округло дугме компаса поред Места отвара мапу: улице у телефону, твој положај, претрагу, руту пешке са навигацијом, сачувана места. Два прста зумирају. Црвено дугме SOS отвара хитну навигацију: координате, 3 најближа места, позив на број за хитне случајеве и Пошаљи положај.
+Zoom in	Увећај
+Zoom out	Смањи
+Back to my position	Назад на мој положај
+Civil police and fire service	Цивилна полиција и ватрогасци
+civil police and fire service	Цивилна полиција и ватрогасци
+Search a street or touch the map to choose the place	Потражи улицу или додирни мапу да изабереш место
+THE MAP OF	МАПА
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Пешачка рута се појављује када си на овој мапи. Притисни плаво дугме да се вратиш на свој положај.
+you are not here · the blue button takes you to your position	ниси овде · плаво дугме те води на твој положај
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Приказане су и зграде, где их имамо. Са екрана места дугме мапе отвара његову мапу, чак и ако ниси тамо.

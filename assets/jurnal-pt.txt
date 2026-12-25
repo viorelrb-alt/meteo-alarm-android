@@ -1,10 +1,10 @@
-Versão atual: v.2.330 · 24.12.2026
+Versão atual: v.2.331 · 24.12.2026
 » Em resumo, o que traz esta versão:
-»@map Navegação|O botão redondo da bússola junto a Locais abre o mapa: as ruas do telemóvel, a tua posição, pesquisa, rota a pé com orientação, locais guardados. Dois dedos fazem zoom. O botão vermelho SOS abre a navegação de emergência: coordenadas, os 3 locais mais próximos, a chamada para o número de emergência e Enviar posição.
+»@map Navegação|O botão redondo da bússola junto a Locais abre o mapa: as ruas do telemóvel, a tua posição, pesquisa, rota a pé com orientação, locais guardados. Dois dedos fazem zoom. O botão vermelho SOS abre a navegação de emergência: coordenadas, os 3 locais mais próximos, a chamada para o número de emergência e Enviar posição. Também se veem os edifícios, onde os temos. No ecrã de uma localidade, o botão do mapa abre o seu mapa, mesmo que não estejas lá.
 »@city Localidades|Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo. A lista fica no sítio quando marcas uma localidade ou parcela. Os números de emergência fora da UE foram verificados em fontes oficiais.
 =- Design|pequenas melhorias.
-»? Ver todos os detalhes|Detalhes · v.2.330
-»» Em resumo, o que trazem as versões 2.280 – 2.330:
+»? Ver todos os detalhes|Detalhes · v.2.331
+»» Em resumo, o que trazem as versões 2.280 – 2.331:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@city Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões. Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.
 »»@map Mapas|Camadas, legenda e ▶ iguais em todos os mapas. Adiciona uma localidade no estrangeiro e a aplicação transfere as suas ruas, a região e as localidades do país. Sem internet vês onde estás e a direção para a localidade mais próxima. Uma transferência mostra a percentagem, continua fora da aplicação com uma notificação e recomeça sozinha quando a internet voltar.
