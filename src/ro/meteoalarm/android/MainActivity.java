@@ -157,6 +157,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		Log.i(this, "APP", "pornită " + VERSION + " · " + Log.device() + " · Android " + android.os.Build.VERSION.RELEASE
 				+ (b != null ? " · recreată de sistem" : "") + " · de la: " + (st == null || st.getAction() == null ? "?" : st.getAction().replace("android.intent.action.", ""))
 				+ " · task " + getTaskId());
+		Log.exits(this);
 		prefs = getSharedPreferences("settings", MODE_PRIVATE);
 		// v3.11 (Viorel): the right-edge text-size bar is gone; a size set by it by mistake (it also grew the ⚙︎ menu) goes back to 100% once.
 		if (!prefs.getBoolean("textReset311", false)) {

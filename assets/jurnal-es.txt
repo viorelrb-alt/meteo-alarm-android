@@ -1,4 +1,4 @@
-Versión actual: v.2.341 · 25.12.2026
+Versión actual: v.2.342 · 25.12.2026
 » En resumen, lo que trae esta versión:
 »@map Mi rastro|Un punto cada 10 minutos.
 »@map Regreso guiado|De vuelta por tu propio rastro.

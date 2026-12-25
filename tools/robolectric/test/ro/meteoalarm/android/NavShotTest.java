@@ -69,11 +69,21 @@ public class NavShotTest {
 		double la0 = 44.2030, lo0 = 27.3250;
 		String tilesDir = System.getProperty("tiles");
 		if (tilesDir != null) {
-			la0 = 45.36;
-			lo0 = 22.90;
+			la0 = Double.parseDouble(System.getProperty("la", "45.36"));
+			lo0 = Double.parseDouble(System.getProperty("lo", "22.90"));
 			File rd = new File(ctx.getFilesDir(), "relief");
 			rd.mkdirs();
 			for (File f : new File(tilesDir).listFiles()) java.nio.file.Files.copy(f.toPath(), new File(rd, f.getName()).toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+		}
+		if (System.getProperty("streets") != null) {
+			File od = new File(ctx.getFilesDir(), "offmaps");
+			od.mkdirs();
+			java.nio.file.Files.copy(new File(System.getProperty("streets")).toPath(), new File(od, "s-ro-calarasi.map").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+		}
+		if (System.getProperty("bld") != null) {
+			File bd = new File(ctx.getFilesDir(), "bld");
+			bd.mkdirs();
+			java.nio.file.Files.copy(new File(System.getProperty("bld")).toPath(), new File(bd, "ro-calarasi-calarasi.bld").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
 		}
 		for (String cf : cfg) {
 			String[] q = cf.split("x");
@@ -92,11 +102,29 @@ public class NavShotTest {
 				Nav.ret = null;
 				Trail t = Nav.newTrail(ctx);
 				long now = System.currentTimeMillis() - 12 * 600000L - 120000L;
-				for (int i = 0; i < 12; i++) t.offer(la0 - 0.0075 + i * 0.0006, lo0 - 0.012 + i * 0.0011, 12f, now + i * 600000L);
+				for (int i = 0; i < Integer.getInteger("pts", 12); i++) t.offer(la0 - 0.0075 + i * 0.0006, lo0 - 0.012 + i * 0.0011, 12f, now + i * 600000L);
 				set(NavService.class, "on", false);
 				NavPanel p = new NavPanel(ctx, reg, bold);
 				NavPanel.sheetMin = "1".equals(System.getenv("SHEETMIN"));
+				if (Boolean.getBoolean("on")) Nav.setOn(ctx, true);
 				p.showMap(cities, la0, lo0, 0f, dark, false, "Călărași");
+				if (System.getProperty("streets") != null) {
+					for (int k = 0; k < 100 && (Nav.working || !Nav.ready); k++) Thread.sleep(100);
+					System.out.println("WAYS " + Nav.ways.size() + " ready " + Nav.ready);
+				}
+				if (Boolean.getBoolean("take")) {
+					// the first GPS fix of the phone arrives a few seconds after the window opens
+					android.location.Location fx = new android.location.Location("gps");
+					fx.setLatitude(la0);
+					fx.setLongitude(lo0);
+					fx.setAccuracy(41f);
+					fx.setTime(System.currentTimeMillis());
+					Method tk = NavPanel.class.getDeclaredMethod("take", android.location.Location.class);
+					tk.setAccessible(true);
+					tk.invoke(p, fx);
+					for (int k = 0; k < 40 && Nav.working; k++) Thread.sleep(100);
+					org.robolectric.shadows.ShadowLooper.idleMainLooper();
+				}
 				if (sc.equals("pos")) {
 					set(p, "scr", 0);
 				} else if (sc.equals("nav")) {

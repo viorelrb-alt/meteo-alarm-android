@@ -279,6 +279,13 @@ final class NavPanel extends View {
 		};
 		pick = Nav.guiding.length() > 0 ? Nav.picked : 0;
 		open = true;
+		Log.screen = new Log.Screen() {
+			public String now() {
+				return "NAVIGARE ecran " + (ordinary ? new String[] { "poziția", "urma", "întoarcere", "oprită" }[Math.max(0, Math.min(3, scr))] : "navigare spre localitate") + ", mod " + mode + ", " + String.format(java.util.Locale.US, "%.1f", mpp)
+						+ " m/px, drumuri " + Nav.ways.size() + ", urmă " + (Nav.trail == null ? "-" : String.valueOf(Nav.trail.size())) + ", navigarea " + (NavService.running() ? "rulează" : Nav.isOn(getContext()) ? "oprită" : "nu e pornită")
+						+ ", caseta " + (sheetMin ? "mică" : "mare") + ", relief " + (Relief.working ? "se salvează" : "gata");
+			}
+		};
 		Context ctx = getContext();
 		lm = (LocationManager) ctx.getSystemService(Context.LOCATION_SERVICE);
 		viewing = false;
@@ -321,6 +328,7 @@ final class NavPanel extends View {
 	void hide() {
 		if (!open) return;
 		open = false;
+		Log.screen = null;
 		NavFetch.listener = null;
 		try {
 			if (lm != null) lm.removeUpdates(fix);
@@ -897,13 +905,28 @@ final class NavPanel extends View {
 		}
 	}
 
+	private long failAt;
+
+	/** A part of the map could not be drawn: the reason goes in the log (once a minute), the rest of the map is drawn. */
+	private void drawFail(String what, Throwable x) {
+		long now = System.currentTimeMillis();
+		if (now - failAt < 60000) return;
+		failAt = now;
+		StackTraceElement[] st = x.getStackTrace();
+		Log.e(getContext(), "NAVIGARE", "desenarea (" + what + ") a eșuat: " + x.getClass().getName() + (x.getMessage() != null ? " " + x.getMessage() : "") + (st.length > 0 ? " la " + st[0].getClassName().replace("ro.meteoalarm.android.", "") + "." + st[0].getMethodName() + ":" + st[0].getLineNumber() : ""));
+	}
+
 	private void drawMap(Canvas c, NavRoute.Route r, CompassPanel.Town to, float u, int ink, int dim, int accent, int red) {
 		if (Double.isNaN(lat)) return;
 		fitMap(r, to);
 		boxes();
 		double s = mLa - map.height() / 2 * mpp / 110540, n = mLa + map.height() / 2 * mpp / 110540;
 		double w = mLo - map.width() / 2 * mpp / (111320 * mCos), e = mLo + map.width() / 2 * mpp / (111320 * mCos);
-		Relief.draw(getContext(), c, p, map, mLa, mLo, mpp, dark, dp);
+		try {
+			Relief.draw(getContext(), c, p, map, mLa, mLo, mpp, dark, dp);
+		} catch (Throwable x) {
+			drawFail("relieful", x); // v2.342: a failure of the relief must not stop the app: the map is drawn without it
+		}
 		List<NavRoute.Way> ws = Nav.ways;
 		int[] colors = dark ? new int[] { 0xFF39465C, 0xFF46546C, 0xFF4B5A74, 0xFF5B6B86, 0xFF6A7B97, 0xFF7C8DAA, 0xFF8EA0BD }
 				: new int[] { 0xFFB9C2D0, 0xFFA9B4C6, 0xFFB4BFD0, 0xFF9AA7BC, 0xFF8895AE, 0xFF7886A1, 0xFF687892 };
@@ -911,7 +934,11 @@ final class NavPanel extends View {
 		// v2.331: the buildings under the roads (when the file of the place is on the phone)
 		if (mpp < 6) {
 			int bf = dark ? 0xFF2B3649 : 0xFFD3DBE8, be = dark ? 0xFF3A4760 : 0xFFB4BFD1;
-			for (Bld b : Bld.get(getContext(), mLa, mLo)) b.draw(c, p, map, mLa, mLo, mpp, bf, be, mpp < 1.8 ? Math.max(1f, dp * 0.6f) : 0);
+			try {
+				for (Bld b : Bld.get(getContext(), mLa, mLo)) b.draw(c, p, map, mLa, mLo, mpp, bf, be, mpp < 1.8 ? Math.max(1f, dp * 0.6f) : 0);
+			} catch (Throwable x) {
+				drawFail("clădirile", x);
+			}
 		}
 		p.setStrokeCap(Paint.Cap.ROUND);
 		boolean small = mpp > 14;

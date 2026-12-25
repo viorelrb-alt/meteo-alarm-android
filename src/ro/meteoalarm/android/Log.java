@@ -50,6 +50,74 @@ final class Log {
 		write(ctx, 'E', cat, msg + (t == null ? "" : ": " + t.getClass().getSimpleName() + (t.getMessage() != null ? " " + t.getMessage() : "")));
 	}
 
+	/** v2.342: what the open screen is (set by a window while it is open), written with an unexpected stop. */
+	interface Screen {
+		String now();
+	}
+
+	static volatile Screen screen;
+
+	/**
+	 * v2.342 (Viorel 25.12: the app stopped on the NAVIGARE button and the log said nothing): an exception nobody caught is written
+	 * at once, with the thread, the place in the code and the open screen; then the system stops the app as usual.
+	 */
+	static void crash(Context ctx, Thread th, Throwable t) {
+		try {
+			StringBuilder b = new StringBuilder("oprire neașteptată în firul " + (th == null ? "?" : th.getName()) + ": " + t.getClass().getName() + (t.getMessage() != null ? " " + t.getMessage() : ""));
+			Screen sc = screen;
+			if (sc != null) {
+				try {
+					b.append(" · ecran: ").append(sc.now());
+				} catch (Throwable x) {
+					b.append(" · ecran necitit");
+				}
+			}
+			b.append(" · memorie liberă ").append(Runtime.getRuntime().freeMemory() / 1048576).append(" MB din ").append(Runtime.getRuntime().maxMemory() / 1048576);
+			write(ctx, 'E', "OPRIRE", b.toString());
+			int n = 0;
+			for (Throwable c = t; c != null && n < 14; c = c.getCause() == c ? null : c.getCause()) {
+				if (c != t) write(ctx, 'E', "OPRIRE", "cauza: " + c.getClass().getName() + (c.getMessage() != null ? " " + c.getMessage() : ""));
+				int k = 0;
+				for (StackTraceElement f : c.getStackTrace()) {
+					if (k++ >= 8) break;
+					write(ctx, 'E', "OPRIRE", "  la " + f.getClassName().replace("ro.meteoalarm.android.", "") + "." + f.getMethodName() + ":" + f.getLineNumber());
+					n++;
+				}
+			}
+		} catch (Throwable x) {
+			// the log must never make the stop worse
+		}
+	}
+
+	/** v2.342: at the start, why Android ended the last runs of the app (a crash, a native crash, no memory, a hang): once each. */
+	static void exits(Context ctx) {
+		if (android.os.Build.VERSION.SDK_INT < 30) return;
+		try {
+			android.app.ActivityManager am = (android.app.ActivityManager) ctx.getSystemService(Context.ACTIVITY_SERVICE);
+			android.content.SharedPreferences pf = ctx.getSharedPreferences("exits", Context.MODE_PRIVATE);
+			long seen = pf.getLong("seen", 0), top = seen;
+			java.util.List<android.app.ApplicationExitInfo> l = am.getHistoricalProcessExitReasons(null, 0, 6);
+			for (int k = l.size() - 1; k >= 0; k--) {
+				android.app.ApplicationExitInfo e = l.get(k);
+				if (e.getTimestamp() <= seen) continue;
+				top = Math.max(top, e.getTimestamp());
+				int r = e.getReason();
+				if (r == android.app.ApplicationExitInfo.REASON_USER_REQUESTED || r == android.app.ApplicationExitInfo.REASON_USER_STOPPED || r == android.app.ApplicationExitInfo.REASON_PERMISSION_CHANGE) continue;
+				String why = r == android.app.ApplicationExitInfo.REASON_CRASH ? "eroare în aplicație" : r == android.app.ApplicationExitInfo.REASON_CRASH_NATIVE ? "eroare nativă (cod de sistem)"
+						: r == android.app.ApplicationExitInfo.REASON_ANR ? "aplicația nu a răspuns" : r == android.app.ApplicationExitInfo.REASON_LOW_MEMORY ? "lipsă de memorie"
+						: r == android.app.ApplicationExitInfo.REASON_SIGNALED ? "oprită de semnal " + e.getStatus() : r == android.app.ApplicationExitInfo.REASON_EXCESSIVE_RESOURCE_USAGE ? "consum prea mare"
+						: r == android.app.ApplicationExitInfo.REASON_DEPENDENCY_DIED ? "a căzut o dependență" : r == android.app.ApplicationExitInfo.REASON_INITIALIZATION_FAILURE ? "pornire eșuată"
+						: r == android.app.ApplicationExitInfo.REASON_OTHER ? "alt motiv" : "motiv " + r;
+				write(ctx, r == android.app.ApplicationExitInfo.REASON_CRASH || r == android.app.ApplicationExitInfo.REASON_CRASH_NATIVE || r == android.app.ApplicationExitInfo.REASON_ANR ? 'E' : 'W', "OPRIRE",
+						"Android: ultima rulare s-a terminat la " + new SimpleDateFormat("HH:mm:ss", Locale.US).format(new Date(e.getTimestamp())) + ": " + why + (e.getDescription() != null ? " (" + e.getDescription() + ")" : "")
+								+ " · importanță " + e.getImportance() + " · memorie " + e.getRss() / 1024 + " MB");
+			}
+			if (top > seen) pf.edit().putLong("seen", top).apply();
+		} catch (Throwable x) {
+			write(ctx, 'W', "OPRIRE", "motivele opririlor nu s-au putut citi: " + x);
+		}
+	}
+
 	private static File dir(Context c) {
 		File d = new File(c.getFilesDir(), "log");
 		d.mkdirs();

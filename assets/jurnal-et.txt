@@ -1,4 +1,4 @@
-Praegune versioon: v.2.341 · 25.12.2026
+Praegune versioon: v.2.342 · 25.12.2026
 » Lühidalt, mida see versioon toob:
 »@map Minu jälg|Punkt iga 10 minuti järel.
 »@map Juhitud tagasitee|Tagasi mööda oma jälge.

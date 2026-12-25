@@ -1732,7 +1732,11 @@ public final class Screen {
 		updFloat = true;
 		float upMid = nw > 0 ? paneBot + 18 + boxH / 2 : paneBot + 14 + 26;
 		floatUpdated(cw - 40, upMid);
-		quakeButton(40, nw > 0 ? paneBot + 18 + boxH + 22 + 30 : upMid, cw / 2f - 60); // v2.230 (Viorel): left; v2.242: under the warnings
+		// v2.230 (Viorel): left; v2.242: under the warnings. v2.342 (Viorel 25.12): it goes up with the page, with the warnings it sits under,
+		// and is gone once that box is under the glass (no box seen, no button); with no warnings it stays on the row of "updated"
+		float qMid = nw > 0 ? paneBot + 18 + boxH + 22 + 30 - pageS.scroll : upMid;
+		if (nw > 0 && qMid - 26 < paneBot) quakeArea[2] = 0;
+		else quakeButton(40, qMid, cw / 2f - 60);
 		capsules(fb);
 		battery(fb, cw - 24, true);
 		footFb = fb;
