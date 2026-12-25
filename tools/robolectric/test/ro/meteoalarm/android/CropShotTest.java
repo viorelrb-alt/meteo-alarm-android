@@ -128,6 +128,16 @@ public class CropShotTest {
 		shot(root, w, h, dark, out + "-3treat-end.png");
 		u.harvest(p, 0);
 		shot(root, w, h, dark, out + "-4harvest.png");
+		u.irrigation(p, null);
+		shot(root, w, h, dark, out + "-5irrig.png");
+		u.measurement(p, null);
+		shot(root, w, h, dark, out + "-6meas.png");
+		u.note(p, null);
+		shot(root, w, h, dark, out + "-7note.png");
+		u.phase(p, 0);
+		shot(root, w, h, dark, out + "-8phase.png");
+		u.history(p);
+		shot(root, w, h, dark, out + "-9hist.png");
 	}
 
 	/** The open sheet to its end. */

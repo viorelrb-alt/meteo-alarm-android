@@ -100,6 +100,7 @@ final class UiKit {
 		TextView v = text(t.toUpperCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang())), 12, dim, true);
 		v.setLetterSpacing(0.08f);
 		v.setPadding(px(2), px(16), 0, px(6));
+		v.setTag(Columns.KEEP); // a heading stays with what follows it
 		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
 		return v;
 	}
@@ -245,13 +246,16 @@ final class UiKit {
 		b.setPadding(px(14), px(8), px(14), px(8));
 		b.setMinimumHeight(px(56));
 		LinearLayout c = col();
-		c.addView(text(label, 12.5f, dim, false));
+		TextView lt = text(label, 12.5f, dim, false);
+		lt.setTag("label");
+		c.addView(lt);
 		TextView v = line(value, 18, ink, true);
 		v.setTag("value");
 		c.addView(v);
 		b.addView(c, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		if (right != null) {
 			TextView rt = text(right, 13, dim, false);
+			rt.setTag("right");
 			rt.setPadding(px(8), 0, 0, 0); // v2.347: the word does not touch a long value
 			b.addView(rt);
 		}
@@ -448,8 +452,8 @@ final class UiKit {
 		final FrameLayout root;
 		Runnable onClose;
 		private LinearLayout head;
-		/** v2.347: the form is in two columns (a wide, low screen). */
-		private boolean two;
+		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
+		private final boolean two = a.getResources().getDisplayMetrics().widthPixels >= px(600);
 
 		Sheet(FrameLayout root, String icon, String title) {
 			this.root = root;
@@ -494,33 +498,16 @@ final class UiKit {
 			});
 		}
 
-		/**
-		 * v2.347 (Viorel: in landscape two columns, so it is all in sight): the two columns of INTO on a wide screen held
-		 * sideways, else INTO twice (one column, in the order the fields are added). Cancel and Save then go in the title row.
-		 */
-		LinearLayout[] columns(LinearLayout into) {
-			android.util.DisplayMetrics m = a.getResources().getDisplayMetrics();
-			two = m.widthPixels > m.heightPixels && m.widthPixels >= px(600);
-			if (!two) return new LinearLayout[] { into, into };
-			LinearLayout r = row(), left = col(), right = col();
-			r.setGravity(Gravity.TOP);
-			r.setBaselineAligned(false);
-			r.addView(left, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
-			rl.leftMargin = px(14);
-			r.addView(right, rl);
-			into.addView(r);
-			return new LinearLayout[] { left, right };
-		}
-
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
+			// v2.347: as many columns as the width holds, in the form's order
+			if (content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(300) * Math.max(1f, ts * 0.85f)), px(14));
 			ScrollView sv = new ScrollView(a);
 			sv.setFillViewport(false);
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
 			int w = a.getResources().getDisplayMetrics().widthPixels;
-			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(w - px(32), px(900)) : Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(w - px(32), px(1100)) : Math.min(w, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 			sl.topMargin = two ? px(8) : px(40);
 			scrim.addView(sv, sl);
 			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));

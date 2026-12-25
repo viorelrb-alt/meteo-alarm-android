@@ -116,7 +116,9 @@ final class CropUi {
 		b.addView(k.caps(Tr.t("Current crop", "Cultura actuală") + (st.split() ? " · " + st.subs.size() + Tr.t(" subparcels", " subparcele") : "")));
 		for (int i = 0; i < st.subs.size(); i++) b.addView(subCard(p, st, i, cols[i], days), k.lp(-1, -2, i == 0 ? 0 : 10));
 		b.addView(k.caps(Tr.t("Record", "Înregistrează")));
-		LinearLayout r = k.row();
+		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
+		boolean sideways = dm.widthPixels > dm.heightPixels;
+		ViewGroup r = sideways ? new UiKit.Wrap(a, k.px(8)) : k.row();
 		String[][] bt = { { "drop", Tr.t("Irrigation", "Irigare") }, { "gauge", Tr.t("Measurement", "Măsurătoare") }, { "spray", Tr.t("Treatment", "Tratament") },
 				{ "note", Tr.t("Note", "Notă") } };
 		for (int i = 0; i < bt.length; i++) {
@@ -124,13 +126,15 @@ final class CropUi {
 			LinearLayout c = k.col();
 			c.setGravity(Gravity.CENTER);
 			c.setBackground(k.round(k.card, k.px(16), k.edge));
-			c.setPadding(k.px(4), k.px(10), k.px(4), k.px(10));
+			c.setPadding(k.px(sideways ? 16 : 4), k.px(10), k.px(sideways ? 16 : 4), k.px(10));
 			c.setMinimumHeight(k.px(76));
+			c.setMinimumWidth(k.px(64));
 			UiKit.IconView iv = k.new IconView(bt[i][0], k.accent);
 			c.addView(iv, new LinearLayout.LayoutParams(k.px(26), k.px(26)));
-			TextView t = k.line(bt[i][1], 13.5f, k.ink, false);
+			// sideways the button is as wide as its word; upright the word shrinks into its quarter
+			TextView t = sideways ? k.text(bt[i][1], 13.5f, k.ink, false) : k.line(bt[i][1], 13.5f, k.ink, false);
 			t.setGravity(Gravity.CENTER);
-			c.addView(t, k.lp(-1, -2, 6));
+			c.addView(t, k.lp(sideways ? -2 : -1, -2, 6)); // a match-parent label would not widen the button
 			c.setContentDescription(bt[i][1]);
 			c.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
@@ -142,7 +146,8 @@ final class CropUi {
 			});
 			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
 			if (i > 0) lp.leftMargin = k.px(8);
-			r.addView(c, lp);
+			if (sideways) r.addView(c);
+			else r.addView(c, lp);
 		}
 		b.addView(r);
 		List<Crops.Ev> evs = CropStore.events(a, p.id);
@@ -167,6 +172,8 @@ final class CropUi {
 			}
 		});
 		b.addView(all);
+		// v2.347 (Viorel): sideways and on a tablet the page's parts sit in columns
+		Columns.spread(b, Math.round(k.px(300) * Math.max(1f, k.ts * 0.85f)), k.px(14));
 		return b;
 	}
 
@@ -354,7 +361,9 @@ final class CropUi {
 			on = 0;
 			where[0] = codes.get(0);
 		}
-		View v = k.chips(l.toArray(new String[0]), on, new UiKit.Pick() {
+		boolean[] picked = new boolean[l.size()];
+		if (on >= 0 && on < picked.length) picked[on] = true;
+		View v = k.chipsWrap(l.toArray(new String[0]), picked, false, new UiKit.Pick() {
 			public void pick(int i) {
 				where[0] = i < 0 ? codes.get(0) : codes.get(i);
 			}
@@ -632,27 +641,17 @@ final class CropUi {
 		Calendar now = Calendar.getInstance();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" },
 				time = { old != null && old.time.length() == 5 ? old.time : String.format(Locale.US, "%02d:%02d", now.get(Calendar.HOUR_OF_DAY), now.get(Calendar.MINUTE)) };
-		final LinearLayout[] col = sheet.columns(c);
-		if (col[0] == c) {
-			// v2.347: one under the other; side by side the date was cut ("25 decembrie 20…")
-			c.addView(dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 4));
-			c.addView(timeBox(time), k.lp(-1, -2, 8));
-		} else {
-			LinearLayout dt = k.row();
-			dt.setBaselineAligned(false);
-			dt.addView(dateBox(date, Tr.t("Date", "Data")), new LinearLayout.LayoutParams(0, -2, 2));
-			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, -2, 1);
-			tl.leftMargin = k.px(8);
-			dt.addView(timeBox(time), tl);
-			col[0].addView(dt, k.lp(-1, -2, 4));
-		}
-		final EditText prod = k.field(col[0], Tr.t("Product", "Produs"), old != null ? old.get("product") : "", Tr.t("e.g. Fungicide X", "ex. Fungicid X"), false);
+		// v2.347: date and time side by side when both fit whole
+		c.addView(new Pair(a, dateBox(date, Tr.t("Date", "Data")), timeBox(time), k.px(8)), k.lp(-1, -2, 4));
+		final EditText prod = k.field(c, Tr.t("Product", "Produs"), old != null ? old.get("product") : "", Tr.t("e.g. Fungicide X", "ex. Fungicid X"), false);
 		prod.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		List<String> used = CropStore.products(a);
 		if (!used.isEmpty()) {
 			final String[] us = used.toArray(new String[0]);
-			col[0].addView(k.text(Tr.t("Used before:", "Folosite:"), 12.5f, k.dim, false), k.lp(-1, -2, 6));
-			col[0].addView(k.chips(us, -1, new UiKit.Pick() {
+			TextView ub = k.text(Tr.t("Used before:", "Folosite:"), 12.5f, k.dim, false);
+			ub.setTag(Columns.KEEP);
+			c.addView(ub, k.lp(-1, -2, 6));
+			c.addView(k.chipsWrap(us, null, false, new UiKit.Pick() {
 				public void pick(int i) {
 					if (i >= 0) prod.setText(us[i]);
 				}
@@ -661,7 +660,9 @@ final class CropUi {
 		final String[] typeKeys = { "fungicide", "insecticide", "herbicide", "foliar" };
 		final String[] typeNames = { Tr.t("Fungicide", "Fungicid"), Tr.t("Insecticide", "Insecticid"), Tr.t("Herbicide", "Erbicid"), Tr.t("Foliar", "Foliar") };
 		final int[] type = { old != null ? java.util.Arrays.asList(typeKeys).indexOf(old.get("type")) : -1 };
-		col[0].addView(k.chips(typeNames, type[0], new UiKit.Pick() {
+		boolean[] typeOn = new boolean[typeNames.length];
+		if (type[0] >= 0) typeOn[type[0]] = true;
+		c.addView(k.chipsWrap(typeNames, typeOn, false, new UiKit.Pick() {
 			public void pick(int i) {
 				type[0] = i;
 			}
@@ -677,14 +678,14 @@ final class CropUi {
 				kg[0] = i == 1;
 			}
 		}), ul);
-		col[1].addView(dr, k.lp(-1, -2, col[0] == c ? 8 : 4));
+		c.addView(dr, k.lp(-1, -2, 8));
 		// v2.347: the pre-harvest interval, from the product's label (the app does not know it)
-		final EditText phi = k.field(col[1], Tr.t("Pre-harvest interval (days)", "Timp de pauză (zile până la recoltare)"), old != null ? old.get("phi") : "", "14", true);
+		final EditText phi = k.field(c, Tr.t("Pre-harvest interval (days)", "Timp de pauză (zile până la recoltare)"), old != null ? old.get("phi") : "", "14", true);
 		phi.setInputType(InputType.TYPE_CLASS_NUMBER);
-		where(col[1], p, st, where, true);
+		where(c, p, st, where, true);
 		final TextView verdict = k.text("", 14, k.ink, false);
 		verdict.setPadding(k.px(12), k.px(10), k.px(12), k.px(10));
-		col[1].addView(verdict, k.lp(-1, -2, 10));
+		c.addView(verdict, k.lp(-1, -2, 10));
 		final Runnable check = new Runnable() {
 			public void run() {
 				sprayCheck(p, date[0], time[0], verdict);
@@ -710,7 +711,7 @@ final class CropUi {
 				h.postDelayed(this, 700);
 			}
 		});
-		deleteButton(col[1], p, old);
+		deleteButton(c, p, old);
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				String pr = prod.getText().toString().trim();
@@ -897,14 +898,13 @@ final class CropUi {
 		LinearLayout c = k.col();
 		final String[] date = { today() };
 		String until = CropStore.phiUntil(a, p.id, st.split() ? String.valueOf(s.code) : "", today());
-		final LinearLayout[] col = sheet.columns(c);
-		if (until.length() > 0) col[0].addView(phiLine(until), k.lp(-1, -2, 4));
-		col[0].addView(dateBox(date, Tr.t("Harvest date", "Data recoltării")), k.lp(-1, -2, 4));
+		if (until.length() > 0) c.addView(phiLine(until), k.lp(-1, -2, 4));
+		c.addView(dateBox(date, Tr.t("Harvest date", "Data recoltării")), k.lp(-1, -2, 4));
 		final double area = CropStore.hectares(p, st, i);
 		final EditText y = k.field(null, Tr.t("Yield (optional), t/ha", "Producție (opțional), t/ha"), "", "6,2", true);
 		final LinearLayout tot = k.tapBox(Tr.t("Total", "Total"), "–", null, null);
 		tot.setClickable(false);
-		col[0].addView(two(boxOf(y), tot), k.lp(-1, -2, 8));
+		c.addView(two(boxOf(y), tot), k.lp(-1, -2, 8));
 		y.addTextChangedListener(new android.text.TextWatcher() {
 			public void beforeTextChanged(CharSequence q, int a1, int b1, int c1) {
 			}
@@ -917,10 +917,10 @@ final class CropUi {
 			public void afterTextChanged(android.text.Editable q) {
 			}
 		});
-		final EditText note = k.field(col[1], Tr.t("Note (optional)", "Notă (opțional)"), "", Tr.t("moisture 14%", "umiditate 14%"), false);
+		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", Tr.t("moisture 14%", "umiditate 14%"), false);
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		String others = st.split() && st.subs.size() > 1 ? Tr.t(" The other subparcels keep their crops.", " Celelalte subparcele își continuă cultura.") : "";
-		col[1].addView(k.text(Tr.t("After saving, the crop goes into the parcel's history and the field rests until the next crop.",
+		c.addView(k.text(Tr.t("After saving, the crop goes into the parcel's history and the field rests until the next crop.",
 				"După salvare, cultura intră în istoricul parcelei, iar terenul rămâne în pauză până la cultura următoare.") + others, 13, k.dim, false), k.lp(-1, -2, 8));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {

@@ -33,6 +33,11 @@ class FitText extends TextView {
 		super.setTextSize(TypedValue.COMPLEX_UNIT_PX, base);
 	}
 
+	/** The size it was given (px), before any shrinking. */
+	float base() {
+		return base;
+	}
+
 	/** From now on one row (shrunk down to MIN). */
 	FitText one(float min) {
 		lines = 1;
