@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Inzoomen
 Zoom out	Uitzoomen
 Back to my position	Terug naar mijn positie
+Civil police and fire service	Burgerpolitie en brandweer
+civil police and fire service	Burgerpolitie en brandweer

@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Nagyítás
 Zoom out	Kicsinyítés
 Back to my position	Vissza a pozíciómra
+Civil police and fire service	Polgári rendőrség és tűzoltóság
+civil police and fire service	Polgári rendőrség és tűzoltóság

@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Zúmáil isteach
 Zoom out	Zúmáil amach
 Back to my position	Ar ais go dtí mo shuíomh
+Civil police and fire service	Póilíní sibhialta agus briogáid dóiteáin
+civil police and fire service	Póilíní sibhialta agus briogáid dóiteáin

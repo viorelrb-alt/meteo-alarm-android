@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Priartinti
 Zoom out	Nutolinti
 Back to my position	Grįžti į mano vietą
+Civil police and fire service	Civilinė policija ir ugniagesiai
+civil police and fire service	Civilinė policija ir ugniagesiai

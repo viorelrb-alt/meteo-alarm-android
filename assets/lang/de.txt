@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Vergrößern
 Zoom out	Verkleinern
 Back to my position	Zurück zu meiner Position
+Civil police and fire service	Zivilpolizei und Feuerwehr
+civil police and fire service	Zivilpolizei und Feuerwehr

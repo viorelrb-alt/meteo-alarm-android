@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Povećaj
 Zoom out	Smanji
 Back to my position	Natrag na moj položaj
+Civil police and fire service	Civilna policija i vatrogasci
+civil police and fire service	Civilna policija i vatrogasci

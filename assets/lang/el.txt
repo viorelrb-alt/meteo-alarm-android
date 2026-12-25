@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Μεγέθυνση
 Zoom out	Σμίκρυνση
 Back to my position	Επιστροφή στη θέση μου
+Civil police and fire service	Πολιτική αστυνομία και πυροσβεστική
+civil police and fire service	Πολιτική αστυνομία και πυροσβεστική

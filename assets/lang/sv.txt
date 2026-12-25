@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Zooma in
 Zoom out	Zooma ut
 Back to my position	Tillbaka till min position
+Civil police and fire service	Civilpolis och brandkår
+civil police and fire service	Civilpolis och brandkår

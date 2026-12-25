@@ -7,6 +7,7 @@
 - Localități și Parcele: lista rămâne pe loc când bifezi o casetă.
 - Numerele de urgență din afara UE, verificate pe surse oficiale; la Serbia, Bosnia și Albania, 112 e ultimul, cu nota că funcționarea lui e incertă.
 - Apelul de urgență: pictogramă de mobil cu ecran, nu receptorul vechi; butoanele de pe hartă au etichete pentru TalkBack.
+- Ghidarea de urgență: două butoane alăturate, „Ecran stins” și „Oprește ghidarea”. San Marino: 115 = poliție civilă și pompieri.
 - Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 ## English
@@ -18,4 +19,5 @@
 - Towns and Parcels: the list stays in place when you tick a box.
 - Emergency numbers outside the EU, checked on official sources; for Serbia, Bosnia and Albania 112 comes last, with a note that it may not work.
 - The emergency call shows a mobile phone with a screen, not the old handset; the buttons on the map have labels for TalkBack.
+- Emergency guidance: two buttons side by side, "Screen off" and "Stop the guidance". San Marino: 115 = civil police and fire service.
 - Design improvements and fixes for reported bugs.

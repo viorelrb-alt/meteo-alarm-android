@@ -2351,3 +2351,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Увеличить
 Zoom out	Уменьшить
 Back to my position	Вернуться к моей позиции
+Civil police and fire service	Гражданская полиция и пожарные
+civil police and fire service	Гражданская полиция и пожарные

@@ -90,7 +90,7 @@ final class NavPanel extends View {
 		}
 	};
 	// Where the parts are, for the taps.
-	private final RectF bClose = new RectF(), bBanner = new RectF(), bCall = new RectF(), bSend = new RectF(), bGuide = new RectF(), bGet = new RectF(),
+	private final RectF bClose = new RectF(), bBanner = new RectF(), bCall = new RectF(), bSend = new RectF(), bGuide = new RectF(), bStopG = new RectF(), bGet = new RectF(),
 			bIn = new RectF(), bOut = new RectF(), map = new RectF();
 	private final RectF[] tab = { new RectF(), new RectF(), new RectF() };
 
@@ -149,7 +149,8 @@ final class NavPanel extends View {
 			named(l, bCall, several ? Tr.t("Emergency numbers", "Numere de urgență") : Tr.t("Call ", "Sună ") + Emergency.of(country)[0]);
 			named(l, bSend, Tr.t("Send the position", "Trimite poziția"));
 			for (int i = 0; i < 3 && i < near.towns.size(); i++) named(l, tab[i], near.towns.get(i).name);
-			named(l, bGuide, NavService.running() ? Tr.t("Stop the guidance", "Oprește ghidarea") : Tr.t("Guidance with the screen off", "Ghidare cu ecranul stins"));
+			named(l, bGuide, NavService.running() ? Tr.t("Screen off: on", "Ecran stins: pornit") : Tr.t("Screen off", "Ecran stins"));
+			named(l, bStopG, Tr.t("Stop the guidance", "Oprește ghidarea"));
 		}
 		named(l, bGet, Tr.t("Download the map of this area", "Descarcă harta zonei"));
 		named(l, bIn, Tr.t("Zoom in", "Mărește"));
@@ -583,16 +584,14 @@ final class NavPanel extends View {
 		float bw = (w - 18 * u) * 0.5f;
 		bGuide.setEmpty();
 		bGet.setEmpty();
+		bStopG.setEmpty();
 		if (guideBtn) {
-			bGuide.set(x, yy, x + w, yy + btnH);
+			// v2.331 (macheta 06): two buttons side by side, "Screen off" and "Stop the guidance"
+			bGuide.set(x, yy, x + bw, yy + btnH);
+			bStopG.set(x + bw + 18 * u, yy, x + w, yy + btnH);
 			boolean on = NavService.running();
-			// v2.330 (Viorel): in the style of the app (glass with an edge in the accent), not a black bar
-			fill(on ? alpha(red, dark ? 0.2f : 0.1f) : Glass.card(dark));
-			c.drawRoundRect(bGuide, btnH / 2, btnH / 2, p);
-			stroke(on ? red : accent, 3 * u);
-			c.drawRoundRect(bGuide, btnH / 2, btnH / 2, p);
-			String gt = on ? Tr.t("Stop the guidance", "Oprește ghidarea") : Tr.t("Guidance with the screen off", "Ghidare cu ecranul stins");
-			text(c, gt, bGuide.centerX(), bGuide.centerY(), fit(gt, 38 * u * f, true, w - 60 * u), on ? red : accent, true, Paint.Align.CENTER);
+			pillButton(c, bGuide, on ? Tr.t("Screen off: on", "Ecran stins: pornit") : Tr.t("Screen off", "Ecran stins"), u, on ? accent : ink, Glass.card(dark), on ? accent : Glass.edge(dark), 0);
+			pillButton(c, bStopG, Tr.t("Stop the guidance", "Oprește ghidarea"), u, on ? red : dim, 0, on ? red : Glass.edge(dark), 0);
 		} else if (getBtn) {
 			bGet.set(x, yy, x + w, yy + btnH);
 			fill(Glass.card(dark));
@@ -1182,7 +1181,16 @@ final class NavPanel extends View {
 			invalidate();
 		} else if (bCall.contains(x, y)) callEmergency();
 		else if (bSend.contains(x, y)) send();
-		else if (bGuide.contains(x, y)) {
+		else if (bStopG.contains(x, y)) {
+			if (NavService.running()) {
+				NavService.end(ctx);
+				Nav.guide = null;
+				Nav.guiding = "";
+				Log.i(ctx, "NAVIGARE", "ghidare oprită");
+				postDelayed(again, 600);
+				invalidate();
+			}
+		} else if (bGuide.contains(x, y)) {
 			if (NavService.running()) {
 				NavService.end(ctx);
 				Nav.guide = null;
@@ -1304,6 +1312,7 @@ final class NavPanel extends View {
 		bCall.setEmpty();
 		bSend.setEmpty();
 		bGuide.setEmpty();
+		bStopG.setEmpty();
 		bBanner.setEmpty();
 	}
 

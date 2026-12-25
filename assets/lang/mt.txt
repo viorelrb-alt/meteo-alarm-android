@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Żomm 'il ġewwa
 Zoom out	Żomm 'il barra
 Back to my position	Lura għall-pożizzjoni tiegħi
+Civil police and fire service	Pulizija ċivili u l-brigata tan-nar
+civil police and fire service	Pulizija ċivili u l-brigata tan-nar

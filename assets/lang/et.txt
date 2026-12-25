@@ -2417,3 +2417,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Suumi sisse
 Zoom out	Suumi välja
 Back to my position	Tagasi minu asukohta
+Civil police and fire service	Tsiviilpolitsei ja tuletõrje
+civil police and fire service	Tsiviilpolitsei ja tuletõrje

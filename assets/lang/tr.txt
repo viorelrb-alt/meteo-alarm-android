@@ -2351,3 +2351,5 @@ The round compass button next to Towns opens the map: the streets on the phone, 
 Zoom in	Yakınlaştır
 Zoom out	Uzaklaştır
 Back to my position	Konumuma dön
+Civil police and fire service	Sivil polis ve itfaiye
+civil police and fire service	Sivil polis ve itfaiye
