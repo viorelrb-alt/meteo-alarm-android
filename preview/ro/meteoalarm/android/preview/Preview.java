@@ -312,6 +312,13 @@ public final class Preview {
 		s.clk12 = opts.contains(" 12h") || (usa && !opts.contains(" metric"));
 		s.dark = opts.contains(" dark");
 		if (opts.contains(" names")) { s.labelsFrom = System.currentTimeMillis() - 1000; s.labelsUntil = System.currentTimeMillis() + 600000; }
+		java.util.regex.Matcher tb = java.util.regex.Pattern.compile(" tabs=(\\d+)(?:,(\\d+))?").matcher(opts);
+		if (tb.find()) { // v2.341: the towns' row with N towns, the row moved to SCROLL
+			String[] all = { "Ștefan Vodă", "Grădiștea", "Bologna", "Cuza Vodă", "Castel Maggiore", "Oltenița", "Fundulea", "Lehliu" };
+			s.tabNames = java.util.Arrays.copyOf(all, Math.min(all.length, Integer.parseInt(tb.group(1))));
+			s.page = 1;
+			if (tb.group(2) != null) s.tabs.scroll = Integer.parseInt(tb.group(2));
+		}
 		java.util.regex.Matcher tm = java.util.regex.Pattern.compile(" theme=([0-9A-Fa-f,]+)").matcher(opts);
 		if (tm.find()) {
 			String[] hx = tm.group(1).split(",");
