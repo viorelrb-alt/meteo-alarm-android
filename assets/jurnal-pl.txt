@@ -1,9 +1,9 @@
-Obecna wersja: v.2.333 · 25.12.2026
+Obecna wersja: v.2.334 · 25.12.2026
 » W skrócie, co przynosi ta wersja:
-»@city Listy miejscowości|Ustawienia › Miejscowości › Listy miejscowości: kraje w telefonie z datą każdej listy; Sprawdź teraz zagląda od razu na GitHub; Dodaj kraj pobiera listę przed podróżą; kosz ją usuwa. Pobieranie po przyjeździe można wyłączyć.
+»@city Listy miejscowości|Poprawki: kraje mają własne nazwy, a nie nazwy stolic; Rumunia tylko raz; okno dopasowuje się do szerokości ekranu po obróceniu; przycisk „Wybierz kraje” ma rozmiar tekstu; kompas nie pokazuje już odległości dla miejsca, w którym jesteś.
 =- Wygląd|drobne ulepszenia.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.332
-»» W skrócie, co przynoszą wersje 2.280 – 2.332:
+»? Zobacz wszystkie szczegóły|Szczegóły · v.2.333
+»» W skrócie, co przynoszą wersje 2.280 – 2.333:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości. Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.

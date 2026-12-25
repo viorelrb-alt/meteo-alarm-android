@@ -1,9 +1,9 @@
-Huidige versie: v.2.333 · 25.12.2026
+Huidige versie: v.2.334 · 25.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@city Plaatslijsten|Instellingen › Plaatsen › Plaatslijsten: de landen op de telefoon met de datum van elke lijst; Nu controleren kijkt meteen op GitHub; Land toevoegen downloadt een lijst vóór een reis; de prullenbak verwijdert hem. De download bij aankomst kan uit.
+»@city Plaatslijsten|Verbeteringen: landen tonen hun eigen naam, niet die van de hoofdstad; Roemenië maar één keer; het venster volgt na het draaien de schermbreedte; de knop „Landen kiezen” past bij zijn tekst; het kompas toont geen afstand meer voor de plek waar je bent.
 =- Ontwerp|kleine verbeteringen.
-»? Bekijk alle details|Details · v.2.332
-»» Kort gezegd, wat versies 2.280 – 2.332 brengen:
+»? Bekijk alle details|Details · v.2.333
+»» Kort gezegd, wat versies 2.280 – 2.333 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk. Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats. Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.

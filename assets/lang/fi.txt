@@ -2473,3 +2473,5 @@ Choose the countries	Valitse maat
 United States	Yhdysvallat
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Paikat › Paikkaluettelot: maat, joiden luettelot ovat puhelimessa. Tarkista nyt lukee GitHubin heti ja kertoo, mikä muuttui. Lisää maa lataa luettelon ennen matkaa; roskakori poistaa sen (tallentamasi paikat säilyvät). Itsestään saapuessa tullut luettelo poistetaan 60 päivän käyttämättömyyden jälkeen; kytkin poistaa tämän latauksen käytöstä.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Paikkaluettelot: Overture Maps Foundation, OpenStreetMapin tekijät (ODbL); sijainnit tarkistettu GeoNamesilla (CC BY 4.0) ja Wikidatalla (CC0).
+In the app	Sovelluksessa
+On arrival	Saapuessa

@@ -595,15 +595,18 @@ final class Places {
 		final Context app = ctx.getApplicationContext();
 		if (checking) return;
 		if (busy) {
+			Log.i(app, "LISTE", "„Verifică acum” apăsat: o descărcare e în curs");
 			report = new Report("busy", null, null);
 			l.changed();
 			return;
 		}
 		if (!NetJob.online(app)) {
+			Log.i(app, "LISTE", "„Verifică acum” apăsat: fără internet");
 			report = new Report("net", null, null);
 			l.changed();
 			return;
 		}
+		Log.i(app, "LISTE", "„Verifică acum” apăsat");
 		busy = true;
 		checking = true;
 		report = null;
@@ -615,7 +618,16 @@ final class Places {
 		new Thread(new Runnable() {
 			public void run() {
 				try {
-					report = new Report("done", sync(app), null);
+					List<String[]> rows = sync(app);
+					report = new Report("done", rows, null);
+					int nw = 0, er = 0;
+					StringBuilder what = new StringBuilder();
+					for (String[] x : rows) {
+						if (x[1].equals("new")) nw++;
+						else if (x[1].equals("err")) er++;
+						if (!x[1].equals("ok")) what.append(' ').append(x[0]).append(':').append(x[1]);
+					}
+					Log.i(app, "LISTE", "verificare cerută de utilizator: " + rows.size() + " liste, " + nw + " noi, " + er + " erori" + (what.length() > 0 ? " (" + what.toString().trim() + ")" : ""));
 				} catch (Exception e) {
 					Log.w(app, "LOCALITĂȚI", "verificarea listelor: " + Fetcher.reason(e, false));
 					report = new Report("err", null, Fetcher.reason(e, false));
@@ -726,12 +738,35 @@ final class Places {
 		return landsC;
 	}
 
-	/** The name of AREA ("it", "us-TX") for the lists: "Italia", "Statele Unite · Texas". */
+	/** The name of AREA ("it", "us-TX") for the lists, in the app's language: "Italia", "Statele Unite · Texas" (not the capital). */
 	static String name(Context c, String a) {
-		Lands.Land l = lands(c).get(a);
-		if (l == null) return a.toUpperCase();
-		String n = Tr.ro() ? l.ro : l.en;
-		return l.us() ? Tr.t("United States", "Statele Unite") + " · " + n : n;
+		if (a.startsWith("us-")) {
+			String st = a.equals("us-DC") ? "Washington, D.C." : Cities.stateName(a.substring(3));
+			return Tr.t("United States", "Statele Unite") + " · " + st;
+		}
+		String code = a.toUpperCase();
+		java.util.Locale tongue = new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang());
+		String n = new java.util.Locale("", code).getDisplayCountry(tongue);
+		if (n.length() == 0 || n.equals(code)) n = new java.util.Locale("", code).getDisplayCountry(java.util.Locale.ENGLISH);
+		if (n.length() == 0 || n.equals(code)) {
+			String[] x = {"AX", "Åland", "JE", "Jersey", "GG", "Guernsey", "IM", "Isle of Man", "SJ", "Svalbard", "XK", "Kosovo", "GI", "Gibraltar", "FO", "Faroe Islands"};
+			for (int i = 0; i < x.length; i += 2) if (x[i].equals(code)) return x[i + 1];
+			Lands.Land l = lands(c).get(a);
+			return l == null ? code : (Tr.ro() ? l.ro : l.en);
+		}
+		return n;
+	}
+
+	private static java.text.Collator colC;
+	private static String colL;
+
+	private static synchronized java.text.Collator COL() {
+		String l = Tr.lang();
+		if (colC == null || !l.equals(colL)) {
+			colC = java.text.Collator.getInstance(new java.util.Locale(l.equals("us") ? "en" : l));
+			colL = l;
+		}
+		return colC;
 	}
 
 	/** The lists on the phone, Romania first, then by name. */
@@ -751,6 +786,7 @@ final class Places {
 		List<Entry> rest = new ArrayList<Entry>();
 		for (Map.Entry<String, Villages> e : lists(c).entrySet()) {
 			String a = e.getKey();
+			if (a.equals("ro")) continue; // Romania is the first row (its places are the app's and the downloaded ones together)
 			Entry x = new Entry();
 			x.area = a;
 			x.name = name(c, a);
@@ -765,7 +801,7 @@ final class Places {
 		}
 		java.util.Collections.sort(rest, new java.util.Comparator<Entry>() {
 			public int compare(Entry a, Entry b) {
-				return a.name.compareToIgnoreCase(b.name);
+				return COL().compare(a.name, b.name);
 			}
 		});
 		out.addAll(rest);
@@ -795,7 +831,7 @@ final class Places {
 		}
 		java.util.Comparator<Option> by = new java.util.Comparator<Option>() {
 			public int compare(Option a, Option b) {
-				return a.name.compareToIgnoreCase(b.name);
+				return COL().compare(a.name, b.name);
 			}
 		};
 		java.util.Collections.sort(countries, by);
@@ -841,6 +877,7 @@ final class Places {
 		}
 		addErr = null;
 		tick = l;
+		Log.i(app, "LISTE", "descărcare cerută de utilizator: " + areas);
 		l.changed();
 		new Thread(new Runnable() {
 			public void run() {
@@ -901,6 +938,7 @@ final class Places {
 	}
 
 	static void auto(Context ctx, boolean on) {
+		Log.i(ctx, "LISTE", "descărcare automată în altă țară: " + (on ? "pornită" : "oprită"));
 		Fetcher.prefs(ctx).edit().putBoolean("plAuto", on).apply();
 	}
 

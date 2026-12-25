@@ -1,9 +1,9 @@
-Praegune versioon: v.2.333 · 25.12.2026
+Praegune versioon: v.2.334 · 25.12.2026
 » Lühidalt, mida see versioon toob:
-»@city Kohtade nimekirjad|Seaded › Kohad › Kohtade nimekirjad: telefonis olevad riigid iga nimekirja kuupäevaga; Kontrolli kohe vaatab otse GitHubi; Lisa riik laadib nimekirja alla enne reisi; prügikast kustutab selle. Saabumisel allalaadimise saab välja lülitada.
+»@city Kohtade nimekirjad|Parandused: riigid on oma nime all, mitte pealinna nime all; Rumeenia ainult üks kord; aken järgib pärast pööramist ekraani laiust; nupp „Vali riigid“ on teksti laiune; kompass ei näita enam kaugust kohale, kus oled.
 =- Kujundus|väikesed parandused.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.332
-»» Lühidalt, mida toovad versioonid 2.280 – 2.332:
+»? Vaata kõiki üksikasju|Üksikasjad · v.2.333
+»» Lühidalt, mida toovad versioonid 2.280 – 2.333:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi. Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani. Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.

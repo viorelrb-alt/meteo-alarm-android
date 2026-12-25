@@ -2473,3 +2473,5 @@ Choose the countries	Välj länder
 United States	USA
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Orter › Ortlistor: länderna vars listor finns på telefonen. Kontrollera nu läser GitHub direkt och säger vad som ändrats. Lägg till ett land laddar ner en lista före en resa; papperskorgen tar bort den (dina sparade orter finns kvar). En lista som kom av sig själv vid ankomst tas bort efter 60 dagar utan användning; reglaget stänger av nedladdningen.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Ortlistor: Overture Maps Foundation, OpenStreetMap-bidragsgivare (ODbL); positionerna kontrollerade med GeoNames (CC BY 4.0) och Wikidata (CC0).
+In the app	I appen
+On arrival	Vid ankomst

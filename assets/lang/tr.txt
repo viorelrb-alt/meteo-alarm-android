@@ -2407,3 +2407,5 @@ Choose the countries	Ülkeleri seç
 United States	Amerika Birleşik Devletleri
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Yerler › Yer listeleri: listeleri telefonda olan ülkeler. Şimdi kontrol et GitHub'ı hemen okur ve neyin değiştiğini söyler. Ülke ekle, yolculuktan önce bir liste indirir; çöp kutusu onu siler (kaydettiğin yerler kalır). Varışta kendiliğinden gelen liste 60 gün kullanılmazsa silinir; anahtar bu indirmeyi kapatır.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Yer listeleri: Overture Maps Foundation, OpenStreetMap katkıda bulunanlar (ODbL); konumlar GeoNames (CC BY 4.0) ve Wikidata (CC0) ile kontrol edildi.
+In the app	Uygulamada
+On arrival	Varışta

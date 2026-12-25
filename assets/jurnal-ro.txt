@@ -1,9 +1,9 @@
-Versiunea curentă: v.2.333 · 25.12.2026
+Versiunea curentă: v.2.334 · 25.12.2026
 » Pe scurt, ce aduce această versiune:
-»@city Liste de localități|Setări › Locații › Liste de localități: țările din telefon cu data fiecărei liste; Verifică acum se uită pe GitHub pe loc; Adaugă o țară descarcă o listă înainte de drum; coșul o șterge. Descărcarea la sosire se poate opri.
+»@city Liste de localități|Corecturi: țările apar cu numele lor, nu al capitalei; România o singură dată; fereastra urmează lățimea ecranului după rotire; butonul „Alege țările” are mărimea textului; busola nu mai arată distanța la locul în care ești.
 =- Design|îmbunătățiri minore.
-»? Vezi toate detaliile|Detalii · v.2.332
-»» Pe scurt, ce aduce versiunea 2.280 – 2.332:
+»? Vezi toate detaliile|Detalii · v.2.333
+»» Pe scurt, ce aduce versiunea 2.280 – 2.333:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate. Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.

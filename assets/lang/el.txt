@@ -2473,3 +2473,5 @@ Choose the countries	Επιλογή χωρών
 United States	Ηνωμένες Πολιτείες
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Τοποθεσίες › Λίστες τοποθεσιών: οι χώρες των οποίων οι λίστες είναι στο τηλέφωνο. Το Έλεγχος τώρα διαβάζει αμέσως το GitHub και λέει τι άλλαξε. Η Προσθήκη χώρας κατεβάζει μια λίστα πριν από ταξίδι· ο κάδος τη διαγράφει (οι αποθηκευμένες τοποθεσίες σου μένουν). Μια λίστα που ήρθε μόνη της κατά την άφιξη διαγράφεται μετά από 60 ημέρες χωρίς χρήση· ο διακόπτης σβήνει αυτή τη λήψη.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Λίστες τοποθεσιών: Overture Maps Foundation, συνεισφέροντες του OpenStreetMap (ODbL)· οι θέσεις ελέγχθηκαν με το GeoNames (CC BY 4.0) και το Wikidata (CC0).
+In the app	Στην εφαρμογή
+On arrival	Κατά την άφιξη

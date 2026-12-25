@@ -2473,3 +2473,5 @@ Choose the countries	Pasirinkti šalis
 United States	Jungtinės Valstijos
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Vietos › Vietovių sąrašai: šalys, kurių sąrašai yra telefone. „Tikrinti dabar“ iškart perskaito GitHub ir pasako, kas pasikeitė. „Pridėti šalį“ atsisiunčia sąrašą prieš kelionę; šiukšlinė jį ištrina (tavo išsaugotos vietos lieka). Atvykus pats atėjęs sąrašas ištrinamas po 60 dienų be naudojimo; jungiklis išjungia šį atsisiuntimą.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Vietovių sąrašai: Overture Maps Foundation, OpenStreetMap bendradarbiai (ODbL); padėtys patikrintos su GeoNames (CC BY 4.0) ir Wikidata (CC0).
+In the app	Programoje
+On arrival	Atvykus

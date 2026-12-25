@@ -2473,3 +2473,5 @@ Choose the countries	Odaberi zemlje
 United States	Sjedinjene Američke Države
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Mjesta › Popisi mjesta: zemlje čiji su popisi na telefonu. Provjeri sada odmah čita GitHub i kaže što se promijenilo. Dodaj zemlju preuzima popis prije puta; koš ga briše (tvoja spremljena mjesta ostaju). Popis koji je došao sam po dolasku briše se nakon 60 dana bez upotrebe; prekidač isključuje to preuzimanje.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Popisi mjesta: Overture Maps Foundation, suradnici OpenStreetMapa (ODbL); položaji provjereni pomoću GeoNamesa (CC BY 4.0) i Wikidata (CC0).
+In the app	U aplikaciji
+On arrival	Pri dolasku

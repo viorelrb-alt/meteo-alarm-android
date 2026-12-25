@@ -113,11 +113,11 @@ final class ListsPanel {
 		final Window w = dd.getWindow();
 		w.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(0));
 		final FrameLayout root = new FrameLayout(ctx);
-		col = new LinearLayout(ctx);
+		col = new Sheet(ctx, dd);
 		col.setOrientation(LinearLayout.VERTICAL);
 		col.setPadding(px(18), px(12), px(18), px(14));
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 26 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.9f : 0.94f));
+		pb.setColor(Glass.alpha(Theme.page(dark), opaque ? 1f : dark ? 0.9f : 0.94f)); // the sheet over the main window hides it
 		col.setBackground(pb);
 		final android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
 		final View shade = new View(ctx);
@@ -125,10 +125,14 @@ final class ListsPanel {
 		final FrameLayout.LayoutParams shl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 		shl.topMargin = TopBand.shadeTop(ctx, null);
 		root.addView(shade, shl);
-		int pw = Math.min(m.widthPixels - px(24), px(1100));
-		inner = pw - px(36);
-		wide = pw >= px(640);
-		final FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(pw, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.CENTER_HORIZONTAL);
+		if (inner == 0) { // the first sheet: the width of the screen; later the sheet itself measures it (the phone may be turned)
+			int pw0 = Math.min(m.widthPixels - px(24), px(1100));
+			inner = pw0 - px(36);
+			wide = pw0 >= px(640);
+		}
+		final FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.CENTER_HORIZONTAL);
+		cl.leftMargin = px(12);
+		cl.rightMargin = px(12);
 		cl.topMargin = Math.max(shl.topMargin, px(12)) + px(8);
 		cl.bottomMargin = px(14);
 		root.addView(col, cl);
@@ -162,6 +166,7 @@ final class ListsPanel {
 			LinearLayout.LayoutParams el = new LinearLayout.LayoutParams(v.getTag() instanceof Integer ? 0 : ViewGroup.LayoutParams.WRAP_CONTENT,
 					ViewGroup.LayoutParams.WRAP_CONTENT, v.getTag() instanceof Integer ? (Integer) v.getTag() : 0);
 			el.leftMargin = px(12);
+			el.rightMargin = px(4);
 			head.addView(v, el);
 		}
 		final SizeOverlay sizer = screen != null ? new SizeOverlay(ctx, screen) : null;
@@ -265,6 +270,7 @@ final class ListsPanel {
 	}
 
 	private String mb(long bytes) {
+		if (bytes < 100000) return Math.max(1, Math.round(bytes / 1000.0)) + " KB";
 		double v = bytes / 1e6;
 		String s = v < 0.095 ? String.format(Locale.US, "%.2f", v) : String.format(Locale.US, "%.1f", v);
 		return s.replace('.', Tr.dot()) + " MB";
@@ -497,7 +503,7 @@ final class ListsPanel {
 		};
 		TextView b1 = button(busy ? Tr.t("Checking…", "Se verifică…") : again, true, check);
 		TextView b2 = button(Tr.t("Add a country", "Adaugă o țară"), false, add);
-		int need = px(22 * 4 + 17 * ts * 0.56f * (b1.getText().length() + b2.getText().length()) + 24);
+		int need = Math.round(b1.getPaint().measureText(b1.getText().toString()) + b2.getPaint().measureText(b2.getText().toString())) + px(22 * 4 + 10);
 		LinearLayout bs = new LinearLayout(ctx);
 		if (need > (wide ? (inner - px(12)) * 42 / 100 - px(28) : inner - px(28))) {
 			bs.setOrientation(LinearLayout.VERTICAL);
@@ -593,8 +599,8 @@ final class ListsPanel {
 		s.setText(num(e.count) + " " + Tr.t("places", "localități") + (e.date.length() > 0 ? " · " + Tr.t("list from ", "lista din ") + e.date : ""));
 		s.setPadding(0, px(2), 0, 0);
 		tx.addView(s);
-		String why = e.kind == 0 ? Tr.t("In the app · not deleted", "În aplicație · nu se șterge") : e.kind == 1 ? Tr.t("Added by you", "Adăugată de tine")
-				: Tr.t("Downloaded on arrival · 60 days", "Descărcată la sosire · 60 de zile");
+		String why = e.kind == 0 ? Tr.t("In the app", "În aplicație") : e.kind == 1 ? Tr.t("Added by you", "Adăugată de tine")
+				: Tr.t("On arrival", "La sosire");
 		TextView tg = tag(why);
 		tx.addView(tg, wrap(5));
 		r.addView(tx, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
@@ -667,6 +673,40 @@ final class ListsPanel {
 
 	// --- Add a country --------------------------------------------------------------------------------------------------
 
+	private boolean opaque;
+	/**
+	 * The sheet: as wide as the screen allows (1100 dp at most). When its width changes (the phone is turned) the window is
+	 * drawn again for the new width, the ticks of "Add a country" stay.
+	 */
+	private final class Sheet extends LinearLayout {
+		private final Dialog owner;
+		private int lastInner;
+
+		Sheet(Context c, Dialog owner) {
+			super(c);
+			this.owner = owner;
+			lastInner = inner;
+		}
+
+		@Override
+		protected void onMeasure(int wSpec, int hSpec) {
+			int pw = Math.min(MeasureSpec.getSize(wSpec), px(1100));
+			super.onMeasure(MeasureSpec.makeMeasureSpec(pw, MeasureSpec.EXACTLY), hSpec);
+			int in = pw - px(36);
+			if (in != lastInner) {
+				lastInner = in;
+				inner = in;
+				wide = pw >= px(640);
+				h.post(new Runnable() {
+					public void run() {
+						if (!owner.isShowing()) return;
+						if (owner == picker) pick();
+						else if (owner == mainD && picker == null) ListsPanel.this.draw();
+					}
+				});
+			}
+		}
+	}
 	private Dialog picker, mainD;
 	private LinearLayout mainBody, mainCol;
 	private Runnable fillPicker;
@@ -678,12 +718,14 @@ final class ListsPanel {
 		if (picker == null) {
 			chosen.clear();
 			query = "";
+			Log.i(ctx, "LISTE", "fereastra „Adaugă o țară” deschisă");
 		} else picker.dismiss(); // text size changed or the index came: drawn again, the ticks stay
 		buildPicker();
 	}
 
 	private void buildPicker() {
 		final List<Places.Option> opts = Places.options(ctx);
+		opaque = true;
 		final EditText q = new EditText(ctx);
 		q.setTypeface(reg);
 		TextSize.size(q, 17, ts);
@@ -705,6 +747,7 @@ final class ListsPanel {
 			extra.add(dl);
 		}
 		frame(Tr.t("Add a country", "Adaugă o țară"), Tr.t("The list is downloaded now, so you have it without internet", "Lista se descarcă acum, ca s-o ai și fără internet"), extra);
+		opaque = false;
 		picker = d;
 		d.setOnDismissListener(new android.content.DialogInterface.OnDismissListener() {
 			public void onDismiss(android.content.DialogInterface x) {
@@ -724,7 +767,9 @@ final class ListsPanel {
 		final LinearLayout cardHost = new LinearLayout(ctx);
 		cardHost.setOrientation(LinearLayout.VERTICAL);
 		sv.addView(cardHost);
-		host.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+		LinearLayout.LayoutParams svl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1);
+		if (!wide) svl.topMargin = px(10);
+		host.addView(sv, svl);
 		TextView note = text(13, false, dim());
 		note.setText(Tr.t("Best on Wi-Fi.", "Recomandat pe Wi-Fi."));
 		note.setGravity(Gravity.CENTER);
@@ -784,7 +829,8 @@ final class ListsPanel {
 	}
 
 	private LinearLayout.LayoutParams centered() {
-		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL);
+		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+		l.gravity = Gravity.CENTER_HORIZONTAL; // (the 3rd constructor argument is the weight, not the gravity: it made the button as tall as the list)
 		l.topMargin = px(10);
 		return l;
 	}

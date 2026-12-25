@@ -2473,3 +2473,5 @@ Choose the countries	Országok kiválasztása
 United States	Egyesült Államok
 ⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.	⚙︎ › Helységek › Helységlisták: azok az országok, amelyek listája a telefonon van. Az Ellenőrzés most azonnal beolvassa a GitHubot, és megmondja, mi változott. Az Ország hozzáadása út előtt tölt le listát; a kuka törli (a mentett helységeid megmaradnak). Az érkezéskor magától jött lista 60 nap használat nélkül törlődik; a kapcsoló kikapcsolja ezt a letöltést.
 Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).	Helységlisták: Overture Maps Foundation, OpenStreetMap-közreműködők (ODbL); a pozíciókat a GeoNames (CC BY 4.0) és a Wikidata (CC0) segítségével ellenőriztük.
+In the app	Az alkalmazásban
+On arrival	Érkezéskor
