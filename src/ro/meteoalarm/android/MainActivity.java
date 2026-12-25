@@ -1528,6 +1528,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		super.onConfigurationChanged(cfg);
 		applySettings();
 		view.invalidate();
+		if (firstAsks != null) firstAsks.turned(); // v2.345
 		if (menuAfterTurn && cfg.orientation == Configuration.ORIENTATION_PORTRAIT) {
 			menuAfterTurn = false;
 			view.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
@@ -5283,6 +5284,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				hideBars();
 			}
 		});
+		help.reopen = new Runnable() {
+			public void run() {
+				help();
+			}
+		};
 		help.begin(Tr.t("Help", "Ajutor"), Tr.t("Close", "Închide"), s.dark);
 		help.pages(Tr.t("Search in Help", "Caută în Ajutor")); // v2.250 (Viorel): one section at a time, with search
 		// Short texts (v2.80, Viorel 2026-11-07): one or two sentences per function.

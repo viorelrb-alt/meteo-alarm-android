@@ -88,6 +88,11 @@ final class FirstAsks {
 		build();
 	}
 
+	/** v2.345: the phone turned: the window drawn again for the new screen. */
+	void turned() {
+		if (isOpen()) build();
+	}
+
 	/** After an answer or a return to the app: the rows again; with Allow all, the next one. */
 	void refresh() {
 		if (!isOpen()) return;
@@ -144,10 +149,19 @@ final class FirstAsks {
 		LinearLayout col = new LinearLayout(a);
 		col.setOrientation(LinearLayout.VERTICAL);
 		col.setClickable(true);
+		// v2.345 (Viorel): in landscape two columns: the words and the two buttons left, the permissions right.
+		final boolean land = a.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		col.setOrientation(land ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+		LinearLayout left = col;
+		if (land) {
+			left = new LinearLayout(a);
+			left.setOrientation(LinearLayout.VERTICAL);
+			col.addView(left, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 0.8f));
+		}
 		int pad = Math.round(22 * dp);
 		col.setPadding(pad, Math.round(20 * dp), pad, Math.round(18 * dp));
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 24 * dp, dp);
-		pb.setColor(Glass.alpha(Theme.page(dark), dark ? 0.94f : 0.96f));
+		pb.setColor(Glass.alpha(Theme.page(dark), land ? 1f : dark ? 0.94f : 0.96f));
 		col.setBackground(pb);
 		FitText t = new FitText(a, 1, 0.5f);
 		t.setTypeface(bold);
@@ -156,7 +170,7 @@ final class FirstAsks {
 		TextSize.size(t, 22, ts);
 		t.setText(Tr.t("Before you start", "Înainte să începi"));
 		if (Build.VERSION.SDK_INT >= 28) t.setAccessibilityHeading(true);
-		col.addView(t);
+		left.addView(t);
 		TextView m = new TextView(a);
 		m.setTypeface(reg);
 		m.setTextColor(dim);
@@ -164,7 +178,7 @@ final class FirstAsks {
 		m.setLineSpacing(0, 1.12f);
 		m.setText(Tr.t("Meteo Alarm works best with these. Each one can be changed later in the phone's settings.", "Meteo Alarm merge cel mai bine cu acestea. Fiecare se poate schimba mai târziu din setările telefonului."));
 		m.setPadding(0, Math.round(8 * dp), 0, Math.round(6 * dp));
-		col.addView(m);
+		left.addView(m);
 		LinearLayout card = new LinearLayout(a);
 		card.setOrientation(LinearLayout.VERTICAL);
 		card.setBackground(Glass.cardBg(dark, 16 * dp, dp));
@@ -240,6 +254,10 @@ final class FirstAsks {
 		}
 		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		cl.topMargin = Math.round(8 * dp);
+		if (land) {
+			cl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.2f);
+			cl.leftMargin = Math.round(18 * dp);
+		}
 		col.addView(card, cl);
 		final boolean missing = anyRowMissing();
 		boolean triedAny = false;
@@ -271,15 +289,35 @@ final class FirstAsks {
 					}
 				}
 			});
-			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, Math.round(48 * dp), 1);
+			// In landscape the buttons are as wide as their words (Viorel 25.12).
+			LinearLayout.LayoutParams bl = land ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, Math.round(48 * dp))
+					: new LinearLayout.LayoutParams(0, Math.round(48 * dp), 1);
+			if (land) b.setPadding(Math.round(18 * dp), 0, Math.round(18 * dp), 0);
 			if (bs.getChildCount() > 0) bl.leftMargin = Math.round(12 * dp);
 			bs.addView(b, bl);
 		}
-		col.addView(bs);
+		if (land) {
+			// Large text: the two buttons one under the other when they do not fit side by side.
+			android.graphics.Paint p = new android.graphics.Paint();
+			p.setTypeface(bold);
+			p.setTextSize(android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_SP, 17 * ts, a.getResources().getDisplayMetrics()));
+			float need = 0;
+			for (String x : labels) if (x != null) need += p.measureText(x) + 40 * dp;
+			float have = (Math.min(a.getResources().getDisplayMetrics().widthPixels - 32 * dp, 860 * dp) - 2 * pad - 18 * dp) * 0.4f;
+			if (need + 12 * dp > have) {
+				bs.setOrientation(LinearLayout.VERTICAL);
+				for (int i = 1; i < bs.getChildCount(); i++) {
+					LinearLayout.LayoutParams x = (LinearLayout.LayoutParams) bs.getChildAt(i).getLayoutParams();
+					x.leftMargin = 0;
+					x.topMargin = Math.round(10 * dp);
+				}
+			}
+		}
+		left.addView(bs);
 		ScrollView sv = new ScrollView(a);
 		sv.addView(col);
 		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
-		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(Math.min(dm.widthPixels - Math.round(32 * dp), Math.round(460 * dp)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
+		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(Math.min(dm.widthPixels - Math.round(32 * dp), Math.round((land ? 860 : 460) * dp)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
 		root.addView(sv, fl);
 		Edge.pad(root);
 		d.setContentView(root);

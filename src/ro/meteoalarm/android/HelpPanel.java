@@ -122,7 +122,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		// v5.00 (Viorel, mockup 5-ajutor): the sections as tabs under the title; a tap scrolls there.
 		tabsScroll = new android.widget.HorizontalScrollView(c);
 		tabsScroll.setHorizontalScrollBarEnabled(false);
-		tabs = new LinearLayout(c);
+		tabs = new Flow(c);
 		tabs.setPadding(pad, 0, pad, (int) (8 * dp));
 		tabsScroll.addView(tabs);
 		col.addView(tabsScroll);
@@ -192,6 +192,126 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		addView(col, cl);
 	}
 
+	/** v2.345: the tabs: one row in portrait, wrapped on as many rows as needed in the side column. */
+	private static final class Flow extends LinearLayout {
+		boolean wrap;
+
+		Flow(Context c) {
+			super(c);
+		}
+
+		@Override
+		protected void onMeasure(int wSpec, int hSpec) {
+			if (!wrap) {
+				super.onMeasure(wSpec, hSpec);
+				return;
+			}
+			int w = MeasureSpec.getSize(wSpec), x = getPaddingLeft(), y = getPaddingTop(), h = 0;
+			for (int i = 0; i < getChildCount(); i++) {
+				View v = getChildAt(i);
+				MarginLayoutParams p = (MarginLayoutParams) v.getLayoutParams();
+				v.measure(MeasureSpec.makeMeasureSpec(w - getPaddingLeft() - getPaddingRight(), MeasureSpec.AT_MOST),
+						MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
+				if (x > getPaddingLeft() && x + v.getMeasuredWidth() > w - getPaddingRight()) {
+					x = getPaddingLeft();
+					y += h;
+					h = 0;
+				}
+				x += v.getMeasuredWidth() + p.rightMargin;
+				h = Math.max(h, v.getMeasuredHeight() + p.bottomMargin);
+			}
+			setMeasuredDimension(w, y + h + getPaddingBottom());
+		}
+
+		@Override
+		protected void onLayout(boolean changed, int l, int t, int r, int b) {
+			if (!wrap) {
+				super.onLayout(changed, l, t, r, b);
+				return;
+			}
+			int w = r - l, x = getPaddingLeft(), y = getPaddingTop(), h = 0;
+			for (int i = 0; i < getChildCount(); i++) {
+				View v = getChildAt(i);
+				MarginLayoutParams p = (MarginLayoutParams) v.getLayoutParams();
+				if (x > getPaddingLeft() && x + v.getMeasuredWidth() > w - getPaddingRight()) {
+					x = getPaddingLeft();
+					y += h;
+					h = 0;
+				}
+				v.layout(x, y, x + v.getMeasuredWidth(), y + v.getMeasuredHeight());
+				x += v.getMeasuredWidth() + p.rightMargin;
+				h = Math.max(h, v.getMeasuredHeight() + p.bottomMargin);
+			}
+		}
+	}
+
+	/** v2.345: the phone turned with Help open: the same section in the layout of the new screen. */
+	@Override
+	protected void onConfigurationChanged(android.content.res.Configuration cfg) {
+		super.onConfigurationChanged(cfg);
+		if (open && paged && side != (cfg.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) && reopen != null) {
+			final int k = shown;
+			post(new Runnable() {
+				public void run() {
+					reopen.run();
+					showSection(k);
+				}
+			});
+		}
+	}
+
+	Runnable reopen;
+
+	/** v2.345 (Viorel): Help in landscape in two columns: title, search and tabs left, the text right. */
+	private boolean side;
+	private android.widget.FrameLayout sideTabs;
+	private LinearLayout sideRow;
+
+	private void arrange(boolean wanted) {
+		LinearLayout col = panel;
+		if (side) {
+			// Back to one column, the portrait order: handle, title row, tabs, search, text.
+			sideRow.removeAllViews();
+			((android.view.ViewGroup) top.getParent()).removeView(top);
+			((android.view.ViewGroup) searchRow.getParent()).removeView(searchRow);
+			((android.view.ViewGroup) tabs.getParent()).removeView(tabs);
+			col.removeView(sideRow);
+			col.addView(top, 1);
+			tabsScroll.addView(tabs);
+			col.addView(searchRow, 3);
+			col.addView(scroll, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
+			side = false;
+		}
+		((Flow) tabs).wrap = wanted;
+		for (int i = 0; i < tabs.getChildCount(); i++) {
+			((LinearLayout.LayoutParams) tabs.getChildAt(i).getLayoutParams()).bottomMargin = wanted ? (int) (8 * dp) : 0;
+		}
+		tabs.requestLayout();
+		if (!wanted) return;
+		col.removeView(top);
+		col.removeView(searchRow);
+		col.removeView(scroll);
+		tabsScroll.removeView(tabs);
+		tabsScroll.setVisibility(GONE);
+		int screen = getResources().getDisplayMetrics().widthPixels;
+		int left = Math.min((int) (360 * dp), (int) (screen * 0.4f));
+		LinearLayout menu = new LinearLayout(getContext());
+		menu.setOrientation(LinearLayout.VERTICAL);
+		menu.addView(top);
+		menu.addView(searchRow);
+		ScrollView list2 = new ScrollView(getContext());
+		list2.addView(tabs);
+		sideTabs = list2;
+		menu.addView(list2, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
+		sideRow = new LinearLayout(getContext());
+		sideRow.addView(menu, new LinearLayout.LayoutParams(left, LayoutParams.MATCH_PARENT));
+		sideRow.addView(scroll, new LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1));
+		col.addView(sideRow, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
+		side = true;
+		// The text on the right is in two columns of cards only where it is wide enough (tablet).
+		twoCols = screen - left >= 600 * dp;
+	}
+
 	private final LinearLayout panel, tabs, searchRow;
 	private final android.widget.EditText query;
 	private final TextView found, next;
@@ -217,6 +337,10 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		query.setText("");
 		query.setHint(hint);
 		searchRow.setVisibility(VISIBLE);
+		boolean land = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		if (land) {
+			arrange(true);
+		}
 	}
 
 	/** Shows section K only (paged), its tab coloured and in sight. */
@@ -228,7 +352,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		final TextView t = tabViews.get(k);
 		tabsScroll.post(new Runnable() {
 			public void run() {
-				tabsScroll.smoothScrollTo(Math.max(0, t.getLeft() - (int) (16 * dp)), 0);
+				if (side) ((ScrollView) sideTabs).smoothScrollTo(0, Math.max(0, t.getTop() - (int) (8 * dp)));
+				else tabsScroll.smoothScrollTo(Math.max(0, t.getLeft() - (int) (16 * dp)), 0);
 			}
 		});
 	}
@@ -366,6 +491,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		});
 		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
 		lp.rightMargin = (int) (8 * dp);
+		if (side) lp.bottomMargin = (int) (8 * dp);
 		tabs.addView(t, lp);
 	}
 
@@ -396,6 +522,13 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		setBackgroundColor(0);
 		// v5.24 (Viorel): the window itself is frosted glass; the screen behind it stays sharp.
 		panel.setBackground(Glass.frostBg(panel, 30 * dp, dark, dp, false));
+		if (getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) {
+			// v2.345: a matte window in landscape, as the others (Viorel 25.12).
+			GradientDrawable bg = new GradientDrawable();
+			bg.setColor(ro.meteoalarm.android.core.Theme.page(dark) | 0xFF000000);
+			bg.setCornerRadius(30 * dp);
+			panel.setBackground(bg);
+		}
 		GradientDrawable hb = new GradientDrawable();
 		hb.setColor(ro.meteoalarm.android.core.Theme.veil(dark, 0.3f)); // v2.220: the theme's colour
 		hb.setCornerRadius(2 * dp);
@@ -421,6 +554,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		paged = false;
 		shown = -1;
 		searchRow.setVisibility(GONE);
+		arrange(false);
 		box = null;
 		pair = null;
 		twoCols = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
@@ -464,7 +598,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			list.post(sameSize);
 		}
 		tab(text, box);
-		tabsScroll.setVisibility(sections.size() >= 3 ? VISIBLE : GONE);
+		tabsScroll.setVisibility(!side && sections.size() >= 3 ? VISIBLE : GONE);
 	}
 
 	/** v2.108 (Viorel): a row with a round ↻ button and WHAT (when the list was last updated). */
@@ -772,7 +906,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			return;
 		}
 		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1);
-		if (pair == null || pair.getChildCount() >= 2) {
+		// v2.345: a row is full when it has no empty place left (two cards side by side).
+		if (pair == null || !"pad".equals(pair.getChildAt(1).getTag())) {
 			pair = new LinearLayout(getContext());
 			pair.setOrientation(LinearLayout.HORIZONTAL);
 			pair.setBaselineAligned(false);
@@ -783,7 +918,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			View sp = new View(getContext());
 			sp.setTag("pad");
 			pair.addView(card, cl);
-			LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(0, 1, 1);
+			LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1); // not 1 px: the row would be 1 px tall
 			sl.leftMargin = (int) (10 * dp);
 			pair.addView(sp, sl);
 			return;
@@ -880,7 +1015,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			next.setTextColor(ink);
 			next.setBackground(Glass.pill(Glass.disc(dark), 0, 23 * dp, dp));
 			showSection(0);
-			tabsScroll.setVisibility(VISIBLE);
+			tabsScroll.setVisibility(side ? GONE : VISIBLE);
 		}
 		scroll.scrollTo(0, 0);
 		panel.animate().cancel();

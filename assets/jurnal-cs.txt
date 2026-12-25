@@ -1,4 +1,4 @@
-Současná verze: v.2.344 · 25.12.2026
+Současná verze: v.2.345 · 25.12.2026
 » Stručně, co přináší tato verze:
 »@map Moje stopa|Bod každých 10 minut.
 »@map Vedený návrat|Zpět po vlastní stopě.
