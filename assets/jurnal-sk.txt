@@ -1,6 +1,6 @@
 Súčasná verzia: v.2.331 · 24.12.2026
 » Stručne, čo prináša táto verzia:
-»@map Navigácia|Okrúhle tlačidlo s kompasom vedľa Miest otvorí mapu: ulice v telefóne, vašu polohu, hľadanie, trasu peši s navigáciou, uložené miesta. Dva prsty približujú. Červené tlačidlo SOS otvorí núdzovú navigáciu: súradnice, 3 najbližšie miesta, volanie na tiesňové číslo a Odoslať polohu.
+»@map Navigácia|Okrúhle tlačidlo s kompasom vedľa Miest otvorí mapu: ulice v telefóne, vašu polohu, hľadanie, trasu peši s navigáciou, uložené miesta. Dva prsty približujú. Červené tlačidlo SOS otvorí núdzovú navigáciu: súradnice, 3 najbližšie miesta, volanie na tiesňové číslo a Odoslať polohu. Zobrazia sa aj budovy, kde ich máme. Z obrazovky obce tlačidlo mapy otvorí jej mapu, aj keď tam nie si.
 »@city Obce|Keď napíšete obec z inej krajiny, aplikácia sama prepne krajinu; tlačidlo krajiny ukáže nápovedu; okno sťahovania hovorí, čo sa sťahuje, a má Skúsiť znova. Zoznam zostane na mieste, keď zaškrtnete obec alebo parcelu. Tiesňové čísla mimo EÚ sú overené v oficiálnych zdrojoch.
 =- Dizajn|drobné vylepšenia.
 »? Zobraziť všetky podrobnosti|Podrobnosti · v.2.331

@@ -2419,3 +2419,8 @@ Zoom out	Oddialiť
 Back to my position	Späť na moju polohu
 Civil police and fire service	Civilná polícia a hasiči
 civil police and fire service	Civilná polícia a hasiči
+Search a street or touch the map to choose the place	Hľadaj ulicu alebo sa dotkni mapy a vyber miesto
+THE MAP OF	MAPA:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Pešia trasa sa ukáže, keď budeš na tejto mape. Stlač modré tlačidlo a vrátiš sa na svoju polohu.
+you are not here · the blue button takes you to your position	nie si tu · modré tlačidlo ťa vráti na tvoju polohu
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Zobrazia sa aj budovy, kde ich máme. Z obrazovky obce tlačidlo mapy otvorí jej mapu, aj keď tam nie si.

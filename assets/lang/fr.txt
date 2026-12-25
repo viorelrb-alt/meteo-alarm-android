@@ -2419,3 +2419,8 @@ Zoom out	Zoom arrière
 Back to my position	Retour à ma position
 Civil police and fire service	Police civile et pompiers
 civil police and fire service	Police civile et pompiers
+Search a street or touch the map to choose the place	Cherche une rue ou touche la carte pour choisir le lieu
+THE MAP OF	CARTE DE
+The walking way appears when you are on this map. Press the blue button to go back to your position.	L'itinéraire à pied apparaît quand tu es sur cette carte. Appuie sur le bouton bleu pour revenir à ta position.
+you are not here · the blue button takes you to your position	tu n'es pas ici · le bouton bleu te ramène à ta position
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Les bâtiments s'affichent aussi, là où nous les avons. Depuis l'écran d'une localité, le bouton de carte ouvre sa carte, même si tu n'y es pas.

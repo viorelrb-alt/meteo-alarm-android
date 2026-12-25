@@ -164,6 +164,7 @@ final class OffMaps {
 		SharedPreferences p = Fetcher.prefs(ctx);
 		Set<String> want = lines(p.getString(WANT, ""));
 		if (want.add(c.key())) p.edit().putString(WANT, join(want)).apply();
+		Bld.ensure(ctx, c.lat, c.lon, null);
 		Job j = new Job(c);
 		last.put(c.key(), j);
 		jobs.add(j);

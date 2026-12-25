@@ -2419,3 +2419,8 @@ Zoom out	Suumi välja
 Back to my position	Tagasi minu asukohta
 Civil police and fire service	Tsiviilpolitsei ja tuletõrje
 civil police and fire service	Tsiviilpolitsei ja tuletõrje
+Search a street or touch the map to choose the place	Otsi tänavat või puuduta kaarti, et valida koht
+THE MAP OF	KAART:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Jalgsitee ilmub, kui oled sellel kaardil. Vajuta sinist nuppu, et naasta oma asukohta.
+you are not here · the blue button takes you to your position	sa pole siin · sinine nupp viib sind oma asukohta
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Näha on ka hooned, kus need meil on. Asula ekraanilt avab kaardinupp selle kaardi, isegi kui sa pole seal.

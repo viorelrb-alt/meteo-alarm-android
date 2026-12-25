@@ -2419,3 +2419,8 @@ Zoom out	Kicsinyítés
 Back to my position	Vissza a pozíciómra
 Civil police and fire service	Polgári rendőrség és tűzoltóság
 civil police and fire service	Polgári rendőrség és tűzoltóság
+Search a street or touch the map to choose the place	Keress utcát, vagy érintsd meg a térképet a hely kiválasztásához
+THE MAP OF	TÉRKÉP:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	A gyalogos útvonal akkor jelenik meg, ha ezen a térképen vagy. Nyomd meg a kék gombot, hogy visszatérj a pozíciódra.
+you are not here · the blue button takes you to your position	nem vagy itt · a kék gomb a pozíciódra visz
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Az épületek is látszanak, ahol megvannak. Egy település képernyőjéről a térképgomb megnyitja annak térképét, akkor is, ha nem vagy ott.

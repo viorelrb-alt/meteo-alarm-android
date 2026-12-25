@@ -2419,3 +2419,8 @@ Zoom out	Pomanjšaj
 Back to my position	Nazaj na moj položaj
 Civil police and fire service	Civilna policija in gasilci
 civil police and fire service	Civilna policija in gasilci
+Search a street or touch the map to choose the place	Poišči ulico ali se dotakni zemljevida in izberi kraj
+THE MAP OF	ZEMLJEVID:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Pešpot se prikaže, ko si na tem zemljevidu. Pritisni modri gumb, da se vrneš na svoj položaj.
+you are not here · the blue button takes you to your position	nisi tukaj · modri gumb te popelje na tvoj položaj
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Prikazane so tudi stavbe, kjer jih imamo. Z zaslona kraja gumb zemljevida odpre njegov zemljevid, tudi če nisi tam.

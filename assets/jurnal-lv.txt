@@ -1,6 +1,6 @@
 Pašreizējā versija: v.2.331 · 24.12.2026
 » Īsumā, ko sniedz šī versija:
-»@map Navigācija|Apaļā kompasa poga blakus Vietām atver karti: telefonā esošās ielas, tavu atrašanās vietu, meklēšanu, maršrutu gājējiem ar vadīšanu, saglabātās vietas. Divi pirksti maina mērogu. Sarkanā SOS poga atver ārkārtas navigāciju: koordinātas, 3 tuvākās vietas, zvanu uz ārkārtas numuru un Sūtīt pozīciju.
+»@map Navigācija|Apaļā kompasa poga blakus Vietām atver karti: telefonā esošās ielas, tavu atrašanās vietu, meklēšanu, maršrutu gājējiem ar vadīšanu, saglabātās vietas. Divi pirksti maina mērogu. Sarkanā SOS poga atver ārkārtas navigāciju: koordinātas, 3 tuvākās vietas, zvanu uz ārkārtas numuru un Sūtīt pozīciju. Redzamas arī ēkas, kur tās ir. No apdzīvotas vietas ekrāna kartes poga atver tās karti, pat ja tur neesi.
 »@city Vietas|Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz. Saraksts paliek vietā, kad atzīmē vietu vai parceli. Ārkārtas numuri ārpus ES pārbaudīti oficiālos avotos.
 =- Dizains|nelieli uzlabojumi.
 »? Skatīt visas detaļas|Detaļas · v.2.331

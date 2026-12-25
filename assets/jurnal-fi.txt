@@ -1,6 +1,6 @@
 Nykyinen versio: v.2.331 · 24.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@map Navigointi|Pyöreä kompassipainike Paikkojen vieressä avaa kartan: puhelimen kadut, sijaintisi, haun, kävelyreitin opastuksella ja tallennetut paikat. Kaksi sormea zoomaa. Punainen SOS-painike avaa hätänavigoinnin: koordinaatit, 3 lähintä paikkaa, soiton hätänumeroon ja Lähetä sijainti.
+»@map Navigointi|Pyöreä kompassipainike Paikkojen vieressä avaa kartan: puhelimen kadut, sijaintisi, haun, kävelyreitin opastuksella ja tallennetut paikat. Kaksi sormea zoomaa. Punainen SOS-painike avaa hätänavigoinnin: koordinaatit, 3 lähintä paikkaa, soiton hätänumeroon ja Lähetä sijainti. Myös rakennukset näkyvät, missä ne meillä on. Paikkakunnan näytöltä karttapainike avaa sen kartan, vaikka et olisi siellä.
 »@city Paikkakunnat|Kun kirjoitat toisen maan paikkakunnan, sovellus vaihtaa maan itse; maapainike näyttää vihjeen; latausruutu kertoo, mitä ladataan, ja siinä on Yritä uudelleen. Luettelo pysyy paikallaan, kun valitset paikkakunnan tai lohkon. EU:n ulkopuoliset hätänumerot on tarkistettu virallisista lähteistä.
 =- Ulkoasu|pieniä parannuksia.
 »? Näytä kaikki tiedot|Tiedot · v.2.331

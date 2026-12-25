@@ -186,6 +186,7 @@ public final class PlacesActivity extends Activity {
 			Kept.forget(this, c);
 			Places.deleted(this, c, list);
 			OffMaps.erase(this, c);
+			Bld.forget(this, c.lat, c.lon);
 		}
 		dropped.clear();
 		Intent r = new Intent().putExtra("firstChanged", changedFirst);
@@ -213,10 +214,52 @@ public final class PlacesActivity extends Activity {
 		super.onResume();
 		ui.removeCallbacks(loadTick);
 		ui.post(loadTick);
+		refreshPlaces();
 		if (tools != null && "map".equals(mode)) {
 			tools.start();
 			offline();
 		}
+	}
+
+	private boolean refreshing;
+
+	/**
+	 * v2.331 (Viorel 25.12): the towns of the list that have no weather yet, or an old one, get it as soon as the window
+	 * is open (one after the other, with internet), not when their screen is opened.
+	 */
+	private void refreshPlaces() {
+		if (refreshing || list.size() < 2 || !NetJob.online(this)) return;
+		final List<Cities.City> todo = new ArrayList<Cities.City>();
+		String cached = prefs.getString("cacheCity", "");
+		for (int k = 1; k < list.size(); k++) {
+			Cities.City c = list.get(k);
+			if (c.key().equals(cached)) continue;
+			long id = Fetcher.placeId(c);
+			if (Fetcher.read(this, Fetcher.parcelFile(id, "forecast.json")) == null || System.currentTimeMillis() - prefs.getLong("pmf_" + id, 0) > 3600000L) todo.add(c);
+		}
+		if (todo.isEmpty()) return;
+		refreshing = true;
+		final Context app = getApplicationContext();
+		new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (final Cities.City c : todo) {
+						Fetcher.Result r = Fetcher.downloadPlace(app, c);
+						if (r.forecast != null) {
+							Fetcher.savePlace(app, Fetcher.placeId(c), r);
+							Log.i(app, "LOC", "vremea descărcată pentru " + c.label() + " (lista)");
+						}
+						ui.post(new Runnable() {
+							public void run() {
+								if (found == null && mode != null && !"map".equals(mode) && !isFinishing()) showList();
+							}
+						});
+					}
+				} finally {
+					refreshing = false;
+				}
+			}
+		}, "places-weather").start();
 	}
 
 	/** v2.313: the download lines of the Localities window, drawn again while the maps come. */
@@ -2831,6 +2874,12 @@ public final class PlacesActivity extends Activity {
 				final Fetcher.Result r = Fetcher.downloadPlace(PlacesActivity.this, want);
 				ui.post(new Runnable() {
 					public void run() {
+						// v2.331: the town was added before the weather came: it is saved now, not lost
+						if (r.forecast != null && has(want)) {
+							Fetcher.savePlace(PlacesActivity.this, Fetcher.placeId(want), r);
+							Log.i(PlacesActivity.this, "LOC", "vremea a venit după adăugare: " + want.label());
+							if (found == null || found == want) refreshPlaces();
+						}
 						if (found != want) return;
 						foundData = r;
 						if (r.forecast == null) {
@@ -2887,6 +2936,7 @@ public final class PlacesActivity extends Activity {
 		if (foundData != null) Fetcher.savePlace(this, Fetcher.placeId(c), foundData);
 		save();
 		Kept.add(this, c);
+		refreshPlaces();
 		Log.i(this, "LOC", "adăugată în listă: " + c.label() + " (ecranul " + list.size() + ")");
 		// v2.310 (Viorel 24.12): a town of another country: its maps for the road, if the user agrees.
 		if (OffMaps.offered(this, c) && !OffMaps.has(this, c)) {

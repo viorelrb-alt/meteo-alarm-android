@@ -2353,3 +2353,8 @@ Zoom out	Uzaklaştır
 Back to my position	Konumuma dön
 Civil police and fire service	Sivil polis ve itfaiye
 civil police and fire service	Sivil polis ve itfaiye
+Search a street or touch the map to choose the place	Bir cadde ara veya yeri seçmek için haritaya dokun
+THE MAP OF	HARİTA:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Yürüyüş yolu bu haritadayken görünür. Konumuna dönmek için mavi düğmeye bas.
+you are not here · the blue button takes you to your position	burada değilsin · mavi düğme seni konumuna götürür
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Elimizde olan yerlerde binalar da görünür. Bir yerleşimin ekranından harita düğmesi onun haritasını açar, orada olmasan bile.

@@ -2419,3 +2419,8 @@ Zoom out	Zoom ud
 Back to my position	Tilbage til min position
 Civil police and fire service	Civilpoliti og brandvæsen
 civil police and fire service	Civilpoliti og brandvæsen
+Search a street or touch the map to choose the place	Søg efter en gade, eller tryk på kortet for at vælge stedet
+THE MAP OF	KORTET OVER
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Gåruten vises, når du er på dette kort. Tryk på den blå knap for at gå tilbage til din position.
+you are not here · the blue button takes you to your position	du er ikke her · den blå knap fører dig til din position
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Bygningerne vises også, hvor vi har dem. Fra en bys skærm åbner kortknappen byens kort, selv om du ikke er der.

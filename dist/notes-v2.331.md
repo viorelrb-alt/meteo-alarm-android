@@ -8,6 +8,7 @@
 - Numerele de urgență din afara UE, verificate pe surse oficiale; la Serbia, Bosnia și Albania, 112 e ultimul, cu nota că funcționarea lui e incertă.
 - Apelul de urgență: pictogramă de mobil cu ecran, nu receptorul vechi; butoanele de pe hartă au etichete pentru TalkBack.
 - Ghidarea de urgență: două butoane alăturate, „Ecran stins” și „Oprește ghidarea”. San Marino: 115 = poliție civilă și pompieri.
+- Harta: texte, butoane și linia traseului mari, urmează mărimea textului din aplicație; îndemn „Caută o stradă sau atinge harta”; clădirile (acolo unde avem fișierul, acum Călărași) se descarcă singure; din ecranul unei localități, butonul de hartă deschide harta ei (fără SOS dacă nu ești acolo); Hotel/Mașina/Salvează merg din nou; vremea localităților adăugate se descarcă imediat.
 - Îmbunătățirea designului și rezolvarea bug-urilor raportate.
 
 ## English
@@ -20,4 +21,5 @@
 - Emergency numbers outside the EU, checked on official sources; for Serbia, Bosnia and Albania 112 comes last, with a note that it may not work.
 - The emergency call shows a mobile phone with a screen, not the old handset; the buttons on the map have labels for TalkBack.
 - Emergency guidance: two buttons side by side, "Screen off" and "Stop the guidance". San Marino: 115 = civil police and fire service.
+- Map: bigger texts, buttons and route line that follow the text size of the app; a hint "Search a street or touch the map"; buildings (where we have the file, now Călărași) download by themselves; from the screen of a town the map button opens its map (no SOS when you are not there); Hotel/Car/Save work again; the weather of added towns downloads at once.
 - Design improvements and fixes for reported bugs.

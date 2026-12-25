@@ -2419,3 +2419,8 @@ Zoom out	Намали
 Back to my position	Обратно към позицията ми
 Civil police and fire service	Гражданска полиция и пожарна
 civil police and fire service	Гражданска полиция и пожарна
+Search a street or touch the map to choose the place	Потърси улица или докосни картата, за да избереш мястото
+THE MAP OF	КАРТАТА НА
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Пътят пеша се показва, когато си на тази карта. Натисни синия бутон, за да се върнеш към позицията си.
+you are not here · the blue button takes you to your position	не си тук · синият бутон те връща към позицията ти
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Виждат се и сградите, където ги имаме. От екрана на населено място бутонът за карта отваря картата му, дори да не си там.

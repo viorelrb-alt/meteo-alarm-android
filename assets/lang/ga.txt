@@ -2419,3 +2419,8 @@ Zoom out	Zúmáil amach
 Back to my position	Ar ais go dtí mo shuíomh
 Civil police and fire service	Póilíní sibhialta agus briogáid dóiteáin
 civil police and fire service	Póilíní sibhialta agus briogáid dóiteáin
+Search a street or touch the map to choose the place	Cuardaigh sráid nó tapáil an léarscáil chun an áit a roghnú
+THE MAP OF	LÉARSCÁIL
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Taispeánfar an bealach siúil nuair a bhíonn tú ar an léarscáil seo. Brúigh an cnaipe gorm chun filleadh ar do shuíomh.
+you are not here · the blue button takes you to your position	nílim anseo · tugann an cnaipe gorm chuig do shuíomh thú
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Feictear na foirgnimh freisin, nuair atá siad againn. Ó scáileán baile, osclaíonn an cnaipe léarscáile a léarscáil, fiú mura bhfuil tú ann.

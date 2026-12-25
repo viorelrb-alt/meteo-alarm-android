@@ -1,6 +1,6 @@
 Versión actual: v.2.331 · 24.12.2026
 » En resumen, lo que trae esta versión:
-»@map Navegación|El botón redondo de brújula junto a Lugares abre el mapa: las calles del teléfono, tu posición, búsqueda, ruta a pie con guía, lugares guardados. Dos dedos hacen zoom. El botón rojo SOS abre la navegación de emergencia: coordenadas, los 3 lugares más cercanos, la llamada al número de emergencia y Enviar posición.
+»@map Navegación|El botón redondo de brújula junto a Lugares abre el mapa: las calles del teléfono, tu posición, búsqueda, ruta a pie con guía, lugares guardados. Dos dedos hacen zoom. El botón rojo SOS abre la navegación de emergencia: coordenadas, los 3 lugares más cercanos, la llamada al número de emergencia y Enviar posición. También se ven los edificios, donde los tenemos. Desde la pantalla de una localidad, el botón del mapa abre su mapa, aunque no estés allí.
 »@city Localidades|Si escribes una localidad de otro país, la app cambia sola de país; el botón del país muestra una pista; el recuadro de descarga dice qué se descarga y tiene Reintentar. La lista se queda en su sitio al marcar una localidad o una parcela. Los números de emergencia fuera de la UE, comprobados en fuentes oficiales.
 =- Diseño|mejoras menores.
 »? Ver todos los detalles|Detalles · v.2.331

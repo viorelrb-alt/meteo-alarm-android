@@ -1,6 +1,6 @@
 Version actuelle : v.2.331 · 24.12.2026
 » En bref, ce qu’apporte cette version :
-»@map Navigation|Le bouton rond boussole à côté de Lieux ouvre la carte : les rues du téléphone, votre position, une recherche, un itinéraire à pied avec guidage, des lieux enregistrés. Deux doigts zooment. Le bouton rouge SOS ouvre la navigation d'urgence : coordonnées, les 3 lieux les plus proches, l'appel au numéro d'urgence et Envoyer la position.
+»@map Navigation|Le bouton rond boussole à côté de Lieux ouvre la carte : les rues du téléphone, votre position, une recherche, un itinéraire à pied avec guidage, des lieux enregistrés. Deux doigts zooment. Le bouton rouge SOS ouvre la navigation d'urgence : coordonnées, les 3 lieux les plus proches, l'appel au numéro d'urgence et Envoyer la position. Les bâtiments s'affichent aussi, là où nous les avons. Depuis l'écran d'une localité, le bouton de carte ouvre sa carte, même si tu n'y es pas.
 »@city Localités|Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer. La liste reste en place quand tu coches une localité ou une parcelle. Les numéros d'urgence hors UE sont vérifiés sur des sources officielles.
 =- Design|petites améliorations.
 »? Voir tous les détails|Détails · v.2.331

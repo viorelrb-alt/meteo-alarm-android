@@ -1,6 +1,6 @@
 Trenutna različica: v.2.331 · 24.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@map Navigacija|Okrogli gumb kompasa ob Krajih odpre zemljevid: ulice v telefonu, vaš položaj, iskanje, pot peš z vodenjem, shranjene kraje. Dva prsta povečata. Rdeči gumb SOS odpre nujno navigacijo: koordinate, 3 najbližje kraje, klic na številko za klic v sili in Pošlji položaj.
+»@map Navigacija|Okrogli gumb kompasa ob Krajih odpre zemljevid: ulice v telefonu, vaš položaj, iskanje, pot peš z vodenjem, shranjene kraje. Dva prsta povečata. Rdeči gumb SOS odpre nujno navigacijo: koordinate, 3 najbližje kraje, klic na številko za klic v sili in Pošlji položaj. Prikazane so tudi stavbe, kjer jih imamo. Z zaslona kraja gumb zemljevida odpre njegov zemljevid, tudi če nisi tam.
 »@city Kraji|Če vneseš naselje iz druge države, aplikacija sama zamenja državo; gumb države prikaže namig; okno prenosa pove, kaj se prenaša, in ima Poskusi znova. Seznam ostane na mestu, ko označiš kraj ali parcelo. Številke za klic v sili zunaj EU so preverjene v uradnih virih.
 =- Oblikovanje|manjše izboljšave.
 »? Prikaži vse podrobnosti|Podrobnosti · v.2.331

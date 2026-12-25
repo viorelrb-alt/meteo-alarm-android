@@ -1,6 +1,6 @@
 Versiunea curentă: v.2.331 · 24.12.2026
 » Pe scurt, ce aduce această versiune:
-»@map Navigare|Butonul rotund cu busolă de lângă Localități deschide harta: străzile din telefon, locul tău, căutare, traseu pe jos cu ghidare, locuri salvate. Două degete fac zoom. Butonul roșu SOS deschide navigarea de urgență: coordonate, cele mai apropiate 3 localități, apelul la numărul de urgență și Trimite poziția.
+»@map Navigare|Butonul rotund cu busolă de lângă Localități deschide harta: străzile din telefon, locul tău, căutare, traseu pe jos cu ghidare, locuri salvate. Două degete fac zoom. Butonul roșu SOS deschide navigarea de urgență: coordonate, cele mai apropiate 3 localități, apelul la numărul de urgență și Trimite poziția. Se văd și clădirile, acolo unde le avem. Din ecranul unei localități, butonul de hartă deschide harta ei, chiar dacă nu ești acolo.
 »@city Localități|Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă. Lista rămâne pe loc când bifezi o localitate sau o parcelă. Numerele de urgență din afara UE, verificate pe surse oficiale.
 =- Design|îmbunătățiri minore.
 »? Vezi toate detaliile|Detalii · v.2.331

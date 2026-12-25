@@ -2419,3 +2419,8 @@ Zoom out	Smanji
 Back to my position	Natrag na moj položaj
 Civil police and fire service	Civilna policija i vatrogasci
 civil police and fire service	Civilna policija i vatrogasci
+Search a street or touch the map to choose the place	Potraži ulicu ili dodirni kartu da odabereš mjesto
+THE MAP OF	KARTA:
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Pješačka ruta pojavljuje se kad si na ovoj karti. Pritisni plavu tipku za povratak na svoj položaj.
+you are not here · the blue button takes you to your position	nisi ovdje · plava tipka vodi te na tvoj položaj
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Vide se i zgrade, gdje ih imamo. Sa zaslona mjesta gumb karte otvara njegovu kartu, čak i ako nisi tamo.

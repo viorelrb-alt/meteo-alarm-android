@@ -2419,3 +2419,8 @@ Zoom out	Σμίκρυνση
 Back to my position	Επιστροφή στη θέση μου
 Civil police and fire service	Πολιτική αστυνομία και πυροσβεστική
 civil police and fire service	Πολιτική αστυνομία και πυροσβεστική
+Search a street or touch the map to choose the place	Αναζήτησε οδό ή άγγιξε τον χάρτη για να διαλέξεις το μέρος
+THE MAP OF	ΧΑΡΤΗΣ ΤΟΥ
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Η διαδρομή με τα πόδια εμφανίζεται όταν είσαι σε αυτόν τον χάρτη. Πάτησε το μπλε κουμπί για να γυρίσεις στη θέση σου.
+you are not here · the blue button takes you to your position	δεν είσαι εδώ · το μπλε κουμπί σε πάει στη θέση σου
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Εμφανίζονται και τα κτίρια, όπου τα έχουμε. Από την οθόνη μιας τοποθεσίας το κουμπί χάρτη ανοίγει τον χάρτη της, ακόμη κι αν δεν είσαι εκεί.

@@ -1,6 +1,6 @@
 Obecna wersja: v.2.331 · 24.12.2026
 » W skrócie, co przynosi ta wersja:
-»@map Nawigacja|Okrągły przycisk kompasu obok Miejscowości otwiera mapę: ulice w telefonie, twoje położenie, wyszukiwanie, trasę pieszo z prowadzeniem, zapisane miejsca. Dwa palce powiększają. Czerwony przycisk SOS otwiera nawigację awaryjną: współrzędne, 3 najbliższe miejscowości, połączenie z numerem alarmowym i Wyślij pozycję.
+»@map Nawigacja|Okrągły przycisk kompasu obok Miejscowości otwiera mapę: ulice w telefonie, twoje położenie, wyszukiwanie, trasę pieszo z prowadzeniem, zapisane miejsca. Dwa palce powiększają. Czerwony przycisk SOS otwiera nawigację awaryjną: współrzędne, 3 najbliższe miejscowości, połączenie z numerem alarmowym i Wyślij pozycję. Widać też budynki, tam gdzie je mamy. Z ekranu miejscowości przycisk mapy otwiera jej mapę, nawet jeśli cię tam nie ma.
 »@city Miejscowości|Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie. Lista zostaje na miejscu, gdy zaznaczasz miejscowość lub działkę. Numery alarmowe spoza UE sprawdzono w oficjalnych źródłach.
 =- Wygląd|drobne ulepszenia.
 »? Zobacz wszystkie szczegóły|Szczegóły · v.2.331

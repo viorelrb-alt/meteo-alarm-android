@@ -1,6 +1,6 @@
 Jelenlegi verzió: v.2.331 · 24.12.2026
 » Röviden, mit hoz ez a verzió:
-»@map Navigáció|A Helyek melletti kerek iránytű gomb megnyitja a térképet: a telefonon lévő utcákat, a helyzetedet, keresést, gyalogos útvonalat vezetéssel, mentett helyeket. Két ujjal nagyíthatsz. A piros SOS gomb a vészhelyzeti navigációt nyitja: koordináták, a 3 legközelebbi hely, hívás a segélyhívó számra és Pozíció küldése.
+»@map Navigáció|A Helyek melletti kerek iránytű gomb megnyitja a térképet: a telefonon lévő utcákat, a helyzetedet, keresést, gyalogos útvonalat vezetéssel, mentett helyeket. Két ujjal nagyíthatsz. A piros SOS gomb a vészhelyzeti navigációt nyitja: koordináták, a 3 legközelebbi hely, hívás a segélyhívó számra és Pozíció küldése. Az épületek is látszanak, ahol megvannak. Egy település képernyőjéről a térképgomb megnyitja annak térképét, akkor is, ha nem vagy ott.
 »@city Települések|Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja. A lista a helyén marad, amikor kipipálsz egy helyet vagy parcellát. Az EU-n kívüli segélyhívó számokat hivatalos forrásokon ellenőriztük.
 =- Dizájn|kisebb fejlesztések.
 »? Az összes részlet megtekintése|Részletek · v.2.331

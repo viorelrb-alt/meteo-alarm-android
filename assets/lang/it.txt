@@ -2419,3 +2419,8 @@ Zoom out	Riduci
 Back to my position	Torna alla mia posizione
 Civil police and fire service	Polizia civile e vigili del fuoco
 civil police and fire service	Polizia civile e vigili del fuoco
+Search a street or touch the map to choose the place	Cerca una via o tocca la mappa per scegliere il luogo
+THE MAP OF	MAPPA DI
+The walking way appears when you are on this map. Press the blue button to go back to your position.	Il percorso a piedi compare quando sei su questa mappa. Premi il pulsante blu per tornare alla tua posizione.
+you are not here · the blue button takes you to your position	non sei qui · il pulsante blu ti porta alla tua posizione
+The buildings show too, where we have them. From the screen of a town, the map button opens that town's map, even if you are not there.	Si vedono anche gli edifici, dove li abbiamo. Dalla schermata di una località, il pulsante della mappa apre la sua mappa, anche se non sei lì.
