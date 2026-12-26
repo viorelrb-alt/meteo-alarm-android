@@ -1,5 +1,6 @@
-Současná verze: v.2.364 · 26.12.2026
+Současná verze: v.3.010 · 27.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Fermier 3.0 (rozpracováno)|Přepínač v Nastavení: 5 ukázkových parcel, údaje o parcele, terén z reliéfu a zkušební deník. Vaše parcely zůstávají v bezpečí.
 »@parcel Ztracená plodina|Datum, příčina a kolik; zůstává v Sezónách a v PDF.
 »@log Deník|Uchovává posledních 30 dní.
 »@parcel Výběr pozemků|Seznam se zaškrtávátky, který se při výběru nehýbe.

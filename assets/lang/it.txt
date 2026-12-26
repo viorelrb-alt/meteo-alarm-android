@@ -2843,3 +2843,100 @@ other cause	altra causa
 Area affected, ha	Superficie colpita, ha
 Cause of the loss	Causa della perdita
 Lost, %	Perso, %
+Parcel data	Dati della parcella
+Terrain	Terreno
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Parcelle di esempio. Le tue sono al sicuro e tornano quando spegni Fermier 3.0.
+New functions are being built. Turn it on to try them.	Si stanno creando nuove funzioni. Attivalo per provarle.
+Trial log	Registro di prova
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Qui si scrive solo ciò che usa Fermier 3.0. Salvalo sul telefono e allegalo alla chat perché venga letto.
+Save on the phone	Salva sul telefono
+Delete the log	Cancella il registro
+Trial log deleted	Registro di prova cancellato
+Fermier 3.0 · in progress	Fermier 3.0 · in corso
+Chernozem	Chernozem
+Alluvial	Alluvionale
+Luvisol	Luvisol
+Sandy soil	Suolo sabbioso
+Vertisol	Vertisol
+Other	Altro
+Sandy	Sabbioso
+Sandy loam	Franco sabbioso
+Loam	Franco
+Clay loam	Franco argilloso
+Clay	Argilloso
+Never	Mai
+Sometimes	A volte
+Often	Spesso
+Terrain downloaded %s	Terreno scaricato %s
+Terrain not downloaded yet	Terreno non ancora scaricato
+works without internet	funziona senza internet
+Slope and lower places, from the relief of the area	Pendenza e zone basse, dal rilievo della zona
+Terrain ›	Terreno ›
+Download the terrain	Scarica il terreno
+Soil type	Tipo di suolo
+Texture	Tessitura
+Soil depth, cm	Profondità del suolo, cm
+e.g. 90	es. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	La mappa dei suoli non è in questa versione: scrivi tu il tipo, la tessitura e la profondità. Ciò che scrivi è segnato «da te»; il resto resta «da completare».
+Does water stand on the parcel?	Sulla parcella ristagna l'acqua?
+Irrigated?	Irrigata?
+Soil analysis (optional)	Analisi del suolo (facoltativa)
+e.g. 6,8	es. 6,8
+Humus, %	Humus, %
+e.g. 3,2	es. 3,2
+Phosphorus (P), mg/kg	Fosforo (P), mg/kg
+Potassium (K), mg/kg	Potassio (K), mg/kg
+Write only what your analysis says. Nothing is required.	Scrivi solo ciò che dice la tua analisi. Niente è obbligatorio.
+Yield in a good year	Resa in un anno buono
+t/ha, for the crop on the parcel	t/ha, per la coltura sulla parcella
+e.g. 6,0	es. 6,0
+Crops of the past years	Colture degli anni passati
+Year	Anno
+e.g. 2025	es. 2025
+e.g. Sunflower	es. Girasole
+Yield, t/ha (optional)	Resa, t/ha (facoltativa)
+e.g. 2,8	es. 2,8
++ Add a year	+ Aggiungi un anno
+Write the year and the crop	Scrivi l'anno e la coltura
+Put the parcel's corners on the map first	Metti prima gli angoli della parcella sulla mappa
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Rilievo di circa %s m a punto. La freccia indica la discesa; le zone tratteggiate sono più basse di ciò che le circonda.
+What the relief says	Cosa dice il rilievo
+Slope	Pendenza
+Falls towards	Scende verso
+Lower places	Zone basse
+Update the terrain	Aggiorna il terreno
+estimated	stimato
+from you	da te
+Download the terrain for %s?	Scaricare il terreno per %s?
+Downloading the relief…	Scaricamento del rilievo…
+You can go on working; the download runs in the background.	Puoi continuare a lavorare; lo scaricamento prosegue in secondo piano.
+Downloading the relief… %s	Scaricamento del rilievo… %s
+The relief could not be downloaded.	Impossibile scaricare il rilievo.
+Check the internet connection and try again.	Controlla la connessione a internet e riprova.
+mean %s	media %s
+flat, no clear side	pianeggiante, senza un lato chiaro
+north	nord
+north-east	nord-est
+east	est
+south-east	sud-est
+south	sud
+south-west	sud-ovest
+west	ovest
+north-west	nord-ovest
+none seen in this relief	nessuna vista in questo rilievo
+%n place · about %s ha	%n zona · circa %s ha
+%n places · about %s ha	%n zone · circa %s ha
+slope %1 · towards %2 · lower places: %3	pendenza %1 · verso %2 · zone basse: %3
+Relief of the parcel: slope %s	Rilievo della parcella: pendenza %s
+IN PROGRESS	IN CORSO
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Queste sono parcelle di esempio. Le tue sono al sicuro e tornano quando spegni Fermier 3.0.
+Start the examples again	Ricomincia gli esempi
+Start the examples again?	Ricominciare gli esempi?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Le 5 parcelle di esempio tornano com'erano all'inizio. Le tue parcelle non vengono toccate.
+Start again	Ricomincia
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Un punto del rilievo è di circa 27 m; le piccole depressioni in un campo piano non si vedono in questi dati. Se lì l'acqua ristagna lo dici tu, in «Dati della parcella».
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Vedi la pendenza e le zone basse, anche senza internet. Salvato nel telefono:\n• Il rilievo della parcella e di 500 m intorno (circa 27 m a punto)\n• Il telefono ha bisogno di internet solo per questo scaricamento
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Un interruttore in Impostazioni, solo in modalità Agricoltore e spento all'inizio. Acceso, la pagina Parcelle mostra 5 parcelle di esempio vicino a Călărași, con Dati della parcella e Terreno; le tue parcelle sono nascoste e al sicuro, e tornano quando lo spegni. Il registro di prova è nella pagina Parcelle.
+Parcel data and Terrain	Dati della parcella e Terreno
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Dati della parcella: il suolo, l'acqua, la tua analisi e le colture degli anni passati; ciò che scrivi ha la precedenza sulle stime. Terreno: pendenza, verso dove scende e zone basse, dal rilievo della zona; funziona senza internet.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Finché Fermier 3.0 è acceso, vedi 5 parcelle di esempio vicino a Călărași. Le tue sono nascoste e al sicuro, e tornano quando lo spegni in Impostazioni. «Ricomincia gli esempi» li rimette com'erano; il registro di prova contiene solo ciò che fa Fermier 3.0, da salvare e inviare.

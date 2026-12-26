@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.364 · 26.12.2026
+Verżjoni attwali: v.3.010 · 27.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Fermier 3.0 (qed isir)|Swiċċ fis-Settings: 5 parcelli ta' eżempju, dejta tal-parcella, terren mir-rilief u djarju tal-prova. Il-parcelli tiegħek jibqgħu siguri.
 »@parcel Wiċċ mitluf|Id-data, il-kawża u kemm; jibqa' fl-Istaġuni u fil-PDF.
 »@log Djarju|Iżomm l-aħħar 30 jum.
 »@parcel Għażla tal-għelieqi|Lista bil-marki li ma titħarrikx meta tagħżel.

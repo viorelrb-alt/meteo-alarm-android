@@ -33,7 +33,7 @@ import java.util.Map;
 import ro.meteoalarm.android.core.Tr;
 
 /**
- * v2.365 (Fermier 3.0, faza 1.b and 1.c; Viorel 26.12): "Datele parcelei" (the soil and what the
+ * v3.010 (Fermier 3.0, faza 1.b and 1.c; Viorel 26.12): "Datele parcelei" (the soil and what the
  * farmer knows about the parcel) and "Terenul" (slope, the way the land falls and the lower places,
  * from the relief tiles, zoom 12, about 27 m a point here). What comes from a map or a calculation
  * is marked "estimat" (estimated); what the farmer writes is theirs and wins; the rest is "de completat".
@@ -104,14 +104,15 @@ final class ParcelData3 {
 	void data(final Parcels.Parcel p, FrameLayout root) {
 		closeSheet();
 		final JSONObject d = read(a, p.id);
-		sheet = k.new Sheet(root, "layers", Tr.t("Parcel data", "Datele parcelei") + " · " + p.name);
+		sheet = k.new Sheet(root, "layers", Tr.t("Parcel data", "Datele parcelei"));
 		sheet.compact = true;
 		final FrameLayout rt = root;
 		LinearLayout c = k.col();
+		c.addView(k.text(p.name, 15, k.dim, true));
 		// where the data come from
 		LinearLayout src = k.cardBox();
 		Terrain t = Terrain.load(a, p.id);
-		src.addView(k.text(t != null ? Tr.t("Terrain downloaded ", "Teren descărcat ") + t.when() : Tr.t("Terrain not downloaded yet", "Terenul nu e descărcat încă"), 15, k.ink, true));
+		src.addView(k.text(t != null ? Tr.t("Terrain downloaded %s", "Teren descărcat %s").replace("%s", t.when()) : Tr.t("Terrain not downloaded yet", "Terenul nu e descărcat încă"), 15, k.ink, true));
 		src.addView(k.text(t != null ? s(t) + " · " + Tr.t("works without internet", "merge fără internet") : Tr.t("Slope and lower places, from the relief of the area", "Panta și locurile mai joase, din relieful zonei"), 13, k.dim, false), k.lp(-1, -2, 2));
 		TextView tb = k.button(t != null ? Tr.t("Terrain ›", "Terenul ›") : Tr.t("Download the terrain", "Descarcă terenul"), t != null);
 		tb.setMinHeight(k.px(44));
@@ -140,8 +141,8 @@ final class ParcelData3 {
 				tex[0] = j;
 			}
 		}), k.lp(-1, -2, 4));
-		final EditText depth = k.field(soil, Tr.t("Soil depth, cm", "Adâncimea solului, cm"), d.optString("depth", ""), "90", true);
-		soil.addView(k.text(Tr.t("The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “de la tine”; the rest stays “de completat”.", "Harta de sol nu e în această versiune: tipul, textura și adâncimea le scrii tu. Ce scrii apare ca „de la tine”; restul rămâne „de completat”."), 13, k.dim, false), k.lp(-1, -2, 6));
+		final EditText depth = k.field(soil, Tr.t("Soil depth, cm", "Adâncimea solului, cm"), d.optString("depth", ""), Tr.t("e.g. 90", "ex. 90"), true);
+		soil.addView(k.text(Tr.t("The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.", "Harta de sol nu e în această versiune: tipul, textura și adâncimea le scrii tu. Ce scrii apare ca „de la tine”; restul rămâne „de completat”."), 13, k.dim, false), k.lp(-1, -2, 6));
 		c.addView(soil);
 		// water
 		LinearLayout water = k.col();
@@ -162,8 +163,8 @@ final class ParcelData3 {
 		// analysis
 		LinearLayout an = k.col();
 		an.addView(k.caps(Tr.t("Soil analysis (optional)", "Analiza de sol (opțional)")));
-		final EditText ph = k.field(an, "pH", d.optString("ph", ""), "6,8", true);
-		final EditText hum = k.field(an, Tr.t("Humus, %", "Humus, %"), d.optString("hum", ""), "3,2", true);
+		final EditText ph = k.field(an, "pH", d.optString("ph", ""), Tr.t("e.g. 6,8", "ex. 6,8"), true);
+		final EditText hum = k.field(an, Tr.t("Humus, %", "Humus, %"), d.optString("hum", ""), Tr.t("e.g. 3,2", "ex. 3,2"), true);
 		final EditText ph2 = k.field(an, Tr.t("Phosphorus (P), mg/kg", "Fosfor (P), mg/kg"), d.optString("p", ""), "", true);
 		final EditText kk = k.field(an, Tr.t("Potassium (K), mg/kg", "Potasiu (K), mg/kg"), d.optString("k", ""), "", true);
 		an.addView(k.text(Tr.t("Write only what your analysis says. Nothing is required.", "Scrii doar ce spune analiza ta. Nimic nu e obligatoriu."), 13, k.dim, false), k.lp(-1, -2, 6));
@@ -171,7 +172,7 @@ final class ParcelData3 {
 		// yield
 		LinearLayout yl = k.col();
 		yl.addView(k.caps(Tr.t("Yield in a good year", "Producția într-un an bun")));
-		final EditText yd = k.field(yl, Tr.t("t/ha, for the crop on the parcel", "t/ha, pentru cultura de pe parcelă"), d.optString("yield", ""), "6,0", true);
+		final EditText yd = k.field(yl, Tr.t("t/ha, for the crop on the parcel", "t/ha, pentru cultura de pe parcelă"), d.optString("yield", ""), Tr.t("e.g. 6,0", "ex. 6,0"), true);
 		c.addView(yl);
 		// past crops
 		LinearLayout past = k.col();
@@ -179,7 +180,7 @@ final class ParcelData3 {
 		final JSONArray pa = d.optJSONArray("past") != null ? d.optJSONArray("past") : new JSONArray();
 		final LinearLayout list = k.col();
 		past.addView(list);
-		final EditText yr = k.field(null, Tr.t("Year", "Anul"), "", "2025", true), cr = k.field(null, Tr.t("Crop", "Cultura"), "", Tr.t("Sunflower", "Floarea-soarelui"), false), py = k.field(null, Tr.t("Yield, t/ha (optional)", "Producție, t/ha (opțional)"), "", "2,8", true);
+		final EditText yr = k.field(null, Tr.t("Year", "Anul"), "", Tr.t("e.g. 2025", "ex. 2025"), true), cr = k.field(null, Tr.t("Crop", "Cultura"), "", Tr.t("e.g. Sunflower", "ex. Floarea-soarelui"), false), py = k.field(null, Tr.t("Yield, t/ha (optional)", "Producție, t/ha (opțional)"), "", Tr.t("e.g. 2,8", "ex. 2,8"), true);
 		cr.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		final Runnable draw = new Runnable() {
 			public void run() {
@@ -296,13 +297,14 @@ final class ParcelData3 {
 			ask(p, root);
 			return;
 		}
-		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul") + " · " + p.name);
+		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul"));
 		sheet.compact = true;
 		LinearLayout c = k.col();
+		c.addView(k.text(p.name, 15, k.dim, true));
 		LinearLayout mapBox = k.col();
 		TerrainView tv = new TerrainView(a, k, t, p);
 		mapBox.addView(tv, new LinearLayout.LayoutParams(-1, k.px(210)));
-		mapBox.addView(k.text(Tr.t("Relief of about ", "Relief de circa ") + Math.round(t.cellM) + " m" + Tr.t(" a point. The arrow points downhill; the hatched places are lower than their surroundings.", " pe punct. Săgeata arată în jos pe pantă; hașura arată locurile mai joase decât împrejurimile."), 13, k.dim, false), k.lp(-1, -2, 6));
+		mapBox.addView(k.text(Tr.t("Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.", "Relief de circa %s m pe punct. Săgeata arată în jos pe pantă; hașura arată locurile mai joase decât împrejurimile.").replace("%s", "" + Math.round(t.cellM)), 13, k.dim, false), k.lp(-1, -2, 6));
 		c.addView(mapBox, k.lp(-1, -2, 4));
 		LinearLayout st = k.col();
 		st.addView(k.caps(Tr.t("What the relief says", "Ce arată relieful")));
@@ -336,17 +338,18 @@ final class ParcelData3 {
 	}
 
 	private View chip(String t) {
-		TextView v = k.text(t, 12, k.warnO, true);
+		int col = k.dark ? k.warnO : 0xFF9A4B00;
+		TextView v = k.text(t, 12, col, true);
 		v.setPadding(k.px(10), k.px(2), k.px(10), k.px(2));
-		v.setBackground(k.round(0, k.px(12), k.warnO));
+		v.setBackground(k.round(0, k.px(12), col));
 		return v;
 	}
 
 	/** "Descarci datele pentru …?" like the map of a town; then the download. */
 	private void ask(final Parcels.Parcel p, final FrameLayout root) {
-		Ask.show(a, k.dark, Tr.t("Download the terrain for ", "Descarci terenul pentru ") + p.name + "?",
-				Tr.t("You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The size is shown here before the download",
-						"Vezi panta și locurile mai joase și fără internet. Se salvează în telefon:\n• Relieful parcelei și al zonei de 500 m din jur (circa 27 m pe punct)\n• Mărimea se arată aici înainte de descărcare"),
+		Ask.show(a, k.dark, Tr.t("Download the terrain for %s?", "Descarci terenul pentru %s?").replace("%s", p.name),
+				Tr.t("You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download",
+						"Vezi panta și locurile mai joase și fără internet. Se salvează în telefon:\n• Relieful parcelei și al zonei de 500 m din jur (circa 27 m pe punct)\n• Telefonul are nevoie de internet doar pentru această descărcare"),
 				null, Tr.t("Download", "Descarcă"), Tr.t("Not now", "Nu acum"), false, -1, new Ask.Pick() {
 					public void pick(int b) {
 						if (b == 1) download(p, root);
@@ -356,9 +359,10 @@ final class ParcelData3 {
 
 	private void download(final Parcels.Parcel p, final FrameLayout root) {
 		closeSheet();
-		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul") + " · " + p.name);
+		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul"));
 		sheet.compact = true;
 		LinearLayout c = k.col();
+		c.addView(k.text(p.name, 15, k.dim, true));
 		final TextView msg = k.text(Tr.t("Downloading the relief…", "Se descarcă relieful…"), 16, k.ink, true);
 		c.addView(msg, k.lp(-1, -2, 8));
 		final TextView sub = k.text(Tr.t("You can go on working; the download runs in the background.", "Poți continua să lucrezi; descărcarea merge în fundal."), 13, k.dim, false);
@@ -375,7 +379,7 @@ final class ParcelData3 {
 						public void step(final int done, final int total) {
 							ui.post(new Runnable() {
 								public void run() {
-									msg.setText(Tr.t("Downloading the relief… ", "Se descarcă relieful… ") + done + "/" + total);
+									msg.setText(Tr.t("Downloading the relief… %s", "Se descarcă relieful… %s").replace("%s", done + "/" + total));
 								}
 							});
 						}
@@ -428,7 +432,7 @@ final class ParcelData3 {
 		String slopeText() {
 			if (Double.isNaN(slopeMean)) return "–";
 			int lo = (int) Math.round(slopeLo), hi = (int) Math.round(slopeHi);
-			return (lo >= hi ? lo + " %" : lo + "–" + hi + " %") + " · " + Tr.t("mean ", "medie ") + String.format(Locale.US, "%.1f", slopeMean).replace('.', ',') + " %";
+			return (lo >= hi ? lo + " %" : lo + "–" + hi + " %") + " · " + Tr.t("mean %s", "medie %s").replace("%s", String.format(Locale.US, "%.1f", slopeMean).replace('.', ',') + " %");
 		}
 
 		String aspectText() {
@@ -439,11 +443,12 @@ final class ParcelData3 {
 
 		String lowText() {
 			if (lowZones == 0) return Tr.t("none seen in this relief", "niciunul văzut în acest relief");
-			return lowZones + (lowZones == 1 ? Tr.t(" place", " loc") : Tr.t(" places", " locuri")) + " · " + Tr.t("about ", "circa ") + String.format(Locale.US, "%.1f", lowHa).replace('.', ',') + " ha";
+			String ha = String.format(Locale.US, "%.1f", lowHa).replace('.', ',');
+			return (lowZones == 1 ? Tr.t("%n place · about %s ha", "%n loc · circa %s ha") : Tr.t("%n places · about %s ha", "%n locuri · circa %s ha")).replace("%n", "" + lowZones).replace("%s", ha);
 		}
 
 		String summary() {
-			return Tr.t("slope ", "pantă ") + slopeText().split(" · ")[0] + " · " + Tr.t("towards ", "spre ") + aspectText() + " · " + Tr.t("lower places: ", "locuri joase: ") + lowZones;
+			return Tr.t("slope %1 · towards %2 · lower places: %3", "pantă %1 · spre %2 · locuri joase: %3").replace("%1", slopeText().split(" · ")[0]).replace("%2", aspectText()).replace("%3", "" + lowZones);
 		}
 
 		// ---- saving
@@ -777,7 +782,7 @@ final class ParcelData3 {
 					px[y * t.w + x] = Color.rgb(r, g, b);
 				}
 			bmp.setPixels(px, 0, t.w, 0, 0, t.w, t.h);
-			setContentDescription(Tr.t("Relief of the parcel: slope ", "Relieful parcelei: panta ") + t.slopeText());
+			setContentDescription(Tr.t("Relief of the parcel: slope %s", "Relieful parcelei: panta %s").replace("%s", t.slopeText()));
 		}
 
 		private static int clamp(int v) {
@@ -814,6 +819,9 @@ final class ParcelData3 {
 					else path.lineTo(x, y);
 				}
 				path.close();
+				paint.setStrokeWidth(5f * k.dp);
+				paint.setColor(0xCCFFFFFF);
+				c.drawPath(path, paint);
 				paint.setStrokeWidth(2.4f * k.dp);
 				paint.setColor(0xFF09090B);
 				paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 7 * k.dp, 4 * k.dp }, 0));

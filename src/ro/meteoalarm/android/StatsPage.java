@@ -2582,6 +2582,9 @@ final class StatsPage {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		l.add(new Tour.Step(Tr.t("Statistics", "Statistici"), "", Tr.t("Four screens: Operational, Water & Soil, Season, Risks. A tap on a tab changes the screen; the help follows you. Back and Next walk through it, X leaves it.",
 				"Patru ecrane: Operațional, Apă & Sol, Sezon, Riscuri. Atingerea unei file schimbă ecranul; ajutorul te urmează. Înapoi și Înainte te plimbă prin el, X îl închide."), "tabs", 0));
+		// v3.010 (Fermier 3.0, faza 1): the parcel's data and terrain, only while the examples are on
+		if (Demo3.on(a)) l.add(new Tour.Step("Fermier 3.0", Tr.t("Parcel data and Terrain", "Datele parcelei și Terenul"), Tr.t("Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.",
+				"Datele parcelei: solul, apa, analiza ta și culturile din anii trecuți; ce scrii tu are prioritate față de estimări. Terenul: panta, direcția spre care coboară și locurile mai joase, din relieful zonei; merge fără internet."), "f3row", 0));
 		String[] seeMark = { "spray", "chart", "gdd", "risk" }, addMark = { "record", "kpi", "stage", "risk2" };
 		for (int i = 0; i < 4; i++) {
 			l.add(new Tour.Step(names[i], sees, see[i], seeMark[i], i));

@@ -2843,3 +2843,100 @@ other cause	άλλη αιτία
 Area affected, ha	Πληγείσα έκταση, ha
 Cause of the loss	Αιτία απώλειας
 Lost, %	Απώλεια, %
+Parcel data	Στοιχεία αγροτεμαχίου
+Terrain	Έδαφος
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Δείγματα αγροτεμαχίων. Τα δικά σας είναι ασφαλή και επιστρέφουν όταν απενεργοποιήσετε το Fermier 3.0.
+New functions are being built. Turn it on to try them.	Δημιουργούνται νέες λειτουργίες. Ενεργοποιήστε το για να τις δοκιμάσετε.
+Trial log	Δοκιμαστικό ημερολόγιο
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Εδώ γράφεται μόνο ό,τι χρησιμοποιεί το Fermier 3.0. Αποθηκεύστε το στο τηλέφωνο και επισυνάψτε το στη συνομιλία για να διαβαστεί.
+Save on the phone	Αποθήκευση στο τηλέφωνο
+Delete the log	Διαγραφή ημερολογίου
+Trial log deleted	Το δοκιμαστικό ημερολόγιο διαγράφηκε
+Fermier 3.0 · in progress	Fermier 3.0 · υπό ανάπτυξη
+Chernozem	Τσερνοζέμ
+Alluvial	Προσχωσιγενές
+Luvisol	Λουβισόλ
+Sandy soil	Αμμώδες έδαφος
+Vertisol	Βερτισόλ
+Other	Άλλο
+Sandy	Αμμώδες
+Sandy loam	Αμμοπηλώδες
+Loam	Πηλώδες
+Clay loam	Αργιλοπηλώδες
+Clay	Αργιλώδες
+Never	Ποτέ
+Sometimes	Μερικές φορές
+Often	Συχνά
+Terrain downloaded %s	Το έδαφος κατέβηκε %s
+Terrain not downloaded yet	Το έδαφος δεν έχει κατέβει ακόμη
+works without internet	λειτουργεί χωρίς ίντερνετ
+Slope and lower places, from the relief of the area	Κλίση και χαμηλότερα σημεία, από το ανάγλυφο της περιοχής
+Terrain ›	Έδαφος ›
+Download the terrain	Λήψη εδάφους
+Soil type	Τύπος εδάφους
+Texture	Υφή
+Soil depth, cm	Βάθος εδάφους, εκ.
+e.g. 90	π.χ. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Ο χάρτης εδαφών δεν υπάρχει σε αυτή την έκδοση: τον τύπο, την υφή και το βάθος τα γράφετε εσείς. Ό,τι γράψετε σημειώνεται «από εσάς»· τα υπόλοιπα μένουν «προς συμπλήρωση».
+Does water stand on the parcel?	Μένει νερό στο αγροτεμάχιο;
+Irrigated?	Αρδευόμενο;
+Soil analysis (optional)	Ανάλυση εδάφους (προαιρετικά)
+e.g. 6,8	π.χ. 6,8
+Humus, %	Χούμος, %
+e.g. 3,2	π.χ. 3,2
+Phosphorus (P), mg/kg	Φώσφορος (P), mg/kg
+Potassium (K), mg/kg	Κάλιο (K), mg/kg
+Write only what your analysis says. Nothing is required.	Γράψτε μόνο ό,τι λέει η ανάλυσή σας. Τίποτα δεν είναι υποχρεωτικό.
+Yield in a good year	Απόδοση μια καλή χρονιά
+t/ha, for the crop on the parcel	t/ha, για την καλλιέργεια του αγροτεμαχίου
+e.g. 6,0	π.χ. 6,0
+Crops of the past years	Καλλιέργειες προηγούμενων ετών
+Year	Έτος
+e.g. 2025	π.χ. 2025
+e.g. Sunflower	π.χ. Ηλίανθος
+Yield, t/ha (optional)	Απόδοση, t/ha (προαιρετικά)
+e.g. 2,8	π.χ. 2,8
++ Add a year	+ Προσθήκη έτους
+Write the year and the crop	Γράψτε το έτος και την καλλιέργεια
+Put the parcel's corners on the map first	Πρώτα σημειώστε στον χάρτη τις γωνίες του αγροτεμαχίου
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Ανάγλυφο περίπου %s μ. ανά σημείο. Το βέλος δείχνει κατηφορικά· τα γραμμοσκιασμένα σημεία είναι χαμηλότερα από το περιβάλλον τους.
+What the relief says	Τι λέει το ανάγλυφο
+Slope	Κλίση
+Falls towards	Κατεβαίνει προς
+Lower places	Χαμηλότερα σημεία
+Update the terrain	Ενημέρωση εδάφους
+estimated	εκτίμηση
+from you	από εσάς
+Download the terrain for %s?	Λήψη εδάφους για %s;
+Downloading the relief…	Λήψη ανάγλυφου…
+You can go on working; the download runs in the background.	Μπορείτε να συνεχίσετε να εργάζεστε· η λήψη γίνεται στο παρασκήνιο.
+Downloading the relief… %s	Λήψη ανάγλυφου… %s
+The relief could not be downloaded.	Δεν ήταν δυνατή η λήψη του ανάγλυφου.
+Check the internet connection and try again.	Ελέγξτε τη σύνδεση στο ίντερνετ και δοκιμάστε ξανά.
+mean %s	μέση %s
+flat, no clear side	επίπεδο, χωρίς σαφή πλευρά
+north	βορράς
+north-east	βορειοανατολικά
+east	ανατολή
+south-east	νοτιοανατολικά
+south	νότος
+south-west	νοτιοδυτικά
+west	δύση
+north-west	βορειοδυτικά
+none seen in this relief	κανένα σε αυτό το ανάγλυφο
+%n place · about %s ha	%n σημείο · περίπου %s εκτ.
+%n places · about %s ha	%n σημεία · περίπου %s εκτ.
+slope %1 · towards %2 · lower places: %3	κλίση %1 · προς %2 · χαμηλότερα σημεία: %3
+Relief of the parcel: slope %s	Ανάγλυφο αγροτεμαχίου: κλίση %s
+IN PROGRESS	ΥΠΟ ΑΝΑΠΤΥΞΗ
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Αυτά είναι δείγματα αγροτεμαχίων. Τα δικά σας είναι ασφαλή και επιστρέφουν όταν απενεργοποιήσετε το Fermier 3.0.
+Start the examples again	Επανεκκίνηση των δειγμάτων
+Start the examples again?	Επανεκκίνηση των δειγμάτων;
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Τα 5 δείγματα αγροτεμαχίων επιστρέφουν στην αρχική τους κατάσταση. Τα δικά σας αγροτεμάχια δεν αγγίζονται.
+Start again	Επανεκκίνηση
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Ένα σημείο ανάγλυφου είναι περίπου 27 μ.· οι μικρές κοιλότητες σε ένα επίπεδο χωράφι δεν φαίνονται σε αυτά τα δεδομένα. Αν μένει νερό εκεί, το λέτε εσείς, στα «Στοιχεία αγροτεμαχίου».
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Βλέπετε την κλίση και τα χαμηλότερα σημεία και χωρίς ίντερνετ. Αποθηκεύεται στο τηλέφωνο:\n• Το ανάγλυφο του αγροτεμαχίου και 500 μ. γύρω του (περίπου 27 μ. ανά σημείο)\n• Το τηλέφωνο χρειάζεται ίντερνετ μόνο για αυτή τη λήψη
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Ένας διακόπτης στις Ρυθμίσεις, μόνο στη λειτουργία Αγρότη και απενεργοποιημένος στην αρχή. Ενεργοποιημένος, η σελίδα Αγροτεμάχια δείχνει 5 δείγματα αγροτεμαχίων κοντά στο Κεραλάσι, με Στοιχεία αγροτεμαχίου και Έδαφος· τα δικά σας αγροτεμάχια είναι κρυμμένα και ασφαλή και επιστρέφουν όταν τον απενεργοποιήσετε. Το δοκιμαστικό ημερολόγιο είναι στη σελίδα Αγροτεμάχια.
+Parcel data and Terrain	Στοιχεία αγροτεμαχίου και Έδαφος
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Στοιχεία αγροτεμαχίου: το έδαφος, το νερό, η ανάλυσή σας και οι καλλιέργειες των προηγούμενων ετών· ό,τι γράφετε υπερισχύει των εκτιμήσεων. Έδαφος: κλίση, προς τα πού κατεβαίνει και χαμηλότερα σημεία, από το ανάγλυφο της περιοχής· λειτουργεί χωρίς ίντερνετ.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Όσο το Fermier 3.0 είναι ενεργό, βλέπετε 5 δείγματα αγροτεμαχίων κοντά στο Κεραλάσι. Τα δικά σας είναι κρυμμένα και ασφαλή και επιστρέφουν όταν το απενεργοποιήσετε στις Ρυθμίσεις. Το «Επανεκκίνηση των δειγμάτων» τα επαναφέρει όπως ήταν· το δοκιμαστικό ημερολόγιο περιέχει μόνο ό,τι κάνει το Fermier 3.0, για αποθήκευση και αποστολή.

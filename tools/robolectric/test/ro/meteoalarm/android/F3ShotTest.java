@@ -163,10 +163,16 @@ public class F3ShotTest {
 		ParcelData3.Terrain t = new ParcelData3.Terrain();
 		t.w = 30;
 		t.h = 24;
-		t.lat0 = 44.2;
-		t.lon0 = 27.3;
-		t.dLat = 0.00022;
-		t.dLon = 0.0003;
+		double mx = -90, mn = 180, ml = 180;
+		for (int i = 0; i < p.corners.length / 2; i++) {
+			mx = Math.max(mx, p.corners[2 * i]);
+			mn = Math.min(mn, p.corners[2 * i]);
+			ml = Math.min(ml, p.corners[2 * i + 1]);
+		}
+		t.dLat = (mx - mn) / 16;
+		t.dLon = t.dLat * 1.4;
+		t.lat0 = mx + 4 * t.dLat;
+		t.lon0 = ml - 4 * t.dLon;
 		t.cellM = 27;
 		t.tiles = 4;
 		t.bytes = 180000;
@@ -247,7 +253,17 @@ public class F3ShotTest {
 		ctl.setup();
 		ShadowLooper.idleMainLooper();
 		end("1-list");
-		tap(Tr.t("Trial diary", "Jurnal de probă"));
+		Method hm = FarmActivity.class.getDeclaredMethod("help", int.class);
+		hm.setAccessible(true);
+		hm.invoke(a, 0);
+		ShadowLooper.idleMainLooper();
+		shot("1h-help");
+		turn(true);
+		shot("1h-help-l");
+		turn(false);
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		tap(Tr.t("Trial log", "Jurnal de probă"));
 		end("2-diary");
 		turn(true);
 		end("3-diary-l");
@@ -261,6 +277,13 @@ public class F3ShotTest {
 		ctl.setup();
 		ShadowLooper.idleMainLooper();
 		end("4-page");
+		hm.invoke(a, 0);
+		ShadowLooper.idleMainLooper();
+		shot("4h-tour");
+		tap(Tr.t("Next", "Înainte") + " ›");
+		shot("4h-tour-f3");
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
 		tap(Tr.t("Parcel data", "Datele parcelei"));
 		end("5-data");
 		turn(true);
@@ -281,8 +304,6 @@ public class F3ShotTest {
 		ctl.setup();
 		ShadowLooper.idleMainLooper();
 		tap(Tr.t("Terrain", "Terenul"));
-		end("9-terrain-none");
-		tap(Tr.t("Download terrain", "Descarcă terenul"));
 		Dialog d = ShadowDialog.getLatestDialog();
 		check(d != null && d.isShowing(), "download question");
 		CropShotTest.shot(d.getWindow().getDecorView(), pw, ph, dark, out + "-10-ask.png");

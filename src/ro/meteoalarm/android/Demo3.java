@@ -10,7 +10,7 @@ import java.io.InputStream;
 import ro.meteoalarm.android.core.Tr;
 
 /**
- * v2.365 (Fermier 3.0, faza 1; Viorel 26.12): the switch of Fermier 3.0 (off at the start) and the
+ * v3.010 (Fermier 3.0, faza 1; Viorel 26.12): the switch of Fermier 3.0 (off at the start) and the
  * 5 example parcels near Călărași (SIM 1-5, from assets/farm3/demo.json, made by tools/farm3/gen_demo.py).
  * While it is on, Parcels shows only the examples (their own keys "parcels3", "parcelOrder3", "parcelBin3"
  * and their own ids 880001-880005); the farmer's real parcels are not touched. The examples send no

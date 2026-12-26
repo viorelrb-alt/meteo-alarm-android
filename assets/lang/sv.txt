@@ -2843,3 +2843,100 @@ other cause	annan orsak
 Area affected, ha	Drabbad areal, ha
 Cause of the loss	Orsak till förlusten
 Lost, %	Förlorat, %
+Parcel data	Skiftets uppgifter
+Terrain	Terräng
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Exempelskiften. Dina egna är säkra och kommer tillbaka när du stänger av Fermier 3.0.
+New functions are being built. Turn it on to try them.	Nya funktioner byggs. Slå på det för att prova dem.
+Trial log	Provlogg
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Här skrivs bara det som Fermier 3.0 använder. Spara den i telefonen och lägg till den i chatten så att den kan läsas.
+Save on the phone	Spara i telefonen
+Delete the log	Radera loggen
+Trial log deleted	Provloggen raderad
+Fermier 3.0 · in progress	Fermier 3.0 · under arbete
+Chernozem	Svartjord
+Alluvial	Alluvial
+Luvisol	Luvisol
+Sandy soil	Sandjord
+Vertisol	Vertisol
+Other	Annan
+Sandy	Sand
+Sandy loam	Sandig mo
+Loam	Mo
+Clay loam	Lerig mo
+Clay	Lera
+Never	Aldrig
+Sometimes	Ibland
+Often	Ofta
+Terrain downloaded %s	Terrängen hämtad %s
+Terrain not downloaded yet	Terrängen är inte hämtad än
+works without internet	fungerar utan internet
+Slope and lower places, from the relief of the area	Lutning och lägre platser, från områdets relief
+Terrain ›	Terräng ›
+Download the terrain	Hämta terrängen
+Soil type	Jordtyp
+Texture	Textur
+Soil depth, cm	Jorddjup, cm
+e.g. 90	t.ex. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Jordkartan finns inte i den här versionen: typ, textur och djup skriver du själv. Det du skriver märks „från dig“; resten förblir „att fylla i“.
+Does water stand on the parcel?	Blir det stående vatten på skiftet?
+Irrigated?	Bevattnat?
+Soil analysis (optional)	Jordanalys (valfritt)
+e.g. 6,8	t.ex. 6,8
+Humus, %	Mull, %
+e.g. 3,2	t.ex. 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Kalium (K), mg/kg
+Write only what your analysis says. Nothing is required.	Skriv bara det din analys säger. Inget är obligatoriskt.
+Yield in a good year	Skörd ett bra år
+t/ha, for the crop on the parcel	t/ha, för grödan på skiftet
+e.g. 6,0	t.ex. 6,0
+Crops of the past years	Grödor från tidigare år
+Year	År
+e.g. 2025	t.ex. 2025
+e.g. Sunflower	t.ex. Solros
+Yield, t/ha (optional)	Skörd, t/ha (valfritt)
+e.g. 2,8	t.ex. 2,8
++ Add a year	+ Lägg till ett år
+Write the year and the crop	Skriv året och grödan
+Put the parcel's corners on the map first	Markera först skiftets hörn på kartan
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Relief på ungefär %s m per punkt. Pilen pekar nedförs; de streckade platserna ligger lägre än omgivningen.
+What the relief says	Vad reliefen säger
+Slope	Lutning
+Falls towards	Sluttar mot
+Lower places	Lägre platser
+Update the terrain	Uppdatera terrängen
+estimated	uppskattat
+from you	från dig
+Download the terrain for %s?	Hämta terrängen för %s?
+Downloading the relief…	Hämtar reliefen…
+You can go on working; the download runs in the background.	Du kan fortsätta arbeta; hämtningen sker i bakgrunden.
+Downloading the relief… %s	Hämtar reliefen… %s
+The relief could not be downloaded.	Reliefen kunde inte hämtas.
+Check the internet connection and try again.	Kontrollera internetanslutningen och försök igen.
+mean %s	medel %s
+flat, no clear side	plant, ingen tydlig sida
+north	norr
+north-east	nordost
+east	öst
+south-east	sydost
+south	syd
+south-west	sydväst
+west	väst
+north-west	nordväst
+none seen in this relief	inga syns i den här reliefen
+%n place · about %s ha	%n plats · ungefär %s ha
+%n places · about %s ha	%n platser · ungefär %s ha
+slope %1 · towards %2 · lower places: %3	lutning %1 · mot %2 · lägre platser: %3
+Relief of the parcel: slope %s	Skiftets relief: lutning %s
+IN PROGRESS	UNDER ARBETE
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Det här är exempelskiften. Dina egna är säkra och kommer tillbaka när du stänger av Fermier 3.0.
+Start the examples again	Börja om med exemplen
+Start the examples again?	Börja om med exemplen?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	De 5 exempelskiftena går tillbaka till hur de var från början. Dina egna skiften rörs inte.
+Start again	Börja om
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	En reliefpunkt är ungefär 27 m; små svackor på en plan åker syns inte i de här uppgifterna. Om det blir stående vatten där säger du själv, i „Skiftets uppgifter“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Du ser lutningen och de lägre platserna även utan internet. Sparat i telefonen:\n• Skiftets relief och 500 m runt det (ungefär 27 m per punkt)\n• Telefonen behöver internet bara för den här hämtningen
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	En strömbrytare i Inställningar, bara i Lantbrukarläget och avstängd från början. På visar sidan Skiften 5 exempelskiften nära Călărași, med Skiftets uppgifter och Terräng; dina egna skiften är dolda och säkra och kommer tillbaka när du stänger av den. Provloggen finns på sidan Skiften.
+Parcel data and Terrain	Skiftets uppgifter och Terräng
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Skiftets uppgifter: jorden, vattnet, din analys och tidigare års grödor; det du skriver går före uppskattningarna. Terräng: lutning, åt vilket håll det sluttar och lägre platser, från områdets relief; fungerar utan internet.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Medan Fermier 3.0 är på ser du 5 exempelskiften nära Călărași. Dina egna är dolda och säkra och kommer tillbaka när du stänger av det i Inställningar. „Börja om med exemplen“ återställer exemplen; provloggen innehåller bara det Fermier 3.0 gör, att spara och skicka.

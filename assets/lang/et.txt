@@ -2843,3 +2843,100 @@ other cause	muu põhjus
 Area affected, ha	Kahjustatud pind, ha
 Cause of the loss	Kaotuse põhjus
 Lost, %	Kaotatud, %
+Parcel data	Põllu andmed
+Terrain	Maastik
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Näidispõllud. Sinu omad on kindlas kohas ja tulevad tagasi, kui Fermier 3.0 välja lülitad.
+New functions are being built. Turn it on to try them.	Uusi funktsioone tehakse. Lülita sisse, et neid proovida.
+Trial log	Prooviloend
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Siia kirjutatakse ainult see, mida Fermier 3.0 kasutab. Salvesta see telefoni ja lisa vestlusele, et seda saaks lugeda.
+Save on the phone	Salvesta telefoni
+Delete the log	Kustuta logi
+Trial log deleted	Prooviloend kustutatud
+Fermier 3.0 · in progress	Fermier 3.0 · töös
+Chernozem	Mustmuld
+Alluvial	Liivsavi aluvium
+Luvisol	Luvisol
+Sandy soil	Liivmuld
+Vertisol	Vertisol
+Other	Muu
+Sandy	Liivane
+Sandy loam	Liivsavi
+Loam	Savikas muld
+Clay loam	Savine muld
+Clay	Savi
+Never	Mitte kunagi
+Sometimes	Mõnikord
+Often	Tihti
+Terrain downloaded %s	Maastik alla laaditud %s
+Terrain not downloaded yet	Maastikku pole veel alla laaditud
+works without internet	töötab ilma internetita
+Slope and lower places, from the relief of the area	Kalle ja madalamad kohad, piirkonna reljeefi järgi
+Terrain ›	Maastik ›
+Download the terrain	Laadi maastik alla
+Soil type	Mullatüüp
+Texture	Struktuur
+Soil depth, cm	Mulla sügavus, cm
+e.g. 90	nt 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Mullakaarti selles versioonis ei ole: tüübi, struktuuri ja sügavuse kirjutad ise. See, mida kirjutad, märgitakse „sinult“; ülejäänu jääb „täitmiseks“.
+Does water stand on the parcel?	Kas põllul seisab vesi?
+Irrigated?	Kastetud?
+Soil analysis (optional)	Mullaanalüüs (valikuline)
+e.g. 6,8	nt 6,8
+Humus, %	Huumus, %
+e.g. 3,2	nt 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Kaalium (K), mg/kg
+Write only what your analysis says. Nothing is required.	Kirjuta ainult see, mida sinu analüüs ütleb. Miski pole kohustuslik.
+Yield in a good year	Saak heal aastal
+t/ha, for the crop on the parcel	t/ha, põllul oleva kultuuri jaoks
+e.g. 6,0	nt 6,0
+Crops of the past years	Varasemate aastate kultuurid
+Year	Aasta
+e.g. 2025	nt 2025
+e.g. Sunflower	nt Päevalill
+Yield, t/ha (optional)	Saak, t/ha (valikuline)
+e.g. 2,8	nt 2,8
++ Add a year	+ Lisa aasta
+Write the year and the crop	Kirjuta aasta ja kultuur
+Put the parcel's corners on the map first	Märgi esmalt kaardile põllu nurgad
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Reljeef umbes %s m punkti kohta. Nool näitab allamäge; viirutatud kohad on ümbrusest madalamad.
+What the relief says	Mida reljeef ütleb
+Slope	Kalle
+Falls towards	Langeb suunas
+Lower places	Madalamad kohad
+Update the terrain	Uuenda maastikku
+estimated	hinnanguline
+from you	sinult
+Download the terrain for %s?	Kas laadida maastik alla: %s?
+Downloading the relief…	Reljeefi allalaadimine…
+You can go on working; the download runs in the background.	Võid edasi töötada; allalaadimine käib taustal.
+Downloading the relief… %s	Reljeefi allalaadimine… %s
+The relief could not be downloaded.	Reljeefi ei õnnestunud alla laadida.
+Check the internet connection and try again.	Kontrolli internetiühendust ja proovi uuesti.
+mean %s	keskmine %s
+flat, no clear side	tasane, selget külge pole
+north	põhi
+north-east	kirre
+east	ida
+south-east	kagu
+south	lõuna
+south-west	edela
+west	lääs
+north-west	loe
+none seen in this relief	selles reljeefis ei paista ühtegi
+%n place · about %s ha	%n koht · umbes %s ha
+%n places · about %s ha	%n kohta · umbes %s ha
+slope %1 · towards %2 · lower places: %3	kalle %1 · suunas %2 · madalamad kohad: %3
+Relief of the parcel: slope %s	Põllu reljeef: kalle %s
+IN PROGRESS	TÖÖS
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Need on näidispõllud. Sinu omad on kindlas kohas ja tulevad tagasi, kui Fermier 3.0 välja lülitad.
+Start the examples again	Alusta näidetega otsast peale
+Start the examples again?	Kas alustada näidetega otsast peale?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 näidispõldu lähevad tagasi algseisu. Sinu enda põlde ei puututa.
+Start again	Alusta otsast peale
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Üks reljeefipunkt on umbes 27 m; väikesed lohud tasasel põllul neis andmetes ei paista. Kas seal vesi seisab, ütled sina, jaotises „Põllu andmed“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Näed kallet ja madalamaid kohti ka ilma internetita. Salvestatud telefoni:\n• Põllu ja selle ümber olevate 500 m reljeef (umbes 27 m punkti kohta)\n• Telefon vajab internetti ainult selle allalaadimise jaoks
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Lüliti seadetes, ainult Põllumehe režiimis ja alguses välja lülitatud. Sisse lülitatuna näitab leht Põllud 5 näidispõldu Călărași lähedal, koos Põllu andmete ja Maastikuga; sinu enda põllud on peidetud ja kindlas kohas ning tulevad tagasi, kui selle välja lülitad. Prooviloend on lehel Põllud.
+Parcel data and Terrain	Põllu andmed ja Maastik
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Põllu andmed: muld, vesi, sinu analüüs ja varasemate aastate kultuurid; see, mida kirjutad, on hinnangutest ees. Maastik: kalle, suund, kuhu see langeb, ja madalamad kohad, piirkonna reljeefi järgi; töötab ilma internetita.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Kuni Fermier 3.0 on sees, näed 5 näidispõldu Călărași lähedal. Sinu omad on peidetud ja kindlas kohas ning tulevad tagasi, kui selle seadetes välja lülitad. „Alusta näidetega otsast peale“ taastab näited; prooviloend sisaldab ainult seda, mida Fermier 3.0 teeb, salvestamiseks ja saatmiseks.

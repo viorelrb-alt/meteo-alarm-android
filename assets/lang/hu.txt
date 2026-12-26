@@ -2843,3 +2843,100 @@ other cause	más ok
 Area affected, ha	Érintett terület, ha
 Cause of the loss	A veszteség oka
 Lost, %	Elveszett, %
+Parcel data	A parcella adatai
+Terrain	Terep
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Példaparcellák. A tieid biztonságban vannak, és visszajönnek, ha kikapcsolod a Fermier 3.0-t.
+New functions are being built. Turn it on to try them.	Új funkciókon dolgozunk. Kapcsold be, hogy kipróbáld őket.
+Trial log	Próbanapló
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Ide csak az kerül, amit a Fermier 3.0 használ. Mentsd el a telefonra, és csatold a csevegéshez, hogy elolvashassák.
+Save on the phone	Mentés a telefonra
+Delete the log	A napló törlése
+Trial log deleted	Próbanapló törölve
+Fermier 3.0 · in progress	Fermier 3.0 · fejlesztés alatt
+Chernozem	Csernozjom
+Alluvial	Öntéstalaj
+Luvisol	Luvisol
+Sandy soil	Homoktalaj
+Vertisol	Vertisol
+Other	Egyéb
+Sandy	Homok
+Sandy loam	Homokos vályog
+Loam	Vályog
+Clay loam	Agyagos vályog
+Clay	Agyag
+Never	Soha
+Sometimes	Néha
+Often	Gyakran
+Terrain downloaded %s	Terep letöltve: %s
+Terrain not downloaded yet	A terep még nincs letöltve
+works without internet	internet nélkül is működik
+Slope and lower places, from the relief of the area	Lejtés és mélyebb helyek, a környék domborzatából
+Terrain ›	Terep ›
+Download the terrain	Terep letöltése
+Soil type	Talajtípus
+Texture	Szerkezet
+Soil depth, cm	Talajmélység, cm
+e.g. 90	pl. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	A talajtérkép nincs ebben a verzióban: a típust, a szerkezetet és a mélységet te írod be. Amit beírsz, az „tőled” jelölést kap; a többi „kitöltendő” marad.
+Does water stand on the parcel?	Megáll a víz a parcellán?
+Irrigated?	Öntözött?
+Soil analysis (optional)	Talajvizsgálat (nem kötelező)
+e.g. 6,8	pl. 6,8
+Humus, %	Humusz, %
+e.g. 3,2	pl. 3,2
+Phosphorus (P), mg/kg	Foszfor (P), mg/kg
+Potassium (K), mg/kg	Kálium (K), mg/kg
+Write only what your analysis says. Nothing is required.	Csak azt írd be, amit a vizsgálatod mutat. Semmi sem kötelező.
+Yield in a good year	Termés egy jó évben
+t/ha, for the crop on the parcel	t/ha, a parcellán lévő kultúrára
+e.g. 6,0	pl. 6,0
+Crops of the past years	Az elmúlt évek kultúrái
+Year	Év
+e.g. 2025	pl. 2025
+e.g. Sunflower	pl. Napraforgó
+Yield, t/ha (optional)	Termés, t/ha (nem kötelező)
+e.g. 2,8	pl. 2,8
++ Add a year	+ Év hozzáadása
+Write the year and the crop	Írd be az évet és a kultúrát
+Put the parcel's corners on the map first	Előbb jelöld meg a térképen a parcella sarkait
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Domborzat, kb. %s m pontonként. A nyíl lejtőn lefelé mutat; a satírozott helyek mélyebbek a környezetüknél.
+What the relief says	Mit mutat a domborzat
+Slope	Lejtés
+Falls towards	Lejt ebbe az irányba
+Lower places	Mélyebb helyek
+Update the terrain	Terep frissítése
+estimated	becsült
+from you	tőled
+Download the terrain for %s?	Letöltöd a terepet ehhez: %s?
+Downloading the relief…	A domborzat letöltése…
+You can go on working; the download runs in the background.	Dolgozhatsz tovább; a letöltés a háttérben fut.
+Downloading the relief… %s	A domborzat letöltése… %s
+The relief could not be downloaded.	A domborzatot nem sikerült letölteni.
+Check the internet connection and try again.	Ellenőrizd az internetkapcsolatot, és próbáld újra.
+mean %s	átlag %s
+flat, no clear side	sík, nincs jól látható irány
+north	észak
+north-east	északkelet
+east	kelet
+south-east	délkelet
+south	dél
+south-west	délnyugat
+west	nyugat
+north-west	északnyugat
+none seen in this relief	nem látszik ilyen ebben a domborzatban
+%n place · about %s ha	%n hely · kb. %s ha
+%n places · about %s ha	%n hely · kb. %s ha
+slope %1 · towards %2 · lower places: %3	lejtés %1 · %2 felé · mélyebb helyek: %3
+Relief of the parcel: slope %s	A parcella domborzata: lejtés %s
+IN PROGRESS	FEJLESZTÉS ALATT
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Ezek példaparcellák. A tieid biztonságban vannak, és visszajönnek, ha kikapcsolod a Fermier 3.0-t.
+Start the examples again	Példák újrakezdése
+Start the examples again?	Újrakezded a példákat?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Az 5 példaparcella visszaáll a kezdeti állapotra. A saját parcelláid érintetlenek maradnak.
+Start again	Újrakezdés
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Egy domborzati pont kb. 27 m; a sík mezőn lévő kis mélyedések nem látszanak ezekben az adatokban. Hogy ott megáll-e a víz, azt te mondod meg, „A parcella adatai” alatt.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Internet nélkül is látod a lejtést és a mélyebb helyeket. A telefonon tárolva:\n• A parcella és a körülötte lévő 500 m domborzata (kb. 27 m pontonként)\n• A telefonnak csak ehhez a letöltéshez kell internet
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Egy kapcsoló a Beállításokban, csak Gazda módban, és kezdetben kikapcsolva. Bekapcsolva a Parcellák oldal 5 példaparcellát mutat Călărași mellett, A parcella adataival és a Tereppel; a saját parcelláid rejtve és biztonságban vannak, és kikapcsoláskor visszatérnek. A próbanapló a Parcellák oldalon van.
+Parcel data and Terrain	A parcella adatai és a Terep
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	A parcella adatai: a talaj, a víz, a te vizsgálatod és az elmúlt évek kultúrái; amit beírsz, az elsőbbséget élvez a becslésekkel szemben. Terep: lejtés, az irány, amerre lejt, és a mélyebb helyek, a környék domborzatából; internet nélkül is működik.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Amíg a Fermier 3.0 be van kapcsolva, 5 példaparcellát látsz Călărași mellett. A tieid rejtve és biztonságban vannak, és visszajönnek, ha a Beállításokban kikapcsolod. A „Példák újrakezdése” visszaállítja a példákat; a próbanapló csak azt tartalmazza, amit a Fermier 3.0 csinál, mentésre és küldésre.

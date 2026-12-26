@@ -97,7 +97,7 @@ final class CropUi {
 		return Double.isNaN(v) ? "" : String.format(Locale.ROOT, "%.2f", v).replace('.', ',') + " ha";
 	}
 
-	/** v2.365: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
+	/** v3.010: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
 	private View f3Row(final Parcels.Parcel p, final FrameLayout rt) {
 		if (pd3 == null) pd3 = new ParcelData3(a, k);
 		android.view.ViewGroup r = new UiKit.Wrap(a, k.px(8));
@@ -143,8 +143,8 @@ final class CropUi {
 				break;
 			}
 		}
-		// v2.365 (Fermier 3.0, faza 1): the parcel's data and its terrain, as two buttons as wide as their words
-		if (Demo3.on(a)) b.addView(f3Row(p, root), k.lp(-1, -2, 4));
+		// v3.010 (Fermier 3.0, faza 1): the parcel's data and its terrain, as two buttons as wide as their words
+		if (Demo3.on(a)) b.addView(Tour.mark(f3Row(p, root), "f3row"), k.lp(-1, -2, 4));
 		b.addView(k.caps(Tr.t("Current crop", "Cultura actuală") + (st.split() ? " · " + st.subs.size() + Tr.t(" subparcels", " subparcele") : "")));
 		// v2.350: the "Today" line; a split parcel has one for each subparcel only when their pre-harvest intervals differ
 		Farm.Data wx = Parcels.data(a, p.id);

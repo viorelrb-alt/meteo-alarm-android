@@ -91,7 +91,7 @@ final class ParcelList {
 		return true;
 	}
 
-	/** v2.365: the card of Fermier 3.0 on the Parcels page: what this is, "Start the examples again" and the trial log. */
+	/** v3.010: the card of Fermier 3.0 on the Parcels page: what this is, "Start the examples again" and the trial log. */
 	private View demoCard() {
 		LinearLayout b = k.cardBox();
 		TextView tag = k.text("FERMIER 3.0 · " + Tr.t("IN PROGRESS", "ÎN LUCRU"), 12, k.accent, true);
@@ -238,8 +238,14 @@ final class ParcelList {
 			});
 			inner.addView(fail);
 		}
-		// v2.365 (Fermier 3.0, faza 1.a): while it is on, a card says these are examples; the farmer's own are safe.
-		if (Demo3.on(act) && !select) inner.addView(demoCard(), k.lp(-1, -2, 4));
+		// v3.010 (Fermier 3.0, faza 1.a): while it is on, a card says these are examples; the farmer's own are safe.
+		if (Demo3.on(act) && !select) {
+			FrameLayout dc = new FrameLayout(act);
+			FrameLayout.LayoutParams dl = new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL);
+			dl.bottomMargin = k.px(10);
+			dc.addView(Tour.mark(demoCard(), "f3card"), dl);
+			inner.addView(dc, k.lp(-1, -2, 4));
+		}
 		FrameLayout centre = new FrameLayout(act);
 		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);

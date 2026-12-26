@@ -2843,3 +2843,100 @@ other cause	kawża oħra
 Area affected, ha	Erja milquta, ha
 Cause of the loss	Il-kawża tat-telf
 Lost, %	Mitluf, %
+Parcel data	Dejta tal-parcella
+Terrain	Terren
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Parcelli ta' eżempju. Dawk tiegħek huma siguri u jirritornaw meta tdewwem Fermier 3.0.
+New functions are being built. Turn it on to try them.	Qed jinbnew funzjonijiet ġodda. Ixgħelha biex tipprovahom.
+Trial log	Djarju tal-prova
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Hawn jinkiteb biss dak li juża Fermier 3.0. Issejvja fuq it-telefon u żidu maċ-chat biex jinqara.
+Save on the phone	Issejvja fuq it-telefon
+Delete the log	Ħassar id-djarju
+Trial log deleted	Id-djarju tal-prova tħassar
+Fermier 3.0 · in progress	Fermier 3.0 · qed isir
+Chernozem	Ċernozem
+Alluvial	Alluvjali
+Luvisol	Luvisol
+Sandy soil	Ħamrija ramlija
+Vertisol	Vertisol
+Other	Oħra
+Sandy	Ramli
+Sandy loam	Ċangatt ramli
+Loam	Ċangatt
+Clay loam	Ċangatt tat-tafal
+Clay	Tafal
+Never	Qatt
+Sometimes	Xi drabi
+Often	Spiss
+Terrain downloaded %s	Terren niżżel %s
+Terrain not downloaded yet	It-terren għadu ma niżżilx
+works without internet	jaħdem mingħajr internet
+Slope and lower places, from the relief of the area	Inklinazzjoni u postijiet baxxi, mir-rilief taż-żona
+Terrain ›	Terren ›
+Download the terrain	Niżżel it-terren
+Soil type	Tip ta' ħamrija
+Texture	Struttura
+Soil depth, cm	Fond tal-ħamrija, ċm
+e.g. 90	eż. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Il-mappa tal-ħamrija mhix f'din il-verżjoni: it-tip, l-istruttura u l-fond tikteb int. Dak li tikteb jiġi mmarkat „minnek“; il-bqija jibqa' „biex jimtela“.
+Does water stand on the parcel?	Il-parcella żżomm l-ilma?
+Irrigated?	Irrigata?
+Soil analysis (optional)	Analiżi tal-ħamrija (mhux obbligatorja)
+e.g. 6,8	eż. 6,8
+Humus, %	Humus, %
+e.g. 3,2	eż. 3,2
+Phosphorus (P), mg/kg	Fosfru (P), mg/kg
+Potassium (K), mg/kg	Potassju (K), mg/kg
+Write only what your analysis says. Nothing is required.	Ikteb biss dak li tgħid l-analiżi tiegħek. Xejn mhu obbligatorju.
+Yield in a good year	Rendiment f'sena tajba
+t/ha, for the crop on the parcel	t/ha, għall-għelejjel tal-parcella
+e.g. 6,0	eż. 6,0
+Crops of the past years	Għelejjel tas-snin li għaddew
+Year	Sena
+e.g. 2025	eż. 2025
+e.g. Sunflower	eż. Ġirasol
+Yield, t/ha (optional)	Rendiment, t/ha (mhux obbligatorju)
+e.g. 2,8	eż. 2,8
++ Add a year	+ Żid sena
+Write the year and the crop	Ikteb is-sena u l-għelejjel
+Put the parcel's corners on the map first	L-ewwel immarka l-kantunieri tal-parcella fuq il-mappa
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Rilief ta' madwar %s m għal kull punt. Is-sahem jindika l-inżul; il-postijiet bil-linji huma aktar baxxi mill-madwar.
+What the relief says	X'jgħid ir-rilief
+Slope	Inklinazzjoni
+Falls towards	Tinżel lejn
+Lower places	Postijiet aktar baxxi
+Update the terrain	Aġġorna t-terren
+estimated	stmat
+from you	minnek
+Download the terrain for %s?	Tniżżel it-terren għal %s?
+Downloading the relief…	Qed jinżel ir-rilief…
+You can go on working; the download runs in the background.	Tista' tkompli taħdem; it-tniżżil jibqa' għaddej fl-isfond.
+Downloading the relief… %s	Qed jinżel ir-rilief… %s
+The relief could not be downloaded.	Ir-rilief ma setax jitniżżel.
+Check the internet connection and try again.	Iċċekkja l-konnessjoni tal-internet u erġa' pprova.
+mean %s	medja %s
+flat, no clear side	ċatt, mingħajr naħa ċara
+north	tramuntana
+north-east	grigal
+east	lvant
+south-east	xlokk
+south	nofsinhar
+south-west	lbiċ
+west	punent
+north-west	majjistral
+none seen in this relief	ebda waħda f'dan ir-rilief
+%n place · about %s ha	%n post · madwar %s ha
+%n places · about %s ha	%n postijiet · madwar %s ha
+slope %1 · towards %2 · lower places: %3	inklinazzjoni %1 · lejn %2 · postijiet aktar baxxi: %3
+Relief of the parcel: slope %s	Rilief tal-parcella: inklinazzjoni %s
+IN PROGRESS	QED ISIR
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Dawn huma parcelli ta' eżempju. Dawk tiegħek huma siguri u jirritornaw meta tdewwem Fermier 3.0.
+Start the examples again	Ibda l-eżempji mill-ġdid
+Start the examples again?	Tibda l-eżempji mill-ġdid?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Il-5 parcelli ta' eżempju jmorru lura kif kienu fil-bidu. Il-parcelli tiegħek ma jintmessux.
+Start again	Ibda mill-ġdid
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Punt wieħed tar-rilief huwa madwar 27 m; il-fosos żgħar f'għalqa ċatta ma jidhrux f'din id-dejta. Jekk hemmhekk jibqax l-ilma tgħid int, f'„Dejta tal-parcella“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Tara l-inklinazzjoni u l-postijiet aktar baxxi anke mingħajr internet. Issejvjat fuq it-telefon:\n• Ir-rilief tal-parcella u 500 m madwarha (madwar 27 m għal kull punt)\n• It-telefon jeħtieġ l-internet biss għal dan it-tniżżil
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Swiċċ fis-Settings, biss fil-modalità tal-Bidwi u mitfi fil-bidu. Mixgħul, il-paġna Parcelli turi 5 parcelli ta' eżempju ħdejn Călărași, b'Dejta tal-parcella u Terren; il-parcelli tiegħek huma moħbija u siguri, u jirritornaw meta titfih. Id-djarju tal-prova jinsab fuq il-paġna Parcelli.
+Parcel data and Terrain	Dejta tal-parcella u Terren
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Dejta tal-parcella: il-ħamrija, l-ilma, l-analiżi tiegħek u l-għelejjel tas-snin li għaddew; dak li tikteb għandu prijorità fuq l-istimi. Terren: inklinazzjoni, in-naħa lejn fejn tinżel u postijiet aktar baxxi, mir-rilief taż-żona; jaħdem mingħajr internet.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Sakemm Fermier 3.0 huwa mixgħul, tara 5 parcelli ta' eżempju ħdejn Călărași. Tiegħek huma moħbija u siguri, u jirritornaw meta titfih fis-Settings. „Ibda l-eżempji mill-ġdid“ iroddhom kif kienu; id-djarju tal-prova fih biss dak li jagħmel Fermier 3.0, biex jissejvja u jintbagħat.

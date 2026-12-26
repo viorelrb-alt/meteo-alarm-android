@@ -152,7 +152,7 @@ final class Parcels {
 	}
 
 	/**
-	 * v2.365 (Fermier 3.0, faza 1): while Fermier 3.0 is on, the list of parcels is the 5 examples
+	 * v3.010 (Fermier 3.0, faza 1): while Fermier 3.0 is on, the list of parcels is the 5 examples
 	 * near Călărași, kept under their own keys; the farmer's real parcels are not touched and
 	 * come back when it is turned off (their alerts, the backup and the export go on with them).
 	 */

@@ -252,6 +252,9 @@ public final class FarmActivity extends Activity {
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează.");
 		String coords = Tr.t("Parcel coordinates", "Coordonatele parcelei"), parcels = Tr.t("Parcels", "Parcele");
 		if (screen.equals("plist")) {
+			// v3.010 (Fermier 3.0, faza 1): the card of the examples, first
+			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
+					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți."), "f3card"));
 			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
 			if (!plist.selecting()) {
 				l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."), "plus"));
@@ -4477,7 +4480,7 @@ public final class FarmActivity extends Activity {
 
 	private CropUi crops;
 
-	/** v2.365 (Fermier 3.0, faza 1.a): the trial log: its lines, "Save on the phone" and "Delete". */
+	/** v3.010 (Fermier 3.0, faza 1.a): the trial log: its lines, "Save on the phone" and "Delete". */
 	void jurnal3() {
 		final UiKit k = kit();
 		final UiKit.Sheet sh = k.new Sheet(root, "note", Tr.t("Trial log", "Jurnal de probă"));

@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.364 · 26.12.2026
+Dabartinė versija: v.3.010 · 27.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Fermier 3.0 (kuriama)|Jungiklis Nustatymuose: 5 pavyzdiniai sklypai, sklypo duomenys, reljefas iš aukščių ir bandomasis žurnalas. Jūsų sklypai lieka saugūs.
 »@parcel Pasėlis prarastas|Data, priežastis ir kiek; lieka Sezonuose ir PDF.
 »@log Žurnalas|Saugo paskutines 30 dienų.
 »@parcel Sklypų pasirinkimas|Sąrašas su varnelėmis, kuris žymint nejuda.

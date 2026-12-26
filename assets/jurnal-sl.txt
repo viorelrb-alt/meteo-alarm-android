@@ -1,5 +1,6 @@
-Trenutna različica: v.2.364 · 26.12.2026
+Trenutna različica: v.3.010 · 27.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Fermier 3.0 (v delu)|Stikalo v Nastavitvah: 5 primerov parcel, podatki o parceli, teren iz reliefa in preizkusni dnevnik. Vaše parcele ostanejo na varnem.
 »@parcel Izgubljen posevek|Datum, vzrok in koliko; ostane v Sezonah in v PDF.
 »@log Dnevnik|Hrani zadnjih 30 dni.
 »@parcel Izbira parcel|Seznam s kljukicami, ki se ob izbiri ne premika.

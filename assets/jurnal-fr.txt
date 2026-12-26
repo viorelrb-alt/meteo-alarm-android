@@ -1,5 +1,6 @@
-Version actuelle : v.2.364 · 26.12.2026
+Version actuelle : v.3.010 · 27.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Fermier 3.0 (en cours)|Un interrupteur dans Réglages : 5 parcelles d'exemple, données de la parcelle, terrain d'après le relief et un journal d'essai. Vos parcelles restent en sécurité.
 »@parcel Culture perdue|Date, cause et part perdue ; conservées dans Saisons et le PDF.
 »@log Journal|Garde les 30 derniers jours.
 »@parcel Choix des parcelles|Une liste à cocher qui ne bouge pas quand vous cochez.

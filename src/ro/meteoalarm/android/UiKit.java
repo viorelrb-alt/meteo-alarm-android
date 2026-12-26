@@ -473,7 +473,7 @@ final class UiKit {
 		boolean one;
 		private View holder;
 		private LinearLayout head;
-		/** v2.365 (Viorel 26.12): the buttons are as wide as their text, at the right, also in a narrow window (Fermier 3.0 windows). */
+		/** v3.010 (Viorel 26.12): the buttons are as wide as their text, at the right, also in a narrow window (Fermier 3.0 windows). */
 		boolean compact;
 		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
 		private boolean two;

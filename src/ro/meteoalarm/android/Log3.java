@@ -7,7 +7,7 @@ import java.util.Date;
 import java.util.Locale;
 
 /**
- * v2.365 (Fermier 3.0, faza 1; Viorel 26.12): the trial diary ("Jurnal de probă"): only what
+ * v3.010 (Fermier 3.0, faza 1; Viorel 26.12): the trial diary ("Jurnal de probă"): only what
  * Fermier 3.0 uses (the switch, the example parcels, the parcel's data, the soil and relief downloads),
  * in its own file, so it can be saved on the phone and read without the rest of the app's diary.
  * A line: "26.12 23:41:02 TEREN SIM 1: ..."; the last 30 days are kept (at most 3000 lines).

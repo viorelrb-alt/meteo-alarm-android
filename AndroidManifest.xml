@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="ro.meteoalarm.android"
     android:versionCode="261"
-    android:versionName="2.365">
+    android:versionName="3.010">
 
     <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
     <!-- v2.283: Samsung My Files, opened by its launcher for installing an update. -->

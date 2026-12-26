@@ -2843,3 +2843,100 @@ other cause	інша причина
 Area affected, ha	Уражена площа, га
 Cause of the loss	Причина втрати
 Lost, %	Втрачено, %
+Parcel data	Дані ділянки
+Terrain	Рельєф
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Приклади ділянок. Ваші в безпеці й повернуться, коли ви вимкнете Fermier 3.0.
+New functions are being built. Turn it on to try them.	Створюються нові функції. Увімкніть його, щоб їх спробувати.
+Trial log	Пробний журнал
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Тут записується лише те, чим користується Fermier 3.0. Збережіть його в телефоні й додайте до чату, щоб його прочитали.
+Save on the phone	Зберегти в телефоні
+Delete the log	Видалити журнал
+Trial log deleted	Пробний журнал видалено
+Fermier 3.0 · in progress	Fermier 3.0 · у роботі
+Chernozem	Чорнозем
+Alluvial	Алювіальний ґрунт
+Luvisol	Лювісоль
+Sandy soil	Піщаний ґрунт
+Vertisol	Вертисоль
+Other	Інше
+Sandy	Піщаний
+Sandy loam	Супісок
+Loam	Суглинок
+Clay loam	Глинистий суглинок
+Clay	Глина
+Never	Ніколи
+Sometimes	Іноді
+Often	Часто
+Terrain downloaded %s	Рельєф завантажено %s
+Terrain not downloaded yet	Рельєф ще не завантажено
+works without internet	працює без інтернету
+Slope and lower places, from the relief of the area	Схил і низини, за рельєфом місцевості
+Terrain ›	Рельєф ›
+Download the terrain	Завантажити рельєф
+Soil type	Тип ґрунту
+Texture	Текстура
+Soil depth, cm	Глибина ґрунту, см
+e.g. 90	напр. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Карти ґрунтів у цій версії немає: тип, текстуру й глибину ви пишете самі. Що ви напишете, позначається «від вас»; решта залишається «для заповнення».
+Does water stand on the parcel?	Чи стоїть на ділянці вода?
+Irrigated?	Зрошується?
+Soil analysis (optional)	Аналіз ґрунту (необов'язково)
+e.g. 6,8	напр. 6,8
+Humus, %	Гумус, %
+e.g. 3,2	напр. 3,2
+Phosphorus (P), mg/kg	Фосфор (P), мг/кг
+Potassium (K), mg/kg	Калій (K), мг/кг
+Write only what your analysis says. Nothing is required.	Пишіть лише те, що каже ваш аналіз. Нічого не обов'язково.
+Yield in a good year	Урожай у добрий рік
+t/ha, for the crop on the parcel	т/га, для культури на ділянці
+e.g. 6,0	напр. 6,0
+Crops of the past years	Культури минулих років
+Year	Рік
+e.g. 2025	напр. 2025
+e.g. Sunflower	напр. Соняшник
+Yield, t/ha (optional)	Урожай, т/га (необов'язково)
+e.g. 2,8	напр. 2,8
++ Add a year	+ Додати рік
+Write the year and the crop	Напишіть рік і культуру
+Put the parcel's corners on the map first	Спочатку позначте на карті кути ділянки
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Рельєф приблизно %s м на точку. Стрілка вказує вниз по схилу; заштриховані місця нижчі за довкілля.
+What the relief says	Що каже рельєф
+Slope	Схил
+Falls towards	Спадає до
+Lower places	Низини
+Update the terrain	Оновити рельєф
+estimated	оцінка
+from you	від вас
+Download the terrain for %s?	Завантажити рельєф для %s?
+Downloading the relief…	Завантаження рельєфу…
+You can go on working; the download runs in the background.	Можна працювати далі; завантаження триває у фоні.
+Downloading the relief… %s	Завантаження рельєфу… %s
+The relief could not be downloaded.	Не вдалося завантажити рельєф.
+Check the internet connection and try again.	Перевірте підключення до інтернету й спробуйте знову.
+mean %s	у середньому %s
+flat, no clear side	рівно, без явного боку
+north	північ
+north-east	північний схід
+east	схід
+south-east	південний схід
+south	південь
+south-west	південний захід
+west	захід
+north-west	північний захід
+none seen in this relief	у цьому рельєфі не видно
+%n place · about %s ha	%n місце · близько %s га
+%n places · about %s ha	%n місць · близько %s га
+slope %1 · towards %2 · lower places: %3	схил %1 · до %2 · низини: %3
+Relief of the parcel: slope %s	Рельєф ділянки: схил %s
+IN PROGRESS	У РОБОТІ
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Це приклади ділянок. Ваші в безпеці й повернуться, коли ви вимкнете Fermier 3.0.
+Start the examples again	Почати приклади заново
+Start the examples again?	Почати приклади заново?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 прикладів ділянок повертаються до початкового вигляду. Ваші власні ділянки не чіпаються.
+Start again	Почати заново
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Одна точка рельєфу — близько 27 м; невеликі западини на рівному полі в цих даних не видно. Чи стоїть там вода, кажете ви, у «Дані ділянки».
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Ви бачите схил і низини й без інтернету. Збережено в телефоні:\n• Рельєф ділянки та 500 м навколо неї (близько 27 м на точку)\n• Телефону потрібен інтернет лише для цього завантаження
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Перемикач у Налаштуваннях, лише в режимі Фермер і на початку вимкнений. Увімкнений, він показує на сторінці Ділянки 5 прикладів ділянок біля Келераші, з Даними ділянки та Рельєфом; ваші ділянки сховані й у безпеці, і повернуться, коли ви його вимкнете. Пробний журнал — на сторінці Ділянки.
+Parcel data and Terrain	Дані ділянки та Рельєф
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Дані ділянки: ґрунт, вода, ваш аналіз і культури минулих років; те, що ви пишете, важливіше за оцінки. Рельєф: схил, сторона, до якої він спадає, та низини, за рельєфом місцевості; працює без інтернету.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Поки Fermier 3.0 увімкнений, ви бачите 5 прикладів ділянок біля Келераші. Ваші сховані й у безпеці, і повернуться, коли ви вимкнете його в Налаштуваннях. «Почати приклади заново» повертає приклади, як були; пробний журнал містить лише те, що робить Fermier 3.0, щоб зберегти й надіслати.
