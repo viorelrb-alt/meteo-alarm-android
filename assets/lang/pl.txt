@@ -2602,3 +2602,4 @@ water deficit, irrigate	niedobór wody, nawadniaj
 PHI until {1}	Karencja do {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	DZIŚ, na każdej działce: jeden wiersz z opryskiem, ryzykiem chorób, wodą (7 dni) i karencją; zielony, żółty lub czerwony według najgorszego.
 all of the next 24 h	przez całe najbliższe 24 h
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	RYZYKO CHORÓB: ziemniak, winorośl, pszenica, jęczmień i pszenżyto mają własną regułę (szacunek, sprawdź z agronomem); pozostałe uprawy używają godzin mokrych liści.

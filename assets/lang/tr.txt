@@ -2536,3 +2536,4 @@ water deficit, irrigate	su açığı, sulayın
 PHI until {1}	Hasat öncesi bekleme: {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	BUGÜN, her parselde: ilaçlama, hastalık riski, su (7 gün) ve bekleme süresi tek satırda; en kötüsüne göre yeşil, sarı veya kırmızı.
 all of the next 24 h	önümüzdeki 24 saat boyunca
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	HASTALIK RİSKİ: patates, asma, buğday, arpa ve tritikale kendi kuralını kullanır (bir tahmin, bir ziraat mühendisiyle kontrol edin); diğer ürünler yaprağın ıslak kaldığı saatleri kullanır.

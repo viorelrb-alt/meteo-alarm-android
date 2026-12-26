@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.350 · 26.12.2026
+Dabartinė versija: v.2.351 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Ligų rizika pagal augalą|Bulvės, vynuogės ir javai turi savo taisykles.
 »@parcel Šiandien sklype|Purškimas, ligos, vanduo ir karencija vienoje eilutėje.
 »@about Šaltiniai ir licencijos|Skiltyje „Apie“, mygtukas „Atidaryti“.
 »@parcel Laukimo laikas|Po purškimo sklypas rodo, iki kada neimti derliaus.

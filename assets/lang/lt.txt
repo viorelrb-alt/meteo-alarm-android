@@ -2602,3 +2602,4 @@ water deficit, irrigate	trūksta vandens, laistykite
 PHI until {1}	Karencijos laikas iki {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ŠIANDIEN, kiekviename sklype: viena eilutė su purškimu, ligų rizika, vandeniu (7 dienos) ir karencijos laiku; žalia, geltona arba raudona pagal blogiausią.
 all of the next 24 h	visas artimiausias 24 val.
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	LIGŲ RIZIKA: bulvės, vynuogės, kviečiai, miežiai ir kviečiarugiai turi savo taisyklę (įvertis, pasitikrinkite su agronomu); kiti augalai naudoja šlapių lapų valandas.

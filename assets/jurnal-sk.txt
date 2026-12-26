@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.350 · 26.12.2026
+Súčasná verzia: v.2.351 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Riziko chorôb podľa plodiny|Zemiaky, vinič a obilniny majú vlastné pravidlá.
 »@parcel Dnes na parcele|Postrek, choroby, voda a ochranná doba v jednom riadku.
 »@about Zdroje a licencie|V časti „O aplikácii“, tlačidlo „Otvoriť“.
 »@parcel Ochranná lehota|Po ošetrení pozemok ukazuje, dokedy nezberať.

@@ -2602,3 +2602,4 @@ water deficit, irrigate	vandunderskud, vand marken
 PHI until {1}	Sprøjtefrist til {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	I DAG, på hver parcel: én linje med sprøjtning, sygdomsrisiko, vand (7 dage) og sprøjtefrist; grøn, gul eller rød efter det værste.
 all of the next 24 h	i alle de næste 24 t
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	SYGDOMSRISIKO: kartofler, vin, hvede, byg og triticale har en egen regel (et skøn, tjek med en agronom); andre afgrøder bruger timerne med våde blade.

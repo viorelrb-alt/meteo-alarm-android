@@ -16,9 +16,9 @@ public final class ParcelToday {
 
 	/**
 	 * D the parcel's weather (may be null), I the hour now in it, TODAY "yyyy-MM-dd", DISEASE the crop's disease (null:
-	 * no risk shown), IRRIG the mm of irrigation in the last 7 days, PHI_UNTIL the date already written out ("" none).
+	 * no risk shown), CROP its crop when there is one rule for all of it (null: the generic rule), IRRIG the mm of irrigation in the last 7 days, PHI_UNTIL the date already written out ("" none).
 	 */
-	public static ParcelToday of(Farm.Data d, int i, String today, String disease, double irrig, String phiUntil, boolean clk12) {
+	public static ParcelToday of(Farm.Data d, int i, String today, String disease, Agro.Crop crop, double irrig, String phiUntil, boolean clk12) {
 		String head = Tr.t("Today: ", "Azi: ");
 		if (d == null || i < 0 || !d.has(i)) return new ParcelToday(head + Tr.t("no weather data", "fără date meteo"), -1);
 		StringBuilder b = new StringBuilder();
@@ -51,7 +51,7 @@ public final class ParcelToday {
 
 		// Fungal risk of the next 48 hours.
 		if (disease != null) {
-			int pc = Agro.fungalPct(Agro.fungalRun(d, i, 48)[0]);
+			int pc = Agro.diseasePct(crop, d, i, 48, Agro.fungalRun(d, i, 48));
 			if (pc >= 30) {
 				// only Romanian and English write a disease's name in lower case inside a sentence (German nouns do not)
 				String name = Tr.ro() || Tr.english() ? disease.toLowerCase(java.util.Locale.ROOT) : disease;

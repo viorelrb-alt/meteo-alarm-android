@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.350 · 26.12.2026
+Pašreizējā versija: v.2.351 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Slimību risks pēc kultūras|Kartupeļiem, vīnogulājiem un graudaugiem ir savi noteikumi.
 »@parcel Šodien laukā|Smidzināšana, slimības, ūdens un nogaidīšana vienā rindā.
 »@about Avoti un licences|Sadaļā „Par“, poga „Atvērt“.
 »@parcel Nogaidīšanas laiks|Pēc apstrādes lauks rāda, līdz kuram laikam nenovākt ražu.

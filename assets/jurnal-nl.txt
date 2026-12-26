@@ -1,5 +1,6 @@
-Huidige versie: v.2.350 · 26.12.2026
+Huidige versie: v.2.351 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Ziekterisico per gewas|Aardappel, wijnstok en graan hebben eigen regels.
 »@parcel Vandaag op het perceel|Spuiten, ziekte, water en wachttijd op één regel.
 »@about Bronnen en licenties|Onder „Over”, knop „Openen”.
 »@parcel Wachttijd|Na een behandeling toont het perceel tot wanneer niet geoogst mag worden.

@@ -2602,3 +2602,4 @@ water deficit, irrigate	déficit en eau, irriguer
 PHI until {1}	Délai avant récolte jusqu’au {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	AUJOURD’HUI, sur chaque parcelle : une ligne avec le traitement, le risque de maladie, l’eau (7 jours) et le délai avant récolte ; vert, jaune ou rouge selon le pire.
 all of the next 24 h	pendant les 24 prochaines heures
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	RISQUE DE MALADIE : la pomme de terre, la vigne, le blé, l’orge et le triticale ont une règle propre (une estimation, à vérifier avec un agronome) ; les autres cultures utilisent les heures de feuilles mouillées.

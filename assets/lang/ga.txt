@@ -2602,3 +2602,4 @@ water deficit, irrigate	easpa uisce, uiscigh
 PHI until {1}	Tréimhse réamhbhainte go {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	INNIU, ar gach dáileacht: líne amháin le spraeáil, riosca galair, uisce (7 lá) agus an tréimhse réamhbhainte; glas, buí nó dearg de réir an chinn is measa.
 all of the next 24 h	ar feadh an chéad 24 u eile
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	RIOSCA GALAIR: tá riail féin ag an bpráta, an fhíniúin, an cruithneacht, an eorna agus an triticale (meastachán, seiceáil le agrónómaí); úsáideann barraí eile na huaireanta le duilleoga fliuch.

@@ -917,10 +917,11 @@ final class StatsPage {
 		if (cur < 0) return "";
 		int[] f = Agro.fungalRun(d, cur, 48);
 		String dis = crop != null ? crop.disease().toLowerCase(locale()) : Tr.t("fungal diseases", "boli fungice");
-		if (f[0] >= 12) return Tr.t("High risk of ", "Risc ridicat de ") + dis + Tr.t(" in 48 h.", " în 48 h.");
+		int dp = Agro.diseasePct(crop, d, cur, 48, f);
+		if (dp >= 67) return Tr.t("High risk of ", "Risc ridicat de ") + dis + Tr.t(" in 48 h.", " în 48 h.");
 		double[] fr = Agro.frost(d, cur, 48);
 		if (!Double.isNaN(fr[0]) && fr[0] <= 0) return Tr.t("Ground frost ", "Brumă la sol ") + dayHour((int) fr[1]) + ".";
-		if (f[0] >= 6) return Tr.t("Moderate risk of ", "Risc moderat de ") + dis + Tr.t(" in 48 h.", " în 48 h.");
+		if (dp >= 33) return Tr.t("Moderate risk of ", "Risc moderat de ") + dis + Tr.t(" in 48 h.", " în 48 h.");
 		return "";
 	}
 
@@ -2141,7 +2142,7 @@ final class StatsPage {
 	Object[][] risks() {
 		Object[][] out = new Object[4][];
 		int[] f = Agro.fungalRun(d, cur, 72);
-		int fp = Agro.fungalPct(f[0]);
+		int fp = Agro.diseasePct(crop, d, cur, 72, f);
 		out[0] = new Object[] { fp, crop != null ? crop.disease() : Tr.t("Fungal diseases", "Boli fungice"), f[0] + Tr.t(" h wet leaf", " h frunză umedă") };
 		double[] fr = Agro.frost(d, cur, 72);
 		int frp = Agro.frostPct(fr[0]);
@@ -2221,14 +2222,15 @@ final class StatsPage {
 			}
 		}
 		int[] f = Agro.fungalRun(d, cur, 72);
-		if (f[0] >= 6) {
+		int dpc = Agro.diseasePct(crop, d, cur, 72, f);
+		if (dpc >= 33 && f[1] >= 0) {
 			double h = 0, lo = 99, hi = -99;
 			for (int k = f[1]; k < f[2]; k++) {
 				h = Math.max(h, nz(d.hum[k]));
 				lo = Math.min(lo, d.temp[k]);
 				hi = Math.max(hi, d.temp[k]);
 			}
-			out.add(new Object[] { f[1], f[0] >= 12 ? R : AMB, Tr.t("Infection: ", "Infecție: ") + (crop != null ? crop.disease().toLowerCase(locale()) : Tr.t("fungi", "ciuperci")),
+			out.add(new Object[] { f[1], dpc >= 67 ? R : AMB, Tr.t("Infection: ", "Infecție: ") + (crop != null ? crop.disease().toLowerCase(locale()) : Tr.t("fungi", "ciuperci")),
 					Tr.t("RH ", "UR ") + Math.round(h) + " %, " + deg(lo) + "–" + deg(hi) + "C", dayHour(f[1]) + " – " + dayHour(f[2] - 1) });
 		}
 		for (int k = cur; k < end; k++) {

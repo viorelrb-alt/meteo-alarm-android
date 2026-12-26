@@ -1,5 +1,6 @@
-Leagan reatha: v.2.350 · 26.12.2026
+Leagan reatha: v.2.351 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Riosca galair de réir barr|Tá rialacha dá gcuid féin ag an bpráta, an fhíniúin agus na gráinní.
 »@parcel Inniu ar an dáileacht|Spraeáil, galar, uisce agus tréimhse in aon líne.
 »@about Foinsí agus ceadúnais|Faoi „Maidir leis“, cnaipe „Oscail“.
 »@parcel Eatramh roimh fhómhar|Tar éis cóireála taispeánann an cheapach cé go dtí nach cóir an fómhar a bhaint.
