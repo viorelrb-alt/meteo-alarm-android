@@ -1,5 +1,6 @@
-Nuvarande version: v.2.360 · 26.12.2026
+Nuvarande version: v.2.361 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Kopior utan att välja mapp|Appen sparar dem själv och visar dem vid återställning.
 »@parcel Säsonger|Skiftets skördar med regn, bevattning och behandlingar; jämför två.
 »@parcel Säkerhetskopia|Av skiftena, för hand eller automatiskt, med export till Google Drive.
 »@info Påminnelse om kopia|Avisering och färgad ruta i ⚙︎.

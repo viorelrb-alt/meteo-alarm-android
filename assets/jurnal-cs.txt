@@ -1,5 +1,6 @@
-Současná verze: v.2.360 · 26.12.2026
+Současná verze: v.2.361 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Kopie bez výběru složky|Aplikace je ukládá sama a při obnovení je ukáže.
 »@parcel Sezóny|Sklizně pozemku s deštěm, závlahou a ošetřeními; porovnejte dvě.
 »@parcel Záložní kopie|Pozemků, ručně nebo automaticky, s exportem na Disk Google.
 »@info Připomínka zálohy|Oznámení a barevný rámeček v ⚙︎.

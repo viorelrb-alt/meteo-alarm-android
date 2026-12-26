@@ -2734,7 +2734,7 @@ Update available: 	Uuendus saadaval:
 Active substance (optional) goes into the treatment register of the PDF.	Toimeaine (valikuline) läheb PDF-i pritsimiste registrisse.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Ajaloos näitab Hooajad iga saaki koos vihma, efektiivsete temperatuuride summa, kastmise ja pritsimistega ning võrdleb kahte.
 Backup copy, Export / Import	Varukoopia, Eksport / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lehel Põllud ⇄ üleval. Varukoopia: Salvesta, Ekspordi Google Drive'i või Saada; automaatselt iga 14 päeva, kuu või 2 kuu tagant kausta (4 viimast jäävad alles). Kui andmed on muutunud ja eksportimata, tuletavad meelde teavitus ja kast ⚙︎ ülaosas (oranž, hiljem punane). Eksport / Import viib üle ka asulad ja seaded.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lehel Põllud ⇄ üleval. Varukoopia: Salvesta, Ekspordi Google Drive'i või Saada; automaatselt iga 14 päeva, kuu või 2 kuu tagant mida hoiab rakendus (4 viimast; kaovad rakenduse eemaldamisel). Taastamine näitab neid. Kui andmed on muutunud ja eksportimata, tuletavad meelde teavitus ja kast ⚙︎ ülaosas (oranž, hiljem punane). Eksport / Import viib üle ka asulad ja seaded.
 The automatic backup copy failed ›	Automaatne varukoopia ebaõnnestus ›
 Spray at any hour of the next 24 h	Pritsida võib igal ajal järgmise 24 h jooksul
 Spray with care at any hour of the next 24 h	Pritsida võib ettevaatlikult igal ajal järgmise 24 h jooksul
@@ -2746,7 +2746,6 @@ the chosen file	valitud fail
 crops, history, bin	kultuurid, ajalugu, prügikast
 No copy yet.	Koopiat veel pole.
 Last copy: 	Viimane koopia: 
-The automatic copy of {1} failed. Choose the place again.	Automaatne koopia {1} ebaõnnestus. Vali koht uuesti.
 Copy now	Kopeeri kohe
 Which parcels:	Millised põllud:
 Save a copy	Salvesta koopia
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Ko
 Restore from a copy	Taasta koopiast
 Towns and settings too: Export / Import ›	Ka asulad ja seaded: Eksport / Import ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › ⇄ › Eksport / Import.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Rakendus hoiab ise 4 viimast automaatset koopiat. Need kaovad rakenduse eemaldamisel: eksportige aeg-ajalt koopia.
+Automatic copies	Automaatsed koopiad
+From elsewhere	Mujalt
+Choose a file	Vali fail
+‹ Backup copy	‹ Varukoopia
+The automatic copy of {1} failed. Export a copy by hand.	{1} automaatne koopia ebaõnnestus. Eksportige koopia käsitsi.

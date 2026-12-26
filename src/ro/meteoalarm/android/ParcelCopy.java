@@ -1,14 +1,8 @@
 package ro.meteoalarm.android;
 
 import android.app.Activity;
-import android.content.ContentResolver;
 import android.content.Context;
-import android.content.Intent;
 import android.content.SharedPreferences;
-import android.database.Cursor;
-import android.net.Uri;
-import android.provider.DocumentsContract;
-import android.provider.OpenableColumns;
 import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
@@ -23,13 +17,14 @@ import ro.meteoalarm.android.core.Tr;
 
 /**
  * v2.360 (Viorel 26.12): backup copies of the parcels' data (the parcels, their crops and history, their notifications
- * and the bin), in the same file as Export. By hand (Save, Share) and by itself, as often as the farmer chooses, into a
- * folder (the last 4 copies are kept). A copy is made
- * only when the data changed since the last one, and never when there is no parcel.
+ * and the bin), in the same file as Export. By hand (Save, Google Drive, Send) and by itself, as often as the farmer
+ * chooses. v2.361 (Viorel 26.12): the automatic copies go into a folder the app makes itself, inside its own storage (the
+ * farmer chooses no folder; the last 4 are kept; they go with the app when it is removed). A copy is made only when the
+ * data changed since the last one, and never when there is no parcel.
  */
 final class ParcelCopy {
 	/** 0 off, 1 every 14 days (the default), 2 monthly, 3 every two months (Viorel 26.12). */
-	static final String FREQ = "bkpFreq", TREE = "bkpTree", FILE = "bkpFile", PLACE = "bkpPlace", LAST = "bkpLast", HASH = "bkpHash", ERR = "bkpErr";
+	static final String FREQ = "bkpFreq", LAST = "bkpLast", HASH = "bkpHash", ERR = "bkpErr";
 	static final int KEEP = 4;
 	static final String PREFIX = "MeteoAlarm-parcele-";
 	private static final long DAY = 86400000L;
@@ -51,10 +46,24 @@ final class ParcelCopy {
 		return Fetcher.prefs(ctx).getInt(FREQ, 1);
 	}
 
-	/** True when a place for the automatic copies was chosen. */
-	static boolean hasPlace(Context ctx) {
-		SharedPreferences p = Fetcher.prefs(ctx);
-		return p.getString(TREE, "").length() > 0 || p.getString(FILE, "").length() > 0;
+	/** The folder of the automatic copies (made by the app, not seen by the phone's file manager). */
+	static java.io.File dir(Context ctx) {
+		java.io.File d = new java.io.File(ctx.getFilesDir(), "copii");
+		d.mkdirs();
+		return d;
+	}
+
+	/** The automatic copies kept, newest first. */
+	static List<java.io.File> copies(Context ctx) {
+		java.io.File[] all = dir(ctx).listFiles();
+		List<java.io.File> out = new ArrayList<java.io.File>();
+		if (all != null) for (java.io.File f : all) if (f.getName().startsWith(PREFIX) && f.getName().endsWith(".json")) out.add(f);
+		Collections.sort(out, new java.util.Comparator<java.io.File>() {
+			public int compare(java.io.File x, java.io.File y) {
+				return y.getName().compareTo(x.getName());
+			}
+		});
+		return out;
 	}
 
 	static long every(int freq) {
@@ -154,11 +163,13 @@ final class ParcelCopy {
 	static synchronized void run(Context ctx) {
 		SharedPreferences p = Fetcher.prefs(ctx);
 		long now = System.currentTimeMillis();
-		if (!hasPlace(ctx) || !due(freq(ctx), p.getLong(LAST, 0), now) || Parcels.all(ctx).isEmpty()) return;
+		// with no copy in the folder yet, the first one is made at once
+		boolean none = copies(ctx).isEmpty();
+		if (freq(ctx) == 0 || !none && !due(freq(ctx), p.getLong(LAST, 0), now) || Parcels.all(ctx).isEmpty()) return;
 		try {
 			String text = Backup.export(ctx, sel()), h = hash(text);
 			// nothing new since the last copy: that one is still the whole data
-			if (p.getLong(LAST, 0) > 0 && p.getString(ERR, "").length() == 0 && h.equals(p.getString(HASH, ""))) return;
+			if (!none && p.getString(ERR, "").length() == 0 && h.equals(p.getString(HASH, ""))) return;
 			write(ctx, text, now);
 			p.edit().putLong(LAST, now).putString(HASH, h).remove(ERR).apply();
 			Log.i(ctx, "EXPORT", "copie automată a parcelelor făcută (" + text.length() + " caractere)");
@@ -168,66 +179,19 @@ final class ParcelCopy {
 		}
 	}
 
+	/** Writes the new copy whole (a half-written one never takes the place of a good one), then drops the older ones. */
 	private static void write(Context ctx, String text, long now) throws Exception {
-		SharedPreferences p = Fetcher.prefs(ctx);
-		ContentResolver cr = ctx.getContentResolver();
-		String tree = p.getString(TREE, "");
-		if (tree.length() == 0) {
-			put(cr, Uri.parse(p.getString(FILE, "")), text);
-			return;
-		}
-		Uri t = Uri.parse(tree);
-		Uri dir = DocumentsContract.buildDocumentUriUsingTree(t, DocumentsContract.getTreeDocumentId(t));
-		Uri doc = DocumentsContract.createDocument(cr, dir, "application/json", fileName(now));
-		if (doc == null) throw new java.io.IOException("fișierul nu s-a putut crea");
-		put(cr, doc, text);
-		// the older copies go, the last KEEP stay
-		try {
-			Cursor c = cr.query(DocumentsContract.buildChildDocumentsUriUsingTree(t, DocumentsContract.getTreeDocumentId(t)),
-					new String[] { DocumentsContract.Document.COLUMN_DOCUMENT_ID, DocumentsContract.Document.COLUMN_DISPLAY_NAME }, null, null, null);
-			if (c == null) return;
-			java.util.Map<String, String> ids = new java.util.HashMap<String, String>();
-			while (c.moveToNext()) ids.put(c.getString(1), c.getString(0));
-			c.close();
-			for (String n : old(new ArrayList<String>(ids.keySet())))
-				DocumentsContract.deleteDocument(cr, DocumentsContract.buildDocumentUriUsingTree(t, ids.get(n)));
-		} catch (Exception e) {
-			Log.e(ctx, "EXPORT", "copiile vechi ale parcelelor", e); // the new copy is made
-		}
-	}
-
-	private static void put(ContentResolver cr, Uri u, String text) throws Exception {
-		OutputStream out = cr.openOutputStream(u, "wt");
-		if (out == null) throw new java.io.IOException("fișierul nu se deschide");
+		java.io.File d = dir(ctx), tmp = new java.io.File(d, "nou.tmp"), f = new java.io.File(d, fileName(now));
+		OutputStream out = new java.io.FileOutputStream(tmp);
 		try {
 			out.write(text.getBytes("UTF-8"));
 		} finally {
 			out.close();
 		}
-	}
-
-	/** The place was chosen (URI with the permissions of FLAGS): a folder or one file. The first copy follows. */
-	static void place(Context ctx, Uri uri, int flags, boolean folder) {
-		try {
-			ctx.getContentResolver().takePersistableUriPermission(uri, flags & (Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION));
-		} catch (Exception e) {
-			Log.e(ctx, "EXPORT", "permisiunea pentru locul copiilor", e);
-		}
-		String name = null;
-		try {
-			Uri doc = folder ? DocumentsContract.buildDocumentUriUsingTree(uri, DocumentsContract.getTreeDocumentId(uri)) : uri;
-			Cursor c = ctx.getContentResolver().query(doc, new String[] { OpenableColumns.DISPLAY_NAME }, null, null, null);
-			if (c != null) {
-				if (c.moveToFirst()) name = c.getString(0);
-				c.close();
-			}
-		} catch (Exception e) {
-			// the place shows without its name
-		}
-		if (name == null) name = folder ? Tr.t("the chosen folder", "dosarul ales") : Tr.t("the chosen file", "fișierul ales");
-		Fetcher.prefs(ctx).edit().putString(folder ? TREE : FILE, uri.toString()).remove(folder ? FILE : TREE).putString(PLACE, name).putLong(LAST, 0)
-				.remove(HASH).remove(ERR).apply();
-		Log.i(ctx, "EXPORT", "locul copiilor automate ales: " + (folder ? "dosar" : "fișier"));
+		if (!tmp.renameTo(f)) throw new java.io.IOException("copia nu s-a putut scrie");
+		List<String> names = new ArrayList<String>();
+		for (java.io.File x : copies(ctx)) names.add(x.getName());
+		for (String n : old(names)) if (!new java.io.File(d, n).delete()) Log.w(ctx, "EXPORT", "o copie veche nu s-a șters: " + n);
 	}
 
 	// --- The window ------------------------------------------------------------------------------
@@ -241,9 +205,8 @@ final class ParcelCopy {
 		/** The copy goes to the Google Drive app of the phone (Viorel 26.12: an export there, not an automatic save). */
 		void drive();
 
-		void folder();
-
-		void restore();
+		/** One of the app's own copies, or (null) a file picked by the farmer. */
+		void restore(java.io.File copy);
 
 		void all();
 
@@ -282,8 +245,8 @@ final class ParcelCopy {
 		state.addView(k.text(last == 0 ? Tr.t("No copy yet.", "Nicio copie încă.")
 				: Tr.t("Last copy: ", "Ultima copie: ") + new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US).format(new java.util.Date(last)), 14, k.dim, false),
 				k.lp(-1, -2, 4));
-		if (p.getString(ERR, "").length() > 0) state.addView(k.text(Tr.t("The automatic copy of {1} failed. Choose the place again.",
-				"Copia automată din {1} nu a reușit. Alege din nou locul.").replace("{1}", p.getString(ERR, "")), 14, red, true), k.lp(-1, -2, 4));
+		if (p.getString(ERR, "").length() > 0) state.addView(k.text(Tr.t("The automatic copy of {1} failed. Export a copy by hand.",
+				"Copia automată din {1} nu a reușit. Exportă o copie cu mâna.").replace("{1}", p.getString(ERR, "")), 14, red, true), k.lp(-1, -2, 4));
 		c.addView(state, k.lp(-1, -2, 4));
 
 		c.addView(k.caps(Tr.t("Copy now", "Copie acum")));
@@ -336,25 +299,16 @@ final class ParcelCopy {
 		if (freq > 0) {
 			c.addView(k.text(Tr.t("At this interval the app reminds you to export a copy, if the data changed.",
 					"La acest interval aplicația îți amintește să exporți o copie, dacă datele s-au schimbat."), 13, k.dim, false), k.lp(-1, -2, 8));
-			c.addView(k.text(hasPlace(a) ? Tr.t("Saved in: ", "Se salvează în: ") + p.getString(PLACE, "")
-					: Tr.t("Choose where it is saved, to start it.", "Alege unde se salvează, ca să pornească."), 14, hasPlace(a) ? k.ink : amber, !hasPlace(a)), k.lp(-1, -2, 10));
-			c.addView(button(k, Tr.t("Choose a folder (keeps the last 4)", "Alege un dosar (păstrează ultimele 4)"), false, new Runnable() {
-				public void run() {
-					host.folder();
-				}
-			}), k.lp(-1, -2, 8));
-			c.addView(k.text(Tr.t("Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.",
-					"Se face când aplicația aduce vremea sau e deschisă, doar dacă datele s-au schimbat. Copiile acestea rămân în telefon: trimite din când în când una în altă parte."), 13, k.dim, false), k.lp(-1, -2, 8));
+			c.addView(k.text(Tr.t("The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.",
+					"Aplicația păstrează singură ultimele 4 copii automate. Se pierd dacă ștergi aplicația: exportă din când în când."), 13, k.dim, false), k.lp(-1, -2, 8));
 		}
 
 		c.addView(k.caps(Tr.t("Restore", "Punere la loc")));
-		c.addView(k.text(Tr.t("A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.",
-				"O copie din Google Drive: în fereastra care se deschide, atinge ☰ și alege Drive."), 13, k.dim, false), k.lp(-1, -2, 0));
 		c.addView(button(k, Tr.t("Restore from a copy", "Pune la loc dintr-o copie"), false, new Runnable() {
 			public void run() {
-				host.restore();
+				showRestore(a, k, root, host);
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-1, -2, 0));
 		TextView all = k.text(Tr.t("Towns and settings too: Export / Import ›", "Și localități, setări: Export / Import ›"), 15, k.accent, true);
 		all.setGravity(android.view.Gravity.CENTER);
 		all.setMinHeight(k.px(48));
@@ -365,6 +319,44 @@ final class ParcelCopy {
 			}
 		});
 		c.addView(all, k.lp(-1, -2, 6));
+		sheet.show(c);
+	}
+
+	/** The app's own copies (a tap asks Add or Replace), and a file from elsewhere. */
+	static void showRestore(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
+		closeSheet();
+		sheet = k.new Sheet(root, "transfer", Tr.t("Restore from a copy", "Pune la loc dintr-o copie"));
+		LinearLayout c = k.col();
+		List<java.io.File> mine = copies(a);
+		c.addView(k.caps(Tr.t("Automatic copies", "Copii automate")));
+		if (mine.isEmpty()) c.addView(k.text(Tr.t("No copy yet.", "Nicio copie încă."), 14, k.dim, false), k.lp(-1, -2, 0));
+		java.text.SimpleDateFormat show = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US);
+		for (int i = 0; i < mine.size(); i++) {
+			final java.io.File f = mine.get(i);
+			c.addView(button(k, show.format(new java.util.Date(f.lastModified())), i == 0, new Runnable() {
+				public void run() {
+					closeSheet();
+					host.restore(f);
+				}
+			}), k.lp(-1, -2, i == 0 ? 0 : 8));
+		}
+		c.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
+		c.addView(k.text(Tr.t("A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.",
+				"O copie din Google Drive: în fereastra care se deschide, atinge ☰ și alege Drive."), 13, k.dim, false), k.lp(-1, -2, 0));
+		c.addView(button(k, Tr.t("Choose a file", "Alege un fișier"), false, new Runnable() {
+			public void run() {
+				host.restore(null);
+			}
+		}), k.lp(-1, -2, 8));
+		TextView back = k.text(Tr.t("‹ Backup copy", "‹ Copie de rezervă"), 15, k.accent, true);
+		back.setGravity(android.view.Gravity.CENTER);
+		back.setMinHeight(k.px(48));
+		back.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				show(a, k, root, host);
+			}
+		});
+		c.addView(back, k.lp(-1, -2, 6));
 		sheet.show(c);
 	}
 

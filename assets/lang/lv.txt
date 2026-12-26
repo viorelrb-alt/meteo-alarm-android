@@ -2734,7 +2734,7 @@ Update available: 	Pieejams atjauninājums:
 Active substance (optional) goes into the treatment register of the PDF.	Aktīvā viela (neobligāti) nonāk PDF apstrāžu reģistrā.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Vēsturē Sezonas rāda katru ražu ar lietu, aktīvo temperatūru summu, laistīšanu un apstrādēm un salīdzina divas.
 Backup copy, Export / Import	Rezerves kopija, Eksports / Imports
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lapā Lauki ⇄ augšā. Rezerves kopija: Saglabāt, Eksportēt uz Google disku vai Nosūtīt; automātiski ik pēc 14 dienām, mēneša vai 2 mēnešiem mapē (paliek 4 pēdējās). Ja dati mainīti un nav eksportēti, atgādina paziņojums un lodziņš ⚙︎ augšā (oranžs, vēlāk sarkans). Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lapā Lauki ⇄ augšā. Rezerves kopija: Saglabāt, Eksportēt uz Google disku vai Nosūtīt; automātiski ik pēc 14 dienām, mēneša vai 2 mēnešiem ko glabā lietotne (4 pēdējās; zūd, ja lietotni noņem). Atjaunošana tās parāda. Ja dati mainīti un nav eksportēti, atgādina paziņojums un lodziņš ⚙︎ augšā (oranžs, vēlāk sarkans). Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
 The automatic backup copy failed ›	Automātiskā kopija neizdevās ›
 Spray at any hour of the next 24 h	Smidziniet jebkurā stundā nākamajās 24 h
 Spray with care at any hour of the next 24 h	Uzmanīgi smidziniet jebkurā stundā nākamajās 24 h
@@ -2746,7 +2746,6 @@ the chosen file	izvēlētais fails
 crops, history, bin	kultūras, vēsture, atkritne
 No copy yet.	Kopijas vēl nav.
 Last copy: 	Pēdējā kopija: 
-The automatic copy of {1} failed. Choose the place again.	Automātiskā kopija {1} neizdevās. Izvēlieties vietu vēlreiz.
 Copy now	Kopēt tagad
 Which parcels:	Kuri lauki:
 Save a copy	Saglabāt kopiju
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Ko
 Restore from a copy	Atjaunot no kopijas
 Towns and settings too: Export / Import ›	Arī vietas un iestatījumi: Eksports / Imports ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › ⇄ › Eksports / Imports.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Lietotne pati glabā 4 pēdējās automātiskās kopijas. Tās zūd, ja lietotni noņem: laiku pa laikam eksportējiet kopiju.
+Automatic copies	Automātiskās kopijas
+From elsewhere	No citurienes
+Choose a file	Izvēlēties failu
+‹ Backup copy	‹ Rezerves kopija
+The automatic copy of {1} failed. Export a copy by hand.	{1} automātiskā kopija neizdevās. Eksportējiet kopiju ar roku.

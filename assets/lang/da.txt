@@ -2734,7 +2734,7 @@ Update available: 	Opdatering klar:
 Active substance (optional) goes into the treatment register of the PDF.	Aktivstoffet (valgfrit) kommer med i behandlingsjournalen i PDF'en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historikken viser Sæsoner hver høst med regn, graddage, vanding og behandlinger og sammenligner to.
 Backup copy, Export / Import	Sikkerhedskopi, Eksport / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, ⇄ øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned i en mappe (de 4 seneste beholdes). Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, ⇄ øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned gemt af appen (de 4 seneste; mistes, hvis appen fjernes). Gendan viser dem. Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
 The automatic backup copy failed ›	Den automatiske kopi mislykkedes ›
 Spray at any hour of the next 24 h	Sprøjt når som helst de næste 24 t
 Spray with care at any hour of the next 24 h	Sprøjt forsigtigt når som helst de næste 24 t
@@ -2746,7 +2746,6 @@ the chosen file	den valgte fil
 crops, history, bin	afgrøder, historik, papirkurv
 No copy yet.	Ingen kopi endnu.
 Last copy: 	Seneste kopi: 
-The automatic copy of {1} failed. Choose the place again.	Den automatiske kopi fra {1} mislykkedes. Vælg stedet igen.
 Copy now	Kopiér nu
 Which parcels:	Hvilke marker:
 Save a copy	Gem en kopi
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	En
 Restore from a copy	Gendan fra en kopi
 Towns and settings too: Export / Import ›	Også byer og indstillinger: Eksport / Import ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › ⇄ › Eksport / Import.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Appen gemmer selv de 4 seneste automatiske kopier. De mistes, hvis appen fjernes: eksportér en kopi en gang imellem.
+Automatic copies	Automatiske kopier
+From elsewhere	Fra et andet sted
+Choose a file	Vælg en fil
+‹ Backup copy	‹ Sikkerhedskopi
+The automatic copy of {1} failed. Export a copy by hand.	Den automatiske kopi fra {1} mislykkedes. Eksportér en kopi manuelt.

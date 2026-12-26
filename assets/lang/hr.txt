@@ -2734,7 +2734,7 @@ Update available: 	Dostupno ažuriranje:
 Active substance (optional) goes into the treatment register of the PDF.	Aktivna tvar (neobavezno) upisuje se u evidenciju tretiranja u PDF-u.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	U povijesti Sezone prikazuju svaku žetvu s kišom, zbrojem temperatura, navodnjavanjem i tretiranjima te uspoređuju dvije.
 Backup copy, Export / Import	Sigurnosna kopija, Izvoz / Uvoz
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stranici Parcele, ⇄ gore. Sigurnosna kopija: Spremi, Izvezi na Google Disk ili Pošalji; automatski svakih 14 dana, mjesečno ili svaka 2 mjeseca u mapu (ostaju zadnje 4). Ako su se podaci promijenili i nisu izvezeni, podsjećaju obavijest i okvir na vrhu ⚙︎ (narančast, kasnije crven). Izvoz / Uvoz prenosi i mjesta i postavke.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stranici Parcele, ⇄ gore. Sigurnosna kopija: Spremi, Izvezi na Google Disk ili Pošalji; automatski svakih 14 dana, mjesečno ili svaka 2 mjeseca koju čuva aplikacija (zadnje 4; gube se ako se aplikacija ukloni). Vraćanje ih prikazuje. Ako su se podaci promijenili i nisu izvezeni, podsjećaju obavijest i okvir na vrhu ⚙︎ (narančast, kasnije crven). Izvoz / Uvoz prenosi i mjesta i postavke.
 The automatic backup copy failed ›	Automatska sigurnosna kopija nije uspjela ›
 Spray at any hour of the next 24 h	Prskajte u bilo koji sat iduća 24 h
 Spray with care at any hour of the next 24 h	Oprezno prskajte u bilo koji sat iduća 24 h
@@ -2746,7 +2746,6 @@ the chosen file	odabrana datoteka
 crops, history, bin	usjevi, povijest, koš
 No copy yet.	Još nema kopije.
 Last copy: 	Zadnja kopija: 
-The automatic copy of {1} failed. Choose the place again.	Automatska kopija od {1} nije uspjela. Ponovno odaberite mjesto.
 Copy now	Kopiraj sada
 Which parcels:	Koje parcele:
 Save a copy	Spremi kopiju
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Ko
 Restore from a copy	Vrati iz kopije
 Towns and settings too: Export / Import ›	I mjesta i postavke: Izvoz / Uvoz ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Možeš izvesti postavke aplikacije (mjesta, favorite, parcele i postavke, sve što si postavio na jednom uređaju) i lako ih uvesti na drugi Android uređaj ili kad prijeđeš na novi telefon: ⚙︎ › Parcele › ⇄ › Izvoz / Uvoz.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Aplikacija sama čuva zadnje 4 automatske kopije. Gube se ako uklonite aplikaciju: povremeno izvezite kopiju.
+Automatic copies	Automatske kopije
+From elsewhere	S drugog mjesta
+Choose a file	Odaberi datoteku
+‹ Backup copy	‹ Sigurnosna kopija
+The automatic copy of {1} failed. Export a copy by hand.	Automatska kopija od {1} nije uspjela. Izvezite kopiju ručno.

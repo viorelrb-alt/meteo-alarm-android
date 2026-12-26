@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.360 · 26.12.2026
+Versiunea curentă: v.2.361 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Copii fără dosar de ales|Aplicația le păstrează singură și le arată la „Pune la loc”.
 »@parcel Sezoane|Recoltele parcelei, cu ploaie, irigare și tratamente; compari două.
 »@parcel Copie de rezervă|A parcelelor, manuală sau automată, cu export în Google Drive.
 »@info Amintire pentru copie|Notificare și casetă colorată în ⚙︎.

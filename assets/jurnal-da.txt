@@ -1,5 +1,6 @@
-Nuværende version: v.2.360 · 26.12.2026
+Nuværende version: v.2.361 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Kopier uden valg af mappe|Appen gemmer dem selv og viser dem ved gendannelse.
 »@parcel Sæsoner|Markens høster med regn, vanding og behandlinger; sammenlign to.
 »@parcel Sikkerhedskopi|Af markerne, manuelt eller automatisk, med eksport til Google Drev.
 »@info Påmindelse om kopi|Notifikation og farvet boks i ⚙︎.
