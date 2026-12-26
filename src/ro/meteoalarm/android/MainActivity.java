@@ -1427,8 +1427,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				public void open(long id) {
 				}
 
-				public void export(Parcels.Parcel q, boolean pdf) {
-					exportStats(q, pdf);
+				public void export(Parcels.Parcel q, int kind) {
+					exportStats(q, kind);
 				}
 
 				public void redraw() {
@@ -1500,14 +1500,29 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private String saveName = "", saveMime = "";
 	private static final int REQ_SAVE_STATS = 24, REQ_PLACES = 26;
 
-	private void exportStats(Parcels.Parcel p, boolean asPdf) {
+	private void exportStats(Parcels.Parcel p, int kind) {
 		try {
+			boolean asPdf = kind == 0;
 			StatsExport ex = new StatsExport(this, stats, s.dark);
 			String base = "MeteoAlarm-" + Tr.t("Statistics", "Statistici") + "-" + p.name.replaceAll("[^A-Za-z0-9ĂÂÎȘȚăâîșț_-]+", "-") + "-"
 					+ ro.meteoalarm.android.core.Farm.date(java.util.Calendar.getInstance(), 0);
-			saveBytes = asPdf ? ex.pdf() : ex.csv().getBytes("UTF-8");
-			saveName = base + (asPdf ? ".pdf" : ".csv");
-			saveMime = asPdf ? "application/pdf" : "text/csv";
+			if (kind == 2) {
+				// phase 11: the whole parcel, even when a subparcel's statistics are on show
+				Parcels.Parcel whole = Parcels.get(this, p.id);
+				if (whole == null) whole = p;
+				byte[] zip = CropStore.fullExport(this, whole);
+				if (zip == null) {
+					note(Tr.t("Nothing to export", "Nimic de exportat"), 3000);
+					return;
+				}
+				saveBytes = zip;
+				saveName = ro.meteoalarm.android.core.FullExport.fileName(whole.name, ro.meteoalarm.android.core.Farm.date(java.util.Calendar.getInstance(), 0));
+				saveMime = "application/zip";
+			} else {
+				saveBytes = asPdf ? ex.pdf() : ex.csv().getBytes("UTF-8");
+				saveName = base + (asPdf ? ".pdf" : ".csv");
+				saveMime = asPdf ? "application/pdf" : "text/csv";
+			}
 			Log.i(this, "FERMIER", "fișier " + saveName + " " + saveBytes.length / 1024 + " KB");
 			if (android.os.Build.VERSION.SDK_INT >= 29) {
 				android.content.ContentValues v = new android.content.ContentValues();
@@ -1530,7 +1545,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private void statsSaved(final android.net.Uri u) {
 		final boolean csv = !"application/pdf".equals(saveMime);
 		AlertDialog.Builder d = new AlertDialog.Builder(this, s.dark ? android.R.style.Theme_DeviceDefault_Dialog_Alert : android.R.style.Theme_DeviceDefault_Light_Dialog_Alert);
-		d.setTitle(csv ? Tr.t("CSV saved", "CSV salvat") : Tr.t("PDF saved", "PDF salvat"));
+		d.setTitle("application/zip".equals(saveMime) ? Tr.t("Export saved", "Export salvat") : csv ? Tr.t("CSV saved", "CSV salvat") : Tr.t("PDF saved", "PDF salvat"));
 		d.setMessage(Tr.t("In Downloads: ", "În Descărcări: ") + saveName);
 		d.setPositiveButton(Tr.t("Open", "Deschide"), new android.content.DialogInterface.OnClickListener() {
 			public void onClick(android.content.DialogInterface di, int w) {
@@ -5808,7 +5823,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						Tr.t("Season: degree days (GDD) from the sowing date against last year, the estimated stage, heat stress and hard frost days. It needs the crop and the sowing date. A tap on the chart shows that day.", "Sezon: gradele-zile (GDD) de la semănat față de anul trecut, stadiul estimat, stresul termic și zilele de ger. Are nevoie de cultură și de data semănatului. Atingerea graficului arată ziua aceea."),
 						Tr.t("Risks 72 h: fungal diseases, ground frost, heat stress, wind and hail; a tap on a card explains it and says what to do. Under them: what comes next.", "Riscuri 72 h: boli fungice, îngheț la sol, stres termic, vânt și grindină; atingerea unui card îl explică și spune ce poți face. Dedesubt: ce urmează."),
 						Tr.t("The crop is picked from a list ordered by the sowing date's season; Another crop… takes a name and a type; out of season the app asks again.", "Cultura se alege dintr-o listă ordonată după sezonul datei de semănat; Altă cultură… primește un nume și un tip; în afara sezonului aplicația întreabă din nou."),
-						Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente.") });
+						Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente.") + " " + Tr.t("Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.", "Export tot (CSV, ZIP) salvează toate datele parcelei într-o arhivă: jurnalul, tratamentele, irigările, vremea pe zile, recoltele și sezoanele, ca tabele pentru Excel.") });
 		help.entry(mini("bellp"), Tr.t("Parcel notifications", "Notificări parcele"), Tr.t("Farmer mode: the bell on a parcel's card turns its notifications on (filled) or off; then the parcel gets all of them: rain or snow within the hour, after 8 pm rain or snow tomorrow, wind, snow, frost, freeze, fog, freezing rain, drought (dry soil, no rain for 7 days).",
 				"Mod fermier: clopoțelul de pe caseta parcelei îi pornește (plin) sau oprește notificările; atunci parcela le primește pe toate: ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, vânt, ninsoare, brumă, îngheț, ceață, polei, secetă (sol uscat, fără ploaie 7 zile)."));
 		help.entry(mini("bellp"), Tr.t("Disease and pre-harvest interval alerts", "Alerte de boală și timp de pauză"), Tr.t("⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.",

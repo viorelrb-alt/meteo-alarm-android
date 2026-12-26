@@ -2771,3 +2771,35 @@ From elsewhere	Máshonnan
 Choose a file	Fájl kiválasztása
 ‹ Backup copy	‹ Biztonsági másolat
 The automatic copy of {1} failed. Export a copy by hand.	A(z) {1} automatikus másolat nem sikerült. Exportáljon egyet kézzel.
+Active substance	Hatóanyag
+Area, ha	Terület, ha
+Days with weather	Időjárásadatos napok
+Degree-days	Hőösszeg
+Export all (CSV, ZIP)	Minden exportálása (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	A „Minden exportálása (CSV, ZIP)” a parcella összes adatát egy archívumba menti: a naplót, a kezeléseket, az öntözést, a napi időjárást, a betakarításokat és az idényeket, Excel-táblázatokként.
+Export saved	Az export elmentve
+High measured, °C	Mért maximum, °C
+High, °C	Maximum, °C
+Humidity, %	Páratartalom, %
+Low measured, °C	Mért minimum, °C
+Low, °C	Minimum, °C
+No app on the phone opens ZIP files.	A telefonon egyetlen alkalmazás sem nyit meg ZIP-fájlokat.
+Note text	A megjegyzés szövege
+Nothing to export	Nincs mit exportálni
+Phase	Fázis
+Pre-harvest interval, days	Élelmezés-egészségügyi várakozási idő, nap
+Products	Szerek
+Rain estimated, mm	Becsült eső, mm
+Rain in next 12 h, mm	Eső a következő 12 órában, mm
+Rain measured, mm	Mért eső, mm
+Sown on	Vetés napja
+Split lines	Osztóvonalak
+Spray weather	Permetezési időjárás
+Subparcels	Részparcellák
+Temperature, °C	Hőmérséklet, °C
+Total, t	Összesen, t
+Unit	Egység
+Variety	Fajta
+Water, mm	Víz, mm
+Water, m³	Víz, m³
+Wind, km/h	Szél, km/h

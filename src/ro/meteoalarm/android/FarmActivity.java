@@ -4310,8 +4310,8 @@ public final class FarmActivity extends Activity {
 				showStats(id);
 			}
 
-			public void export(Parcels.Parcel p, boolean pdf) {
-				exportStats(p, pdf);
+			public void export(Parcels.Parcel p, int kind) {
+				exportStats(p, kind);
 			}
 
 			public View crops(Parcels.Parcel p, FrameLayout root) {
@@ -4485,8 +4485,21 @@ public final class FarmActivity extends Activity {
 	}
 
 	/** v2.001: the Statistics as a PDF report or a CSV table, in Downloads. */
-	private void exportStats(Parcels.Parcel p, boolean asPdf) {
+	private void exportStats(Parcels.Parcel p, int kind) {
 		try {
+			if (kind == 2) {
+				// phase 11: the whole parcel, even when a subparcel's statistics are on show
+				Parcels.Parcel whole = Parcels.get(this, p.id);
+				if (whole == null) whole = p;
+				byte[] zip = CropStore.fullExport(this, whole);
+				if (zip == null) toast(Tr.t("Nothing to export", "Nimic de exportat"));
+				else {
+					save(zip, ro.meteoalarm.android.core.FullExport.fileName(whole.name, Farm.date(Calendar.getInstance(), 0)), "application/zip");
+					Log.i(this, "FERMIER", "export complet: " + pdfName);
+				}
+				return;
+			}
+			boolean asPdf = kind == 0;
 			StatsExport ex = new StatsExport(this, statsPage(), dark);
 			String base = "MeteoAlarm-" + Tr.t("Statistics", "Statistici") + "-" + p.name.replaceAll("[^A-Za-z0-9ĂÂÎȘȚăâîșț_-]+", "-") + "-" + Farm.date(Calendar.getInstance(), 0);
 			if (asPdf) save(ex.pdf(), base + ".pdf", "application/pdf");
@@ -4777,14 +4790,16 @@ public final class FarmActivity extends Activity {
 	private void saved(final Uri u) {
 		AlertDialog.Builder d = dialog();
 		final boolean csv = !"application/pdf".equals(pdfMime);
-		d.setTitle(csv ? Tr.t("CSV saved", "CSV salvat") : Tr.t("PDF saved", "PDF salvat"));
+		final boolean zip = "application/zip".equals(pdfMime);
+		d.setTitle(zip ? Tr.t("Export saved", "Export salvat") : csv ? Tr.t("CSV saved", "CSV salvat") : Tr.t("PDF saved", "PDF salvat"));
 		d.setMessage(Tr.t("In Downloads: ", "În Descărcări: ") + pdfName);
 		d.setPositiveButton(Tr.t("Open", "Deschide"), new DialogInterface.OnClickListener() {
 			public void onClick(DialogInterface di, int w) {
 				try {
 					startActivity(new Intent(Intent.ACTION_VIEW).setDataAndType(u, pdfMime).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
 				} catch (Exception e) {
-					toast(csv ? Tr.t("No app on the phone opens CSV files.", "Nicio aplicație din telefon nu deschide fișiere CSV.")
+					toast(zip ? Tr.t("No app on the phone opens ZIP files.", "Nicio aplicație din telefon nu deschide fișiere ZIP.")
+							: csv ? Tr.t("No app on the phone opens CSV files.", "Nicio aplicație din telefon nu deschide fișiere CSV.")
 							: Tr.t("No app on the phone opens PDF files.", "Nicio aplicație din telefon nu deschide fișiere PDF."));
 				}
 			}

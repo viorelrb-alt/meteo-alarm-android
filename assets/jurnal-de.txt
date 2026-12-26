@@ -1,5 +1,6 @@
-Aktuelle Version: v.2.361 · 26.12.2026
+Aktuelle Version: v.2.362 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Alles exportieren|Alle Daten einer Parzelle als Tabellen für Excel in einem Archiv.
 »@parcel Kopien ohne Ordnerwahl|Die App bewahrt sie selbst auf und zeigt sie beim Wiederherstellen.
 »@parcel Saisons|Die Ernten der Parzelle mit Regen, Bewässerung und Behandlungen; zwei vergleichen.
 »@parcel Sicherungskopie|Der Parzellen, von Hand oder automatisch, mit Export nach Google Drive.

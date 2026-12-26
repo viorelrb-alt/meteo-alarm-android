@@ -2771,3 +2771,35 @@ From elsewhere	Minn band'oħra
 Choose a file	Agħżel fajl
 ‹ Backup copy	‹ Kopja ta' riżerva
 The automatic copy of {1} failed. Export a copy by hand.	Il-kopja awtomatika ta' {1} falliet. Esporta kopja bl-idejn.
+Active substance	Sustanza attiva
+Area, ha	Erja, ha
+Days with weather	Jiem b'dejta tat-temp
+Degree-days	Gradi-jiem
+Export all (CSV, ZIP)	Esporta kollox (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	“Esporta kollox (CSV, ZIP)” jissejvja d-dejta kollha tal-għalqa f'arkivju wieħed: ir-reġistru, it-trattamenti, it-tisqija, it-temp jum b'jum, il-ħsad u l-istaġuni, bħala tabelli għal Excel.
+Export saved	L-esportazzjoni ssejvjat
+High measured, °C	Massima mkejla, °C
+High, °C	Massima, °C
+Humidity, %	Umdità, %
+Low measured, °C	Minima mkejla, °C
+Low, °C	Minima, °C
+No app on the phone opens ZIP files.	L-ebda app fuq it-telefon ma tiftaħ fajls ZIP.
+Note text	Test tan-nota
+Nothing to export	Xejn x'tesporta
+Phase	Fażi
+Pre-harvest interval, days	Intervall qabel il-ħsad, jiem
+Products	Prodotti
+Rain estimated, mm	Xita stmata, mm
+Rain in next 12 h, mm	Xita fit-12-il siegħa li jmiss, mm
+Rain measured, mm	Xita mkejla, mm
+Sown on	Miżrugħ fi
+Split lines	Linji tal-qsim
+Spray weather	Temp tal-bexx
+Subparcels	Sottoplottijiet
+Temperature, °C	Temperatura, °C
+Total, t	Total, t
+Unit	Unità
+Variety	Varjetà
+Water, mm	Ilma, mm
+Water, m³	Ilma, m³
+Wind, km/h	Riħ, km/h

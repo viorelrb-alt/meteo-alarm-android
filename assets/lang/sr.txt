@@ -2705,3 +2705,35 @@ From elsewhere	Са другог места
 Choose a file	Изабери датотеку
 ‹ Backup copy	‹ Резервна копија
 The automatic copy of {1} failed. Export a copy by hand.	Аутоматска копија од {1} није успела. Извезите копију ручно.
+Active substance	Активна материја
+Area, ha	Површина, ha
+Days with weather	Дани са подацима о времену
+Degree-days	Степен-дани
+Export all (CSV, ZIP)	Извези све (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	„Извези све (CSV, ZIP)“ чува све податке парцеле у једној архиви: дневник, третмане, наводњавања, време по данима, жетве и сезоне, као табеле за Excel.
+Export saved	Извоз је сачуван
+High measured, °C	Измерени максимум, °C
+High, °C	Максимум, °C
+Humidity, %	Влажност, %
+Low measured, °C	Измерени минимум, °C
+Low, °C	Минимум, °C
+No app on the phone opens ZIP files.	Ниједна апликација на телефону не отвара ZIP датотеке.
+Note text	Текст белешке
+Nothing to export	Нема ничега за извоз
+Phase	Фаза
+Pre-harvest interval, days	Каренца, дани
+Products	Средства
+Rain estimated, mm	Процењена киша, mm
+Rain in next 12 h, mm	Киша у наредних 12 h, mm
+Rain measured, mm	Измерена киша, mm
+Sown on	Посејано
+Split lines	Линије поделе
+Spray weather	Време при прскању
+Subparcels	Потпарцеле
+Temperature, °C	Температура, °C
+Total, t	Укупно, t
+Unit	Јединица
+Variety	Сорта
+Water, mm	Вода, mm
+Water, m³	Вода, m³
+Wind, km/h	Ветар, km/h

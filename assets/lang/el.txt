@@ -2771,3 +2771,35 @@ From elsewhere	Από αλλού
 Choose a file	Επιλογή αρχείου
 ‹ Backup copy	‹ Αντίγραφο ασφαλείας
 The automatic copy of {1} failed. Export a copy by hand.	Το αυτόματο αντίγραφο της {1} απέτυχε. Εξάγετε ένα με το χέρι.
+Active substance	Δραστική ουσία
+Area, ha	Έκταση, ha
+Days with weather	Ημέρες με καιρό
+Degree-days	Ημεροβαθμοί
+Export all (CSV, ZIP)	Εξαγωγή όλων (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	Η «Εξαγωγή όλων (CSV, ZIP)» αποθηκεύει όλα τα δεδομένα του αγροτεμαχίου σε ένα αρχείο: ημερολόγιο, ψεκασμούς, άρδευση, καιρό ανά ημέρα, συγκομιδές και περιόδους, ως πίνακες για Excel.
+Export saved	Η εξαγωγή αποθηκεύτηκε
+High measured, °C	Μετρημένη μέγιστη, °C
+High, °C	Μέγιστη, °C
+Humidity, %	Υγρασία, %
+Low measured, °C	Μετρημένη ελάχιστη, °C
+Low, °C	Ελάχιστη, °C
+No app on the phone opens ZIP files.	Καμία εφαρμογή στο τηλέφωνο δεν ανοίγει αρχεία ZIP.
+Note text	Κείμενο σημείωσης
+Nothing to export	Δεν υπάρχει τίποτα για εξαγωγή
+Phase	Στάδιο
+Pre-harvest interval, days	Διάστημα πριν τη συγκομιδή, ημέρες
+Products	Σκευάσματα
+Rain estimated, mm	Εκτιμώμενη βροχή, mm
+Rain in next 12 h, mm	Βροχή τις επόμενες 12 ώρες, mm
+Rain measured, mm	Μετρημένη βροχή, mm
+Sown on	Σπορά στις
+Split lines	Γραμμές διαίρεσης
+Spray weather	Καιρός ψεκασμού
+Subparcels	Υποτεμάχια
+Temperature, °C	Θερμοκρασία, °C
+Total, t	Σύνολο, t
+Unit	Μονάδα
+Variety	Ποικιλία
+Water, mm	Νερό, mm
+Water, m³	Νερό, m³
+Wind, km/h	Άνεμος, km/h

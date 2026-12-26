@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.361 · 26.12.2026
+Pašreizējā versija: v.2.362 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Eksportēt visu|Visi lauka dati kā Excel tabulas vienā arhīvā.
 »@parcel Kopijas bez mapes izvēles|Lietotne tās glabā pati un parāda atjaunojot.
 »@parcel Sezonas|Lauka ražas ar lietu, laistīšanu un apstrādēm; salīdziniet divas.
 »@parcel Rezerves kopija|Lauku, ar roku vai automātiska, ar eksportu uz Google disku.

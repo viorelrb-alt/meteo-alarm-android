@@ -2705,3 +2705,35 @@ From elsewhere	Из другого места
 Choose a file	Выбрать файл
 ‹ Backup copy	‹ Резервная копия
 The automatic copy of {1} failed. Export a copy by hand.	Автоматическая копия от {1} не удалась. Экспортируйте копию вручную.
+Active substance	Действующее вещество
+Area, ha	Площадь, га
+Days with weather	Дни с данными погоды
+Degree-days	Градусо-дни
+Export all (CSV, ZIP)	Экспортировать всё (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	«Экспортировать всё (CSV, ZIP)» сохраняет все данные участка в один архив: журнал, обработки, поливы, погоду по дням, урожаи и сезоны в виде таблиц для Excel.
+Export saved	Экспорт сохранён
+High measured, °C	Измеренный максимум, °C
+High, °C	Максимум, °C
+Humidity, %	Влажность, %
+Low measured, °C	Измеренный минимум, °C
+Low, °C	Минимум, °C
+No app on the phone opens ZIP files.	Ни одно приложение на телефоне не открывает файлы ZIP.
+Note text	Текст заметки
+Nothing to export	Нечего экспортировать
+Phase	Фаза
+Pre-harvest interval, days	Срок ожидания, дни
+Products	Препараты
+Rain estimated, mm	Расчётный дождь, мм
+Rain in next 12 h, mm	Дождь в следующие 12 ч, мм
+Rain measured, mm	Измеренный дождь, мм
+Sown on	Посеяно
+Split lines	Линии раздела
+Spray weather	Погода при опрыскивании
+Subparcels	Части участка
+Temperature, °C	Температура, °C
+Total, t	Всего, т
+Unit	Единица
+Variety	Сорт
+Water, mm	Вода, мм
+Water, m³	Вода, м³
+Wind, km/h	Ветер, км/ч

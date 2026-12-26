@@ -2771,3 +2771,35 @@ From elsewhere	Mujalt
 Choose a file	Vali fail
 ‹ Backup copy	‹ Varukoopia
 The automatic copy of {1} failed. Export a copy by hand.	{1} automaatne koopia ebaõnnestus. Eksportige koopia käsitsi.
+Active substance	Toimeaine
+Area, ha	Pindala, ha
+Days with weather	Ilmaandmetega päevi
+Degree-days	Kraadpäevad
+Export all (CSV, ZIP)	Ekspordi kõik (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	„Ekspordi kõik (CSV, ZIP)“ salvestab põllu kõik andmed ühte arhiivi: päeviku, pritsimised, niisutused, ilma päevade kaupa, saagid ja hooajad Exceli tabelitena.
+Export saved	Eksport salvestatud
+High measured, °C	Mõõdetud kõrgeim, °C
+High, °C	Kõrgeim, °C
+Humidity, %	Õhuniiskus, %
+Low measured, °C	Mõõdetud madalaim, °C
+Low, °C	Madalaim, °C
+No app on the phone opens ZIP files.	Ükski telefoni rakendus ei ava ZIP-faile.
+Note text	Märkme tekst
+Nothing to export	Pole midagi eksportida
+Phase	Faas
+Pre-harvest interval, days	Ooteaeg, päevi
+Products	Preparaadid
+Rain estimated, mm	Hinnanguline sademete hulk, mm
+Rain in next 12 h, mm	Sademed järgmise 12 h jooksul, mm
+Rain measured, mm	Mõõdetud sademed, mm
+Sown on	Külvatud
+Split lines	Jaotusjooned
+Spray weather	Pritsimisilm
+Subparcels	Alampõllud
+Temperature, °C	Temperatuur, °C
+Total, t	Kokku, t
+Unit	Ühik
+Variety	Sort
+Water, mm	Vesi, mm
+Water, m³	Vesi, m³
+Wind, km/h	Tuul, km/h

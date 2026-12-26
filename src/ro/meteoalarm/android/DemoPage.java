@@ -128,7 +128,7 @@ final class DemoPage {
 			st.add(new Tour.Step(tn[i], Tr.t("What you see", "Ce vezi"), tx[0][i], "see", 3 + i));
 			if (i == 1) st.add(new Tour.Step(tn[i], Tr.t("Estimated reserve", "Rezervă estimată"), StatsPage.reserveText(), "reserve", 3 + i));
 		}
-		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente."), "pdf", 3));
+		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente.") + " " + Tr.t("Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.", "Export tot (CSV, ZIP) salvează toate datele parcelei într-o arhivă: jurnalul, tratamentele, irigările, vremea pe zile, recoltele și sezoanele, ca tabele pentru Excel."), "pdf", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Then the four screens fill with data: Operational, Water & Soil, Season, Risks. On a real parcel's Statistics the round (?) explains the screen you are on.",
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
@@ -222,7 +222,7 @@ final class DemoPage {
 		tabs.setPadding(px(4), px(4), px(4), px(4));
 		String[] n = { Tr.t("Operational", "Operațional"), Tr.t("Water & Soil", "Apă & Sol"), Tr.t("Season", "Sezon"), Tr.t("Risks", "Riscuri") };
 		for (int i = 0; i < 4; i++) {
-			FitText x = new FitText(a, 1000, 0.6f).one(0.6f); // the names shrink to the width instead of being cut
+			FitText x = new FitText(a, 1000, 0.45f).one(0.45f); // the names shrink to the width instead of being cut
 			x.setText(n[i]);
 			x.setTextSize(13 * fs);
 			x.setTypeface(Typeface.DEFAULT_BOLD);
@@ -305,7 +305,12 @@ final class DemoPage {
 		String[] heads = { Tr.t("Parcels", "Parcele"), Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Edit parcel", "Editează parcela"), Tr.t("Statistics", "Statistici"), "", "", "", Tr.t("Settings", "Setări") };
 		LinearLayout hd = new LinearLayout(a);
 		hd.setGravity(Gravity.CENTER_VERTICAL);
-		hd.addView(t(heads[k >= 4 && k <= 6 ? 3 : k], 22, true, ink), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		FitText title = new FitText(a, 1000, 0.5f).one(0.5f); // phase 11: the title shrinks instead of breaking a word
+		title.setText(heads[k >= 4 && k <= 6 ? 3 : k]);
+		title.setTextSize(22 * fs);
+		title.setTypeface(Typeface.DEFAULT_BOLD);
+		title.setTextColor(ink);
+		hd.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		if (k == 7) {
 			LinearLayout sb = box();
 			sb.addView(t(Tr.t("System & support", "Sistem & Suport").toUpperCase(), 13, true, dim));
@@ -348,7 +353,9 @@ final class DemoPage {
 			pl.setGravity(Gravity.CENTER);
 			pl.setPadding(px(14), px(8), px(14), px(8));
 			pl.setBackground(Glass.pill(Glass.disc(dark), edge, px(22), dp));
-			hd.addView(Tour.mark(pl, k == 0 ? "transfer" : "pdf"));
+			LinearLayout.LayoutParams pll = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			pll.leftMargin = px(10);
+			hd.addView(Tour.mark(pl, k == 0 ? "transfer" : "pdf"), pll);
 		}
 		c.addView(hd);
 		if (k == 0) {
