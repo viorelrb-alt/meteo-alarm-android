@@ -438,6 +438,7 @@ final class Tour {
 		RectF hole = null;
 		int[] r0 = new int[2];
 		ov.getLocationInWindow(r0); // the root may have padding (the system bars): the ring is placed in the overlay's own frame
+		if (floor > 0) limit = Math.min(limit, floor - r0[1] - px(6));
 		RectF drawn = drv.rect(s, limit + r0[1]);
 		if (drawn != null) {
 			hole = new RectF(drawn);
@@ -446,7 +447,7 @@ final class Tour {
 			View t = null;
 			for (int i = 0; i < root.getChildCount() && t == null; i++) if (root.getChildAt(i) != ov && root.getChildAt(i).getVisibility() == View.VISIBLE) t = find(root.getChildAt(i), s.mark);
 			if (t == null || t.getWidth() == 0) {
-				if (tries < 12) {
+				if (tries < 40) {
 					later(50);
 					return;
 				}
@@ -470,6 +471,8 @@ final class Tour {
 					sv.getLocationInWindow(s0);
 					float svTop = s0[1] - r0[1];
 					int want = Math.round(tp - (svTop + px(12)));
+					// v2.354: a part lower down comes up only as far as needed, so what is above it stays in sight
+					if (want > 0) want = Math.min(want, Math.max(0, Math.round(tp + t.getHeight() + px(16) - limit)));
 					if (tries < 6 && Math.abs(want) > px(4) && (tp < svTop + px(4) || tp + t.getHeight() + px(8) > limit) && sv.canScrollVertically(want)) {
 						sv.scrollBy(0, want);
 						later(60);
@@ -477,6 +480,12 @@ final class Tour {
 					}
 				}
 				hole = new RectF(l - px(6), tp - px(6), l + t.getWidth() + px(6), tp + t.getHeight() + px(6));
+				if (sv != null) { // only what is seen of it
+					int[] s0 = new int[2];
+					sv.getLocationInWindow(s0);
+					hole.top = Math.max(hole.top, s0[1] - r0[1] - px(2));
+					hole.bottom = Math.min(hole.bottom, s0[1] - r0[1] + sv.getHeight() + px(2));
+				}
 			}
 		}
 		if (hole != null && floor > 0 && drawn == null) hole.bottom = Math.min(hole.bottom, floor - r0[1] - px(6));
@@ -500,19 +509,22 @@ final class Tour {
 			// the column takes the height; at the left when the part is in the right half (pages that keep the whole width)
 			boolean left = hole != null && hole.centerX() > w / 2f;
 			int free = Math.round(hole == null ? cw : left ? hole.left - px(12) - L : R - hole.right - px(12));
-			if (free < cw && free >= px(224)) {
+			// over a wide part low on the screen: the card above it, the ring whole
+			boolean over = hole != null && free < cw && hole.top - px(12) - T >= ch;
+			if (!over && free < cw && free >= px(224)) {
 				cw = free;
 				ch = fit(cw, B - T);
 			}
 			x = left ? L : R - cw;
 			y = T + Math.max(0, (B - T - ch) / 2f);
-			if (hole != null) {
+			if (over) y = Math.min(y, hole.top - px(12) - ch);
+			else if (hole != null) {
 				if (left) hole.left = Math.max(hole.left, x + cw + px(8));
 				else hole.right = Math.min(hole.right, x - px(8));
 			}
 		} else {
 			x = L + (R - L - cw) / 2f;
-			boolean top = hole != null && hole.top > B - ch - px(60) && hole.bottom > B - ch - px(8);
+			boolean top = hole != null && hole.bottom > B - ch - px(8) && (hole.top > B - ch - px(60) || hole.top - px(12) - T >= ch);
 			y = top ? T : B - ch;
 			if (hole != null) {
 				if (top) hole.top = Math.max(hole.top, T + ch + px(12));
@@ -525,6 +537,18 @@ final class Tour {
 		card.setTranslationY(y);
 		card.setVisibility(View.VISIBLE);
 		card.setContentDescription(s.title + ". " + s.label + ". " + s.text);
+		if (drawn != null) again(s, drawn, limit + r0[1]);
+	}
+
+	/** v2.354: a page that draws itself may still have its old places right after a turn: a second look, a little later. */
+	private void again(final Step s, final RectF was, final float bottom) {
+		ov.postDelayed(new Runnable() {
+			public void run() {
+				if (!active() || steps.get(at) != s || tries > 40) return;
+				RectF now = drv.rect(s, bottom);
+				if (now == null || Math.abs(now.left - was.left) + Math.abs(now.top - was.top) + Math.abs(now.right - was.right) + Math.abs(now.bottom - was.bottom) > px(4)) later(50);
+			}
+		}, 250);
 	}
 
 	private static ScrollView scrollOf(View v) {

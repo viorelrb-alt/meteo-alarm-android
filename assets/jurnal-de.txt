@@ -1,5 +1,6 @@
-Aktuelle Version: v.2.353 · 26.12.2026
+Aktuelle Version: v.2.354 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@info Tutorial in drei Teilen|Wetter mit Widgets, Landwirt-Modus und Navigation; (?) auch auf den normalen Bildschirmen.
 »@parcel Die Taste (?)|Auf jedem Landwirt-Bildschirm; die Hilfe passt immer auf den Bildschirm.
 »@parcel Fermier-Tutorial|Schritt-für-Schritt-Simulation; die Taste (?) erklärt den Bildschirm.
 »@parcel Krankheitsrisiko je Kultur|Kartoffel, Rebe und Getreide haben eigene Regeln.

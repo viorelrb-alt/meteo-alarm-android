@@ -289,6 +289,10 @@ public final class PlacesActivity extends Activity {
 
 	@Override
 	public void onBackPressed() {
+		if (tour != null && tour.active()) {
+			tour.end();
+			return;
+		}
 		if (ask != null) {
 			// v2.310: Back over the question about the maps is "Not now".
 			askDone(false);
@@ -368,11 +372,11 @@ public final class PlacesActivity extends Activity {
 				}
 			}));
 			hdr.addView(title(Tr.t("Towns", "Localități")), new LinearLayout.LayoutParams(0, -2, 1));
-			hdr.addView(iconBtn("search", Tr.t("Search a town on the map", "Caută o localitate pe hartă"), new Runnable() {
+			hdr.addView(Tour.mark(iconBtn("search", Tr.t("Search a town on the map", "Caută o localitate pe hartă"), new Runnable() {
 				public void run() {
 					showMap();
 				}
-			}));
+			}), "search"));
 			hdr.addView(iconBtn("trash", Tr.t("Select towns to delete", "Selectează localități pentru ștergere"), new Runnable() {
 				public void run() {
 					mode = "select";
@@ -388,6 +392,7 @@ public final class PlacesActivity extends Activity {
 					showList();
 				}
 			});
+			Tour.mark(so, "move");
 			so.setEnabled(list.size() > 1);
 			so.setAlpha(list.size() > 1 ? 1f : 0.38f);
 			hdr.addView(so);
@@ -421,12 +426,15 @@ public final class PlacesActivity extends Activity {
 			inner.addView(rows, new LinearLayout.LayoutParams(flow && !sel ? -2 : -1, -2));
 			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k), lp(-1, -2, 0, 12));
 		}
+		Tour.mark(rows, "rows");
 		// v2.153 (Viorel): the explanation at the bottom of the screen, small like the source line.
+		// v2.354: while selecting on a low screen (a phone on its side) it goes after the list, so the towns keep their room.
+		LinearLayout under = sel && dm.heightPixels / dm.density < 480 ? inner : col;
 		if (mode.equals("list")) {
-			col.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
+			under.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
 					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
 		} else if (sel) {
-			col.addView(note(Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
+			under.addView(note(Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
 					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
 		}
 		if (sel) {
@@ -445,22 +453,23 @@ public final class PlacesActivity extends Activity {
 			bar.setBackground(round(Glass.alpha(cardC, 0.86f), px(32), edge));
 			if (Build.VERSION.SDK_INT >= 21) bar.setElevation(px(6));
 			boolean one = ticked.size() == 1;
-			bar.addView(footBtn("tag", Tr.t("Label", "Etichetă"), one, ink, new Runnable() {
+			bar.addView(Tour.mark(footBtn("tag", Tr.t("Label", "Etichetă"), one, ink, new Runnable() {
 				public void run() {
 					if (ticked.size() == 1) askLabel(ticked.iterator().next());
 				}
-			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), new LinearLayout.LayoutParams(px(132), -2));
+			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), "label"), new LinearLayout.LayoutParams(px(132), -2));
 			boolean ok = ticked.size() > 0 && !allSel;
-			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ticked.size() > 0 ? " (" + ticked.size() + ")" : ""), ok, warnR, new Runnable() {
+			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge") + (ticked.size() > 0 ? " (" + ticked.size() + ")" : ""), ok, warnR, new Runnable() {
 				public void run() {
 					deleteTicked();
 				}
-			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), new LinearLayout.LayoutParams(px(132), -2));
+			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), "delete"), new LinearLayout.LayoutParams(px(132), -2));
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
 			bl.gravity = Gravity.CENTER_HORIZONTAL;
-			bl.setMargins(0, px(8), 0, px(18));
+			bl.setMargins(0, px(8), 0, px(flow ? 18 : HelpButton.ROOM)); // the (?) button stands under it, on a wide screen beside it
 			col.addView(bar, bl);
 		}
+		helpButton();
 		if (highlight != null) {
 			final String h = highlight;
 			highlight = null;
@@ -1221,7 +1230,104 @@ public final class PlacesActivity extends Activity {
 		if ("map".equals(mode)) {
 			if (mapBottom != null) mapBottom.setLayoutParams(bottomLp());
 			placeNear();
-		} else showList();
+		} else {
+			int at = tour != null && tour.active() ? tour.step() : -1;
+			if (at >= 0) tour.drop(); // the page is built again: the help goes on at the same step
+			showList();
+			if (at >= 0) help(at);
+		}
+	}
+
+	// --- v2.354 (Viorel 26.12): the (?) button and the help of the page shown -----------------------------
+
+	private Tour tour;
+	private HelpButton helpBtn;
+
+	/** The (?) at the bottom right of the page just built; hidden while the keyboard is open. */
+	private void helpButton() {
+		helpBtn = HelpButton.add(this, root, dark, new View.OnClickListener() {
+			public void onClick(View v) {
+				Log.i(PlacesActivity.this, "TUTORIAL", "butonul (?) pe localități: " + mode);
+				help(0);
+			}
+		});
+		final HelpButton b = helpBtn;
+		b.setVisibility(keys() ? View.GONE : View.VISIBLE);
+		b.getViewTreeObserver().addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+			public void onGlobalLayout() {
+				if (b.getParent() == null) {
+					root.getViewTreeObserver().removeOnGlobalLayoutListener(this);
+					return;
+				}
+				int v = keys() || tour != null && tour.active() ? View.GONE : View.VISIBLE;
+				if (b.getVisibility() != v) b.setVisibility(v);
+			}
+		});
+	}
+
+	/** The keyboard is open. */
+	private boolean keys() {
+		if (Build.VERSION.SDK_INT >= 30) {
+			android.view.WindowInsets in = root.getRootWindowInsets();
+			return in != null && in.isVisible(android.view.WindowInsets.Type.ime());
+		}
+		android.graphics.Rect r = new android.graphics.Rect();
+		root.getWindowVisibleDisplayFrame(r);
+		return r.height() > 0 && r.height() < getResources().getDisplayMetrics().heightPixels * 0.75f;
+	}
+
+	private static Tour.Step step(String title, String text, String mark) {
+		return new Tour.Step(title, "", text, mark, 0);
+	}
+
+	private List<Tour.Step> helpSteps() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		if (mode.equals("map")) {
+			if (card.getVisibility() == View.VISIBLE) l.add(step(Tr.t("Add", "Adaugă"), Tr.t("The town chosen and its weather. Add puts it at the end of your list.", "Localitatea aleasă și vremea ei. Adaugă o pune la sfârșitul listei tale."), "card"));
+			l.add(step(Tr.t("Search a town", "Caută o localitate"), Tr.t("Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.",
+					"Scrie numele; butonul de lângă el restrânge căutarea la un județ sau o regiune. Poți atinge și un nume de pe hartă."), "search"));
+			l.add(step(Tr.t("Choose the country", "Alege țara"), Tr.t("On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.",
+					"Pe harta de căutare, EU / US schimbă continentul; sub el alegi țara (IT) sau statul (TX). Harta merge la capitală. Scrie numele în limba aplicației sau în cea locală; 5 secunde vezi cum se scrie acolo."), "land"));
+			l.add(step(Tr.t("Map views", "Vederile hărții"), Tr.t("The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.",
+					"Hărțile Parcele, căutare și cutremur arată și ele punctul tău albastru; ⌖ centrează harta pe tine, ≡ alege Hartă sau Satelit și un strat meteo. Cu un strat pornit, legenda și ▶ merg ca pe harta meteo."), "layers"));
+		} else if (mode.equals("select")) {
+			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
+					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor."), "rows"));
+			l.add(step(Tr.t("Label", "Etichetă"), Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă."), "label"));
+			l.add(step(Tr.t("Delete", "Șterge"), Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.") + " " + Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge."), "delete"));
+		} else {
+			l.add(step(Tr.t("Towns", "Localități"), Tr.t("A tap on a town shows its weather on the main screen.", "Atingerea unei localități îi arată vremea pe ecranul principal.") + " "
+					+ Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
+							"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta."), "rows"));
+			if (mode.equals("list")) {
+				l.add(step(Tr.t("Search a town on the map", "Caută o localitate pe hartă"), Tr.t("The magnifier opens the map: there you find a town and add it to the list.", "Lupa deschide harta: acolo găsești o localitate și o adaugi în listă."), "search"));
+				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
+						"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor."), "move"));
+			}
+		}
+		return l;
+	}
+
+	/** Goes through the page shown, from step AT. */
+	private void help(int at) {
+		if (ask != null) return;
+		hideKeys();
+		if (mode.equals("map")) results.setVisibility(View.GONE);
+		tour = new Tour(this, root, dark, helpSteps(), new Tour.Driver() {
+			public void prepare(Tour.Step s, Runnable ready) {
+				ready.run();
+			}
+
+			public android.graphics.RectF rect(Tour.Step s, float bottom) {
+				return null;
+			}
+
+			public void ended() {
+				helpBtn.setVisibility(View.VISIBLE);
+			}
+		});
+		tour.start(at);
+		helpBtn.setVisibility(View.GONE);
 	}
 	private EditText q;
 	/** v2.260: the map's GPS dot, ⌖ and ≡. */
@@ -1291,7 +1397,8 @@ public final class PlacesActivity extends Activity {
 		};
 		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		sl.setMargins(0, px(12), px(16), 0);
-		root.addView(tools.layersButton(px(12), px(16)), sl);
+		map.attPad = px(46); // the (?) button stands at the end of the map's source line
+		root.addView(Tour.mark(tools.layersButton(px(12), px(16)), "layers"), sl);
 		FrameLayout.LayoutParams ml = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		ml.setMargins(0, px(12 + 56), px(16), 0);
 		meFab = tools.meButton();
@@ -1319,7 +1426,7 @@ public final class PlacesActivity extends Activity {
 		// The search box at the bottom (reached with the thumb), the results and the place above it.
 		LinearLayout bottom = new LinearLayout(this);
 		bottom.setOrientation(LinearLayout.VERTICAL);
-		bottom.setPadding(px(16), 0, px(16), px(20));
+		bottom.setPadding(px(16), 0, px(16), px(HelpButton.ROOM)); // the (?) button stands under the search
 		mapBottom = bottom;
 		root.addView(bottom, bottomLp());
 		// v2.310: for 5 seconds, how the name is written in the country's own language.
@@ -1362,14 +1469,15 @@ public final class PlacesActivity extends Activity {
 		card.setBackground(round(Glass.alpha(page, 0.97f), px(22), edge));
 		card.setPadding(px(18), px(16), px(18), px(12));
 		card.setVisibility(View.GONE);
-		bottom.addView(card, lp(-1, -2, 0, 10));
+		bottom.addView(Tour.mark(card, "card"), lp(-1, -2, 0, 10));
 		placeNear();
 		tools.start(); // after the page is whole: a known position comes at once
 		LinearLayout bar = new LinearLayout(this);
 		bar.setGravity(Gravity.CENTER_VERTICAL);
 		bar.setBackground(round(Glass.alpha(page, 0.94f), px(28), edge));
 		bar.setPadding(px(14), 0, px(4), 0);
-		bottom.addView(bar, new LinearLayout.LayoutParams(-1, px(56)));
+		bottom.addView(Tour.mark(bar, "search"), new LinearLayout.LayoutParams(-1, px(56)));
+		helpButton();
 		IconView si = new IconView("search", dim);
 		bar.addView(si, new LinearLayout.LayoutParams(px(28), px(28)));
 		q = new EditText(this);
@@ -1706,7 +1814,7 @@ public final class PlacesActivity extends Activity {
 		root.addView(regionFab, a);
 		FrameLayout.LayoutParams b = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		b.setMargins(0, px(12 + 3 * 56), px(16), 0);
-		root.addView(landFab, b);
+		root.addView(Tour.mark(landFab, "land"), b);
 		ring();
 		landHint();
 		// In landscape with the keyboard open only ≡ stays, so the results have room.
@@ -3035,7 +3143,7 @@ public final class PlacesActivity extends Activity {
 	/** The small explanation at the bottom of the screen. */
 	private TextView note(String t) {
 		TextView v = small(t, 12);
-		v.setPadding(px(20), px(6), px(20), px(14));
+		v.setPadding(px(20), px(6), px(HelpButton.SIZE + 4), px(14)); // the (?) button stands at its right
 		return v;
 	}
 

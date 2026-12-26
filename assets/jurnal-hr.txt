@@ -1,5 +1,6 @@
-Trenutačna verzija: v.2.353 · 26.12.2026
+Trenutačna verzija: v.2.354 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@info Vodič u tri dijela|Vrijeme s widgetima, način poljoprivrednika i navigacija; (?) i na običnim zaslonima.
 »@parcel Gumb (?)|Na svakom zaslonu poljoprivrednika; pomoć uvijek stane na zaslon.
 »@parcel Vodič Fermier|Simulacija korak po korak; gumb (?) objašnjava zaslon.
 »@parcel Rizik od bolesti po kulturi|Krumpir, vinova loza i žitarice imaju vlastita pravila.

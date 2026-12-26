@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.353 · 26.12.2026
+Dabartinė versija: v.2.354 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@info Vadovas iš trijų dalių|Orai su valdikliais, ūkininko režimas ir navigacija; (?) ir įprastuose ekranuose.
 »@parcel Mygtukas (?)|Kiekviename ūkininko ekrane; pagalba visada telpa ekrane.
 »@parcel Fermier mokymas|Simuliacija žingsnis po žingsnio; mygtukas (?) paaiškina ekraną.
 »@parcel Ligų rizika pagal augalą|Bulvės, vynuogės ir javai turi savo taisykles.

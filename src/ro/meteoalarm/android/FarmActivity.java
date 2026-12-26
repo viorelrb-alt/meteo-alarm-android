@@ -349,7 +349,7 @@ public final class FarmActivity extends Activity {
 	/** The tutorial's drawings over the screen; nothing is read or saved. */
 	private void startDemo() {
 		if (demo != null && demo.touring()) return;
-		demo = new DemoPage(this, root, dark, new Runnable() {
+		demo = new DemoPage(this, root, dark, "farmer", new Runnable() {
 			public void run() {
 				finish();
 			}

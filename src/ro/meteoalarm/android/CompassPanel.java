@@ -77,6 +77,7 @@ final class CompassPanel extends View {
 	private int picked = -1;
 	// Where the parts are, for the taps (pixels).
 	private final RectF card = new RectF(), bShare = new RectF(), bTowns = new RectF(), bNav = new RectF(), bClose = new RectF();
+	private final RectF bDial = new RectF(), bValues = new RectF(), bNear = new RectF();
 	private final float[][] marks = new float[3][3];
 	private LocationManager lm;
 	private final LocationListener fix = new LocationListener() {
@@ -103,6 +104,9 @@ final class CompassPanel extends View {
 		setClickable(true);
 		showTowns = Fetcher.prefs(c).getBoolean("compassTowns", true);
 	}
+
+	/** v2.354: the room (px) kept under the window, upright, for the (?) button and the battery. */
+	float low0;
 
 	boolean isOpen() {
 		return open;
@@ -280,6 +284,7 @@ final class CompassPanel extends View {
 		int page = k[0], ink = k[1], dim = k[2], line = k[3], band = k[4], box = k[5], accent = k[10];
 		boolean tablet = Math.min(W, H) / dp >= 600, portrait = H > W;
 		float u = Math.min(W, H) / 1080f * (tablet ? 0.85f : 1f);
+		float low = Math.max(low0, HelpButton.ROOM * dp);
 		int n = Math.min(3, towns.size()), nl = n + (here != null ? 1 : 0);
 		// v5.00 (Viorel, mockup 3-busola): a glass window, the title and X on top, the dial, the
 		// values in a 2×2 grid of cards, the nearby towns (a tap on one picks its mark) and two buttons.
@@ -293,17 +298,18 @@ final class CompassPanel extends View {
 			rw = cw - 2 * pad;
 			float rest = 2 * gh + gg + 40 * u + (nl > 0 ? 56 * u + nl * rowH : 0) + 40 * u + bh + pad;
 			float ch = hb + R * 2.42f + 30 * u + rest;
-			if (ch > H - 2 * m) {
+			if (ch > H - m - low) {
 				// Too high: a smaller dial first.
-				R = Math.max(cw * 0.22f, (H - 2 * m - hb - 30 * u - rest) / 2.42f);
-				ch = Math.min(hb + R * 2.42f + 30 * u + rest, H - 2 * m);
+				R = Math.max(cw * 0.22f, (H - m - low - hb - 30 * u - rest) / 2.42f);
+				ch = Math.min(hb + R * 2.42f + 30 * u + rest, H - m - low);
 			}
-			card.set(m, (H - ch) / 2, m + cw, (H + ch) / 2);
+			float ct = Math.min((H - ch) / 2, H - low - ch);
+			card.set(m, ct, m + cw, ct + ch);
 			dcx = W / 2f;
 			dcy = card.top + hb + R * 1.21f;
 			iy = dcy + R * 1.21f + 30 * u;
 		} else {
-			float ch = H - 2 * m * 0.6f, cw = Math.min(W - 2 * m, ch * (tablet ? 1.6f : 1.9f));
+			float ch = H - 2 * m * 0.6f, cw = Math.min(W - 2 * Math.max(m, HelpButton.SIZE * dp), ch * (tablet ? 1.6f : 1.9f));
 			card.set((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2);
 			R = Math.min((ch - hb - pad) / 2.5f, cw * 0.2f);
 			dcx = card.left + pad + R * 1.2f;
@@ -333,6 +339,9 @@ final class CompassPanel extends View {
 		bClose.set(card.right - pad + 10 * u - 2 * xr, card.top + 36 * u, card.right - pad + 10 * u, card.top + 36 * u + 2 * xr);
 		Glass.drawClose(c, p, bClose.centerX(), bClose.centerY(), xr, dark);
 		dial(c, dcx, dcy, R, u, ink, dim, line, box, accent, band);
+		bDial.set(dcx - R * 1.2f, dcy - R * 1.2f, dcx + R * 1.2f, dcy + R * 1.2f);
+		bValues.set(x0, iy, x0 + rw, iy + 2 * gh + gg);
+		bNear.setEmpty();
 		if (showTowns) marks(c, dcx, dcy, R, u, page, box, accent, band, W);
 		else for (float[] mk : marks) mk[2] = 0;
 		// The values: a 2×2 grid of cards.
@@ -360,6 +369,7 @@ final class CompassPanel extends View {
 			text(c, Tr.t("NEARBY TOWNS", "LOCALITĂȚI APROPIATE"), x0, ly + 14 * u, Math.min(32 * u, rowH * 0.42f), accent, true, Paint.Align.LEFT);
 			float y0 = ly + (portrait ? 56 : 50) * u * Math.min(1, rowH / (76 * u));
 			float fs = rowH * 0.44f;
+			bNear.set(x0 - 14 * u, ly - 6 * u, x0 + rw + 14 * u, y0 + nl * rowH);
 			for (int j = 0; j < nl; j++) {
 				int i = here != null ? j - 1 : j;
 				Town t = i < 0 ? here : towns.get(i);
@@ -618,6 +628,31 @@ final class CompassPanel extends View {
 		int r = (int) (((a >> 16) & 255) * (1 - f) + ((b >> 16) & 255) * f), g = (int) (((a >> 8) & 255) * (1 - f) + ((b >> 8) & 255) * f),
 				bl = (int) ((a & 255) * (1 - f) + (b & 255) * f);
 		return 0xFF000000 | (r << 16) | (g << 8) | bl;
+	}
+
+	// --- v2.354 (Viorel 26.12): the help of the (?) button -------------------------------------------
+
+	List<Tour.Step> helpSteps() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		l.add(new Tour.Step(Tr.t("Compass", "Busolă"), "", Tr.t("The dial turns with the phone: at the top is the direction you are facing. The coloured houses are the nearest towns.",
+				"Cadranul se rotește odată cu telefonul: sus e direcția spre care privești. Căsuțele colorate sunt localitățile cele mai apropiate."), "dial", 0));
+		l.add(new Tour.Step(Tr.t("Your position", "Poziția ta"), "", Tr.t("Your direction, how exact the GPS is and your coordinates. The compass works without internet too.",
+				"Direcția ta, cât de exact e GPS-ul și coordonatele. Busola merge și fără internet."), "values", 0));
+		if (!bNear.isEmpty()) l.add(new Tour.Step(Tr.t("Nearby towns", "Localități din apropiere"), "", Tr.t("The town you are in (grey) and the nearest ones, each with its distance and direction. A tap on one shows it on the dial.",
+				"Localitatea în care ești (gri) și cele mai apropiate, fiecare cu distanța și direcția ei. Atingerea uneia o arată pe cadran."), "near", 0));
+		l.add(new Tour.Step(Tr.t("Bottom buttons", "Butoanele de jos"), "", Tr.t("Share sends your place with a picture of the compass; Towns shows or hides the houses on the dial; NAVIGATION opens the map for emergencies.",
+				"Partajare trimite locul tău cu o poză a busolei; Localități arată sau ascunde căsuțele de pe cadran; NAVIGARE deschide harta pentru urgențe."), "buttons", 0));
+		return l;
+	}
+
+	/** The part M in this view (empty when it is not drawn). */
+	RectF helpPart(String m) {
+		if (m.equals("dial")) return new RectF(bDial);
+		if (m.equals("values")) return new RectF(bValues);
+		if (m.equals("near")) return new RectF(bNear);
+		RectF r = new RectF(bShare);
+		r.union(bNav);
+		return r;
 	}
 
 	// --- Taps --------------------------------------------------------------------------------

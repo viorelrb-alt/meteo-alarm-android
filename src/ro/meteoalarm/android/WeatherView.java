@@ -434,7 +434,7 @@ final class WeatherView extends View {
 	}
 
 	/** The band is used only in portrait on a phone. */
-	private int bandUsed() {
+	int bandUsed() {
 		return bandPx > 0 && getWidth() < getHeight() && !screen.tablet ? bandPx : 0;
 	}
 
