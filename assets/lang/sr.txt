@@ -2491,3 +2491,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Мој траг · 1 тачка
 Trail: 1 point	Траг: 1 тачка
 Trail: 1 point · last %s	Траг: 1 тачка · последња %s
+Sources and licences	Извори и лиценце
+The data, maps, icons, font and methods the app uses.	Подаци, карте, иконе, фонт и методе које апликација користи.
+Weather	Време
+Warnings	Упозорења
+Maps and places	Карте и места
+Icons and font	Иконе и фонт
+Calculation methods	Методе прорачуна
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Прогноза, полен, квалитет ваздуха, прошло време. Полен и ваздух: подаци Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Резервна прогноза када је Open-Meteo преоптерећен.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Званична упозорења у Европи. Могућа су кашњења: најновија су на meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	САД: упозорења и извештаји о торнадима, граду и ветру. Јавно власништво.
+United States: drought, in farmer mode. Courtesy of NDMC.	САД: суша, у режиму пољопривредника. Љубазношћу NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Земљотреси у Европи и околини. Вредности су прелиминарне.
+Earthquakes in the United States. Public domain.	Земљотреси у САД. Јавно власништво.
+National institutes, asked first in their country.	Национални институти, у својој земљи питају се први.
+Street maps, search, place names and routes.	Уличне карте, претрага, називи места и руте.
+Localities, buildings and the saved maps.	Насеља, зграде и сачуване карте.
+Satellite view and light maps.	Сателитски приказ и светле карте.
+Checks of the localities' positions.	Провера положаја насеља.
+Countries, regions and capitals. Public domain.	Државе, регије и главни градови. Јавно власништво.
+Localities of Romania.	Насеља у Румунији.
+Relief on the emergency map.	Рељеф на карти за хитне случајеве.
+Classic weather icons, free vectors.	Класичне иконе времена, бесплатни вектори.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Иконе Сјајне, Равне, Реалистичне, Атмосферске и Контура, направљене уз Gemini и прилагођене.
+The text of the app.	Текст апликације.
+Evapotranspiration (ET0), for the water in the soil.	Евапотранспирација (ET0), за воду у земљишту.
+ET0 when the forecast has none.	ET0 када је прогноза нема.
+Wet-bulb temperature, for spraying.	Температура влажног термометра, за прскање.
+Dew point, for wet leaves.	Тачка росе, за мокро лишће.
+About the app, its sources and licences, and what's new.	О апликацији, њеним изворима и лиценцама и новостима.
+Sources and licences: ⚙︎ › About.	Извори и лиценце: ⚙︎ › О апликацији.

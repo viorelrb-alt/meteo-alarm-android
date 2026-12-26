@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Мій слід · 1 точка
 Trail: 1 point	Слід: 1 точка
 Trail: 1 point · last %s	Слід: 1 точка · остання %s
+Sources and licences	Джерела та ліцензії
+The data, maps, icons, font and methods the app uses.	Дані, карти, значки, шрифт і методи, які використовує застосунок.
+Weather	Погода
+Warnings	Попередження
+Maps and places	Карти та місця
+Icons and font	Значки та шрифт
+Calculation methods	Методи розрахунку
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Прогноз, пилок, якість повітря, минула погода. Пилок і повітря: дані Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Резервний прогноз, коли Open-Meteo перевантажений.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Офіційні попередження в Європі. Можливі затримки: найновіші — на meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	США: попередження та повідомлення про торнадо, град і вітер. Суспільне надбання.
+United States: drought, in farmer mode. Courtesy of NDMC.	США: посуха, у режимі фермера. З люб’язного дозволу NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Землетруси в Європі та довкола. Значення попередні.
+Earthquakes in the United States. Public domain.	Землетруси в США. Суспільне надбання.
+National institutes, asked first in their country.	Національні інститути, у своїй країні запитуються першими.
+Street maps, search, place names and routes.	Карти вулиць, пошук, назви місць і маршрути.
+Localities, buildings and the saved maps.	Населені пункти, будівлі та збережені карти.
+Satellite view and light maps.	Супутниковий вигляд і світлі карти.
+Checks of the localities' positions.	Перевірка розташування населених пунктів.
+Countries, regions and capitals. Public domain.	Країни, регіони та столиці. Суспільне надбання.
+Localities of Romania.	Населені пункти Румунії.
+Relief on the emergency map.	Рельєф на аварійній карті.
+Classic weather icons, free vectors.	Класичні значки погоди, безкоштовні вектори.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Значки Глянцеві, Пласкі, Реалістичні, Атмосферні та Контурні, створені з Gemini та доопрацьовані.
+The text of the app.	Текст застосунку.
+Evapotranspiration (ET0), for the water in the soil.	Евапотранспірація (ET0), для води в ґрунті.
+ET0 when the forecast has none.	ET0, коли в прогнозі її немає.
+Wet-bulb temperature, for spraying.	Температура вологого термометра, для обприскування.
+Dew point, for wet leaves.	Точка роси, для мокрого листя.
+About the app, its sources and licences, and what's new.	Про застосунок, його джерела та ліцензії й новини.
+Sources and licences: ⚙︎ › About.	Джерела та ліцензії: ⚙︎ › Про застосунок.

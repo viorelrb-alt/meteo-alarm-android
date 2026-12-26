@@ -1,5 +1,6 @@
-Nuværende version: v.2.348 · 26.12.2026
+Nuværende version: v.2.349 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@about Kilder og licenser|Under „Om“, knappen „Åbn“.
 »@parcel Behandlingsfrist|Efter en behandling viser marken, hvornår du tidligst må høste.
 »@map Mit spor|Et punkt hvert 10. minut.
 »@map Guidet tilbagevenden|Tilbage ad dit eget spor.

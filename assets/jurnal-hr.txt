@@ -1,5 +1,6 @@
-Trenutačna verzija: v.2.348 · 26.12.2026
+Trenutačna verzija: v.2.349 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@about Izvori i licencije|U „O aplikaciji“, gumb „Otvori“.
 »@parcel Karenca|Nakon tretiranja parcela pokazuje do kada ne žeti.
 »@map Moj trag|Točka svakih 10 minuta.
 »@map Vođeni povratak|Natrag svojim tragom.

@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.348 · 26.12.2026
+Geçerli sürüm: v.2.349 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@about Kaynaklar ve lisanslar|„Hakkında“ içinde, „Aç“ düğmesi.
 »@parcel Bekleme süresi|İlaçlamadan sonra parsel, ne zamana kadar hasat edilmeyeceğini gösterir.
 »@map İzim|Her 10 dakikada bir nokta.
 »@map Yönlendirmeli dönüş|Kendi izinden geri.

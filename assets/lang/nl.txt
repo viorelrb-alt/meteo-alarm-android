@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mijn spoor · 1 punt
 Trail: 1 point	Spoor: 1 punt
 Trail: 1 point · last %s	Spoor: 1 punt · laatste %s
+Sources and licences	Bronnen en licenties
+The data, maps, icons, font and methods the app uses.	De gegevens, kaarten, pictogrammen, het lettertype en de methoden van de app.
+Weather	Weer
+Warnings	Waarschuwingen
+Maps and places	Kaarten en plaatsen
+Icons and font	Pictogrammen en lettertype
+Calculation methods	Berekeningsmethoden
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Verwachting, pollen, luchtkwaliteit, weer uit het verleden. Pollen en lucht: Copernicus-gegevens.
+Reserve forecast, when Open-Meteo is overloaded.	Reserveverwachting, als Open-Meteo overbelast is.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Officiële waarschuwingen in Europa. Vertraging is mogelijk: de nieuwste staan op meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	VS: waarschuwingen en meldingen van tornado’s, hagel en wind. Publiek domein.
+United States: drought, in farmer mode. Courtesy of NDMC.	VS: droogte, in de boerenmodus. Met dank aan het NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Aardbevingen in en rond Europa. De waarden zijn voorlopig.
+Earthquakes in the United States. Public domain.	Aardbevingen in de VS. Publiek domein.
+National institutes, asked first in their country.	Nationale instituten, in eigen land als eerste geraadpleegd.
+Street maps, search, place names and routes.	Stratenkaarten, zoeken, plaatsnamen en routes.
+Localities, buildings and the saved maps.	Plaatsen, gebouwen en de opgeslagen kaarten.
+Satellite view and light maps.	Satellietweergave en lichte kaarten.
+Checks of the localities' positions.	Controle van de posities van de plaatsen.
+Countries, regions and capitals. Public domain.	Landen, regio’s en hoofdsteden. Publiek domein.
+Localities of Romania.	Plaatsen in Roemenië.
+Relief on the emergency map.	Reliëf op de noodkaart.
+Classic weather icons, free vectors.	Klassieke weerpictogrammen, gratis vectoren.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Pictogrammen Glanzend, Plat, Realistisch, Sfeervol en Omtrek, gemaakt met Gemini en aangepast.
+The text of the app.	De tekst van de app.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiratie (ET0), voor het water in de bodem.
+ET0 when the forecast has none.	ET0 als de verwachting die niet heeft.
+Wet-bulb temperature, for spraying.	Natteboltemperatuur, voor het spuiten.
+Dew point, for wet leaves.	Dauwpunt, voor natte bladeren.
+About the app, its sources and licences, and what's new.	Over de app, de bronnen en licenties en wat er nieuw is.
+Sources and licences: ⚙︎ › About.	Bronnen en licenties: ⚙︎ › Over.

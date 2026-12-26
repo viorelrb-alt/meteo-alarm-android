@@ -1,5 +1,6 @@
-Versión actual: v.2.348 · 26.12.2026
+Versión actual: v.2.349 · 26.12.2026
 » En resumen, lo que trae esta versión:
+»@about Fuentes y licencias|En «Acerca de», botón «Abrir».
 »@parcel Plazo de seguridad|Tras un tratamiento la parcela muestra hasta cuándo no cosechar.
 »@map Mi rastro|Un punto cada 10 minutos.
 »@map Regreso guiado|De vuelta por tu propio rastro.

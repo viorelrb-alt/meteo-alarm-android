@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	It-traċċa tiegħi · 1 punt
 Trail: 1 point	Traċċa: 1 punt
 Trail: 1 point · last %s	Traċċa: 1 punt · l-aħħar %s
+Sources and licences	Sorsi u liċenzji
+The data, maps, icons, font and methods the app uses.	Id-data, il-mapep, l-ikoni, il-font u l-metodi li tuża l-app.
+Weather	It-temp
+Warnings	Twissijiet
+Maps and places	Mapep u postijiet
+Icons and font	Ikoni u font
+Calculation methods	Metodi ta’ kalkolu
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Tbassir, polline, kwalità tal-arja, temp li għadda. Polline u arja: data ta’ Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Tbassir ta’ riżerva, meta Open-Meteo jkun mgħobbi żżejjed.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Twissijiet uffiċjali fl-Ewropa. Jista’ jkun hemm dewmien: l-aktar ġodda huma fuq meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	Stati Uniti: twissijiet u rapporti ta’ tornadoes, silġ u riħ. Dominju pubbliku.
+United States: drought, in farmer mode. Courtesy of NDMC.	Stati Uniti: nixfa, fil-modalità tal-bidwi. Bil-korteżija tal-NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Terremoti fl-Ewropa u madwarha. Il-valuri huma preliminari.
+Earthquakes in the United States. Public domain.	Terremoti fl-Istati Uniti. Dominju pubbliku.
+National institutes, asked first in their country.	Istituti nazzjonali, mistoqsija l-ewwel f’pajjiżhom.
+Street maps, search, place names and routes.	Mapep tat-toroq, tiftix, ismijiet ta’ postijiet u rotot.
+Localities, buildings and the saved maps.	Lokalitajiet, bini u l-mapep issejvjati.
+Satellite view and light maps.	Veduta bis-satellita u mapep ċari.
+Checks of the localities' positions.	Verifika tal-pożizzjonijiet tal-lokalitajiet.
+Countries, regions and capitals. Public domain.	Pajjiżi, reġjuni u kapitali. Dominju pubbliku.
+Localities of Romania.	Lokalitajiet tar-Rumanija.
+Relief on the emergency map.	Riljiev fuq il-mappa ta’ emerġenza.
+Classic weather icons, free vectors.	Ikoni klassiċi tat-temp, vettori b’xejn.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ikoni Leqqiena, Ċatti, Realistiċi, Atmosferiċi u Kontorn, magħmula b’Gemini u adattati.
+The text of the app.	It-test tal-app.
+Evapotranspiration (ET0), for the water in the soil.	Evapotraspirazzjoni (ET0), għall-ilma fil-ħamrija.
+ET0 when the forecast has none.	ET0 meta t-tbassir ma jkollux.
+Wet-bulb temperature, for spraying.	Temperatura tal-bozza mxarrba, għall-bexx.
+Dew point, for wet leaves.	Punt tan-nida, għall-weraq imxarrab.
+About the app, its sources and licences, and what's new.	Dwar l-app, is-sorsi u l-liċenzji tagħha, u x’hemm ġdid.
+Sources and licences: ⚙︎ › About.	Sorsi u liċenzji: ⚙︎ › Dwar.

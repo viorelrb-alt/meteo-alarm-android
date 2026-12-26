@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.348 · 26.12.2026
+Jelenlegi verzió: v.2.349 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@about Források és licencek|A „Névjegy” alatt, „Megnyitás” gomb.
 »@parcel Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.
 »@map Nyomvonalam|Pont 10 percenként.
 »@map Vezetett visszaút|Vissza a saját nyomodon.

@@ -1,5 +1,6 @@
-Current version: v.2.348 · 26.12.2026
+Current version: v.2.349 · 26.12.2026
 » In short, what this version brings:
+»@about Sources and licences|In “About”, the “Open” button.
 »@parcel Pre-harvest interval|After a treatment the parcel shows until when not to harvest.
 »@map My trail|A point every 10 minutes.
 »@map Guided return|Back along your own trail.

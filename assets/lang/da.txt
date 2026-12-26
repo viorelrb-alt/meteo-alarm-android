@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mit spor · 1 punkt
 Trail: 1 point	Spor: 1 punkt
 Trail: 1 point · last %s	Spor: 1 punkt · sidste %s
+Sources and licences	Kilder og licenser
+The data, maps, icons, font and methods the app uses.	Data, kort, ikoner, skrifttype og metoder, som appen bruger.
+Weather	Vejret
+Warnings	Varsler
+Maps and places	Kort og steder
+Icons and font	Ikoner og skrifttype
+Calculation methods	Beregningsmetoder
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Prognose, pollen, luftkvalitet, tidligere vejr. Pollen og luft: Copernicus-data.
+Reserve forecast, when Open-Meteo is overloaded.	Reserveprognose, når Open-Meteo er overbelastet.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Officielle varsler i Europa. Der kan være forsinkelser: de nyeste er på meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: varsler og meldinger om tornadoer, hagl og vind. Offentlig ejendom.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: tørke, i landmandstilstand. Med tilladelse fra NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Jordskælv i og omkring Europa. Værdierne er foreløbige.
+Earthquakes in the United States. Public domain.	Jordskælv i USA. Offentlig ejendom.
+National institutes, asked first in their country.	Nationale institutter, spurgt først i deres eget land.
+Street maps, search, place names and routes.	Gadekort, søgning, stednavne og ruter.
+Localities, buildings and the saved maps.	Byer, bygninger og de gemte kort.
+Satellite view and light maps.	Satellitvisning og lyse kort.
+Checks of the localities' positions.	Kontrol af byernes placering.
+Countries, regions and capitals. Public domain.	Lande, regioner og hovedstæder. Offentlig ejendom.
+Localities of Romania.	Byer i Rumænien.
+Relief on the emergency map.	Relief på nødkortet.
+Classic weather icons, free vectors.	Klassiske vejrikoner, gratis vektorer.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ikonerne Blank, Flad, Realistisk, Atmosfærisk og Kontur, lavet med Gemini og tilpasset.
+The text of the app.	Appens tekst.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiration (ET0), til vandet i jorden.
+ET0 when the forecast has none.	ET0, når prognosen ikke har den.
+Wet-bulb temperature, for spraying.	Vådtemperatur, til sprøjtning.
+Dew point, for wet leaves.	Dugpunkt, til våde blade.
+About the app, its sources and licences, and what's new.	Om appen, dens kilder og licenser og nyheder.
+Sources and licences: ⚙︎ › About.	Kilder og licenser: ⚙︎ › Om.

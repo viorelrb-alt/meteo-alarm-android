@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	O meu trilho · 1 ponto
 Trail: 1 point	Trilho: 1 ponto
 Trail: 1 point · last %s	Trilho: 1 ponto · último %s
+Sources and licences	Fontes e licenças
+The data, maps, icons, font and methods the app uses.	Os dados, mapas, ícones, tipo de letra e métodos que a aplicação usa.
+Weather	Tempo
+Warnings	Avisos
+Maps and places	Mapas e locais
+Icons and font	Ícones e tipo de letra
+Calculation methods	Métodos de cálculo
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Previsão, pólen, qualidade do ar, tempo passado. Pólen e ar: dados Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Previsão de reserva, quando o Open-Meteo está sobrecarregado.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Avisos oficiais na Europa. Podem existir atrasos: os mais recentes estão em meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	EUA: avisos e relatos de tornados, granizo e vento. Domínio público.
+United States: drought, in farmer mode. Courtesy of NDMC.	EUA: seca, no modo agricultor. Cortesia do NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Sismos na Europa e arredores. Os valores são preliminares.
+Earthquakes in the United States. Public domain.	Sismos nos EUA. Domínio público.
+National institutes, asked first in their country.	Institutos nacionais, consultados primeiro no seu país.
+Street maps, search, place names and routes.	Mapas de ruas, pesquisa, nomes de locais e percursos.
+Localities, buildings and the saved maps.	Localidades, edifícios e mapas guardados.
+Satellite view and light maps.	Vista de satélite e mapas claros.
+Checks of the localities' positions.	Verificação das posições das localidades.
+Countries, regions and capitals. Public domain.	Países, regiões e capitais. Domínio público.
+Localities of Romania.	Localidades da Roménia.
+Relief on the emergency map.	Relevo no mapa de emergência.
+Classic weather icons, free vectors.	Ícones do tempo clássicos, vetores gratuitos.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ícones Brilhante, Plano, Realista, Atmosférico e Contorno, criados com Gemini e adaptados.
+The text of the app.	O texto da aplicação.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiração (ET0), para a água no solo.
+ET0 when the forecast has none.	ET0 quando a previsão não a tem.
+Wet-bulb temperature, for spraying.	Temperatura de bolbo húmido, para pulverizar.
+Dew point, for wet leaves.	Ponto de orvalho, para folhas molhadas.
+About the app, its sources and licences, and what's new.	Sobre a aplicação, as suas fontes e licenças e as novidades.
+Sources and licences: ⚙︎ › About.	Fontes e licenças: ⚙︎ › Acerca de.

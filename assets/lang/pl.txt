@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mój ślad · 1 punkt
 Trail: 1 point	Ślad: 1 punkt
 Trail: 1 point · last %s	Ślad: 1 punkt · ostatni %s
+Sources and licences	Źródła i licencje
+The data, maps, icons, font and methods the app uses.	Dane, mapy, ikony, czcionka i metody używane przez aplikację.
+Weather	Pogoda
+Warnings	Ostrzeżenia
+Maps and places	Mapy i miejsca
+Icons and font	Ikony i czcionka
+Calculation methods	Metody obliczeń
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Prognoza, pyłki, jakość powietrza, pogoda z przeszłości. Pyłki i powietrze: dane Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Prognoza zapasowa, gdy Open-Meteo jest przeciążone.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Oficjalne ostrzeżenia w Europie. Możliwe są opóźnienia: najnowsze są na meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: ostrzeżenia i raporty o tornadach, gradzie i wietrze. Domena publiczna.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: susza, w trybie rolnika. Dzięki uprzejmości NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Trzęsienia ziemi w Europie i okolicy. Wartości są wstępne.
+Earthquakes in the United States. Public domain.	Trzęsienia ziemi w USA. Domena publiczna.
+National institutes, asked first in their country.	Krajowe instytuty, pytane w swoim kraju jako pierwsze.
+Street maps, search, place names and routes.	Mapy ulic, wyszukiwanie, nazwy miejsc i trasy.
+Localities, buildings and the saved maps.	Miejscowości, budynki i zapisane mapy.
+Satellite view and light maps.	Widok satelitarny i jasne mapy.
+Checks of the localities' positions.	Sprawdzanie położenia miejscowości.
+Countries, regions and capitals. Public domain.	Państwa, regiony i stolice. Domena publiczna.
+Localities of Romania.	Miejscowości w Rumunii.
+Relief on the emergency map.	Rzeźba terenu na mapie awaryjnej.
+Classic weather icons, free vectors.	Klasyczne ikony pogody, darmowe wektory.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ikony Błyszczące, Płaskie, Realistyczne, Nastrojowe i Kontur, stworzone z Gemini i dostosowane.
+The text of the app.	Tekst aplikacji.
+Evapotranspiration (ET0), for the water in the soil.	Ewapotranspiracja (ET0), dla wody w glebie.
+ET0 when the forecast has none.	ET0, gdy prognoza jej nie podaje.
+Wet-bulb temperature, for spraying.	Temperatura mokrego termometru, do oprysków.
+Dew point, for wet leaves.	Punkt rosy, dla mokrych liści.
+About the app, its sources and licences, and what's new.	O aplikacji, jej źródłach i licencjach oraz nowościach.
+Sources and licences: ⚙︎ › About.	Źródła i licencje: ⚙︎ › O aplikacji.
