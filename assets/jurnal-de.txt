@@ -1,5 +1,6 @@
-Aktuelle Version: v.2.348 · 26.12.2026
+Aktuelle Version: v.2.349 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@about Quellen und Lizenzen|Unter „Über“, Taste „Öffnen“.
 »@parcel Wartezeit|Nach einer Behandlung zeigt die Parzelle, bis wann nicht geerntet wird.
 »@map Meine Spur|Alle 10 Minuten ein Punkt.
 »@map Geführte Rückkehr|Zurück auf deiner eigenen Spur.

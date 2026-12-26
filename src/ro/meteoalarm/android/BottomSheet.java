@@ -240,7 +240,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 				sizer.show(new SizeOverlay.Listener() {
 					public void sized(float s, boolean save) {
 						if (sized) text.setTextSize(16 * s);
-						if (sized && rich.getVisibility() == VISIBLE) buildNews(newsLog, newsIcons, s);
+						if (sized && side != null) for (int k = 0; k < side.getChildCount(); k++) ((TextView) side.getChildAt(k)).setTextSize(16 * s);
+						else if (sized && rich.getVisibility() == VISIBLE) buildNews(newsLog, newsIcons, s);
 					}
 				});
 			}
@@ -393,7 +394,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		size.setBackground(shape(bg, line, 22 * dp, dp, false));
 		size.setTextColor(ink);
 		// v2.288 (Viorel, A54 11.12: the text above the card unreadable): the colours of "Ce e nou" are chosen when it is built, so a change of theme builds it again.
-		if (rich != null && newsLog != null && rich.getVisibility() == VISIBLE) buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
+		if (rich != null && side == null && newsLog != null && rich.getVisibility() == VISIBLE) buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
 	}
 
 	/** The text-size bar over every window (made by MainActivity). */
@@ -463,6 +464,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		text.setText(msg);
 		text.setVisibility(VISIBLE);
 		rich.setVisibility(GONE);
+		side = null;
 		scroll.scrollTo(0, 0);
 		scroll.getLayoutParams().height = LayoutParams.WRAP_CONTENT;
 		scroll.requestLayout();
@@ -528,6 +530,37 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		note.setVisibility(VISIBLE);
 	}
 
+	/** v2.349: after show, PARTS side by side instead of the text (one part: a plain column). */
+	void columns(CharSequence[] parts) {
+		Context c = getContext();
+		float z = sized ? TextSize.get(c) : 1;
+		text.setVisibility(GONE);
+		rich.removeAllViews();
+		rich.setVisibility(VISIBLE);
+		side = new LinearLayout(c);
+		side.setBaselineAligned(false);
+		for (int k = 0; k < parts.length; k++) {
+			TextView t = new TextView(c);
+			t.setTypeface(Fonts.reg(c));
+			t.setTextSize(16 * z);
+			t.setLineSpacing(0, 1.15f);
+			t.setTextColor(ro.meteoalarm.android.core.Theme.dim(dark));
+			t.setText(parts[k]);
+			LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1);
+			if (k > 0) p.leftMargin = (int) (24 * dp);
+			side.addView(t, p);
+		}
+		rich.addView(side, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+	}
+
+	/** The columns of columns() while they show (null otherwise). */
+	private LinearLayout side;
+
+	/** Takes the box of note() away (the change log is shown in the same window). */
+	void noNote() {
+		note.setVisibility(GONE);
+	}
+
 	/** A button on the left of the row (after show, which removes it). */
 	void setLeft(String label, Runnable action) {
 		left.setText(label);
@@ -543,6 +576,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		text.setText(msg);
 		text.setVisibility(VISIBLE);
 		rich.setVisibility(GONE);
+		side = null;
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();
 	}
@@ -574,6 +608,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	private void buildNews(String log, Icons icons, float z) {
 		newsLog = log;
 		newsIcons = icons;
+		side = null;
 		String[] blocks = log.split("\n\\s*\n");
 		String[] first = blocks[0].split("\n");
 		if (first.length < 2 || !first[1].startsWith("» ")) {

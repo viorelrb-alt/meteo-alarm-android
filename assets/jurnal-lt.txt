@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.348 · 26.12.2026
+Dabartinė versija: v.2.349 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@about Šaltiniai ir licencijos|Skiltyje „Apie“, mygtukas „Atidaryti“.
 »@parcel Laukimo laikas|Po purškimo sklypas rodo, iki kada neimti derliaus.
 »@map Mano pėdsakas|Taškas kas 10 minučių.
 »@map Vedamas grįžimas|Atgal savo pėdsaku.

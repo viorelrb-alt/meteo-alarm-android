@@ -2491,3 +2491,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	İzim · 1 nokta
 Trail: 1 point	İz: 1 nokta
 Trail: 1 point · last %s	İz: 1 nokta · son %s
+Sources and licences	Kaynaklar ve lisanslar
+The data, maps, icons, font and methods the app uses.	Uygulamanın kullandığı veriler, haritalar, simgeler, yazı tipi ve yöntemler.
+Weather	Hava durumu
+Warnings	Uyarılar
+Maps and places	Haritalar ve yerler
+Icons and font	Simgeler ve yazı tipi
+Calculation methods	Hesaplama yöntemleri
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Tahmin, polen, hava kalitesi, geçmiş hava. Polen ve hava: Copernicus verileri.
+Reserve forecast, when Open-Meteo is overloaded.	Open-Meteo aşırı yüklendiğinde yedek tahmin.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Avrupa’daki resmî uyarılar. Gecikme olabilir: en yenileri meteoalarm.org adresindedir.
+United States: warnings and tornado, hail and wind reports. Public domain.	ABD: uyarılar ve hortum, dolu ve rüzgâr raporları. Kamu malı.
+United States: drought, in farmer mode. Courtesy of NDMC.	ABD: çiftçi modunda kuraklık. NDMC’nin izniyle.
+Earthquakes in Europe and around. The values are preliminary.	Avrupa ve çevresindeki depremler. Değerler ön bilgidir.
+Earthquakes in the United States. Public domain.	ABD’deki depremler. Kamu malı.
+National institutes, asked first in their country.	Ulusal enstitüler, kendi ülkelerinde ilk onlara sorulur.
+Street maps, search, place names and routes.	Sokak haritaları, arama, yer adları ve rotalar.
+Localities, buildings and the saved maps.	Yerleşimler, binalar ve kaydedilen haritalar.
+Satellite view and light maps.	Uydu görünümü ve açık renkli haritalar.
+Checks of the localities' positions.	Yerleşimlerin konum kontrolü.
+Countries, regions and capitals. Public domain.	Ülkeler, bölgeler ve başkentler. Kamu malı.
+Localities of Romania.	Romanya’daki yerleşimler.
+Relief on the emergency map.	Acil durum haritasında yer şekilleri.
+Classic weather icons, free vectors.	Klasik hava simgeleri, ücretsiz vektörler.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Parlak, Düz, Gerçekçi, Atmosferik ve Kontur simgeleri, Gemini ile yapılıp uyarlandı.
+The text of the app.	Uygulamanın metni.
+Evapotranspiration (ET0), for the water in the soil.	Topraktaki su için evapotranspirasyon (ET0).
+ET0 when the forecast has none.	Tahminde yoksa ET0.
+Wet-bulb temperature, for spraying.	İlaçlama için yaş termometre sıcaklığı.
+Dew point, for wet leaves.	Islak yapraklar için çiy noktası.
+About the app, its sources and licences, and what's new.	Uygulama, kaynakları ve lisansları ile yenilikler.
+Sources and licences: ⚙︎ › About.	Kaynaklar ve lisanslar: ⚙︎ › Hakkında.

@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Minu jälg · 1 punkt
 Trail: 1 point	Jälg: 1 punkt
 Trail: 1 point · last %s	Jälg: 1 punkt · viimane %s
+Sources and licences	Allikad ja litsentsid
+The data, maps, icons, font and methods the app uses.	Andmed, kaardid, ikoonid, kirjatüüp ja meetodid, mida rakendus kasutab.
+Weather	Ilm
+Warnings	Hoiatused
+Maps and places	Kaardid ja kohad
+Icons and font	Ikoonid ja kirjatüüp
+Calculation methods	Arvutusmeetodid
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Prognoos, õietolm, õhukvaliteet, möödunud ilm. Õietolm ja õhk: Copernicuse andmed.
+Reserve forecast, when Open-Meteo is overloaded.	Varuprognoos, kui Open-Meteo on ülekoormatud.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Ametlikud hoiatused Euroopas. Võib esineda viivitusi: uusimad on lehel meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: hoiatused ning tornaado-, rahe- ja tuuleteated. Üldkasutatav.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: põud, talunikurežiimis. NDMC loal.
+Earthquakes in Europe and around. The values are preliminary.	Maavärinad Euroopas ja ümbruses. Väärtused on esialgsed.
+Earthquakes in the United States. Public domain.	Maavärinad USAs. Üldkasutatav.
+National institutes, asked first in their country.	Riiklikud instituudid, oma riigis küsitakse neilt esimesena.
+Street maps, search, place names and routes.	Tänavakaardid, otsing, kohanimed ja marsruudid.
+Localities, buildings and the saved maps.	Asulad, hooned ja salvestatud kaardid.
+Satellite view and light maps.	Satelliitvaade ja heledad kaardid.
+Checks of the localities' positions.	Asulate asukohtade kontroll.
+Countries, regions and capitals. Public domain.	Riigid, piirkonnad ja pealinnad. Üldkasutatav.
+Localities of Romania.	Rumeenia asulad.
+Relief on the emergency map.	Reljeef hädaabikaardil.
+Classic weather icons, free vectors.	Klassikalised ilmaikoonid, tasuta vektorid.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ikoonid Läikiv, Lame, Realistlik, Atmosfääriline ja Kontuur, loodud Geminiga ja kohandatud.
+The text of the app.	Rakenduse tekst.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiratsioon (ET0), mullavee jaoks.
+ET0 when the forecast has none.	ET0, kui prognoosis seda pole.
+Wet-bulb temperature, for spraying.	Märja termomeetri temperatuur, pritsimiseks.
+Dew point, for wet leaves.	Kastepunkt, märgade lehtede jaoks.
+About the app, its sources and licences, and what's new.	Rakendusest, selle allikatest ja litsentsidest ning uudistest.
+Sources and licences: ⚙︎ › About.	Allikad ja litsentsid: ⚙︎ › Teave.

@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Следата ми · 1 точка
 Trail: 1 point	Следа: 1 точка
 Trail: 1 point · last %s	Следа: 1 точка · последна %s
+Sources and licences	Източници и лицензи
+The data, maps, icons, font and methods the app uses.	Данните, картите, иконите, шрифтът и методите в приложението.
+Weather	Време
+Warnings	Предупреждения
+Maps and places	Карти и места
+Icons and font	Икони и шрифт
+Calculation methods	Методи на изчисление
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Прогноза, полени, качество на въздуха, минало време. Полени и въздух: данни от Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Резервна прогноза, когато Open-Meteo е претоварен.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Официални предупреждения в Европа. Възможни са закъснения: най-новите са на meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	САЩ: предупреждения и доклади за торнадо, градушка и вятър. Обществено достояние.
+United States: drought, in farmer mode. Courtesy of NDMC.	САЩ: суша, в режим фермер. С любезното съдействие на NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Земетресения в Европа и около нея. Стойностите са предварителни.
+Earthquakes in the United States. Public domain.	Земетресения в САЩ. Обществено достояние.
+National institutes, asked first in their country.	Националните институти, питани първи в своята страна.
+Street maps, search, place names and routes.	Улични карти, търсене, имена на места и маршрути.
+Localities, buildings and the saved maps.	Населени места, сгради и запазените карти.
+Satellite view and light maps.	Сателитен изглед и светли карти.
+Checks of the localities' positions.	Проверка на позициите на населените места.
+Countries, regions and capitals. Public domain.	Държави, региони и столици. Обществено достояние.
+Localities of Romania.	Населени места в Румъния.
+Relief on the emergency map.	Релеф на аварийната карта.
+Classic weather icons, free vectors.	Класически икони за времето, безплатни вектори.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Икони Лъскави, Плоски, Реалистични, Атмосферни и Контур, създадени с Gemini и адаптирани.
+The text of the app.	Текстът на приложението.
+Evapotranspiration (ET0), for the water in the soil.	Евапотранспирация (ET0), за водата в почвата.
+ET0 when the forecast has none.	ET0, когато прогнозата я няма.
+Wet-bulb temperature, for spraying.	Температура на влажния термометър, за пръскане.
+Dew point, for wet leaves.	Точка на оросяване, за мокрите листа.
+About the app, its sources and licences, and what's new.	За приложението, неговите източници и лицензи и новостите.
+Sources and licences: ⚙︎ › About.	Източници и лицензи: ⚙︎ › Относно.

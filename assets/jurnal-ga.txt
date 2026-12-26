@@ -1,5 +1,6 @@
-Leagan reatha: v.2.348 · 26.12.2026
+Leagan reatha: v.2.349 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@about Foinsí agus ceadúnais|Faoi „Maidir leis“, cnaipe „Oscail“.
 »@parcel Eatramh roimh fhómhar|Tar éis cóireála taispeánann an cheapach cé go dtí nach cóir an fómhar a bhaint.
 »@map Mo rian|Pointe gach 10 nóiméad.
 »@map Filleadh treoraithe|Ar ais ar do rian féin.

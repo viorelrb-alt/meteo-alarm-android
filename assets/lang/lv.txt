@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mana pēda · 1 punkts
 Trail: 1 point	Pēda: 1 punkts
 Trail: 1 point · last %s	Pēda: 1 punkts · pēdējais %s
+Sources and licences	Avoti un licences
+The data, maps, icons, font and methods the app uses.	Dati, kartes, ikonas, fonts un metodes, ko izmanto lietotne.
+Weather	Laikapstākļi
+Warnings	Brīdinājumi
+Maps and places	Kartes un vietas
+Icons and font	Ikonas un fonts
+Calculation methods	Aprēķinu metodes
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Prognoze, ziedputekšņi, gaisa kvalitāte, pagājušie laikapstākļi. Ziedputekšņi un gaiss: Copernicus dati.
+Reserve forecast, when Open-Meteo is overloaded.	Rezerves prognoze, kad Open-Meteo ir pārslogots.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Oficiālie brīdinājumi Eiropā. Iespējama kavēšanās: jaunākie ir vietnē meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	ASV: brīdinājumi un ziņojumi par viesuļiem, krusu un vēju. Publiskais īpašums.
+United States: drought, in farmer mode. Courtesy of NDMC.	ASV: sausums, lauksaimnieka režīmā. Ar NDMC atļauju.
+Earthquakes in Europe and around. The values are preliminary.	Zemestrīces Eiropā un tās apkārtnē. Vērtības ir provizoriskas.
+Earthquakes in the United States. Public domain.	Zemestrīces ASV. Publiskais īpašums.
+National institutes, asked first in their country.	Nacionālie institūti, savā valstī vaicāti pirmie.
+Street maps, search, place names and routes.	Ielu kartes, meklēšana, vietvārdi un maršruti.
+Localities, buildings and the saved maps.	Apdzīvotas vietas, ēkas un saglabātās kartes.
+Satellite view and light maps.	Satelīta skats un gaišas kartes.
+Checks of the localities' positions.	Apdzīvoto vietu atrašanās vietu pārbaude.
+Countries, regions and capitals. Public domain.	Valstis, reģioni un galvaspilsētas. Publiskais īpašums.
+Localities of Romania.	Rumānijas apdzīvotās vietas.
+Relief on the emergency map.	Reljefs avārijas kartē.
+Classic weather icons, free vectors.	Klasiskās laikapstākļu ikonas, bezmaksas vektori.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Spīdīgās, Plakanās, Reālistiskās, Atmosfēriskās un Kontūru ikonas, veidotas ar Gemini un pielāgotas.
+The text of the app.	Lietotnes teksts.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspirācija (ET0), ūdenim augsnē.
+ET0 when the forecast has none.	ET0, ja prognozē tās nav.
+Wet-bulb temperature, for spraying.	Mitrā termometra temperatūra, smidzināšanai.
+Dew point, for wet leaves.	Rasas punkts, slapjām lapām.
+About the app, its sources and licences, and what's new.	Par lietotni, tās avotiem, licencēm un jaunumiem.
+Sources and licences: ⚙︎ › About.	Avoti un licences: ⚙︎ › Par.

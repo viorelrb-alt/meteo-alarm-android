@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Meine Spur · 1 Punkt
 Trail: 1 point	Spur: 1 Punkt
 Trail: 1 point · last %s	Spur: 1 Punkt · zuletzt %s
+Sources and licences	Quellen und Lizenzen
+The data, maps, icons, font and methods the app uses.	Daten, Karten, Symbole, Schrift und Methoden der App.
+Weather	Wetter
+Warnings	Warnungen
+Maps and places	Karten und Orte
+Icons and font	Symbole und Schrift
+Calculation methods	Berechnungsmethoden
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Vorhersage, Pollen, Luftqualität, vergangenes Wetter. Pollen und Luft: Copernicus-Daten.
+Reserve forecast, when Open-Meteo is overloaded.	Ersatzvorhersage, wenn Open-Meteo überlastet ist.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Amtliche Warnungen in Europa. Verzögerungen sind möglich: die neuesten stehen auf meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: Warnungen und Meldungen zu Tornados, Hagel und Wind. Gemeinfrei.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: Dürre, im Landwirt-Modus. Mit freundlicher Genehmigung des NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Erdbeben in und um Europa. Die Werte sind vorläufig.
+Earthquakes in the United States. Public domain.	Erdbeben in den USA. Gemeinfrei.
+National institutes, asked first in their country.	Nationale Institute, in ihrem Land zuerst abgefragt.
+Street maps, search, place names and routes.	Straßenkarten, Suche, Ortsnamen und Routen.
+Localities, buildings and the saved maps.	Orte, Gebäude und die gespeicherten Karten.
+Satellite view and light maps.	Satellitenansicht und helle Karten.
+Checks of the localities' positions.	Prüfung der Lage der Orte.
+Countries, regions and capitals. Public domain.	Länder, Regionen und Hauptstädte. Gemeinfrei.
+Localities of Romania.	Orte in Rumänien.
+Relief on the emergency map.	Relief auf der Notfallkarte.
+Classic weather icons, free vectors.	Klassische Wettersymbole, freie Vektoren.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Symbole Glänzend, Flach, Realistisch, Atmosphärisch und Kontur, mit Gemini erstellt und angepasst.
+The text of the app.	Der Text der App.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiration (ET0), für das Wasser im Boden.
+ET0 when the forecast has none.	ET0, wenn die Vorhersage keine hat.
+Wet-bulb temperature, for spraying.	Feuchtkugeltemperatur, für das Spritzen.
+Dew point, for wet leaves.	Taupunkt, für nasse Blätter.
+About the app, its sources and licences, and what's new.	Über die App, ihre Quellen und Lizenzen und Neuigkeiten.
+Sources and licences: ⚙︎ › About.	Quellen und Lizenzen: ⚙︎ › Über.

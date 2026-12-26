@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Moje stopa · 1 bod
 Trail: 1 point	Stopa: 1 bod
 Trail: 1 point · last %s	Stopa: 1 bod · poslední %s
+Sources and licences	Zdroje a licence
+The data, maps, icons, font and methods the app uses.	Data, mapy, ikony, písmo a metody, které aplikace používá.
+Weather	Počasí
+Warnings	Výstrahy
+Maps and places	Mapy a místa
+Icons and font	Ikony a písmo
+Calculation methods	Výpočetní metody
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Předpověď, pyl, kvalita ovzduší, minulé počasí. Pyl a ovzduší: data Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Záložní předpověď, když je Open-Meteo přetížené.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Oficiální výstrahy v Evropě. Může dojít ke zpoždění: nejnovější jsou na meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: výstrahy a hlášení o tornádech, krupobití a větru. Volné dílo.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: sucho, v režimu farmáře. S laskavým svolením NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Zemětřesení v Evropě a okolí. Hodnoty jsou předběžné.
+Earthquakes in the United States. Public domain.	Zemětřesení v USA. Volné dílo.
+National institutes, asked first in their country.	Národní instituty, dotazované ve své zemi jako první.
+Street maps, search, place names and routes.	Uliční mapy, vyhledávání, názvy míst a trasy.
+Localities, buildings and the saved maps.	Obce, budovy a uložené mapy.
+Satellite view and light maps.	Satelitní zobrazení a světlé mapy.
+Checks of the localities' positions.	Kontrola poloh obcí.
+Countries, regions and capitals. Public domain.	Státy, regiony a hlavní města. Volné dílo.
+Localities of Romania.	Obce v Rumunsku.
+Relief on the emergency map.	Reliéf na nouzové mapě.
+Classic weather icons, free vectors.	Klasické ikony počasí, bezplatné vektory.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ikony Lesklé, Ploché, Realistické, Atmosférické a Obrysové, vytvořené s Gemini a upravené.
+The text of the app.	Text aplikace.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspirace (ET0), pro vodu v půdě.
+ET0 when the forecast has none.	ET0, když ji předpověď nemá.
+Wet-bulb temperature, for spraying.	Teplota vlhkého teploměru, pro postřik.
+Dew point, for wet leaves.	Rosný bod, pro mokré listy.
+About the app, its sources and licences, and what's new.	O aplikaci, jejích zdrojích a licencích a novinkách.
+Sources and licences: ⚙︎ › About.	Zdroje a licence: ⚙︎ › O aplikaci.

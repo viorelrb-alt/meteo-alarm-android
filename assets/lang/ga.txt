@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mo rian · 1 phointe
 Trail: 1 point	Rian: 1 phointe
 Trail: 1 point · last %s	Rian: 1 phointe · an ceann deireanach %s
+Sources and licences	Foinsí agus ceadúnais
+The data, maps, icons, font and methods the app uses.	Na sonraí, léarscáileanna, deilbhíní, cló agus modhanna a úsáideann an aip.
+Weather	Aimsir
+Warnings	Rabhaidh
+Maps and places	Léarscáileanna agus áiteanna
+Icons and font	Deilbhíní agus cló
+Calculation methods	Modhanna ríofa
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Réamhaisnéis, pailin, cáilíocht an aeir, aimsir a bhí ann. Pailin agus aer: sonraí Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Réamhaisnéis chúltaca, nuair atá Open-Meteo rólódáilte.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Rabhaidh oifigiúla san Eoraip. D’fhéadfadh moill a bheith ann: tá na cinn is nuaí ar meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	SAM: rabhaidh agus tuairiscí ar thornádónna, clocha sneachta agus gaoth. Fearann poiblí.
+United States: drought, in farmer mode. Courtesy of NDMC.	SAM: triomach, i mód an fheirmeora. Le caoinchead NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Creathanna talún san Eoraip agus timpeall uirthi. Réamhluachanna iad.
+Earthquakes in the United States. Public domain.	Creathanna talún sna Stáit Aontaithe. Fearann poiblí.
+National institutes, asked first in their country.	Institiúidí náisiúnta, a gceistítear ar dtús ina dtír féin.
+Street maps, search, place names and routes.	Léarscáileanna sráide, cuardach, logainmneacha agus bealaí.
+Localities, buildings and the saved maps.	Bailte, foirgnimh agus na léarscáileanna sábháilte.
+Satellite view and light maps.	Radharc satailíte agus léarscáileanna geala.
+Checks of the localities' positions.	Seiceáil ar shuíomhanna na mbailte.
+Countries, regions and capitals. Public domain.	Tíortha, réigiúin agus príomhchathracha. Fearann poiblí.
+Localities of Romania.	Bailte na Rómáine.
+Relief on the emergency map.	Rilíf ar an léarscáil éigeandála.
+Classic weather icons, free vectors.	Deilbhíní aimsire clasaiceacha, veicteoirí saor in aisce.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Deilbhíní Snasta, Cothrom, Réalaíoch, Atmaisféarach agus Imlíne, déanta le Gemini agus curtha in oiriúint.
+The text of the app.	Téacs na haipe.
+Evapotranspiration (ET0), for the water in the soil.	Galtrasghalú (ET0), don uisce san ithir.
+ET0 when the forecast has none.	ET0 nuair nach bhfuil sé sa réamhaisnéis.
+Wet-bulb temperature, for spraying.	Teocht bolgáin fhliuch, don spraeáil.
+Dew point, for wet leaves.	Drúchtphointe, do dhuilleoga fliucha.
+About the app, its sources and licences, and what's new.	Faoin aip, a foinsí agus a ceadúnais, agus cad atá nua.
+Sources and licences: ⚙︎ › About.	Foinsí agus ceadúnais: ⚙︎ › Faoi.

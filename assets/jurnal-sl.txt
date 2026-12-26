@@ -1,5 +1,6 @@
-Trenutna različica: v.2.348 · 26.12.2026
+Trenutna različica: v.2.349 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@about Viri in licence|V razdelku „O aplikaciji“, gumb „Odpri“.
 »@parcel Karenca|Po škropljenju parcela pokaže, do kdaj ne spravljati pridelka.
 »@map Moja sled|Točka vsakih 10 minut.
 »@map Voden povratek|Nazaj po lastni sledi.

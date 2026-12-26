@@ -1,5 +1,6 @@
-Současná verze: v.2.348 · 26.12.2026
+Současná verze: v.2.349 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@about Zdroje a licence|V části „O aplikaci“, tlačítko „Otevřít“.
 »@parcel Ochranná lhůta|Po ošetření pozemek ukazuje, do kdy nesklízet.
 »@map Moje stopa|Bod každých 10 minut.
 »@map Vedený návrat|Zpět po vlastní stopě.

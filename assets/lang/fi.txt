@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Jälkeni · 1 piste
 Trail: 1 point	Jälki: 1 piste
 Trail: 1 point · last %s	Jälki: 1 piste · viimeisin %s
+Sources and licences	Lähteet ja lisenssit
+The data, maps, icons, font and methods the app uses.	Sovelluksen käyttämät tiedot, kartat, kuvakkeet, fontti ja menetelmät.
+Weather	Sää
+Warnings	Varoitukset
+Maps and places	Kartat ja paikat
+Icons and font	Kuvakkeet ja fontti
+Calculation methods	Laskentamenetelmät
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Ennuste, siitepöly, ilmanlaatu, mennyt sää. Siitepöly ja ilma: Copernicus-tiedot.
+Reserve forecast, when Open-Meteo is overloaded.	Varaennuste, kun Open-Meteo on ylikuormittunut.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Viralliset varoitukset Euroopassa. Viiveet ovat mahdollisia: uusimmat ovat osoitteessa meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	Yhdysvallat: varoitukset sekä tornado-, rae- ja tuuliraportit. Vapaasti käytettävä.
+United States: drought, in farmer mode. Courtesy of NDMC.	Yhdysvallat: kuivuus, viljelijätilassa. NDMC:n luvalla.
+Earthquakes in Europe and around. The values are preliminary.	Maanjäristykset Euroopassa ja lähistöllä. Arvot ovat alustavia.
+Earthquakes in the United States. Public domain.	Maanjäristykset Yhdysvalloissa. Vapaasti käytettävä.
+National institutes, asked first in their country.	Kansalliset laitokset, kysytään ensin omassa maassaan.
+Street maps, search, place names and routes.	Katukartat, haku, paikannimet ja reitit.
+Localities, buildings and the saved maps.	Paikkakunnat, rakennukset ja tallennetut kartat.
+Satellite view and light maps.	Satelliittinäkymä ja vaaleat kartat.
+Checks of the localities' positions.	Paikkakuntien sijaintien tarkistus.
+Countries, regions and capitals. Public domain.	Valtiot, alueet ja pääkaupungit. Vapaasti käytettävä.
+Localities of Romania.	Romanian paikkakunnat.
+Relief on the emergency map.	Korkeuskuvio hätäkartalla.
+Classic weather icons, free vectors.	Klassiset sääkuvakkeet, ilmaiset vektorit.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Kiiltävä, Litteä, Realistinen, Tunnelmallinen ja Ääriviiva, tehty Geminillä ja muokattu.
+The text of the app.	Sovelluksen teksti.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiraatio (ET0), maaperän vettä varten.
+ET0 when the forecast has none.	ET0, kun ennusteessa sitä ei ole.
+Wet-bulb temperature, for spraying.	Märkälämpötila, ruiskutusta varten.
+Dew point, for wet leaves.	Kastepiste, märkiä lehtiä varten.
+About the app, its sources and licences, and what's new.	Tietoja sovelluksesta, sen lähteistä, lisensseistä ja uutuuksista.
+Sources and licences: ⚙︎ › About.	Lähteet ja lisenssit: ⚙︎ › Tietoja.

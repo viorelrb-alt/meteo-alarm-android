@@ -1,5 +1,6 @@
-Huidige versie: v.2.348 · 26.12.2026
+Huidige versie: v.2.349 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@about Bronnen en licenties|Onder „Over”, knop „Openen”.
 »@parcel Wachttijd|Na een behandeling toont het perceel tot wanneer niet geoogst mag worden.
 »@map Mijn spoor|Elke 10 minuten een punt.
 »@map Begeleide terugweg|Terug langs je eigen spoor.

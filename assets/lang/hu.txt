@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Az én nyomvonalam · 1 pont
 Trail: 1 point	Nyomvonal: 1 pont
 Trail: 1 point · last %s	Nyomvonal: 1 pont · utolsó %s
+Sources and licences	Források és licencek
+The data, maps, icons, font and methods the app uses.	Az alkalmazás adatai, térképei, ikonjai, betűtípusa és módszerei.
+Weather	Időjárás
+Warnings	Figyelmeztetések
+Maps and places	Térképek és helyek
+Icons and font	Ikonok és betűtípus
+Calculation methods	Számítási módszerek
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Előrejelzés, pollen, levegőminőség, múltbeli időjárás. Pollen és levegő: Copernicus-adatok.
+Reserve forecast, when Open-Meteo is overloaded.	Tartalék előrejelzés, ha az Open-Meteo túlterhelt.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Hivatalos figyelmeztetések Európában. Késés előfordulhat: a legfrissebbek a meteoalarm.org oldalon vannak.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: figyelmeztetések és tornádó-, jégeső- és széljelentések. Közkincs.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: aszály, gazdálkodó módban. Az NDMC szíves engedélyével.
+Earthquakes in Europe and around. The values are preliminary.	Földrengések Európában és környékén. Az értékek előzetesek.
+Earthquakes in the United States. Public domain.	Földrengések az USA-ban. Közkincs.
+National institutes, asked first in their country.	Nemzeti intézetek, a saját országukban elsőként lekérdezve.
+Street maps, search, place names and routes.	Utcatérképek, keresés, helynevek és útvonalak.
+Localities, buildings and the saved maps.	Települések, épületek és a mentett térképek.
+Satellite view and light maps.	Műholdnézet és világos térképek.
+Checks of the localities' positions.	A települések helyzetének ellenőrzése.
+Countries, regions and capitals. Public domain.	Országok, régiók és fővárosok. Közkincs.
+Localities of Romania.	Románia települései.
+Relief on the emergency map.	Domborzat a vészhelyzeti térképen.
+Classic weather icons, free vectors.	Klasszikus időjárásikonok, ingyenes vektorok.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Fényes, Lapos, Valósághű, Hangulatos és Körvonal ikonok, a Geminivel készítve és átdolgozva.
+The text of the app.	Az alkalmazás szövege.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiráció (ET0), a talaj vizéhez.
+ET0 when the forecast has none.	ET0, ha az előrejelzés nem tartalmazza.
+Wet-bulb temperature, for spraying.	Nedves hőmérséklet, permetezéshez.
+Dew point, for wet leaves.	Harmatpont, a nedves levelekhez.
+About the app, its sources and licences, and what's new.	Az alkalmazásról, forrásairól, licenceiről és az újdonságokról.
+Sources and licences: ⚙︎ › About.	Források és licencek: ⚙︎ › Névjegy.

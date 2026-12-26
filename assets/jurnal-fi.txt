@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.348 · 26.12.2026
+Nykyinen versio: v.2.349 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@about Lähteet ja lisenssit|Kohdassa ”Tietoja”, painike ”Avaa”.
 »@parcel Varoaika|Käsittelyn jälkeen lohko näyttää, mihin asti ei saa korjata.
 »@map Jälkeni|Piste 10 minuutin välein.
 »@map Opastettu paluu|Takaisin omaa jälkeäsi.

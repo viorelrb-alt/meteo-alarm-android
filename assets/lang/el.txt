@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Το ίχνος μου · 1 σημείο
 Trail: 1 point	Ίχνος: 1 σημείο
 Trail: 1 point · last %s	Ίχνος: 1 σημείο · τελευταίο %s
+Sources and licences	Πηγές και άδειες
+The data, maps, icons, font and methods the app uses.	Τα δεδομένα, οι χάρτες, τα εικονίδια, η γραμματοσειρά και οι μέθοδοι της εφαρμογής.
+Weather	Καιρός
+Warnings	Προειδοποιήσεις
+Maps and places	Χάρτες και τόποι
+Icons and font	Εικονίδια και γραμματοσειρά
+Calculation methods	Μέθοδοι υπολογισμού
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Πρόγνωση, γύρη, ποιότητα αέρα, παλαιότερος καιρός. Γύρη και αέρας: δεδομένα Copernicus.
+Reserve forecast, when Open-Meteo is overloaded.	Εφεδρική πρόγνωση, όταν το Open-Meteo είναι υπερφορτωμένο.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Επίσημες προειδοποιήσεις στην Ευρώπη. Πιθανές καθυστερήσεις: οι νεότερες είναι στο meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	ΗΠΑ: προειδοποιήσεις και αναφορές για ανεμοστρόβιλους, χαλάζι και άνεμο. Κοινό κτήμα.
+United States: drought, in farmer mode. Courtesy of NDMC.	ΗΠΑ: ξηρασία, στη λειτουργία αγρότη. Με την ευγενική άδεια του NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Σεισμοί στην Ευρώπη και γύρω της. Οι τιμές είναι προκαταρκτικές.
+Earthquakes in the United States. Public domain.	Σεισμοί στις ΗΠΑ. Κοινό κτήμα.
+National institutes, asked first in their country.	Εθνικά ινστιτούτα, ερωτώνται πρώτα στη χώρα τους.
+Street maps, search, place names and routes.	Οδικοί χάρτες, αναζήτηση, ονόματα τόπων και διαδρομές.
+Localities, buildings and the saved maps.	Οικισμοί, κτίρια και οι αποθηκευμένοι χάρτες.
+Satellite view and light maps.	Δορυφορική προβολή και φωτεινοί χάρτες.
+Checks of the localities' positions.	Έλεγχος των θέσεων των οικισμών.
+Countries, regions and capitals. Public domain.	Χώρες, περιφέρειες και πρωτεύουσες. Κοινό κτήμα.
+Localities of Romania.	Οικισμοί της Ρουμανίας.
+Relief on the emergency map.	Ανάγλυφο στον χάρτη ανάγκης.
+Classic weather icons, free vectors.	Κλασικά εικονίδια καιρού, δωρεάν διανύσματα.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Εικονίδια Γυαλιστερά, Επίπεδα, Ρεαλιστικά, Ατμοσφαιρικά και Περίγραμμα, φτιαγμένα με Gemini και προσαρμοσμένα.
+The text of the app.	Το κείμενο της εφαρμογής.
+Evapotranspiration (ET0), for the water in the soil.	Εξατμισοδιαπνοή (ET0), για το νερό στο έδαφος.
+ET0 when the forecast has none.	ET0, όταν η πρόγνωση δεν την έχει.
+Wet-bulb temperature, for spraying.	Θερμοκρασία υγρού βολβού, για ψεκασμό.
+Dew point, for wet leaves.	Σημείο δρόσου, για βρεγμένα φύλλα.
+About the app, its sources and licences, and what's new.	Για την εφαρμογή, τις πηγές και άδειές της και τα νέα.
+Sources and licences: ⚙︎ › About.	Πηγές και άδειες: ⚙︎ › Πληροφορίες.

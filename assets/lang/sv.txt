@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mitt spår · 1 punkt
 Trail: 1 point	Spår: 1 punkt
 Trail: 1 point · last %s	Spår: 1 punkt · senaste %s
+Sources and licences	Källor och licenser
+The data, maps, icons, font and methods the app uses.	Data, kartor, ikoner, typsnitt och metoder som appen använder.
+Weather	Väder
+Warnings	Varningar
+Maps and places	Kartor och platser
+Icons and font	Ikoner och typsnitt
+Calculation methods	Beräkningsmetoder
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Prognos, pollen, luftkvalitet, tidigare väder. Pollen och luft: Copernicusdata.
+Reserve forecast, when Open-Meteo is overloaded.	Reservprognos när Open-Meteo är överbelastat.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Officiella varningar i Europa. Fördröjningar kan förekomma: de senaste finns på meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	USA: varningar och rapporter om tornador, hagel och vind. Allmän egendom.
+United States: drought, in farmer mode. Courtesy of NDMC.	USA: torka, i lantbrukarläget. Med tillstånd av NDMC.
+Earthquakes in Europe and around. The values are preliminary.	Jordbävningar i och runt Europa. Värdena är preliminära.
+Earthquakes in the United States. Public domain.	Jordbävningar i USA. Allmän egendom.
+National institutes, asked first in their country.	Nationella institut, tillfrågas först i sitt land.
+Street maps, search, place names and routes.	Gatukartor, sökning, ortnamn och rutter.
+Localities, buildings and the saved maps.	Orter, byggnader och de sparade kartorna.
+Satellite view and light maps.	Satellitvy och ljusa kartor.
+Checks of the localities' positions.	Kontroll av orternas lägen.
+Countries, regions and capitals. Public domain.	Länder, regioner och huvudstäder. Allmän egendom.
+Localities of Romania.	Orter i Rumänien.
+Relief on the emergency map.	Relief på nödkartan.
+Classic weather icons, free vectors.	Klassiska väderikoner, gratis vektorer.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Ikonerna Blank, Platt, Realistisk, Stämningsfull och Kontur, gjorda med Gemini och anpassade.
+The text of the app.	Appens text.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiration (ET0), för vattnet i marken.
+ET0 when the forecast has none.	ET0 när prognosen saknar den.
+Wet-bulb temperature, for spraying.	Våt temperatur, för besprutning.
+Dew point, for wet leaves.	Daggpunkt, för våta blad.
+About the app, its sources and licences, and what's new.	Om appen, dess källor och licenser samt nyheter.
+Sources and licences: ⚙︎ › About.	Källor och licenser: ⚙︎ › Om.

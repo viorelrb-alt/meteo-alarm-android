@@ -450,9 +450,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						"Notificări (doar cu acordul tău): ploaie sau ninsoare care începe, avertizări meteo noi pentru localitatea ta, cutremure cu magnitudinea 3 sau mai mare în țara ta. Fiecare eveniment o dată. Le pornești sau oprești din ⚙︎ › Notificări.") + "\n\n"
 				+ Tr.t("Language: at the first start the phone's language (when the app has it, else English), then the one chosen in ⚙︎ › Language.",
 						"Limba: la prima pornire limba telefonului (dacă aplicația o are, altfel engleza), apoi cea aleasă în ⚙︎ › Limba.") + "\n\n"
-				+ Tr.t("Weather icons: Classic: “Coloured weather icons collection”, titusurya (magnific.com), free vectors. Glossy, Flat, Realistic, Atmospheric and Outline: made with Google Gemini, adapted for the app.", "Iconurile vremii: Clasic: “Coloured weather icons collection”, titusurya (magnific.com), vectori gratuiți. Lucios, Plat, Realist, Atmosferic și Contur: create cu Google Gemini, adaptate pentru aplicație.") + "\n\n"
-				+ Tr.t("Town lists: Overture Maps Foundation, OpenStreetMap contributors (ODbL); positions checked with GeoNames (CC BY 4.0) and Wikidata (CC0).",
-						"Listele de localități: Overture Maps Foundation, contribuitorii OpenStreetMap (ODbL); pozițiile verificate cu GeoNames (CC BY 4.0) și Wikidata (CC0).") + "\n\n" + "Relief (Mapzen Terrain Tiles): Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers; United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey; global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration; Austria © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich; Norway © Kartverket; United Kingdom © Environment Agency copyright and/or database right 2015; Canada: information licensed under the Open Government Licence – Canada; Australia © Commonwealth of Australia (Geoscience Australia) 2017; New Zealand Crown copyright (c) Land Information New Zealand; Mexico: INEGI, Continental relief, 2016." + "\n\n"
+				// v2.349: the attributions live in their own page (SourcesText).
+				+ Tr.t("Sources and licences: ⚙︎ › About.", "Surse și licențe: ⚙︎ › Despre.") + "\n\n"
 				+ Tr.t("Sensors: the app reads the battery state (night clock while charging), the phone's light sensor with ⚙︎ › Theme › Automatic (phone sensor), and the compass, which turns the wind arrow with the phone. What the phone does not have is turned off. Nothing leaves the phone.",
 						"Senzori: aplicația citește starea bateriei (ceasul de noapte la încărcare), senzorul de lumină al telefonului cu ⚙︎ › Temă › Automat (senzor telefon) și busola, care rotește săgeata vântului după telefon. Ce nu are telefonul se dezactivează. Nimic nu pleacă de pe telefon.") + "\n\n"
 				+ Tr.t("Updates: ", "Actualizări: ") + Updater.howTo(en) + " "
@@ -5573,7 +5572,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.",
 				"O secțiune odată: un buton de sus o deschide și rămâne colorat. Căutare: scrii 2 litere sau mai multe; se deschide secțiunea cu textul, textul e marcat în mijlocul ecranului, iar › trece la următorul."));
 		help.entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp.") + " " + Tr.t("A picture of the app goes with it.", "Merge și o poză a aplicației."));
-		help.entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its data and what's new.", "Despre aplicație, datele ei și ce e nou."));
+		help.entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its sources and licences, and what's new.", "Despre aplicație, sursele și licențele ei și ce e nou."));
 		help.section(Tr.t("Updates", "Actualizări"));
 		help.entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",
 				"Caută o versiune nouă pe GitHub, cu acordul tău. Aplicația verifică și singură zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile; o versiune nouă apare într-o casetă sus în ⚙︎, iar atingerea ei pornește descărcarea."));
@@ -5716,6 +5715,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final String aboutMsg = msg;
 		sheet.show(VERSION, msg, null, null, Tr.t("Close", "Închide"));
 		sheet.sizeBar(true);
+		sourcesCard();
 		// The hidden test mode for the US (v2.30): 7 taps on the title.
 		sheet.titleTaps(new Runnable() {
 			public void run() {
@@ -5734,7 +5734,33 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					sheet.replaceNews(newsL, changeLog(), newsIcons());
 				}
 				else sheet.replace(VERSION, aboutMsg);
+				if (onNews) sheet.noNote();
+				else sourcesCard();
 				sheet.setLeft(onNews ? aboutL : newsL, this);
+			}
+		});
+	}
+
+	/** v2.349: the box of About that opens "Sources and licences". */
+	private void sourcesCard() {
+		sheet.note(null, Tr.t("Sources and licences", "Surse și licențe"), Tr.t("The data, maps, icons, font and methods the app uses.",
+				"Datele, hărțile, iconurile, fontul și metodele folosite de aplicație."), Tr.t("Open", "Deschide"), new Runnable() {
+			public void run() {
+				sources();
+			}
+		});
+	}
+
+	private void sources() {
+		Log.i(this, "BUTON", "surse și licențe");
+		sheet.setDark(s.dark);
+		sheet.show(Tr.t("Sources and licences", "Surse și licențe"), "", null, null, Tr.t("Close", "Închide"));
+		sheet.sizeBar(true);
+		int dp = getResources().getConfiguration().screenWidthDp;
+		sheet.columns(SourcesText.columns(s.dark, dp >= 1100 ? 3 : dp >= 600 ? 2 : 1));
+		sheet.setLeft(Tr.t("About", "Despre"), new Runnable() {
+			public void run() {
+				about();
 			}
 		});
 	}

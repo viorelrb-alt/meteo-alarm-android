@@ -2557,3 +2557,34 @@ Pre-harvest interval: the days from the product's label; the app keeps the weath
 My trail · 1 point	Mano takas · 1 taškas
 Trail: 1 point	Takas: 1 taškas
 Trail: 1 point · last %s	Takas: 1 taškas · paskutinis %s
+Sources and licences	Šaltiniai ir licencijos
+The data, maps, icons, font and methods the app uses.	Programėlės naudojami duomenys, žemėlapiai, piktogramos, šriftas ir metodai.
+Weather	Orai
+Warnings	Įspėjimai
+Maps and places	Žemėlapiai ir vietos
+Icons and font	Piktogramos ir šriftas
+Calculation methods	Skaičiavimo metodai
+Forecast, pollen, air quality, past weather. Pollen and air: Copernicus data.	Prognozė, žiedadulkės, oro kokybė, praėję orai. Žiedadulkės ir oras: „Copernicus“ duomenys.
+Reserve forecast, when Open-Meteo is overloaded.	Atsarginė prognozė, kai „Open-Meteo“ perkrauta.
+Official warnings in Europe. Delays are possible: the newest ones are on meteoalarm.org.	Oficialūs įspėjimai Europoje. Galimi vėlavimai: naujausi yra meteoalarm.org.
+United States: warnings and tornado, hail and wind reports. Public domain.	JAV: įspėjimai ir pranešimai apie tornadus, krušą ir vėją. Viešoji nuosavybė.
+United States: drought, in farmer mode. Courtesy of NDMC.	JAV: sausra, ūkininko režime. NDMC leidimu.
+Earthquakes in Europe and around. The values are preliminary.	Žemės drebėjimai Europoje ir aplink ją. Reikšmės preliminarios.
+Earthquakes in the United States. Public domain.	Žemės drebėjimai JAV. Viešoji nuosavybė.
+National institutes, asked first in their country.	Nacionaliniai institutai, savo šalyje klausiami pirmiausia.
+Street maps, search, place names and routes.	Gatvių žemėlapiai, paieška, vietovardžiai ir maršrutai.
+Localities, buildings and the saved maps.	Gyvenvietės, pastatai ir išsaugoti žemėlapiai.
+Satellite view and light maps.	Palydovinis vaizdas ir šviesūs žemėlapiai.
+Checks of the localities' positions.	Gyvenviečių padėčių patikra.
+Countries, regions and capitals. Public domain.	Šalys, regionai ir sostinės. Viešoji nuosavybė.
+Localities of Romania.	Rumunijos gyvenvietės.
+Relief on the emergency map.	Reljefas avariniame žemėlapyje.
+Classic weather icons, free vectors.	Klasikinės orų piktogramos, nemokami vektoriai.
+Glossy, Flat, Realistic, Atmospheric and Outline icons, made with Gemini and adapted.	Blizgios, Plokščios, Tikroviškos, Atmosferinės ir Kontūro piktogramos, sukurtos su „Gemini“ ir pritaikytos.
+The text of the app.	Programėlės tekstas.
+Evapotranspiration (ET0), for the water in the soil.	Evapotranspiracija (ET0), dirvos vandeniui.
+ET0 when the forecast has none.	ET0, kai prognozėje jos nėra.
+Wet-bulb temperature, for spraying.	Drėgnojo termometro temperatūra, purškimui.
+Dew point, for wet leaves.	Rasos taškas, šlapiems lapams.
+About the app, its sources and licences, and what's new.	Apie programėlę, jos šaltinius, licencijas ir naujienas.
+Sources and licences: ⚙︎ › About.	Šaltiniai ir licencijos: ⚙︎ › Apie.

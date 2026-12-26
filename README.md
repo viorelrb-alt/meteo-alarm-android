@@ -100,7 +100,30 @@ These are test versions. If something looks wrong or you miss a feature, [open a
 
 ## Credits
 
-Weather and pollen: [Open-Meteo](https://open-meteo.com) and MET Norway. Warnings: [MeteoAlarm](https://meteoalarm.org) and the US National Weather Service. Earthquakes: EMSC, USGS and national institutes. Maps and towns: OpenStreetMap contributors, Overture Maps Foundation, GeoNames, Wikidata. Relief: Mapzen Terrain Tiles. Satellite imagery: Esri.
+The same list is in the app: ⚙︎ › About › Sources and licences.
+
+| Source | What it gives | Licence |
+|---|---|---|
+| [Open-Meteo](https://open-meteo.com) | Forecast, pollen, air quality, past weather (pollen and air: Copernicus data) | CC BY 4.0 |
+| [MET Norway](https://api.met.no) | Reserve forecast | CC BY 4.0 / NLOD 2.0 |
+| [MeteoAlarm – EUMETNET](https://meteoalarm.org) | Official warnings in Europe (delays are possible; see meteoalarm.org for the newest) | see meteoalarm.org |
+| [National Weather Service](https://weather.gov), NOAA SPC | US warnings and tornado, hail and wind reports | Public domain |
+| [U.S. Drought Monitor](https://droughtmonitor.unl.edu) | US drought level (courtesy of NDMC) | see droughtmonitor.unl.edu |
+| [EMSC](https://seismicportal.eu) | Earthquakes (preliminary values) | CC BY 4.0 |
+| [USGS](https://earthquake.usgs.gov) | US earthquakes | Public domain |
+| INFP, INGV, BCSF-Rénass, KNMI, SED ETH Zürich, NOA | National earthquake values | INGV: CC BY 4.0; others: see their sites |
+| © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | Street maps, search, place names, routes | ODbL |
+| [Overture Maps Foundation](https://overturemaps.org) | Localities, buildings, saved maps | ODbL |
+| Esri, Maxar, Earthstar Geographics, HERE, Garmin | Satellite view and light maps | Esri terms |
+| [GeoNames](https://geonames.org), [Wikidata](https://wikidata.org) | Checks of localities' positions | CC BY 4.0, CC0 |
+| [Natural Earth](https://naturalearthdata.com) | Countries, regions, capitals | Public domain |
+| [baza-de-date-localitati-romania](https://github.com/catalin87/baza-de-date-localitati-romania) | Localities of Romania | Unlicense |
+| Mapzen Terrain Tiles | Relief (full attribution in the app) | per data provider |
+| “Coloured weather icons collection”, titusurya ([magnific.com](https://magnific.com)) | Classic weather icons | free vectors |
+| Google Gemini | Glossy, Flat, Realistic, Atmospheric and Outline icons, adapted for the app | |
+| Liberation Sans | Font ([licence file](assets/fonts/LICENSE-Liberation.txt)) | SIL OFL 1.1 |
+
+Calculation methods (cited only, no code taken): FAO Irrigation and Drainage Paper 56 (Allen et al., 1998) for ET0; Hargreaves–Samani (1985) as the ET0 fallback; Stull (2011), "Wet-Bulb Temperature from Relative Humidity and Air Temperature", J. Appl. Meteor. Climatol.; the Magnus formula for the dew point.
 
 Design, ideas and testing: **Viorel-R. B.** (Romania). Code: Claude (Anthropic's AI assistant).
 
