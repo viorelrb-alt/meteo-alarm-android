@@ -2803,3 +2803,9 @@ Variety	Odmiana
 Water, mm	Woda, mm
 Water, m³	Woda, m³
 Wind, km/h	Wiatr, km/h
+Parcels: all ({1}) ›	Działki: wszystkie ({1}) ›
+Parcels: {1} of {2} ›	Działki: {1} z {2} ›
+Which parcels	Które działki
+All parcels	Wszystkie działki
+Done · {1} chosen	Gotowe · wybrano {1}
+Choose at least one parcel	Wybierz co najmniej jedną działkę

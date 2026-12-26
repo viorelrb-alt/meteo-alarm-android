@@ -1,5 +1,6 @@
-Version actuelle : v.2.362 · 26.12.2026
+Version actuelle : v.2.363 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Choix des parcelles|Une liste à cocher qui ne bouge pas quand vous cochez.
 »@parcel Tout exporter|Toutes les données de la parcelle en tableaux pour Excel, dans une archive.
 »@parcel Copies sans choisir de dossier|L’application les garde elle-même et les affiche à la restauration.
 »@parcel Saisons|Les récoltes de la parcelle avec pluie, irrigation et traitements ; comparez-en deux.

@@ -2803,3 +2803,9 @@ Variety	Cineál
 Water, mm	Uisce, mm
 Water, m³	Uisce, m³
 Wind, km/h	Gaoth, km/h
+Parcels: all ({1}) ›	Páirceanna: gach ceann ({1}) ›
+Parcels: {1} of {2} ›	Páirceanna: {1} as {2} ›
+Which parcels	Cé na páirceanna
+All parcels	Gach páirc
+Done · {1} chosen	Déanta · {1} roghnaithe
+Choose at least one parcel	Roghnaigh páirc amháin ar a laghad

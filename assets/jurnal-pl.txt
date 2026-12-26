@@ -1,5 +1,6 @@
-Obecna wersja: v.2.362 · 26.12.2026
+Obecna wersja: v.2.363 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Wybór działek|Lista z polami wyboru, która nie przesuwa się przy zaznaczaniu.
 »@parcel Eksport wszystkiego|Wszystkie dane działki jako tabele dla Excela, w jednym archiwum.
 »@parcel Kopie bez wybierania folderu|Aplikacja przechowuje je sama i pokazuje przy przywracaniu.
 »@parcel Sezony|Zbiory z działki z deszczem, nawadnianiem i zabiegami; porównaj dwa.

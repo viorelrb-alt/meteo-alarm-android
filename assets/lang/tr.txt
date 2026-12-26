@@ -2737,3 +2737,9 @@ Variety	Çeşit
 Water, mm	Su, mm
 Water, m³	Su, m³
 Wind, km/h	Rüzgâr, km/h
+Parcels: all ({1}) ›	Tarlalar: tümü ({1}) ›
+Parcels: {1} of {2} ›	Tarlalar: {1}/{2} ›
+Which parcels	Hangi tarlalar
+All parcels	Tüm tarlalar
+Done · {1} chosen	Tamam · {1} seçildi
+Choose at least one parcel	En az bir tarla seçin

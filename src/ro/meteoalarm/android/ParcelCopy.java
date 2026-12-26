@@ -216,22 +216,30 @@ final class ParcelCopy {
 
 	private static UiKit.Sheet sheet;
 
+	/** Back: closes the window on top (the list of parcels goes back to the copy window). */
 	static boolean closeSheet() {
-		if (sheet != null && sheet.open()) {
-			sheet.close();
-			sheet = null;
-			return true;
-		}
-		sheet = null;
-		return false;
+		if (sheet == null || !sheet.open()) return false;
+		sheet.close();
+		return true;
 	}
 
+	/** Removes the window without going anywhere. */
+	private static void drop() {
+		if (sheet == null) return;
+		sheet.onClose = null;
+		closeSheet();
+		sheet = null;
+		picking = false;
+	}
+
+	private static boolean picking;
+
 	static boolean open() {
-		return sheet != null && sheet.open();
+		return !picking && sheet != null && sheet.open();
 	}
 
 	static void show(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
-		closeSheet();
+		drop();
 		SharedPreferences p = Fetcher.prefs(a);
 		sheet = k.new Sheet(root, "transfer", Tr.t("Backup copy", "Copie de rezervă"));
 		LinearLayout c = k.col();
@@ -252,20 +260,14 @@ final class ParcelCopy {
 		c.addView(k.caps(Tr.t("Copy now", "Copie acum")));
 		final List<Parcels.Parcel> list = Parcels.all(a);
 		if (list.size() > 1) {
-			String[] names = new String[list.size()];
-			boolean[] in = new boolean[names.length];
-			for (int i = 0; i < names.length; i++) {
-				names[i] = list.get(i).name;
-				in[i] = !off.contains(list.get(i).id);
-			}
-			c.addView(k.text(Tr.t("Which parcels:", "Ce parcele:"), 14, k.dim, false), k.lp(-1, -2, 0));
-			c.addView(k.chipsWrap(names, in, true, new UiKit.Pick() {
-				public void pick(int i) {
-					long id = list.get(i).id;
-					if (!off.remove(id) && off.size() < list.size() - 1) off.add(id);
-					show(a, k, root, host);
+			int in = chosenCount(list);
+			c.addView(button(k, in == list.size() ? Tr.t("Parcels: all ({1}) ›", "Parcele: toate ({1}) ›").replace("{1}", "" + in)
+					: Tr.t("Parcels: {1} of {2} ›", "Parcele: {1} din {2} ›").replace("{1}", "" + in).replace("{2}", "" + list.size()), false, new Runnable() {
+				public void run() {
+					showPick(a, k, root, host);
 				}
-			}), k.lp(-1, -2, 4));
+			}), k.lp(-1, -2, 0));
+			((LinearLayout.LayoutParams) c.getChildAt(c.getChildCount() - 1).getLayoutParams()).bottomMargin = k.px(8);
 		}
 		c.addView(button(k, Tr.t("Save a copy", "Salvează o copie"), true, new Runnable() {
 			public void run() {
@@ -314,7 +316,7 @@ final class ParcelCopy {
 		all.setMinHeight(k.px(48));
 		all.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
-				closeSheet();
+				drop();
 				host.all();
 			}
 		});
@@ -322,9 +324,109 @@ final class ParcelCopy {
 		sheet.show(c);
 	}
 
+	private static int chosenCount(List<Parcels.Parcel> list) {
+		int n = 0;
+		for (Parcels.Parcel x : list) if (!off.contains(x.id)) n++;
+		return n;
+	}
+
+	/** v2.362 (Viorel 26.12): which parcels the export holds: one row each, the tick at the right; a tap changes only the
+	 *  tick (the list does not move), and Done stays at the bottom. */
+	static void showPick(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
+		drop();
+		final List<Parcels.Parcel> list = Parcels.all(a);
+		sheet = k.new Sheet(root, "map", Tr.t("Which parcels", "Ce parcele"));
+		picking = true;
+		final LinearLayout c = k.col();
+		final List<View> ticks = new ArrayList<View>();
+		final TextView done = k.button("", true);
+		final Runnable state = new Runnable() {
+			public void run() {
+				int n = chosenCount(list);
+				for (int i = 0; i < ticks.size(); i++) {
+					ticks.get(i).setSelected(i == 0 ? n == list.size() : !off.contains(list.get(i - 1).id));
+					ticks.get(i).invalidate();
+				}
+				done.setText(n == 0 ? Tr.t("Choose at least one parcel", "Alege cel puțin o parcelă")
+						: Tr.t("Done · {1} chosen", "Gata · {1} alese").replace("{1}", "" + n));
+				done.setEnabled(n > 0);
+				done.setAlpha(n > 0 ? 1 : 0.5f);
+			}
+		};
+		c.addView(pickRow(k, Tr.t("All parcels", "Toate parcelele"), true, ticks, new Runnable() {
+			public void run() {
+				boolean all = chosenCount(list) == list.size();
+				off.clear();
+				if (all) for (Parcels.Parcel x : list) off.add(x.id);
+				state.run();
+			}
+		}));
+		for (final Parcels.Parcel x : list) c.addView(pickRow(k, x.name, false, ticks, new Runnable() {
+			public void run() {
+				if (!off.remove(x.id)) off.add(x.id);
+				state.run();
+			}
+		}));
+		done.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				closeSheet();
+			}
+		});
+		state.run();
+		sheet.footer = done;
+		sheet.onClose = new Runnable() {
+			public void run() {
+				if (chosenCount(list) == 0) off.clear(); // none chosen is not a copy: all, as before
+				picking = false;
+				show(a, k, root, host);
+			}
+		};
+		sheet.one = true;
+		sheet.show(c);
+	}
+
+	/** One row of the list: the name, and a tick box at the right. */
+	private static View pickRow(final UiKit k, String name, boolean bold, List<View> ticks, final Runnable tap) {
+		LinearLayout r = k.row();
+		r.setMinimumHeight(k.px(52));
+		r.setPadding(k.px(4), k.px(6), k.px(4), k.px(6));
+		r.addView(k.text(name, 16, k.ink, bold), new LinearLayout.LayoutParams(0, -2, 1));
+		final View box = new View(r.getContext()) {
+			@Override
+			protected void onDraw(android.graphics.Canvas c) {
+				float w = getWidth(), s = k.px(2);
+				android.graphics.Paint p = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+				p.setColor(isSelected() ? k.ink : k.dim);
+				p.setStrokeWidth(s);
+				p.setStyle(isSelected() ? android.graphics.Paint.Style.FILL_AND_STROKE : android.graphics.Paint.Style.STROKE);
+				c.drawRoundRect(new android.graphics.RectF(s, s, w - s, w - s), k.px(6), k.px(6), p);
+				if (isSelected()) UiKit.icon(c, "check", w / 2, w / 2, k.px(18), k.page);
+			}
+		};
+		LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(k.px(26), k.px(26));
+		bl.leftMargin = k.px(12);
+		r.addView(box, bl);
+		ticks.add(box);
+		r.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+			@Override
+			public void onInitializeAccessibilityNodeInfo(View host, android.view.accessibility.AccessibilityNodeInfo info) {
+				super.onInitializeAccessibilityNodeInfo(host, info);
+				info.setClassName("android.widget.CheckBox");
+				info.setCheckable(true);
+				info.setChecked(box.isSelected());
+			}
+		});
+		r.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				tap.run();
+			}
+		});
+		return r;
+	}
+
 	/** The app's own copies (a tap asks Add or Replace), and a file from elsewhere. */
 	static void showRestore(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
-		closeSheet();
+		drop();
 		sheet = k.new Sheet(root, "transfer", Tr.t("Restore from a copy", "Pune la loc dintr-o copie"));
 		LinearLayout c = k.col();
 		List<java.io.File> mine = copies(a);
@@ -335,7 +437,7 @@ final class ParcelCopy {
 			final java.io.File f = mine.get(i);
 			c.addView(button(k, show.format(new java.util.Date(f.lastModified())), i == 0, new Runnable() {
 				public void run() {
-					closeSheet();
+					drop();
 					host.restore(f);
 				}
 			}), k.lp(-1, -2, i == 0 ? 0 : 8));

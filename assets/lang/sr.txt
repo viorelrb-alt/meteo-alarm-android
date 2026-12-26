@@ -2737,3 +2737,9 @@ Variety	Сорта
 Water, mm	Вода, mm
 Water, m³	Вода, m³
 Wind, km/h	Ветар, km/h
+Parcels: all ({1}) ›	Парцеле: све ({1}) ›
+Parcels: {1} of {2} ›	Парцеле: {1} од {2} ›
+Which parcels	Које парцеле
+All parcels	Све парцеле
+Done · {1} chosen	Готово · изабрано {1}
+Choose at least one parcel	Изаберите бар једну парцелу

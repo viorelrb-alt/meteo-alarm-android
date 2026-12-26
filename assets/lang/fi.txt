@@ -2803,3 +2803,9 @@ Variety	Lajike
 Water, mm	Vesi, mm
 Water, m³	Vesi, m³
 Wind, km/h	Tuuli, km/h
+Parcels: all ({1}) ›	Lohkot: kaikki ({1}) ›
+Parcels: {1} of {2} ›	Lohkot: {1}/{2} ›
+Which parcels	Mitkä lohkot
+All parcels	Kaikki lohkot
+Done · {1} chosen	Valmis · {1} valittu
+Choose at least one parcel	Valitse vähintään yksi lohko

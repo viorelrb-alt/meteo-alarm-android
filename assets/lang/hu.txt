@@ -2803,3 +2803,9 @@ Variety	Fajta
 Water, mm	Víz, mm
 Water, m³	Víz, m³
 Wind, km/h	Szél, km/h
+Parcels: all ({1}) ›	Parcellák: mind ({1}) ›
+Parcels: {1} of {2} ›	Parcellák: {1}/{2} ›
+Which parcels	Mely parcellák
+All parcels	Minden parcella
+Done · {1} chosen	Kész · {1} kiválasztva
+Choose at least one parcel	Válasszon legalább egy parcellát

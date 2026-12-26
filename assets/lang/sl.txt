@@ -2803,3 +2803,9 @@ Variety	Sorta
 Water, mm	Voda, mm
 Water, m³	Voda, m³
 Wind, km/h	Veter, km/h
+Parcels: all ({1}) ›	Parcele: vse ({1}) ›
+Parcels: {1} of {2} ›	Parcele: {1} od {2} ›
+Which parcels	Katere parcele
+All parcels	Vse parcele
+Done · {1} chosen	Končano · izbranih {1}
+Choose at least one parcel	Izberite vsaj eno parcelo
