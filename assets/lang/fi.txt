@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Paikkakunnan napautus näyttää sen sään päänäytöllä.
 The magnifier opens the map: there you find a town and add it to the list.	Suurennuslasi avaa kartan: sieltä löydät paikkakunnan ja lisäät sen luetteloon.
 The page moves by itself to the part explained.	Sivu siirtyy itsestään selitettävään osaan.
+Estimated reserve	Arvioitu varasto
+Slight water stress	Lievä vesistressi
+Critical stress	Kriittinen stressi
+estimate	arvio
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Arvioitu varasto on maahan jäänyt vesi 100 mm:stä: 28 päivää sitten se alkaa puolillaan, sitten joka päivä lisätään sade ja kastelusi ja vähennetään haihdunta, enemmän tai vähemmän kasvin vaiheen mukaan. Vähintään 50 % on hyvä, 25–50 % lievä stressi, alle 25 % kriittinen. Arvio ilman tietoja maaperästäsi: tarkista pellolla.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiraatio (ET0) ja kasvikertoimet (Kc) maan veden laskentaan.

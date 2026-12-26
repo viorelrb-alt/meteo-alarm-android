@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.355 · 26.12.2026
+Dabartinė versija: v.2.356 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Apskaičiuota vandens atsarga|Statistikoje, Vanduo ir dirva: dirvoje likęs vanduo diena po dienos, pagal augalo tarpsnį ir jūsų laistymą.
 »@info Vadovas perkelia puslapį|Aiškinama dalis rėmelyje matoma visa, net jei puslapis buvo paslinktas.
 »@info Vadovas iš trijų dalių|Orai su valdikliais, ūkininko režimas ir navigacija; (?) ir įprastuose ekranuose.
 »@parcel Mygtukas (?)|Kiekviename ūkininko ekrane; pagalba visada telpa ekrane.

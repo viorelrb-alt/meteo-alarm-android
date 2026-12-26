@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Dodir na mjesto pokazuje njegovo vrijeme na glavnom zaslonu.
 The magnifier opens the map: there you find a town and add it to the list.	Povećalo otvara kartu: tamo nađeš mjesto i dodaš ga na popis.
 The page moves by itself to the part explained.	Stranica se sama pomiče do dijela koji se objašnjava.
+Estimated reserve	Procijenjena zaliha
+Slight water stress	Blagi nedostatak vode
+Critical stress	Kritičan stres
+estimate	procjena
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Procijenjena zaliha je voda koja je ostala u tlu, od 100 mm: prije 28 dana kreće od polovice, zatim svaki dan dodaje kišu i vaše navodnjavanje i oduzima isparavanje, više ili manje prema fazi usjeva. 50 % i više je optimalno, 25–50 % blagi stres, ispod 25 % kritično. To je procjena bez podataka o vašem tlu: provjerite u polju.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiracija (ET0) i koeficijenti kulture (Kc), za vodu u tlu.

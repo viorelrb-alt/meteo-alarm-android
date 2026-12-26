@@ -2599,3 +2599,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Касание пункта показывает погоду там на главном экране.
 The magnifier opens the map: there you find a town and add it to the list.	Лупа открывает карту: там ты находишь пункт и добавляешь его в список.
 The page moves by itself to the part explained.	Страница сама сдвигается к объясняемой части.
+Estimated reserve	Расчётный запас
+Slight water stress	Лёгкий водный стресс
+Critical stress	Критический стресс
+estimate	оценка
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Расчётный запас — это вода, оставшаяся в почве, из 100 мм: 28 дней назад он начинается с половины, затем каждый день прибавляются дождь и ваш полив и вычитается испарение, больше или меньше в зависимости от фазы культуры. 50 % и больше — оптимально, 25–50 % — лёгкий стресс, ниже 25 % — критический. Это оценка без данных о вашей почве: проверьте в поле.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Эвапотранспирация (ET0) и коэффициенты культуры (Kc) для воды в почве.

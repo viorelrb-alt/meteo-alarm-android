@@ -124,7 +124,10 @@ final class DemoPage {
 				"În Statistici, sub ÎNREGISTREAZĂ, adaugi Irigare, Măsurătoare, Tratament și Notă, fiecare cu data ei. Ele intră în bilanțul apei și în timpul de pauză."), "record", 3));
 		String[] tn = { Tr.t("Operational", "Operațional"), Tr.t("Water & Soil", "Apă & Sol"), Tr.t("Season", "Sezon"), Tr.t("Risks", "Riscuri") };
 		String[][] tx = StatsPage.texts();
-		for (int i = 0; i < 4; i++) st.add(new Tour.Step(tn[i], Tr.t("What you see", "Ce vezi"), tx[0][i], "see", 3 + i));
+		for (int i = 0; i < 4; i++) {
+			st.add(new Tour.Step(tn[i], Tr.t("What you see", "Ce vezi"), tx[0][i], "see", 3 + i));
+			if (i == 1) st.add(new Tour.Step(tn[i], Tr.t("Estimated reserve", "Rezervă estimată"), StatsPage.reserveText(), "reserve", 3 + i));
+		}
 		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări."), "pdf", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Then the four screens fill with data: Operational, Water & Soil, Season, Risks. On a real parcel's Statistics the round (?) explains the screen you are on.",
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
@@ -248,6 +251,7 @@ final class DemoPage {
 			}
 		}
 		c.addView(Tour.mark(g, "see"), gap(12));
+		if (sel == 1) c.addView(Tour.mark(kpi(Tr.t("Estimated reserve", "Rezervă estimată"), "42 mm · 42 %", amber), "reserve"), gap(8));
 	}
 
 	/** The mock-up of screen K: 0 Parcels, 1 map, 2 Edit parcel, 3 Statistics. */

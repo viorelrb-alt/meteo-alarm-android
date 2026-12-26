@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Egy település érintése a főképernyőn mutatja az időjárását.
 The magnifier opens the map: there you find a town and add it to the list.	A nagyító megnyitja a térképet: ott keresel egy települést, és a listához adod.
 The page moves by itself to the part explained.	Az oldal magától a magyarázott részhez mozog.
+Estimated reserve	Becsült készlet
+Slight water stress	Enyhe vízhiány
+Critical stress	Kritikus stressz
+estimate	becslés
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	A becsült készlet a talajban maradt víz 100 mm-ből: 28 nappal ezelőtt félig töltve indul, majd minden nap hozzáadja az esőt és az öntözést, és levonja a párolgást, a növény fejlettségétől függően többet vagy kevesebbet. 50 % vagy több optimális, 25–50 % enyhe stressz, 25 % alatt kritikus. Becslés a talajra vonatkozó adatok nélkül: ellenőrizze a táblán.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranszspiráció (ET0) és növényi együtthatók (Kc) a talaj vizéhez.

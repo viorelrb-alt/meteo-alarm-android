@@ -1,5 +1,6 @@
-Huidige versie: v.2.355 · 26.12.2026
+Huidige versie: v.2.356 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Geschatte watervoorraad|In Statistieken, Water & Bodem: het water dat in de bodem overblijft, dag na dag, volgens het gewasstadium en uw irrigatie.
 »@info De tutorial verschuift de pagina|Het uitgelegde deel staat helemaal in het kader, ook als de pagina gescrold was.
 »@info Rondleiding in drie delen|Weer met widgets, boerenmodus en navigatie; de (?) ook op de gewone schermen.
 »@parcel De knop (?)|Op elk boerenscherm; de hulp past altijd op het scherm.

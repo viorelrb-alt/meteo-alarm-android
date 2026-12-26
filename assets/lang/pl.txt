@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Dotknięcie miejscowości pokazuje jej pogodę na ekranie głównym.
 The magnifier opens the map: there you find a town and add it to the list.	Lupa otwiera mapę: tam znajdziesz miejscowość i dodasz ją do listy.
 The page moves by itself to the part explained.	Strona sama przesuwa się do objaśnianej części.
+Estimated reserve	Szacowany zapas
+Slight water stress	Lekki niedobór wody
+Critical stress	Stres krytyczny
+estimate	szacunek
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Szacowany zapas to woda pozostała w glebie, ze 100 mm: 28 dni temu zaczyna od połowy, potem każdego dnia dodaje deszcz i twoje nawadnianie i odejmuje parowanie, mniej lub więcej zależnie od fazy uprawy. 50 % i więcej to optimum, 25–50 % lekki stres, poniżej 25 % krytyczny. To szacunek bez danych o twojej glebie: sprawdź w polu.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Ewapotranspiracja (ET0) i współczynniki roślinne (Kc), dla wody w glebie.

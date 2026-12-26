@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Een tik op een plaats toont het weer daar op het hoofdscherm.
 The magnifier opens the map: there you find a town and add it to the list.	Het vergrootglas opent de kaart: daar vind je een plaats en voeg je die toe aan de lijst.
 The page moves by itself to the part explained.	De pagina schuift vanzelf naar het uitgelegde deel.
+Estimated reserve	Geschatte voorraad
+Slight water stress	Lichte droogtestress
+Critical stress	Kritieke stress
+estimate	schatting
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	De geschatte voorraad is het water dat in de bodem overblijft, van 100 mm: 28 dagen geleden begint ze halfvol, daarna komen elke dag de regen en uw irrigatie erbij en gaat de verdamping eraf, meer of minder volgens het stadium van het gewas. 50 % of meer is optimaal, 25–50 % lichte stress, onder 25 % kritiek. Een schatting zonder gegevens over uw bodem: controleer in het veld.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiratie (ET0) en gewasfactoren (Kc), voor het water in de bodem.

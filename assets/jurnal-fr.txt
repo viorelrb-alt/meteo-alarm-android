@@ -1,5 +1,6 @@
-Version actuelle : v.2.355 · 26.12.2026
+Version actuelle : v.2.356 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Réserve d’eau estimée|Dans Statistiques, Eau & Sol : l’eau restée dans le sol, jour par jour, selon le stade de la culture et votre irrigation.
 »@info Le tutoriel déplace la page|La partie expliquée est entière dans le cadre, même si la page avait défilé.
 »@info Tutoriel en trois parties|Météo avec les widgets, mode agriculteur et navigation ; le (?) aussi sur les écrans normaux.
 »@parcel Le bouton (?)|Sur chaque écran de l'agriculteur ; l'aide tient toujours à l'écran.

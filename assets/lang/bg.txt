@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Докосване на място показва времето там на главния екран.
 The magnifier opens the map: there you find a town and add it to the list.	Лупата отваря картата: там намираш място и го добавяш в списъка.
 The page moves by itself to the part explained.	Страницата сама се премества до обясняваната част.
+Estimated reserve	Прогнозен запас
+Slight water stress	Лек воден стрес
+Critical stress	Критичен стрес
+estimate	оценка
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Прогнозният запас е водата, останала в почвата, от 100 mm: преди 28 дни тръгва от половината, после всеки ден добавя дъжда и вашето напояване и изважда изпарението, повече или по-малко според фазата на културата. 50 % и повече е оптимално, 25–50 % лек стрес, под 25 % критичен. Това е оценка без данни за вашата почва: проверете на полето.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Евапотранспирация (ET0) и коефициенти на културата (Kc), за водата в почвата.

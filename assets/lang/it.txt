@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Toccando una località vedi il suo meteo sulla schermata principale.
 The magnifier opens the map: there you find a town and add it to the list.	La lente apre la mappa: lì trovi una località e la aggiungi all'elenco.
 The page moves by itself to the part explained.	La pagina si sposta da sola alla parte spiegata.
+Estimated reserve	Riserva stimata
+Slight water stress	Lieve stress idrico
+Critical stress	Stress critico
+estimate	stima
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	La riserva stimata è l’acqua rimasta nel suolo, su 100 mm: parte a metà 28 giorni fa, poi ogni giorno aggiunge la pioggia e la tua irrigazione e toglie l’evaporazione, più o meno secondo la fase della coltura. Dal 50 % in su è ottimale, 25–50 % lieve stress, sotto il 25 % critico. È una stima senza dati sul tuo suolo: controlla in campo.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotraspirazione (ET0) e coefficienti colturali (Kc), per l’acqua nel suolo.

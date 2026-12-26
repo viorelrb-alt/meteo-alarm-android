@@ -77,8 +77,8 @@ final class SourcesText {
 
 		b = methods;
 		head(b, ink, Tr.t("Calculation methods", "Metode de calcul"));
-		entry(b, ink, "FAO Irrigation and Drainage Paper 56 (Allen et al., 1998)", Tr.t("Evapotranspiration (ET0), for the water in the soil.",
-				"Evapotranspirația (ET0), pentru apa din sol."));
+		entry(b, ink, "FAO Irrigation and Drainage Paper 56 (Allen et al., 1998)", Tr.t("Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.",
+				"Evapotranspirația (ET0) și coeficienții de cultură (Kc), pentru apa din sol."));
 		entry(b, ink, "Hargreaves–Samani (1985)", Tr.t("ET0 when the forecast has none.", "ET0 când prognoza nu o are."));
 		entry(b, ink, "Stull (2011), J. Appl. Meteor. Climatol.", Tr.t("Wet-bulb temperature, for spraying.",
 				"Temperatura bulbului umed, pentru stropire."));

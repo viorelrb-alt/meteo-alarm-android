@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Ťuknutie na obec ukáže jej počasie na hlavnej obrazovke.
 The magnifier opens the map: there you find a town and add it to the list.	Lupa otvorí mapu: tam nájdeš obec a pridáš ju do zoznamu.
 The page moves by itself to the part explained.	Stránka sa sama posunie k vysvetľovanej časti.
+Estimated reserve	Odhad zásoby
+Slight water stress	Mierny nedostatok vody
+Critical stress	Kritický stres
+estimate	odhad
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Odhad zásoby je voda, ktorá zostala v pôde, zo 100 mm: pred 28 dňami začína na polovici, potom každý deň pripočíta dážď a vašu závlahu a odpočíta výpar, viac či menej podľa fázy plodiny. 50 % a viac je optimum, 25–50 % mierny stres, pod 25 % kritický. Je to odhad bez údajov o vašej pôde: overte v poli.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspirácia (ET0) a koeficienty plodín (Kc) pre vodu v pôde.

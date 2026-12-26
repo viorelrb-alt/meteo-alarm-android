@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.355 · 26.12.2026
+Nykyinen versio: v.2.356 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Arvioitu vesivarasto|Tilastoissa, Vesi & maa: maahan jäänyt vesi päivä päivältä kasvin vaiheen ja kastelusi mukaan.
 »@info Opastus siirtää sivua|Selitettävä osa näkyy kehyksessä kokonaan, vaikka sivua olisi vieritetty.
 »@info Opastus kolmessa osassa|Sää ja widgetit, viljelijätila ja navigointi; (?) myös tavallisilla näytöillä.
 »@parcel Painike (?)|Jokaisella viljelijän näytöllä; ohje mahtuu aina näytölle.

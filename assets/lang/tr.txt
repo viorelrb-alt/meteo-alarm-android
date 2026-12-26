@@ -2599,3 +2599,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Bir yere dokununca havası ana ekranda görünür.
 The magnifier opens the map: there you find a town and add it to the list.	Büyüteç haritayı açar: orada bir yer bulur ve listeye eklersin.
 The page moves by itself to the part explained.	Sayfa, anlatılan bölüme kendiliğinden gider.
+Estimated reserve	Tahmini rezerv
+Slight water stress	Hafif su stresi
+Critical stress	Kritik stres
+estimate	tahmin
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Tahmini rezerv, 100 mm üzerinden toprakta kalan sudur: 28 gün önce yarı dolu başlar, sonra her gün yağmur ve sulamanız eklenir, buharlaşma ise ürünün gelişme dönemine göre az ya da çok çıkarılır. %50 ve üzeri ideal, %25–50 hafif stres, %25’in altı kritiktir. Toprağınıza ait veri olmadan yapılan bir tahmindir: tarlada kontrol edin.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Toprak suyu için evapotranspirasyon (ET0) ve bitki katsayıları (Kc).

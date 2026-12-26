@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.355 · 26.12.2026
+Versiunea curentă: v.2.356 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Rezervă estimată|În Statistici, Apă & Sol: apa rămasă în sol, zi cu zi, după stadiul culturii și irigarea ta.
 »@info Tutorialul mută ecranul|Partea explicată se vede întreagă în selecție, și când ecranul era defilat.
 »@info Tutorial în trei părți|Meteo cu widgeturi, Mod Fermier și Navigare; butonul (?) e și pe ecranele normale.
 »@parcel Butonul (?)|Pe fiecare ecran Fermier; ajutorul încape mereu pe ecran.
