@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.349 · 26.12.2026
+Súčasná verzia: v.2.350 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Dnes na parcele|Postrek, choroby, voda a ochranná doba v jednom riadku.
 »@about Zdroje a licencie|V časti „O aplikácii“, tlačidlo „Otvoriť“.
 »@parcel Ochranná lehota|Po ošetrení pozemok ukazuje, dokedy nezberať.
 »@map Moja stopa|Bod každých 10 minút.

@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Vådtemperatur, til sprøjtning.
 Dew point, for wet leaves.	Dugpunkt, til våde blade.
 About the app, its sources and licences, and what's new.	Om appen, dens kilder og licenser og nyheder.
 Sources and licences: ⚙︎ › About.	Kilder og licenser: ⚙︎ › Om.
+Today: 	I dag: 
+no weather data	ingen vejrdata
+No spray window in 24 h	Intet sprøjtevindue i 24 t
+Spray good {1}	God sprøjtning {1}
+Spray only with care {1}	Sprøjt kun med forsigtighed {1}
+high {1} risk	{1}: høj risiko
+medium {1} risk	{1}: middel risiko
+fungal disease	svampesygdomme
+water OK	vand OK
+slight water deficit	let vandunderskud
+water deficit, irrigate	vandunderskud, vand marken
+PHI until {1}	Sprøjtefrist til {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	I DAG, på hver parcel: én linje med sprøjtning, sygdomsrisiko, vand (7 dage) og sprøjtefrist; grøn, gul eller rød efter det værste.
+all of the next 24 h	i alle de næste 24 t

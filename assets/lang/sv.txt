@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Våt temperatur, för besprutning.
 Dew point, for wet leaves.	Daggpunkt, för våta blad.
 About the app, its sources and licences, and what's new.	Om appen, dess källor och licenser samt nyheter.
 Sources and licences: ⚙︎ › About.	Källor och licenser: ⚙︎ › Om.
+Today: 	I dag: 
+no weather data	inga väderdata
+No spray window in 24 h	Inget sprutfönster inom 24 h
+Spray good {1}	Bra sprutläge {1}
+Spray only with care {1}	Spruta bara försiktigt {1}
+high {1} risk	{1}: hög risk
+medium {1} risk	{1}: måttlig risk
+fungal disease	svampsjukdomar
+water OK	vatten OK
+slight water deficit	lätt vattenunderskott
+water deficit, irrigate	vattenunderskott, bevattna
+PHI until {1}	Karenstid till {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	I DAG, på varje skifte: en rad med sprutning, sjukdomsrisk, vatten (7 dagar) och karenstid; grönt, gult eller rött efter det sämsta.
+all of the next 24 h	under hela de kommande 24 h

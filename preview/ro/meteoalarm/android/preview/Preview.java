@@ -427,6 +427,10 @@ public final class Preview {
 			for (String[] r : s.rainInfo(3)) System.out.println("rain " + r[0] + ": " + r[1]);
 			for (String[] r : s.rain24Info()) System.out.println("rain24 " + r[0] + ": " + r[1]);
 			if (opts.contains(" parcel")) {
+				// v2.350: the "Today" line of the parcel's page
+				ro.meteoalarm.android.core.ParcelToday line = ro.meteoalarm.android.core.ParcelToday.of(s.farm, s.farm == null ? -1 : s.farm.nowIndex(s.now),
+						ro.meteoalarm.android.core.Farm.date(s.now, 0), "Septorioză", 0, "", false);
+				System.out.println(line.level + " " + line.text);
 				// v2.60: a parcel as the main screen (3rd of 4), with a long name.
 				s.parcel = "parcela 96/5 Valea Mare de lângă pădure";
 				s.pages = 4;

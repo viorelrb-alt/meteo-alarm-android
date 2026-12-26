@@ -2705,3 +2705,17 @@ Wet-bulb temperature, for spraying.	Temperatura de bulbo húmedo, para fumigar.
 Dew point, for wet leaves.	Punto de rocío, para las hojas mojadas.
 About the app, its sources and licences, and what's new.	Sobre la aplicación, sus fuentes y licencias y las novedades.
 Sources and licences: ⚙︎ › About.	Fuentes y licencias: ⚙︎ › Acerca de.
+Today: 	Hoy: 
+no weather data	sin datos del tiempo
+No spray window in 24 h	Sin ventana para pulverizar en 24 h
+Spray good {1}	Buena pulverización {1}
+Spray only with care {1}	Pulverizar solo con cuidado {1}
+high {1} risk	{1}: riesgo alto
+medium {1} risk	{1}: riesgo medio
+fungal disease	enfermedades fúngicas
+water OK	agua suficiente
+slight water deficit	ligero déficit de agua
+water deficit, irrigate	déficit de agua, regar
+PHI until {1}	Plazo de seguridad hasta {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	HOY, en cada parcela: una línea con pulverización, riesgo de enfermedades, agua (7 días) y plazo de seguridad; verde, amarillo o rojo según lo peor.
+all of the next 24 h	en todas las próximas 24 h

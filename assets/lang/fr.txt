@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Température du thermomètre mouillé, pour 
 Dew point, for wet leaves.	Point de rosée, pour les feuilles mouillées.
 About the app, its sources and licences, and what's new.	L’application, ses sources et licences, et les nouveautés.
 Sources and licences: ⚙︎ › About.	Sources et licences: ⚙︎ › À propos.
+Today: 	Aujourd’hui : 
+no weather data	pas de données météo
+No spray window in 24 h	Aucun créneau de traitement en 24 h
+Spray good {1}	Bon créneau de traitement {1}
+Spray only with care {1}	Traiter avec prudence {1}
+high {1} risk	{1} : risque élevé
+medium {1} risk	{1} : risque moyen
+fungal disease	maladies fongiques
+water OK	eau suffisante
+slight water deficit	léger déficit en eau
+water deficit, irrigate	déficit en eau, irriguer
+PHI until {1}	Délai avant récolte jusqu’au {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	AUJOURD’HUI, sur chaque parcelle : une ligne avec le traitement, le risque de maladie, l’eau (7 jours) et le délai avant récolte ; vert, jaune ou rouge selon le pire.
+all of the next 24 h	pendant les 24 prochaines heures

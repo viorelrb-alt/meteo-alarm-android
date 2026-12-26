@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Mitrā termometra temperatūra, smidzināša
 Dew point, for wet leaves.	Rasas punkts, slapjām lapām.
 About the app, its sources and licences, and what's new.	Par lietotni, tās avotiem, licencēm un jaunumiem.
 Sources and licences: ⚙︎ › About.	Avoti un licences: ⚙︎ › Par.
+Today: 	Šodien: 
+no weather data	nav laika datu
+No spray window in 24 h	24 h nav smidzināšanas loga
+Spray good {1}	Labi smidzināt {1}
+Spray only with care {1}	Smidzināt tikai piesardzīgi {1}
+high {1} risk	{1}: augsts risks
+medium {1} risk	{1}: vidējs risks
+fungal disease	sēnīšu slimības
+water OK	ūdens pietiek
+slight water deficit	neliels ūdens trūkums
+water deficit, irrigate	ūdens trūkums, laistiet
+PHI until {1}	Nogaidīšanas laiks līdz {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ŠODIEN, katrā laukā: viena rinda ar smidzināšanu, slimību risku, ūdeni (7 dienas) un nogaidīšanas laiku; zaļš, dzeltens vai sarkans pēc sliktākā.
+all of the next 24 h	visas nākamās 24 h

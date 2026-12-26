@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.349 · 26.12.2026
+Verżjoni attwali: v.2.350 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Illum fuq l-għalqa|Bexx, mard, ilma u stennija f’linja waħda.
 »@about Sorsi u liċenzji|F’„Dwar“, buttuna „Iftaħ“.
 »@parcel Intervall qabel il-ħsad|Wara trattament l-għalqa turi sa meta m’għandekx taħsad.
 »@map Il-marka tiegħi|Punt kull 10 minuti.

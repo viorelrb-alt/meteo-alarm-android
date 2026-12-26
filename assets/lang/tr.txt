@@ -2522,3 +2522,17 @@ Wet-bulb temperature, for spraying.	İlaçlama için yaş termometre sıcaklığ
 Dew point, for wet leaves.	Islak yapraklar için çiy noktası.
 About the app, its sources and licences, and what's new.	Uygulama, kaynakları ve lisansları ile yenilikler.
 Sources and licences: ⚙︎ › About.	Kaynaklar ve lisanslar: ⚙︎ › Hakkında.
+Today: 	Bugün: 
+no weather data	hava verisi yok
+No spray window in 24 h	24 saatte ilaçlama penceresi yok
+Spray good {1}	İlaçlama uygun {1}
+Spray only with care {1}	Yalnızca dikkatle ilaçlayın {1}
+high {1} risk	{1}: yüksek risk
+medium {1} risk	{1}: orta risk
+fungal disease	mantar hastalıkları
+water OK	su yeterli
+slight water deficit	hafif su açığı
+water deficit, irrigate	su açığı, sulayın
+PHI until {1}	Hasat öncesi bekleme: {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	BUGÜN, her parselde: ilaçlama, hastalık riski, su (7 gün) ve bekleme süresi tek satırda; en kötüsüne göre yeşil, sarı veya kırmızı.
+all of the next 24 h	önümüzdeki 24 saat boyunca

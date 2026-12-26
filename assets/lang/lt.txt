@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Drėgnojo termometro temperatūra, purškimu
 Dew point, for wet leaves.	Rasos taškas, šlapiems lapams.
 About the app, its sources and licences, and what's new.	Apie programėlę, jos šaltinius, licencijas ir naujienas.
 Sources and licences: ⚙︎ › About.	Šaltiniai ir licencijos: ⚙︎ › Apie.
+Today: 	Šiandien: 
+no weather data	nėra orų duomenų
+No spray window in 24 h	Per 24 val. nėra laiko purkšti
+Spray good {1}	Gera purkšti {1}
+Spray only with care {1}	Purkšti tik atsargiai {1}
+high {1} risk	{1}: didelė rizika
+medium {1} risk	{1}: vidutinė rizika
+fungal disease	grybinės ligos
+water OK	vandens pakanka
+slight water deficit	nedidelis vandens trūkumas
+water deficit, irrigate	trūksta vandens, laistykite
+PHI until {1}	Karencijos laikas iki {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ŠIANDIEN, kiekviename sklype: viena eilutė su purškimu, ligų rizika, vandeniu (7 dienos) ir karencijos laiku; žalia, geltona arba raudona pagal blogiausią.
+all of the next 24 h	visas artimiausias 24 val.

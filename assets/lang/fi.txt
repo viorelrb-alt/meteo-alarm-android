@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Märkälämpötila, ruiskutusta varten.
 Dew point, for wet leaves.	Kastepiste, märkiä lehtiä varten.
 About the app, its sources and licences, and what's new.	Tietoja sovelluksesta, sen lähteistä, lisensseistä ja uutuuksista.
 Sources and licences: ⚙︎ › About.	Lähteet ja lisenssit: ⚙︎ › Tietoja.
+Today: 	Tänään: 
+no weather data	ei säätietoja
+No spray window in 24 h	Ei ruiskutusikkunaa 24 tuntiin
+Spray good {1}	Hyvä ruiskutusaika {1}
+Spray only with care {1}	Ruiskuta vain varoen {1}
+high {1} risk	{1}: suuri riski
+medium {1} risk	{1}: kohtalainen riski
+fungal disease	sienitaudit
+water OK	vettä riittävästi
+slight water deficit	lievä vesivaje
+water deficit, irrigate	vesivaje, kastele
+PHI until {1}	Varoaika {1} asti
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	TÄNÄÄN, joka lohkolla: yksi rivi ruiskutuksesta, tautiriskistä, vedestä (7 päivää) ja varoajasta; vihreä, keltainen tai punainen huonoimman mukaan.
+all of the next 24 h	koko seuraavat 24 tuntia
