@@ -1,5 +1,6 @@
-Trenutačna verzija: v.2.360 · 26.12.2026
+Trenutačna verzija: v.2.361 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Kopije bez odabira mape|Aplikacija ih sama čuva i prikazuje pri vraćanju.
 »@parcel Sezone|Žetve parcele s kišom, navodnjavanjem i tretiranjima; usporedite dvije.
 »@parcel Sigurnosna kopija|Parcela, ručna ili automatska, s izvozom na Google Disk.
 »@info Podsjetnik za kopiju|Obavijest i obojeni okvir u ⚙︎.

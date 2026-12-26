@@ -2668,7 +2668,7 @@ Update available: 	Доступно обновление:
 Active substance (optional) goes into the treatment register of the PDF.	Действующее вещество (необязательно) попадает в журнал обработок в PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В истории «Сезоны» показывают каждый урожай с дождём, суммой температур, поливом и обработками и сравнивают два.
 Backup copy, Export / Import	Резервная копия, Экспорт / Импорт
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» ⇄ вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца в папку (остаются 4 последние). Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» ⇄ вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца хранятся приложением (4 последние; пропадут при удалении приложения). «Восстановить» их показывает. Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
 The automatic backup copy failed ›	Автоматическая копия не удалась ›
 Spray at any hour of the next 24 h	Опрыскивайте в любой час ближайших 24 ч
 Spray with care at any hour of the next 24 h	Опрыскивайте осторожно в любой час ближайших 24 ч
@@ -2680,7 +2680,6 @@ the chosen file	выбранный файл
 crops, history, bin	культуры, история, корзина
 No copy yet.	Копий пока нет.
 Last copy: 	Последняя копия: 
-The automatic copy of {1} failed. Choose the place again.	Автоматическая копия от {1} не удалась. Выберите место снова.
 Copy now	Копировать сейчас
 Which parcels:	Какие участки:
 Save a copy	Сохранить копию
@@ -2700,3 +2699,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	К
 Restore from a copy	Восстановить из копии
 Towns and settings too: Export / Import ›	И населённые пункты и настройки: Экспорт / Импорт ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Ты можешь экспортировать настройки приложения (пункты, избранное, участки и предпочтения, всё настроенное на одном устройстве) и легко импортировать их на второе устройство Android или при смене телефона: ⚙︎ › Участки › ⇄ › Экспорт / Импорт.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Приложение само хранит 4 последние автоматические копии. При удалении приложения они пропадут: иногда экспортируйте копию.
+Automatic copies	Автоматические копии
+From elsewhere	Из другого места
+Choose a file	Выбрать файл
+‹ Backup copy	‹ Резервная копия
+The automatic copy of {1} failed. Export a copy by hand.	Автоматическая копия от {1} не удалась. Экспортируйте копию вручную.

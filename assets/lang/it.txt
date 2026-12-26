@@ -2734,7 +2734,7 @@ Update available: 	Aggiornamento disponibile:
 Active substance (optional) goes into the treatment register of the PDF.	Il principio attivo (facoltativo) va nel registro dei trattamenti del PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Nello storico, Stagioni mostra ogni raccolto con pioggia, gradi giorno, irrigazione e trattamenti, e ne confronta due.
 Backup copy, Export / Import	Copia di sicurezza, Esporta / Importa
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Nella pagina Parcelle, ⇄ in alto. Copia di sicurezza: Salva, Esporta su Google Drive o Invia; automatica ogni 14 giorni, mensile o ogni 2 mesi in una cartella (restano le ultime 4). Se i dati sono cambiati e non esportati, una notifica e un riquadro in alto in ⚙︎ lo ricordano (arancione, poi rosso). Esporta / Importa sposta anche località e impostazioni.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Nella pagina Parcelle, ⇄ in alto. Copia di sicurezza: Salva, Esporta su Google Drive o Invia; automatica ogni 14 giorni, mensile o ogni 2 mesi conservata dall’app (le ultime 4; si perdono se si rimuove l’app). Ripristina le mostra. Se i dati sono cambiati e non esportati, una notifica e un riquadro in alto in ⚙︎ lo ricordano (arancione, poi rosso). Esporta / Importa sposta anche località e impostazioni.
 The automatic backup copy failed ›	La copia automatica non è riuscita ›
 Spray at any hour of the next 24 h	Trattare a qualsiasi ora delle prossime 24 h
 Spray with care at any hour of the next 24 h	Trattare con cautela a qualsiasi ora delle prossime 24 h
@@ -2746,7 +2746,6 @@ the chosen file	il file scelto
 crops, history, bin	colture, storico, cestino
 No copy yet.	Ancora nessuna copia.
 Last copy: 	Ultima copia: 
-The automatic copy of {1} failed. Choose the place again.	La copia automatica del {1} non è riuscita. Scegli di nuovo il posto.
 Copy now	Copia ora
 Which parcels:	Quali parcelle:
 Save a copy	Salva una copia
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Un
 Restore from a copy	Ripristina da una copia
 Towns and settings too: Export / Import ›	Anche località e impostazioni: Esporta / Importa ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Puoi esportare le impostazioni dell'app (località, preferiti, parcelle e preferenze, tutto ciò che hai configurato su un dispositivo) e importarle facilmente su un secondo dispositivo Android o quando cambi telefono: ⚙︎ › Appezzamenti › ⇄ › Esporta / Importa.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	L’app conserva da sola le ultime 4 copie automatiche. Si perdono se rimuovi l’app: esportane una ogni tanto.
+Automatic copies	Copie automatiche
+From elsewhere	Da altrove
+Choose a file	Scegli un file
+‹ Backup copy	‹ Copia di sicurezza
+The automatic copy of {1} failed. Export a copy by hand.	La copia automatica del {1} non è riuscita. Esporta una copia a mano.

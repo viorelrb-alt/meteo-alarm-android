@@ -1,5 +1,6 @@
-Obecna wersja: v.2.360 · 26.12.2026
+Obecna wersja: v.2.361 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Kopie bez wybierania folderu|Aplikacja przechowuje je sama i pokazuje przy przywracaniu.
 »@parcel Sezony|Zbiory z działki z deszczem, nawadnianiem i zabiegami; porównaj dwa.
 »@parcel Kopia zapasowa|Działek, ręczna lub automatyczna, z eksportem na Dysk Google.
 »@info Przypomnienie o kopii|Powiadomienie i kolorowa ramka w ⚙︎.

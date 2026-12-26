@@ -2734,7 +2734,7 @@ Update available: 	Nuashonrú ar fáil:
 Active substance (optional) goes into the treatment register of the PDF.	Téann an tsubstaint ghníomhach (roghnach) i gclár cóireálacha an PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Sa stair, taispeánann Séasúir gach fómhar leis an mbáisteach, céimlaethanta, uisciú agus cóireálacha, agus cuireann sé dhá cheann i gcomparáid.
 Backup copy, Export / Import	Cóip chúltaca, Easpórtáil / Iompórtáil
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, ⇄ ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí i bhfillteán (fanann na 4 cinn is déanaí). Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, ⇄ ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí a choinníonn an aip (na 4 cinn is déanaí; cailltear iad má bhaintear an aip). Taispeánann Athchóirigh iad. Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
 The automatic backup copy failed ›	Theip ar an gcóip uathoibríoch ›
 Spray at any hour of the next 24 h	Spraeáil am ar bith sna 24 u amach romhainn
 Spray with care at any hour of the next 24 h	Spraeáil go cúramach am ar bith sna 24 u amach romhainn
@@ -2746,7 +2746,6 @@ the chosen file	an comhad roghnaithe
 crops, history, bin	barra, stair, bosca bruscair
 No copy yet.	Níl cóip ann fós.
 Last copy: 	An chóip dheireanach: 
-The automatic copy of {1} failed. Choose the place again.	Theip ar an gcóip uathoibríoch ar {1}. Roghnaigh an áit arís.
 Copy now	Cóipeáil anois
 Which parcels:	Cé na páirceanna:
 Save a copy	Sábháil cóip
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	C�
 Restore from a copy	Aischuir ó chóip
 Towns and settings too: Export / Import ›	Bailte agus socruithe freisin: Easpórtáil / Iompórtáil ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › ⇄ › Easpórtáil / Iompórtáil.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Coinníonn an aip féin na 4 chóip uathoibríocha is déanaí. Cailltear iad má bhaintear an aip: easpórtáil cóip anois is arís.
+Automatic copies	Cóipeanna uathoibríocha
+From elsewhere	Ó áit eile
+Choose a file	Roghnaigh comhad
+‹ Backup copy	‹ Cóip chúltaca
+The automatic copy of {1} failed. Export a copy by hand.	Theip ar chóip uathoibríoch {1}. Easpórtáil cóip de láimh.

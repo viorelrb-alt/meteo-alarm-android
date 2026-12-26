@@ -143,22 +143,25 @@ public class SeasonsShotTest {
 		if (!ok) throw new AssertionError(what);
 	}
 
-	/** The automatic copy into one file, its "only if changed", and the restore from it. */
+	/** The automatic copies in the app's own folder, "only if changed", the last 4, and the restore from one. */
 	private void copies(Activity app) throws Exception {
-		File f = new File(app.getCacheDir(), "copy.json");
-		f.delete();
-		Fetcher.prefs(app).edit().putString(ParcelCopy.FILE, Uri.fromFile(f).toString()).putInt(ParcelCopy.FREQ, 1).commit();
+		for (File x : ParcelCopy.copies(app)) x.delete();
+		Fetcher.prefs(app).edit().putInt(ParcelCopy.FREQ, 1).commit();
 		ParcelCopy.run(app);
-		check(f.length() > 100 && Fetcher.prefs(app).getLong(ParcelCopy.LAST, 0) > 0, "first copy " + f.length() + " " + Fetcher.prefs(app).getString(ParcelCopy.ERR, "-") + " " + Parcels.all(app).size() + " " + Fetcher.read(app, "log.txt"));
+		check(ParcelCopy.copies(app).size() == 1 && ParcelCopy.copies(app).get(0).length() > 100, "first copy " + Fetcher.prefs(app).getString(ParcelCopy.ERR, "-"));
+		File f = ParcelCopy.copies(app).get(0);
 		String text = new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8");
 		check(text.contains("cropFiles") && !text.contains("\"settings\""), "copy holds the parcels only");
-		f.delete();
+		// older copies from earlier days: a new one keeps only the last 4
+		for (int i = 1; i <= 5; i++) java.nio.file.Files.write(new File(ParcelCopy.dir(app), ParcelCopy.PREFIX + "2020-01-0" + i + "-1200.json").toPath(), text.getBytes("UTF-8"));
 		Fetcher.prefs(app).edit().putLong(ParcelCopy.LAST, System.currentTimeMillis() - 20 * 86400000L).commit();
 		ParcelCopy.run(app);
-		check(!f.exists(), "unchanged data: no new copy");
+		check(ParcelCopy.copies(app).size() == 6, "unchanged data: no new copy " + ParcelCopy.copies(app).size());
+		f.delete();
 		CropShotTest.ev(app, 7, Crops.NOTE, "", today(), "text", "nou");
 		ParcelCopy.run(app);
-		check(f.exists(), "changed data: a new copy");
+		check(ParcelCopy.copies(app).size() == 4, "changed data: a new copy, the last 4 kept " + ParcelCopy.copies(app).size());
+		f = ParcelCopy.copies(app).get(0);
 		// restore with Replace: a deleted parcel and its history come back
 		String copy = new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8");
 		int n = CropStore.events(app, 7).size();
@@ -167,11 +170,7 @@ public class SeasonsShotTest {
 		ParcelCopy.run(app);
 		Backup.apply(app, Backup.read(copy), true, ParcelCopy.sel());
 		check(Parcels.all(app).size() == 1 && CropStore.events(app, 7).size() == n, "restored " + Parcels.all(app).size() + " " + CropStore.events(app, 7).size() + "/" + n);
-		// a place that cannot be written: the error is shown, nothing is lost
-		Fetcher.prefs(app).edit().putString(ParcelCopy.FILE, "file:///nu/exista/copy.json").putLong(ParcelCopy.LAST, 0).commit();
-		ParcelCopy.run(app);
-		check(Fetcher.prefs(app).getString(ParcelCopy.ERR, "").length() > 0, "failure kept");
-		Fetcher.prefs(app).edit().remove(ParcelCopy.FILE).putInt(ParcelCopy.FREQ, 1).commit();
+		Fetcher.prefs(app).edit().putInt(ParcelCopy.FREQ, 1).commit();
 	}
 
 	@Test
@@ -326,15 +325,19 @@ public class SeasonsShotTest {
 		Intent sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
 		check(sent != null && Intent.ACTION_SEND.equals(sent.getAction()) && "com.google.android.apps.docs".equals(sent.getPackage())
 				&& sent.getParcelableExtra(Intent.EXTRA_STREAM) != null, "export to Drive " + sent);
-		// the window with a chosen folder and a copy made
-		Fetcher.prefs(a).edit().putString(ParcelCopy.TREE, "content://x/tree/y").putString(ParcelCopy.PLACE, "Copii Meteo")
-				.putLong(ParcelCopy.LAST, System.currentTimeMillis()).remove(ParcelCopy.ERR).commit();
+		// the window with a copy made
+		Fetcher.prefs(a).edit().putLong(ParcelCopy.LAST, System.currentTimeMillis()).remove(ParcelCopy.ERR).commit();
 		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
 		ShadowLooper.idleMainLooper();
 		shot("15-copy-set");
 		bottom();
 		shot("16-copy-set-end");
-		Fetcher.prefs(a).edit().remove(ParcelCopy.TREE).commit();
+		// Restore: the app's own copies are listed; a tap on the newest asks what to bring back
+		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
+		ShadowLooper.idleMainLooper();
+		tap(isRo ? "Pune la loc dintr-o copie" : ro.meteoalarm.android.core.Tr.t("Restore from a copy"));
+		check(!ParcelCopy.copies(a).isEmpty(), "a copy to restore");
+		shot("21-restore");
 		a.onBackPressed();
 		check(!ParcelCopy.open(), "Back closes the copy window");
 		Fetcher.prefs(a).edit().putString(ParcelCopy.ERR, "26.12.2026 21:00").commit();

@@ -2668,7 +2668,7 @@ Update available: 	Güncelleme var:
 Active substance (optional) goes into the treatment register of the PDF.	Etken madde (isteğe bağlı) PDF'deki ilaçlama kaydına girer.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Geçmişte Sezonlar her hasadı yağmur, sıcaklık toplamı, sulama ve ilaçlamalarla gösterir ve ikisini karşılaştırır.
 Backup copy, Export / Import	Yedek kopya, Dışa / İçe aktarma
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte ⇄. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak bir klasöre (son 4 kalır). Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte ⇄. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak uygulamada saklanır (son 4; uygulama kaldırılırsa silinir). Geri yükle bunları gösterir. Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
 The automatic backup copy failed ›	Otomatik yedek başarısız oldu ›
 Spray at any hour of the next 24 h	Önümüzdeki 24 saatte her saat ilaçlanabilir
 Spray with care at any hour of the next 24 h	Önümüzdeki 24 saatte her saat dikkatle ilaçlanabilir
@@ -2680,7 +2680,6 @@ the chosen file	seçilen dosya
 crops, history, bin	ürünler, geçmiş, çöp kutusu
 No copy yet.	Henüz kopya yok.
 Last copy: 	Son kopya: 
-The automatic copy of {1} failed. Choose the place again.	{1} tarihli otomatik kopya başarısız. Yeri yeniden seçin.
 Copy now	Şimdi kopyala
 Which parcels:	Hangi tarlalar:
 Save a copy	Kopya kaydet
@@ -2700,3 +2699,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Go
 Restore from a copy	Kopyadan geri yükle
 Towns and settings too: Export / Import ›	Yerler ve ayarlar da: Dışa / İçe aktarma ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Uygulama ayarlarını (yerler, favoriler, parseller ve tercihler, bir cihazda kurduğun her şey) dışa aktarabilir ve ikinci bir Android cihaza ya da yeni telefona geçerken kolayca içe aktarabilirsin: ⚙︎ › Parseller › ⇄ › Dışa / İçe aktar.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Uygulama son 4 otomatik kopyayı kendisi saklar. Uygulama kaldırılırsa silinirler: ara sıra bir kopya aktarın.
+Automatic copies	Otomatik kopyalar
+From elsewhere	Başka yerden
+Choose a file	Dosya seç
+‹ Backup copy	‹ Yedek kopya
+The automatic copy of {1} failed. Export a copy by hand.	{1} tarihli otomatik kopya başarısız oldu. Elle bir kopya aktarın.

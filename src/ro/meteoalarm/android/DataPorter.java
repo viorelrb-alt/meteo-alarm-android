@@ -27,14 +27,6 @@ final class DataPorter {
 
 	/** True when the result was one of this window's (the file to save to, or the file to import). */
 	boolean result(int code, int res, Intent data) {
-		// v2.360: the folder of the parcels' automatic copies
-		if (code == reqSave + 2) {
-			if (res == Activity.RESULT_OK && data != null && data.getData() != null) {
-				ParcelCopy.place(a, data.getData(), data.getFlags(), true);
-				autoCopy();
-			}
-			return true;
-		}
 		if (code != reqSave && code != reqOpen) return false;
 		if (res == Activity.RESULT_OK && data != null && data.getData() != null) {
 			if (code == reqSave) saveData(data.getData());
@@ -73,12 +65,9 @@ final class DataPorter {
 				if (shareData("com.google.android.apps.docs")) copySent();
 			}
 
-			public void folder() {
-				start(new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE), reqSave + 2);
-			}
-
-			public void restore() {
-				start(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), reqOpen);
+			public void restore(java.io.File copy) {
+				if (copy != null) openData(android.net.Uri.fromFile(copy));
+				else start(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), reqOpen);
 			}
 
 			public void all() {

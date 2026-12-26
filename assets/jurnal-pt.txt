@@ -1,5 +1,6 @@
-Versão atual: v.2.360 · 26.12.2026
+Versão atual: v.2.361 · 26.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Cópias sem escolher pasta|A aplicação guarda-as e mostra-as ao repor.
 »@parcel Épocas|As colheitas da parcela com chuva, rega e tratamentos; compare duas.
 »@parcel Cópia de segurança|Das parcelas, à mão ou automática, com exportação para o Google Drive.
 »@info Lembrete da cópia|Notificação e caixa colorida em ⚙︎.

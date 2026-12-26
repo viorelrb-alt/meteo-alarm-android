@@ -2734,7 +2734,7 @@ Update available: 	Frissítés érhető el:
 Active substance (optional) goes into the treatment register of the PDF.	A hatóanyag (nem kötelező) bekerül a PDF kezelési naplójába.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Az előzményekben a Szezonok minden betakarítást mutat esővel, hőösszeggel, öntözéssel és kezelésekkel, és kettőt összehasonlít.
 Backup copy, Export / Import	Biztonsági másolat, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent ⇄. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta egy mappába (az utolsó 4 marad). Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent ⇄. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta az alkalmazás őrzi (az utolsó 4; az alkalmazás törlésével elvesznek). A Visszaállítás mutatja őket. Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
 The automatic backup copy failed ›	Az automatikus mentés nem sikerült ›
 Spray at any hour of the next 24 h	Permetezhet a következő 24 óra bármely órájában
 Spray with care at any hour of the next 24 h	Óvatosan permetezhet a következő 24 óra bármely órájában
@@ -2746,7 +2746,6 @@ the chosen file	a kiválasztott fájl
 crops, history, bin	kultúrák, előzmények, kuka
 No copy yet.	Még nincs másolat.
 Last copy: 	Utolsó másolat: 
-The automatic copy of {1} failed. Choose the place again.	A(z) {1} időpontú automatikus másolat nem sikerült. Válassza ki újra a helyet.
 Copy now	Másolás most
 Which parcels:	Mely parcellák:
 Save a copy	Másolat mentése
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	M�
 Restore from a copy	Visszaállítás másolatból
 Towns and settings too: Export / Import ›	Települések és beállítások is: Export / Import ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › ⇄ › Export / Import.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Az alkalmazás maga őrzi az utolsó 4 automatikus másolatot. Törléskor elvesznek: időnként exportáljon egyet.
+Automatic copies	Automatikus másolatok
+From elsewhere	Máshonnan
+Choose a file	Fájl kiválasztása
+‹ Backup copy	‹ Biztonsági másolat
+The automatic copy of {1} failed. Export a copy by hand.	A(z) {1} automatikus másolat nem sikerült. Exportáljon egyet kézzel.

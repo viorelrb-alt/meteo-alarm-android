@@ -2734,7 +2734,7 @@ Update available: 	Dostupná aktualizace:
 Active substance (optional) goes into the treatment register of the PDF.	Účinná látka (nepovinné) se zapisuje do evidence ošetření v PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V historii Sezóny ukazují každou sklizeň s deštěm, sumou teplot, závlahou a ošetřeními a porovnají dvě.
 Backup copy, Export / Import	Záložní kopie, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránce Pozemky, ⇄ nahoře. Záložní kopie: Uložit, Exportovat na Disk Google nebo Odeslat; automaticky po 14 dnech, měsíčně nebo po 2 měsících do složky (zůstávají 4 poslední). Když se data změnila a nebyla exportována, připomene to oznámení a rámeček nahoře v ⚙︎ (oranžový, později červený). Export / Import přenese i obce a nastavení.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránce Pozemky, ⇄ nahoře. Záložní kopie: Uložit, Exportovat na Disk Google nebo Odeslat; automaticky po 14 dnech, měsíčně nebo po 2 měsících které si aplikace ukládá sama (4 poslední; odinstalováním se ztratí). Obnovení je ukáže. Když se data změnila a nebyla exportována, připomene to oznámení a rámeček nahoře v ⚙︎ (oranžový, později červený). Export / Import přenese i obce a nastavení.
 The automatic backup copy failed ›	Automatická záloha selhala ›
 Spray at any hour of the next 24 h	Postřik kdykoli v příštích 24 h
 Spray with care at any hour of the next 24 h	Opatrný postřik kdykoli v příštích 24 h
@@ -2746,7 +2746,6 @@ the chosen file	vybraný soubor
 crops, history, bin	plodiny, historie, koš
 No copy yet.	Zatím žádná kopie.
 Last copy: 	Poslední kopie: 
-The automatic copy of {1} failed. Choose the place again.	Automatická kopie z {1} selhala. Vyberte místo znovu.
 Copy now	Kopírovat teď
 Which parcels:	Které pozemky:
 Save a copy	Uložit kopii
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Ko
 Restore from a copy	Obnovit z kopie
 Towns and settings too: Export / Import ›	I obce a nastavení: Export / Import ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Nastavení aplikace můžeš exportovat (obce, oblíbené, parcely a předvolby, vše, co jsi nastavil na jednom zařízení) a snadno je importovat do druhého zařízení Android nebo při přechodu na nový telefon: ⚙︎ › Pozemky › ⇄ › Export / Import.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Aplikace si sama nechává 4 poslední automatické kopie. Odinstalováním se ztratí: občas kopii exportujte.
+Automatic copies	Automatické kopie
+From elsewhere	Odjinud
+Choose a file	Vybrat soubor
+‹ Backup copy	‹ Záložní kopie
+The automatic copy of {1} failed. Export a copy by hand.	Automatická kopie z {1} se nezdařila. Exportujte kopii ručně.

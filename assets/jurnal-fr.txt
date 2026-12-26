@@ -1,5 +1,6 @@
-Version actuelle : v.2.360 · 26.12.2026
+Version actuelle : v.2.361 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Copies sans choisir de dossier|L’application les garde elle-même et les affiche à la restauration.
 »@parcel Saisons|Les récoltes de la parcelle avec pluie, irrigation et traitements ; comparez-en deux.
 »@parcel Copie de sauvegarde|Des parcelles, à la main ou automatique, avec export vers Google Drive.
 »@info Rappel de sauvegarde|Notification et encadré coloré dans ⚙︎.

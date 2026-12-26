@@ -2734,7 +2734,7 @@ Update available: 	Доступне оновлення:
 Active substance (optional) goes into the treatment register of the PDF.	Діюча речовина (необов'язково) потрапляє до журналу обробок у PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В історії «Сезони» показують кожен урожай з дощем, сумою температур, поливом і обробками та порівнюють два.
 Backup copy, Export / Import	Резервна копія, Експорт / Імпорт
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На сторінці «Ділянки» ⇄ угорі. Резервна копія: Зберегти, Експорт на Google Диск або Надіслати; автоматично раз на 14 днів, на місяць або на 2 місяці в папку (лишаються 4 останні). Якщо дані змінилися й не експортовані, нагадають сповіщення та плашка вгорі ⚙︎ (помаранчева, потім червона). Експорт / Імпорт переносить також населені пункти й налаштування.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На сторінці «Ділянки» ⇄ угорі. Резервна копія: Зберегти, Експорт на Google Диск або Надіслати; автоматично раз на 14 днів, на місяць або на 2 місяці які зберігає застосунок (4 останні; зникнуть, якщо його видалити). «Відновити» їх показує. Якщо дані змінилися й не експортовані, нагадають сповіщення та плашка вгорі ⚙︎ (помаранчева, потім червона). Експорт / Імпорт переносить також населені пункти й налаштування.
 The automatic backup copy failed ›	Автоматична копія не вдалася ›
 Spray at any hour of the next 24 h	Обприскуйте в будь-яку годину найближчих 24 год
 Spray with care at any hour of the next 24 h	Обприскуйте обережно в будь-яку годину найближчих 24 год
@@ -2746,7 +2746,6 @@ the chosen file	вибраний файл
 crops, history, bin	культури, історія, кошик
 No copy yet.	Копій ще немає.
 Last copy: 	Остання копія: 
-The automatic copy of {1} failed. Choose the place again.	Автоматична копія від {1} не вдалася. Виберіть місце знову.
 Copy now	Копіювати зараз
 Which parcels:	Які ділянки:
 Save a copy	Зберегти копію
@@ -2766,3 +2765,9 @@ A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	К
 Restore from a copy	Відновити з копії
 Towns and settings too: Export / Import ›	Також населені пункти й налаштування: Експорт / Імпорт ›
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Ти можеш експортувати налаштування застосунку (пункти, обране, ділянки й уподобання, усе налаштоване на одному пристрої) і легко імпортувати їх на другий пристрій Android або при зміні телефона: ⚙︎ › Ділянки › ⇄ › Експорт / Імпорт.
+The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Застосунок сам зберігає 4 останні автоматичні копії. Вони зникнуть, якщо його видалити: час від часу експортуйте копію.
+Automatic copies	Автоматичні копії
+From elsewhere	З іншого місця
+Choose a file	Вибрати файл
+‹ Backup copy	‹ Резервна копія
+The automatic copy of {1} failed. Export a copy by hand.	Автоматична копія від {1} не вдалася. Експортуйте копію вручну.

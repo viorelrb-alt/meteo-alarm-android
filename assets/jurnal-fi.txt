@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.360 · 26.12.2026
+Nykyinen versio: v.2.361 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Kopiot ilman kansion valintaa|Sovellus säilyttää ne itse ja näyttää palautettaessa.
 »@parcel Kaudet|Lohkon sadot sateineen, kasteluineen ja käsittelyineen; vertaa kahta.
 »@parcel Varmuuskopio|Lohkoista, käsin tai automaattisesti, vienti Google Driveen.
 »@info Muistutus kopiosta|Ilmoitus ja värillinen laatikko ⚙︎-valikossa.

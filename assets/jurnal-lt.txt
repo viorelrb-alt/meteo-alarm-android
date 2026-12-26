@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.360 · 26.12.2026
+Dabartinė versija: v.2.361 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Kopijos nesirenkant aplanko|Programėlė jas saugo pati ir parodo atkuriant.
 »@parcel Sezonai|Sklypo derliai su lietumi, laistymu ir purškimais; palyginkite du.
 »@parcel Atsarginė kopija|Sklypų, rankinė ar automatinė, su eksportu į „Google“ diską.
 »@info Kopijos priminimas|Pranešimas ir spalvotas langelis ⚙︎.
