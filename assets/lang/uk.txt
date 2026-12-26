@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Високий ризик: {1}% у наст
 High risk: {1}% in the next 24 hours	Високий ризик: {1}% у наступні 24 години
 Disease and pre-harvest interval alerts	Сповіщення про хвороби та строк очікування
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Сповіщення та поведінка, в режимі фермера, два перемикачі, спочатку вимкнені; діють для кожної ділянки з культурою, і без дзвіночка. Хвороба: ризик 60 % і більше, раз на день на ділянку. Строк очікування: в день закінчення або напередодні, один раз. З 22:00 до 06:00 нічого не надсилається.
+Maturity	Стиглість
+Early	Рання
+Mid-season	Середньорання
+Late	Пізня
+Early ripens sooner, late later (an estimate).	Рання достигає раніше, пізня пізніше (оцінка).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Олівець › Стиглість: рання, середньорання або пізня. Прогноз збирання враховує й температури самої ділянки за місяць, де збережено щонайменше 20 днів.

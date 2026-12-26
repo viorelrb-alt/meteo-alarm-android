@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.358 · 26.12.2026
+Nykyinen versio: v.2.359 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Sadonkorjuuarvio|Lajikkeen aikaisuus (aikainen, keskiaikainen, myöhäinen) ja lohkon omat lämpötilat.
 »@parcel Lohkohälytykset|⚙︎ › Varoitukset: ilmoitus suuresta tautiriskistä ja varoajan päättymisestä.
 »@parcel Ruiskutuskirjanpito|Tilastojen PDF-raportin lopussa ovat kaikki lohkon käsittelyt.
 »@parcel Arvioitu vesivarasto|Tilastoissa, Vesi & maa: maahan jäänyt vesi päivä päivältä kasvin vaiheen ja kastelusi mukaan.

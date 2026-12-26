@@ -521,7 +521,7 @@ final class Parcels {
 				ro.meteoalarm.android.core.Agro.Crop c = s.crop();
 				if (c == null) continue;
 				if (days == null) days = CropStore.days(ctx, p.id);
-				if (!ro.meteoalarm.android.core.Crops.harvestDue(s, ro.meteoalarm.android.core.Crops.harvestEst(c, s.sow, today, days, p.lat), today)) continue;
+				if (!ro.meteoalarm.android.core.Crops.harvestDue(s, ro.meteoalarm.android.core.Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat), today)) continue;
 				sp.edit().putString("ph_" + p.id, today).apply();
 				// Asked again in 7 days, unless the farmer answers sooner on the parcel page.
 				s.askAfter = ro.meteoalarm.android.core.Agro.plus(today, 7);

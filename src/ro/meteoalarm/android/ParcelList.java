@@ -339,7 +339,7 @@ final class ParcelList {
 				}
 				o.crops.add(name);
 				o.cols.add(cols[i]);
-				if (o.due < 0 && c != null && Crops.harvestDue(s, Crops.harvestEst(c, s.sow, today, days, p.lat), today)) o.due = i;
+				if (o.due < 0 && c != null && Crops.harvestDue(s, Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat), today)) o.due = i;
 			}
 			Farm.Data d = Parcels.data(act, p.id);
 			if (d != null) {

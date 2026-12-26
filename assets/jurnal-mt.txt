@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.358 · 26.12.2026
+Verżjoni attwali: v.2.359 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Stima tal-ħsad|Il-maturità tal-varjetà (bikrija, nofs, tard) u t-temperaturi tar-raba' stess.
 »@parcel Twissijiet tal-għelieqi|Minn ⚙︎ › Twissijiet: avviż għal riskju għoli ta’ mard u fi tmiem il-perjodu ta’ stennija.
 »@parcel Reġistru tat-trattamenti|Ir-rapport PDF tal-Istatistiċi jispiċċa bit-trattamenti kollha tar-raba'.
 »@parcel Riżerva tal-ilma stmata|Fl-Istatistika, Ilma u Ħamrija: l-ilma li fadal fil-ħamrija, jum b’jum, skont l-istadju tal-wiċċ tar-raba’ u t-tisqija tiegħek.

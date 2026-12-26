@@ -1,5 +1,6 @@
-Trenutačna verzija: v.2.358 · 26.12.2026
+Trenutačna verzija: v.2.359 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Procjena žetve|Dozrijevanje sorte (rana, srednje rana, kasna) i temperature same parcele.
 »@parcel Upozorenja za parcele|U ⚙︎ › Upozorenja: obavijest pri visokom riziku od bolesti i na kraju karence.
 »@parcel Evidencija tretiranja|PDF izvještaj iz Statistike završava svim tretiranjima parcele.
 »@parcel Procijenjena zaliha vode|U Statistici, Voda i tlo: voda koja je ostala u tlu, dan po dan, prema fazi usjeva i vašem navodnjavanju.

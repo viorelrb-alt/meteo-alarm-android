@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Riskju għoli: {1}% fit-48 siegħa li ġejj
 High risk: {1}% in the next 24 hours	Riskju għoli: {1}% fl-24 siegħa li ġejjin
 Disease and pre-harvest interval alerts	Twissijiet tal-mard u tal-perjodu ta’ stennija
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Twissijiet u mġiba, fil-modalità tal-bidwi, żewġ swiċċijiet, mitfija fil-bidu; jaħdmu għal kull għalqa b’uċuħ, anke mingħajr il-qanpiena. Marda: riskju ta’ 60 % jew aktar, darba kuljum għal kull għalqa. Perjodu ta’ stennija: fil-jum li jispiċċa jew il-jum ta’ qabel, darba. Xejn bejn it-22:00 u s-06:00.
+Maturity	Maturità
+Early	Bikrija
+Mid-season	Nofs staġun
+Late	Tard
+Early ripens sooner, late later (an estimate).	Il-bikrija ssir qabel, it-tardiva wara (stima).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Lapes › Maturità: bikrija, nofs staġun jew tard. L-istima tal-ħsad tuża wkoll it-temperaturi tar-raba' stess, għal xahar b'mill-inqas 20 jum miżmuma.

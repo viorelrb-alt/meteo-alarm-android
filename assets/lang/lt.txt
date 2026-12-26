@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Didelė rizika: {1}% per artimiausias 48 va
 High risk: {1}% in the next 24 hours	Didelė rizika: {1}% per artimiausias 24 valandas
 Disease and pre-harvest interval alerts	Įspėjimai apie ligas ir karencijos laiką
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Įspėjimai ir elgsena, ūkininko režime, du jungikliai, iš pradžių išjungti; jie galioja kiekvienam laukui su kultūra, ir be varpelio. Liga: rizika 60 % ar didesnė, kartą per dieną laukui. Karencijos laikas: pabaigos dieną arba dieną prieš, vieną kartą. Nuo 22:00 iki 06:00 nieko nesiunčiama.
+Maturity	Ankstyvumas
+Early	Ankstyva
+Mid-season	Vidutinio ankstyvumo
+Late	Vėlyva
+Early ripens sooner, late later (an estimate).	Ankstyva subręsta greičiau, vėlyva vėliau (įvertis).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Pieštukas › Ankstyvumas: ankstyva, vidutinio ankstyvumo ar vėlyva. Derliaus įvertis naudoja ir paties sklypo temperatūras už mėnesį, kurio išsaugota bent 20 dienų.

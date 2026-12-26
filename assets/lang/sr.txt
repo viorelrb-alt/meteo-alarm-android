@@ -2625,3 +2625,9 @@ High risk: {1}% in the next 48 hours	Висок ризик: {1}% у наредн
 High risk: {1}% in the next 24 hours	Висок ризик: {1}% у наредна 24 сата
 Disease and pre-harvest interval alerts	Упозорења на болест и каренцу
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Упозорења и понашање, у режиму пољопривредника, два прекидача, на почетку искључена; важе за сваку парцелу са културом, и без звонца. Болест: ризик 60 % или више, једном дневно по парцели. Каренца: на дан истека или дан пре, једном. Ништа између 22:00 и 06:00.
+Maturity	Сазревање
+Early	Рана
+Mid-season	Средње рана
+Late	Касна
+Early ripens sooner, late later (an estimate).	Рана сазрева пре, касна касније (процена).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Оловка › Сазревање: рана, средње рана или касна. Процена жетве користи и температуре саме парцеле за месец са најмање 20 сачуваних дана.

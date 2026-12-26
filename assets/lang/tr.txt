@@ -2625,3 +2625,9 @@ High risk: {1}% in the next 48 hours	Yüksek risk: önümüzdeki 48 saatte %{1}
 High risk: {1}% in the next 24 hours	Yüksek risk: önümüzdeki 24 saatte %{1}
 Disease and pre-harvest interval alerts	Hastalık ve bekleme süresi uyarıları
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Uyarılar ve davranış, çiftçi modunda, iki anahtar, başta kapalı; zili kapalı olsa da ürünü olan her parsel için çalışır. Hastalık: %60 veya üzeri risk, parsel başına günde bir. Bekleme süresi: bittiği gün veya bir gün önce, bir kez. 22:00 ile 06:00 arasında hiçbir şey gönderilmez.
+Maturity	Olgunlaşma
+Early	Erkenci
+Mid-season	Orta erkenci
+Late	Geççi
+Early ripens sooner, late later (an estimate).	Erkenci daha önce, geççi daha sonra olgunlaşır (tahmin).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Kalem › Olgunlaşma: erkenci, orta erkenci veya geççi. Hasat tahmini, en az 20 günü kayıtlı bir ay için parselin kendi sıcaklıklarını da kullanır.

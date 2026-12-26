@@ -1300,7 +1300,7 @@ final class StatsPage {
 		box.addView(pair(Tr.t("Last year", "Anul trecut"), Double.isNaN(l1) ? "–" : Math.round(l1) + " °C·" + Tr.t("days", "zile"), dim), wide(6));
 		if (!Double.isNaN(s1) && !Double.isNaN(s0)) box.addView(pair(Tr.t("Gained that day", "Câștigat în ziua aceea"), "+" + Math.round(s1 - s0), ink), wide(6));
 		if (!Double.isNaN(s1)) {
-			int st = Agro.stage(crop.type, s1);
+			int st = Agro.stage(crop.type, s1, mat());
 			String[] nm = Agro.stageNames(crop.type);
 			if (st >= 0 && st < nm.length) box.addView(pair(Tr.t("Stage", "Stadiu"), nm[st], ink), wide(6));
 		}
@@ -1560,13 +1560,21 @@ final class StatsPage {
 		body.addView(Tour.mark(s, "soil"));
 	}
 
+	/** The maturity of the crop shown: the subparcel's, or on the whole parcel the first one with a crop. */
+	int mat() {
+		if (cst == null) return 1;
+		if (sub >= 0) return cst.subs.get(sub).mat;
+		for (ro.meteoalarm.android.core.Crops.Sub u : cst.subs) if (u.crop.length() > 0) return u.mat;
+		return 1;
+	}
+
 	/** v2.356: the soil's estimated reserve of water, with the crop's coefficient and the irrigation, day by day. */
 	private View reserveCard() {
 		// The degree days of the crop's kc start with the sowing; an orchard or a vine starts them anew on 1 January.
 		String from = p.sow.length() == 10 ? p.sow : "";
 		if (from.length() == 10 && crop != null && crop.type == Agro.TREES && from.compareTo(today.substring(0, 4) + "-01-01") < 0) from = today.substring(0, 4) + "-01-01";
 		double mm = Agro.reserve(d, days, crop, from, today, p.lat,
-				CropStore.irrigationByDay(a, whole.id, sub >= 0 ? String.valueOf(cst.subs.get(sub).code) : null));
+				CropStore.irrigationByDay(a, whole.id, sub >= 0 ? String.valueOf(cst.subs.get(sub).code) : null), mat());
 		long pct = Math.round(mm / Agro.SOIL_CAP_MM * 100);
 		int lv = Agro.reserveLevel(pct);
 		String word = Double.isNaN(mm) ? "" : (lv == 0 ? Tr.t("Optimal", "Optim") : lv == 1 ? Tr.t("Slight water stress", "Ușor stres") : Tr.t("Critical stress", "Stres critic"))
@@ -1898,8 +1906,8 @@ final class StatsPage {
 			}
 			if (at >= 0) adv = xt - at;
 		}
-		final double[] g = Agro.stageGdd(crop.type);
-		final int st = Agro.stage(crop.type, Double.isNaN(sumT) ? 0 : sumT);
+		final double[] g = Agro.stageGdd(crop.type, mat());
+		final int st = Agro.stage(crop.type, Double.isNaN(sumT) ? 0 : sumT, mat());
 		final int next = st + 1 < g.length ? st + 1 : -1;
 
 		LinearLayout c = card();

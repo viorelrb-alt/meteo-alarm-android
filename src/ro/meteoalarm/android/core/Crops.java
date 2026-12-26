@@ -33,6 +33,8 @@ public final class Crops {
 		public double pct = Double.NaN;
 		/** "Have you harvested?": not asked again before this date ("" never asked). */
 		public String askAfter = "";
+		/** The variety's maturity: 0 early, 1 mid (the default), 2 late. */
+		public int mat = 1;
 
 		public Agro.Crop crop() {
 			if (crop.length() == 0) return null;
@@ -57,6 +59,7 @@ public final class Crops {
 			s.seenOn = seenOn;
 			s.pct = pct;
 			s.askAfter = askAfter;
+			s.mat = mat;
 			return s;
 		}
 	}
@@ -90,15 +93,18 @@ public final class Crops {
 			return o;
 		}
 
-		/** The state as lines of text: "area\t4.0", "cut\tlat1,lon1,lat2,lon2", "sub\tA\tcrop\ttype\tvariety\tsow\tharvest\tseen\tseenOn\tpct\taskAfter". */
+		/** The state as lines of text: "area\t4.0", "cut\tlat1,lon1,lat2,lon2", "sub\tA\tcrop\ttype\tvariety\tsow\tharvest\tseen\tseenOn\tpct\taskAfter[\tmat]" (mat only when not 1). */
 		public String text() {
 			StringBuilder b = new StringBuilder("v\t1\n");
 			if (!Double.isNaN(declared)) b.append("area\t").append(declared).append('\n');
 			for (double[] c : cuts) b.append("cut\t").append(c[0]).append(',').append(c[1]).append(',').append(c[2]).append(',').append(c[3]).append('\n');
-			for (Sub s : subs)
+			for (Sub s : subs) {
 				b.append("sub\t").append(s.code).append('\t').append(clean(s.crop)).append('\t').append(s.ctype).append('\t').append(clean(s.variety)).append('\t')
 						.append(s.sow).append('\t').append(s.harvestSet).append('\t').append(s.seen).append('\t').append(s.seenOn).append('\t')
-						.append(Double.isNaN(s.pct) ? "" : String.valueOf(s.pct)).append('\t').append(s.askAfter).append('\n');
+						.append(Double.isNaN(s.pct) ? "" : String.valueOf(s.pct)).append('\t').append(s.askAfter);
+				if (s.mat != 1) b.append('\t').append(s.mat);
+				b.append('\n');
+			}
 			return b.toString();
 		}
 
@@ -128,6 +134,7 @@ public final class Crops {
 						}
 						if (p.length > 9 && p[9].length() > 0) s.pct = Double.parseDouble(p[9]);
 						if (p.length > 10) s.askAfter = p[10];
+						if (p.length > 11) s.mat = parseInt(p[11], 1);
 						st.subs.add(s);
 					}
 				} catch (Exception e) {
@@ -474,6 +481,11 @@ public final class Crops {
 		return g[g.length - 1];
 	}
 
+	/** The same for a variety of maturity MAT. */
+	public static double total(int type, int mat) {
+		return total(type) * Agro.maturity(mat);
+	}
+
 	/** The degree-days from SOW to TODAY from DAYS (NaN: none known). */
 	public static double sum(Agro.Crop c, String sow, String today, Agro.Days days) {
 		if (c == null || sow.length() != 10 || days == null) return Double.NaN;
@@ -483,11 +495,18 @@ public final class Crops {
 
 	/**
 	 * The date the crop reaches its last stage: the known days' degree-days, then the typical
-	 * months' (shifted by LAT: 0.6 °C less per degree north of 45°); "" when unknown.
+	 * months' (the parcel's own means where DAYS has enough of that month, else the plain's, shifted by
+	 * LAT: 0.6 °C less per degree north of 45°); "" when unknown.
 	 */
 	public static String harvestEst(Agro.Crop c, String sow, String today, Agro.Days days, double lat) {
+		return harvestEst(c, sow, today, days, lat, 1);
+	}
+
+	/** The same for a variety of maturity MAT. */
+	public static String harvestEst(Agro.Crop c, String sow, String today, Agro.Days days, double lat, int mat) {
 		if (c == null || sow.length() != 10 || today.compareTo(sow) < 0 && days == null) return "";
-		double need = total(c.type), s = 0;
+		double need = total(c.type, mat), s = 0;
+		double[][] own = monthMeans(days, today);
 		String d = sow;
 		double shift = Double.isNaN(lat) ? 0 : -(lat - 45) * 0.6;
 		for (int k = 0; k < 800; k++) {
@@ -498,7 +517,7 @@ public final class Crops {
 			}
 			if (Double.isNaN(g)) {
 				int m = Integer.parseInt(d.substring(5, 7)) - 1;
-				g = Agro.gdd(NORM_MAX[m] + shift, NORM_MIN[m] + shift, c.base, c.cap);
+				g = own[m] != null ? Agro.gdd(own[m][0], own[m][1], c.base, c.cap) : Agro.gdd(NORM_MAX[m] + shift, NORM_MIN[m] + shift, c.base, c.cap);
 			}
 			s += g;
 			if (s >= need) return d;
@@ -507,9 +526,30 @@ public final class Crops {
 		return "";
 	}
 
+	/** A month needs this many known days for the parcel's own means to stand in for the typical ones. */
+	static final int OWN_DAYS = 20;
+
+	/** The parcel's own mean high / low by calendar month, from the days of DAYS up to TODAY; null: too few days. */
+	private static double[][] monthMeans(Agro.Days days, String today) {
+		double[][] out = new double[12][];
+		if (days == null) return out;
+		double[][] sum = new double[12][2];
+		int[] n = new int[12];
+		for (int k = 0; k < days.date.size(); k++) {
+			String d = days.date.get(k);
+			if (d.compareTo(today) > 0) break;
+			int m = Integer.parseInt(d.substring(5, 7)) - 1;
+			sum[m][0] += days.v.get(k)[0];
+			sum[m][1] += days.v.get(k)[1];
+			n[m]++;
+		}
+		for (int m = 0; m < 12; m++) if (n[m] >= OWN_DAYS) out[m] = new double[] { sum[m][0] / n[m], sum[m][1] / n[m] };
+		return out;
+	}
+
 	/** The stage now: the one seen (when later than the estimate's) or the estimate; { index, seen? 1 : 0 }. */
 	public static int[] stage(Sub s, double sum) {
-		int est = Double.isNaN(sum) ? -1 : Agro.stage(s.type(), sum);
+		int est = Double.isNaN(sum) ? -1 : Agro.stage(s.type(), sum, s.mat);
 		if (s.seen >= 0 && s.seen >= est) return new int[] { s.seen, 1 };
 		return new int[] { est, 0 };
 	}

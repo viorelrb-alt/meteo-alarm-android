@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Υψηλός κίνδυνος: {1}% τις 
 High risk: {1}% in the next 24 hours	Υψηλός κίνδυνος: {1}% τις επόμενες 24 ώρες
 Disease and pre-harvest interval alerts	Ειδοποιήσεις ασθένειας και χρόνου αναμονής
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Ειδοποιήσεις και συμπεριφορά, στη λειτουργία αγρότη, δύο διακόπτες, αρχικά κλειστοί· ισχύουν για κάθε αγροτεμάχιο με καλλιέργεια, και χωρίς το καμπανάκι. Ασθένεια: κίνδυνος 60 % ή περισσότερο, μία φορά την ημέρα ανά αγροτεμάχιο. Χρόνος αναμονής: την ημέρα λήξης ή την προηγούμενη, μία φορά. Τίποτα από τις 22:00 έως τις 06:00.
+Maturity	Πρωιμότητα
+Early	Πρώιμη
+Mid-season	Μεσοπρώιμη
+Late	Όψιμη
+Early ripens sooner, late later (an estimate).	Η πρώιμη ωριμάζει νωρίτερα, η όψιμη αργότερα (εκτίμηση).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Μολύβι › Πρωιμότητα: πρώιμη, μεσοπρώιμη ή όψιμη. Η εκτίμηση συγκομιδής χρησιμοποιεί και τις θερμοκρασίες του αγροτεμαχίου για μήνα με τουλάχιστον 20 αποθηκευμένες ημέρες.

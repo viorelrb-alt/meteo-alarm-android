@@ -1,5 +1,6 @@
-Obecna wersja: v.2.358 · 26.12.2026
+Obecna wersja: v.2.359 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Szacunek zbioru|Wczesność odmiany (wczesna, średnia, późna) i temperatury samej działki.
 »@parcel Alerty dla działek|W ⚙︎ › Alerty: powiadomienie o wysokim ryzyku choroby i o końcu karencji.
 »@parcel Ewidencja zabiegów|Raport PDF ze Statystyk kończy się wszystkimi zabiegami na działce.
 »@parcel Szacowany zapas wody|W Statystykach, Woda i gleba: woda pozostała w glebie, dzień po dniu, zależnie od fazy uprawy i twojego nawadniania.

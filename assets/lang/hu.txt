@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Magas kockázat: {1}% a következő 48 ór�
 High risk: {1}% in the next 24 hours	Magas kockázat: {1}% a következő 24 órában
 Disease and pre-harvest interval alerts	Betegség- és várakozási idő riasztások
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Riasztások és működés, gazda módban, két kapcsoló, kezdetben kikapcsolva; minden kultúrás parcellára érvényesek, a csengő nélkül is. Betegség: 60 % vagy nagyobb kockázat, parcellánként naponta egyszer. Várakozási idő: a lejárat napján vagy az előtte való napon, egyszer. 22:00 és 06:00 között semmi.
+Maturity	Érésidő
+Early	Korai
+Mid-season	Középérésű
+Late	Kései
+Early ripens sooner, late later (an estimate).	A korai hamarabb érik, a kései később (becslés).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Ceruza › Érésidő: korai, középérésű vagy kései. A betakarítás becslése a parcella saját hőmérsékleteit is használja olyan hónapra, amelyből legalább 20 nap el van mentve.

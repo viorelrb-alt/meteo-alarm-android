@@ -678,8 +678,9 @@ final class EditPage {
 		dl.leftMargin = px(10);
 		two.addView(dc, dl);
 		body.addView(two, wide(10));
+		if (c != null) body.addView(maturityCard(u, code), wide(10));
 		if (c != null && u.sow.length() == 10) {
-			String est = ro.meteoalarm.android.core.Crops.harvestEst(c, u.sow, ro.meteoalarm.android.core.Crops.today(), CropStore.days(a, p.id), p.lat);
+			String est = ro.meteoalarm.android.core.Crops.harvestEst(c, u.sow, ro.meteoalarm.android.core.Crops.today(), CropStore.days(a, p.id), p.lat, u.mat);
 			boolean set = u.harvestSet.length() == 10;
 			LinearLayout hc = card();
 			LinearLayout hr = row();
@@ -716,6 +717,34 @@ final class EditPage {
 					+ c.heatStage() + " (> 32 °C) · " + Tr.t("sowing soil ", "sol pentru semănat ") + Math.round(c.soilMin) + " °C", 13, false, dim), wide(6));
 			body.addView(th, wide(10));
 		}
+	}
+
+	/** v2.359: the variety's maturity (early / mid / late); it shifts the stages and the estimated harvest. */
+	private View maturityCard(final ro.meteoalarm.android.core.Crops.Sub u, String code) {
+		LinearLayout mc = card();
+		mc.addView(caps(Tr.t("Maturity", "Maturitate"), dim));
+		UiKit.Wrap w = new UiKit.Wrap(a, px(8));
+		String[] names = { Tr.t("Early", "Timpurie"), Tr.t("Mid-season", "Semitimpurie"), Tr.t("Late", "Tardivă") };
+		for (int i = 0; i < names.length; i++) {
+			final int m = i;
+			TextView ch = chip((u.mat == i ? "✓ " : "") + names[i], null, u.mat == i);
+			ch.setGravity(Gravity.CENTER);
+			ch.setMinHeight(px(48));
+			ch.setSelected(u.mat == i);
+			ch.setContentDescription(Tr.t("Maturity", "Maturitate") + " " + code + ": " + names[i]);
+			ch.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					keepAll();
+					u.mat = m;
+					Log.i(a, "FERMIER", "maturitatea: " + (m == 0 ? "timpurie" : m == 2 ? "tardivă" : "semitimpurie") + (st.split() ? " pe " + u.code : ""));
+					draw();
+				}
+			});
+			w.addView(ch);
+		}
+		mc.addView(w, wide(8));
+		mc.addView(tv(Tr.t("Early ripens sooner, late later (an estimate).", "Cea timpurie se coace mai devreme, cea tardivă mai târziu (estimare)."), 13, false, dim), wide(6));
+		return mc;
 	}
 
 	private View swatch(final int color) {
@@ -1010,6 +1039,7 @@ final class EditPage {
 	}
 
 	private void choose(String crop, int type) {
+		if (!cs.crop.equals(crop)) cs.mat = 1;
 		cs.crop = crop;
 		cs.ctype = type;
 		Log.i(a, "FERMIER", "cultura aleasă: " + crop + " (tip " + type + ")" + (st.split() ? " pe " + cs.code : ""));

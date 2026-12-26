@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Hohes Risiko: {1}% in den nächsten 48 Stun
 High risk: {1}% in the next 24 hours	Hohes Risiko: {1}% in den nächsten 24 Stunden
 Disease and pre-harvest interval alerts	Warnungen zu Krankheit und Wartezeit
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Warnungen & Verhalten, im Landwirt-Modus, zwei Schalter, anfangs aus; sie gelten für jede Parzelle mit Kultur, auch ohne ihre Glocke. Krankheit: Risiko ab 60 %, einmal am Tag je Parzelle. Wartezeit: am letzten Tag oder am Tag davor, einmal. Nichts zwischen 22:00 und 06:00.
+Maturity	Reife
+Early	Früh
+Mid-season	Mittelfrüh
+Late	Spät
+Early ripens sooner, late later (an estimate).	Frühe Sorten reifen eher, späte später (Schätzung).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Stift › Reife: früh, mittelfrüh oder spät. Die Ernteschätzung nutzt auch die Temperaturen der Parzelle für einen Monat mit mindestens 20 gespeicherten Tagen.

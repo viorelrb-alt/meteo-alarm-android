@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Riosca ard: {1}% sna 48 uair atá romhainn
 High risk: {1}% in the next 24 hours	Riosca ard: {1}% sna 24 uair atá romhainn
 Disease and pre-harvest interval alerts	Foláirimh galair agus tréimhse réamhbhainte
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Foláirimh agus iompar, sa mhód feirmeora, dhá lasc, as ar dtús; oibríonn siad do gach páirc a bhfuil barr uirthi, fiú gan an clog. Galar: riosca 60 % nó níos mó, uair sa lá do gach páirc. Tréimhse réamhbhainte: an lá a chríochnaíonn sí nó an lá roimhe, uair amháin. Ní sheoltar aon rud idir 22:00 agus 06:00.
+Maturity	Aibíocht
+Early	Luath
+Mid-season	Meánluath
+Late	Déanach
+Early ripens sooner, late later (an estimate).	Aibíonn an ceann luath níos túisce, an ceann déanach níos moille (meastachán).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Peann luaidhe › Aibíocht: luath, meánluath nó déanach. Úsáideann meastachán an fhómhair teochtaí na dáileachta féin freisin, do mhí a bhfuil 20 lá ar a laghad di coinnithe.

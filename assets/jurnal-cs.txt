@@ -1,5 +1,6 @@
-Současná verze: v.2.358 · 26.12.2026
+Současná verze: v.2.359 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Odhad sklizně|Ranost odrůdy (raná, středně raná, pozdní) a vlastní teploty parcely.
 »@parcel Upozornění pro parcely|V ⚙︎ › Upozornění: zpráva při vysokém riziku chorob a na konci ochranné lhůty.
 »@parcel Evidence ošetření|PDF z obrazovky Statistiky končí všemi ošetřeními pozemku.
 »@parcel Odhad zásoby vody|Ve Statistikách, Voda a půda: voda, která zůstala v půdě, den po dni, podle fáze plodiny a vaší závlahy.

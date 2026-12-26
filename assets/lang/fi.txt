@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Suuri riski: {1}% seuraavien 48 tunnin aika
 High risk: {1}% in the next 24 hours	Suuri riski: {1}% seuraavien 24 tunnin aikana
 Disease and pre-harvest interval alerts	Tauti- ja varoaikahälytykset
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Varoitukset ja toiminta, viljelijätilassa, kaksi kytkintä, aluksi pois; ne koskevat jokaista lohkoa, jolla on kasvi, myös ilman kelloa. Tauti: riski 60 % tai enemmän, kerran päivässä lohkoa kohti. Varoaika: päättymispäivänä tai edellisenä päivänä, kerran. Ei mitään klo 22:00–06:00.
+Maturity	Aikaisuus
+Early	Aikainen
+Mid-season	Keskiaikainen
+Late	Myöhäinen
+Early ripens sooner, late later (an estimate).	Aikainen valmistuu ennemmin, myöhäinen myöhemmin (arvio).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Kynä › Aikaisuus: aikainen, keskiaikainen tai myöhäinen. Sadonkorjuuarvio käyttää myös lohkon omia lämpötiloja kuukaudelta, jolta on vähintään 20 tallennettua päivää.

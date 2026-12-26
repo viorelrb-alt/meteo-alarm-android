@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Suur risk: {1}% järgmise 48 tunni jooksul
 High risk: {1}% in the next 24 hours	Suur risk: {1}% järgmise 24 tunni jooksul
 Disease and pre-harvest interval alerts	Haiguse ja ooteaja hoiatused
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Hoiatused ja käitumine, põllumehe režiimis, kaks lülitit, alguses väljas; need kehtivad igale kultuuriga põllule, ka ilma kellukata. Haigus: risk 60 % või rohkem, kord päevas põllu kohta. Ooteaeg: lõpupäeval või päev varem, üks kord. Kell 22:00–06:00 ei saadeta midagi.
+Maturity	Valmimisaeg
+Early	Varajane
+Mid-season	Keskvalmiv
+Late	Hiline
+Early ripens sooner, late later (an estimate).	Varajane valmib varem, hiline hiljem (hinnang).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Pliiats › Valmimisaeg: varajane, keskvalmiv või hiline. Saagikoristuse hinnang kasutab ka põllu enda temperatuure kuu kohta, millest on salvestatud vähemalt 20 päeva.

@@ -46,3 +46,7 @@ rotește și verifică să rămână deschisă, cu textul. Jar-ul android-all 13
 ## The parcel alerts (v2.358)
 `run-alerts.sh` checks when the disease and pre-harvest interval notices are sent and when not.
 `run-alerts-shot.sh <prefix> WxHxTEXTSCALExDARK [language]` draws the two switches in Settings.
+
+## Maturity and the harvest estimate (v2.359)
+`run-harvest.sh` checks the maturity factor and the parcel's own monthly means (plain Java). `run-maturity.sh <prefix> <text scale> <dark> [tablet|small]`
+draws the choice on the parcel's edit page, turns it and saves it.

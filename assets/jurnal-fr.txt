@@ -1,5 +1,6 @@
-Version actuelle : v.2.358 · 26.12.2026
+Version actuelle : v.2.359 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Estimation de récolte|Précocité de la variété (précoce, demi-précoce, tardive) et températures de la parcelle.
 »@parcel Alertes des parcelles|Dans ⚙︎ › Alertes : avis en cas de risque élevé de maladie et à la fin du délai avant récolte.
 »@parcel Registre des traitements|Le rapport PDF des Statistiques se termine par tous les traitements de la parcelle.
 »@parcel Réserve d’eau estimée|Dans Statistiques, Eau & Sol : l’eau restée dans le sol, jour par jour, selon le stade de la culture et votre irrigation.
