@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Izvēlēt�
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Uzraksti nosaukumu; poga blakus sašaurina meklēšanu līdz vienam novadam vai reģionam. Vari arī pieskarties nosaukumam kartē.
 A tap on a town shows its weather on the main screen.	Pieskāriens vietai parāda tās laikapstākļus galvenajā ekrānā.
 The magnifier opens the map: there you find a town and add it to the list.	Lupa atver karti: tur atrodi vietu un pievieno to sarakstam.
+The page moves by itself to the part explained.	Lapa pati pārvietojas uz skaidroto daļu.

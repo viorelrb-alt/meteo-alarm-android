@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Вибра
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Напиши назву; кнопка поруч звужує пошук до однієї області чи регіону. Можна й торкнутися назви на мапі.
 A tap on a town shows its weather on the main screen.	Дотик до пункту показує погоду там на головному екрані.
 The magnifier opens the map: there you find a town and add it to the list.	Лупа відкриває мапу: там ти знаходиш пункт і додаєш його до списку.
+The page moves by itself to the part explained.	Сторінка сама зсувається до пояснюваної частини.

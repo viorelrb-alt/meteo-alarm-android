@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.354 · 26.12.2026
+Súčasná verzia: v.2.355 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@info Sprievodca posúva stránku|Vysvetľovaná časť je v rámčeku celá, aj keď bola stránka posunutá.
 »@info Sprievodca v troch častiach|Počasie s widgetmi, režim farmára a navigácia; (?) aj na bežných obrazovkách.
 »@parcel Tlačidlo (?)|Na každej obrazovke farmára; pomoc sa vždy zmestí na obrazovku.
 »@parcel Návod Fermier|Simulácia krok za krokom; tlačidlo (?) vysvetlí obrazovku.

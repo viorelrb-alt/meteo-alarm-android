@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Pasirinkta
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Parašyk pavadinimą; mygtukas šalia susiaurina paiešką iki vienos apskrities ar regiono. Gali ir paliesti pavadinimą žemėlapyje.
 A tap on a town shows its weather on the main screen.	Palietus vietovę jos orai rodomi pagrindiniame ekrane.
 The magnifier opens the map: there you find a town and add it to the list.	Didinamasis stiklas atveria žemėlapį: ten randi vietovę ir pridedi ją į sąrašą.
+The page moves by itself to the part explained.	Puslapis pats pasislenka prie aiškinamos dalies.

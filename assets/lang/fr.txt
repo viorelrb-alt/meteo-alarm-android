@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	La localit
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Écris le nom ; le bouton à côté limite la recherche à un département ou une région. Tu peux aussi toucher un nom sur la carte.
 A tap on a town shows its weather on the main screen.	Toucher une localité montre sa météo sur l'écran principal.
 The magnifier opens the map: there you find a town and add it to the list.	La loupe ouvre la carte : tu y trouves une localité et l'ajoutes à la liste.
+The page moves by itself to the part explained.	La page se déplace d’elle-même vers la partie expliquée.

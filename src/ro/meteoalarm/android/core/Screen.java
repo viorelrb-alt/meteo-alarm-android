@@ -165,6 +165,13 @@ public final class Screen {
 	/** v2.150: how many of the main screens are towns (the first ones); the parcels follow. */
 	public int townPages = 1;
 	public final float[] nowArea = { 0, 0, 0, 0 };
+	/**
+	 * v2.355 (Viorel 26.12): for the help's rings, whole even when the page is scrolled and they are under the glass or lower
+	 * than the screen: the weather now with the feels-like card, the warnings' row and the hours. Width 0: not on this screen.
+	 */
+	public final float[] nowFull = new float[4], alertsFull = new float[4], hoursFull = new float[4];
+	/** v2.355: more room at the end of the page while a help runs, so its last parts can rise above the card (canvas units). */
+	public float pageRoom;
 	/** The "rain in the last 24 hours" box next to the sun button (x, y, w, h); set by draw. */
 	public final float[] btnRain24 = { 0, 0, 0, 0 };
 	/** The parcel's boxes drawn in the bottom row: { box index, x, y, w, h }; set by draw. */
@@ -268,6 +275,7 @@ public final class Screen {
 		wxLine[2] = 0;
 		parts = 0;
 		nowArea[2] = 0;
+		nowFull[2] = alertsFull[2] = hoursFull[2] = 0;
 		helpArea[2] = 0;
 		btnRain24[2] = 0;
 		rain.area[2] = 0; // v2.052: no rain row hits left from a parcel's page
@@ -606,6 +614,10 @@ public final class Screen {
 		for (int k = from; k < l.size(); k++) l.get(k)[2] += dy;
 	}
 
+	private static void copy(float[] from, float[] to) {
+		System.arraycopy(from, 0, to, 0, 4);
+	}
+
 	/** Keeps area A (x, y, w, h) between TOP and BOT; nothing left: w 0. */
 	private static void keepIn(float[] a, float top, float bot) {
 		if (a[2] <= 0) return;
@@ -623,6 +635,9 @@ public final class Screen {
 		moveList(rainHits, m[1], dy);
 		moveList(infoHits, m[2], dy);
 		moveList(dayHits, m[3], dy);
+		copy(hours.area, hoursFull);
+		hoursFull[1] += dy;
+		nowFull[1] += dy;
 		for (Strip st : new Strip[] { hours, days, days2, info, grid, rain })
 			if (st.area[2] > 0) {
 				st.area[1] += dy;
@@ -713,6 +728,7 @@ public final class Screen {
 			setNow(x, y, wd, nowH);
 			y += nowH + 6;
 			feelsCard(x, y, wd);
+			nowFull[0] = x; nowFull[1] = top; nowFull[2] = wd; nowFull[3] = nowH + 6 + feelsH();
 			y += feelsH() + 26;
 		}
 		if (quakeOn && nowH > 0) {
@@ -1695,6 +1711,7 @@ public final class Screen {
 				boxH = drawWarnBoxes(40, top, cw - 80 - 104, tablet ? 3 : 2, 1, true) - top;
 				alerts.area[1] -= pageS.scroll;
 				warnArea[1] -= pageS.scroll;
+				copy(alerts.area, alertsFull);
 				if (alerts.area[1] < paneBot) alerts.area[2] = 0; // under the glass: not tapped
 				top += boxH + 22;
 			}
@@ -1707,7 +1724,7 @@ public final class Screen {
 				pageS.set(new float[0], Math.max(0, statsY - paneBot));
 				// v2.111 (Viorel): the earthquake's information goes down to the bottom, under the floating buttons.
 				statsArea[0] = 40; statsArea[1] = paneBot; statsArea[2] = cw - 80; statsArea[3] = quakeOn && !statsOn ? ch : fb - 16; statsArea[4] = Math.max(0, statsY - paneBot);
-			} else pageS.set(new float[0], bot + (helpOn() ? 170 : 110) - ch); // the page's end rises above the (?)
+			} else pageS.set(new float[0], bot + (helpOn() ? 170 : 110) + pageRoom - ch); // the page's end rises above the (?)
 			pageS.area[0] = 0; pageS.area[1] = paneBot; pageS.area[2] = cw; pageS.area[3] = ch - paneBot;
 			pageHits(m, -pageS.scroll, paneBot, ch);
 		}
@@ -1792,7 +1809,7 @@ public final class Screen {
 			float bot = pageBody(lx, bandB + 18, lw, 0);
 			g = g0;
 			g.unclip();
-			pageS.set(new float[0], bot + 100 - ch);
+			pageS.set(new float[0], bot + 100 + pageRoom - ch);
 			pageS.area[0] = 0; pageS.area[1] = bandB; pageS.area[2] = zL; pageS.area[3] = ch - bandB;
 			pageHits(m, -pageS.scroll, bandB, ch);
 		}
@@ -1826,12 +1843,14 @@ public final class Screen {
 			updArea[2] = 0;
 		} else {
 			float wt = bandB + 16, wb = drawWarnBoxes(rx, wt, rw, 2, 1);
+			copy(alerts.area, alertsFull);
 			float nowTop = wb > 0 ? wb + 10 : wt, fy = fb - 14 - feelsH();
 			String[] d = T.describe(w.code, w.isDay);
 			if (tablet || st) drawNowRows(d[0], rx, nowTop, rx + rw, fy - 4);
 			else drawNowSplit(d[0], rx, nowTop, rx + rw, fy - 4);
 			setNow(rx, nowTop, rw, fy - nowTop);
 			feelsCard(rx, fy, rw);
+			nowFull[0] = rx; nowFull[1] = nowTop; nowFull[2] = rw; nowFull[3] = fy + feelsH() - nowTop;
 			// v2.200 (Viorel): "updated" floats under the clock, at the right.
 			updFloat = true;
 			floatUpdated(cw - 40, 100);

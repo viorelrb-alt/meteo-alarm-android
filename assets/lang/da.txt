@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Den valgte
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Skriv navnet; knappen ved siden af begrænser søgningen til én region. Du kan også trykke på et navn på kortet.
 A tap on a town shows its weather on the main screen.	Et tryk på en by viser vejret der på hovedskærmen.
 The magnifier opens the map: there you find a town and add it to the list.	Luppen åbner kortet: der finder du en by og tilføjer den til listen.
+The page moves by itself to the part explained.	Siden flytter sig selv til den del, der forklares.

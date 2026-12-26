@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Il-lokalit
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Ikteb l-isem; il-buttuna ħdejh tillimita t-tiftixa għal distrett jew reġjun wieħed. Tista' wkoll tmiss isem fuq il-mappa.
 A tap on a town shows its weather on the main screen.	Meta tmiss lokalità jidher it-temp tagħha fuq l-iskrin ewlieni.
 The magnifier opens the map: there you find a town and add it to the list.	Il-lenti tiftaħ il-mappa: hemm issib lokalità u żżidha mal-lista.
+The page moves by itself to the part explained.	Il-paġna tiċċaqlaq waħedha lejn il-parti spjegata.

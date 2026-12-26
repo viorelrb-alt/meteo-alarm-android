@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Zvolená o
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Napíš názov; tlačidlo vedľa zúži hľadanie na jeden kraj alebo región. Môžeš aj ťuknúť na názov na mape.
 A tap on a town shows its weather on the main screen.	Ťuknutie na obec ukáže jej počasie na hlavnej obrazovke.
 The magnifier opens the map: there you find a town and add it to the list.	Lupa otvorí mapu: tam nájdeš obec a pridáš ju do zoznamu.
+The page moves by itself to the part explained.	Stránka sa sama posunie k vysvetľovanej časti.

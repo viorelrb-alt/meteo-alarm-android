@@ -170,6 +170,48 @@ public class HelpShotTest {
 		if (body.getHeight() < text.getHeight()) System.out.println("DBG " + name + " step " + k + ": text scrolls (" + body.getHeight() + " of " + text.getHeight() + ")");
 	}
 
+	/** v2.355: the part explained is seen from its top in the ring, and whole unless it is higher than the room for it. */
+	private void checkPart(Tour t, int k) throws Exception {
+		RectF hole = (RectF) get(get(t, "dimView"), "hole");
+		if (hole == null) return; // told by checkTour
+		Tour.Step s = (Tour.Step) ((List<?>) get(t, "steps")).get(k);
+		int[] ov = new int[2];
+		((View) get(t, "ov")).getLocationInWindow(ov);
+		RectF o = new RectF(hole), r = ((Tour.Driver) get(t, "drv")).rect(s, 1e6f);
+		o.offset(ov[0], ov[1]);
+		if (r == null) {
+			View v = Tour.find((View) get(t, "root"), s.mark);
+			if (v == null) {
+				fail("step " + k + ": the part moves or is not there: " + s.mark);
+				return;
+			}
+			int[] p = new int[2];
+			v.getLocationInWindow(p);
+			r = new RectF(p[0], p[1], p[0] + v.getWidth(), p[1] + v.getHeight());
+		}
+		int[] tp = new int[2];
+		top.getLocationInWindow(tp);
+		r.intersect(tp[0] + 6, tp[1] + 6, tp[0] + w - 6, tp[1] + h - 6); // a part as large as the screen
+		float cutT = o.top - r.top, cutB = r.bottom - o.bottom;
+		if (cutT > 3 && w < h && r.height() + at((View) get(t, "card")).height() > h - 200) System.out.println("DBG " + name + " step " + k + " " + s.mark + ": top cut by " + Math.round(cutT) + " of " + Math.round(r.height()) + ", no room for it and the card");
+		else if (cutT > 3) fail("step " + k + " " + s.mark + ": the part's top is cut by " + cutT);
+		if (cutB > 3) System.out.println("DBG " + name + " step " + k + " " + s.mark + ": bottom cut by " + Math.round(cutB) + " of " + Math.round(r.height()) + ", ring " + o + " card " + at((View) get(t, "card")));
+	}
+
+	/** -Dscroll=true: the page is at its end when the (?) is tapped, as on Viorel's phone (26.12). */
+	private void scrollDown() throws Exception {
+		if (!Boolean.getBoolean("scroll")) return;
+		if (a instanceof MainActivity) {
+			WeatherView v = (WeatherView) get(a, "view");
+			v.screen.pageS.scroll = v.screen.pageS.max;
+			v.invalidate();
+		}
+		List<android.widget.ScrollView> l = new ArrayList<android.widget.ScrollView>();
+		all(top, android.widget.ScrollView.class, l);
+		for (android.widget.ScrollView v : l) v.scrollTo(0, 1000000);
+		settle(4);
+	}
+
 	private Tour tour() throws Exception {
 		if (a instanceof PlacesActivity || a instanceof WidgetConfig) return (Tour) get(a, "tour");
 		if (a instanceof MainActivity) {
@@ -215,6 +257,7 @@ public class HelpShotTest {
 		else {
 			if (t.step() != was) fail("turn: step " + t.step() + " not " + was);
 			checkTour(t, was);
+			checkPart(t, was);
 			shot("turned");
 		}
 		k = w;
@@ -236,6 +279,7 @@ public class HelpShotTest {
 				return;
 			}
 			checkTour(t, k);
+			checkPart(t, k);
 			shot((k < 10 ? "0" : "") + k);
 			steps++;
 			TextView n = (TextView) get(t, "next");
@@ -301,6 +345,7 @@ public class HelpShotTest {
 		}
 		if (mode.equals("split")) call(a, "showSplit", new Class<?>[] { Parcels.Parcel.class, ro.meteoalarm.android.core.Crops.State.class }, Parcels.get(a, 7), CropStore.state(a, Parcels.get(a, 7)));
 		settle(3);
+		if (!mode.equals("demo")) scrollDown();
 		if (!mode.equals("demo")) {
 			List<HelpButton> b = new ArrayList<HelpButton>();
 			all(top, HelpButton.class, b);
@@ -322,6 +367,7 @@ public class HelpShotTest {
 
 	/** The (?) view of the screen: checked, photographed, tapped. */
 	private boolean button() throws Exception {
+		scrollDown();
 		List<HelpButton> b = new ArrayList<HelpButton>();
 		all(top, HelpButton.class, b);
 		if (b.size() != 1) {
@@ -388,6 +434,14 @@ public class HelpShotTest {
 		s.w = Weather.parse(new String(java.nio.file.Files.readAllBytes(new java.io.File(System.getProperty("forecast")).toPath()), "UTF-8"));
 		s.warns = new ArrayList<ro.meteoalarm.android.core.Warnings.Warn>();
 		s.batt = 82;
+		if (Boolean.getBoolean("scroll")) for (int k = 0; k < 2; k++) { // the row on top of the page
+			ro.meteoalarm.android.core.Warnings.Warn x = new ro.meteoalarm.android.core.Warnings.Warn();
+			x.level = 2 - k;
+			x.type = k == 0 ? "wind" : "rain";
+			x.from = System.currentTimeMillis() - 3600000L;
+			x.until = System.currentTimeMillis() + (9 + k) * 3600000L;
+			s.warns.add(x);
+		}
 		s.fetched = System.currentTimeMillis();
 		s.now = Calendar.getInstance();
 		boolean farm = mode.equals("town") || mode.equals("parcel") || mode.equals("mstats");
@@ -448,6 +502,7 @@ public class HelpShotTest {
 			walk();
 			return;
 		}
+		scrollDown();
 		if (s.helpArea[2] <= 0) {
 			fail("no (?)");
 			shot("before");

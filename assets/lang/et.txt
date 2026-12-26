@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Valitud as
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Kirjuta nimi; kõrvalolev nupp piirab otsingu ühe maakonna või piirkonnaga. Võid ka puudutada nime kaardil.
 A tap on a town shows its weather on the main screen.	Asula puudutus näitab selle ilma põhiekraanil.
 The magnifier opens the map: there you find a town and add it to the list.	Luup avab kaardi: sealt leiad asula ja lisad selle loendisse.
+The page moves by itself to the part explained.	Leht liigub ise selgitatava osani.

@@ -1,5 +1,6 @@
-Current version: v.2.354 · 26.12.2026
+Current version: v.2.355 · 26.12.2026
 » In short, what this version brings:
+»@info The tutorial moves the page|The part explained is seen whole in the ring, even if the page was scrolled.
 »@info Tutorial in three parts|Weather with widgets, Farmer mode and Navigation; the (?) button is on the normal screens too.
 »@parcel The (?) button|On every Farmer screen; the help always fits the screen.
 »@parcel Farmer tutorial|Step-by-step simulation; the (?) button explains the screen.

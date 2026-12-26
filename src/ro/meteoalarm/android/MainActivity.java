@@ -814,7 +814,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		if (s.parcel == null) DemoScenes.main(l, "", "");
 		for (int i = l.size() - 1; i >= 0; i--) {
 			String m = l.get(i).mark;
-			if (m.equals("alerts") && s.alerts.area[2] <= 0 && s.warns.isEmpty() || m.equals("map") && !s.wxOn) l.remove(i);
+			if (m.equals("alerts") && s.alertsFull[2] <= 0 || m.equals("map") && !s.wxOn) l.remove(i);
 		}
 		if (s.farmer) l.add(step(Tr.t("Farmer mode / Normal mode", "Mod Fermier / Mod Normal"), Tr.t("Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.",
 				"Fermier din ⚙︎ › Sistem & Suport îl pornește sau îl oprește (plin cât e pornit); butonul cu frunză de lângă butoane îl oprește. Fiecare oră e o casetă lată, cu vremea și ploaia. Alegerea altei localități păstrează modul fermier."), "farm"));
@@ -828,12 +828,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (t.mark.equals("tabs")) return view.part(s.tabs.area, false, bottom);
 				if (t.mark.equals("farm")) return view.part(s.btnFarm, false, bottom);
 				if (s.parcel == null) return DemoScenes.part(view, t.mark, bottom);
-				return view.part(t.mark.equals("status") ? s.statusArea : t.mark.equals("stats") ? s.btnStats : s.hours.area, true, bottom);
+				return view.part(t.mark.equals("status") ? s.statusArea : t.mark.equals("stats") ? s.btnStats : s.hoursFull, true, bottom);
 			}
 
 			public void ended() {
-				s.pageS.scroll = was;
-				view.invalidate();
+				view.partsDone(was);
 				hideBars();
 			}
 		});
@@ -5778,7 +5777,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.entry(mini("help"), Tr.t("Tutorial", "Tutorial"), Tr.t("In the Alerts card. A tap opens three choices: Weather (the main screen, the settings, the widgets and how to set them up), Farmer mode (also while it is off) and Navigation (only for emergencies). It is a simulation with made-up data: the part explained is ringed, Back and Next walk through it, X leaves it. Nothing is saved.",
 				"În caseta Alerte. La atingere se deschid trei opțiuni: Meteo (ecranul principal, setările, widgeturile și cum se configurează), Mod Fermier (și când e oprit) și Navigare (doar pentru urgențe). E o simulare cu date inventate: zona explicată e încercuită, Înapoi și Înainte te duc prin ea, X o închide. Nu se salvează nimic."));
 		help.entry(mini("help"), Tr.t("The (?) button", "Butonul (?)"), Tr.t("The small (?) at the bottom right explains only the screen you are on: the main screen, Towns and the search map, the compass, the emergency map, the widget settings and, in Farmer mode, Parcels, their map, Edit parcel, Split and Statistics. Back, Next and X are always on the screen.",
-				"Butonul mic (?) din dreapta jos explică doar ecranul pe care ești: ecranul principal, Localități și harta de căutare, busola, harta de avarie, setările widgetului și, în modul Fermier, Parcele, harta lor, Editează parcela, Împărțire și Statistici. Înapoi, Înainte și X sunt mereu pe ecran."));
+				"Butonul mic (?) din dreapta jos explică doar ecranul pe care ești: ecranul principal, Localități și harta de căutare, busola, harta de avarie, setările widgetului și, în modul Fermier, Parcele, harta lor, Editează parcela, Împărțire și Statistici. Înapoi, Înainte și X sunt mereu pe ecran.") + " " + Tr.t("The page moves by itself to the part explained.", "Pagina se mută singură la partea explicată."));
 		help.entry(mini("widgetplus"), Tr.t("System & support", "Sistem & Suport"), Tr.t("The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.",
 				"Bara de jos a ferestrei: Fermier, Permisiuni, Jurnal, Actualizare, Partajare, Ajutor, Despre. Trasă în sus, arată numele de sub iconuri."));
 		help.entry(mini("shield"), Tr.t("Permissions", "Permisiuni"), Tr.t("Location, Notifications and Run in the background on one page, each with Allow.",

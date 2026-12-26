@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.354 · 26.12.2026
+Pašreizējā versija: v.2.355 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@info Pamācība pārvieto lapu|Skaidrotā daļa rāmī redzama pilnībā, arī ja lapa bija ritināta.
 »@info Pamācība trīs daļās|Laikapstākļi ar logrīkiem, lauksaimnieka režīms un navigācija; (?) arī parastajos ekrānos.
 »@parcel Poga (?)|Katrā lauksaimnieka ekrānā; palīdzība vienmēr ietilpst ekrānā.
 »@parcel Fermier apmācība|Simulācija soli pa solim; poga (?) izskaidro ekrānu.

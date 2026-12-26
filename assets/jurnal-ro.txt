@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.354 · 26.12.2026
+Versiunea curentă: v.2.355 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@info Tutorialul mută ecranul|Partea explicată se vede întreagă în selecție, și când ecranul era defilat.
 »@info Tutorial în trei părți|Meteo cu widgeturi, Mod Fermier și Navigare; butonul (?) e și pe ecranele normale.
 »@parcel Butonul (?)|Pe fiecare ecran Fermier; ajutorul încape mereu pe ecran.
 »@parcel Tutorial Fermier|Simulare pas cu pas; butonul (?) explică ecranul.

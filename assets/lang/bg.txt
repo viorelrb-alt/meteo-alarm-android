@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Избра
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Напиши името; бутонът до него ограничава търсенето до една област или регион. Можеш и да докоснеш име на картата.
 A tap on a town shows its weather on the main screen.	Докосване на място показва времето там на главния екран.
 The magnifier opens the map: there you find a town and add it to the list.	Лупата отваря картата: там намираш място и го добавяш в списъка.
+The page moves by itself to the part explained.	Страницата сама се премества до обясняваната част.

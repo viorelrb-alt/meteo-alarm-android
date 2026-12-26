@@ -1,5 +1,6 @@
-Leagan reatha: v.2.354 · 26.12.2026
+Leagan reatha: v.2.355 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@info Bogann an rang teagaisc an leathanach|Feictear an chuid a mhínítear ina hiomláine sa fhráma, fiú má bhí an leathanach scrollaithe.
 »@info Teagaisc i dtrí chuid|Aimsir le widgets, mód feirmeora agus loingseoireacht; tá (?) ar na gnáthscáileáin freisin.
 »@parcel An cnaipe (?)|Ar gach scáileán feirmeora; luíonn an chabhair ar an scáileán i gcónaí.
 »@parcel Teagaisc Fermier|Insamhlú céim ar chéim; míníonn an cnaipe (?) an scáileán.

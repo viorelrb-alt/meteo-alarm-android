@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Izbrani kr
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Napiši ime; gumb ob njem zoži iskanje na eno pokrajino ali regijo. Lahko se tudi dotakneš imena na zemljevidu.
 A tap on a town shows its weather on the main screen.	Dotik kraja pokaže njegovo vreme na glavnem zaslonu.
 The magnifier opens the map: there you find a town and add it to the list.	Lupa odpre zemljevid: tam najdeš kraj in ga dodaš na seznam.
+The page moves by itself to the part explained.	Stran se sama premakne do dela, ki se razlaga.

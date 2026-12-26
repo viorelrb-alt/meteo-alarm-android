@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	De gekozen
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Typ de naam; de knop ernaast beperkt het zoeken tot één provincie of regio. Je kunt ook op een naam op de kaart tikken.
 A tap on a town shows its weather on the main screen.	Een tik op een plaats toont het weer daar op het hoofdscherm.
 The magnifier opens the map: there you find a town and add it to the list.	Het vergrootglas opent de kaart: daar vind je een plaats en voeg je die toe aan de lijst.
+The page moves by itself to the part explained.	De pagina schuift vanzelf naar het uitgelegde deel.
