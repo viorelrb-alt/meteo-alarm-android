@@ -333,6 +333,81 @@ public final class Agro {
 		return Math.min(100, Math.round(h * 100f / 18));
 	}
 
+	// --- Disease rules per crop (v2.351, farmer plan phase 4) -------------------------------------
+	// All thresholds below are ESTIMATES made from general, published agronomy ideas (not code taken from any project),
+	// simplified to what the hourly forecast has. They are "de validat de un agronom": never decide a treatment on them alone.
+
+	/** Potato late blight, a simplified Smith-period idea: hours IN A ROW with humidity 90%+ and over 10 °C. */
+	static final int POTATO_RH = 90, POTATO_MIN_H = 4, POTATO_FULL_H = 11;
+	static final double POTATO_MIN_T = 10;
+	/** Vine downy mildew, the "3-10" idea: mean 10 °C+ and 10 mm+ of rain in 48 h, April to September (shoots of 10 cm cannot be checked). */
+	static final double VINE_MIN_T = 10, VINE_RAIN_MM = 10;
+	static final int VINE_FROM_MONTH = 4, VINE_TO_MONTH = 9, VINE_FLOOR_PCT = 60;
+	/** Cereal leaf diseases: wet hours IN A ROW at 15-22 °C; 12 h = full risk; rain over 5 mm in 48 h adds 10 points. */
+	static final double CEREAL_MIN_T = 15, CEREAL_MAX_T = 22, CEREAL_RAIN_MM = 5;
+	static final int CEREAL_MIN_H = 4, CEREAL_FULL_H = 12, CEREAL_RAIN_BONUS = 10;
+	/** The window of the rain and temperature sums, in hours. */
+	static final int RULE_WINDOW_H = 48;
+	// The apple scab (Mills table) has no rule: its numbers could not be checked against a citable source, so the orchard keeps fungalPct.
+
+	/**
+	 * The disease risk (0-100 %) of crop C in the N hours from hour I, D the weather, RUN = fungalRun(d, i, n). Potato, vine,
+	 * wheat, barley and triticale have their own rule; any other crop (or none: C null) gives fungalPct of the run, as before.
+	 * Missing hours (NaN) count as "rule not met".
+	 */
+	public static int diseasePct(Crop c, Farm.Data d, int i, int n, int[] run) {
+		int base = fungalPct(run[0]);
+		if (c == null || d == null || !d.has(i)) return base;
+		int end = Math.min(d.size(), i + n);
+		if (c.key.equals("potato")) {
+			int best = 0, a = 0;
+			for (int j = Math.max(0, i); j < end; j++) {
+				boolean ok = !Double.isNaN(d.hum[j]) && d.hum[j] >= POTATO_RH && !Double.isNaN(d.temp[j]) && d.temp[j] > POTATO_MIN_T;
+				a = ok ? a + 1 : 0;
+				best = Math.max(best, a);
+			}
+			return best < POTATO_MIN_H ? 0 : Math.min(100, Math.round(best * 100f / POTATO_FULL_H));
+		}
+		if (c.key.equals("vine")) {
+			String date = d.dateOf(i);
+			int month = date.length() >= 7 ? parseInt(date.substring(5, 7)) : 0;
+			double sum = 0, rain = 0;
+			int cnt = 0;
+			for (int j = Math.max(0, i); j < Math.min(d.size(), i + RULE_WINDOW_H); j++) {
+				if (!Double.isNaN(d.temp[j])) {
+					sum += d.temp[j];
+					cnt++;
+				}
+				rain += nz(d.precip[j]);
+			}
+			boolean on = cnt > 0 && sum / cnt >= VINE_MIN_T && rain >= VINE_RAIN_MM && month >= VINE_FROM_MONTH && month <= VINE_TO_MONTH;
+			return on ? Math.max(VINE_FLOOR_PCT, base) : Math.round(base * 0.5f);
+		}
+		if (c.key.equals("wheat") || c.key.equals("barley") || c.key.equals("triticale")) {
+			int best = 0, a = 0;
+			for (int j = Math.max(0, i); j < end; j++) {
+				boolean ok = wet(d, j) && !Double.isNaN(d.temp[j]) && d.temp[j] >= CEREAL_MIN_T && d.temp[j] <= CEREAL_MAX_T;
+				a = ok ? a + 1 : 0;
+				best = Math.max(best, a);
+			}
+			if (best < CEREAL_MIN_H) return 0;
+			int pct = best >= CEREAL_FULL_H ? 100 : Math.round(best * 100f / CEREAL_FULL_H);
+			double rain = 0;
+			for (int j = Math.max(0, i); j < Math.min(d.size(), i + RULE_WINDOW_H); j++) rain += nz(d.precip[j]);
+			if (rain > CEREAL_RAIN_MM) pct += CEREAL_RAIN_BONUS;
+			return Math.min(100, pct);
+		}
+		return base;
+	}
+
+	private static int parseInt(String s) {
+		try {
+			return Integer.parseInt(s);
+		} catch (NumberFormatException e) {
+			return 0;
+		}
+	}
+
 	// --- The other risks (72 hours) -------------------------------------------------------------
 
 	/** { lowest soil-surface temperature in the N hours from I, its hour, lowest air temperature }. */

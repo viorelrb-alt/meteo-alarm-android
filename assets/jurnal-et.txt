@@ -1,5 +1,7 @@
-Praegune versioon: v.2.350 · 26.12.2026
+Praegune versioon: v.2.352 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Fermieri juhend|Samm-sammuline simulatsioon; nupp (?) selgitab ekraani.
+»@parcel Haigusrisk kultuuri järgi|Kartulil, viinamarjal ja teraviljal on oma reeglid.
 »@parcel Täna põllul|Pritsimine, haigused, vesi ja ooteaeg ühel real.
 »@about Allikad ja litsentsid|Jaotises „Teave“, nupp „Ava“.
 »@parcel Ooteaeg|Pärast pritsimist näitab põld, mis ajani mitte koristada.

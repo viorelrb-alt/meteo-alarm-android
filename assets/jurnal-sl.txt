@@ -1,5 +1,7 @@
-Trenutna različica: v.2.350 · 26.12.2026
+Trenutna različica: v.2.352 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Vadnica Fermier|Simulacija korak za korakom; gumb (?) razloži zaslon.
+»@parcel Tveganje za bolezni po kulturi|Krompir, vinska trta in žita imajo svoja pravila.
 »@parcel Danes na parceli|Škropljenje, bolezni, voda in karenca v eni vrstici.
 »@about Viri in licence|V razdelku „O aplikaciji“, gumb „Odpri“.
 »@parcel Karenca|Po škropljenju parcela pokaže, do kdaj ne spravljati pridelka.

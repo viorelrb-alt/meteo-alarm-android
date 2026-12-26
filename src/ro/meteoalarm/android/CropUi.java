@@ -162,7 +162,7 @@ final class CropUi {
 			if (sideways) r.addView(c);
 			else r.addView(c, lp);
 		}
-		b.addView(r);
+		b.addView(Tour.mark(r, "record"));
 		List<Crops.Ev> evs = CropStore.events(a, p.id);
 		List<Crops.Ev> shown = new ArrayList<Crops.Ev>();
 		for (int i = evs.size() - 1; i >= 0 && shown.size() < 3; i--) if (!evs.get(i).kind.equals(Crops.CREATED)) shown.add(evs.get(i));
@@ -225,16 +225,27 @@ final class CropUi {
 	/** The "Today" line of subparcel I, or (I = -1) of a whole split parcel. */
 	private TextView todayLine(Parcels.Parcel p, Crops.State st, int i, Farm.Data w) {
 		String today = today(), dis = null;
-		if (i >= 0) dis = disease(p, st, i);
-		else for (int j = 0; j < st.subs.size(); j++) {
+		// the crop whose own disease rule applies: the one of the subparcel, or of a whole split parcel when all its crops are the same
+		Agro.Crop rule = null;
+		boolean mixed = false;
+		if (i >= 0) {
+			dis = disease(p, st, i);
+			if (dis != null) rule = st.subs.get(i).crop();
+		} else for (int j = 0; j < st.subs.size(); j++) {
 			String one = disease(p, st, j);
-			if (one != null) dis = dis == null || dis.equals(one) ? one : anyDisease();
+			if (one != null) {
+				dis = dis == null || dis.equals(one) ? one : anyDisease();
+				Agro.Crop c = st.subs.get(j).crop();
+				if (c == null || rule != null && !rule.key.equals(c.key)) mixed = true;
+				else rule = c;
+			}
 		}
+		if (mixed) rule = null;
 		String where = i >= 0 && st.split() ? String.valueOf(st.subs.get(i).code) : "";
 		String until = phiUntil(p, st, Math.max(0, i));
 		double irrig = CropStore.irrigated(a, p.id, where.length() > 0 ? where : null, Agro.plus(today, -6));
 		boolean clk12 = Region.clk12(a, Cities.City.fromKey(Fetcher.prefs(a).getString("city", "")));
-		ParcelToday t = ParcelToday.of(w, w == null ? -1 : w.nowIndex(Calendar.getInstance()), today, dis, irrig, until.length() > 0 ? dMon(until) : "", clk12);
+		ParcelToday t = ParcelToday.of(w, w == null ? -1 : w.nowIndex(Calendar.getInstance()), today, dis, rule, irrig, until.length() > 0 ? dMon(until) : "", clk12);
 		int col = t.level == 0 ? k.good : t.level == 1 ? (k.dark ? k.warnY : 0xFFCA8A04) : t.level == 2 ? k.warnR : k.dim;
 		TextView v = k.text(t.text, 13.5f, t.level < 0 ? k.dim : k.ink, false);
 		v.setPadding(k.px(12), k.px(9), k.px(12), k.px(9));

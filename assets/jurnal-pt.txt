@@ -1,5 +1,7 @@
-Versão atual: v.2.350 · 26.12.2026
+Versão atual: v.2.352 · 26.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Tutorial Fermier|Simulação passo a passo; o botão (?) explica o ecrã.
+»@parcel Risco de doença por cultura|A batata, a vinha e os cereais têm regras próprias.
 »@parcel Hoje na parcela|Pulverização, doença, água e intervalo numa linha.
 »@about Fontes e licenças|Em «Acerca», botão «Abrir».
 »@parcel Intervalo de segurança|Depois de um tratamento a parcela mostra até quando não colher.

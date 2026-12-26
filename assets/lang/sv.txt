@@ -2602,3 +2602,4 @@ water deficit, irrigate	vattenunderskott, bevattna
 PHI until {1}	Karenstid till {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	I DAG, på varje skifte: en rad med sprutning, sjukdomsrisk, vatten (7 dagar) och karenstid; grönt, gult eller rött efter det sämsta.
 all of the next 24 h	under hela de kommande 24 h
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	SJUKDOMSRISK: potatis, vin, vete, korn och rågvete har en egen regel (en uppskattning, kontrollera med en agronom); andra grödor använder timmarna med blöta blad.

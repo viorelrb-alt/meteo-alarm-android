@@ -1,5 +1,7 @@
-Trenutačna verzija: v.2.350 · 26.12.2026
+Trenutačna verzija: v.2.352 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Vodič Fermier|Simulacija korak po korak; gumb (?) objašnjava zaslon.
+»@parcel Rizik od bolesti po kulturi|Krumpir, vinova loza i žitarice imaju vlastita pravila.
 »@parcel Danas na parceli|Prskanje, bolesti, voda i karenca u jednom retku.
 »@about Izvori i licencije|U „O aplikaciji“, gumb „Otvori“.
 »@parcel Karenca|Nakon tretiranja parcela pokazuje do kada ne žeti.

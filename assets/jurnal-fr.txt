@@ -1,5 +1,7 @@
-Version actuelle : v.2.350 · 26.12.2026
+Version actuelle : v.2.352 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Tutoriel Fermier|Simulation pas à pas ; le bouton (?) explique l'écran.
+»@parcel Risque de maladie par culture|La pomme de terre, la vigne et les céréales ont leurs propres règles.
 »@parcel Aujourd’hui sur la parcelle|Traitement, maladie, eau et délai sur une ligne.
 »@about Sources et licences|Dans « À propos », bouton « Ouvrir ».
 »@parcel Délai avant récolte|Après un traitement, la parcelle indique jusqu’à quand ne pas récolter.

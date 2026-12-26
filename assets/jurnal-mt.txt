@@ -1,5 +1,7 @@
-Verżjoni attwali: v.2.350 · 26.12.2026
+Verżjoni attwali: v.2.352 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Tutorja Fermier|Simulazzjoni pass pass; il-buttuna (?) tispjega l-iskrin.
+»@parcel Riskju ta’ mard skont il-għalla|Il-patata, id-dielja u ċ-ċereali għandhom regoli tagħhom.
 »@parcel Illum fuq l-għalqa|Bexx, mard, ilma u stennija f’linja waħda.
 »@about Sorsi u liċenzji|F’„Dwar“, buttuna „Iftaħ“.
 »@parcel Intervall qabel il-ħsad|Wara trattament l-għalqa turi sa meta m’għandekx taħsad.

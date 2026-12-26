@@ -2602,3 +2602,4 @@ water deficit, irrigate	έλλειμμα νερού, ποτίστε
 PHI until {1}	Χρόνος αναμονής έως {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ΣΗΜΕΡΑ, σε κάθε αγροτεμάχιο: μία γραμμή με ψεκασμό, κίνδυνο ασθενειών, νερό (7 ημέρες) και χρόνο αναμονής· πράσινο, κίτρινο ή κόκκινο ανάλογα με το χειρότερο.
 all of the next 24 h	όλο το επόμενο 24ωρο
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	ΚΙΝΔΥΝΟΣ ΑΣΘΕΝΕΙΩΝ: η πατάτα, το αμπέλι, το σιτάρι, το κριθάρι και το τριτικάλε έχουν δικό τους κανόνα (εκτίμηση, να ελέγχεται με γεωπόνο)· οι άλλες καλλιέργειες χρησιμοποιούν τις ώρες με υγρά φύλλα.

@@ -1,5 +1,7 @@
-Versione attuale: v.2.350 · 26.12.2026
+Versione attuale: v.2.352 · 26.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Tutorial Fermier|Simulazione passo passo; il tasto (?) spiega la schermata.
+»@parcel Rischio di malattia per coltura|Patata, vite e cereali hanno regole proprie.
 »@parcel Oggi sull’appezzamento|Trattamento, malattie, acqua e carenza in una riga.
 »@about Fonti e licenze|In «Informazioni», pulsante «Apri».
 »@parcel Intervallo di sicurezza|Dopo un trattamento la particella mostra fino a quando non raccogliere.

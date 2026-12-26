@@ -1,5 +1,7 @@
-Aktuelle Version: v.2.350 · 26.12.2026
+Aktuelle Version: v.2.352 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Fermier-Tutorial|Schritt-für-Schritt-Simulation; die Taste (?) erklärt den Bildschirm.
+»@parcel Krankheitsrisiko je Kultur|Kartoffel, Rebe und Getreide haben eigene Regeln.
 »@parcel Heute auf der Parzelle|Spritzen, Krankheit, Wasser und Wartezeit in einer Zeile.
 »@about Quellen und Lizenzen|Unter „Über“, Taste „Öffnen“.
 »@parcel Wartezeit|Nach einer Behandlung zeigt die Parzelle, bis wann nicht geerntet wird.

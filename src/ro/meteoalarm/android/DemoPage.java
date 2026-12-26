@@ -1,0 +1,381 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.Typeface;
+import android.util.TypedValue;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.List;
+import ro.meteoalarm.android.core.Theme;
+import ro.meteoalarm.android.core.Tr;
+
+/**
+ * v2.352 (Viorel 26.12): the tutorial for someone with no parcel yet: drawings of the screens (a mock-up; nothing is read
+ * or saved) with the steps of making a parcel and entering its data, walked through by the Tour.
+ */
+final class DemoPage {
+	private final Activity a;
+	private final FrameLayout root;
+	private final boolean dark;
+	private final Runnable onEnd;
+	private final float dp, fs;
+	private final int ink, dim, accent, card, page, edge;
+	private final FrameLayout screen;
+	private Tour tour;
+	private int shown = -1;
+
+	/** The chapters of one screen: the Parcels page (steps 1-2) and the Edit parcel page (steps 4-5); the whole tutorial is 0 to ALL. */
+	static final int LIST_FROM = 1, LIST_TO = 2, EDIT_FROM = 4, EDIT_TO = 5, ALL = 99;
+
+	DemoPage(Activity a, FrameLayout root, boolean dark, Runnable onEnd) {
+		this.a = a;
+		this.root = root;
+		this.dark = dark;
+		this.onEnd = onEnd;
+		dp = a.getResources().getDisplayMetrics().density;
+		fs = TextSize.get(a);
+		ink = Theme.ink(dark);
+		dim = Theme.dim(dark);
+		accent = Theme.accent(dark);
+		card = Theme.card(dark);
+		page = Theme.page(dark);
+		edge = Glass.edge(dark);
+		screen = new FrameLayout(a);
+		screen.setBackgroundColor(page);
+		screen.setClickable(true);
+		screen.setTag(new UiKit.Turn() {
+			public void turned() {
+			}
+		});
+	}
+
+	private int px(float v) {
+		return Math.round(v * dp);
+	}
+
+	boolean touring() {
+		return tour != null && tour.active();
+	}
+
+	void end() {
+		if (tour != null) tour.end();
+	}
+
+	void start(int from, int to) {
+		root.addView(screen, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		List<Tour.Step> st = new ArrayList<Tour.Step>();
+		String no = " " + Tr.t("Nothing is saved on your phone.", "Nu se salvează nimic în telefon.");
+		st.add(new Tour.Step(Tr.t("Farmer", "Fermier"), Tr.t("Tutorial", "Tutorial"), Tr.t("Start here: ⚙︎ › System & support (the bar at the bottom), the first icon is Farmer. A tap turns Farmer mode on; the same icon turns it off. Nothing else of the app changes when it is off.",
+				"Începe de aici: ⚙︎ › Sistem & Suport (bara de jos), prima pictogramă e Fermier. O atingere pornește modul Fermier; aceeași pictogramă îl oprește. Cât e oprit, restul aplicației nu se schimbă."), "farmer", 7));
+		st.add(new Tour.Step(Tr.t("Parcels", "Parcele"), Tr.t("Tutorial", "Tutorial"), Tr.t("You have no parcel yet. On the Parcels screen the round + (New parcel) starts one. This is a demonstration with drawings of the screens.", "Nu ai încă nicio parcelă. Pe ecranul Parcele, butonul rotund + (Parcelă nouă) începe una. Aceasta e o demonstrație cu desene ale ecranelor.") + no, "plus", 0));
+		st.add(new Tour.Step(Tr.t("Export / Import", "Export / Import"), Tr.t("Tutorial", "Tutorial"), "⇄ " + Tr.t("Export / Import", "Export / Import") + ": " + Tr.t("Moves your towns, favourites, parcels and settings to another device through a file.",
+				"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), "transfer", 0));
+		st.add(new Tour.Step(Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Tutorial", "Tutorial"), Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
+				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează."), "map", 1));
+		st.add(new Tour.Step(Tr.t("Name", "Nume"), Tr.t("Tutorial", "Tutorial"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.",
+				"Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name", 2));
+		st.add(new Tour.Step(Tr.t("Crop", "Cultura"), Tr.t("Tutorial", "Tutorial"), Tr.t("In Edit parcel (the pencil) choose the crop from a list and the sowing date. Without them the Season screen and the disease risks cannot work.",
+				"În Editează parcela (creionul) alegi cultura dintr-o listă și data semănatului. Fără ele ecranul Sezon și riscurile de boală nu pot funcționa."), "crop", 2));
+		st.add(new Tour.Step(Tr.t("Record", "Înregistrează"), Tr.t("Tutorial", "Tutorial"), Tr.t("In Statistics, under RECORD, you add Irrigation, Measurement, Treatment and Note, each with its date. They feed the water balance and the pre-harvest interval.",
+				"În Statistici, sub ÎNREGISTREAZĂ, adaugi Irigare, Măsurătoare, Tratament și Notă, fiecare cu data ei. Ele intră în bilanțul apei și în timpul de pauză."), "record", 3));
+		String[] tn = { Tr.t("Operational", "Operațional"), Tr.t("Water & Soil", "Apă & Sol"), Tr.t("Season", "Sezon"), Tr.t("Risks", "Riscuri") };
+		String[][] tx = StatsPage.texts();
+		for (int i = 0; i < 4; i++) st.add(new Tour.Step(tn[i], Tr.t("What you see", "Ce vezi"), tx[0][i], "see", 3 + i));
+		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări."), "pdf", 3));
+		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Then the four screens fill with data: Operational, Water & Soil, Season, Risks. On a real parcel's Statistics the round (?) explains the screen you are on.",
+				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
+		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
+				"Cum citești ecranele: verde e bine, galben cere grijă, roșu e avertizare. Atingerea unei casete o explică. Cifrele sunt estimări din modele meteo: verifică-le în câmp."), "tabs", 3));
+		st = new ArrayList<Tour.Step>(st.subList(from, Math.min(st.size(), to + 1)));
+		tour = new Tour(a, root, dark, st, new Tour.Driver() {
+			public void prepare(Tour.Step s, Runnable ready) {
+				draw(s.tab);
+				ready.run();
+			}
+
+			public void ended() {
+				root.removeView(screen);
+				if (onEnd != null) onEnd.run();
+			}
+		});
+		draw(st.get(0).tab);
+		tour.start(0);
+	}
+
+	// --- the drawings --------------------------------------------------------------------------------
+
+	private TextView t(String s, float sp, boolean bold, int color) {
+		TextView v = new TextView(a);
+		v.setText(s);
+		v.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * fs);
+		v.setTypeface(bold ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);
+		v.setTextColor(color);
+		return v;
+	}
+
+	private LinearLayout col() {
+		LinearLayout c = new LinearLayout(a);
+		c.setOrientation(LinearLayout.VERTICAL);
+		return c;
+	}
+
+	private LinearLayout box() {
+		LinearLayout c = col();
+		c.setBackground(Glass.pill(card, edge, px(16), dp));
+		c.setPadding(px(14), px(10), px(14), px(12));
+		return c;
+	}
+
+	private LinearLayout.LayoutParams gap(int top) {
+		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+		l.topMargin = px(top);
+		return l;
+	}
+
+	/** The tab bar with tab SEL chosen. */
+	private View tabBar(int sel) {
+		LinearLayout tabs = new LinearLayout(a);
+		tabs.setBackground(Glass.pill(Glass.disc(dark), 0, px(22), dp));
+		tabs.setPadding(px(4), px(4), px(4), px(4));
+		String[] n = { Tr.t("Operational", "Operațional"), Tr.t("Water & Soil", "Apă & Sol"), Tr.t("Season", "Sezon"), Tr.t("Risks", "Riscuri") };
+		for (int i = 0; i < 4; i++) {
+			FitText x = new FitText(a, 1000, 0.6f).one(0.6f); // the names shrink to the width instead of being cut
+			x.setText(n[i]);
+			x.setTextSize(13 * fs);
+			x.setTypeface(Typeface.DEFAULT_BOLD);
+			x.setTextColor(i == sel ? Theme.onPastel(dark) : dim);
+			x.setGravity(Gravity.CENTER);
+			x.setPadding(px(2), px(8), px(2), px(8));
+			if (i == sel) x.setBackground(Glass.pill(Theme.pastel(dark), 0, px(18), dp));
+			tabs.addView(x, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		}
+		return Tour.mark(tabs, "tabs");
+	}
+
+	private LinearLayout kpi(String label, String value, int color) {
+		LinearLayout b = box();
+		b.addView(t(label, 12.5f, true, dim));
+		b.addView(t(value, 19, true, color));
+		return b;
+	}
+
+	/** The mock-up of the Statistics tab SEL (1 Water & Soil, 2 Season, 3 Risks): a few boxes with the real names and made-up values. */
+	private void tabScreen(LinearLayout c, int sel) {
+		c.addView(tabBar(sel), gap(10));
+		int green = dark ? 0xFF22C55E : 0xFF16A34A, amber = dark ? 0xFFF59E0B : 0xFFD97706, red = dark ? 0xFFEF4444 : 0xFFDC2626, blue = dark ? 0xFF38BDF8 : 0xFF0284C7;
+		LinearLayout g = new LinearLayout(a);
+		if (sel == 1) {
+			LinearLayout.LayoutParams w = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1), w2 = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+			w2.leftMargin = px(8);
+			g.addView(kpi(Tr.t("Rain 7 days", "Ploi 7 zile"), "12 mm", ink), w);
+			g.addView(kpi(Tr.t("Evaporation", "Evaporare"), "−18 mm", ink), w2);
+			LinearLayout.LayoutParams w3 = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+			w3.leftMargin = px(8);
+			g.addView(kpi(Tr.t("Balance", "Bilanț"), "−6 mm", amber), w3);
+		} else if (sel == 2) {
+			LinearLayout.LayoutParams w = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1), w2 = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+			w2.leftMargin = px(8);
+			g.addView(kpi(Tr.t("Growing degree days (GDD)", "Grade-zile utile (GDD)"), "812 °C·" + Tr.t("days", "zile"), blue), w);
+			g.addView(kpi(Tr.t("Estimated stage", "Stadiul estimat"), "—", ink), w2);
+		} else {
+			String[] rn = { Tr.t("Fungal diseases", "Boli fungice"), Tr.t("Ground frost", "Îngheț la sol"), Tr.t("Heat stress", "Stres termic"), Tr.t("Wind · hail", "Vânt · grindină") };
+			String[] pc = { "62%", "0%", "5%", "33%" };
+			int[] cl = { amber, green, green, amber };
+			g.setOrientation(LinearLayout.VERTICAL);
+			for (int r = 0; r < 2; r++) {
+				LinearLayout row = new LinearLayout(a);
+				for (int q = 0; q < 2; q++) {
+					LinearLayout.LayoutParams w = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+					if (q > 0) w.leftMargin = px(8);
+					row.addView(kpi(rn[r * 2 + q], pc[r * 2 + q], cl[r * 2 + q]), w);
+				}
+				g.addView(row, gap(r == 0 ? 0 : 8));
+			}
+		}
+		c.addView(Tour.mark(g, "see"), gap(12));
+	}
+
+	/** The mock-up of screen K: 0 Parcels, 1 map, 2 Edit parcel, 3 Statistics. */
+	private void draw(int k) {
+		if (shown == k) return;
+		shown = k;
+		screen.removeAllViews();
+		boolean wide = a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		LinearLayout c = col();
+		c.setPadding(px(16), px(14), px(16), px(90));
+		String[] heads = { Tr.t("Parcels", "Parcele"), Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Edit parcel", "Editează parcela"), Tr.t("Statistics", "Statistici"), "", "", "", Tr.t("Settings", "Setări") };
+		LinearLayout hd = new LinearLayout(a);
+		hd.setGravity(Gravity.CENTER_VERTICAL);
+		hd.addView(t(heads[k >= 4 && k <= 6 ? 3 : k], 22, true, ink), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		if (k == 7) {
+			LinearLayout sb = box();
+			sb.addView(t(Tr.t("System & support", "Sistem & Suport").toUpperCase(), 13, true, dim));
+			LinearLayout ic = new LinearLayout(a);
+			ic.setGravity(Gravity.CENTER_VERTICAL);
+			for (int i = 0; i < 7; i++) {
+				final boolean first = i == 0;
+				View d = new View(a) {
+					final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+					@Override
+					protected void onDraw(Canvas cv) {
+						float w = getWidth(), h = getHeight(), r = Math.min(w, h) / 2 - 2 * dp;
+						p.setStyle(first ? Paint.Style.FILL : Paint.Style.STROKE);
+						p.setStrokeWidth(2 * dp);
+						p.setColor(first ? ink : dim);
+						cv.drawCircle(w / 2, h / 2, r, p);
+						p.setStyle(Paint.Style.STROKE);
+						p.setStrokeCap(Paint.Cap.ROUND);
+						p.setColor(first ? page : dim);
+						if (first) {
+							cv.drawLine(w / 2, h * 0.68f, w / 2, h * 0.42f, p);
+							cv.drawArc(w * 0.32f, h * 0.30f, w * 0.52f, h * 0.52f, 180, 160, false, p);
+							cv.drawArc(w * 0.48f, h * 0.26f, w * 0.70f, h * 0.50f, 20, 160, false, p);
+						} else cv.drawCircle(w / 2, h / 2, r * 0.35f, p);
+					}
+				};
+				LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(0, px(46), 1);
+				if (i > 0) dl.leftMargin = px(4);
+				ic.addView(first ? Tour.mark(d, "farmer") : d, dl);
+			}
+			sb.addView(ic, gap(10));
+			c.addView(hd);
+			c.addView(sb, gap(16));
+			screen.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			return;
+		}
+		if (k == 0 || k >= 3) {
+			TextView pl = t(k == 0 ? "⇄" : "PDF · CSV", 15, true, ink);
+			pl.setGravity(Gravity.CENTER);
+			pl.setPadding(px(14), px(8), px(14), px(8));
+			pl.setBackground(Glass.pill(Glass.disc(dark), edge, px(22), dp));
+			hd.addView(Tour.mark(pl, k == 0 ? "transfer" : "pdf"));
+		}
+		c.addView(hd);
+		if (k == 0) {
+			LinearLayout e = box();
+			e.addView(t("—", 16, false, dim));
+			c.addView(e, gap(14));
+			FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(px(56), px(56), Gravity.BOTTOM | Gravity.END);
+			lp.setMargins(0, 0, px(20), px(24));
+			TextView plus = t("+", 30, true, Tour.onAccent(accent));
+			plus.setGravity(Gravity.CENTER);
+			plus.setBackground(Glass.pill(accent, 0, px(28), dp));
+			plus.setElevation(px(6));
+			plus.setContentDescription(Tr.t("New parcel", "Parcelă nouă"));
+			screen.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			screen.addView(Tour.mark(plus, "plus"), lp);
+			return;
+		}
+		if (k == 1) {
+			View map = new View(a) {
+				final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+				@Override
+				protected void onDraw(Canvas cv) {
+					float w = getWidth(), h = getHeight();
+					p.setStyle(Paint.Style.FILL);
+					p.setColor(dark ? 0xFF2E3A2C : 0xFFCFE3C2);
+					cv.drawRoundRect(0, 0, w, h, 16 * dp, 16 * dp, p);
+					p.setColor(dark ? 0xFF3C4F38 : 0xFFB9D6A8);
+					Path f = new Path();
+					f.moveTo(w * 0.22f, h * 0.30f);
+					f.lineTo(w * 0.74f, h * 0.22f);
+					f.lineTo(w * 0.80f, h * 0.68f);
+					f.lineTo(w * 0.30f, h * 0.78f);
+					f.close();
+					cv.drawPath(f, p);
+					p.setStyle(Paint.Style.STROKE);
+					p.setStrokeWidth(3 * dp);
+					p.setColor(accent);
+					cv.drawPath(f, p);
+					p.setStyle(Paint.Style.FILL);
+					float[][] q = { { 0.22f, 0.30f }, { 0.74f, 0.22f }, { 0.80f, 0.68f }, { 0.30f, 0.78f } };
+					for (float[] z : q) {
+						p.setColor(0xFFFFFFFF);
+						cv.drawCircle(w * z[0], h * z[1], 8 * dp, p);
+						p.setColor(accent);
+						cv.drawCircle(w * z[0], h * z[1], 5 * dp, p);
+					}
+					p.setColor(0xFFFFFFFF);
+					cv.drawCircle(w * 0.5f, h * 0.52f, 11 * dp, p);
+					p.setColor(0xFF1E88E5);
+					cv.drawCircle(w * 0.5f, h * 0.52f, 8 * dp, p);
+				}
+			};
+			c.addView(Tour.mark(map, "map"), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(wide ? 220 : 340)));
+			((LinearLayout.LayoutParams) map.getLayoutParams()).topMargin = px(14);
+			TextView save = t("✓ " + Tr.t("Save", "Salvează"), 15, true, Tour.onAccent(accent));
+			save.setGravity(Gravity.CENTER);
+			save.setPadding(px(18), px(10), px(18), px(10));
+			save.setBackground(Glass.pill(accent, 0, px(22), dp));
+			LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			sl.topMargin = px(12);
+			c.addView(save, sl);
+		} else if (k == 2) {
+			LinearLayout n = box();
+			n.addView(t(Tr.t("Name", "Nume"), 12.5f, true, dim));
+			n.addView(t("P1", 18, true, ink));
+			c.addView(Tour.mark(n, "name"), gap(14));
+			LinearLayout ar = box();
+			ar.addView(t(Tr.t("Area from the corners", "Suprafață din colțuri"), 12.5f, true, dim));
+			ar.addView(t("12,4 ha", 18, true, ink));
+			c.addView(ar, gap(10));
+			LinearLayout cr = col();
+			LinearLayout a1 = box();
+			a1.addView(t(Tr.t("Crop", "Cultura"), 12.5f, true, dim));
+			a1.addView(t(Tr.t("choose…", "alege…"), 17, true, accent));
+			cr.addView(a1);
+			LinearLayout a2 = box();
+			a2.addView(t(Tr.t("Sowing date", "Data semănatului"), 12.5f, true, dim));
+			a2.addView(t(Tr.t("choose…", "alege…"), 17, true, accent));
+			cr.addView(a2, gap(10));
+			c.addView(Tour.mark(cr, "crop"), gap(10));
+		} else if (k >= 4) {
+			LinearLayout p0 = box();
+			p0.addView(t("P1", 18, true, ink));
+			c.addView(p0, gap(12));
+			tabScreen(c, k - 3);
+		} else {
+			LinearLayout p0 = box();
+			p0.addView(t("P1", 18, true, ink));
+			c.addView(p0, gap(12));
+			c.addView(tabBar(0), gap(10));
+			LinearLayout hs = new LinearLayout(a);
+			hs.setBackground(Glass.pill(card, edge, px(16), dp));
+			hs.setPadding(px(10), px(14), px(10), px(14));
+			int[] hc = { 0xFFD97706, 0xFFD97706, 0xFF16A34A, 0xFF16A34A, 0xFF16A34A, 0xFFDC2626, 0xFFDC2626, 0xFFD97706 };
+			for (int i = 0; i < hc.length; i++) {
+				View cell = new View(a);
+				cell.setBackground(Glass.pill(hc[i], 0, px(8), dp));
+				LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, px(44), 1);
+				if (i > 0) cl.leftMargin = px(4);
+				hs.addView(cell, cl);
+			}
+			c.addView(Tour.mark(hs, "see"), gap(12));
+			c.addView(t(Tr.t("Record", "Înregistrează").toUpperCase(), 13, true, dim), gap(18));
+			LinearLayout r = new LinearLayout(a);
+			String[] b = { Tr.t("Irrigation", "Irigare"), Tr.t("Measurement", "Măsurătoare"), Tr.t("Treatment", "Tratament"), Tr.t("Note", "Notă") };
+			for (int i = 0; i < 4; i++) {
+				TextView x = t(b[i], 13, false, ink);
+				x.setGravity(Gravity.CENTER);
+				x.setSingleLine(true);
+				x.setPadding(px(2), px(26), px(2), px(14));
+				x.setBackground(Glass.pill(card, edge, px(16), dp));
+				LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+				if (i > 0) l.leftMargin = px(8);
+				r.addView(x, l);
+			}
+			c.addView(Tour.mark(r, "record"), gap(6));
+		}
+		screen.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+	}
+}
