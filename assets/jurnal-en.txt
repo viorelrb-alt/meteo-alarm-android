@@ -1,5 +1,9 @@
-Current version: v.2.359 · 26.12.2026
+Current version: v.2.360 · 26.12.2026
 » In short, what this version brings:
+»@parcel Seasons|The parcel's harvests, with rain, irrigation and treatments; compare two.
+»@parcel Backup copy|Of the parcels, by hand or by itself, with export to Google Drive.
+»@info Backup reminder|A notification and a coloured box in ⚙︎.
+»@parcel Active substance|A new field for treatments, printed in the PDF.
 »@parcel Harvest estimate|Variety maturity (early, mid-season, late) and the parcel's own temperatures.
 »@parcel Parcel alerts|From ⚙︎ › Alerts: a notice for a high disease risk and for the end of the pre-harvest interval.
 »@parcel Treatment register|The PDF report from Statistics ends with every treatment of the parcel.

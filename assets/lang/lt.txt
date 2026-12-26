@@ -2697,3 +2697,72 @@ Mid-season	Vidutinio ankstyvumo
 Late	Vėlyva
 Early ripens sooner, late later (an estimate).	Ankstyva subręsta greičiau, vėlyva vėliau (įvertis).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Pieštukas › Ankstyvumas: ankstyva, vidutinio ankstyvumo ar vėlyva. Derliaus įvertis naudoja ir paties sklypo temperatūras už mėnesį, kurio išsaugota bent 20 dienų.
+Active substance (optional)	Veiklioji medžiaga (neprivaloma)
+from the label	iš etiketės
+Seasons ›	Sezonai ›
+1 treatment	1 purškimas
+treatments	purškimai
+Seasons · 	Sezonai · 
+Comparison appears after the second harvest.	Palyginimas atsiras po antro derliaus.
+Tick two seasons, then Compare.	Pažymėkite du sezonus, tada Palyginti.
+yield unknown	derlius nežinomas
+harvested 	nuimta 
+no sowing date	be sėjos datos
+irrigated 	laistyta 
+incomplete data: weather kept for {1} of {2} days	nepilni duomenys: orai išsaugoti {1} iš {2} dienų
+Compare	Palyginti
+not ticked	nepažymėta
+Compare seasons	Palyginti sezonus
+Yield, t/ha	Derlius, t/ha
+Rain, mm	Lietus, mm
+Irrigation, mm	Laistymas, mm
+Treatments	Purškimai
+Days	Dienos
+? = no sowing date saved for that harvest.	? = šiam derliui neišsaugota sėjos data.
+~ = incomplete data: not all the days have weather kept.	~ = nepilni duomenys: orai išsaugoti ne visoms dienoms.
+‹ Seasons	‹ Sezonai
+Google Drive is not on this phone	Šiame telefone nėra „Google“ disko
+The copy is saved	Kopija išsaugota
+Backup copy	Atsarginė kopija
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: sklypų atsarginė kopija, rankinė ar automatinė, ir Eksportas / Importas.
+Backup late	Kopija vėluoja
+Back up your parcels	Išsaugokite sklypus
+Data not saved. Tap to export	Duomenys neišsaugoti. Palieskite
+Tap to export	Palieskite eksportui
+Update available: 	Yra atnaujinimas: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Atsarginė kopija: sklypų ir jų istorijos, rankinė ar automatinė (kas 14 dienų, mėnesį, 2 mėnesius), ir atkūrimas. Tame pačiame lange Eksportas / Importas perkelia ir vietoves bei nustatymus.
+Active substance (optional) goes into the treatment register of the PDF.	Veiklioji medžiaga (neprivaloma) įrašoma į PDF purškimų registrą.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Istorijoje Sezonai rodo kiekvieną derlių su lietumi, temperatūrų suma, laistymu ir purškimais ir palygina du.
+Backup copy, Export / Import	Atsarginė kopija, Eksportas / Importas
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Puslapyje Sklypai ⇄ viršuje. Atsarginė kopija: Išsaugoti, Eksportuoti į „Google“ diską arba Siųsti; automatiškai kas 14 dienų, mėnesį ar 2 mėnesius į aplanką (lieka 4 naujausios). Jei duomenys pasikeitė ir neeksportuoti, primena pranešimas ir langelis ⚙︎ viršuje (oranžinis, vėliau raudonas). Eksportas / Importas perkelia ir vietoves bei nustatymus.
+The automatic backup copy failed ›	Automatinė kopija nepavyko ›
+Spray at any hour of the next 24 h	Purkškite bet kurią artimiausių 24 val. valandą
+Spray with care at any hour of the next 24 h	Atsargiai purkškite bet kurią artimiausių 24 val. valandą
+Backup copy of the parcels	Sklypų atsarginė kopija
+Your parcels changed. Tap to export a copy.	Jūsų sklypai pasikeitė. Palieskite ir eksportuokite kopiją.
+the chosen folder	pasirinktas aplankas
+the chosen file	pasirinktas failas
+1 parcel	1 sklypas
+crops, history, bin	pasėliai, istorija, šiukšlinė
+No copy yet.	Kopijos dar nėra.
+Last copy: 	Paskutinė kopija: 
+The automatic copy of {1} failed. Choose the place again.	Automatinė kopija {1} nepavyko. Pasirinkite vietą iš naujo.
+Copy now	Kopijuoti dabar
+Which parcels:	Kurie sklypai:
+Save a copy	Išsaugoti kopiją
+Export to Google Drive	Eksportuoti į „Google“ diską
+Send a copy	Siųsti kopiją
+Automatic copy and reminder	Automatinė kopija ir priminimas
+Off	Išjungta
+Every 14 days	Kas 14 dienų
+Monthly	Kas mėnesį
+Every 2 months	Kas 2 mėnesius
+At this interval the app reminds you to export a copy, if the data changed.	Šiuo intervalu programa primena eksportuoti kopiją, jei duomenys pasikeitė.
+Saved in: 	Saugoma: 
+Choose where it is saved, to start it.	Pasirinkite, kur saugoti, kad prasidėtų.
+Choose a folder (keeps the last 4)	Pasirinkti aplanką (laiko 4 naujausias)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Daroma, kai programa atsisiunčia orus ar atveriama, tik jei duomenys pasikeitė. Šios kopijos lieka telefone: retkarčiais vieną nusiųskite kitur.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopija iš „Google“ disko: atsidariusiame lange palieskite ☰ ir pasirinkite diską.
+Restore from a copy	Atkurti iš kopijos
+Towns and settings too: Export / Import ›	Ir vietovės bei nustatymai: Eksportas / Importas ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Gali eksportuoti programos nustatymus (vietoves, mėgstamas, laukus ir nuostatas, viską, ką nustatei viename įrenginyje) ir lengvai importuoti juos į antrą Android įrenginį arba keisdamas telefoną: ⚙︎ › Laukai › ⇄ › Eksportas / Importas.

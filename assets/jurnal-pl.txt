@@ -1,5 +1,9 @@
-Obecna wersja: v.2.359 · 26.12.2026
+Obecna wersja: v.2.360 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Sezony|Zbiory z działki z deszczem, nawadnianiem i zabiegami; porównaj dwa.
+»@parcel Kopia zapasowa|Działek, ręczna lub automatyczna, z eksportem na Dysk Google.
+»@info Przypomnienie o kopii|Powiadomienie i kolorowa ramka w ⚙︎.
+»@parcel Substancja czynna|Nowe pole przy zabiegu, drukowane w PDF.
 »@parcel Szacunek zbioru|Wczesność odmiany (wczesna, średnia, późna) i temperatury samej działki.
 »@parcel Alerty dla działek|W ⚙︎ › Alerty: powiadomienie o wysokim ryzyku choroby i o końcu karencji.
 »@parcel Ewidencja zabiegów|Raport PDF ze Statystyk kończy się wszystkimi zabiegami na działce.

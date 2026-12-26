@@ -255,6 +255,15 @@ public final class Agro {
 		return Double.isNaN(dt) ? -1 : dt < 1.5 ? 2 : dt < 2 ? 1 : dt <= 8 ? 0 : dt <= 10.5 ? 1 : 2;
 	}
 
+	/** The clock ("HH:mm") at which window W ends; past the last known hour: one hour after it. */
+	public static String windowEnd(Farm.Data d, int[] w) {
+		if (w[1] < d.size()) return d.hourOf(w[1]);
+		String last = d.hourOf(d.size() - 1);
+		if (last.length() < 5) return last;
+		int h = (Integer.parseInt(last.substring(0, 2)) + 1) % 24;
+		return String.format(Locale.US, "%02d", h) + last.substring(2);
+	}
+
 	/** The best spray window in the N hours from I: { first hour, the hour after the last, best score }, or null. */
 	public static int[] window(Farm.Data d, int i, int n) {
 		int[] best = null;

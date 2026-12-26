@@ -1,5 +1,9 @@
-Verżjoni attwali: v.2.359 · 26.12.2026
+Verżjoni attwali: v.2.360 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Staġuni|Il-ħsad tal-għalqa bix-xita, tisqija u trattamenti; qabbel tnejn.
+»@parcel Kopja ta' riżerva|Tal-għelieqi, bl-idejn jew awtomatika, b'esportazzjoni għal Google Drive.
+»@info Tfakkira tal-kopja|Notifika u kaxxa kkulurita f'⚙︎.
+»@parcel Sustanza attiva|Kamp ġdid fit-trattament, stampat fil-PDF.
 »@parcel Stima tal-ħsad|Il-maturità tal-varjetà (bikrija, nofs, tard) u t-temperaturi tar-raba' stess.
 »@parcel Twissijiet tal-għelieqi|Minn ⚙︎ › Twissijiet: avviż għal riskju għoli ta’ mard u fi tmiem il-perjodu ta’ stennija.
 »@parcel Reġistru tat-trattamenti|Ir-rapport PDF tal-Istatistiċi jispiċċa bit-trattamenti kollha tar-raba'.

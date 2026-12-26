@@ -270,7 +270,8 @@ final class Backup {
 			dir.mkdirs();
 			File[] old = dir.listFiles();
 			if (old != null) for (File f : old) f.delete();
-			File f = new File(dir, fileName());
+			boolean parcels = sel.on[PARCELS] && !sel.on[TOWNS] && !sel.on[LOOK];
+			File f = new File(dir, parcels ? ParcelCopy.fileName(System.currentTimeMillis()) : fileName());
 			FileOutputStream out = new FileOutputStream(f);
 			out.write(export(ctx, sel).getBytes("UTF-8"));
 			out.close();

@@ -190,6 +190,31 @@ final class DemoPage {
 		return l;
 	}
 
+	/** v2.360: the four records on one row; on two when a word would be cut (a small phone, large text). */
+	private View records(LinearLayout row) {
+		float cell = (Tour.pageW(a) - px(32) - 3 * px(8)) / 4f;
+		boolean fit = true;
+		for (int i = 0; i < row.getChildCount(); i++) {
+			TextView x = (TextView) row.getChildAt(i);
+			fit &= x.getPaint().measureText(x.getText().toString()) + px(6) <= cell;
+		}
+		if (fit) return row;
+		LinearLayout two = col();
+		LinearLayout line = null;
+		for (int i = 0; row.getChildCount() > 0; i++) {
+			View x = row.getChildAt(0);
+			row.removeViewAt(0);
+			if (i % 2 == 0) {
+				line = new LinearLayout(a);
+				two.addView(line, gap(i == 0 ? 0 : 8));
+			}
+			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+			if (i % 2 > 0) l.leftMargin = px(8);
+			line.addView(x, l);
+		}
+		return two;
+	}
+
 	/** The tab bar with tab SEL chosen. */
 	private View tabBar(int sel) {
 		LinearLayout tabs = new LinearLayout(a);
@@ -440,7 +465,7 @@ final class DemoPage {
 				if (i > 0) l.leftMargin = px(8);
 				r.addView(x, l);
 			}
-			c.addView(Tour.mark(r, "record"), gap(6));
+			c.addView(Tour.mark(records(r), "record"), gap(6));
 		}
 		sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 	}

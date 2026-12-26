@@ -562,6 +562,96 @@ public final class Crops {
 		return s.askAfter.length() != 10 || today.compareTo(s.askAfter) >= 0;
 	}
 
+	// --- Seasons (plan phase 9): a harvested crop is one season -------------------------------------
+
+	/** One season of a parcel, read from its log and its kept days; nothing new is stored. */
+	public static final class Season {
+		/** The harvest's facts: the crop (key or own name), its type, variety, subparcel, sowing date ("" unknown), harvest date. */
+		public String crop = "", variety = "", where = "", sow = "", harvest = "", note = "";
+		public int type = -1;
+		/** The yield (t/ha), its total (t) and the area; NaN unknown. */
+		public double tha = Double.NaN, t = Double.NaN, ha = Double.NaN;
+		/** Days from sowing to harvest (0 without a sowing date) and how many of them have kept weather. */
+		public int days, known;
+		/** The treatments and their products (each once), the irrigation (mm). */
+		public int treats;
+		public final List<String> products = new ArrayList<String>();
+		public double irrig;
+		/** The rain (mm) and the degree-days over the known days; NaN unknown. */
+		public double rain = Double.NaN, gdd = Double.NaN;
+
+		/** True when the weather is known for at least 80% of the season's days. */
+		public boolean complete() {
+			return days > 0 && known * 5 >= days * 4;
+		}
+
+		public Agro.Crop agro() {
+			Agro.Crop c = Agro.crop(crop);
+			return c != null ? c : crop.length() > 0 ? Agro.own(crop, type) : null;
+		}
+	}
+
+	/** The seasons of the log EVS with the kept days DAYS (may be null), the latest harvest first. */
+	public static List<Season> seasons(List<Ev> evs, Agro.Days days) {
+		List<Season> out = new ArrayList<Season>();
+		for (int i = evs.size() - 1; i >= 0; i--) {
+			Ev h = evs.get(i);
+			if (!h.kind.equals(HARVEST)) continue;
+			Season s = new Season();
+			s.crop = h.get("crop");
+			s.variety = h.get("variety");
+			s.where = h.where;
+			s.harvest = h.date;
+			s.note = h.get("note");
+			double type = h.num("type");
+			if (!Double.isNaN(type)) s.type = (int) type;
+			s.tha = h.num("tha");
+			s.t = h.num("t");
+			s.ha = h.num("ha");
+			String sow = h.get("sow");
+			// an older harvest has no sowing date: the season is listed without the figures of its days
+			if (sow.matches("\\d{4}-\\d{2}-\\d{2}") && h.date.compareTo(sow) >= 0) {
+				s.sow = sow;
+				season(s, evs, days);
+			}
+			out.add(s);
+		}
+		java.util.Collections.sort(out, new java.util.Comparator<Season>() {
+			public int compare(Season a, Season b) {
+				return b.harvest.compareTo(a.harvest);
+			}
+		});
+		return out;
+	}
+
+	private static void season(Season s, List<Ev> evs, Agro.Days days) {
+		s.days = Agro.between(s.sow, s.harvest) + 1;
+		for (Ev e : evs) {
+			if (e.date.compareTo(s.sow) < 0 || e.date.compareTo(s.harvest) > 0) continue;
+			if (e.where.length() > 0 && s.where.length() > 0 && !e.where.equals(s.where)) continue;
+			if (e.kind.equals(TREAT)) {
+				s.treats++;
+				String p = e.get("product");
+				if (p.length() > 0 && !s.products.contains(p)) s.products.add(p);
+			} else if (e.kind.equals(IRRIG) && !Double.isNaN(e.num("mm"))) s.irrig += e.num("mm");
+		}
+		if (days == null) return;
+		double rain = 0;
+		int wet = 0;
+		for (int k = 0; k < days.date.size(); k++) {
+			String d = days.date.get(k);
+			if (d.compareTo(s.sow) < 0 || d.compareTo(s.harvest) > 0) continue;
+			s.known++;
+			double r = days.v.get(k)[2];
+			if (!Double.isNaN(r)) {
+				rain += r;
+				wet++;
+			}
+		}
+		if (wet > 0) s.rain = rain;
+		if (s.agro() != null) s.gdd = sum(s.agro(), s.sow, s.harvest, days);
+	}
+
 	public static String today() {
 		Calendar c = Calendar.getInstance();
 		return String.format(Locale.US, "%04d-%02d-%02d", c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH));

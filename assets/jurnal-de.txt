@@ -1,5 +1,9 @@
-Aktuelle Version: v.2.359 · 26.12.2026
+Aktuelle Version: v.2.360 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Saisons|Die Ernten der Parzelle mit Regen, Bewässerung und Behandlungen; zwei vergleichen.
+»@parcel Sicherungskopie|Der Parzellen, von Hand oder automatisch, mit Export nach Google Drive.
+»@info Erinnerung zur Kopie|Benachrichtigung und farbiger Kasten in ⚙︎.
+»@parcel Wirkstoff|Neues Feld bei der Behandlung, im PDF gedruckt.
 »@parcel Ernteschätzung|Reifegruppe der Sorte (früh, mittelfrüh, spät) und die Temperaturen der Parzelle.
 »@parcel Parzellen-Warnungen|Unter ⚙︎ › Warnungen: Meldung bei hohem Krankheitsrisiko und am Ende der Wartezeit.
 »@parcel Spritztagebuch|Der PDF-Bericht aus den Statistiken endet mit allen Behandlungen des Schlags.

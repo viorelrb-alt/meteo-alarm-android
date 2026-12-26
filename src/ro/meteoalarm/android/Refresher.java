@@ -187,6 +187,8 @@ public final class Refresher extends BroadcastReceiver {
 			if (NetJob.waitForNet(ctx)) Log.i(ctx, "FUNDAL", why + " · " + state + " · fără internet: aștept să revină rețeaua");
 			// The end of a pre-harvest interval needs no internet.
 			FarmAlerts.run(ctx);
+			ParcelCopy.run(ctx);
+			ParcelCopy.ask(ctx, java.util.Calendar.getInstance());
 			Widget.show(ctx);
 			return;
 		}
@@ -216,6 +218,8 @@ public final class Refresher extends BroadcastReceiver {
 		// Farmer mode (v2.50): the parcels' alerts and the data promised when Open-Meteo did not answer.
 		if (Parcels.anything(ctx)) Parcels.background(ctx);
 		FarmAlerts.run(ctx);
+		ParcelCopy.run(ctx);
+		ParcelCopy.ask(ctx, java.util.Calendar.getInstance());
 		// v2.300: the widgets that follow the position: the town of the last known position.
 		try {
 			Follow.refresh(ctx, why);

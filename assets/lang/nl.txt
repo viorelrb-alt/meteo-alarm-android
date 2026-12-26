@@ -2697,3 +2697,72 @@ Mid-season	Middenvroeg
 Late	Laat
 Early ripens sooner, late later (an estimate).	Vroege rassen rijpen eerder, late later (schatting).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Potlood › Rijptijd: vroeg, middenvroeg of laat. De oogstschatting gebruikt ook de eigen temperaturen van het perceel, voor een maand met minstens 20 bewaarde dagen.
+Active substance (optional)	Werkzame stof (optioneel)
+from the label	van het etiket
+Seasons ›	Seizoenen ›
+1 treatment	1 behandeling
+treatments	behandelingen
+Seasons · 	Seizoenen · 
+Comparison appears after the second harvest.	De vergelijking verschijnt na de tweede oogst.
+Tick two seasons, then Compare.	Vink twee seizoenen aan, dan Vergelijken.
+yield unknown	opbrengst onbekend
+harvested 	geoogst 
+no sowing date	zonder zaaidatum
+irrigated 	beregend 
+incomplete data: weather kept for {1} of {2} days	onvolledige gegevens: weer bewaard voor {1} van {2} dagen
+Compare	Vergelijken
+not ticked	niet aangevinkt
+Compare seasons	Seizoenen vergelijken
+Yield, t/ha	Opbrengst, t/ha
+Rain, mm	Regen, mm
+Irrigation, mm	Beregening, mm
+Treatments	Behandelingen
+Days	Dagen
+? = no sowing date saved for that harvest.	? = geen zaaidatum bewaard voor die oogst.
+~ = incomplete data: not all the days have weather kept.	~ = onvolledige gegevens: niet van alle dagen is het weer bewaard.
+‹ Seasons	‹ Seizoenen
+Google Drive is not on this phone	Google Drive staat niet op deze telefoon
+The copy is saved	De kopie is opgeslagen
+Backup copy	Reservekopie
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: een reservekopie van de percelen, handmatig of automatisch, en Export / Import.
+Backup late	Kopie te laat
+Back up your parcels	Bewaar je percelen
+Data not saved. Tap to export	Niet bewaard. Tik
+Tap to export	Tik om te exporteren
+Update available: 	Update beschikbaar: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en terugzetten. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
+Active substance (optional) goes into the treatment register of the PDF.	De werkzame stof (optioneel) komt in het behandelingsregister van de PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	In de geschiedenis toont Seizoenen elke oogst met regen, graaddagen, beregening en behandelingen, en vergelijkt er twee.
+Backup copy, Export / Import	Reservekopie, Export / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Op de pagina Percelen, ⇄ bovenaan. Reservekopie: Opslaan, naar Google Drive exporteren of Verzenden; automatisch elke 14 dagen, maandelijks of elke 2 maanden in een map (de laatste 4 blijven). Zijn gegevens gewijzigd en niet geëxporteerd, dan herinneren een melding en een vak bovenaan in ⚙︎ je eraan (oranje, later rood). Export / Import verplaatst ook plaatsen en instellingen.
+The automatic backup copy failed ›	De automatische reservekopie is mislukt ›
+Spray at any hour of the next 24 h	Spuiten kan elk uur van de komende 24 u
+Spray with care at any hour of the next 24 h	Voorzichtig spuiten kan elk uur van de komende 24 u
+Backup copy of the parcels	Reservekopie van de percelen
+Your parcels changed. Tap to export a copy.	Je percelen zijn gewijzigd. Tik om een kopie te exporteren.
+the chosen folder	de gekozen map
+the chosen file	het gekozen bestand
+1 parcel	1 perceel
+crops, history, bin	teelten, geschiedenis, prullenbak
+No copy yet.	Nog geen kopie.
+Last copy: 	Laatste kopie: 
+The automatic copy of {1} failed. Choose the place again.	De automatische kopie van {1} is mislukt. Kies de plaats opnieuw.
+Copy now	Nu kopiëren
+Which parcels:	Welke percelen:
+Save a copy	Een kopie opslaan
+Export to Google Drive	Exporteren naar Google Drive
+Send a copy	Een kopie verzenden
+Automatic copy and reminder	Automatische kopie en herinnering
+Off	Uit
+Every 14 days	Elke 14 dagen
+Monthly	Maandelijks
+Every 2 months	Elke 2 maanden
+At this interval the app reminds you to export a copy, if the data changed.	Met dit interval herinnert de app je eraan een kopie te exporteren als de gegevens zijn gewijzigd.
+Saved in: 	Opgeslagen in: 
+Choose where it is saved, to start it.	Kies waar hij wordt opgeslagen om te starten.
+Choose a folder (keeps the last 4)	Kies een map (bewaart de laatste 4)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Gemaakt wanneer de app nieuw weer ophaalt of wordt geopend, alleen als de gegevens zijn gewijzigd. Deze kopieën blijven op de telefoon: stuur er af en toe een elders heen.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Een kopie uit Google Drive: tik in het venster op ☰ en kies Drive.
+Restore from a copy	Terugzetten uit een kopie
+Towns and settings too: Export / Import ›	Ook plaatsen en instellingen: Export / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › ⇄ › Export / Import.

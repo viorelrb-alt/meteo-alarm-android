@@ -2697,3 +2697,72 @@ Mid-season	Middeltidlig
 Late	Sen
 Early ripens sooner, late later (an estimate).	Tidlige modner før, sene senere (skøn).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Blyanten › Modning: tidlig, middeltidlig eller sen. Høstskønnet bruger også parcellens egne temperaturer for en måned med mindst 20 gemte dage.
+Active substance (optional)	Aktivstof (valgfrit)
+from the label	fra etiketten
+Seasons ›	Sæsoner ›
+1 treatment	1 behandling
+treatments	behandlinger
+Seasons · 	Sæsoner · 
+Comparison appears after the second harvest.	Sammenligningen vises efter anden høst.
+Tick two seasons, then Compare.	Markér to sæsoner, og tryk Sammenlign.
+yield unknown	udbytte ukendt
+harvested 	høstet 
+no sowing date	uden sådato
+irrigated 	vandet 
+incomplete data: weather kept for {1} of {2} days	ufuldstændige data: vejret gemt for {1} af {2} dage
+Compare	Sammenlign
+not ticked	ikke markeret
+Compare seasons	Sammenlign sæsoner
+Yield, t/ha	Udbytte, t/ha
+Rain, mm	Regn, mm
+Irrigation, mm	Vanding, mm
+Treatments	Behandlinger
+Days	Dage
+? = no sowing date saved for that harvest.	? = ingen sådato gemt for den høst.
+~ = incomplete data: not all the days have weather kept.	~ = ufuldstændige data: vejret er ikke gemt for alle dage.
+‹ Seasons	‹ Sæsoner
+Google Drive is not on this phone	Google Drev findes ikke på denne telefon
+The copy is saved	Kopien er gemt
+Backup copy	Sikkerhedskopi
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: sikkerhedskopi af markerne, manuelt eller automatisk, og Eksport / Import.
+Backup late	Kopi forsinket
+Back up your parcels	Gem dine marker
+Data not saved. Tap to export	Data ikke gemt. Tryk
+Tap to export	Tryk for at eksportere
+Update available: 	Opdatering klar: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og gendannelse. I samme vindue flytter Eksport / Import også byer og indstillinger.
+Active substance (optional) goes into the treatment register of the PDF.	Aktivstoffet (valgfrit) kommer med i behandlingsjournalen i PDF'en.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historikken viser Sæsoner hver høst med regn, graddage, vanding og behandlinger og sammenligner to.
+Backup copy, Export / Import	Sikkerhedskopi, Eksport / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, ⇄ øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned i en mappe (de 4 seneste beholdes). Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
+The automatic backup copy failed ›	Den automatiske kopi mislykkedes ›
+Spray at any hour of the next 24 h	Sprøjt når som helst de næste 24 t
+Spray with care at any hour of the next 24 h	Sprøjt forsigtigt når som helst de næste 24 t
+Backup copy of the parcels	Sikkerhedskopi af markerne
+Your parcels changed. Tap to export a copy.	Dine marker er ændret. Tryk for at eksportere en kopi.
+the chosen folder	den valgte mappe
+the chosen file	den valgte fil
+1 parcel	1 mark
+crops, history, bin	afgrøder, historik, papirkurv
+No copy yet.	Ingen kopi endnu.
+Last copy: 	Seneste kopi: 
+The automatic copy of {1} failed. Choose the place again.	Den automatiske kopi fra {1} mislykkedes. Vælg stedet igen.
+Copy now	Kopiér nu
+Which parcels:	Hvilke marker:
+Save a copy	Gem en kopi
+Export to Google Drive	Eksportér til Google Drev
+Send a copy	Send en kopi
+Automatic copy and reminder	Automatisk kopi og påmindelse
+Off	Fra
+Every 14 days	Hver 14. dag
+Monthly	Månedligt
+Every 2 months	Hver 2. måned
+At this interval the app reminds you to export a copy, if the data changed.	Med dette interval minder appen dig om at eksportere en kopi, hvis data er ændret.
+Saved in: 	Gemmes i: 
+Choose where it is saved, to start it.	Vælg hvor den gemmes, så den kan starte.
+Choose a folder (keeps the last 4)	Vælg en mappe (beholder de 4 seneste)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Laves når appen henter vejret eller åbnes, kun hvis data er ændret. Disse kopier bliver på telefonen: send en et andet sted hen nu og da.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	En kopi fra Google Drev: tryk på ☰ i vinduet, og vælg Drev.
+Restore from a copy	Gendan fra en kopi
+Towns and settings too: Export / Import ›	Også byer og indstillinger: Eksport / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › ⇄ › Eksport / Import.

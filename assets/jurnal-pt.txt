@@ -1,5 +1,9 @@
-Versão atual: v.2.359 · 26.12.2026
+Versão atual: v.2.360 · 26.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Épocas|As colheitas da parcela com chuva, rega e tratamentos; compare duas.
+»@parcel Cópia de segurança|Das parcelas, à mão ou automática, com exportação para o Google Drive.
+»@info Lembrete da cópia|Notificação e caixa colorida em ⚙︎.
+»@parcel Substância ativa|Novo campo no tratamento, impresso no PDF.
 »@parcel Estimativa de colheita|Maturação da variedade (precoce, média, tardia) e temperaturas da própria parcela.
 »@parcel Alertas das parcelas|Em ⚙︎ › Alertas: aviso de risco alto de doença e no fim do intervalo de segurança.
 »@parcel Registo de tratamentos|O relatório PDF das Estatísticas termina com todos os tratamentos da parcela.

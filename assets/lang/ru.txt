@@ -2631,3 +2631,72 @@ Mid-season	Среднеранняя
 Late	Поздняя
 Early ripens sooner, late later (an estimate).	Ранняя созревает раньше, поздняя позже (оценка).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Карандаш › Спелость: ранняя, среднеранняя или поздняя. Прогноз уборки учитывает и температуры самого участка за месяц, где сохранено не менее 20 дней.
+Active substance (optional)	Действующее вещество (необязательно)
+from the label	с этикетки
+Seasons ›	Сезоны ›
+1 treatment	1 обработка
+treatments	обработки
+Seasons · 	Сезоны · 
+Comparison appears after the second harvest.	Сравнение появится после второго урожая.
+Tick two seasons, then Compare.	Отметьте два сезона, затем «Сравнить».
+yield unknown	урожайность неизвестна
+harvested 	убрано 
+no sowing date	без даты посева
+irrigated 	полито 
+incomplete data: weather kept for {1} of {2} days	неполные данные: погода сохранена за {1} из {2} дней
+Compare	Сравнить
+not ticked	не отмечено
+Compare seasons	Сравнить сезоны
+Yield, t/ha	Урожай, т/га
+Rain, mm	Дождь, мм
+Irrigation, mm	Полив, мм
+Treatments	Обработки
+Days	Дни
+? = no sowing date saved for that harvest.	? = для этого урожая не сохранена дата посева.
+~ = incomplete data: not all the days have weather kept.	~ = неполные данные: погода сохранена не за все дни.
+‹ Seasons	‹ Сезоны
+Google Drive is not on this phone	На этом телефоне нет Google Диска
+The copy is saved	Копия сохранена
+Backup copy	Резервная копия
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: резервная копия участков, вручную или автоматически, и Экспорт / Импорт.
+Backup late	Копия просрочена
+Back up your parcels	Сохраните участки
+Data not saved. Tap to export	Данные не сохранены. Нажмите
+Tap to export	Нажмите для экспорта
+Update available: 	Доступно обновление: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Резервная копия: участков и их истории, вручную или автоматически (раз в 14 дней, в месяц, в 2 месяца), и восстановление. В том же окне Экспорт / Импорт переносит и населённые пункты и настройки.
+Active substance (optional) goes into the treatment register of the PDF.	Действующее вещество (необязательно) попадает в журнал обработок в PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В истории «Сезоны» показывают каждый урожай с дождём, суммой температур, поливом и обработками и сравнивают два.
+Backup copy, Export / Import	Резервная копия, Экспорт / Импорт
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» ⇄ вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца в папку (остаются 4 последние). Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
+The automatic backup copy failed ›	Автоматическая копия не удалась ›
+Spray at any hour of the next 24 h	Опрыскивайте в любой час ближайших 24 ч
+Spray with care at any hour of the next 24 h	Опрыскивайте осторожно в любой час ближайших 24 ч
+Backup copy of the parcels	Резервная копия участков
+Your parcels changed. Tap to export a copy.	Участки изменились. Нажмите, чтобы экспортировать копию.
+the chosen folder	выбранная папка
+the chosen file	выбранный файл
+1 parcel	1 участок
+crops, history, bin	культуры, история, корзина
+No copy yet.	Копий пока нет.
+Last copy: 	Последняя копия: 
+The automatic copy of {1} failed. Choose the place again.	Автоматическая копия от {1} не удалась. Выберите место снова.
+Copy now	Копировать сейчас
+Which parcels:	Какие участки:
+Save a copy	Сохранить копию
+Export to Google Drive	Экспорт в Google Диск
+Send a copy	Отправить копию
+Automatic copy and reminder	Автокопия и напоминание
+Off	Выключена
+Every 14 days	Раз в 14 дней
+Monthly	Раз в месяц
+Every 2 months	Раз в 2 месяца
+At this interval the app reminds you to export a copy, if the data changed.	С этим интервалом приложение напоминает экспортировать копию, если данные изменились.
+Saved in: 	Сохраняется в: 
+Choose where it is saved, to start it.	Выберите место, чтобы она заработала.
+Choose a folder (keeps the last 4)	Выбрать папку (хранит 4 последние)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Создаётся, когда приложение получает погоду или открыто, только если данные изменились. Эти копии остаются в телефоне: иногда отправляйте одну в другое место.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Копия из Google Диска: в открывшемся окне нажмите ☰ и выберите Диск.
+Restore from a copy	Восстановить из копии
+Towns and settings too: Export / Import ›	И населённые пункты и настройки: Экспорт / Импорт ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Ты можешь экспортировать настройки приложения (пункты, избранное, участки и предпочтения, всё настроенное на одном устройстве) и легко импортировать их на второе устройство Android или при смене телефона: ⚙︎ › Участки › ⇄ › Экспорт / Импорт.

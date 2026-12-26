@@ -405,6 +405,11 @@ final class Notifier {
 		post(ctx, id, title, body, CH_FARM, false);
 	}
 
+	/** v2.360: the reminder of the parcels' backup copy; a tap opens its window. */
+	static void copy(Context ctx, int id, String title, String body) {
+		post(ctx, id, title, body, CH_FARM, false);
+	}
+
 	/** v2.030: QUIET updates a notice without sound; an earthquake's notice opens its bubble at a tap. v2.152: on channel CH. */
 	@SuppressWarnings("deprecation")
 	private static void post(Context ctx, int id, String title, String body, String ch, boolean quiet) {
@@ -414,7 +419,9 @@ final class Notifier {
 		channel(ctx, nm);
 		Intent open = new Intent(ctx, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
 		if (quake) open.putExtra(MainActivity.OPEN_QUAKE, true).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-		PendingIntent pi = PendingIntent.getActivity(ctx, quake ? 4 : 3, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+		boolean copy = id == ParcelCopy.NOTICE;
+		if (copy) open.putExtra(MainActivity.OPEN_COPY, true).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		PendingIntent pi = PendingIntent.getActivity(ctx, quake ? 4 : copy ? 6 : 3, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 		Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(ctx, ch) : new Notification.Builder(ctx);
 		if (loud) {
 			b.setPriority(Notification.PRIORITY_MAX).setCategory(Notification.CATEGORY_ALARM).setVisibility(Notification.VISIBILITY_PUBLIC);

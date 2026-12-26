@@ -2697,3 +2697,72 @@ Mid-season	Stredne skorá
 Late	Neskorá
 Early ripens sooner, late later (an estimate).	Skorá dozrieva skôr, neskorá neskôr (odhad).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Ceruzka › Skorosť: skorá, stredne skorá alebo neskorá. Odhad zberu využíva aj teploty parcely za mesiac s aspoň 20 uloženými dňami.
+Active substance (optional)	Účinná látka (nepovinné)
+from the label	z etikety
+Seasons ›	Sezóny ›
+1 treatment	1 ošetrenie
+treatments	ošetrenia
+Seasons · 	Sezóny · 
+Comparison appears after the second harvest.	Porovnanie sa zobrazí po druhej úrode.
+Tick two seasons, then Compare.	Označte dve sezóny, potom Porovnať.
+yield unknown	úroda neznáma
+harvested 	zozbierané 
+no sowing date	bez dátumu sejby
+irrigated 	zavlažené 
+incomplete data: weather kept for {1} of {2} days	neúplné údaje: počasie uložené pre {1} z {2} dní
+Compare	Porovnať
+not ticked	neoznačené
+Compare seasons	Porovnať sezóny
+Yield, t/ha	Úroda, t/ha
+Rain, mm	Dážď, mm
+Irrigation, mm	Závlaha, mm
+Treatments	Ošetrenia
+Days	Dni
+? = no sowing date saved for that harvest.	? = pre túto úrodu nie je uložený dátum sejby.
+~ = incomplete data: not all the days have weather kept.	~ = neúplné údaje: počasie nie je uložené pre všetky dni.
+‹ Seasons	‹ Sezóny
+Google Drive is not on this phone	V tomto telefóne nie je Disk Google
+The copy is saved	Kópia je uložená
+Backup copy	Záložná kópia
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: záložná kópia pozemkov, ručne alebo automaticky, a Export / Import.
+Backup late	Kópia mešká
+Back up your parcels	Zálohujte pozemky
+Data not saved. Tap to export	Údaje neuložené. Ťuknite
+Tap to export	Ťuknutím exportujte
+Update available: 	Dostupná aktualizácia: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Záložná kópia: pozemkov a ich histórie, ručne alebo automaticky (po 14 dňoch, mesačne, po 2 mesiacoch), a obnovenie. V tom istom okne Export / Import prenesie aj obce a nastavenia.
+Active substance (optional) goes into the treatment register of the PDF.	Účinná látka (nepovinné) sa zapisuje do evidencie ošetrení v PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V histórii Sezóny ukazujú každú úrodu s dažďom, sumou teplôt, závlahou a ošetreniami a porovnajú dve.
+Backup copy, Export / Import	Záložná kópia, Export / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránke Pozemky, ⇄ hore. Záložná kópia: Uložiť, Exportovať na Disk Google alebo Odoslať; automaticky po 14 dňoch, mesačne alebo po 2 mesiacoch do priečinka (zostávajú 4 posledné). Keď sa údaje zmenili a neboli exportované, pripomenie to oznámenie a rámček hore v ⚙︎ (oranžový, neskôr červený). Export / Import prenesie aj obce a nastavenia.
+The automatic backup copy failed ›	Automatická záloha zlyhala ›
+Spray at any hour of the next 24 h	Postrek kedykoľvek v nasledujúcich 24 h
+Spray with care at any hour of the next 24 h	Opatrný postrek kedykoľvek v nasledujúcich 24 h
+Backup copy of the parcels	Záložná kópia pozemkov
+Your parcels changed. Tap to export a copy.	Vaše pozemky sa zmenili. Ťuknutím exportujte kópiu.
+the chosen folder	vybraný priečinok
+the chosen file	vybraný súbor
+1 parcel	1 pozemok
+crops, history, bin	plodiny, história, kôš
+No copy yet.	Zatiaľ žiadna kópia.
+Last copy: 	Posledná kópia: 
+The automatic copy of {1} failed. Choose the place again.	Automatická kópia z {1} zlyhala. Vyberte miesto znova.
+Copy now	Kopírovať teraz
+Which parcels:	Ktoré pozemky:
+Save a copy	Uložiť kópiu
+Export to Google Drive	Exportovať na Disk Google
+Send a copy	Odoslať kópiu
+Automatic copy and reminder	Automatická kópia a pripomienka
+Off	Vypnuté
+Every 14 days	Po 14 dňoch
+Monthly	Mesačne
+Every 2 months	Po 2 mesiacoch
+At this interval the app reminds you to export a copy, if the data changed.	V tomto intervale aplikácia pripomenie export kópie, ak sa údaje zmenili.
+Saved in: 	Ukladá sa do: 
+Choose where it is saved, to start it.	Vyberte, kam ukladať, aby sa spustila.
+Choose a folder (keeps the last 4)	Vybrať priečinok (nechá posledné 4)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Vzniká, keď aplikácia stiahne počasie alebo je otvorená, len keď sa údaje zmenili. Tieto kópie zostávajú v telefóne: občas jednu pošlite inam.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kópia z Disku Google: v otvorenom okne ťuknite na ☰ a vyberte Disk.
+Restore from a copy	Obnoviť z kópie
+Towns and settings too: Export / Import ›	Aj obce a nastavenia: Export / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Nastavenia aplikácie môžeš exportovať (miesta, obľúbené, parcely a predvoľby, všetko, čo si nastavil na jednom zariadení) a ľahko ich importovať do druhého zariadenia Android alebo pri prechode na nový telefón: ⚙︎ › Pozemky › ⇄ › Export / Import.

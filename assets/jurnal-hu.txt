@@ -1,5 +1,9 @@
-Jelenlegi verzió: v.2.359 · 26.12.2026
+Jelenlegi verzió: v.2.360 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Szezonok|A parcella betakarításai esővel, öntözéssel és kezelésekkel; hasonlítson össze kettőt.
+»@parcel Biztonsági másolat|A parcellákról, kézzel vagy automatikusan, exportálással a Google Drive-ra.
+»@info Mentési emlékeztető|Értesítés és színes doboz a ⚙︎ menüben.
+»@parcel Hatóanyag|Új mező a kezelésnél, bekerül a PDF-be.
 »@parcel Betakarítás becslése|A fajta érésideje (korai, közép, kései) és a parcella saját hőmérsékletei.
 »@parcel Parcellariasztások|A ⚙︎ › Riasztások alatt: értesítés magas betegségkockázatnál és a várakozási idő végén.
 »@parcel Permetezési napló|A Statisztika PDF-jelentése a parcella összes kezelésével zárul.

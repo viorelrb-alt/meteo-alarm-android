@@ -1,5 +1,9 @@
-Huidige versie: v.2.359 · 26.12.2026
+Huidige versie: v.2.360 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Seizoenen|De oogsten van het perceel met regen, beregening en behandelingen; vergelijk er twee.
+»@parcel Reservekopie|Van de percelen, handmatig of automatisch, met export naar Google Drive.
+»@info Herinnering voor de kopie|Melding en gekleurd vak in ⚙︎.
+»@parcel Werkzame stof|Nieuw veld bij de behandeling, afgedrukt in de PDF.
 »@parcel Oogstschatting|Rijptijd van het ras (vroeg, middenvroeg, laat) en de eigen temperaturen van het perceel.
 »@parcel Perceelmeldingen|Onder ⚙︎ › Meldingen: bericht bij hoog ziekterisico en aan het eind van de veiligheidstermijn.
 »@parcel Spuitregister|Het PDF-rapport van Statistieken eindigt met alle behandelingen van het perceel.

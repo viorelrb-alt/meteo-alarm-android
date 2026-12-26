@@ -289,6 +289,15 @@ final class SettingsPanel extends FrameLayout {
 		return Math.round(d * dp);
 	}
 
+	/** A text on one row, smaller when it does not fit. */
+	private TextView oneRow(float sp, boolean b) {
+		FitText t = new FitText(getContext(), 1, 0.6f);
+		t.setTextSize(sp);
+		t.setTypeface(b ? bold : reg);
+		t.setIncludeFontPadding(true);
+		return t;
+	}
+
 	private TextView text(Context c, float sp, boolean b) {
 		TextView t = new TextView(c);
 		t.setTextSize(sp);
@@ -442,21 +451,38 @@ final class SettingsPanel extends FrameLayout {
 	 * starts the download at once.
 	 */
 	void updateBox(String head, String sub, final Runnable tap) {
+		box(head, sub, "alert", Theme.pastel(dark), Theme.onPastel(dark), tap);
+	}
+
+	/** v2.360 (Viorel 26.12): the boxes of the menu by urgency: orange (copy due), red (copy late), blue (a new version). */
+	static final int DUE = 0xFFFFB04D, ON_DUE = 0xFF1F1300, LATE = 0xFFB3261E, ON_LATE = 0xFFFFFFFF, INFO = 0xFF1A5FB4, ON_INFO = 0xFFFFFFFF;
+
+	/** A box of the menu: its icon (so that the colour is not the only sign), a head and one short line. */
+	void box(String head, String sub, final String icon, int fill, final int on, final Runnable tap) {
 		LinearLayout box = new LinearLayout(getContext());
-		box.setOrientation(LinearLayout.VERTICAL);
+		box.setOrientation(LinearLayout.HORIZONTAL);
 		box.setGravity(Gravity.CENTER_VERTICAL);
 		box.setMinimumHeight(px(56));
 		box.setPadding(px(16), px(10), px(16), px(10));
-		box.setBackground(Glass.pill(Theme.pastel(dark), 0, 18 * dp, dp));
-		int on = Theme.onPastel(dark);
-		TextView t = role("updHead", text(getContext(), 16 * zk, true));
+		box.setBackground(Glass.pill(fill, 0, 18 * dp, dp));
+		View mark = new View(getContext());
+		mark.setBackground(new LineIcon(icon, on));
+		mark.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
+		LinearLayout.LayoutParams mlp = new LinearLayout.LayoutParams(px(26), px(26));
+		mlp.rightMargin = px(12);
+		box.addView(mark, mlp);
+		LinearLayout words = new LinearLayout(getContext());
+		words.setOrientation(LinearLayout.VERTICAL);
+		box.addView(words, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		// v2.360 (Viorel 26.12): two boxes may stand one under the other, each at most two short rows
+		TextView t = role("updHead", oneRow(16 * zk, true));
 		t.setText(head);
 		t.setTextColor(on);
-		box.addView(t);
-		TextView u = role("updSub", text(getContext(), 13.5f * zk, false));
+		words.addView(t);
+		TextView u = role("updSub", oneRow(13.5f * zk, false));
 		u.setText(sub);
 		u.setTextColor(on);
-		box.addView(u);
+		words.addView(u);
 		box.setClickable(true);
 		box.setFocusable(true);
 		box.setContentDescription(head + ". " + sub);

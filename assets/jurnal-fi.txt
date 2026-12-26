@@ -1,5 +1,9 @@
-Nykyinen versio: v.2.359 · 26.12.2026
+Nykyinen versio: v.2.360 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Kaudet|Lohkon sadot sateineen, kasteluineen ja käsittelyineen; vertaa kahta.
+»@parcel Varmuuskopio|Lohkoista, käsin tai automaattisesti, vienti Google Driveen.
+»@info Muistutus kopiosta|Ilmoitus ja värillinen laatikko ⚙︎-valikossa.
+»@parcel Tehoaine|Uusi kenttä käsittelyssä, tulostuu PDF:ään.
 »@parcel Sadonkorjuuarvio|Lajikkeen aikaisuus (aikainen, keskiaikainen, myöhäinen) ja lohkon omat lämpötilat.
 »@parcel Lohkohälytykset|⚙︎ › Varoitukset: ilmoitus suuresta tautiriskistä ja varoajan päättymisestä.
 »@parcel Ruiskutuskirjanpito|Tilastojen PDF-raportin lopussa ovat kaikki lohkon käsittelyt.

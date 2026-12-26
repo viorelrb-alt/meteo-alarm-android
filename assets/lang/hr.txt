@@ -2697,3 +2697,72 @@ Mid-season	Srednje rana
 Late	Kasna
 Early ripens sooner, late later (an estimate).	Rana dozrijeva prije, kasna poslije (procjena).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Olovka › Dozrijevanje: rana, srednje rana ili kasna. Procjena žetve koristi i temperature same parcele za mjesec s najmanje 20 spremljenih dana.
+Active substance (optional)	Aktivna tvar (neobavezno)
+from the label	s etikete
+Seasons ›	Sezone ›
+1 treatment	1 tretiranje
+treatments	tretiranja
+Seasons · 	Sezone · 
+Comparison appears after the second harvest.	Usporedba se pojavljuje nakon druge žetve.
+Tick two seasons, then Compare.	Označite dvije sezone, zatim Usporedi.
+yield unknown	prinos nepoznat
+harvested 	požnjeveno 
+no sowing date	bez datuma sjetve
+irrigated 	navodnjeno 
+incomplete data: weather kept for {1} of {2} days	nepotpuni podaci: vrijeme spremljeno za {1} od {2} dana
+Compare	Usporedi
+not ticked	neoznačeno
+Compare seasons	Usporedi sezone
+Yield, t/ha	Prinos, t/ha
+Rain, mm	Kiša, mm
+Irrigation, mm	Navodnjavanje, mm
+Treatments	Tretiranja
+Days	Dani
+? = no sowing date saved for that harvest.	? = za tu žetvu nije spremljen datum sjetve.
+~ = incomplete data: not all the days have weather kept.	~ = nepotpuni podaci: vrijeme nije spremljeno za sve dane.
+‹ Seasons	‹ Sezone
+Google Drive is not on this phone	Na ovom telefonu nema Google Diska
+The copy is saved	Kopija je spremljena
+Backup copy	Sigurnosna kopija
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: sigurnosna kopija parcela, ručna ili automatska, i Izvoz / Uvoz.
+Backup late	Kopija kasni
+Back up your parcels	Spremite svoje parcele
+Data not saved. Tap to export	Podaci nespremljeni. Dodirnite
+Tap to export	Dodirnite za izvoz
+Update available: 	Dostupno ažuriranje: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Sigurnosna kopija: parcela i njihove povijesti, ručna ili automatska (svakih 14 dana, mjesečno, svaka 2 mjeseca), i vraćanje. U istom prozoru Izvoz / Uvoz prenosi i mjesta i postavke.
+Active substance (optional) goes into the treatment register of the PDF.	Aktivna tvar (neobavezno) upisuje se u evidenciju tretiranja u PDF-u.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	U povijesti Sezone prikazuju svaku žetvu s kišom, zbrojem temperatura, navodnjavanjem i tretiranjima te uspoređuju dvije.
+Backup copy, Export / Import	Sigurnosna kopija, Izvoz / Uvoz
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stranici Parcele, ⇄ gore. Sigurnosna kopija: Spremi, Izvezi na Google Disk ili Pošalji; automatski svakih 14 dana, mjesečno ili svaka 2 mjeseca u mapu (ostaju zadnje 4). Ako su se podaci promijenili i nisu izvezeni, podsjećaju obavijest i okvir na vrhu ⚙︎ (narančast, kasnije crven). Izvoz / Uvoz prenosi i mjesta i postavke.
+The automatic backup copy failed ›	Automatska sigurnosna kopija nije uspjela ›
+Spray at any hour of the next 24 h	Prskajte u bilo koji sat iduća 24 h
+Spray with care at any hour of the next 24 h	Oprezno prskajte u bilo koji sat iduća 24 h
+Backup copy of the parcels	Sigurnosna kopija parcela
+Your parcels changed. Tap to export a copy.	Vaše su se parcele promijenile. Dodirnite za izvoz kopije.
+the chosen folder	odabrana mapa
+the chosen file	odabrana datoteka
+1 parcel	1 parcela
+crops, history, bin	usjevi, povijest, koš
+No copy yet.	Još nema kopije.
+Last copy: 	Zadnja kopija: 
+The automatic copy of {1} failed. Choose the place again.	Automatska kopija od {1} nije uspjela. Ponovno odaberite mjesto.
+Copy now	Kopiraj sada
+Which parcels:	Koje parcele:
+Save a copy	Spremi kopiju
+Export to Google Drive	Izvezi na Google Disk
+Send a copy	Pošalji kopiju
+Automatic copy and reminder	Automatska kopija i podsjetnik
+Off	Isključeno
+Every 14 days	Svakih 14 dana
+Monthly	Mjesečno
+Every 2 months	Svaka 2 mjeseca
+At this interval the app reminds you to export a copy, if the data changed.	U tom razmaku aplikacija vas podsjeća da izvezete kopiju ako su se podaci promijenili.
+Saved in: 	Sprema se u: 
+Choose where it is saved, to start it.	Odaberite kamo spremati da bi počela.
+Choose a folder (keeps the last 4)	Odaberi mapu (čuva zadnje 4)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Nastaje kad aplikacija preuzme vrijeme ili se otvori, samo ako su se podaci promijenili. Te kopije ostaju na telefonu: povremeno jednu pošaljite drugamo.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopija s Google Diska: u otvorenom prozoru dodirnite ☰ i odaberite Disk.
+Restore from a copy	Vrati iz kopije
+Towns and settings too: Export / Import ›	I mjesta i postavke: Izvoz / Uvoz ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Možeš izvesti postavke aplikacije (mjesta, favorite, parcele i postavke, sve što si postavio na jednom uređaju) i lako ih uvesti na drugi Android uređaj ili kad prijeđeš na novi telefon: ⚙︎ › Parcele › ⇄ › Izvoz / Uvoz.

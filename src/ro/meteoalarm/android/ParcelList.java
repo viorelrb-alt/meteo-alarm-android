@@ -99,9 +99,10 @@ final class ParcelList {
 		list.clear();
 		list.addAll(Parcels.sorted(act));
 		ticked.retainAll(ids());
-		root.removeAllViews();
+		// v2.360: a window open over the page stays (the phone turned); the page goes under it
+		UiKit.clearPage(root);
 		LinearLayout col = k.col();
-		root.addView(col, Tour.pageLp());
+		root.addView(col, 0, Tour.pageLp());
 		LinearLayout hdr = k.row();
 		hdr.setPadding(k.px(6), k.px(4), k.px(6), k.px(4));
 		col.addView(hdr, new LinearLayout.LayoutParams(-1, k.px(60)));
@@ -160,7 +161,7 @@ final class ParcelList {
 			});
 			mv.setEnabled(list.size() > 0);
 			hdr.addView(Tour.mark(mv, "move"));
-			hdr.addView(Tour.mark(k.iconBtn("transfer", Tr.t("Export / Import", "Export / Import"), new Runnable() {
+			hdr.addView(Tour.mark(k.iconBtn("transfer", Tr.t("Backup copy, Export / Import", "Copie de rezervă, Export / Import"), new Runnable() {
 				public void run() {
 					host.porter();
 				}
@@ -187,6 +188,18 @@ final class ParcelList {
 		boolean two = Tour.pageW(act) >= k.px(560) && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		rows = new Grid(act, two ? 2 : 1, k.px(12));
 		int maxW = two ? k.px(1292) : k.px(640);
+		// v2.360: the automatic copy of the parcels did not work
+		if (Fetcher.prefs(act).getString(ParcelCopy.ERR, "").length() > 0) {
+			TextView fail = k.text(Tr.t("The automatic backup copy failed ›", "Copia de rezervă automată nu a reușit ›"), 15, k.dark ? k.warnR : 0xFFB3261E, true);
+			fail.setMinHeight(k.px(48));
+			fail.setGravity(Gravity.CENTER);
+			fail.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					host.porter();
+				}
+			});
+			inner.addView(fail);
+		}
 		FrameLayout centre = new FrameLayout(act);
 		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);
@@ -350,8 +363,8 @@ final class ParcelList {
 					int[] w = Agro.window(d, cur, 24);
 					if (w != null && Agro.level(w[2]) == 0) {
 						o.good = true;
-						String a = d.hourOf(w[0]), b = d.hourOf(Math.min(d.size() - 1, w[1]));
-						o.verdict = Tr.t("Good ", "Bun ") + hh(a) + "–" + hh(b);
+						String a = d.hourOf(w[0]), b = Agro.windowEnd(d, w);
+						o.verdict = Tr.t("Good ", "Bun ") + (w[1] - w[0] >= 24 ? "24 h" : hh(a) + "–" + hh(b));
 					} else {
 						int[] n = new int[7];
 						for (int i = cur; i < Math.min(d.size(), cur + 24); i++) {

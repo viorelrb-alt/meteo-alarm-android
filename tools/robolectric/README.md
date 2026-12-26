@@ -50,3 +50,5 @@ rotește și verifică să rămână deschisă, cu textul. Jar-ul android-all 13
 ## Maturity and the harvest estimate (v2.359)
 `run-harvest.sh` checks the maturity factor and the parcel's own monthly means (plain Java). `run-maturity.sh <prefix> <text scale> <dark> [tablet|small]`
 draws the choice on the parcel's edit page, turns it and saves it.
+
+Seasons, backup copy, reminder boxes (v2.360): `tools/robolectric/run-seasons.sh OUT TEXTSCALE DARK [tablet|small] [language]`.

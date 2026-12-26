@@ -2697,3 +2697,72 @@ Mid-season	Demi-précoce
 Late	Tardive
 Early ripens sooner, late later (an estimate).	La précoce mûrit plus tôt, la tardive plus tard (estimation).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Crayon › Précocité : précoce, demi-précoce ou tardive. L'estimation de récolte utilise aussi les températures de la parcelle pour un mois d'au moins 20 jours gardés.
+Active substance (optional)	Substance active (facultatif)
+from the label	sur l'étiquette
+Seasons ›	Saisons ›
+1 treatment	1 traitement
+treatments	traitements
+Seasons · 	Saisons · 
+Comparison appears after the second harvest.	La comparaison apparaît après la deuxième récolte.
+Tick two seasons, then Compare.	Cochez deux saisons, puis Comparer.
+yield unknown	rendement inconnu
+harvested 	récolté 
+no sowing date	sans date de semis
+irrigated 	irrigué 
+incomplete data: weather kept for {1} of {2} days	données incomplètes : météo gardée pour {1} jours sur {2}
+Compare	Comparer
+not ticked	non coché
+Compare seasons	Comparer les saisons
+Yield, t/ha	Rendement, t/ha
+Rain, mm	Pluie, mm
+Irrigation, mm	Irrigation, mm
+Treatments	Traitements
+Days	Jours
+? = no sowing date saved for that harvest.	? = aucune date de semis enregistrée pour cette récolte.
+~ = incomplete data: not all the days have weather kept.	~ = données incomplètes : la météo n'est pas gardée pour tous les jours.
+‹ Seasons	‹ Saisons
+Google Drive is not on this phone	Google Drive n'est pas sur ce téléphone
+The copy is saved	La copie est enregistrée
+Backup copy	Copie de sauvegarde
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄ : une copie de sauvegarde des parcelles, à la main ou automatique, et Exporter / Importer.
+Backup late	Copie en retard
+Back up your parcels	Sauvegardez vos parcelles
+Data not saved. Tap to export	Données non sauvegardées. Toucher
+Tap to export	Toucher pour exporter
+Update available: 	Mise à jour disponible : 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Copie de sauvegarde : des parcelles et de leur historique, à la main ou automatique (tous les 14 jours, chaque mois, tous les 2 mois), et restauration. Dans la même fenêtre, Exporter / Importer déplace aussi les localités et les réglages.
+Active substance (optional) goes into the treatment register of the PDF.	La substance active (facultatif) figure dans le registre des traitements du PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Dans l'historique, Saisons montre chaque récolte avec sa pluie, ses degrés-jours, l'irrigation et les traitements, et en compare deux.
+Backup copy, Export / Import	Copie de sauvegarde, Exporter / Importer
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Page Parcelles, ⇄ en haut. Copie de sauvegarde : Enregistrer, Exporter vers Google Drive ou Envoyer ; automatique tous les 14 jours, chaque mois ou tous les 2 mois dans un dossier (les 4 dernières sont gardées). Si les données ont changé sans export, une notification et un encadré en haut de ⚙︎ vous le rappellent (orange, puis rouge). Exporter / Importer déplace aussi les localités et les réglages.
+The automatic backup copy failed ›	La sauvegarde automatique a échoué ›
+Spray at any hour of the next 24 h	Traiter à toute heure des prochaines 24 h
+Spray with care at any hour of the next 24 h	Traiter avec prudence à toute heure des prochaines 24 h
+Backup copy of the parcels	Copie de sauvegarde des parcelles
+Your parcels changed. Tap to export a copy.	Vos parcelles ont changé. Touchez pour exporter une copie.
+the chosen folder	le dossier choisi
+the chosen file	le fichier choisi
+1 parcel	1 parcelle
+crops, history, bin	cultures, historique, corbeille
+No copy yet.	Aucune copie pour l'instant.
+Last copy: 	Dernière copie : 
+The automatic copy of {1} failed. Choose the place again.	La copie automatique du {1} a échoué. Choisissez à nouveau l'emplacement.
+Copy now	Copier maintenant
+Which parcels:	Quelles parcelles :
+Save a copy	Enregistrer une copie
+Export to Google Drive	Exporter vers Google Drive
+Send a copy	Envoyer une copie
+Automatic copy and reminder	Copie automatique et rappel
+Off	Désactivée
+Every 14 days	Tous les 14 jours
+Monthly	Chaque mois
+Every 2 months	Tous les 2 mois
+At this interval the app reminds you to export a copy, if the data changed.	À cet intervalle, l'application vous rappelle d'exporter une copie si les données ont changé.
+Saved in: 	Enregistrée dans : 
+Choose where it is saved, to start it.	Choisissez l'emplacement pour la démarrer.
+Choose a folder (keeps the last 4)	Choisir un dossier (garde les 4 dernières)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Faite quand l'application reçoit la météo ou est ouverte, seulement si les données ont changé. Ces copies restent sur le téléphone : envoyez-en une ailleurs de temps en temps.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Une copie depuis Google Drive : dans la fenêtre ouverte, touchez ☰ et choisissez Drive.
+Restore from a copy	Restaurer depuis une copie
+Towns and settings too: Export / Import ›	Localités et réglages aussi : Exporter / Importer ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Tu peux exporter les réglages de l'appli (localités, favoris, parcelles et préférences, tout ce que tu as configuré sur un appareil) et les importer facilement sur un deuxième appareil Android ou quand tu changes de téléphone : ⚙︎ › Parcelles › ⇄ › Export / Import.

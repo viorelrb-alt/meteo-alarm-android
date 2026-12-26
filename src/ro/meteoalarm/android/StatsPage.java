@@ -828,8 +828,11 @@ final class StatsPage {
 			int best = w[0];
 			for (int k = w[0]; k < w[1]; k++) if (Agro.score(d, k) > Agro.score(d, best)) best = k;
 			String day = d.dateOf(w[0]).equals(today) ? Tr.t("today", "azi") : d.dateOf(w[0]).equals(tomorrow) ? Tr.t("tomorrow", "mâine") : weekday(d.dateOf(w[0]));
-			title = (lv == 0 ? Tr.t("Spray {1} between {2} and {3}", "Stropește {1} între {2} și {3}") : Tr.t("Spray with care {1} between {2} and {3}", "Stropește cu grijă {1} între {2} și {3}"))
-					.replace("{1}", day).replace("{2}", clock(w[0])).replace("{3}", Texts.clock(d.hourOf(Math.min(d.size() - 1, w[1])), clk12));
+			// a window as long as the whole day would read "between 18:00 and 18:00"
+			if (w[1] - w[0] >= 24) title = lv == 0 ? Tr.t("Spray at any hour of the next 24 h", "Stropește la orice oră din următoarele 24 h")
+					: Tr.t("Spray with care at any hour of the next 24 h", "Stropește cu grijă la orice oră din următoarele 24 h");
+			else title = (lv == 0 ? Tr.t("Spray {1} between {2} and {3}", "Stropește {1} între {2} și {3}") : Tr.t("Spray with care {1} between {2} and {3}", "Stropește cu grijă {1} între {2} și {3}"))
+					.replace("{1}", day).replace("{2}", clock(w[0])).replace("{3}", Texts.clock(Agro.windowEnd(d, w), clk12));
 			double v = d.wind[best];
 			sub = (v < 10 ? Tr.t("Light wind ", "Vânt slab ") : Tr.t("Wind ", "Vânt ")) + kmh(v) + ", ΔT " + degDelta(Agro.deltaT(d, best));
 			if (lv == 1) more = Tr.t("Anti-drift nozzles.", "Duze anti-derivă.");
@@ -2355,7 +2358,7 @@ final class StatsPage {
 			b2l = Tr.t("Wet leaf hours", "Ore frunză umedă");
 			b2 = f[0] + " h · " + Tr.t("threshold 12 h", "prag 12 h");
 			int[] w = Agro.window(d, cur, 24);
-			String win = w != null && Agro.level(w[2]) == 0 ? " (" + clock(w[0]) + "–" + Texts.clock(d.hourOf(Math.min(d.size() - 1, w[1])), clk12) + ", ΔT "
+			String win = w != null && Agro.level(w[2]) == 0 ? " (" + clock(w[0]) + "–" + Texts.clock(Agro.windowEnd(d, w), clk12) + ", ΔT "
 					+ degDelta(Agro.deltaT(d, w[0])) + ")" : "";
 			todo = pct >= 67 ? Tr.t("Preventive treatment before the wet spell, in a green window", "Tratament preventiv înainte de perioada umedă, într-o fereastră verde") + win + "."
 					: pct >= 34 ? Tr.t("Watch the parcel; a treatment may be needed if the wet spell lasts.", "Urmărește parcela; poate fi nevoie de tratament dacă umezeala durează.")

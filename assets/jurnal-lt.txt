@@ -1,5 +1,9 @@
-Dabartinė versija: v.2.359 · 26.12.2026
+Dabartinė versija: v.2.360 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Sezonai|Sklypo derliai su lietumi, laistymu ir purškimais; palyginkite du.
+»@parcel Atsarginė kopija|Sklypų, rankinė ar automatinė, su eksportu į „Google“ diską.
+»@info Kopijos priminimas|Pranešimas ir spalvotas langelis ⚙︎.
+»@parcel Veiklioji medžiaga|Naujas purškimo laukas, spausdinamas PDF.
 »@parcel Derliaus įvertis|Veislės ankstyvumas (ankstyva, vidutinė, vėlyva) ir paties sklypo temperatūros.
 »@parcel Laukų įspėjimai|⚙︎ › Įspėjimai: pranešimas esant didelei ligos rizikai ir baigiantis karencijos laikui.
 »@parcel Purškimų žurnalas|Statistikos PDF ataskaitos gale – visi sklypo purškimai.
