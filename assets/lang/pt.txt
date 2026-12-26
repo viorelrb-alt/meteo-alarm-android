@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	A localida
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Escreve o nome; o botão ao lado limita a pesquisa a um distrito ou região. Também podes tocar num nome no mapa.
 A tap on a town shows its weather on the main screen.	Tocar numa localidade mostra o seu tempo no ecrã principal.
 The magnifier opens the map: there you find a town and add it to the list.	A lupa abre o mapa: aí encontras uma localidade e adiciona-la à lista.
+The page moves by itself to the part explained.	A página move-se sozinha até à parte explicada.

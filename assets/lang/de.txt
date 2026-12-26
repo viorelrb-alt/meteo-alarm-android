@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Der gewäh
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Schreib den Namen; die Taste daneben grenzt die Suche auf einen Kreis oder eine Region ein. Du kannst auch auf einen Namen auf der Karte tippen.
 A tap on a town shows its weather on the main screen.	Tippen auf einen Ort zeigt sein Wetter auf dem Hauptbildschirm.
 The magnifier opens the map: there you find a town and add it to the list.	Die Lupe öffnet die Karte: dort findest du einen Ort und fügst ihn der Liste hinzu.
+The page moves by itself to the part explained.	Die Seite bewegt sich von selbst zum erklärten Teil.

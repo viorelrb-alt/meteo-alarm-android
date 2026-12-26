@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Wybrana mi
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Wpisz nazwę; przycisk obok zawęża wyszukiwanie do jednego powiatu lub regionu. Możesz też dotknąć nazwy na mapie.
 A tap on a town shows its weather on the main screen.	Dotknięcie miejscowości pokazuje jej pogodę na ekranie głównym.
 The magnifier opens the map: there you find a town and add it to the list.	Lupa otwiera mapę: tam znajdziesz miejscowość i dodasz ją do listy.
+The page moves by itself to the part explained.	Strona sama przesuwa się do objaśnianej części.

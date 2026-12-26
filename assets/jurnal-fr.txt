@@ -1,5 +1,6 @@
-Version actuelle : v.2.354 · 26.12.2026
+Version actuelle : v.2.355 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@info Le tutoriel déplace la page|La partie expliquée est entière dans le cadre, même si la page avait défilé.
 »@info Tutoriel en trois parties|Météo avec les widgets, mode agriculteur et navigation ; le (?) aussi sur les écrans normaux.
 »@parcel Le bouton (?)|Sur chaque écran de l'agriculteur ; l'aide tient toujours à l'écran.
 »@parcel Tutoriel Fermier|Simulation pas à pas ; le bouton (?) explique l'écran.

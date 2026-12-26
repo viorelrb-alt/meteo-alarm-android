@@ -1,5 +1,6 @@
-Versione attuale: v.2.354 · 26.12.2026
+Versione attuale: v.2.355 · 26.12.2026
 » In breve, cosa porta questa versione:
+»@info Il tutorial sposta la pagina|La parte spiegata si vede intera nel riquadro, anche se la pagina era scorsa.
 »@info Tutorial in tre parti|Meteo con i widget, modalità agricoltore e navigazione; il (?) anche nelle schermate normali.
 »@parcel Il pulsante (?)|In ogni schermata dell'agricoltore; l'aiuto sta sempre nello schermo.
 »@parcel Tutorial Fermier|Simulazione passo passo; il tasto (?) spiega la schermata.

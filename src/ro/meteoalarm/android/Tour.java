@@ -327,7 +327,9 @@ final class Tour {
 		back.setVisibility(at > 0 ? View.VISIBLE : View.INVISIBLE);
 		next.setText(at < steps.size() - 1 ? Tr.t("Next", "Înainte") + " ›" : Tr.t("Done", "Gata"));
 		tries = 0;
+		seen++;
 		card.setVisibility(View.INVISIBLE);
+		dimView.set(null, dark, accent, dp); // v2.355: no ring on the old place while the page moves
 		drv.prepare(s, new Runnable() {
 			public void run() {
 				ov.post(new Runnable() {
@@ -436,13 +438,15 @@ final class Tour {
 		// how far down the part may go: the card waits below it, on a phone upright and on a large screen
 		float limit = two ? B : B - ch - px(12);
 		RectF hole = null;
+		boolean moves = false; // the part is on a page that scrolls
 		int[] r0 = new int[2];
 		ov.getLocationInWindow(r0); // the root may have padding (the system bars): the ring is placed in the overlay's own frame
 		if (floor > 0) limit = Math.min(limit, floor - r0[1] - px(6));
-		RectF drawn = drv.rect(s, limit + r0[1]);
+		RectF drawn = drv.rect(s, limit + r0[1] - px(6));
 		if (drawn != null) {
 			hole = new RectF(drawn);
 			hole.offset(-r0[0], -r0[1]);
+			hole.inset(-px(6), -px(6)); // v2.355: the ring goes around the part, not over its edges
 		} else {
 			View t = null;
 			for (int i = 0; i < root.getChildCount() && t == null; i++) if (root.getChildAt(i) != ov && root.getChildAt(i).getVisibility() == View.VISIBLE) t = find(root.getChildAt(i), s.mark);
@@ -453,6 +457,7 @@ final class Tour {
 				}
 			} else {
 				ScrollView sv = scrollOf(t);
+				moves = sv != null;
 				if (sv != null && sv.getChildCount() > 0 && sv != padded) {
 					unpad();
 					padded = sv;
@@ -470,6 +475,7 @@ final class Tour {
 					int[] s0 = new int[2];
 					sv.getLocationInWindow(s0);
 					float svTop = s0[1] - r0[1];
+					limit = Math.min(limit, svTop + sv.getHeight()); // v2.355: the page may end above the phone's bar
 					int want = Math.round(tp - (svTop + px(12)));
 					// v2.354: a part lower down comes up only as far as needed, so what is above it stays in sight
 					if (want > 0) want = Math.min(want, Math.max(0, Math.round(tp + t.getHeight() + px(16) - limit)));
@@ -525,6 +531,17 @@ final class Tour {
 		} else {
 			x = L + (R - L - cw) / 2f;
 			boolean top = hole != null && hole.bottom > B - ch - px(8) && (hole.top > B - ch - px(60) || hole.top - px(12) - T >= ch);
+			if (!top && !moves && hole != null) // v2.355: a part that stays where it is: the card where it hides less of it
+				top = hole.bottom - Math.max(hole.top, T + ch + px(12)) > 1.2f * (Math.min(hole.bottom, B - ch - px(12)) - hole.top);
+			if (hole != null) {
+				// v2.355: a little lower a card, when that is all it takes to show the whole part
+				float over = top ? T + ch + px(12) - hole.top : hole.bottom - (B - ch - px(12));
+				if (over > 0 && over <= ch * 0.3f) {
+					int all = ch;
+					ch = fit(cw, (int) (ch - over));
+					if (bodyScroll.getMeasuredHeight() < body.getMeasuredHeight() * 0.6f) ch = fit(cw, all); // the text matters more
+				}
+			}
 			y = top ? T : B - ch;
 			if (hole != null) {
 				if (top) hole.top = Math.max(hole.top, T + ch + px(12));
@@ -537,16 +554,26 @@ final class Tour {
 		card.setTranslationY(y);
 		card.setVisibility(View.VISIBLE);
 		card.setContentDescription(s.title + ". " + s.label + ". " + s.text);
-		if (drawn != null) again(s, drawn, limit + r0[1]);
+		if (drawn != null || hole == null) again(s, drawn, limit + r0[1] - px(6));
 	}
 
-	/** v2.354: a page that draws itself may still have its old places right after a turn: a second look, a little later. */
+	/** The look at the part ringed that is waited for: an older one stops. */
+	private int seen;
+
+	/**
+	 * v2.354: a page that draws itself may still have its old places right after a turn: a second look, a little later.
+	 * v2.355: and on, while the step is shown: the weather that comes meanwhile moves the parts.
+	 */
 	private void again(final Step s, final RectF was, final float bottom) {
+		final int me = ++seen;
 		ov.postDelayed(new Runnable() {
 			public void run() {
-				if (!active() || steps.get(at) != s || tries > 40) return;
+				if (!active() || steps.get(at) != s || me != seen) return;
 				RectF now = drv.rect(s, bottom);
-				if (now == null || Math.abs(now.left - was.left) + Math.abs(now.top - was.top) + Math.abs(now.right - was.right) + Math.abs(now.bottom - was.bottom) > px(4)) later(50);
+				if (now == null ? was != null : was == null || Math.abs(now.left - was.left) + Math.abs(now.top - was.top) + Math.abs(now.right - was.right) + Math.abs(now.bottom - was.bottom) > px(4)) {
+					tries = 0;
+					later(50);
+				} else again(s, was, bottom);
 			}
 		}, 250);
 	}

@@ -2781,3 +2781,4 @@ The town chosen and its weather. Add puts it at the end of your list.	La localid
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Escribe el nombre; el botón de al lado limita la búsqueda a una provincia o región. También puedes tocar un nombre en el mapa.
 A tap on a town shows its weather on the main screen.	Al tocar una localidad se ve su tiempo en la pantalla principal.
 The magnifier opens the map: there you find a town and add it to the list.	La lupa abre el mapa: allí buscas una localidad y la añades a la lista.
+The page moves by itself to the part explained.	La página se mueve sola hasta la parte explicada.

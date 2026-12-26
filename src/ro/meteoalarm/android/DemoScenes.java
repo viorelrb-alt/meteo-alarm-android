@@ -264,17 +264,16 @@ final class DemoScenes {
 
 	/** The part M of the main screen WEATHER (window pixels; null while it is not drawn). */
 	static RectF part(WeatherView weather, String m, float bottom) {
-		float dp = weather.getResources().getDisplayMetrics().density;
 		Screen q = weather.screen;
 		boolean up = weather.getWidth() < weather.getHeight();
 		if (m.equals("help")) return weather.part(q.helpArea, false, bottom);
-		if (m.equals("now")) return weather.part(q.nowArea, up, bottom);
+		if (m.equals("now")) return weather.part(q.nowFull[2] > 0 ? q.nowFull : q.nowArea, up, bottom);
 		if (m.equals("towns")) return weather.part(q.btnTowns, false, bottom);
 		if (m.equals("nav")) return weather.part(q.btnNav, false, bottom);
 		if (m.equals("menu")) return weather.part(q.btnMenu, false, bottom);
 		if (m.equals("updated")) return weather.part(q.updArea, false, bottom);
-		if (m.equals("alerts")) return weather.part(q.alerts.area, up, bottom);
-		if (m.equals("hours")) return weather.part(q.hours.area, true, bottom);
+		if (m.equals("alerts")) return weather.part(q.alertsFull, up, bottom);
+		if (m.equals("hours")) return weather.part(q.hoursFull, true, bottom);
 		if (m.equals("info")) return weather.part(q.infoBox, true, bottom);
 		if (m.equals("map")) return weather.part(q.wxArea, true, bottom);
 		if (m.equals("days")) return weather.part(q.daysBox, true, bottom);
@@ -282,7 +281,6 @@ final class DemoScenes {
 			RectF a = weather.part(q.btnCity, false, bottom), b = weather.part(q.btnSensor, false, bottom);
 			if (a == null || b == null) return null;
 			a.union(b);
-			a.inset(-6 * dp, -4 * dp);
 			return a;
 		}
 		return null;

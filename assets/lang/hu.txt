@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	A választ
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Írd be a nevet; a mellette lévő gomb egy megyére vagy régióra szűkíti a keresést. Egy nevet a térképen is megérinthetsz.
 A tap on a town shows its weather on the main screen.	Egy település érintése a főképernyőn mutatja az időjárását.
 The magnifier opens the map: there you find a town and add it to the list.	A nagyító megnyitja a térképet: ott keresel egy települést, és a listához adod.
+The page moves by itself to the part explained.	Az oldal magától a magyarázott részhez mozog.

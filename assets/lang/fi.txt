@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Valittu pa
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Kirjoita nimi; viereinen painike rajaa haun yhteen maakuntaan tai alueeseen. Voit myös napauttaa nimeä kartalla.
 A tap on a town shows its weather on the main screen.	Paikkakunnan napautus näyttää sen sään päänäytöllä.
 The magnifier opens the map: there you find a town and add it to the list.	Suurennuslasi avaa kartan: sieltä löydät paikkakunnan ja lisäät sen luetteloon.
+The page moves by itself to the part explained.	Sivu siirtyy itsestään selitettävään osaan.

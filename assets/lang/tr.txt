@@ -2598,3 +2598,4 @@ The town chosen and its weather. Add puts it at the end of your list.	Seçilen y
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Adı yaz; yanındaki düğme aramayı bir il ya da bölgeyle sınırlar. Haritada bir ada da dokunabilirsin.
 A tap on a town shows its weather on the main screen.	Bir yere dokununca havası ana ekranda görünür.
 The magnifier opens the map: there you find a town and add it to the list.	Büyüteç haritayı açar: orada bir yer bulur ve listeye eklersin.
+The page moves by itself to the part explained.	Sayfa, anlatılan bölüme kendiliğinden gider.

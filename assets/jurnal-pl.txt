@@ -1,5 +1,6 @@
-Obecna wersja: v.2.354 · 26.12.2026
+Obecna wersja: v.2.355 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@info Samouczek przesuwa stronę|Objaśniana część jest cała w ramce, także gdy strona była przewinięta.
 »@info Przewodnik w trzech częściach|Pogoda z widżetami, tryb rolnika i nawigacja; (?) także na zwykłych ekranach.
 »@parcel Przycisk (?)|Na każdym ekranie rolnika; pomoc zawsze mieści się na ekranie.
 »@parcel Samouczek Fermier|Symulacja krok po kroku; przycisk (?) wyjaśnia ekran.

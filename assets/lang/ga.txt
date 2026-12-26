@@ -2664,3 +2664,4 @@ The town chosen and its weather. Add puts it at the end of your list.	An baile r
 Write the name; the button beside it narrows the search to one county or region. You can also tap a name on the map.	Scríobh an t-ainm; cúngaíonn an cnaipe in aice leis an cuardach go contae nó réigiún amháin. Is féidir leat ainm ar an léarscáil a thapáil freisin.
 A tap on a town shows its weather on the main screen.	Taispeánann tapáil ar bhaile a aimsir ar an bpríomhscáileán.
 The magnifier opens the map: there you find a town and add it to the list.	Osclaíonn an gloine formhéadúcháin an léarscáil: aimsíonn tú baile ansin agus cuireann tú leis an liosta é.
+The page moves by itself to the part explained.	Bogann an leathanach leis féin chuig an gcuid a mhínítear.
