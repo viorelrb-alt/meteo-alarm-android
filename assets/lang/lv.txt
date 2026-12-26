@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Augsts risks: {1}% nākamajās 48 stundās
 High risk: {1}% in the next 24 hours	Augsts risks: {1}% nākamajās 24 stundās
 Disease and pre-harvest interval alerts	Slimību un nogaidīšanas laika brīdinājumi
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Brīdinājumi un darbība, lauksaimnieka režīmā, divi slēdži, sākumā izslēgti; tie darbojas katram laukam ar kultūru, arī bez zvaniņa. Slimība: risks 60 % vai vairāk, reizi dienā laukam. Nogaidīšanas laiks: beigu dienā vai dienu iepriekš, vienreiz. No 22:00 līdz 06:00 nekas netiek sūtīts.
+Maturity	Agrīnums
+Early	Agrīna
+Mid-season	Vidēji agrīna
+Late	Vēlīna
+Early ripens sooner, late later (an estimate).	Agrīnā nogatavojas ātrāk, vēlīnā vēlāk (aplēse).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Zīmulis › Agrīnums: agrīna, vidēji agrīna vai vēlīna. Ražas aplēse izmanto arī paša lauka temperatūras par mēnesi, no kura saglabātas vismaz 20 dienas.

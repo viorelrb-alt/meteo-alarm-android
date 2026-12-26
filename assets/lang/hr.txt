@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Visok rizik: {1}% u sljedećih 48 sati
 High risk: {1}% in the next 24 hours	Visok rizik: {1}% u sljedećih 24 sata
 Disease and pre-harvest interval alerts	Upozorenja na bolest i karencu
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Upozorenja i ponašanje, u načinu poljoprivrednika, dva prekidača, na početku isključena; vrijede za svaku parcelu s kulturom, i bez zvonca. Bolest: rizik 60 % ili više, jednom dnevno po parceli. Karenca: na dan isteka ili dan prije, jednom. Ništa između 22:00 i 06:00.
+Maturity	Dozrijevanje
+Early	Rana
+Mid-season	Srednje rana
+Late	Kasna
+Early ripens sooner, late later (an estimate).	Rana dozrijeva prije, kasna poslije (procjena).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Olovka › Dozrijevanje: rana, srednje rana ili kasna. Procjena žetve koristi i temperature same parcele za mjesec s najmanje 20 spremljenih dana.

@@ -1,5 +1,6 @@
-Aktuelle Version: v.2.358 · 26.12.2026
+Aktuelle Version: v.2.359 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Ernteschätzung|Reifegruppe der Sorte (früh, mittelfrüh, spät) und die Temperaturen der Parzelle.
 »@parcel Parzellen-Warnungen|Unter ⚙︎ › Warnungen: Meldung bei hohem Krankheitsrisiko und am Ende der Wartezeit.
 »@parcel Spritztagebuch|Der PDF-Bericht aus den Statistiken endet mit allen Behandlungen des Schlags.
 »@parcel Geschätzter Wasservorrat|In Statistiken, Wasser & Boden: das im Boden verbliebene Wasser, Tag für Tag, je nach Stadium der Kultur und deiner Bewässerung.

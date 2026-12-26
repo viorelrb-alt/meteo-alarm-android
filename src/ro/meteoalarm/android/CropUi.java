@@ -109,7 +109,7 @@ final class CropUi {
 			Crops.Sub s = st.subs.get(i);
 			Agro.Crop c = s.crop();
 			if (c == null) continue;
-			String est = Crops.harvestEst(c, s.sow, today, days, p.lat);
+			String est = Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat);
 			if (Crops.harvestDue(s, est, today)) {
 				b.addView(harvestBanner(p, st, i, s.harvestSet.length() == 10 ? s.harvestSet : est), k.lp(-1, -2, 8));
 				break;
@@ -289,7 +289,7 @@ final class CropUi {
 			double sum = Crops.sum(c, s.sow, today, days);
 			final int[] stg = Crops.stage(s, sum);
 			String[] names = Agro.stageNames(c.type);
-			String est = Crops.harvestEst(c, s.sow, today, days, p.lat);
+			String est = Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat);
 			String h = s.harvestSet.length() == 10 ? s.harvestSet : est;
 			LinearLayout pr = k.row();
 			pr.setPadding(0, k.px(8), 0, 0);
@@ -306,9 +306,9 @@ final class CropUi {
 				pr.addView(hv);
 			}
 			card.addView(pr);
-			double total = Crops.total(c.type);
+			double total = Crops.total(c.type, s.mat);
 			double f = Double.isNaN(sum) ? 0 : Math.max(0, Math.min(1, sum / total));
-			if (stg[1] == 1 && stg[0] >= 0) f = Math.max(f, Agro.stageGdd(c.type)[stg[0]] / total);
+			if (stg[1] == 1 && stg[0] >= 0) f = Math.max(f, Agro.stageGdd(c.type, s.mat)[stg[0]] / total);
 			card.addView(bar((float) f), k.lp(-1, k.px(10), 8));
 			card.setContentDescription(t.getText() + ". " + sub.getText() + ". " + ph.getText() + ". " + (now != null ? now.getText() + ". " : "") + (warn != null ? warn.getText() + ". " : "") + Tr.t("Tap for the phase", "Atinge pentru fază"));
 			card.setOnClickListener(new View.OnClickListener() {
@@ -405,7 +405,7 @@ final class CropUi {
 			Agro.Days days = CropStore.days(a, p.id);
 			for (int j = 0; j < st.subs.size() && i < 0; j++) {
 				Crops.Sub s = st.subs.get(j);
-				if (s.crop() != null && Crops.harvestDue(s, Crops.harvestEst(s.crop(), s.sow, today(), days, p.lat), today())) i = j;
+				if (s.crop() != null && Crops.harvestDue(s, Crops.harvestEst(s.crop(), s.sow, today(), days, p.lat, s.mat), today())) i = j;
 			}
 			for (int j = 0; j < st.subs.size() && i < 0; j++) if (st.subs.get(j).crop() != null) i = j;
 		}
@@ -925,8 +925,8 @@ final class CropUi {
 		sheet = k.new Sheet(root, "eye", Tr.t("Phase · ", "Faza · ") + code + cr.name());
 		LinearLayout c = k.col();
 		Agro.Days days = CropStore.days(a, p.id);
-		double sum = Crops.sum(cr, s.sow, today(), days), total = Crops.total(cr.type);
-		int est = Double.isNaN(sum) ? -1 : Agro.stage(cr.type, sum);
+		double sum = Crops.sum(cr, s.sow, today(), days), total = Crops.total(cr.type, s.mat);
+		int est = Double.isNaN(sum) ? -1 : Agro.stage(cr.type, sum, s.mat);
 		final String[] names = Agro.stageNames(cr.type);
 		c.addView(k.text(Tr.t("Estimated: ", "Estimată: ") + (est >= 0 ? names[est].toLowerCase(loc()) : Tr.t("before emergence", "înainte de răsărire"))
 				+ (Double.isNaN(sum) ? "" : " · " + Math.round(sum) + Tr.t(" of ", " din ") + String.format(Locale.ROOT, "%,d", Math.round(total)).replace(',', ' ') + " °C·" + Tr.t("days", "zile")), 15, k.ink, false), k.lp(-1, -2, 4));

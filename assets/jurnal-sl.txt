@@ -1,5 +1,6 @@
-Trenutna različica: v.2.358 · 26.12.2026
+Trenutna različica: v.2.359 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Ocena žetve|Zrelostni razred sorte (zgodnja, srednja, pozna) in temperature same parcele.
 »@parcel Opozorila za parcele|V ⚙︎ › Opozorila: obvestilo ob velikem tveganju bolezni in ob koncu karence.
 »@parcel Evidenca škropljenj|Poročilo PDF iz Statistike se konča z vsemi škropljenji parcele.
 »@parcel Ocenjena zaloga vode|V Statistiki, Voda in tla: voda, ki je ostala v tleh, dan za dnem, glede na fazo posevka in vaše namakanje.

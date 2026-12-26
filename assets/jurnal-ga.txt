@@ -1,5 +1,6 @@
-Leagan reatha: v.2.358 · 26.12.2026
+Leagan reatha: v.2.359 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Meastachán fómhair|Aibíocht an chineáil (luath, meánluath, déanach) agus teochtaí na dáileachta féin.
 »@parcel Foláirimh páirceanna|Ó ⚙︎ › Foláirimh: fógra le riosca ard galair agus ag deireadh na tréimhse réamhbhainte.
 »@parcel Clár cóireálacha|Críochnaíonn tuarascáil PDF na Staitisticí le gach cóireáil ar an ngort.
 »@parcel Cúlchiste uisce measta|I Staitisticí, Uisce & Ithir: an t-uisce atá fágtha san ithir, lá i ndiaidh lae, de réir chéim an bharra agus d’uiscithe.

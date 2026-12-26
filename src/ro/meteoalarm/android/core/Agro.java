@@ -163,6 +163,26 @@ public final class Agro {
 		return s;
 	}
 
+	// v2.359 (farmer plan phase 8a): the variety's maturity, 0 early, 1 mid (the default), 2 late.
+
+	/** The factor on the degree-day thresholds: 0.92 early, 1 mid, 1.08 late ("de validat", an estimate without a source). */
+	public static double maturity(int mat) {
+		return mat == 0 ? 0.92 : mat == 2 ? 1.08 : 1;
+	}
+
+	/** The growth stages of a crop type for a variety of maturity MAT. */
+	public static double[] stageGdd(int type, int mat) {
+		double[] g = stageGdd(type);
+		double f = maturity(mat);
+		for (int k = 0; k < g.length; k++) g[k] *= f;
+		return g;
+	}
+
+	/** The stage reached with SUM GDD by a variety of maturity MAT. */
+	public static int stage(int type, double sum, int mat) {
+		return stage(type, sum / maturity(mat));
+	}
+
 	// --- Spraying -------------------------------------------------------------------------------
 
 	/** The wet-bulb temperature (°C) of air at T °C and RH % (Stull 2011). */
@@ -521,6 +541,11 @@ public final class Agro {
 	 * FROM: the crop and the day its degree days start (no crop or no day: coefficient 1). NaN when unknown.
 	 */
 	public static double reserve(Farm.Data d, Days days, Crop c, String from, String today, double lat, java.util.Map<String, Double> irrig) {
+		return reserve(d, days, c, from, today, lat, irrig, 1);
+	}
+
+	/** The same, for a variety of maturity MAT (its coefficient follows its own, shorter or longer, season). */
+	public static double reserve(Farm.Data d, Days days, Crop c, String from, String today, double lat, java.util.Map<String, Double> irrig, int mat) {
 		int t = d == null ? -1 : d.dayIndex(today);
 		if (t < 0) return Double.NaN;
 		boolean crop = c != null && from != null && from.length() == 10 && days != null;
@@ -540,7 +565,7 @@ public final class Agro {
 				// before the sowing day: the start of the crop (cum's first number is the days since FROM).
 				int n = between(from, date);
 				while (at < cum.size() && cum.get(at)[0] <= n) sum = cum.get(at++)[1];
-				kc = kc(c.type, n < 0 ? 0 : sum);
+				kc = kc(c.type, n < 0 ? 0 : sum / maturity(mat));
 			}
 			any |= !Double.isNaN(e);
 			s = soilStore(s, rain, w == null ? 0 : w, e, kc, SOIL_CAP_MM)[0];

@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Wysokie ryzyko: {1}% w ciągu 48 godzin
 High risk: {1}% in the next 24 hours	Wysokie ryzyko: {1}% w ciągu 24 godzin
 Disease and pre-harvest interval alerts	Alerty o chorobie i karencji
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Alerty i zachowanie, w trybie rolnika, dwa przełączniki, na początku wyłączone; działają dla każdej działki z uprawą, także bez dzwonka. Choroba: ryzyko 60 % lub więcej, raz dziennie na działkę. Karencja: w dniu końca lub dzień wcześniej, jeden raz. Nic między 22:00 a 06:00.
+Maturity	Wczesność
+Early	Wczesna
+Mid-season	Średnio wczesna
+Late	Późna
+Early ripens sooner, late later (an estimate).	Wczesna dojrzewa szybciej, późna później (szacunek).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Ołówek › Wczesność: wczesna, średnio wczesna lub późna. Szacunek zbioru korzysta też z temperatur samej działki za miesiąc z co najmniej 20 zapisanymi dniami.

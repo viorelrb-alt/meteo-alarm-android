@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.358 · 26.12.2026
+Geçerli sürüm: v.2.359 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Hasat tahmini|Çeşidin olgunlaşması (erkenci, orta, geççi) ve parselin kendi sıcaklıkları.
 »@parcel Parsel uyarıları|⚙︎ › Uyarılar: yüksek hastalık riskinde ve bekleme süresi bitince bildirim.
 »@parcel İlaçlama kaydı|İstatistik PDF raporu parselin tüm ilaçlamalarıyla biter.
 »@parcel Tahmini su rezervi|İstatistikler, Su ve Toprak: toprakta kalan su, ürünün dönemine ve sulamanıza göre gün gün.

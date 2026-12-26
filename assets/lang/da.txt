@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Høj risiko: {1}% de næste 48 timer
 High risk: {1}% in the next 24 hours	Høj risiko: {1}% de næste 24 timer
 Disease and pre-harvest interval alerts	Varsler om sygdom og sprøjtefrist
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Advarsler og adfærd, i landmandstilstand, to kontakter, slået fra fra start; de virker for hver mark med en afgrøde, også uden klokken. Sygdom: risiko på 60 % eller mere, en gang om dagen pr. mark. Sprøjtefrist: dagen den udløber eller dagen før, en gang. Intet mellem 22:00 og 06:00.
+Maturity	Modning
+Early	Tidlig
+Mid-season	Middeltidlig
+Late	Sen
+Early ripens sooner, late later (an estimate).	Tidlige modner før, sene senere (skøn).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Blyanten › Modning: tidlig, middeltidlig eller sen. Høstskønnet bruger også parcellens egne temperaturer for en måned med mindst 20 gemte dage.

@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.358 · 26.12.2026
+Súčasná verzia: v.2.359 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Odhad zberu|Skorosť odrody (skorá, stredne skorá, neskorá) a vlastné teploty parcely.
 »@parcel Upozornenia pre parcely|V ⚙︎ › Upozornenia: správa pri vysokom riziku chorôb a na konci ochrannej doby.
 »@parcel Evidencia ošetrení|PDF zo Štatistík sa končí všetkými ošetreniami pozemku.
 »@parcel Odhad zásoby vody|V Štatistikách, Voda a pôda: voda, ktorá zostala v pôde, deň po dni, podľa fázy plodiny a vašej závlahy.

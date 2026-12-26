@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.358 · 26.12.2026
+Pašreizējā versija: v.2.359 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Ražas aplēse|Šķirnes agrīnums (agrīna, vidēja, vēlīna) un paša lauka temperatūras.
 »@parcel Lauku brīdinājumi|⚙︎ › Brīdinājumi: paziņojums par augstu slimības risku un nogaidīšanas laika beigām.
 »@parcel Apstrāžu žurnāls|Statistikas PDF atskaites beigās ir visas lauka apstrādes.
 »@parcel Aplēstā ūdens rezerve|Statistikā, Ūdens un augsne: augsnē palikušais ūdens pa dienām, atkarībā no kultūras stadijas un jūsu laistīšanas.

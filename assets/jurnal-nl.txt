@@ -1,5 +1,6 @@
-Huidige versie: v.2.358 · 26.12.2026
+Huidige versie: v.2.359 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Oogstschatting|Rijptijd van het ras (vroeg, middenvroeg, laat) en de eigen temperaturen van het perceel.
 »@parcel Perceelmeldingen|Onder ⚙︎ › Meldingen: bericht bij hoog ziekterisico en aan het eind van de veiligheidstermijn.
 »@parcel Spuitregister|Het PDF-rapport van Statistieken eindigt met alle behandelingen van het perceel.
 »@parcel Geschatte watervoorraad|In Statistieken, Water & Bodem: het water dat in de bodem overblijft, dag na dag, volgens het gewasstadium en uw irrigatie.

@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.358 · 26.12.2026
+Jelenlegi verzió: v.2.359 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Betakarítás becslése|A fajta érésideje (korai, közép, kései) és a parcella saját hőmérsékletei.
 »@parcel Parcellariasztások|A ⚙︎ › Riasztások alatt: értesítés magas betegségkockázatnál és a várakozási idő végén.
 »@parcel Permetezési napló|A Statisztika PDF-jelentése a parcella összes kezelésével zárul.
 »@parcel Becsült vízkészlet|A Statisztikákban, Víz és talaj: a talajban maradt víz napról napra, a növény fejlettsége és az öntözés szerint.

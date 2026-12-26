@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Vysoké riziko: {1}% v příštích 48 hodi
 High risk: {1}% in the next 24 hours	Vysoké riziko: {1}% v příštích 24 hodinách
 Disease and pre-harvest interval alerts	Upozornění na choroby a ochrannou lhůtu
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Upozornění a chování, v režimu zemědělce, dva přepínače, zpočátku vypnuté; fungují pro každou parcelu s plodinou, i bez zvonku. Choroba: riziko 60 % nebo více, jednou denně na parcelu. Ochranná lhůta: v den konce nebo den předtím, jednou. Mezi 22:00 a 06:00 nic.
+Maturity	Ranost
+Early	Raná
+Mid-season	Středně raná
+Late	Pozdní
+Early ripens sooner, late later (an estimate).	Raná dozrává dříve, pozdní později (odhad).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Tužka › Ranost: raná, středně raná nebo pozdní. Odhad sklizně využívá i teploty parcely za měsíc s alespoň 20 uloženými dny.

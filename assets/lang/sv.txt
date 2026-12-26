@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Hög risk: {1}% de närmaste 48 timmarna
 High risk: {1}% in the next 24 hours	Hög risk: {1}% de närmaste 24 timmarna
 Disease and pre-harvest interval alerts	Varningar för sjukdom och karenstid
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Varningar och beteende, i lantbruksläget, två reglage, avstängda från början; de gäller varje skifte med en gröda, även utan klockan. Sjukdom: risk på 60 % eller mer, en gång om dagen per skifte. Karenstid: sista dagen eller dagen före, en gång. Inget mellan 22:00 och 06:00.
+Maturity	Mognad
+Early	Tidig
+Mid-season	Medeltidig
+Late	Sen
+Early ripens sooner, late later (an estimate).	Tidiga mognar före, sena senare (uppskattning).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Pennan › Mognad: tidig, medeltidig eller sen. Skördeuppskattningen använder också skiftets egna temperaturer för en månad med minst 20 sparade dagar.

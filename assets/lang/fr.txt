@@ -2691,3 +2691,9 @@ High risk: {1}% in the next 48 hours	Risque élevé : {1}% dans les 48 prochaine
 High risk: {1}% in the next 24 hours	Risque élevé : {1}% dans les 24 prochaines heures
 Disease and pre-harvest interval alerts	Alertes maladie et délai avant récolte
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Alertes et comportement, en mode agriculteur, deux interrupteurs, désactivés au début ; ils valent pour chaque parcelle avec une culture, même sans sa cloche. Maladie : risque de 60 % ou plus, une fois par jour et par parcelle. Délai avant récolte : le jour où il finit ou la veille, une fois. Rien entre 22:00 et 06:00.
+Maturity	Précocité
+Early	Précoce
+Mid-season	Demi-précoce
+Late	Tardive
+Early ripens sooner, late later (an estimate).	La précoce mûrit plus tôt, la tardive plus tard (estimation).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Crayon › Précocité : précoce, demi-précoce ou tardive. L'estimation de récolte utilise aussi les températures de la parcelle pour un mois d'au moins 20 jours gardés.

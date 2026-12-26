@@ -2808,3 +2808,9 @@ High risk: {1}% in the next 48 hours	Riesgo alto: {1}% en las próximas 48 horas
 High risk: {1}% in the next 24 hours	Riesgo alto: {1}% en las próximas 24 horas
 Disease and pre-harvest interval alerts	Alertas de enfermedad y plazo de seguridad
 ⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Alertas y comportamiento, en modo agricultor, dos interruptores, apagados al principio; valen para cada parcela con cultivo, también sin su campana. Enfermedad: riesgo del 60 % o más, una vez al día por parcela. Plazo de seguridad: el día que vence o el anterior, una vez. Nada entre las 22:00 y las 06:00.
+Maturity	Madurez
+Early	Temprana
+Mid-season	Media
+Late	Tardía
+Early ripens sooner, late later (an estimate).	La temprana madura antes, la tardía después (estimación).
+Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Lápiz › Madurez: temprana, media o tardía. La estimación de cosecha usa también las temperaturas de la parcela en un mes con al menos 20 días guardados.
