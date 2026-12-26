@@ -1,5 +1,6 @@
-Současná verze: v.2.351 · 26.12.2026
+Současná verze: v.2.352 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Výuka Fermier|Simulace krok za krokem; tlačítko (?) vysvětlí obrazovku.
 »@parcel Riziko nemocí podle plodiny|Brambory, réva a obilniny mají vlastní pravidla.
 »@parcel Dnes na parcele|Postřik, choroby, voda a ochranná lhůta na jednom řádku.
 »@about Zdroje a licence|V části „O aplikaci“, tlačítko „Otevřít“.

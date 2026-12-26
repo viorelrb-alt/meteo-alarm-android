@@ -9,6 +9,7 @@ import android.graphics.Path;
 import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.Typeface;
+import android.util.TypedValue;
 import android.graphics.drawable.GradientDrawable;
 import android.text.TextUtils;
 import android.view.Gravity;
@@ -410,7 +411,7 @@ final class StatsPage {
 		top.addView(tabs(), wide(10));
 
 		LinearLayout body = col();
-		body.setPadding(px(14), px(12), px(14), px(18));
+		body.setPadding(px(14), px(12), px(14), px(84));
 		if (d == null) {
 			body.addView(tv(Tr.t("No data for this parcel yet. Open it once with internet: the app downloads its data from Open-Meteo.",
 					"Încă nu sunt date pentru această parcelă. Deschide-o o dată cu internet: aplicația descarcă datele de la Open-Meteo."), 15, false, ink));
@@ -444,6 +445,7 @@ final class StatsPage {
 			page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		}
 		root.addView(page, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		helpButton(root);
 		UiKit.turnAll(root);
 		if (oldY > 0) sv.post(new Runnable() {
 			public void run() {
@@ -485,7 +487,7 @@ final class StatsPage {
 		if (cst != null && cst.split()) all.addView(subChips(), wide(10));
 		all.addView(tabs(), wide(12));
 		LinearLayout body = col();
-		body.setPadding(0, px(12), 0, px(18));
+		body.setPadding(0, px(12), 0, px(84));
 		if (d == null) {
 			body.addView(tv(Tr.t("No data for this parcel yet. Open it once with internet: the app downloads its data from Open-Meteo.",
 					"Încă nu sunt date pentru această parcelă. Deschide-o o dată cu internet: aplicația descarcă datele de la Open-Meteo."), 15, false, ink));
@@ -512,6 +514,7 @@ final class StatsPage {
 			}
 		});
 		root.addView(sv, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		helpButton(root);
 		host.scrolled(y0);
 		if (y0 > 0) sv.post(new Runnable() {
 			public void run() {
@@ -784,7 +787,7 @@ final class StatsPage {
 			r.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		}
 		fitTabs(all);
-		return r;
+		return Tour.mark(r, "tabs");
 	}
 
 	/** The tabs' names all in one size, smaller when one does not fit. */
@@ -1135,7 +1138,7 @@ final class StatsPage {
 		FitText hint = tv(Tr.t("Tap an hour for its explanation.", "Atinge o oră pentru explicație."), 12, false, dim);
 		hint.one(0.6f);
 		c.addView(hint, wide(6));
-		body.addView(c);
+		body.addView(Tour.mark(c, "spray"));
 
 		body.addView(deltaCard(), wide(12));
 
@@ -1497,7 +1500,7 @@ final class StatsPage {
 		kp.addView(kpi(Tr.t("Evaporation", "Evaporare"), "−" + mm(e7), "ET₀ " + Tr.t("7 days", "7 zile"), ink), weight(8));
 		String bw = Double.isNaN(bal) ? "" : bal > 0 ? Tr.t("surplus", "excedent") : bal < -15 ? Tr.t("deficit, irrigate", "deficit, irigă") : Tr.t("slight deficit", "deficit ușor");
 		kp.addView(kpi(Tr.t("Balance", "Bilanț"), Double.isNaN(bal) ? "–" : (bal >= 0 ? "+" : "−") + mm(Math.abs(bal)), bw, bal >= 0 ? B : bal < -15 ? R : AMB), weight(8));
-		body.addView(kp, wide(12));
+		body.addView(Tour.mark(kp, "kpi"), wide(12));
 
 		body.addView(section(Tr.t("History and forecast", "Istoric și prognoză"), seg(new String[] { Tr.t("7 d", "7 z"), Tr.t("14 d", "14 z"), Tr.t("28 d", "28 z") },
 				span == 7 ? 0 : span == 14 ? 1 : 2, new Pick() {
@@ -1519,7 +1522,7 @@ final class StatsPage {
 		info.setPadding(px(12), px(10), px(12), px(12));
 		dayInfo(info, chartPick >= 0 ? chartPick : t, t);
 		c.addView(info, wide(10));
-		body.addView(c);
+		body.addView(Tour.mark(c, "chart"));
 
 		body.addView(section(Tr.t("The soil", "Solul"), null));
 		LinearLayout s = card();
@@ -1552,7 +1555,7 @@ final class StatsPage {
 		two.addView(half(Tr.t("Machinery on the field", "Intrare cu utilaje"), ac >= 0 ? aw[ac] : "–", ac >= 0 ? as[ac] : "", levelColor(ac),
 				Tr.t("rain 3 days ", "ploaie 3 zile ") + mm(rain3)), hl);
 		s.addView(two, wide(10));
-		body.addView(s);
+		body.addView(Tour.mark(s, "soil"));
 	}
 
 	private View kpi(String label, String value, String sub, int color) {
@@ -1858,7 +1861,7 @@ final class StatsPage {
 				}
 			});
 			c.addView(b, wide(14));
-			body.addView(c, wide(12));
+			body.addView(Tour.mark(c, "gdd"), wide(12));
 			return;
 		}
 		String start = seasonStart, end = Agro.plus(today, 7);
@@ -2030,7 +2033,7 @@ final class StatsPage {
 				false, dim), wide(6));
 		if (seasonMissing && xt > 26) c.addView(hint(Tr.t("The season's first days come from Open-Meteo's archive; they are downloaded with internet.",
 				"Primele zile ale sezonului vin din arhiva Open-Meteo; se descarcă când este internet.")), wide(6));
-		body.addView(c, wide(12));
+		body.addView(Tour.mark(c, "gdd"), wide(12));
 
 		// The stage.
 		body.addView(section(Tr.t("Estimated stage", "Stadiul estimat"), tv(Tr.t("from GDD", "după GDD"), 12.5f, false, dim)));
@@ -2109,7 +2112,7 @@ final class StatsPage {
 					+ (crop.type == Agro.WINTER && wintry() ? Tr.t(" or after the winter rest", " sau după repausul de iarnă") : "") + ".";
 		}
 		sc.addView(tv(est, 13.5f, false, dim), wide(6));
-		body.addView(sc);
+		body.addView(Tour.mark(sc, "stage"));
 
 		// Heat stress, last year, frost days.
 		int heat = 0, frost = 0;
@@ -2127,7 +2130,7 @@ final class StatsPage {
 		three.addView(kpi(Tr.t("Vs. last year", "Vs. anul trecut"), Double.isNaN(dl) ? "–" : (dl >= 0 ? "+" : "−") + Math.round(Math.abs(dl)),
 				Tr.t("GDD on the same date", "GDD la aceeași dată"), Double.isNaN(dl) ? ink : dl >= 0 ? G : AMB), weight(8));
 		three.addView(kpi(Tr.t("Hard frost days", "Zile de ger"), String.valueOf(frost), Tr.t("under −5 °C", "sub −5 °C"), frost > 0 ? B : ink), weight(8));
-		body.addView(three, wide(12));
+		body.addView(Tour.mark(three, "stress"), wide(12));
 	}
 
 	/** November to February. */
@@ -2181,7 +2184,7 @@ final class StatsPage {
 				});
 				r.addView(c, k == 0 ? new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1) : weight(10));
 			}
-			body.addView(r, wide(row0 == 0 ? 0 : 10));
+			body.addView(Tour.mark(r, row0 == 0 ? "risk" : "risk2"), wide(row0 == 0 ? 0 : 10));
 		}
 		body.addView(section(Tr.t("Coming up", "Urmează"), null));
 		LinearLayout list = card();
@@ -2436,9 +2439,110 @@ final class StatsPage {
 		Log.i(a, "FERMIER", "statistici: detaliu risc " + k);
 	}
 
+	// --- v2.352: the (?) button and the tutorial of the Statistics --------------------------------
+
+	private View helpBtn;
+	private Tour tour;
+
+	/** v2.352 (Viorel 26.12): a round (?) at the bottom right, over the page and under the windows; it starts the tutorial. */
+	private void helpButton(FrameLayout root) {
+		helpBtn = null;
+		if (embed) return;
+		TextView b = new TextView(a);
+		b.setText("?");
+		b.setTypeface(Typeface.DEFAULT_BOLD);
+		b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
+		b.setTextColor(Tour.onAccent(accent));
+		b.setGravity(Gravity.CENTER);
+		b.setBackground(Glass.pill(accent, Glass.edge(dark), px(26), dp));
+		b.setElevation(px(6));
+		b.setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
+		b.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				startTour(tab);
+			}
+		});
+		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(px(52), px(52), Gravity.BOTTOM | Gravity.END);
+		lp.setMargins(0, 0, px(16), px(16));
+		root.addView(b, Math.min(1, root.getChildCount()), lp);
+		helpBtn = b;
+	}
+
+	/** True while the tutorial is on the screen. */
+	boolean touring() {
+		return tour != null && tour.active();
+	}
+
+	void endTour() {
+		if (tour != null) tour.end();
+	}
+
+	/** Starts the tutorial at the first step of tab K (0..3). */
+	void startTour(int k) {
+		if (root == null) return;
+		final List<Tour.Step> st = tourSteps();
+		int at = 0;
+		for (int i = 0; i < st.size(); i++) if (st.get(i).tab == k) {
+			at = i;
+			break;
+		}
+		tour = new Tour(a, root, dark, st, new Tour.Driver() {
+			public void prepare(Tour.Step s, final Runnable ready) {
+				if (s.tab != tab) {
+					tab = s.tab;
+					host.redraw();
+				}
+				ready.run();
+			}
+
+			public void ended() {
+			}
+		});
+		tour.start(at);
+	}
+
+	/** The text of each tab: what it shows (row 0) and what can be added (row 1); the tutorial's. */
+	static String[][] texts() {
+		String[] see = {
+				Tr.t("The action of the day (the best spray window, the spray score 0–100), the crop card (tap it for the growth phase), then the spray window hour by hour: green is good, yellow with care, red no; the number is ΔT. Tap an hour for its explanation. Below: wind and gusts, wet leaf.",
+						"Acțiunea zilei (cea mai bună fereastră de stropit, scorul de stropit 0–100), cardul culturii (atinge-l pentru faza de creștere), apoi fereastra de stropit oră cu oră: verde bun, galben cu grijă, roșu nu; cifra e ΔT. Atinge o oră pentru explicație. Dedesubt: vânt și rafale, frunză umedă."),
+				Tr.t("Rain and evaporation (ET₀) over 7 days and the balance (surplus or deficit). The chart shows the past and the next 7 days: drag the indicator to a day and its values show under the chart; after 10 s it returns to today. Soil temperature at 6 and 18 cm, surface moisture, and whether machinery can enter the field.",
+						"Ploaia și evaporarea (ET₀) pe 7 zile și bilanțul (excedent sau deficit). Graficul arată trecutul și următoarele 7 zile: trage indicatorul pe o zi și valorile ei apar sub grafic; după 10 s revine la azi. Temperatura solului la 6 și 18 cm, umiditatea la suprafață și dacă poți intra cu utilaje."),
+				Tr.t("Degree days (GDD) from the sowing date against last year, the estimated growth stage, heat stress days and hard frost days. A tap on the chart shows that day.",
+						"Gradele-zile (GDD) de la semănat față de anul trecut, stadiul estimat de creștere, zilele cu stres termic și zilele de ger. Atingerea graficului arată ziua aceea."),
+				Tr.t("Four cards for the next 72 hours: Fungal diseases, Ground frost, Heat stress, Wind · hail, each with a percentage and a colour (green low, yellow medium, red high). Tap a card to see why and what you can do. Under them: what comes next.",
+						"Patru carduri pentru următoarele 72 de ore: Boli fungice, Îngheț la sol, Stres termic, Vânt · grindină, fiecare cu un procent și o culoare (verde mic, galben mediu, roșu mare). Atinge un card ca să vezi de ce și ce poți face. Dedesubt: ce urmează.") };
+		String[] add = {
+				Tr.t("Under RECORD: Irrigation (mm or m³), Measurement (rain gauge, soil moisture, lowest and highest temperature, what you saw: hoarfrost, hail, glaze ice, pooling), Treatment (product, type, dose, pre-harvest interval) and Note. The last records show below; All the history opens the whole list. The crop and the sowing date: the pencil (Edit parcel).",
+						"Sub ÎNREGISTREAZĂ: Irigare (mm sau m³), Măsurătoare (pluviometru, umiditatea solului, temperatura minimă și maximă, ce ai văzut: brumă, grindină, polei, băltire), Tratament (produs, tip, doză, timp de pauză) și Notă. Ultimele înregistrări apar dedesubt; Tot istoricul deschide lista întreagă. Cultura și data semănatului: creionul (Editează parcela)."),
+				Tr.t("Irrigation adds its water to the balance. A Measurement (rain gauge, soil moisture) replaces that day's estimate and shows as “measured”. Both are recorded on the Operational screen, under RECORD.",
+						"Irigarea își adaugă apa în bilanț. O Măsurătoare (pluviometru, umiditatea solului) înlocuiește estimarea acelei zile și apare ca „măsurat”. Ambele se înregistrează pe ecranul Operațional, sub ÎNREGISTREAZĂ."),
+				Tr.t("It needs the crop and the sowing date: the pencil on the parcel (Edit parcel). If you saw another phase in the field, say so on the crop card (tap it: “Have you seen another phase?”); it is then marked as seen in the field.",
+						"Are nevoie de cultură și de data semănatului: creionul de pe parcelă (Editează parcela). Dacă ai văzut în câmp altă fază, spune-o pe cardul culturii (atinge-l: „Ai observat altă fază?”); apare atunci marcată ca observată în câmp."),
+				Tr.t("Nothing to type here: the risks come from the forecast and the parcel's crop. For a better disease risk set the crop and the sowing date (the pencil); potato, vine, wheat, barley and triticale have rules of their own.",
+						"Aici nu scrii nimic: riscurile vin din prognoză și din cultura parcelei. Pentru un risc de boală mai bun, alege cultura și data semănatului (creionul); cartoful, via, grâul, orzul și triticale au reguli proprii.") };
+		return new String[][] { see, add };
+	}
+
+	/** The steps: each tab twice, what it shows and what can be added there. */
+	private List<Tour.Step> tourSteps() {
+		String[] names = { Tr.t("Operational", "Operațional"), Tr.t("Water & Soil", "Apă & Sol"), Tr.t("Season", "Sezon"), Tr.t("Risks", "Riscuri") };
+		String[] see = texts()[0], add = texts()[1];
+		String sees = Tr.t("What you see", "Ce vezi"), adds = Tr.t("What you can add", "Ce poți adăuga");
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		l.add(new Tour.Step(Tr.t("Statistics", "Statistici"), "", Tr.t("Four screens: Operational, Water & Soil, Season, Risks. A tap on a tab changes the screen; the help follows you. Back and Next walk through it, X leaves it.",
+				"Patru ecrane: Operațional, Apă & Sol, Sezon, Riscuri. Atingerea unei file schimbă ecranul; ajutorul te urmează. Înapoi și Înainte te plimbă prin el, X îl închide."), "tabs", 0));
+		String[] seeMark = { "spray", "chart", "gdd", "risk" }, addMark = { "record", "kpi", "stage", "risk2" };
+		for (int i = 0; i < 4; i++) {
+			l.add(new Tour.Step(names[i], sees, see[i], seeMark[i], i));
+			l.add(new Tour.Step(names[i], adds, add[i], addMark[i], i));
+		}
+		return l;
+	}
+
 	/** Closes an open risk sheet; true when there was one. */
 	boolean closeSheet() {
-		if (root == null || root.getChildCount() < 2) return false;
+		if (root == null || root.getChildCount() < 2 || root.getChildAt(root.getChildCount() - 1) == helpBtn || touring()) return false;
 		root.removeViewAt(root.getChildCount() - 1);
 		return true;
 	}

@@ -162,7 +162,7 @@ final class CropUi {
 			if (sideways) r.addView(c);
 			else r.addView(c, lp);
 		}
-		b.addView(r);
+		b.addView(Tour.mark(r, "record"));
 		List<Crops.Ev> evs = CropStore.events(a, p.id);
 		List<Crops.Ev> shown = new ArrayList<Crops.Ev>();
 		for (int i = evs.size() - 1; i >= 0 && shown.size() < 3; i--) if (!evs.get(i).kind.equals(Crops.CREATED)) shown.add(evs.get(i));

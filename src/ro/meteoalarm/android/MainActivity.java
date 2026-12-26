@@ -4293,8 +4293,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.200 (Viorel): a fixed order: Earthquake (Tornadoes), Auto location, Notifications, Tour, Night clock, Screen on.
 		al.add(new Object[] { "tour", new Runnable() {
 			public void run() {
-				// v2.190 (Viorel): the tour of the screens, a function to come: grey for now.
-				p.toggleOff("tour", Tr.t("Tutorial", "Tutorial"), Tr.t("A short tutorial of each screen · coming soon", "Un tutorial scurt al fiecărui ecran · în curând"));
+				// v2.352 (Viorel 26.12): the tutorial, for now only about Farmer mode; it works with Farmer mode off too (it shows how to turn it on)
+				p.link("tour", Tr.t("Tutorial", "Tutorial"), Tr.t("A step-by-step tour of the Farmer mode", "Un tur pas cu pas al modului Fermier"), "", new Runnable() {
+					public void run() {
+						Log.i(MainActivity.this, "MENIU", "tutorial Fermier");
+						startActivityForResult(new Intent(MainActivity.this, FarmActivity.class).putExtra("dark", s.dark).putExtra("tour", true), REQ_PARCELS);
+					}
+				});
 			}
 		} });
 		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquakes", "Cutremure"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), Tr.t("Widgets", "Widget-uri"), "tour",
@@ -5550,7 +5555,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Settings & System", "Setări & Sistem"));
 		help.entry(mini("gear"), Tr.t("The Settings window", "Fereastra Setări"), Tr.t("⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns, its title on one row: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons; on a phone in landscape it is a floating box at the bottom that folds into ⋯ (its grip widens it), on a tablet one row.",
 				"⚙︎ deschide setările pe secțiuni; un comutator pornește sau oprește o funcție pe loc. Se închide cu X sau cu o atingere în afara ei. În peisaj se deschide la stânga, pe 2 coloane, cu titlul pe un rând: tragi bara de pe marginea dreaptă spre stânga pentru o coloană, spre dreapta pentru două; butonul de lângă X readuce 2 coloanele. Afișaj e la sfârșit. Sistem & Suport arată numele 3 secunde, apoi doar butoanele; pe telefon în peisaj e o casetă plutitoare jos care se strânge în ⋯ (mânerul ei o lărgește), pe tabletă un singur rând."));
-		help.entry(mini("help"), Tr.t("Tutorial", "Tutorial"), Tr.t("In the Alerts card: a short tutorial of what each part of the screens shows. Coming soon (grey for now).", "În caseta Alerte: un tutorial scurt al fiecărei zone din ecrane. În curând (deocamdată gri)."));
+		help.entry(mini("help"), Tr.t("Tutorial", "Tutorial"), Tr.t("In the Alerts card: a step-by-step tour of Farmer mode, also while it is off (it shows how to turn it on). The screen is dimmed, the part explained is ringed and a text says what it shows; Back and Next walk through it, X leaves it. It is a simulation on drawings: how a parcel is made, its data entered, exported and read. Nothing is saved.",
+				"În caseta Alerte: un tur pas cu pas al modului Fermier, și cu modul oprit (arată cum îl pornești). Ecranul se întunecă, zona explicată e încercuită și un text spune ce arată; Înapoi și Înainte te plimbă prin tur, X îl închide. E o simulare pe desene: cum se face o parcelă, cum se introduc datele, cum se exportă și cum se citesc. Nu se salvează nimic."));
 		help.entry(mini("widgetplus"), Tr.t("System & support", "Sistem & Suport"), Tr.t("The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.",
 				"Bara de jos a ferestrei: Fermier, Permisiuni, Jurnal, Actualizare, Partajare, Ajutor, Despre. Trasă în sus, arată numele de sub iconuri."));
 		help.entry(mini("shield"), Tr.t("Permissions", "Permisiuni"), Tr.t("Location, Notifications and Run in the background on one page, each with Allow.",

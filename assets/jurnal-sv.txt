@@ -1,5 +1,6 @@
-Nuvarande version: v.2.351 · 26.12.2026
+Nuvarande version: v.2.352 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Fermier-guide|Simulering steg för steg; knappen (?) förklarar skärmen.
 »@parcel Sjukdomsrisk per gröda|Potatis, vin och spannmål har egna regler.
 »@parcel I dag på skiftet|Sprutning, sjukdom, vatten och karens på en rad.
 »@about Källor och licenser|Under ”Om”, knappen ”Öppna”.

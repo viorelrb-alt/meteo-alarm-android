@@ -102,6 +102,10 @@ public class TodayShotTest {
 	}
 
 	/** A made-up Open-Meteo answer: windy except 06–10, mild and wet at night, evaporation above the rain. */
+	static String weatherJson() {
+		return weather();
+	}
+
 	private static String weather() {
 		String today = String.format(Locale.US, "%tF", new java.util.Date());
 		String[] keys = { "temperature_2m", "relative_humidity_2m", "precipitation_probability", "precipitation", "wind_speed_10m", "wind_gusts_10m", "soil_temperature_0cm" };

@@ -1,5 +1,6 @@
-Nuværende version: v.2.351 · 26.12.2026
+Nuværende version: v.2.352 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Fermier-vejledning|Trin-for-trin-simulering; knappen (?) forklarer skærmen.
 »@parcel Sygdomsrisiko pr. afgrøde|Kartofler, vin og korn har deres egne regler.
 »@parcel I dag på parcellen|Sprøjtning, sygdom, vand og sprøjtefrist på én linje.
 »@about Kilder og licenser|Under „Om“, knappen „Åbn“.

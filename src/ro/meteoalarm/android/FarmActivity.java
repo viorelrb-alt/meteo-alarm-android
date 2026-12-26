@@ -126,6 +126,27 @@ public final class FarmActivity extends Activity {
 			wl.layoutInDisplayCutoutMode = Build.VERSION.SDK_INT >= 30 ? 3 : WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
 			getWindow().setAttributes(wl);
 		}
+		outerView = outer;
+		fab = new TextView(this);
+		fab.setText("?");
+		fab.setTypeface(Typeface.DEFAULT_BOLD);
+		fab.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 24);
+		fab.setTextColor(Tour.onAccent(accent));
+		fab.setGravity(Gravity.CENTER);
+		fab.setBackground(Glass.pill(accent, Glass.edge(dark), 26 * getResources().getDisplayMetrics().density, getResources().getDisplayMetrics().density));
+		fab.setElevation(6 * getResources().getDisplayMetrics().density);
+		fab.setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
+		fab.setVisibility(View.GONE);
+		fab.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				if (screen.equals("pedit")) startDemo(DemoPage.EDIT_FROM, DemoPage.EDIT_TO);
+				else startDemo(DemoPage.LIST_FROM, DemoPage.LIST_TO);
+			}
+		});
+		float fd = getResources().getDisplayMetrics().density;
+		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(Math.round(52 * fd), Math.round(52 * fd), Gravity.BOTTOM | Gravity.END);
+		fl.setMargins(0, 0, Math.round(16 * fd), Math.round(16 * fd));
+		outer.addView(fab, fl);
 		setContentView(outer);
 		// v2.130: with the band (the page under the camera) the navigation bar and the keyboard are
 		// kept free by hand: the page ends above them.
@@ -150,6 +171,11 @@ public final class FarmActivity extends Activity {
 				return in;
 			}
 		});
+		// v2.352: the tutorial (⚙︎ › Tutorial): the Statistics of the first parcel with data, or a demonstration
+		if (getIntent().getBooleanExtra("tour", false)) {
+			startTutorial();
+			return;
+		}
 		entry = getIntent().getStringExtra("open");
 		long id = getIntent().getLongExtra("id", -1);
 		Parcels.Parcel p = id >= 0 ? Parcels.get(this, id) : null;
@@ -176,8 +202,48 @@ public final class FarmActivity extends Activity {
 		} else home();
 	}
 
+	private DemoPage demo;
+	private TextView fab;
+	private FrameLayout outerView;
+
+	/** The screen shown; the round (?) of the tutorial is there on the Parcels page and on the parcel's edit page (v2.352). */
+	private void scr(String name) {
+		screen = name;
+		if (fab != null) fab.setVisibility(name.equals("plist") || name.equals("pedit") ? View.VISIBLE : View.GONE);
+	}
+
+	/** The tutorial's drawings over the screen, from chapter AT; nothing is read or saved. */
+	private void startDemo(int from, int to) {
+		if (demo != null && demo.touring()) return;
+		fab.setVisibility(View.GONE);
+		final String back = screen;
+		demo = new DemoPage(this, root, dark, new Runnable() {
+			public void run() {
+				if (back.equals("demo")) finish();
+				else scr(back);
+			}
+		});
+		demo.start(from, to);
+	}
+
+	/** v2.352: the whole tutorial (⚙︎ › Tutorial): a step-by-step simulation on drawings of the screens; nothing is read or saved. */
+	private void startTutorial() {
+		entry = "tour";
+		screen = "demo";
+		Log.i(this, "TUTORIAL", "tutorialul complet (simulare)");
+		startDemo(0, DemoPage.ALL);
+	}
+
 	@Override
 	public void onBackPressed() {
+		if (stats != null && stats.touring()) {
+			stats.endTour();
+			return;
+		}
+		if (demo != null && demo.touring()) {
+			demo.end();
+			return;
+		}
 		if (closeOverlay()) return;
 		// v2.001: the Statistics and the parcel's edit page.
 		if (screen.equals("stats")) {
@@ -269,7 +335,7 @@ public final class FarmActivity extends Activity {
 			farmTools.stop();
 			farmTools = null;
 		}
-		screen = "plist";
+		scr("plist");
 		bandOn(false);
 		overlay = null;
 		newBox = null;
@@ -1549,7 +1615,7 @@ public final class FarmActivity extends Activity {
 	}
 
 	private void showList() {
-		screen = "list";
+		scr("list");
 		bandOn(true);
 		if (listMap != null && listMap.getWidth() > 0) {
 			listLat = listMap.lat();
@@ -3434,7 +3500,7 @@ public final class FarmActivity extends Activity {
 
 	/** "Edit" (v2.80): the parcels; a tap opens one for editing its name and its place. */
 	private void showEditList() {
-		screen = "edit";
+		scr("edit");
 		bandOn(false);
 		LinearLayout col = pageOf(Tr.t("Edit", "Editare"));
 		col.addView(text(Tr.t("Tap the parcel to edit: its name and the pin on the map.", "Atinge parcela de editat: numele și acul pe hartă."), 15, false, dim), wide(8));
@@ -3603,7 +3669,7 @@ public final class FarmActivity extends Activity {
 
 	/** The map with the pin at LAT, LON: a new parcel (ID -1, with NAME to give) or one to move. */
 	private void showMap(final long id, String name, double lat, double lon, double zoom, String back) {
-		screen = "map";
+		scr("map");
 		bandOn(false);
 		mapId = id;
 		mapBack = back;
@@ -3753,7 +3819,7 @@ public final class FarmActivity extends Activity {
 	 * says no, the ticks stay and can be changed).
 	 */
 	private void showDelete() {
-		screen = "delete";
+		scr("delete");
 		bandOn(false);
 		LinearLayout col = pageOf(Tr.t("Delete parcels", "Șterge parcele"));
 		col.addView(text(Tr.t("Tick the parcels to delete, then tap Delete.", "Bifează parcelele de șters, apoi atinge Șterge."), 15, false, dim), wide(8));
@@ -3839,7 +3905,7 @@ public final class FarmActivity extends Activity {
 		}
 		// v3.50 (Viorel): the same page again (another period, new data): it stays where it was scrolled.
 		boolean again = "parcel".equals(screen) && curId == id;
-		screen = "parcel";
+		scr("parcel");
 		bandOn(false);
 		curId = id;
 		final Calendar now = Calendar.getInstance();
@@ -4101,7 +4167,7 @@ public final class FarmActivity extends Activity {
 			return;
 		}
 		if (!"stats".equals(screen) || curId != id) Log.i(this, "FERMIER", "statistici: " + p.name);
-		screen = "stats";
+		scr("stats");
 		bandOn(false);
 		curId = id;
 		overlay = null;
@@ -4146,7 +4212,7 @@ public final class FarmActivity extends Activity {
 			home();
 			return;
 		}
-		screen = "pedit";
+		scr("pedit");
 		bandOn(false);
 		curId = p.id;
 		overlay = null;
@@ -4215,7 +4281,7 @@ public final class FarmActivity extends Activity {
 
 	/** v2.280: the parcel split into subparcels; Done and back go back to the edit page (saved there). */
 	private void showSplit(Parcels.Parcel q, ro.meteoalarm.android.core.Crops.State st) {
-		screen = "split";
+		scr("split");
 		bandOn(false);
 		overlay = null;
 		curId = q.id;

@@ -1,5 +1,6 @@
-Obecna wersja: v.2.351 · 26.12.2026
+Obecna wersja: v.2.352 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Samouczek Fermier|Symulacja krok po kroku; przycisk (?) wyjaśnia ekran.
 »@parcel Ryzyko chorób według uprawy|Ziemniak, winorośl i zboża mają własne zasady.
 »@parcel Dziś na działce|Oprysk, choroby, woda i karencja w jednym wierszu.
 »@about Źródła i licencje|W „O aplikacji”, przycisk „Otwórz”.

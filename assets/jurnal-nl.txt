@@ -1,5 +1,6 @@
-Huidige versie: v.2.351 · 26.12.2026
+Huidige versie: v.2.352 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Fermier-tutorial|Simulatie stap voor stap; de knop (?) legt het scherm uit.
 »@parcel Ziekterisico per gewas|Aardappel, wijnstok en graan hebben eigen regels.
 »@parcel Vandaag op het perceel|Spuiten, ziekte, water en wachttijd op één regel.
 »@about Bronnen en licenties|Onder „Over”, knop „Openen”.

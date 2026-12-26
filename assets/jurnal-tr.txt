@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.351 · 26.12.2026
+Geçerli sürüm: v.2.352 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Fermier eğitimi|Adım adım simülasyon; (?) düğmesi ekranı açıklar.
 »@parcel Ürüne göre hastalık riski|Patates, asma ve tahıllar kendi kurallarını kullanır.
 »@parcel Bugün parselde|İlaçlama, hastalık, su ve bekleme tek satırda.
 »@about Kaynaklar ve lisanslar|„Hakkında“ içinde, „Aç“ düğmesi.
