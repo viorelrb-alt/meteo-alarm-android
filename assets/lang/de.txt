@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Tippen auf einen Ort zeigt sein Wetter auf dem Hauptbildschirm.
 The magnifier opens the map: there you find a town and add it to the list.	Die Lupe öffnet die Karte: dort findest du einen Ort und fügst ihn der Liste hinzu.
 The page moves by itself to the part explained.	Die Seite bewegt sich von selbst zum erklärten Teil.
+Estimated reserve	Geschätzter Vorrat
+Slight water stress	Leichter Wasserstress
+Critical stress	Kritischer Stress
+estimate	Schätzung
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Der geschätzte Vorrat ist das im Boden verbliebene Wasser, von 100 mm: Er beginnt vor 28 Tagen halb voll, dann kommen jeden Tag der Regen und deine Bewässerung dazu und die Verdunstung wird abgezogen, mehr oder weniger je nach Stadium der Kultur. Ab 50 % ist optimal, 25–50 % leichter Stress, unter 25 % kritisch. Eine Schätzung ohne Daten über deinen Boden: im Feld prüfen.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiration (ET0) und Kulturkoeffizienten (Kc) für das Wasser im Boden.

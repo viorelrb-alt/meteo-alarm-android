@@ -1,5 +1,6 @@
-Trenutačna verzija: v.2.355 · 26.12.2026
+Trenutačna verzija: v.2.356 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Procijenjena zaliha vode|U Statistici, Voda i tlo: voda koja je ostala u tlu, dan po dan, prema fazi usjeva i vašem navodnjavanju.
 »@info Vodič pomiče stranicu|Objašnjeni dio vidi se cijeli u okviru, i kad je stranica bila pomaknuta.
 »@info Vodič u tri dijela|Vrijeme s widgetima, način poljoprivrednika i navigacija; (?) i na običnim zaslonima.
 »@parcel Gumb (?)|Na svakom zaslonu poljoprivrednika; pomoć uvijek stane na zaslon.

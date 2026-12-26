@@ -329,6 +329,7 @@ public class HelpShotTest {
 	private void farm(String mode, boolean land) throws Exception {
 		Intent in = new Intent().putExtra("dark", dark);
 		if (mode.equals("stats") || mode.equals("map")) in.putExtra("open", mode).putExtra("id", 7L);
+		else if (mode.equals("water")) in.putExtra("open", "stats").putExtra("id", 7L);
 		else if (mode.equals("pedit") || mode.equals("split") || mode.equals("corners")) in.putExtra("open", "edit").putExtra("id", 7L);
 		else if (mode.equals("demo")) in.putExtra("tour", true);
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, in);
@@ -345,6 +346,11 @@ public class HelpShotTest {
 		}
 		if (mode.equals("split")) call(a, "showSplit", new Class<?>[] { Parcels.Parcel.class, ro.meteoalarm.android.core.Crops.State.class }, Parcels.get(a, 7), CropStore.state(a, Parcels.get(a, 7)));
 		settle(3);
+		if (mode.equals("water")) {
+			water();
+			ctl.pause().stop().destroy();
+			return;
+		}
 		if (!mode.equals("demo")) scrollDown();
 		if (!mode.equals("demo")) {
 			List<HelpButton> b = new ArrayList<HelpButton>();
@@ -363,6 +369,58 @@ public class HelpShotTest {
 		}
 		walk();
 		if (!a.isFinishing()) ctl.pause().stop().destroy();
+	}
+
+	/** v2.356: Water & Soil by itself, then after 20 mm of irrigation, then turned: the estimated reserve grows and stays. */
+	private void water() throws Exception {
+		Fetcher.write(a, CropStore.logFile(7), ""); // the sizes before left their irrigation
+		StatsPage st = (StatsPage) get(a, "stats");
+		set(st, "tab", 1);
+		redraw();
+		int before = reserve();
+		shot("page");
+		ro.meteoalarm.android.core.Crops.Ev e = CropStore.ev(ro.meteoalarm.android.core.Crops.IRRIG, "");
+		e.put("mm", "20");
+		CropStore.add(a, 7, e);
+		redraw();
+		int after = reserve();
+		System.out.println("DBG " + name + " reserve " + before + " mm -> with 20 mm of irrigation " + after + " mm");
+		if (before < 0 || after - before < 1 || after - before > 20) fail("the reserve after the irrigation: " + before + " -> " + after);
+		shot("irrigated");
+		int k = w;
+		w = h;
+		h = k;
+		RuntimeEnvironment.setQualifiers("+w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port"));
+		a.getWindow().setLayout(w, h);
+		a.onConfigurationChanged(a.getResources().getConfiguration());
+		bmp = null;
+		redrawWait();
+		if (reserve() != after) fail("the reserve after the turn: " + reserve());
+		shot("turned");
+		w = h;
+		h = k;
+		steps++;
+	}
+
+	private void redraw() throws Exception {
+		call(a, "showStats", new Class<?>[] { long.class }, 7L);
+		redrawWait();
+	}
+
+	private void redrawWait() throws Exception {
+		insets();
+		settle(8);
+	}
+
+	/** The mm of the estimated reserve shown on the page, -1 when not there. */
+	private int reserve() {
+		List<TextView> l = new ArrayList<TextView>();
+		all(top, TextView.class, l);
+		for (TextView t : l) {
+			String x = String.valueOf(t.getText());
+			if (x.matches("\\d+ mm · \\d+ %")) return Integer.parseInt(x.substring(0, x.indexOf(' ')));
+		}
+		return -1;
 	}
 
 	/** The (?) view of the screen: checked, photographed, tapped. */

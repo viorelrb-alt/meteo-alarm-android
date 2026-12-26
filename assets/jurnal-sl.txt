@@ -1,5 +1,6 @@
-Trenutna različica: v.2.355 · 26.12.2026
+Trenutna različica: v.2.356 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Ocenjena zaloga vode|V Statistiki, Voda in tla: voda, ki je ostala v tleh, dan za dnem, glede na fazo posevka in vaše namakanje.
 »@info Vodič premika stran|Razloženi del je v okvirju viden v celoti, tudi če je bila stran pomaknjena.
 »@info Vodnik v treh delih|Vreme s pripomočki, način kmeta in navigacija; (?) tudi na običajnih zaslonih.
 »@parcel Gumb (?)|Na vsakem zaslonu kmeta; pomoč gre vedno na zaslon.

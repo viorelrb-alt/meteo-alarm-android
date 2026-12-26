@@ -1,5 +1,6 @@
-Versão atual: v.2.355 · 26.12.2026
+Versão atual: v.2.356 · 26.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Reserva de água estimada|Em Estatísticas, Água e Solo: a água que fica no solo, dia a dia, conforme a fase da cultura e a sua rega.
 »@info O tutorial move a página|A parte explicada vê-se inteira na moldura, mesmo com a página deslocada.
 »@info Tutorial em três partes|Tempo com widgets, modo agricultor e navegação; o (?) também nos ecrãs normais.
 »@parcel O botão (?)|Em cada ecrã do agricultor; a ajuda cabe sempre no ecrã.

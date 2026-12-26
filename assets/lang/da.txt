@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Et tryk på en by viser vejret der på hovedskærmen.
 The magnifier opens the map: there you find a town and add it to the list.	Luppen åbner kortet: der finder du en by og tilføjer den til listen.
 The page moves by itself to the part explained.	Siden flytter sig selv til den del, der forklares.
+Estimated reserve	Anslået reserve
+Slight water stress	Let vandstress
+Critical stress	Kritisk stress
+estimate	skøn
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Den anslåede reserve er vandet, der er tilbage i jorden, ud af 100 mm: den starter halvt fuld for 28 dage siden, derefter lægges regnen og din vanding til hver dag, og fordampningen trækkes fra, mere eller mindre efter afgrødens stadie. 50 % eller mere er optimalt, 25–50 % let stress, under 25 % kritisk. Et skøn uden data om din jord: tjek i marken.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiration (ET0) og afgrødekoefficienter (Kc) til vandet i jorden.

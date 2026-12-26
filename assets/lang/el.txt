@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Το άγγιγμα σε μια τοποθεσία δείχνει τον καιρό της στην κύρια οθόνη.
 The magnifier opens the map: there you find a town and add it to the list.	Ο φακός ανοίγει τον χάρτη: εκεί βρίσκεις μια τοποθεσία και την προσθέτεις στη λίστα.
 The page moves by itself to the part explained.	Η σελίδα μετακινείται μόνη της στο μέρος που εξηγείται.
+Estimated reserve	Εκτιμώμενο απόθεμα
+Slight water stress	Ήπιο υδατικό στρες
+Critical stress	Κρίσιμο στρες
+estimate	εκτίμηση
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Το εκτιμώμενο απόθεμα είναι το νερό που μένει στο έδαφος, από τα 100 mm: ξεκινά μισογεμάτο πριν από 28 ημέρες, έπειτα κάθε ημέρα προσθέτει τη βροχή και την άρδευσή σας και αφαιρεί την εξάτμιση, περισσότερο ή λιγότερο ανάλογα με το στάδιο της καλλιέργειας. Από 50 % και πάνω είναι άριστο, 25–50 % ήπιο στρες, κάτω από 25 % κρίσιμο. Είναι εκτίμηση χωρίς δεδομένα για το έδαφός σας: ελέγξτε στο χωράφι.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Εξατμισοδιαπνοή (ET0) και φυτικοί συντελεστές (Kc), για το νερό στο έδαφος.

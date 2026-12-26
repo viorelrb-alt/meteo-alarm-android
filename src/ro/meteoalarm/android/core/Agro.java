@@ -486,6 +486,73 @@ public final class Agro {
 		return hargreaves(lat, doy(d.dDate[k]), d.dMax[k], d.dMin[k]);
 	}
 
+	// --- The soil's reserve of water (v2.356, farmer plan phase 5) -------------------------------------
+
+	/** The water the root zone is taken to hold (mm): an ESTIMATE, the app has no data about the soil. */
+	public static final double SOIL_CAP_MM = 100;
+	/** The reserve is worked out over the last this many days (today in), from half full. */
+	public static final int RESERVE_DAYS = 28;
+
+	/**
+	 * The crop coefficient of type T with SUM degree days cumulated: straight lines from the start to the peak (at half of
+	 * the last but one stage) and on to the last stage. Indicative estimate after FAO-56, "de validat". Unknown: 1.
+	 */
+	public static double kc(int type, double sum) {
+		if (type < WINTER || type > FORAGE || Double.isNaN(sum)) return 1;
+		double[] k = type == WINTER ? new double[] { 0.30, 1.15, 0.40 } : type == SPRING ? new double[] { 0.30, 1.20, 0.50 }
+				: type == VEG ? new double[] { 0.50, 1.05, 0.80 } : type == TREES ? new double[] { 0.50, 1.00, 0.70 } : new double[] { 0.40, 1.00, 0.90 };
+		double[] g = stageGdd(type);
+		double peak = g[g.length - 2] / 2, end = g[g.length - 1];
+		if (sum <= 0) return k[0];
+		if (sum < peak) return k[0] + (k[1] - k[0]) * sum / peak;
+		if (sum < end) return k[1] + (k[2] - k[1]) * (sum - peak) / (end - peak);
+		return k[2];
+	}
+
+	/** One day of the reserve: { new reserve, kept in 0..CAP; what is missing up to CAP }. Unknown amounts count as 0. */
+	public static double[] soilStore(double prev, double rain, double irrig, double et0, double kc, double cap) {
+		double s = Math.max(0, Math.min(cap, prev + nz(rain) + nz(irrig) - nz(et0) * kc));
+		return new double[] { s, cap - s };
+	}
+
+	/**
+	 * The reserve (mm, 0..SOIL_CAP_MM) at the end of TODAY, day by day from half full RESERVE_DAYS back (or from the
+	 * weather's first day). DAYS: the season's days (its rain has the farmer's measurements); IRRIG: mm by date; C and
+	 * FROM: the crop and the day its degree days start (no crop or no day: coefficient 1). NaN when unknown.
+	 */
+	public static double reserve(Farm.Data d, Days days, Crop c, String from, String today, double lat, java.util.Map<String, Double> irrig) {
+		int t = d == null ? -1 : d.dayIndex(today);
+		if (t < 0) return Double.NaN;
+		boolean crop = c != null && from != null && from.length() == 10 && days != null;
+		List<double[]> cum = crop ? days.cum(from, today, c.base, c.cap) : null;
+		double s = SOIL_CAP_MM / 2;
+		int at = 0;
+		double sum = 0;
+		boolean any = false;
+		for (int k = Math.max(0, t - RESERVE_DAYS + 1); k <= t; k++) {
+			String date = d.dDate[k];
+			double e = et0(d, k, lat);
+			int i = days == null ? -1 : days.index(date);
+			double rain = i >= 0 && !Double.isNaN(days.v.get(i)[2]) ? days.v.get(i)[2] : k < d.dRain.length ? d.dRain[k] : Double.NaN;
+			Double w = irrig == null ? null : irrig.get(date);
+			double kc = 1;
+			if (crop) {
+				// before the sowing day: the start of the crop (cum's first number is the days since FROM).
+				int n = between(from, date);
+				while (at < cum.size() && cum.get(at)[0] <= n) sum = cum.get(at++)[1];
+				kc = kc(c.type, n < 0 ? 0 : sum);
+			}
+			any |= !Double.isNaN(e);
+			s = soilStore(s, rain, w == null ? 0 : w, e, kc, SOIL_CAP_MM)[0];
+		}
+		return any ? s : Double.NaN;
+	}
+
+	/** The reserve's level for PCT of the cap: 0 optimal (50+), 1 slight stress (25-50), 2 critical. */
+	public static int reserveLevel(double pct) {
+		return pct >= 50 ? 0 : pct >= 25 ? 1 : 2;
+	}
+
 	/** Machinery on the field: 0 good, 1 care, 2 no (compaction); -1 unknown. From the rain of the last 3 days and the soil moisture. */
 	public static int access(double rain3, double moist) {
 		if (Double.isNaN(rain3) && Double.isNaN(moist)) return -1;

@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.355 · 26.12.2026
+Jelenlegi verzió: v.2.356 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Becsült vízkészlet|A Statisztikákban, Víz és talaj: a talajban maradt víz napról napra, a növény fejlettsége és az öntözés szerint.
 »@info A bemutató mozgatja az oldalt|A magyarázott rész teljesen látszik a keretben, görgetett oldalnál is.
 »@info Bemutató három részben|Időjárás widgetekkel, gazda mód és navigáció; a (?) a normál képernyőkön is ott van.
 »@parcel A (?) gomb|Minden gazda képernyőn; a súgó mindig elfér a képernyőn.

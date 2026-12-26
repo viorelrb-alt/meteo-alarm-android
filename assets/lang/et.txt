@@ -2665,3 +2665,9 @@ Write the name; the button beside it narrows the search to one county or region.
 A tap on a town shows its weather on the main screen.	Asula puudutus näitab selle ilma põhiekraanil.
 The magnifier opens the map: there you find a town and add it to the list.	Luup avab kaardi: sealt leiad asula ja lisad selle loendisse.
 The page moves by itself to the part explained.	Leht liigub ise selgitatava osani.
+Estimated reserve	Hinnanguline varu
+Slight water stress	Kerge veestress
+Critical stress	Kriitiline stress
+estimate	hinnang
+The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Hinnanguline varu on mulda jäänud vesi 100 mm-st: 28 päeva tagasi alustab see poolelt, seejärel lisab iga päev vihma ja teie kastmise ning lahutab aurumise, rohkem või vähem vastavalt kultuuri faasile. 50 % ja rohkem on optimaalne, 25–50 % kerge stress, alla 25 % kriitiline. See on hinnang ilma andmeteta teie mulla kohta: kontrollige põllul.
+Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiratsioon (ET0) ja kultuuri koefitsiendid (Kc) mulla vee jaoks.

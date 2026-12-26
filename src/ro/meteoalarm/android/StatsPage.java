@@ -1502,6 +1502,7 @@ final class StatsPage {
 		String bw = Double.isNaN(bal) ? "" : bal > 0 ? Tr.t("surplus", "excedent") : bal < -15 ? Tr.t("deficit, irrigate", "deficit, irigă") : Tr.t("slight deficit", "deficit ușor");
 		kp.addView(kpi(Tr.t("Balance", "Bilanț"), Double.isNaN(bal) ? "–" : (bal >= 0 ? "+" : "−") + mm(Math.abs(bal)), bw, bal >= 0 ? B : bal < -15 ? R : AMB), weight(8));
 		body.addView(Tour.mark(kp, "kpi"), wide(12));
+		body.addView(Tour.mark(reserveCard(), "reserve"), wide(8));
 
 		body.addView(section(Tr.t("History and forecast", "Istoric și prognoză"), seg(new String[] { Tr.t("7 d", "7 z"), Tr.t("14 d", "14 z"), Tr.t("28 d", "28 z") },
 				span == 7 ? 0 : span == 14 ? 1 : 2, new Pick() {
@@ -1557,6 +1558,21 @@ final class StatsPage {
 				Tr.t("rain 3 days ", "ploaie 3 zile ") + mm(rain3)), hl);
 		s.addView(two, wide(10));
 		body.addView(Tour.mark(s, "soil"));
+	}
+
+	/** v2.356: the soil's estimated reserve of water, with the crop's coefficient and the irrigation, day by day. */
+	private View reserveCard() {
+		// The degree days of the crop's kc start with the sowing; an orchard or a vine starts them anew on 1 January.
+		String from = p.sow.length() == 10 ? p.sow : "";
+		if (from.length() == 10 && crop != null && crop.type == Agro.TREES && from.compareTo(today.substring(0, 4) + "-01-01") < 0) from = today.substring(0, 4) + "-01-01";
+		double mm = Agro.reserve(d, days, crop, from, today, p.lat,
+				CropStore.irrigationByDay(a, whole.id, sub >= 0 ? String.valueOf(cst.subs.get(sub).code) : null));
+		long pct = Math.round(mm / Agro.SOIL_CAP_MM * 100);
+		int lv = Agro.reserveLevel(pct);
+		String word = Double.isNaN(mm) ? "" : (lv == 0 ? Tr.t("Optimal", "Optim") : lv == 1 ? Tr.t("Slight water stress", "Ușor stres") : Tr.t("Critical stress", "Stres critic"))
+				+ " · " + Tr.t("estimate", "estimare");
+		return kpi(Tr.t("Estimated reserve", "Rezervă estimată"), Double.isNaN(mm) ? "–" : Math.round(mm) + " mm · " + pct + " %", word,
+				Double.isNaN(mm) ? ink : lv == 0 ? B : lv == 1 ? AMB : R);
 	}
 
 	private View kpi(String label, String value, String sub, int color) {
@@ -2540,7 +2556,13 @@ final class StatsPage {
 		return new String[][] { see, add };
 	}
 
-	/** The steps: each tab twice, what it shows and what can be added there. */
+	/** v2.356: what the estimated reserve is; the (?), the tutorial and the Help. */
+	static String reserveText() {
+		return Tr.t("The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.",
+				"Rezerva estimată e apa rămasă în sol, din 100 mm: pornește de la jumătate cu 28 de zile în urmă, apoi în fiecare zi adună ploaia și irigarea ta și scade evaporarea, mai mult sau mai puțin după stadiul culturii. De la 50 % în sus e optim, 25–50 % ușor stres, sub 25 % stres critic. E o estimare fără date despre solul tău: verifică în câmp.");
+	}
+
+	/** The steps: each tab twice (Water & Soil also its reserve), what it shows and what can be added there. */
 	private List<Tour.Step> tourSteps() {
 		String[] names = { Tr.t("Operational", "Operațional"), Tr.t("Water & Soil", "Apă & Sol"), Tr.t("Season", "Sezon"), Tr.t("Risks", "Riscuri") };
 		String[] see = texts()[0], add = texts()[1];
@@ -2551,6 +2573,7 @@ final class StatsPage {
 		String[] seeMark = { "spray", "chart", "gdd", "risk" }, addMark = { "record", "kpi", "stage", "risk2" };
 		for (int i = 0; i < 4; i++) {
 			l.add(new Tour.Step(names[i], sees, see[i], seeMark[i], i));
+			if (i == 1) l.add(new Tour.Step(names[i], Tr.t("Estimated reserve", "Rezervă estimată"), reserveText(), "reserve", i));
 			l.add(new Tour.Step(names[i], adds, add[i], addMark[i], i));
 		}
 		return l;

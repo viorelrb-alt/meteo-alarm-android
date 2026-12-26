@@ -298,6 +298,20 @@ final class CropStore {
 		return s;
 	}
 
+	/** v2.356: the irrigation (mm) by date on subparcel WHERE ("" or null: any), chosen as irrigated() does. */
+	static java.util.Map<String, Double> irrigationByDay(Context ctx, long id, String where) {
+		java.util.Map<String, Double> m = new java.util.HashMap<String, Double>();
+		for (Crops.Ev e : events(ctx, id)) {
+			if (!e.kind.equals(Crops.IRRIG)) continue;
+			if (where != null && where.length() > 0 && e.where.length() > 0 && !e.where.equals(where)) continue;
+			double mm = e.num("mm");
+			if (Double.isNaN(mm)) continue;
+			Double had = m.get(e.date);
+			m.put(e.date, had == null ? mm : had + mm);
+		}
+		return m;
+	}
+
 	/**
 	 * v2.347: the last day a pre-harvest interval still runs for WHERE ("" = the whole parcel), "" when none. A treatment
 	 * on the whole parcel counts for every subparcel; a harvest recorded after the treatment's day ends it.
