@@ -113,7 +113,8 @@ final class SplitPage {
 	void show() {
 		root.removeAllViews();
 		LinearLayout col = k.col();
-		root.addView(col, new FrameLayout.LayoutParams(-1, -1));
+		col.setPadding(0, 0, 0, k.px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
+		root.addView(col, Tour.pageLp());
 		LinearLayout hdr = k.row();
 		hdr.setPadding(k.px(6), k.px(4), k.px(10), k.px(4));
 		hdr.addView(k.iconBtn("back", Tr.t("Back without changes", "Înapoi fără schimbări"), new Runnable() {
@@ -137,7 +138,7 @@ final class SplitPage {
 		LinearLayout body = k.col();
 		body.setPadding(k.px(14), k.px(4), k.px(14), k.px(20));
 		FrameLayout centre = new FrameLayout(act);
-		int w = Math.min(act.getResources().getDisplayMetrics().widthPixels, k.px(600));
+		int w = Math.min(Tour.pageW(act), k.px(600));
 		centre.addView(body, new FrameLayout.LayoutParams(w, -2, Gravity.CENTER_HORIZONTAL));
 		sv.addView(centre);
 
@@ -200,9 +201,9 @@ final class SplitPage {
 		});
 		chips.addView(lineChip);
 		box.addView(chips, new FrameLayout.LayoutParams(-1, -2, Gravity.TOP));
-		body.addView(box, new LinearLayout.LayoutParams(-1, Math.round(Math.min(k.px(440), act.getResources().getDisplayMetrics().heightPixels * 0.5f))));
+		body.addView(Tour.mark(box, "box"), new LinearLayout.LayoutParams(-1, Math.round(Math.min(k.px(440), act.getResources().getDisplayMetrics().heightPixels * 0.5f))));
 		legendBox = k.col();
-		body.addView(legendBox);
+		body.addView(Tour.mark(legendBox, "legend"));
 		body.addView(k.caps(Tr.t("Split points", "Punctele de împărțire")));
 		pointsBox = k.col();
 		body.addView(pointsBox);
@@ -211,7 +212,7 @@ final class SplitPage {
 		body.addView(info, k.lp(-1, -2, 8));
 		body.addView(k.caps(Tr.t("Shares", "Procente")));
 		sharesBox = k.col();
-		body.addView(sharesBox);
+		body.addView(Tour.mark(sharesBox, "shares"));
 		refresh();
 	}
 

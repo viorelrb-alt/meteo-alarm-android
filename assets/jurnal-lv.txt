@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.352 · 26.12.2026
+Pašreizējā versija: v.2.353 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Poga (?)|Katrā lauksaimnieka ekrānā; palīdzība vienmēr ietilpst ekrānā.
 »@parcel Fermier apmācība|Simulācija soli pa solim; poga (?) izskaidro ekrānu.
 »@parcel Slimību risks pēc kultūras|Kartupeļiem, vīnogulājiem un graudaugiem ir savi noteikumi.
 »@parcel Šodien laukā|Smidzināšana, slimības, ūdens un nogaidīšana vienā rindā.

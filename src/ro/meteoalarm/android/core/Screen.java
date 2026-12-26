@@ -266,6 +266,7 @@ public final class Screen {
 		wxLine[2] = 0;
 		parts = 0;
 		nowArea[2] = 0;
+		helpArea[2] = 0;
 		btnRain24[2] = 0;
 		rain.area[2] = 0; // v2.052: no rain row hits left from a parcel's page
 		hs = 1;
@@ -639,7 +640,7 @@ public final class Screen {
 		if (!neo) return true;
 		float[] a = pageS.area;
 		if (a[2] <= 0 || x < a[0] || x > a[0] + a[2] || y < a[1] || y > a[1] + a[3]) return false;
-		for (float[] b : new float[][] { pillArea, battArea, btnFarm, tabs.area })
+		for (float[] b : new float[][] { pillArea, battArea, btnFarm, tabs.area, helpArea })
 			if (b[2] > 0 && x >= b[0] - 8 && x <= b[0] + b[2] + 8 && y >= b[1] - 8 && y <= b[1] + b[3] + 8) return false;
 		return true;
 	}
@@ -1695,7 +1696,7 @@ public final class Screen {
 				pageS.set(new float[0], Math.max(0, statsY - paneBot));
 				// v2.111 (Viorel): the earthquake's information goes down to the bottom, under the floating buttons.
 				statsArea[0] = 40; statsArea[1] = paneBot; statsArea[2] = cw - 80; statsArea[3] = quakeOn && !statsOn ? ch : fb - 16; statsArea[4] = Math.max(0, statsY - paneBot);
-			} else pageS.set(new float[0], bot + 110 - ch);
+			} else pageS.set(new float[0], bot + (helpOn() ? 170 : 110) - ch); // the page's end rises above the (?)
 			pageS.area[0] = 0; pageS.area[1] = paneBot; pageS.area[2] = cw; pageS.area[3] = ch - paneBot;
 			pageHits(m, -pageS.scroll, paneBot, ch);
 		}
@@ -1739,6 +1740,8 @@ public final class Screen {
 		else quakeButton(40, qMid, cw / 2f - 60);
 		capsules(fb);
 		battery(fb, cw - 24, true);
+		// v2.353 (Viorel, mockup v4): the (?) right above the battery
+		if (helpOn()) helpButton(battArea[2] > 0 ? battArea[0] + battArea[2] / 2 : cw - 24 - 60, battArea[2] > 0 ? fb - 7 - 10 - 26 : fb + 32);
 		footFb = fb;
 		footBattR = cw - 24;
 		footBatt = true;
@@ -1824,6 +1827,11 @@ public final class Screen {
 			quakeButton(rx, 100, rw / 2f - 20); // v2.230 (Viorel): at the start of the right column, same row
 		}
 		float free = capsules(fb), bl = battery(fb, x1 - 24, false);
+		// v2.353: no room above the battery here: the (?) on its row, at its left
+		if (helpOn()) {
+			helpButton(bl - 14 - 26, fb + 32);
+			bl -= 14 + 52;
+		}
 		footFb = fb;
 		footBatt = false;
 		// v2.200 (Viorel): the towns' tabs over the L sheet, up to near the battery.
@@ -5804,6 +5812,59 @@ public final class Screen {
 	/** v5.00: where the "updated" pill is (a tap refreshes); W 0 when not shown. */
 	public final float[] updArea = { 0, 0, 0, 0 };
 
+	// --- v2.353 (Viorel 26.12): the (?) of Farmer mode ----------------------------------------------
+
+	/** The "?" (without its dot) as a thin line, x and y in canvas units from the button's middle. */
+	public static final float[] HELP_SIGN = helpSign();
+	/** Where the (?) is (with the room around it); W 0 when not shown. */
+	public final float[] helpArea = { 0, 0, 0, 0 };
+
+	private static float[] helpSign() {
+		int arc = 56, tail = 20, o = 0;
+		float[] q = new float[2 * (arc + tail)];
+		for (int i = 0; i < arc; i++) {
+			double t = Math.toRadians(180 + 4 * i);
+			q[o++] = (float) (5.6 * Math.cos(t));
+			q[o++] = (float) (-5 + 5.6 * Math.sin(t));
+		}
+		float x = q[o - 2], y = q[o - 1];
+		for (int i = 1; i <= tail; i++) {
+			float t = i / (float) tail, u = 1 - t;
+			q[o++] = u * u * u * x + 3 * u * u * t * (x - 1.7f);
+			q[o++] = u * u * u * y + 3 * u * u * t * (y + 2) + 3 * u * t * t * 1.9f + t * t * t * 5.2f;
+		}
+		return q;
+	}
+
+	/** The (?) button at CX CY, drawn as "updated" (floatUpdated): the same glass, edge and shadow. */
+	private void helpButton(float cx, float cy) {
+		float ph = 52, px = cx - ph / 2, py = cy - ph / 2;
+		g.roundRect(px, py + 3, ph, ph, ph / 2, alpha(Gfx.BLACK, dark ? 0.45f : 0.16f));
+		frost(roundRectPoly(px, py, ph, ph, ph / 2));
+		float[] q = HELP_SIGN;
+		for (int i = 0; i + 3 < q.length; i += 2) {
+			seg(cx + q[i], cy + q[i + 1], cx + q[i + 2], cy + q[i + 3], 2.2f, c.dim);
+			g.roundRect(cx + q[i] - 1.1f, cy + q[i + 1] - 1.1f, 2.2f, 2.2f, 1.1f, c.dim);
+		}
+		g.roundRect(cx + q[q.length - 2] - 1.1f, cy + q[q.length - 1] - 1.1f, 2.2f, 2.2f, 1.1f, c.dim);
+		g.roundRect(cx - 1.55f, cy + 10.2f - 1.55f, 3.1f, 3.1f, 1.55f, c.dim);
+		helpArea[0] = px - 10; helpArea[1] = py - 10; helpArea[2] = ph + 20; helpArea[3] = ph + 20;
+	}
+
+	/** The (?) belongs on the screen: Farmer mode, not over the earthquake's information. */
+	private boolean helpOn() {
+		return farmer && !quakeOn && !nightClock;
+	}
+
+	/** The (?) again on GFX, over the Statistics open in the page. */
+	public void drawHelp(Gfx gfx) {
+		if (helpArea[2] <= 0 || !helpOn()) return;
+		Gfx keep = g;
+		g = gfx;
+		helpButton(helpArea[0] + helpArea[2] / 2, helpArea[1] + helpArea[3] / 2);
+		g = keep;
+	}
+
 	/** Two arrows around a circle (refresh), radius R at CX CY. */
 	private void refreshIcon(float cx, float cy, float r, int col) {
 		g.arc(cx, cy, r, 200, 120, 2.6f, col);
@@ -6131,6 +6192,7 @@ public final class Screen {
 		say(out, btnBright, Tr.t("Brightness", "Luminozitate"));
 		if (hasLight) say(out, btnSensor, (sensorTheme ? Tr.t("Automatic theme on", "Temă automată pornită") : Tr.t("Automatic theme off", "Temă automată oprită")) + ". " + Tr.t("Tap to change.", "Atinge pentru a schimba."));
 		if (btnFarm[2] > 0) say(out, btnFarm, Tr.t("Farmer mode", "Mod Fermier"));
+		if (helpArea[2] > 0) say(out, helpArea, Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
 		if (batt >= 0 && battArea[2] > 0) say(out, battArea, Tr.t("Battery ", "Baterie ") + batt + "%" + (charging ? ", " + T.charging : ""));
 		return out;
 	}

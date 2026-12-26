@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.Path;
+import android.graphics.RectF;
 import android.graphics.Typeface;
 import android.util.TypedValue;
 import android.view.Gravity;
@@ -11,6 +12,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 import java.util.ArrayList;
 import java.util.List;
@@ -32,9 +34,6 @@ final class DemoPage {
 	private Tour tour;
 	private int shown = -1;
 
-	/** The chapters of one screen: the Parcels page (steps 1-2) and the Edit parcel page (steps 4-5); the whole tutorial is 0 to ALL. */
-	static final int LIST_FROM = 1, LIST_TO = 2, EDIT_FROM = 4, EDIT_TO = 5, ALL = 99;
-
 	DemoPage(Activity a, FrameLayout root, boolean dark, Runnable onEnd) {
 		this.a = a;
 		this.root = root;
@@ -53,6 +52,12 @@ final class DemoPage {
 		screen.setClickable(true);
 		screen.setTag(new UiKit.Turn() {
 			public void turned() {
+				if (tour == null) return;
+				Tour.makeRoom(DemoPage.this.root);
+				int k = shown;
+				shown = -1;
+				draw(k);
+				tour.again();
 			}
 		});
 	}
@@ -69,7 +74,7 @@ final class DemoPage {
 		if (tour != null) tour.end();
 	}
 
-	void start(int from, int to) {
+	void start() {
 		root.addView(screen, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		List<Tour.Step> st = new ArrayList<Tour.Step>();
 		String no = " " + Tr.t("Nothing is saved on your phone.", "Nu se salvează nimic în telefon.");
@@ -94,18 +99,23 @@ final class DemoPage {
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
 				"Cum citești ecranele: verde e bine, galben cere grijă, roșu e avertizare. Atingerea unei casete o explică. Cifrele sunt estimări din modele meteo: verifică-le în câmp."), "tabs", 3));
-		st = new ArrayList<Tour.Step>(st.subList(from, Math.min(st.size(), to + 1)));
 		tour = new Tour(a, root, dark, st, new Tour.Driver() {
 			public void prepare(Tour.Step s, Runnable ready) {
 				draw(s.tab);
 				ready.run();
 			}
 
+			public RectF rect(Tour.Step s, float bottom) {
+				return null;
+			}
+
 			public void ended() {
+				Tour.giveBack();
 				root.removeView(screen);
 				if (onEnd != null) onEnd.run();
 			}
 		});
+		Tour.makeRoom(root);
 		draw(st.get(0).tab);
 		tour.start(0);
 	}
@@ -208,7 +218,13 @@ final class DemoPage {
 		if (shown == k) return;
 		shown = k;
 		screen.removeAllViews();
-		boolean wide = a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		boolean wide = Tour.pageW(a) >= px(600) || a.getResources().getDisplayMetrics().heightPixels < px(520);
+		// v2.353: the drawing scrolls (the tour brings each part above its card) and stays in its column beside the card
+		FrameLayout sheet = new FrameLayout(a);
+		screen.addView(sheet, Tour.pageLp());
+		ScrollView sv = new ScrollView(a);
+		sv.setVerticalScrollBarEnabled(false);
+		sheet.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		LinearLayout c = col();
 		c.setPadding(px(16), px(14), px(16), px(90));
 		String[] heads = { Tr.t("Parcels", "Parcele"), Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Edit parcel", "Editează parcela"), Tr.t("Statistics", "Statistici"), "", "", "", Tr.t("Settings", "Setări") };
@@ -249,7 +265,7 @@ final class DemoPage {
 			sb.addView(ic, gap(10));
 			c.addView(hd);
 			c.addView(sb, gap(16));
-			screen.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			return;
 		}
 		if (k == 0 || k >= 3) {
@@ -271,8 +287,8 @@ final class DemoPage {
 			plus.setBackground(Glass.pill(accent, 0, px(28), dp));
 			plus.setElevation(px(6));
 			plus.setContentDescription(Tr.t("New parcel", "Parcelă nouă"));
-			screen.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-			screen.addView(Tour.mark(plus, "plus"), lp);
+			sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			sheet.addView(Tour.mark(plus, "plus"), lp);
 			return;
 		}
 		if (k == 1) {
@@ -376,6 +392,6 @@ final class DemoPage {
 			}
 			c.addView(Tour.mark(r, "record"), gap(6));
 		}
-		screen.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 	}
 }

@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.352 · 26.12.2026
+Nykyinen versio: v.2.353 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Painike (?)|Jokaisella viljelijän näytöllä; ohje mahtuu aina näytölle.
 »@parcel Fermier-opas|Vaiheittainen simulaatio; (?)-painike selittää näkymän.
 »@parcel Tautiriski viljelykasvin mukaan|Perunalla, viinipuulla ja viljoilla on omat sääntönsä.
 »@parcel Tänään lohkolla|Ruiskutus, taudit, vesi ja varoaika yhdellä rivillä.

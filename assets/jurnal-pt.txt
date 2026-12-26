@@ -1,5 +1,6 @@
-Versão atual: v.2.352 · 26.12.2026
+Versão atual: v.2.353 · 26.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel O botão (?)|Em cada ecrã do agricultor; a ajuda cabe sempre no ecrã.
 »@parcel Tutorial Fermier|Simulação passo a passo; o botão (?) explica o ecrã.
 »@parcel Risco de doença por cultura|A batata, a vinha e os cereais têm regras próprias.
 »@parcel Hoje na parcela|Pulverização, doença, água e intervalo numa linha.

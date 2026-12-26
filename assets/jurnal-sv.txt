@@ -1,5 +1,6 @@
-Nuvarande version: v.2.352 · 26.12.2026
+Nuvarande version: v.2.353 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Knappen (?)|På varje lantbruksskärm; hjälpen ryms alltid på skärmen.
 »@parcel Fermier-guide|Simulering steg för steg; knappen (?) förklarar skärmen.
 »@parcel Sjukdomsrisk per gröda|Potatis, vin och spannmål har egna regler.
 »@parcel I dag på skiftet|Sprutning, sjukdom, vatten och karens på en rad.

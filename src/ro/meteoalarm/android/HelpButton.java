@@ -1,0 +1,75 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.view.View;
+import ro.meteoalarm.android.core.Theme;
+import ro.meteoalarm.android.core.Tr;
+
+/**
+ * v2.353 (Viorel 26.12, mockup v4): the small (?) of the pages of Farmer mode, drawn as the main screen's "updated"
+ * button (Screen.floatUpdated): the same rounded square, fill, thin edge and shadow; the sign thin, in the secondary
+ * text's colour. The view is 48 dp (the touch area), the button itself 29 dp.
+ */
+final class HelpButton extends View {
+	/** The view's size and the room (dp) the pages keep free at their bottom right for it. */
+	static final int SIZE = 48, ROOM = 38;
+	/** The button's middle (dp) from the view's right and bottom edges. */
+	private static final float CX = 24, CY = 20;
+	/** One unit of the main screen's canvas (52 = the button), in dp. */
+	private static final float UNIT = 29f / 52;
+
+	private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+	private final boolean dark;
+	private final float u, dp;
+
+	HelpButton(Activity a, boolean dark) {
+		super(a);
+		this.dark = dark;
+		dp = a.getResources().getDisplayMetrics().density;
+		u = UNIT * dp;
+		setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
+	}
+
+	/** The rounded square of Screen.roundRectPoly: each corner a quadratic curve as long as half the side. */
+	private static Path shape(float cx, float cy, float s) {
+		float h = s / 2;
+		Path q = new Path();
+		q.moveTo(cx, cy - h);
+		q.quadTo(cx + h, cy - h, cx + h, cy);
+		q.quadTo(cx + h, cy + h, cx, cy + h);
+		q.quadTo(cx - h, cy + h, cx - h, cy);
+		q.quadTo(cx - h, cy - h, cx, cy - h);
+		q.close();
+		return q;
+	}
+
+	@Override
+	protected void onDraw(Canvas c) {
+		float x = getWidth() - CX * dp, y = getHeight() - CY * dp, r = 26 * u;
+		p.setStyle(Paint.Style.FILL);
+		p.setColor(dark ? 0x73000000 : 0x29000000);
+		c.drawCircle(x, y + 3 * u, r, p);
+		Path s = shape(x, y, 52 * u);
+		p.setColor(Theme.elev(dark) & 0xFFFFFF | 0xF2000000);
+		c.drawPath(s, p);
+		p.setStyle(Paint.Style.STROKE);
+		p.setStrokeWidth(1.5f * u);
+		p.setColor(Theme.line(dark));
+		c.drawPath(s, p);
+		// the sign: ro.meteoalarm.android.core.Screen.HELP_SIGN, a thin round line and its dot
+		float[] q = ro.meteoalarm.android.core.Screen.HELP_SIGN;
+		p.setStrokeWidth(2.2f * u);
+		p.setStrokeCap(Paint.Cap.ROUND);
+		p.setStrokeJoin(Paint.Join.ROUND);
+		p.setColor(Theme.dim(dark));
+		Path sign = new Path();
+		sign.moveTo(x + q[0] * u, y + q[1] * u);
+		for (int i = 2; i + 1 < q.length; i += 2) sign.lineTo(x + q[i] * u, y + q[i + 1] * u);
+		c.drawPath(sign, p);
+		p.setStyle(Paint.Style.FILL);
+		c.drawCircle(x, y + 10.2f * u, 1.55f * u, p);
+	}
+}

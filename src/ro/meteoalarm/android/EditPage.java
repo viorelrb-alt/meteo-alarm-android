@@ -216,7 +216,7 @@ final class EditPage {
 		name.setPadding(px(2), px(2), px(2), px(2));
 		name.setContentDescription(Tr.t("Name", "Nume"));
 		nc.addView(name);
-		body.addView(nc);
+		body.addView(Tour.mark(nc, "name"));
 
 		// v2.280 (Viorel 01.12, mockup 01 ecranul 2): the area from the corners and the one declared.
 		body.addView(section(Tr.t("Parcel information", "Informații parcelă"), null));
@@ -247,7 +247,7 @@ final class EditPage {
 		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
 		dl.leftMargin = px(10);
 		two.addView(dc, dl);
-		body.addView(two);
+		body.addView(Tour.mark(two, "area"));
 		body.addView(tv(Tr.t("The statistics use the declared area when there is one.", "Statisticile folosesc suprafața declarată, dacă există."), 13, false, dim), wide(6));
 
 		// v2.280: the split (mockup 02): its drawing, the subparcels and their areas, Split / Change.
@@ -291,7 +291,7 @@ final class EditPage {
 			});
 			sc.addView(join, wide(10));
 		}
-		body.addView(sc);
+		body.addView(Tour.mark(sc, "split"));
 
 		// v2.280: the crop of each subparcel: the crop, the variety, the sowing date, the harvest estimated from the degree-days.
 		varieties.clear();
@@ -308,16 +308,17 @@ final class EditPage {
 		oc.addView(tv(Tr.t("On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.",
 				"Pe hartă colțurile se mută cu degetul; + Punct, Cerc și apăsarea lungă merg tot acolo. Vremea vine din centrul parcelei."), 13, false, dim), wide(4));
 		// v2.022 (Viorel): no "Change on the map" button: a tap on the satellite view does it.
-		body.addView(oc);
+		body.addView(Tour.mark(oc, "coords"));
 		if (n > 0) body.addView(points(), wide(12));
 		body.addView(miniMap(), wide(12));
 		ScrollView sv = new ScrollView(a);
-		int w = a.getResources().getDisplayMetrics().widthPixels;
+		int w = Tour.pageW(a);
 		FrameLayout f = new FrameLayout(a);
 		f.addView(body, new FrameLayout.LayoutParams(Math.min(w, px(TextSize.tablet(a) ? 720 : 600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL));
 		sv.addView(f);
 		page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-		root.addView(page, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		page.setPadding(0, 0, 0, px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
+		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
 	}
 
@@ -641,7 +642,7 @@ final class EditPage {
 				picker();
 			}
 		});
-		body.addView(cc);
+		body.addView(k == 0 ? Tour.mark(cc, "crop") : cc);
 		LinearLayout two = new LinearLayout(a);
 		two.setBaselineAligned(false);
 		LinearLayout vc = card();

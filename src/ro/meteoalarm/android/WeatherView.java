@@ -23,6 +23,9 @@ final class WeatherView extends View {
 		/** v2.230: the "Earthquake" button: the Earthquakes page. */
 		void onQuakeBtn();
 
+		/** v2.353: the (?) of Farmer mode. */
+		void onHelp();
+
 		/** The town picker, opened from the button at B (canvas units). */
 		void onCity(float[] b);
 
@@ -588,6 +591,49 @@ final class WeatherView extends View {
 		gfx.c = c;
 		screen.drawFoot(gfx);
 		c.restore();
+	}
+
+	/** v2.353: the (?) on C (the layer over the Statistics open in the page). */
+	void drawHelp(Canvas c) {
+		if (scale <= 0) return;
+		c.save();
+		c.translate(ox, oy);
+		c.scale(scale, scale);
+		gfx.c = c;
+		screen.drawHelp(gfx);
+		c.restore();
+	}
+
+	/** v2.353: is X Y (pixels of this view) on the (?)? */
+	boolean onHelp(float x, float y) {
+		return scale > 0 && screen.helpArea[2] > 0 && in(screen.helpArea, (x - ox) / scale, (y - oy) / scale);
+	}
+
+	/**
+	 * v2.353: the part R of the screen (canvas units) in window pixels, for the tour. ONPAGE: it moves with the page, which
+	 * is scrolled so that the part ends above BOTTOM (window pixels); null while it moves (asked again after the next drawing).
+	 */
+	android.graphics.RectF part(float[] r, boolean onPage, float bottom) {
+		if (scale <= 0) return null;
+		int[] at = new int[2];
+		getLocationInWindow(at);
+		float low = ((bottom - at[1]) - oy) / scale;
+		if (onPage) {
+			ro.meteoalarm.android.core.Strip s = screen.pageS;
+			boolean seen = r[2] > 0;
+			if (!seen || r[1] + r[3] > low || r[1] < s.area[1]) {
+				float to = Math.max(0, Math.min(s.max, seen ? s.scroll + r[1] - s.area[1] - 14 : s.scroll + 250));
+				if (Math.abs(to - s.scroll) > 2) {
+					r[1] -= to - s.scroll; // where it will be drawn: a second look before the drawing does not scroll again
+					s.scroll = to;
+					invalidate();
+					return null;
+				}
+			}
+			if (!seen) return null;
+		} else if (r[2] <= 0) return null;
+		float x = at[0] + ox, y = at[1] + oy;
+		return new android.graphics.RectF(x + r[0] * scale, y + r[1] * scale, x + (r[0] + r[2]) * scale, y + (r[1] + r[3]) * scale);
 	}
 
 	/** v2.112: the floating buttons and the battery on C, moved by DX DY pixels (another window). */
@@ -1218,6 +1264,11 @@ final class WeatherView extends View {
 				Log.i(getContext(), "GEST", "glisare pe vremea de acum: ecranul " + (dx < 0 ? "următor" : "anterior"));
 				taps.onPage(dx < 0 ? 1 : -1);
 			}
+			return true;
+		}
+		// v2.353: the (?) of Farmer mode, over the page too.
+		if (screen.helpArea[2] > 0 && in(screen.helpArea, x, y)) {
+			taps.onHelp();
 			return true;
 		}
 		// v2.230: so does the "Earthquake" button.

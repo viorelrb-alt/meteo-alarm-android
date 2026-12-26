@@ -1,5 +1,6 @@
-Praegune versioon: v.2.352 · 26.12.2026
+Praegune versioon: v.2.353 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Nupp (?)|Igal põllumehe ekraanil; abi mahub alati ekraanile.
 »@parcel Fermieri juhend|Samm-sammuline simulatsioon; nupp (?) selgitab ekraani.
 »@parcel Haigusrisk kultuuri järgi|Kartulil, viinamarjal ja teraviljal on oma reeglid.
 »@parcel Täna põllul|Pritsimine, haigused, vesi ja ooteaeg ühel real.

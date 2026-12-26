@@ -1,5 +1,6 @@
-Trenutna različica: v.2.352 · 26.12.2026
+Trenutna različica: v.2.353 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Gumb (?)|Na vsakem zaslonu kmeta; pomoč gre vedno na zaslon.
 »@parcel Vadnica Fermier|Simulacija korak za korakom; gumb (?) razloži zaslon.
 »@parcel Tveganje za bolezni po kulturi|Krompir, vinska trta in žita imajo svoja pravila.
 »@parcel Danes na parceli|Škropljenje, bolezni, voda in karenca v eni vrstici.
