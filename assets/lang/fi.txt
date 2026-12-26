@@ -1266,7 +1266,7 @@ Orchard / vine	Hedelmätarha / viinitarha
 Other crops · in another season	Muut kasvit · muulla kaudella
 Outline on the map	Ääriviiva kartalla
 PDF report	PDF-raportti
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV tallentaa yhteenvedon, seuraavat 72 tuntia ja päivät Latauksiin.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV tallentaa yhteenvedon, seuraavat 72 tuntia ja päivät Latauksiin; PDF sisältää myös ruiskutuskirjanpidon.
 Preventive treatment before the wet spell, in a green window	Ennaltaehkäisevä käsittely ennen märkää jaksoa, vihreässä ikkunassa
 Protect young plants and sensitive crops; no treatments in the cold hours.	Suojaa nuoret kasvit ja herkät kasvustot; ei käsittelyjä kylminä tunteina.
 RH	RH
@@ -2671,3 +2671,11 @@ Critical stress	Kriittinen stressi
 estimate	arvio
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Arvioitu varasto on maahan jäänyt vesi 100 mm:stä: 28 päivää sitten se alkaa puolillaan, sitten joka päivä lisätään sade ja kastelusi ja vähennetään haihdunta, enemmän tai vähemmän kasvin vaiheen mukaan. Vähintään 50 % on hyvä, 25–50 % lievä stressi, alle 25 % kriittinen. Arvio ilman tietoja maaperästäsi: tarkista pellolla.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiraatio (ET0) ja kasvikertoimet (Kc) maan veden laskentaan.
+whole	koko
+Type	Tyyppi
+Dose	Annos
+Subparcel	Lohkon osa
+Date and time	Päivä ja kellonaika
+PHI (days)	Varoaika (pv)
+Weather at application	Sää levityksen aikana
+Treatment register	Ruiskutuskirjanpito

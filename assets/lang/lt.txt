@@ -1266,7 +1266,7 @@ Orchard / vine	Sodas / vynuogynas
 Other crops · in another season	Kitos kultūros · kitu sezonu
 Outline on the map	Kontūras žemėlapyje
 PDF report	PDF ataskaita
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV išsaugo santrauką, kitas 72 valandas ir dienas aplanke Atsisiuntimai.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV išsaugo santrauką, kitas 72 valandas ir dienas aplanke Atsisiuntimai; PDF faile yra ir purškimų žurnalas.
 Preventive treatment before the wet spell, in a green window	Prevencinis purškimas prieš drėgną laikotarpį, žaliame lange
 Protect young plants and sensitive crops; no treatments in the cold hours.	Saugokite jaunus augalus ir jautrias kultūras; nepurkškite šaltomis valandomis.
 RH	SD
@@ -2671,3 +2671,11 @@ Critical stress	Kritinis stresas
 estimate	įvertis
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Apskaičiuota atsarga – tai dirvoje likęs vanduo iš 100 mm: prieš 28 dienas pradedama nuo pusės, tada kasdien pridedamas lietus ir jūsų laistymas ir atimamas garavimas, daugiau ar mažiau pagal augalo tarpsnį. 50 % ir daugiau – optimalu, 25–50 % – lengvas stresas, mažiau nei 25 % – kritinis. Tai įvertis be duomenų apie jūsų dirvą: patikrinkite lauke.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiracija (ET0) ir augalų koeficientai (Kc) dirvos vandeniui.
+whole	visas
+Type	Tipas
+Dose	Dozė
+Subparcel	Sklypo dalis
+Date and time	Data ir laikas
+PHI (days)	Karencija (d.)
+Weather at application	Orai purškiant
+Treatment register	Purškimų žurnalas

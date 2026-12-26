@@ -1266,7 +1266,7 @@ Orchard / vine	Сад / виноградник
 Other crops · in another season	Інші культури · в інший сезон
 Outline on the map	Контур на мапі
 PDF report	Звіт PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV зберігає підсумок, наступні 72 години й дні в Завантаження.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV зберігає підсумок, наступні 72 години й дні в Завантаження; у PDF є і журнал обробок.
 Preventive treatment before the wet spell, in a green window	Профілактична обробка до вологого періоду, в зеленому вікні
 Protect young plants and sensitive crops; no treatments in the cold hours.	Захисти молоді рослини й чутливі культури; без обробок у холодні години.
 RH	ВВ
@@ -2671,3 +2671,11 @@ Critical stress	Критичний стрес
 estimate	оцінка
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Розрахунковий запас — це вода, що лишилася в ґрунті, зі 100 мм: 28 днів тому він починається з половини, потім щодня додаються дощ і ваш полив та віднімається випаровування, більше чи менше залежно від фази культури. 50 % і більше — оптимально, 25–50 % — легкий стрес, нижче 25 % — критичний. Це оцінка без даних про ваш ґрунт: перевірте в полі.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Евапотранспірація (ET0) і коефіцієнти культури (Kc) для води в ґрунті.
+whole	уся
+Type	Тип
+Dose	Доза
+Subparcel	Частина ділянки
+Date and time	Дата і час
+PHI (days)	Строк очікування (дні)
+Weather at application	Погода під час обробки
+Treatment register	Журнал обробок

@@ -1266,7 +1266,7 @@ Orchard / vine	Ġnien tal-frott / dwieli
 Other crops · in another season	Għelejjel oħra · fi staġun ieħor
 Outline on the map	Kontorn fuq il-mappa
 PDF report	Rapport PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV jissejvja s-sommarju, it-72 siegħa li ġejjin u l-jiem f'Downloads.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV jissejvja s-sommarju, it-72 siegħa li ġejjin u l-jiem f'Downloads; il-PDF fih ukoll ir-reġistru tat-trattamenti.
 Preventive treatment before the wet spell, in a green window	Trattament preventiv qabel il-perjodu mxarrab, f'tieqa ħadra
 Protect young plants and sensitive crops; no treatments in the cold hours.	Ipproteġi l-pjanti żgħar u l-uċuħ sensittivi; ebda trattament fis-sigħat kesħin.
 RH	UR
@@ -2671,3 +2671,11 @@ Critical stress	Stress kritiku
 estimate	stima
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Ir-riżerva stmata hija l-ilma li fadal fil-ħamrija, minn 100 mm: tibda nofsha mimlija 28 jum ilu, imbagħad kuljum iżżid ix-xita u t-tisqija tiegħek u tnaqqas l-evaporazzjoni, aktar jew inqas skont l-istadju tal-wiċċ tar-raba’. 50 % jew aktar huwa ottimali, 25–50 % stress ħafif, taħt 25 % kritiku. Hija stima mingħajr data dwar il-ħamrija tiegħek: iċċekkja fil-għalqa.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotraspirazzjoni (ET0) u koeffiċjenti tal-uċuħ (Kc), għall-ilma fil-ħamrija.
+whole	kollha
+Type	Tip
+Dose	Doża
+Subparcel	Sottoraba
+Date and time	Data u ħin
+PHI (days)	Perjodu (jiem)
+Weather at application	It-temp waqt l-applikazzjoni
+Treatment register	Reġistru tat-trattamenti

@@ -1266,7 +1266,7 @@ Orchard / vine	Úllord / fíonghort
 Other crops · in another season	Barra eile · i séasúr eile
 Outline on the map	Imlíne ar an léarscáil
 PDF report	Tuarascáil PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	Sábhálann PDF · CSV an achoimre, na 72 uair an chloig atá romhainn agus na laethanta in Íoslódálacha.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	Sábhálann PDF · CSV an achoimre, na 72 uair an chloig atá romhainn agus na laethanta in Íoslódálacha; tá clár na gcóireálacha sa PDF freisin.
 Preventive treatment before the wet spell, in a green window	Cóireáil choisctheach roimh an tréimhse fhliuch, i bhfuinneog ghlas
 Protect young plants and sensitive crops; no treatments in the cold hours.	Cosain plandaí óga agus barra íogaire; gan cóireálacha sna huaireanta fuara.
 RH	TC
@@ -2671,3 +2671,11 @@ Critical stress	Strus criticiúil
 estimate	meastachán
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Is é an cúlchiste measta an t-uisce atá fágtha san ithir, as 100 mm: tosaíonn sé leathlán 28 lá ó shin, ansin gach lá cuirtear leis an bháisteach agus d’uisciú agus baintear an ghalú, níos mó nó níos lú de réir chéim an bharra. Is é 50 % nó níos mó an rogha is fearr, 25–50 % strus éadrom, faoi 25 % criticiúil. Meastachán gan sonraí faoi d’ithir: seiceáil sa pháirc.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Galtrasghalú (ET0) agus comhéifeachtaí barr (Kc), don uisce san ithir.
+whole	iomlán
+Type	Cineál
+Dose	Dáileog
+Subparcel	Fo-ghort
+Date and time	Dáta agus am
+PHI (days)	Eatramh (laethanta)
+Weather at application	An aimsir le linn an spraeála
+Treatment register	Clár cóireálacha

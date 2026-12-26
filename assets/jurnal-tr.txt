@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.356 · 26.12.2026
+Geçerli sürüm: v.2.357 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel İlaçlama kaydı|İstatistik PDF raporu parselin tüm ilaçlamalarıyla biter.
 »@parcel Tahmini su rezervi|İstatistikler, Su ve Toprak: toprakta kalan su, ürünün dönemine ve sulamanıza göre gün gün.
 »@info Eğitim sayfayı kaydırır|Anlatılan bölüm, sayfa kaydırılmış olsa bile çerçevede tam görünür.
 »@info Üç bölümlü tanıtım|Widget'larla hava durumu, çiftçi modu ve navigasyon; (?) normal ekranlarda da var.

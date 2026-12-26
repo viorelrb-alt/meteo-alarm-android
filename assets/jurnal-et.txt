@@ -1,5 +1,6 @@
-Praegune versioon: v.2.356 · 26.12.2026
+Praegune versioon: v.2.357 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Taimekaitse päevik|Statistika PDF-aruanne lõpeb kõigi põllu töötlustega.
 »@parcel Hinnanguline veevaru|Statistikas, Vesi ja muld: mulda jäänud vesi päevade kaupa, kultuuri faasi ja teie kastmise järgi.
 »@info Õpetus liigutab lehte|Selgitatav osa on raamis tervikuna näha ka siis, kui leht oli keritud.
 »@info Tutvustus kolmes osas|Ilm koos vidinatega, põllumehe režiim ja navigeerimine; (?) ka tavalistel ekraanidel.

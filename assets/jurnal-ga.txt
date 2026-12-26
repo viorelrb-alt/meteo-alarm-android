@@ -1,5 +1,6 @@
-Leagan reatha: v.2.356 · 26.12.2026
+Leagan reatha: v.2.357 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Clár cóireálacha|Críochnaíonn tuarascáil PDF na Staitisticí le gach cóireáil ar an ngort.
 »@parcel Cúlchiste uisce measta|I Staitisticí, Uisce & Ithir: an t-uisce atá fágtha san ithir, lá i ndiaidh lae, de réir chéim an bharra agus d’uiscithe.
 »@info Bogann an rang teagaisc an leathanach|Feictear an chuid a mhínítear ina hiomláine sa fhráma, fiú má bhí an leathanach scrollaithe.
 »@info Teagaisc i dtrí chuid|Aimsir le widgets, mód feirmeora agus loingseoireacht; tá (?) ar na gnáthscáileáin freisin.

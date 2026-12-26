@@ -1266,7 +1266,7 @@ Orchard / vine	Pomar / vinha
 Other crops · in another season	Outras culturas · noutra época
 Outline on the map	Contorno no mapa
 PDF report	Relatório PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV guarda o resumo, as próximas 72 horas e os dias em Transferências.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV guarda o resumo, as próximas 72 horas e os dias em Transferências; o PDF inclui também o registo de tratamentos.
 Preventive treatment before the wet spell, in a green window	Tratamento preventivo antes do período húmido, numa janela verde
 Protect young plants and sensitive crops; no treatments in the cold hours.	Proteja as plantas jovens e as culturas sensíveis; sem tratamentos nas horas frias.
 RH	HR
@@ -2671,3 +2671,11 @@ Critical stress	Stress crítico
 estimate	estimativa
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	A reserva estimada é a água que fica no solo, de 100 mm: começa a meio há 28 dias e depois, cada dia, soma a chuva e a sua rega e subtrai a evaporação, mais ou menos conforme a fase da cultura. 50 % ou mais é ótimo, 25–50 % stress ligeiro, abaixo de 25 % crítico. É uma estimativa sem dados sobre o seu solo: confirme no campo.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiração (ET0) e coeficientes culturais (Kc), para a água no solo.
+whole	toda
+Type	Tipo
+Dose	Dose
+Subparcel	Subparcela
+Date and time	Data e hora
+PHI (days)	Intervalo (dias)
+Weather at application	Tempo na aplicação
+Treatment register	Registo de tratamentos

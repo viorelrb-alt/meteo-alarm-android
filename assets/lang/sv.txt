@@ -1266,7 +1266,7 @@ Orchard / vine	Fruktodling / vingård
 Other crops · in another season	Andra grödor · under en annan säsong
 Outline on the map	Kontur på kartan
 PDF report	PDF-rapport
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV sparar sammanfattningen, de kommande 72 timmarna och dagarna i Hämtade filer.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV sparar sammanfattningen, de kommande 72 timmarna och dagarna i Hämtade filer; PDF:en har också sprutjournalen.
 Preventive treatment before the wet spell, in a green window	Förebyggande behandling före den blöta perioden, i ett grönt fönster
 Protect young plants and sensitive crops; no treatments in the cold hours.	Skydda unga plantor och känsliga grödor; inga behandlingar under de kalla timmarna.
 RH	RF
@@ -2671,3 +2671,11 @@ Critical stress	Kritisk stress
 estimate	uppskattning
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Den beräknade reserven är vattnet som finns kvar i jorden, av 100 mm: den börjar halvfull för 28 dagar sedan, sedan läggs regnet och din bevattning till varje dag och avdunstningen dras ifrån, mer eller mindre efter grödans stadium. 50 % eller mer är optimalt, 25–50 % lätt stress, under 25 % kritiskt. En uppskattning utan uppgifter om din jord: kontrollera i fält.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiration (ET0) och grödkoefficienter (Kc), för vattnet i jorden.
+whole	hela
+Type	Typ
+Dose	Dos
+Subparcel	Delskifte
+Date and time	Datum och tid
+PHI (days)	Karenstid (dagar)
+Weather at application	Väder vid spridning
+Treatment register	Sprutjournal

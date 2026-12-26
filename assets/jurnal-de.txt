@@ -1,5 +1,6 @@
-Aktuelle Version: v.2.356 · 26.12.2026
+Aktuelle Version: v.2.357 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Spritztagebuch|Der PDF-Bericht aus den Statistiken endet mit allen Behandlungen des Schlags.
 »@parcel Geschätzter Wasservorrat|In Statistiken, Wasser & Boden: das im Boden verbliebene Wasser, Tag für Tag, je nach Stadium der Kultur und deiner Bewässerung.
 »@info Das Tutorial bewegt die Seite|Der erklärte Teil ist ganz im Rahmen zu sehen, auch wenn die Seite gescrollt war.
 »@info Tutorial in drei Teilen|Wetter mit Widgets, Landwirt-Modus und Navigation; (?) auch auf den normalen Bildschirmen.

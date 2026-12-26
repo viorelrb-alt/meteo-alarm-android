@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.356 · 26.12.2026
+Súčasná verzia: v.2.357 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Evidencia ošetrení|PDF zo Štatistík sa končí všetkými ošetreniami pozemku.
 »@parcel Odhad zásoby vody|V Štatistikách, Voda a pôda: voda, ktorá zostala v pôde, deň po dni, podľa fázy plodiny a vašej závlahy.
 »@info Sprievodca posúva stránku|Vysvetľovaná časť je v rámčeku celá, aj keď bola stránka posunutá.
 »@info Sprievodca v troch častiach|Počasie s widgetmi, režim farmára a navigácia; (?) aj na bežných obrazovkách.

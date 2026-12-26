@@ -1266,7 +1266,7 @@ Orchard / vine	Sadovnjak / vinograd
 Other crops · in another season	Druge kulture · v drugi sezoni
 Outline on the map	Obris na zemljevidu
 PDF report	Poročilo PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV shrani povzetek, naslednjih 72 ur in dneve v Prenose.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV shrani povzetek, naslednjih 72 ur in dneve v Prenose; PDF vsebuje tudi evidenco škropljenj.
 Preventive treatment before the wet spell, in a green window	Preventivno tretiranje pred vlažnim obdobjem, v zelenem oknu
 Protect young plants and sensitive crops; no treatments in the cold hours.	Zaščiti mlade rastline in občutljive kulture; brez tretiranja v hladnih urah.
 RH	RV
@@ -2671,3 +2671,11 @@ Critical stress	Kritičen stres
 estimate	ocena
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Ocenjena zaloga je voda, ki je ostala v tleh, od 100 mm: pred 28 dnevi se začne na polovici, nato vsak dan prišteje dež in vaše namakanje ter odšteje izhlapevanje, bolj ali manj glede na fazo posevka. 50 % ali več je optimalno, 25–50 % blag stres, pod 25 % kritično. To je ocena brez podatkov o vaših tleh: preverite na polju.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspiracija (ET0) in koeficienti rastlin (Kc) za vodo v tleh.
+whole	cela
+Type	Vrsta
+Dose	Odmerek
+Subparcel	Del parcele
+Date and time	Datum in ura
+PHI (days)	Karenca (dni)
+Weather at application	Vreme ob nanosu
+Treatment register	Evidenca škropljenj

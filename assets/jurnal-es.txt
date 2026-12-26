@@ -1,5 +1,6 @@
-Versión actual: v.2.356 · 26.12.2026
+Versión actual: v.2.357 · 26.12.2026
 » En resumen, lo que trae esta versión:
+»@parcel Registro de tratamientos|El informe PDF de Estadísticas termina con todos los tratamientos de la parcela.
 »@parcel Reserva de agua estimada|En Estadísticas, Agua y Suelo: el agua que queda en el suelo, día a día, según la fase del cultivo y tu riego.
 »@info El tutorial mueve la página|La parte explicada se ve entera en el marco, aunque la página estuviera desplazada.
 »@info Tutorial en tres partes|Tiempo con widgets, modo agricultor y navegación; el (?) también en las pantallas normales.

@@ -1266,7 +1266,7 @@ Orchard / vine	Sad / vinice
 Other crops · in another season	Jiné plodiny · v jiné sezóně
 Outline on the map	Obrys na mapě
 PDF report	Zpráva PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV uloží souhrn, příštích 72 hodin a dny do Stažených.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV uloží souhrn, příštích 72 hodin a dny do Stažených; v PDF je i evidence ošetření.
 Preventive treatment before the wet spell, in a green window	Preventivní ošetření před vlhkým obdobím, v zeleném okně
 Protect young plants and sensitive crops; no treatments in the cold hours.	Chraň mladé rostliny a citlivé plodiny; žádné ošetření v chladných hodinách.
 RH	RV
@@ -2671,3 +2671,11 @@ Critical stress	Kritický stres
 estimate	odhad
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Odhad zásoby je voda, která zůstala v půdě, ze 100 mm: před 28 dny začíná na polovině, pak každý den přičte déšť a vaši závlahu a odečte výpar, více či méně podle fáze plodiny. 50 % a více je optimum, 25–50 % mírný stres, pod 25 % kritický. Je to odhad bez údajů o vaší půdě: ověřte v poli.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspirace (ET0) a koeficienty plodin (Kc) pro vodu v půdě.
+whole	celý
+Type	Typ
+Dose	Dávka
+Subparcel	Část pozemku
+Date and time	Datum a čas
+PHI (days)	OL (dny)
+Weather at application	Počasí při aplikaci
+Treatment register	Evidence ošetření
