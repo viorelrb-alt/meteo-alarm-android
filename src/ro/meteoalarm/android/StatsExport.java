@@ -241,6 +241,7 @@ final class StatsExport {
 		para(info(), t, 9.5f, W - 2 * M, M);
 		para(made(), t, 8, W - 2 * M, M);
 		for (String g : gddLines()) para(g, t, 8, W - 2 * M, M);
+		history(); // at the top: what happened to the crops
 		y += 8;
 		float kw = 250;
 		for (String[] r : summary()) {
@@ -314,6 +315,62 @@ final class StatsExport {
 		y += size * 1.5f;
 		c.drawLine(M, y, W - M, y, l);
 		y += 3;
+	}
+
+	// --- What happened on the parcel, year by year (v2.363: only when a crop was lost) ------------
+
+	private void history() {
+		if (s.whole == null || s.cst == null) return;
+		String only = s.sub >= 0 ? String.valueOf(s.cst.subs.get(s.sub).code) : "";
+		List<Crops.Ev> evs = new ArrayList<Crops.Ev>();
+		boolean lost = false;
+		java.util.Map<String, Crops.Ev> sown = new java.util.HashMap<String, Crops.Ev>();
+		for (Crops.Ev e : CropStore.events(ctx, s.whole.id)) {
+			if (only.length() > 0 && e.where.length() > 0 && !e.where.equals(only)) continue;
+			if (!e.kind.equals(Crops.SOW) && !e.kind.equals(Crops.HARVEST) && !e.kind.equals(Crops.LOST)) continue;
+			lost |= e.kind.equals(Crops.LOST);
+			// a sowing date corrected writes a second "sown": the last one written stands
+			if (e.kind.equals(Crops.SOW)) {
+				Crops.Ev old = sown.get(e.where);
+				if (old != null && old.get("crop").equals(e.get("crop"))) {
+					if (old.at > e.at) continue;
+					evs.remove(old);
+				}
+				sown.put(e.where, e);
+			} else if (Crops.ends(e)) sown.remove(e.where);
+			evs.add(e);
+		}
+		if (!lost) return;
+		y += 8;
+		room(60);
+		para(Tr.t("Crops, year by year", "Culturile, pe ani").toUpperCase(Locale.getDefault()), b, 10.5f, pw - 2 * M, M);
+		String year = "";
+		for (Crops.Ev e : evs) {
+			if (year.length() == 0 || !e.date.startsWith(year)) {
+				year = e.date.substring(0, 4);
+				y += 4;
+				room(30);
+				para(year, b, 9.5f, pw - 2 * M, M);
+			}
+			String crop = e.get("crop");
+			Agro.Crop c = Agro.crop(crop);
+			StringBuilder line = new StringBuilder(date(e.date)).append(" · ");
+			line.append(c != null ? c.name() : crop);
+			if (e.get("variety").length() > 0) line.append(" (").append(e.get("variety")).append(")");
+			if (e.where.length() > 0) line.append(" · ").append(Crops.code(s.whole.name, e.where.charAt(0), true));
+			if (e.kind.equals(Crops.SOW)) line.append(" · ").append(Tr.t("sown", "semănat"));
+			else if (e.kind.equals(Crops.HARVEST)) {
+				line.append(" · ").append(Tr.t("harvested", "recoltat"));
+				if (!Double.isNaN(e.num("tha"))) line.append(" · ").append(Crops.num(e.num("tha")).replace('.', Tr.dot())).append(" t/ha");
+			} else {
+				double pct = e.num("pct");
+				line.append(" · ").append(Tr.t("CROP LOST", "CULTURĂ PIERDUTĂ")).append(" · ").append(pct >= 100 ? Tr.t("all", "tot") : Crops.num(pct).replace('.', Tr.dot()) + "%")
+						.append(" · ").append(Crops.causeName(e.get("cause")));
+				if (!Double.isNaN(e.num("ha"))) line.append(" · ").append(Crops.num(e.num("ha")).replace('.', Tr.dot())).append(" ha");
+			}
+			if (e.get("note").length() > 0) line.append(" · ").append(e.get("note"));
+			para(line.toString(), e.kind.equals(Crops.LOST) ? b : t, 9, pw - 2 * M, M);
+		}
 	}
 
 	// --- The treatment register (v2.357) ---------------------------------------------------------

@@ -1,5 +1,7 @@
-Obecna wersja: v.2.363 · 26.12.2026
+Obecna wersja: v.2.364 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Uprawa stracona|Data, przyczyna i ile; zostaje w Sezonach i w PDF.
+»@log Dziennik|Przechowuje ostatnie 30 dni.
 »@parcel Wybór działek|Lista z polami wyboru, która nie przesuwa się przy zaznaczaniu.
 »@parcel Eksport wszystkiego|Wszystkie dane działki jako tabele dla Excela, w jednym archiwum.
 »@parcel Kopie bez wybierania folderu|Aplikacja przechowuje je sama i pokazuje przy przywracaniu.

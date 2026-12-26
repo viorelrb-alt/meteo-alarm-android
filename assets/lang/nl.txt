@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Na een update gaan al bekeken fouten en waarschuwingen (ouder dan de update of de laatste keer Verzenden of Opslaan) naar een eigen sectie en worden ze niet geteld.
 The servers are not answering, trying again in 3 minutes	De servers reageren niet, nieuwe poging over 3 minuten
 Warnings valid as of	Waarschuwingen geldig om
-Everything the app did in the last 14 days; errors stay longer.	Alles wat de app de afgelopen 14 dagen deed; fouten blijven langer.
-last 14 days, for troubleshooting	laatste 14 dagen, voor het oplossen van problemen
-It keeps the last 14 days; errors stay longer.	Ze bewaart de laatste 14 dagen; fouten blijven langer.
+Everything the app did in the last 30 days; errors stay longer.	Alles wat de app de afgelopen 30 dagen deed; fouten blijven langer.
+last 30 days, for troubleshooting	laatste 30 dagen, voor het oplossen van problemen
+It keeps the last 30 days; errors stay longer.	Ze bewaart de laatste 30 dagen; fouten blijven langer.
 The window shows the latest part; Share and Save give the whole log.	Het venster toont het laatste deel; Delen en Opslaan geven het hele logboek.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-regels vergelijken de nieuwe MeteoAlarm-dienst met die in gebruik; het scherm gebruikt hem nog niet.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd.
@@ -2809,3 +2809,37 @@ Which parcels	Welke percelen
 All parcels	Alle percelen
 Done · {1} chosen	Klaar · {1} gekozen
 Choose at least one parcel	Kies minstens één perceel
+Crop lost	Gewas verloren
+Date of the loss	Datum van het verlies
+Cause	Oorzaak
+How much was lost	Hoeveel ging verloren
+Percent lost	Verloren percentage
+Area affected	Getroffen oppervlakte
+A part	Een deel
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Het verlies komt in de geschiedenis van het perceel. De boomgaard of wijngaard blijft op het perceel.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Het verlies komt in de geschiedenis van het perceel. Is alles verloren, dan kun je opnieuw zaaien of het veld vrij laten; bij een deel gaat het gewas door.
+Choose the cause	Kies de oorzaak
+Write a percent from 1 to 100	Vul een percentage van 1 tot 100 in
+The date is before the sowing	De datum ligt vóór het zaaien
+Sow again?	Opnieuw zaaien?
+Choose the new crop now, or leave the field free.	Kies nu het nieuwe gewas of laat het veld vrij.
+Sow again	Opnieuw zaaien
+Leave it free	Vrij laten
+all	alles
+lost	verloren
+in the field	op het veld
+lost on 	verloren op 
+loss on 	verlies op 
+lost 	verloren 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	GEWAS VERLOREN, op de kaart van het gewas: datum, oorzaak en hoeveel verloren ging, alles of een deel. Na totaal verlies opnieuw zaaien of het veld vrij laten; na een deel gaat het gewas door. Zichtbaar in Seizoenen, in de PDF en in Alles exporteren.
+Crops, year by year	Gewassen per jaar
+sown	gezaaid
+harvested	geoogst
+CROP LOST	GEWAS VERLOREN
+drought	droogte
+waterlogging	wateroverlast
+disease or pests	ziekte of plagen
+other cause	andere oorzaak
+Area affected, ha	Getroffen oppervlakte, ha
+Cause of the loss	Oorzaak van het verlies
+Lost, %	Verloren, %

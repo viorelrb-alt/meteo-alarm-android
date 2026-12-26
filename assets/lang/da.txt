@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Efter en opdatering flyttes fejl og advarsler, der allerede er gennemgået (ældre end opdateringen eller den sidste Send eller Gem), til et afsnit for sig og tælles ikke.
 The servers are not answering, trying again in 3 minutes	Serverne svarer ikke, prøver igen om 3 minutter
 Warnings valid as of	Varsler gyldige fra kl.
-Everything the app did in the last 14 days; errors stay longer.	Alt, hvad appen har gjort de seneste 14 dage; fejl gemmes længere.
-last 14 days, for troubleshooting	seneste 14 dage, til fejlfinding
-It keeps the last 14 days; errors stay longer.	Gemmer de seneste 14 dage; fejl gemmes længere.
+Everything the app did in the last 30 days; errors stay longer.	Alt, hvad appen har gjort de seneste 30 dage; fejl gemmes længere.
+last 30 days, for troubleshooting	seneste 30 dage, til fejlfinding
+It keeps the last 30 days; errors stay longer.	Gemmer de seneste 30 dage; fejl gemmes længere.
 The window shows the latest part; Share and Save give the whole log.	Vinduet viser den seneste del; Del og Gem giver hele loggen.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-linjer sammenligner den nye MeteoAlarm-tjeneste med den, der bruges; skærmen bruger den ikke endnu.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter.
@@ -2809,3 +2809,37 @@ Which parcels	Hvilke marker
 All parcels	Alle marker
 Done · {1} chosen	Færdig · {1} valgt
 Choose at least one parcel	Vælg mindst én mark
+Crop lost	Afgrøde tabt
+Date of the loss	Dato for tabet
+Cause	Årsag
+How much was lost	Hvor meget gik tabt
+Percent lost	Tabt procent
+Area affected	Berørt areal
+A part	En del
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Tabet skrives i markens historik. Frugtplantagen eller vinmarken bliver på marken.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Tabet skrives i markens historik. Er alt tabt, kan du så igen eller lade marken stå fri; er kun en del tabt, fortsætter afgrøden.
+Choose the cause	Vælg årsagen
+Write a percent from 1 to 100	Skriv en procent fra 1 til 100
+The date is before the sowing	Datoen ligger før såningen
+Sow again?	Så igen?
+Choose the new crop now, or leave the field free.	Vælg den nye afgrøde nu, eller lad marken stå fri.
+Sow again	Så igen
+Leave it free	Lad stå fri
+all	alt
+lost	tabt
+in the field	i marken
+lost on 	tabt den 
+loss on 	tab den 
+lost 	tabt 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	AFGRØDE TABT, på afgrødens kort: dato, årsag og hvor meget der gik tabt, alt eller en del. Efter totalt tab kan du så igen eller lade marken stå fri; efter en del fortsætter afgrøden. Vises i Sæsoner, i PDF'en og i Eksportér alt.
+Crops, year by year	Afgrøder år for år
+sown	sået
+harvested	høstet
+CROP LOST	AFGRØDE TABT
+drought	tørke
+waterlogging	vandmætning
+disease or pests	sygdom eller skadedyr
+other cause	anden årsag
+Area affected, ha	Berørt areal, ha
+Cause of the loss	Årsag til tabet
+Lost, %	Tabt, %

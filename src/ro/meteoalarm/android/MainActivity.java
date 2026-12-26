@@ -1436,11 +1436,19 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				}
 
 				public View crops(Parcels.Parcel q, android.widget.FrameLayout root) {
-					if (statsCrops == null) statsCrops = new CropUi(MainActivity.this, new UiKit(MainActivity.this, s.dark), new Runnable() {
-						public void run() {
-							refreshStats();
-						}
-					});
+					if (statsCrops == null) {
+						statsCrops = new CropUi(MainActivity.this, new UiKit(MainActivity.this, s.dark), new Runnable() {
+							public void run() {
+								refreshStats();
+							}
+						});
+						statsCrops.resow = new CropUi.Resow() {
+							public void resow(Parcels.Parcel p, char code) {
+								startActivityForResult(new Intent(MainActivity.this, FarmActivity.class).putExtra("dark", s.dark).putExtra("open", "edit").putExtra("id", p.id)
+										.putExtra("resow", String.valueOf(code)), REQ_PARCELS);
+							}
+						};
+					}
 					return statsCrops.block(q, root);
 				}
 
@@ -5760,7 +5768,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.steps(mini("farm"), Tr.t("Parcel page: crops", "Pagina parcelei: culturi"), Tr.t("CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.",
 				"CULTURA ACTUALĂ: câte o casetă pentru fiecare subparcelă, cu faza, bara sezonului și recolta estimată.") + " " + Tr.t("Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.",
 				"Creion › Maturitate: timpurie, semitimpurie sau tardivă. Estimarea recoltei folosește și temperaturile parcelei, pentru o lună cu cel puțin 20 de zile păstrate.") + " " + Tr.t("TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.",
-				"AZI, pe fiecare parcelă: un rând cu stropitul, riscul de boală, apa (7 zile) și timpul de pauză; verde, galben sau roșu după cel mai rău.") + " " + Tr.t("DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.",
+				"AZI, pe fiecare parcelă: un rând cu stropitul, riscul de boală, apa (7 zile) și timpul de pauză; verde, galben sau roșu după cel mai rău.") + " " + Tr.t("CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.",
+				"CULTURĂ PIERDUTĂ, în caseta culturii: data, motivul și cât s-a pierdut, tot sau o parte. Dacă s-a pierdut tot, reînsămânțezi sau lași terenul liber; dacă doar o parte, cultura continuă. Apare la Sezoane, în PDF și în Export tot.") + " " + Tr.t("DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.",
 				"RISC DE BOALĂ: cartoful, via, grâul, orzul și triticale au o regulă proprie (estimare, de verificat cu un agronom); celelalte culturi folosesc orele cu frunza udă."),
 				new android.graphics.Bitmap[] { mini("chart"), mini("rain"), mini("check"), mini("soil"), glyph("pencil"), mini("log") },
 				new String[] {
@@ -5888,7 +5897,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						"Erori numără doar erorile reale încă nerezolvate; cele rezolvate trec într-o zonă separată, la sfârșitul jurnalului, iar problemele rețelei sunt avertizări.") + " "
 				+ Tr.t("After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.",
 						"După o actualizare, erorile și avertizările deja analizate (mai vechi decât actualizarea sau decât ultima Trimitere ori Salvare) trec într-o zonă separată și nu se numără.") + " "
-				+ Tr.t("It keeps the last 14 days; errors stay longer.", "Păstrează ultimele 14 zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile.") + " "
+				+ Tr.t("It keeps the last 30 days; errors stay longer.", "Păstrează ultimele 30 de zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile.") + " "
 				+ Tr.t("The window shows the latest part; Share and Save give the whole log.", "Fereastra arată ultima parte; Trimite și Salvează dau tot jurnalul.") + " "
 				+ Tr.t("TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.", "Rândurile TEST compară noul serviciu MeteoAlarm cu cel folosit; ecranul nu-l folosește încă.") + " "
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));

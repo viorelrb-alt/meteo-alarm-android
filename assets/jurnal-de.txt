@@ -1,5 +1,7 @@
-Aktuelle Version: v.2.363 · 26.12.2026
+Aktuelle Version: v.2.364 · 26.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Kultur verloren|Datum, Ursache und Ausmaß; bleibt unter Saisons und im PDF.
+»@log Protokoll|Behält die letzten 30 Tage.
 »@parcel Parzellen wählen|Eine Liste mit Häkchen, die beim Antippen stehen bleibt.
 »@parcel Alles exportieren|Alle Daten einer Parzelle als Tabellen für Excel in einem Archiv.
 »@parcel Kopien ohne Ordnerwahl|Die App bewahrt sie selbst auf und zeigt sie beim Wiederherstellen.

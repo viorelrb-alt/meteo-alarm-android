@@ -1,5 +1,7 @@
-Nykyinen versio: v.2.363 · 26.12.2026
+Nykyinen versio: v.2.364 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Kasvusto menetetty|Päivä, syy ja määrä; säilyy Kausissa ja PDF:ssä.
+»@log Loki|Säilyttää viimeiset 30 päivää.
 »@parcel Lohkojen valinta|Rastilista, joka pysyy paikallaan valittaessa.
 »@parcel Vie kaikki|Lohkon kaikki tiedot Excel-taulukoina yhdessä arkistossa.
 »@parcel Kopiot ilman kansion valintaa|Sovellus säilyttää ne itse ja näyttää palautettaessa.

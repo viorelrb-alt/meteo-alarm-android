@@ -1,5 +1,7 @@
-Trenutačna verzija: v.2.363 · 26.12.2026
+Trenutačna verzija: v.2.364 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Izgubljen usjev|Datum, uzrok i koliko; ostaje u Sezonama i u PDF-u.
+»@log Dnevnik|Čuva zadnjih 30 dana.
 »@parcel Odabir parcela|Popis s kvačicama koji se pri odabiru ne pomiče.
 »@parcel Izvoz svega|Svi podaci parcele kao tablice za Excel, u jednoj arhivi.
 »@parcel Kopije bez odabira mape|Aplikacija ih sama čuva i prikazuje pri vraćanju.

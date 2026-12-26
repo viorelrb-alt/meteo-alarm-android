@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po posodobitvi se že pregledane napake in opozorila (starejša od posodobitve ali zadnjega Pošiljanja ali Shranjevanja) premaknejo v poseben razdelek in se ne štejejo.
 The servers are not answering, trying again in 3 minutes	Strežniki ne odgovarjajo, ponoven poskus čez 3 minute
 Warnings valid as of	Opozorila veljajo ob
-Everything the app did in the last 14 days; errors stay longer.	Vse, kar je aplikacija počela zadnjih 14 dni; napake ostanejo dlje.
-last 14 days, for troubleshooting	zadnjih 14 dni, za odpravljanje težav
-It keeps the last 14 days; errors stay longer.	Hrani zadnjih 14 dni; napake ostanejo dlje.
+Everything the app did in the last 30 days; errors stay longer.	Vse, kar je aplikacija počela zadnjih 30 dni; napake ostanejo dlje.
+last 30 days, for troubleshooting	zadnjih 30 dni, za odpravljanje težav
+It keeps the last 30 days; errors stay longer.	Hrani zadnjih 30 dni; napake ostanejo dlje.
 The window shows the latest part; Share and Save give the whole log.	Okno prikazuje zadnji del; Deli in Shrani dasta ves dnevnik.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Vrstice TEST primerjajo novo storitev MeteoAlarm s tisto, ki je v uporabi; zaslon je še ne uporablja.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Če MeteoAlarm ne odgovarja, ostanejo zadnja dobra opozorila in se čez 3 minute znova zahtevajo.
@@ -2809,3 +2809,37 @@ Which parcels	Katere parcele
 All parcels	Vse parcele
 Done · {1} chosen	Končano · izbranih {1}
 Choose at least one parcel	Izberite vsaj eno parcelo
+Crop lost	Izgubljen posevek
+Date of the loss	Datum izgube
+Cause	Vzrok
+How much was lost	Koliko je bilo izgubljeno
+Percent lost	Izgubljeni odstotek
+Area affected	Prizadeta površina
+A part	Del
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Izguba se vpiše v zgodovino parcele. Sadovnjak ali vinograd ostane na parceli.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Izguba se vpiše v zgodovino parcele. Če je izgubljeno vse, lahko sejete znova ali pustite njivo prosto; če le del, posevek raste naprej.
+Choose the cause	Izberite vzrok
+Write a percent from 1 to 100	Vnesite odstotek od 1 do 100
+The date is before the sowing	Datum je pred setvijo
+Sow again?	Sejati znova?
+Choose the new crop now, or leave the field free.	Izberite zdaj nov posevek ali pustite njivo prosto.
+Sow again	Sej znova
+Leave it free	Pusti prosto
+all	vse
+lost	izgubljen
+in the field	na njivi
+lost on 	izgubljen 
+loss on 	izguba 
+lost 	izgubljen 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	IZGUBLJEN POSEVEK, na kartici posevka: datum, vzrok in koliko je bilo izgubljeno, vse ali del. Po popolni izgubi sejte znova ali pustite njivo prosto; po delni posevek raste naprej. Vidno v: Sezone, v PDF in v: Izvozi vse.
+Crops, year by year	Posevki po letih
+sown	posejano
+harvested	požeto
+CROP LOST	IZGUBLJEN POSEVEK
+drought	suša
+waterlogging	zastajanje vode
+disease or pests	bolezen ali škodljivci
+other cause	drug vzrok
+Area affected, ha	Prizadeta površina, ha
+Cause of the loss	Vzrok izgube
+Lost, %	Izgubljeno, %

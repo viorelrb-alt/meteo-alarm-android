@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Μετά από ενημέρωση, τα σφάλματα και οι προειδοποιήσεις που έχουν ήδη εξεταστεί (παλαιότερα από την ενημέρωση ή από την τελευταία Αποστολή ή Αποθήκευση) πηγαίνουν σε δική τους ενότητα και δεν μετρούνται.
 The servers are not answering, trying again in 3 minutes	Οι διακομιστές δεν απαντούν, νέα προσπάθεια σε 3 λεπτά
 Warnings valid as of	Προειδοποιήσεις ισχύουν από
-Everything the app did in the last 14 days; errors stay longer.	Ό,τι έκανε η εφαρμογή τις τελευταίες 14 ημέρες· τα σφάλματα μένουν περισσότερο.
-last 14 days, for troubleshooting	τελευταίες 14 ημέρες, για αντιμετώπιση προβλημάτων
-It keeps the last 14 days; errors stay longer.	Κρατά τις τελευταίες 14 ημέρες· τα σφάλματα μένουν περισσότερο.
+Everything the app did in the last 30 days; errors stay longer.	Ό,τι έκανε η εφαρμογή τις τελευταίες 30 ημέρες· τα σφάλματα μένουν περισσότερο.
+last 30 days, for troubleshooting	τελευταίες 30 ημέρες, για αντιμετώπιση προβλημάτων
+It keeps the last 30 days; errors stay longer.	Κρατά τις τελευταίες 30 ημέρες· τα σφάλματα μένουν περισσότερο.
 The window shows the latest part; Share and Save give the whole log.	Το παράθυρο δείχνει το τελευταίο μέρος· το Κοινοποίηση και το Αποθήκευση δίνουν ολόκληρο το αρχείο.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Οι γραμμές TEST συγκρίνουν τη νέα υπηρεσία MeteoAlarm με αυτήν που χρησιμοποιείται· η οθόνη δεν τη χρησιμοποιεί ακόμη.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Αν το MeteoAlarm δεν απαντά, μένουν οι τελευταίες καλές προειδοποιήσεις και ζητούνται ξανά σε 3 λεπτά.
@@ -2809,3 +2809,37 @@ Which parcels	Ποια αγροτεμάχια
 All parcels	Όλα τα αγροτεμάχια
 Done · {1} chosen	Έτοιμο · {1} επιλεγμένα
 Choose at least one parcel	Επιλέξτε τουλάχιστον ένα αγροτεμάχιο
+Crop lost	Χαμένη καλλιέργεια
+Date of the loss	Ημερομηνία απώλειας
+Cause	Αιτία
+How much was lost	Πόσο χάθηκε
+Percent lost	Ποσοστό απώλειας
+Area affected	Πληγείσα έκταση
+A part	Ένα μέρος
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Η απώλεια καταγράφεται στο ιστορικό του αγροτεμαχίου. Ο οπωρώνας ή ο αμπελώνας παραμένει.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Η απώλεια καταγράφεται στο ιστορικό του αγροτεμαχίου. Αν χάθηκαν όλα, μπορείτε να σπείρετε ξανά ή να αφήσετε το χωράφι ελεύθερο· αν μόνο ένα μέρος, η καλλιέργεια συνεχίζεται.
+Choose the cause	Επιλέξτε αιτία
+Write a percent from 1 to 100	Γράψτε ποσοστό από 1 έως 100
+The date is before the sowing	Η ημερομηνία είναι πριν από τη σπορά
+Sow again?	Να σπείρετε ξανά;
+Choose the new crop now, or leave the field free.	Επιλέξτε τώρα τη νέα καλλιέργεια ή αφήστε το χωράφι ελεύθερο.
+Sow again	Νέα σπορά
+Leave it free	Να μείνει ελεύθερο
+all	όλα
+lost	χάθηκε
+in the field	στο χωράφι
+lost on 	χάθηκε στις 
+loss on 	απώλεια στις 
+lost 	χάθηκε 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	ΧΑΜΕΝΗ ΚΑΛΛΙΕΡΓΕΙΑ, στην κάρτα της καλλιέργειας: ημερομηνία, αιτία και πόσο χάθηκε, όλα ή μέρος. Μετά από ολική απώλεια σπείρτε ξανά ή αφήστε το χωράφι ελεύθερο· μετά από μερική η καλλιέργεια συνεχίζεται. Φαίνεται σε: Περίοδοι, στο PDF και σε: Εξαγωγή όλων.
+Crops, year by year	Καλλιέργειες ανά έτος
+sown	σπάρθηκε
+harvested	συγκομίστηκε
+CROP LOST	ΧΑΜΕΝΗ ΚΑΛΛΙΕΡΓΕΙΑ
+drought	ξηρασία
+waterlogging	κατάκλυση
+disease or pests	ασθένεια ή παράσιτα
+other cause	άλλη αιτία
+Area affected, ha	Πληγείσα έκταση, ha
+Cause of the loss	Αιτία απώλειας
+Lost, %	Απώλεια, %

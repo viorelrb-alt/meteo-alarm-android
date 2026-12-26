@@ -1038,6 +1038,17 @@ final class EditPage {
 		return t;
 	}
 
+	/** v2.363: after a lost crop: the crop list of subparcel CODE, then its sowing date. */
+	void resow(char code) {
+		ro.meteoalarm.android.core.Crops.Sub u = st.sub(code);
+		if (u == null) return;
+		cs = u;
+		thenDate = true;
+		picker();
+	}
+
+	private boolean thenDate;
+
 	private void choose(String crop, int type) {
 		if (!cs.crop.equals(crop)) cs.mat = 1;
 		cs.crop = crop;
@@ -1045,6 +1056,10 @@ final class EditPage {
 		Log.i(a, "FERMIER", "cultura aleasă: " + crop + " (tip " + type + ")" + (st.split() ? " pe " + cs.code : ""));
 		closeSheet();
 		draw();
+		if (thenDate) {
+			thenDate = false;
+			pickDate();
+		}
 	}
 
 	boolean closeSheet() {

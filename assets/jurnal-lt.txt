@@ -1,5 +1,7 @@
-Dabartinė versija: v.2.363 · 26.12.2026
+Dabartinė versija: v.2.364 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Pasėlis prarastas|Data, priežastis ir kiek; lieka Sezonuose ir PDF.
+»@log Žurnalas|Saugo paskutines 30 dienų.
 »@parcel Sklypų pasirinkimas|Sąrašas su varnelėmis, kuris žymint nejuda.
 »@parcel Eksportuoti viską|Visi sklypo duomenys kaip „Excel“ lentelės viename archyve.
 »@parcel Kopijos nesirenkant aplanko|Programėlė jas saugo pati ir parodo atkuriant.

@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Pēc atjaunināšanas jau pārbaudītās kļūdas un brīdinājumi (vecāki par atjauninājumu vai pēdējo Sūtīšanu vai Saglabāšanu) pāriet atsevišķā sadaļā un netiek skaitīti.
 The servers are not answering, trying again in 3 minutes	Serveri neatbild, mēģināsim vēlreiz pēc 3 minūtēm
 Warnings valid as of	Brīdinājumi derīgi no
-Everything the app did in the last 14 days; errors stay longer.	Viss, ko lietotne darījusi pēdējās 14 dienās; kļūdas paliek ilgāk.
-last 14 days, for troubleshooting	pēdējās 14 dienas, problēmu novēršanai
-It keeps the last 14 days; errors stay longer.	Glabā pēdējās 14 dienas; kļūdas paliek ilgāk.
+Everything the app did in the last 30 days; errors stay longer.	Viss, ko lietotne darījusi pēdējās 30 dienās; kļūdas paliek ilgāk.
+last 30 days, for troubleshooting	pēdējās 30 dienas, problēmu novēršanai
+It keeps the last 30 days; errors stay longer.	Glabā pēdējās 30 dienas; kļūdas paliek ilgāk.
 The window shows the latest part; Share and Save give the whole log.	Logā redzama pēdējā daļa; Kopīgot un Saglabāt dod visu žurnālu.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST rindas salīdzina jauno MeteoAlarm pakalpojumu ar izmantoto; ekrāns to vēl neizmanto.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm.
@@ -2809,3 +2809,37 @@ Which parcels	Kuri lauki
 All parcels	Visi lauki
 Done · {1} chosen	Gatavs · izvēlēti {1}
 Choose at least one parcel	Izvēlieties vismaz vienu lauku
+Crop lost	Kultūra zaudēta
+Date of the loss	Zaudējuma datums
+Cause	Cēlonis
+How much was lost	Cik daudz zaudēts
+Percent lost	Zaudētie procenti
+Area affected	Skartā platība
+A part	Daļa
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Zaudējums tiek ierakstīts lauka vēsturē. Augļu dārzs vai vīnogulājs paliek laukā.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Zaudējums tiek ierakstīts lauka vēsturē. Ja zaudēts viss, varat sēt no jauna vai atstāt lauku brīvu; ja tikai daļa, kultūra turpinās.
+Choose the cause	Izvēlieties cēloni
+Write a percent from 1 to 100	Ierakstiet procentus no 1 līdz 100
+The date is before the sowing	Datums ir pirms sējas
+Sow again?	Sēt no jauna?
+Choose the new crop now, or leave the field free.	Izvēlieties jauno kultūru tagad vai atstājiet lauku brīvu.
+Sow again	Sēt no jauna
+Leave it free	Atstāt brīvu
+all	viss
+lost	zaudēta
+in the field	laukā
+lost on 	zaudēta 
+loss on 	zaudējums 
+lost 	zaudēta 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	KULTŪRA ZAUDĒTA, kultūras kartītē: datums, cēlonis un cik zaudēts, viss vai daļa. Pēc pilnīga zaudējuma sējiet no jauna vai atstājiet lauku brīvu; pēc daļēja kultūra turpinās. Redzams: Sezonas, PDF un Eksportēt visu.
+Crops, year by year	Kultūras pa gadiem
+sown	iesēts
+harvested	novākts
+CROP LOST	KULTŪRA ZAUDĒTA
+drought	sausums
+waterlogging	pārmitrība
+disease or pests	slimība vai kaitēkļi
+other cause	cits cēlonis
+Area affected, ha	Skartā platība, ha
+Cause of the loss	Zaudējuma cēlonis
+Lost, %	Zaudēts, %

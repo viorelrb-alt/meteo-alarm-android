@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	След актуализация вече прегледаните грешки и предупреждения (по-стари от актуализацията или от последното Изпращане или Запазване) отиват в отделен раздел и не се броят.
 The servers are not answering, trying again in 3 minutes	Сървърите не отговарят, ще опитаме отново след 3 минути
 Warnings valid as of	Предупреждения, валидни към
-Everything the app did in the last 14 days; errors stay longer.	Всичко, което приложението е правило през последните 14 дни; грешките се пазят по-дълго.
-last 14 days, for troubleshooting	последните 14 дни, за отстраняване на проблеми
-It keeps the last 14 days; errors stay longer.	Пази последните 14 дни; грешките се пазят по-дълго.
+Everything the app did in the last 30 days; errors stay longer.	Всичко, което приложението е правило през последните 30 дни; грешките се пазят по-дълго.
+last 30 days, for troubleshooting	последните 30 дни, за отстраняване на проблеми
+It keeps the last 30 days; errors stay longer.	Пази последните 30 дни; грешките се пазят по-дълго.
 The window shows the latest part; Share and Save give the whole log.	Прозорецът показва последната част; „Изпрати“ и „Запази“ дават целия дневник.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Редовете TEST сравняват новата услуга на MeteoAlarm с използваната; екранът още не я ползва.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ако MeteoAlarm не отговаря, последните добри предупреждения остават и се искат отново след 3 минути.
@@ -2809,3 +2809,37 @@ Which parcels	Кои парцели
 All parcels	Всички парцели
 Done · {1} chosen	Готово · избрани {1}
 Choose at least one parcel	Изберете поне един парцел
+Crop lost	Загубена култура
+Date of the loss	Дата на загубата
+Cause	Причина
+How much was lost	Колко е загубено
+Percent lost	Загубен процент
+Area affected	Засегната площ
+A part	Част
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Загубата се записва в историята на парцела. Овощната градина или лозето остава на парцела.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Загубата се записва в историята на парцела. Ако е загубено всичко, можете да засеете отново или да оставите полето свободно; ако само част, културата продължава.
+Choose the cause	Изберете причина
+Write a percent from 1 to 100	Въведете процент от 1 до 100
+The date is before the sowing	Датата е преди сеитбата
+Sow again?	Да засея ли отново?
+Choose the new crop now, or leave the field free.	Изберете сега новата култура или оставете полето свободно.
+Sow again	Засей отново
+Leave it free	Остави свободно
+all	всичко
+lost	загубена
+in the field	на полето
+lost on 	загубена на 
+loss on 	загуба на 
+lost 	загубена 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	ЗАГУБЕНА КУЛТУРА, в картата на културата: дата, причина и колко е загубено, всичко или част. След пълна загуба засейте отново или оставете полето свободно; след частична културата продължава. Вижда се в Сезони, в PDF и в Експорт на всичко.
+Crops, year by year	Културите по години
+sown	засята
+harvested	прибрана
+CROP LOST	ЗАГУБЕНА КУЛТУРА
+drought	суша
+waterlogging	преовлажняване
+disease or pests	болест или вредители
+other cause	друга причина
+Area affected, ha	Засегната площ, ha
+Cause of the loss	Причина за загубата
+Lost, %	Загубено, %

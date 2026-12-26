@@ -1,5 +1,7 @@
-Huidige versie: v.2.363 · 26.12.2026
+Huidige versie: v.2.364 · 26.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Gewas verloren|Datum, oorzaak en hoeveel; blijft in Seizoenen en in de PDF.
+»@log Logboek|Bewaart de laatste 30 dagen.
 »@parcel Percelen kiezen|Een lijst met vinkjes die blijft staan als je aanvinkt.
 »@parcel Alles exporteren|Alle gegevens van het perceel als tabellen voor Excel, in één archief.
 »@parcel Kopieën zonder map te kiezen|De app bewaart ze zelf en toont ze bij het terugzetten.

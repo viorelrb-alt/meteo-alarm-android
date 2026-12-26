@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Nach einem Update kommen bereits geprüfte Fehler und Warnungen (älter als das Update oder als das letzte Senden oder Speichern) in einen eigenen Abschnitt und werden nicht gezählt.
 The servers are not answering, trying again in 3 minutes	Die Server antworten nicht, neuer Versuch in 3 Minuten
 Warnings valid as of	Warnungen gültig um
-Everything the app did in the last 14 days; errors stay longer.	Alles, was die App in den letzten 14 Tagen getan hat; Fehler bleiben länger.
-last 14 days, for troubleshooting	letzte 14 Tage, zur Fehlersuche
-It keeps the last 14 days; errors stay longer.	Sie behält die letzten 14 Tage; Fehler bleiben länger.
+Everything the app did in the last 30 days; errors stay longer.	Alles, was die App in den letzten 30 Tagen getan hat; Fehler bleiben länger.
+last 30 days, for troubleshooting	letzte 30 Tage, zur Fehlersuche
+It keeps the last 30 days; errors stay longer.	Sie behält die letzten 30 Tage; Fehler bleiben länger.
 The window shows the latest part; Share and Save give the whole log.	Das Fenster zeigt den letzten Teil; Senden und Speichern liefern das ganze Protokoll.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-Zeilen vergleichen den neuen MeteoAlarm-Dienst mit dem genutzten; der Bildschirm nutzt ihn noch nicht.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Antwortet MeteoAlarm nicht, bleiben die letzten guten Warnungen und werden in 3 Minuten neu abgefragt.
@@ -2809,3 +2809,37 @@ Which parcels	Welche Parzellen
 All parcels	Alle Parzellen
 Done · {1} chosen	Fertig · {1} gewählt
 Choose at least one parcel	Wähle mindestens eine Parzelle
+Crop lost	Kultur verloren
+Date of the loss	Datum des Verlusts
+Cause	Ursache
+How much was lost	Wie viel ging verloren
+Percent lost	Verlorener Anteil in Prozent
+Area affected	Betroffene Fläche
+A part	Ein Teil
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Der Verlust kommt in die Historie der Parzelle. Der Obstgarten oder Weinberg bleibt auf der Parzelle.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Der Verlust kommt in die Historie der Parzelle. War alles verloren, kannst du neu säen oder das Feld frei lassen; war es nur ein Teil, läuft die Kultur weiter.
+Choose the cause	Ursache wählen
+Write a percent from 1 to 100	Prozent von 1 bis 100 eingeben
+The date is before the sowing	Das Datum liegt vor der Aussaat
+Sow again?	Neu säen?
+Choose the new crop now, or leave the field free.	Wähle jetzt die neue Kultur oder lass das Feld frei.
+Sow again	Neu säen
+Leave it free	Frei lassen
+all	alles
+lost	verloren
+in the field	auf dem Feld
+lost on 	verloren am 
+loss on 	Verlust am 
+lost 	verloren 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	KULTUR VERLOREN, in der Karte der Kultur: Datum, Ursache und wie viel verloren ging, alles oder ein Teil. Nach Totalverlust neu säen oder das Feld frei lassen; nach Teilverlust läuft die Kultur weiter. Sichtbar unter Saisons, im PDF und in Alles exportieren.
+Crops, year by year	Kulturen nach Jahren
+sown	gesät
+harvested	geerntet
+CROP LOST	KULTUR VERLOREN
+drought	Dürre
+waterlogging	Staunässe
+disease or pests	Krankheit oder Schädlinge
+other cause	andere Ursache
+Area affected, ha	Betroffene Fläche, ha
+Cause of the loss	Ursache des Verlusts
+Lost, %	Verloren, %

@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Efter en uppdatering flyttas fel och varningar som redan granskats (äldre än uppdateringen eller den senaste Skicka eller Spara) till ett eget avsnitt och räknas inte.
 The servers are not answering, trying again in 3 minutes	Servrarna svarar inte, försöker igen om 3 minuter
 Warnings valid as of	Varningar giltiga kl.
-Everything the app did in the last 14 days; errors stay longer.	Allt appen gjorde de senaste 14 dagarna; fel sparas längre.
-last 14 days, for troubleshooting	senaste 14 dagarna, för felsökning
-It keeps the last 14 days; errors stay longer.	Den sparar de senaste 14 dagarna; fel sparas längre.
+Everything the app did in the last 30 days; errors stay longer.	Allt appen gjorde de senaste 30 dagarna; fel sparas längre.
+last 30 days, for troubleshooting	senaste 30 dagarna, för felsökning
+It keeps the last 30 days; errors stay longer.	Den sparar de senaste 30 dagarna; fel sparas längre.
 The window shows the latest part; Share and Save give the whole log.	Fönstret visar den senaste delen; Dela och Spara ger hela loggen.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-rader jämför den nya MeteoAlarm-tjänsten med den som används; skärmen använder den inte ännu.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter.
@@ -2809,3 +2809,37 @@ Which parcels	Vilka skiften
 All parcels	Alla skiften
 Done · {1} chosen	Klart · {1} valda
 Choose at least one parcel	Välj minst ett skifte
+Crop lost	Gröda förlorad
+Date of the loss	Datum för förlusten
+Cause	Orsak
+How much was lost	Hur mycket gick förlorat
+Percent lost	Förlorad andel i procent
+Area affected	Drabbad areal
+A part	En del
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Förlusten sparas i skiftets historik. Fruktodlingen eller vingården finns kvar på skiftet.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Förlusten sparas i skiftets historik. Om allt gick förlorat kan du så om eller lämna marken fri; om bara en del fortsätter grödan.
+Choose the cause	Välj orsak
+Write a percent from 1 to 100	Skriv en procent från 1 till 100
+The date is before the sowing	Datumet är före sådden
+Sow again?	Så om?
+Choose the new crop now, or leave the field free.	Välj den nya grödan nu eller lämna marken fri.
+Sow again	Så om
+Leave it free	Lämna fri
+all	allt
+lost	förlorad
+in the field	på fältet
+lost on 	förlorad 
+loss on 	förlust 
+lost 	förlorad 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	GRÖDA FÖRLORAD, på grödans kort: datum, orsak och hur mycket som gick förlorat, allt eller en del. Efter total förlust kan du så om eller lämna marken fri; efter en del fortsätter grödan. Syns i Säsonger, i PDF:en och i Exportera allt.
+Crops, year by year	Grödor år för år
+sown	sådd
+harvested	skördad
+CROP LOST	GRÖDA FÖRLORAD
+drought	torka
+waterlogging	vattenmättnad
+disease or pests	sjukdom eller skadedjur
+other cause	annan orsak
+Area affected, ha	Drabbad areal, ha
+Cause of the loss	Orsak till förlusten
+Lost, %	Förlorat, %

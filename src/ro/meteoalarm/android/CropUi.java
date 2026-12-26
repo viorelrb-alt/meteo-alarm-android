@@ -214,7 +214,7 @@ final class CropUi {
 		}
 		String where = st.split() ? String.valueOf(s.code) : "";
 		for (Crops.Ev e : CropStore.events(a, p.id))
-			if (e.kind.equals(Crops.HARVEST) && (e.where.length() == 0 || e.where.equals(where))) return null;
+			if (Crops.ends(e) && (e.where.length() == 0 || e.where.equals(where))) return null;
 		return anyDisease();
 	}
 
@@ -319,6 +319,19 @@ final class CropUi {
 		}
 		if (now != null) card.addView(now, k.lp(-1, -2, 8));
 		if (warn != null) card.addView(warn, k.lp(-1, -2, 8));
+		// v2.363: the crop is in the field: it can be recorded as lost, whole or in part
+		if (c != null && (s.sow.length() == 10 ? s.sow.compareTo(today) <= 0 : c.from == 0)) {
+			TextView lost = k.pill(Tr.t("Crop lost", "Cultură pierdută"), false);
+			lost.setContentDescription(Tr.t("Crop lost", "Cultură pierdută") + (st.split() ? " · " + Crops.code(p.name, s.code, true) : ""));
+			lost.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					lost(p, i);
+				}
+			});
+			LinearLayout.LayoutParams ll = k.lp(-2, -2, 10);
+			ll.gravity = Gravity.CENTER_HORIZONTAL;
+			card.addView(lost, ll);
+		}
 		return card;
 	}
 
@@ -1024,6 +1037,135 @@ final class CropUi {
 		sheet.show(c);
 	}
 
+	// --- A lost crop (v2.363) -------------------------------------------------------------------
+
+	/** Opens the new crop's choice for subparcel CODE of parcel P (set by the screen that holds the page). */
+	interface Resow {
+		void resow(Parcels.Parcel p, char code);
+	}
+
+	Resow resow;
+
+	/** The date, the cause, how much was lost (whole or a part) and a note; a whole loss closes the crop. */
+	void lost(final Parcels.Parcel p, final int i) {
+		closeSheet();
+		final Crops.State st = CropStore.state(a, p);
+		if (i >= st.subs.size()) return;
+		final Crops.Sub s = st.subs.get(i);
+		final Agro.Crop cr = s.crop();
+		if (cr == null) return;
+		// an orchard or a vineyard stays after its year's fruit is lost
+		final boolean stays = cr.type == Agro.TREES;
+		String code = st.split() ? " · " + Crops.code(p.name, s.code, true) : "";
+		sheet = k.new Sheet(root, "wheat", Tr.t("Crop lost", "Cultură pierdută") + code);
+		LinearLayout c = k.col();
+		c.addView(k.text(cr.name() + (s.variety.length() > 0 ? " · " + s.variety : ""), 16, k.ink, true), k.lp(-1, -2, 4));
+		final String[] date = { today() };
+		c.addView(dateBox(date, Tr.t("Date of the loss", "Data pierderii")), k.lp(-1, -2, 8));
+		LinearLayout why = k.col();
+		why.addView(k.caps(Tr.t("Cause", "Motivul")));
+		final int[] cause = { -1 };
+		String[] names = new String[Crops.CAUSES.length];
+		for (int j = 0; j < names.length; j++) names[j] = Crops.causeName(Crops.CAUSES[j]);
+		why.addView(k.chipsWrap(names, null, false, new UiKit.Pick() {
+			public void pick(int j) {
+				cause[0] = j;
+			}
+		}));
+		c.addView(why);
+		final double area = CropStore.hectares(p, st, i);
+		final boolean[] whole = { true };
+		LinearLayout how = k.col();
+		how.addView(k.caps(Tr.t("How much was lost", "Cât s-a pierdut")));
+		final LinearLayout part = k.col();
+		final EditText pc = k.field(null, Tr.t("Percent lost", "Procent pierdut"), "", "30", true);
+		final LinearLayout hit = k.tapBox(Tr.t("Area affected", "Suprafață afectată"), "–", null, null);
+		hit.setClickable(false);
+		part.addView(two(boxOf(pc), hit), k.lp(-1, -2, 8));
+		part.setVisibility(View.GONE);
+		how.addView(k.chipsWrap(new String[] { Tr.t("All", "Tot"), Tr.t("A part", "O parte") }, new boolean[] { true, false }, false, new UiKit.Pick() {
+			public void pick(int j) {
+				whole[0] = j != 1;
+				part.setVisibility(whole[0] ? View.GONE : View.VISIBLE);
+			}
+		}));
+		how.addView(part);
+		c.addView(how);
+		pc.addTextChangedListener(new android.text.TextWatcher() {
+			public void beforeTextChanged(CharSequence q, int a1, int b1, int c1) {
+			}
+
+			public void onTextChanged(CharSequence q, int a1, int b1, int c1) {
+				double v = UiKit.num(pc);
+				UiKit.setValue(hit, !(v > 0 && v <= 100) || Double.isNaN(area) ? "–" : ha(area * v / 100));
+			}
+
+			public void afterTextChanged(android.text.Editable q) {
+			}
+		});
+		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false);
+		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+		c.addView(k.text(stays ? Tr.t("The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.", "Pierderea intră în istoricul parcelei. Livada sau via rămâne pe parcelă.")
+				: Tr.t("The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.",
+						"Pierderea intră în istoricul parcelei. Dacă s-a pierdut tot, poți reînsămânța sau lași terenul liber; dacă doar o parte, cultura continuă."), 13, k.dim, false), k.lp(-1, -2, 8));
+		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
+			public void run() {
+				if (cause[0] < 0) {
+					android.widget.Toast.makeText(a, Tr.t("Choose the cause", "Alege motivul"), android.widget.Toast.LENGTH_SHORT).show();
+					return;
+				}
+				double pct = whole[0] ? 100 : UiKit.num(pc);
+				if (!(pct > 0 && pct <= 100)) {
+					pc.setError(Tr.t("Write a percent from 1 to 100", "Scrie un procent de la 1 la 100"));
+					pc.requestFocus();
+					return;
+				}
+				if (s.sow.length() == 10 && date[0].compareTo(s.sow) < 0) {
+					android.widget.Toast.makeText(a, Tr.t("The date is before the sowing", "Data e înaintea semănatului"), android.widget.Toast.LENGTH_SHORT).show();
+					return;
+				}
+				final boolean all = pct >= 100;
+				Crops.Ev e = CropStore.ev(Crops.LOST, st.split() ? String.valueOf(s.code) : "");
+				e.date = date[0];
+				e.put("cause", Crops.CAUSES[cause[0]]).put("pct", pct);
+				if (!Double.isNaN(area)) e.put("ha", Math.round(area * pct) / 100.0);
+				e.put("crop", s.crop).put("type", String.valueOf(s.ctype)).put("variety", s.variety).put("sow", s.sow);
+				e.put("note", note.getText().toString().trim());
+				if (all && !stays) {
+					Crops.Sub fresh = new Crops.Sub();
+					fresh.code = s.code;
+					fresh.pct = s.pct;
+					st.subs.set(i, fresh);
+					CropStore.save(a, p, st);
+				} else if (all) {
+					// no fruit left: "Have you harvested?" waits for the next year
+					s.askAfter = Agro.plus(date[0], 250);
+					s.harvestSet = "";
+					CropStore.save(a, p, st);
+				}
+				keep(p, e, true, "cultură pierdută " + cr.key + " " + Crops.num(pct) + "% " + Crops.CAUSES[cause[0]]);
+				if (all && !stays && resow != null) resowAsk(p, s.code);
+			}
+		});
+		sheet.show(c);
+	}
+
+	private void resowAsk(final Parcels.Parcel p, final char code) {
+		Ask.show(a, k.dark, Tr.t("Sow again?", "Reînsămânțezi?"), Tr.t("Choose the new crop now, or leave the field free.", "Alegi acum cultura nouă sau lași terenul liber."), null,
+				Tr.t("Sow again", "Reînsămânțez"), Tr.t("Leave it free", "Rămâne liber"), false, -1, new Ask.Pick() {
+					public void pick(int b) {
+						if (b == 1) resow.resow(Parcels.get(a, p.id), code);
+					}
+				});
+	}
+
+	/** "Rapeseed, all lost: drought" of the loss E. */
+	private String lossText(Crops.Ev e) {
+		double pct = e.num("pct");
+		return (pct >= 100 ? Tr.t("all", "tot") : Crops.num(pct).replace('.', ',') + "%") + " · " + Crops.causeName(e.get("cause"))
+				+ (Double.isNaN(e.num("ha")) ? "" : " · " + ha(e.num("ha"))) + (e.get("note").length() > 0 ? " · " + e.get("note") : "");
+	}
+
 	// --- The history ----------------------------------------------------------------------------
 
 	/** The icon and the line of fact E. */
@@ -1060,6 +1202,8 @@ final class CropUi {
 			return new String[] { "sprout", Tr.t("Sown", "Semănat"), cn + (e.get("variety").length() > 0 ? " · " + e.get("variety") : "") + where };
 		case Crops.CROP:
 			return new String[] { "sprout", Tr.t("Crop chosen", "Cultură aleasă"), cn + where };
+		case Crops.LOST:
+			return new String[] { "wheat", Tr.t("Crop lost", "Cultură pierdută"), cn + " · " + lossText(e) + where };
 		case Crops.HARVEST:
 			return new String[] { "wheat", Tr.t("Harvested", "Recoltat"), cn + (Double.isNaN(e.num("tha")) ? "" : " · " + n1(e.num("tha")) + " t/ha") + (Double.isNaN(e.num("t")) ? "" : " · " + n1(e.num("t")) + " t") + where };
 		case Crops.SPLIT:
@@ -1221,7 +1365,7 @@ final class CropUi {
 
 	private String seasonTitle(Parcels.Parcel p, Crops.Season s) {
 		return s.harvest.substring(0, 4) + " · " + cropName(s) + (s.variety.length() > 0 ? " · " + s.variety : "")
-				+ (s.where.length() > 0 ? " · " + Crops.code(p.name, s.where.charAt(0), true) : "");
+				+ (s.where.length() > 0 ? " · " + Crops.code(p.name, s.where.charAt(0), true) : "") + (s.lost ? " · " + Tr.t("lost", "pierdută") : "");
 	}
 
 	private static String treats(int n) {
@@ -1251,6 +1395,22 @@ final class CropUi {
 		final List<LinearLayout> cards = new ArrayList<LinearLayout>();
 		final List<TextView> ticks = new ArrayList<TextView>();
 		final Runnable[] show = new Runnable[1];
+		// v2.363: after a lost crop, what grows now is shown above the seasons
+		boolean anyLost = false;
+		for (Crops.Season s : list) anyLost |= s.lost;
+		if (anyLost) {
+			Crops.State st = CropStore.state(a, p);
+			for (Crops.Sub u : st.subs) {
+				Agro.Crop now = u.crop();
+				if (now == null || u.sow.length() != 10) continue;
+				LinearLayout card = k.cardBox();
+				card.addView(k.text(u.sow.substring(0, 4) + " · " + now.name() + (u.variety.length() > 0 ? " · " + u.variety : "")
+						+ (st.split() ? " · " + Crops.code(p.name, u.code, true) : ""), 16, k.ink, true));
+				card.addView(k.text((u.sow.compareTo(today()) <= 0 ? Tr.t("sown ", "semănat ") : Tr.t("to be sown ", "de semănat ")) + full(u.sow) + " · "
+						+ Tr.t("in the field", "în câmp"), 13.5f, k.dim, false), k.lp(-1, -2, 4));
+				c.addView(card, k.lp(-1, -2, 8));
+			}
+		}
 		for (int i = 0; i < list.size(); i++) {
 			final Crops.Season s = list.get(i);
 			final LinearLayout card = k.cardBox();
@@ -1267,11 +1427,14 @@ final class CropUi {
 			}
 			card.addView(top);
 			String yield = Double.isNaN(s.tha) ? Tr.t("yield unknown", "producție necunoscută") : n1(s.tha) + " t/ha" + (Double.isNaN(s.t) ? "" : " · " + n1(s.t) + " t");
-			card.addView(k.text(yield + (Double.isNaN(s.ha) ? "" : " · " + ha(s.ha)), 14.5f, k.ink, false), k.lp(-1, -2, 4));
+			if (!s.lost) card.addView(k.text(yield + (Double.isNaN(s.ha) ? "" : " · " + ha(s.ha)), 14.5f, k.ink, false), k.lp(-1, -2, 4));
+			for (Crops.Ev e : s.losses)
+				card.addView(k.text((e.num("pct") >= 100 ? Tr.t("lost on ", "pierdută pe ") : Tr.t("loss on ", "pierdere pe ")) + full(e.date) + " · " + lossText(e), 14.5f, amber(), true), k.lp(-1, -2, 4));
+			String ended = s.lost ? Tr.t("lost ", "pierdută ") : Tr.t("harvested ", "recoltat ");
 			if (s.sow.length() == 0) {
-				card.addView(k.text(Tr.t("harvested ", "recoltat ") + full(s.harvest) + " · " + Tr.t("no sowing date", "fără dată de semănat"), 13.5f, k.dim, false), k.lp(-1, -2, 4));
+				card.addView(k.text(ended + full(s.harvest) + " · " + Tr.t("no sowing date", "fără dată de semănat"), 13.5f, k.dim, false), k.lp(-1, -2, 4));
 			} else {
-				card.addView(k.text(Tr.t("sown ", "semănat ") + full(s.sow) + " → " + Tr.t("harvested ", "recoltat ") + full(s.harvest) + " (" + s.days + " " + Tr.t("days", "zile") + ")", 13.5f, k.dim, false), k.lp(-1, -2, 4));
+				card.addView(k.text(Tr.t("sown ", "semănat ") + full(s.sow) + " → " + ended + full(s.harvest) + " (" + s.days + " " + Tr.t("days", "zile") + ")", 13.5f, k.dim, false), k.lp(-1, -2, 4));
 				card.addView(k.text(treats(s.treats) + " · " + Tr.t("irrigated ", "irigat ") + Math.round(s.irrig) + " mm · " + Tr.t("rain ", "ploaie ")
 						+ weatherNum(s, s.rain) + " mm · " + weatherNum(s, s.gdd) + " GDD", 13.5f, k.ink, false), k.lp(-1, -2, 4));
 				if (s.products.size() > 0) card.addView(k.text(android.text.TextUtils.join(", ", s.products), 13, k.dim, false), k.lp(-1, -2, 2));
@@ -1347,6 +1510,10 @@ final class CropUi {
 		compareRow(t, Tr.t("Days", "Zile"), wx ? String.valueOf(x.days) : "?", wy ? String.valueOf(y.days) : "?", Double.NaN, Double.NaN, false);
 		t.setTag(Columns.KEEP);
 		c.addView(t, k.lp(-1, -2, 4));
+		// v2.363: the losses under the table, a line each (its columns are too narrow for them)
+		for (Crops.Season one : new Crops.Season[] { x, y })
+			for (Crops.Ev e : one.losses)
+				c.addView(k.text(seasonTitle(p, one) + ": " + full(e.date) + " · " + lossText(e), 14, amber(), true), k.lp(-1, -2, 8));
 		if (!wx || !wy) c.addView(k.text(Tr.t("? = no sowing date saved for that harvest.", "? = recolta aceea nu are data semănatului."), 13, k.dim, false), k.lp(-1, -2, 8));
 		if (wx && !x.complete() || wy && !y.complete()) c.addView(k.text(Tr.t("~ = incomplete data: not all the days have weather kept.", "~ = date incomplete: nu toate zilele au vremea păstrată."), 13, amber(), true), k.lp(-1, -2, 8));
 		c.addView(link(Tr.t("‹ Seasons", "‹ Sezoane"), new Runnable() {

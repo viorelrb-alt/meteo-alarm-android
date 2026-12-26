@@ -1,5 +1,7 @@
-Nuværende version: v.2.363 · 26.12.2026
+Nuværende version: v.2.364 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Afgrøde tabt|Dato, årsag og hvor meget; gemmes i Sæsoner og i PDF.
+»@log Logbog|Gemmer de sidste 30 dage.
 »@parcel Valg af marker|En liste med flueben, der står stille, når du vælger.
 »@parcel Eksportér alt|Alle markens data som tabeller til Excel i ét arkiv.
 »@parcel Kopier uden valg af mappe|Appen gemmer dem selv og viser dem ved gendannelse.

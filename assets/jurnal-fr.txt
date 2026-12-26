@@ -1,5 +1,7 @@
-Version actuelle : v.2.363 · 26.12.2026
+Version actuelle : v.2.364 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Culture perdue|Date, cause et part perdue ; conservées dans Saisons et le PDF.
+»@log Journal|Garde les 30 derniers jours.
 »@parcel Choix des parcelles|Une liste à cocher qui ne bouge pas quand vous cochez.
 »@parcel Tout exporter|Toutes les données de la parcelle en tableaux pour Excel, dans une archive.
 »@parcel Copies sans choisir de dossier|L’application les garde elle-même et les affiche à la restauration.

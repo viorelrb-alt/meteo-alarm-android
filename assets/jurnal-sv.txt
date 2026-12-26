@@ -1,5 +1,7 @@
-Nuvarande version: v.2.363 · 26.12.2026
+Nuvarande version: v.2.364 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Gröda förlorad|Datum, orsak och hur mycket; sparas i Säsonger och i PDF.
+»@log Loggbok|Sparar de senaste 30 dagarna.
 »@parcel Val av skiften|En lista med bockar som ligger still när du väljer.
 »@parcel Exportera allt|Skiftets alla data som tabeller för Excel, i ett arkiv.
 »@parcel Kopior utan att välja mapp|Appen sparar dem själv och visar dem vid återställning.

@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Wara aġġornament, l-iżbalji u t-twissijiet li diġà ġew eżaminati (eqdem mill-aġġornament jew mill-aħħar Ibgħat jew Issejvja) imorru f’sezzjoni għalihom u ma jingħaddux.
 The servers are not answering, trying again in 3 minutes	Is-servers mhumiex qed jirrispondu, ser nerġgħu nipprovaw wara 3 minuti
 Warnings valid as of	Twissijiet validi sa
-Everything the app did in the last 14 days; errors stay longer.	Dak kollu li għamlet l-app fl-aħħar 14-il jum; l-iżbalji jibqgħu aktar.
-last 14 days, for troubleshooting	l-aħħar 14-il jum, għat-tiswija tal-problemi
-It keeps the last 14 days; errors stay longer.	Iżżomm l-aħħar 14-il jum; l-iżbalji jibqgħu aktar.
+Everything the app did in the last 30 days; errors stay longer.	Dak kollu li għamlet l-app fl-aħħar 30-il jum; l-iżbalji jibqgħu aktar.
+last 30 days, for troubleshooting	l-aħħar 30-il jum, għat-tiswija tal-problemi
+It keeps the last 30 days; errors stay longer.	Iżżomm l-aħħar 30-il jum; l-iżbalji jibqgħu aktar.
 The window shows the latest part; Share and Save give the whole log.	It-tieqa turi l-aħħar parti; Aqsam u Ħrex jagħtu r-reġistru sħiħ.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Linji TEST jqabblu s-servizz il-ġdid ta' MeteoAlarm ma' dak użat; l-iskrin għadu ma jużahx.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti.
@@ -2809,3 +2809,37 @@ Which parcels	Liema għelieqi
 All parcels	L-għelieqi kollha
 Done · {1} chosen	Lest · {1} magħżula
 Choose at least one parcel	Agħżel mill-inqas għalqa waħda
+Crop lost	Wiċċ mitluf
+Date of the loss	Data tat-telf
+Cause	Kawża
+How much was lost	Kemm intilef
+Percent lost	Persentaġġ mitluf
+Area affected	Erja milquta
+A part	Parti
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	It-telf jidħol fl-istorja tar-raba'. Il-ġnien tal-frott jew id-dielja jibqgħu fir-raba'.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	It-telf jidħol fl-istorja tar-raba'. Jekk intilef kollox, tista' terġa' tiżra' jew tħalli l-għalqa vojta; jekk parti biss, il-wiċċ ikompli.
+Choose the cause	Agħżel il-kawża
+Write a percent from 1 to 100	Ikteb persentaġġ minn 1 sa 100
+The date is before the sowing	Id-data hija qabel iż-żriegħ
+Sow again?	Terġa' tiżra'?
+Choose the new crop now, or leave the field free.	Agħżel il-wiċċ il-ġdid issa jew ħalli l-għalqa vojta.
+Sow again	Erġa' iżra'
+Leave it free	Ħalliha vojta
+all	kollox
+lost	mitluf
+in the field	fl-għalqa
+lost on 	mitluf fi 
+loss on 	telf fi 
+lost 	mitluf 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	WIĊĊ MITLUF, fil-karta tal-wiċċ: id-data, il-kawża u kemm intilef, kollox jew parti. Wara telf totali erġa' iżra' jew ħalli l-għalqa vojta; wara parti l-wiċċ ikompli. Jidher f'Staġuni, fil-PDF u f'Esporta kollox.
+Crops, year by year	L-uċuħ sena b'sena
+sown	miżrugħ
+harvested	maħsud
+CROP LOST	WIĊĊ MITLUF
+drought	nixfa
+waterlogging	ilma wieqaf
+disease or pests	mard jew pesti
+other cause	kawża oħra
+Area affected, ha	Erja milquta, ha
+Cause of the loss	Il-kawża tat-telf
+Lost, %	Mitluf, %
