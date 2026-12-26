@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.364 · 26.12.2026
+Geçerli sürüm: v.3.010 · 27.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Fermier 3.0 (hazırlanıyor)|Ayarlarda bir anahtar: 5 örnek parsel, parsel verileri, kabartmadan arazi ve bir deneme günlüğü. Kendi parselleriniz güvende kalır.
 »@parcel Ürün kaybı|Tarih, neden ve miktar; Sezonlarda ve PDF içinde kalır.
 »@log Günlük|Son 30 günü saklar.
 »@parcel Tarla seçimi|İşaretlerken yerinde duran bir onay listesi.

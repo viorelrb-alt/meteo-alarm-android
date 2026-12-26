@@ -2843,3 +2843,100 @@ other cause	cits cēlonis
 Area affected, ha	Skartā platība, ha
 Cause of the loss	Zaudējuma cēlonis
 Lost, %	Zaudēts, %
+Parcel data	Lauka dati
+Terrain	Reljefs
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Piemēru lauki. Jūsu paša lauki ir drošībā un atgriezīsies, kad izslēgsiet Fermier 3.0.
+New functions are being built. Turn it on to try them.	Tiek veidotas jaunas funkcijas. Ieslēdziet, lai tās izmēģinātu.
+Trial log	Izmēģinājuma žurnāls
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Šeit raksta tikai to, ko izmanto Fermier 3.0. Saglabājiet to tālrunī un pievienojiet sarunai, lai to varētu izlasīt.
+Save on the phone	Saglabāt tālrunī
+Delete the log	Dzēst žurnālu
+Trial log deleted	Izmēģinājuma žurnāls izdzēsts
+Fermier 3.0 · in progress	Fermier 3.0 · izstrādē
+Chernozem	Melnzeme
+Alluvial	Aluviālā augsne
+Luvisol	Luvisols
+Sandy soil	Smilšaina augsne
+Vertisol	Vertisols
+Other	Cita
+Sandy	Smilts
+Sandy loam	Mālsmilts
+Loam	Smilšmāls
+Clay loam	Mālains smilšmāls
+Clay	Māls
+Never	Nekad
+Sometimes	Dažreiz
+Often	Bieži
+Terrain downloaded %s	Reljefs lejupielādēts %s
+Terrain not downloaded yet	Reljefs vēl nav lejupielādēts
+works without internet	darbojas bez interneta
+Slope and lower places, from the relief of the area	Slīpums un zemākas vietas pēc apvidus reljefa
+Terrain ›	Reljefs ›
+Download the terrain	Lejupielādēt reljefu
+Soil type	Augsnes tips
+Texture	Struktūra
+Soil depth, cm	Augsnes dziļums, cm
+e.g. 90	piem. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Augsnes kartes šajā versijā nav: tipu, struktūru un dziļumu ierakstāt paši. Ko ierakstāt, tiek atzīmēts „no jums“; pārējais paliek „jāaizpilda“.
+Does water stand on the parcel?	Vai laukā stāv ūdens?
+Irrigated?	Apūdeņots?
+Soil analysis (optional)	Augsnes analīze (nav obligāta)
+e.g. 6,8	piem. 6,8
+Humus, %	Humuss, %
+e.g. 3,2	piem. 3,2
+Phosphorus (P), mg/kg	Fosfors (P), mg/kg
+Potassium (K), mg/kg	Kālijs (K), mg/kg
+Write only what your analysis says. Nothing is required.	Rakstiet tikai to, ko saka jūsu analīze. Nekas nav obligāts.
+Yield in a good year	Raža labā gadā
+t/ha, for the crop on the parcel	t/ha, laukā audzētajai kultūrai
+e.g. 6,0	piem. 6,0
+Crops of the past years	Iepriekšējo gadu kultūras
+Year	Gads
+e.g. 2025	piem. 2025
+e.g. Sunflower	piem. Saulespuķe
+Yield, t/ha (optional)	Raža, t/ha (nav obligāta)
+e.g. 2,8	piem. 2,8
++ Add a year	+ Pievienot gadu
+Write the year and the crop	Ierakstiet gadu un kultūru
+Put the parcel's corners on the map first	Vispirms atzīmējiet kartē lauka stūrus
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Reljefs aptuveni %s m uz punktu. Bulta rāda lejup pa nogāzi; svītrotās vietas ir zemākas par apkārtni.
+What the relief says	Ko saka reljefs
+Slope	Slīpums
+Falls towards	Pazeminās uz
+Lower places	Zemākas vietas
+Update the terrain	Atjaunināt reljefu
+estimated	aptuveni
+from you	no jums
+Download the terrain for %s?	Vai lejupielādēt reljefu laukam %s?
+Downloading the relief…	Notiek reljefa lejupielāde…
+You can go on working; the download runs in the background.	Varat turpināt darbu; lejupielāde notiek fonā.
+Downloading the relief… %s	Notiek reljefa lejupielāde… %s
+The relief could not be downloaded.	Reljefu neizdevās lejupielādēt.
+Check the internet connection and try again.	Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.
+mean %s	vidēji %s
+flat, no clear side	līdzens, bez skaidras puses
+north	ziemeļi
+north-east	ziemeļaustrumi
+east	austrumi
+south-east	dienvidaustrumi
+south	dienvidi
+south-west	dienvidrietumi
+west	rietumi
+north-west	ziemeļrietumi
+none seen in this relief	šajā reljefā neredz nevienu
+%n place · about %s ha	%n vieta · aptuveni %s ha
+%n places · about %s ha	%n vietas · aptuveni %s ha
+slope %1 · towards %2 · lower places: %3	slīpums %1 · uz %2 · zemākas vietas: %3
+Relief of the parcel: slope %s	Lauka reljefs: slīpums %s
+IN PROGRESS	IZSTRĀDĒ
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Šie ir piemēru lauki. Jūsu paša lauki ir drošībā un atgriezīsies, kad izslēgsiet Fermier 3.0.
+Start the examples again	Sākt piemērus no jauna
+Start the examples again?	Sākt piemērus no jauna?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 piemēru lauki atgriežas sākotnējā stāvoklī. Jūsu pašu lauki netiek aiztikti.
+Start again	Sākt no jauna
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Viens reljefa punkts ir aptuveni 27 m; mazas ieplakas līdzenā laukā šajos datos nav redzamas. Vai tur stāv ūdens, sakāt jūs, sadaļā „Lauka dati“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Slīpumu un zemākās vietas redzat arī bez interneta. Saglabāts tālrunī:\n• Lauka un 500 m ap to reljefs (aptuveni 27 m uz punktu)\n• Tālrunim internets vajadzīgs tikai šai lejupielādei
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Slēdzis Iestatījumos, tikai Lauksaimnieka režīmā un sākumā izslēgts. Ieslēgts, lapa Lauki rāda 5 piemēru laukus pie Kelerašiem, ar Lauka datiem un Reljefu; jūsu paša lauki ir paslēpti un drošībā, un atgriežas, kad to izslēdzat. Izmēģinājuma žurnāls ir lapā Lauki.
+Parcel data and Terrain	Lauka dati un Reljefs
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Lauka dati: augsne, ūdens, jūsu analīze un iepriekšējo gadu kultūras; ko ierakstāt, tam ir priekšroka pār aprēķiniem. Reljefs: slīpums, uz kuru pusi tas pazeminās, un zemākas vietas pēc apvidus reljefa; darbojas bez interneta.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Kamēr Fermier 3.0 ir ieslēgts, redzat 5 piemēru laukus pie Kelerašiem. Jūsu paša lauki ir paslēpti un drošībā, un atgriežas, kad to izslēdzat Iestatījumos. „Sākt piemērus no jauna“ atjauno piemērus; izmēģinājuma žurnālā ir tikai tas, ko dara Fermier 3.0, lai saglabātu un nosūtītu.

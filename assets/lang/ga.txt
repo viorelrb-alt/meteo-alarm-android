@@ -2843,3 +2843,100 @@ other cause	cúis eile
 Area affected, ha	Achar buailte, ha
 Cause of the loss	Cúis an chaillteanais
 Lost, %	Caillte, %
+Parcel data	Sonraí na páirce
+Terrain	Tír-raon
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Páirceanna samplacha. Tá do pháirceanna féin slán agus tiocfaidh siad ar ais nuair a mhúchann tú Fermier 3.0.
+New functions are being built. Turn it on to try them.	Tá feidhmeanna nua á gcruthú. Cuir air é chun iad a thriail.
+Trial log	Dialann thástála
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Ní scríobhtar anseo ach an méid a úsáideann Fermier 3.0. Sábháil ar an bhfón é agus cuir leis an gcomhrá é le go léifear é.
+Save on the phone	Sábháil ar an bhfón
+Delete the log	Scrios an dialann
+Trial log deleted	Scriosadh an dialann thástála
+Fermier 3.0 · in progress	Fermier 3.0 · á cruthú
+Chernozem	Cearnóisim
+Alluvial	Dríodar
+Luvisol	Luivisol
+Sandy soil	Ithir ghainmheach
+Vertisol	Vertisol
+Other	Eile
+Sandy	Gainmheach
+Sandy loam	Cluain ghainmheach
+Loam	Cluain
+Clay loam	Cluain chlocháilte
+Clay	Cré
+Never	Choíche
+Sometimes	Uaireanta
+Often	Go minic
+Terrain downloaded %s	Tír-raon íoslódáilte %s
+Terrain not downloaded yet	Níl an tír-raon íoslódáilte fós
+works without internet	oibríonn sé gan idirlíon
+Slope and lower places, from the relief of the area	Fána agus áiteanna níos ísle, ó thaobhchruth an cheantair
+Terrain ›	Tír-raon ›
+Download the terrain	Íoslódáil an tír-raon
+Soil type	Cineál ithreach
+Texture	Uigeacht
+Soil depth, cm	Doimhneacht na hithreach, cm
+e.g. 90	m.sh. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Níl léarscáil na hithreach sa leagan seo: scríobhann tusa an cineál, an uigeacht agus an doimhneacht. Marcáiltear an méid a scríobhann tú „uait féin“; fanann an chuid eile „le líonadh“.
+Does water stand on the parcel?	An seasann uisce ar an bpáirc?
+Irrigated?	Uisciú?
+Soil analysis (optional)	Anailís ithreach (roghnach)
+e.g. 6,8	m.sh. 6,8
+Humus, %	Múirín, %
+e.g. 3,2	m.sh. 3,2
+Phosphorus (P), mg/kg	Fosfar (P), mg/kg
+Potassium (K), mg/kg	Potaisiam (K), mg/kg
+Write only what your analysis says. Nothing is required.	Ná scríobh ach an méid a deir d'anailís. Níl aon rud éigeantach.
+Yield in a good year	Táirgeacht i mbliain mhaith
+t/ha, for the crop on the parcel	t/ha, don bhfómhar ar an bpáirc
+e.g. 6,0	m.sh. 6,0
+Crops of the past years	Barraí na mblianta a chuaigh thart
+Year	Bliain
+e.g. 2025	m.sh. 2025
+e.g. Sunflower	m.sh. Lus na gréine
+Yield, t/ha (optional)	Táirgeacht, t/ha (roghnach)
+e.g. 2,8	m.sh. 2,8
++ Add a year	+ Cuir bliain leis
+Write the year and the crop	Scríobh an bhliain agus an barr
+Put the parcel's corners on the map first	Cuir cúinní na páirce ar an léarscáil ar dtús
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Taobhchruth de thart ar %s m an phointe. Taispeánann an tsaighead anuas an fána; tá na háiteanna scáthaithe níos ísle ná a dtimpeallacht.
+What the relief says	Cad a deir an taobhchruth
+Slope	Fána
+Falls towards	Titeann i dtreo
+Lower places	Áiteanna níos ísle
+Update the terrain	Nuashonraigh an tír-raon
+estimated	measta
+from you	uait féin
+Download the terrain for %s?	An bhfuil tú ag iarraidh an tír-raon a íoslódáil do %s?
+Downloading the relief…	Taobhchruth á íoslódáil…
+You can go on working; the download runs in the background.	Is féidir leat leanúint ar aghaidh ag obair; leanann an íoslódáil sa chúlra.
+Downloading the relief… %s	Taobhchruth á íoslódáil… %s
+The relief could not be downloaded.	Níorbh fhéidir an taobhchruth a íoslódáil.
+Check the internet connection and try again.	Seiceáil an nasc idirlín agus bain triail eile as.
+mean %s	meán %s
+flat, no clear side	cothrom, gan taobh soiléir
+north	thuaidh
+north-east	oirthuaidh
+east	thoir
+south-east	oirdheisceart
+south	theas
+south-west	iardheisceart
+west	thiar
+north-west	iarthuaidh
+none seen in this relief	níl aon cheann le feiceáil sa taobhchruth seo
+%n place · about %s ha	%n áit · thart ar %s ha
+%n places · about %s ha	%n áit · thart ar %s ha
+slope %1 · towards %2 · lower places: %3	fána %1 · i dtreo %2 · áiteanna níos ísle: %3
+Relief of the parcel: slope %s	Taobhchruth na páirce: fána %s
+IN PROGRESS	Á CHRUTHÚ
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Is páirceanna samplacha iad seo. Tá do pháirceanna féin slán agus tiocfaidh siad ar ais nuair a mhúchann tú Fermier 3.0.
+Start the examples again	Tosaigh na samplaí as an nua
+Start the examples again?	An dtosóidh tú na samplaí as an nua?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Filleann na 5 pháirc shamplacha ar an gcaoi a raibh siad ag an tús. Ní dhéantar aon dochar do do pháirceanna féin.
+Start again	Tosaigh as an nua
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Is thart ar 27 m é pointe taobhchruth; ní fheictear sa sonraí seo na logáin bheaga i bpáirc chothrom. An seasann uisce ansin, deir tusa é, in „Sonraí na páirce“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Feiceann tú an fána agus na háiteanna níos ísle fiú gan idirlíon. Sábháilte san fhón:\n• Taobhchruth na páirce agus 500 m thart uirthi (thart ar 27 m an phointe)\n• Ní theastaíonn idirlíon ón bhfón ach don íoslódáil seo
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Lasc sna Socruithe, i mód an Fheirmeora amháin agus múchta ag an tús. Nuair atá sé air, taispeánann leathanach na bPáirceanna 5 pháirc shamplacha in aice le Călărași, le Sonraí na páirce agus Tír-raon; tá do pháirceanna féin i bhfolach agus slán, agus tagann siad ar ais nuair a mhúchann tú é. Tá an dialann thástála ar leathanach na bPáirceanna.
+Parcel data and Terrain	Sonraí na páirce agus Tír-raon
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Sonraí na páirce: an ithir, an t-uisce, d'anailís agus barraí na mblianta a chuaigh thart; tá tosaíocht ag an méid a scríobhann tú ar na meastacháin. Tír-raon: fána, an treo a dtiteann sé agus áiteanna níos ísle, ó thaobhchruth an cheantair; oibríonn sé gan idirlíon.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Fad atá Fermier 3.0 air, feiceann tú 5 pháirc shamplacha in aice le Călărași. Tá do pháirceanna féin i bhfolach agus slán, agus tagann siad ar ais nuair a mhúchann tú é sna Socruithe. Cuireann „Tosaigh na samplaí as an nua“ na samplaí ar ais mar a bhí; ní choinníonn an dialann thástála ach an méid a dhéanann Fermier 3.0, le sábháil agus le seoladh.

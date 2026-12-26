@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.364 · 26.12.2026
+Pašreizējā versija: v.3.010 · 27.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Fermier 3.0 (izstrādē)|Slēdzis Iestatījumos: 5 piemēru lauki, lauka dati, reljefs no augstumiem un izmēģinājuma žurnāls. Jūsu paša lauki paliek drošībā.
 »@parcel Kultūra zaudēta|Datums, cēlonis un apjoms; paliek Sezonās un PDF.
 »@log Žurnāls|Glabā pēdējās 30 dienas.
 »@parcel Lauku izvēle|Saraksts ar ķekšiem, kas atzīmējot nekustas.

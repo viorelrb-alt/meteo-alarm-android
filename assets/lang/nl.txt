@@ -2843,3 +2843,100 @@ other cause	andere oorzaak
 Area affected, ha	Getroffen oppervlakte, ha
 Cause of the loss	Oorzaak van het verlies
 Lost, %	Verloren, %
+Parcel data	Perceelgegevens
+Terrain	Terrein
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Voorbeeldpercelen. Die van jou zijn veilig en komen terug als je Fermier 3.0 uitzet.
+New functions are being built. Turn it on to try them.	Er wordt aan nieuwe functies gewerkt. Zet het aan om ze te proberen.
+Trial log	Proeflogboek
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Hier staat alleen wat Fermier 3.0 gebruikt. Bewaar het op de telefoon en voeg het toe aan de chat om het te laten lezen.
+Save on the phone	Bewaren op de telefoon
+Delete the log	Logboek wissen
+Trial log deleted	Proeflogboek gewist
+Fermier 3.0 · in progress	Fermier 3.0 · in bewerking
+Chernozem	Zwarte aarde
+Alluvial	Alluviaal
+Luvisol	Luvisol
+Sandy soil	Zandgrond
+Vertisol	Vertisol
+Other	Anders
+Sandy	Zand
+Sandy loam	Zandige leem
+Loam	Leem
+Clay loam	Kleiige leem
+Clay	Klei
+Never	Nooit
+Sometimes	Soms
+Often	Vaak
+Terrain downloaded %s	Terrein gedownload %s
+Terrain not downloaded yet	Terrein nog niet gedownload
+works without internet	werkt zonder internet
+Slope and lower places, from the relief of the area	Helling en lagere plekken, uit het reliëf van het gebied
+Terrain ›	Terrein ›
+Download the terrain	Terrein downloaden
+Soil type	Grondsoort
+Texture	Textuur
+Soil depth, cm	Bodemdiepte, cm
+e.g. 90	bijv. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	De bodemkaart zit niet in deze versie: je schrijft het type, de textuur en de diepte zelf. Wat je schrijft wordt gemarkeerd als „van jou”; de rest blijft „in te vullen”.
+Does water stand on the parcel?	Blijft er water op het perceel staan?
+Irrigated?	Beregend?
+Soil analysis (optional)	Grondanalyse (optioneel)
+e.g. 6,8	bijv. 6,8
+Humus, %	Humus, %
+e.g. 3,2	bijv. 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Kalium (K), mg/kg
+Write only what your analysis says. Nothing is required.	Schrijf alleen wat je analyse zegt. Niets is verplicht.
+Yield in a good year	Opbrengst in een goed jaar
+t/ha, for the crop on the parcel	t/ha, voor het gewas op het perceel
+e.g. 6,0	bijv. 6,0
+Crops of the past years	Gewassen van voorgaande jaren
+Year	Jaar
+e.g. 2025	bijv. 2025
+e.g. Sunflower	bijv. Zonnebloem
+Yield, t/ha (optional)	Opbrengst, t/ha (optioneel)
+e.g. 2,8	bijv. 2,8
++ Add a year	+ Jaar toevoegen
+Write the year and the crop	Schrijf het jaar en het gewas
+Put the parcel's corners on the map first	Zet eerst de hoeken van het perceel op de kaart
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Reliëf van ongeveer %s m per punt. De pijl wijst bergafwaarts; de gearceerde plekken liggen lager dan hun omgeving.
+What the relief says	Wat het reliëf zegt
+Slope	Helling
+Falls towards	Daalt naar
+Lower places	Lagere plekken
+Update the terrain	Terrein bijwerken
+estimated	geschat
+from you	van jou
+Download the terrain for %s?	Terrein voor %s downloaden?
+Downloading the relief…	Reliëf wordt gedownload…
+You can go on working; the download runs in the background.	Je kunt doorwerken; het downloaden gaat op de achtergrond verder.
+Downloading the relief… %s	Reliëf wordt gedownload… %s
+The relief could not be downloaded.	Het reliëf kon niet worden gedownload.
+Check the internet connection and try again.	Controleer de internetverbinding en probeer het opnieuw.
+mean %s	gemiddeld %s
+flat, no clear side	vlak, geen duidelijke kant
+north	noord
+north-east	noordoost
+east	oost
+south-east	zuidoost
+south	zuid
+south-west	zuidwest
+west	west
+north-west	noordwest
+none seen in this relief	geen gezien in dit reliëf
+%n place · about %s ha	%n plek · ongeveer %s ha
+%n places · about %s ha	%n plekken · ongeveer %s ha
+slope %1 · towards %2 · lower places: %3	helling %1 · naar %2 · lagere plekken: %3
+Relief of the parcel: slope %s	Reliëf van het perceel: helling %s
+IN PROGRESS	IN BEWERKING
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Dit zijn voorbeeldpercelen. Die van jou zijn veilig en komen terug als je Fermier 3.0 uitzet.
+Start the examples again	Voorbeelden opnieuw beginnen
+Start the examples again?	Voorbeelden opnieuw beginnen?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	De 5 voorbeeldpercelen gaan terug naar hoe ze aan het begin waren. Je eigen percelen blijven ongemoeid.
+Start again	Opnieuw beginnen
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Een reliëfpunt is ongeveer 27 m; kleine kuilen in een vlak veld zie je niet in deze gegevens. Of daar water blijft staan zeg je zelf, in „Perceelgegevens”.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Je ziet de helling en de lagere plekken, ook zonder internet. Opgeslagen in de telefoon:\n• Het reliëf van het perceel en 500 m eromheen (ongeveer 27 m per punt)\n• De telefoon heeft alleen voor deze download internet nodig
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Een schakelaar in Instellingen, alleen in de Boerenmodus en aan het begin uit. Aan toont de pagina Percelen 5 voorbeeldpercelen bij Călărași, met Perceelgegevens en Terrein; je eigen percelen zijn verborgen en veilig en komen terug als je het uitzet. Het proeflogboek staat op de pagina Percelen.
+Parcel data and Terrain	Perceelgegevens en Terrein
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Perceelgegevens: de grond, het water, je analyse en de gewassen van voorgaande jaren; wat je schrijft gaat voor op de schattingen. Terrein: helling, de kant waarheen het daalt en lagere plekken, uit het reliëf van het gebied; werkt zonder internet.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Zolang Fermier 3.0 aan staat, zie je 5 voorbeeldpercelen bij Călărași. Die van jou zijn verborgen en veilig en komen terug als je het uitzet in Instellingen. „Voorbeelden opnieuw beginnen” zet de voorbeelden terug; het proeflogboek bevat alleen wat Fermier 3.0 doet, om te bewaren en te sturen.

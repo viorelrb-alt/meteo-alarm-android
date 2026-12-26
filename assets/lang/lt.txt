@@ -2843,3 +2843,100 @@ other cause	kita priežastis
 Area affected, ha	Paveiktas plotas, ha
 Cause of the loss	Praradimo priežastis
 Lost, %	Prarasta, %
+Parcel data	Sklypo duomenys
+Terrain	Reljefas
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Pavyzdiniai sklypai. Jūsų sklypai saugūs ir sugrįš, kai išjungsite Fermier 3.0.
+New functions are being built. Turn it on to try them.	Kuriamos naujos funkcijos. Įjunkite, kad jas išbandytumėte.
+Trial log	Bandomasis žurnalas
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Čia rašoma tik tai, ką naudoja Fermier 3.0. Išsaugokite telefone ir pridėkite prie pokalbio, kad būtų perskaitytas.
+Save on the phone	Išsaugoti telefone
+Delete the log	Ištrinti žurnalą
+Trial log deleted	Bandomasis žurnalas ištrintas
+Fermier 3.0 · in progress	Fermier 3.0 · kuriama
+Chernozem	Juodžemis
+Alluvial	Aliuvinis
+Luvisol	Luvisolis
+Sandy soil	Smėlinga dirva
+Vertisol	Vertisolis
+Other	Kita
+Sandy	Smėlis
+Sandy loam	Priesmėlis
+Loam	Priemolis
+Clay loam	Molingas priemolis
+Clay	Molis
+Never	Niekada
+Sometimes	Kartais
+Often	Dažnai
+Terrain downloaded %s	Reljefas atsisiųstas %s
+Terrain not downloaded yet	Reljefas dar neatsisiųstas
+works without internet	veikia be interneto
+Slope and lower places, from the relief of the area	Nuolydis ir žemesnės vietos pagal vietovės reljefą
+Terrain ›	Reljefas ›
+Download the terrain	Atsisiųsti reljefą
+Soil type	Dirvožemio tipas
+Texture	Struktūra
+Soil depth, cm	Dirvožemio gylis, cm
+e.g. 90	pvz. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Dirvožemio žemėlapio šioje versijoje nėra: tipą, struktūrą ir gylį įrašote patys. Tai, ką įrašote, pažymima „iš jūsų“; likusi dalis lieka „užpildyti“.
+Does water stand on the parcel?	Ar sklype telkšo vanduo?
+Irrigated?	Drėkinamas?
+Soil analysis (optional)	Dirvožemio analizė (neprivaloma)
+e.g. 6,8	pvz. 6,8
+Humus, %	Humusas, %
+e.g. 3,2	pvz. 3,2
+Phosphorus (P), mg/kg	Fosforas (P), mg/kg
+Potassium (K), mg/kg	Kalis (K), mg/kg
+Write only what your analysis says. Nothing is required.	Rašykite tik tai, ką sako jūsų analizė. Nieko nėra privaloma.
+Yield in a good year	Derlius gerais metais
+t/ha, for the crop on the parcel	t/ha, sklype auginamam augalui
+e.g. 6,0	pvz. 6,0
+Crops of the past years	Ankstesnių metų augalai
+Year	Metai
+e.g. 2025	pvz. 2025
+e.g. Sunflower	pvz. Saulėgrąža
+Yield, t/ha (optional)	Derlius, t/ha (neprivaloma)
+e.g. 2,8	pvz. 2,8
++ Add a year	+ Pridėti metus
+Write the year and the crop	Įrašykite metus ir augalą
+Put the parcel's corners on the map first	Pirmiausia pažymėkite žemėlapyje sklypo kampus
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Reljefas maždaug %s m taškui. Rodyklė rodo žemyn nuo šlaito; brūkšniuotos vietos žemesnės už aplinką.
+What the relief says	Ką sako reljefas
+Slope	Nuolydis
+Falls towards	Leidžiasi link
+Lower places	Žemesnės vietos
+Update the terrain	Atnaujinti reljefą
+estimated	apytikslis
+from you	iš jūsų
+Download the terrain for %s?	Atsisiųsti reljefą sklypui %s?
+Downloading the relief…	Atsisiunčiamas reljefas…
+You can go on working; the download runs in the background.	Galite dirbti toliau; atsisiuntimas vyksta fone.
+Downloading the relief… %s	Atsisiunčiamas reljefas… %s
+The relief could not be downloaded.	Nepavyko atsisiųsti reljefo.
+Check the internet connection and try again.	Patikrinkite interneto ryšį ir bandykite dar kartą.
+mean %s	vidutiniškai %s
+flat, no clear side	lygu, be aiškios pusės
+north	šiaurė
+north-east	šiaurės rytai
+east	rytai
+south-east	pietryčiai
+south	pietūs
+south-west	pietvakariai
+west	vakarai
+north-west	šiaurės vakarai
+none seen in this relief	šiame reljefe nematyti
+%n place · about %s ha	%n vieta · apie %s ha
+%n places · about %s ha	%n vietos · apie %s ha
+slope %1 · towards %2 · lower places: %3	nuolydis %1 · link %2 · žemesnės vietos: %3
+Relief of the parcel: slope %s	Sklypo reljefas: nuolydis %s
+IN PROGRESS	KURIAMA
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Tai pavyzdiniai sklypai. Jūsų sklypai saugūs ir sugrįš, kai išjungsite Fermier 3.0.
+Start the examples again	Pradėti pavyzdžius iš naujo
+Start the examples again?	Pradėti pavyzdžius iš naujo?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 pavyzdiniai sklypai grįžta į pradinę būseną. Jūsų sklypai neliečiami.
+Start again	Pradėti iš naujo
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Vienas reljefo taškas yra maždaug 27 m; mažos įdubos lygiame lauke šiuose duomenyse nematyti. Ar ten telkšo vanduo, sakote jūs, skiltyje „Sklypo duomenys“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Nuolydį ir žemesnes vietas matote ir be interneto. Išsaugota telefone:\n• Sklypo ir 500 m aplink jį reljefas (apie 27 m taškui)\n• Telefonui internetas reikalingas tik šiam atsisiuntimui
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Jungiklis Nustatymuose, tik Ūkininko režime ir pradžioje išjungtas. Įjungtas, puslapis Sklypai rodo 5 pavyzdinius sklypus prie Kalaraši, su Sklypo duomenimis ir Reljefu; jūsų sklypai paslėpti ir saugūs, o sugrįžta, kai jį išjungiate. Bandomasis žurnalas yra puslapyje Sklypai.
+Parcel data and Terrain	Sklypo duomenys ir Reljefas
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Sklypo duomenys: dirvožemis, vanduo, jūsų analizė ir ankstesnių metų augalai; tai, ką įrašote, svarbiau už įverčius. Reljefas: nuolydis, kryptis, į kurią leidžiasi, ir žemesnės vietos pagal vietovės reljefą; veikia be interneto.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Kol Fermier 3.0 įjungtas, matote 5 pavyzdinius sklypus prie Kalaraši. Jūsų sklypai paslėpti ir saugūs, o sugrįžta, kai išjungiate Nustatymuose. „Pradėti pavyzdžius iš naujo“ grąžina pavyzdžius į pradinę būseną; bandomasis žurnalas turi tik tai, ką daro Fermier 3.0, kad išsaugotumėte ir išsiųstumėte.

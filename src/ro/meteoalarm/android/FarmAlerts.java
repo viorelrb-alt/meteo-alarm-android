@@ -65,7 +65,7 @@ final class FarmAlerts {
 			}
 			told.remove("ore");
 			String today = Farm.date(now, 0), tom = Farm.date(now, 1);
-			for (Parcels.Parcel p : Parcels.all(ctx)) {
+			for (Parcels.Parcel p : Parcels.real(ctx)) {
 				try {
 					Crops.State st = CropStore.state(ctx, p);
 					boolean crop = false;

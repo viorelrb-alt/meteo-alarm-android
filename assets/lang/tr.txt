@@ -2777,3 +2777,100 @@ other cause	başka neden
 Area affected, ha	Etkilenen alan, ha
 Cause of the loss	Kaybın nedeni
 Lost, %	Kayıp, %
+Parcel data	Parsel verileri
+Terrain	Arazi
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Örnek parseller. Sizinkiler güvende ve Fermier 3.0'ı kapatınca geri gelir.
+New functions are being built. Turn it on to try them.	Yeni işlevler hazırlanıyor. Denemek için açın.
+Trial log	Deneme günlüğü
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Buraya yalnızca Fermier 3.0'ın kullandığı şeyler yazılır. Telefona kaydedin ve okunması için sohbete ekleyin.
+Save on the phone	Telefona kaydet
+Delete the log	Günlüğü sil
+Trial log deleted	Deneme günlüğü silindi
+Fermier 3.0 · in progress	Fermier 3.0 · hazırlanıyor
+Chernozem	Çernozem
+Alluvial	Alüvyal
+Luvisol	Luvisol
+Sandy soil	Kumlu toprak
+Vertisol	Vertisol
+Other	Diğer
+Sandy	Kumlu
+Sandy loam	Kumlu tın
+Loam	Tın
+Clay loam	Killi tın
+Clay	Kil
+Never	Asla
+Sometimes	Bazen
+Often	Sık sık
+Terrain downloaded %s	Arazi indirildi %s
+Terrain not downloaded yet	Arazi henüz indirilmedi
+works without internet	internetsiz çalışır
+Slope and lower places, from the relief of the area	Eğim ve alçak yerler, bölgenin kabartmasından
+Terrain ›	Arazi ›
+Download the terrain	Araziyi indir
+Soil type	Toprak türü
+Texture	Doku
+Soil depth, cm	Toprak derinliği, cm
+e.g. 90	örn. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Toprak haritası bu sürümde yok: türü, dokuyu ve derinliği siz yazarsınız. Yazdığınız „sizden“ diye işaretlenir; gerisi „doldurulacak“ olarak kalır.
+Does water stand on the parcel?	Parselde su birikiyor mu?
+Irrigated?	Sulanıyor mu?
+Soil analysis (optional)	Toprak analizi (isteğe bağlı)
+e.g. 6,8	örn. 6,8
+Humus, %	Humus, %
+e.g. 3,2	örn. 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Potasyum (K), mg/kg
+Write only what your analysis says. Nothing is required.	Yalnızca analizinizin söylediğini yazın. Hiçbir şey zorunlu değil.
+Yield in a good year	İyi bir yılda verim
+t/ha, for the crop on the parcel	t/ha, parseldeki ürün için
+e.g. 6,0	örn. 6,0
+Crops of the past years	Geçmiş yılların ürünleri
+Year	Yıl
+e.g. 2025	örn. 2025
+e.g. Sunflower	örn. Ayçiçeği
+Yield, t/ha (optional)	Verim, t/ha (isteğe bağlı)
+e.g. 2,8	örn. 2,8
++ Add a year	+ Yıl ekle
+Write the year and the crop	Yılı ve ürünü yazın
+Put the parcel's corners on the map first	Önce parselin köşelerini haritada işaretleyin
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Nokta başına yaklaşık %s m kabartma. Ok yokuş aşağıyı gösterir; taralı yerler çevresinden alçaktır.
+What the relief says	Kabartma ne diyor
+Slope	Eğim
+Falls towards	Şuraya doğru iner
+Lower places	Alçak yerler
+Update the terrain	Araziyi güncelle
+estimated	tahmini
+from you	sizden
+Download the terrain for %s?	%s için arazi indirilsin mi?
+Downloading the relief…	Kabartma indiriliyor…
+You can go on working; the download runs in the background.	Çalışmaya devam edebilirsiniz; indirme arka planda sürer.
+Downloading the relief… %s	Kabartma indiriliyor… %s
+The relief could not be downloaded.	Kabartma indirilemedi.
+Check the internet connection and try again.	İnternet bağlantısını kontrol edip yeniden deneyin.
+mean %s	ortalama %s
+flat, no clear side	düz, belirgin bir yön yok
+north	kuzey
+north-east	kuzeydoğu
+east	doğu
+south-east	güneydoğu
+south	güney
+south-west	güneybatı
+west	batı
+north-west	kuzeybatı
+none seen in this relief	bu kabartmada görülmüyor
+%n place · about %s ha	%n yer · yaklaşık %s ha
+%n places · about %s ha	%n yer · yaklaşık %s ha
+slope %1 · towards %2 · lower places: %3	eğim %1 · %2 yönüne · alçak yerler: %3
+Relief of the parcel: slope %s	Parselin kabartması: eğim %s
+IN PROGRESS	HAZIRLANIYOR
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Bunlar örnek parsellerdir. Sizinkiler güvende ve Fermier 3.0'ı kapatınca geri gelir.
+Start the examples again	Örnekleri yeniden başlat
+Start the examples again?	Örnekler yeniden başlatılsın mı?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 örnek parsel başlangıçtaki hâline döner. Kendi parselleriniz değişmez.
+Start again	Yeniden başlat
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Bir kabartma noktası yaklaşık 27 m'dir; düz bir tarladaki küçük çukurlar bu verilerde görünmez. Orada suyun birikip birikmediğini siz söylersiniz, „Parsel verileri“nde.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Eğimi ve alçak yerleri internetsiz de görürsünüz. Telefona kaydedilenler:\n• Parselin ve çevresindeki 500 m'nin kabartması (nokta başına yaklaşık 27 m)\n• Telefonun internete yalnızca bu indirme için ihtiyacı var
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Ayarlarda bir anahtar, yalnızca Çiftçi modunda ve başlangıçta kapalı. Açıkken Parseller sayfası Călărași yakınında 5 örnek parsel gösterir, Parsel verileri ve Arazi ile; kendi parselleriniz gizli ve güvendedir, kapatınca geri gelir. Deneme günlüğü Parseller sayfasındadır.
+Parcel data and Terrain	Parsel verileri ve Arazi
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Parsel verileri: toprak, su, analiziniz ve geçmiş yılların ürünleri; yazdığınız tahminlerden önce gelir. Arazi: eğim, indiği yön ve alçak yerler, bölgenin kabartmasından; internetsiz çalışır.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Fermier 3.0 açıkken Călărași yakınında 5 örnek parsel görürsünüz. Sizinkiler gizli ve güvendedir, Ayarlar'dan kapatınca geri gelir. „Örnekleri yeniden başlat“ örnekleri eski hâline getirir; deneme günlüğü yalnızca Fermier 3.0'ın yaptıklarını içerir, kaydedip göndermeniz için.

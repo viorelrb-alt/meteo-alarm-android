@@ -2843,3 +2843,100 @@ other cause	muu syy
 Area affected, ha	Vahingoittunut ala, ha
 Cause of the loss	Menetyksen syy
 Lost, %	Menetetty, %
+Parcel data	Lohkon tiedot
+Terrain	Maasto
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Esimerkkilohkot. Omasi lohkot ovat turvassa ja palaavat, kun suljet Fermier 3.0:n.
+New functions are being built. Turn it on to try them.	Uusia toimintoja rakennetaan. Ota se käyttöön kokeillaksesi niitä.
+Trial log	Kokeilupäiväkirja
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Tähän kirjoitetaan vain se, mitä Fermier 3.0 käyttää. Tallenna se puhelimeen ja liitä keskusteluun, jotta se voidaan lukea.
+Save on the phone	Tallenna puhelimeen
+Delete the log	Poista päiväkirja
+Trial log deleted	Kokeilupäiväkirja poistettu
+Fermier 3.0 · in progress	Fermier 3.0 · työn alla
+Chernozem	Mustamaa
+Alluvial	Alluviaalinen
+Luvisol	Luvisol
+Sandy soil	Hiekkamaa
+Vertisol	Vertisol
+Other	Muu
+Sandy	Hiekka
+Sandy loam	Hietamoreeni
+Loam	Multa
+Clay loam	Savinen multa
+Clay	Savi
+Never	Ei koskaan
+Sometimes	Joskus
+Often	Usein
+Terrain downloaded %s	Maasto ladattu %s
+Terrain not downloaded yet	Maastoa ei ole vielä ladattu
+works without internet	toimii ilman internetiä
+Slope and lower places, from the relief of the area	Kaltevuus ja matalammat kohdat alueen korkeusmuodoista
+Terrain ›	Maasto ›
+Download the terrain	Lataa maasto
+Soil type	Maalaji
+Texture	Rakenne
+Soil depth, cm	Maan syvyys, cm
+e.g. 90	esim. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Maaperäkarttaa ei ole tässä versiossa: tyypin, rakenteen ja syvyyden kirjoitat itse. Kirjoittamasi merkitään „sinulta“; loput jäävät „täydennettäviksi“.
+Does water stand on the parcel?	Seisooko lohkolla vesi?
+Irrigated?	Kasteltu?
+Soil analysis (optional)	Maa-analyysi (valinnainen)
+e.g. 6,8	esim. 6,8
+Humus, %	Humus, %
+e.g. 3,2	esim. 3,2
+Phosphorus (P), mg/kg	Fosfori (P), mg/kg
+Potassium (K), mg/kg	Kalium (K), mg/kg
+Write only what your analysis says. Nothing is required.	Kirjoita vain se, mitä analyysisi kertoo. Mikään ei ole pakollista.
+Yield in a good year	Sato hyvänä vuonna
+t/ha, for the crop on the parcel	t/ha, lohkon kasville
+e.g. 6,0	esim. 6,0
+Crops of the past years	Aiempien vuosien kasvit
+Year	Vuosi
+e.g. 2025	esim. 2025
+e.g. Sunflower	esim. Auringonkukka
+Yield, t/ha (optional)	Sato, t/ha (valinnainen)
+e.g. 2,8	esim. 2,8
++ Add a year	+ Lisää vuosi
+Write the year and the crop	Kirjoita vuosi ja kasvi
+Put the parcel's corners on the map first	Merkitse ensin lohkon kulmat kartalle
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Korkeusmuodot noin %s m pistettä kohden. Nuoli osoittaa alamäkeen; viivoitetut kohdat ovat ympäristöään matalampia.
+What the relief says	Mitä korkeusmuodot kertovat
+Slope	Kaltevuus
+Falls towards	Laskee kohti
+Lower places	Matalammat kohdat
+Update the terrain	Päivitä maasto
+estimated	arvio
+from you	sinulta
+Download the terrain for %s?	Ladataanko maasto lohkolle %s?
+Downloading the relief…	Ladataan korkeusmuotoja…
+You can go on working; the download runs in the background.	Voit jatkaa työskentelyä; lataus jatkuu taustalla.
+Downloading the relief… %s	Ladataan korkeusmuotoja… %s
+The relief could not be downloaded.	Korkeusmuotoja ei voitu ladata.
+Check the internet connection and try again.	Tarkista internetyhteys ja yritä uudelleen.
+mean %s	keskiarvo %s
+flat, no clear side	tasainen, ei selvää suuntaa
+north	pohjoinen
+north-east	koillinen
+east	itä
+south-east	kaakko
+south	etelä
+south-west	lounas
+west	länsi
+north-west	luode
+none seen in this relief	ei näy näissä korkeusmuodoissa
+%n place · about %s ha	%n kohta · noin %s ha
+%n places · about %s ha	%n kohtaa · noin %s ha
+slope %1 · towards %2 · lower places: %3	kaltevuus %1 · kohti suuntaa %2 · matalammat kohdat: %3
+Relief of the parcel: slope %s	Lohkon korkeusmuodot: kaltevuus %s
+IN PROGRESS	TYÖN ALLA
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Nämä ovat esimerkkilohkoja. Omasi ovat turvassa ja palaavat, kun suljet Fermier 3.0:n.
+Start the examples again	Aloita esimerkit alusta
+Start the examples again?	Aloitetaanko esimerkit alusta?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 esimerkkilohkoa palaa alkutilaan. Omiin lohkoihisi ei kosketa.
+Start again	Aloita alusta
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Yksi korkeuspiste on noin 27 m; tasaisen pellon pienet kuopat eivät näy näissä tiedoissa. Seisooko siinä vesi, sen kerrot sinä kohdassa „Lohkon tiedot“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Näet kaltevuuden ja matalammat kohdat myös ilman internetiä. Tallennettu puhelimeen:\n• Lohkon ja sen ympäristön 500 m korkeusmuodot (noin 27 m pistettä kohden)\n• Puhelin tarvitsee internetiä vain tähän lataukseen
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Kytkin Asetuksissa, vain Viljelijä-tilassa ja aluksi pois päältä. Päällä Lohkot-sivu näyttää 5 esimerkkilohkoa Călărașin lähellä, Lohkon tiedot ja Maasto mukana; omat lohkosi ovat piilossa ja turvassa ja palaavat, kun kytket sen pois. Kokeilupäiväkirja on Lohkot-sivulla.
+Parcel data and Terrain	Lohkon tiedot ja Maasto
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Lohkon tiedot: maa, vesi, oma analyysisi ja aiempien vuosien kasvit; se, mitä kirjoitat, menee arvioiden edelle. Maasto: kaltevuus, mihin suuntaan se laskee ja matalammat kohdat alueen korkeusmuodoista; toimii ilman internetiä.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Kun Fermier 3.0 on päällä, näet 5 esimerkkilohkoa Călărașin lähellä. Omasi ovat piilossa ja turvassa ja palaavat, kun kytket sen pois Asetuksissa. „Aloita esimerkit alusta“ palauttaa esimerkit ennalleen; kokeilupäiväkirjassa on vain se, mitä Fermier 3.0 tekee, tallennettavaksi ja lähetettäväksi.

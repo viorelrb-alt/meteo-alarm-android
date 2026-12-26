@@ -2843,3 +2843,100 @@ other cause	друга причина
 Area affected, ha	Засегната площ, ha
 Cause of the loss	Причина за загубата
 Lost, %	Загубено, %
+Parcel data	Данни за парцела
+Terrain	Терен
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Примерни парцели. Вашите са в безопасност и се връщат, когато изключите Fermier 3.0.
+New functions are being built. Turn it on to try them.	Създават се нови функции. Включете го, за да ги изпробвате.
+Trial log	Пробен дневник
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Тук се записва само това, което използва Fermier 3.0. Запазете го в телефона и го прикачете към чата, за да бъде прочетен.
+Save on the phone	Запази в телефона
+Delete the log	Изтрий дневника
+Trial log deleted	Пробният дневник е изтрит
+Fermier 3.0 · in progress	Fermier 3.0 · в процес на работа
+Chernozem	Чернозем
+Alluvial	Алувиална
+Luvisol	Лувисол
+Sandy soil	Песъчлива почва
+Vertisol	Вертисол
+Other	Друга
+Sandy	Песъчлива
+Sandy loam	Песъчливо-глинеста
+Loam	Глинеста смес
+Clay loam	Тежка глинеста
+Clay	Глина
+Never	Никога
+Sometimes	Понякога
+Often	Често
+Terrain downloaded %s	Теренът е изтеглен %s
+Terrain not downloaded yet	Теренът още не е изтеглен
+works without internet	работи без интернет
+Slope and lower places, from the relief of the area	Наклон и по-ниски места, от релефа на района
+Terrain ›	Терен ›
+Download the terrain	Изтегли терена
+Soil type	Тип почва
+Texture	Текстура
+Soil depth, cm	Дълбочина на почвата, см
+e.g. 90	напр. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Почвената карта я няма в тази версия: типа, текстурата и дълбочината ги пишете вие. Каквото напишете, се бележи „от вас“; останалото остава „за попълване“.
+Does water stand on the parcel?	Задържа ли се вода в парцела?
+Irrigated?	Поливен?
+Soil analysis (optional)	Почвен анализ (по желание)
+e.g. 6,8	напр. 6,8
+Humus, %	Хумус, %
+e.g. 3,2	напр. 3,2
+Phosphorus (P), mg/kg	Фосфор (P), мг/кг
+Potassium (K), mg/kg	Калий (K), мг/кг
+Write only what your analysis says. Nothing is required.	Пишете само това, което казва вашият анализ. Нищо не е задължително.
+Yield in a good year	Добив в добра година
+t/ha, for the crop on the parcel	т/ха, за културата на парцела
+e.g. 6,0	напр. 6,0
+Crops of the past years	Култури от минали години
+Year	Година
+e.g. 2025	напр. 2025
+e.g. Sunflower	напр. Слънчоглед
+Yield, t/ha (optional)	Добив, т/ха (по желание)
+e.g. 2,8	напр. 2,8
++ Add a year	+ Добави година
+Write the year and the crop	Напишете годината и културата
+Put the parcel's corners on the map first	Първо отбележете ъглите на парцела на картата
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Релеф от около %s м на точка. Стрелката сочи надолу по склона; щрихованите места са по-ниски от околността си.
+What the relief says	Какво казва релефът
+Slope	Наклон
+Falls towards	Спуска се към
+Lower places	По-ниски места
+Update the terrain	Обнови терена
+estimated	приблизително
+from you	от вас
+Download the terrain for %s?	Да изтегля ли терена за %s?
+Downloading the relief…	Изтегляне на релефа…
+You can go on working; the download runs in the background.	Можете да продължите да работите; изтеглянето върви на заден план.
+Downloading the relief… %s	Изтегляне на релефа… %s
+The relief could not be downloaded.	Релефът не можа да бъде изтеглен.
+Check the internet connection and try again.	Проверете връзката с интернет и опитайте отново.
+mean %s	средно %s
+flat, no clear side	равно, без ясна посока
+north	север
+north-east	североизток
+east	изток
+south-east	югоизток
+south	юг
+south-west	югозапад
+west	запад
+north-west	северозапад
+none seen in this relief	не се виждат в този релеф
+%n place · about %s ha	%n място · около %s ха
+%n places · about %s ha	%n места · около %s ха
+slope %1 · towards %2 · lower places: %3	наклон %1 · към %2 · по-ниски места: %3
+Relief of the parcel: slope %s	Релеф на парцела: наклон %s
+IN PROGRESS	В ПРОЦЕС НА РАБОТА
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Това са примерни парцели. Вашите са в безопасност и се връщат, когато изключите Fermier 3.0.
+Start the examples again	Започни примерите отначало
+Start the examples again?	Да започна ли примерите отначало?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5-те примерни парцела се връщат в първоначалния си вид. Вашите собствени парцели не се пипат.
+Start again	Започни отначало
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Една точка от релефа е около 27 м; малките падини в равно поле не се виждат в тези данни. Дали там се задържа вода, казвате вие, в „Данни за парцела“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Виждате наклона и по-ниските места и без интернет. Запазено в телефона:\n• Релефът на парцела и на 500 м около него (около 27 м на точка)\n• Телефонът има нужда от интернет само за това изтегляне
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Превключвател в Настройки, само в режим Фермер и изключен в началото. Включен, страницата Парцели показва 5 примерни парцела край Кълъраши, с Данни за парцела и Терен; вашите парцели са скрити и в безопасност и се връщат, когато го изключите. Пробният дневник е на страницата Парцели.
+Parcel data and Terrain	Данни за парцела и Терен
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Данни за парцела: почвата, водата, вашият анализ и културите от минали години; каквото напишете, има приоритет пред приблизителните стойности. Терен: наклон, накъде се спуска и по-ниски места, от релефа на района; работи без интернет.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Докато Fermier 3.0 е включен, виждате 5 примерни парцела край Кълъраши. Вашите са скрити и в безопасност и се връщат, когато го изключите от Настройки. „Започни примерите отначало“ връща примерите, каквито бяха; пробният дневник съдържа само това, което прави Fermier 3.0, за запазване и изпращане.

@@ -2843,3 +2843,100 @@ other cause	anden årsag
 Area affected, ha	Berørt areal, ha
 Cause of the loss	Årsag til tabet
 Lost, %	Tabt, %
+Parcel data	Markens oplysninger
+Terrain	Terræn
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Eksempelmarker. Dine egne er i sikkerhed og kommer tilbage, når du slår Fermier 3.0 fra.
+New functions are being built. Turn it on to try them.	Nye funktioner er under udvikling. Slå det til for at prøve dem.
+Trial log	Prøvelog
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Her skrives kun det, som Fermier 3.0 bruger. Gem den på telefonen og føj den til chatten, så den kan læses.
+Save on the phone	Gem på telefonen
+Delete the log	Slet loggen
+Trial log deleted	Prøveloggen er slettet
+Fermier 3.0 · in progress	Fermier 3.0 · under udvikling
+Chernozem	Sortjord
+Alluvial	Alluvial
+Luvisol	Luvisol
+Sandy soil	Sandjord
+Vertisol	Vertisol
+Other	Anden
+Sandy	Sand
+Sandy loam	Sandblandet lerjord
+Loam	Lerjord
+Clay loam	Lerholdig lerjord
+Clay	Ler
+Never	Aldrig
+Sometimes	Nogle gange
+Often	Ofte
+Terrain downloaded %s	Terræn hentet %s
+Terrain not downloaded yet	Terrænet er ikke hentet endnu
+works without internet	virker uden internet
+Slope and lower places, from the relief of the area	Hældning og lavere steder, ud fra områdets relief
+Terrain ›	Terræn ›
+Download the terrain	Hent terrænet
+Soil type	Jordtype
+Texture	Tekstur
+Soil depth, cm	Jorddybde, cm
+e.g. 90	fx 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Jordkortet er ikke med i denne version: type, tekstur og dybde skriver du selv. Det du skriver, markeres „fra dig“; resten forbliver „til udfyldning“.
+Does water stand on the parcel?	Står der vand på marken?
+Irrigated?	Vandet?
+Soil analysis (optional)	Jordanalyse (valgfrit)
+e.g. 6,8	fx 6,8
+Humus, %	Humus, %
+e.g. 3,2	fx 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Kalium (K), mg/kg
+Write only what your analysis says. Nothing is required.	Skriv kun det, din analyse siger. Intet er obligatorisk.
+Yield in a good year	Udbytte i et godt år
+t/ha, for the crop on the parcel	t/ha, for afgrøden på marken
+e.g. 6,0	fx 6,0
+Crops of the past years	Afgrøder fra tidligere år
+Year	År
+e.g. 2025	fx 2025
+e.g. Sunflower	fx Solsikke
+Yield, t/ha (optional)	Udbytte, t/ha (valgfrit)
+e.g. 2,8	fx 2,8
++ Add a year	+ Tilføj et år
+Write the year and the crop	Skriv året og afgrøden
+Put the parcel's corners on the map first	Sæt først markens hjørner på kortet
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Relief på omkring %s m pr. punkt. Pilen peger nedad; de skraverede steder ligger lavere end omgivelserne.
+What the relief says	Hvad reliefet siger
+Slope	Hældning
+Falls towards	Falder mod
+Lower places	Lavere steder
+Update the terrain	Opdater terrænet
+estimated	anslået
+from you	fra dig
+Download the terrain for %s?	Hent terrænet for %s?
+Downloading the relief…	Henter reliefet…
+You can go on working; the download runs in the background.	Du kan arbejde videre; hentningen kører i baggrunden.
+Downloading the relief… %s	Henter reliefet… %s
+The relief could not be downloaded.	Reliefet kunne ikke hentes.
+Check the internet connection and try again.	Tjek internetforbindelsen, og prøv igen.
+mean %s	middel %s
+flat, no clear side	jævnt, ingen tydelig side
+north	nord
+north-east	nordøst
+east	øst
+south-east	sydøst
+south	syd
+south-west	sydvest
+west	vest
+north-west	nordvest
+none seen in this relief	ingen set i dette relief
+%n place · about %s ha	%n sted · omkring %s ha
+%n places · about %s ha	%n steder · omkring %s ha
+slope %1 · towards %2 · lower places: %3	hældning %1 · mod %2 · lavere steder: %3
+Relief of the parcel: slope %s	Markens relief: hældning %s
+IN PROGRESS	UNDER UDVIKLING
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Det er eksempelmarker. Dine egne er i sikkerhed og kommer tilbage, når du slår Fermier 3.0 fra.
+Start the examples again	Start eksemplerne forfra
+Start the examples again?	Start eksemplerne forfra?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	De 5 eksempelmarker går tilbage til, som de var i starten. Dine egne marker røres ikke.
+Start again	Start forfra
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Et reliefpunkt er omkring 27 m; små lavninger på en jævn mark ses ikke i disse data. Om der står vand der, siger du selv, i „Markens oplysninger“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Du ser hældningen og de lavere steder, også uden internet. Gemt på telefonen:\n• Markens relief og 500 m rundt om (omkring 27 m pr. punkt)\n• Telefonen har kun brug for internet til denne hentning
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	En kontakt i Indstillinger, kun i Landmandstilstand og slået fra i starten. Slået til viser siden Marker 5 eksempelmarker nær Călărași med Markens oplysninger og Terræn; dine egne marker er skjulte og i sikkerhed og kommer tilbage, når du slår den fra. Prøveloggen er på siden Marker.
+Parcel data and Terrain	Markens oplysninger og Terræn
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Markens oplysninger: jorden, vandet, din analyse og tidligere års afgrøder; det du skriver, går forud for skønnene. Terræn: hældning, hvilken vej det falder og lavere steder, ud fra områdets relief; virker uden internet.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Mens Fermier 3.0 er slået til, ser du 5 eksempelmarker nær Călărași. Dine egne er skjulte og i sikkerhed og kommer tilbage, når du slår det fra i Indstillinger. „Start eksemplerne forfra“ sætter eksemplerne tilbage; prøveloggen indeholder kun det, Fermier 3.0 gør, til at gemme og sende.

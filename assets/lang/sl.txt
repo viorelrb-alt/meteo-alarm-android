@@ -2843,3 +2843,100 @@ other cause	drug vzrok
 Area affected, ha	Prizadeta površina, ha
 Cause of the loss	Vzrok izgube
 Lost, %	Izgubljeno, %
+Parcel data	Podatki o parceli
+Terrain	Teren
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Primeri parcel. Vaše so na varnem in se vrnejo, ko izklopite Fermier 3.0.
+New functions are being built. Turn it on to try them.	Nastajajo nove funkcije. Vklopite ga, da jih preizkusite.
+Trial log	Preizkusni dnevnik
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Tu se zapiše samo tisto, kar uporablja Fermier 3.0. Shranite ga v telefon in ga priložite klepetu, da ga lahko preberejo.
+Save on the phone	Shrani v telefon
+Delete the log	Izbriši dnevnik
+Trial log deleted	Preizkusni dnevnik izbrisan
+Fermier 3.0 · in progress	Fermier 3.0 · v delu
+Chernozem	Černozem
+Alluvial	Aluvialna tla
+Luvisol	Luvisol
+Sandy soil	Peščena tla
+Vertisol	Vertisol
+Other	Drugo
+Sandy	Peščena
+Sandy loam	Peščena ilovica
+Loam	Ilovica
+Clay loam	Glinasta ilovica
+Clay	Glina
+Never	Nikoli
+Sometimes	Včasih
+Often	Pogosto
+Terrain downloaded %s	Teren prenesen %s
+Terrain not downloaded yet	Teren še ni prenesen
+works without internet	deluje brez interneta
+Slope and lower places, from the relief of the area	Naklon in nižja mesta, iz reliefa območja
+Terrain ›	Teren ›
+Download the terrain	Prenesi teren
+Soil type	Vrsta tal
+Texture	Tekstura
+Soil depth, cm	Globina tal, cm
+e.g. 90	npr. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Karte tal v tej različici ni: vrsto, teksturo in globino vpišete sami. Kar vpišete, je označeno „od vas“; ostalo ostane „za dopolnitev“.
+Does water stand on the parcel?	Ali na parceli obstaja voda?
+Irrigated?	Namakana?
+Soil analysis (optional)	Analiza tal (neobvezno)
+e.g. 6,8	npr. 6,8
+Humus, %	Humus, %
+e.g. 3,2	npr. 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Kalij (K), mg/kg
+Write only what your analysis says. Nothing is required.	Vpišite samo to, kar pravi vaša analiza. Nič ni obvezno.
+Yield in a good year	Pridelek v dobrem letu
+t/ha, for the crop on the parcel	t/ha, za posevek na parceli
+e.g. 6,0	npr. 6,0
+Crops of the past years	Posevki preteklih let
+Year	Leto
+e.g. 2025	npr. 2025
+e.g. Sunflower	npr. Sončnica
+Yield, t/ha (optional)	Pridelek, t/ha (neobvezno)
+e.g. 2,8	npr. 2,8
++ Add a year	+ Dodaj leto
+Write the year and the crop	Vpišite leto in posevek
+Put the parcel's corners on the map first	Najprej označite vogale parcele na karti
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Relief približno %s m na točko. Puščica kaže navzdol po pobočju; šrafirana mesta so nižja od okolice.
+What the relief says	Kaj pravi relief
+Slope	Naklon
+Falls towards	Pada proti
+Lower places	Nižja mesta
+Update the terrain	Posodobi teren
+estimated	ocenjeno
+from you	od vas
+Download the terrain for %s?	Prenesem teren za %s?
+Downloading the relief…	Prenašanje reliefa…
+You can go on working; the download runs in the background.	Lahko delate naprej; prenos poteka v ozadju.
+Downloading the relief… %s	Prenašanje reliefa… %s
+The relief could not be downloaded.	Reliefa ni bilo mogoče prenesti.
+Check the internet connection and try again.	Preverite internetno povezavo in poskusite znova.
+mean %s	povprečje %s
+flat, no clear side	ravno, brez jasne smeri
+north	sever
+north-east	severovzhod
+east	vzhod
+south-east	jugovzhod
+south	jug
+south-west	jugozahod
+west	zahod
+north-west	severozahod
+none seen in this relief	v tem reliefu jih ni videti
+%n place · about %s ha	%n mesto · približno %s ha
+%n places · about %s ha	%n mesta · približno %s ha
+slope %1 · towards %2 · lower places: %3	naklon %1 · proti %2 · nižja mesta: %3
+Relief of the parcel: slope %s	Relief parcele: naklon %s
+IN PROGRESS	V DELU
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	To so primeri parcel. Vaše so na varnem in se vrnejo, ko izklopite Fermier 3.0.
+Start the examples again	Začni primere znova
+Start the examples again?	Začnem primere znova?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Pet primerov parcel se vrne v začetno stanje. Vaše lastne parcele ostanejo nedotaknjene.
+Start again	Začni znova
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Ena točka reliefa je približno 27 m; majhne kotanje na ravnem polju se v teh podatkih ne vidijo. Ali tam stoji voda, poveste vi, v „Podatki o parceli“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Naklon in nižja mesta vidite tudi brez interneta. Shranjeno v telefonu:\n• Relief parcele in 500 m okoli nje (približno 27 m na točko)\n• Telefon potrebuje internet samo za ta prenos
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Stikalo v Nastavitvah, samo v načinu Kmet in na začetku izklopljeno. Vklopljeno prikaže stran Parcele 5 primerov parcel pri Călărașiju s Podatki o parceli in Terenom; vaše parcele so skrite in na varnem ter se vrnejo, ko ga izklopite. Preizkusni dnevnik je na strani Parcele.
+Parcel data and Terrain	Podatki o parceli in Teren
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Podatki o parceli: tla, voda, vaša analiza in posevki preteklih let; kar vpišete, ima prednost pred ocenami. Teren: naklon, stran, proti kateri pada, in nižja mesta, iz reliefa območja; deluje brez interneta.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Dokler je Fermier 3.0 vklopljen, vidite 5 primerov parcel pri Călărașiju. Vaše so skrite in na varnem ter se vrnejo, ko ga izklopite v Nastavitvah. „Začni primere znova“ vrne primere, kakršni so bili; preizkusni dnevnik vsebuje samo to, kar dela Fermier 3.0, za shranjevanje in pošiljanje.

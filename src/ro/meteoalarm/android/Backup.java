@@ -135,7 +135,7 @@ final class Backup {
 		java.util.List<Long> ids = new ArrayList<Long>();
 		if (sel.on[PARCELS]) {
 			StringBuilder b = new StringBuilder();
-			for (Parcels.Parcel x : Parcels.all(ctx)) {
+			for (Parcels.Parcel x : Parcels.real(ctx)) {
 				if (sel.offParcels.contains(x.id)) continue;
 				b.append((sel.on[CROPS] ? x : bare(x)).line()).append('\n');
 				ids.add(x.id);
@@ -145,12 +145,12 @@ final class Backup {
 		// v2.130 (Viorel): the crops and their dates also on their own (they reach parcels of the same id).
 		if (sel.on[CROPS]) {
 			JSONObject cr = new JSONObject();
-			for (Parcels.Parcel x : Parcels.all(ctx))
+			for (Parcels.Parcel x : Parcels.real(ctx))
 				if (!sel.offParcels.contains(x.id) && hasCrop(x)) cr.put(String.valueOf(x.id), x.crop + "\t" + x.ctype + "\t" + x.sow);
 			o.put("crops", cr);
 			// v2.280 (Viorel 01.12): each parcel's crops and history (its subparcels, its log of facts, its daily weather).
 			JSONObject cf = new JSONObject();
-			for (Parcels.Parcel x : Parcels.all(ctx)) {
+			for (Parcels.Parcel x : Parcels.real(ctx)) {
 				if (sel.offParcels.contains(x.id)) continue;
 				JSONObject one = new JSONObject();
 				String[] fs = CropStore.files(x.id), keys = { "state", "log", "days", "bin" };
@@ -228,8 +228,8 @@ final class Backup {
 		if (o == null) {
 			Map<String, ?> all = p.getAll();
 			n[TOWNS] = lines(p, "myCities").size() + lines(p, "favs").size() + lines(p, "favsUS").size();
-			n[PARCELS] = Parcels.all(ctx).size();
-			for (Parcels.Parcel x : Parcels.all(ctx)) if (hasCrop(x)) n[CROPS]++;
+			n[PARCELS] = Parcels.real(ctx).size();
+			for (Parcels.Parcel x : Parcels.real(ctx)) if (hasCrop(x)) n[CROPS]++;
 			for (String k : all.keySet()) if (parcelKey(k)) n[BELLS]++;
 			n[BIN] = lines(p, "parcelBin").size();
 			n[VISITS] = new Visits(p.getString("visits", "")).size();
@@ -367,7 +367,7 @@ final class Backup {
 		}
 		// Parcels by id: Add keeps this phone's parcel when both have it.
 		if (on[PARCELS] && o.has("parcels")) {
-			List<Parcels.Parcel> mine = replace ? new ArrayList<Parcels.Parcel>() : Parcels.all(ctx);
+			List<Parcels.Parcel> mine = replace ? new ArrayList<Parcels.Parcel>() : Parcels.real(ctx);
 			for (String l : o.optString("parcels", "").split("\n")) {
 				Parcels.Parcel x = Parcels.Parcel.of(l);
 				if (x == null || sel.offParcels.contains(x.id)) continue;

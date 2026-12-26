@@ -2843,3 +2843,100 @@ other cause	iná príčina
 Area affected, ha	Zasiahnutá plocha, ha
 Cause of the loss	Príčina straty
 Lost, %	Stratené, %
+Parcel data	Údaje o parcele
+Terrain	Terén
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Ukážkové parcely. Vaše vlastné sú v bezpečí a vrátia sa, keď Fermier 3.0 vypnete.
+New functions are being built. Turn it on to try them.	Vznikajú nové funkcie. Zapnite ho a vyskúšajte ich.
+Trial log	Skúšobný denník
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Zapisuje sa sem len to, čo Fermier 3.0 používa. Uložte ho do telefónu a priložte k chatu, aby sa dal prečítať.
+Save on the phone	Uložiť do telefónu
+Delete the log	Zmazať denník
+Trial log deleted	Skúšobný denník zmazaný
+Fermier 3.0 · in progress	Fermier 3.0 · rozpracované
+Chernozem	Černozem
+Alluvial	Nivná pôda
+Luvisol	Luvizem
+Sandy soil	Piesočnatá pôda
+Vertisol	Vertisol
+Other	Iná
+Sandy	Piesočnatá
+Sandy loam	Hlinitopiesočnatá
+Loam	Hlinitá
+Clay loam	Ílovitohlinitá
+Clay	Ílovitá
+Never	Nikdy
+Sometimes	Niekedy
+Often	Často
+Terrain downloaded %s	Terén stiahnutý %s
+Terrain not downloaded yet	Terén ešte nie je stiahnutý
+works without internet	funguje bez internetu
+Slope and lower places, from the relief of the area	Sklon a nižšie miesta, z reliéfu oblasti
+Terrain ›	Terén ›
+Download the terrain	Stiahnuť terén
+Soil type	Typ pôdy
+Texture	Textúra
+Soil depth, cm	Hĺbka pôdy, cm
+e.g. 90	napr. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Pôdna mapa v tejto verzii nie je: typ, textúru a hĺbku píšete vy. To, čo napíšete, je označené „od vás“; zvyšok ostáva „na doplnenie“.
+Does water stand on the parcel?	Stojí na parcele voda?
+Irrigated?	Zavlažovaná?
+Soil analysis (optional)	Rozbor pôdy (nepovinné)
+e.g. 6,8	napr. 6,8
+Humus, %	Humus, %
+e.g. 3,2	napr. 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Draslík (K), mg/kg
+Write only what your analysis says. Nothing is required.	Píšte len to, čo hovorí váš rozbor. Nič nie je povinné.
+Yield in a good year	Úroda v dobrom roku
+t/ha, for the crop on the parcel	t/ha, pre plodinu na parcele
+e.g. 6,0	napr. 6,0
+Crops of the past years	Plodiny z minulých rokov
+Year	Rok
+e.g. 2025	napr. 2025
+e.g. Sunflower	napr. Slnečnica
+Yield, t/ha (optional)	Úroda, t/ha (nepovinné)
+e.g. 2,8	napr. 2,8
++ Add a year	+ Pridať rok
+Write the year and the crop	Napíšte rok a plodinu
+Put the parcel's corners on the map first	Najprv vyznačte na mape rohy parcely
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Reliéf približne %s m na bod. Šípka ukazuje z kopca; šrafované miesta sú nižšie než okolie.
+What the relief says	Čo hovorí reliéf
+Slope	Sklon
+Falls towards	Klesá k
+Lower places	Nižšie miesta
+Update the terrain	Aktualizovať terén
+estimated	odhad
+from you	od vás
+Download the terrain for %s?	Stiahnuť terén pre %s?
+Downloading the relief…	Sťahuje sa reliéf…
+You can go on working; the download runs in the background.	Môžete pracovať ďalej; sťahovanie beží na pozadí.
+Downloading the relief… %s	Sťahuje sa reliéf… %s
+The relief could not be downloaded.	Reliéf sa nepodarilo stiahnuť.
+Check the internet connection and try again.	Skontrolujte pripojenie na internet a skúste to znova.
+mean %s	priemer %s
+flat, no clear side	rovina, bez zjavnej strany
+north	sever
+north-east	severovýchod
+east	východ
+south-east	juhovýchod
+south	juh
+south-west	juhozápad
+west	západ
+north-west	severozápad
+none seen in this relief	žiadne v tomto reliéfe nevidno
+%n place · about %s ha	%n miesto · približne %s ha
+%n places · about %s ha	%n miest · približne %s ha
+slope %1 · towards %2 · lower places: %3	sklon %1 · k %2 · nižšie miesta: %3
+Relief of the parcel: slope %s	Reliéf parcely: sklon %s
+IN PROGRESS	ROZPRACOVANÉ
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Toto sú ukážkové parcely. Vaše vlastné sú v bezpečí a vrátia sa, keď Fermier 3.0 vypnete.
+Start the examples again	Začať ukážky odznova
+Start the examples again?	Začať ukážky odznova?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	Päť ukážkových parciel sa vráti do pôvodného stavu. Vaše vlastné parcely sa nemenia.
+Start again	Začať odznova
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Bod reliéfu má približne 27 m; malé preliačiny na rovnom poli v týchto dátach nevidno. Či tam stojí voda, poviete vy, v „Údaje o parcele“.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Vidíte sklon a nižšie miesta aj bez internetu. Uložené v telefóne:\n• Reliéf parcely a 500 m okolo nej (približne 27 m na bod)\n• Telefón potrebuje internet len na toto sťahovanie
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Prepínač v Nastaveniach, len v režime Farmár a na začiatku vypnutý. Zapnutý ukáže stránka Parcely 5 ukážkových parciel pri Călărași s Údajmi o parcele a Terénom; vaše parcely sú skryté a v bezpečí a po vypnutí sa vrátia. Skúšobný denník je na stránke Parcely.
+Parcel data and Terrain	Údaje o parcele a Terén
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Údaje o parcele: pôda, voda, váš rozbor a plodiny z minulých rokov; to, čo napíšete, má prednosť pred odhadmi. Terén: sklon, strana, ku ktorej klesá, a nižšie miesta, z reliéfu oblasti; funguje bez internetu.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Kým je Fermier 3.0 zapnutý, vidíte 5 ukážkových parciel pri Călărași. Vaše vlastné sú skryté a v bezpečí a vrátia sa, keď ho vypnete v Nastaveniach. „Začať ukážky odznova“ vráti ukážky do pôvodného stavu; skúšobný denník obsahuje len to, čo Fermier 3.0 robí, na uloženie a odoslanie.

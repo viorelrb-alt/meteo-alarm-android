@@ -2843,3 +2843,100 @@ other cause	inna przyczyna
 Area affected, ha	Dotknięta powierzchnia, ha
 Cause of the loss	Przyczyna straty
 Lost, %	Utracono, %
+Parcel data	Dane działki
+Terrain	Teren
+Example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	Działki przykładowe. Twoje są bezpieczne i wrócą, gdy wyłączysz Fermier 3.0.
+New functions are being built. Turn it on to try them.	Powstają nowe funkcje. Włącz, aby ich spróbować.
+Trial log	Dziennik próbny
+Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.	Zapisuje się tu tylko to, czego używa Fermier 3.0. Zapisz go w telefonie i dołącz do czatu, aby został przeczytany.
+Save on the phone	Zapisz w telefonie
+Delete the log	Usuń dziennik
+Trial log deleted	Dziennik próbny usunięty
+Fermier 3.0 · in progress	Fermier 3.0 · w toku
+Chernozem	Czarnoziem
+Alluvial	Mada
+Luvisol	Gleba płowa
+Sandy soil	Gleba piaszczysta
+Vertisol	Wertisol
+Other	Inna
+Sandy	Piaszczysta
+Sandy loam	Piasek gliniasty
+Loam	Glina
+Clay loam	Glina ilasta
+Clay	Ił
+Never	Nigdy
+Sometimes	Czasami
+Often	Często
+Terrain downloaded %s	Teren pobrany %s
+Terrain not downloaded yet	Teren jeszcze nie pobrany
+works without internet	działa bez internetu
+Slope and lower places, from the relief of the area	Nachylenie i niższe miejsca, z rzeźby okolicy
+Terrain ›	Teren ›
+Download the terrain	Pobierz teren
+Soil type	Typ gleby
+Texture	Struktura
+Soil depth, cm	Głębokość gleby, cm
+e.g. 90	np. 90
+The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.	Mapy gleb nie ma w tej wersji: typ, strukturę i głębokość wpisujesz sam. To, co wpiszesz, jest oznaczone „od ciebie”; reszta pozostaje „do uzupełnienia”.
+Does water stand on the parcel?	Czy na działce stoi woda?
+Irrigated?	Nawadniana?
+Soil analysis (optional)	Analiza gleby (opcjonalnie)
+e.g. 6,8	np. 6,8
+Humus, %	Próchnica, %
+e.g. 3,2	np. 3,2
+Phosphorus (P), mg/kg	Fosfor (P), mg/kg
+Potassium (K), mg/kg	Potas (K), mg/kg
+Write only what your analysis says. Nothing is required.	Wpisz tylko to, co mówi twoja analiza. Nic nie jest obowiązkowe.
+Yield in a good year	Plon w dobrym roku
+t/ha, for the crop on the parcel	t/ha, dla uprawy na działce
+e.g. 6,0	np. 6,0
+Crops of the past years	Uprawy z minionych lat
+Year	Rok
+e.g. 2025	np. 2025
+e.g. Sunflower	np. Słonecznik
+Yield, t/ha (optional)	Plon, t/ha (opcjonalnie)
+e.g. 2,8	np. 2,8
++ Add a year	+ Dodaj rok
+Write the year and the crop	Wpisz rok i uprawę
+Put the parcel's corners on the map first	Najpierw zaznacz na mapie narożniki działki
+Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.	Rzeźba o rozdzielczości około %s m na punkt. Strzałka wskazuje w dół zbocza; zakreskowane miejsca są niższe niż otoczenie.
+What the relief says	Co mówi rzeźba
+Slope	Nachylenie
+Falls towards	Opada ku
+Lower places	Niższe miejsca
+Update the terrain	Zaktualizuj teren
+estimated	szacowane
+from you	od ciebie
+Download the terrain for %s?	Pobrać teren dla %s?
+Downloading the relief…	Pobieranie rzeźby…
+You can go on working; the download runs in the background.	Możesz pracować dalej; pobieranie trwa w tle.
+Downloading the relief… %s	Pobieranie rzeźby… %s
+The relief could not be downloaded.	Nie udało się pobrać rzeźby.
+Check the internet connection and try again.	Sprawdź połączenie z internetem i spróbuj ponownie.
+mean %s	średnio %s
+flat, no clear side	płasko, bez wyraźnej strony
+north	północ
+north-east	północny wschód
+east	wschód
+south-east	południowy wschód
+south	południe
+south-west	południowy zachód
+west	zachód
+north-west	północny zachód
+none seen in this relief	brak w tej rzeźbie
+%n place · about %s ha	%n miejsce · około %s ha
+%n places · about %s ha	%n miejsc · około %s ha
+slope %1 · towards %2 · lower places: %3	nachylenie %1 · ku %2 · niższe miejsca: %3
+Relief of the parcel: slope %s	Rzeźba działki: nachylenie %s
+IN PROGRESS	W TOKU
+These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.	To są działki przykładowe. Twoje są bezpieczne i wrócą, gdy wyłączysz Fermier 3.0.
+Start the examples again	Zacznij przykłady od nowa
+Start the examples again?	Zacząć przykłady od nowa?
+The 5 example parcels go back to how they were at the start. Your own parcels are not touched.	5 działek przykładowych wraca do stanu początkowego. Twoje własne działki nie są ruszane.
+Start again	Zacznij od nowa
+A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.	Punkt rzeźby ma około 27 m; małych zagłębień na płaskim polu nie widać w tych danych. To, czy stoi tam woda, mówisz ty, w „Dane działki”.
+You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download	Widzisz nachylenie i niższe miejsca, także bez internetu. Zapisano w telefonie:\n• Rzeźbę działki i 500 m wokół niej (około 27 m na punkt)\n• Telefon potrzebuje internetu tylko do tego pobierania
+A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.	Przełącznik w Ustawieniach, tylko w trybie Rolnik i na początku wyłączony. Włączony pokazuje na stronie Działki 5 działek przykładowych koło Călărași, z Danymi działki i Terenem; twoje działki są ukryte i bezpieczne, a wrócą po wyłączeniu. Dziennik próbny jest na stronie Działki.
+Parcel data and Terrain	Dane działki i Teren
+Parcel data: the soil, the water, your analysis and the crops of the past years; what you write has priority over the estimates. Terrain: slope, the side it falls towards and the lower places, from the relief of the area; it works without internet.	Dane działki: gleba, woda, twoja analiza i uprawy z minionych lat; to, co wpiszesz, ma pierwszeństwo przed szacunkami. Teren: nachylenie, strona, ku której opada, i niższe miejsca, z rzeźby okolicy; działa bez internetu.
+While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.	Dopóki Fermier 3.0 jest włączony, widzisz 5 działek przykładowych koło Călărași. Twoje są ukryte i bezpieczne, a wrócą po wyłączeniu w Ustawieniach. „Zacznij przykłady od nowa” przywraca przykłady; dziennik próbny zawiera tylko to, co robi Fermier 3.0, do zapisania i wysłania.

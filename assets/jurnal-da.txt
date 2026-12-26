@@ -1,5 +1,6 @@
-Nuværende version: v.2.364 · 26.12.2026
+Nuværende version: v.3.010 · 27.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Fermier 3.0 (under udvikling)|En kontakt i Indstillinger: 5 eksempelmarker, markens oplysninger, terræn fra reliefet og en prøvelog. Dine egne marker er i sikkerhed.
 »@parcel Afgrøde tabt|Dato, årsag og hvor meget; gemmes i Sæsoner og i PDF.
 »@log Logbog|Gemmer de sidste 30 dage.
 »@parcel Valg af marker|En liste med flueben, der står stille, når du vælger.

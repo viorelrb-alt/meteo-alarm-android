@@ -119,7 +119,7 @@ final class ParcelCopy {
 	/** True when the farmer should be reminded: the data changed since the last export, and it is time (by the chosen frequency). */
 	static boolean remind(Context ctx, long now) {
 		SharedPreferences p = Fetcher.prefs(ctx);
-		if (!p.getBoolean("farmer", false) || Parcels.all(ctx).isEmpty() || !due(freq(ctx), p.getLong(SENT, 0), now)) return false;
+		if (!p.getBoolean("farmer", false) || Parcels.real(ctx).isEmpty() || !due(freq(ctx), p.getLong(SENT, 0), now)) return false;
 		try {
 			if (hash(Backup.export(ctx, sel())).equals(p.getString(SENT_HASH, ""))) return false;
 			if (p.getLong(SINCE, 0) == 0) p.edit().putLong(SINCE, now).apply();
@@ -165,7 +165,7 @@ final class ParcelCopy {
 		long now = System.currentTimeMillis();
 		// with no copy in the folder yet, the first one is made at once
 		boolean none = copies(ctx).isEmpty();
-		if (freq(ctx) == 0 || !none && !due(freq(ctx), p.getLong(LAST, 0), now) || Parcels.all(ctx).isEmpty()) return;
+		if (freq(ctx) == 0 || !none && !due(freq(ctx), p.getLong(LAST, 0), now) || Parcels.real(ctx).isEmpty()) return;
 		try {
 			String text = Backup.export(ctx, sel()), h = hash(text);
 			// nothing new since the last copy: that one is still the whole data
@@ -243,7 +243,7 @@ final class ParcelCopy {
 		SharedPreferences p = Fetcher.prefs(a);
 		sheet = k.new Sheet(root, "transfer", Tr.t("Backup copy", "Copie de rezervă"));
 		LinearLayout c = k.col();
-		int parcels = Parcels.all(a).size();
+		int parcels = Parcels.real(a).size();
 		long last = Math.max(p.getLong(LAST, 0), p.getLong(SENT, 0));
 		int red = k.dark ? k.warnR : 0xFFB3261E, amber = k.dark ? k.warnO : 0xFF9A4D00;
 
@@ -258,7 +258,7 @@ final class ParcelCopy {
 		c.addView(state, k.lp(-1, -2, 4));
 
 		c.addView(k.caps(Tr.t("Copy now", "Copie acum")));
-		final List<Parcels.Parcel> list = Parcels.all(a);
+		final List<Parcels.Parcel> list = Parcels.real(a);
 		if (list.size() > 1) {
 			int in = chosenCount(list);
 			c.addView(button(k, in == list.size() ? Tr.t("Parcels: all ({1}) ›", "Parcele: toate ({1}) ›").replace("{1}", "" + in)
@@ -334,7 +334,7 @@ final class ParcelCopy {
 	 *  tick (the list does not move), and Done stays at the bottom. */
 	static void showPick(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
 		drop();
-		final List<Parcels.Parcel> list = Parcels.all(a);
+		final List<Parcels.Parcel> list = Parcels.real(a);
 		sheet = k.new Sheet(root, "map", Tr.t("Which parcels", "Ce parcele"));
 		picking = true;
 		final LinearLayout c = k.col();

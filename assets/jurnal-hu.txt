@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.364 · 26.12.2026
+Jelenlegi verzió: v.3.010 · 27.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Fermier 3.0 (fejlesztés alatt)|Egy kapcsoló a Beállításokban: 5 példaparcella, a parcella adatai, a domborzatból számolt terep és egy próbanapló. A saját parcelláid biztonságban maradnak.
 »@parcel Elveszett kultúra|Dátum, ok és mennyiség; megmarad a Szezonokban és a PDF-ben.
 »@log Napló|Az utolsó 30 napot őrzi.
 »@parcel Parcellák kiválasztása|Jelölőlista, amely jelöléskor nem mozdul el.

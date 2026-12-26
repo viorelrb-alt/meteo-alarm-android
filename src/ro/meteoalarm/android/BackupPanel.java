@@ -481,7 +481,7 @@ final class BackupPanel {
 		TextView s0 = row(ti[0], tl.isEmpty() ? Tr.t("nothing to save", "nimic de salvat") : cnt[0].getText().toString(), sel.on, Backup.TOWNS, !tl.isEmpty(), tlist);
 		link(s0, cnt[0]);
 		// Parcels
-		final List<Parcels.Parcel> pl = Parcels.all(ctx);
+		final List<Parcels.Parcel> pl = Parcels.real(ctx);
 		final boolean[] pt = new boolean[pl.size()];
 		String[] pn = new String[pl.size()], pd = new String[pl.size()];
 		for (int i = 0; i < pl.size(); i++) {
