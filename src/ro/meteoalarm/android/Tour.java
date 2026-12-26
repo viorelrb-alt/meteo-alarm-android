@@ -20,8 +20,11 @@ import ro.meteoalarm.android.core.Theme;
 import ro.meteoalarm.android.core.Tr;
 
 /**
- * v2.352 (Viorel 26.12): the tutorial. The screen is dimmed, the part being explained is ringed and a card under (or over)
- * it says what it is; Back and Next walk through the steps, X leaves. The parts are views marked with Tour.mark(view, key).
+ * v2.352 (Viorel 26.12): the tutorial. The screen is dimmed, the part being explained is ringed and a card says what it
+ * is; Back and Next walk through the steps, X leaves. The parts are views marked with Tour.mark(view, key).
+ * v2.353 (Viorel 26.12): the card is always whole on the screen, clear of the phone's bars. Phone upright: at the bottom
+ * (at the top when the part is down there); sideways: two columns, the page at the left, the card at the right; a large
+ * screen: in the middle, at its usual size. When the text does not fit, it gets smaller, then it scrolls in the card.
  */
 final class Tour {
 	/** The key of the mark on a view (an application resource id range, as View.setTag(int, Object) asks). */
@@ -45,6 +48,9 @@ final class Tour {
 	interface Driver {
 		/** Shows what step S needs (another tab, say) and then runs READY (at once when there is nothing to do). */
 		void prepare(Step s, Runnable ready);
+
+		/** The part of S when it is drawn, not a view (window pixels; it should end above BOTTOM); null: find the marked view. */
+		RectF rect(Step s, float bottom);
 
 		/** The tour ended (X, Done or Back key). */
 		void ended();
@@ -82,10 +88,16 @@ final class Tour {
 	private LinearLayout card;
 	private TextView count, title, label, body, back, next;
 	private ScrollView bodyScroll;
+	private LinearLayout nav;
 	private int at;
 	private int tries;
-	/** The tallest the text of the card may be (px); smaller when the card has to fit between the ring and the edge of a low screen. */
-	private int bodyCap;
+	/** The page's scroll view that got more room at its end, so its last parts can rise above the card, and its own padding. */
+	private ScrollView padded;
+	/** The room (px) at the top of the root taken by a band over it (the day and the clock on the Parcels map). */
+	int topRoom;
+	/** The top (window px) of the buttons floating over the end of the page: no ring over them; 0: none. */
+	float floor;
+	private int padWas;
 
 	Tour(Activity a, FrameLayout root, boolean dark, List<Step> steps, Driver drv) {
 		this.a = a;
@@ -129,7 +141,32 @@ final class Tour {
 		drv.ended();
 	}
 
+	/** Placed again: the screen turned or the page under it changed. */
+	void again() {
+		if (!active()) return;
+		tries = 0;
+		ov.post(new Runnable() {
+			public void run() {
+				place();
+			}
+		});
+	}
+
+	/** Gone without telling the page (it starts again on the turned screen). */
+	void drop() {
+		end0();
+	}
+
+	private void unpad() {
+		if (padded != null && padded.getChildCount() > 0) {
+			View c = padded.getChildAt(0);
+			c.setPadding(c.getPaddingLeft(), c.getPaddingTop(), c.getPaddingRight(), padWas);
+		}
+		padded = null;
+	}
+
 	private void end0() {
+		unpad();
 		if (ov != null && ov.getParent() instanceof ViewGroup) ((ViewGroup) ov.getParent()).removeView(ov);
 	}
 
@@ -141,14 +178,59 @@ final class Tour {
 		return t;
 	}
 
-	private TextView pill(String s, boolean main) {
+	private TextView pill(boolean main) {
 		TextView t = text(15, true, main ? onAccent(accent) : ink);
 		t.setGravity(Gravity.CENTER);
-		t.setPadding(px(16), px(10), px(16), px(10));
-		t.setMinHeight(px(44));
-		t.setBackground(Glass.pill(main ? accent : Glass.disc(dark), main ? 0 : Glass.edge(dark), px(22), dp));
-		t.setText(s);
+		t.setSingleLine(true);
+		t.setPadding(px(10), 0, px(10), 0);
+		t.setBackground(Glass.pill(main ? accent : Glass.disc(dark), main ? 0 : Glass.edge(dark), px(24), dp));
 		return t;
+	}
+
+	// --- Where the card goes -------------------------------------------------------------------------
+
+	/** A large screen (a tablet): the card in the middle, never smaller letters than chosen unless it cannot fit. */
+	private static boolean large(int w, int h, float dp) {
+		return Math.min(w, h) >= 600 * dp;
+	}
+
+	/** Two columns: a phone sideways. */
+	private static boolean two(int w, int h, float dp) {
+		return w > h && !large(w, h, dp);
+	}
+
+	/** The card's column on a phone sideways, W wide. */
+	private static int column(int w, float dp) {
+		return Math.round(Math.max(270 * dp, Math.min(420 * dp, w * 0.44f)));
+	}
+
+	/** The width of the page while a tour runs beside it (px); 0: the whole screen. */
+	private static int beside;
+
+	/** The page of ROOT is laid out in the left column from now on (a phone sideways); false: nothing changes. */
+	static boolean makeRoom(FrameLayout root) {
+		float dp = root.getResources().getDisplayMetrics().density;
+		int w = root.getWidth() - root.getPaddingLeft() - root.getPaddingRight(), h = root.getHeight();
+		if (w <= 0) {
+			w = root.getResources().getDisplayMetrics().widthPixels;
+			h = root.getResources().getDisplayMetrics().heightPixels;
+		}
+		beside = two(w, h, dp) ? w - column(w, dp) - Math.round(20 * dp) : 0;
+		return beside > 0;
+	}
+
+	static void giveBack() {
+		beside = 0;
+	}
+
+	/** The width a page has: the screen's, or its column's beside a tour. */
+	static int pageW(Activity a) {
+		return beside > 0 ? beside : a.getResources().getDisplayMetrics().widthPixels;
+	}
+
+	/** The layout of a page that fills its root, or its column beside a tour. */
+	static FrameLayout.LayoutParams pageLp() {
+		return new FrameLayout.LayoutParams(beside > 0 ? beside : ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
 	}
 
 	private void build() {
@@ -157,14 +239,12 @@ final class Tour {
 		ov.setElevation(px(16)); // over the round (?) button, which is raised too
 		ov.setTag(new UiKit.Turn() {
 			public void turned() {
-				if (ov != null) {
-					tries = 0;
-					ov.post(new Runnable() {
-						public void run() {
-							place();
-						}
-					});
-				}
+				again();
+			}
+		});
+		ov.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				if (r - l != or - ol || b - t != ob - ot) again();
 			}
 		});
 		dimView = new Dim(a);
@@ -173,7 +253,7 @@ final class Tour {
 		card.setOrientation(LinearLayout.VERTICAL);
 		card.setBackground(Glass.pill(Theme.surface(dark), Glass.edge(dark), px(20), dp));
 		card.setElevation(px(8));
-		card.setPadding(px(16), px(10), px(12), px(14));
+		card.setPadding(px(16), px(8), px(12), px(12));
 		card.setClickable(true);
 		LinearLayout top = new LinearLayout(a);
 		top.setGravity(Gravity.CENTER_VERTICAL);
@@ -187,30 +267,31 @@ final class Tour {
 				end();
 			}
 		});
-		top.addView(x, new LinearLayout.LayoutParams(px(40), px(40)));
+		top.addView(x, new LinearLayout.LayoutParams(px(44), px(44)));
 		card.addView(top);
 		title = text(19, true, ink);
+		title.setMaxLines(2);
+		title.setEllipsize(android.text.TextUtils.TruncateAt.END);
 		card.addView(title);
 		label = text(12.5f, true, accent);
 		LinearLayout.LayoutParams ll = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		ll.topMargin = px(6);
 		card.addView(label, ll);
 		body = text(14.5f, false, ink);
-		bodyScroll = new ScrollView(a) {
-			@Override
-			protected void onMeasure(int w, int h) {
-				int cap = bodyCap > 0 ? bodyCap : Math.round(root.getHeight() * 0.36f);
-				super.onMeasure(w, MeasureSpec.makeMeasureSpec(cap > 0 ? cap : px(200), MeasureSpec.AT_MOST));
-			}
-		};
+		bodyScroll = new ScrollView(a);
+		bodyScroll.setScrollbarFadingEnabled(false); // seen at once that there is more to read
+		bodyScroll.setVerticalFadingEdgeEnabled(true);
+		bodyScroll.setFadingEdgeLength(px(22));
+		body.setPadding(0, 0, px(10), 0);
 		bodyScroll.addView(body);
 		LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		bl.topMargin = px(4);
 		bl.rightMargin = px(4);
 		card.addView(bodyScroll, bl);
-		LinearLayout nav = new LinearLayout(a);
-		back = pill("‹ " + Tr.t("Back", "Înapoi"), false);
-		next = pill(Tr.t("Next", "Înainte") + " ›", true);
+		nav = new LinearLayout(a);
+		back = pill(false);
+		back.setText("‹ " + Tr.t("Back", "Înapoi"));
+		next = pill(true);
 		back.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				if (at > 0) go(at - 1);
@@ -222,8 +303,8 @@ final class Tour {
 				else end();
 			}
 		});
-		nav.addView(back, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		LinearLayout.LayoutParams nl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+		nav.addView(back, new LinearLayout.LayoutParams(0, px(48), 1));
+		LinearLayout.LayoutParams nl = new LinearLayout.LayoutParams(0, px(48), 1);
 		nl.leftMargin = px(10);
 		nav.addView(next, nl);
 		LinearLayout.LayoutParams nvl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -258,77 +339,190 @@ final class Tour {
 		});
 	}
 
-	/** Rings the step's part (scrolled into view) and puts the card under it, or over it when there is no room. */
+	private void later(int ms) {
+		tries++;
+		ov.postDelayed(new Runnable() {
+			public void run() {
+				place();
+			}
+		}, ms);
+	}
+
+	/** The overlay's edges covered by the phone's bars or the camera (left, top, right, bottom). */
+	private int[] covered(int w, int h) {
+		int[] o = { 0, 0, 0, 0 };
+		android.view.WindowInsets in = android.os.Build.VERSION.SDK_INT >= 23 ? ov.getRootWindowInsets() : null;
+		if (in == null) return o;
+		int l, t, r, b;
+		if (android.os.Build.VERSION.SDK_INT >= 30) {
+			android.graphics.Insets s = in.getInsets(android.view.WindowInsets.Type.systemBars() | android.view.WindowInsets.Type.displayCutout());
+			l = s.left;
+			t = s.top;
+			r = s.right;
+			b = s.bottom;
+		} else {
+			l = in.getSystemWindowInsetLeft();
+			t = in.getSystemWindowInsetTop();
+			r = in.getSystemWindowInsetRight();
+			b = in.getSystemWindowInsetBottom();
+		}
+		int[] at = new int[2];
+		ov.getLocationInWindow(at);
+		View dv = ov.getRootView();
+		o[0] = Math.max(0, l - at[0]);
+		o[1] = Math.max(0, t - at[1]);
+		o[2] = Math.max(0, at[0] + w - (dv.getWidth() - r));
+		o[3] = Math.max(0, at[1] + h - (dv.getHeight() - b));
+		return o;
+	}
+
+	private static void oneLine(TextView t, float size, int room) {
+		t.setTextSize(TypedValue.COMPLEX_UNIT_PX, size);
+		float w = t.getPaint().measureText(t.getText().toString());
+		if (w > room && room > 0) t.setTextSize(TypedValue.COMPLEX_UNIT_PX, size * room / w);
+	}
+
+	/**
+	 * The card CW wide and at most MAX high: the letters as chosen when it fits, else smaller (not under 12 sp, or 0.6 of
+	 * the chosen size), then the text scrolls. The buttons keep their height. Returns the card's height.
+	 */
+	private int fit(int cw, int max) {
+		float sp = a.getResources().getDisplayMetrics().scaledDensity * fs, min = Math.min(1, Math.max(0.6f, 12 / (14.5f * fs)));
+		int wide = View.MeasureSpec.makeMeasureSpec(cw, View.MeasureSpec.EXACTLY), free = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
+		int room = (cw - card.getPaddingLeft() - card.getPaddingRight() - px(14)) / 2 - px(20), ch;
+		ViewGroup.LayoutParams bl = bodyScroll.getLayoutParams();
+		bl.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+		for (float k = 1;; k = Math.max(min, k - 0.05f)) {
+			count.setTextSize(TypedValue.COMPLEX_UNIT_PX, 13 * sp * k);
+			title.setTextSize(TypedValue.COMPLEX_UNIT_PX, 19 * sp * k);
+			label.setTextSize(TypedValue.COMPLEX_UNIT_PX, 12.5f * sp * k);
+			body.setTextSize(TypedValue.COMPLEX_UNIT_PX, 14.5f * sp * k);
+			oneLine(back, 15 * sp * k, room);
+			oneLine(next, 15 * sp * k, room);
+			relay(card);
+			card.measure(wide, free);
+			ch = card.getMeasuredHeight();
+			if (ch <= max || k <= min) break;
+		}
+		if (ch > max) {
+			bl.height = Math.max(px(36), bodyScroll.getMeasuredHeight() - (ch - max));
+			relay(card);
+			card.measure(wide, free);
+			ch = card.getMeasuredHeight();
+		}
+		return ch;
+	}
+
+	/** V and all in it are measured again (a measure with the same sizes is skipped otherwise). */
+	private static void relay(View v) {
+		v.forceLayout();
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) relay(((ViewGroup) v).getChildAt(i));
+	}
+
+	/** Rings the step's part (scrolled into view) and places the card, always whole on the screen and off the ring. */
 	private void place() {
 		if (!active()) return;
 		int w = ov.getWidth(), h = ov.getHeight();
 		if (w == 0 || h == 0) {
-			if (tries++ < 20) ov.postDelayed(new Runnable() {
-				public void run() {
-					place();
-				}
-			}, 50);
+			if (tries < 20) later(50);
 			return;
 		}
 		Step s = steps.get(at);
-		View t = null;
-		for (int i = 0; i < root.getChildCount() && t == null; i++) if (root.getChildAt(i) != ov) t = find(root.getChildAt(i), s.mark);
-		int[] r0 = new int[2], t0 = new int[2];
-		ov.getLocationInWindow(r0); // the root may have padding (the system bars): the ring is placed in the overlay's own frame
+		int[] cv = covered(w, h);
+		int L = cv[0] + px(12), T = Math.max(cv[1], topRoom) + px(8), R = w - cv[2] - px(12), B = h - cv[3] - px(10);
+		boolean large = large(w, h, dp), two = two(w, h, dp);
+		int cw = large ? px(480) : two ? Math.min(column(w, dp), R - L) : Math.min(px(560), R - L);
+		int ch = fit(cw, large || two ? B - T : Math.round((B - T) * 0.52f));
+		// how far down the part may go: the card waits below it, on a phone upright and on a large screen
+		float limit = two ? B : B - ch - px(12);
 		RectF hole = null;
-		if (t != null && t.getWidth() > 0) {
-			t.getLocationInWindow(t0);
-			float l = t0[0] - r0[0], tp = t0[1] - r0[1];
-			// scrolled into view: its top at about a fifth of the height (the card needs the rest)
-			ScrollView sv = scrollOf(t);
-			if (sv != null) {
-				// the part is scrolled to just under the top of its own scroll view (the header above it stays); the card needs the room below
-				int[] s0 = new int[2];
-				sv.getLocationInWindow(s0);
-				float svTop = s0[1] - r0[1];
-				if (tries < 3 && (tp < svTop + px(4) || tp + Math.min(t.getHeight(), h * 0.4f) > h * 0.62f)) {
+		int[] r0 = new int[2];
+		ov.getLocationInWindow(r0); // the root may have padding (the system bars): the ring is placed in the overlay's own frame
+		RectF drawn = drv.rect(s, limit + r0[1]);
+		if (drawn != null) {
+			hole = new RectF(drawn);
+			hole.offset(-r0[0], -r0[1]);
+		} else {
+			View t = null;
+			for (int i = 0; i < root.getChildCount() && t == null; i++) if (root.getChildAt(i) != ov && root.getChildAt(i).getVisibility() == View.VISIBLE) t = find(root.getChildAt(i), s.mark);
+			if (t == null || t.getWidth() == 0) {
+				if (tries < 12) {
+					later(50);
+					return;
+				}
+			} else {
+				ScrollView sv = scrollOf(t);
+				if (sv != null && sv.getChildCount() > 0 && sv != padded) {
+					unpad();
+					padded = sv;
+					View c = sv.getChildAt(0);
+					padWas = c.getPaddingBottom();
+					c.setPadding(c.getPaddingLeft(), c.getPaddingTop(), c.getPaddingRight(), padWas + h);
+					later(40);
+					return;
+				}
+				int[] t0 = new int[2];
+				t.getLocationInWindow(t0);
+				float l = t0[0] - r0[0], tp = t0[1] - r0[1];
+				if (sv != null) {
+					// scrolled to just under the top of its own scroll view (the header above it stays)
+					int[] s0 = new int[2];
+					sv.getLocationInWindow(s0);
+					float svTop = s0[1] - r0[1];
 					int want = Math.round(tp - (svTop + px(12)));
-					if (Math.abs(want) > px(4)) {
-						tries++;
+					if (tries < 6 && Math.abs(want) > px(4) && (tp < svTop + px(4) || tp + t.getHeight() + px(8) > limit) && sv.canScrollVertically(want)) {
 						sv.scrollBy(0, want);
-						ov.postDelayed(new Runnable() {
-							public void run() {
-								place();
-							}
-						}, 60);
+						later(60);
 						return;
 					}
 				}
+				hole = new RectF(l - px(6), tp - px(6), l + t.getWidth() + px(6), tp + t.getHeight() + px(6));
 			}
-			hole = new RectF(l - px(6), tp - px(6), l + t.getWidth() + px(6), tp + t.getHeight() + px(6));
-			hole.intersect(0, 0, w, h);
 		}
-		dimView.set(hole, dark, accent, dp);
-		int cw = Math.min(px(420), w - px(24));
-		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.START));
-		bodyCap = 0;
-		card.measure(View.MeasureSpec.makeMeasureSpec(cw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.AT_MOST));
-		int ch = card.getMeasuredHeight();
-		float y;
-		if (hole == null) y = (h - ch) / 2f;
-		else {
-			float below = h - px(8) - (hole.bottom + px(12)), above = hole.top - px(12) - px(8);
-			if (below < ch && above < ch && Math.max(below, above) >= px(190)) {
-				// not enough room for the whole card: the text gets a scroll of its own, as tall as the room left
-				bodyCap = Math.max(px(60), bodyScroll.getMeasuredHeight() - (ch - Math.round(Math.max(below, above))) - px(24));
-				card.measure(View.MeasureSpec.makeMeasureSpec(cw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.AT_MOST));
-				ch = card.getMeasuredHeight();
-				below = h - px(8) - (hole.bottom + px(12));
-				above = hole.top - px(20);
+		if (hole != null && floor > 0 && drawn == null) hole.bottom = Math.min(hole.bottom, floor - r0[1] - px(6));
+		if (hole != null && !hole.intersect(cv[0] + px(2), cv[1] + px(2), w - cv[2] - px(2), h - cv[3] - px(2))) hole = null;
+		float x, y;
+		if (large) {
+			// in the middle; moved off the ring: under it, over it, beside it
+			x = (L + R - cw) / 2f;
+			y = (T + B - ch) / 2f;
+			if (hole != null && hole.top < y + ch + px(12) && hole.bottom > y - px(12) && hole.left < x + cw + px(12) && hole.right > x - px(12)) {
+				if (B - hole.bottom - px(12) >= ch) y = hole.bottom + px(12);
+				else if (hole.top - px(12) - T >= ch) y = hole.top - px(12) - ch;
+				else if (R - hole.right - px(12) >= cw) x = hole.right + px(12);
+				else if (hole.left - px(12) - L >= cw) x = hole.left - px(12) - cw;
+				else {
+					y = B - ch;
+					if (hole.top < y - px(60)) hole.bottom = Math.min(hole.bottom, y - px(12));
+				}
 			}
-			if (below >= ch) y = hole.bottom + px(12);
-			else if (above >= ch) y = hole.top - px(12) - ch;
-			else if (Math.max(below, above) >= px(190)) y = below >= above ? hole.bottom + px(12) : hole.top - px(12) - ch;
-			else y = h - ch - px(8);
+		} else if (two) {
+			// the column takes the height; at the left when the part is in the right half (pages that keep the whole width)
+			boolean left = hole != null && hole.centerX() > w / 2f;
+			int free = Math.round(hole == null ? cw : left ? hole.left - px(12) - L : R - hole.right - px(12));
+			if (free < cw && free >= px(224)) {
+				cw = free;
+				ch = fit(cw, B - T);
+			}
+			x = left ? L : R - cw;
+			y = T + Math.max(0, (B - T - ch) / 2f);
+			if (hole != null) {
+				if (left) hole.left = Math.max(hole.left, x + cw + px(8));
+				else hole.right = Math.min(hole.right, x - px(8));
+			}
+		} else {
+			x = L + (R - L - cw) / 2f;
+			boolean top = hole != null && hole.top > B - ch - px(60) && hole.bottom > B - ch - px(8);
+			y = top ? T : B - ch;
+			if (hole != null) {
+				if (top) hole.top = Math.max(hole.top, T + ch + px(12));
+				else hole.bottom = Math.min(hole.bottom, y - px(12));
+			}
 		}
-		float x = hole == null ? (w - cw) / 2f : Math.max(px(12), Math.min(w - cw - px(12), hole.centerX() - cw / 2f));
+		dimView.set(hole != null && hole.width() > px(16) && hole.height() > px(16) ? hole : null, dark, accent, dp);
+		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ch, Gravity.TOP | Gravity.LEFT));
 		card.setTranslationX(x);
-		card.setTranslationY(Math.max(px(8), y));
+		card.setTranslationY(y);
 		card.setVisibility(View.VISIBLE);
 		card.setContentDescription(s.title + ". " + s.label + ". " + s.text);
 	}

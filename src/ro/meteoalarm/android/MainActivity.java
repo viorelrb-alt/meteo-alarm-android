@@ -206,7 +206,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		pageId = prefs.getLong("farmPage", 0);
 		applySettings();
 		loadPage();
-		android.widget.FrameLayout root = new android.widget.FrameLayout(this);
+		final android.widget.FrameLayout root = new android.widget.FrameLayout(this);
+		tourRoot = root;
 		root.addView(view);
 		statsBox = new android.widget.FrameLayout(this);
 		statsBox.setVisibility(View.GONE);
@@ -221,14 +222,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					view.drawFoot(c);
 					// v2.113 (Viorel): the brightness bar over the information too (it was under it).
 					view.drawBarAll(c, 0, 0);
-				}
+				} else if (helpOver()) view.drawHelp(c); // v2.353: the (?) stays over the Statistics too
+			}
+
+			/** The parcel's Statistics are open, with no window of theirs over them. */
+			private boolean helpOver() {
+				return s != null && s.statsOn && !s.quakeOn && statsBox.getVisibility() == View.VISIBLE && statsBox.getChildCount() == 1;
 			}
 
 			@Override
 			public boolean onTouchEvent(android.view.MotionEvent e) {
 				// v2.113: with the bar shown, every touch goes to it (slide, moon, or a tap elsewhere hides it).
 				if (e.getActionMasked() == android.view.MotionEvent.ACTION_DOWN)
-					mine = s != null && s.quakeOn && statsBox.getVisibility() == View.VISIBLE && (view.barOpen() || view.onFoot(e.getX(), e.getY()));
+					mine = s != null && s.quakeOn && statsBox.getVisibility() == View.VISIBLE && (view.barOpen() || view.onFoot(e.getX(), e.getY()))
+							|| helpOver() && !view.barOpen() && view.onHelp(e.getX(), e.getY());
 				if (!mine) return false;
 				view.dispatchTouchEvent(e);
 				return true;
@@ -420,7 +427,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	public void onBackPressed() {
-		if (sizer != null && sizer.isOpen()) sizer.hide();
+		if (tour != null && tour.active()) tour.end();
+		else if (stats != null && stats.touring()) stats.endTour();
+		else if (sizer != null && sizer.isOpen()) sizer.hide();
 		else if (navPanel != null && navPanel.isOpen()) navPanel.hide();
 		else if (compassPanel != null && compassPanel.isOpen()) compassPanel.hide();
 		else if (bubble.isOpen()) bubble.hide();
@@ -740,6 +749,60 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	public void onFarmButton() {
 		Log.i(this, "GEST", "butonul fermier");
 		toggleFarmer();
+	}
+
+	// --- v2.353 (Viorel 26.12): the (?) of Farmer mode on the main screen ------------------------------
+
+	private android.widget.FrameLayout tourRoot;
+	private Tour tour;
+
+	private static Tour.Step step(String title, String text, String mark) {
+		return new Tour.Step(title, "", text, mark, 0);
+	}
+
+	/** What the screen shown can do: the Statistics when they are open, else the parts of the town's or the parcel's screen. */
+	public void onHelp() {
+		if (tour != null && tour.active() || stats != null && stats.touring()) return;
+		Log.i(this, "TUTORIAL", "butonul (?) pe ecranul principal" + (s.statsOn ? " (statistici)" : ""));
+		if (s.statsOn && stats != null) {
+			stats.tourRoot = tourRoot;
+			android.graphics.RectF foot = view.part(s.btnFarm, false, 0);
+			stats.tourFloor = foot == null ? 0 : foot.top;
+			stats.startTour();
+			return;
+		}
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		if (s.tabs.area[2] > 0) l.add(step(Tr.t("Parcels", "Parcele"), Tr.t("The first name is your town, the next ones are your parcels. A tap shows that screen; ＋ adds a parcel.",
+				"Primul nume e localitatea ta, următoarele sunt parcelele. Atingerea arată ecranul acela; ＋ adaugă o parcelă."), "tabs"));
+		if (s.parcel != null) {
+			if (s.statusArea[2] > 0) l.add(step(Tr.t("Operational status", "Status operațional"), Tr.t("On a parcel's screen, only when needed: the verdict for spraying (red, yellow, green), the main reason with its limit and the risks of the next 24 hours. On top, the crop and its sowing date; with a crop the verdict also takes drop drying (ΔT) and its disease into account. A tap shows the next good window.",
+					"Pe ecranul parcelei, doar când e nevoie: verdictul pentru stropit (roșu, galben, verde), motivul principal cu pragul lui și riscurile următoarelor 24 de ore. Sus, cultura și data semănatului; cu o cultură, verdictul ține cont și de uscarea picăturilor (ΔT) și de boala ei. Atingerea arată următoarea fereastră bună."), "status"));
+			l.add(step(Tr.t("Statistics", "Statistici"), Tr.t("They open in the main screen: in portrait under the status card, in landscape at the left. ‹ closes them; another parcel's tab keeps them, with its data. On top: 4 tabs and PDF · CSV.",
+					"Se deschid în ecranul principal: în portret sub Status operațional, în peisaj în stânga. ‹ le închide; tab-ul altei parcele le păstrează, cu datele ei. Sus: 4 file și PDF · CSV."), "stats"));
+			l.add(step(Tr.t("Hour boxes", "Casetele orare"), Tr.t("A tap shows the hour's details: temperature, wind and its direction, humidity, rain, soil.",
+					"Atingerea arată detaliile orei: temperatura, vântul și direcția lui, umiditatea, ploaia, solul."), "hours"));
+		}
+		l.add(step(Tr.t("Farmer mode / Normal mode", "Mod Fermier / Mod Normal"), Tr.t("Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.",
+				"Fermier din ⚙︎ › Sistem & Suport îl pornește sau îl oprește (plin cât e pornit); butonul cu frunză de lângă butoane îl oprește. Fiecare oră e o casetă lată, cu vremea și ploaia. Alegerea altei localități păstrează modul fermier."), "farm"));
+		final float was = s.pageS.scroll;
+		tour = new Tour(this, tourRoot, s.dark, l, new Tour.Driver() {
+			public void prepare(Tour.Step t, Runnable ready) {
+				ready.run();
+			}
+
+			public android.graphics.RectF rect(Tour.Step t, float bottom) {
+				if (t.mark.equals("tabs")) return view.part(s.tabs.area, false, bottom);
+				if (t.mark.equals("farm")) return view.part(s.btnFarm, false, bottom);
+				return view.part(t.mark.equals("status") ? s.statusArea : t.mark.equals("stats") ? s.btnStats : s.hours.area, true, bottom);
+			}
+
+			public void ended() {
+				s.pageS.scroll = was;
+				view.invalidate();
+				hideBars();
+			}
+		});
+		tour.start(0);
 	}
 
 	/** A swipe over the weather now: the next or the previous main screen, the town first. */
@@ -5557,6 +5620,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"⚙︎ deschide setările pe secțiuni; un comutator pornește sau oprește o funcție pe loc. Se închide cu X sau cu o atingere în afara ei. În peisaj se deschide la stânga, pe 2 coloane, cu titlul pe un rând: tragi bara de pe marginea dreaptă spre stânga pentru o coloană, spre dreapta pentru două; butonul de lângă X readuce 2 coloanele. Afișaj e la sfârșit. Sistem & Suport arată numele 3 secunde, apoi doar butoanele; pe telefon în peisaj e o casetă plutitoare jos care se strânge în ⋯ (mânerul ei o lărgește), pe tabletă un singur rând."));
 		help.entry(mini("help"), Tr.t("Tutorial", "Tutorial"), Tr.t("In the Alerts card: a step-by-step tour of Farmer mode, also while it is off (it shows how to turn it on). The screen is dimmed, the part explained is ringed and a text says what it shows; Back and Next walk through it, X leaves it. It is a simulation on drawings: how a parcel is made, its data entered, exported and read. Nothing is saved.",
 				"În caseta Alerte: un tur pas cu pas al modului Fermier, și cu modul oprit (arată cum îl pornești). Ecranul se întunecă, zona explicată e încercuită și un text spune ce arată; Înapoi și Înainte te plimbă prin tur, X îl închide. E o simulare pe desene: cum se face o parcelă, cum se introduc datele, cum se exportă și cum se citesc. Nu se salvează nimic."));
+		help.entry(mini("help"), Tr.t("The (?) button", "Butonul (?)"), Tr.t("In Farmer mode, the small (?) at the bottom right explains only the screen you are on: the main screen, Parcels, their map, Edit parcel, Split and Statistics. Back, Next and X are always on the screen; on a small phone the text gets smaller, in landscape it stands beside the page.",
+				"În modul Fermier, butonul mic (?) din dreapta jos explică doar ecranul pe care ești: ecranul principal, Parcele, harta lor, Editează parcela, Împărțire și Statistici. Înapoi, Înainte și X sunt mereu pe ecran; pe un telefon mic textul se micșorează, iar în peisaj stă lângă pagină."));
 		help.entry(mini("widgetplus"), Tr.t("System & support", "Sistem & Suport"), Tr.t("The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.",
 				"Bara de jos a ferestrei: Fermier, Permisiuni, Jurnal, Actualizare, Partajare, Ajutor, Despre. Trasă în sus, arată numele de sub iconuri."));
 		help.entry(mini("shield"), Tr.t("Permissions", "Permisiuni"), Tr.t("Location, Notifications and Run in the background on one page, each with Allow.",

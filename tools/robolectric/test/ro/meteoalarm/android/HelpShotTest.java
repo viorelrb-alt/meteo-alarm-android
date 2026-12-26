@@ -1,0 +1,387 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.res.AssetManager;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Insets;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowInsets;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
+import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
+import org.robolectric.android.controller.ActivityController;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.GraphicsMode;
+import org.robolectric.shadows.ShadowLooper;
+import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Farm;
+import ro.meteoalarm.android.core.Screen;
+import ro.meteoalarm.android.core.Weather;
+import java.io.FileOutputStream;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.Calendar;
+import java.util.List;
+import java.util.Locale;
+
+/**
+ * v2.353: the (?) button and its help on every page of Farmer mode, checked at each step: the card and its buttons whole
+ * on the screen, the card off the ring; before it, the (?) over no other button.
+ * -Dmodes=demo,plist,empty,list,new,map,pedit,split,stats,town,parcel,mstats -Dsizes=a54,small,tablet -Dts -Ddark -Dout [-Dlang=de]
+ */
+@RunWith(RobolectricTestRunner.class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = 33, manifest = Config.NONE)
+public class HelpShotTest {
+	private Activity a;
+	private ViewGroup top;
+	private int w, h, bad, steps;
+	private boolean dark, shots;
+	private String name;
+
+	private static Object get(Object o, String f) throws Exception {
+		Field x = o.getClass().getDeclaredField(f);
+		x.setAccessible(true);
+		return x.get(o);
+	}
+
+	private static void set(Object o, String f, Object v) throws Exception {
+		Field x = o.getClass().getDeclaredField(f);
+		x.setAccessible(true);
+		x.set(o, v);
+	}
+
+	private static Object call(Object o, String f, Class<?>[] c, Object... v) throws Exception {
+		Method m = o.getClass().getDeclaredMethod(f, c);
+		m.setAccessible(true);
+		return m.invoke(o, v);
+	}
+
+	private static <T> void all(View v, Class<T> c, List<T> to) {
+		if (v.getVisibility() != View.VISIBLE) return;
+		if (c.isInstance(v)) to.add(c.cast(v));
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
+	}
+
+	/** Lays the screen out at its size and lets the delayed work run, a few times (the tour places itself in turns). */
+	private void settle(int n) throws Exception {
+		for (int i = 0; i < n; i++) {
+			if (a instanceof FarmActivity) insets();
+			top.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
+			top.layout(0, 0, w, h);
+			if (a instanceof MainActivity) top.draw(new Canvas(canvas()));
+			ShadowLooper.idleMainLooper(60, java.util.concurrent.TimeUnit.MILLISECONDS);
+		}
+	}
+
+	private Bitmap bmp;
+
+	private Bitmap canvas() {
+		if (bmp == null || bmp.getWidth() != w) bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
+		return bmp;
+	}
+
+	private void shot(String n) throws Exception {
+		if (!shots) return;
+		Bitmap b = canvas();
+		Canvas c = new Canvas(b);
+		c.drawColor(ro.meteoalarm.android.core.Theme.page(dark));
+		top.draw(c);
+		Bitmap s = Bitmap.createScaledBitmap(b, w / 2, h / 2, true);
+		FileOutputStream f = new FileOutputStream(System.getProperty("out", "/tmp/help") + "-" + name + "-" + n + ".png");
+		s.compress(Bitmap.CompressFormat.PNG, 100, f);
+		f.close();
+	}
+
+	private Rect at(View v) {
+		int[] p = new int[2], q = new int[2];
+		v.getLocationInWindow(p);
+		top.getLocationInWindow(q);
+		int x = p[0] - q[0], y = p[1] - q[1];
+		return new Rect(x, y, x + v.getWidth(), y + v.getHeight());
+	}
+
+	private void fail(String s) {
+		bad++;
+		System.out.println("DBG FAIL " + name + ": " + s);
+	}
+
+	private int barB, barL, barR;
+
+	/** The (?) covers no button (a view that can be clicked) and is whole on the screen. */
+	private void checkButton(Rect q) {
+		if (q.left < barL || q.right > w - barR || q.bottom > h - barB || q.top < 0) fail("(?) off the screen " + q);
+		List<View> l = new ArrayList<View>();
+		all(top, View.class, l);
+		for (View v : l) if (!(v instanceof HelpButton) && !(v instanceof MapView) && !(v instanceof WeatherView) && v.hasOnClickListeners()) {
+			Rect r = at(v);
+			for (android.view.ViewParent p = v.getParent(); p instanceof ViewGroup && p != top; p = p.getParent()) if (!r.intersect(at((View) p))) r.setEmpty();
+			if (!r.isEmpty() && Rect.intersects(r, q)) fail("(?) " + q + " over a button " + r + " " + v.getClass().getSimpleName() + " " + (v instanceof TextView ? ((TextView) v).getText() : v.getContentDescription()));
+		}
+	}
+
+	private void checkTour(Tour t, int k) throws Exception {
+		View card = (View) get(t, "card");
+		Rect r = at(card);
+		if (card.getVisibility() != View.VISIBLE) {
+			fail("step " + k + ": no card");
+			return;
+		}
+		if (r.left < barL || r.top < 0 || r.right > w - barR || r.bottom > h - barB) fail("step " + k + ": card off the screen " + r + " of " + w + "x" + h);
+		for (String f : new String[] { "back", "next" }) {
+			TextView b = (TextView) get(t, f);
+			Rect z = at(b);
+			if (!r.contains(z)) fail("step " + k + ": " + f + " outside the card " + z + " card " + r);
+			if (b.getPaint().measureText(b.getText().toString()) > b.getWidth()) fail("step " + k + ": " + f + " text cut");
+		}
+		RectF hole = (RectF) get(get(t, "dimView"), "hole");
+		if (hole == null) fail("step " + k + ": no ring");
+		else {
+			int[] ov = new int[2], q = new int[2];
+			((View) get(t, "ov")).getLocationInWindow(ov);
+			top.getLocationInWindow(q);
+			RectF o = new RectF(hole);
+			o.offset(ov[0] - q[0], ov[1] - q[1]);
+			if (RectF.intersects(o, new RectF(r))) fail("step " + k + ": ring " + o + " under the card " + r);
+			if (o.width() < 40 || o.height() < 40) fail("step " + k + ": ring small " + o);
+		}
+		View body = (View) get(t, "bodyScroll"), text = (View) get(t, "body");
+		if (body.getHeight() < text.getHeight()) System.out.println("DBG " + name + " step " + k + ": text scrolls (" + body.getHeight() + " of " + text.getHeight() + ")");
+	}
+
+	private Tour tour() throws Exception {
+		if (a instanceof MainActivity) {
+			Tour t = (Tour) get(a, "tour");
+			StatsPage s = (StatsPage) get(a, "stats");
+			return t != null && t.active() ? t : s == null ? null : (Tour) get(s, "tour");
+		}
+		Tour t = (Tour) get(a, "tour");
+		if (t != null && t.active()) return t;
+		StatsPage s = (StatsPage) get(a, "stats");
+		if (s != null && s.touring()) return (Tour) get(s, "tour");
+		DemoPage d = (DemoPage) get(a, "demo");
+		return d == null ? null : (Tour) get(d, "tour");
+	}
+
+	/** The phone turned in the middle of a tour: it goes on at the same step, on the turned screen. */
+	private void turn() throws Exception {
+		settle(14);
+		Tour t = tour();
+		if (t == null) {
+			fail("turn: no tour");
+			return;
+		}
+		((TextView) get(t, "next")).performClick();
+		settle(14);
+		int was = tour().step(), k = w;
+		w = h;
+		h = k;
+		RuntimeEnvironment.setQualifiers("+w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port"));
+		a.getWindow().setLayout(w, h); // Robolectric keeps the old window size by itself
+		a.onConfigurationChanged(a.getResources().getConfiguration());
+		settle(20);
+		t = tour();
+		if (t == null || !t.active()) fail("turn: the tour is gone");
+		else {
+			if (t.step() != was) fail("turn: step " + t.step() + " not " + was);
+			checkTour(t, was);
+			shot("turned");
+		}
+		k = w;
+		w = h;
+		h = k;
+		RuntimeEnvironment.setQualifiers("+w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port"));
+	}
+
+	private void walk() throws Exception {
+		if (Boolean.getBoolean("turn")) {
+			turn();
+			return;
+		}
+		for (int k = 0; k < 20; k++) {
+			settle(14);
+			Tour t = tour();
+			if (t == null || !t.active()) {
+				fail("no tour at " + k);
+				return;
+			}
+			checkTour(t, k);
+			shot((k < 10 ? "0" : "") + k);
+			steps++;
+			TextView n = (TextView) get(t, "next");
+			boolean last = n.getText().toString().equals(ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
+			n.performClick();
+			if (last) {
+				settle(3);
+				if (t.active()) fail("the tour does not end");
+				if (!a.isFinishing()) shot("end");
+				return;
+			}
+		}
+		fail("no end");
+	}
+
+	private void parcels(Activity app) throws Exception {
+		String today = String.format(Locale.US, "%tF", new java.util.Date());
+		String[] n = { "Parcela 7", "Parcela 4 det auto", "Lunca" }, c = { "wheat", "rapeseed", "maize" };
+		for (int k = 0; k < 3; k++) {
+			Parcels.Parcel p = new Parcels.Parcel();
+			p.id = 7 + k;
+			p.name = n[k];
+			p.lat = 44.2 + k * 0.01;
+			p.lon = 27.3 + k * 0.01;
+			p.crop = c[k];
+			p.ctype = Agro.crop(c[k]).type;
+			p.sow = Agro.plus(today, -80);
+			p.corners = new double[] { p.lat - 0.002, p.lon - 0.003, p.lat - 0.002, p.lon + 0.003, p.lat + 0.002, p.lon + 0.003, p.lat + 0.002, p.lon - 0.003 };
+			Parcels.put(app, p);
+			Fetcher.write(app, Parcels.dataFile(p.id), TodayShotTest.weatherJson());
+			Fetcher.prefs(app).edit().putLong("pf_" + p.id, System.currentTimeMillis()).commit();
+		}
+	}
+
+	/** The phone's bars and camera: only the pages under the app's own top band reach under them (the window ends above them on the others). */
+	private void insets() throws Exception {
+		if (((View) get(a, "topBand")).getVisibility() != View.VISIBLE) {
+			barB = barL = 0;
+			return;
+		}
+		barB = 3 * 20;
+		WindowInsets in = new WindowInsets.Builder().setInsets(WindowInsets.Type.navigationBars(), Insets.of(0, 0, 0, barB))
+				.setInsets(WindowInsets.Type.displayCutout(), Insets.of(barL, 0, barR, 0)).build();
+		((View) a.findViewById(android.R.id.content)).dispatchApplyWindowInsets(in);
+	}
+
+	private void farm(String mode, boolean land) throws Exception {
+		Intent in = new Intent().putExtra("dark", dark);
+		if (mode.equals("stats") || mode.equals("map")) in.putExtra("open", mode).putExtra("id", 7L);
+		else if (mode.equals("pedit") || mode.equals("split") || mode.equals("corners")) in.putExtra("open", "edit").putExtra("id", 7L);
+		else if (mode.equals("demo")) in.putExtra("tour", true);
+		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, in);
+		a = ctl.get();
+		ctl.setup();
+		top = (ViewGroup) get(a, "outerView");
+		insets();
+		settle(2);
+		if (mode.equals("list") || mode.equals("new")) {
+			call(a, "showList", new Class<?>[0]);
+			settle(2);
+			if (mode.equals("new")) call(a, "newParcel", new Class<?>[] { FrameLayout.class, MapView.class, boolean.class }, get(a, "listBox"), get(a, "listMap"), TextSize.tablet(a));
+			insets();
+		}
+		if (mode.equals("split")) call(a, "showSplit", new Class<?>[] { Parcels.Parcel.class, ro.meteoalarm.android.core.Crops.State.class }, Parcels.get(a, 7), CropStore.state(a, Parcels.get(a, 7)));
+		settle(3);
+		if (!mode.equals("demo")) {
+			List<HelpButton> b = new ArrayList<HelpButton>();
+			all(top, HelpButton.class, b);
+			if (b.size() != 1) {
+				fail("no (?)");
+				shot("before");
+				return;
+			}
+			Rect q = at(b.get(0));
+			float d = a.getResources().getDisplayMetrics().density;
+			q.set(Math.round(q.right - 39 * d), Math.round(q.bottom - 35 * d), Math.round(q.right - 9 * d), Math.round(q.bottom - 5 * d)); // the button drawn, not its touch area
+			checkButton(q);
+			shot("before");
+			b.get(0).performClick();
+		}
+		walk();
+		if (!a.isFinishing()) ctl.pause().stop().destroy();
+	}
+
+	private void main(String mode) throws Exception {
+		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
+		m.setAccessible(true);
+		ActivityController<MainActivity> c = Robolectric.buildActivity(MainActivity.class);
+		m.invoke(c.get().getAssets(), System.getProperty("apk"));
+		a = c.create().visible().get();
+		top = (ViewGroup) get(a, "tourRoot");
+		barB = 0;
+		WeatherView view = (WeatherView) get(a, "view");
+		Screen s = view.screen;
+		s.dark = dark;
+		s.city = ((ro.meteoalarm.android.core.Cities) get(a, "cities")).find("București");
+		s.w = Weather.parse(new String(java.nio.file.Files.readAllBytes(new java.io.File(System.getProperty("forecast")).toPath()), "UTF-8"));
+		s.warns = new ArrayList<ro.meteoalarm.android.core.Warnings.Warn>();
+		s.batt = 82;
+		s.fetched = System.currentTimeMillis();
+		s.now = Calendar.getInstance();
+		s.farmer = true;
+		Fetcher.prefs(a).edit().putBoolean("farmer", true).commit();
+		s.pages = 4;
+		s.page = mode.equals("town") ? 0 : 1;
+		s.tabNames = new String[] { "București", "Parcela 7", "Parcela 4 det auto", "Lunca" };
+		if (!mode.equals("town")) {
+			s.parcel = "Parcela 7";
+			s.farm = Farm.parse(TodayShotTest.weatherJson());
+			s.crop = Agro.crop("wheat");
+			set(a, "pageId", 7L);
+		}
+		if (mode.equals("mstats")) call(a, "openStats", new Class<?>[0]);
+		view.invalidate();
+		settle(6);
+		if (s.helpArea[2] <= 0) {
+			fail("no (?)");
+			shot("before");
+			return;
+		}
+		RectF q = view.part(s.helpArea, false, h);
+		RectF b = view.part((float[]) get(s, "battArea"), false, h);
+		System.out.println("DBG " + name + " (?) " + q + " battery " + b);
+		shot("before");
+		((WeatherView.Taps) a).onHelp();
+		walk();
+	}
+
+	@Test
+	public void run() throws Exception {
+		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
+		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
+		m.setAccessible(true);
+		m.invoke(am, System.getProperty("apk"));
+		dark = Boolean.getBoolean("dark");
+		shots = !"false".equals(System.getProperty("shots"));
+		for (String size : System.getProperty("sizes", "a54").split(",")) for (int land = 0; land < 2; land++) {
+			// dp at xxhdpi, as Viorel's A54 shows the app (384 x 832), a small phone, a tablet
+			int dw = size.equals("small") ? 320 : size.equals("tablet") ? 800 : 384, dh = size.equals("small") ? 568 : size.equals("tablet") ? 1280 : 832;
+			w = 3 * (land == 1 ? dh : dw);
+			h = 3 * (land == 1 ? dw : dh);
+			barB = 3 * 20;
+			barL = 0;
+			String lang = System.getProperty("lang", "ro");
+			Locale.setDefault(new Locale(lang));
+			RuntimeEnvironment.setQualifiers(lang + "-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (land == 1 ? "land" : "port") + "-xxhdpi");
+			for (String mode : System.getProperty("modes", "plist").split(",")) {
+				Activity app = Robolectric.buildActivity(Activity.class).setup().get();
+				TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
+				for (Parcels.Parcel p : new ArrayList<Parcels.Parcel>(Parcels.all(app))) if (mode.equals("empty")) Parcels.trash(app, p.id);
+				if (!mode.equals("empty")) parcels(app);
+				Fetcher.prefs(app).edit().putBoolean("dark", dark).commit();
+				name = size + (land == 1 ? "-land-" : "-port-") + mode;
+				bmp = null;
+				try {
+					if (mode.equals("town") || mode.equals("parcel") || mode.equals("mstats")) main(mode);
+					else farm(mode, land == 1);
+				} catch (Throwable t) {
+					Throwable r = t.getCause() != null ? t.getCause() : t;
+					fail("exception " + r);
+					r.printStackTrace(System.out);
+				}
+			}
+		}
+		System.out.println("DBG steps " + steps + " problems " + bad);
+		if (bad > 0) throw new AssertionError(bad + " problems");
+		System.out.println("OK help");
+	}
+}

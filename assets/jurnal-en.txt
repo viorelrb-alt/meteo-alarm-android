@@ -1,5 +1,6 @@
-Current version: v.2.352 · 26.12.2026
+Current version: v.2.353 · 26.12.2026
 » In short, what this version brings:
+»@parcel The (?) button|On every Farmer screen; the help always fits the screen.
 »@parcel Farmer tutorial|Step-by-step simulation; the (?) button explains the screen.
 »@parcel Disease risk by crop|Potato, vine and cereals have rules of their own.
 »@parcel Today, on the parcel|Spraying, disease, water and waiting time in one line.

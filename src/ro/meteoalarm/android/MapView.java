@@ -287,6 +287,9 @@ final class MapView extends View {
 	/** v2.280 (Viorel 01.12): the compact legend folded to a thin line: only its bar and the values' frame. */
 	boolean legThin;
 
+	/** v2.353: the room (px) kept free at the bottom right for the page's (?) button: the sources' line ends before it. */
+	float attPad;
+
 	void setPads(float right, float bottom) {
 		rightPad = right;
 		bottomPad = bottom;
@@ -931,11 +934,15 @@ final class MapView extends View {
 		drawLayerInfo(c, w, h, world, left, top);
 		String att = (drawn ? "© OpenStreetMap contributors" : style == 1 ? "Imagery © Esri, Maxar, Earthstar Geographics" : names ? "Esri, HERE, Garmin, © OpenStreetMap contributors" : "© OpenStreetMap contributors") + (layer != 0 ? Tr.t(" · Weather: Open-Meteo", " · Vremea: Open-Meteo") : "");
 		paint.setTextSize(11 * dp);
-		float aw = paint.measureText(att);
+		float aw = paint.measureText(att), right = w - attPad;
+		if (attPad > 0 && aw > right - 14 * dp) { // beside the (?) button the line gets smaller instead of being cut
+			paint.setTextSize(Math.max(8 * dp, 11 * dp * (right - 14 * dp) / aw));
+			aw = paint.measureText(att);
+		}
 		paint.setColor(0xCCFFFFFF);
-		c.drawRect(w - aw - 10 * dp, h - 18 * dp, w, h, paint);
+		c.drawRect(right - aw - 10 * dp, h - 18 * dp, right, h, paint);
 		paint.setColor(0xFF333333);
-		c.drawText(att, w - aw - 5 * dp, h - 5 * dp, paint);
+		c.drawText(att, right - aw - 5 * dp, h - 5 * dp, paint);
 	}
 
 	// --- v2.030 (Viorel, the quake of 2026-11-18): an earthquake on the map -------------------------

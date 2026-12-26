@@ -1,5 +1,6 @@
-Leagan reatha: v.2.352 · 26.12.2026
+Leagan reatha: v.2.353 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel An cnaipe (?)|Ar gach scáileán feirmeora; luíonn an chabhair ar an scáileán i gcónaí.
 »@parcel Teagaisc Fermier|Insamhlú céim ar chéim; míníonn an cnaipe (?) an scáileán.
 »@parcel Riosca galair de réir barr|Tá rialacha dá gcuid féin ag an bpráta, an fhíniúin agus na gráinní.
 »@parcel Inniu ar an dáileacht|Spraeáil, galar, uisce agus tréimhse in aon líne.

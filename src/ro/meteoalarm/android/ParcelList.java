@@ -101,7 +101,7 @@ final class ParcelList {
 		ticked.retainAll(ids());
 		root.removeAllViews();
 		LinearLayout col = k.col();
-		root.addView(col, new FrameLayout.LayoutParams(-1, -1));
+		root.addView(col, Tour.pageLp());
 		LinearLayout hdr = k.row();
 		hdr.setPadding(k.px(6), k.px(4), k.px(6), k.px(4));
 		col.addView(hdr, new LinearLayout.LayoutParams(-1, k.px(60)));
@@ -134,23 +134,23 @@ final class ParcelList {
 				}
 			}));
 			hdr.addView(title(Tr.t("Parcels", "Parcele")), new LinearLayout.LayoutParams(0, -2, 1));
-			hdr.addView(k.iconBtn("plus", Tr.t("New parcel", "Parcelă nouă"), new Runnable() {
+			hdr.addView(Tour.mark(k.iconBtn("plus", Tr.t("New parcel", "Parcelă nouă"), new Runnable() {
 				public void run() {
 					host.add();
 				}
-			}));
-			hdr.addView(k.iconBtn("map", Tr.t("The parcels on the map", "Parcelele pe hartă"), new Runnable() {
+			}), "plus"));
+			hdr.addView(Tour.mark(k.iconBtn("map", Tr.t("The parcels on the map", "Parcelele pe hartă"), new Runnable() {
 				public void run() {
 					host.map();
 				}
-			}));
+			}), "map"));
 			View bin = k.iconBtn("trash", Tr.t("Bin: deleted parcels, restore", "Coș: parcele șterse, restaurare"), new Runnable() {
 				public void run() {
 					host.bin();
 				}
 			});
 			((UiKit.IconView) bin).badge = host.binCount();
-			hdr.addView(bin);
+			hdr.addView(Tour.mark(bin, "bin"));
 			View mv = k.iconBtn("move", Tr.t("Edit the parcels: move, edit, delete", "Editează parcelele: mută, editează, șterge"), new Runnable() {
 				public void run() {
 					select = true;
@@ -159,12 +159,12 @@ final class ParcelList {
 				}
 			});
 			mv.setEnabled(list.size() > 0);
-			hdr.addView(mv);
-			hdr.addView(k.iconBtn("transfer", Tr.t("Export / Import", "Export / Import"), new Runnable() {
+			hdr.addView(Tour.mark(mv, "move"));
+			hdr.addView(Tour.mark(k.iconBtn("transfer", Tr.t("Export / Import", "Export / Import"), new Runnable() {
 				public void run() {
 					host.porter();
 				}
-			}));
+			}), "transfer"));
 		}
 		// v2.344: on a narrow phone the five buttons left no room for "Parcele": they stand a little closer.
 		if (!select && act.getResources().getConfiguration().screenWidthDp < 410)
@@ -184,13 +184,13 @@ final class ParcelList {
 			}
 		});
 		// v2.290 (Viorel): in landscape the cards are in TWO columns, as on the Towns page; portrait unchanged.
-		boolean two = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		boolean two = Tour.pageW(act) >= k.px(560) && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		rows = new Grid(act, two ? 2 : 1, k.px(12));
 		int maxW = two ? k.px(1292) : k.px(640);
 		FrameLayout centre = new FrameLayout(act);
-		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(act.getResources().getDisplayMetrics().widthPixels - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
+		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);
-		for (int i = 0; i < list.size(); i++) rows.addView(new Row(i));
+		for (int i = 0; i < list.size(); i++) rows.addView(i == 0 ? Tour.mark(new Row(i), "row") : new Row(i));
 		if (list.isEmpty()) {
 			LinearLayout e = k.cardBox();
 			e.addView(k.text(Tr.t("No parcels yet. Add your first parcel: its place on the map, its corners, then its crop.",
@@ -215,7 +215,7 @@ final class ParcelList {
 		TextView note = k.text(select ? Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
 				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
 				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
-		note.setPadding(k.px(20), k.px(6), k.px(20), k.px(14));
+		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4), k.px(14)); // the (?) button stands at its right
 		col.addView(note);
 		if (select) {
 			LinearLayout bar = k.row();
@@ -240,9 +240,14 @@ final class ParcelList {
 			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(k.px(132), -2));
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
 			bl.gravity = Gravity.CENTER_HORIZONTAL;
-			bl.setMargins(0, k.px(4), 0, k.px(18));
+			bl.setMargins(0, k.px(4), 0, k.px(HelpButton.ROOM));
 			col.addView(bar, bl);
 		}
+	}
+
+	/** The parcels are being ticked. */
+	boolean selecting() {
+		return select;
 	}
 
 	private List<Long> ids() {

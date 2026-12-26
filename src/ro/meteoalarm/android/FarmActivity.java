@@ -127,31 +127,39 @@ public final class FarmActivity extends Activity {
 			getWindow().setAttributes(wl);
 		}
 		outerView = outer;
-		fab = new TextView(this);
-		fab.setText("?");
-		fab.setTypeface(Typeface.DEFAULT_BOLD);
-		fab.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 24);
-		fab.setTextColor(Tour.onAccent(accent));
-		fab.setGravity(Gravity.CENTER);
-		fab.setBackground(Glass.pill(accent, Glass.edge(dark), 26 * getResources().getDisplayMetrics().density, getResources().getDisplayMetrics().density));
-		fab.setElevation(6 * getResources().getDisplayMetrics().density);
-		fab.setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
+		// v2.353 (Viorel, mockup v4): the (?) button, at the same place on every page, over it and not moving with it
+		fab = new HelpButton(this, dark);
 		fab.setVisibility(View.GONE);
 		fab.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
-				if (screen.equals("pedit")) startDemo(DemoPage.EDIT_FROM, DemoPage.EDIT_TO);
-				else startDemo(DemoPage.LIST_FROM, DemoPage.LIST_TO);
+				Log.i(FarmActivity.this, "TUTORIAL", "butonul (?) pe " + screen);
+				help(0);
 			}
 		});
-		float fd = getResources().getDisplayMetrics().density;
-		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(Math.round(52 * fd), Math.round(52 * fd), Gravity.BOTTOM | Gravity.END);
-		fl.setMargins(0, 0, Math.round(16 * fd), Math.round(16 * fd));
+		int fs = px(HelpButton.SIZE);
+		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(fs, fs, Gravity.BOTTOM | Gravity.RIGHT);
+		fl.rightMargin = px(4);
 		outer.addView(fab, fl);
+		root.setOnHierarchyChangeListener(new ViewGroup.OnHierarchyChangeListener() {
+			public void onChildViewAdded(View p, View c) {
+				fabSync();
+			}
+
+			public void onChildViewRemoved(View p, View c) {
+				fabSync();
+			}
+		});
+		root.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				fabSync();
+			}
+		});
 		setContentView(outer);
 		// v2.130: with the band (the page under the camera) the navigation bar and the keyboard are
 		// kept free by hand: the page ends above them.
 		if (Build.VERSION.SDK_INT >= 30) outer.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
 			public android.view.WindowInsets onApplyWindowInsets(View v, android.view.WindowInsets in) {
+				keys = in.isVisible(android.view.WindowInsets.Type.ime());
 				if (topBand.getVisibility() == View.VISIBLE) {
 					android.graphics.Insets nav = in.getInsets(android.view.WindowInsets.Type.navigationBars()), ime = in.getInsets(android.view.WindowInsets.Type.ime()),
 							cut = in.getInsets(android.view.WindowInsets.Type.displayCutout());
@@ -203,27 +211,150 @@ public final class FarmActivity extends Activity {
 	}
 
 	private DemoPage demo;
-	private TextView fab;
+	private HelpButton fab;
 	private FrameLayout outerView;
+	/** The keyboard is open: no (?) over it. */
+	private boolean keys;
 
-	/** The screen shown; the round (?) of the tutorial is there on the Parcels page and on the parcel's edit page (v2.352). */
 	private void scr(String name) {
 		screen = name;
-		if (fab != null) fab.setVisibility(name.equals("plist") || name.equals("pedit") ? View.VISIBLE : View.GONE);
+		fabSync();
 	}
 
-	/** The tutorial's drawings over the screen, from chapter AT; nothing is read or saved. */
-	private void startDemo(int from, int to) {
-		if (demo != null && demo.touring()) return;
-		fab.setVisibility(View.GONE);
-		final String back = screen;
-		demo = new DemoPage(this, root, dark, new Runnable() {
-			public void run() {
-				if (back.equals("demo")) finish();
-				else scr(back);
+	/** v2.353: the (?) button: on every page, under the windows opened over it, clear of the phone's bars. */
+	private void fabSync() {
+		if (fab == null) return;
+		boolean on = ("plist list map pedit split stats".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1 && !keys;
+		fab.setVisibility(on ? View.VISIBLE : View.GONE);
+		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
+		fab.setTranslationY(-root.getPaddingBottom());
+	}
+
+	// --- v2.353: the help of the page shown ----------------------------------------------------------
+
+	private Tour tour;
+	/** The page was laid out in the left column for the tour (a phone sideways). */
+	private boolean tourSide;
+
+	private static Tour.Step step(String title, String text, String mark) {
+		return new Tour.Step(title, "", text, mark, 0);
+	}
+
+	/** What the page shown can do, part by part (the texts of the Help menu). */
+	private List<Tour.Step> helpSteps() {
+		List<Tour.Step> l = new java.util.ArrayList<Tour.Step>();
+		String corners = Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
+				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează.");
+		String coords = Tr.t("Parcel coordinates", "Coordonatele parcelei"), parcels = Tr.t("Parcels", "Parcele");
+		if (screen.equals("plist")) {
+			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
+			if (!plist.selecting()) {
+				l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."), "plus"));
+				l.add(step(Tr.t("The parcels on the map", "Parcelele pe hartă"), Tr.t("The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.",
+						"Butonul hartă de pe pagina Parcele: harta cu casetele parcelelor (în portret un rând jos, în peisaj o coloană la dreapta). Rămân doar în acest telefon."), "map"));
+				l.add(step(Tr.t("Bin", "Coș de gunoi"), Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."), "bin"));
+				l.add(step(Tr.t("Edit", "Editează"), Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.",
+						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos."), "move"));
+				l.add(step(Tr.t("Export / Import", "Export / Import"), Tr.t("Moves your towns, favourites, parcels and settings to another device through a file.",
+						"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), "transfer"));
+			}
+		} else if (screen.equals("pedit")) {
+			l.add(step(Tr.t("Name", "Nume"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.", "Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name"));
+			l.add(step(Tr.t("Declared area", "Suprafață declarată"), Tr.t("The statistics use the declared area when there is one.", "Statisticile folosesc suprafața declarată, dacă există."), "area"));
+			l.add(step(Tr.t("Split into subparcels", "Împărțire în subparcele"), Tr.t("Pencil › SPLIT: up to 4 subparcels (e.g. 4A–4D), each with its crop, variety, sowing date and estimated harvest.",
+					"Creion › ÎMPĂRȚIRE: până la 4 subparcele (de ex. 4A–4D), fiecare cu cultura, soiul, data semănatului și recolta estimată."), "split"));
+			l.add(step(Tr.t("Crop", "Cultura"), Tr.t("In Edit parcel (the pencil) choose the crop from a list and the sowing date. Without them the Season screen and the disease risks cannot work.",
+					"În Editează parcela (creionul) alegi cultura dintr-o listă și data semănatului. Fără ele ecranul Sezon și riscurile de boală nu pot funcționa."), "crop"));
+			l.add(step(coords, Tr.t("On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.",
+					"Pe hartă colțurile se mută cu degetul; + Punct, Cerc și apăsarea lungă merg tot acolo. Vremea vine din centrul parcelei."), "coords"));
+		} else if (screen.equals("split")) {
+			l.add(step(Tr.t("Split into subparcels", "Împărțire în subparcele"), Tr.t("On the satellite view, drag the 2 points of a line along the edge; Along / Across turns it, ± Second line adds a third and fourth piece; ✎ types the points.",
+					"Pe vederea din satelit tragi cele 2 puncte ale liniei pe margine; Pe lungime / Pe lățime o rotește, ± A doua linie adaugă a treia și a patra bucată; ✎ scrie punctele."), "box"));
+			l.add(step(Tr.t("Crop", "Cultura"), Tr.t("Each piece takes the colour of its crop type (cereals gold, row crops green, vegetables orange, orchards and vines violet, fodder teal).",
+					"Fiecare bucată ia culoarea tipului culturii (păioase auriu, prășitoare verde, legume portocaliu, pomi și vie violet, furaje turcoaz)."), "legend"));
+			l.add(step(Tr.t("Shares", "Procente"), Tr.t("The shares can be corrected by hand; the declared area is shared out by them.", "Procentele se pot corecta de mână; suprafața declarată se împarte după ele."), "shares"));
+		} else if (screen.equals("list") && newBox == null) {
+			l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă.") + " "
+					+ Tr.t("The GPS button takes the map, and the new parcel's pin, where you are.", "Butonul GPS duce harta, și acul parcelei noi, unde ești."), "sheet"));
+			if (!Parcels.all(this).isEmpty()) {
+				l.add(step(parcels, Tr.t("The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.",
+						"Ochiul, în colțul din dreapta sus al fiecărei casete, deschide ecranul principal al parcelei. Atingerea casetei în altă parte mărește harta pe parcelă și arată punctele ei."), "cards"));
+				l.add(step(parcels, "✎  " + Tr.t("The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in; a tap on the satellite view opens the parcel on the map, where its points move and the floppy saves them.",
+						"Creionul editează parcela: numele, data semănatului, suprafața, cultura; coordonatele GPS ale fiecărui punct se scriu; atingerea vederii din satelit deschide parcela pe hartă, unde punctele se mută, iar discheta le salvează.") + "\n"
+						+ Tr.t("The bars open its Statistics.", "Barele deschid Statisticile ei.") + "\n" + Tr.t("The bell turns its notifications on or off.", "Clopoțelul pornește sau oprește notificările ei.") + "\n"
+						+ Tr.t("The bin deletes it; it stays 15 days in the bin with ↺ next to the GPS button.", "Coșul o șterge; stă 15 zile în coșul cu ↺ de lângă butonul GPS."), "cards"));
+			}
+			l.add(step(Tr.t("Map views", "Vederile hărții"), Tr.t("On the Parcels map, under ＋ and − (in landscape the two are on one row). One layer at a time; data: Open-Meteo.",
+					"Pe harta Parcele, sub ＋ și − (în peisaj cei doi stau pe un rând). Un singur strat odată; date: Open-Meteo."), "layers"));
+		} else {
+			// a parcel's corners: a new one, or one that exists (its box, or the page with the map)
+			if (newEditId < 0 && !mapCornersOn()) l.add(step(coords, corners, "newbox"));
+			l.add(step(coords, Tr.t("In the satellite view the 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), a long press deletes one.",
+					"În vederea din satelit cele 4 colțuri se găsesc din imagine și se mută cu degetul; + Punct adaugă unul (până la 7), apăsarea lungă șterge unul.") + " " + Tr.t("Circle puts the points evenly on a circle.", "Cerc așază punctele la distanțe egale pe un cerc."), "newbox"));
+			l.add(step(Tr.t("Save", "Salvează"), Tr.t("Save and ✕, above the new parcel's box, keep it or close the box.", "Salvează și ✕, deasupra casetei parcelei noi, o păstrează sau închid caseta."), "newcaps"));
+		}
+		return l;
+	}
+
+	private boolean mapCornersOn() {
+		return screen.equals("map") && mapCorners;
+	}
+
+	/** Starts the help of the page shown at its step AT. */
+	private void help(int at) {
+		if (root.getChildCount() != 1) return;
+		hideKeys(root);
+		if (screen.equals("stats")) {
+			if (stats == null) return;
+			if (at > 0) stats.startAt(at);
+			else stats.startTour();
+			return;
+		}
+		boolean map = screen.equals("list") || screen.equals("map"); // the map keeps the whole width, the card goes over its free side
+		List<Tour.Step> l = helpSteps();
+		tourSide = !map && Tour.makeRoom(root);
+		if (tourSide) helpRedraw();
+		tour = new Tour(this, root, dark, l, new Tour.Driver() {
+			public void prepare(Tour.Step s, Runnable ready) {
+				ready.run();
+			}
+
+			public android.graphics.RectF rect(Tour.Step s, float bottom) {
+				return null;
+			}
+
+			public void ended() {
+				helpBack();
 			}
 		});
-		demo.start(from, to);
+		tour.topRoom = topIn;
+		tour.start(at);
+	}
+
+	/** The page takes its whole width again. */
+	private void helpBack() {
+		Tour.giveBack();
+		if (tourSide) {
+			tourSide = false;
+			helpRedraw();
+		}
+	}
+
+	private void helpRedraw() {
+		if (screen.equals("plist") && plist != null) plist.show();
+		else if (screen.equals("pedit") && editor != null) editor.show(root, editor.p);
+		else if (screen.equals("split") && splitPage != null) splitPage.show();
+	}
+
+	/** The tutorial's drawings over the screen; nothing is read or saved. */
+	private void startDemo() {
+		if (demo != null && demo.touring()) return;
+		demo = new DemoPage(this, root, dark, new Runnable() {
+			public void run() {
+				finish();
+			}
+		});
+		demo.start();
 	}
 
 	/** v2.352: the whole tutorial (⚙︎ › Tutorial): a step-by-step simulation on drawings of the screens; nothing is read or saved. */
@@ -231,7 +362,7 @@ public final class FarmActivity extends Activity {
 		entry = "tour";
 		screen = "demo";
 		Log.i(this, "TUTORIAL", "tutorialul complet (simulare)");
-		startDemo(0, DemoPage.ALL);
+		startDemo();
 	}
 
 	@Override
@@ -242,6 +373,10 @@ public final class FarmActivity extends Activity {
 		}
 		if (demo != null && demo.touring()) {
 			demo.end();
+			return;
+		}
+		if (tour != null && tour.active()) {
+			tour.end();
 			return;
 		}
 		if (closeOverlay()) return;
@@ -1150,6 +1285,13 @@ public final class FarmActivity extends Activity {
 	public void onConfigurationChanged(android.content.res.Configuration c) {
 		super.onConfigurationChanged(c);
 		orient = Log.turned(this, orient, c.orientation, "fermier: " + screen);
+		// v2.353: the help starts again at its step once the turned page is laid out
+		int k = -1;
+		if (tour != null && tour.active()) {
+			k = tour.step();
+			tour.drop();
+			helpBack();
+		} else if (stats != null) k = stats.dropTour();
 		// The list and the edit list change their layout with the phone's position (v2.80).
 		if (screen.equals("list")) showList();
 		else if (screen.equals("plist") && plist != null) plist.show(); // v2.290: the Parcels page changes its columns
@@ -1161,6 +1303,15 @@ public final class FarmActivity extends Activity {
 		else if (screen.equals("map") && map != null && mapNameIn != null)
 			showMap(mapId, mapNameIn.getText().toString(), map.lat(), map.lon(), map.zoom(), mapBack);
 		UiKit.turnAll(root); // v2.348: a window left open takes the turned screen's size
+		if (k >= 0) {
+			final int at = k;
+			final String on = screen;
+			ui.postDelayed(new Runnable() {
+				public void run() {
+					if (!isFinishing() && screen.equals(on)) help(at);
+				}
+			}, 120);
+		}
 	}
 
 	/** The screen's position, for the log. */
@@ -1689,14 +1840,17 @@ public final class FarmActivity extends Activity {
 		// on a tablet; in landscape the same size.
 		int pw = Math.min(sw, sh), per = tab ? (pw / dp >= 720 ? 4 : 3) : 2;
 		int side = (pw - 2 * mg - (per - 1) * gap) / per;
-		if (all.isEmpty()) m.setPads(0, px(110));
+		// v2.353 (Viorel): the cards a little higher at the bottom, the (?) button under them; the sources' line beside it
+		final int up = px(10);
+		m.attPad = px(46);
+		if (all.isEmpty()) m.setPads(0, px(110) + up);
 		else if (land) m.setPads(side + px(4), 0);
-		else m.setPads(0, side + mg + px(14));
+		else m.setPads(0, side + mg + px(14) + up);
 		// v2.260 (Viorel 30.11): as the weather map: with a weather layer on, the hours' bar with ▶ over the map's bottom.
 		farmTools = new MapTools(this, mapBox, m, dark, "farmMap", "FERMIER");
-		if (all.isEmpty()) farmTools.hoursBar(px(110), mg, mg);
+		if (all.isEmpty()) farmTools.hoursBar(px(110) + up, mg, mg);
 		else if (land) farmTools.hoursBar(mg, mg, side + 2 * mg);
-		else farmTools.hoursBar(side + 2 * mg + px(14), mg, mg);
+		else farmTools.hoursBar(side + 2 * mg + px(14) + up, mg, mg);
 		status = text("", 15, false, ink);
 		status.setVisibility(View.GONE);
 
@@ -1707,7 +1861,7 @@ public final class FarmActivity extends Activity {
 			note.setBackground(glass(px(18), 0.86f));
 			note.setElevation(px(3));
 			FrameLayout.LayoutParams nl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM);
-			nl.setMargins(mg, 0, mg, mg + px(14));
+			nl.setMargins(mg, 0, mg, mg + px(14) + up);
 			mapBox.addView(note, nl);
 			cardsView = note;
 		} else {
@@ -1728,7 +1882,7 @@ public final class FarmActivity extends Activity {
 				}
 				sv.addView(inner);
 				FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(side, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.RIGHT);
-				sl.setMargins(0, 0, px(4), 0);
+				sl.setMargins(0, 0, px(4), px(HelpButton.ROOM));
 				mapBox.addView(sv, sl);
 				strip = sv;
 			} else {
@@ -1745,11 +1899,12 @@ public final class FarmActivity extends Activity {
 				}
 				hv.addView(inner);
 				FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, side, Gravity.BOTTOM);
-				sl.setMargins(0, 0, 0, mg + px(14));
+				sl.setMargins(0, 0, 0, mg + px(14) + up);
 				mapBox.addView(hv, sl);
 				strip = hv;
 			}
 			cardsView = strip;
+			Tour.mark(inner.getChildAt(0), "cards");
 			// v5.50 (Viorel): after 4 s the cards move a little when some are out of sight.
 			ui.postDelayed(new Runnable() {
 				public void run() {
@@ -1842,7 +1997,7 @@ public final class FarmActivity extends Activity {
 		final int arrowH = px(30);
 		final FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(fb, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.LEFT);
 		bl.setMargins(mg, top, 0, 0);
-		mapBox.addView(box, bl);
+		mapBox.addView(Tour.mark(box, "layers"), bl);
 		boxOpen = false;
 		final Runnable[] fill = new Runnable[1];
 		final Runnable[] fold = new Runnable[1];
@@ -2166,7 +2321,7 @@ public final class FarmActivity extends Activity {
 		sheetPlus = plus;
 		sheetBadge = back;
 		sheetRow = null;
-		sheetView = sheet;
+		sheetView = Tour.mark(sheet, "sheet");
 
 		// The bubble while GPS looks for the position, under the sheet.
 		LinearLayout bub = column();
@@ -2597,9 +2752,11 @@ public final class FarmActivity extends Activity {
 		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(side, ViewGroup.LayoutParams.WRAP_CONTENT, land ? Gravity.TOP | Gravity.RIGHT : Gravity.BOTTOM | Gravity.RIGHT);
 		int mg = px(12), fb = px(tab ? 46 : 42);
 		// Landscape: under the top sheet; portrait: at the bottom, never under the top sheet.
-		bl.setMargins(mg, land ? mg + fb + 2 * px(6) + px(8) : px(tab ? 130 : 120), mg, land ? mg : mg + px(14));
+		bl.setMargins(mg, land ? topIn + mg + fb + 2 * px(6) + px(8) : px(tab ? 130 : 120), mg, land ? px(HelpButton.ROOM) : mg + px(14) + px(10));
 		mapBox.addView(wrap, bl);
 		newBox = wrap;
+		Tour.mark(box, "newbox");
+		Tour.mark(caps, "newcaps");
 		toolsShow();
 		addPt.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -3682,7 +3839,8 @@ public final class FarmActivity extends Activity {
 		body.setOrientation(land ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
 		FrameLayout mapBox = new FrameLayout(this);
 		LinearLayout col = column();
-		col.setPadding(px(14), px(12), px(14), px(12));
+		col.setPadding(px(14), px(12), px(14), px(HelpButton.ROOM)); // the (?) button under Save
+		Tour.mark(col, "newbox");
 		final EditText nameIn = new EditText(this);
 		nameIn.setSingleLine(true);
 		nameIn.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
@@ -3732,7 +3890,7 @@ public final class FarmActivity extends Activity {
 			// Save at the bottom of the right third.
 			col.addView(new View(this), new LinearLayout.LayoutParams(1, 0, 1));
 		}
-		TextView saveBtn = button(Tr.t("Save", "Salvează"), new View.OnClickListener() {
+		final TextView saveBtn = button(Tr.t("Save", "Salvează"), new View.OnClickListener() {
 			public void onClick(View v) {
 				String n = nameIn.getText().toString().trim();
 				if (n.length() == 0) {
@@ -3777,6 +3935,7 @@ public final class FarmActivity extends Activity {
 				}
 			}
 		});
+		Tour.mark(saveBtn, "newcaps");
 		if (ed == null) col.addView(saveBtn, wide(land ? 0 : 10));
 		else {
 			LinearLayout two = new LinearLayout(this);
@@ -3801,7 +3960,10 @@ public final class FarmActivity extends Activity {
 			ScrollView sv = new ScrollView(this);
 			sv.setFillViewport(true);
 			sv.addView(col);
-			body.addView(sv, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+			col.setPadding(px(14), px(12), px(14), px(4));
+			LinearLayout.LayoutParams svl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
+			svl.bottomMargin = px(HelpButton.ROOM); // long texts end above the (?) button
+			body.addView(sv, svl);
 		} else {
 			body.addView(mapBox, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 			View line = new View(this);

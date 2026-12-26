@@ -153,7 +153,7 @@ final class StatsPage {
 
 	private void widthK() {
 		android.content.res.Configuration c = a.getResources().getConfiguration();
-		float w = Math.min(embed && embedW > 0 ? embedW / dp : c.screenWidthDp, TextSize.tablet(a) ? 720 : 600);
+		float w = Math.min(embed && embedW > 0 ? embedW / dp : Math.min(c.screenWidthDp, Tour.pageW(a) / dp), TextSize.tablet(a) ? 720 : 600);
 		wk = Math.max(0.82f, Math.min(1f, w / 412f));
 	}
 
@@ -396,7 +396,7 @@ final class StatsPage {
 		}
 		boolean tablet = TextSize.tablet(a);
 		// v2.348 (Viorel 26.12): a wide screen (sideways or a tablet) takes its whole width, in columns
-		boolean wide = a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		boolean wide = Tour.pageW(a) >= px(600);
 		int maxW = px(wide ? 1100 : tablet ? 720 : 600);
 
 		LinearLayout top = col();
@@ -411,7 +411,7 @@ final class StatsPage {
 		top.addView(tabs(), wide(10));
 
 		LinearLayout body = col();
-		body.setPadding(px(14), px(12), px(14), px(84));
+		body.setPadding(px(14), px(12), px(14), px(24));
 		if (d == null) {
 			body.addView(tv(Tr.t("No data for this parcel yet. Open it once with internet: the app downloads its data from Open-Meteo.",
 					"Încă nu sunt date pentru această parcelă. Deschide-o o dată cu internet: aplicația descarcă datele de la Open-Meteo."), 15, false, ink));
@@ -431,7 +431,7 @@ final class StatsPage {
 
 		final ScrollView sv = new ScrollView(a);
 		sv.setFillViewport(true);
-		boolean low = a.getResources().getDisplayMetrics().heightPixels / dp < 520;
+		boolean low = a.getResources().getDisplayMetrics().heightPixels / dp < 520 || lowTour; // the tour needs the height: the header scrolls too
 		LinearLayout page = col();
 		if (low) {
 			LinearLayout all = col();
@@ -444,9 +444,10 @@ final class StatsPage {
 			sv.addView(centred(body, maxW));
 			page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		}
-		root.addView(page, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-		helpButton(root);
+		page.setPadding(0, 0, 0, px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
+		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
+		if (tour != null) tour.again();
 		if (oldY > 0) sv.post(new Runnable() {
 			public void run() {
 				sv.scrollTo(0, oldY);
@@ -514,7 +515,7 @@ final class StatsPage {
 			}
 		});
 		root.addView(sv, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-		helpButton(root);
+		if (tour != null) tour.again();
 		host.scrolled(y0);
 		if (y0 > 0) sv.post(new Runnable() {
 			public void run() {
@@ -536,7 +537,7 @@ final class StatsPage {
 	/** V at most MAX wide, in the middle (tablets, landscape). */
 	private View centred(View v, int max) {
 		FrameLayout f = new FrameLayout(a);
-		int w = a.getResources().getDisplayMetrics().widthPixels;
+		int w = Tour.pageW(a);
 		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(Math.min(w, max), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL);
 		f.addView(v, lp);
 		return f;
@@ -655,7 +656,7 @@ final class StatsPage {
 	private void cropBlock(LinearLayout body, FrameLayout root) {
 		View v = host.crops(whole, root);
 		if (v == null) return;
-		boolean wide = embed ? embedW >= px(600) : a.getResources().getDisplayMetrics().widthPixels >= px(600);
+		boolean wide = embed ? embedW >= px(600) : Tour.pageW(a) >= px(600);
 		ViewGroup parts = wide && v instanceof ViewGroup && ((ViewGroup) v).getChildAt(0) instanceof Columns ? (ViewGroup) ((ViewGroup) v).getChildAt(0) : null;
 		if (parts == null) {
 			body.addView(v, wide(4));
@@ -1767,7 +1768,7 @@ final class StatsPage {
 				float tw = pt.measureText(tl) + px(14);
 				float tx = Math.max(tw / 2, Math.min(w - tw / 2, xp));
 				c.drawRoundRect(new RectF(tx - tw / 2, tp - px(24), tx + tw / 2, tp - px(6)), px(9), px(9), pt);
-				pt.setColor(0xFFFFFFFF);
+				pt.setColor(Tour.onAccent(accent));
 				pt.setTextAlign(Paint.Align.CENTER);
 				c.drawText(tl, tx, tp - px(10.5f), pt);
 				pt.setTypeface(Fonts.reg());
@@ -2441,32 +2442,13 @@ final class StatsPage {
 
 	// --- v2.352: the (?) button and the tutorial of the Statistics --------------------------------
 
-	private View helpBtn;
 	private Tour tour;
-
-	/** v2.352 (Viorel 26.12): a round (?) at the bottom right, over the page and under the windows; it starts the tutorial. */
-	private void helpButton(FrameLayout root) {
-		helpBtn = null;
-		if (embed) return;
-		TextView b = new TextView(a);
-		b.setText("?");
-		b.setTypeface(Typeface.DEFAULT_BOLD);
-		b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
-		b.setTextColor(Tour.onAccent(accent));
-		b.setGravity(Gravity.CENTER);
-		b.setBackground(Glass.pill(accent, Glass.edge(dark), px(26), dp));
-		b.setElevation(px(6));
-		b.setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
-		b.setOnClickListener(new View.OnClickListener() {
-			public void onClick(View v) {
-				startTour(tab);
-			}
-		});
-		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(px(52), px(52), Gravity.BOTTOM | Gravity.END);
-		lp.setMargins(0, 0, px(16), px(16));
-		root.addView(b, Math.min(1, root.getChildCount()), lp);
-		helpBtn = b;
-	}
+	/** The page while the tour runs: its header scrolls with it. */
+	private boolean lowTour;
+	/** The main screen's own root, when the page is inside it: the tour covers the whole screen. */
+	FrameLayout tourRoot;
+	/** The top (window px) of the main screen's buttons over the end of this page; 0: none. */
+	float tourFloor;
 
 	/** True while the tutorial is on the screen. */
 	boolean touring() {
@@ -2477,16 +2459,45 @@ final class StatsPage {
 		if (tour != null) tour.end();
 	}
 
+	/** The tour's step, -1 when there is none; it is taken away without redrawing (the screen turns: startAt() goes on). */
+	int dropTour() {
+		if (!touring()) return -1;
+		int k = tour.step();
+		tour.drop();
+		Tour.giveBack();
+		lowTour = false;
+		return k;
+	}
+
+	/** Starts the help of the tab shown. */
+	void startTour() {
+		startTour(tab);
+	}
+
 	/** Starts the tutorial at the first step of tab K (0..3). */
 	void startTour(int k) {
-		if (root == null) return;
 		final List<Tour.Step> st = tourSteps();
 		int at = 0;
 		for (int i = 0; i < st.size(); i++) if (st.get(i).tab == k) {
 			at = i;
 			break;
 		}
-		tour = new Tour(a, root, dark, st, new Tour.Driver() {
+		startAt(at);
+	}
+
+	/** Starts the help at its step AT; on a phone sideways the page moves to the left column. */
+	void startAt(int at) {
+		if (root == null) return;
+		if (!embed) {
+			Tour.makeRoom(root);
+			lowTour = true;
+			host.redraw();
+		}
+		tour = new Tour(a, tourRoot != null ? tourRoot : root, dark, tourSteps(), new Tour.Driver() {
+			public RectF rect(Tour.Step s, float bottom) {
+				return null;
+			}
+
 			public void prepare(Tour.Step s, final Runnable ready) {
 				if (s.tab != tab) {
 					tab = s.tab;
@@ -2496,8 +2507,13 @@ final class StatsPage {
 			}
 
 			public void ended() {
+				if (embed) return;
+				Tour.giveBack();
+				lowTour = false;
+				host.redraw();
 			}
 		});
+		tour.floor = tourFloor;
 		tour.start(at);
 	}
 
@@ -2542,7 +2558,7 @@ final class StatsPage {
 
 	/** Closes an open risk sheet; true when there was one. */
 	boolean closeSheet() {
-		if (root == null || root.getChildCount() < 2 || root.getChildAt(root.getChildCount() - 1) == helpBtn || touring()) return false;
+		if (root == null || root.getChildCount() < 2 || touring()) return false;
 		root.removeViewAt(root.getChildCount() - 1);
 		return true;
 	}
