@@ -283,6 +283,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"));
 		compassPanel.setOnClose(new Runnable() {
 			public void run() {
+				panelHelpSync();
 				hideBars();
 			}
 		});
@@ -296,10 +297,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"));
 		navPanel.setOnClose(new Runnable() {
 			public void run() {
+				panelHelpSync();
 				hideBars();
 			}
 		});
 		root.addView(navPanel, new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		panelHelp = HelpButton.add(this, root, s.dark, new View.OnClickListener() {
+			public void onClick(View v) {
+				helpPanel();
+			}
+		});
+		panelHelp.setVisibility(View.GONE);
 		settings = new SettingsPanel(this, android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Regular.ttf"),
 				android.graphics.Typeface.createFromAsset(getAssets(), "fonts/LiberationSans-Bold.ttf"));
 		settings.setOnClose(new Runnable() {
@@ -427,7 +435,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	@Override
 	public void onBackPressed() {
-		if (tour != null && tour.active()) tour.end();
+		if (demo != null && demo.touring()) demo.end();
+		else if (tour != null && tour.active()) tour.end();
 		else if (stats != null && stats.touring()) stats.endTour();
 		else if (sizer != null && sizer.isOpen()) sizer.hide();
 		else if (navPanel != null && navPanel.isOpen()) navPanel.hide();
@@ -755,6 +764,26 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	private android.widget.FrameLayout tourRoot;
 	private Tour tour;
+	/** v2.354: the Weather or the Navigation tutorial, over the main screen. */
+	private DemoPage demo;
+
+	private void startDemo(String topic) {
+		if (demo != null && demo.touring()) return;
+		Log.i(this, "TUTORIAL", "tutorialul " + topic + " (simulare)");
+		demo = new DemoPage(this, tourRoot, s.dark, topic, new Runnable() {
+			public void run() {
+				view.wxReset(); // the map's picture is the real one again
+				view.invalidate();
+				hideBars();
+			}
+		});
+		demo.band = new DemoPage.Band() {
+			public int px() {
+				return view.bandUsed();
+			}
+		};
+		demo.start();
+	}
 
 	private static Tour.Step step(String title, String text, String mark) {
 		return new Tour.Step(title, "", text, mark, 0);
@@ -782,7 +811,12 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			l.add(step(Tr.t("Hour boxes", "Casetele orare"), Tr.t("A tap shows the hour's details: temperature, wind and its direction, humidity, rain, soil.",
 					"Atingerea arată detaliile orei: temperatura, vântul și direcția lui, umiditatea, ploaia, solul."), "hours"));
 		}
-		l.add(step(Tr.t("Farmer mode / Normal mode", "Mod Fermier / Mod Normal"), Tr.t("Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.",
+		if (s.parcel == null) DemoScenes.main(l, "", "");
+		for (int i = l.size() - 1; i >= 0; i--) {
+			String m = l.get(i).mark;
+			if (m.equals("alerts") && s.alerts.area[2] <= 0 && s.warns.isEmpty() || m.equals("map") && !s.wxOn) l.remove(i);
+		}
+		if (s.farmer) l.add(step(Tr.t("Farmer mode / Normal mode", "Mod Fermier / Mod Normal"), Tr.t("Farmer in ⚙︎ › System & support turns it on or off (full while on); the leaf button next to the buttons turns it off. Each hour is one wide box with its weather and its rain. Picking another town keeps farmer mode.",
 				"Fermier din ⚙︎ › Sistem & Suport îl pornește sau îl oprește (plin cât e pornit); butonul cu frunză de lângă butoane îl oprește. Fiecare oră e o casetă lată, cu vremea și ploaia. Alegerea altei localități păstrează modul fermier."), "farm"));
 		final float was = s.pageS.scroll;
 		tour = new Tour(this, tourRoot, s.dark, l, new Tour.Driver() {
@@ -793,6 +827,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			public android.graphics.RectF rect(Tour.Step t, float bottom) {
 				if (t.mark.equals("tabs")) return view.part(s.tabs.area, false, bottom);
 				if (t.mark.equals("farm")) return view.part(s.btnFarm, false, bottom);
+				if (s.parcel == null) return DemoScenes.part(view, t.mark, bottom);
 				return view.part(t.mark.equals("status") ? s.statusArea : t.mark.equals("stats") ? s.btnStats : s.hours.area, true, bottom);
 			}
 
@@ -1595,6 +1630,21 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		applySettings();
 		view.invalidate();
 		if (firstAsks != null) firstAsks.turned(); // v2.345
+		if (compassPanel != null && compassPanel.isOpen()) handler.postDelayed(new Runnable() {
+			public void run() {
+				panelHelpSync(); // after the main screen is drawn for its new size
+			}
+		}, 200);
+		if (demo != null && demo.touring()) view.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int ri, int b, int ol, int ot, int or, int ob) {
+				view.removeOnLayoutChangeListener(this);
+				handler.post(new Runnable() {
+					public void run() {
+						if (demo.touring()) demo.turned();
+					}
+				});
+			}
+		});
 		if (menuAfterTurn && cfg.orientation == Configuration.ORIENTATION_PORTRAIT) {
 			menuAfterTurn = false;
 			view.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
@@ -2353,7 +2403,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/** ⚙︎ › Notifications: a switch. */
 	/** v2.260: the hidden list of Update mode is open. */
-	private boolean updMore;
+	private boolean updMore, tutMore;
 
 	private void toggleNotify() {
 		if (Notifier.on(this)) {
@@ -3780,6 +3830,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		double la = s.city != null ? s.city.lat : Double.NaN, lo = s.city != null ? s.city.lon : Double.NaN;
 		compassPanel.place = s.place();
 		compassPanel.show(cities, la, lo, s.heading, s.dark, s.unitF, s.w);
+		panelHelpSync();
 	}
 
 	/** v2.320 (Viorel 24.12): the round compass button next to Towns, and Compass's NAVIGARE button: NAVIGARE's window. */
@@ -3793,6 +3844,99 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		bubble.hide();
 		double la = s.city != null ? s.city.lat : Double.NaN, lo = s.city != null ? s.city.lon : Double.NaN;
 		navPanel.showMap(cities, la, lo, s.heading, s.dark, s.unitF, s.city != null ? s.city.name : "");
+		panelHelpSync();
+	}
+
+	/** v2.354 (Viorel 26.12): the (?) of the compass and of the map, over them; the main screen's hides meanwhile. */
+	private HelpButton panelHelp;
+
+	private void panelHelpSync() {
+		boolean on = navPanel != null && navPanel.isOpen() || compassPanel != null && compassPanel.isOpen();
+		s.helpHidden = on;
+		view.invalidate();
+		if (panelHelp == null) return;
+		if (on && panelHelp.dark != s.dark) { // the theme changed since
+			ViewGroup.LayoutParams lp = panelHelp.getLayoutParams();
+			int at = tourRoot.indexOfChild(panelHelp);
+			tourRoot.removeViewAt(at);
+			panelHelp = new HelpButton(this, s.dark);
+			panelHelp.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					helpPanel();
+				}
+			});
+			tourRoot.addView(panelHelp, at, lp);
+		}
+		panelHelpPlace();
+		panelHelp.setVisibility(on && (tour == null || !tour.active()) ? View.VISIBLE : View.GONE);
+	}
+
+	/**
+	 * Over the map: in the corner. Over the compass, whose window leaves the main screen's battery in sight: upright where the
+	 * main screen has its own (?), sideways in the corner above the battery.
+	 */
+	private void panelHelpPlace() {
+		float d = getResources().getDisplayMetrics().density, up = 0, left = 0;
+		if (!navPanel.isOpen() && compassPanel.isOpen()) {
+			android.graphics.RectF r = view.part(s.helpArea, false, 0);
+			boolean tall = view.getHeight() > view.getWidth();
+			if (r != null && tall) {
+				int[] at = new int[2];
+				view.getLocationInWindow(at);
+				// the button's middle is 28 dp from the right and 20 dp from the bottom of the corner
+				up = at[1] + view.getHeight() - r.centerY() - 20 * d;
+				left = at[0] + view.getWidth() - r.centerX() - 28 * d;
+				compassPanel.low0 = up + 42 * d;
+			} else {
+				up = 48 * d;
+				compassPanel.low0 = 0;
+			}
+			compassPanel.invalidate();
+		}
+		panelHelp.setTranslationX(-left);
+		panelHelp.setTranslationY(-up);
+	}
+
+	/** What the compass' window or the map shown can do, part by part. */
+	private void helpPanel() {
+		if (tour != null && tour.active()) return;
+		final boolean map = navPanel.isOpen();
+		Log.i(this, "TUTORIAL", "butonul (?) pe " + (map ? "hartă" : "busolă"));
+		if (map) navPanel.helpOpen();
+		// after a drawing, so that every part is where it will be ringed
+		handler.postDelayed(new Runnable() {
+			public void run() {
+				final List<Tour.Step> l = map ? navPanel.helpSteps() : compassPanel.helpSteps();
+				if (isFinishing() || l.isEmpty() || !(map ? navPanel.isOpen() : compassPanel.isOpen())) {
+					if (map) navPanel.helpClosed();
+					return;
+				}
+				tour = new Tour(MainActivity.this, tourRoot, s.dark, l, new Tour.Driver() {
+					public void prepare(Tour.Step t, Runnable ready) {
+						ready.run();
+					}
+
+					public android.graphics.RectF rect(Tour.Step t, float bottom) {
+						android.graphics.RectF r = map ? navPanel.helpPart(t.mark) : compassPanel.helpPart(t.mark);
+						if (r.isEmpty()) return null;
+						int[] at = new int[2];
+						(map ? navPanel : compassPanel).getLocationInWindow(at);
+						r.offset(at[0], at[1]);
+						float pad = -4 * getResources().getDisplayMetrics().density;
+						r.inset(pad, pad);
+						return r;
+					}
+
+					public void ended() {
+						if (map) navPanel.helpClosed();
+						panelHelpSync();
+						hideBars();
+					}
+				});
+				tour.start(0);
+				panelHelpSync();
+			}
+		}, 80);
 	}
 
 	/** v4.00 (Viorel): a tap on a box of the bottom row: its value on top, the explanations under it. */
@@ -4356,11 +4500,24 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.200 (Viorel): a fixed order: Earthquake (Tornadoes), Auto location, Notifications, Tour, Night clock, Screen on.
 		al.add(new Object[] { "tour", new Runnable() {
 			public void run() {
-				// v2.352 (Viorel 26.12): the tutorial, for now only about Farmer mode; it works with Farmer mode off too (it shows how to turn it on)
-				p.link("tour", Tr.t("Tutorial", "Tutorial"), Tr.t("A step-by-step tour of the Farmer mode", "Un tur pas cu pas al modului Fermier"), "", new Runnable() {
+				// v2.354 (Viorel 26.12): three tutorials under the row; the Farmer one works with Farmer mode off too (it shows how to turn it on)
+				final String[] names = { Tr.t("Weather", "Meteo"), Tr.t("Farmer mode", "Mod Fermier"), Tr.t("Navigation", "Navigare") };
+				p.link("tour", Tr.t("Tutorial", "Tutorial"), names[0] + " · " + names[1] + " · " + names[2] + (tutMore ? "  ▴" : "  ▾"), "", new Runnable() {
 					public void run() {
-						Log.i(MainActivity.this, "MENIU", "tutorial Fermier");
-						startActivityForResult(new Intent(MainActivity.this, FarmActivity.class).putExtra("dark", s.dark).putExtra("tour", true), REQ_PARCELS);
+						tutMore = !tutMore;
+						onMenu();
+					}
+				});
+				if (tutMore) p.choiceButtons(names, -1, new SettingsPanel.Choice() {
+					public void chose(int k) {
+						tutMore = false;
+						Log.i(MainActivity.this, "MENIU", "tutorial: " + names[k]);
+						if (k == 1) {
+							startActivityForResult(new Intent(MainActivity.this, FarmActivity.class).putExtra("dark", s.dark).putExtra("tour", true), REQ_PARCELS);
+							return;
+						}
+						settings.hide();
+						startDemo(k == 0 ? "weather" : "navigation");
 					}
 				});
 			}
@@ -5618,10 +5775,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Settings & System", "Setări & Sistem"));
 		help.entry(mini("gear"), Tr.t("The Settings window", "Fereastra Setări"), Tr.t("⚙︎ opens the settings in sections; a switch turns a function on or off at once. It closes with X or a tap outside it. In landscape it opens at the left on 2 columns, its title on one row: drag the bar on its right edge to the left for one column, to the right for two; the button next to X brings back 2 columns. Display is last. System & Support shows its names for 3 seconds, then only the buttons; on a phone in landscape it is a floating box at the bottom that folds into ⋯ (its grip widens it), on a tablet one row.",
 				"⚙︎ deschide setările pe secțiuni; un comutator pornește sau oprește o funcție pe loc. Se închide cu X sau cu o atingere în afara ei. În peisaj se deschide la stânga, pe 2 coloane, cu titlul pe un rând: tragi bara de pe marginea dreaptă spre stânga pentru o coloană, spre dreapta pentru două; butonul de lângă X readuce 2 coloanele. Afișaj e la sfârșit. Sistem & Suport arată numele 3 secunde, apoi doar butoanele; pe telefon în peisaj e o casetă plutitoare jos care se strânge în ⋯ (mânerul ei o lărgește), pe tabletă un singur rând."));
-		help.entry(mini("help"), Tr.t("Tutorial", "Tutorial"), Tr.t("In the Alerts card: a step-by-step tour of Farmer mode, also while it is off (it shows how to turn it on). The screen is dimmed, the part explained is ringed and a text says what it shows; Back and Next walk through it, X leaves it. It is a simulation on drawings: how a parcel is made, its data entered, exported and read. Nothing is saved.",
-				"În caseta Alerte: un tur pas cu pas al modului Fermier, și cu modul oprit (arată cum îl pornești). Ecranul se întunecă, zona explicată e încercuită și un text spune ce arată; Înapoi și Înainte te plimbă prin tur, X îl închide. E o simulare pe desene: cum se face o parcelă, cum se introduc datele, cum se exportă și cum se citesc. Nu se salvează nimic."));
-		help.entry(mini("help"), Tr.t("The (?) button", "Butonul (?)"), Tr.t("In Farmer mode, the small (?) at the bottom right explains only the screen you are on: the main screen, Parcels, their map, Edit parcel, Split and Statistics. Back, Next and X are always on the screen; on a small phone the text gets smaller, in landscape it stands beside the page.",
-				"În modul Fermier, butonul mic (?) din dreapta jos explică doar ecranul pe care ești: ecranul principal, Parcele, harta lor, Editează parcela, Împărțire și Statistici. Înapoi, Înainte și X sunt mereu pe ecran; pe un telefon mic textul se micșorează, iar în peisaj stă lângă pagină."));
+		help.entry(mini("help"), Tr.t("Tutorial", "Tutorial"), Tr.t("In the Alerts card. A tap opens three choices: Weather (the main screen, the settings, the widgets and how to set them up), Farmer mode (also while it is off) and Navigation (only for emergencies). It is a simulation with made-up data: the part explained is ringed, Back and Next walk through it, X leaves it. Nothing is saved.",
+				"În caseta Alerte. La atingere se deschid trei opțiuni: Meteo (ecranul principal, setările, widgeturile și cum se configurează), Mod Fermier (și când e oprit) și Navigare (doar pentru urgențe). E o simulare cu date inventate: zona explicată e încercuită, Înapoi și Înainte te duc prin ea, X o închide. Nu se salvează nimic."));
+		help.entry(mini("help"), Tr.t("The (?) button", "Butonul (?)"), Tr.t("The small (?) at the bottom right explains only the screen you are on: the main screen, Towns and the search map, the compass, the emergency map, the widget settings and, in Farmer mode, Parcels, their map, Edit parcel, Split and Statistics. Back, Next and X are always on the screen.",
+				"Butonul mic (?) din dreapta jos explică doar ecranul pe care ești: ecranul principal, Localități și harta de căutare, busola, harta de avarie, setările widgetului și, în modul Fermier, Parcele, harta lor, Editează parcela, Împărțire și Statistici. Înapoi, Înainte și X sunt mereu pe ecran."));
 		help.entry(mini("widgetplus"), Tr.t("System & support", "Sistem & Suport"), Tr.t("The bar at the bottom of the window: Farmer, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.",
 				"Bara de jos a ferestrei: Fermier, Permisiuni, Jurnal, Actualizare, Partajare, Ajutor, Despre. Trasă în sus, arată numele de sub iconuri."));
 		help.entry(mini("shield"), Tr.t("Permissions", "Permisiuni"), Tr.t("Location, Notifications and Run in the background on one page, each with Allow.",

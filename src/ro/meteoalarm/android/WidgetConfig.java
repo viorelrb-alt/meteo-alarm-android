@@ -57,6 +57,7 @@ public final class WidgetConfig extends Activity {
 		setTheme(night ? android.R.style.Theme_DeviceDefault_NoActionBar : android.R.style.Theme_DeviceDefault_Light_NoActionBar);
 		super.onCreate(b);
 		Fonts.init(this);
+		if (b != null) helpAt = b.getInt("help", -1);
 		prefs = Widget.prefs(this);
 		en = Lang.en(this);
 		dp = getResources().getDisplayMetrics().density;
@@ -265,6 +266,7 @@ public final class WidgetConfig extends Activity {
 		FrameLayout wall = new FrameLayout(this);
 		GradientDrawable g = new GradientDrawable(GradientDrawable.Orientation.TL_BR, new int[] { 0xFF4B5A6B, 0xFF22262C, 0xFF6B4A55 });
 		g.setCornerRadius(22 * dp);
+		Tour.mark(wall, "preview");
 		wall.setBackground(g);
 		wall.setPadding(pad, pad, pad, pad);
 		preview = new ImageView(this);
@@ -279,7 +281,7 @@ public final class WidgetConfig extends Activity {
 
 		opts = new LinearLayout(this);
 		opts.setOrientation(LinearLayout.VERTICAL);
-		opts.setPadding(pad, (int) ((land ? 20 : 4) * dp), pad, (int) (110 * dp));
+		opts.setPadding(pad, (int) ((land ? 20 : 4) * dp), pad, (int) (90 * dp));
 		optScroll = new ScrollView(this);
 		optScroll.setBackgroundColor(page);
 		optScroll.addView(opts);
@@ -289,10 +291,14 @@ public final class WidgetConfig extends Activity {
 		body.setOrientation(land ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
 		if (land) {
 			body.addView(head, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.45f));
-			body.addView(optScroll, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.55f));
+			LinearLayout.LayoutParams ol = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.55f);
+			ol.bottomMargin = (int) (HelpButton.ROOM * dp); // the list ends above the (?) button
+			body.addView(optScroll, ol);
 		} else {
 			body.addView(head, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-			body.addView(optScroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+			LinearLayout.LayoutParams ol = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1);
+			ol.bottomMargin = (int) (HelpButton.ROOM * dp);
+			body.addView(optScroll, ol);
 		}
 
 		// Cancel | Save, as a pill at the bottom.
@@ -327,14 +333,75 @@ public final class WidgetConfig extends Activity {
 		root.addView(body, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT,
 				Gravity.BOTTOM | (land ? Gravity.RIGHT : Gravity.CENTER_HORIZONTAL));
-		bl.bottomMargin = (int) (24 * dp);
+		bl.bottomMargin = (int) (HelpButton.ROOM * dp); // v2.354: the (?) button stands under it
 		if (land) bl.rightMargin = (int) (40 * dp);
-		root.addView(bar, bl);
+		root.addView(Tour.mark(bar, "save"), bl);
+		page0 = root;
+		saveBar = bar;
+		helpBtn = HelpButton.add(this, root, dark, new View.OnClickListener() {
+			public void onClick(View v) {
+				Log.i(WidgetConfig.this, "TUTORIAL", "butonul (?) pe setările widgetului");
+				help(0);
+			}
+		});
 		getWindow().setStatusBarColor(page);
 		getWindow().setNavigationBarColor(page);
 		setContentView(root);
 		Edge.pad(root); // v2.240: targetSdk 36, edge to edge
 		refresh();
+		if (helpAt >= 0) help(helpAt);
+	}
+
+	// --- v2.354 (Viorel 26.12): the (?) button: the steps of the Weather tutorial on the real settings ----
+
+	private Tour tour;
+	private FrameLayout page0;
+	private View saveBar;
+	private HelpButton helpBtn;
+	/** The step the help was at when the screen turned (the window is built again); -1: no help. */
+	private int helpAt = -1;
+
+	private void help(int at) {
+		helpAt = -1;
+		ui.removeCallbacks(autoClose);
+		if (opened.length() > 0) {
+			opened = "";
+			townStep = 0;
+			rebuild();
+		}
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		for (Tour.Step s : DemoScenes.weather()) if (s.tab == DemoScenes.WIDGET) l.add(new Tour.Step(s.title, "", s.text, s.mark, 0));
+		tour = new Tour(this, page0, dark, l, new Tour.Driver() {
+			public void prepare(Tour.Step s, Runnable ready) {
+				// the settings are ringed above the Cancel | Save bar floating over them
+				int[] at = new int[2];
+				saveBar.getLocationInWindow(at);
+				tour.floor = s.mark.equals("save") || s.mark.equals("preview") ? 0 : at[1];
+				ready.run();
+			}
+
+			public android.graphics.RectF rect(Tour.Step s, float bottom) {
+				return null;
+			}
+
+			public void ended() {
+				helpBtn.setVisibility(View.VISIBLE);
+			}
+		});
+		tour.start(at);
+		helpBtn.setVisibility(View.GONE);
+	}
+
+	@Override
+	public void onBackPressed() {
+		if (tour != null && tour.active()) tour.end();
+		else super.onBackPressed();
+	}
+
+	@Override
+	protected void onSaveInstanceState(Bundle out) {
+		super.onSaveInstanceState(out);
+		if (tour != null && tour.active()) out.putInt("help", tour.step());
 	}
 
 	private void loadCities() {
@@ -382,6 +449,7 @@ public final class WidgetConfig extends Activity {
 		LinearLayout tc = card();
 		Widget.Data d = Widget.data(this, Widget.townKey(this, set));
 		String tn = d.c != null ? d.c.name : "–";
+		Tour.mark(tc, "town");
 		header(tc, "town", Tr.t("Widget town", "Localitatea widgetului"),
 				(set.follow ? Tr.t("Follows my position", "Urmează poziția mea") : Tr.t("Stays on the town chosen", "Rămâne pe localitatea aleasă")) + " · " + tn);
 		if (opened.equals("town")) {
@@ -433,7 +501,7 @@ public final class WidgetConfig extends Activity {
 			}
 		});
 		bgRow.addView(bgSwitch);
-		c.addView(bgRow);
+		c.addView(Tour.mark(bgRow, "background"));
 		alphaText = text("", 14, dim, false);
 		alphaText.setPadding((int) (20 * dp), 0, (int) (20 * dp), 0);
 		c.addView(alphaText);
@@ -468,6 +536,7 @@ public final class WidgetConfig extends Activity {
 			if (ck[k].equals(set.colors)) cc = k;
 		}
 		View ch = header(c, "colors", Tr.t("Colours", "Culori"), set.bg ? cn[cc] : cn[cc] + " · " + Tr.t("with the background on", "cu fundalul pornit"));
+		Tour.mark(ch, "colours");
 		ch.setAlpha(set.bg ? 1f : 0.45f);
 		if (opened.equals("colors") && set.bg) {
 			options(c, cn, cc, new Pick() {
@@ -486,7 +555,7 @@ public final class WidgetConfig extends Activity {
 			fn[k] = fontName(fk[k]);
 			if (fk[k].equals(set.font)) fc = k;
 		}
-		header(c, "font", Tr.t("Text colour", "Culoare font"), fn[fc]);
+		Tour.mark(header(c, "font", Tr.t("Text colour", "Culoare font"), fn[fc]), "font");
 		if (opened.equals("font")) options(c, fn, fc, new Pick() {
 			public void at(int k) {
 				set.font = fk[k];
@@ -510,7 +579,7 @@ public final class WidgetConfig extends Activity {
 			}
 		});
 		dcRow.addView(dcSwitch);
-		c.addView(dcRow);
+		c.addView(Tour.mark(dcRow, "decor"));
 		// v2.240 (Nimbus idea 12.7): what a tap on the widget does.
 		c.addView(divider());
 		final String[] tk = { "app", "refresh", "compass" };
@@ -520,7 +589,7 @@ public final class WidgetConfig extends Activity {
 			tn2[k] = tapName(tk[k]);
 			if (tk[k].equals(set.tap)) tc2 = k;
 		}
-		header(c, "tap", Tr.t("Tap on the widget", "Atingerea widget-ului"), tn2[tc2]);
+		Tour.mark(header(c, "tap", Tr.t("Tap on the widget", "Atingerea widget-ului"), tn2[tc2]), "tap");
 		if (opened.equals("tap")) options(c, tn2, tc2, new Pick() {
 			public void at(int k) {
 				set.tap = tk[k];

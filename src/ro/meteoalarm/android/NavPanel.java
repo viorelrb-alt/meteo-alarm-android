@@ -552,7 +552,8 @@ final class NavPanel extends View {
 		if (Math.min(W, H) / dp >= 600) u *= 0.85f;
 		fill(page);
 		c.drawRect(0, 0, W, H, p);
-		float m = 28 * u, top = 52 * u, bot = H - 40 * u;
+		// v2.354: under the lower part (landscape: under the right column) stands the (?) button
+		float m = 28 * u, top = 52 * u, bot = H - Math.max(40 * u, HelpButton.ROOM * dp);
 		boolean has = !Nav.ways.isEmpty();
 		CompassPanel.Town to = pick < near.towns.size() ? near.towns.get(pick) : null;
 		NavRoute.Route route = pick < 3 ? Nav.routes[pick] : null;
@@ -573,7 +574,7 @@ final class NavPanel extends View {
 		float fs = 31 * u;
 		if (land) {
 			float mw = (W - 3 * m) * 0.5f;
-			map.set(m, top, m + mw, bot);
+			map.set(m, top, m + mw, H - 40 * u);
 			colX = map.right + m;
 			colW = W - m - colX;
 		} else {
@@ -1614,6 +1615,57 @@ final class NavPanel extends View {
 		invalidate();
 	}
 
+	// --- v2.354 (Viorel 26.12): the help of the (?) button -------------------------------------------
+
+	private final RectF bPos = new RectF();
+	private boolean helpMin;
+
+	/** The whole lower part is shown while the help goes through it. */
+	void helpOpen() {
+		helpMin = sheetMin;
+		sheetMin = false;
+		invalidate();
+	}
+
+	void helpClosed() {
+		sheetMin = helpMin;
+		invalidate();
+	}
+
+	/** What the screen shown can do: the texts of the Navigation tutorial. */
+	List<Tour.Step> helpSteps() {
+		String[] marks = !ordinary ? new String[] { "near", "call", "trail", "stop" } : scr == S_TRAIL ? new String[] { "trail", "delete" } : scr == S_RET ? new String[] { "back" }
+				: scr == S_STOP ? new String[] { "cont", "trail" } : new String[] { "position", "grab", "go", "trail", "zone" };
+		List<Tour.Step> all = DemoScenes.navigation(), l = new ArrayList<Tour.Step>();
+		all.add(new Tour.Step(Tr.t("Continue", "Continuă"), "", Tr.t("Continue goes on with the navigation and the same trail.", "Continuă merge mai departe cu navigarea și aceeași urmă.") + " "
+				+ Tr.t("\"Start a new one\" keeps the old trail. Only you can delete it.", "„Începe una nouă” păstrează urma veche. Doar tu o poți șterge."), "cont", 0));
+		for (String m : marks) for (Tour.Step s : all) if (s.mark.equals(m) && !helpPart(m).isEmpty()) l.add(new Tour.Step(s.title, "", s.text, m, 0));
+		return l;
+	}
+
+	/** The part M in this view (empty when it is not drawn). */
+	RectF helpPart(String m) {
+		RectF r = new RectF();
+		if (m.equals("near")) for (RectF t : tab) r.union(t);
+		else if (m.equals("call")) {
+			r.set(bCall);
+			r.union(bSend);
+		} else if (m.equals("stop")) r.set(bStopG);
+		else if (m.equals("trail")) {
+			r.set(!ordinary ? bGuide : scr == S_TRAIL ? map : bTrailBtn);
+			if (ordinary && scr == S_TRAIL) r.bottom = Math.min(r.bottom, getWidth() > getHeight() ? map.bottom : box.top);
+		} else if (m.equals("delete")) r.set(bTrailDel);
+		else if (m.equals("back")) r.set(box);
+		else if (m.equals("cont")) {
+			r.set(bCont);
+			r.union(bNew);
+		} else if (m.equals("position")) r.set(bPos);
+		else if (m.equals("grab")) r.set(box.centerX() - 60 * dp, box.top - 4 * dp, box.centerX() + 60 * dp, box.top + 20 * dp);
+		else if (m.equals("go")) r.set(bGoNav);
+		else if (m.equals("zone")) r.set(bZone);
+		return r;
+	}
+
 	private NavGuide activeGuide() {
 		if (Nav.ret != null && Nav.guide != null && Nav.picked == 3) return Nav.guide;
 		return null;
@@ -1834,9 +1886,9 @@ final class NavPanel extends View {
 			passedSeen = rt.passed;
 		}
 		float ug = Math.min(u, Math.min(W, H) / 1080f * 1.7f); // the geometry (buttons, rows) stops growing with the text; the text goes on, and is fitted
-		float m = 28 * ug, top = 52 * ug, bot = H - 24 * ug;
+		float m = 28 * ug, top = 52 * ug, bot = H - Math.max(24 * ug, HelpButton.ROOM * dp); // v2.354: the (?) button stands under the sheet
 		float r = 44 * ug;
-		float shWanted = (scr == S_POS ? 660 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
+		float shWanted = (scr == S_POS ? 694 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
 		boolean small = sheetMin; // small sheet: only the main line of the screen
 		if (small) shWanted = (scr == S_POS ? 214 : scr == S_RET ? 270 : scr == S_STOP ? 270 : 160) * u;
 		float sh = shWanted;
@@ -2005,6 +2057,7 @@ final class NavPanel extends View {
 		c.drawRoundRect(new RectF(box.centerX() - gw / 2, gy, box.centerX() + gw / 2, gy + 8 * ug), 4 * ug, 4 * ug, p);
 		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 26 * su;
 		float bh = 92 * su, gapB = 16 * su;
+		bPos.set(box.left + 14 * u, box.top + 24 * ug, box.right - 14 * u, box.bottom);
 		if (scr == S_POS) {
 			text(c, Tr.t("YOU ARE ON", "EȘTI PE"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
 			String sn = street.length() > 0 ? street : townHere().length() > 0 ? townHere() : Double.isNaN(lat) ? Tr.t("Waiting for the GPS…", "Aștept GPS…") : Tr.t("Position found", "Poziție găsită");
@@ -2026,6 +2079,7 @@ final class NavPanel extends View {
 			c.drawRoundRect(gb, 24 * su, 24 * su, p);
 			text(c, Tr.t("GPS COORDINATES", "COORDONATE GPS"), gb.left + 24 * su, gb.top + 28 * su, 22 * su, dim, true, Paint.Align.LEFT);
 			text(c, co, gb.left + 24 * su, gb.top + 70 * su, fit(co, 42 * su, true, gb.width() - 48 * su), ink, true, Paint.Align.LEFT);
+			bPos.bottom = gb.bottom + 6 * su;
 			y = gb.bottom + gapB;
 			bGoNav.set(x, y, x + w, y + 104 * su);
 			pillButton(c, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);

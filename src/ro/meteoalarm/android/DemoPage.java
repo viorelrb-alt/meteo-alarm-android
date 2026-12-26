@@ -20,21 +20,31 @@ import ro.meteoalarm.android.core.Theme;
 import ro.meteoalarm.android.core.Tr;
 
 /**
- * v2.352 (Viorel 26.12): the tutorial for someone with no parcel yet: drawings of the screens (a mock-up; nothing is read
- * or saved) with the steps of making a parcel and entering its data, walked through by the Tour.
+ * v2.352 (Viorel 26.12): the tutorials: drawings of the screens (nothing is saved), walked through by the Tour. Here the
+ * Farmer mode, from making a parcel to reading its data; v2.354: the Weather and the Navigation are in DemoScenes.
  */
 final class DemoPage {
-	private final Activity a;
+	final Activity a;
 	private final FrameLayout root;
-	private final boolean dark;
+	final boolean dark;
 	private final Runnable onEnd;
-	private final float dp, fs;
-	private final int ink, dim, accent, card, page, edge;
+	final float dp, fs;
+	final int ink, dim, accent, card, page, edge;
 	private final FrameLayout screen;
 	private Tour tour;
 	private int shown = -1;
+	/** v2.354 (Viorel 26.12): which tutorial: "weather", "farmer" or "navigation". */
+	private final String topic;
+	private final DemoScenes scenes;
+	/** The height (px) at the top taken by the camera, when the page reaches under it. */
+	interface Band {
+		int px();
+	}
 
-	DemoPage(Activity a, FrameLayout root, boolean dark, Runnable onEnd) {
+	Band band;
+
+	DemoPage(Activity a, FrameLayout root, boolean dark, String topic, Runnable onEnd) {
+		this.topic = topic;
 		this.a = a;
 		this.root = root;
 		this.dark = dark;
@@ -47,23 +57,45 @@ final class DemoPage {
 		card = Theme.card(dark);
 		page = Theme.page(dark);
 		edge = Glass.edge(dark);
+		scenes = new DemoScenes(this);
 		screen = new FrameLayout(a);
 		screen.setBackgroundColor(page);
 		screen.setClickable(true);
 		screen.setTag(new UiKit.Turn() {
 			public void turned() {
-				if (tour == null) return;
-				Tour.makeRoom(DemoPage.this.root);
-				int k = shown;
-				shown = -1;
-				draw(k);
-				tour.again();
+				DemoPage.this.turned();
 			}
 		});
 	}
 
-	private int px(float v) {
+	int px(float v) {
 		return Math.round(v * dp);
+	}
+
+	int band() {
+		return band == null ? 0 : band.px();
+	}
+
+	/** The width (dp) for what is on the page. */
+	int room() {
+		int w = Tour.pageW(a);
+		if (w >= a.getResources().getDisplayMetrics().widthPixels && root.getWidth() > 0) w = root.getWidth() - root.getPaddingLeft() - root.getPaddingRight();
+		return Math.round(w / dp) - 32;
+	}
+
+	/** A low screen (a phone sideways). */
+	boolean low() {
+		return a.getResources().getDisplayMetrics().heightPixels < px(520);
+	}
+
+	/** The screen turned: the drawing again, for its new size. */
+	void turned() {
+		if (tour == null) return;
+		Tour.makeRoom(root);
+		int k = shown;
+		shown = -1;
+		draw(k);
+		tour.again();
 	}
 
 	boolean touring() {
@@ -74,8 +106,7 @@ final class DemoPage {
 		if (tour != null) tour.end();
 	}
 
-	void start() {
-		root.addView(screen, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+	private static List<Tour.Step> farmer() {
 		List<Tour.Step> st = new ArrayList<Tour.Step>();
 		String no = " " + Tr.t("Nothing is saved on your phone.", "Nu se salvează nimic în telefon.");
 		st.add(new Tour.Step(Tr.t("Farmer", "Fermier"), Tr.t("Tutorial", "Tutorial"), Tr.t("Start here: ⚙︎ › System & support (the bar at the bottom), the first icon is Farmer. A tap turns Farmer mode on; the same icon turns it off. Nothing else of the app changes when it is off.",
@@ -99,6 +130,12 @@ final class DemoPage {
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
 				"Cum citești ecranele: verde e bine, galben cere grijă, roșu e avertizare. Atingerea unei casete o explică. Cifrele sunt estimări din modele meteo: verifică-le în câmp."), "tabs", 3));
+		return st;
+	}
+
+	void start() {
+		root.addView(screen, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		List<Tour.Step> st = topic.equals("weather") ? DemoScenes.weather() : topic.equals("navigation") ? DemoScenes.navigation() : farmer();
 		tour = new Tour(a, root, dark, st, new Tour.Driver() {
 			public void prepare(Tour.Step s, Runnable ready) {
 				draw(s.tab);
@@ -106,7 +143,7 @@ final class DemoPage {
 			}
 
 			public RectF rect(Tour.Step s, float bottom) {
-				return null;
+				return s.tab == DemoScenes.MAIN ? scenes.rect(s, bottom) : null;
 			}
 
 			public void ended() {
@@ -122,7 +159,7 @@ final class DemoPage {
 
 	// --- the drawings --------------------------------------------------------------------------------
 
-	private TextView t(String s, float sp, boolean bold, int color) {
+	TextView t(String s, float sp, boolean bold, int color) {
 		TextView v = new TextView(a);
 		v.setText(s);
 		v.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * fs);
@@ -131,20 +168,20 @@ final class DemoPage {
 		return v;
 	}
 
-	private LinearLayout col() {
+	LinearLayout col() {
 		LinearLayout c = new LinearLayout(a);
 		c.setOrientation(LinearLayout.VERTICAL);
 		return c;
 	}
 
-	private LinearLayout box() {
+	LinearLayout box() {
 		LinearLayout c = col();
 		c.setBackground(Glass.pill(card, edge, px(16), dp));
 		c.setPadding(px(14), px(10), px(14), px(12));
 		return c;
 	}
 
-	private LinearLayout.LayoutParams gap(int top) {
+	LinearLayout.LayoutParams gap(int top) {
 		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		l.topMargin = px(top);
 		return l;
@@ -218,6 +255,10 @@ final class DemoPage {
 		if (shown == k) return;
 		shown = k;
 		screen.removeAllViews();
+		if (k == DemoScenes.MAIN) {
+			scenes.draw(k, screen, null);
+			return;
+		}
 		boolean wide = Tour.pageW(a) >= px(600) || a.getResources().getDisplayMetrics().heightPixels < px(520);
 		// v2.353: the drawing scrolls (the tour brings each part above its card) and stays in its column beside the card
 		FrameLayout sheet = new FrameLayout(a);
@@ -226,7 +267,12 @@ final class DemoPage {
 		sv.setVerticalScrollBarEnabled(false);
 		sheet.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		LinearLayout c = col();
-		c.setPadding(px(16), px(14), px(16), px(90));
+		c.setPadding(px(16), px(14) + band(), px(16), px(90));
+		if (k > DemoScenes.MAIN) {
+			scenes.draw(k, screen, c);
+			sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			return;
+		}
 		String[] heads = { Tr.t("Parcels", "Parcele"), Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Edit parcel", "Editează parcela"), Tr.t("Statistics", "Statistici"), "", "", "", Tr.t("Settings", "Setări") };
 		LinearLayout hd = new LinearLayout(a);
 		hd.setGravity(Gravity.CENTER_VERTICAL);

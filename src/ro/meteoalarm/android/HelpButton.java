@@ -9,7 +9,7 @@ import ro.meteoalarm.android.core.Theme;
 import ro.meteoalarm.android.core.Tr;
 
 /**
- * v2.353 (Viorel 26.12, mockup v4): the small (?) of the pages of Farmer mode, drawn as the main screen's "updated"
+ * v2.353 (Viorel 26.12, mockup v4): the small (?) of the pages (of Farmer mode; since v2.354 of the others too), drawn as the main screen's "updated"
  * button (Screen.floatUpdated): the same rounded square, fill, thin edge and shadow; the sign thin, in the secondary
  * text's colour. The view is 48 dp (the touch area), the button itself 29 dp.
  */
@@ -22,7 +22,7 @@ final class HelpButton extends View {
 	private static final float UNIT = 29f / 52;
 
 	private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-	private final boolean dark;
+	final boolean dark;
 	private final float u, dp;
 
 	HelpButton(Activity a, boolean dark) {
@@ -31,6 +31,17 @@ final class HelpButton extends View {
 		dp = a.getResources().getDisplayMetrics().density;
 		u = UNIT * dp;
 		setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
+	}
+
+	/** v2.354 (Viorel 26.12): the button at the bottom right of ROOT; CLICK shows what the screen can do. */
+	static HelpButton add(Activity a, android.widget.FrameLayout root, boolean dark, OnClickListener click) {
+		HelpButton b = new HelpButton(a, dark);
+		b.setOnClickListener(click);
+		int side = Math.round(SIZE * b.dp);
+		android.widget.FrameLayout.LayoutParams l = new android.widget.FrameLayout.LayoutParams(side, side, android.view.Gravity.BOTTOM | android.view.Gravity.RIGHT);
+		l.rightMargin = Math.round(4 * b.dp);
+		root.addView(b, l);
+		return b;
 	}
 
 	/** The rounded square of Screen.roundRectPoly: each corner a quadratic curve as long as half the side. */

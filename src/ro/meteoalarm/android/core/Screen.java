@@ -261,6 +261,8 @@ public final class Screen {
 		precipArea[2] = 0;
 		statsArea[2] = 0;
 		wxArea[2] = 0;
+		daysBox[2] = 0;
+		infoBox[2] = 0;
 		for (float[] b : wxChip) b[2] = 0;
 		wxPlay[2] = 0;
 		wxLine[2] = 0;
@@ -626,7 +628,7 @@ public final class Screen {
 				st.area[1] += dy;
 				keepIn(st.area, top, bot);
 			}
-		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine, wxMe, wxLegArea })
+		for (float[] a : new float[][] { nowArea, precipArea, btnStats, statusArea, wxArea, daysBox, infoBox, wxChip[0], wxChip[1], wxChip[2], wxPlay, wxLine, wxMe, wxLegArea })
 			if (a[2] > 0) a[1] += dy;
 		// v2.282 (Viorel's log 01.12): the layer column moves with the page too, or its taps missed.
 		for (float[] a : wxBox)
@@ -745,7 +747,9 @@ public final class Screen {
 			}
 		}
 		y = section(x, y + 26, wd, null, Tr.t("FIVE-DAY FORECAST", "PROGNOZA PE CINCI ZILE"), null);
+		float dy0 = y;
 		y = drawFiveDays(x, y, wd, nowH > 0) + 26;
+		boxAt(daysBox, x, dy0, wd, y - 26 - dy0);
 		if (pc) {
 			List<String>[] gr = parcelGroups();
 			if (!gr[0].isEmpty()) {
@@ -762,6 +766,7 @@ public final class Screen {
 			y = section(x, y, wd, null, Tr.t("WEATHER DETAILS", "DETALII METEO"), null);
 			drawInfoStrip(infoBoxes(), x, y, wd, 178);
 		}
+		boxAt(infoBox, x, y, wd, 178);
 		y += 178;
 		if (wxOn) {
 			y = section(x, y + 26, wd, null, Tr.t("WEATHER MAP", "HARTĂ METEO"), null);
@@ -779,6 +784,12 @@ public final class Screen {
 	public int wxPicW, wxPicH;
 	/** Where the map and its three buttons are (x, y, w, h), for the taps. */
 	public final float[] wxArea = new float[4];
+	/** v2.354: the whole five-day forecast and the row of weather details on the page (for the help's rings). */
+	public final float[] daysBox = new float[4], infoBox = new float[4];
+
+	private void boxAt(float[] a, float x, float y, float wd, float h) {
+		a[0] = x * hs; a[1] = y * hs; a[2] = wd * hs; a[3] = h * hs;
+	}
 	public final float[][] wxChip = new float[3][4];
 	/**
 	 * v2.180 (Viorel): the hours under the map, played as an animation: their times (null while
@@ -5812,7 +5823,7 @@ public final class Screen {
 	/** v5.00: where the "updated" pill is (a tap refreshes); W 0 when not shown. */
 	public final float[] updArea = { 0, 0, 0, 0 };
 
-	// --- v2.353 (Viorel 26.12): the (?) of Farmer mode ----------------------------------------------
+	// --- v2.353 (Viorel 26.12): the (?), in Farmer mode; v2.354: always ----------------------------------------------
 
 	/** The "?" (without its dot) as a thin line, x and y in canvas units from the button's middle. */
 	public static final float[] HELP_SIGN = helpSign();
@@ -5839,6 +5850,8 @@ public final class Screen {
 	/** The (?) button at CX CY, drawn as "updated" (floatUpdated): the same glass, edge and shadow. */
 	private void helpButton(float cx, float cy) {
 		float ph = 52, px = cx - ph / 2, py = cy - ph / 2;
+		helpArea[0] = px - 10; helpArea[1] = py - 10; helpArea[2] = ph + 20; helpArea[3] = ph + 20;
+		if (helpHidden) return;
 		g.roundRect(px, py + 3, ph, ph, ph / 2, alpha(Gfx.BLACK, dark ? 0.45f : 0.16f));
 		frost(roundRectPoly(px, py, ph, ph, ph / 2));
 		float[] q = HELP_SIGN;
@@ -5848,12 +5861,14 @@ public final class Screen {
 		}
 		g.roundRect(cx + q[q.length - 2] - 1.1f, cy + q[q.length - 1] - 1.1f, 2.2f, 2.2f, 1.1f, c.dim);
 		g.roundRect(cx - 1.55f, cy + 10.2f - 1.55f, 3.1f, 3.1f, 1.55f, c.dim);
-		helpArea[0] = px - 10; helpArea[1] = py - 10; helpArea[2] = ph + 20; helpArea[3] = ph + 20;
 	}
 
-	/** The (?) belongs on the screen: Farmer mode, not over the earthquake's information. */
+	/** The compass or the map is open over the screen, with its own (?): this one keeps its place, not drawn. */
+	public boolean helpHidden;
+
+	/** The (?) belongs on the screen: not over the earthquake's information nor the night clock. */
 	private boolean helpOn() {
-		return farmer && !quakeOn && !nightClock;
+		return !quakeOn && !nightClock;
 	}
 
 	/** The (?) again on GFX, over the Statistics open in the page. */

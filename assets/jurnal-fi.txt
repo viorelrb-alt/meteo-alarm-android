@@ -1,5 +1,6 @@
-Nykyinen versio: v.2.353 · 26.12.2026
+Nykyinen versio: v.2.354 · 26.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@info Opastus kolmessa osassa|Sää ja widgetit, viljelijätila ja navigointi; (?) myös tavallisilla näytöillä.
 »@parcel Painike (?)|Jokaisella viljelijän näytöllä; ohje mahtuu aina näytölle.
 »@parcel Fermier-opas|Vaiheittainen simulaatio; (?)-painike selittää näkymän.
 »@parcel Tautiriski viljelykasvin mukaan|Perunalla, viinipuulla ja viljoilla on omat sääntönsä.

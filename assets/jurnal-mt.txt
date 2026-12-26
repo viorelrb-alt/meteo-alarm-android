@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.353 · 26.12.2026
+Verżjoni attwali: v.2.354 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@info Tutorja fi tliet partijiet|It-temp bil-widgets, il-modalità tal-bidwi u n-navigazzjoni; il-(?) ukoll fuq l-iskrins normali.
 »@parcel Il-buttuna (?)|Fuq kull skrin tal-bidwi; l-għajnuna dejjem toqgħod fl-iskrin.
 »@parcel Tutorja Fermier|Simulazzjoni pass pass; il-buttuna (?) tispjega l-iskrin.
 »@parcel Riskju ta’ mard skont il-għalla|Il-patata, id-dielja u ċ-ċereali għandhom regoli tagħhom.

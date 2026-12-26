@@ -37,6 +37,8 @@ import java.util.Locale;
 /**
  * v2.353: the (?) button and its help on every page of Farmer mode, checked at each step: the card and its buttons whole
  * on the screen, the card off the ring; before it, the (?) over no other button.
+ * v2.354: also the three tutorials (demo, meteo, nav), the (?) of the screens outside Farmer mode and the Settings row;
+ * the X is measured like Back and Next. -Dmodes=meteo,nav,normal,compass,position,guide,trail,settings,places,select,search,widget
  * -Dmodes=demo,plist,empty,list,new,map,pedit,split,stats,town,parcel,mstats -Dsizes=a54,small,tablet -Dts -Ddark -Dout [-Dlang=de]
  */
 @RunWith(RobolectricTestRunner.class)
@@ -45,7 +47,7 @@ import java.util.Locale;
 public class HelpShotTest {
 	private Activity a;
 	private ViewGroup top;
-	private int w, h, bad, steps;
+	private int w, h, bad, steps, checked;
 	private boolean dark, shots;
 	private String name;
 
@@ -130,6 +132,12 @@ public class HelpShotTest {
 		}
 	}
 
+	/** The X of the card (its first row's last view). */
+	private static View close(View card) {
+		ViewGroup row = (ViewGroup) ((ViewGroup) card).getChildAt(0);
+		return row.getChildAt(row.getChildCount() - 1);
+	}
+
 	private void checkTour(Tour t, int k) throws Exception {
 		View card = (View) get(t, "card");
 		Rect r = at(card);
@@ -144,6 +152,9 @@ public class HelpShotTest {
 			if (!r.contains(z)) fail("step " + k + ": " + f + " outside the card " + z + " card " + r);
 			if (b.getPaint().measureText(b.getText().toString()) > b.getWidth()) fail("step " + k + ": " + f + " text cut");
 		}
+		Rect cx = at(close(card));
+		if (!r.contains(cx) || cx.width() < 44 * 3) fail("step " + k + ": X outside the card " + cx + " card " + r);
+		checked++;
 		RectF hole = (RectF) get(get(t, "dimView"), "hole");
 		if (hole == null) fail("step " + k + ": no ring");
 		else {
@@ -160,7 +171,10 @@ public class HelpShotTest {
 	}
 
 	private Tour tour() throws Exception {
+		if (a instanceof PlacesActivity || a instanceof WidgetConfig) return (Tour) get(a, "tour");
 		if (a instanceof MainActivity) {
+			DemoPage d = (DemoPage) get(a, "demo");
+			if (d != null && d.touring()) return (Tour) get(d, "tour");
 			Tour t = (Tour) get(a, "tour");
 			StatsPage s = (StatsPage) get(a, "stats");
 			return t != null && t.active() ? t : s == null ? null : (Tour) get(s, "tour");
@@ -174,6 +188,8 @@ public class HelpShotTest {
 	}
 
 	/** The phone turned in the middle of a tour: it goes on at the same step, on the turned screen. */
+	private ActivityController<? extends Activity> again;
+
 	private void turn() throws Exception {
 		settle(14);
 		Tour t = tour();
@@ -188,7 +204,11 @@ public class HelpShotTest {
 		h = k;
 		RuntimeEnvironment.setQualifiers("+w" + w / 3 + "dp-h" + h / 3 + "dp-" + (w > h ? "land" : "port"));
 		a.getWindow().setLayout(w, h); // Robolectric keeps the old window size by itself
-		a.onConfigurationChanged(a.getResources().getConfiguration());
+		if (a instanceof WidgetConfig) { // this screen is made again at a turn
+			again.recreate();
+			a = again.get();
+			top = (ViewGroup) ((ViewGroup) a.findViewById(android.R.id.content)).getChildAt(0);
+		} else a.onConfigurationChanged(a.getResources().getConfiguration());
 		settle(20);
 		t = tour();
 		if (t == null || !t.active()) fail("turn: the tour is gone");
@@ -208,7 +228,7 @@ public class HelpShotTest {
 			turn();
 			return;
 		}
-		for (int k = 0; k < 20; k++) {
+		for (int k = 0; k < 40; k++) {
 			settle(14);
 			Tour t = tour();
 			if (t == null || !t.active()) {
@@ -300,6 +320,59 @@ public class HelpShotTest {
 		if (!a.isFinishing()) ctl.pause().stop().destroy();
 	}
 
+	/** The (?) view of the screen: checked, photographed, tapped. */
+	private boolean button() throws Exception {
+		List<HelpButton> b = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, b);
+		if (b.size() != 1) {
+			fail("(?) buttons: " + b.size());
+			shot("before");
+			return false;
+		}
+		Rect q = at(b.get(0));
+		q.set(q.right - 39 * 3, q.bottom - 35 * 3, q.right - 9 * 3, q.bottom - 5 * 3);
+		checkButton(q);
+		if (a instanceof MainActivity) {
+			View c = (View) get(a, "compassPanel"), n = (View) get(a, "navPanel");
+			List<RectF> l = new ArrayList<RectF>();
+			if (c.getVisibility() == View.VISIBLE) l.add((RectF) get(c, "card"));
+			else for (String f : new String[] { "box", "bZone", "bTrailDel", "bStopG", "bGuide", "bGet", "bOut", "bGoNav" }) l.add((RectF) get(n, f));
+			for (RectF z : l) if (!z.isEmpty() && RectF.intersects(z, new RectF(q))) fail("(?) " + q + " over " + z);
+		}
+		shot("before");
+		b.get(0).performClick();
+		settle(4);
+		return true;
+	}
+
+	private void other(String mode) throws Exception {
+		barB = 0;
+		barL = 0;
+		ActivityController<? extends Activity> c;
+		if (mode.equals("widget")) {
+			c = Robolectric.buildActivity(WidgetConfig.class, new Intent().putExtra(android.appwidget.AppWidgetManager.EXTRA_APPWIDGET_ID, 5));
+			a = c.setup().get();
+		} else {
+			Fetcher.prefs(RuntimeEnvironment.getApplication()).edit().putString("city", town("București")).putString("screens", town("Călărași") + "\n" + town("Brașov") + "\n" + town("Iași")).commit();
+			c = Robolectric.buildActivity(PlacesActivity.class, new Intent().putExtra("dark", dark));
+			a = c.setup().get();
+			if (mode.equals("search")) call(a, "showMap", new Class<?>[0]);
+			if (mode.equals("select")) {
+				set(a, "mode", "select");
+				call(a, "showList", new Class<?>[0]);
+			}
+		}
+		top = (ViewGroup) ((ViewGroup) a.findViewById(android.R.id.content)).getChildAt(0);
+		settle(6);
+		again = c;
+		if (button()) walk();
+		c.pause().stop().destroy();
+	}
+
+	private String town(String n) throws Exception {
+		return new ro.meteoalarm.android.core.Cities(Fetcher.readAll(RuntimeEnvironment.getApplication().getAssets().open("cities.txt"))).find(n).key();
+	}
+
 	private void main(String mode) throws Exception {
 		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
 		m.setAccessible(true);
@@ -317,12 +390,13 @@ public class HelpShotTest {
 		s.batt = 82;
 		s.fetched = System.currentTimeMillis();
 		s.now = Calendar.getInstance();
-		s.farmer = true;
-		Fetcher.prefs(a).edit().putBoolean("farmer", true).commit();
-		s.pages = 4;
-		s.page = mode.equals("town") ? 0 : 1;
-		s.tabNames = new String[] { "București", "Parcela 7", "Parcela 4 det auto", "Lunca" };
-		if (!mode.equals("town")) {
+		boolean farm = mode.equals("town") || mode.equals("parcel") || mode.equals("mstats");
+		s.farmer = farm;
+		Fetcher.prefs(a).edit().putBoolean("farmer", farm).commit();
+		s.pages = farm ? 4 : 1;
+		s.page = farm && !mode.equals("town") ? 1 : 0;
+		s.tabNames = farm ? new String[] { "București", "Parcela 7", "Parcela 4 det auto", "Lunca" } : new String[] { "București" };
+		if (farm && !mode.equals("town")) {
 			s.parcel = "Parcela 7";
 			s.farm = Farm.parse(TodayShotTest.weatherJson());
 			s.crop = Agro.crop("wheat");
@@ -331,6 +405,49 @@ public class HelpShotTest {
 		if (mode.equals("mstats")) call(a, "openStats", new Class<?>[0]);
 		view.invalidate();
 		settle(6);
+		if (mode.equals("meteo") || mode.equals("nav")) {
+			call(a, "startDemo", new Class<?>[] { String.class }, mode.equals("nav") ? "navigation" : "weather");
+			walk();
+			return;
+		}
+		if (mode.equals("settings")) {
+			call(a, "onMenu", new Class<?>[0]);
+			settle(4);
+			shot("closed");
+			set(a, "tutMore", true);
+			call(a, "onMenu", new Class<?>[0]);
+			settle(4);
+			TextView nav = null;
+			List<TextView> l = new ArrayList<TextView>();
+			all(top, TextView.class, l);
+			for (TextView v : l) if (v.getText().toString().equals(ro.meteoalarm.android.core.Tr.t("Navigation", "Navigare"))) nav = v;
+			if (nav == null) {
+				fail("no Navigation choice");
+				return;
+			}
+			nav.requestRectangleOnScreen(new Rect(0, 0, nav.getWidth(), nav.getHeight() + 300), true);
+			settle(4);
+			shot("open");
+			View b = nav;
+			while (!b.hasOnClickListeners()) b = (View) b.getParent();
+			b.performClick();
+			settle(14);
+			if (tour() == null || !tour().active()) fail("the Navigation tutorial did not start");
+			shot("started");
+			return;
+		}
+		if (mode.equals("compass") || mode.equals("position") || mode.equals("guide") || mode.equals("trail")) {
+			if (mode.equals("compass")) call(a, "onCompass", new Class<?>[0]);
+			else call(a, "openNav", new Class<?>[0]);
+			settle(4);
+			if (mode.equals("guide")) set(get(a, "navPanel"), "ordinary", false);
+			if (mode.equals("trail")) set(get(a, "navPanel"), "scr", 1);
+			((View) get(a, "navPanel")).invalidate();
+			settle(4);
+			button();
+			walk();
+			return;
+		}
 		if (s.helpArea[2] <= 0) {
 			fail("no (?)");
 			shot("before");
@@ -339,6 +456,12 @@ public class HelpShotTest {
 		RectF q = view.part(s.helpArea, false, h);
 		RectF b = view.part((float[]) get(s, "battArea"), false, h);
 		System.out.println("DBG " + name + " (?) " + q + " battery " + b);
+		for (float[] o : new float[][] { s.btnTowns, s.btnNav, s.btnCity, s.btnLocate, s.btnBright, s.btnSensor, s.btnMenu, s.updArea, (float[]) get(s, "battArea") }) {
+			RectF z = o[2] > 0 ? view.part(o, false, h) : null;
+			RectF in = new RectF(q);
+			in.inset(q.width() * 10 / 72, q.width() * 10 / 72); // the button drawn, without the room around it
+			if (z != null && RectF.intersects(in, z)) fail("(?) " + in + " over a main button " + z);
+		}
 		shot("before");
 		((WeatherView.Taps) a).onHelp();
 		walk();
@@ -371,7 +494,8 @@ public class HelpShotTest {
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;
 				try {
-					if (mode.equals("town") || mode.equals("parcel") || mode.equals("mstats")) main(mode);
+					if (",town,parcel,mstats,meteo,nav,settings,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
+					else if (",places,select,search,widget,".contains("," + mode + ",")) other(mode);
 					else farm(mode, land == 1);
 				} catch (Throwable t) {
 					Throwable r = t.getCause() != null ? t.getCause() : t;
@@ -380,7 +504,7 @@ public class HelpShotTest {
 				}
 			}
 		}
-		System.out.println("DBG steps " + steps + " problems " + bad);
+		System.out.println("DBG steps " + steps + " (card, Back, Next and X measured " + checked + " times) problems " + bad);
 		if (bad > 0) throw new AssertionError(bad + " problems");
 		System.out.println("OK help");
 	}
