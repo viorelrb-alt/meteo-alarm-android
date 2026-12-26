@@ -1,5 +1,6 @@
-Current version: v.2.362 · 26.12.2026
+Current version: v.2.363 · 26.12.2026
 » In short, what this version brings:
+»@parcel Choosing the parcels|A tick list that stays put while you choose.
 »@parcel Export all|All of the parcel's data as tables for Excel, in one archive.
 »@parcel Copies with no folder to choose|The app keeps them by itself and shows them at Restore.
 »@parcel Seasons|The parcel's harvests, with rain, irrigation and treatments; compare two.

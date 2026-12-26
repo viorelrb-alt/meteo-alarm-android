@@ -2803,3 +2803,9 @@ Variety	Sort
 Water, mm	Vatten, mm
 Water, m³	Vatten, m³
 Wind, km/h	Vind, km/h
+Parcels: all ({1}) ›	Skiften: alla ({1}) ›
+Parcels: {1} of {2} ›	Skiften: {1} av {2} ›
+Which parcels	Vilka skiften
+All parcels	Alla skiften
+Done · {1} chosen	Klart · {1} valda
+Choose at least one parcel	Välj minst ett skifte

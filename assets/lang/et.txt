@@ -2803,3 +2803,9 @@ Variety	Sort
 Water, mm	Vesi, mm
 Water, m³	Vesi, m³
 Wind, km/h	Tuul, km/h
+Parcels: all ({1}) ›	Põllud: kõik ({1}) ›
+Parcels: {1} of {2} ›	Põllud: {1}/{2} ›
+Which parcels	Millised põllud
+All parcels	Kõik põllud
+Done · {1} chosen	Valmis · valitud {1}
+Choose at least one parcel	Valige vähemalt üks põld

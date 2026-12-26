@@ -467,6 +467,11 @@ final class UiKit {
 		final LinearLayout body;
 		final FrameLayout root;
 		Runnable onClose;
+		/** v2.362: stays at the bottom while the content scrolls (set before show). */
+		View footer;
+		/** v2.362: one column also on a wide screen (a list to tick). */
+		boolean one;
+		private View holder;
 		private LinearLayout head;
 		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
 		private boolean two;
@@ -525,18 +530,29 @@ final class UiKit {
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
 			// v2.347: as many columns as the width holds, in the form's order
-			if (content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(270) * Math.max(1f, ts * 0.85f)), px(14));
+			if (!one && content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(270) * Math.max(1f, ts * 0.85f)), px(14));
 			ScrollView sv = new ScrollView(a);
 			scroll = sv;
 			sv.setFillViewport(false);
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
-			scrim.addView(sv, place());
+			holder = sv;
+			if (footer != null) {
+				LinearLayout box = col(), foot = col();
+				foot.setBackgroundColor(page);
+				foot.setPadding(px(18), px(8), px(18), px(14));
+				foot.setClickable(true);
+				foot.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				box.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+				box.addView(foot, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				holder = box;
+			}
+			scrim.addView(holder, place());
 			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 			if (!Motion.off(a)) {
-				sv.setTranslationY(px(300));
-				sv.setAlpha(0);
-				sv.animate().translationY(0).alpha(1).setDuration(220).start();
+				holder.setTranslationY(px(300));
+				holder.setAlpha(0);
+				holder.animate().translationY(0).alpha(1).setDuration(220).start();
 			}
 		}
 
@@ -557,7 +573,7 @@ final class UiKit {
 
 		@Override
 		public void turned() {
-			if (scroll != null) scroll.setLayoutParams(place());
+			if (holder != null) holder.setLayoutParams(place());
 		}
 
 		/** Cancel and Save in the title row on a wide screen, else at the bottom. */

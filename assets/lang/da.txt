@@ -2803,3 +2803,9 @@ Variety	Sort
 Water, mm	Vand, mm
 Water, m³	Vand, m³
 Wind, km/h	Vind, km/h
+Parcels: all ({1}) ›	Marker: alle ({1}) ›
+Parcels: {1} of {2} ›	Marker: {1} af {2} ›
+Which parcels	Hvilke marker
+All parcels	Alle marker
+Done · {1} chosen	Færdig · {1} valgt
+Choose at least one parcel	Vælg mindst én mark

@@ -2803,3 +2803,9 @@ Variety	Šķirne
 Water, mm	Ūdens, mm
 Water, m³	Ūdens, m³
 Wind, km/h	Vējš, km/h
+Parcels: all ({1}) ›	Lauki: visi ({1}) ›
+Parcels: {1} of {2} ›	Lauki: {1} no {2} ›
+Which parcels	Kuri lauki
+All parcels	Visi lauki
+Done · {1} chosen	Gatavs · izvēlēti {1}
+Choose at least one parcel	Izvēlieties vismaz vienu lauku

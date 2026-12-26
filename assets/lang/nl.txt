@@ -2803,3 +2803,9 @@ Variety	Ras
 Water, mm	Water, mm
 Water, m³	Water, m³
 Wind, km/h	Wind, km/h
+Parcels: all ({1}) ›	Percelen: alle ({1}) ›
+Parcels: {1} of {2} ›	Percelen: {1} van {2} ›
+Which parcels	Welke percelen
+All parcels	Alle percelen
+Done · {1} chosen	Klaar · {1} gekozen
+Choose at least one parcel	Kies minstens één perceel

@@ -2803,3 +2803,9 @@ Variety	Veislė
 Water, mm	Vanduo, mm
 Water, m³	Vanduo, m³
 Wind, km/h	Vėjas, km/h
+Parcels: all ({1}) ›	Sklypai: visi ({1}) ›
+Parcels: {1} of {2} ›	Sklypai: {1} iš {2} ›
+Which parcels	Kurie sklypai
+All parcels	Visi sklypai
+Done · {1} chosen	Atlikta · pasirinkta {1}
+Choose at least one parcel	Pasirinkite bent vieną sklypą

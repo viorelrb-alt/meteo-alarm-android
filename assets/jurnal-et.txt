@@ -1,5 +1,6 @@
-Praegune versioon: v.2.362 · 26.12.2026
+Praegune versioon: v.2.363 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Põldude valik|Märkeruutudega loend, mis valimisel paigale jääb.
 »@parcel Ekspordi kõik|Põllu kõik andmed Exceli tabelitena ühes arhiivis.
 »@parcel Koopiad ilma kausta valimata|Rakendus hoiab neid ise ja näitab taastamisel.
 »@parcel Hooajad|Põllu saagid vihma, kastmise ja pritsimistega; võrdle kahte.

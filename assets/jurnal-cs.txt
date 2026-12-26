@@ -1,5 +1,6 @@
-Současná verze: v.2.362 · 26.12.2026
+Současná verze: v.2.363 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Výběr pozemků|Seznam se zaškrtávátky, který se při výběru nehýbe.
 »@parcel Export všeho|Všechna data pozemku jako tabulky pro Excel v jednom archivu.
 »@parcel Kopie bez výběru složky|Aplikace je ukládá sama a při obnovení je ukáže.
 »@parcel Sezóny|Sklizně pozemku s deštěm, závlahou a ošetřeními; porovnejte dvě.

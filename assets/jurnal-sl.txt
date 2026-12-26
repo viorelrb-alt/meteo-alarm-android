@@ -1,5 +1,6 @@
-Trenutna različica: v.2.362 · 26.12.2026
+Trenutna različica: v.2.363 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Izbira parcel|Seznam s kljukicami, ki se ob izbiri ne premika.
 »@parcel Izvoz vsega|Vsi podatki parcele kot preglednice za Excel v enem arhivu.
 »@parcel Kopije brez izbire mape|Aplikacija jih hrani sama in pokaže pri obnovitvi.
 »@parcel Sezone|Žetve parcele z dežjem, namakanjem in škropljenji; primerjajte dve.

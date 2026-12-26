@@ -340,6 +340,48 @@ public class SeasonsShotTest {
 		shot("21-restore");
 		a.onBackPressed();
 		check(!ParcelCopy.open(), "Back closes the copy window");
+		// which parcels: a list to tick; a tap does not move it, Done stays at the bottom
+		android.content.SharedPreferences pp = Fetcher.prefs(a);
+		String keptParcels = pp.getString("parcels", "");
+		for (int i = 0; i < 11; i++) {
+			Parcels.Parcel q = new Parcels.Parcel();
+			q.id = 100 + i;
+			q.name = i == 3 ? "Lotul de lângă pădurea de pe dealul mare" : "Lot " + (i + 1);
+			q.lat = 44.2;
+			q.lon = 27.3;
+			Parcels.put(a, q);
+		}
+		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
+		ShadowLooper.idleMainLooper();
+		String all = ro.meteoalarm.android.core.Tr.t("Parcels: all ({1}) ›", "Parcele: toate ({1}) ›").replace("{1}", "12").replaceAll(" [^ ]$", "");
+		shot("22-parcels-row");
+		tap(all);
+		shot("23-pick");
+		List<ScrollView> sv = new ArrayList<ScrollView>();
+		all(top(), ScrollView.class, sv);
+		sv.get(0).scrollTo(0, 120);
+		int at = sv.get(0).getScrollY();
+		View before = top();
+		tap("Lot 5");
+		check(top() == before && sv.get(0).getScrollY() == at, "a tick does not move the list " + at + " " + sv.get(0).getScrollY());
+		shot("24-pick-ticked");
+		check(ParcelCopy.chosen().offParcels.size() == 1, "one left out");
+		tap(ro.meteoalarm.android.core.Tr.t("All parcels", "Toate parcelele"));
+		check(ParcelCopy.chosen().offParcels.isEmpty(), "All ticks everything");
+		tap(ro.meteoalarm.android.core.Tr.t("All parcels", "Toate parcelele"));
+		shot("25-pick-none");
+		tap(ro.meteoalarm.android.core.Tr.t("All parcels", "Toate parcelele"));
+		tap("Lot 5");
+		tap(ro.meteoalarm.android.core.Tr.t("Done · {1} chosen", "Gata · {1} alese").replace("{1}", "11"));
+		check(ParcelCopy.open() && find(top(), ro.meteoalarm.android.core.Tr.t("Parcels: {1} of {2} ›", "Parcele: {1} din {2} ›").replace("{1}", "11").replace("{2}", "12").replaceAll(" [^ ]$", "")) != null, "Done goes back with the choice");
+		tap(ro.meteoalarm.android.core.Tr.t("Parcels: {1} of {2} ›", "Parcele: {1} din {2} ›").replace("{1}", "11").replace("{2}", "12").replaceAll(" [^ ]$", ""));
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		check(ParcelCopy.open(), "Back from the list goes to the copy window");
+		a.onBackPressed();
+		check(!ParcelCopy.open(), "Back closes it");
+		ParcelCopy.off.clear();
+		pp.edit().putString("parcels", keptParcels).commit();
 		Fetcher.prefs(a).edit().putString(ParcelCopy.ERR, "26.12.2026 21:00").commit();
 		turn(false);
 		shot("13-parcels-failed");

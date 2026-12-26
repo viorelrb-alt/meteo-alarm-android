@@ -2803,3 +2803,9 @@ Variety	Odrůda
 Water, mm	Voda, mm
 Water, m³	Voda, m³
 Wind, km/h	Vítr, km/h
+Parcels: all ({1}) ›	Pozemky: všechny ({1}) ›
+Parcels: {1} of {2} ›	Pozemky: {1} z {2} ›
+Which parcels	Které pozemky
+All parcels	Všechny pozemky
+Done · {1} chosen	Hotovo · vybráno {1}
+Choose at least one parcel	Vyberte alespoň jeden pozemek

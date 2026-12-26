@@ -2803,3 +2803,9 @@ Variety	Сорт
 Water, mm	Вода, мм
 Water, m³	Вода, м³
 Wind, km/h	Вітер, км/год
+Parcels: all ({1}) ›	Ділянки: усі ({1}) ›
+Parcels: {1} of {2} ›	Ділянки: {1} з {2} ›
+Which parcels	Які ділянки
+All parcels	Усі ділянки
+Done · {1} chosen	Готово · вибрано {1}
+Choose at least one parcel	Виберіть хоча б одну ділянку

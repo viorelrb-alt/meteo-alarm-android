@@ -2737,3 +2737,9 @@ Variety	Сорт
 Water, mm	Вода, мм
 Water, m³	Вода, м³
 Wind, km/h	Ветер, км/ч
+Parcels: all ({1}) ›	Участки: все ({1}) ›
+Parcels: {1} of {2} ›	Участки: {1} из {2} ›
+Which parcels	Какие участки
+All parcels	Все участки
+Done · {1} chosen	Готово · выбрано {1}
+Choose at least one parcel	Выберите хотя бы один участок

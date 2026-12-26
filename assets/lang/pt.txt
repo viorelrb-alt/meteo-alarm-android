@@ -2803,3 +2803,9 @@ Variety	Variedade
 Water, mm	Água, mm
 Water, m³	Água, m³
 Wind, km/h	Vento, km/h
+Parcels: all ({1}) ›	Parcelas: todas ({1}) ›
+Parcels: {1} of {2} ›	Parcelas: {1} de {2} ›
+Which parcels	Que parcelas
+All parcels	Todas as parcelas
+Done · {1} chosen	Concluído · {1} escolhidas
+Choose at least one parcel	Escolha pelo menos uma parcela

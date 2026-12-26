@@ -2803,3 +2803,9 @@ Variety	Varjetà
 Water, mm	Ilma, mm
 Water, m³	Ilma, m³
 Wind, km/h	Riħ, km/h
+Parcels: all ({1}) ›	Għelieqi: kollha ({1}) ›
+Parcels: {1} of {2} ›	Għelieqi: {1} minn {2} ›
+Which parcels	Liema għelieqi
+All parcels	L-għelieqi kollha
+Done · {1} chosen	Lest · {1} magħżula
+Choose at least one parcel	Agħżel mill-inqas għalqa waħda

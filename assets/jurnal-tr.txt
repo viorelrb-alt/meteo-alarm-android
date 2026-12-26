@@ -1,5 +1,6 @@
-Geçerli sürüm: v.2.362 · 26.12.2026
+Geçerli sürüm: v.2.363 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Tarla seçimi|İşaretlerken yerinde duran bir onay listesi.
 »@parcel Tümünü dışa aktar|Parselin tüm verileri Excel tabloları olarak tek arşivde.
 »@parcel Klasör seçmeden kopyalar|Uygulama bunları kendisi saklar ve geri yüklerken gösterir.
 »@parcel Sezonlar|Tarlanın hasatları yağmur, sulama ve ilaçlamalarla; ikisini karşılaştırın.

@@ -2803,3 +2803,9 @@ Variety	Ποικιλία
 Water, mm	Νερό, mm
 Water, m³	Νερό, m³
 Wind, km/h	Άνεμος, km/h
+Parcels: all ({1}) ›	Αγροτεμάχια: όλα ({1}) ›
+Parcels: {1} of {2} ›	Αγροτεμάχια: {1} από {2} ›
+Which parcels	Ποια αγροτεμάχια
+All parcels	Όλα τα αγροτεμάχια
+Done · {1} chosen	Έτοιμο · {1} επιλεγμένα
+Choose at least one parcel	Επιλέξτε τουλάχιστον ένα αγροτεμάχιο
