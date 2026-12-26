@@ -4720,6 +4720,21 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						onMenu();
 					}
 				});
+		// v2.365 (Fermier 3.0, faza 1.a; Viorel 26.12): a switch, off at the start, under the themes, only with Farmer mode on.
+		if (farmer) {
+			p.section("Fermier 3.0", false);
+			final boolean f3 = Demo3.on(this);
+			p.toggle("farm", Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Demo3.sub(f3), f3, new Runnable() {
+				public void run() {
+					Demo3.set(MainActivity.this, !Demo3.on(MainActivity.this));
+					Log.i(MainActivity.this, "MENIU", "Fermier 3.0 " + Demo3.on(MainActivity.this));
+					if (pageId > 0) showPage(0);
+					pageState();
+					view.invalidate();
+					onMenu();
+				}
+			});
+		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {
 			p.section(Tr.t("Hidden mode", "Mod ascuns"), true);

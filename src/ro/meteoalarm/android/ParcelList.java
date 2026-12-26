@@ -91,6 +91,44 @@ final class ParcelList {
 		return true;
 	}
 
+	/** v2.365: the card of Fermier 3.0 on the Parcels page: what this is, "Start the examples again" and the trial log. */
+	private View demoCard() {
+		LinearLayout b = k.cardBox();
+		TextView tag = k.text("FERMIER 3.0 · " + Tr.t("IN PROGRESS", "ÎN LUCRU"), 12, k.accent, true);
+		tag.setLetterSpacing(0.06f);
+		b.addView(tag);
+		b.addView(k.text(Tr.t("These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.", "Vezi parcele de exemplu. Ale tale sunt în siguranță și revin când oprești Fermier 3.0."), 14, k.ink, false), k.lp(-1, -2, 4));
+		android.view.ViewGroup r = new UiKit.Wrap(act, k.px(8));
+		TextView again = k.button(Tr.t("Start the examples again", "Reia exemplele"), false);
+		again.setMinHeight(k.px(44));
+		again.setPadding(k.px(18), 0, k.px(18), 0);
+		again.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				Ask.show(act, k.dark, Tr.t("Start the examples again?", "Reiei exemplele?"), Tr.t("The 5 example parcels go back to how they were at the start. Your own parcels are not touched.", "Cele 5 parcele de exemplu revin cum au fost la început. Parcelele tale nu se ating."), null,
+						Tr.t("Start again", "Reia"), Tr.t("Cancel", "Anulează"), false, -1, new Ask.Pick() {
+							public void pick(int bt) {
+								if (bt == 1) {
+									Demo3.reset(act);
+									show();
+								}
+							}
+						});
+			}
+		});
+		TextView log = k.button(Tr.t("Trial log", "Jurnal de probă"), false);
+		log.setMinHeight(k.px(44));
+		log.setPadding(k.px(18), 0, k.px(18), 0);
+		log.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				act.jurnal3();
+			}
+		});
+		r.addView(again);
+		r.addView(log);
+		b.addView(r, k.lp(-1, -2, 10));
+		return b;
+	}
+
 	/** v2.328 (Viorel 24.12): the page stays where it is when a parcel is ticked. */
 	private ScrollView listSv;
 
@@ -200,6 +238,8 @@ final class ParcelList {
 			});
 			inner.addView(fail);
 		}
+		// v2.365 (Fermier 3.0, faza 1.a): while it is on, a card says these are examples; the farmer's own are safe.
+		if (Demo3.on(act) && !select) inner.addView(demoCard(), k.lp(-1, -2, 4));
 		FrameLayout centre = new FrameLayout(act);
 		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);

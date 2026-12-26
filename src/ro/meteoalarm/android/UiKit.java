@@ -473,6 +473,8 @@ final class UiKit {
 		boolean one;
 		private View holder;
 		private LinearLayout head;
+		/** v2.365 (Viorel 26.12): the buttons are as wide as their text, at the right, also in a narrow window (Fermier 3.0 windows). */
+		boolean compact;
 		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
 		private boolean two;
 		private ScrollView scroll;
@@ -580,7 +582,7 @@ final class UiKit {
 		private void arrange() {
 			if (save == null) return;
 			for (View v : new View[] { cancel, save, bottom }) if (v.getParent() != null) ((ViewGroup) v.getParent()).removeView(v);
-			int pad = two ? px(22) : buttonPad; // beside the ✕, each as wide as its text
+			int pad = two || compact ? px(22) : buttonPad; // beside the ✕, each as wide as its text
 			cancel.setPadding(pad, cancel.getPaddingTop(), pad, cancel.getPaddingBottom());
 			save.setPadding(pad, save.getPaddingTop(), pad, save.getPaddingBottom());
 			if (two) {
@@ -589,8 +591,16 @@ final class UiKit {
 				head.addView(cancel, head.getChildCount() - 1, l);
 				head.addView(save, head.getChildCount() - 1, new LinearLayout.LayoutParams(l));
 			} else {
-				bottom.addView(cancel, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-				bottom.addView(save, weight(10));
+				if (compact) {
+					bottom.setGravity(Gravity.CENTER_VERTICAL | Gravity.END);
+					LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+					cl.rightMargin = px(10);
+					bottom.addView(cancel, cl);
+					bottom.addView(save, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				} else {
+					bottom.addView(cancel, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+					bottom.addView(save, weight(10));
+				}
 				bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 			}
 		}

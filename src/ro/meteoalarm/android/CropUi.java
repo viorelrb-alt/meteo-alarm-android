@@ -49,7 +49,10 @@ final class CropUi {
 		this.redraw = redraw;
 	}
 
+	private ParcelData3 pd3;
+
 	boolean closeSheet() {
+		if (pd3 != null && pd3.closeSheet()) return true;
 		if (sheet != null && sheet.open()) {
 			sheet.close();
 			sheet = null;
@@ -94,6 +97,31 @@ final class CropUi {
 		return Double.isNaN(v) ? "" : String.format(Locale.ROOT, "%.2f", v).replace('.', ',') + " ha";
 	}
 
+	/** v2.365: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
+	private View f3Row(final Parcels.Parcel p, final FrameLayout rt) {
+		if (pd3 == null) pd3 = new ParcelData3(a, k);
+		android.view.ViewGroup r = new UiKit.Wrap(a, k.px(8));
+		TextView d = k.button(Tr.t("Parcel data", "Datele parcelei"), false);
+		d.setMinHeight(k.px(44));
+		d.setPadding(k.px(18), 0, k.px(18), 0);
+		d.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				pd3.data(p, rt);
+			}
+		});
+		TextView t = k.button(Tr.t("Terrain", "Terenul"), false);
+		t.setMinHeight(k.px(44));
+		t.setPadding(k.px(18), 0, k.px(18), 0);
+		t.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				pd3.terrain(p, rt);
+			}
+		});
+		r.addView(d);
+		r.addView(t);
+		return r;
+	}
+
 	// --- The block on the parcel's page ----------------------------------------------------------
 
 	/** The block of parcel P on its page (ROOT gets the sheets). */
@@ -115,6 +143,8 @@ final class CropUi {
 				break;
 			}
 		}
+		// v2.365 (Fermier 3.0, faza 1): the parcel's data and its terrain, as two buttons as wide as their words
+		if (Demo3.on(a)) b.addView(f3Row(p, root), k.lp(-1, -2, 4));
 		b.addView(k.caps(Tr.t("Current crop", "Cultura actuală") + (st.split() ? " · " + st.subs.size() + Tr.t(" subparcels", " subparcele") : "")));
 		// v2.350: the "Today" line; a split parcel has one for each subparcel only when their pre-harvest intervals differ
 		Farm.Data wx = Parcels.data(a, p.id);

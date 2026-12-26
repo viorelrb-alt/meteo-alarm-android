@@ -151,9 +151,32 @@ final class Parcels {
 		return prefs(ctx).getBoolean("farmer", false);
 	}
 
+	/**
+	 * v2.365 (Fermier 3.0, faza 1): while Fermier 3.0 is on, the list of parcels is the 5 examples
+	 * near Călărași, kept under their own keys; the farmer's real parcels are not touched and
+	 * come back when it is turned off (their alerts, the backup and the export go on with them).
+	 */
+	static boolean demo(Context ctx) {
+		return Demo3.on(ctx);
+	}
+
+	/** The key of a list: the real one, or the examples' (suffix 3) while Fermier 3.0 is on. */
+	private static String key(Context ctx, String name) {
+		return demo(ctx) ? name + "3" : name;
+	}
+
+	/** The farmer's real parcels, whether Fermier 3.0 is on or not (alerts, backup, export). */
+	static synchronized List<Parcel> real(Context ctx) {
+		return read(prefs(ctx).getString("parcels", ""));
+	}
+
 	static synchronized List<Parcel> all(Context ctx) {
+		return read(prefs(ctx).getString(key(ctx, "parcels"), ""));
+	}
+
+	private static List<Parcel> read(String text) {
 		List<Parcel> out = new ArrayList<Parcel>();
-		for (String l : prefs(ctx).getString("parcels", "").split("\n")) {
+		for (String l : text.split("\n")) {
 			Parcel p = Parcel.of(l);
 			if (p != null) out.add(p);
 		}
@@ -168,7 +191,7 @@ final class Parcels {
 		List<Parcel> l = all(ctx);
 		// v2.280 (Viorel 01.12): the order set on the Parcels page (moved by hand) first; the others after, by name.
 		final java.util.Map<Long, Integer> at = new java.util.HashMap<Long, Integer>();
-		String[] ord = prefs(ctx).getString("parcelOrder", "").split(",");
+		String[] ord = prefs(ctx).getString(key(ctx, "parcelOrder"), "").split(",");
 		for (int k = 0; k < ord.length; k++) try {
 			if (ord[k].length() > 0) at.put(Long.parseLong(ord[k]), k);
 		} catch (NumberFormatException e) {
@@ -189,7 +212,7 @@ final class Parcels {
 	static void order(Context ctx, List<Long> ids) {
 		StringBuilder b = new StringBuilder();
 		for (long id : ids) b.append(b.length() > 0 ? "," : "").append(id);
-		prefs(ctx).edit().putString("parcelOrder", b.toString()).apply();
+		prefs(ctx).edit().putString(key(ctx, "parcelOrder"), b.toString()).apply();
 	}
 
 	static int natural(String a, String b) {
@@ -225,7 +248,7 @@ final class Parcels {
 	private static synchronized void saveAll(Context ctx, List<Parcel> l) {
 		StringBuilder b = new StringBuilder();
 		for (Parcel p : l) b.append(p.line()).append('\n');
-		prefs(ctx).edit().putString("parcels", b.toString()).commit();
+		prefs(ctx).edit().putString(key(ctx, "parcels"), b.toString()).commit();
 	}
 
 	/** Adds or changes P (by its id). */
@@ -269,7 +292,7 @@ final class Parcels {
 		List<Binned> out = new ArrayList<Binned>();
 		boolean gone = false;
 		long now = System.currentTimeMillis();
-		for (String l : prefs(ctx).getString("parcelBin", "").split("\n")) {
+		for (String l : prefs(ctx).getString(key(ctx, "parcelBin"), "").split("\n")) {
 			int t = l.indexOf('\t');
 			if (t <= 0) continue;
 			try {
@@ -299,7 +322,7 @@ final class Parcels {
 	private static synchronized void saveBin(Context ctx, List<Binned> l) {
 		StringBuilder b = new StringBuilder();
 		for (Binned x : l) b.append(x.at).append('\t').append(x.p.line()).append('\n');
-		prefs(ctx).edit().putString("parcelBin", b.toString()).commit();
+		prefs(ctx).edit().putString(key(ctx, "parcelBin"), b.toString()).commit();
 	}
 
 	/** Moves the parcel to the bin (its statistics are kept; the forecasts are downloaded again on restoring). */
@@ -453,7 +476,7 @@ final class Parcels {
 
 	/** Something waits for the background (parcels with alerts, data promised). */
 	static boolean anything(Context ctx) {
-		for (Parcel p : all(ctx)) if (p.alerts || prefs(ctx).getBoolean("pp_" + p.id, false)) return true;
+		for (Parcel p : real(ctx)) if (p.alerts || prefs(ctx).getBoolean("pp_" + p.id, false)) return true;
 		return false;
 	}
 
@@ -467,7 +490,7 @@ final class Parcels {
 			SharedPreferences sp = prefs(ctx);
 			long now = System.currentTimeMillis();
 			if (farmer(ctx)) CropStore.migrate(ctx);
-			for (Parcel p : all(ctx)) {
+			for (Parcel p : real(ctx)) {
 				if (farmer(ctx)) harvestAsk(ctx, p);
 				boolean pend = sp.getBoolean("pp_" + p.id, false);
 				// v3.30 (Viorel): a parcel's notifications only in farmer mode.
