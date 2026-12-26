@@ -2679,3 +2679,15 @@ Date and time	Datum och tid
 PHI (days)	Karenstid (dagar)
 Weather at application	Väder vid spridning
 Treatment register	Sprutjournal
+Disease risk alert	Varning för sjukdomsrisk
+Parcels, from 60% risk, once a day	Skiften, från 60% risk, en gång om dagen
+Pre-harvest interval alert	Varning för karenstid
+Parcels, the day it ends and the day before	Skiften, sista dagen och dagen före
+{1}: ON	{1}: PÅ
+{1}: OFF	{1}: AV
+Pre-harvest interval	Karenstid
+You can harvest after {1}	Du kan skörda efter {1}
+High risk: {1}% in the next 48 hours	Hög risk: {1}% de närmaste 48 timmarna
+High risk: {1}% in the next 24 hours	Hög risk: {1}% de närmaste 24 timmarna
+Disease and pre-harvest interval alerts	Varningar för sjukdom och karenstid
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Varningar och beteende, i lantbruksläget, två reglage, avstängda från början; de gäller varje skifte med en gröda, även utan klockan. Sjukdom: risk på 60 % eller mer, en gång om dagen per skifte. Karenstid: sista dagen eller dagen före, en gång. Inget mellan 22:00 och 06:00.

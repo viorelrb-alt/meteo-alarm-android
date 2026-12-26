@@ -29,7 +29,7 @@ final class Backup {
 	static final String[] SETTINGS = { "theme", "palette", "widget_pal", "widget_mode", "lang", "textScale", "keepOn", "nightClock", "farmer", "compassTowns",
 			"imp_eu", "imp_us", "clk_eu", "clk_us", "widgetBg", "iconTheme", "luxIcons", "clk12", "unitF" };
 	/** v2.120: the notification switches (the phone still asks its own permission). */
-	static final String[] ALERTS = { "notify", "quakeNotify", "tornadoNotify" };
+	static final String[] ALERTS = { "notify", "quakeNotify", "tornadoNotify", "farmDis", "farmPhi" };
 	/** v2.120: the parcels' map. */
 	static final String[] MAP = { "mapStyle", "mapLayer" };
 

@@ -2679,3 +2679,15 @@ Date and time	Data e hora
 PHI (days)	Intervalo (dias)
 Weather at application	Tempo na aplicação
 Treatment register	Registo de tratamentos
+Disease risk alert	Alerta de risco de doença
+Parcels, from 60% risk, once a day	Parcelas, a partir de 60% de risco, uma vez por dia
+Pre-harvest interval alert	Alerta de intervalo de segurança
+Parcels, the day it ends and the day before	Parcelas, no dia em que termina e na véspera
+{1}: ON	{1}: LIGADO
+{1}: OFF	{1}: DESLIGADO
+Pre-harvest interval	Intervalo de segurança
+You can harvest after {1}	Pode colher depois de {1}
+High risk: {1}% in the next 48 hours	Risco alto: {1}% nas próximas 48 horas
+High risk: {1}% in the next 24 hours	Risco alto: {1}% nas próximas 24 horas
+Disease and pre-harvest interval alerts	Alertas de doença e intervalo de segurança
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Alertas e comportamento, no modo agricultor, dois interruptores, desligados no início; valem para cada parcela com cultura, também sem o sino. Doença: risco de 60 % ou mais, uma vez por dia por parcela. Intervalo de segurança: no dia em que termina ou na véspera, uma vez. Nada entre as 22:00 e as 06:00.

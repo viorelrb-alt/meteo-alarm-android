@@ -2679,3 +2679,15 @@ Date and time	Datum a čas
 PHI (days)	OL (dny)
 Weather at application	Počasí při aplikaci
 Treatment register	Evidence ošetření
+Disease risk alert	Upozornění na riziko chorob
+Parcels, from 60% risk, once a day	Parcely, od 60% rizika, jednou denně
+Pre-harvest interval alert	Upozornění na ochrannou lhůtu
+Parcels, the day it ends and the day before	Parcely, v den konce a den předtím
+{1}: ON	{1}: ZAP
+{1}: OFF	{1}: VYP
+Pre-harvest interval	Ochranná lhůta
+You can harvest after {1}	Sklízet můžete po {1}
+High risk: {1}% in the next 48 hours	Vysoké riziko: {1}% v příštích 48 hodinách
+High risk: {1}% in the next 24 hours	Vysoké riziko: {1}% v příštích 24 hodinách
+Disease and pre-harvest interval alerts	Upozornění na choroby a ochrannou lhůtu
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Upozornění a chování, v režimu zemědělce, dva přepínače, zpočátku vypnuté; fungují pro každou parcelu s plodinou, i bez zvonku. Choroba: riziko 60 % nebo více, jednou denně na parcelu. Ochranná lhůta: v den konce nebo den předtím, jednou. Mezi 22:00 a 06:00 nic.

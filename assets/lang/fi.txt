@@ -2679,3 +2679,15 @@ Date and time	Päivä ja kellonaika
 PHI (days)	Varoaika (pv)
 Weather at application	Sää levityksen aikana
 Treatment register	Ruiskutuskirjanpito
+Disease risk alert	Tautiriskin hälytys
+Parcels, from 60% risk, once a day	Lohkot, alkaen 60% riskistä, kerran päivässä
+Pre-harvest interval alert	Varoajan hälytys
+Parcels, the day it ends and the day before	Lohkot, päättymispäivänä ja edellisenä päivänä
+{1}: ON	{1}: PÄÄLLÄ
+{1}: OFF	{1}: POIS
+Pre-harvest interval	Varoaika
+You can harvest after {1}	Voit korjata sadon {1} jälkeen
+High risk: {1}% in the next 48 hours	Suuri riski: {1}% seuraavien 48 tunnin aikana
+High risk: {1}% in the next 24 hours	Suuri riski: {1}% seuraavien 24 tunnin aikana
+Disease and pre-harvest interval alerts	Tauti- ja varoaikahälytykset
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Varoitukset ja toiminta, viljelijätilassa, kaksi kytkintä, aluksi pois; ne koskevat jokaista lohkoa, jolla on kasvi, myös ilman kelloa. Tauti: riski 60 % tai enemmän, kerran päivässä lohkoa kohti. Varoaika: päättymispäivänä tai edellisenä päivänä, kerran. Ei mitään klo 22:00–06:00.

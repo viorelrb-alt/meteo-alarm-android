@@ -2679,3 +2679,15 @@ Date and time	Datum in ura
 PHI (days)	Karenca (dni)
 Weather at application	Vreme ob nanosu
 Treatment register	Evidenca škropljenj
+Disease risk alert	Opozorilo o tveganju bolezni
+Parcels, from 60% risk, once a day	Parcele, od 60% tveganja, enkrat na dan
+Pre-harvest interval alert	Opozorilo o karenci
+Parcels, the day it ends and the day before	Parcele, na dan izteka in dan prej
+{1}: ON	{1}: VKLOPLJENO
+{1}: OFF	{1}: IZKLOPLJENO
+Pre-harvest interval	Karenca
+You can harvest after {1}	Spravilo je možno po {1}
+High risk: {1}% in the next 48 hours	Veliko tveganje: {1}% v naslednjih 48 urah
+High risk: {1}% in the next 24 hours	Veliko tveganje: {1}% v naslednjih 24 urah
+Disease and pre-harvest interval alerts	Opozorila o boleznih in karenci
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Opozorila in delovanje, v načinu kmeta, dve stikali, na začetku izklopljeni; veljata za vsako parcelo s kulturo, tudi brez zvončka. Bolezen: tveganje 60 % ali več, enkrat na dan na parcelo. Karenca: na dan izteka ali dan prej, enkrat. Med 22:00 in 06:00 nič.

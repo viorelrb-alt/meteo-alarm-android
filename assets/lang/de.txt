@@ -2679,3 +2679,15 @@ Date and time	Datum und Uhrzeit
 PHI (days)	Wartezeit (Tage)
 Weather at application	Wetter bei der Anwendung
 Treatment register	Spritztagebuch
+Disease risk alert	Warnung bei Krankheitsrisiko
+Parcels, from 60% risk, once a day	Parzellen, ab 60% Risiko, einmal am Tag
+Pre-harvest interval alert	Warnung zur Wartezeit
+Parcels, the day it ends and the day before	Parzellen, am letzten Tag und am Tag davor
+{1}: ON	{1}: AN
+{1}: OFF	{1}: AUS
+Pre-harvest interval	Wartezeit
+You can harvest after {1}	Ernte möglich nach dem {1}
+High risk: {1}% in the next 48 hours	Hohes Risiko: {1}% in den nächsten 48 Stunden
+High risk: {1}% in the next 24 hours	Hohes Risiko: {1}% in den nächsten 24 Stunden
+Disease and pre-harvest interval alerts	Warnungen zu Krankheit und Wartezeit
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Warnungen & Verhalten, im Landwirt-Modus, zwei Schalter, anfangs aus; sie gelten für jede Parzelle mit Kultur, auch ohne ihre Glocke. Krankheit: Risiko ab 60 %, einmal am Tag je Parzelle. Wartezeit: am letzten Tag oder am Tag davor, einmal. Nichts zwischen 22:00 und 06:00.

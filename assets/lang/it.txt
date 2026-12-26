@@ -2679,3 +2679,15 @@ Date and time	Data e ora
 PHI (days)	Carenza (giorni)
 Weather at application	Meteo all'applicazione
 Treatment register	Registro dei trattamenti
+Disease risk alert	Allerta rischio malattia
+Parcels, from 60% risk, once a day	Appezzamenti, dal 60% di rischio, una volta al giorno
+Pre-harvest interval alert	Allerta tempo di carenza
+Parcels, the day it ends and the day before	Appezzamenti, il giorno della scadenza e il precedente
+{1}: ON	{1}: ATTIVA
+{1}: OFF	{1}: DISATTIVATA
+Pre-harvest interval	Tempo di carenza
+You can harvest after {1}	Puoi raccogliere dopo il {1}
+High risk: {1}% in the next 48 hours	Rischio alto: {1}% nelle prossime 48 ore
+High risk: {1}% in the next 24 hours	Rischio alto: {1}% nelle prossime 24 ore
+Disease and pre-harvest interval alerts	Allerte malattia e tempo di carenza
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Allerte e comportamento, in modalità agricoltore, due interruttori, spenti all’inizio; valgono per ogni appezzamento con una coltura, anche senza la sua campanella. Malattia: rischio del 60 % o più, una volta al giorno per appezzamento. Tempo di carenza: il giorno della scadenza o il precedente, una volta. Niente tra le 22:00 e le 06:00.

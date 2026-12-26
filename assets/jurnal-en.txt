@@ -1,5 +1,6 @@
-Current version: v.2.357 · 26.12.2026
+Current version: v.2.358 · 26.12.2026
 » In short, what this version brings:
+»@parcel Parcel alerts|From ⚙︎ › Alerts: a notice for a high disease risk and for the end of the pre-harvest interval.
 »@parcel Treatment register|The PDF report from Statistics ends with every treatment of the parcel.
 »@parcel Estimated reserve|In Statistics, Water & Soil: the water left in the soil, day by day, with the crop's stage and your irrigation.
 »@info The tutorial moves the page|The part explained is seen whole in the ring, even if the page was scrolled.

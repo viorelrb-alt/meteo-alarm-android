@@ -2679,3 +2679,15 @@ Date and time	Date et heure
 PHI (days)	DAR (jours)
 Weather at application	Météo à l'application
 Treatment register	Registre des traitements
+Disease risk alert	Alerte risque de maladie
+Parcels, from 60% risk, once a day	Parcelles, dès 60% de risque, une fois par jour
+Pre-harvest interval alert	Alerte délai avant récolte
+Parcels, the day it ends and the day before	Parcelles, le jour où il finit et la veille
+{1}: ON	{1} : ACTIVÉE
+{1}: OFF	{1} : DÉSACTIVÉE
+Pre-harvest interval	Délai avant récolte
+You can harvest after {1}	Récolte possible après le {1}
+High risk: {1}% in the next 48 hours	Risque élevé : {1}% dans les 48 prochaines heures
+High risk: {1}% in the next 24 hours	Risque élevé : {1}% dans les 24 prochaines heures
+Disease and pre-harvest interval alerts	Alertes maladie et délai avant récolte
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Alertes et comportement, en mode agriculteur, deux interrupteurs, désactivés au début ; ils valent pour chaque parcelle avec une culture, même sans sa cloche. Maladie : risque de 60 % ou plus, une fois par jour et par parcelle. Délai avant récolte : le jour où il finit ou la veille, une fois. Rien entre 22:00 et 06:00.

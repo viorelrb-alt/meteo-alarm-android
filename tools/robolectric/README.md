@@ -42,3 +42,7 @@ rotește și verifică să rămână deschisă, cu textul. Jar-ul android-all 13
 
 ## The treatment register in the Statistics PDF (v2.357)
 `run-register.sh <prefix> [language]` draws every page of the PDF as PNG (`ShadowPdf`, as Robolectric cannot write PDFs).
+
+## The parcel alerts (v2.358)
+`run-alerts.sh` checks when the disease and pre-harvest interval notices are sent and when not.
+`run-alerts-shot.sh <prefix> WxHxTEXTSCALExDARK [language]` draws the two switches in Settings.

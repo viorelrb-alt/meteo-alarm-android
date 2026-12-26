@@ -2613,3 +2613,15 @@ Date and time	Дата и время
 PHI (days)	Срок ожидания (дни)
 Weather at application	Погода при обработке
 Treatment register	Журнал обработок
+Disease risk alert	Оповещение о риске болезни
+Parcels, from 60% risk, once a day	Участки, от 60% риска, раз в день
+Pre-harvest interval alert	Оповещение о сроке ожидания
+Parcels, the day it ends and the day before	Участки, в день окончания и накануне
+{1}: ON	{1}: ВКЛ
+{1}: OFF	{1}: ВЫКЛ
+Pre-harvest interval	Срок ожидания
+You can harvest after {1}	Убирать можно после {1}
+High risk: {1}% in the next 48 hours	Высокий риск: {1}% в ближайшие 48 часов
+High risk: {1}% in the next 24 hours	Высокий риск: {1}% в ближайшие 24 часа
+Disease and pre-harvest interval alerts	Оповещения о болезнях и сроке ожидания
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Оповещения и поведение, в режиме фермера, два переключателя, сначала выключены; действуют для каждого участка с культурой, и без колокольчика. Болезнь: риск 60 % и выше, раз в день на участок. Срок ожидания: в день окончания или накануне, один раз. С 22:00 до 06:00 ничего не отправляется.

@@ -1,5 +1,6 @@
-Versión actual: v.2.357 · 26.12.2026
+Versión actual: v.2.358 · 26.12.2026
 » En resumen, lo que trae esta versión:
+»@parcel Alertas de parcelas|En ⚙︎ › Alertas: aviso por riesgo alto de enfermedad y al final del plazo de seguridad.
 »@parcel Registro de tratamientos|El informe PDF de Estadísticas termina con todos los tratamientos de la parcela.
 »@parcel Reserva de agua estimada|En Estadísticas, Agua y Suelo: el agua que queda en el suelo, día a día, según la fase del cultivo y tu riego.
 »@info El tutorial mueve la página|La parte explicada se ve entera en el marco, aunque la página estuviera desplazada.

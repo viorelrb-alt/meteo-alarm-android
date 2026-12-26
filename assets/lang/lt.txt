@@ -2679,3 +2679,15 @@ Date and time	Data ir laikas
 PHI (days)	Karencija (d.)
 Weather at application	Orai purškiant
 Treatment register	Purškimų žurnalas
+Disease risk alert	Įspėjimas apie ligos riziką
+Parcels, from 60% risk, once a day	Laukai, nuo 60% rizikos, kartą per dieną
+Pre-harvest interval alert	Įspėjimas apie karencijos laiką
+Parcels, the day it ends and the day before	Laukai, pabaigos dieną ir dieną prieš
+{1}: ON	{1}: ĮJUNGTA
+{1}: OFF	{1}: IŠJUNGTA
+Pre-harvest interval	Karencijos laikas
+You can harvest after {1}	Derlių galima nuimti po {1}
+High risk: {1}% in the next 48 hours	Didelė rizika: {1}% per artimiausias 48 valandas
+High risk: {1}% in the next 24 hours	Didelė rizika: {1}% per artimiausias 24 valandas
+Disease and pre-harvest interval alerts	Įspėjimai apie ligas ir karencijos laiką
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Įspėjimai ir elgsena, ūkininko režime, du jungikliai, iš pradžių išjungti; jie galioja kiekvienam laukui su kultūra, ir be varpelio. Liga: rizika 60 % ar didesnė, kartą per dieną laukui. Karencijos laikas: pabaigos dieną arba dieną prieš, vieną kartą. Nuo 22:00 iki 06:00 nieko nesiunčiama.

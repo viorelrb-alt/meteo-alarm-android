@@ -2679,3 +2679,15 @@ Date and time	Dato og tid
 PHI (days)	Behandlingsfrist (dage)
 Weather at application	Vejret ved udbringning
 Treatment register	Sprøjtejournal
+Disease risk alert	Varsel om sygdomsrisiko
+Parcels, from 60% risk, once a day	Marker, fra 60% risiko, en gang om dagen
+Pre-harvest interval alert	Varsel om sprøjtefrist
+Parcels, the day it ends and the day before	Marker, dagen den udløber og dagen før
+{1}: ON	{1}: TIL
+{1}: OFF	{1}: FRA
+Pre-harvest interval	Sprøjtefrist
+You can harvest after {1}	Du kan høste efter {1}
+High risk: {1}% in the next 48 hours	Høj risiko: {1}% de næste 48 timer
+High risk: {1}% in the next 24 hours	Høj risiko: {1}% de næste 24 timer
+Disease and pre-harvest interval alerts	Varsler om sygdom og sprøjtefrist
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Advarsler og adfærd, i landmandstilstand, to kontakter, slået fra fra start; de virker for hver mark med en afgrøde, også uden klokken. Sygdom: risiko på 60 % eller mere, en gang om dagen pr. mark. Sprøjtefrist: dagen den udløber eller dagen før, en gang. Intet mellem 22:00 og 06:00.

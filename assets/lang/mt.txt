@@ -2679,3 +2679,15 @@ Date and time	Data u ħin
 PHI (days)	Perjodu (jiem)
 Weather at application	It-temp waqt l-applikazzjoni
 Treatment register	Reġistru tat-trattamenti
+Disease risk alert	Twissija ta’ riskju ta’ mard
+Parcels, from 60% risk, once a day	Għelieqi, minn riskju ta’ 60%, darba kuljum
+Pre-harvest interval alert	Twissija tal-perjodu ta’ stennija
+Parcels, the day it ends and the day before	Għelieqi, fil-jum li jispiċċa u l-jum ta’ qabel
+{1}: ON	{1}: MIXGĦUL
+{1}: OFF	{1}: MITFI
+Pre-harvest interval	Perjodu ta’ stennija
+You can harvest after {1}	Tista’ taħsad wara {1}
+High risk: {1}% in the next 48 hours	Riskju għoli: {1}% fit-48 siegħa li ġejjin
+High risk: {1}% in the next 24 hours	Riskju għoli: {1}% fl-24 siegħa li ġejjin
+Disease and pre-harvest interval alerts	Twissijiet tal-mard u tal-perjodu ta’ stennija
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Twissijiet u mġiba, fil-modalità tal-bidwi, żewġ swiċċijiet, mitfija fil-bidu; jaħdmu għal kull għalqa b’uċuħ, anke mingħajr il-qanpiena. Marda: riskju ta’ 60 % jew aktar, darba kuljum għal kull għalqa. Perjodu ta’ stennija: fil-jum li jispiċċa jew il-jum ta’ qabel, darba. Xejn bejn it-22:00 u s-06:00.

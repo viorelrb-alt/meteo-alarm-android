@@ -2679,3 +2679,15 @@ Date and time	Дата и час
 PHI (days)	Карантина (дни)
 Weather at application	Време при прилагането
 Treatment register	Регистър на третиранията
+Disease risk alert	Сигнал за риск от болест
+Parcels, from 60% risk, once a day	Парцели, от 60% риск, веднъж дневно
+Pre-harvest interval alert	Сигнал за карантинен срок
+Parcels, the day it ends and the day before	Парцели, в деня на изтичане и предния ден
+{1}: ON	{1}: ВКЛ.
+{1}: OFF	{1}: ИЗКЛ.
+Pre-harvest interval	Карантинен срок
+You can harvest after {1}	Можете да жънете след {1}
+High risk: {1}% in the next 48 hours	Висок риск: {1}% през следващите 48 часа
+High risk: {1}% in the next 24 hours	Висок риск: {1}% през следващите 24 часа
+Disease and pre-harvest interval alerts	Сигнали за болести и карантинен срок
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Сигнали и поведение, в режим фермер, два превключвателя, в началото изключени; работят за всяка парцела с култура, и без звънчето. Болест: риск 60 % или повече, веднъж дневно за парцела. Карантинен срок: в деня на изтичане или предния ден, веднъж. Нищо между 22:00 и 06:00.

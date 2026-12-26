@@ -2679,3 +2679,15 @@ Date and time	Datum en tijd
 PHI (days)	Wachttijd (dagen)
 Weather at application	Weer bij toepassing
 Treatment register	Spuitregister
+Disease risk alert	Melding ziekterisico
+Parcels, from 60% risk, once a day	Percelen, vanaf 60% risico, één keer per dag
+Pre-harvest interval alert	Melding veiligheidstermijn
+Parcels, the day it ends and the day before	Percelen, op de laatste dag en de dag ervoor
+{1}: ON	{1}: AAN
+{1}: OFF	{1}: UIT
+Pre-harvest interval	Veiligheidstermijn
+You can harvest after {1}	Oogsten kan na {1}
+High risk: {1}% in the next 48 hours	Hoog risico: {1}% in de komende 48 uur
+High risk: {1}% in the next 24 hours	Hoog risico: {1}% in de komende 24 uur
+Disease and pre-harvest interval alerts	Meldingen voor ziekte en veiligheidstermijn
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Meldingen en gedrag, in de boerenmodus, twee schakelaars, eerst uit; ze gelden voor elk perceel met een gewas, ook zonder de bel. Ziekte: risico van 60 % of meer, één keer per dag per perceel. Veiligheidstermijn: op de laatste dag of de dag ervoor, één keer. Niets tussen 22:00 en 06:00.

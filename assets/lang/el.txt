@@ -2679,3 +2679,15 @@ Date and time	Ημερομηνία και ώρα
 PHI (days)	Αναμονή (ημέρες)
 Weather at application	Καιρός στην εφαρμογή
 Treatment register	Μητρώο επεμβάσεων
+Disease risk alert	Ειδοποίηση κινδύνου ασθένειας
+Parcels, from 60% risk, once a day	Αγροτεμάχια, από 60% κίνδυνο, μία φορά την ημέρα
+Pre-harvest interval alert	Ειδοποίηση χρόνου αναμονής
+Parcels, the day it ends and the day before	Αγροτεμάχια, την ημέρα λήξης και την προηγούμενη
+{1}: ON	{1}: ΕΝΕΡΓΟ
+{1}: OFF	{1}: ΑΝΕΝΕΡΓΟ
+Pre-harvest interval	Χρόνος αναμονής
+You can harvest after {1}	Μπορείτε να θερίσετε μετά τις {1}
+High risk: {1}% in the next 48 hours	Υψηλός κίνδυνος: {1}% τις επόμενες 48 ώρες
+High risk: {1}% in the next 24 hours	Υψηλός κίνδυνος: {1}% τις επόμενες 24 ώρες
+Disease and pre-harvest interval alerts	Ειδοποιήσεις ασθένειας και χρόνου αναμονής
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Ειδοποιήσεις και συμπεριφορά, στη λειτουργία αγρότη, δύο διακόπτες, αρχικά κλειστοί· ισχύουν για κάθε αγροτεμάχιο με καλλιέργεια, και χωρίς το καμπανάκι. Ασθένεια: κίνδυνος 60 % ή περισσότερο, μία φορά την ημέρα ανά αγροτεμάχιο. Χρόνος αναμονής: την ημέρα λήξης ή την προηγούμενη, μία φορά. Τίποτα από τις 22:00 έως τις 06:00.
