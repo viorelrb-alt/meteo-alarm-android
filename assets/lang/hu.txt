@@ -2602,3 +2602,4 @@ water deficit, irrigate	vízhiány, öntözzön
 PHI until {1}	Várakozási idő: {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	MA, minden parcellán: egy sor a permetezésről, a betegségkockázatról, a vízről (7 nap) és a várakozási időről; zöld, sárga vagy piros a legrosszabb szerint.
 all of the next 24 h	a következő 24 órában végig
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	BETEGSÉGKOCKÁZAT: a burgonyának, a szőlőnek, a búzának, az árpának és a tritikálénak saját szabálya van (becslés, ellenőrizze agronómussal); a többi növény a nedves levél óráit használja.

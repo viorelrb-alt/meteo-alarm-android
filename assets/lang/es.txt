@@ -2719,3 +2719,4 @@ water deficit, irrigate	déficit de agua, regar
 PHI until {1}	Plazo de seguridad hasta {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	HOY, en cada parcela: una línea con pulverización, riesgo de enfermedades, agua (7 días) y plazo de seguridad; verde, amarillo o rojo según lo peor.
 all of the next 24 h	en todas las próximas 24 h
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	RIESGO DE ENFERMEDAD: la patata, la vid, el trigo, la cebada y el triticale tienen una regla propia (una estimación, a comprobar con un agrónomo); los demás cultivos usan las horas de hoja mojada.

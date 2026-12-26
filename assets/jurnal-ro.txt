@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.350 · 26.12.2026
+Versiunea curentă: v.2.351 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Risc de boală pe cultură|Cartoful, via și cerealele au reguli proprii.
 »@parcel Azi, pe parcelă|Stropire, boală, apă și pauză pe un rând.
 »@about Surse și licențe|În „Despre”, butonul „Deschide”.
 »@parcel Timp de pauză|După un tratament, parcela arată până când nu recoltezi.

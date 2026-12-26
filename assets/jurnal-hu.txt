@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.350 · 26.12.2026
+Jelenlegi verzió: v.2.351 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Betegségkockázat növényenként|A burgonyának, a szőlőnek és a gabonának saját szabálya van.
 »@parcel Ma a parcellán|Permetezés, betegség, víz és várakozási idő egy sorban.
 »@about Források és licencek|A „Névjegy” alatt, „Megnyitás” gomb.
 »@parcel Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.

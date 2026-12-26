@@ -1242,10 +1242,10 @@ public final class Screen {
 		// v2.010 (Viorel): with a crop, its disease when the leaves stay wet and warm long enough.
 		if (crop != null) {
 			int[] fr = Agro.fungalRun(farm, i, 48);
-			int pc = Agro.fungalPct(fr[0]);
-			if (pc >= 50 && fr[1] >= 0) {
+			int pc = Agro.diseasePct(crop, farm, i, 48, fr);
+			if (pc >= 50) {
 				risks.add(fill(Tr.t("{1} risk: {2}", "Risc de {1}: {2}"), crop.disease(), pc + "%"));
-				risks.add(fill(Tr.t("{1} h of wet leaves from {2}", "{1} h de frunză udă de la {2}"), Integer.toString(fr[0]), Texts.clock(farm.hourOf(fr[1]), clk12)));
+				if (fr[1] >= 0) risks.add(fill(Tr.t("{1} h of wet leaves from {2}", "{1} h de frunză udă de la {2}"), Integer.toString(fr[0]), Texts.clock(farm.hourOf(fr[1]), clk12)));
 			}
 		}
 		if (s == 0 && risks.isEmpty()) return null;

@@ -2602,3 +2602,4 @@ water deficit, irrigate	watertekort, beregenen
 PHI until {1}	Veiligheidstermijn tot {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	VANDAAG, op elk perceel: één regel met spuiten, ziekterisico, water (7 dagen) en veiligheidstermijn; groen, geel of rood naar het slechtste.
 all of the next 24 h	de hele komende 24 u
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	ZIEKTERISICO: aardappel, wijnstok, tarwe, gerst en triticale hebben een eigen regel (een schatting, laat controleren door een agronoom); andere gewassen gebruiken de uren met nat blad.

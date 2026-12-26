@@ -2602,3 +2602,4 @@ water deficit, irrigate	недостиг на вода, поливайте
 PHI until {1}	Карантинен срок до {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ДНЕС, за всеки парцел: един ред с пръскането, риска от болести, водата (7 дни) и карантинния срок; зелено, жълто или червено според най-лошото.
 all of the next 24 h	през всичките следващи 24 ч
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	РИСК ОТ БОЛЕСТИ: картофите, лозата, пшеницата, ечемикът и тритикалето имат собствено правило (оценка, за проверка с агроном); останалите култури ползват часовете с мокри листа.

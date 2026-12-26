@@ -2602,3 +2602,4 @@ water deficit, irrigate	nedostatok vody, zavlažujte
 PHI until {1}	Ochranná doba do {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	DNES, pri každej parcele: jeden riadok s postrekom, rizikom chorôb, vodou (7 dní) a ochrannou dobou; zelená, žltá alebo červená podľa najhoršieho.
 all of the next 24 h	celých nasledujúcich 24 h
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	RIZIKO CHORÔB: zemiaky, vinič, pšenica, jačmeň a tritikale majú vlastné pravidlo (odhad, overte s agronómom); ostatné plodiny používajú hodiny mokrých listov.

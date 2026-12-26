@@ -2536,3 +2536,4 @@ water deficit, irrigate	дефицит воды, полейте
 PHI until {1}	Срок ожидания до {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	СЕГОДНЯ, на каждом участке: одна строка с опрыскиванием, риском болезней, водой (7 дней) и сроком ожидания; зелёный, жёлтый или красный по худшему.
 all of the next 24 h	все ближайшие 24 ч
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	РИСК БОЛЕЗНЕЙ: у картофеля, винограда, пшеницы, ячменя и тритикале своё правило (оценка, проверьте с агрономом); остальные культуры используют часы мокрых листьев.

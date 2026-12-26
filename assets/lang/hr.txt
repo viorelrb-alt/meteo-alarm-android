@@ -2602,3 +2602,4 @@ water deficit, irrigate	manjak vode, navodnjavajte
 PHI until {1}	Karenca do {1}
 TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	DANAS, na svakoj parceli: jedan redak s prskanjem, rizikom bolesti, vodom (7 dana) i karencom; zeleno, žuto ili crveno prema najlošijem.
 all of the next 24 h	cijela sljedeća 24 h
+DISEASE RISK: potato, vine, wheat, barley and triticale have a rule of their own (an estimate, to check with an agronomist); other crops use the hours of wet leaves.	RIZIK OD BOLESTI: krumpir, vinova loza, pšenica, ječam i tritikale imaju vlastito pravilo (procjena, provjerite s agronomom); ostale kulture koriste sate mokrog lišća.
