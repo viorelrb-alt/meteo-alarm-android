@@ -1,6 +1,6 @@
-Obecna wersja: v.3.010 · 27.12.2026
+Obecna wersja: v.3.011 · 27.12.2026
 » W skrócie, co przynosi ta wersja:
-»@parcel Fermier 3.0 (w toku)|Przełącznik w Ustawieniach: 5 działek przykładowych, dane działki, teren z rzeźby i dziennik próbny. Twoje działki pozostają bezpieczne.
+»@parcel Fermier 3.0 (w toku)|Samouczek w Ustawieniach obejmuje teraz Fermier 3.0. Anuluj i Zapisz są zawsze widoczne w danych działki.
 »@parcel Uprawa stracona|Data, przyczyna i ile; zostaje w Sezonach i w PDF.
 »@log Dziennik|Przechowuje ostatnie 30 dni.
 »@parcel Wybór działek|Lista z polami wyboru, która nie przesuwa się przy zaznaczaniu.

@@ -256,7 +256,29 @@ final class ParcelData3 {
 				closeSheet();
 			}
 		};
-		sheet.buttons(c, Tr.t("Save", "Salvează"), save);
+		// v3.011 (Viorel 26.12): Cancel and Save stay at the bottom of the window, seen without scrolling; as wide as their text
+		LinearLayout foot = k.row();
+		foot.setGravity(android.view.Gravity.RIGHT);
+		TextView cn = k.button(Tr.t("Cancel", "Renunță"), false);
+		cn.setPadding(k.px(20), 0, k.px(20), 0);
+		cn.setMinHeight(k.px(44));
+		cn.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				closeSheet();
+			}
+		});
+		TextView sv = k.button(Tr.t("Save", "Salvează"), true);
+		sv.setPadding(k.px(20), 0, k.px(20), 0);
+		sv.setMinHeight(k.px(44));
+		sv.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				save.run();
+			}
+		});
+		foot.addView(cn);
+		foot.addView(sv, k.lp(-2, -2, 0));
+		((LinearLayout.LayoutParams) sv.getLayoutParams()).leftMargin = k.px(10);
+		sheet.footer = foot;
 		sheet.show(c);
 		Log3.i(a, "DATE", p.name + ": fereastra „Datele parcelei” deschisă");
 	}
@@ -350,7 +372,7 @@ final class ParcelData3 {
 		Ask.show(a, k.dark, Tr.t("Download the terrain for %s?", "Descarci terenul pentru %s?").replace("%s", p.name),
 				Tr.t("You see the slope and the lower places, also without internet. Saved in the phone:\n• The relief of the parcel and 500 m around it (about 27 m a point)\n• The phone needs internet only for this download",
 						"Vezi panta și locurile mai joase și fără internet. Se salvează în telefon:\n• Relieful parcelei și al zonei de 500 m din jur (circa 27 m pe punct)\n• Telefonul are nevoie de internet doar pentru această descărcare"),
-				null, Tr.t("Download", "Descarcă"), Tr.t("Not now", "Nu acum"), false, -1, new Ask.Pick() {
+				null, Tr.t("Download", "Descarcă"), Tr.t("Not now", "Nu acum"), false, -1, true, new Ask.Pick() {
 					public void pick(int b) {
 						if (b == 1) download(p, root);
 					}

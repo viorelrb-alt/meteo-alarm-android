@@ -1,6 +1,6 @@
-Leagan reatha: v.3.010 · 27.12.2026
+Leagan reatha: v.3.011 · 27.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@parcel Fermier 3.0 (á chruthú)|Lasc sna Socruithe: 5 pháirc shamplacha, sonraí na páirce, tír-raon ón taobhchruth agus dialann thástála. Fanann do pháirceanna féin slán.
+»@parcel Fermier 3.0 (á chruthú)|Cuimsíonn an teagasc sna Socruithe Fermier 3.0 anois. Feictear Cealaigh agus Sábháil i gcónaí i sonraí na páirce.
 »@parcel Barr caillte|An dáta, an chúis agus an méid; fanann sé sna Séasúir agus sa PDF.
 »@log Dialann|Coinníonn sé na 30 lá deireanacha.
 »@parcel Roghnú páirceanna|Liosta le ticeanna a fhanann socair agus tú ag roghnú.

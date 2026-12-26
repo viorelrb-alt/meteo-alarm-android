@@ -32,6 +32,11 @@ final class Ask {
 
 	/** TOP: where the shade starts in pixels, or -1 for under the main screen's band. */
 	static Dialog show(final Context ctx, boolean dark, String title, String text, String[][] rows, String b1, String b2, boolean close, int top, final Pick p) {
+		return show(ctx, dark, title, text, rows, b1, b2, close, top, false, p);
+	}
+
+	/** v3.011 (Viorel 26.12): NARROW = the buttons as wide as their text, at the right (Fermier 3.0). */
+	static Dialog show(final Context ctx, boolean dark, String title, String text, String[][] rows, String b1, String b2, boolean close, int top, final boolean narrow, final Pick p) {
 		final float dp = ctx.getResources().getDisplayMetrics().density;
 		final float ts = TextSize.get(ctx);
 		Typeface reg = Typeface.createFromAsset(ctx.getAssets(), "fonts/LiberationSans-Regular.ttf"),
@@ -127,6 +132,7 @@ final class Ask {
 		}
 		LinearLayout bs = new LinearLayout(ctx);
 		bs.setPadding(0, Math.round(18 * dp), 0, 0);
+		if (narrow) bs.setGravity(Gravity.RIGHT);
 		for (int i = 0; i < 2; i++) {
 			final int k = i == 0 ? 2 : 1;
 			String s = k == 1 ? b1 : b2;
@@ -146,7 +152,8 @@ final class Ask {
 					if (p != null) p.pick(k);
 				}
 			});
-			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, Math.round(48 * dp), 1);
+			LinearLayout.LayoutParams bl = narrow ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, Math.round(48 * dp)) : new LinearLayout.LayoutParams(0, Math.round(48 * dp), 1);
+			if (narrow) b.setPadding(Math.round(22 * dp), 0, Math.round(22 * dp), 0);
 			if (bs.getChildCount() > 0) bl.leftMargin = Math.round(12 * dp);
 			bs.addView(b, bl);
 		}

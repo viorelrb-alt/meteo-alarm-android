@@ -1,6 +1,6 @@
-Versão atual: v.3.010 · 27.12.2026
+Versão atual: v.3.011 · 27.12.2026
 » Em resumo, o que traz esta versão:
-»@parcel Fermier 3.0 (em curso)|Um interruptor nas Definições: 5 parcelas de exemplo, dados da parcela, terreno a partir do relevo e um registo de teste. As suas parcelas ficam seguras.
+»@parcel Fermier 3.0 (em curso)|O tutorial em Definições inclui agora o Fermier 3.0. Cancelar e Guardar veem-se sempre nos dados da parcela.
 »@parcel Cultura perdida|Data, causa e quanto; fica em Épocas e no PDF.
 »@log Diário|Guarda os últimos 30 dias.
 »@parcel Escolha das parcelas|Uma lista com vistos que não se mexe ao escolher.

@@ -1,6 +1,6 @@
-Current version: v.3.010 · 27.12.2026
+Current version: v.3.011 · 27.12.2026
 » In short, what this version brings:
-»@parcel Fermier 3.0 (in progress)|A switch in Settings: 5 example parcels, parcel data, terrain from the relief and a trial log. Your own parcels stay safe.
+»@parcel Fermier 3.0 (in progress)|The tutorial in Settings now includes Fermier 3.0. Cancel and Save are always visible in Parcel data.
 »@parcel Crop lost|The date, the cause and how much; kept in Seasons and in the PDF.
 »@log Diary|Keeps the last 30 days.
 »@parcel Choosing the parcels|A tick list that stays put while you choose.

@@ -1,6 +1,6 @@
-Aktuelle Version: v.3.010 · 27.12.2026
+Aktuelle Version: v.3.011 · 27.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@parcel Fermier 3.0 (in Arbeit)|Ein Schalter in den Einstellungen: 5 Beispielparzellen, Parzellendaten, Gelände aus dem Relief und ein Testprotokoll. Deine Parzellen bleiben sicher.
+»@parcel Fermier 3.0 (in Arbeit)|Das Tutorial in den Einstellungen enthält jetzt auch Fermier 3.0. Abbrechen und Speichern sind bei den Daten der Parzelle immer sichtbar.
 »@parcel Kultur verloren|Datum, Ursache und Ausmaß; bleibt unter Saisons und im PDF.
 »@log Protokoll|Behält die letzten 30 Tage.
 »@parcel Parzellen wählen|Eine Liste mit Häkchen, die beim Antippen stehen bleibt.

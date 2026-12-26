@@ -1,6 +1,6 @@
-Versión actual: v.3.010 · 27.12.2026
+Versión actual: v.3.011 · 27.12.2026
 » En resumen, lo que trae esta versión:
-»@parcel Fermier 3.0 (en curso)|Un interruptor en Ajustes: 5 parcelas de ejemplo, datos de la parcela, terreno según el relieve y un registro de prueba. Tus parcelas siguen a salvo.
+»@parcel Fermier 3.0 (en curso)|El tutorial de Ajustes incluye ahora Fermier 3.0. Cancelar y Guardar se ven siempre en los datos de la parcela.
 »@parcel Cultivo perdido|Fecha, causa y cuánto; queda en Temporadas y en el PDF.
 »@log Diario|Guarda los últimos 30 días.
 »@parcel Elegir parcelas|Una lista con casillas que no se mueve al marcar.

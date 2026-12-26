@@ -1,6 +1,6 @@
-Huidige versie: v.3.010 · 27.12.2026
+Huidige versie: v.3.011 · 27.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@parcel Fermier 3.0 (in bewerking)|Een schakelaar in Instellingen: 5 voorbeeldpercelen, perceelgegevens, terrein uit het reliëf en een proeflogboek. Je eigen percelen blijven veilig.
+»@parcel Fermier 3.0 (in bewerking)|De tutorial in Instellingen bevat nu ook Fermier 3.0. Annuleren en Opslaan zijn altijd zichtbaar bij de perceelgegevens.
 »@parcel Gewas verloren|Datum, oorzaak en hoeveel; blijft in Seizoenen en in de PDF.
 »@log Logboek|Bewaart de laatste 30 dagen.
 »@parcel Percelen kiezen|Een lijst met vinkjes die blijft staan als je aanvinkt.

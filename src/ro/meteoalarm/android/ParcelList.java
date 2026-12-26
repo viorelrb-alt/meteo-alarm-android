@@ -105,7 +105,7 @@ final class ParcelList {
 		again.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				Ask.show(act, k.dark, Tr.t("Start the examples again?", "Reiei exemplele?"), Tr.t("The 5 example parcels go back to how they were at the start. Your own parcels are not touched.", "Cele 5 parcele de exemplu revin cum au fost la început. Parcelele tale nu se ating."), null,
-						Tr.t("Start again", "Reia"), Tr.t("Cancel", "Anulează"), false, -1, new Ask.Pick() {
+						Tr.t("Start again", "Reia"), Tr.t("Cancel", "Anulează"), false, -1, true, new Ask.Pick() {
 							public void pick(int bt) {
 								if (bt == 1) {
 									Demo3.reset(act);
