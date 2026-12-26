@@ -2631,3 +2631,72 @@ Mid-season	Orta erkenci
 Late	Geççi
 Early ripens sooner, late later (an estimate).	Erkenci daha önce, geççi daha sonra olgunlaşır (tahmin).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Kalem › Olgunlaşma: erkenci, orta erkenci veya geççi. Hasat tahmini, en az 20 günü kayıtlı bir ay için parselin kendi sıcaklıklarını da kullanır.
+Active substance (optional)	Etken madde (isteğe bağlı)
+from the label	etiketten
+Seasons ›	Sezonlar ›
+1 treatment	1 ilaçlama
+treatments	ilaçlama
+Seasons · 	Sezonlar · 
+Comparison appears after the second harvest.	Karşılaştırma ikinci hasattan sonra görünür.
+Tick two seasons, then Compare.	İki sezon işaretleyin, sonra Karşılaştır.
+yield unknown	verim bilinmiyor
+harvested 	hasat 
+no sowing date	ekim tarihi yok
+irrigated 	sulama 
+incomplete data: weather kept for {1} of {2} days	eksik veri: {2} günün {1} günü için hava kayıtlı
+Compare	Karşılaştır
+not ticked	işaretlenmedi
+Compare seasons	Sezonları karşılaştır
+Yield, t/ha	Verim, t/ha
+Rain, mm	Yağmur, mm
+Irrigation, mm	Sulama, mm
+Treatments	İlaçlamalar
+Days	Günler
+? = no sowing date saved for that harvest.	? = bu hasat için ekim tarihi kayıtlı değil.
+~ = incomplete data: not all the days have weather kept.	~ = eksik veri: her günün havası kayıtlı değil.
+‹ Seasons	‹ Sezonlar
+Google Drive is not on this phone	Bu telefonda Google Drive yok
+The copy is saved	Kopya kaydedildi
+Backup copy	Yedek kopya
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: tarlaların yedek kopyası, elle veya otomatik, ve Dışa / İçe aktarma.
+Backup late	Yedek gecikti
+Back up your parcels	Tarlaları yedekle
+Data not saved. Tap to export	Veri kaydedilmedi. Dokun
+Tap to export	Aktarmak için dokun
+Update available: 	Güncelleme var: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Yedek kopya: tarlalar ve geçmişleri için, elle veya otomatik (14 günde bir, ayda bir, 2 ayda bir), ve geri yükleme. Aynı pencereden Dışa / İçe aktarma yerleri ve ayarları da taşır.
+Active substance (optional) goes into the treatment register of the PDF.	Etken madde (isteğe bağlı) PDF'deki ilaçlama kaydına girer.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Geçmişte Sezonlar her hasadı yağmur, sıcaklık toplamı, sulama ve ilaçlamalarla gösterir ve ikisini karşılaştırır.
+Backup copy, Export / Import	Yedek kopya, Dışa / İçe aktarma
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte ⇄. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak bir klasöre (son 4 kalır). Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
+The automatic backup copy failed ›	Otomatik yedek başarısız oldu ›
+Spray at any hour of the next 24 h	Önümüzdeki 24 saatte her saat ilaçlanabilir
+Spray with care at any hour of the next 24 h	Önümüzdeki 24 saatte her saat dikkatle ilaçlanabilir
+Backup copy of the parcels	Tarlaların yedek kopyası
+Your parcels changed. Tap to export a copy.	Tarlalarınız değişti. Kopyayı aktarmak için dokunun.
+the chosen folder	seçilen klasör
+the chosen file	seçilen dosya
+1 parcel	1 tarla
+crops, history, bin	ürünler, geçmiş, çöp kutusu
+No copy yet.	Henüz kopya yok.
+Last copy: 	Son kopya: 
+The automatic copy of {1} failed. Choose the place again.	{1} tarihli otomatik kopya başarısız. Yeri yeniden seçin.
+Copy now	Şimdi kopyala
+Which parcels:	Hangi tarlalar:
+Save a copy	Kopya kaydet
+Export to Google Drive	Google Drive'a aktar
+Send a copy	Kopya gönder
+Automatic copy and reminder	Otomatik kopya ve hatırlatma
+Off	Kapalı
+Every 14 days	14 günde bir
+Monthly	Ayda bir
+Every 2 months	2 ayda bir
+At this interval the app reminds you to export a copy, if the data changed.	Veriler değiştiyse uygulama bu aralıkla kopya aktarmanızı hatırlatır.
+Saved in: 	Kaydedildiği yer: 
+Choose where it is saved, to start it.	Başlaması için nereye kaydedileceğini seçin.
+Choose a folder (keeps the last 4)	Klasör seç (son 4 kalır)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Uygulama hava verisi aldığında veya açıldığında, yalnızca veriler değiştiyse yapılır. Bu kopyalar telefonda kalır: ara sıra birini başka yere gönderin.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Google Drive'dan kopya: açılan pencerede ☰ simgesine dokunun ve Drive'ı seçin.
+Restore from a copy	Kopyadan geri yükle
+Towns and settings too: Export / Import ›	Yerler ve ayarlar da: Dışa / İçe aktarma ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Uygulama ayarlarını (yerler, favoriler, parseller ve tercihler, bir cihazda kurduğun her şey) dışa aktarabilir ve ikinci bir Android cihaza ya da yeni telefona geçerken kolayca içe aktarabilirsin: ⚙︎ › Parseller › ⇄ › Dışa / İçe aktar.

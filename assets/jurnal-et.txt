@@ -1,5 +1,9 @@
-Praegune versioon: v.2.359 · 26.12.2026
+Praegune versioon: v.2.360 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Hooajad|Põllu saagid vihma, kastmise ja pritsimistega; võrdle kahte.
+»@parcel Varukoopia|Põldudest, käsitsi või automaatselt, ekspordiga Google Drive'i.
+»@info Varukoopia meeldetuletus|Teavitus ja värviline kast ⚙︎ all.
+»@parcel Toimeaine|Uus väli pritsimisel, trükitakse PDF-i.
 »@parcel Koristusaja hinnang|Sordi valmimisaeg (varajane, keskmine, hiline) ja põllu enda temperatuurid.
 »@parcel Põldude hoiatused|⚙︎ › Hoiatused: teade suure haigusriski korral ja ooteaja lõpus.
 »@parcel Taimekaitse päevik|Statistika PDF-aruanne lõpeb kõigi põllu töötlustega.

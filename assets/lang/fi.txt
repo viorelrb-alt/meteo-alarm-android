@@ -2697,3 +2697,72 @@ Mid-season	Keskiaikainen
 Late	Myöhäinen
 Early ripens sooner, late later (an estimate).	Aikainen valmistuu ennemmin, myöhäinen myöhemmin (arvio).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Kynä › Aikaisuus: aikainen, keskiaikainen tai myöhäinen. Sadonkorjuuarvio käyttää myös lohkon omia lämpötiloja kuukaudelta, jolta on vähintään 20 tallennettua päivää.
+Active substance (optional)	Tehoaine (valinnainen)
+from the label	etiketistä
+Seasons ›	Kaudet ›
+1 treatment	1 käsittely
+treatments	käsittelyä
+Seasons · 	Kaudet · 
+Comparison appears after the second harvest.	Vertailu näkyy toisen sadon jälkeen.
+Tick two seasons, then Compare.	Valitse kaksi kautta ja paina Vertaa.
+yield unknown	sato tuntematon
+harvested 	korjattu 
+no sowing date	ei kylvöpäivää
+irrigated 	kasteltu 
+incomplete data: weather kept for {1} of {2} days	puutteelliset tiedot: sää tallessa {1} päivältä {2}:sta
+Compare	Vertaa
+not ticked	ei valittu
+Compare seasons	Vertaa kausia
+Yield, t/ha	Sato, t/ha
+Rain, mm	Sade, mm
+Irrigation, mm	Kastelu, mm
+Treatments	Käsittelyt
+Days	Päivät
+? = no sowing date saved for that harvest.	? = tälle sadolle ei ole tallennettu kylvöpäivää.
+~ = incomplete data: not all the days have weather kept.	~ = puutteelliset tiedot: säätä ei ole tallessa kaikilta päiviltä.
+‹ Seasons	‹ Kaudet
+Google Drive is not on this phone	Google Drivea ei ole tässä puhelimessa
+The copy is saved	Kopio on tallennettu
+Backup copy	Varmuuskopio
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: lohkojen varmuuskopio, käsin tai automaattisesti, sekä Vienti / Tuonti.
+Backup late	Kopio myöhässä
+Back up your parcels	Varmuuskopioi lohkot
+Data not saved. Tap to export	Tietoja ei tallennettu. Napauta
+Tap to export	Vie napauttamalla
+Update available: 	Päivitys saatavilla: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja palautus. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+Active substance (optional) goes into the treatment register of the PDF.	Tehoaine (valinnainen) tulee PDF:n käsittelykirjanpitoon.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Historiassa Kaudet näyttää jokaisen sadon sateineen, lämpösummineen, kasteluineen ja käsittelyineen ja vertaa kahta.
+Backup copy, Export / Import	Varmuuskopio, Vienti / Tuonti
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lohkot-sivulla ⇄ ylhäällä. Varmuuskopio: Tallenna, Vie Google Driveen tai Lähetä; automaattisesti 14 päivän, kuukauden tai 2 kuukauden välein kansioon (4 uusinta säilyy). Jos tiedot ovat muuttuneet eikä niitä ole viety, ilmoitus ja laatikko ⚙︎-valikon yläosassa muistuttavat (oranssi, myöhemmin punainen). Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+The automatic backup copy failed ›	Automaattinen varmuuskopio epäonnistui ›
+Spray at any hour of the next 24 h	Ruiskuta milloin tahansa seuraavan 24 h aikana
+Spray with care at any hour of the next 24 h	Ruiskuta varoen milloin tahansa seuraavan 24 h aikana
+Backup copy of the parcels	Lohkojen varmuuskopio
+Your parcels changed. Tap to export a copy.	Lohkosi ovat muuttuneet. Vie kopio napauttamalla.
+the chosen folder	valittu kansio
+the chosen file	valittu tiedosto
+1 parcel	1 lohko
+crops, history, bin	viljelykasvit, historia, roskakori
+No copy yet.	Ei vielä kopiota.
+Last copy: 	Viimeisin kopio: 
+The automatic copy of {1} failed. Choose the place again.	Automaattinen kopio {1} epäonnistui. Valitse paikka uudelleen.
+Copy now	Kopioi nyt
+Which parcels:	Mitkä lohkot:
+Save a copy	Tallenna kopio
+Export to Google Drive	Vie Google Driveen
+Send a copy	Lähetä kopio
+Automatic copy and reminder	Automaattinen kopio ja muistutus
+Off	Pois
+Every 14 days	14 päivän välein
+Monthly	Kuukausittain
+Every 2 months	2 kuukauden välein
+At this interval the app reminds you to export a copy, if the data changed.	Tällä välillä sovellus muistuttaa viemään kopion, jos tiedot ovat muuttuneet.
+Saved in: 	Tallennetaan: 
+Choose where it is saved, to start it.	Valitse tallennuspaikka, niin se käynnistyy.
+Choose a folder (keeps the last 4)	Valitse kansio (säilyttää 4 uusinta)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Tehdään kun sovellus hakee sään tai avataan, vain jos tiedot ovat muuttuneet. Nämä kopiot jäävät puhelimeen: lähetä välillä yksi muualle.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopio Google Drivesta: napauta avautuvassa ikkunassa ☰ ja valitse Drive.
+Restore from a copy	Palauta kopiosta
+Towns and settings too: Export / Import ›	Myös paikkakunnat ja asetukset: Vienti / Tuonti ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Voit viedä sovelluksen asetukset (paikkakunnat, suosikit, lohkot ja valinnat, kaiken mitä olet asettanut yhdellä laitteella) ja tuoda ne helposti toiseen Android-laitteeseen tai uuteen puhelimeen: ⚙︎ › Lohkot › ⇄ › Vienti / Tuonti.

@@ -2697,3 +2697,72 @@ Mid-season	Vidēji agrīna
 Late	Vēlīna
 Early ripens sooner, late later (an estimate).	Agrīnā nogatavojas ātrāk, vēlīnā vēlāk (aplēse).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Zīmulis › Agrīnums: agrīna, vidēji agrīna vai vēlīna. Ražas aplēse izmanto arī paša lauka temperatūras par mēnesi, no kura saglabātas vismaz 20 dienas.
+Active substance (optional)	Aktīvā viela (neobligāti)
+from the label	no etiķetes
+Seasons ›	Sezonas ›
+1 treatment	1 apstrāde
+treatments	apstrādes
+Seasons · 	Sezonas · 
+Comparison appears after the second harvest.	Salīdzinājums parādās pēc otrās ražas.
+Tick two seasons, then Compare.	Atzīmējiet divas sezonas, tad Salīdzināt.
+yield unknown	raža nezināma
+harvested 	novākts 
+no sowing date	bez sējas datuma
+irrigated 	laistīts 
+incomplete data: weather kept for {1} of {2} days	nepilnīgi dati: laiks saglabāts {1} no {2} dienām
+Compare	Salīdzināt
+not ticked	neatzīmēts
+Compare seasons	Salīdzināt sezonas
+Yield, t/ha	Raža, t/ha
+Rain, mm	Lietus, mm
+Irrigation, mm	Laistīšana, mm
+Treatments	Apstrādes
+Days	Dienas
+? = no sowing date saved for that harvest.	? = šai ražai nav saglabāts sējas datums.
+~ = incomplete data: not all the days have weather kept.	~ = nepilnīgi dati: laiks nav saglabāts par visām dienām.
+‹ Seasons	‹ Sezonas
+Google Drive is not on this phone	Šajā tālrunī nav Google diska
+The copy is saved	Kopija saglabāta
+Backup copy	Rezerves kopija
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: lauku rezerves kopija, ar roku vai automātiska, un Eksports / Imports.
+Backup late	Kopija kavējas
+Back up your parcels	Saglabājiet laukus
+Data not saved. Tap to export	Dati nav saglabāti. Pieskarieties
+Tap to export	Pieskarieties, lai eksportētu
+Update available: 	Pieejams atjauninājums: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Rezerves kopija: laukiem un to vēsturei, ar roku vai automātiska (ik pēc 14 dienām, mēneša, 2 mēnešiem), un atjaunošana. Tajā pašā logā Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
+Active substance (optional) goes into the treatment register of the PDF.	Aktīvā viela (neobligāti) nonāk PDF apstrāžu reģistrā.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Vēsturē Sezonas rāda katru ražu ar lietu, aktīvo temperatūru summu, laistīšanu un apstrādēm un salīdzina divas.
+Backup copy, Export / Import	Rezerves kopija, Eksports / Imports
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lapā Lauki ⇄ augšā. Rezerves kopija: Saglabāt, Eksportēt uz Google disku vai Nosūtīt; automātiski ik pēc 14 dienām, mēneša vai 2 mēnešiem mapē (paliek 4 pēdējās). Ja dati mainīti un nav eksportēti, atgādina paziņojums un lodziņš ⚙︎ augšā (oranžs, vēlāk sarkans). Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
+The automatic backup copy failed ›	Automātiskā kopija neizdevās ›
+Spray at any hour of the next 24 h	Smidziniet jebkurā stundā nākamajās 24 h
+Spray with care at any hour of the next 24 h	Uzmanīgi smidziniet jebkurā stundā nākamajās 24 h
+Backup copy of the parcels	Lauku rezerves kopija
+Your parcels changed. Tap to export a copy.	Jūsu lauki ir mainījušies. Pieskarieties, lai eksportētu kopiju.
+the chosen folder	izvēlētā mape
+the chosen file	izvēlētais fails
+1 parcel	1 lauks
+crops, history, bin	kultūras, vēsture, atkritne
+No copy yet.	Kopijas vēl nav.
+Last copy: 	Pēdējā kopija: 
+The automatic copy of {1} failed. Choose the place again.	Automātiskā kopija {1} neizdevās. Izvēlieties vietu vēlreiz.
+Copy now	Kopēt tagad
+Which parcels:	Kuri lauki:
+Save a copy	Saglabāt kopiju
+Export to Google Drive	Eksportēt uz Google disku
+Send a copy	Nosūtīt kopiju
+Automatic copy and reminder	Automātiska kopija un atgādinājums
+Off	Izslēgta
+Every 14 days	Ik pēc 14 dienām
+Monthly	Reizi mēnesī
+Every 2 months	Reizi 2 mēnešos
+At this interval the app reminds you to export a copy, if the data changed.	Šādā intervālā lietotne atgādina eksportēt kopiju, ja dati mainīti.
+Saved in: 	Saglabā: 
+Choose where it is saved, to start it.	Izvēlieties, kur saglabāt, lai tā sāktos.
+Choose a folder (keeps the last 4)	Izvēlēties mapi (patur 4 pēdējās)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Tiek veidota, kad lietotne ielādē laikapstākļus vai tiek atvērta, tikai ja dati mainīti. Šīs kopijas paliek tālrunī: laiku pa laikam nosūtiet vienu citur.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopija no Google diska: atvērtajā logā pieskarieties ☰ un izvēlieties Disku.
+Restore from a copy	Atjaunot no kopijas
+Towns and settings too: Export / Import ›	Arī vietas un iestatījumi: Eksports / Imports ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › ⇄ › Eksports / Imports.

@@ -1,5 +1,9 @@
-Versión actual: v.2.359 · 26.12.2026
+Versión actual: v.2.360 · 26.12.2026
 » En resumen, lo que trae esta versión:
+»@parcel Temporadas|Las cosechas de la parcela con lluvia, riego y tratamientos; compara dos.
+»@parcel Copia de seguridad|De las parcelas, a mano o automática, con exportación a Google Drive.
+»@info Recordatorio de copia|Notificación y recuadro de color en ⚙︎.
+»@parcel Sustancia activa|Nuevo campo en el tratamiento, impreso en el PDF.
 »@parcel Estimación de cosecha|Madurez de la variedad (temprana, media, tardía) y las temperaturas de la propia parcela.
 »@parcel Alertas de parcelas|En ⚙︎ › Alertas: aviso por riesgo alto de enfermedad y al final del plazo de seguridad.
 »@parcel Registro de tratamientos|El informe PDF de Estadísticas termina con todos los tratamientos de la parcela.

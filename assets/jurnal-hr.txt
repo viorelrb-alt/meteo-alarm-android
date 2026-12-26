@@ -1,5 +1,9 @@
-Trenutačna verzija: v.2.359 · 26.12.2026
+Trenutačna verzija: v.2.360 · 26.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Sezone|Žetve parcele s kišom, navodnjavanjem i tretiranjima; usporedite dvije.
+»@parcel Sigurnosna kopija|Parcela, ručna ili automatska, s izvozom na Google Disk.
+»@info Podsjetnik za kopiju|Obavijest i obojeni okvir u ⚙︎.
+»@parcel Aktivna tvar|Novo polje kod tretiranja, ispisuje se u PDF-u.
 »@parcel Procjena žetve|Dozrijevanje sorte (rana, srednje rana, kasna) i temperature same parcele.
 »@parcel Upozorenja za parcele|U ⚙︎ › Upozorenja: obavijest pri visokom riziku od bolesti i na kraju karence.
 »@parcel Evidencija tretiranja|PDF izvještaj iz Statistike završava svim tretiranjima parcele.

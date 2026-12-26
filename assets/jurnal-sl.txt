@@ -1,5 +1,9 @@
-Trenutna različica: v.2.359 · 26.12.2026
+Trenutna različica: v.2.360 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Sezone|Žetve parcele z dežjem, namakanjem in škropljenji; primerjajte dve.
+»@parcel Varnostna kopija|Parcel, ročna ali samodejna, z izvozom v Google Drive.
+»@info Opomnik za kopijo|Obvestilo in barvni okvir v ⚙︎.
+»@parcel Aktivna snov|Novo polje pri škropljenju, natisnjeno v PDF.
 »@parcel Ocena žetve|Zrelostni razred sorte (zgodnja, srednja, pozna) in temperature same parcele.
 »@parcel Opozorila za parcele|V ⚙︎ › Opozorila: obvestilo ob velikem tveganju bolezni in ob koncu karence.
 »@parcel Evidenca škropljenj|Poročilo PDF iz Statistike se konča z vsemi škropljenji parcele.

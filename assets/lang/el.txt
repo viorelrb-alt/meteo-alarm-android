@@ -2697,3 +2697,72 @@ Mid-season	Μεσοπρώιμη
 Late	Όψιμη
 Early ripens sooner, late later (an estimate).	Η πρώιμη ωριμάζει νωρίτερα, η όψιμη αργότερα (εκτίμηση).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Μολύβι › Πρωιμότητα: πρώιμη, μεσοπρώιμη ή όψιμη. Η εκτίμηση συγκομιδής χρησιμοποιεί και τις θερμοκρασίες του αγροτεμαχίου για μήνα με τουλάχιστον 20 αποθηκευμένες ημέρες.
+Active substance (optional)	Δραστική ουσία (προαιρετικό)
+from the label	από την ετικέτα
+Seasons ›	Περίοδοι ›
+1 treatment	1 ψεκασμός
+treatments	ψεκασμοί
+Seasons · 	Περίοδοι · 
+Comparison appears after the second harvest.	Η σύγκριση εμφανίζεται μετά τη δεύτερη συγκομιδή.
+Tick two seasons, then Compare.	Επιλέξτε δύο περιόδους και μετά Σύγκριση.
+yield unknown	άγνωστη απόδοση
+harvested 	συγκομιδή 
+no sowing date	χωρίς ημερομηνία σποράς
+irrigated 	άρδευση 
+incomplete data: weather kept for {1} of {2} days	ελλιπή δεδομένα: καιρός αποθηκευμένος για {1} από {2} ημέρες
+Compare	Σύγκριση
+not ticked	μη επιλεγμένο
+Compare seasons	Σύγκριση περιόδων
+Yield, t/ha	Απόδοση, t/ha
+Rain, mm	Βροχή, mm
+Irrigation, mm	Άρδευση, mm
+Treatments	Ψεκασμοί
+Days	Ημέρες
+? = no sowing date saved for that harvest.	? = δεν υπάρχει ημερομηνία σποράς για αυτή τη συγκομιδή.
+~ = incomplete data: not all the days have weather kept.	~ = ελλιπή δεδομένα: δεν υπάρχει καιρός για όλες τις ημέρες.
+‹ Seasons	‹ Περίοδοι
+Google Drive is not on this phone	Το Google Drive δεν υπάρχει σε αυτό το τηλέφωνο
+The copy is saved	Το αντίγραφο αποθηκεύτηκε
+Backup copy	Αντίγραφο ασφαλείας
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: αντίγραφο ασφαλείας των αγροτεμαχίων, χειροκίνητα ή αυτόματα, και Εξαγωγή / Εισαγωγή.
+Backup late	Καθυστέρηση αντιγράφου
+Back up your parcels	Αποθηκεύστε τα χωράφια
+Data not saved. Tap to export	Μη αποθηκευμένα. Πατήστε
+Tap to export	Πατήστε για εξαγωγή
+Update available: 	Διαθέσιμη ενημέρωση: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και επαναφορά. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+Active substance (optional) goes into the treatment register of the PDF.	Η δραστική ουσία (προαιρετικό) μπαίνει στο μητρώο ψεκασμών του PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Στο ιστορικό, οι Περίοδοι δείχνουν κάθε συγκομιδή με βροχή, ημεροβαθμούς, άρδευση και ψεκασμούς και συγκρίνουν δύο.
+Backup copy, Export / Import	Αντίγραφο ασφαλείας, Εξαγωγή / Εισαγωγή
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Στη σελίδα Αγροτεμάχια, ⇄ επάνω. Αντίγραφο ασφαλείας: Αποθήκευση, Εξαγωγή στο Google Drive ή Αποστολή· αυτόματα κάθε 14 ημέρες, μήνα ή 2 μήνες σε φάκελο (μένουν τα 4 τελευταία). Αν τα δεδομένα άλλαξαν και δεν εξήχθησαν, το θυμίζουν μια ειδοποίηση και ένα πλαίσιο πάνω στο ⚙︎ (πορτοκαλί, αργότερα κόκκινο). Η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+The automatic backup copy failed ›	Το αυτόματο αντίγραφο απέτυχε ›
+Spray at any hour of the next 24 h	Ψεκασμός οποιαδήποτε ώρα στις επόμενες 24 ώρες
+Spray with care at any hour of the next 24 h	Προσεκτικός ψεκασμός οποιαδήποτε ώρα στις επόμενες 24 ώρες
+Backup copy of the parcels	Αντίγραφο ασφαλείας αγροτεμαχίων
+Your parcels changed. Tap to export a copy.	Τα αγροτεμάχιά σας άλλαξαν. Πατήστε για εξαγωγή αντιγράφου.
+the chosen folder	ο επιλεγμένος φάκελος
+the chosen file	το επιλεγμένο αρχείο
+1 parcel	1 αγροτεμάχιο
+crops, history, bin	καλλιέργειες, ιστορικό, κάδος
+No copy yet.	Δεν υπάρχει ακόμη αντίγραφο.
+Last copy: 	Τελευταίο αντίγραφο: 
+The automatic copy of {1} failed. Choose the place again.	Το αυτόματο αντίγραφο της {1} απέτυχε. Επιλέξτε ξανά τη θέση.
+Copy now	Αντιγραφή τώρα
+Which parcels:	Ποια αγροτεμάχια:
+Save a copy	Αποθήκευση αντιγράφου
+Export to Google Drive	Εξαγωγή στο Google Drive
+Send a copy	Αποστολή αντιγράφου
+Automatic copy and reminder	Αυτόματο αντίγραφο και υπενθύμιση
+Off	Ανενεργό
+Every 14 days	Κάθε 14 ημέρες
+Monthly	Κάθε μήνα
+Every 2 months	Κάθε 2 μήνες
+At this interval the app reminds you to export a copy, if the data changed.	Σε αυτό το διάστημα η εφαρμογή υπενθυμίζει να εξαγάγετε αντίγραφο, αν άλλαξαν τα δεδομένα.
+Saved in: 	Αποθηκεύεται σε: 
+Choose where it is saved, to start it.	Επιλέξτε πού θα αποθηκεύεται για να ξεκινήσει.
+Choose a folder (keeps the last 4)	Επιλογή φακέλου (κρατά τα 4 τελευταία)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Γίνεται όταν η εφαρμογή φέρνει τον καιρό ή ανοίγει, μόνο αν άλλαξαν τα δεδομένα. Αυτά τα αντίγραφα μένουν στο τηλέφωνο: στέλνετε πότε πότε ένα αλλού.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Αντίγραφο από το Google Drive: στο παράθυρο που ανοίγει, πατήστε ☰ και επιλέξτε Drive.
+Restore from a copy	Επαναφορά από αντίγραφο
+Towns and settings too: Export / Import ›	Και τοποθεσίες και ρυθμίσεις: Εξαγωγή / Εισαγωγή ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Μπορείς να εξαγάγεις τις ρυθμίσεις της εφαρμογής (τοποθεσίες, αγαπημένα, αγροτεμάχια και προτιμήσεις, ό,τι ρύθμισες σε μια συσκευή) και να τις εισαγάγεις εύκολα σε δεύτερη συσκευή Android ή όταν αλλάζεις τηλέφωνο: ⚙︎ › Αγροτεμάχια › ⇄ › Εξαγωγή / Εισαγωγή.

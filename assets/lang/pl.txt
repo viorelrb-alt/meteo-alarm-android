@@ -2697,3 +2697,72 @@ Mid-season	Średnio wczesna
 Late	Późna
 Early ripens sooner, late later (an estimate).	Wczesna dojrzewa szybciej, późna później (szacunek).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Ołówek › Wczesność: wczesna, średnio wczesna lub późna. Szacunek zbioru korzysta też z temperatur samej działki za miesiąc z co najmniej 20 zapisanymi dniami.
+Active substance (optional)	Substancja czynna (opcjonalnie)
+from the label	z etykiety
+Seasons ›	Sezony ›
+1 treatment	1 zabieg
+treatments	zabiegi
+Seasons · 	Sezony · 
+Comparison appears after the second harvest.	Porównanie pojawi się po drugich zbiorach.
+Tick two seasons, then Compare.	Zaznacz dwa sezony, potem Porównaj.
+yield unknown	plon nieznany
+harvested 	zebrano 
+no sowing date	bez daty siewu
+irrigated 	nawodniono 
+incomplete data: weather kept for {1} of {2} days	niepełne dane: pogoda zapisana dla {1} z {2} dni
+Compare	Porównaj
+not ticked	niezaznaczone
+Compare seasons	Porównaj sezony
+Yield, t/ha	Plon, t/ha
+Rain, mm	Deszcz, mm
+Irrigation, mm	Nawadnianie, mm
+Treatments	Zabiegi
+Days	Dni
+? = no sowing date saved for that harvest.	? = brak daty siewu dla tych zbiorów.
+~ = incomplete data: not all the days have weather kept.	~ = niepełne dane: nie wszystkie dni mają zapisaną pogodę.
+‹ Seasons	‹ Sezony
+Google Drive is not on this phone	Na tym telefonie nie ma Dysku Google
+The copy is saved	Kopia zapisana
+Backup copy	Kopia zapasowa
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: kopia zapasowa działek, ręczna lub automatyczna, oraz Eksport / Import.
+Backup late	Kopia spóźniona
+Back up your parcels	Zabezpiecz działki
+Data not saved. Tap to export	Dane niezapisane. Dotknij
+Tap to export	Dotknij, aby wyeksportować
+Update available: 	Dostępna aktualizacja: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Kopia zapasowa: działek i ich historii, ręczna lub automatyczna (co 14 dni, co miesiąc, co 2 miesiące), oraz przywracanie. W tym samym oknie Eksport / Import przenosi też miejscowości i ustawienia.
+Active substance (optional) goes into the treatment register of the PDF.	Substancja czynna (opcjonalnie) trafia do rejestru zabiegów w PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	W historii Sezony pokazują każde zbiory z deszczem, stopniodniami, nawadnianiem i zabiegami oraz porównują dwa.
+Backup copy, Export / Import	Kopia zapasowa, Eksport / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stronie Działki, ⇄ u góry. Kopia zapasowa: Zapisz, Eksportuj na Dysk Google lub Wyślij; automatycznie co 14 dni, co miesiąc lub co 2 miesiące do folderu (zostają 4 ostatnie). Gdy dane się zmieniły i nie zostały wyeksportowane, przypomina o tym powiadomienie i ramka na górze ⚙︎ (pomarańczowa, potem czerwona). Eksport / Import przenosi też miejscowości i ustawienia.
+The automatic backup copy failed ›	Automatyczna kopia się nie udała ›
+Spray at any hour of the next 24 h	Pryskaj o dowolnej godzinie w ciągu 24 h
+Spray with care at any hour of the next 24 h	Pryskaj ostrożnie o dowolnej godzinie w ciągu 24 h
+Backup copy of the parcels	Kopia zapasowa działek
+Your parcels changed. Tap to export a copy.	Twoje działki się zmieniły. Dotknij, aby wyeksportować kopię.
+the chosen folder	wybrany folder
+the chosen file	wybrany plik
+1 parcel	1 działka
+crops, history, bin	uprawy, historia, kosz
+No copy yet.	Nie ma jeszcze kopii.
+Last copy: 	Ostatnia kopia: 
+The automatic copy of {1} failed. Choose the place again.	Automatyczna kopia z {1} się nie udała. Wybierz miejsce ponownie.
+Copy now	Kopiuj teraz
+Which parcels:	Które działki:
+Save a copy	Zapisz kopię
+Export to Google Drive	Eksportuj na Dysk Google
+Send a copy	Wyślij kopię
+Automatic copy and reminder	Kopia automatyczna i przypomnienie
+Off	Wyłączona
+Every 14 days	Co 14 dni
+Monthly	Co miesiąc
+Every 2 months	Co 2 miesiące
+At this interval the app reminds you to export a copy, if the data changed.	W tym odstępie aplikacja przypomina o eksporcie kopii, jeśli dane się zmieniły.
+Saved in: 	Zapisywana w: 
+Choose where it is saved, to start it.	Wybierz miejsce zapisu, aby ją włączyć.
+Choose a folder (keeps the last 4)	Wybierz folder (trzyma 4 ostatnie)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Powstaje, gdy aplikacja pobiera pogodę lub jest otwierana, tylko gdy dane się zmieniły. Te kopie zostają w telefonie: co jakiś czas wyślij jedną gdzie indziej.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopia z Dysku Google: w otwartym oknie dotknij ☰ i wybierz Dysk.
+Restore from a copy	Przywróć z kopii
+Towns and settings too: Export / Import ›	Także miejscowości i ustawienia: Eksport / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Możesz wyeksportować ustawienia aplikacji (miejscowości, ulubione, działki i preferencje, wszystko, co skonfigurowałeś na jednym urządzeniu) i łatwo zaimportować je na drugie urządzenie z Androidem lub przy zmianie telefonu: ⚙︎ › Działki › ⇄ › Eksport / Import.

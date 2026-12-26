@@ -2697,3 +2697,72 @@ Mid-season	Nofs staġun
 Late	Tard
 Early ripens sooner, late later (an estimate).	Il-bikrija ssir qabel, it-tardiva wara (stima).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Lapes › Maturità: bikrija, nofs staġun jew tard. L-istima tal-ħsad tuża wkoll it-temperaturi tar-raba' stess, għal xahar b'mill-inqas 20 jum miżmuma.
+Active substance (optional)	Sustanza attiva (mhux obbligatorja)
+from the label	mit-tikketta
+Seasons ›	Staġuni ›
+1 treatment	1 trattament
+treatments	trattamenti
+Seasons · 	Staġuni · 
+Comparison appears after the second harvest.	Il-paragun jidher wara t-tieni ħsad.
+Tick two seasons, then Compare.	Immarka żewġ staġuni, imbagħad Qabbel.
+yield unknown	rendiment mhux magħruf
+harvested 	maħsud 
+no sowing date	bla data taż-żrigħ
+irrigated 	imsoqqi 
+incomplete data: weather kept for {1} of {2} days	dejta mhux kompluta: it-temp miżmum għal {1} minn {2} jiem
+Compare	Qabbel
+not ticked	mhux immarkat
+Compare seasons	Qabbel l-istaġuni
+Yield, t/ha	Rendiment, t/ha
+Rain, mm	Xita, mm
+Irrigation, mm	Tisqija, mm
+Treatments	Trattamenti
+Days	Jiem
+? = no sowing date saved for that harvest.	? = m'hemmx data taż-żrigħ għal dak il-ħsad.
+~ = incomplete data: not all the days have weather kept.	~ = dejta mhux kompluta: it-temp mhux miżmum għall-jiem kollha.
+‹ Seasons	‹ Staġuni
+Google Drive is not on this phone	Google Drive mhux fuq dan it-telefown
+The copy is saved	Il-kopja ġiet salvata
+Backup copy	Kopja ta' riżerva
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: kopja ta' riżerva tal-għelieqi, bl-idejn jew awtomatika, u Esporta / Importa.
+Backup late	Kopja tard
+Back up your parcels	Ssejvja l-għelieqi
+Data not saved. Tap to export	Dejta mhux salvata. Tektek
+Tap to export	Tektek biex tesporta
+Update available: 	Aġġornament disponibbli: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u restawr. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+Active substance (optional) goes into the treatment register of the PDF.	Is-sustanza attiva (mhux obbligatorja) tidħol fir-reġistru tat-trattamenti tal-PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Fl-istorja, Staġuni juri kull ħsad bix-xita, gradi-jiem, tisqija u trattamenti, u jqabbel tnejn.
+Backup copy, Export / Import	Kopja ta' riżerva, Esporta / Importa
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Fil-paġna Għelieqi, ⇄ fil-quċċata. Kopja ta' riżerva: Salva, Esporta għal Google Drive jew Ibgħat; awtomatika kull 14-il jum, kull xahar jew kull xahrejn f'folder (jibqgħu l-aħħar 4). Jekk id-dejta nbidlet u ma ġietx esportata, notifika u kaxxa fil-quċċata ta' ⚙︎ ifakkruk (oranġjo, imbagħad aħmar). Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+The automatic backup copy failed ›	Il-kopja awtomatika falliet ›
+Spray at any hour of the next 24 h	Roxx fi kwalunkwe siegħa fl-24 siegħa li ġejjin
+Spray with care at any hour of the next 24 h	Roxx b'attenzjoni fi kwalunkwe siegħa fl-24 siegħa li ġejjin
+Backup copy of the parcels	Kopja ta' riżerva tal-għelieqi
+Your parcels changed. Tap to export a copy.	L-għelieqi tiegħek inbidlu. Tektek biex tesporta kopja.
+the chosen folder	il-folder magħżul
+the chosen file	il-fajl magħżul
+1 parcel	1 għalqa
+crops, history, bin	uċuħ tar-raba', storja, landa
+No copy yet.	Għad m'hemmx kopja.
+Last copy: 	L-aħħar kopja: 
+The automatic copy of {1} failed. Choose the place again.	Il-kopja awtomatika ta' {1} falliet. Erġa' agħżel il-post.
+Copy now	Ikkopja issa
+Which parcels:	Liema għelieqi:
+Save a copy	Salva kopja
+Export to Google Drive	Esporta għal Google Drive
+Send a copy	Ibgħat kopja
+Automatic copy and reminder	Kopja awtomatika u tfakkira
+Off	Mitfija
+Every 14 days	Kull 14-il jum
+Monthly	Kull xahar
+Every 2 months	Kull xahrejn
+At this interval the app reminds you to export a copy, if the data changed.	F'dan l-intervall l-app tfakkrek tesporta kopja, jekk id-dejta nbidlet.
+Saved in: 	Tiġi salvata f': 
+Choose where it is saved, to start it.	Agħżel fejn tiġi salvata, biex tibda.
+Choose a folder (keeps the last 4)	Agħżel folder (iżomm l-aħħar 4)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Issir meta l-app iġġib it-temp jew tinfetaħ, biss jekk id-dejta nbidlet. Dawn il-kopji jibqgħu fuq it-telefown: kultant ibgħat waħda x'imkien ieħor.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopja minn Google Drive: fit-tieqa li tinfetaħ, tektek ☰ u agħżel Drive.
+Restore from a copy	Irrestawra minn kopja
+Towns and settings too: Export / Import ›	Lokalitajiet u settings ukoll: Esporta / Importa ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Tista' tesporta s-settings tal-app (lokalitajiet, favoriti, għelieqi u preferenzi, dak kollu li rranġajt fuq apparat wieħed) u timportahom faċilment fuq apparat Android ieħor jew meta tibdel it-telefon: ⚙︎ › Għelieqi › ⇄ › Esporta / Importa.

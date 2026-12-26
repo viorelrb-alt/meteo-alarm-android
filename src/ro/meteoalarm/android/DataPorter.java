@@ -27,12 +27,96 @@ final class DataPorter {
 
 	/** True when the result was one of this window's (the file to save to, or the file to import). */
 	boolean result(int code, int res, Intent data) {
+		// v2.360: the folder of the parcels' automatic copies
+		if (code == reqSave + 2) {
+			if (res == Activity.RESULT_OK && data != null && data.getData() != null) {
+				ParcelCopy.place(a, data.getData(), data.getFlags(), true);
+				autoCopy();
+			}
+			return true;
+		}
 		if (code != reqSave && code != reqOpen) return false;
 		if (res == Activity.RESULT_OK && data != null && data.getData() != null) {
 			if (code == reqSave) saveData(data.getData());
 			else openData(data.getData());
 		}
 		return true;
+	}
+
+	// --- v2.360 (Viorel 26.12): the parcels' backup copies ------------------------------------------
+
+	private UiKit kit;
+	private android.widget.FrameLayout root;
+	/** The next Save is a parcels' copy (its name, and it counts as the last copy). */
+	private boolean copying;
+
+	/** The window of the parcels' backup copies, over ROOT. */
+	void backup(UiKit kit, android.widget.FrameLayout root) {
+		this.kit = kit;
+		this.root = root;
+		Log.i(a, "EXPORT", "fereastra Copie de rezervă");
+		ParcelCopy.show(a, kit, root, new ParcelCopy.Host() {
+			public void save() {
+				copying = true;
+				exportSel = ParcelCopy.chosen();
+				start(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json")
+						.putExtra(Intent.EXTRA_TITLE, ParcelCopy.fileName(System.currentTimeMillis())), reqSave);
+			}
+
+			public void share() {
+				exportSel = ParcelCopy.chosen();
+				if (shareData(null)) copySent();
+			}
+
+			public void drive() {
+				exportSel = ParcelCopy.chosen();
+				if (shareData("com.google.android.apps.docs")) copySent();
+			}
+
+			public void folder() {
+				start(new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE), reqSave + 2);
+			}
+
+			public void restore() {
+				start(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), reqOpen);
+			}
+
+			public void all() {
+				open();
+			}
+
+			public void changed() {
+				autoCopy();
+			}
+		});
+	}
+
+	private void start(Intent i, int code) {
+		try {
+			a.startActivityForResult(i, code);
+		} catch (Exception e) {
+			Log.e(a, "EXPORT", "alegere fișier", e);
+			toast(Tr.t("Could not save", "Nu s-a putut salva"));
+		}
+	}
+
+	/** The automatic copy, if due, off the main thread; then the window shows its result. */
+	private void autoCopy() {
+		new Thread(new Runnable() {
+			public void run() {
+				ParcelCopy.run(a.getApplicationContext());
+				a.runOnUiThread(new Runnable() {
+					public void run() {
+						refreshWindow();
+					}
+				});
+			}
+		}).start();
+		refreshWindow();
+	}
+
+	private void refreshWindow() {
+		if (!a.isFinishing() && ParcelCopy.open()) backup(kit, root);
 	}
 
 	private void toast(String t) {
@@ -50,6 +134,7 @@ final class DataPorter {
 
 	/** ⚙︎ › Export / Import (Viorel 2026-11-10): Save or Share this phone's data, or Import a file. */
 	void open() {
+		copying = false;
 		Log.i(a, "EXPORT", "fereastra Export / Import");
 		// v2.140 (Viorel): the app's own matte window, not the phone's dialog.
 		int[] n = Backup.counts(a, null);
@@ -86,7 +171,7 @@ final class DataPorter {
 				for (boolean x : sel.on) on.append(x ? '1' : '0');
 				Log.i(a, "EXPORT", "ales " + on + ", fără " + sel.offTowns.size() + " localități și " + sel.offParcels.size() + " parcele");
 				if (b == 2) {
-					shareData();
+					shareData(null);
 					return;
 				}
 				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json")
@@ -101,9 +186,10 @@ final class DataPorter {
 	}
 
 	/** The file through the phone's share menu: WhatsApp, e-mail, Google Drive, Bluetooth… */
-	private void shareData() {
+	/** With APP, the file goes straight to that app (Google Drive's "save" screen). */
+	private boolean shareData(String app) {
 		java.io.File f = Backup.exportFile(a, exportSel);
-		if (f == null) { toast(Tr.t("Could not save", "Nu s-a putut salva")); return; }
+		if (f == null) { toast(Tr.t("Could not save", "Nu s-a putut salva")); return false; }
 		Log.i(a, "EXPORT", "trimis " + f.getName() + " " + f.length() + " B");
 		android.net.Uri u = ApkProvider.dataUri(f.getName());
 		Intent send = new Intent(Intent.ACTION_SEND).setType("application/json")
@@ -111,20 +197,44 @@ final class DataPorter {
 				.putExtra(Intent.EXTRA_SUBJECT, "Meteo Alarm — " + Tr.t("Export / Import", "Export / Import"))
 				.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
 		send.setClipData(android.content.ClipData.newRawUri(f.getName(), u));
+		if (app != null) {
+			try {
+				a.startActivity(new Intent(send).setPackage(app));
+				Log.i(a, "EXPORT", "export în Google Drive: deschis");
+				return true;
+			} catch (android.content.ActivityNotFoundException e) {
+				Log.i(a, "EXPORT", "aplicația Google Drive lipsește: meniul Trimite");
+				toast(Tr.t("Google Drive is not on this phone", "Google Drive nu e pe acest telefon"), 3000);
+			}
+		}
 		try {
 			a.startActivity(Intent.createChooser(send, Tr.t("Share", "Trimite")));
+			return true;
 		} catch (Exception e) {
 			Log.e(a, "EXPORT", "trimitere", e);
+			return false;
 		}
+	}
+
+	/** The copy was handed to Google Drive or to the share menu. The app does not learn whether it was then saved. */
+	private void copySent() {
+		ParcelCopy.sent(a, exportSel);
+		refreshWindow();
 	}
 
 	private void saveData(android.net.Uri where) {
 		try {
+			String text = Backup.export(a, exportSel);
 			java.io.OutputStream out = a.getContentResolver().openOutputStream(where);
-			out.write(Backup.export(a, exportSel).getBytes("UTF-8"));
+			out.write(text.getBytes("UTF-8"));
 			out.close();
 			Log.i(a, "EXPORT", "salvat pe telefon");
-			toast(Tr.t("Saved: ", "Salvată: ") + Backup.fileName(), 2500);
+			ParcelCopy.sent(a, exportSel);
+			if (copying) {
+				copying = false;
+				toast(Tr.t("The copy is saved", "Copia e salvată"), 2500);
+				refreshWindow();
+			} else toast(Tr.t("Saved: ", "Salvată: ") + Backup.fileName(), 2500);
 		} catch (Exception e) {
 			Log.e(a, "EXPORT", "salvare", e);
 			toast(Tr.t("Could not save", "Nu s-a putut salva"));

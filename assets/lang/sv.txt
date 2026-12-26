@@ -2697,3 +2697,72 @@ Mid-season	Medeltidig
 Late	Sen
 Early ripens sooner, late later (an estimate).	Tidiga mognar före, sena senare (uppskattning).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Pennan › Mognad: tidig, medeltidig eller sen. Skördeuppskattningen använder också skiftets egna temperaturer för en månad med minst 20 sparade dagar.
+Active substance (optional)	Verksamt ämne (valfritt)
+from the label	från etiketten
+Seasons ›	Säsonger ›
+1 treatment	1 behandling
+treatments	behandlingar
+Seasons · 	Säsonger · 
+Comparison appears after the second harvest.	Jämförelsen visas efter andra skörden.
+Tick two seasons, then Compare.	Markera två säsonger och tryck Jämför.
+yield unknown	skörd okänd
+harvested 	skördat 
+no sowing date	utan sådatum
+irrigated 	bevattnat 
+incomplete data: weather kept for {1} of {2} days	ofullständiga data: väder sparat för {1} av {2} dagar
+Compare	Jämför
+not ticked	inte markerad
+Compare seasons	Jämför säsonger
+Yield, t/ha	Skörd, t/ha
+Rain, mm	Regn, mm
+Irrigation, mm	Bevattning, mm
+Treatments	Behandlingar
+Days	Dagar
+? = no sowing date saved for that harvest.	? = inget sådatum sparat för den skörden.
+~ = incomplete data: not all the days have weather kept.	~ = ofullständiga data: väder är inte sparat för alla dagar.
+‹ Seasons	‹ Säsonger
+Google Drive is not on this phone	Google Drive finns inte på den här telefonen
+The copy is saved	Kopian är sparad
+Backup copy	Säkerhetskopia
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: säkerhetskopia av skiften, för hand eller automatiskt, och Export / Import.
+Backup late	Kopian är försenad
+Back up your parcels	Säkra dina skiften
+Data not saved. Tap to export	Data ej sparad. Tryck
+Tap to export	Tryck för att exportera
+Update available: 	Uppdatering finns: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och återställning. I samma fönster flyttar Export / Import även orter och inställningar.
+Active substance (optional) goes into the treatment register of the PDF.	Verksamt ämne (valfritt) tas med i behandlingsjournalen i PDF:en.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historiken visar Säsonger varje skörd med regn, graddagar, bevattning och behandlingar och jämför två.
+Backup copy, Export / Import	Säkerhetskopia, Export / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På sidan Skiften, ⇄ överst. Säkerhetskopia: Spara, Exportera till Google Drive eller Skicka; automatiskt var 14:e dag, varje månad eller varannan månad i en mapp (de 4 senaste behålls). Har data ändrats utan att exporteras påminner en avisering och en ruta överst i ⚙︎ (orange, senare röd). Export / Import flyttar även orter och inställningar.
+The automatic backup copy failed ›	Den automatiska kopian misslyckades ›
+Spray at any hour of the next 24 h	Spruta när som helst de kommande 24 h
+Spray with care at any hour of the next 24 h	Spruta försiktigt när som helst de kommande 24 h
+Backup copy of the parcels	Säkerhetskopia av skiftena
+Your parcels changed. Tap to export a copy.	Dina skiften har ändrats. Tryck för att exportera en kopia.
+the chosen folder	den valda mappen
+the chosen file	den valda filen
+1 parcel	1 skifte
+crops, history, bin	grödor, historik, papperskorg
+No copy yet.	Ingen kopia än.
+Last copy: 	Senaste kopia: 
+The automatic copy of {1} failed. Choose the place again.	Den automatiska kopian från {1} misslyckades. Välj platsen igen.
+Copy now	Kopiera nu
+Which parcels:	Vilka skiften:
+Save a copy	Spara en kopia
+Export to Google Drive	Exportera till Google Drive
+Send a copy	Skicka en kopia
+Automatic copy and reminder	Automatisk kopia och påminnelse
+Off	Av
+Every 14 days	Var 14:e dag
+Monthly	Varje månad
+Every 2 months	Varannan månad
+At this interval the app reminds you to export a copy, if the data changed.	Med det här intervallet påminner appen dig att exportera en kopia om data har ändrats.
+Saved in: 	Sparas i: 
+Choose where it is saved, to start it.	Välj var den sparas så att den startar.
+Choose a folder (keeps the last 4)	Välj en mapp (behåller de 4 senaste)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Görs när appen hämtar väder eller öppnas, bara om data ändrats. De här kopiorna stannar i telefonen: skicka en någon annanstans då och då.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	En kopia från Google Drive: tryck på ☰ i fönstret och välj Drive.
+Restore from a copy	Återställ från en kopia
+Towns and settings too: Export / Import ›	Även orter och inställningar: Export / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Du kan exportera appens inställningar (orter, favoriter, skiften och preferenser, allt du har ställt in på en enhet) och enkelt importera dem på en andra Android-enhet eller när du byter telefon: ⚙︎ › Skiften › ⇄ › Export / Import.

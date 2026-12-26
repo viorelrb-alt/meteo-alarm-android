@@ -2814,3 +2814,72 @@ Mid-season	Media
 Late	Tardía
 Early ripens sooner, late later (an estimate).	La temprana madura antes, la tardía después (estimación).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Lápiz › Madurez: temprana, media o tardía. La estimación de cosecha usa también las temperaturas de la parcela en un mes con al menos 20 días guardados.
+Active substance (optional)	Sustancia activa (opcional)
+from the label	de la etiqueta
+Seasons ›	Temporadas ›
+1 treatment	1 tratamiento
+treatments	tratamientos
+Seasons · 	Temporadas · 
+Comparison appears after the second harvest.	La comparación aparece tras la segunda cosecha.
+Tick two seasons, then Compare.	Marca dos temporadas y luego Comparar.
+yield unknown	rendimiento desconocido
+harvested 	cosechado 
+no sowing date	sin fecha de siembra
+irrigated 	regado 
+incomplete data: weather kept for {1} of {2} days	datos incompletos: tiempo guardado de {1} de {2} días
+Compare	Comparar
+not ticked	sin marcar
+Compare seasons	Comparar temporadas
+Yield, t/ha	Rendimiento, t/ha
+Rain, mm	Lluvia, mm
+Irrigation, mm	Riego, mm
+Treatments	Tratamientos
+Days	Días
+? = no sowing date saved for that harvest.	? = no hay fecha de siembra guardada para esa cosecha.
+~ = incomplete data: not all the days have weather kept.	~ = datos incompletos: no hay tiempo guardado de todos los días.
+‹ Seasons	‹ Temporadas
+Google Drive is not on this phone	Google Drive no está en este teléfono
+The copy is saved	La copia está guardada
+Backup copy	Copia de seguridad
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: copia de seguridad de las parcelas, a mano o automática, y Exportar / Importar.
+Backup late	Copia atrasada
+Back up your parcels	Haz copia de tus parcelas
+Data not saved. Tap to export	Datos sin guardar. Toca
+Tap to export	Toca para exportar
+Update available: 	Actualización disponible: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Copia de seguridad: de las parcelas y su historial, a mano o automática (cada 14 días, mensual, cada 2 meses), y restauración. En la misma ventana, Exportar / Importar mueve también localidades y ajustes.
+Active substance (optional) goes into the treatment register of the PDF.	La sustancia activa (opcional) va al registro de tratamientos del PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	En el historial, Temporadas muestra cada cosecha con su lluvia, grados-día, riego y tratamientos, y compara dos.
+Backup copy, Export / Import	Copia de seguridad, Exportar / Importar
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	En la página Parcelas, ⇄ arriba. Copia de seguridad: Guardar, Exportar a Google Drive o Enviar; automática cada 14 días, mensual o cada 2 meses en una carpeta (se guardan las 4 últimas). Si los datos cambiaron y no se exportaron, una notificación y un recuadro arriba en ⚙︎ lo recuerdan (naranja, luego rojo). Exportar / Importar mueve también localidades y ajustes.
+The automatic backup copy failed ›	La copia automática ha fallado ›
+Spray at any hour of the next 24 h	Pulverizar a cualquier hora de las próximas 24 h
+Spray with care at any hour of the next 24 h	Pulverizar con cuidado a cualquier hora de las próximas 24 h
+Backup copy of the parcels	Copia de seguridad de las parcelas
+Your parcels changed. Tap to export a copy.	Tus parcelas han cambiado. Toca para exportar una copia.
+the chosen folder	la carpeta elegida
+the chosen file	el archivo elegido
+1 parcel	1 parcela
+crops, history, bin	cultivos, historial, papelera
+No copy yet.	Aún no hay copia.
+Last copy: 	Última copia: 
+The automatic copy of {1} failed. Choose the place again.	La copia automática del {1} falló. Elige de nuevo el lugar.
+Copy now	Copiar ahora
+Which parcels:	Qué parcelas:
+Save a copy	Guardar una copia
+Export to Google Drive	Exportar a Google Drive
+Send a copy	Enviar una copia
+Automatic copy and reminder	Copia automática y recordatorio
+Off	Desactivada
+Every 14 days	Cada 14 días
+Monthly	Mensual
+Every 2 months	Cada 2 meses
+At this interval the app reminds you to export a copy, if the data changed.	Con este intervalo la app te recuerda exportar una copia si los datos cambiaron.
+Saved in: 	Se guarda en: 
+Choose where it is saved, to start it.	Elige dónde se guarda para que empiece.
+Choose a folder (keeps the last 4)	Elegir una carpeta (guarda las 4 últimas)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Se hace cuando la app trae el tiempo o se abre, solo si los datos cambiaron. Estas copias se quedan en el teléfono: envía una a otro sitio de vez en cuando.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Una copia de Google Drive: en la ventana que se abre, toca ☰ y elige Drive.
+Restore from a copy	Restaurar desde una copia
+Towns and settings too: Export / Import ›	También localidades y ajustes: Exportar / Importar ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Puedes exportar los ajustes de la app (localidades, favoritos, parcelas y preferencias, todo lo que configuraste en un dispositivo) e importarlos fácilmente en un segundo dispositivo Android o al cambiar de teléfono: ⚙︎ › Parcelas › ⇄ › Exportar / Importar.

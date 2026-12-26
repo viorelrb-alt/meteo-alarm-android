@@ -1,5 +1,9 @@
-Nuvarande version: v.2.359 · 26.12.2026
+Nuvarande version: v.2.360 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Säsonger|Skiftets skördar med regn, bevattning och behandlingar; jämför två.
+»@parcel Säkerhetskopia|Av skiftena, för hand eller automatiskt, med export till Google Drive.
+»@info Påminnelse om kopia|Avisering och färgad ruta i ⚙︎.
+»@parcel Verksamt ämne|Nytt fält vid behandling, med i PDF:en.
 »@parcel Skördeuppskattning|Sortens mognad (tidig, medel, sen) och skiftets egna temperaturer.
 »@parcel Skiftesvarningar|Under ⚙︎ › Varningar: avisering vid hög sjukdomsrisk och när karenstiden tar slut.
 »@parcel Sprutjournal|PDF-rapporten från Statistik slutar med skiftets alla behandlingar.

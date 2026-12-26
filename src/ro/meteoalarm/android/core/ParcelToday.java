@@ -42,7 +42,7 @@ public final class ParcelToday {
 				else {
 					boolean later = !d.dateOf(w[0]).equals(today);
 					hours = (later ? Tr.t("tomorrow ", "mâine ") : "") + Texts.clock(d.hourOf(w[0]), clk12) + "–"
-							+ (d.dateOf(end).equals(d.dateOf(w[0])) || later ? "" : Tr.t("tomorrow ", "mâine ")) + Texts.clock(d.hourOf(end), clk12);
+							+ (d.dateOf(end).equals(d.dateOf(w[0])) || later ? "" : Tr.t("tomorrow ", "mâine ")) + Texts.clock(Agro.windowEnd(d, w), clk12);
 				}
 				add(b, (lv == 0 ? Tr.t("Spray good {1}", "Stropire bună {1}") : Tr.t("Spray only with care {1}", "Stropire doar cu grijă {1}")).replace("{1}", hours));
 				level = Math.max(level, lv);

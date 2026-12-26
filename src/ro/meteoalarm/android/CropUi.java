@@ -735,6 +735,9 @@ final class CropUi {
 			products.addView(ub, 0);
 			c.addView(products, k.lp(-1, -2, 8));
 		}
+		// v2.360: the active substance, from the label; the treatment register of the PDF prints it after the product
+		final EditText subst = k.field(c, Tr.t("Active substance (optional)", "Substanță activă (opțional)"), old != null ? old.get("subst") : "", Tr.t("from the label", "de pe etichetă"), false);
+		subst.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		final String[] typeKeys = { "fungicide", "insecticide", "herbicide", "foliar" };
 		final String[] typeNames = { Tr.t("Fungicide", "Fungicid"), Tr.t("Insecticide", "Insecticid"), Tr.t("Herbicide", "Erbicid"), Tr.t("Foliar", "Foliar") };
 		final int[] type = { old != null ? java.util.Arrays.asList(typeKeys).indexOf(old.get("type")) : -1 };
@@ -810,7 +813,7 @@ final class CropUi {
 				e.time = time[0];
 				e.where = where[0];
 				e.f.clear();
-				e.put("product", pr).put("type", type[0] >= 0 ? typeKeys[type[0]] : "").put("dose", UiKit.num(dose));
+				e.put("product", pr).put("subst", subst.getText().toString().trim()).put("type", type[0] >= 0 ? typeKeys[type[0]] : "").put("dose", UiKit.num(dose));
 				if (!Double.isNaN(UiKit.num(dose))) e.put("unit", kg[0] ? "kg/ha" : "l/ha");
 				String v = verdict.getTag() instanceof String ? (String) verdict.getTag() : "";
 				e.put("wx", v);
@@ -1130,6 +1133,14 @@ final class CropUi {
 		sheet = k.new Sheet(root, "history", Tr.t("History · ", "Istoric · ") + p.name);
 		LinearLayout c = k.col();
 		List<Crops.Ev> evs = CropStore.events(a, p.id);
+		// v2.360 (plan phase 9): the harvested crops, one season each
+		TextView seasons = link(Tr.t("Seasons ›", "Sezoane ›"), new Runnable() {
+			public void run() {
+				seasons(p, new ArrayList<Integer>());
+			}
+		});
+		seasons.setTag(Columns.KEEP);
+		c.addView(seasons);
 		String year = "";
 		LinearLayout box = null;
 		for (int i = evs.size() - 1; i >= 0; i--) {
@@ -1176,5 +1187,218 @@ final class CropUi {
 		c.addView(k.text(Tr.t("A tap on a record changes its date or values, or deletes it.", "O atingere pe o înregistrare îi schimbă data sau valorile, sau o șterge."), 12.5f, k.dim, false), k.lp(-1, -2, 10));
 		Log.i(a, "FERMIER", "istoricul parcelei " + p.name + " (" + evs.size() + " fapte)");
 		sheet.show(c);
+	}
+
+	// --- The seasons (plan phase 9, v2.360) -------------------------------------------------------
+
+	/** A text button as "All the history ›". */
+	private TextView link(String text, final Runnable run) {
+		TextView t = k.text(text, 15, k.accent, true);
+		t.setGravity(Gravity.CENTER);
+		t.setMinHeight(k.px(48));
+		t.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				run.run();
+			}
+		});
+		return t;
+	}
+
+	/** The amber and the red and green that read as text on both themes. */
+	private int amber() {
+		return k.dark ? k.warnO : 0xFF9A4D00;
+	}
+
+	/** "11.09.2025" (or "9/11/2025" in English). */
+	private String full(String iso) {
+		return iso.length() != 10 ? "" : dm(iso) + (Tr.lang().equals("us") ? "/" : ".") + iso.substring(0, 4);
+	}
+
+	private static String cropName(Crops.Season s) {
+		Agro.Crop c = s.agro();
+		return c != null ? c.name() : Tr.t("Crop", "Cultură");
+	}
+
+	private String seasonTitle(Parcels.Parcel p, Crops.Season s) {
+		return s.harvest.substring(0, 4) + " · " + cropName(s) + (s.variety.length() > 0 ? " · " + s.variety : "")
+				+ (s.where.length() > 0 ? " · " + Crops.code(p.name, s.where.charAt(0), true) : "");
+	}
+
+	private static String treats(int n) {
+		return n == 1 ? Tr.t("1 treatment", "1 tratament") : n + " " + Tr.t("treatments", "tratamente");
+	}
+
+	/** "~340" when the season's days are not all but known, "?" when nothing is known. */
+	private static String weatherNum(Crops.Season s, double v) {
+		return Double.isNaN(v) ? "?" : (s.complete() ? "" : "~") + Math.round(v);
+	}
+
+	/** All the seasons of parcel P; PICKED (positions in the list, the first picked first) are compared. */
+	void seasons(final Parcels.Parcel p, final List<Integer> picked) {
+		closeSheet();
+		final List<Crops.Season> list = Crops.seasons(CropStore.events(a, p.id), CropStore.days(a, p.id));
+		sheet = k.new Sheet(root, "history", Tr.t("Seasons · ", "Sezoane · ") + p.name);
+		LinearLayout c = k.col();
+		if (list.size() < 2) {
+			TextView none = k.text(Tr.t("Comparison appears after the second harvest.", "Compararea apare după a doua recoltă."), 15, k.ink, false);
+			none.setTag(Columns.KEEP);
+			c.addView(none, k.lp(-1, -2, 4));
+		} else {
+			TextView how = k.text(Tr.t("Tick two seasons, then Compare.", "Bifează două sezoane, apoi Compară."), 14, k.dim, false);
+			how.setTag(Columns.KEEP);
+			c.addView(how, k.lp(-1, -2, 4));
+		}
+		final List<LinearLayout> cards = new ArrayList<LinearLayout>();
+		final List<TextView> ticks = new ArrayList<TextView>();
+		final Runnable[] show = new Runnable[1];
+		for (int i = 0; i < list.size(); i++) {
+			final Crops.Season s = list.get(i);
+			final LinearLayout card = k.cardBox();
+			LinearLayout top = k.row();
+			final TextView title = k.text(seasonTitle(p, s), 16, k.ink, true);
+			top.addView(title, k.weight(0));
+			if (list.size() > 1) {
+				TextView tick = k.text("", 17, k.onAcc, true);
+				tick.setGravity(Gravity.CENTER);
+				ticks.add(tick);
+				LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(k.px(28), k.px(28));
+				l.leftMargin = k.px(8);
+				top.addView(tick, l);
+			}
+			card.addView(top);
+			String yield = Double.isNaN(s.tha) ? Tr.t("yield unknown", "producție necunoscută") : n1(s.tha) + " t/ha" + (Double.isNaN(s.t) ? "" : " · " + n1(s.t) + " t");
+			card.addView(k.text(yield + (Double.isNaN(s.ha) ? "" : " · " + ha(s.ha)), 14.5f, k.ink, false), k.lp(-1, -2, 4));
+			if (s.sow.length() == 0) {
+				card.addView(k.text(Tr.t("harvested ", "recoltat ") + full(s.harvest) + " · " + Tr.t("no sowing date", "fără dată de semănat"), 13.5f, k.dim, false), k.lp(-1, -2, 4));
+			} else {
+				card.addView(k.text(Tr.t("sown ", "semănat ") + full(s.sow) + " → " + Tr.t("harvested ", "recoltat ") + full(s.harvest) + " (" + s.days + " " + Tr.t("days", "zile") + ")", 13.5f, k.dim, false), k.lp(-1, -2, 4));
+				card.addView(k.text(treats(s.treats) + " · " + Tr.t("irrigated ", "irigat ") + Math.round(s.irrig) + " mm · " + Tr.t("rain ", "ploaie ")
+						+ weatherNum(s, s.rain) + " mm · " + weatherNum(s, s.gdd) + " GDD", 13.5f, k.ink, false), k.lp(-1, -2, 4));
+				if (s.products.size() > 0) card.addView(k.text(android.text.TextUtils.join(", ", s.products), 13, k.dim, false), k.lp(-1, -2, 2));
+				if (!s.complete()) card.addView(k.text(Tr.t("incomplete data: weather kept for {1} of {2} days", "date incomplete: vremea păstrată pentru {1} din {2} zile")
+						.replace("{1}", String.valueOf(s.known)).replace("{2}", String.valueOf(s.days)), 13, amber(), true), k.lp(-1, -2, 4));
+			}
+			cards.add(card);
+			if (list.size() > 1) {
+				final int at = i;
+				card.setFocusable(true);
+				card.setOnClickListener(new View.OnClickListener() {
+					public void onClick(View v) {
+						if (!picked.remove(Integer.valueOf(at))) {
+							if (picked.size() == 2) picked.remove(0);
+							picked.add(at);
+						}
+						show[0].run();
+					}
+				});
+			}
+			c.addView(card, k.lp(-1, -2, 8));
+		}
+		if (list.size() > 1) {
+			sheet.buttons(c, Tr.t("Compare", "Compară"), new Runnable() {
+				public void run() {
+					if (picked.size() == 2) compare(p, picked);
+					else android.widget.Toast.makeText(a, Tr.t("Tick two seasons, then Compare.", "Bifează două sezoane, apoi Compară."), android.widget.Toast.LENGTH_SHORT).show();
+				}
+			});
+			final TextView go = sheet.saveButton();
+			show[0] = new Runnable() {
+				public void run() {
+					for (int i = 0; i < cards.size(); i++) {
+						boolean on = picked.contains(i);
+						android.graphics.drawable.GradientDrawable bg = k.round(k.card, k.px(16), on ? 0 : k.edge);
+						if (on) bg.setStroke(k.px(2), k.accent);
+						cards.get(i).setBackground(bg);
+						ticks.get(i).setText(on ? "✓" : "");
+						android.graphics.drawable.GradientDrawable box = k.round(on ? k.accent : k.card, k.px(8), 0);
+						if (!on) box.setStroke(k.px(2), k.dim);
+						ticks.get(i).setBackground(box);
+						cards.get(i).setSelected(on);
+						if (android.os.Build.VERSION.SDK_INT >= 30) cards.get(i).setStateDescription(on ? Tr.t("ticked", "bifat") : Tr.t("not ticked", "nebifat"));
+					}
+					go.setAlpha(picked.size() == 2 ? 1f : 0.45f);
+				}
+			};
+			show[0].run();
+		}
+		Log.i(a, "FERMIER", "sezoanele parcelei " + p.name + " (" + list.size() + ")");
+		sheet.show(c);
+	}
+
+	/** Two of the seasons side by side: the earlier at the left (A), the later at the right (B) with the change from A. */
+	private void compare(final Parcels.Parcel p, final List<Integer> picked) {
+		closeSheet();
+		List<Crops.Season> list = Crops.seasons(CropStore.events(a, p.id), CropStore.days(a, p.id));
+		// the list is newest first: the larger position is the earlier season
+		final Crops.Season x = list.get(Math.max(picked.get(0), picked.get(1))), y = list.get(Math.min(picked.get(0), picked.get(1)));
+		sheet = k.new Sheet(root, "history", Tr.t("Compare seasons", "Compară sezoanele"));
+		LinearLayout c = k.col();
+		LinearLayout t = k.cardBox();
+		t.setPadding(k.px(12), k.px(6), k.px(12), k.px(6));
+		t.addView(tableRow("", seasonTitle(p, x), seasonTitle(p, y), "", k.ink, true));
+		boolean wx = x.sow.length() > 0, wy = y.sow.length() > 0;
+		compareRow(t, Tr.t("Yield, t/ha", "Producție, t/ha"), n1(x.tha), n1(y.tha), x.tha, y.tha, true);
+		compareRow(t, Tr.t("Rain, mm", "Ploaie, mm"), weatherNum(x, x.rain), weatherNum(y, y.rain), x.rain, y.rain, false);
+		compareRow(t, "GDD", weatherNum(x, x.gdd), weatherNum(y, y.gdd), x.gdd, y.gdd, false);
+		compareRow(t, Tr.t("Irrigation, mm", "Irigare, mm"), wx ? String.valueOf(Math.round(x.irrig)) : "?", wy ? String.valueOf(Math.round(y.irrig)) : "?",
+				wx ? x.irrig : Double.NaN, wy ? y.irrig : Double.NaN, false);
+		compareRow(t, Tr.t("Treatments", "Tratamente"), wx ? String.valueOf(x.treats) : "?", wy ? String.valueOf(y.treats) : "?",
+				wx ? x.treats : Double.NaN, wy ? y.treats : Double.NaN, false);
+		compareRow(t, Tr.t("Days", "Zile"), wx ? String.valueOf(x.days) : "?", wy ? String.valueOf(y.days) : "?", Double.NaN, Double.NaN, false);
+		t.setTag(Columns.KEEP);
+		c.addView(t, k.lp(-1, -2, 4));
+		if (!wx || !wy) c.addView(k.text(Tr.t("? = no sowing date saved for that harvest.", "? = recolta aceea nu are data semănatului."), 13, k.dim, false), k.lp(-1, -2, 8));
+		if (wx && !x.complete() || wy && !y.complete()) c.addView(k.text(Tr.t("~ = incomplete data: not all the days have weather kept.", "~ = date incomplete: nu toate zilele au vremea păstrată."), 13, amber(), true), k.lp(-1, -2, 8));
+		c.addView(link(Tr.t("‹ Seasons", "‹ Sezoane"), new Runnable() {
+			public void run() {
+				seasons(p, picked);
+			}
+		}), k.lp(-1, -2, 4));
+		Log.i(a, "FERMIER", "compar două sezoane pe " + p.name + ": " + x.harvest + " și " + y.harvest);
+		sheet.show(c);
+	}
+
+	/** One indicator: its two values and, where both are numbers, the change in percent (green or red for the yield). */
+	private void compareRow(LinearLayout into, String name, String a1, String b1, double va, double vb, boolean yield) {
+		String d = "";
+		int col = k.dim;
+		if (!Double.isNaN(va) && !Double.isNaN(vb) && va != 0) {
+			long pc = Math.round((vb - va) / Math.abs(va) * 100);
+			d = (pc > 0 ? "+" : "") + pc + "%";
+			if (yield && pc != 0) col = pc > 0 ? k.good : k.dark ? k.warnR : 0xFFB3261E;
+		}
+		into.addView(rule());
+		View r = tableRow(name, a1, b1, d, col, false);
+		r.setContentDescription(name + ": " + a1 + ", " + b1 + (d.length() > 0 ? ", " + d : ""));
+		into.addView(r);
+	}
+
+	private View tableRow(String name, String first, String second, String change, int changeColor, boolean head) {
+		LinearLayout r = k.row();
+		r.setPadding(0, k.px(8), 0, k.px(8));
+		// the names of the rows keep their words whole: a smaller size when one does not fit
+		FitText n = new FitText(a, 2, 0.65f);
+		TextView like = k.text(name, 13.5f, k.dim, false);
+		n.setText(name);
+		n.setTextColor(k.dim);
+		n.setTypeface(like.getTypeface());
+		n.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, like.getTextSize());
+		r.addView(n, new LinearLayout.LayoutParams(0, -2, 1f));
+		TextView l = k.text(first, head ? 13.5f : 16, k.ink, true);
+		l.setGravity(Gravity.CENTER);
+		l.setPadding(k.px(3), 0, k.px(3), 0);
+		r.addView(l, new LinearLayout.LayoutParams(0, -2, 1f));
+		LinearLayout right = k.col();
+		right.setPadding(k.px(3), 0, k.px(3), 0);
+		TextView v = k.text(second, head ? 13.5f : 16, k.ink, true);
+		v.setGravity(Gravity.CENTER);
+		right.addView(v, k.lp(-1, -2, 0));
+		if (change.length() > 0) {
+			TextView ch = k.text(change, 13, changeColor, true);
+			ch.setGravity(Gravity.CENTER);
+			right.addView(ch, k.lp(-1, -2, 0));
+		}
+		r.addView(right, new LinearLayout.LayoutParams(0, -2, 1f));
+		return r;
 	}
 }

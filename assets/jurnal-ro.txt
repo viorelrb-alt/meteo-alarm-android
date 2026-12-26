@@ -1,5 +1,9 @@
-Versiunea curentă: v.2.359 · 26.12.2026
+Versiunea curentă: v.2.360 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Sezoane|Recoltele parcelei, cu ploaie, irigare și tratamente; compari două.
+»@parcel Copie de rezervă|A parcelelor, manuală sau automată, cu export în Google Drive.
+»@info Amintire pentru copie|Notificare și casetă colorată în ⚙︎.
+»@parcel Substanță activă|Câmp nou la tratament, tipărit în PDF.
 »@parcel Estimare recoltă|Maturitatea soiului (timpurie, semitimpurie, tardivă) și temperaturile parcelei.
 »@parcel Alerte pentru parcele|Din ⚙︎ › Alerte: notificare la risc mare de boală și la sfârșitul timpului de pauză.
 »@parcel Registru tratamente|Raportul PDF din Statistici se încheie cu toate tratamentele parcelei.

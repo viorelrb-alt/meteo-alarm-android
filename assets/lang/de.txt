@@ -2697,3 +2697,72 @@ Mid-season	Mittelfrüh
 Late	Spät
 Early ripens sooner, late later (an estimate).	Frühe Sorten reifen eher, späte später (Schätzung).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Stift › Reife: früh, mittelfrüh oder spät. Die Ernteschätzung nutzt auch die Temperaturen der Parzelle für einen Monat mit mindestens 20 gespeicherten Tagen.
+Active substance (optional)	Wirkstoff (optional)
+from the label	vom Etikett
+Seasons ›	Saisons ›
+1 treatment	1 Behandlung
+treatments	Behandlungen
+Seasons · 	Saisons · 
+Comparison appears after the second harvest.	Der Vergleich erscheint nach der zweiten Ernte.
+Tick two seasons, then Compare.	Zwei Saisons ankreuzen, dann Vergleichen.
+yield unknown	Ertrag unbekannt
+harvested 	geerntet 
+no sowing date	ohne Saatdatum
+irrigated 	bewässert 
+incomplete data: weather kept for {1} of {2} days	unvollständige Daten: Wetter für {1} von {2} Tagen gespeichert
+Compare	Vergleichen
+not ticked	nicht angekreuzt
+Compare seasons	Saisons vergleichen
+Yield, t/ha	Ertrag, t/ha
+Rain, mm	Regen, mm
+Irrigation, mm	Bewässerung, mm
+Treatments	Behandlungen
+Days	Tage
+? = no sowing date saved for that harvest.	? = für diese Ernte ist kein Saatdatum gespeichert.
+~ = incomplete data: not all the days have weather kept.	~ = unvollständige Daten: nicht für alle Tage ist Wetter gespeichert.
+‹ Seasons	‹ Saisons
+Google Drive is not on this phone	Google Drive ist nicht auf diesem Telefon
+The copy is saved	Die Kopie ist gespeichert
+Backup copy	Sicherungskopie
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: eine Sicherungskopie der Parzellen, von Hand oder automatisch, und Export / Import.
+Backup late	Kopie überfällig
+Back up your parcels	Parzellen sichern
+Data not saved. Tap to export	Daten nicht gesichert. Antippen
+Tap to export	Zum Export antippen
+Update available: 	Update verfügbar: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Sicherungskopie: der Parzellen und ihres Verlaufs, von Hand oder automatisch (alle 14 Tage, monatlich, alle 2 Monate), und Wiederherstellung. Im selben Fenster überträgt Export / Import auch Orte und Einstellungen.
+Active substance (optional) goes into the treatment register of the PDF.	Der Wirkstoff (optional) kommt in das Behandlungsregister der PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Im Verlauf zeigt Saisons jede Ernte mit Regen, Gradtagen, Bewässerung und Behandlungen und vergleicht zwei davon.
+Backup copy, Export / Import	Sicherungskopie, Export / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Auf der Seite Parzellen oben ⇄. Sicherungskopie: Speichern, nach Google Drive exportieren oder Senden; automatisch alle 14 Tage, monatlich oder alle 2 Monate in einen Ordner (die letzten 4 bleiben). Wurden Daten geändert und nicht exportiert, erinnern eine Benachrichtigung und ein Kasten oben in ⚙︎ (orange, später rot). Export / Import überträgt auch Orte und Einstellungen.
+The automatic backup copy failed ›	Die automatische Sicherung ist fehlgeschlagen ›
+Spray at any hour of the next 24 h	Spritzen zu jeder Stunde der nächsten 24 h
+Spray with care at any hour of the next 24 h	Vorsichtig spritzen zu jeder Stunde der nächsten 24 h
+Backup copy of the parcels	Sicherungskopie der Parzellen
+Your parcels changed. Tap to export a copy.	Deine Parzellen haben sich geändert. Antippen, um eine Kopie zu exportieren.
+the chosen folder	der gewählte Ordner
+the chosen file	die gewählte Datei
+1 parcel	1 Parzelle
+crops, history, bin	Kulturen, Verlauf, Papierkorb
+No copy yet.	Noch keine Kopie.
+Last copy: 	Letzte Kopie: 
+The automatic copy of {1} failed. Choose the place again.	Die automatische Kopie vom {1} ist fehlgeschlagen. Wähle den Ort neu.
+Copy now	Jetzt sichern
+Which parcels:	Welche Parzellen:
+Save a copy	Kopie speichern
+Export to Google Drive	Nach Google Drive exportieren
+Send a copy	Kopie senden
+Automatic copy and reminder	Automatische Kopie und Erinnerung
+Off	Aus
+Every 14 days	Alle 14 Tage
+Monthly	Monatlich
+Every 2 months	Alle 2 Monate
+At this interval the app reminds you to export a copy, if the data changed.	In diesem Abstand erinnert dich die App, eine Kopie zu exportieren, wenn sich die Daten geändert haben.
+Saved in: 	Gespeichert in: 
+Choose where it is saved, to start it.	Wähle den Speicherort, damit sie startet.
+Choose a folder (keeps the last 4)	Ordner wählen (behält die letzten 4)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Wird erstellt, wenn die App neues Wetter holt oder geöffnet wird, nur bei geänderten Daten. Diese Kopien bleiben auf dem Telefon: schicke ab und zu eine woandershin.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Eine Kopie aus Google Drive: im geöffneten Fenster ☰ antippen und Drive wählen.
+Restore from a copy	Aus Kopie wiederherstellen
+Towns and settings too: Export / Import ›	Auch Orte und Einstellungen: Export / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Du kannst deine App-Einstellungen exportieren (Orte, Favoriten, Parzellen und Vorlieben, alles, was du auf einem Gerät eingerichtet hast) und sie einfach auf ein zweites Android-Gerät oder ein neues Telefon importieren: ⚙︎ › Parzellen › ⇄ › Export / Import.

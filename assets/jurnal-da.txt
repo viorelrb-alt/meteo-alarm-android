@@ -1,5 +1,9 @@
-Nuværende version: v.2.359 · 26.12.2026
+Nuværende version: v.2.360 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Sæsoner|Markens høster med regn, vanding og behandlinger; sammenlign to.
+»@parcel Sikkerhedskopi|Af markerne, manuelt eller automatisk, med eksport til Google Drev.
+»@info Påmindelse om kopi|Notifikation og farvet boks i ⚙︎.
+»@parcel Aktivstof|Nyt felt ved behandling, med i PDF'en.
 »@parcel Høstskøn|Sortens modning (tidlig, middel, sen) og parcellens egne temperaturer.
 »@parcel Varsler for marker|Under ⚙︎ › Advarsler: besked ved høj sygdomsrisiko og når sprøjtefristen udløber.
 »@parcel Sprøjtejournal|PDF-rapporten fra Statistik slutter med alle markens behandlinger.

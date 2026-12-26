@@ -198,6 +198,7 @@ public final class FarmActivity extends Activity {
 			} else showStats(id);
 			return;
 		}
+		boolean wantCopy = "backup".equals(entry);
 		entry = null;
 		Log.i(this, "FERMIER", "pagina Parcele deschisă (" + Parcels.all(this).size() + " parcele)");
 		// v5.50 (Viorel): the farmer's "+" tab opens the new parcel's box at once.
@@ -208,6 +209,7 @@ public final class FarmActivity extends Activity {
 			centerMe = false;
 			locate();
 		} else home();
+		if (wantCopy) porter().backup(kit(), root);
 	}
 
 	private DemoPage demo;
@@ -255,8 +257,8 @@ public final class FarmActivity extends Activity {
 				l.add(step(Tr.t("Bin", "Coș de gunoi"), Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."), "bin"));
 				l.add(step(Tr.t("Edit", "Editează"), Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.",
 						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos."), "move"));
-				l.add(step(Tr.t("Export / Import", "Export / Import"), Tr.t("Moves your towns, favourites, parcels and settings to another device through a file.",
-						"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), "transfer"));
+				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.",
+						"⇄: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
 			}
 		} else if (screen.equals("pedit")) {
 			l.add(step(Tr.t("Name", "Nume"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.", "Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name"));
@@ -405,6 +407,7 @@ public final class FarmActivity extends Activity {
 		if (screen.equals("list") && closeNew()) return;
 		// v2.280: the parcels' map goes back to the list of parcels; the list closes the page.
 		if (screen.equals("plist")) {
+			if (ParcelCopy.closeSheet()) return;
 			if (plist != null && plist.back()) return;
 			super.onBackPressed();
 			return;
@@ -507,7 +510,7 @@ public final class FarmActivity extends Activity {
 			}
 
 			public void porter() {
-				FarmActivity.this.porter().open();
+				FarmActivity.this.porter().backup(kit(), root);
 			}
 
 			public void edit(long id) {
@@ -1759,6 +1762,13 @@ public final class FarmActivity extends Activity {
 	@Override
 	protected void onResume() {
 		super.onResume();
+		// v2.360: the parcels' automatic copy, when due
+		final android.content.Context app = getApplicationContext();
+		new Thread(new Runnable() {
+			public void run() {
+				ParcelCopy.run(app);
+			}
+		}).start();
 		if (topBand != null && topBand.getVisibility() != View.VISIBLE) {
 			bars();
 			getWindow().getDecorView().requestApplyInsets();

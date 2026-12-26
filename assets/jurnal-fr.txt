@@ -1,5 +1,9 @@
-Version actuelle : v.2.359 · 26.12.2026
+Version actuelle : v.2.360 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Saisons|Les récoltes de la parcelle avec pluie, irrigation et traitements ; comparez-en deux.
+»@parcel Copie de sauvegarde|Des parcelles, à la main ou automatique, avec export vers Google Drive.
+»@info Rappel de sauvegarde|Notification et encadré coloré dans ⚙︎.
+»@parcel Substance active|Nouveau champ du traitement, imprimé dans le PDF.
 »@parcel Estimation de récolte|Précocité de la variété (précoce, demi-précoce, tardive) et températures de la parcelle.
 »@parcel Alertes des parcelles|Dans ⚙︎ › Alertes : avis en cas de risque élevé de maladie et à la fin du délai avant récolte.
 »@parcel Registre des traitements|Le rapport PDF des Statistiques se termine par tous les traitements de la parcelle.

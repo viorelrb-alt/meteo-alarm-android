@@ -1,5 +1,9 @@
-Současná verze: v.2.359 · 26.12.2026
+Současná verze: v.2.360 · 26.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Sezóny|Sklizně pozemku s deštěm, závlahou a ošetřeními; porovnejte dvě.
+»@parcel Záložní kopie|Pozemků, ručně nebo automaticky, s exportem na Disk Google.
+»@info Připomínka zálohy|Oznámení a barevný rámeček v ⚙︎.
+»@parcel Účinná látka|Nové pole u ošetření, tiskne se do PDF.
 »@parcel Odhad sklizně|Ranost odrůdy (raná, středně raná, pozdní) a vlastní teploty parcely.
 »@parcel Upozornění pro parcely|V ⚙︎ › Upozornění: zpráva při vysokém riziku chorob a na konci ochranné lhůty.
 »@parcel Evidence ošetření|PDF z obrazovky Statistiky končí všemi ošetřeními pozemku.

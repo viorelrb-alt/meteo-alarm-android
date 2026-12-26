@@ -1,5 +1,9 @@
-Súčasná verzia: v.2.359 · 26.12.2026
+Súčasná verzia: v.2.360 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Sezóny|Úrody pozemku s dažďom, závlahou a ošetreniami; porovnajte dve.
+»@parcel Záložná kópia|Pozemkov, ručne alebo automaticky, s exportom na Disk Google.
+»@info Pripomienka zálohy|Oznámenie a farebný rámček v ⚙︎.
+»@parcel Účinná látka|Nové pole pri ošetrení, tlačí sa do PDF.
 »@parcel Odhad zberu|Skorosť odrody (skorá, stredne skorá, neskorá) a vlastné teploty parcely.
 »@parcel Upozornenia pre parcely|V ⚙︎ › Upozornenia: správa pri vysokom riziku chorôb a na konci ochrannej doby.
 »@parcel Evidencia ošetrení|PDF zo Štatistík sa končí všetkými ošetreniami pozemku.

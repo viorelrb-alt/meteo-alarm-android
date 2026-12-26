@@ -1,5 +1,9 @@
-Leagan reatha: v.2.359 · 26.12.2026
+Leagan reatha: v.2.360 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Séasúir|Fómhair na páirce le báisteach, uisciú agus cóireálacha; cuir dhá cheann i gcomparáid.
+»@parcel Cóip chúltaca|De na páirceanna, de láimh nó go huathoibríoch, le heaspórtáil go Google Drive.
+»@info Meabhrúchán cóipe|Fógra agus bosca daite in ⚙︎.
+»@parcel Substaint ghníomhach|Réimse nua sa chóireáil, priontáilte sa PDF.
 »@parcel Meastachán fómhair|Aibíocht an chineáil (luath, meánluath, déanach) agus teochtaí na dáileachta féin.
 »@parcel Foláirimh páirceanna|Ó ⚙︎ › Foláirimh: fógra le riosca ard galair agus ag deireadh na tréimhse réamhbhainte.
 »@parcel Clár cóireálacha|Críochnaíonn tuarascáil PDF na Staitisticí le gach cóireáil ar an ngort.

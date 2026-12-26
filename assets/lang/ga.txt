@@ -2697,3 +2697,72 @@ Mid-season	Meánluath
 Late	Déanach
 Early ripens sooner, late later (an estimate).	Aibíonn an ceann luath níos túisce, an ceann déanach níos moille (meastachán).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Peann luaidhe › Aibíocht: luath, meánluath nó déanach. Úsáideann meastachán an fhómhair teochtaí na dáileachta féin freisin, do mhí a bhfuil 20 lá ar a laghad di coinnithe.
+Active substance (optional)	Substaint ghníomhach (roghnach)
+from the label	ón lipéad
+Seasons ›	Séasúir ›
+1 treatment	1 chóireáil
+treatments	cóireálacha
+Seasons · 	Séasúir · 
+Comparison appears after the second harvest.	Feictear an chomparáid tar éis an dara fómhar.
+Tick two seasons, then Compare.	Ticeáil dhá shéasúr, ansin Cuir i gcomparáid.
+yield unknown	toradh anaithnid
+harvested 	bainte 
+no sowing date	gan dáta cuir
+irrigated 	uiscithe 
+incomplete data: weather kept for {1} of {2} days	sonraí neamhiomlána: aimsir coinnithe do {1} de {2} lá
+Compare	Cuir i gcomparáid
+not ticked	gan tic
+Compare seasons	Cuir séasúir i gcomparáid
+Yield, t/ha	Toradh, t/ha
+Rain, mm	Báisteach, mm
+Irrigation, mm	Uisciú, mm
+Treatments	Cóireálacha
+Days	Laethanta
+? = no sowing date saved for that harvest.	? = níl dáta cuir sábháilte don fhómhar sin.
+~ = incomplete data: not all the days have weather kept.	~ = sonraí neamhiomlána: níl aimsir coinnithe do gach lá.
+‹ Seasons	‹ Séasúir
+Google Drive is not on this phone	Níl Google Drive ar an bhfón seo
+The copy is saved	Sábháladh an chóip
+Backup copy	Cóip chúltaca
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: cóip chúltaca de na páirceanna, de láimh nó go huathoibríoch, agus Easpórtáil / Iompórtáil.
+Backup late	Cóip mhall
+Back up your parcels	Cuir páirceanna i dtaisce
+Data not saved. Tap to export	Gan sábháil. Tapáil
+Tap to export	Tapáil chun easpórtáil
+Update available: 	Nuashonrú ar fáil: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus aischur. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+Active substance (optional) goes into the treatment register of the PDF.	Téann an tsubstaint ghníomhach (roghnach) i gclár cóireálacha an PDF.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Sa stair, taispeánann Séasúir gach fómhar leis an mbáisteach, céimlaethanta, uisciú agus cóireálacha, agus cuireann sé dhá cheann i gcomparáid.
+Backup copy, Export / Import	Cóip chúltaca, Easpórtáil / Iompórtáil
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, ⇄ ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí i bhfillteán (fanann na 4 cinn is déanaí). Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+The automatic backup copy failed ›	Theip ar an gcóip uathoibríoch ›
+Spray at any hour of the next 24 h	Spraeáil am ar bith sna 24 u amach romhainn
+Spray with care at any hour of the next 24 h	Spraeáil go cúramach am ar bith sna 24 u amach romhainn
+Backup copy of the parcels	Cóip chúltaca de na páirceanna
+Your parcels changed. Tap to export a copy.	D'athraigh do pháirceanna. Tapáil chun cóip a easpórtáil.
+the chosen folder	an fillteán roghnaithe
+the chosen file	an comhad roghnaithe
+1 parcel	1 pháirc
+crops, history, bin	barra, stair, bosca bruscair
+No copy yet.	Níl cóip ann fós.
+Last copy: 	An chóip dheireanach: 
+The automatic copy of {1} failed. Choose the place again.	Theip ar an gcóip uathoibríoch ar {1}. Roghnaigh an áit arís.
+Copy now	Cóipeáil anois
+Which parcels:	Cé na páirceanna:
+Save a copy	Sábháil cóip
+Export to Google Drive	Easpórtáil go Google Drive
+Send a copy	Seol cóip
+Automatic copy and reminder	Cóip uathoibríoch agus meabhrúchán
+Off	As
+Every 14 days	Gach 14 lá
+Monthly	Gach mí
+Every 2 months	Gach 2 mhí
+At this interval the app reminds you to export a copy, if the data changed.	Ag an eatramh seo cuireann an aip i gcuimhne duit cóip a easpórtáil, má athraíodh na sonraí.
+Saved in: 	Sábháiltear i: 
+Choose where it is saved, to start it.	Roghnaigh cá sábhálfar í, chun tosú.
+Choose a folder (keeps the last 4)	Roghnaigh fillteán (coinníonn na 4 cinn is déanaí)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Déantar í nuair a fhaigheann an aip an aimsir nó nuair a osclaítear í, ach amháin má athraíodh na sonraí. Fanann na cóipeanna seo ar an bhfón: seol ceann áit eile ó am go chéile.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Cóip ó Google Drive: san fhuinneog a osclaítear, tapáil ☰ agus roghnaigh Drive.
+Restore from a copy	Aischuir ó chóip
+Towns and settings too: Export / Import ›	Bailte agus socruithe freisin: Easpórtáil / Iompórtáil ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › ⇄ › Easpórtáil / Iompórtáil.

@@ -579,6 +579,11 @@ final class UiKit {
 			}
 		}
 
+		/** The Save button (after buttons()). */
+		TextView saveButton() {
+			return save;
+		}
+
 		void close() {
 			hideKeys(scrim);
 			root.removeView(scrim);

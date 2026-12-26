@@ -1,5 +1,9 @@
-Geçerli sürüm: v.2.359 · 26.12.2026
+Geçerli sürüm: v.2.360 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Sezonlar|Tarlanın hasatları yağmur, sulama ve ilaçlamalarla; ikisini karşılaştırın.
+»@parcel Yedek kopya|Tarlaların, elle veya otomatik, Google Drive'a aktarma ile.
+»@info Yedek hatırlatması|Bildirim ve ⚙︎ içinde renkli kutu.
+»@parcel Etken madde|İlaçlamada yeni alan, PDF'de yazdırılır.
 »@parcel Hasat tahmini|Çeşidin olgunlaşması (erkenci, orta, geççi) ve parselin kendi sıcaklıkları.
 »@parcel Parsel uyarıları|⚙︎ › Uyarılar: yüksek hastalık riskinde ve bekleme süresi bitince bildirim.
 »@parcel İlaçlama kaydı|İstatistik PDF raporu parselin tüm ilaçlamalarıyla biter.

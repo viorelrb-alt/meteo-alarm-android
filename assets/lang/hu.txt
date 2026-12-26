@@ -2697,3 +2697,72 @@ Mid-season	Középérésű
 Late	Kései
 Early ripens sooner, late later (an estimate).	A korai hamarabb érik, a kései később (becslés).
 Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.	Ceruza › Érésidő: korai, középérésű vagy kései. A betakarítás becslése a parcella saját hőmérsékleteit is használja olyan hónapra, amelyből legalább 20 nap el van mentve.
+Active substance (optional)	Hatóanyag (nem kötelező)
+from the label	a címkéről
+Seasons ›	Szezonok ›
+1 treatment	1 kezelés
+treatments	kezelés
+Seasons · 	Szezonok · 
+Comparison appears after the second harvest.	Az összehasonlítás a második betakarítás után jelenik meg.
+Tick two seasons, then Compare.	Jelöljön ki két szezont, majd Összehasonlítás.
+yield unknown	ismeretlen hozam
+harvested 	betakarítva 
+no sowing date	vetési dátum nélkül
+irrigated 	öntözve 
+incomplete data: weather kept for {1} of {2} days	hiányos adatok: az időjárás {2} napból {1} napra van mentve
+Compare	Összehasonlítás
+not ticked	nincs kijelölve
+Compare seasons	Szezonok összehasonlítása
+Yield, t/ha	Hozam, t/ha
+Rain, mm	Eső, mm
+Irrigation, mm	Öntözés, mm
+Treatments	Kezelések
+Days	Napok
+? = no sowing date saved for that harvest.	? = ehhez a betakarításhoz nincs mentett vetési dátum.
+~ = incomplete data: not all the days have weather kept.	~ = hiányos adatok: nem minden nap időjárása van mentve.
+‹ Seasons	‹ Szezonok
+Google Drive is not on this phone	Ezen a telefonon nincs Google Drive
+The copy is saved	A másolat mentve
+Backup copy	Biztonsági másolat
+⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: a parcellák biztonsági másolata, kézzel vagy automatikusan, és Export / Import.
+Backup late	Késik a mentés
+Back up your parcels	Mentse a parcellákat
+Data not saved. Tap to export	Nincs mentve. Koppintson
+Tap to export	Koppintson az exporthoz
+Update available: 	Frissítés érhető el: 
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaállítás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
+Active substance (optional) goes into the treatment register of the PDF.	A hatóanyag (nem kötelező) bekerül a PDF kezelési naplójába.
+In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Az előzményekben a Szezonok minden betakarítást mutat esővel, hőösszeggel, öntözéssel és kezelésekkel, és kettőt összehasonlít.
+Backup copy, Export / Import	Biztonsági másolat, Export / Import
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months into a folder (the last 4 are kept). If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent ⇄. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta egy mappába (az utolsó 4 marad). Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
+The automatic backup copy failed ›	Az automatikus mentés nem sikerült ›
+Spray at any hour of the next 24 h	Permetezhet a következő 24 óra bármely órájában
+Spray with care at any hour of the next 24 h	Óvatosan permetezhet a következő 24 óra bármely órájában
+Backup copy of the parcels	A parcellák biztonsági másolata
+Your parcels changed. Tap to export a copy.	A parcellái változtak. Koppintson a másolat exportálásához.
+the chosen folder	a kiválasztott mappa
+the chosen file	a kiválasztott fájl
+1 parcel	1 parcella
+crops, history, bin	kultúrák, előzmények, kuka
+No copy yet.	Még nincs másolat.
+Last copy: 	Utolsó másolat: 
+The automatic copy of {1} failed. Choose the place again.	A(z) {1} időpontú automatikus másolat nem sikerült. Válassza ki újra a helyet.
+Copy now	Másolás most
+Which parcels:	Mely parcellák:
+Save a copy	Másolat mentése
+Export to Google Drive	Exportálás a Google Drive-ra
+Send a copy	Másolat küldése
+Automatic copy and reminder	Automatikus másolat és emlékeztető
+Off	Ki
+Every 14 days	14 naponta
+Monthly	Havonta
+Every 2 months	2 havonta
+At this interval the app reminds you to export a copy, if the data changed.	Ilyen időközönként az alkalmazás emlékezteti a másolat exportálására, ha az adatok változtak.
+Saved in: 	Mentés helye: 
+Choose where it is saved, to start it.	Válassza ki a helyet, hogy elinduljon.
+Choose a folder (keeps the last 4)	Mappa választása (az utolsó 4 marad)
+Made when the app brings new weather or is opened, only if the data changed. These copies stay on the phone: send one elsewhere now and then.	Akkor készül, amikor az alkalmazás időjárást tölt le vagy megnyitják, csak ha az adatok változtak. Ezek a másolatok a telefonon maradnak: néha küldjön egyet máshova.
+A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Másolat a Google Drive-ról: a megnyíló ablakban koppintson a ☰ jelre, és válassza a Drive-ot.
+Restore from a copy	Visszaállítás másolatból
+Towns and settings too: Export / Import ›	Települések és beállítások is: Export / Import ›
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › ⇄ › Export / Import.

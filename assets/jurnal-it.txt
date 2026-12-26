@@ -1,5 +1,9 @@
-Versione attuale: v.2.359 · 26.12.2026
+Versione attuale: v.2.360 · 26.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Stagioni|I raccolti della parcella con pioggia, irrigazione e trattamenti; confrontane due.
+»@parcel Copia di sicurezza|Delle parcelle, a mano o automatica, con esportazione su Google Drive.
+»@info Promemoria della copia|Notifica e riquadro colorato in ⚙︎.
+»@parcel Principio attivo|Nuovo campo nel trattamento, stampato nel PDF.
 »@parcel Stima del raccolto|Maturazione della varietà (precoce, media, tardiva) e temperature della parcella.
 »@parcel Allerte degli appezzamenti|In ⚙︎ › Allerte: avviso per rischio alto di malattia e alla fine del tempo di carenza.
 »@parcel Registro dei trattamenti|Il report PDF delle Statistiche termina con tutti i trattamenti della parcella.
