@@ -1,6 +1,6 @@
-Nuvarande version: v.3.010 · 27.12.2026
+Nuvarande version: v.3.011 · 27.12.2026
 » Kort sagt, vad den här versionen ger:
-»@parcel Fermier 3.0 (under arbete)|En strömbrytare i Inställningar: 5 exempelskiften, skiftets uppgifter, terräng från reliefen och en provlogg. Dina egna skiften är säkra.
+»@parcel Fermier 3.0 (under arbete)|Handledningen i Inställningar omfattar nu även Fermier 3.0. Avbryt och Spara syns alltid i skiftets uppgifter.
 »@parcel Gröda förlorad|Datum, orsak och hur mycket; sparas i Säsonger och i PDF.
 »@log Loggbok|Sparar de senaste 30 dagarna.
 »@parcel Val av skiften|En lista med bockar som ligger still när du väljer.

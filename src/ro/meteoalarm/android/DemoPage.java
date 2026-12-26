@@ -133,6 +133,16 @@ final class DemoPage {
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
 				"Cum citești ecranele: verde e bine, galben cere grijă, roșu e avertizare. Atingerea unei casete o explică. Cifrele sunt estimări din modele meteo: verifică-le în câmp."), "tabs", 3));
+		// v3.011 (Viorel 26.12 22:51): Fermier 3.0, Phase 1, in the same tutorial
+		String t3 = Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru");
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("New functions are being worked on. In Settings, under Icon theme, the Fermier 3.0 section has a switch, off at the start. It shows only with Farmer mode on.",
+				"Se lucrează la funcții noi. În Setări, sub Temă icon, secțiunea Fermier 3.0 are un comutator, oprit la început. Apare doar cu Modul Fermier pornit.") + no, "farmer", 7));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.",
+				"Cu comutatorul pornit, Parcele arată 5 parcele de exemplu lângă Călărași. Parcelele tale sunt ascunse, neatinse. Exemplele nu trimit notificări și nu intră în copia de rezervă.") + no, "plus", 0));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.",
+				"La o parcelă de exemplu, Datele parcelei țin solul, semănatul și irigarea: ce scrii tu are prioritate, restul e marcat estimat. Terenul arată panta și locurile mai joase, descărcate doar pentru zona parcelei.") + no, "tabs", 3));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.",
+				"Jurnalul de probă, deschis din ecranul parcelelor de exemplu, notează doar ce face Fermier 3.0. Îl salvezi în telefon și îl trimiți pentru analiză."), "plus", 0));
 		return st;
 	}
 

@@ -1,6 +1,6 @@
-Nykyinen versio: v.3.010 · 27.12.2026
+Nykyinen versio: v.3.011 · 27.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@parcel Fermier 3.0 (työn alla)|Kytkin Asetuksissa: 5 esimerkkilohkoa, lohkon tiedot, korkeusmuodoista laskettu maasto ja kokeilupäiväkirja. Omat lohkosi ovat turvassa.
+»@parcel Fermier 3.0 (työn alla)|Asetusten opastus kattaa nyt myös Fermier 3.0:n. Peruuta ja Tallenna näkyvät aina lohkon tiedoissa.
 »@parcel Kasvusto menetetty|Päivä, syy ja määrä; säilyy Kausissa ja PDF:ssä.
 »@log Loki|Säilyttää viimeiset 30 päivää.
 »@parcel Lohkojen valinta|Rastilista, joka pysyy paikallaan valittaessa.

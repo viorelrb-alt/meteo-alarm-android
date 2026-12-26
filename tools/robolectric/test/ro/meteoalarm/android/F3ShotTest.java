@@ -180,19 +180,33 @@ public class F3ShotTest {
 		t.z = new float[t.w * t.h];
 		t.low = new boolean[t.w * t.h];
 		t.inside = new boolean[t.w * t.h];
-		for (int y = 0; y < t.h; y++)
-			for (int x = 0; x < t.w; x++) {
-				int i = y * t.w + x;
-				t.z[i] = 40f + x * 0.12f + y * 0.05f;
-				t.inside[i] = x > 3 && x < 26 && y > 3 && y < 20;
-				t.low[i] = t.inside[i] && x > 18 && x < 22 && y > 12 && y < 16;
-			}
-		t.slopeLo = 0;
-		t.slopeMean = 1.1;
-		t.slopeHi = 2;
-		t.aspect = 135;
-		t.lowHa = 0.6;
-		t.lowZones = 1;
+		// v3.011: the hollow lies INSIDE the parcel (cells of the polygon), the same code as the real download decides the rest
+		double[] c = p.corners;
+		try {
+			Method ip = ParcelData3.Terrain.class.getDeclaredMethod("inPoly", double[].class, double.class, double.class);
+			ip.setAccessible(true);
+			int sx = 0, sy = 0, n = 0;
+			for (int y = 0; y < t.h; y++)
+				for (int x = 0; x < t.w; x++) {
+					double la = t.lat0 - (y + 0.5) * t.dLat, lo = t.lon0 + (x + 0.5) * t.dLon;
+					t.inside[y * t.w + x] = (Boolean) ip.invoke(null, c, la, lo);
+					if (t.inside[y * t.w + x]) {
+						sx += x;
+						sy += y;
+						n++;
+					}
+				}
+			int cx = n > 0 ? sx / n : 0, cy = n > 0 ? sy / n : 0;
+			for (int y = 0; y < t.h; y++)
+				for (int x = 0; x < t.w; x++) {
+					float z = 40f + x * 0.12f + y * 0.05f;
+					if (Math.abs(x - cx) <= 1 && Math.abs(y - cy) <= 1) z -= 2f;
+					t.z[y * t.w + x] = z;
+				}
+		} catch (Exception e) {
+			throw new RuntimeException(e);
+		}
+		t.analyse();
 		return t;
 	}
 
