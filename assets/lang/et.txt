@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Märja termomeetri temperatuur, pritsimiseks
 Dew point, for wet leaves.	Kastepunkt, märgade lehtede jaoks.
 About the app, its sources and licences, and what's new.	Rakendusest, selle allikatest ja litsentsidest ning uudistest.
 Sources and licences: ⚙︎ › About.	Allikad ja litsentsid: ⚙︎ › Teave.
+Today: 	Täna: 
+no weather data	ilmaandmed puuduvad
+No spray window in 24 h	24 h jooksul pritsimisakent pole
+Spray good {1}	Pritsimiseks hea {1}
+Spray only with care {1}	Pritsida vaid ettevaatlikult {1}
+high {1} risk	{1}: suur oht
+medium {1} risk	{1}: keskmine oht
+fungal disease	seenhaigused
+water OK	vett piisab
+slight water deficit	kerge veepuudus
+water deficit, irrigate	veepuudus, kasta
+PHI until {1}	Ooteaeg kuni {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	TÄNA, igal põllul: üks rida pritsimise, haigusohu, vee (7 päeva) ja ooteajaga; roheline, kollane või punane halvima järgi.
+all of the next 24 h	kogu järgmise 24 h jooksul

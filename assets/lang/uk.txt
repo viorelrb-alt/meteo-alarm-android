@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Температура вологого те
 Dew point, for wet leaves.	Точка роси, для мокрого листя.
 About the app, its sources and licences, and what's new.	Про застосунок, його джерела та ліцензії й новини.
 Sources and licences: ⚙︎ › About.	Джерела та ліцензії: ⚙︎ › Про застосунок.
+Today: 	Сьогодні: 
+no weather data	немає даних про погоду
+No spray window in 24 h	Немає вікна для обприскування в 24 год
+Spray good {1}	Добре для обприскування {1}
+Spray only with care {1}	Обприскувати лише обережно {1}
+high {1} risk	{1}: високий ризик
+medium {1} risk	{1}: середній ризик
+fungal disease	грибкові хвороби
+water OK	води достатньо
+slight water deficit	невеликий дефіцит води
+water deficit, irrigate	дефіцит води, полийте
+PHI until {1}	Строк очікування до {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	СЬОГОДНІ, на кожній ділянці: один рядок з обприскуванням, ризиком хвороб, водою (7 днів) і строком очікування; зелений, жовтий або червоний за найгіршим.
+all of the next 24 h	усі наступні 24 год

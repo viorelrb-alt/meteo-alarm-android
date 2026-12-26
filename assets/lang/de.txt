@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Feuchtkugeltemperatur, für das Spritzen.
 Dew point, for wet leaves.	Taupunkt, für nasse Blätter.
 About the app, its sources and licences, and what's new.	Über die App, ihre Quellen und Lizenzen und Neuigkeiten.
 Sources and licences: ⚙︎ › About.	Quellen und Lizenzen: ⚙︎ › Über.
+Today: 	Heute: 
+no weather data	keine Wetterdaten
+No spray window in 24 h	Kein Spritzfenster in 24 h
+Spray good {1}	Spritzen gut {1}
+Spray only with care {1}	Spritzen nur mit Vorsicht {1}
+high {1} risk	{1}: hohes Risiko
+medium {1} risk	{1}: mittleres Risiko
+fungal disease	Pilzkrankheiten
+water OK	Wasser ausreichend
+slight water deficit	leichtes Wasserdefizit
+water deficit, irrigate	Wasserdefizit, bewässern
+PHI until {1}	Wartezeit bis {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	HEUTE, auf jeder Parzelle: eine Zeile mit Spritzen, Krankheitsrisiko, Wasser (7 Tage) und Wartezeit; grün, gelb oder rot nach dem Schlechtesten.
+all of the next 24 h	in den ganzen nächsten 24 h

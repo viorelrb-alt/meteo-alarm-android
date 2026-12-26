@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Temperatura tal-bozza mxarrba, għall-bexx.
 Dew point, for wet leaves.	Punt tan-nida, għall-weraq imxarrab.
 About the app, its sources and licences, and what's new.	Dwar l-app, is-sorsi u l-liċenzji tagħha, u x’hemm ġdid.
 Sources and licences: ⚙︎ › About.	Sorsi u liċenzji: ⚙︎ › Dwar.
+Today: 	Illum: 
+no weather data	l-ebda data tat-temp
+No spray window in 24 h	L-ebda ħin għall-bexx f’24 siegħa
+Spray good {1}	Bexx tajjeb {1}
+Spray only with care {1}	Bexx biss b’attenzjoni {1}
+high {1} risk	{1}: riskju għoli
+medium {1} risk	{1}: riskju medju
+fungal disease	mard fungali
+water OK	ilma biżżejjed
+slight water deficit	nuqqas żgħir ta’ ilma
+water deficit, irrigate	nuqqas ta’ ilma, saqqi
+PHI until {1}	Perjodu ta’ stennija sa {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ILLUM, fuq kull għalqa: linja waħda bil-bexx, ir-riskju tal-mard, l-ilma (7 ijiem) u l-perjodu ta’ stennija; aħdar, isfar jew aħmar skont l-agħar.
+all of the next 24 h	fl-24 siegħa kollha li ġejjin

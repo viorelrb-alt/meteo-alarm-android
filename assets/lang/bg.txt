@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Температура на влажния �
 Dew point, for wet leaves.	Точка на оросяване, за мокрите листа.
 About the app, its sources and licences, and what's new.	За приложението, неговите източници и лицензи и новостите.
 Sources and licences: ⚙︎ › About.	Източници и лицензи: ⚙︎ › Относно.
+Today: 	Днес: 
+no weather data	няма метеорологични данни
+No spray window in 24 h	Няма прозорец за пръскане в 24 ч
+Spray good {1}	Добро пръскане {1}
+Spray only with care {1}	Пръскане само с внимание {1}
+high {1} risk	{1}: висок риск
+medium {1} risk	{1}: среден риск
+fungal disease	гъбни болести
+water OK	водата е достатъчна
+slight water deficit	лек недостиг на вода
+water deficit, irrigate	недостиг на вода, поливайте
+PHI until {1}	Карантинен срок до {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	ДНЕС, за всеки парцел: един ред с пръскането, риска от болести, водата (7 дни) и карантинния срок; зелено, жълто или червено според най-лошото.
+all of the next 24 h	през всичките следващи 24 ч

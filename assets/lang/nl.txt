@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Natteboltemperatuur, voor het spuiten.
 Dew point, for wet leaves.	Dauwpunt, voor natte bladeren.
 About the app, its sources and licences, and what's new.	Over de app, de bronnen en licenties en wat er nieuw is.
 Sources and licences: ⚙︎ › About.	Bronnen en licenties: ⚙︎ › Over.
+Today: 	Vandaag: 
+no weather data	geen weergegevens
+No spray window in 24 h	Geen spuitvenster in 24 u
+Spray good {1}	Goed spuitmoment {1}
+Spray only with care {1}	Alleen voorzichtig spuiten {1}
+high {1} risk	{1}: hoog risico
+medium {1} risk	{1}: matig risico
+fungal disease	schimmelziekten
+water OK	genoeg water
+slight water deficit	licht watertekort
+water deficit, irrigate	watertekort, beregenen
+PHI until {1}	Veiligheidstermijn tot {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	VANDAAG, op elk perceel: één regel met spuiten, ziekterisico, water (7 dagen) en veiligheidstermijn; groen, geel of rood naar het slechtste.
+all of the next 24 h	de hele komende 24 u

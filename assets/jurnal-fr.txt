@@ -1,5 +1,6 @@
-Version actuelle : v.2.349 · 26.12.2026
+Version actuelle : v.2.350 · 26.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Aujourd’hui sur la parcelle|Traitement, maladie, eau et délai sur une ligne.
 »@about Sources et licences|Dans « À propos », bouton « Ouvrir ».
 »@parcel Délai avant récolte|Après un traitement, la parcelle indique jusqu’à quand ne pas récolter.
 »@map Ma trace|Un point toutes les 10 minutes.

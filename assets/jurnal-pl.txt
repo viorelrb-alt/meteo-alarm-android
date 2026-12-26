@@ -1,5 +1,6 @@
-Obecna wersja: v.2.349 · 26.12.2026
+Obecna wersja: v.2.350 · 26.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Dziś na działce|Oprysk, choroby, woda i karencja w jednym wierszu.
 »@about Źródła i licencje|W „O aplikacji”, przycisk „Otwórz”.
 »@parcel Karencja|Po zabiegu działka pokazuje, do kiedy nie zbierać.
 »@map Mój ślad|Punkt co 10 minut.

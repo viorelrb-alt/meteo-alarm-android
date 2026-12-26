@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Teocht bolgáin fhliuch, don spraeáil.
 Dew point, for wet leaves.	Drúchtphointe, do dhuilleoga fliucha.
 About the app, its sources and licences, and what's new.	Faoin aip, a foinsí agus a ceadúnais, agus cad atá nua.
 Sources and licences: ⚙︎ › About.	Foinsí agus ceadúnais: ⚙︎ › Faoi.
+Today: 	Inniu: 
+no weather data	gan sonraí aimsire
+No spray window in 24 h	Níl aon am spraeála sna 24 u
+Spray good {1}	Spraeáil mhaith {1}
+Spray only with care {1}	Spraeáil go cúramach amháin {1}
+high {1} risk	{1}: riosca ard
+medium {1} risk	{1}: riosca measartha
+fungal disease	galair fhungasacha
+water OK	dóthain uisce
+slight water deficit	easpa bheag uisce
+water deficit, irrigate	easpa uisce, uiscigh
+PHI until {1}	Tréimhse réamhbhainte go {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	INNIU, ar gach dáileacht: líne amháin le spraeáil, riosca galair, uisce (7 lá) agus an tréimhse réamhbhainte; glas, buí nó dearg de réir an chinn is measa.
+all of the next 24 h	ar feadh an chéad 24 u eile

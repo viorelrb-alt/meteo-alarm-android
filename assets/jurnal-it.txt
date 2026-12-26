@@ -1,5 +1,6 @@
-Versione attuale: v.2.349 · 26.12.2026
+Versione attuale: v.2.350 · 26.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Oggi sull’appezzamento|Trattamento, malattie, acqua e carenza in una riga.
 »@about Fonti e licenze|In «Informazioni», pulsante «Apri».
 »@parcel Intervallo di sicurezza|Dopo un trattamento la particella mostra fino a quando non raccogliere.
 »@map La mia traccia|Un punto ogni 10 minuti.

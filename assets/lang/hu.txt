@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Nedves hőmérséklet, permetezéshez.
 Dew point, for wet leaves.	Harmatpont, a nedves levelekhez.
 About the app, its sources and licences, and what's new.	Az alkalmazásról, forrásairól, licenceiről és az újdonságokról.
 Sources and licences: ⚙︎ › About.	Források és licencek: ⚙︎ › Névjegy.
+Today: 	Ma: 
+no weather data	nincs időjárási adat
+No spray window in 24 h	24 órán belül nincs permetezési ablak
+Spray good {1}	Jó permetezés {1}
+Spray only with care {1}	Csak óvatosan permetezzen {1}
+high {1} risk	{1}: nagy kockázat
+medium {1} risk	{1}: közepes kockázat
+fungal disease	gombás betegségek
+water OK	elég a víz
+slight water deficit	enyhe vízhiány
+water deficit, irrigate	vízhiány, öntözzön
+PHI until {1}	Várakozási idő: {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	MA, minden parcellán: egy sor a permetezésről, a betegségkockázatról, a vízről (7 nap) és a várakozási időről; zöld, sárga vagy piros a legrosszabb szerint.
+all of the next 24 h	a következő 24 órában végig

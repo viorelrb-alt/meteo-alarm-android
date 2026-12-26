@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.349 · 26.12.2026
+Jelenlegi verzió: v.2.350 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Ma a parcellán|Permetezés, betegség, víz és várakozási idő egy sorban.
 »@about Források és licencek|A „Névjegy” alatt, „Megnyitás” gomb.
 »@parcel Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.
 »@map Nyomvonalam|Pont 10 percenként.

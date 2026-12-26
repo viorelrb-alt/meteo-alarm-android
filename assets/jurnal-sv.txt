@@ -1,5 +1,6 @@
-Nuvarande version: v.2.349 · 26.12.2026
+Nuvarande version: v.2.350 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel I dag på skiftet|Sprutning, sjukdom, vatten och karens på en rad.
 »@about Källor och licenser|Under ”Om”, knappen ”Öppna”.
 »@parcel Karenstid|Efter en behandling visar skiftet hur länge du inte får skörda.
 »@map Mitt spår|En punkt var 10:e minut.

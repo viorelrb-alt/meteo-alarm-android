@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Temperatura di bulbo umido, per i trattament
 Dew point, for wet leaves.	Punto di rugiada, per le foglie bagnate.
 About the app, its sources and licences, and what's new.	L’app, le sue fonti e licenze, e le novità.
 Sources and licences: ⚙︎ › About.	Fonti e licenze: ⚙︎ › Informazioni.
+Today: 	Oggi: 
+no weather data	nessun dato meteo
+No spray window in 24 h	Nessuna finestra per trattare in 24 h
+Spray good {1}	Buono per trattare {1}
+Spray only with care {1}	Trattare solo con cautela {1}
+high {1} risk	{1}: rischio alto
+medium {1} risk	{1}: rischio medio
+fungal disease	malattie fungine
+water OK	acqua sufficiente
+slight water deficit	lieve carenza d’acqua
+water deficit, irrigate	carenza d’acqua, irrigare
+PHI until {1}	Tempo di carenza fino al {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	OGGI, su ogni appezzamento: una riga con trattamento, rischio di malattie, acqua (7 giorni) e tempo di carenza; verde, giallo o rosso secondo il peggiore.
+all of the next 24 h	per tutte le prossime 24 h

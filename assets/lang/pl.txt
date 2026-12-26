@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Temperatura mokrego termometru, do oprysków
 Dew point, for wet leaves.	Punkt rosy, dla mokrych liści.
 About the app, its sources and licences, and what's new.	O aplikacji, jej źródłach i licencjach oraz nowościach.
 Sources and licences: ⚙︎ › About.	Źródła i licencje: ⚙︎ › O aplikacji.
+Today: 	Dziś: 
+no weather data	brak danych pogodowych
+No spray window in 24 h	Brak okna na oprysk w 24 h
+Spray good {1}	Dobry czas na oprysk {1}
+Spray only with care {1}	Oprysk tylko ostrożnie {1}
+high {1} risk	{1}: wysokie ryzyko
+medium {1} risk	{1}: średnie ryzyko
+fungal disease	choroby grzybowe
+water OK	wody wystarczy
+slight water deficit	lekki niedobór wody
+water deficit, irrigate	niedobór wody, nawadniaj
+PHI until {1}	Karencja do {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	DZIŚ, na każdej działce: jeden wiersz z opryskiem, ryzykiem chorób, wodą (7 dni) i karencją; zielony, żółty lub czerwony według najgorszego.
+all of the next 24 h	przez całe najbliższe 24 h

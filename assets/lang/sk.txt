@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Teplota vlhkého teplomera, na postrek.
 Dew point, for wet leaves.	Rosný bod, pre mokré listy.
 About the app, its sources and licences, and what's new.	O aplikácii, jej zdrojoch a licenciách a novinkách.
 Sources and licences: ⚙︎ › About.	Zdroje a licencie: ⚙︎ › O aplikácii.
+Today: 	Dnes: 
+no weather data	žiadne údaje o počasí
+No spray window in 24 h	Do 24 h žiadne okno na postrek
+Spray good {1}	Vhodný postrek {1}
+Spray only with care {1}	Postrek len opatrne {1}
+high {1} risk	{1}: vysoké riziko
+medium {1} risk	{1}: stredné riziko
+fungal disease	hubové choroby
+water OK	vody dosť
+slight water deficit	mierny nedostatok vody
+water deficit, irrigate	nedostatok vody, zavlažujte
+PHI until {1}	Ochranná doba do {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	DNES, pri každej parcele: jeden riadok s postrekom, rizikom chorôb, vodou (7 dní) a ochrannou dobou; zelená, žltá alebo červená podľa najhoršieho.
+all of the next 24 h	celých nasledujúcich 24 h

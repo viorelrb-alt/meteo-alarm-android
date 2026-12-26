@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Temperatura de bolbo húmido, para pulveriza
 Dew point, for wet leaves.	Ponto de orvalho, para folhas molhadas.
 About the app, its sources and licences, and what's new.	Sobre a aplicação, as suas fontes e licenças e as novidades.
 Sources and licences: ⚙︎ › About.	Fontes e licenças: ⚙︎ › Acerca de.
+Today: 	Hoje: 
+no weather data	sem dados meteorológicos
+No spray window in 24 h	Sem janela de pulverização em 24 h
+Spray good {1}	Boa pulverização {1}
+Spray only with care {1}	Pulverizar só com cuidado {1}
+high {1} risk	{1}: risco alto
+medium {1} risk	{1}: risco médio
+fungal disease	doenças fúngicas
+water OK	água suficiente
+slight water deficit	ligeiro défice de água
+water deficit, irrigate	défice de água, regar
+PHI until {1}	Intervalo de segurança até {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	HOJE, em cada parcela: uma linha com pulverização, risco de doença, água (7 dias) e intervalo de segurança; verde, amarelo ou vermelho conforme o pior.
+all of the next 24 h	em todas as próximas 24 h

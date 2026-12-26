@@ -2588,3 +2588,17 @@ Wet-bulb temperature, for spraying.	Temperatura mokrega termometra, za škroplje
 Dew point, for wet leaves.	Rosišče, za mokre liste.
 About the app, its sources and licences, and what's new.	O aplikaciji, njenih virih in licencah ter novostih.
 Sources and licences: ⚙︎ › About.	Viri in licence: ⚙︎ › O aplikaciji.
+Today: 	Danes: 
+no weather data	ni vremenskih podatkov
+No spray window in 24 h	V 24 h ni okna za škropljenje
+Spray good {1}	Dobro za škropljenje {1}
+Spray only with care {1}	Škropiti le previdno {1}
+high {1} risk	{1}: veliko tveganje
+medium {1} risk	{1}: srednje tveganje
+fungal disease	glivične bolezni
+water OK	vode dovolj
+slight water deficit	rahlo pomanjkanje vode
+water deficit, irrigate	pomanjkanje vode, namakajte
+PHI until {1}	Karenca do {1}
+TODAY, on each parcel: one line with spraying, disease risk, water (7 days) and the pre-harvest interval; green, yellow or red by the worst of them.	DANES, na vsaki parceli: ena vrstica s škropljenjem, tveganjem bolezni, vodo (7 dni) in karenco; zelena, rumena ali rdeča po najslabšem.
+all of the next 24 h	vseh naslednjih 24 h

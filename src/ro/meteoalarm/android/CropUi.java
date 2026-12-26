@@ -21,6 +21,8 @@ import java.util.List;
 import java.util.Locale;
 
 import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Cities;
+import ro.meteoalarm.android.core.ParcelToday;
 import ro.meteoalarm.android.core.Crops;
 import ro.meteoalarm.android.core.Farm;
 import ro.meteoalarm.android.core.Tr;
@@ -114,7 +116,18 @@ final class CropUi {
 			}
 		}
 		b.addView(k.caps(Tr.t("Current crop", "Cultura actuală") + (st.split() ? " · " + st.subs.size() + Tr.t(" subparcels", " subparcele") : "")));
-		for (int i = 0; i < st.subs.size(); i++) b.addView(subCard(p, st, i, cols[i], days), k.lp(-1, -2, i == 0 ? 0 : 10));
+		// v2.350: the "Today" line; a split parcel has one for each subparcel only when their pre-harvest intervals differ
+		Farm.Data wx = Parcels.data(a, p.id);
+		boolean apart = false;
+		for (int i = 1; i < st.subs.size(); i++) apart |= !phiUntil(p, st, i).equals(phiUntil(p, st, 0));
+		if (st.split() && !apart) {
+			View line = todayLine(p, st, -1, wx);
+			line.setTag(Columns.KEEP);
+			LinearLayout.LayoutParams ll = k.lp(-1, -2, 0);
+			ll.bottomMargin = k.px(10);
+			b.addView(line, ll);
+		}
+		for (int i = 0; i < st.subs.size(); i++) b.addView(subCard(p, st, i, cols[i], days, !st.split() || apart ? todayLine(p, st, i, wx) : null), k.lp(-1, -2, i == 0 ? 0 : 10));
 		b.addView(k.caps(Tr.t("Record", "Înregistrează")));
 		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
 		boolean sideways = dm.widthPixels > dm.heightPixels;
@@ -184,8 +197,57 @@ final class CropUi {
 		return line;
 	}
 
+	private String phiUntil(Parcels.Parcel p, Crops.State st, int i) {
+		return CropStore.phiUntil(a, p.id, st.split() ? String.valueOf(st.subs.get(i).code) : "", today());
+	}
+
+	/**
+	 * The disease whose risk the "Today" line shows for subparcel I: its crop's when it is in the field; "fungal diseases"
+	 * on a parcel without a crop; none before sowing or while the field rests after a harvest.
+	 */
+	private String disease(Parcels.Parcel p, Crops.State st, int i) {
+		Crops.Sub s = st.subs.get(i);
+		Agro.Crop c = s.crop();
+		if (c != null) {
+			boolean sown = s.sow.length() == 10 ? s.sow.compareTo(today()) <= 0 : c.from == 0;
+			return sown ? c.disease() : null;
+		}
+		String where = st.split() ? String.valueOf(s.code) : "";
+		for (Crops.Ev e : CropStore.events(a, p.id))
+			if (e.kind.equals(Crops.HARVEST) && (e.where.length() == 0 || e.where.equals(where))) return null;
+		return anyDisease();
+	}
+
+	private static String anyDisease() {
+		return Tr.t("fungal disease", "boli fungice");
+	}
+
+	/** The "Today" line of subparcel I, or (I = -1) of a whole split parcel. */
+	private TextView todayLine(Parcels.Parcel p, Crops.State st, int i, Farm.Data w) {
+		String today = today(), dis = null;
+		if (i >= 0) dis = disease(p, st, i);
+		else for (int j = 0; j < st.subs.size(); j++) {
+			String one = disease(p, st, j);
+			if (one != null) dis = dis == null || dis.equals(one) ? one : anyDisease();
+		}
+		String where = i >= 0 && st.split() ? String.valueOf(st.subs.get(i).code) : "";
+		String until = phiUntil(p, st, Math.max(0, i));
+		double irrig = CropStore.irrigated(a, p.id, where.length() > 0 ? where : null, Agro.plus(today, -6));
+		boolean clk12 = Region.clk12(a, Cities.City.fromKey(Fetcher.prefs(a).getString("city", "")));
+		ParcelToday t = ParcelToday.of(w, w == null ? -1 : w.nowIndex(Calendar.getInstance()), today, dis, irrig, until.length() > 0 ? dMon(until) : "", clk12);
+		int col = t.level == 0 ? k.good : t.level == 1 ? (k.dark ? k.warnY : 0xFFCA8A04) : t.level == 2 ? k.warnR : k.dim;
+		TextView v = k.text(t.text, 13.5f, t.level < 0 ? k.dim : k.ink, false);
+		v.setPadding(k.px(12), k.px(9), k.px(12), k.px(9));
+		android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable();
+		bg.setColor(Glass.alpha(col, 0.16f));
+		bg.setCornerRadius(k.px(14));
+		bg.setStroke(k.px(2), col); // thick enough for the yellow to show on a light page
+		v.setBackground(bg);
+		return v;
+	}
+
 	/** A subparcel's card: crop, variety, area, sowing, day, phase with its bar, estimated harvest; a tap opens the phase. */
-	private View subCard(final Parcels.Parcel p, final Crops.State st, final int i, int col, Agro.Days days) {
+	private View subCard(final Parcels.Parcel p, final Crops.State st, final int i, int col, Agro.Days days, TextView now) {
 		final Crops.Sub s = st.subs.get(i);
 		final Agro.Crop c = s.crop();
 		LinearLayout card = k.cardBox();
@@ -237,13 +299,14 @@ final class CropUi {
 			double f = Double.isNaN(sum) ? 0 : Math.max(0, Math.min(1, sum / total));
 			if (stg[1] == 1 && stg[0] >= 0) f = Math.max(f, Agro.stageGdd(c.type)[stg[0]] / total);
 			card.addView(bar((float) f), k.lp(-1, k.px(10), 8));
-			card.setContentDescription(t.getText() + ". " + sub.getText() + ". " + ph.getText() + ". " + (warn != null ? warn.getText() + ". " : "") + Tr.t("Tap for the phase", "Atinge pentru fază"));
+			card.setContentDescription(t.getText() + ". " + sub.getText() + ". " + ph.getText() + ". " + (now != null ? now.getText() + ". " : "") + (warn != null ? warn.getText() + ". " : "") + Tr.t("Tap for the phase", "Atinge pentru fază"));
 			card.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					phase(p, i);
 				}
 			});
 		}
+		if (now != null) card.addView(now, k.lp(-1, -2, 8));
 		if (warn != null) card.addView(warn, k.lp(-1, -2, 8));
 		return card;
 	}
