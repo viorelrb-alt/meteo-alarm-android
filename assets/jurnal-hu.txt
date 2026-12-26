@@ -1,5 +1,7 @@
-Jelenlegi verzió: v.2.363 · 26.12.2026
+Jelenlegi verzió: v.2.364 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Elveszett kultúra|Dátum, ok és mennyiség; megmarad a Szezonokban és a PDF-ben.
+»@log Napló|Az utolsó 30 napot őrzi.
 »@parcel Parcellák kiválasztása|Jelölőlista, amely jelöléskor nem mozdul el.
 »@parcel Teljes export|A parcella összes adata Excel-táblázatokként, egy archívumban.
 »@parcel Másolatok mappaválasztás nélkül|Az alkalmazás őrzi, és visszaállításkor mutatja őket.

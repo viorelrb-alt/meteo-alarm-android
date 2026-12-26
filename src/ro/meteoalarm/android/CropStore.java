@@ -328,7 +328,7 @@ final class CropStore {
 			if (!(days > 0)) continue;
 			boolean harvested = false;
 			for (Crops.Ev h : all)
-				if (h.kind.equals(Crops.HARVEST) && h.date.compareTo(e.date) > 0 && (h.where.length() == 0 || h.where.equals(where.length() > 0 ? where : e.where))) harvested = true;
+				if (Crops.ends(h) && h.date.compareTo(e.date) > 0 && (h.where.length() == 0 || h.where.equals(where.length() > 0 ? where : e.where))) harvested = true;
 			if (harvested) continue;
 			String end = Agro.plus(e.date, (int) days);
 			if (end.compareTo(today) >= 0 && end.compareTo(until) > 0) until = end;

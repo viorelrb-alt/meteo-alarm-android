@@ -1,5 +1,7 @@
-Trenutna različica: v.2.363 · 26.12.2026
+Trenutna različica: v.2.364 · 26.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Izgubljen posevek|Datum, vzrok in koliko; ostane v Sezonah in v PDF.
+»@log Dnevnik|Hrani zadnjih 30 dni.
 »@parcel Izbira parcel|Seznam s kljukicami, ki se ob izbiri ne premika.
 »@parcel Izvoz vsega|Vsi podatki parcele kot preglednice za Excel v enem arhivu.
 »@parcel Kopije brez izbire mape|Aplikacija jih hrani sama in pokaže pri obnovitvi.

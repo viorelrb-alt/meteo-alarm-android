@@ -56,7 +56,7 @@ public final class LogActivity extends Activity {
 		col.addView(title);
 		TextView sub = new TextView(this);
 		sub.setTypeface(Fonts.reg(this));
-		sub.setText(Tr.t("Everything the app did in the last 14 days; errors stay longer.", "Tot ce a făcut aplicația în ultimele 14 zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile."));
+		sub.setText(Tr.t("Everything the app did in the last 30 days; errors stay longer.", "Tot ce a făcut aplicația în ultimele 30 de zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile."));
 		sub.setTextSize(13);
 		sub.setTextColor(ro.meteoalarm.android.core.Theme.dim(dark));
 		sub.setPadding(0, (int) (2 * dp), 0, (int) (8 * dp));
@@ -64,7 +64,7 @@ public final class LogActivity extends Activity {
 
 		String text = Log.export(this);
 		// The newest at the end; long diaries are shown from their last 400 KB (the file has it all).
-		// v2.290: 14 days are about 1 MB: the window shows the last part and says so; Share and Save give all of it.
+		// v2.290: the days kept are about 1-2 MB: the window shows the last part and says so; Share and Save give all of it.
 		if (text.length() > 400000) text = "… " + Tr.t("The window shows the latest part; Share and Save give the whole log.", "Fereastra arată ultima parte; Trimite și Salvează dau tot jurnalul.") + "\n" + text.substring(text.length() - 400000);
 		final TextView body = new TextView(this);
 		body.setText(text);

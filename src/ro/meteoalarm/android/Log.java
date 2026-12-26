@@ -17,13 +17,13 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * The app's diary on the phone (Viorel 2026-11-02): everything it does, one file a day for 14 days
+ * The app's diary on the phone (Viorel 2026-11-02): everything it does, one file a day for 30 days
  * (files/log/2026-11-02.txt); each day the oldest goes, and its errors move to files/log/erori.txt,
- * kept 21 days. A line: "14:20:03.512 I DATE  forecast OK 41 KB" (I = information, W = warning, E = error).
+ * kept 45 days. A line: "14:20:03.512 I DATE  forecast OK 41 KB" (I = information, W = warning, E = error).
  * Exported as one text file named after the phone, to read on the phone or share.
  */
 final class Log {
-	static final int DAYS = 14, ERROR_DAYS = 21;
+	static final int DAYS = 30, ERROR_DAYS = 45;
 	private static Context app;
 	private static String today = "";
 	private static final SimpleDateFormat DAY = new SimpleDateFormat("yyyy-MM-dd", Locale.US),
@@ -173,7 +173,7 @@ final class Log {
 	}
 
 	// --- v2.326 (Viorel 24.12): the trip diary -------------------------------------------------------
-	/** Short lines, only on change, kept TRIP_DAYS days apart from the 14-day diary: where the phone was, the internet, the map downloads, the widget town, the warnings, NAVIGARE, the errors. */
+	/** Short lines, only on change, kept TRIP_DAYS days apart from the 30-day diary: where the phone was, the internet, the map downloads, the widget town, the warnings, NAVIGARE, the errors. */
 	static final int TRIP_DAYS = 60;
 	private static final int TRIP_MAX = 300 * 1024;
 	private static String tripLast = "", tripDay = "";
@@ -252,7 +252,7 @@ final class Log {
 		}
 	}
 
-	/** v2.290 (Viorel 12.12): keeps the last 14 days (about 1 MB); the errors of an older day go to erori.txt, which keeps 21 days. */
+	/** v2.290 (Viorel 12.12): keeps the last 30 days (about 2 MB); the errors of an older day go to erori.txt, which keeps 45 days. (30 / 45 since v2.363; 14 / 21 before.) */
 	private static void rotate(Context c, String day) {
 		File d = dir(c);
 		String first = dayBefore(day, DAYS - 1), firstErr = dayBefore(day, ERROR_DAYS - 1);
@@ -450,7 +450,7 @@ final class Log {
 		return n;
 	}
 
-	/** The whole diary in one text: the header, the errors section (21 days), the 14 days, then the fixed errors. */
+	/** The whole diary in one text: the header, the errors section (45 days), the 30 days, then the fixed errors. */
 	static synchronized String export(Context c) {
 		init(c);
 		StringBuilder b = new StringBuilder(header(c)), fixed = new StringBuilder(), done = new StringBuilder();
@@ -466,7 +466,7 @@ final class Log {
 		}
 		String tr = read(tripFile(c)).trim();
 		b.append("\n===== CĂLĂTORIE (țara, internetul, hărțile, widgetul, avertizările, NAVIGARE; ").append(TRIP_DAYS).append(" de zile) =====\n").append(tr.length() > 0 ? tr + "\n" : "(nimic)\n");
-		b.append("\n===== ERORI (zilele mai vechi, păstrate 21 de zile) =====\n").append(old.length() > 0 ? old : "(niciuna)\n");
+		b.append("\n===== ERORI (zilele mai vechi, păstrate 45 de zile) =====\n").append(old.length() > 0 ? old : "(niciuna)\n");
 		String[] names = d.list();
 		List<String> days = new ArrayList<String>();
 		if (names != null) for (String n : names) if (n.matches("\\d{4}-\\d{2}-\\d{2}\\.txt")) days.add(n);

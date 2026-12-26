@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Dopo un aggiornamento, gli errori e gli avvisi già esaminati (precedenti all'aggiornamento o all'ultimo Invia o Salva) passano in una sezione a parte e non vengono contati.
 The servers are not answering, trying again in 3 minutes	I server non rispondono, nuovo tentativo tra 3 minuti
 Warnings valid as of	Avvisi validi alle
-Everything the app did in the last 14 days; errors stay longer.	Tutto ciò che l'app ha fatto negli ultimi 14 giorni; gli errori restano più a lungo.
-last 14 days, for troubleshooting	ultimi 14 giorni, per la risoluzione dei problemi
-It keeps the last 14 days; errors stay longer.	Conserva gli ultimi 14 giorni; gli errori restano più a lungo.
+Everything the app did in the last 30 days; errors stay longer.	Tutto ciò che l'app ha fatto negli ultimi 30 giorni; gli errori restano più a lungo.
+last 30 days, for troubleshooting	ultimi 30 giorni, per la risoluzione dei problemi
+It keeps the last 30 days; errors stay longer.	Conserva gli ultimi 30 giorni; gli errori restano più a lungo.
 The window shows the latest part; Share and Save give the whole log.	La finestra mostra la parte più recente; Condividi e Salva danno tutto il registro.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Le righe TEST confrontano il nuovo servizio MeteoAlarm con quello in uso; lo schermo non lo usa ancora.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Se MeteoAlarm non risponde, restano gli ultimi avvisi validi e vengono richiesti di nuovo tra 3 minuti.
@@ -2809,3 +2809,37 @@ Which parcels	Quali parcelle
 All parcels	Tutte le parcelle
 Done · {1} chosen	Fatto · {1} scelte
 Choose at least one parcel	Scegli almeno una parcella
+Crop lost	Coltura persa
+Date of the loss	Data della perdita
+Cause	Causa
+How much was lost	Quanto si è perso
+Percent lost	Percentuale persa
+Area affected	Superficie colpita
+A part	Una parte
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	La perdita entra nello storico della parcella. Il frutteto o il vigneto resta sulla parcella.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	La perdita entra nello storico della parcella. Se si è perso tutto, puoi riseminare o lasciare il terreno libero; se solo una parte, la coltura continua.
+Choose the cause	Scegli la causa
+Write a percent from 1 to 100	Scrivi una percentuale da 1 a 100
+The date is before the sowing	La data è precedente alla semina
+Sow again?	Riseminare?
+Choose the new crop now, or leave the field free.	Scegli ora la nuova coltura o lascia il terreno libero.
+Sow again	Risemina
+Leave it free	Lascia libero
+all	tutto
+lost	persa
+in the field	in campo
+lost on 	persa il 
+loss on 	perdita il 
+lost 	persa 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	COLTURA PERSA, nella scheda della coltura: data, causa e quanto si è perso, tutto o una parte. Dopo una perdita totale, risemina o lascia il terreno libero; dopo una parte, la coltura continua. Compare in Stagioni, nel PDF e in Esporta tutto.
+Crops, year by year	Le colture, anno per anno
+sown	seminata
+harvested	raccolta
+CROP LOST	COLTURA PERSA
+drought	siccità
+waterlogging	ristagno d'acqua
+disease or pests	malattia o parassiti
+other cause	altra causa
+Area affected, ha	Superficie colpita, ha
+Cause of the loss	Causa della perdita
+Lost, %	Perso, %

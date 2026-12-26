@@ -2140,9 +2140,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Güncellemeden sonra daha önce incelenen hatalar ve uyarılar (güncellemeden veya son Gönder ya da Kaydet işleminden eski olanlar) ayrı bir bölüme geçer ve sayılmaz.
 The servers are not answering, trying again in 3 minutes	Sunucular yanıt vermiyor, 3 dakika sonra yeniden denenecek
 Warnings valid as of	Uyarılar geçerli: saat
-Everything the app did in the last 14 days; errors stay longer.	Uygulamanın son 14 günde yaptığı her şey; hatalar daha uzun kalır.
-last 14 days, for troubleshooting	son 14 gün, sorun giderme için
-It keeps the last 14 days; errors stay longer.	Son 14 günü saklar; hatalar daha uzun kalır.
+Everything the app did in the last 30 days; errors stay longer.	Uygulamanın son 30 günde yaptığı her şey; hatalar daha uzun kalır.
+last 30 days, for troubleshooting	son 30 gün, sorun giderme için
+It keeps the last 30 days; errors stay longer.	Son 30 günü saklar; hatalar daha uzun kalır.
 The window shows the latest part; Share and Save give the whole log.	Pencere en son bölümü gösterir; Paylaş ve Kaydet günlüğün tamamını verir.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST satırları MeteoAlarm'ın yeni hizmetini kullanılanla karşılaştırır; ekran onu henüz kullanmaz.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir.
@@ -2743,3 +2743,37 @@ Which parcels	Hangi tarlalar
 All parcels	Tüm tarlalar
 Done · {1} chosen	Tamam · {1} seçildi
 Choose at least one parcel	En az bir tarla seçin
+Crop lost	Ürün kaybı
+Date of the loss	Kayıp tarihi
+Cause	Nedeni
+How much was lost	Ne kadarı kayboldu
+Percent lost	Kaybedilen yüzde
+Area affected	Etkilenen alan
+A part	Bir kısmı
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Kayıp parselin geçmişine yazılır. Meyve bahçesi veya bağ parselde kalır.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Kayıp parselin geçmişine yazılır. Hepsi kaybolduysa yeniden ekebilir veya tarlayı boş bırakabilirsiniz; yalnızca bir kısmıysa ürün devam eder.
+Choose the cause	Nedeni seçin
+Write a percent from 1 to 100	1 ile 100 arasında bir yüzde yazın
+The date is before the sowing	Tarih ekimden önce
+Sow again?	Yeniden ekilsin mi?
+Choose the new crop now, or leave the field free.	Yeni ürünü şimdi seçin veya tarlayı boş bırakın.
+Sow again	Yeniden ek
+Leave it free	Boş kalsın
+all	tümü
+lost	kayıp
+in the field	tarlada
+lost on 	kayıp: 
+loss on 	kısmi kayıp: 
+lost 	kayıp 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	ÜRÜN KAYBI, ürün kartında: tarih, neden ve ne kadarının kaybolduğu, tümü veya bir kısmı. Tam kayıptan sonra yeniden ekin veya tarlayı boş bırakın; kısmi kayıpta ürün devam eder. Sezonlar, PDF ve Tümünü dışa aktar içinde görünür.
+Crops, year by year	Yıllara göre ürünler
+sown	ekildi
+harvested	hasat edildi
+CROP LOST	ÜRÜN KAYBI
+drought	kuraklık
+waterlogging	su göllenmesi
+disease or pests	hastalık veya zararlılar
+other cause	başka neden
+Area affected, ha	Etkilenen alan, ha
+Cause of the loss	Kaybın nedeni
+Lost, %	Kayıp, %

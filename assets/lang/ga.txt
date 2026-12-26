@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Tar éis nuashonraithe, téann na hearráidí agus rabhaidh a ndearnadh scrúdú orthu cheana (níos sine ná an nuashonrú nó ná an Seoladh nó Sábháil is déanaí) isteach i rannóg dá gcuid féin agus ní chuirtear san áireamh iad.
 The servers are not answering, trying again in 3 minutes	Níl na freastalaithe ag freagairt, déanfar iarracht arís i gceann 3 nóiméad
 Warnings valid as of	Rabhaidh bailí ag
-Everything the app did in the last 14 days; errors stay longer.	An t-iomlán a rinne an aip le 14 lá anuas; fanann earráidí níos faide.
-last 14 days, for troubleshooting	na 14 lá seo caite, chun fadhbanna a réiteach
-It keeps the last 14 days; errors stay longer.	Coinníonn sí na 14 lá seo caite; fanann earráidí níos faide.
+Everything the app did in the last 30 days; errors stay longer.	An t-iomlán a rinne an aip le 30 lá anuas; fanann earráidí níos faide.
+last 30 days, for troubleshooting	na 30 lá seo caite, chun fadhbanna a réiteach
+It keeps the last 30 days; errors stay longer.	Coinníonn sí na 30 lá seo caite; fanann earráidí níos faide.
 The window shows the latest part; Share and Save give the whole log.	Taispeánann an fhuinneog an chuid is déanaí; tugann Roinn agus Sábháil an logleabhar iomlán.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Cuireann línte TEST seirbhís nua MeteoAlarm i gcomparáid leis an gceann atá in úsáid; ní úsáideann an scáileán í fós.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad.
@@ -2809,3 +2809,37 @@ Which parcels	Cé na páirceanna
 All parcels	Gach páirc
 Done · {1} chosen	Déanta · {1} roghnaithe
 Choose at least one parcel	Roghnaigh páirc amháin ar a laghad
+Crop lost	Barr caillte
+Date of the loss	Dáta an chaillteanais
+Cause	Cúis
+How much was lost	Cé mhéad a cailleadh
+Percent lost	Céatadán caillte
+Area affected	Achar buailte
+A part	Cuid de
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Téann an caillteanas i stair na páirce. Fanann an t-úllord nó an fíonghort sa pháirc.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Téann an caillteanas i stair na páirce. Má cailleadh gach rud, is féidir cur arís nó an pháirc a fhágáil saor; mura raibh ann ach cuid, leanann an barr.
+Choose the cause	Roghnaigh an chúis
+Write a percent from 1 to 100	Scríobh céatadán ó 1 go 100
+The date is before the sowing	Tá an dáta roimh an gcur
+Sow again?	Cur arís?
+Choose the new crop now, or leave the field free.	Roghnaigh an barr nua anois nó fág an pháirc saor.
+Sow again	Cuir arís
+Leave it free	Fág saor é
+all	gach rud
+lost	caillte
+in the field	sa pháirc
+lost on 	caillte ar 
+loss on 	caillteanas ar 
+lost 	caillte 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	BARR CAILLTE, ar chárta an bhairr: an dáta, an chúis agus cé mhéad a cailleadh, gach rud nó cuid. Tar éis caillteanas iomlán, cuir arís nó fág an pháirc saor; tar éis cuid, leanann an barr. Le feiceáil in Séasúir, sa PDF agus in Easpórtáil gach rud.
+Crops, year by year	Barra, bliain ar bhliain
+sown	curtha
+harvested	bainte
+CROP LOST	BARR CAILLTE
+drought	triomach
+waterlogging	uisce ina luí
+disease or pests	galar nó lotnaidí
+other cause	cúis eile
+Area affected, ha	Achar buailte, ha
+Cause of the loss	Cúis an chaillteanais
+Lost, %	Caillte, %

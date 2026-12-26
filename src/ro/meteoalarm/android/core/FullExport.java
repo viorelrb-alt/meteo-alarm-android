@@ -55,12 +55,17 @@ public final class FullExport {
 		Table w = new Table(Tr.ro() ? "irigari.csv" : "irrigation.csv", date(), sub(), label("mm"), label("m3"), label("note"));
 		Table h = new Table(Tr.ro() ? "recolte.csv" : "harvests.csv", date(), sub(), label("crop"), label("variety"), label("sow"), label("tha"),
 				label("t"), label("ha"), label("note"));
+		Table x = new Table(Tr.ro() ? "culturi-pierdute.csv" : "lost-crops.csv", date(), sub(), label("crop"), label("variety"), label("sow"), label("cause"),
+				label("pct"), Tr.t("Area affected, ha", "Suprafață afectată, ha"), label("note"));
 		for (Crops.Ev e : evs) {
 			if (e.kind.equals(Crops.TREAT))
 				t.rows.add(new String[] { e.date, e.time, where(parcel, e.where), val(e, "product"), val(e, "subst"), val(e, "type"), val(e, "dose"),
 						val(e, "unit"), val(e, "phi"), val(e, "wx"), val(e, "wT"), val(e, "wW"), val(e, "wH"), val(e, "wD"), val(e, "wR") });
 			else if (e.kind.equals(Crops.IRRIG))
 				w.rows.add(new String[] { e.date, where(parcel, e.where), val(e, "mm"), val(e, "m3"), val(e, "note") });
+			else if (e.kind.equals(Crops.LOST))
+				x.rows.add(new String[] { e.date, where(parcel, e.where), val(e, "crop"), val(e, "variety"), val(e, "sow"), val(e, "cause"), val(e, "pct"),
+						val(e, "ha"), val(e, "note") });
 			else if (e.kind.equals(Crops.HARVEST))
 				h.rows.add(new String[] { e.date, where(parcel, e.where), val(e, "crop"), val(e, "variety"), val(e, "sow"), val(e, "tha"), val(e, "t"),
 						val(e, "ha"), val(e, "note") });
@@ -76,18 +81,27 @@ public final class FullExport {
 		}
 		out.add(d);
 		out.add(h);
+		out.add(x);
 
 		Table s = new Table(Tr.ro() ? "sezoane.csv" : "seasons.csv", label("crop"), label("variety"), sub(), label("sow"), Tr.t("Harvest date", "Data recoltării"),
 				Tr.t("Days", "Zile"), Tr.t("Days with weather", "Zile cu vreme"), label("tha"), label("t"), label("ha"), Tr.t("Rain, mm", "Ploaie, mm"),
-				Tr.t("Degree-days", "Grade-zile"), Tr.t("Irrigation, mm", "Irigare, mm"), Tr.t("Treatments", "Tratamente"), Tr.t("Products", "Produse"), label("note"));
+				Tr.t("Degree-days", "Grade-zile"), Tr.t("Irrigation, mm", "Irigare, mm"), Tr.t("Treatments", "Tratamente"), Tr.t("Products", "Produse"), label("note"),
+				Tr.t("Date of the loss", "Data pierderii"), label("pct"), label("cause"));
 		for (Crops.Season y : Crops.seasons(evs, kept)) {
 			Agro.Crop c = y.agro();
 			boolean sown = y.sow.length() == 10;
 			StringBuilder pr = new StringBuilder();
 			for (String p : y.products) pr.append(pr.length() > 0 ? ", " : "").append(p);
-			s.rows.add(new String[] { c != null ? c.name() : y.crop, y.variety, where(parcel, y.where), y.sow, y.harvest, sown ? String.valueOf(y.days) : "",
+			StringBuilder when = new StringBuilder(), much = new StringBuilder(), why = new StringBuilder();
+			for (Crops.Ev e : y.losses) {
+				String sep = when.length() > 0 ? ", " : "";
+				when.append(sep).append(e.date);
+				much.append(sep).append(val(e, "pct"));
+				why.append(sep).append(val(e, "cause"));
+			}
+			s.rows.add(new String[] { c != null ? c.name() : y.crop, y.variety, where(parcel, y.where), y.sow, y.lost ? "" : y.harvest, sown ? String.valueOf(y.days) : "",
 					sown ? String.valueOf(y.known) : "", number(y.tha), number(y.t), number(y.ha), number(y.rain), Double.isNaN(y.gdd) ? "" : String.valueOf(Math.round(y.gdd)),
-					sown ? number(y.irrig) : "", sown ? String.valueOf(y.treats) : "", pr.toString(), y.note });
+					sown ? number(y.irrig) : "", sown ? String.valueOf(y.treats) : "", pr.toString(), y.note, when.toString(), much.toString(), why.toString() });
 		}
 		out.add(s);
 		return out;
@@ -95,7 +109,7 @@ public final class FullExport {
 
 	/** The facts' fields in their order in the log table; the others after, as met. */
 	private static final String[] KEYS = { "product", "subst", "type", "dose", "unit", "phi", "mm", "m3", "crop", "variety", "sow", "name", "phase", "tha", "t", "ha",
-			"rain", "est", "min", "max", "soil", "seen", "text", "note", "wx", "wT", "wW", "wH", "wD", "wR", "n", "lines" };
+			"cause", "pct", "rain", "est", "min", "max", "soil", "seen", "text", "note", "wx", "wT", "wW", "wH", "wD", "wR", "n", "lines" };
 
 	/** Every fact of the log, a line each; a column for each field that some fact has. */
 	private static Table log(String parcel, List<Crops.Ev> evs) {
@@ -149,9 +163,10 @@ public final class FullExport {
 			}
 			return b.toString();
 		}
+		if (k.equals("cause")) return Crops.causeName(v);
 		// "phase" is its number; the name is in "name"
 		if (k.equals("phase")) return e.get("name").length() > 0 ? "" : v;
-		for (String n : new String[] { "dose", "phi", "mm", "m3", "tha", "t", "ha", "rain", "est", "min", "max", "soil", "wT", "wW", "wH", "wD", "wR" })
+		for (String n : new String[] { "dose", "phi", "mm", "m3", "pct", "tha", "t", "ha", "rain", "est", "min", "max", "soil", "wT", "wW", "wH", "wD", "wR" })
 			if (k.equals(n)) return number(e.num(k));
 		return v;
 	}
@@ -186,6 +201,7 @@ public final class FullExport {
 		if (k.equals(Crops.SOW)) return Tr.t("Sown", "Semănat");
 		if (k.equals(Crops.CROP)) return Tr.t("Crop chosen", "Cultură aleasă");
 		if (k.equals(Crops.HARVEST)) return Tr.t("Harvested", "Recoltat");
+		if (k.equals(Crops.LOST)) return Tr.t("Crop lost", "Cultură pierdută");
 		if (k.equals(Crops.SPLIT)) return Tr.t("Parcel split", "Parcelă împărțită");
 		if (k.equals(Crops.MERGE)) return Tr.t("Parcel joined back", "Parcelă unită la loc");
 		if (k.equals(Crops.CREATED)) return Tr.t("History started", "Istoric început");
@@ -216,6 +232,8 @@ public final class FullExport {
 		if (k.equals("max")) return Tr.t("High measured, °C", "Maxima măsurată, °C");
 		if (k.equals("soil")) return Tr.t("Soil moisture, %", "Umiditate sol, %");
 		if (k.equals("seen")) return Tr.t("You saw", "Ai văzut");
+		if (k.equals("cause")) return Tr.t("Cause of the loss", "Motivul pierderii");
+		if (k.equals("pct")) return Tr.t("Lost, %", "Pierdut, %");
 		if (k.equals("text")) return Tr.t("Note text", "Textul notei");
 		if (k.equals("note")) return Tr.t("Note", "Notă");
 		if (k.equals("wx")) return Tr.t("Spray weather", "Vremea la stropit");

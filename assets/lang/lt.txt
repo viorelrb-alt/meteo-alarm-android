@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po atnaujinimo jau peržiūrėtos klaidos ir įspėjimai (senesni už atnaujinimą arba paskutinį Siuntimą ar Išsaugojimą) perkeliami į atskirą skyrių ir neskaičiuojami.
 The servers are not answering, trying again in 3 minutes	Serveriai neatsako, bandysime dar kartą po 3 minučių
 Warnings valid as of	Perspėjimai galioja nuo
-Everything the app did in the last 14 days; errors stay longer.	Viskas, ką programa darė per pastarąsias 14 dienų; klaidos išlieka ilgiau.
-last 14 days, for troubleshooting	pastarosios 14 dienų, problemoms šalinti
-It keeps the last 14 days; errors stay longer.	Išsaugo pastarąsias 14 dienų; klaidos išlieka ilgiau.
+Everything the app did in the last 30 days; errors stay longer.	Viskas, ką programa darė per pastarąsias 30 dienų; klaidos išlieka ilgiau.
+last 30 days, for troubleshooting	pastarosios 30 dienų, problemoms šalinti
+It keeps the last 30 days; errors stay longer.	Išsaugo pastarąsias 30 dienų; klaidos išlieka ilgiau.
 The window shows the latest part; Share and Save give the whole log.	Languje rodoma naujausia dalis; Bendrinti ir Įrašyti pateikia visą žurnalą.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST eilutės lygina naują „MeteoAlarm“ paslaugą su naudojama; ekranas jos dar nenaudoja.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių.
@@ -2809,3 +2809,37 @@ Which parcels	Kurie sklypai
 All parcels	Visi sklypai
 Done · {1} chosen	Atlikta · pasirinkta {1}
 Choose at least one parcel	Pasirinkite bent vieną sklypą
+Crop lost	Pasėlis prarastas
+Date of the loss	Praradimo data
+Cause	Priežastis
+How much was lost	Kiek prarasta
+Percent lost	Prarastas procentas
+Area affected	Paveiktas plotas
+A part	Dalis
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Praradimas įrašomas į lauko istoriją. Sodas ar vynuogynas lieka lauke.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Praradimas įrašomas į lauko istoriją. Jei prarasta viskas, galite sėti iš naujo arba palikti lauką laisvą; jei tik dalis, pasėlis auga toliau.
+Choose the cause	Pasirinkite priežastį
+Write a percent from 1 to 100	Įrašykite procentą nuo 1 iki 100
+The date is before the sowing	Data ankstesnė už sėją
+Sow again?	Sėti iš naujo?
+Choose the new crop now, or leave the field free.	Pasirinkite naują kultūrą dabar arba palikite lauką laisvą.
+Sow again	Sėti iš naujo
+Leave it free	Palikti laisvą
+all	viskas
+lost	prarastas
+in the field	lauke
+lost on 	prarastas 
+loss on 	praradimas 
+lost 	prarastas 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	PASĖLIS PRARASTAS, pasėlio kortelėje: data, priežastis ir kiek prarasta, viskas ar dalis. Praradę viską, sėkite iš naujo arba palikite lauką laisvą; praradę dalį, pasėlis auga toliau. Matoma: Sezonai, PDF ir Eksportuoti viską.
+Crops, year by year	Pasėliai pagal metus
+sown	pasėta
+harvested	nuimta
+CROP LOST	PASĖLIS PRARASTAS
+drought	sausra
+waterlogging	užmirkimas
+disease or pests	liga ar kenkėjai
+other cause	kita priežastis
+Area affected, ha	Paveiktas plotas, ha
+Cause of the loss	Praradimo priežastis
+Lost, %	Prarasta, %

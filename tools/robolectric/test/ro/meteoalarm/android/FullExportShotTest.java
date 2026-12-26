@@ -181,7 +181,7 @@ public class FullExportShotTest {
 		f.write(zip);
 		f.close();
 		Map<String, String> t = unzip(zip);
-		check(t.size() == 6, "six tables " + t.keySet());
+		check(t.size() == 7, "seven tables " + t.keySet());
 		for (Map.Entry<String, String> e : t.entrySet()) {
 			columns(e.getKey(), e.getValue());
 			System.out.println("DBG ---- " + e.getKey());

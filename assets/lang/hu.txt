@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Frissítés után a már átnézett hibák és figyelmeztetések (a frissítésnél vagy az utolsó Küldésnél vagy Mentésnél régebbiek) külön szakaszba kerülnek, és nem számítanak.
 The servers are not answering, trying again in 3 minutes	A szerverek nem válaszolnak, újrapróbálás 3 perc múlva
 Warnings valid as of	Figyelmeztetések érvényesek:
-Everything the app did in the last 14 days; errors stay longer.	Minden, amit az alkalmazás az elmúlt 14 napban tett; a hibák tovább maradnak.
-last 14 days, for troubleshooting	utolsó 14 nap, hibakereséshez
-It keeps the last 14 days; errors stay longer.	Az utolsó 14 napot őrzi; a hibák tovább maradnak.
+Everything the app did in the last 30 days; errors stay longer.	Minden, amit az alkalmazás az elmúlt 30 napban tett; a hibák tovább maradnak.
+last 30 days, for troubleshooting	utolsó 30 nap, hibakereséshez
+It keeps the last 30 days; errors stay longer.	Az utolsó 30 napot őrzi; a hibák tovább maradnak.
 The window shows the latest part; Share and Save give the whole log.	Az ablak a legutóbbi részt mutatja; a Megosztás és a Mentés a teljes naplót adja.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	A TEST sorok összehasonlítják a MeteoAlarm új szolgáltatását a használttal; a képernyő még nem használja.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
@@ -2809,3 +2809,37 @@ Which parcels	Mely parcellák
 All parcels	Minden parcella
 Done · {1} chosen	Kész · {1} kiválasztva
 Choose at least one parcel	Válasszon legalább egy parcellát
+Crop lost	Elveszett kultúra
+Date of the loss	A veszteség dátuma
+Cause	Ok
+How much was lost	Mennyi veszett el
+Percent lost	Elveszett százalék
+Area affected	Érintett terület
+A part	Egy része
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	A veszteség bekerül a parcella történetébe. A gyümölcsös vagy szőlő a parcellán marad.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	A veszteség bekerül a parcella történetébe. Ha minden elveszett, újravetheted vagy szabadon hagyhatod a földet; ha csak egy része, a kultúra folytatódik.
+Choose the cause	Válaszd ki az okot
+Write a percent from 1 to 100	Írj be egy százalékot 1 és 100 között
+The date is before the sowing	A dátum a vetés előtti
+Sow again?	Újraveted?
+Choose the new crop now, or leave the field free.	Válaszd ki most az új kultúrát, vagy hagyd szabadon a földet.
+Sow again	Újravetés
+Leave it free	Maradjon szabad
+all	minden
+lost	elveszett
+in the field	a földön
+lost on 	elveszett 
+loss on 	veszteség 
+lost 	elveszett 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	ELVESZETT KULTÚRA, a kultúra kártyáján: dátum, ok és mennyi veszett el, minden vagy egy része. Teljes veszteség után vesd újra, vagy hagyd szabadon a földet; részleges után a kultúra folytatódik. Látható: Szezonok, PDF és Minden exportálása.
+Crops, year by year	Kultúrák évenként
+sown	elvetve
+harvested	betakarítva
+CROP LOST	ELVESZETT KULTÚRA
+drought	aszály
+waterlogging	vízállás
+disease or pests	betegség vagy kártevők
+other cause	más ok
+Area affected, ha	Érintett terület, ha
+Cause of the loss	A veszteség oka
+Lost, %	Elveszett, %

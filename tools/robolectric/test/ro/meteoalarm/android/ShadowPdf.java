@@ -24,7 +24,9 @@ public class ShadowPdf {
 		PAGES.add(b);
 		Canvas c = new Canvas(b);
 		c.scale(2, 2);
-		Constructor<?> k = PdfDocument.Page.class.getDeclaredConstructors()[0];
+		Constructor<?> k = null;
+		for (Constructor<?> x : PdfDocument.Page.class.getDeclaredConstructors())
+			for (Class<?> t : x.getParameterTypes()) if (t == Canvas.class) k = x;
 		k.setAccessible(true);
 		Class<?>[] types = k.getParameterTypes();
 		Object[] v = new Object[types.length];

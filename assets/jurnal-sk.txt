@@ -1,5 +1,7 @@
-Súčasná verzia: v.2.363 · 26.12.2026
+Súčasná verzia: v.2.364 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Stratená plodina|Dátum, príčina a koľko; zostáva v Sezónach a v PDF.
+»@log Denník|Uchováva posledných 30 dní.
 »@parcel Výber pozemkov|Zoznam so začiarknutiami, ktorý sa pri výbere nehýbe.
 »@parcel Export všetkého|Všetky údaje pozemku ako tabuľky pre Excel v jednom archíve.
 »@parcel Kópie bez výberu priečinka|Aplikácia ich ukladá sama a pri obnovení ich ukáže.

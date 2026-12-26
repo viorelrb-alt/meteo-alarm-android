@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po aktualizacji błędy i ostrzeżenia już przejrzane (starsze niż aktualizacja lub ostatnie Wysłanie albo Zapis) trafiają do osobnej sekcji i nie są liczone.
 The servers are not answering, trying again in 3 minutes	Serwery nie odpowiadają, ponowna próba za 3 minuty
 Warnings valid as of	Ostrzeżenia ważne o
-Everything the app did in the last 14 days; errors stay longer.	Wszystko, co aplikacja robiła przez ostatnie 14 dni; błędy zostają dłużej.
-last 14 days, for troubleshooting	ostatnie 14 dni, do rozwiązywania problemów
-It keeps the last 14 days; errors stay longer.	Przechowuje ostatnie 14 dni; błędy zostają dłużej.
+Everything the app did in the last 30 days; errors stay longer.	Wszystko, co aplikacja robiła przez ostatnie 30 dni; błędy zostają dłużej.
+last 30 days, for troubleshooting	ostatnie 30 dni, do rozwiązywania problemów
+It keeps the last 30 days; errors stay longer.	Przechowuje ostatnie 30 dni; błędy zostają dłużej.
 The window shows the latest part; Share and Save give the whole log.	Okno pokazuje najnowszą część; Udostępnij i Zapisz dają cały dziennik.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Wiersze TEST porównują nową usługę MeteoAlarm z używaną; ekran jeszcze jej nie używa.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty.
@@ -2809,3 +2809,37 @@ Which parcels	Które działki
 All parcels	Wszystkie działki
 Done · {1} chosen	Gotowe · wybrano {1}
 Choose at least one parcel	Wybierz co najmniej jedną działkę
+Crop lost	Uprawa stracona
+Date of the loss	Data straty
+Cause	Przyczyna
+How much was lost	Ile przepadło
+Percent lost	Utracony procent
+Area affected	Dotknięta powierzchnia
+A part	Część
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Strata trafia do historii działki. Sad lub winnica zostaje na działce.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Strata trafia do historii działki. Jeśli przepadło wszystko, możesz zasiać ponownie lub zostawić pole wolne; jeśli tylko część, uprawa trwa dalej.
+Choose the cause	Wybierz przyczynę
+Write a percent from 1 to 100	Wpisz procent od 1 do 100
+The date is before the sowing	Data jest wcześniejsza niż siew
+Sow again?	Zasiać ponownie?
+Choose the new crop now, or leave the field free.	Wybierz teraz nową uprawę lub zostaw pole wolne.
+Sow again	Zasiej ponownie
+Leave it free	Zostaw wolne
+all	wszystko
+lost	stracona
+in the field	w polu
+lost on 	stracona 
+loss on 	strata 
+lost 	stracona 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	UPRAWA STRACONA, na karcie uprawy: data, przyczyna i ile przepadło, wszystko lub część. Po stracie całości zasiej ponownie lub zostaw pole wolne; po stracie części uprawa trwa dalej. Widać to w: Sezony, w PDF i w: Eksportuj wszystko.
+Crops, year by year	Uprawy według lat
+sown	zasiana
+harvested	zebrana
+CROP LOST	UPRAWA STRACONA
+drought	susza
+waterlogging	zastoiska wodne
+disease or pests	choroba lub szkodniki
+other cause	inna przyczyna
+Area affected, ha	Dotknięta powierzchnia, ha
+Cause of the loss	Przyczyna straty
+Lost, %	Utracono, %

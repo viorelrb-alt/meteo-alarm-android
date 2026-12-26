@@ -1,5 +1,7 @@
-Praegune versioon: v.2.363 · 26.12.2026
+Praegune versioon: v.2.364 · 26.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Kultuur hävinud|Kuupäev, põhjus ja kogus; jääb Hooaegadesse ja PDF-i.
+»@log Päevik|Hoiab viimased 30 päeva.
 »@parcel Põldude valik|Märkeruutudega loend, mis valimisel paigale jääb.
 »@parcel Ekspordi kõik|Põllu kõik andmed Exceli tabelitena ühes arhiivis.
 »@parcel Koopiad ilma kausta valimata|Rakendus hoiab neid ise ja näitab taastamisel.

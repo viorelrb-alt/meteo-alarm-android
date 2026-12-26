@@ -1,5 +1,7 @@
-Geçerli sürüm: v.2.363 · 26.12.2026
+Geçerli sürüm: v.2.364 · 26.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Ürün kaybı|Tarih, neden ve miktar; Sezonlarda ve PDF içinde kalır.
+»@log Günlük|Son 30 günü saklar.
 »@parcel Tarla seçimi|İşaretlerken yerinde duran bir onay listesi.
 »@parcel Tümünü dışa aktar|Parselin tüm verileri Excel tabloları olarak tek arşivde.
 »@parcel Klasör seçmeden kopyalar|Uygulama bunları kendisi saklar ve geri yüklerken gösterir.

@@ -1,5 +1,7 @@
-Verżjoni attwali: v.2.363 · 26.12.2026
+Verżjoni attwali: v.2.364 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Wiċċ mitluf|Id-data, il-kawża u kemm; jibqa' fl-Istaġuni u fil-PDF.
+»@log Djarju|Iżomm l-aħħar 30 jum.
 »@parcel Għażla tal-għelieqi|Lista bil-marki li ma titħarrikx meta tagħżel.
 »@parcel Esporta kollox|Id-dejta kollha tal-għalqa bħala tabelli għal Excel, f'arkivju wieħed.
 »@parcel Kopji bla għażla ta' folder|L-app iżżommhom waħidha u turihom meta tirrestawra.

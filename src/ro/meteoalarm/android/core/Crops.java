@@ -162,7 +162,19 @@ public final class Crops {
 
 	/** The kinds of facts. */
 	public static final String CREATED = "created", SPLIT = "split", MERGE = "merge", SOW = "sow", PHASE = "phase", IRRIG = "irrig", MEAS = "meas",
-			TREAT = "treat", NOTE = "note", HARVEST = "harvest", CROP = "crop";
+			TREAT = "treat", NOTE = "note", HARVEST = "harvest", CROP = "crop", LOST = "lost";
+
+	/** v2.363: why a crop was lost (the keys kept in the log). */
+	public static final String[] CAUSES = { "drought", "frost", "hail", "water", "pest", "other" };
+
+	public static String causeName(String key) {
+		if (key.equals("drought")) return Tr.t("drought", "secetă");
+		if (key.equals("frost")) return Tr.t("frost", "îngheț");
+		if (key.equals("hail")) return Tr.t("hail", "grindină");
+		if (key.equals("water")) return Tr.t("waterlogging", "băltire");
+		if (key.equals("pest")) return Tr.t("disease or pests", "boală sau dăunători");
+		return Tr.t("other cause", "altă cauză");
+	}
 
 	/** One fact: its date ("yyyy-MM-dd") and time ("HH:mm" or ""), kind, where ("" the whole parcel, else 'A'..'D'), its fields. */
 	public static final class Ev {
@@ -225,6 +237,11 @@ public final class Crops {
 			}
 			return e.date.length() == 10 && e.kind.length() > 0 ? e : null;
 		}
+	}
+
+	/** True when fact E ends the crop's season: a harvest, or a crop lost whole. */
+	public static boolean ends(Ev e) {
+		return e.kind.equals(HARVEST) || e.kind.equals(LOST) && e.num("pct") >= 100;
 	}
 
 	public static String num(double v) {
@@ -579,6 +596,10 @@ public final class Crops {
 		public double irrig;
 		/** The rain (mm) and the degree-days over the known days; NaN unknown. */
 		public double rain = Double.NaN, gdd = Double.NaN;
+		/** v2.363: the season ended with the crop lost whole (HARVEST is then the day of the loss). */
+		public boolean lost;
+		/** The losses of the season, the earliest first: the part ones and, last, the whole one. */
+		public final List<Ev> losses = new ArrayList<Ev>();
 
 		/** True when the weather is known for at least 80% of the season's days. */
 		public boolean complete() {
@@ -594,10 +615,20 @@ public final class Crops {
 	/** The seasons of the log EVS with the kept days DAYS (may be null), the latest harvest first. */
 	public static List<Season> seasons(List<Ev> evs, Agro.Days days) {
 		List<Season> out = new ArrayList<Season>();
-		for (int i = evs.size() - 1; i >= 0; i--) {
-			Ev h = evs.get(i);
-			if (!h.kind.equals(HARVEST)) continue;
+		List<Ev> part = new ArrayList<Ev>();
+		for (Ev h : evs) {
+			if (h.kind.equals(LOST) && !ends(h)) part.add(h);
+			if (!ends(h)) continue;
 			Season s = new Season();
+			s.lost = h.kind.equals(LOST);
+			// the part losses of this crop on this piece since its last season ended
+			for (java.util.Iterator<Ev> it = part.iterator(); it.hasNext();) {
+				Ev l = it.next();
+				if (!l.where.equals(h.where)) continue;
+				if (l.get("crop").equals(h.get("crop"))) s.losses.add(l);
+				it.remove();
+			}
+			if (s.lost) s.losses.add(h);
 			s.crop = h.get("crop");
 			s.variety = h.get("variety");
 			s.where = h.where;

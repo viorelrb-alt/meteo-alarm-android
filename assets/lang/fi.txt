@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Päivityksen jälkeen jo tarkastetut virheet ja varoitukset (päivitystä tai viimeistä Lähetystä tai Tallennusta vanhemmat) siirtyvät omaan osioonsa eikä niitä lasketa.
 The servers are not answering, trying again in 3 minutes	Palvelimet eivät vastaa, yritetään uudelleen 3 minuutin kuluttua
 Warnings valid as of	Varoitukset voimassa klo
-Everything the app did in the last 14 days; errors stay longer.	Kaikki, mitä sovellus on tehnyt viimeisten 14 päivän aikana; virheet säilyvät pidempään.
-last 14 days, for troubleshooting	viimeiset 14 päivää, vianetsintään
-It keeps the last 14 days; errors stay longer.	Se säilyttää viimeiset 14 päivää; virheet säilyvät pidempään.
+Everything the app did in the last 30 days; errors stay longer.	Kaikki, mitä sovellus on tehnyt viimeisten 30 päivän aikana; virheet säilyvät pidempään.
+last 30 days, for troubleshooting	viimeiset 30 päivää, vianetsintään
+It keeps the last 30 days; errors stay longer.	Se säilyttää viimeiset 30 päivää; virheet säilyvät pidempään.
 The window shows the latest part; Share and Save give the whole log.	Ikkuna näyttää viimeisen osan; Jaa ja Tallenna antavat koko lokin.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-rivit vertaavat MeteoAlarmin uutta palvelua käytössä olevaan; näyttö ei käytä sitä vielä.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
@@ -2809,3 +2809,37 @@ Which parcels	Mitkä lohkot
 All parcels	Kaikki lohkot
 Done · {1} chosen	Valmis · {1} valittu
 Choose at least one parcel	Valitse vähintään yksi lohko
+Crop lost	Kasvusto menetetty
+Date of the loss	Menetyksen päivä
+Cause	Syy
+How much was lost	Paljonko menetettiin
+Percent lost	Menetetty prosentti
+Area affected	Vahingoittunut ala
+A part	Osa
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Menetys kirjataan lohkon historiaan. Hedelmätarha tai viinitarha jää lohkolle.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Menetys kirjataan lohkon historiaan. Jos kaikki menetettiin, voit kylvää uudelleen tai jättää pellon tyhjäksi; jos vain osa, kasvusto jatkuu.
+Choose the cause	Valitse syy
+Write a percent from 1 to 100	Anna prosentti väliltä 1–100
+The date is before the sowing	Päivä on ennen kylvöä
+Sow again?	Kylvetäänkö uudelleen?
+Choose the new crop now, or leave the field free.	Valitse uusi kasvi nyt tai jätä pelto tyhjäksi.
+Sow again	Kylvä uudelleen
+Leave it free	Jätä tyhjäksi
+all	kaikki
+lost	menetetty
+in the field	pellolla
+lost on 	menetetty 
+loss on 	menetys 
+lost 	menetetty 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	KASVUSTO MENETETTY, kasvin kortilla: päivä, syy ja paljonko menetettiin, kaikki tai osa. Täyden menetyksen jälkeen kylvä uudelleen tai jätä pelto tyhjäksi; osittaisen jälkeen kasvusto jatkuu. Näkyy kohdissa Kaudet, PDF ja Vie kaikki.
+Crops, year by year	Kasvit vuosittain
+sown	kylvetty
+harvested	korjattu
+CROP LOST	KASVUSTO MENETETTY
+drought	kuivuus
+waterlogging	märkyys
+disease or pests	tauti tai tuholaiset
+other cause	muu syy
+Area affected, ha	Vahingoittunut ala, ha
+Cause of the loss	Menetyksen syy
+Lost, %	Menetetty, %

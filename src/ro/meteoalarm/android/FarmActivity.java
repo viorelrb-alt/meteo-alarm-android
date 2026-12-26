@@ -195,6 +195,9 @@ public final class FarmActivity extends Activity {
 				// v2.020: from the Statistics of the main screen; back or Save return there.
 				editBack = 2;
 				showEdit(p);
+				// v2.363: sowing again after a lost crop, from the main screen
+				String resow = getIntent().getStringExtra("resow");
+				if (resow != null && resow.length() == 1 && editor != null) editor.resow(resow.charAt(0));
 			} else showStats(id);
 			return;
 		}
@@ -4481,6 +4484,14 @@ public final class FarmActivity extends Activity {
 				if (screen.equals("stats")) showStats(curId);
 			}
 		});
+		crops.resow = new CropUi.Resow() {
+			public void resow(Parcels.Parcel p, char code) {
+				editBack = screen.equals("stats") ? 1 : 0;
+				editor = null; // the state read again: the crop has just been closed
+				showEdit(p);
+				if (editor != null) editor.resow(code);
+			}
+		};
 		return crops;
 	}
 

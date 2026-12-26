@@ -1,5 +1,7 @@
-Pašreizējā versija: v.2.363 · 26.12.2026
+Pašreizējā versija: v.2.364 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Kultūra zaudēta|Datums, cēlonis un apjoms; paliek Sezonās un PDF.
+»@log Žurnāls|Glabā pēdējās 30 dienas.
 »@parcel Lauku izvēle|Saraksts ar ķekšiem, kas atzīmējot nekustas.
 »@parcel Eksportēt visu|Visi lauka dati kā Excel tabulas vienā arhīvā.
 »@parcel Kopijas bez mapes izvēles|Lietotne tās glabā pati un parāda atjaunojot.

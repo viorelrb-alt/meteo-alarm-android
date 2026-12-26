@@ -2206,9 +2206,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	Po aktualizaci se již prověřené chyby a varování (starší než aktualizace nebo než poslední Odeslání či Uložení) přesunou do vlastní části a nepočítají se.
 The servers are not answering, trying again in 3 minutes	Servery neodpovídají, zkusíme to znovu za 3 minuty
 Warnings valid as of	Výstrahy platné k
-Everything the app did in the last 14 days; errors stay longer.	Vše, co aplikace dělala za posledních 14 dní; chyby se uchovávají déle.
-last 14 days, for troubleshooting	posledních 14 dní, pro hledání potíží
-It keeps the last 14 days; errors stay longer.	Uchovává posledních 14 dní; chyby zůstávají déle.
+Everything the app did in the last 30 days; errors stay longer.	Vše, co aplikace dělala za posledních 30 dní; chyby se uchovávají déle.
+last 30 days, for troubleshooting	posledních 30 dní, pro hledání potíží
+It keeps the last 30 days; errors stay longer.	Uchovává posledních 30 dní; chyby zůstávají déle.
 The window shows the latest part; Share and Save give the whole log.	Okno ukazuje poslední část; Sdílet a Uložit dají celý deník.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Řádky TEST porovnávají novou službu MeteoAlarm s tou, která se používá; obrazovka ji zatím nepoužívá.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu.
@@ -2809,3 +2809,37 @@ Which parcels	Které pozemky
 All parcels	Všechny pozemky
 Done · {1} chosen	Hotovo · vybráno {1}
 Choose at least one parcel	Vyberte alespoň jeden pozemek
+Crop lost	Ztracená plodina
+Date of the loss	Datum ztráty
+Cause	Příčina
+How much was lost	Kolik se ztratilo
+Percent lost	Ztracené procento
+Area affected	Zasažená plocha
+A part	Část
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Ztráta se zapíše do historie parcely. Sad nebo vinice na parcele zůstává.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Ztráta se zapíše do historie parcely. Když se ztratilo vše, můžete znovu zasít nebo nechat pole volné; když jen část, plodina pokračuje.
+Choose the cause	Vyberte příčinu
+Write a percent from 1 to 100	Zadejte procento od 1 do 100
+The date is before the sowing	Datum je před setím
+Sow again?	Zasít znovu?
+Choose the new crop now, or leave the field free.	Vyberte teď novou plodinu, nebo nechte pole volné.
+Sow again	Zasít znovu
+Leave it free	Nechat volné
+all	vše
+lost	ztracena
+in the field	na poli
+lost on 	ztracena 
+loss on 	ztráta 
+lost 	ztracena 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	ZTRACENÁ PLODINA, na kartě plodiny: datum, příčina a kolik se ztratilo, vše nebo část. Po ztrátě všeho zasejte znovu nebo nechte pole volné; po části plodina pokračuje. Uvidíte to v: Sezóny, v PDF a v: Exportovat vše.
+Crops, year by year	Plodiny po letech
+sown	zaseto
+harvested	sklizeno
+CROP LOST	ZTRACENÁ PLODINA
+drought	sucho
+waterlogging	zamokření
+disease or pests	choroba nebo škůdci
+other cause	jiná příčina
+Area affected, ha	Zasažená plocha, ha
+Cause of the loss	Příčina ztráty
+Lost, %	Ztraceno, %

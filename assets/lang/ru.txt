@@ -2140,9 +2140,9 @@ On a phone held upright, every page has this same top line (day, connection, clo
 After an update, the errors and warnings already looked into (older than the update, or than the last Share or Save) go to a section of their own and are not counted.	После обновления уже просмотренные ошибки и предупреждения (старше обновления или последней Отправки или Сохранения) переходят в отдельный раздел и не считаются.
 The servers are not answering, trying again in 3 minutes	Серверы не отвечают, повтор через 3 минуты
 Warnings valid as of	Предупреждения действительны на
-Everything the app did in the last 14 days; errors stay longer.	Всё, что приложение делало за последние 14 дней; ошибки хранятся дольше.
-last 14 days, for troubleshooting	последние 14 дней, для поиска неполадок
-It keeps the last 14 days; errors stay longer.	Хранит последние 14 дней; ошибки хранятся дольше.
+Everything the app did in the last 30 days; errors stay longer.	Всё, что приложение делало за последние 30 дней; ошибки хранятся дольше.
+last 30 days, for troubleshooting	последние 30 дней, для поиска неполадок
+It keeps the last 30 days; errors stay longer.	Хранит последние 30 дней; ошибки хранятся дольше.
 The window shows the latest part; Share and Save give the whole log.	В окне видна последняя часть; «Отправить» и «Сохранить» дают весь журнал.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Строки TEST сравнивают новую службу MeteoAlarm с используемой; экран её пока не использует.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Если MeteoAlarm не отвечает, остаются последние хорошие предупреждения, их запросят снова через 3 минуты.
@@ -2743,3 +2743,37 @@ Which parcels	Какие участки
 All parcels	Все участки
 Done · {1} chosen	Готово · выбрано {1}
 Choose at least one parcel	Выберите хотя бы один участок
+Crop lost	Культура потеряна
+Date of the loss	Дата потери
+Cause	Причина
+How much was lost	Сколько потеряно
+Percent lost	Потерянный процент
+Area affected	Пострадавшая площадь
+A part	Часть
+The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.	Потеря записывается в историю участка. Сад или виноградник остаётся на участке.
+The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.	Потеря записывается в историю участка. Если потеряно всё, можно посеять заново или оставить поле свободным; если только часть, культура продолжается.
+Choose the cause	Выберите причину
+Write a percent from 1 to 100	Введите процент от 1 до 100
+The date is before the sowing	Дата раньше посева
+Sow again?	Посеять заново?
+Choose the new crop now, or leave the field free.	Выберите новую культуру сейчас или оставьте поле свободным.
+Sow again	Посеять заново
+Leave it free	Оставить свободным
+all	всё
+lost	потеряна
+in the field	в поле
+lost on 	потеряна 
+loss on 	потеря 
+lost 	потеряна 
+CROP LOST, on the crop's card: the date, the cause and how much was lost, whole or a part. After a whole loss, sow again or leave the field free; after a part, the crop goes on. It shows in Seasons, in the PDF and in Export all.	КУЛЬТУРА ПОТЕРЯНА, на карточке культуры: дата, причина и сколько потеряно, всё или часть. После полной потери посейте заново или оставьте поле свободным; после частичной культура продолжается. Это видно в разделе Сезоны, в PDF и в Экспортировать всё.
+Crops, year by year	Культуры по годам
+sown	посеяно
+harvested	убрано
+CROP LOST	КУЛЬТУРА ПОТЕРЯНА
+drought	засуха
+waterlogging	переувлажнение
+disease or pests	болезнь или вредители
+other cause	другая причина
+Area affected, ha	Пострадавшая площадь, га
+Cause of the loss	Причина потери
+Lost, %	Потеряно, %
