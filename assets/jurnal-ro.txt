@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.357 · 26.12.2026
+Versiunea curentă: v.2.358 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Alerte pentru parcele|Din ⚙︎ › Alerte: notificare la risc mare de boală și la sfârșitul timpului de pauză.
 »@parcel Registru tratamente|Raportul PDF din Statistici se încheie cu toate tratamentele parcelei.
 »@parcel Rezervă estimată|În Statistici, Apă & Sol: apa rămasă în sol, zi cu zi, după stadiul culturii și irigarea ta.
 »@info Tutorialul mută ecranul|Partea explicată se vede întreagă în selecție, și când ecranul era defilat.

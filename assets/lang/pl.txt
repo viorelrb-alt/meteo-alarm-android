@@ -2679,3 +2679,15 @@ Date and time	Data i godzina
 PHI (days)	Karencja (dni)
 Weather at application	Pogoda podczas zabiegu
 Treatment register	Ewidencja zabiegów
+Disease risk alert	Alert o ryzyku choroby
+Parcels, from 60% risk, once a day	Działki, od 60% ryzyka, raz dziennie
+Pre-harvest interval alert	Alert o karencji
+Parcels, the day it ends and the day before	Działki, w dniu końca i dzień wcześniej
+{1}: ON	{1}: WŁ.
+{1}: OFF	{1}: WYŁ.
+Pre-harvest interval	Karencja
+You can harvest after {1}	Zbiór możliwy po {1}
+High risk: {1}% in the next 48 hours	Wysokie ryzyko: {1}% w ciągu 48 godzin
+High risk: {1}% in the next 24 hours	Wysokie ryzyko: {1}% w ciągu 24 godzin
+Disease and pre-harvest interval alerts	Alerty o chorobie i karencji
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Alerty i zachowanie, w trybie rolnika, dwa przełączniki, na początku wyłączone; działają dla każdej działki z uprawą, także bez dzwonka. Choroba: ryzyko 60 % lub więcej, raz dziennie na działkę. Karencja: w dniu końca lub dzień wcześniej, jeden raz. Nic między 22:00 a 06:00.

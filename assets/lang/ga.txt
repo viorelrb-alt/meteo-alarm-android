@@ -2679,3 +2679,15 @@ Date and time	Dáta agus am
 PHI (days)	Eatramh (laethanta)
 Weather at application	An aimsir le linn an spraeála
 Treatment register	Clár cóireálacha
+Disease risk alert	Foláireamh riosca galair
+Parcels, from 60% risk, once a day	Páirceanna, ó 60% riosca, uair sa lá
+Pre-harvest interval alert	Foláireamh tréimhse réamhbhainte
+Parcels, the day it ends and the day before	Páirceanna, an lá a chríochnaíonn sí agus an lá roimhe
+{1}: ON	{1}: AR SIÚL
+{1}: OFF	{1}: AS
+Pre-harvest interval	Tréimhse réamhbhainte
+You can harvest after {1}	Is féidir an fómhar a bhaint tar éis {1}
+High risk: {1}% in the next 48 hours	Riosca ard: {1}% sna 48 uair atá romhainn
+High risk: {1}% in the next 24 hours	Riosca ard: {1}% sna 24 uair atá romhainn
+Disease and pre-harvest interval alerts	Foláirimh galair agus tréimhse réamhbhainte
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Foláirimh agus iompar, sa mhód feirmeora, dhá lasc, as ar dtús; oibríonn siad do gach páirc a bhfuil barr uirthi, fiú gan an clog. Galar: riosca 60 % nó níos mó, uair sa lá do gach páirc. Tréimhse réamhbhainte: an lá a chríochnaíonn sí nó an lá roimhe, uair amháin. Ní sheoltar aon rud idir 22:00 agus 06:00.

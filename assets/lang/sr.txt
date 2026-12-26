@@ -2613,3 +2613,15 @@ Date and time	Датум и време
 PHI (days)	Каренца (дана)
 Weather at application	Време при примени
 Treatment register	Евиденција третмана
+Disease risk alert	Упозорење на ризик од болести
+Parcels, from 60% risk, once a day	Парцеле, од 60% ризика, једном дневно
+Pre-harvest interval alert	Упозорење на каренцу
+Parcels, the day it ends and the day before	Парцеле, на дан истека и дан пре
+{1}: ON	{1}: УКЉУЧЕНО
+{1}: OFF	{1}: ИСКЉУЧЕНО
+Pre-harvest interval	Каренца
+You can harvest after {1}	Жетва је могућа после {1}
+High risk: {1}% in the next 48 hours	Висок ризик: {1}% у наредних 48 сати
+High risk: {1}% in the next 24 hours	Висок ризик: {1}% у наредна 24 сата
+Disease and pre-harvest interval alerts	Упозорења на болест и каренцу
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Упозорења и понашање, у режиму пољопривредника, два прекидача, на почетку искључена; важе за сваку парцелу са културом, и без звонца. Болест: ризик 60 % или више, једном дневно по парцели. Каренца: на дан истека или дан пре, једном. Ништа између 22:00 и 06:00.

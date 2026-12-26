@@ -249,6 +249,7 @@ final class Parcels {
 		ctx.deleteFile(statsFile(id));
 		ctx.deleteFile(seasonFile(id));
 		CropStore.forget(ctx, id);
+		FarmAlerts.forget(ctx, id);
 		for (String part : new String[] { "forecast.json", "uv.json", "air.json", "warn.xml" }) ctx.deleteFile(Fetcher.parcelFile(id, part));
 		prefs(ctx).edit().remove("pmf_" + id).remove("pms_" + id).remove("pf_" + id).remove("pa_" + id).remove("pn_" + id + "_r").remove("pn_" + id + "_w").remove("pn_" + id + "_s").remove("pd_" + id).remove("pt_" + id).remove("pp_" + id).apply();
 	}
@@ -344,6 +345,7 @@ final class Parcels {
 		ctx.deleteFile(statsFile(id));
 		ctx.deleteFile(seasonFile(id));
 		CropStore.forget(ctx, id);
+		FarmAlerts.forget(ctx, id);
 		for (String part : new String[] { "forecast.json", "uv.json", "air.json", "warn.xml" }) ctx.deleteFile(Fetcher.parcelFile(id, part));
 		prefs(ctx).edit().remove("pmf_" + id).remove("pms_" + id).remove("pf_" + id).remove("pa_" + id).remove("pn_" + id + "_r").remove("pn_" + id + "_w").remove("pn_" + id + "_s").remove("pd_" + id).remove("pt_" + id).remove("pp_" + id).apply();
 	}

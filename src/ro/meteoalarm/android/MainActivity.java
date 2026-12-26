@@ -2205,7 +2205,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	// and, while refused, again only after an app update (never at every start). After two refusals
 	// Android no longer shows its question: then the button opens the phone's settings.
 
-	private static final int REQ_LOC = 1, REQ_NOTIFY = 2, REQ_BGLOC = 3;
+	private static final int REQ_LOC = 1, REQ_NOTIFY = 2, REQ_BGLOC = 3, REQ_FARM_NOTIFY = 4;
 	/** The consents asked one after the other (location, then notifications). */
 	private boolean chain;
 
@@ -2400,6 +2400,34 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		note(Tr.t("Notifications ON", "Notificări PORNITE"), 2000);
 	}
 
+	/** v2.358: one of the parcel alerts' switches; turned on, it checks at once. */
+	private void farmAlertRow(SettingsPanel p, final String key, String icon, final String head, String sub) {
+		p.toggle(icon, head, sub, FarmAlerts.on(this, key), new Runnable() {
+			public void run() {
+				boolean on = !FarmAlerts.on(MainActivity.this, key);
+				prefs.edit().putBoolean(key, on).apply();
+				Log.i(MainActivity.this, "MENIU", (key.equals(FarmAlerts.PHI) ? "alertă timp de pauză " : "alertă risc de boală ") + (on ? "PORNITĂ" : "OPRITĂ"));
+				note((on ? Tr.t("{1}: ON", "{1}: PORNITĂ") : Tr.t("{1}: OFF", "{1}: OPRITĂ")).replace("{1}", head), 2200);
+				if (on) {
+					if (!hasNotifyPermission()) requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, REQ_FARM_NOTIFY);
+					else if (!Notifier.allowed(MainActivity.this)) openSettings(true);
+					else checkFarmAlerts();
+				}
+				onMenu();
+			}
+		});
+	}
+
+	private void checkFarmAlerts() {
+		final android.content.Context ctx = getApplicationContext();
+		new Thread(new Runnable() {
+			public void run() {
+				FarmAlerts.retell();
+				FarmAlerts.run(ctx);
+			}
+		}).start();
+	}
+
 	/** ⚙︎ › Notifications: a switch. */
 	/** v2.260: the hidden list of Update mode is open. */
 	private boolean updMore, tutMore;
@@ -2473,6 +2501,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			// Not allowed: the next time straight to the app's settings (Android may not ask again).
 			prefs.edit().putBoolean("bgLocBlocked", !ok).apply();
 			Log.i(this, "ACORD", "localizare tot timpul: " + (ok ? "permisă" : "nepermisă"));
+			return;
+		}
+		if (code == REQ_FARM_NOTIFY) {
+			if (hasNotifyPermission()) checkFarmAlerts();
+			else if (!shouldShowRequestPermissionRationale("android.permission.POST_NOTIFICATIONS")) openSettings(true);
 			return;
 		}
 		if (code == REQ_NOTIFY) {
@@ -3666,6 +3699,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Fetcher.finish(ctx, c, r);
 				// Farmer mode (v2.50): the parcels' alerts and the data promised, while the app is open.
 				if (Parcels.anything(ctx)) Parcels.background(ctx);
+				FarmAlerts.run(ctx);
 			}
 		}).start();
 	}
@@ -4428,6 +4462,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				});
 			}
 		} });
+		// v2.358 (farmer plan, phase 7): the two parcel alerts, shown in farmer mode, off until turned on.
+		if (farmer) al.add(new Object[] { "farmAlerts", new Runnable() {
+			public void run() {
+				farmAlertRow(p, FarmAlerts.DISEASE, "alert", Tr.t("Disease risk alert", "Alertă risc de boală"), Tr.t("Parcels, from 60% risk, once a day", "Parcele, de la 60% risc, o dată pe zi"));
+				farmAlertRow(p, FarmAlerts.PHI, "parcel", Tr.t("Pre-harvest interval alert", "Alertă timp de pauză"), Tr.t("Parcels, the day it ends and the day before", "Parcele, în ziua în care expiră și cu o zi înainte"));
+			}
+		} });
 		// v2.250 (Viorel 30.11): an update option: the app installs the checked new version itself.
 		al.add(new Object[] { Tr.t("Update mode", "Mod actualizare"), new Runnable() {
 			public void run() {
@@ -4521,7 +4562,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				});
 			}
 		} });
-		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquakes", "Cutremure"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), Tr.t("Widgets", "Widget-uri"), "tour",
+		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquakes", "Cutremure"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), Tr.t("Widgets", "Widget-uri"), "farmAlerts", "tour",
 				Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), Tr.t("Update mode", "Mod actualizare"));
 		java.util.Collections.sort(al, new java.util.Comparator<Object[]>() {
 			public int compare(Object[] x, Object[] y) {
@@ -5734,6 +5775,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente.") });
 		help.entry(mini("bellp"), Tr.t("Parcel notifications", "Notificări parcele"), Tr.t("Farmer mode: the bell on a parcel's card turns its notifications on (filled) or off; then the parcel gets all of them: rain or snow within the hour, after 8 pm rain or snow tomorrow, wind, snow, frost, freeze, fog, freezing rain, drought (dry soil, no rain for 7 days).",
 				"Mod fermier: clopoțelul de pe caseta parcelei îi pornește (plin) sau oprește notificările; atunci parcela le primește pe toate: ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, vânt, ninsoare, brumă, îngheț, ceață, polei, secetă (sol uscat, fără ploaie 7 zile)."));
+		help.entry(mini("bellp"), Tr.t("Disease and pre-harvest interval alerts", "Alerte de boală și timp de pauză"), Tr.t("⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.",
+				"⚙︎ › Alerte & Comportament, în mod fermier, două comutatoare, oprite la început; merg pentru fiecare parcelă cu cultură, și fără clopoțel. Boală: risc de 60% sau mai mare, o dată pe zi pe parcelă. Timp de pauză: în ziua în care expiră sau cu o zi înainte, o singură dată. Nimic între 22:00 și 06:00."));
 		help.entry(mini("layers"), Tr.t("Soil data and source", "Datele solului și sursa"), Tr.t("Soil data are Open-Meteo model estimates, not measurements; nearby parcels can show the same values.",
 				"Datele solului sunt estimări ale modelului Open-Meteo, nu măsurători; parcelele apropiate pot avea aceleași valori."));
 		help.section(Tr.t("Display", "Afișaj"));

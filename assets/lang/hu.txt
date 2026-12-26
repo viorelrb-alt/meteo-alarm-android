@@ -2679,3 +2679,15 @@ Date and time	Dátum és idő
 PHI (days)	Várakozás (nap)
 Weather at application	Időjárás kijuttatáskor
 Treatment register	Permetezési napló
+Disease risk alert	Betegségkockázati riasztás
+Parcels, from 60% risk, once a day	Parcellák, 60% kockázattól, naponta egyszer
+Pre-harvest interval alert	Várakozási idő riasztás
+Parcels, the day it ends and the day before	Parcellák, a lejárat napján és az előtte való napon
+{1}: ON	{1}: BE
+{1}: OFF	{1}: KI
+Pre-harvest interval	Várakozási idő
+You can harvest after {1}	Betakarítás lehetséges ez után: {1}
+High risk: {1}% in the next 48 hours	Magas kockázat: {1}% a következő 48 órában
+High risk: {1}% in the next 24 hours	Magas kockázat: {1}% a következő 24 órában
+Disease and pre-harvest interval alerts	Betegség- és várakozási idő riasztások
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Riasztások és működés, gazda módban, két kapcsoló, kezdetben kikapcsolva; minden kultúrás parcellára érvényesek, a csengő nélkül is. Betegség: 60 % vagy nagyobb kockázat, parcellánként naponta egyszer. Várakozási idő: a lejárat napján vagy az előtte való napon, egyszer. 22:00 és 06:00 között semmi.

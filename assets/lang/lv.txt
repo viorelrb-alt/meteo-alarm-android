@@ -2679,3 +2679,15 @@ Date and time	Datums un laiks
 PHI (days)	Nogaidīšana (d.)
 Weather at application	Laiks apstrādes brīdī
 Treatment register	Apstrāžu žurnāls
+Disease risk alert	Brīdinājums par slimības risku
+Parcels, from 60% risk, once a day	Lauki, no 60% riska, reizi dienā
+Pre-harvest interval alert	Brīdinājums par nogaidīšanas laiku
+Parcels, the day it ends and the day before	Lauki, beigu dienā un dienu iepriekš
+{1}: ON	{1}: IESLĒGTS
+{1}: OFF	{1}: IZSLĒGTS
+Pre-harvest interval	Nogaidīšanas laiks
+You can harvest after {1}	Ražu var vākt pēc {1}
+High risk: {1}% in the next 48 hours	Augsts risks: {1}% nākamajās 48 stundās
+High risk: {1}% in the next 24 hours	Augsts risks: {1}% nākamajās 24 stundās
+Disease and pre-harvest interval alerts	Slimību un nogaidīšanas laika brīdinājumi
+⚙︎ › Alerts & behaviour, in farmer mode, two switches, off at first; they work for every parcel with a crop, also without its bell. Disease: a risk of 60 % or more, once a day for a parcel. Pre-harvest interval: the day it ends or the day before, once. Nothing between 22:00 and 06:00.	⚙︎ › Brīdinājumi un darbība, lauksaimnieka režīmā, divi slēdži, sākumā izslēgti; tie darbojas katram laukam ar kultūru, arī bez zvaniņa. Slimība: risks 60 % vai vairāk, reizi dienā laukam. Nogaidīšanas laiks: beigu dienā vai dienu iepriekš, vienreiz. No 22:00 līdz 06:00 nekas netiek sūtīts.

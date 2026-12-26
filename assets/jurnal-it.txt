@@ -1,5 +1,6 @@
-Versione attuale: v.2.357 · 26.12.2026
+Versione attuale: v.2.358 · 26.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Allerte degli appezzamenti|In ⚙︎ › Allerte: avviso per rischio alto di malattia e alla fine del tempo di carenza.
 »@parcel Registro dei trattamenti|Il report PDF delle Statistiche termina con tutti i trattamenti della parcella.
 »@parcel Riserva d’acqua stimata|In Statistiche, Acqua e Suolo: l’acqua rimasta nel suolo, giorno per giorno, secondo la fase della coltura e la tua irrigazione.
 »@info Il tutorial sposta la pagina|La parte spiegata si vede intera nel riquadro, anche se la pagina era scorsa.

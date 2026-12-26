@@ -1,5 +1,6 @@
-Dabartinė versija: v.2.357 · 26.12.2026
+Dabartinė versija: v.2.358 · 26.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Laukų įspėjimai|⚙︎ › Įspėjimai: pranešimas esant didelei ligos rizikai ir baigiantis karencijos laikui.
 »@parcel Purškimų žurnalas|Statistikos PDF ataskaitos gale – visi sklypo purškimai.
 »@parcel Apskaičiuota vandens atsarga|Statistikoje, Vanduo ir dirva: dirvoje likęs vanduo diena po dienos, pagal augalo tarpsnį ir jūsų laistymą.
 »@info Vadovas perkelia puslapį|Aiškinama dalis rėmelyje matoma visa, net jei puslapis buvo paslinktas.
