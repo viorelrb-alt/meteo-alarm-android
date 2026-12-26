@@ -1266,7 +1266,7 @@ Orchard / vine	Οπωρώνας / αμπέλι
 Other crops · in another season	Άλλες καλλιέργειες · σε άλλη εποχή
 Outline on the map	Περίγραμμα στον χάρτη
 PDF report	Αναφορά PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	Το PDF · CSV αποθηκεύει τη σύνοψη, τις επόμενες 72 ώρες και τις ημέρες στις Λήψεις.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	Το PDF · CSV αποθηκεύει τη σύνοψη, τις επόμενες 72 ώρες και τις ημέρες στις Λήψεις; το PDF περιέχει και το μητρώο επεμβάσεων.
 Preventive treatment before the wet spell, in a green window	Προληπτική επέμβαση πριν από την υγρή περίοδο, σε πράσινο παράθυρο
 Protect young plants and sensitive crops; no treatments in the cold hours.	Προστάτεψε τα νεαρά φυτά και τις ευαίσθητες καλλιέργειες· όχι επεμβάσεις τις κρύες ώρες.
 RH	ΣΥ
@@ -2671,3 +2671,11 @@ Critical stress	Κρίσιμο στρες
 estimate	εκτίμηση
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Το εκτιμώμενο απόθεμα είναι το νερό που μένει στο έδαφος, από τα 100 mm: ξεκινά μισογεμάτο πριν από 28 ημέρες, έπειτα κάθε ημέρα προσθέτει τη βροχή και την άρδευσή σας και αφαιρεί την εξάτμιση, περισσότερο ή λιγότερο ανάλογα με το στάδιο της καλλιέργειας. Από 50 % και πάνω είναι άριστο, 25–50 % ήπιο στρες, κάτω από 25 % κρίσιμο. Είναι εκτίμηση χωρίς δεδομένα για το έδαφός σας: ελέγξτε στο χωράφι.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Εξατμισοδιαπνοή (ET0) και φυτικοί συντελεστές (Kc), για το νερό στο έδαφος.
+whole	όλο
+Type	Τύπος
+Dose	Δόση
+Subparcel	Υποτεμάχιο
+Date and time	Ημερομηνία και ώρα
+PHI (days)	Αναμονή (ημέρες)
+Weather at application	Καιρός στην εφαρμογή
+Treatment register	Μητρώο επεμβάσεων

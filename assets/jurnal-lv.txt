@@ -1,5 +1,6 @@
-Pašreizējā versija: v.2.356 · 26.12.2026
+Pašreizējā versija: v.2.357 · 26.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Apstrāžu žurnāls|Statistikas PDF atskaites beigās ir visas lauka apstrādes.
 »@parcel Aplēstā ūdens rezerve|Statistikā, Ūdens un augsne: augsnē palikušais ūdens pa dienām, atkarībā no kultūras stadijas un jūsu laistīšanas.
 »@info Pamācība pārvieto lapu|Skaidrotā daļa rāmī redzama pilnībā, arī ja lapa bija ritināta.
 »@info Pamācība trīs daļās|Laikapstākļi ar logrīkiem, lauksaimnieka režīms un navigācija; (?) arī parastajos ekrānos.

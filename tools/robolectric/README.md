@@ -39,3 +39,6 @@ Nu desenează GPS, busolă, descărcări reale, TalkBack.
 ## Pagina fermierului și rotirea (v2.348)
 `run-turn.sh <prefix> <scara textului> <întunecat> [tablet|small]` pornește FarmActivity, deschide fiecare fereastră, scrie în ea,
 rotește și verifică să rămână deschisă, cu textul. Jar-ul android-all 13 e necesar (vezi mai sus).
+
+## The treatment register in the Statistics PDF (v2.357)
+`run-register.sh <prefix> [language]` draws every page of the PDF as PNG (`ShadowPdf`, as Robolectric cannot write PDFs).

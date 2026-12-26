@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Locale;
 
 import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Crops;
 import ro.meteoalarm.android.core.Farm;
 import ro.meteoalarm.android.core.Tr;
 
@@ -20,6 +21,7 @@ import ro.meteoalarm.android.core.Tr;
  * v2.001 (Viorel's strategy file: "a discreet button for exporting the summary as PDF or CSV,
  * for the record of the treatments"): the Statistics of the parcel on show as an A4 report or a
  * table (the next 72 hours and the days), from the same numbers as the screen.
+ * v2.357: the PDF ends with the parcel's treatment register, on pages of its own.
  */
 final class StatsExport {
 	private final Context ctx;
@@ -176,21 +178,23 @@ final class StatsExport {
 	private int pageNo;
 	private float y;
 	private static final int W = 595, H = 842, M = 40;
+	/** The size of the page being written (the register's pages are A4 sideways). */
+	private int pw = W, ph = H;
 	private final Paint t = new Paint(Paint.ANTI_ALIAS_FLAG), b = new Paint(Paint.ANTI_ALIAS_FLAG), l = new Paint(Paint.ANTI_ALIAS_FLAG);
 
 	private void newPage() {
 		if (page != null) doc.finishPage(page);
-		page = doc.startPage(new PdfDocument.PageInfo.Builder(W, H, ++pageNo).create());
+		page = doc.startPage(new PdfDocument.PageInfo.Builder(pw, ph, ++pageNo).create());
 		c = page.getCanvas();
 		y = M;
 		t.setTextSize(7.5f);
 		t.setColor(0xFF666666);
-		c.drawText(title() + " · " + pageNo, M, H - 20, t);
+		c.drawText(title() + " · " + pageNo, M, ph - 20, t);
 		t.setColor(0xFF000000);
 	}
 
 	private void room(float h) {
-		if (y + h > H - M) newPage();
+		if (y + h > ph - M) newPage();
 	}
 
 	/** TEXT wrapped in WIDTH, with PAINT; returns the lines. */
@@ -224,6 +228,8 @@ final class StatsExport {
 		doc = new PdfDocument();
 		pageNo = 0;
 		page = null;
+		pw = W;
+		ph = H;
 		t.setColor(0xFF000000);
 		b.setColor(0xFF000000);
 		b.setTypeface(Fonts.bold());
@@ -234,6 +240,7 @@ final class StatsExport {
 		y += 2;
 		para(info(), t, 9.5f, W - 2 * M, M);
 		para(made(), t, 8, W - 2 * M, M);
+		for (String g : gddLines()) para(g, t, 8, W - 2 * M, M);
 		y += 8;
 		float kw = 250;
 		for (String[] r : summary()) {
@@ -261,6 +268,7 @@ final class StatsExport {
 		table(Tr.t("Next 72 hours", "Următoarele 72 de ore"), hourHead(), hours());
 		y += 10;
 		table(Tr.t("Days (* = forecast)", "Zile (* = prognoză)"), dayHead(), dayRows());
+		register(treatments());
 		doc.finishPage(page);
 		ByteArrayOutputStream out = new ByteArrayOutputStream();
 		doc.writeTo(out);
@@ -305,6 +313,139 @@ final class StatsExport {
 		}
 		y += size * 1.5f;
 		c.drawLine(M, y, W - M, y, l);
+		y += 3;
+	}
+
+	// --- The treatment register (v2.357) ---------------------------------------------------------
+
+	/** The degree-days since sowing of every subparcel with a crop, a line each. */
+	private List<String> gddLines() {
+		List<String> out = new ArrayList<String>();
+		if (s.cst == null || s.days == null) return out;
+		for (int k = 0; k < s.cst.subs.size(); k++) {
+			if (s.sub >= 0 && k != s.sub) continue;
+			Parcels.Parcel q = CropStore.asParcel(s.whole, s.cst, k);
+			Agro.Crop crop = q.crop();
+			String start = Parcels.seasonStart(q, s.today);
+			if (crop == null || start.length() == 0) continue;
+			double g = Crops.sum(crop, start, s.today, s.days);
+			String who = s.cst.split() ? q.subCode + " · " + crop.name() : crop.name();
+			out.add(who + ": " + Tr.t("GDD since ", "GDD de la ") + s.longDate(start) + " " + (Double.isNaN(g) ? "—" : Math.round(g) + " °C·" + Tr.t("days", "zile")));
+		}
+		return out;
+	}
+
+	/**
+	 * Every treatment recorded on the parcel (or on the subparcel shown, with those on the whole parcel), the oldest first:
+	 * date and time, subparcel, type, product, dose, pre-harvest interval, the weather kept with it. A missing field is "—".
+	 */
+	private List<String[]> treatments() {
+		List<String[]> out = new ArrayList<String[]>();
+		if (s.whole == null || s.cst == null) return out;
+		String only = s.sub >= 0 ? String.valueOf(s.cst.subs.get(s.sub).code) : "";
+		for (Crops.Ev e : CropStore.events(ctx, s.whole.id)) {
+			if (!e.kind.equals(Crops.TREAT)) continue;
+			if (only.length() > 0 && e.where.length() > 0 && !e.where.equals(only)) continue;
+			String when = date(e.date) + (e.time.length() > 0 ? " " + e.time : "");
+			String where = e.where.length() > 0 ? Crops.code(s.whole.name, e.where.charAt(0), true) : Tr.t("whole", "toată");
+			String product = e.get("product").length() > 0 ? e.get("product") : "—";
+			if (e.get("subst").length() > 0) product += " (" + e.get("subst") + ")";
+			String dose = Double.isNaN(e.num("dose")) ? "—" : (Crops.num(e.num("dose")).replace('.', Tr.dot()) + " " + e.get("unit")).trim();
+			String phi = Double.isNaN(e.num("phi")) ? "—" : String.valueOf(Math.round(e.num("phi")));
+			out.add(new String[] { when, where, type(e.get("type")), product, dose, phi, weather(e) });
+		}
+		return out;
+	}
+
+	private static String date(String iso) {
+		if (iso.length() != 10) return "—";
+		return iso.substring(8) + "." + iso.substring(5, 7) + "." + iso.substring(0, 4);
+	}
+
+	private static String type(String key) {
+		if (key.equals("fungicide")) return Tr.t("Fungicide", "Fungicid");
+		if (key.equals("insecticide")) return Tr.t("Insecticide", "Insecticid");
+		if (key.equals("herbicide")) return Tr.t("Herbicide", "Erbicid");
+		if (key.equals("foliar")) return Tr.t("Foliar", "Foliar");
+		return "—";
+	}
+
+	/** The numbers kept with the treatment (v2.347); an older one has only its verdict; else "—". */
+	private String weather(Crops.Ev e) {
+		StringBuilder b = new StringBuilder();
+		if (!Double.isNaN(e.num("wT"))) add(b, "T " + s.deg(e.num("wT")));
+		if (!Double.isNaN(e.num("wW"))) add(b, Tr.t("wind ", "vânt ") + s.kmh(e.num("wW")));
+		if (!Double.isNaN(e.num("wH"))) add(b, Tr.t("RH", "UR") + " " + Math.round(e.num("wH")) + "%");
+		if (!Double.isNaN(e.num("wD"))) add(b, "ΔT " + s.f1(e.num("wD")));
+		if (b.length() > 0) return b.toString();
+		return e.get("wx").length() > 0 ? e.get("wx") : "—";
+	}
+
+	private static void add(StringBuilder b, String part) {
+		if (b.length() > 0) b.append(" · ");
+		b.append(part);
+	}
+
+	/** TEXT, cut with "…" when wider than WIDTH. */
+	private static String cut(String text, Paint p, float width) {
+		if (p.measureText(text) <= width) return text;
+		int n = p.breakText(text, true, Math.max(0, width - p.measureText("…")), null);
+		return text.substring(0, n).trim() + "…";
+	}
+
+	/** The register on pages of its own, A4 sideways; nothing when there is no treatment. */
+	private void register(List<String[]> rows) {
+		if (rows.isEmpty()) return;
+		pw = H;
+		ph = W;
+		newPage();
+		String[] head = { Tr.t("Date and time", "Data și ora"), Tr.t("Subparcel", "Subparcelă"), Tr.t("Type", "Tip"), Tr.t("Product", "Produs"),
+				Tr.t("Dose", "Doză"), Tr.t("PHI (days)", "PHI (zile)"), Tr.t("Weather at application", "Meteo la aplicare") };
+		float size = 8, gap = 10, width = pw - 2 * M;
+		t.setTextSize(size);
+		b.setTextSize(size);
+		// every column as wide as its longest text; the product gets what is left
+		float[] w = new float[head.length];
+		float others = gap * (head.length - 1);
+		for (int k = 0; k < head.length; k++) {
+			if (k == 3) continue;
+			w[k] = b.measureText(head[k]);
+			for (String[] r : rows) w[k] = Math.max(w[k], t.measureText(r[k]));
+			w[k] = Math.min(w[k], k == 6 ? 220 : 90);
+			others += w[k];
+		}
+		w[3] = width - others;
+		registerTop(head, w, gap, size);
+		for (String[] r : rows) {
+			if (y + size * 1.9f > ph - M) {
+				newPage();
+				registerTop(head, w, gap, size);
+			}
+			t.setTextSize(size);
+			float x = M;
+			for (int k = 0; k < r.length; k++) {
+				c.drawText(cut(r[k], t, w[k]), x, y + size, t);
+				x += w[k] + gap;
+			}
+			y += size * 1.6f;
+			c.drawLine(M, y, pw - M, y, l);
+			y += size * 0.3f;
+		}
+	}
+
+	/** On each of the register's pages: its name, the parcel, the columns' names. */
+	private void registerTop(String[] head, float[] w, float gap, float size) {
+		para(Tr.t("Treatment register", "Registru tratamente").toUpperCase(Locale.getDefault()), b, 10.5f, pw - 2 * M, M);
+		para(info(), t, 8, pw - 2 * M, M);
+		y += 6;
+		b.setTextSize(size);
+		float x = M;
+		for (int k = 0; k < head.length; k++) {
+			c.drawText(cut(head[k], b, w[k]), x, y + size, b);
+			x += w[k] + gap;
+		}
+		y += size * 1.5f;
+		c.drawLine(M, y, pw - M, y, l);
 		y += 3;
 	}
 

@@ -1,5 +1,6 @@
-Nuværende version: v.2.356 · 26.12.2026
+Nuværende version: v.2.357 · 26.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Sprøjtejournal|PDF-rapporten fra Statistik slutter med alle markens behandlinger.
 »@parcel Anslået vandreserve|I Statistik, Vand & jord: vandet tilbage i jorden, dag for dag, efter afgrødens stadie og din vanding.
 »@info Vejledningen flytter siden|Den forklarede del ses hel i rammen, også når siden var rullet.
 »@info Rundvisning i tre dele|Vejret med widgets, landmandstilstand og navigation; (?) er også på de almindelige skærme.

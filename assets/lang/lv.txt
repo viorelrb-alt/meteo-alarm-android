@@ -1266,7 +1266,7 @@ Orchard / vine	Augļudārzs / vīnogulāji
 Other crops · in another season	Citas kultūras · citā sezonā
 Outline on the map	Kontūra kartē
 PDF report	PDF pārskats
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV saglabā kopsavilkumu, nākamās 72 stundas un dienas mapē Lejupielādes.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV saglabā kopsavilkumu, nākamās 72 stundas un dienas mapē Lejupielādes; PDF failā ir arī apstrāžu žurnāls.
 Preventive treatment before the wet spell, in a green window	Profilaktiska apstrāde pirms mitrā perioda, zaļajā logā
 Protect young plants and sensitive crops; no treatments in the cold hours.	Sargājiet jaunos augus un jutīgās kultūras; bez apstrādes aukstajās stundās.
 RH	RM
@@ -2671,3 +2671,11 @@ Critical stress	Kritisks stress
 estimate	aplēse
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Aplēstā rezerve ir augsnē palikušais ūdens no 100 mm: pirms 28 dienām tā sākas no puses, pēc tam katru dienu pieskaita lietu un jūsu laistīšanu un atņem iztvaikošanu, vairāk vai mazāk atkarībā no kultūras stadijas. 50 % un vairāk ir optimāli, 25–50 % viegls stress, zem 25 % kritiski. Tā ir aplēse bez datiem par jūsu augsni: pārbaudiet uz lauka.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranspirācija (ET0) un kultūru koeficienti (Kc) ūdenim augsnē.
+whole	viss
+Type	Veids
+Dose	Deva
+Subparcel	Lauka daļa
+Date and time	Datums un laiks
+PHI (days)	Nogaidīšana (d.)
+Weather at application	Laiks apstrādes brīdī
+Treatment register	Apstrāžu žurnāls

@@ -1,5 +1,6 @@
-Verżjoni attwali: v.2.356 · 26.12.2026
+Verżjoni attwali: v.2.357 · 26.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Reġistru tat-trattamenti|Ir-rapport PDF tal-Istatistiċi jispiċċa bit-trattamenti kollha tar-raba'.
 »@parcel Riżerva tal-ilma stmata|Fl-Istatistika, Ilma u Ħamrija: l-ilma li fadal fil-ħamrija, jum b’jum, skont l-istadju tal-wiċċ tar-raba’ u t-tisqija tiegħek.
 »@info It-tutorial iċaqlaq il-paġna|Il-parti spjegata tidher sħiħa fil-qafas, anke jekk il-paġna kienet skrolljata.
 »@info Tutorja fi tliet partijiet|It-temp bil-widgets, il-modalità tal-bidwi u n-navigazzjoni; il-(?) ukoll fuq l-iskrins normali.

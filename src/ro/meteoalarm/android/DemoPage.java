@@ -128,7 +128,7 @@ final class DemoPage {
 			st.add(new Tour.Step(tn[i], Tr.t("What you see", "Ce vezi"), tx[0][i], "see", 3 + i));
 			if (i == 1) st.add(new Tour.Step(tn[i], Tr.t("Estimated reserve", "Rezervă estimată"), StatsPage.reserveText(), "reserve", 3 + i));
 		}
-		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări."), "pdf", 3));
+		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente."), "pdf", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Then the four screens fill with data: Operational, Water & Soil, Season, Risks. On a real parcel's Statistics the round (?) explains the screen you are on.",
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",

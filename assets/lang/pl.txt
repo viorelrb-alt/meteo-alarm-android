@@ -1266,7 +1266,7 @@ Orchard / vine	Sad / winnica
 Other crops · in another season	Inne uprawy · w innym sezonie
 Outline on the map	Obrys na mapie
 PDF report	Raport PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV zapisuje podsumowanie, następne 72 godziny i dni w Pobranych.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV zapisuje podsumowanie, następne 72 godziny i dni w Pobranych; PDF zawiera też ewidencję zabiegów.
 Preventive treatment before the wet spell, in a green window	Zabieg zapobiegawczy przed okresem wilgoci, w zielonym oknie
 Protect young plants and sensitive crops; no treatments in the cold hours.	Chroń młode rośliny i wrażliwe uprawy; bez zabiegów w zimnych godzinach.
 RH	WW
@@ -2671,3 +2671,11 @@ Critical stress	Stres krytyczny
 estimate	szacunek
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	Szacowany zapas to woda pozostała w glebie, ze 100 mm: 28 dni temu zaczyna od połowy, potem każdego dnia dodaje deszcz i twoje nawadnianie i odejmuje parowanie, mniej lub więcej zależnie od fazy uprawy. 50 % i więcej to optimum, 25–50 % lekki stres, poniżej 25 % krytyczny. To szacunek bez danych o twojej glebie: sprawdź w polu.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Ewapotranspiracja (ET0) i współczynniki roślinne (Kc), dla wody w glebie.
+whole	całość
+Type	Typ
+Dose	Dawka
+Subparcel	Część działki
+Date and time	Data i godzina
+PHI (days)	Karencja (dni)
+Weather at application	Pogoda podczas zabiegu
+Treatment register	Ewidencja zabiegów

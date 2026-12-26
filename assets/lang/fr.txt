@@ -1266,7 +1266,7 @@ Orchard / vine	Verger / vigne
 Other crops · in another season	Autres cultures · autre saison
 Outline on the map	Contour sur la carte
 PDF report	Rapport PDF
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	PDF · CSV enregistre le résumé, les 72 prochaines heures et les jours dans Téléchargements.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	PDF · CSV enregistre le résumé, les 72 prochaines heures et les jours dans Téléchargements; le PDF contient aussi le registre des traitements.
 Preventive treatment before the wet spell, in a green window	Traitement préventif avant la période humide, dans une fenêtre verte
 Protect young plants and sensitive crops; no treatments in the cold hours.	Protégez les jeunes plantes et les cultures sensibles ; pas de traitements aux heures froides.
 RH	HR
@@ -2671,3 +2671,11 @@ Critical stress	Stress critique
 estimate	estimation
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	La réserve estimée est l’eau restée dans le sol, sur 100 mm : elle part à moitié pleine il y a 28 jours, puis chaque jour ajoute la pluie et votre irrigation et retire l’évaporation, plus ou moins selon le stade de la culture. 50 % ou plus est optimal, 25–50 % un léger stress, moins de 25 % critique. C’est une estimation sans données sur votre sol : vérifiez au champ.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Évapotranspiration (ET0) et coefficients culturaux (Kc), pour l’eau du sol.
+whole	entière
+Type	Type
+Dose	Dose
+Subparcel	Sous-parcelle
+Date and time	Date et heure
+PHI (days)	DAR (jours)
+Weather at application	Météo à l'application
+Treatment register	Registre des traitements

@@ -1266,7 +1266,7 @@ Orchard / vine	Gyümölcsös / szőlő
 Other crops · in another season	Más kultúrák · más szezonban
 Outline on the map	Körvonal a térképen
 PDF report	PDF-jelentés
-PDF · CSV saves the summary, the next 72 hours and the days in Downloads.	A PDF · CSV a Letöltések mappába menti az összegzést, a következő 72 órát és a napokat.
+PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.	A PDF · CSV a Letöltések mappába menti az összegzést, a következő 72 órát és a napokat; a PDF a permetezési naplót is tartalmazza.
 Preventive treatment before the wet spell, in a green window	Megelőző kezelés a nedves időszak előtt, zöld ablakban
 Protect young plants and sensitive crops; no treatments in the cold hours.	Védd a fiatal növényeket és az érzékeny kultúrákat; ne kezelj a hideg órákban.
 RH	RP
@@ -2671,3 +2671,11 @@ Critical stress	Kritikus stressz
 estimate	becslés
 The estimated reserve is the water left in the soil, out of 100 mm: it starts half full 28 days ago, then every day adds the rain and your irrigation and takes away the evaporation, more or less with the crop's stage. 50 % or more is optimal, 25–50 % slight stress, under 25 % critical. An estimate without data about your soil: check in the field.	A becsült készlet a talajban maradt víz 100 mm-ből: 28 nappal ezelőtt félig töltve indul, majd minden nap hozzáadja az esőt és az öntözést, és levonja a párolgást, a növény fejlettségétől függően többet vagy kevesebbet. 50 % vagy több optimális, 25–50 % enyhe stressz, 25 % alatt kritikus. Becslés a talajra vonatkozó adatok nélkül: ellenőrizze a táblán.
 Evapotranspiration (ET0) and crop coefficients (Kc), for the water in the soil.	Evapotranszspiráció (ET0) és növényi együtthatók (Kc) a talaj vizéhez.
+whole	teljes
+Type	Típus
+Dose	Dózis
+Subparcel	Alparcella
+Date and time	Dátum és idő
+PHI (days)	Várakozás (nap)
+Weather at application	Időjárás kijuttatáskor
+Treatment register	Permetezési napló

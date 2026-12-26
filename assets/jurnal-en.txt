@@ -1,5 +1,6 @@
-Current version: v.2.356 · 26.12.2026
+Current version: v.2.357 · 26.12.2026
 » In short, what this version brings:
+»@parcel Treatment register|The PDF report from Statistics ends with every treatment of the parcel.
 »@parcel Estimated reserve|In Statistics, Water & Soil: the water left in the soil, day by day, with the crop's stage and your irrigation.
 »@info The tutorial moves the page|The part explained is seen whole in the ring, even if the page was scrolled.
 »@info Tutorial in three parts|Weather with widgets, Farmer mode and Navigation; the (?) button is on the normal screens too.

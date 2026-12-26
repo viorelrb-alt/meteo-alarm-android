@@ -1,5 +1,6 @@
-Nuvarande version: v.2.356 · 26.12.2026
+Nuvarande version: v.2.357 · 26.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Sprutjournal|PDF-rapporten från Statistik slutar med skiftets alla behandlingar.
 »@parcel Beräknad vattenreserv|I Statistik, Vatten & mark: vattnet som finns kvar i jorden, dag för dag, efter grödans stadium och din bevattning.
 »@info Guiden flyttar sidan|Delen som förklaras syns hel i ramen, även om sidan var rullad.
 »@info Rundtur i tre delar|Väder med widgetar, lantbruksläge och navigering; (?) finns även på de vanliga skärmarna.
