@@ -1,5 +1,6 @@
-Súčasná verzia: v.2.361 · 26.12.2026
+Súčasná verzia: v.2.362 · 26.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Export všetkého|Všetky údaje pozemku ako tabuľky pre Excel v jednom archíve.
 »@parcel Kópie bez výberu priečinka|Aplikácia ich ukladá sama a pri obnovení ich ukáže.
 »@parcel Sezóny|Úrody pozemku s dažďom, závlahou a ošetreniami; porovnajte dve.
 »@parcel Záložná kópia|Pozemkov, ručne alebo automaticky, s exportom na Disk Google.

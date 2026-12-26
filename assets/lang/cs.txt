@@ -2771,3 +2771,35 @@ From elsewhere	Odjinud
 Choose a file	Vybrat soubor
 ‹ Backup copy	‹ Záložní kopie
 The automatic copy of {1} failed. Export a copy by hand.	Automatická kopie z {1} se nezdařila. Exportujte kopii ručně.
+Active substance	Účinná látka
+Area, ha	Plocha, ha
+Days with weather	Dny s počasím
+Degree-days	Denní stupně
+Export all (CSV, ZIP)	Exportovat vše (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	„Exportovat vše (CSV, ZIP)“ uloží všechna data pozemku do jednoho archivu: deník, ošetření, závlahy, počasí po dnech, sklizně a sezóny jako tabulky pro Excel.
+Export saved	Export uložen
+High measured, °C	Naměřené maximum, °C
+High, °C	Maximum, °C
+Humidity, %	Vlhkost, %
+Low measured, °C	Naměřené minimum, °C
+Low, °C	Minimum, °C
+No app on the phone opens ZIP files.	Žádná aplikace v telefonu neotevře soubory ZIP.
+Note text	Text poznámky
+Nothing to export	Není co exportovat
+Phase	Fáze
+Pre-harvest interval, days	Ochranná lhůta, dny
+Products	Přípravky
+Rain estimated, mm	Odhad srážek, mm
+Rain in next 12 h, mm	Srážky v příštích 12 h, mm
+Rain measured, mm	Naměřené srážky, mm
+Sown on	Zaseto dne
+Split lines	Dělicí linie
+Spray weather	Počasí při postřiku
+Subparcels	Dílčí pozemky
+Temperature, °C	Teplota, °C
+Total, t	Celkem, t
+Unit	Jednotka
+Variety	Odrůda
+Water, mm	Voda, mm
+Water, m³	Voda, m³
+Wind, km/h	Vítr, km/h

@@ -2705,3 +2705,35 @@ From elsewhere	Başka yerden
 Choose a file	Dosya seç
 ‹ Backup copy	‹ Yedek kopya
 The automatic copy of {1} failed. Export a copy by hand.	{1} tarihli otomatik kopya başarısız oldu. Elle bir kopya aktarın.
+Active substance	Etken madde
+Area, ha	Alan, ha
+Days with weather	Hava verisi olan günler
+Degree-days	Gün-derece
+Export all (CSV, ZIP)	Tümünü dışa aktar (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	“Tümünü dışa aktar (CSV, ZIP)” parselin tüm verilerini tek bir arşive kaydeder: günlük, ilaçlamalar, sulamalar, gün gün hava, hasatlar ve sezonlar, Excel tabloları olarak.
+Export saved	Dışa aktarım kaydedildi
+High measured, °C	Ölçülen en yüksek, °C
+High, °C	En yüksek, °C
+Humidity, %	Nem, %
+Low measured, °C	Ölçülen en düşük, °C
+Low, °C	En düşük, °C
+No app on the phone opens ZIP files.	Telefonda ZIP dosyalarını açan bir uygulama yok.
+Note text	Not metni
+Nothing to export	Dışa aktarılacak bir şey yok
+Phase	Evre
+Pre-harvest interval, days	Hasat öncesi bekleme süresi, gün
+Products	İlaçlar
+Rain estimated, mm	Tahmini yağış, mm
+Rain in next 12 h, mm	Sonraki 12 saatte yağış, mm
+Rain measured, mm	Ölçülen yağış, mm
+Sown on	Ekim tarihi
+Split lines	Bölme çizgileri
+Spray weather	İlaçlama havası
+Subparcels	Alt parseller
+Temperature, °C	Sıcaklık, °C
+Total, t	Toplam, t
+Unit	Birim
+Variety	Çeşit
+Water, mm	Su, mm
+Water, m³	Su, m³
+Wind, km/h	Rüzgâr, km/h

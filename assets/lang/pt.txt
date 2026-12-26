@@ -2771,3 +2771,35 @@ From elsewhere	De outro lado
 Choose a file	Escolher um ficheiro
 ‹ Backup copy	‹ Cópia de segurança
 The automatic copy of {1} failed. Export a copy by hand.	A cópia automática de {1} falhou. Exporte uma cópia à mão.
+Active substance	Substância ativa
+Area, ha	Área, ha
+Days with weather	Dias com dados meteorológicos
+Degree-days	Graus-dia
+Export all (CSV, ZIP)	Exportar tudo (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	«Exportar tudo (CSV, ZIP)» guarda todos os dados da parcela num arquivo: o registo, os tratamentos, as regas, o tempo por dia, as colheitas e as campanhas, como tabelas para o Excel.
+Export saved	Exportação guardada
+High measured, °C	Máxima medida, °C
+High, °C	Máxima, °C
+Humidity, %	Humidade, %
+Low measured, °C	Mínima medida, °C
+Low, °C	Mínima, °C
+No app on the phone opens ZIP files.	Nenhuma aplicação no telefone abre ficheiros ZIP.
+Note text	Texto da nota
+Nothing to export	Nada para exportar
+Phase	Fase
+Pre-harvest interval, days	Intervalo de segurança, dias
+Products	Produtos
+Rain estimated, mm	Chuva estimada, mm
+Rain in next 12 h, mm	Chuva nas próximas 12 h, mm
+Rain measured, mm	Chuva medida, mm
+Sown on	Semeado em
+Split lines	Linhas de divisão
+Spray weather	Tempo da pulverização
+Subparcels	Subparcelas
+Temperature, °C	Temperatura, °C
+Total, t	Total, t
+Unit	Unidade
+Variety	Variedade
+Water, mm	Água, mm
+Water, m³	Água, m³
+Wind, km/h	Vento, km/h

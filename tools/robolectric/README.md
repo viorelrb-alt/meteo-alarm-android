@@ -52,3 +52,5 @@ rotește și verifică să rămână deschisă, cu textul. Jar-ul android-all 13
 draws the choice on the parcel's edit page, turns it and saves it.
 
 Seasons, backup copy, reminder boxes (v2.360): `tools/robolectric/run-seasons.sh OUT TEXTSCALE DARK [tablet|small] [language]`.
+
+"Export all" (phase 11): `tools/robolectric/run-export.sh OUT TEXTSCALE DARK [tablet|small] [language]` checks the tables of the zip and draws the two windows.

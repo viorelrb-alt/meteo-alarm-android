@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.2.361 · 26.12.2026
+Jelenlegi verzió: v.2.362 · 26.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Teljes export|A parcella összes adata Excel-táblázatokként, egy archívumban.
 »@parcel Másolatok mappaválasztás nélkül|Az alkalmazás őrzi, és visszaállításkor mutatja őket.
 »@parcel Szezonok|A parcella betakarításai esővel, öntözéssel és kezelésekkel; hasonlítson össze kettőt.
 »@parcel Biztonsági másolat|A parcellákról, kézzel vagy automatikusan, exportálással a Google Drive-ra.

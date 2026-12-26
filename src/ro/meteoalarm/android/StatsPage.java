@@ -49,7 +49,8 @@ final class StatsPage {
 
 		void open(long id);
 
-		void export(Parcels.Parcel p, boolean pdf);
+		/** KIND: 0 the PDF, 1 the CSV table, 2 all of the parcel's data (phase 11). */
+		void export(Parcels.Parcel p, int kind);
 
 		void redraw();
 
@@ -643,9 +644,9 @@ final class StatsPage {
 		android.app.AlertDialog.Builder b = new android.app.AlertDialog.Builder(a,
 				dark ? android.R.style.Theme_DeviceDefault_Dialog_Alert : android.R.style.Theme_DeviceDefault_Light_Dialog_Alert);
 		b.setTitle(Tr.t("Save the statistics", "Salvează statistica"));
-		b.setItems(new String[] { Tr.t("PDF report", "Raport PDF"), Tr.t("CSV table (Excel)", "Tabel CSV (Excel)") }, new android.content.DialogInterface.OnClickListener() {
+		b.setItems(new String[] { Tr.t("PDF report", "Raport PDF"), Tr.t("CSV table (Excel)", "Tabel CSV (Excel)"), Tr.t("Export all (CSV, ZIP)", "Export tot (CSV, ZIP)") }, new android.content.DialogInterface.OnClickListener() {
 			public void onClick(android.content.DialogInterface di, int w) {
-				host.export(p, w == 0);
+				host.export(p, w);
 			}
 		});
 		b.setNegativeButton(Tr.t("Cancel", "Renunță"), null);

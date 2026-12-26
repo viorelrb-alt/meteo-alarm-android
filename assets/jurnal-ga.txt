@@ -1,5 +1,6 @@
-Leagan reatha: v.2.361 · 26.12.2026
+Leagan reatha: v.2.362 · 26.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Easpórtáil gach rud|Sonraí uile na páirce mar tháblaí Excel, in aon chartlann amháin.
 »@parcel Cóipeanna gan fillteán a roghnú|Coinníonn an aip féin iad agus taispeánann sí iad le linn athchóirithe.
 »@parcel Séasúir|Fómhair na páirce le báisteach, uisciú agus cóireálacha; cuir dhá cheann i gcomparáid.
 »@parcel Cóip chúltaca|De na páirceanna, de láimh nó go huathoibríoch, le heaspórtáil go Google Drive.

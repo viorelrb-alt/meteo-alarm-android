@@ -2771,3 +2771,35 @@ From elsewhere	Van elders
 Choose a file	Bestand kiezen
 ‹ Backup copy	‹ Reservekopie
 The automatic copy of {1} failed. Export a copy by hand.	De automatische kopie van {1} is mislukt. Exporteer met de hand een kopie.
+Active substance	Werkzame stof
+Area, ha	Oppervlakte, ha
+Days with weather	Dagen met weergegevens
+Degree-days	Graaddagen
+Export all (CSV, ZIP)	Alles exporteren (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	‘Alles exporteren (CSV, ZIP)’ bewaart alle gegevens van het perceel in één archief: het logboek, de behandelingen, de beregening, het weer per dag, de oogsten en de seizoenen, als tabellen voor Excel.
+Export saved	Export opgeslagen
+High measured, °C	Gemeten maximum, °C
+High, °C	Maximum, °C
+Humidity, %	Luchtvochtigheid, %
+Low measured, °C	Gemeten minimum, °C
+Low, °C	Minimum, °C
+No app on the phone opens ZIP files.	Geen app op de telefoon opent ZIP-bestanden.
+Note text	Tekst van de notitie
+Nothing to export	Niets te exporteren
+Phase	Stadium
+Pre-harvest interval, days	Veiligheidstermijn, dagen
+Products	Middelen
+Rain estimated, mm	Geschatte regen, mm
+Rain in next 12 h, mm	Regen in de komende 12 u, mm
+Rain measured, mm	Gemeten regen, mm
+Sown on	Gezaaid op
+Split lines	Deellijnen
+Spray weather	Spuitweer
+Subparcels	Deelpercelen
+Temperature, °C	Temperatuur, °C
+Total, t	Totaal, t
+Unit	Eenheid
+Variety	Ras
+Water, mm	Water, mm
+Water, m³	Water, m³
+Wind, km/h	Wind, km/h

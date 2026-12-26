@@ -2771,3 +2771,35 @@ From elsewhere	Muualta
 Choose a file	Valitse tiedosto
 ‹ Backup copy	‹ Varmuuskopio
 The automatic copy of {1} failed. Export a copy by hand.	Automaattinen kopio {1} epäonnistui. Vie kopio käsin.
+Active substance	Tehoaine
+Area, ha	Pinta-ala, ha
+Days with weather	Säätietopäivät
+Degree-days	Lämpösumma
+Export all (CSV, ZIP)	Vie kaikki (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	”Vie kaikki (CSV, ZIP)” tallentaa lohkon kaikki tiedot yhteen arkistoon: lokin, ruiskutukset, kastelut, sään päivittäin, sadot ja kaudet Excel-taulukoina.
+Export saved	Vienti tallennettu
+High measured, °C	Mitattu ylin, °C
+High, °C	Ylin, °C
+Humidity, %	Kosteus, %
+Low measured, °C	Mitattu alin, °C
+Low, °C	Alin, °C
+No app on the phone opens ZIP files.	Mikään puhelimen sovellus ei avaa ZIP-tiedostoja.
+Note text	Muistiinpanon teksti
+Nothing to export	Ei vietävää
+Phase	Vaihe
+Pre-harvest interval, days	Varoaika, päivää
+Products	Valmisteet
+Rain estimated, mm	Arvioitu sade, mm
+Rain in next 12 h, mm	Sade seuraavan 12 h aikana, mm
+Rain measured, mm	Mitattu sade, mm
+Sown on	Kylvetty
+Split lines	Jakoviivat
+Spray weather	Ruiskutussää
+Subparcels	Osalohkot
+Temperature, °C	Lämpötila, °C
+Total, t	Yhteensä, t
+Unit	Yksikkö
+Variety	Lajike
+Water, mm	Vesi, mm
+Water, m³	Vesi, m³
+Wind, km/h	Tuuli, km/h

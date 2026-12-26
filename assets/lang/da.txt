@@ -2771,3 +2771,35 @@ From elsewhere	Fra et andet sted
 Choose a file	Vælg en fil
 ‹ Backup copy	‹ Sikkerhedskopi
 The automatic copy of {1} failed. Export a copy by hand.	Den automatiske kopi fra {1} mislykkedes. Eksportér en kopi manuelt.
+Active substance	Aktivstof
+Area, ha	Areal, ha
+Days with weather	Dage med vejrdata
+Degree-days	Graddage
+Export all (CSV, ZIP)	Eksportér alt (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	»Eksportér alt (CSV, ZIP)« gemmer alle markens data i ét arkiv: loggen, behandlingerne, vandingen, vejret dag for dag, høsterne og sæsonerne, som tabeller til Excel.
+Export saved	Eksporten er gemt
+High measured, °C	Målt maksimum, °C
+High, °C	Maksimum, °C
+Humidity, %	Luftfugtighed, %
+Low measured, °C	Målt minimum, °C
+Low, °C	Minimum, °C
+No app on the phone opens ZIP files.	Ingen app på telefonen kan åbne ZIP-filer.
+Note text	Notetekst
+Nothing to export	Intet at eksportere
+Phase	Fase
+Pre-harvest interval, days	Sprøjtefrist, dage
+Products	Midler
+Rain estimated, mm	Anslået regn, mm
+Rain in next 12 h, mm	Regn de næste 12 t, mm
+Rain measured, mm	Målt regn, mm
+Sown on	Sået den
+Split lines	Delelinjer
+Spray weather	Sprøjtevejr
+Subparcels	Delmarker
+Temperature, °C	Temperatur, °C
+Total, t	I alt, t
+Unit	Enhed
+Variety	Sort
+Water, mm	Vand, mm
+Water, m³	Vand, m³
+Wind, km/h	Vind, km/h

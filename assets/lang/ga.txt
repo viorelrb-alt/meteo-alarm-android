@@ -2771,3 +2771,35 @@ From elsewhere	Ó áit eile
 Choose a file	Roghnaigh comhad
 ‹ Backup copy	‹ Cóip chúltaca
 The automatic copy of {1} failed. Export a copy by hand.	Theip ar chóip uathoibríoch {1}. Easpórtáil cóip de láimh.
+Active substance	Substaint ghníomhach
+Area, ha	Achar, ha
+Days with weather	Laethanta le sonraí aimsire
+Degree-days	Céimlaethanta
+Export all (CSV, ZIP)	Easpórtáil gach rud (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	Sábhálann „Easpórtáil gach rud (CSV, ZIP)“ sonraí uile na páirce in aon chartlann amháin: an loga, na cóireálacha, an uisciúchán, an aimsir de réir lae, na fómhair agus na séasúir, mar tháblaí Excel.
+Export saved	Sábháladh an easpórtáil
+High measured, °C	Uasteocht tomhaiste, °C
+High, °C	Uasteocht, °C
+Humidity, %	Bogthaise, %
+Low measured, °C	Íosteocht tomhaiste, °C
+Low, °C	Íosteocht, °C
+No app on the phone opens ZIP files.	Níl aon aip ar an bhfón a osclaíonn comhaid ZIP.
+Note text	Téacs an nóta
+Nothing to export	Níl aon rud le heaspórtáil
+Phase	Céim
+Pre-harvest interval, days	Eatramh roimh fhómhar, laethanta
+Products	Táirgí
+Rain estimated, mm	Báisteach mheasta, mm
+Rain in next 12 h, mm	Báisteach sa chéad 12 u eile, mm
+Rain measured, mm	Báisteach thomhaiste, mm
+Sown on	Curtha ar
+Split lines	Línte roinnte
+Spray weather	Aimsir spraeála
+Subparcels	Fo-pháirceanna
+Temperature, °C	Teocht, °C
+Total, t	Iomlán, t
+Unit	Aonad
+Variety	Cineál
+Water, mm	Uisce, mm
+Water, m³	Uisce, m³
+Wind, km/h	Gaoth, km/h

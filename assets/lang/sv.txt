@@ -2771,3 +2771,35 @@ From elsewhere	Från annat håll
 Choose a file	Välj en fil
 ‹ Backup copy	‹ Säkerhetskopia
 The automatic copy of {1} failed. Export a copy by hand.	Den automatiska kopian från {1} misslyckades. Exportera en kopia för hand.
+Active substance	Verksamt ämne
+Area, ha	Areal, ha
+Days with weather	Dagar med väderdata
+Degree-days	Graddagar
+Export all (CSV, ZIP)	Exportera allt (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	”Exportera allt (CSV, ZIP)” sparar skiftets alla data i ett arkiv: loggen, behandlingarna, bevattningen, vädret dag för dag, skördarna och säsongerna, som tabeller för Excel.
+Export saved	Exporten sparad
+High measured, °C	Uppmätt max, °C
+High, °C	Max, °C
+Humidity, %	Luftfuktighet, %
+Low measured, °C	Uppmätt min, °C
+Low, °C	Min, °C
+No app on the phone opens ZIP files.	Ingen app i telefonen öppnar ZIP-filer.
+Note text	Anteckningstext
+Nothing to export	Inget att exportera
+Phase	Stadium
+Pre-harvest interval, days	Karenstid, dagar
+Products	Medel
+Rain estimated, mm	Beräknat regn, mm
+Rain in next 12 h, mm	Regn kommande 12 h, mm
+Rain measured, mm	Uppmätt regn, mm
+Sown on	Sådd den
+Split lines	Delningslinjer
+Spray weather	Sprutväder
+Subparcels	Delskiften
+Temperature, °C	Temperatur, °C
+Total, t	Totalt, t
+Unit	Enhet
+Variety	Sort
+Water, mm	Vatten, mm
+Water, m³	Vatten, m³
+Wind, km/h	Vind, km/h

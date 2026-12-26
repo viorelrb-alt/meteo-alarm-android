@@ -1,5 +1,6 @@
-Versiunea curentă: v.2.361 · 26.12.2026
+Versiunea curentă: v.2.362 · 26.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Export tot|Toate datele parcelei ca tabele pentru Excel, într-o arhivă.
 »@parcel Copii fără dosar de ales|Aplicația le păstrează singură și le arată la „Pune la loc”.
 »@parcel Sezoane|Recoltele parcelei, cu ploaie, irigare și tratamente; compari două.
 »@parcel Copie de rezervă|A parcelelor, manuală sau automată, cu export în Google Drive.

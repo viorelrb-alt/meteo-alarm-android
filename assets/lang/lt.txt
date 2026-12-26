@@ -2771,3 +2771,35 @@ From elsewhere	Iš kitur
 Choose a file	Pasirinkti failą
 ‹ Backup copy	‹ Atsarginė kopija
 The automatic copy of {1} failed. Export a copy by hand.	{1} automatinė kopija nepavyko. Eksportuokite kopiją rankomis.
+Active substance	Veiklioji medžiaga
+Area, ha	Plotas, ha
+Days with weather	Dienos su orų duomenimis
+Degree-days	Aktyviųjų temperatūrų suma
+Export all (CSV, ZIP)	Eksportuoti viską (CSV, ZIP)
+Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.	„Eksportuoti viską (CSV, ZIP)“ išsaugo visus sklypo duomenis viename archyve: žurnalą, purškimus, laistymus, orus pagal dienas, derlius ir sezonus kaip „Excel“ lenteles.
+Export saved	Eksportas išsaugotas
+High measured, °C	Išmatuota aukščiausia, °C
+High, °C	Aukščiausia, °C
+Humidity, %	Drėgmė, %
+Low measured, °C	Išmatuota žemiausia, °C
+Low, °C	Žemiausia, °C
+No app on the phone opens ZIP files.	Jokia telefono programa neatidaro ZIP failų.
+Note text	Pastabos tekstas
+Nothing to export	Nėra ką eksportuoti
+Phase	Fazė
+Pre-harvest interval, days	Karencijos laikas, dienos
+Products	Preparatai
+Rain estimated, mm	Apskaičiuotas lietus, mm
+Rain in next 12 h, mm	Lietus per artimiausias 12 val., mm
+Rain measured, mm	Išmatuotas lietus, mm
+Sown on	Pasėta
+Split lines	Dalijimo linijos
+Spray weather	Orai purškiant
+Subparcels	Sklypo dalys
+Temperature, °C	Temperatūra, °C
+Total, t	Iš viso, t
+Unit	Vienetas
+Variety	Veislė
+Water, mm	Vanduo, mm
+Water, m³	Vanduo, m³
+Wind, km/h	Vėjas, km/h

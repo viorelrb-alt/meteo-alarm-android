@@ -7,6 +7,8 @@ import java.util.List;
 
 import ro.meteoalarm.android.core.Agro;
 import ro.meteoalarm.android.core.Crops;
+import ro.meteoalarm.android.core.Farm;
+import ro.meteoalarm.android.core.FullExport;
 
 /**
  * v2.280 (Viorel 01.12, phase 1): where a parcel's crops and history are kept: in the app's own
@@ -332,6 +334,18 @@ final class CropStore {
 			if (end.compareTo(today) >= 0 && end.compareTo(until) > 0) until = end;
 		}
 		return until;
+	}
+
+	/** Phase 11: all of parcel P's data as a .zip of CSV tables; null when there is nothing to export. */
+	static byte[] fullExport(Context ctx, Parcels.Parcel p) throws java.io.IOException {
+		List<Crops.Ev> evs = events(ctx, p.id);
+		Agro.Days kept = days(ctx, p.id);
+		// the weather days: the last weeks of the parcel's statistics, then the days kept since the sowing
+		Agro.Days weather = new Agro.Days();
+		for (Farm.Day d : Farm.read(Parcels.stats(ctx, p.id), "0000-00-00", Crops.today())) weather.put(d.date, d.tmax, d.tmin, d.rain);
+		measured(ctx, p.id, weather);
+		if (kept != null) for (int k = 0; k < kept.date.size(); k++) weather.put(kept.date.get(k), kept.v.get(k)[0], kept.v.get(k)[1], kept.v.get(k)[2]);
+		return FullExport.empty(evs, weather) ? null : FullExport.zip(FullExport.tables(p.name, evs, weather, kept));
 	}
 
 	// --- The products used (the treatment's list) -------------------------------------------------
