@@ -1,6 +1,6 @@
-Praegune versioon: v.3.010 · 27.12.2026
+Praegune versioon: v.3.011 · 27.12.2026
 » Lühidalt, mida see versioon toob:
-»@parcel Fermier 3.0 (töös)|Lüliti seadetes: 5 näidispõldu, põllu andmed, reljeefist maastik ja prooviloend. Sinu enda põllud jäävad kindlasse kohta.
+»@parcel Fermier 3.0 (töös)|Seadete õpetus hõlmab nüüd ka Fermier 3.0. Tühista ja Salvesta on põllu andmetes alati nähtaval.
 »@parcel Kultuur hävinud|Kuupäev, põhjus ja kogus; jääb Hooaegadesse ja PDF-i.
 »@log Päevik|Hoiab viimased 30 päeva.
 »@parcel Põldude valik|Märkeruutudega loend, mis valimisel paigale jääb.
