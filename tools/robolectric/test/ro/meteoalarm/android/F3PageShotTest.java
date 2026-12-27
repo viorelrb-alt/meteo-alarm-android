@@ -279,7 +279,12 @@ public class F3PageShotTest {
 		ShadowLooper.idleMainLooper();
 		shot("0-start");
 		// from the list: a parcel opens the new page
-		open(880001, 0);
+		List<View> rows = new ArrayList<View>();
+		all(root(), View.class, rows);
+		View row = null;
+		for (View v : rows) if (v.getClass().getSimpleName().equals("Row") && row == null) row = v;
+		check(row != null, "a parcel card in the list");
+		click(row);
 		check("farm3".equals(screenOf()), "the list opens the Fermier 3.0 page: " + screenOf());
 		both("1-azi");
 		tap(Tr.t("Journal", "Jurnal"));
