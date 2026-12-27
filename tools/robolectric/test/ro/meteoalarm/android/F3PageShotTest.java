@@ -308,6 +308,33 @@ public class F3PageShotTest {
 		tap(Tr.t("Save", "Salvează"));
 		check(CropStore.events(app, curId()).size() == before + 1, "one record written by spraying");
 		shot("7-dupa-salvare");
+		// Undo takes the spraying back
+		tap(Tr.t("Undo", "Anulează"));
+		check(CropStore.events(app, curId()).size() == before, "undo removed the record");
+		// harvest through the old sheet, then Undo
+		open(880002, 0);
+		Parcels.Parcel h = Parcels.get(app, 880002);
+		String cropBefore = CropStore.state(app, h).subs.get(0).crop;
+		int n0 = CropStore.events(app, h.id).size();
+		ui().harvest(h, 0);
+		ShadowLooper.idleMainLooper();
+		shot("7b-recoltat");
+		tap(Tr.t("Save", "Salvează"));
+		check(CropStore.events(app, h.id).size() == n0 + 1 && CropStore.state(app, h).subs.get(0).crop.length() == 0, "harvest written, crop closed");
+		shot("7c-recoltat-anuleaza");
+		tap(Tr.t("Undo", "Anulează"));
+		check(CropStore.events(app, h.id).size() == n0 && CropStore.state(app, h).subs.get(0).crop.equals(cropBefore), "harvest undone, crop back");
+		// harvest from the card of a note: irrigation and its undo
+		tap(Tr.t("Note", "Notează"));
+		tap(Tr.t("Irrigation", "Irigare"));
+		shot("8-irigare");
+		close();
+		tap(Tr.t("History", "Istoric"));
+		tap(Tr.t("Export", "Exportă"));
+		shot("9-export");
+		tap("PDF");
+		ShadowLooper.idleMainLooper();
+		shot("9b-dupa-export");
 		a.onBackPressed();
 		ShadowLooper.idleMainLooper();
 		check("plist".equals(screenOf()), "back goes to the list: " + screenOf());

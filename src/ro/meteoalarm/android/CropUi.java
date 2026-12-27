@@ -49,6 +49,14 @@ final class CropUi {
 		this.redraw = redraw;
 	}
 
+	/** v3.020: told after a NEW fact is saved from a sheet, with what takes it back (the Fermier 3.0 page shows "Undo"). */
+	interface Saved {
+		void saved(String what, Runnable undo);
+	}
+
+	Saved onSaved;
+	private Runnable stateUndo;
+
 	private ParcelData3 pd3;
 
 	boolean closeSheet() {
@@ -555,8 +563,30 @@ final class CropUi {
 		Log.i(a, "FERMIER", (isNew ? "înregistrare nouă" : "înregistrare schimbată") + " pe " + p.name + ": " + what);
 		if (sheet != null) sheet.close();
 		sheet = null;
-		android.widget.Toast.makeText(a, Tr.t("Saved in the parcel's history", "Salvat în istoricul parcelei"), android.widget.Toast.LENGTH_SHORT).show();
+		final Saver sv = onSaved != null && isNew ? new Saver(p, e, stateUndo) : null;
+		stateUndo = null;
+		if (sv == null) android.widget.Toast.makeText(a, Tr.t("Saved in the parcel's history", "Salvat în istoricul parcelei"), android.widget.Toast.LENGTH_SHORT).show();
 		redraw.run();
+		if (sv != null) onSaved.saved(Tr.t("Saved in the parcel's history", "Salvat în istoricul parcelei"), sv);
+	}
+
+	/** Takes a fact saved from a sheet back: deleted from the log, and the parcel's crops as they were. */
+	private final class Saver implements Runnable {
+		final Parcels.Parcel p;
+		final long at;
+		final Runnable state;
+
+		Saver(Parcels.Parcel p, Crops.Ev e, Runnable state) {
+			this.p = p;
+			this.at = e.at;
+			this.state = state;
+		}
+
+		public void run() {
+			CropStore.delete(a, p.id, at);
+			if (state != null) state.run();
+			Log.i(a, "FERMIER", "înregistrare anulată pe " + p.name);
+		}
 	}
 
 	/** Delete (to the bin of the facts) under a changed fact's form. */
@@ -1068,6 +1098,15 @@ final class CropUi {
 				fresh.pct = s.pct;
 				st.subs.set(i, fresh);
 				CropStore.save(a, p, st);
+				stateUndo = new Runnable() {
+					public void run() {
+						Crops.State q = CropStore.state(a, p);
+						if (i < q.subs.size()) {
+							q.subs.set(i, s);
+							CropStore.save(a, p, q);
+						}
+					}
+				};
 				keep(p, e, true, "recoltat " + (cr != null ? cr.key : s.crop) + (Double.isNaN(v) ? "" : " " + n1(v) + " t/ha"));
 			}
 		});

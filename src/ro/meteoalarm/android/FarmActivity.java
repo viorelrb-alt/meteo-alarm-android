@@ -4606,6 +4606,7 @@ public final class FarmActivity extends Activity {
 			home();
 			return;
 		}
+		crops().onSaved = null;
 		if (!"stats".equals(screen) || curId != id) Log.i(this, "FERMIER", "statistici: " + p.name);
 		scr("stats");
 		bandOn(false);
@@ -4835,6 +4836,11 @@ public final class FarmActivity extends Activity {
 
 			public void data(Parcels.Parcel q) {
 				crops().parcelData(q, root);
+			}
+
+			public void export(Parcels.Parcel q, int kind) {
+				if (kind < 2) statsPage().set(q, Parcels.data(FarmActivity.this, q.id), Parcels.season(FarmActivity.this, q, false));
+				exportStats(q, kind);
 			}
 		});
 		farm3.show(id, tab);

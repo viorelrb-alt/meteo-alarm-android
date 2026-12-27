@@ -43,6 +43,9 @@ final class Farm3Page {
 
 		/** The parcel's data (soil, yield in a good year). */
 		void data(Parcels.Parcel p);
+
+		/** Saves the parcel's statistics: 0 PDF, 1 CSV, 2 everything (ZIP of CSV files). */
+		void export(Parcels.Parcel p, int kind);
 	}
 
 	static final int TODAY = 0, JOURNAL = 1, PRODUCTION = 2, HISTORY = 3;
@@ -88,6 +91,11 @@ final class Farm3Page {
 		final int keepY = sv != null && sv.isAttachedToWindow() ? sv.getScrollY() : 0;
 		UiKit.clearPage(root);
 		crops.attach(root);
+		crops.onSaved = new CropUi.Saved() {
+			public void saved(String what, Runnable undo) {
+				showUndo(what, undo);
+			}
+		};
 		boolean land = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		final String[] ti = titles();
 		View top = topSheet(ti[0], ti[1]);
@@ -790,13 +798,42 @@ final class Farm3Page {
 				crops.attach(root);
 				crops.history(p);
 			}
-		}), word("note", Tr.t("Export: PDF, CSV, all", "Export: PDF, CSV, tot"), false, new Runnable() {
+		}), word("note", Tr.t("Export", "Exportă") + " ›", false, new Runnable() {
 			public void run() {
-				host.stats(p.id);
+				exportSheet(p);
 			}
 		})));
 		out.add(bc);
 		return out;
+	}
+
+	private void exportSheet(final Parcels.Parcel p) {
+		closeSheet();
+		sheet = k.new Sheet(root, "note", Tr.t("Export", "Exportă") + " · " + p.name);
+		sheet.compact = true;
+		LinearLayout c = k.col();
+		c.addView(k.text(Tr.t("Saved in Downloads.", "Se salvează în Descărcări."), 13, k.dim, false));
+		ViewGroup w = new UiKit.Wrap(act, k.px(8));
+		w.addView(word(null, "PDF", false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.export(p, 0);
+			}
+		}));
+		w.addView(word(null, "Excel (CSV)", false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.export(p, 1);
+			}
+		}));
+		w.addView(word(null, Tr.t("Everything (ZIP)", "Tot (ZIP)"), false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.export(p, 2);
+			}
+		}));
+		c.addView(w, k.lp(-1, -2, 10));
+		sheet.show(c);
 	}
 
 	// --- Notes in a few taps -------------------------------------------------------------------------
@@ -972,6 +1009,10 @@ final class Farm3Page {
 		if (sheet != null) sheet.close();
 		sheet = null;
 		show(focus, tab);
+		showUndo(msg, undo);
+	}
+
+	private void showUndo(String msg, final Runnable undo) {
 		dropUndo();
 		if (undo == null) return;
 		final LinearLayout r = k.row();
