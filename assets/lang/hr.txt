@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Uz uključen prekidač Parcele prikazuju 5 probnih parcela kraj Călărași. Tvoje parcele su skrivene, netaknute. Primjeri ne šalju obavijesti i nisu u sigurnosnoj kopiji.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Kod probne parcele Podaci o parceli čuvaju tlo, sjetvu i navodnjavanje: što upišeš ima prednost, ostalo je označeno kao procjena. Teren prikazuje nagib i niža mjesta, preuzeta samo za područje parcele.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Probni dnevnik, otvoren s zaslona probnih parcela, bilježi samo što radi Fermier 3.0. Spremi ga u telefon i pošalji na analizu.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	U Fermier 3.0 olovka otvara parcelu na karti. Obris: povucite kut, + na stranici dodaje novi, dugi pritisak ga briše, „Pronađi rubove” čita ih sa satelita. Podijeli: povucite crtu preko parcele ili odaberite 2 jednaka dijela; dodirnite dio da odaberete kulturu. Jedno Spremi čuva oboje; ↶ poništava korak.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Crta dolje lijevo na kartama parcela uvijek je duga 2 cm; brojevi se mijenjaju s povećanjem. Dodirnite je da pročitate koliko je 1 cm na zaslonu na terenu. Karta se ne približava više nego što slike ostaju oštre.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	U okviru slojeva Teren se stavlja preko satelita ili karte: zeleno je niže, narančasto više, strelice pokazuju nizbrdo, a na šrafiranim mjestima može stajati voda (dodirnite upozorenje). Reljef se preuzima sam; na stranici parcele Teren ga preuzima ručno.
+Back without saving	Natrag bez spremanja
+One step back	Korak natrag
+%n corners	kutovi: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Povucite kut. Dodirnite + na stranici da dodate novi; zadržite prst na kutu da ga obrišete.
+Find the edges	Pronađi rubove
+Coordinates	Koordinate
+Name and crop	Naziv i kultura
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Prstom povucite crtu preko parcele. Dodirnite dio da odaberete kulturu.
+choose the crop	odaberite kulturu
+2 equal parts	2 jednaka dijela
++ Second line	+ Druga crta
+− Second line	− Druga crta
+Join the parts	Spoji dijelove
+Crop · part 	Kultura · dio 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Druga kultura, sorta i datum sjetve: Obris › Naziv i kultura, nakon spremanja.
+Draw a line first; its points are typed here.	Najprije povucite crtu; njezine točke upisuju se ovdje.
+Outline and Split	Obris i Podijeli
+↶ undoes the last change. Back leaves without saving.	↶ poništava zadnju promjenu. Natrag izlazi bez spremanja.
+One Save keeps the outline and the split together.	Jedno Spremi čuva obris i podjelu zajedno.
+Map scale	Mjerilo karte
+Lower place	Nisko mjesto
+about %s ha	oko %s ha
+slope %s	nagib %s
+falls towards: %s	pada prema: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Ovdje može stajati voda. Procijenjeno iz reljefa (oko %s m po točki), pa se male udubine ne vide.
+Water stands here	Ovdje stoji voda
+No water stands	Voda ne stoji
+Saved in the parcel's data	Spremljeno u podatke parcele
+The terrain downloads by itself. Without internet it waits and tries again.	Teren se preuzima sam. Bez interneta čeka i pokušava ponovno.
+on	uključeno
+off	isključeno
+Water may stand here	Ovdje može stajati voda
+1 cm on the screen = %s on the ground	1 cm na zaslonu = %s na terenu
+lower ground	niže
+↓ downhill	↓ nizbrdo
+higher	više
+Downloaded last: %s. It also downloads by itself when the corners change.	Zadnje preuzimanje: %s. Preuzima se i sam kad se promijene kutovi.

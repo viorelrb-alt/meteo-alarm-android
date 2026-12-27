@@ -1,5 +1,9 @@
-Verżjoni attwali: v.3.011 · 27.12.2026
+Verżjoni attwali: v.3.012 · 27.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Raba' fuq il-mappa (Fermier 3.0)|Il-lapes jiftaħ il-mappa: Kontorn u Aqsam, b'issejvjar wieħed.
+»@map Terren|Saff fuq is-satellita jew il-mappa; ir-riljiev jitniżżel waħdu.
+»@map Skala tal-mappa|Linja ta' 2 cm; messha għall-ispjegazzjoni. Iż-żoom jieqaf fi 18.
+»@parcel Lista tar-raba'|L-ismijiet, l-uċuħ u t-twissijiet jidhru sħaħ.
 »@parcel Fermier 3.0 (qed isir)|It-tutorja fis-Settings issa jinkludi Fermier 3.0. Ikkanċella u Salva dejjem jidhru fid-dejta tal-parcella.
 »@parcel Wiċċ mitluf|Id-data, il-kawża u kemm; jibqa' fl-Istaġuni u fil-PDF.
 »@log Djarju|Iżomm l-aħħar 30 jum.

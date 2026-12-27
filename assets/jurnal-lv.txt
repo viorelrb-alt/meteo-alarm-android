@@ -1,5 +1,9 @@
-Pašreizējā versija: v.3.011 · 27.12.2026
+Pašreizējā versija: v.3.012 · 27.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Lauks kartē (Fermier 3.0)|Zīmulis atver karti: Kontūra un Sadalīt, ar vienu saglabāšanu.
+»@map Reljefs|Slānis virs satelīta vai kartes; reljefs lejupielādējas pats.
+»@map Kartes mērogs|2 cm līnija; pieskarieties skaidrojumam. Tālummaiņa apstājas pie 18.
+»@parcel Lauku saraksts|Nosaukumi, kultūras un brīdinājumi redzami pilnībā.
 »@parcel Fermier 3.0 (izstrādē)|Iestatījumu apmācība tagad ietver arī Fermier 3.0. Atcelt un Saglabāt lauka datos vienmēr ir redzami.
 »@parcel Kultūra zaudēta|Datums, cēlonis un apjoms; paliek Sezonās un PDF.
 »@log Žurnāls|Glabā pēdējās 30 dienas.

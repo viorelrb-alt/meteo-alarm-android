@@ -3061,3 +3061,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Con el interruptor activado, Parcelas muestra 5 parcelas de ejemplo cerca de Călărași. Tus parcelas están ocultas, intactas. Los ejemplos no envían notificaciones y no están en la copia de seguridad.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	En una parcela de ejemplo, los Datos de la parcela guardan el suelo, la siembra y el riego: lo que escribes va primero, el resto se marca como estimación. El Terreno muestra la pendiente y los puntos bajos, descargados solo para la zona de la parcela.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	El Registro de prueba, abierto desde la pantalla de parcelas de ejemplo, anota solo lo que hace Fermier 3.0. Guárdalo en el teléfono y envíalo para analizarlo.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	En Fermier 3.0, el lápiz abre la parcela en el mapa. Contorno: arrastra una esquina, + en un lado añade una, una pulsación larga la borra, «Buscar los bordes» los lee del satélite. Dividir: traza una línea a través de la parcela o elige 2 partes iguales; toca una parte para elegir su cultivo. Un solo Guardar conserva ambos; ↶ deshace un paso.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	La línea abajo a la izquierda de los mapas de parcelas mide siempre 2 cm; sus cifras cambian con el zoom. Tócala para leer cuánto es 1 cm de pantalla en el terreno. El mapa no se acerca más de donde sus imágenes siguen nítidas.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	En la caja de capas, Terreno se pone sobre el satélite o el mapa: el verde es más bajo, el naranja más alto, las flechas apuntan cuesta abajo y en las zonas rayadas puede quedar agua (toca el aviso). El relieve se descarga solo; en la página de la parcela, Terreno lo descarga a mano.
+Back without saving	Volver sin guardar
+One step back	Un paso atrás
+%n corners	%n esquinas
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Arrastra una esquina. Toca + en un lado para añadir una; mantén pulsada una esquina para borrarla.
+Find the edges	Buscar los bordes
+Coordinates	Coordenadas
+Name and crop	Nombre y cultivo
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Traza con el dedo una línea a través de la parcela. Toca una parte para elegir su cultivo.
+choose the crop	elegir el cultivo
+2 equal parts	2 partes iguales
++ Second line	+ Segunda línea
+− Second line	− Segunda línea
+Join the parts	Unir las partes
+Crop · part 	Cultivo · parte 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Otro cultivo, la variedad y la fecha de siembra: Contorno › Nombre y cultivo, después de Guardar.
+Draw a line first; its points are typed here.	Traza primero una línea; sus puntos se escriben aquí.
+Outline and Split	Contorno y Dividir
+↶ undoes the last change. Back leaves without saving.	↶ deshace el último cambio. Volver sale sin guardar.
+One Save keeps the outline and the split together.	Un solo Guardar conserva juntos el contorno y la división.
+Map scale	Escala del mapa
+Lower place	Zona baja
+about %s ha	unas %s ha
+slope %s	pendiente %s
+falls towards: %s	desciende hacia: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Aquí puede quedar agua. Estimado a partir del relieve (unos %s m por punto), así que no se ven las hondonadas pequeñas.
+Water stands here	Aquí se encharca
+No water stands	No se encharca
+Saved in the parcel's data	Guardado en los datos de la parcela
+The terrain downloads by itself. Without internet it waits and tries again.	El terreno se descarga solo. Sin internet espera y vuelve a intentarlo.
+on	activado
+off	desactivado
+Water may stand here	Aquí puede quedar agua
+1 cm on the screen = %s on the ground	1 cm en pantalla = %s en el terreno
+lower ground	más bajo
+↓ downhill	↓ cuesta abajo
+higher	más alto
+Downloaded last: %s. It also downloads by itself when the corners change.	Última descarga: %s. También se descarga solo cuando cambian las esquinas.

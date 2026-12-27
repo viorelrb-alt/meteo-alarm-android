@@ -1,5 +1,9 @@
-Jelenlegi verzió: v.3.011 · 27.12.2026
+Jelenlegi verzió: v.3.012 · 27.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Parcella a térképen (Fermier 3.0)|A ceruza megnyitja a térképet: Körvonal és Felosztás, egy mentéssel.
+»@map Terep|Réteg a műholdkép vagy a térkép felett; a domborzat magától letöltődik.
+»@map Térkép léptéke|2 cm-es vonal; érintse meg a magyarázathoz. A nagyítás 18-nál megáll.
+»@parcel Parcellalista|A nevek, növények és figyelmeztetések teljesen látszanak.
 »@parcel Fermier 3.0 (fejlesztés alatt)|A Beállítások oktatója most már a Fermier 3.0-t is tartalmazza. A Mégse és a Mentés a parcella adatainál mindig látszik.
 »@parcel Elveszett kultúra|Dátum, ok és mennyiség; megmarad a Szezonokban és a PDF-ben.
 »@log Napló|Az utolsó 30 napot őrzi.

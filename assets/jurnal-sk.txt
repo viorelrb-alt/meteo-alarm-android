@@ -1,5 +1,9 @@
-Súčasná verzia: v.3.011 · 27.12.2026
+Súčasná verzia: v.3.012 · 27.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Parcela na mape (Fermier 3.0)|Ceruzka otvorí mapu: Obrys a Rozdeliť, s jedným uložením.
+»@map Terén|Vrstva cez satelit alebo mapu; reliéf sa sťahuje sám.
+»@map Mierka mapy|Čiara 2 cm; ťuknutím zobrazíte vysvetlenie. Priblíženie končí na 18.
+»@parcel Zoznam parciel|Názvy, plodiny a výstrahy vidno celé.
 »@parcel Fermier 3.0 (rozpracované)|Tutoriál v Nastaveniach teraz zahŕňa Fermier 3.0. Zrušiť a Uložiť sú pri údajoch o parcele vždy viditeľné.
 »@parcel Stratená plodina|Dátum, príčina a koľko; zostáva v Sezónach a v PDF.
 »@log Denník|Uchováva posledných 30 dní.

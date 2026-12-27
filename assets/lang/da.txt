@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Med kontakten slået til viser Marker 5 eksempelmarker nær Călărași. Dine egne marker er skjult, urørte. Eksemplerne sender ingen notifikationer og er ikke i sikkerhedskopien.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	På en eksempelmark rummer Markens oplysninger jorden, såningen og vandingen: det du skriver går først, resten er markeret som estimat. Terrænet viser hældning og lavere steder, hentet kun for markens område.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Prøveloggen, åbnet fra skærmen med eksempelmarker, noterer kun, hvad Fermier 3.0 gør. Gem den på telefonen og send den til analyse.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	I Fermier 3.0 åbner blyanten marken på kortet. Kontur: træk i et hjørne, + på en side tilføjer et, et langt tryk sletter det, „Find kanterne” læser dem fra satellitten. Opdel: tegn en streg over marken eller vælg 2 lige store dele; tryk på en del for at vælge afgrøde. Ét Gem bevarer begge; ↶ fortryder et trin.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Stregen nederst til venstre på markkortene er altid 2 cm lang; tallene ændres med zoom. Tryk på den for at se, hvad 1 cm på skærmen svarer til i marken. Kortet zoomer ikke tættere, end billederne forbliver skarpe.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	I lagboksen lægges Terræn over satellit eller kort: grøn er lavere, orange højere, pilene peger ned ad bakke, og på de skraverede steder kan vand blive stående (tryk på advarslen). Reliefet hentes af sig selv; på markens side henter Terræn det manuelt.
+Back without saving	Tilbage uden at gemme
+One step back	Et trin tilbage
+%n corners	%n hjørner
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Træk i et hjørne. Tryk på + på en side for at tilføje et; hold et hjørne nede for at slette det.
+Find the edges	Find kanterne
+Coordinates	Koordinater
+Name and crop	Navn og afgrøde
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Tegn med fingeren en streg over marken. Tryk på en del for at vælge afgrøde.
+choose the crop	vælg afgrøde
+2 equal parts	2 lige store dele
++ Second line	+ Anden streg
+− Second line	− Anden streg
+Join the parts	Saml delene
+Crop · part 	Afgrøde · del 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	En anden afgrøde, sorten og sådatoen: Kontur › Navn og afgrøde, efter Gem.
+Draw a line first; its points are typed here.	Tegn først en streg; dens punkter skrives her.
+Outline and Split	Kontur og Opdel
+↶ undoes the last change. Back leaves without saving.	↶ fortryder den seneste ændring. Tilbage går ud uden at gemme.
+One Save keeps the outline and the split together.	Ét Gem bevarer kontur og opdeling sammen.
+Map scale	Kortets målestok
+Lower place	Lavt sted
+about %s ha	cirka %s ha
+slope %s	hældning %s
+falls towards: %s	falder mod: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Vand kan blive stående her. Anslået ud fra reliefet (cirka %s m pr. punkt), så små lavninger ses ikke.
+Water stands here	Her står der vand
+No water stands	Her står ikke vand
+Saved in the parcel's data	Gemt i markens oplysninger
+The terrain downloads by itself. Without internet it waits and tries again.	Terrænet hentes af sig selv. Uden internet venter det og prøver igen.
+on	til
+off	fra
+Water may stand here	Vand kan blive stående her
+1 cm on the screen = %s on the ground	1 cm på skærmen = %s i marken
+lower ground	lavere
+↓ downhill	↓ nedad
+higher	højere
+Downloaded last: %s. It also downloads by itself when the corners change.	Senest hentet: %s. Det hentes også af sig selv, når hjørnerne ændres.

@@ -21,6 +21,8 @@ final class Log3 {
 	private static final SimpleDateFormat STAMP = new SimpleDateFormat("dd.MM HH:mm:ss", Locale.US);
 
 	static synchronized void i(Context ctx, String cat, String msg) {
+		// v3.012: the Terrain layer is in Fermier 2.0 too; the trial log stays Fermier 3.0's.
+		if (!Demo3.on(ctx) && (cat.equals("TEREN") || cat.equals("CONTUR") || cat.equals("ÎMPARTE"))) return;
 		try {
 			String old = Fetcher.read(ctx, FILE);
 			StringBuilder b = new StringBuilder(old == null ? "" : old);

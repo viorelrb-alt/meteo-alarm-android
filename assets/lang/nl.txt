@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Met de schakelaar aan toont Percelen 5 voorbeeldpercelen bij Călărași. Je eigen percelen zijn verborgen, onaangeroerd. De voorbeelden sturen geen meldingen en zitten niet in de back-up.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Bij een voorbeeldperceel bevatten de Perceelgegevens bodem, zaai en irrigatie: wat je zelf typt gaat voor, de rest is als schatting gemarkeerd. Het Terrein toont de helling en de lagere plekken, alleen gedownload voor het gebied van het perceel.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Het Proeflogboek, geopend vanuit het scherm met voorbeeldpercelen, noteert alleen wat Fermier 3.0 doet. Bewaar het op de telefoon en stuur het voor analyse.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	In Fermier 3.0 opent het potlood het perceel op de kaart. Contour: sleep een hoek, + op een zijde voegt er een toe, lang drukken wist hem, „Randen zoeken” leest ze van de satelliet. Splitsen: trek een lijn over het perceel of kies 2 gelijke delen; tik op een deel om het gewas te kiezen. Eén keer Opslaan bewaart beide; ↶ maakt een stap ongedaan.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	De lijn linksonder op de perceelkaarten is altijd 2 cm lang; de getallen veranderen met de zoom. Tik erop om te lezen wat 1 cm op het scherm in het veld is. De kaart zoomt niet verder dan waar de beelden scherp blijven.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	In het lagenvak komt Terrein over de satelliet of de kaart: groen is lager, oranje hoger, de pijlen wijzen bergaf en op de gearceerde plekken kan water blijven staan (tik op de waarschuwing). Het reliëf wordt vanzelf gedownload; op de pagina van het perceel downloadt Terrein het met de hand.
+Back without saving	Terug zonder opslaan
+One step back	Een stap terug
+%n corners	%n hoeken
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Sleep een hoek. Tik op + op een zijde om er een toe te voegen; houd een hoek ingedrukt om hem te wissen.
+Find the edges	Randen zoeken
+Coordinates	Coördinaten
+Name and crop	Naam en gewas
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Trek met je vinger een lijn over het perceel. Tik op een deel om het gewas te kiezen.
+choose the crop	kies het gewas
+2 equal parts	2 gelijke delen
++ Second line	+ Tweede lijn
+− Second line	− Tweede lijn
+Join the parts	Delen samenvoegen
+Crop · part 	Gewas · deel 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Een ander gewas, het ras en de zaaidatum: Contour › Naam en gewas, na Opslaan.
+Draw a line first; its points are typed here.	Trek eerst een lijn; de punten ervan typ je hier.
+Outline and Split	Contour en Splitsen
+↶ undoes the last change. Back leaves without saving.	↶ maakt de laatste wijziging ongedaan. Terug verlaat zonder opslaan.
+One Save keeps the outline and the split together.	Eén keer Opslaan bewaart contour en splitsing samen.
+Map scale	Kaartschaal
+Lower place	Lage plek
+about %s ha	ongeveer %s ha
+slope %s	helling %s
+falls towards: %s	daalt naar: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Hier kan water blijven staan. Geschat uit het reliëf (ongeveer %s m per punt), kleine kuilen zie je dus niet.
+Water stands here	Hier blijft water staan
+No water stands	Hier blijft geen water staan
+Saved in the parcel's data	Opgeslagen in de perceelgegevens
+The terrain downloads by itself. Without internet it waits and tries again.	Het terrein wordt vanzelf gedownload. Zonder internet wacht het en probeert het opnieuw.
+on	aan
+off	uit
+Water may stand here	Hier kan water blijven staan
+1 cm on the screen = %s on the ground	1 cm op het scherm = %s in het veld
+lower ground	lager
+↓ downhill	↓ bergaf
+higher	hoger
+Downloaded last: %s. It also downloads by itself when the corners change.	Laatst gedownload: %s. Het wordt ook vanzelf gedownload als de hoeken veranderen.

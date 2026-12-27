@@ -283,6 +283,18 @@ final class ParcelData3 {
 		Log3.i(a, "DATE", p.name + ": fereastra „Datele parcelei” deschisă");
 	}
 
+	/** v3.012: "water stands here" / "no water" said on the map, kept in the parcel's data. */
+	static void water(android.content.Context ctx, long id, int often) {
+		try {
+			JSONObject o = new JSONObject(Fetcher.prefs(ctx).getString("pd3_" + id, "{}"));
+			o.put("wet", often);
+			Fetcher.prefs(ctx).edit().putString("pd3_" + id, o.toString()).apply();
+			Log3.i(ctx, "DATE", "băltire spusă pe hartă: " + often);
+		} catch (Exception e) {
+			Log.e(ctx, "F3", "băltire", e);
+		}
+	}
+
 	private static void put(JSONObject o, String key, int v) throws Exception {
 		if (v >= 0) o.put(key, v);
 	}
@@ -335,7 +347,8 @@ final class ParcelData3 {
 		st.addView(fact(Tr.t("Lower places", "Locuri mai joase"), t.lowText(), true), k.lp(-1, -2, 8));
 		st.addView(k.text(Tr.t("A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.",
 				"Un punct de relief are circa 27 m, iar denivelările mici dintr-un câmp plat nu se văd în aceste date. Dacă apa băltește acolo, spui tu, în „Datele parcelei”."), 13, k.dim, false), k.lp(-1, -2, 8));
-		TextView upd = k.button(Tr.t("Update the terrain", "Actualizează terenul"), false);
+		st.addView(k.text(Tr.t("Downloaded last: %s. It also downloads by itself when the corners change.", "Descărcat ultima oară: %s. Se descarcă și singur când muți colțurile.").replace("%s", t.when()), 13, k.dim, false), k.lp(-1, -2, 8));
+		TextView upd = k.button(Tr.t("Download the terrain", "Descarcă terenul"), false);
 		upd.setMinHeight(k.px(44));
 		upd.setPadding(k.px(20), 0, k.px(20), 0);
 		upd.setOnClickListener(new View.OnClickListener() {
@@ -436,6 +449,8 @@ final class ParcelData3 {
 		long bytes, at;
 		float[] z;
 		boolean[] inside, low;
+		/** v3.012: the corners it was worked out for (TerrainLayer.key; 0: saved before v3.012). */
+		int key;
 		double slopeLo = Double.NaN, slopeMean = Double.NaN, slopeHi = Double.NaN, aspect = Double.NaN, lowHa;
 		int lowZones;
 
@@ -476,7 +491,7 @@ final class ParcelData3 {
 		// ---- saving
 		String text() {
 			StringBuilder b = new StringBuilder();
-			b.append("v1 ").append(lat0).append(' ').append(lon0).append(' ').append(dLat).append(' ').append(dLon).append(' ').append(cellM).append(' ').append(w).append(' ').append(h).append(' ').append(tiles).append(' ').append(bytes).append(' ').append(at).append('\n');
+			b.append("v1 ").append(lat0).append(' ').append(lon0).append(' ').append(dLat).append(' ').append(dLon).append(' ').append(cellM).append(' ').append(w).append(' ').append(h).append(' ').append(tiles).append(' ').append(bytes).append(' ').append(at).append(' ').append(key).append('\n');
 			b.append(slopeLo).append(' ').append(slopeMean).append(' ').append(slopeHi).append(' ').append(aspect).append(' ').append(lowHa).append(' ').append(lowZones).append('\n');
 			for (int y = 0; y < h; y++) {
 				for (int x = 0; x < w; x++) b.append(Math.round(z[y * w + x] * 10)).append(low[y * w + x] ? "l" : "").append(inside[y * w + x] ? "i" : "").append(' ');
@@ -502,6 +517,7 @@ final class ParcelData3 {
 				t.tiles = Integer.parseInt(h1[8]);
 				t.bytes = Long.parseLong(h1[9]);
 				t.at = Long.parseLong(h1[10]);
+				if (h1.length > 11) t.key = Integer.parseInt(h1[11]);
 				String[] h2 = ln[1].split(" ");
 				t.slopeLo = Double.parseDouble(h2[0]);
 				t.slopeMean = Double.parseDouble(h2[1]);
@@ -684,6 +700,7 @@ final class ParcelData3 {
 				}
 			t.analyse();
 			t.at = System.currentTimeMillis();
+			t.key = TerrainLayer.key(c);
 			Fetcher.write(ctx, file(p.id), t.text());
 			return t;
 		}

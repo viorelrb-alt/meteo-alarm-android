@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Mit eingeschaltetem Schalter zeigt Parzellen 5 Beispielparzellen bei Călărași. Deine eigenen Parzellen sind versteckt, nicht angetastet. Die Beispiele senden keine Benachrichtigungen und sind nicht in der Sicherung.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Bei einer Beispielparzelle enthalten die Daten der Parzelle Boden, Aussaat und Bewässerung: Was du eingibst, hat Vorrang, der Rest ist als Schätzung markiert. Das Gelände zeigt Hangneigung und tiefere Stellen, nur für das Gebiet der Parzelle geladen.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Das Testprotokoll, geöffnet vom Bildschirm der Beispielparzellen, hält nur fest, was Fermier 3.0 tut. Speichere es im Telefon und sende es zur Analyse.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	In Fermier 3.0 öffnet der Stift die Parzelle auf der Karte. Umriss: ziehen Sie an einer Ecke, + auf einer Seite fügt eine hinzu, langes Drücken löscht sie, „Ränder finden“ liest sie aus dem Satellitenbild. Teilen: ziehen Sie eine Linie über die Parzelle oder wählen Sie 2 gleiche Teile; tippen Sie auf einen Teil, um seine Kultur zu wählen. Ein Speichern behält beides; ↶ macht einen Schritt rückgängig.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Die Linie unten links auf den Parzellenkarten ist immer 2 cm lang; ihre Zahlen ändern sich mit dem Zoom. Tippen Sie darauf, um zu lesen, was 1 cm auf dem Bildschirm im Gelände bedeutet. Die Karte zoomt nicht näher, als ihre Bilder scharf bleiben.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	Im Ebenenfeld legt sich Gelände über Satellit oder Karte: Grün ist tiefer, Orange höher, die Pfeile zeigen bergab, und an den schraffierten Stellen kann Wasser stehen (auf die Warnung tippen). Das Relief lädt sich von selbst; auf der Seite der Parzelle lädt Gelände es von Hand.
+Back without saving	Zurück ohne Speichern
+One step back	Einen Schritt zurück
+%n corners	%n Ecken
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Ziehen Sie an einer Ecke. Auf einer Seite auf + tippen, um eine hinzuzufügen; Ecke lange drücken, um sie zu löschen.
+Find the edges	Ränder finden
+Coordinates	Koordinaten
+Name and crop	Name und Kultur
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Ziehen Sie mit dem Finger eine Linie über die Parzelle. Tippen Sie auf einen Teil, um seine Kultur zu wählen.
+choose the crop	Kultur wählen
+2 equal parts	2 gleiche Teile
++ Second line	+ Zweite Linie
+− Second line	− Zweite Linie
+Join the parts	Teile verbinden
+Crop · part 	Kultur · Teil 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Andere Kultur, Sorte und Saattermin: Umriss › Name und Kultur, nach dem Speichern.
+Draw a line first; its points are typed here.	Zuerst eine Linie ziehen; ihre Punkte werden hier eingegeben.
+Outline and Split	Umriss und Teilen
+↶ undoes the last change. Back leaves without saving.	↶ macht die letzte Änderung rückgängig. Zurück verlässt die Seite ohne Speichern.
+One Save keeps the outline and the split together.	Ein Speichern behält Umriss und Teilung zusammen.
+Map scale	Kartenmaßstab
+Lower place	Tiefe Stelle
+about %s ha	etwa %s ha
+slope %s	Gefälle %s
+falls towards: %s	fällt nach: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Hier kann Wasser stehen. Aus dem Relief geschätzt (etwa %s m je Punkt), kleine Senken sieht man also nicht.
+Water stands here	Hier steht Wasser
+No water stands	Kein Wasser steht
+Saved in the parcel's data	In den Daten der Parzelle gespeichert
+The terrain downloads by itself. Without internet it waits and tries again.	Das Gelände lädt sich von selbst. Ohne Internet wartet es und versucht es erneut.
+on	an
+off	aus
+Water may stand here	Hier kann Wasser stehen
+1 cm on the screen = %s on the ground	1 cm auf dem Bildschirm = %s im Gelände
+lower ground	tiefer
+↓ downhill	↓ bergab
+higher	höher
+Downloaded last: %s. It also downloads by itself when the corners change.	Zuletzt geladen: %s. Es lädt sich auch von selbst, wenn sich die Ecken ändern.

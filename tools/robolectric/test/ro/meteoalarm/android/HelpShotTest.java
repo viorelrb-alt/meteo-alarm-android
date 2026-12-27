@@ -345,6 +345,7 @@ public class HelpShotTest {
 			insets();
 		}
 		if (mode.equals("split")) call(a, "showSplit", new Class<?>[] { Parcels.Parcel.class, ro.meteoalarm.android.core.Crops.State.class }, Parcels.get(a, 7), CropStore.state(a, Parcels.get(a, 7)));
+		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
 		if (mode.equals("water")) {
 			water();

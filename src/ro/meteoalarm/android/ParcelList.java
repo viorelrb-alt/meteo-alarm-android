@@ -607,16 +607,170 @@ final class ParcelList {
 			return s * k.ts * getResources().getDisplayMetrics().scaledDensity;
 		}
 
-		private boolean bottomLine() {
-			return o.warn.length() > 0 || o.due >= 0 && !select;
+		/** The texts broken into lines on words; a single word too long is cut across lines, never shortened. */
+		private java.util.List<String> wrap(String s, float max, boolean bold, float size) {
+			p.setTypeface(Fonts.of(act, bold));
+			p.setTextSize(size);
+			java.util.List<String> out = new java.util.ArrayList<String>();
+			String line = "";
+			for (String word : s.split(" ")) {
+				String t = line.length() == 0 ? word : line + " " + word;
+				if (p.measureText(t) <= max) {
+					line = t;
+					continue;
+				}
+				if (line.length() > 0) out.add(line);
+				line = word;
+				while (line.length() > 1 && p.measureText(line) > max) {
+					int n = Math.max(1, p.breakText(line, true, Math.max(1, max), null));
+					out.add(line.substring(0, n));
+					line = line.substring(n);
+				}
+			}
+			if (line.length() > 0) out.add(line);
+			return out;
+		}
+
+		private float widest(java.util.List<String> l) {
+			float m = 0;
+			for (String s : l) m = Math.max(m, p.measureText(s));
+			return m;
 		}
 
 		@Override
 		protected void onMeasure(int wm, int hm) {
 			int w = MeasureSpec.getSize(wm);
-			float h = k.px(14) + sp(22) + sp(14) * 1.45f + (o.crops.isEmpty() ? 0 : sp(14.5f) * 1.6f) + k.px(14);
-			if (bottomLine()) h += sp(13) * 2.3f + k.px(4);
-			setMeasuredDimension(w, (int) Math.max(k.px(96), h));
+			setMeasuredDimension(w, (int) Math.ceil(lay(null, w, 0)));
+		}
+
+		/**
+		 * v3.012 (the approved mockup): every text is seen in full. One pass places everything, for measuring
+		 * (c == null) and for drawing, so the two cannot differ. Returns the card's height.
+		 */
+		private float lay(Canvas c, float w, float h) {
+			float x = k.px(18) + (select ? k.px(28) + k.px(12) : 0);
+			float top = k.px(14);
+			float right = select ? w - k.px(64) : w - k.px(16);
+			float full = right, under = 0;
+			// the right column: the verdict on two lines, the temperature under it
+			if (!select && (o.temp.length() > 0 || o.verdict.length() > 0)) {
+				float tsz = sp(32), rw = 0, ry = top - k.px(3);
+				if (o.verdict.length() > 0) {
+					float fs = sp(13), max = w * 0.42f - k.px(16);
+					int cut = o.verdict.indexOf(": ") >= 0 ? o.verdict.indexOf(": ") + 1 : o.verdict.indexOf(' ');
+					java.util.List<String> vl = new java.util.ArrayList<String>();
+					if (cut > 0) {
+						vl.addAll(wrap(o.verdict.substring(0, cut), max, true, fs));
+						vl.addAll(wrap(o.verdict.substring(cut + 1), max, true, fs));
+					} else vl.addAll(wrap(o.verdict, max, true, fs));
+					float vw = widest(vl) + k.px(20), vh = vl.size() * fs * 1.3f + fs * 0.6f;
+					if (c != null) {
+						int bg = o.good ? k.good : k.warnR;
+						p.setColor(Glass.alpha(bg, dark() ? 0.22f : 0.14f));
+						c.drawRoundRect(new RectF(full - vw, ry, full, ry + vh), k.px(12), k.px(12), p);
+						int ink = dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : UiKit.mix(bg, 0xFF000000, 0.45f);
+						for (int i = 0; i < vl.size(); i++) text(c, true, fs, vl.get(i), full - vw / 2, ry + fs * 1.3f * i + fs * 1.3f, ink, Paint.Align.CENTER);
+					}
+					rw = vw;
+					ry += vh;
+				}
+				if (o.temp.length() > 0) {
+					float base = ry + tsz * (o.verdict.length() > 0 ? 0.9f : 0.82f) + (o.verdict.length() > 0 ? 0 : k.px(3));
+					if (c != null) text(c, true, tsz, o.temp, full, base, k.ink, Paint.Align.RIGHT);
+					p.setTypeface(Fonts.bold(act));
+					p.setTextSize(tsz);
+					rw = Math.max(rw, p.measureText(o.temp));
+					ry = base + k.px(2);
+				}
+				under = ry;
+				right -= rw + k.px(10);
+			}
+			float ns = sp(22);
+			float y = top + ns * 0.95f;
+			java.util.List<String> name = wrap(list.get(idx).name, right - x, true, ns);
+			for (int i = 0; i < name.size(); i++) {
+				if (i > 0) y += ns * 1.18f;
+				if (c != null) text(c, true, ns, name.get(i), x, y, k.ink, Paint.Align.LEFT);
+			}
+			y += sp(14) * 1.45f;
+			if (o.line2.length() > 0) {
+				java.util.List<String> l2 = wrap(o.line2, right - x, false, sp(14));
+				for (int i = 0; i < l2.size(); i++) {
+					if (i > 0) y += sp(14) * 1.3f;
+					if (c != null) text(c, false, sp(14), l2.get(i), x, y, k.dim, Paint.Align.LEFT);
+				}
+			}
+			if (!o.crops.isEmpty()) {
+				float fs = sp(14.5f), sw = fs * 0.85f, cx = x;
+				y += fs * 1.6f;
+				for (int i = 0; i < o.crops.size(); i++) {
+					p.setTypeface(Fonts.reg(act));
+					p.setTextSize(fs);
+					float tw = p.measureText(o.crops.get(i));
+					// under the right column a row has the whole card
+					float end = y - fs > under ? full : right;
+					if (cx > x && cx + sw + k.px(6) + tw > end) {
+						cx = x;
+						y += fs * 1.45f;
+						end = y - fs > under ? full : right;
+					}
+					if (c != null) {
+						p.setColor(o.cols.get(i));
+						c.drawRoundRect(new RectF(cx, y - sw * 0.95f, cx + sw, y - sw * 0.95f + sw), k.px(3), k.px(3), p);
+					}
+					cx += sw + k.px(6);
+					java.util.List<String> cl = wrap(o.crops.get(i), end - cx, false, fs);
+					for (int j = 0; j < cl.size(); j++) {
+						if (j > 0) y += fs * 1.3f;
+						if (c != null) text(c, false, fs, cl.get(j), cx, y, k.ink, Paint.Align.LEFT);
+					}
+					cx += (cl.size() > 1 ? full : tw) + k.px(14);
+				}
+			}
+			float bottom = Math.max(y + k.px(5) + top, under + k.px(10));
+			if (c != null) duePill.setEmpty();
+			boolean due = o.due >= 0 && !select;
+			if (o.warn.length() > 0 || due) {
+				float fs = sp(13), by = bottom - k.px(6), bx = x;
+				float lineEnd = bx;
+				float boxBottom = by;
+				if (o.warn.length() > 0) {
+					java.util.List<String> wl = wrap(o.warn, w - x - k.px(32), true, fs);
+					float tw = widest(wl), bh = wl.size() * fs * 1.3f + fs * 0.55f;
+					if (c != null) {
+						int bg = o.level >= 3 ? k.warnR : o.level == 2 ? k.warnO : k.warnY;
+						p.setColor(dark() ? Glass.alpha(bg, 0.22f) : bg);
+						c.drawRoundRect(new RectF(bx, by, bx + tw + k.px(16), by + bh), k.px(10), k.px(10), p);
+						int ink = dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : 0xFF111111;
+						for (int i = 0; i < wl.size(); i++) text(c, true, fs, wl.get(i), bx + k.px(8), by + fs * 1.3f * i + fs * 1.22f, ink, Paint.Align.LEFT);
+					}
+					boxBottom = by + bh;
+					lineEnd = bx + tw + k.px(24);
+				}
+				if (due) {
+					String t = Tr.t("Have you harvested? ›", "Ai recoltat? ›");
+					java.util.List<String> dl = wrap(t, w - x - k.px(32), true, fs);
+					float tw = widest(dl), bh = dl.size() * fs * 1.3f + fs * 0.55f;
+					float py = by;
+					if (o.warn.length() > 0 && lineEnd + tw + k.px(16) <= w - k.px(16)) bx = lineEnd;
+					else if (o.warn.length() > 0) py = boxBottom + k.px(8);
+					if (c != null) {
+						p.setColor(Glass.alpha(k.warnY, dark() ? 0.25f : 0.35f));
+						RectF pr = new RectF(bx, py, bx + tw + k.px(16), py + bh);
+						c.drawRoundRect(pr, k.px(10), k.px(10), p);
+						p.setStyle(Paint.Style.STROKE);
+						p.setStrokeWidth(k.px(1));
+						p.setColor(k.warnY);
+						c.drawRoundRect(pr, k.px(10), k.px(10), p);
+						p.setStyle(Paint.Style.FILL);
+						for (int i = 0; i < dl.size(); i++) text(c, true, fs, dl.get(i), bx + k.px(8), py + fs * 1.3f * i + fs * 1.22f, k.ink, Paint.Align.LEFT);
+						duePill.set(pr.left - k.px(6), pr.top - k.px(10), pr.right + k.px(6), h);
+					}
+					boxBottom = Math.max(boxBottom, py + bh);
+				}
+				bottom = boxBottom + top;
+			}
+			return Math.max(k.px(96), bottom);
 		}
 
 		private boolean onHandle(float x) {
@@ -713,9 +867,8 @@ final class ParcelList {
 			p.setColor(sel || dragging ? k.accent : k.edge);
 			c.drawRoundRect(rf, r, r, p);
 			p.setStyle(Paint.Style.FILL);
-			float x = k.px(18);
 			if (select) {
-				float cr = k.px(14), cx = x + cr, cy = h / 2;
+				float cr = k.px(14), cx = k.px(18) + cr, cy = h / 2;
 				if (sel) {
 					p.setColor(k.pastel);
 					c.drawCircle(cx, cy, cr, p);
@@ -727,93 +880,9 @@ final class ParcelList {
 					c.drawCircle(cx, cy, cr - k.px(1), p);
 					p.setStyle(Paint.Style.FILL);
 				}
-				x += cr * 2 + k.px(12);
-			}
-			float right = w - k.px(16);
-			float top = k.px(14);
-			if (select) {
 				UiKit.icon(c, "move", w - k.px(36), h / 2, k.px(28), dragging ? k.accent : k.dim);
-				right = w - k.px(64);
-			} else if (o.temp.length() > 0 || o.verdict.length() > 0) {
-				float tsz = sp(32), rw = 0;
-				if (o.temp.length() > 0) {
-					text(c, true, tsz, o.temp, right, top + tsz * 0.82f, k.ink, Paint.Align.RIGHT);
-					p.setTypeface(Fonts.bold(act));
-					p.setTextSize(tsz);
-					rw = p.measureText(o.temp);
-				}
-				if (o.verdict.length() > 0) {
-					float fs = sp(13);
-					p.setTypeface(Fonts.bold(act));
-					p.setTextSize(fs);
-					String v = fit(o.verdict, w * 0.42f, true, fs);
-					float vw = p.measureText(v) + k.px(16), vy = top + tsz * 0.82f + k.px(10);
-					int bg = o.good ? k.good : k.warnR;
-					p.setColor(Glass.alpha(bg, dark() ? 0.22f : 0.14f));
-					c.drawRoundRect(new RectF(right - vw, vy, right, vy + fs * 1.7f), fs * 0.85f, fs * 0.85f, p);
-					text(c, true, fs, v, right - k.px(8), vy + fs * 1.22f, dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : bg, Paint.Align.RIGHT);
-					rw = Math.max(rw, vw);
-				}
-				right -= rw + k.px(10);
 			}
-			float y = top + sp(22) * 0.95f;
-			String name = list.get(idx).name;
-			float ns = sp(22);
-			p.setTypeface(Fonts.bold(act));
-			p.setTextSize(ns);
-			float nw = p.measureText(name);
-			if (nw > right - x && nw > 0) ns = Math.max(sp(14), ns * (right - x) / nw);
-			text(c, true, ns, fit(name, right - x, true, ns), x, y, k.ink, Paint.Align.LEFT);
-			y += sp(14) * 1.45f;
-			if (o.line2.length() > 0) text(c, false, sp(14), fit(o.line2, right - x, false, sp(14)), x, y, k.dim, Paint.Align.LEFT);
-			if (!o.crops.isEmpty()) {
-				y += sp(14.5f) * 1.6f;
-				float cx = x, fs = sp(14.5f), sw = fs * 0.85f;
-				for (int i = 0; i < o.crops.size(); i++) {
-					if (cx > right - k.px(30)) break;
-					p.setColor(o.cols.get(i));
-					c.drawRoundRect(new RectF(cx, y - sw * 0.95f, cx + sw, y - sw * 0.95f + sw), k.px(3), k.px(3), p);
-					cx += sw + k.px(6);
-					String t = fit(o.crops.get(i), right - cx, false, fs);
-					text(c, false, fs, t, cx, y, k.ink, Paint.Align.LEFT);
-					p.setTypeface(Fonts.reg(act));
-					p.setTextSize(fs);
-					cx += p.measureText(t) + k.px(14);
-				}
-			}
-			duePill.setEmpty();
-			if (bottomLine()) {
-				float fs = sp(13), by = h - k.px(14);
-				float bx = x;
-				if (o.warn.length() > 0) {
-					p.setTypeface(Fonts.bold(act));
-					p.setTextSize(fs);
-					String t = fit(o.warn, w * 0.55f, true, fs);
-					float tw = p.measureText(t);
-					int bg = o.level >= 3 ? k.warnR : o.level == 2 ? k.warnO : k.warnY;
-					p.setColor(dark() ? Glass.alpha(bg, 0.22f) : bg);
-					c.drawRoundRect(new RectF(bx, by - fs * 1.75f, bx + tw + k.px(16), by), k.px(10), k.px(10), p);
-					text(c, true, fs, t, bx + k.px(8), by - fs * 0.55f, dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : k.ink, Paint.Align.LEFT);
-					bx += tw + k.px(24);
-				}
-				if (o.due >= 0 && !select) {
-					String t = Tr.t("Have you harvested? ›", "Ai recoltat? ›");
-					p.setTypeface(Fonts.bold(act));
-					p.setTextSize(fs);
-					float tw = p.measureText(t);
-					if (bx + tw + k.px(16) > w - k.px(16)) bx = x;
-					p.setColor(Glass.alpha(k.warnY, dark() ? 0.25f : 0.35f));
-					RectF pr = new RectF(bx, by - fs * 1.75f, bx + tw + k.px(16), by);
-					c.drawRoundRect(pr, k.px(10), k.px(10), p);
-					p.setStyle(Paint.Style.STROKE);
-					p.setStrokeWidth(k.px(1));
-					p.setColor(k.warnY);
-					c.drawRoundRect(pr, k.px(10), k.px(10), p);
-					p.setStyle(Paint.Style.FILL);
-					text(c, true, fs, t, bx + k.px(8), by - fs * 0.55f, k.ink, Paint.Align.LEFT);
-					duePill.set(pr.left - k.px(6), pr.top - k.px(10), pr.right + k.px(6), h);
-				}
-			}
+			lay(c, w, h);
 		}
 
 		private boolean dark() {
@@ -827,15 +896,6 @@ final class ParcelList {
 			p.setTextAlign(a);
 			c.drawText(s, x, base, p);
 			p.setTextAlign(Paint.Align.LEFT);
-		}
-
-		private String fit(String s, float max, boolean bold, float size) {
-			p.setTypeface(Fonts.of(act, bold));
-			p.setTextSize(size);
-			if (max <= 0) return "";
-			if (p.measureText(s) <= max) return s;
-			int n = p.breakText(s, true, max - p.measureText("…"), null);
-			return s.substring(0, Math.max(0, n)) + "…";
 		}
 	}
 }

@@ -388,6 +388,9 @@ final class UiKit {
 			h.moveTo(4, 20); h.lineTo(5, 15.5f); h.lineTo(16, 4.5f); h.lineTo(19.5f, 8); h.lineTo(8.5f, 19); h.close();
 			h.moveTo(13.5f, 7); h.lineTo(17, 10.5f);
 			break;
+		case "mountain": // the terrain
+			h.moveTo(3, 19); h.lineTo(9.5f, 6); h.lineTo(14, 14); h.lineTo(16.5f, 10); h.lineTo(21, 19); h.close();
+			break;
 		case "drop": // irrigation
 			h.moveTo(12, 3.5f); h.cubicTo(12, 3.5f, 5.5f, 11, 5.5f, 14.5f); h.cubicTo(5.5f, 18.1f, 8.4f, 21, 12, 21); h.cubicTo(15.6f, 21, 18.5f, 18.1f, 18.5f, 14.5f); h.cubicTo(18.5f, 11, 12, 3.5f, 12, 3.5f); h.close();
 			break;

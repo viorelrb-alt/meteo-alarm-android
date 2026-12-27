@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Bekapcsolt kapcsolóval a Parcellák 5 mintaparcellát mutat Călărași mellett. A saját parcelláid el vannak rejtve, érintetlenek. A minták nem küldenek értesítést, és nincsenek a mentésben.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Egy mintaparcellán a parcella adatai a talajt, a vetést és az öntözést tartalmazzák: amit beírsz, az az első, a többi becslésként jelölt. A Terep a lejtést és az alacsonyabb helyeket mutatja, csak a parcella területére letöltve.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	A Próbanapló, amit a mintaparcellák képernyőjéről nyitsz, csak azt jegyzi, amit a Fermier 3.0 csinál. Mentsd a telefonra, és küldd el elemzésre.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	A Fermier 3.0-ban a ceruza a térképen nyitja meg a parcellát. Körvonal: húzzon egy sarkot, az oldalon lévő + újat ad hozzá, a hosszú nyomás törli, a „Szélek keresése” a műholdképről olvassa le őket. Felosztás: húzzon vonalat a parcellán át, vagy válasszon 2 egyenlő részt; érintsen meg egy részt a növény kiválasztásához. Egy Mentés mindkettőt megőrzi; a ↶ egy lépést visszavon.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	A parcellatérképek bal alsó vonala mindig 2 cm hosszú; a számok a nagyítással változnak. Érintse meg, hogy lássa, mennyi a terepen 1 cm a képernyőn. A térkép nem nagyít tovább, mint ameddig a képek élesek maradnak.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	A rétegek dobozában a Terep a műholdkép vagy a térkép fölé kerül: a zöld alacsonyabb, a narancs magasabb, a nyilak lejtőirányt mutatnak, a vonalkázott helyeken megállhat a víz (érintse meg a figyelmeztetést). A domborzat magától letöltődik; a parcella oldalán a Terep kézzel tölti le.
+Back without saving	Vissza mentés nélkül
+One step back	Egy lépést vissza
+%n corners	%n sarok
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Húzzon egy sarkot. Érintse meg az oldalon a + jelet új sarokhoz; tartsa nyomva a sarkot a törléshez.
+Find the edges	Szélek keresése
+Coordinates	Koordináták
+Name and crop	Név és növény
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Húzzon ujjal vonalat a parcellán át. Érintsen meg egy részt a növény kiválasztásához.
+choose the crop	válasszon növényt
+2 equal parts	2 egyenlő rész
++ Second line	+ Második vonal
+− Second line	− Második vonal
+Join the parts	Részek egyesítése
+Crop · part 	Növény · rész 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Más növény, fajta és vetés dátuma: Körvonal › Név és növény, mentés után.
+Draw a line first; its points are typed here.	Először húzzon vonalat; a pontjait itt lehet beírni.
+Outline and Split	Körvonal és Felosztás
+↶ undoes the last change. Back leaves without saving.	A ↶ visszavonja az utolsó módosítást. A Vissza mentés nélkül lép ki.
+One Save keeps the outline and the split together.	Egy Mentés együtt őrzi meg a körvonalat és a felosztást.
+Map scale	Térkép léptéke
+Lower place	Mélyen fekvő hely
+about %s ha	kb. %s ha
+slope %s	lejtés %s
+falls towards: %s	erre lejt: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Itt megállhat a víz. A domborzatból becsülve (pontonként kb. %s m), ezért a kis mélyedések nem látszanak.
+Water stands here	Itt megáll a víz
+No water stands	Nem áll meg a víz
+Saved in the parcel's data	Mentve a parcella adataiban
+The terrain downloads by itself. Without internet it waits and tries again.	A terep magától letöltődik. Internet nélkül vár, és újra próbálja.
+on	be
+off	ki
+Water may stand here	Itt megállhat a víz
+1 cm on the screen = %s on the ground	1 cm a képernyőn = %s a terepen
+lower ground	alacsonyabb
+↓ downhill	↓ lejtő
+higher	magasabb
+Downloaded last: %s. It also downloads by itself when the corners change.	Utoljára letöltve: %s. Magától is letöltődik, ha a sarkok változnak.

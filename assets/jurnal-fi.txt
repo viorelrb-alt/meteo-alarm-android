@@ -1,5 +1,9 @@
-Nykyinen versio: v.3.011 · 27.12.2026
+Nykyinen versio: v.3.012 · 27.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Lohko kartalla (Fermier 3.0)|Kynä avaa kartan: Ääriviiva ja Jaa, yhdellä tallennuksella.
+»@map Maasto|Taso satelliitin tai kartan päällä; korkeustiedot latautuvat itse.
+»@map Kartan mittakaava|2 cm viiva; kosketa selitystä varten. Zoomaus pysähtyy tasolle 18.
+»@parcel Lohkoluettelo|Nimet, kasvit ja varoitukset näkyvät kokonaan.
 »@parcel Fermier 3.0 (työn alla)|Asetusten opastus kattaa nyt myös Fermier 3.0:n. Peruuta ja Tallenna näkyvät aina lohkon tiedoissa.
 »@parcel Kasvusto menetetty|Päivä, syy ja määrä; säilyy Kausissa ja PDF:ssä.
 »@log Loki|Säilyttää viimeiset 30 päivää.

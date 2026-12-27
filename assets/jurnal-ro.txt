@@ -1,5 +1,9 @@
-Versiunea curentă: v.3.011 · 27.12.2026
+Versiunea curentă: v.3.012 · 27.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Parcelă pe hartă (Fermier 3.0)|Creionul deschide harta: Contur și Împarte, cu o singură salvare.
+»@map Teren|Strat peste satelit sau hartă; relieful se descarcă singur.
+»@map Scara hărții|O linie de 2 cm; atinge-o pentru explicație. Zoomul se oprește la 18.
+»@parcel Lista Parcele|Numele, culturile și avertizările se văd întregi.
 »@parcel Fermier 3.0 (în lucru)|Tutorialul din Setări are acum și Fermier 3.0. Renunță și Salvează se văd mereu la Datele parcelei.
 »@parcel Cultură pierdută|Data, motivul și cât s-a pierdut; rămâne la Sezoane și în PDF.
 »@log Jurnal|Păstrează ultimele 30 de zile.

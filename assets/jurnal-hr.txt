@@ -1,5 +1,9 @@
-Trenutačna verzija: v.3.011 · 27.12.2026
+Trenutačna verzija: v.3.012 · 27.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Parcela na karti (Fermier 3.0)|Olovka otvara kartu: Obris i Podijeli, s jednim spremanjem.
+»@map Teren|Sloj preko satelita ili karte; reljef se preuzima sam.
+»@map Mjerilo karte|Crta od 2 cm; dodirnite je za objašnjenje. Zum staje na 18.
+»@parcel Popis parcela|Nazivi, kulture i upozorenja vide se u cijelosti.
 »@parcel Fermier 3.0 (u izradi)|Vodič u Postavkama sada uključuje i Fermier 3.0. Odustani i Spremi uvijek se vide u podacima o parceli.
 »@parcel Izgubljen usjev|Datum, uzrok i koliko; ostaje u Sezonama i u PDF-u.
 »@log Dnevnik|Čuva zadnjih 30 dana.

@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	С включен превключвател Парцели показва 5 примерни парцела край Călărași. Твоите парцели са скрити, недокоснати. Примерите не пращат известия и не са в резервното копие.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	При примерен парцел Данни за парцела пазят почвата, сеитбата и поливането: каквото напишеш, има предимство, останалото е отбелязано като оценка. Теренът показва наклона и по-ниските места, изтеглени само за зоната на парцела.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Пробният дневник, отворен от екрана с примерните парцели, записва само какво прави Fermier 3.0. Запази го в телефона и го изпрати за анализ.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	Във Fermier 3.0 моливът отваря парцела на картата. Контур: влачете ъгъл, + на страна добавя нов, дълго натискане го изтрива, „Намери краищата“ ги чете от сателита. Раздели: начертайте линия през парцела или изберете 2 равни части; докоснете част, за да изберете културата. Едно Запази пази и двете; ↶ връща една стъпка.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Линията долу вляво на картите с парцели винаги е дълга 2 cm; числата се променят с увеличението. Докоснете я, за да видите колко на терена е 1 cm от екрана. Картата не увеличава повече, отколкото изображенията остават ясни.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	В кутията със слоеве Терен се поставя върху сателита или картата: зеленото е по-ниско, оранжевото по-високо, стрелките сочат надолу, а на щрихованите места може да се задържи вода (докоснете предупреждението). Релефът се изтегля сам; на страницата на парцела Терен го изтегля ръчно.
+Back without saving	Назад без запазване
+One step back	Стъпка назад
+%n corners	ъгли: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Влачете ъгъл. Докоснете + на страна, за да добавите нов; задръжте ъгъл, за да го изтриете.
+Find the edges	Намери краищата
+Coordinates	Координати
+Name and crop	Име и култура
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Начертайте с пръст линия през парцела. Докоснете част, за да изберете културата.
+choose the crop	изберете култура
+2 equal parts	2 равни части
++ Second line	+ Втора линия
+− Second line	− Втора линия
+Join the parts	Обедини частите
+Crop · part 	Култура · част 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Друга култура, сортът и датата на сеитба: Контур › Име и култура, след Запази.
+Draw a line first; its points are typed here.	Първо начертайте линия; точките ѝ се въвеждат тук.
+Outline and Split	Контур и Раздели
+↶ undoes the last change. Back leaves without saving.	↶ отменя последната промяна. Назад излиза без запазване.
+One Save keeps the outline and the split together.	Едно Запази пази заедно контура и разделянето.
+Map scale	Мащаб на картата
+Lower place	Ниско място
+about %s ha	около %s ha
+slope %s	наклон %s
+falls towards: %s	спуска се към: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Тук може да се задържи вода. Оценено по релефа (около %s m на точка), затова малките вдлъбнатини не се виждат.
+Water stands here	Тук се задържа вода
+No water stands	Не се задържа вода
+Saved in the parcel's data	Запазено в данните на парцела
+The terrain downloads by itself. Without internet it waits and tries again.	Теренът се изтегля сам. Без интернет изчаква и опитва пак.
+on	включено
+off	изключено
+Water may stand here	Тук може да се задържи вода
+1 cm on the screen = %s on the ground	1 cm на екрана = %s на терена
+lower ground	по-ниско
+↓ downhill	↓ надолу
+higher	по-високо
+Downloaded last: %s. It also downloads by itself when the corners change.	Последно изтеглен: %s. Изтегля се и сам, когато ъглите се променят.

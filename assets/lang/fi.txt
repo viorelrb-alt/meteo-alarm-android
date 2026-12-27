@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Kun kytkin on päällä, Lohkot näyttää 5 esimerkkilohkoa Călărașin lähellä. Omat lohkosi on piilotettu, koskemattomina. Esimerkit eivät lähetä ilmoituksia eivätkä ole varmuuskopiossa.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Esimerkkilohkolla Lohkon tiedot sisältävät maan, kylvön ja kastelun: se, minkä kirjoitat, on etusijalla, loput on merkitty arvioksi. Maasto näyttää kaltevuuden ja alemmat paikat, ladattuna vain lohkon alueelle.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Kokeilupäiväkirja, avattuna esimerkkilohkojen näytöltä, kirjaa vain sen, mitä Fermier 3.0 tekee. Tallenna se puhelimeen ja lähetä analysoitavaksi.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	Fermier 3.0:ssa kynä avaa lohkon kartalle. Ääriviiva: vedä kulmaa, sivun + lisää uuden, pitkä painallus poistaa sen, ”Etsi reunat” lukee ne satelliittikuvasta. Jaa: vedä viiva lohkon poikki tai valitse 2 yhtä suurta osaa; kosketa osaa ja valitse sen kasvi. Yksi Tallenna säilyttää molemmat; ↶ kumoaa yhden vaiheen.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Lohkokarttojen vasemman alakulman viiva on aina 2 cm pitkä; luvut muuttuvat zoomauksen mukana. Kosketa sitä nähdäksesi, mitä 1 cm näytöllä on maastossa. Kartta ei lähennä pidemmälle kuin kuvat pysyvät terävinä.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	Tasojen ruudussa Maasto asettuu satelliitin tai kartan päälle: vihreä on alempana, oranssi ylempänä, nuolet osoittavat alamäkeen ja viivoitetuissa kohdissa voi seistä vettä (kosketa varoitusta). Korkeustiedot latautuvat itsestään; lohkon sivulla Maasto lataa ne käsin.
+Back without saving	Takaisin tallentamatta
+One step back	Yksi vaihe taaksepäin
+%n corners	kulmia: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Vedä kulmaa. Lisää uusi koskettamalla sivun + -merkkiä; poista kulma painamalla sitä pitkään.
+Find the edges	Etsi reunat
+Coordinates	Koordinaatit
+Name and crop	Nimi ja kasvi
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Vedä sormella viiva lohkon poikki. Kosketa osaa ja valitse sen kasvi.
+choose the crop	valitse kasvi
+2 equal parts	2 yhtä suurta osaa
++ Second line	+ Toinen viiva
+− Second line	− Toinen viiva
+Join the parts	Yhdistä osat
+Crop · part 	Kasvi · osa 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Muu kasvi, lajike ja kylvöpäivä: Ääriviiva › Nimi ja kasvi, tallennuksen jälkeen.
+Draw a line first; its points are typed here.	Vedä ensin viiva; sen pisteet kirjoitetaan tähän.
+Outline and Split	Ääriviiva ja Jaa
+↶ undoes the last change. Back leaves without saving.	↶ kumoaa viimeisen muutoksen. Takaisin poistuu tallentamatta.
+One Save keeps the outline and the split together.	Yksi Tallenna säilyttää ääriviivan ja jaon yhdessä.
+Map scale	Kartan mittakaava
+Lower place	Matala kohta
+about %s ha	noin %s ha
+slope %s	kaltevuus %s
+falls towards: %s	viettää suuntaan: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Tässä voi seistä vettä. Arvioitu korkeustiedoista (noin %s m pistettä kohti), joten pieniä painanteita ei näy.
+Water stands here	Tässä seisoo vettä
+No water stands	Vettä ei seiso
+Saved in the parcel's data	Tallennettu lohkon tietoihin
+The terrain downloads by itself. Without internet it waits and tries again.	Maasto latautuu itsestään. Ilman internetiä se odottaa ja yrittää uudelleen.
+on	päällä
+off	pois
+Water may stand here	Tässä voi seistä vettä
+1 cm on the screen = %s on the ground	1 cm näytöllä = %s maastossa
+lower ground	alempana
+↓ downhill	↓ alamäki
+higher	ylempänä
+Downloaded last: %s. It also downloads by itself when the corners change.	Viimeksi ladattu: %s. Se latautuu myös itsestään, kun kulmat muuttuvat.

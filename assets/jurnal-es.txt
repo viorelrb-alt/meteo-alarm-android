@@ -1,5 +1,9 @@
-Versión actual: v.3.011 · 27.12.2026
+Versión actual: v.3.012 · 27.12.2026
 » En resumen, lo que trae esta versión:
+»@parcel Parcela en el mapa (Fermier 3.0)|El lápiz abre el mapa: Contorno y Dividir, con un solo Guardar.
+»@map Terreno|Capa sobre el satélite o el mapa; el relieve se descarga solo.
+»@map Escala del mapa|Una línea de 2 cm; tócala para ver la explicación. El zoom para en 18.
+»@parcel Lista de parcelas|Nombres, cultivos y avisos se ven completos.
 »@parcel Fermier 3.0 (en curso)|El tutorial de Ajustes incluye ahora Fermier 3.0. Cancelar y Guardar se ven siempre en los datos de la parcela.
 »@parcel Cultivo perdido|Fecha, causa y cuánto; queda en Temporadas y en el PDF.
 »@log Diario|Guarda los últimos 30 días.

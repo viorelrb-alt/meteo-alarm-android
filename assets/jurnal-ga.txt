@@ -1,5 +1,9 @@
-Leagan reatha: v.3.011 · 27.12.2026
+Leagan reatha: v.3.012 · 27.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Páirc ar an léarscáil (Fermier 3.0)|Osclaíonn an peann luaidhe an léarscáil: Imlíne agus Roinn, le Sábháil amháin.
+»@map Tír-raon|Sraith thar an satailít nó an léarscáil; íoslódálann an rilíf léi féin.
+»@map Scála na léarscáile|Líne 2 cm; tapáil í le haghaidh míniú. Stopann an zúmáil ag 18.
+»@parcel Liosta páirceanna|Feictear ainmneacha, barra agus rabhaidh ina n-iomláine.
 »@parcel Fermier 3.0 (á chruthú)|Cuimsíonn an teagasc sna Socruithe Fermier 3.0 anois. Feictear Cealaigh agus Sábháil i gcónaí i sonraí na páirce.
 »@parcel Barr caillte|An dáta, an chúis agus an méid; fanann sé sna Séasúir agus sa PDF.
 »@log Dialann|Coinníonn sé na 30 lá deireanacha.

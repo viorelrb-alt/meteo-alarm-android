@@ -1,5 +1,9 @@
-Praegune versioon: v.3.011 · 27.12.2026
+Praegune versioon: v.3.012 · 27.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Põld kaardil (Fermier 3.0)|Pliiats avab kaardi: Kontuur ja Jaga, ühe salvestamisega.
+»@map Maastik|Kiht satelliidi või kaardi peal; reljeef laaditakse ise.
+»@map Kaardi mõõtkava|2 cm joon; puudutage selgituseks. Suum peatub tasemel 18.
+»@parcel Põldude loend|Nimed, kultuurid ja hoiatused on näha tervikuna.
 »@parcel Fermier 3.0 (töös)|Seadete õpetus hõlmab nüüd ka Fermier 3.0. Tühista ja Salvesta on põllu andmetes alati nähtaval.
 »@parcel Kultuur hävinud|Kuupäev, põhjus ja kogus; jääb Hooaegadesse ja PDF-i.
 »@log Päevik|Hoiab viimased 30 päeva.
