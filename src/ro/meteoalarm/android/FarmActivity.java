@@ -230,7 +230,7 @@ public final class FarmActivity extends Activity {
 	/** v2.353: the (?) button: on every page, under the windows opened over it, clear of the phone's bars. */
 	private void fabSync() {
 		if (fab == null) return;
-		boolean on = ("plist list map pedit split stats".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1 && !keys;
+		boolean on = ("plist list map pedit split stats plot".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1 && !keys;
 		fab.setVisibility(on ? View.VISIBLE : View.GONE);
 		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
 		fab.setTranslationY(-root.getPaddingBottom());

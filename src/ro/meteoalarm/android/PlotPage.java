@@ -307,7 +307,7 @@ final class PlotPage {
 				}
 				map.attLift(land ? 0 : ph + under + k.px(2));
 				if (fit && !map.touched()) {
-					if (land) map.fitCorners(corners, p.lat, p.lon, k.px(84), k.px(70), panelW + 2 * k.px(12) + k.px(16), k.px(70));
+					if (land) map.fitCorners(corners, p.lat, p.lon, k.px(144), k.px(70), panelW + 2 * k.px(12) + k.px(16), k.px(70));
 					else map.fitCorners(corners, p.lat, p.lon, k.px(68), k.px(72), k.px(24), ph + under + k.px(66));
 				}
 			}
