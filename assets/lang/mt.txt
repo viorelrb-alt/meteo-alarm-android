@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Fil-kaxxa tas-saffi, it-Terren jitqiegħed fuq is-satellita jew il-mappa: aħdar iktar baxx, oranġjo iktar għoli, il-linji bojod jgħaqqdu postijiet tal-istess għoli, il-vleġeġ juru 'l isfel u fil-postijiet immarkati jista' jibqa' l-ilma (agħfas it-twissija). Il-leġġenda tispjegahom. Ir-riliev jitniżżel waħdu; fil-paġna tal-għalqa, Terren juri l-istess stampa u jniżżlu bl-idejn.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	L-għajn fuq il-lemin ta' kull kaxxa tiftaħ l-iskrin ewlieni tal-għalqa. Għafsa x'imkien ieħor fuq il-kaxxa tkabbar il-mappa fuq l-għalqa; Koordinati, fuq il-kaxxi, mbagħad juri l-punti tagħha.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Għafsa fuq labra tkabbar l-għalqa u turi isimha. Fl-Istatistika ta' għalqa, „Fuq il-mappa“ tiftaħ din il-mappa fuqha.
+Parcel terrain	It-territorju tal-appezzament
+Height difference	Differenza fl-għoli
+Source of the data	Is-sors tad-data
+estimated from the relief	stmat mir-rilievo
+water may gather here (also hatched, for black and white)	hawn jista' jinġabar l-ilma (ukoll bi tratteġġ, għall-iswed u l-abjad)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Stmat mir-rilievo: punt kull madwar %s m. Il-bwiebi ż-żgħar f'għalqa ċatta ma jidhrux.

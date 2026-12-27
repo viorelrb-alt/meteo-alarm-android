@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.013 · 27.12.2026
+Aktuelle Version: v.3.014 · 27.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel PDF mit Gelände|Das PDF des Schlags hat oben den Abschnitt „Gelände des Schlags“: Relief in Farbe, Norden, Maßstab und Zahlen.
 »@parcel Kartentasten|Maßstab und Geländelegende stehen oben rechts; „Koordinaten“ öffnet die Eckpunkte.
 »@map Gelände|Das Bild zeigt Höhe, Gefälle und wo sich Wasser sammeln kann, mit Legende.
 »@map Auf der Karte|In der Statistik einer Parzelle: öffnet die Karte bei ihr.

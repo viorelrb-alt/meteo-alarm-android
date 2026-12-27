@@ -2933,3 +2933,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Katman kutusunda Arazi, uydu veya haritanın üzerine gelir: yeşil daha alçak, turuncu daha yüksek, beyaz çizgiler aynı yükseklikteki yerleri birleştirir, oklar aşağı yönü gösterir, taralı yerlerde su kalabilir (uyarıya dokunun). Açıklama bunları anlatır. Kabartma kendiliğinden iner; parsel sayfasında Arazi aynı resmi gösterir ve elle indirir.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Her kartın sağ üstündeki göz, parselin ana ekranını açar. Kartın başka yerine dokunmak haritayı parsele yakınlaştırır; kartların üstündeki Koordinatlar ardından noktalarını gösterir.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Bir iğneye dokunmak parsele yakınlaştırır ve adını gösterir. Parselin İstatistiğinde „Haritada“ bu haritayı onun üzerinde açar.
+Parcel terrain	Parselin arazisi
+Height difference	Yükseklik farkı
+Source of the data	Verilerin kaynağı
+estimated from the relief	kabartıdan tahmin edildi
+water may gather here (also hatched, for black and white)	burada su birikebilir (siyah-beyaz için taramalı da)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Kabartıdan tahmin edildi: yaklaşık her %s m'de bir nokta. Düz bir tarladaki küçük su birikintileri görünmez.

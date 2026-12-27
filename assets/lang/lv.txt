@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Slāņu lodziņā Reljefs tiek uzlikts virs satelīta vai kartes: zaļš ir zemāk, oranžs augstāk, baltās līnijas savieno vienāda augstuma vietas, bultas rāda lejup, un svītrotajās vietās var stāvēt ūdens (pieskarieties brīdinājumam). Skaidrojums to paskaidro. Reljefs lejupielādējas pats; lauka lapā Reljefs rāda to pašu attēlu un lejupielādē ar roku.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Acs katras kartītes augšējā labajā stūrī atver lauka galveno ekrānu. Pieskāriens citur kartītei pietuvina karti laukam; virs kartītēm esošais Koordinātas parāda tā punktus.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Pieskāriens spraudītei pietuvina lauku un parāda tā nosaukumu. Lauka Statistikā „Kartē“ atver šo karti uz tā.
+Parcel terrain	Lauka reljefs
+Height difference	Augstuma starpība
+Source of the data	Datu avots
+estimated from the relief	aprēķināts pēc reljefa
+water may gather here (also hatched, for black and white)	šeit var uzkrāties ūdens (arī ar svītrojumu, melnbaltai drukai)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Aprēķināts pēc reljefa: viens punkts aptuveni ik pēc %s m. Mazas peļķes līdzenā laukā nav redzamas.

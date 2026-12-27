@@ -1,5 +1,6 @@
-Praegune versioon: v.3.013 · 27.12.2026
+Praegune versioon: v.3.014 · 27.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel PDF maastikuga|Põllu PDF-i ülaosas on jaotis „Põllu maastik“: värviline reljeef, põhi, mõõtkava ja arvud.
 »@parcel Kaardi nupud|Mõõtkava ja maastiku seletus on üleval paremal; Koordinaadid avab nurgad.
 »@map Maastik|Pilt näitab kõrgust, kallet ja kuhu vesi võib koguneda, koos seletusega.
 »@map Kaardil|Põllu statistikas avab kaardi sellel põllul.

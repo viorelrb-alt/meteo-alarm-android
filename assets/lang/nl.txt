@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	In het lagenvak komt Terrein over de satelliet of de kaart: groen is lager, oranje hoger, de witte lijnen verbinden plaatsen met dezelfde hoogte, de pijlen wijzen omlaag en op de gearceerde plekken kan water blijven staan (tik op de waarschuwing). De legenda legt het uit. Het reliëf wordt vanzelf gedownload; op de pagina van het perceel toont Terrein hetzelfde beeld en downloadt het handmatig.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Het oog rechtsboven op elke tegel opent het hoofdscherm van het perceel. Een tik elders op de tegel zoomt de kaart op het perceel; Coördinaten, boven de tegels, toont dan de punten.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Een tik op een speld zoomt op het perceel en toont de naam. In de Statistiek van een perceel opent „Op de kaart“ deze kaart daarop.
+Parcel terrain	Terrein van het perceel
+Height difference	Hoogteverschil
+Source of the data	Bron van de gegevens
+estimated from the relief	geschat uit het reliëf
+water may gather here (also hatched, for black and white)	hier kan water samenkomen (ook gearceerd, voor zwart-wit)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Geschat uit het reliëf: ongeveer om de %s m een punt. Kleine plassen op een vlak veld zijn niet te zien.

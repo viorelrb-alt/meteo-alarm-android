@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Na caixa de camadas, Terreno sobrepõe-se ao satélite ou ao mapa: verde é mais baixo, laranja mais alto, as linhas brancas unem pontos à mesma altura, as setas apontam para baixo e nas zonas tracejadas a água pode ficar (toque no aviso). A legenda explica. O relevo descarrega-se sozinho; na página da parcela, Terreno mostra a mesma imagem e descarrega-o à mão.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	O olho em cima à direita de cada cartão abre o ecrã principal da parcela. Um toque noutro sítio do cartão aproxima o mapa da parcela; Coordenadas, por cima dos cartões, mostra os seus pontos.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Um toque num alfinete aproxima a parcela e mostra o nome. Na Estatística de uma parcela, «No mapa» abre este mapa nela.
+Parcel terrain	Terreno da parcela
+Height difference	Diferença de altura
+Source of the data	Fonte dos dados
+estimated from the relief	estimado a partir do relevo
+water may gather here (also hatched, for black and white)	aqui pode acumular-se água (também tracejado, para preto e branco)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Estimado a partir do relevo: um ponto a cada %s m, aproximadamente. As poças pequenas num campo plano não aparecem.

@@ -1,5 +1,6 @@
-Současná verze: v.3.013 · 27.12.2026
+Současná verze: v.3.014 · 27.12.2026
 » Stručně, co přináší tato verze:
+»@parcel PDF s terénem|PDF parcely má nahoře oddíl „Terén parcely“: barevný reliéf, sever, měřítko a čísla.
 »@parcel Tlačítka mapy|Měřítko a legenda terénu jsou vpravo nahoře; Souřadnice otevřou rohy.
 »@map Terén|Obrázek ukazuje výšku, sklon a kde se může hromadit voda, s legendou.
 »@map Na mapě|Ve statistice parcely otevře mapu na ní.

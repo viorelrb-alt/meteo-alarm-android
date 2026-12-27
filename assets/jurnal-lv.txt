@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.013 · 27.12.2026
+Pašreizējā versija: v.3.014 · 27.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel PDF ar reljefu|Lauka PDF augšā ir sadaļa „Lauka reljefs“: krāsains reljefs, ziemeļi, mērogs un skaitļi.
 »@parcel Kartes pogas|Mērogs un reljefa skaidrojums ir augšā pa labi; Koordinātas atver stūrus.
 »@map Reljefs|Attēls rāda augstumu, slīpumu un kur var krāties ūdens, ar skaidrojumu.
 »@map Kartē|Lauka statistikā atver karti uz šī lauka.

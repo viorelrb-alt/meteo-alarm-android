@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.013 · 27.12.2026
+Versiunea curentă: v.3.014 · 27.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Fișa PDF cu teren|PDF-ul parcelei are sus secțiunea „Terenul parcelei”: relieful color, nordul, scara și cifrele.
 »@parcel Butoanele hărții|Scara și legenda terenului sunt sus în dreapta; Coordonate deschide colțurile.
 »@map Teren|Imaginea arată înălțimea, panta și unde se poate aduna apa, cu legendă.
 »@map Pe hartă|În Statisticile unei parcele, deschide harta pe ea.

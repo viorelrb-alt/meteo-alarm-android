@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.013 · 27.12.2026
+Trenutačna verzija: v.3.014 · 27.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel PDF s terenom|PDF parcele ima na vrhu odjeljak „Teren parcele“: reljef u boji, sjever, mjerilo i brojke.
 »@parcel Tipke karte|Mjerilo i legenda terena su gore desno; Koordinate otvaraju uglove.
 »@map Teren|Slika pokazuje visinu, nagib i gdje se može skupljati voda, s legendom.
 »@map Na karti|U statistici parcele otvara kartu na njoj.

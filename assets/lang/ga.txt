@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I mbosca na sraitheanna, leagtar Tír-raon thar an satailít nó an léarscáil: glas níos ísle, oráiste níos airde, ceanglaíonn na línte bána áiteanna ar an airde chéanna, díríonn na saigheada le fána agus d'fhéadfadh uisce fanacht sna háiteanna stríocacha (tapáil an rabhadh). Míníonn an eochair iad. Íoslódálann an rilíf léi féin; ar leathanach an ghoirt, taispeánann Tír-raon an pictiúr céanna agus íoslódálann de láimh é.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Osclaíonn an tsúil ag barr ar dheis gach tíle príomhscáileán an ghoirt. Zúmálann tapáil áit eile ar an tíl an léarscáil ar an ngort; ansin taispeánann Comhordanáidí, os cionn na dtíleanna, a phointí.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Zúmálann tapáil ar phionna ar an ngort agus taispeánann a ainm. I Staitisticí goirt, osclaíonn „Ar an léarscáil“ an léarscáil seo air.
+Parcel terrain	Tír-raon na gcuid talún
+Height difference	Difríocht airde
+Source of the data	Foinse na sonraí
+estimated from the relief	measta ón dreacha
+water may gather here (also hatched, for black and white)	d'fhéadfadh uisce bailiú anseo (scáthaithe freisin, don dubh agus bán)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Measta ón dreacha: pointe gach %s m nó mar sin. Ní fheictear locháin bheaga i ngort cothrom.

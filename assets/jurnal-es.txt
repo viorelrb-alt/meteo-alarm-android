@@ -1,5 +1,6 @@
-Versión actual: v.3.013 · 27.12.2026
+Versión actual: v.3.014 · 27.12.2026
 » En resumen, lo que trae esta versión:
+»@parcel PDF con terreno|El PDF de la parcela lleva arriba la sección «Terreno de la parcela»: relieve en color, norte, escala y cifras.
 »@parcel Botones del mapa|La escala y la leyenda del terreno están arriba a la derecha; Coordenadas abre las esquinas.
 »@map Terreno|La imagen muestra altura, pendiente y dónde puede acumularse agua, con leyenda.
 »@map En el mapa|En la estadística de una parcela, abre el mapa en ella.
