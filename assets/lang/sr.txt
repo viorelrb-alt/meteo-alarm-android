@@ -2918,3 +2918,18 @@ lower ground	ниже
 ↓ downhill	↓ низбрдо
 higher	више
 Downloaded last: %s. It also downloads by itself when the corners change.	Последње преузимање: %s. Преузима се и сам кад се промене углови.
+On the map	На карти
+Choose a parcel first: tap its card.	Прво изаберите парцелу: додирните њену плочицу.
+water may gather here	овде може да се скупља вода
+the way the ground falls	куда се терен спушта
+line: %s m of difference	линија: разлика %s m
+line: the same height	линија: иста висина
+A point about every %s m: small puddles do not show.	Тачка отприлике на сваких %s m: мале локве се не виде.
+Terrain legend	Легенда терена
+Height difference in the parcel	Висинска разлика на парцели
+about %s m	око %s m
+Where water may gather	Где може да се скупља вода
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Линија горе десно на картама парцела, испод дугмади, увек је дуга 2 cm; њени бројеви се мењају са зумом. Додирните је да видите шта 1 cm на екрану значи на терену. Карта не увећава више него што слике остају јасне.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	У оквиру слојева Терен се ставља преко сателита или карте: зелено је ниже, наранџасто више, беле линије спајају места исте висине, стрелице показују низбрдо, а на шрафираним местима може да стоји вода (додирните упозорење). Легенда то објашњава. Рељеф се преузима сам; на страници парцеле Терен приказује исту слику и преузима га ручно.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Око горе десно на свакој плочици отвара главни екран парцеле. Додир другде на плочици увећава карту на парцелу; Координате изнад плочица затим показују њене тачке.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Додир на чиоду увећава парцелу и показује њен назив. У Статистици парцеле „На карти“ отвара ову карту на њој.

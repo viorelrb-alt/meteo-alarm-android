@@ -2984,3 +2984,18 @@ lower ground	нижче
 ↓ downhill	↓ униз
 higher	вище
 Downloaded last: %s. It also downloads by itself when the corners change.	Останнє завантаження: %s. Він завантажується й сам, коли змінюються кути.
+On the map	На карті
+Choose a parcel first: tap its card.	Спершу виберіть ділянку: торкніться її картки.
+water may gather here	тут може накопичуватися вода
+the way the ground falls	куди знижується місцевість
+line: %s m of difference	лінія: різниця %s м
+line: the same height	лінія: одна висота
+A point about every %s m: small puddles do not show.	Точка приблизно кожні %s м: дрібні калюжі не видно.
+Terrain legend	Легенда рельєфу
+Height difference in the parcel	Перепад висот на ділянці
+about %s m	близько %s м
+Where water may gather	Де може накопичуватися вода
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Лінія вгорі праворуч на картах ділянок, під кнопками, завжди завдовжки 2 см; цифри змінюються під час масштабування. Торкніться її, щоб дізнатися, скільки на місцевості 1 см екрана. Карта не наближається сильніше, ніж знімки залишаються чіткими.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	У блоці шарів «Рельєф» накладається на супутник або карту: зелене нижче, помаранчеве вище, білі лінії з'єднують точки однакової висоти, стрілки показують униз, а в заштрихованих місцях може стояти вода (торкніться попередження). Легенда це пояснює. Рельєф завантажується сам; на сторінці ділянки «Рельєф» показує ту саму картинку й завантажує вручну.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Око вгорі праворуч на кожній картці відкриває головний екран ділянки. Дотик в іншому місці картки наближає карту до ділянки; «Координати» над картками показують її точки.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Дотик до мітки наближає ділянку й показує назву. У статистиці ділянки «На карті» відкриває цю карту на ній.

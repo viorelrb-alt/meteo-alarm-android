@@ -1,6 +1,8 @@
-Leagan reatha: v.3.020 · 27.12.2026
+Leagan reatha: v.3.013 · 27.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Cnaipí na léarscáile|Tá an scála agus an eochair ag barr ar dheis; osclaíonn Comhordanáidí na coirnéil.
+»@map Tír-raon|Léiríonn an pictiúr airde, fána agus áit a mbaileodh uisce, le heochair.
+»@map Ar an léarscáil|I staitisticí goirt, osclaíonn an léarscáil air.
 »@parcel Páirc ar an léarscáil (Fermier 3.0)|Osclaíonn an peann luaidhe an léarscáil: Imlíne agus Roinn, le Sábháil amháin.
 »@map Tír-raon|Sraith thar an satailít nó an léarscáil; íoslódálann an rilíf léi féin.
 »@map Scála na léarscáile|Líne 2 cm; tapáil í le haghaidh míniú. Stopann an zúmáil ag 18.

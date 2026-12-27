@@ -2984,3 +2984,18 @@ lower ground	plus bas
 ↓ downhill	↓ descente
 higher	plus haut
 Downloaded last: %s. It also downloads by itself when the corners change.	Dernier téléchargement : %s. Il se télécharge aussi seul quand les coins changent.
+On the map	Sur la carte
+Choose a parcel first: tap its card.	Choisissez d'abord une parcelle : touchez sa carte.
+water may gather here	l'eau peut s'accumuler ici
+the way the ground falls	vers où le terrain descend
+line: %s m of difference	ligne : %s m d'écart
+line: the same height	ligne : même hauteur
+A point about every %s m: small puddles do not show.	Un point environ tous les %s m : les petites flaques ne se voient pas.
+Terrain legend	Légende du terrain
+Height difference in the parcel	Dénivelé dans la parcelle
+about %s m	environ %s m
+Where water may gather	Où l'eau peut s'accumuler
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	La ligne en haut à droite des cartes de parcelles, sous les boutons, mesure toujours 2 cm ; ses chiffres changent avec le zoom. Touchez-la pour lire ce que représente 1 cm de l'écran sur le terrain. La carte ne zoome pas au-delà de la netteté de ses images.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Dans la boîte des couches, Terrain se superpose au satellite ou à la carte : le vert est plus bas, l'orange plus haut, les lignes blanches relient les points de même hauteur, les flèches indiquent la descente et les zones hachurées peuvent retenir l'eau (touchez l'avertissement). La légende les explique. Le relief se télécharge tout seul ; sur la page de la parcelle, Terrain montre la même image et le télécharge à la main.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	L'œil en haut à droite de chaque carte ouvre l'écran principal de la parcelle. Un appui ailleurs sur la carte zoome sur la parcelle ; Coordonnées, au-dessus des cartes, montre alors ses points.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Un appui sur une épingle zoome sur la parcelle et affiche son nom. Dans les Statistiques d'une parcelle, « Sur la carte » ouvre cette carte sur elle.

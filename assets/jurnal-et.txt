@@ -1,6 +1,8 @@
-Praegune versioon: v.3.020 · 27.12.2026
+Praegune versioon: v.3.013 · 27.12.2026
 » Lühidalt, mida see versioon toob:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Kaardi nupud|Mõõtkava ja maastiku seletus on üleval paremal; Koordinaadid avab nurgad.
+»@map Maastik|Pilt näitab kõrgust, kallet ja kuhu vesi võib koguneda, koos seletusega.
+»@map Kaardil|Põllu statistikas avab kaardi sellel põllul.
 »@parcel Põld kaardil (Fermier 3.0)|Pliiats avab kaardi: Kontuur ja Jaga, ühe salvestamisega.
 »@map Maastik|Kiht satelliidi või kaardi peal; reljeef laaditakse ise.
 »@map Kaardi mõõtkava|2 cm joon; puudutage selgituseks. Suum peatub tasemel 18.

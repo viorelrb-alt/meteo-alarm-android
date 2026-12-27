@@ -111,6 +111,12 @@ final class CropUi {
 		pd3.data(p, rt);
 	}
 
+	interface OnMap {
+		void show(Parcels.Parcel p);
+	}
+
+	OnMap onMap;
+
 	/** v3.010: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
 	private View f3Row(final Parcels.Parcel p, final FrameLayout rt) {
 		if (pd3 == null) pd3 = new ParcelData3(a, k);
@@ -134,6 +140,22 @@ final class CropUi {
 		// v3.012: "Terrain" is in Fermier 2.0 too; "Parcel data" stays with 3.0.
 		if (Demo3.on(a)) r.addView(d);
 		r.addView(t);
+		// v3.013 (Viorel 27.12): straight to the map, on this parcel.
+		if (onMap != null) {
+			TextView om = k.button(Tr.t("On the map", "Pe hartă"), false);
+			android.graphics.drawable.Drawable ic = new LineIcon("map", k.ink);
+			ic.setBounds(0, 0, k.px(20), k.px(20));
+			om.setCompoundDrawables(ic, null, null, null);
+			om.setCompoundDrawablePadding(k.px(8));
+			om.setMinHeight(k.px(44));
+			om.setPadding(k.px(16), 0, k.px(18), 0);
+			om.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					onMap.show(p);
+				}
+			});
+			r.addView(om);
+		}
 		return r;
 	}
 

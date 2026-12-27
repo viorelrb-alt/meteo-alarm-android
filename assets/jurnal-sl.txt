@@ -1,6 +1,8 @@
-Trenutna različica: v.3.020 · 27.12.2026
+Trenutna različica: v.3.013 · 27.12.2026
 » Na kratko, kaj prinaša ta različica:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Gumbi zemljevida|Merilo in legenda terena sta zgoraj desno; Koordinate odprejo vogale.
+»@map Teren|Slika kaže višino, naklon in kje se lahko nabira voda, z legendo.
+»@map Na zemljevidu|V statistiki parcele odpre zemljevid na njej.
 »@parcel Parcela na zemljevidu (Fermier 3.0)|Svinčnik odpre zemljevid: Obris in Razdeli, z enim shranjevanjem.
 »@map Teren|Sloj čez satelit ali zemljevid; relief se prenese sam.
 »@map Merilo zemljevida|2 cm črta; dotaknite se je za razlago. Povečava se ustavi pri 18.

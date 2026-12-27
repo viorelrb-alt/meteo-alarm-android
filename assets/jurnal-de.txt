@@ -1,6 +1,8 @@
-Aktuelle Version: v.3.020 · 27.12.2026
+Aktuelle Version: v.3.013 · 27.12.2026
 » Kurz gesagt, was diese Version bringt:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Kartentasten|Maßstab und Geländelegende stehen oben rechts; „Koordinaten“ öffnet die Eckpunkte.
+»@map Gelände|Das Bild zeigt Höhe, Gefälle und wo sich Wasser sammeln kann, mit Legende.
+»@map Auf der Karte|In der Statistik einer Parzelle: öffnet die Karte bei ihr.
 »@parcel Parzelle auf der Karte (Fermier 3.0)|Der Stift öffnet die Karte: Umriss und Teilen, mit einem Speichern.
 »@map Gelände|Eine Ebene über Satellit oder Karte; das Relief lädt sich selbst.
 »@map Kartenmaßstab|Eine 2-cm-Linie; antippen für die Erklärung. Der Zoom endet bei 18.

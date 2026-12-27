@@ -2918,3 +2918,18 @@ lower ground	daha alçak
 ↓ downhill	↓ yokuş aşağı
 higher	daha yüksek
 Downloaded last: %s. It also downloads by itself when the corners change.	Son indirme: %s. Köşeler değişince de kendiliğinden indirilir.
+On the map	Haritada
+Choose a parcel first: tap its card.	Önce bir parsel seçin: kartına dokunun.
+water may gather here	burada su birikebilir
+the way the ground falls	arazinin indiği yön
+line: %s m of difference	çizgi: %s m fark
+line: the same height	çizgi: aynı yükseklik
+A point about every %s m: small puddles do not show.	Yaklaşık her %s m'de bir nokta: küçük su birikintileri görünmez.
+Terrain legend	Arazi açıklaması
+Height difference in the parcel	Parseldeki yükseklik farkı
+about %s m	yaklaşık %s m
+Where water may gather	Suyun birikebileceği yer
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Parsel haritalarında sağ üstte, düğmelerin altındaki çizgi her zaman 2 cm uzunluğundadır; sayıları yakınlaştırmayla değişir. Ekrandaki 1 cm'nin arazide ne demek olduğunu görmek için dokunun. Harita, görüntüleri net kalandan daha fazla yakınlaşmaz.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Katman kutusunda Arazi, uydu veya haritanın üzerine gelir: yeşil daha alçak, turuncu daha yüksek, beyaz çizgiler aynı yükseklikteki yerleri birleştirir, oklar aşağı yönü gösterir, taralı yerlerde su kalabilir (uyarıya dokunun). Açıklama bunları anlatır. Kabartma kendiliğinden iner; parsel sayfasında Arazi aynı resmi gösterir ve elle indirir.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Her kartın sağ üstündeki göz, parselin ana ekranını açar. Kartın başka yerine dokunmak haritayı parsele yakınlaştırır; kartların üstündeki Koordinatlar ardından noktalarını gösterir.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Bir iğneye dokunmak parsele yakınlaştırır ve adını gösterir. Parselin İstatistiğinde „Haritada“ bu haritayı onun üzerinde açar.

@@ -1,6 +1,8 @@
-Pašreizējā versija: v.3.020 · 27.12.2026
+Pašreizējā versija: v.3.013 · 27.12.2026
 » Īsumā, ko sniedz šī versija:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Kartes pogas|Mērogs un reljefa skaidrojums ir augšā pa labi; Koordinātas atver stūrus.
+»@map Reljefs|Attēls rāda augstumu, slīpumu un kur var krāties ūdens, ar skaidrojumu.
+»@map Kartē|Lauka statistikā atver karti uz šī lauka.
 »@parcel Lauks kartē (Fermier 3.0)|Zīmulis atver karti: Kontūra un Sadalīt, ar vienu saglabāšanu.
 »@map Reljefs|Slānis virs satelīta vai kartes; reljefs lejupielādējas pats.
 »@map Kartes mērogs|2 cm līnija; pieskarieties skaidrojumam. Tālummaiņa apstājas pie 18.

@@ -35,6 +35,13 @@ final class TerrainLayer {
 		double[] poly;
 		ParcelData3.Terrain t;
 		Bitmap tint;
+		/** v3.013: the smoothed heights, the lines of equal height (grid units) and their spacing (m). */
+		float[] smooth;
+		float[] lines;
+		float[] soft;
+		float range, step;
+		/** v3.013: the parcel's outline drawn by the layer (the window's picture has no pin). */
+		boolean outline;
 		/** The lower places: {lat, lon, hectares}, the largest first. */
 		final List<double[]> zones = new ArrayList<double[]>();
 	}
@@ -90,15 +97,75 @@ final class TerrainLayer {
 				mn = Math.min(mn, t.z[i]);
 				mx = Math.max(mx, t.z[i]);
 			}
+		if (mx < mn) mn = mx = 0;
 		float span = Math.max(1f, mx - mn);
 		int[] px = new int[t.w * t.h];
-		for (int i = 0; i < px.length; i++) {
-			float e = Math.max(0, Math.min(1, (t.z[i] - mn) / span));
-			px[i] = Color.argb(125, Math.round(30 + 200 * e), Math.round(160 - 30 * e), Math.round(80 - 50 * e));
-		}
+		for (int i = 0; i < px.length; i++) px[i] = 0x96000000 | ramp(Math.max(0, Math.min(1, (t.z[i] - mn) / span)));
 		it.tint = Bitmap.createBitmap(px, t.w, t.h, Bitmap.Config.ARGB_8888);
+		it.range = mx - mn;
+		it.step = step(it.range);
+		it.smooth = smooth(t.z, t.w, t.h);
+		it.lines = lines(it.smooth, t.w, t.h, it.step);
+		float[] mask = new float[t.w * t.h];
+		for (int i = 0; i < mask.length; i++) mask[i] = t.low[i] ? 1 : 0;
+		it.soft = smooth(mask, t.w, t.h);
 		zones(it);
 		return it;
+	}
+
+	/** v3.013: green low, yellow in the middle, orange high (E from 0 to 1), as RGB. */
+	static int ramp(float e) {
+		int[] a = e < 0.5f ? new int[] { 46, 139, 87 } : new int[] { 236, 214, 80 };
+		int[] b = e < 0.5f ? new int[] { 236, 214, 80 } : new int[] { 222, 110, 40 };
+		float f = e < 0.5f ? e * 2 : (e - 0.5f) * 2;
+		return Math.round(a[0] + (b[0] - a[0]) * f) << 16 | Math.round(a[1] + (b[1] - a[1]) * f) << 8 | Math.round(a[2] + (b[2] - a[2]) * f);
+	}
+
+	/** The metres between two lines of equal height, for a parcel with RANGE metres of difference. */
+	static float step(float range) {
+		return range < 2 ? 0.5f : range < 10 ? 1 : range < 25 ? 2 : range < 60 ? 5 : 10;
+	}
+
+	private static float[] smooth(float[] z, int w, int h) {
+		float[] out = z.clone();
+		for (int pass = 0; pass < 2; pass++) {
+			float[] in = out.clone();
+			for (int y = 0; y < h; y++)
+				for (int x = 0; x < w; x++) {
+					float sum = 0;
+					for (int j = -1; j <= 1; j++)
+						for (int i = -1; i <= 1; i++) sum += in[Math.max(0, Math.min(h - 1, y + j)) * w + Math.max(0, Math.min(w - 1, x + i))];
+					out[y * w + x] = sum / 9;
+				}
+		}
+		return out;
+	}
+
+	/** The lines of equal height as segments x1, y1, x2, y2 in cell units (marching squares). */
+	private static float[] lines(float[] z, int w, int h, float step) {
+		List<float[]> out = new ArrayList<float[]>();
+		for (int y = 0; y < h - 1; y++)
+			for (int x = 0; x < w - 1; x++) {
+				float[] v = { z[y * w + x], z[y * w + x + 1], z[(y + 1) * w + x + 1], z[(y + 1) * w + x] };
+				float lo = Math.min(Math.min(v[0], v[1]), Math.min(v[2], v[3])), hi = Math.max(Math.max(v[0], v[1]), Math.max(v[2], v[3]));
+				float[][] c = { { x + 0.5f, y + 0.5f }, { x + 1.5f, y + 0.5f }, { x + 1.5f, y + 1.5f }, { x + 0.5f, y + 1.5f } };
+				for (double l = Math.floor(lo / step + 1) * step; l <= hi; l += step) {
+					float[] pt = new float[8];
+					int n = 0;
+					for (int k = 0; k < 4; k++) {
+						int j = (k + 1) % 4;
+						if ((v[k] < l) != (v[j] < l)) {
+							float f = (float) ((l - v[k]) / (v[j] - v[k]));
+							pt[n++] = c[k][0] + (c[j][0] - c[k][0]) * f;
+							pt[n++] = c[k][1] + (c[j][1] - c[k][1]) * f;
+						}
+					}
+					for (int k = 0; k + 3 < n; k += 4) out.add(new float[] { pt[k], pt[k + 1], pt[k + 2], pt[k + 3] });
+				}
+			}
+		float[] all = new float[out.size() * 4];
+		for (int i = 0; i < out.size(); i++) System.arraycopy(out.get(i), 0, all, i * 4, 4);
+		return all;
 	}
 
 	private static void zones(Item it) {
@@ -161,23 +228,32 @@ final class TerrainLayer {
 		paint.setColor(0xFFFFFFFF);
 		paint.setFilterBitmap(true);
 		c.drawBitmap(it.tint, null, new RectF(a[0], a[1], b[0], b[1]), paint);
-		// the lower places: blue and hatched
-		Path low = new Path();
-		RectF lb = new RectF();
 		float cw = (b[0] - a[0]) / t.w, ch = (b[1] - a[1]) / t.h;
-		for (int y = 0; y < t.h; y++)
-			for (int x = 0; x < t.w; x++)
-				if (t.low[y * t.w + x]) low.addRoundRect(new RectF(a[0] + x * cw - cw * 0.1f, a[1] + y * ch - ch * 0.1f, a[0] + (x + 1.1f) * cw, a[1] + (y + 1.1f) * ch), cw * 0.45f, ch * 0.45f, Path.Direction.CW);
+		float[] seg = new float[it.lines.length];
+		for (int i = 0; i < seg.length; i += 2) {
+			seg[i] = a[0] + it.lines[i] * cw;
+			seg[i + 1] = a[1] + it.lines[i + 1] * ch;
+		}
+		paint.setStyle(Paint.Style.STROKE);
+		paint.setStrokeCap(Paint.Cap.ROUND);
+		paint.setStrokeWidth(1.4f * dp);
+		paint.setColor(0xD9FFFFFF);
+		c.drawLines(seg, paint);
+		paint.setStrokeCap(Paint.Cap.BUTT);
+		paint.setStyle(Paint.Style.FILL);
+		// the lower places: blue and hatched
+		Path low = lowPath(it, a, cw, ch);
+		RectF lb = new RectF();
 		if (!low.isEmpty()) {
 			low.setFillType(Path.FillType.WINDING);
 			c.save();
 			c.clipPath(low);
 			low.computeBounds(lb, true);
-			paint.setColor(0x992B7FD9);
+			paint.setColor(0x8C1E6EDC);
 			c.drawRect(lb, paint);
 			paint.setStyle(Paint.Style.STROKE);
-			paint.setStrokeWidth(2 * dp);
-			paint.setColor(0xCCE6F4FF);
+			paint.setStrokeWidth(2.6f * dp);
+			paint.setColor(0xF21450BE);
 			float h = lb.height(), step = 9 * dp;
 			float from = Math.max(lb.left - h, -h), to = Math.min(lb.right, c.getWidth());
 			for (float x = from; x < to; x += step) c.drawLine(x, lb.bottom, x + h, lb.top, paint);
@@ -185,18 +261,84 @@ final class TerrainLayer {
 			c.restore();
 		}
 		c.restore();
-		float size = Math.min(box.width(), box.height());
-		if (size < 90 * dp) return;
-		if (!Double.isNaN(t.aspect) && t.slopeMean >= 0.4) {
+		if (it.outline) {
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(3 * dp);
+			paint.setColor(0xFFFCD652);
+			c.drawPath(poly, paint);
+			paint.setStyle(Paint.Style.FILL);
+		}
+		if (Math.max(box.width(), box.height()) >= 90 * dp && !Double.isNaN(t.aspect) && t.slopeMean >= 0.4) arrows(c, it, m, box, a, cw, ch, dp, paint);
+	}
+
+	/** v3.013: the lower places with a round edge (the half-way line of the smoothed low cells). */
+	private static Path lowPath(Item it, float[] a, float cw, float ch) {
+		ParcelData3.Terrain t = it.t;
+		Path out = new Path();
+		float[] v = it.soft;
+		for (int y = 0; y < t.h - 1; y++)
+			for (int x = 0; x < t.w - 1; x++) {
+				int i = y * t.w + x;
+				float[] f = { v[i], v[i + 1], v[i + t.w + 1], v[i + t.w] };
+				if (f[0] < 0.4f && f[1] < 0.4f && f[2] < 0.4f && f[3] < 0.4f) continue;
+				float[][] c = { { x + 0.5f, y + 0.5f }, { x + 1.5f, y + 0.5f }, { x + 1.5f, y + 1.5f }, { x + 0.5f, y + 1.5f } };
+				boolean first = true;
+				for (int k = 0; k < 4; k++) {
+					int j = (k + 1) % 4;
+					if (f[k] >= 0.4f) {
+						if (first) out.moveTo(a[0] + c[k][0] * cw, a[1] + c[k][1] * ch);
+						else out.lineTo(a[0] + c[k][0] * cw, a[1] + c[k][1] * ch);
+						first = false;
+					}
+					if ((f[k] >= 0.4f) != (f[j] >= 0.4f)) {
+						float u = (0.4f - f[k]) / (f[j] - f[k]);
+						float px = a[0] + (c[k][0] + (c[j][0] - c[k][0]) * u) * cw, py = a[1] + (c[k][1] + (c[j][1] - c[k][1]) * u) * ch;
+						if (first) out.moveTo(px, py);
+						else out.lineTo(px, py);
+						first = false;
+					}
+				}
+				if (!first) out.close();
+			}
+		return out;
+	}
+
+	/** v3.013: arrows downhill where the ground falls, spread over the parcel (not on the low places). */
+	private static void arrows(Canvas c, Item it, Proj m, RectF box, float[] a, float cw, float ch, float dp, Paint paint) {
+		ParcelData3.Terrain t = it.t;
+		int n = it.poly.length / 2;
+		float[][] q = new float[n][];
+		for (int k = 0; k < n; k++) q[k] = m.pixelOf(it.poly[2 * k], it.poly[2 * k + 1]);
+		float gap = Math.max(72 * dp, Math.max(box.width(), box.height()) / 4), half = 13 * dp;
+		int drawn = 0;
+		for (float y = box.top + gap * 0.4f; y < box.bottom; y += gap * 0.6f)
+			for (float x = box.left + gap * 0.4f; x < box.right; x += gap) {
+				int gx = (int) ((x - a[0]) / cw), gy = (int) ((y - a[1]) / ch);
+				if (gx < 1 || gy < 1 || gx >= t.w - 1 || gy >= t.h - 1 || t.low[gy * t.w + gx]) continue;
+				float dx = it.smooth[gy * t.w + gx - 1] - it.smooth[gy * t.w + gx + 1], dy = it.smooth[(gy - 1) * t.w + gx] - it.smooth[(gy + 1) * t.w + gx];
+				float len = (float) Math.hypot(dx, dy);
+				if (len < 0.004f * 2 * t.cellM) continue;
+				dx /= len;
+				dy /= len;
+				if (!inside(q, x - dx * half, y - dy * half) || !inside(q, x + dx * half, y + dy * half)) continue;
+				arrow(c, x, y, dx, dy, dp, paint);
+				drawn++;
+			}
+		if (drawn == 0) {
 			double az = Math.toRadians(t.aspect);
-			float dx = (float) Math.sin(az), dy = (float) -Math.cos(az);
-			arrow(c, box.left + box.width() * 0.3f, box.top + box.height() * 0.68f, dx, dy, dp, paint);
-			arrow(c, box.left + box.width() * 0.72f, box.top + box.height() * 0.45f, dx, dy, dp, paint);
+			arrow(c, box.centerX(), box.centerY(), (float) Math.sin(az), (float) -Math.cos(az), dp, paint);
 		}
 	}
 
+	private static boolean inside(float[][] q, float x, float y) {
+		boolean in = false;
+		for (int i = 0, j = q.length - 1; i < q.length; j = i++)
+			if ((q[i][1] > y) != (q[j][1] > y) && x < (q[j][0] - q[i][0]) * (y - q[i][1]) / (q[j][1] - q[i][1]) + q[i][0]) in = !in;
+		return in;
+	}
+
 	/** "Water may stand here", centred at Q; only on a parcel large enough on the screen. */
-	static void warning(Canvas c, Item it, float[] q, float dp, Paint paint, List<Hit> hits) {
+	static void warning(Canvas c, Item it, float[] q, float dp, Paint paint, List<Hit> hits, RectF no) {
 		if (q[0] < 0 || q[1] < 0 || q[0] > c.getWidth() || q[1] > c.getHeight()) return;
 		String s = "⚠ " + Tr.t("Water may stand here", "Poate bălti apa");
 		paint.setStyle(Paint.Style.FILL);
@@ -205,6 +347,11 @@ final class TerrainLayer {
 		float w = paint.measureText(s);
 		float x = Math.max(w / 2 + 14 * dp, Math.min(c.getWidth() - w / 2 - 14 * dp, q[0]));
 		RectF r = new RectF(x - w / 2 - 12 * dp, q[1] - 17 * dp, x + w / 2 + 12 * dp, q[1] + 17 * dp);
+		// Upright it slides to the left of the button, so the parcel's name above stays readable; lying, it goes up.
+		if (no != null && RectF.intersects(r, no)) {
+			if (c.getHeight() > c.getWidth() && no.left - 6 * dp - r.width() >= 4 * dp) r.offset(no.left - 6 * dp - r.right, 0);
+			else r.offset(0, no.top - 6 * dp - r.bottom);
+		}
 		paint.setColor(0xFFFFF1D6);
 		c.drawRoundRect(r, 17 * dp, 17 * dp, paint);
 		paint.setStyle(Paint.Style.STROKE);
@@ -218,21 +365,21 @@ final class TerrainLayer {
 	}
 
 	private static void arrow(Canvas c, float cx, float cy, float dx, float dy, float dp, Paint paint) {
-		float len = 17 * dp;
+		float len = 13 * dp;
 		float x1 = cx - dx * len, y1 = cy - dy * len, x2 = cx + dx * len, y2 = cy + dy * len;
 		Path p = new Path();
 		p.moveTo(x1, y1);
 		p.lineTo(x2, y2);
-		p.moveTo(x2 - dx * 10 * dp - dy * 8 * dp, y2 - dy * 10 * dp + dx * 8 * dp);
+		p.moveTo(x2 - dx * 8 * dp - dy * 6 * dp, y2 - dy * 8 * dp + dx * 6 * dp);
 		p.lineTo(x2, y2);
-		p.lineTo(x2 - dx * 10 * dp + dy * 8 * dp, y2 - dy * 10 * dp - dx * 8 * dp);
+		p.lineTo(x2 - dx * 8 * dp + dy * 6 * dp, y2 - dy * 8 * dp - dx * 6 * dp);
 		paint.setStyle(Paint.Style.STROKE);
 		paint.setStrokeCap(Paint.Cap.ROUND);
 		paint.setStrokeJoin(Paint.Join.ROUND);
-		paint.setStrokeWidth(7 * dp);
+		paint.setStrokeWidth(6 * dp);
 		paint.setColor(0xCC101010);
 		c.drawPath(p, paint);
-		paint.setStrokeWidth(3.5f * dp);
+		paint.setStrokeWidth(3 * dp);
 		paint.setColor(0xFFFFFFFF);
 		c.drawPath(p, paint);
 		paint.setStyle(Paint.Style.FILL);

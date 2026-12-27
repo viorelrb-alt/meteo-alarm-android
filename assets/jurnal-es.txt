@@ -1,6 +1,8 @@
-Versión actual: v.3.020 · 27.12.2026
+Versión actual: v.3.013 · 27.12.2026
 » En resumen, lo que trae esta versión:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Botones del mapa|La escala y la leyenda del terreno están arriba a la derecha; Coordenadas abre las esquinas.
+»@map Terreno|La imagen muestra altura, pendiente y dónde puede acumularse agua, con leyenda.
+»@map En el mapa|En la estadística de una parcela, abre el mapa en ella.
 »@parcel Parcela en el mapa (Fermier 3.0)|El lápiz abre el mapa: Contorno y Dividir, con un solo Guardar.
 »@map Terreno|Capa sobre el satélite o el mapa; el relieve se descarga solo.
 »@map Escala del mapa|Una línea de 2 cm; tócala para ver la explicación. El zoom para en 18.

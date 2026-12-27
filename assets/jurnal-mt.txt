@@ -1,6 +1,8 @@
-Verżjoni attwali: v.3.020 · 27.12.2026
+Verżjoni attwali: v.3.013 · 27.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Buttuni tal-mappa|L-iskala u l-leġġenda huma fuq il-lemin; Koordinati jiftaħ il-kantunieri.
+»@map Terren|L-istampa turi l-għoli, iż-żurżieqa u fejn jinġema' l-ilma, b'leġġenda.
+»@map Fuq il-mappa|Fl-istatistika ta' għalqa, tiftaħ il-mappa fuqha.
 »@parcel Raba' fuq il-mappa (Fermier 3.0)|Il-lapes jiftaħ il-mappa: Kontorn u Aqsam, b'issejvjar wieħed.
 »@map Terren|Saff fuq is-satellita jew il-mappa; ir-riljiev jitniżżel waħdu.
 »@map Skala tal-mappa|Linja ta' 2 cm; messha għall-ispjegazzjoni. Iż-żoom jieqaf fi 18.

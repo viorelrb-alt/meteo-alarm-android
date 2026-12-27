@@ -2984,3 +2984,18 @@ lower ground	χαμηλότερα
 ↓ downhill	↓ κατηφόρα
 higher	ψηλότερα
 Downloaded last: %s. It also downloads by itself when the corners change.	Τελευταία λήψη: %s. Κατεβαίνει και μόνο του όταν αλλάζουν οι γωνίες.
+On the map	Στον χάρτη
+Choose a parcel first: tap its card.	Επιλέξτε πρώτα αγροτεμάχιο: πατήστε το πλακίδιό του.
+water may gather here	εδώ μπορεί να μαζεύεται νερό
+the way the ground falls	προς τα πού κατεβαίνει το έδαφος
+line: %s m of difference	γραμμή: διαφορά %s m
+line: the same height	γραμμή: ίδιο ύψος
+A point about every %s m: small puddles do not show.	Ένα σημείο κάθε περίπου %s m: οι μικρές λακκούβες δεν φαίνονται.
+Terrain legend	Υπόμνημα εδάφους
+Height difference in the parcel	Υψομετρική διαφορά στο αγροτεμάχιο
+about %s m	περίπου %s m
+Where water may gather	Πού μπορεί να μαζεύεται νερό
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Η γραμμή πάνω δεξιά στους χάρτες αγροτεμαχίων, κάτω από τα κουμπιά, έχει πάντα μήκος 2 cm· οι αριθμοί της αλλάζουν με το ζουμ. Πατήστε την για να δείτε τι σημαίνει 1 cm της οθόνης στο έδαφος. Ο χάρτης δεν μεγεθύνει περισσότερο απ' όσο μένουν καθαρές οι εικόνες του.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Στο κουτί των επιπέδων το Έδαφος μπαίνει πάνω από δορυφόρο ή χάρτη: πράσινο χαμηλότερα, πορτοκαλί ψηλότερα, οι λευκές γραμμές ενώνουν σημεία ίδιου ύψους, τα βέλη δείχνουν προς τα κάτω και στα διαγραμμισμένα σημεία μπορεί να μένει νερό (πατήστε την προειδοποίηση). Το υπόμνημα τα εξηγεί. Το ανάγλυφο κατεβαίνει μόνο του· στη σελίδα του αγροτεμαχίου το Έδαφος δείχνει την ίδια εικόνα και το κατεβάζει χειροκίνητα.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Το μάτι πάνω δεξιά σε κάθε πλακίδιο ανοίγει την κύρια οθόνη του αγροτεμαχίου. Πάτημα αλλού στο πλακίδιο εστιάζει τον χάρτη στο αγροτεμάχιο· οι Συντεταγμένες πάνω από τα πλακίδια δείχνουν τα σημεία του.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Πάτημα σε καρφίτσα εστιάζει στο αγροτεμάχιο και δείχνει το όνομά του. Στα Στατιστικά ενός αγροτεμαχίου το «Στον χάρτη» ανοίγει αυτόν τον χάρτη πάνω του.

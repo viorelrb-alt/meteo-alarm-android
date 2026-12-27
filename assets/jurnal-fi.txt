@@ -1,6 +1,8 @@
-Nykyinen versio: v.3.020 · 27.12.2026
+Nykyinen versio: v.3.013 · 27.12.2026
 » Lyhyesti, mitä tämä versio tuo:
-»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
+»@parcel Kartan painikkeet|Mittakaava ja maaston selite ovat oikealla ylhäällä; Koordinaatit avaa kulmat.
+»@map Maasto|Kuva näyttää korkeuden, kaltevuuden ja veden kertymäpaikat selitteineen.
+»@map Kartalla|Lohkon tilastoissa avaa kartan lohkon kohdalta.
 »@parcel Lohko kartalla (Fermier 3.0)|Kynä avaa kartan: Ääriviiva ja Jaa, yhdellä tallennuksella.
 »@map Maasto|Taso satelliitin tai kartan päällä; korkeustiedot latautuvat itse.
 »@map Kartan mittakaava|2 cm viiva; kosketa selitystä varten. Zoomaus pysähtyy tasolle 18.

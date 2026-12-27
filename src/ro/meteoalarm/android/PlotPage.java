@@ -85,13 +85,13 @@ final class PlotPage {
 	}
 
 	static String helpScale() {
-		return Tr.t("The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.",
-				"Linia din stânga jos a hărților cu parcele are mereu 2 cm; cifrele ei se schimbă când mărești. Atinge-o ca să vezi cât înseamnă 1 cm de pe ecran pe teren. Harta nu mărește mai mult decât are imagini clare.");
+		return Tr.t("The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.",
+				"Linia din dreapta sus a hărților cu parcele, sub butoane, are mereu 2 cm; cifrele ei se schimbă când mărești. Atinge-o ca să vezi cât înseamnă 1 cm de pe ecran pe teren. Harta nu mărește mai mult decât are imagini clare.");
 	}
 
 	static String helpGround() {
-		return Tr.t("In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.",
-				"În caseta de straturi, Terenul se pune peste satelit sau hartă: verde e mai jos, portocaliu mai sus, săgețile arată încotro coboară, iar în locurile hașurate poate bălti apa (atinge avertizarea). Relieful se descarcă singur; pe pagina parcelei, Terenul îl descarcă manual.");
+		return Tr.t("In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.",
+				"În caseta de straturi, Terenul se pune peste satelit sau hartă: verde e mai jos, portocaliu mai sus, liniile albe unesc locurile de aceeași înălțime, săgețile arată încotro coboară, iar în locurile hașurate poate bălti apa (atinge avertizarea). Legenda le explică. Relieful se descarcă singur; pe pagina parcelei, Terenul arată aceeași imagine și îl descarcă manual.");
 	}
 
 	boolean back() {
@@ -276,10 +276,9 @@ final class PlotPage {
 		page.addView(Tour.mark(panel, "plotpanel"), pl);
 
 		scale = new ScaleBar(act, map, k.dark);
-		scale.withLegend = false;
-		scale.topLimit = mg + fb + k.px(16);
-		final FrameLayout.LayoutParams scl = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.LEFT);
-		scl.setMargins(mg, 0, 0, mg);
+		// v3.013: at the top right, under the buttons.
+		final FrameLayout.LayoutParams scl = new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.RIGHT);
+		scl.setMargins(0, mg + fb + k.px(16), land ? panelW + 2 * k.px(12) : mg, 0);
 		page.addView(Tour.mark(scale, "scale"), scl);
 
 		map.setOnTerrainTap(new MapView.TerrainTap() {
@@ -297,18 +296,10 @@ final class PlotPage {
 				int ph = panel.getHeight();
 				if (ph <= 0 || map.getWidth() == 0) return;
 				int bottom = land ? k.px(22) : ph + under + k.px(22);
-				// Where the layers' box comes down as far as the scale, the scale stands beside it.
-				int boxEnd = k.px(12) + fb + k.px(14) + (land ? 1 : 2) * (fb + k.px(8)) + fb + k.px(30) + (TerrainLayer.on(act) ? fb : 0);
-				int left = page.getHeight() - bottom - scale.getMeasuredHeight() < boxEnd ? k.px(12) + fb + k.px(10) : k.px(12);
-				if (scl.bottomMargin != bottom || scl.leftMargin != left) {
-					scl.leftMargin = left;
-					scl.bottomMargin = bottom;
-					scale.setLayoutParams(scl);
-				}
 				map.attLift(land ? 0 : ph + under + k.px(2));
 				if (fit && !map.touched()) {
-					if (land) map.fitCorners(corners, p.lat, p.lon, k.px(144), k.px(70), panelW + 2 * k.px(12) + k.px(16), k.px(70));
-					else map.fitCorners(corners, p.lat, p.lon, k.px(68), k.px(72), k.px(24), ph + under + k.px(66));
+					if (land) map.fitCorners(corners, p.lat, p.lon, k.px(68), k.px(120), panelW + 2 * k.px(12) + k.px(16), k.px(40));
+					else map.fitCorners(corners, p.lat, p.lon, k.px(68), k.px(124), k.px(24), ph + under + k.px(30));
 				}
 			}
 		};
