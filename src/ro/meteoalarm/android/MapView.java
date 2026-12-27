@@ -93,6 +93,17 @@ final class MapView extends View {
 		return terrain != null;
 	}
 
+	/** v3.013: the parcel whose numbers the legend shows: the only one, else the chosen one. */
+	TerrainLayer.Item terrainShown() {
+		if (terrain == null) return null;
+		if (terrain.size() == 1) return terrain.get(0);
+		for (TerrainLayer.Item it : terrain) if (it.id == focusId) return it;
+		return null;
+	}
+
+	/** v3.013: a picture, not a map to move (the Terrain window). */
+	boolean still;
+
 	void setOnTerrainTap(TerrainTap t) {
 		terrainTap = t;
 	}
@@ -108,10 +119,13 @@ final class MapView extends View {
 		paint.setStyle(Paint.Style.FILL);
 	}
 
+	/** A button that lies over the map (a sibling of it): the warnings keep above it. */
+	android.view.View avoid;
+
 	/** The warnings, over everything else; moved under a parcel's pin and name when they would cover them. */
 	private void drawWarnings(Canvas c) {
 		terrainHits.clear();
-		if (terrain == null || splitPoly != null) return;
+		if (terrain == null || splitPoly != null || still) return;
 		for (TerrainLayer.Item it : terrain) {
 			if (it.zones.isEmpty()) continue;
 			float[] q = pixelOf(it.zones.get(0)[0], it.zones.get(0)[1]);
@@ -119,7 +133,9 @@ final class MapView extends View {
 				float[] at = pixelOf(p.lat, p.lon);
 				if (p.id == it.id && Math.abs(at[0] - q[0]) < 130 * dp && q[1] > at[1] - 70 * dp && q[1] < at[1] + 55 * dp) q[1] = at[1] + 55 * dp;
 			}
-			TerrainLayer.warning(c, it, q, dp, paint, terrainHits);
+			android.graphics.RectF no = avoid == null || avoid.getVisibility() != VISIBLE || avoid.getWidth() == 0 ? null
+					: new android.graphics.RectF(avoid.getLeft() - getLeft(), avoid.getTop() - getTop(), avoid.getRight() - getLeft(), avoid.getBottom() - getTop());
+			TerrainLayer.warning(c, it, q, dp, paint, terrainHits, no);
 		}
 	}
 
@@ -502,6 +518,9 @@ final class MapView extends View {
 		focusIn(id, 0, topPad);
 	}
 
+	/** v3.013: more room taken at the right and at the bottom (the legend, the "Coordinates" button). */
+	float extraRight, extraBottom;
+
 	/** v1.520: the same with the free room starting at LEFT and TOP (a bubble over the map). */
 	void focusIn(long id, float left, float top) {
 		top = Math.max(top, 0);
@@ -519,7 +538,8 @@ final class MapView extends View {
 		}
 		// The free part of the screen: under the top sheet, left of / above the cards; the pin
 		// and its bubble need about 80 dp above the parcel.
-		float fw = getWidth() - left - rightPad - 80 * dp, fh = getHeight() - top - bottomPad - 110 * dp;
+		float rp = rightPad + extraRight, bp = bottomPad + extraBottom;
+		float fw = getWidth() - left - rp - 80 * dp, fh = getHeight() - top - bp - 110 * dp;
 		fw = Math.max(fw, 60 * dp);
 		fh = Math.max(fh, 60 * dp);
 		double z = 18;
@@ -532,7 +552,7 @@ final class MapView extends View {
 		double bx = (wx(lo0, world) + wx(lo1, world)) / 2, by = (wy(la0, world) + wy(la1, world)) / 2;
 		// Where the parcel's middle should stand on the screen (the free part's middle, a bit
 		// lower for the pin), and so the map's middle.
-		float sx = left + (getWidth() - left - rightPad) / 2f, sy = top + (getHeight() - top - bottomPad) / 2f + 35 * dp;
+		float sx = left + (getWidth() - left - rp) / 2f, sy = top + (getHeight() - top - bp) / 2f + 35 * dp;
 		double cx = bx - (sx - getWidth() / 2.0), cy = by - (sy - getHeight() / 2.0);
 		cy = Math.max(0, Math.min(world, cy));
 		lon = lonOf(((cx % world) + world) % world, world);
@@ -924,6 +944,7 @@ final class MapView extends View {
 
 	@Override
 	public boolean onTouchEvent(MotionEvent e) {
+		if (still) return false;
 		getParent().requestDisallowInterceptTouchEvent(true);
 		// v6.00: a finger on a corner of the new parcel moves that corner.
 		int am = e.getActionMasked();

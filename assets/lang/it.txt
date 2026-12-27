@@ -2984,3 +2984,18 @@ lower ground	più basso
 ↓ downhill	↓ discesa
 higher	più alto
 Downloaded last: %s. It also downloads by itself when the corners change.	Ultimo download: %s. Si scarica anche da solo quando cambiano gli angoli.
+On the map	Sulla mappa
+Choose a parcel first: tap its card.	Prima scegli un appezzamento: tocca il suo riquadro.
+water may gather here	qui può raccogliersi l'acqua
+the way the ground falls	dove scende il terreno
+line: %s m of difference	linea: %s m di dislivello
+line: the same height	linea: stessa quota
+A point about every %s m: small puddles do not show.	Un punto ogni %s m circa: le piccole pozze non si vedono.
+Terrain legend	Legenda del terreno
+Height difference in the parcel	Dislivello nell'appezzamento
+about %s m	circa %s m
+Where water may gather	Dove può raccogliersi l'acqua
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	La linea in alto a destra sulle mappe degli appezzamenti, sotto i pulsanti, è sempre lunga 2 cm; i numeri cambiano con lo zoom. Toccala per leggere quanto vale sul terreno 1 cm dello schermo. La mappa non ingrandisce oltre la nitidezza delle immagini.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Nel riquadro dei livelli, Terreno si sovrappone al satellite o alla mappa: verde più basso, arancione più alto, le linee bianche uniscono i punti alla stessa quota, le frecce indicano la discesa e nelle zone tratteggiate può ristagnare l'acqua (tocca l'avviso). La legenda li spiega. Il rilievo si scarica da solo; nella pagina dell'appezzamento, Terreno mostra la stessa immagine e lo scarica a mano.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	L'occhio in alto a destra di ogni riquadro apre la schermata principale dell'appezzamento. Un tocco altrove sul riquadro ingrandisce la mappa sull'appezzamento; Coordinate, sopra i riquadri, mostra poi i suoi punti.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Un tocco su uno spillo ingrandisce l'appezzamento e ne mostra il nome. Nella Statistica di un appezzamento, «Sulla mappa» apre questa mappa su di esso.

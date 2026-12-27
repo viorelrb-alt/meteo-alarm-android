@@ -2984,3 +2984,18 @@ lower ground	lägre
 ↓ downhill	↓ nedför
 higher	högre
 Downloaded last: %s. It also downloads by itself when the corners change.	Senast hämtad: %s. Den hämtas också av sig själv när hörnen ändras.
+On the map	På kartan
+Choose a parcel first: tap its card.	Välj först ett skifte: tryck på dess ruta.
+water may gather here	här kan vatten samlas
+the way the ground falls	vart marken sluttar
+line: %s m of difference	linje: %s m skillnad
+line: the same height	linje: samma höjd
+A point about every %s m: small puddles do not show.	En punkt ungefär var %s m: små vattenpölar syns inte.
+Terrain legend	Terrängförklaring
+Height difference in the parcel	Höjdskillnad på skiftet
+about %s m	cirka %s m
+Where water may gather	Var vatten kan samlas
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Linjen uppe till höger på skifteskartorna, under knapparna, är alltid 2 cm lång; siffrorna ändras med zoomen. Tryck på den för att se vad 1 cm på skärmen motsvarar i terrängen. Kartan zoomar inte närmare än att bilderna förblir skarpa.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I lagerrutan läggs Terräng över satelliten eller kartan: grönt är lägre, orange högre, de vita linjerna binder ihop platser på samma höjd, pilarna pekar nedåt och på de streckade ställena kan vatten bli stående (tryck på varningen). Förklaringen visar. Reliefen hämtas av sig själv; på skiftets sida visar Terräng samma bild och hämtar den för hand.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Ögat uppe till höger på varje ruta öppnar skiftets huvudskärm. Ett tryck någon annanstans på rutan zoomar kartan till skiftet; Koordinater ovanför rutorna visar sedan punkterna.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Ett tryck på en nål zoomar till skiftet och visar namnet. I ett skiftes Statistik öppnar „På kartan“ den här kartan på det.

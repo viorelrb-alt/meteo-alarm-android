@@ -2984,3 +2984,18 @@ lower ground	žemiau
 ↓ downhill	↓ nuokalnė
 higher	aukščiau
 Downloaded last: %s. It also downloads by itself when the corners change.	Paskutinį kartą atsiųsta: %s. Atsisiunčia ir pats, kai pasikeičia kampai.
+On the map	Žemėlapyje
+Choose a parcel first: tap its card.	Pirmiausia pasirinkite sklypą: palieskite jo kortelę.
+water may gather here	čia gali kauptis vanduo
+the way the ground falls	kur leidžiasi reljefas
+line: %s m of difference	linija: %s m skirtumas
+line: the same height	linija: tas pats aukštis
+A point about every %s m: small puddles do not show.	Taškas maždaug kas %s m: mažų balų nesimato.
+Terrain legend	Reljefo legenda
+Height difference in the parcel	Aukščių skirtumas sklype
+about %s m	apie %s m
+Where water may gather	Kur gali kauptis vanduo
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Linija sklypų žemėlapių viršuje dešinėje, po mygtukais, visada yra 2 cm ilgio; jos skaičiai keičiasi keičiant mastelį. Palieskite ją, kad sužinotumėte, ką vietovėje reiškia 1 cm ekrane. Žemėlapis nedidina daugiau, nei vaizdai išlieka ryškūs.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Sluoksnių langelyje Reljefas uždedamas ant palydovo ar žemėlapio: žalia žemiau, oranžinė aukščiau, baltos linijos jungia to paties aukščio vietas, rodyklės rodo žemyn, o brūkšniuotose vietose gali laikytis vanduo (palieskite įspėjimą). Legenda paaiškina. Reljefas atsisiunčia pats; sklypo puslapyje Reljefas rodo tą patį vaizdą ir atsisiunčia rankiniu būdu.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Akis kiekvienos kortelės viršuje dešinėje atveria pagrindinį sklypo ekraną. Palietus kortelę kitur žemėlapis priartinamas prie sklypo; virš kortelių esantis mygtukas Koordinatės parodo jo taškus.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Palietus smeigtuką priartinamas sklypas ir parodomas jo pavadinimas. Sklypo Statistikoje „Žemėlapyje“ atveria šį žemėlapį ties juo.

@@ -2984,3 +2984,18 @@ lower ground	madalam
 ↓ downhill	↓ allamäge
 higher	kõrgem
 Downloaded last: %s. It also downloads by itself when the corners change.	Viimati laaditud: %s. See laaditakse ka ise, kui nurgad muutuvad.
+On the map	Kaardil
+Choose a parcel first: tap its card.	Vali esmalt põld: puuduta selle ruutu.
+water may gather here	siia võib vesi koguneda
+the way the ground falls	kuhu maapind langeb
+line: %s m of difference	joon: %s m vahe
+line: the same height	joon: sama kõrgus
+A point about every %s m: small puddles do not show.	Punkt umbes iga %s m järel: väikseid lompe ei näe.
+Terrain legend	Maastiku seletus
+Height difference in the parcel	Põllu kõrguste vahe
+about %s m	umbes %s m
+Where water may gather	Kuhu võib vesi koguneda
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Põllukaartide paremas ülanurgas nuppude all olev joon on alati 2 cm pikk; selle numbrid muutuvad suumiga. Puuduta seda, et näha, mida tähendab 1 cm ekraanil maastikul. Kaart ei suumi lähemale, kui pildid jäävad selgeks.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Kihtide kastis läheb Maastik satelliidi või kaardi peale: roheline on madalam, oranž kõrgem, valged jooned ühendavad sama kõrgusega kohti, nooled näitavad allamäge ja viirutatud kohtades võib vesi seista (puuduta hoiatust). Seletus selgitab neid. Reljeef laaditakse ise alla; põllu lehel näitab Maastik sama pilti ja laadib selle käsitsi.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Iga ruudu paremas ülanurgas olev silm avab põllu põhiekraani. Puudutus mujal ruudul suumib kaardi põllule; ruutude kohal olev Koordinaadid näitab seejärel selle punkte.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Puudutus nõelale suumib põllule ja näitab selle nime. Põllu Statistikas avab „Kaardil“ selle kaardi sellel põllul.

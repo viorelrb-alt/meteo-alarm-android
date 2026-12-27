@@ -187,6 +187,10 @@ public final class FarmActivity extends Activity {
 		entry = getIntent().getStringExtra("open");
 		long id = getIntent().getLongExtra("id", -1);
 		Parcels.Parcel p = id >= 0 ? Parcels.get(this, id) : null;
+		if ("onmap".equals(entry) && p != null) {
+			showOnMap(id);
+			return;
+		}
 		if (entry != null && p != null) {
 			Log.i(this, "FERMIER", "parcela " + p.name + ": " + entry);
 			curId = id;
@@ -292,8 +296,8 @@ public final class FarmActivity extends Activity {
 			l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă.") + " "
 					+ Tr.t("The GPS button takes the map, and the new parcel's pin, where you are.", "Butonul GPS duce harta, și acul parcelei noi, unde ești."), "sheet"));
 			if (!Parcels.all(this).isEmpty()) {
-				l.add(step(parcels, Tr.t("The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.",
-						"Ochiul, în colțul din dreapta sus al fiecărei casete, deschide ecranul principal al parcelei. Atingerea casetei în altă parte mărește harta pe parcelă și arată punctele ei."), "cards"));
+				l.add(step(parcels, Tr.t("The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.",
+						"Ochiul, în colțul din dreapta sus al fiecărei casete, deschide ecranul principal al parcelei. Atingerea casetei în altă parte mărește harta pe parcelă; apoi Coordonate, deasupra casetelor, îi arată punctele."), "cards"));
 				l.add(step(parcels, "✎  " + Tr.t("The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in; a tap on the satellite view opens the parcel on the map, where its points move and the floppy saves them.",
 						"Creionul editează parcela: numele, data semănatului, suprafața, cultura; coordonatele GPS ale fiecărui punct se scriu; atingerea vederii din satelit deschide parcela pe hartă, unde punctele se mută, iar discheta le salvează.") + "\n"
 						+ Tr.t("The bars open its Statistics.", "Barele deschid Statisticile ei.") + "\n" + Tr.t("The bell turns its notifications on or off.", "Clopoțelul pornește sau oprește notificările ei.") + "\n"
@@ -1514,10 +1518,7 @@ public final class FarmActivity extends Activity {
 		if ("plot".equals(screen) && plot != null) plot.terrain();
 		else if ("list".equals(screen) && listMap != null) {
 			listMap.setTerrain(TerrainLayer.on(this) ? TerrainLayer.items(this, Parcels.all(this)) : null);
-			if (listScale != null) {
-				listScale.requestLayout();
-				listScale.invalidate();
-			}
+			listScalePlace();
 		}
 	}
 
@@ -1556,21 +1557,89 @@ public final class FarmActivity extends Activity {
 		Log3.i(this, "TEREN", it.name + ": atinsă avertizarea de pe hartă");
 	}
 
-	/** The scale of the Parcels map and its place: above the cards (portrait), in the corner (landscape). */
+	/** v3.013 (Viorel 27.12): the Parcels map's scale at the top right, the Terrain legend under it, "Coordinates" above the cards. */
 	private ScaleBar listScale;
+	private TerrainLegend listLegend;
+	private View listCoords;
+	/** The parcel "On the map" in the Statistics asked for. */
+	private long focusAfter = -1;
+
+	/** The top of the scale: under the map's top buttons. */
+	private int scaleTop() {
+		return topIn + px(12) + px(TextSize.tablet(this) ? 46 : 42) + px(22);
+	}
 
 	private void listScalePlace() {
 		if (listScale == null || listMap == null) return;
-		final FrameLayout.LayoutParams l = (FrameLayout.LayoutParams) listScale.getLayoutParams();
-		int mg = px(12);
-		int bottom = mg + px(10);
-		if (newBox != null && !land()) bottom = ((FrameLayout.LayoutParams) newBox.getLayoutParams()).bottomMargin + newBox.getHeight() + px(8);
-		else if (!land() && newBox == null) bottom = listCards + px(8);
-		if (listMap.layer() != MapView.L_NONE) bottom += px(104);
-		l.leftMargin = mg + (land() ? sideL : 0);
-		l.bottomMargin = bottom;
+		int mg = px(12), side = land() && cardsView != null && !Parcels.all(this).isEmpty() ? listSide + px(4) : 0;
+		FrameLayout.LayoutParams l = (FrameLayout.LayoutParams) listScale.getLayoutParams();
+		l.topMargin = scaleTop();
+		l.rightMargin = side + mg;
 		listScale.setLayoutParams(l);
+		if (listLegend != null) {
+			FrameLayout.LayoutParams g = (FrameLayout.LayoutParams) listLegend.getLayoutParams();
+			// Landscape (a low screen): at the bottom left, beside the box of the map's buttons.
+			g.gravity = land() ? Gravity.BOTTOM | Gravity.LEFT : Gravity.TOP | Gravity.RIGHT;
+			g.topMargin = land() ? 0 : scaleTop() + listScale.barHeight() + px(6);
+			g.rightMargin = land() ? 0 : mg;
+			g.leftMargin = land() ? mg + sideL + px(TextSize.tablet(this) ? 46 : 42) + px(8) : 0;
+			g.bottomMargin = land() ? px(30) : 0;
+			listLegend.setLayoutParams(g);
+			listLegend.values(listMap.terrainShown());
+			listLegend.setVisibility(listMap.terrainOn() && newBox == null ? View.VISIBLE : View.GONE);
+		}
+		if (listCoords != null) {
+			FrameLayout.LayoutParams c = (FrameLayout.LayoutParams) listCoords.getLayoutParams();
+			int bottom = land() ? mg + px(10) : listCards + px(8);
+			if (listMap.layer() != MapView.L_NONE) bottom += px(104);
+			c.bottomMargin = bottom;
+			c.rightMargin = side + mg;
+			listCoords.setLayoutParams(c);
+			listCoords.setVisibility(newBox == null && !Parcels.all(this).isEmpty() ? View.VISIBLE : View.GONE);
+			listMap.invalidate();
+		}
 	}
+
+	/** The map on parcel ID, in the room the scale, the legend and the button leave. */
+	private void focusParcel(long id) {
+		MapView m = listMap;
+		if (m == null) return;
+		boolean ground = m.terrainOn();
+		int legend = ground && listLegend != null ? Math.max(listLegend.getHeight(), px(110)) : 0;
+		float top = scaleTop() + (land() || listScale == null ? 0 : listScale.barHeight() + (ground ? legend + px(6) : 0)) - px(40);
+		float left = land() && ground && listLegend != null ? Math.max(listLegend.getRight(), px(300)) : 0;
+		if (land()) top = scaleTop() - px(40);
+		// Never so little room that the map zooms far out: then the parcel may reach under the legend.
+		m.extraRight = 0;
+		m.extraBottom = land() ? px(48) : px(30);
+		if (land() && m.getWidth() - left - listSide - px(80) < px(200)) left = 0;
+		if (!land() && m.getHeight() > 0) top = Math.min(top, m.getHeight() - listCards - m.extraBottom - px(110) - px(100));
+		m.focusIn(id, left, top);
+		if (listLegend != null) listLegend.values(m.terrainShown());
+	}
+
+	/** "Coordinates": the corners of the chosen parcel. */
+	private void coordsAsked() {
+		if (listMap == null) return;
+		Parcels.Parcel p = Parcels.get(this, listMap.focused());
+		List<Parcels.Parcel> all = Parcels.sorted(this);
+		if (p == null && all.size() == 1) p = all.get(0);
+		if (p == null) {
+			toast(Tr.t("Choose a parcel first: tap its card.", "Alege întâi o parcelă: atinge caseta ei."));
+			return;
+		}
+		showCorners(p);
+	}
+
+	/** "On the map" in a parcel's Statistics: the Parcels map on it. */
+	void showOnMap(long id) {
+		closeOverlay();
+		focusAfter = id;
+		listLat = Double.NaN;
+		showList();
+	}
+
+	private int listSide;
 
 	/** The room the cards take at the bottom of the Parcels map (portrait). */
 	private int listCards;
@@ -1993,13 +2062,9 @@ public final class FarmActivity extends Activity {
 				Parcels.Parcel p = Parcels.get(FarmActivity.this, id);
 				if (p == null) return;
 				// v6.10 (Viorel): the map zooms on the parcel with a bubble of its name; a second tap
-				// on it shows its corners and Show.
-				if (m.focused() == id) {
-					showCorners(p);
-					return;
-				}
+				// v3.013 (Viorel 27.12): the corners open only from "Coordinates".
 				Log.i(FarmActivity.this, "FERMIER", "parcelă arătată pe hartă: " + p.name);
-				m.focus(id);
+				focusParcel(id);
 			}
 		});
 		if (!Double.isNaN(listLat)) {
@@ -2019,8 +2084,27 @@ public final class FarmActivity extends Activity {
 			applySides();
 		}
 		listScale = new ScaleBar(this, m, dark);
-		listScale.topLimit = topIn + px(70);
-		mapBox.addView(Tour.mark(listScale, "scale"), new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT));
+		mapBox.addView(Tour.mark(listScale, "scale"), new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT));
+		listLegend = new TerrainLegend(this, dark);
+		listLegend.setVisibility(View.GONE);
+		mapBox.addView(listLegend, new FrameLayout.LayoutParams(Math.min(px(236), getResources().getDisplayMetrics().widthPixels - px(90)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT));
+		TextView co = text(Tr.t("Coordinates", "Coordonate"), 16, true, ink);
+		android.graphics.drawable.Drawable pin = new LineIcon("pin", ink);
+		pin.setBounds(0, 0, px(20), px(20));
+		co.setCompoundDrawables(pin, null, null, null);
+		co.setCompoundDrawablePadding(px(6));
+		co.setGravity(Gravity.CENTER_VERTICAL);
+		co.setPadding(px(14), px(12), px(16), px(12));
+		co.setBackground(Glass.pill(Glass.alpha(page, 0.94f), Glass.edge(dark), px(30), dp));
+		co.setElevation(px(3));
+		co.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				coordsAsked();
+			}
+		});
+		listCoords = co;
+		m.avoid = co;
+		mapBox.addView(Tour.mark(co, "coords"), new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.RIGHT));
 		leftFloats(mapBox, m, tab);
 		m.setOnTerrainTap(new MapView.TerrainTap() {
 			public void tapped(TerrainLayer.Item item) {
@@ -2045,7 +2129,9 @@ public final class FarmActivity extends Activity {
 		else if (land) m.setPads(side + px(4), 0);
 		else m.setPads(0, side + mg + px(14) + up);
 		listCards = all.isEmpty() ? px(110) + up : side + mg + px(14) + up;
-		listScalePlace();
+		listSide = side;
+		cardsView = null;
+		newBox = null;
 		// v2.260 (Viorel 30.11): as the weather map: with a weather layer on, the hours' bar with ▶ over the map's bottom.
 		farmTools = new MapTools(this, mapBox, m, dark, "farmMap", "FERMIER");
 		if (all.isEmpty()) farmTools.hoursBar(px(110) + up, mg, mg);
@@ -2127,7 +2213,23 @@ public final class FarmActivity extends Activity {
 			}, 4000);
 		}
 		topSheet(mapBox, tab, land);
+		listScalePlace();
 		if (newOpen) newParcel(mapBox, m, tab);
+		if (focusAfter >= 0) {
+			final long f = focusAfter;
+			focusAfter = -1;
+			final View strip = cardsView;
+			int at = 0;
+			for (int k = 0; k < all.size(); k++) if (all.get(k).id == f) at = k;
+			final int to = at * (side + gap);
+			m.postDelayed(new Runnable() {
+				public void run() {
+					if (m != listMap) return;
+					if (strip != null) strip.scrollTo(land() ? 0 : to, land() ? to : 0);
+					focusParcel(f);
+				}
+			}, 200);
+		}
 	}
 
 	/** v5.52: the top sheet's ＋, Parcels and (portrait) row, hidden while the new parcel's box is open. */
@@ -2210,7 +2312,7 @@ public final class FarmActivity extends Activity {
 			public void run() {
 				box.removeAllViews();
 				// The open box covers the scale's corner on a low screen: the scale waits.
-				if (m == listMap && listScale != null) listScale.setVisibility(boxOpen && land() ? View.INVISIBLE : View.VISIBLE);
+				
 				int[] kinds;
 				int ly = m.layer();
 				int view = m.style() == 1 ? K_SAT : K_MAP;
@@ -2644,10 +2746,11 @@ public final class FarmActivity extends Activity {
 			row.addView(bs[k], new LinearLayout.LayoutParams(ic, ic));
 		}
 		card.addView(row, new FrameLayout.LayoutParams(inside, ic, Gravity.BOTTOM | Gravity.LEFT));
-		// v6.00 (Viorel): a tap on the card (away from its buttons): the bubble with the corners.
+		// v3.013 (Viorel 27.12): a tap on the card (away from its buttons) shows the parcel; its corners only from "Coordinates".
 		card.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
-				showCorners(p);
+				Log.i(FarmActivity.this, "FERMIER", "parcelă aleasă din casetă: " + p.name);
+				focusParcel(p.id);
 			}
 		});
 		return card;
@@ -4129,8 +4232,9 @@ public final class FarmActivity extends Activity {
 			col.addView(text(Tr.t("drag a corner to move it; a long press deletes it", "trage un colț ca să-l muți; apăsarea lungă îl șterge"), 14, false, dim), wide(4));
 		}
 		mapFloats(mapBox, map, id < 0 ? Tr.t("New parcel", "Parcelă nouă") : Tr.t("Edit", "Editare"), tab, null);
-		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT);
-		sl.setMargins(px(12), 0, 0, px(22));
+		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT);
+		// Under the GPS button, which this page keeps below its title.
+		sl.setMargins(0, scaleTop() + px(tab ? 56 : 52), px(12), 0);
 		mapBox.addView(new ScaleBar(this, map, dark), sl);
 		if (land) {
 			// Save at the bottom of the right third.
@@ -4776,6 +4880,11 @@ public final class FarmActivity extends Activity {
 				if (screen.equals("stats")) showStats(curId);
 			}
 		});
+		crops.onMap = new CropUi.OnMap() {
+			public void show(Parcels.Parcel p) {
+				showOnMap(p.id);
+			}
+		};
 		crops.resow = new CropUi.Resow() {
 			public void resow(Parcels.Parcel p, char code) {
 				editBack = screen.equals("stats") ? 1 : 0;

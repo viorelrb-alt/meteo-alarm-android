@@ -1,5 +1,8 @@
-Versiunea curentă: v.3.012 · 27.12.2026
+Versiunea curentă: v.3.013 · 27.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Butoanele hărții|Scara și legenda terenului sunt sus în dreapta; Coordonate deschide colțurile.
+»@map Teren|Imaginea arată înălțimea, panta și unde se poate aduna apa, cu legendă.
+»@map Pe hartă|În Statisticile unei parcele, deschide harta pe ea.
 »@parcel Parcelă pe hartă (Fermier 3.0)|Creionul deschide harta: Contur și Împarte, cu o singură salvare.
 »@map Teren|Strat peste satelit sau hartă; relieful se descarcă singur.
 »@map Scara hărții|O linie de 2 cm; atinge-o pentru explicație. Zoomul se oprește la 18.

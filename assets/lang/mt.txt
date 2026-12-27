@@ -2984,3 +2984,18 @@ lower ground	aktar baxx
 ↓ downhill	↓ niżla
 higher	aktar għoli
 Downloaded last: %s. It also downloads by itself when the corners change.	L-aħħar tniżżil: %s. Jitniżżel ukoll waħdu meta jinbidlu l-irkejjen.
+On the map	Fuq il-mappa
+Choose a parcel first: tap its card.	L-ewwel agħżel għalqa: agħfas il-kaxxa tagħha.
+water may gather here	hawn jista' jinġema' l-ilma
+the way the ground falls	lejn fejn tinżel l-art
+line: %s m of difference	linja: differenza ta' %s m
+line: the same height	linja: l-istess għoli
+A point about every %s m: small puddles do not show.	Punt kull madwar %s m: l-għadajjar żgħar ma jidhrux.
+Terrain legend	Leġġenda tat-terren
+Height difference in the parcel	Differenza fl-għoli fl-għalqa
+about %s m	madwar %s m
+Where water may gather	Fejn jista' jinġema' l-ilma
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Il-linja fuq il-lemin fil-mapep tal-għelieqi, taħt il-buttuni, dejjem twila 2 cm; in-numri tagħha jinbidlu maż-żum. Agħfasha biex tara xi jfisser 1 cm fuq l-iskrin fuq l-art. Il-mappa ma tkabbarx aktar minn kemm l-istampi jibqgħu ċari.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Fil-kaxxa tas-saffi, it-Terren jitqiegħed fuq is-satellita jew il-mappa: aħdar iktar baxx, oranġjo iktar għoli, il-linji bojod jgħaqqdu postijiet tal-istess għoli, il-vleġeġ juru 'l isfel u fil-postijiet immarkati jista' jibqa' l-ilma (agħfas it-twissija). Il-leġġenda tispjegahom. Ir-riliev jitniżżel waħdu; fil-paġna tal-għalqa, Terren juri l-istess stampa u jniżżlu bl-idejn.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	L-għajn fuq il-lemin ta' kull kaxxa tiftaħ l-iskrin ewlieni tal-għalqa. Għafsa x'imkien ieħor fuq il-kaxxa tkabbar il-mappa fuq l-għalqa; Koordinati, fuq il-kaxxi, mbagħad juri l-punti tagħha.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Għafsa fuq labra tkabbar l-għalqa u turi isimha. Fl-Istatistika ta' għalqa, „Fuq il-mappa“ tiftaħ din il-mappa fuqha.

@@ -1,5 +1,8 @@
-Nuværende version: v.3.012 · 27.12.2026
+Nuværende version: v.3.013 · 27.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Kortets knapper|Målestok og terrænforklaring står øverst til højre; Koordinater åbner hjørnerne.
+»@map Terræn|Billedet viser højde, hældning og hvor vand kan samle sig, med forklaring.
+»@map På kortet|I en marks statistik åbner den kortet på marken.
 »@parcel Marken på kortet (Fermier 3.0)|Blyanten åbner kortet: Kontur og Opdel, med ét Gem.
 »@map Terræn|Et lag over satellit eller kort; reliefet hentes selv.
 »@map Kortets målestok|En streg på 2 cm; tryk for forklaring. Zoom stopper ved 18.

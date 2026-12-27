@@ -202,7 +202,6 @@ final class SplitPage {
 		chips.addView(lineChip);
 		box.addView(chips, new FrameLayout.LayoutParams(-1, -2, Gravity.TOP));
 		ScaleBar scale = new ScaleBar(act, map, k.dark);
-		scale.topLimit = k.px(60);
 		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.LEFT);
 		sl.setMargins(k.px(8), 0, 0, k.px(22));
 		box.addView(scale, sl);

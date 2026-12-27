@@ -1,5 +1,8 @@
-Current version: v.3.012 · 27.12.2026
+Current version: v.3.013 · 27.12.2026
 » In short, what this version brings:
+»@parcel Map buttons|The scale and the Terrain legend are at the top right; Coordinates opens the corners.
+»@map Terrain|The picture shows height, slope and where water may gather, with a legend.
+»@map On the map|In a parcel's Statistics, opens the map on that parcel.
 »@parcel Parcel on the map (Fermier 3.0)|The pencil opens the map: Outline and Split, with one Save.
 »@map Terrain|A layer over the satellite or the map; the relief downloads by itself.
 »@map Map scale|A 2 cm line; tap it for the explanation. The zoom stops at 18.

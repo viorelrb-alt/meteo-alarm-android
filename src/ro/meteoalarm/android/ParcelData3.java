@@ -335,16 +335,39 @@ final class ParcelData3 {
 		sheet.compact = true;
 		LinearLayout c = k.col();
 		c.addView(k.text(p.name, 15, k.dim, true));
-		LinearLayout mapBox = k.col();
-		TerrainView tv = new TerrainView(a, k, t, p);
-		mapBox.addView(tv, new LinearLayout.LayoutParams(-1, k.px(210)));
-		mapBox.addView(k.text(Tr.t("Relief of about %s m a point. The arrow points downhill; the hatched places are lower than their surroundings.", "Relief de circa %s m pe punct. Săgeata arată în jos pe pantă; hașura arată locurile mai joase decât împrejurimile.").replace("%s", "" + Math.round(t.cellM)), 13, k.dim, false), k.lp(-1, -2, 6));
-		c.addView(mapBox, k.lp(-1, -2, 4));
+		// v3.013 (Viorel 27.12, mockup 4): the same picture as the Terrain layer of the map, over the satellite.
+		final MapView pic = new MapView(a);
+		pic.setDark(k.dark);
+		pic.setStyle(1);
+		pic.still = true;
+		pic.centrePin = false;
+		TerrainLayer.Item item = TerrainLayer.item(a, p.id, p.name, p.corners);
+		if (item != null) {
+			item.outline = true;
+			pic.setTerrain(java.util.Collections.singletonList(item));
+		}
+		pic.setContentDescription(Tr.t("Relief of the parcel: slope %s", "Relieful parcelei: panta %s").replace("%s", t.slopeText()));
+		pic.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int tp, int r, int b, int ol, int ot, int or, int ob) {
+				if (r - l == or - ol && b - tp == ob - ot) return;
+				pic.post(new Runnable() {
+					public void run() {
+						pic.fitCorners(p.corners, p.lat, p.lon);
+					}
+				});
+			}
+		});
+		int high = a.getResources().getDisplayMetrics().heightPixels;
+		c.addView(pic, k.lp(-1, Math.min(k.px(280), Math.round(high * 0.45f)), 6));
+		TerrainLegend legend = new TerrainLegend(a, k.dark);
+		legend.values(item);
+		c.addView(legend, k.lp(-1, -2, 8));
 		LinearLayout st = k.col();
 		st.addView(k.caps(Tr.t("What the relief says", "Ce arată relieful")));
-		st.addView(fact(Tr.t("Slope", "Pantă"), t.slopeText(), true));
+		if (item != null) st.addView(fact(Tr.t("Height difference in the parcel", "Denivelare în parcelă"), Tr.t("about %s m", "circa %s m").replace("%s", TerrainLegend.metres(item.range)), true));
+		st.addView(fact(Tr.t("Slope", "Pantă"), t.slopeText(), true), k.lp(-1, -2, 8));
 		st.addView(fact(Tr.t("Falls towards", "Coboară spre"), t.aspectText(), true), k.lp(-1, -2, 8));
-		st.addView(fact(Tr.t("Lower places", "Locuri mai joase"), t.lowText(), true), k.lp(-1, -2, 8));
+		st.addView(fact(Tr.t("Where water may gather", "Unde se poate aduna apa"), t.lowText(), true), k.lp(-1, -2, 8));
 		st.addView(k.text(Tr.t("A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.",
 				"Un punct de relief are circa 27 m, iar denivelările mici dintr-un câmp plat nu se văd în aceste date. Dacă apa băltește acolo, spui tu, în „Datele parcelei”."), 13, k.dim, false), k.lp(-1, -2, 8));
 		st.addView(k.text(Tr.t("Downloaded last: %s. It also downloads by itself when the corners change.", "Descărcat ultima oară: %s. Se descarcă și singur când muți colțurile.").replace("%s", t.when()), 13, k.dim, false), k.lp(-1, -2, 8));
@@ -782,114 +805,6 @@ final class ParcelData3 {
 				} else for (int u : q) low[u] = false;
 			}
 			lowHa = cells * cellM * cellM / 10000;
-		}
-	}
-
-	// --- The picture of the relief --------------------------------------------------------------
-
-	/** The relief as shaded squares, the parcel's outline, the arrow downhill, the lower places hatched. */
-	static final class TerrainView extends View {
-		private final UiKit k;
-		private final Terrain t;
-		private final Parcels.Parcel p;
-		private final Bitmap bmp;
-		private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
-
-		TerrainView(android.content.Context c, UiKit k, Terrain t, Parcels.Parcel p) {
-			super(c);
-			this.k = k;
-			this.t = t;
-			this.p = p;
-			bmp = Bitmap.createBitmap(t.w, t.h, Bitmap.Config.ARGB_8888);
-			float mn = 1e9f, mx = -1e9f;
-			for (float v : t.z) {
-				mn = Math.min(mn, v);
-				mx = Math.max(mx, v);
-			}
-			float span = Math.max(2f, mx - mn);
-			int[] px = new int[t.w * t.h];
-			for (int y = 0; y < t.h; y++)
-				for (int x = 0; x < t.w; x++) {
-					float e = (t.z[y * t.w + x] - mn) / span;
-					// light from the north-west: the shade from the slope
-					float dx = t.z[y * t.w + Math.min(t.w - 1, x + 1)] - t.z[y * t.w + Math.max(0, x - 1)], dy = t.z[Math.min(t.h - 1, y + 1) * t.w + x] - t.z[Math.max(0, y - 1) * t.w + x];
-					float sh = Math.max(-0.2f, Math.min(0.2f, (dx + dy) * -0.35f / (float) t.cellM * 8));
-					int r = (int) (190 + 40 * e), g = (int) (214 - 50 * e), b = (int) (150 - 40 * e);
-					r = clamp(r + (int) (sh * 160));
-					g = clamp(g + (int) (sh * 160));
-					b = clamp(b + (int) (sh * 160));
-					px[y * t.w + x] = Color.rgb(r, g, b);
-				}
-			bmp.setPixels(px, 0, t.w, 0, 0, t.w, t.h);
-			setContentDescription(Tr.t("Relief of the parcel: slope %s", "Relieful parcelei: panta %s").replace("%s", t.slopeText()));
-		}
-
-		private static int clamp(int v) {
-			return Math.max(0, Math.min(255, v));
-		}
-
-		@Override
-		protected void onDraw(Canvas c) {
-			float W = getWidth(), H = getHeight();
-			float sc = Math.min(W / t.w, H / t.h);
-			float ox = (W - t.w * sc) / 2, oy = (H - t.h * sc) / 2;
-			paint.setFilterBitmap(false);
-			c.drawBitmap(bmp, null, new android.graphics.RectF(ox, oy, ox + t.w * sc, oy + t.h * sc), paint);
-			// the lower places
-			paint.setStyle(Paint.Style.FILL);
-			paint.setColor(0x552B6CB0);
-			for (int y = 0; y < t.h; y++)
-				for (int x = 0; x < t.w; x++) if (t.low[y * t.w + x]) c.drawRect(ox + x * sc, oy + y * sc, ox + (x + 1) * sc, oy + (y + 1) * sc, paint);
-			paint.setStyle(Paint.Style.STROKE);
-			paint.setStrokeWidth(Math.max(1, sc * 0.18f));
-			paint.setColor(0xFF2B6CB0);
-			for (int y = 0; y < t.h; y++)
-				for (int x = 0; x < t.w; x++) if (t.low[y * t.w + x]) {
-					float l = ox + x * sc, tp = oy + y * sc;
-					c.drawLine(l, tp + sc, l + sc, tp, paint);
-				}
-			// the outline
-			if (p.corners != null) {
-				Path path = new Path();
-				int n = p.corners.length / 2;
-				for (int i = 0; i < n; i++) {
-					float x = ox + (float) ((p.corners[2 * i + 1] - t.lon0) / t.dLon) * sc, y = oy + (float) ((t.lat0 - p.corners[2 * i]) / t.dLat) * sc;
-					if (i == 0) path.moveTo(x, y);
-					else path.lineTo(x, y);
-				}
-				path.close();
-				paint.setStrokeWidth(5f * k.dp);
-				paint.setColor(0xCCFFFFFF);
-				c.drawPath(path, paint);
-				paint.setStrokeWidth(2.4f * k.dp);
-				paint.setColor(0xFF09090B);
-				paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 7 * k.dp, 4 * k.dp }, 0));
-				c.drawPath(path, paint);
-				paint.setPathEffect(null);
-				// the arrow: from the middle of the parcel, downhill
-				if (!Double.isNaN(t.aspect) && t.slopeMean >= 0.4) {
-					double cx = 0, cy = 0;
-					for (int i = 0; i < n; i++) {
-						cx += ox + (p.corners[2 * i + 1] - t.lon0) / t.dLon * sc;
-						cy += oy + (t.lat0 - p.corners[2 * i]) / t.dLat * sc;
-					}
-					cx /= n;
-					cy /= n;
-					double a = Math.toRadians(t.aspect), len = 18 * k.dp, dx = Math.sin(a), dy = -Math.cos(a);
-					float x1 = (float) (cx - dx * len / 2), y1 = (float) (cy - dy * len / 2), x2 = (float) (cx + dx * len / 2), y2 = (float) (cy + dy * len / 2);
-					paint.setStrokeWidth(3 * k.dp);
-					paint.setStrokeCap(Paint.Cap.ROUND);
-					c.drawLine(x1, y1, x2, y2, paint);
-					paint.setStyle(Paint.Style.FILL);
-					Path ah = new Path();
-					double bx = -dy, by = dx;
-					ah.moveTo(x2 + (float) (dx * 7 * k.dp), y2 + (float) (dy * 7 * k.dp));
-					ah.lineTo(x2 + (float) (bx * 5 * k.dp), y2 + (float) (by * 5 * k.dp));
-					ah.lineTo(x2 - (float) (bx * 5 * k.dp), y2 - (float) (by * 5 * k.dp));
-					ah.close();
-					c.drawPath(ah, paint);
-				}
-			}
 		}
 	}
 }

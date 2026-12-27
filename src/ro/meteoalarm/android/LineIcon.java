@@ -200,6 +200,14 @@ final class LineIcon extends Drawable {
 		case "chevron":
 			h.moveTo(9, 5.5f); h.lineTo(15.5f, 12); h.lineTo(9, 18.5f);
 			break;
+		case "pin": // v3.013: "Coordinates"
+			h.moveTo(12, 21);
+			h.cubicTo(12, 21, 6, 15.4f, 6, 10);
+			h.cubicTo(6, 6.7f, 8.7f, 4, 12, 4);
+			h.cubicTo(15.3f, 4, 18, 6.7f, 18, 10);
+			h.cubicTo(18, 15.4f, 12, 21, 12, 21);
+			h.addCircle(12, 10, 2.2f, Path.Direction.CW);
+			break;
 		case "chev-down": // v2.210: the hidden list of the starred towns
 			h.moveTo(5.5f, 9); h.lineTo(12, 15.5f); h.lineTo(18.5f, 9);
 			break;

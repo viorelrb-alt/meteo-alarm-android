@@ -1,5 +1,8 @@
-Versão atual: v.3.012 · 27.12.2026
+Versão atual: v.3.013 · 27.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Botões do mapa|A escala e a legenda do terreno estão em cima à direita; Coordenadas abre os cantos.
+»@map Terreno|A imagem mostra altura, declive e onde a água pode acumular-se, com legenda.
+»@map No mapa|Na estatística de uma parcela, abre o mapa nela.
 »@parcel Parcela no mapa (Fermier 3.0)|O lápis abre o mapa: Contorno e Dividir, com um só Guardar.
 »@map Terreno|Camada sobre o satélite ou o mapa; o relevo descarrega-se sozinho.
 »@map Escala do mapa|Uma linha de 2 cm; toque nela para a explicação. O zoom para no 18.

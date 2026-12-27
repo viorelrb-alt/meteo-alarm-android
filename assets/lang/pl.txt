@@ -2984,3 +2984,18 @@ lower ground	niżej
 ↓ downhill	↓ w dół
 higher	wyżej
 Downloaded last: %s. It also downloads by itself when the corners change.	Ostatnio pobrano: %s. Pobiera się też sam, gdy zmienią się rogi.
+On the map	Na mapie
+Choose a parcel first: tap its card.	Najpierw wybierz działkę: dotknij jej kafelka.
+water may gather here	tu może zbierać się woda
+the way the ground falls	w którą stronę opada teren
+line: %s m of difference	linia: %s m różnicy
+line: the same height	linia: ta sama wysokość
+A point about every %s m: small puddles do not show.	Punkt co około %s m: małych kałuż nie widać.
+Terrain legend	Legenda terenu
+Height difference in the parcel	Różnica wysokości na działce
+about %s m	około %s m
+Where water may gather	Gdzie może zbierać się woda
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Linia w prawym górnym rogu map działek, pod przyciskami, ma zawsze 2 cm; jej liczby zmieniają się przy zoomie. Dotknij jej, aby zobaczyć, ile w terenie to 1 cm na ekranie. Mapa nie przybliża bardziej, niż jej zdjęcia pozostają ostre.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	W polu warstw Teren nakłada się na satelitę lub mapę: zielony niżej, pomarańczowy wyżej, białe linie łączą miejsca o tej samej wysokości, strzałki wskazują w dół, a w zakreskowanych miejscach może stać woda (dotknij ostrzeżenia). Legenda to objaśnia. Rzeźba pobiera się sama; na stronie działki Teren pokazuje ten sam obraz i pobiera ją ręcznie.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Oko w prawym górnym rogu każdego kafelka otwiera główny ekran działki. Dotknięcie gdzie indziej przybliża mapę do działki; Współrzędne nad kafelkami pokazują wtedy jej punkty.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Dotknięcie pinezki przybliża działkę i pokazuje jej nazwę. W Statystyce działki „Na mapie“ otwiera tę mapę na niej.

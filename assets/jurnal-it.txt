@@ -1,5 +1,8 @@
-Versione attuale: v.3.012 · 27.12.2026
+Versione attuale: v.3.013 · 27.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Pulsanti della mappa|Scala e legenda del terreno sono in alto a destra; Coordinate apre gli angoli.
+»@map Terreno|L'immagine mostra quota, pendenza e dove può raccogliersi l'acqua, con legenda.
+»@map Sulla mappa|Nella statistica di un appezzamento apre la mappa su di esso.
 »@parcel Parcella sulla mappa (Fermier 3.0)|La matita apre la mappa: Contorno e Dividi, con un solo Salva.
 »@map Terreno|Un livello su satellite o mappa; il rilievo si scarica da solo.
 »@map Scala della mappa|Una linea di 2 cm; toccala per la spiegazione. Lo zoom si ferma a 18.

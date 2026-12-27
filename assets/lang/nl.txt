@@ -2984,3 +2984,18 @@ lower ground	lager
 ↓ downhill	↓ bergaf
 higher	hoger
 Downloaded last: %s. It also downloads by itself when the corners change.	Laatst gedownload: %s. Het wordt ook vanzelf gedownload als de hoeken veranderen.
+On the map	Op de kaart
+Choose a parcel first: tap its card.	Kies eerst een perceel: tik op zijn tegel.
+water may gather here	hier kan water zich verzamelen
+the way the ground falls	waarheen het terrein daalt
+line: %s m of difference	lijn: %s m verschil
+line: the same height	lijn: dezelfde hoogte
+A point about every %s m: small puddles do not show.	Een punt om de ongeveer %s m: kleine plassen zijn niet te zien.
+Terrain legend	Terreinlegenda
+Height difference in the parcel	Hoogteverschil in het perceel
+about %s m	ongeveer %s m
+Where water may gather	Waar water zich kan verzamelen
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	De lijn rechtsboven op de perceelkaarten, onder de knoppen, is altijd 2 cm lang; de getallen veranderen met het zoomen. Tik erop om te zien wat 1 cm op het scherm in het veld betekent. De kaart zoomt niet verder dan de beelden scherp blijven.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	In het lagenvak komt Terrein over de satelliet of de kaart: groen is lager, oranje hoger, de witte lijnen verbinden plaatsen met dezelfde hoogte, de pijlen wijzen omlaag en op de gearceerde plekken kan water blijven staan (tik op de waarschuwing). De legenda legt het uit. Het reliëf wordt vanzelf gedownload; op de pagina van het perceel toont Terrein hetzelfde beeld en downloadt het handmatig.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Het oog rechtsboven op elke tegel opent het hoofdscherm van het perceel. Een tik elders op de tegel zoomt de kaart op het perceel; Coördinaten, boven de tegels, toont dan de punten.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Een tik op een speld zoomt op het perceel en toont de naam. In de Statistiek van een perceel opent „Op de kaart“ deze kaart daarop.
