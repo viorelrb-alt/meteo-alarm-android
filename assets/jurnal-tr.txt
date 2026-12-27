@@ -1,5 +1,8 @@
-Geçerli sürüm: v.3.012 · 27.12.2026
+Geçerli sürüm: v.3.013 · 27.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Harita düğmeleri|Ölçek ve arazi açıklaması sağ üsttedir; Koordinatlar köşeleri açar.
+»@map Arazi|Resim yüksekliği, eğimi ve suyun birikebileceği yeri açıklamayla gösterir.
+»@map Haritada|Parsel istatistiğinde haritayı o parselde açar.
 »@parcel Haritada parsel (Fermier 3.0)|Kalem haritayı açar: Kontur ve Böl, tek Kaydet ile.
 »@map Arazi|Uydu veya harita üzerinde bir katman; kabartma kendiliğinden indirilir.
 »@map Harita ölçeği|2 cm'lik çizgi; açıklama için dokunun. Yakınlaştırma 18'de durur.

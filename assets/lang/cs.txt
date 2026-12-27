@@ -2984,3 +2984,18 @@ lower ground	níž
 ↓ downhill	↓ z kopce
 higher	výš
 Downloaded last: %s. It also downloads by itself when the corners change.	Naposledy staženo: %s. Stáhne se i sám, když se změní rohy.
+On the map	Na mapě
+Choose a parcel first: tap its card.	Nejdřív vyberte parcelu: klepněte na její kartu.
+water may gather here	zde se může hromadit voda
+the way the ground falls	kam terén klesá
+line: %s m of difference	čára: rozdíl %s m
+line: the same height	čára: stejná výška
+A point about every %s m: small puddles do not show.	Bod asi každých %s m: malé louže nejsou vidět.
+Terrain legend	Legenda terénu
+Height difference in the parcel	Převýšení na parcele
+about %s m	asi %s m
+Where water may gather	Kde se může hromadit voda
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Čára vpravo nahoře na mapách parcel, pod tlačítky, má vždy 2 cm; její čísla se mění s přiblížením. Klepnutím zjistíte, co znamená 1 cm na obrazovce v terénu. Mapa se nepřibližuje víc, než jsou její snímky ostré.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V nabídce vrstev se Terén položí přes satelit nebo mapu: zelená je níž, oranžová výš, bílé čáry spojují místa stejné výšky, šipky ukazují z kopce a na šrafovaných místech se může držet voda (klepněte na varování). Legenda to vysvětluje. Reliéf se stahuje sám; na stránce parcely tlačítko Terén ukáže stejný obrázek a stáhne ho ručně.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Oko vpravo nahoře na každé kartě otevře hlavní obrazovku parcely. Klepnutí jinde na kartu přiblíží mapu na parcelu; Souřadnice nad kartami pak ukážou její body.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Klepnutí na špendlík přiblíží parcelu a ukáže její název. Ve Statistice parcely otevře „Na mapě“ tuto mapu na ní.

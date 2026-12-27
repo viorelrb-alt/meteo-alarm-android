@@ -1,5 +1,8 @@
-Trenutačna verzija: v.3.012 · 27.12.2026
+Trenutačna verzija: v.3.013 · 27.12.2026
 » Ukratko, što donosi ova verzija:
+»@parcel Tipke karte|Mjerilo i legenda terena su gore desno; Koordinate otvaraju uglove.
+»@map Teren|Slika pokazuje visinu, nagib i gdje se može skupljati voda, s legendom.
+»@map Na karti|U statistici parcele otvara kartu na njoj.
 »@parcel Parcela na karti (Fermier 3.0)|Olovka otvara kartu: Obris i Podijeli, s jednim spremanjem.
 »@map Teren|Sloj preko satelita ili karte; reljef se preuzima sam.
 »@map Mjerilo karte|Crta od 2 cm; dodirnite je za objašnjenje. Zum staje na 18.

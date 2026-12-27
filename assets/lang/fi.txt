@@ -2984,3 +2984,18 @@ lower ground	alempana
 ↓ downhill	↓ alamäki
 higher	ylempänä
 Downloaded last: %s. It also downloads by itself when the corners change.	Viimeksi ladattu: %s. Se latautuu myös itsestään, kun kulmat muuttuvat.
+On the map	Kartalla
+Choose a parcel first: tap its card.	Valitse ensin lohko: napauta sen ruutua.
+water may gather here	tähän voi kertyä vettä
+the way the ground falls	minne maa viettää
+line: %s m of difference	viiva: %s m:n ero
+line: the same height	viiva: sama korkeus
+A point about every %s m: small puddles do not show.	Piste noin %s m välein: pienet lammikot eivät näy.
+Terrain legend	Maaston selite
+Height difference in the parcel	Korkeusero lohkolla
+about %s m	noin %s m
+Where water may gather	Minne vesi voi kertyä
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Lohkokarttojen oikeassa yläkulmassa painikkeiden alla oleva viiva on aina 2 cm pitkä; sen luvut muuttuvat zoomatessa. Napauta sitä nähdäksesi, mitä 1 cm näytöllä vastaa maastossa. Kartta ei zoomaa lähemmäs kuin kuvat pysyvät tarkkoina.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Tasoruudussa Maasto lisätään satelliitin tai kartan päälle: vihreä on matalampaa, oranssi korkeampaa, valkoiset viivat yhdistävät saman korkeuden paikat, nuolet osoittavat alamäkeen ja viivoitetuissa kohdissa vesi voi seistä (napauta varoitusta). Selite kertoo merkit. Korkeustiedot latautuvat itsestään; lohkon sivulla Maasto näyttää saman kuvan ja lataa ne käsin.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Jokaisen ruudun oikeassa yläkulmassa oleva silmä avaa lohkon päänäytön. Napautus muualle ruutuun zoomaa kartan lohkoon; ruutujen yläpuolella oleva Koordinaatit näyttää sitten sen pisteet.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Napautus nastaan zoomaa lohkoon ja näyttää sen nimen. Lohkon Tilastoissa „Kartalla“ avaa tämän kartan sen kohdalta.

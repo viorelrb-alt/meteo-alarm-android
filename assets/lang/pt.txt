@@ -2984,3 +2984,18 @@ lower ground	mais baixo
 ↓ downhill	↓ descida
 higher	mais alto
 Downloaded last: %s. It also downloads by itself when the corners change.	Última descarga: %s. Também se descarrega sozinho quando os cantos mudam.
+On the map	No mapa
+Choose a parcel first: tap its card.	Escolha primeiro uma parcela: toque no seu cartão.
+water may gather here	aqui a água pode acumular-se
+the way the ground falls	para onde o terreno desce
+line: %s m of difference	linha: %s m de diferença
+line: the same height	linha: mesma altura
+A point about every %s m: small puddles do not show.	Um ponto a cada %s m aprox.: as pequenas poças não se veem.
+Terrain legend	Legenda do terreno
+Height difference in the parcel	Desnível na parcela
+about %s m	cerca de %s m
+Where water may gather	Onde a água pode acumular-se
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	A linha em cima à direita nos mapas das parcelas, por baixo dos botões, tem sempre 2 cm; os números mudam com o zoom. Toque nela para saber quanto vale no terreno 1 cm do ecrã. O mapa não aproxima mais do que as imagens se mantêm nítidas.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Na caixa de camadas, Terreno sobrepõe-se ao satélite ou ao mapa: verde é mais baixo, laranja mais alto, as linhas brancas unem pontos à mesma altura, as setas apontam para baixo e nas zonas tracejadas a água pode ficar (toque no aviso). A legenda explica. O relevo descarrega-se sozinho; na página da parcela, Terreno mostra a mesma imagem e descarrega-o à mão.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	O olho em cima à direita de cada cartão abre o ecrã principal da parcela. Um toque noutro sítio do cartão aproxima o mapa da parcela; Coordenadas, por cima dos cartões, mostra os seus pontos.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Um toque num alfinete aproxima a parcela e mostra o nome. Na Estatística de uma parcela, «No mapa» abre este mapa nela.

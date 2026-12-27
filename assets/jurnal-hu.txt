@@ -1,5 +1,8 @@
-Jelenlegi verzió: v.3.012 · 27.12.2026
+Jelenlegi verzió: v.3.013 · 27.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel Térképgombok|A lépték és a terep jelmagyarázata jobb felül van; a Koordináták a sarkokat nyitja meg.
+»@map Terep|A kép a magasságot, a lejtést és a vízgyűlés helyét mutatja, jelmagyarázattal.
+»@map A térképen|A parcella statisztikájában megnyitja rajta a térképet.
 »@parcel Parcella a térképen (Fermier 3.0)|A ceruza megnyitja a térképet: Körvonal és Felosztás, egy mentéssel.
 »@map Terep|Réteg a műholdkép vagy a térkép felett; a domborzat magától letöltődik.
 »@map Térkép léptéke|2 cm-es vonal; érintse meg a magyarázathoz. A nagyítás 18-nál megáll.

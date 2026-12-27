@@ -2984,3 +2984,18 @@ lower ground	alacsonyabb
 ↓ downhill	↓ lejtő
 higher	magasabb
 Downloaded last: %s. It also downloads by itself when the corners change.	Utoljára letöltve: %s. Magától is letöltődik, ha a sarkok változnak.
+On the map	A térképen
+Choose a parcel first: tap its card.	Először válasszon parcellát: koppintson a kártyájára.
+water may gather here	itt összegyűlhet a víz
+the way the ground falls	merre lejt a terep
+line: %s m of difference	vonal: %s m különbség
+line: the same height	vonal: azonos magasság
+A point about every %s m: small puddles do not show.	Egy pont kb. %s m-enként: a kis tócsák nem látszanak.
+Terrain legend	Terep jelmagyarázata
+Height difference in the parcel	Szintkülönbség a parcellán
+about %s m	kb. %s m
+Where water may gather	Hol gyűlhet össze a víz
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	A parcellatérképek jobb felső részén, a gombok alatt lévő vonal mindig 2 cm hosszú; a számai a nagyítással változnak. Koppintson rá, hogy lássa, mit jelent 1 cm a képernyőn a terepen. A térkép nem nagyít tovább, mint ameddig a képei élesek.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	A rétegek dobozában a Terep a műholdkép vagy a térkép fölé kerül: a zöld alacsonyabb, a narancs magasabb, a fehér vonalak az azonos magasságú helyeket kötik össze, a nyilak lefelé mutatnak, a vonalkázott helyeken megállhat a víz (koppintson a figyelmeztetésre). A jelmagyarázat elmagyarázza. A domborzat magától letöltődik; a parcella oldalán a Terep ugyanezt a képet mutatja, és kézzel letölti.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	A kártyák jobb felső sarkában lévő szem a parcella főképernyőjét nyitja meg. A kártya máshol való érintése a parcellára nagyít; a kártyák fölötti Koordináták ezután a pontjait mutatja.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Egy tűre koppintva a parcellára nagyít és megmutatja a nevét. A parcella Statisztikájában „A térképen“ ezt a térképet nyitja meg rajta.

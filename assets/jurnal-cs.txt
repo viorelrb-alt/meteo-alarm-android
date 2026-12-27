@@ -1,5 +1,8 @@
-Současná verze: v.3.012 · 27.12.2026
+Současná verze: v.3.013 · 27.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Tlačítka mapy|Měřítko a legenda terénu jsou vpravo nahoře; Souřadnice otevřou rohy.
+»@map Terén|Obrázek ukazuje výšku, sklon a kde se může hromadit voda, s legendou.
+»@map Na mapě|Ve statistice parcely otevře mapu na ní.
 »@parcel Parcela na mapě (Fermier 3.0)|Tužka otevře mapu: Obrys a Rozdělit, s jedním uložením.
 »@map Terén|Vrstva přes satelit nebo mapu; reliéf se stahuje sám.
 »@map Měřítko mapy|Čára 2 cm; klepnutím zobrazíte vysvětlení. Přiblížení končí na 18.

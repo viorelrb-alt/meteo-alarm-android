@@ -2984,3 +2984,18 @@ lower ground	tiefer
 ↓ downhill	↓ bergab
 higher	höher
 Downloaded last: %s. It also downloads by itself when the corners change.	Zuletzt geladen: %s. Es lädt sich auch von selbst, wenn sich die Ecken ändern.
+On the map	Auf der Karte
+Choose a parcel first: tap its card.	Wählen Sie zuerst eine Parzelle: tippen Sie auf ihre Kachel.
+water may gather here	hier kann sich Wasser sammeln
+the way the ground falls	wohin das Gelände abfällt
+line: %s m of difference	Linie: %s m Unterschied
+line: the same height	Linie: gleiche Höhe
+A point about every %s m: small puddles do not show.	Ein Punkt etwa alle %s m: kleine Pfützen sieht man nicht.
+Terrain legend	Geländelegende
+Height difference in the parcel	Höhenunterschied in der Parzelle
+about %s m	etwa %s m
+Where water may gather	Wo sich Wasser sammeln kann
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Die Linie oben rechts auf den Parzellenkarten, unter den Tasten, ist immer 2 cm lang; ihre Zahlen ändern sich mit dem Zoom. Tippen Sie darauf, um zu lesen, was 1 cm auf dem Bildschirm im Gelände bedeutet. Die Karte zoomt nicht näher, als ihre Bilder scharf bleiben.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Im Ebenenfeld legt sich Gelände über Satellit oder Karte: Grün ist tiefer, Orange höher, die weißen Linien verbinden Orte gleicher Höhe, die Pfeile zeigen bergab, und auf schraffierten Stellen kann Wasser stehen (tippen Sie auf die Warnung). Die Legende erklärt es. Das Relief lädt sich selbst; auf der Seite der Parzelle zeigt „Gelände“ dasselbe Bild und lädt es von Hand.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Das Auge oben rechts auf jeder Kachel öffnet den Hauptbildschirm der Parzelle. Ein Tipp anderswo auf die Kachel zoomt die Karte auf die Parzelle; „Koordinaten“ über den Kacheln zeigt dann ihre Punkte.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Ein Tipp auf eine Nadel zoomt auf die Parzelle und zeigt ihren Namen. In der Statistik einer Parzelle öffnet „Auf der Karte“ diese Karte bei ihr.

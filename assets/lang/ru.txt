@@ -2918,3 +2918,18 @@ lower ground	ниже
 ↓ downhill	↓ вниз
 higher	выше
 Downloaded last: %s. It also downloads by itself when the corners change.	Последняя загрузка: %s. Он загружается и сам, когда меняются углы.
+On the map	На карте
+Choose a parcel first: tap its card.	Сначала выберите участок: коснитесь его карточки.
+water may gather here	здесь может скапливаться вода
+the way the ground falls	куда понижается местность
+line: %s m of difference	линия: разница %s м
+line: the same height	линия: одна высота
+A point about every %s m: small puddles do not show.	Точка примерно каждые %s м: мелкие лужи не видны.
+Terrain legend	Легенда рельефа
+Height difference in the parcel	Перепад высот на участке
+about %s m	около %s м
+Where water may gather	Где может скапливаться вода
+The line at the top right of the parcel maps, under the buttons, is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Линия вверху справа на картах участков, под кнопками, всегда длиной 2 см; цифры меняются при масштабировании. Коснитесь её, чтобы узнать, сколько на местности 1 см экрана. Карта не приближается сильнее, чем снимки остаются чёткими.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	В блоке слоёв «Рельеф» накладывается на спутник или карту: зелёное ниже, оранжевое выше, белые линии соединяют точки одной высоты, стрелки показывают вниз, а в заштрихованных местах может стоять вода (коснитесь предупреждения). Легенда это объясняет. Рельеф загружается сам; на странице участка «Рельеф» показывает ту же картинку и загружает вручную.
+The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Глаз вверху справа на каждой карточке открывает главный экран участка. Касание в другом месте карточки приближает карту к участку; «Координаты» над карточками показывают его точки.
+A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Касание метки приближает участок и показывает название. В статистике участка «На карте» открывает эту карту на нём.

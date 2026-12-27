@@ -1,5 +1,8 @@
-Version actuelle : v.3.012 · 27.12.2026
+Version actuelle : v.3.013 · 27.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Boutons de la carte|L'échelle et la légende du terrain sont en haut à droite ; Coordonnées ouvre les angles.
+»@map Terrain|L'image montre hauteur, pente et où l'eau peut s'accumuler, avec une légende.
+»@map Sur la carte|Dans les statistiques d'une parcelle, ouvre la carte sur elle.
 »@parcel Parcelle sur la carte (Fermier 3.0)|Le crayon ouvre la carte : Contour et Diviser, avec un seul Enregistrer.
 »@map Terrain|Une couche sur le satellite ou la carte ; le relief se télécharge seul.
 »@map Échelle de la carte|Une ligne de 2 cm ; touchez-la pour l'explication. Le zoom s'arrête à 18.

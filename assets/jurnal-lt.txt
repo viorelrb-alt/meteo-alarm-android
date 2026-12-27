@@ -1,5 +1,8 @@
-Dabartinė versija: v.3.012 · 27.12.2026
+Dabartinė versija: v.3.013 · 27.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Žemėlapio mygtukai|Mastelis ir reljefo legenda yra viršuje dešinėje; Koordinatės atveria kampus.
+»@map Reljefas|Vaizdas rodo aukštį, nuolydį ir kur gali kauptis vanduo, su legenda.
+»@map Žemėlapyje|Sklypo statistikoje atveria žemėlapį ties juo.
 »@parcel Sklypas žemėlapyje (Fermier 3.0)|Pieštukas atveria žemėlapį: Kontūras ir Padalyti, su vienu išsaugojimu.
 »@map Reljefas|Sluoksnis ant palydovo vaizdo ar žemėlapio; reljefas atsisiunčia pats.
 »@map Žemėlapio mastelis|2 cm linija; palieskite paaiškinimui. Priartinimas sustoja ties 18.

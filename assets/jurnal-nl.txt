@@ -1,5 +1,8 @@
-Huidige versie: v.3.012 · 27.12.2026
+Huidige versie: v.3.013 · 27.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Kaartknoppen|Schaal en terreinlegenda staan rechtsboven; Coördinaten opent de hoeken.
+»@map Terrein|Het beeld toont hoogte, helling en waar water zich kan verzamelen, met legenda.
+»@map Op de kaart|In de statistiek van een perceel opent het de kaart daarop.
 »@parcel Perceel op de kaart (Fermier 3.0)|Het potlood opent de kaart: Contour en Splitsen, met één keer Opslaan.
 »@map Terrein|Een laag over satelliet of kaart; het reliëf wordt vanzelf gedownload.
 »@map Kaartschaal|Een lijn van 2 cm; tik erop voor uitleg. De zoom stopt op 18.
