@@ -1,5 +1,6 @@
-Current version: v.3.012 · 27.12.2026
+Current version: v.3.020 · 27.12.2026
 » In short, what this version brings:
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel Parcel on the map (Fermier 3.0)|The pencil opens the map: Outline and Split, with one Save.
 »@map Terrain|A layer over the satellite or the map; the relief downloads by itself.
 »@map Map scale|A 2 cm line; tap it for the explanation. The zoom stops at 18.

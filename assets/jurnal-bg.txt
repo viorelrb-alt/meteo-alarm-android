@@ -1,5 +1,6 @@
-Текуща версия: v.3.012 · 27.12.2026
+Текуща версия: v.3.020 · 27.12.2026
 » Накратко, какво носи тази версия:
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel Парцел на картата (Fermier 3.0)|Моливът отваря картата: Контур и Раздели, с едно запазване.
 »@map Терен|Слой върху сателита или картата; релефът се изтегля сам.
 »@map Мащаб на картата|Линия от 2 cm; докоснете я за обяснение. Увеличението спира на 18.

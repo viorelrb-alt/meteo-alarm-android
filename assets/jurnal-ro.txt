@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.012 · 27.12.2026
+Versiunea curentă: v.3.020 · 27.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Fermier 3.0, faza 2|Pagină nouă cu patru file: Azi, Jurnal, Producție, Istoric. Azi arată ce e de făcut pe parcele; Stropit, Semănat, Recoltat se notează în 2-3 atingeri, cu Anulează după salvare.
 »@parcel Parcelă pe hartă (Fermier 3.0)|Creionul deschide harta: Contur și Împarte, cu o singură salvare.
 »@map Teren|Strat peste satelit sau hartă; relieful se descarcă singur.
 »@map Scara hărții|O linie de 2 cm; atinge-o pentru explicație. Zoomul se oprește la 18.

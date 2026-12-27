@@ -1,5 +1,6 @@
-Nuvarande version: v.3.012 · 27.12.2026
+Nuvarande version: v.3.020 · 27.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel Skiftet på kartan (Fermier 3.0)|Pennan öppnar kartan: Kontur och Dela, med ett Spara.
 »@map Terräng|Ett lager över satellit eller karta; reliefen hämtas själv.
 »@map Kartans skala|En linje på 2 cm; tryck för förklaring. Zoomen stannar på 18.

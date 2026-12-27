@@ -1,5 +1,6 @@
-Současná verze: v.3.012 · 27.12.2026
+Současná verze: v.3.020 · 27.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel Parcela na mapě (Fermier 3.0)|Tužka otevře mapu: Obrys a Rozdělit, s jedním uložením.
 »@map Terén|Vrstva přes satelit nebo mapu; reliéf se stahuje sám.
 »@map Měřítko mapy|Čára 2 cm; klepnutím zobrazíte vysvětlení. Přiblížení končí na 18.

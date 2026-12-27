@@ -1,5 +1,6 @@
-Huidige versie: v.3.012 · 27.12.2026
+Huidige versie: v.3.020 · 27.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel Perceel op de kaart (Fermier 3.0)|Het potlood opent de kaart: Contour en Splitsen, met één keer Opslaan.
 »@map Terrein|Een laag over satelliet of kaart; het reliëf wordt vanzelf gedownload.
 »@map Kaartschaal|Een lijn van 2 cm; tik erop voor uitleg. De zoom stopt op 18.

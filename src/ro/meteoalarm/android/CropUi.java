@@ -97,6 +97,12 @@ final class CropUi {
 		return Double.isNaN(v) ? "" : String.format(Locale.ROOT, "%.2f", v).replace('.', ',') + " ha";
 	}
 
+	/** v3.020: the parcel's data window, from the Fermier 3.0 page. */
+	void parcelData(Parcels.Parcel p, FrameLayout rt) {
+		if (pd3 == null) pd3 = new ParcelData3(a, k);
+		pd3.data(p, rt);
+	}
+
 	/** v3.010: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
 	private View f3Row(final Parcels.Parcel p, final FrameLayout rt) {
 		if (pd3 == null) pd3 = new ParcelData3(a, k);
@@ -1597,6 +1603,165 @@ final class CropUi {
 			right.addView(ch, k.lp(-1, -2, 0));
 		}
 		r.addView(right, new LinearLayout.LayoutParams(0, -2, 1f));
+		return r;
+	}
+
+	// --- v3.020 (Fermier 3.0, faza 2): notes made in a few taps from the "Today" page --------------
+
+	/** The page that holds the sheets (the sheets open over it). */
+	void attach(FrameLayout r) {
+		root = r;
+	}
+
+	/** The last treatment of PRODUCT on parcel P (any product when PRODUCT is empty); null when there is none. */
+	Crops.Ev lastTreat(Parcels.Parcel p, String product) {
+		List<Crops.Ev> evs = CropStore.events(a, p.id);
+		for (int i = evs.size() - 1; i >= 0; i--) {
+			Crops.Ev e = evs.get(i);
+			if (e.kind.equals(Crops.TREAT) && (product == null || product.length() == 0 || e.get("product").equals(product))) return e;
+		}
+		return null;
+	}
+
+	/** Writes a treatment of PRODUCT now on the whole parcel P: the dose, type, substance and pause as last time; the weather of that hour. */
+	Runnable quickTreat(final Parcels.Parcel p, String product) {
+		Crops.Ev last = lastTreat(p, product);
+		Crops.Ev e = CropStore.ev(Crops.TREAT, "");
+		e.put("product", product);
+		if (last != null) for (String key : new String[] { "subst", "type", "dose", "unit", "phi" }) if (last.get(key).length() > 0) e.put(key, last.get(key));
+		int hi = sprayHour(p, e.date, e.time);
+		if (hi >= 0) sprayValues(Parcels.data(a, p.id), hi, e);
+		CropStore.used(a, product);
+		CropStore.add(a, p.id, e);
+		Log.i(a, "FERMIER", "înregistrare nouă (notare rapidă) pe " + p.name + ": tratament " + product);
+		final long at = e.at;
+		return new Runnable() {
+			public void run() {
+				CropStore.delete(a, p.id, at);
+				Log.i(a, "FERMIER", "notare rapidă anulată pe " + p.name + ": tratament");
+			}
+		};
+	}
+
+	/** Sowing of subparcel I today (its crop as planned): the date goes into the state and into the log. */
+	Runnable quickSow(final Parcels.Parcel p, final int i) {
+		Crops.State st = CropStore.state(a, p);
+		if (i >= st.subs.size()) return null;
+		Crops.Sub u = st.subs.get(i);
+		if (u.crop.length() == 0) return null;
+		final String was = u.sow;
+		u.sow = today();
+		u.seen = -1;
+		u.seenOn = "";
+		u.askAfter = "";
+		Crops.Ev e = CropStore.ev(Crops.SOW, st.split() ? String.valueOf(u.code) : "");
+		e.date = u.sow;
+		e.put("crop", u.crop).put("type", String.valueOf(u.ctype)).put("variety", u.variety);
+		CropStore.add(a, p.id, e);
+		CropStore.save(a, p, st);
+		Log.i(a, "FERMIER", "înregistrare nouă (notare rapidă) pe " + p.name + ": semănat " + u.crop);
+		final long at = e.at;
+		return new Runnable() {
+			public void run() {
+				CropStore.delete(a, p.id, at);
+				Crops.State q = CropStore.state(a, p);
+				if (i < q.subs.size()) {
+					q.subs.get(i).sow = was;
+					q.subs.get(i).seen = -1;
+					q.subs.get(i).seenOn = "";
+					CropStore.save(a, p, q);
+				}
+				Log.i(a, "FERMIER", "notare rapidă anulată pe " + p.name + ": semănat");
+			}
+		};
+	}
+
+	/** What a parcel needs today (v3.020): the "Today" line and the tasks the page of Fermier 3.0 turns into buttons. */
+	static final class Day {
+		ParcelToday t;
+		/** The crop to harvest (sub index, -1 none) with the day the ripening was estimated from. */
+		int ripe = -1;
+		String ripeFrom = "";
+		/** The crop to sow (sub index, -1 none) and whether its date is today. */
+		int sow = -1;
+		boolean sowToday;
+		/** Spraying: -1 unknown, 0 a good window, 1 only with care, 2 no window; its hours; the fungal risk in percent (0 none). */
+		int spray = -1, risk;
+		String hours = "";
+		String disease = "";
+	}
+
+	Day day(Parcels.Parcel p) {
+		Crops.State st = CropStore.state(a, p);
+		Farm.Data w = Parcels.data(a, p.id);
+		Day r = new Day();
+		String today = today();
+		int one = st.split() ? -1 : 0, probe = Math.max(0, one);
+		String dis = null;
+		Agro.Crop rule = null;
+		boolean mixed = false;
+		if (one >= 0) {
+			dis = disease(p, st, 0);
+			if (dis != null) rule = st.subs.get(0).crop();
+		} else for (int j = 0; j < st.subs.size(); j++) {
+			String o = disease(p, st, j);
+			if (o != null) {
+				dis = dis == null || dis.equals(o) ? o : anyDisease();
+				Agro.Crop c = st.subs.get(j).crop();
+				if (c == null || rule != null && !rule.key.equals(c.key)) mixed = true;
+				else rule = c;
+			}
+		}
+		if (mixed) rule = null;
+		String where = one >= 0 ? "" : "";
+		String until = phiUntil(p, st, probe);
+		double irrig = CropStore.irrigated(a, p.id, null, Agro.plus(today, -6));
+		boolean clk12 = Region.clk12(a, Cities.City.fromKey(Fetcher.prefs(a).getString("city", "")));
+		int now = w == null ? -1 : w.nowIndex(Calendar.getInstance());
+		r.t = ParcelToday.of(w, now, today, dis, rule, irrig, until.length() > 0 ? dMon(until) : "", clk12);
+		Agro.Days days = CropStore.days(a, p.id);
+		for (int i = 0; i < st.subs.size() && r.ripe < 0; i++) {
+			Crops.Sub s = st.subs.get(i);
+			Agro.Crop c = s.crop();
+			if (c == null) continue;
+			String est = Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat);
+			if (Crops.harvestDue(s, est, today)) {
+				r.ripe = i;
+				r.ripeFrom = s.harvestSet.length() == 10 ? s.harvestSet : est;
+			}
+		}
+		List<Crops.Ev> evs = CropStore.events(a, p.id);
+		for (int i = 0; i < st.subs.size() && r.sow < 0; i++) {
+			Crops.Sub u = st.subs.get(i);
+			if (u.crop.length() == 0 || r.ripe == i) continue;
+			String wh = st.split() ? String.valueOf(u.code) : "";
+			boolean done = false;
+			for (Crops.Ev e : evs) if (e.kind.equals(Crops.SOW) && e.date.equals(today) && (e.where.equals(wh) || e.where.length() == 0 && wh.length() == 0)) done = true;
+			boolean ended = false;
+			for (Crops.Ev e : evs) if (Crops.ends(e) && (e.where.length() == 0 || e.where.equals(wh)) && e.date.compareTo(u.sow.length() == 10 ? u.sow : "0000") >= 0 && u.sow.length() == 10) ended = true;
+			if (u.sow.length() == 0 || u.sow.equals(today) && !done && !ended) {
+				r.sow = i;
+				r.sowToday = u.sow.equals(today);
+			}
+		}
+		r.disease = dis == null ? "" : dis;
+		if (w != null && now >= 0 && w.has(now) && w.size() - now >= 6) {
+			boolean known = false;
+			for (int j = now; j < Math.min(w.size(), now + 24) && !known; j++) known = Agro.score(w, j) >= 0;
+			if (known) {
+				int[] win = Agro.window(w, now, 24);
+				if (win == null) r.spray = 2;
+				else {
+					r.spray = Agro.level(win[2]) == 0 ? 0 : 1;
+					int end = Math.min(w.size() - 1, win[1]);
+					boolean later = !w.dateOf(win[0]).equals(today);
+					if (win[1] - win[0] >= 23) r.hours = Tr.t("in the next 24 h", "în următoarele 24 h");
+					else r.hours = (later ? Tr.t("tomorrow ", "mâine ") : "") + ro.meteoalarm.android.core.Texts.clock(w.hourOf(win[0]), clk12) + "–"
+							+ (w.dateOf(end).equals(w.dateOf(win[0])) || later ? "" : Tr.t("tomorrow ", "mâine ")) + ro.meteoalarm.android.core.Texts.clock(Agro.windowEnd(w, win), clk12);
+				}
+			}
+			if (dis != null) r.risk = Agro.diseasePct(rule, w, now, 48, Agro.fungalRun(w, now, 48));
+		}
 		return r;
 	}
 }

@@ -1,5 +1,6 @@
-Version actuelle : v.3.012 · 27.12.2026
+Version actuelle : v.3.020 · 27.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Today shows what to do per parcel; spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel Parcelle sur la carte (Fermier 3.0)|Le crayon ouvre la carte : Contour et Diviser, avec un seul Enregistrer.
 »@map Terrain|Une couche sur le satellite ou la carte ; le relief se télécharge seul.
 »@map Échelle de la carte|Une ligne de 2 cm ; touchez-la pour l'explication. Le zoom s'arrête à 18.
