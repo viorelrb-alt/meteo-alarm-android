@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I lagerrutan läggs Terräng över satelliten eller kartan: grönt är lägre, orange högre, de vita linjerna binder ihop platser på samma höjd, pilarna pekar nedåt och på de streckade ställena kan vatten bli stående (tryck på varningen). Förklaringen visar. Reliefen hämtas av sig själv; på skiftets sida visar Terräng samma bild och hämtar den för hand.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Ögat uppe till höger på varje ruta öppnar skiftets huvudskärm. Ett tryck någon annanstans på rutan zoomar kartan till skiftet; Koordinater ovanför rutorna visar sedan punkterna.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Ett tryck på en nål zoomar till skiftet och visar namnet. I ett skiftes Statistik öppnar „På kartan“ den här kartan på det.
+Parcel terrain	Skiftets terräng
+Height difference	Höjdskillnad
+Source of the data	Datakälla
+estimated from the relief	uppskattat från terrängen
+water may gather here (also hatched, for black and white)	här kan vatten samlas (även skrafferat, för svartvitt)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Uppskattat från terrängen: en punkt ungefär var %s m. Små vattenpölar på en plan åker syns inte.

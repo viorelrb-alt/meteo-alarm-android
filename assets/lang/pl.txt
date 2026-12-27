@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	W polu warstw Teren nakłada się na satelitę lub mapę: zielony niżej, pomarańczowy wyżej, białe linie łączą miejsca o tej samej wysokości, strzałki wskazują w dół, a w zakreskowanych miejscach może stać woda (dotknij ostrzeżenia). Legenda to objaśnia. Rzeźba pobiera się sama; na stronie działki Teren pokazuje ten sam obraz i pobiera ją ręcznie.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Oko w prawym górnym rogu każdego kafelka otwiera główny ekran działki. Dotknięcie gdzie indziej przybliża mapę do działki; Współrzędne nad kafelkami pokazują wtedy jej punkty.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Dotknięcie pinezki przybliża działkę i pokazuje jej nazwę. W Statystyce działki „Na mapie“ otwiera tę mapę na niej.
+Parcel terrain	Teren działki
+Height difference	Różnica wysokości
+Source of the data	Źródło danych
+estimated from the relief	oszacowano z rzeźby terenu
+water may gather here (also hatched, for black and white)	tu może gromadzić się woda (także kreskowane, do druku czarno-białego)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Oszacowano z rzeźby terenu: jeden punkt mniej więcej co %s m. Małe kałuże na płaskim polu nie są widoczne.

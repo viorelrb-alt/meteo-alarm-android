@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	В кутията със слоеве „Терен“ се слага върху сателита или картата: зеленото е по-ниско, оранжевото по-високо, белите линии свързват места с еднаква височина, стрелките сочат надолу, а в щрихованите места може да се задържа вода (докоснете предупреждението). Легендата ги обяснява. Релефът се изтегля сам; на страницата на парцела „Терен“ показва същата картина и го изтегля ръчно.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Окото горе вдясно на всяка плочка отваря главния екран на парцела. Докосване другаде по плочката приближава картата до парцела; „Координати“ над плочките показва точките му.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Докосване на игла приближава парцела и показва името му. В „Статистика“ на парцел „На картата“ отваря тази карта върху него.
+Parcel terrain	Терен на парцела
+Height difference	Разлика във височината
+Source of the data	Източник на данните
+estimated from the relief	изчислено от релефа
+water may gather here (also hatched, for black and white)	тук може да се събира вода (и с щриховка, за черно-бяло)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Изчислено от релефа: една точка на около %s м. Малките локви в равно поле не се виждат.

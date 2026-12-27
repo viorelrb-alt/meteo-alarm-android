@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	У блоці шарів «Рельєф» накладається на супутник або карту: зелене нижче, помаранчеве вище, білі лінії з'єднують точки однакової висоти, стрілки показують униз, а в заштрихованих місцях може стояти вода (торкніться попередження). Легенда це пояснює. Рельєф завантажується сам; на сторінці ділянки «Рельєф» показує ту саму картинку й завантажує вручну.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Око вгорі праворуч на кожній картці відкриває головний екран ділянки. Дотик в іншому місці картки наближає карту до ділянки; «Координати» над картками показують її точки.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Дотик до мітки наближає ділянку й показує назву. У статистиці ділянки «На карті» відкриває цю карту на ній.
+Parcel terrain	Рельєф ділянки
+Height difference	Перепад висот
+Source of the data	Джерело даних
+estimated from the relief	оцінка за рельєфом
+water may gather here (also hatched, for black and white)	тут може збиратися вода (також штрихування, для чорно-білого друку)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Оцінка за рельєфом: одна точка приблизно через кожні %s м. Невеликі калюжі на рівному полі не видно.

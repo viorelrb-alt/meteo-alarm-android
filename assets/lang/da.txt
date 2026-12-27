@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I lagboksen lægges Terræn over satellit eller kort: grønt er lavere, orange højere, de hvide linjer forbinder steder i samme højde, pilene peger nedad, og på de skraverede steder kan vand stå (tryk på advarslen). Forklaringen viser det. Relieffet hentes selv; på markens side viser Terræn samme billede og henter det manuelt.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Øjet øverst til højre på hvert felt åbner markens hovedskærm. Et tryk andetsteds på feltet zoomer kortet ind på marken; Koordinater over felterne viser derefter punkterne.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Et tryk på en nål zoomer på marken og viser navnet. I en marks Statistik åbner „På kortet“ dette kort på den.
+Parcel terrain	Markens terræn
+Height difference	Højdeforskel
+Source of the data	Datakilde
+estimated from the relief	anslået ud fra terrænet
+water may gather here (also hatched, for black and white)	her kan vandet samle sig (også skraveret, til sort-hvid)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Anslået ud fra terrænet: et punkt omkring hver %s m. Små vandpytter på en flad mark ses ikke.

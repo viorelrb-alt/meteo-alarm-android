@@ -1,5 +1,6 @@
-Trenutna različica: v.3.013 · 27.12.2026
+Trenutna različica: v.3.014 · 27.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel PDF s terenom|PDF parcele ima na vrhu razdelek »Teren parcele«: relief v barvi, sever, merilo in številke.
 »@parcel Gumbi zemljevida|Merilo in legenda terena sta zgoraj desno; Koordinate odprejo vogale.
 »@map Teren|Slika kaže višino, naklon in kje se lahko nabira voda, z legendo.
 »@map Na zemljevidu|V statistiki parcele odpre zemljevid na njej.

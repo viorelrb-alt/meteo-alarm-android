@@ -241,6 +241,15 @@ final class StatsExport {
 		para(info(), t, 9.5f, W - 2 * M, M);
 		para(made(), t, 8, W - 2 * M, M);
 		for (String g : gddLines()) para(g, t, 8, W - 2 * M, M);
+		// v3.014: the relief of the parcel, in colour, near the top (Fermier 3.0)
+		if (PdfTerrain.has(ctx, s.p)) {
+			y += 8;
+			room(345);
+			y += PdfTerrain.draw(ctx, s.p, c, M, y, W - 2 * M, t, b, l);
+			t.setColor(0xFF000000);
+			b.setColor(0xFF000000);
+			l.setStyle(Paint.Style.FILL);
+		}
 		history(); // at the top: what happened to the crops
 		y += 8;
 		float kw = 250;

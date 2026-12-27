@@ -1,5 +1,6 @@
-Nuvarande version: v.3.013 · 27.12.2026
+Nuvarande version: v.3.014 · 27.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel PDF med terräng|Skiftets PDF har överst avsnittet ”Skiftets terräng”: relief i färg, norr, skala och siffror.
 »@parcel Kartknappar|Skalan och terrängförklaringen finns uppe till höger; Koordinater öppnar hörnen.
 »@map Terräng|Bilden visar höjd, lutning och var vatten kan samlas, med förklaring.
 »@map På kartan|I ett skiftes statistik öppnar den kartan på det.

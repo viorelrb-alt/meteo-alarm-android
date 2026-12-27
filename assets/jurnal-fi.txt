@@ -1,5 +1,6 @@
-Nykyinen versio: v.3.013 · 27.12.2026
+Nykyinen versio: v.3.014 · 27.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel PDF maastolla|Lohkon PDF:n alussa on osio ”Lohkon maasto”: väreillä näytetty maasto, pohjoinen, mittakaava ja luvut.
 »@parcel Kartan painikkeet|Mittakaava ja maaston selite ovat oikealla ylhäällä; Koordinaatit avaa kulmat.
 »@map Maasto|Kuva näyttää korkeuden, kaltevuuden ja veden kertymäpaikat selitteineen.
 »@map Kartalla|Lohkon tilastoissa avaa kartan lohkon kohdalta.

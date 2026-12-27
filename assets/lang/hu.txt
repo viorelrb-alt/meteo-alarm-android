@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	A rétegek dobozában a Terep a műholdkép vagy a térkép fölé kerül: a zöld alacsonyabb, a narancs magasabb, a fehér vonalak az azonos magasságú helyeket kötik össze, a nyilak lefelé mutatnak, a vonalkázott helyeken megállhat a víz (koppintson a figyelmeztetésre). A jelmagyarázat elmagyarázza. A domborzat magától letöltődik; a parcella oldalán a Terep ugyanezt a képet mutatja, és kézzel letölti.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	A kártyák jobb felső sarkában lévő szem a parcella főképernyőjét nyitja meg. A kártya máshol való érintése a parcellára nagyít; a kártyák fölötti Koordináták ezután a pontjait mutatja.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Egy tűre koppintva a parcellára nagyít és megmutatja a nevét. A parcella Statisztikájában „A térképen“ ezt a térképet nyitja meg rajta.
+Parcel terrain	A parcella terepe
+Height difference	Szintkülönbség
+Source of the data	Az adatok forrása
+estimated from the relief	a domborzatból becsülve
+water may gather here (also hatched, for black and white)	itt gyűlhet össze a víz (vonalkázva is, fekete-fehér nyomtatáshoz)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	A domborzatból becsülve: egy pont körülbelül %s m-enként. A sík földön a kis pocsolyák nem látszanak.

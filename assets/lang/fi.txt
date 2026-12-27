@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Tasoruudussa Maasto lisätään satelliitin tai kartan päälle: vihreä on matalampaa, oranssi korkeampaa, valkoiset viivat yhdistävät saman korkeuden paikat, nuolet osoittavat alamäkeen ja viivoitetuissa kohdissa vesi voi seistä (napauta varoitusta). Selite kertoo merkit. Korkeustiedot latautuvat itsestään; lohkon sivulla Maasto näyttää saman kuvan ja lataa ne käsin.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Jokaisen ruudun oikeassa yläkulmassa oleva silmä avaa lohkon päänäytön. Napautus muualle ruutuun zoomaa kartan lohkoon; ruutujen yläpuolella oleva Koordinaatit näyttää sitten sen pisteet.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Napautus nastaan zoomaa lohkoon ja näyttää sen nimen. Lohkon Tilastoissa „Kartalla“ avaa tämän kartan sen kohdalta.
+Parcel terrain	Lohkon maasto
+Height difference	Korkeusero
+Source of the data	Tietojen lähde
+estimated from the relief	arvio maastosta
+water may gather here (also hatched, for black and white)	tähän voi kertyä vettä (myös viivoitettu, mustavalkoista varten)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Arvio maastosta: yksi piste noin %s m välein. Pienet lätäköt tasaisella pellolla eivät näy.

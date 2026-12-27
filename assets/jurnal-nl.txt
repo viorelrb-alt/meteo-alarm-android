@@ -1,5 +1,6 @@
-Huidige versie: v.3.013 · 27.12.2026
+Huidige versie: v.3.014 · 27.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel PDF met terrein|De pdf van het perceel heeft bovenaan het onderdeel „Terrein van het perceel”: reliëf in kleur, noorden, schaal en cijfers.
 »@parcel Kaartknoppen|Schaal en terreinlegenda staan rechtsboven; Coördinaten opent de hoeken.
 »@map Terrein|Het beeld toont hoogte, helling en waar water zich kan verzamelen, met legenda.
 »@map Op de kaart|In de statistiek van een perceel opent het de kaart daarop.

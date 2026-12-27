@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Kihtide kastis läheb Maastik satelliidi või kaardi peale: roheline on madalam, oranž kõrgem, valged jooned ühendavad sama kõrgusega kohti, nooled näitavad allamäge ja viirutatud kohtades võib vesi seista (puuduta hoiatust). Seletus selgitab neid. Reljeef laaditakse ise alla; põllu lehel näitab Maastik sama pilti ja laadib selle käsitsi.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Iga ruudu paremas ülanurgas olev silm avab põllu põhiekraani. Puudutus mujal ruudul suumib kaardi põllule; ruutude kohal olev Koordinaadid näitab seejärel selle punkte.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Puudutus nõelale suumib põllule ja näitab selle nime. Põllu Statistikas avab „Kaardil“ selle kaardi sellel põllul.
+Parcel terrain	Põllu maastik
+Height difference	Kõrguste vahe
+Source of the data	Andmete allikas
+estimated from the relief	hinnatud reljeefi põhjal
+water may gather here (also hatched, for black and white)	siia võib koguneda vett (ka viirutatud, mustvalgeks)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Hinnatud reljeefi põhjal: üks punkt ligikaudu iga %s m järel. Väikesed lombid tasasel põllul ei paista.

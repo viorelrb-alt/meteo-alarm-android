@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Sluoksnių langelyje Reljefas uždedamas ant palydovo ar žemėlapio: žalia žemiau, oranžinė aukščiau, baltos linijos jungia to paties aukščio vietas, rodyklės rodo žemyn, o brūkšniuotose vietose gali laikytis vanduo (palieskite įspėjimą). Legenda paaiškina. Reljefas atsisiunčia pats; sklypo puslapyje Reljefas rodo tą patį vaizdą ir atsisiunčia rankiniu būdu.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Akis kiekvienos kortelės viršuje dešinėje atveria pagrindinį sklypo ekraną. Palietus kortelę kitur žemėlapis priartinamas prie sklypo; virš kortelių esantis mygtukas Koordinatės parodo jo taškus.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Palietus smeigtuką priartinamas sklypas ir parodomas jo pavadinimas. Sklypo Statistikoje „Žemėlapyje“ atveria šį žemėlapį ties juo.
+Parcel terrain	Sklypo reljefas
+Height difference	Aukščių skirtumas
+Source of the data	Duomenų šaltinis
+estimated from the relief	apskaičiuota pagal reljefą
+water may gather here (also hatched, for black and white)	čia gali kauptis vanduo (taip pat brūkšniuota, nespalvotam spausdinimui)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Apskaičiuota pagal reljefą: vienas taškas maždaug kas %s m. Mažų balų lygiame lauke nesimato.

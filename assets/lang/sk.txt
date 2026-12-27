@@ -2999,3 +2999,9 @@ The line at the top right of the parcel maps, under the buttons, is always 2 cm 
 In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V ponuke vrstiev sa Terén položí cez satelit alebo mapu: zelená je nižšie, oranžová vyššie, biele čiary spájajú miesta rovnakej výšky, šípky ukazujú dole svahom a na šrafovaných miestach sa môže držať voda (ťuknite na varovanie). Legenda to vysvetľuje. Reliéf sa sťahuje sám; na stránke parcely tlačidlo Terén ukáže rovnaký obrázok a stiahne ho ručne.
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.	Oko vpravo hore na každej karte otvorí hlavnú obrazovku parcely. Ťuknutie inde na kartu priblíži mapu na parcelu; Súradnice nad kartami potom ukážu jej body.
 A tap on a pin zooms on the parcel and shows its name. In a parcel's Statistics, On the map opens this map on it.	Ťuknutie na špendlík priblíži parcelu a ukáže jej názov. V Štatistike parcely „Na mape“ otvorí túto mapu na nej.
+Parcel terrain	Terén parcely
+Height difference	Výškový rozdiel
+Source of the data	Zdroj údajov
+estimated from the relief	odhad z reliéfu
+water may gather here (also hatched, for black and white)	tu sa môže zhromažďovať voda (aj šrafované, pre čiernobielu tlač)
+Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Odhad z reliéfu: jeden bod približne každých %s m. Malé mláky na rovnom poli nie sú vidieť.
