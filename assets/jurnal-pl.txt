@@ -1,5 +1,6 @@
-Obecna wersja: v.3.014 · 27.12.2026
+Obecna wersja: v.3.020 · 27.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Fermier 3.0, faza 2|Nowa strona z czterema kartami: Dziś, Dziennik, Produkcja, Historia. Opryski, siew i zbiór notuje się w 2-3 dotknięciach, z Cofnij po zapisie.
 »@parcel PDF z terenem|PDF działki ma u góry sekcję „Teren działki”: rzeźbę w kolorze, północ, skalę i liczby.
 »@parcel Przyciski mapy|Skala i legenda terenu są w prawym górnym rogu; Współrzędne otwierają narożniki.
 »@map Teren|Obraz pokazuje wysokość, spadek i gdzie może zbierać się woda, z legendą.

@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.014 · 27.12.2026
+Versiunea curentă: v.3.020 · 27.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Fermier 3.0, faza 2|Pagină nouă cu patru file: Azi, Jurnal, Producție, Istoric. Stropit, Semănat, Recoltat se notează în 2-3 atingeri, cu Anulează după salvare.
 »@parcel Fișa PDF cu teren|PDF-ul parcelei are sus secțiunea „Terenul parcelei”: relieful color, nordul, scara și cifrele.
 »@parcel Butoanele hărții|Scara și legenda terenului sunt sus în dreapta; Coordonate deschide colțurile.
 »@map Teren|Imaginea arată înălțimea, panta și unde se poate aduna apa, cu legendă.

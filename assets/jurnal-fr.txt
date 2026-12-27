@@ -1,5 +1,6 @@
-Version actuelle : v.3.014 · 27.12.2026
+Version actuelle : v.3.020 · 27.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Fermier 3.0, phase 2|Nouvelle page à quatre onglets : Aujourd'hui, Journal, Production, Historique. Traiter, semer et récolter se notent en 2-3 appuis, avec Annuler après l'enregistrement.
 »@parcel PDF avec le terrain|Le PDF de la parcelle a en haut la section « Terrain de la parcelle » : relief en couleur, nord, échelle et chiffres.
 »@parcel Boutons de la carte|L'échelle et la légende du terrain sont en haut à droite ; Coordonnées ouvre les angles.
 »@map Terrain|L'image montre hauteur, pente et où l'eau peut s'accumuler, avec une légende.

@@ -1,5 +1,6 @@
-Current version: v.3.014 · 27.12.2026
+Current version: v.3.020 · 27.12.2026
 » In short, what this version brings:
+»@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel PDF with terrain|The parcel's PDF has a “Parcel terrain” section on top: the relief in colour, north, scale and the figures.
 »@parcel Map buttons|The scale and the Terrain legend are at the top right; Coordinates opens the corners.
 »@map Terrain|The picture shows height, slope and where water may gather, with a legend.
