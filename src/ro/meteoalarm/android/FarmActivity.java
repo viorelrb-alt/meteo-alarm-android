@@ -203,7 +203,8 @@ public final class FarmActivity extends Activity {
 				// v2.363: sowing again after a lost crop, from the main screen
 				String resow = getIntent().getStringExtra("resow");
 				if (resow != null && resow.length() == 1 && editor != null) editor.resow(resow.charAt(0));
-			} else showStats(id);
+			} else if (entry.equals("farm3") && Demo3.on(this)) showFarm3(id, getIntent().getIntExtra("tab", 0));
+			else showStats(id);
 			return;
 		}
 		boolean wantCopy = "backup".equals(entry);
@@ -234,7 +235,7 @@ public final class FarmActivity extends Activity {
 	/** v2.353: the (?) button: on every page, under the windows opened over it, clear of the phone's bars. */
 	private void fabSync() {
 		if (fab == null) return;
-		boolean on = ("plist list map pedit split stats plot".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1 && !keys;
+		boolean on = ("plist list map pedit split stats plot farm3".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1 && !keys;
 		fab.setVisibility(on ? View.VISIBLE : View.GONE);
 		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
 		fab.setTranslationY(-root.getPaddingBottom());
@@ -262,6 +263,18 @@ public final class FarmActivity extends Activity {
 			l.add(step(Tr.t("Save", "Salvează"), Tr.t("One Save keeps the outline and the split together.", "O singură salvare păstrează și conturul, și împărțirea."), "plotsave"));
 			l.add(step(Tr.t("Terrain", "Terenul"), PlotPage.helpGround(), "layers"));
 			l.add(step(Tr.t("Map scale", "Scara hărții"), PlotPage.helpScale(), "scale"));
+		} else if (screen.equals("farm3")) {
+			// v3.020 (Fermier 3.0, faza 2)
+			l.add(step(Tr.t("Today", "Azi"), Tr.t("What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.",
+					"Ce e de făcut azi, pe parcele: recoltare, semănat, stropit sau nu stropi. Butonul cu cuvânt îl scrie în jurnal în câteva atingeri."), "today"));
+			l.add(step(Tr.t("Note", "Notează"), Tr.t("At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.",
+					"Sus, pe toate filele: alegi parcela și ce notezi (stropit, semănat, recoltat, irigare, măsurătoare, notă). Imediat după salvare, Anulează îl ia înapoi."), "plus"));
+			l.add(step(Tr.t("Journal", "Jurnal"), Tr.t("Every record of every parcel, newest first. The chips filter by kind.",
+					"Toate înregistrările tuturor parcelelor, cele noi primele. Butoanele de sus filtrează după fel."), "list"));
+			l.add(step(Tr.t("Production", "Producție"), Tr.t("The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.",
+					"Ziua de recoltă așteptată și din ce e făcută; producția dintr-un an bun din Datele parcelei. Prognoza producției, ca interval, vine într-o fază următoare."), "chart"));
+			l.add(step(Tr.t("History", "Istoric"), Tr.t("The seasons of the parcel, the comparison between them, all the records and the exports.",
+					"Sezoanele parcelei, compararea lor, toate înregistrările și exporturile."), "history"));
 		} else if (screen.equals("plist")) {
 			// v3.010 (Fermier 3.0, faza 1): the card of the examples, first
 			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
@@ -402,9 +415,19 @@ public final class FarmActivity extends Activity {
 		}
 		if (closeOverlay()) return;
 		// v2.001: the Statistics and the parcel's edit page.
+		if (screen.equals("farm3")) {
+			if (farm3 != null && farm3.closeSheet()) return;
+			f3 = -1;
+			home();
+			return;
+		}
 		if (screen.equals("stats")) {
 			if (crops != null && crops.closeSheet()) return;
 			if (stats != null && stats.closeSheet()) return;
+			if (f3 >= 0) {
+				showFarm3(curId, f3);
+				return;
+			}
 			if (entry != null) finish();
 			else home();
 			return;
@@ -414,6 +437,7 @@ public final class FarmActivity extends Activity {
 			Log3.i(this, "CONTUR", "închis fără salvare");
 			plot = null;
 			if (editBack == 2) finish();
+			else if (editBack == 3) showFarm3(curId, Math.max(0, f3));
 			else if (editBack == 1) showStats(curId);
 			else home();
 			return;
@@ -427,6 +451,7 @@ public final class FarmActivity extends Activity {
 				bandOn(false);
 				plot.show();
 			} else if (editBack == 2) finish();
+			else if (editBack == 3) showFarm3(curId, Math.max(0, f3));
 			else if (editBack == 1) showStats(curId);
 			else home();
 			return;
@@ -500,6 +525,7 @@ public final class FarmActivity extends Activity {
 	}
 
 	private void showParcels() {
+		f3 = -1;
 		if (!"plist".equals(screen)) Log.i(this, "FERMIER", "lista parcelelor (" + Parcels.all(this).size() + ")");
 		stopLoc();
 		if (farmTools != null) {
@@ -517,7 +543,8 @@ public final class FarmActivity extends Activity {
 
 			public void open(long id) {
 				Log.i(FarmActivity.this, "FERMIER", "din listă: parcela " + id);
-				showStats(id);
+				if (Demo3.on(FarmActivity.this)) showFarm3(id, Farm3Page.TODAY);
+				else showStats(id);
 			}
 
 			public void add() {
@@ -1335,6 +1362,7 @@ public final class FarmActivity extends Activity {
 		// v3.11: the square boxes and the tables take the new width.
 		else if (screen.equals("parcel")) showParcel(curId);
 		else if (screen.equals("stats")) showStats(curId);
+		else if (screen.equals("farm3") && farm3 != null) farm3.refresh();
 		else if (screen.equals("pedit") && editor != null) editor.show(root, editor.p);
 		else if (screen.equals("plot") && plot != null) plot.show();
 		else if (screen.equals("map") && map != null && mapNameIn != null)
@@ -1498,6 +1526,7 @@ public final class FarmActivity extends Activity {
 		listLat = Double.NaN;
 		TerrainLayer.sync(this, Parcels.all(this), terrainCame);
 		if (editBack == 2) finish();
+		else if (editBack == 3) showFarm3(id, Math.max(0, f3));
 		else if (editBack == 1) showStats(id);
 		else home();
 	}
@@ -4631,6 +4660,9 @@ public final class FarmActivity extends Activity {
 	private EditPage editor;
 	/** Where the edit page goes back to: 0 the parcels, 1 the Statistics. */
 	private int editBack;
+	/** v3.020: the tab of the Fermier 3.0 page to return to from Statistics/edit (-1: not from there). */
+	private int f3 = -1;
+	private Farm3Page farm3;
 	/** The season's archive is being downloaded for this parcel (-1 none). */
 	private long seasonLoading = -1;
 	/** The season downloads tried in this window (once a day per parcel and start, also when they fail). */
@@ -4678,6 +4710,7 @@ public final class FarmActivity extends Activity {
 			home();
 			return;
 		}
+		crops().onSaved = null;
 		if (!"stats".equals(screen) || curId != id) Log.i(this, "FERMIER", "statistici: " + p.name);
 		scr("stats");
 		bandOn(false);
@@ -4755,6 +4788,7 @@ public final class FarmActivity extends Activity {
 				listLat = Double.NaN;
 				TerrainLayer.sync(FarmActivity.this, Parcels.all(FarmActivity.this), terrainCame);
 				if (editBack == 2) finish();
+				else if (editBack == 3) showFarm3(q.id, Math.max(0, f3));
 				else if (editBack == 1) showStats(q.id);
 				else home();
 			}
@@ -4873,11 +4907,55 @@ public final class FarmActivity extends Activity {
 		Log3.i(this, "JURNAL", "fereastra Jurnal de probă deschisă");
 	}
 
+	/** v3.020 (Fermier 3.0, faza 2): Today / Journal / Production / History, on frosted sheets. */
+	private void showFarm3(long id, int tab) {
+		Parcels.Parcel p = Parcels.get(this, id);
+		if (p == null) {
+			home();
+			return;
+		}
+		if (!"farm3".equals(screen)) Log.i(this, "FERMIER", "fermier 3.0: " + p.name);
+		scr("farm3");
+		bandOn(false);
+		overlay = null;
+		curId = id;
+		f3 = tab;
+		if (farm3 == null) farm3 = new Farm3Page(this, kit(), root, crops(), new Farm3Page.Host() {
+			public void back() {
+				f3 = -1;
+				home();
+			}
+
+			public void stats(long sid) {
+				f3 = farm3.tab();
+				showStats(sid);
+			}
+
+			public void edit(Parcels.Parcel q) {
+				f3 = farm3.tab();
+				editBack = 3;
+				curId = q.id;
+				showEdit(q);
+			}
+
+			public void data(Parcels.Parcel q) {
+				crops().parcelData(q, root);
+			}
+
+			public void export(Parcels.Parcel q, int kind) {
+				if (kind < 2) statsPage().set(q, Parcels.data(FarmActivity.this, q.id), Parcels.season(FarmActivity.this, q, false));
+				exportStats(q, kind);
+			}
+		});
+		farm3.show(id, tab);
+	}
+
 	/** v2.280: the crops of the parcel page (records, phases, harvest). */
 	CropUi crops() {
 		if (crops == null) crops = new CropUi(this, kit(), new Runnable() {
 			public void run() {
 				if (screen.equals("stats")) showStats(curId);
+				else if (screen.equals("farm3") && farm3 != null) farm3.refresh();
 			}
 		});
 		crops.onMap = new CropUi.OnMap() {

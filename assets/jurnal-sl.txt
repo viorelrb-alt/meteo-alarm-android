@@ -1,5 +1,6 @@
-Trenutna različica: v.3.014 · 27.12.2026
+Trenutna različica: v.3.020 · 27.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Fermier 3.0, faza 2|Nova stran s štirimi zavihki: Danes, Dnevnik, Pridelek, Zgodovina. Škropljenje, setev in žetev zabeležite z 2-3 dotiki, po shranjevanju pa Razveljavi.
 »@parcel PDF s terenom|PDF parcele ima na vrhu razdelek »Teren parcele«: relief v barvi, sever, merilo in številke.
 »@parcel Gumbi zemljevida|Merilo in legenda terena sta zgoraj desno; Koordinate odprejo vogale.
 »@map Teren|Slika kaže višino, naklon in kje se lahko nabira voda, z legendo.

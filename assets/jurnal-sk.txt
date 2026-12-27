@@ -1,5 +1,6 @@
-Súčasná verzia: v.3.014 · 27.12.2026
+Súčasná verzia: v.3.020 · 27.12.2026
 » Stručne, čo prináša táto verzia:
+»@parcel Fermier 3.0, fáza 2|Nová stránka so štyrmi kartami: Dnes, Denník, Produkcia, História. Postrek, siatie a zber sa zapíšu 2-3 ťuknutiami, po uložení je Vrátiť.
 »@parcel PDF s terénom|PDF parcely má hore oddiel „Terén parcely“: farebný reliéf, sever, mierku a čísla.
 »@parcel Tlačidlá mapy|Mierka a legenda terénu sú vpravo hore; Súradnice otvoria rohy.
 »@map Terén|Obrázok ukazuje výšku, sklon a kde sa môže hromadiť voda, s legendou.

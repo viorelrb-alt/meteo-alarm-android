@@ -1,0 +1,1059 @@
+package ro.meteoalarm.android;
+
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+
+import org.json.JSONObject;
+
+import java.util.ArrayList;
+import java.util.Calendar;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Locale;
+
+import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Crops;
+import ro.meteoalarm.android.core.Farm;
+import ro.meteoalarm.android.core.Tr;
+
+/**
+ * v3.020 (Fermier 3.0, faza 2): the farmer's page with four tabs: Today (what is to be done, parcel by parcel, and the notes
+ * in a few taps), Journal (every record), Production (what the app knows about the harvest) and History (the seasons).
+ * Frosted sheets that stay: the title on top and the tabs below on a phone upright; on its side the sheet is an L (the
+ * title across the top, the tabs down the left) and the page scrolls in the window it leaves.
+ */
+final class Farm3Page {
+	interface Host {
+		void back();
+
+		/** The Statistics page of the parcel (the weather tables, risks, PDF and CSV). */
+		void stats(long id);
+
+		/** The parcel's edit page (to choose another crop). */
+		void edit(Parcels.Parcel p);
+
+		/** The parcel's data (soil, yield in a good year). */
+		void data(Parcels.Parcel p);
+
+		/** Saves the parcel's statistics: 0 PDF, 1 CSV, 2 everything (ZIP of CSV files). */
+		void export(Parcels.Parcel p, int kind);
+	}
+
+	static final int TODAY = 0, JOURNAL = 1, PRODUCTION = 2, HISTORY = 3;
+
+	private final FarmActivity act;
+	private final UiKit k;
+	private final FrameLayout root;
+	private final CropUi crops;
+	private final Host host;
+	private int tab;
+	private long focus;
+	private int filter;
+	private boolean rest;
+	private UiKit.Sheet sheet;
+	private ScrollView sv;
+
+	Farm3Page(FarmActivity act, UiKit k, FrameLayout root, CropUi crops, Host host) {
+		this.act = act;
+		this.k = k;
+		this.root = root;
+		this.crops = crops;
+		this.host = host;
+	}
+
+	int tab() {
+		return tab;
+	}
+
+	boolean closeSheet() {
+		if (sheet != null && sheet.open()) {
+			sheet.close();
+			sheet = null;
+			return true;
+		}
+		return crops.closeSheet();
+	}
+
+	// --- The page ------------------------------------------------------------------------------
+
+	void show(long focus, int tab) {
+		this.focus = focus;
+		this.tab = tab;
+		final int keepY = sv != null && sv.isAttachedToWindow() ? sv.getScrollY() : 0;
+		UiKit.clearPage(root);
+		crops.attach(root);
+		crops.onSaved = new CropUi.Saved() {
+			public void saved(String what, Runnable undo) {
+				showUndo(what, undo);
+			}
+		};
+		boolean land = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		final String[] ti = titles();
+		View top = topSheet(ti[0], ti[1]);
+		sv = new ScrollView(act);
+		sv.setClipToPadding(false);
+		LinearLayout inner = k.col();
+		sv.addView(inner);
+		if (land) {
+			Plate plate = new Plate(act);
+			plate.setOrientation(LinearLayout.VERTICAL);
+			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(-1, -2);
+			tl.setMargins(k.px(8), k.px(4), k.px(8), k.px(2));
+			plate.addView(top, tl);
+			LinearLayout below = k.row();
+			below.setGravity(Gravity.TOP);
+			View rail = rail();
+			below.addView(rail, new LinearLayout.LayoutParams(-2, -2));
+			LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(0, -1, 1);
+			sl.setMargins(k.px(4), k.px(2), k.px(8), k.px(8));
+			below.addView(sv, sl);
+			plate.addView(below, new LinearLayout.LayoutParams(-1, 0, 1));
+			plate.hole = sv;
+			plate.below = below;
+			plate.dark = k.dark;
+			plate.fill = Glass.alpha(k.card, 0.96f);
+			plate.line = k.edge;
+			plate.r = k.px(22);
+			plate.setWillNotDraw(false);
+			root.addView(plate, 0, Tour.pageLp());
+			inner.setPadding(k.px(12), k.px(10), k.px(12), k.px(16));
+		} else {
+			LinearLayout col = k.col();
+			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(-1, -2);
+			tl.setMargins(k.px(8), k.px(4), k.px(8), k.px(4));
+			col.addView(top, tl);
+			col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
+			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-1, -2);
+			bl.setMargins(k.px(8), k.px(4), k.px(8), k.px(8));
+			col.addView(bar(), bl);
+			root.addView(col, 0, Tour.pageLp());
+			inner.setPadding(k.px(12), k.px(8), k.px(12), k.px(12));
+		}
+		int availW = Tour.pageW(act) - (land ? k.px(170) : 0);
+		int cols = availW >= k.px(land ? 600 : 760) ? 2 : 1;
+		List<View> items = content();
+		int head = tab == JOURNAL || tab == HISTORY ? 1 : 0;
+		for (int i = 0; i < head && i < items.size(); i++) inner.addView(items.get(i), k.lp(-1, -2, 0));
+		items = new ArrayList<View>(items.subList(Math.min(head, items.size()), items.size()));
+		if (tab == JOURNAL || tab == HISTORY) cols = 1;
+		if (cols == 1) for (int i = 0; i < items.size(); i++) inner.addView(items.get(i), k.lp(-1, -2, i == 0 && head == 0 ? 0 : 10));
+		else {
+			LinearLayout two = k.row();
+			two.setGravity(Gravity.TOP);
+			LinearLayout a = k.col(), b = k.col();
+			two.addView(a, new LinearLayout.LayoutParams(0, -2, 1));
+			LinearLayout.LayoutParams br = new LinearLayout.LayoutParams(0, -2, 1);
+			br.leftMargin = k.px(10);
+			two.addView(b, br);
+			for (int i = 0; i < items.size(); i++) (i % 2 == 0 ? a : b).addView(items.get(i), k.lp(-1, -2, i < 2 ? 0 : 10));
+			inner.addView(two, k.lp(-1, -2, head > 0 ? 10 : 0));
+		}
+		if (keepY > 0) sv.post(new Runnable() {
+			public void run() {
+				sv.scrollTo(0, keepY);
+			}
+		});
+	}
+
+	private String[] titles() {
+		java.text.SimpleDateFormat f = new java.text.SimpleDateFormat("EEEE, d MMM", new Locale(Tr.lang().equals("us") ? "en" : Tr.lang()));
+		String date = f.format(new java.util.Date());
+		date = date.substring(0, 1).toUpperCase(Locale.ROOT) + date.substring(1);
+		Parcels.Parcel p = Parcels.get(act, focus);
+		switch (tab) {
+		case JOURNAL:
+			return new String[] { Tr.t("Journal", "Jurnal"), Tr.t("All the parcels", "Toate parcelele") };
+		case PRODUCTION:
+			return new String[] { Tr.t("Production", "Producție"), Tr.t("The harvest, and what it is made of", "Recolta și din ce e făcută") };
+		case HISTORY:
+			return new String[] { Tr.t("History", "Istoric"), p != null ? p.name + " · " + Tr.t("seasons", "sezoane") : Tr.t("seasons", "sezoane") };
+		default:
+			int n = tasks().size();
+			return new String[] { Tr.t("Today", "Azi"), date + " · " + (n == 0 ? Tr.t("nothing to do", "nimic de făcut") : n + " " + Tr.t("to do", "de făcut")) };
+		}
+	}
+
+	private View topSheet(String title, String sub) {
+		LinearLayout r = k.row();
+		r.setPadding(k.px(8), k.px(8), k.px(12), k.px(8));
+		r.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(26), k.edge));
+		r.addView(k.iconBtn("back", Tr.t("Back", "Înapoi"), new Runnable() {
+			public void run() {
+				host.back();
+			}
+		}));
+		LinearLayout t = k.col();
+		TextView h = k.line(title, 22, k.ink, true);
+		if (android.os.Build.VERSION.SDK_INT >= 28) h.setAccessibilityHeading(true);
+		t.addView(h);
+		TextView s = k.text(sub, 13, k.dim, false);
+		s.setMaxLines(2);
+		t.addView(s);
+		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, -2, 1);
+		tl.leftMargin = k.px(4);
+		r.addView(t, tl);
+		LinearLayout note = word("plus", Tr.t("Note", "Notează"), true, new Runnable() {
+			public void run() {
+				chooser(null);
+			}
+		});
+		r.addView(note, new LinearLayout.LayoutParams(-2, -2));
+		return r;
+	}
+
+	private static final String[] ICONS = { "today", "list", "chart", "history" };
+
+	private String[] tabNames() {
+		return new String[] { Tr.t("Today", "Azi"), Tr.t("Journal", "Jurnal"), Tr.t("Production", "Producție"), Tr.t("History", "Istoric") };
+	}
+
+	/** The tabs under the page (upright): the icon with its word below. */
+	private View bar() {
+		LinearLayout r = k.row();
+		r.setPadding(k.px(4), k.px(6), k.px(4), k.px(6));
+		r.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(26), k.edge));
+		String[] n = tabNames();
+		for (int i = 0; i < n.length; i++) {
+			final int to = i;
+			LinearLayout c = k.col();
+			c.setGravity(Gravity.CENTER_HORIZONTAL);
+			c.setPadding(0, k.px(2), 0, k.px(2));
+			UiKit.IconView iv = k.new IconView(ICONS[i], i == tab ? k.onAcc : k.ink);
+			iv.setBackground(i == tab ? k.round(k.accent, k.px(22), 0) : null);
+			c.addView(iv, new LinearLayout.LayoutParams(k.px(44), k.px(44)));
+			TextView w = k.line(n[i], 13, i == tab ? k.ink : k.dim, i == tab);
+			w.setGravity(Gravity.CENTER);
+			c.addView(w, new LinearLayout.LayoutParams(-1, -2));
+			c.setContentDescription(n[i] + (i == tab ? ", " + Tr.t("open", "deschis") : ""));
+			c.setClickable(true);
+			c.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					go(to);
+				}
+			});
+			r.addView(c, new LinearLayout.LayoutParams(0, -2, 1));
+		}
+		return r;
+	}
+
+	/** The tabs down the left (sideways): the icon and its word on one row. */
+	private View rail() {
+		LinearLayout c = k.col();
+		c.setPadding(k.px(6), k.px(6), k.px(6), k.px(6));
+		String[] n = tabNames();
+		for (int i = 0; i < n.length; i++) {
+			final int to = i;
+			LinearLayout r = k.row();
+			r.setMinimumHeight(k.px(48));
+			r.setPadding(k.px(10), k.px(4), k.px(14), k.px(4));
+			if (i == tab) r.setBackground(k.round(k.accent, k.px(24), 0));
+			UiKit.IconView iv = k.new IconView(ICONS[i], i == tab ? k.onAcc : k.ink);
+			r.addView(iv, new LinearLayout.LayoutParams(k.px(30), k.px(30)));
+			TextView w = k.text(n[i], 14.5f, i == tab ? k.onAcc : k.ink, true);
+			w.setSingleLine(true);
+			LinearLayout.LayoutParams wl = new LinearLayout.LayoutParams(-2, -2);
+			wl.leftMargin = k.px(8);
+			r.addView(w, wl);
+			r.setContentDescription(n[i] + (i == tab ? ", " + Tr.t("open", "deschis") : ""));
+			r.setClickable(true);
+			r.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					go(to);
+				}
+			});
+			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(-2, -2);
+			rl.topMargin = k.px(4);
+			c.addView(r, rl);
+		}
+		return c;
+	}
+
+	private void go(int to) {
+		if (to == tab) return;
+		sv = null;
+		Log.i(act, "FERMIER", "fermier 3.0: fila " + tabNames()[to]);
+		show(focus, to);
+	}
+
+	/** The sheet of an L: the page of a phone on its side. */
+	static final class Plate extends LinearLayout {
+		View hole, below;
+		boolean dark;
+		int fill, line, r;
+		private final Path path = new Path();
+		private final android.graphics.Paint p = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+
+		Plate(android.content.Context c) {
+			super(c);
+		}
+
+		@Override
+		protected void dispatchDraw(Canvas c) {
+			if (hole != null && below != null && hole.getWidth() > 0) {
+				float l = below.getLeft() + hole.getLeft(), t = below.getTop() + hole.getTop(), rr = below.getLeft() + hole.getRight(), b = below.getTop() + hole.getBottom();
+				float m = getResources().getDisplayMetrics().density * 6;
+				RectF all = new RectF(m, m * 0.4f, getWidth() - m, getHeight() - m);
+				RectF win = new RectF(l, t, rr, b);
+				path.reset();
+				path.setFillType(Path.FillType.EVEN_ODD);
+				path.addRoundRect(all, r * 1.2f, r * 1.2f, Path.Direction.CW);
+				path.addRoundRect(win, r, r, Path.Direction.CW);
+				p.setStyle(android.graphics.Paint.Style.FILL);
+				p.setColor(fill);
+				c.drawPath(path, p);
+				p.setStyle(android.graphics.Paint.Style.STROKE);
+				p.setStrokeWidth(Math.max(1, getResources().getDisplayMetrics().density));
+				p.setColor(line);
+				c.drawRoundRect(all, r * 1.2f, r * 1.2f, p);
+				c.drawRoundRect(win, r, r, p);
+			}
+			super.dispatchDraw(c);
+		}
+	}
+
+	// --- Small parts ----------------------------------------------------------------------------
+
+	/** A button as wide as its word, with its icon. */
+	private LinearLayout word(String icon, String label, boolean filled, final Runnable run) {
+		LinearLayout b = k.row();
+		b.setGravity(Gravity.CENTER);
+		b.setMinimumHeight(k.px(44));
+		b.setPadding(k.px(14), 0, k.px(16), 0);
+		b.setBackground(filled ? k.round(k.accent, k.px(22), 0) : k.round(Glass.disc(k.dark), k.px(22), k.edge));
+		int col = filled ? k.onAcc : k.ink;
+		if (icon != null) {
+			b.addView(k.new IconView(icon, col), new LinearLayout.LayoutParams(k.px(22), k.px(22)));
+		}
+		TextView t = k.text(label, 15, col, true);
+		t.setSingleLine(true);
+		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(-2, -2);
+		tl.leftMargin = icon != null ? k.px(6) : 0;
+		b.addView(t, tl);
+		b.setContentDescription(label);
+		b.setClickable(true);
+		b.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				run.run();
+			}
+		});
+		return b;
+	}
+
+	private ViewGroup buttons(View... bs) {
+		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		for (View b : bs) w.addView(b);
+		return w;
+	}
+
+	private TextView chip(String t, int col) {
+		TextView v = k.text(t, 11.5f, col, true);
+		v.setPadding(k.px(9), k.px(2), k.px(9), k.px(2));
+		v.setBackground(k.round(0, k.px(12), col));
+		return v;
+	}
+
+	private String cropName(Crops.Sub s) {
+		Agro.Crop c = s.crop();
+		return c != null ? c.name() : s.crop;
+	}
+
+	private String ha(double v) {
+		return Double.isNaN(v) ? "" : String.format(Locale.ROOT, "%.2f ha", v).replace('.', Tr.ro() ? ',' : '.');
+	}
+
+	private String dm(String iso) {
+		if (iso == null || iso.length() != 10) return "";
+		return iso.substring(8) + "." + iso.substring(5, 7);
+	}
+
+	// --- The tabs --------------------------------------------------------------------------------
+
+	private List<View> content() {
+		switch (tab) {
+		case JOURNAL:
+			return journal();
+		case PRODUCTION:
+			return production();
+		case HISTORY:
+			return history();
+		default:
+			return today();
+		}
+	}
+
+	// ---- Today ----
+
+	private static final class Task {
+		Parcels.Parcel p;
+		CropUi.Day day;
+		/** 0 harvest, 1 sow, 2 spray, 3 do not spray. */
+		int kind;
+		String head = "", why = "";
+		int level;
+	}
+
+	private List<Task> tasks;
+	private List<Parcels.Parcel> idle;
+
+	private List<Task> tasks() {
+		tasks = new ArrayList<Task>();
+		idle = new ArrayList<Parcels.Parcel>();
+		for (Parcels.Parcel p : Parcels.sorted(act)) {
+			CropUi.Day d = crops.day(p);
+			Crops.State st = CropStore.state(act, p);
+			Task t = new Task();
+			t.p = p;
+			t.day = d;
+			String line = d.t.text.replaceFirst("^[^:]*: ", "");
+			if (d.ripe >= 0) {
+				t.kind = 0;
+				t.head = Tr.t("Harvest: ", "Recoltare: ") + cropName(st.subs.get(d.ripe)).toLowerCase(Locale.ROOT) + Tr.t(" may be ripe", " poate fi copt");
+				t.why = Tr.t("Ripening estimated from ", "Coacere estimată de pe ") + dm(d.ripeFrom) + ".";
+				t.level = 0;
+			} else if (d.sow >= 0) {
+				t.kind = 1;
+				Crops.Sub s = st.subs.get(d.sow);
+				t.head = (d.sowToday ? Tr.t("Sow today: ", "Seamănă azi: ") : Tr.t("To sow: ", "De semănat: ")) + cropName(s).toLowerCase(Locale.ROOT);
+				t.why = d.sowToday ? line : Tr.t("Note the sowing when you do it.", "Notează semănatul când îl faci.");
+				t.level = 0;
+			} else if (d.risk >= 30 && d.spray == 0) {
+				t.kind = 2;
+				t.head = Tr.t("Spray ", "Stropește ") + d.hours;
+				t.why = line;
+				t.level = d.risk >= 60 ? 2 : 1;
+			} else if (d.risk >= 30 && d.spray > 0 || d.spray == 2 && d.t.level >= 1 && d.risk >= 30) {
+				t.kind = 3;
+				t.head = d.spray == 2 ? Tr.t("Do not spray today", "Nu stropi azi") : Tr.t("Spray only with care", "Stropește doar cu grijă");
+				t.why = line;
+				t.level = 2;
+			} else {
+				idle.add(p);
+				continue;
+			}
+			tasks.add(t);
+		}
+		Collections.sort(tasks, new Comparator<Task>() {
+			public int compare(Task a, Task b) {
+				return a.kind - b.kind;
+			}
+		});
+		return tasks;
+	}
+
+	private List<View> today() {
+		List<View> out = new ArrayList<View>();
+		if (tasks == null) tasks();
+		for (Task t : tasks) out.add(taskCard(t));
+		if (!idle.isEmpty()) out.add(idleCard());
+		if (out.isEmpty()) {
+			LinearLayout c = k.cardBox();
+			c.addView(k.text(Tr.t("No parcels yet.", "Încă nu ai parcele."), 16, k.ink, true));
+			out.add(c);
+		}
+		return out;
+	}
+
+	private View taskCard(final Task t) {
+		LinearLayout card = k.row();
+		card.setGravity(Gravity.TOP);
+		card.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+		card.setPadding(k.px(10), k.px(12), k.px(14), k.px(12));
+		int col = t.level >= 2 ? k.warnR : t.level == 1 ? k.warnY : k.good;
+		View bar = new View(act);
+		bar.setBackground(k.round(col, k.px(3), 0));
+		card.addView(bar, new LinearLayout.LayoutParams(k.px(5), -1));
+		LinearLayout in = k.col();
+		LinearLayout.LayoutParams il = new LinearLayout.LayoutParams(0, -2, 1);
+		il.leftMargin = k.px(10);
+		card.addView(in, il);
+		LinearLayout top = k.row();
+		LinearLayout nm = k.col();
+		nm.addView(k.text(t.p.name, 15.5f, k.ink, true));
+		String sub = cropLine(t.p);
+		if (sub.length() > 0) nm.addView(k.text(sub, 12.5f, k.dim, false));
+		top.addView(nm, new LinearLayout.LayoutParams(0, -2, 1));
+		int pc = t.kind == 3 ? k.warnR : col;
+		top.addView(chip(t.kind == 3 ? Tr.t("do not spray", "nu stropi") : Tr.t("to do", "de făcut"), t.kind == 3 ? (k.dark ? k.warnR : 0xFFB3261E) : (k.dark ? k.good : 0xFF15803D)));
+		in.addView(top);
+		TextView h = k.text(t.head, 17, k.ink, true);
+		in.addView(h, k.lp(-1, -2, 6));
+		if (t.why.length() > 0) in.addView(k.text(t.why, 13, k.dim, false), k.lp(-1, -2, 2));
+		List<View> bs = new ArrayList<View>();
+		if (t.kind == 0) bs.add(word("wheat", Tr.t("Harvested", "Recoltat"), true, new Runnable() {
+			public void run() {
+				crops.attach(root);
+				crops.harvest(t.p, t.day.ripe);
+			}
+		}));
+		if (t.kind == 1) bs.add(word("sprout", Tr.t("Sown", "Semănat"), true, new Runnable() {
+			public void run() {
+				sowSheet(t.p, t.day.sow);
+			}
+		}));
+		if (t.kind == 2) bs.add(word("spray", Tr.t("Sprayed", "Stropit"), true, new Runnable() {
+			public void run() {
+				spraySheet(t.p);
+			}
+		}));
+		bs.add(word(null, Tr.t("Note", "Notează"), false, new Runnable() {
+			public void run() {
+				chooser(t.p);
+			}
+		}));
+		bs.add(word(null, Tr.t("Statistics", "Statistici") + " ›", false, new Runnable() {
+			public void run() {
+				host.stats(t.p.id);
+			}
+		}));
+		in.addView(buttons(bs.toArray(new View[0])), k.lp(-1, -2, 10));
+		return card;
+	}
+
+	private String cropLine(Parcels.Parcel p) {
+		Crops.State st = CropStore.state(act, p);
+		StringBuilder b = new StringBuilder();
+		for (Crops.Sub s : st.subs) {
+			if (s.crop.length() == 0) continue;
+			if (b.length() > 0) b.append(", ");
+			b.append(cropName(s));
+		}
+		double h = p.hectares();
+		String a = ha(h);
+		return (b.length() > 0 ? b.toString() : Tr.t("no crop yet", "fără cultură încă")) + (a.length() > 0 ? " · " + a : "");
+	}
+
+	private View idleCard() {
+		LinearLayout c = k.cardBox();
+		c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+		LinearLayout r = k.row();
+		LinearLayout t = k.col();
+		t.addView(k.text(Tr.t("Nothing to do today", "Nimic de făcut azi"), 15.5f, k.ink, true));
+		StringBuilder names = new StringBuilder();
+		for (Parcels.Parcel p : idle) names.append(names.length() > 0 ? " · " : "").append(p.name);
+		t.addView(k.text(names.toString(), 12.5f, k.dim, false));
+		r.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+		TextView more = k.text((rest ? Tr.t("Hide", "Ascunde") : Tr.t("Show", "Arată")) + (rest ? " ˄" : " ›"), 14.5f, k.accent, true);
+		more.setMinHeight(k.px(44));
+		more.setGravity(Gravity.CENTER_VERTICAL);
+		more.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				rest = !rest;
+				show(focus, tab);
+			}
+		});
+		r.addView(more);
+		c.addView(r);
+		if (rest) for (final Parcels.Parcel p : idle) {
+			View line = k.text(crops.day(p).t.text, 13, k.ink, false);
+			line.setPadding(0, k.px(8), 0, k.px(6));
+			line.setMinimumHeight(k.px(44));
+			TextView nm = k.text(p.name, 13.5f, k.ink, true);
+			nm.setPadding(0, k.px(8), 0, 0);
+			c.addView(nm);
+			c.addView(line);
+			c.setClickable(false);
+			nm.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					host.stats(p.id);
+				}
+			});
+		}
+		return c;
+	}
+
+	// ---- Journal ----
+
+	private static final String[] KINDS = { "", Crops.TREAT, Crops.SOW, Crops.HARVEST };
+
+	private List<View> journal() {
+		List<View> out = new ArrayList<View>();
+		String[] names = { Tr.t("All", "Toate"), Tr.t("Sprayed", "Stropit"), Tr.t("Sown", "Semănat"), Tr.t("Harvested", "Recoltat"), Tr.t("Other", "Altele") };
+		LinearLayout f = k.col();
+		f.addView(k.chips(names, filter, new UiKit.Pick() {
+			public void pick(int i) {
+				filter = Math.max(0, i);
+				show(focus, JOURNAL);
+			}
+		}));
+		out.add(f);
+		final List<Object[]> rows = new ArrayList<Object[]>();
+		for (Parcels.Parcel p : Parcels.sorted(act))
+			for (Crops.Ev e : CropStore.events(act, p.id)) {
+				if (e.kind.equals(Crops.CREATED) || e.kind.equals(Crops.SPLIT) || e.kind.equals(Crops.MERGE)) continue;
+				boolean main = e.kind.equals(Crops.TREAT) || e.kind.equals(Crops.SOW) || e.kind.equals(Crops.HARVEST);
+				if (filter >= 1 && filter <= 3 && !e.kind.equals(KINDS[filter])) continue;
+				if (filter == 4 && main) continue;
+				rows.add(new Object[] { p, e });
+			}
+		Collections.sort(rows, new Comparator<Object[]>() {
+			public int compare(Object[] a, Object[] b) {
+				Crops.Ev x = (Crops.Ev) a[1], y = (Crops.Ev) b[1];
+				int c = (y.date + y.time).compareTo(x.date + x.time);
+				return c != 0 ? c : Long.compare(y.at, x.at);
+			}
+		});
+		LinearLayout box = k.cardBox();
+		box.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+		box.setPadding(k.px(12), k.px(2), k.px(12), k.px(2));
+		int n = 0;
+		for (final Object[] r : rows) {
+			if (n++ >= 80) break;
+			final Parcels.Parcel p = (Parcels.Parcel) r[0];
+			Crops.Ev e = (Crops.Ev) r[1];
+			if (n > 1) {
+				View rule = new View(act);
+				rule.setBackgroundColor(k.edge);
+				box.addView(rule, new LinearLayout.LayoutParams(-1, Math.max(1, k.px(1))));
+			}
+			LinearLayout row = k.row();
+			row.setMinimumHeight(k.px(56));
+			row.setPadding(0, k.px(8), 0, k.px(8));
+			row.addView(k.new IconView(kindIcon(e.kind), k.accent), new LinearLayout.LayoutParams(k.px(28), k.px(28)));
+			LinearLayout tx = k.col();
+			tx.addView(k.text(kindName(e.kind) + " · " + p.name, 15, k.ink, true));
+			tx.addView(k.text(detail(e), 12.5f, k.dim, false));
+			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, -2, 1);
+			tl.leftMargin = k.px(12);
+			row.addView(tx, tl);
+			row.setClickable(true);
+			row.setOnClickListener(new View.OnClickListener() {
+				public void onClick(View v) {
+					host.stats(p.id);
+				}
+			});
+			box.addView(row);
+		}
+		if (n == 0) box.addView(k.text(Tr.t("No records yet. Tap Note to write the first.", "Încă nu sunt înregistrări. Atinge Notează ca s-o scrii pe prima."), 14.5f, k.dim, false), k.lp(-1, -2, 12));
+		out.add(box);
+		return out;
+	}
+
+	private static String kindIcon(String kind) {
+		if (kind.equals(Crops.TREAT)) return "spray";
+		if (kind.equals(Crops.SOW) || kind.equals(Crops.CROP)) return "sprout";
+		if (kind.equals(Crops.HARVEST)) return "wheat";
+		if (kind.equals(Crops.IRRIG)) return "drop";
+		if (kind.equals(Crops.MEAS)) return "gauge";
+		if (kind.equals(Crops.LOST)) return "x";
+		return "note";
+	}
+
+	private static String kindName(String kind) {
+		if (kind.equals(Crops.TREAT)) return Tr.t("Sprayed", "Stropit");
+		if (kind.equals(Crops.SOW)) return Tr.t("Sown", "Semănat");
+		if (kind.equals(Crops.CROP)) return Tr.t("Crop", "Cultură");
+		if (kind.equals(Crops.HARVEST)) return Tr.t("Harvested", "Recoltat");
+		if (kind.equals(Crops.IRRIG)) return Tr.t("Irrigation", "Irigare");
+		if (kind.equals(Crops.MEAS)) return Tr.t("Measurement", "Măsurătoare");
+		if (kind.equals(Crops.LOST)) return Tr.t("Crop lost", "Cultură pierdută");
+		if (kind.equals(Crops.PHASE)) return Tr.t("Phase", "Fază");
+		return Tr.t("Note", "Notă");
+	}
+
+	private String detail(Crops.Ev e) {
+		StringBuilder b = new StringBuilder();
+		b.append(dm(e.date));
+		if (e.time.length() == 5) b.append(", ").append(e.time);
+		String x = "";
+		if (e.kind.equals(Crops.TREAT)) {
+			x = e.get("product");
+			if (e.get("dose").length() > 0) x += " · " + e.get("dose") + " " + e.get("unit");
+		} else if (e.kind.equals(Crops.SOW) || e.kind.equals(Crops.CROP) || e.kind.equals(Crops.HARVEST)) {
+			Agro.Crop c = Agro.crop(e.get("crop"));
+			x = c != null ? c.name() : e.get("crop");
+			if (e.kind.equals(Crops.HARVEST) && e.get("tha").length() > 0) x += " · " + e.get("tha") + " t/ha";
+		} else if (e.kind.equals(Crops.IRRIG)) {
+			x = e.get("mm").length() > 0 ? e.get("mm") + " mm" : e.get("m3") + " m³";
+		} else if (e.kind.equals(Crops.NOTE)) x = e.get("note");
+		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));
+		return b + (x.length() > 0 ? " · " + x : "");
+	}
+
+	// ---- Production ----
+
+	private List<View> production() {
+		List<View> out = new ArrayList<View>();
+		for (final Parcels.Parcel p : Parcels.sorted(act)) {
+			Crops.State st = CropStore.state(act, p);
+			Agro.Days days = CropStore.days(act, p.id);
+			String today = Crops.today();
+			LinearLayout c = k.cardBox();
+			c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+			c.addView(k.text(p.name, 16, k.ink, true));
+			c.addView(k.text(cropLine(p), 12.5f, k.dim, false));
+			boolean any = false;
+			for (Crops.Sub s : st.subs) {
+				Agro.Crop cr = s.crop();
+				if (cr == null || s.sow.length() != 10) continue;
+				any = true;
+				String est = Crops.harvestEst(cr, s.sow, today, days, p.lat, s.mat);
+				String set = s.harvestSet.length() == 10 ? s.harvestSet : "";
+				String when = set.length() > 0 ? set : est;
+				c.addView(k.text(Tr.t("Harvest expected ", "Recoltă așteptată ") + dm(when), 20, k.ink, true), k.lp(-1, -2, 10));
+				ViewGroup tags = new UiKit.Wrap(act, k.px(6));
+				tags.addView(chip(set.length() > 0 ? Tr.t("set by you", "stabilită de tine") : Tr.t("estimated", "estimat"), k.dark ? k.warnY : 0xFF9A5B00));
+				c.addView(tags, k.lp(-2, -2, 4));
+				int known = days == null ? 0 : days.date.size();
+				String made = set.length() > 0 ? Tr.t("The date you set; the app does not change it.", "Data pusă de tine; aplicația nu o schimbă.")
+						: Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (", "Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (")
+								+ (s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie")) + ") "
+								+ Tr.t("and ", "și ") + (known > 0 ? known + Tr.t(" days kept for this parcel.", " zile păstrate pentru parcelă.") : Tr.t("the monthly means of the area.", "mediile lunare ale zonei."));
+				c.addView(k.text(made, 13, k.dim, false), k.lp(-1, -2, 4));
+				break;
+			}
+			if (!any) c.addView(k.text(Tr.t("No sowing date yet: the harvest cannot be estimated.", "Încă nu are dată de semănat: recolta nu se poate estima."), 14, k.dim, false), k.lp(-1, -2, 10));
+			JSONObject d = ParcelData3.read(act, p.id);
+			String good = d.optString("yield", "");
+			LinearLayout y = k.col();
+			y.addView(k.text(Tr.t("Yield in a good year", "Producția într-un an bun"), 12.5f, k.dim, false));
+			LinearLayout yr = k.row();
+			yr.addView(k.text(good.length() > 0 ? good + " t/ha" : "–", 17, k.ink, true));
+			TextView src = chip(good.length() > 0 ? Tr.t("from you", "de la tine") : Tr.t("to fill in", "de completat"), good.length() > 0 ? (k.dark ? k.good : 0xFF15803D) : k.dim);
+			LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(-2, -2);
+			sl.leftMargin = k.px(8);
+			yr.addView(src, sl);
+			y.addView(yr);
+			c.addView(y, k.lp(-1, -2, 10));
+			List<Crops.Season> ss = Crops.seasons(CropStore.events(act, p.id), days);
+			if (!ss.isEmpty()) {
+				Crops.Season s = ss.get(0);
+				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Crops.num(s.tha) + " t/ha";
+				c.addView(k.text(Tr.t("Last harvest: ", "Ultima recoltă: ") + (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t, 13.5f, k.ink, false), k.lp(-1, -2, 8));
+			}
+			c.addView(k.text(Tr.t("A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.",
+					"Prognoza producției, ca interval, vine într-o fază următoare. Până atunci aplicația arată doar ce poate calcula."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+			c.addView(buttons(word(null, Tr.t("Parcel data", "Datele parcelei"), false, new Runnable() {
+				public void run() {
+					host.data(p);
+				}
+			}), word(null, Tr.t("Statistics", "Statistici") + " ›", false, new Runnable() {
+				public void run() {
+					host.stats(p.id);
+				}
+			})), k.lp(-1, -2, 10));
+			out.add(c);
+		}
+		return out;
+	}
+
+	// ---- History ----
+
+	private List<View> history() {
+		List<View> out = new ArrayList<View>();
+		final List<Parcels.Parcel> all = Parcels.sorted(act);
+		if (all.isEmpty()) return out;
+		int on = 0;
+		String[] names = new String[all.size()];
+		for (int i = 0; i < all.size(); i++) {
+			names[i] = all.get(i).name;
+			if (all.get(i).id == focus) on = i;
+		}
+		LinearLayout f = k.col();
+		f.addView(k.chips(names, on, new UiKit.Pick() {
+			public void pick(int i) {
+				if (i >= 0) show(all.get(i).id, HISTORY);
+			}
+		}));
+		out.add(f);
+		final Parcels.Parcel p = all.get(on);
+		List<Crops.Season> ss = Crops.seasons(CropStore.events(act, p.id), CropStore.days(act, p.id));
+		if (ss.isEmpty()) {
+			LinearLayout c = k.cardBox();
+			c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+			c.addView(k.text(Tr.t("No harvested crop yet. Each harvest becomes a season here.", "Încă nu e nicio cultură recoltată. Fiecare recoltă devine aici un sezon."), 15, k.ink, false));
+			out.add(c);
+		}
+		for (Crops.Season s : ss) {
+			LinearLayout c = k.cardBox();
+			c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+			LinearLayout r = k.row();
+			LinearLayout t = k.col();
+			String year = s.harvest.length() >= 4 ? s.harvest.substring(0, 4) : "";
+			t.addView(k.text(year + " · " + (s.agro() != null ? s.agro().name() : s.crop), 16, k.ink, true));
+			t.addView(k.text((s.sow.length() == 10 ? Tr.t("sown ", "semănat ") + dm(s.sow) + " · " : "") + (s.lost ? Tr.t("lost ", "pierdută ") : Tr.t("harvested ", "recoltat ")) + dm(s.harvest)
+					+ (s.treats > 0 ? " · " + s.treats + " " + Tr.t("treatments", "tratamente") : ""), 12.5f, k.dim, false));
+			r.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+			r.addView(k.text(s.lost ? Tr.t("lost", "pierdută") : Double.isNaN(s.tha) ? "–" : Crops.num(s.tha) + " t/ha", 16, k.ink, true));
+			c.addView(r);
+			out.add(c);
+		}
+		LinearLayout bc = k.cardBox();
+		bc.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
+		bc.addView(buttons(word("history", Tr.t("Seasons and comparison", "Sezoane și comparare"), false, new Runnable() {
+			public void run() {
+				crops.attach(root);
+				crops.seasons(p, new ArrayList<Integer>());
+			}
+		}), word("list", Tr.t("All the records", "Toate înregistrările"), false, new Runnable() {
+			public void run() {
+				crops.attach(root);
+				crops.history(p);
+			}
+		}), word("note", Tr.t("Export", "Exportă") + " ›", false, new Runnable() {
+			public void run() {
+				exportSheet(p);
+			}
+		})));
+		out.add(bc);
+		return out;
+	}
+
+	private void exportSheet(final Parcels.Parcel p) {
+		closeSheet();
+		sheet = k.new Sheet(root, "note", Tr.t("Export", "Exportă") + " · " + p.name);
+		sheet.compact = true;
+		LinearLayout c = k.col();
+		c.addView(k.text(Tr.t("Saved in Downloads.", "Se salvează în Descărcări."), 13, k.dim, false));
+		ViewGroup w = new UiKit.Wrap(act, k.px(8));
+		w.addView(word(null, "PDF", false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.export(p, 0);
+			}
+		}));
+		w.addView(word(null, "Excel (CSV)", false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.export(p, 1);
+			}
+		}));
+		w.addView(word(null, Tr.t("Everything (ZIP)", "Tot (ZIP)"), false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.export(p, 2);
+			}
+		}));
+		c.addView(w, k.lp(-1, -2, 10));
+		sheet.show(c);
+	}
+
+	// --- Notes in a few taps -------------------------------------------------------------------------
+
+	/** "Note": what kind of note, then its sheet; P is the parcel (null: the one in focus, with the choice of parcel). */
+	private void chooser(final Parcels.Parcel p0) {
+		closeSheet();
+		final List<Parcels.Parcel> all = Parcels.sorted(act);
+		if (all.isEmpty()) return;
+		final Parcels.Parcel[] cur = { p0 != null ? p0 : Parcels.get(act, focus) != null ? Parcels.get(act, focus) : all.get(0) };
+		sheet = k.new Sheet(root, "plus", Tr.t("Note", "Notează"));
+		sheet.compact = true;
+		LinearLayout c = k.col();
+		if (p0 == null && all.size() > 1) {
+			String[] names = new String[all.size()];
+			int on = 0;
+			for (int i = 0; i < all.size(); i++) {
+				names[i] = all.get(i).name;
+				if (all.get(i).id == cur[0].id) on = i;
+			}
+			c.addView(k.text(Tr.t("Parcel", "Parcela"), 13, k.dim, false));
+			c.addView(k.chips(names, on, new UiKit.Pick() {
+				public void pick(int i) {
+					if (i >= 0) cur[0] = all.get(i);
+				}
+			}), k.lp(-1, -2, 4));
+		} else c.addView(k.text(cur[0].name, 15, k.dim, true));
+		c.addView(k.text(Tr.t("What do you note?", "Ce notezi?"), 13, k.dim, false), k.lp(-1, -2, 12));
+		final Runnable[] runs = new Runnable[6];
+		String[][] opts = { { "spray", Tr.t("Sprayed", "Stropit") }, { "sprout", Tr.t("Sown", "Semănat") }, { "wheat", Tr.t("Harvested", "Recoltat") },
+				{ "drop", Tr.t("Irrigation", "Irigare") }, { "gauge", Tr.t("Measurement", "Măsurătoare") }, { "note", Tr.t("Note", "Notă") } };
+		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		for (int i = 0; i < opts.length; i++) {
+			final int which = i;
+			w.addView(word(opts[i][0], opts[i][1], false, new Runnable() {
+				public void run() {
+					Parcels.Parcel p = cur[0];
+					closeSheet();
+					crops.attach(root);
+					if (which == 0) spraySheet(p);
+					else if (which == 1) sowChoose(p);
+					else if (which == 2) harvestChoose(p);
+					else if (which == 3) crops.irrigation(p, null);
+					else if (which == 4) crops.measurement(p, null);
+					else crops.note(p, null);
+				}
+			}));
+		}
+		c.addView(w, k.lp(-1, -2, 6));
+		sheet.show(c);
+	}
+
+	private void harvestChoose(Parcels.Parcel p) {
+		Crops.State st = CropStore.state(act, p);
+		int i = -1;
+		for (int j = 0; j < st.subs.size() && i < 0; j++) if (st.subs.get(j).crop() != null && st.subs.get(j).sow.length() == 10) i = j;
+		for (int j = 0; j < st.subs.size() && i < 0; j++) if (st.subs.get(j).crop() != null) i = j;
+		if (i < 0) {
+			act.toast(Tr.t("This parcel has no crop to harvest.", "Parcela nu are cultură de recoltat."));
+			return;
+		}
+		crops.harvest(p, i);
+	}
+
+	private void sowChoose(Parcels.Parcel p) {
+		Crops.State st = CropStore.state(act, p);
+		int i = -1;
+		for (int j = 0; j < st.subs.size() && i < 0; j++) if (st.subs.get(j).crop.length() > 0) i = j;
+		if (i < 0) {
+			host.edit(p);
+			return;
+		}
+		sowSheet(p, i);
+	}
+
+	/** Sprayed: the product used last time is ticked, with its dose; one tap on Save. */
+	private void spraySheet(final Parcels.Parcel p) {
+		closeSheet();
+		crops.attach(root);
+		sheet = k.new Sheet(root, "spray", Tr.t("Sprayed", "Stropit") + " · " + p.name);
+		sheet.compact = true;
+		LinearLayout c = k.col();
+		final List<String> used = CropStore.products(act);
+		final String[] pick = { used.isEmpty() ? "" : used.get(0) };
+		final TextView dose = k.text("", 14, k.ink, true);
+		final Runnable fill = new Runnable() {
+			public void run() {
+				Crops.Ev last = crops.lastTreat(p, pick[0]);
+				dose.setText(pick[0].length() == 0 ? "–" : last != null && last.get("dose").length() > 0 ? last.get("dose") + " " + last.get("unit") + " · " + Tr.t("as last time", "ca data trecută")
+						: Tr.t("no dose written", "fără doză scrisă"));
+			}
+		};
+		if (used.isEmpty()) {
+			c.addView(k.text(Tr.t("No product written yet. Write the first one in the full form.", "Încă nu ai scris niciun produs. Scrie-l pe primul în formularul complet."), 14.5f, k.ink, false));
+		} else {
+			c.addView(k.text(Tr.t("Product", "Produs"), 13, k.dim, false));
+			final String[] names = new String[Math.min(3, used.size())];
+			for (int i = 0; i < names.length; i++) names[i] = used.get(i);
+			c.addView(k.chips(names, 0, new UiKit.Pick() {
+				public void pick(int i) {
+					pick[0] = i >= 0 ? names[i] : "";
+					fill.run();
+				}
+			}), k.lp(-1, -2, 4));
+			LinearLayout box = k.cardBox();
+			box.addView(k.text(Tr.t("Dose", "Doză"), 12, k.dim, false));
+			box.addView(dose);
+			box.addView(k.text(Tr.t("When", "Când") + ": " + Tr.t("now", "acum") + " · " + Tr.t("all the parcel", "toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
+			c.addView(box, k.lp(-1, -2, 10));
+			c.addView(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+			fill.run();
+		}
+		ViewGroup more = new UiKit.Wrap(act, k.px(8));
+		more.addView(word(null, Tr.t("Another product, more details", "Alt produs, mai multe detalii") + " ›", false, new Runnable() {
+			public void run() {
+				closeSheet();
+				crops.attach(root);
+				crops.treatment(p, null);
+			}
+		}));
+		c.addView(more, k.lp(-2, -2, 10));
+		if (used.isEmpty()) sheet.show(c);
+		else {
+			sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
+				public void run() {
+					if (pick[0].length() == 0) return;
+					done(Tr.t("Sprayed: noted in the journal", "Stropit: notat în jurnal"), crops.quickTreat(p, pick[0]));
+				}
+			});
+			sheet.show(c);
+		}
+	}
+
+	/** Sown today: the crop as planned; one tap on Save. */
+	private void sowSheet(final Parcels.Parcel p, final int sub) {
+		closeSheet();
+		crops.attach(root);
+		final Crops.State st = CropStore.state(act, p);
+		if (sub < 0 || sub >= st.subs.size() || st.subs.get(sub).crop.length() == 0) {
+			host.edit(p);
+			return;
+		}
+		Crops.Sub s = st.subs.get(sub);
+		sheet = k.new Sheet(root, "sprout", Tr.t("Sown", "Semănat") + " · " + p.name);
+		sheet.compact = true;
+		LinearLayout c = k.col();
+		LinearLayout box = k.cardBox();
+		box.addView(k.text(Tr.t("Crop", "Cultura"), 12, k.dim, false));
+		box.addView(k.text(cropName(s) + (s.variety.length() > 0 ? " · " + s.variety : ""), 17, k.ink, true));
+		double h = CropStore.hectares(p, st, sub);
+		box.addView(k.text(Tr.t("Area", "Suprafață") + ": " + (Double.isNaN(h) ? "–" : ha(h)) + " · " + Tr.t("When", "Când") + ": " + Tr.t("today", "azi"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
+		c.addView(box);
+		c.addView(k.text(Tr.t("The density and the fertiliser can be added later.", "Densitatea și îngrășământul se pot adăuga mai târziu."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+		ViewGroup more = new UiKit.Wrap(act, k.px(8));
+		more.addView(word(null, Tr.t("Another crop or date", "Altă cultură sau dată") + " ›", false, new Runnable() {
+			public void run() {
+				closeSheet();
+				host.edit(p);
+			}
+		}));
+		c.addView(more, k.lp(-2, -2, 10));
+		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
+			public void run() {
+				done(Tr.t("Sown: noted in the journal", "Semănat: notat în jurnal"), crops.quickSow(p, sub));
+			}
+		});
+		sheet.show(c);
+	}
+
+	private View undoBar;
+
+	private void done(String msg, final Runnable undo) {
+		if (sheet != null) sheet.close();
+		sheet = null;
+		show(focus, tab);
+		showUndo(msg, undo);
+	}
+
+	private void showUndo(String msg, final Runnable undo) {
+		dropUndo();
+		if (undo == null) return;
+		final LinearLayout r = k.row();
+		r.setGravity(Gravity.CENTER_VERTICAL);
+		r.setPadding(k.px(16), k.px(6), k.px(8), k.px(6));
+		r.setBackground(k.round(k.dark ? 0xFF3A3A37 : 0xFF2B2B29, k.px(24), 0));
+		TextView t = k.text(msg, 14.5f, 0xFFFFFFFF, false);
+		r.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+		TextView u = k.text(Tr.t("Undo", "Anulează"), 14.5f, 0xFFFFB38A, true);
+		u.setMinHeight(k.px(44));
+		u.setGravity(Gravity.CENTER);
+		u.setPadding(k.px(14), 0, k.px(14), 0);
+		u.setContentDescription(Tr.t("Undo", "Anulează"));
+		u.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				dropUndo();
+				undo.run();
+				show(focus, tab);
+			}
+		});
+		r.addView(u);
+		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+		lp.bottomMargin = k.px(tab >= 0 && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE ? 24 : 96);
+		lp.leftMargin = k.px(16);
+		lp.rightMargin = k.px(16);
+		undoBar = r;
+		root.addView(r, lp);
+		r.postDelayed(new Runnable() {
+			public void run() {
+				if (undoBar == r) dropUndo();
+			}
+		}, 8000);
+	}
+
+	private void dropUndo() {
+		if (undoBar != null && undoBar.getParent() == root) root.removeView(undoBar);
+		undoBar = null;
+	}
+
+	/** Redraws the page (a record was saved elsewhere). */
+	void refresh() {
+		show(focus, tab);
+	}
+}
