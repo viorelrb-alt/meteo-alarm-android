@@ -2878,3 +2878,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	При включённом переключателе Участки показывают 5 примерных участков у Călărași. Твои участки скрыты, не тронуты. Примеры не шлют уведомлений и не входят в резервную копию.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	У примерного участка Данные участка хранят почву, посев и полив: что ты напишешь, имеет приоритет, остальное отмечено как оценка. Рельеф показывает уклон и низкие места, загруженные только для зоны участка.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Пробный журнал, открытый с экрана примерных участков, записывает только то, что делает Fermier 3.0. Сохрани его в телефоне и отправь на анализ.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	В Fermier 3.0 карандаш открывает участок на карте. Контур: тяните угол, + на стороне добавляет новый, долгое нажатие удаляет его, «Найти края» считывает их со спутника. Разделить: проведите линию через участок или выберите 2 равные части; коснитесь части, чтобы выбрать культуру. Одно «Сохранить» сохраняет и то и другое; ↶ отменяет шаг.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Линия внизу слева на картах участков всегда длиной 2 см; цифры меняются с масштабом. Коснитесь её, чтобы увидеть, сколько на местности составляет 1 см экрана. Карта не приближает дальше, чем снимки остаются чёткими.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	В окне слоёв «Рельеф» накладывается на спутник или карту: зелёное ниже, оранжевое выше, стрелки показывают вниз по склону, а в заштрихованных местах может застаиваться вода (коснитесь предупреждения). Рельеф загружается сам; на странице участка кнопка «Рельеф» загружает его вручную.
+Back without saving	Назад без сохранения
+One step back	На шаг назад
+%n corners	углов: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Тяните угол. Коснитесь + на стороне, чтобы добавить новый; удерживайте угол, чтобы удалить его.
+Find the edges	Найти края
+Coordinates	Координаты
+Name and crop	Название и культура
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Проведите пальцем линию через участок. Коснитесь части, чтобы выбрать культуру.
+choose the crop	выберите культуру
+2 equal parts	2 равные части
++ Second line	+ Вторая линия
+− Second line	− Вторая линия
+Join the parts	Объединить части
+Crop · part 	Культура · часть 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Другая культура, сорт и дата сева: Контур › Название и культура, после сохранения.
+Draw a line first; its points are typed here.	Сначала проведите линию; её точки вводятся здесь.
+Outline and Split	Контур и Разделить
+↶ undoes the last change. Back leaves without saving.	↶ отменяет последнее изменение. Назад выходит без сохранения.
+One Save keeps the outline and the split together.	Одно «Сохранить» сохраняет контур и разделение вместе.
+Map scale	Масштаб карты
+Lower place	Низкое место
+about %s ha	около %s га
+slope %s	уклон %s
+falls towards: %s	понижается к: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Здесь может стоять вода. Оценено по рельефу (около %s м на точку), поэтому мелкие впадины не видны.
+Water stands here	Здесь стоит вода
+No water stands	Вода не стоит
+Saved in the parcel's data	Сохранено в данных участка
+The terrain downloads by itself. Without internet it waits and tries again.	Рельеф загружается сам. Без интернета он ждёт и пробует снова.
+on	вкл.
+off	выкл.
+Water may stand here	Здесь может стоять вода
+1 cm on the screen = %s on the ground	1 см на экране = %s на местности
+lower ground	ниже
+↓ downhill	↓ вниз
+higher	выше
+Downloaded last: %s. It also downloads by itself when the corners change.	Последняя загрузка: %s. Он загружается и сам, когда меняются углы.

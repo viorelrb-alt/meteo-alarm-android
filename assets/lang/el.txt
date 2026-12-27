@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Με τον διακόπτη ανοιχτό, τα Αγροτεμάχια δείχνουν 5 δείγματα κοντά στο Călărași. Τα δικά σου αγροτεμάχια είναι κρυμμένα, ανέγγιχτα. Τα δείγματα δεν στέλνουν ειδοποιήσεις και δεν μπαίνουν στο αντίγραφο ασφαλείας.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Σε δείγμα αγροτεμαχίου, τα Στοιχεία αγροτεμαχίου κρατούν το έδαφος, τη σπορά και την άρδευση: ό,τι γράφεις έχει προτεραιότητα, τα υπόλοιπα σημειώνονται ως εκτίμηση. Το Έδαφος δείχνει την κλίση και τα χαμηλότερα σημεία, που κατεβαίνουν μόνο για την περιοχή του αγροτεμαχίου.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Το Δοκιμαστικό ημερολόγιο, που ανοίγει από την οθόνη των δειγμάτων, σημειώνει μόνο ό,τι κάνει το Fermier 3.0. Αποθήκευσέ το στο τηλέφωνο και στείλ' το για ανάλυση.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	Στο Fermier 3.0 το μολύβι ανοίγει το αγροτεμάχιο στον χάρτη. Περίγραμμα: σύρετε μια γωνία, το + σε μια πλευρά προσθέτει μία, το παρατεταμένο πάτημα τη σβήνει, το «Εύρεση ορίων» τα διαβάζει από τον δορυφόρο. Διαίρεση: σύρετε μια γραμμή στο αγροτεμάχιο ή πάρτε 2 ίσα μέρη· αγγίξτε ένα μέρος για να διαλέξετε καλλιέργεια. Μία Αποθήκευση κρατά και τα δύο· το ↶ αναιρεί ένα βήμα.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Η γραμμή κάτω αριστερά στους χάρτες αγροτεμαχίων έχει πάντα μήκος 2 cm· οι αριθμοί αλλάζουν με το ζουμ. Αγγίξτε την για να δείτε τι είναι στο χωράφι 1 cm της οθόνης. Ο χάρτης δεν μεγεθύνει πέρα από εκεί όπου οι εικόνες μένουν καθαρές.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	Στο πλαίσιο των επιπέδων, το Έδαφος μπαίνει πάνω από τον δορυφόρο ή τον χάρτη: το πράσινο είναι χαμηλότερα, το πορτοκαλί ψηλότερα, τα βέλη δείχνουν την κατηφόρα και στα διαγραμμισμένα σημεία μπορεί να λιμνάσει νερό (αγγίξτε την προειδοποίηση). Το ανάγλυφο κατεβαίνει μόνο του· στη σελίδα του αγροτεμαχίου, το Έδαφος το κατεβάζει χειροκίνητα.
+Back without saving	Πίσω χωρίς αποθήκευση
+One step back	Ένα βήμα πίσω
+%n corners	%n γωνίες
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Σύρετε μια γωνία. Αγγίξτε το + σε μια πλευρά για να προσθέσετε μία· κρατήστε πατημένη μια γωνία για να τη σβήσετε.
+Find the edges	Εύρεση ορίων
+Coordinates	Συντεταγμένες
+Name and crop	Όνομα και καλλιέργεια
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Σύρετε με το δάχτυλο μια γραμμή στο αγροτεμάχιο. Αγγίξτε ένα μέρος για να διαλέξετε καλλιέργεια.
+choose the crop	διαλέξτε καλλιέργεια
+2 equal parts	2 ίσα μέρη
++ Second line	+ Δεύτερη γραμμή
+− Second line	− Δεύτερη γραμμή
+Join the parts	Ένωση των μερών
+Crop · part 	Καλλιέργεια · μέρος 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Άλλη καλλιέργεια, ποικιλία και ημερομηνία σποράς: Περίγραμμα › Όνομα και καλλιέργεια, μετά την Αποθήκευση.
+Draw a line first; its points are typed here.	Σύρετε πρώτα μια γραμμή· τα σημεία της γράφονται εδώ.
+Outline and Split	Περίγραμμα και Διαίρεση
+↶ undoes the last change. Back leaves without saving.	Το ↶ αναιρεί την τελευταία αλλαγή. Το Πίσω βγαίνει χωρίς αποθήκευση.
+One Save keeps the outline and the split together.	Μία Αποθήκευση κρατά μαζί το περίγραμμα και τη διαίρεση.
+Map scale	Κλίμακα χάρτη
+Lower place	Χαμηλό σημείο
+about %s ha	περίπου %s ha
+slope %s	κλίση %s
+falls towards: %s	κατηφορίζει προς: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Εδώ μπορεί να λιμνάσει νερό. Εκτίμηση από το ανάγλυφο (περίπου %s m ανά σημείο), άρα οι μικρές λακκούβες δεν φαίνονται.
+Water stands here	Εδώ λιμνάζει νερό
+No water stands	Δεν λιμνάζει νερό
+Saved in the parcel's data	Αποθηκεύτηκε στα στοιχεία του αγροτεμαχίου
+The terrain downloads by itself. Without internet it waits and tries again.	Το έδαφος κατεβαίνει μόνο του. Χωρίς internet περιμένει και ξαναδοκιμάζει.
+on	ενεργό
+off	ανενεργό
+Water may stand here	Εδώ μπορεί να λιμνάσει νερό
+1 cm on the screen = %s on the ground	1 cm στην οθόνη = %s στο χωράφι
+lower ground	χαμηλότερα
+↓ downhill	↓ κατηφόρα
+higher	ψηλότερα
+Downloaded last: %s. It also downloads by itself when the corners change.	Τελευταία λήψη: %s. Κατεβαίνει και μόνο του όταν αλλάζουν οι γωνίες.

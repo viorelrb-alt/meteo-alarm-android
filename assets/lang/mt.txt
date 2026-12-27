@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Bl-iswiċċ mixgħul, Għelieqi juru 5 għelieqi ta' eżempju ħdejn Călărași. L-għelieqi tiegħek huma moħbija, mhux mmessuha. L-eżempji ma jibagħtux notifiki u mhumiex fil-backup.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	F'għalqa ta' eżempju, id-Dejta tal-parcella żżomm ir-ras, iż-żrigħ u l-irrigazzjoni: dak li tikteb għandu l-prijorità, il-bqija huwa mmarkat bħala stima. It-Terren juri l-inklinazzjoni u l-postijiet baxxi, imniżżla biss għaż-żona tal-parcella.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Id-Djarju tal-prova, miftuħ mill-iskrin tal-għelieqi ta' eżempju, jinnota biss dak li jagħmel Fermier 3.0. Salvah fit-telefon u ibgħatu għall-analiżi.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	F'Fermier 3.0 il-lapes jiftaħ ir-raba' fuq il-mappa. Kontorn: kaxkar rokna, + fuq ġenb iżid waħda, għafsa twila tħassarha, „Sib it-truf” jaqrahom mis-satellita. Aqsam: pinġi linja minn naħa għal oħra jew agħżel 2 partijiet indaqs; mess parti biex tagħżel il-wiċċ tar-raba'. Issejvja waħda żżomm it-tnejn; ↶ tħassar pass.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Il-linja fl-isfel fuq ix-xellug tal-mapep tar-raba' hija dejjem twila 2 cm; in-numri jinbidlu maż-żoom. Messha biex taqra kemm hu 1 cm tal-iskrin fl-għalqa. Il-mappa ma tkabbarx aktar minn fejn l-istampi jibqgħu ċari.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	Fil-kaxxa tas-saffi, it-Terren jitqiegħed fuq is-satellita jew il-mappa: l-aħdar hu aktar baxx, l-oranġjo aktar għoli, il-vleġeġ juru n-niżla u fil-postijiet immarkati bil-linji jista' joqgħod l-ilma (mess it-twissija). Ir-riljiev jitniżżel waħdu; fil-paġna tar-raba', it-Terren iniżżlu bl-idejn.
+Back without saving	Lura mingħajr issejvjar
+One step back	Pass lura
+%n corners	%n irkejjen
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Kaxkar rokna. Mess + fuq ġenb biex iżżid waħda; żomm rokna magħfusa biex tħassarha.
+Find the edges	Sib it-truf
+Coordinates	Koordinati
+Name and crop	Isem u wiċċ tar-raba'
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Pinġi b'sebgħek linja minn naħa għal oħra tar-raba'. Mess parti biex tagħżel xi tiżra'.
+choose the crop	agħżel x'tiżra'
+2 equal parts	2 partijiet indaqs
++ Second line	+ It-tieni linja
+− Second line	− It-tieni linja
+Join the parts	Għaqqad il-partijiet
+Crop · part 	Wiċċ · parti 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Wiċċ ieħor, il-varjetà u d-data taż-żrigħ: Kontorn › Isem u wiċċ tar-raba', wara li tissejvja.
+Draw a line first; its points are typed here.	L-ewwel pinġi linja; il-punti tagħha jinkitbu hawn.
+Outline and Split	Kontorn u Aqsam
+↶ undoes the last change. Back leaves without saving.	↶ tħassar l-aħħar bidla. Lura toħroġ mingħajr issejvjar.
+One Save keeps the outline and the split together.	Issejvja waħda żżomm il-kontorn u l-qsim flimkien.
+Map scale	Skala tal-mappa
+Lower place	Post baxx
+about %s ha	madwar %s ha
+slope %s	niżla %s
+falls towards: %s	tinżel lejn: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Hawn jista' joqgħod l-ilma. Stima mir-riljiev (madwar %s m kull punt), għalhekk il-ħofor żgħar ma jidhrux.
+Water stands here	Hawn joqgħod l-ilma
+No water stands	Ma joqgħodx ilma
+Saved in the parcel's data	Issejvjat fid-dejta tal-parċella
+The terrain downloads by itself. Without internet it waits and tries again.	It-terren jitniżżel waħdu. Mingħajr internet jistenna u jerġa' jipprova.
+on	mixgħul
+off	mitfi
+Water may stand here	Hawn jista' joqgħod l-ilma
+1 cm on the screen = %s on the ground	1 cm fuq l-iskrin = %s fl-għalqa
+lower ground	aktar baxx
+↓ downhill	↓ niżla
+higher	aktar għoli
+Downloaded last: %s. It also downloads by itself when the corners change.	L-aħħar tniżżil: %s. Jitniżżel ukoll waħdu meta jinbidlu l-irkejjen.

@@ -1,5 +1,9 @@
-Versione attuale: v.3.011 · 27.12.2026
+Versione attuale: v.3.012 · 27.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Parcella sulla mappa (Fermier 3.0)|La matita apre la mappa: Contorno e Dividi, con un solo Salva.
+»@map Terreno|Un livello su satellite o mappa; il rilievo si scarica da solo.
+»@map Scala della mappa|Una linea di 2 cm; toccala per la spiegazione. Lo zoom si ferma a 18.
+»@parcel Elenco parcelle|Nomi, colture e avvisi si vedono per intero.
 »@parcel Fermier 3.0 (in corso)|Il tutorial in Impostazioni include ora Fermier 3.0. Annulla e Salva sono sempre visibili nei dati della parcella.
 »@parcel Coltura persa|Data, causa e quanto; resta in Stagioni e nel PDF.
 »@log Diario|Conserva gli ultimi 30 giorni.

@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Med strömbrytaren på visar Skiften 5 exempelskiften nära Călărași. Dina egna skiften är dolda, orörda. Exemplen skickar inga aviseringar och ingår inte i säkerhetskopian.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	På ett exempelskifte rymmer Skiftets uppgifter marken, sådden och bevattningen: det du skriver gäller först, resten är markerat som uppskattning. Terrängen visar lutning och lägre ställen, hämtade bara för skiftets område.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Provloggen, öppnad från skärmen med exempelskiften, noterar bara vad Fermier 3.0 gör. Spara den i telefonen och skicka den för analys.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	I Fermier 3.0 öppnar pennan skiftet på kartan. Kontur: dra i ett hörn, + på en sida lägger till ett, ett långt tryck tar bort det, ”Hitta kanterna” läser dem från satelliten. Dela: dra en linje över skiftet eller välj 2 lika delar; tryck på en del för att välja gröda. Ett Spara behåller båda; ↶ ångrar ett steg.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Linjen nere till vänster på skifteskartorna är alltid 2 cm lång; siffrorna ändras med zoomen. Tryck på den för att se vad 1 cm på skärmen motsvarar i fält. Kartan zoomar inte närmare än att bilderna förblir skarpa.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	I lagerrutan läggs Terräng över satellit eller karta: grönt är lägre, orange högre, pilarna pekar nedför och på de streckade ställena kan vatten bli stående (tryck på varningen). Reliefen hämtas av sig själv; på skiftets sida hämtar Terräng den för hand.
+Back without saving	Tillbaka utan att spara
+One step back	Ett steg tillbaka
+%n corners	%n hörn
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Dra i ett hörn. Tryck på + på en sida för att lägga till ett; håll ett hörn intryckt för att ta bort det.
+Find the edges	Hitta kanterna
+Coordinates	Koordinater
+Name and crop	Namn och gröda
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Dra med fingret en linje över skiftet. Tryck på en del för att välja gröda.
+choose the crop	välj gröda
+2 equal parts	2 lika delar
++ Second line	+ Andra linjen
+− Second line	− Andra linjen
+Join the parts	Slå ihop delarna
+Crop · part 	Gröda · del 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	En annan gröda, sorten och sådatumet: Kontur › Namn och gröda, efter Spara.
+Draw a line first; its points are typed here.	Dra först en linje; dess punkter skrivs här.
+Outline and Split	Kontur och Dela
+↶ undoes the last change. Back leaves without saving.	↶ ångrar den senaste ändringen. Tillbaka går ut utan att spara.
+One Save keeps the outline and the split together.	Ett Spara behåller kontur och delning tillsammans.
+Map scale	Kartans skala
+Lower place	Lågt ställe
+about %s ha	cirka %s ha
+slope %s	lutning %s
+falls towards: %s	faller mot: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Vatten kan bli stående här. Uppskattat från reliefen (cirka %s m per punkt), så små svackor syns inte.
+Water stands here	Här står vatten
+No water stands	Här står inget vatten
+Saved in the parcel's data	Sparat i skiftets uppgifter
+The terrain downloads by itself. Without internet it waits and tries again.	Terrängen hämtas av sig själv. Utan internet väntar den och försöker igen.
+on	på
+off	av
+Water may stand here	Vatten kan bli stående här
+1 cm on the screen = %s on the ground	1 cm på skärmen = %s i fält
+lower ground	lägre
+↓ downhill	↓ nedför
+higher	högre
+Downloaded last: %s. It also downloads by itself when the corners change.	Senast hämtad: %s. Den hämtas också av sig själv när hörnen ändras.

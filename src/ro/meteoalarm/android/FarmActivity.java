@@ -194,7 +194,8 @@ public final class FarmActivity extends Activity {
 			else if (entry.equals("edit")) {
 				// v2.020: from the Statistics of the main screen; back or Save return there.
 				editBack = 2;
-				showEdit(p);
+				if (Demo3.on(this) && getIntent().getStringExtra("resow") == null && p.corners != null && p.corners.length >= 6) showPlot(p, PlotPage.OUTLINE);
+				else showEdit(p);
 				// v2.363: sowing again after a lost crop, from the main screen
 				String resow = getIntent().getStringExtra("resow");
 				if (resow != null && resow.length() == 1 && editor != null) editor.resow(resow.charAt(0));
@@ -251,7 +252,13 @@ public final class FarmActivity extends Activity {
 		String corners = Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează.");
 		String coords = Tr.t("Parcel coordinates", "Coordonatele parcelei"), parcels = Tr.t("Parcels", "Parcele");
-		if (screen.equals("plist")) {
+		if (screen.equals("plot")) {
+			l.add(step(Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot(), "plotmode"));
+			l.add(step(Tr.t("One step back", "Înapoi un pas"), Tr.t("↶ undoes the last change. Back leaves without saving.", "↶ anulează ultima schimbare. Înapoi iese fără salvare."), "undo"));
+			l.add(step(Tr.t("Save", "Salvează"), Tr.t("One Save keeps the outline and the split together.", "O singură salvare păstrează și conturul, și împărțirea."), "plotsave"));
+			l.add(step(Tr.t("Terrain", "Terenul"), PlotPage.helpGround(), "layers"));
+			l.add(step(Tr.t("Map scale", "Scara hărții"), PlotPage.helpScale(), "scale"));
+		} else if (screen.equals("plist")) {
 			// v3.010 (Fermier 3.0, faza 1): the card of the examples, first
 			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
 					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți."), "f3card"));
@@ -294,6 +301,8 @@ public final class FarmActivity extends Activity {
 			}
 			l.add(step(Tr.t("Map views", "Vederile hărții"), Tr.t("On the Parcels map, under ＋ and − (in landscape the two are on one row). One layer at a time; data: Open-Meteo.",
 					"Pe harta Parcele, sub ＋ și − (în peisaj cei doi stau pe un rând). Un singur strat odată; date: Open-Meteo."), "layers"));
+			l.add(step(Tr.t("Terrain", "Terenul"), PlotPage.helpGround(), "layers"));
+			l.add(step(Tr.t("Map scale", "Scara hărții"), PlotPage.helpScale(), "scale"));
 		} else {
 			// a parcel's corners: a new one, or one that exists (its box, or the page with the map)
 			if (newEditId < 0 && !mapCornersOn()) l.add(step(coords, corners, "newbox"));
@@ -318,7 +327,7 @@ public final class FarmActivity extends Activity {
 			else stats.startTour();
 			return;
 		}
-		boolean map = screen.equals("list") || screen.equals("map"); // the map keeps the whole width, the card goes over its free side
+		boolean map = screen.equals("list") || screen.equals("map") || screen.equals("plot"); // the map keeps the whole width, the card goes over its free side
 		List<Tour.Step> l = helpSteps();
 		tourSide = !map && Tour.makeRoom(root);
 		if (tourSide) helpRedraw();
@@ -396,10 +405,24 @@ public final class FarmActivity extends Activity {
 			else home();
 			return;
 		}
+		if (screen.equals("plot")) {
+			if (plot != null && plot.back()) return;
+			Log3.i(this, "CONTUR", "închis fără salvare");
+			plot = null;
+			if (editBack == 2) finish();
+			else if (editBack == 1) showStats(curId);
+			else home();
+			return;
+		}
 		if (screen.equals("pedit")) {
 			if (editor != null && editor.closeSheet()) return;
 			editor = null;
-			if (editBack == 2) finish();
+			if (plotBehind && plot != null) {
+				plotBehind = false;
+				scr("plot");
+				bandOn(false);
+				plot.show();
+			} else if (editBack == 2) finish();
 			else if (editBack == 1) showStats(curId);
 			else home();
 			return;
@@ -1225,7 +1248,7 @@ public final class FarmActivity extends Activity {
 		return col;
 	}
 
-	private void toast(String s) {
+	void toast(String s) {
 		Toast.makeText(this, s, Toast.LENGTH_LONG).show();
 	}
 
@@ -1309,6 +1332,7 @@ public final class FarmActivity extends Activity {
 		else if (screen.equals("parcel")) showParcel(curId);
 		else if (screen.equals("stats")) showStats(curId);
 		else if (screen.equals("pedit") && editor != null) editor.show(root, editor.p);
+		else if (screen.equals("plot") && plot != null) plot.show();
 		else if (screen.equals("map") && map != null && mapNameIn != null)
 			showMap(mapId, mapNameIn.getText().toString(), map.lat(), map.lon(), map.zoom(), mapBack);
 		UiKit.turnAll(root); // v2.348: a window left open takes the turned screen's size
@@ -1400,8 +1424,156 @@ public final class FarmActivity extends Activity {
 		Log.i(this, "FERMIER", "editare parcelă: " + p.name);
 		editBack = screen.equals("stats") ? 1 : 0;
 		editor = null;
-		showEdit(p);
+		// v3.012 (Viorel 27.12, Fermier 3.0): the pencil opens the parcel straight on the map.
+		if (Demo3.on(this) && p.corners != null && p.corners.length >= 6) showPlot(p, PlotPage.OUTLINE);
+		else showEdit(p);
 	}
+
+	// --- v3.012: the outline and the split on one map (Fermier 3.0), the Terrain layer, the scale ----
+
+	private PlotPage plot;
+	/** The form opened from the plot page ("Name and crop"): back returns there. */
+	private boolean plotBehind;
+
+	private void showPlot(Parcels.Parcel p, int mode) {
+		if (p == null) {
+			home();
+			return;
+		}
+		scr("plot");
+		bandOn(false);
+		curId = p.id;
+		overlay = null;
+		if (farmTools != null) {
+			farmTools.stop();
+			farmTools = null;
+		}
+		newReset();
+		plotBehind = false;
+		plot = new PlotPage(this, kit(), root, p, mode);
+		Log.i(this, "FERMIER", "parcela pe hartă: " + p.name);
+		Log3.i(this, "CONTUR", p.name + ": deschis");
+		plot.show();
+		TerrainLayer.sync(this, java.util.Collections.singletonList(p), terrainCame);
+	}
+
+	void plotMap(MapView m) {
+		map = m;
+		m.setImperial(imp);
+		if (!Double.isNaN(meLa)) m.setMe(meLa, meLo);
+	}
+
+	void gpsOnMap() {
+		centerMe = true;
+		locate();
+	}
+
+	void plotFloats(FrameLayout box, MapView m, boolean tab, int below) {
+		int keep = topIn;
+		topIn = below;
+		leftFloats(box, m, tab);
+		topIn = keep;
+	}
+
+	/** "Name and crop": the form with the outline and the split as they stand; its Save keeps all. */
+	void plotForm() {
+		Parcels.Parcel q = plot.working();
+		ro.meteoalarm.android.core.Crops.State st = plot.st.copy();
+		editor = null;
+		plotBehind = true;
+		showEdit(q);
+		if (editor != null) {
+			editor.st = st;
+			editor.show(root, q);
+		}
+	}
+
+	void plotDone(long id) {
+		plot = null;
+		plotBehind = false;
+		listLat = Double.NaN;
+		TerrainLayer.sync(this, Parcels.all(this), terrainCame);
+		if (editBack == 2) finish();
+		else if (editBack == 1) showStats(id);
+		else home();
+	}
+
+	void parcelMoved(Parcels.Parcel q) {
+		Fetcher.prefs(this).edit().putLong("pf_" + q.id, 0).putLong("pmf_" + q.id, 0).apply();
+		fetchNow(q);
+	}
+
+	/** A parcel's relief was downloaded: the map on the screen takes it. */
+	private final Runnable terrainCame = new Runnable() {
+		public void run() {
+			if (!isFinishing()) terrainRefresh();
+		}
+	};
+
+	private void terrainRefresh() {
+		if ("plot".equals(screen) && plot != null) plot.terrain();
+		else if ("list".equals(screen) && listMap != null) {
+			listMap.setTerrain(TerrainLayer.on(this) ? TerrainLayer.items(this, Parcels.all(this)) : null);
+			if (listScale != null) {
+				listScale.requestLayout();
+				listScale.invalidate();
+			}
+		}
+	}
+
+	/** The warning on the map was tapped: what the relief says about the lower place. */
+	void terrainDetails(final TerrainLayer.Item it) {
+		final UiKit k = kit();
+		final UiKit.Sheet sh = k.new Sheet(root, "mountain", Tr.t("Lower place", "Loc jos"));
+		sh.compact = true;
+		LinearLayout c = k.col();
+		c.addView(k.text(it.name, 15, k.dim, true));
+		double area = it.zones.isEmpty() ? 0 : it.zones.get(0)[2];
+		c.addView(k.text(Tr.t("about %s ha", "circa %s ha").replace("%s", String.format(java.util.Locale.ROOT, "%.1f", area).replace('.', ',')) + " · "
+				+ Tr.t("slope %s", "pantă %s").replace("%s", it.t.slopeText().split(" · ")[0]) + " · " + Tr.t("falls towards: %s", "coboară spre: %s").replace("%s", it.t.aspectText()), 16, k.ink, true), k.lp(-1, -2, 8));
+		c.addView(k.text(Tr.t("Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.", "Aici poate bălti apa. Estimat din relief (circa %s m pe punct), deci denivelările mici nu se văd.").replace("%s", "" + Math.round(it.t.cellM)), 14, k.dim, false), k.lp(-1, -2, 8));
+		if (Demo3.on(this)) {
+			UiKit.Wrap w = new UiKit.Wrap(this, k.px(8));
+			String[] say = { Tr.t("Water stands here", "Băltește aici"), Tr.t("No water stands", "Nu băltește") };
+			final int[] value = { 2, 0 };
+			for (int i = 0; i < 2; i++) {
+				final int v = value[i];
+				android.widget.TextView b = k.button(say[i], false);
+				b.setMinHeight(k.px(44));
+				b.setPadding(k.px(18), 0, k.px(18), 0);
+				b.setOnClickListener(new View.OnClickListener() {
+					public void onClick(View x) {
+						ParcelData3.water(FarmActivity.this, it.id, v);
+						sh.close();
+						toast(Tr.t("Saved in the parcel's data", "Salvat în datele parcelei"));
+					}
+				});
+				w.addView(b);
+			}
+			c.addView(w, k.lp(-1, -2, 10));
+		}
+		sh.show(c);
+		Log3.i(this, "TEREN", it.name + ": atinsă avertizarea de pe hartă");
+	}
+
+	/** The scale of the Parcels map and its place: above the cards (portrait), in the corner (landscape). */
+	private ScaleBar listScale;
+
+	private void listScalePlace() {
+		if (listScale == null || listMap == null) return;
+		final FrameLayout.LayoutParams l = (FrameLayout.LayoutParams) listScale.getLayoutParams();
+		int mg = px(12);
+		int bottom = mg + px(10);
+		if (newBox != null && !land()) bottom = ((FrameLayout.LayoutParams) newBox.getLayoutParams()).bottomMargin + newBox.getHeight() + px(8);
+		else if (!land() && newBox == null) bottom = listCards + px(8);
+		if (listMap.layer() != MapView.L_NONE) bottom += px(104);
+		l.leftMargin = mg + (land() ? sideL : 0);
+		l.bottomMargin = bottom;
+		listScale.setLayoutParams(l);
+	}
+
+	/** The room the cards take at the bottom of the Parcels map (portrait). */
+	private int listCards;
 
 	/**
 	 * The name and, in landscape, the coordinates on the same line when there is room (v2.80,
@@ -1543,7 +1715,7 @@ public final class FarmActivity extends Activity {
 	}
 
 	/** The GPS button's crosshair (drawn, blue as the dot of the phone's position). */
-	private View crosshair() {
+	View crosshair() {
 		return new View(this) {
 			final Paint pt = new Paint(Paint.ANTI_ALIAS_FLAG);
 
@@ -1846,7 +2018,17 @@ public final class FarmActivity extends Activity {
 			root.setPadding(0, 0, 0, root.getPaddingBottom());
 			applySides();
 		}
+		listScale = new ScaleBar(this, m, dark);
+		listScale.topLimit = topIn + px(70);
+		mapBox.addView(Tour.mark(listScale, "scale"), new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT));
 		leftFloats(mapBox, m, tab);
+		m.setOnTerrainTap(new MapView.TerrainTap() {
+			public void tapped(TerrainLayer.Item item) {
+				terrainDetails(item);
+			}
+		});
+		m.setTerrain(TerrainLayer.on(this) ? TerrainLayer.items(this, all) : null);
+		TerrainLayer.sync(this, all, terrainCame);
 
 		final int fb = px(tab ? 46 : 42), mg = px(12), gap = px(10);
 		// The height the top sheet takes in landscape (its row), so the cards start under it.
@@ -1862,6 +2044,8 @@ public final class FarmActivity extends Activity {
 		if (all.isEmpty()) m.setPads(0, px(110) + up);
 		else if (land) m.setPads(side + px(4), 0);
 		else m.setPads(0, side + mg + px(14) + up);
+		listCards = all.isEmpty() ? px(110) + up : side + mg + px(14) + up;
+		listScalePlace();
 		// v2.260 (Viorel 30.11): as the weather map: with a weather layer on, the hours' bar with ▶ over the map's bottom.
 		farmTools = new MapTools(this, mapBox, m, dark, "farmMap", "FERMIER");
 		if (all.isEmpty()) farmTools.hoursBar(px(110) + up, mg, mg);
@@ -1992,7 +2176,7 @@ public final class FarmActivity extends Activity {
 	// --- v2.160 (Viorel): the map's buttons in a glass box under ＋ and −, which folds up -------------
 
 	/** Kinds of the box's rows: the views, the layers, and the arrows that open and close it. */
-	private static final int K_SAT = 0, K_MAP = 1, K_CLOUD = 2, K_TEMP = 3, K_RAIN = 4, K_OPEN = 5, K_CLOSE = 6;
+	private static final int K_SAT = 0, K_MAP = 1, K_CLOUD = 2, K_TEMP = 3, K_RAIN = 4, K_OPEN = 5, K_CLOSE = 6, K_TERRAIN = 7;
 	private boolean boxOpen;
 	private final Handler boxUi = new Handler(Looper.getMainLooper());
 	private Runnable boxIdle;
@@ -2025,12 +2209,20 @@ public final class FarmActivity extends Activity {
 		fill[0] = new Runnable() {
 			public void run() {
 				box.removeAllViews();
+				// The open box covers the scale's corner on a low screen: the scale waits.
+				if (m == listMap && listScale != null) listScale.setVisibility(boxOpen && land() ? View.INVISIBLE : View.VISIBLE);
 				int[] kinds;
 				int ly = m.layer();
 				int view = m.style() == 1 ? K_SAT : K_MAP;
-				if (boxOpen) kinds = new int[] { K_CLOSE, K_SAT, K_MAP, K_CLOUD, K_TEMP, K_RAIN };
-				else if (ly == MapView.L_NONE) kinds = new int[] { view, K_OPEN };
-				else kinds = new int[] { view, ly == MapView.L_CLOUD ? K_CLOUD : ly == MapView.L_TEMP ? K_TEMP : K_RAIN, K_OPEN };
+				// v3.012: Terrain goes on and off by itself, over either view and beside a weather layer.
+				int weather = ly == MapView.L_CLOUD ? K_CLOUD : ly == MapView.L_TEMP ? K_TEMP : K_RAIN;
+				boolean ground = TerrainLayer.on(FarmActivity.this);
+				if (boxOpen) kinds = new int[] { K_CLOSE, K_SAT, K_MAP, K_TERRAIN, K_CLOUD, K_TEMP, K_RAIN };
+				else if (ly == MapView.L_NONE) kinds = ground ? new int[] { view, K_TERRAIN, K_OPEN } : new int[] { view, K_OPEN };
+				else kinds = ground ? new int[] { view, K_TERRAIN, weather, K_OPEN } : new int[] { view, weather, K_OPEN };
+				// A low screen (landscape): the open box's rows get lower, so all of them fit.
+				int row = fb;
+				if (boxOpen && mapBox.getHeight() > 0) row = Math.max(px(32), Math.min(fb, (mapBox.getHeight() - bl.topMargin - arrowH - px(6)) / 6));
 				for (final int k : kinds) {
 					View v = boxRow(k, m);
 					v.setOnClickListener(new View.OnClickListener() {
@@ -2038,7 +2230,7 @@ public final class FarmActivity extends Activity {
 							boxTap(k, m, box, fill[0], fold[0]);
 						}
 					});
-					box.addView(v, new LinearLayout.LayoutParams(fb, k == K_OPEN || k == K_CLOSE ? arrowH : fb));
+					box.addView(v, new LinearLayout.LayoutParams(fb, k == K_OPEN || k == K_CLOSE ? arrowH : row));
 				}
 			}
 		};
@@ -2047,7 +2239,7 @@ public final class FarmActivity extends Activity {
 				boxUi.removeCallbacks(boxIdle);
 				boxOpen = false;
 				int from = box.getHeight();
-				int to = fb + arrowH + (m.layer() != MapView.L_NONE ? fb : 0);
+				int to = fb + arrowH + (m.layer() != MapView.L_NONE ? fb : 0) + (TerrainLayer.on(FarmActivity.this) ? fb : 0);
 				animateBox(box, from, to, new Runnable() {
 					public void run() {
 						fill[0].run();
@@ -2072,7 +2264,9 @@ public final class FarmActivity extends Activity {
 			int from = box.getHeight();
 			fill.run();
 			int fb = box.getWidth();
-			animateBox(box, from, px(30) + 5 * fb, null);
+			int tall = 0;
+			for (int i = 0; i < box.getChildCount(); i++) tall += box.getChildAt(i).getLayoutParams().height;
+			animateBox(box, from, tall, null);
 			Log.i(this, "FERMIER", "harta: caseta butoanelor deschisă");
 		} else if (k == K_CLOSE) {
 			fold.run();
@@ -2082,6 +2276,19 @@ public final class FarmActivity extends Activity {
 			Fetcher.prefs(this).edit().putInt("mapStyle", m.style()).apply();
 			if (newBox != null && newFind != null) newFind.run();
 			Log.i(this, "FERMIER", "harta: " + (k == K_SAT ? "satelit" : "hartă"));
+			fold.run();
+			return;
+		} else if (k == K_TERRAIN) {
+			boolean want = !TerrainLayer.on(this);
+			TerrainLayer.set(this, want);
+			terrainRefresh();
+			if (want) {
+				boolean missing = false;
+				for (Parcels.Parcel q : Parcels.all(this)) missing |= q.corners != null && ParcelData3.Terrain.load(this, q.id) == null;
+				if (missing) toast(Tr.t("The terrain downloads by itself. Without internet it waits and tries again.", "Terenul se descarcă singur. Fără internet așteaptă și reia."));
+				TerrainLayer.sync(this, Parcels.all(this), terrainCame);
+			}
+			Log.i(this, "FERMIER", "harta: teren " + (want ? "pornit" : "oprit"));
 			fold.run();
 			return;
 		} else {
@@ -2097,6 +2304,7 @@ public final class FarmActivity extends Activity {
 			m.setLayer(m.layer() == want ? MapView.L_NONE : want);
 			Fetcher.prefs(this).edit().putInt("mapLayer", m.layer()).apply();
 			if (farmTools != null && m == listMap) farmTools.bars();
+			if (m == listMap) listScalePlace();
 			Log.i(this, "FERMIER", "harta: strat " + (m.layer() == MapView.L_NONE ? "oprit" : k == K_CLOUD ? "nori" : k == K_TEMP ? "temperaturi" : "ploi"));
 			fold.run();
 			return;
@@ -2144,7 +2352,7 @@ public final class FarmActivity extends Activity {
 			protected void onDraw(Canvas c) {
 				float s = getWidth(), cx = s / 2f, cy = getHeight() / 2f, r = s * 0.24f;
 				int ly = m.layer();
-				boolean on = kind == K_SAT ? m.style() == 1 : kind == K_MAP ? m.style() == 0 : kind == K_CLOUD ? ly == MapView.L_CLOUD : kind == K_TEMP ? ly == MapView.L_TEMP : kind == K_RAIN && ly == MapView.L_RAIN;
+				boolean on = kind == K_SAT ? m.style() == 1 : kind == K_MAP ? m.style() == 0 : kind == K_CLOUD ? ly == MapView.L_CLOUD : kind == K_TEMP ? ly == MapView.L_TEMP : kind == K_TERRAIN ? TerrainLayer.on(FarmActivity.this) : kind == K_RAIN && ly == MapView.L_RAIN;
 				boolean off = kind == K_RAIN && !on && !m.rainNear();
 				int col = off ? dim : on ? accent : ink;
 				if (on) {
@@ -2187,6 +2395,16 @@ public final class FarmActivity extends Activity {
 					c.drawPath(p, pt);
 					c.drawLine(x0 + t, y0, x0 + t, y0 + h * 0.88f, pt);
 					c.drawLine(x0 + 2 * t, y0 + h * 0.12f, x0 + 2 * t, y0 + h, pt);
+				} else if (kind == K_TERRAIN) {
+					// Two hills.
+					float b = cy + r * 0.7f;
+					p.moveTo(cx - r * 1.2f, b);
+					p.lineTo(cx - r * 0.35f, cy - r * 0.8f);
+					p.lineTo(cx + r * 0.2f, cy + r * 0.05f);
+					p.lineTo(cx + r * 0.55f, cy - r * 0.4f);
+					p.lineTo(cx + r * 1.2f, b);
+					p.close();
+					c.drawPath(p, pt);
 				} else if (kind == K_CLOUD) {
 					// A cloud: two bumps over a flat base.
 					float b = cy + r * 0.55f;
@@ -2215,8 +2433,8 @@ public final class FarmActivity extends Activity {
 				}
 			}
 		};
-		String[] names = { Tr.t("Satellite view", "Vedere din satelit"), Tr.t("Map view", "Vedere hartă"), Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), Tr.t("Rain", "Ploi"), Tr.t("Show the map's buttons", "Arată butoanele hărții"), Tr.t("Hide the map's buttons", "Ascunde butoanele hărții") };
-		v.setContentDescription(names[kind]);
+		String[] names = { Tr.t("Satellite view", "Vedere din satelit"), Tr.t("Map view", "Vedere hartă"), Tr.t("Clouds", "Nori"), Tr.t("Temperatures", "Temperaturi"), Tr.t("Rain", "Ploi"), Tr.t("Show the map's buttons", "Arată butoanele hărții"), Tr.t("Hide the map's buttons", "Ascunde butoanele hărții"), Tr.t("Terrain", "Terenul") };
+		v.setContentDescription(names[kind] + (kind == K_TERRAIN ? ", " + (TerrainLayer.on(this) ? Tr.t("on", "pornit") : Tr.t("off", "oprit")) : ""));
 		v.setClickable(true);
 		return v;
 	}
@@ -2771,6 +2989,15 @@ public final class FarmActivity extends Activity {
 		bl.setMargins(mg, land ? topIn + mg + fb + 2 * px(6) + px(8) : px(tab ? 130 : 120), mg, land ? px(HelpButton.ROOM) : mg + px(14) + px(10));
 		mapBox.addView(wrap, bl);
 		newBox = wrap;
+		wrap.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				if (b - t != ob - ot) v.post(new Runnable() {
+					public void run() {
+						listScalePlace();
+					}
+				});
+			}
+		});
 		Tour.mark(box, "newbox");
 		Tour.mark(caps, "newcaps");
 		toolsShow();
@@ -3902,6 +4129,9 @@ public final class FarmActivity extends Activity {
 			col.addView(text(Tr.t("drag a corner to move it; a long press deletes it", "trage un colț ca să-l muți; apăsarea lungă îl șterge"), 14, false, dim), wide(4));
 		}
 		mapFloats(mapBox, map, id < 0 ? Tr.t("New parcel", "Parcelă nouă") : Tr.t("Edit", "Editare"), tab, null);
+		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT);
+		sl.setMargins(px(12), 0, 0, px(22));
+		mapBox.addView(new ScaleBar(this, map, dark), sl);
 		if (land) {
 			// Save at the bottom of the right third.
 			col.addView(new View(this), new LinearLayout.LayoutParams(1, 0, 1));
@@ -4416,7 +4646,10 @@ public final class FarmActivity extends Activity {
 				Log.i(FarmActivity.this, "FERMIER", "parcelă salvată: " + q.name + " · " + q.crop + " · " + q.sow);
 				toast(Tr.t("Saved: ", "Salvată: ") + q.name);
 				editor = null;
+				plot = null;
+				plotBehind = false;
 				listLat = Double.NaN;
+				TerrainLayer.sync(FarmActivity.this, Parcels.all(FarmActivity.this), terrainCame);
 				if (editBack == 2) finish();
 				else if (editBack == 1) showStats(q.id);
 				else home();
@@ -4435,6 +4668,10 @@ public final class FarmActivity extends Activity {
 					q = old;
 				}
 				editor = null;
+				if (Demo3.on(FarmActivity.this) && q.corners != null) {
+					showPlot(q, PlotPage.OUTLINE);
+					return;
+				}
 				// v2.022 (Viorel): the same box as a new parcel, with this parcel: its points move,
 				// the floppy saves them here and goes back to the edit page; back / ✕ go back without saving.
 				Log.i(FarmActivity.this, "FERMIER", "colțuri pe hartă: " + q.name);
@@ -4449,6 +4686,12 @@ public final class FarmActivity extends Activity {
 			}
 
 			public void split(Parcels.Parcel q, ro.meteoalarm.android.core.Crops.State st) {
+				if (Demo3.on(FarmActivity.this) && q.corners != null) {
+					showPlot(q, PlotPage.SPLIT);
+					plot.st = st;
+					plot.show();
+					return;
+				}
 				showSplit(q, st);
 			}
 		}, statsPage(), dark);

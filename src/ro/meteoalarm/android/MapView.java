@@ -57,6 +57,189 @@ final class MapView extends View {
 	public void invalidate() {
 		super.invalidate();
 		if (onChange != null) onChange.run();
+		if (onScale != null) onScale.run();
+	}
+
+	// --- v3.012 (Viorel 27.12): the scale, the Terrain layer, and the outline and split on one map ----
+
+	private Runnable onScale;
+
+	/** R runs at each change of the map: the scale follows it. */
+	void setOnScale(Runnable r) {
+		onScale = r;
+	}
+
+	/** Metres of ground in one pixel, at the middle of the map. */
+	double metresPerPixel() {
+		return 40075016.686 * Math.cos(Math.toRadians(lat)) / (tile * Math.pow(2, zoom));
+	}
+
+	private java.util.List<TerrainLayer.Item> terrain;
+	private final java.util.List<TerrainLayer.Hit> terrainHits = new java.util.ArrayList<TerrainLayer.Hit>();
+
+	interface TerrainTap {
+		void tapped(TerrainLayer.Item item);
+	}
+
+	private TerrainTap terrainTap;
+
+	/** The terrain drawn over the parcels (null: the layer is off). */
+	void setTerrain(java.util.List<TerrainLayer.Item> items) {
+		terrain = items;
+		invalidate();
+	}
+
+	boolean terrainOn() {
+		return terrain != null;
+	}
+
+	void setOnTerrainTap(TerrainTap t) {
+		terrainTap = t;
+	}
+
+	private void drawTerrain(Canvas c) {
+		if (terrain == null) return;
+		TerrainLayer.Proj proj = new TerrainLayer.Proj() {
+			public float[] pixelOf(double la, double lo) {
+				return MapView.this.pixelOf(la, lo);
+			}
+		};
+		for (TerrainLayer.Item it : terrain) TerrainLayer.draw(c, it, proj, dp, paint);
+		paint.setStyle(Paint.Style.FILL);
+	}
+
+	/** The warnings, over everything else; moved under a parcel's pin and name when they would cover them. */
+	private void drawWarnings(Canvas c) {
+		terrainHits.clear();
+		if (terrain == null || splitPoly != null) return;
+		for (TerrainLayer.Item it : terrain) {
+			if (it.zones.isEmpty()) continue;
+			float[] q = pixelOf(it.zones.get(0)[0], it.zones.get(0)[1]);
+			if (pins != null) for (Pin p : pins) {
+				float[] at = pixelOf(p.lat, p.lon);
+				if (p.id == it.id && Math.abs(at[0] - q[0]) < 130 * dp && q[1] > at[1] - 70 * dp && q[1] < at[1] + 55 * dp) q[1] = at[1] + 55 * dp;
+			}
+			TerrainLayer.warning(c, it, q, dp, paint, terrainHits);
+		}
+	}
+
+	/** A "+" in the middle of each side of the parcel being outlined: a tap on it adds a corner there. */
+	interface EdgeAdd {
+		void add(int afterCorner);
+	}
+
+	private EdgeAdd edgeAdd;
+	private int plusDown = -1;
+
+	void setEdgeAdd(EdgeAdd a) {
+		edgeAdd = a;
+		invalidate();
+	}
+
+	private int plusAt(float x, float y) {
+		if (edgeAdd == null || corners == null) return -1;
+		int n = corners.length / 2;
+		for (int k = 0; k < n; k++) {
+			float[] a = pixelOf(corners[2 * k], corners[2 * k + 1]), b = pixelOf(corners[2 * ((k + 1) % n)], corners[2 * ((k + 1) % n) + 1]);
+			if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 56 * dp) continue;
+			if (Math.hypot((a[0] + b[0]) / 2 - x, (a[1] + b[1]) / 2 - y) < 22 * dp) return k;
+		}
+		return -1;
+	}
+
+	private void drawPlus(Canvas c) {
+		if (edgeAdd == null || corners == null) return;
+		int n = corners.length / 2;
+		for (int k = 0; k < n; k++) {
+			float[] a = pixelOf(corners[2 * k], corners[2 * k + 1]), b = pixelOf(corners[2 * ((k + 1) % n)], corners[2 * ((k + 1) % n) + 1]);
+			if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 56 * dp) continue;
+			float x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2;
+			paint.setStyle(Paint.Style.FILL);
+			paint.setColor(0xCC101418);
+			c.drawCircle(x, y, 11 * dp, paint);
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(1.5f * dp);
+			paint.setColor(0xFFFFFFFF);
+			c.drawCircle(x, y, 11 * dp, paint);
+			paint.setStrokeWidth(2.2f * dp);
+			c.drawLine(x - 5 * dp, y, x + 5 * dp, y, paint);
+			c.drawLine(x, y - 5 * dp, x, y + 5 * dp, paint);
+			paint.setStyle(Paint.Style.FILL);
+		}
+	}
+
+	/** A line drawn with the finger across the parcel, and a tap on one of its parts. */
+	interface SplitDraw {
+		void line(double[] from, double[] to);
+
+		void piece(int k);
+	}
+
+	private SplitDraw splitDraw;
+	private boolean drawing;
+	private float drawX0, drawY0, drawX1, drawY1;
+
+	void setSplitDraw(SplitDraw d) {
+		splitDraw = d;
+	}
+
+	private boolean onParcel(float x, float y) {
+		if (splitPoly == null) return false;
+		double[] ll = latLonAt(x, y);
+		boolean in = false;
+		int n = splitPoly.length / 2;
+		for (int i = 0, j = n - 1; i < n; j = i++) {
+			double yi = splitPoly[2 * i], xi = splitPoly[2 * i + 1], yj = splitPoly[2 * j], xj = splitPoly[2 * j + 1];
+			if ((yi > ll[0]) != (yj > ll[0]) && ll[1] < (xj - xi) * (ll[0] - yi) / (yj - yi) + xi) in = !in;
+		}
+		if (in) return true;
+		double[] on = ro.meteoalarm.android.core.Crops.onEdge(splitPoly, ll[0], ll[1]);
+		float[] p = pixelOf(on[0], on[1]);
+		return Math.hypot(p[0] - x, p[1] - y) < 28 * dp;
+	}
+
+	private boolean drawTouch(MotionEvent e, int am) {
+		if (splitDraw == null) return false;
+		if (am == MotionEvent.ACTION_DOWN) {
+			drawing = onParcel(e.getX(), e.getY());
+			drawX0 = drawX1 = e.getX();
+			drawY0 = drawY1 = e.getY();
+			return drawing;
+		}
+		if (!drawing) return false;
+		if (am == MotionEvent.ACTION_POINTER_DOWN) {
+			// two fingers: it is a zoom, not a line
+			drawing = false;
+			invalidate();
+			return false;
+		}
+		drawX1 = e.getX();
+		drawY1 = e.getY();
+		if (am == MotionEvent.ACTION_UP) {
+			drawing = false;
+			if (Math.hypot(drawX1 - drawX0, drawY1 - drawY0) > 40 * dp) splitDraw.line(latLonAt(drawX0, drawY0), latLonAt(drawX1, drawY1));
+			else {
+				java.util.List<double[]> pcs = ro.meteoalarm.android.core.Crops.pieces(splitPoly, splitCuts);
+				double[] ll = latLonAt(drawX1, drawY1);
+				for (int k = 0; k < pcs.size(); k++)
+					if (inside(pcs.get(k), ll)) {
+						splitDraw.piece(k);
+						break;
+					}
+			}
+		} else if (am == MotionEvent.ACTION_CANCEL) drawing = false;
+		invalidate();
+		return true;
+	}
+
+	private static boolean inside(double[] q, double[] ll) {
+		boolean in = false;
+		int n = q.length / 2;
+		for (int i = 0, j = n - 1; i < n; j = i++) {
+			double yi = q[2 * i], xi = q[2 * i + 1], yj = q[2 * j], xj = q[2 * j + 1];
+			if ((yi > ll[0]) != (yj > ll[0]) && ll[1] < (xj - xi) * (ll[0] - yi) / (yj - yi) + xi) in = !in;
+		}
+		return in;
 	}
 
 	/** v2.162 (Viorel): a tap on a town's name written over the map picks that very town. */
@@ -94,7 +277,7 @@ final class MapView extends View {
 	}
 
 	private static final String UA = "MeteoAlarmAndroid/2.50 (+https://github.com/viorelrb-alt/meteo-alarm-android)";
-	private static final int MIN_Z = 3, MAX_Z = 19;
+	private static final int MIN_Z = 3, MAX_Z = 18;
 	private static final long KEEP_MS = 7 * 86400000L;
 
 	private double lat = 44.2, lon = 27.33, zoom = 15;
@@ -148,6 +331,11 @@ final class MapView extends View {
 
 			@Override
 			public boolean onSingleTapConfirmed(MotionEvent e) {
+				if (terrainTap != null) for (TerrainLayer.Hit hit : terrainHits)
+					if (hit.box.contains(e.getX(), e.getY())) {
+						terrainTap.tapped(hit.item);
+						return true;
+					}
 				long id = pinAt(e.getX(), e.getY());
 				if (townTap != null && tName != null) {
 					for (int k = tBoxes.size() - 1; k >= 0; k--) {
@@ -289,6 +477,14 @@ final class MapView extends View {
 
 	/** v2.353: the room (px) kept free at the bottom right for the page's (?) button: the sources' line ends before it. */
 	float attPad;
+	/** v3.012: the sources' line stands this high above the bottom (a panel lies under it). */
+	private float attUp;
+
+	void attLift(float px) {
+		if (attUp == px) return;
+		attUp = px;
+		invalidate();
+	}
 
 	void setPads(float right, float bottom) {
 		rightPad = right;
@@ -394,6 +590,18 @@ final class MapView extends View {
 			}
 		}
 	};
+
+	private Runnable cornersDragging;
+
+	/** v3.012: R runs while a corner is under the finger (the hectares follow it). */
+	void setOnDragging(Runnable r) {
+		cornersDragging = r;
+	}
+
+	/** The corners as they stand now (also in the middle of a drag). */
+	double[] cornersNow() {
+		return corners == null ? null : corners.clone();
+	}
 
 	void setCorners(double[] c, CornersMoved cb) {
 		corners = c == null ? null : c.clone();
@@ -720,6 +928,16 @@ final class MapView extends View {
 		// v6.00: a finger on a corner of the new parcel moves that corner.
 		int am = e.getActionMasked();
 		if (splitPoly != null && splitTouch(e, am)) return true;
+		if (splitPoly != null && drawTouch(e, am)) return true;
+		if (am == MotionEvent.ACTION_DOWN) plusDown = plusAt(e.getX(), e.getY());
+		if (plusDown >= 0) {
+			if (am == MotionEvent.ACTION_UP) {
+				int k = plusDown;
+				plusDown = -1;
+				if (plusAt(e.getX(), e.getY()) == k) edgeAdd.add(k);
+			} else if (am == MotionEvent.ACTION_CANCEL || am == MotionEvent.ACTION_POINTER_DOWN) plusDown = -1;
+			return true;
+		}
 		if (am == MotionEvent.ACTION_DOWN && corners != null) {
 			drag = -1;
 			float bd = 30 * dp;
@@ -746,6 +964,7 @@ final class MapView extends View {
 				corners[2 * drag] = ll[0];
 				corners[2 * drag + 1] = ll[1];
 				invalidate();
+				if (cornersDragging != null) cornersDragging.run();
 			} else if (am == MotionEvent.ACTION_UP || am == MotionEvent.ACTION_CANCEL || am == MotionEvent.ACTION_POINTER_DOWN) {
 				removeCallbacks(longPress);
 				if (cornersMoved != null) cornersMoved.moved(corners.clone());
@@ -903,6 +1122,7 @@ final class MapView extends View {
 				if (p.cuts != null && !p.cuts.isEmpty() && p.cols != null) drawSplit(c, p.poly, p.cuts, p.cols, null, world, left, top, false);
 				else drawPoly(c, p.poly, world, left, top, false);
 			}
+			drawTerrain(c);
 			for (Pin p : pins) {
 				float px = (float) (wx(p.lon, world) - left), py = (float) (wy(p.lat, world) - top);
 				if (px < -60 * dp || px > w + 60 * dp || py < -10 * dp || py > h + 50 * dp) continue;
@@ -923,8 +1143,20 @@ final class MapView extends View {
 			}
 			paint.setFakeBoldText(false);
 		}
+		if (pins == null || pins.isEmpty()) drawTerrain(c);
 		if (corners != null) drawPoly(c, corners, world, left, top, true);
+		drawPlus(c);
 		if (splitPoly != null) drawSplit(c, splitPoly, splitCuts, splitCols, splitLabels, world, left, top, true);
+		drawWarnings(c);
+		if (drawing) {
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(3 * dp);
+			paint.setColor(0xFFFFFFFF);
+			paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 7 * dp, 5 * dp }, 0));
+			c.drawLine(drawX0, drawY0, drawX1, drawY1, paint);
+			paint.setPathEffect(null);
+			paint.setStyle(Paint.Style.FILL);
+		}
 		if (!Double.isNaN(markLat)) {
 			float mx = (float) (wx(markLon, world) - left), my = (float) (wy(markLat, world) - top);
 			drawPin(c, mx, my);
@@ -940,9 +1172,9 @@ final class MapView extends View {
 			aw = paint.measureText(att);
 		}
 		paint.setColor(0xCCFFFFFF);
-		c.drawRect(right - aw - 10 * dp, h - 18 * dp, right, h, paint);
+		c.drawRect(right - aw - 10 * dp, h - attUp - 18 * dp, right, h - attUp, paint);
 		paint.setColor(0xFF333333);
-		c.drawText(att, right - aw - 5 * dp, h - 5 * dp, paint);
+		c.drawText(att, right - aw - 5 * dp, h - attUp - 5 * dp, paint);
 	}
 
 	// --- v2.030 (Viorel, the quake of 2026-11-18): an earthquake on the map -------------------------
@@ -1340,7 +1572,7 @@ final class MapView extends View {
 		paint.setStyle(Paint.Style.FILL);
 		for (int i = 0; i < pcs.size(); i++) {
 			int col = cols != null && i < cols.length ? cols[i] : 0xFFB0B0A8;
-			paint.setColor((col & 0x00FFFFFF) | (edit ? 0xC8000000 : 0xA0000000));
+			paint.setColor((col & 0x00FFFFFF) | (terrain != null ? 0x30000000 : edit ? 0x99000000 : 0xA0000000));
 			c.drawPath(pathOf(pcs.get(i), world, left, top), paint);
 		}
 		paint.setStyle(Paint.Style.STROKE);
@@ -1361,8 +1593,16 @@ final class MapView extends View {
 			String[] two = labels[i].split("\n");
 			paint.setFakeBoldText(true);
 			paint.setTextAlign(Paint.Align.CENTER);
-			paint.setTextSize(19 * dp);
+			paint.setTextSize(15 * dp);
+			float tw = paint.measureText(two[0]);
+			if (two.length > 1) {
+				paint.setTextSize(12.5f * dp);
+				tw = Math.max(tw, paint.measureText(two[1]));
+			}
+			paint.setColor(0xEBFFFFFF);
+			c.drawRoundRect(new RectF(x - tw / 2 - 9 * dp, y - 18 * dp, x + tw / 2 + 9 * dp, y + (two.length > 1 ? 23 : 8) * dp), 11 * dp, 11 * dp, paint);
 			paint.setColor(0xFF1A1A1A);
+			paint.setTextSize(15 * dp);
 			c.drawText(two[0], x, y, paint);
 			if (two.length > 1) {
 				paint.setFakeBoldText(false);

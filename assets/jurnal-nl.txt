@@ -1,5 +1,9 @@
-Huidige versie: v.3.011 · 27.12.2026
+Huidige versie: v.3.012 · 27.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Perceel op de kaart (Fermier 3.0)|Het potlood opent de kaart: Contour en Splitsen, met één keer Opslaan.
+»@map Terrein|Een laag over satelliet of kaart; het reliëf wordt vanzelf gedownload.
+»@map Kaartschaal|Een lijn van 2 cm; tik erop voor uitleg. De zoom stopt op 18.
+»@parcel Percelenlijst|Namen, gewassen en waarschuwingen zijn volledig te lezen.
 »@parcel Fermier 3.0 (in bewerking)|De tutorial in Instellingen bevat nu ook Fermier 3.0. Annuleren en Opslaan zijn altijd zichtbaar bij de perceelgegevens.
 »@parcel Gewas verloren|Datum, oorzaak en hoeveel; blijft in Seizoenen en in de PDF.
 »@log Logboek|Bewaart de laatste 30 dagen.

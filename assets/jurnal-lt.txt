@@ -1,5 +1,9 @@
-Dabartinė versija: v.3.011 · 27.12.2026
+Dabartinė versija: v.3.012 · 27.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Sklypas žemėlapyje (Fermier 3.0)|Pieštukas atveria žemėlapį: Kontūras ir Padalyti, su vienu išsaugojimu.
+»@map Reljefas|Sluoksnis ant palydovo vaizdo ar žemėlapio; reljefas atsisiunčia pats.
+»@map Žemėlapio mastelis|2 cm linija; palieskite paaiškinimui. Priartinimas sustoja ties 18.
+»@parcel Sklypų sąrašas|Pavadinimai, pasėliai ir įspėjimai matomi visi.
 »@parcel Fermier 3.0 (kuriama)|Nustatymų mokymas dabar apima ir Fermier 3.0. Atšaukti ir Išsaugoti sklypo duomenyse visada matomi.
 »@parcel Pasėlis prarastas|Data, priežastis ir kiek; lieka Sezonuose ir PDF.
 »@log Žurnalas|Saugo paskutines 30 dienų.

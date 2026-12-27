@@ -1,5 +1,9 @@
-Trenutna različica: v.3.011 · 27.12.2026
+Trenutna različica: v.3.012 · 27.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Parcela na zemljevidu (Fermier 3.0)|Svinčnik odpre zemljevid: Obris in Razdeli, z enim shranjevanjem.
+»@map Teren|Sloj čez satelit ali zemljevid; relief se prenese sam.
+»@map Merilo zemljevida|2 cm črta; dotaknite se je za razlago. Povečava se ustavi pri 18.
+»@parcel Seznam parcel|Imena, posevki in opozorila so vidni v celoti.
 »@parcel Fermier 3.0 (v delu)|Vodič v Nastavitvah zdaj vključuje tudi Fermier 3.0. Prekliči in Shrani sta pri podatkih o parceli vedno vidna.
 »@parcel Izgubljen posevek|Datum, vzrok in koliko; ostane v Sezonah in v PDF.
 »@log Dnevnik|Hrani zadnjih 30 dni.

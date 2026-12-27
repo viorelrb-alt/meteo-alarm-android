@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Przy włączonym przełączniku Działki pokazują 5 działek przykładowych koło Călărași. Twoje działki są ukryte, nietknięte. Przykłady nie wysyłają powiadomień i nie są w kopii zapasowej.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Na działce przykładowej Dane działki zawierają glebę, siew i nawadnianie: to, co wpiszesz, ma pierwszeństwo, resztę oznaczono jako szacunek. Teren pokazuje nachylenie i niższe miejsca, pobrane tylko dla obszaru działki.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Dziennik próbny, otwierany z ekranu działek przykładowych, zapisuje tylko to, co robi Fermier 3.0. Zapisz go w telefonie i wyślij do analizy.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	W Fermier 3.0 ołówek otwiera działkę na mapie. Kontur: przeciągnij róg, + na boku dodaje nowy, długie przytrzymanie go usuwa, „Znajdź brzegi” odczytuje je z satelity. Podziel: narysuj linię przez działkę albo wybierz 2 równe części; dotknij części, aby wybrać uprawę. Jedno Zapisz zachowuje oba; ↶ cofa krok.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Linia w lewym dolnym rogu map działek ma zawsze 2 cm; liczby zmieniają się wraz z powiększeniem. Dotknij jej, aby zobaczyć, ile w terenie to 1 cm na ekranie. Mapa nie przybliża bardziej, niż pozwala ostrość zdjęć.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	W okienku warstw Teren nakłada się na satelitę lub mapę: zielony jest niżej, pomarańczowy wyżej, strzałki wskazują spadek, a w miejscach zakreskowanych może stać woda (dotknij ostrzeżenia). Rzeźba terenu pobiera się sama; na stronie działki przycisk Teren pobiera ją ręcznie.
+Back without saving	Wróć bez zapisywania
+One step back	Krok wstecz
+%n corners	rogi: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Przeciągnij róg. Dotknij + na boku, aby dodać nowy; przytrzymaj róg, aby go usunąć.
+Find the edges	Znajdź brzegi
+Coordinates	Współrzędne
+Name and crop	Nazwa i uprawa
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Narysuj palcem linię przez działkę. Dotknij części, aby wybrać uprawę.
+choose the crop	wybierz uprawę
+2 equal parts	2 równe części
++ Second line	+ Druga linia
+− Second line	− Druga linia
+Join the parts	Połącz części
+Crop · part 	Uprawa · część 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Inna uprawa, odmiana i data siewu: Kontur › Nazwa i uprawa, po zapisaniu.
+Draw a line first; its points are typed here.	Najpierw narysuj linię; jej punkty wpisuje się tutaj.
+Outline and Split	Kontur i Podziel
+↶ undoes the last change. Back leaves without saving.	↶ cofa ostatnią zmianę. Wróć wychodzi bez zapisywania.
+One Save keeps the outline and the split together.	Jedno Zapisz zachowuje razem kontur i podział.
+Map scale	Skala mapy
+Lower place	Niskie miejsce
+about %s ha	około %s ha
+slope %s	nachylenie %s
+falls towards: %s	opada w kierunku: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Tu może stać woda. Oszacowano z rzeźby terenu (około %s m na punkt), więc małych zagłębień nie widać.
+Water stands here	Tu stoi woda
+No water stands	Woda tu nie stoi
+Saved in the parcel's data	Zapisano w danych działki
+The terrain downloads by itself. Without internet it waits and tries again.	Teren pobiera się sam. Bez internetu czeka i próbuje ponownie.
+on	włączony
+off	wyłączony
+Water may stand here	Tu może stać woda
+1 cm on the screen = %s on the ground	1 cm na ekranie = %s w terenie
+lower ground	niżej
+↓ downhill	↓ w dół
+higher	wyżej
+Downloaded last: %s. It also downloads by itself when the corners change.	Ostatnio pobrano: %s. Pobiera się też sam, gdy zmienią się rogi.

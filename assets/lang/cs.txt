@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Se zapnutým přepínačem ukazují Pozemky 5 ukázkových pozemků u Călărași. Tvé vlastní pozemky jsou skryté, nedotčené. Ukázky neposílají oznámení a nejsou v záloze.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	U ukázkového pozemku obsahují Údaje o parcele půdu, setí a zavlažování: co napíšeš, má přednost, zbytek je označen jako odhad. Terén ukazuje sklon a níže položená místa, stažené jen pro oblast pozemku.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Zkušební deník, otevřený z obrazovky ukázkových pozemků, zapisuje jen to, co dělá Fermier 3.0. Ulož ho v telefonu a pošli k analýze.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	Ve Fermier 3.0 tužka otevře parcelu na mapě. Obrys: táhněte za roh, + na straně přidá další, dlouhý stisk ho smaže, „Najít okraje“ je přečte ze satelitu. Rozdělit: nakreslete přes parcelu čáru nebo zvolte 2 stejné díly; klepnutím na díl vyberete plodinu. Jedno Uložit uchová obojí; ↶ vrátí krok.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Čára vlevo dole na mapách parcel má vždy 2 cm; čísla se mění s přiblížením. Klepnutím zjistíte, kolik je 1 cm na obrazovce v terénu. Mapa nepřiblíží víc, než kam zůstávají snímky ostré.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	V okénku vrstev se Terén položí přes satelit nebo mapu: zelená je níž, oranžová výš, šipky ukazují z kopce a na šrafovaných místech může stát voda (klepněte na varování). Reliéf se stahuje sám; na stránce parcely ho tlačítko Terén stáhne ručně.
+Back without saving	Zpět bez uložení
+One step back	O krok zpět
+%n corners	rohy: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Táhněte za roh. Klepnutím na + na straně přidáte další; podržením rohu ho smažete.
+Find the edges	Najít okraje
+Coordinates	Souřadnice
+Name and crop	Název a plodina
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Nakreslete prstem čáru přes parcelu. Klepnutím na díl vyberete plodinu.
+choose the crop	vyberte plodinu
+2 equal parts	2 stejné díly
++ Second line	+ Druhá čára
+− Second line	− Druhá čára
+Join the parts	Spojit díly
+Crop · part 	Plodina · díl 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Jiná plodina, odrůda a datum setí: Obrys › Název a plodina, po uložení.
+Draw a line first; its points are typed here.	Nejdřív nakreslete čáru; její body se zadávají zde.
+Outline and Split	Obrys a Rozdělit
+↶ undoes the last change. Back leaves without saving.	↶ vrátí poslední změnu. Zpět odejde bez uložení.
+One Save keeps the outline and the split together.	Jedno Uložit uchová obrys i rozdělení.
+Map scale	Měřítko mapy
+Lower place	Nízké místo
+about %s ha	asi %s ha
+slope %s	sklon %s
+falls towards: %s	svažuje se k: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Tady může stát voda. Odhadnuto z reliéfu (asi %s m na bod), malé prohlubně tedy nejsou vidět.
+Water stands here	Tady stojí voda
+No water stands	Voda tu nestojí
+Saved in the parcel's data	Uloženo v údajích parcely
+The terrain downloads by itself. Without internet it waits and tries again.	Terén se stahuje sám. Bez internetu počká a zkusí to znovu.
+on	zapnuto
+off	vypnuto
+Water may stand here	Tady může stát voda
+1 cm on the screen = %s on the ground	1 cm na obrazovce = %s v terénu
+lower ground	níž
+↓ downhill	↓ z kopce
+higher	výš
+Downloaded last: %s. It also downloads by itself when the corners change.	Naposledy staženo: %s. Stáhne se i sám, když se změní rohy.

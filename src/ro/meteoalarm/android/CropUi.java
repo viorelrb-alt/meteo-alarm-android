@@ -117,7 +117,8 @@ final class CropUi {
 				pd3.terrain(p, rt);
 			}
 		});
-		r.addView(d);
+		// v3.012: "Terrain" is in Fermier 2.0 too; "Parcel data" stays with 3.0.
+		if (Demo3.on(a)) r.addView(d);
 		r.addView(t);
 		return r;
 	}
@@ -144,7 +145,7 @@ final class CropUi {
 			}
 		}
 		// v3.010 (Fermier 3.0, faza 1): the parcel's data and its terrain, as two buttons as wide as their words
-		if (Demo3.on(a)) b.addView(Tour.mark(f3Row(p, root), "f3row"), k.lp(-1, -2, 4));
+		b.addView(Tour.mark(f3Row(p, root), "f3row"), k.lp(-1, -2, 4));
 		b.addView(k.caps(Tr.t("Current crop", "Cultura actuală") + (st.split() ? " · " + st.subs.size() + Tr.t(" subparcels", " subparcele") : "")));
 		// v2.350: the "Today" line; a split parcel has one for each subparcel only when their pre-harvest intervals differ
 		Farm.Data wx = Parcels.data(a, p.id);

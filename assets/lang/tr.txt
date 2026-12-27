@@ -2878,3 +2878,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Anahtar açıkken Parseller, Călărași yakınında 5 örnek parsel gösterir. Kendi parsellerin gizlenir, dokunulmaz. Örnekler bildirim göndermez ve yedeğe girmez.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Bir örnek parselde Parsel verileri toprağı, ekimi ve sulamayı tutar: yazdığın öncelik alır, gerisi tahmin diye işaretlenir. Arazi eğimi ve alçak yerleri gösterir, yalnızca parselin bölgesi için indirilir.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Örnek parseller ekranından açılan Deneme günlüğü yalnızca Fermier 3.0'ın yaptığını kaydeder. Telefona kaydet ve analiz için gönder.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	Fermier 3.0'da kalem, parseli haritada açar. Kontur: bir köşeyi sürükleyin, kenardaki + yeni köşe ekler, uzun basış siler, “Kenarları bul” onları uydudan okur. Böl: parselin üzerinden bir çizgi çekin ya da 2 eşit parça alın; ürünü seçmek için bir parçaya dokunun. Tek Kaydet ikisini de tutar; ↶ bir adım geri alır.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Parsel haritalarında sol alttaki çizgi her zaman 2 cm'dir; sayılar yakınlaştırmayla değişir. Ekrandaki 1 cm'nin arazide ne olduğunu okumak için ona dokunun. Harita, görüntülerin net kaldığı yerden daha fazla yakınlaşmaz.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	Katman kutusunda Arazi, uydunun ya da haritanın üstüne gelir: yeşil daha alçak, turuncu daha yüksek, oklar yokuş aşağıyı gösterir ve taralı yerlerde su birikebilir (uyarıya dokunun). Kabartma kendiliğinden indirilir; parsel sayfasında Arazi onu elle indirir.
+Back without saving	Kaydetmeden geri dön
+One step back	Bir adım geri
+%n corners	%n köşe
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Bir köşeyi sürükleyin. Köşe eklemek için kenardaki + işaretine dokunun; silmek için köşeye uzun basın.
+Find the edges	Kenarları bul
+Coordinates	Koordinatlar
+Name and crop	Ad ve ürün
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Parmağınızla parselin üzerinden bir çizgi çekin. Ürününü seçmek için bir parçaya dokunun.
+choose the crop	ürün seçin
+2 equal parts	2 eşit parça
++ Second line	+ İkinci çizgi
+− Second line	− İkinci çizgi
+Join the parts	Parçaları birleştir
+Crop · part 	Ürün · parça 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Başka ürün, çeşit ve ekim tarihi: Kontur › Ad ve ürün, Kaydet'ten sonra.
+Draw a line first; its points are typed here.	Önce bir çizgi çekin; noktaları buraya yazılır.
+Outline and Split	Kontur ve Böl
+↶ undoes the last change. Back leaves without saving.	↶ son değişikliği geri alır. Geri, kaydetmeden çıkar.
+One Save keeps the outline and the split together.	Tek Kaydet konturu ve bölmeyi birlikte tutar.
+Map scale	Harita ölçeği
+Lower place	Alçak yer
+about %s ha	yaklaşık %s ha
+slope %s	eğim %s
+falls towards: %s	şuraya doğru alçalıyor: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Burada su birikebilir. Kabartmadan tahmin edildi (nokta başına yaklaşık %s m), bu yüzden küçük çukurlar görünmez.
+Water stands here	Burada su birikiyor
+No water stands	Su birikmiyor
+Saved in the parcel's data	Parselin verilerine kaydedildi
+The terrain downloads by itself. Without internet it waits and tries again.	Arazi kendiliğinden indirilir. İnternet yoksa bekler ve yeniden dener.
+on	açık
+off	kapalı
+Water may stand here	Burada su birikebilir
+1 cm on the screen = %s on the ground	ekranda 1 cm = arazide %s
+lower ground	daha alçak
+↓ downhill	↓ yokuş aşağı
+higher	daha yüksek
+Downloaded last: %s. It also downloads by itself when the corners change.	Son indirme: %s. Köşeler değişince de kendiliğinden indirilir.

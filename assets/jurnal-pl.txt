@@ -1,5 +1,9 @@
-Obecna wersja: v.3.011 · 27.12.2026
+Obecna wersja: v.3.012 · 27.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Działka na mapie (Fermier 3.0)|Ołówek otwiera mapę: Kontur i Podziel, z jednym zapisem.
+»@map Teren|Warstwa na satelicie lub mapie; rzeźba terenu pobiera się sama.
+»@map Skala mapy|Linia 2 cm; dotknij, aby zobaczyć objaśnienie. Powiększenie kończy się na 18.
+»@parcel Lista działek|Nazwy, uprawy i ostrzeżenia widać w całości.
 »@parcel Fermier 3.0 (w toku)|Samouczek w Ustawieniach obejmuje teraz Fermier 3.0. Anuluj i Zapisz są zawsze widoczne w danych działki.
 »@parcel Uprawa stracona|Data, przyczyna i ile; zostaje w Sezonach i w PDF.
 »@log Dziennik|Przechowuje ostatnie 30 dni.

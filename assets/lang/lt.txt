@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Įjungus jungiklį, Laukai rodo 5 pavyzdinius laukus prie Călărași. Tavo laukai paslėpti, neliesti. Pavyzdžiai nesiunčia pranešimų ir nėra atsarginėje kopijoje.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Pavyzdiniame lauke Sklypo duomenys saugo dirvą, sėją ir drėkinimą: ką įrašai, turi pirmenybę, likusi dalis pažymėta kaip įvertis. Reljefas rodo nuolydį ir žemesnes vietas, atsisiųstas tik lauko plotui.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Bandomasis žurnalas, atidarytas iš pavyzdinių laukų ekrano, žymi tik tai, ką daro Fermier 3.0. Išsaugok jį telefone ir atsiųsk analizei.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	Fermier 3.0 pieštukas atveria sklypą žemėlapyje. Kontūras: tempkite kampą, + ant kraštinės prideda naują, ilgas paspaudimas jį ištrina, „Rasti kraštus“ nuskaito juos iš palydovo. Padalyti: nubrėžkite liniją per sklypą arba pasirinkite 2 lygias dalis; palieskite dalį ir pasirinkite pasėlį. Vienas Išsaugoti išlaiko abu; ↶ atšaukia žingsnį.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Linija apačioje kairėje sklypų žemėlapiuose visada yra 2 cm ilgio; skaičiai keičiasi keičiant mastelį. Palieskite ją, kad pamatytumėte, kiek vietovėje yra 1 cm ekrane. Žemėlapis nepriartina daugiau, nei vaizdai lieka ryškūs.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	Sluoksnių langelyje Reljefas uždedamas ant palydovo vaizdo ar žemėlapio: žalia žemiau, oranžinė aukščiau, rodyklės rodo nuokalnę, o brūkšniuotose vietose gali stovėti vanduo (palieskite įspėjimą). Reljefas atsisiunčia pats; sklypo puslapyje mygtukas Reljefas jį atsiunčia rankiniu būdu.
+Back without saving	Atgal neišsaugant
+One step back	Žingsnis atgal
+%n corners	kampų: %n
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Tempkite kampą. Palieskite + ant kraštinės, kad pridėtumėte naują; palaikykite kampą, kad jį ištrintumėte.
+Find the edges	Rasti kraštus
+Coordinates	Koordinatės
+Name and crop	Pavadinimas ir pasėlis
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Pirštu nubrėžkite liniją per sklypą. Palieskite dalį ir pasirinkite pasėlį.
+choose the crop	pasirinkite pasėlį
+2 equal parts	2 lygios dalys
++ Second line	+ Antra linija
+− Second line	− Antra linija
+Join the parts	Sujungti dalis
+Crop · part 	Pasėlis · dalis 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Kitas pasėlis, veislė ir sėjos data: Kontūras › Pavadinimas ir pasėlis, išsaugojus.
+Draw a line first; its points are typed here.	Pirma nubrėžkite liniją; jos taškai įrašomi čia.
+Outline and Split	Kontūras ir Padalyti
+↶ undoes the last change. Back leaves without saving.	↶ atšaukia paskutinį pakeitimą. Atgal išeina neišsaugant.
+One Save keeps the outline and the split together.	Vienas Išsaugoti išlaiko kontūrą ir padalijimą kartu.
+Map scale	Žemėlapio mastelis
+Lower place	Žema vieta
+about %s ha	apie %s ha
+slope %s	nuolydis %s
+falls towards: %s	leidžiasi į: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	Čia gali stovėti vanduo. Įvertinta pagal reljefą (apie %s m taškui), todėl mažų įdubų nematyti.
+Water stands here	Čia stovi vanduo
+No water stands	Vanduo nestovi
+Saved in the parcel's data	Išsaugota sklypo duomenyse
+The terrain downloads by itself. Without internet it waits and tries again.	Reljefas atsisiunčia pats. Be interneto laukia ir bando vėl.
+on	įjungta
+off	išjungta
+Water may stand here	Čia gali stovėti vanduo
+1 cm on the screen = %s on the ground	1 cm ekrane = %s vietovėje
+lower ground	žemiau
+↓ downhill	↓ nuokalnė
+higher	aukščiau
+Downloaded last: %s. It also downloads by itself when the corners change.	Paskutinį kartą atsiųsta: %s. Atsisiunčia ir pats, kai pasikeičia kampai.

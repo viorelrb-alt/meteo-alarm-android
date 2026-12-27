@@ -1,5 +1,9 @@
-Version actuelle : v.3.011 · 27.12.2026
+Version actuelle : v.3.012 · 27.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Parcelle sur la carte (Fermier 3.0)|Le crayon ouvre la carte : Contour et Diviser, avec un seul Enregistrer.
+»@map Terrain|Une couche sur le satellite ou la carte ; le relief se télécharge seul.
+»@map Échelle de la carte|Une ligne de 2 cm ; touchez-la pour l'explication. Le zoom s'arrête à 18.
+»@parcel Liste des parcelles|Noms, cultures et alertes s'affichent en entier.
 »@parcel Fermier 3.0 (en cours)|Le tutoriel des Paramètres inclut maintenant Fermier 3.0. Annuler et Enregistrer restent toujours visibles dans les données de la parcelle.
 »@parcel Culture perdue|Date, cause et part perdue ; conservées dans Saisons et le PDF.
 »@log Journal|Garde les 30 derniers jours.

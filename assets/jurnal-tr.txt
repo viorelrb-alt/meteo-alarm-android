@@ -1,5 +1,9 @@
-Geçerli sürüm: v.3.011 · 27.12.2026
+Geçerli sürüm: v.3.012 · 27.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@parcel Haritada parsel (Fermier 3.0)|Kalem haritayı açar: Kontur ve Böl, tek Kaydet ile.
+»@map Arazi|Uydu veya harita üzerinde bir katman; kabartma kendiliğinden indirilir.
+»@map Harita ölçeği|2 cm'lik çizgi; açıklama için dokunun. Yakınlaştırma 18'de durur.
+»@parcel Parsel listesi|Adlar, ürünler ve uyarılar tam görünür.
 »@parcel Fermier 3.0 (hazırlanıyor)|Ayarlar'daki öğretici artık Fermier 3.0'ı da kapsıyor. İptal ve Kaydet, parsel verilerinde hep görünür.
 »@parcel Ürün kaybı|Tarih, neden ve miktar; Sezonlarda ve PDF içinde kalır.
 »@log Günlük|Son 30 günü saklar.

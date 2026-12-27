@@ -1,5 +1,9 @@
-Current version: v.3.011 · 27.12.2026
+Current version: v.3.012 · 27.12.2026
 » In short, what this version brings:
+»@parcel Parcel on the map (Fermier 3.0)|The pencil opens the map: Outline and Split, with one Save.
+»@map Terrain|A layer over the satellite or the map; the relief downloads by itself.
+»@map Map scale|A 2 cm line; tap it for the explanation. The zoom stops at 18.
+»@parcel Parcels list|Names, crops and warnings are shown in full.
 »@parcel Fermier 3.0 (in progress)|The tutorial in Settings now includes Fermier 3.0. Cancel and Save are always visible in Parcel data.
 »@parcel Crop lost|The date, the cause and how much; kept in Seasons and in the PDF.
 »@log Diary|Keeps the last 30 days.

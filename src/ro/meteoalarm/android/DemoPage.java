@@ -116,6 +116,8 @@ final class DemoPage {
 				"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), "transfer", 0));
 		st.add(new Tour.Step(Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Tutorial", "Tutorial"), Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează."), "map", 1));
+		st.add(new Tour.Step(Tr.t("Terrain", "Terenul"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpGround(), "map", 1));
+		st.add(new Tour.Step(Tr.t("Map scale", "Scara hărții"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpScale(), "map", 1));
 		st.add(new Tour.Step(Tr.t("Name", "Nume"), Tr.t("Tutorial", "Tutorial"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.",
 				"Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name", 2));
 		st.add(new Tour.Step(Tr.t("Crop", "Cultura"), Tr.t("Tutorial", "Tutorial"), Tr.t("In Edit parcel (the pencil) choose the crop from a list and the sowing date. Without them the Season screen and the disease risks cannot work.",
@@ -141,6 +143,7 @@ final class DemoPage {
 				"Cu comutatorul pornit, Parcele arată 5 parcele de exemplu lângă Călărași. Parcelele tale sunt ascunse, neatinse. Exemplele nu trimit notificări și nu intră în copia de rezervă.") + no, "plus", 0));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.",
 				"La o parcelă de exemplu, Datele parcelei țin solul, semănatul și irigarea: ce scrii tu are prioritate, restul e marcat estimat. Terenul arată panta și locurile mai joase, descărcate doar pentru zona parcelei.") + no, "tabs", 3));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpPlot() + no, "map", 1));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.",
 				"Jurnalul de probă, deschis din ecranul parcelelor de exemplu, notează doar ce face Fermier 3.0. Îl salvezi în telefon și îl trimiți pentru analiză."), "plus", 0));
 		return st;

@@ -2944,3 +2944,43 @@ New functions are being worked on. In Settings, under Icon theme, the Fermier 3.
 With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.	Le lasc ar siúl, taispeánann Páirceanna 5 pháirc shamplach in aice le Călărași. Tá do pháirceanna féin i bhfolach, gan teagmháil. Ní sheolann na samplaí fógraí agus níl siad sa chúltaca.
 On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.	Ar pháirc shamplach, coinníonn Sonraí na páirce an ithir, an síolchur agus an uisciú: tá tús áite ag an méid a scríobhann tú, tá an chuid eile marcáilte mar mheastachán. Léiríonn Tír-raon an fána agus na háiteanna íseal, íoslódáilte do cheantar na páirce amháin.
 The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.	Taifeadann an Dialann thástála, a osclaítear ón scáileán samplaí, an méid a dhéanann Fermier 3.0 amháin. Sábháil sa ghuthán é agus seol le haghaidh anailíse é.
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.	In Fermier 3.0 osclaíonn an peann luaidhe an pháirc ar an léarscáil. Imlíne: tarraing cúinne, cuireann + ar thaobh ceann leis, scriosann brú fada é, léann „Aimsigh na himill” iad ón satailít. Roinn: tarraing líne trasna na páirce nó roghnaigh 2 chuid chothroma; tapáil cuid chun a barr a roghnú. Coinníonn Sábháil amháin an dá rud; cealaíonn ↶ céim.
+The line at the bottom left of the parcel maps is always 2 cm long; its numbers change with the zoom. Tap it to read what 1 cm on the screen means on the ground. The map zooms no closer than where its pictures stay clear.	Bíonn an líne ag bun ar chlé ar léarscáileanna na bpáirceanna 2 cm ar fad i gcónaí; athraíonn na huimhreacha leis an zúmáil. Tapáil í chun a léamh cad é 1 cm ar an scáileán ar an talamh. Ní zúmálann an léarscáil níos gaire ná an áit a bhfanann na híomhánna glan.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the arrows point downhill and the hatched places may hold water (tap the warning). The relief downloads by itself; on the parcel's page, Terrain downloads it by hand.	I mbosca na sraitheanna, téann Tír-raon thar an satailít nó an léarscáil: tá glas níos ísle, oráiste níos airde, taispeánann na saigheada an fána agus d'fhéadfadh uisce fanacht sna háiteanna scáthlínithe (tapáil an rabhadh). Íoslódálann an rilíf léi féin; ar leathanach na páirce, íoslódálann Tír-raon de láimh í.
+Back without saving	Ar ais gan sábháil
+One step back	Céim siar
+%n corners	%n cúinne
+Drag a corner. Tap + on a side to add one; hold a corner to delete it.	Tarraing cúinne. Tapáil + ar thaobh chun ceann a chur leis; coinnigh cúinne brúite chun é a scriosadh.
+Find the edges	Aimsigh na himill
+Coordinates	Comhordanáidí
+Name and crop	Ainm agus barr
+Draw a line across the parcel with your finger. Tap a part to choose its crop.	Tarraing líne trasna na páirce le do mhéar. Tapáil cuid chun a barr a roghnú.
+choose the crop	roghnaigh an barr
+2 equal parts	2 chuid chothroma
++ Second line	+ An dara líne
+− Second line	− An dara líne
+Join the parts	Ceangail na codanna
+Crop · part 	Barr · cuid 
+Another crop, the variety and the sowing date: Outline › Name and crop, after Save.	Barr eile, an cineál agus dáta an chuir: Imlíne › Ainm agus barr, tar éis Sábháil.
+Draw a line first; its points are typed here.	Tarraing líne ar dtús; clóscríobhtar a pointí anseo.
+Outline and Split	Imlíne agus Roinn
+↶ undoes the last change. Back leaves without saving.	Cealaíonn ↶ an t-athrú deireanach. Fágann Ar ais gan sábháil.
+One Save keeps the outline and the split together.	Coinníonn Sábháil amháin an imlíne agus an roinnt le chéile.
+Map scale	Scála na léarscáile
+Lower place	Áit íseal
+about %s ha	thart ar %s ha
+slope %s	fána %s
+falls towards: %s	titeann i dtreo: %s
+Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.	D'fhéadfadh uisce fanacht anseo. Meastachán ón rilíf (thart ar %s m an pointe), mar sin ní fheictear loigíní beaga.
+Water stands here	Fanann uisce anseo
+No water stands	Ní fhanann uisce anseo
+Saved in the parcel's data	Sábháilte i sonraí na páirce
+The terrain downloads by itself. Without internet it waits and tries again.	Íoslódálann an tír-raon léi féin. Gan idirlíon fanann sí agus triaileann sí arís.
+on	ar siúl
+off	as
+Water may stand here	D'fhéadfadh uisce fanacht anseo
+1 cm on the screen = %s on the ground	1 cm ar an scáileán = %s ar an talamh
+lower ground	níos ísle
+↓ downhill	↓ le fána
+higher	níos airde
+Downloaded last: %s. It also downloads by itself when the corners change.	Íoslódáilte go deireanach: %s. Íoslódálann sí léi féin freisin nuair a athraíonn na cúinní.

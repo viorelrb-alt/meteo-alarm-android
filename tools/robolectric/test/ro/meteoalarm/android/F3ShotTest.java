@@ -248,6 +248,7 @@ public class F3ShotTest {
 		parcel(app, 7, "Parcela mea", "wheat", Agro.plus(today(), -60));
 		check(Parcels.all(app).size() == 1, "one real parcel");
 		check(Demo3.on(app) == false, "off at the start");
+		TerrainLayer.auto = false;
 		Demo3.set(app, true);
 		check(Demo3.on(app), "on");
 		check(Parcels.all(app).size() == 5, "five examples " + Parcels.all(app).size());
