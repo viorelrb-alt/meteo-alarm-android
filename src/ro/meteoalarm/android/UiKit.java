@@ -435,6 +435,15 @@ final class UiKit {
 			h.addArc(new RectF(4.5f, 4.5f, 19.5f, 19.5f), 200, 290);
 			h.moveTo(4, 5.5f); h.lineTo(4.8f, 10); h.lineTo(9.2f, 9);
 			break;
+		case "today": // a calendar page with a tick
+			h.addRoundRect(new RectF(4, 5.5f, 20, 20), 2, 2, Path.Direction.CW);
+			h.moveTo(4, 10); h.lineTo(20, 10); h.moveTo(8.5f, 3.5f); h.lineTo(8.5f, 7); h.moveTo(15.5f, 3.5f); h.lineTo(15.5f, 7);
+			h.moveTo(9, 15); h.lineTo(11.3f, 17.3f); h.lineTo(15.3f, 13);
+			break;
+		case "chart":
+			h.moveTo(4, 4); h.lineTo(4, 20); h.lineTo(20, 20);
+			h.moveTo(8, 16); h.lineTo(8, 12); h.moveTo(12, 16); h.lineTo(12, 8); h.moveTo(16, 16); h.lineTo(16, 10.5f);
+			break;
 		case "history":
 			h.addCircle(12, 12, 8.5f, Path.Direction.CW);
 			h.moveTo(12, 7); h.lineTo(12, 12); h.lineTo(15.5f, 14);
