@@ -149,14 +149,14 @@ final class PlotPage {
 
 	/** v3.023.03 (Viorel 28.12): the window "Terrain" of a parcel: what it shows and the way to it. */
 	static String helpTerrainWindow() {
-		return Tr.t("Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.",
-				"Parcele › Statistică · PDF › fila Operațional › Terenul (sau Datele parcelei › Terenul). Fereastra arată panta, încotro coboară terenul și unde se poate aduna apa. Parcela are nevoie de colțuri pe hartă; relieful se descarcă o dată, cu internet.");
+		return Tr.t("Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).",
+				"Parcele › Statistică · PDF › fila Operațional › Terenul (sau Datele parcelei › Terenul). Fereastra arată panta, încotro coboară terenul și unde se poate aduna apa. Parcela are nevoie de colțuri pe hartă; relieful se descarcă singur (cu internet, o dată).");
 	}
 
 	/** v3.023.03: the drawing in the PDF report of a parcel. */
 	static String helpPdfTerrain() {
-		return Tr.t("Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.",
-				"Parcele › Statistică · PDF › PDF · CSV › Raport PDF. Prima pagină are desenul terenului parcelei. Apare doar dacă parcela are colțurile și relieful e descărcat. În Fermier 3.0, același raport e la Exportă › PDF.");
+		return Tr.t("Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.",
+				"Parcele › Statistică · PDF › PDF · CSV › Raport PDF. Prima pagină are desenul terenului parcelei. Desenul cere colțurile parcelei; aplicația descarcă singură relieful, iar raportul îl așteaptă. În Fermier 3.0, același raport e la Exportă › PDF.");
 	}
 
 	static String helpGround() {

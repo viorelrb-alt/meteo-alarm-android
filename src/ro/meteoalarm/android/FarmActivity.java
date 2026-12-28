@@ -4802,6 +4802,7 @@ public final class FarmActivity extends Activity {
 		bandOn(false);
 		curId = id;
 		overlay = null;
+		TerrainLayer.sync(this, java.util.Collections.singletonList(p), null);
 		Farm.Data d = Parcels.data(this, id);
 		long f = Parcels.fetched(this, id);
 		String season = Parcels.season(this, p, false);
@@ -5037,6 +5038,7 @@ public final class FarmActivity extends Activity {
 				exportStats(q, kind);
 			}
 		});
+		TerrainLayer.sync(this, Parcels.all(this), null);
 		farm3.show(id, tab);
 	}
 
@@ -5065,7 +5067,16 @@ public final class FarmActivity extends Activity {
 	}
 
 	/** v2.001: the Statistics as a PDF report or a CSV table, in Downloads. */
-	private void exportStats(Parcels.Parcel p, int kind) {
+	private void exportStats(final Parcels.Parcel p, final int kind) {
+		if (kind == 0) StatsExport.withTerrain(this, p, dark, new Runnable() {
+			public void run() {
+				exportNow(p, kind);
+			}
+		});
+		else exportNow(p, kind);
+	}
+
+	private void exportNow(Parcels.Parcel p, int kind) {
 		try {
 			if (kind == 2) {
 				// phase 11: the whole parcel, even when a subparcel's statistics are on show

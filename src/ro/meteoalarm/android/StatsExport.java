@@ -32,6 +32,51 @@ final class StatsExport {
 		this.s = s;
 	}
 
+	/** v3.023.03: why the report has no drawing of the terrain. */
+	static String missing() {
+		return Tr.t("The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.",
+				"Lipsește desenul terenului: relieful nu s-a putut descărca. Cu internet se descarcă singur; apoi salvează raportul din nou.");
+	}
+
+	/**
+	 * v3.023.03 (Viorel 28.12): the PDF waits for the parcel's relief. GO saves the report, at once when nothing is
+	 * missing; Cancel saves nothing.
+	 */
+	static void withTerrain(final android.app.Activity a, Parcels.Parcel p, boolean dark, final Runnable go) {
+		if (p == null || p.corners == null || p.corners.length < 6 || TerrainLayer.ready(a, p)) {
+			go.run();
+			return;
+		}
+		final boolean[] over = { false };
+		android.app.AlertDialog.Builder b = new android.app.AlertDialog.Builder(a,
+				dark ? android.R.style.Theme_DeviceDefault_Dialog_Alert : android.R.style.Theme_DeviceDefault_Light_Dialog_Alert);
+		b.setMessage(Tr.t("Downloading the relief…", "Se descarcă relieful…"));
+		b.setCancelable(false);
+		b.setNegativeButton(Tr.t("Cancel", "Renunță"), new android.content.DialogInterface.OnClickListener() {
+			public void onClick(android.content.DialogInterface d, int w) {
+				over[0] = true;
+			}
+		});
+		final android.app.AlertDialog wait = b.create();
+		Dlg.show(wait);
+		TerrainLayer.need(a, p, new Runnable() {
+			public void run() {
+				if (over[0] || a.isFinishing()) return;
+				over[0] = true;
+				wait.dismiss();
+				go.run();
+			}
+		}, new Runnable() {
+			public void run() {
+				if (over[0] || a.isFinishing()) return;
+				over[0] = true;
+				wait.dismiss();
+				android.widget.Toast.makeText(a, missing(), android.widget.Toast.LENGTH_LONG).show();
+				go.run();
+			}
+		});
+	}
+
 	/** The summary: { section title, then label / value pairs }. */
 	private List<String[]> summary() {
 		List<String[]> out = new ArrayList<String[]>();
@@ -249,6 +294,9 @@ final class StatsExport {
 			t.setColor(0xFF000000);
 			b.setColor(0xFF000000);
 			l.setStyle(Paint.Style.FILL);
+		} else if (s.p != null && s.p.corners != null && s.p.corners.length >= 6) {
+			y += 6;
+			para(missing(), t, 9.5f, W - 2 * M, M);
 		}
 		history(); // at the top: what happened to the crops
 		y += 8;

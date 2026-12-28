@@ -3233,10 +3233,12 @@ Read	Читать
 Start	Начать
 Show me	Покажи
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Справка. Начните с первой вкладки, «Начните здесь»: уроки и частые вопросы. «Покажи» открывает нужный шаг и возвращает назад.
-Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Участки › Статист. · PDF › вкладка Рабочее › Рельеф (или Данные участка › Рельеф). Окно показывает уклон, куда понижается местность и где может скапливаться вода. У участка должны быть углы на карте; рельеф скачивается один раз, с интернетом.
-Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Участки › Статист. · PDF › PDF · CSV › Отчёт PDF. На первой странице есть чертёж рельефа участка. Он есть, только если у участка есть углы и рельеф скачан. В Fermier 3.0 тот же отчёт находится в Экспорт › PDF.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Участки › Статист. · PDF › вкладка Рабочее › Рельеф (или Данные участка › Рельеф). Окно показывает уклон, куда понижается местность и где может скапливаться вода. У участка должны быть углы на карте; рельеф скачивается сам (один раз нужен интернет).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Участки › Статист. · PDF › PDF · CSV › Отчёт PDF. На первой странице есть чертёж рельефа участка. Для чертежа нужны углы участка; приложение само скачивает рельеф, а отчёт его дожидается. В Fermier 3.0 тот же отчёт находится в Экспорт › PDF.
 Terrain: slope and water	Рельеф: уклон и вода
 The terrain in the PDF	Рельеф в отчёте PDF
 Where the parcel slopes and where water may stay.	Куда понижается участок и где может остаться вода.
 The PDF report of a parcel has its drawing on the first page.	В отчёте PDF на первой странице есть чертёж участка.
 example	пример
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Нет чертежа рельефа: рельеф не удалось скачать. С интернетом он скачается сам; затем сохраните отчёт ещё раз.
+It downloads by itself when the internet is back.	Скачается сам, когда вернётся интернет.

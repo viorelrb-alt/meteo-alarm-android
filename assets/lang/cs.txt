@@ -3299,10 +3299,12 @@ Read	Číst
 Start	Spustit
 Show me	Ukaž mi
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Nápověda. Začněte první kartou, Začněte zde: průvodci a nejčastější otázky. „Ukaž mi“ otevře správný krok a vrátí vás.
-Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Pozemky › Statistika · PDF › karta Provoz › Terén (nebo Údaje o parcele › Terén). Okno ukazuje sklon, kam se terén svažuje a kde se může držet voda. Pozemek musí mít rohy na mapě; reliéf se stáhne jednou, s internetem.
-Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Pozemky › Statistika · PDF › PDF · CSV › Zpráva PDF. Na první stránce je nákres terénu pozemku. Je tam jen tehdy, když má pozemek rohy a reliéf je stažený. Ve Fermier 3.0 je stejná zpráva pod Export › PDF.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Pozemky › Statistika · PDF › karta Provoz › Terén (nebo Údaje o parcele › Terén). Okno ukazuje sklon, kam se terén svažuje a kde se může držet voda. Pozemek musí mít rohy na mapě; reliéf se stáhne sám (jednou potřebuje internet).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Pozemky › Statistika · PDF › PDF · CSV › Zpráva PDF. Na první stránce je nákres terénu pozemku. Nákres potřebuje rohy pozemku; aplikace stáhne reliéf sama a zpráva na něj počká. Ve Fermier 3.0 je stejná zpráva pod Export › PDF.
 Terrain: slope and water	Terén: sklon a voda
 The terrain in the PDF	Terén ve zprávě PDF
 Where the parcel slopes and where water may stay.	Kam se pozemek svažuje a kde může zůstat voda.
 The PDF report of a parcel has its drawing on the first page.	Zpráva PDF o pozemku má na první stránce jeho nákres.
 example	příklad
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Chybí nákres terénu: reliéf se nepodařilo stáhnout. S internetem se stáhne sám; pak zprávu uložte znovu.
+It downloads by itself when the internet is back.	Stáhne se sám, až se obnoví internet.

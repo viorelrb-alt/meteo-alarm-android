@@ -1548,7 +1548,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private String saveName = "", saveMime = "";
 	private static final int REQ_SAVE_STATS = 24, REQ_PLACES = 26;
 
-	private void exportStats(Parcels.Parcel p, int kind) {
+	private void exportStats(final Parcels.Parcel p, final int kind) {
+		if (kind == 0) StatsExport.withTerrain(this, p, s.dark, new Runnable() {
+			public void run() {
+				exportNow(p, kind);
+			}
+		});
+		else exportNow(p, kind);
+	}
+
+	private void exportNow(Parcels.Parcel p, int kind) {
 		try {
 			boolean asPdf = kind == 0;
 			StatsExport ex = new StatsExport(this, stats, s.dark);
@@ -2129,6 +2138,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		handler.post(loading);
 		super.onResume();
 		Log.i(this, "APP", "pe ecran");
+		TerrainLayer.start(this);
 		resumed = true;
 		onScreen = true;
 		listenLight("sensor".equals(prefs.getString("theme", "auto")));
