@@ -659,11 +659,13 @@ final class Farm3Page {
 
 	private static String kindIcon(String kind) {
 		if (kind.equals(Crops.TREAT)) return "spray";
-		if (kind.equals(Crops.SOW) || kind.equals(Crops.CROP)) return "sprout";
+		if (kind.equals(Crops.SOW)) return "sprout";
+		if (kind.equals(Crops.CROP)) return "crops";
+		if (kind.equals(Crops.PHASE)) return "eye";
 		if (kind.equals(Crops.HARVEST)) return "wheat";
 		if (kind.equals(Crops.IRRIG)) return "drop";
 		if (kind.equals(Crops.MEAS)) return "gauge";
-		if (kind.equals(Crops.LOST)) return "x";
+		if (kind.equals(Crops.LOST)) return "lost";
 		return "note";
 	}
 
@@ -820,7 +822,7 @@ final class Farm3Page {
 				crops.attach(root);
 				crops.history(p);
 			}
-		}), word("note", Tr.t("Export", "Exportă") + " ›", false, new Runnable() {
+		}), word("upload", Tr.t("Export", "Exportă") + " ›", false, new Runnable() {
 			public void run() {
 				exportSheet(p);
 			}
@@ -831,7 +833,7 @@ final class Farm3Page {
 
 	private void exportSheet(final Parcels.Parcel p) {
 		closeSheet();
-		sheet = k.new Sheet(root, "note", Tr.t("Export", "Exportă") + " · " + p.name);
+		sheet = k.new Sheet(root, "upload", Tr.t("Export", "Exportă") + " · " + p.name);
 		sheet.compact = true;
 		LinearLayout c = k.col();
 		c.addView(k.text(Tr.t("Saved in Downloads.", "Se salvează în Descărcări."), 13, k.dim, false));

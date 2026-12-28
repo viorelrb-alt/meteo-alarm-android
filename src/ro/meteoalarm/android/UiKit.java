@@ -334,6 +334,10 @@ final class UiKit {
 
 	/** Icon NAME (24 × 24 lines) centred at CX, CY, SIZE wide. */
 	static void icon(Canvas c, String name, float cx, float cy, float size, int color) {
+		// v3.023.03 (Viorel 28.12): the record's kinds that looked like other functions; the drawings are in LineIcon.
+		if (name.equals("sprout")) name = "seed"; // sown (the plant is Farmer mode's)
+		else if (name.equals("eye")) name = "phase"; // a phase seen (the eye shows the weather)
+		else if (name.equals("note")) name = "memo"; // a note (the page with lines is the app's log)
 		Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 		p.setColor(color);
 		p.setStyle(Paint.Style.STROKE);
@@ -403,27 +407,6 @@ final class UiKit {
 			h.moveTo(8, 9); h.lineTo(8, 6); h.lineTo(12, 6); h.lineTo(12, 9); h.moveTo(12, 7); h.lineTo(15, 7);
 			h.addCircle(18, 5, 0.7f, Path.Direction.CW); h.addCircle(19.5f, 8, 0.7f, Path.Direction.CW); h.addCircle(17.5f, 10, 0.7f, Path.Direction.CW);
 			break;
-		case "note":
-			h.addRoundRect(new RectF(5, 3, 19, 21), 2.5f, 2.5f, Path.Direction.CW);
-			h.moveTo(8.5f, 8); h.lineTo(15.5f, 8); h.moveTo(8.5f, 12); h.lineTo(15.5f, 12); h.moveTo(8.5f, 16); h.lineTo(13, 16);
-			break;
-		case "eye": // a phase seen
-			h.moveTo(2.5f, 12); h.cubicTo(5, 7, 8.5f, 5, 12, 5); h.cubicTo(15.5f, 5, 19, 7, 21.5f, 12); h.cubicTo(19, 17, 15.5f, 19, 12, 19); h.cubicTo(8.5f, 19, 5, 17, 2.5f, 12); h.close();
-			h.addCircle(12, 12, 3, Path.Direction.CW);
-			break;
-		case "wheat": // harvest
-			h.moveTo(12, 21); h.lineTo(12, 5);
-			for (int i = 0; i < 3; i++) {
-				float y = 7 + i * 4;
-				h.moveTo(12, y + 3); h.cubicTo(9, y + 3, 8, y + 1, 8, y - 1); h.cubicTo(10.5f, y - 1, 12, y + 1, 12, y + 3);
-				h.moveTo(12, y + 3); h.cubicTo(15, y + 3, 16, y + 1, 16, y - 1); h.cubicTo(13.5f, y - 1, 12, y + 1, 12, y + 3);
-			}
-			break;
-		case "sprout": // sown, crop
-			h.moveTo(12, 21); h.lineTo(12, 11);
-			h.moveTo(12, 13); h.cubicTo(12, 9, 9, 7, 5, 7); h.cubicTo(5, 11, 8, 13, 12, 13);
-			h.moveTo(12, 11); h.cubicTo(12, 7, 15, 4, 19, 4); h.cubicTo(19, 8, 16, 11, 12, 11);
-			break;
 		case "split":
 			h.addRoundRect(new RectF(3.5f, 4.5f, 20.5f, 19.5f), 2, 2, Path.Direction.CW);
 			h.moveTo(12, 4.5f); h.lineTo(12, 7); h.moveTo(12, 9.5f); h.lineTo(12, 12); h.moveTo(12, 14.5f); h.lineTo(12, 17); h.moveTo(12, 19); h.lineTo(12, 19.5f);
@@ -444,12 +427,10 @@ final class UiKit {
 			h.moveTo(4, 4); h.lineTo(4, 20); h.lineTo(20, 20);
 			h.moveTo(8, 16); h.lineTo(8, 12); h.moveTo(12, 16); h.lineTo(12, 8); h.moveTo(16, 16); h.lineTo(16, 10.5f);
 			break;
-		case "history":
-			h.addCircle(12, 12, 8.5f, Path.Direction.CW);
-			h.moveTo(12, 7); h.lineTo(12, 12); h.lineTo(15.5f, 14);
-			break;
 		default:
-			break;
+			LineIcon.draw(c, p, name, color);
+			c.restore();
+			return;
 		}
 		c.drawPath(h, p);
 		c.restore();

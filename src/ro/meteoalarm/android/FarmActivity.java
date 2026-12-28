@@ -2937,7 +2937,7 @@ public final class FarmActivity extends Activity {
 			ct = text(Tr.t("Coordinates", "Coordonate"), 14, true, ink);
 			ct.setSingleLine(true);
 			ct.setGravity(Gravity.CENTER_VERTICAL);
-			android.graphics.drawable.Drawable pin = new LineIcon("pin", ink);
+			android.graphics.drawable.Drawable pin = new LineIcon("coords", ink);
 			pin.setBounds(0, 0, px(16), px(16));
 			ct.setCompoundDrawables(pin, null, null, null);
 			ct.setCompoundDrawablePadding(px(4));
@@ -4951,7 +4951,7 @@ public final class FarmActivity extends Activity {
 	/** v3.010 (Fermier 3.0, faza 1.a): the trial log: its lines, "Save on the phone" and "Delete". */
 	void jurnal3() {
 		final UiKit k = kit();
-		final UiKit.Sheet sh = k.new Sheet(root, "note", Tr.t("Trial log", "Jurnal de probă"));
+		final UiKit.Sheet sh = k.new Sheet(root, "log", Tr.t("Trial log", "Jurnal de probă"));
 		sh.compact = true;
 		LinearLayout c = k.col();
 		LinearLayout card = k.cardBox();
