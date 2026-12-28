@@ -1142,7 +1142,7 @@ Flowering	Çiçeklenme
 Forage	Yem bitkileri
 Frost	Don
 Fruit set	Meyve tutumu
-Fungal diseases	Mantar hastalıkları
+Fungal diseases	Mantar
 GDD base 	GDD tabanı 
 GDD on the same date	Aynı tarihte GDD
 GDD since 	GDD başlangıç: 
@@ -1153,11 +1153,11 @@ Growing degree days (GDD)	Büyüme gün-derecesi (GDD)
 Growth	Büyüme
 Gusts 	Hamleler 
 HIGH RISK	YÜKSEK RİSK
-Hard frost days	Sert don günleri
+Hard frost days	Don günleri
 Harvest	Hasat
 Heading	Başaklanma
 Heat 	Sıcak 
-Heat stress	Sıcaklık stresi
+Heat stress	Sıcak stresi
 High risk of 	Yüksek risk: 
 History and forecast	Geçmiş ve tahmin
 Hoarfrost	Kırağı
@@ -1292,7 +1292,7 @@ evaporation (ET₀)	buharlaşma (ET₀)
 firm ground	sağlam zemin
 forecast	tahmin
 from GDD	GDD'ye göre
-fungal diseases	mantar hastalıkları
+fungal diseases	Mantar
 fungi	mantarlar
 green zone = sowing threshold for 	yeşil bölge = ekim eşiği: 
 gusts max 	hamle en çok 
@@ -2093,7 +2093,7 @@ Have you harvested? ›	Hasat ettin mi? ›
 + irrigation 	+ sulama 
 Moved to the bin: 	Çöp kutusuna taşındı: 
 Back without changes	Değişiklik yapmadan geri
-Split 	Böl: 
+Split 	Böl 
 Split points	Bölme noktaları
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Bir noktayı kenar boyunca sürükle veya koordinatlarını yaz (✎). Renkler her alt parselin ürün türünü izler.
 Shares	Paylar

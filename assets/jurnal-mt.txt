@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.023 · 28.12.2026
+Verżjoni attwali: v.3.023.01 · 28.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »@help Għajnuna ġdida|Fuq l-iskrin kollu, bit-tab "Ibda minn hawn" u buttuni "Urini" li jiftħu t-tutorial fil-pass it-tajjeb.
 »@log Twissijiet skont il-belt|Ir-reġistru juri jekk iż-żona tal-belt kellhiex twissija jew jekk l-ismijiet ma jaqblux.

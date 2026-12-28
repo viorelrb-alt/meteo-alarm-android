@@ -1202,7 +1202,7 @@ Earthquake	Potres
 Edit parcel	Uredi parcelo
 Emergence	Vznik
 Estimated stage	Ocenjena faza
-Evaporation	Izhlapevanje
+Evaporation	Izparevanje
 Evaporation (ET₀) 7 days	Izhlapevanje (ET₀) 7 dni
 Flowering	Cvetenje
 Forage	Krmne rastline
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Trenutna kultura
  subparcels	 podparcel
 Record	Zabeleži
-Irrigation	Namakanje
+Irrigation	Zalivanje
 Measurement	Meritev
 Treatment	Tretiranje
 Note	Opomba
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Si požel? ›
 + irrigation 	+ namakanje 
 Moved to the bin: 	Premaknjeno v koš: 
 Back without changes	Nazaj brez sprememb
-Split 	Razdeli: 
+Split 	Deli 
 Split points	Točke razdelitve
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Povleci točko ob robu ali vpiši njene koordinate (✎). Barve sledijo tipu kulture vsake podparcele.
 Shares	Deleži

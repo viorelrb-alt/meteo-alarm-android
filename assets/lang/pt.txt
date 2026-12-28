@@ -1208,7 +1208,7 @@ Flowering	Floração
 Forage	Forragens
 Frost	Geada forte
 Fruit set	Vingamento
-Fungal diseases	Doenças fúngicas
+Fungal diseases	Fungos
 GDD base 	Base GDD 
 GDD on the same date	GDD na mesma data
 GDD since 	GDD desde 
@@ -1259,7 +1259,7 @@ Nothing to do.	Nada a fazer.
 OPTIMAL	ÓTIMO
 OUT OF SEASON	FORA DE ÉPOCA
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	No mapa os cantos movem-se com o dedo; + Ponto, Círculo e o toque longo também funcionam lá. O tempo vem do centro da parcela.
-Operational	Operacional
+Operational	Em uso
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Operacional: a janela de pulverização hora a hora (verde, amarelo, vermelho; o número é o ΔT); um toque numa hora mostra os seus valores. Delta-T, vento e rajadas, folha molhada.
 Optimal	Ótimo
 Orchard / vine	Pomar / vinha
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	evaporação (ET₀)
 firm ground	solo firme
 forecast	previsão
 from GDD	segundo os GDD
-fungal diseases	doenças fúngicas
+fungal diseases	Fungos
 fungi	fungos
 green zone = sowing threshold for 	zona verde = limiar de sementeira para 
 gusts max 	rajadas máx. 
@@ -2120,13 +2120,13 @@ ha, optional	ha, opcional
 Declared area, hectares	Área declarada, hectares
 The statistics use the declared area when there is one.	As estatísticas usam a área declarada quando existe.
 Split	Divisão
-Not split	Não dividida
+Not split	Inteira
 one crop on the whole parcel	uma cultura
 Put the parcel's corners on the map first.	Põe primeiro os cantos da parcela no mapa.
 Join back	Reunir
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	A mudança de cultura ou de data de sementeira fica escrita no histórico da parcela; os factos anteriores ficam lá.
 Crop · 	Cultura · 
-Variety / hybrid	Variedade/híbrido
+Variety / hybrid	Variedade
 optional	opcional
 Harvest (set by you)	Colheita (definida por ti)
 Estimated harvest (from degree-days)	Colheita estimada (pelos graus-dia)
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Colheste? ›
 + irrigation 	+ rega 
 Moved to the bin: 	Movidas para o lixo: 
 Back without changes	Voltar sem alterações
-Split 	Dividir 
+Split 	Cortar 
 Split points	Pontos de divisão
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Arrasta um ponto ao longo da borda ou escreve as coordenadas (✎). As cores seguem o tipo de cultura de cada subparcela.
 Shares	Partes

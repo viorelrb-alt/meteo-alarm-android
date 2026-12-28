@@ -1208,7 +1208,7 @@ Flowering	Kwitnienie
 Forage	Pastewne
 Frost	Mróz
 Fruit set	Zawiązywanie owoców
-Fungal diseases	Choroby grzybowe
+Fungal diseases	Grzyby
 GDD base 	Baza GDD 
 GDD on the same date	GDD w tym samym dniu
 GDD since 	GDD od 
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	parowanie (ET₀)
 firm ground	nośna gleba
 forecast	prognoza
 from GDD	według GDD
-fungal diseases	choroby grzybowe
+fungal diseases	Grzyby
 fungi	grzyby
 green zone = sowing threshold for 	zielona strefa = próg siewu dla: 
 gusts max 	porywy maks. 
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Obecna uprawa
  subparcels	 poddziałek
 Record	Zapisz
-Irrigation	Nawadnian.
+Irrigation	Nawodn.
 Measurement	Pomiar
 Treatment	Zabieg
 Note	Notatka
@@ -2126,7 +2126,7 @@ Put the parcel's corners on the map first.	Najpierw zaznacz narożniki działki 
 Join back	Połącz z powrotem
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Zmiana uprawy lub daty siewu zapisuje się w historii działki; wcześniejsze fakty tam zostają.
 Crop · 	Uprawa · 
-Variety / hybrid	Odmiana/mieszaniec
+Variety / hybrid	Odmiana
 optional	opcjonalnie
 Harvest (set by you)	Zbiór (ustawiony przez ciebie)
 Estimated harvest (from degree-days)	Szacowany zbiór (ze stopniodni)
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Zebrane? ›
 + irrigation 	+ nawadnianie 
 Moved to the bin: 	Przeniesione do kosza: 
 Back without changes	Wstecz bez zmian
-Split 	Podziel: 
+Split 	Dziel 
 Split points	Punkty podziału
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Przeciągnij punkt wzdłuż brzegu lub wpisz jego współrzędne (✎). Kolory odpowiadają typowi uprawy każdej podziałki.
 Shares	Udziały

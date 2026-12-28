@@ -421,7 +421,7 @@ Highest wind: 	Најјачи ветар:
 Mean soil moisture (3–9 cm, estimated): 	Просечна влажност тла (3–9 cm, процена): 
 Source: Open-Meteo (open-meteo.com), weather models.	Извор: Open-Meteo (open-meteo.com), метеоролошки модели.
 Soil moisture and soil temperature are estimates, not measurements.	Влажност и температура тла су процене, а не мерења.
-Farmer mode	Режим пољопривредника
+Farmer mode	Пољопривреда
 Open-Meteo answers again: the farmer's data for 	Open-Meteo поново одговара: подаци пољопривредника за 
  have been downloaded.	 су преузети.
 Farmer's data: Open-Meteo is not answering; you get a notification when they come	Подаци пољопривредника: Open-Meteo не одговара; добићете обавештење кад стигну
@@ -493,7 +493,7 @@ SOIL TEMP.	ТЕМП. ТЛА
 Now: 	Сада: 
 Total: 	Укупно: 
 An estimate of Open-Meteo from the weather models, not a rain-gauge measurement at the place.	Процена Open-Meteo из метеоролошких модела, а не мерење кишомером на месту.
-Other languages	Други језици
+Other languages	Језици
 Languages of the minorities	Језици мањина
 last 24 hours	последња 24 сата
 Precipitation of the last 24 hours	Падавине у последња 24 сата
@@ -504,7 +504,7 @@ Hours with precipitation	Сати са падавинама
 Kept by the soil (3–9 cm layer): 	Задржало тло (слој 3–9 cm): 
 moisture 	влажност 
 “Kept by the soil”: how much the water in the soil's 3–9 cm layer grew (or fell, with −); the rest ran off, evaporated or went deeper.	„Задржало тло”: колико је порасла (или опала, са −) вода у слоју тла од 3–9 cm; остатак је отекао, испарио или отишао дубље.
-FARMER MODE	РЕЖИМ ПОЉОПРИВРЕДНИКА
+FARMER MODE	ПОЉОПРИВРЕДА
 WATER IN THE SOIL	ВОДА У ТЛУ
 layer 3–9 cm	слој 3–9 cm
  in 24 h	 за 24 ч
@@ -1142,7 +1142,7 @@ Flowering	Цветање
 Forage	Крмно биље
 Frost	Мраз
 Fruit set	Заметање плодова
-Fungal diseases	Гљивичне болести
+Fungal diseases	Гљиве
 GDD base 	База GDD 
 GDD on the same date	GDD на исти датум
 GDD since 	GDD од 
@@ -1292,7 +1292,7 @@ evaporation (ET₀)	испаравање (ET₀)
 firm ground	чврсто земљиште
 forecast	прогноза
 from GDD	према GDD
-fungal diseases	гљивичне болести
+fungal diseases	Гљиве
 fungi	гљиве
 green zone = sowing threshold for 	зелена зона = праг сетве за 
 gusts max 	удари највише 
@@ -1919,7 +1919,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Тренутна култура
  subparcels	 подпарцеле
 Record	Забележи
-Irrigation	Наводњавање
+Irrigation	Заливање
 Measurement	Мерење
 Treatment	Третман
 Note	Белешка
@@ -2093,7 +2093,7 @@ Have you harvested? ›	Обрао си? ›
 + irrigation 	+ наводњавање 
 Moved to the bin: 	Премештено у корпу: 
 Back without changes	Назад без измена
-Split 	Подели: 
+Split 	Дели 
 Split points	Тачке поделе
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Превуци тачку дуж ивице или упиши њене координате (✎). Боје прате тип културе сваке подпарцеле.
 Shares	Удели
@@ -2361,7 +2361,7 @@ Delete the place	Obriši mesto
 Delete the place?	Obrisati mesto?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Sačuvano mesto se briše korpom, nakon pitanja. Spiskovi mesta sami se ažuriraju sa GitHuba.
 Town lists	Спискови места
-Check, add and delete the lists of countries	Спискови земаља: провера, додавање, брисање
+Check, add and delete the lists of countries	Спискови земаља
 Checked and saved on the phone	Проверено и сачувано на телефону
 Delete the list: 	Обриши списак: 
 Check now	Провери сада

@@ -739,7 +739,7 @@ Air hum.: 	Oro drėgm.:
 Alerts and information: OFF	Įspėjimai ir informacija: IŠJ.
 Alerts and information: ON	Įspėjimai ir informacija: ĮJ.
 Amount	Kiekis
-Balance	Balansas
+Balance	Likutis
 By day	Pagal dienas
 Chance	Tikim.
 Day min. / max.: 	Dienos min. / maks.: 
@@ -1329,7 +1329,7 @@ Veraison	Uogų minkštėjimas
 Vs. last year	Vs pernai
 Wait	Palaukti
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Stebėkite lauką; purškimo gali prireikti, jei drėgmė išsilaikys.
-Water & Soil	Vanduo, dirva
+Water & Soil	Vanduo/dirva
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Vanduo ir dirva: 7 dienų lietus ir garavimas (ET₀) bei balansas; praeities ir kitų 7 dienų grafikas; dirva 6 ir 18 cm gylyje, paviršiaus drėgmė, technika lauke.
 Wet leaf	Šlapias lapas
 Wet leaf hours	Šlapio lapo valandos
@@ -2126,7 +2126,7 @@ Put the parcel's corners on the map first.	Pirmiausia pažymėk lauko kampus že
 Join back	Vėl sujungti
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kultūros ar sėjos datos pakeitimas įrašomas į lauko istoriją; ankstesni faktai ten lieka.
 Crop · 	Kultūra · 
-Variety / hybrid	Veislė / hibridas
+Variety / hybrid	Veislė
 optional	nebūtina
 Harvest (set by you)	Derlius (tavo nustatytas)
 Estimated harvest (from degree-days)	Numatomas derlius (temp. suma)
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Nuimta? ›
 + irrigation 	+ laistymas 
 Moved to the bin: 	Perkelta į šiukšlinę: 
 Back without changes	Atgal be pakeitimų
-Split 	Padalyti: 
+Split 	Dalyti 
 Split points	Dalijimo taškai
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Vilk tašką palei kraštą arba įrašyk jo koordinates (✎). Spalvos atitinka kiekvieno dalinio lauko kultūros tipą.
 Shares	Dalys

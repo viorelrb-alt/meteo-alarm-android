@@ -881,7 +881,7 @@ In the theme's colours; all of them move for 3 seconds when the screen opens, af
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Sonne / Mond, UV, Pollen, Feuchtigkeit, Luftqualität, Druck, Wind, Sicht, Kompass. Ein Tippen auf ein Feld (auch Stunden und Tage) zeigt oben den Wert und darunter die Erklärungen.
 Big compass	Großer Kompass
 Show the weather	Wetter anzeigen
-Daily forecast	Tagesprognose
+Daily forecast	Tagesprog.
 Hourly forecast	Stündlich
  · list	 · Liste
 you are here	Sie sind hier
@@ -1329,7 +1329,7 @@ Veraison	Reifebeginn
 Vs. last year	Ggü. Vorjahr
 Wait	Warten
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Beobachte die Parzelle; eine Behandlung kann nötig sein, wenn die Nässe anhält.
-Water & Soil	Wasser, Boden
+Water & Soil	Wasser/Boden
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Wasser & Boden: Regen und Verdunstung (ET₀) über 7 Tage und die Bilanz; das Diagramm der Vergangenheit und der nächsten 7 Tage; Boden in 6 und 18 cm, Oberflächenfeuchte, Maschinen auf dem Feld.
 Wet leaf	Nasses Blatt
 Wet leaf hours	Stunden nasses Blatt
@@ -1340,7 +1340,7 @@ Wind / gusts now	Wind / Böen jetzt
 Wind and gusts	Wind und Böen
 Wind · hail	Wind · Hagel
 Wind, ΔT or temperature outside the ideal range.	Wind, ΔT oder Temperatur außerhalb des Idealbereichs.
-Winter cereals	Winter-Getreide
+Winter cereals	Wintergetreide
 With this date the degree days and the risks can come out wrong.	Mit diesem Datum können Gradtage und Risiken falsch ausfallen.
 Write the crop's name	Schreib den Namen der Kultur
 air 	Luft 

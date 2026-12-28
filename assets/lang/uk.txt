@@ -1208,7 +1208,7 @@ Flowering	Цвітіння
 Forage	Кормові
 Frost	Мороз
 Fruit set	Зав'язування плодів
-Fungal diseases	Грибкові хвороби
+Fungal diseases	Грибки
 GDD base 	База GDD 
 GDD on the same date	GDD на ту саму дату
 GDD since 	GDD з 
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	випаровування (ET₀)
 firm ground	твердий ґрунт
 forecast	прогноз
 from GDD	за GDD
-fungal diseases	грибкові хвороби
+fungal diseases	Грибки
 fungi	гриби
 green zone = sowing threshold for 	зелена зона = поріг сівби для 
 gusts max 	пориви макс. 
@@ -1986,7 +1986,7 @@ Current crop	Поточна культура
  subparcels	 підділянки
 Record	Записати
 Irrigation	Полив
-Measurement	Вимірювання
+Measurement	Замір
 Treatment	Обробка
 Note	Нотатка
 Last records	Останні записи
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Зібрав урожай? ›
 + irrigation 	+ полив 
 Moved to the bin: 	Переміщено в кошик: 
 Back without changes	Назад без змін
-Split 	Поділити: 
+Split 	Ділити 
 Split points	Точки поділу
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Перетягни точку вздовж краю або введи її координати (✎). Кольори відповідають типу культури кожної підділянки.
 Shares	Частки
