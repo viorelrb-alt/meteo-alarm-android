@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Lauka PDF pārskat
 example	piemērs
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Trūkst reljefa zīmējuma: reljefu neizdevās lejupielādēt. Ar internetu tas lejupielādējas pats; pēc tam saglabājiet pārskatu vēlreiz.
 It downloads by itself when the internet is back.	Tas lejupielādēsies pats, kad atgriezīsies internets.
+Terrain opens the relief of the saved outline.	Reljefs atver saglabātās kontūras reljefu.
+The terrain shows the saved outline.	Reljefs rāda saglabāto kontūru.

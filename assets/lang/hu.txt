@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	A parcella PDF-jel
 example	példa
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Hiányzik a terep rajza: a domborzatot nem sikerült letölteni. Internettel magától letöltődik; utána mentse újra a jelentést.
 It downloads by itself when the internet is back.	Magától letöltődik, amint visszatér az internet.
+Terrain opens the relief of the saved outline.	A Terep a mentett körvonal domborzatát nyitja meg.
+The terrain shows the saved outline.	A terep a mentett körvonalat mutatja.

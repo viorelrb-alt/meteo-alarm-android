@@ -111,6 +111,12 @@ final class CropUi {
 		pd3.data(p, rt);
 	}
 
+	/** v3.024: the Terrain window over another page (the parcel's outline). */
+	void terrain(Parcels.Parcel p, FrameLayout rt) {
+		if (pd3 == null) pd3 = new ParcelData3(a, k);
+		pd3.terrain(p, rt);
+	}
+
 	interface OnMap {
 		void show(Parcels.Parcel p);
 	}

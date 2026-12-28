@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.023.03 · 28.12.2026
+Aktuelle Version: v.3.024 · 28.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@map Taste Gelände|Öffnet vom Umrissfeld aus das Relief der Parzelle.
 »@map Gelände von selbst|Das Relief der Parzelle lädt sich selbst, ohne Taste; der PDF-Bericht wartet darauf.
 »@help Symbole|Jede Funktion hat jetzt ihr eigenes Symbol.
 »@help Neue Hilfe|Über den ganzen Bildschirm, mit dem Reiter „Start“ und Tasten „Zeig es mir“, die das Tutorial am richtigen Schritt öffnen.

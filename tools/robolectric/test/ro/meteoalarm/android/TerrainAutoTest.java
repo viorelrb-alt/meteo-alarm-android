@@ -231,10 +231,36 @@ public class TerrainAutoTest {
 					return all(f).contains("Teren descărcat");
 				}
 			}), "Parcel data: the line changes by itself");
+			// 9. v3.024: the Terrain button of the outline's box opens the window; Back closes only the window
+			call(pd, "closeSheet", new Class<?>[0]);
+			call(f, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, p, 0);
+			ShadowLooper.idleMainLooper();
+			android.widget.TextView chip = find(f.findViewById(android.R.id.content), "Terenul");
+			check(chip != null, "outline's box: the Terrain button");
+			if (chip != null) {
+				chip.performClick();
+				check(waitFor(60, new Until() {
+					public boolean done() {
+						return all(f).contains("Coboară spre");
+					}
+				}), "the button opens the Terrain window");
+				f.onBackPressed();
+				ShadowLooper.idleMainLooper(1, java.util.concurrent.TimeUnit.SECONDS);
+				check("plot".equals(get(f, "screen")) && !all(f).contains("Coboară spre"), "Back closes the window, the outline stays");
+			}
 			ctl.pause().stop().destroy();
 		}
 		if (bad > 0) throw new AssertionError(bad + " problems");
 		System.out.println("OK terrain");
+	}
+
+	private static android.widget.TextView find(View v, String text) {
+		if (v instanceof android.widget.TextView && text.contentEquals(((android.widget.TextView) v).getText())) return (android.widget.TextView) v;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) {
+			android.widget.TextView t = find(((ViewGroup) v).getChildAt(i), text);
+			if (t != null) return t;
+		}
+		return null;
 	}
 
 	private static void delete(File f) {

@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Sklypo PDF ataskai
 example	pavyzdys
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Trūksta reljefo brėžinio: reljefo nepavyko atsisiųsti. Su internetu jis atsisiunčia pats; tada išsaugokite ataskaitą dar kartą.
 It downloads by itself when the internet is back.	Atsisiųs pats, kai grįš internetas.
+Terrain opens the relief of the saved outline.	Reljefas atveria įrašyto kontūro reljefą.
+The terrain shows the saved outline.	Reljefas rodo įrašytą kontūrą.

@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Markens PDF-rappor
 example	eksempel
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Tegningen af terrænet mangler: relieffet kunne ikke hentes. Med internet hentes det af sig selv; gem derefter rapporten igen.
 It downloads by itself when the internet is back.	Det hentes af sig selv, når internettet er tilbage.
+Terrain opens the relief of the saved outline.	Terræn åbner reliefet for den gemte omrids.
+The terrain shows the saved outline.	Terræn viser det gemte omrids.

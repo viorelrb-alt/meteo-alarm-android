@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Skiftets PDF-rappo
 example	exempel
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Ritningen av terrängen saknas: reliefen kunde inte laddas ner. Med internet laddas den ner av sig själv; spara sedan rapporten igen.
 It downloads by itself when the internet is back.	Den laddas ner av sig själv när internet är tillbaka.
+Terrain opens the relief of the saved outline.	Terräng öppnar reliefen för den sparade konturen.
+The terrain shows the saved outline.	Terrängen visar den sparade konturen.

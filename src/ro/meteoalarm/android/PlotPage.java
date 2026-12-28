@@ -98,7 +98,7 @@ final class PlotPage {
 
 	static String helpPlot() {
 		return Tr.t("In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, \u21B6 undoes a step.",
-				"În Fermier 3.0, creionul deschide parcela pe hartă. Contur: tragi de un colț, + pe o latură adaugă unul, apăsarea lungă îl șterge, „Găsește marginile” le citește din satelit, „Coordonate” deschide punctele într-o fereastră. Împarte deschide o fereastră: alegi pe lungime sau pe lățime și în câte părți, scrii suprafața fiecăreia (ultima ia restul), atingi o parte ca să-i muți sau să-i scrii punctele, apoi alegi cultura de acum și pe cea care urmează. Salvează le păstrează pe amândouă; pe contur, ↶ anulează un pas.");
+				"În Fermier 3.0, creionul deschide parcela pe hartă. Contur: tragi de un colț, + pe o latură adaugă unul, apăsarea lungă îl șterge, „Găsește marginile” le citește din satelit, „Coordonate” deschide punctele într-o fereastră. Împarte deschide o fereastră: alegi pe lungime sau pe lățime și în câte părți, scrii suprafața fiecăreia (ultima ia restul), atingi o parte ca să-i muți sau să-i scrii punctele, apoi alegi cultura de acum și pe cea care urmează. Salvează le păstrează pe amândouă; pe contur, ↶ anulează un pas.") + " " + Tr.t("Terrain opens the relief of the saved outline.", "Terenul deschide relieful conturului salvat.");
 	}
 
 	/** v3.021: the split window, the areas. */
@@ -607,6 +607,7 @@ final class PlotPage {
 				coordinates();
 			}
 		}));
+		chips.addView(terrainChip());
 		chips.addView(chip(Tr.t("Name and crop", "Nume și cultură"), new Runnable() {
 			public void run() {
 				act.plotForm();
@@ -780,6 +781,37 @@ final class PlotPage {
 				r.run();
 			}
 		});
+		return t;
+	}
+
+	/** v3.024 (Viorel 28.12): straight to the Terrain window from the outline's box. It shows the saved outline. */
+	private View terrainChip() {
+		TextView t = chip(Tr.t("Terrain", "Terenul"), new Runnable() {
+			public void run() {
+				Parcels.Parcel q = Parcels.get(act, p.id);
+				if (q != null && q.corners != null && !java.util.Arrays.equals(q.corners, corners))
+					android.widget.Toast.makeText(act, Tr.t("The terrain shows the saved outline.", "Terenul arată conturul salvat."), android.widget.Toast.LENGTH_LONG).show();
+				act.crops().terrain(q != null ? q : p, root);
+			}
+		});
+		android.graphics.drawable.Drawable ic = new android.graphics.drawable.Drawable() {
+			public void draw(android.graphics.Canvas c) {
+				UiKit.icon(c, "mountain", getBounds().exactCenterX(), getBounds().exactCenterY(), getBounds().width(), k.ink);
+			}
+
+			public void setAlpha(int x) {
+			}
+
+			public void setColorFilter(android.graphics.ColorFilter f) {
+			}
+
+			public int getOpacity() {
+				return android.graphics.PixelFormat.TRANSLUCENT;
+			}
+		};
+		ic.setBounds(0, 0, k.px(20), k.px(20));
+		t.setCompoundDrawables(ic, null, null, null);
+		t.setCompoundDrawablePadding(k.px(8));
 		return t;
 	}
 

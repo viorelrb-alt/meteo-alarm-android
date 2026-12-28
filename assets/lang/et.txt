@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Põllu PDF-aruande
 example	näide
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Maastiku joonis puudub: reljeefi ei õnnestunud alla laadida. Internetiga laaditakse see ise; seejärel salvesta aruanne uuesti.
 It downloads by itself when the internet is back.	See laaditakse ise alla, kui internet tagasi tuleb.
+Terrain opens the relief of the saved outline.	Maastik avab salvestatud piirjoone reljeefi.
+The terrain shows the saved outline.	Maastik näitab salvestatud piirjoont.

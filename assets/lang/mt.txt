@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Ir-rapport PDF tal
 example	eżempju
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Id-disinn tat-terren huwa nieqes: ir-riljiev ma setax jitniżżel. Bl-internet jitniżżel waħdu; imbagħad erġa’ ssejvja r-rapport.
 It downloads by itself when the internet is back.	Jitniżżel waħdu meta jerġa’ jiġi l-internet.
+Terrain opens the relief of the saved outline.	Terren jiftaħ ir-riljiev tal-kontorn salvat.
+The terrain shows the saved outline.	It-terren juri l-kontorn salvat.

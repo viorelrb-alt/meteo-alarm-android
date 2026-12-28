@@ -467,6 +467,7 @@ public final class FarmActivity extends Activity {
 			return;
 		}
 		if (screen.equals("plot")) {
+			if (crops != null && crops.closeSheet()) return;
 			if (plot != null && plot.back()) return;
 			Log3.i(this, "CONTUR", "închis fără salvare");
 			plot = null;

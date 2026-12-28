@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Il rapporto PDF de
 example	esempio
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Manca il disegno del terreno: non è stato possibile scaricare il rilievo. Con internet si scarica da solo; poi salva di nuovo il rapporto.
 It downloads by itself when the internet is back.	Si scarica da solo quando torna internet.
+Terrain opens the relief of the saved outline.	Terreno apre il rilievo del contorno salvato.
+The terrain shows the saved outline.	Il terreno mostra il contorno salvato.
