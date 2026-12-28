@@ -42,7 +42,7 @@ import java.util.Locale;
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = 33, manifest = Config.NONE, shadows = ShadowPdf.class)
 public class ListShotTest {
-	private int pw = 1152, ph = 2400, lw = 2410, lh = Integer.getInteger("lh", 1017);
+	private int pw = 1152, ph = 2400, lw = Integer.getInteger("lw", 2410), lh = Integer.getInteger("lh", 1017);
 	private Activity a;
 	private boolean dark, land;
 	private String out, lang;
@@ -57,6 +57,11 @@ public class ListShotTest {
 	private void turn(boolean l) {
 		land = l;
 		size();
+		try {
+			root().setPadding(l ? Integer.getInteger("cutl", 0) : 0, 0, l ? Integer.getInteger("cutr", 0) : 0, 0);
+		} catch (Exception e) {
+			throw new AssertionError(e);
+		}
 		a.onConfigurationChanged(a.getResources().getConfiguration());
 		ShadowLooper.idleMainLooper();
 	}
@@ -170,7 +175,24 @@ public class ListShotTest {
 		hard("1-port");
 		turn(true);
 		hard("2-land");
+		whole();
 		turn(false);
+	}
+
+	/** v3.026.01: sideways, no card past the edges of the room it stands in, and the map card drawn to its bottom. */
+	private void whole() throws Exception {
+		List<View> all = new ArrayList<View>();
+		all(root(), View.class, all);
+		for (View v : all) {
+			String n = v.getClass().getName();
+			if (n.endsWith("ParcelList$Row") || n.endsWith("ParcelMapCard$Rounded")) {
+				int[] at = new int[2];
+				v.getLocationInWindow(at);
+				System.out.println("CARD x=" + at[0] + ".." + (at[0] + v.getWidth()) + " h=" + v.getHeight());
+				check(at[0] >= Integer.getInteger("cutl", 0) && at[0] + v.getWidth() <= lw - Integer.getInteger("cutr", 0), "card cut at the edge " + at[0] + ".." + (at[0] + v.getWidth()));
+			}
+			if (n.endsWith("ParcelMapCard$Terrain")) check(v.getHeight() == ((View) v.getParent()).getHeight(), "white under the drawing: " + v.getHeight() + " of " + ((View) v.getParent()).getHeight());
+		}
 	}
 
 	private void hard(String name) throws Exception {

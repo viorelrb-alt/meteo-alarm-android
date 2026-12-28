@@ -68,7 +68,7 @@ final class ParcelList {
 	private final List<Parcels.Parcel> list = new ArrayList<Parcels.Parcel>();
 	private final Set<Long> ticked = new HashSet<Long>();
 	private boolean select;
-	private Grid rows;
+	private CardGrid rows;
 	private final boolean imp;
 	private final Texts texts = new Texts(Tr.lang());
 	private Cities.City home;
@@ -224,8 +224,10 @@ final class ParcelList {
 		});
 		// v2.290 (Viorel): in landscape the cards are in TWO columns, as on the Towns page; portrait unchanged.
 		boolean two = Tour.pageW(act) >= k.px(560) && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
-		rows = new Grid(act, two ? 2 : 1, k.px(12));
 		int maxW = two ? k.px(1292) : k.px(640);
+		// v3.026.01 (Viorel 29.12): the width comes from the room the page really has (the camera's side and the bars
+		// taken out), not from the screen's: sideways the cards were cut at both edges.
+		rows = new CardGrid(act, two ? 2 : 1, k.px(12), maxW);
 		// v2.360: the automatic copy of the parcels did not work
 		if (Fetcher.prefs(act).getString(ParcelCopy.ERR, "").length() > 0) {
 			TextView fail = k.text(Tr.t("The automatic backup copy failed ›", "Copia de rezervă automată nu a reușit ›"), 15, k.dark ? k.warnR : 0xFFB3261E, true);
@@ -241,9 +243,8 @@ final class ParcelList {
 		// v3.010 (Fermier 3.0, faza 1.a): while it is on, a card says these are examples; the farmer's own are safe.
 		if (Demo3.on(act) && !select) {
 			FrameLayout dc = new FrameLayout(act);
-			FrameLayout.LayoutParams dl = new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL);
-			dl.bottomMargin = k.px(10);
-			dc.addView(Tour.mark(demoCard(), "f3card"), dl);
+			dc.setPadding(0, 0, 0, k.px(10));
+			dc.addView(CardGrid.capped(Tour.mark(demoCard(), "f3card"), maxW), new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL));
 			inner.addView(dc, k.lp(-1, -2, 4));
 		}
 		// v3.026 (Viorel 28.12): the card that invites to the map, as large as a parcel's card; folded it is a thin line.
@@ -257,12 +258,12 @@ final class ParcelList {
 			};
 			if (!none && ParcelMapCard.folded(act)) {
 				FrameLayout lf = new FrameLayout(act);
-				lf.addView(Tour.mark(ParcelMapCard.line(act, k, go, new Runnable() {
+				lf.addView(CardGrid.capped(Tour.mark(ParcelMapCard.line(act, k, go, new Runnable() {
 					public void run() {
 						ParcelMapCard.fold(act, false);
 						show();
 					}
-				}), "mapcard"), new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
+				}), "mapcard"), maxW), new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL));
 				lf.setPadding(0, 0, 0, k.px(12));
 				inner.addView(lf, k.lp(-1, -2, 4));
 			} else {
@@ -277,7 +278,7 @@ final class ParcelList {
 		}
 		FrameLayout centre = new FrameLayout(act);
 		if (list.isEmpty()) centre.setPadding(0, 0, 0, k.px(12));
-		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
+		centre.addView(rows, new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);
 		for (int i = 0; i < list.size(); i++) rows.addView(i == 0 ? Tour.mark(new Row(i), "row") : new Row(i));
 		if (list.isEmpty()) {
@@ -305,7 +306,11 @@ final class ParcelList {
 				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
 				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
 		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4), k.px(14)); // the (?) button stands at its right
-		col.addView(note);
+		// v3.026.01 (Viorel 29.12): sideways the explanation comes under the cards and scrolls with them (the screen is low).
+		boolean sideways = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		(sideways ? inner : col).addView(note);
+		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)
+		if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
 		if (select) {
 			LinearLayout bar = k.row();
 			bar.setGravity(Gravity.CENTER);
@@ -481,85 +486,6 @@ final class ParcelList {
 	}
 
 	// --- A card ----------------------------------------------------------------------------------
-
-	/** v2.290: the cards in COLS columns (1 in portrait, 2 in landscape), rows as high as their tallest card. */
-	private static final class Grid extends android.view.ViewGroup {
-		final int cols, gap;
-		/** v3.026: the first LEAD children are not parcels (the map card). */
-		int lead;
-		private int[] lefts = new int[0], tops = new int[0], widths = new int[0], heights = new int[0];
-
-		Grid(android.content.Context c, int cols, int gap) {
-			super(c);
-			this.cols = cols;
-			this.gap = gap;
-		}
-
-		@Override
-		protected LayoutParams generateDefaultLayoutParams() {
-			return new LayoutParams(-1, -2);
-		}
-
-		/** Measures every card at the cell width; fills the places. Returns the total height. */
-		private int plan(int width, boolean measure) {
-			int n = getChildCount();
-			if (lefts.length != n) {
-				lefts = new int[n];
-				tops = new int[n];
-				widths = new int[n];
-				heights = new int[n];
-			}
-			int cw = (width - gap * (cols - 1)) / cols, y = 0;
-			for (int r = 0; r * cols < n; r++) {
-				int h = 0;
-				for (int c = 0; c < cols && r * cols + c < n; c++) {
-					View v = getChildAt(r * cols + c);
-					if (measure) v.measure(MeasureSpec.makeMeasureSpec(cw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
-					h = Math.max(h, v.getMeasuredHeight());
-				}
-				for (int c = 0; c < cols && r * cols + c < n; c++) {
-					int i = r * cols + c;
-					lefts[i] = c * (cw + gap);
-					tops[i] = y;
-					widths[i] = cw;
-					heights[i] = h;
-				}
-				y += h + gap;
-			}
-			return Math.max(0, y - gap);
-		}
-
-		@Override
-		protected void onMeasure(int wm, int hm) {
-			int w = MeasureSpec.getSize(wm);
-			setMeasuredDimension(w, plan(w, true));
-		}
-
-		@Override
-		protected void onLayout(boolean ch, int l, int t, int r, int b) {
-			put();
-		}
-
-		private void put() {
-			for (int i = 0; i < getChildCount(); i++) getChildAt(i).layout(lefts[i], tops[i], lefts[i] + widths[i], tops[i] + heights[i]);
-		}
-
-		/** After a card moved: the places again at once, so the dragged card has its new place. */
-		void settle() {
-			if (getWidth() > 0) {
-				plan(getWidth(), true);
-				put();
-			}
-			requestLayout();
-		}
-
-		/** The index of the cell under the point (grid coordinates), or -1. */
-		int cellAt(float x, float y) {
-			for (int i = 0; i < getChildCount(); i++)
-				if (x >= lefts[i] && x < lefts[i] + widths[i] && y >= tops[i] && y < tops[i] + heights[i] + gap) return i - lead;
-			return -1;
-		}
-	}
 
 	private final class Row extends View {
 		int idx;
