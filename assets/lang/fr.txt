@@ -109,7 +109,7 @@ Left edge	Bord gauche
 Slide up or down near the left edge (a little in from it): the brightness bar appears, and sliding on it sets the brightness.	Glissez vers le haut ou le bas près du bord gauche (un peu à l'intérieur) : la barre de luminosité apparaît, et glisser dessus règle la luminosité.
 Wind arrow	Flèche du vent
 Next to the wind: the arrow shows where the wind blows, turned with the phone (compass); the orange mark is north.	À côté du vent : la flèche montre où souffle le vent, tournée avec le téléphone (boussole) ; la marque orange est le nord.
-Night clock	Horloge de nuit
+Night clock	Horloge nuit
 While the phone charges at night (sunset to sunrise) and nobody touches it for a minute: a big dim clock. A tap goes back for a minute.	Quand le téléphone charge la nuit (du coucher au lever du soleil) et que personne ne le touche pendant une minute : une grande horloge atténuée. Un appui revient pour une minute.
 Warnings and earthquake	Alertes et séisme
 Under the line, one row of boxes: the earthquake first (when there was one), then one box per warning code (red, orange, yellow). Two fit on the screen; with more, the row moves on by itself every 2 seconds and starts again from the first. You can also slide it with the finger. Tap a box: the row stops for 20 seconds and a bubble shows the details in larger letters (for a code: what it means, each warning with its period and advice; for the earthquake: magnitude, time, region, depth, epicentre and distance, how it was likely felt in your town, and all the earthquakes of the last 24 hours).	Sous la ligne, une rangée de cases : d'abord le séisme (s'il y en a eu un), puis une case par niveau d'alerte (rouge, orange, jaune). Deux tiennent à l'écran ; s'il y en a plus, la rangée avance seule toutes les 2 secondes et recommence au début. Vous pouvez aussi la faire glisser du doigt. Touchez une case : la rangée s'arrête 20 secondes et une bulle montre les détails en plus gros (pour un niveau : ce qu'il signifie, chaque alerte avec sa période et un conseil ; pour le séisme : magnitude, heure, région, profondeur, épicentre et distance, comment il a probablement été ressenti dans votre localité, et tous les séismes des dernières 24 heures).
@@ -122,7 +122,7 @@ Slide it sideways (in landscape: up and down, two by two, without the wind box):
 Home-screen widgets	Widgets de l'écran d'accueil
 Meteo Alarm widgets	Widgets Meteo Alarm
 Hold a free spot on the home screen, choose Widgets, then Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · days and "any size", each with its preview; it goes on the screen at once, without a settings window. There are three layouts: 2x2 (square: icon, temperature, town, next sunset or sunrise), 4x1 (a low strip, also with the sky) and 4x2 (wide, also with high / low and the next 5 hours), plus a small 2x1 (icon and temperature) for frames too small for them. Hold it and drag its edges: wide (about 4 columns) and one row = 4x1, wide and taller = 4x2 (the next hours, or the next days for the 4x2 · days; 3 rows or more = 4x3, with both), narrow = 2x2, narrow and one row = 2x1. The rows and columns are those of your home screen (on a tablet a row is much taller than on a phone), so the 4x1 strip works there too. It fills the frame's width; when the frame is taller than the layout needs, the widget keeps its size, centred, with the background only behind it (the rest stays see-through). A layout is never shrunk so much that the texts get too small. With active warnings a row "WARNING!" shows three pills: yellow = gray gray yellow, orange = gray orange orange, red = all red; two codes = the worse one, gray, the other; three codes = red orange yellow. A tap opens the app.	Appuyez longuement sur un espace libre de l'écran d'accueil, choisissez Widgets, puis Meteo Alarm : 2x2, 4x1, 4x2, 4x2 · jours et « toute taille », chacun avec son aperçu ; il se place aussitôt, sans fenêtre de réglages. Il y a trois mises en page : 2x2 (carré : icône, température, localité, prochain coucher ou lever du soleil), 4x1 (une bande basse, avec aussi le ciel) et 4x2 (large, avec aussi max / min et les 5 prochaines heures), plus un petit 2x1 (icône et température) pour les cadres trop petits. Appuyez longuement et tirez sur ses bords : large (environ 4 colonnes) et une rangée = 4x1, large et plus haut = 4x2 (les prochaines heures ou, pour le 4x2 · jours, les prochains jours ; 3 rangées ou plus = 4x3, avec les deux), étroit = 2x2, étroit et une rangée = 2x1. Les rangées et colonnes sont celles de votre écran d'accueil (sur une tablette une rangée est bien plus haute que sur un téléphone), donc la bande 4x1 fonctionne là aussi. Il remplit la largeur du cadre ; quand le cadre est plus haut que nécessaire, le widget garde sa taille, centré, avec le fond seulement derrière lui (le reste reste transparent). Une mise en page n'est jamais réduite au point que les textes deviennent trop petits. Avec des alertes actives, une ligne « ALERTE ! » montre trois pastilles : jaune = gris gris jaune, orange = gris orange orange, rouge = tout rouge ; deux niveaux = le plus grave, gris, l'autre ; trois niveaux = rouge orange jaune. Un appui ouvre l'appli.
-Widget settings	Réglages du widget
+Widget settings	Options du widget
 Hold the widget › Settings (Android 12 and newer), or ⚙︎ › Widgets. Each widget has its own: a preview; the town (as in the app, or another one with Change); Background on / off and how see-through; Colours: by the weather (blue sky, night blue, gray clouds, rain, icy snow, storm, fog), matching the phone's settings, or dark; Text colour: automatic (black on a light background), white or black. From ⚙︎ › Widgets, with several widgets, the row on top shows them all: a tap shows that one's settings. Cancel or Save.	Appui long sur le widget › Paramètres (Android 12 et plus), ou ⚙︎ › Widgets. Chaque widget a les siens : un aperçu ; la localité (comme dans l'appli, ou une autre avec Changer) ; Fond activé / désactivé et sa transparence ; Couleurs : selon la météo (ciel bleu, bleu nuit, nuages gris, pluie, neige glacée, orage, brouillard), selon les paramètres du téléphone, ou sombre ; Couleur du texte : automatique (noir sur fond clair), blanc ou noir. Depuis ⚙︎ › Widgets, s'il y en a plusieurs, la rangée du haut les montre tous : un toucher montre les réglages de celui choisi. Annuler ou Enregistrer.
 Refreshing by itself	Actualisation automatique
 The weather, the warnings and the earthquakes come by themselves, also with the app closed (for the widgets): every 15 minutes while the screen is on, every 30 minutes with the screen off, not at all between sunset and sunrise while the screen is off (it waits for the screen to come on), and every hour when the battery is below 25% and not charging. When a download fails, a notice and the line "! no data since …" under the clock say why (no internet, the server did not answer, secure connection error, server error…). When Open-Meteo is busy (HTTP 503 "overloaded") or does not answer, the forecast comes from MET Norway (api.met.no, the Norwegian weather institute) and the line under the clock says "· MET Norway"; after a "busy" the app goes straight to MET Norway for 20 minutes. Until new data comes, the last saved weather stays on the screen. Without internet the app does not try again and again: it waits for the network to come back, then brings the weather at once.	La météo, les alertes et les séismes arrivent seuls, même appli fermée (pour les widgets) : toutes les 15 minutes écran allumé, toutes les 30 minutes écran éteint, pas du tout entre le coucher et le lever du soleil écran éteint (on attend que l'écran s'allume), et toutes les heures quand la batterie est sous 25 % et ne charge pas. Quand un téléchargement échoue, un message et la ligne « ! pas de données depuis … » sous l'horloge disent pourquoi (pas d'internet, le serveur n'a pas répondu, erreur de connexion sécurisée, erreur du serveur…). Quand Open-Meteo est saturé (HTTP 503 « overloaded ») ou ne répond pas, la prévision vient de MET Norway (api.met.no, l'institut météorologique norvégien) et la ligne sous l'horloge indique « · MET Norway » ; après un « saturé », l'appli va directement à MET Norway pendant 20 minutes. Jusqu'à l'arrivée de nouvelles données, la dernière météo enregistrée reste à l'écran. Sans internet, l'application n'essaie pas encore et encore : elle attend le retour du réseau, puis apporte la météo aussitôt.
@@ -248,7 +248,7 @@ Do not light fires outdoors.	N'allumez pas de feu en plein air.
 H	H
 MOON	LUNE
 HUMIDITY	HUMIDITÉ
-AIR QUALITY	QUALITÉ DE L'AIR
+AIR QUALITY	AIR
 PRESSURE	PRESSION
 WIND	VENT
 VISIBILITY	VISIBILITÉ
@@ -299,7 +299,7 @@ SNOW	NEIGE
 PRECIPITATION	PRÉCIPITATIONS
 snow	neige
 rain	pluie
-no precipitation	pas de précipitations
+no precipitation	pas de pluie
 SUN	SOLEIL
 UV INDEX	INDICE UV
 POLLEN	POLLEN
@@ -309,7 +309,7 @@ Very high	Très élevé
 Extreme	Extrême
 no pollen	pas de pollen
 no data	pas de données
-No precipitation	Pas de précipitations
+No precipitation	pas de pluie
 SNOW ICE	NEIGE, VERGLAS
 THUNDERSTORM	ORAGES
 FOG	BROUILLARD
@@ -327,8 +327,8 @@ grasses	graminées
 mugwort	armoise
 ragweed	ambroisie
 Clear	Dégagé
-Mostly clear	Plutôt dégagé
-Partly cloudy	Partiellement nuageux
+Mostly clear	Peu nuageux
+Partly cloudy	Éclaircies
 Overcast	Couvert
 Fog	Brouillard
 Drizzle	Bruine
@@ -697,7 +697,7 @@ highest at 	maximum à
 last 	derniers 
 next 24 h	prochaines 24 h
 not in 24 h	pas en 24 h
-similar	semblable
+similar	similaire
 too hot	trop chaud
 too little wind	trop peu de vent
 too much wind	trop de vent
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Les données agricoles (vent horaire, humidité, sol) viennent seulement d'Open-Meteo, qui ne répond pas maintenant. Quand l'accès revient, l'application les télécharge seule.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Les données des dernières 24 heures se téléchargent ; touchez à nouveau dans un instant. Si Open-Meteo ne répond pas, elles arrivent seules plus tard.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Pluie ou neige dans l'heure, après 20 h pluie ou neige pour demain, nouvelles alertes et séismes, chacun une seule fois.
-Auto location	Localisation auto
+Auto location	Position auto
 Select notification	Choisir la notification
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm n'a pas le droit d'installer des mises à jour. Touchez Ouvrir les paramètres, activez Autoriser cette source, revenez et touchez de nouveau Mettre à jour.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung : Auto Blocker doit être désactivé, sinon le téléphone refuse la mise à jour. L'application ne peut pas voir s'il est activé. Touchez Paramètres pour ouvrir sa page, désactivez-le, revenez et touchez Continuer. Vous pourrez le réactiver après la mise à jour.
@@ -881,8 +881,8 @@ In the theme's colours; all of them move for 3 seconds when the screen opens, af
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Soleil / Lune, UV, Pollen, Humidité, Qualité de l'air, Pression, Vent, Visibilité, Boussole. Un appui sur n'importe quelle case (aussi les heures et les jours) montre la valeur en haut et les explications dessous.
 Big compass	Grande boussole
 Show the weather	Affichage de la météo
-Daily forecast	Prévisions quotidiennes
-Hourly forecast	Prévisions horaires
+Daily forecast	Prévisions/jour
+Hourly forecast	Par heure
  · list	 · liste
 you are here	vous êtes ici
 GPS position	Position GPS
@@ -949,7 +949,7 @@ Recent earthquakes nearby	Séismes récents autour
 Time, place, magnitude, distance	Heure, lieu, magnitude, distance
 Rain, snow, warnings	Pluie, neige, vigilances
 A big dim clock while charging at night	Une grande horloge tamisée pendant la charge la nuit
-The screen does not go off	L'écran ne s'éteint pas
+The screen does not go off	L’écran reste allumé
 System & support	Système et assistance
 The Farmer mode switch in ⚙︎ changes the mode. In farmer mode each hour is one wide box with its weather and its rain; on its side, two boxes one under the other, slid up and down. Picking another town goes back to normal mode.	L'interrupteur Mode agriculteur dans ⚙︎ change de mode. En mode agriculteur, chaque heure est une case large avec la météo et la pluie ; à l’horizontale, deux cases l’une sous l’autre, qui glissent en haut et en bas. Choisir une autre localité revient au mode normal.
 A window in the middle of the screen, over the blurred screen; it closes with X or a tap outside it. Under the title, the place; ▲ and ▼ scroll; the source is at the bottom.	Une fenêtre au milieu de l'écran, sur l'écran flouté ; elle se ferme avec X ou en touchant à côté. Sous le titre, le lieu ; ▲ et ▼ font défiler ; la source est en bas.
@@ -1120,7 +1120,7 @@ East	Est
 South	Sud
 West	Ouest
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card shows its points, Show opens it on the main screen. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: where you are (GPS) or a tap on the map, then the name; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Parcelles : la carte avec les cartes des parcelles (en portrait une ligne en bas, en paysage une colonne à droite) ; toucher une carte montre ses points, Afficher l'ouvre sur l'écran principal. Toucher une épingle zoome la carte sur la parcelle et montre son nom ; un second toucher montre ses points. ＋ en ajoute une : là où vous êtes (GPS) ou un toucher sur la carte, puis le nom ; en vue satellite ses 4 coins sont trouvés dans l'image et se déplacent du doigt ; + Point en ajoute un (jusqu'à 7), Cercle les répartit également sur un cercle, un appui long en supprime un ; Enregistrer et ✕ sont au-dessus de la case. Sur une carte : le crayon modifie, les barres ouvrent ses Statistiques · PDF, la cloche active ou coupe ses notifications, la corbeille la supprime. Gardées seulement sur ce téléphone.
-Statistics	Statistiques
+Statistics	Statist.
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card zooms the map on the parcel and shows its points, Statistics opens its statistics. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: the pin starts in the middle of the map (the GPS button moves it where you are) and a tap on the map moves it; the name goes on top; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Parcelles : la carte avec les cartes des parcelles (en portrait une ligne en bas, en paysage une colonne à droite) ; toucher une carte zoome sur la parcelle et montre ses points, Statistiques ouvre ses statistiques. Toucher une épingle zoome sur la parcelle et montre son nom ; un second toucher montre ses points. ＋ en ajoute une : l'épingle part du milieu de la carte (le bouton GPS la place là où vous êtes) et un toucher sur la carte la déplace ; le nom est en haut ; en vue satellite ses 4 coins sont trouvés dans l'image et se déplacent du doigt ; + Point en ajoute un (jusqu'à 7), Cercle les répartit également sur un cercle, un appui long en supprime un ; Enregistrer et ✕ sont au-dessus de la case. Sur une carte : le crayon modifie, les barres ouvrent ses Statistiques · PDF, la cloche active ou coupe ses notifications, la corbeille la supprime. Gardées seulement sur ce téléphone.
 # v2.001
  Anti-drift nozzles.	 Buses anti-dérive.
@@ -1199,7 +1199,7 @@ Delta-T now	Delta-T maintenant
 Delta-T over 10 °C: the drops dry in the air.	Delta-T au-dessus de 10 °C : les gouttes sèchent dans l'air.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T sous 2 °C : les gouttes ne sèchent pas et dérivent.
 Earthquake	Séisme
-Edit parcel	Modifier la parcelle
+Edit parcel	Modifier parcelle
 Emergence	Levée
 Estimated stage	Stade estimé
 Evaporation	Évaporation
@@ -1219,11 +1219,11 @@ Growing degree days (GDD)	Degrés-jours de croissance (GDD)
 Growth	Croissance
 Gusts 	Rafales 
 HIGH RISK	RISQUE ÉLEVÉ
-Hard frost days	Jours de fort gel
+Hard frost days	Jours de gel
 Harvest	Récolte
 Heading	Épiaison
 Heat 	Chaleur 
-Heat stress	Stress thermique
+Heat stress	Chaleur
 High risk of 	Risque élevé de 
 History and forecast	Historique et prévision
 Hoarfrost	Gelée blanche
@@ -1259,7 +1259,7 @@ Nothing to do.	Rien à faire.
 OPTIMAL	OPTIMAL
 OUT OF SEASON	HORS SAISON
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	Sur la carte les coins se déplacent du doigt ; + Point, Cercle et l'appui long y fonctionnent aussi. La météo vient du centre de la parcelle.
-Operational	Opérationnel
+Operational	En service
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Opérationnel : la fenêtre de pulvérisation heure par heure (vert, jaune, rouge ; le chiffre est le ΔT) ; toucher une heure montre ses valeurs. Delta-T, vent et rafales, feuille mouillée.
 Optimal	Optimal
 Orchard / vine	Verger / vigne
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Prot�
 RH	HR
 RH 	HR 
 Rain 	Pluie 
-Rain 7 days	Pluie 7 jours
+Rain 7 days	Pluie 7 j
 Rain 7 days / 28 days	Pluie 7 jours / 28 jours
 Rain now or soon: it washes the treatment off.	Pluie maintenant ou bientôt : elle lessive le traitement.
 Right for 	Adaptées à 
@@ -1331,7 +1331,7 @@ Wait	Attendre
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Surveillez la parcelle ; un traitement peut être nécessaire si l'humidité dure.
 Water & Soil	Eau & Sol
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Eau & Sol : pluie et évaporation (ET₀) sur 7 jours et le bilan ; le graphique du passé et des 7 prochains jours ; sol à 6 et 18 cm, humidité de surface, engins sur le champ.
-Wet leaf	Feuille mouillée
+Wet leaf	Feuille humide
 Wet leaf hours	Heures de feuille mouillée
 Wet leaf now	Feuille mouillée maintenant
 What you can do	Ce que vous pouvez faire
@@ -1378,7 +1378,7 @@ number = ΔT	chiffre = ΔT
 optimal	optimal
 ordered by the sowing date: 	ordonnée selon la date de semis : 
 ordered by this month	ordonnée selon ce mois
-over 32 °C	au-dessus de 32 °C
+over 32 °C	plus de 32 °C
 planted	plantation
 rain 3 days 	pluie 3 jours 
 rain mm/day	pluie mm/jour
@@ -1435,7 +1435,7 @@ At the threshold: sowing can start if the next days stay warm.	Au seuil : on peu
 Balance of the day	Bilan du jour
 Clock while charging	Horloge en charge
 Degree days add up the warmth above the crop's base temperature; the stages follow them.	Les degrés-jours additionnent la chaleur au-dessus de la température de base de la culture ; les stades les suivent.
-Drop drying (ΔT) now	Séchage des gouttes (ΔT) maintenant
+Drop drying (ΔT) now	Séchage gouttes (δt) maint.
 Drop drying (ΔT) over 10.5 °C: the drops dry in the air.	Séchage des gouttes (ΔT) au-dessus de 10,5 °C : les gouttes sèchent dans l'air.
 Drop drying (ΔT) under 1.5 °C: the drops dry too slowly and drift.	Séchage des gouttes (ΔT) sous 1,5 °C : les gouttes sèchent trop lentement et dérivent.
 Drop drying (ΔT): {1}	Séchage des gouttes (ΔT) : {1}
@@ -1477,7 +1477,7 @@ under 5 °C the treatment does not work	sous 5 °C le traitement n'agit pas
 Forecast	Prévision
 Measured (model)	Mesuré (modèle)
 No app to open it	Aucune app pour l'ouvrir
-Parcel coordinates	Coordonnées de la parcelle
+Parcel coordinates	Coordonnées parcelle
 Parcel information	Informations sur la parcelle
 Tap a value and type another; the map follows.	Touchez une valeur et tapez-en une autre ; la carte suit.
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	Le crayon modifie la parcelle : nom, date de semis, surface, culture ; les coordonnées GPS de chaque point se saisissent ou se déplacent sur la carte ; la vue satellite montre la parcelle.
@@ -1675,7 +1675,7 @@ Three rows: first the towns with a full star (they have a main screen, in the sc
 Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).	Aussi une nouvelle version de l'application, s'il y en a une (vérifiée chaque jour pendant 2 semaines après une mise à jour, puis une fois tous les 7 jours).
 Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.	Chaque type a son propre canal dans les réglages du téléphone (Alertes météo, Pluie, neige et informations, Séismes, Mode agriculteur : parcelles, Mises à jour de l'application), vous pouvez donc en désactiver un et garder les autres.
 Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.	Cherche une nouvelle version sur GitHub, avec votre accord. L'application vérifie aussi d'elle-même chaque jour pendant 2 semaines après une mise à jour, puis une fois tous les 7 jours ; une nouvelle version apparaît dans une boîte en haut de ⚙︎, et un toucher lance le téléchargement.
-Select towns	Sélectionner des localités
+Select towns	Choisir localités
 selected	sélectionnées
 Select all	Tout sélectionner
 ticked	cochée
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biométéo (à titre indicatif)
 Weather map: centred on your position; tap to centre on the town	Carte météo : centrée sur votre position ; touchez pour centrer sur la ville
 Weather map: centre on my position	Carte météo : centrer sur ma position
 , no snow near now	, pas de neige à proximité maintenant
-no rain	pas de pluie
+no rain	sec
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	L'heure de la couche et la plage de la carte, encadrée sur la barre de couleurs.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Flotte au-dessus de la page, à droite : en portrait sous la rangée des localités, à côté des alertes ; en paysage sous l'horloge.
@@ -1955,7 +1955,7 @@ Map layers	Couches de la carte
 View	Vue
 Weather layer	Couche météo
 Play the hours	Lire les heures
-Update mode	Mode de mise à jour
+Update mode	Mise à jour
 From Downloads	Depuis Téléchargements
 From the app	Depuis l'app
 Turn on	Activer
@@ -1967,7 +1967,7 @@ Other maps	Les autres cartes
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Les cartes Parcelles, recherche et séisme montrent aussi ton point bleu ; ⌖ centre la carte sur toi, ≡ choisit Carte ou Satellite et une couche météo. Sur Parcelles, avec une couche active, ▶ en bas lit les heures.
 Weather map: show only the buttons' icons	Carte météo : seulement les icônes des boutons
 Weather map: show the buttons' names	Carte météo : afficher les noms des boutons
-Edit the towns: move, label, delete	Modifier les localités : déplacer, étiquette, supprimer
+Edit the towns: move, label, delete	Localités : déplacer, étiquette, suppr.
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Touche une localité pour la cocher. Maintiens le signe de déplacement à droite et fais glisser vers le haut ou le bas : l'ordre de la liste est l'ordre des écrans.
 Label	Étiquette
 Tick one town to give it a label.	Coche une seule localité pour lui donner une étiquette.
@@ -2114,22 +2114,22 @@ The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, H
 Location, Notifications and Run in the background on one page, each with Allow.	Localisation, Notifications et Exécution en arrière-plan sur une page, chacune avec Autoriser.
 On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Sur la page Parcelles, le bouton ⇄ en haut : transfère tes localités, favoris, parcelles (avec leur historique de cultures) et réglages vers un autre appareil par un fichier.
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Tu peux exporter les réglages de l'appli (localités, favoris, parcelles et préférences, tout ce que tu as configuré sur un appareil) et les importer facilement sur un deuxième appareil Android ou quand tu changes de téléphone : ⚙︎ › Parcelles › ⇄ Export / Import.
-Area from the corners	Surface d'après les coins
+Area from the corners	Surface des coins
 Declared area	Surface déclarée
 ha, optional	ha, facultatif
 Declared area, hectares	Surface déclarée, hectares
 The statistics use the declared area when there is one.	Les statistiques utilisent la surface déclarée quand il y en a une.
 Split	Division
-Not split	Non divisée
-one crop on the whole parcel	une culture sur toute la parcelle
+Not split	Entière
+one crop on the whole parcel	une culture
 Put the parcel's corners on the map first.	Place d'abord les coins de la parcelle sur la carte.
 Join back	Réunir
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Le changement de culture ou de date de semis est noté dans l'historique de la parcelle ; les faits antérieurs y restent.
 Crop · 	Culture · 
-Variety / hybrid	Variété / hybride
+Variety / hybrid	Variété/hybride
 optional	facultatif
 Harvest (set by you)	Récolte (fixée par toi)
-Estimated harvest (from degree-days)	Récolte estimée (d'après les degrés-jours)
+Estimated harvest (from degree-days)	Récolte estimée (degrés-jours)
 Auto	Auto
 Join the parcel back?	Réunir la parcelle ?
 The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Les lignes de division disparaissent ; la parcelle garde la culture de la première sous-parcelle. L'historique garde les faits de chaque sous-parcelle.
@@ -2426,7 +2426,7 @@ Delete the place	Supprimer le lieu
 Delete the place?	Supprimer le lieu ?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Un lieu enregistré se supprime avec la corbeille, après une question. Les listes de localités se mettent à jour seules depuis GitHub.
 Town lists	Listes de localités
-Check, add and delete the lists of countries	Vérifier, ajouter et supprimer les listes des pays
+Check, add and delete the lists of countries	Listes de pays : vérifier, ajouter, supprimer
 Checked and saved on the phone	Vérifiées et enregistrées sur le téléphone
 Delete the list: 	Supprimer la liste : 
 Check now	Vérifier maintenant
@@ -2480,7 +2480,7 @@ Added	Ajoutée
 All the points saved on this trail are lost.	Tous les points enregistrés sur cette trace seront perdus.
 Back to 	Retour à 
 Back to the navigation	Retour à la navigation
-Delete the trail	Supprimer la trace
+Delete the trail	Effacer la trace
 Delete the trail?	Supprimer la trace ?
 For addresses and streets use Google Maps. This is only an emergency help.	Pour les adresses et les rues, utilise Google Maps. Ici, c'est seulement une aide d'urgence.
 It seems you left the trail · reading the GPS again (%s of %s)	Tu sembless avoir quitté la trace · je relis le GPS (%s sur %s)
@@ -2595,7 +2595,7 @@ Spray good {1}	Bon créneau de traitement {1}
 Spray only with care {1}	Traiter avec prudence {1}
 high {1} risk	{1} : risque élevé
 medium {1} risk	{1} : risque moyen
-fungal disease	maladies fongiques
+fungal disease	Champignons
 water OK	eau suffisante
 slight water deficit	léger déficit en eau
 water deficit, irrigate	déficit en eau, irriguer

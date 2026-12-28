@@ -74,7 +74,7 @@ While charging at night, the screen shows a big dim clock	Le linn luchtaithe san
 Night clock off	Clog oíche as
 Light	Geal
 Dark	Dorcha
-Automatic	Uathoibríoch
+Automatic	Uath.
 Last 7 days · 	Na 7 lá deiridh · 
 Downloading from EMSC…	Ag íoslódáil ó EMSC…
 The list could not be downloaded. Is the internet on?	Níorbh fhéidir an liosta a íoslódáil. An bhfuil an t-idirlíon air?
@@ -122,7 +122,7 @@ Slide it sideways (in landscape: up and down, two by two, without the wind box):
 Home-screen widgets	Giuirléidí an scáileáin baile
 Meteo Alarm widgets	Giuirléidí Meteo Alarm
 Hold a free spot on the home screen, choose Widgets, then Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · days and "any size", each with its preview; it goes on the screen at once, without a settings window. There are three layouts: 2x2 (square: icon, temperature, town, next sunset or sunrise), 4x1 (a low strip, also with the sky) and 4x2 (wide, also with high / low and the next 5 hours), plus a small 2x1 (icon and temperature) for frames too small for them. Hold it and drag its edges: wide (about 4 columns) and one row = 4x1, wide and taller = 4x2 (the next hours, or the next days for the 4x2 · days; 3 rows or more = 4x3, with both), narrow = 2x2, narrow and one row = 2x1. The rows and columns are those of your home screen (on a tablet a row is much taller than on a phone), so the 4x1 strip works there too. It fills the frame's width; when the frame is taller than the layout needs, the widget keeps its size, centred, with the background only behind it (the rest stays see-through). A layout is never shrunk so much that the texts get too small. With active warnings a row "WARNING!" shows three pills: yellow = gray gray yellow, orange = gray orange orange, red = all red; two codes = the worse one, gray, the other; three codes = red orange yellow. A tap opens the app.	Coinnigh spota saor ar an scáileán baile, roghnaigh Giuirléidí, ansin Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · laethanta agus "méid ar bith", gach ceann lena réamhamharc; téann sé ar an scáileán láithreach, gan fuinneog socruithe. Tá trí leagan amach ann: 2x2 (cearnóg: deilbhín, teocht, baile, an chéad luí nó éirí gréine eile), 4x1 (stiall íseal, leis an spéir freisin) agus 4x2 (leathan, leis an uasteocht / íosteocht agus na 5 uair atá romhainn freisin), móide 2x1 beag (deilbhín agus teocht) do fhrámaí atá róbheag dóibh. Coinnigh é agus tarraing a imill: leathan (thart ar 4 cholún) agus sraith amháin = 4x1, leathan agus níos airde = 4x2 (na huaireanta atá romhainn nó, ar an 4x2 · laethanta, na laethanta atá romhainn; 3 shraith nó níos mó = 4x3, leis an dá cheann), cúng = 2x2, cúng agus sraith amháin = 2x1. Is iad na sraitheanna agus na colúin iad siúd ar do scáileán baile (ar thaibléad tá sraith i bhfad níos airde ná ar fhón), mar sin oibríonn an stiall 4x1 ansin freisin. Líonann sé leithead an fhráma; nuair a bhíonn an fráma níos airde ná mar a theastaíonn ón leagan amach, coinníonn an ghiuirléid a méid, sa lár, leis an gcúlra taobh thiar di amháin (fanann an chuid eile trédhearcach). Ní laghdaítear leagan amach riamh chomh mór sin go n-éiríonn na téacsanna róbheag. Le rabhaidh i bhfeidhm taispeánann sraith "RABHADH!" trí phiollaí: buí = liath liath buí, oráiste = liath oráiste oráiste, dearg = iad uile dearg; dhá chód = an ceann is measa, liath, an ceann eile; trí chód = dearg oráiste buí. Osclaíonn tapáil an aip.
-Widget settings	Socruithe na giuirléide
+Widget settings	Socruithe giuirléide
 Hold the widget › Settings (Android 12 and newer), or ⚙︎ › Widgets. Each widget has its own: a preview; the town (as in the app, or another one with Change); Background on / off and how see-through; Colours: by the weather (blue sky, night blue, gray clouds, rain, icy snow, storm, fog), matching the phone's settings, or dark; Text colour: automatic (black on a light background), white or black. From ⚙︎ › Widgets, with several widgets, the row on top shows them all: a tap shows that one's settings. Cancel or Save.	Coinnigh an ghiuirléid › Socruithe (Android 12 agus níos nuaí), nó ⚙︎ › Giuirléidí. Tá a cuid féin ag gach giuirléid: réamhamharc; an baile (mar atá san aip, nó ceann eile le hAthraigh); Cúlra air / as agus cé chomh trédhearcach; Dathanna: de réir na haimsire (spéir ghorm, gorm na hoíche, scamaill liatha, báisteach, sneachta oighreata, stoirm, ceo), de réir shocruithe an fhóin, nó dorcha; Dath an téacs: uathoibríoch (dubh ar chúlra geal), bán nó dubh. Ó ⚙︎ › Giuirléidí, nuair atá roinnt acu ann, taispeánann an tsraith ag an mbarr iad go léir: taispeánann tadhall socruithe an cheann sin. Cealaigh nó Sábháil.
 Refreshing by itself	Athnuachan léi féin
 The weather, the warnings and the earthquakes come by themselves, also with the app closed (for the widgets): every 15 minutes while the screen is on, every 30 minutes with the screen off, not at all between sunset and sunrise while the screen is off (it waits for the screen to come on), and every hour when the battery is below 25% and not charging. When a download fails, a notice and the line "! no data since …" under the clock say why (no internet, the server did not answer, secure connection error, server error…). When Open-Meteo is busy (HTTP 503 "overloaded") or does not answer, the forecast comes from MET Norway (api.met.no, the Norwegian weather institute) and the line under the clock says "· MET Norway"; after a "busy" the app goes straight to MET Norway for 20 minutes. Until new data comes, the last saved weather stays on the screen. Without internet the app does not try again and again: it waits for the network to come back, then brings the weather at once.	Tagann an aimsir, na rabhaidh agus na creathanna talún leo féin, fiú leis an aip dúnta (do na giuirléidí): gach 15 nóiméad fad atá an scáileán air, gach 30 nóiméad leis an scáileán as, ní ar chor ar bith idir luí agus éirí na gréine fad atá an scáileán as (fanann sí go dtagann an scáileán air), agus uair san uair nuair a bhíonn an cadhnra faoi 25% agus gan é a luchtú. Nuair a theipeann ar íoslódáil, insíonn fógra agus an líne "! gan sonraí ó …" faoin gclog cén fáth (gan idirlíon, níor fhreagair an freastalaí, earráid naisc shlán, earráid freastalaí…). Nuair a bhíonn Open-Meteo gnóthach (HTTP 503 "overloaded") nó gan freagra, tagann an réamhaisnéis ó MET Norway (api.met.no, institiúid aimsire na hIorua) agus deir an líne faoin gclog "· MET Norway"; tar éis "gnóthach" téann an aip díreach chuig MET Norway ar feadh 20 nóiméad. Go dtí go dtagann sonraí nua, fanann an aimsir dheireanach a sábháladh ar an scáileán. Gan idirlíon ní dhéanann an aip iarracht arís agus arís eile: fanann sí go bhfillfidh an líonra, ansin tugann sí an aimsir láithreach.
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Ná las tinte amuigh.
 H	T
 MOON	GEALACH
 HUMIDITY	TAISE
-AIR QUALITY	CÁILÍOCHT AN AEIR
+AIR QUALITY	AER
 PRESSURE	BRÚ
 WIND	GAOTH
 VISIBILITY	INFHEICTHEACHT
@@ -299,7 +299,7 @@ SNOW	SNEACHTA
 PRECIPITATION	DEASCADH
 snow	sneachta
 rain	báisteach
-no precipitation	gan deascadh
+no precipitation	tirim
 SUN	GRIAN
 UV INDEX	INNÉACS UV
 POLLEN	PAILIN
@@ -309,7 +309,7 @@ Very high	An-ard
 Extreme	Foircneach
 no pollen	gan phailin
 no data	gan sonraí
-No precipitation	Gan deascadh
+No precipitation	tirim
 SNOW ICE	SNEACHTA OIGHEAR
 THUNDERSTORM	STOIRM THOIRNEACH
 FOG	CEO
@@ -327,13 +327,13 @@ grasses	féara
 mugwort	mongach mear
 ragweed	ambróise
 Clear	Glan
-Mostly clear	Glan den chuid is mó
-Partly cloudy	Scamallach go páirteach
+Mostly clear	Beagnach glan
+Partly cloudy	Scamallach
 Overcast	Scamallach
 Fog	Ceo
 Drizzle	Ceobhrán
 Freezing drizzle	Ceobhrán reo
-Light rain	Báisteach éadrom
+Light rain	Báisteach bhog
 Heavy rain	Báisteach throm
 Freezing rain	Báisteach reo
 Light snow	Sneachta éadrom
@@ -739,7 +739,7 @@ Air hum.: 	Tais aeir:
 Alerts and information: OFF	Rabhaidh agus faisnéis: AS
 Alerts and information: ON	Rabhaidh agus faisnéis: ANSIN
 Amount	Méid
-Balance	Cothromaíocht
+Balance	Cothrom
 By day	In aghaidh an lae
 Chance	Dóch.
 Day min. / max.: 	Íos. / uas. lae: 
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Is ea
 Parcel · 	Ceapach · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Staitisticí · PDF: ar barr boscaí an ama seo agus na tréimhse i ró amháin a shleamhnaíonn i leataobh; fúthu na 12 uair atá romhainn agus lá ar lá (scrollaíonn siad). Roghnaíonn an ⚙︎ in aice na laethanta an tréimhse; sábhálann an cnaipe PDF na boscaí agus na táblaí.
-Screen on	Scáileán ar siúl
+Screen on	Scáileán air
 Automatic location	Suíomh uathoibríoch
 Boxes in ⚙︎	Boscaí in ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Bosca le X: tá an fheidhm ar siúl; folamh: múchta. Athraíonn tapáil í agus insíonn teachtaireacht é.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Ní thagann sonraí an fheirmeora (gaoth in aghaidh na huaire, taise, ithir) ach ó Open-Meteo, nach bhfuil ag freagairt anois. Nuair a thagann rochtain ar ais, íoslódálann an aip iad léi féin.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Tá sonraí na 24 uair an chloig deiridh á n-íoslódáil; tapáil arís i gceann tamaillín. Mura bhfreagraíonn Open-Meteo, tiocfaidh siad leo féin níos déanaí.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Báisteach nó sneachta laistigh den uair, tar éis 8 i.n. báisteach nó sneachta amárach, rabhaidh nua agus creathanna talún, gach ceann uair amháin.
-Auto location	Suíomh uathoibríoch
+Auto location	Suíomh auto
 Select notification	Roghnaigh fógra
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Níl cead ag Meteo Alarm nuashonruithe a shuiteáil. Tapáil Oscail socruithe, cas air Ceadaigh ón bhfoinse seo, ansin fill agus tapáil Nuashonraigh arís.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: caithfidh Auto Blocker a bheith múchta, nó diúltóidh an fón don nuashonrú. Ní féidir leis an aip a fheiceáil an bhfuil sé ar siúl. Tapáil Socruithe chun a leathanach a oscailt, múch é, ansin fill agus tapáil Lean ar aghaidh. Is féidir leat é a chasadh air arís tar éis an nuashonraithe.
@@ -869,7 +869,7 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	An réamhaisnéis don uair seo sa bhaile.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Réamhaisnéis an lae sa bhaile: an teocht is airde agus is ísle, an aimsir agus an seans báistí.
 Direction	Treo
-Latitude	Domhanleithead
+Latitude	Leathan
 Longitude	Domhanfhad
 Place	Áit
 GPS accuracy	Cruinneas GPS
@@ -881,7 +881,7 @@ In the theme's colours; all of them move for 3 seconds when the screen opens, af
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Grian / Gealach, UV, Pailin, Bogthaise, Cáilíocht aeir, Brú, Gaoth, Infheictheacht, Compás. Taispeánann tapáil ar aon bhosca (na huaireanta agus na laethanta freisin) an luach thuas agus na mínithe faoi.
 Big compass	Compás mór
 Show the weather	Taispeáin an aimsir
-Daily forecast	Réamhaisnéis laethúil
+Daily forecast	Réamhaisnéis lae
 Hourly forecast	Réamhaisnéis in aghaidh na huaire
  · list	 · liosta
 you are here	tá tú anseo
@@ -949,7 +949,7 @@ Recent earthquakes nearby	Creathanna talún le déanaí in aice láimhe
 Time, place, magnitude, distance	Am, áit, méid, fad
 Rain, snow, warnings	Báisteach, sneachta, rabhaidh
 A big dim clock while charging at night	Clog mór lag agus é ag luchtú san oíche
-The screen does not go off	Ní mhúchtar an scáileán
+The screen does not go off	Fanann an scáileán air
 System & support	Córas agus tacaíocht
 The Farmer mode switch in ⚙︎ changes the mode. In farmer mode each hour is one wide box with its weather and its rain; on its side, two boxes one under the other, slid up and down. Picking another town goes back to normal mode.	Athraíonn an lasc Mód feirmeora in ⚙︎ an mód. I mód an fheirmeora is bosca leathan amháin gach uair an chloig leis an aimsir agus an bháisteach; go cothrománach, dhá bhosca ceann faoin gceann eile, sleamhnaithe suas agus síos. Má roghnaíonn tú baile eile, filleann sé ar an ngnáthmhód.
 A window in the middle of the screen, over the blurred screen; it closes with X or a tap outside it. Under the title, the place; ▲ and ▼ scroll; the source is at the bottom.	Fuinneog i lár an scáileáin, os cionn an scáileáin dhoiléir; dúntar í le X nó le tadhall lasmuigh di. Faoin teideal, an áit; scrollaíonn ▲ agus ▼; tá an fhoinse ag an mbun.
@@ -1199,7 +1199,7 @@ Delta-T now	Delta-T anois
 Delta-T over 10 °C: the drops dry in the air.	Delta-T os cionn 10 °C: triomaíonn na braonta san aer.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T faoi 2 °C: ní thriomaíonn na braonta agus síobtar iad.
 Earthquake	Crith talún
-Edit parcel	Cuir an pháirc in eagar
+Edit parcel	Cuir páirc in eagar
 Emergence	Péacadh
 Estimated stage	Céim mheasta
 Evaporation	Galú
@@ -1208,7 +1208,7 @@ Flowering	Bláthú
 Forage	Barra foráiste
 Frost	Sioc
 Fruit set	Socrú torthaí
-Fungal diseases	Galair fhungacha
+Fungal diseases	Galair fhungais
 GDD base 	Bonn GDD 
 GDD on the same date	GDD ar an dáta céanna
 GDD since 	GDD ó 
@@ -1219,7 +1219,7 @@ Growing degree days (GDD)	Céimeanna-lae fáis (GDD)
 Growth	Fás
 Gusts 	Séideáin 
 HIGH RISK	RIOSCA ARD
-Hard frost days	Laethanta seaca chrua
+Hard frost days	Laethanta seaca
 Harvest	Fómhar
 Heading	Diasadh
 Heat 	Teas 
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Cosai
 RH	TC
 RH 	TC 
 Rain 	Báisteach 
-Rain 7 days	Báisteach 7 lá
+Rain 7 days	Báisteach 7 l
 Rain 7 days / 28 days	Báisteach 7 lá / 28 lá
 Rain now or soon: it washes the treatment off.	Báisteach anois nó go luath: níonn sí an chóireáil.
 Right for 	Oiriúnach do 
@@ -1326,19 +1326,19 @@ Too much wind (drift).	An iomarca gaoithe (síobadh).
 Updated 	Nuashonraithe 
 Vegetables	Glasraí
 Veraison	Athrú datha
-Vs. last year	I gcomparáid le hanuraidh
+Vs. last year	Vs hanuraidh
 Wait	Fan
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Coinnigh súil ar an bpáirc; d'fhéadfadh go mbeadh gá le cóireáil má mhaireann an fhliuchras.
 Water & Soil	Uisce & Ithir
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Uisce & Ithir: báisteach agus galú (ET₀) 7 lá agus an chothromaíocht; graf an ama atá caite agus na 7 lá atá romhainn; ithir ag 6 agus 18 cm, taise dromchla, innealra sa pháirc.
-Wet leaf	Duilleog fhliuch
+Wet leaf	Duilleog fliuch
 Wet leaf hours	Uaireanta duilleoige fliche
 Wet leaf now	Duilleog fhliuch anois
 What you can do	Cad is féidir leat a dhéanamh
 Wind 	Gaoth 
 Wind / gusts now	Gaoth / séideáin anois
-Wind and gusts	Gaoth agus séideáin
-Wind · hail	Gaoth · clocha sneachta
+Wind and gusts	Gaoth, séideáin
+Wind · hail	Gaoth · clocha
 Wind, ΔT or temperature outside the ideal range.	Gaoth, ΔT nó teocht lasmuigh den raon idéalach.
 Winter cereals	Gránaigh gheimhridh
 With this date the degree days and the risks can come out wrong.	Leis an dáta seo d'fhéadfadh na céimeanna-lae agus na rioscaí a bheith mícheart.
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	galú (ET₀)
 firm ground	talamh daingean
 forecast	réamhaisnéis
 from GDD	de réir GDD
-fungal diseases	galair fhungacha
+fungal diseases	Galair fhungais
 fungi	fungais
 green zone = sowing threshold for 	crios glas = tairseach curtha do 
 gusts max 	séideáin uas. 
@@ -1477,7 +1477,7 @@ under 5 °C the treatment does not work	faoi 5 °C ní oibríonn an chóireáil
 Forecast	Réamhaisnéis
 Measured (model)	Tomhaiste (samhail)
 No app to open it	Níl aip ann chun é a oscailt
-Parcel coordinates	Comhordanáidí an cheapacha
+Parcel coordinates	Comhordanáidí páirce
 Parcel information	Eolas faoin gceapach
 Tap a value and type another; the map follows.	Tapáil luach agus clóscríobh ceann eile; leanann an léarscáil.
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	Cuireann an peann luaidhe an ceapach in eagar: ainm, dáta curtha, achar, barr; clóscríobhtar comhordanáidí GPS gach pointe nó bogtar iad ar an léarscáil; taispeánann an radharc satailíte an ceapach.
@@ -1615,7 +1615,7 @@ not in the file	níl sa chomhad
 nothing to save	dada le sábháil
 of	as
 only for the chosen parcels	do na ceapacha roghnaithe amháin
-parcels	ceapacha
+parcels	Páirceanna
 parcels deleted in the last 15 days	ceapacha a scriosadh sna 15 lá deiridh
 rain, warnings, earthquakes, tornadoes	báisteach, rabhaidh, crith talún, tornádónna
 satellite or map, rain radar	satailít nó léarscáil, radar báistí
@@ -1955,7 +1955,7 @@ Map layers	Sraitheanna léarscáile
 View	Amharc
 Weather layer	Sraith aimsire
 Play the hours	Seinn na huaireanta
-Update mode	Mód nuashonraithe
+Update mode	Nuashonrú
 From Downloads	Ó Íoslódálacha
 From the app	Ón aip
 Turn on	Cas air
@@ -2121,7 +2121,7 @@ Declared area, hectares	Achar dearbhaithe, heicteáir
 The statistics use the declared area when there is one.	Úsáideann na staitisticí an t-achar dearbhaithe nuair atá ceann ann.
 Split	Roinnt
 Not split	Gan roinnt
-one crop on the whole parcel	barr amháin ar an bpáirc ar fad
+one crop on the whole parcel	barr amháin
 Put the parcel's corners on the map first.	Cuir coirnéil na páirce ar an léarscáil ar dtús.
 Join back	Ceangail arís
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Scríobhtar athrú barr nó dáta curtha i stair na páirce; fanann na fíricí roimhe sin ann.

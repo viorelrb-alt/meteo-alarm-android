@@ -248,7 +248,7 @@ Do not light fires outdoors.	Tqabbadx nirien barra.
 H	T
 MOON	QAMAR
 HUMIDITY	UMDITÀ
-AIR QUALITY	KWALITÀ TAL-ARJA
+AIR QUALITY	ARJA
 PRESSURE	PRESSJONI
 WIND	RIĦ
 VISIBILITY	VIŻIBBILTÀ
@@ -299,7 +299,7 @@ SNOW	BORRA
 PRECIPITATION	PREĊIPITAZZJONI
 snow	borra
 rain	xita
-no precipitation	l-ebda preċipitazzjoni
+no precipitation	bla xita
 SUN	XEMX
 UV INDEX	INDIĊI UV
 POLLEN	POLLINE
@@ -309,7 +309,7 @@ Very high	Għoli ħafna
 Extreme	Estrem
 no pollen	l-ebda polline
 no data	l-ebda data
-No precipitation	L-ebda preċipitazzjoni
+No precipitation	bla xita
 SNOW ICE	BORRA SILĠ
 THUNDERSTORM	MALTEMPATA BIR-RGĦUD
 FOG	ĊPAR
@@ -328,7 +328,7 @@ mugwort	artemisja
 ragweed	ambroża
 Clear	Ċar
 Mostly clear	L-aktar ċar
-Partly cloudy	Parzjalment imsaħħab
+Partly cloudy	Imsaħħab ftit
 Overcast	Imsaħħab
 Fog	Ċpar
 Drizzle	Rixx
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Iva
 Parcel · 	Għalqa · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statistika · PDF: fuq il-kaxxi ta’ issa u tal-perjodu f’ringiela waħda li tiżżerżaq mal-ġenb; taħthom it-12-il siegħa li ġejjin u jum b’jum (jiskrollaw). Il-⚙︎ ħdejn il-jiem jagħżel il-perjodu; il-buttuna PDF tissejvja l-kaxxi u t-tabelli.
-Screen on	Skrin mixgħul
+Screen on	Skrin mixgħ…
 Automatic location	Post awtomatiku
 Boxes in ⚙︎	Kaxxi fil-⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Kaxxa b’X: il-funzjoni mixgħula; vojta: mitfija. Mess jaqlibha u messaġġ jgħid hekk.
@@ -875,14 +875,14 @@ Place	Post
 GPS accuracy	Preċiżjoni GPS
 the town (no GPS fix)	il-lokalità (mingħajr GPS)
 NEARBY TOWNS	LOKALITAJIET QRIB
-Towns	Lokalitajiet
+Towns	Postijiet
 Share the coordinates	Aqsam il-koordinati
 In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.	Fil-kuluri tat-tema; kollha jiċċaqilqu 3 sekondi meta jinfetaħ l-iskrin, wara kull aġġornament jew meta jinbidel it-temp, anke fuq il-widgets.
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Xemx / Qamar, UV, Polline, Umdità, Kwalità tal-arja, Pressjoni, Riħ, Viżibbiltà, Boxxla. Tagħfisa fuq kwalunkwe kaxxa (anke s-sigħat u l-jiem) turi l-valur fuq u l-ispjegazzjonijiet taħtu.
 Big compass	Boxxla kbira
 Show the weather	Uri t-temp
 Daily forecast	Tbassir ta' kuljum
-Hourly forecast	Tbassir kull siegħa
+Hourly forecast	Kull siegħa
  · list	 · lista
 you are here	int hawn
 GPS position	Pożizzjoni GPS
@@ -1202,7 +1202,7 @@ Earthquake	Terremot
 Edit parcel	Editja l-għalqa
 Emergence	Nibta
 Estimated stage	Stadju stmat
-Evaporation	Evaporazzjoni
+Evaporation	Evaporazz.
 Evaporation (ET₀) 7 days	Evaporazzjoni (ET₀) 7 ijiem
 Flowering	Fjoritura
 Forage	Għalf
@@ -1219,11 +1219,11 @@ Growing degree days (GDD)	Gradi-jum tat-tkabbir (GDD)
 Growth	Tkabbir
 Gusts 	Raffiki 
 HIGH RISK	RISKJU GĦOLI
-Hard frost days	Jiem ta' ġlata qawwija
+Hard frost days	Jiem ta’ ġlata
 Harvest	Ħsad
 Heading	Sbul
 Heat 	Sħana 
-Heat stress	Stress tas-sħana
+Heat stress	Sħana
 High risk of 	Riskju għoli ta' 
 History and forecast	Storja u tbassir
 Hoarfrost	Silġ tal-għodwa
@@ -1259,7 +1259,7 @@ Nothing to do.	Xejn x'tagħmel.
 OPTIMAL	OTTIMALI
 OUT OF SEASON	BARRA L-ISTAĠUN
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	Fuq il-mappa l-kantunieri jitħarrku bis-saba'; + Punt, Ċirku u l-għafsa twila jaħdmu hemm ukoll. It-temp jittieħed miċ-ċentru tal-għalqa.
-Operational	Operazzjonali
+Operational	Operattiv
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Operazzjonali: it-tieqa tal-isprejjar siegħa b'siegħa (aħdar, isfar, aħmar; in-numru huwa ΔT); mess fuq siegħa juri l-valuri tagħha. Delta-T, riħ u raffiki, werqa mxarrba.
 Optimal	Ottimali
 Orchard / vine	Ġnien tal-frott / dwieli
@@ -1326,12 +1326,12 @@ Too much wind (drift).	Riħ wisq (tixrid).
 Updated 	Aġġornat 
 Vegetables	Ħaxix
 Veraison	Bidla fil-kulur tal-għeneb
-Vs. last year	Kontra s-sena l-oħra
+Vs. last year	Vs s-sena l-oħra
 Wait	Stenna
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Osserva l-għalqa; jista' jkun meħtieġ trattament jekk l-imxarrab idum.
-Water & Soil	Ilma u Ħamrija
+Water & Soil	Ilma, ħamrija
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Ilma u Ħamrija: 7 ijiem xita u evaporazzjoni (ET₀) u l-bilanċ; il-grafika tal-imgħoddi u tas-7 ijiem li ġejjin; ħamrija f'6 u 18 cm, umdità tal-wiċċ, makkinarju fl-għalqa.
-Wet leaf	Werqa mxarrba
+Wet leaf	Werqa miblula
 Wet leaf hours	Sigħat ta' werqa mxarrba
 Wet leaf now	Werqa mxarrba issa
 What you can do	X'tista' tagħmel
@@ -1378,7 +1378,7 @@ number = ΔT	numru = ΔT
 optimal	ottimali
 ordered by the sowing date: 	ordnati skont id-data taż-żriegħ: 
 ordered by this month	ordnati skont dan ix-xahar
-over 32 °C	'il fuq minn 32 °C
+over 32 °C	aktar minn 32 °C
 planted	imħawwel
 rain 3 days 	xita 3 ijiem 
 rain mm/day	xita mm/jum
@@ -1433,7 +1433,7 @@ regrowth	tkabbir mill-ġdid
 # v2.010
 At the threshold: sowing can start if the next days stay warm.	Fil-limitu: tista' tiżra' jekk il-jiem li ġejjin jibqgħu sħan.
 Balance of the day	Bilanċ tal-ġurnata
-Clock while charging	Arloġġ waqt l-iċċarġjar
+Clock while charging	Arloġġ waqt iċċarġjar
 Degree days add up the warmth above the crop's base temperature; the stages follow them.	Il-gradi-jiem jgħoddu s-sħana 'l fuq mit-temperatura bażi tal-wiċċ; l-istadji jimxu warajhom.
 Drop drying (ΔT) now	Tnixxif tal-qtar (ΔT) issa
 Drop drying (ΔT) over 10.5 °C: the drops dry in the air.	Tnixxif tal-qtar (ΔT) 'il fuq minn 10.5 °C: il-qtar jinxfu fl-arja.
@@ -1955,7 +1955,7 @@ Map layers	Saffi tal-mappa
 View	Veduta
 Weather layer	Saff tat-temp
 Play the hours	Indaqq is-sigħat
-Update mode	Mod tal-aġġornament
+Update mode	Aġġornament
 From Downloads	Mid-Downloads
 From the app	Mill-app
 Turn on	Ixgħel
@@ -2120,7 +2120,7 @@ ha, optional	ha, mhux obbligatorja
 Declared area, hectares	Erja ddikjarata, ettari
 The statistics use the declared area when there is one.	L-istatistika tuża l-erja ddikjarata meta jkun hemm waħda.
 Split	Qsim
-Not split	Mhux maqsuma
+Not split	Sħiħ
 one crop on the whole parcel	għalla waħda fuq l-għalqa kollha
 Put the parcel's corners on the map first.	L-ewwel poġġi l-kantunieri tal-għalqa fuq il-mappa.
 Join back	Għaqqad mill-ġdid
@@ -2485,7 +2485,7 @@ Delete the trail?	Taħsar it-traċċa?
 For addresses and streets use Google Maps. This is only an emergency help.	Għall-indirizzi u t-toroq uża Google Maps. Hawnhekk hemm biss għajnuna tal-emerġenza.
 It seems you left the trail · reading the GPS again (%s of %s)	Jidher li ħriġt mit-traċċa · qed naqra l-GPS mill-ġdid (%s minn %s)
 Last point %s. No points were saved while the navigation was off (dotted line).	L-aħħar punt %s. Waqt li n-navigazzjoni kienet waqfet, ma tfaċċaw punti (linja ta' tikek).
-My trail	It-traċċa tiegħi
+My trail	Traċċa tiegħi
 My trail · %s points	It-traċċa tiegħi · %s punti
 My trail · none yet	It-traċċa tiegħi · għad m'hemm xejn
 Navigation to the nearest town	Navigazzjoni lejn l-eqreb belt
@@ -2520,7 +2520,7 @@ The trail is kept on the phone.	It-traċċa tibqa' fuq it-telefon.
 Checking your position…	Qed niċċekkja l-pożizzjoni tiegħek…
 BACK TO 	LURA LEJN 
 CHECKING YOUR POSITION	QED NIĊĊEKKJA L-POŻIZZJONI TIEGĦEK
-MY TRAIL	IT-TRAĊĊA TIEGĦI
+MY TRAIL	TRAĊĊA TIEGĦI
 NAVIGATION STOPPED	IN-NAVIGAZZJONI WAQFET
 TARGET · YOUR TRAIL	MIRA · IT-TRAĊĊA TIEGĦEK
 YOU ARE BACK AT 	INT LURA F'

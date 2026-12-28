@@ -109,7 +109,7 @@ Left edge	Kreisā mala
 Slide up or down near the left edge (a little in from it): the brightness bar appears, and sliding on it sets the brightness.	Velc uz augšu vai leju pie kreisās malas (nedaudz uz iekšu): parādās spilgtuma josla, un vilkšana pa to iestata spilgtumu.
 Wind arrow	Vēja bulta
 Next to the wind: the arrow shows where the wind blows, turned with the phone (compass); the orange mark is north.	Blakus vējam: bulta rāda, uz kurieni pūš vējš, pagriezta līdz ar tālruni (kompass); oranžā atzīme ir ziemeļi.
-Night clock	Nakts pulkstenis
+Night clock	Nakts pulkst.
 While the phone charges at night (sunset to sunrise) and nobody touches it for a minute: a big dim clock. A tap goes back for a minute.	Kad tālrunis naktī lādējas (no saulrieta līdz saullēktam) un neviens to minūti neaiztiek: liels blāvs pulkstenis. Pieskāriens atgriežas uz minūti.
 Warnings and earthquake	Brīdinājumi un zemestrīce
 Under the line, one row of boxes: the earthquake first (when there was one), then one box per warning code (red, orange, yellow). Two fit on the screen; with more, the row moves on by itself every 2 seconds and starts again from the first. You can also slide it with the finger. Tap a box: the row stops for 20 seconds and a bubble shows the details in larger letters (for a code: what it means, each warning with its period and advice; for the earthquake: magnitude, time, region, depth, epicentre and distance, how it was likely felt in your town, and all the earthquakes of the last 24 hours).	Zem līnijas viena lodziņu rinda: vispirms zemestrīce (ja tāda bija), tad viens lodziņš katram brīdinājuma kodam (sarkans, oranžs, dzeltens). Ekrānā ietilpst divi; ja to ir vairāk, rinda pati virzās ik pēc 2 sekundēm un sāk atkal no pirmā. To var arī bīdīt ar pirkstu. Pieskaries lodziņam: rinda apstājas uz 20 sekundēm, un burbulis rāda sīkāk lielākiem burtiem (kodam: ko tas nozīmē, katrs brīdinājums ar periodu un padomu; zemestrīcei: magnitūda, laiks, reģions, dziļums, epicentrs un attālums, kā tā droši vien bija jūtama tavā pilsētā, un visas pēdējo 24 stundu zemestrīces).
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Nekuriet uguni ārā.
 H	S
 MOON	MĒNESS
 HUMIDITY	MITRUMS
-AIR QUALITY	GAISA KVALITĀTE
+AIR QUALITY	GAISS
 PRESSURE	SPIEDIENS
 WIND	VĒJŠ
 VISIBILITY	REDZAMĪBA
@@ -299,7 +299,7 @@ SNOW	SNIEGS
 PRECIPITATION	NOKRIŠŅI
 snow	sniegs
 rain	lietus
-no precipitation	nav nokrišņu
+no precipitation	sauss
 SUN	SAULE
 UV INDEX	UV INDEKSS
 POLLEN	ZIEDPUTEKŠŅI
@@ -309,7 +309,7 @@ Very high	Ļoti augsts
 Extreme	Ekstrēms
 no pollen	nav ziedputekšņu
 no data	nav datu
-No precipitation	Nav nokrišņu
+No precipitation	sauss
 SNOW ICE	SNIEGS LEDUS
 THUNDERSTORM	PĒRKONA NEGAISS
 FOG	MIGLA
@@ -327,8 +327,8 @@ grasses	stiebrzāles
 mugwort	vībotne
 ragweed	ambrozija
 Clear	Skaidrs
-Mostly clear	Pārsvarā skaidrs
-Partly cloudy	Mainīgs mākoņu daudzums
+Mostly clear	Gandrīz skaidrs
+Partly cloudy	Daļēji mākoņains
 Overcast	Apmācies
 Fog	Migla
 Drizzle	Smidzinošs lietus
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (prognoze)
  after day 7	 pēc 7. dienas
 16 DAYS	16 DIENAS
-7 days: rain − evaporation	7 dienas: lietus − iztvaikošana
+7 days: rain − evaporation	7 d.: lietus − iztvaik.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Pēc Ūdens augsnē: SMIDZINĀŠANA (vējš, lietus, karstums), ŪDENS BILANCE (lietus mīnus iztvaikošana, 7 dienas), VĒTRAS, SILTUMA SUMMA, 16 DIENAS. Pieskāriens izskaidro katru.
 By week	Pa nedēļām
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE ir enerģija, ko vētra var paņemt no gaisa: zem 300 J/kg zema, 300–1000 mērena, 1000–2500 augsta, virs tā ļoti augsta.
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Jā
 Parcel · 	Lauks · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statistika · PDF: augšā šī brīža un perioda lodziņi vienā uz sāniem bīdāmā rindā; zem tiem nākamās 12 stundas un diena pa dienai (ritinās). ⚙︎ pie dienām izvēlas periodu; poga PDF saglabā lodziņus un tabulas.
-Screen on	Ekrāns ieslēgts
+Screen on	Ekrāns ieslē…
 Automatic location	Automātiska atrašanās vieta
 Boxes in ⚙︎	Rūtiņas ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Rūtiņa ar X: funkcija ieslēgta; tukša: izslēgta. Pieskāriens to pārslēdz, un ziņa to pasaka.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Zemnieka dati (vējš pa stundām, mitrums, augsne) nāk tikai no Open-Meteo, kas tagad neatbild. Kad piekļuve atgriezīsies, lietotne tos lejupielādēs pati.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Pēdējo 24 stundu dati tiek lejupielādēti; pēc brīža pieskarieties vēlreiz. Ja Open-Meteo neatbild, tie pienāks paši vēlāk.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Lietus vai sniegs nākamās stundas laikā, pēc plkst. 20 rītdienas lietus vai sniegs, jauni brīdinājumi un zemestrīces, katrs tikai vienreiz.
-Auto location	Auto atrašanās vieta
+Auto location	Auto vieta
 Select notification	Izvēlēties paziņojumu
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm nav atļauts instalēt atjauninājumus. Pieskarieties Atvērt iestatījumus, ieslēdziet Atļaut no šī avota, tad atgriezieties un vēlreiz pieskarieties Atjaunināt.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker jābūt izslēgtam, citādi tālrunis atteiks atjauninājumu. Lietotne nevar redzēt, vai tas ir ieslēgts. Pieskarieties Iestatījumi, lai atvērtu tā lapu, izslēdziet to, atgriezieties un pieskarieties Turpināt. Pēc atjaunināšanas varat to atkal ieslēgt.
@@ -941,7 +941,7 @@ Your land plots, map, statistics	Tavas zemes platības, karte, statistika
 Temperature	Temperatūra
 Clock	Pulkstenis
 Alerts & behaviour	Brīdinājumi un darbība
-Follows your position by GPS	Seko tavai atrašanās vietai ar GPS
+Follows your position by GPS	Seko tavai vietai (GPS)
 Notifications for your place	Paziņojumi tavai vietai
 Earthquake notices within 300 km of your place	Paziņojumi par zemestrīcēm līdz 300 km no tavas vietas
 No earthquake notices	Nav paziņojumu par zemestrīcēm
@@ -1213,17 +1213,17 @@ GDD base 	GDD bāze
 GDD on the same date	GDD tajā pašā datumā
 GDD since 	GDD kopš 
 Good spray hours in 72 h	Labas smidzināšanas stundas 72 h laikā
-Ground frost	Salna uz augsnes
+Ground frost	Salna
 Ground frost 	Salna uz augsnes 
 Growing degree days (GDD)	Augšanas grāddienas (GDD)
 Growth	Augšana
 Gusts 	Brāzmas 
 HIGH RISK	AUGSTS RISKS
-Hard frost days	Stipra sala dienas
+Hard frost days	Sala dienas
 Harvest	Raža
 Heading	Vārpošana
 Heat 	Karstums 
-Heat stress	Karstuma stress
+Heat stress	Karstums
 High risk of 	Augsts risks: 
 History and forecast	Vēsture un prognoze
 Hoarfrost	Sarma
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Sarg�
 RH	RM
 RH 	RM 
 Rain 	Lietus 
-Rain 7 days	Lietus 7 dienas
+Rain 7 days	Lietus 7 d
 Rain 7 days / 28 days	Lietus 7 dienas / 28 dienas
 Rain now or soon: it washes the treatment off.	Lietus tagad vai drīz: tas noskalo apstrādi.
 Right for 	Piemērotas mēnesim: 
@@ -1326,10 +1326,10 @@ Too much wind (drift).	Pārāk daudz vēja (nonese).
 Updated 	Atjaunināts 
 Vegetables	Dārzeņi
 Veraison	Ogu krāsošanās
-Vs. last year	Salīdzinājumā ar pērno gadu
+Vs. last year	Pret pērno
 Wait	Gaidīt
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Vērojiet lauku; apstrāde var būt nepieciešama, ja mitrums saglabājas.
-Water & Soil	Ūdens un augsne
+Water & Soil	Ūdens, augsne
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Ūdens un augsne: 7 dienu lietus un iztvaikošana (ET₀) un bilance; pagātnes un nākamo 7 dienu grafiks; augsne 6 un 18 cm dziļumā, virsmas mitrums, tehnika uz lauka.
 Wet leaf	Slapja lapa
 Wet leaf hours	Slapjas lapas stundas
@@ -1955,7 +1955,7 @@ Map layers	Kartes slāņi
 View	Skats
 Weather layer	Laika slānis
 Play the hours	Atskaņot stundas
-Update mode	Atjaunināšanas režīms
+Update mode	Atjaunināšana
 From Downloads	No Lejupielādēm
 From the app	No lietotnes
 Turn on	Ieslēgt
@@ -2120,8 +2120,8 @@ ha, optional	ha, nav obligāta
 Declared area, hectares	Deklarētā platība, hektāri
 The statistics use the declared area when there is one.	Statistika izmanto deklarēto platību, ja tāda ir.
 Split	Sadalīšana
-Not split	Nav sadalīts
-one crop on the whole parcel	viena kultūra visā laukā
+Not split	Viss
+one crop on the whole parcel	viena kultūra
 Put the parcel's corners on the map first.	Vispirms novieto lauka stūrus kartē.
 Join back	Apvienot atkal
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kultūras vai sējas datuma maiņa tiek ierakstīta lauka vēsturē; iepriekšējie fakti tur paliek.

@@ -122,7 +122,7 @@ Slide it sideways (in landscape: up and down, two by two, without the wind box):
 Home-screen widgets	Pripomočki na začetnem zaslonu
 Meteo Alarm widgets	Pripomočki Meteo Alarm
 Hold a free spot on the home screen, choose Widgets, then Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · days and "any size", each with its preview; it goes on the screen at once, without a settings window. There are three layouts: 2x2 (square: icon, temperature, town, next sunset or sunrise), 4x1 (a low strip, also with the sky) and 4x2 (wide, also with high / low and the next 5 hours), plus a small 2x1 (icon and temperature) for frames too small for them. Hold it and drag its edges: wide (about 4 columns) and one row = 4x1, wide and taller = 4x2 (the next hours, or the next days for the 4x2 · days; 3 rows or more = 4x3, with both), narrow = 2x2, narrow and one row = 2x1. The rows and columns are those of your home screen (on a tablet a row is much taller than on a phone), so the 4x1 strip works there too. It fills the frame's width; when the frame is taller than the layout needs, the widget keeps its size, centred, with the background only behind it (the rest stays see-through). A layout is never shrunk so much that the texts get too small. With active warnings a row "WARNING!" shows three pills: yellow = gray gray yellow, orange = gray orange orange, red = all red; two codes = the worse one, gray, the other; three codes = red orange yellow. A tap opens the app.	Pridržite prazno mesto na začetnem zaslonu, izberite Pripomočki, nato Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · dnevi in »poljubna velikost«, vsak s predogledom; gre takoj na zaslon, brez okna z nastavitvami. Postavitve so tri: 2x2 (kvadrat: ikona, temperatura, kraj, naslednji sončni zahod ali vzhod), 4x1 (nizek trak, tudi z nebom) in 4x2 (širok, tudi z najvišjo / najnižjo in naslednjimi 5 urami), poleg tega majhen 2x1 (ikona in temperatura) za premajhne okvirje. Pridržite ga in vlecite robove: širok (približno 4 stolpci) in ena vrsta = 4x1, širok in višji = 4x2 (naslednje ure ali, pri 4x2 · dnevi, naslednje dni; 3 vrstice ali več = 4x3, z obojim), ozek = 2x2, ozek in ena vrsta = 2x1. Vrste in stolpci so tisti z vašega začetnega zaslona (na tablici je vrsta veliko višja kot na telefonu), zato trak 4x1 deluje tudi tam. Zapolni širino okvirja; ko je okvir višji, kot je treba, pripomoček ohrani velikost, na sredini, z ozadjem samo pod sabo (ostalo ostane prozorno). Postavitev se nikoli ne pomanjša tako, da bi bila besedila premajhna. Ob dejavnih opozorilih vrstica »OPOZORILO!« kaže tri pike: rumena = siva siva rumena, oranžna = siva oranžna oranžna, rdeča = vse rdeče; dve stopnji = hujša, siva, druga; tri stopnje = rdeča oranžna rumena. Tap odpre aplikacijo.
-Widget settings	Nastavitve pripomočka
+Widget settings	Nastavitve pripom.
 Hold the widget › Settings (Android 12 and newer), or ⚙︎ › Widgets. Each widget has its own: a preview; the town (as in the app, or another one with Change); Background on / off and how see-through; Colours: by the weather (blue sky, night blue, gray clouds, rain, icy snow, storm, fog), matching the phone's settings, or dark; Text colour: automatic (black on a light background), white or black. From ⚙︎ › Widgets, with several widgets, the row on top shows them all: a tap shows that one's settings. Cancel or Save.	Pridržite pripomoček › Nastavitve (Android 12 in novejši) ali ⚙︎ › Pripomočki. Vsak pripomoček ima svoje: predogled; kraj (kot v aplikaciji ali drug z Zamenjaj); Ozadje vklop / izklop in koliko prozorno; Barve: po vremenu (modro nebo, nočno modra, sivi oblaki, dež, leden sneg, nevihta, megla), po nastavitvah telefona ali temne; Barva besedila: samodejna (črna na svetlem ozadju), bela ali črna. V ⚙︎ › Pripomočki, kadar jih je več, vrstica na vrhu prikaže vse: dotik prikaže nastavitve izbranega. Prekliči ali Shrani.
 Refreshing by itself	Samodejno osveževanje
 The weather, the warnings and the earthquakes come by themselves, also with the app closed (for the widgets): every 15 minutes while the screen is on, every 30 minutes with the screen off, not at all between sunset and sunrise while the screen is off (it waits for the screen to come on), and every hour when the battery is below 25% and not charging. When a download fails, a notice and the line "! no data since …" under the clock say why (no internet, the server did not answer, secure connection error, server error…). When Open-Meteo is busy (HTTP 503 "overloaded") or does not answer, the forecast comes from MET Norway (api.met.no, the Norwegian weather institute) and the line under the clock says "· MET Norway"; after a "busy" the app goes straight to MET Norway for 20 minutes. Until new data comes, the last saved weather stays on the screen. Without internet the app does not try again and again: it waits for the network to come back, then brings the weather at once.	Vreme, opozorila in potresi pridejo sami, tudi pri zaprti aplikaciji (za pripomočke): vsakih 15 minut s prižganim zaslonom, vsakih 30 minut z ugasnjenim, sploh ne med sončnim zahodom in vzhodom z ugasnjenim zaslonom (počaka, da se zaslon prižge), in vsako uro, ko je baterija pod 25 % in se ne polni. Ko prenos ne uspe, obvestilo in vrstica »! ni podatkov od …« pod uro povesta, zakaj (ni interneta, strežnik ni odgovoril, napaka varne povezave, napaka strežnika…). Ko je Open-Meteo zaseden (HTTP 503 »overloaded«) ali ne odgovarja, napoved pride z MET Norway (api.met.no, norveški meteorološki inštitut) in pod uro piše »· MET Norway«; po »zaseden« gre aplikacija 20 minut naravnost na MET Norway. Dokler ne pridejo novi podatki, ostane na zaslonu zadnje shranjeno vreme. Brez interneta aplikacija ne poskuša znova in znova: počaka, da se omrežje vrne, nato takoj prinese vreme.
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Ne kurite na prostem.
 H	H
 MOON	LUNA
 HUMIDITY	VLAGA
-AIR QUALITY	KAKOVOST ZRAKA
+AIR QUALITY	ZRAK
 PRESSURE	TLAK
 WIND	VETER
 VISIBILITY	VIDLJIVOST
@@ -299,7 +299,7 @@ SNOW	SNEG
 PRECIPITATION	PADAVINE
 snow	sneg
 rain	dež
-no precipitation	brez padavin
+no precipitation	brez dežja
 SUN	SONCE
 UV INDEX	UV-INDEKS
 POLLEN	CVETNI PRAH
@@ -309,7 +309,7 @@ Very high	Zelo visok
 Extreme	Izjemen
 no pollen	brez cvetnega prahu
 no data	ni podatkov
-No precipitation	Brez padavin
+No precipitation	brez dežja
 SNOW ICE	SNEG, POLEDICA
 THUNDERSTORM	NEVIHTE
 FOG	MEGLA
@@ -327,8 +327,8 @@ grasses	trave
 mugwort	pelin
 ragweed	ambrozija
 Clear	Jasno
-Mostly clear	Pretežno jasno
-Partly cloudy	Delno oblačno
+Mostly clear	Skoraj jasno
+Partly cloudy	Delno jasno
 Overcast	Oblačno
 Fog	Megla
 Drizzle	Rosenje
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Da
 Parcel · 	Parcela · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statistika · PDF: zgoraj polja za zdaj in za obdobje v eni vrsti, ki drsi vstran; pod njimi naslednjih 12 ur in dan za dnem (se pomikajo). ⚙︎ ob dnevih izbere obdobje; gumb PDF shrani polja in tabeli.
-Screen on	Zaslon prižgan
+Screen on	Zaslon vklop
 Automatic location	Samodejna lokacija
 Boxes in ⚙︎	Polja v ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Polje z X: funkcija je vklopljena; prazno: izklopljena. Dotik jo preklopi in sporočilo to pove.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Podatki za kmete (veter po urah, vlaga, tla) prihajajo le od Open-Meteo, ki zdaj ne odgovarja. Ko se dostop vrne, jih aplikacija prenese sama.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Podatki zadnjih 24 ur se prenašajo; čez trenutek se znova dotakni. Če Open-Meteo ne odgovarja, pridejo pozneje sami.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Dež ali sneg v naslednji uri, po 20. uri dež ali sneg jutri, nova opozorila in potresi, vsako le enkrat.
-Auto location	Samodejna lokacija
+Auto location	Samodejno
 Select notification	Izbira obvestila
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm nima dovoljenja za nameščanje posodobitev. Tapnite Odpri nastavitve, vklopite Dovoli iz tega vira, se vrnite in znova tapnite Posodobi.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker mora biti izklopljen, sicer telefon zavrne posodobitev. Aplikacija ne vidi, ali je vklopljen. Tapnite Nastavitve, da odprete njegovo stran, ga izklopite, se vrnite in tapnite Nadaljuj. Po posodobitvi ga lahko znova vklopite.
@@ -869,8 +869,8 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Napoved za to uro v kraju.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Napoved za dan v kraju: najvišja in najnižja temperatura, vreme in verjetnost dežja.
 Direction	Smer
-Latitude	Zemljepisna širina
-Longitude	Zemljepisna dolžina
+Latitude	Širina
+Longitude	Dolžina
 Place	Kraj
 GPS accuracy	Natančnost GPS
 the town (no GPS fix)	kraj (brez GPS)
@@ -1219,11 +1219,11 @@ Growing degree days (GDD)	Rastni stopinjski dnevi (GDD)
 Growth	Rast
 Gusts 	Sunki 
 HIGH RISK	VISOKO TVEGANJE
-Hard frost days	Dnevi močne zmrzali
+Hard frost days	Dnevi zmrzali
 Harvest	Žetev
 Heading	Klasenje
 Heat 	Vročina 
-Heat stress	Vročinski stres
+Heat stress	Vročina
 High risk of 	Visoko tveganje: 
 History and forecast	Zgodovina in napoved
 Hoarfrost	Slana
@@ -1326,7 +1326,7 @@ Too much wind (drift).	Preveč vetra (zanašanje).
 Updated 	Posodobljeno 
 Vegetables	Zelenjava
 Veraison	Mehčanje jagod
-Vs. last year	Primerjava z lani
+Vs. last year	Vs lani
 Wait	Počakaj
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Spremljaj parcelo; tretiranje bo morda potrebno, če vlaga traja.
 Water & Soil	Voda in tla
@@ -1483,7 +1483,7 @@ Tap a value and type another; the map follows.	Dotaknite se vrednosti in vpišit
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	Svinčnik ureja parcelo: ime, datum setve, površino, posevek; koordinate GPS vsake točke se vpišejo ali premaknejo na zemljevidu; satelitski pogled prikaže parcelo.
 They open in the main screen: in portrait under the status card, in landscape at the left. ‹ closes them; another parcel's tab keeps them, with its data. On top: 4 tabs and PDF · CSV.	Odprejo se na glavnem zaslonu: pokončno pod operativnim statusom, ležeče na levi. ‹ jih zapre; zavihek druge parcele jih ohrani, z njenimi podatki. Zgoraj: 4 zavihki in PDF · CSV.
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days: drag the indicator to a day, its values show under the chart, after 10 s it goes back to today; soil at 6 and 18 cm, surface moisture, machinery on the field.	Voda in tla: dež in izhlapevanje (ET₀) v 7 dneh in bilanca; graf preteklosti in naslednjih 7 dni: povlecite kazalnik na dan, njegove vrednosti se prikažejo pod grafom, po 10 s se vrne na danes; tla na 6 in 18 cm, vlaga površine, vstop strojev.
-in the order on the map	v vrstnem redu na zemljevidu
+in the order on the map	po vrstnem redu na karti
 in {1} days	čez {1} dni
 satellite · tap to change	satelit · dotaknite se za spremembo
 tomorrow	jutri
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (okvirno)
 Weather map: centred on your position; tap to centre on the town	Vremenski zemljevid: usredinjen na vaš položaj; dotaknite se za usredinjenje na kraj
 Weather map: centre on my position	Vremenski zemljevid: usredini na moj položaj
 , no snow near now	, zdaj v bližini ni snega
-no rain	brez dežja
+no rain	suho
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Čas sloja in razpon na zemljevidu, uokvirjen na barvnem traku.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Lebdi nad stranjo, desno: pokončno pod vrstico krajev, ob opozorilih; ležeče pod uro.
@@ -1955,7 +1955,7 @@ Map layers	Plasti zemljevida
 View	Pogled
 Weather layer	Vremenska plast
 Play the hours	Predvajaj ure
-Update mode	Način posodabljanja
+Update mode	Posodobitev
 From Downloads	Iz Prenosov
 From the app	Iz aplikacije
 Turn on	Vklopi
@@ -2120,8 +2120,8 @@ ha, optional	ha, neobvezno
 Declared area, hectares	Prijavljena površina, hektarji
 The statistics use the declared area when there is one.	Statistika uporabi prijavljeno površino, če obstaja.
 Split	Razdelitev
-Not split	Ni razdeljena
-one crop on the whole parcel	ena kultura na vsej parceli
+Not split	Cela
+one crop on the whole parcel	ena kultura
 Put the parcel's corners on the map first.	Najprej postavi vogale parcele na zemljevid.
 Join back	Znova združi
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Sprememba kulture ali datuma setve se zapiše v zgodovino parcele; prejšnji podatki ostanejo tam.

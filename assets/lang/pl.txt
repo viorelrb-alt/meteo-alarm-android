@@ -31,7 +31,7 @@ Not now	Nie teraz
 Meteo Alarm can tell you, also while it is closed: when rain or snow starts or will start within the hour, when a weather warning is issued for your town, and when an earthquake of magnitude 3 or more happens in your country. Each event only once, nothing else. So you learn in time, without opening the app.	Meteo Alarm może dać ci znać, także gdy jest zamknięta: gdy zaczyna padać deszcz lub śnieg albo zacznie w ciągu godziny, gdy zostanie wydane ostrzeżenie pogodowe dla twojej miejscowości i gdy w twoim kraju wystąpi trzęsienie ziemi o magnitudzie 3 lub większej. Każde zdarzenie tylko raz, nic więcej. Dzięki temu dowiesz się na czas, bez otwierania aplikacji.
 The phone does not let the app notify, so turn on the notifications of Meteo Alarm in the phone's settings.	Telefon nie pozwala aplikacji wysyłać powiadomień; włącz powiadomienia Meteo Alarm w ustawieniach telefonu.
 You can turn them off anytime in ⚙︎ › Notifications. If you say no, the app asks again only after an update.	Możesz je wyłączyć w każdej chwili w ⚙︎ › Powiadomienia. Jeśli odmówisz, aplikacja zapyta ponownie dopiero po aktualizacji.
-Notifications	Powiadomienia
+Notifications	Powiadom.
 Notifications ON	Powiadomienia WŁĄCZONE
 Notifications OFF	Powiadomienia WYŁĄCZONE
 Without location access, choose the town from the list.	Bez dostępu do lokalizacji wybierz miejscowość z listy.
@@ -74,7 +74,7 @@ While charging at night, the screen shows a big dim clock	Podczas ładowania w n
 Night clock off	Zegar nocny wyłączony
 Light	Jasny
 Dark	Ciemny
-Automatic	Automatyczny
+Automatic	Automat.
 Last 7 days · 	Ostatnie 7 dni · 
 Downloading from EMSC…	Pobieram z EMSC…
 The list could not be downloaded. Is the internet on?	Nie udało się pobrać listy. Czy internet jest włączony?
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Nie rozpalaj ognia na otwartej przestrzeni.
 H	GODZ.
 MOON	KSIĘŻYC
 HUMIDITY	WILGOTNOŚĆ
-AIR QUALITY	JAKOŚĆ POWIETRZA
+AIR QUALITY	POWIETRZE
 PRESSURE	CIŚNIENIE
 WIND	WIATR
 VISIBILITY	WIDZIALNOŚĆ
@@ -299,7 +299,7 @@ SNOW	ŚNIEG
 PRECIPITATION	OPADY
 snow	śnieg
 rain	deszcz
-no precipitation	bez opadów
+no precipitation	bez deszczu
 SUN	SŁOŃCE
 UV INDEX	INDEKS UV
 POLLEN	PYŁKI
@@ -309,7 +309,7 @@ Very high	Bardzo wysoki
 Extreme	Ekstremalny
 no pollen	brak pyłków
 no data	brak danych
-No precipitation	Bez opadów
+No precipitation	bez deszczu
 SNOW ICE	ŚNIEG, OBLODZENIE
 THUNDERSTORM	BURZE
 FOG	MGŁA
@@ -327,8 +327,8 @@ grasses	trawy
 mugwort	bylica
 ragweed	ambrozja
 Clear	Bezchmurnie
-Mostly clear	Przeważnie bezchmurnie
-Partly cloudy	Częściowe zachmurzenie
+Mostly clear	Prawie pogodnie
+Partly cloudy	Zmienne
 Overcast	Pochmurno
 Fog	Mgła
 Drizzle	Mżawka
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Tak
 Parcel · 	Działka · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statystyka · PDF: u góry pola teraz i okresu w jednym rzędzie przesuwanym w bok; pod nimi następne 12 godzin i dzień po dniu (przewijają się). ⚙︎ przy dniach wybiera okres; przycisk PDF zapisuje pola i tabele.
-Screen on	Ekran włączony
+Screen on	Ekran wł.
 Automatic location	Automatyczna lokalizacja
 Boxes in ⚙︎	Pola w ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Pole z X: funkcja włączona; puste: wyłączona. Dotknięcie przełącza, a komunikat o tym mówi.
@@ -869,20 +869,20 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Prognoza na tę godzinę w miejscowości.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Prognoza na dzień w miejscowości: najwyższa i najniższa temperatura, pogoda i prawdopodobieństwo deszczu.
 Direction	Kierunek
-Latitude	Szerokość geogr.
-Longitude	Długość geogr.
+Latitude	Szerokość
+Longitude	Długość
 Place	Miejsce
 GPS accuracy	Dokładność GPS
 the town (no GPS fix)	miejscowość (bez GPS)
 NEARBY TOWNS	POBLISKIE MIEJSCOWOŚCI
-Towns	Miejscowości
+Towns	Miejsca
 Share the coordinates	Udostępnij współrzędne
 In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.	W kolorach motywu; wszystkie poruszają się 3 sekundy po otwarciu ekranu, po każdym odświeżeniu lub zmianie pogody, także na widżetach.
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Słońce / Księżyc, UV, Pyłki, Wilgotność, Jakość powietrza, Ciśnienie, Wiatr, Widoczność, Kompas. Dotknięcie dowolnego pola (także godzin i dni) pokazuje wartość u góry i objaśnienia pod nią.
 Big compass	Duży kompas
 Show the weather	Pokazywanie pogody
 Daily forecast	Prognoza dzienna
-Hourly forecast	Prognoza godzinowa
+Hourly forecast	Co godzinę
  · list	 · lista
 you are here	jesteś tutaj
 GPS position	Pozycja GPS
@@ -1120,7 +1120,7 @@ East	Wschód
 South	Południe
 West	Zachód
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card shows its points, Show opens it on the main screen. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: where you are (GPS) or a tap on the map, then the name; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Działki: mapa z kartami działek (pionowo rząd na dole, poziomo kolumna po prawej); dotknięcie karty pokazuje jej punkty, Pokaż otwiera ją na ekranie głównym. Dotknięcie pinezki przybliża mapę do działki i pokazuje jej nazwę; drugie dotknięcie pokazuje jej punkty. ＋ dodaje działkę: tam, gdzie jesteś (GPS), lub dotknięcie mapy, potem nazwa; w widoku satelitarnym jej 4 narożniki są znajdowane na obrazie i przesuwane palcem; + Punkt dodaje jeden (do 7), Okrąg rozkłada je równo na okręgu, długie przytrzymanie usuwa jeden; Zapisz i ✕ są nad oknem. Na karcie: ołówek edytuje, słupki otwierają jej Statystykę · PDF, dzwonek włącza lub wyłącza jej powiadomienia, kosz ją usuwa. Zapisane tylko w tym telefonie.
-Statistics	Statystyka
+Statistics	Statyst.
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card zooms the map on the parcel and shows its points, Statistics opens its statistics. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: the pin starts in the middle of the map (the GPS button moves it where you are) and a tap on the map moves it; the name goes on top; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Działki: mapa z kartami działek (pionowo rząd na dole, poziomo kolumna po prawej); dotknięcie karty przybliża mapę do działki i pokazuje jej punkty, Statystyka otwiera jej statystykę. Dotknięcie pinezki przybliża mapę do działki i pokazuje jej nazwę; drugie dotknięcie pokazuje jej punkty. ＋ dodaje działkę: pinezka zaczyna na środku mapy (przycisk GPS przenosi ją tam, gdzie jesteś), a dotknięcie mapy ją przesuwa; nazwa jest na górze; w widoku satelitarnym jej 4 narożniki są znajdowane na obrazie i przesuwane palcem; + Punkt dodaje jeden (do 7), Okrąg rozkłada je równo na okręgu, długie przytrzymanie usuwa jeden; Zapisz i ✕ są nad oknem. Na karcie: ołówek edytuje, słupki otwierają jej Statystykę · PDF, dzwonek włącza lub wyłącza jej powiadomienia, kosz ją usuwa. Zapisane tylko w tym telefonie.
 # v2.001
  Anti-drift nozzles.	 Dysze antyznoszeniowe.
@@ -1213,17 +1213,17 @@ GDD base 	Baza GDD
 GDD on the same date	GDD w tym samym dniu
 GDD since 	GDD od 
 Good spray hours in 72 h	Dobre godziny oprysku w 72 h
-Ground frost	Przymrozek przy gruncie
+Ground frost	Przymrozek
 Ground frost 	Przymrozek przy gruncie 
 Growing degree days (GDD)	Stopniodni wzrostu (GDD)
 Growth	Wzrost
 Gusts 	Porywy 
 HIGH RISK	WYSOKIE RYZYKO
-Hard frost days	Dni z silnym mrozem
+Hard frost days	Dni mrozu
 Harvest	Zbiór
 Heading	Kłoszenie
 Heat 	Upał 
-Heat stress	Stres cieplny
+Heat stress	Upał
 High risk of 	Wysokie ryzyko: 
 History and forecast	Historia i prognoza
 Hoarfrost	Szron
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Chro�
 RH	WW
 RH 	WW 
 Rain 	Deszcz 
-Rain 7 days	Deszcz 7 dni
+Rain 7 days	Deszcz 7 d
 Rain 7 days / 28 days	Deszcz 7 dni / 28 dni
 Rain now or soon: it washes the treatment off.	Deszcz teraz lub wkrótce: zmywa zabieg.
 Right for 	Odpowiednie na 
@@ -1299,7 +1299,7 @@ Spring row crops	Wiosenne okopowe
 Stem elongation	Strzelanie w źdźbło
 Storm energy	Energia burzowa
 Strongest gust	Najsilniejszy poryw
-Surface moisture	Wilgotność powierzchni
+Surface moisture	Wilgotność powierz.
 Surface moisture 0–1 cm	Wilgotność powierzchni 0–1 cm
 TODAY	DZIŚ
 The GPS button takes the map, and the new parcel's pin, where you are.	Przycisk GPS przenosi mapę, i pinezkę nowej działki, tam gdzie jesteś.
@@ -1433,7 +1433,7 @@ regrowth	odrost
 # v2.010
 At the threshold: sowing can start if the next days stay warm.	Na progu: można siać, jeśli najbliższe dni będą ciepłe.
 Balance of the day	Bilans dnia
-Clock while charging	Zegar podczas ładowania
+Clock while charging	Zegar przy ładowaniu
 Degree days add up the warmth above the crop's base temperature; the stages follow them.	Stopniodni sumują ciepło powyżej temperatury bazowej uprawy; fazy podążają za nimi.
 Drop drying (ΔT) now	Schnięcie kropel (ΔT) teraz
 Drop drying (ΔT) over 10.5 °C: the drops dry in the air.	Schnięcie kropel (ΔT) powyżej 10,5 °C: krople wysychają w powietrzu.
@@ -1622,7 +1622,7 @@ satellite or map, rain radar	satelita lub mapa, radar opadów
 settings	ustawienia
 theme, colours, icons, language, text size, units	motyw, kolory, ikony, język, rozmiar tekstu, jednostki
 today, 	dziś, 
-towns	miejscowości
+towns	Miejsca
 widgets	widżety
 yesterday, 	wczoraj, 
 Export: switches choose what goes into the file; ▾ opens the towns and the parcels to tick them one by one. Import shows what the file holds.	Eksport: przełączniki wybierają, co trafi do pliku; ▾ otwiera miejscowości i działki, by zaznaczyć je pojedynczo. Import pokazuje, co zawiera plik.
@@ -1675,7 +1675,7 @@ Three rows: first the towns with a full star (they have a main screen, in the sc
 Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).	Także nowa wersja aplikacji, jeśli jest (sprawdzana codziennie przez 2 tygodnie po aktualizacji, potem raz na 7 dni).
 Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.	Każdy rodzaj ma własny kanał w ustawieniach telefonu (Ostrzeżenia pogodowe, Deszcz, śnieg i informacje, Trzęsienia ziemi, Tryb rolnika: działki, Aktualizacje aplikacji), więc możesz wyłączyć jeden i zostawić pozostałe.
 Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.	Szuka nowej wersji na GitHubie, za twoją zgodą. Aplikacja sprawdza też sama codziennie przez 2 tygodnie po aktualizacji, potem raz na 7 dni; nowa wersja pojawia się jako pole u góry ⚙︎, a dotknięcie rozpoczyna pobieranie.
-Select towns	Zaznacz miejscowości
+Select towns	Wybierz miejsc.
 selected	zaznaczone
 Select all	Zaznacz wszystko
 ticked	zaznaczona
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	W mm na godzinę, teraz i w najbliższych 2 godzinach; szary, gdy na mapie nie pada.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Przyciski w ⚙︎, 2 w rzędzie: angielski i język kraju; Inne języki: pozostałe języki kraju, duże języki UE, rumuński i język telefonu.
 In the US only English and Spanish.	W USA tylko angielski i hiszpański.
-Weather decoration	Dekoracja według pogody
+Weather decoration	Dekoracja pogody
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Na tle widżetu, według obecnej pogody: śnieg na krawędzi, sople, mgła, szron, deszcz, burza, wiatr, upał lub słońce. Nieruchoma, rysowana przy każdym odświeżeniu; przełącznik w ustawieniach widżetu.
 Tap on the widget	Dotknięcie widżetu
 In the widget's settings: opens the app, updates the weather or opens the compass.	W ustawieniach widżetu: otwiera aplikację, odświeża pogodę lub otwiera kompas.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (orientacyjnie)
 Weather map: centred on your position; tap to centre on the town	Mapa pogody: wyśrodkowana na twojej pozycji; dotknij, aby wyśrodkować na miejscowości
 Weather map: centre on my position	Mapa pogody: wyśrodkuj na mojej pozycji
 , no snow near now	, teraz brak śniegu w pobliżu
-no rain	bez deszczu
+no rain	sucho
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Godzina warstwy i zakres na mapie, zaznaczony ramką na pasku kolorów.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Unosi się nad stroną, po prawej: pionowo pod rzędem miejscowości, obok ostrzeżeń; poziomo pod zegarem.
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Obecna uprawa
  subparcels	 poddziałek
 Record	Zapisz
-Irrigation	Nawadnianie
+Irrigation	Nawadnian.
 Measurement	Pomiar
 Treatment	Zabieg
 Note	Notatka
@@ -2114,19 +2114,19 @@ The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, H
 Location, Notifications and Run in the background on one page, each with Allow.	Lokalizacja, Powiadomienia i Działanie w tle na jednej stronie, każde z Zezwól.
 On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Na stronie Działki przycisk ⇄ u góry: przenosi twoje miejscowości, ulubione, działki (z historią upraw) i ustawienia na inne urządzenie przez plik.
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Możesz wyeksportować ustawienia aplikacji (miejscowości, ulubione, działki i preferencje, wszystko, co skonfigurowałeś na jednym urządzeniu) i łatwo zaimportować je na drugie urządzenie z Androidem lub przy zmianie telefonu: ⚙︎ › Działki › ⇄ Eksport / Import.
-Area from the corners	Powierzchnia z narożników
-Declared area	Zadeklarowana powierzchnia
+Area from the corners	Powierzchnia z naroży
+Declared area	Zadekl. powierzchnia
 ha, optional	ha, opcjonalnie
 Declared area, hectares	Zadeklarowana powierzchnia, hektary
 The statistics use the declared area when there is one.	Statystyki używają zadeklarowanej powierzchni, gdy jest podana.
 Split	Podział
-Not split	Bez podziału
-one crop on the whole parcel	jedna uprawa na całej działce
+Not split	Całość
+one crop on the whole parcel	jedna uprawa
 Put the parcel's corners on the map first.	Najpierw zaznacz narożniki działki na mapie.
 Join back	Połącz z powrotem
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Zmiana uprawy lub daty siewu zapisuje się w historii działki; wcześniejsze fakty tam zostają.
 Crop · 	Uprawa · 
-Variety / hybrid	Odmiana / mieszaniec
+Variety / hybrid	Odmiana/mieszaniec
 optional	opcjonalnie
 Harvest (set by you)	Zbiór (ustawiony przez ciebie)
 Estimated harvest (from degree-days)	Szacowany zbiór (ze stopniodni)
@@ -2228,7 +2228,7 @@ Location also with the app closed, so the widgets follow your position.	Lokaliza
 Widget town	Miejscowość widżetu
 Follows my position	Podąża za moją pozycją
 Stays on the town chosen	Zostaje przy wybranej miejscowości
-Follow my position	Podążaj za moją pozycją
+Follow my position	Śledź moją pozycję
 Stay on the town chosen	Zostań przy wybranej miejscowości
 with the background on	przy włączonym tle
 open, tap to close	otwarte, dotknij, aby zamknąć
@@ -2322,7 +2322,7 @@ on foot	pieszo
 direction	kierunek
 Call 	Zadzwoń 
 Send position	Wyślij pozycję
-Stop the guidance	Zatrzymaj prowadzenie
+Stop the guidance	Zatrzymaj
 Guidance with the screen off	Prowadzenie z wyłączonym ekranem
 Download the roads of this area	Pobierz drogi obszaru
 Downloading roads 	Pobieranie dróg 
@@ -2595,7 +2595,7 @@ Spray good {1}	Dobry czas na oprysk {1}
 Spray only with care {1}	Oprysk tylko ostrożnie {1}
 high {1} risk	{1}: wysokie ryzyko
 medium {1} risk	{1}: średnie ryzyko
-fungal disease	choroby grzybowe
+fungal disease	Grzyby
 water OK	wody wystarczy
 slight water deficit	lekki niedobór wody
 water deficit, irrigate	niedobór wody, nawadniaj

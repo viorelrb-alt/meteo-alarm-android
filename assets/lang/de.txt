@@ -31,7 +31,7 @@ Not now	Nicht jetzt
 Meteo Alarm can tell you, also while it is closed: when rain or snow starts or will start within the hour, when a weather warning is issued for your town, and when an earthquake of magnitude 3 or more happens in your country. Each event only once, nothing else. So you learn in time, without opening the app.	Meteo Alarm kann dir Bescheid geben, auch wenn sie geschlossen ist: wenn Regen oder Schnee beginnt oder innerhalb einer Stunde beginnt, wenn eine Wetterwarnung für deinen Ort ausgegeben wird und wenn in deinem Land ein Erdbeben ab Magnitude 3 auftritt. Jedes Ereignis nur einmal, sonst nichts. So erfährst du es rechtzeitig, ohne die App zu öffnen.
 The phone does not let the app notify, so turn on the notifications of Meteo Alarm in the phone's settings.	Das Telefon lässt die App nicht benachrichtigen; schalte die Benachrichtigungen von Meteo Alarm in den Telefoneinstellungen ein.
 You can turn them off anytime in ⚙︎ › Notifications. If you say no, the app asks again only after an update.	Du kannst sie jederzeit unter ⚙︎ › Benachrichtigungen ausschalten. Wenn du nein sagst, fragt die App erst nach einem Update wieder.
-Notifications	Benachrichtigungen
+Notifications	Mitteilungen
 Notifications ON	Benachrichtigungen AN
 Notifications OFF	Benachrichtigungen AUS
 Without location access, choose the town from the list.	Ohne Standortzugriff wähle den Ort aus der Liste.
@@ -122,7 +122,7 @@ Slide it sideways (in landscape: up and down, two by two, without the wind box):
 Home-screen widgets	Widgets auf dem Startbildschirm
 Meteo Alarm widgets	Meteo-Alarm-Widgets
 Hold a free spot on the home screen, choose Widgets, then Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · days and "any size", each with its preview; it goes on the screen at once, without a settings window. There are three layouts: 2x2 (square: icon, temperature, town, next sunset or sunrise), 4x1 (a low strip, also with the sky) and 4x2 (wide, also with high / low and the next 5 hours), plus a small 2x1 (icon and temperature) for frames too small for them. Hold it and drag its edges: wide (about 4 columns) and one row = 4x1, wide and taller = 4x2 (the next hours, or the next days for the 4x2 · days; 3 rows or more = 4x3, with both), narrow = 2x2, narrow and one row = 2x1. The rows and columns are those of your home screen (on a tablet a row is much taller than on a phone), so the 4x1 strip works there too. It fills the frame's width; when the frame is taller than the layout needs, the widget keeps its size, centred, with the background only behind it (the rest stays see-through). A layout is never shrunk so much that the texts get too small. With active warnings a row "WARNING!" shows three pills: yellow = gray gray yellow, orange = gray orange orange, red = all red; two codes = the worse one, gray, the other; three codes = red orange yellow. A tap opens the app.	Halte eine freie Stelle auf dem Startbildschirm gedrückt, wähle Widgets, dann Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · Tage und „beliebige Größe“, jedes mit Vorschau; es kommt sofort auf den Bildschirm, ohne Einstellungsfenster. Es gibt drei Layouts: 2x2 (quadratisch: Symbol, Temperatur, Ort, nächster Sonnenuntergang oder -aufgang), 4x1 (ein flacher Streifen, auch mit dem Himmel) und 4x2 (breit, auch mit Höchst- / Tiefstwert und den nächsten 5 Stunden), dazu ein kleines 2x1 (Symbol und Temperatur) für zu kleine Rahmen. Halte es gedrückt und ziehe an den Rändern: breit (etwa 4 Spalten) und eine Reihe = 4x1, breit und höher = 4x2 (die nächsten Stunden oder, beim 4x2 · Tage, die nächsten Tage; ab 3 Reihen = 4x3, mit beidem), schmal = 2x2, schmal und eine Reihe = 2x1. Reihen und Spalten sind die deines Startbildschirms (auf einem Tablet ist eine Reihe viel höher als auf einem Telefon), daher funktioniert der 4x1-Streifen auch dort. Es füllt die Breite des Rahmens; ist der Rahmen höher als nötig, behält das Widget seine Größe, zentriert, mit Hintergrund nur dahinter (der Rest bleibt durchsichtig). Ein Layout wird nie so weit verkleinert, dass die Texte zu klein werden. Bei aktiven Warnungen zeigt eine Zeile „WARNUNG!“ drei Pillen: gelb = grau grau gelb, orange = grau orange orange, rot = alle rot; zwei Stufen = die schlimmere, grau, die andere; drei Stufen = rot orange gelb. Ein Tippen öffnet die App.
-Widget settings	Widget-Einstellungen
+Widget settings	Widget-Optionen
 Hold the widget › Settings (Android 12 and newer), or ⚙︎ › Widgets. Each widget has its own: a preview; the town (as in the app, or another one with Change); Background on / off and how see-through; Colours: by the weather (blue sky, night blue, gray clouds, rain, icy snow, storm, fog), matching the phone's settings, or dark; Text colour: automatic (black on a light background), white or black. From ⚙︎ › Widgets, with several widgets, the row on top shows them all: a tap shows that one's settings. Cancel or Save.	Widget gedrückt halten › Einstellungen (Android 12 und neuer) oder ⚙︎ › Widgets. Jedes Widget hat seine eigenen: eine Vorschau; den Ort (wie in der App oder ein anderer mit Ändern); Hintergrund an / aus und wie durchsichtig; Farben: nach dem Wetter (blauer Himmel, Nachtblau, graue Wolken, Regen, eisiger Schnee, Gewitter, Nebel), passend zu den Telefoneinstellungen oder dunkel; Textfarbe: automatisch (schwarz auf hellem Hintergrund), weiß oder schwarz. Unter ⚙︎ › Widgets zeigt die Reihe oben alle, wenn es mehrere gibt: Ein Tippen zeigt die Einstellungen des gewählten. Abbrechen oder Speichern.
 Refreshing by itself	Automatische Aktualisierung
 The weather, the warnings and the earthquakes come by themselves, also with the app closed (for the widgets): every 15 minutes while the screen is on, every 30 minutes with the screen off, not at all between sunset and sunrise while the screen is off (it waits for the screen to come on), and every hour when the battery is below 25% and not charging. When a download fails, a notice and the line "! no data since …" under the clock say why (no internet, the server did not answer, secure connection error, server error…). When Open-Meteo is busy (HTTP 503 "overloaded") or does not answer, the forecast comes from MET Norway (api.met.no, the Norwegian weather institute) and the line under the clock says "· MET Norway"; after a "busy" the app goes straight to MET Norway for 20 minutes. Until new data comes, the last saved weather stays on the screen. Without internet the app does not try again and again: it waits for the network to come back, then brings the weather at once.	Wetter, Warnungen und Erdbeben kommen von selbst, auch bei geschlossener App (für die Widgets): alle 15 Minuten bei eingeschaltetem Bildschirm, alle 30 Minuten bei ausgeschaltetem, gar nicht zwischen Sonnenuntergang und -aufgang bei ausgeschaltetem Bildschirm (es wird gewartet, bis er angeht), und stündlich, wenn der Akku unter 25 % ist und nicht lädt. Schlägt ein Download fehl, sagen ein Hinweis und die Zeile „! keine Daten seit …“ unter der Uhr, warum (kein Internet, der Server antwortete nicht, Fehler der sicheren Verbindung, Serverfehler…). Ist Open-Meteo ausgelastet (HTTP 503 „overloaded“) oder antwortet nicht, kommt die Vorhersage von MET Norway (api.met.no, das norwegische Wetterinstitut) und unter der Uhr steht „· MET Norway“; nach einem „ausgelastet“ geht die App 20 Minuten direkt zu MET Norway. Bis neue Daten kommen, bleibt das zuletzt gespeicherte Wetter auf dem Bildschirm. Ohne Internet versucht es die App nicht immer wieder: Sie wartet, bis das Netz zurück ist, und holt dann sofort das Wetter.
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Kein Feuer im Freien anzünden.
 H	STD
 MOON	MOND
 HUMIDITY	LUFTFEUCHTE
-AIR QUALITY	LUFTQUALITÄT
+AIR QUALITY	LUFT
 PRESSURE	LUFTDRUCK
 WIND	WIND
 VISIBILITY	SICHT
@@ -299,7 +299,7 @@ SNOW	SCHNEE
 PRECIPITATION	NIEDERSCHLAG
 snow	Schnee
 rain	Regen
-no precipitation	kein Niederschlag
+no precipitation	kein Regen
 SUN	SONNE
 UV INDEX	UV-INDEX
 POLLEN	POLLEN
@@ -309,7 +309,7 @@ Very high	Sehr hoch
 Extreme	Extrem
 no pollen	keine Pollen
 no data	keine Daten
-No precipitation	Kein Niederschlag
+No precipitation	kein Regen
 SNOW ICE	SCHNEE, GLÄTTE
 THUNDERSTORM	GEWITTER
 FOG	NEBEL
@@ -327,13 +327,13 @@ grasses	Gräser
 mugwort	Beifuß
 ragweed	Ambrosia
 Clear	Klar
-Mostly clear	Überwiegend klar
-Partly cloudy	Teilweise bewölkt
+Mostly clear	Meist klar
+Partly cloudy	Wolkig
 Overcast	Bedeckt
 Fog	Nebel
 Drizzle	Nieselregen
 Freezing drizzle	Gefrierender Nieselregen
-Light rain	Leichter Regen
+Light rain	Leichtregen
 Heavy rain	Starker Regen
 Freezing rain	Gefrierender Regen
 Light snow	Leichter Schnee
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (Prognose)
  after day 7	 nach Tag 7
 16 DAYS	16 TAGE
-7 days: rain − evaporation	7 Tage: Regen − Verdunstung
+7 days: rain − evaporation	7 T: Regen − Verdunst.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Nach Wasser im Boden: SPRITZEN (Wind, Regen, Hitze), WASSERBILANZ (Regen minus Verdunstung, 7 Tage), GEWITTER, WÄRMESUMME, 16 TAGE. Ein Tippen erklärt jedes Feld.
 By week	Nach Wochen
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE ist die Energie, die ein Gewitter aus der Luft ziehen kann: unter 300 J/kg gering, 300–1000 mäßig, 1000–2500 hoch, darüber sehr hoch.
@@ -775,7 +775,7 @@ Now	Jetzt
 Air temp.	Lufttemp.
 Wind dir.	Windricht.
 Rain chance	Regenwahrsch.
-Air hum.	Luftfeuchte
+Air hum.	Luftfeucht.
 Soil hum.	Bodenfeuchte
 Soil temp.	Bodentemp.
 Min. / max.	Min. / max.
@@ -793,14 +793,14 @@ In Parcels and on a parcel's page the commands are in the ⋮ menu at the top ri
 Statistics · PDF: on top the boxes of now and of the period (fixed), under them the next 12 hours and day by day (they scroll). Period and PDF in ⋮. A tap on the parcel's name shows its name and coordinates.	Statistik · PDF: oben die Felder für jetzt und für den Zeitraum (fest), darunter die nächsten 12 Stunden und Tag für Tag (sie scrollen). Zeitraum und PDF im ⋮. Tippen auf den Parzellennamen zeigt Namen und Koordinaten.
 Farmer mode: the “Notifications and warnings” box on a parcel's card turns on all its notifications: rain, wind, snow, frost, freeze, fog, freezing rain, drought (dry soil, no rain for 7 days). Each parcel has its own.	Landwirtmodus: das Kästchen „Benachrichtigungen und Warnungen“ auf der Karte der Parzelle schaltet alle ihre Benachrichtigungen ein: Regen, Wind, Schnee, Reif, Frost, Nebel, gefrierender Regen, Dürre (trockener Boden, 7 Tage kein Regen). Jede Parzelle hat ihre eigenen.
 Blue INFORMATION boxes after the warnings: frost, freeze (spring and autumn), fog, freezing rain, strong wind in the next 24 hours. Worked out by the app from the forecast; not official. They also come as a notification of their own.	Blaue HINWEIS-Felder nach den Warnungen: Reif, Frost (Frühling und Herbst), Nebel, gefrierender Regen, starker Wind in den nächsten 24 Stunden. Von der App aus der Vorhersage berechnet; nicht amtlich. Sie kommen auch als eigene Benachrichtigung.
-Display language	Anzeigesprache
+Display language	Sprache
 Period	Zeitraum
 Save as PDF?	Als PDF speichern?
 The app makes a PDF with the boxes and the two tables of this parcel and saves it in Downloads.	Die App erstellt ein PDF mit den Feldern und den zwei Tabellen dieser Parzelle und speichert es unter Downloads.
 Yes	Ja
 Parcel · 	Parzelle · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statistik · PDF: oben die Felder für jetzt und den Zeitraum in einer seitlich verschiebbaren Reihe; darunter die nächsten 12 Stunden und Tag für Tag (sie scrollen). ⚙︎ bei den Tagen wählt den Zeitraum; die Taste PDF speichert Felder und Tabellen.
-Screen on	Bildschirm an
+Screen on	Display an
 Automatic location	Automatischer Standort
 Boxes in ⚙︎	Kästchen in ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Ein Kästchen mit X: die Funktion ist an; leer: aus. Tippen schaltet um, eine Meldung sagt es.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Die Landwirtdaten (Wind pro Stunde, Feuchte, Boden) kommen nur von Open-Meteo, das gerade nicht antwortet. Wenn der Zugang zurück ist, lädt die App sie selbst.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Die Daten der letzten 24 Stunden werden geladen; tippe gleich noch einmal. Antwortet Open-Meteo nicht, kommen sie später von selbst.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Regen oder Schnee in der nächsten Stunde, nach 20 Uhr Regen oder Schnee morgen, neue Warnungen und Erdbeben, jeweils nur einmal.
-Auto location	Auto-Standort
+Auto location	Auto-Ort
 Select notification	Benachrichtigung wählen
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm darf keine Updates installieren. Tippe auf Einstellungen öffnen, schalte Aus dieser Quelle zulassen ein, komm zurück und tippe erneut auf Aktualisieren.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker muss aus sein, sonst lehnt das Telefon das Update ab. Die App kann nicht sehen, ob er an ist. Tippe auf Einstellungen, um seine Seite zu öffnen, schalte ihn aus, komm zurück und tippe auf Weiter. Nach dem Update kannst du ihn wieder einschalten.
@@ -881,8 +881,8 @@ In the theme's colours; all of them move for 3 seconds when the screen opens, af
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Sonne / Mond, UV, Pollen, Feuchtigkeit, Luftqualität, Druck, Wind, Sicht, Kompass. Ein Tippen auf ein Feld (auch Stunden und Tage) zeigt oben den Wert und darunter die Erklärungen.
 Big compass	Großer Kompass
 Show the weather	Wetter anzeigen
-Daily forecast	Tagesvorhersage
-Hourly forecast	Stundenvorhersage
+Daily forecast	Tagesprognose
+Hourly forecast	Stündlich
  · list	 · Liste
 you are here	Sie sind hier
 GPS position	GPS-Position
@@ -1199,10 +1199,10 @@ Delta-T now	Delta-T jetzt
 Delta-T over 10 °C: the drops dry in the air.	Delta-T über 10 °C: die Tropfen trocknen in der Luft.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T unter 2 °C: die Tropfen trocknen nicht und driften ab.
 Earthquake	Erdbeben
-Edit parcel	Parzelle bearbeiten
+Edit parcel	Parzelle ändern
 Emergence	Auflaufen
 Estimated stage	Geschätztes Stadium
-Evaporation	Verdunstung
+Evaporation	Verdunst.
 Evaporation (ET₀) 7 days	Verdunstung (ET₀) 7 Tage
 Flowering	Blüte
 Forage	Futterpflanzen
@@ -1215,17 +1215,17 @@ GDD since 	GDD seit
 Good spray hours in 72 h	Gute Spritzstunden in 72 h
 Ground frost	Bodenfrost
 Ground frost 	Bodenfrost 
-Growing degree days (GDD)	Wachstumsgradtage (GDD)
+Growing degree days (GDD)	Gradtage (GDD)
 Growth	Wachstum
 Gusts 	Böen 
 HIGH RISK	HOHES RISIKO
-Hard frost days	Tage mit strengem Frost
+Hard frost days	Frosttage
 Harvest	Ernte
 Heading	Ährenschieben
 Heat 	Hitze 
 Heat stress	Hitzestress
 High risk of 	Hohes Risiko für 
-History and forecast	Verlauf und Vorhersage
+History and forecast	Verlauf, vorhersage
 Hoarfrost	Reif
 Hottest hour	Wärmste Stunde
 Hour 	Stunde 
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Schü
 RH	rF
 RH 	rF 
 Rain 	Regen 
-Rain 7 days	Regen 7 Tage
+Rain 7 days	Regen 7 t
 Rain 7 days / 28 days	Regen 7 Tage / 28 Tage
 Rain now or soon: it washes the treatment off.	Regen jetzt oder bald: er wäscht die Behandlung ab.
 Right for 	Passend für 
@@ -1329,7 +1329,7 @@ Veraison	Reifebeginn
 Vs. last year	Ggü. Vorjahr
 Wait	Warten
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Beobachte die Parzelle; eine Behandlung kann nötig sein, wenn die Nässe anhält.
-Water & Soil	Wasser & Boden
+Water & Soil	Wasser, Boden
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Wasser & Boden: Regen und Verdunstung (ET₀) über 7 Tage und die Bilanz; das Diagramm der Vergangenheit und der nächsten 7 Tage; Boden in 6 und 18 cm, Oberflächenfeuchte, Maschinen auf dem Feld.
 Wet leaf	Nasses Blatt
 Wet leaf hours	Stunden nasses Blatt
@@ -1483,7 +1483,7 @@ Tap a value and type another; the map follows.	Tippe auf einen Wert und gib eine
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	Der Stift bearbeitet die Parzelle: Name, Aussaatdatum, Fläche, Kultur; die GPS-Koordinaten jedes Punkts werden eingetippt oder auf der Karte verschoben; die Satellitenansicht zeigt die Parzelle.
 They open in the main screen: in portrait under the status card, in landscape at the left. ‹ closes them; another parcel's tab keeps them, with its data. On top: 4 tabs and PDF · CSV.	Sie öffnen sich im Hauptbildschirm: hochkant unter dem Betriebsstatus, quer links. ‹ schließt sie; der Tab einer anderen Parzelle behält sie, mit deren Daten. Oben: 4 Reiter und PDF · CSV.
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days: drag the indicator to a day, its values show under the chart, after 10 s it goes back to today; soil at 6 and 18 cm, surface moisture, machinery on the field.	Wasser & Boden: Regen und Verdunstung (ET₀) über 7 Tage und die Bilanz; das Diagramm der Vergangenheit und der nächsten 7 Tage: ziehe den Anzeiger auf einen Tag, seine Werte erscheinen unter dem Diagramm, nach 10 s kehrt er zu heute zurück; Boden in 6 und 18 cm, Oberflächenfeuchte, Befahrbarkeit.
-in the order on the map	in der Reihenfolge auf der Karte
+in the order on the map	wie auf der Karte
 in {1} days	in {1} Tagen
 satellite · tap to change	Satellit · tippen zum Ändern
 tomorrow	morgen
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	In mm pro Stunde, jetzt und in den nächsten 2 Stunden; grau, wenn es auf der Karte nicht regnet.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Schaltflächen in ⚙︎, 2 pro Zeile: Englisch und die Landessprache; Weitere Sprachen: die anderen Sprachen des Landes, die großen EU-Sprachen, Rumänisch und die des Telefons.
 In the US only English and Spanish.	In den USA nur Englisch und Spanisch.
-Weather decoration	Dekoration nach Wetter
+Weather decoration	Wetter-Deko
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Auf dem Hintergrund des Widgets, nach dem aktuellen Wetter: Schnee am Rand, Eiszapfen, Nebel, Frost, Regen, Gewitter, Wind, Hitze oder Sonne. Unbewegt, bei jeder Aktualisierung neu gezeichnet; ein Schalter in den Widget-Einstellungen.
 Tap on the widget	Tippen auf das Widget
 In the widget's settings: opens the app, updates the weather or opens the compass.	In den Widget-Einstellungen: öffnet die App, aktualisiert das Wetter oder öffnet den Kompass.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biowetter (zur Orientierung)
 Weather map: centred on your position; tap to centre on the town	Wetterkarte: auf deine Position zentriert; tippen, um auf den Ort zu zentrieren
 Weather map: centre on my position	Wetterkarte: auf meine Position zentrieren
 , no snow near now	, jetzt kein Schnee in der Nähe
-no rain	kein Regen
+no rain	trocken
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Die Uhrzeit der Ebene und der Bereich auf der Karte, umrahmt auf dem Farbbalken.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Schwebt rechts über der Seite: im Hochformat unter der Ortszeile, neben den Warnungen; im Querformat unter der Uhr.
@@ -1967,7 +1967,7 @@ Other maps	Die anderen Karten
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Die Karten Parzellen, Suche und Erdbeben zeigen auch deinen blauen Punkt; ⌖ zentriert die Karte auf dich, ≡ wählt Karte oder Satellit und eine Wetterebene. Bei Parzellen spielt ▶ unten mit eingeschalteter Ebene die Stunden ab.
 Weather map: show only the buttons' icons	Wetterkarte: nur die Symbole der Tasten
 Weather map: show the buttons' names	Wetterkarte: die Namen der Tasten zeigen
-Edit the towns: move, label, delete	Orte bearbeiten: verschieben, Etikett, löschen
+Edit the towns: move, label, delete	Orte: verschieben, Etikett, löschen
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tippe auf einen Ort, um ihn abzuhaken. Halte das Verschiebezeichen rechts und ziehe nach oben oder unten: die Reihenfolge der Liste ist die Reihenfolge der Bildschirme.
 Label	Etikett
 Tick one town to give it a label.	Hake einen einzigen Ort ab, um ihm ein Etikett zu geben.
@@ -1985,9 +1985,9 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Aktuelle Kultur
  subparcels	 Teilparzellen
 Record	Erfassen
-Irrigation	Bewässerung
+Irrigation	Bewässer.
 Measurement	Messung
-Treatment	Behandlung
+Treatment	Behandl.
 Note	Notiz
 Last records	Letzte Einträge
 All the history ›	Gesamter Verlauf ›
@@ -2121,7 +2121,7 @@ Declared area, hectares	Angegebene Fläche, Hektar
 The statistics use the declared area when there is one.	Die Statistik nutzt die angegebene Fläche, wenn es eine gibt.
 Split	Teilung
 Not split	Nicht geteilt
-one crop on the whole parcel	eine Kultur auf der ganzen Parzelle
+one crop on the whole parcel	eine Kultur
 Put the parcel's corners on the map first.	Setze zuerst die Ecken der Parzelle auf der Karte.
 Join back	Wieder vereinen
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Eine Änderung der Kultur oder des Saatdatums wird im Verlauf der Parzelle vermerkt; die früheren Angaben bleiben dort.
@@ -2426,7 +2426,7 @@ Delete the place	Ort löschen
 Delete the place?	Ort löschen?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Ein gespeicherter Ort wird nach einer Rückfrage mit dem Papierkorb gelöscht. Die Ortslisten aktualisieren sich selbst von GitHub.
 Town lists	Ortslisten
-Check, add and delete the lists of countries	Listen der Länder prüfen, hinzufügen und löschen
+Check, add and delete the lists of countries	Länderlisten prüfen, hinzufügen, löschen
 Checked and saved on the phone	Geprüft und auf dem Telefon gespeichert
 Delete the list: 	Liste löschen: 
 Check now	Jetzt prüfen

@@ -31,7 +31,7 @@ Not now	Не сада
 Meteo Alarm can tell you, also while it is closed: when rain or snow starts or will start within the hour, when a weather warning is issued for your town, and when an earthquake of magnitude 3 or more happens in your country. Each event only once, nothing else. So you learn in time, without opening the app.	Meteo Alarm може да вас обавести и кад је затворен: кад киша или снег почне или ће почети у наредном сату, кад се изда метеоролошко упозорење за ваше место и кад се у вашој земљи догоди земљотрес магнитуде 3 или више. Сваки догађај само једном, ништа друго. Тако сазнате на време, без отварања апликације.
 The phone does not let the app notify, so turn on the notifications of Meteo Alarm in the phone's settings.	Телефон не дозвољава апликацији да обавештава, па укључите обавештења за Meteo Alarm у подешавањима телефона.
 You can turn them off anytime in ⚙︎ › Notifications. If you say no, the app asks again only after an update.	Можете их искључити кад год хоћете у ⚙︎ › Обавештења. Ако одбијете, апликација поново пита тек после ажурирања.
-Notifications	Обавештења
+Notifications	Обавест.
 Notifications ON	Обавештења УКЉ.
 Notifications OFF	Обавештења ИСКЉ.
 Without location access, choose the town from the list.	Без приступа локацији изаберите место са листе.
@@ -214,7 +214,7 @@ Do not light fires outdoors.	Не палите ватру на отворено�
 H	Ч
 MOON	МЕСЕЦ
 HUMIDITY	ВЛАЖНОСТ
-AIR QUALITY	КВАЛИТЕТ ВАЗДУХА
+AIR QUALITY	ВАЗДУХ
 PRESSURE	ПРИТИСАК
 WIND	ВЕТАР
 VISIBILITY	ВИДЉИВОСТ
@@ -265,7 +265,7 @@ SNOW	СНЕГ
 PRECIPITATION	ПАДАВИНЕ
 snow	снег
 rain	киша
-no precipitation	без падавина
+no precipitation	без кише
 SUN	СУНЦЕ
 UV INDEX	УВ ИНДЕКС
 POLLEN	ПОЛЕН
@@ -275,7 +275,7 @@ Very high	Веома висок
 Extreme	Екстреман
 no pollen	нема полена
 no data	нема података
-No precipitation	Без падавина
+No precipitation	без кише
 alder	јова
 birch	бреза
 olive	маслина
@@ -283,8 +283,8 @@ grasses	траве
 mugwort	пелин
 ragweed	амброзија
 Clear	Ведро
-Mostly clear	Претежно ведро
-Partly cloudy	Делимично облачно
+Mostly clear	Скоро ведро
+Partly cloudy	Делим. облачно
 Overcast	Облачно
 Fog	Магла
 Drizzle	Росуља
@@ -594,7 +594,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (прогноза)
  after day 7	 после 7. дана
 16 DAYS	16 ДАНА
-7 days: rain − evaporation	7 дана: киша − испаравање
+7 days: rain − evaporation	7 дана: киша − испар.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	После Воде у земљишту: ПРСКАЊЕ (ветар, киша, врућина), БИЛАНС ВОДЕ (киша минус испаравање, 7 дана), ОЛУЈЕ, ТОПЛОТНЕ СУМЕ, 16 ДАНА. Додир објашњава свако.
 By week	По недељама
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE је енергија коју олуја може да узме из ваздуха: испод 300 J/kg ниска, 300–1000 умерена, 1000–2500 висока, изнад тога веома висока.
@@ -734,7 +734,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Да
 Parcel · 	Парцела · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Статистика · PDF: горе поља за сада и за период у једном реду који клизи у страну; испод наредних 12 сати и дан по дан (померају се). ⚙︎ поред дана бира период; дугме PDF чува поља и табеле.
-Screen on	Екран укључен
+Screen on	Екран укљ.
 Automatic location	Аутоматска локација
 Boxes in ⚙︎	Поља у ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Поље са X: функција је укључена; празно: искључена. Додир је мења и порука то каже.
@@ -803,8 +803,8 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Прогноза за овај сат у месту.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Прогноза за дан у месту: највиша и најнижа температура, време и вероватноћа кише.
 Direction	Смер
-Latitude	Географска ширина
-Longitude	Географска дужина
+Latitude	Ширина
+Longitude	Дужина
 Place	Место
 GPS accuracy	Тачност GPS
 the town (no GPS fix)	место (без GPS)
@@ -816,7 +816,7 @@ Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compa
 Big compass	Велики компас
 Show the weather	Приказ времена
 Daily forecast	Дневна прогноза
-Hourly forecast	Прогноза по сатима
+Hourly forecast	По сатима
  · list	 · листа
 you are here	овде сте
 GPS position	GPS положај
@@ -1054,7 +1054,7 @@ East	Исток
 South	Југ
 West	Запад
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card shows its points, Show opens it on the main screen. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: where you are (GPS) or a tap on the map, then the name; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Парцеле: мапа са картицама парцела (усправно ред доле, положено колона десно); додир картице показује њене тачке, Прикажи је отвара на главном екрану. Додир чиоде зумира мапу на парцелу и показује њено име; други додир показује њене тачке. ＋ додаје парцелу: где си (GPS) или додир мапе, затим име; у сателитском приказу њена 4 угла налазе се на слици и померају прстом; + Тачка додаје једну (до 7), Круг их равномерно распоређује по кругу, дуги притисак брише једну; Сачувај и ✕ стоје изнад оквира. На картици: оловка уређује, стубићи отварају њену Статистику · PDF, звонце укључује или искључује њена обавештења, корпа је брише. Чува се само на овом телефону.
-Statistics	Статистика
+Statistics	Статист.
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card zooms the map on the parcel and shows its points, Statistics opens its statistics. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: the pin starts in the middle of the map (the GPS button moves it where you are) and a tap on the map moves it; the name goes on top; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Парцеле: мапа са картицама парцела (усправно ред доле, положено колона десно); додир картице зумира мапу на парцелу и показује њене тачке, Статистика отвара њену статистику. Додир чиоде зумира мапу на парцелу и показује њено име; други додир показује њене тачке. ＋ додаје парцелу: чиода почиње у средини мапе (дугме GPS је премешта где си), а додир мапе је помера; име је горе; у сателитском приказу њена 4 угла налазе се на слици и померају прстом; + Тачка додаје једну (до 7), Круг их равномерно распоређује по кругу, дуги притисак брише једну; Сачувај и ✕ стоје изнад оквира. На картици: оловка уређује, стубићи отварају њену Статистику · PDF, звонце укључује или искључује њена обавештења, корпа је брише. Чува се само на овом телефону.
 # v2.001
  Anti-drift nozzles.	 Млазнице против заношења.
@@ -1149,15 +1149,15 @@ GDD since 	GDD од
 Good spray hours in 72 h	Добри сати за прскање за 72 h
 Ground frost	Приземни мраз
 Ground frost 	Приземни мраз 
-Growing degree days (GDD)	Степен-дани раста (GDD)
+Growing degree days (GDD)	Степен-дани (GDD)
 Growth	Раст
 Gusts 	Удари 
 HIGH RISK	ВИСОК РИЗИК
-Hard frost days	Дани јаког мраза
+Hard frost days	Дани мраза
 Harvest	Жетва
 Heading	Класање
 Heat 	Врућина 
-Heat stress	Топлотни стрес
+Heat stress	Врућина
 High risk of 	Висок ризик: 
 History and forecast	Историја и прогноза
 Hoarfrost	Иње
@@ -1193,7 +1193,7 @@ Nothing to do.	Нема посла.
 OPTIMAL	ОПТИМАЛНО
 OUT OF SEASON	ВАН СЕЗОНЕ
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	На мапи се углови померају прстом; + Тачка, Круг и дуги притисак раде и тамо. Време се узима из центра парцеле.
-Operational	Оперативно
+Operational	Радно
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Оперативно: прозор прскања сат по сат (зелено, жуто, црвено; број је ΔT); додир сата показује његове вредности. Delta-T, ветар и удари, мокар лист.
 Optimal	Оптимално
 Orchard / vine	Воћњак / виноград
@@ -1206,7 +1206,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	За�
 RH	РВ
 RH 	РВ 
 Rain 	Киша 
-Rain 7 days	Киша 7 дана
+Rain 7 days	Киша 7 д
 Rain 7 days / 28 days	Киша 7 дана / 28 дана
 Rain now or soon: it washes the treatment off.	Киша сада или ускоро: спира третман.
 Right for 	Погодно за 
@@ -1260,10 +1260,10 @@ Too much wind (drift).	Превише ветра (заношење).
 Updated 	Ажурирано 
 Vegetables	Поврће
 Veraison	Шарак
-Vs. last year	У односу на прошлу годину
+Vs. last year	Против прошле
 Wait	Чекај
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Пратите парцелу; третман може бити потребан ако влага потраје.
-Water & Soil	Вода и земљиште
+Water & Soil	Вода, земљ.
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Вода и земљиште: киша и испаравање (ET₀) за 7 дана и биланс; графикон прошлости и наредних 7 дана; земљиште на 6 и 18 cm, влажност површине, машине на пољу.
 Wet leaf	Мокар лист
 Wet leaf hours	Сати мокрог листа
@@ -1813,7 +1813,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	У mm на сат, сада и у наредна 2 сата; сиво када на мапи не пада киша.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Дугмад у ⚙︎, 2 у реду: енглески и језик земље; Остали језици: остали језици земље, велики језици ЕУ, румунски и језик телефона.
 In the US only English and Spanish.	У САД само енглески и шпански.
-Weather decoration	Украс према времену
+Weather decoration	Украс по времену
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На позадини виџета, према тренутном времену: снег на ивици, леденице, магла, иње, киша, олуја, ветар, врућина или сунце. Непомичан, црта се при сваком освежавању; прекидач у подешавањима виџета.
 Tap on the widget	Додир виџета
 In the widget's settings: opens the app, updates the weather or opens the compass.	У подешавањима виџета: отвара апликацију, освежава време или отвара компас.
@@ -1863,7 +1863,7 @@ Biometeo (for guidance)	Биометео (оквирно)
 Weather map: centred on your position; tap to centre on the town	Временска мапа: центрирана на ваш положај; додирните да центрирате на место
 Weather map: centre on my position	Временска мапа: центрирај на мој положај
 , no snow near now	, сада нема снега у близини
-no rain	без кише
+no rain	суво
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Време слоја и опсег на карти, уоквирен на траци боја.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Лебди изнад странице, десно: усправно испод реда места, поред упозорења; положено испод сата.
@@ -1889,7 +1889,7 @@ Map layers	Слојеви мапе
 View	Приказ
 Weather layer	Временски слој
 Play the hours	Пусти сате
-Update mode	Режим ажурирања
+Update mode	Ажурирање
 From Downloads	Из Преузимања
 From the app	Из апликације
 Turn on	Укључи
@@ -2049,13 +2049,13 @@ Location, Notifications and Run in the background on one page, each with Allow.	
 On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	На страници Парцеле дугме ⇄ горе: преноси твоја места, омиљене, парцеле (са историјом култура) и подешавања на други уређај преко датотеке.
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Можеш да извезеш подешавања апликације (места, омиљене, парцеле и подешавања, све што си подесио на једном уређају) и лако их увезеш на други Android уређај или кад пређеш на нови телефон: ⚙︎ › Парцеле › ⇄ Извоз / Увоз.
 Area from the corners	Површина из углова
-Declared area	Пријављена површина
+Declared area	Пријављ. површина
 ha, optional	ha, опционо
 Declared area, hectares	Пријављена површина, хектари
 The statistics use the declared area when there is one.	Статистика користи пријављену површину када постоји.
 Split	Подела
-Not split	Није подељена
-one crop on the whole parcel	једна култура на целој парцели
+Not split	Цела
+one crop on the whole parcel	једна култура
 Put the parcel's corners on the map first.	Прво постави углове парцеле на мапу.
 Join back	Поново споји
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Промена културе или датума сетве уписује се у историју парцеле; ранији подаци остају тамо.
@@ -2360,7 +2360,7 @@ Delete the place	Obriši mesto
 Delete the place?	Obrisati mesto?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Sačuvano mesto se briše korpom, nakon pitanja. Spiskovi mesta sami se ažuriraju sa GitHuba.
 Town lists	Спискови места
-Check, add and delete the lists of countries	Провери, додај и обриши спискове земаља
+Check, add and delete the lists of countries	Спискови земаља: провера, додавање, брисање
 Checked and saved on the phone	Проверено и сачувано на телефону
 Delete the list: 	Обриши списак: 
 Check now	Провери сада
@@ -2529,7 +2529,7 @@ Spray good {1}	Добро за прскање {1}
 Spray only with care {1}	Прскати само опрезно {1}
 high {1} risk	{1}: висок ризик
 medium {1} risk	{1}: средњи ризик
-fungal disease	гљивичне болести
+fungal disease	Гљиве
 water OK	воде довољно
 slight water deficit	благи мањак воде
 water deficit, irrigate	мањак воде, наводњавајте

@@ -327,13 +327,13 @@ grasses	heinät
 mugwort	pujo
 ragweed	tuoksukki
 Clear	Selkeää
-Mostly clear	Enimmäkseen selkeää
+Mostly clear	Melko selkeää
 Partly cloudy	Puolipilvistä
 Overcast	Pilvistä
 Fog	Sumua
 Drizzle	Tihkua
 Freezing drizzle	Jäätävää tihkua
-Light rain	Heikkoa sadetta
+Light rain	Heikko sade
 Heavy rain	Voimakasta sadetta
 Freezing rain	Jäätävää sadetta
 Light snow	Heikkoa lumisadetta
@@ -697,7 +697,7 @@ highest at 	korkein klo
 last 	viimeiset 
 next 24 h	seur. 24 h
 not in 24 h	ei 24 h:ssa
-similar	samanlaista
+similar	sama
 too hot	liian kuuma
 too little wind	liian vähän tuulta
 too much wind	liian paljon tuulta
@@ -869,13 +869,13 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Tämän tunnin ennuste paikkakunnalla.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Päivän ennuste paikkakunnalla: ylin ja alin lämpötila, sää ja sateen todennäköisyys.
 Direction	Suunta
-Latitude	Leveysaste
+Latitude	Leveys
 Longitude	Pituusaste
 Place	Paikka
 GPS accuracy	GPS-tarkkuus
 the town (no GPS fix)	paikkakunta (ei GPS:ää)
 NEARBY TOWNS	LÄHIMMÄT PAIKKAKUNNAT
-Towns	Paikkakunnat
+Towns	Paikat
 Share the coordinates	Jaa koordinaatit
 In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.	Teeman väreissä; kaikki liikkuvat 3 sekuntia näytön avautuessa, jokaisen päivityksen jälkeen tai sään muuttuessa, myös widgeteissä.
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Aurinko / Kuu, UV, Siitepöly, Kosteus, Ilmanlaatu, Paine, Tuuli, Näkyvyys, Kompassi. Napautus mihin tahansa ruutuun (myös tunteihin ja päiviin) näyttää arvon ylhäällä ja selitykset sen alla.
@@ -1213,13 +1213,13 @@ GDD base 	GDD-perusta
 GDD on the same date	GDD samana päivänä
 GDD since 	GDD alkaen 
 Good spray hours in 72 h	Hyvät ruiskutustunnit 72 h:ssa
-Ground frost	Maanpintahalla
+Ground frost	Maanpinta
 Ground frost 	Maanpintahalla 
 Growing degree days (GDD)	Lämpösumma (GDD)
 Growth	Kasvu
 Gusts 	Puuskat 
 HIGH RISK	KORKEA RISKI
-Hard frost days	Kovan pakkasen päivät
+Hard frost days	Pakkaspäivät
 Harvest	Sadonkorjuu
 Heading	Tähkälle tulo
 Heat 	Helle 
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Suoja
 RH	RH
 RH 	RH 
 Rain 	Sade 
-Rain 7 days	Sade 7 päivää
+Rain 7 days	Sade 7 pv
 Rain 7 days / 28 days	Sade 7 päivää / 28 päivää
 Rain now or soon: it washes the treatment off.	Sadetta nyt tai pian: se huuhtoo käsittelyn pois.
 Right for 	Sopivat kuukaudelle: 
@@ -1433,7 +1433,7 @@ regrowth	uusi kasvu
 # v2.010
 At the threshold: sowing can start if the next days stay warm.	Kynnyksellä: kylvää voi, jos seuraavat päivät pysyvät lämpiminä.
 Balance of the day	Päivän tase
-Clock while charging	Kello latauksen aikana
+Clock while charging	Kello ladatessa
 Degree days add up the warmth above the crop's base temperature; the stages follow them.	Lämpösumma laskee yhteen lämmön viljelykasvin peruslämpötilan yläpuolella; kasvuvaiheet seuraavat sitä.
 Drop drying (ΔT) now	Pisaroiden kuivuminen (ΔT) nyt
 Drop drying (ΔT) over 10.5 °C: the drops dry in the air.	Pisaroiden kuivuminen (ΔT) yli 10,5 °C: pisarat kuivuvat ilmassa.
@@ -1622,7 +1622,7 @@ satellite or map, rain radar	satelliitti tai kartta, sadetutka
 settings	asetukset
 theme, colours, icons, language, text size, units	teema, värit, kuvakkeet, kieli, tekstin koko, yksiköt
 today, 	tänään, 
-towns	paikkakunnat
+towns	Paikat
 widgets	widgetit
 yesterday, 	eilen, 
 Export: switches choose what goes into the file; ▾ opens the towns and the parcels to tick them one by one. Import shows what the file holds.	Vienti: kytkimet valitsevat, mitä tiedostoon tulee; ▾ avaa paikkakunnat ja lohkot, jotta voit valita ne yksitellen. Tuonti näyttää, mitä tiedostossa on.
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	Millimetreinä tunnissa, nyt ja seuraavan 2 tunnin aikana; harmaa, kun kartalla ei sada.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Painikkeet kohdassa ⚙︎, 2 rivillä: englanti ja maan kieli; Muut kielet: maan muut kielet, suuret EU-kielet, romania ja puhelimen kieli.
 In the US only English and Spanish.	Yhdysvalloissa vain englanti ja espanja.
-Weather decoration	Sään mukainen koriste
+Weather decoration	Sääkoriste
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Widgetin taustalla nykyisen sään mukaan: lunta reunalla, jääpuikkoja, sumua, kuuraa, sadetta, ukkosta, tuulta, helle tai aurinko. Liikkumaton, piirretään jokaisella päivityksellä; kytkin widgetin asetuksissa.
 Tap on the widget	Widgetin napautus
 In the widget's settings: opens the app, updates the weather or opens the compass.	Widgetin asetuksissa: avaa sovelluksen, päivittää sään tai avaa kompassin.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (suuntaa antava)
 Weather map: centred on your position; tap to centre on the town	Sääkartta: keskitetty sijaintiisi; napauta keskittääksesi paikkakuntaan
 Weather map: centre on my position	Sääkartta: keskitä sijaintiini
 , no snow near now	, nyt ei lunta lähellä
-no rain	ei sadetta
+no rain	kuivaa
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Tason kellonaika ja kartan vaihteluväli kehystettynä väripalkkiin.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Leijuu sivun päällä oikealla: pystyssä paikkojen rivin alla varoitusten vieressä; vaakatasossa kellon alla.

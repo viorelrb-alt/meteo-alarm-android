@@ -247,8 +247,8 @@ Dress warmly and limit time outdoors.	Öltözz melegen, és légy minél keveseb
 Do not light fires outdoors.	Ne gyújts tüzet a szabadban.
 H	Ó
 MOON	HOLD
-HUMIDITY	PÁRATARTALOM
-AIR QUALITY	LEVEGŐMINŐSÉG
+HUMIDITY	PÁRA
+AIR QUALITY	LEVEGŐ
 PRESSURE	LÉGNYOMÁS
 WIND	SZÉL
 VISIBILITY	LÁTÓTÁVOLSÁG
@@ -299,7 +299,7 @@ SNOW	HÓ
 PRECIPITATION	CSAPADÉK
 snow	hó
 rain	eső
-no precipitation	nincs csapadék
+no precipitation	nincs eső
 SUN	NAP
 UV INDEX	UV-INDEX
 POLLEN	POLLEN
@@ -309,7 +309,7 @@ Very high	Nagyon magas
 Extreme	Szélsőséges
 no pollen	nincs pollen
 no data	nincs adat
-No precipitation	Nincs csapadék
+No precipitation	nincs eső
 SNOW ICE	HÓ, JEGESEDÉS
 THUNDERSTORM	ZIVATAR
 FOG	KÖD
@@ -327,7 +327,7 @@ grasses	fűfélék
 mugwort	üröm
 ragweed	parlagfű
 Clear	Derült
-Mostly clear	Többnyire derült
+Mostly clear	Derült
 Partly cloudy	Részben felhős
 Overcast	Borult
 Fog	Köd
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Igen
 Parcel · 	Parcella · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statisztika · PDF: fent a mostani és az időszak dobozai egy oldalra csúsztatható sorban; alattuk a következő 12 óra és napról napra (görgethetők). A napok melletti ⚙︎ választja az időszakot; a PDF gomb menti a dobozokat és a táblázatokat.
-Screen on	Képernyő bekapcsolva
+Screen on	Képernyő be
 Automatic location	Automatikus helymeghatározás
 Boxes in ⚙︎	Négyzetek a ⚙︎ menüben
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	X-es négyzet: a funkció be van kapcsolva; üres: ki. Koppintásra vált, és egy üzenet jelzi.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	A gazdaadatok (óránkénti szél, páratartalom, talaj) csak az Open-Meteótól jönnek, amely most nem válaszol. Amikor a hozzáférés visszatér, az alkalmazás magától letölti őket.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Az utolsó 24 óra adatai töltődnek; koppints újra egy pillanat múlva. Ha az Open-Meteo nem válaszol, később maguktól megjönnek.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Eső vagy hó a következő órában, 20 óra után holnapi eső vagy hó, új figyelmeztetések és földrengések, mindegyik csak egyszer.
-Auto location	Auto helymeghatározás
+Auto location	Auto hely
 Select notification	Értesítés kiválasztása
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	A Meteo Alarm nem telepíthet frissítéseket. Koppints a Beállítások megnyitása gombra, kapcsold be az Engedélyezés ebből a forrásból lehetőséget, majd térj vissza és koppints újra a Frissítés gombra.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: az Auto Blockernek kikapcsolva kell lennie, különben a telefon elutasítja a frissítést. Az alkalmazás nem látja, hogy be van-e kapcsolva. Koppints a Beállítások gombra az oldala megnyitásához, kapcsold ki, térj vissza és koppints a Folytatás gombra. A frissítés után visszakapcsolhatod.
@@ -875,14 +875,14 @@ Place	Hely
 GPS accuracy	GPS pontosság
 the town (no GPS fix)	a település (GPS nélkül)
 NEARBY TOWNS	KÖZELI TELEPÜLÉSEK
-Towns	Települések
+Towns	Helyek
 Share the coordinates	Koordináták megosztása
 In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.	A téma színeiben; mind mozog 3 másodpercig a képernyő megnyitásakor, minden frissítés után vagy időváltozáskor, a widgeteken is.
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Nap / Hold, UV, Pollen, Páratartalom, Levegőminőség, Légnyomás, Szél, Látótávolság, Iránytű. Bármely mező megérintése (az óráké és napoké is) felül az értéket, alatta a magyarázatot mutatja.
 Big compass	Nagy iránytű
 Show the weather	Időjárás megjelenítése
 Daily forecast	Napi előrejelzés
-Hourly forecast	Óránkénti előrejelzés
+Hourly forecast	Óránként
  · list	 · lista
 you are here	itt vagy
 GPS position	GPS-pozíció
@@ -1013,7 +1013,7 @@ Full Moon	Telihold
 Waning gibbous	Fogyó hold
 Last quarter	Utolsó negyed
 Waning crescent	Fogyó sarló
-Screen off	Kikapcsolt képernyő
+Screen off	Képernyő ki
 With the phone's screen off, the app's windows close after 3 seconds and the app after 10.	Kikapcsolt képernyőnél az alkalmazás ablakai 3 másodperc, maga az alkalmazás 10 másodperc után bezárul.
 NEXT HOURS	KÖVETKEZŐ ÓRÁK
 FIVE-DAY FORECAST	ÖTNAPOS ELŐREJELZÉS
@@ -1199,7 +1199,7 @@ Delta-T now	Delta-T most
 Delta-T over 10 °C: the drops dry in the air.	Delta-T 10 °C fölött: a cseppek a levegőben kiszáradnak.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T 2 °C alatt: a cseppek nem száradnak és elsodródnak.
 Earthquake	Földrengés
-Edit parcel	Parcella szerkesztése
+Edit parcel	Parcella szerk.
 Emergence	Kelés
 Estimated stage	Becsült fázis
 Evaporation	Párolgás
@@ -1210,22 +1210,22 @@ Frost	Fagy
 Fruit set	Terméskötődés
 Fungal diseases	Gombás betegségek
 GDD base 	GDD alap 
-GDD on the same date	GDD ugyanazon a napon
+GDD on the same date	GDD azonos napon
 GDD since 	GDD ettől: 
 Good spray hours in 72 h	Jó permetezési órák 72 h alatt
-Ground frost	Talajmenti fagy
+Ground frost	Talajfagy
 Ground frost 	Talajmenti fagy 
 Growing degree days (GDD)	Hőösszeg (GDD)
 Growth	Növekedés
 Gusts 	Széllökések 
 HIGH RISK	MAGAS KOCKÁZAT
-Hard frost days	Erős fagyos napok
+Hard frost days	Fagyos napok
 Harvest	Betakarítás
 Heading	Kalászolás
 Heat 	Hőség 
 Heat stress	Hőstressz
 High risk of 	Magas kockázat: 
-History and forecast	Előzmények és előrejelzés
+History and forecast	Előzmény, előrejelzés
 Hoarfrost	Dér
 Hottest hour	Legmelegebb óra
 Hour 	Óra 
@@ -1278,7 +1278,7 @@ Rain now or soon: it washes the treatment off.	Eső most vagy hamarosan: lemossa
 Right for 	Megfelelő ekkor: 
 Right now	Most megfelelő
 Ripening	Érés
-Risks	Kockázatok
+Risks	Kockázat
 Risks 72 h	Kockázatok 72 h
 Risks 72 h: fungal diseases, ground frost, heat stress, wind and hail; a tap on a card explains it and says what to do. Under them: what comes next.	Kockázatok 72 h: gombás betegségek, talajmenti fagy, hőstressz, szél és jégeső; egy kártya érintése elmagyarázza és megmondja, mit tegyél. Alattuk: ami jön.
 Save and ✕, above the new parcel's box, keep it or close the box.	A Mentés és a ✕ az új parcella doboza fölött elmenti azt vagy bezárja a dobozt.
@@ -1326,7 +1326,7 @@ Too much wind (drift).	Túl erős szél (elsodródás).
 Updated 	Frissítve 
 Vegetables	Zöldségek
 Veraison	Zsendülés
-Vs. last year	Tavalyhoz képest
+Vs. last year	Vs tavaly
 Wait	Várj
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Figyeld a parcellát; kezelés kellhet, ha a nedvesség tartós.
 Water & Soil	Víz és talaj
@@ -1483,7 +1483,7 @@ Tap a value and type another; the map follows.	Érints meg egy értéket, és í
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	A ceruza szerkeszti a parcellát: név, vetés dátuma, terület, kultúra; minden pont GPS-koordinátája beírható vagy a térképen mozgatható; a műholdas nézet mutatja a parcellát.
 They open in the main screen: in portrait under the status card, in landscape at the left. ‹ closes them; another parcel's tab keeps them, with its data. On top: 4 tabs and PDF · CSV.	A főképernyőn nyílnak meg: álló helyzetben az operatív állapot alatt, fekvőben balra. A ‹ bezárja őket; egy másik parcella füle megtartja őket, annak adataival. Fent: 4 fül és PDF · CSV.
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days: drag the indicator to a day, its values show under the chart, after 10 s it goes back to today; soil at 6 and 18 cm, surface moisture, machinery on the field.	Víz és talaj: 7 nap eső és párolgás (ET₀) és a mérleg; a múlt és a következő 7 nap grafikonja: húzd a jelzőt egy napra, értékei a grafikon alatt jelennek meg, 10 mp után visszatér a mai naphoz; talaj 6 és 18 cm-en, felszíni nedvesség, gépekkel való bejárhatóság.
-in the order on the map	a térkép szerinti sorrendben
+in the order on the map	a térkép sorrendjében
 in {1} days	{1} nap múlva
 satellite · tap to change	műhold · érintsd meg a módosításhoz
 tomorrow	holnap
@@ -1622,7 +1622,7 @@ satellite or map, rain radar	műhold vagy térkép, csapadékradar
 settings	beállítások
 theme, colours, icons, language, text size, units	téma, színek, ikonok, nyelv, betűméret, mértékegységek
 today, 	ma, 
-towns	települések
+towns	Helyek
 widgets	widgetek
 yesterday, 	tegnap, 
 Export: switches choose what goes into the file; ▾ opens the towns and the parcels to tick them one by one. Import shows what the file holds.	Exportálás: kapcsolókkal választod ki, mi kerüljön a fájlba; a ▾ megnyitja a településeket és parcellákat, hogy egyenként bejelöld őket. Az Importálás megmutatja, mi van a fájlban.
@@ -1675,7 +1675,7 @@ Three rows: first the towns with a full star (they have a main screen, in the sc
 Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).	Az app új verziója is, ha van (frissítés után 2 hétig naponta ellenőrzi, utána 7 naponta).
 Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.	Minden fajtának saját csatornája van a telefon beállításaiban (Időjárási figyelmeztetések, Eső, hó és információk, Földrengések, Gazda mód: parcellák, App-frissítések), így egyet kikapcsolhatsz, a többit megtartva.
 Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.	Új verziót keres a GitHubon, a beleegyezéseddel. Az app magától is ellenőriz frissítés után 2 hétig naponta, utána 7 naponta; az új verzió dobozként jelenik meg a ⚙︎ tetején, koppintásra indul a letöltés.
-Select towns	Települések kijelölése
+Select towns	Települések választása
 selected	kijelölve
 Select all	Összes kijelölése
 ticked	bejelölve
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (tájékoztató)
 Weather map: centred on your position; tap to centre on the town	Időjárási térkép: a pozíciódra igazítva; koppints, hogy a településre igazítsa
 Weather map: centre on my position	Időjárási térkép: igazítás a pozíciómra
 , no snow near now	, most nincs hó a közelben
-no rain	nincs eső
+no rain	száraz
 mm/h	mm/óra
 The layer's time and the range on the map, framed on the colour bar.	A réteg időpontja és a térképen látható tartomány, keretben a színsávon.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Az oldal fölött lebeg, jobbra: állóban a települések sora alatt, a figyelmeztetések mellett; fekvőben az óra alatt.
@@ -2120,8 +2120,8 @@ ha, optional	ha, nem kötelező
 Declared area, hectares	Bejelentett terület, hektár
 The statistics use the declared area when there is one.	A statisztika a bejelentett területet használja, ha van.
 Split	Felosztás
-Not split	Nincs felosztva
-one crop on the whole parcel	egy kultúra az egész parcellán
+Not split	Egész
+one crop on the whole parcel	egy kultúra
 Put the parcel's corners on the map first.	Előbb tedd fel a parcella sarkait a térképre.
 Join back	Újraegyesítés
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	A kultúra vagy a vetési dátum változása bekerül a parcella előzményeibe; a korábbi adatok ott maradnak.
@@ -2426,7 +2426,7 @@ Delete the place	Hely törlése
 Delete the place?	Törli a helyet?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	A mentett helyet a kuka törli, egy kérdés után. A helységlisták maguktól frissülnek a GitHubról.
 Town lists	Helységlisták
-Check, add and delete the lists of countries	Országlisták ellenőrzése, hozzáadása és törlése
+Check, add and delete the lists of countries	Országlisták: ellenőrzés, hozzáadás, törlés
 Checked and saved on the phone	Ellenőrizve és elmentve a telefonon
 Delete the list: 	Lista törlése: 
 Check now	Ellenőrzés most
@@ -2485,7 +2485,7 @@ Delete the trail?	Törlöd a nyomvonalat?
 For addresses and streets use Google Maps. This is only an emergency help.	Címekhez és utcákhoz használd a Google Térképet. Itt csak vészhelyzeti segítség van.
 It seems you left the trail · reading the GPS again (%s of %s)	Úgy tűnik, elhagytad a nyomvonalat · újra olvasom a GPS-t (%s / %s)
 Last point %s. No points were saved while the navigation was off (dotted line).	Utolsó pont: %s. Amíg a navigáció le volt állítva, nem mentettem pontokat (szaggatott vonal).
-My trail	Az én nyomvonalam
+My trail	Nyomvonalam
 My trail · %s points	Az én nyomvonalam · %s pont
 My trail · none yet	Az én nyomvonalam · még nincs
 Navigation to the nearest town	Navigáció a legközelebbi településre
@@ -2520,7 +2520,7 @@ The trail is kept on the phone.	A nyomvonal a telefonon marad.
 Checking your position…	A helyzeted ellenőrzése…
 BACK TO 	VISSZA IDE: 
 CHECKING YOUR POSITION	A HELYZETED ELLENŐRZÉSE
-MY TRAIL	AZ ÉN NYOMVONALAM
+MY TRAIL	NYOMVONALAM
 NAVIGATION STOPPED	A NAVIGÁCIÓ LEÁLLT
 TARGET · YOUR TRAIL	CÉL · A NYOMVONALAD
 YOU ARE BACK AT 	VISSZAÉRTÉL IDE: 
@@ -2595,7 +2595,7 @@ Spray good {1}	Jó permetezés {1}
 Spray only with care {1}	Csak óvatosan permetezzen {1}
 high {1} risk	{1}: nagy kockázat
 medium {1} risk	{1}: közepes kockázat
-fungal disease	gombás betegségek
+fungal disease	Gombák
 water OK	elég a víz
 slight water deficit	enyhe vízhiány
 water deficit, irrigate	vízhiány, öntözzön

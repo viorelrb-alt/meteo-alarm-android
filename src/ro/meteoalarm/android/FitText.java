@@ -81,6 +81,8 @@ class FitText extends TextView {
 		if (base > 0 && avail > 0 && MeasureSpec.getMode(wSpec) != MeasureSpec.UNSPECIFIED) {
 			float sz = sizeFor(avail);
 			if (Math.abs(getTextSize() - sz) > 0.3f) super.setTextSize(TypedValue.COMPLEX_UNIT_PX, sz);
+			// v3.021.01: when even the smallest size does not fit (large text, a long word), the end is cut with "…", not drawn over the edge.
+			setEllipsize(fits(sz, avail) ? null : android.text.TextUtils.TruncateAt.END);
 		}
 		super.onMeasure(wSpec, hSpec);
 	}

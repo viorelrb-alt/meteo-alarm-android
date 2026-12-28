@@ -31,7 +31,7 @@ Not now	Не сейчас
 Meteo Alarm can tell you, also while it is closed: when rain or snow starts or will start within the hour, when a weather warning is issued for your town, and when an earthquake of magnitude 3 or more happens in your country. Each event only once, nothing else. So you learn in time, without opening the app.	Meteo Alarm может сообщать и в закрытом виде: когда начинается дождь или снег или начнётся в течение часа, когда для вашего пункта выпущено метеопредупреждение и когда в вашей стране происходит землетрясение магнитудой 3 и более. Каждое событие только один раз, ничего больше. Так вы узнаете вовремя, не открывая приложение.
 The phone does not let the app notify, so turn on the notifications of Meteo Alarm in the phone's settings.	Телефон не разрешает приложению уведомлять, поэтому включите уведомления Meteo Alarm в настройках телефона.
 You can turn them off anytime in ⚙︎ › Notifications. If you say no, the app asks again only after an update.	Их можно выключить в любое время в ⚙︎ › Уведомления. Если откажете, приложение спросит снова только после обновления.
-Notifications	Уведомления
+Notifications	Уведомл.
 Notifications ON	Уведомления ВКЛ
 Notifications OFF	Уведомления ВЫКЛ
 Without location access, choose the town from the list.	Без доступа к местоположению выберите пункт из списка.
@@ -74,7 +74,7 @@ While charging at night, the screen shows a big dim clock	При зарядке 
 Night clock off	Ночные часы выключены
 Light	Светлая
 Dark	Тёмная
-Automatic	Автоматически
+Automatic	Авто
 Last 7 days · 	Последние 7 дней · 
 Downloading from EMSC…	Загрузка с EMSC…
 The list could not be downloaded. Is the internet on?	Не удалось загрузить список. Интернет включён?
@@ -214,7 +214,7 @@ Do not light fires outdoors.	Не разводите огонь на откры�
 H	Ч
 MOON	ЛУНА
 HUMIDITY	ВЛАЖНОСТЬ
-AIR QUALITY	КАЧЕСТВО ВОЗДУХА
+AIR QUALITY	ВОЗДУХ
 PRESSURE	ДАВЛЕНИЕ
 WIND	ВЕТЕР
 VISIBILITY	ВИДИМОСТЬ
@@ -265,7 +265,7 @@ SNOW	СНЕГ
 PRECIPITATION	ОСАДКИ
 snow	снег
 rain	дождь
-no precipitation	без осадков
+no precipitation	сухо
 SUN	СОЛНЦЕ
 UV INDEX	УФ-ИНДЕКС
 POLLEN	ПЫЛЬЦА
@@ -275,7 +275,7 @@ Very high	Очень высокий
 Extreme	Экстремальный
 no pollen	нет пыльцы
 no data	нет данных
-No precipitation	Без осадков
+No precipitation	сухо
 alder	ольха
 birch	берёза
 olive	олива
@@ -283,13 +283,13 @@ grasses	злаки
 mugwort	полынь
 ragweed	амброзия
 Clear	Ясно
-Mostly clear	Преимущественно ясно
-Partly cloudy	Переменная облачность
+Mostly clear	Почти ясно
+Partly cloudy	Облачно
 Overcast	Пасмурно
 Fog	Туман
 Drizzle	Морось
 Freezing drizzle	Ледяная морось
-Light rain	Небольшой дождь
+Light rain	Слабый дождь
 Heavy rain	Сильный дождь
 Freezing rain	Ледяной дождь
 Light snow	Небольшой снег
@@ -487,7 +487,7 @@ Near 	Рядом с
 Alerts, rename, delete	Сигналы, переименовать, удалить
 Main screens	Главные экраны
 AIR	ВОЗДУХ
-DIRECTION	НАПРАВЛЕНИЕ
+DIRECTION	КУРС
 SOIL	ПОЧВА
 SOIL TEMP.	ТЕМП. ПОЧВЫ
 Now: 	Сейчас: 
@@ -594,7 +594,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (прогноз)
  after day 7	 после 7-го дня
 16 DAYS	16 ДНЕЙ
-7 days: rain − evaporation	7 дней: дождь − испарение
+7 days: rain − evaporation	7 дн.: дождь − испар.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	После «Вода в почве»: ОПРЫСКИВАНИЕ (ветер, дождь, жара), ВОДНЫЙ БАЛАНС (дождь минус испарение, 7 дней), ГРОЗЫ, СУММА ТЕМПЕРАТУР, 16 ДНЕЙ. Касание объясняет каждое.
 By week	По неделям
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE — энергия, которую гроза может взять из воздуха: ниже 300 J/kg низкая, 300–1000 умеренная, 1000–2500 высокая, выше — очень высокая.
@@ -634,7 +634,7 @@ not in 24 h	не в 24 ч
 similar	так же
 too hot	слишком жарко
 too little wind	слишком слабый ветер
-too much wind	слишком сильный ветер
+too much wind	сильный ветер
 very high	очень высокий
 warmer	теплее
 A clear, calm night with 3° or less: frost can form and burn tender plants.	Ясная тихая ночь с 3° и ниже: может выпасть иней, который обжигает нежные растения.
@@ -734,7 +734,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Да
 Parcel · 	Участок · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Статистика · PDF: вверху ячейки «сейчас» и периода в одном ряду, который сдвигается вбок; под ними ближайшие 12 часов и по дням (прокручиваются). ⚙︎ рядом с днями выбирает период; кнопка PDF сохраняет ячейки и таблицы.
-Screen on	Экран включён
+Screen on	Экран вкл.
 Automatic location	Автоматическое местоположение
 Boxes in ⚙︎	Флажки в ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Флажок с X: функция включена; пустой: выключена. Касание переключает, и сообщение говорит об этом.
@@ -753,7 +753,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Данные для фермера (ветер по часам, влажность, почва) приходят только от Open-Meteo, который сейчас не отвечает. Когда доступ вернётся, приложение само их загрузит.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Данные за последние 24 часа загружаются; нажмите ещё раз через минуту. Если Open-Meteo не отвечает, они придут сами позже.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Дождь или снег в ближайший час, после 20:00 дождь или снег завтра, новые предупреждения и землетрясения, каждое только один раз.
-Auto location	Автоопределение места
+Auto location	Авто место
 Select notification	Выбор уведомлений
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm не разрешено устанавливать обновления. Нажмите Открыть настройки, включите Разрешить из этого источника, затем вернитесь и снова нажмите Обновить.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker должен быть выключен, иначе телефон откажет в обновлении. Приложение не видит, включён ли он. Нажмите Настройки, чтобы открыть его страницу, выключите его, вернитесь и нажмите Продолжить. После обновления его можно снова включить.
@@ -802,7 +802,7 @@ Wind speed 10 m above the ground and the direction it blows from (the pointer on
 How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, over 10 km very good.	Как далеко видно: менее 1 км плохая (туман), 1–4 км умеренная, 4–10 км хорошая, более 10 км очень хорошая.
 The forecast for this hour at the town.	Прогноз на этот час в населённом пункте.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Прогноз на день в населённом пункте: самая высокая и самая низкая температура, погода и вероятность дождя.
-Direction	Направление
+Direction	Курс
 Latitude	Широта
 Longitude	Долгота
 Place	Место
@@ -816,7 +816,7 @@ Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compa
 Big compass	Большой компас
 Show the weather	Показ погоды
 Daily forecast	Прогноз по дням
-Hourly forecast	Почасовой прогноз
+Hourly forecast	По часам
  · list	 · список
 you are here	вы здесь
 GPS position	Положение GPS
@@ -875,7 +875,7 @@ Your land plots, map, statistics	Ваши участки, карта, стати
 Temperature	Температура
 Clock	Часы
 Alerts & behaviour	Оповещения и поведение
-Follows your position by GPS	Следит за вашим положением по GPS
+Follows your position by GPS	Следует за вами по GPS
 Notifications for your place	Уведомления для вашего места
 Earthquake notices within 300 km of your place	Уведомления о землетрясениях в пределах 300 км от вашего места
 No earthquake notices	Без уведомлений о землетрясениях
@@ -947,7 +947,7 @@ Full Moon	Полнолуние
 Waning gibbous	Убывающая Луна
 Last quarter	Последняя четверть
 Waning crescent	Убывающий серп
-Screen off	Экран выключен
+Screen off	Экран выкл.
 With the phone's screen off, the app's windows close after 3 seconds and the app after 10.	При выключенном экране окна приложения закрываются через 3 секунды, а само приложение через 10.
 NEXT HOURS	БЛИЖАЙШИЕ ЧАСЫ
 FIVE-DAY FORECAST	ПРОГНОЗ НА ПЯТЬ ДНЕЙ
@@ -1054,7 +1054,7 @@ East	Восток
 South	Юг
 West	Запад
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card shows its points, Show opens it on the main screen. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: where you are (GPS) or a tap on the map, then the name; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Участки: карта с карточками участков (вертикально ряд внизу, горизонтально столбец справа); касание карточки показывает его точки, Показать открывает его на главном экране. Касание булавки приближает карту к участку и показывает его название; второе касание показывает его точки. ＋ добавляет участок: где ты (GPS) или касание карты, затем название; в виде со спутника его 4 угла находятся по снимку и двигаются пальцем; + Точка добавляет одну (до 7), Круг расставляет их равномерно по кругу, долгое нажатие удаляет одну; Сохранить и ✕ стоят над окном. На карточке: карандаш правит, столбики открывают его Статистику · PDF, колокольчик включает или выключает его уведомления, корзина его удаляет. Хранятся только в этом телефоне.
-Statistics	Статистика
+Statistics	Статист.
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card zooms the map on the parcel and shows its points, Statistics opens its statistics. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: the pin starts in the middle of the map (the GPS button moves it where you are) and a tap on the map moves it; the name goes on top; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Участки: карта с карточками участков (вертикально ряд внизу, горизонтально столбец справа); касание карточки приближает карту к участку и показывает его точки, Статистика открывает его статистику. Касание булавки приближает карту к участку и показывает его название; второе касание показывает его точки. ＋ добавляет участок: булавка начинает в середине карты (кнопка GPS переносит её туда, где ты), а касание карты её передвигает; название вверху; в виде со спутника его 4 угла находятся по снимку и двигаются пальцем; + Точка добавляет одну (до 7), Круг расставляет их равномерно по кругу, долгое нажатие удаляет одну; Сохранить и ✕ стоят над окном. На карточке: карандаш правит, столбики открывают его Статистику · PDF, колокольчик включает или выключает его уведомления, корзина его удаляет. Хранятся только в этом телефоне.
 # v2.001
  Anti-drift nozzles.	 Форсунки против сноса.
@@ -1133,7 +1133,7 @@ Delta-T now	Delta-T сейчас
 Delta-T over 10 °C: the drops dry in the air.	Delta-T выше 10 °C: капли высыхают в воздухе.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T ниже 2 °C: капли не высыхают и сносятся.
 Earthquake	Землетрясение
-Edit parcel	Изменить участок
+Edit parcel	Править участок
 Emergence	Всходы
 Estimated stage	Ожидаемая фаза
 Evaporation	Испарение
@@ -1147,17 +1147,17 @@ GDD base 	База GDD
 GDD on the same date	GDD на ту же дату
 GDD since 	GDD с 
 Good spray hours in 72 h	Хорошие часы для опрыскивания за 72 h
-Ground frost	Заморозок на почве
+Ground frost	Заморозок
 Ground frost 	Заморозок на почве 
 Growing degree days (GDD)	Сумма активных температур (GDD)
 Growth	Рост
 Gusts 	Порывы 
 HIGH RISK	ВЫСОКИЙ РИСК
-Hard frost days	Дни сильного мороза
+Hard frost days	Дни мороза
 Harvest	Уборка
 Heading	Колошение
 Heat 	Жара 
-Heat stress	Тепловой стресс
+Heat stress	Жара
 High risk of 	Высокий риск: 
 History and forecast	История и прогноз
 Hoarfrost	Иней
@@ -1193,7 +1193,7 @@ Nothing to do.	Делать нечего.
 OPTIMAL	ОПТИМАЛЬНО
 OUT OF SEASON	НЕ В СЕЗОН
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	На карте углы двигаются пальцем; + Точка, Круг и долгое нажатие работают и там. Погода берётся из центра участка.
-Operational	Оперативно
+Operational	Рабочее
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Оперативно: окно опрыскивания по часам (зелёный, жёлтый, красный; число — ΔT); касание часа показывает его значения. Delta-T, ветер и порывы, мокрый лист.
 Optimal	Оптимально
 Orchard / vine	Сад / виноградник
@@ -1206,7 +1206,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	За�
 RH	ОВ
 RH 	ОВ 
 Rain 	Дождь 
-Rain 7 days	Дождь 7 дней
+Rain 7 days	Дождь 7 д
 Rain 7 days / 28 days	Дождь 7 дней / 28 дней
 Rain now or soon: it washes the treatment off.	Дождь сейчас или скоро: смоет обработку.
 Right for 	Подходят для 
@@ -1233,7 +1233,7 @@ Spring row crops	Весенние пропашные
 Stem elongation	Выход в трубку
 Storm energy	Энергия грозы
 Strongest gust	Сильнейший порыв
-Surface moisture	Влажность поверхности
+Surface moisture	Влажность поверхн.
 Surface moisture 0–1 cm	Влажность поверхности 0–1 cm
 TODAY	СЕГОДНЯ
 The GPS button takes the map, and the new parcel's pin, where you are.	Кнопка GPS переносит карту, и булавку нового участка, туда, где вы находитесь.
@@ -1260,10 +1260,10 @@ Too much wind (drift).	Слишком сильный ветер (снос).
 Updated 	Обновлено 
 Vegetables	Овощи
 Veraison	Начало созревания ягод
-Vs. last year	По сравнению с прошлым годом
+Vs. last year	К прошлому году
 Wait	Подождать
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Следите за участком; обработка может понадобиться, если влажность сохранится.
-Water & Soil	Вода и почва
+Water & Soil	Вода, почва
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Вода и почва: дождь и испарение (ET₀) за 7 дней и баланс; график прошлого и следующих 7 дней; почва на 6 и 18 cm, влажность поверхности, техника в поле.
 Wet leaf	Мокрый лист
 Wet leaf hours	Часы мокрого листа
@@ -1318,7 +1318,7 @@ rain 3 days 	дождь 3 дня
 rain mm/day	дождь mm/день
 risk of compaction	риск уплотнения
 score 	оценка 
-slight deficit	небольшой дефицит
+slight deficit	малый дефицит
 sowing soil 	почва для сева 
 sown 	посеяно 
 surplus	избыток
@@ -1769,7 +1769,7 @@ Parcel	Участок
 Bin: the deleted parcels, to restore	Корзина: удалённые участки для восстановления
 Hide the other towns	Скрыть остальные пункты
 Show the other towns with a main screen	Показать остальные пункты с главным экраном
-Search, add and delete towns	Поиск, добавление и удаление населённых пунктов
+Search, add and delete towns	Поиск, добавление, удаление
 Show weather	Показать погоду
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.	Глаз в правом верхнем углу каждой карточки открывает главный экран участка. Касание в другом месте карточки приближает карту к участку и показывает его точки.
 The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.	Первая карточка ⚙︎ (в режиме фермера: Пункты & Участки, вместе с участками). Одна строка с показанным пунктом; ▾ открывает остальные пункты с главным экраном. Снятие звезды удаляет пункт и его экран (пока остаётся 2 или больше; последний серый и остаётся). Строка Населённые пункты над ней открывает список; на его карте Уезд ▾ ищет в одном уезде.
@@ -1813,7 +1813,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	В мм в час, сейчас и в ближайшие 2 часа; серый, когда на карте нет дождя.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Кнопки в ⚙︎, по 2 в ряд: английский и язык страны; Другие языки: остальные языки страны, крупные языки ЕС, румынский и язык телефона.
 In the US only English and Spanish.	В США только английский и испанский.
-Weather decoration	Украшение по погоде
+Weather decoration	Декор по погоде
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На фоне виджета, по текущей погоде: снег по краю, сосульки, туман, иней, дождь, гроза, ветер, жара или солнце. Неподвижное, рисуется при каждом обновлении; переключатель в настройках виджета.
 Tap on the widget	Нажатие на виджет
 In the widget's settings: opens the app, updates the weather or opens the compass.	В настройках виджета: открывает приложение, обновляет погоду или открывает компас.
@@ -1889,7 +1889,7 @@ Map layers	Слои карты
 View	Вид
 Weather layer	Слой погоды
 Play the hours	Воспроизвести часы
-Update mode	Режим обновления
+Update mode	Обновление
 From Downloads	Из Загрузок
 From the app	Из приложения
 Turn on	Включить
@@ -1901,7 +1901,7 @@ Other maps	Другие карты
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Карты Участки, поиск и землетрясение тоже показывают вашу синюю точку; ⌖ центрирует карту на вас, ≡ выбирает Карту или Спутник и слой погоды. На Участках, со включённым слоем, ▶ внизу воспроизводит часы.
 Weather map: show only the buttons' icons	Карта погоды: только значки кнопок
 Weather map: show the buttons' names	Карта погоды: показать названия кнопок
-Edit the towns: move, label, delete	Изменить населённые пункты: переместить, метка, удалить
+Edit the towns: move, label, delete	Пункты: переместить, метка, удалить
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Коснитесь населённого пункта, чтобы отметить его. Удерживайте знак перемещения справа и тяните вверх или вниз: порядок списка — это порядок экранов.
 Label	Метка
 Tick one town to give it a label.	Отметьте один населённый пункт, чтобы дать ему метку.
@@ -1921,7 +1921,7 @@ Current crop	Текущая культура
 Record	Записать
 Irrigation	Полив
 Measurement	Измерение
-Treatment	Обработка
+Treatment	Обраб.
 Note	Заметка
 Last records	Последние записи
 All the history ›	Вся история ›
@@ -2054,8 +2054,8 @@ ha, optional	га, необязательно
 Declared area, hectares	Заявленная площадь, гектары
 The statistics use the declared area when there is one.	Статистика использует заявленную площадь, если она есть.
 Split	Разделение
-Not split	Не разделён
-one crop on the whole parcel	одна культура на всём участке
+Not split	Целиком
+one crop on the whole parcel	одна культура
 Put the parcel's corners on the map first.	Сначала поставь углы участка на карте.
 Join back	Объединить снова
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Смена культуры или даты посева записывается в историю участка; прежние факты остаются там.
@@ -2063,7 +2063,7 @@ Crop · 	Культура ·
 Variety / hybrid	Сорт / гибрид
 optional	необязательно
 Harvest (set by you)	Уборка (задана тобой)
-Estimated harvest (from degree-days)	Ожидаемая уборка (по сумме температур)
+Estimated harvest (from degree-days)	Ожидаемая уборка (сумма темп.)
 Auto	Авто
 Join the parcel back?	Объединить участок снова?
 The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Линии раздела исчезнут; участок сохранит культуру первого подучастка. История хранит факты каждого подучастка.
@@ -2253,10 +2253,10 @@ Straight line: 	По прямой:
 No town near	Рядом нет населённых пунктов
 on the way	по пути
 on foot	пешком
-direction	направление
+direction	Курс
 Call 	Позвонить 
 Send position	Отправить позицию
-Stop the guidance	Остановить ведение
+Stop the guidance	Стоп ведение
 Guidance with the screen off	Ведение с выключенным экраном
 Download the roads of this area	Скачать дороги местности
 Downloading roads 	Скачивание дорог 
@@ -2360,7 +2360,7 @@ Delete the place	Удалить место
 Delete the place?	Удалить место?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Сохранённое место удаляется корзиной после вопроса. Списки населённых пунктов обновляются сами с GitHub.
 Town lists	Списки населённых пунктов
-Check, add and delete the lists of countries	Проверять, добавлять и удалять списки стран
+Check, add and delete the lists of countries	Списки стран: проверка, добавление, удаление
 Checked and saved on the phone	Проверено и сохранено в телефоне
 Delete the list: 	Удалить список: 
 Check now	Проверить сейчас
@@ -2422,7 +2422,7 @@ Last point %s. No points were saved while the navigation was off (dotted line).	
 My trail	Мой след
 My trail · %s points	Мой след · %s точек
 My trail · none yet	Мой след · пока нет
-Navigation to the nearest town	Навигация до ближайшего населённого пункта
+Navigation to the nearest town	Навигация до ближайшего пункта
 New point every 10 min if you moved over 100 m	Новая точка каждые 10 мин, если ты прошёл более 100 м
 No point saved.	Нет сохранённых точек.
 No trail yet: it starts when you press the navigation.	Следа пока нет: он начинается, когда включишь навигацию.
@@ -2431,7 +2431,7 @@ On the way:	По пути:
 Position checked (%s readings) · you are %s from %s. Turn around.	Положение проверено (%s замера) · ты в %s от %s. Развернись.
 Start a new one	Начать новый
 Start the navigation	Запустить навигацию
-Stop going back	Закончить возвращение
+Stop going back	Закончить возврат
 Touch a point to go back to it	Коснись точки, чтобы вернуться к ней
 Trail: %s points	След: %s точек
 Trail: %s points · last %s	След: %s точек · последняя %s
@@ -2529,7 +2529,7 @@ Spray good {1}	Хорошо для опрыскивания {1}
 Spray only with care {1}	Опрыскивать только осторожно {1}
 high {1} risk	{1}: высокий риск
 medium {1} risk	{1}: средний риск
-fungal disease	грибковые болезни
+fungal disease	Грибки
 water OK	воды достаточно
 slight water deficit	небольшой дефицит воды
 water deficit, irrigate	дефицит воды, полейте

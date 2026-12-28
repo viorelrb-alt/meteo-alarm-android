@@ -109,7 +109,7 @@ Left edge	Ляв край
 Slide up or down near the left edge (a little in from it): the brightness bar appears, and sliding on it sets the brightness.	Плъзнете нагоре или надолу близо до левия край (малко навътре): появява се лентата за яркост, а плъзгането по нея настройва яркостта.
 Wind arrow	Стрелка на вятъра
 Next to the wind: the arrow shows where the wind blows, turned with the phone (compass); the orange mark is north.	До вятъра: стрелката показва накъде духа вятърът, завъртяна с телефона (компас); оранжевата маркировка е север.
-Night clock	Нощен часовник
+Night clock	Нощен часовн.
 While the phone charges at night (sunset to sunrise) and nobody touches it for a minute: a big dim clock. A tap goes back for a minute.	Когато телефонът се зарежда през нощта (от залез до изгрев) и никой не го докосва една минута: голям приглушен часовник. Докосване връща за една минута.
 Warnings and earthquake	Предупреждения и земетресение
 Under the line, one row of boxes: the earthquake first (when there was one), then one box per warning code (red, orange, yellow). Two fit on the screen; with more, the row moves on by itself every 2 seconds and starts again from the first. You can also slide it with the finger. Tap a box: the row stops for 20 seconds and a bubble shows the details in larger letters (for a code: what it means, each warning with its period and advice; for the earthquake: magnitude, time, region, depth, epicentre and distance, how it was likely felt in your town, and all the earthquakes of the last 24 hours).	Под линията има ред полета: първо земетресението (ако е имало), после по едно поле за всяка степен на предупреждение (червена, оранжева, жълта). На екрана се побират две; при повече редът сам се премества на всеки 2 секунди и започва отначало. Можете да го местите и с пръст. Докоснете поле: редът спира за 20 секунди, а балонче показва подробностите с по-големи букви (за степен: какво означава, всяко предупреждение с периода и съвет; за земетресението: магнитуд, час, район, дълбочина, епицентър и разстояние, как вероятно е било усетено във вашето селище и всички земетресения от последните 24 часа).
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Не палете огън на открито.
 H	Ч
 MOON	ЛУНА
 HUMIDITY	ВЛАЖНОСТ
-AIR QUALITY	КАЧЕСТВО НА ВЪЗДУХА
+AIR QUALITY	ВЪЗДУХ
 PRESSURE	НАЛЯГАНЕ
 WIND	ВЯТЪР
 VISIBILITY	ВИДИМОСТ
@@ -299,7 +299,7 @@ SNOW	СНЯГ
 PRECIPITATION	ВАЛЕЖИ
 snow	сняг
 rain	дъжд
-no precipitation	без валежи
+no precipitation	сухо
 SUN	СЛЪНЦЕ
 UV INDEX	UV ИНДЕКС
 POLLEN	ПОЛЕНИ
@@ -309,7 +309,7 @@ Very high	Много висок
 Extreme	Екстремен
 no pollen	без полени
 no data	няма данни
-No precipitation	Без валежи
+No precipitation	сухо
 SNOW ICE	СНЯГ, ПОЛЕДИЦА
 THUNDERSTORM	ГРЪМОТЕВИЧНИ БУРИ
 FOG	МЪГЛА
@@ -327,8 +327,8 @@ grasses	треви
 mugwort	пелин
 ragweed	амброзия
 Clear	Ясно
-Mostly clear	Предимно ясно
-Partly cloudy	Променлива облачност
+Mostly clear	Почти ясно
+Partly cloudy	Облачно на места
 Overcast	Облачно
 Fog	Мъгла
 Drizzle	Ръмеж
@@ -339,7 +339,7 @@ Freezing rain	Замръзващ дъжд
 Light snow	Слаб сняг
 Heavy snow	Силен сняг
 Snow grains	Снежни зърна
-Light showers	Слаби превалявания
+Light showers	Слаби превал.
 Showers	Превалявания
 Heavy showers	Силни превалявания
 Snow showers	Снежни превалявания
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Да
 Parcel · 	Парцел · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Статистика · PDF: горе кутиите за сега и за периода в един ред, който се плъзга встрани; под тях следващите 12 часа и ден по ден (превъртат се). ⚙︎ до дните избира периода; бутонът PDF запазва кутиите и таблиците.
-Screen on	Екран включен
+Screen on	Екран вкл.
 Automatic location	Автоматично местоположение
 Boxes in ⚙︎	Кутийки в ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Кутийка с X: функцията е включена; празна: изключена. Докосване я превключва и съобщение го казва.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Фермерските данни (вятър по часове, влажност, почва) идват само от Open-Meteo, който сега не отговаря. Когато достъпът се върне, приложението ги изтегля само.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Данните за последните 24 часа се изтеглят; докоснете отново след малко. Ако Open-Meteo не отговаря, те идват сами по-късно.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Дъжд или сняг през следващия час, след 20 ч. дъжд или сняг утре, нови предупреждения и земетресения, всяко само веднъж.
-Auto location	Авто местоположение
+Auto location	Авто място
 Select notification	Избор на известие
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm няма разрешение да инсталира актуализации. Докоснете Отвори настройките, включете Разрешаване от този източник, после се върнете и докоснете отново Актуализирай.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker трябва да е изключен, иначе телефонът отказва актуализацията. Приложението не може да види дали е включен. Докоснете Настройки, за да отворите страницата му, изключете го, после се върнете и докоснете Продължи. Можете да го включите отново след актуализацията.
@@ -869,8 +869,8 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Прогнозата за този час в населеното място.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Прогнозата за деня в населеното място: най-високата и най-ниската температура, времето и вероятността за дъжд.
 Direction	Посока
-Latitude	Географска ширина
-Longitude	Географска дължина
+Latitude	Ширина
+Longitude	Дължина
 Place	Място
 GPS accuracy	Точност на GPS
 the town (no GPS fix)	населеното място (без GPS)
@@ -882,7 +882,7 @@ Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compa
 Big compass	Голям компас
 Show the weather	Показване на времето
 Daily forecast	Дневна прогноза
-Hourly forecast	Почасова прогноза
+Hourly forecast	По часове
  · list	 · списък
 you are here	вие сте тук
 GPS position	GPS позиция
@@ -1120,7 +1120,7 @@ East	Изток
 South	Юг
 West	Запад
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card shows its points, Show opens it on the main screen. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: where you are (GPS) or a tap on the map, then the name; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Парцели: картата с картите на парцелите (вертикално ред долу, хоризонтално колона вдясно); докосване на карта показва точките ѝ, Показване го отваря на главния екран. Докосване на карфица приближава картата до парцела и показва името му; второ докосване показва точките му. ＋ добавя парцел: където си (GPS) или докосване на картата, после името; в сателитния изглед 4-те му ъгъла се намират от изображението и се местят с пръст; + Точка добавя една (до 7), Кръг ги подрежда равномерно по кръг, дълго натискане изтрива една; Запазване и ✕ стоят над полето. На карта: моливът редактира, стълбчетата отварят Статистика · PDF, звънчето включва или изключва известията му, кошчето го изтрива. Пазят се само в този телефон.
-Statistics	Статистика
+Statistics	Статист.
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card zooms the map on the parcel and shows its points, Statistics opens its statistics. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: the pin starts in the middle of the map (the GPS button moves it where you are) and a tap on the map moves it; the name goes on top; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Парцели: картата с картите на парцелите (вертикално ред долу, хоризонтално колона вдясно); докосване на карта приближава картата до парцела и показва точките му, Статистика отваря статистиката му. Докосване на карфица приближава картата до парцела и показва името му; второ докосване показва точките му. ＋ добавя парцел: карфицата започва в средата на картата (бутонът GPS я мести където си), а докосване на картата я мести; името е горе; в сателитния изглед 4-те му ъгъла се намират от изображението и се местят с пръст; + Точка добавя една (до 7), Кръг ги подрежда равномерно по кръг, дълго натискане изтрива една; Запазване и ✕ стоят над полето. На карта: моливът редактира, стълбчетата отварят Статистика · PDF, звънчето включва или изключва известията му, кошчето го изтрива. Пазят се само в този телефон.
 # v2.001
  Anti-drift nozzles.	 Дюзи против отвяване.
@@ -1199,7 +1199,7 @@ Delta-T now	Delta-T сега
 Delta-T over 10 °C: the drops dry in the air.	Delta-T над 10 °C: капките изсъхват във въздуха.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T под 2 °C: капките не изсъхват и се отвяват.
 Earthquake	Земетресение
-Edit parcel	Редактирай парцела
+Edit parcel	Редакт. парцел
 Emergence	Поникване
 Estimated stage	Очаквана фаза
 Evaporation	Изпарение
@@ -1213,17 +1213,17 @@ GDD base 	База GDD
 GDD on the same date	GDD към същата дата
 GDD since 	GDD от 
 Good spray hours in 72 h	Добри часове за пръскане за 72 h
-Ground frost	Слана по почвата
+Ground frost	Слана
 Ground frost 	Слана по почвата 
 Growing degree days (GDD)	Градусодни на растеж (GDD)
 Growth	Растеж
 Gusts 	Пориви 
 HIGH RISK	ВИСОК РИСК
-Hard frost days	Дни със силен мраз
+Hard frost days	Дни със скреж
 Harvest	Жътва
 Heading	Изкласяване
 Heat 	Жега 
-Heat stress	Топлинен стрес
+Heat stress	Жега
 High risk of 	Висок риск от 
 History and forecast	История и прогноза
 Hoarfrost	Скреж
@@ -1259,7 +1259,7 @@ Nothing to do.	Нищо за правене.
 OPTIMAL	ОПТИМАЛНО
 OUT OF SEASON	ИЗВЪН СЕЗОНА
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	На картата ъглите се местят с пръст; + Точка, Кръг и дългото натискане работят и там. Времето се взема от центъра на парцела.
-Operational	Оперативно
+Operational	Работно
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Оперативно: прозорецът за пръскане час по час (зелено, жълто, червено; числото е ΔT); докосване на час показва стойностите му. Delta-T, вятър и пориви, мокър лист.
 Optimal	Оптимално
 Orchard / vine	Овощна градина / лозе
@@ -1299,7 +1299,7 @@ Spring row crops	Пролетни окопни култури
 Stem elongation	Вретенене
 Storm energy	Енергия на бурята
 Strongest gust	Най-силен порив
-Surface moisture	Влажност на повърхността
+Surface moisture	Повърхн. влажност
 Surface moisture 0–1 cm	Влажност на повърхността 0–1 cm
 TODAY	ДНЕС
 The GPS button takes the map, and the new parcel's pin, where you are.	Бутонът GPS отвежда картата, и карфицата на новия парцел, там, където си.
@@ -1326,10 +1326,10 @@ Too much wind (drift).	Твърде много вятър (отвяване).
 Updated 	Обновено 
 Vegetables	Зеленчуци
 Veraison	Омекване на зърната
-Vs. last year	Спрямо миналата година
+Vs. last year	Спрямо миналата
 Wait	Изчакай
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Следи парцела; може да е нужно третиране, ако влагата се задържи.
-Water & Soil	Вода и почва
+Water & Soil	Вода, почва
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Вода и почва: дъжд и изпарение (ET₀) за 7 дни и балансът; графиката на миналото и следващите 7 дни; почвата на 6 и 18 cm, влажност на повърхността, техника на полето.
 Wet leaf	Мокър лист
 Wet leaf hours	Часове мокър лист
@@ -1338,7 +1338,7 @@ What you can do	Какво можеш да направиш
 Wind 	Вятър 
 Wind / gusts now	Вятър / пориви сега
 Wind and gusts	Вятър и пориви
-Wind · hail	Вятър · градушка
+Wind · hail	Вятър · град
 Wind, ΔT or temperature outside the ideal range.	Вятър, ΔT или температура извън идеалния диапазон.
 Winter cereals	Зимни житни
 With this date the degree days and the risks can come out wrong.	С тази дата градусодните и рисковете може да излязат грешни.
@@ -1433,7 +1433,7 @@ regrowth	повторен растеж
 # v2.010
 At the threshold: sowing can start if the next days stay warm.	На прага: може да се сее, ако следващите дни останат топли.
 Balance of the day	Баланс на деня
-Clock while charging	Часовник при зареждане
+Clock while charging	Часовник на зарежд.
 Degree days add up the warmth above the crop's base temperature; the stages follow them.	Градусодните събират топлината над базовата температура на културата; фазите ги следват.
 Drop drying (ΔT) now	Изсъхване на капките (ΔT) сега
 Drop drying (ΔT) over 10.5 °C: the drops dry in the air.	Изсъхване на капките (ΔT) над 10,5 °C: капките изсъхват във въздуха.
@@ -1477,7 +1477,7 @@ under 5 °C the treatment does not work	под 5 °C третирането не
 Forecast	Прогноза
 Measured (model)	Измерено (модел)
 No app to open it	Няма приложение за отваряне
-Parcel coordinates	Координати на парцелата
+Parcel coordinates	Координати на парцела
 Parcel information	Информация за парцелата
 Tap a value and type another; the map follows.	Докоснете стойност и въведете друга; картата се обновява.
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	Моливът редактира парцелата: име, дата на сеитба, площ, култура; GPS координатите на всяка точка се въвеждат или местят на картата; сателитният изглед показва парцелата.
@@ -1835,7 +1835,7 @@ Parcel	Парцел
 Bin: the deleted parcels, to restore	Кошче: изтритите парцели, за възстановяване
 Hide the other towns	Скрий другите места
 Show the other towns with a main screen	Покажи другите места с главен екран
-Search, add and delete towns	Търсене, добавяне и изтриване на населени места
+Search, add and delete towns	Търсене, добавяне, изтриване
 Show weather	Покажи времето
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.	Окото, горе вдясно на всяка карта, отваря главния екран на парцела. Докосване другаде по картата приближава картата към парцела и показва точките му.
 The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.	Първата карта в ⚙︎ (в режим фермер: Места & Парцели, с парцелите в нея). Един ред с показаното място; ▾ отваря другите места с главен екран. Махането на звезда изтрива мястото и екрана му (докато остават 2 или повече; последното е сиво и остава). Редът Населени места отгоре отваря списъка; на картата му Област ▾ търси в една област.
@@ -1871,7 +1871,7 @@ Morning summary ON	Сутрешно обобщение ВКЛ
 Morning summary OFF	Сутрешно обобщение ИЗКЛ
 Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Показва се само докато тестовият режим е включен. Изкл: приложението се връща в Европа и тази карта изчезва.
 In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	В балончето на графиката на валежите: двата светли часа с най-малко дъжд и вятър и най-мека температура.
-Your position	Вашето местоположение
+Your position	Вашата позиция
 Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Облаци, Температури и Дъжд (Сняг, когато вали сняг), по един наведнъж; докосване на включения го изключва. Дъжд е сив, когато наблизо не вали нито сега, нито през следващите 2 часа; надпис го казва.
 The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Синята точка е телефонът, с кръга на неговата точност (и възрастта му, ако е по-стара от 10 минути). За намереното населено място картата е центрирана върху нея; кръглият бутон я центрира върху вас или обратно върху мястото.
 ⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Превключвател в ⚙︎, изключен в началото: веднъж сутрин (6–10) тихо известие с максималната и минималната температура за деня, дъжда, най-добрите часове навън и, при бърза промяна на налягането или температурата, биометео бележка (само ориентировъчно).
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	В мм на час, сега и през следващите 2 часа; сиво, когато на картата не вали.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Бутони в ⚙︎, по 2 на ред: английски и езикът на страната; Други езици: другите езици на страната, големите езици на ЕС, румънски и езикът на телефона.
 In the US only English and Spanish.	В САЩ само английски и испански.
-Weather decoration	Украса според времето
+Weather decoration	Украса по време
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На фона на уиджета, според времето сега: сняг по ръба, ледени висулки, мъгла, скреж, дъжд, буря, вятър, жега или слънце. Неподвижна, рисува се при всяко опресняване; превключвател в настройките на уиджета.
 Tap on the widget	Докосване на уиджета
 In the widget's settings: opens the app, updates the weather or opens the compass.	В настройките на уиджета: отваря приложението, опреснява времето или отваря компаса.
@@ -1955,7 +1955,7 @@ Map layers	Слоеве на картата
 View	Изглед
 Weather layer	Метеослой
 Play the hours	Пусни часовете
-Update mode	Режим на актуализация
+Update mode	Режим обновяв.
 From Downloads	От Изтегляния
 From the app	От приложението
 Turn on	Включи
@@ -1967,7 +1967,7 @@ Other maps	Другите карти
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Картите Парцели, търсене и земетресение също показват синята ти точка; ⌖ центрира картата върху теб, ≡ избира Карта или Сателит и метеослой. При Парцели, с включен слой, ▶ долу пуска часовете.
 Weather map: show only the buttons' icons	Метеокарта: само иконите на бутоните
 Weather map: show the buttons' names	Метеокарта: покажи имената на бутоните
-Edit the towns: move, label, delete	Редактирай населените места: премести, етикет, изтрий
+Edit the towns: move, label, delete	Места: премести, етикет, изтрий
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Докосни населено място, за да го отметнеш. Задръж знака за преместване вдясно и плъзни нагоре или надолу: редът в списъка е редът на екраните.
 Label	Етикет
 Tick one town to give it a label.	Отметни едно населено място, за да му дадеш етикет.
@@ -2120,8 +2120,8 @@ ha, optional	ha, по избор
 Declared area, hectares	Декларирана площ, хектари
 The statistics use the declared area when there is one.	Статистиката използва декларираната площ, когато има такава.
 Split	Разделяне
-Not split	Неразделена
-one crop on the whole parcel	една култура на цялата парцела
+Not split	Цялата
+one crop on the whole parcel	една култура
 Put the parcel's corners on the map first.	Първо постави ъглите на парцелата на картата.
 Join back	Обедини отново
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Промяната на културата или датата на сеитба се записва в историята на парцелата; предишните факти остават там.
@@ -2322,7 +2322,7 @@ on foot	пеша
 direction	посока
 Call 	Звъни на 
 Send position	Изпрати позицията
-Stop the guidance	Спри насочването
+Stop the guidance	Спри насочв.
 Guidance with the screen off	Насочване с изключен екран
 Download the roads of this area	Свали пътищата на зоната
 Downloading roads 	Сваляне на пътищата 
@@ -2426,7 +2426,7 @@ Delete the place	Изтриване на мястото
 Delete the place?	Да се изтрие ли мястото?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Запазеното място се изтрива с кошчето, след въпрос. Списъците с места се обновяват сами от GitHub.
 Town lists	Списъци с населени места
-Check, add and delete the lists of countries	Проверка, добавяне и изтриване на списъците на държавите
+Check, add and delete the lists of countries	Списъци на държавите: проверка, добавяне, изтриване
 Checked and saved on the phone	Проверени и запазени в телефона
 Delete the list: 	Изтрий списъка: 
 Check now	Провери сега
@@ -2480,7 +2480,7 @@ Added	Добавено
 All the points saved on this trail are lost.	Всички точки, запазени в тази следа, ще бъдат загубени.
 Back to 	Обратно към 
 Back to the navigation	Обратно към навигацията
-Delete the trail	Изтриване на следата
+Delete the trail	Изтрий следата
 Delete the trail?	Да изтрия ли следата?
 For addresses and streets use Google Maps. This is only an emergency help.	За адреси и улици ползвай Google Maps. Тук е само помощ при авария.
 It seems you left the trail · reading the GPS again (%s of %s)	Изглежда си излязъл от следата · чета GPS отново (%s от %s)
@@ -2488,7 +2488,7 @@ Last point %s. No points were saved while the navigation was off (dotted line).	
 My trail	Следата ми
 My trail · %s points	Следата ми · %s точки
 My trail · none yet	Следата ми · още няма
-Navigation to the nearest town	Навигация до най-близкото населено място
+Navigation to the nearest town	Навигация до най-близкото място
 New point every 10 min if you moved over 100 m	Нова точка на 10 мин, ако си се придвижил над 100 м
 No point saved.	Няма запазена точка.
 No trail yet: it starts when you press the navigation.	Още няма следа: започва, когато пуснеш навигацията.

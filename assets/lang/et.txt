@@ -248,7 +248,7 @@ Do not light fires outdoors.	Ära tee õues tuld.
 H	K
 MOON	KUU
 HUMIDITY	NIISKUS
-AIR QUALITY	ÕHUKVALITEET
+AIR QUALITY	ÕHK
 PRESSURE	RÕHK
 WIND	TUUL
 VISIBILITY	NÄHTAVUS
@@ -299,7 +299,7 @@ SNOW	LUMI
 PRECIPITATION	SADEMED
 snow	lumi
 rain	vihm
-no precipitation	sademeid pole
+no precipitation	kuiv
 SUN	PÄIKE
 UV INDEX	UV-INDEKS
 POLLEN	ÕIETOLM
@@ -309,7 +309,7 @@ Very high	Väga kõrge
 Extreme	Äärmuslik
 no pollen	õietolmu pole
 no data	andmeid pole
-No precipitation	Sademeid pole
+No precipitation	kuiv
 SNOW ICE	LUMI JÄÄ
 THUNDERSTORM	ÄIKE
 FOG	UDU
@@ -327,8 +327,8 @@ grasses	kõrrelised
 mugwort	puju
 ragweed	ambroosia
 Clear	Selge
-Mostly clear	Peamiselt selge
-Partly cloudy	Vahelduv pilvisus
+Mostly clear	Üsna selge
+Partly cloudy	Pilvitu kohati
 Overcast	Pilves
 Fog	Udu
 Drizzle	Uduvihm
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Põllumehe andmed (tunnituul, niiskus, muld) tulevad ainult Open-Meteost, mis praegu ei vasta. Kui ühendus taastub, laadib rakendus need ise.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Viimase 24 tunni andmeid laaditakse; puuduta hetke pärast uuesti. Kui Open-Meteo ei vasta, tulevad need hiljem ise.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Vihm või lumi järgmise tunni jooksul, pärast kella 20 homne vihm või lumi, uued hoiatused ja maavärinad, igaüks ainult üks kord.
-Auto location	Automaatne asukoht
+Auto location	Auto asukoht
 Select notification	Vali teavitus
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarmil pole lubatud värskendusi installida. Puuduta Ava seaded, lülita sisse Luba sellest allikast, tule tagasi ja puuduta uuesti Värskenda.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker peab olema väljas, muidu keeldub telefon värskendusest. Rakendus ei näe, kas see on sees. Puuduta Seaded, et avada selle leht, lülita see välja, tule tagasi ja puuduta Jätka. Pärast värskendust võid selle uuesti sisse lülitada.
@@ -1213,13 +1213,13 @@ GDD base 	GDD baas
 GDD on the same date	GDD samal kuupäeval
 GDD since 	GDD alates 
 Good spray hours in 72 h	Head pritsimistunnid 72 h jooksul
-Ground frost	Maapinnaöökülm
+Ground frost	Maapinnaöö
 Ground frost 	Maapinnaöökülm 
-Growing degree days (GDD)	Kasvukraadipäevad (GDD)
+Growing degree days (GDD)	Kraadipäevad (GDD)
 Growth	Kasv
 Gusts 	Puhangud 
 HIGH RISK	KÕRGE RISK
-Hard frost days	Tugeva pakase päevad
+Hard frost days	Pakasepäevad
 Harvest	Koristus
 Heading	Loomine
 Heat 	Kuumus 
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Kaits
 RH	RN
 RH 	RN 
 Rain 	Vihm 
-Rain 7 days	Vihm 7 päeva
+Rain 7 days	Vihm 7 p
 Rain 7 days / 28 days	Vihm 7 päeva / 28 päeva
 Rain now or soon: it washes the treatment off.	Vihm praegu või varsti: uhub töötluse maha.
 Right for 	Sobivad kuul: 
@@ -1326,7 +1326,7 @@ Too much wind (drift).	Liiga palju tuult (triiv).
 Updated 	Uuendatud 
 Vegetables	Köögiviljad
 Veraison	Värvumine
-Vs. last year	Võrreldes mullusega
+Vs. last year	Vs mullu
 Wait	Oota
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Jälgi põldu; töötlus võib olla vajalik, kui niiskus püsib.
 Water & Soil	Vesi ja muld
@@ -1337,7 +1337,7 @@ Wet leaf now	Märg leht praegu
 What you can do	Mida saad teha
 Wind 	Tuul 
 Wind / gusts now	Tuul / puhangud praegu
-Wind and gusts	Tuul ja puhangud
+Wind and gusts	Tuul, puhangud
 Wind · hail	Tuul · rahe
 Wind, ΔT or temperature outside the ideal range.	Tuul, ΔT või temperatuur väljaspool ideaalset vahemikku.
 Winter cereals	Talivili
@@ -1384,7 +1384,7 @@ rain 3 days 	vihm 3 päeva
 rain mm/day	vihm mm/päev
 risk of compaction	tihenemise oht
 score 	skoor 
-slight deficit	väike puudujääk
+slight deficit	väike puudus
 sowing soil 	külvimuld 
 sown 	külvatud 
 surplus	ülejääk
@@ -2120,8 +2120,8 @@ ha, optional	ha, valikuline
 Declared area, hectares	Deklareeritud pindala, hektarit
 The statistics use the declared area when there is one.	Statistika kasutab deklareeritud pindala, kui see on olemas.
 Split	Jagamine
-Not split	Jagamata
-one crop on the whole parcel	üks kultuur kogu põllul
+Not split	Terve
+one crop on the whole parcel	üks kultuur
 Put the parcel's corners on the map first.	Pane esmalt põllu nurgad kaardile.
 Join back	Ühenda uuesti
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Kultuuri või külvikuupäeva muutus kirjutatakse põllu ajalukku; varasemad andmed jäävad sinna.
