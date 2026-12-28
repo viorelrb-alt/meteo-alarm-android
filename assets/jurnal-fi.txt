@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.026 · 29.12.2026
+Nykyinen versio: v.3.026.01 · 29.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@map Karttakortti|Lohkoissa lohkon piirroksella varustettu kortti avaa kartan; se taittuu ohueksi viivaksi.
 »@mountain Maasto kartalla|Silmän alla oleva painike avaa lohkon korkeustiedot.

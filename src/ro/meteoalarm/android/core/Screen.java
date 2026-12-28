@@ -5439,7 +5439,9 @@ public final class Screen {
 		else if (which.equals("locate")) {
 			// A crosshair; accent while looking, gray while automatic location is off.
 			// Filled while automatic location is on (the button draws the fill); accent while looking.
-			int lc = locating ? c.accent : ink;
+			// v3.026.01 (Viorel 21.12, "the GPS button went black"): never accent on the accent fill,
+			// the crosshair vanished for as long as the app was looking for the position.
+			int lc = locating && !autoLoc ? c.accent : ink;
 			g.arc(cx, cy, 13, 0, 360, 3, lc);
 			g.arc(cx, cy, 2.5f, 0, 360, 5, lc);
 			g.rect(cx - 1.5f, cy - 22, 3, 8, lc);

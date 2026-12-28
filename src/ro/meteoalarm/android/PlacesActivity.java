@@ -416,20 +416,28 @@ public final class PlacesActivity extends Activity {
 		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
 		flow = (dm.widthPixels - px(32)) / dm.density >= 560;
 		if (flow && !sort && !sel) {
-			rows = new Flow();
-			inner.addView(rows, new LinearLayout.LayoutParams(-1, -2));
-			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k), new android.view.ViewGroup.LayoutParams(-2, -2));
+			// v3.026.01 (Viorel 29.12): sideways two equal columns, as on the Parcels page; every card the same size.
+			CardGrid grid = new CardGrid(this, 2, px(12), px(1292));
+			grid.even = true;
+			rows = grid;
+			FrameLayout centre = new FrameLayout(this);
+			centre.addView(rows, new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL));
+			inner.addView(centre, lp(-1, -2, 0, 12));
+			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k));
 		} else {
 			LinearLayout l = new LinearLayout(this);
 			l.setOrientation(LinearLayout.VERTICAL);
 			rows = l;
-			inner.addView(rows, new LinearLayout.LayoutParams(flow && !sel ? -2 : -1, -2));
+			inner.addView(rows, new LinearLayout.LayoutParams(-1, -2));
 			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k), lp(-1, -2, 0, 12));
 		}
 		Tour.mark(rows, "rows");
 		// v2.153 (Viorel): the explanation at the bottom of the screen, small like the source line.
 		// v2.354: while selecting on a low screen (a phone on its side) it goes after the list, so the towns keep their room.
-		LinearLayout under = sel && dm.heightPixels / dm.density < 480 ? inner : col;
+		// v3.026.01 (Viorel 29.12): sideways the explanation always comes under the cards and scrolls with them.
+		boolean sideways = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		if (sideways && !sel) inner.setPadding(px(HelpButton.SIZE + 4), px(4), px(HelpButton.SIZE + 4), px(16)); // clear of the (?) button
+		LinearLayout under = sideways || sel && dm.heightPixels / dm.density < 480 ? inner : col;
 		if (mode.equals("list")) {
 			under.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
 					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
@@ -662,12 +670,6 @@ public final class PlacesActivity extends Activity {
 		@Override
 		protected void onMeasure(int wm, int hm) {
 			int w = MeasureSpec.getSize(wm);
-			// v2.152: on wide screens a card is as wide as its text needs (never wider than the screen).
-			if (flow) {
-				int n = natural();
-				if (MeasureSpec.getMode(wm) == MeasureSpec.UNSPECIFIED) w = n;
-				else if (!mode.equals("sort") || MeasureSpec.getMode(wm) == MeasureSpec.AT_MOST) w = Math.min(w, n);
-			}
 			// v2.240 (Viorel): taller cards, every line whole: name, place, update time, then the warning on its own line.
 			float h = px(16) + sp(21) + sp(14) * 1.35f + (hasWhen() || mode.equals("sort") ? sp(13) * 1.45f : 0) + sp(6) + px(14);
 			float tsz = sp(mode.equals("select") ? 28 : 34);
@@ -692,41 +694,6 @@ public final class PlacesActivity extends Activity {
 		/** The height of the warning's line at the bottom (0 without a warning). */
 		private float warnH() {
 			return o.warn.length() > 0 ? sp(11.5f) * 2.2f + px(4) : 0;
-		}
-
-		/** The width the card's texts need: the marks at the left, the name or place line, the weather at the right. */
-		int natural() {
-			float left = px(18);
-			if (mode.equals("select") || mode.equals("sort")) left += px(28) + px(12);
-			Cities.City c = list.get(idx);
-			p.setTypeface(Fonts.bold(PlacesActivity.this));
-			p.setTextSize(sp(21));
-			String lab = labelOf(c);
-			float name = p.measureText(lab != null ? lab : c.name) + (idx == 0 && autoLoc || lab != null ? sp(22) : 0);
-			p.setTypeface(Fonts.reg(PlacesActivity.this));
-			p.setTextSize(sp(14));
-			float line = Math.max(name, p.measureText(placeLine(c)));
-			p.setTextSize(sp(13));
-			if (o.when.length() > 0 && !mode.equals("sort")) line = Math.max(line, p.measureText(o.when));
-			if (o.warn.length() > 0) {
-				p.setTypeface(Fonts.bold(PlacesActivity.this));
-				p.setTextSize(sp(11.5f));
-				line = Math.max(line, p.measureText(o.warn) + px(16));
-			}
-			float right = px(16);
-			if (mode.equals("sort") || mode.equals("select")) right = px(64);
-			else if (o.temp.length() > 0) {
-				float tsz = sp(mode.equals("select") ? 28 : 34);
-				p.setTypeface(Fonts.bold(PlacesActivity.this));
-				p.setTextSize(tsz);
-				float tw = p.measureText(o.temp);
-				if (!mode.equals("select") && o.icon.length() > 0) tw += tsz * 1.15f + px(4);
-				p.setTypeface(Fonts.reg(PlacesActivity.this));
-				p.setTextSize(sp(14));
-				if (!mode.equals("select")) tw = Math.max(tw, p.measureText(o.minmax));
-				right += tw + px(10);
-			}
-			return (int) Math.ceil(Math.max(px(240), left + line + right + px(8)));
 		}
 
 		private boolean onHandle(float x) {
@@ -838,9 +805,34 @@ public final class PlacesActivity extends Activity {
 			}
 			// The right side.
 			float right = w - px(16);
+			// v3.026.01 (Viorel 29.12): in two columns the name has the whole first line; the weather stands under it,
+			// beside the place and the update time (beside the name, large letters left only "…").
+			boolean under = flow && mode.equals("list");
+			float line2 = px(14) + sp(21) + sp(14) * 1.35f, line3 = line2 + sp(14) * 1.35f;
+			float right2 = right, right3 = right;
 			if (mode.equals("sort") || mode.equals("select")) {
 				icon(c, "move", w - px(36), h / 2, px(28), lifted ? accent : dim);
 				right = w - px(64);
+			} else if (under && o.temp.length() > 0) {
+				float tsz = sp(26), base = line2 + sp(6);
+				text(c, true, tsz, o.temp, right, base, ink, Paint.Align.RIGHT);
+				p.setTypeface(Fonts.bold(PlacesActivity.this));
+				p.setTextSize(tsz);
+				float left = right - p.measureText(o.temp), is = tsz * 1.15f;
+				p.setTypeface(Fonts.reg(PlacesActivity.this));
+				p.setTextSize(sp(14));
+				// the sky's picture only where the place's name still fits beside it
+				if (o.icon.length() > 0 && WxIcon.has(o.icon) && x + p.measureText(placeLine(list.get(idx))) <= left - is - px(14)) {
+					g.c = c;
+					WxIcon.draw(g, o.icon, left - is - px(4), base - tsz * 0.8f - is * 0.12f, is, 1, Theme.icon(dark));
+					left -= is + px(4);
+				}
+				right2 = left - px(10);
+				if (o.minmax.length() > 0) {
+					text(c, false, sp(14), o.minmax, w - px(16), line3 + sp(6), dim, Paint.Align.RIGHT);
+					p.setTextSize(sp(14));
+					right3 = w - px(16) - p.measureText(o.minmax) - px(10);
+				}
 			} else if (o.temp.length() > 0) {
 				float tsz = sp(mode.equals("select") ? 28 : 34);
 				p.setTypeface(Fonts.bold(PlacesActivity.this));
@@ -861,6 +853,7 @@ public final class PlacesActivity extends Activity {
 				}
 				right = left - px(10);
 			}
+			if (!under) right2 = right3 = right;
 			// The name, the place, the warning or the update time.
 			float y = px(14) + sp(21);
 			float nx = x;
@@ -878,13 +871,19 @@ public final class PlacesActivity extends Activity {
 			p.setTypeface(Fonts.bold(PlacesActivity.this));
 			p.setTextSize(ns);
 			float nw = p.measureText(shown);
-			if (nw > right - nx && nw > 0) ns = Math.max(sp(13), ns * (right - nx) / nw);
+			// v3.026.01 (Viorel 29.12): side by side the cards keep one size of letters; a long name ends in "…".
+			if (!flow && nw > right - nx && nw > 0) ns = Math.max(sp(13), ns * (right - nx) / nw);
 			text(c, true, ns, fitText(shown, right - nx, true, ns), nx, y, ink, Paint.Align.LEFT);
 			y += sp(14) * 1.35f;
-			text(c, false, sp(14), fitText(placeLine(list.get(idx)), right - x, false, sp(14)), x, y, dim, Paint.Align.LEFT);
+			text(c, false, sp(14), fitText(placeLine(list.get(idx)), right2 - x, false, sp(14)), x, y, dim, Paint.Align.LEFT);
 			y += sp(14) * 1.35f;
 			if (hasWhen()) {
-				text(c, false, sp(13), fitText(o.when, right - x, false, sp(13)), x, y, dim, Paint.Align.LEFT);
+				// the word "updated" goes first when the line is short of room: the day and the hour say it
+				p.setTypeface(Fonts.reg(PlacesActivity.this));
+				p.setTextSize(sp(13));
+				String when = o.when;
+				if (under && p.measureText(when) > right3 - x) when = when.substring(when.indexOf(' ') + 1);
+				text(c, false, sp(13), fitText(when, right3 - x, false, sp(13)), x, y, dim, Paint.Align.LEFT);
 			} else if (mode.equals("sort")) {
 				text(c, false, sp(13), Tr.t("Screen ", "Ecranul ") + (idx + 1), x, y, dim, Paint.Align.LEFT);
 			}
@@ -944,47 +943,6 @@ public final class PlacesActivity extends Activity {
 			if (max <= 0 || p.measureText(s) <= max) return s;
 			int n = p.breakText(s, true, max - p.measureText("…"), null);
 			return s.substring(0, Math.max(0, n)) + "…";
-		}
-	}
-
-	/** v2.152: the cards side by side, as many as fit on a line, then on the next line. */
-	private final class Flow extends android.view.ViewGroup {
-		Flow() {
-			super(PlacesActivity.this);
-		}
-
-		@Override
-		protected void onMeasure(int wm, int hm) {
-			int max = MeasureSpec.getSize(wm), gap = px(12), x = 0, y = 0, lineH = 0;
-			for (int k = 0; k < getChildCount(); k++) {
-				View v = getChildAt(k);
-				v.measure(MeasureSpec.makeMeasureSpec(max, MeasureSpec.AT_MOST), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
-				if (x > 0 && x + v.getMeasuredWidth() > max) {
-					x = 0;
-					y += lineH + gap;
-					lineH = 0;
-				}
-				x += v.getMeasuredWidth() + gap;
-				lineH = Math.max(lineH, v.getMeasuredHeight());
-			}
-			setMeasuredDimension(max, y + lineH + gap);
-		}
-
-		@Override
-		protected void onLayout(boolean changed, int l, int t, int r, int b) {
-			int max = r - l, gap = px(12), x = 0, y = 0, lineH = 0;
-			for (int k = 0; k < getChildCount(); k++) {
-				View v = getChildAt(k);
-				int w = v.getMeasuredWidth(), h = v.getMeasuredHeight();
-				if (x > 0 && x + w > max) {
-					x = 0;
-					y += lineH + gap;
-					lineH = 0;
-				}
-				v.layout(x, y, x + w, y + h);
-				x += w + gap;
-				lineH = Math.max(lineH, h);
-			}
 		}
 	}
 

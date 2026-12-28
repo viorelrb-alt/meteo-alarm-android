@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.026 · 29.12.2026
+Versiunea curentă: v.3.026.01 · 29.12.2026
 » Pe scurt, ce aduce această versiune:
 »@map Cardul hărții|În Parcele, un card cu desenul unei parcele deschide harta; se strânge într-o linie subțire.
 »@mountain Teren pe hartă|Butonul de sub ochi deschide relieful parcelei.

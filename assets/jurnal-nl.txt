@@ -1,4 +1,4 @@
-Huidige versie: v.3.026 · 29.12.2026
+Huidige versie: v.3.026.01 · 29.12.2026
 » Kort gezegd, wat deze versie brengt:
 »@map Kaartvak|In Percelen opent een kaart met de tekening van een perceel de kaart; hij klapt in tot een dunne lijn.
 »@mountain Terrein op de kaart|De knop onder het oog opent het reliëf van het perceel.

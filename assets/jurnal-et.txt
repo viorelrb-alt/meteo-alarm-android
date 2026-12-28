@@ -1,4 +1,4 @@
-Praegune versioon: v.3.026 · 29.12.2026
+Praegune versioon: v.3.026.01 · 29.12.2026
 » Lühidalt, mida see versioon toob:
 »@map Kaardikaart|Põldudes avab põllujoonisega kaart kaardi; see voldib end õhukeseks jooneks.
 »@mountain Maastik kaardil|Nupp silma all avab põllu reljeefi.

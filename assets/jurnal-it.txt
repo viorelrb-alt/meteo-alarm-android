@@ -1,4 +1,4 @@
-Versione attuale: v.3.026 · 29.12.2026
+Versione attuale: v.3.026.01 · 29.12.2026
 » In breve, cosa porta questa versione:
 »@map Scheda mappa|In Parcelle, una scheda con il disegno di una parcella apre la mappa; si riduce a una linea sottile.
 »@mountain Terreno sulla mappa|Il pulsante sotto l'occhio apre il rilievo della parcella.

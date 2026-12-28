@@ -136,4 +136,31 @@ public final class Villages {
 		double dy = (c.lat - la) * 111.2, dx = (c.lon - lo) * 111.2 * Math.cos(Math.toRadians(la));
 		return Math.sqrt(dx * dx + dy * dy) <= km ? c : null;
 	}
+
+	/** How near a village's centre the phone is to be in it, and how far that centre is from the town's. */
+	private static final double PART_KM = 1.5, APART_KM = 2.5;
+
+	/**
+	 * v3.026.01 (Viorel 21.12: in Slobozia Nouă the app showed Slobozia): the village of TOWN at
+	 * LA LO, when it lies apart from the town: the nearest locality is within PART_KM, its centre
+	 * at least APART_KM from TOWN's (same county) and nearer to the phone; else null. The map
+	 * service names the whole municipality there; districts near the centre keep the town's name.
+	 */
+	public Cities.City part(double la, double lo, String town) {
+		Cities.City v = at(la, lo, PART_KM);
+		if (v == null || town == null) return null;
+		String t = Warnings.fold(town);
+		if (Warnings.fold(v.name).equals(t)) return null;
+		for (int i = 0; i < size; i++) {
+			if (!county[i].equals(v.county) || !Warnings.fold(name[i]).equals(t)) continue;
+			boolean apart = km(lat[i], lon[i], v.lat, v.lon) >= APART_KM;
+			return apart && km(la, lo, v.lat, v.lon) < km(la, lo, lat[i], lon[i]) ? v : null;
+		}
+		return null;
+	}
+
+	private static double km(double la1, double lo1, double la2, double lo2) {
+		double dy = (la2 - la1) * 111.2, dx = (lo2 - lo1) * 111.2 * Math.cos(Math.toRadians(la1));
+		return Math.sqrt(dx * dx + dy * dy);
+	}
 }
