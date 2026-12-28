@@ -558,7 +558,7 @@ final class EditPage {
 	/** The parcel drawn small with its split lines and the subparcels' colours. */
 	private View splitDrawing() {
 		final double[] c = p.corners;
-		final List<double[]> pcs = c == null ? new ArrayList<double[]>() : ro.meteoalarm.android.core.Crops.pieces(c, st.cuts);
+		final List<double[]> pcs = c == null ? new ArrayList<double[]>() : ro.meteoalarm.android.core.Crops.pieces(c, st);
 		final int[] cols = ro.meteoalarm.android.core.Crops.colors(st);
 		View v = new View(a) {
 			final Paint pt = new Paint(Paint.ANTI_ALIAS_FLAG);

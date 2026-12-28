@@ -283,6 +283,8 @@ final class MapView extends View {
 		/** v2.280 (Viorel 01.12): the split lines (lat1, lon1, lat2, lon2) and the subparcels' colours, or null. */
 		java.util.List<double[]> cuts;
 		int[] cols;
+		/** v3.021: the subparcels' own outlines (when the split is not by lines). */
+		java.util.List<double[]> parts;
 
 		Pin(long id, double lat, double lon, String name) {
 			this.id = id;
@@ -1173,7 +1175,8 @@ final class MapView extends View {
 			paint.setTextSize(13 * dp);
 			paint.setFakeBoldText(true);
 			for (Pin p : pins) if (p.poly != null) {
-				if (p.cuts != null && !p.cuts.isEmpty() && p.cols != null) drawSplit(c, p.poly, p.cuts, p.cols, null, world, left, top, false);
+				if (p.parts != null && p.cols != null) drawParts(c, p.poly, p.parts, p.cols, world, left, top);
+				else if (p.cuts != null && !p.cuts.isEmpty() && p.cols != null) drawSplit(c, p.poly, p.cuts, p.cols, null, world, left, top, false);
 				else drawPoly(c, p.poly, world, left, top, false);
 			}
 			drawTerrain(c);
@@ -1621,6 +1624,29 @@ final class MapView extends View {
 	}
 
 	/** The parcel's pieces in their colours, its outline, the dotted white lines; EDIT: the numbered points and the labels. */
+	/** v3.021: the parcel's parts, each with its colour and a dotted edge. */
+	private void drawParts(Canvas c, double[] poly, java.util.List<double[]> parts, int[] cols, double world, double left, double top) {
+		for (int i = 0; i < parts.size(); i++) {
+			paint.setStyle(Paint.Style.FILL);
+			int col = i < cols.length ? cols[i] : 0xFFB0B0A8;
+			paint.setColor((col & 0x00FFFFFF) | (terrain != null ? 0x30000000 : 0xA0000000));
+			c.drawPath(pathOf(parts.get(i), world, left, top), paint);
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(2.2f * dp);
+			paint.setColor(0xFFFFFFFF);
+			paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 7 * dp, 5 * dp }, 0));
+			c.drawPath(pathOf(parts.get(i), world, left, top), paint);
+			paint.setPathEffect(null);
+		}
+		if (poly != null) {
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(2.5f * dp);
+			paint.setColor(0xFFFFFFFF);
+			c.drawPath(pathOf(poly, world, left, top), paint);
+		}
+		paint.setStyle(Paint.Style.FILL);
+	}
+
 	private void drawSplit(Canvas c, double[] poly, java.util.List<double[]> cuts, int[] cols, String[] labels, double world, double left, double top, boolean edit) {
 		java.util.List<double[]> pcs = ro.meteoalarm.android.core.Crops.pieces(poly, cuts);
 		paint.setStyle(Paint.Style.FILL);

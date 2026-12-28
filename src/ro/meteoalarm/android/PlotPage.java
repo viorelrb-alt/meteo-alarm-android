@@ -128,6 +128,10 @@ final class PlotPage {
 		st.cuts.addAll(s.st.copy().cuts);
 		st.subs.clear();
 		st.subs.addAll(s.st.copy().subs);
+		st.polys.clear();
+		st.polys.addAll(s.st.copy().polys);
+		st.gps.clear();
+		st.gps.putAll(s.st.gps);
 		last = new Snap(corners, st);
 		undoBtn.setAlpha(undo.isEmpty() ? 0.4f : 1f);
 		undoBtn.setEnabled(!undo.isEmpty());
@@ -446,15 +450,10 @@ final class PlotPage {
 		panel();
 	}
 
-	/** New corners: kept, the split lines moved onto the new edges. */
+	/** New corners: kept, the split lines and the parts moved onto the new edges. */
 	private void setCorners(double[] c) {
+		Crops.follow(st, corners, c);
 		corners = c.clone();
-		for (double[] cut : st.cuts)
-			for (int e = 0; e < 2; e++) {
-				double[] on = Crops.onEdge(corners, cut[2 * e], cut[2 * e + 1]);
-				cut[2 * e] = on[0];
-				cut[2 * e + 1] = on[1];
-			}
 		fitSubs();
 		commit();
 		refresh();
@@ -462,6 +461,7 @@ final class PlotPage {
 
 	/** As many subparcels as pieces; the new ones without a crop, the extra ones dropped. */
 	private void fitSubs() {
+		if (!st.polys.isEmpty()) return;
 		int n = Math.max(1, Crops.pieces(corners, st.cuts).size());
 		while (st.subs.size() < n) st.subs.add(new Crops.Sub());
 		while (st.subs.size() > n) st.subs.remove(st.subs.size() - 1);
@@ -469,7 +469,7 @@ final class PlotPage {
 	}
 
 	private double[] shares() {
-		return Crops.shares(st, Crops.pieces(corners, st.cuts));
+		return Crops.shares(st, Crops.pieces(corners, st));
 	}
 
 	private double all() {
@@ -645,51 +645,24 @@ final class PlotPage {
 		sheet.show(c);
 	}
 
+	/** v3.021: the outline's points in their window; Save there changes the outline here (kept by Save). */
 	private void coordinates() {
-		sheet = k.new Sheet(root, "pencil", Tr.t("Coordinates", "Coordonate"));
-		sheet.compact = true;
-		LinearLayout c = k.col();
-		final boolean split = mode == SPLIT;
-		if (split && st.cuts.isEmpty()) {
-			c.addView(k.text(Tr.t("Draw a line first; its points are typed here.", "Trage întâi o linie; punctele ei se scriu aici."), 15, k.ink, false), k.lp(-1, -2, 4));
-			sheet.show(c);
-			return;
-		}
-		int count = split ? st.cuts.size() * 2 : n();
-		final EditText[][] f = new EditText[count][2];
-		for (int i = 0; i < count; i++) {
-			double la = split ? st.cuts.get(i / 2)[2 * (i % 2)] : corners[2 * i], lo = split ? st.cuts.get(i / 2)[2 * (i % 2) + 1] : corners[2 * i + 1];
-			c.addView(k.caps(Tr.t("Point ", "Punctul ") + (i + 1)));
-			f[i][0] = k.field(c, Tr.t("Latitude", "Latitudine"), String.format(Locale.ROOT, "%.6f", la), "44.21437", true);
-			f[i][1] = k.field(c, Tr.t("Longitude", "Longitudine"), String.format(Locale.ROOT, "%.6f", lo), "27.30562", true);
-		}
-		sheet.buttons(c, Tr.t("Done", "Gata"), new Runnable() {
-			public void run() {
-				double[] v = new double[2 * f.length];
-				for (int i = 0; i < f.length; i++) {
-					double a = UiKit.num(f[i][0]), b = UiKit.num(f[i][1]);
-					if (Double.isNaN(a) || Double.isNaN(b) || Math.abs(a) > 85 || Math.abs(b) > 180) {
-						f[i][0].setError(Tr.t("Check the numbers", "Verifică numerele"));
-						return;
-					}
-					v[2 * i] = a;
-					v[2 * i + 1] = b;
-				}
-				sheet.close();
-				if (split) {
-					for (int i = 0; i < f.length; i++) {
-						double[] on = Crops.onEdge(corners, v[2 * i], v[2 * i + 1]);
-						st.cuts.get(i / 2)[2 * (i % 2)] = on[0];
-						st.cuts.get(i / 2)[2 * (i % 2) + 1] = on[1];
-					}
-					fitSubs();
-					commit();
-					refresh();
-				} else setCorners(v);
-				Log3.i(act, split ? "ÎMPARTE" : "CONTUR", p.name + ": coordonate scrise de mână");
+		CoordsPage.What w = new CoordsPage.What();
+		w.name = p.name;
+		w.sub = p.name + " \u00B7 " + ha(hectares(corners));
+		w.points = corners.clone();
+		w.country = Nav.country(act, null, corners[0], corners[1]);
+		w.gps.putAll(st.gps);
+		w.save = new CoordsPage.Save() {
+			public void save(double[] points, java.util.Map<String, Double> gps) {
+				st.gps.clear();
+				st.gps.putAll(gps);
+				setCorners(points);
+				Log3.i(act, "CONTUR", p.name + ": coordonate scrise de mână");
+				act.closeCoords();
 			}
-		});
-		sheet.show(c);
+		};
+		act.openCoords(w);
 	}
 
 	/** The corners guessed from the satellite picture, around the parcel's middle. */
@@ -863,7 +836,7 @@ final class PlotPage {
 		act.plotDone(id);
 	}
 
-	private static boolean inPoly(double[] c, double la, double lo) {
+	static boolean inPoly(double[] c, double la, double lo) {
 		boolean in = false;
 		int n = c.length / 2;
 		for (int i = 0, j = n - 1; i < n; j = i++) {

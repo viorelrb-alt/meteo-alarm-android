@@ -1125,11 +1125,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.280 (Viorel 01.12): a split parcel with its subparcels' colours and the dotted lines.
 		if (pp == null) {
 			wx.cuts = null;
+			wx.parts = null;
 			wx.cols = null;
 		} else if (wxSplitOf != pp.id) {
 			wxSplitOf = pp.id;
 			ro.meteoalarm.android.core.Crops.State cst = CropStore.state(this, pp);
 			wx.cuts = cst.split() ? cst.cuts : null;
+			wx.parts = cst.split() && !cst.polys.isEmpty() ? cst.polys : null;
 			wx.cols = cst.split() ? ro.meteoalarm.android.core.Crops.colors(cst) : null;
 		}
 		wx.set(w, h, r, pp != null ? pp.lat : s.city.lat, pp != null ? pp.lon : s.city.lon, poly, s.dark, Region.imperial(this, s.city), s.wxLayer, me, onMe);

@@ -20,7 +20,7 @@ public final class Crops {
 	// --- A subparcel's crop ----------------------------------------------------------------------
 
 	public static final class Sub {
-		/** 'A'..'D' ('A' alone: the whole parcel). */
+		/** 'A', 'B'... ('A' alone: the whole parcel). */
 		public char code = 'A';
 		/** The crop (a key of Agro.CROPS or the farmer's own name), its type, the variety, the sowing date ("" none). */
 		public String crop = "", variety = "", sow = "";
@@ -35,6 +35,9 @@ public final class Crops {
 		public String askAfter = "";
 		/** The variety's maturity: 0 early, 1 mid (the default), 2 late. */
 		public int mat = 1;
+		/** v3.021: the crop planned after this one ("" none) and its type. */
+		public String next = "";
+		public int nextType = -1;
 
 		public Agro.Crop crop() {
 			if (crop.length() == 0) return null;
@@ -60,6 +63,8 @@ public final class Crops {
 			s.pct = pct;
 			s.askAfter = askAfter;
 			s.mat = mat;
+			s.next = next;
+			s.nextType = nextType;
 			return s;
 		}
 	}
@@ -68,6 +73,14 @@ public final class Crops {
 	public static final class State {
 		public final List<double[]> cuts = new ArrayList<double[]>();
 		public final List<Sub> subs = new ArrayList<Sub>();
+		/**
+		 * v3.021: each subparcel's own outline (lat, lon pairs), in the subparcels' order; empty when
+		 * the parcel is split by lines. The share of each is in its pct, so the parts may leave ground
+		 * free (one deleted).
+		 */
+		public final List<double[]> polys = new ArrayList<double[]>();
+		/** v3.021: the GPS error (metres) of the points taken with the phone, by gpsKey(). */
+		public final Map<String, Double> gps = new LinkedHashMap<String, Double>();
 		/** The area declared by the farmer (ha), NaN: the one inside the corners. */
 		public double declared = Double.NaN;
 
@@ -89,6 +102,8 @@ public final class Crops {
 			o.subs.clear();
 			for (Sub s : subs) o.subs.add(s.copy());
 			for (double[] c : cuts) o.cuts.add(c.clone());
+			for (double[] c : polys) o.polys.add(c.clone());
+			o.gps.putAll(gps);
 			o.declared = declared;
 			return o;
 		}
@@ -105,6 +120,14 @@ public final class Crops {
 				if (s.mat != 1) b.append('\t').append(s.mat);
 				b.append('\n');
 			}
+			for (int k = 0; k < subs.size() && polys.size() == subs.size(); k++) {
+				b.append("poly\t").append(subs.get(k).code).append('\t');
+				double[] q = polys.get(k);
+				for (int i = 0; i + 1 < q.length; i += 2) b.append(i > 0 ? ";" : "").append(q[i]).append(',').append(q[i + 1]);
+				b.append('\n');
+			}
+			for (Sub s : subs) if (s.next.length() > 0) b.append("next\t").append(s.code).append('\t').append(clean(s.next)).append('\t').append(s.nextType).append('\n');
+			for (Map.Entry<String, Double> e : gps.entrySet()) b.append("gps\t").append(e.getKey()).append('\t').append(e.getValue()).append('\n');
 			return b.toString();
 		}
 
@@ -120,7 +143,23 @@ public final class Crops {
 						String[] v = p[1].split(",");
 						if (v.length == 4 && st.cuts.size() < 2)
 							st.cuts.add(new double[] { Double.parseDouble(v[0]), Double.parseDouble(v[1]), Double.parseDouble(v[2]), Double.parseDouble(v[3]) });
-					} else if (p[0].equals("sub") && p.length > 6 && st.subs.size() < 4) {
+					} else if (p[0].equals("poly") && p.length > 2) {
+						String[] v = p[2].split(";");
+						double[] q = new double[2 * v.length];
+						for (int i = 0; i < v.length; i++) {
+							String[] ll = v[i].split(",");
+							q[2 * i] = Double.parseDouble(ll[0]);
+							q[2 * i + 1] = Double.parseDouble(ll[1]);
+						}
+						if (q.length >= 6) st.polys.add(q);
+					} else if (p[0].equals("next") && p.length > 3) {
+						Sub u = st.sub(p[1].charAt(0));
+						if (u != null) {
+							u.next = p[2];
+							u.nextType = parseInt(p[3], -1);
+						}
+					} else if (p[0].equals("gps") && p.length > 2) st.gps.put(p[1], Double.parseDouble(p[2]));
+					else if (p[0].equals("sub") && p.length > 6 && st.subs.size() < MAX_PARTS) {
 						Sub s = new Sub();
 						s.code = p[1].length() > 0 ? p[1].charAt(0) : (char) ('A' + st.subs.size());
 						s.crop = p[2];
@@ -142,6 +181,7 @@ public final class Crops {
 				}
 			}
 			if (st.subs.isEmpty()) st.subs.add(new Sub());
+			if (st.polys.size() != st.subs.size()) st.polys.clear();
 			return st;
 		}
 	}
@@ -251,6 +291,22 @@ public final class Crops {
 
 	// --- The split ---------------------------------------------------------------------------------
 
+	/** The most parts a parcel is split into (A to Z). */
+	public static final int MAX_PARTS = 26;
+
+	/** The key of a point in State.gps: moved by hand, a point loses its GPS error. */
+	public static String gpsKey(double la, double lo) {
+		return String.format(Locale.US, "%.6f,%.6f", la, lo);
+	}
+
+	/** v3.021: the subparcels' outlines: their own when they have them, else cut by the split lines. */
+	public static List<double[]> pieces(double[] corners, State st) {
+		if (st.polys.isEmpty() || st.polys.size() != st.subs.size()) return pieces(corners, st.cuts);
+		List<double[]> out = new ArrayList<double[]>();
+		for (double[] q : st.polys) out.add(q.clone());
+		return out;
+	}
+
 	/** The pieces of polygon CORNERS (lat, lon pairs) cut by CUTS, in the order A, B, C, D (north to south, west to east). */
 	public static List<double[]> pieces(double[] corners, List<double[]> cuts) {
 		List<double[]> out = new ArrayList<double[]>();
@@ -341,6 +397,57 @@ public final class Crops {
 		for (int k : idx) o.add(l.get(k));
 		l.clear();
 		l.addAll(o);
+	}
+
+	/**
+	 * v3.021: the outline moved from WAS to NOW (typed points, moved corners): the lines go back onto
+	 * its edges; the parts' points on an old edge stay at the same place along the new one.
+	 */
+	public static void follow(State st, double[] was, double[] now) {
+		for (double[] cut : st.cuts)
+			for (int e = 0; e < 2; e++) {
+				double[] on = onEdge(now, cut[2 * e], cut[2 * e + 1]);
+				cut[2 * e] = on[0];
+				cut[2 * e + 1] = on[1];
+			}
+		if (st.polys.isEmpty()) return;
+		int n = was.length / 2;
+		double cos = Math.cos(Math.toRadians(was[0]));
+		for (double[] q : st.polys)
+			for (int i = 0; i + 1 < q.length; i += 2) {
+				double best = 1.5 / 111320.0, at = 0;
+				int edge = -1;
+				for (int k = 0; k < n; k++) {
+					int j = (k + 1) % n;
+					double dx = (was[2 * j + 1] - was[2 * k + 1]) * cos, dy = was[2 * j] - was[2 * k];
+					double px = (q[i + 1] - was[2 * k + 1]) * cos, py = q[i] - was[2 * k], l2 = dx * dx + dy * dy;
+					double t = l2 == 0 ? 0 : Math.max(0, Math.min(1, (px * dx + py * dy) / l2));
+					double d = Math.hypot(px - t * dx, py - t * dy);
+					if (d < best) {
+						best = d;
+						edge = k;
+						at = t;
+					}
+				}
+				if (edge < 0) continue;
+				if (now.length == was.length) {
+					int j = (edge + 1) % n;
+					q[i] = now[2 * edge] + at * (now[2 * j] - now[2 * edge]);
+					q[i + 1] = now[2 * edge + 1] + at * (now[2 * j + 1] - now[2 * edge + 1]);
+				} else {
+					double[] on = onEdge(now, q[i], q[i + 1]);
+					q[i] = on[0];
+					q[i + 1] = on[1];
+				}
+			}
+		shareOut(st, now);
+	}
+
+	/** v3.021: each part's share of the parcel, from its outline. */
+	public static void shareOut(State st, double[] corners) {
+		double all = hectares(corners);
+		if (st.polys.size() != st.subs.size() || !(all > 0)) return;
+		for (int k = 0; k < st.subs.size(); k++) st.subs.get(k).pct = hectares(st.polys.get(k)) / all * 100;
 	}
 
 	public static double[] centre(double[] p) {
