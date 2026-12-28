@@ -3112,10 +3112,13 @@ public final class PlacesActivity extends Activity {
 		return null;
 	}
 
+	/** v3.023.01 (Viorel 28.12): the title shrinks to fit its row (down to FitText.FLOOR) instead of being cut with "...". */
 	private TextView title(String t) {
-		TextView v = text(t, 22, ink, true);
-		v.setSingleLine(true);
-		v.setEllipsize(android.text.TextUtils.TruncateAt.END);
+		FitText v = new FitText(this, 1, 0.5f);
+		v.setText(t);
+		v.setTextColor(ink);
+		v.setTypeface(Fonts.of(this, true));
+		TextSize.size(v, 22, ts);
 		v.setPadding(px(8), 0, px(8), 0);
 		if (Build.VERSION.SDK_INT >= 28) v.setAccessibilityHeading(true);
 		return v;

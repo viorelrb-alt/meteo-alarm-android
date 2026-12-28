@@ -870,7 +870,7 @@ The forecast for this hour at the town.	Selle tunni prognoos asulas.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Päeva prognoos asulas: kõrgeim ja madalaim temperatuur, ilm ja vihma tõenäosus.
 Direction	Suund
 Latitude	Laiuskraad
-Longitude	Pikkuskraad
+Longitude	Pikkus
 Place	Koht
 GPS accuracy	GPS-i täpsus
 the town (no GPS fix)	asula (GPS-ita)
@@ -881,7 +881,7 @@ In the theme's colours; all of them move for 3 seconds when the screen opens, af
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Päike / Kuu, UV, Õietolm, Niiskus, Õhukvaliteet, Rõhk, Tuul, Nähtavus, Kompass. Puudutus mis tahes kastil (ka tundidel ja päevadel) näitab ülal väärtust ja all selgitusi.
 Big compass	Suur kompass
 Show the weather	Ilma kuvamine
-Daily forecast	Päevaprognoos
+Daily forecast	Päevad
 Hourly forecast	Tunniprognoos
  · list	 · loend
 you are here	oled siin
@@ -2115,7 +2115,7 @@ Location, Notifications and Run in the background on one page, each with Allow.	
 On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lehel Põllud ülemine nupp ⇄: viib sinu asulad, lemmikud, põllud (koos kultuuride ajalooga) ja seaded faili kaudu teise seadmesse.
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › ⇄ Eksport / Import.
 Area from the corners	Pindala nurkadest
-Declared area	Deklareeritud pindala
+Declared area	Deklar. pindala
 ha, optional	ha, valikuline
 Declared area, hectares	Deklareeritud pindala, hektarit
 The statistics use the declared area when there is one.	Statistika kasutab deklareeritud pindala, kui see on olemas.

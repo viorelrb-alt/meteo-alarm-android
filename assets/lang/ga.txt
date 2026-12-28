@@ -870,7 +870,7 @@ The forecast for this hour at the town.	An réamhaisnéis don uair seo sa bhaile
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Réamhaisnéis an lae sa bhaile: an teocht is airde agus is ísle, an aimsir agus an seans báistí.
 Direction	Treo
 Latitude	Leathan
-Longitude	Domhanfhad
+Longitude	Fad
 Place	Áit
 GPS accuracy	Cruinneas GPS
 the town (no GPS fix)	an baile (gan GPS)
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Bainte? ›
 + irrigation 	+ uisciú 
 Moved to the bin: 	Bogtha go dtí an bosca bruscair: 
 Back without changes	Ar ais gan athruithe
-Split 	Roinn: 
+Split 	Roinn 
 Split points	Pointí roinnte
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Tarraing pointe feadh an imill nó scríobh a chomhordanáidí (✎). Leanann na dathanna cineál bhairr gach fophháirce.
 Shares	Scaireanna

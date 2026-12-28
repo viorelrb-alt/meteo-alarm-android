@@ -1225,7 +1225,7 @@ Heading	Ξεστάχυασμα
 Heat 	Καύσωνας 
 Heat stress	Καυσωνας
 High risk of 	Υψηλός κίνδυνος: 
-History and forecast	Ιστορικό και πρόγνωση
+History and forecast	Ιστορικό, πρόγνωση
 Hoarfrost	Πάχνη
 Hottest hour	Θερμότερη ώρα
 Hour 	Ώρα 
@@ -1329,7 +1329,7 @@ Veraison	Περκασμός
 Vs. last year	Εναντι πέρσι
 Wait	Περίμενε
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Παρακολούθησε το αγροτεμάχιο· ίσως χρειαστεί επέμβαση αν η υγρασία διαρκέσει.
-Water & Soil	Νερό, έδαφος
+Water & Soil	Νερό/έδαφος
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Νερό & Έδαφος: βροχή και εξάτμιση (ET₀) 7 ημερών και το ισοζύγιο· το γράφημα του παρελθόντος και των επόμενων 7 ημερών· έδαφος στα 6 και 18 cm, υγρασία επιφάνειας, μηχανήματα στο χωράφι.
 Wet leaf	Υγρό φύλλο
 Wet leaf hours	Ώρες υγρού φύλλου
@@ -2120,13 +2120,13 @@ ha, optional	ha, προαιρετικά
 Declared area, hectares	Δηλωμένη έκταση, εκτάρια
 The statistics use the declared area when there is one.	Τα στατιστικά χρησιμοποιούν τη δηλωμένη έκταση όταν υπάρχει.
 Split	Χώρισμα
-Not split	Ολόκληρο
-one crop on the whole parcel	μία καλλιέργεια
+Not split	Όλο
+one crop on the whole parcel	1 καλλιέργεια
 Put the parcel's corners on the map first.	Βάλε πρώτα τις γωνίες του αγροτεμαχίου στον χάρτη.
 Join back	Ένωση ξανά
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Η αλλαγή καλλιέργειας ή ημερομηνίας σποράς γράφεται στο ιστορικό του αγροτεμαχίου· τα προηγούμενα στοιχεία μένουν εκεί.
 Crop · 	Καλλιέργεια · 
-Variety / hybrid	Ποικιλία/υβρίδιο
+Variety / hybrid	Ποικιλία
 optional	προαιρετικά
 Harvest (set by you)	Συγκομιδή (από σένα)
 Estimated harvest (from degree-days)	Εκτιμώμενη συγκομιδή (βαθμοημ.)
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Συγκόμισες; ›
 + irrigation 	+ άρδευση 
 Moved to the bin: 	Μεταφέρθηκαν στον κάδο: 
 Back without changes	Πίσω χωρίς αλλαγές
-Split 	Διαχωρισμός: 
+Split 	Χώρισε 
 Split points	Σημεία διαχωρισμού
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Σύρε ένα σημείο κατά μήκος της άκρης ή γράψε τις συντεταγμένες του (✎). Τα χρώματα ακολουθούν τον τύπο καλλιέργειας κάθε υποτεμαχίου.
 Shares	Μερίδια

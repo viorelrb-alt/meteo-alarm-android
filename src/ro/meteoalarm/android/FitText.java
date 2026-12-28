@@ -14,6 +14,8 @@ import android.widget.TextView;
  */
 class FitText extends TextView {
 	private int lines;
+	/** v3.023.01 (Viorel 28.12): the smallest size the text may shrink to, as a share of its size; below it the text ends with "…". */
+	static final float FLOOR = 0.5f;
 	private float min;
 	private float base;
 	/** v2.047: at most this size in pixels (0: none), so titles of one page come out the same size. */
@@ -56,23 +58,51 @@ class FitText extends TextView {
 		return this;
 	}
 
-	/** Did the size SZ leave the text whole in AVAIL pixels? */
-	boolean fits(float sz, int avail) {
+	/** Did the size SZ leave the text whole in AVAIL pixels, on ROWS rows? */
+	boolean fits(float sz, int avail, int rows) {
 		String s = getText().toString();
 		TextPaint p = new TextPaint(getPaint());
 		p.setTextSize(sz);
-		if (lines == 1) return p.measureText(s) <= avail;
+		if (rows == 1) return p.measureText(s) <= avail;
 		for (String w : s.split("\\s+"))
 			if (p.measureText(w) > avail) return false;
 		StaticLayout l = new StaticLayout(s, p, avail, Layout.Alignment.ALIGN_NORMAL, 1, 0, false);
-		return l.getLineCount() <= lines;
+		return l.getLineCount() <= rows;
 	}
 
-	/** The size the text gets in AVAIL pixels. */
+	boolean fits(float sz, int avail) {
+		return fits(sz, avail, rows);
+	}
+
+	/** v3.023.01 (Viorel 28.12): the smallest letter size that is still read with the naked eye: 11 sp (the smallest size of Material's type scale). */
+	static final float READABLE_SP = 11f;
+	/** The rows the text uses now (a one-row text goes to two only when one row would be too small to read). */
+	private int rows = 1;
+
+	/** The size the text gets in AVAIL pixels; sets the rows it uses. */
 	float sizeFor(int avail) {
 		float sz = cap > 0 ? Math.min(base, cap) : base;
-		while (sz > base * min && !fits(sz, avail)) sz *= 0.95f;
-		return Math.max(sz, base * min);
+		float floor = Math.min(min, FLOOR);
+		rows = lines;
+		if (lines == 1) {
+			float readable = Math.min(sz, TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, READABLE_SP, getResources().getDisplayMetrics()));
+			float one = sz;
+			while (one > readable && !fits(one, avail, 1)) one *= 0.95f;
+			if (fits(Math.max(one, readable), avail, 1)) return Math.max(one, readable);
+			// too small for one row: two rows, as large as the width allows (the words stay whole)
+			float two = sz;
+			while (two > readable && !fits(two, avail, 2)) two *= 0.95f;
+			if (fits(Math.max(two, readable), avail, 2)) {
+				rows = 2;
+				return Math.max(two, readable);
+			}
+			// last resorts: smaller than readable on one row, down to the floor, then "..."
+			float f = readable;
+			while (f > base * floor && !fits(f, avail, 1)) f *= 0.95f;
+			return Math.max(f, base * floor);
+		}
+		while (sz > base * floor && !fits(sz, avail)) sz *= 0.95f;
+		return Math.max(sz, base * floor);
 	}
 
 	@Override
@@ -80,9 +110,15 @@ class FitText extends TextView {
 		int avail = MeasureSpec.getSize(wSpec) - getCompoundPaddingLeft() - getCompoundPaddingRight();
 		if (base > 0 && avail > 0 && MeasureSpec.getMode(wSpec) != MeasureSpec.UNSPECIFIED) {
 			float sz = sizeFor(avail);
+			if (lines == 1) {
+				if (rows == 2 && getMaxLines() != 2) {
+					setSingleLine(false);
+					setMaxLines(2);
+				} else if (rows == 1 && getMaxLines() != 1) setSingleLine(true);
+			}
 			if (Math.abs(getTextSize() - sz) > 0.3f) super.setTextSize(TypedValue.COMPLEX_UNIT_PX, sz);
 			// v3.021.01: when even the smallest size does not fit (large text, a long word), the end is cut with "…", not drawn over the edge.
-			setEllipsize(fits(sz, avail) ? null : android.text.TextUtils.TruncateAt.END);
+			setEllipsize(fits(sz, avail, rows) ? null : android.text.TextUtils.TruncateAt.END);
 		}
 		super.onMeasure(wSpec, hSpec);
 	}

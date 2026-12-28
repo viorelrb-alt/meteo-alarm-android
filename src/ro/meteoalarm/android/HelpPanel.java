@@ -1060,7 +1060,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			LinearLayout tx = new LinearLayout(c);
 			tx.setOrientation(LinearLayout.VERTICAL);
 			if (heads != null && heads[k] != null) {
-				TextView n = new TextView(c);
+				TextView n = new FitText(c, 1, 0.5f);
 				n.setTypeface(bold);
 				TextSize.size(n, 15.5f, ts);
 				n.setTextColor(ink());
@@ -1105,7 +1105,9 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		row.addView(iv, ip);
 		LinearLayout txt = new LinearLayout(c);
 		txt.setOrientation(LinearLayout.VERTICAL);
-		TextView n = new TextView(c);
+		// v3.023.01 (Viorel 28.12): a card title stays on one row, smaller when long; a question (the start page) is a sentence and keeps its rows.
+		boolean ask = name.endsWith("?") || name.endsWith(";");
+		TextView n = ask ? new TextView(c) : new FitText(c, 1, 0.5f);
 		n.setTypeface(bold);
 		TextSize.size(n, 17, ts);
 		n.setTextColor(ink());
@@ -1255,7 +1257,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		iv.setImageBitmap(badge);
 		int s = (int) (48 * dp);
 		top.addView(iv, new LinearLayout.LayoutParams(s, s));
-		TextView n = new TextView(c);
+		TextView n = new FitText(c, 1, 0.5f); // v3.023.01: one row, smaller when long
 		n.setTypeface(bold);
 		TextSize.size(n, 18, ts);
 		n.setTextColor(ink());

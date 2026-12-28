@@ -247,7 +247,7 @@ Dress warmly and limit time outdoors.	Klæd dig varmt på og vær mindst muligt 
 Do not light fires outdoors.	Tænd ikke bål udendørs.
 H	T
 MOON	MÅNE
-HUMIDITY	LUFTFUGTIGHED
+HUMIDITY	FUGT
 AIR QUALITY	LUFT
 PRESSURE	LUFTTRYK
 WIND	VIND
@@ -870,7 +870,7 @@ The forecast for this hour at the town.	Prognosen for denne time i byen.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Prognosen for dagen i byen: den højeste og laveste temperatur, vejret og chancen for regn.
 Direction	Retning
 Latitude	Bredde
-Longitude	Længdegrad
+Longitude	Længde
 Place	Sted
 GPS accuracy	GPS-nøjagtighed
 the town (no GPS fix)	byen (ingen GPS)
@@ -1202,7 +1202,7 @@ Earthquake	Jordskælv
 Edit parcel	Rediger mark
 Emergence	Fremspiring
 Estimated stage	Anslået stadie
-Evaporation	Fordampning
+Evaporation	Afdampning
 Evaporation (ET₀) 7 days	Fordampning (ET₀) 7 dage
 Flowering	Blomstring
 Forage	Foderafgrøder
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Høstet? ›
 + irrigation 	+ vanding 
 Moved to the bin: 	Flyttet til papirkurven: 
 Back without changes	Tilbage uden ændringer
-Split 	Opdel: 
+Split 	Del 
 Split points	Delepunkter
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Træk et punkt langs kanten, eller skriv dets koordinater (✎). Farverne følger hver delmarks afgrødetype.
 Shares	Andele

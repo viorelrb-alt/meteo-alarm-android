@@ -2159,7 +2159,7 @@ Have you harvested? ›	Zozbierané? ›
 + irrigation 	+ zavlažovanie 
 Moved to the bin: 	Presunuté do koša: 
 Back without changes	Späť bez zmien
-Split 	Rozdeliť: 
+Split 	Deliť 
 Split points	Deliace body
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Potiahni bod pozdĺž okraja alebo zadaj jeho súradnice (✎). Farby zodpovedajú typu plodiny každej čiastkovej parcely.
 Shares	Podiely

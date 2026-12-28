@@ -621,7 +621,7 @@ final class EditPage {
 		LinearLayout ct = col();
 		ct.addView(caps(Tr.t("Crop", "Cultura"), dim));
 		FitText cn = tv(c == null ? Tr.t("choose…", "alege…") : c.name() + "  ·  " + Agro.typeName(c.type), 16, true, c == null ? accent : ink);
-		cn.rows(2);
+		cn.rows(3); // v3.023.01: a crop name stays whole, so a narrow column gets a third row instead of "..."
 		ct.addView(cn, wide(4));
 		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
 		cl.leftMargin = px(12);

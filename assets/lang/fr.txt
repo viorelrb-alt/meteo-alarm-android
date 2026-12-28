@@ -1208,7 +1208,7 @@ Flowering	Floraison
 Forage	Fourrages
 Frost	Gel
 Fruit set	Nouaison
-Fungal diseases	Maladies fongiques
+Fungal diseases	Champignons
 GDD base 	Base GDD 
 GDD on the same date	GDD à la même date
 GDD since 	GDD depuis 
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	évaporation (ET₀)
 firm ground	sol portant
 forecast	prévision
 from GDD	selon les GDD
-fungal diseases	maladies fongiques
+fungal diseases	Champignons
 fungi	champignons
 green zone = sowing threshold for 	zone verte = seuil de semis pour 
 gusts max 	rafales max 
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Récolté ? ›
 + irrigation 	+ irrigation 
 Moved to the bin: 	Mises à la corbeille : 
 Back without changes	Retour sans changements
-Split 	Diviser 
+Split 	Couper 
 Split points	Points de division
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Fais glisser un point le long du bord ou saisis ses coordonnées (✎). Les couleurs suivent le type de culture de chaque sous-parcelle.
 Shares	Parts

@@ -1326,7 +1326,7 @@ Too much wind (drift).	Твърде много вятър (отвяване).
 Updated 	Обновено 
 Vegetables	Зеленчуци
 Veraison	Омекване на зърната
-Vs. last year	Спрямо миналата
+Vs. last year	Спрямо мин. година
 Wait	Изчакай
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Следи парцела; може да е нужно третиране, ако влагата се задържи.
 Water & Soil	Вода, почва
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Текуща култура
  subparcels	 подпарцела
 Record	Запиши
-Irrigation	Напояване
+Irrigation	Поливане
 Measurement	Измерване
 Treatment	Третиране
 Note	Бележка
@@ -2120,8 +2120,8 @@ ha, optional	ha, по избор
 Declared area, hectares	Декларирана площ, хектари
 The statistics use the declared area when there is one.	Статистиката използва декларираната площ, когато има такава.
 Split	Разделяне
-Not split	Цялата
-one crop on the whole parcel	една култура
+Not split	Цяла
+one crop on the whole parcel	1 култура
 Put the parcel's corners on the map first.	Първо постави ъглите на парцелата на картата.
 Join back	Обедини отново
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Промяната на културата или датата на сеитба се записва в историята на парцелата; предишните факти остават там.
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Ожъна ли? ›
 + irrigation 	+ напояване 
 Moved to the bin: 	Преместени в кошчето: 
 Back without changes	Назад без промени
-Split 	Раздели: 
+Split 	Дели 
 Split points	Точки на разделяне
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Плъзни точка по ръба или въведи координатите ѝ (✎). Цветовете следват типа култура на всяка подпарцела.
 Shares	Дялове
@@ -2427,7 +2427,7 @@ Delete the place	Изтриване на мястото
 Delete the place?	Да се изтрие ли мястото?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Запазеното място се изтрива с кошчето, след въпрос. Списъците с места се обновяват сами от GitHub.
 Town lists	Списъци с населени места
-Check, add and delete the lists of countries	Списъци на държавите: проверка, добавяне, изтриване
+Check, add and delete the lists of countries	Списъци на държавите
 Checked and saved on the phone	Проверени и запазени в телефона
 Delete the list: 	Изтрий списъка: 
 Check now	Провери сега
