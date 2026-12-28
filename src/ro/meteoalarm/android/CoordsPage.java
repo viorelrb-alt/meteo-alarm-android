@@ -222,6 +222,11 @@ final class CoordsPage {
 		return s.name + " (" + land + ")";
 	}
 
+	/** Whether the system writes its points as words (degrees, minutes, seconds). */
+	boolean degrees() {
+		return sys == DMS;
+	}
+
 	// --- The text of a point ----------------------------------------------------------------------
 
 	private static String dd(double v) {
@@ -235,7 +240,7 @@ final class CoordsPage {
 	}
 
 	/** The two fields of a point in the system chosen. */
-	private String[] fields(double la, double lo) {
+	String[] fields(double la, double lo) {
 		if (sys == DD) return new String[] { dd(la), dd(lo) };
 		if (sys == DMS) return new String[] { dms(la, 'N', 'S'), dms(lo, 'E', 'W') };
 		CoordSys s = system(sys);
@@ -244,7 +249,7 @@ final class CoordsPage {
 		return s.northFirst ? new String[] { n, e } : new String[] { e, n };
 	}
 
-	private String[] heads() {
+	String[] heads() {
 		if (sys == DD || sys == DMS) return new String[] { Tr.t("Latitude", "Latitudine"), Tr.t("Longitude", "Longitudine") };
 		CoordSys s = system(sys);
 		String unit = s.unit == 1 ? Tr.t("metres", "metri") : Tr.t("feet", "picioare");
@@ -285,7 +290,7 @@ final class CoordsPage {
 	}
 
 	/** The point of two field texts in the system chosen; null when not understood. */
-	private double[] point(String a, String b) {
+	double[] point(String a, String b) {
 		double[] p;
 		if (sys == DD || sys == DMS) p = new double[] { degrees(a), degrees(b) };
 		else {
@@ -297,7 +302,7 @@ final class CoordsPage {
 		return Double.isNaN(p[0]) || Double.isNaN(p[1]) || Math.abs(p[0]) > 85 || Math.abs(p[1]) > 180 ? null : p;
 	}
 
-	private double metresOff(double[] p) {
+	double metresOff(double[] p) {
 		double[] c = Crops.centre(w.around != null ? w.around : w.points);
 		return Math.hypot((p[0] - c[0]) * 111320, (p[1] - c[1]) * 111320 * Math.cos(Math.toRadians(c[0])));
 	}

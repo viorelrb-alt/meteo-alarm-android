@@ -417,6 +417,10 @@ public final class FarmActivity extends Activity {
 			if (!coords.back()) closeCoords();
 			return;
 		}
+		if (split != null) {
+			if (!split.back()) closeSplit();
+			return;
+		}
 		if (closeOverlay()) return;
 		// v2.001: the Statistics and the parcel's edit page.
 		if (screen.equals("farm3")) {
@@ -1372,6 +1376,7 @@ public final class FarmActivity extends Activity {
 		else if (screen.equals("map") && map != null && mapNameIn != null)
 			showMap(mapId, mapNameIn.getText().toString(), map.lat(), map.lon(), map.zoom(), mapBack);
 		if (coords != null) coords.attach(root);
+		if (split != null) split.attach(root);
 		UiKit.turnAll(root); // v2.348: a window left open takes the turned screen's size
 		if (k >= 0) {
 			final int at = k;
@@ -1693,6 +1698,21 @@ public final class FarmActivity extends Activity {
 			}
 		});
 		coords.attach(root);
+	}
+
+	/** v3.021: the split window, over the outline page (null: none). */
+	SplitWindow split;
+
+	void openSplit(PlotPage from) {
+		closeSplit();
+		split = new SplitWindow(this, new UiKit(this, dark), root.getPaddingTop() > 0 ? 0 : topIn, from.name(), from.corners(), from.state(), from.splitHost());
+		split.attach(root);
+	}
+
+	void closeSplit() {
+		if (split == null) return;
+		split.detach();
+		split = null;
 	}
 
 	void closeCoords() {
@@ -2142,12 +2162,14 @@ public final class FarmActivity extends Activity {
 	protected void onPause() {
 		super.onPause();
 		if (plot != null) plot.gpsStop();
+		if (split != null) split.gpsStop();
 	}
 
 	@Override
 	protected void onResume() {
 		super.onResume();
 		if ("plot".equals(screen) && plot != null) plot.gpsStart();
+		if (split != null) split.gpsStart();
 		// v2.360: the parcels' automatic copy, when due
 		final android.content.Context app = getApplicationContext();
 		new Thread(new Runnable() {

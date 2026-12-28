@@ -28,12 +28,13 @@ import ro.meteoalarm.android.core.Tr;
  */
 final class PlotPage {
 	static final int OUTLINE = 0, SPLIT = 1;
+	/** Opened by "Split": the split window comes over the page once. */
+	private boolean openSplit;
 
 	private final FarmActivity act;
 	private final UiKit k;
 	private final FrameLayout root;
 	final long id;
-	int mode;
 	private final Parcels.Parcel p;
 	private final Crops.State st0;
 	Crops.State st;
@@ -85,7 +86,7 @@ final class PlotPage {
 		this.k = k;
 		this.root = root;
 		this.id = src.id;
-		this.mode = mode;
+		openSplit = mode == SPLIT;
 		p = Parcels.Parcel.of(src.line());
 		st = CropStore.state(act, src);
 		st0 = st.copy();
@@ -116,6 +117,34 @@ final class PlotPage {
 			return true;
 		}
 		return false;
+	}
+
+	// What the split window takes from the page and gives back.
+
+	String name() {
+		return p.name;
+	}
+
+	double[] corners() {
+		return corners.clone();
+	}
+
+	Crops.State state() {
+		return st.copy();
+	}
+
+	SplitWindow.Host splitHost() {
+		return new SplitWindow.Host() {
+			public void cancelled() {
+				act.closeSplit();
+			}
+
+			public void saved(Crops.State result) {
+				st = result;
+				act.closeSplit();
+				save();
+			}
+		};
 	}
 
 	/** The parcel as it stands on this page (not saved yet). */
@@ -240,11 +269,9 @@ final class PlotPage {
 		gps.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				act.gpsOnMap();
-				if (PlotPage.this.mode == OUTLINE) {
-					gpsWanted = true;
-					gpsStart();
-					refresh();
-				}
+				gpsWanted = true;
+				gpsStart();
+				refresh();
 			}
 		});
 		LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(fb, fb);
@@ -314,6 +341,14 @@ final class PlotPage {
 			}
 		});
 		refresh();
+		if (openSplit) {
+			openSplit = false;
+			root.post(new Runnable() {
+				public void run() {
+					act.openSplit(PlotPage.this);
+				}
+			});
+		}
 
 		// The parcel in the free part of the map, fitted again if the screen's size settles later,
 		// until the farmer moves or zooms the map.
@@ -386,10 +421,8 @@ final class PlotPage {
 	/** The map and the panel drawn again from the page's state. */
 	private void refresh() {
 		fitSubs();
-		map.setSplitDraw(null);
 		map.setEdgeAdd(null);
-		if (mode == OUTLINE) {
-			map.setSplit(null, null, null, null, null);
+		{
 			map.setCorners(corners, new MapView.CornersMoved() {
 				public void moved(double[] c) {
 					setCorners(c);
@@ -443,39 +476,6 @@ final class PlotPage {
 					Log3.i(act, "CONTUR", p.name + ": punct adăugat (" + n() + ")");
 				}
 			});
-		} else {
-			map.setCorners(null, null);
-			map.setSplit(corners, st.cuts, Crops.colors(st), st.cuts.isEmpty() ? null : labels(), new MapView.SplitMoved() {
-				public void moved(boolean live) {
-					fitSubs();
-					map.splitLook(Crops.colors(st), labels());
-					if (!live) {
-						commit();
-						panel();
-						Log3.i(act, "ÎMPARTE", p.name + ": punct mutat pe margine");
-					}
-				}
-			});
-			map.setSplitDraw(new MapView.SplitDraw() {
-				public void line(double[] from, double[] to) {
-					double[] cut = lineCut(corners, from, to);
-					if (cut == null) return;
-					if (st.cuts.isEmpty()) st.cuts.add(cut);
-					else st.cuts.set(st.cuts.size() - 1, cut);
-					if (Crops.pieces(corners, st.cuts).size() < 2) {
-						st.cuts.remove(st.cuts.size() - 1);
-						return;
-					}
-					fitSubs();
-					commit();
-					refresh();
-					Log3.i(act, "ÎMPARTE", p.name + ": linie trasă · " + st.subs.size() + " părți");
-				}
-
-				public void piece(int i) {
-					if (i < st.subs.size() && st.split()) cropSheet(i);
-				}
-			});
 		}
 		terrain();
 		panel();
@@ -499,21 +499,6 @@ final class PlotPage {
 		for (int i = 0; i < n; i++) st.subs.get(i).code = (char) ('A' + i);
 	}
 
-	private double[] shares() {
-		return Crops.shares(st, Crops.pieces(corners, st));
-	}
-
-	private double all() {
-		return !Double.isNaN(st.declared) ? st.declared : hectares(corners);
-	}
-
-	private String[] labels() {
-		double[] sh = shares();
-		String[] l = new String[sh.length];
-		for (int i = 0; i < l.length; i++) l[i] = (char) ('A' + i) + " · " + ha(all() * sh[i] / 100) + "\n" + Math.round(sh[i]) + " %";
-		return l;
-	}
-
 	// --- The panel ------------------------------------------------------------------------------
 
 	private void panel() {
@@ -531,20 +516,18 @@ final class PlotPage {
 		String[] names = { Tr.t("Outline", "Contur"), Tr.t("Split", "Împarte") };
 		for (int i = 0; i < 2; i++) {
 			final int m = i;
-			TextView t = k.text(names[i], 15.5f, mode == i ? k.onAcc : k.ink, true);
+			TextView t = k.text(names[i], 15.5f, i == OUTLINE ? k.onAcc : k.ink, true);
 			t.setGravity(Gravity.CENTER);
 			t.setMinHeight(k.px(44));
 			t.setPadding(k.px(20), 0, k.px(20), 0);
-			if (mode == i) t.setBackground(k.round(k.accent, k.px(22), 0));
-			t.setSelected(mode == i);
-			t.setContentDescription(names[i] + (mode == i ? ", " + Tr.t("selected", "ales") : ""));
+			if (i == OUTLINE) t.setBackground(k.round(k.accent, k.px(22), 0));
+			t.setSelected(i == OUTLINE);
+			t.setContentDescription(names[i] + (i == OUTLINE ? ", " + Tr.t("selected", "ales") : ""));
 			t.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
-					if (mode == m) return;
-					mode = m;
-					note = "";
-					Log3.i(act, m == OUTLINE ? "CONTUR" : "ÎMPARTE", p.name + ": deschis");
-					refresh();
+					if (m == OUTLINE) return;
+					Log3.i(act, "ÎMPARTE", p.name + ": deschis");
+					act.openSplit(PlotPage.this);
 				}
 			});
 			seg.addView(t);
@@ -553,84 +536,30 @@ final class PlotPage {
 		panelBody.addView(head, k.lp(-1, -2, 0));
 		UiKit.Wrap chips = new UiKit.Wrap(act, k.px(8));
 		TextView hint;
-		if (mode == OUTLINE) {
-			LinearLayout r = k.row();
-			haText = k.text(ha(hectares(corners)), 24, k.ink, true);
-			r.addView(haText, k.weight(0));
-			countText = k.text(Tr.t("%n corners", "%n colțuri").replace("%n", "" + n()), 14, k.dim, false);
-			r.addView(countText);
-			panelBody.addView(r, k.lp(-1, -2, 6));
-			hint = k.text(Tr.t("Drag a corner. Tap + on a side to add one; hold a corner to delete it.", "Trage de un colț. Atinge + pe latură ca să adaugi unul; ține apăsat pe un colț ca să-l ștergi."), 14, k.dim, false);
-			chips.addView(chip(Tr.t("Find the edges", "Găsește marginile"), new Runnable() {
-				public void run() {
-					findEdges();
-				}
-			}));
-			chips.addView(chip(Tr.t("Coordinates", "Coordonate"), new Runnable() {
-				public void run() {
-					coordinates();
-				}
-			}));
-			chips.addView(chip(Tr.t("Name and crop", "Nume și cultură"), new Runnable() {
-				public void run() {
-					act.plotForm();
-				}
-			}));
-		} else {
-			hint = k.text(Tr.t("Draw a line across the parcel with your finger. Tap a part to choose its crop.", "Trage cu degetul o linie peste parcelă. Atinge o parte ca să-i alegi cultura."), 14, k.dim, false);
-			if (st.split()) {
-				double[] sh = shares();
-				int[] cols = Crops.colors(st);
-				for (int i = 0; i < st.subs.size(); i++) {
-					final int idx = i;
-					Agro.Crop c = st.subs.get(i).crop();
-					TextView t = chip("", new Runnable() {
-						public void run() {
-							cropSheet(idx);
-						}
-					});
-					android.text.SpannableString s = new android.text.SpannableString("■ " + (char) ('A' + i) + " · " + ha(all() * sh[i] / 100) + " · " + (c != null ? c.name() : Tr.t("choose the crop", "alege cultura")));
-					s.setSpan(new android.text.style.ForegroundColorSpan(cols[i]), 0, 1, 0);
-					t.setText(s);
-					chips.addView(t);
-				}
+		LinearLayout r = k.row();
+		haText = k.text(ha(hectares(corners)), 24, k.ink, true);
+		r.addView(haText, k.weight(0));
+		countText = k.text(Tr.t("%n corners", "%n colțuri").replace("%n", "" + n()), 14, k.dim, false);
+		r.addView(countText);
+		panelBody.addView(r, k.lp(-1, -2, 6));
+		hint = k.text(Tr.t("Drag a corner. Tap + on a side to add one; hold a corner to delete it.", "Trage de un colț. Atinge + pe latură ca să adaugi unul; ține apăsat pe un colț ca să-l ștergi."), 14, k.dim, false);
+		chips.addView(chip(Tr.t("Find the edges", "Găsește marginile"), new Runnable() {
+			public void run() {
+				findEdges();
 			}
-			chips.addView(chip(Tr.t("2 equal parts", "2 părți egale"), new Runnable() {
-				public void run() {
-					equal();
-				}
-			}));
-			if (st.cuts.size() == 1) chips.addView(chip(Tr.t("+ Second line", "+ A doua linie"), new Runnable() {
-				public void run() {
-					// across the first line, through the parcel's middle
-					double[] f = st.cuts.get(0), mid = Crops.centre(corners);
-					double cos = Math.cos(Math.toRadians(corners[0])), dx = (f[3] - f[1]) * cos, dy = f[2] - f[0], len = Math.max(1e-12, Math.hypot(dx, dy)) * 1000;
-					double[] c = lineCut(corners, new double[] { mid[0] - dx / len, mid[1] + dy / len / cos }, new double[] { mid[0] + dx / len, mid[1] - dy / len / cos });
-					if (c == null) return;
-					st.cuts.add(c);
-					fitSubs();
-					commit();
-					refresh();
-					Log3.i(act, "ÎMPARTE", p.name + ": a doua linie");
-				}
-			}));
-			if (!st.cuts.isEmpty()) chips.addView(chip(st.cuts.size() > 1 ? Tr.t("− Second line", "− A doua linie") : Tr.t("Join the parts", "Unește părțile"), new Runnable() {
-				public void run() {
-					st.cuts.remove(st.cuts.size() - 1);
-					fitSubs();
-					commit();
-					refresh();
-					Log3.i(act, "ÎMPARTE", p.name + ": linie ștearsă");
-				}
-			}));
-			chips.addView(chip(Tr.t("Coordinates", "Coordonate"), new Runnable() {
-				public void run() {
-					coordinates();
-				}
-			}));
-		}
+		}));
+		chips.addView(chip(Tr.t("Coordinates", "Coordonate"), new Runnable() {
+			public void run() {
+				coordinates();
+			}
+		}));
+		chips.addView(chip(Tr.t("Name and crop", "Nume și cultură"), new Runnable() {
+			public void run() {
+				act.plotForm();
+			}
+		}));
 		gpsBox = null;
-		if (gpsWanted && mode == OUTLINE) {
+		if (gpsWanted) {
 			gpsBox = k.col();
 			panelBody.addView(gpsBox, k.lp(-1, -2, 2));
 			gpsFill();
@@ -800,32 +729,6 @@ final class PlotPage {
 		return t;
 	}
 
-	private void cropSheet(final int i) {
-		if (i >= st.subs.size()) return;
-		final Crops.Sub s = st.subs.get(i);
-		sheet = k.new Sheet(root, "note", Tr.t("Crop · part ", "Cultura · partea ") + s.code);
-		sheet.compact = true;
-		LinearLayout c = k.col();
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
-		for (final Agro.Crop crop : Agro.CROPS) {
-			TextView t = chip((s.crop.equals(crop.key) ? "✓ " : "") + crop.name(), new Runnable() {
-				public void run() {
-					if (!s.crop.equals(crop.key)) s.mat = 1;
-					s.crop = crop.key;
-					s.ctype = crop.type;
-					sheet.close();
-					commit();
-					refresh();
-					Log3.i(act, "ÎMPARTE", p.name + " " + s.code + ": " + crop.key);
-				}
-			});
-			w.addView(t);
-		}
-		c.addView(w, k.lp(-1, -2, 4));
-		c.addView(k.text(Tr.t("Another crop, the variety and the sowing date: Outline › Name and crop, after Save.", "Altă cultură, soiul și data semănatului: Contur › Nume și cultură, după Salvează."), 13, k.dim, false), k.lp(-1, -2, 10));
-		sheet.show(c);
-	}
-
 	/** v3.021: the outline's points in their window; Save there changes the outline here (kept by Save). */
 	private void coordinates() {
 		CoordsPage.What w = new CoordsPage.What();
@@ -911,80 +814,6 @@ final class PlotPage {
 				}.start();
 			}
 		}, 500);
-	}
-
-	/** Two parts of the same area, the line in the direction it has (else across the parcel). */
-	private void equal() {
-		double[] base = st.cuts.isEmpty() ? Crops.firstCut(corners, true) : st.cuts.get(0);
-		if (base == null) return;
-		double[] cut = equalCut(corners, base);
-		if (cut == null) return;
-		st.cuts.clear();
-		st.cuts.add(cut);
-		fitSubs();
-		for (Crops.Sub s : st.subs) s.pct = Double.NaN;
-		commit();
-		refresh();
-		Log3.i(act, "ÎMPARTE", p.name + ": 2 părți egale");
-	}
-
-	/** Where the line through FROM and TO crosses the parcel: the crossing around the middle of what was drawn. */
-	static double[] lineCut(double[] q, double[] from, double[] to) {
-		double cos = Math.cos(Math.toRadians(q[0]));
-		double ax = from[1] * cos, ay = from[0], dx = to[1] * cos - ax, dy = to[0] - ay;
-		List<Double> ts = new ArrayList<Double>();
-		int n = q.length / 2;
-		for (int i = 0; i < n; i++) {
-			int j = (i + 1) % n;
-			double px = q[2 * i + 1] * cos, py = q[2 * i], ex = q[2 * j + 1] * cos - px, ey = q[2 * j] - py;
-			double den = dx * ey - dy * ex;
-			if (Math.abs(den) < 1e-18) continue;
-			double t = ((px - ax) * ey - (py - ay) * ex) / den, u = ((px - ax) * dy - (py - ay) * dx) / den;
-			if (u >= 0 && u < 1) ts.add(t);
-		}
-		if (ts.size() < 2) return null;
-		java.util.Collections.sort(ts);
-		double t0 = ts.get(0), t1 = ts.get(ts.size() - 1);
-		for (int i = 0; i + 1 < ts.size(); i += 2)
-			if (ts.get(i) <= 0.5 && ts.get(i + 1) >= 0.5) {
-				t0 = ts.get(i);
-				t1 = ts.get(i + 1);
-			}
-		return new double[] { ay + t0 * dy, (ax + t0 * dx) / cos, ay + t1 * dy, (ax + t1 * dx) / cos };
-	}
-
-	/** The line parallel to BASE that leaves the same area on both sides. */
-	static double[] equalCut(double[] q, double[] base) {
-		double cos = Math.cos(Math.toRadians(q[0]));
-		double dx = (base[3] - base[1]) * cos, dy = base[2] - base[0], len = Math.hypot(dx, dy);
-		if (len == 0) return null;
-		dx /= len;
-		dy /= len;
-		double nx = -dy, ny = dx, lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
-		for (int i = 0; i < q.length / 2; i++) {
-			double s = q[2 * i + 1] * cos * nx + q[2 * i] * ny;
-			lo = Math.min(lo, s);
-			hi = Math.max(hi, s);
-		}
-		double[] c = Crops.centre(q);
-		double cs = c[1] * cos * nx + c[0] * ny;
-		double[] best = null;
-		for (int it = 0; it < 40; it++) {
-			double mid = (lo + hi) / 2;
-			double la = c[0] + (mid - cs) * ny, lon = (c[1] * cos + (mid - cs) * nx) / cos;
-			double[] cut = lineCut(q, new double[] { la - dy * 0.001, lon - dx * 0.001 / cos }, new double[] { la + dy * 0.001, lon + dx * 0.001 / cos });
-			if (cut == null) break;
-			List<double[]> pcs = Crops.pieces(q, java.util.Collections.singletonList(cut));
-			if (pcs.size() != 2) break;
-			double[] a = pcs.get(0), b = pcs.get(1);
-			double[] ca = Crops.centre(a);
-			boolean aBelow = ca[1] * cos * nx + ca[0] * ny < mid;
-			double below = Crops.hectares(aBelow ? a : b), above = Crops.hectares(aBelow ? b : a);
-			best = cut;
-			if (below < above) lo = mid;
-			else hi = mid;
-		}
-		return best;
 	}
 
 	// --- Save -----------------------------------------------------------------------------------
