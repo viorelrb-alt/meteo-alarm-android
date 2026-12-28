@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Gelände noch nicht geladen
 works without internet	funktioniert ohne Internet
 Slope and lower places, from the relief of the area	Hangneigung und tiefere Stellen, aus dem Relief der Gegend
 Terrain ›	Gelände ›
-Download the terrain	Gelände laden
 Soil type	Bodentyp
 Texture	Textur
 Soil depth, cm	Bodentiefe, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Hier kann Wasser stehen
 lower ground	tiefer
 ↓ downhill	↓ bergab
 higher	höher
-Downloaded last: %s. It also downloads by itself when the corners change.	Zuletzt geladen: %s. Es lädt sich auch von selbst, wenn sich die Ecken ändern.
+Downloaded last: %s. It downloads again by itself when the corners change.	Zuletzt geladen: %s. Es lädt sich von selbst neu, wenn sich die Ecken ändern.
 On the map	Auf der Karte
 Choose a parcel first: tap its card.	Wählen Sie zuerst eine Parzelle: tippen Sie auf ihre Kachel.
 water may gather here	hier kann sich Wasser sammeln
@@ -3103,7 +3102,7 @@ Open the card	Karte öffnen
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	In Fermier 3.0 öffnet der Stift die Parzelle auf der Karte. Umriss: Ecke ziehen, + auf einer Seite fügt eine hinzu, langes Drücken löscht sie, „Kanten finden“ liest sie aus dem Satellitenbild, „Koordinaten“ öffnet die Punkte in einem Fenster. Teilen öffnet ein Fenster: längs oder quer und die Zahl der Teile wählen, jede Fläche eintippen (der letzte bekommt den Rest), einen Teil antippen, um Punkte zu verschieben oder einzutippen, dann die Kultur jetzt und die nächste. Speichern behält beides; im Umriss macht ↶ einen Schritt rückgängig.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Im Feld: die Zieltaste zeigt, wo du bist, und den GPS-Fehler. Geh zu einer Ecke und drücke „Punkt hier“; tippe zuerst eine Ecke an, um sie dorthin zu setzen. Der Fehler bleibt neben jedem Punkt; der Mittelwert steht unten. Für mehr Genauigkeit mit einem Fachgerät messen und die Koordinaten eintippen.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Koordinaten“ in der Karte der gewählten Parzelle öffnet ein Fenster mit ihren Punkten: System wählen (des Landes, GPS-Grad oder UTM), als CSV (Excel) oder KML (Google Earth) exportieren oder bearbeiten.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Im Ebenenkasten liegt das Gelände über Satellit oder Karte: grün tiefer, orange höher, weiße Linien verbinden gleiche Höhen, Pfeile zeigen bergab, schraffierte Stellen können Wasser halten (Warnung antippen). Die Legende erklärt sie; auf der Parzellenkarte ist sie eine farbige Linie, die beim Antippen aufgeht. Das Relief lädt selbst; auf der Parzellenseite zeigt „Gelände“ dasselbe Bild und lädt es von Hand.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Im Ebenenkasten liegt das Gelände über Satellit oder Karte: grün tiefer, orange höher, weiße Linien verbinden gleiche Höhen, Pfeile zeigen bergab, schraffierte Stellen können Wasser halten (Warnung antippen). Die Legende erklärt sie; auf der Parzellenkarte ist sie eine farbige Linie, die beim Antippen aufgeht. Das Relief lädt selbst; auf der Parzellenseite zeigt „Gelände“ dasselbe Bild.
 Allow the location to use “Point here”.	Erlaube den Standort, um „Punkt hier“ zu nutzen.
 Waiting for the GPS… Keep the location on, under open sky.	Warte auf GPS… Standort eingeschaltet lassen, unter freiem Himmel.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Schwache Genauigkeit: ±%s m. Kurz stehen bleiben, unter freiem Himmel.

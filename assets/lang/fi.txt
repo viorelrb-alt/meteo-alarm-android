@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Maastoa ei ole vielä ladattu
 works without internet	toimii ilman internetiä
 Slope and lower places, from the relief of the area	Kaltevuus ja matalammat kohdat alueen korkeusmuodoista
 Terrain ›	Maasto ›
-Download the terrain	Lataa maasto
 Soil type	Maalaji
 Texture	Rakenne
 Soil depth, cm	Maan syvyys, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Tässä voi seistä vettä
 lower ground	alempana
 ↓ downhill	↓ alamäki
 higher	ylempänä
-Downloaded last: %s. It also downloads by itself when the corners change.	Viimeksi ladattu: %s. Se latautuu myös itsestään, kun kulmat muuttuvat.
+Downloaded last: %s. It downloads again by itself when the corners change.	Viimeksi ladattu: %s. Se latautuu itsestään uudelleen, kun kulmat muuttuvat.
 On the map	Kartalla
 Choose a parcel first: tap its card.	Valitse ensin lohko: napauta sen ruutua.
 water may gather here	tähän voi kertyä vettä
@@ -3103,7 +3102,7 @@ Open the card	Avaa kortti
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0:ssa kynä avaa lohkon kartalle. Ääriviiva: vedä kulmaa, + sivulla lisää uuden, pitkä painallus poistaa, ”Etsi reunat” lukee ne satelliitista, ”Koordinaatit” avaa pisteet ikkunaan. Jaa avaa ikkunan: valitse pituus- tai leveyssuunta ja osien määrä, kirjoita kunkin ala (viimeinen saa loput), napauta osaa siirtääksesi tai kirjoittaaksesi pisteet, sitten nykyinen ja seuraava kasvi. Tallenna säilyttää molemmat; ääriviivassa ↶ kumoaa vaiheen.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Pellolla: tähtäinpainike näyttää sijaintisi ja GPS-virheen. Mene kulmaan ja paina ”Piste tähän”; napauta ensin kulmaa siirtääksesi sen sinne. Virhe jää jokaisen pisteen viereen; keskiarvo on alhaalla. Tarkempaan tulokseen mittaa erikoislaitteella ja kirjoita koordinaatit.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Valitun lohkon kortin ”Koordinaatit” avaa ikkunan pisteineen: valitse järjestelmä (maan, GPS-asteet tai UTM), vie CSV:ksi (Excel) tai KML:ksi (Google Earth) tai muokkaa.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Tasoruudussa Maasto tulee satelliitin tai kartan päälle: vihreä on matalampaa, oranssi korkeampaa, valkoiset viivat yhdistävät samat korkeudet, nuolet osoittavat alamäkeen ja viivoitetut kohdat voivat pidättää vettä (napauta varoitusta). Selite kertoo tarkemmin; lohkokartalla se on värillinen viiva, joka avautuu napauttamalla. Korkeustiedot latautuvat itse; lohkon sivulla ”Maasto” näyttää saman kuvan ja lataa sen käsin.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Tasoruudussa Maasto tulee satelliitin tai kartan päälle: vihreä on matalampaa, oranssi korkeampaa, valkoiset viivat yhdistävät samat korkeudet, nuolet osoittavat alamäkeen ja viivoitetut kohdat voivat pidättää vettä (napauta varoitusta). Selite kertoo tarkemmin; lohkokartalla se on värillinen viiva, joka avautuu napauttamalla. Korkeustiedot latautuvat itse; lohkon sivulla ”Maasto” näyttää saman kuvan.
 Allow the location to use “Point here”.	Salli sijainti, niin voit käyttää ”Piste tähän” -painiketta.
 Waiting for the GPS… Keep the location on, under open sky.	Odotetaan GPS:ää… Pidä sijainti päällä, avoimen taivaan alla.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Heikko tarkkuus: ±%s m. Pysy hetki paikallasi avoimen taivaan alla.

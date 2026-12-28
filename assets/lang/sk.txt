@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Terén ešte nie je stiahnutý
 works without internet	funguje bez internetu
 Slope and lower places, from the relief of the area	Sklon a nižšie miesta, z reliéfu oblasti
 Terrain ›	Terén ›
-Download the terrain	Stiahnuť terén
 Soil type	Typ pôdy
 Texture	Textúra
 Soil depth, cm	Hĺbka pôdy, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Tu môže stáť voda
 lower ground	nižšie
 ↓ downhill	↓ z kopca
 higher	vyššie
-Downloaded last: %s. It also downloads by itself when the corners change.	Naposledy stiahnuté: %s. Stiahne sa aj sám, keď sa zmenia rohy.
+Downloaded last: %s. It downloads again by itself when the corners change.	Naposledy stiahnuté: %s. Keď sa zmenia rohy, stiahne sa znova sám.
 On the map	Na mape
 Choose a parcel first: tap its card.	Najprv vyberte parcelu: ťuknite na jej kartu.
 water may gather here	tu sa môže hromadiť voda
@@ -3103,7 +3102,7 @@ Open the card	Otvoriť kartu
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Vo Fermier 3.0 ceruzka otvorí pozemok na mape. Obrys: ťahajte roh, + na strane pridá ďalší, dlhé stlačenie ho zmaže, „Nájsť okraje“ ich prečíta zo satelitu, „Súradnice“ otvoria body v okne. Rozdeliť otvorí okno: zvoľte pozdĺžne alebo naprieč a počet častí, zapíšte každú výmeru (posledná dostane zvyšok), ťuknutím na časť posuňte alebo zapíšte body, potom plodinu teraz a ďalšiu. Uložiť zachová oboje; pri obryse ↶ vráti krok.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	V poli: tlačidlo terča ukáže, kde ste, a chybu GPS. Dôjdite do rohu a stlačte „Bod tu“; najprv ťuknite na roh, ak ho tam chcete presunúť. Chyba ostáva pri každom bode; priemer je dole. Pre väčšiu presnosť merajte odborným prístrojom a súradnice zapíšte.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Súradnice“ na karte vybraného pozemku otvoria okno s bodmi: zvoľte systém (krajiny, stupne GPS alebo UTM), exportujte ako CSV (Excel) či KML (Google Earth) alebo upravte.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V ponuke vrstiev sa Terén kladie na satelit alebo mapu: zelená je nižšie, oranžová vyššie, biele čiary spájajú rovnakú výšku, šípky mieria dolu a šrafované miesta môžu držať vodu (ťuknite na varovanie). Legenda to vysvetľuje; na mape pozemkov je to farebná čiara, ktorá sa otvorí ťuknutím. Reliéf sa sťahuje sám; na stránke pozemku „Terén“ ukáže rovnaký obraz a stiahne ho ručne.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	V ponuke vrstiev sa Terén kladie na satelit alebo mapu: zelená je nižšie, oranžová vyššie, biele čiary spájajú rovnakú výšku, šípky mieria dolu a šrafované miesta môžu držať vodu (ťuknite na varovanie). Legenda to vysvetľuje; na mape pozemkov je to farebná čiara, ktorá sa otvorí ťuknutím. Reliéf sa sťahuje sám; na stránke pozemku „Terén“ ukáže rovnaký obraz.
 Allow the location to use “Point here”.	Povoľte polohu, aby ste mohli použiť „Bod tu“.
 Waiting for the GPS… Keep the location on, under open sky.	Čaká sa na GPS… Nechajte polohu zapnutú, pod otvoreným nebom.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Slabá presnosť: ±%s m. Chvíľu stojte, pod otvoreným nebom.

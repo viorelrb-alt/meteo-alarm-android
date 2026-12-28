@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Maastikku pole veel alla laaditud
 works without internet	töötab ilma internetita
 Slope and lower places, from the relief of the area	Kalle ja madalamad kohad, piirkonna reljeefi järgi
 Terrain ›	Maastik ›
-Download the terrain	Laadi maastik alla
 Soil type	Mullatüüp
 Texture	Struktuur
 Soil depth, cm	Mulla sügavus, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Siin võib vesi seista
 lower ground	madalam
 ↓ downhill	↓ allamäge
 higher	kõrgem
-Downloaded last: %s. It also downloads by itself when the corners change.	Viimati laaditud: %s. See laaditakse ka ise, kui nurgad muutuvad.
+Downloaded last: %s. It downloads again by itself when the corners change.	Viimati laaditud: %s. See laaditakse ise uuesti, kui nurgad muutuvad.
 On the map	Kaardil
 Choose a parcel first: tap its card.	Vali esmalt põld: puuduta selle ruutu.
 water may gather here	siia võib vesi koguneda
@@ -3103,7 +3102,7 @@ Open the card	Ava kaart
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0-s avab pliiats põllu kaardil. Piirjoon: lohistage nurka, küljel olev + lisab uue, pikk vajutus kustutab, „Leia servad“ loeb need satelliidilt, „Koordinaadid“ avab punktid aknas. Jaga avab akna: valige piki või risti ja osade arv, kirjutage iga pindala (viimane saab ülejäänu), puudutage osa punktide nihutamiseks või kirjutamiseks, siis praegune ja järgmine kultuur. Salvesta hoiab mõlemad; piirjoonel võtab ↶ sammu tagasi.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Põllul: sihtmärgi nupp näitab, kus olete, ja GPS-vea. Minge nurka ja vajutage „Punkt siia“; puudutage enne nurka, et see sinna tõsta. Viga jääb iga punkti kõrvale; keskmine on all. Suurema täpsuse jaoks mõõtke erivarustusega ja kirjutage koordinaadid.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Valitud põllu kaardil avab „Koordinaadid“ akna punktidega: valige süsteem (riigi oma, GPS-kraadid või UTM), eksportige CSV-na (Excel) või KML-ina (Google Earth) või muutke.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Kihtide kastis läheb Reljeef satelliidi või kaardi peale: roheline on madalam, oranž kõrgem, valged jooned ühendavad sama kõrgust, nooled näitavad allamäge ja viirutatud kohad võivad vett hoida (puudutage hoiatust). Legend selgitab; põldude kaardil on see värviline joon, mis avaneb puudutusega. Reljeef laaditakse ise; põllu lehel näitab „Reljeef“ sama pilti ja laadib selle käsitsi.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Kihtide kastis läheb Reljeef satelliidi või kaardi peale: roheline on madalam, oranž kõrgem, valged jooned ühendavad sama kõrgust, nooled näitavad allamäge ja viirutatud kohad võivad vett hoida (puudutage hoiatust). Legend selgitab; põldude kaardil on see värviline joon, mis avaneb puudutusega. Reljeef laaditakse ise; põllu lehel näitab „Reljeef“ sama pilti.
 Allow the location to use “Point here”.	Lubage asukoht, et kasutada „Punkt siia“.
 Waiting for the GPS… Keep the location on, under open sky.	Ootan GPS-i… Hoidke asukoht sees, lageda taeva all.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Nõrk täpsus: ±%s m. Seiske hetk paigal lageda taeva all.

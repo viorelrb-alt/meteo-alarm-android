@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Terrænet er ikke hentet endnu
 works without internet	virker uden internet
 Slope and lower places, from the relief of the area	Hældning og lavere steder, ud fra områdets relief
 Terrain ›	Terræn ›
-Download the terrain	Hent terrænet
 Soil type	Jordtype
 Texture	Tekstur
 Soil depth, cm	Jorddybde, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Vand kan blive stående her
 lower ground	lavere
 ↓ downhill	↓ nedad
 higher	højere
-Downloaded last: %s. It also downloads by itself when the corners change.	Senest hentet: %s. Det hentes også af sig selv, når hjørnerne ændres.
+Downloaded last: %s. It downloads again by itself when the corners change.	Senest hentet: %s. Det hentes selv igen, når hjørnerne ændres.
 On the map	På kortet
 Choose a parcel first: tap its card.	Vælg først en mark: tryk på dens felt.
 water may gather here	her kan vand samle sig
@@ -3103,7 +3102,7 @@ Open the card	Åbn kortet
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	I Fermier 3.0 åbner blyanten marken på kortet. Omrids: træk et hjørne, + på en side tilføjer et, langt tryk sletter det, »Find kanterne« læser dem fra satellitten, »Koordinater« åbner punkterne i et vindue. Del åbner et vindue: vælg på langs eller på tværs og hvor mange dele, skriv hvert areal (den sidste får resten), tryk på en del for at flytte eller skrive punkter, derefter afgrøden nu og den næste. Gem bevarer begge; på omridset fortryder ↶ et trin.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	I marken: målknappen viser, hvor du er, og GPS-fejlen. Gå til et hjørne og tryk »Punkt her«; tryk først på et hjørne for at flytte det dertil. Fejlen står ved hvert punkt; gennemsnittet står nederst. For større præcision, mål med specialudstyr og skriv koordinaterne.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	»Koordinater« på den valgte marks kort åbner et vindue med punkterne: vælg system (landets, GPS-grader eller UTM), eksportér som CSV (Excel) eller KML (Google Earth) eller redigér dem.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I lagboksen lægges Terræn oven på satellit eller kort: grønt er lavere, orange højere, hvide linjer forbinder samme højde, pile peger nedad, og skraverede steder kan holde vand (tryk på advarslen). Signaturforklaringen forklarer; på markkortet er den en farvet linje, der åbner ved et tryk. Reliefet hentes selv; på markens side viser »Terræn« samme billede og henter det manuelt.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	I lagboksen lægges Terræn oven på satellit eller kort: grønt er lavere, orange højere, hvide linjer forbinder samme højde, pile peger nedad, og skraverede steder kan holde vand (tryk på advarslen). Signaturforklaringen forklarer; på markkortet er den en farvet linje, der åbner ved et tryk. Reliefet hentes selv; på markens side viser »Terræn« samme billede.
 Allow the location to use “Point here”.	Tillad placering for at bruge »Punkt her«.
 Waiting for the GPS… Keep the location on, under open sky.	Venter på GPS… Hold placering tændt, under åben himmel.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Svag præcision: ±%s m. Stå stille et øjeblik, under åben himmel.

@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Teren jeszcze nie pobrany
 works without internet	działa bez internetu
 Slope and lower places, from the relief of the area	Nachylenie i niższe miejsca, z rzeźby okolicy
 Terrain ›	Teren ›
-Download the terrain	Pobierz teren
 Soil type	Typ gleby
 Texture	Struktura
 Soil depth, cm	Głębokość gleby, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Tu może stać woda
 lower ground	niżej
 ↓ downhill	↓ w dół
 higher	wyżej
-Downloaded last: %s. It also downloads by itself when the corners change.	Ostatnio pobrano: %s. Pobiera się też sam, gdy zmienią się rogi.
+Downloaded last: %s. It downloads again by itself when the corners change.	Ostatnio pobrano: %s. Pobiera się ponownie sam, gdy zmienią się rogi.
 On the map	Na mapie
 Choose a parcel first: tap its card.	Najpierw wybierz działkę: dotknij jej kafelka.
 water may gather here	tu może zbierać się woda
@@ -3103,7 +3102,7 @@ Open the card	Otwórz kartę
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	W Fermier 3.0 ołówek otwiera działkę na mapie. Obrys: przeciągnij róg, + na boku dodaje nowy, długie naciśnięcie go usuwa, „Znajdź krawędzie” odczytuje je z satelity, „Współrzędne” otwiera punkty w oknie. Podziel otwiera okno: wybierz wzdłuż lub w poprzek i liczbę części, wpisz każdą powierzchnię (ostatnia bierze resztę), dotknij części, aby przesunąć lub wpisać punkty, potem uprawę obecną i następną. Zapisz zachowuje oba; przy obrysie ↶ cofa krok.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	W polu: przycisk celownika pokazuje, gdzie jesteś, i błąd GPS. Idź do rogu i naciśnij „Punkt tutaj”; najpierw dotknij rogu, aby go tam przenieść. Błąd zostaje przy każdym punkcie; średnia jest na dole. Dla większej dokładności zmierz sprzętem specjalistycznym i wpisz współrzędne.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Współrzędne” w karcie wybranej działki otwierają okno z punktami: wybierz układ (krajowy, stopnie GPS lub UTM), wyeksportuj jako CSV (Excel) lub KML (Google Earth) albo edytuj.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	W polu warstw Teren leży na satelicie lub mapie: zielony niżej, pomarańczowy wyżej, białe linie łączą równe wysokości, strzałki wskazują w dół, a zakreskowane miejsca mogą trzymać wodę (dotknij ostrzeżenia). Legenda to objaśnia; na mapie działek to kolorowa linia, która otwiera się dotknięciem. Rzeźba pobiera się sama; na stronie działki „Teren” pokazuje ten sam obraz i pobiera go ręcznie.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	W polu warstw Teren leży na satelicie lub mapie: zielony niżej, pomarańczowy wyżej, białe linie łączą równe wysokości, strzałki wskazują w dół, a zakreskowane miejsca mogą trzymać wodę (dotknij ostrzeżenia). Legenda to objaśnia; na mapie działek to kolorowa linia, która otwiera się dotknięciem. Rzeźba pobiera się sama; na stronie działki „Teren” pokazuje ten sam obraz.
 Allow the location to use “Point here”.	Zezwól na lokalizację, aby użyć „Punkt tutaj”.
 Waiting for the GPS… Keep the location on, under open sky.	Czekam na GPS… Zostaw włączoną lokalizację, pod otwartym niebem.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Słaba dokładność: ±%s m. Postój chwilę, pod otwartym niebem.

@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	A terep még nincs letöltve
 works without internet	internet nélkül is működik
 Slope and lower places, from the relief of the area	Lejtés és mélyebb helyek, a környék domborzatából
 Terrain ›	Terep ›
-Download the terrain	Terep letöltése
 Soil type	Talajtípus
 Texture	Szerkezet
 Soil depth, cm	Talajmélység, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Itt megállhat a víz
 lower ground	alacsonyabb
 ↓ downhill	↓ lejtő
 higher	magasabb
-Downloaded last: %s. It also downloads by itself when the corners change.	Utoljára letöltve: %s. Magától is letöltődik, ha a sarkok változnak.
+Downloaded last: %s. It downloads again by itself when the corners change.	Utoljára letöltve: %s. Ha a sarkok változnak, magától újra letöltődik.
 On the map	A térképen
 Choose a parcel first: tap its card.	Először válasszon parcellát: koppintson a kártyájára.
 water may gather here	itt összegyűlhet a víz
@@ -3103,7 +3102,7 @@ Open the card	Kártya megnyitása
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	A Fermier 3.0-ban a ceruza a parcellát a térképen nyitja meg. Körvonal: húzzon egy sarkot, az oldalon a + újat ad, hosszú nyomás törli, a „Szélek keresése” műholdról olvassa be, a „Koordináták” ablakban nyitja a pontokat. A Felosztás ablakot nyit: válasszon hosszában vagy keresztben és a részek számát, írja be az egyes területeket (az utolsó kapja a maradékot), a részre koppintva mozgassa vagy írja be a pontokat, majd a mostani és a következő kultúrát. A Mentés mindkettőt megtartja; a körvonalnál a ↶ visszavon egy lépést.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	A földön: a célgomb megmutatja, hol van, és a GPS-hibát. Menjen egy sarokhoz, és nyomja meg a „Pont ide” gombot; előbb koppintson egy sarokra, hogy oda helyezze át. A hiba minden pont mellett megmarad; az átlag alul van. Nagyobb pontossághoz mérjen szakműszerrel, és írja be a koordinátákat.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	A kiválasztott parcella kártyáján a „Koordináták” ablakot nyit a pontokkal: válasszon rendszert (az országét, GPS-fokot vagy UTM-et), exportálja CSV-be (Excel) vagy KML-be (Google Earth), vagy szerkessze.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	A rétegek dobozában a Domborzat a műhold vagy a térkép fölé kerül: zöld alacsonyabb, narancs magasabb, a fehér vonalak azonos magasságot kötnek össze, a nyilak lefelé mutatnak, a vonalkázott helyek megtarthatják a vizet (koppintson a figyelmeztetésre). A jelmagyarázat elmondja; a parcellatérképen színes vonal, amely koppintásra nyílik. A domborzat magától letöltődik; a parcella oldalán a „Domborzat” ugyanezt a képet mutatja, és kézzel is letölti.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	A rétegek dobozában a Domborzat a műhold vagy a térkép fölé kerül: zöld alacsonyabb, narancs magasabb, a fehér vonalak azonos magasságot kötnek össze, a nyilak lefelé mutatnak, a vonalkázott helyek megtarthatják a vizet (koppintson a figyelmeztetésre). A jelmagyarázat elmondja; a parcellatérképen színes vonal, amely koppintásra nyílik. A domborzat magától letöltődik; a parcella oldalán a „Domborzat” ugyanezt a képet mutatja.
 Allow the location to use “Point here”.	Engedélyezze a helyet a „Pont ide” használatához.
 Waiting for the GPS… Keep the location on, under open sky.	Várakozás a GPS-re… Hagyja bekapcsolva a helyet, nyílt ég alatt.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Gyenge pontosság: ±%s m. Álljon egy percet nyílt ég alatt.

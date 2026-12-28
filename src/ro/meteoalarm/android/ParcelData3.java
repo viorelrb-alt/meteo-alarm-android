@@ -391,16 +391,7 @@ final class ParcelData3 {
 		st.addView(fact(Tr.t("Where water may gather", "Unde se poate aduna apa"), t.lowText(), true), k.lp(-1, -2, 8));
 		st.addView(k.text(Tr.t("A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.",
 				"Un punct de relief are circa 27 m, iar denivelările mici dintr-un câmp plat nu se văd în aceste date. Dacă apa băltește acolo, spui tu, în „Datele parcelei”."), 13, k.dim, false), k.lp(-1, -2, 8));
-		st.addView(k.text(Tr.t("Downloaded last: %s. It also downloads by itself when the corners change.", "Descărcat ultima oară: %s. Se descarcă și singur când muți colțurile.").replace("%s", t.when()), 13, k.dim, false), k.lp(-1, -2, 8));
-		TextView upd = k.button(Tr.t("Download the terrain", "Descarcă terenul"), false);
-		upd.setMinHeight(k.px(44));
-		upd.setPadding(k.px(20), 0, k.px(20), 0);
-		upd.setOnClickListener(new View.OnClickListener() {
-			public void onClick(View v) {
-				download(p, root);
-			}
-		});
-		st.addView(upd, k.lp(-2, -2, 10));
+		st.addView(k.text(Tr.t("Downloaded last: %s. It downloads again by itself when the corners change.", "Descărcat ultima oară: %s. Se descarcă din nou singur când muți colțurile.").replace("%s", t.when()), 13, k.dim, false), k.lp(-1, -2, 8));
 		c.addView(st);
 		sheet.show(c);
 		Log3.i(a, "TEREN", p.name + ": fereastra „Terenul” deschisă · " + t.summary());
@@ -446,55 +437,6 @@ final class ParcelData3 {
 				sub.setText(Tr.t("It downloads by itself when the internet is back.", "Se descarcă singur când revine internetul."));
 			}
 		});
-	}
-
-	private void download(final Parcels.Parcel p, final FrameLayout root) {
-		closeSheet();
-		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul"));
-		sheet.compact = true;
-		LinearLayout c = k.col();
-		c.addView(k.text(p.name, 15, k.dim, true));
-		final TextView msg = k.text(Tr.t("Downloading the relief…", "Se descarcă relieful…"), 16, k.ink, true);
-		c.addView(msg, k.lp(-1, -2, 8));
-		final TextView sub = k.text(Tr.t("You can go on working; the download runs in the background.", "Poți continua să lucrezi; descărcarea merge în fundal."), 13, k.dim, false);
-		c.addView(sub, k.lp(-1, -2, 6));
-		sheet.show(c);
-		final UiKit.Sheet mine = sheet;
-		final android.content.Context app = a.getApplicationContext();
-		Log3.i(a, "TEREN", p.name + ": descărcare pornită");
-		new Thread(new Runnable() {
-			public void run() {
-				final String err;
-				String e = null;
-				try {
-					Terrain t = Terrain.compute(app, p, new Terrain.Progress() {
-						public void step(final int done, final int total) {
-							ui.post(new Runnable() {
-								public void run() {
-									msg.setText(Tr.t("Downloading the relief… %s", "Se descarcă relieful… %s").replace("%s", done + "/" + total));
-								}
-							});
-						}
-					});
-					Log3.i(app, "TEREN", p.name + ": " + t.summary() + " · " + t.tiles + " plăci, " + (t.bytes / 1024) + " KB · ~" + Math.round(t.cellM) + " m/punct");
-				} catch (Exception x) {
-					e = x.getMessage() != null ? x.getMessage() : x.getClass().getSimpleName();
-					Log3.i(app, "TEREN", p.name + ": descărcarea nu a mers (" + e + ")");
-				}
-				err = e;
-				ui.post(new Runnable() {
-					public void run() {
-						if (err == null) {
-							if (sheet == mine && mine.open()) terrain(p, root);
-						}
-						else {
-							msg.setText(Tr.t("The relief could not be downloaded.", "Relieful nu s-a putut descărca."));
-							sub.setText(Tr.t("Check the internet connection and try again.", "Verifică internetul și încearcă din nou."));
-						}
-					}
-				});
-			}
-		}).start();
 	}
 
 	// --- The relief of a parcel -----------------------------------------------------------------

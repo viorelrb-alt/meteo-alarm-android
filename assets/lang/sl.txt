@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Teren še ni prenesen
 works without internet	deluje brez interneta
 Slope and lower places, from the relief of the area	Naklon in nižja mesta, iz reliefa območja
 Terrain ›	Teren ›
-Download the terrain	Prenesi teren
 Soil type	Vrsta tal
 Texture	Tekstura
 Soil depth, cm	Globina tal, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Tu lahko zastaja voda
 lower ground	nižje
 ↓ downhill	↓ navzdol
 higher	višje
-Downloaded last: %s. It also downloads by itself when the corners change.	Nazadnje preneseno: %s. Prenese se tudi sam, ko se spremenijo vogali.
+Downloaded last: %s. It downloads again by itself when the corners change.	Nazadnje preneseno: %s. Ko se spremenijo vogali, se sam prenese znova.
 On the map	Na zemljevidu
 Choose a parcel first: tap its card.	Najprej izberite parcelo: tapnite njeno ploščico.
 water may gather here	tu se lahko nabira voda
@@ -3103,7 +3102,7 @@ Open the card	Odpri kartico
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	V Fermier 3.0 svinčnik odpre parcelo na zemljevidu. Obris: povlecite vogal, + na stranici doda novega, dolg pritisk ga izbriše, »Poišči robove« jih prebere s satelita, »Koordinate« odprejo točke v oknu. Razdeli odpre okno: izberite po dolžini ali širini in število delov, vpišite vsako površino (zadnji dobi preostanek), tapnite del, da premaknete ali vpišete točke, nato sedanjo in naslednjo kulturo. Shrani ohrani oboje; pri obrisu ↶ razveljavi korak.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Na polju: gumb tarče pokaže, kje ste, in napako GPS. Pojdite do vogala in pritisnite »Točka tukaj«; najprej tapnite vogal, če ga želite premakniti tja. Napaka ostane ob vsaki točki; povprečje je spodaj. Za večjo natančnost merite s strokovno opremo in vpišite koordinate.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	»Koordinate« na kartici izbrane parcele odprejo okno s točkami: izberite sistem (državni, stopinje GPS ali UTM), izvozite kot CSV (Excel) ali KML (Google Earth) ali jih uredite.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V polju slojev je Teren čez satelit ali zemljevid: zelena je nižje, oranžna višje, bele črte povezujejo enake višine, puščice kažejo navzdol, črtkana mesta lahko zadržujejo vodo (tapnite opozorilo). Legenda to razloži; na zemljevidu parcel je barvna črta, ki se odpre s tapom. Relief se prenese sam; na strani parcele »Teren« pokaže isto sliko in jo prenese ročno.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	V polju slojev je Teren čez satelit ali zemljevid: zelena je nižje, oranžna višje, bele črte povezujejo enake višine, puščice kažejo navzdol, črtkana mesta lahko zadržujejo vodo (tapnite opozorilo). Legenda to razloži; na zemljevidu parcel je barvna črta, ki se odpre s tapom. Relief se prenese sam; na strani parcele »Teren« pokaže isto sliko.
 Allow the location to use “Point here”.	Dovolite lokacijo za uporabo »Točka tukaj«.
 Waiting for the GPS… Keep the location on, under open sky.	Čakam na GPS… Lokacija naj bo vklopljena, pod odprtim nebom.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Šibka natančnost: ±%s m. Trenutek stojte, pod odprtim nebom.

@@ -2990,7 +2990,6 @@ Terrain not downloaded yet	Terreno aún no descargado
 works without internet	funciona sin internet
 Slope and lower places, from the relief of the area	Pendiente y zonas bajas, según el relieve de la zona
 Terrain ›	Terreno ›
-Download the terrain	Descargar el terreno
 Soil type	Tipo de suelo
 Texture	Textura
 Soil depth, cm	Profundidad del suelo, cm
@@ -3101,7 +3100,7 @@ Water may stand here	Aquí puede quedar agua
 lower ground	más bajo
 ↓ downhill	↓ cuesta abajo
 higher	más alto
-Downloaded last: %s. It also downloads by itself when the corners change.	Última descarga: %s. También se descarga solo cuando cambian las esquinas.
+Downloaded last: %s. It downloads again by itself when the corners change.	Última descarga: %s. Se vuelve a descargar solo cuando cambian las esquinas.
 On the map	En el mapa
 Choose a parcel first: tap its card.	Primero elige una parcela: toca su tarjeta.
 water may gather here	aquí puede acumularse agua
@@ -3220,7 +3219,7 @@ Open the card	Abrir la ficha
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	En Fermier 3.0 el lápiz abre la parcela en el mapa. Contorno: arrastre una esquina, + en un lado añade una, una pulsación larga la borra, «Buscar bordes» los lee del satélite, «Coordenadas» abre los puntos en una ventana. Dividir abre una ventana: elija a lo largo o a lo ancho y cuántas partes, escriba cada superficie (la última toma el resto), toque una parte para mover o escribir sus puntos, luego el cultivo actual y el siguiente. Guardar conserva ambos; en el contorno, ↶ deshace un paso.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	En el campo: el botón de la diana muestra dónde está y el error GPS. Vaya a una esquina y pulse «Punto aquí»; toque antes una esquina para moverla allí. El error queda junto a cada punto; la media está abajo. Para más precisión, mida con un equipo especializado y escriba las coordenadas.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	«Coordenadas», en la ficha de la parcela elegida, abre una ventana con sus puntos: elija el sistema (del país, grados GPS o UTM), expórtelos como CSV (Excel) o KML (Google Earth) o edítelos.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	En la caja de capas, el terreno va sobre el satélite o el mapa: verde más bajo, naranja más alto, las líneas blancas unen alturas iguales, las flechas apuntan cuesta abajo y las zonas rayadas pueden retener agua (toque el aviso). La leyenda lo explica; en el mapa de parcelas es una línea de color que se abre al tocarla. El relieve se descarga solo; en la página de la parcela, «Terreno» muestra la misma imagen y la descarga a mano.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	En la caja de capas, el terreno va sobre el satélite o el mapa: verde más bajo, naranja más alto, las líneas blancas unen alturas iguales, las flechas apuntan cuesta abajo y las zonas rayadas pueden retener agua (toque el aviso). La leyenda lo explica; en el mapa de parcelas es una línea de color que se abre al tocarla. El relieve se descarga solo; en la página de la parcela, «Terreno» muestra la misma imagen.
 Allow the location to use “Point here”.	Permita la ubicación para usar «Punto aquí».
 Waiting for the GPS… Keep the location on, under open sky.	Esperando el GPS… Mantenga la ubicación activada, a cielo abierto.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Precisión baja: ±%s m. Quédese quieto un momento, a cielo abierto.

@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Теренът още не е изтеглен
 works without internet	работи без интернет
 Slope and lower places, from the relief of the area	Наклон и по-ниски места, от релефа на района
 Terrain ›	Терен ›
-Download the terrain	Изтегли терена
 Soil type	Тип почва
 Texture	Текстура
 Soil depth, cm	Дълбочина на почвата, см
@@ -2984,7 +2983,7 @@ Water may stand here	Тук може да се задържи вода
 lower ground	по-ниско
 ↓ downhill	↓ надолу
 higher	по-високо
-Downloaded last: %s. It also downloads by itself when the corners change.	Последно изтеглен: %s. Изтегля се и сам, когато ъглите се променят.
+Downloaded last: %s. It downloads again by itself when the corners change.	Последно изтеглен: %s. Изтегля се отново сам, когато ъглите се променят.
 On the map	На картата
 Choose a parcel first: tap its card.	Първо изберете парцел: докоснете неговата плочка.
 water may gather here	тук може да се събира вода
@@ -3103,7 +3102,7 @@ Open the card	Отвори картата
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Във Fermier 3.0 моливът отваря парцела върху картата. Контур: плъзнете ъгъл, + на страна добавя нов, дълго натискане го трие, „Намери краищата“ ги чете от сателита, „Координати“ отваря точките в прозорец. „Раздели“ отваря прозорец: изберете по дължина или ширина и колко части, въведете всяка площ (последната взема остатъка), докоснете част, за да местите или въведете точки, после сегашната и следващата култура. „Запази“ пази и двете; при контура ↶ връща стъпка.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	На полето: бутонът с мишената показва къде сте и GPS грешката. Отидете до ъгъл и натиснете „Точка тук“; първо докоснете ъгъл, за да го преместите там. Грешката стои до всяка точка; средната е долу. За по-голяма точност измерете със специализирана техника и въведете координатите.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Координати“ в картата на избрания парцел отваря прозорец с точките: изберете система (на държавата, GPS градуси или UTM), изнесете като CSV (Excel) или KML (Google Earth) или ги редактирайте.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	В кутията със слоеве „Терен“ се наслагва върху сателита или картата: зелено е по-ниско, оранжево по-високо, белите линии свързват еднакви височини, стрелките сочат надолу, а щрихованите места може да задържат вода (докоснете предупреждението). Легендата го обяснява; на картата с парцели тя е цветна линия, която се отваря с докосване. Релефът се изтегля сам; на страницата на парцела „Терен“ показва същата картина и я изтегля ръчно.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	В кутията със слоеве „Терен“ се наслагва върху сателита или картата: зелено е по-ниско, оранжево по-високо, белите линии свързват еднакви височини, стрелките сочат надолу, а щрихованите места може да задържат вода (докоснете предупреждението). Легендата го обяснява; на картата с парцели тя е цветна линия, която се отваря с докосване. Релефът се изтегля сам; на страницата на парцела „Терен“ показва същата картина.
 Allow the location to use “Point here”.	Разрешете местоположението, за да ползвате „Точка тук“.
 Waiting for the GPS… Keep the location on, under open sky.	Чака се GPS… Дръжте местоположението включено, под открито небе.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Слаба точност: ±%s м. Постойте малко, под открито небе.

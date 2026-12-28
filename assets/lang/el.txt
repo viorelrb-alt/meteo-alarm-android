@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Το έδαφος δεν έχει κατέβει ακ
 works without internet	λειτουργεί χωρίς ίντερνετ
 Slope and lower places, from the relief of the area	Κλίση και χαμηλότερα σημεία, από το ανάγλυφο της περιοχής
 Terrain ›	Έδαφος ›
-Download the terrain	Λήψη εδάφους
 Soil type	Τύπος εδάφους
 Texture	Υφή
 Soil depth, cm	Βάθος εδάφους, εκ.
@@ -2984,7 +2983,7 @@ Water may stand here	Εδώ μπορεί να λιμνάσει νερό
 lower ground	χαμηλότερα
 ↓ downhill	↓ κατηφόρα
 higher	ψηλότερα
-Downloaded last: %s. It also downloads by itself when the corners change.	Τελευταία λήψη: %s. Κατεβαίνει και μόνο του όταν αλλάζουν οι γωνίες.
+Downloaded last: %s. It downloads again by itself when the corners change.	Τελευταία λήψη: %s. Κατεβαίνει ξανά μόνο του όταν αλλάζουν οι γωνίες.
 On the map	Στον χάρτη
 Choose a parcel first: tap its card.	Επιλέξτε πρώτα αγροτεμάχιο: πατήστε το πλακίδιό του.
 water may gather here	εδώ μπορεί να μαζεύεται νερό
@@ -3103,7 +3102,7 @@ Open the card	Άνοιγμα κάρτας
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Στο Fermier 3.0 το μολύβι ανοίγει το αγροτεμάχιο στον χάρτη. Περίγραμμα: σύρετε μια γωνία, το + σε πλευρά προσθέτει, παρατεταμένο πάτημα σβήνει, η «Εύρεση ορίων» τα διαβάζει από τον δορυφόρο, οι «Συντεταγμένες» ανοίγουν τα σημεία σε παράθυρο. Η Διαίρεση ανοίγει παράθυρο: διαλέξτε κατά μήκος ή κατά πλάτος και πόσα μέρη, γράψτε κάθε έκταση (το τελευταίο παίρνει το υπόλοιπο), πατήστε ένα μέρος για να μετακινήσετε ή να γράψετε σημεία, μετά την καλλιέργεια τώρα και την επόμενη. Η Αποθήκευση κρατά και τα δύο· στο περίγραμμα το ↶ αναιρεί ένα βήμα.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Στο χωράφι: το κουμπί-στόχος δείχνει πού είστε και το σφάλμα GPS. Πηγαίνετε σε μια γωνία και πατήστε «Σημείο εδώ»· πατήστε πρώτα μια γωνία για να τη μεταφέρετε εκεί. Το σφάλμα μένει δίπλα σε κάθε σημείο· ο μέσος όρος είναι κάτω. Για μεγαλύτερη ακρίβεια μετρήστε με ειδικό εξοπλισμό και γράψτε τις συντεταγμένες.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Οι «Συντεταγμένες» στην κάρτα του επιλεγμένου αγροτεμαχίου ανοίγουν παράθυρο με τα σημεία: διαλέξτε σύστημα (της χώρας, μοίρες GPS ή UTM), εξαγάγετε σε CSV (Excel) ή KML (Google Earth) ή επεξεργαστείτε τα.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Στο πλαίσιο των στρωμάτων το «Ανάγλυφο» μπαίνει πάνω από δορυφόρο ή χάρτη: πράσινο χαμηλότερα, πορτοκαλί ψηλότερα, οι λευκές γραμμές ενώνουν ίσα ύψη, τα βέλη δείχνουν την κατηφόρα και τα γραμμοσκιασμένα σημεία μπορεί να κρατούν νερό (πατήστε την προειδοποίηση). Το υπόμνημα τα εξηγεί· στον χάρτη αγροτεμαχίων είναι μια έγχρωμη γραμμή που ανοίγει με πάτημα. Το ανάγλυφο κατεβαίνει μόνο του· στη σελίδα του αγροτεμαχίου το «Ανάγλυφο» δείχνει την ίδια εικόνα και την κατεβάζει χειροκίνητα.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Στο πλαίσιο των στρωμάτων το «Ανάγλυφο» μπαίνει πάνω από δορυφόρο ή χάρτη: πράσινο χαμηλότερα, πορτοκαλί ψηλότερα, οι λευκές γραμμές ενώνουν ίσα ύψη, τα βέλη δείχνουν την κατηφόρα και τα γραμμοσκιασμένα σημεία μπορεί να κρατούν νερό (πατήστε την προειδοποίηση). Το υπόμνημα τα εξηγεί· στον χάρτη αγροτεμαχίων είναι μια έγχρωμη γραμμή που ανοίγει με πάτημα. Το ανάγλυφο κατεβαίνει μόνο του· στη σελίδα του αγροτεμαχίου το «Ανάγλυφο» δείχνει την ίδια εικόνα.
 Allow the location to use “Point here”.	Επιτρέψτε την τοποθεσία για το «Σημείο εδώ».
 Waiting for the GPS… Keep the location on, under open sky.	Αναμονή GPS… Κρατήστε την τοποθεσία ανοιχτή, σε ανοιχτό ουρανό.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Χαμηλή ακρίβεια: ±%s μ. Σταθείτε λίγο, σε ανοιχτό ουρανό.

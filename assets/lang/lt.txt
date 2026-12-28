@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Reljefas dar neatsisiųstas
 works without internet	veikia be interneto
 Slope and lower places, from the relief of the area	Nuolydis ir žemesnės vietos pagal vietovės reljefą
 Terrain ›	Reljefas ›
-Download the terrain	Atsisiųsti reljefą
 Soil type	Dirvožemio tipas
 Texture	Struktūra
 Soil depth, cm	Dirvožemio gylis, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Čia gali stovėti vanduo
 lower ground	žemiau
 ↓ downhill	↓ nuokalnė
 higher	aukščiau
-Downloaded last: %s. It also downloads by itself when the corners change.	Paskutinį kartą atsiųsta: %s. Atsisiunčia ir pats, kai pasikeičia kampai.
+Downloaded last: %s. It downloads again by itself when the corners change.	Paskutinį kartą atsiųsta: %s. Pasikeitus kampams, atsisiunčia iš naujo pats.
 On the map	Žemėlapyje
 Choose a parcel first: tap its card.	Pirmiausia pasirinkite sklypą: palieskite jo kortelę.
 water may gather here	čia gali kauptis vanduo
@@ -3103,7 +3102,7 @@ Open the card	Atverti kortelę
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0 pieštukas atveria sklypą žemėlapyje. Kontūras: tempkite kampą, + ant kraštinės prideda naują, ilgas paspaudimas ištrina, „Rasti kraštus“ nuskaito juos iš palydovo, „Koordinatės“ atveria taškus lange. Dalyti atveria langą: pasirinkite išilgai ar skersai ir dalių skaičių, įrašykite kiekvieną plotą (paskutinė gauna likutį), palieskite dalį taškams perkelti ar įrašyti, paskui dabartinį ir kitą pasėlį. Įrašyti išsaugo abu; kontūre ↶ atšaukia žingsnį.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Lauke: taikinio mygtukas parodo, kur esate, ir GPS paklaidą. Nueikite į kampą ir paspauskite „Taškas čia“; pirma palieskite kampą, kad perkeltumėte jį ten. Paklaida lieka prie kiekvieno taško; vidurkis apačioje. Didesniam tikslumui matuokite specialia įranga ir įrašykite koordinates.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Pasirinkto sklypo kortelėje „Koordinatės“ atveria langą su taškais: pasirinkite sistemą (šalies, GPS laipsnius ar UTM), eksportuokite į CSV (Excel) ar KML (Google Earth) arba taisykite.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Sluoksnių laukelyje Reljefas dedamas ant palydovo ar žemėlapio: žalia žemiau, oranžinė aukščiau, baltos linijos jungia vienodus aukščius, rodyklės rodo žemyn, o subrūkšniuotos vietos gali laikyti vandenį (palieskite įspėjimą). Legenda paaiškina; sklypų žemėlapyje tai spalvota linija, atsiverianti palietus. Reljefas atsisiunčia pats; sklypo puslapyje „Reljefas“ rodo tą patį vaizdą ir atsisiunčia ranka.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Sluoksnių laukelyje Reljefas dedamas ant palydovo ar žemėlapio: žalia žemiau, oranžinė aukščiau, baltos linijos jungia vienodus aukščius, rodyklės rodo žemyn, o subrūkšniuotos vietos gali laikyti vandenį (palieskite įspėjimą). Legenda paaiškina; sklypų žemėlapyje tai spalvota linija, atsiverianti palietus. Reljefas atsisiunčia pats; sklypo puslapyje „Reljefas“ rodo tą patį vaizdą.
 Allow the location to use “Point here”.	Leiskite vietovę, kad naudotumėte „Taškas čia“.
 Waiting for the GPS… Keep the location on, under open sky.	Laukiama GPS… Palikite vietovę įjungtą, po atviru dangumi.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Silpnas tikslumas: ±%s m. Akimirką pastovėkite po atviru dangumi.
