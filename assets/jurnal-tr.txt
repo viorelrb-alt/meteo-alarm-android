@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.026 · 29.12.2026
+Geçerli sürüm: v.3.026.01 · 29.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@map Harita kartı|Parsellerde bir parsel çizimli kart haritayı açar; ince bir çizgiye katlanır.
 »@mountain Haritada arazi|Gözün altındaki düğme parselin kabartmasını açar.

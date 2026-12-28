@@ -111,7 +111,9 @@ final class Follow {
 		// The list on the phone has no region: the same name in the same country is the same town.
 		if (cur != null && near.county.length() == 0 && near.country.equals(cur.country) && Warnings.fold(near.name).equals(Warnings.fold(cur.name))) return false;
 		// Still within the old town's boundary (+150 m): it stays.
-		if (cur != null) {
+		// v3.026.01: not over a village apart from the old town, though its boundary holds it.
+		Cities.City v = cur != null && cur.country.equals("ro") ? Places.villages(ctx).part(lat, lon, cur.name) : null;
+		if (cur != null && (v == null || !Warnings.fold(v.name).equals(Warnings.fold(near.name)))) {
 			Area a = area(ctx, cur);
 			if (a != null && a.holds(lat, lon, EDGE_M)) {
 				Log.i(ctx, "WIDGET", "urmează poziția: rămâne " + cur.name + ", încă în limitele ei (+" + Math.round(EDGE_M) + " m), deși cea mai apropiată e " + near.name + " (" + at + ")");

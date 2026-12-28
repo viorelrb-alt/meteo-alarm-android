@@ -1,4 +1,4 @@
-Current version: v.3.026 · 29.12.2026
+Current version: v.3.026.01 · 29.12.2026
 » In short, what this version brings:
 »@map Map card|In Parcels, a card with a drawing of a parcel opens the map; it folds into a thin line.
 »@mountain Terrain on the map|The button under the eye opens the parcel’s relief.

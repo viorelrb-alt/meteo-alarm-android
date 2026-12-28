@@ -1,4 +1,4 @@
-Nuvarande version: v.3.026 · 29.12.2026
+Nuvarande version: v.3.026.01 · 29.12.2026
 » Kort sagt, vad den här versionen ger:
 »@map Kartkort|I Skiften öppnar ett kort med en teckning av ett skifte kartan; det fälls ihop till en tunn linje.
 »@mountain Terräng på kartan|Knappen under ögat öppnar skiftets relief.

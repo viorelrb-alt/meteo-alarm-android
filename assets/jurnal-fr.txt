@@ -1,4 +1,4 @@
-Version actuelle : v.3.026 · 29.12.2026
+Version actuelle : v.3.026.01 · 29.12.2026
 » En bref, ce qu’apporte cette version :
 »@map Carte du plan|Dans Parcelles, une carte avec le dessin d’une parcelle ouvre la carte ; elle se replie en une ligne fine.
 »@mountain Terrain sur la carte|Le bouton sous l'œil ouvre le relief de la parcelle.

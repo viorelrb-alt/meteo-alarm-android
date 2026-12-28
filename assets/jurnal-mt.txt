@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.026 · 29.12.2026
+Verżjoni attwali: v.3.026.01 · 29.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »@map Karta tal-mappa|F’Għelieqi, karta b’disinn ta’ għalqa tiftaħ il-mappa; tinġema’ f’linja rqiqa.
 »@mountain Terren fuq il-mappa|Il-buttuna taħt l-għajn tiftaħ ir-riljiev tar-raba’.

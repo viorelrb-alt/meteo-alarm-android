@@ -229,6 +229,16 @@ final class Locator {
 				}
 				if (country == null) country = "ro";
 				country = country.toLowerCase();
+				// v3.026.01 (Viorel 21.12): a village apart from its municipality keeps its own name.
+				if (country.equals("ro") && town != null) {
+					ro.meteoalarm.android.core.Cities.City v = Places.villages(ctx).part(lat, lon, town);
+					if (v != null) {
+						Log.i(ctx, "LOC", "sat separat de " + town + ": " + v.name + ", " + v.county);
+						town = v.name;
+						county = v.county;
+						district = null;
+					}
+				}
 				// United States (v2.30): the state stands where a Romanian town has its county.
 				if (country.equals("us") && state != null && state.trim().length() > 0) county = state.trim();
 				// Abroad, the warnings name the areas in the local language: ask again without a language.

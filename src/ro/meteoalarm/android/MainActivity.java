@@ -3267,6 +3267,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				boolean same = found.same(cur);
 				Area area = cur == null || same ? null : loadArea(cur);
 				boolean keep = area != null && area.holds(lat, lon, EDGE_M);
+				// v3.026.01: the municipality's boundary holds its villages too: it does not keep the town over one apart from it.
+				if (keep && home) {
+					Cities.City v = Places.villages(MainActivity.this).part(lat, lon, cur.name);
+					keep = v == null || !Warnings.fold(v.name).equals(Warnings.fold(found.name));
+				}
 				Cities.City here = keep ? new Cities.City(cur.country, cur.county, cur.name, la, lo, cur.match)
 						: new Cities.City(country, county, name, la, lo, match);
 				boolean added = cities.find(here) == null;
