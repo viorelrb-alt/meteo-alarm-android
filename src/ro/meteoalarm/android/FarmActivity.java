@@ -265,13 +265,13 @@ public final class FarmActivity extends Activity {
 		String coords = Tr.t("Parcel coordinates", "Coordonatele parcelei"), parcels = Tr.t("Parcels", "Parcele");
 		if (split != null) {
 			// v3.021: the windows over the screens have their own (?)
-			l.add(step(Tr.t("How you split", "Cum împarți"), PlotPage.helpSplitAreas(), "split"));
-			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpSplitPoints(), "points"));
-			l.add(step(Tr.t("Crop", "Cultura"), PlotPage.helpSplitCrops(), "crop"));
-		} else if (coords != null) {
-			l.add(step(Tr.t("Coordinate system", "Sistem de coordonate"), PlotPage.helpCoords(), "coords"));
-			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpEditPoints(), "points"));
-			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "gps"));
+			l.add(step(Tr.t("How you split", "Cum împarți"), PlotPage.helpSplitAreas(), "s_how"));
+			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpSplitPoints(), "s_points"));
+			l.add(step(Tr.t("Crop", "Cultura"), PlotPage.helpSplitCrops(), "s_crop"));
+		} else if (this.coords != null) {
+			l.add(step(Tr.t("Coordinate system", "Sistem de coordonate"), PlotPage.helpCoords(), "c_sys"));
+			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpEditPoints(), "c_points"));
+			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "c_points"));
 		} else if (screen.equals("plot")) {
 			l.add(step(Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot(), "plotmode"));
 			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "plotpanel"));

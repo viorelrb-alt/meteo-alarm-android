@@ -351,6 +351,7 @@ final class CoordsPage {
 
 	private View selector() {
 		LinearLayout box = k.col();
+		Tour.mark(box, "c_sys");
 		box.setPadding(k.px(14), k.px(9), k.px(14), k.px(9));
 		box.setBackground(k.round(0, k.px(14), k.ink));
 		box.addView(k.text(Tr.t("Coordinate system", "Sistem de coordonate"), 12.5f, k.dim, false));
@@ -404,7 +405,7 @@ final class CoordsPage {
 			}
 		});
 		if (w.save == null) page.buttons(csv, kml);
-		else page.buttons(csv, kml, page.button("\u270E " + Tr.t("Edit", "Editează"), true, new Runnable() {
+		else page.buttons(csv, kml, mark(page.button("\u270E " + Tr.t("Edit", "Editează"), true, new Runnable() {
 			public void run() {
 				rows.clear();
 				double[] q = current();
@@ -417,7 +418,12 @@ final class CoordsPage {
 				view = 1;
 				draw();
 			}
-		}));
+		}), "c_points"));
+	}
+
+	private static TextView mark(TextView v, String key) {
+		Tour.mark(v, key);
+		return v;
 	}
 
 	private void choose(boolean all) {

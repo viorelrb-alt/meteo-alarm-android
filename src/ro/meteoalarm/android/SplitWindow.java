@@ -330,7 +330,7 @@ final class SplitWindow {
 	private void addSketch() {
 		android.util.DisplayMetrics m = act.getResources().getDisplayMetrics();
 		int h = Math.min(k.px(230), Math.max(k.px(150), m.heightPixels / 4));
-		page.body.addView(sketch, k.lp(-1, h, 10));
+		page.body.addView(Tour.mark(sketch, "s_points"), k.lp(-1, h, 10));
 	}
 
 	private TextView chip(String s, boolean on, final Runnable run) {
@@ -410,6 +410,7 @@ final class SplitWindow {
 		controls.addView(many, k.lp(-1, -2, 4));
 		page.body.addView(controls, k.lp(-1, -2, 2));
 		summary.setVisibility(typing ? View.VISIBLE : View.GONE);
+		Tour.mark(typing ? summary : controls, "s_how");
 		controls.setVisibility(typing ? View.GONE : View.VISIBLE);
 
 		for (int i = 0; i < draft.size(); i++) row(i);
@@ -482,7 +483,9 @@ final class SplitWindow {
 				}
 			});
 			p.field = e;
-			r.addView(e, new LinearLayout.LayoutParams(k.px(104), -2));
+			// large text on a narrow phone: a shorter field, so that "points" stays whole
+			android.content.res.Configuration cf = act.getResources().getConfiguration();
+			r.addView(e, new LinearLayout.LayoutParams(k.px((TextSize.get(act) > 1.15f || cf.fontScale > 1.15f) && cf.screenWidthDp < 400 ? 68 : 104), -2));
 			p.unit = k.text("ha", 16, k.ink, true);
 			p.unit.setPadding(k.px(10), 0, 0, 0);
 			r.addView(p.unit);
@@ -492,6 +495,15 @@ final class SplitWindow {
 					openPart(p, true);
 				}
 			});
+			// longer words in another language: when the row is too narrow, "points" goes on its own line
+			int free = View.MeasureSpec.UNSPECIFIED;
+			r.measure(free, free);
+			p.dots.measure(free, free);
+			if (r.getMeasuredWidth() + p.dots.getMeasuredWidth() > act.getResources().getDisplayMetrics().widthPixels - k.px(32)) {
+				page.body.addView(r, k.lp(-1, -2, 8));
+				r = new LinearLayout(act);
+				r.setGravity(Gravity.RIGHT);
+			}
 			r.addView(p.dots, new LinearLayout.LayoutParams(-2, -2));
 		}
 		page.body.addView(r, k.lp(-1, -2, 8));
@@ -1130,6 +1142,7 @@ final class SplitWindow {
 			head.addView(x);
 		}
 		c.addView(head);
+		Tour.mark(c, "s_crop");
 		c.addView(crop(p, false), k.lp(-1, -2, 4));
 		c.addView(crop(p, true), k.lp(-1, -2, 6));
 		return c;
