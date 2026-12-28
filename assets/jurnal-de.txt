@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.021 · 28.12.2026
+Aktuelle Version: v.3.021.01 · 28.12.2026
 » Kurz gesagt, was diese Version bringt:
 »@parcel Teilen auf dem ganzen Bildschirm|Längs oder quer, Zahl der Teile und jede Fläche wählen; Punkte verschieben oder eintippen und die Kultur wählen.
 »@map Koordinaten|Lesen, bearbeiten und exportieren (CSV, KML) im System des Landes; in Rumänien Stereo 70 mit RomGEO-Daten.

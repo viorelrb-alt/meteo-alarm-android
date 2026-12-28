@@ -1,4 +1,4 @@
-Súčasná verzia: v.3.021 · 28.12.2026
+Súčasná verzia: v.3.021.01 · 28.12.2026
 » Stručne, čo prináša táto verzia:
 »@parcel Delenie na celej obrazovke|Zvolíte pozdĺžne alebo naprieč, počet častí a výmery; body posuniete alebo zapíšete a vyberiete plodinu.
 »@map Súradnice|Čítajú sa, upravujú a exportujú (CSV, KML) v systéme krajiny; v Rumunsku Stereo 70 s údajmi RomGEO.

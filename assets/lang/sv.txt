@@ -74,7 +74,7 @@ While charging at night, the screen shows a big dim clock	Vid laddning på natte
 Night clock off	Nattklockan avstängd
 Light	Ljust
 Dark	Mörkt
-Automatic	Automatiskt
+Automatic	Auto
 Last 7 days · 	Senaste 7 dagarna · 
 Downloading from EMSC…	Hämtar från EMSC…
 The list could not be downloaded. Is the internet on?	Listan kunde inte hämtas. Är internet på?
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Tänd inte eld utomhus.
 H	TIM
 MOON	MÅNE
 HUMIDITY	LUFTFUKTIGHET
-AIR QUALITY	LUFTKVALITET
+AIR QUALITY	LUFT
 PRESSURE	LUFTTRYCK
 WIND	VIND
 VISIBILITY	SIKT
@@ -299,7 +299,7 @@ SNOW	SNÖ
 PRECIPITATION	NEDERBÖRD
 snow	snö
 rain	regn
-no precipitation	ingen nederbörd
+no precipitation	inget regn
 SUN	SOL
 UV INDEX	UV-INDEX
 POLLEN	POLLEN
@@ -309,7 +309,7 @@ Very high	Mycket högt
 Extreme	Extremt
 no pollen	inget pollen
 no data	inga data
-No precipitation	Ingen nederbörd
+No precipitation	inget regn
 SNOW ICE	SNÖ, ISBILDNING
 THUNDERSTORM	ÅSKA
 FOG	DIMMA
@@ -327,7 +327,7 @@ grasses	gräs
 mugwort	gråbo
 ragweed	ambrosia
 Clear	Klart
-Mostly clear	Mestadels klart
+Mostly clear	Nästan klart
 Partly cloudy	Halvklart
 Overcast	Mulet
 Fog	Dimma
@@ -416,7 +416,7 @@ Air temperature	Lufttemperatur
 gusts 	byar 
 Wind direction	Vindriktning
 Chance of rain	Risk för regn
-Air humidity	Luftfuktighet
+Air humidity	Luftfukt
 Soil moisture	Markfuktighet
 3–9 cm, estimated	3–9 cm, uppskattad
 Soil temperature	Marktemperatur
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (prognos)
  after day 7	 efter dag 7
 16 DAYS	16 DAGAR
-7 days: rain − evaporation	7 dagar: regn − avdunstning
+7 days: rain − evaporation	7 d: regn − avdunst.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Efter Vatten i marken: BESPRUTNING (vind, regn, värme), VATTENBALANS (regn minus avdunstning, 7 dagar), ÅSKA, DYGNSGRADER, 16 DAGAR. Ett tryck förklarar var och en.
 By week	Per vecka
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE är energin ett oväder kan hämta ur luften: under 300 J/kg låg, 300–1000 måttlig, 1000–2500 hög, däröver mycket hög.
@@ -1208,7 +1208,7 @@ Flowering	Blomning
 Forage	Vall
 Frost	Frost
 Fruit set	Fruktsättning
-Fungal diseases	Svampsjukdomar
+Fungal diseases	Svamp
 GDD base 	GDD-bas 
 GDD on the same date	GDD samma datum
 GDD since 	GDD sedan 
@@ -1219,7 +1219,7 @@ Growing degree days (GDD)	Graddagar (GDD)
 Growth	Tillväxt
 Gusts 	Byar 
 HIGH RISK	HÖG RISK
-Hard frost days	Dagar med sträng frost
+Hard frost days	Frostdagar
 Harvest	Skörd
 Heading	Axgång
 Heat 	Värme 
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Skydd
 RH	RF
 RH 	RF 
 Rain 	Regn 
-Rain 7 days	Regn 7 dagar
+Rain 7 days	Regn 7 d
 Rain 7 days / 28 days	Regn 7 dagar / 28 dagar
 Rain now or soon: it washes the treatment off.	Regn nu eller snart: det sköljer bort behandlingen.
 Right for 	Lämpliga för 
@@ -1329,7 +1329,7 @@ Veraison	Färgskiftning
 Vs. last year	Mot i fjol
 Wait	Vänta
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Håll koll på skiftet; en behandling kan behövas om fukten håller i sig.
-Water & Soil	Vatten & mark
+Water & Soil	Vatten, mark
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Vatten & mark: 7 dagars regn och avdunstning (ET₀) och balansen; diagram över det förflutna och de kommande 7 dagarna; mark på 6 och 18 cm, ytfuktighet, maskiner på fältet.
 Wet leaf	Blött blad
 Wet leaf hours	Timmar med blött blad
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	avdunstning (ET₀)
 firm ground	bärig mark
 forecast	prognos
 from GDD	enligt GDD
-fungal diseases	svampsjukdomar
+fungal diseases	Svamp
 fungi	svamp
 green zone = sowing threshold for 	grön zon = såtröskel för 
 gusts max 	byar max 
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	I mm per timme, nu och de närmaste 2 timmarna; grått när det inte regnar på kartan.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Knappar i ⚙︎, 2 per rad: engelska och landets språk; Andra språk: landets övriga språk, de stora EU-språken, rumänska och telefonens.
 In the US only English and Spanish.	I USA bara engelska och spanska.
-Weather decoration	Dekoration efter vädret
+Weather decoration	Väderdekor
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	På widgetens bakgrund, efter vädret nu: snö på kanten, istappar, dimma, frost, regn, åska, vind, hetta eller sol. Stilla, ritas vid varje uppdatering; ett reglage i widgetens inställningar.
 Tap on the widget	Tryck på widgeten
 In the widget's settings: opens the app, updates the weather or opens the compass.	I widgetens inställningar: öppnar appen, uppdaterar vädret eller öppnar kompassen.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (vägledande)
 Weather map: centred on your position; tap to centre on the town	Väderkarta: centrerad på din position; tryck för att centrera på orten
 Weather map: centre on my position	Väderkarta: centrera på min position
 , no snow near now	, ingen snö i närheten nu
-no rain	inget regn
+no rain	torrt
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Lagrets tid och intervallet på kartan, inramat på färgfältet.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Svävar över sidan till höger: stående under raden med orter, bredvid varningarna; liggande under klockan.
@@ -1955,7 +1955,7 @@ Map layers	Kartlager
 View	Vy
 Weather layer	Väderlager
 Play the hours	Spela upp timmarna
-Update mode	Uppdateringsläge
+Update mode	Uppdatering
 From Downloads	Från Nedladdningar
 From the app	Från appen
 Turn on	Slå på
@@ -2322,7 +2322,7 @@ on foot	till fots
 direction	riktning
 Call 	Ring 
 Send position	Skicka position
-Stop the guidance	Stoppa vägledningen
+Stop the guidance	Stoppa guidning
 Guidance with the screen off	Vägledning med skärmen av
 Download the roads of this area	Hämta områdets vägar
 Downloading roads 	Hämtar vägar 

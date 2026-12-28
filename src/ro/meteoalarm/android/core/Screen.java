@@ -3303,8 +3303,13 @@ public final class Screen {
 	}
 
 	/** The largest size up to PX at which S fits in MAXW. */
+	/** v3.021: a list for the PC test (tools/robolectric): each text of this screen that had to be drawn smaller than asked. Null in the app. */
+	public static java.util.List<String> fitLog;
+
 	private float fit(boolean bold, float px, float maxw, String s) {
+		float asked = px;
 		while (px > 14 && g.width(bold, px, s) > maxw) px = px * 92 / 100;
+		if (fitLog != null && px < asked - 0.01f) fitLog.add(Math.round(100 * px / asked) + "%\t" + s);
 		return px;
 	}
 

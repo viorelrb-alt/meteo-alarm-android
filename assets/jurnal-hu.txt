@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.021 · 28.12.2026
+Jelenlegi verzió: v.3.021.01 · 28.12.2026
 » Röviden, mit hoz ez a verzió:
 »@parcel Felosztás teljes képernyőn|Válassza a hosszt vagy a szélességet, a részek számát és területét; mozgassa vagy írja be a pontokat és a kultúrát.
 »@map Koordináták|Olvashatók, szerkeszthetők és exportálhatók (CSV, KML) az ország rendszerében; Romániában Stereo 70, RomGEO adatokkal.

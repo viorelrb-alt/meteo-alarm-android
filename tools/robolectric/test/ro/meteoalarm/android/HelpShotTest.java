@@ -84,6 +84,10 @@ public class HelpShotTest {
 			if (a instanceof MainActivity) top.draw(new Canvas(canvas()));
 			ShadowLooper.idleMainLooper(60, java.util.concurrent.TimeUnit.MILLISECONDS);
 		}
+		if (Boolean.getBoolean("fit")) {
+			FitAudit.run(System.getProperty("lang", "ro") + " " + name, top, new int[1]);
+			FitAudit.canvas(System.getProperty("lang", "ro") + " " + name);
+		}
 	}
 
 	private Bitmap bmp;
@@ -588,6 +592,7 @@ public class HelpShotTest {
 		m.setAccessible(true);
 		m.invoke(am, System.getProperty("apk"));
 		dark = Boolean.getBoolean("dark");
+		if (Boolean.getBoolean("fit")) ro.meteoalarm.android.core.Screen.fitLog = new ArrayList<String>();
 		shots = !"false".equals(System.getProperty("shots"));
 		for (String size : System.getProperty("sizes", "a54").split(",")) for (int land = 0; land < 2; land++) {
 			// dp at xxhdpi, as Viorel's A54 shows the app (384 x 832), a small phone, a tablet

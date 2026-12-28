@@ -248,7 +248,7 @@ Do not light fires outdoors.	Tænd ikke bål udendørs.
 H	T
 MOON	MÅNE
 HUMIDITY	LUFTFUGTIGHED
-AIR QUALITY	LUFTKVALITET
+AIR QUALITY	LUFT
 PRESSURE	LUFTTRYK
 WIND	VIND
 VISIBILITY	SIGTBARHED
@@ -299,7 +299,7 @@ SNOW	SNE
 PRECIPITATION	NEDBØR
 snow	sne
 rain	regn
-no precipitation	ingen nedbør
+no precipitation	ingen regn
 SUN	SOL
 UV INDEX	UV-INDEKS
 POLLEN	POLLEN
@@ -309,7 +309,7 @@ Very high	Meget høj
 Extreme	Ekstrem
 no pollen	ingen pollen
 no data	ingen data
-No precipitation	Ingen nedbør
+No precipitation	ingen regn
 SNOW ICE	SNE, ISSLAG
 THUNDERSTORM	TORDENVEJR
 FOG	TÅGE
@@ -327,7 +327,7 @@ grasses	græsser
 mugwort	bynke
 ragweed	ambrosie
 Clear	Klart
-Mostly clear	Overvejende klart
+Mostly clear	Næsten klart
 Partly cloudy	Delvis skyet
 Overcast	Overskyet
 Fog	Tåge
@@ -416,7 +416,7 @@ Air temperature	Lufttemperatur
 gusts 	vindstød 
 Wind direction	Vindretning
 Chance of rain	Chance for regn
-Air humidity	Luftfugtighed
+Air humidity	Luftfugt
 Soil moisture	Jordfugtighed
 3–9 cm, estimated	3–9 cm, anslået
 Soil temperature	Jordtemperatur
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (prognose)
  after day 7	 efter dag 7
 16 DAYS	16 DAGE
-7 days: rain − evaporation	7 dage: regn − fordampning
+7 days: rain − evaporation	7 d: regn − fordampn.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Efter Vand i jorden: SPRØJTNING (vind, regn, varme), VANDBALANCE (regn minus fordampning, 7 dage), STORME, GRADDAGE, 16 DAGE. Et tryk forklarer hver.
 By week	Pr. uge
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE er den energi, et uvejr kan hente fra luften: under 300 J/kg lav, 300–1000 moderat, 1000–2500 høj, derover meget høj.
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Ja
 Parcel · 	Mark · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statistik · PDF: øverst felterne for nu og for perioden i én række, der kan skubbes til siden; under dem de næste 12 timer og dag for dag (de ruller). ⚙︎ ved dagene vælger perioden; PDF-knappen gemmer felterne og tabellerne.
-Screen on	Skærm tændt
+Screen on	Skærm til
 Automatic location	Automatisk placering
 Boxes in ⚙︎	Felter i ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Et felt med X: funktionen er slået til; tomt: slået fra. Et tryk skifter, og en besked siger det.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Landmandsdata (vind time for time, fugt, jord) kommer kun fra Open-Meteo, som ikke svarer nu. Når adgangen er tilbage, henter appen dem selv.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Data for de sidste 24 timer hentes; tryk igen om lidt. Hvis Open-Meteo ikke svarer, kommer de selv senere.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Regn eller sne inden for en time, efter kl. 20 regn eller sne i morgen, nye varsler og jordskælv, hver kun én gang.
-Auto location	Auto-placering
+Auto location	Auto-sted
 Select notification	Vælg notifikation
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm må ikke installere opdateringer. Tryk på Åbn indstillinger, slå Tillad fra denne kilde til, kom tilbage og tryk på Opdater igen.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker skal være slået fra, ellers afviser telefonen opdateringen. Appen kan ikke se, om den er slået til. Tryk på Indstillinger for at åbne dens side, slå den fra, kom tilbage og tryk på Fortsæt. Du kan slå den til igen efter opdateringen.
@@ -869,7 +869,7 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Prognosen for denne time i byen.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Prognosen for dagen i byen: den højeste og laveste temperatur, vejret og chancen for regn.
 Direction	Retning
-Latitude	Breddegrad
+Latitude	Bredde
 Longitude	Længdegrad
 Place	Sted
 GPS accuracy	GPS-nøjagtighed
@@ -949,7 +949,7 @@ Recent earthquakes nearby	Seneste jordskælv i nærheden
 Time, place, magnitude, distance	Tid, sted, styrke, afstand
 Rain, snow, warnings	Regn, sne, varsler
 A big dim clock while charging at night	Et stort dæmpet ur under opladning om natten
-The screen does not go off	Skærmen slukker ikke
+The screen does not go off	Skærmen forbliver tændt
 System & support	System og support
 The Farmer mode switch in ⚙︎ changes the mode. In farmer mode each hour is one wide box with its weather and its rain; on its side, two boxes one under the other, slid up and down. Picking another town goes back to normal mode.	Kontakten Landmandstilstand i ⚙︎ skifter tilstand. I landmandstilstand er hver time én bred boks med vejr og regn; på langs to bokse under hinanden, der skubbes op og ned. Vælger du en anden by, går appen tilbage til normal tilstand.
 A window in the middle of the screen, over the blurred screen; it closes with X or a tap outside it. Under the title, the place; ▲ and ▼ scroll; the source is at the bottom.	Et vindue midt på skærmen, over den slørede skærm; det lukkes med X eller et tryk udenfor. Under titlen stedet; ▲ og ▼ ruller; kilden står nederst.
@@ -1208,7 +1208,7 @@ Flowering	Blomstring
 Forage	Foderafgrøder
 Frost	Frost
 Fruit set	Frugtsætning
-Fungal diseases	Svampesygdomme
+Fungal diseases	Svampe
 GDD base 	GDD-basis 
 GDD on the same date	GDD på samme dato
 GDD since 	GDD siden 
@@ -1219,7 +1219,7 @@ Growing degree days (GDD)	Graddage (GDD)
 Growth	Vækst
 Gusts 	Vindstød 
 HIGH RISK	HØJ RISIKO
-Hard frost days	Dage med hård frost
+Hard frost days	Frostdage
 Harvest	Høst
 Heading	Skridning
 Heat 	Varme 
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Besky
 RH	RF
 RH 	RF 
 Rain 	Regn 
-Rain 7 days	Regn 7 dage
+Rain 7 days	Regn 7 d
 Rain 7 days / 28 days	Regn 7 dage / 28 dage
 Rain now or soon: it washes the treatment off.	Regn nu eller snart: den skyller behandlingen af.
 Right for 	Egnede til 
@@ -1337,7 +1337,7 @@ Wet leaf now	Våde blade nu
 What you can do	Hvad du kan gøre
 Wind 	Vind 
 Wind / gusts now	Vind / vindstød nu
-Wind and gusts	Vind og vindstød
+Wind and gusts	Vind, vindstød
 Wind · hail	Vind · hagl
 Wind, ΔT or temperature outside the ideal range.	Vind, ΔT eller temperatur uden for det ideelle interval.
 Winter cereals	Vintersæd
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	fordampning (ET₀)
 firm ground	bæredygtig jord
 forecast	prognose
 from GDD	ifølge GDD
-fungal diseases	svampesygdomme
+fungal diseases	Svampe
 fungi	svampe
 green zone = sowing threshold for 	grøn zone = såtærskel for 
 gusts max 	vindstød maks. 
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	I mm i timen, nu og de næste 2 timer; grå, når det ikke regner på kortet.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Knapper i ⚙︎, 2 pr. række: engelsk og landets sprog; Andre sprog: landets andre sprog, de store EU-sprog, rumænsk og telefonens.
 In the US only English and Spanish.	I USA kun engelsk og spansk.
-Weather decoration	Dekoration efter vejret
+Weather decoration	Vejr-pynt
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	På widgettens baggrund, efter vejret nu: sne på kanten, istapper, tåge, rimfrost, regn, uvejr, vind, hede eller sol. Stillestående, tegnet ved hver opdatering; en kontakt i widgettens indstillinger.
 Tap on the widget	Tryk på widgetten
 In the widget's settings: opens the app, updates the weather or opens the compass.	I widgettens indstillinger: åbner appen, opdaterer vejret eller åbner kompasset.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (vejledende)
 Weather map: centred on your position; tap to centre on the town	Vejrkort: centreret på din position; tryk for at centrere på byen
 Weather map: centre on my position	Vejrkort: centrer på min position
 , no snow near now	, ingen sne i nærheden nu
-no rain	ingen regn
+no rain	tørt
 mm/h	mm/t
 The layer's time and the range on the map, framed on the colour bar.	Lagets tidspunkt og intervallet på kortet, markeret med en ramme på farvebjælken.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Svæver over siden til højre: på højkant under rækken med byer, ved siden af varslerne; på tværs under uret.
@@ -1955,7 +1955,7 @@ Map layers	Kortlag
 View	Visning
 Weather layer	Vejrlag
 Play the hours	Afspil timerne
-Update mode	Opdateringstilstand
+Update mode	Opdatering
 From Downloads	Fra Overførsler
 From the app	Fra appen
 Turn on	Slå til
@@ -2120,8 +2120,8 @@ ha, optional	ha, valgfrit
 Declared area, hectares	Oplyst areal, hektar
 The statistics use the declared area when there is one.	Statistikken bruger det oplyste areal, når der er et.
 Split	Opdeling
-Not split	Ikke opdelt
-one crop on the whole parcel	én afgrøde på hele marken
+Not split	Hel
+one crop on the whole parcel	én afgrøde
 Put the parcel's corners on the map first.	Sæt først markens hjørner på kortet.
 Join back	Saml igen
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	En ændring af afgrøde eller sådato skrives i markens historik; de tidligere fakta bliver der.

@@ -109,7 +109,7 @@ Left edge	Лівий край
 Slide up or down near the left edge (a little in from it): the brightness bar appears, and sliding on it sets the brightness.	Проведіть угору чи вниз біля лівого краю (трохи всередину від нього): з'являється смуга яскравості, і проведення по ній встановлює яскравість.
 Wind arrow	Стрілка вітру
 Next to the wind: the arrow shows where the wind blows, turned with the phone (compass); the orange mark is north.	Біля вітру: стрілка показує, куди дме вітер, повернута разом із телефоном (компас); помаранчева позначка — північ.
-Night clock	Нічний годинник
+Night clock	Нічний годин.
 While the phone charges at night (sunset to sunrise) and nobody touches it for a minute: a big dim clock. A tap goes back for a minute.	Коли телефон заряджається вночі (від заходу до сходу сонця) і ніхто не торкається його хвилину: великий тьмяний годинник. Дотик повертає на хвилину.
 Warnings and earthquake	Попередження і землетрус
 Under the line, one row of boxes: the earthquake first (when there was one), then one box per warning code (red, orange, yellow). Two fit on the screen; with more, the row moves on by itself every 2 seconds and starts again from the first. You can also slide it with the finger. Tap a box: the row stops for 20 seconds and a bubble shows the details in larger letters (for a code: what it means, each warning with its period and advice; for the earthquake: magnitude, time, region, depth, epicentre and distance, how it was likely felt in your town, and all the earthquakes of the last 24 hours).	Під лінією один ряд блоків: спершу землетрус (якщо він був), потім по блоку на кожен код попередження (червоний, помаранчевий, жовтий). На екрані вміщаються два; якщо їх більше, ряд сам зсувається кожні 2 секунди і починає знову з першого. Його можна також гортати пальцем. Торкніться блоку: ряд зупиняється на 20 секунд, а бульбашка показує подробиці більшими літерами (для коду: що він означає, кожне попередження з періодом і порадою; для землетрусу: магнітуда, час, регіон, глибина, епіцентр і відстань, як його імовірно відчули у вашому місті, і всі землетруси за останні 24 години).
@@ -122,7 +122,7 @@ Slide it sideways (in landscape: up and down, two by two, without the wind box):
 Home-screen widgets	Віджети головного екрана
 Meteo Alarm widgets	Віджети Meteo Alarm
 Hold a free spot on the home screen, choose Widgets, then Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · days and "any size", each with its preview; it goes on the screen at once, without a settings window. There are three layouts: 2x2 (square: icon, temperature, town, next sunset or sunrise), 4x1 (a low strip, also with the sky) and 4x2 (wide, also with high / low and the next 5 hours), plus a small 2x1 (icon and temperature) for frames too small for them. Hold it and drag its edges: wide (about 4 columns) and one row = 4x1, wide and taller = 4x2 (the next hours, or the next days for the 4x2 · days; 3 rows or more = 4x3, with both), narrow = 2x2, narrow and one row = 2x1. The rows and columns are those of your home screen (on a tablet a row is much taller than on a phone), so the 4x1 strip works there too. It fills the frame's width; when the frame is taller than the layout needs, the widget keeps its size, centred, with the background only behind it (the rest stays see-through). A layout is never shrunk so much that the texts get too small. With active warnings a row "WARNING!" shows three pills: yellow = gray gray yellow, orange = gray orange orange, red = all red; two codes = the worse one, gray, the other; three codes = red orange yellow. A tap opens the app.	Утримуйте вільне місце на головному екрані, виберіть Віджети, потім Meteo Alarm: 2x2, 4x1, 4x2, 4x2 · дні і «будь-який розмір», кожен зі своїм попереднім переглядом; він одразу з'являється на екрані, без вікна налаштувань. Є три макети: 2x2 (квадрат: значок, температура, місто, найближчий захід чи схід сонця), 4x1 (низька смуга, також із небом) і 4x2 (широкий, також із максимумом / мінімумом і наступними 5 годинами), а також малий 2x1 (значок і температура) для рамок, замалих для них. Утримуйте його і тягніть його краї: широкий (близько 4 стовпців) і один рядок = 4x1, широкий і вищий = 4x2 (наступні години або, у 4x2 · дні, наступні дні; 3 рядки й більше = 4x3, з обома), вузький = 2x2, вузький і один рядок = 2x1. Рядки і стовпці — це ті, що на вашому головному екрані (на планшеті рядок значно вищий, ніж на телефоні), тож смуга 4x1 працює і там. Він заповнює ширину рамки; коли рамка вища, ніж потрібно макету, віджет зберігає свій розмір, по центру, з фоном лише за ним (решта лишається прозорою). Макет ніколи не зменшується настільки, щоб тексти ставали задрібними. За чинних попереджень рядок «ПОПЕРЕДЖЕННЯ!» показує три пігулки: жовтий = сірий сірий жовтий, помаранчевий = сірий помаранчевий помаранчевий, червоний = усі червоні; два коди = гірший, сірий, інший; три коди = червоний помаранчевий жовтий. Дотик відкриває застосунок.
-Widget settings	Налаштування віджета
+Widget settings	Налашт. віджета
 Hold the widget › Settings (Android 12 and newer), or ⚙︎ › Widgets. Each widget has its own: a preview; the town (as in the app, or another one with Change); Background on / off and how see-through; Colours: by the weather (blue sky, night blue, gray clouds, rain, icy snow, storm, fog), matching the phone's settings, or dark; Text colour: automatic (black on a light background), white or black. From ⚙︎ › Widgets, with several widgets, the row on top shows them all: a tap shows that one's settings. Cancel or Save.	Утримуйте віджет › Налаштування (Android 12 і новіші) або ⚙︎ › Віджети. Кожен віджет має власні: попередній перегляд; місто (як у застосунку або інше через Змінити); Фон увімк. / вимк. і наскільки прозорий; Кольори: за погодою (блакитне небо, нічна синява, сірі хмари, дощ, крижаний сніг, гроза, туман), за налаштуваннями телефона або темні; Колір тексту: автоматичний (чорний на світлому фоні), білий або чорний. У ⚙︎ › Віджети, коли їх кілька, рядок угорі показує всі: дотик показує налаштування вибраного. Скасувати або Зберегти.
 Refreshing by itself	Оновлюється сам
 The weather, the warnings and the earthquakes come by themselves, also with the app closed (for the widgets): every 15 minutes while the screen is on, every 30 minutes with the screen off, not at all between sunset and sunrise while the screen is off (it waits for the screen to come on), and every hour when the battery is below 25% and not charging. When a download fails, a notice and the line "! no data since …" under the clock say why (no internet, the server did not answer, secure connection error, server error…). When Open-Meteo is busy (HTTP 503 "overloaded") or does not answer, the forecast comes from MET Norway (api.met.no, the Norwegian weather institute) and the line under the clock says "· MET Norway"; after a "busy" the app goes straight to MET Norway for 20 minutes. Until new data comes, the last saved weather stays on the screen. Without internet the app does not try again and again: it waits for the network to come back, then brings the weather at once.	Погода, попередження і землетруси надходять самі, навіть із закритим застосунком (для віджетів): кожні 15 хвилин, коли екран увімкнений, кожні 30 хвилин, коли вимкнений, зовсім ні між заходом і сходом сонця, коли екран вимкнений (чекає, доки екран увімкнеться), і раз на годину, коли заряд нижче 25% і телефон не заряджається. Коли завантаження не вдається, повідомлення і рядок «! немає даних з …» під годинником пояснюють чому (немає інтернету, сервер не відповів, помилка захищеного з'єднання, помилка сервера…). Коли Open-Meteo зайнятий (HTTP 503 «overloaded») або не відповідає, прогноз надходить від MET Norway (api.met.no, Норвезький метеорологічний інститут), а рядок під годинником каже «· MET Norway»; після «зайнято» застосунок 20 хвилин звертається одразу до MET Norway. Доки не надійдуть нові дані, на екрані лишається остання збережена погода. Без інтернету застосунок не пробує знову й знову: чекає, доки повернеться мережа, і одразу завантажує погоду.
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Не розпалюйте вогонь надвор
 H	П
 MOON	МІСЯЦЬ
 HUMIDITY	ВОЛОГІСТЬ
-AIR QUALITY	ЯКІСТЬ ПОВІТРЯ
+AIR QUALITY	ПОВІТРЯ
 PRESSURE	ТИСК
 WIND	ВІТЕР
 VISIBILITY	ВИДИМІСТЬ
@@ -299,7 +299,7 @@ SNOW	СНІГ
 PRECIPITATION	ОПАДИ
 snow	сніг
 rain	дощ
-no precipitation	без опадів
+no precipitation	сухо
 SUN	СОНЦЕ
 UV INDEX	УФ-ІНДЕКС
 POLLEN	ПИЛОК
@@ -309,7 +309,7 @@ Very high	Дуже високий
 Extreme	Екстремальний
 no pollen	немає пилку
 no data	немає даних
-No precipitation	Без опадів
+No precipitation	сухо
 SNOW ICE	СНІГ ОЖЕЛЕДЬ
 THUNDERSTORM	ГРОЗА
 FOG	ТУМАН
@@ -327,13 +327,13 @@ grasses	злаки
 mugwort	полин
 ragweed	амброзія
 Clear	Ясно
-Mostly clear	Переважно ясно
-Partly cloudy	Мінлива хмарність
+Mostly clear	Майже ясно
+Partly cloudy	Мінлива хм.
 Overcast	Похмуро
 Fog	Туман
 Drizzle	Мряка
 Freezing drizzle	Крижана мряка
-Light rain	Невеликий дощ
+Light rain	Слабкий дощ
 Heavy rain	Сильний дощ
 Freezing rain	Крижаний дощ
 Light snow	Невеликий сніг
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (прогноз)
  after day 7	 після 7-го дня
 16 DAYS	16 ДНІВ
-7 days: rain − evaporation	7 днів: дощ − випаровування
+7 days: rain − evaporation	7 дн.: дощ − випар.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Після «Вода в ґрунті»: ОБПРИСКУВАННЯ (вітер, дощ, спека), ВОДНИЙ БАЛАНС (дощ мінус випаровування, 7 днів), ГРОЗИ, СУМА ТЕМПЕРАТУР, 16 ДНІВ. Дотик пояснює кожне.
 By week	По тижнях
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE — енергія, яку гроза може взяти з повітря: нижче 300 J/kg низька, 300–1000 помірна, 1000–2500 висока, вище — дуже висока.
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Так
 Parcel · 	Ділянка · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Статистика · PDF: угорі клітинки «зараз» і періоду в одному ряду, що зсувається вбік; під ними найближчі 12 годин і день за днем (прокручуються). ⚙︎ біля днів вибирає період; кнопка PDF зберігає клітинки й таблиці.
-Screen on	Екран увімкнений
+Screen on	Екран увімк.
 Automatic location	Автоматичне місцезнаходження
 Boxes in ⚙︎	Квадратики в ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Квадратик з X: функцію ввімкнено; порожній: вимкнено. Дотик перемикає, і повідомлення про це каже.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Дані для фермера (вітер щогодини, вологість, ґрунт) надходять лише від Open-Meteo, який зараз не відповідає. Коли доступ повернеться, застосунок сам їх завантажить.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Дані за останні 24 години завантажуються; торкніться ще раз за хвилину. Якщо Open-Meteo не відповідає, вони надійдуть самі пізніше.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Дощ або сніг протягом години, після 20:00 дощ або сніг завтра, нові попередження та землетруси, кожне лише один раз.
-Auto location	Автомісцезнаходження
+Auto location	Авто місце
 Select notification	Вибір сповіщення
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Meteo Alarm не має дозволу встановлювати оновлення. Торкніться Відкрити налаштування, увімкніть Дозволити з цього джерела, потім поверніться й знову торкніться Оновити.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: Auto Blocker має бути вимкнено, інакше телефон відхилить оновлення. Застосунок не бачить, чи він увімкнений. Торкніться Налаштування, щоб відкрити його сторінку, вимкніть його, поверніться й торкніться Продовжити. Після оновлення його можна знову ввімкнути.
@@ -882,7 +882,7 @@ Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compa
 Big compass	Великий компас
 Show the weather	Показ погоди
 Daily forecast	Прогноз по днях
-Hourly forecast	Погодинний прогноз
+Hourly forecast	Погодинно
  · list	 · список
 you are here	ви тут
 GPS position	Положення GPS
@@ -931,17 +931,17 @@ Codes on widgets	Коди на віджетах
 Three coloured lines for the warning codes, on every widget. Without codes: one blue line with the first information still in force (e.g. Frost).	Три кольорові лінії для кодів попередження на кожному віджеті. Без кодів: одна синя лінія з першою ще чинною інформацією (напр. Іній).
 (forecast up to 	(прогноз до 
 Values: being updated…	Значення: оновлюються…
-App settings	Налаштування застосунку
+App settings	Налаштування
 Make it yours	Зробіть його своїм
 Location & favourites	Місце та обране
 Choose the state	Виберіть штат
-Preferences & display	Уподобання та відображення
+Preferences & display	Вигляд і відображення
 Weather for your land plots	Погода для ваших ділянок
 Your land plots, map, statistics	Ваші ділянки, мапа, статистика
 Temperature	Температура
 Clock	Годинник
 Alerts & behaviour	Сповіщення та поведінка
-Follows your position by GPS	Стежить за вашим положенням через GPS
+Follows your position by GPS	Стежить за вами за GPS
 Notifications for your place	Сповіщення для вашого місця
 Earthquake notices within 300 km of your place	Сповіщення про землетруси в межах 300 км від вашого місця
 No earthquake notices	Без сповіщень про землетруси
@@ -1120,7 +1120,7 @@ East	Схід
 South	Південь
 West	Захід
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card shows its points, Show opens it on the main screen. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: where you are (GPS) or a tap on the map, then the name; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Ділянки: мапа з картками ділянок (вертикально ряд унизу, горизонтально стовпець праворуч); дотик до картки показує її точки, Показати відкриває її на головному екрані. Дотик до шпильки наближає мапу до ділянки й показує її назву; другий дотик показує її точки. ＋ додає ділянку: де ти (GPS) або дотик до мапи, потім назва; у супутниковому вигляді її 4 кути знаходяться на знімку й пересуваються пальцем; + Точка додає одну (до 7), Коло розставляє їх рівномірно по колу, довге натискання видаляє одну; Зберегти і ✕ стоять над вікном. На картці: олівець редагує, стовпчики відкривають її Статистику · PDF, дзвіночок вмикає чи вимикає її сповіщення, кошик її видаляє. Зберігаються лише в цьому телефоні.
-Statistics	Статистика
+Statistics	Статист.
 ⚙︎ › Parcels: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right); a tap on a card zooms the map on the parcel and shows its points, Statistics opens its statistics. A tap on a pin zooms the map on the parcel and shows its name; a second tap shows its points. ＋ adds one: the pin starts in the middle of the map (the GPS button moves it where you are) and a tap on the map moves it; the name goes on top; in the satellite view its 4 corners are found from the picture and move with a finger; + Point adds one (up to 7), Circle puts them evenly on a circle, a long press deletes one; Save and ✕ sit above the box. On a card: the pencil edits, the bars open its Statistics · PDF, the bell turns its notifications on or off, the bin deletes it. Kept only on this phone.	⚙︎ › Ділянки: мапа з картками ділянок (вертикально ряд унизу, горизонтально стовпець праворуч); дотик до картки наближає мапу до ділянки й показує її точки, Статистика відкриває її статистику. Дотик до шпильки наближає мапу до ділянки й показує її назву; другий дотик показує її точки. ＋ додає ділянку: шпилька починає посередині мапи (кнопка GPS переносить її туди, де ти), а дотик до мапи її пересуває; назва вгорі; у супутниковому вигляді її 4 кути знаходяться на знімку й пересуваються пальцем; + Точка додає одну (до 7), Коло розставляє їх рівномірно по колу, довге натискання видаляє одну; Зберегти і ✕ стоять над вікном. На картці: олівець редагує, стовпчики відкривають її Статистику · PDF, дзвіночок вмикає чи вимикає її сповіщення, кошик її видаляє. Зберігаються лише в цьому телефоні.
 # v2.001
  Anti-drift nozzles.	 Форсунки проти знесення.
@@ -1199,10 +1199,10 @@ Delta-T now	Delta-T зараз
 Delta-T over 10 °C: the drops dry in the air.	Delta-T понад 10 °C: краплі висихають у повітрі.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T нижче 2 °C: краплі не висихають і зносяться.
 Earthquake	Землетрус
-Edit parcel	Редагувати ділянку
+Edit parcel	Змінити ділянку
 Emergence	Сходи
 Estimated stage	Очікувана фаза
-Evaporation	Випаровування
+Evaporation	Випаров.
 Evaporation (ET₀) 7 days	Випаровування (ET₀) 7 днів
 Flowering	Цвітіння
 Forage	Кормові
@@ -1213,17 +1213,17 @@ GDD base 	База GDD
 GDD on the same date	GDD на ту саму дату
 GDD since 	GDD з 
 Good spray hours in 72 h	Добрі години для обприскування за 72 h
-Ground frost	Приморозок на ґрунті
+Ground frost	Приморозок
 Ground frost 	Приморозок на ґрунті 
 Growing degree days (GDD)	Сума активних температур (GDD)
 Growth	Ріст
 Gusts 	Пориви 
 HIGH RISK	ВИСОКИЙ РИЗИК
-Hard frost days	Дні сильного морозу
+Hard frost days	Дні морозу
 Harvest	Збирання
 Heading	Колосіння
 Heat 	Спека 
-Heat stress	Тепловий стрес
+Heat stress	Спека
 High risk of 	Високий ризик: 
 History and forecast	Історія і прогноз
 Hoarfrost	Іній
@@ -1259,7 +1259,7 @@ Nothing to do.	Робити нічого.
 OPTIMAL	ОПТИМАЛЬНО
 OUT OF SEASON	НЕ В СЕЗОН
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	На мапі кути рухаються пальцем; + Точка, Коло й довге натискання працюють і там. Погода береться з центру ділянки.
-Operational	Оперативно
+Operational	Робоче
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Оперативно: вікно обприскування щогодини (зелений, жовтий, червоний; число — ΔT); дотик до години показує її значення. Delta-T, вітер і пориви, мокрий лист.
 Optimal	Оптимально
 Orchard / vine	Сад / виноградник
@@ -1326,7 +1326,7 @@ Too much wind (drift).	Надто сильний вітер (знесення).
 Updated 	Оновлено 
 Vegetables	Овочі
 Veraison	Початок дозрівання ягід
-Vs. last year	Порівняно з торішнім
+Vs. last year	До минулого
 Wait	Зачекати
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Стеж за ділянкою; обробка може знадобитися, якщо вологість триматиметься.
 Water & Soil	Вода і ґрунт
@@ -1384,7 +1384,7 @@ rain 3 days 	дощ 3 дні
 rain mm/day	дощ mm/день
 risk of compaction	ризик ущільнення
 score 	оцінка 
-slight deficit	невеликий дефіцит
+slight deficit	малий дефіцит
 sowing soil 	ґрунт для сівби 
 sown 	посіяно 
 surplus	надлишок
@@ -1835,7 +1835,7 @@ Parcel	Ділянка
 Bin: the deleted parcels, to restore	Кошик: видалені ділянки для відновлення
 Hide the other towns	Сховати інші пункти
 Show the other towns with a main screen	Показати інші пункти з головним екраном
-Search, add and delete towns	Пошук, додавання та видалення населених пунктів
+Search, add and delete towns	Пошук, додавання, видалення
 Show weather	Показати погоду
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.	Око у правому верхньому куті кожної картки відкриває головний екран ділянки. Дотик в іншому місці картки наближає мапу до ділянки й показує її точки.
 The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.	Перша картка ⚙︎ (у режимі фермера: Пункти & Ділянки, разом із ділянками). Один рядок із показаним пунктом; ▾ відкриває інші пункти з головним екраном. Зняття зірки видаляє пункт і його екран (поки лишається 2 або більше; останній сірий і лишається). Рядок Населені пункти над нею відкриває список; на його карті Область ▾ шукає в одній області.
@@ -1871,7 +1871,7 @@ Morning summary ON	Ранкове зведення УВІМК
 Morning summary OFF	Ранкове зведення ВИМК
 Shown only while the test mode is on. Off: the app goes back to Europe and this card goes away.	Показується лише коли увімкнено тестовий режим. Вимк: застосунок повертається до Європи, і ця картка зникає.
 In the precipitation chart's bubble: the two daylight hours with the least rain and wind and the mildest temperature.	У бульбашці графіка опадів: дві світлі години з найменшим дощем і вітром та найм'якшою температурою.
-Your position	Ваше місцезнаходження
+Your position	Ваша позиція
 Clouds, Temperatures and Rain (Snow when it snows), one at a time; a tap on the one that is on turns it off. Rain is grey when it does not rain near now nor in the next 2 hours; a label says so.	Хмари, Температури й Дощ (Сніг, коли йде сніг), по одному; дотик до увімкненого вимикає його. Дощ сірий, коли поблизу не йде дощ ні зараз, ні найближчі 2 години; про це каже напис.
 The blue dot is the phone, with the circle of its accuracy (and its age, if older than 10 minutes). On the located town the map is centred on it; the round button centres it on you or back on the town.	Синя точка — це телефон, із колом його точності (і віком, якщо старше 10 хвилин). Для визначеного населеного пункту мапа відцентрована на ній; кругла кнопка центрує її на вас або назад на пункт.
 ⚙︎ switch, off at first: once a morning (6–10) a quiet notice with today's high and low, rain, the best hours outside and, when the pressure or the temperature changes fast, a biometeo note (for guidance only).	Перемикач у ⚙︎, спочатку вимкнений: раз на ранок (6–10) тихе сповіщення з максимумом і мінімумом дня, дощем, найкращими годинами надворі та, коли тиск або температура швидко змінюються, біометео-приміткою (лише орієнтовно).
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	У мм за годину, зараз і найближчі 2 години; сірий, коли на мапі немає дощу.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Кнопки в ⚙︎, по 2 в рядку: англійська та мова країни; Інші мови: інші мови країни, великі мови ЄС, румунська та мова телефона.
 In the US only English and Spanish.	У США лише англійська та іспанська.
-Weather decoration	Прикраса за погодою
+Weather decoration	Декор за погодою
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	На тлі віджета, за поточною погодою: сніг по краю, бурульки, туман, іній, дощ, гроза, вітер, спека або сонце. Нерухома, малюється під час кожного оновлення; перемикач у налаштуваннях віджета.
 Tap on the widget	Дотик до віджета
 In the widget's settings: opens the app, updates the weather or opens the compass.	У налаштуваннях віджета: відкриває застосунок, оновлює погоду або відкриває компас.
@@ -1955,7 +1955,7 @@ Map layers	Шари мапи
 View	Вигляд
 Weather layer	Шар погоди
 Play the hours	Відтворити години
-Update mode	Режим оновлення
+Update mode	Оновлення
 From Downloads	Із Завантажень
 From the app	Із застосунку
 Turn on	Увімкнути
@@ -1967,7 +1967,7 @@ Other maps	Інші мапи
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Мапи Ділянки, пошук і землетрус також показують вашу синю точку; ⌖ центрує мапу на вас, ≡ обирає Мапу або Супутник і шар погоди. На Ділянках, з увімкненим шаром, ▶ унизу відтворює години.
 Weather map: show only the buttons' icons	Карта погоди: лише значки кнопок
 Weather map: show the buttons' names	Карта погоди: показати назви кнопок
-Edit the towns: move, label, delete	Редагувати населені пункти: перемістити, мітка, видалити
+Edit the towns: move, label, delete	Пункти: перемістити, мітка, видалити
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Торкніться населеного пункту, щоб позначити його. Утримуйте знак переміщення праворуч і тягніть угору чи вниз: порядок списку — це порядок екранів.
 Label	Мітка
 Tick one town to give it a label.	Позначте один населений пункт, щоб дати йому мітку.
@@ -2129,7 +2129,7 @@ Crop · 	Культура ·
 Variety / hybrid	Сорт / гібрид
 optional	необов'язково
 Harvest (set by you)	Збирання (задане тобою)
-Estimated harvest (from degree-days)	Очікуване збирання (за сумою температур)
+Estimated harvest (from degree-days)	Очікуване збирання (сума темп.)
 Auto	Авто
 Join the parcel back?	Об'єднати ділянку знову?
 The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Лінії поділу зникнуть; ділянка збереже культуру першої підділянки. Історія зберігає факти кожної підділянки.
@@ -2524,7 +2524,7 @@ MY TRAIL	МІЙ СЛІД
 NAVIGATION STOPPED	НАВІГАЦІЮ ЗУПИНЕНО
 TARGET · YOUR TRAIL	ЦІЛЬ · ТВІЙ СЛІД
 YOU ARE BACK AT 	ТИ ПОВЕРНУВСЯ ДО 
-YOU ARE ON THE RIGHT WAY	ТИ НА ПРАВИЛЬНОМУ ШЛЯХУ
+YOU ARE ON THE RIGHT WAY	ТИ НА ВІРНОМУ ШЛЯХУ
 YOU WENT OFF THE TRAIL	ТИ ЗІЙШОВ ЗІ СЛІДУ
 YOUR TRAIL	ТВІЙ СЛІД
 YOUR TRAIL · SAVED ON THE PHONE	ТВІЙ СЛІД · ЗБЕРЕЖЕНО В ТЕЛЕФОНІ
@@ -2595,7 +2595,7 @@ Spray good {1}	Добре для обприскування {1}
 Spray only with care {1}	Обприскувати лише обережно {1}
 high {1} risk	{1}: високий ризик
 medium {1} risk	{1}: середній ризик
-fungal disease	грибкові хвороби
+fungal disease	Грибки
 water OK	води достатньо
 slight water deficit	невеликий дефіцит води
 water deficit, irrigate	дефіцит води, полийте

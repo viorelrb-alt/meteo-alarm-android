@@ -1,4 +1,4 @@
-Versión actual: v.3.021 · 28.12.2026
+Versión actual: v.3.021.01 · 28.12.2026
 » En resumen, lo que trae esta versión:
 »@parcel Dividir a pantalla completa|Elija a lo largo o a lo ancho, cuántas partes y cada superficie; mueva o escriba los puntos y elija el cultivo.
 »@map Coordenadas|Se leen, editan y exportan (CSV, KML) en el sistema del país; en Rumanía, Stereo 70 con datos RomGEO.

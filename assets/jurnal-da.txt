@@ -1,4 +1,4 @@
-Nuværende version: v.3.021 · 28.12.2026
+Nuværende version: v.3.021.01 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
 »@parcel Del på hele skærmen|Vælg på langs eller tværs, antal dele og hvert areal; flyt eller skriv punkterne, og vælg afgrøden.
 »@map Koordinater|Læs, redigér og eksportér dem (CSV, KML) i landets system; i Rumænien Stereo 70 med RomGEO-data.

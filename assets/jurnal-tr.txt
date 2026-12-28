@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.021 · 28.12.2026
+Geçerli sürüm: v.3.021.01 · 28.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@parcel Tam ekranda bölme|Boyuna veya enine, parça sayısı ve her alanı seçin; noktaları taşıyın veya yazın ve ürünü seçin.
 »@map Koordinatlar|Ülkenin sisteminde okunur, düzenlenir ve dışa aktarılır (CSV, KML); Romanya’da RomGEO verileriyle Stereo 70.

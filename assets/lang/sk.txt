@@ -248,7 +248,7 @@ Do not light fires outdoors.	Nezakladajte oheň vonku.
 H	H
 MOON	MESIAC
 HUMIDITY	VLHKOSŤ
-AIR QUALITY	KVALITA OVZDUŠIA
+AIR QUALITY	OVZDUŠIE
 PRESSURE	TLAK
 WIND	VIETOR
 VISIBILITY	VIDITEĽNOSŤ
@@ -299,7 +299,7 @@ SNOW	SNEH
 PRECIPITATION	ZRÁŽKY
 snow	sneh
 rain	dážď
-no precipitation	bez zrážok
+no precipitation	sucho
 SUN	SLNKO
 UV INDEX	UV INDEX
 POLLEN	PEĽ
@@ -309,7 +309,7 @@ Very high	Veľmi vysoký
 Extreme	Extrémny
 no pollen	bez peľu
 no data	žiadne údaje
-No precipitation	Bez zrážok
+No precipitation	sucho
 SNOW ICE	SNEH, POĽADOVICA
 THUNDERSTORM	BÚRKY
 FOG	HMLA
@@ -327,7 +327,7 @@ grasses	trávy
 mugwort	palina
 ragweed	ambrózia
 Clear	Jasno
-Mostly clear	Prevažne jasno
+Mostly clear	Takmer jasno
 Partly cloudy	Polojasno
 Overcast	Zamračené
 Fog	Hmla
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Áno
 Parcel · 	Parcela · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Štatistika · PDF: hore polia pre teraz a pre obdobie v jednom rade posuvnom do strán; pod nimi najbližších 12 hodín a deň po dni (posúvajú sa). ⚙︎ pri dňoch vyberá obdobie; tlačidlo PDF uloží polia a tabuľky.
-Screen on	Obrazovka zapnutá
+Screen on	Zapnuté
 Automatic location	Automatická poloha
 Boxes in ⚙︎	Políčka v ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Políčko s X: funkcia je zapnutá; prázdne: vypnutá. Ťuknutie ju prepne a správa to oznámi.
@@ -869,8 +869,8 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Predpoveď na túto hodinu v obci.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Predpoveď na deň v obci: najvyššia a najnižšia teplota, počasie a pravdepodobnosť dažďa.
 Direction	Smer
-Latitude	Zemepisná šírka
-Longitude	Zemepisná dĺžka
+Latitude	Šírka
+Longitude	Dĺžka
 Place	Miesto
 GPS accuracy	Presnosť GPS
 the town (no GPS fix)	obec (bez GPS)
@@ -882,7 +882,7 @@ Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compa
 Big compass	Veľký kompas
 Show the weather	Zobrazenie počasia
 Daily forecast	Denná predpoveď
-Hourly forecast	Hodinová predpoveď
+Hourly forecast	Po hodinách
  · list	 · zoznam
 you are here	ste tu
 GPS position	Poloha GPS
@@ -1013,7 +1013,7 @@ Full Moon	Spln
 Waning gibbous	Ubúdajúci Mesiac
 Last quarter	Posledná štvrť
 Waning crescent	Ubúdajúci kosák
-Screen off	Vypnutá obrazovka
+Screen off	Vypnuté
 With the phone's screen off, the app's windows close after 3 seconds and the app after 10.	Pri vypnutej obrazovke sa okná aplikácie zatvoria po 3 sekundách a aplikácia po 10.
 NEXT HOURS	NASLEDUJÚCE HODINY
 FIVE-DAY FORECAST	PREDPOVEĎ NA PÄŤ DNÍ
@@ -1210,7 +1210,7 @@ Frost	Mráz
 Fruit set	Nasadenie plodov
 Fungal diseases	Hubové choroby
 GDD base 	Základ GDD 
-GDD on the same date	GDD k rovnakému dátumu
+GDD on the same date	GDD rovnaký deň
 GDD since 	GDD od 
 Good spray hours in 72 h	Dobré hodiny na postrek za 72 h
 Ground frost	Prízemný mráz
@@ -1219,11 +1219,11 @@ Growing degree days (GDD)	Stupňodni rastu (GDD)
 Growth	Rast
 Gusts 	Nárazy 
 HIGH RISK	VYSOKÉ RIZIKO
-Hard frost days	Dni silného mrazu
+Hard frost days	Dni mrazu
 Harvest	Zber
 Heading	Metanie
 Heat 	Horúčava 
-Heat stress	Tepelný stres
+Heat stress	Horúčava
 High risk of 	Vysoké riziko: 
 History and forecast	História a predpoveď
 Hoarfrost	Inovať
@@ -1338,7 +1338,7 @@ What you can do	Čo môžeš urobiť
 Wind 	Vietor 
 Wind / gusts now	Vietor / nárazy teraz
 Wind and gusts	Vietor a nárazy
-Wind · hail	Vietor · krupobitie
+Wind · hail	Vietor · krupy
 Wind, ΔT or temperature outside the ideal range.	Vietor, ΔT alebo teplota mimo ideálneho rozsahu.
 Winter cereals	Ozimné obilniny
 With this date the degree days and the risks can come out wrong.	S týmto dátumom môžu stupňodni a riziká vyjsť zle.
@@ -1879,7 +1879,7 @@ Part of the notifications: once a morning (6–10) a quiet notice with today's h
 In mm per hour, now and in the next 2 hours; grey when it does not rain on the map.	V mm za hodinu, teraz a v najbližších 2 hodinách; sivé, keď na mape neprší.
 Buttons in ⚙︎, 2 on a row: English and the country's language; Other languages: the country's other languages, the big EU languages, Romanian and the phone's.	Tlačidlá v ⚙︎, 2 v rade: angličtina a jazyk krajiny; Ďalšie jazyky: ostatné jazyky krajiny, veľké jazyky EÚ, rumunčina a jazyk telefónu.
 In the US only English and Spanish.	V USA len angličtina a španielčina.
-Weather decoration	Dekorácia podľa počasia
+Weather decoration	Dekor podľa počasia
 On the widget's background, by the weather now: snow on the edge, icicles, fog, frost, rain, storm, wind, heat or sun. Still, drawn at each refresh; a switch in the widget's settings.	Na pozadí widgetu podľa aktuálneho počasia: sneh na okraji, cencúle, hmla, inovať, dážď, búrka, vietor, horúčava alebo slnko. Nehybná, kreslí sa pri každej aktualizácii; prepínač v nastaveniach widgetu.
 Tap on the widget	Ťuknutie na widget
 In the widget's settings: opens the app, updates the weather or opens the compass.	V nastaveniach widgetu: otvorí aplikáciu, aktualizuje počasie alebo otvorí kompas.
@@ -1955,7 +1955,7 @@ Map layers	Vrstvy mapy
 View	Zobrazenie
 Weather layer	Meteovrstva
 Play the hours	Prehrať hodiny
-Update mode	Režim aktualizácie
+Update mode	Aktualizácia
 From Downloads	Zo Stiahnutých súborov
 From the app	Z aplikácie
 Turn on	Zapnúť
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Súčasná plodina
  subparcels	 čiastkových parciel
 Record	Zaznamenať
-Irrigation	Zavlažovanie
+Irrigation	Zavlažov.
 Measurement	Meranie
 Treatment	Ošetrenie
 Note	Poznámka
@@ -2120,8 +2120,8 @@ ha, optional	ha, nepovinné
 Declared area, hectares	Deklarovaná výmera, hektáre
 The statistics use the declared area when there is one.	Štatistiky použijú deklarovanú výmeru, ak je zadaná.
 Split	Rozdelenie
-Not split	Nerozdelené
-one crop on the whole parcel	jedna plodina na celej parcele
+Not split	Celá
+one crop on the whole parcel	jedna plodina
 Put the parcel's corners on the map first.	Najprv umiestni rohy parcely na mapu.
 Join back	Znovu spojiť
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Zmena plodiny alebo dátumu sejby sa zapíše do histórie parcely; predchádzajúce údaje tam zostanú.
@@ -2322,7 +2322,7 @@ on foot	pešo
 direction	smer
 Call 	Zavolať 
 Send position	Poslať polohu
-Stop the guidance	Zastaviť navigovanie
+Stop the guidance	Zastaviť
 Guidance with the screen off	Navigovanie s vypnutou obrazovkou
 Download the roads of this area	Stiahnuť cesty oblasti
 Downloading roads 	Sťahujem cesty 

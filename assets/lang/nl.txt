@@ -248,7 +248,7 @@ Do not light fires outdoors.	Maak geen vuur in de open lucht.
 H	U
 MOON	MAAN
 HUMIDITY	LUCHTVOCHTIGHEID
-AIR QUALITY	LUCHTKWALITEIT
+AIR QUALITY	LUCHT
 PRESSURE	LUCHTDRUK
 WIND	WIND
 VISIBILITY	ZICHT
@@ -299,7 +299,7 @@ SNOW	SNEEUW
 PRECIPITATION	NEERSLAG
 snow	sneeuw
 rain	regen
-no precipitation	geen neerslag
+no precipitation	geen regen
 SUN	ZON
 UV INDEX	UV-INDEX
 POLLEN	POLLEN
@@ -309,7 +309,7 @@ Very high	Zeer hoog
 Extreme	Extreem
 no pollen	geen pollen
 no data	geen gegevens
-No precipitation	Geen neerslag
+No precipitation	geen regen
 SNOW ICE	SNEEUW, GLADHEID
 THUNDERSTORM	ONWEER
 FOG	MIST
@@ -327,7 +327,7 @@ grasses	grassen
 mugwort	bijvoet
 ragweed	ambrosia
 Clear	Helder
-Mostly clear	Overwegend helder
+Mostly clear	Vrijwel helder
 Partly cloudy	Half bewolkt
 Overcast	Bewolkt
 Fog	Mist
@@ -416,7 +416,7 @@ Air temperature	Luchttemperatuur
 gusts 	windstoten 
 Wind direction	Windrichting
 Chance of rain	Kans op regen
-Air humidity	Luchtvochtigheid
+Air humidity	Luchtvocht
 Soil moisture	Bodemvocht
 3–9 cm, estimated	3–9 cm, geschat
 Soil temperature	Bodemtemperatuur
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (verwachting)
  after day 7	 na dag 7
 16 DAYS	16 DAGEN
-7 days: rain − evaporation	7 dagen: regen − verdamping
+7 days: rain − evaporation	7 d: regen − verdamp.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Na Water in de bodem: SPUITEN (wind, regen, hitte), WATERBALANS (regen min verdamping, 7 dagen), ONWEER, GRAADDAGEN, 16 DAGEN. Een tik legt elk uit.
 By week	Per week
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE is de energie die onweer uit de lucht kan halen: onder 300 J/kg laag, 300–1000 matig, 1000–2500 hoog, daarboven zeer hoog.
@@ -697,7 +697,7 @@ highest at 	hoogst om
 last 	laatste 
 next 24 h	komende 24 u
 not in 24 h	niet binnen 24 u
-similar	vergelijkbaar
+similar	gelijk
 too hot	te warm
 too little wind	te weinig wind
 too much wind	te veel wind
@@ -869,8 +869,8 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	De verwachting voor dit uur in de plaats.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	De verwachting voor de dag in de plaats: de hoogste en laagste temperatuur, het weer en de kans op regen.
 Direction	Richting
-Latitude	Breedtegraad
-Longitude	Lengtegraad
+Latitude	Breedte
+Longitude	Lengte
 Place	Plaats
 GPS accuracy	GPS-nauwkeurigheid
 the town (no GPS fix)	de plaats (geen GPS)
@@ -881,8 +881,8 @@ In the theme's colours; all of them move for 3 seconds when the screen opens, af
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Zon / Maan, UV, Pollen, Vochtigheid, Luchtkwaliteit, Luchtdruk, Wind, Zicht, Kompas. Een tik op een vak (ook de uren en dagen) toont bovenaan de waarde en eronder de uitleg.
 Big compass	Groot kompas
 Show the weather	Weer tonen
-Daily forecast	Dagverwachting
-Hourly forecast	Uurverwachting
+Daily forecast	Dagverwacht.
+Hourly forecast	Per uur
  · list	 · lijst
 you are here	u bent hier
 GPS position	GPS-positie
@@ -1208,7 +1208,7 @@ Flowering	Bloei
 Forage	Voedergewassen
 Frost	Vorst
 Fruit set	Vruchtzetting
-Fungal diseases	Schimmelziekten
+Fungal diseases	Schimmels
 GDD base 	GDD-basis 
 GDD on the same date	GDD op dezelfde datum
 GDD since 	GDD sinds 
@@ -1219,13 +1219,13 @@ Growing degree days (GDD)	Groeigraaddagen (GDD)
 Growth	Groei
 Gusts 	Windstoten 
 HIGH RISK	HOOG RISICO
-Hard frost days	Dagen met strenge vorst
+Hard frost days	Vorstdagen
 Harvest	Oogst
 Heading	Aarvorming
 Heat 	Hitte 
 Heat stress	Hittestress
 High risk of 	Hoog risico op 
-History and forecast	Verleden en verwachting
+History and forecast	Verleden, verwachting
 Hoarfrost	Rijp
 Hottest hour	Warmste uur
 Hour 	Uur 
@@ -1259,7 +1259,7 @@ Nothing to do.	Niets te doen.
 OPTIMAL	OPTIMAAL
 OUT OF SEASON	BUITEN HET SEIZOEN
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	Op de kaart verplaats je de hoeken met je vinger; + Punt, Cirkel en lang drukken werken daar ook. Het weer komt uit het midden van het perceel.
-Operational	Operationeel
+Operational	In bedrijf
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Operationeel: het spuitvenster per uur (groen, geel, rood; het getal is ΔT); een tik op een uur toont de waarden. Delta-T, wind en windstoten, nat blad.
 Optimal	Optimaal
 Orchard / vine	Boomgaard / wijngaard
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Besch
 RH	RV
 RH 	RV 
 Rain 	Regen 
-Rain 7 days	Regen 7 dagen
+Rain 7 days	Regen 7 d
 Rain 7 days / 28 days	Regen 7 dagen / 28 dagen
 Rain now or soon: it washes the treatment off.	Regen nu of straks: die spoelt de behandeling weg.
 Right for 	Geschikt voor 
@@ -1299,7 +1299,7 @@ Spring row crops	Voorjaarsrijgewassen
 Stem elongation	Schieten
 Storm energy	Onweersenergie
 Strongest gust	Sterkste windstoot
-Surface moisture	Vocht aan het oppervlak
+Surface moisture	Oppervlaktevocht
 Surface moisture 0–1 cm	Vocht aan het oppervlak 0–1 cm
 TODAY	VANDAAG
 The GPS button takes the map, and the new parcel's pin, where you are.	De GPS-knop brengt de kaart, en de speld van het nieuwe perceel, naar waar je bent.
@@ -1329,7 +1329,7 @@ Veraison	Kleuring
 Vs. last year	Vs. vorig jaar
 Wait	Wachten
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Houd het perceel in de gaten; een behandeling kan nodig zijn als het nat blijft.
-Water & Soil	Water & Bodem
+Water & Soil	Water, bodem
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Water & Bodem: regen en verdamping (ET₀) over 7 dagen en de balans; de grafiek van het verleden en de komende 7 dagen; bodem op 6 en 18 cm, vocht aan het oppervlak, machines op het veld.
 Wet leaf	Nat blad
 Wet leaf hours	Uren nat blad
@@ -1337,7 +1337,7 @@ Wet leaf now	Nat blad nu
 What you can do	Wat je kunt doen
 Wind 	Wind 
 Wind / gusts now	Wind / windstoten nu
-Wind and gusts	Wind en windstoten
+Wind and gusts	Wind, vlagen
 Wind · hail	Wind · hagel
 Wind, ΔT or temperature outside the ideal range.	Wind, ΔT of temperatuur buiten het ideale bereik.
 Winter cereals	Wintergranen
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	verdamping (ET₀)
 firm ground	draagkrachtige bodem
 forecast	verwachting
 from GDD	volgens GDD
-fungal diseases	schimmelziekten
+fungal diseases	Schimmels
 fungi	schimmels
 green zone = sowing threshold for 	groene zone = zaaidrempel voor 
 gusts max 	windstoten max 
@@ -1477,7 +1477,7 @@ under 5 °C the treatment does not work	onder 5 °C werkt de behandeling niet
 Forecast	Verwachting
 Measured (model)	Gemeten (model)
 No app to open it	Geen app om het te openen
-Parcel coordinates	Coördinaten van het perceel
+Parcel coordinates	Coördinaten perceel
 Parcel information	Gegevens van het perceel
 Tap a value and type another; the map follows.	Tik op een waarde en typ een andere; de kaart volgt.
 The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in or moved on the map; the satellite view shows the parcel.	Het potlood bewerkt het perceel: naam, zaaidatum, oppervlakte, gewas; de gps-coördinaten van elk punt worden getypt of op de kaart verschoven; het satellietbeeld toont het perceel.
@@ -1835,7 +1835,7 @@ Parcel	Perceel
 Bin: the deleted parcels, to restore	Prullenbak: de verwijderde percelen, om terug te zetten
 Hide the other towns	De andere plaatsen verbergen
 Show the other towns with a main screen	De andere plaatsen met een hoofdscherm tonen
-Search, add and delete towns	Plaatsen zoeken, toevoegen en verwijderen
+Search, add and delete towns	Plaatsen zoeken, toevoegen, wissen
 Show weather	Weer tonen
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.	Het oog, rechtsboven op elke kaart, opent het hoofdscherm van het perceel. Een tik elders op een kaart zoomt de kaart in op het perceel en toont zijn punten.
 The first card of ⚙︎ (with farmer mode: Towns & Parcels, the Parcels in it too). One row with the town shown; ▾ opens the other towns with a main screen. Unticking a star deletes the town and its screen (while 2 or more are left; the last one is grey and stays). The Towns row above it opens the list; on its map, County ▾ searches in one county.	De eerste kaart van ⚙︎ (in boerenmodus: Plaatsen & Percelen, met de percelen erin). Eén rij met de getoonde plaats; ▾ opent de andere plaatsen met een hoofdscherm. Een ster uitvinken verwijdert de plaats en haar scherm (zolang er 2 of meer over zijn; de laatste is grijs en blijft). De rij Plaatsen erboven opent de lijst; op haar kaart zoekt Provincie ▾ in één provincie.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (ter indicatie)
 Weather map: centred on your position; tap to centre on the town	Weerkaart: gecentreerd op je positie; tik om op de plaats te centreren
 Weather map: centre on my position	Weerkaart: centreren op mijn positie
 , no snow near now	, nu geen sneeuw in de buurt
-no rain	geen regen
+no rain	droog
 mm/h	mm/u
 The layer's time and the range on the map, framed on the colour bar.	Het tijdstip van de laag en het bereik op de kaart, omkaderd op de kleurenbalk.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Zweeft rechts boven de pagina: staand onder de rij plaatsen, naast de waarschuwingen; liggend onder de klok.
@@ -1967,7 +1967,7 @@ Other maps	De andere kaarten
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	De kaarten Percelen, zoeken en aardbeving tonen ook je blauwe stip; ⌖ centreert de kaart op jou, ≡ kiest Kaart of Satelliet en een weerlaag. Bij Percelen speelt ▶ onderaan met een laag aan de uren af.
 Weather map: show only the buttons' icons	Weerkaart: alleen de pictogrammen van de knoppen
 Weather map: show the buttons' names	Weerkaart: de namen van de knoppen tonen
-Edit the towns: move, label, delete	Plaatsen bewerken: verplaatsen, label, verwijderen
+Edit the towns: move, label, delete	Plaatsen: verplaatsen, label, wissen
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Tik op een plaats om die aan te vinken. Houd het verplaatsteken rechts vast en sleep omhoog of omlaag: de volgorde van de lijst is de volgorde van de schermen.
 Label	Label
 Tick one town to give it a label.	Vink één plaats aan om die een label te geven.
@@ -1985,9 +1985,9 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Huidig gewas
  subparcels	 deelpercelen
 Record	Vastleggen
-Irrigation	Beregening
+Irrigation	Beregen.
 Measurement	Meting
-Treatment	Behandeling
+Treatment	Behandel.
 Note	Notitie
 Last records	Laatste registraties
 All the history ›	Hele geschiedenis ›
@@ -2114,14 +2114,14 @@ The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, H
 Location, Notifications and Run in the background on one page, each with Allow.	Locatie, Meldingen en Op de achtergrond uitvoeren op één pagina, elk met Toestaan.
 On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Op de pagina Percelen, de knop ⇄ bovenaan: zet je plaatsen, favorieten, percelen (met hun gewasgeschiedenis) en instellingen via een bestand over naar een ander apparaat.
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › ⇄ Export / Import.
-Area from the corners	Oppervlakte uit de hoeken
-Declared area	Opgegeven oppervlakte
+Area from the corners	Oppervlakte hoeken
+Declared area	Opgegeven opp.
 ha, optional	ha, optioneel
 Declared area, hectares	Opgegeven oppervlakte, hectare
 The statistics use the declared area when there is one.	De statistieken gebruiken de opgegeven oppervlakte als die er is.
 Split	Splitsing
-Not split	Niet gesplitst
-one crop on the whole parcel	één gewas op het hele perceel
+Not split	Heel
+one crop on the whole parcel	één gewas
 Put the parcel's corners on the map first.	Zet eerst de hoeken van het perceel op de kaart.
 Join back	Weer samenvoegen
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Een wijziging van gewas of zaaidatum wordt in de geschiedenis van het perceel geschreven; de eerdere feiten blijven daar.
@@ -2322,7 +2322,7 @@ on foot	te voet
 direction	richting
 Call 	Bel 
 Send position	Positie versturen
-Stop the guidance	Begeleiding stoppen
+Stop the guidance	Stop begeleiding
 Guidance with the screen off	Begeleiding met scherm uit
 Download the roads of this area	Wegen van het gebied downloaden
 Downloading roads 	Wegen downloaden 
@@ -2426,7 +2426,7 @@ Delete the place	Plaats verwijderen
 Delete the place?	Plaats verwijderen?
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Een bewaarde plaats verwijder je met de prullenbak, na een vraag. De plaatslijsten werken zichzelf bij vanaf GitHub.
 Town lists	Plaatslijsten
-Check, add and delete the lists of countries	Lijsten van landen controleren, toevoegen en verwijderen
+Check, add and delete the lists of countries	Landenlijsten: controleren, toevoegen, wissen
 Checked and saved on the phone	Gecontroleerd en op de telefoon bewaard
 Delete the list: 	Lijst verwijderen: 
 Check now	Nu controleren
@@ -2480,7 +2480,7 @@ Added	Toegevoegd
 All the points saved on this trail are lost.	Alle punten die op dit spoor zijn opgeslagen gaan verloren.
 Back to 	Terug naar 
 Back to the navigation	Terug naar de navigatie
-Delete the trail	Spoor verwijderen
+Delete the trail	Spoor wissen
 Delete the trail?	Spoor verwijderen?
 For addresses and streets use Google Maps. This is only an emergency help.	Gebruik Google Maps voor adressen en straten. Hier is alleen noodhulp.
 It seems you left the trail · reading the GPS again (%s of %s)	Het lijkt erop dat je het spoor hebt verlaten · GPS wordt opnieuw gelezen (%s van %s)

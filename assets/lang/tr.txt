@@ -214,7 +214,7 @@ Do not light fires outdoors.	Açık alanda ateş yakmayın.
 H	SA
 MOON	AY
 HUMIDITY	NEM
-AIR QUALITY	HAVA KALİTESİ
+AIR QUALITY	HAVA
 PRESSURE	BASINÇ
 WIND	RÜZGÂR
 VISIBILITY	GÖRÜŞ
@@ -265,7 +265,7 @@ SNOW	KAR
 PRECIPITATION	YAĞIŞ
 snow	kar
 rain	yağmur
-no precipitation	yağış yok
+no precipitation	kuru
 SUN	GÜNEŞ
 UV INDEX	UV ENDEKSİ
 POLLEN	POLEN
@@ -275,7 +275,7 @@ Very high	Çok yüksek
 Extreme	Aşırı
 no pollen	polen yok
 no data	veri yok
-No precipitation	Yağış yok
+No precipitation	kuru
 alder	kızılağaç
 birch	huş
 olive	zeytin
@@ -283,7 +283,7 @@ grasses	çimenler
 mugwort	pelin
 ragweed	ambrozya
 Clear	Açık
-Mostly clear	Çoğunlukla açık
+Mostly clear	Çoğu açık
 Partly cloudy	Parçalı bulutlu
 Overcast	Kapalı
 Fog	Sis
@@ -594,7 +594,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (tahmin)
  after day 7	 7. günden sonra
 16 DAYS	16 GÜN
-7 days: rain − evaporation	7 gün: yağmur − buharlaşma
+7 days: rain − evaporation	7 g: yağmur − buhar.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Topraktaki sudan sonra: İLAÇLAMA (rüzgâr, yağmur, sıcak), SU DENGESİ (yağmur eksi buharlaşma, 7 gün), FIRTINALAR, SICAKLIK TOPLAMI, 16 GÜN. Dokununca her biri açıklanır.
 By week	Haftalık
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	CAPE, bir fırtınanın havadan alabileceği enerjidir: 300 J/kg altı düşük, 300–1000 orta, 1000–2500 yüksek, üstü çok yüksek.
@@ -1193,7 +1193,7 @@ Nothing to do.	Yapılacak bir şey yok.
 OPTIMAL	İDEAL
 OUT OF SEASON	SEZON DIŞI
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	Haritada köşeler parmakla taşınır; + Nokta, Daire ve uzun basış orada da çalışır. Hava durumu parselin merkezinden alınır.
-Operational	Operasyonel
+Operational	Aktif
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Operasyonel: saat saat ilaçlama penceresi (yeşil, sarı, kırmızı; sayı ΔT'dir); bir saate dokunmak değerlerini gösterir. Delta-T, rüzgâr ve hamleler, ıslak yaprak.
 Optimal	İdeal
 Orchard / vine	Meyve bahçesi / bağ
@@ -1206,7 +1206,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Genç
 RH	BN
 RH 	BN 
 Rain 	Yağmur 
-Rain 7 days	Yağmur 7 gün
+Rain 7 days	Yağmur 7 g
 Rain 7 days / 28 days	Yağmur 7 gün / 28 gün
 Rain now or soon: it washes the treatment off.	Yağmur şimdi veya yakında: ilacı yıkar.
 Right for 	Bu aya uygun: 
@@ -1271,7 +1271,7 @@ Wet leaf now	Şimdi ıslak yaprak
 What you can do	Neler yapabilirsiniz
 Wind 	Rüzgâr 
 Wind / gusts now	Rüzgâr / hamleler şimdi
-Wind and gusts	Rüzgâr ve hamleler
+Wind and gusts	Rüzgâr, hamle
 Wind · hail	Rüzgâr · dolu
 Wind, ΔT or temperature outside the ideal range.	Rüzgâr, ΔT veya sıcaklık ideal aralığın dışında.
 Winter cereals	Kışlık tahıllar
@@ -1889,7 +1889,7 @@ Map layers	Harita katmanları
 View	Görünüm
 Weather layer	Hava katmanı
 Play the hours	Saatleri oynat
-Update mode	Güncelleme modu
+Update mode	Güncelleme
 From Downloads	İndirilenler’den
 From the app	Uygulamadan
 Turn on	Aç
@@ -2055,7 +2055,7 @@ Declared area, hectares	Beyan edilen alan, hektar
 The statistics use the declared area when there is one.	İstatistikler, varsa beyan edilen alanı kullanır.
 Split	Bölme
 Not split	Bölünmemiş
-one crop on the whole parcel	tüm parselde tek ürün
+one crop on the whole parcel	tek ürün
 Put the parcel's corners on the map first.	Önce parselin köşelerini haritaya koy.
 Join back	Yeniden birleştir
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Ürün veya ekim tarihi değişikliği parselin geçmişine yazılır; önceki bilgiler orada kalır.
@@ -2256,7 +2256,7 @@ on foot	yürüyerek
 direction	yön
 Call 	Ara 
 Send position	Konumu gönder
-Stop the guidance	Yönlendirmeyi durdur
+Stop the guidance	Yönlendirmeyi bırak
 Guidance with the screen off	Ekran kapalıyken yönlendirme
 Download the roads of this area	Bölgenin yollarını indir
 Downloading roads 	Yollar indiriliyor 
@@ -2529,7 +2529,7 @@ Spray good {1}	İlaçlama uygun {1}
 Spray only with care {1}	Yalnızca dikkatle ilaçlayın {1}
 high {1} risk	{1}: yüksek risk
 medium {1} risk	{1}: orta risk
-fungal disease	mantar hastalıkları
+fungal disease	Mantar
 water OK	su yeterli
 slight water deficit	hafif su açığı
 water deficit, irrigate	su açığı, sulayın

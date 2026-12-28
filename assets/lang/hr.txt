@@ -248,7 +248,7 @@ Do not light fires outdoors.	Ne palite vatru na otvorenom.
 H	H
 MOON	MJESEC
 HUMIDITY	VLAŽNOST
-AIR QUALITY	KVALITETA ZRAKA
+AIR QUALITY	ZRAK
 PRESSURE	TLAK
 WIND	VJETAR
 VISIBILITY	VIDLJIVOST
@@ -299,7 +299,7 @@ SNOW	SNIJEG
 PRECIPITATION	OBORINE
 snow	snijeg
 rain	kiša
-no precipitation	bez oborina
+no precipitation	bez kiše
 SUN	SUNCE
 UV INDEX	UV INDEKS
 POLLEN	PELUD
@@ -309,7 +309,7 @@ Very high	Vrlo visok
 Extreme	Ekstreman
 no pollen	bez peludi
 no data	nema podataka
-No precipitation	Bez oborina
+No precipitation	bez kiše
 SNOW ICE	SNIJEG, POLEDICA
 THUNDERSTORM	GRMLJAVINSKO NEVRIJEME
 FOG	MAGLA
@@ -327,8 +327,8 @@ grasses	trave
 mugwort	pelin
 ragweed	ambrozija
 Clear	Vedro
-Mostly clear	Pretežno vedro
-Partly cloudy	Djelomično oblačno
+Mostly clear	Uglavnom vedro
+Partly cloudy	Djel. oblačno
 Overcast	Oblačno
 Fog	Magla
 Drizzle	Rosulja
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Da
 Parcel · 	Parcela · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Statistika · PDF: gore okviri za sada i za razdoblje u jednom redu koji klizi u stranu; ispod idućih 12 sati i dan po dan (pomiču se). ⚙︎ uz dane bira razdoblje; gumb PDF sprema okvire i tablice.
-Screen on	Zaslon uključen
+Screen on	Zaslon uklj.
 Automatic location	Automatska lokacija
 Boxes in ⚙︎	Kućice u ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Kućica s X: funkcija je uključena; prazna: isključena. Dodir je mijenja i poruka to javlja.
@@ -869,8 +869,8 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Prognoza za ovaj sat u mjestu.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Prognoza za dan u mjestu: najviša i najniža temperatura, vrijeme i vjerojatnost kiše.
 Direction	Smjer
-Latitude	Zemljopisna širina
-Longitude	Zemljopisna dužina
+Latitude	Širina
+Longitude	Dužina
 Place	Mjesto
 GPS accuracy	Točnost GPS-a
 the town (no GPS fix)	mjesto (bez GPS-a)
@@ -882,7 +882,7 @@ Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compa
 Big compass	Veliki kompas
 Show the weather	Prikaz vremena
 Daily forecast	Dnevna prognoza
-Hourly forecast	Prognoza po satima
+Hourly forecast	Po satima
  · list	 · popis
 you are here	ovdje ste
 GPS position	GPS položaj
@@ -1219,11 +1219,11 @@ Growing degree days (GDD)	Stupanj-dani rasta (GDD)
 Growth	Rast
 Gusts 	Udari 
 HIGH RISK	VISOK RIZIK
-Hard frost days	Dani jakog mraza
+Hard frost days	Dani mraza
 Harvest	Žetva
 Heading	Klasanje
 Heat 	Vrućina 
-Heat stress	Toplinski stres
+Heat stress	Vrućina
 High risk of 	Visok rizik: 
 History and forecast	Povijest i prognoza
 Hoarfrost	Inje
@@ -1326,7 +1326,7 @@ Too much wind (drift).	Previše vjetra (zanošenje).
 Updated 	Ažurirano 
 Vegetables	Povrće
 Veraison	Šara
-Vs. last year	U odnosu na prošlu godinu
+Vs. last year	Vs prošle godine
 Wait	Čekaj
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Prati parcelu; tretiranje može biti potrebno ako vlaga potraje.
 Water & Soil	Voda i tlo
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Biometeo (okvirno)
 Weather map: centred on your position; tap to centre on the town	Vremenska karta: centrirana na vaš položaj; dodirnite za centriranje na mjesto
 Weather map: centre on my position	Vremenska karta: centriraj na moj položaj
 , no snow near now	, sada nema snijega u blizini
-no rain	bez kiše
+no rain	suho
 mm/h	mm/h
 The layer's time and the range on the map, framed on the colour bar.	Vrijeme sloja i raspon na karti, uokviren na traci boja.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Lebdi iznad stranice, desno: uspravno ispod retka mjesta, pokraj upozorenja; položeno ispod sata.
@@ -2120,8 +2120,8 @@ ha, optional	ha, neobavezno
 Declared area, hectares	Prijavljena površina, hektari
 The statistics use the declared area when there is one.	Statistika koristi prijavljenu površinu kad postoji.
 Split	Podjela
-Not split	Nije podijeljena
-one crop on the whole parcel	jedna kultura na cijeloj parceli
+Not split	Cijela
+one crop on the whole parcel	jedna kultura
 Put the parcel's corners on the map first.	Najprije postavi kutove parcele na kartu.
 Join back	Ponovno spoji
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Promjena kulture ili datuma sjetve upisuje se u povijest parcele; raniji podaci ostaju ondje.

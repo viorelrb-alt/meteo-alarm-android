@@ -2,7 +2,7 @@
 Diary (log)	Ημερολόγιο
 Everything the app did in the last 5 days; older errors kept 10 days.	Ό,τι έκανε η εφαρμογή τις τελευταίες 5 ημέρες· τα παλαιότερα σφάλματα μένουν 10 ημέρες.
 Share	Κοινοποίηση
-Save	Αποθήκευση
+Save	Αποθ/ση
 Close	Κλείσιμο
 log 	ημερολόγιο 
 Send the log	Αποστολή ημερολογίου
@@ -61,7 +61,7 @@ Night clock ON	Νυχτερινό ρολόι ON
 Location Off	Τοποθεσία Off
 Location On	Τοποθεσία On
 Earthquakes	Σεισμοί
-Widgets	Γραφικά στοιχεία
+Widgets	Γραφικά
 Log	Ημερολόγιο
 Check for updates	Έλεγχος ενημερώσεων
 Help	Βοήθεια
@@ -109,7 +109,7 @@ Left edge	Αριστερό άκρο
 Slide up or down near the left edge (a little in from it): the brightness bar appears, and sliding on it sets the brightness.	Σύρετε πάνω ή κάτω κοντά στο αριστερό άκρο (λίγο προς τα μέσα): εμφανίζεται η μπάρα φωτεινότητας και το σύρσιμο πάνω της ρυθμίζει τη φωτεινότητα.
 Wind arrow	Βέλος ανέμου
 Next to the wind: the arrow shows where the wind blows, turned with the phone (compass); the orange mark is north.	Δίπλα στον άνεμο: το βέλος δείχνει πού φυσά ο άνεμος, γυρισμένο με το τηλέφωνο (πυξίδα)· το πορτοκαλί σημάδι είναι ο βορράς.
-Night clock	Νυχτερινό ρολόι
+Night clock	Νυχτ. ρολόι
 While the phone charges at night (sunset to sunrise) and nobody touches it for a minute: a big dim clock. A tap goes back for a minute.	Όταν το τηλέφωνο φορτίζει τη νύχτα (από τη δύση ως την ανατολή του ηλίου) και κανείς δεν το αγγίζει για ένα λεπτό: ένα μεγάλο αχνό ρολόι. Ένα πάτημα επιστρέφει για ένα λεπτό.
 Warnings and earthquake	Προειδοποιήσεις και σεισμός
 Under the line, one row of boxes: the earthquake first (when there was one), then one box per warning code (red, orange, yellow). Two fit on the screen; with more, the row moves on by itself every 2 seconds and starts again from the first. You can also slide it with the finger. Tap a box: the row stops for 20 seconds and a bubble shows the details in larger letters (for a code: what it means, each warning with its period and advice; for the earthquake: magnitude, time, region, depth, epicentre and distance, how it was likely felt in your town, and all the earthquakes of the last 24 hours).	Κάτω από τη γραμμή, μια σειρά πλαισίων: πρώτα ο σεισμός (αν έγινε), μετά ένα πλαίσιο ανά επίπεδο προειδοποίησης (κόκκινο, πορτοκαλί, κίτρινο). Χωρούν δύο στην οθόνη· με περισσότερα, η σειρά προχωρά μόνη της κάθε 2 δευτερόλεπτα και ξαναρχίζει από το πρώτο. Μπορείτε επίσης να τη σύρετε με το δάχτυλο. Πατήστε ένα πλαίσιο: η σειρά σταματά 20 δευτερόλεπτα και ένα συννεφάκι δείχνει τις λεπτομέρειες με μεγαλύτερα γράμματα (για ένα επίπεδο: τι σημαίνει, κάθε προειδοποίηση με την περίοδο και συμβουλή· για τον σεισμό: μέγεθος, ώρα, περιοχή, βάθος, επίκεντρο και απόσταση, πώς πιθανώς έγινε αισθητός στον τόπο σας, και όλοι οι σεισμοί των τελευταίων 24 ωρών).
@@ -248,7 +248,7 @@ Do not light fires outdoors.	Μην ανάβετε φωτιά σε ύπαιθρ�
 H	Ω
 MOON	ΣΕΛΗΝΗ
 HUMIDITY	ΥΓΡΑΣΙΑ
-AIR QUALITY	ΠΟΙΟΤΗΤΑ ΑΕΡΑ
+AIR QUALITY	ΑΈΡΑΣ
 PRESSURE	ΠΙΕΣΗ
 WIND	ΑΝΕΜΟΣ
 VISIBILITY	ΟΡΑΤΟΤΗΤΑ
@@ -299,7 +299,7 @@ SNOW	ΧΙΟΝΙ
 PRECIPITATION	ΥΕΤΟΣ
 snow	χιόνι
 rain	βροχή
-no precipitation	χωρίς υετό
+no precipitation	χωρίς βροχή
 SUN	ΗΛΙΟΣ
 UV INDEX	ΔΕΙΚΤΗΣ UV
 POLLEN	ΓΥΡΗ
@@ -309,7 +309,7 @@ Very high	Πολύ υψηλός
 Extreme	Ακραίος
 no pollen	χωρίς γύρη
 no data	χωρίς δεδομένα
-No precipitation	Χωρίς υετό
+No precipitation	χωρίς βροχή
 SNOW ICE	ΧΙΟΝΙ, ΠΑΓΟΣ
 THUNDERSTORM	ΚΑΤΑΙΓΙΔΕΣ
 FOG	ΟΜΙΧΛΗ
@@ -327,19 +327,19 @@ grasses	αγρωστώδη
 mugwort	αρτεμισία
 ragweed	αμβροσία
 Clear	Αίθριος
-Mostly clear	Κυρίως αίθριος
+Mostly clear	Σχ. αίθριος
 Partly cloudy	Λίγα σύννεφα
 Overcast	Συννεφιά
 Fog	Ομίχλη
 Drizzle	Ψιχάλα
 Freezing drizzle	Παγωμένη ψιχάλα
-Light rain	Ασθενής βροχή
+Light rain	Ασθ. βροχή
 Heavy rain	Ισχυρή βροχή
 Freezing rain	Παγωμένη βροχή
 Light snow	Ασθενής χιονόπτωση
 Heavy snow	Ισχυρή χιονόπτωση
 Snow grains	Χιονόκοκκοι
-Light showers	Ασθενείς μπόρες
+Light showers	Ασθ. μπόρες
 Showers	Μπόρες
 Heavy showers	Ισχυρές μπόρες
 Snow showers	Χιονομπόρες
@@ -380,7 +380,7 @@ dry	ξηρό
 moderate	μέτριο
 moist	υγρό
 very wet	πολύ υγρό
-Parcels	Αγροτεμάχια
+Parcels	Αγροτεμ.
 Kept only on this phone, until you delete them. Their statistics are kept 28 days.	Αποθηκεύονται μόνο σε αυτό το τηλέφωνο, μέχρι να τα διαγράψεις. Τα στατιστικά κρατιούνται 28 ημέρες.
 Save the place here	Αποθήκευση του σημείου εδώ
 Choose on the map	Επιλογή στον χάρτη
@@ -660,7 +660,7 @@ The app checks the internet first, then looks on GitHub, on a second GitHub serv
  (forecast)	 (πρόγνωση)
  after day 7	 μετά την 7η ημέρα
 16 DAYS	16 ΗΜΕΡΕΣ
-7 days: rain − evaporation	7 ημέρες: βροχή − εξάτμιση
+7 days: rain − evaporation	7 ημ.: βροχή − εξάτμ.
 After Water in the soil: SPRAYING (wind, rain, heat), WATER BALANCE (rain minus evaporation, 7 days), STORMS, GROWING DEGREES, 16 DAYS. A tap explains each one.	Μετά το Νερό στο έδαφος: ΨΕΚΑΣΜΟΣ (άνεμος, βροχή, ζέστη), ΙΣΟΖΥΓΙΟ ΝΕΡΟΥ (βροχή μείον εξάτμιση, 7 ημέρες), ΚΑΤΑΙΓΙΔΕΣ, ΒΑΘΜΟΗΜΕΡΕΣ, 16 ΗΜΕΡΕΣ. Το άγγιγμα εξηγεί το καθένα.
 By week	Ανά εβδομάδα
 CAPE is the energy a storm can draw from the air: under 300 J/kg low, 300–1000 moderate, 1000–2500 high, over that very high.	Το CAPE είναι η ενέργεια που μπορεί να αντλήσει μια καταιγίδα από τον αέρα: κάτω από 300 J/kg χαμηλό, 300–1000 μέτριο, 1000–2500 υψηλό, πάνω από αυτό πολύ υψηλό.
@@ -697,7 +697,7 @@ highest at 	μέγιστο στις
 last 	τελευταίες 
 next 24 h	επόμενες 24 ώ
 not in 24 h	όχι σε 24 ώ
-similar	παρόμοιο
+similar	ίδιο
 too hot	πολύ ζέστη
 too little wind	πολύ λίγος άνεμος
 too much wind	πολύς άνεμος
@@ -800,7 +800,7 @@ The app makes a PDF with the boxes and the two tables of this parcel and saves i
 Yes	Ναι
 Parcel · 	Αγροτεμάχιο · 
 Statistics · PDF: on top the boxes of now and of the period in one row that slides sideways; under them the next 12 hours and day by day (they scroll). The ⚙︎ next to the days picks the period; the PDF button saves the boxes and the tables.	Στατιστικά · PDF: πάνω τα πλαίσια του τώρα και της περιόδου σε μία σειρά που σύρεται στο πλάι· κάτω οι επόμενες 12 ώρες και μέρα με τη μέρα (κυλούν). Το ⚙︎ δίπλα στις μέρες επιλέγει την περίοδο· το κουμπί PDF αποθηκεύει πλαίσια και πίνακες.
-Screen on	Οθόνη αναμμένη
+Screen on	Οθόνη αναμ.
 Automatic location	Αυτόματη τοποθεσία
 Boxes in ⚙︎	Κουτάκια στο ⚙︎
 A box with X: the function is on; empty: off. A tap switches it and a message says so.	Κουτάκι με X: η λειτουργία είναι ενεργή· κενό: ανενεργή. Ένα άγγιγμα την αλλάζει και ένα μήνυμα το λέει.
@@ -819,7 +819,7 @@ Farmer's data: Open-Meteo is not answering; they are downloaded when it answers 
 The farmer's data (hourly wind, humidity, soil) come only from Open-Meteo, which is not answering now. When access is back, the app downloads them by itself.	Τα δεδομένα αγροτών (ωριαίος άνεμος, υγρασία, έδαφος) έρχονται μόνο από το Open-Meteo, που δεν απαντά τώρα. Όταν επανέλθει η πρόσβαση, η εφαρμογή τα κατεβάζει μόνη της.
 The data of the last 24 hours are being downloaded; tap again in a moment. If Open-Meteo is not answering, they come later by themselves.	Τα δεδομένα των τελευταίων 24 ωρών κατεβαίνουν· αγγίξτε ξανά σε λίγο. Αν το Open-Meteo δεν απαντά, έρχονται αργότερα μόνα τους.
 Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.	Βροχή ή χιόνι μέσα στην ώρα, μετά τις 20:00 βροχή ή χιόνι αύριο, νέες προειδοποιήσεις και σεισμοί, το καθένα μόνο μία φορά.
-Auto location	Αυτόματη τοποθεσία
+Auto location	Αυτόματη θέση
 Select notification	Επιλογή ειδοποίησης
 Meteo Alarm is not allowed to install updates. Tap Open settings, turn on Allow from this source, then come back and tap Update again.	Το Meteo Alarm δεν επιτρέπεται να εγκαθιστά ενημερώσεις. Πατήστε Άνοιγμα ρυθμίσεων, ενεργοποιήστε Να επιτρέπεται από αυτήν την πηγή, επιστρέψτε και πατήστε ξανά Ενημέρωση.
 Samsung: Auto Blocker must be off, otherwise the phone refuses the update. The app cannot see whether it is on. Tap Settings to open its page, turn it off, then come back and tap Continue. You can turn it back on after the update.	Samsung: το Auto Blocker πρέπει να είναι απενεργοποιημένο, αλλιώς το τηλέφωνο αρνείται την ενημέρωση. Η εφαρμογή δεν μπορεί να δει αν είναι ενεργό. Πατήστε Ρυθμίσεις για να ανοίξει η σελίδα του, απενεργοποιήστε το, επιστρέψτε και πατήστε Συνέχεια. Μπορείτε να το ενεργοποιήσετε ξανά μετά την ενημέρωση.
@@ -869,19 +869,19 @@ How far one can see: under 1 km poor (fog), 1–4 km moderate, 4–10 km good, o
 The forecast for this hour at the town.	Η πρόγνωση για αυτή την ώρα στην τοποθεσία.
 The forecast for the day at the town: the highest and the lowest temperature, the weather and the chance of rain.	Η πρόγνωση της ημέρας στην τοποθεσία: η υψηλότερη και η χαμηλότερη θερμοκρασία, ο καιρός και η πιθανότητα βροχής.
 Direction	Κατεύθυνση
-Latitude	Γεωγρ. πλάτος
-Longitude	Γεωγρ. μήκος
+Latitude	Πλάτος
+Longitude	Μήκος
 Place	Τόπος
 GPS accuracy	Ακρίβεια GPS
 the town (no GPS fix)	η τοποθεσία (χωρίς GPS)
 NEARBY TOWNS	ΚΟΝΤΙΝΕΣ ΤΟΠΟΘΕΣΙΕΣ
-Towns	Τοποθεσίες
+Towns	Τόποι
 Share the coordinates	Κοινοποίηση συντεταγμένων
 In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.	Στα χρώματα του θέματος· όλα κινούνται 3 δευτερόλεπτα όταν ανοίγει η οθόνη, μετά από κάθε ανανέωση ή όταν αλλάζει ο καιρός, και στα widget.
 Sun / Moon, UV, Pollen, Humidity, Air quality, Pressure, Wind, Visibility, Compass. A tap on any box (also the hours and the days) shows its value on top and the explanations under it.	Ήλιος / Σελήνη, UV, Γύρη, Υγρασία, Ποιότητα αέρα, Πίεση, Άνεμος, Ορατότητα, Πυξίδα. Ένα άγγιγμα σε οποιοδήποτε πλαίσιο (και στις ώρες και στις ημέρες) δείχνει την τιμή επάνω και τις εξηγήσεις από κάτω.
 Big compass	Μεγάλη πυξίδα
 Show the weather	Εμφάνιση καιρού
-Daily forecast	Ημερήσια πρόγνωση
+Daily forecast	Ημερ. πρόγνωση
 Hourly forecast	Ωριαία πρόγνωση
  · list	 · λίστα
 you are here	είστε εδώ
@@ -1199,7 +1199,7 @@ Delta-T now	Delta-T τώρα
 Delta-T over 10 °C: the drops dry in the air.	Delta-T πάνω από 10 °C: οι σταγόνες στεγνώνουν στον αέρα.
 Delta-T under 2 °C: the drops do not dry and drift.	Delta-T κάτω από 2 °C: οι σταγόνες δεν στεγνώνουν και παρασύρονται.
 Earthquake	Σεισμός
-Edit parcel	Επεξεργασία αγροτεμαχίου
+Edit parcel	Αλλαγή αγρ.
 Emergence	Φύτρωμα
 Estimated stage	Εκτιμώμενο στάδιο
 Evaporation	Εξάτμιση
@@ -1208,22 +1208,22 @@ Flowering	Ανθοφορία
 Forage	Κτηνοτροφικά
 Frost	Παγετός
 Fruit set	Καρπόδεση
-Fungal diseases	Μυκητολογικές ασθένειες
+Fungal diseases	Μύκητες
 GDD base 	Βάση GDD 
 GDD on the same date	GDD την ίδια ημερομηνία
 GDD since 	GDD από 
 Good spray hours in 72 h	Καλές ώρες ψεκασμού σε 72 h
-Ground frost	Παγετός εδάφους
+Ground frost	Παγετός εδαφ.
 Ground frost 	Παγετός εδάφους 
 Growing degree days (GDD)	Βαθμοημέρες ανάπτυξης (GDD)
 Growth	Ανάπτυξη
 Gusts 	Ριπές 
 HIGH RISK	ΥΨΗΛΟΣ ΚΙΝΔΥΝΟΣ
-Hard frost days	Ημέρες ισχυρού παγετού
+Hard frost days	Ημέρες παγετού
 Harvest	Συγκομιδή
 Heading	Ξεστάχυασμα
 Heat 	Καύσωνας 
-Heat stress	Θερμικό στρες
+Heat stress	Καυσωνας
 High risk of 	Υψηλός κίνδυνος: 
 History and forecast	Ιστορικό και πρόγνωση
 Hoarfrost	Πάχνη
@@ -1259,7 +1259,7 @@ Nothing to do.	Τίποτα να γίνει.
 OPTIMAL	ΒΕΛΤΙΣΤΟ
 OUT OF SEASON	ΕΚΤΟΣ ΕΠΟΧΗΣ
 On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.	Στον χάρτη οι γωνίες μετακινούνται με το δάχτυλο· το + Σημείο, ο Κύκλος και το παρατεταμένο πάτημα λειτουργούν κι εκεί. Ο καιρός λαμβάνεται από το κέντρο του αγροτεμαχίου.
-Operational	Λειτουργικά
+Operational	Εν χρήσει
 Operational: the spray window hour by hour (green, yellow, red; the number is ΔT); a tap on an hour shows its values. Delta-T, wind and gusts, wet leaf.	Λειτουργικά: το παράθυρο ψεκασμού ώρα προς ώρα (πράσινο, κίτρινο, κόκκινο· ο αριθμός είναι το ΔT)· ένα πάτημα σε ώρα δείχνει τις τιμές της. Delta-T, άνεμος και ριπές, υγρό φύλλο.
 Optimal	Βέλτιστο
 Orchard / vine	Οπωρώνας / αμπέλι
@@ -1272,7 +1272,7 @@ Protect young plants and sensitive crops; no treatments in the cold hours.	Πρ�
 RH	ΣΥ
 RH 	ΣΥ 
 Rain 	Βροχή 
-Rain 7 days	Βροχή 7 ημερών
+Rain 7 days	Βροχή 7 η
 Rain 7 days / 28 days	Βροχή 7 ημερών / 28 ημερών
 Rain now or soon: it washes the treatment off.	Βροχή τώρα ή σύντομα: ξεπλένει την επέμβαση.
 Right for 	Κατάλληλες για 
@@ -1291,7 +1291,7 @@ Secure what the wind can take; no spraying in the gusts.	Ασφάλισε ό,τ�
 Soil / air	Έδαφος / αέρας
 Soil temperature 6 / 18 cm	Θερμοκρασία εδάφους 6 / 18 cm
 Source: Open-Meteo (models; the soil and the risks are estimates). 	Πηγή: Open-Meteo (μοντέλα· το έδαφος και οι κίνδυνοι είναι εκτιμήσεις). 
-Sowing date	Ημερομηνία σποράς
+Sowing date	Ημ. σποράς
 Spray between 	Ψέκασε μεταξύ 
 Spray window	Παράθυρο ψεκασμού
 Spray with care between 	Ψέκασε με προσοχή μεταξύ 
@@ -1326,10 +1326,10 @@ Too much wind (drift).	Πολύς άνεμος (διασπορά).
 Updated 	Ενημέρωση 
 Vegetables	Λαχανικά
 Veraison	Περκασμός
-Vs. last year	Σε σχέση με πέρσι
+Vs. last year	Εναντι πέρσι
 Wait	Περίμενε
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Παρακολούθησε το αγροτεμάχιο· ίσως χρειαστεί επέμβαση αν η υγρασία διαρκέσει.
-Water & Soil	Νερό & Έδαφος
+Water & Soil	Νερό, έδαφος
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Νερό & Έδαφος: βροχή και εξάτμιση (ET₀) 7 ημερών και το ισοζύγιο· το γράφημα του παρελθόντος και των επόμενων 7 ημερών· έδαφος στα 6 και 18 cm, υγρασία επιφάνειας, μηχανήματα στο χωράφι.
 Wet leaf	Υγρό φύλλο
 Wet leaf hours	Ώρες υγρού φύλλου
@@ -1337,7 +1337,7 @@ Wet leaf now	Υγρό φύλλο τώρα
 What you can do	Τι μπορείς να κάνεις
 Wind 	Άνεμος 
 Wind / gusts now	Άνεμος / ριπές τώρα
-Wind and gusts	Άνεμος και ριπές
+Wind and gusts	Άνεμος, ριπές
 Wind · hail	Άνεμος · χαλάζι
 Wind, ΔT or temperature outside the ideal range.	Άνεμος, ΔT ή θερμοκρασία εκτός ιδανικού εύρους.
 Winter cereals	Χειμερινά σιτηρά
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	εξάτμιση (ET₀)
 firm ground	σταθερό έδαφος
 forecast	πρόγνωση
 from GDD	κατά GDD
-fungal diseases	μυκητολογικές ασθένειες
+fungal diseases	Μύκητες
 fungi	μύκητες
 green zone = sowing threshold for 	πράσινη ζώνη = όριο σποράς για 
 gusts max 	ριπές μέγ. 
@@ -1378,7 +1378,7 @@ number = ΔT	αριθμός = ΔT
 optimal	βέλτιστο
 ordered by the sowing date: 	ταξινόμηση κατά ημερομηνία σποράς: 
 ordered by this month	ταξινόμηση κατά αυτόν τον μήνα
-over 32 °C	πάνω από 32 °C
+over 32 °C	άνω των 32 °C
 planted	φυτεύτηκε
 rain 3 days 	βροχή 3 ημερών 
 rain mm/day	βροχή mm/ημέρα
@@ -1396,7 +1396,7 @@ the sowing date	η ημερομηνία σποράς
 this season	αυτή η σεζόν
 threshold 12 h	όριο 12 h
 today	σήμερα
-under −5 °C	κάτω από −5 °C
+under −5 °C	κάτω από −5°C
 wet	υγρό
 write the name	γράψε το όνομα
 yes	ναι
@@ -1433,7 +1433,7 @@ regrowth	αναβλάστηση
 # v2.010
 At the threshold: sowing can start if the next days stay warm.	Στο όριο: μπορείς να σπείρεις αν οι επόμενες μέρες μείνουν ζεστές.
 Balance of the day	Ισοζύγιο της ημέρας
-Clock while charging	Ρολόι κατά τη φόρτιση
+Clock while charging	Ρολόι στη φόρτιση
 Degree days add up the warmth above the crop's base temperature; the stages follow them.	Οι βαθμοημέρες αθροίζουν τη ζέστη πάνω από τη θερμοκρασία βάσης της καλλιέργειας· τα στάδια τις ακολουθούν.
 Drop drying (ΔT) now	Στέγνωμα σταγόνων (ΔT) τώρα
 Drop drying (ΔT) over 10.5 °C: the drops dry in the air.	Στέγνωμα σταγόνων (ΔT) πάνω από 10,5 °C: οι σταγόνες στεγνώνουν στον αέρα.
@@ -1615,15 +1615,15 @@ not in the file	δεν υπάρχει στο αρχείο
 nothing to save	τίποτα για αποθήκευση
 of	από
 only for the chosen parcels	μόνο για τα επιλεγμένα αγροτεμάχια
-parcels	αγροτεμάχια
+parcels	Αγροτεμ.
 parcels deleted in the last 15 days	αγροτεμάχια που διαγράφηκαν τις τελευταίες 15 ημέρες
 rain, warnings, earthquakes, tornadoes	βροχή, προειδοποιήσεις, σεισμοί, ανεμοστρόβιλοι
 satellite or map, rain radar	δορυφόρος ή χάρτης, ραντάρ βροχής
 settings	ρυθμίσεις
 theme, colours, icons, language, text size, units	θέμα, χρώματα, εικονίδια, γλώσσα, μέγεθος κειμένου, μονάδες
 today, 	σήμερα, 
-towns	τοποθεσίες
-widgets	widget
+towns	Τόποι
+widgets	Γραφικά
 yesterday, 	χθες, 
 Export: switches choose what goes into the file; ▾ opens the towns and the parcels to tick them one by one. Import shows what the file holds.	Εξαγωγή: οι διακόπτες διαλέγουν τι μπαίνει στο αρχείο· το ▾ ανοίγει τις τοποθεσίες και τα αγροτεμάχια για να τα τσεκάρεις ένα-ένα. Η Εισαγωγή δείχνει τι περιέχει το αρχείο.
 The Earthquakes page opens at once with the last saved lists; ↻ turns while they update.	Η σελίδα Σεισμοί ανοίγει αμέσως με τις τελευταίες αποθηκευμένες λίστες· το ↻ γυρίζει όσο ενημερώνονται.
@@ -1835,7 +1835,7 @@ Parcel	Αγροτεμάχιο
 Bin: the deleted parcels, to restore	Κάδος: τα διαγραμμένα αγροτεμάχια, για επαναφορά
 Hide the other towns	Απόκρυψη των άλλων τοποθεσιών
 Show the other towns with a main screen	Εμφάνιση των άλλων τοποθεσιών με κύρια οθόνη
-Search, add and delete towns	Αναζήτηση, προσθήκη και διαγραφή τοποθεσιών
+Search, add and delete towns	Αναζήτηση, προσθήκη, διαγραφή
 Show weather	Δείξε τον καιρό
 The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel and shows its points.	Το μάτι, πάνω δεξιά σε κάθε κάρτα, ανοίγει την κύρια οθόνη του αγροτεμαχίου. Ένα πάτημα αλλού στην κάρτα εστιάζει τον χάρτη στο αγροτεμάχιο και δείχνει τα σημεία του.
 ＋ Parcel, on the top row next to GPS (in portrait it shrinks to ＋ after 2 seconds), asks first and then adds a parcel: the pin starts in the middle of the map, a tap on the map moves it; the name goes on top. ‹ goes back.	Το ＋ Αγροτεμάχιο, στην πάνω γραμμή δίπλα στο GPS (σε κατακόρυφη θέση μικραίνει σε ＋ μετά από 2 δευτερόλεπτα), ρωτά πρώτα και μετά προσθέτει αγροτεμάχιο: η καρφίτσα ξεκινά από τη μέση του χάρτη, ένα πάτημα στον χάρτη τη μετακινεί· το όνομα γράφεται πάνω. Το ‹ γυρίζει πίσω.
@@ -1929,7 +1929,7 @@ Biometeo (for guidance)	Βιομετεωρολογία (ενδεικτικά)
 Weather map: centred on your position; tap to centre on the town	Χάρτης καιρού: κεντραρισμένος στη θέση σας· πατήστε για κεντράρισμα στον οικισμό
 Weather map: centre on my position	Χάρτης καιρού: κεντράρισμα στη θέση μου
 , no snow near now	, δεν χιονίζει κοντά τώρα
-no rain	χωρίς βροχή
+no rain	ξηρό
 mm/h	mm/ώρα
 The layer's time and the range on the map, framed on the colour bar.	Η ώρα του επιπέδου και το εύρος στον χάρτη, σε πλαίσιο πάνω στη χρωματική μπάρα.
 Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.	Αιωρείται πάνω από τη σελίδα, δεξιά: σε κατακόρυφη κάτω από τη σειρά τοποθεσιών, δίπλα στις προειδοποιήσεις· σε οριζόντια κάτω από το ρολόι.
@@ -1955,7 +1955,7 @@ Map layers	Επίπεδα χάρτη
 View	Προβολή
 Weather layer	Μετεωρολογικό επίπεδο
 Play the hours	Αναπαραγωγή ωρών
-Update mode	Λειτουργία ενημέρωσης
+Update mode	Ενημέρωση
 From Downloads	Από τις Λήψεις
 From the app	Από την εφαρμογή
 Turn on	Ενεργοποίηση
@@ -1967,7 +1967,7 @@ Other maps	Οι άλλοι χάρτες
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. On Parcels, with a layer on, ▶ at the bottom plays the hours.	Οι χάρτες Αγροτεμάχια, αναζήτηση και σεισμός δείχνουν κι αυτοί τη μπλε κουκκίδα σου· το ⌖ κεντράρει τον χάρτη σε σένα, το ≡ επιλέγει Χάρτη ή Δορυφόρο και ένα μετεωρολογικό επίπεδο. Στα Αγροτεμάχια, με ενεργό επίπεδο, το ▶ κάτω αναπαράγει τις ώρες.
 Weather map: show only the buttons' icons	Μετεωρολογικός χάρτης: μόνο τα εικονίδια των κουμπιών
 Weather map: show the buttons' names	Μετεωρολογικός χάρτης: δείξε τα ονόματα των κουμπιών
-Edit the towns: move, label, delete	Επεξεργασία τοποθεσιών: μετακίνηση, ετικέτα, διαγραφή
+Edit the towns: move, label, delete	Τοποθεσίες: μετακίνηση, ετικέτα, διαγραφή
 Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.	Πάτησε μια τοποθεσία για να την επιλέξεις. Κράτα το σήμα μετακίνησης δεξιά και σύρε πάνω ή κάτω: η σειρά της λίστας είναι η σειρά των οθονών.
 Label	Ετικέτα
 Tick one town to give it a label.	Επίλεξε μία τοποθεσία για να της δώσεις ετικέτα.
@@ -2120,16 +2120,16 @@ ha, optional	ha, προαιρετικά
 Declared area, hectares	Δηλωμένη έκταση, εκτάρια
 The statistics use the declared area when there is one.	Τα στατιστικά χρησιμοποιούν τη δηλωμένη έκταση όταν υπάρχει.
 Split	Χώρισμα
-Not split	Χωρίς διαχωρισμό
-one crop on the whole parcel	μία καλλιέργεια σε όλο το αγροτεμάχιο
+Not split	Ολόκληρο
+one crop on the whole parcel	μία καλλιέργεια
 Put the parcel's corners on the map first.	Βάλε πρώτα τις γωνίες του αγροτεμαχίου στον χάρτη.
 Join back	Ένωση ξανά
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	Η αλλαγή καλλιέργειας ή ημερομηνίας σποράς γράφεται στο ιστορικό του αγροτεμαχίου· τα προηγούμενα στοιχεία μένουν εκεί.
 Crop · 	Καλλιέργεια · 
-Variety / hybrid	Ποικιλία / υβρίδιο
+Variety / hybrid	Ποικιλία/υβρίδιο
 optional	προαιρετικά
 Harvest (set by you)	Συγκομιδή (από σένα)
-Estimated harvest (from degree-days)	Εκτιμώμενη συγκομιδή (από βαθμοημέρες)
+Estimated harvest (from degree-days)	Εκτιμώμενη συγκομιδή (βαθμοημ.)
 Auto	Αυτόματα
 Join the parcel back?	Ένωση του αγροτεμαχίου ξανά;
 The split lines go; the parcel keeps the crop of the first subparcel. The history keeps every subparcel's facts.	Οι γραμμές διαχωρισμού φεύγουν· το αγροτεμάχιο κρατά την καλλιέργεια του πρώτου υποτεμαχίου. Το ιστορικό κρατά τα στοιχεία κάθε υποτεμαχίου.
@@ -2322,7 +2322,7 @@ on foot	με τα πόδια
 direction	κατεύθυνση
 Call 	Κάλεσε 
 Send position	Αποστολή θέσης
-Stop the guidance	Διακοπή καθοδήγησης
+Stop the guidance	Στοπ καθοδ.
 Guidance with the screen off	Καθοδήγηση με σβηστή οθόνη
 Download the roads of this area	Λήψη των δρόμων της περιοχής
 Downloading roads 	Λήψη δρόμων 
@@ -2426,7 +2426,7 @@ Delete the place	Διαγραφή τοποθεσίας
 Delete the place?	Διαγραφή τοποθεσίας;
 A saved place is deleted with the bin, after a question. The lists of towns update by themselves from GitHub.	Μια αποθηκευμένη τοποθεσία διαγράφεται με τον κάδο, μετά από ερώτηση. Οι λίστες τοποθεσιών ενημερώνονται μόνες τους από το GitHub.
 Town lists	Λίστες τοποθεσιών
-Check, add and delete the lists of countries	Έλεγχος, προσθήκη και διαγραφή των λιστών χωρών
+Check, add and delete the lists of countries	Λίστες χωρών: έλεγχος, προσθήκη, διαγραφή
 Checked and saved on the phone	Ελεγμένες και αποθηκευμένες στο τηλέφωνο
 Delete the list: 	Διαγραφή λίστας: 
 Check now	Έλεγχος τώρα
@@ -2480,12 +2480,12 @@ Added	Προστέθηκε
 All the points saved on this trail are lost.	Όλα τα σημεία που έχουν αποθηκευτεί σε αυτό το ίχνος θα χαθούν.
 Back to 	Επιστροφή σε 
 Back to the navigation	Επιστροφή στην πλοήγηση
-Delete the trail	Διαγραφή ίχνους
+Delete the trail	Διαγρ. ίχνους
 Delete the trail?	Να διαγραφεί το ίχνος;
 For addresses and streets use Google Maps. This is only an emergency help.	Για διευθύνσεις και δρόμους χρησιμοποίησε το Google Maps. Εδώ υπάρχει μόνο βοήθεια έκτακτης ανάγκης.
 It seems you left the trail · reading the GPS again (%s of %s)	Φαίνεται ότι βγήκες από το ίχνος · διαβάζω ξανά το GPS (%s από %s)
 Last point %s. No points were saved while the navigation was off (dotted line).	Τελευταίο σημείο %s. Όσο η πλοήγηση ήταν σταματημένη, δεν αποθηκεύτηκαν σημεία (διακεκομμένη γραμμή).
-My trail	Το ίχνος μου
+My trail	Ίχνος μου
 My trail · %s points	Το ίχνος μου · %s σημεία
 My trail · none yet	Το ίχνος μου · κανένα ακόμη
 Navigation to the nearest town	Πλοήγηση προς την κοντινότερη πόλη
@@ -2520,7 +2520,7 @@ The trail is kept on the phone.	Το ίχνος μένει στο τηλέφων
 Checking your position…	Έλεγχος της θέσης σου…
 BACK TO 	ΕΠΙΣΤΡΟΦΉ ΣΕ 
 CHECKING YOUR POSITION	ΈΛΕΓΧΟΣ ΤΗΣ ΘΈΣΗΣ ΣΟΥ
-MY TRAIL	ΤΟ ΊΧΝΟΣ ΜΟΥ
+MY TRAIL	ΊΧΝΟΣ ΜΟΥ
 NAVIGATION STOPPED	Η ΠΛΟΉΓΗΣΗ ΣΤΑΜΆΤΗΣΕ
 TARGET · YOUR TRAIL	ΣΤΌΧΟΣ · ΤΟ ΊΧΝΟΣ ΣΟΥ
 YOU ARE BACK AT 	ΕΠΈΣΤΡΕΨΕΣ ΣΤΟ 
@@ -2595,7 +2595,7 @@ Spray good {1}	Καλός ψεκασμός {1}
 Spray only with care {1}	Ψεκασμός μόνο με προσοχή {1}
 high {1} risk	{1}: υψηλός κίνδυνος
 medium {1} risk	{1}: μέτριος κίνδυνος
-fungal disease	μυκητολογικές ασθένειες
+fungal disease	Μύκητες
 water OK	νερό επαρκές
 slight water deficit	μικρό έλλειμμα νερού
 water deficit, irrigate	έλλειμμα νερού, ποτίστε
