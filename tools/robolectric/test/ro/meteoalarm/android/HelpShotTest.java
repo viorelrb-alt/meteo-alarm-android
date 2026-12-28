@@ -337,7 +337,7 @@ public class HelpShotTest {
 		else if (mode.equals("water")) in.putExtra("open", "stats").putExtra("id", 7L);
 		else if (mode.equals("pedit") || mode.equals("split") || mode.equals("corners")) in.putExtra("open", "edit").putExtra("id", 7L);
 		else if (mode.equals("demo")) in.putExtra("tour", true);
-		else if (mode.equals("f3sheets")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
+		else if (mode.equals("f3sheets") || mode.equals("f3wait")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
 		else if (mode.equals("f3today")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, in);
 		a = ctl.get();
@@ -363,6 +363,11 @@ public class HelpShotTest {
 		settle(3);
 		if (mode.equals("f3sheets")) {
 			sheets();
+			ctl.pause().stop().destroy();
+			return;
+		}
+		if (mode.equals("f3wait")) {
+			terrainWait();
 			ctl.pause().stop().destroy();
 			return;
 		}
@@ -425,6 +430,41 @@ public class HelpShotTest {
 			call(a, "onBackPressed", new Class<?>[0]);
 			settle(4);
 		}
+	}
+
+	/** The screens shown while the relief is on its way (the downloader is held). */
+	private void terrainWait() throws Exception {
+		java.lang.reflect.Field held = TerrainLayer.class.getDeclaredField("running");
+		held.setAccessible(true);
+		held.setBoolean(null, true); // the downloader never starts
+		TerrainLayer.auto = true;
+		Object f3 = get(a, "farm3");
+		Parcels.Parcel p = Parcels.get(a, 880001L);
+		new java.io.File(a.getFilesDir(), ParcelData3.Terrain.file(p.id)).delete();
+		ParcelData3 pd = new ParcelData3(a, (UiKit) call(a, "kit", new Class<?>[0]));
+		call(pd, "terrain", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, p, get(a, "root"));
+		settle(3);
+		shot("window");
+		call(pd, "data", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, p, get(a, "root"));
+		settle(3);
+		List<android.widget.TextView> t = new ArrayList<android.widget.TextView>();
+		all(top, android.widget.TextView.class, t);
+		for (android.widget.TextView x : t) if (x.getText().toString().startsWith("Se descarc")) x.requestRectangleOnScreen(new Rect(0, 0, x.getWidth(), x.getHeight()), true);
+		settle(3);
+		shot("data");
+		new java.io.File(a.getFilesDir(), ParcelData3.Terrain.file(p.id)).delete(); // a download started before the hold may have brought it
+		call(a, "exportStats", new Class<?>[] { Parcels.Parcel.class, int.class }, p, 0);
+		android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
+		if (d == null || !d.isShowing()) fail("no wait window before the PDF: ready=" + TerrainLayer.ready(a, p) + " dialog=" + (d == null ? "none" : String.valueOf(org.robolectric.Shadows.shadowOf(d).getMessage())));
+		else {
+			ViewGroup old = top;
+			top = (ViewGroup) d.getWindow().getDecorView();
+			settle(3);
+			shot("pdfwait");
+			d.dismiss();
+			top = old;
+		}
+		steps++;
 	}
 
 	/** A panel shown as a window of its own. */
