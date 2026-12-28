@@ -263,6 +263,7 @@ final class ParcelList {
 						show();
 					}
 				}), "mapcard"), new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
+				lf.setPadding(0, 0, 0, k.px(12));
 				inner.addView(lf, k.lp(-1, -2, 4));
 			} else {
 				rows.lead = 1;
