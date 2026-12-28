@@ -259,8 +259,10 @@ final class ParcelData3 {
 		// v3.011 (Viorel 26.12): Cancel and Save stay at the bottom of the window, seen without scrolling; as wide as their text
 		LinearLayout foot = k.row();
 		foot.setGravity(android.view.Gravity.RIGHT);
+		// v3.023.03: large text on a narrow phone broke "Save" in two
+		int side = k.px(a.getResources().getDisplayMetrics().widthPixels < k.px(360) ? 8 : 20);
 		TextView cn = k.button(Tr.t("Cancel", "Renunță"), false);
-		cn.setPadding(k.px(20), 0, k.px(20), 0);
+		cn.setPadding(side, 0, side, 0);
 		cn.setMinHeight(k.px(44));
 		cn.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -268,7 +270,7 @@ final class ParcelData3 {
 			}
 		});
 		TextView sv = k.button(Tr.t("Save", "Salvează"), true);
-		sv.setPadding(k.px(20), 0, k.px(20), 0);
+		sv.setPadding(side, 0, side, 0);
 		sv.setMinHeight(k.px(44));
 		sv.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
