@@ -664,7 +664,9 @@ final class CoordsPage {
 		for (int i = 0; i < q.length; i++) q[i] = pts.get(i);
 		View avg = average(k, q, w.gps);
 		if (avg != null) sumBox.addView(avg, k.lp(-1, -2, 10));
-		if (all && q.length >= 6) {
+		boolean doubted = false;
+		for (Row r : rows) doubted |= r.warn.getVisibility() == View.VISIBLE;
+		if (all && !doubted && q.length >= 6) {
 			TextView t = k.text(Tr.t("Area from the points: %1 (was %2)", "Suprafață din puncte: %1 (era %2)").replace("%1", ha(Crops.hectares(q))).replace("%2", ha(Crops.hectares(w.points))), 15, k.ink, true);
 			t.setPadding(k.px(12), k.px(10), k.px(12), k.px(10));
 			t.setBackground(k.round(k.dark ? 0xFF17301F : 0xFFE9F0E6, k.px(12), 0));
@@ -753,5 +755,10 @@ final class CoordsPage {
 		} catch (java.io.UnsupportedEncodingException e) {
 			Log.e(ctx, "COORDONATE", "export", e);
 		}
+	}
+
+	/** The window itself (the (?) button is shown while it is on top). */
+	View window() {
+		return page.scrim;
 	}
 }

@@ -235,10 +235,16 @@ public final class FarmActivity extends Activity {
 	/** v2.353: the (?) button: on every page, under the windows opened over it, clear of the phone's bars. */
 	private void fabSync() {
 		if (fab == null) return;
-		boolean on = ("plist list map pedit split stats plot farm3".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1 && !keys;
+		boolean on = (windowOnTop() || ("plist list map pedit split stats plot farm3".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1) && !keys;
 		fab.setVisibility(on ? View.VISIBLE : View.GONE);
 		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
 		fab.setTranslationY(-root.getPaddingBottom());
+	}
+
+	/** v3.021: the coordinates or the split window is the top thing on the screen. */
+	private boolean windowOnTop() {
+		View top = root.getChildCount() > 0 ? root.getChildAt(root.getChildCount() - 1) : null;
+		return top != null && (coords != null && top == coords.window() || split != null && top == split.window());
 	}
 
 	// --- v2.353: the help of the page shown ----------------------------------------------------------
@@ -257,8 +263,18 @@ public final class FarmActivity extends Activity {
 		String corners = Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează.");
 		String coords = Tr.t("Parcel coordinates", "Coordonatele parcelei"), parcels = Tr.t("Parcels", "Parcele");
-		if (screen.equals("plot")) {
+		if (split != null) {
+			// v3.021: the windows over the screens have their own (?)
+			l.add(step(Tr.t("How you split", "Cum împarți"), PlotPage.helpSplitAreas(), "split"));
+			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpSplitPoints(), "points"));
+			l.add(step(Tr.t("Crop", "Cultura"), PlotPage.helpSplitCrops(), "crop"));
+		} else if (coords != null) {
+			l.add(step(Tr.t("Coordinate system", "Sistem de coordonate"), PlotPage.helpCoords(), "coords"));
+			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpEditPoints(), "points"));
+			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "gps"));
+		} else if (screen.equals("plot")) {
 			l.add(step(Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot(), "plotmode"));
+			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "plotpanel"));
 			l.add(step(Tr.t("One step back", "Înapoi un pas"), Tr.t("↶ undoes the last change. Back leaves without saving.", "↶ anulează ultima schimbare. Înapoi iese fără salvare."), "undo"));
 			l.add(step(Tr.t("Save", "Salvează"), Tr.t("One Save keeps the outline and the split together.", "O singură salvare păstrează și conturul, și împărțirea."), "plotsave"));
 			l.add(step(Tr.t("Terrain", "Terenul"), PlotPage.helpGround(), "layers"));
@@ -309,8 +325,7 @@ public final class FarmActivity extends Activity {
 			l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă.") + " "
 					+ Tr.t("The GPS button takes the map, and the new parcel's pin, where you are.", "Butonul GPS duce harta, și acul parcelei noi, unde ești."), "sheet"));
 			if (!Parcels.all(this).isEmpty()) {
-				l.add(step(parcels, Tr.t("The eye, at the top right of each card, opens the parcel's main screen. A tap elsewhere on a card zooms the map on the parcel; Coordinates, above the cards, then shows its points.",
-						"Ochiul, în colțul din dreapta sus al fiecărei casete, deschide ecranul principal al parcelei. Atingerea casetei în altă parte mărește harta pe parcelă; apoi Coordonate, deasupra casetelor, îi arată punctele."), "cards"));
+				l.add(step(parcels, PlotPage.helpCards(), "cards"));
 				l.add(step(parcels, "✎  " + Tr.t("The pencil edits the parcel: name, sowing date, area, crop; the GPS of each point is typed in; a tap on the satellite view opens the parcel on the map, where its points move and the floppy saves them.",
 						"Creionul editează parcela: numele, data semănatului, suprafața, cultura; coordonatele GPS ale fiecărui punct se scriu; atingerea vederii din satelit deschide parcela pe hartă, unde punctele se mută, iar discheta le salvează.") + "\n"
 						+ Tr.t("The bars open its Statistics.", "Barele deschid Statisticile ei.") + "\n" + Tr.t("The bell turns its notifications on or off.", "Clopoțelul pornește sau oprește notificările ei.") + "\n"
@@ -336,15 +351,15 @@ public final class FarmActivity extends Activity {
 
 	/** Starts the help of the page shown at its step AT. */
 	private void help(int at) {
-		if (root.getChildCount() != 1) return;
+		if (root.getChildCount() != 1 && !windowOnTop()) return;
 		hideKeys(root);
-		if (screen.equals("stats")) {
+		if (screen.equals("stats") && !windowOnTop()) {
 			if (stats == null) return;
 			if (at > 0) stats.startAt(at);
 			else stats.startTour();
 			return;
 		}
-		boolean map = screen.equals("list") || screen.equals("map") || screen.equals("plot"); // the map keeps the whole width, the card goes over its free side
+		boolean map = windowOnTop() || screen.equals("list") || screen.equals("map") || screen.equals("plot"); // the map keeps the whole width, the card goes over its free side
 		List<Tour.Step> l = helpSteps();
 		tourSide = !map && Tour.makeRoom(root);
 		if (tourSide) helpRedraw();

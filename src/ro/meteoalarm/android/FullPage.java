@@ -62,7 +62,9 @@ final class FullPage {
 		scroll.addView(centre, new FrameLayout.LayoutParams(-1, -2));
 		all.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
 		foot = k.col();
-		foot.setPadding(k.px(14), k.px(6), k.px(14), k.px(12));
+		// room at the right for the (?) button, at the same place as on every page
+		foot.setPadding(k.px(14), k.px(6), k.px(HelpButton.ROOM), k.px(12));
+		foot.setMinimumHeight(k.px(HelpButton.ROOM));
 		foots = foot;
 		all.addView(foot, k.lp(-1, -2, 0));
 		scrim.addView(all, new FrameLayout.LayoutParams(-1, -1));

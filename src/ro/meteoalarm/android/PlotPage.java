@@ -97,8 +97,49 @@ final class PlotPage {
 	// The help's and the tutorial's words about the parcel maps (v3.012).
 
 	static String helpPlot() {
-		return Tr.t("In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite. Split: draw a line across the parcel, or take 2 equal parts; tap a part to choose its crop. One Save keeps both; ↶ undoes a step.",
-				"În Fermier 3.0, creionul deschide parcela pe hartă. Contur: tragi de un colț, + pe o latură adaugă unul, apăsarea lungă îl șterge, „Găsește marginile” le citește din satelit. Împarte: tragi o linie peste parcelă sau alegi 2 părți egale; atingi o parte ca să-i alegi cultura. O singură salvare le păstrează pe amândouă; ↶ anulează un pas.");
+		return Tr.t("In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, \u21B6 undoes a step.",
+				"În Fermier 3.0, creionul deschide parcela pe hartă. Contur: tragi de un colț, + pe o latură adaugă unul, apăsarea lungă îl șterge, „Găsește marginile” le citește din satelit, „Coordonate” deschide punctele într-o fereastră. Împarte deschide o fereastră: alegi pe lungime sau pe lățime și în câte părți, scrii suprafața fiecăreia (ultima ia restul), atingi o parte ca să-i muți sau să-i scrii punctele, apoi alegi cultura de acum și pe cea care urmează. Salvează le păstrează pe amândouă; pe contur, ↶ anulează un pas.");
+	}
+
+	/** v3.021: the split window, the areas. */
+	static String helpSplitAreas() {
+		return Tr.t("Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.",
+				"Alegi pe lungime sau pe lățime și în câte părți, apoi scrii suprafața fiecăreia, în hectare. Schița se schimbă după fiecare cifră, iar ultima parte ia restul. Ești atenționat când rămâne prea puțin sau prea mult și oprit când suprafața s-a terminat.");
+	}
+
+	/** v3.021: the split window, the points of a part. */
+	static String helpSplitPoints() {
+		return Tr.t("Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.",
+				"Atinge o parte ca s-o faci exactă: tragi punctele cu degetul sau le scrii coordonatele. + Punct adaugă unul, „Ia punctele comune” le preia de la vecină, „Punct aici” pune unul unde stai. Un punct roșu e în afara parcelei sau peste altă parte și nu se poate salva.");
+	}
+
+	/** v3.021: the split window, crops, deleting, saving. */
+	static String helpSplitCrops() {
+		return Tr.t("Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.",
+				"Sub schiță alegi, pentru fiecare parte, cultura de acum și pe cea care urmează. O parte se poate șterge: împarți din nou suprafața eliberată sau toată parcela, iar istoricul rămâne la parcelă. Salvează păstrează împărțirea.");
+	}
+
+	/** v3.021: the coordinates window, editing. */
+	static String helpEditPoints() {
+		return Tr.t("Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.",
+				"„Editează punctele”: scrii cifrele fiecărui colț, adaugi un punct sau ștergi unul. Ești avertizat dacă cele două numere par inversate sau un punct cade departe de parcelă. „Salvează” mută conturul acolo.");
+	}
+
+	/** v3.021: the folded cards of the Parcels map, and Coordinates. */
+	static String helpCards() {
+		return Tr.t("With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.",
+				"Cu două parcele sau mai multe, casetele stau strânse într-un rând de nume care se mișcă: atingi un nume ca să-i deschizi caseta, atingi harta ca s-o strângi la loc. Ochiul deschide ecranul principal al parcelei; atingerea casetei în altă parte mărește harta pe parcelă.")
+				+ " " + helpCoords();
+	}
+
+	static String helpHere() {
+		return Tr.t("In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.",
+				"În câmp: butonul cu țintă arată unde ești și eroarea GPS. Mergi într-un colț și apasă „Punct aici”; atinge întâi un colț ca să-l muți acolo. Eroarea rămâne lângă fiecare punct; media lor e jos. Pentru o precizie mai mare, măsoară cu un echipament specializat și scrie coordonatele.");
+	}
+
+	static String helpCoords() {
+		return Tr.t("Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.",
+				"„Coordonate”, din caseta parcelei alese, deschide o fereastră cu punctele ei: alegi sistemul (al țării, grade GPS sau UTM), le exporți ca CSV (Excel) sau KML (Google Earth) ori le editezi.");
 	}
 
 	static String helpScale() {
@@ -107,8 +148,8 @@ final class PlotPage {
 	}
 
 	static String helpGround() {
-		return Tr.t("In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.",
-				"În caseta de straturi, Terenul se pune peste satelit sau hartă: verde e mai jos, portocaliu mai sus, liniile albe unesc locurile de aceeași înălțime, săgețile arată încotro coboară, iar în locurile hașurate poate bălti apa (atinge avertizarea). Legenda le explică. Relieful se descarcă singur; pe pagina parcelei, Terenul arată aceeași imagine și îl descarcă manual.");
+		return Tr.t("In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.",
+				"În caseta de straturi, Terenul se pune peste satelit sau hartă: verde e mai jos, portocaliu mai sus, liniile albe unesc locurile de aceeași înălțime, săgețile arată încotro coboară, iar în locurile hașurate poate bălti apa (atinge avertizarea). Legenda le explică; pe harta Parcele e o linie colorată care se deschide cu o atingere. Relieful se descarcă singur; pe pagina parcelei, Terenul arată aceeași imagine și îl descarcă manual.");
 	}
 
 	boolean back() {

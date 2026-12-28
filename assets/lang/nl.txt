@@ -3065,3 +3065,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Alle regis
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	De verwachte oogstdag en waaruit die bestaat; de opbrengst in een goed jaar uit de Perceelgegevens. Een opbrengstverwachting als bereik komt in een latere fase.
 The seasons of the parcel, the comparison between them, all the records and the exports.	De seizoenen van het perceel, hun vergelijking, alle registraties en de exports.
 in the next 24 h	in de komende 24 u
+GPS: decimal degrees	GPS: decimale graden
+GPS: degrees, minutes, seconds	GPS: graden, minuten, seconden
+metres	meter
+feet	voet
+X (north), %s	X (noord), %s
+Y (east), %s	Y (oost), %s
+E (east), %s	E (oost), %s
+N (north), %s	N (noord), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	GPS-fout van deze telefoon: gemiddeld ±%s m. Meet voor meer precisie met speciale apparatuur en typ de coördinaten in.
+Coordinate system	Coördinatenstelsel
+no error	zonder fout
+Stereo 70 converted with the official RomGEO data.	Stereo 70 omgerekend met de officiële RomGEO-gegevens.
+Precision of the conversion from %1: about %2 m.	Nauwkeurigheid van de omrekening uit %1: ongeveer %2 m.
+Export CSV	CSV exporteren
+Export KML	KML exporteren
+proposed for the parcel's country	voorgesteld volgens het land van het perceel
+metres, by zones	meter, per zone
+Another national system…	Ander nationaal stelsel…
+by country	per land
+Edit the points	Punten bewerken
+Point	Punt
+At most %s points.	Hoogstens %s punten.
+delete	wissen
+Delete point %s	Punt %s wissen
+At least %s points.	Minstens %s punten.
+Point %s: check the figures.	Punt %s: controleer de cijfers.
+Point %s: the two numbers look swapped. Tap to swap them.	Punt %s: de twee getallen lijken omgewisseld. Tik om ze te wisselen.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Punt %1 ligt %2 km van het perceel. Controleer de cijfers en het stelsel.
+Area from the points: %1 (was %2)	Oppervlakte uit de punten: %1 (was %2)
+GPS error (m)	GPS-fout (m)
+Point here	Punt hier
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Vanaf twee percelen zijn de kaartjes samengevouwen tot een schuivende rij namen: tik op een naam om het kaartje te openen, tik op de kaart om het te sluiten. Het oog opent het hoofdscherm van het perceel; elders op het kaartje tikken zoomt in op het perceel.
+It could not be saved.	Opslaan is niet gelukt.
+Open the card	Kaartje openen
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	In Fermier 3.0 opent het potlood het perceel op de kaart. Omtrek: sleep een hoek, + op een zijde voegt er een toe, lang drukken wist hem, ‘Randen zoeken’ leest ze van de satelliet, ‘Coördinaten’ opent de punten in een venster. Splitsen opent een venster: kies in de lengte of de breedte en hoeveel delen, typ elke oppervlakte (het laatste neemt de rest), tik op een deel om punten te verschuiven of te typen, daarna het gewas van nu en het volgende. Opslaan bewaart beide; bij de omtrek maakt ↶ een stap ongedaan.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	In het veld: de doelknop toont waar je bent en de GPS-fout. Loop naar een hoek en druk op ‘Punt hier’; tik eerst op een hoek om die daarheen te verplaatsen. De fout blijft naast elk punt staan; het gemiddelde staat onderaan. Meet voor meer precisie met speciale apparatuur en typ de coördinaten in.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	‘Coördinaten’, in het kaartje van het gekozen perceel, opent een venster met de punten: kies het stelsel (van het land, GPS-graden of UTM), exporteer als CSV (Excel) of KML (Google Earth) of bewerk ze.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	In het lagenvak ligt Terrein over de satelliet of de kaart: groen is lager, oranje hoger, witte lijnen verbinden gelijke hoogten, pijlen wijzen bergaf en gearceerde plekken kunnen water vasthouden (tik op de waarschuwing). De legenda legt ze uit; op de percelenkaart is het een gekleurde lijn die met een tik opengaat. Het reliëf wordt vanzelf gedownload; op de pagina van het perceel toont ‘Terrein’ hetzelfde beeld en downloadt het met de hand.
+Allow the location to use “Point here”.	Sta de locatie toe om ‘Punt hier’ te gebruiken.
+Waiting for the GPS… Keep the location on, under open sky.	Wachten op GPS… Houd de locatie aan, onder open hemel.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Zwakke precisie: ±%s m. Sta even stil, onder open hemel.
+Corner %1 chosen. GPS precision: ±%2 m.	Hoek %1 gekozen. GPS-precisie: ±%2 m.
+You are here. GPS precision: ±%s m.	Je bent hier. GPS-precisie: ±%s m.
+Point here (corner %s)	Punt hier (hoek %s)
+Drop the choice	Keuze wissen
+Walk to the field's corner, then press. ↶ takes it back.	Loop naar de hoek van het veld en druk. ↶ neemt het terug.
+At each corner press “Point here”. To correct a corner, tap it first.	Druk bij elke hoek op ‘Punt hier’. Tik eerst op een hoek om die te corrigeren.
+At most 7 points. Tap a corner to move it here.	Hoogstens 7 punten. Tik op een hoek om die hierheen te verplaatsen.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Hoek %1 gezet. Fout op het moment van drukken: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Deel %1: punten %2 vallen buiten het perceel. 
+Part %2 goes over part %1. 	Deel %2 overlapt deel %1. 
+Split the parcel	Perceel splitsen
+Lengthwise	In de lengte
+Widthwise	In de breedte
+%s parts	%s delen
+How you split	Hoe je splitst
+In how many parts	In hoeveel delen
+Other number	Ander aantal
+Split the whole parcel	Heel perceel splitsen
+Part %s	Deel %s
+the rest, worked out	de rest, berekend
+Part %s, hectares	Deel %s, hectare
+points	punten
+Number of parts (2 to %s)	Aantal delen (2 tot %s)
+Part %1 can have at most %2.	Deel %1 kan hoogstens %2 zijn.
+The area is used up. You cannot define part %s any more.	De oppervlakte is op. Deel %s kun je niet meer bepalen.
+Split in %s	In %s splitsen
+Make %s smaller	%s kleiner maken
+Only %1 left for %2. You can go on.	Nog maar %1 voor %2. Je kunt doorgaan.
+%1 left for %2.	%1 over voor %2.
+Part %1 will have %2, much more than the others.	Deel %1 krijgt %2, veel meer dan de andere.
+Tap a part to move its points or type the coordinates.	Tik op een deel om punten te verschuiven of coördinaten te typen.
+ %1, the neighbour, takes the difference: %2.	 %1, de buur, neemt het verschil: %2.
+all parts	alle delen
+Take the shared points	Gedeelde punten overnemen
+Press + Point for each point of the part, or take the shared points.	Druk op + Punt voor elk punt van het deel of neem de gedeelde punten over.
+GPS precision: ±%s m. Choose a point of the part.	GPS-precisie: ±%s m. Kies een punt van het deel.
+Point here (point %s)	Punt hier (punt %s)
+Point here (new)	Punt hier (nieuw)
+One part is left: on Save it takes the whole parcel.	Er blijft één deel over: bij het opslaan krijgt het het hele perceel.
+Split again	Opnieuw splitsen
+Delete part %s	Deel %s wissen
+Next crop · part 	Volgend gewas · deel 
+Part %1 deleted. %2 are free. Split them again.	Deel %1 gewist. %2 zijn vrij. Splits ze opnieuw.
+Delete part %s?	Deel %s wissen?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Het heeft een gewas. De geschiedenis blijft bij het hele perceel. De %s gaan terug naar de rest.
+Sketch of the parcel with its parts	Schets van het perceel met zijn delen
+free	vrij
+Fold	Inklappen
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Kies in de lengte of de breedte en in hoeveel delen, en typ elke oppervlakte in hectare. De schets verandert na elk cijfer en het laatste deel neemt de rest. Je wordt gewaarschuwd als er te weinig of te veel overblijft, en gestopt als de oppervlakte op is.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Tik op een deel om het precies te maken: sleep de punten met je vinger of typ de coördinaten. + Punt voegt er een toe, ‘Gedeelde punten overnemen’ kopieert die van de buur, ‘Punt hier’ zet er een waar je staat. Een rood punt ligt buiten het perceel of over een ander deel en kan niet worden opgeslagen.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Kies onder de schets voor elk deel het gewas van nu en het volgende. Een deel kan worden gewist: je splitst de vrije oppervlakte of het hele perceel opnieuw; de geschiedenis blijft bij het perceel. Opslaan bewaart de splitsing.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Punten bewerken: typ de cijfers van elke hoek, voeg een punt toe of wis er een. Je wordt gewaarschuwd als de twee getallen omgewisseld lijken of een punt ver van het perceel valt. Opslaan zet de omtrek daar.

@@ -3065,3 +3065,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Visu lauku
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Gaidāmā ražas novākšanas diena un no kā tā sastāv; raža labā gadā no Lauka datiem. Ražas prognoze kā intervāls būs vēlākā posmā.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Lauka sezonas, to salīdzinājums, visi ieraksti un eksports.
 in the next 24 h	nākamajās 24 h
+GPS: decimal degrees	GPS: decimālgrādi
+GPS: degrees, minutes, seconds	GPS: grādi, minūtes, sekundes
+metres	metri
+feet	pēdas
+X (north), %s	X (ziemeļi), %s
+Y (east), %s	Y (austrumi), %s
+E (east), %s	E (austrumi), %s
+N (north), %s	N (ziemeļi), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Šī tālruņa GPS kļūda: vidēji ±%s m. Lielākai precizitātei mēriet ar speciālu aprīkojumu un ierakstiet koordinātas.
+Coordinate system	Koordinātu sistēma
+no error	bez kļūdas
+Stereo 70 converted with the official RomGEO data.	Stereo 70 pārrēķināts ar oficiālajiem RomGEO datiem.
+Precision of the conversion from %1: about %2 m.	Pārrēķina precizitāte no %1: apmēram %2 m.
+Export CSV	Eksportēt CSV
+Export KML	Eksportēt KML
+proposed for the parcel's country	piedāvāta pēc lauka valsts
+metres, by zones	metri, pa zonām
+Another national system…	Cita valsts sistēma…
+by country	pēc valsts
+Edit the points	Rediģēt punktus
+Point	Punkts
+At most %s points.	Ne vairāk kā %s punkti.
+delete	dzēst
+Delete point %s	Dzēst punktu %s
+At least %s points.	Vismaz %s punkti.
+Point %s: check the figures.	Punkts %s: pārbaudiet skaitļus.
+Point %s: the two numbers look swapped. Tap to swap them.	Punkts %s: abi skaitļi šķiet sajaukti vietām. Pieskarieties, lai samainītu.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Punkts %1 ir %2 km no lauka. Pārbaudiet skaitļus un sistēmu.
+Area from the points: %1 (was %2)	Platība pēc punktiem: %1 (bija %2)
+GPS error (m)	GPS kļūda (m)
+Point here	Punkts šeit
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Ja lauki ir divi vai vairāk, kartītes ir salocītas kustīgā nosaukumu rindā: pieskarieties nosaukumam, lai atvērtu kartīti, pieskarieties kartei, lai salocītu. Acs atver lauka galveno ekrānu; pieskāriens citur kartītē pietuvina lauku.
+It could not be saved.	Neizdevās saglabāt.
+Open the card	Atvērt kartīti
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0 zīmulis atver lauku kartē. Kontūra: velciet stūri, + malā pievieno jaunu, ilgs pieskāriens dzēš, “Atrast malas” nolasa tās no satelīta, “Koordinātas” atver punktus logā. Sadalīt atver logu: izvēlieties gareniski vai šķērsām un daļu skaitu, ierakstiet katru platību (pēdējā saņem atlikumu), pieskarieties daļai, lai pārvietotu vai ierakstītu punktus, tad pašreizējo un nākamo kultūru. Saglabāt patur abus; kontūrā ↶ atsauc soli.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Laukā: mērķa poga rāda, kur esat, un GPS kļūdu. Aizejiet līdz stūrim un nospiediet “Punkts šeit”; vispirms pieskarieties stūrim, lai to pārceltu turp. Kļūda paliek pie katra punkta; vidējā ir apakšā. Lielākai precizitātei mēriet ar speciālu aprīkojumu un ierakstiet koordinātas.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Izvēlētā lauka kartītē “Koordinātas” atver logu ar punktiem: izvēlieties sistēmu (valsts, GPS grādus vai UTM), eksportējiet kā CSV (Excel) vai KML (Google Earth) vai rediģējiet.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Slāņu lodziņā Reljefs tiek likts virs satelīta vai kartes: zaļš ir zemāk, oranžs augstāk, baltās līnijas savieno vienādus augstumus, bultas rāda lejup, un svītrotās vietas var aizturēt ūdeni (pieskarieties brīdinājumam). Apzīmējumi to skaidro; lauku kartē tā ir krāsaina līnija, kas atveras ar pieskārienu. Reljefs lejupielādējas pats; lauka lapā “Reljefs” rāda to pašu attēlu un lejupielādē to ar roku.
+Allow the location to use “Point here”.	Atļaujiet atrašanās vietu, lai lietotu “Punkts šeit”.
+Waiting for the GPS… Keep the location on, under open sky.	Gaida GPS… Atstājiet atrašanās vietu ieslēgtu, zem klajas debess.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Vāja precizitāte: ±%s m. Brīdi pastāviet zem klajas debess.
+Corner %1 chosen. GPS precision: ±%2 m.	Izvēlēts stūris %1. GPS precizitāte: ±%2 m.
+You are here. GPS precision: ±%s m.	Jūs esat šeit. GPS precizitāte: ±%s m.
+Point here (corner %s)	Punkts šeit (stūris %s)
+Drop the choice	Atcelt izvēli
+Walk to the field's corner, then press. ↶ takes it back.	Aizejiet līdz lauka stūrim un nospiediet. ↶ atsauc.
+At each corner press “Point here”. To correct a corner, tap it first.	Katrā stūrī nospiediet “Punkts šeit”. Lai labotu stūri, vispirms tam pieskarieties.
+At most 7 points. Tap a corner to move it here.	Ne vairāk kā 7 punkti. Pieskarieties stūrim, lai to pārceltu šurp.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Stūris %1 ielikts. Kļūda nospiešanas brīdī: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Daļa %1: punkti %2 iziet ārpus lauka. 
+Part %2 goes over part %1. 	Daļa %2 pārklāj daļu %1. 
+Split the parcel	Sadalīt lauku
+Lengthwise	Gareniski
+Widthwise	Šķērsām
+%s parts	%s daļas
+How you split	Kā dalīt
+In how many parts	Cik daļās
+Other number	Cits skaits
+Split the whole parcel	Sadalīt visu lauku
+Part %s	Daļa %s
+the rest, worked out	atlikums, aprēķināts
+Part %s, hectares	Daļa %s, hektāri
+points	punkti
+Number of parts (2 to %s)	Daļu skaits (no 2 līdz %s)
+Part %1 can have at most %2.	Daļa %1 var būt ne lielāka par %2.
+The area is used up. You cannot define part %s any more.	Platība ir izsmelta. Daļu %s vairs nevar noteikt.
+Split in %s	Sadalīt %s daļās
+Make %s smaller	Samazināt %s
+Only %1 left for %2. You can go on.	Atliek tikai %1 daļām %2. Varat turpināt.
+%1 left for %2.	Atliek %1 daļām %2.
+Part %1 will have %2, much more than the others.	Daļai %1 būs %2, daudz vairāk nekā pārējām.
+Tap a part to move its points or type the coordinates.	Pieskarieties daļai, lai pārvietotu punktus vai ierakstītu koordinātas.
+ %1, the neighbour, takes the difference: %2.	 Kaimiņš %1 pārņem starpību: %2.
+all parts	visas daļas
+Take the shared points	Pārņemt kopīgos punktus
+Press + Point for each point of the part, or take the shared points.	Nospiediet + Punkts katram daļas punktam vai pārņemiet kopīgos punktus.
+GPS precision: ±%s m. Choose a point of the part.	GPS precizitāte: ±%s m. Izvēlieties daļas punktu.
+Point here (point %s)	Punkts šeit (punkts %s)
+Point here (new)	Punkts šeit (jauns)
+One part is left: on Save it takes the whole parcel.	Paliek viena daļa: saglabājot tā aizņem visu lauku.
+Split again	Sadalīt no jauna
+Delete part %s	Dzēst daļu %s
+Next crop · part 	Nākamā kultūra · daļa 
+Part %1 deleted. %2 are free. Split them again.	Daļa %1 izdzēsta. %2 ir brīvi. Sadaliet tos no jauna.
+Delete part %s?	Vai dzēst daļu %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Tajā ir kultūra. Tās vēsture paliek pie visa lauka. Tās %s atgriežas atlikumā.
+Sketch of the parcel with its parts	Lauka skice ar daļām
+free	brīvs
+Fold	Salocīt
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Izvēlieties gareniski vai šķērsām un daļu skaitu, tad ierakstiet katru platību hektāros. Skice mainās pēc katra skaitļa, pēdējā daļa saņem atlikumu. Jūs brīdina, kad paliek par maz vai par daudz, un aptur, kad platība ir izsmelta.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Pieskarieties daļai, lai to precizētu: velciet punktus ar pirkstu vai ierakstiet koordinātas. + Punkts pievieno jaunu, “Pārņemt kopīgos punktus” kopē kaimiņa punktus, “Punkts šeit” ieliek punktu tur, kur stāvat. Sarkans punkts ir ārpus lauka vai uz citas daļas, un to nevar saglabāt.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Zem skices katrai daļai izvēlieties pašreizējo un nākamo kultūru. Daļu var dzēst: atbrīvoto platību vai visu lauku sadalāt no jauna; vēsture paliek pie lauka. Saglabāt patur dalījumu.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Rediģēt punktus: ierakstiet katra stūra skaitļus, pievienojiet vai dzēsiet punktu. Jūs brīdina, ja abi skaitļi šķiet sajaukti vai punkts ir tālu no lauka. Saglabāt pārceļ turp kontūru.

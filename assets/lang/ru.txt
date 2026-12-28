@@ -2999,3 +2999,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Все з�
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Ожидаемый день уборки и из чего он складывается; урожайность в хороший год из Данных участка. Прогноз урожайности в виде диапазона появится на более позднем этапе.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Сезоны участка, их сравнение, все записи и экспорт.
 in the next 24 h	в ближайшие 24 ч
+GPS: decimal degrees	GPS: десятичные градусы
+GPS: degrees, minutes, seconds	GPS: градусы, минуты, секунды
+metres	метры
+feet	футы
+X (north), %s	X (север), %s
+Y (east), %s	Y (восток), %s
+E (east), %s	E (восток), %s
+N (north), %s	N (север), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Погрешность GPS этого телефона: в среднем ±%s м. Для большей точности измерьте специальным прибором и введите координаты.
+Coordinate system	Система координат
+no error	без погрешности
+Stereo 70 converted with the official RomGEO data.	Stereo 70 преобразовано по официальным данным RomGEO.
+Precision of the conversion from %1: about %2 m.	Точность преобразования из %1: около %2 м.
+Export CSV	Экспорт CSV
+Export KML	Экспорт KML
+proposed for the parcel's country	предложена по стране участка
+metres, by zones	метры, по зонам
+Another national system…	Другая национальная система…
+by country	по стране
+Edit the points	Изменить точки
+Point	Точка
+At most %s points.	Не больше %s точек.
+delete	удалить
+Delete point %s	Удалить точку %s
+At least %s points.	Не меньше %s точек.
+Point %s: check the figures.	Точка %s: проверьте числа.
+Point %s: the two numbers look swapped. Tap to swap them.	Точка %s: два числа, похоже, переставлены. Нажмите, чтобы поменять.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Точка %1 в %2 км от участка. Проверьте числа и систему.
+Area from the points: %1 (was %2)	Площадь по точкам: %1 (было %2)
+GPS error (m)	Погрешность GPS (м)
+Point here	Точка здесь
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	При двух и более участках карточки свёрнуты в бегущий ряд названий: нажмите название, чтобы открыть карточку, нажмите на карту, чтобы свернуть. Глаз открывает главный экран участка; нажатие в другом месте карточки приближает участок.
+It could not be saved.	Не удалось сохранить.
+Open the card	Открыть карточку
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	В Fermier 3.0 карандаш открывает участок на карте. Контур: тяните угол, + на стороне добавляет новый, долгое нажатие удаляет, «Найти края» читает их со спутника, «Координаты» открывают точки в окне. «Разделить» открывает окно: выберите вдоль или поперёк и число частей, введите каждую площадь (последняя берёт остаток), нажмите на часть, чтобы двигать или вводить точки, затем нынешнюю и следующую культуру. «Сохранить» сохраняет всё; в контуре ↶ отменяет шаг.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	В поле: кнопка-мишень показывает, где вы, и погрешность GPS. Дойдите до угла и нажмите «Точка здесь»; сначала нажмите на угол, чтобы перенести его туда. Погрешность остаётся у каждой точки; средняя внизу. Для большей точности измерьте специальным прибором и введите координаты.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	«Координаты» в карточке выбранного участка открывают окно с точками: выберите систему (страны, градусы GPS или UTM), экспортируйте в CSV (Excel) или KML (Google Earth) или измените.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	В окне слоёв «Рельеф» накладывается на спутник или карту: зелёное ниже, оранжевое выше, белые линии соединяют равные высоты, стрелки указывают вниз, а заштрихованные места могут держать воду (нажмите предупреждение). Легенда поясняет; на карте участков это цветная линия, открывающаяся нажатием. Рельеф загружается сам; на странице участка «Рельеф» показывает ту же картину и загружает вручную.
+Allow the location to use “Point here”.	Разрешите местоположение, чтобы использовать «Точка здесь».
+Waiting for the GPS… Keep the location on, under open sky.	Ожидание GPS… Не выключайте местоположение, под открытым небом.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Низкая точность: ±%s м. Постойте немного под открытым небом.
+Corner %1 chosen. GPS precision: ±%2 m.	Выбран угол %1. Точность GPS: ±%2 м.
+You are here. GPS precision: ±%s m.	Вы здесь. Точность GPS: ±%s м.
+Point here (corner %s)	Точка здесь (угол %s)
+Drop the choice	Снять выбор
+Walk to the field's corner, then press. ↶ takes it back.	Дойдите до угла поля и нажмите. ↶ отменяет.
+At each corner press “Point here”. To correct a corner, tap it first.	На каждом углу нажимайте «Точка здесь». Чтобы исправить угол, сначала нажмите на него.
+At most 7 points. Tap a corner to move it here.	Не больше 7 точек. Нажмите на угол, чтобы перенести его сюда.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Поставлен угол %1. Погрешность в момент нажатия: ±%2 м.
+Part %1: points %2 go outside the parcel. 	Часть %1: точки %2 выходят за участок. 
+Part %2 goes over part %1. 	Часть %2 заходит на часть %1. 
+Split the parcel	Разделить участок
+Lengthwise	Вдоль
+Widthwise	Поперёк
+%s parts	%s частей
+How you split	Как делить
+In how many parts	На сколько частей
+Other number	Другое число
+Split the whole parcel	Разделить весь участок
+Part %s	Часть %s
+the rest, worked out	остаток, рассчитан
+Part %s, hectares	Часть %s, гектары
+points	точки
+Number of parts (2 to %s)	Число частей (от 2 до %s)
+Part %1 can have at most %2.	Часть %1 может быть не больше %2.
+The area is used up. You cannot define part %s any more.	Площадь кончилась. Часть %s задать уже нельзя.
+Split in %s	Разделить на %s
+Make %s smaller	Уменьшить %s
+Only %1 left for %2. You can go on.	Осталось только %1 на %2. Можно продолжать.
+%1 left for %2.	Осталось %1 на %2.
+Part %1 will have %2, much more than the others.	Часть %1 получит %2, намного больше других.
+Tap a part to move its points or type the coordinates.	Нажмите на часть, чтобы двигать точки или ввести координаты.
+ %1, the neighbour, takes the difference: %2.	 %1, соседняя, берёт разницу: %2.
+all parts	все части
+Take the shared points	Взять общие точки
+Press + Point for each point of the part, or take the shared points.	Нажимайте + Точка для каждой точки части или возьмите общие точки.
+GPS precision: ±%s m. Choose a point of the part.	Точность GPS: ±%s м. Выберите точку части.
+Point here (point %s)	Точка здесь (точка %s)
+Point here (new)	Точка здесь (новая)
+One part is left: on Save it takes the whole parcel.	Остаётся одна часть: при сохранении она займёт весь участок.
+Split again	Разделить заново
+Delete part %s	Удалить часть %s
+Next crop · part 	Следующая культура · часть 
+Part %1 deleted. %2 are free. Split them again.	Часть %1 удалена. %2 свободны. Разделите их заново.
+Delete part %s?	Удалить часть %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	На ней есть культура. История остаётся у всего участка. Её %s возвращаются в остаток.
+Sketch of the parcel with its parts	Схема участка с частями
+free	свободно
+Fold	Свернуть
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Выберите вдоль или поперёк и на сколько частей, затем введите каждую площадь в гектарах. Схема меняется после каждого числа, последняя часть берёт остаток. Вас предупредят, когда остаётся слишком мало или много, и остановят, когда площадь кончилась.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Нажмите на часть, чтобы уточнить её: тяните точки пальцем или введите координаты. + Точка добавляет, «Взять общие точки» копирует точки соседней, «Точка здесь» ставит там, где вы стоите. Красная точка вне участка или на другой части, и сохранить её нельзя.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Под схемой выберите для каждой части нынешнюю и следующую культуру. Часть можно удалить: освободившуюся площадь или весь участок делите заново; история остаётся у участка. «Сохранить» сохраняет разделение.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Изменить точки: введите числа каждого угла, добавьте или удалите точку. Вас предупредят, если числа похожи на переставленные или точка далеко от участка. «Сохранить» переносит туда контур.

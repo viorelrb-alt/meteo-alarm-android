@@ -2999,3 +2999,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Tüm parse
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Beklenen hasat günü ve neyden oluştuğu; iyi bir yılda verim, Parsel verilerinden. Verim tahmini aralık olarak sonraki bir aşamada gelecek.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Parselin sezonları, karşılaştırmaları, tüm kayıtlar ve dışa aktarmalar.
 in the next 24 h	önümüzdeki 24 saatte
+GPS: decimal degrees	GPS: ondalık derece
+GPS: degrees, minutes, seconds	GPS: derece, dakika, saniye
+metres	metre
+feet	fit
+X (north), %s	X (kuzey), %s
+Y (east), %s	Y (doğu), %s
+E (east), %s	E (doğu), %s
+N (north), %s	N (kuzey), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Bu telefonun GPS hatası: ortalama ±%s m. Daha fazla hassasiyet için özel cihazla ölçüp koordinatları yazın.
+Coordinate system	Koordinat sistemi
+no error	hatasız
+Stereo 70 converted with the official RomGEO data.	Stereo 70, resmî RomGEO verileriyle dönüştürüldü.
+Precision of the conversion from %1: about %2 m.	%1 kaynağından dönüşümün hassasiyeti: yaklaşık %2 m.
+Export CSV	CSV dışa aktar
+Export KML	KML dışa aktar
+proposed for the parcel's country	parselin ülkesine göre önerildi
+metres, by zones	metre, dilimlere göre
+Another national system…	Başka bir ulusal sistem…
+by country	ülkeye göre
+Edit the points	Noktaları düzenle
+Point	Nokta
+At most %s points.	En fazla %s nokta.
+delete	sil
+Delete point %s	%s numaralı noktayı sil
+At least %s points.	En az %s nokta.
+Point %s: check the figures.	Nokta %s: rakamları kontrol edin.
+Point %s: the two numbers look swapped. Tap to swap them.	Nokta %s: iki sayı yer değiştirmiş görünüyor. Değiştirmek için dokunun.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	%1 numaralı nokta parselden %2 km uzakta. Rakamları ve sistemi kontrol edin.
+Area from the points: %1 (was %2)	Noktalardan alan: %1 (önce %2)
+GPS error (m)	GPS hatası (m)
+Point here	Noktayı buraya koy
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	İki veya daha çok parselde kartlar kayan bir ad sırasına katlanır: kartı açmak için ada, katlamak için haritaya dokunun. Göz parselin ana ekranını açar; kartta başka yere dokunmak parsele yakınlaştırır.
+It could not be saved.	Kaydedilemedi.
+Open the card	Kartı aç
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0’da kalem parseli haritada açar. Sınır: bir köşeyi sürükleyin, kenardaki + yeni köşe ekler, uzun basmak siler, “Kenarları bul” uydudan okur, “Koordinatlar” noktaları bir pencerede açar. Böl bir pencere açar: boyuna veya enine ve kaç parça seçin, her alanı yazın (sonuncusu kalanı alır), noktalarını taşımak veya yazmak için parçaya dokunun, sonra şimdiki ve sonraki ürünü seçin. Kaydet ikisini de tutar; sınırda ↶ bir adım geri alır.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Tarlada: hedef düğmesi yerinizi ve GPS hatasını gösterir. Bir köşeye gidip “Noktayı buraya koy”a basın; köşeyi oraya taşımak için önce köşeye dokunun. Hata her noktanın yanında kalır; ortalaması alttadır. Daha fazla hassasiyet için özel cihazla ölçüp koordinatları yazın.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Seçili parselin kartındaki “Koordinatlar” noktaların penceresini açar: sistemi seçin (ülkenin, GPS derecesi veya UTM), CSV (Excel) ya da KML (Google Earth) olarak dışa aktarın veya düzenleyin.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Katman kutusunda Arazi uydu veya haritanın üstüne gelir: yeşil daha alçak, turuncu daha yüksek, beyaz çizgiler eşit yükseklikleri birleştirir, oklar yokuş aşağıyı gösterir, taralı yerler su tutabilir (uyarıya dokunun). Lejant bunları açıklar; parsel haritasında dokunulunca açılan renkli bir çizgidir. Kabartma kendiliğinden iner; parsel sayfasında “Arazi” aynı görüntüyü gösterir ve elle indirir.
+Allow the location to use “Point here”.	“Noktayı buraya koy” için konuma izin verin.
+Waiting for the GPS… Keep the location on, under open sky.	GPS bekleniyor… Konum açık kalsın, açık gökyüzü altında.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Zayıf hassasiyet: ±%s m. Açık gökyüzü altında biraz bekleyin.
+Corner %1 chosen. GPS precision: ±%2 m.	%1 numaralı köşe seçildi. GPS hassasiyeti: ±%2 m.
+You are here. GPS precision: ±%s m.	Buradasınız. GPS hassasiyeti: ±%s m.
+Point here (corner %s)	Noktayı buraya koy (köşe %s)
+Drop the choice	Seçimi bırak
+Walk to the field's corner, then press. ↶ takes it back.	Tarlanın köşesine gidip basın. ↶ geri alır.
+At each corner press “Point here”. To correct a corner, tap it first.	Her köşede “Noktayı buraya koy”a basın. Köşeyi düzeltmek için önce ona dokunun.
+At most 7 points. Tap a corner to move it here.	En fazla 7 nokta. Buraya taşımak için bir köşeye dokunun.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	%1 numaralı köşe kondu. Basış anındaki hata: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Parça %1: %2 noktaları parselin dışına çıkıyor. 
+Part %2 goes over part %1. 	Parça %2, parça %1 üzerine biniyor. 
+Split the parcel	Parseli böl
+Lengthwise	Boyuna
+Widthwise	Enine
+%s parts	%s parça
+How you split	Nasıl bölünür
+In how many parts	Kaç parçaya
+Other number	Başka sayı
+Split the whole parcel	Tüm parseli böl
+Part %s	Parça %s
+the rest, worked out	kalan, hesaplandı
+Part %s, hectares	Parça %s, hektar
+points	noktalar
+Number of parts (2 to %s)	Parça sayısı (2 ile %s arası)
+Part %1 can have at most %2.	Parça %1 en fazla %2 olabilir.
+The area is used up. You cannot define part %s any more.	Alan tükendi. %s parçası artık tanımlanamaz.
+Split in %s	%s parçaya böl
+Make %s smaller	%s küçült
+Only %1 left for %2. You can go on.	%2 için yalnızca %1 kaldı. Devam edebilirsiniz.
+%1 left for %2.	%2 için %1 kaldı.
+Part %1 will have %2, much more than the others.	Parça %1 %2 olacak, diğerlerinden çok daha fazla.
+Tap a part to move its points or type the coordinates.	Noktaları taşımak veya koordinat yazmak için bir parçaya dokunun.
+ %1, the neighbour, takes the difference: %2.	 Komşu %1 farkı alır: %2.
+all parts	tüm parçalar
+Take the shared points	Ortak noktaları al
+Press + Point for each point of the part, or take the shared points.	Parçanın her noktası için + Nokta’ya basın veya ortak noktaları alın.
+GPS precision: ±%s m. Choose a point of the part.	GPS hassasiyeti: ±%s m. Parçanın bir noktasını seçin.
+Point here (point %s)	Noktayı buraya koy (nokta %s)
+Point here (new)	Noktayı buraya koy (yeni)
+One part is left: on Save it takes the whole parcel.	Tek parça kalıyor: kaydedince tüm parseli alır.
+Split again	Yeniden böl
+Delete part %s	Parça %s sil
+Next crop · part 	Sonraki ürün · parça 
+Part %1 deleted. %2 are free. Split them again.	Parça %1 silindi. %2 boşta. Yeniden bölün.
+Delete part %s?	Parça %s silinsin mi?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Üzerinde ürün var. Geçmişi tüm parselde kalır. Bu parçanın %s alanı kalana döner.
+Sketch of the parcel with its parts	Parsel ve parçalarının taslağı
+free	boş
+Fold	Katla
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Boyuna veya enine ve kaç parça seçin, sonra her alanı hektar olarak yazın. Taslak her rakamdan sonra değişir, son parça kalanı alır. Çok az veya çok fazla kaldığında uyarılır, alan tükendiğinde durdurulursunuz.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Kesinleştirmek için bir parçaya dokunun: noktaları parmakla sürükleyin veya koordinatlarını yazın. + Nokta yenisini ekler, “Ortak noktaları al” komşununkileri kopyalar, “Noktayı buraya koy” durduğunuz yere koyar. Kırmızı nokta parselin dışında veya başka bir parçanın üstündedir ve kaydedilemez.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Taslağın altında her parça için şimdiki ve sonraki ürünü seçin. Bir parça silinebilir: boşalan alanı veya tüm parseli yeniden bölersiniz; geçmiş parselde kalır. Kaydet bölmeyi tutar.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Noktaları düzenle: her köşenin rakamlarını yazın, nokta ekleyin veya silin. İki sayı yer değiştirmiş görünürse veya nokta parselden uzaksa uyarılırsınız. Kaydet sınırı oraya koyar.

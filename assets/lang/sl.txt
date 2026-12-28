@@ -3065,3 +3065,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Vsi zapisi
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Pričakovani dan žetve in iz česa je sestavljen; pridelek v dobrem letu iz Podatkov o parceli. Napoved pridelka kot razpon pride v kasnejši fazi.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Sezone parcele, njihova primerjava, vsi zapisi in izvozi.
 in the next 24 h	v naslednjih 24 h
+GPS: decimal degrees	GPS: decimalne stopinje
+GPS: degrees, minutes, seconds	GPS: stopinje, minute, sekunde
+metres	metri
+feet	čevlji
+X (north), %s	X (sever), %s
+Y (east), %s	Y (vzhod), %s
+E (east), %s	E (vzhod), %s
+N (north), %s	N (sever), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Napaka GPS tega telefona: v povprečju ±%s m. Za večjo natančnost merite s strokovno opremo in vpišite koordinate.
+Coordinate system	Koordinatni sistem
+no error	brez napake
+Stereo 70 converted with the official RomGEO data.	Stereo 70, pretvorjen z uradnimi podatki RomGEO.
+Precision of the conversion from %1: about %2 m.	Natančnost pretvorbe iz %1: približno %2 m.
+Export CSV	Izvozi CSV
+Export KML	Izvozi KML
+proposed for the parcel's country	predlagano po državi parcele
+metres, by zones	metri, po conah
+Another national system…	Drug državni sistem…
+by country	po državi
+Edit the points	Uredi točke
+Point	Točka
+At most %s points.	Največ %s točk.
+delete	izbriši
+Delete point %s	Izbriši točko %s
+At least %s points.	Najmanj %s točke.
+Point %s: check the figures.	Točka %s: preverite številke.
+Point %s: the two numbers look swapped. Tap to swap them.	Točka %s: številki sta videti zamenjani. Tapnite za zamenjavo.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Točka %1 je %2 km od parcele. Preverite številke in sistem.
+Area from the points: %1 (was %2)	Površina iz točk: %1 (prej %2)
+GPS error (m)	Napaka GPS (m)
+Point here	Točka tukaj
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Pri dveh ali več parcelah so kartice zložene v premično vrsto imen: tapnite ime, da odprete kartico, tapnite zemljevid, da jo zložite. Oko odpre glavni zaslon parcele; tap drugje na kartici približa parcelo.
+It could not be saved.	Shranjevanje ni uspelo.
+Open the card	Odpri kartico
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	V Fermier 3.0 svinčnik odpre parcelo na zemljevidu. Obris: povlecite vogal, + na stranici doda novega, dolg pritisk ga izbriše, »Poišči robove« jih prebere s satelita, »Koordinate« odprejo točke v oknu. Razdeli odpre okno: izberite po dolžini ali širini in število delov, vpišite vsako površino (zadnji dobi preostanek), tapnite del, da premaknete ali vpišete točke, nato sedanjo in naslednjo kulturo. Shrani ohrani oboje; pri obrisu ↶ razveljavi korak.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Na polju: gumb tarče pokaže, kje ste, in napako GPS. Pojdite do vogala in pritisnite »Točka tukaj«; najprej tapnite vogal, če ga želite premakniti tja. Napaka ostane ob vsaki točki; povprečje je spodaj. Za večjo natančnost merite s strokovno opremo in vpišite koordinate.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	»Koordinate« na kartici izbrane parcele odprejo okno s točkami: izberite sistem (državni, stopinje GPS ali UTM), izvozite kot CSV (Excel) ali KML (Google Earth) ali jih uredite.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V polju slojev je Teren čez satelit ali zemljevid: zelena je nižje, oranžna višje, bele črte povezujejo enake višine, puščice kažejo navzdol, črtkana mesta lahko zadržujejo vodo (tapnite opozorilo). Legenda to razloži; na zemljevidu parcel je barvna črta, ki se odpre s tapom. Relief se prenese sam; na strani parcele »Teren« pokaže isto sliko in jo prenese ročno.
+Allow the location to use “Point here”.	Dovolite lokacijo za uporabo »Točka tukaj«.
+Waiting for the GPS… Keep the location on, under open sky.	Čakam na GPS… Lokacija naj bo vklopljena, pod odprtim nebom.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Šibka natančnost: ±%s m. Trenutek stojte, pod odprtim nebom.
+Corner %1 chosen. GPS precision: ±%2 m.	Izbran vogal %1. Natančnost GPS: ±%2 m.
+You are here. GPS precision: ±%s m.	Tu ste. Natančnost GPS: ±%s m.
+Point here (corner %s)	Točka tukaj (vogal %s)
+Drop the choice	Prekliči izbiro
+Walk to the field's corner, then press. ↶ takes it back.	Pojdite do vogala polja in pritisnite. ↶ prekliče.
+At each corner press “Point here”. To correct a corner, tap it first.	V vsakem vogalu pritisnite »Točka tukaj«. Za popravek vogala ga najprej tapnite.
+At most 7 points. Tap a corner to move it here.	Največ 7 točk. Tapnite vogal, da ga premaknete sem.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Vogal %1 postavljen. Napaka ob pritisku: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Del %1: točke %2 segajo izven parcele. 
+Part %2 goes over part %1. 	Del %2 sega čez del %1. 
+Split the parcel	Razdeli parcelo
+Lengthwise	Po dolžini
+Widthwise	Po širini
+%s parts	%s delov
+How you split	Kako deliti
+In how many parts	Na koliko delov
+Other number	Drugo število
+Split the whole parcel	Razdeli vso parcelo
+Part %s	Del %s
+the rest, worked out	preostanek, izračunan
+Part %s, hectares	Del %s, hektari
+points	točke
+Number of parts (2 to %s)	Število delov (od 2 do %s)
+Part %1 can have at most %2.	Del %1 ima lahko največ %2.
+The area is used up. You cannot define part %s any more.	Površina je porabljena. Dela %s ni več mogoče določiti.
+Split in %s	Razdeli na %s
+Make %s smaller	Zmanjšaj %s
+Only %1 left for %2. You can go on.	Ostane le %1 za %2. Lahko nadaljujete.
+%1 left for %2.	Ostane %1 za %2.
+Part %1 will have %2, much more than the others.	Del %1 bo imel %2, veliko več kot drugi.
+Tap a part to move its points or type the coordinates.	Tapnite del, da premaknete točke ali vpišete koordinate.
+ %1, the neighbour, takes the difference: %2.	 %1, sosednji, prevzame razliko: %2.
+all parts	vsi deli
+Take the shared points	Prevzemi skupne točke
+Press + Point for each point of the part, or take the shared points.	Pritisnite + Točka za vsako točko dela ali prevzemite skupne točke.
+GPS precision: ±%s m. Choose a point of the part.	Natančnost GPS: ±%s m. Izberite točko dela.
+Point here (point %s)	Točka tukaj (točka %s)
+Point here (new)	Točka tukaj (nova)
+One part is left: on Save it takes the whole parcel.	Ostane en del: ob shranjevanju dobi vso parcelo.
+Split again	Razdeli znova
+Delete part %s	Izbriši del %s
+Next crop · part 	Naslednja kultura · del 
+Part %1 deleted. %2 are free. Split them again.	Del %1 izbrisan. %2 je prostih. Razdelite jih znova.
+Delete part %s?	Izbrišem del %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Ima kulturo. Njena zgodovina ostane pri celi parceli. Njegovih %s se vrne v preostanek.
+Sketch of the parcel with its parts	Skica parcele z deli
+free	prosto
+Fold	Zloži
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Izberite po dolžini ali širini in število delov, nato vpišite vsako površino v hektarih. Skica se spremeni po vsaki številki, zadnji del dobi preostanek. Opozorjeni ste, ko ostane premalo ali preveč, in ustavljeni, ko je površina porabljena.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Tapnite del, da ga natančno določite: vlecite točke s prstom ali vpišite koordinate. + Točka doda novo, »Prevzemi skupne točke« kopira sosednje, »Točka tukaj« postavi točko, kjer stojite. Rdeča točka je izven parcele ali čez drug del in je ni mogoče shraniti.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Pod skico izberite za vsak del sedanjo in naslednjo kulturo. Del lahko izbrišete: sproščeno površino ali vso parcelo razdelite znova; zgodovina ostane pri parceli. Shrani ohrani delitev.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Uredi točke: vpišite številke vsakega vogala, dodajte ali izbrišite točko. Opozorjeni ste, če sta številki videti zamenjani ali je točka daleč od parcele. Shrani tja prestavi obris.

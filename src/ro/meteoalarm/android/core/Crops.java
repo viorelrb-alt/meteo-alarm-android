@@ -50,7 +50,7 @@ public final class Crops {
 			return c != null ? c.type : ctype;
 		}
 
-		Sub copy() {
+		public Sub copy() {
 			Sub s = new Sub();
 			s.code = code;
 			s.crop = crop;

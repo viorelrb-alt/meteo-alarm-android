@@ -5843,7 +5843,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"O fereastră de sticlă mată în mijlocul ecranului (ecranul rămâne clar); se închide cu X sau cu o atingere în afara ei. Sub titlu, locul; ▲ și ▼ derulează; sursa e jos."));
 		help.entry(mini("layers"), Tr.t("Terrain", "Terenul"), PlotPage.helpGround());
 		help.entry(mini("map"), Tr.t("Map scale", "Scara hărții"), PlotPage.helpScale());
-		help.entry(mini("map"), Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot());
+		help.entry(mini("map"), Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot() + " " + PlotPage.helpHere() + " " + PlotPage.helpCoords() + " " + PlotPage.helpEditPoints() + " " + PlotPage.helpSplitAreas() + " " + PlotPage.helpSplitPoints() + " " + PlotPage.helpSplitCrops());
 		help.entry(mini("gps"), Tr.t("Precise location (GPS)", "Localizare precisă (GPS)"), Tr.t("On the parcel maps the blue dot shows where you are: the GPS starts with the page; the GPS button takes the map there.",
 				"Pe hărțile parcelelor punctul albastru arată unde ești: GPS-ul pornește odată cu pagina; butonul GPS duce harta acolo."));
 		// v2.001 (Viorel): the farmer's Statistics, a paragraph per part with its icon.

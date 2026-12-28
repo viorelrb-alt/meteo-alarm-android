@@ -2999,3 +2999,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Svi zapisi
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Očekivani dan žetve i od čega se sastoji; prinos u dobroj godini iz Podataka o parceli. Prognoza prinosa kao raspon stiže u kasnijoj fazi.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Sezone parcele, njihovo poređenje, svi zapisi i izvozi.
 in the next 24 h	u sledećih 24 h
+GPS: decimal degrees	GPS: децимални степени
+GPS: degrees, minutes, seconds	GPS: степени, минути, секунде
+metres	метри
+feet	стопе
+X (north), %s	X (север), %s
+Y (east), %s	Y (исток), %s
+E (east), %s	E (исток), %s
+N (north), %s	N (север), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	GPS грешка овог телефона: у просеку ±%s м. За већу прецизност мерите стручном опремом и упишите координате.
+Coordinate system	Координатни систем
+no error	без грешке
+Stereo 70 converted with the official RomGEO data.	Stereo 70 претворен званичним подацима RomGEO.
+Precision of the conversion from %1: about %2 m.	Прецизност претварања из %1: око %2 м.
+Export CSV	Извези CSV
+Export KML	Извези KML
+proposed for the parcel's country	предложено према земљи парцеле
+metres, by zones	метри, по зонама
+Another national system…	Други национални систем…
+by country	по земљи
+Edit the points	Уреди тачке
+Point	Тачка
+At most %s points.	Највише %s тачака.
+delete	обриши
+Delete point %s	Обриши тачку %s
+At least %s points.	Најмање %s тачке.
+Point %s: check the figures.	Тачка %s: проверите бројке.
+Point %s: the two numbers look swapped. Tap to swap them.	Тачка %s: два броја изгледају замењена. Додирните за замену.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Тачка %1 пада %2 км од парцеле. Проверите бројке и систем.
+Area from the points: %1 (was %2)	Површина из тачака: %1 (било %2)
+GPS error (m)	GPS грешка (м)
+Point here	Тачка овде
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Са две или више парцела картице су сложене у покретни низ назива: додирните назив да отворите картицу, додирните мапу да је склопите. Око отвара главни екран парцеле; додир другде на картици приближава парцелу.
+It could not be saved.	Чување није успело.
+Open the card	Отвори картицу
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	У Fermier 3.0 оловка отвара парцелу на мапи. Обрис: превуците угао, + на страници додаје нови, дуг притисак га брише, „Нађи ивице“ чита их са сателита, „Координате“ отварају тачке у прозору. Подели отвара прозор: изаберите по дужини или ширини и број делова, упишите сваку површину (последњи добија остатак), додирните део да померите или упишете тачке, затим садашњу и следећу културу. Сачувај чува обоје; код обриса ↶ поништава корак.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	На њиви: дугме мете показује где сте и GPS грешку. Дођите до угла и притисните „Тачка овде“; прво додирните угао да га преместите тамо. Грешка остаје уз сваку тачку; просек је доле. За већу прецизност мерите стручном опремом и упишите координате.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Координате“ на картици изабране парцеле отварају прозор са тачкама: изаберите систем (земље, GPS степене или UTM), извезите као CSV (Excel) или KML (Google Earth) или их уредите.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	У пољу слојева Терен иде преко сателита или мапе: зелено је ниже, наранџасто више, беле линије спајају једнаке висине, стрелице показују низбрдо, а шрафирана места могу задржати воду (додирните упозорење). Легенда то објашњава; на мапи парцела то је обојена линија која се отвара додиром. Рељеф се преузима сам; на страници парцеле „Терен“ показује исту слику и преузима је ручно.
+Allow the location to use “Point here”.	Дозволите локацију за „Тачка овде“.
+Waiting for the GPS… Keep the location on, under open sky.	Чека се GPS… Нека локација буде укључена, под отвореним небом.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Слаба прецизност: ±%s м. Станите на тренутак, под отвореним небом.
+Corner %1 chosen. GPS precision: ±%2 m.	Изабран угао %1. GPS прецизност: ±%2 м.
+You are here. GPS precision: ±%s m.	Овде сте. GPS прецизност: ±%s м.
+Point here (corner %s)	Тачка овде (угао %s)
+Drop the choice	Поништи избор
+Walk to the field's corner, then press. ↶ takes it back.	Дођите до угла њиве и притисните. ↶ поништава.
+At each corner press “Point here”. To correct a corner, tap it first.	У сваком углу притисните „Тачка овде“. За исправку угла прво га додирните.
+At most 7 points. Tap a corner to move it here.	Највише 7 тачака. Додирните угао да га преместите овамо.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Постављен угао %1. Грешка у тренутку притиска: ±%2 м.
+Part %1: points %2 go outside the parcel. 	Део %1: тачке %2 излазе ван парцеле. 
+Part %2 goes over part %1. 	Део %2 прелази преко дела %1. 
+Split the parcel	Подели парцелу
+Lengthwise	По дужини
+Widthwise	По ширини
+%s parts	%s делова
+How you split	Како делити
+In how many parts	На колико делова
+Other number	Други број
+Split the whole parcel	Подели целу парцелу
+Part %s	Део %s
+the rest, worked out	остатак, израчунат
+Part %s, hectares	Део %s, хектари
+points	тачке
+Number of parts (2 to %s)	Број делова (од 2 до %s)
+Part %1 can have at most %2.	Део %1 може имати највише %2.
+The area is used up. You cannot define part %s any more.	Површина је потрошена. Део %s више се не може одредити.
+Split in %s	Подели на %s
+Make %s smaller	Смањи %s
+Only %1 left for %2. You can go on.	Остаје само %1 за %2. Можете наставити.
+%1 left for %2.	Остаје %1 за %2.
+Part %1 will have %2, much more than the others.	Део %1 имаће %2, много више од осталих.
+Tap a part to move its points or type the coordinates.	Додирните део да померите тачке или упишете координате.
+ %1, the neighbour, takes the difference: %2.	 %1, сусед, преузима разлику: %2.
+all parts	сви делови
+Take the shared points	Преузми заједничке тачке
+Press + Point for each point of the part, or take the shared points.	Притисните + Тачка за сваку тачку дела или преузмите заједничке тачке.
+GPS precision: ±%s m. Choose a point of the part.	GPS прецизност: ±%s м. Изаберите тачку дела.
+Point here (point %s)	Тачка овде (тачка %s)
+Point here (new)	Тачка овде (нова)
+One part is left: on Save it takes the whole parcel.	Остаје један део: при чувању добија целу парцелу.
+Split again	Подели поново
+Delete part %s	Обриши део %s
+Next crop · part 	Следећа култура · део 
+Part %1 deleted. %2 are free. Split them again.	Део %1 обрисан. %2 је слободно. Поделите их поново.
+Delete part %s?	Обрисати део %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Има културу. Њена историја остаје уз целу парцелу. Његових %s враћа се у остатак.
+Sketch of the parcel with its parts	Скица парцеле са деловима
+free	слободно
+Fold	Склопи
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Изаберите по дужини или ширини и број делова, затим упишите сваку површину у хектарима. Скица се мења после сваке бројке, а последњи део добија остатак. Упозорићемо вас када остаје премало или превише и зауставити када се површина потроши.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Додирните део да га прецизирате: превлачите тачке прстом или упишите координате. + Тачка додаје нову, „Преузми заједничке тачке“ копира суседове, „Тачка овде“ поставља тачку где стојите. Црвена тачка је ван парцеле или преко другог дела и не може се сачувати.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Испод скице за сваки део изаберите садашњу и следећу културу. Део се може обрисати: ослобођену површину или целу парцелу делите поново; историја остаје уз парцелу. Сачувај чува поделу.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Уреди тачке: упишите бројке сваког угла, додајте или обришите тачку. Упозорићемо вас ако два броја изгледају замењена или тачка пада далеко од парцеле. Сачувај тамо поставља обрис.

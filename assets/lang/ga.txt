@@ -3065,3 +3065,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Gach taife
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	An lá fómhair a bhfuiltear ag súil leis agus cad as a bhfuil sé déanta; an fhoráil i mbliain mhaith ó Shonraí na talún. Tiocfaidh réamhaisnéis ar an bhforáil mar raon i gcéim níos déanaí.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Séasúir na talún, a gcomparáid, na taifid go léir agus na honnmhairí.
 in the next 24 h	sna 24 uair seo chugainn
+GPS: decimal degrees	GPS: céimeanna deachúla
+GPS: degrees, minutes, seconds	GPS: céimeanna, nóiméid, soicindí
+metres	méadair
+feet	troithe
+X (north), %s	X (thuaidh), %s
+Y (east), %s	Y (thoir), %s
+E (east), %s	E (thoir), %s
+N (north), %s	N (thuaidh), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Earráid GPS an ghutháin seo: ±%s m ar an meán. Le haghaidh tuilleadh cruinnis, tomhais le trealamh speisialta agus clóscríobh na comhordanáidí.
+Coordinate system	Córas comhordanáidí
+no error	gan earráid
+Stereo 70 converted with the official RomGEO data.	Stereo 70 tiontaithe le sonraí oifigiúla RomGEO.
+Precision of the conversion from %1: about %2 m.	Cruinneas an tiontaithe ó %1: thart ar %2 m.
+Export CSV	Easpórtáil CSV
+Export KML	Easpórtáil KML
+proposed for the parcel's country	molta de réir thír an phíosa talún
+metres, by zones	méadair, de réir criosanna
+Another national system…	Córas náisiúnta eile…
+by country	de réir tíre
+Edit the points	Cuir na pointí in eagar
+Point	Pointe
+At most %s points.	%s phointe ar a mhéad.
+delete	scrios
+Delete point %s	Scrios pointe %s
+At least %s points.	%s phointe ar a laghad.
+Point %s: check the figures.	Pointe %s: seiceáil na figiúirí.
+Point %s: the two numbers look swapped. Tap to swap them.	Pointe %s: is cosúil go bhfuil an dá uimhir malartaithe. Tapáil chun iad a mhalartú.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Tá pointe %1 %2 km ón bpíosa talún. Seiceáil na figiúirí agus an córas.
+Area from the points: %1 (was %2)	Achar ó na pointí: %1 (ba %2 é)
+GPS error (m)	Earráid GPS (m)
+Point here	Pointe anseo
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Le dhá phíosa talún nó níos mó, tá na cártaí fillte ina sraith ainmneacha ghluaisteach: tapáil ainm chun a chárta a oscailt, tapáil an léarscáil chun é a fhilleadh. Osclaíonn an tsúil príomhscáileán an phíosa; zúmálann tapáil in áit eile ar an gcárta isteach air.
+It could not be saved.	Níorbh fhéidir é a shábháil.
+Open the card	Oscail an cárta
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	In Fermier 3.0 osclaíonn an peann luaidhe an píosa talún ar an léarscáil. Imlíne: tarraing cúinne, cuireann + ar thaobh ceann leis, scriosann brú fada é, léann “Aimsigh na himill” ón tsatailít iad, osclaíonn “Comhordanáidí” na pointí i bhfuinneog. Osclaíonn Roinn fuinneog: roghnaigh ar fad nó ar leithead agus cé mhéad cuid, clóscríobh gach achar (faigheann an ceann deiridh an fuílleach), tapáil cuid chun pointí a bhogadh nó a chlóscríobh, ansin an barr anois agus an chéad cheann eile. Coinníonn Sábháil an dá rud; ar an imlíne cealaíonn ↶ céim.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Sa pháirc: taispeánann cnaipe na sprice cá bhfuil tú agus an earráid GPS. Siúil go cúinne agus brúigh “Pointe anseo”; tapáil cúinne ar dtús chun é a bhogadh ansin. Fanann an earráid in aice gach pointe; tá an meán ag an mbun. Le haghaidh tuilleadh cruinnis, tomhais le trealamh speisialta agus clóscríobh na comhordanáidí.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Osclaíonn “Comhordanáidí”, i gcárta an phíosa roghnaithe, fuinneog lena phointí: roghnaigh an córas (córas na tíre, céimeanna GPS nó UTM), easpórtáil mar CSV (Excel) nó KML (Google Earth), nó cuir in eagar iad.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I mbosca na sraitheanna téann Tír-raon os cionn na satailíte nó na léarscáile: tá glas níos ísle, oráiste níos airde, ceanglaíonn na línte bána airdí cothroma, díríonn na saigheada le fána agus féadfaidh na háiteanna scáthlínithe uisce a choinneáil (tapáil an rabhadh). Míníonn an eochair iad; ar léarscáil na bpíosaí is líne dhaite í a osclaíonn le tapáil. Íoslódáiltear an rilíf léi féin; ar leathanach an phíosa taispeánann “Tír-raon” an pictiúr céanna agus íoslódálann de láimh é.
+Allow the location to use “Point here”.	Ceadaigh an suíomh chun “Pointe anseo” a úsáid.
+Waiting for the GPS… Keep the location on, under open sky.	Ag fanacht leis an GPS… Coinnigh an suíomh ar siúl, faoin spéir oscailte.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Cruinneas lag: ±%s m. Fan socair nóiméad, faoin spéir oscailte.
+Corner %1 chosen. GPS precision: ±%2 m.	Cúinne %1 roghnaithe. Cruinneas GPS: ±%2 m.
+You are here. GPS precision: ±%s m.	Tá tú anseo. Cruinneas GPS: ±%s m.
+Point here (corner %s)	Pointe anseo (cúinne %s)
+Drop the choice	Cealaigh an rogha
+Walk to the field's corner, then press. ↶ takes it back.	Siúil go cúinne na páirce agus brúigh. Cealaíonn ↶ é.
+At each corner press “Point here”. To correct a corner, tap it first.	Ag gach cúinne brúigh “Pointe anseo”. Chun cúinne a cheartú, tapáil é ar dtús.
+At most 7 points. Tap a corner to move it here.	7 bpointe ar a mhéad. Tapáil cúinne chun é a bhogadh anseo.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Cúinne %1 curtha. Earráid ag am an bhrúite: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Cuid %1: téann pointí %2 taobh amuigh den phíosa talún. 
+Part %2 goes over part %1. 	Téann cuid %2 thar chuid %1. 
+Split the parcel	Roinn an píosa talún
+Lengthwise	Ar fad
+Widthwise	Ar leithead
+%s parts	%s chuid
+How you split	Conas a roinntear
+In how many parts	Cé mhéad cuid
+Other number	Uimhir eile
+Split the whole parcel	Roinn an píosa iomlán
+Part %s	Cuid %s
+the rest, worked out	an fuílleach, ríofa
+Part %s, hectares	Cuid %s, heicteáir
+points	pointí
+Number of parts (2 to %s)	Líon na gcodanna (2 go %s)
+Part %1 can have at most %2.	Ní féidir le cuid %1 a bheith níos mó ná %2.
+The area is used up. You cannot define part %s any more.	Tá an t-achar ídithe. Ní féidir cuid %s a shainiú a thuilleadh.
+Split in %s	Roinn ina %s
+Make %s smaller	Laghdaigh %s
+Only %1 left for %2. You can go on.	Níl fágtha ach %1 do %2. Is féidir leat leanúint.
+%1 left for %2.	%1 fágtha do %2.
+Part %1 will have %2, much more than the others.	Beidh %2 ag cuid %1, i bhfad níos mó ná na cinn eile.
+Tap a part to move its points or type the coordinates.	Tapáil cuid chun a pointí a bhogadh nó comhordanáidí a chlóscríobh.
+ %1, the neighbour, takes the difference: %2.	 Glacann %1, an comharsa, an difríocht: %2.
+all parts	na codanna go léir
+Take the shared points	Tóg na pointí comhroinnte
+Press + Point for each point of the part, or take the shared points.	Brúigh + Pointe do gach pointe den chuid, nó tóg na pointí comhroinnte.
+GPS precision: ±%s m. Choose a point of the part.	Cruinneas GPS: ±%s m. Roghnaigh pointe den chuid.
+Point here (point %s)	Pointe anseo (pointe %s)
+Point here (new)	Pointe anseo (nua)
+One part is left: on Save it takes the whole parcel.	Tá cuid amháin fágtha: nuair a shábhálfar, gheobhaidh sí an píosa iomlán.
+Split again	Roinn arís
+Delete part %s	Scrios cuid %s
+Next crop · part 	An chéad bharr eile · cuid 
+Part %1 deleted. %2 are free. Split them again.	Scriosadh cuid %1. Tá %2 saor. Roinn arís iad.
+Delete part %s?	Scrios cuid %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Tá barr uirthi. Fanann a stair leis an bpíosa iomlán. Téann a %s ar ais chuig an bhfuílleach.
+Sketch of the parcel with its parts	Sceitse den phíosa talún lena chodanna
+free	saor
+Fold	Fill
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Roghnaigh ar fad nó ar leithead agus cé mhéad cuid, ansin clóscríobh gach achar i heicteáir. Athraíonn an sceitse tar éis gach figiúir agus faigheann an chuid dheiridh an fuílleach. Tugtar rabhadh duit nuair atá róbheag nó an iomarca fágtha, agus stoptar thú nuair atá an t-achar ídithe.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Tapáil cuid chun í a dhéanamh beacht: tarraing a pointí le do mhéar nó clóscríobh a gcomhordanáidí. Cuireann + Pointe ceann leis, cóipeálann “Tóg na pointí comhroinnte” cinn an chomharsan, cuireann “Pointe anseo” ceann san áit a bhfuil tú. Tá pointe dearg lasmuigh den phíosa nó thar chuid eile agus ní féidir é a shábháil.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Faoin sceitse, roghnaigh do gach cuid an barr anois agus an chéad cheann eile. Is féidir cuid a scriosadh: roinneann tú arís an t-achar saor nó an píosa iomlán; fanann an stair leis an bpíosa. Coinníonn Sábháil an roinnt.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Cuir na pointí in eagar: clóscríobh figiúirí gach cúinne, cuir pointe leis nó scrios ceann. Tugtar rabhadh duit má tá an chuma ar an dá uimhir go bhfuil siad malartaithe nó má tá pointe i bhfad ón bpíosa. Cuireann Sábháil an imlíne ansin.

@@ -3065,3 +3065,96 @@ Every record of every parcel, newest first. The chips filter by kind.	Kõigi põ
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Oodatav koristuspäev ja millest see koosneb; saak heal aastal põllu andmetest. Saagi prognoos vahemikuna tuleb hilisemas etapis.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Põllu hooajad, nende võrdlus, kõik kirjed ja ekspordid.
 in the next 24 h	järgmise 24 tunni jooksul
+GPS: decimal degrees	GPS: kümnendkraadid
+GPS: degrees, minutes, seconds	GPS: kraadid, minutid, sekundid
+metres	meetrid
+feet	jalad
+X (north), %s	X (põhi), %s
+Y (east), %s	Y (ida), %s
+E (east), %s	E (ida), %s
+N (north), %s	N (põhi), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Selle telefoni GPS-viga: keskmiselt ±%s m. Suurema täpsuse jaoks mõõtke erivarustusega ja kirjutage koordinaadid.
+Coordinate system	Koordinaatsüsteem
+no error	veata
+Stereo 70 converted with the official RomGEO data.	Stereo 70 teisendatud ametlike RomGEO andmetega.
+Precision of the conversion from %1: about %2 m.	Teisenduse täpsus allikast %1: umbes %2 m.
+Export CSV	Ekspordi CSV
+Export KML	Ekspordi KML
+proposed for the parcel's country	pakutud põllu riigi järgi
+metres, by zones	meetrid, tsoonide kaupa
+Another national system…	Muu riiklik süsteem…
+by country	riigi järgi
+Edit the points	Muuda punkte
+Point	Punkt
+At most %s points.	Kuni %s punkti.
+delete	kustuta
+Delete point %s	Kustuta punkt %s
+At least %s points.	Vähemalt %s punkti.
+Point %s: check the figures.	Punkt %s: kontrollige arve.
+Point %s: the two numbers look swapped. Tap to swap them.	Punkt %s: kaks arvu näivad vahetusse läinud. Puudutage vahetamiseks.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Punkt %1 jääb põllust %2 km kaugusele. Kontrollige arve ja süsteemi.
+Area from the points: %1 (was %2)	Pindala punktidest: %1 (oli %2)
+GPS error (m)	GPS-viga (m)
+Point here	Punkt siia
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Kahe või enama põllu kaardid on volditud liikuvaks nimereaks: puudutage nime kaardi avamiseks, puudutage kaarti voltimiseks. Silm avab põllu põhiekraani; puudutus mujal kaardil suumib põllule.
+It could not be saved.	Salvestamine ei õnnestunud.
+Open the card	Ava kaart
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0-s avab pliiats põllu kaardil. Piirjoon: lohistage nurka, küljel olev + lisab uue, pikk vajutus kustutab, „Leia servad“ loeb need satelliidilt, „Koordinaadid“ avab punktid aknas. Jaga avab akna: valige piki või risti ja osade arv, kirjutage iga pindala (viimane saab ülejäänu), puudutage osa punktide nihutamiseks või kirjutamiseks, siis praegune ja järgmine kultuur. Salvesta hoiab mõlemad; piirjoonel võtab ↶ sammu tagasi.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Põllul: sihtmärgi nupp näitab, kus olete, ja GPS-vea. Minge nurka ja vajutage „Punkt siia“; puudutage enne nurka, et see sinna tõsta. Viga jääb iga punkti kõrvale; keskmine on all. Suurema täpsuse jaoks mõõtke erivarustusega ja kirjutage koordinaadid.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Valitud põllu kaardil avab „Koordinaadid“ akna punktidega: valige süsteem (riigi oma, GPS-kraadid või UTM), eksportige CSV-na (Excel) või KML-ina (Google Earth) või muutke.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Kihtide kastis läheb Reljeef satelliidi või kaardi peale: roheline on madalam, oranž kõrgem, valged jooned ühendavad sama kõrgust, nooled näitavad allamäge ja viirutatud kohad võivad vett hoida (puudutage hoiatust). Legend selgitab; põldude kaardil on see värviline joon, mis avaneb puudutusega. Reljeef laaditakse ise; põllu lehel näitab „Reljeef“ sama pilti ja laadib selle käsitsi.
+Allow the location to use “Point here”.	Lubage asukoht, et kasutada „Punkt siia“.
+Waiting for the GPS… Keep the location on, under open sky.	Ootan GPS-i… Hoidke asukoht sees, lageda taeva all.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Nõrk täpsus: ±%s m. Seiske hetk paigal lageda taeva all.
+Corner %1 chosen. GPS precision: ±%2 m.	Valitud nurk %1. GPS-täpsus: ±%2 m.
+You are here. GPS precision: ±%s m.	Olete siin. GPS-täpsus: ±%s m.
+Point here (corner %s)	Punkt siia (nurk %s)
+Drop the choice	Tühista valik
+Walk to the field's corner, then press. ↶ takes it back.	Minge põllu nurka ja vajutage. ↶ võtab tagasi.
+At each corner press “Point here”. To correct a corner, tap it first.	Vajutage igas nurgas „Punkt siia“. Nurga parandamiseks puudutage seda enne.
+At most 7 points. Tap a corner to move it here.	Kuni 7 punkti. Puudutage nurka, et see siia tõsta.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Nurk %1 pandud. Viga vajutamise hetkel: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Osa %1: punktid %2 lähevad põllust välja. 
+Part %2 goes over part %1. 	Osa %2 ulatub osale %1. 
+Split the parcel	Jaga põld
+Lengthwise	Pikuti
+Widthwise	Põiki
+%s parts	%s osa
+How you split	Kuidas jagada
+In how many parts	Mitmeks osaks
+Other number	Muu arv
+Split the whole parcel	Jaga kogu põld
+Part %s	Osa %s
+the rest, worked out	ülejäänu, arvutatud
+Part %s, hectares	Osa %s, hektarid
+points	punktid
+Number of parts (2 to %s)	Osade arv (2 kuni %s)
+Part %1 can have at most %2.	Osa %1 võib olla kuni %2.
+The area is used up. You cannot define part %s any more.	Pindala on otsas. Osa %s ei saa enam määrata.
+Split in %s	Jaga %s osaks
+Make %s smaller	Vähenda %s
+Only %1 left for %2. You can go on.	Ainult %1 jääb osadele %2. Võite jätkata.
+%1 left for %2.	%1 jääb osadele %2.
+Part %1 will have %2, much more than the others.	Osa %1 saab %2, palju rohkem kui teised.
+Tap a part to move its points or type the coordinates.	Puudutage osa punktide nihutamiseks või koordinaatide kirjutamiseks.
+ %1, the neighbour, takes the difference: %2.	 Naaber %1 võtab vahe: %2.
+all parts	kõik osad
+Take the shared points	Võta ühised punktid
+Press + Point for each point of the part, or take the shared points.	Vajutage + Punkt iga osa punkti jaoks või võtke ühised punktid.
+GPS precision: ±%s m. Choose a point of the part.	GPS-täpsus: ±%s m. Valige osa punkt.
+Point here (point %s)	Punkt siia (punkt %s)
+Point here (new)	Punkt siia (uus)
+One part is left: on Save it takes the whole parcel.	Jääb üks osa: salvestamisel saab see kogu põllu.
+Split again	Jaga uuesti
+Delete part %s	Kustuta osa %s
+Next crop · part 	Järgmine kultuur · osa 
+Part %1 deleted. %2 are free. Split them again.	Osa %1 kustutatud. %2 on vaba. Jagage need uuesti.
+Delete part %s?	Kas kustutada osa %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Sellel on kultuur. Selle ajalugu jääb kogu põllule. Selle %s läheb tagasi ülejäänusse.
+Sketch of the parcel with its parts	Põllu visand koos osadega
+free	vaba
+Fold	Voldi kokku
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Valige piki või risti ja osade arv, siis kirjutage iga pindala hektarites. Visand muutub iga arvu järel ja viimane osa saab ülejäänu. Teid hoiatatakse, kui jääb liiga vähe või palju, ja peatatakse, kui pindala on otsas.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Puudutage osa selle täpsustamiseks: lohistage punkte sõrmega või kirjutage koordinaadid. + Punkt lisab uue, „Võta ühised punktid“ kopeerib naabri omad, „Punkt siia“ paneb punkti sinna, kus seisate. Punane punkt on põllust väljas või teise osa peal ja seda ei saa salvestada.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Visandi all valige igale osale praegune ja järgmine kultuur. Osa saab kustutada: vabanenud pindala või kogu põllu jagate uuesti; ajalugu jääb põllule. Salvesta hoiab jaotuse.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Muuda punkte: kirjutage iga nurga arvud, lisage või kustutage punkt. Teid hoiatatakse, kui arvud näivad vahetuses või punkt jääb põllust kaugele. Salvesta viib piirjoone sinna.

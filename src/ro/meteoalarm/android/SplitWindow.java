@@ -53,7 +53,7 @@ final class SplitWindow {
 		double typed = Double.NaN;
 		boolean hand;
 		EditText field;
-		TextView label, unit, dots, rest;
+		TextView label, unit, dots, rest, title;
 	}
 
 	private final FarmActivity act;
@@ -70,6 +70,8 @@ final class SplitWindow {
 	/** The parts that stay as they are, and those being defined on the region. */
 	private final List<Part> kept = new ArrayList<Part>(), draft = new ArrayList<Part>();
 	private double[] region;
+	/** The parts as they were before "Split again" (back gives them up again). */
+	private List<Part> before;
 	private boolean lengthwise = true;
 	private int view, backTo;
 	private Part open;
@@ -140,6 +142,16 @@ final class SplitWindow {
 		}
 		if (view == PART) {
 			leavePart();
+			return true;
+		}
+		if (view == SETUP && before != null) {
+			kept.clear();
+			kept.addAll(before);
+			before = null;
+			draft.clear();
+			freed = "";
+			view = PARTS;
+			draw();
 			return true;
 		}
 		if (view == SETUP && !kept.isEmpty()) {
@@ -635,6 +647,8 @@ final class SplitWindow {
 			stop = !bad.isEmpty();
 			if (view == PART) stop |= open.poly != null && open.poly.length < 6;
 		}
+		// the crop cards follow the areas typed
+		for (Part p : all()) if (p.title != null) p.title.setText(title(p));
 		if (save != null) {
 			save.setEnabled(!stop);
 			save.setAlpha(stop ? 0.4f : 1);
@@ -1087,12 +1101,13 @@ final class SplitWindow {
 	/** The whole parcel split again; the crops pass to the new parts in order. */
 	private void splitAll() {
 		List<Part> old = all();
+		if (view == PARTS) before = new ArrayList<Part>(kept);
 		int n = Math.max(2, Math.min(Crops.MAX_PARTS, old.size()));
 		kept.clear();
 		draft.clear();
 		freed = "";
 		setup(parcel.clone(), n);
-		for (int i = 0; i < Math.min(old.size(), draft.size()); i++) draft.get(i).sub = old.get(i).sub;
+		for (int i = 0; i < Math.min(old.size(), draft.size()); i++) draft.get(i).sub = old.get(i).sub.copy();
 		draw();
 	}
 
@@ -1101,7 +1116,8 @@ final class SplitWindow {
 		c.setPadding(k.px(14), k.px(8), k.px(10), k.px(10));
 		c.setBackground(k.round(Glass.disc(k.dark), k.px(16), 0));
 		LinearLayout head = k.row();
-		head.addView(k.text(Tr.t("Part %s", "Partea %s").replace("%s", "" + p.sub.code) + " \u00B7 " + ha(haOf(p.poly)), 17, k.ink, true), k.weight(0));
+		p.title = k.text(title(p), 17, k.ink, true);
+		head.addView(p.title, k.weight(0));
 		if (delete) {
 			TextView x = k.text("\uD83D\uDDD1 " + Tr.t("delete", "șterge"), 14, k.ink, false);
 			x.setPadding(k.px(10), k.px(10), k.px(4), k.px(10));
@@ -1117,6 +1133,10 @@ final class SplitWindow {
 		c.addView(crop(p, false), k.lp(-1, -2, 4));
 		c.addView(crop(p, true), k.lp(-1, -2, 6));
 		return c;
+	}
+
+	private String title(Part p) {
+		return Tr.t("Part %s", "Partea %s").replace("%s", "" + p.sub.code) + " \u00B7 " + ha(haOf(p.poly));
 	}
 
 	private View crop(final Part p, final boolean next) {
@@ -1436,5 +1456,10 @@ final class SplitWindow {
 		public boolean performClick() {
 			return super.performClick();
 		}
+	}
+
+	/** The window itself (the (?) button is shown while it is on top). */
+	View window() {
+		return page.scrim;
 	}
 }

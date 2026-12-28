@@ -237,6 +237,25 @@ public class PlotShotTest {
 		return t;
 	}
 
+	private void fix(android.location.LocationManager lm, double la, double lo, float acc) {
+		android.location.Location l = new android.location.Location(android.location.LocationManager.GPS_PROVIDER);
+		l.setLatitude(la);
+		l.setLongitude(lo);
+		l.setAccuracy(acc);
+		l.setTime(System.currentTimeMillis());
+		l.setElapsedRealtimeNanos(android.os.SystemClock.elapsedRealtimeNanos());
+		org.robolectric.Shadows.shadowOf(lm).simulateLocation(l);
+		ShadowLooper.idleMainLooper();
+	}
+
+	private void type(int field, String text) throws Exception {
+		List<EditText> l = new ArrayList<EditText>();
+		all(top(), EditText.class, l);
+		l.get(field).requestFocus();
+		l.get(field).setText(text);
+		ShadowLooper.idleMainLooper();
+	}
+
 	@Test
 	public void run() throws Exception {
 		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
@@ -303,20 +322,25 @@ public class PlotShotTest {
 		check(TerrainLayer.on(a), "terrain on");
 		for (int i = 0; i < 4; i++) ShadowLooper.idleMainLooper(200, java.util.concurrent.TimeUnit.MILLISECONDS);
 		pic("4-map-terrain");
-		// v3.013: "Coordinates" asks for a chosen parcel; the card only shows it; then the button opens the corners
-		java.lang.reflect.Field fo = FarmActivity.class.getDeclaredField("overlay");
-		fo.setAccessible(true);
+		// v3.021: "Coordinates" is in the chosen card only, and opens a window of its own
 		Method fp = FarmActivity.class.getDeclaredMethod("focusParcel", long.class);
 		fp.setAccessible(true);
-		fp.invoke(a, 880002L);
+		Method oc = FarmActivity.class.getDeclaredMethod("openCard", long.class);
+		oc.setAccessible(true);
+		check(find(root(), Tr.t("Coordinates", "Coordonate")) == null, "no Coordinates without a chosen card");
+		oc.invoke(a, 880002L);
 		ShadowLooper.idleMainLooper();
-		check(fo.get(a) == null && map().focused() == 880002L, "a chosen card opens no window");
 		pic("4b-card");
 		tap(Tr.t("Coordinates", "Coordonate"));
-		check(fo.get(a) != null, "Coordinates opens the corners");
-		pic("4c-coordinates");
+		check(field("coords") != null, "Coordinates opens its window");
+		shot("4c-coordinates");
+		tap(Tr.t("Coordinate system", "Sistem de coordonate"));
+		shot("4c2-systems");
+		tap(Tr.t("GPS: decimal degrees", "GPS: grade zecimale"));
+		shot("4c3-degrees");
 		a.onBackPressed();
 		ShadowLooper.idleMainLooper();
+		check(field("coords") == null, "back closes the window");
 		scale().performClick();
 		ShadowLooper.idleMainLooper();
 		pic("4d-bubble-terrain");
@@ -356,52 +380,132 @@ public class PlotShotTest {
 		check(plot().working().corners[0] == before[0], "undo twice");
 
 		tap(Tr.t("Coordinates", "Coordonate"));
-		pic("8-coordinates");
+		shot("8-coordinates");
+		tap("\u270E " + Tr.t("Edit", "Editează"));
+		end("8b-edit");
+		List<EditText> in = new ArrayList<EditText>();
+		all(top(), EditText.class, in);
+		check(in.size() == 8, "4 points in fields " + in.size());
+		String x = in.get(0).getText().toString(), y = in.get(1).getText().toString();
+		in.get(0).setText(y);
+		in.get(1).setText(x);
+		ShadowLooper.idleMainLooper();
+		shot("8c-swapped");
+		in.get(0).setText(x);
+		in.get(1).setText(y);
+		a.onBackPressed();
 		a.onBackPressed();
 		ShadowLooper.idleMainLooper();
+		check(field("coords") == null && field("screen").equals("plot"), "back to the outline");
 
-		tap(Tr.t("Split", "Împarte"));
-		pic("9-split-none");
-		pm = map();
+		// --- "Point here" with a pretended GPS
+		org.robolectric.Shadows.shadowOf((android.app.Application) RuntimeEnvironment.getApplication()).grantPermissions(android.Manifest.permission.ACCESS_FINE_LOCATION, android.Manifest.permission.ACCESS_COARSE_LOCATION);
+		android.location.LocationManager lman = (android.location.LocationManager) a.getSystemService(android.content.Context.LOCATION_SERVICE);
+		org.robolectric.Shadows.shadowOf(lman).setProviderEnabled(android.location.LocationManager.GPS_PROVIDER, true);
+		click(described(root(), Tr.t("Precise location (GPS)", "Localizare precisă (GPS)")));
 		double[] cn = plot().working().corners;
-		double[] mid = Crops.centre(cn);
-		float[] mp = pm.pixelOf(mid[0], mid[1]);
-		float[] a0 = pm.pixelOf(cn[0], cn[1]), a1 = pm.pixelOf(cn[2], cn[3]);
-		float half = Math.abs(a1[0] - a0[0]) / 2 + 30;
-		drag(pm, mp[0] - half * 0.6f, mp[1] - 20, mp[0] + half * 0.6f, mp[1] + 10);
-		check(plot().st.cuts.size() == 1 && plot().st.subs.size() == 2, "a line drawn: " + plot().st.subs.size());
-		pic("10-split-drawn");
-		tap(Tr.t("2 equal parts", "2 părți egale"));
-		List<double[]> pcs = Crops.pieces(plot().working().corners, plot().st.cuts);
-		check(pcs.size() == 2, "two parts");
-		double h0 = Crops.hectares(pcs.get(0)), h1 = Crops.hectares(pcs.get(1));
-		check(Math.abs(h0 - h1) / (h0 + h1) < 0.02, "equal parts " + h0 + " " + h1);
-		pic("11-split-equal");
-		tap("■ B");
-		pic("12-crop-sheet");
+		fix(lman, cn[0] - 0.0002, cn[1] + 0.0002, 5);
+		shot("8d-gps");
+		int had = cn.length;
+		tap("\u2316 " + Tr.t("Point here", "Punct aici"));
+		check(plot().working().corners.length == had + 2, "a corner from the GPS");
+		shot("8e-gps-put");
+		fix(lman, cn[0], cn[1], 35);
+		shot("8f-gps-weak");
+		tap("\u21B6 " + Tr.t("Undo", "Anulează"));
+		check(plot().working().corners.length == had, "undo of the GPS corner");
+
+		// --- the split window
+		double total = Crops.hectares(plot().working().corners);
+		tap(Tr.t("Split", "Împarte"));
+		check(field("split") != null, "the split window");
+		shot("9-split-none");
+		tap("4");
+		String three = SplitWindow.num(total * 0.3);
+		type(0, three);
+		shot("10-split-one");
+		type(1, SplitWindow.num(total * 0.8));
+		shot("11-split-over");
+		type(1, SplitWindow.num(total * 0.7));
+		shot("11b-split-used-up");
+		type(1, three);
+		type(2, SplitWindow.num(total * 0.2));
+		end("12-split-four");
+		tap("\u270E " + Tr.t("change", "schimbă"));
+		tap(Tr.t("Widthwise", "Pe lățime"));
+		shot("12b-widthwise");
+		tap("2");
+		type(0, SplitWindow.num(total * 0.4));
+		end("13-split-two");
+		tap(Tr.t("Choose the crop", "Alege cultura"));
+		shot("13b-crop-sheet");
 		tap(Agro.crop("maize").name());
-		check(plot().st.subs.get(1).crop.equals("maize"), "crop chosen");
-		tap(Tr.t("+ Second line", "+ A doua linie"));
-		check(plot().st.subs.size() >= 3, "second line " + plot().st.subs.size());
-		pic("13-split-two-lines");
-		tap(Tr.t("− Second line", "− A doua linie"));
+		TextView next = null;
+		List<TextView> tv = new ArrayList<TextView>();
+		all(top(), TextView.class, tv);
+		int chips = 0;
+		for (TextView t : tv) if (t.getText().toString().equals(Tr.t("Choose the crop", "Alege cultura")) && ++chips == 1) next = t;
+		check(next != null, "next crop chip");
+		click(next);
+		tap(Agro.crop("barley").name());
+		end("13c-crops");
+		tap("\u2316 " + Tr.t("points", "puncte"));
+		end("14-part-fields");
+		tap("\u2316 " + Tr.t("Coordinates", "Coordonate"));
+		View sketch = described(top(), Tr.t("Sketch of the parcel", "Schița parcelei"));
+		check(sketch != null && sketch.getWidth() > 0, "the sketch");
+		shot("15-part");
+		tap("+ " + Tr.t("Point", "Punct"));
+		shot("15b-part-point");
+		fix(lman, cn[0] - 0.0004, cn[1] + 0.0004, 4);
+		tap("\u2316 " + Tr.t("Point here", "Punct aici"));
+		fix(lman, cn[0] - 0.0004, cn[1] + 0.0004, 4);
+		end("15c-part-gps");
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		shot("16-after-part");
 		turn(true);
-		pic("14-split-l");
-		tap(Tr.t("Outline", "Contur"));
+		end("16b-split-l");
+		turn(false);
+		check(field("split") != null, "kept after turning");
+		if (find(top(), "\u2713 " + Tr.t("Save", "Salvează")).isEnabled()) {
+			tap("\u2713 " + Tr.t("Save", "Salvează"));
+		} else throw new AssertionError("Save is off");
+		Crops.State got = CropStore.state(a, Parcels.get(a, 880002));
+		check(got.subs.size() == 2 && got.polys.size() == 2, "saved split " + got.subs.size() + " " + got.polys.size());
+		check(got.subs.get(0).next.equals("maize") && got.subs.get(1).crop.equals("barley"), "saved crops " + got.subs.get(0).next + " " + got.subs.get(1).crop);
+		ed.invoke(a, Parcels.get(a, 880002));
+		tiles();
+		tap(Tr.t("Split", "Împarte"));
+		end("17-parts");
+		tap("\uD83D\uDDD1 " + Tr.t("delete", "șterge"));
+		Dialog d = ShadowDialog.getLatestDialog();
+		check(d != null && d.isShowing(), "asks before deleting");
+		CropShotTest.shot((FrameLayout) ((ViewGroup) d.findViewById(android.R.id.content)).getChildAt(0), pw, ph, dark, out + "-17b-ask.png");
+		click(find(d.getWindow().getDecorView(), Tr.t("Delete", "Șterge")));
+		end("17c-freed");
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		shot("17d-one-left");
+		tap(Tr.t("Split again", "Împarte din nou"));
+		shot("17e-again");
+		a.onBackPressed();
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		check(field("split") == null, "window closed");
+		turn(true);
 		pic("15-outline-l");
 		turn(false);
 		pic("16-outline-rotated-back");
-		check(plot().st.subs.size() == 2, "kept after turning");
 		tap(Tr.t("Name and crop", "Nume și cultură"));
 		ShadowLooper.idleMainLooper();
 		check(field("screen").equals("pedit"), "form");
 		pic("17-form");
 		a.onBackPressed();
 		ShadowLooper.idleMainLooper();
-		check(field("screen").equals("plot") && plot().st.subs.size() == 2, "back to the map with the work kept");
-		tap("✓ " + Tr.t("Save", "Salvează"));
-		check(Crops.pieces(Parcels.get(a, 880002).corners, CropStore.state(a, Parcels.get(a, 880002)).cuts).size() == 2, "saved split");
-		check(CropStore.state(a, Parcels.get(a, 880002)).subs.get(1).crop.equals("maize"), "saved crop");
+		check(field("screen").equals("plot"), "back to the map with the work kept");
+		tap("\u2713 " + Tr.t("Save", "Salvează"));
+		check(CropStore.state(a, Parcels.get(a, 880002)).polys.size() == 2, "parts kept by the outline's save");
 
 		// --- help on the plot page
 		ed.invoke(a, Parcels.get(a, 880002));
