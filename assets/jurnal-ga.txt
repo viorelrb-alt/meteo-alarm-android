@@ -1,4 +1,4 @@
-Leagan reatha: v.3.023.01 · 28.12.2026
+Leagan reatha: v.3.023.02 · 28.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »@help Cabhair nua|Ar an scáileán iomlán, leis an gcluaisín "Tosaigh anseo" agus cnaipí "Taispeáin dom" a osclaíonn an treoir ag an gcéim cheart.
 »@log Rabhaidh de réir baile|Taispeánann an loga an raibh rabhadh do limistéar an bhaile nó nach bhfuil na hainmneacha ag teacht le chéile.

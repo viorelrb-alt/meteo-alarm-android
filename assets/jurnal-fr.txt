@@ -1,4 +1,4 @@
-Version actuelle : v.3.023.01 · 28.12.2026
+Version actuelle : v.3.023.02 · 28.12.2026
 » En bref, ce qu’apporte cette version :
 »@help Nouvelle aide|En plein écran, avec l'onglet « Pour commencer » et des boutons « Montrer » qui ouvrent le tutoriel à la bonne étape.
 »@log Alertes par ville|Le journal montre si la zone de la ville avait une alerte ou si les noms ne concordent pas.

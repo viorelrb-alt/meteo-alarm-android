@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.023.01 · 28.12.2026
+Dabartinė versija: v.3.023.02 · 28.12.2026
 » Trumpai, ką atneša ši versija:
 »@help Nauja pagalba|Per visą ekraną, su kortele „Pradėkite čia“ ir mygtukais „Parodyk“, atveriančiais pamoką reikiamame žingsnyje.
 »@log Įspėjimai pagal vietoves|Žurnalas rodo, ar vietovės zonai buvo įspėjimas, ar nesutampa pavadinimai.

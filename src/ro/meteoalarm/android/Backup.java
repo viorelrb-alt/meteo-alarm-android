@@ -243,7 +243,7 @@ final class Backup {
 		}
 		java.util.Arrays.fill(n, -1);
 		if (o.has("myCities") || o.has("favs")) n[TOWNS] = lines(o.optString("myCities")) + lines(o.optString("favs")) + lines(o.optString("favsUS"));
-		if (o.has("parcels")) n[PARCELS] = lines(o.optString("parcels"));
+		if (o.has("parcels")) n[PARCELS] = fileParcels(o).size();
 		if (o.optJSONObject("crops") != null) n[CROPS] = o.optJSONObject("crops").length();
 		else for (Parcels.Parcel x : fileParcels(o)) if (hasCrop(x)) n[CROPS] = Math.max(0, n[CROPS]) + 1;
 		if (o.optJSONObject("parcelPrefs") != null) n[BELLS] = o.optJSONObject("parcelPrefs").length();
@@ -295,9 +295,11 @@ final class Backup {
 	/** v2.130: the parcels in file O. */
 	static List<Parcels.Parcel> fileParcels(JSONObject o) {
 		List<Parcels.Parcel> l = new ArrayList<Parcels.Parcel>();
+		java.util.Set<Long> ids = new java.util.HashSet<Long>();
 		for (String x : o.optString("parcels", "").split("\n")) {
 			Parcels.Parcel p = Parcels.Parcel.of(x);
-			if (p != null) l.add(p);
+			// v3.023.02: only what can be added: a broken line is skipped, a doubled parcel counts once (the first).
+			if (p != null && ids.add(p.id)) l.add(p);
 		}
 		return l;
 	}
@@ -318,7 +320,7 @@ final class Backup {
 					lines(p.getString("parcels", "")), set };
 		}
 		JSONObject s = o.optJSONObject("settings");
-		return new int[] { lines(o.optString("myCities")), lines(o.optString("favs")) + lines(o.optString("favsUS")), lines(o.optString("parcels")),
+		return new int[] { lines(o.optString("myCities")), lines(o.optString("favs")) + lines(o.optString("favsUS")), fileParcels(o).size(),
 				s == null ? 0 : s.length() };
 	}
 

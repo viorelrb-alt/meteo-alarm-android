@@ -1,4 +1,4 @@
-Súčasná verzia: v.3.023.01 · 28.12.2026
+Súčasná verzia: v.3.023.02 · 28.12.2026
 » Stručne, čo prináša táto verzia:
 »@help Nový pomocník|Na celú obrazovku, s kartou „Začnite tu“ a tlačidlami „Ukáž mi“, ktoré otvoria sprievodcu na správnom kroku.
 »@log Výstrahy po mestách|Denník ukazuje, či oblasť mesta mala výstrahu, alebo sa názvy nezhodujú.
