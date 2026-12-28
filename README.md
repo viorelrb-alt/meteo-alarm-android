@@ -8,9 +8,11 @@
 
 ## Video
 
-[![Watch the 31-second presentation video](docs/video/video-poster.jpg)](docs/video/MeteoAlarmAndroid-promo-16x9.mp4)
+[![Watch the 2-minute presentation video](docs/video/video-poster.jpg)](docs/video/MeteoAlarmAndroid-promo-16x9.mp4)
 
-*31 seconds, 16:9, English voice (computer generated). Click the picture to open the video.*
+*2 minutes, 16:9, English voice (computer generated). The screens are drawn on a PC by version 3.023 of the app, with sample data; the hand is an AI-generated picture. Click the picture to open the video.*
+
+Music: ["positive idea"](https://ccmixter.org/files/musicpoint/59318) by musicpoint, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Trimmed, faded and lowered under the voice.
 
 ## Why
 
