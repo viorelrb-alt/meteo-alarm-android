@@ -1,5 +1,6 @@
-Obecna wersja: v.3.021.01 · 28.12.2026
+Obecna wersja: v.3.022 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
+»@log Ostrzeżenia według miejscowości|Dziennik pokazuje, czy obszar miejscowości miał ostrzeżenie, czy nazwy się nie zgadzają.
 »@parcel Podział na całym ekranie|Wybierz wzdłuż lub w poprzek, liczbę części i powierzchnie; przesuń lub wpisz punkty i wybierz uprawę.
 »@map Współrzędne|Odczyt, edycja i eksport (CSV, KML) w układzie kraju; w Rumunii Stereo 70 z danymi RomGEO.
 »@map Punkt tutaj|W polu róg trafia tam, gdzie stoisz, z błędem GPS obok.

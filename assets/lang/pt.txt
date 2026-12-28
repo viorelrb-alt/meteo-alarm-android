@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	últimos 30 dias, para resolução de problema
 It keeps the last 30 days; errors stay longer.	Guarda os últimos 30 dias; os erros ficam mais tempo.
 The window shows the latest part; Share and Save give the whole log.	A janela mostra a parte mais recente; Partilhar e Guardar dão o registo completo.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	As linhas TEST comparam o novo serviço do MeteoAlarm com o que está em uso; o ecrã ainda não o usa.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	As linhas ZONE mostram, para cada localidade sua, se a zona tinha um aviso ou se os nomes talvez não correspondam.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Se o MeteoAlarm não responder, ficam os últimos avisos bons e são pedidos de novo em 3 minutos.
 In landscape the parcels are in two columns.	Na horizontal, as parcelas ficam em duas colunas.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Tudo o que a aplicação faz, com a hora: transferências de meteorologia, avisos e sismos, notificações, toques e gestos, sensores, widgets e erros, com o seu motivo.

@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	viimeiset 30 päivää, vianetsintään
 It keeps the last 30 days; errors stay longer.	Se säilyttää viimeiset 30 päivää; virheet säilyvät pidempään.
 The window shows the latest part; Share and Save give the whole log.	Ikkuna näyttää viimeisen osan; Jaa ja Tallenna antavat koko lokin.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-rivit vertaavat MeteoAlarmin uutta palvelua käytössä olevaan; näyttö ei käytä sitä vielä.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	ZONE-rivit näyttävät jokaisesta paikkakunnastasi, oliko alueella varoitus vai eivätkö nimet ehkä täsmää.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jos MeteoAlarm ei vastaa, viimeiset hyvät varoitukset jäävät ja ne haetaan uudelleen 3 minuutin kuluttua.
 In landscape the parcels are in two columns.	Vaakasuunnassa lohkot ovat kahdessa sarakkeessa.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Kaikki, mitä sovellus tekee, kellonajan kanssa: sään, varoitusten ja maanjäristysten lataukset, ilmoitukset, napautukset ja eleet, anturit, widgetit ja virheet syineen.

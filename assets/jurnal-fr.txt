@@ -1,5 +1,6 @@
-Version actuelle : v.3.021.01 · 28.12.2026
+Version actuelle : v.3.022 · 28.12.2026
 » En bref, ce qu’apporte cette version :
+»@log Alertes par ville|Le journal montre si la zone de la ville avait une alerte ou si les noms ne concordent pas.
 »@parcel Division en plein écran|Choisissez longueur ou largeur, le nombre de parts et chaque surface ; déplacez ou saisissez les points et la culture.
 »@map Coordonnées|Lisez, modifiez et exportez (CSV, KML) dans le système du pays ; en Roumanie, Stereo 70 avec les données RomGEO.
 »@map Point ici|Au champ, le coin se pose où vous êtes, avec l'erreur GPS à côté.

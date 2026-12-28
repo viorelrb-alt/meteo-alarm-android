@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	l-aħħar 30-il jum, għat-tiswija tal-problem
 It keeps the last 30 days; errors stay longer.	Iżżomm l-aħħar 30-il jum; l-iżbalji jibqgħu aktar.
 The window shows the latest part; Share and Save give the whole log.	It-tieqa turi l-aħħar parti; Aqsam u Ħrex jagħtu r-reġistru sħiħ.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Linji TEST jqabblu s-servizz il-ġdid ta' MeteoAlarm ma' dak użat; l-iskrin għadu ma jużahx.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Il-linji ZONE juru, għal kull belt tiegħek, jekk iż-żona tagħha kellhiex twissija jew jekk l-ismijiet forsi ma jaqblux.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti.
 In landscape the parcels are in two columns.	B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Kull ma tagħmel l-app, bil-ħin: it-tniżżil tat-temp, tat-twissijiet u tat-terremoti, in-notifiki, il-messiet u l-ġesti, is-sensuri, il-widgets u l-iżbalji, bir-raġuni tagħhom.

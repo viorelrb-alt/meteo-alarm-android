@@ -132,7 +132,7 @@ public final class WarnProbe {
 
 	/** 1 yellow, 2 orange, 3 red, 0 other: from "awareness_level", else from "severity". */
 	@SuppressWarnings("unchecked")
-	private static int level(Map<String, Object> info) {
+	static int level(Map<String, Object> info) {
 		for (Object po : Json.arr(info, "parameter")) {
 			Map<String, Object> p = (Map<String, Object>) po;
 			if ("awareness_level".equals(p.get("valueName"))) {

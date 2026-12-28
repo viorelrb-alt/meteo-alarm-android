@@ -1,5 +1,6 @@
-Huidige versie: v.3.021.01 · 28.12.2026
+Huidige versie: v.3.022 · 28.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@log Waarschuwingen per plaats|Het logboek toont of het gebied van een plaats een waarschuwing had of dat de namen niet kloppen.
 »@parcel Splitsen op het hele scherm|Kies lengte of breedte, het aantal delen en elke oppervlakte; verschuif of typ de punten en kies het gewas.
 »@map Coördinaten|Lezen, bewerken en exporteren (CSV, KML) in het stelsel van het land; in Roemenië Stereo 70 met RomGEO-gegevens.
 »@map Punt hier|In het veld komt de hoek waar je staat, met de GPS-fout ernaast.

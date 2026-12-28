@@ -790,6 +790,7 @@ final class Fetcher {
 							if (nw != null && nw.error.length() == 0 && nw.levels.isEmpty() && nw.alerts > 0)
 								b.append(" · zonele din feedul nou: ").append(ro.meteoalarm.android.core.WarnProbe.areas(body, 30));
 							Log.i(ctx, "TEST", b.toString());
+							zoneLog(ctx, c, legacy, body, true);
 						} catch (Throwable x) {
 							Log.i(ctx, "TEST", "test din listă " + c.name + ": " + x);
 						}
@@ -814,6 +815,7 @@ final class Fetcher {
 			public void run() {
 				long t0 = System.currentTimeMillis();
 				String url = ro.meteoalarm.android.core.WarnProbe.url(slug);
+				String answer = null;
 				try {
 					java.net.HttpURLConnection h = (java.net.HttpURLConnection) new java.net.URL(url).openConnection();
 					h.setConnectTimeout(15000);
@@ -836,8 +838,10 @@ final class Fetcher {
 					}
 					long ms = System.currentTimeMillis() - t0;
 					String head = "API nou MeteoAlarm (test) HTTP " + code + " · " + ms + " ms · " + body.length() / 1024 + " KB";
+					if (code / 100 == 2) answer = body;
 					if (code / 100 != 2) {
 						Log.i(ctx, "TEST", head + " · legacy: " + (legacy == null ? "nu a răspuns" : "OK"));
+						zoneLog(ctx, c, legacy, null, true);
 						return;
 					}
 					long now = System.currentTimeMillis();
@@ -848,10 +852,41 @@ final class Fetcher {
 				} catch (Throwable e) {
 					Log.i(ctx, "TEST", "API nou MeteoAlarm (test) a eșuat după " + (System.currentTimeMillis() - t0) + " ms: " + reason(e instanceof Exception ? (Exception) e : new Exception(e), false) + " · legacy: " + (legacy == null ? "nu a răspuns" : "OK"));
 				}
+				zoneLog(ctx, c, legacy, answer, true);
 			}
 		});
 		t.setDaemon(true);
 		t.start();
+	}
+
+	/**
+	 * v3.022 (Viorel 28.12): the warnings of town C in the Log, so one can tell "there was none" from "the names did not
+	 * match": the names searched and the conclusion on the feed the screen uses (and on the new API when ASKED); the zones
+	 * the country's feed names are written only when they change. Nothing on the screen or in the notices changes.
+	 */
+	static void zoneLog(Context ctx, Cities.City c, String legacy, String api, boolean asked) {
+		try {
+			long now = System.currentTimeMillis();
+			ro.meteoalarm.android.core.WarnZones.Feed old = legacy == null ? null : ro.meteoalarm.android.core.WarnZones.legacy(legacy);
+			ro.meteoalarm.android.core.WarnZones.Feed nw = api == null ? null : ro.meteoalarm.android.core.WarnZones.api(api);
+			StringBuilder b = new StringBuilder(c.label() + " · " + (c.abroad() ? "regiune " : "județ ") + (c.county.length() > 0 ? c.county : "?")
+					+ " · caut " + ro.meteoalarm.android.core.WarnZones.names(c));
+			b.append(" · ecran: ").append(old == null ? "serverul nu a răspuns, nu se poate spune" : ro.meteoalarm.android.core.WarnZones.verdict(old, c, now));
+			if (asked) b.append(" · API nou: ").append(nw == null ? "nu a răspuns" : ro.meteoalarm.android.core.WarnZones.verdict(nw, c, now));
+			Log.i(ctx, "ZONE", b.toString());
+			zoneList(ctx, c.country, "ecran", old);
+			zoneList(ctx, c.country, "API nou", nw);
+		} catch (Throwable x) {
+			Log.i(ctx, "ZONE", "zonele pentru " + c.name + " nu s-au putut verifica: " + x);
+		}
+	}
+
+	private static synchronized void zoneList(Context ctx, String cc, String feed, ro.meteoalarm.android.core.WarnZones.Feed f) {
+		if (f == null) return;
+		String z = f.zones(), key = "zones_" + feed + "_" + cc;
+		if (z.equals(prefs(ctx).getString(key, ""))) return;
+		prefs(ctx).edit().putString(key, z).apply();
+		Log.i(ctx, "ZONE", "zonele din feedul " + cc.toUpperCase() + " (" + feed + "), schimbate: " + z);
 	}
 
 	/** v2.290 (Viorel 12.12, MeteoAlarm HTTP 500 up to 14 times a day): the warnings are asked again after this long. */
@@ -879,6 +914,7 @@ final class Fetcher {
 		if (parcel != 0) write(ctx, parcelFile(parcel, "warn.xml"), x);
 		prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", System.currentTimeMillis()).putBoolean("warnDown", false).apply();
 		Log.i(ctx, "DATE", "avertizări MeteoAlarm OK la reîncercare " + x.length() / 1024 + " KB");
+		zoneLog(ctx, c, x, null, false);
 		Notifier.check(ctx, c);
 		return true;
 	}

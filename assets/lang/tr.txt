@@ -2145,6 +2145,7 @@ last 30 days, for troubleshooting	son 30 gün, sorun giderme için
 It keeps the last 30 days; errors stay longer.	Son 30 günü saklar; hatalar daha uzun kalır.
 The window shows the latest part; Share and Save give the whole log.	Pencere en son bölümü gösterir; Paylaş ve Kaydet günlüğün tamamını verir.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST satırları MeteoAlarm'ın yeni hizmetini kullanılanla karşılaştırır; ekran onu henüz kullanmaz.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	ZONE satırları, her yeriniz için bölgesinde uyarı olup olmadığını veya adların uyuşmayabileceğini gösterir.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir.
 In landscape the parcels are in two columns.	Yatay konumda parseller iki sütunda durur.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Uygulamanın yaptığı her şey, saatiyle: hava durumu, uyarı ve deprem indirmeleri, bildirimler, dokunmalar ve hareketler, sensörler, widget'lar ve hatalar, nedenleriyle.

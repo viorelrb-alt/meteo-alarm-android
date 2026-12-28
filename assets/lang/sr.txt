@@ -2145,6 +2145,7 @@ last 30 days, for troubleshooting	poslednjih 30 dana, za otklanjanje problema
 It keeps the last 30 days; errors stay longer.	Čuva poslednjih 30 dana; greške ostaju duže.
 The window shows the latest part; Share and Save give the whole log.	Prozor prikazuje najnoviji deo; Podeli i Sačuvaj daju ceo dnevnik.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Redovi TEST upoređuju novu uslugu MeteoAlarm sa onom koja se koristi; ekran je još ne koristi.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Redovi ZONE pokazuju za svako vaše mesto da li je njegovo područje imalo upozorenje ili se nazivi možda ne poklapaju.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ako MeteoAlarm ne odgovara, ostaju poslednja dobra upozorenja i traže se ponovo za 3 minuta.
 In landscape the parcels are in two columns.	U horizontalnom prikazu parcele su u dve kolone.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Sve što aplikacija radi, sa vremenom: preuzimanja vremena, upozorenja i zemljotresa, obaveštenja, dodiri i pokreti, senzori, vidžeti i greške sa razlogom.

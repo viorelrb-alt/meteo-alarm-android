@@ -5927,6 +5927,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ Tr.t("It keeps the last 30 days; errors stay longer.", "Păstrează ultimele 30 de zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile.") + " "
 				+ Tr.t("The window shows the latest part; Share and Save give the whole log.", "Fereastra arată ultima parte; Trimite și Salvează dau tot jurnalul.") + " "
 				+ Tr.t("TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.", "Rândurile TEST compară noul serviciu MeteoAlarm cu cel folosit; ecranul nu-l folosește încă.") + " "
+				+ Tr.t("ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.", "Rândurile ZONE arată, pentru fiecare localitate a ta, dacă zona ei avea avertizare sau numele par nepotrivite.") + " "
 				+ Tr.t("Aa sets the text size.", "Aa schimbă mărimea textului."));
 		help.entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("One section at a time: a button on top opens it and stays coloured. Search: write 2 letters or more; the section with the text opens, the text is marked in the middle of the screen, and › goes to the next one.",
 				"O secțiune odată: un buton de sus o deschide și rămâne colorat. Căutare: scrii 2 litere sau mai multe; se deschide secțiunea cu textul, textul e marcat în mijlocul ecranului, iar › trece la următorul."));

@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	τελευταίες 30 ημέρες, για �
 It keeps the last 30 days; errors stay longer.	Κρατά τις τελευταίες 30 ημέρες· τα σφάλματα μένουν περισσότερο.
 The window shows the latest part; Share and Save give the whole log.	Το παράθυρο δείχνει το τελευταίο μέρος· το Κοινοποίηση και το Αποθήκευση δίνουν ολόκληρο το αρχείο.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Οι γραμμές TEST συγκρίνουν τη νέα υπηρεσία MeteoAlarm με αυτήν που χρησιμοποιείται· η οθόνη δεν τη χρησιμοποιεί ακόμη.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Οι γραμμές ZONE δείχνουν για κάθε πόλη σας αν η περιοχή της είχε προειδοποίηση ή αν τα ονόματα ίσως δεν ταιριάζουν.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Αν το MeteoAlarm δεν απαντά, μένουν οι τελευταίες καλές προειδοποιήσεις και ζητούνται ξανά σε 3 λεπτά.
 In landscape the parcels are in two columns.	Σε οριζόντια θέση τα αγροτεμάχια είναι σε δύο στήλες.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Ό,τι κάνει η εφαρμογή, με την ώρα: λήψεις καιρού, προειδοποιήσεων και σεισμών, ειδοποιήσεις, αγγίγματα και χειρονομίες, αισθητήρες, widget και σφάλματα, με την αιτία τους.

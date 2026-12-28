@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	последните 30 дни, за отст�
 It keeps the last 30 days; errors stay longer.	Пази последните 30 дни; грешките се пазят по-дълго.
 The window shows the latest part; Share and Save give the whole log.	Прозорецът показва последната част; „Изпрати“ и „Запази“ дават целия дневник.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Редовете TEST сравняват новата услуга на MeteoAlarm с използваната; екранът още не я ползва.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Редовете ZONE показват за всеки ваш град дали районът му е имал предупреждение или имената може да не съвпадат.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ако MeteoAlarm не отговаря, последните добри предупреждения остават и се искат отново след 3 минути.
 In landscape the parcels are in two columns.	В пейзажен вид парцелите са в две колони.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Всичко, което прави приложението, с часа: изтегляне на времето, предупрежденията и земетресенията, известията, докосванията и жестовете, сензорите, уиджетите и грешките с причината им.

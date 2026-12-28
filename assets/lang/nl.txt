@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	laatste 30 dagen, voor het oplossen van proble
 It keeps the last 30 days; errors stay longer.	Ze bewaart de laatste 30 dagen; fouten blijven langer.
 The window shows the latest part; Share and Save give the whole log.	Het venster toont het laatste deel; Delen en Opslaan geven het hele logboek.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-regels vergelijken de nieuwe MeteoAlarm-dienst met die in gebruik; het scherm gebruikt hem nog niet.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	ZONE-regels tonen voor elk van uw plaatsen of het gebied een waarschuwing had of dat de namen mogelijk niet kloppen.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd.
 In landscape the parcels are in two columns.	In liggende stand staan de percelen in twee kolommen.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Alles wat de app doet, met de tijd: downloads van weer, waarschuwingen en aardbevingen, meldingen, tikken en gebaren, sensoren, widgets en fouten, met hun reden.
