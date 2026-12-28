@@ -1,4 +1,4 @@
-Leagan reatha: v.3.021 · 28.12.2026
+Leagan reatha: v.3.021.01 · 28.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »@parcel Roinnt ar an scáileán iomlán|Roghnaigh ar fad nó ar leithead, líon na gcodanna agus gach achar; bog nó clóscríobh na pointí agus roghnaigh an barr.
 »@map Comhordanáidí|Léigh, cuir in eagar agus easpórtáil (CSV, KML) i gcóras na tíre; sa Rómáin Stereo 70 le sonraí RomGEO.

@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.021 · 28.12.2026
+Dabartinė versija: v.3.021.01 · 28.12.2026
 » Trumpai, ką atneša ši versija:
 »@parcel Dalijimas per visą ekraną|Pasirinkite išilgai ar skersai, dalių skaičių ir plotus; perkelkite ar įrašykite taškus ir pasirinkite pasėlį.
 »@map Koordinatės|Skaitomos, taisomos ir eksportuojamos (CSV, KML) šalies sistemoje; Rumunijoje Stereo 70 su RomGEO duomenimis.

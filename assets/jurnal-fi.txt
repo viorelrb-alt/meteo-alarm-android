@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.021 · 28.12.2026
+Nykyinen versio: v.3.021.01 · 28.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@parcel Jako koko näytöllä|Valitse suunta, osien määrä ja kunkin ala; siirrä tai kirjoita pisteet ja valitse kasvi.
 »@map Koordinaatit|Lue, muokkaa ja vie (CSV, KML) maan järjestelmässä; Romaniassa Stereo 70 RomGEO-tiedoilla.

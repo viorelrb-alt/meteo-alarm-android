@@ -1,4 +1,4 @@
-Nuvarande version: v.3.021 · 28.12.2026
+Nuvarande version: v.3.021.01 · 28.12.2026
 » Kort sagt, vad den här versionen ger:
 »@parcel Dela på hela skärmen|Välj längd eller bredd, antal delar och varje areal; flytta eller skriv punkterna och välj gröda.
 »@map Koordinater|Läs, redigera och exportera (CSV, KML) i landets system; i Rumänien Stereo 70 med RomGEO-data.

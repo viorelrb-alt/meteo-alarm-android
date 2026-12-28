@@ -1,4 +1,4 @@
-Trenutna različica: v.3.021 · 28.12.2026
+Trenutna različica: v.3.021.01 · 28.12.2026
 » Na kratko, kaj prinaša ta različica:
 »@parcel Delitev na celem zaslonu|Izberete po dolžini ali širini, število delov in površine; premaknete ali vpišete točke in izberete kulturo.
 »@map Koordinate|Berejo, urejajo in izvozijo se (CSV, KML) v sistemu države; v Romuniji Stereo 70 s podatki RomGEO.

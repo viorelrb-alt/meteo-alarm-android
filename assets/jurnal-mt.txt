@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.021 · 28.12.2026
+Verżjoni attwali: v.3.021.01 · 28.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »@parcel Qsim fuq l-iskrin kollu|Agħżel fit-tul jew fil-wisa’, kemm partijiet u kull erja; mexxi jew ikteb il-punti u agħżel l-uċuħ.
 »@map Koordinati|Aqrahom, editjahom u esportahom (CSV, KML) fis-sistema tal-pajjiż; fir-Rumanija Stereo 70 bid-dejta RomGEO.

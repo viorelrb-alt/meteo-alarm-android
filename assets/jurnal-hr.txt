@@ -1,4 +1,4 @@
-Trenutačna verzija: v.3.021 · 28.12.2026
+Trenutačna verzija: v.3.021.01 · 28.12.2026
 » Ukratko, što donosi ova verzija:
 »@parcel Dijeljenje na cijelom zaslonu|Birate duljinu ili širinu, broj dijelova i svaku površinu; pomičete ili upisujete točke i birate kulturu.
 »@map Koordinate|Čitaju se, uređuju i izvoze (CSV, KML) u sustavu države; u Rumunjskoj Stereo 70 s podacima RomGEO.

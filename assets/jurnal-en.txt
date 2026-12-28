@@ -1,4 +1,4 @@
-Current version: v.3.021 · 28.12.2026
+Current version: v.3.021.01 · 28.12.2026
 » In short, what this version brings:
 »@parcel Split on the whole screen|Choose lengthwise or widthwise, how many parts and each area; move or type the points and choose the crop.
 »@map Coordinates|Read, edit and export them (CSV, KML) in the country's system; in Romania, Stereo 70 with the RomGEO data.

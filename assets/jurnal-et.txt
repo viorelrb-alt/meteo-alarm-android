@@ -1,4 +1,4 @@
-Praegune versioon: v.3.021 · 28.12.2026
+Praegune versioon: v.3.021.01 · 28.12.2026
 » Lühidalt, mida see versioon toob:
 »@parcel Jagamine täisekraanil|Valige piki või risti, osade arv ja iga pindala; nihutage või kirjutage punktid ja valige kultuur.
 »@map Koordinaadid|Loe, muuda ja ekspordi (CSV, KML) riigi süsteemis; Rumeenias Stereo 70 RomGEO andmetega.

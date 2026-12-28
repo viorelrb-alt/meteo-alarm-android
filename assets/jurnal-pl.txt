@@ -1,4 +1,4 @@
-Obecna wersja: v.3.021 · 28.12.2026
+Obecna wersja: v.3.021.01 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
 »@parcel Podział na całym ekranie|Wybierz wzdłuż lub w poprzek, liczbę części i powierzchnie; przesuń lub wpisz punkty i wybierz uprawę.
 »@map Współrzędne|Odczyt, edycja i eksport (CSV, KML) w układzie kraju; w Rumunii Stereo 70 z danymi RomGEO.

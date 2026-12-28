@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.021 · 28.12.2026
+Pašreizējā versija: v.3.021.01 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
 »@parcel Dalīšana pa visu ekrānu|Izvēlieties virzienu, daļu skaitu un platības; pārvietojiet vai ierakstiet punktus un izvēlieties kultūru.
 »@map Koordinātas|Lasāmas, rediģējamas un eksportējamas (CSV, KML) valsts sistēmā; Rumānijā Stereo 70 ar RomGEO datiem.
