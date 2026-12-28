@@ -1,5 +1,9 @@
-Huidige versie: v.3.020.01 · 28.12.2026
+Huidige versie: v.3.021 · 28.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Splitsen op het hele scherm|Kies lengte of breedte, het aantal delen en elke oppervlakte; verschuif of typ de punten en kies het gewas.
+»@map Coördinaten|Lezen, bewerken en exporteren (CSV, KML) in het stelsel van het land; in Roemenië Stereo 70 met RomGEO-gegevens.
+»@map Punt hier|In het veld komt de hoek waar je staat, met de GPS-fout ernaast.
+»@parcel Gevouwen kaartjes|De perceelnamen staan in een schuivende rij; de terreinlegenda is een gekleurde lijn.
 »@parcel Fermier 3.0, fase 2|Nieuwe pagina met vier tabbladen: Vandaag, Logboek, Productie, Geschiedenis. Spuiten, zaaien en oogsten noteer je in 2-3 tikken, met Ongedaan maken na het opslaan.
 »@parcel PDF met terrein|De pdf van het perceel heeft bovenaan het onderdeel „Terrein van het perceel”: reliëf in kleur, noorden, schaal en cijfers.
 »@parcel Kaartknoppen|Schaal en terreinlegenda staan rechtsboven; Coördinaten opent de hoeken.

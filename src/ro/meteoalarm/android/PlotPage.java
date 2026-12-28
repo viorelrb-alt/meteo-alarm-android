@@ -560,7 +560,8 @@ final class PlotPage {
 			TextView t = k.text(names[i], 15.5f, i == OUTLINE ? k.onAcc : k.ink, true);
 			t.setGravity(Gravity.CENTER);
 			t.setMinHeight(k.px(44));
-			t.setPadding(k.px(20), 0, k.px(20), 0);
+			t.setSingleLine(true);
+			t.setPadding(k.px(14), 0, k.px(14), 0);
 			if (i == OUTLINE) t.setBackground(k.round(k.accent, k.px(22), 0));
 			t.setSelected(i == OUTLINE);
 			t.setContentDescription(names[i] + (i == OUTLINE ? ", " + Tr.t("selected", "ales") : ""));

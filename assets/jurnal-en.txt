@@ -1,5 +1,9 @@
-Current version: v.3.020.01 · 28.12.2026
+Current version: v.3.021 · 28.12.2026
 » In short, what this version brings:
+»@parcel Split on the whole screen|Choose lengthwise or widthwise, how many parts and each area; move or type the points and choose the crop.
+»@map Coordinates|Read, edit and export them (CSV, KML) in the country's system; in Romania, Stereo 70 with the RomGEO data.
+»@map Point here|In the field, a corner goes where you stand, with the GPS error beside it.
+»@parcel Folded cards|The parcel names are in a moving row; the terrain legend is a coloured line.
 »@parcel Fermier 3.0, phase 2|A new page with four tabs: Today, Journal, Production, History. Spraying, sowing and harvest are noted in 2-3 taps, with Undo after saving.
 »@parcel PDF with terrain|The parcel's PDF has a “Parcel terrain” section on top: the relief in colour, north, scale and the figures.
 »@parcel Map buttons|The scale and the Terrain legend are at the top right; Coordinates opens the corners.

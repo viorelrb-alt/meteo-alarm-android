@@ -1,5 +1,9 @@
-Pašreizējā versija: v.3.020.01 · 28.12.2026
+Pašreizējā versija: v.3.021 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Dalīšana pa visu ekrānu|Izvēlieties virzienu, daļu skaitu un platības; pārvietojiet vai ierakstiet punktus un izvēlieties kultūru.
+»@map Koordinātas|Lasāmas, rediģējamas un eksportējamas (CSV, KML) valsts sistēmā; Rumānijā Stereo 70 ar RomGEO datiem.
+»@map Punkts šeit|Laukā stūris tiek likts tur, kur stāvat, ar GPS kļūdu blakus.
+»@parcel Salocītas kartītes|Lauku nosaukumi ir kustīgā rindā; reljefa apzīmējumi ir krāsaina līnija.
 »@parcel Fermier 3.0, 2. posms|Jauna lapa ar četrām cilnēm: Šodien, Žurnāls, Raža, Vēsture. Miglošanu, sēšanu un ražas novākšanu atzīmē ar 2-3 pieskārieniem, pēc saglabāšanas – Atsaukt.
 »@parcel PDF ar reljefu|Lauka PDF augšā ir sadaļa „Lauka reljefs“: krāsains reljefs, ziemeļi, mērogs un skaitļi.
 »@parcel Kartes pogas|Mērogs un reljefa skaidrojums ir augšā pa labi; Koordinātas atver stūrus.

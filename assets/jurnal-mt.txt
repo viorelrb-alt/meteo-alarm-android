@@ -1,5 +1,9 @@
-Verżjoni attwali: v.3.020.01 · 28.12.2026
+Verżjoni attwali: v.3.021 · 28.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Qsim fuq l-iskrin kollu|Agħżel fit-tul jew fil-wisa’, kemm partijiet u kull erja; mexxi jew ikteb il-punti u agħżel l-uċuħ.
+»@map Koordinati|Aqrahom, editjahom u esportahom (CSV, KML) fis-sistema tal-pajjiż; fir-Rumanija Stereo 70 bid-dejta RomGEO.
+»@map Punt hawn|Fil-għalqa l-kantuniera titqiegħed fejn qiegħed, bl-iżball GPS ħdejha.
+»@parcel Karti mitwijin|L-ismijiet tar-raba’ jinsabu f’ringiela mexjin; il-leġġenda tat-terren hija linja kkulurita.
 »@parcel Fermier 3.0, fażi 2|Paġna ġdida b'erba' tabs: Illum, Ġurnal, Produzzjoni, Storja. Ir-raxx, iż-żrigħ u l-ħsad jitniżżlu f'2-3 tapes, b'Ikkanċella wara l-ħażna.
 »@parcel PDF bit-territorju|Il-PDF tal-appezzament għandu fuq nett it-taqsima „It-territorju tal-appezzament“: ir-rilievo bil-kulur, it-tramuntana, l-iskala u ċ-ċifri.
 »@parcel Buttuni tal-mappa|L-iskala u l-leġġenda huma fuq il-lemin; Koordinati jiftaħ il-kantunieri.

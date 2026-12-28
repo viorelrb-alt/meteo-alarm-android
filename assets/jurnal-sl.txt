@@ -1,5 +1,9 @@
-Trenutna različica: v.3.020.01 · 28.12.2026
+Trenutna različica: v.3.021 · 28.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Delitev na celem zaslonu|Izberete po dolžini ali širini, število delov in površine; premaknete ali vpišete točke in izberete kulturo.
+»@map Koordinate|Berejo, urejajo in izvozijo se (CSV, KML) v sistemu države; v Romuniji Stereo 70 s podatki RomGEO.
+»@map Točka tukaj|Na polju gre vogal tja, kjer stojite, z napako GPS ob njem.
+»@parcel Zložene kartice|Imena parcel so v premični vrsti; legenda terena je barvna črta.
 »@parcel Fermier 3.0, faza 2|Nova stran s štirimi zavihki: Danes, Dnevnik, Pridelek, Zgodovina. Škropljenje, setev in žetev zabeležite z 2-3 dotiki, po shranjevanju pa Razveljavi.
 »@parcel PDF s terenom|PDF parcele ima na vrhu razdelek »Teren parcele«: relief v barvi, sever, merilo in številke.
 »@parcel Gumbi zemljevida|Merilo in legenda terena sta zgoraj desno; Koordinate odprejo vogale.

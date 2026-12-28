@@ -1,5 +1,9 @@
-Nykyinen versio: v.3.020.01 · 28.12.2026
+Nykyinen versio: v.3.021 · 28.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Jako koko näytöllä|Valitse suunta, osien määrä ja kunkin ala; siirrä tai kirjoita pisteet ja valitse kasvi.
+»@map Koordinaatit|Lue, muokkaa ja vie (CSV, KML) maan järjestelmässä; Romaniassa Stereo 70 RomGEO-tiedoilla.
+»@map Piste tähän|Pellolla kulma tulee siihen, missä seisot, GPS-virhe vieressä.
+»@parcel Taitetut kortit|Lohkojen nimet ovat liikkuvassa rivissä; maaston selite on värillinen viiva.
 »@parcel Fermier 3.0, vaihe 2|Uusi sivu neljällä välilehdellä: Tänään, Päiväkirja, Tuotanto, Historia. Ruiskutus, kylvö ja sato kirjataan 2-3 napautuksella, tallennuksen jälkeen Kumoa.
 »@parcel PDF maastolla|Lohkon PDF:n alussa on osio ”Lohkon maasto”: väreillä näytetty maasto, pohjoinen, mittakaava ja luvut.
 »@parcel Kartan painikkeet|Mittakaava ja maaston selite ovat oikealla ylhäällä; Koordinaatit avaa kulmat.

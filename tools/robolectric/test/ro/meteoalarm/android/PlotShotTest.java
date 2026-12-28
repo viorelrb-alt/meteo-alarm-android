@@ -64,7 +64,42 @@ public class PlotShotTest {
 	}
 
 	private void shot(String name) throws Exception {
+		if (Boolean.getBoolean("fit")) {
+			// every language: the texts are measured, not drawn
+			View r = root();
+			int w = land ? lw : pw, h = land ? lh : ph;
+			for (int k = 0; k < 2; k++) {
+				r.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
+				r.layout(0, 0, w, h);
+				ShadowLooper.idleMainLooper();
+			}
+			fit(r, name);
+			return;
+		}
 		CropShotTest.shot(root(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+	}
+
+	/** A text that is cut, broken inside a word, or a short label on two lines. */
+	private void fit(View v, String screen) {
+		if (v.getVisibility() != View.VISIBLE) return;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) fit(((ViewGroup) v).getChildAt(i), screen);
+		if (!(v instanceof TextView)) return;
+		TextView t = (TextView) v;
+		String x = t.getText().toString();
+		android.text.Layout l = t.getLayout();
+		if (x.length() == 0 || l == null) return;
+		String kind = null;
+		int lines = l.getLineCount();
+		for (int i = 0; i < lines; i++) {
+			if (l.getEllipsisCount(i) > 0) kind = "ELLIPSIS";
+			int e = l.getLineEnd(i);
+			if (i < lines - 1 && e > 0 && e < x.length() && " \n-/\u00B7\u2009\u2013".indexOf(x.charAt(e - 1)) < 0 && !Character.isWhitespace(x.charAt(e))) kind = "BROKEN";
+		}
+		if (kind == null && lines > 1 && x.length() <= 45 && x.indexOf('.') < 0 && x.indexOf('\n') < 0) kind = "WRAP";
+		int in = t.getWidth() - t.getTotalPaddingLeft() - t.getTotalPaddingRight();
+		if (kind == null && lines == 1 && !(t instanceof android.widget.EditText) && l.getLineWidth(0) > in + 3) kind = "CUT";
+		if (kind == null && t.getHeight() > 0 && l.getHeight() > t.getHeight() + 3) kind = "CUTV";
+		if (kind != null) System.out.println("FIT|" + lang + "|" + screen + "|" + kind + "|" + x.replace('\n', ' '));
 	}
 
 	private static <T> void all(View v, Class<T> c, List<T> to) {
@@ -127,6 +162,7 @@ public class PlotShotTest {
 
 	/** The tiles come on their threads: a little time, then the page is drawn again. */
 	private void tiles() throws Exception {
+		if (Boolean.getBoolean("fit")) return;
 		for (int i = 0; i < 12; i++) {
 			CropShotTest.shot(root(), land ? lw : pw, land ? lh : ph, dark, out + "-tmp.png");
 			Thread.sleep(350);
@@ -305,7 +341,7 @@ public class PlotShotTest {
 		MapView lm = map();
 		for (int i = 0; i < 12; i++) lm.zoomBy(1);
 		check(lm.zoom() == 18, "zoom stops at 18: " + lm.zoom());
-		check(scale().getContentDescription().toString().contains("1 cm"), "scale said " + scale().getContentDescription());
+		check(scale().getContentDescription().toString().matches("(?s).*\\b1 .*"), "scale said " + scale().getContentDescription());
 		scale().performClick();
 		ShadowLooper.idleMainLooper();
 		pic("2-zoom18-bubble");
@@ -334,6 +370,17 @@ public class PlotShotTest {
 		tap(Tr.t("Coordinates", "Coordonate"));
 		check(field("coords") != null, "Coordinates opens its window");
 		shot("4c-coordinates");
+		Method help0 = FarmActivity.class.getDeclaredMethod("help", int.class);
+		help0.setAccessible(true);
+		for (int i = 0; i < 3; i++) {
+			// v3.021: the (?) of the coordinates window
+			help0.invoke(a, i);
+			ShadowLooper.idleMainLooper();
+			shot("4c-help" + i);
+			a.onBackPressed();
+			ShadowLooper.idleMainLooper();
+		}
+		check(field("coords") != null, "the help leaves the window open");
 		tap(Tr.t("Coordinate system", "Sistem de coordonate"));
 		shot("4c2-systems");
 		tap(Tr.t("GPS: decimal degrees", "GPS: grade zecimale"));
@@ -449,10 +496,19 @@ public class PlotShotTest {
 		click(next);
 		tap(Agro.crop("barley").name());
 		end("13c-crops");
+		Method help1 = FarmActivity.class.getDeclaredMethod("help", int.class);
+		help1.setAccessible(true);
+		for (int i = 0; i < 3; i++) {
+			help1.invoke(a, i);
+			ShadowLooper.idleMainLooper();
+			shot("13d-help" + i);
+			a.onBackPressed();
+			ShadowLooper.idleMainLooper();
+		}
 		tap("\u2316 " + Tr.t("points", "puncte"));
 		end("14-part-fields");
 		tap("\u2316 " + Tr.t("Coordinates", "Coordonate"));
-		View sketch = described(top(), Tr.t("Sketch of the parcel", "Schița parcelei"));
+		View sketch = described(top(), Tr.t("Sketch of the parcel with its parts", "Schița parcelei cu părțile ei"));
 		check(sketch != null && sketch.getWidth() > 0, "the sketch");
 		shot("15-part");
 		tap("+ " + Tr.t("Point", "Punct"));

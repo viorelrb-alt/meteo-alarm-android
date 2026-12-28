@@ -118,6 +118,7 @@ The same list is in the app: ⚙︎ › About › Sources and licences.
 | [GeoNames](https://geonames.org), [Wikidata](https://wikidata.org) | Checks of localities' positions | CC BY 4.0, CC0 |
 | [Natural Earth](https://naturalearthdata.com) | Countries, regions, capitals | Public domain |
 | [baza-de-date-localitati-romania](https://github.com/catalin87/baza-de-date-localitati-romania) | Localities of Romania | Unlicense |
+| [RomGEO grid 25.09](https://github.com/cartografie-ro/romgeo-grid) (ANCPI) | Stereo 70 coordinates, grid used unchanged ([licence](assets/geo/rom_grid3d_LICENSE.txt)) | CC BY-ND 4.0 |
 | Mapzen Terrain Tiles | Relief (full attribution in the app) | per data provider |
 | “Coloured weather icons collection”, titusurya ([magnific.com](https://magnific.com)) | Classic weather icons | free vectors |
 | Google Gemini | Glossy, Flat, Realistic, Atmospheric and Outline icons, adapted for the app | |

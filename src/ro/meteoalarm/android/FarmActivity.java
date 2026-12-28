@@ -2417,8 +2417,7 @@ public final class FarmActivity extends Activity {
 		boolean on = p.id == listPick;
 		TextView t = text(p.name, tab ? 17 : 15, true, on ? page : ink);
 		t.setSingleLine(true);
-		t.setEllipsize(android.text.TextUtils.TruncateAt.END);
-		t.setMaxWidth(px(tab ? 280 : 220));
+		// the whole name, however long: the row moves (Viorel: parcel names are never cut)
 		t.setGravity(Gravity.CENTER_VERTICAL);
 		GradientDrawable dot = new GradientDrawable();
 		dot.setShape(GradientDrawable.OVAL);

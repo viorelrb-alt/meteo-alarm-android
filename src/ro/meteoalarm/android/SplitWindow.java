@@ -1141,7 +1141,12 @@ final class SplitWindow {
 
 	private View crop(final Part p, final boolean next) {
 		LinearLayout r = k.row();
-		r.addView(k.text(next ? Tr.t("Next", "Urmează") : Tr.t("Now", "Acum"), 14.5f, k.ink, false), new LinearLayout.LayoutParams(k.px(86), -2));
+		TextView when = k.text(next ? Tr.t("Next", "Urmează") : Tr.t("Now", "Acum"), 14.5f, k.ink, false);
+		// large text: the word stays whole, the chip takes what is left
+		when.setSingleLine(true);
+		when.setMinWidth(k.px(86));
+		when.setPadding(0, 0, k.px(8), 0);
+		r.addView(when, new LinearLayout.LayoutParams(-2, -2));
 		String key = next ? p.sub.next : p.sub.crop;
 		int type = next ? p.sub.nextType : p.sub.ctype;
 		Agro.Crop c = key.length() == 0 ? null : Agro.crop(key) != null ? Agro.crop(key) : Agro.own(key, type);
@@ -1162,7 +1167,7 @@ final class SplitWindow {
 
 	private void pickCrop(final Part p, final boolean next) {
 		k.hideKeys(page.scrim);
-		sheet = k.new Sheet(page.scrim, "note", (next ? Tr.t("Next crop \u00B7 part ", "Cultura care urmează · partea ") : Tr.t("Crop \u00B7 part ", "Cultura · partea ")) + p.sub.code);
+		sheet = k.new Sheet(page.scrim, "note", (next ? Tr.t("Next", "Urmează") : Tr.t("Now", "Acum")) + " \u00B7 " + Tr.t("Part %s", "Partea %s").replace("%s", "" + p.sub.code));
 		sheet.compact = true;
 		LinearLayout c = k.col();
 		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));

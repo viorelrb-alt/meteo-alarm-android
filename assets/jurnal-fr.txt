@@ -1,5 +1,9 @@
-Version actuelle : v.3.020.01 · 28.12.2026
+Version actuelle : v.3.021 · 28.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Division en plein écran|Choisissez longueur ou largeur, le nombre de parts et chaque surface ; déplacez ou saisissez les points et la culture.
+»@map Coordonnées|Lisez, modifiez et exportez (CSV, KML) dans le système du pays ; en Roumanie, Stereo 70 avec les données RomGEO.
+»@map Point ici|Au champ, le coin se pose où vous êtes, avec l'erreur GPS à côté.
+»@parcel Fiches repliées|Les noms des parcelles défilent sur une rangée ; la légende du terrain est une ligne colorée.
 »@parcel Fermier 3.0, phase 2|Nouvelle page à quatre onglets : Aujourd'hui, Journal, Production, Historique. Traiter, semer et récolter se notent en 2-3 appuis, avec Annuler après l'enregistrement.
 »@parcel PDF avec le terrain|Le PDF de la parcelle a en haut la section « Terrain de la parcelle » : relief en couleur, nord, échelle et chiffres.
 »@parcel Boutons de la carte|L'échelle et la légende du terrain sont en haut à droite ; Coordonnées ouvre les angles.
