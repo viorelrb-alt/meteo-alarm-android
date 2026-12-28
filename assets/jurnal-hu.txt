@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.023.01 · 28.12.2026
+Jelenlegi verzió: v.3.023.02 · 28.12.2026
 » Röviden, mit hoz ez a verzió:
 »@help Új súgó|Teljes képernyőn, „Kezdje itt” füllel és „Mutasd” gombokkal, amelyek a megfelelő lépésnél nyitják a bemutatót.
 »@log Riasztások településenként|A napló mutatja, volt-e riasztás a település körzetében, vagy nem egyeznek a nevek.

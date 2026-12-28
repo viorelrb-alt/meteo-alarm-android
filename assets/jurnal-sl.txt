@@ -1,4 +1,4 @@
-Trenutna različica: v.3.023.01 · 28.12.2026
+Trenutna različica: v.3.023.02 · 28.12.2026
 » Na kratko, kaj prinaša ta različica:
 »@help Nova pomoč|Čez cel zaslon, z zavihkom »Začnite tukaj« in gumbi »Pokaži mi«, ki odprejo vodič na pravem koraku.
 »@log Opozorila po krajih|Dnevnik pokaže, ali je imelo območje kraja opozorilo ali se imena ne ujemajo.
