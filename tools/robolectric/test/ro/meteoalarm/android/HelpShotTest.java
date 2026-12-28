@@ -427,6 +427,27 @@ public class HelpShotTest {
 		}
 	}
 
+	/** The (?) of the window shown: a picture, a tap, and the explanation must open. */
+	private void asks(String which) throws Exception {
+		List<HelpButton> b = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, b);
+		HelpButton q = null;
+		for (HelpButton x : b) if (x.isShown() && x.getParent() instanceof android.widget.LinearLayout) q = x;
+		shot(which);
+		if (q == null) {
+			fail("no (?) in " + which);
+			return;
+		}
+		q.performClick();
+		settle(2);
+		android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
+		if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+		else {
+			System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
+			d.dismiss();
+		}
+	}
+
 	/** v2.356: Water & Soil by itself, then after 20 mm of irrigation, then turned: the estimated reserve grows and stays. */
 	private void water() throws Exception {
 		Fetcher.write(a, CropStore.logFile(7), ""); // the sizes before left their irrigation
@@ -578,6 +599,24 @@ public class HelpShotTest {
 			walk();
 			return;
 		}
+		if (mode.equals("asks")) {
+			// v3.023.03: the windows that got their (?): Earthquakes, Sources and the Log
+			call(a, "quakesPage", new Class<?>[0]);
+			settle(6);
+			asks("quakes");
+			call(a, "onBackPressed", new Class<?>[0]);
+			settle(4);
+			call(a, "sources", new Class<?>[0]);
+			settle(6);
+			asks("sources");
+			ActivityController<LogActivity> lc = Robolectric.buildActivity(LogActivity.class);
+			m.invoke(lc.get().getAssets(), System.getProperty("apk"));
+			Activity log = lc.create().visible().get();
+			top = (ViewGroup) ((ViewGroup) log.findViewById(android.R.id.content)).getChildAt(0);
+			settle(4);
+			asks("log");
+			return;
+		}
 		if (mode.equals("settings")) {
 			call(a, "onMenu", new Class<?>[0]);
 			settle(4);
@@ -667,7 +706,7 @@ public class HelpShotTest {
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;
 				try {
-					if (",town,parcel,mstats,meteo,nav,settings,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
+					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
 					else if (",places,select,search,widget,".contains("," + mode + ",")) other(mode);
 					else farm(mode, land == 1);
 				} catch (Throwable t) {
