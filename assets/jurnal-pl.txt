@@ -1,4 +1,4 @@
-Obecna wersja: v.3.023 · 28.12.2026
+Obecna wersja: v.3.023.01 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
 »@help Nowa pomoc|Na całym ekranie, z kartą „Zacznij tutaj” i przyciskami „Pokaż”, które otwierają samouczek na właściwym kroku.
 »@log Ostrzeżenia według miejscowości|Dziennik pokazuje, czy obszar miejscowości miał ostrzeżenie, czy nazwy się nie zgadzają.

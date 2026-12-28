@@ -1272,13 +1272,13 @@ Earthquake	Terremoto
 Edit parcel	Editar parcela
 Emergence	Emergencia
 Estimated stage	Fase estimada
-Evaporation	Evaporación
+Evaporation	Evapor.
 Evaporation (ET₀) 7 days	Evaporación (ET₀) 7 días
 Flowering	Floración
 Forage	Forrajes
 Frost	Helada
 Fruit set	Cuajado
-Fungal diseases	Enfermedades fúngicas
+Fungal diseases	Hongos
 GDD base 	Base GDD 
 GDD on the same date	GDD en la misma fecha
 GDD since 	GDD desde 
@@ -1428,7 +1428,7 @@ evaporation (ET₀)	evaporación (ET₀)
 firm ground	suelo firme
 forecast	previsión
 from GDD	según GDD
-fungal diseases	enfermedades fúngicas
+fungal diseases	Hongos
 fungi	hongos
 green zone = sowing threshold for 	zona verde = umbral de siembra para 
 gusts max 	ráfagas máx. 
@@ -2233,7 +2233,7 @@ Location, Notifications and Run in the background on one page, each with Allow.	
 On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	En la página Parcelas, el botón ⇄ de arriba: pasa tus localidades, favoritos, parcelas (con su historial de cultivos) y ajustes a otro dispositivo mediante un archivo.
 You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Puedes exportar los ajustes de la app (localidades, favoritos, parcelas y preferencias, todo lo que configuraste en un dispositivo) e importarlos fácilmente en un segundo dispositivo Android o al cambiar de teléfono: ⚙︎ › Parcelas › ⇄ Exportar / Importar.
 Area from the corners	Superf. de las esquinas
-Declared area	Superficie declarada
+Declared area	Superf. declarada
 ha, optional	ha, opcional
 Declared area, hectares	Superficie declarada, hectáreas
 The statistics use the declared area when there is one.	Las estadísticas usan la superficie declarada cuando la hay.
@@ -2244,7 +2244,7 @@ Put the parcel's corners on the map first.	Pon primero las esquinas de la parcel
 Join back	Unir de nuevo
 Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.	El cambio de cultivo o de fecha de siembra se anota en el historial de la parcela; los datos anteriores quedan allí.
 Crop · 	Cultivo · 
-Variety / hybrid	Variedad/híbrido
+Variety / hybrid	Variedad
 optional	opcional
 Harvest (set by you)	Cosecha (puesta por ti)
 Estimated harvest (from degree-days)	Cosecha estimada (por grados-día)

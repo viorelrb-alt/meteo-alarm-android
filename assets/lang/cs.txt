@@ -1208,7 +1208,7 @@ Flowering	Kvetení
 Forage	Pícniny
 Frost	Mráz
 Fruit set	Nasazení plodů
-Fungal diseases	Houbové choroby
+Fungal diseases	Houby
 GDD base 	Základ GDD 
 GDD on the same date	GDD ke stejnému datu
 GDD since 	GDD od 
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	výpar (ET₀)
 firm ground	únosná půda
 forecast	předpověď
 from GDD	podle GDD
-fungal diseases	houbové choroby
+fungal diseases	Houby
 fungi	houby
 green zone = sowing threshold for 	zelená zóna = práh setí pro: 
 gusts max 	nárazy max. 
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Sklizeno? ›
 + irrigation 	+ závlaha 
 Moved to the bin: 	Přesunuto do koše: 
 Back without changes	Zpět beze změn
-Split 	Rozdělit: 
+Split 	Dělit 
 Split points	Dělicí body
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Přetáhni bod podél okraje nebo zadej jeho souřadnice (✎). Barvy odpovídají typu plodiny každé dílčí parcely.
 Shares	Podíly

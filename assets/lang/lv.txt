@@ -469,7 +469,7 @@ Highest wind: 	Stiprākais vējš:
 Mean soil moisture (3–9 cm, estimated): 	Vidējais augsnes mitrums (3–9 cm, aplēse): 
 Source: Open-Meteo (open-meteo.com), weather models.	Avots: Open-Meteo (open-meteo.com), laikapstākļu modeļi.
 Soil moisture and soil temperature are estimates, not measurements.	Augsnes mitrums un augsnes temperatūra ir aplēses, nevis mērījumi.
-Farmer mode	Lauksaimnieka režīms
+Farmer mode	Zemnieka režīms
 Open-Meteo answers again: the farmer's data for 	Open-Meteo atkal atbild: lauksaimnieka dati vietai 
  have been downloaded.	 ir lejupielādēti.
 Farmer's data: Open-Meteo is not answering; you get a notification when they come	Lauksaimnieka dati: Open-Meteo neatbild; jūs saņemsiet paziņojumu, kad tie pienāks
@@ -577,7 +577,7 @@ Kept by the soil (3–9 cm layer): 	Augsnē palicis (slānis 3–9 cm):
 moisture 	mitrums 
 “Kept by the soil”: how much the water in the soil's 3–9 cm layer grew (or fell, with −); the rest ran off, evaporated or went deeper.	“Augsnē palicis”: par cik ūdens augsnes 3–9 cm slānī palielinājās (vai ar − samazinājās); pārējais notecēja, iztvaikoja vai nonāca dziļāk.
 The window also shows how much of this water the soil kept in its 3–9 cm layer, for the whole 24 hours and hour by hour.	Logs rāda arī, cik daudz no šī ūdens augsne aizturēja 3–9 cm slānī, visās 24 stundās un stundu pa stundai.
-FARMER MODE	LAUKSAIMNIEKA REŽĪMS
+FARMER MODE	ZEMNIEKA REŽĪMS
 The first item of ⚙︎ switches between the two modes; it names the other mode. In farmer mode the temperature and the icon stay the same, FARMER MODE shows under the top line, at the left, the hour boxes open details and the precipitation chart and the five days give way to a row of hourly rain boxes.	⚙︎ pirmais punkts pārslēdz starp abiem režīmiem; tas rāda otra režīma nosaukumu. Lauksaimnieka režīmā temperatūra un ikona paliek tādas pašas, zem augšējās līnijas pa kreisi redzams LAUKSAIMNIEKA REŽĪMS, stundu lodziņi atver sīkāku informāciju, un nokrišņu grafika un piecu dienu vietā ir stundu lietus lodziņu rinda.
 With the phone on its side, the details of every box open in the same large window on the right.	Kad tālrunis ir guļus, katra lodziņa sīkāka informācija atveras tajā pašā lielajā logā pa labi.
 WATER IN THE SOIL	ŪDENS AUGSNĒ
@@ -1202,7 +1202,7 @@ Earthquake	Zemestrīce
 Edit parcel	Rediģēt lauku
 Emergence	Sadīgšana
 Estimated stage	Aplēstā fāze
-Evaporation	Iztvaikošana
+Evaporation	Iztvaik.
 Evaporation (ET₀) 7 days	Iztvaikošana (ET₀) 7 dienas
 Flowering	Ziedēšana
 Forage	Lopbarības kultūras
@@ -1329,7 +1329,7 @@ Veraison	Ogu krāsošanās
 Vs. last year	Pret pērno
 Wait	Gaidīt
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Vērojiet lauku; apstrāde var būt nepieciešama, ja mitrums saglabājas.
-Water & Soil	Ūdens, augsne
+Water & Soil	Ūdens/augsne
 Water & Soil: 7 days of rain and evaporation (ET₀) and the balance; the chart of the past and the next 7 days; soil at 6 and 18 cm, surface moisture, machinery on the field.	Ūdens un augsne: 7 dienu lietus un iztvaikošana (ET₀) un bilance; pagātnes un nākamo 7 dienu grafiks; augsne 6 un 18 cm dziļumā, virsmas mitrums, tehnika uz lauka.
 Wet leaf	Slapja lapa
 Wet leaf hours	Slapjas lapas stundas
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Pašreizējā kultūra
  subparcels	 apakšlauki
 Record	Reģistrēt
-Irrigation	Apūdeņošana
+Irrigation	Laistīšana
 Measurement	Mērījums
 Treatment	Apstrāde
 Note	Piezīme
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Novākts? ›
 + irrigation 	+ apūdeņošana 
 Moved to the bin: 	Pārvietoti uz atkritni: 
 Back without changes	Atpakaļ bez izmaiņām
-Split 	Sadalīt: 
+Split 	Dalīt 
 Split points	Dalīšanas punkti
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Velc punktu gar malu vai ieraksti tā koordinātas (✎). Krāsas atbilst katra apakšlauka kultūras veidam.
 Shares	Daļas

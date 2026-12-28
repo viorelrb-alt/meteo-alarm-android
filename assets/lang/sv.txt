@@ -247,7 +247,7 @@ Dress warmly and limit time outdoors.	Klä dig varmt och var ute så lite som m�
 Do not light fires outdoors.	Tänd inte eld utomhus.
 H	TIM
 MOON	MÅNE
-HUMIDITY	LUFTFUKTIGHET
+HUMIDITY	FUKT
 AIR QUALITY	LUFT
 PRESSURE	LUFTTRYCK
 WIND	VIND

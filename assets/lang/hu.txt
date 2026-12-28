@@ -1208,7 +1208,7 @@ Flowering	Virágzás
 Forage	Takarmánynövények
 Frost	Fagy
 Fruit set	Terméskötődés
-Fungal diseases	Gombás betegségek
+Fungal diseases	Gombák
 GDD base 	GDD alap 
 GDD on the same date	GDD azonos napon
 GDD since 	GDD ettől: 
@@ -1358,7 +1358,7 @@ evaporation (ET₀)	párolgás (ET₀)
 firm ground	járható talaj
 forecast	előrejelzés
 from GDD	GDD alapján
-fungal diseases	gombás betegségek
+fungal diseases	Gombák
 fungi	gombák
 green zone = sowing threshold for 	zöld sáv = vetési küszöb: 
 gusts max 	lökések max. 
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Betakarítottál? ›
 + irrigation 	+ öntözés 
 Moved to the bin: 	Kukába helyezve: 
 Back without changes	Vissza módosítás nélkül
-Split 	Felosztás: 
+Split 	Oszt 
 Split points	Felosztó pontok
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Húzz egy pontot a szél mentén, vagy írd be a koordinátáit (✎). A színek az egyes részparcellák kultúratípusát követik.
 Shares	Arányok

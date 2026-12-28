@@ -1,4 +1,4 @@
-Versión actual: v.3.023 · 28.12.2026
+Versión actual: v.3.023.01 · 28.12.2026
 » En resumen, lo que trae esta versión:
 »@help Nueva ayuda|A pantalla completa, con la pestaña «Empieza aquí» y botones «Muéstrame» que abren el tutorial en el paso justo.
 »@log Avisos por localidad|El registro muestra si la zona de la localidad tenía un aviso o si los nombres no coinciden.

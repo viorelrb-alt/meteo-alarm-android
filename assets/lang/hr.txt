@@ -469,7 +469,7 @@ Highest wind: 	Najjači vjetar:
 Mean soil moisture (3–9 cm, estimated): 	Prosječna vlažnost tla (3–9 cm, procjena): 
 Source: Open-Meteo (open-meteo.com), weather models.	Izvor: Open-Meteo (open-meteo.com), vremenski modeli.
 Soil moisture and soil temperature are estimates, not measurements.	Vlažnost i temperatura tla su procjene, ne mjerenja.
-Farmer mode	Način poljoprivrednika
+Farmer mode	Poljoprivreda
 Open-Meteo answers again: the farmer's data for 	Open-Meteo ponovno odgovara: podaci za poljoprivrednike za 
  have been downloaded.	 su preuzeti.
 Farmer's data: Open-Meteo is not answering; you get a notification when they come	Podaci za poljoprivrednike: Open-Meteo ne odgovara; dobit ćeš obavijest kad stignu
@@ -577,7 +577,7 @@ Kept by the soil (3–9 cm layer): 	Zadržalo tlo (sloj 3–9 cm):
 moisture 	vlažnost 
 “Kept by the soil”: how much the water in the soil's 3–9 cm layer grew (or fell, with −); the rest ran off, evaporated or went deeper.	„Zadržalo tlo”: koliko je voda u sloju tla od 3–9 cm porasla (ili pala, s −); ostatak je otekao, isparilo ili otišao dublje.
 The window also shows how much of this water the soil kept in its 3–9 cm layer, for the whole 24 hours and hour by hour.	Prozor pokazuje i koliko je te vode tlo zadržalo u sloju od 3–9 cm, za sva 24 sata i sat po sat.
-FARMER MODE	NAČIN POLJOPRIVREDNIKA
+FARMER MODE	POLJOPRIVREDA
 The first item of ⚙︎ switches between the two modes; it names the other mode. In farmer mode the temperature and the icon stay the same, FARMER MODE shows under the top line, at the left, the hour boxes open details and the precipitation chart and the five days give way to a row of hourly rain boxes.	Prva stavka ⚙︎ prebacuje između dva načina; prikazuje drugi način. U načinu poljoprivrednika temperatura i ikona ostaju iste, ispod gornje crte, lijevo, piše NAČIN POLJOPRIVREDNIKA, satna polja otvaraju pojedinosti, a umjesto grafa oborina i pet dana dolazi red satnih polja kiše.
 With the phone on its side, the details of every box open in the same large window on the right.	Kad telefon leži, detalji svakog polja otvaraju se u istom velikom prozoru desno.
 WATER IN THE SOIL	VODA U TLU
@@ -1326,7 +1326,7 @@ Too much wind (drift).	Previše vjetra (zanošenje).
 Updated 	Ažurirano 
 Vegetables	Povrće
 Veraison	Šara
-Vs. last year	Vs prošle godine
+Vs. last year	Vs lani
 Wait	Čekaj
 Watch the parcel; a treatment may be needed if the wet spell lasts.	Prati parcelu; tretiranje može biti potrebno ako vlaga potraje.
 Water & Soil	Voda i tlo
@@ -1985,7 +1985,7 @@ Opens the list of towns; each has its own main screen, in the list's order (the 
 Current crop	Trenutačna kultura
  subparcels	 podparcele
 Record	Zabilježi
-Irrigation	Navodnjavanje
+Irrigation	Natapanje
 Measurement	Mjerenje
 Treatment	Tretman
 Note	Bilješka
@@ -2159,7 +2159,7 @@ Have you harvested? ›	Jesi li obrao? ›
 + irrigation 	+ navodnjavanje 
 Moved to the bin: 	Premješteno u koš: 
 Back without changes	Natrag bez promjena
-Split 	Podijeli: 
+Split 	Dijeli 
 Split points	Točke podjele
 Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.	Povuci točku uz rub ili upiši njezine koordinate (✎). Boje prate tip kulture svake podparcele.
 Shares	Udjeli
