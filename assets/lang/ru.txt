@@ -3244,3 +3244,10 @@ It downloads by itself when the internet is back.	Скачается сам, к�
 Terrain opens the relief of the saved outline.	«Рельеф» открывает рельеф сохранённого контура.
 The terrain shows the saved outline.	Рельеф показывает сохранённый контур.
 The mountain under the eye opens the parcel's terrain.	Гора под глазом открывает рельеф участка.
+View the parcels on the map	Посмотреть участки на карте
+Open the map and choose your first parcel	Открой карту и выбери свой первый участок
+Fold the map card	Свернуть карточку карты
+Unfold the map card	Развернуть карточку карты
+The map card	Карточка карты
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Рисунок участка открывает карту. Коснись белой линии или потяни её вверх, чтобы свернуть карточку в тонкую линию; коснись линии, чтобы развернуть. Без участков карточка остаётся открытой и запускает твой первый участок.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Участки, затем карточка карты или ＋. Поставь метку на поле и нажми «Сохранить». Затем выбери культуру и дату посева.

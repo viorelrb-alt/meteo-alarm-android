@@ -3244,3 +3244,10 @@ It downloads by itself when the internet is back.	İnternet geri gelince kendili
 Terrain opens the relief of the saved outline.	Arazi, kayıtlı sınırın kabartmasını açar.
 The terrain shows the saved outline.	Arazi kayıtlı sınırı gösterir.
 The mountain under the eye opens the parcel's terrain.	Gözün altındaki dağ parselin arazisini açar.
+View the parcels on the map	Parselleri haritada gör
+Open the map and choose your first parcel	Haritayı aç ve ilk parselini seç
+Fold the map card	Harita kartını katla
+Unfold the map card	Harita kartını aç
+The map card	Harita kartı
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Bir parselin çizimi haritayı açar. Beyaz çizgisine dokun veya yukarı sürükle; kart ince bir çizgiye katlanır, çizgiye dokununca açılır. Parsel yokken kart açık kalır ve ilk parselini başlatır.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parseller, sonra harita kartı veya ＋. İğneyi tarlaya koy ve Kaydet’e bas. Sonra ürünü ve ekim tarihini seç.

@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Het wordt vanzelf gedownload z
 Terrain opens the relief of the saved outline.	Terrein opent het reliëf van de opgeslagen omtrek.
 The terrain shows the saved outline.	Het terrein toont de opgeslagen omtrek.
 The mountain under the eye opens the parcel's terrain.	De berg onder het oog opent het terrein van het perceel.
+View the parcels on the map	Bekijk de percelen op de kaart
+Open the map and choose your first parcel	Open de kaart en kies je eerste perceel
+Fold the map card	Klap het kaartvak in
+Unfold the map card	Klap het kaartvak uit
+The map card	Het kaartvak
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	De tekening van een perceel opent de kaart. Tik op de witte lijn of sleep hem omhoog om de kaart tot een dunne lijn in te klappen; tik op de lijn om hem uit te klappen. Zonder percelen blijft de kaart open en start je eerste perceel.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Percelen, dan het kaartvak of ＋. Zet de speld op het veld en tik op Opslaan. Kies daarna het gewas en de zaaidatum.

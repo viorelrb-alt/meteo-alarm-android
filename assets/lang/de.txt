@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Es lädt sich von selbst, soba
 Terrain opens the relief of the saved outline.	Gelände öffnet das Relief des gespeicherten Umrisses.
 The terrain shows the saved outline.	Das Gelände zeigt den gespeicherten Umriss.
 The mountain under the eye opens the parcel's terrain.	Der Berg unter dem Auge öffnet das Gelände der Parzelle.
+View the parcels on the map	Parzellen auf der Karte ansehen
+Open the map and choose your first parcel	Karte öffnen und die erste Parzelle wählen
+Fold the map card	Kartenfeld einklappen
+Unfold the map card	Kartenfeld ausklappen
+The map card	Das Kartenfeld
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Die Zeichnung einer Parzelle öffnet die Karte. Tippe auf die weiße Linie oder ziehe sie nach oben, dann klappt die Karte zu einer dünnen Linie zusammen; tippe auf die Linie, um sie auszuklappen. Ohne Parzelle bleibt die Karte offen und startet deine erste Parzelle.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parzellen, dann das Kartenfeld oder ＋. Setze die Nadel aufs Feld und tippe auf Speichern. Dann wähle die Kultur und das Aussaatdatum.

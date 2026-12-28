@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.025.01 · 28.12.2026
+Trenutačna verzija: v.3.026 · 29.12.2026
 » Ukratko, što donosi ova verzija:
+»@map Kartica karte|U Parcelama kartica s crtežom parcele otvara kartu; sklapa se u tanku crtu.
 »@mountain Teren na karti|Gumb ispod oka otvara reljef parcele.
 »@mountain Gumb Teren|Iz okvira obrisa otvara reljef parcele.
 »@mountain Teren sam|Reljef parcele preuzima se sam, bez gumba; PDF izvještaj ga pričeka.

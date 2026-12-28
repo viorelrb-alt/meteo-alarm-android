@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.025.01 · 28.12.2026
+Jelenlegi verzió: v.3.026 · 29.12.2026
 » Röviden, mit hoz ez a verzió:
+»@map Térképkártya|A Parcellákban egy parcellarajzos kártya megnyitja a térképet; vékony vonallá csukódik.
 »@mountain Terep a térképen|A szem alatti gomb megnyitja a parcella domborzatát.
 »@mountain Terep gomb|A körvonal dobozából megnyitja a parcella domborzatát.
 »@mountain Terep magától|A parcella domborzata magától letöltődik, gomb nélkül; a PDF-jelentés megvárja.

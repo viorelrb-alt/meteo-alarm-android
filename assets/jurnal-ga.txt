@@ -1,5 +1,6 @@
-Leagan reatha: v.3.025.01 · 28.12.2026
+Leagan reatha: v.3.026 · 29.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@map Cárta léarscáile|In Páirceanna, osclaíonn cárta le líníocht de pháirc an léarscáil; fillteann sé ina líne tanaí.
 »@mountain Tír-raon ar an léarscáil|Osclaíonn an cnaipe faoin tsúil rilíf na páirce.
 »@mountain Cnaipe Tír-raon|Osclaíonn sé rilíf na páirce ó bhosca na himlíne.
 »@mountain Tír-raon uathoibríoch|Íoslódálann rilíf na páirce léi féin, gan chnaipe; fanann an tuarascáil PDF léi.

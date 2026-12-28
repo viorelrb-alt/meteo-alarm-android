@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Ne latautuvat itsestään, kun
 Terrain opens the relief of the saved outline.	Maasto avaa tallennetun rajan korkeustiedot.
 The terrain shows the saved outline.	Maasto näyttää tallennetun rajan.
 The mountain under the eye opens the parcel's terrain.	Vuori silmän alla avaa lohkon maaston.
+View the parcels on the map	Katso lohkot kartalta
+Open the map and choose your first parcel	Avaa kartta ja valitse ensimmäinen lohkosi
+Fold the map card	Taita karttakortti kiinni
+Unfold the map card	Avaa karttakortti
+The map card	Karttakortti
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Lohkon piirros avaa kartan. Napauta sen valkoista viivaa tai vedä sitä ylös, niin kortti taittuu ohueksi viivaksi; napauta viivaa avataksesi sen. Ilman lohkoja kortti pysyy auki ja aloittaa ensimmäisen lohkosi.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Lohkot, sitten karttakortti tai ＋. Aseta nuppineula pellolle ja paina Tallenna. Valitse sitten kasvi ja kylvöpäivä.

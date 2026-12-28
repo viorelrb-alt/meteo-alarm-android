@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Den laddas ner av sig själv n
 Terrain opens the relief of the saved outline.	Terräng öppnar reliefen för den sparade konturen.
 The terrain shows the saved outline.	Terrängen visar den sparade konturen.
 The mountain under the eye opens the parcel's terrain.	Berget under ögat öppnar skiftets terräng.
+View the parcels on the map	Se skiftena på kartan
+Open the map and choose your first parcel	Öppna kartan och välj ditt första skifte
+Fold the map card	Fäll ihop kartkortet
+Unfold the map card	Fäll ut kartkortet
+The map card	Kartkortet
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Teckningen av ett skifte öppnar kartan. Tryck på den vita linjen eller dra den uppåt så fälls kortet ihop till en tunn linje; tryck på linjen för att fälla ut det. Utan skiften förblir kortet öppet och startar ditt första skifte.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Skiften, sedan kartkortet eller ＋. Sätt nålen på fältet och tryck Spara. Välj sedan gröda och sådatum.

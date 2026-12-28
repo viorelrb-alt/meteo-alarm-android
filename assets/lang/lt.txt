@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Atsisiųs pats, kai grįš int
 Terrain opens the relief of the saved outline.	Reljefas atveria įrašyto kontūro reljefą.
 The terrain shows the saved outline.	Reljefas rodo įrašytą kontūrą.
 The mountain under the eye opens the parcel's terrain.	Kalnas po akimi atveria sklypo reljefą.
+View the parcels on the map	Žiūrėti laukus žemėlapyje
+Open the map and choose your first parcel	Atidaryk žemėlapį ir pasirink savo pirmąjį lauką
+Fold the map card	Sulenkti žemėlapio kortelę
+Unfold the map card	Išlankstyti žemėlapio kortelę
+The map card	Žemėlapio kortelė
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Lauko piešinys atidaro žemėlapį. Palieski baltą liniją arba patempk ją aukštyn, kad kortelė susilankstytų į ploną liniją; palietęs liniją ją išlanksti. Be laukų kortelė lieka atidaryta ir pradeda tavo pirmąjį lauką.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Laukai, tada žemėlapio kortelė arba ＋. Padėk smeigtuką ant lauko ir spausk Išsaugoti. Tada pasirink kultūrą ir sėjos datą.

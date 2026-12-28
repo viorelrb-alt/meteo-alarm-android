@@ -1,5 +1,6 @@
-Trenutna različica: v.3.025.01 · 28.12.2026
+Trenutna različica: v.3.026 · 29.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@map Kartica zemljevida|V Parcelah kartica z risbo parcele odpre zemljevid; strne se v tanko črto.
 »@mountain Teren na zemljevidu|Gumb pod očesom odpre relief parcele.
 »@mountain Gumb Teren|Iz okvirja obrisa odpre relief parcele.
 »@mountain Teren sam|Relief parcele se prenese sam, brez gumba; poročilo PDF nanj počaka.

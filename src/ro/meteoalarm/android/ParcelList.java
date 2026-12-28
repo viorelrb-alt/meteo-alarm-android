@@ -246,7 +246,37 @@ final class ParcelList {
 			dc.addView(Tour.mark(demoCard(), "f3card"), dl);
 			inner.addView(dc, k.lp(-1, -2, 4));
 		}
+		// v3.026 (Viorel 28.12): the card that invites to the map, as large as a parcel's card; folded it is a thin line.
+		if (!select) {
+			final boolean none = list.isEmpty();
+			final Runnable go = new Runnable() {
+				public void run() {
+					if (none) host.add();
+					else host.map();
+				}
+			};
+			if (!none && ParcelMapCard.folded(act)) {
+				FrameLayout lf = new FrameLayout(act);
+				lf.addView(Tour.mark(ParcelMapCard.line(act, k, go, new Runnable() {
+					public void run() {
+						ParcelMapCard.fold(act, false);
+						show();
+					}
+				}), "mapcard"), new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
+				lf.setPadding(0, 0, 0, k.px(12));
+				inner.addView(lf, k.lp(-1, -2, 4));
+			} else {
+				rows.lead = 1;
+				rows.addView(Tour.mark(ParcelMapCard.open(act, k, none, go, new Runnable() {
+					public void run() {
+						ParcelMapCard.fold(act, true);
+						show();
+					}
+				}), "mapcard"));
+			}
+		}
 		FrameLayout centre = new FrameLayout(act);
+		if (list.isEmpty()) centre.setPadding(0, 0, 0, k.px(12));
 		centre.addView(rows, new FrameLayout.LayoutParams(Math.min(Tour.pageW(act) - k.px(32), maxW), -2, Gravity.CENTER_HORIZONTAL));
 		inner.addView(centre);
 		for (int i = 0; i < list.size(); i++) rows.addView(i == 0 ? Tour.mark(new Row(i), "row") : new Row(i));
@@ -349,12 +379,12 @@ final class ParcelList {
 		if (from == to || to < 0 || to >= list.size()) return;
 		Parcels.Parcel p = list.remove(from);
 		list.add(to, p);
-		View v = rows.getChildAt(from);
-		rows.removeViewAt(from);
-		rows.addView(v, to);
-		for (int i = 0; i < rows.getChildCount(); i++) {
+		View v = rows.getChildAt(from + rows.lead);
+		rows.removeViewAt(from + rows.lead);
+		rows.addView(v, to + rows.lead);
+		for (int i = rows.lead; i < rows.getChildCount(); i++) {
 			Row r = (Row) rows.getChildAt(i);
-			r.idx = i;
+			r.idx = i - rows.lead;
 		}
 		rows.settle();
 	}
@@ -455,6 +485,8 @@ final class ParcelList {
 	/** v2.290: the cards in COLS columns (1 in portrait, 2 in landscape), rows as high as their tallest card. */
 	private static final class Grid extends android.view.ViewGroup {
 		final int cols, gap;
+		/** v3.026: the first LEAD children are not parcels (the map card). */
+		int lead;
 		private int[] lefts = new int[0], tops = new int[0], widths = new int[0], heights = new int[0];
 
 		Grid(android.content.Context c, int cols, int gap) {
@@ -524,7 +556,7 @@ final class ParcelList {
 		/** The index of the cell under the point (grid coordinates), or -1. */
 		int cellAt(float x, float y) {
 			for (int i = 0; i < getChildCount(); i++)
-				if (x >= lefts[i] && x < lefts[i] + widths[i] && y >= tops[i] && y < tops[i] + heights[i] + gap) return i;
+				if (x >= lefts[i] && x < lefts[i] + widths[i] && y >= tops[i] && y < tops[i] + heights[i] + gap) return i - lead;
 			return -1;
 		}
 	}

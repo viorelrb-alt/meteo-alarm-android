@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Jitniżżel waħdu meta jerġa
 Terrain opens the relief of the saved outline.	Terren jiftaħ ir-riljiev tal-kontorn salvat.
 The terrain shows the saved outline.	It-terren juri l-kontorn salvat.
 The mountain under the eye opens the parcel's terrain.	Il-muntanja taħt l-għajn tiftaħ it-terren tar-raba’.
+View the parcels on the map	Ara l-għelieqi fuq il-mappa
+Open the map and choose your first parcel	Iftaħ il-mappa u agħżel l-ewwel għalqa tiegħek
+Fold the map card	Għalaq il-karta tal-mappa
+Unfold the map card	Iftaħ il-karta tal-mappa
+The map card	Il-karta tal-mappa
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Id-disinn ta’ għalqa jiftaħ il-mappa. Applika fuq il-linja bajda jew iġbidha 'l fuq biex il-karta tinġema’ f’linja rqiqa; applika fuq il-linja biex tiftaħha. Mingħajr għelieqi l-karta tibqa’ miftuħa u tibda l-ewwel għalqa tiegħek.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Għelieqi, imbagħad il-karta tal-mappa jew ＋. Poġġi l-labra fuq l-għalqa u agħfas Issejvja. Imbagħad agħżel il-għelejjel u d-data taż-żrigħ.

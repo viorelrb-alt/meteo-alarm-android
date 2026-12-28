@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Pobierze się sama, gdy wróci
 Terrain opens the relief of the saved outline.	Teren otwiera rzeźbę zapisanego obrysu.
 The terrain shows the saved outline.	Teren pokazuje zapisany obrys.
 The mountain under the eye opens the parcel's terrain.	Góra pod okiem otwiera teren działki.
+View the parcels on the map	Zobacz działki na mapie
+Open the map and choose your first parcel	Otwórz mapę i wybierz swoją pierwszą działkę
+Fold the map card	Zwiń kartę mapy
+Unfold the map card	Rozwiń kartę mapy
+The map card	Karta mapy
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Rysunek działki otwiera mapę. Dotknij jej białej linii lub przeciągnij ją w górę, by zwinąć kartę do cienkiej linii; dotknij linii, by ją rozwinąć. Bez działek karta zostaje otwarta i rozpoczyna twoją pierwszą działkę.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Działki, potem karta mapy lub ＋. Ustaw pinezkę na polu i naciśnij Zapisz. Potem wybierz uprawę i datę siewu.

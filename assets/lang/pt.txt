@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	É descarregado sozinho quando
 Terrain opens the relief of the saved outline.	Terreno abre o relevo do contorno guardado.
 The terrain shows the saved outline.	O terreno mostra o contorno guardado.
 The mountain under the eye opens the parcel's terrain.	A montanha por baixo do olho abre o terreno da parcela.
+View the parcels on the map	Ver as parcelas no mapa
+Open the map and choose your first parcel	Abre o mapa e escolhe a tua primeira parcela
+Fold the map card	Recolher o cartão do mapa
+Unfold the map card	Expandir o cartão do mapa
+The map card	O cartão do mapa
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	O desenho de uma parcela abre o mapa. Toca na linha branca ou arrasta-a para cima para recolher o cartão numa linha fina; toca na linha para o expandir. Sem parcelas, o cartão fica aberto e inicia a tua primeira parcela.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcelas, depois o cartão do mapa ou ＋. Põe o alfinete no campo e carrega em Guardar. Depois escolhe a cultura e a data de sementeira.

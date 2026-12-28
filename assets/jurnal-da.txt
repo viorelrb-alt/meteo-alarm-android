@@ -1,5 +1,6 @@
-Nuværende version: v.3.025.01 · 28.12.2026
+Nuværende version: v.3.026 · 29.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@map Kortfelt|I Marker åbner et kort med en tegning af en mark kortet; det foldes sammen til en tynd linje.
 »@mountain Terræn på kortet|Knappen under øjet åbner markens relief.
 »@mountain Knappen Terræn|Fra omridsets boks åbner den markens relief.
 »@mountain Terræn af sig selv|Markens relief hentes selv, uden knap; PDF-rapporten venter på det.

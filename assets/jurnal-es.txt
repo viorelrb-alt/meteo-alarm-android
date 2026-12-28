@@ -1,5 +1,6 @@
-Versión actual: v.3.025.01 · 28.12.2026
+Versión actual: v.3.026 · 29.12.2026
 » En resumen, lo que trae esta versión:
+»@map Tarjeta del mapa|En Parcelas, una tarjeta con el dibujo de una parcela abre el mapa; se pliega en una línea fina.
 »@mountain Terreno en el mapa|El botón bajo el ojo abre el relieve de la parcela.
 »@mountain Botón Terreno|Desde el recuadro del contorno abre el relieve de la parcela.
 »@mountain Terreno automático|El relieve de la parcela se descarga solo, sin botón; el informe PDF lo espera.

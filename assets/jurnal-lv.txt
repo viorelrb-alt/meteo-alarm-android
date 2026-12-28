@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.025.01 · 28.12.2026
+Pašreizējā versija: v.3.026 · 29.12.2026
 » Īsumā, ko sniedz šī versija:
+»@map Kartes karte|Laukos karte ar lauka zīmējumu atver karti; tā salokās plānā līnijā.
 »@mountain Reljefs kartē|Poga zem acs atver lauka reljefu.
 »@mountain Poga Reljefs|No kontūras lodziņa atver lauka reljefu.
 »@mountain Reljefs pats|Lauka reljefs lejupielādējas pats, bez pogas; PDF atskaite to sagaida.

@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Magától letöltődik, amint 
 Terrain opens the relief of the saved outline.	A Terep a mentett körvonal domborzatát nyitja meg.
 The terrain shows the saved outline.	A terep a mentett körvonalat mutatja.
 The mountain under the eye opens the parcel's terrain.	A szem alatti hegy megnyitja a parcella terepét.
+View the parcels on the map	Parcellák megtekintése a térképen
+Open the map and choose your first parcel	Nyisd meg a térképet és válaszd ki az első parcellád
+Fold the map card	Térképkártya összecsukása
+Unfold the map card	Térképkártya kinyitása
+The map card	A térképkártya
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	A parcella rajza megnyitja a térképet. Koppints a fehér vonalra, vagy húzd felfelé: a kártya vékony vonallá csukódik; a vonalra koppintva kinyitod. Parcella nélkül a kártya nyitva marad, és elindítja az első parcellád.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcellák, majd a térképkártya vagy a ＋. Tedd a tűt a földre, és nyomd meg a Mentés gombot. Aztán válaszd ki a kultúrát és a vetés dátumát.
