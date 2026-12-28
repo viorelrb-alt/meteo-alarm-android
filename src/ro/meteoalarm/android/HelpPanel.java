@@ -802,6 +802,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		cards.clear();
 		brief = key = null;
 		fold = null;
+		group = null;
 		sections.clear();
 		tabViews.clear();
 		boxes.clear();
@@ -820,6 +821,20 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		ts = TextSize.get(getContext());
 		TextSize.apply(title, ts);
 	}
+
+	/** The sections that follow, until the next group, share one tab NAME. */
+	void group(String name) {
+		group = new LinearLayout(getContext());
+		group.setOrientation(LinearLayout.VERTICAL);
+		list.addView(group);
+		box = null;
+		pair = null;
+		tab(name, group);
+		tabsScroll.setVisibility(!side && tabViews.size() >= 3 ? VISIBLE : GONE);
+	}
+
+	/** The open group (null: every section has its own tab). */
+	private LinearLayout group;
 
 	/** A section title. */
 	void section(String text) {
@@ -846,7 +861,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		box.setOrientation(LinearLayout.VERTICAL);
 		box.setPadding((int) (4 * dp), 0, (int) (4 * dp), (int) (4 * dp));
 		pair = null;
-		list.addView(box);
+		(group != null ? group : list).addView(box);
 		box.addView(t);
 		sections.add(t);
 		if (two) {
@@ -854,8 +869,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			list.removeCallbacks(sameSize);
 			list.post(sameSize);
 		}
-		tab(text, box);
-		tabsScroll.setVisibility(!side && sections.size() >= 3 ? VISIBLE : GONE);
+		if (group == null) tab(text, box);
+		tabsScroll.setVisibility(!side && tabViews.size() >= 3 ? VISIBLE : GONE);
 	}
 
 	/** v2.108 (Viorel): a row with a round ↻ button and WHAT (when the list was last updated). */
