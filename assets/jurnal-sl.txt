@@ -1,5 +1,6 @@
-Trenutna različica: v.3.022 · 28.12.2026
+Trenutna različica: v.3.023 · 28.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@help Nova pomoč|Čez cel zaslon, z zavihkom »Začnite tukaj« in gumbi »Pokaži mi«, ki odprejo vodič na pravem koraku.
 »@log Opozorila po krajih|Dnevnik pokaže, ali je imelo območje kraja opozorilo ali se imena ne ujemajo.
 »@parcel Delitev na celem zaslonu|Izberete po dolžini ali širini, število delov in površine; premaknete ali vpišete točke in izberete kulturo.
 »@map Koordinate|Berejo, urejajo in izvozijo se (CSV, KML) v sistemu države; v Romuniji Stereo 70 s podatki RomGEO.

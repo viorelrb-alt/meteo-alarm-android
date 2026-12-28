@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.022 · 28.12.2026
+Aktuelle Version: v.3.023 · 28.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@help Neue Hilfe|Über den ganzen Bildschirm, mit dem Reiter „Start“ und Tasten „Zeig es mir“, die das Tutorial am richtigen Schritt öffnen.
 »@log Warnungen je Ort|Das Protokoll zeigt, ob das Gebiet eines Ortes eine Warnung hatte oder die Namen nicht passen.
 »@parcel Teilen auf dem ganzen Bildschirm|Längs oder quer, Zahl der Teile und jede Fläche wählen; Punkte verschieben oder eintippen und die Kultur wählen.
 »@map Koordinaten|Lesen, bearbeiten und exportieren (CSV, KML) im System des Landes; in Rumänien Stereo 70 mit RomGEO-Daten.

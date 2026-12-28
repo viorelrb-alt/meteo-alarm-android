@@ -37,6 +37,7 @@ final class AutoScroll implements Runnable, View.OnTouchListener {
 	public void run() {
 		if (!hs.isAttachedToWindow()) return;
 		hs.postDelayed(this, STEP);
+		if (Boolean.FALSE.equals(hs.getTag())) return; // v3.023: Help's tabs stay put
 		if (!hs.isShown() || SystemClock.uptimeMillis() - touched < PAUSE) return;
 		int n = row.getChildCount(), room = hs.getWidth(), full = row.getWidth();
 		if (n < 2 || full <= room) return;

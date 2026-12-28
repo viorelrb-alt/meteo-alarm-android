@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Faoin sceitse, roghnaigh do gach cuid an barr anois agus an chéad cheann eile. Is féidir cuid a scriosadh: roinneann tú arís an t-achar saor nó an píosa iomlán; fanann an stair leis an bpíosa. Coinníonn Sábháil an roinnt.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Cuir na pointí in eagar: clóscríobh figiúirí gach cúinne, cuir pointe leis nó scrios ceann. Tugtar rabhadh duit má tá an chuma ar an dá uimhir go bhfuil siad malartaithe nó má tá pointe i bhfad ón bpíosa. Cuireann Sábháil an imlíne ansin.
 Stereo 70 coordinates: the official grid, used unchanged.	Comhordanáidí Stereo 70: an ghreille oifigiúil, gan athrú.
+Start here	Tosaigh anseo
+Learn on screen	Foghlaim ar an scáileán
+The screen, the settings, the widgets.	An scáileán, na socruithe, na giuirléidí.
+Parcels, spraying, statistics.	Páirceanna, spraeáil, staitisticí.
+For emergencies only.	Do chásanna práinne amháin.
+A simulation with made-up data. Nothing is saved.	Insamhladh le sonraí cumtha. Ní shábháiltear faic.
+What do you want to do?	Cad ba mhaith leat a dhéanamh?
+Open the list of towns and search for it.	Oscail liosta na mbailte agus cuardaigh é.
+How do I add a town?	Conas baile a chur leis?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Osclaíonn an cnaipe le tithe an liosta. Osclaíonn an ghloine an léarscáil le cuardach: scríobh an t-ainm agus brúigh Cuir leis.
+Turn Notifications on in the settings.	Cuir Fógraí ar siúl sna socruithe.
+How do I get warnings?	Conas rabhaidh a fháil?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Foláirimh agus iompar › Fógraí. Chun go dtiocfaidh siad agus an aip dúnta, tabhair na ceadanna: ⚙︎ › Ceadanna.
+Hold the phone's home screen and choose Widgets.	Coinnigh an scáileán baile agus roghnaigh Giuirléidí.
+How do I put the widget on the screen?	Conas an ghiuirléid a chur ar an scáileán?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Coinnigh an scáileán baile › Giuirléidí › Meteo Alarm. Tarraing í san áit is mian leat; tarraing na ciumhaiseanna chun an leagan a athrú.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Cuir Mód feirmeora ar siúl, ansin brúigh ＋ ar leathanach na bPáirceanna.
+How do I add a parcel?	Conas páirc a chur leis?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Páirceanna, ansin ＋. Cuir an biorán ar an ngort agus brúigh Sábháil. Ansin roghnaigh an barr agus dáta an chuir.
+Open the parcel and choose Treatment.	Oscail an pháirc agus roghnaigh Cóireáil.
+How do I record a spraying?	Conas spraeáil a bhreacadh síos?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	I staitisticí na páirce, faoi Taifead, brúigh Cóireáil: an táirge, an cineál agus an dáileog.
+Check the internet, then pull the page down.	Seiceáil an t-idirlíon, ansin tarraing an leathanach síos.
+What if it does not update?	Cad a dhéanfaidh mé mura nuashonraíonn sé?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Mura nuashonraíonn sé fós: ⚙︎ › Ceadanna › Rith sa chúlra › Ceadaigh. Ansin lorg leagan nua: ⚙︎ › Nuashonraigh.
+Miles and °F for towns in the US.	Mílte agus °F do bhailte SAM.
+Official US warnings, coloured by how serious they are.	Rabhaidh oifigiúla SAM, daite de réir déine.
+The clock shows the town's own time.	Taispeánann an clog am an bhaile féin.
+The weather now is on top. Slide the page up to see more.	Tá an aimsir anois ag an mbarr. Sleamhnaigh suas chun tuilleadh a fheiceáil.
+Towns, location, brightness and theme.	Bailte, suíomh, gile agus téama.
+A tap on it downloads the weather again.	Íoslódálann tapáil an aimsir arís.
+The next days, with their weather.	Na chéad laethanta eile agus a n-aimsir.
+Sun, UV, wind and more. A tap explains a box.	Grian, UV, gaoth agus eile. Míníonn tapáil bosca.
+The two best daylight hours to go out.	An dá uair sholais is fearr le dul amach.
+A tap shows the rain hour by hour.	Taispeánann tapáil an bháisteach uair ar uair.
+Slide a row with your finger to see the rest.	Sleamhnaigh ró le do mhéar chun an chuid eile a fheiceáil.
+Pull the page down to refresh the weather.	Tarraing an leathanach síos chun an aimsir a athnuachan.
+A round button shows its name when tapped.	Taispeánann cnaipe cruinn a ainm nuair a thapáiltear é.
+The icons move for a few seconds, then stay still.	Bogann na deilbhíní ar feadh tamaill, ansin fanann siad.
+It points where the wind is blowing.	Díríonn sé san áit a bhfuil an ghaoth ag séideadh.
+Shows if you have Wi-Fi or mobile data.	Taispeánann sé an bhfuil Wi-Fi nó sonraí móibíleacha agat.
+The clock and the date sit next to the camera.	Tá an clog agus an dáta in aice an cheamara.
+The Aa button makes the text larger or smaller.	Méadaíonn nó laghdaíonn an cnaipe Aa an téacs.
+With the screen off, the app closes by itself.	Leis an scáileán múchta, dúnann an aip léi féin.
+The button with houses opens your towns.	Osclaíonn an cnaipe le tithe do bhailte.
+Add, order, rename or delete your towns.	Cuir leis, ordaigh, athainmnigh nó scrios bailte.
+Choose the country, then write the town's name.	Roghnaigh an tír, ansin scríobh ainm an bhaile.
+Keep a town's map on the phone, for when there is no internet.	Coinnigh léarscáil baile ar an bhfón, don am gan idirlíon.
+Your own towns stay until you delete them.	Fanann do bhailte féin go scriosann tú iad.
+Download a country's towns before a trip.	Íoslódáil bailte tíre roimh thuras.
+The same towns, also at the top of the settings.	Na bailte céanna, ag barr na socruithe freisin.
+Slide sideways to go to the next town.	Svaidhpeáil ar leataobh chun an chéad bhaile eile.
+It looks for your position once.	Cuardaíonn sé do shuíomh uair amháin.
+When on, the weather follows you.	Nuair atá sé ar siúl, leanann an aimsir thú.
+The same switch, in the settings.	An lasc chéanna, sna socruithe.
+One tab for your town and one for each parcel.	Cluaisín don bhaile agus ceann do gach páirc.
+A map with clouds, temperatures or rain.	Léarscáil le scamaill, teochtaí nó báisteach.
+Move it with one finger, zoom with two.	Bog le méar amháin í, zúmáil le dhá cheann.
+The other maps work the same way.	Oibríonn na léarscáileanna eile ar an gcaoi chéanna.
+The warnings are under the town. A tap shows details.	Tá na rabhaidh faoin mbaile. Taispeánann tapáil sonraí.
+Blue boxes about frost, fog or wind. They are not official.	Boscaí gorma faoi shioc, ceo nó gaoth. Níl siad oifigiúil.
+It appears when there was an earthquake in the last day.	Feictear é nuair a bhí crith talún le lá anuas.
+On a day with an earthquake, it opens the list.	Lá a mbíonn crith talún, osclaíonn sé an liosta.
+The list stays saved, even without internet.	Fanann an liosta sábháilte, fiú gan idirlíon.
+A tap on an earthquake shows the map and details.	Taispeánann tapáil ar chrith an léarscáil agus sonraí.
+Recent earthquakes around you, with notifications.	Critheanna talún le déanaí i do thimpeall, le fógraí.
+Notifications about tornado warnings for your town.	Fógraí faoi rabhaidh tornádó do do bhaile.
+Rain, snow, warnings and earthquakes, on your phone.	Báisteach, sneachta, rabhaidh agus critheanna ar d'fhón.
+A quiet notice in the morning, with the day's weather.	Fógra ciúin ar maidin le haimsir an lae.
+The permissions the app needs, on one page.	Ceadanna na haipe ar leathanach amháin.
+A help for emergencies: your position and the way back.	Cabhair i gcás práinne: do shuíomh agus an bealach ar ais.
+A large compass with the nearest towns.	Compás mór leis na bailte is gaire.
+It adds parcels and farm data. Turn it on in the settings.	Cuireann sé páirceanna agus sonraí feirme leis. Cuir ar siúl sna socruithe.
+It says if this is a good time to spray.	Deir sé an am maith é le spraeáil.
+The weather, soil and risks of one parcel.	Aimsir, ithir agus rioscaí páirce amháin.
+A tap shows the hour's details.	Taispeánann tapáil sonraí na huaire.
+An estimate of the water held in the soil.	Meastachán ar an uisce atá san ithir.
+Spraying, water, storms and degree days.	Spraeáil, uisce, stoirmeacha agus céimlaethanta.
+Extra official data for US towns.	Sonraí oifigiúla breise do bhailte SAM.
+All your parcels. ＋ adds a new one.	Do pháirceanna go léir. Cuireann ＋ ceann nua leis.
+The crop, its stage and what you did on the field.	An barr, a chéim agus do chuid oibre sa ghort.
+One parcel with up to four crops.	Páirc amháin le suas le ceithre bharr.
+When the crop is ripe, the app asks you.	Nuair atá an barr aibí, fiafraíonn an aip díot.
+Your parcels on the map: add, edit, delete.	Do pháirceanna ar an léarscáil: cuir leis, athraigh, scrios.
+Choose satellite or map and one weather layer.	Roghnaigh satailít nó léarscáil agus sraith aimsire amháin.
+A deleted parcel can be brought back for 15 days.	Is féidir páirc scriosta a thabhairt ar ais ar feadh 15 lá.
+Small windows with explanations. X closes them.	Fuinneoga beaga le mínithe. Dúnann X iad.
+A picture of the slopes around the parcel.	Pictiúr de na fánaí timpeall na páirce.
+Shows how long a distance on the map is.	Taispeánann sé fad achair ar an léarscáil.
+Draw the parcel's outline and split it.	Tarraing imlíne na páirce agus roinn í.
+The blue dot shows where you are.	Taispeánann an ponc gorm cá bhfuil tú.
+Charts for each parcel, on four tabs.	Cairteacha gach páirce, ar cheithre chluaisín.
+The bell on a parcel turns its notices on.	Cuireann clog na páirce a cuid fógraí ar siúl.
+Notices about disease risk and the wait before harvest.	Fógraí faoi riosca galair agus an fanacht roimh bhaint.
+The soil data are estimates, not measurements.	Meastacháin iad sonraí na hithreach, ní tomhais.
+Choose the colours of the app.	Roghnaigh dathanna na haipe.
+Choose how the weather icons look.	Roghnaigh cuma na ndeilbhíní aimsire.
+New farm functions, still being worked on.	Feidhmeanna nua feirme, á bhforbairt fós.
+Switches between light and dark.	Athraíonn idir geal agus dorcha.
+The theme follows the light around you.	Leanann an téama an solas timpeall ort.
+A bar that makes the screen brighter or dimmer.	Barra a ghealaíonn nó a dhorchaíonn an scáileán.
+Slide up or down on the left edge for brightness.	Gile: svaidhpeáil suas nó síos ar an imeall clé.
+Choose the language of the app.	Roghnaigh teanga na haipe.
+°C or °F, 12-hour or 24-hour clock.	°C nó °F, clog 12 nó 24 uair.
+A dim clock while the phone charges at night.	Clog lag agus an fón á luchtú san oíche.
+The screen does not turn off while the app is open.	Ní mhúchann an scáileán agus an aip ar oscailt.
+The weather on your phone's home screen.	An aimsir ar scáileán baile d'fhóin.
+The temperature and the next days or hours.	An teocht agus na chéad laethanta nó uaireanta.
+Coloured lines show the warnings.	Taispeánann línte daite na rabhaidh.
+Choose the town, the background and the colours.	Roghnaigh an baile, an cúlra agus na dathanna.
+The widget follows you or stays on one town.	Leanann an ghiuirléid thú nó fanann ar bhaile amháin.
+Each setting opens in its place.	Osclaíonn gach socrú ina áit féin.
+One colour for all your widgets.	Dath amháin do do ghiuirléidí go léir.
+Snow, rain or sun drawn on the widget.	Sneachta, báisteach nó grian tarraingthe ar an ngiuirléid.
+Choose what a tap on the widget does.	Roghnaigh cad a dhéanann tapáil ar an ngiuirléid.
+The weather updates by itself, more rarely at night.	Nuashonraítear an aimsir léi féin, níos annaimhe san oíche.
+⚙︎ opens the settings.	Osclaíonn ⚙︎ na socruithe.
+A short tour with made-up data.	Turas gairid le sonraí cumtha.
+It explains the screen you are on.	Míníonn sé an scáileán ar a bhfuil tú.
+The bar at the bottom of the settings.	An barra ag bun na socruithe.
+Location, notifications and running in the background.	Suíomh, fógraí agus rith sa chúlra.
+Save your data or move it to another phone.	Sábháil do shonraí nó aistrigh go fón eile iad.
+A record of what the app did, for reporting problems.	Taifead ar an aip, chun fadhbanna a thuairisciú.
+The page you are reading, with search.	An leathanach atá á léamh agat, le cuardach.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Líonann an chabhair an scáileán; dúnann an tsaighead siar í. Sa chéad chluaisín, Tosaigh anseo, tá na treoracha agus na ceisteanna is coitianta. Osclaíonn "Taispeáin" an treoir ag an gcéim cheart agus tugann ar ais anseo thú. Cuardach: scríobh 2 litir nó níos mó.
+Send the download link to someone.	Seol an nasc íoslódála chuig duine.
+About the app and what is new.	Faoin aip agus cad atá nua.
+See if there is a new version.	Féach an bhfuil leagan nua ann.
+The steps to install a new version.	Na céimeanna chun leagan nua a shuiteáil.
+Choose how new versions are downloaded.	Roghnaigh conas a íoslódáiltear leaganacha nua.
+On Samsung, this can stop the installing.	Ar Samsung, d'fhéadfadh sé seo an tsuiteáil a stopadh.
+The app checks the file before installing it.	Seiceálann an aip an comhad roimh é a shuiteáil.
+Try again or use the browser.	Bain triail eile as nó úsáid an brabhsálaí.
+Less ▴	Níos lú ▴
+Details ▾	Sonraí ▾
+Read	Léigh
+Start	Tosaigh
+Show me	Taispeáin
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Cabhair. Tosaigh leis an gcéad chluaisín, Tosaigh anseo: na treoracha agus na ceisteanna is coitianta. Osclaíonn "Taispeáin" an chéim cheart agus tugann ar ais thú.

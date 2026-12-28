@@ -3094,3 +3094,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Испод скице за сваки део изаберите садашњу и следећу културу. Део се може обрисати: ослобођену површину или целу парцелу делите поново; историја остаје уз парцелу. Сачувај чува поделу.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Уреди тачке: упишите бројке сваког угла, додајте или обришите тачку. Упозорићемо вас ако два броја изгледају замењена или тачка пада далеко од парцеле. Сачувај тамо поставља обрис.
 Stereo 70 coordinates: the official grid, used unchanged.	Координате Stereo 70: званична мрежа, коришћена без измена.
+Start here	Почните овде
+Learn on screen	Учите на екрану
+The screen, the settings, the widgets.	Екран, подешавања, виџети.
+Parcels, spraying, statistics.	Парцеле, прскање, статистика.
+For emergencies only.	Само за хитне случајеве.
+A simulation with made-up data. Nothing is saved.	Симулација са измишљеним подацима. Ништа се не чува.
+What do you want to do?	Шта желите да урадите?
+Open the list of towns and search for it.	Отворите списак места и потражите га.
+How do I add a town?	Како да додам место?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Дугме са кућицама отвара списак. Лупа отвара мапу са претрагом: упишите име и притисните Додај.
+Turn Notifications on in the settings.	Укључите Обавест. у подешавањима.
+How do I get warnings?	Како да примам упозорења?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Упозорења и понашање › Обавест. Да стижу и кад је апликација затворена, дајте дозволе: ⚙︎ › Дозволе.
+Hold the phone's home screen and choose Widgets.	Држите почетни екран и изаберите Виџети.
+How do I put the widget on the screen?	Како да ставим виџет на екран?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Држите почетни екран › Виџети › Meteo Alarm. Превуците га где желите; превлачењем ивица мењате изглед.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Укључите Режим пољопривредника и притисните ＋ на страници Парцеле.
+How do I add a parcel?	Како да додам парцелу?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Парцеле, затим ＋. Ставите чиоду на њиву и притисните Сачувај. Затим изаберите усев и датум сетве.
+Open the parcel and choose Treatment.	Отворите парцелу и изаберите Третман.
+How do I record a spraying?	Како да забележим прскање?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	У статистици парцеле, под Забележи, притисните Третман: средство, врста и доза.
+Check the internet, then pull the page down.	Проверите интернет и повуците страницу надоле.
+What if it does not update?	Шта ако се не ажурира?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Ако се и даље не ажурира: ⚙︎ › Дозволе › Рад у позадини › Дозволи. Затим потражите нову верзију: ⚙︎ › Ажурирај.
+Miles and °F for towns in the US.	Миље и °F за места у САД.
+Official US warnings, coloured by how serious they are.	Званична америчка упозорења, обојена по озбиљности.
+The clock shows the town's own time.	Сат показује време тог места.
+The weather now is on top. Slide the page up to see more.	Тренутно време је горе. Повуците нагоре за више.
+Towns, location, brightness and theme.	Места, локација, осветљење и тема.
+A tap on it downloads the weather again.	Додир поново преузима прогнозу.
+The next days, with their weather.	Наредни дани и њихово време.
+Sun, UV, wind and more. A tap explains a box.	Сунце, UV, ветар и друго. Додир објашњава поље.
+The two best daylight hours to go out.	Два најбоља дневна сата за излазак.
+A tap shows the rain hour by hour.	Додир показује кишу по сатима.
+Slide a row with your finger to see the rest.	Превуците ред прстом да видите остатак.
+Pull the page down to refresh the weather.	Повуците страницу надоле да освежите време.
+A round button shows its name when tapped.	Округло дугме на додир показује име.
+The icons move for a few seconds, then stay still.	Иконе се кратко крећу, па мирују.
+It points where the wind is blowing.	Показује куда дува ветар.
+Shows if you have Wi-Fi or mobile data.	Показује да ли имате Wi-Fi или мобилне податке.
+The clock and the date sit next to the camera.	Сат и датум су поред камере.
+The Aa button makes the text larger or smaller.	Дугме Aa повећава или смањује текст.
+With the screen off, the app closes by itself.	Кад је екран угашен, апликација се сама затвара.
+The button with houses opens your towns.	Дугме са кућицама отвара ваша места.
+Add, order, rename or delete your towns.	Додајте, поређајте, преименујте или бришите места.
+Choose the country, then write the town's name.	Изаберите државу и упишите име места.
+Keep a town's map on the phone, for when there is no internet.	Задржите мапу места на телефону за кад нема интернета.
+Your own towns stay until you delete them.	Ваша места остају док их не обришете.
+Download a country's towns before a trip.	Пре пута преузмите места једне државе.
+The same towns, also at the top of the settings.	Иста места, и на врху подешавања.
+Slide sideways to go to the next town.	Превуците у страну за следеће место.
+It looks for your position once.	Једном тражи ваш положај.
+When on, the weather follows you.	Кад је укључено, време вас прати.
+The same switch, in the settings.	Исти прекидач у подешавањима.
+One tab for your town and one for each parcel.	Картица за место и по једна за сваку парцелу.
+A map with clouds, temperatures or rain.	Мапа са облацима, температурама или кишом.
+Move it with one finger, zoom with two.	Померајте једним прстом, зумирајте са два.
+The other maps work the same way.	Остале мапе раде исто.
+The warnings are under the town. A tap shows details.	Упозорења су испод места. Додир показује детаље.
+Blue boxes about frost, fog or wind. They are not official.	Плава поља о мразу, магли или ветру. Нису званична.
+It appears when there was an earthquake in the last day.	Појављује се кад је у последњем дану било земљотреса.
+On a day with an earthquake, it opens the list.	На дан са земљотресом отвара списак.
+The list stays saved, even without internet.	Списак остаје сачуван, и без интернета.
+A tap on an earthquake shows the map and details.	Додир на земљотрес показује мапу и детаље.
+Recent earthquakes around you, with notifications.	Скорашњи земљотреси око вас, са обавештењима.
+Notifications about tornado warnings for your town.	Обавештења о упозорењима на торнадо за ваше место.
+Rain, snow, warnings and earthquakes, on your phone.	Киша, снег, упозорења и земљотреси на телефону.
+A quiet notice in the morning, with the day's weather.	Тихо јутарње обавештење са временом за дан.
+The permissions the app needs, on one page.	Дозволе апликације на једној страници.
+A help for emergencies: your position and the way back.	Помоћ у невољи: ваш положај и пут назад.
+A large compass with the nearest towns.	Велики компас са најближим местима.
+It adds parcels and farm data. Turn it on in the settings.	Додаје парцеле и податке газдинства. Укључите у подешавањима.
+It says if this is a good time to spray.	Каже да ли је добро време за прскање.
+The weather, soil and risks of one parcel.	Време, земљиште и ризици једне парцеле.
+A tap shows the hour's details.	Додир показује детаље сата.
+An estimate of the water held in the soil.	Процена воде задржане у земљишту.
+Spraying, water, storms and degree days.	Прскање, вода, олује и суме температура.
+Extra official data for US towns.	Додатни званични подаци за места у САД.
+All your parcels. ＋ adds a new one.	Све ваше парцеле. ＋ додаје нову.
+The crop, its stage and what you did on the field.	Усев, његова фаза и радови на њиви.
+One parcel with up to four crops.	Једна парцела са до четири усева.
+When the crop is ripe, the app asks you.	Кад усев сазри, апликација вас пита.
+Your parcels on the map: add, edit, delete.	Парцеле на мапи: додај, измени, обриши.
+Choose satellite or map and one weather layer.	Изаберите сателит или мапу и један слој времена.
+A deleted parcel can be brought back for 15 days.	Обрисана парцела може да се врати 15 дана.
+Small windows with explanations. X closes them.	Мали прозори са објашњењима. X их затвара.
+A picture of the slopes around the parcel.	Слика нагиба око парцеле.
+Shows how long a distance on the map is.	Показује дужину растојања на мапи.
+Draw the parcel's outline and split it.	Нацртајте обрис парцеле и поделите је.
+The blue dot shows where you are.	Плава тачка показује где сте.
+Charts for each parcel, on four tabs.	Графикони сваке парцеле на четири картице.
+The bell on a parcel turns its notices on.	Звоно на парцели укључује њена обавештења.
+Notices about disease risk and the wait before harvest.	О ризику болести и каренци пре жетве.
+The soil data are estimates, not measurements.	Подаци о земљишту су процене, не мерења.
+Choose the colours of the app.	Изаберите боје апликације.
+Choose how the weather icons look.	Изаберите изглед икона времена.
+New farm functions, still being worked on.	Нове функције за газдинство, још у изради.
+Switches between light and dark.	Пребацује светло и тамно.
+The theme follows the light around you.	Тема прати светло око вас.
+A bar that makes the screen brighter or dimmer.	Трака која посветљује или затамњује екран.
+Slide up or down on the left edge for brightness.	Осветљење: превуците горе или доле по левој ивици.
+Choose the language of the app.	Изаберите језик апликације.
+°C or °F, 12-hour or 24-hour clock.	°C или °F, сат од 12 или 24 часа.
+A dim clock while the phone charges at night.	Пригушен сат док се телефон ноћу пуни.
+The screen does not turn off while the app is open.	Екран се не гаси док је апликација отворена.
+The weather on your phone's home screen.	Време на почетном екрану телефона.
+The temperature and the next days or hours.	Температура и наредни дани или сати.
+Coloured lines show the warnings.	Обојене линије показују упозорења.
+Choose the town, the background and the colours.	Изаберите место, позадину и боје.
+The widget follows you or stays on one town.	Виџет вас прати или остаје на једном месту.
+Each setting opens in its place.	Свако подешавање отвара се на свом месту.
+One colour for all your widgets.	Једна боја за све виџете.
+Snow, rain or sun drawn on the widget.	Снег, киша или сунце нацртани на виџету.
+Choose what a tap on the widget does.	Изаберите шта ради додир на виџет.
+The weather updates by itself, more rarely at night.	Време се само ажурира, ноћу ређе.
+⚙︎ opens the settings.	⚙︎ отвара подешавања.
+A short tour with made-up data.	Кратак обилазак са измишљеним подацима.
+It explains the screen you are on.	Објашњава екран на којем сте.
+The bar at the bottom of the settings.	Трака на дну подешавања.
+Location, notifications and running in the background.	Локација, обавештења и рад у позадини.
+Save your data or move it to another phone.	Сачувајте податке или их пренесите на други телефон.
+A record of what the app did, for reporting problems.	Запис апликације за пријаву проблема.
+The page you are reading, with search.	Страница коју читате, са претрагом.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Помоћ испуњава екран; стрелица назад је затвара. Прва картица, Почните овде, има водиче и најчешћа питања. „Покажи“ отвара водич на правом кораку и враћа вас овде. Претрага: упишите бар 2 слова.
+Send the download link to someone.	Пошаљите некоме везу за преузимање.
+About the app and what is new.	О апликацији и новостима.
+See if there is a new version.	Проверите да ли постоји нова верзија.
+The steps to install a new version.	Кораци за инсталацију нове верзије.
+Choose how new versions are downloaded.	Изаберите како се преузимају нове верзије.
+On Samsung, this can stop the installing.	На Samsung-у ово може да спречи инсталацију.
+The app checks the file before installing it.	Апликација проверава датотеку пре инсталације.
+Try again or use the browser.	Покушајте поново или користите прегледач.
+Less ▴	Мање ▴
+Details ▾	Детаљи ▾
+Read	Читај
+Start	Покрени
+Show me	Покажи
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Помоћ. Почните од прве картице, Почните овде: водичи и најчешћа питања. „Покажи“ отвара прави корак и враћа вас.

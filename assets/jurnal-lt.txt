@@ -1,5 +1,6 @@
-Dabartinė versija: v.3.022 · 28.12.2026
+Dabartinė versija: v.3.023 · 28.12.2026
 » Trumpai, ką atneša ši versija:
+»@help Nauja pagalba|Per visą ekraną, su kortele „Pradėkite čia“ ir mygtukais „Parodyk“, atveriančiais pamoką reikiamame žingsnyje.
 »@log Įspėjimai pagal vietoves|Žurnalas rodo, ar vietovės zonai buvo įspėjimas, ar nesutampa pavadinimai.
 »@parcel Dalijimas per visą ekraną|Pasirinkite išilgai ar skersai, dalių skaičių ir plotus; perkelkite ar įrašykite taškus ir pasirinkite pasėlį.
 »@map Koordinatės|Skaitomos, taisomos ir eksportuojamos (CSV, KML) šalies sistemoje; Rumunijoje Stereo 70 su RomGEO duomenimis.

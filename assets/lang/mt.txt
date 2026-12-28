@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Taħt l-iskeċċ, agħżel għal kull parti l-uċuħ ta’ issa u li jmiss. Parti tista’ titħassar: terġa’ taqsam l-erja meħlusa jew ir-raba’ kollu; l-istorja tibqa’ mar-raba’. Issejvja żżomm il-qsim.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Editja l-punti: ikteb iċ-ċifri ta’ kull kantuniera, żid jew ħassar punt. Tiġi mwissi jekk iż-żewġ numri jidhru maqlubin jew punt jaqa’ ’l bogħod mir-raba’. Issejvja tpoġġi l-kontorn hemm.
 Stereo 70 coordinates: the official grid, used unchanged.	Koordinati Stereo 70: il-grilja uffiċjali, użata bla bidliet.
+Start here	Ibda minn hawn
+Learn on screen	Tgħallem fuq l-iskrin
+The screen, the settings, the widgets.	L-iskrin, is-settings, il-widgets.
+Parcels, spraying, statistics.	Għelieqi, bexx, statistika.
+For emergencies only.	Għall-emerġenzi biss.
+A simulation with made-up data. Nothing is saved.	Simulazzjoni b'dejta ivvintata. Xejn ma jiġi salvat.
+What do you want to do?	X'trid tagħmel?
+Open the list of towns and search for it.	Iftaħ il-lista tal-lokalitajiet u fittxiha.
+How do I add a town?	Kif inżid lokalità?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Il-buttuna bid-djar tiftaħ il-lista. Il-lenti tiftaħ il-mappa bit-tiftix: ikteb l-isem u agħfas Żid.
+Turn Notifications on in the settings.	Ixgħel in-Notifiki fis-settings.
+How do I get warnings?	Kif nirċievi t-twissijiet?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Twissijiet u mġiba › Notifiki. Biex jaslu anki bl-app magħluqa, agħti l-permessi: ⚙︎ › Permessi.
+Hold the phone's home screen and choose Widgets.	Żomm l-iskrin prinċipali u agħżel Widgets.
+How do I put the widget on the screen?	Kif inpoġġi l-widget fuq l-iskrin?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Żomm l-iskrin prinċipali › Widgets › Meteo Alarm. Kaxkru fejn trid; kaxkar it-truf biex tbiddel it-tqassim.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Ixgħel Modalità tal-bidwi, imbagħad agħfas ＋ fil-paġna Għelieqi.
+How do I add a parcel?	Kif inżid għalqa?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Għelieqi, imbagħad ＋. Poġġi l-pinn fuq l-għalqa u agħfas Issejvja. Imbagħad agħżel l-uċuħ u d-data taż-żrigħ.
+Open the parcel and choose Treatment.	Iftaħ l-għalqa u agħżel Trattament.
+How do I record a spraying?	Kif nirreġistra bexxa?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Fl-istatistika tal-għalqa, taħt Irreġistra, agħfas Trattament: il-prodott, it-tip u d-doża.
+Check the internet, then pull the page down.	Iċċekkja l-internet, imbagħad iġbed il-paġna 'l isfel.
+What if it does not update?	X'nagħmel jekk ma taġġornax?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Jekk xorta ma taġġornax: ⚙︎ › Permessi › Ħidma fl-isfond › Ippermetti. Imbagħad fittex verżjoni ġdida: ⚙︎ › Aġġorna.
+Miles and °F for towns in the US.	Mili u °F għal lokalitajiet tal-Istati Uniti.
+Official US warnings, coloured by how serious they are.	Twissijiet uffiċjali tal-Istati Uniti, ikkuluriti skont il-gravità.
+The clock shows the town's own time.	L-arloġġ juri l-ħin tal-lokalità.
+The weather now is on top. Slide the page up to see more.	It-temp ta' issa jinsab fuq. Tella' l-paġna għal aktar.
+Towns, location, brightness and theme.	Lokalitajiet, post, luminożità u tema.
+A tap on it downloads the weather again.	Messa tniżżel it-temp mill-ġdid.
+The next days, with their weather.	Il-jiem li ġejjin u t-temp tagħhom.
+Sun, UV, wind and more. A tap explains a box.	Xemx, UV, riħ u aktar. Messa tispjega kaxxa.
+The two best daylight hours to go out.	L-aħjar sagħtejn ta' dawl biex toħroġ.
+A tap shows the rain hour by hour.	Messa turi x-xita siegħa b'siegħa.
+Slide a row with your finger to see the rest.	Żerżaq ringiela b'sebgħek biex tara l-bqija.
+Pull the page down to refresh the weather.	Iġbed il-paġna 'l isfel biex taġġorna t-temp.
+A round button shows its name when tapped.	Buttuna tonda turi isimha meta tmissha.
+The icons move for a few seconds, then stay still.	L-ikoni jiċċaqilqu għal ftit, imbagħad jieqfu.
+It points where the wind is blowing.	Jipponta lejn fejn qed jonfoħ ir-riħ.
+Shows if you have Wi-Fi or mobile data.	Juri jekk għandekx Wi-Fi jew dejta mobbli.
+The clock and the date sit next to the camera.	L-arloġġ u d-data jinsabu ħdejn il-kamera.
+The Aa button makes the text larger or smaller.	Il-buttuna Aa tkabbar jew iċċekken it-test.
+With the screen off, the app closes by itself.	Bl-iskrin mitfi, l-app tingħalaq waħedha.
+The button with houses opens your towns.	Il-buttuna bid-djar tiftaħ il-lokalitajiet tiegħek.
+Add, order, rename or delete your towns.	Żid, irranġa, semmi mill-ġdid jew ħassar.
+Choose the country, then write the town's name.	Agħżel il-pajjiż, imbagħad ikteb l-isem.
+Keep a town's map on the phone, for when there is no internet.	Żomm il-mappa ta' lokalità fit-telefon, għal meta ma jkunx hemm internet.
+Your own towns stay until you delete them.	Il-lokalitajiet tiegħek jibqgħu sakemm tħassarhom.
+Download a country's towns before a trip.	Niżżel il-lokalitajiet ta' pajjiż qabel vjaġġ.
+The same towns, also at the top of the settings.	L-istess lokalitajiet, anki fil-quċċata tas-settings.
+Slide sideways to go to the next town.	Żerżaq fil-ġenb għal-lokalità li jmiss.
+It looks for your position once.	Jfittex il-pożizzjoni tiegħek darba.
+When on, the weather follows you.	Meta jkun mixgħul, it-temp jimxi miegħek.
+The same switch, in the settings.	L-istess swiċċ, fis-settings.
+One tab for your town and one for each parcel.	Tab għal-lokalità u waħda għal kull għalqa.
+A map with clouds, temperatures or rain.	Mappa bi sħab, temperaturi jew xita.
+Move it with one finger, zoom with two.	Ċaqlaqha b'seba' wieħed, żżumja bi tnejn.
+The other maps work the same way.	Il-mapep l-oħra jaħdmu bl-istess mod.
+The warnings are under the town. A tap shows details.	It-twissijiet jinsabu taħt il-lokalità. Messa turi d-dettalji.
+Blue boxes about frost, fog or wind. They are not official.	Kaxxi blu dwar ġlata, ċpar jew riħ. Mhumiex uffiċjali.
+It appears when there was an earthquake in the last day.	Jidher meta kien hemm terremot fl-aħħar jum.
+On a day with an earthquake, it opens the list.	F'jum b'terremot, jiftaħ il-lista.
+The list stays saved, even without internet.	Il-lista tibqa' salvata, anki mingħajr internet.
+A tap on an earthquake shows the map and details.	Messa fuq terremot turi l-mappa u d-dettalji.
+Recent earthquakes around you, with notifications.	Terremoti reċenti madwarek, b'notifiki.
+Notifications about tornado warnings for your town.	Notifiki dwar twissijiet ta' tornado għal-lokalità tiegħek.
+Rain, snow, warnings and earthquakes, on your phone.	Xita, borra, twissijiet u terremoti fit-telefon.
+A quiet notice in the morning, with the day's weather.	Avviż kwiet filgħodu bit-temp tal-ġurnata.
+The permissions the app needs, on one page.	Il-permessi tal-app, f'paġna waħda.
+A help for emergencies: your position and the way back.	Għajnuna f'emerġenza: il-pożizzjoni tiegħek u t-triq lura.
+A large compass with the nearest towns.	Boxxla kbira bl-eqreb lokalitajiet.
+It adds parcels and farm data. Turn it on in the settings.	Iżżid għelieqi u dejta tar-razzett. Ixgħelha fis-settings.
+It says if this is a good time to spray.	Jgħid jekk hux ħin tajjeb għall-bexx.
+The weather, soil and risks of one parcel.	It-temp, il-ħamrija u r-riskji ta' għalqa.
+A tap shows the hour's details.	Messa turi d-dettalji tas-siegħa.
+An estimate of the water held in the soil.	Stima tal-ilma miżmum fil-ħamrija.
+Spraying, water, storms and degree days.	Bexx, ilma, maltemp u gradi-jum.
+Extra official data for US towns.	Dejta uffiċjali żejda għal lokalitajiet tal-Istati Uniti.
+All your parcels. ＋ adds a new one.	L-għelieqi tiegħek kollha. ＋ iżżid waħda.
+The crop, its stage and what you did on the field.	L-uċuħ, l-istadju u x'għamilt fl-għalqa.
+One parcel with up to four crops.	Għalqa waħda b'massimu ta' erba' uċuħ.
+When the crop is ripe, the app asks you.	Meta l-uċuħ jimmaturaw, l-app tistaqsik.
+Your parcels on the map: add, edit, delete.	L-għelieqi fuq il-mappa: żid, editja, ħassar.
+Choose satellite or map and one weather layer.	Agħżel satellita jew mappa u saff wieħed tat-temp.
+A deleted parcel can be brought back for 15 days.	Għalqa mħassra tista' terġa' ġġibha għal 15-il jum.
+Small windows with explanations. X closes them.	Twieqi żgħar bi spjegazzjonijiet. X tagħlaqhom.
+A picture of the slopes around the parcel.	Stampa tan-niżliet madwar l-għalqa.
+Shows how long a distance on the map is.	Juri t-tul ta' distanza fuq il-mappa.
+Draw the parcel's outline and split it.	Pinġi l-kontorn tal-għalqa u aqsamha.
+The blue dot shows where you are.	It-tikka blu turi fejn int.
+Charts for each parcel, on four tabs.	Grafiċi għal kull għalqa, f'erba' tabs.
+The bell on a parcel turns its notices on.	Il-qanpiena ta' għalqa tixgħel l-avviżi tagħha.
+Notices about disease risk and the wait before harvest.	Avviżi dwar riskju ta' mard u l-istennija qabel il-ħsad.
+The soil data are estimates, not measurements.	Id-dejta tal-ħamrija hija stima, mhux kejl.
+Choose the colours of the app.	Agħżel il-kuluri tal-app.
+Choose how the weather icons look.	Agħżel id-dehra tal-ikoni tat-temp.
+New farm functions, still being worked on.	Funzjonijiet ġodda tar-razzett, għadhom qed jinħadmu.
+Switches between light and dark.	Jaqleb bejn ċar u skur.
+The theme follows the light around you.	It-tema ssegwi d-dawl ta' madwarek.
+A bar that makes the screen brighter or dimmer.	Barra li ċċara jew tiskura l-iskrin.
+Slide up or down on the left edge for brightness.	Luminożità: żerżaq 'il fuq jew 'l isfel fit-tarf tax-xellug.
+Choose the language of the app.	Agħżel il-lingwa tal-app.
+°C or °F, 12-hour or 24-hour clock.	°C jew °F, arloġġ ta' 12 jew 24 siegħa.
+A dim clock while the phone charges at night.	Arloġġ baxx waqt li t-telefon jiċċarġja bil-lejl.
+The screen does not turn off while the app is open.	L-iskrin ma jintefiex waqt li l-app tkun miftuħa.
+The weather on your phone's home screen.	It-temp fuq l-iskrin prinċipali tat-telefon.
+The temperature and the next days or hours.	It-temperatura u l-jiem jew sigħat li ġejjin.
+Coloured lines show the warnings.	Linji kkuluriti juru t-twissijiet.
+Choose the town, the background and the colours.	Agħżel il-lokalità, l-isfond u l-kuluri.
+The widget follows you or stays on one town.	Il-widget jimxi miegħek jew jibqa' fuq lokalità waħda.
+Each setting opens in its place.	Kull setting tinfetaħ f'postha.
+One colour for all your widgets.	Kulur wieħed għall-widgets kollha.
+Snow, rain or sun drawn on the widget.	Borra, xita jew xemx imfassla fuq il-widget.
+Choose what a tap on the widget does.	Agħżel x'tagħmel messa fuq il-widget.
+The weather updates by itself, more rarely at night.	It-temp jaġġorna waħdu, inqas spiss bil-lejl.
+⚙︎ opens the settings.	⚙︎ jiftaħ is-settings.
+A short tour with made-up data.	Dawra qasira b'dejta ivvintata.
+It explains the screen you are on.	Tispjega l-iskrin li qiegħed fih.
+The bar at the bottom of the settings.	Il-barra fil-qiegħ tas-settings.
+Location, notifications and running in the background.	Post, notifiki u ħidma fl-isfond.
+Save your data or move it to another phone.	Issejvja d-dejta jew mexxiha għal telefon ieħor.
+A record of what the app did, for reporting problems.	Reġistru tal-app, biex tirrapporta problemi.
+The page you are reading, with search.	Il-paġna li qed taqra, bit-tiftix.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	L-għajnuna timla l-iskrin; il-vleġġa lura tagħlaqha. L-ewwel tab, Ibda minn hawn, fiha t-tutorials u l-aktar mistoqsijiet komuni. "Urini" jiftaħ it-tutorial fil-pass it-tajjeb u jġibek lura hawn. Tiftix: ikteb 2 ittri jew aktar.
+Send the download link to someone.	Ibgħat il-link tad-download lil xi ħadd.
+About the app and what is new.	Dwar l-app u x'hemm ġdid.
+See if there is a new version.	Ara jekk hemmx verżjoni ġdida.
+The steps to install a new version.	Il-passi biex tinstalla verżjoni ġdida.
+Choose how new versions are downloaded.	Agħżel kif jitniżżlu l-verżjonijiet ġodda.
+On Samsung, this can stop the installing.	Fuq Samsung, dan jista' jwaqqaf l-installazzjoni.
+The app checks the file before installing it.	L-app tiċċekkja l-fajl qabel tinstallah.
+Try again or use the browser.	Erġa' pprova jew uża l-browser.
+Less ▴	Inqas ▴
+Details ▾	Dettalji ▾
+Read	Aqra
+Start	Ibda
+Show me	Urini
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Għajnuna. Ibda bl-ewwel tab, Ibda minn hawn: it-tutorials u l-aktar mistoqsijiet komuni. "Urini" jiftaħ il-pass it-tajjeb u jġibek lura.

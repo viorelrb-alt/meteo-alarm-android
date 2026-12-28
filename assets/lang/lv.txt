@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Zem skices katrai daļai izvēlieties pašreizējo un nākamo kultūru. Daļu var dzēst: atbrīvoto platību vai visu lauku sadalāt no jauna; vēsture paliek pie lauka. Saglabāt patur dalījumu.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Rediģēt punktus: ierakstiet katra stūra skaitļus, pievienojiet vai dzēsiet punktu. Jūs brīdina, ja abi skaitļi šķiet sajaukti vai punkts ir tālu no lauka. Saglabāt pārceļ turp kontūru.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordinātas: oficiālais režģis, lietots nemainīts.
+Start here	Sāciet šeit
+Learn on screen	Mācieties ekrānā
+The screen, the settings, the widgets.	Ekrāns, iestatījumi, logrīki.
+Parcels, spraying, statistics.	Lauki, smidzināšana, statistika.
+For emergencies only.	Tikai ārkārtas gadījumiem.
+A simulation with made-up data. Nothing is saved.	Simulācija ar izdomātiem datiem. Nekas netiek saglabāts.
+What do you want to do?	Ko vēlaties darīt?
+Open the list of towns and search for it.	Atveriet vietu sarakstu un meklējiet to.
+How do I add a town?	Kā pievienot apdzīvotu vietu?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Poga ar mājām atver sarakstu. Lupa atver karti ar meklēšanu: ierakstiet nosaukumu un spiediet Pievienot.
+Turn Notifications on in the settings.	Ieslēdziet Paziņojumi iestatījumos.
+How do I get warnings?	Kā saņemt brīdinājumus?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Brīdinājumi un darbība › Paziņojumi. Lai tie nāktu arī, kad lietotne aizvērta, dodiet atļaujas: ⚙︎ › Atļaujas.
+Hold the phone's home screen and choose Widgets.	Turiet sākuma ekrānu un izvēlieties Logrīki.
+How do I put the widget on the screen?	Kā likt logrīku ekrānā?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Turiet sākuma ekrānu › Logrīki › Meteo Alarm. Velciet, kur vēlaties; velkot malas, mainās izkārtojums.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Ieslēdziet Lauksaimnieka režīms un lapā Lauki spiediet ＋.
+How do I add a parcel?	Kā pievienot lauku?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Lauki, tad ＋. Ielieciet spraudīti uz lauka un spiediet Saglabāt. Tad izvēlieties kultūru un sējas datumu.
+Open the parcel and choose Treatment.	Atveriet lauku un izvēlieties Apstrāde.
+How do I record a spraying?	Kā pierakstīt smidzināšanu?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Lauka statistikā sadaļā Reģistrēt spiediet Apstrāde: līdzeklis, veids un deva.
+Check the internet, then pull the page down.	Pārbaudiet internetu un pavelciet lapu uz leju.
+What if it does not update?	Ja neatjaunojas?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Ja joprojām neatjaunojas: ⚙︎ › Atļaujas › Darbība fonā › Atļaut. Tad meklējiet jaunu versiju: ⚙︎ › Atjaunināt.
+Miles and °F for towns in the US.	Jūdzes un °F ASV vietām.
+Official US warnings, coloured by how serious they are.	Oficiālie ASV brīdinājumi, krāsa pēc nopietnības.
+The clock shows the town's own time.	Pulkstenis rāda šīs vietas laiku.
+The weather now is on top. Slide the page up to see more.	Pašreizējie laikapstākļi augšā. Velciet augšup.
+Towns, location, brightness and theme.	Vietas, atrašanās, spilgtums un motīvs.
+A tap on it downloads the weather again.	Pieskāriens ielādē laiku no jauna.
+The next days, with their weather.	Nākamās dienas un to laiks.
+Sun, UV, wind and more. A tap explains a box.	Saule, UV, vējš u. c. Pieskāriens paskaidro lauciņu.
+The two best daylight hours to go out.	Divas labākās gaišās stundas pastaigai.
+A tap shows the rain hour by hour.	Pieskāriens rāda lietu pa stundām.
+Slide a row with your finger to see the rest.	Pabīdiet rindu ar pirkstu, lai redzētu pārējo.
+Pull the page down to refresh the weather.	Pavelciet lapu uz leju, lai atjaunotu laiku.
+A round button shows its name when tapped.	Apaļa poga pieskaroties parāda nosaukumu.
+The icons move for a few seconds, then stay still.	Ikonas brīdi kustas, tad stāv.
+It points where the wind is blowing.	Rāda, uz kurieni pūš vējš.
+Shows if you have Wi-Fi or mobile data.	Rāda, vai ir Wi-Fi vai mobilie dati.
+The clock and the date sit next to the camera.	Pulkstenis un datums ir blakus kamerai.
+The Aa button makes the text larger or smaller.	Poga Aa palielina vai samazina tekstu.
+With the screen off, the app closes by itself.	Ar izslēgtu ekrānu lietotne aizveras pati.
+The button with houses opens your towns.	Poga ar mājām atver jūsu vietas.
+Add, order, rename or delete your towns.	Pievienojiet, kārtojiet, pārdēvējiet vai dzēsiet.
+Choose the country, then write the town's name.	Izvēlieties valsti un ierakstiet nosaukumu.
+Keep a town's map on the phone, for when there is no internet.	Saglabājiet vietas karti tālrunī, kad nav interneta.
+Your own towns stay until you delete them.	Jūsu vietas paliek, līdz tās dzēšat.
+Download a country's towns before a trip.	Pirms ceļojuma lejupielādējiet valsts vietas.
+The same towns, also at the top of the settings.	Tās pašas vietas arī iestatījumu augšā.
+Slide sideways to go to the next town.	Velciet sāņus uz nākamo vietu.
+It looks for your position once.	Vienreiz meklē jūsu atrašanās vietu.
+When on, the weather follows you.	Kad ieslēgts, laiks seko jums.
+The same switch, in the settings.	Tas pats slēdzis iestatījumos.
+One tab for your town and one for each parcel.	Cilne vietai un pa vienai katram laukam.
+A map with clouds, temperatures or rain.	Karte ar mākoņiem, temperatūru vai lietu.
+Move it with one finger, zoom with two.	Bīdiet ar vienu pirkstu, tuviniet ar diviem.
+The other maps work the same way.	Pārējās kartes darbojas tāpat.
+The warnings are under the town. A tap shows details.	Brīdinājumi zem vietas. Pieskaroties redz detaļas.
+Blue boxes about frost, fog or wind. They are not official.	Zili lauciņi par salnu, miglu, vēju. Neoficiāli.
+It appears when there was an earthquake in the last day.	Parādās, ja pēdējā diennaktī bijusi zemestrīce.
+On a day with an earthquake, it opens the list.	Zemestrīces dienā atver sarakstu.
+The list stays saved, even without internet.	Saraksts saglabājas arī bez interneta.
+A tap on an earthquake shows the map and details.	Pieskāriens zemestrīcei rāda karti un detaļas.
+Recent earthquakes around you, with notifications.	Nesenās zemestrīces tuvumā, ar paziņojumiem.
+Notifications about tornado warnings for your town.	Paziņojumi par viesuļvētru jūsu vietā.
+Rain, snow, warnings and earthquakes, on your phone.	Lietus, sniegs, brīdinājumi un zemestrīces tālrunī.
+A quiet notice in the morning, with the day's weather.	Kluss rīta paziņojums ar dienas laiku.
+The permissions the app needs, on one page.	Lietotnes atļaujas vienā lapā.
+A help for emergencies: your position and the way back.	Palīdzība nelaimē: jūsu vieta un ceļš atpakaļ.
+A large compass with the nearest towns.	Liels kompass ar tuvākajām vietām.
+It adds parcels and farm data. Turn it on in the settings.	Pievieno laukus un saimniecības datus. Ieslēdz iestatījumos.
+It says if this is a good time to spray.	Pasaka, vai ir labs brīdis smidzināt.
+The weather, soil and risks of one parcel.	Viena lauka laiks, augsne un riski.
+A tap shows the hour's details.	Pieskāriens rāda stundas detaļas.
+An estimate of the water held in the soil.	Augsnē saglabātā ūdens novērtējums.
+Spraying, water, storms and degree days.	Smidzināšana, ūdens, vētras un temperatūru summa.
+Extra official data for US towns.	Papildu oficiālie dati ASV vietām.
+All your parcels. ＋ adds a new one.	Visi jūsu lauki. ＋ pievieno jaunu.
+The crop, its stage and what you did on the field.	Kultūra, tās fāze un darbi laukā.
+One parcel with up to four crops.	Viens lauks ar līdz četrām kultūrām.
+When the crop is ripe, the app asks you.	Kad kultūra gatava, lietotne pajautā.
+Your parcels on the map: add, edit, delete.	Lauki kartē: pievienot, labot, dzēst.
+Choose satellite or map and one weather layer.	Izvēlieties satelītu vai karti un laika slāni.
+A deleted parcel can be brought back for 15 days.	Dzēstu lauku var atgūt 15 dienas.
+Small windows with explanations. X closes them.	Nelieli paskaidrojumu logi. X aizver.
+A picture of the slopes around the parcel.	Attēls ar nogāzēm ap lauku.
+Shows how long a distance on the map is.	Rāda attāluma garumu kartē.
+Draw the parcel's outline and split it.	Uzzīmējiet lauka kontūru un sadaliet.
+The blue dot shows where you are.	Zilais punkts rāda, kur esat.
+Charts for each parcel, on four tabs.	Lauka diagrammas četrās cilnēs.
+The bell on a parcel turns its notices on.	Lauka zvaniņš ieslēdz tā paziņojumus.
+Notices about disease risk and the wait before harvest.	Par slimību risku un nogaidīšanas laiku.
+The soil data are estimates, not measurements.	Augsnes dati ir aplēses, nevis mērījumi.
+Choose the colours of the app.	Izvēlieties lietotnes krāsas.
+Choose how the weather icons look.	Izvēlieties laika ikonu izskatu.
+New farm functions, still being worked on.	Jaunas saimniecības funkcijas, vēl izstrādē.
+Switches between light and dark.	Pārslēdz gaišo un tumšo.
+The theme follows the light around you.	Motīvs seko apkārtējai gaismai.
+A bar that makes the screen brighter or dimmer.	Josla, kas padara ekrānu gaišāku vai tumšāku.
+Slide up or down on the left edge for brightness.	Spilgtums: velciet augšup vai lejup gar kreiso malu.
+Choose the language of the app.	Izvēlieties lietotnes valodu.
+°C or °F, 12-hour or 24-hour clock.	°C vai °F, 12 vai 24 stundu pulkstenis.
+A dim clock while the phone charges at night.	Blāvs pulkstenis nakts uzlādes laikā.
+The screen does not turn off while the app is open.	Ekrāns neizslēdzas, kamēr lietotne atvērta.
+The weather on your phone's home screen.	Laiks tālruņa sākuma ekrānā.
+The temperature and the next days or hours.	Temperatūra un nākamās dienas vai stundas.
+Coloured lines show the warnings.	Krāsainas līnijas rāda brīdinājumus.
+Choose the town, the background and the colours.	Izvēlieties vietu, fonu un krāsas.
+The widget follows you or stays on one town.	Logrīks seko jums vai paliek vienā vietā.
+Each setting opens in its place.	Katrs iestatījums atveras savā vietā.
+One colour for all your widgets.	Viena krāsa visiem logrīkiem.
+Snow, rain or sun drawn on the widget.	Logrīkā uzzīmēts sniegs, lietus vai saule.
+Choose what a tap on the widget does.	Izvēlieties, ko dara pieskāriens logrīkam.
+The weather updates by itself, more rarely at night.	Laiks atjaunojas pats, naktī retāk.
+⚙︎ opens the settings.	⚙︎ atver iestatījumus.
+A short tour with made-up data.	Īsa ekskursija ar izdomātiem datiem.
+It explains the screen you are on.	Paskaidro ekrānu, kurā esat.
+The bar at the bottom of the settings.	Josla iestatījumu apakšā.
+Location, notifications and running in the background.	Atrašanās vieta, paziņojumi un darbība fonā.
+Save your data or move it to another phone.	Saglabājiet datus vai pārceliet uz citu tālruni.
+A record of what the app did, for reporting problems.	Lietotnes žurnāls problēmu ziņošanai.
+The page you are reading, with search.	Lapa, ko lasāt, ar meklēšanu.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Palīdzība aizpilda ekrānu; bultiņa atpakaļ to aizver. Pirmajā cilnē, Sāciet šeit, ir pamācības un biežākie jautājumi. “Parādi” atver pamācību īstajā solī un atgriež šeit. Meklēšana: vismaz 2 burti.
+Send the download link to someone.	Nosūtiet kādam lejupielādes saiti.
+About the app and what is new.	Par lietotni un jaunumiem.
+See if there is a new version.	Pārbaudiet, vai ir jauna versija.
+The steps to install a new version.	Jaunas versijas instalēšanas soļi.
+Choose how new versions are downloaded.	Izvēlieties, kā lejupielādēt jaunas versijas.
+On Samsung, this can stop the installing.	Samsung ierīcēs tas var traucēt instalēšanu.
+The app checks the file before installing it.	Lietotne pirms instalēšanas pārbauda failu.
+Try again or use the browser.	Mēģiniet vēlreiz vai izmantojiet pārlūku.
+Less ▴	Mazāk ▴
+Details ▾	Sīkāk ▾
+Read	Lasīt
+Start	Sākt
+Show me	Parādi
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Palīdzība. Sāciet ar pirmo cilni, Sāciet šeit: pamācības un biežākie jautājumi. “Parādi” atver īsto soli un atgriež.

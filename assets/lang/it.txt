@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Sotto lo schizzo scegli per ogni parte la coltura attuale e la successiva. Una parte si può eliminare: dividi di nuovo la superficie liberata o tutta la particella; la storia resta nella particella. Salva conserva la divisione.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Modifica i punti: scrivi le cifre di ogni angolo, aggiungi o elimina un punto. Vieni avvisato se i due numeri sembrano invertiti o un punto cade lontano dalla particella. Salva porta lì il contorno.
 Stereo 70 coordinates: the official grid, used unchanged.	Coordinate Stereo 70: la griglia ufficiale, usata senza modifiche.
+Start here	Inizia qui
+Learn on screen	Impara sullo schermo
+The screen, the settings, the widgets.	Lo schermo, le impostazioni, i widget.
+Parcels, spraying, statistics.	Parcelle, trattamenti, statistiche.
+For emergencies only.	Solo per le emergenze.
+A simulation with made-up data. Nothing is saved.	Una simulazione con dati inventati. Non si salva nulla.
+What do you want to do?	Cosa vuoi fare?
+Open the list of towns and search for it.	Apri l'elenco delle località e cercala.
+How do I add a town?	Come aggiungo una località?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Il pulsante con le case apre l'elenco. La lente apre la mappa con la ricerca: scrivi il nome e premi Aggiungi.
+Turn Notifications on in the settings.	Attiva le Notifiche nelle impostazioni.
+How do I get warnings?	Come ricevo le allerte?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Allerte e comportamento › Notifiche. Perché arrivino anche con l'app chiusa, concedi le autorizzazioni: ⚙︎ › Autorizzazioni.
+Hold the phone's home screen and choose Widgets.	Tieni premuta la schermata Home e scegli Widget.
+How do I put the widget on the screen?	Come metto il widget sullo schermo?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Tieni premuta la Home › Widget › Meteo Alarm. Trascinalo dove vuoi; trascina i bordi per cambiare il layout.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Attiva la Modalità agricoltore, poi premi ＋ nella pagina Parcelle.
+How do I add a parcel?	Come aggiungo una parcella?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcelle, poi ＋. Metti il segnaposto sul campo e premi Salva. Poi scegli la coltura e la data di semina.
+Open the parcel and choose Treatment.	Apri la parcella e scegli Trattam.
+How do I record a spraying?	Come registro un trattamento?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Nelle statistiche della parcella, sotto Registra, premi Trattam.: il prodotto, il tipo e la dose.
+Check the internet, then pull the page down.	Controlla internet, poi trascina la pagina verso il basso.
+What if it does not update?	E se non si aggiorna?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Se ancora non si aggiorna: ⚙︎ › Autorizzazioni › Esecuzione in background › Consenti. Poi cerca una nuova versione: ⚙︎ › Aggiorna.
+Miles and °F for towns in the US.	Miglia e °F per le località degli USA.
+Official US warnings, coloured by how serious they are.	Allerte ufficiali USA, colorate in base alla gravità.
+The clock shows the town's own time.	L'orologio mostra l'ora della località.
+The weather now is on top. Slide the page up to see more.	Il tempo attuale è in alto. Fai scorrere in su per vedere altro.
+Towns, location, brightness and theme.	Località, posizione, luminosità e tema.
+A tap on it downloads the weather again.	Un tocco scarica di nuovo il meteo.
+The next days, with their weather.	I prossimi giorni, con il loro tempo.
+Sun, UV, wind and more. A tap explains a box.	Sole, UV, vento e altro. Un tocco spiega un riquadro.
+The two best daylight hours to go out.	Le due migliori ore di luce per uscire.
+A tap shows the rain hour by hour.	Un tocco mostra la pioggia ora per ora.
+Slide a row with your finger to see the rest.	Scorri una riga con il dito per vedere il resto.
+Pull the page down to refresh the weather.	Trascina la pagina in basso per aggiornare il meteo.
+A round button shows its name when tapped.	Un pulsante tondo mostra il suo nome quando lo tocchi.
+The icons move for a few seconds, then stay still.	Le icone si muovono per pochi secondi, poi si fermano.
+It points where the wind is blowing.	Indica dove soffia il vento.
+Shows if you have Wi-Fi or mobile data.	Mostra se hai Wi-Fi o dati mobili.
+The clock and the date sit next to the camera.	L'orologio e la data stanno accanto alla fotocamera.
+The Aa button makes the text larger or smaller.	Il pulsante Aa ingrandisce o riduce il testo.
+With the screen off, the app closes by itself.	A schermo spento, l'app si chiude da sola.
+The button with houses opens your towns.	Il pulsante con le case apre le tue località.
+Add, order, rename or delete your towns.	Aggiungi, ordina, rinomina o elimina le località.
+Choose the country, then write the town's name.	Scegli il paese, poi scrivi il nome della località.
+Keep a town's map on the phone, for when there is no internet.	Tieni sul telefono la mappa di una località, per quando manca internet.
+Your own towns stay until you delete them.	Le tue località restano finché non le elimini.
+Download a country's towns before a trip.	Scarica le località di un paese prima di un viaggio.
+The same towns, also at the top of the settings.	Le stesse località, anche in cima alle impostazioni.
+Slide sideways to go to the next town.	Scorri di lato per la località successiva.
+It looks for your position once.	Cerca una volta la tua posizione.
+When on, the weather follows you.	Se attivo, il meteo ti segue.
+The same switch, in the settings.	Lo stesso interruttore, nelle impostazioni.
+One tab for your town and one for each parcel.	Una scheda per la località e una per ogni parcella.
+A map with clouds, temperatures or rain.	Una mappa con nuvole, temperature o pioggia.
+Move it with one finger, zoom with two.	Spostala con un dito, ingrandisci con due.
+The other maps work the same way.	Le altre mappe funzionano allo stesso modo.
+The warnings are under the town. A tap shows details.	Le allerte sono sotto la località. Un tocco mostra i dettagli.
+Blue boxes about frost, fog or wind. They are not official.	Riquadri blu su gelo, nebbia o vento. Non sono ufficiali.
+It appears when there was an earthquake in the last day.	Compare se c'è stato un terremoto nell'ultimo giorno.
+On a day with an earthquake, it opens the list.	In un giorno con terremoto, apre l'elenco.
+The list stays saved, even without internet.	L'elenco resta salvato, anche senza internet.
+A tap on an earthquake shows the map and details.	Un tocco su un terremoto mostra mappa e dettagli.
+Recent earthquakes around you, with notifications.	Terremoti recenti intorno a te, con notifiche.
+Notifications about tornado warnings for your town.	Notifiche di allerte tornado per la tua località.
+Rain, snow, warnings and earthquakes, on your phone.	Pioggia, neve, allerte e terremoti sul telefono.
+A quiet notice in the morning, with the day's weather.	Un avviso discreto al mattino, con il meteo del giorno.
+The permissions the app needs, on one page.	Le autorizzazioni dell'app, in una sola pagina.
+A help for emergencies: your position and the way back.	Un aiuto per le emergenze: la posizione e la via del ritorno.
+A large compass with the nearest towns.	Una grande bussola con le località più vicine.
+It adds parcels and farm data. Turn it on in the settings.	Aggiunge parcelle e dati dell'azienda. Si attiva nelle impostazioni.
+It says if this is a good time to spray.	Dice se è un buon momento per trattare.
+The weather, soil and risks of one parcel.	Meteo, suolo e rischi di una parcella.
+A tap shows the hour's details.	Un tocco mostra i dettagli dell'ora.
+An estimate of the water held in the soil.	Una stima dell'acqua trattenuta nel suolo.
+Spraying, water, storms and degree days.	Trattamenti, acqua, temporali e gradi giorno.
+Extra official data for US towns.	Dati ufficiali in più per le località USA.
+All your parcels. ＋ adds a new one.	Tutte le tue parcelle. ＋ ne aggiunge una.
+The crop, its stage and what you did on the field.	La coltura, la sua fase e i lavori fatti in campo.
+One parcel with up to four crops.	Una parcella con fino a quattro colture.
+When the crop is ripe, the app asks you.	Quando la coltura è matura, l'app te lo chiede.
+Your parcels on the map: add, edit, delete.	Le parcelle sulla mappa: aggiungi, modifica, elimina.
+Choose satellite or map and one weather layer.	Scegli satellite o mappa e un livello meteo.
+A deleted parcel can be brought back for 15 days.	Una parcella eliminata si recupera per 15 giorni.
+Small windows with explanations. X closes them.	Piccole finestre con spiegazioni. X le chiude.
+A picture of the slopes around the parcel.	Un'immagine delle pendenze intorno alla parcella.
+Shows how long a distance on the map is.	Mostra quanto è lunga una distanza sulla mappa.
+Draw the parcel's outline and split it.	Disegna il contorno della parcella e dividila.
+The blue dot shows where you are.	Il punto blu mostra dove sei.
+Charts for each parcel, on four tabs.	Grafici di ogni parcella, in quattro schede.
+The bell on a parcel turns its notices on.	La campanella di una parcella attiva i suoi avvisi.
+Notices about disease risk and the wait before harvest.	Avvisi su rischio malattie e attesa prima del raccolto.
+The soil data are estimates, not measurements.	I dati del suolo sono stime, non misure.
+Choose the colours of the app.	Scegli i colori dell'app.
+Choose how the weather icons look.	Scegli l'aspetto delle icone meteo.
+New farm functions, still being worked on.	Nuove funzioni per l'azienda, ancora in lavorazione.
+Switches between light and dark.	Passa tra chiaro e scuro.
+The theme follows the light around you.	Il tema segue la luce intorno a te.
+A bar that makes the screen brighter or dimmer.	Una barra che schiarisce o scurisce lo schermo.
+Slide up or down on the left edge for brightness.	Scorri su o giù sul bordo sinistro per la luminosità.
+Choose the language of the app.	Scegli la lingua dell'app.
+°C or °F, 12-hour or 24-hour clock.	°C o °F, orologio a 12 o 24 ore.
+A dim clock while the phone charges at night.	Un orologio tenue mentre il telefono si carica di notte.
+The screen does not turn off while the app is open.	Lo schermo non si spegne mentre l'app è aperta.
+The weather on your phone's home screen.	Il meteo sulla schermata Home del telefono.
+The temperature and the next days or hours.	La temperatura e i prossimi giorni o ore.
+Coloured lines show the warnings.	Linee colorate mostrano le allerte.
+Choose the town, the background and the colours.	Scegli la località, lo sfondo e i colori.
+The widget follows you or stays on one town.	Il widget ti segue o resta su una località.
+Each setting opens in its place.	Ogni impostazione si apre al suo posto.
+One colour for all your widgets.	Un colore per tutti i tuoi widget.
+Snow, rain or sun drawn on the widget.	Neve, pioggia o sole disegnati sul widget.
+Choose what a tap on the widget does.	Scegli cosa fa un tocco sul widget.
+The weather updates by itself, more rarely at night.	Il meteo si aggiorna da solo, più di rado di notte.
+⚙︎ opens the settings.	⚙︎ apre le impostazioni.
+A short tour with made-up data.	Un breve giro con dati inventati.
+It explains the screen you are on.	Spiega la schermata in cui ti trovi.
+The bar at the bottom of the settings.	La barra in fondo alle impostazioni.
+Location, notifications and running in the background.	Posizione, notifiche ed esecuzione in background.
+Save your data or move it to another phone.	Salva i dati o spostali su un altro telefono.
+A record of what the app did, for reporting problems.	Un registro dell'app, per segnalare problemi.
+The page you are reading, with search.	La pagina che stai leggendo, con la ricerca.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	L'aiuto riempie lo schermo; la freccia indietro lo chiude. La prima scheda, Inizia qui, ha i tutorial e le domande più frequenti. «Mostrami» apre il tutorial al passo giusto e ti riporta qui. Ricerca: scrivi almeno 2 lettere.
+Send the download link to someone.	Invia a qualcuno il link per scaricare.
+About the app and what is new.	Informazioni sull'app e novità.
+See if there is a new version.	Controlla se c'è una nuova versione.
+The steps to install a new version.	I passi per installare una nuova versione.
+Choose how new versions are downloaded.	Scegli come scaricare le nuove versioni.
+On Samsung, this can stop the installing.	Su Samsung, questo può bloccare l'installazione.
+The app checks the file before installing it.	L'app controlla il file prima di installarlo.
+Try again or use the browser.	Riprova o usa il browser.
+Less ▴	Meno ▴
+Details ▾	Dettagli ▾
+Read	Leggi
+Start	Avvia
+Show me	Mostrami
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Aiuto. Comincia dalla prima scheda, Inizia qui: i tutorial e le domande più frequenti. «Mostrami» apre il passo giusto e ti riporta.

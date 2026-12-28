@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Visandi all valige igale osale praegune ja järgmine kultuur. Osa saab kustutada: vabanenud pindala või kogu põllu jagate uuesti; ajalugu jääb põllule. Salvesta hoiab jaotuse.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Muuda punkte: kirjutage iga nurga arvud, lisage või kustutage punkt. Teid hoiatatakse, kui arvud näivad vahetuses või punkt jääb põllust kaugele. Salvesta viib piirjoone sinna.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordinaadid: ametlik võrk, muutmata kujul.
+Start here	Alusta siit
+Learn on screen	Õpi ekraanil
+The screen, the settings, the widgets.	Ekraan, seaded, vidinad.
+Parcels, spraying, statistics.	Põllud, pritsimine, statistika.
+For emergencies only.	Ainult hädaolukorraks.
+A simulation with made-up data. Nothing is saved.	Simulatsioon väljamõeldud andmetega. Midagi ei salvestata.
+What do you want to do?	Mida soovid teha?
+Open the list of towns and search for it.	Ava asulate loend ja otsi seda.
+How do I add a town?	Kuidas asulat lisada?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Majadega nupp avab loendi. Luup avab otsinguga kaardi: kirjuta nimi ja vajuta Lisa.
+Turn Notifications on in the settings.	Lülita seadetes sisse Teavitused.
+How do I get warnings?	Kuidas saada hoiatusi?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Hoiatused ja käitumine › Teavitused. Et need tuleksid ka suletud rakendusega, anna load: ⚙︎ › Load.
+Hold the phone's home screen and choose Widgets.	Hoia avakuva all ja vali Vidinad.
+How do I put the widget on the screen?	Kuidas lisada vidin ekraanile?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Hoia avakuva all › Vidinad › Meteo Alarm. Lohista soovitud kohta; servadest lohistades muutub paigutus.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Lülita sisse Põllumehe režiim ja vajuta lehel Põllud ＋.
+How do I add a parcel?	Kuidas põldu lisada?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Põllud, siis ＋. Pane nööpnõel põllule ja vajuta Salvesta. Seejärel vali kultuur ja külvikuupäev.
+Open the parcel and choose Treatment.	Ava põld ja vali Pritsimine.
+How do I record a spraying?	Kuidas pritsimist kirja panna?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Põllu statistikas vajuta jaotises Salvesta nuppu Pritsimine: vahend, tüüp ja kogus.
+Check the internet, then pull the page down.	Kontrolli internetti ja tõmba leht alla.
+What if it does not update?	Mis siis, kui ei uuene?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Kui ikka ei uuene: ⚙︎ › Load › Töö taustal › Luba. Seejärel otsi uut versiooni: ⚙︎ › Uuenda.
+Miles and °F for towns in the US.	Miilid ja °F USA asulatele.
+Official US warnings, coloured by how serious they are.	Ametlikud USA hoiatused, värv raskuse järgi.
+The clock shows the town's own time.	Kell näitab asula aega.
+The weather now is on top. Slide the page up to see more.	Praegune ilm on üleval. Lükka lehte üles.
+Towns, location, brightness and theme.	Asulad, asukoht, heledus ja teema.
+A tap on it downloads the weather again.	Puudutus laadib ilma uuesti.
+The next days, with their weather.	Järgmised päevad ja nende ilm.
+Sun, UV, wind and more. A tap explains a box.	Päike, UV, tuul ja muu. Puudutus selgitab kasti.
+The two best daylight hours to go out.	Kaks parimat valget tundi väljaminekuks.
+A tap shows the rain hour by hour.	Puudutus näitab vihma tundide kaupa.
+Slide a row with your finger to see the rest.	Lükka rida sõrmega, et näha ülejäänut.
+Pull the page down to refresh the weather.	Ilma värskendamiseks tõmba leht alla.
+A round button shows its name when tapped.	Ümar nupp näitab puudutamisel nime.
+The icons move for a few seconds, then stay still.	Ikoonid liiguvad veidi ja jäävad seisma.
+It points where the wind is blowing.	Näitab, kuhu tuul puhub.
+Shows if you have Wi-Fi or mobile data.	Näitab, kas on Wi-Fi või mobiilne andmeside.
+The clock and the date sit next to the camera.	Kell ja kuupäev on kaamera kõrval.
+The Aa button makes the text larger or smaller.	Nupp Aa suurendab või vähendab teksti.
+With the screen off, the app closes by itself.	Väljas ekraaniga sulgub rakendus ise.
+The button with houses opens your towns.	Majadega nupp avab sinu asulad.
+Add, order, rename or delete your towns.	Lisa, järjesta, nimeta ümber või kustuta.
+Choose the country, then write the town's name.	Vali riik ja kirjuta asula nimi.
+Keep a town's map on the phone, for when there is no internet.	Hoia asula kaarti telefonis internetita ajaks.
+Your own towns stay until you delete them.	Sinu asulad jäävad, kuni need kustutad.
+Download a country's towns before a trip.	Laadi enne reisi alla riigi asulad.
+The same towns, also at the top of the settings.	Samad asulad ka seadete ülaosas.
+Slide sideways to go to the next town.	Järgmise asula jaoks libista küljele.
+It looks for your position once.	Otsib sinu asukohta üks kord.
+When on, the weather follows you.	Sees olles käib ilm sinuga kaasas.
+The same switch, in the settings.	Sama lüliti seadetes.
+One tab for your town and one for each parcel.	Sakk asulale ja üks igale põllule.
+A map with clouds, temperatures or rain.	Kaart pilvede, temperatuuri või vihmaga.
+Move it with one finger, zoom with two.	Liiguta ühe sõrmega, suumi kahega.
+The other maps work the same way.	Teised kaardid töötavad samamoodi.
+The warnings are under the town. A tap shows details.	Hoiatused on asula all. Puuduta üksikasjadeks.
+Blue boxes about frost, fog or wind. They are not official.	Sinised kastid: hall, udu või tuul. Pole ametlikud.
+It appears when there was an earthquake in the last day.	Ilmub, kui viimase päeva jooksul oli maavärin.
+On a day with an earthquake, it opens the list.	Maavärinaga päeval avab loendi.
+The list stays saved, even without internet.	Loend jääb alles ka internetita.
+A tap on an earthquake shows the map and details.	Maavärina puudutus näitab kaarti ja andmeid.
+Recent earthquakes around you, with notifications.	Hiljutised maavärinad lähedal, teavitustega.
+Notifications about tornado warnings for your town.	Teavitused tornaadohoiatustest sinu asulas.
+Rain, snow, warnings and earthquakes, on your phone.	Vihm, lumi, hoiatused ja maavärinad telefonis.
+A quiet notice in the morning, with the day's weather.	Vaikne hommikune teade päeva ilmaga.
+The permissions the app needs, on one page.	Rakenduse load ühel lehel.
+A help for emergencies: your position and the way back.	Abi hädas: sinu asukoht ja tagasitee.
+A large compass with the nearest towns.	Suur kompass lähimate asulatega.
+It adds parcels and farm data. Turn it on in the settings.	Lisab põllud ja talu andmed. Lülita seadetes sisse.
+It says if this is a good time to spray.	Ütleb, kas on hea aeg pritsida.
+The weather, soil and risks of one parcel.	Ühe põllu ilm, muld ja riskid.
+A tap shows the hour's details.	Puudutus näitab tunni üksikasju.
+An estimate of the water held in the soil.	Hinnang mullas hoitud veele.
+Spraying, water, storms and degree days.	Pritsimine, vesi, tormid ja soojussumma.
+Extra official data for US towns.	Lisaandmed USA asulatele.
+All your parcels. ＋ adds a new one.	Kõik sinu põllud. ＋ lisab uue.
+The crop, its stage and what you did on the field.	Kultuur, selle faas ja põllutööd.
+One parcel with up to four crops.	Üks põld kuni nelja kultuuriga.
+When the crop is ripe, the app asks you.	Kui kultuur on küps, küsib rakendus.
+Your parcels on the map: add, edit, delete.	Põllud kaardil: lisa, muuda, kustuta.
+Choose satellite or map and one weather layer.	Vali satelliit või kaart ja üks ilmakiht.
+A deleted parcel can be brought back for 15 days.	Kustutatud põllu saab 15 päeva jooksul tagasi.
+Small windows with explanations. X closes them.	Väikesed selgitavad aknad. X sulgeb need.
+A picture of the slopes around the parcel.	Pilt põldu ümbritsevatest nõlvadest.
+Shows how long a distance on the map is.	Näitab vahemaa pikkust kaardil.
+Draw the parcel's outline and split it.	Joonista põllu piirjoon ja jaga see.
+The blue dot shows where you are.	Sinine punkt näitab, kus oled.
+Charts for each parcel, on four tabs.	Põllu graafikud neljal sakil.
+The bell on a parcel turns its notices on.	Põllu kelluke lülitab selle teated sisse.
+Notices about disease risk and the wait before harvest.	Teated haigusriskist ja ooteajast enne koristust.
+The soil data are estimates, not measurements.	Mullaandmed on hinnangud, mitte mõõtmised.
+Choose the colours of the app.	Vali rakenduse värvid.
+Choose how the weather icons look.	Vali ilmaikoonide välimus.
+New farm functions, still being worked on.	Uued talu funktsioonid, veel töös.
+Switches between light and dark.	Vahetab heledat ja tumedat.
+The theme follows the light around you.	Teema järgib ümbritsevat valgust.
+A bar that makes the screen brighter or dimmer.	Riba, mis teeb ekraani heledamaks või tumedamaks.
+Slide up or down on the left edge for brightness.	Heledus: libista vasakus servas üles või alla.
+Choose the language of the app.	Vali rakenduse keel.
+°C or °F, 12-hour or 24-hour clock.	°C või °F, 12 või 24 tunni kell.
+A dim clock while the phone charges at night.	Hämar kell öise laadimise ajal.
+The screen does not turn off while the app is open.	Ekraan ei kustu, kuni rakendus on avatud.
+The weather on your phone's home screen.	Ilm telefoni avakuval.
+The temperature and the next days or hours.	Temperatuur ja järgmised päevad või tunnid.
+Coloured lines show the warnings.	Värvilised jooned näitavad hoiatusi.
+Choose the town, the background and the colours.	Vali asula, taust ja värvid.
+The widget follows you or stays on one town.	Vidin käib sinuga või jääb ühte asulasse.
+Each setting opens in its place.	Iga seade avaneb oma kohal.
+One colour for all your widgets.	Üks värv kõigile vidinatele.
+Snow, rain or sun drawn on the widget.	Vidinale joonistatud lumi, vihm või päike.
+Choose what a tap on the widget does.	Vali, mida teeb puudutus vidinal.
+The weather updates by itself, more rarely at night.	Ilm uueneb ise, öösel harvem.
+⚙︎ opens the settings.	⚙︎ avab seaded.
+A short tour with made-up data.	Lühike ringkäik väljamõeldud andmetega.
+It explains the screen you are on.	Selgitab ekraani, kus oled.
+The bar at the bottom of the settings.	Riba seadete allosas.
+Location, notifications and running in the background.	Asukoht, teavitused ja töö taustal.
+Save your data or move it to another phone.	Salvesta andmed või vii need teise telefoni.
+A record of what the app did, for reporting problems.	Rakenduse logi probleemidest teatamiseks.
+The page you are reading, with search.	Loetav leht koos otsinguga.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Abi täidab ekraani; tagasinool sulgeb selle. Esimesel sakil, Alusta siit, on õpetused ja sagedasemad küsimused. „Näita“ avab õpetuse õigest sammust ja toob sind tagasi. Otsing: kirjuta vähemalt 2 tähte.
+Send the download link to someone.	Saada kellelegi allalaadimislink.
+About the app and what is new.	Rakendusest ja uudistest.
+See if there is a new version.	Vaata, kas on uus versioon.
+The steps to install a new version.	Uue versiooni paigaldamise sammud.
+Choose how new versions are downloaded.	Vali, kuidas uusi versioone laaditakse.
+On Samsung, this can stop the installing.	Samsungis võib see paigaldamist takistada.
+The app checks the file before installing it.	Rakendus kontrollib faili enne paigaldamist.
+Try again or use the browser.	Proovi uuesti või kasuta brauserit.
+Less ▴	Vähem ▴
+Details ▾	Üksikasjad ▾
+Read	Loe
+Start	Alusta
+Show me	Näita
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Abi. Alusta esimesest sakist, Alusta siit: õpetused ja sagedasemad küsimused. „Näita“ avab õige sammu ja toob sind tagasi.

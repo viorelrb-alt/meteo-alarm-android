@@ -3094,3 +3094,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Taslağın altında her parça için şimdiki ve sonraki ürünü seçin. Bir parça silinebilir: boşalan alanı veya tüm parseli yeniden bölersiniz; geçmiş parselde kalır. Kaydet bölmeyi tutar.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Noktaları düzenle: her köşenin rakamlarını yazın, nokta ekleyin veya silin. İki sayı yer değiştirmiş görünürse veya nokta parselden uzaksa uyarılırsınız. Kaydet sınırı oraya koyar.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordinatları: resmî ızgara, değiştirilmeden kullanılır.
+Start here	Buradan başlayın
+Learn on screen	Ekranda öğrenin
+The screen, the settings, the widgets.	Ekran, ayarlar, widget'lar.
+Parcels, spraying, statistics.	Parseller, ilaçlama, istatistik.
+For emergencies only.	Yalnızca acil durumlar için.
+A simulation with made-up data. Nothing is saved.	Uydurma verilerle bir canlandırma. Hiçbir şey kaydedilmez.
+What do you want to do?	Ne yapmak istiyorsunuz?
+Open the list of towns and search for it.	Yer listesini açın ve arayın.
+How do I add a town?	Nasıl yer eklerim?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Evli düğme listeyi açar. Büyüteç aramalı haritayı açar: adı yazın ve Ekle'ye basın.
+Turn Notifications on in the settings.	Ayarlardan Bildirimler'i açın.
+How do I get warnings?	Uyarıları nasıl alırım?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Uyarılar ve davranış › Bildirimler. Uygulama kapalıyken de gelmesi için izinleri verin: ⚙︎ › İzinler.
+Hold the phone's home screen and choose Widgets.	Ana ekrana basılı tutun ve Widget'lar'ı seçin.
+How do I put the widget on the screen?	Widget'ı ekrana nasıl koyarım?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Ana ekrana basılı tutun › Widget'lar › Meteo Alarm. İstediğiniz yere sürükleyin; düzeni değiştirmek için kenarlarından çekin.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Çiftçi modunu açın, sonra Parseller sayfasında ＋'ya basın.
+How do I add a parcel?	Nasıl parsel eklerim?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parseller, sonra ＋. İğneyi tarlaya koyup Kaydet'e basın. Sonra ürünü ve ekim tarihini seçin.
+Open the parcel and choose Treatment.	Parseli açın ve İlaçlama'yı seçin.
+How do I record a spraying?	İlaçlamayı nasıl kaydederim?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Parsel istatistiğinde Kaydet altında İlaçlama'ya basın: ilaç, tür ve doz.
+Check the internet, then pull the page down.	İnterneti kontrol edin, sonra sayfayı aşağı çekin.
+What if it does not update?	Güncellenmezse ne yapmalı?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Hâlâ güncellenmiyorsa: ⚙︎ › İzinler › Arka planda çalışma › İzin ver. Sonra yeni sürüm arayın: ⚙︎ › Güncelle.
+Miles and °F for towns in the US.	ABD'deki yerler için mil ve °F.
+Official US warnings, coloured by how serious they are.	Resmî ABD uyarıları, ciddiyete göre renkli.
+The clock shows the town's own time.	Saat, o yerin saatini gösterir.
+The weather now is on top. Slide the page up to see more.	Şu anki hava üstte. Fazlası için yukarı kaydırın.
+Towns, location, brightness and theme.	Yerler, konum, parlaklık ve tema.
+A tap on it downloads the weather again.	Dokunmak havayı yeniden indirir.
+The next days, with their weather.	Sonraki günler ve havaları.
+Sun, UV, wind and more. A tap explains a box.	Güneş, UV, rüzgâr ve fazlası. Dokunun, açıklar.
+The two best daylight hours to go out.	Dışarı çıkmak için en iyi iki aydınlık saat.
+A tap shows the rain hour by hour.	Dokunmak yağmuru saat saat gösterir.
+Slide a row with your finger to see the rest.	Gerisini görmek için satırı parmağınızla kaydırın.
+Pull the page down to refresh the weather.	Havayı yenilemek için sayfayı aşağı çekin.
+A round button shows its name when tapped.	Yuvarlak düğme dokununca adını gösterir.
+The icons move for a few seconds, then stay still.	Simgeler kısa süre hareket eder, sonra durur.
+It points where the wind is blowing.	Rüzgârın nereye estiğini gösterir.
+Shows if you have Wi-Fi or mobile data.	Wi-Fi veya mobil veri olup olmadığını gösterir.
+The clock and the date sit next to the camera.	Saat ve tarih kameranın yanındadır.
+The Aa button makes the text larger or smaller.	Aa düğmesi yazıyı büyütür veya küçültür.
+With the screen off, the app closes by itself.	Ekran kapanınca uygulama kendiliğinden kapanır.
+The button with houses opens your towns.	Evli düğme yerlerinizi açar.
+Add, order, rename or delete your towns.	Yer ekleyin, sıralayın, adlandırın veya silin.
+Choose the country, then write the town's name.	Ülkeyi seçin, sonra yerin adını yazın.
+Keep a town's map on the phone, for when there is no internet.	İnternet yokken diye bir yerin haritasını telefonda tutun.
+Your own towns stay until you delete them.	Kendi yerleriniz siz silene dek kalır.
+Download a country's towns before a trip.	Yolculuktan önce bir ülkenin yerlerini indirin.
+The same towns, also at the top of the settings.	Aynı yerler, ayarların üstünde de.
+Slide sideways to go to the next town.	Sonraki yere geçmek için yana kaydırın.
+It looks for your position once.	Konumunuzu bir kez arar.
+When on, the weather follows you.	Açıkken hava sizi izler.
+The same switch, in the settings.	Aynı anahtar, ayarlarda.
+One tab for your town and one for each parcel.	Yeriniz için bir sekme, her parsel için bir sekme.
+A map with clouds, temperatures or rain.	Bulut, sıcaklık veya yağmur haritası.
+Move it with one finger, zoom with two.	Tek parmakla kaydırın, iki parmakla yakınlaştırın.
+The other maps work the same way.	Diğer haritalar da aynı çalışır.
+The warnings are under the town. A tap shows details.	Uyarılar yerin altındadır. Ayrıntı için dokunun.
+Blue boxes about frost, fog or wind. They are not official.	Don, sis veya rüzgâr için mavi kutular. Resmî değildir.
+It appears when there was an earthquake in the last day.	Son bir günde deprem olduysa görünür.
+On a day with an earthquake, it opens the list.	Depremli bir günde listeyi açar.
+The list stays saved, even without internet.	Liste internet olmadan da kayıtlı kalır.
+A tap on an earthquake shows the map and details.	Depreme dokunmak harita ve ayrıntı gösterir.
+Recent earthquakes around you, with notifications.	Çevrenizdeki son depremler, bildirimlerle.
+Notifications about tornado warnings for your town.	Yeriniz için hortum uyarısı bildirimleri.
+Rain, snow, warnings and earthquakes, on your phone.	Yağmur, kar, uyarı ve depremler telefonunuzda.
+A quiet notice in the morning, with the day's weather.	Sabah günün havasıyla sessiz bir bildirim.
+The permissions the app needs, on one page.	Uygulamanın izinleri tek sayfada.
+A help for emergencies: your position and the way back.	Acil durumda yardım: konumunuz ve dönüş yolu.
+A large compass with the nearest towns.	En yakın yerleri gösteren büyük pusula.
+It adds parcels and farm data. Turn it on in the settings.	Parsel ve çiftlik verisi ekler. Ayarlardan açın.
+It says if this is a good time to spray.	İlaçlama için uygun zaman mı, söyler.
+The weather, soil and risks of one parcel.	Bir parselin havası, toprağı ve riskleri.
+A tap shows the hour's details.	Dokunmak saatin ayrıntısını gösterir.
+An estimate of the water held in the soil.	Toprakta tutulan suyun tahmini.
+Spraying, water, storms and degree days.	İlaçlama, su, fırtına ve gün-derece.
+Extra official data for US towns.	ABD yerleri için ek resmî veriler.
+All your parcels. ＋ adds a new one.	Tüm parselleriniz. ＋ yenisini ekler.
+The crop, its stage and what you did on the field.	Ürün, evresi ve tarlada yaptıklarınız.
+One parcel with up to four crops.	En çok dört ürünlü tek parsel.
+When the crop is ripe, the app asks you.	Ürün olgunlaşınca uygulama size sorar.
+Your parcels on the map: add, edit, delete.	Haritada parseller: ekle, düzenle, sil.
+Choose satellite or map and one weather layer.	Uydu veya harita ve bir hava katmanı seçin.
+A deleted parcel can be brought back for 15 days.	Silinen parsel 15 gün geri alınabilir.
+Small windows with explanations. X closes them.	Açıklamalı küçük pencereler. X kapatır.
+A picture of the slopes around the parcel.	Parselin çevresindeki eğimlerin resmi.
+Shows how long a distance on the map is.	Haritada bir mesafenin uzunluğunu gösterir.
+Draw the parcel's outline and split it.	Parselin sınırını çizin ve bölün.
+The blue dot shows where you are.	Mavi nokta nerede olduğunuzu gösterir.
+Charts for each parcel, on four tabs.	Her parsel için dört sekmede grafikler.
+The bell on a parcel turns its notices on.	Parseldeki zil bildirimlerini açar.
+Notices about disease risk and the wait before harvest.	Hastalık riski ve hasat öncesi bekleme bildirimleri.
+The soil data are estimates, not measurements.	Toprak verileri ölçüm değil, tahmindir.
+Choose the colours of the app.	Uygulamanın renklerini seçin.
+Choose how the weather icons look.	Hava simgelerinin görünümünü seçin.
+New farm functions, still being worked on.	Yeni çiftlik işlevleri, hâlâ geliştiriliyor.
+Switches between light and dark.	Açık ve koyu arasında geçer.
+The theme follows the light around you.	Tema çevrenizdeki ışığı izler.
+A bar that makes the screen brighter or dimmer.	Ekranı açan veya karartan bir çubuk.
+Slide up or down on the left edge for brightness.	Parlaklık: sol kenarda yukarı veya aşağı kaydırın.
+Choose the language of the app.	Uygulamanın dilini seçin.
+°C or °F, 12-hour or 24-hour clock.	°C veya °F, 12 ya da 24 saat.
+A dim clock while the phone charges at night.	Gece şarjda loş bir saat.
+The screen does not turn off while the app is open.	Uygulama açıkken ekran kapanmaz.
+The weather on your phone's home screen.	Telefonun ana ekranında hava.
+The temperature and the next days or hours.	Sıcaklık ve sonraki günler veya saatler.
+Coloured lines show the warnings.	Renkli çizgiler uyarıları gösterir.
+Choose the town, the background and the colours.	Yeri, arka planı ve renkleri seçin.
+The widget follows you or stays on one town.	Widget sizi izler veya tek yerde kalır.
+Each setting opens in its place.	Her ayar kendi yerinde açılır.
+One colour for all your widgets.	Tüm widget'lar için tek renk.
+Snow, rain or sun drawn on the widget.	Widget'ta çizili kar, yağmur veya güneş.
+Choose what a tap on the widget does.	Widget'a dokunmanın ne yapacağını seçin.
+The weather updates by itself, more rarely at night.	Hava kendiliğinden güncellenir, gece daha seyrek.
+⚙︎ opens the settings.	⚙︎ ayarları açar.
+A short tour with made-up data.	Uydurma verilerle kısa bir tur.
+It explains the screen you are on.	Bulunduğunuz ekranı anlatır.
+The bar at the bottom of the settings.	Ayarların altındaki çubuk.
+Location, notifications and running in the background.	Konum, bildirimler ve arka planda çalışma.
+Save your data or move it to another phone.	Verilerinizi kaydedin veya başka telefona taşıyın.
+A record of what the app did, for reporting problems.	Sorun bildirmek için uygulama kaydı.
+The page you are reading, with search.	Okuduğunuz sayfa, aramalı.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Yardım ekranı kaplar; geri oku kapatır. İlk sekme olan Buradan başlayın, öğreticileri ve en sık soruları içerir. "Göster" öğreticiyi doğru adımda açar ve sizi buraya döndürür. Arama: en az 2 harf yazın.
+Send the download link to someone.	Birine indirme bağlantısını gönderin.
+About the app and what is new.	Uygulama ve yenilikler hakkında.
+See if there is a new version.	Yeni sürüm var mı bakın.
+The steps to install a new version.	Yeni sürümü kurma adımları.
+Choose how new versions are downloaded.	Yeni sürümlerin nasıl indirileceğini seçin.
+On Samsung, this can stop the installing.	Samsung'da bu, kurulumu engelleyebilir.
+The app checks the file before installing it.	Uygulama kurmadan önce dosyayı denetler.
+Try again or use the browser.	Yeniden deneyin veya tarayıcıyı kullanın.
+Less ▴	Daha az ▴
+Details ▾	Ayrıntılar ▾
+Read	Oku
+Start	Başlat
+Show me	Göster
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Yardım. İlk sekme Buradan başlayın ile başlayın: öğreticiler ve en sık sorular. "Göster" doğru adımı açar ve sizi döndürür.

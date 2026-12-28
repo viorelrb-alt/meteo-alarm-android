@@ -1,5 +1,5 @@
-versiune=270.3.022
-apk=MeteoAlarmAndroid-v3.022.apk
-marime=20785244
-apk2=MeteoAlarmAndroid-v3.022.direct.apk
-marime2=20785244
+versiune=271.3.023
+apk=MeteoAlarmAndroid-v3.023.apk
+marime=20924508
+apk2=MeteoAlarmAndroid-v3.023.direct.apk
+marime2=20924508

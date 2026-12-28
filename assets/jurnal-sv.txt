@@ -1,5 +1,6 @@
-Nuvarande version: v.3.022 · 28.12.2026
+Nuvarande version: v.3.023 · 28.12.2026
 » Kort sagt, vad den här versionen ger:
+»@help Ny hjälp|På hela skärmen, med fliken ”Börja här” och knappar ”Visa mig” som öppnar genomgången vid rätt steg.
 »@log Varningar per ort|Loggen visar om ortens område hade en varning eller om namnen inte stämmer.
 »@parcel Dela på hela skärmen|Välj längd eller bredd, antal delar och varje areal; flytta eller skriv punkterna och välj gröda.
 »@map Koordinater|Läs, redigera och exportera (CSV, KML) i landets system; i Rumänien Stereo 70 med RomGEO-data.

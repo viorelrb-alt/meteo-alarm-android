@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Po eskizu kiekvienai daliai pasirinkite dabartinį ir kitą pasėlį. Dalį galima ištrinti: atlaisvintą plotą ar visą sklypą dalijate iš naujo; istorija lieka prie sklypo. Įrašyti išsaugo padalijimą.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Taisyti taškus: įrašykite kiekvieno kampo skaičius, pridėkite ar ištrinkite tašką. Jus įspėja, jei skaičiai atrodo sukeisti ar taškas toli nuo sklypo. Įrašyti perkelia kontūrą ten.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordinatės: oficialus tinklelis, naudojamas nepakeistas.
+Start here	Pradėkite čia
+Learn on screen	Mokykitės ekrane
+The screen, the settings, the widgets.	Ekranas, nustatymai, valdikliai.
+Parcels, spraying, statistics.	Laukai, purškimas, statistika.
+For emergencies only.	Tik avariniams atvejams.
+A simulation with made-up data. Nothing is saved.	Modeliavimas su išgalvotais duomenimis. Niekas neišsaugoma.
+What do you want to do?	Ką norite daryti?
+Open the list of towns and search for it.	Atverkite vietovių sąrašą ir suraskite.
+How do I add a town?	Kaip pridėti vietovę?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Mygtukas su nameliais atveria sąrašą. Lupa atveria žemėlapį su paieška: įrašykite pavadinimą ir spauskite Pridėti.
+Turn Notifications on in the settings.	Įjunkite Pranešimai nustatymuose.
+How do I get warnings?	Kaip gauti įspėjimus?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Įspėjimai ir elgsena › Pranešimai. Kad ateitų ir uždarius programėlę, suteikite leidimus: ⚙︎ › Leidimai.
+Hold the phone's home screen and choose Widgets.	Palaikykite pradžios ekraną ir pasirinkite Valdikliai.
+How do I put the widget on the screen?	Kaip įdėti valdiklį į ekraną?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Palaikykite pradžios ekraną › Valdikliai › Meteo Alarm. Nutempkite, kur norite; tempdami kraštus keičiate išdėstymą.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Įjunkite Ūkininko režimas ir puslapyje Laukai spauskite ＋.
+How do I add a parcel?	Kaip pridėti lauką?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Laukai, tada ＋. Įsmeikite smeigtuką į lauką ir spauskite Išsaugoti. Tada pasirinkite kultūrą ir sėjos datą.
+Open the parcel and choose Treatment.	Atverkite lauką ir pasirinkite Purškimas.
+How do I record a spraying?	Kaip užrašyti purškimą?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Lauko statistikoje, skiltyje Įrašyti, spauskite Purškimas: priemonė, tipas ir norma.
+Check the internet, then pull the page down.	Patikrinkite internetą ir patraukite puslapį žemyn.
+What if it does not update?	O jei neatsinaujina?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Jei vis tiek neatsinaujina: ⚙︎ › Leidimai › Veikimas fone › Leisti. Tada ieškokite naujos versijos: ⚙︎ › Atnaujinti.
+Miles and °F for towns in the US.	Mylios ir °F JAV vietovėms.
+Official US warnings, coloured by how serious they are.	Oficialūs JAV įspėjimai, spalva pagal rimtumą.
+The clock shows the town's own time.	Laikrodis rodo vietovės laiką.
+The weather now is on top. Slide the page up to see more.	Dabartiniai orai viršuje. Braukite aukštyn.
+Towns, location, brightness and theme.	Vietovės, buvimo vieta, ryškumas ir tema.
+A tap on it downloads the weather again.	Palietus orai atsisiunčiami iš naujo.
+The next days, with their weather.	Kitos dienos ir jų orai.
+Sun, UV, wind and more. A tap explains a box.	Saulė, UV, vėjas ir kt. Palietus paaiškinama.
+The two best daylight hours to go out.	Dvi geriausios šviesios valandos išeiti.
+A tap shows the rain hour by hour.	Palietus rodomas lietus pagal valandas.
+Slide a row with your finger to see the rest.	Braukite eilutę pirštu, kad matytumėte likusią.
+Pull the page down to refresh the weather.	Patraukite puslapį žemyn orams atnaujinti.
+A round button shows its name when tapped.	Apvalus mygtukas palietus rodo pavadinimą.
+The icons move for a few seconds, then stay still.	Piktogramos trumpai juda ir sustoja.
+It points where the wind is blowing.	Rodo, kur pučia vėjas.
+Shows if you have Wi-Fi or mobile data.	Rodo, ar yra „Wi-Fi“ ar mobilieji duomenys.
+The clock and the date sit next to the camera.	Laikrodis ir data šalia kameros.
+The Aa button makes the text larger or smaller.	Mygtukas Aa didina arba mažina tekstą.
+With the screen off, the app closes by itself.	Išjungus ekraną programėlė užsidaro pati.
+The button with houses opens your towns.	Mygtukas su nameliais atveria jūsų vietoves.
+Add, order, rename or delete your towns.	Pridėkite, rikiuokite, pervadinkite ar trinkite.
+Choose the country, then write the town's name.	Pasirinkite šalį ir įrašykite pavadinimą.
+Keep a town's map on the phone, for when there is no internet.	Laikykite vietovės žemėlapį telefone, kai nėra interneto.
+Your own towns stay until you delete them.	Jūsų vietovės lieka, kol jų neištrinate.
+Download a country's towns before a trip.	Prieš kelionę atsisiųskite šalies vietoves.
+The same towns, also at the top of the settings.	Tos pačios vietovės ir nustatymų viršuje.
+Slide sideways to go to the next town.	Braukite į šoną į kitą vietovę.
+It looks for your position once.	Kartą ieško jūsų padėties.
+When on, the weather follows you.	Įjungus orai seka paskui jus.
+The same switch, in the settings.	Tas pats jungiklis nustatymuose.
+One tab for your town and one for each parcel.	Kortelė vietovei ir po vieną kiekvienam laukui.
+A map with clouds, temperatures or rain.	Žemėlapis su debesimis, temperatūra ar lietumi.
+Move it with one finger, zoom with two.	Stumkite vienu pirštu, artinkite dviem.
+The other maps work the same way.	Kiti žemėlapiai veikia taip pat.
+The warnings are under the town. A tap shows details.	Įspėjimai po vietove. Palieskite dėl detalių.
+Blue boxes about frost, fog or wind. They are not official.	Mėlyni langeliai apie šalną, rūką, vėją. Neoficialūs.
+It appears when there was an earthquake in the last day.	Atsiranda, jei per parą buvo žemės drebėjimas.
+On a day with an earthquake, it opens the list.	Dieną su drebėjimu atveria sąrašą.
+The list stays saved, even without internet.	Sąrašas lieka išsaugotas ir be interneto.
+A tap on an earthquake shows the map and details.	Palietus drebėjimą rodomas žemėlapis ir detalės.
+Recent earthquakes around you, with notifications.	Naujausi žemės drebėjimai aplink, su pranešimais.
+Notifications about tornado warnings for your town.	Pranešimai apie tornadą jūsų vietovėje.
+Rain, snow, warnings and earthquakes, on your phone.	Lietus, sniegas, įspėjimai ir drebėjimai telefone.
+A quiet notice in the morning, with the day's weather.	Tylus rytinis pranešimas su dienos orais.
+The permissions the app needs, on one page.	Programėlės leidimai viename puslapyje.
+A help for emergencies: your position and the way back.	Pagalba nelaimėje: jūsų vieta ir kelias atgal.
+A large compass with the nearest towns.	Didelis kompasas su artimiausiomis vietovėmis.
+It adds parcels and farm data. Turn it on in the settings.	Prideda laukus ir ūkio duomenis. Įjunkite nustatymuose.
+It says if this is a good time to spray.	Pasako, ar geras metas purkšti.
+The weather, soil and risks of one parcel.	Vieno lauko orai, dirva ir rizikos.
+A tap shows the hour's details.	Palietus rodomos valandos detalės.
+An estimate of the water held in the soil.	Dirvoje sulaikyto vandens įvertis.
+Spraying, water, storms and degree days.	Purškimas, vanduo, audros ir temperatūrų suma.
+Extra official data for US towns.	Papildomi oficialūs duomenys JAV vietovėms.
+All your parcels. ＋ adds a new one.	Visi jūsų laukai. ＋ prideda naują.
+The crop, its stage and what you did on the field.	Kultūra, jos tarpsnis ir darbai lauke.
+One parcel with up to four crops.	Vienas laukas iki keturių kultūrų.
+When the crop is ripe, the app asks you.	Kai kultūra subręsta, programėlė paklausia.
+Your parcels on the map: add, edit, delete.	Laukai žemėlapyje: pridėti, keisti, trinti.
+Choose satellite or map and one weather layer.	Pasirinkite palydovą ar žemėlapį ir orų sluoksnį.
+A deleted parcel can be brought back for 15 days.	Ištrintą lauką galima atkurti 15 dienų.
+Small windows with explanations. X closes them.	Maži paaiškinimų langai. X uždaro.
+A picture of the slopes around the parcel.	Šlaitų aplink lauką vaizdas.
+Shows how long a distance on the map is.	Rodo atstumo ilgį žemėlapyje.
+Draw the parcel's outline and split it.	Nubraižykite lauko kontūrą ir padalykite.
+The blue dot shows where you are.	Mėlynas taškas rodo, kur esate.
+Charts for each parcel, on four tabs.	Lauko diagramos keturiose kortelėse.
+The bell on a parcel turns its notices on.	Lauko varpelis įjungia jo pranešimus.
+Notices about disease risk and the wait before harvest.	Apie ligų riziką ir laukimo laiką prieš derlių.
+The soil data are estimates, not measurements.	Dirvos duomenys yra įverčiai, ne matavimai.
+Choose the colours of the app.	Pasirinkite programėlės spalvas.
+Choose how the weather icons look.	Pasirinkite orų piktogramų išvaizdą.
+New farm functions, still being worked on.	Naujos ūkio funkcijos, dar kuriamos.
+Switches between light and dark.	Perjungia šviesią ir tamsią.
+The theme follows the light around you.	Tema seka aplinkos šviesą.
+A bar that makes the screen brighter or dimmer.	Juosta, šviesinanti ar tamsinanti ekraną.
+Slide up or down on the left edge for brightness.	Ryškumas: braukite kairiu kraštu aukštyn ar žemyn.
+Choose the language of the app.	Pasirinkite programėlės kalbą.
+°C or °F, 12-hour or 24-hour clock.	°C arba °F, 12 ar 24 valandų laikrodis.
+A dim clock while the phone charges at night.	Blankus laikrodis kraunant naktį.
+The screen does not turn off while the app is open.	Ekranas neužgęsta, kol programėlė atverta.
+The weather on your phone's home screen.	Orai telefono pradžios ekrane.
+The temperature and the next days or hours.	Temperatūra ir kitos dienos ar valandos.
+Coloured lines show the warnings.	Spalvotos linijos rodo įspėjimus.
+Choose the town, the background and the colours.	Pasirinkite vietovę, foną ir spalvas.
+The widget follows you or stays on one town.	Valdiklis seka jus arba lieka vienoje vietovėje.
+Each setting opens in its place.	Kiekvienas nustatymas atsiveria savo vietoje.
+One colour for all your widgets.	Viena spalva visiems valdikliams.
+Snow, rain or sun drawn on the widget.	Valdiklyje nupieštas sniegas, lietus ar saulė.
+Choose what a tap on the widget does.	Pasirinkite, ką daro valdiklio palietimas.
+The weather updates by itself, more rarely at night.	Orai atsinaujina patys, naktį rečiau.
+⚙︎ opens the settings.	⚙︎ atveria nustatymus.
+A short tour with made-up data.	Trumpa apžvalga su išgalvotais duomenimis.
+It explains the screen you are on.	Paaiškina ekraną, kuriame esate.
+The bar at the bottom of the settings.	Juosta nustatymų apačioje.
+Location, notifications and running in the background.	Vieta, pranešimai ir veikimas fone.
+Save your data or move it to another phone.	Išsaugokite duomenis arba perkelkite į kitą telefoną.
+A record of what the app did, for reporting problems.	Programėlės žurnalas problemoms pranešti.
+The page you are reading, with search.	Skaitomas puslapis su paieška.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Pagalba užpildo ekraną; rodyklė atgal ją uždaro. Pirmoje kortelėje, Pradėkite čia, yra pamokos ir dažniausi klausimai. „Parodyk“ atveria pamoką reikiamame žingsnyje ir grąžina čia. Paieška: bent 2 raidės.
+Send the download link to someone.	Nusiųskite kam nors atsisiuntimo nuorodą.
+About the app and what is new.	Apie programėlę ir naujienas.
+See if there is a new version.	Patikrinkite, ar yra nauja versija.
+The steps to install a new version.	Naujos versijos diegimo žingsniai.
+Choose how new versions are downloaded.	Pasirinkite, kaip atsisiųsti naujas versijas.
+On Samsung, this can stop the installing.	„Samsung“ tai gali sustabdyti diegimą.
+The app checks the file before installing it.	Programėlė prieš diegdama patikrina failą.
+Try again or use the browser.	Bandykite vėl arba naudokite naršyklę.
+Less ▴	Mažiau ▴
+Details ▾	Išsamiau ▾
+Read	Skaityti
+Start	Pradėti
+Show me	Parodyk
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Pagalba. Pradėkite nuo pirmos kortelės, Pradėkite čia: pamokos ir dažniausi klausimai. „Parodyk“ atveria reikiamą žingsnį ir grąžina.

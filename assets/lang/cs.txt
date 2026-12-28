@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Pod náčrtem vyberte pro každou část plodinu nyní a příští. Část lze smazat: uvolněnou výměru nebo celý pozemek rozdělíte znovu; historie zůstává u pozemku. Uložit zachová rozdělení.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Upravit body: zapište čísla každého rohu, přidejte nebo smažte bod. Dostanete upozornění, když čísla vypadají prohozená nebo bod leží daleko od pozemku. Uložit tam přesune obrys.
 Stereo 70 coordinates: the official grid, used unchanged.	Souřadnice Stereo 70: úřední mřížka, použitá beze změny.
+Start here	Začněte zde
+Learn on screen	Učte se na obrazovce
+The screen, the settings, the widgets.	Obrazovka, nastavení, widgety.
+Parcels, spraying, statistics.	Pozemky, postřiky, statistiky.
+For emergencies only.	Jen pro nouzové případy.
+A simulation with made-up data. Nothing is saved.	Simulace s vymyšlenými daty. Nic se neukládá.
+What do you want to do?	Co chcete udělat?
+Open the list of towns and search for it.	Otevřete seznam obcí a vyhledejte ji.
+How do I add a town?	Jak přidám obec?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Tlačítko s domky otevře seznam. Lupa otevře mapu s hledáním: napište název a stiskněte Přidat.
+Turn Notifications on in the settings.	Zapněte Oznámení v nastavení.
+How do I get warnings?	Jak dostávat výstrahy?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Upozornění a chování › Oznámení. Aby chodila i při zavřené aplikaci, udělte oprávnění: ⚙︎ › Oprávnění.
+Hold the phone's home screen and choose Widgets.	Podržte plochu telefonu a zvolte Widgety.
+How do I put the widget on the screen?	Jak dám widget na plochu?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Podržte plochu › Widgety › Meteo Alarm. Přetáhněte ho kam chcete; tažením okrajů změníte rozložení.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Zapněte Režim zemědělce a na stránce Pozemky stiskněte ＋.
+How do I add a parcel?	Jak přidám pozemek?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Pozemky, pak ＋. Umístěte špendlík na pole a stiskněte Uložit. Pak zvolte plodinu a datum setí.
+Open the parcel and choose Treatment.	Otevřete pozemek a zvolte Ošetření.
+How do I record a spraying?	Jak zapíšu postřik?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Ve statistice pozemku v části Zaznamenat stiskněte Ošetření: přípravek, typ a dávka.
+Check the internet, then pull the page down.	Zkontrolujte internet a stáhněte stránku dolů.
+What if it does not update?	Co když se neaktualizuje?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Pokud se stále neaktualizuje: ⚙︎ › Oprávnění › Běh na pozadí › Povolit. Pak hledejte novou verzi: ⚙︎ › Aktualizovat.
+Miles and °F for towns in the US.	Míle a °F pro obce v USA.
+Official US warnings, coloured by how serious they are.	Úřední výstrahy USA, barvené podle závažnosti.
+The clock shows the town's own time.	Hodiny ukazují místní čas obce.
+The weather now is on top. Slide the page up to see more.	Aktuální počasí je nahoře. Posunutím nahoru uvidíte víc.
+Towns, location, brightness and theme.	Obce, poloha, jas a motiv.
+A tap on it downloads the weather again.	Klepnutím se počasí stáhne znovu.
+The next days, with their weather.	Další dny a jejich počasí.
+Sun, UV, wind and more. A tap explains a box.	Slunce, UV, vítr a další. Klepnutí vysvětlí pole.
+The two best daylight hours to go out.	Dvě nejlepší denní hodiny na vycházku.
+A tap shows the rain hour by hour.	Klepnutí ukáže déšť hodinu po hodině.
+Slide a row with your finger to see the rest.	Posuňte řadu prstem a uvidíte zbytek.
+Pull the page down to refresh the weather.	Stažením stránky dolů obnovíte počasí.
+A round button shows its name when tapped.	Kulaté tlačítko po klepnutí ukáže název.
+The icons move for a few seconds, then stay still.	Ikony se chvíli hýbou a pak stojí.
+It points where the wind is blowing.	Ukazuje, kam fouká vítr.
+Shows if you have Wi-Fi or mobile data.	Ukazuje, zda máte Wi-Fi nebo mobilní data.
+The clock and the date sit next to the camera.	Hodiny a datum jsou vedle fotoaparátu.
+The Aa button makes the text larger or smaller.	Tlačítko Aa zvětší nebo zmenší text.
+With the screen off, the app closes by itself.	Při vypnuté obrazovce se aplikace sama zavře.
+The button with houses opens your towns.	Tlačítko s domky otevře vaše obce.
+Add, order, rename or delete your towns.	Přidávejte, řaďte, přejmenujte nebo mažte obce.
+Choose the country, then write the town's name.	Zvolte zemi a napište název obce.
+Keep a town's map on the phone, for when there is no internet.	Uložte si mapu obce do telefonu pro chvíle bez internetu.
+Your own towns stay until you delete them.	Vaše obce zůstanou, dokud je nesmažete.
+Download a country's towns before a trip.	Před cestou si stáhněte obce dané země.
+The same towns, also at the top of the settings.	Stejné obce i nahoře v nastavení.
+Slide sideways to go to the next town.	Přejetím do strany přejdete na další obec.
+It looks for your position once.	Jednou vyhledá vaši polohu.
+When on, the weather follows you.	Když je zapnuto, počasí jde s vámi.
+The same switch, in the settings.	Stejný přepínač v nastavení.
+One tab for your town and one for each parcel.	Karta pro obec a jedna pro každý pozemek.
+A map with clouds, temperatures or rain.	Mapa s oblačností, teplotami nebo deštěm.
+Move it with one finger, zoom with two.	Posouvejte jedním prstem, přibližujte dvěma.
+The other maps work the same way.	Ostatní mapy fungují stejně.
+The warnings are under the town. A tap shows details.	Výstrahy jsou pod obcí. Klepnutí ukáže podrobnosti.
+Blue boxes about frost, fog or wind. They are not official.	Modrá pole o mrazu, mlze nebo větru. Nejsou úřední.
+It appears when there was an earthquake in the last day.	Objeví se, když bylo za poslední den zemětřesení.
+On a day with an earthquake, it opens the list.	V den se zemětřesením otevře seznam.
+The list stays saved, even without internet.	Seznam zůstane uložený i bez internetu.
+A tap on an earthquake shows the map and details.	Klepnutí na otřes ukáže mapu a podrobnosti.
+Recent earthquakes around you, with notifications.	Nedávná zemětřesení v okolí, s oznámeními.
+Notifications about tornado warnings for your town.	Oznámení o výstrahách před tornádem pro vaši obec.
+Rain, snow, warnings and earthquakes, on your phone.	Déšť, sníh, výstrahy a zemětřesení v telefonu.
+A quiet notice in the morning, with the day's weather.	Tiché ranní upozornění s počasím na den.
+The permissions the app needs, on one page.	Oprávnění aplikace na jedné stránce.
+A help for emergencies: your position and the way back.	Pomoc v nouzi: vaše poloha a cesta zpět.
+A large compass with the nearest towns.	Velký kompas s nejbližšími obcemi.
+It adds parcels and farm data. Turn it on in the settings.	Přidá pozemky a data farmy. Zapněte v nastavení.
+It says if this is a good time to spray.	Řekne, zda je vhodná chvíle na postřik.
+The weather, soil and risks of one parcel.	Počasí, půda a rizika jednoho pozemku.
+A tap shows the hour's details.	Klepnutí ukáže podrobnosti hodiny.
+An estimate of the water held in the soil.	Odhad vody zadržené v půdě.
+Spraying, water, storms and degree days.	Postřiky, voda, bouřky a sumy teplot.
+Extra official data for US towns.	Další úřední data pro obce v USA.
+All your parcels. ＋ adds a new one.	Všechny pozemky. ＋ přidá nový.
+The crop, its stage and what you did on the field.	Plodina, její fáze a práce na poli.
+One parcel with up to four crops.	Jeden pozemek až se čtyřmi plodinami.
+When the crop is ripe, the app asks you.	Když plodina dozraje, aplikace se zeptá.
+Your parcels on the map: add, edit, delete.	Pozemky na mapě: přidat, upravit, smazat.
+Choose satellite or map and one weather layer.	Zvolte satelit nebo mapu a jednu vrstvu počasí.
+A deleted parcel can be brought back for 15 days.	Smazaný pozemek lze 15 dní obnovit.
+Small windows with explanations. X closes them.	Malá okénka s vysvětlením. X je zavře.
+A picture of the slopes around the parcel.	Obrázek svahů kolem pozemku.
+Shows how long a distance on the map is.	Ukazuje délku vzdálenosti na mapě.
+Draw the parcel's outline and split it.	Nakreslete obrys pozemku a rozdělte ho.
+The blue dot shows where you are.	Modrá tečka ukazuje, kde jste.
+Charts for each parcel, on four tabs.	Grafy každého pozemku na čtyřech kartách.
+The bell on a parcel turns its notices on.	Zvonek u pozemku zapne jeho upozornění.
+Notices about disease risk and the wait before harvest.	O riziku chorob a ochranné lhůtě před sklizní.
+The soil data are estimates, not measurements.	Údaje o půdě jsou odhady, ne měření.
+Choose the colours of the app.	Zvolte barvy aplikace.
+Choose how the weather icons look.	Zvolte vzhled ikon počasí.
+New farm functions, still being worked on.	Nové funkce pro farmu, stále ve vývoji.
+Switches between light and dark.	Přepíná světlý a tmavý.
+The theme follows the light around you.	Motiv se řídí okolním světlem.
+A bar that makes the screen brighter or dimmer.	Lišta, která obrazovku zesvětlí nebo ztmaví.
+Slide up or down on the left edge for brightness.	Jas: přejeďte nahoru či dolů po levém okraji.
+Choose the language of the app.	Zvolte jazyk aplikace.
+°C or °F, 12-hour or 24-hour clock.	°C nebo °F, 12- nebo 24hodinový čas.
+A dim clock while the phone charges at night.	Tlumené hodiny při nočním nabíjení.
+The screen does not turn off while the app is open.	Obrazovka se nevypne, dokud je aplikace otevřená.
+The weather on your phone's home screen.	Počasí na ploše telefonu.
+The temperature and the next days or hours.	Teplota a další dny nebo hodiny.
+Coloured lines show the warnings.	Barevné čáry ukazují výstrahy.
+Choose the town, the background and the colours.	Zvolte obec, pozadí a barvy.
+The widget follows you or stays on one town.	Widget jde s vámi nebo zůstane na jedné obci.
+Each setting opens in its place.	Každé nastavení se otevře na svém místě.
+One colour for all your widgets.	Jedna barva pro všechny widgety.
+Snow, rain or sun drawn on the widget.	Sníh, déšť nebo slunce nakreslené na widgetu.
+Choose what a tap on the widget does.	Zvolte, co udělá klepnutí na widget.
+The weather updates by itself, more rarely at night.	Počasí se obnovuje samo, v noci méně často.
+⚙︎ opens the settings.	⚙︎ otevře nastavení.
+A short tour with made-up data.	Krátká prohlídka s vymyšlenými daty.
+It explains the screen you are on.	Vysvětlí obrazovku, na které jste.
+The bar at the bottom of the settings.	Lišta dole v nastavení.
+Location, notifications and running in the background.	Poloha, oznámení a běh na pozadí.
+Save your data or move it to another phone.	Uložte data nebo je přeneste do jiného telefonu.
+A record of what the app did, for reporting problems.	Záznam aplikace pro hlášení potíží.
+The page you are reading, with search.	Stránka, kterou čtete, s hledáním.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Nápověda vyplní obrazovku; šipka zpět ji zavře. První karta, Začněte zde, obsahuje průvodce a nejčastější otázky. „Ukaž mi“ otevře průvodce na správném kroku a vrátí vás sem. Hledání: napište aspoň 2 písmena.
+Send the download link to someone.	Pošlete někomu odkaz ke stažení.
+About the app and what is new.	O aplikaci a co je nového.
+See if there is a new version.	Zjistěte, zda je nová verze.
+The steps to install a new version.	Kroky k instalaci nové verze.
+Choose how new versions are downloaded.	Zvolte, jak se stahují nové verze.
+On Samsung, this can stop the installing.	U Samsungu to může zabránit instalaci.
+The app checks the file before installing it.	Aplikace soubor před instalací zkontroluje.
+Try again or use the browser.	Zkuste to znovu nebo použijte prohlížeč.
+Less ▴	Méně ▴
+Details ▾	Podrobnosti ▾
+Read	Číst
+Start	Spustit
+Show me	Ukaž mi
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Nápověda. Začněte první kartou, Začněte zde: průvodci a nejčastější otázky. „Ukaž mi“ otevře správný krok a vrátí vás.

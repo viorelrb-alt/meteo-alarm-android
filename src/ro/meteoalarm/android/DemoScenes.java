@@ -64,6 +64,9 @@ final class DemoScenes {
 				"Ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, avertizări noi și cutremure, fiecare o singură dată."), "bell", SETTINGS));
 		l.add(new Tour.Step(Tr.t("Preferences & display", "Preferințe & Afișaj"), m, Tr.t("The temperature in °C or °F, the 12 or 24-hour clock, the language, the colour theme and the weather icons.",
 				"Temperatura în °C sau °F, ceasul de 12 sau 24 de ore, limba, tema de culoare și iconurile vremii."), "prefs", SETTINGS));
+		// v3.023: the new Help
+		l.add(new Tour.Step(Tr.t("Help", "Ajutor"), m, Tr.t("⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. \"Show me\" opens the right step and brings you back.",
+				"⚙︎ › Ajutor. Începe cu prima filă, Începe aici: tutorialele și întrebările cele mai dese. „Arată-mi” deschide pasul potrivit și te aduce înapoi."), "helppage", SETTINGS));
 		l.add(new Tour.Step(Tr.t("Meteo Alarm widgets", "Widget-urile Meteo Alarm"), g, Tr.t("Hold the home screen › Widgets › Meteo Alarm. Drag the edges to change the layout (2x2, 4x1, 4x2, 4x3).",
 				"Ține apăsat pe ecranul de pornire › Widgeturi › Meteo Alarm. Trage de margini ca să schimbi modelul (2x2, 4x1, 4x2, 4x3)."), "home", HOME));
 		l.add(new Tour.Step(Tr.t("Widget 4x2 · list", "Widget-ul 4x2 · listă"), g, Tr.t("A big temperature and, on the right, the next 4 days (one icon each) or hours, as chosen in its settings: Show the weather. On one row it becomes the 4x1.",
@@ -424,6 +427,9 @@ final class DemoScenes {
 		}
 		q.addView(dots, d.gap(2));
 		c.addView(Tour.mark(q, "prefs"), d.gap(6));
+		LinearLayout hb = d.box();
+		hb.addView(setting("help", Tr.t("Help", "Ajutor"), Tr.t("Start here", "Începe aici"), icon("chevron", dim, 22)));
+		c.addView(Tour.mark(hb, "helppage"), d.gap(12));
 	}
 
 	// The widgets are drawn by the app, as on the phone's home screen.
