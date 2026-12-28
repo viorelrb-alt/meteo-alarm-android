@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	posledních 30 dní, pro hledání potíží
 It keeps the last 30 days; errors stay longer.	Uchovává posledních 30 dní; chyby zůstávají déle.
 The window shows the latest part; Share and Save give the whole log.	Okno ukazuje poslední část; Sdílet a Uložit dají celý deník.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Řádky TEST porovnávají novou službu MeteoAlarm s tou, která se používá; obrazovka ji zatím nepoužívá.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Řádky ZONE ukazují pro každé vaše město, zda jeho oblast měla výstrahu, nebo se názvy asi neshodují.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu.
 In landscape the parcels are in two columns.	Na šířku jsou parcely ve dvou sloupcích.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Vše, co aplikace dělá, s časem: stahování počasí, výstrah a zemětřesení, oznámení, klepnutí a gesta, senzory, widgety a chyby s jejich důvodem.

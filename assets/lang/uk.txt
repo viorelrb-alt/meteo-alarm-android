@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	останні 30 днів, для усуне�
 It keeps the last 30 days; errors stay longer.	Зберігає останні 30 днів; помилки зберігаються довше.
 The window shows the latest part; Share and Save give the whole log.	У вікні видно останню частину; «Надіслати» і «Зберегти» дають весь журнал.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Рядки TEST порівнюють нову службу MeteoAlarm з тією, що використовується; екран її ще не використовує.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Рядки ZONE показують для кожного вашого міста, чи було попередження для його району, чи назви не збігаються.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Якщо MeteoAlarm не відповідає, лишаються останні добрі попередження, їх запитають знову через 3 хвилини.
 In landscape the parcels are in two columns.	В альбомній орієнтації ділянки йдуть у два стовпці.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Усе, що робить застосунок, з часом: завантаження погоди, попереджень і землетрусів, сповіщення, дотики та жести, датчики, віджети й помилки з їхньою причиною.

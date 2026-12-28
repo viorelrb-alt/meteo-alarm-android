@@ -1,5 +1,6 @@
-Súčasná verzia: v.3.021.01 · 28.12.2026
+Súčasná verzia: v.3.022 · 28.12.2026
 » Stručne, čo prináša táto verzia:
+»@log Výstrahy po mestách|Denník ukazuje, či oblasť mesta mala výstrahu, alebo sa názvy nezhodujú.
 »@parcel Delenie na celej obrazovke|Zvolíte pozdĺžne alebo naprieč, počet častí a výmery; body posuniete alebo zapíšete a vyberiete plodinu.
 »@map Súradnice|Čítajú sa, upravujú a exportujú (CSV, KML) v systéme krajiny; v Rumunsku Stereo 70 s údajmi RomGEO.
 »@map Bod tu|V poli sa roh položí tam, kde stojíte, s chybou GPS vedľa.

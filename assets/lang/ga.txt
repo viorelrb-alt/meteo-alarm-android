@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	na 30 lá seo caite, chun fadhbanna a réiteac
 It keeps the last 30 days; errors stay longer.	Coinníonn sí na 30 lá seo caite; fanann earráidí níos faide.
 The window shows the latest part; Share and Save give the whole log.	Taispeánann an fhuinneog an chuid is déanaí; tugann Roinn agus Sábháil an logleabhar iomlán.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	Cuireann línte TEST seirbhís nua MeteoAlarm i gcomparáid leis an gceann atá in úsáid; ní úsáideann an scáileán í fós.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	Taispeánann línte ZONE, do gach baile de do chuid, an raibh rabhadh dá limistéar nó nach bhfuil na hainmneacha ag teacht le chéile.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad.
 In landscape the parcels are in two columns.	I dtreo thírdhreacha tá na paircéil in dhá cholún.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Gach rud a dhéanann an aip, leis an am: íoslódálacha aimsire, rabhadh agus crith talún, fógraí, tapáil agus gothaí, braiteoirí, giuirléidí agus earráidí, lena gcúis.

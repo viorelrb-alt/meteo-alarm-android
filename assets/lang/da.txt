@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	seneste 30 dage, til fejlfinding
 It keeps the last 30 days; errors stay longer.	Gemmer de seneste 30 dage; fejl gemmes længere.
 The window shows the latest part; Share and Save give the whole log.	Vinduet viser den seneste del; Del og Gem giver hele loggen.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-linjer sammenligner den nye MeteoAlarm-tjeneste med den, der bruges; skærmen bruger den ikke endnu.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	ZONE-linjer viser for hver af dine byer, om området havde et varsel, eller om navnene måske ikke passer.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter.
 In landscape the parcels are in two columns.	I landskab står parcellerne i to kolonner.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Alt, hvad appen gør, med klokkeslæt: hentning af vejr, varsler og jordskælv, notifikationer, tryk og bevægelser, sensorer, widgets og fejl med deres årsag.

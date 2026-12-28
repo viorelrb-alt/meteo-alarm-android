@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	utolsó 30 nap, hibakereséshez
 It keeps the last 30 days; errors stay longer.	Az utolsó 30 napot őrzi; a hibák tovább maradnak.
 The window shows the latest part; Share and Save give the whole log.	Az ablak a legutóbbi részt mutatja; a Megosztás és a Mentés a teljes naplót adja.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	A TEST sorok összehasonlítják a MeteoAlarm új szolgáltatását a használttal; a képernyő még nem használja.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	A ZONE sorok minden településénél mutatják, volt-e riasztás a körzetében, vagy a nevek talán nem egyeznek.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket.
 In landscape the parcels are in two columns.	Fekvő tájolásban a parcellák két oszlopban vannak.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Minden, amit az alkalmazás tesz, időponttal: időjárás-, figyelmeztetés- és földrengés-letöltések, értesítések, érintések és mozdulatok, érzékelők, widgetek és hibák az okukkal.

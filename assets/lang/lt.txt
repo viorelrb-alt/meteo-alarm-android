@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	pastarosios 30 dienų, problemoms šalinti
 It keeps the last 30 days; errors stay longer.	Išsaugo pastarąsias 30 dienų; klaidos išlieka ilgiau.
 The window shows the latest part; Share and Save give the whole log.	Languje rodoma naujausia dalis; Bendrinti ir Įrašyti pateikia visą žurnalą.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST eilutės lygina naują „MeteoAlarm“ paslaugą su naudojama; ekranas jos dar nenaudoja.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	ZONE eilutės kiekvienai jūsų vietovei rodo, ar jos zonai buvo įspėjimas, ar galbūt nesutampa pavadinimai.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių.
 In landscape the parcels are in two columns.	Gulsčiai sklypai rodomi dviem stulpeliais.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Viskas, ką daro programėlė, su laiku: orų, įspėjimų ir žemės drebėjimų atsisiuntimai, pranešimai, palietimai ir gestai, jutikliai, valdikliai ir klaidos su priežastimi.

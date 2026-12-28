@@ -2211,6 +2211,7 @@ last 30 days, for troubleshooting	senaste 30 dagarna, för felsökning
 It keeps the last 30 days; errors stay longer.	Den sparar de senaste 30 dagarna; fel sparas längre.
 The window shows the latest part; Share and Save give the whole log.	Fönstret visar den senaste delen; Dela och Spara ger hela loggen.
 TEST lines compare the new MeteoAlarm warnings service with the one in use; the screen does not use it yet.	TEST-rader jämför den nya MeteoAlarm-tjänsten med den som används; skärmen använder den inte ännu.
+ZONE lines show, for each of your towns, whether its area had a warning or the names may not match.	ZONE-raderna visar för var och en av dina orter om området hade en varning eller om namnen kanske inte stämmer.
 If MeteoAlarm does not answer, the last good warnings stay and are asked again in 3 minutes.	Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter.
 In landscape the parcels are in two columns.	I liggande läge ligger skiftena i två kolumner.
 Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.	Allt appen gör, med klockslag: hämtning av väder, varningar och jordbävningar, aviseringar, tryck och gester, sensorer, widgetar och fel med deras orsak.

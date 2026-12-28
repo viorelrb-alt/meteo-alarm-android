@@ -1,5 +1,6 @@
-Geçerli sürüm: v.3.021.01 · 28.12.2026
+Geçerli sürüm: v.3.022 · 28.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@log Yerlere göre uyarılar|Günlük, yerin bölgesinde uyarı olup olmadığını veya adların uyuşmadığını gösterir.
 »@parcel Tam ekranda bölme|Boyuna veya enine, parça sayısı ve her alanı seçin; noktaları taşıyın veya yazın ve ürünü seçin.
 »@map Koordinatlar|Ülkenin sisteminde okunur, düzenlenir ve dışa aktarılır (CSV, KML); Romanya’da RomGEO verileriyle Stereo 70.
 »@map Noktayı buraya koy|Tarlada köşe durduğunuz yere konur, yanında GPS hatasıyla.

@@ -1,5 +1,6 @@
-Nuværende version: v.3.021.01 · 28.12.2026
+Nuværende version: v.3.022 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@log Varsler pr. by|Loggen viser, om byens område havde et varsel, eller om navnene ikke passer.
 »@parcel Del på hele skærmen|Vælg på langs eller tværs, antal dele og hvert areal; flyt eller skriv punkterne, og vælg afgrøden.
 »@map Koordinater|Læs, redigér og eksportér dem (CSV, KML) i landets system; i Rumænien Stereo 70 med RomGEO-data.
 »@map Punkt her|I marken sættes hjørnet, hvor du står, med GPS-fejlen ved siden af.

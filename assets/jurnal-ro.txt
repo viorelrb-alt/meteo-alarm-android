@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.021.01 · 28.12.2026
+Versiunea curentă: v.3.022 · 28.12.2026
 » Pe scurt, ce aduce această versiune:
+»@log Avertizări pe localitate|Jurnalul arată dacă zona localității avea avertizare sau dacă numele nu se potrivesc.
 »@parcel Împarte pe tot ecranul|Alegi lungime sau lățime, câte părți și suprafața fiecăreia; poți muta sau scrie punctele, și alegi cultura.
 »@map Coordonate|Se citesc, se editează și se exportă (CSV, KML) în sistemul țării; în România, Stereo 70 cu datele RomGEO.
 »@map Punct aici|Pe teren pui colțul unde stai, cu eroarea GPS lângă el.

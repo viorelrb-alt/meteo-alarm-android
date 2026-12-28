@@ -1,5 +1,6 @@
-Versione attuale: v.3.021.01 · 28.12.2026
+Versione attuale: v.3.022 · 28.12.2026
 » In breve, cosa porta questa versione:
+»@log Allerte per località|Il registro mostra se la zona della località aveva un'allerta o se i nomi non corrispondono.
 »@parcel Divisione a schermo intero|Scegli per lungo o per largo, quante parti e ogni superficie; sposta o scrivi i punti e scegli la coltura.
 »@map Coordinate|Si leggono, modificano ed esportano (CSV, KML) nel sistema del paese; in Romania Stereo 70 con i dati RomGEO.
 »@map Punto qui|In campo l'angolo va dove sei, con l'errore GPS accanto.
