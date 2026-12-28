@@ -1,68 +1,68 @@
-Jelenlegi verzió: v.3.025 · 28.12.2026
+Jelenlegi verzió: v.3.025.01 · 28.12.2026
 » Röviden, mit hoz ez a verzió:
-»@map Terep a térképen|A szem alatti gomb megnyitja a parcella domborzatát.
-»@map Terep gomb|A körvonal dobozából megnyitja a parcella domborzatát.
-»@map Terep magától|A parcella domborzata magától letöltődik, gomb nélkül; a PDF-jelentés megvárja.
-»@help Ikonok|Minden funkciónak saját ikonja van.
+»@mountain Terep a térképen|A szem alatti gomb megnyitja a parcella domborzatát.
+»@mountain Terep gomb|A körvonal dobozából megnyitja a parcella domborzatát.
+»@mountain Terep magától|A parcella domborzata magától letöltődik, gomb nélkül; a PDF-jelentés megvárja.
+»@icons Ikonok|Minden funkciónak saját ikonja van.
 »@help Új súgó|Teljes képernyőn, „Kezdje itt” füllel és „Mutasd” gombokkal, amelyek a megfelelő lépésnél nyitják a bemutatót.
 »@log Riasztások településenként|A napló mutatja, volt-e riasztás a település körzetében, vagy nem egyeznek a nevek.
-»@parcel Felosztás teljes képernyőn|Válassza a hosszt vagy a szélességet, a részek számát és területét; mozgassa vagy írja be a pontokat és a kultúrát.
-»@map Koordináták|Olvashatók, szerkeszthetők és exportálhatók (CSV, KML) az ország rendszerében; Romániában Stereo 70, RomGEO adatokkal.
-»@map Pont ide|A földön a sarok oda kerül, ahol áll, mellette a GPS-hiba.
-»@parcel Összecsukott kártyák|A parcellanevek mozgó sorban vannak; a domborzat jelmagyarázata színes vonal.
-»@parcel Fermier 3.0, 2. fázis|Új oldal négy lappal: Ma, Napló, Termés, Előzmények. A permetezés, vetés és aratás 2-3 érintéssel rögzíthető, mentés után Visszavonás.
-»@parcel PDF a tereppel|A parcella PDF-jének tetején ott van „A parcella terepe” rész: színes domborzat, észak, méretarány és a számok.
-»@parcel Térképgombok|A lépték és a terep jelmagyarázata jobb felül van; a Koordináták a sarkokat nyitja meg.
-»@map Terep|A kép a magasságot, a lejtést és a vízgyűlés helyét mutatja, jelmagyarázattal.
+»@split Felosztás teljes képernyőn|Válassza a hosszt vagy a szélességet, a részek számát és területét; mozgassa vagy írja be a pontokat és a kultúrát.
+»@coords Koordináták|Olvashatók, szerkeszthetők és exportálhatók (CSV, KML) az ország rendszerében; Romániában Stereo 70, RomGEO adatokkal.
+»@pointhere Pont ide|A földön a sarok oda kerül, ahol áll, mellette a GPS-hiba.
+»@compact Összecsukott kártyák|A parcellanevek mozgó sorban vannak; a domborzat jelmagyarázata színes vonal.
+»@f3 Fermier 3.0, 2. fázis|Új oldal négy lappal: Ma, Napló, Termés, Előzmények. A permetezés, vetés és aratás 2-3 érintéssel rögzíthető, mentés után Visszavonás.
+»@pdf PDF a tereppel|A parcella PDF-jének tetején ott van „A parcella terepe” rész: színes domborzat, észak, méretarány és a számok.
+»@mapbtns Térképgombok|A lépték és a terep jelmagyarázata jobb felül van; a Koordináták a sarkokat nyitja meg.
+»@mountain Terep|A kép a magasságot, a lejtést és a vízgyűlés helyét mutatja, jelmagyarázattal.
 »@map A térképen|A parcella statisztikájában megnyitja rajta a térképet.
-»@parcel Parcella a térképen (Fermier 3.0)|A ceruza megnyitja a térképet: Körvonal és Felosztás, egy mentéssel.
-»@map Terep|Réteg a műholdkép vagy a térkép felett; a domborzat magától letöltődik.
-»@map Térkép léptéke|2 cm-es vonal; érintse meg a magyarázathoz. A nagyítás 18-nál megáll.
+»@outline Parcella a térképen (Fermier 3.0)|A ceruza megnyitja a térképet: Körvonal és Felosztás, egy mentéssel.
+»@mountain Terep|Réteg a műholdkép vagy a térkép felett; a domborzat magától letöltődik.
+»@scale Térkép léptéke|2 cm-es vonal; érintse meg a magyarázathoz. A nagyítás 18-nál megáll.
 »@parcel Parcellalista|A nevek, növények és figyelmeztetések teljesen látszanak.
-»@parcel Fermier 3.0 (fejlesztés alatt)|A Beállítások oktatója most már a Fermier 3.0-t is tartalmazza. A Mégse és a Mentés a parcella adatainál mindig látszik.
-»@parcel Elveszett kultúra|Dátum, ok és mennyiség; megmarad a Szezonokban és a PDF-ben.
+»@f3 Fermier 3.0 (fejlesztés alatt)|A Beállítások oktatója most már a Fermier 3.0-t is tartalmazza. A Mégse és a Mentés a parcella adatainál mindig látszik.
+»@lost Elveszett kultúra|Dátum, ok és mennyiség; megmarad a Szezonokban és a PDF-ben.
 »@log Napló|Az utolsó 30 napot őrzi.
-»@parcel Parcellák kiválasztása|Jelölőlista, amely jelöléskor nem mozdul el.
-»@parcel Teljes export|A parcella összes adata Excel-táblázatokként, egy archívumban.
-»@parcel Másolatok mappaválasztás nélkül|Az alkalmazás őrzi, és visszaállításkor mutatja őket.
-»@parcel Szezonok|A parcella betakarításai esővel, öntözéssel és kezelésekkel; hasonlítson össze kettőt.
-»@parcel Biztonsági másolat|A parcellákról, kézzel vagy automatikusan, exportálással a Google Drive-ra.
-»@info Mentési emlékeztető|Értesítés és színes doboz a ⚙︎ menüben.
-»@parcel Hatóanyag|Új mező a kezelésnél, bekerül a PDF-be.
-»@parcel Betakarítás becslése|A fajta érésideje (korai, közép, kései) és a parcella saját hőmérsékletei.
-»@parcel Parcellariasztások|A ⚙︎ › Riasztások alatt: értesítés magas betegségkockázatnál és a várakozási idő végén.
-»@parcel Permetezési napló|A Statisztika PDF-jelentése a parcella összes kezelésével zárul.
-»@parcel Becsült vízkészlet|A Statisztikákban, Víz és talaj: a talajban maradt víz napról napra, a növény fejlettsége és az öntözés szerint.
-»@info A bemutató mozgatja az oldalt|A magyarázott rész teljesen látszik a keretben, görgetett oldalnál is.
-»@info Bemutató három részben|Időjárás widgetekkel, gazda mód és navigáció; a (?) a normál képernyőkön is ott van.
-»@parcel A (?) gomb|Minden gazda képernyőn; a súgó mindig elfér a képernyőn.
-»@parcel Fermier útmutató|Lépésről lépésre szimuláció; a (?) gomb elmagyarázza a képernyőt.
-»@parcel Betegségkockázat növényenként|A burgonyának, a szőlőnek és a gabonának saját szabálya van.
-»@parcel Ma a parcellán|Permetezés, betegség, víz és várakozási idő egy sorban.
-»@about Források és licencek|A „Névjegy” alatt, „Megnyitás” gomb.
-»@parcel Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.
-»@map Nyomvonalam|Pont 10 percenként.
-»@map Vezetett visszaút|Vissza a saját nyomodon.
-»@map Mentett terület|Internet nélkül is működik, domborzattal.
-»@share Alkalmazás küldése|Rövidebb szöveg és egy kép.
+»@ticklist Parcellák kiválasztása|Jelölőlista, amely jelöléskor nem mozdul el.
+»@upload Teljes export|A parcella összes adata Excel-táblázatokként, egy archívumban.
+»@transfer Másolatok mappaválasztás nélkül|Az alkalmazás őrzi, és visszaállításkor mutatja őket.
+»@history Szezonok|A parcella betakarításai esővel, öntözéssel és kezelésekkel; hasonlítson össze kettőt.
+»@transfer Biztonsági másolat|A parcellákról, kézzel vagy automatikusan, exportálással a Google Drive-ra.
+»@reminder Mentési emlékeztető|Értesítés és színes doboz a ⚙︎ menüben.
+»@spray Hatóanyag|Új mező a kezelésnél, bekerül a PDF-be.
+»@wheat Betakarítás becslése|A fajta érésideje (korai, közép, kései) és a parcella saját hőmérsékletei.
+»@disease Parcellariasztások|A ⚙︎ › Riasztások alatt: értesítés magas betegségkockázatnál és a várakozási idő végén.
+»@pdf Permetezési napló|A Statisztika PDF-jelentése a parcella összes kezelésével zárul.
+»@reserve Becsült vízkészlet|A Statisztikákban, Víz és talaj: a talajban maradt víz napról napra, a növény fejlettsége és az öntözés szerint.
+»@tour A bemutató mozgatja az oldalt|A magyarázott rész teljesen látszik a keretben, görgetett oldalnál is.
+»@tour Bemutató három részben|Időjárás widgetekkel, gazda mód és navigáció; a (?) a normál képernyőkön is ott van.
+»@help A (?) gomb|Minden gazda képernyőn; a súgó mindig elfér a képernyőn.
+»@tour Fermier útmutató|Lépésről lépésre szimuláció; a (?) gomb elmagyarázza a képernyőt.
+»@disease Betegségkockázat növényenként|A burgonyának, a szőlőnek és a gabonának saját szabálya van.
+»@today Ma a parcellán|Permetezés, betegség, víz és várakozási idő egy sorban.
+»@info Források és licencek|A „Névjegy” alatt, „Megnyitás” gomb.
+»@hourglass Várakozási idő|Kezelés után a parcella mutatja, meddig nem szabad betakarítani.
+»@trail Nyomvonalam|Pont 10 percenként.
+»@goback Vezetett visszaút|Vissza a saját nyomodon.
+»@offmap Mentett terület|Internet nélkül is működik, domborzattal.
+»@plane Alkalmazás küldése|Rövidebb szöveg és egy kép.
 »@log Napló|E-mailben egyenesen a szerzőhöz megy.
 =- Dizájn|Valódi elhalványulás a görgetett dobozok szélén, a Településlisták ablak átlátszatlan, az iránytű mindig a valódi helyzeted nyitja meg.
 »? Az összes részlet megtekintése|Részletek · v.2.334
 »» Röviden, mit hoznak a 2.280 – 2.334 verziók:
 »»@parcel Parcellák|Kultúrák alparcellánként, bejegyzések és betakarítás. Fekvő tájolásban a parcellák két oszlopban vannak.
-»»@city Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz. Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
+»»@houses Települések|Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket. Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz. Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 »»@map Térképek|Rétegek, jelmagyarázat és ▶ minden térképen ugyanúgy. Adj hozzá egy külföldi települést, és az alkalmazás letölti az utcáit, a régiót és az ország településeit. Internet nélkül látod, hol vagy, és az irányt a legközelebbi településhez. A letöltés mutatja a százalékot, az alkalmazáson kívül értesítéssel folytatódik, és magától újraindul, amint visszajön az internet.
-»»@map Navigáció|Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
+»»@bigcompass Navigáció|Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
 »»@gear Beállítások|Egyszerűbb menü.
-»»@update Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
-»»@layers Főképernyő|A telefon gombjai már nem takarják el.
+»»@download Frissítések|Letöltés a böngészőben; a Megnyitás indítja a telepítést. Az előrejelzés azonnal megjelenik; a figyelmeztetések és a földrengések utána jönnek. A figyelmeztetéseket legfeljebb 15 percenként kéri le. Éjjel óránként egy frissítés; a telefon feloldásakor is, ha az időjárás adata 15 percnél régebbi.
+»»@mainscreen Főképernyő|A telefon gombjai már nem takarják el.
 »»@widget Widgetek|Egy szín és Világos vagy Sötét az összes „Widget téma” beállítású widgetnek, bármelyikből módosítható; az alkalmazás témája nem változtatja őket. Amíg a figyelmeztetések nem érhetők el, a widget az utolsó jók idejét mutatja. A település követi a telefon helyzetét (alapértelmezett) vagy a választotton marad, minden widgetnél. Minden beállítás egy ablakban, az előnézet mindig látható. Külföldön, internettel, a widget online keresi meg a település nevét.
-»»@check Engedélyek|„Mindig engedélyezett”, hogy a widgetek bezárt alkalmazásnál is kövessék a helyzetedet.
+»»@shield Engedélyek|„Mindig engedélyezett”, hogy a widgetek bezárt alkalmazásnál is kövessék a helyzetedet.
 »»@log Napló|Frissítés után a már átnézett hibákat nem számolja tovább. Az utolsó 14 napot őrzi; kipróbálja a MeteoAlarm új szolgáltatását. Az „Elemzett hibák törlése” véglegesen eltávolítja a már átnézett hibákat. A letöltés egyes részeinek időtartama.
-»»@roll Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
+»»@alert Figyelmeztetések|Ha a MeteoAlarm nem válaszol, az utolsó jó figyelmeztetések megmaradnak, és 3 perc múlva újra lekérdezi őket. A „a szerverek nem válaszolnak” üzenet magától eltűnik, ha a figyelmeztetések visszatérnek.
 »»@quake Földrengések|A mentett lista azonnal látszik; szerverhiba esetén az utolsó jó lista marad.
-»»@info Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
-@map NAVIGÁCIÓ
+»»@news Újdonságok|A verzió rövid összefoglalója, kérésre az összes részlet.
+@bigcompass NAVIGÁCIÓ
 - Nincs több utcakeresés: amíg a vészhelyzeti navigáció fut, az alkalmazás 10 percenként elment egy pontot, ha 100 m-nél többet mozogtál. Az „Az én nyomvonalam” megmutatja őket, és visszavezet az érintett ponthoz, figyelmeztetéssel, ha rossz irányba mész. Az alkalmazásból kilépve a képernyő nem változik, és nem vész el adat. Mentsd a zónát (25 km, hegyekben 40 km), és a térkép a domborzatot is mutatja, internet nélkül is.
 - Útvonalak úton a 3 legközelebbi településig nyíllal, távolsággal és koordinátákkal, az iránytű gombról; vezetés kikapcsolt képernyővel; az országod segélyhívó száma; a terület útjai maguktól letöltődnek, ha lesz internet.
 - Hangok és rezgés jelzik, mikor kanyarodj és mikor tértél le az útról; engedélyezd a helyet mindig.
@@ -81,14 +81,14 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 - A kék pont a telefonod; a ⌖ gomb rád igazítja a térképet.
 - Hó az Eső helyett, ha havazik; a színsáv a térkép tartományát mutatja.
 - Rétegoszlop, jelmagyarázat és ▶, mint a Parcellák térképen; a ▶ a megnyomás pillanata körüli órákat játssza le.
-@city TELEPÜLÉSEK
+@houses TELEPÜLÉSEK
 - Ha másik ország települését írod be, az alkalmazás magától országot vált; az ország gombja súgót mutat; a letöltődoboz megmondja, mi töltődik, és van Újra gombja.
 - Európa és az USA városai és falvai az alkalmazásban vannak (Overture Maps, OpenStreetMap); ország választásakor csak a kisebb települések töltődnek le. Hibás névnél javaslatokat kapsz.
 - Keresés egész Európában és az Egyesült Államokban: az EU / US kör, majd az ország vagy az állam. Írd a nevet a saját nyelveden vagy a helyi nyelven. Az első település mindig az, ahol vagy; a hozzáadottak megmaradnak, amíg nem törlöd őket.
 - Hosszú nyomás: kijelölés, áthelyezés az áthelyezés jellel, Címke (Otthon, Tanya vagy saját név) és Törlés.
 @bell ÉRTESÍTÉSEK
 - Reggeli összefoglaló (6–10): max./min., a legjobb órák a szabadban, biometeo.
-@update FRISSÍTÉSEK
+@download FRISSÍTÉSEK
 - Frissítési mód ▾: A böngészőből vagy Az alkalmazásból (Play Protect figyelmeztetéssel).
 - Új letöltés után a régi APK a kukába kerül.
 - Egy verziót kihagyhatsz.
@@ -96,7 +96,7 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 - Település: követi a helyzetedet vagy a választotton marad; a beállítások helyben nyílnak meg.
 - Díszítés az időjárás szerint: hó, köd, eső, nap…
 - Érintés: az alkalmazás, frissítés vagy iránytű.
-@check MIELŐTT ELKEZDED
+@shield MIELŐTT ELKEZDED
 - Mindig engedélyezett: helyadat a háttérben, a widgeteknek.
 - Minden engedély egy oldalon.
 @gear BEÁLLÍTÁSOK
@@ -125,7 +125,7 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 - Reggeli összefoglaló: reggelente egyszer (6–10) csendes értesítés a nap legmagasabb és legalacsonyabb hőmérsékletével, esővel, a szabadban töltendő legjobb órákkal és, ha a légnyomás vagy a hőmérséklet gyorsan változik, egy biometeo megjegyzéssel (csak tájékoztató jellegű). A telefon értesítési beállításaiban elnémítható.
 - Saját csatornák: az időjárási figyelmeztetések, eső és hó, földrengések, parcellák és frissítések mind saját csatornát kapnak a telefon beállításaiban; egyet kikapcsolhatsz, a többit megtartva.
 - Új verzió: bekapcsolt értesítésekkel az app frissítés után 2 hétig naponta, utána 7 naponta megnézi a GitHubot, és az Android-értesítésekben jelzi az új verziót; koppintásra megnyílik a Frissítések keresése.
-@layers FŐKÉPERNYŐ
+@mainscreen FŐKÉPERNYŐ
 - A legjobb órák a szabadban: A csapadékdiagram buborékjában: az a két nappali óra, amikor a legkevesebb az eső és a szél, és a legenyhébb a hőmérséklet.
 - Alsó gombok: a nevük a képernyő megnyitásakor 3 másodpercig alattuk látszik, utána csak a gombok; húzd fel a kapszulát, hogy újra lásd őket. A bekapcsolt gomb benyomottnak látszik, gyűrűvel.
 - Biometeo: a légnyomás dobozában megjegyzés, ha a nyomás gyorsan változik (3 hPa vagy több), vagy holnap 8°-kal hidegebb vagy melegebb lesz; csak tájékoztató.
@@ -138,7 +138,7 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 - Több település: a lista minden településének saját főképernyője van; balra vagy jobbra lapozva a mostani időjáráson a következőre lépsz, a lista sorrendjében.
 - „Frissítve” gomb: az oldal fölött lebeg, jobbra: állóban a figyelmeztetések alatt (nélkülük a települések sora alatt), fekvőben az óra alatt. Frissítés közben a nyila forog, kis körként is; aztán 4 másodpercig az idő látszik, majd ⟳-vé csukódik. Koppintás frissít.
 - „Földrengés” gomb: Bal oldalon lebeg, a „Frissítve” gomb sorában: csak azon a napon, amikor földrengés volt az országodban, vagy egy másik ország rengését valószínűleg érezni lehetett a településeden; a nap végén eltűnik. Mutatja a nevét és remeg, amíg a „Frissítve” az időt mutatja, aztán kerek marad. Egy érintés megnyitja: ⚙︎ › Földrengések.
-@update FRISSÍTÉSEK
+@download FRISSÍTÉSEK
 - Frissítések keresése, vagy a ⚙︎ tetején lévő doboz, ha új verziót talált. Letöltés: a telefon a Letöltések mappába tölti, az alkalmazás pedig ellenőrzi; a Telepítés megnyitja a Letöltéseket, ahol a fájlra koppintasz. Verzió kihagyása: többé nem jelzi. Az alkalmazás ellenőrzi a letöltött fájlt: ez az alkalmazás, újabb verzió, ugyanaz az aláírás; különben törli. Samsungon emlékeztet az Auto Blocker kikapcsolására; a Biztonság megnyitja az oldalát.
 - Új verzió doboz: rövid doboz a ⚙︎ tetején, ha van új verzió; koppintásra indul a letöltés.
 @parcel PARCELLÁK
@@ -152,7 +152,7 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 - Parcella szerkesztése: a ceruza megnyitja a parcella oldalát: név, kultúra (lista a vetési dátum szezonja szerint vagy Más kultúra…), vetési dátum, terület; a sarkok a térképen mozognak.
 - Statisztika a főképernyőn: az operatív állapot alatt nyílik meg (fekvő helyzetben balra); a ‹ bezárja, egy másik parcella füle megtartja.
 - Statisztika: minden parcellához A nap teendője és 4 fül: Operatív (permetezési ablak óránként, cseppszáradás (ΔT), szél, nedves levél), Víz és talaj (eső, párolgás, talaj 6 és 18 cm-en), Szezon (hőösszeg a tavalyihoz képest, becsült fázis) és Kockázatok 72 h (gombás betegségek, talajmenti fagy, hőség, szél és jégeső); mentés PDF-be vagy CSV-be.
-@city TELEPÜLÉSEK
+@houses TELEPÜLÉSEK
 - Keresés a térképen: a nagyító megnyitja a térképet, alul a kereséssel; egy helyre vagy egy település nevére koppintva látszik a hőmérséklete, a Részletek (a következő napok) és a Hozzáadás. A térkép egyszerű és világos, nagy betűs településnevekkel (a parcellák térképén is). Más települések csak akkor jelennek meg, ha úgy kezdődnek, mint a beírt név (legalább 6 betű vagy 60%-a).
 - Települések listája: a Települések gomb megnyitja a listát a téma színében; a Kijelölés egyet vagy többet töröl (az utolsó marad), a ⌃⌄ jel nyomva tartva és fel vagy le húzva a sorrendet változtatja; minden település megtartja a mentett időjárását.
 - Településkártyák: tableten és fekvőben olyan szélesek, mint a szövegük, és sorokban, oszlopokban állnak; állóban telefonon a túl hosszú név kisebb betűket kap; fekvőben a keresés megtartja álló méretét.
@@ -167,11 +167,11 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 @bell ÉRTESÍTÉSEK
 - Földrengések: értesítések csak a helyedtől legfeljebb 300 km-re lévő földrengésekről; a ⚙︎-ban kapcsolhatók be vagy ki.
 - Tornádók (USA): a településed tornádóértesítései a ⚙︎-ban kapcsolhatók be vagy ki.
-@layers FŐKÉPERNYŐ
+@mainscreen FŐKÉPERNYŐ
 - Főképernyő: az oldal a felső üveg alatt görgethető, részekre bontva (Következő órák, Ötnapos előrejelzés, Időjárási részletek); a gombok és az akkumulátor alul lebegnek.
 - Nagy iránytű: egy település megérintése a listában megmutatja a jelét az iránytűn; az azonos irányú települések már nem fedik egymást.
 - Ötnapos előrejelzés: a 3–5. nap 3 másodpercenként magától lép tovább az első érintésig.
-@update FRISSÍTÉSEK
+@download FRISSÍTÉSEK
 - Frissítések: az alkalmazás már nem keres magától frissítéseket, csak ha a ⚙︎ › Frissítések keresése gombra koppintasz; az új verzió a böngészőben töltődik le, és a letöltött fájlból telepíted.
 @farm GAZDA MÓD
 - Fülek: a település és a parcellák fülekben a név alatt (fekvő nézetben lent); a parcella képernyője 1–4. részre bontva.
@@ -189,7 +189,7 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 
 4. verzió (v.1.300 – v.1.352)
 » A nagy iránytű, magyarázatos dobozok és a 4x2 · lista widget.
-@layers FŐKÉPERNYŐ
+@mainscreen FŐKÉPERNYŐ
 - Exportálás / Importálás: fájl segítségével átviszi a településeket, kedvenceket, parcellákat és beállításokat egy másik eszközre (Mentés, Megosztás; Importálás Hozzáadással vagy Cserével).
 - Figyelmeztetések: egy kód- vagy tájékoztató mezőre koppintva felül az előrejelzés értékei (széllökések, mennyiségek, hőmérsékletek), majd az időszak és a magyarázatok.
 - Helymeghatározás: a falvak, amelyeken áthaladsz, bekerülnek a megye listájába (7 napra, vagy végleg, ha gyakran jársz ott); az iránytű a falvakat is mutatja.
@@ -209,14 +209,14 @@ Jelenlegi verzió: v.3.025 · 28.12.2026
 - Külön TÁJÉKOZTATÁS értesítés a településre is.
 - Külön TÁJÉKOZTATÓ értesítések minden parcellához: dér, fagy, köd, ónos eső, erős széllökések.
 - Település váltásakor a régi település értesítései törlődnek.
-@layers FŐKÉPERNYŐ
+@mainscreen FŐKÉPERNYŐ
 - Csapadék 12 óra: ha csak az idő egy részében esik eső vagy hó, 4 órás mezők (Esők vagy Havazások, az órákkal) a grafikon helyett.
 - Csapadékgrafikon és 4 órás mezők: érintésre minden óra valószínűsége és mennyisége, majd a grafikon magyarázata.
 - Időjárás-ikonok: a téma színeiben; a nagy és a napoké 3 másodpercig mozog, minden frissítés után is.
 - Kamerasáv: álló helyzetben az óra, a kapcsolat és a dátum a kamera mellett van (Android 9+).
 - Kapcsolat ikon az óra mellett: Wi-Fi vagy mobiladat a jelerősséggel és a típussal (Wi-Fi 6, 5G…), vagy nincs internet.
 - TÁJÉKOZTATÁS mezők Európában: dér, fagy, köd, ónos eső, erős szél.
-@update FRISSÍTÉSEK
+@download FRISSÍTÉSEK
 - Frissítés előtt a telepítési engedély ellenőrzése és Auto Blocker-megjegyzés (Samsung) beállítások gombbal.
 - Frissítések három forrásból: GitHub, egy második GitHub-szerver és a Google Drive.
 - Frissítések: először a kapcsolatot ellenőrzi, a már letöltött verzió azonnal települ, legfeljebb 5 próbálkozás, ha a GitHub nem válaszol, és kiírja az okot.

@@ -1,68 +1,68 @@
-Version actuelle : v.3.025 · 28.12.2026
+Version actuelle : v.3.025.01 · 28.12.2026
 » En bref, ce qu’apporte cette version :
-»@map Terrain sur la carte|Le bouton sous l'œil ouvre le relief de la parcelle.
-»@map Bouton Terrain|Depuis le cadre du contour, ouvre le relief de la parcelle.
-»@map Terrain automatique|Le relief de la parcelle se télécharge seul, sans bouton ; le rapport PDF l'attend.
-»@help Icônes|Chaque fonction a maintenant sa propre icône.
+»@mountain Terrain sur la carte|Le bouton sous l'œil ouvre le relief de la parcelle.
+»@mountain Bouton Terrain|Depuis le cadre du contour, ouvre le relief de la parcelle.
+»@mountain Terrain automatique|Le relief de la parcelle se télécharge seul, sans bouton ; le rapport PDF l'attend.
+»@icons Icônes|Chaque fonction a maintenant sa propre icône.
 »@help Nouvelle aide|En plein écran, avec l'onglet « Pour commencer » et des boutons « Montrer » qui ouvrent le tutoriel à la bonne étape.
 »@log Alertes par ville|Le journal montre si la zone de la ville avait une alerte ou si les noms ne concordent pas.
-»@parcel Division en plein écran|Choisissez longueur ou largeur, le nombre de parts et chaque surface ; déplacez ou saisissez les points et la culture.
-»@map Coordonnées|Lisez, modifiez et exportez (CSV, KML) dans le système du pays ; en Roumanie, Stereo 70 avec les données RomGEO.
-»@map Point ici|Au champ, le coin se pose où vous êtes, avec l'erreur GPS à côté.
-»@parcel Fiches repliées|Les noms des parcelles défilent sur une rangée ; la légende du terrain est une ligne colorée.
-»@parcel Fermier 3.0, phase 2|Nouvelle page à quatre onglets : Aujourd'hui, Journal, Production, Historique. Traiter, semer et récolter se notent en 2-3 appuis, avec Annuler après l'enregistrement.
-»@parcel PDF avec le terrain|Le PDF de la parcelle a en haut la section « Terrain de la parcelle » : relief en couleur, nord, échelle et chiffres.
-»@parcel Boutons de la carte|L'échelle et la légende du terrain sont en haut à droite ; Coordonnées ouvre les angles.
-»@map Terrain|L'image montre hauteur, pente et où l'eau peut s'accumuler, avec une légende.
+»@split Division en plein écran|Choisissez longueur ou largeur, le nombre de parts et chaque surface ; déplacez ou saisissez les points et la culture.
+»@coords Coordonnées|Lisez, modifiez et exportez (CSV, KML) dans le système du pays ; en Roumanie, Stereo 70 avec les données RomGEO.
+»@pointhere Point ici|Au champ, le coin se pose où vous êtes, avec l'erreur GPS à côté.
+»@compact Fiches repliées|Les noms des parcelles défilent sur une rangée ; la légende du terrain est une ligne colorée.
+»@f3 Fermier 3.0, phase 2|Nouvelle page à quatre onglets : Aujourd'hui, Journal, Production, Historique. Traiter, semer et récolter se notent en 2-3 appuis, avec Annuler après l'enregistrement.
+»@pdf PDF avec le terrain|Le PDF de la parcelle a en haut la section « Terrain de la parcelle » : relief en couleur, nord, échelle et chiffres.
+»@mapbtns Boutons de la carte|L'échelle et la légende du terrain sont en haut à droite ; Coordonnées ouvre les angles.
+»@mountain Terrain|L'image montre hauteur, pente et où l'eau peut s'accumuler, avec une légende.
 »@map Sur la carte|Dans les statistiques d'une parcelle, ouvre la carte sur elle.
-»@parcel Parcelle sur la carte (Fermier 3.0)|Le crayon ouvre la carte : Contour et Diviser, avec un seul Enregistrer.
-»@map Terrain|Une couche sur le satellite ou la carte ; le relief se télécharge seul.
-»@map Échelle de la carte|Une ligne de 2 cm ; touchez-la pour l'explication. Le zoom s'arrête à 18.
+»@outline Parcelle sur la carte (Fermier 3.0)|Le crayon ouvre la carte : Contour et Diviser, avec un seul Enregistrer.
+»@mountain Terrain|Une couche sur le satellite ou la carte ; le relief se télécharge seul.
+»@scale Échelle de la carte|Une ligne de 2 cm ; touchez-la pour l'explication. Le zoom s'arrête à 18.
 »@parcel Liste des parcelles|Noms, cultures et alertes s'affichent en entier.
-»@parcel Fermier 3.0 (en cours)|Le tutoriel des Paramètres inclut maintenant Fermier 3.0. Annuler et Enregistrer restent toujours visibles dans les données de la parcelle.
-»@parcel Culture perdue|Date, cause et part perdue ; conservées dans Saisons et le PDF.
+»@f3 Fermier 3.0 (en cours)|Le tutoriel des Paramètres inclut maintenant Fermier 3.0. Annuler et Enregistrer restent toujours visibles dans les données de la parcelle.
+»@lost Culture perdue|Date, cause et part perdue ; conservées dans Saisons et le PDF.
 »@log Journal|Garde les 30 derniers jours.
-»@parcel Choix des parcelles|Une liste à cocher qui ne bouge pas quand vous cochez.
-»@parcel Tout exporter|Toutes les données de la parcelle en tableaux pour Excel, dans une archive.
-»@parcel Copies sans choisir de dossier|L’application les garde elle-même et les affiche à la restauration.
-»@parcel Saisons|Les récoltes de la parcelle avec pluie, irrigation et traitements ; comparez-en deux.
-»@parcel Copie de sauvegarde|Des parcelles, à la main ou automatique, avec export vers Google Drive.
-»@info Rappel de sauvegarde|Notification et encadré coloré dans ⚙︎.
-»@parcel Substance active|Nouveau champ du traitement, imprimé dans le PDF.
-»@parcel Estimation de récolte|Précocité de la variété (précoce, demi-précoce, tardive) et températures de la parcelle.
-»@parcel Alertes des parcelles|Dans ⚙︎ › Alertes : avis en cas de risque élevé de maladie et à la fin du délai avant récolte.
-»@parcel Registre des traitements|Le rapport PDF des Statistiques se termine par tous les traitements de la parcelle.
-»@parcel Réserve d’eau estimée|Dans Statistiques, Eau & Sol : l’eau restée dans le sol, jour par jour, selon le stade de la culture et votre irrigation.
-»@info Le tutoriel déplace la page|La partie expliquée est entière dans le cadre, même si la page avait défilé.
-»@info Tutoriel en trois parties|Météo avec les widgets, mode agriculteur et navigation ; le (?) aussi sur les écrans normaux.
-»@parcel Le bouton (?)|Sur chaque écran de l'agriculteur ; l'aide tient toujours à l'écran.
-»@parcel Tutoriel Fermier|Simulation pas à pas ; le bouton (?) explique l'écran.
-»@parcel Risque de maladie par culture|La pomme de terre, la vigne et les céréales ont leurs propres règles.
-»@parcel Aujourd’hui sur la parcelle|Traitement, maladie, eau et délai sur une ligne.
-»@about Sources et licences|Dans « À propos », bouton « Ouvrir ».
-»@parcel Délai avant récolte|Après un traitement, la parcelle indique jusqu’à quand ne pas récolter.
-»@map Ma trace|Un point toutes les 10 minutes.
-»@map Retour guidé|Retour par ta propre trace.
-»@map Zone enregistrée|Fonctionne sans internet, avec le relief.
-»@share Envoyer l'application|Texte plus court et une image.
+»@ticklist Choix des parcelles|Une liste à cocher qui ne bouge pas quand vous cochez.
+»@upload Tout exporter|Toutes les données de la parcelle en tableaux pour Excel, dans une archive.
+»@transfer Copies sans choisir de dossier|L’application les garde elle-même et les affiche à la restauration.
+»@history Saisons|Les récoltes de la parcelle avec pluie, irrigation et traitements ; comparez-en deux.
+»@transfer Copie de sauvegarde|Des parcelles, à la main ou automatique, avec export vers Google Drive.
+»@reminder Rappel de sauvegarde|Notification et encadré coloré dans ⚙︎.
+»@spray Substance active|Nouveau champ du traitement, imprimé dans le PDF.
+»@wheat Estimation de récolte|Précocité de la variété (précoce, demi-précoce, tardive) et températures de la parcelle.
+»@disease Alertes des parcelles|Dans ⚙︎ › Alertes : avis en cas de risque élevé de maladie et à la fin du délai avant récolte.
+»@pdf Registre des traitements|Le rapport PDF des Statistiques se termine par tous les traitements de la parcelle.
+»@reserve Réserve d’eau estimée|Dans Statistiques, Eau & Sol : l’eau restée dans le sol, jour par jour, selon le stade de la culture et votre irrigation.
+»@tour Le tutoriel déplace la page|La partie expliquée est entière dans le cadre, même si la page avait défilé.
+»@tour Tutoriel en trois parties|Météo avec les widgets, mode agriculteur et navigation ; le (?) aussi sur les écrans normaux.
+»@help Le bouton (?)|Sur chaque écran de l'agriculteur ; l'aide tient toujours à l'écran.
+»@tour Tutoriel Fermier|Simulation pas à pas ; le bouton (?) explique l'écran.
+»@disease Risque de maladie par culture|La pomme de terre, la vigne et les céréales ont leurs propres règles.
+»@today Aujourd’hui sur la parcelle|Traitement, maladie, eau et délai sur une ligne.
+»@info Sources et licences|Dans « À propos », bouton « Ouvrir ».
+»@hourglass Délai avant récolte|Après un traitement, la parcelle indique jusqu’à quand ne pas récolter.
+»@trail Ma trace|Un point toutes les 10 minutes.
+»@goback Retour guidé|Retour par ta propre trace.
+»@offmap Zone enregistrée|Fonctionne sans internet, avec le relief.
+»@plane Envoyer l'application|Texte plus court et une image.
 »@log Journal|Par e-mail, il va directement à l'auteur.
 =- Design|Vrai fondu aux bords des boîtes qui défilent, la fenêtre Listes de localités est opaque, la boussole ouvre toujours ta position réelle.
 »? Voir tous les détails|Détails · v.2.334
 »» En bref, ce qu’apportent les versions 2.280 – 2.334 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
-»»@city Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent. Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
+»»@houses Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent. Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
 »»@map Cartes|Couches, légende et ▶ identiques sur toutes les cartes. Ajoute une localité à l'étranger et l'application télécharge ses rues, la région et les localités du pays. Sans internet, tu vois où tu es et la direction vers la localité la plus proche. Un téléchargement affiche son pourcentage, continue hors de l'application avec une notification et reprend tout seul au retour d'internet.
-»»@map Navigation|Itinéraires par les routes vers les 3 localités les plus proches, avec flèche, distance et coordonnées, depuis le bouton boussole ; guidage écran éteint ; le numéro d'urgence de ton pays ; les routes de la zone se téléchargent seules quand internet apparaît.
+»»@bigcompass Navigation|Itinéraires par les routes vers les 3 localités les plus proches, avec flèche, distance et coordonnées, depuis le bouton boussole ; guidage écran éteint ; le numéro d'urgence de ton pays ; les routes de la zone se téléchargent seules quand internet apparaît.
 »»@gear Paramètres|Un menu plus simple.
-»»@update Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation. Les prévisions s’affichent tout de suite ; les alertes et les séismes arrivent ensuite. Les alertes sont demandées au plus toutes les 15 minutes. La nuit, une mise à jour par heure ; aussi au déverrouillage du téléphone, si la météo date de plus de 15 minutes.
-»»@layers Écran principal|Les boutons du téléphone ne le cachent plus.
+»»@download Mises à jour|Téléchargement dans le navigateur ; son Ouvrir lance l’installation. Les prévisions s’affichent tout de suite ; les alertes et les séismes arrivent ensuite. Les alertes sont demandées au plus toutes les 15 minutes. La nuit, une mise à jour par heure ; aussi au déverrouillage du téléphone, si la météo date de plus de 15 minutes.
+»»@mainscreen Écran principal|Les boutons du téléphone ne le cachent plus.
 »»@widget Widgets|Une couleur et Clair ou Sombre pour tous les widgets réglés sur « Thème du widget », modifiables depuis n'importe lequel ; le thème de l'appli ne les change pas. Tant que les alertes ne sont pas disponibles, le widget affiche l'heure des dernières bonnes. La localité suit la position du téléphone (par défaut) ou reste sur celle choisie, pour chaque widget. Tous les réglages dans une seule fenêtre, l'aperçu toujours visible. À l'étranger, avec internet, le widget trouve en ligne le nom de la localité.
-»»@check Autorisations|« Toujours autoriser », pour que les widgets suivent ta position avec l'appli fermée.
+»»@shield Autorisations|« Toujours autoriser », pour que les widgets suivent ta position avec l'appli fermée.
 »»@log Journal|Après une mise à jour, les erreurs déjà examinées ne sont plus comptées. Garde les 14 derniers jours ; teste le nouveau service MeteoAlarm. « Supprimer les erreurs analysées » retire définitivement les erreurs déjà examinées. La durée de chaque partie d’un téléchargement.
-»»@roll Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes. Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
+»»@alert Alertes|Si MeteoAlarm ne répond pas, les dernières bonnes alertes restent et sont redemandées dans 3 minutes. Le message « les serveurs ne répondent pas » disparaît tout seul quand les alertes reviennent.
 »»@quake Séismes|La liste enregistrée s’affiche aussitôt ; en cas d’erreur du serveur, la dernière bonne liste est conservée.
-»»@info Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
-@map NAVIGATION
+»»@news Nouveautés|Un bref résumé de la version et, sur demande, tous les détails.
+@bigcompass NAVIGATION
 - Plus de recherche de rues : pendant la navigation d'urgence, l'appli enregistre un point toutes les 10 minutes si tu as bougé de plus de 100 m. « Ma trace » les montre et te guide en retour vers celui que tu touches, avec un avertissement si tu pars dans le mauvais sens. Quitter l'appli ne change pas l'écran et ne fait perdre aucune donnée. Tu enregistres la zone (25 km, 40 km en montagne) et la carte montre le relief, même sans internet.
 - Itinéraires par les routes vers les 3 localités les plus proches, avec flèche, distance et coordonnées, depuis le bouton boussole ; guidage écran éteint ; le numéro d'urgence de ton pays ; les routes de la zone se téléchargent seules quand internet apparaît.
 - Des sons et des vibrations te disent quand tourner et quand tu es hors du chemin ; autorise la localisation en permanence.
@@ -81,14 +81,14 @@ Version actuelle : v.3.025 · 28.12.2026
 - Le point bleu est ton téléphone ; le bouton ⌖ centre la carte sur toi.
 - Neige au lieu de Pluie quand il neige ; la barre de couleurs marque la plage de la carte.
 - Colonne des couches, légende et ▶ comme sur la carte Parcelles ; ▶ joue les heures autour du moment où tu appuies.
-@city LOCALITÉS
+@houses LOCALITÉS
 - Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.
 - Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent.
 - Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes.
 - Appui long : cocher, déplacer avec le signe de déplacement, Étiquette (Maison, Ferme ou ton propre nom) et Supprimer.
 @bell NOTIFICATIONS
 - Résumé du matin (6–10 h) : max./min., les meilleures heures dehors, biométéo.
-@update MISES À JOUR
+@download MISES À JOUR
 - Mode de mise à jour ▾ : Depuis le navigateur ou Depuis l'app (avec avertissement Play Protect).
 - Après un nouveau téléchargement, l'ancien APK va à la corbeille.
 - Tu peux sauter une version.
@@ -96,7 +96,7 @@ Version actuelle : v.3.025 · 28.12.2026
 - Localité : suit ta position ou reste sur celle choisie ; les réglages s'ouvrent sur place.
 - Décor selon la météo : neige, brouillard, pluie, soleil…
 - Un appui : l'appli, l'actualisation ou la boussole.
-@check AVANT DE COMMENCER
+@shield AVANT DE COMMENCER
 - Toujours autoriser : la position en arrière-plan, pour les widgets.
 - Toutes les autorisations sur une page.
 @gear PARAMÈTRES
@@ -109,7 +109,7 @@ Version 2 (v.2.000 – v.2.241)
 - Décor selon la météo : sur le fond du widget, selon le temps actuel : neige sur le bord, stalactites de glace, brouillard, givre, pluie, orage, vent, chaleur ou soleil. Immobile, redessiné à chaque actualisation ; un interrupteur dans les réglages du widget.
 - Thème de l'application: appui long sur le widget › Paramètres, ou ⚙︎ › Widgets : ville, fond, couleurs (selon la météo, du téléphone, thème de l'application ou sombre).
 - Toucher le widget : dans les réglages du widget : ouvre l'application, actualise la météo ou ouvre la boussole.
-@layers ÉCRAN PRINCIPAL
+@mainscreen ÉCRAN PRINCIPAL
 - Biométéo : dans l'encadré de la pression, une note quand la pression change vite (3 hPa ou plus) ou qu'il fera 8° plus froid ou plus chaud demain ; à titre indicatif.
 - Bouton Localités : le bouton rond à l'icône des maisons (en portrait à droite du nom, en paysage sur la bande du haut, avant son coin) ouvre la liste des localités.
 - Bouton « mis à jour »: flotte au-dessus de la page, à droite : en portrait sous les alertes (sans elles sous la rangée des localités), en paysage sous l'horloge. Pendant la mise à jour sa flèche tourne, même en petit cercle ; puis l'heure s'affiche 4 secondes et il se réduit en ⟳. Un toucher met à jour.
@@ -122,11 +122,11 @@ Version 2 (v.2.000 – v.2.241)
 - Noms des boutons : un bouton rond qui reste à l'écran après un toucher affiche son nom dans une petite bulle pendant environ 1,5 seconde.
 - Plusieurs localités : chaque localité de la liste a son propre écran principal ; un glissement à gauche ou à droite sur la météo actuelle passe à la suivante, dans l'ordre de la liste.
 - Écrans principaux: onglets sous le nom (en paysage en bas) : la localité et un par parcelle ; un appui ou un glissement latéral change d'écran, + ouvre la case d'une nouvelle parcelle. Quand ils ne tiennent pas tous, la rangée avance d'un toutes les 3 secondes ; un doigt dessus l'arrête un moment.
-@city LOCALITÉS
+@houses LOCALITÉS
 - Cartes des localités : sur tablette et en paysage, elles sont aussi larges que leur texte et se rangent en lignes et colonnes ; en portrait sur téléphone, un nom trop long s'écrit en plus petit ; en paysage la recherche garde sa taille du portrait.
 - Liste des localités : le bouton Localités ouvre la liste, à la couleur du thème ; Sélectionner en supprime une ou plusieurs (la dernière reste), et le signe ⌃⌄ maintenu et glissé vers le haut ou le bas change l'ordre ; chaque localité garde sa météo enregistrée.
 - Recherche sur la carte : la loupe ouvre la carte avec la recherche en bas ; toucher un lieu ou le nom d'une localité affiche sa température, Détails (les jours suivants) et Ajouter. La carte est simple et claire, avec les noms des localités écrits en grand (aussi sur la carte des parcelles). D'autres localités n'apparaissent que si elles commencent comme le nom saisi (au moins 6 lettres ou 60 % du nom).
-@update MISES À JOUR
+@download MISES À JOUR
 - Boîte Nouvelle version : une courte boîte en haut de ⚙︎ quand une nouvelle version existe ; la toucher lance le téléchargement.
 - Rechercher des mises à jour, ou l'encadré en haut de ⚙︎ quand une nouvelle version a été trouvée. Télécharger : le téléphone la télécharge dans Téléchargements et l'application la vérifie ; Installer ouvre Téléchargements, où vous touchez le fichier. Ignorer cette version : elle n'est plus annoncée. L'application vérifie le fichier téléchargé : cette application, une version plus récente, la même signature ; sinon elle le supprime. Sur Samsung, elle rappelle de désactiver Auto Blocker ; Sécurité ouvre sa page.
 @bell NOTIFICATIONS
@@ -160,11 +160,11 @@ Version 2 (v.2.000 – v.2.241)
 
 Version 1.4 (v.1.400 – v.1.520)
 » La page Parcelles, l'écran principal par sections, de nouveaux paramètres et des thèmes d'icônes.
-@layers ÉCRAN PRINCIPAL
+@mainscreen ÉCRAN PRINCIPAL
 - Écran principal : la page défile sous le verre du haut, par sections (Prochaines heures, Prévisions sur cinq jours, Détails météo) ; les boutons et la batterie flottent en bas.
 - Grande boussole : toucher une localité de la liste affiche son repère sur la boussole ; les localités dans la même direction ne se superposent plus.
 - Prévisions sur cinq jours : les jours 3–5 défilent seuls toutes les 3 secondes jusqu'au premier toucher.
-@update MISES À JOUR
+@download MISES À JOUR
 - Mises à jour : l'appli ne cherche plus de mises à jour d'elle-même, seulement quand vous touchez ⚙︎ › Rechercher des mises à jour ; la nouvelle version se télécharge dans le navigateur et vous l'installez depuis le fichier téléchargé.
 @farm MODE AGRICULTEUR
 - Bouton agriculteur : le bouton feuille à côté des boutons désactive le mode agriculteur ; une autre localité le garde.
@@ -189,7 +189,7 @@ Version 1.4 (v.1.400 – v.1.520)
 
 Version 1.3 (v.1.300 – v.1.352)
 » La grande boussole, des cases avec explications et le widget 4x2 · liste.
-@layers ÉCRAN PRINCIPAL
+@mainscreen ÉCRAN PRINCIPAL
 - Alertes : un appui sur une case de code ou d'information montre en haut les valeurs de la prévision (rafales, quantités, températures), puis l'intervalle et les explications.
 - Cases : un appui sur n'importe quelle case montre la valeur en haut et les explications dessous.
 - Exporter / Importer : transfère vos localités, favoris, parcelles et réglages vers un autre appareil grâce à un fichier (Enregistrer, Partager ; Importer avec Ajouter ou Remplacer).
@@ -204,14 +204,14 @@ Version 1.3 (v.1.300 – v.1.352)
 
 Version 1.2 (v.1.200 – v.1.292)
 » Mises à jour de trois sources, un mode agriculteur plus complet, de nouvelles notifications et 6 thèmes de couleur.
-@layers ÉCRAN PRINCIPAL
+@mainscreen ÉCRAN PRINCIPAL
 - Bande de la caméra : en portrait, l'horloge, la connexion et la date sont à côté de la caméra (Android 9+).
 - Cases INFORMATION en Europe : gelée blanche, gel, brouillard, pluie verglaçante, vent fort.
 - Graphique des précipitations et cases de 4 heures : un appui montre la probabilité et la quantité de chaque heure, puis explique le graphique.
 - Icône de connexion près de l'horloge : Wi-Fi ou données mobiles avec la force du signal et le type (Wi-Fi 6, 5G…), ou sans internet.
 - Icônes météo : aux couleurs du thème ; la grande et celles des jours bougent 3 secondes, aussi après chaque actualisation.
 - Précipitations 12 heures : quand il pleut ou neige seulement une partie du temps, des cases de 4 heures (Pluie ou Neige, avec les heures) à la place du graphique.
-@update MISES À JOUR
+@download MISES À JOUR
 - Avant une mise à jour, vérification du droit d'installer et note sur Auto Blocker (Samsung) avec bouton vers les paramètres.
 - Mises à jour : la connexion est vérifiée d’abord, une version déjà téléchargée s’installe aussitôt, jusqu’à 5 essais quand GitHub ne répond pas, et la raison est affichée.
 - Mises à jour depuis trois sources : GitHub, un second serveur GitHub et Google Drive.

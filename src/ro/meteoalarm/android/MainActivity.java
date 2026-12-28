@@ -4810,7 +4810,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				}
 			});
 			String st = prefs.getString("usTestState", "OK");
-			p.link("map", Tr.t("Test state", "Stat de test"), null, Cities.stateName(st) + " (" + st + ")", new Runnable() {
+			p.link("flask", Tr.t("Test state", "Stat de test"), null, Cities.stateName(st) + " (" + st + ")", new Runnable() {
 				public void run() {
 					testMode();
 				}
@@ -5734,7 +5734,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("Main screen", "Ecran principal"));
 		help.brief(Tr.t("The weather now is on top. Slide the page up to see more.", "Sus e vremea de acum. Trage pagina în sus ca să vezi mai mult."), "weather:now").entry(line("mainscreen"), Tr.t("The main screen", "Ecranul principal"), Tr.t("The page moves up and down under the glass at the top; the buttons and the battery float at the bottom. Sections: Next hours, Five-day forecast, Weather details.",
 				"Pagina se mișcă sus-jos pe sub sticla de sus; butoanele și bateria plutesc jos. Secțiuni: Următoarele ore, Prognoza pe cinci zile, Detalii meteo.") + " " + Tr.t("In portrait the warning boxes stand on the page, above the temperature, and go up with it.", "În portret casetele de avertizare stau pe pagină, deasupra temperaturii, și urcă odată cu ea."));
-		help.brief(Tr.t("Towns, location, brightness and theme.", "Localități, localizare, luminozitate și temă."), "weather:foot").entry(mini("bright"), Tr.t("Bottom buttons", "Butoanele de jos"), Tr.t("Their names show under them for 3 seconds when the screen opens, then only the buttons; pull the capsule up to see them again. The button that is on looks pressed, with a ring.",
+		help.brief(Tr.t("Towns, location, brightness and theme.", "Localități, localizare, luminozitate și temă."), "weather:foot").entry(line("footbar"), Tr.t("Bottom buttons", "Butoanele de jos"), Tr.t("Their names show under them for 3 seconds when the screen opens, then only the buttons; pull the capsule up to see them again. The button that is on looks pressed, with a ring.",
 				"Numele lor apar dedesubt 3 secunde la deschiderea ecranului, apoi rămân doar butoanele; tragi capsula în sus ca să le vezi din nou. Butonul pornit pare apăsat, cu un inel."));
 		help.brief(Tr.t("A tap on it downloads the weather again.", "Atinge-l ca să descarci din nou vremea."), "weather:updated").entry(mini("refresh"), Tr.t("“Updated” button", "Butonul „actualizat”"), Tr.t("Floats over the page, at the right: in portrait under the towns' row, beside the warnings; in landscape under the clock.", "Plutește peste pagină, la dreapta: în portret sub rândul localităților, lângă avertizări; în peisaj sub ceas.") + " " + Tr.t("While updating its arrow turns, also as a small circle; then the time shows for 4 seconds and it folds into ⟳. A tap updates.", "În timpul actualizării săgeata se rotește, și când e doar un cerc; apoi ora apare 4 secunde și se strânge în ⟳. Atingerea actualizează."));
 		help.brief(Tr.t("The next days, with their weather.", "Zilele următoare, cu vremea lor."), "weather:days").entry(line("5days"), Tr.t("Five-day forecast", "Prognoza pe cinci zile"), Tr.t("Tomorrow and the day after on top; under them days 3–5 move on by themselves every 3 seconds until you touch them. The Weather details row moves a little after 6 seconds. A tap on Tomorrow or the day after shows its bubble.",
@@ -5746,7 +5746,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Atingerea graficului de precipitații sau a unei casete de 4 ore arată probabilitatea și cantitatea (mm) pentru fiecare oră, apoi explică graficul."));
 		help.brief(Tr.t("Slide a row with your finger to see the rest.", "Trage rândul cu degetul ca să vezi restul."), "weather:hours").entry(mini("swipe"), Tr.t("Left / right on the boxes", "Stânga / dreapta pe casete"), Tr.t("The rows of boxes follow the finger.", "Rândurile de casete urmează degetul."));
 		help.brief(Tr.t("Pull the page down to refresh the weather.", "Trage pagina în jos ca să actualizezi vremea."), "weather:updated").entry(mini("pull"), Tr.t("Pull down", "Trage în jos"), Tr.t("Refreshes the weather; a tap on “updated” does the same.", "Reîmprospătează vremea; la fel și atingerea capsulei „actualizat”."));
-		help.brief(Tr.t("A round button shows its name when tapped.", "Un buton rotund își arată numele la atingere."), "weather:foot").entry(mini("bubble"), Tr.t("Button names", "Numele butoanelor"), Tr.t("A round button that stays on the screen when tapped shows its name in a small bubble for about 1.5 seconds.",
+		help.brief(Tr.t("A round button shows its name when tapped.", "Un buton rotund își arată numele la atingere."), "weather:foot").entry(line("names"), Tr.t("Button names", "Numele butoanelor"), Tr.t("A round button that stays on the screen when tapped shows its name in a small bubble for about 1.5 seconds.",
 				"Un buton rotund care rămâne pe ecran după atingere își arată numele într-o bulă mică, cam 1,5 secunde."));
 		help.brief(Tr.t("The icons move for a few seconds, then stay still.", "Iconurile se mișcă puțin, apoi stau pe loc."), "weather:prefs").entry(mini("wxicon"), Tr.t("Weather icons", "Iconurile vremii"), Tr.t("In the theme's colours; all of them move for 3 seconds when the screen opens, after every refresh or when the weather changes, on the widgets too.",
 				"În culorile temei; toate se mișcă 3 secunde când se deschide ecranul, după fiecare reîmprospătare sau când se schimbă vremea, și pe widget-uri."));
@@ -6065,7 +6065,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	private BottomSheet.Icons newsIcons() {
 		return new BottomSheet.Icons() {
 			public android.graphics.Bitmap get(String key) {
-				return mini(key);
+				// v3.025.01: each row shows its function's own icon, the line drawing of the app's buttons
+				// (the gear and Navigation's compass have no line drawing).
+				return key.equals("gear") || key.equals("bigcompass") ? mini(key) : line(key);
 			}
 		};
 	}

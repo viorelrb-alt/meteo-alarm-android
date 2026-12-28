@@ -1,68 +1,68 @@
-Versiunea curentă: v.3.025 · 28.12.2026
+Versiunea curentă: v.3.025.01 · 28.12.2026
 » Pe scurt, ce aduce această versiune:
-»@map Teren pe hartă|Butonul de sub ochi deschide relieful parcelei.
-»@map Butonul Terenul|Din caseta conturului deschide relieful parcelei.
-»@map Teren automat|Relieful parcelei se descarcă singur, fără buton; raportul PDF îl așteaptă.
-»@help Iconuri|Fiecare funcție are acum iconul ei.
+»@mountain Teren pe hartă|Butonul de sub ochi deschide relieful parcelei.
+»@mountain Butonul Terenul|Din caseta conturului deschide relieful parcelei.
+»@mountain Teren automat|Relieful parcelei se descarcă singur, fără buton; raportul PDF îl așteaptă.
+»@icons Iconuri|Fiecare funcție are acum iconul ei.
 »@help Ajutor nou|Ecran întreg, cu fila „Începe aici” și butoane „Arată-mi” care deschid tutorialul la pasul potrivit.
 »@log Avertizări pe localitate|Jurnalul arată dacă zona localității avea avertizare sau dacă numele nu se potrivesc.
-»@parcel Împarte pe tot ecranul|Alegi lungime sau lățime, câte părți și suprafața fiecăreia; poți muta sau scrie punctele, și alegi cultura.
-»@map Coordonate|Se citesc, se editează și se exportă (CSV, KML) în sistemul țării; în România, Stereo 70 cu datele RomGEO.
-»@map Punct aici|Pe teren pui colțul unde stai, cu eroarea GPS lângă el.
-»@parcel Casete strânse|Numele parcelelor stau într-un rând care se mișcă; legenda terenului e o linie colorată.
-»@parcel Fermier 3.0, faza 2|Pagină nouă cu patru file: Azi, Jurnal, Producție, Istoric. Stropit, Semănat, Recoltat se notează în 2-3 atingeri, cu Anulează după salvare.
-»@parcel Fișa PDF cu teren|PDF-ul parcelei are sus secțiunea „Terenul parcelei”: relieful color, nordul, scara și cifrele.
-»@parcel Butoanele hărții|Scara și legenda terenului sunt sus în dreapta; Coordonate deschide colțurile.
-»@map Teren|Imaginea arată înălțimea, panta și unde se poate aduna apa, cu legendă.
+»@split Împarte pe tot ecranul|Alegi lungime sau lățime, câte părți și suprafața fiecăreia; poți muta sau scrie punctele, și alegi cultura.
+»@coords Coordonate|Se citesc, se editează și se exportă (CSV, KML) în sistemul țării; în România, Stereo 70 cu datele RomGEO.
+»@pointhere Punct aici|Pe teren pui colțul unde stai, cu eroarea GPS lângă el.
+»@compact Casete strânse|Numele parcelelor stau într-un rând care se mișcă; legenda terenului e o linie colorată.
+»@f3 Fermier 3.0, faza 2|Pagină nouă cu patru file: Azi, Jurnal, Producție, Istoric. Stropit, Semănat, Recoltat se notează în 2-3 atingeri, cu Anulează după salvare.
+»@pdf Fișa PDF cu teren|PDF-ul parcelei are sus secțiunea „Terenul parcelei”: relieful color, nordul, scara și cifrele.
+»@mapbtns Butoanele hărții|Scara și legenda terenului sunt sus în dreapta; Coordonate deschide colțurile.
+»@mountain Teren|Imaginea arată înălțimea, panta și unde se poate aduna apa, cu legendă.
 »@map Pe hartă|În Statisticile unei parcele, deschide harta pe ea.
-»@parcel Parcelă pe hartă (Fermier 3.0)|Creionul deschide harta: Contur și Împarte, cu o singură salvare.
-»@map Teren|Strat peste satelit sau hartă; relieful se descarcă singur.
-»@map Scara hărții|O linie de 2 cm; atinge-o pentru explicație. Zoomul se oprește la 18.
+»@outline Parcelă pe hartă (Fermier 3.0)|Creionul deschide harta: Contur și Împarte, cu o singură salvare.
+»@mountain Teren|Strat peste satelit sau hartă; relieful se descarcă singur.
+»@scale Scara hărții|O linie de 2 cm; atinge-o pentru explicație. Zoomul se oprește la 18.
 »@parcel Lista Parcele|Numele, culturile și avertizările se văd întregi.
-»@parcel Fermier 3.0 (în lucru)|Tutorialul din Setări are acum și Fermier 3.0. Renunță și Salvează se văd mereu la Datele parcelei.
-»@parcel Cultură pierdută|Data, motivul și cât s-a pierdut; rămâne la Sezoane și în PDF.
+»@f3 Fermier 3.0 (în lucru)|Tutorialul din Setări are acum și Fermier 3.0. Renunță și Salvează se văd mereu la Datele parcelei.
+»@lost Cultură pierdută|Data, motivul și cât s-a pierdut; rămâne la Sezoane și în PDF.
 »@log Jurnal|Păstrează ultimele 30 de zile.
-»@parcel Alegerea parcelelor|Listă cu bife, care stă pe loc când alegi.
-»@parcel Export tot|Toate datele parcelei ca tabele pentru Excel, într-o arhivă.
-»@parcel Copii fără dosar de ales|Aplicația le păstrează singură și le arată la „Pune la loc”.
-»@parcel Sezoane|Recoltele parcelei, cu ploaie, irigare și tratamente; compari două.
-»@parcel Copie de rezervă|A parcelelor, manuală sau automată, cu export în Google Drive.
-»@info Amintire pentru copie|Notificare și casetă colorată în ⚙︎.
-»@parcel Substanță activă|Câmp nou la tratament, tipărit în PDF.
-»@parcel Estimare recoltă|Maturitatea soiului (timpurie, semitimpurie, tardivă) și temperaturile parcelei.
-»@parcel Alerte pentru parcele|Din ⚙︎ › Alerte: notificare la risc mare de boală și la sfârșitul timpului de pauză.
-»@parcel Registru tratamente|Raportul PDF din Statistici se încheie cu toate tratamentele parcelei.
-»@parcel Rezervă estimată|În Statistici, Apă & Sol: apa rămasă în sol, zi cu zi, după stadiul culturii și irigarea ta.
-»@info Tutorialul mută ecranul|Partea explicată se vede întreagă în selecție, și când ecranul era defilat.
-»@info Tutorial în trei părți|Meteo cu widgeturi, Mod Fermier și Navigare; butonul (?) e și pe ecranele normale.
-»@parcel Butonul (?)|Pe fiecare ecran Fermier; ajutorul încape mereu pe ecran.
-»@parcel Tutorial Fermier|Simulare pas cu pas; butonul (?) explică ecranul.
-»@parcel Risc de boală pe cultură|Cartoful, via și cerealele au reguli proprii.
-»@parcel Azi, pe parcelă|Stropire, boală, apă și pauză pe un rând.
-»@about Surse și licențe|În „Despre”, butonul „Deschide”.
-»@parcel Timp de pauză|După un tratament, parcela arată până când nu recoltezi.
-»@map Urma mea|Un punct la 10 minute.
-»@map Întoarcere ghidată|Înapoi pe urma ta.
-»@map Zona salvată|Merge fără internet, cu relief.
-»@share Trimite aplicația|Text mai scurt și o poză.
+»@ticklist Alegerea parcelelor|Listă cu bife, care stă pe loc când alegi.
+»@upload Export tot|Toate datele parcelei ca tabele pentru Excel, într-o arhivă.
+»@transfer Copii fără dosar de ales|Aplicația le păstrează singură și le arată la „Pune la loc”.
+»@history Sezoane|Recoltele parcelei, cu ploaie, irigare și tratamente; compari două.
+»@transfer Copie de rezervă|A parcelelor, manuală sau automată, cu export în Google Drive.
+»@reminder Amintire pentru copie|Notificare și casetă colorată în ⚙︎.
+»@spray Substanță activă|Câmp nou la tratament, tipărit în PDF.
+»@wheat Estimare recoltă|Maturitatea soiului (timpurie, semitimpurie, tardivă) și temperaturile parcelei.
+»@disease Alerte pentru parcele|Din ⚙︎ › Alerte: notificare la risc mare de boală și la sfârșitul timpului de pauză.
+»@pdf Registru tratamente|Raportul PDF din Statistici se încheie cu toate tratamentele parcelei.
+»@reserve Rezervă estimată|În Statistici, Apă & Sol: apa rămasă în sol, zi cu zi, după stadiul culturii și irigarea ta.
+»@tour Tutorialul mută ecranul|Partea explicată se vede întreagă în selecție, și când ecranul era defilat.
+»@tour Tutorial în trei părți|Meteo cu widgeturi, Mod Fermier și Navigare; butonul (?) e și pe ecranele normale.
+»@help Butonul (?)|Pe fiecare ecran Fermier; ajutorul încape mereu pe ecran.
+»@tour Tutorial Fermier|Simulare pas cu pas; butonul (?) explică ecranul.
+»@disease Risc de boală pe cultură|Cartoful, via și cerealele au reguli proprii.
+»@today Azi, pe parcelă|Stropire, boală, apă și pauză pe un rând.
+»@info Surse și licențe|În „Despre”, butonul „Deschide”.
+»@hourglass Timp de pauză|După un tratament, parcela arată până când nu recoltezi.
+»@trail Urma mea|Un punct la 10 minute.
+»@goback Întoarcere ghidată|Înapoi pe urma ta.
+»@offmap Zona salvată|Merge fără internet, cu relief.
+»@plane Trimite aplicația|Text mai scurt și o poză.
 »@log Jurnal|Pe email merge direct la autor.
 =- Design|Estompare reală la marginea casetelor care se derulează, fereastra Liste de localități e opacă, busola deschide mereu poziția ta reală.
 »? Vezi toate detaliile|Detalii · v.2.334
 »» Pe scurt, ce aduce versiunea 2.280 – 2.334:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
-»»@city Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
+»»@houses Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 »»@map Hărți|Straturi, legendă și ▶ la fel pe toate hărțile. Adaugi o localitate din altă țară, iar aplicația descarcă străzile ei, regiunea și localitățile țării. Fără internet vezi unde ești și direcția spre cea mai apropiată localitate. Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.
-»»@map Navigare|Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
+»»@bigcompass Navigare|Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
 »»@gear Setări|Meniu mai simplu; secțiunea Locații.
-»»@update Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
-»»@layers Ecran principal|Butoanele telefonului nu-l mai acoperă.
+»»@download Actualizări|Descărcare prin browser; instalarea pornește din „Deschide”. Prognoza apare imediat; avertizările și cutremurele vin după. Avertizările se cer cel mult din 15 în 15 minute. Noaptea, o actualizare pe oră; și la deblocarea telefonului, dacă vremea e mai veche de 15 minute.
+»»@mainscreen Ecran principal|Butoanele telefonului nu-l mai acoperă.
 »»@widget Widget-uri|O singură culoare și Luminos sau Întunecat pentru toate widget-urile pe „Temă widget”, schimbate din oricare; tema aplicației nu le schimbă. Cât timp avertizările nu sunt disponibile, widgetul arată ora ultimelor avertizări bune. Localitatea urmează poziția telefonului (implicit) sau rămâne pe cea aleasă, pentru fiecare widget. Toate setările într-o singură fereastră, cu previzualizarea mereu la vedere. În altă țară, cu internet, widgetul află online numele localității.
-»»@check Permisiuni|„Permite tot timpul”, ca widgeturile să urmeze poziția cu aplicația închisă.
+»»@shield Permisiuni|„Permite tot timpul”, ca widgeturile să urmeze poziția cu aplicația închisă.
 »»@log Jurnal|La actualizare, erorile deja analizate nu se mai numără. Păstrează ultimele 14 zile; testează noul serviciu MeteoAlarm. Șterge erorile analizate elimină definitiv erorile deja analizate. Durata fiecărei părți a descărcării.
-»»@roll Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute. Mesajul „serverele nu răspund” dispare singur când avertizările revin.
+»»@alert Avertizări|Dacă MeteoAlarm nu răspunde, rămân ultimele avertizări bune și se cer din nou la 3 minute. Mesajul „serverele nu răspund” dispare singur când avertizările revin.
 »»@quake Cutremure|Lista salvată se vede imediat; la o eroare de server rămâne ultima listă bună.
-»»@info Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.
-@map NAVIGARE
+»»@news Ce e nou|Rezumat scurt al versiunii și, la cerere, toate detaliile.
+@bigcompass NAVIGARE
 - Fără căutare de străzi: cât timp rulează navigarea de avarie, aplicația salvează un punct la 10 minute, dacă te-ai mișcat peste 100 m. „Urma mea” le arată și te ghidează înapoi spre cel atins, cu avertizare dacă o iei în sens greșit. La ieșirea din aplicație ecranul nu se schimbă și datele nu se pierd. Salvezi zona (25 km, 40 km la munte) și harta arată relieful, și fără internet.
 - Trasee pe drumuri spre cele 3 localități apropiate, cu săgeată, distanță și coordonate, din butonul cu busolă; ghidare cu ecranul stins; numărul de urgență al țării; drumurile zonei se descarcă singure când apare internetul.
 - Sunete și vibrații îți spun când să virezi și când ești în afara drumului; permite locația tot timpul.
@@ -81,14 +81,14 @@ Versiunea curentă: v.3.025 · 28.12.2026
 - Punctul albastru = telefonul tău; butonul ⌖ centrează harta pe tine.
 - „Zăpadă” în loc de „Ploi” când ninge; bara de culori arată intervalul de pe hartă.
 - Coloana de straturi, legenda și ▶ ca pe harta Parcele; ▶ redă orele din jurul momentului apăsat.
-@city LOCALITĂȚI
+@houses LOCALITĂȚI
 - Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.
 - Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.
 - Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu.
 - Apăsare lungă: bifezi, muți cu semnul de mutare, Etichetă (Acasă, Fermă sau numele tău) și Șterge.
 @bell NOTIFICĂRI
 - Rezumat de dimineață (6–10): max/min, cele mai bune ore afară, biometeo.
-@update ACTUALIZĂRI
+@download ACTUALIZĂRI
 - Mod actualizare ▾: Din browser sau Din aplicație (cu avertizare Play Protect).
 - După o descărcare nouă, APK-ul vechi trece în coș.
 - Poți sări peste o versiune.
@@ -96,7 +96,7 @@ Versiunea curentă: v.3.025 · 28.12.2026
 - Localitatea: urmează poziția ta sau rămâne pe cea aleasă; setările se deschid pe loc.
 - Decor după vreme: zăpadă, ceață, ploaie, soare…
 - Atingerea: aplicația, actualizare sau busolă.
-@check ÎNAINTE SĂ ÎNCEPI
+@shield ÎNAINTE SĂ ÎNCEPI
 - Permite tot timpul: locația în fundal, pentru widgeturi.
 - Toate permisiunile pe o pagină.
 @gear SETĂRI
@@ -106,10 +106,10 @@ Versiunea curentă: v.3.025 · 28.12.2026
 
 Versiunea 2 (v.2.000 – v.2.241)
 » Mod Fermier cu parcele și statistici, hartă meteo, mai multe localități, cutremure și teme noi.
-@update ACTUALIZĂRI
+@download ACTUALIZĂRI
 - Caseta Versiune nouă: sus în ⚙︎ apare o casetă scurtă când există o versiune nouă; atingerea ei pornește descărcarea.
 - Verifică actualizări sau caseta de sus din ⚙︎ când s-a găsit o versiune nouă. Descarcă: telefonul o descarcă în Descărcări, iar aplicația o verifică; Instalează deschide Descărcările, unde atingi fișierul. Sari peste versiune: nu mai e anunțată. Aplicația verifică fișierul descărcat: aceeași aplicație, versiune mai nouă, aceeași semnătură; altfel îl șterge. Pe Samsung amintește să oprești Auto Blocker; Securitate îi deschide pagina.
-@layers ECRAN PRINCIPAL
+@mainscreen ECRAN PRINCIPAL
 - Biometeo: în caseta presiunii, o notă când presiunea se schimbă repede (3 hPa sau mai mult) ori mâine e cu 8° mai frig sau mai cald; orientativ.
 - Butoanele de jos: numele lor apar dedesubt 3 secunde la deschiderea ecranului, apoi rămân doar butoanele; tragi capsula în sus ca să le vezi din nou. Butonul pornit pare apăsat, cu un inel.
 - Butonul Localități: butonul rotund cu iconul cu case (în portret în dreapta numelui, în peisaj pe banda de sus, înainte de colț) deschide lista localităților.
@@ -122,7 +122,7 @@ Versiunea 2 (v.2.000 – v.2.241)
 - Luminozitate: arată bara de luminozitate din stânga; atingerea ☀ de la capătul ei redă luminozitatea automată (☀ devine galben, un mesaj o confirmă).
 - Mai multe localități: fiecare localitate din listă are ecranul ei principal; glisarea stânga-dreapta pe vremea de acum trece la următoarea, în ordinea din listă.
 - Numele butoanelor: un buton rotund care rămâne pe ecran după atingere își arată numele într-o bulă mică, cam 1,5 secunde.
-@city LOCALITĂȚI
+@houses LOCALITĂȚI
 - Casetele localităților: pe tabletă și în peisaj au lățimea textului și stau pe rânduri și coloane; în portret pe telefon, un nume prea lung se scrie cu litere mai mici; în peisaj căutarea are mărimea din portret.
 - Căutare pe hartă: lupa deschide harta cu căutarea jos; atingerea unui loc sau a numelui unei localități arată temperatura, Detalii (zilele următoare) și Adaugă. Harta e simplă și luminoasă, cu numele localităților scrise mare (și pe harta parcelelor). Alte localități apar doar dacă încep ca numele scris (minim 6 litere sau 60% din el).
 - Lista de localități: butonul de localitate deschide lista, pe culoarea temei; Selectează șterge una sau mai multe (ultima rămâne), iar semnul ⌃⌄ ținut apăsat și tras în sus sau în jos schimbă ordinea; fiecare localitate își păstrează vremea salvată.
@@ -161,9 +161,9 @@ Versiunea 2 (v.2.000 – v.2.241)
 
 Versiunea 1.4 (v.1.400 – v.1.520)
 » Pagina Parcele, ecranul principal pe secțiuni, setări noi și teme de iconuri.
-@update ACTUALIZĂRI
+@download ACTUALIZĂRI
 - Actualizări: aplicația nu mai caută singură actualizări, doar când apeși ⚙︎ › Verifică actualizări; versiunea nouă se descarcă în browser, iar tu o instalezi din fișierul descărcat.
-@layers ECRAN PRINCIPAL
+@mainscreen ECRAN PRINCIPAL
 - Busola mare: atingerea unei localități din listă îi arată semnul pe busolă; localitățile din aceeași direcție nu se mai suprapun.
 - Ecran principal: pagina se derulează sus-jos sub sticla de sus, pe secțiuni (Următoarele ore, Prognoza pe cinci zile, Detalii meteo); butoanele și bateria plutesc jos.
 - Prognoza pe cinci zile: zilele 3–5 trec singure la 3 secunde, până la prima atingere.
@@ -190,7 +190,7 @@ Versiunea 1.4 (v.1.400 – v.1.520)
 
 Versiunea 1.3 (v.1.300 – v.1.352)
 » Busola mare, casetele cu explicații și widget-ul 4x2 · listă.
-@layers ECRAN PRINCIPAL
+@mainscreen ECRAN PRINCIPAL
 - Avertizări: atingerea unei casete de cod sau de informare arată sus valorile din prognoză (rafale, cantități, temperaturi), apoi intervalul și explicațiile.
 - Busola mare: atingerea casetei Busolă arată busola, coordonatele GPS și cele mai apropiate 3 localități colorate; Partajare trimite coordonatele.
 - Busola mare: localitatea în care ești apare prima (gri); Partajare trimite și o imagine a ferestrei, localitățile apropiate cu distanțele, bateria, temperaturile (aer, sol, la înălțimea telefonului) și vântul.
@@ -205,11 +205,11 @@ Versiunea 1.3 (v.1.300 – v.1.352)
 
 Versiunea 1.2 (v.1.200 – v.1.292)
 » Actualizări din trei surse, Mod Fermier extins, notificări noi și 6 teme de culoare.
-@update ACTUALIZĂRI
+@download ACTUALIZĂRI
 - Actualizări din trei surse: GitHub, un al doilea server GitHub și Google Drive.
 - Actualizări: verifică întâi conexiunea, o versiune deja descărcată se instalează direct, până la 5 încercări când GitHub nu răspunde, iar motivul e afișat.
 - Înainte de actualizare, verificarea permisiunii de instalare și nota Auto Blocker (Samsung) cu buton spre setări.
-@layers ECRAN PRINCIPAL
+@mainscreen ECRAN PRINCIPAL
 - Banda camerei: în portret, ceasul, conexiunea și data stau lângă cameră (Android 9+).
 - Casete INFORMARE în Europa: brumă, îngheț, ceață, polei, vânt tare.
 - Graficul de precipitații și casetele de 4 ore: atingerea arată probabilitatea și cantitatea pentru fiecare oră, apoi explică graficul.

@@ -104,7 +104,7 @@ final class ParcelData3 {
 	void data(final Parcels.Parcel p, FrameLayout root) {
 		closeSheet();
 		final JSONObject d = read(a, p.id);
-		sheet = k.new Sheet(root, "layers", Tr.t("Parcel data", "Datele parcelei"));
+		sheet = k.new Sheet(root, "parceldata", Tr.t("Parcel data", "Datele parcelei"));
 		sheet.compact = true;
 		final FrameLayout rt = root;
 		LinearLayout c = k.col();

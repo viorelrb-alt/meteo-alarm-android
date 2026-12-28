@@ -1,68 +1,68 @@
-Trenutačna verzija: v.3.025 · 28.12.2026
+Trenutačna verzija: v.3.025.01 · 28.12.2026
 » Ukratko, što donosi ova verzija:
-»@map Teren na karti|Gumb ispod oka otvara reljef parcele.
-»@map Gumb Teren|Iz okvira obrisa otvara reljef parcele.
-»@map Teren sam|Reljef parcele preuzima se sam, bez gumba; PDF izvještaj ga pričeka.
-»@help Ikone|Svaka funkcija sada ima svoju ikonu.
+»@mountain Teren na karti|Gumb ispod oka otvara reljef parcele.
+»@mountain Gumb Teren|Iz okvira obrisa otvara reljef parcele.
+»@mountain Teren sam|Reljef parcele preuzima se sam, bez gumba; PDF izvještaj ga pričeka.
+»@icons Ikone|Svaka funkcija sada ima svoju ikonu.
 »@help Nova pomoć|Preko cijelog zaslona, s karticom „Počnite ovdje“ i gumbima „Pokaži mi“ koji otvaraju vodič na pravom koraku.
 »@log Upozorenja po mjestima|Dnevnik pokazuje je li područje mjesta imalo upozorenje ili se nazivi ne podudaraju.
-»@parcel Dijeljenje na cijelom zaslonu|Birate duljinu ili širinu, broj dijelova i svaku površinu; pomičete ili upisujete točke i birate kulturu.
-»@map Koordinate|Čitaju se, uređuju i izvoze (CSV, KML) u sustavu države; u Rumunjskoj Stereo 70 s podacima RomGEO.
-»@map Točka ovdje|Na polju se kut stavlja gdje stojite, s GPS pogreškom uz njega.
-»@parcel Sklopljene kartice|Nazivi parcela su u pomičnom nizu; legenda terena je obojena crta.
-»@parcel Fermier 3.0, faza 2|Nova stranica s četiri kartice: Danas, Dnevnik, Proizvodnja, Povijest. Prskanje, sjetva i žetva bilježe se u 2-3 dodira, s Poništi nakon spremanja.
-»@parcel PDF s terenom|PDF parcele ima na vrhu odjeljak „Teren parcele“: reljef u boji, sjever, mjerilo i brojke.
-»@parcel Tipke karte|Mjerilo i legenda terena su gore desno; Koordinate otvaraju uglove.
-»@map Teren|Slika pokazuje visinu, nagib i gdje se može skupljati voda, s legendom.
+»@split Dijeljenje na cijelom zaslonu|Birate duljinu ili širinu, broj dijelova i svaku površinu; pomičete ili upisujete točke i birate kulturu.
+»@coords Koordinate|Čitaju se, uređuju i izvoze (CSV, KML) u sustavu države; u Rumunjskoj Stereo 70 s podacima RomGEO.
+»@pointhere Točka ovdje|Na polju se kut stavlja gdje stojite, s GPS pogreškom uz njega.
+»@compact Sklopljene kartice|Nazivi parcela su u pomičnom nizu; legenda terena je obojena crta.
+»@f3 Fermier 3.0, faza 2|Nova stranica s četiri kartice: Danas, Dnevnik, Proizvodnja, Povijest. Prskanje, sjetva i žetva bilježe se u 2-3 dodira, s Poništi nakon spremanja.
+»@pdf PDF s terenom|PDF parcele ima na vrhu odjeljak „Teren parcele“: reljef u boji, sjever, mjerilo i brojke.
+»@mapbtns Tipke karte|Mjerilo i legenda terena su gore desno; Koordinate otvaraju uglove.
+»@mountain Teren|Slika pokazuje visinu, nagib i gdje se može skupljati voda, s legendom.
 »@map Na karti|U statistici parcele otvara kartu na njoj.
-»@parcel Parcela na karti (Fermier 3.0)|Olovka otvara kartu: Obris i Podijeli, s jednim spremanjem.
-»@map Teren|Sloj preko satelita ili karte; reljef se preuzima sam.
-»@map Mjerilo karte|Crta od 2 cm; dodirnite je za objašnjenje. Zum staje na 18.
+»@outline Parcela na karti (Fermier 3.0)|Olovka otvara kartu: Obris i Podijeli, s jednim spremanjem.
+»@mountain Teren|Sloj preko satelita ili karte; reljef se preuzima sam.
+»@scale Mjerilo karte|Crta od 2 cm; dodirnite je za objašnjenje. Zum staje na 18.
 »@parcel Popis parcela|Nazivi, kulture i upozorenja vide se u cijelosti.
-»@parcel Fermier 3.0 (u izradi)|Vodič u Postavkama sada uključuje i Fermier 3.0. Odustani i Spremi uvijek se vide u podacima o parceli.
-»@parcel Izgubljen usjev|Datum, uzrok i koliko; ostaje u Sezonama i u PDF-u.
+»@f3 Fermier 3.0 (u izradi)|Vodič u Postavkama sada uključuje i Fermier 3.0. Odustani i Spremi uvijek se vide u podacima o parceli.
+»@lost Izgubljen usjev|Datum, uzrok i koliko; ostaje u Sezonama i u PDF-u.
 »@log Dnevnik|Čuva zadnjih 30 dana.
-»@parcel Odabir parcela|Popis s kvačicama koji se pri odabiru ne pomiče.
-»@parcel Izvoz svega|Svi podaci parcele kao tablice za Excel, u jednoj arhivi.
-»@parcel Kopije bez odabira mape|Aplikacija ih sama čuva i prikazuje pri vraćanju.
-»@parcel Sezone|Žetve parcele s kišom, navodnjavanjem i tretiranjima; usporedite dvije.
-»@parcel Sigurnosna kopija|Parcela, ručna ili automatska, s izvozom na Google Disk.
-»@info Podsjetnik za kopiju|Obavijest i obojeni okvir u ⚙︎.
-»@parcel Aktivna tvar|Novo polje kod tretiranja, ispisuje se u PDF-u.
-»@parcel Procjena žetve|Dozrijevanje sorte (rana, srednje rana, kasna) i temperature same parcele.
-»@parcel Upozorenja za parcele|U ⚙︎ › Upozorenja: obavijest pri visokom riziku od bolesti i na kraju karence.
-»@parcel Evidencija tretiranja|PDF izvještaj iz Statistike završava svim tretiranjima parcele.
-»@parcel Procijenjena zaliha vode|U Statistici, Voda i tlo: voda koja je ostala u tlu, dan po dan, prema fazi usjeva i vašem navodnjavanju.
-»@info Vodič pomiče stranicu|Objašnjeni dio vidi se cijeli u okviru, i kad je stranica bila pomaknuta.
-»@info Vodič u tri dijela|Vrijeme s widgetima, način poljoprivrednika i navigacija; (?) i na običnim zaslonima.
-»@parcel Gumb (?)|Na svakom zaslonu poljoprivrednika; pomoć uvijek stane na zaslon.
-»@parcel Vodič Fermier|Simulacija korak po korak; gumb (?) objašnjava zaslon.
-»@parcel Rizik od bolesti po kulturi|Krumpir, vinova loza i žitarice imaju vlastita pravila.
-»@parcel Danas na parceli|Prskanje, bolesti, voda i karenca u jednom retku.
-»@about Izvori i licencije|U „O aplikaciji“, gumb „Otvori“.
-»@parcel Karenca|Nakon tretiranja parcela pokazuje do kada ne žeti.
-»@map Moj trag|Točka svakih 10 minuta.
-»@map Vođeni povratak|Natrag svojim tragom.
-»@map Spremljeno područje|Radi bez interneta, s reljefom.
-»@share Pošalji aplikaciju|Kraći tekst i slika.
+»@ticklist Odabir parcela|Popis s kvačicama koji se pri odabiru ne pomiče.
+»@upload Izvoz svega|Svi podaci parcele kao tablice za Excel, u jednoj arhivi.
+»@transfer Kopije bez odabira mape|Aplikacija ih sama čuva i prikazuje pri vraćanju.
+»@history Sezone|Žetve parcele s kišom, navodnjavanjem i tretiranjima; usporedite dvije.
+»@transfer Sigurnosna kopija|Parcela, ručna ili automatska, s izvozom na Google Disk.
+»@reminder Podsjetnik za kopiju|Obavijest i obojeni okvir u ⚙︎.
+»@spray Aktivna tvar|Novo polje kod tretiranja, ispisuje se u PDF-u.
+»@wheat Procjena žetve|Dozrijevanje sorte (rana, srednje rana, kasna) i temperature same parcele.
+»@disease Upozorenja za parcele|U ⚙︎ › Upozorenja: obavijest pri visokom riziku od bolesti i na kraju karence.
+»@pdf Evidencija tretiranja|PDF izvještaj iz Statistike završava svim tretiranjima parcele.
+»@reserve Procijenjena zaliha vode|U Statistici, Voda i tlo: voda koja je ostala u tlu, dan po dan, prema fazi usjeva i vašem navodnjavanju.
+»@tour Vodič pomiče stranicu|Objašnjeni dio vidi se cijeli u okviru, i kad je stranica bila pomaknuta.
+»@tour Vodič u tri dijela|Vrijeme s widgetima, način poljoprivrednika i navigacija; (?) i na običnim zaslonima.
+»@help Gumb (?)|Na svakom zaslonu poljoprivrednika; pomoć uvijek stane na zaslon.
+»@tour Vodič Fermier|Simulacija korak po korak; gumb (?) objašnjava zaslon.
+»@disease Rizik od bolesti po kulturi|Krumpir, vinova loza i žitarice imaju vlastita pravila.
+»@today Danas na parceli|Prskanje, bolesti, voda i karenca u jednom retku.
+»@info Izvori i licencije|U „O aplikaciji“, gumb „Otvori“.
+»@hourglass Karenca|Nakon tretiranja parcela pokazuje do kada ne žeti.
+»@trail Moj trag|Točka svakih 10 minuta.
+»@goback Vođeni povratak|Natrag svojim tragom.
+»@offmap Spremljeno područje|Radi bez interneta, s reljefom.
+»@plane Pošalji aplikaciju|Kraći tekst i slika.
 »@log Dnevnik|E-poštom ide izravno autoru.
 =- Dizajn|Pravo pretapanje na rubovima kutija koje se pomiču, prozor Popisi mjesta je neproziran, kompas uvijek otvara tvoj stvarni položaj.
 »? Prikaži sve pojedinosti|Pojedinosti · v.2.334
 »» Ukratko, što donose verzije 2.280 – 2.334:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
-»»@city Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge. Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
+»»@houses Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge. Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
 »»@map Karte|Slojevi, legenda i ▶ isti na svim kartama. Dodaj mjesto u inozemstvu i aplikacija preuzima njegove ulice, regiju i mjesta te države. Bez interneta vidiš gdje si i smjer prema najbližem mjestu. Preuzimanje pokazuje postotak, nastavlja se izvan aplikacije uz obavijest i samo se pokreće kad se internet vrati.
-»»@map Navigacija|Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
+»»@bigcompass Navigacija|Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
 »»@gear Postavke|Jednostavniji izbornik.
-»»@update Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju. Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
-»»@layers Glavni zaslon|Tipke telefona ga više ne prekrivaju.
+»»@download Ažuriranja|Preuzimanje u pregledniku; njegov Otvori pokreće instalaciju. Prognoza se prikazuje odmah; upozorenja i potresi stižu poslije. Upozorenja se traže najviše svakih 15 minuta. Noću jedno ažuriranje na sat; i pri otključavanju telefona, ako je vrijeme starije od 15 minuta.
+»»@mainscreen Glavni zaslon|Tipke telefona ga više ne prekrivaju.
 »»@widget Widgeti|Jedna boja i Svijetla ili Tamna za sve widgete s „Temom widgeta“, mijenja se iz bilo kojeg; tema aplikacije ih ne mijenja. Dok upozorenja nisu dostupna, widget prikazuje vrijeme posljednjih dobrih. Mjesto prati položaj telefona (zadano) ili ostaje na odabranom, za svaki widget. Sve postavke u jednom prozoru, s pregledom uvijek na vidiku. U inozemstvu widget uz internet pronalazi ime mjesta online.
-»»@check Dopuštenja|„Dopusti cijelo vrijeme”, da widgeti prate vaš položaj dok je aplikacija zatvorena.
+»»@shield Dopuštenja|„Dopusti cijelo vrijeme”, da widgeti prate vaš položaj dok je aplikacija zatvorena.
 »»@log Dnevnik|Nakon ažuriranja već pregledane pogreške više se ne broje. Čuva posljednjih 14 dana; testira novu uslugu MeteoAlarma. „Obriši analizirane pogreške“ trajno uklanja već provjerene pogreške. Trajanje svakog dijela preuzimanja.
-»»@roll Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute. Poruka „poslužitelji ne odgovaraju“ nestaje sama kad se upozorenja vrate.
+»»@alert Upozorenja|Ako MeteoAlarm ne odgovara, ostaju posljednja dobra upozorenja i traže se ponovno za 3 minute. Poruka „poslužitelji ne odgovaraju“ nestaje sama kad se upozorenja vrate.
 »»@quake Potresi|Spremljeni popis prikazuje se odmah; pri pogrešci poslužitelja ostaje zadnji dobar popis.
-»»@info Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
-@map NAVIGACIJA
+»»@news Što je novo|Kratak sažetak verzije i, na zahtjev, sve pojedinosti.
+@bigcompass NAVIGACIJA
 - Nema više traženja ulica: dok radi navigacija u nuždi, aplikacija sprema točku svakih 10 minuta ako si se pomaknuo više od 100 m. „Moj trag“ ih prikazuje i vodi te natrag do točke koju dodirneš, uz upozorenje ako ideš u krivom smjeru. Izlazak iz aplikacije ne mijenja zaslon i ne gubi podatke. Spremi zonu (25 km, 40 km u planinama) i karta prikazuje reljef, i bez interneta.
 - Rute cestama do 3 najbliža naselja sa strelicom, udaljenošću i koordinatama, s gumba kompasa; navođenje s ugašenim zaslonom; broj za hitne slučajeve tvoje države; ceste područja preuzimaju se same kad se pojavi internet.
 - Zvukovi i vibracije kažu ti kada skrenuti i kada si s puta; dopusti lokaciju stalno.
@@ -81,14 +81,14 @@ Trenutačna verzija: v.3.025 · 28.12.2026
 - Plava točka je tvoj telefon; gumb ⌖ centrira kartu na tebe.
 - Snijeg umjesto Kiše kad sniježi; traka boja pokazuje raspon na karti.
 - Stupac slojeva, legenda i ▶ kao na karti Parcele; ▶ pušta sate oko trenutka pritiska.
-@city MJESTA
+@houses MJESTA
 - Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.
 - Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge.
 - Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš.
 - Dugi pritisak: označi, premjesti znakom za premještanje, Oznaka (Kuća, Farma ili tvoj naziv) i Izbriši.
 @bell OBAVIJESTI
 - Jutarnji sažetak (6–10): maks./min., najbolji sati vani, biometeo.
-@update AŽURIRANJA
+@download AŽURIRANJA
 - Način ažuriranja ▾: Iz preglednika ili Iz aplikacije (s upozorenjem Play Protecta).
 - Nakon novog preuzimanja stari APK ide u koš.
 - Možeš preskočiti verziju.
@@ -96,7 +96,7 @@ Trenutačna verzija: v.3.025 · 28.12.2026
 - Mjesto: prati vaš položaj ili ostaje na odabranom; postavke se otvaraju na mjestu.
 - Ukras prema vremenu: snijeg, magla, kiša, sunce…
 - Dodir: aplikacija, osvježavanje ili kompas.
-@check PRIJE POČETKA
+@shield PRIJE POČETKA
 - Dopusti cijelo vrijeme: lokacija u pozadini, za widgete.
 - Sva dopuštenja na jednoj stranici.
 @gear POSTAVKE
@@ -105,10 +105,10 @@ Trenutačna verzija: v.3.025 · 28.12.2026
 
 Verzija 2 (v.2.000 – v.2.241)
 » Način rada za poljoprivrednike s parcelama i statistikom, vremenska karta, više mjesta, potresi i nove teme.
-@update AŽURIRANJA
+@download AŽURIRANJA
 - Kutija Nova verzija: kratka kutija na vrhu ⚙︎ kad postoji nova verzija; dodir na nju pokreće preuzimanje.
 - Provjeri ažuriranja, ili okvir na vrhu ⚙︎ kad je pronađena nova verzija. Preuzmi: telefon je preuzima u Preuzimanja, a aplikacija je provjerava; Instaliraj otvara Preuzimanja, gdje dodirnete datoteku. Preskoči ovu verziju: više se ne najavljuje. Aplikacija provjerava preuzetu datoteku: ova aplikacija, novija verzija, isti potpis; inače je briše. Na Samsungu podsjeća da isključite Auto Blocker; Sigurnost otvara njegovu stranicu.
-@layers GLAVNI ZASLON
+@mainscreen GLAVNI ZASLON
 - Biometeo: u okviru tlaka napomena kad se tlak brzo mijenja (3 hPa ili više) ili je sutra 8° hladnije ili toplije; samo okvirno.
 - Donji gumbi: njihova imena pri otvaranju zaslona 3 sekunde stoje ispod njih, zatim samo gumbi; povuci kapsulu prema gore da ih opet vidiš. Uključeni gumb izgleda pritisnuto, s prstenom.
 - Glavni zasloni: kartice ispod naziva (položeno dolje): mjesto i jedna po parceli; dodir ili povlačenje u stranu mijenja zaslon, + otvara okvir nove parcele. Kad ne stanu svi, red se svake 3 sekunde pomakne za jedan; prst na njemu ga nakratko zaustavi.
@@ -121,7 +121,7 @@ Verzija 2 (v.2.000 – v.2.241)
 - Svjetlina: pokazuje traku svjetline lijevo; dodir na ☀ na njezinu kraju vraća zaslonu automatsku svjetlinu (☀ postaje žut, poruka to potvrđuje).
 - Više mjesta: svako mjesto s popisa ima svoj glavni zaslon; povlačenje lijevo ili desno preko trenutačnog vremena prelazi na sljedeće, redoslijedom popisa.
 - Vremenska karta: na kraju glavnog zaslona (položeno na listu s okvirima): OpenStreetMap na razini ulice oko točnog mjesta mjesta ovog zaslona (GPS za prvo) ili, na zaslonu parcele, parcela s obrisom; sloj proziran. Karta stoji mirno; podaci: Open-Meteo. Oblaci, Temperature i Kiša (Snijeg kad pada snijeg), jedan po jedan; dodir na uključeni isključuje ga. Kiša je siva kad u blizini ne pada ni sada ni u sljedeća 2 sata; oznaka to kaže. Plava točka je telefon, s krugom njegove točnosti (i starošću, ako je starija od 10 minuta). Na pronađenom mjestu karta je centrirana na nju; okrugli gumb centrira je na vas ili natrag na mjesto. Vrijeme sloja i raspon na karti, uokviren na traci boja. ▶ reproducira sate (6 prije i 6 poslije sada) jedan po jedan; dodir sata ga prikazuje.
-@city MJESTA
+@houses MJESTA
 - Kartice mjesta: na tabletu i položeno široke su koliko njihov tekst i stoje u redovima i stupcima; uspravno na telefonu predug naziv dobiva manja slova; položeno pretraga zadržava uspravnu veličinu.
 - Popis mjesta: gumb Mjesta otvara popis u boji teme; Odaberi briše jedno ili više (posljednje ostaje), a znak ⌃⌄ zadržan i povučen gore ili dolje mijenja redoslijed; svako mjesto čuva svoje spremljeno vrijeme.
 - Pretraga na karti: povećalo otvara kartu s pretragom na dnu; dodir na mjesto ili na naziv naselja prikazuje njegovu temperaturu, Pojedinosti (sljedeće dane) i Dodaj. Karta je jednostavna i svijetla, s krupno ispisanim nazivima mjesta (i na karti parcela). Druga mjesta prikazuju se samo ako počinju kao upisani naziv (barem 6 slova ili 60% njega).
@@ -160,9 +160,9 @@ Verzija 2 (v.2.000 – v.2.241)
 
 Verzija 1.4 (v.1.400 – v.1.520)
 » Stranica Parcele, glavni zaslon po odjeljcima, nove postavke i teme ikona.
-@update AŽURIRANJA
+@download AŽURIRANJA
 - Ažuriranja: aplikacija više sama ne traži ažuriranja, samo kada dodirnete ⚙︎ › Provjeri ažuriranja; nova verzija preuzima se u pregledniku, a vi je instalirate iz preuzete datoteke.
-@layers GLAVNI ZASLON
+@mainscreen GLAVNI ZASLON
 - Glavni zaslon: stranica se pomiče ispod stakla na vrhu, po odjeljcima (Sljedeći sati, Prognoza za pet dana, Detalji vremena); gumbi i baterija lebde dolje.
 - Prognoza za pet dana: dani 3–5 sami se izmjenjuju svake 3 sekunde do prvog dodira.
 - Veliki kompas: dodir na mjesto na popisu pokazuje njegovu oznaku na kompasu; mjesta u istom smjeru više se ne preklapaju.
@@ -189,7 +189,7 @@ Verzija 1.4 (v.1.400 – v.1.520)
 
 Verzija 1.3 (v.1.300 – v.1.352)
 » Veliki kompas, okviri s objašnjenjima i widget 4x2 · popis.
-@layers GLAVNI ZASLON
+@mainscreen GLAVNI ZASLON
 - Ikone vremena: u bojama teme; sve se miču 3 sekunde, i nakon svakog osvježavanja i na widgetima.
 - Izvoz / Uvoz: prenosi vaša mjesta, favorite, parcele i postavke na drugi uređaj putem datoteke (Spremi, Podijeli; Uvoz s Dodaj ili Zamijeni).
 - Lokacija: sela kroz koja prolazite ulaze u popis županije (na 7 dana ili trajno ako ondje često prolazite); kompas prikazuje i sela.
@@ -204,11 +204,11 @@ Verzija 1.3 (v.1.300 – v.1.352)
 
 Verzija 1.2 (v.1.200 – v.1.292)
 » Ažuriranja iz tri izvora, veći način rada za poljoprivrednike, nove obavijesti i 6 tema boja.
-@update AŽURIRANJA
+@download AŽURIRANJA
 - Ažuriranja iz tri izvora: GitHub, drugi GitHub poslužitelj i Google Drive.
 - Ažuriranja: najprije se provjerava veza, već preuzeta verzija odmah se instalira, do 5 pokušaja kad GitHub ne odgovara, i prikazuje se razlog.
 - Prije ažuriranja provjera dopuštenja za instalaciju i napomena o Auto Blockeru (Samsung) s gumbom za postavke.
-@layers GLAVNI ZASLON
+@mainscreen GLAVNI ZASLON
 - Grafikon oborina i okviri od 4 sata: dodir prikazuje vjerojatnost i količinu za svaki sat, a zatim objašnjava grafikon.
 - Ikona veze uz sat: Wi-Fi ili mobilni podaci s jačinom signala i vrstom (Wi-Fi 6, 5G…), ili bez interneta.
 - Ikone vremena: u bojama teme; velika i one za dane miču se 3 sekunde, i nakon svakog osvježavanja.

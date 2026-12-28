@@ -335,7 +335,7 @@ final class ParcelCopy {
 	static void showPick(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
 		drop();
 		final List<Parcels.Parcel> list = Parcels.real(a);
-		sheet = k.new Sheet(root, "map", Tr.t("Which parcels", "Ce parcele"));
+		sheet = k.new Sheet(root, "parcel", Tr.t("Which parcels", "Ce parcele"));
 		picking = true;
 		final LinearLayout c = k.col();
 		final List<View> ticks = new ArrayList<View>();

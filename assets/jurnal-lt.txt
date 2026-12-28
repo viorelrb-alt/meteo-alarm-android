@@ -1,68 +1,68 @@
-Dabartinė versija: v.3.025 · 28.12.2026
+Dabartinė versija: v.3.025.01 · 28.12.2026
 » Trumpai, ką atneša ši versija:
-»@map Reljefas žemėlapyje|Mygtukas po akimi atveria sklypo reljefą.
-»@map Mygtukas „Reljefas“|Iš kontūro langelio atveria sklypo reljefą.
-»@map Reljefas savaime|Sklypo reljefas atsisiunčia pats, be mygtuko; PDF ataskaita jo palaukia.
-»@help Piktogramos|Dabar kiekviena funkcija turi savo piktogramą.
+»@mountain Reljefas žemėlapyje|Mygtukas po akimi atveria sklypo reljefą.
+»@mountain Mygtukas „Reljefas“|Iš kontūro langelio atveria sklypo reljefą.
+»@mountain Reljefas savaime|Sklypo reljefas atsisiunčia pats, be mygtuko; PDF ataskaita jo palaukia.
+»@icons Piktogramos|Dabar kiekviena funkcija turi savo piktogramą.
 »@help Nauja pagalba|Per visą ekraną, su kortele „Pradėkite čia“ ir mygtukais „Parodyk“, atveriančiais pamoką reikiamame žingsnyje.
 »@log Įspėjimai pagal vietoves|Žurnalas rodo, ar vietovės zonai buvo įspėjimas, ar nesutampa pavadinimai.
-»@parcel Dalijimas per visą ekraną|Pasirinkite išilgai ar skersai, dalių skaičių ir plotus; perkelkite ar įrašykite taškus ir pasirinkite pasėlį.
-»@map Koordinatės|Skaitomos, taisomos ir eksportuojamos (CSV, KML) šalies sistemoje; Rumunijoje Stereo 70 su RomGEO duomenimis.
-»@map Taškas čia|Lauke kampas dedamas ten, kur stovite, su GPS paklaida šalia.
-»@parcel Sulankstytos kortelės|Sklypų pavadinimai judančioje eilėje; reljefo legenda yra spalvota linija.
-»@parcel Fermier 3.0, 2 etapas|Naujas puslapis su keturiais skirtukais: Šiandien, Žurnalas, Derlius, Istorija. Purškimas, sėja ir derliaus nuėmimas įrašomi 2-3 palietimais, po išsaugojimo – Atšaukti.
-»@parcel PDF su reljefu|Sklypo PDF viršuje yra skyrius „Sklypo reljefas“: spalvotas reljefas, šiaurė, mastelis ir skaičiai.
-»@parcel Žemėlapio mygtukai|Mastelis ir reljefo legenda yra viršuje dešinėje; Koordinatės atveria kampus.
-»@map Reljefas|Vaizdas rodo aukštį, nuolydį ir kur gali kauptis vanduo, su legenda.
+»@split Dalijimas per visą ekraną|Pasirinkite išilgai ar skersai, dalių skaičių ir plotus; perkelkite ar įrašykite taškus ir pasirinkite pasėlį.
+»@coords Koordinatės|Skaitomos, taisomos ir eksportuojamos (CSV, KML) šalies sistemoje; Rumunijoje Stereo 70 su RomGEO duomenimis.
+»@pointhere Taškas čia|Lauke kampas dedamas ten, kur stovite, su GPS paklaida šalia.
+»@compact Sulankstytos kortelės|Sklypų pavadinimai judančioje eilėje; reljefo legenda yra spalvota linija.
+»@f3 Fermier 3.0, 2 etapas|Naujas puslapis su keturiais skirtukais: Šiandien, Žurnalas, Derlius, Istorija. Purškimas, sėja ir derliaus nuėmimas įrašomi 2-3 palietimais, po išsaugojimo – Atšaukti.
+»@pdf PDF su reljefu|Sklypo PDF viršuje yra skyrius „Sklypo reljefas“: spalvotas reljefas, šiaurė, mastelis ir skaičiai.
+»@mapbtns Žemėlapio mygtukai|Mastelis ir reljefo legenda yra viršuje dešinėje; Koordinatės atveria kampus.
+»@mountain Reljefas|Vaizdas rodo aukštį, nuolydį ir kur gali kauptis vanduo, su legenda.
 »@map Žemėlapyje|Sklypo statistikoje atveria žemėlapį ties juo.
-»@parcel Sklypas žemėlapyje (Fermier 3.0)|Pieštukas atveria žemėlapį: Kontūras ir Padalyti, su vienu išsaugojimu.
-»@map Reljefas|Sluoksnis ant palydovo vaizdo ar žemėlapio; reljefas atsisiunčia pats.
-»@map Žemėlapio mastelis|2 cm linija; palieskite paaiškinimui. Priartinimas sustoja ties 18.
+»@outline Sklypas žemėlapyje (Fermier 3.0)|Pieštukas atveria žemėlapį: Kontūras ir Padalyti, su vienu išsaugojimu.
+»@mountain Reljefas|Sluoksnis ant palydovo vaizdo ar žemėlapio; reljefas atsisiunčia pats.
+»@scale Žemėlapio mastelis|2 cm linija; palieskite paaiškinimui. Priartinimas sustoja ties 18.
 »@parcel Sklypų sąrašas|Pavadinimai, pasėliai ir įspėjimai matomi visi.
-»@parcel Fermier 3.0 (kuriama)|Nustatymų mokymas dabar apima ir Fermier 3.0. Atšaukti ir Išsaugoti sklypo duomenyse visada matomi.
-»@parcel Pasėlis prarastas|Data, priežastis ir kiek; lieka Sezonuose ir PDF.
+»@f3 Fermier 3.0 (kuriama)|Nustatymų mokymas dabar apima ir Fermier 3.0. Atšaukti ir Išsaugoti sklypo duomenyse visada matomi.
+»@lost Pasėlis prarastas|Data, priežastis ir kiek; lieka Sezonuose ir PDF.
 »@log Žurnalas|Saugo paskutines 30 dienų.
-»@parcel Sklypų pasirinkimas|Sąrašas su varnelėmis, kuris žymint nejuda.
-»@parcel Eksportuoti viską|Visi sklypo duomenys kaip „Excel“ lentelės viename archyve.
-»@parcel Kopijos nesirenkant aplanko|Programėlė jas saugo pati ir parodo atkuriant.
-»@parcel Sezonai|Sklypo derliai su lietumi, laistymu ir purškimais; palyginkite du.
-»@parcel Atsarginė kopija|Sklypų, rankinė ar automatinė, su eksportu į „Google“ diską.
-»@info Kopijos priminimas|Pranešimas ir spalvotas langelis ⚙︎.
-»@parcel Veiklioji medžiaga|Naujas purškimo laukas, spausdinamas PDF.
-»@parcel Derliaus įvertis|Veislės ankstyvumas (ankstyva, vidutinė, vėlyva) ir paties sklypo temperatūros.
-»@parcel Laukų įspėjimai|⚙︎ › Įspėjimai: pranešimas esant didelei ligos rizikai ir baigiantis karencijos laikui.
-»@parcel Purškimų žurnalas|Statistikos PDF ataskaitos gale – visi sklypo purškimai.
-»@parcel Apskaičiuota vandens atsarga|Statistikoje, Vanduo ir dirva: dirvoje likęs vanduo diena po dienos, pagal augalo tarpsnį ir jūsų laistymą.
-»@info Vadovas perkelia puslapį|Aiškinama dalis rėmelyje matoma visa, net jei puslapis buvo paslinktas.
-»@info Vadovas iš trijų dalių|Orai su valdikliais, ūkininko režimas ir navigacija; (?) ir įprastuose ekranuose.
-»@parcel Mygtukas (?)|Kiekviename ūkininko ekrane; pagalba visada telpa ekrane.
-»@parcel Fermier mokymas|Simuliacija žingsnis po žingsnio; mygtukas (?) paaiškina ekraną.
-»@parcel Ligų rizika pagal augalą|Bulvės, vynuogės ir javai turi savo taisykles.
-»@parcel Šiandien sklype|Purškimas, ligos, vanduo ir karencija vienoje eilutėje.
-»@about Šaltiniai ir licencijos|Skiltyje „Apie“, mygtukas „Atidaryti“.
-»@parcel Laukimo laikas|Po purškimo sklypas rodo, iki kada neimti derliaus.
-»@map Mano pėdsakas|Taškas kas 10 minučių.
-»@map Vedamas grįžimas|Atgal savo pėdsaku.
-»@map Išsaugota zona|Veikia be interneto, su reljefu.
-»@share Siųsti programėlę|Trumpesnis tekstas ir paveikslėlis.
+»@ticklist Sklypų pasirinkimas|Sąrašas su varnelėmis, kuris žymint nejuda.
+»@upload Eksportuoti viską|Visi sklypo duomenys kaip „Excel“ lentelės viename archyve.
+»@transfer Kopijos nesirenkant aplanko|Programėlė jas saugo pati ir parodo atkuriant.
+»@history Sezonai|Sklypo derliai su lietumi, laistymu ir purškimais; palyginkite du.
+»@transfer Atsarginė kopija|Sklypų, rankinė ar automatinė, su eksportu į „Google“ diską.
+»@reminder Kopijos priminimas|Pranešimas ir spalvotas langelis ⚙︎.
+»@spray Veiklioji medžiaga|Naujas purškimo laukas, spausdinamas PDF.
+»@wheat Derliaus įvertis|Veislės ankstyvumas (ankstyva, vidutinė, vėlyva) ir paties sklypo temperatūros.
+»@disease Laukų įspėjimai|⚙︎ › Įspėjimai: pranešimas esant didelei ligos rizikai ir baigiantis karencijos laikui.
+»@pdf Purškimų žurnalas|Statistikos PDF ataskaitos gale – visi sklypo purškimai.
+»@reserve Apskaičiuota vandens atsarga|Statistikoje, Vanduo ir dirva: dirvoje likęs vanduo diena po dienos, pagal augalo tarpsnį ir jūsų laistymą.
+»@tour Vadovas perkelia puslapį|Aiškinama dalis rėmelyje matoma visa, net jei puslapis buvo paslinktas.
+»@tour Vadovas iš trijų dalių|Orai su valdikliais, ūkininko režimas ir navigacija; (?) ir įprastuose ekranuose.
+»@help Mygtukas (?)|Kiekviename ūkininko ekrane; pagalba visada telpa ekrane.
+»@tour Fermier mokymas|Simuliacija žingsnis po žingsnio; mygtukas (?) paaiškina ekraną.
+»@disease Ligų rizika pagal augalą|Bulvės, vynuogės ir javai turi savo taisykles.
+»@today Šiandien sklype|Purškimas, ligos, vanduo ir karencija vienoje eilutėje.
+»@info Šaltiniai ir licencijos|Skiltyje „Apie“, mygtukas „Atidaryti“.
+»@hourglass Laukimo laikas|Po purškimo sklypas rodo, iki kada neimti derliaus.
+»@trail Mano pėdsakas|Taškas kas 10 minučių.
+»@goback Vedamas grįžimas|Atgal savo pėdsaku.
+»@offmap Išsaugota zona|Veikia be interneto, su reljefu.
+»@plane Siųsti programėlę|Trumpesnis tekstas ir paveikslėlis.
 »@log Žurnalas|El. paštu keliauja tiesiai autoriui.
 =- Dizainas|Tikras išblukimas slenkamų langelių pakraščiuose, langas Gyvenviečių sąrašai yra nepermatomas, kompasas visada atveria tikrąją tavo vietą.
 »? Žiūrėti visas detales|Detalės · v.2.334
 »» Trumpai, ką atneša 2.280 – 2.334 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
-»»@city Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
+»»@houses Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 »»@map Žemėlapiai|Sluoksniai, legenda ir ▶ vienodi visuose žemėlapiuose. Pridėk vietovę užsienyje, ir programa atsisiųs jos gatves, regioną ir šalies vietoves. Be interneto matai, kur esi, ir kryptį į artimiausią vietovę. Atsisiuntimas rodo procentus, tęsiasi už programėlės ribų su pranešimu ir pats atsinaujina, kai grįžta internetas.
-»»@map Navigacija|Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
+»»@bigcompass Navigacija|Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
 »»@gear Nustatymai|Paprastesnis meniu.
-»»@update Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą. Prognozė rodoma iškart; įspėjimai ir žemės drebėjimai ateina vėliau. Įspėjimų prašoma ne dažniau kaip kas 15 minučių. Naktį – vienas atnaujinimas per valandą; taip pat atrakinus telefoną, jei orų duomenys senesni nei 15 minučių.
-»»@layers Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
+»»@download Atnaujinimai|Atsisiuntimas naršyklėje; jos Atidaryti pradeda diegimą. Prognozė rodoma iškart; įspėjimai ir žemės drebėjimai ateina vėliau. Įspėjimų prašoma ne dažniau kaip kas 15 minučių. Naktį – vienas atnaujinimas per valandą; taip pat atrakinus telefoną, jei orų duomenys senesni nei 15 minučių.
+»»@mainscreen Pagrindinis ekranas|Telefono mygtukai jo nebeuždengia.
 »»@widget Valdikliai|Viena spalva ir Šviesi arba Tamsi visiems valdikliams su „Valdiklio tema“, keičiama iš bet kurio; programos tema jų nekeičia. Kol įspėjimų nėra, valdiklis rodo paskutinių geresnių laiką. Vietovė seka telefono padėtį (numatyta) arba lieka pasirinktoje, kiekvienam valdikliui. Visi nustatymai viename lange, peržiūra visada matoma. Užsienyje, su internetu, valdiklis vietovės pavadinimą randa internete.
-»»@check Leidimai|„Leisti visada“, kad valdikliai sektų jūsų padėtį uždarius programą.
+»»@shield Leidimai|„Leisti visada“, kad valdikliai sektų jūsų padėtį uždarius programą.
 »»@log Žurnalas|Po atnaujinimo jau peržiūrėtos klaidos nebeskaičiuojamos. Išsaugo pastarąsias 14 dienų; išbando naują „MeteoAlarm“ paslaugą. „Ištrinti išanalizuotas klaidas“ visam laikui pašalina jau peržiūrėtas klaidas. Kiekvienos atsisiuntimo dalies trukmė.
-»»@roll Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių. Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
+»»@alert Perspėjimai|Jei „MeteoAlarm“ neatsako, lieka paskutiniai geri perspėjimai ir jų prašoma iš naujo po 3 minučių. Pranešimas „serveriai neatsako“ dingsta pats, kai įspėjimai grįžta.
 »»@quake Žemės drebėjimai|Išsaugotas sąrašas rodomas iš karto; serveriui nepavykus, lieka paskutinis geras sąrašas.
-»»@info Kas naujo|Trumpa versijos santrauka ir, pageidaujant, visos detalės.
-@map NAVIGACIJA
+»»@news Kas naujo|Trumpa versijos santrauka ir, pageidaujant, visos detalės.
+@bigcompass NAVIGACIJA
 - Gatvių paieškos nebėra: kol veikia avarinė navigacija, programa kas 10 minučių išsaugo tašką, jei pajudėjai daugiau nei 100 m. „Mano takas“ juos parodo ir nuveda atgal į paliestą tašką, įspėdamas, jei eini ne ta kryptimi. Išėjus iš programos ekranas nesikeičia ir duomenys neprarandami. Išsaugok zoną (25 km, kalnuose 40 km) ir žemėlapis rodys reljefą net be interneto.
 - Maršrutai keliais iki 3 artimiausių gyvenviečių su rodykle, atstumu ir koordinatėmis, iš kompaso mygtuko; vedimas išjungus ekraną; tavo šalies pagalbos numeris; vietovės keliai atsisiunčiami patys, kai atsiranda internetas.
 - Garsai ir vibracija pasako, kada sukti ir kada esi nuklydęs nuo kelio; leisk vietą visada.
@@ -81,14 +81,14 @@ Dabartinė versija: v.3.025 · 28.12.2026
 - Mėlynas taškas – tavo telefonas; mygtukas ⌖ centruoja žemėlapį ties tavimi.
 - Sniegas vietoj Lietaus, kai sninga; spalvų juosta rodo intervalą žemėlapyje.
 - Sluoksnių stulpelis, legenda ir ▶ kaip žemėlapyje Laukai; ▶ rodo valandas aplink paspaudimo momentą.
-@city VIETOVĖS
+@houses VIETOVĖS
 - Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.
 - Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai.
 - Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini.
 - Ilgas paspaudimas: pažymėk, perkelk perkėlimo ženklu, Žymė (Namai, Ūkis ar savo pavadinimas) ir Ištrinti.
 @bell PRANEŠIMAI
 - Rytinė santrauka (6–10): maks./min., geriausios valandos lauke, biometeo.
-@update ATNAUJINIMAI
+@download ATNAUJINIMAI
 - Atnaujinimo būdas ▾: Iš naršyklės arba Iš programėlės (su Play Protect įspėjimu).
 - Po naujo atsisiuntimo senas APK keliauja į šiukšlinę.
 - Versiją gali praleisti.
@@ -96,7 +96,7 @@ Dabartinė versija: v.3.025 · 28.12.2026
 - Vietovė: seka jūsų padėtį arba lieka pasirinktoje; nustatymai atsidaro vietoje.
 - Papuošimas pagal orus: sniegas, rūkas, lietus, saulė…
 - Palietimas: programa, atnaujinimas arba kompasas.
-@check PRIEŠ PRADĖDAMI
+@shield PRIEŠ PRADĖDAMI
 - Leisti visada: vietovė fone, valdikliams.
 - Visi leidimai viename puslapyje.
 @gear NUSTATYMAI
@@ -105,7 +105,7 @@ Dabartinė versija: v.3.025 · 28.12.2026
 
 2 versija (v.2.000 – v.2.241)
 » Ūkininko režimas su sklypais ir statistika, orų žemėlapis, kelios vietovės, žemės drebėjimai ir naujos temos.
-@update ATNAUJINIMAI
+@download ATNAUJINIMAI
 - Dėžutė Nauja versija: trumpa dėžutė ⚙︎ viršuje, kai yra nauja versija; ją bakstelėjus pradedamas atsisiuntimas.
 - Tikrinti atnaujinimus arba langelis ⚙︎ viršuje, kai rasta nauja versija. Atsisiųsti: telefonas ją atsisiunčia į Atsisiuntimus, o programa ją patikrina; Įdiegti atidaro Atsisiuntimus, kur paliečiate failą. Praleisti šią versiją: apie ją nebeskelbiama. Programa patikrina atsisiųstą failą: ši programa, naujesnė versija, tas pats parašas; kitaip jį ištrina. Samsung telefone primena išjungti Auto Blocker; Sauga atidaro jo puslapį.
 @gear NUSTATYMAI
@@ -119,7 +119,7 @@ Dabartinė versija: v.3.025 · 28.12.2026
 - Rodymo kalba: ⚙︎ anglų ir šalies kalba; Kitos kalbos: kitos šalies kalbos, didžiosios ES kalbos, rumunų ir telefono kalba (JAV tik anglų ir ispanų).
 - Temos: 6 temos su savo fonu, kortelėmis ir spalva (Grafitas, Bijūnas, Medus, Miškas, Vandenynas, Levanda), kiekviena šviesi ir tamsi; taškai ⚙︎ › Tema yra temos spalvos.
 - Vietovės: pirmoji ⚙︎ kortelė (ūkininko režimu: Vietovės & Laukai, su laukais joje). Viena eilutė su rodoma vietove; ▾ atveria kitas vietoves su pagrindiniu ekranu. Nuėmus žvaigždę ištrinama vietovė ir jos ekranas (kol lieka 2 ar daugiau; paskutinė pilka ir lieka). Virš jo esanti eilutė Vietovės atveria sąrašą; jo žemėlapyje Apskritis ▾ ieško vienoje apskrityje.
-@layers PAGRINDINIS EKRANAS
+@mainscreen PAGRINDINIS EKRANAS
 - Apatiniai mygtukai: jų pavadinimai atsidarius ekranui 3 sekundes matomi po jais, paskui tik mygtukai; patraukite kapsulę aukštyn, kad vėl juos pamatytumėte. Įjungtas mygtukas atrodo paspaustas, su žiedu.
 - Biometeo: slėgio langelyje pastaba, kai slėgis greitai keičiasi (3 hPa ar daugiau) arba rytoj bus 8° šalčiau ar šilčiau; tik orientacinė.
 - Daugiau vietovių: kiekviena sąrašo vietovė turi savo pagrindinį ekraną; perbraukus kairėn ar dešinėn per dabartinius orus pereinama į kitą, sąrašo tvarka.
@@ -152,7 +152,7 @@ Dabartinė versija: v.3.025 · 28.12.2026
 - Programos tema: laikyk valdiklį › Nustatymai, arba ⚙︎ › Valdikliai: vietovė, fonas, spalvos (pagal orus, telefono, programos tema arba tamsios).
 - Puošmena pagal orą: valdiklio fone pagal dabartinį orą: sniegas krašte, varvekliai, rūkas, šerkšnas, lietus, audra, vėjas, karštis ar saulė. Nejudanti, piešiama kiekvieno atnaujinimo metu; jungiklis valdiklio nustatymuose.
 - Valdiklio palietimas: valdiklio nustatymuose: atidaro programą, atnaujina orą arba atidaro kompasą.
-@city VIETOVĖS
+@houses VIETOVĖS
 - Paieška žemėlapyje: lupa atidaro žemėlapį su paieška apačioje; bakstelėjus vietą arba gyvenvietės pavadinimą rodoma jos temperatūra, Išsamiau (kitos dienos) ir Pridėti. Žemėlapis paprastas ir šviesus, vietovių pavadinimai parašyti dideliais (ir laukų žemėlapyje). Kitos vietovės rodomos tik tada, kai prasideda kaip įvestas pavadinimas (bent 6 raidės arba 60 % jo).
 - Vietovių kortelės: planšetėje ir gulsčiai jos tokio pločio kaip jų tekstas ir išdėstytos eilutėmis bei stulpeliais; stačiai telefone per ilgas pavadinimas gauna mažesnes raides; gulsčiai paieška išlaiko stačią dydį.
 - Vietovių sąrašas: mygtukas Vietovės atidaro sąrašą temos spalva; Pasirinkti ištrina vieną ar kelias (paskutinė lieka), o ženklas ⌃⌄, laikomas ir vilkiamas aukštyn ar žemyn, keičia tvarką; kiekviena vietovė išlaiko išsaugotus orus.
@@ -160,13 +160,13 @@ Dabartinė versija: v.3.025 · 28.12.2026
 
 1.4 versija (v.1.400 – v.1.520)
 » Puslapis Sklypai, pagrindinis ekranas skyriais, nauji nustatymai ir piktogramų temos.
-@update ATNAUJINIMAI
+@download ATNAUJINIMAI
 - Atnaujinimai: programėlė nebeieško atnaujinimų pati, tik palietus ⚙︎ › Tikrinti atnaujinimus; nauja versija atsisiunčiama naršyklėje, o jūs ją įdiegiate iš atsisiųsto failo.
 @gear NUSTATYMAI
 - Nustatymai: meniu ⚙︎ dabar yra langas su skyriais, jungikliais, spalvų temomis ir juosta Sistema ir pagalba; atnaujinama patraukus ekraną žemyn arba palietus „atnaujinta“.
 - Piktogramų tema: 6 orų piktogramų temos (Klasikinė, Blizgi, Plokščia, Realistinė, Atmosferinė, Kontūrinė), pasirenkamos spalvotais taškais meniu ⚙︎; programoje ir valdikliuose.
 - Rodymo kalba: mygtukai ⚙︎ meniu, po 2 eilutėje: anglų ir šalies kalbos (JAV anglų ir ispanų); Rumunijoje „Kitos kalbos (mažumos)“ parodo kitas.
-@layers PAGRINDINIS EKRANAS
+@mainscreen PAGRINDINIS EKRANAS
 - Didelis kompasas: palietus vietovę sąraše, jos ženklas parodomas kompase; vietovės ta pačia kryptimi nebesutampa.
 - Pagrindinis ekranas: puslapis slenka po viršutiniu stiklu, skyriais (Artimiausios valandos, Penkių dienų prognozė, Orų detalės); mygtukai ir baterija plūduriuoja apačioje.
 - Penkių dienų prognozė: 3–5 dienos keičiasi pačios kas 3 sekundes iki pirmo prisilietimo.
@@ -189,7 +189,7 @@ Dabartinė versija: v.3.025 · 28.12.2026
 
 4 versija (v.1.300 – v.1.352)
 » Didysis kompasas, langeliai su paaiškinimais ir valdiklis 4x2 · sąrašas.
-@layers PAGRINDINIS EKRANAS
+@mainscreen PAGRINDINIS EKRANAS
 - Didelis kompasas: palietus langelį Kompasas rodomas kompasas, GPS koordinatės ir 3 artimiausios vietovės spalvomis; Bendrinti siunčia koordinates.
 - Didelis kompasas: vietovė, kurioje esate, rodoma pirma (pilka); Bendrinti siunčia ir lango vaizdą, netolimas vietoves su atstumais, bateriją, temperatūras (oras, žemė, telefono aukštyje) ir vėją.
 - Eksportas / Importas: per failą perkelia jūsų vietoves, mėgstamas, sklypus ir nustatymus į kitą įrenginį (Įrašyti, Bendrinti; Importuoti su Pridėti arba Pakeisti).
@@ -204,11 +204,11 @@ Dabartinė versija: v.3.025 · 28.12.2026
 
 3 versija (v.1.200 – v.1.292)
 » Atnaujinimai iš trijų šaltinių, didesnis ūkininko režimas, nauji pranešimai ir 6 spalvų temos.
-@update NAUJINIMAI
+@download NAUJINIMAI
 - Atnaujinimai iš trijų šaltinių: GitHub, antrasis GitHub serveris ir Google Drive.
 - Atnaujinimai: pirmiausia tikrinamas ryšys, jau atsisiųsta versija įdiegiama iš karto, iki 5 bandymų, kai GitHub neatsako, ir parodoma priežastis.
 - Prieš naujinimą – diegimo leidimo patikra ir Auto Blocker (Samsung) pastaba su mygtuku į nustatymus.
-@layers PAGRINDINIS EKRANAS
+@mainscreen PAGRINDINIS EKRANAS
 - INFORMACIJOS langeliai Europoje: šerkšnas, šalna, rūkas, lijundra, stiprus vėjas.
 - Kameros juosta: vertikaliai laikrodis, ryšys ir data yra šalia kameros (Android 9+).
 - Krituliai 12 val.: kai lyja ar sninga tik dalį laiko, 4 valandų langeliai (Lietus arba Sniegas, su valandomis) vietoj grafiko.

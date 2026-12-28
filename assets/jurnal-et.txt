@@ -1,68 +1,68 @@
-Praegune versioon: v.3.025 · 28.12.2026
+Praegune versioon: v.3.025.01 · 28.12.2026
 » Lühidalt, mida see versioon toob:
-»@map Maastik kaardil|Nupp silma all avab põllu reljeefi.
-»@map Nupp Maastik|Avab piirjoone kastist põllu reljeefi.
-»@map Maastik iseenesest|Põllu reljeef laaditakse ise, ilma nuputa; PDF-aruanne ootab selle ära.
-»@help Ikoonid|Igal funktsioonil on nüüd oma ikoon.
+»@mountain Maastik kaardil|Nupp silma all avab põllu reljeefi.
+»@mountain Nupp Maastik|Avab piirjoone kastist põllu reljeefi.
+»@mountain Maastik iseenesest|Põllu reljeef laaditakse ise, ilma nuputa; PDF-aruanne ootab selle ära.
+»@icons Ikoonid|Igal funktsioonil on nüüd oma ikoon.
 »@help Uus abi|Üle kogu ekraani, sakiga „Alusta siit“ ja nuppudega „Näita“, mis avavad õpetuse õigest sammust.
 »@log Hoiatused asulate kaupa|Logi näitab, kas asula piirkonnal oli hoiatus või nimed ei klapi.
-»@parcel Jagamine täisekraanil|Valige piki või risti, osade arv ja iga pindala; nihutage või kirjutage punktid ja valige kultuur.
-»@map Koordinaadid|Loe, muuda ja ekspordi (CSV, KML) riigi süsteemis; Rumeenias Stereo 70 RomGEO andmetega.
-»@map Punkt siia|Põllul läheb nurk sinna, kus seisate, GPS-viga kõrval.
-»@parcel Volditud kaardid|Põldude nimed on liikuvas reas; reljeefi legend on värviline joon.
-»@parcel Fermier 3.0, 2. etapp|Uus leht nelja sakiga: Täna, Päevik, Toodang, Ajalugu. Pritsimise, külvi ja saagi saab märkida 2-3 puudutusega, salvestamise järel on Võta tagasi.
-»@parcel PDF maastikuga|Põllu PDF-i ülaosas on jaotis „Põllu maastik“: värviline reljeef, põhi, mõõtkava ja arvud.
-»@parcel Kaardi nupud|Mõõtkava ja maastiku seletus on üleval paremal; Koordinaadid avab nurgad.
-»@map Maastik|Pilt näitab kõrgust, kallet ja kuhu vesi võib koguneda, koos seletusega.
+»@split Jagamine täisekraanil|Valige piki või risti, osade arv ja iga pindala; nihutage või kirjutage punktid ja valige kultuur.
+»@coords Koordinaadid|Loe, muuda ja ekspordi (CSV, KML) riigi süsteemis; Rumeenias Stereo 70 RomGEO andmetega.
+»@pointhere Punkt siia|Põllul läheb nurk sinna, kus seisate, GPS-viga kõrval.
+»@compact Volditud kaardid|Põldude nimed on liikuvas reas; reljeefi legend on värviline joon.
+»@f3 Fermier 3.0, 2. etapp|Uus leht nelja sakiga: Täna, Päevik, Toodang, Ajalugu. Pritsimise, külvi ja saagi saab märkida 2-3 puudutusega, salvestamise järel on Võta tagasi.
+»@pdf PDF maastikuga|Põllu PDF-i ülaosas on jaotis „Põllu maastik“: värviline reljeef, põhi, mõõtkava ja arvud.
+»@mapbtns Kaardi nupud|Mõõtkava ja maastiku seletus on üleval paremal; Koordinaadid avab nurgad.
+»@mountain Maastik|Pilt näitab kõrgust, kallet ja kuhu vesi võib koguneda, koos seletusega.
 »@map Kaardil|Põllu statistikas avab kaardi sellel põllul.
-»@parcel Põld kaardil (Fermier 3.0)|Pliiats avab kaardi: Kontuur ja Jaga, ühe salvestamisega.
-»@map Maastik|Kiht satelliidi või kaardi peal; reljeef laaditakse ise.
-»@map Kaardi mõõtkava|2 cm joon; puudutage selgituseks. Suum peatub tasemel 18.
+»@outline Põld kaardil (Fermier 3.0)|Pliiats avab kaardi: Kontuur ja Jaga, ühe salvestamisega.
+»@mountain Maastik|Kiht satelliidi või kaardi peal; reljeef laaditakse ise.
+»@scale Kaardi mõõtkava|2 cm joon; puudutage selgituseks. Suum peatub tasemel 18.
 »@parcel Põldude loend|Nimed, kultuurid ja hoiatused on näha tervikuna.
-»@parcel Fermier 3.0 (töös)|Seadete õpetus hõlmab nüüd ka Fermier 3.0. Tühista ja Salvesta on põllu andmetes alati nähtaval.
-»@parcel Kultuur hävinud|Kuupäev, põhjus ja kogus; jääb Hooaegadesse ja PDF-i.
+»@f3 Fermier 3.0 (töös)|Seadete õpetus hõlmab nüüd ka Fermier 3.0. Tühista ja Salvesta on põllu andmetes alati nähtaval.
+»@lost Kultuur hävinud|Kuupäev, põhjus ja kogus; jääb Hooaegadesse ja PDF-i.
 »@log Päevik|Hoiab viimased 30 päeva.
-»@parcel Põldude valik|Märkeruutudega loend, mis valimisel paigale jääb.
-»@parcel Ekspordi kõik|Põllu kõik andmed Exceli tabelitena ühes arhiivis.
-»@parcel Koopiad ilma kausta valimata|Rakendus hoiab neid ise ja näitab taastamisel.
-»@parcel Hooajad|Põllu saagid vihma, kastmise ja pritsimistega; võrdle kahte.
-»@parcel Varukoopia|Põldudest, käsitsi või automaatselt, ekspordiga Google Drive'i.
-»@info Varukoopia meeldetuletus|Teavitus ja värviline kast ⚙︎ all.
-»@parcel Toimeaine|Uus väli pritsimisel, trükitakse PDF-i.
-»@parcel Koristusaja hinnang|Sordi valmimisaeg (varajane, keskmine, hiline) ja põllu enda temperatuurid.
-»@parcel Põldude hoiatused|⚙︎ › Hoiatused: teade suure haigusriski korral ja ooteaja lõpus.
-»@parcel Taimekaitse päevik|Statistika PDF-aruanne lõpeb kõigi põllu töötlustega.
-»@parcel Hinnanguline veevaru|Statistikas, Vesi ja muld: mulda jäänud vesi päevade kaupa, kultuuri faasi ja teie kastmise järgi.
-»@info Õpetus liigutab lehte|Selgitatav osa on raamis tervikuna näha ka siis, kui leht oli keritud.
-»@info Tutvustus kolmes osas|Ilm koos vidinatega, põllumehe režiim ja navigeerimine; (?) ka tavalistel ekraanidel.
-»@parcel Nupp (?)|Igal põllumehe ekraanil; abi mahub alati ekraanile.
-»@parcel Fermieri juhend|Samm-sammuline simulatsioon; nupp (?) selgitab ekraani.
-»@parcel Haigusrisk kultuuri järgi|Kartulil, viinamarjal ja teraviljal on oma reeglid.
-»@parcel Täna põllul|Pritsimine, haigused, vesi ja ooteaeg ühel real.
-»@about Allikad ja litsentsid|Jaotises „Teave“, nupp „Ava“.
-»@parcel Ooteaeg|Pärast pritsimist näitab põld, mis ajani mitte koristada.
-»@map Minu jälg|Punkt iga 10 minuti järel.
-»@map Juhitud tagasitee|Tagasi mööda oma jälge.
-»@map Salvestatud ala|Töötab ilma internetita, reljeefiga.
-»@share Saada rakendus|Lühem tekst ja pilt.
+»@ticklist Põldude valik|Märkeruutudega loend, mis valimisel paigale jääb.
+»@upload Ekspordi kõik|Põllu kõik andmed Exceli tabelitena ühes arhiivis.
+»@transfer Koopiad ilma kausta valimata|Rakendus hoiab neid ise ja näitab taastamisel.
+»@history Hooajad|Põllu saagid vihma, kastmise ja pritsimistega; võrdle kahte.
+»@transfer Varukoopia|Põldudest, käsitsi või automaatselt, ekspordiga Google Drive'i.
+»@reminder Varukoopia meeldetuletus|Teavitus ja värviline kast ⚙︎ all.
+»@spray Toimeaine|Uus väli pritsimisel, trükitakse PDF-i.
+»@wheat Koristusaja hinnang|Sordi valmimisaeg (varajane, keskmine, hiline) ja põllu enda temperatuurid.
+»@disease Põldude hoiatused|⚙︎ › Hoiatused: teade suure haigusriski korral ja ooteaja lõpus.
+»@pdf Taimekaitse päevik|Statistika PDF-aruanne lõpeb kõigi põllu töötlustega.
+»@reserve Hinnanguline veevaru|Statistikas, Vesi ja muld: mulda jäänud vesi päevade kaupa, kultuuri faasi ja teie kastmise järgi.
+»@tour Õpetus liigutab lehte|Selgitatav osa on raamis tervikuna näha ka siis, kui leht oli keritud.
+»@tour Tutvustus kolmes osas|Ilm koos vidinatega, põllumehe režiim ja navigeerimine; (?) ka tavalistel ekraanidel.
+»@help Nupp (?)|Igal põllumehe ekraanil; abi mahub alati ekraanile.
+»@tour Fermieri juhend|Samm-sammuline simulatsioon; nupp (?) selgitab ekraani.
+»@disease Haigusrisk kultuuri järgi|Kartulil, viinamarjal ja teraviljal on oma reeglid.
+»@today Täna põllul|Pritsimine, haigused, vesi ja ooteaeg ühel real.
+»@info Allikad ja litsentsid|Jaotises „Teave“, nupp „Ava“.
+»@hourglass Ooteaeg|Pärast pritsimist näitab põld, mis ajani mitte koristada.
+»@trail Minu jälg|Punkt iga 10 minuti järel.
+»@goback Juhitud tagasitee|Tagasi mööda oma jälge.
+»@offmap Salvestatud ala|Töötab ilma internetita, reljeefiga.
+»@plane Saada rakendus|Lühem tekst ja pilt.
 »@log Logi|E-kirjaga läheb otse autorile.
 =- Kujundus|Tõeline hajumine kerivate kastide servades, aken Asulate loendid on läbipaistmatu, kompass avab alati sinu tegeliku asukoha.
 »? Vaata kõiki üksikasju|Üksikasjad · v.2.334
 »» Lühidalt, mida toovad versioonid 2.280 – 2.334:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
-»»@city Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi. Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
+»»@houses Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi. Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
 »»@map Kaardid|Kihid, legend ja ▶ kõigil kaartidel ühesugused. Lisa asula välismaal ja rakendus laadib alla selle tänavad, piirkonna ja riigi asulad. Ilma internetita näed, kus oled, ja suunda lähima asulani. Allalaadimine näitab protsenti, jätkub teatega ka väljaspool rakendust ja algab ise uuesti, kui internet on tagasi.
-»»@map Navigeerimine|Marsruudid teedepidi 3 lähima asulani koos noole, kauguse ja koordinaatidega kompassinupust; juhatamine väljalülitatud ekraaniga; sinu riigi hädaabinumber; ala teed laaditakse ise alla, kui internet tekib.
+»»@bigcompass Navigeerimine|Marsruudid teedepidi 3 lähima asulani koos noole, kauguse ja koordinaatidega kompassinupust; juhatamine väljalülitatud ekraaniga; sinu riigi hädaabinumber; ala teed laaditakse ise alla, kui internet tekib.
 »»@gear Seaded|Lihtsam menüü.
-»»@update Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
-»»@layers Põhiekraan|Telefoni nupud ei kata seda enam.
+»»@download Uuendused|Allalaadimine brauseris; selle Ava alustab installimist. Prognoos ilmub kohe; hoiatused ja maavärinad tulevad pärast. Hoiatusi küsitakse kõige rohkem iga 15 minuti järel. Öösel üks uuendus tunnis; samuti telefoni lukust vabastamisel, kui ilm on vanem kui 15 minutit.
+»»@mainscreen Põhiekraan|Telefoni nupud ei kata seda enam.
 »»@widget Vidinad|Üks värv ning Hele või Tume kõigile vidinatele, millel on „Vidina teema“; muudetav igast neist, rakenduse teema neid ei muuda. Kui hoiatused pole saadaval, näitab vidin viimaste heade kellaaega. Asula järgib telefoni asukohta (vaikimisi) või jääb valitule, iga vidina jaoks. Kõik seaded ühes aknas, eelvaade alati nähtaval. Välismaal leiab vidin asula nime internetiga veebist.
-»»@check Load|„Luba alati“, et vidinad järgiksid sinu asukohta suletud rakendusega.
+»»@shield Load|„Luba alati“, et vidinad järgiksid sinu asukohta suletud rakendusega.
 »»@log Logi|Pärast uuendust ei loeta juba läbi vaadatud vigu enam. Hoiab viimast 14 päeva; katsetab MeteoAlarmi uut teenust. „Kustuta analüüsitud vead“ eemaldab juba üle vaadatud vead jäädavalt. Allalaadimise iga osa kestus.
-»»@roll Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast. Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
+»»@alert Hoiatused|Kui MeteoAlarm ei vasta, jäävad viimased head hoiatused alles ja küsitakse uuesti 3 minuti pärast. Teade „serverid ei vasta“ kaob ise, kui hoiatused tagasi tulevad.
 »»@quake Maavärinad|Salvestatud nimekiri on kohe nähtav; serveri vea korral jääb alles viimane hea nimekiri.
-»»@info Mis on uut|Versiooni lühikokkuvõte ja soovi korral kõik üksikasjad.
-@map NAVIGEERIMINE
+»»@news Mis on uut|Versiooni lühikokkuvõte ja soovi korral kõik üksikasjad.
+@bigcompass NAVIGEERIMINE
 - Tänavaotsingut enam pole: kui hädanavigeerimine töötab, salvestab rakendus iga 10 minuti tagant punkti, kui liikusid üle 100 m. „Minu jälg“ näitab neid ja juhatab sind tagasi puudutatud punkti juurde, valel teel hoiatades. Rakendusest väljumine ei muuda ekraani ega kaota andmeid. Salvesta tsoon (25 km, mägedes 40 km) ja kaart näitab reljeefi ka ilma internetita.
 - Marsruudid teedepidi 3 lähima asulani koos noole, kauguse ja koordinaatidega kompassinupust; juhatamine väljalülitatud ekraaniga; sinu riigi hädaabinumber; ala teed laaditakse ise alla, kui internet tekib.
 - Helid ja vibratsioon ütlevad, millal pöörata ja millal oled teelt väljas; luba asukoht alati.
@@ -81,14 +81,14 @@ Praegune versioon: v.3.025 · 28.12.2026
 - Sinine punkt on sinu telefon; nupp ⌖ tsentreerib kaardi sinule.
 - Lumi Vihma asemel, kui sajab lund; värviriba näitab kaardi vahemikku.
 - Kihtide veerg, legend ja ▶ nagu kaardil Põllud; ▶ mängib tunde vajutamise hetke ümber.
-@city ASULAD
+@houses ASULAD
 - Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.
 - Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi.
 - Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad.
 - Pikk vajutus: märgi, teisalda teisaldusmärgiga, Silt (Kodu, Talu või oma nimi) ja Kustuta.
 @bell TEAVITUSED
 - Hommikune kokkuvõte (6–10): max/min, parimad tunnid õues, biometeo.
-@update UUENDUSED
+@download UUENDUSED
 - Uuendusrežiim ▾: Brauserist või Rakendusest (Play Protecti hoiatusega).
 - Pärast uut allalaadimist läheb vana APK prügikasti.
 - Versiooni saab vahele jätta.
@@ -96,7 +96,7 @@ Praegune versioon: v.3.025 · 28.12.2026
 - Asula: järgib sinu asukohta või jääb valitule; seaded avanevad omal kohal.
 - Kaunistus ilma järgi: lumi, udu, vihm, päike…
 - Puudutus: rakendus, värskendus või kompass.
-@check ENNE ALUSTAMIST
+@shield ENNE ALUSTAMIST
 - Luba alati: asukoht taustal, vidinate jaoks.
 - Kõik load ühel lehel.
 @gear SEADED
@@ -105,11 +105,11 @@ Praegune versioon: v.3.025 · 28.12.2026
 
 Versioon 2 (v.2.000 – v.2.241)
 » Põllumehe režiim põllulappide ja statistikaga, ilmakaart, mitu kohta, maavärinad ja uued teemad.
-@city ASULAD
+@houses ASULAD
 - Asulakaardid: tahvelarvutis ja rõhtpaigutuses on need oma teksti laiused ning seisavad ridades ja veergudes; püstpaigutuses telefonis saab liiga pikk nimi väiksemad tähed; rõhtpaigutuses säilitab otsing püstpaigutuse suuruse.
 - Asulate loend: nupp Asulad avab loendi teema värvis; Vali kustutab ühe või mitu (viimane jääb), ning märk ⌃⌄ all hoituna ja üles või alla lohistatuna muudab järjekorda; iga asula säilitab salvestatud ilma.
 - Otsing kaardil: luup avab kaardi, otsing all; koha või asula nime puudutus näitab selle temperatuuri, Üksikasjad (järgmised päevad) ja Lisa. Kaart on lihtne ja hele, asulate nimed on kirjutatud suurelt (ka põldude kaardil). Teised asulad ilmuvad ainult siis, kui need algavad nagu sisestatud nimi (vähemalt 6 tähte või 60% sellest).
-@layers PÕHIEKRAAN
+@mainscreen PÕHIEKRAAN
 - Alumised nupud: nende nimed on ekraani avamisel 3 sekundit nende all, siis ainult nupud; tõmba kapsel üles, et neid uuesti näha. Sisselülitatud nupp paistab sissevajutatuna, rõngaga.
 - Biometeo: rõhu kastis märkus, kui rõhk muutub kiiresti (3 hPa või rohkem) või homme on 8° külmem või soojem; ainult suunav.
 - Heledus: näitab heleduse riba vasakul; puudutus ☀-le selle otsas annab ekraanile tagasi automaatse heleduse (☀ muutub kollaseks, teade kinnitab seda).
@@ -149,7 +149,7 @@ Versioon 2 (v.2.000 – v.2.241)
 - Maavärinad: kontrollitakse iga 10 minuti järel, ka öösel kustunud ekraaniga; täpsustatud magnituud uuendab teadet ja selle puudutus avab kaardi.
 - Oma kanalid: ilmahoiatustel, vihmal ja lumel, maavärinatel, põldudel ja uuendustel on igaühel oma kanal telefoni seadetes; saad ühe välja lülitada ja teised alles jätta.
 - Uus versioon: kui teated on sees, kontrollib rakendus GitHubi iga päev 2 nädalat pärast uuendust, siis kord 7 päeva jooksul, ja teatab uuest versioonist Androidi teadetes; puudutus avab Kontrolli uuendusi.
-@update UUENDUSED
+@download UUENDUSED
 - Kast Uus versioon: lühike kast ⚙︎ ülaosas, kui uus versioon on olemas; selle puudutus alustab allalaadimist.
 - Disainiparandused ja teatatud vigade parandused.
 - Kontrolli uuendusi või kast ⚙︎ ülaosas, kui leiti uus versioon. Laadi alla: telefon laadib selle allalaadimiste kausta ja rakendus kontrollib seda; Paigalda avab allalaadimised, kus puudutad faili. Jäta see versioon vahele: sellest enam ei teatata. Rakendus kontrollib allalaaditud faili: see rakendus, uuem versioon, sama allkiri; muidu kustutab selle. Samsungil tuletab meelde Auto Blocker välja lülitada; Turvalisus avab selle lehe.
@@ -160,7 +160,7 @@ Versioon 2 (v.2.000 – v.2.241)
 
 Versioon 1.4 (v.1.400 – v.1.520)
 » Leht Põllulapid, põhiekraan jaotistena, uued seaded ja ikooniteemad.
-@layers PÕHIEKRAAN
+@mainscreen PÕHIEKRAAN
 - Põhiekraan: leht kerib ülemise klaasi all jaotiste kaupa (Järgmised tunnid, Viie päeva prognoos, Ilma üksikasjad); nupud ja aku hõljuvad all.
 - Suur kompass: puudutus asulal loendis näitab selle märki kompassil; samas suunas asulad ei kattu enam.
 - Viie päeva prognoos: päevad 3–5 vahetuvad ise iga 3 sekundi järel kuni esimese puudutuseni.
@@ -183,13 +183,13 @@ Versioon 1.4 (v.1.400 – v.1.520)
 @bell TEAVITUSED
 - Maavärinad: teavitused ainult maavärinatest kuni 300 km sinu kohast; lülitatakse sisse või välja menüüs ⚙︎.
 - Tornaadod (USA): sinu asula tornaaditeavitused lülitatakse sisse või välja menüüs ⚙︎.
-@update UUENDUSED
+@download UUENDUSED
 - Uuendused: rakendus ei otsi enam ise uuendusi, ainult siis, kui puudutad ⚙︎ › Kontrolli uuendusi; uus versioon laaditakse alla brauseris ja sina paigaldad selle allalaaditud failist.
 - Disainiparandused ja teatatud vigade parandused.
 
 Versioon 1.3 (v.1.300 – v.1.352)
 » Suur kompass, selgitustega kastid ja vidin 4x2 · loend.
-@layers PÕHIEKRAAN
+@mainscreen PÕHIEKRAAN
 - Asukoht: külad, millest läbi sõidad, lisatakse maakonna loendisse (7 päevaks või jäädavalt, kui käid seal tihti); kompass näitab ka külasid.
 - Asukoht: teises riigis või USA osariigis laaditakse väikesed asulad alla üks kord, kui oled seal esimest korda internetiga, kompassi ja kohtade loendi jaoks.
 - Eksport / Import: viib sinu kohad, lemmikud, põllud ja seaded faili abil teise seadmesse (Salvesta, Jaga; Import valikuga Lisa või Asenda).
@@ -204,7 +204,7 @@ Versioon 1.3 (v.1.300 – v.1.352)
 
 Versioon 1.2 (v.1.200 – v.1.292)
 » Uuendused kolmest allikast, suurem põllumehe režiim, uued teavitused ja 6 värviteemat.
-@layers PÕHIEKRAAN
+@mainscreen PÕHIEKRAAN
 - Ilmaikoonid: teema värvides; suur ja päevade omad liiguvad 3 sekundit, ka pärast iga värskendust.
 - Kaamera riba: püstpaigutuses on kell, ühendus ja kuupäev kaamera kõrval (Android 9+).
 - Sademed 12 tundi: kui sajab vihma või lund ainult osa ajast, 4-tunnised kastid (Vihm või Lumi, kellaaegadega) graafiku asemel.
@@ -223,7 +223,7 @@ Versioon 1.2 (v.1.200 – v.1.292)
 - Teavitused nagu telefoni Ilm-rakenduses („Koht | Vihm“): vihm või lumi järgmise tunni jooksul ja pärast kella 20 homseks, asula ja põldude kohta; teadet pole enam, kui Open-Meteo jälle vastab.
 @palette TEEMAD
 - 6 värviteemat (Ühevärviline, Salvei, Lavendel, Taevas, Virsik, Roos), igaüks hele ja tume: ⚙︎ › Teema.
-@update VÄRSKENDUSED
+@download VÄRSKENDUSED
 - Enne värskendust installiloa kontroll ja Auto Blockeri (Samsung) märkus nupuga seadetesse.
 - Uuendused kolmest allikast: GitHub, teine GitHubi server ja Google Drive.
 - Uuendused: esmalt kontrollitakse ühendust, juba alla laaditud versioon paigaldatakse kohe, kuni 5 katset, kui GitHub ei vasta, ja põhjus kuvatakse.

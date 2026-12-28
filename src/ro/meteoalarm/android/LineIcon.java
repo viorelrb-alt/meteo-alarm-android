@@ -389,6 +389,72 @@ final class LineIcon extends Drawable {
 			h.addCircle(16.5f, 13, 5, Path.Direction.CW);
 			poly(h, 13, 16.5f, 20, 9.5f);
 			break;
+		// v3.025.01 (Viorel 28.12): the full audit: "What's new" and two Help cards showed one icon for different functions.
+		case "icons": // the app's icons: four different shapes
+			h.addCircle(7, 7, 3.8f, Path.Direction.CW);
+			h.addRoundRect(new RectF(13.5f, 3.2f, 20.8f, 10.5f), 1.2f, 1.2f, Path.Direction.CW);
+			poly(h, 7, 13.5f, 11, 20.5f, 3, 20.5f); h.close();
+			poly(h, 17, 13, 21, 17, 17, 21, 13, 17); h.close();
+			break;
+		case "pointhere": // a corner put where you stand: a standing person and the point
+			h.addCircle(8, 5, 2.3f, Path.Direction.CW);
+			poly(h, 8, 8.5f, 8, 15); poly(h, 4.5f, 11.5f, 11.5f, 11.5f); poly(h, 5.5f, 21, 8, 15, 10.5f, 21);
+			h.addCircle(17.5f, 18, 3, Path.Direction.CW);
+			poly(h, 17.5f, 13, 17.5f, 15); poly(h, 21, 18, 22.5f, 18);
+			break;
+		case "compact": // folded boxes: a row with two arrows pressing it
+			h.addRoundRect(new RectF(3, 9.5f, 21, 14.5f), 2, 2, Path.Direction.CW);
+			poly(h, 12, 2.5f, 12, 7); poly(h, 9, 4.5f, 12, 7.3f, 15, 4.5f);
+			poly(h, 12, 21.5f, 12, 17); poly(h, 9, 19.5f, 12, 16.7f, 15, 19.5f);
+			break;
+		case "mapbtns": // the buttons on a map: a frame with three dots at the right
+			h.addRoundRect(new RectF(2.5f, 4, 21.5f, 20), 2.5f, 2.5f, Path.Direction.CW);
+			h.addCircle(17.5f, 8, 1.3f, Path.Direction.CW); h.addCircle(17.5f, 12, 1.3f, Path.Direction.CW); h.addCircle(17.5f, 16, 1.3f, Path.Direction.CW);
+			poly(h, 6, 9, 11, 9);
+			break;
+		case "ticklist": // choosing from a list: ticked rows
+			poly(h, 3, 6, 4.8f, 7.8f, 8, 4.5f); poly(h, 3, 12.5f, 4.8f, 14.3f, 8, 11);
+			h.addRoundRect(new RectF(3, 17.5f, 7, 21.5f), 1, 1, Path.Direction.CW);
+			poly(h, 11, 6.5f, 21, 6.5f); poly(h, 11, 13, 21, 13); poly(h, 11, 19.5f, 21, 19.5f);
+			break;
+		case "reminder": // a reminder: an alarm clock
+			h.addCircle(12, 13.5f, 7, Path.Direction.CW);
+			poly(h, 12, 10, 12, 13.5f, 14.5f, 15);
+			poly(h, 3, 7, 7, 3.5f); poly(h, 21, 7, 17, 3.5f);
+			poly(h, 7, 19, 5.5f, 21.5f); poly(h, 17, 19, 18.5f, 21.5f);
+			break;
+		case "reserve": // the water left in the soil: a drop over the ground's layers
+			h.moveTo(12, 2.5f); h.cubicTo(9.5f, 6, 8, 8, 8, 10); h.cubicTo(8, 15, 16, 15, 16, 10); h.cubicTo(16, 8, 14.5f, 6, 12, 2.5f);
+			poly(h, 3, 17, 21, 17); poly(h, 5, 21, 19, 21);
+			break;
+		case "trail": // my trail: points one after another
+			h.addCircle(4.5f, 19.5f, 1.5f, Path.Direction.CW); h.addCircle(10, 17, 1.5f, Path.Direction.CW);
+			h.addCircle(10.5f, 11, 1.5f, Path.Direction.CW); h.addCircle(15.5f, 8, 1.5f, Path.Direction.CW);
+			h.addCircle(19.5f, 4, 2, Path.Direction.CW);
+			break;
+		case "goback": // the guided return: a U-turn arrow
+			h.moveTo(17, 21); h.lineTo(17, 10); h.cubicTo(17, 3, 7, 3, 7, 10); h.lineTo(7, 17);
+			poly(h, 3.5f, 13.5f, 7, 17.5f, 10.5f, 13.5f);
+			break;
+		case "news": // What's new: a megaphone
+			poly(h, 3, 10, 7, 10, 17, 4.5f, 17, 18.5f, 7, 13.5f, 3, 13.5f); h.close();
+			poly(h, 7, 14, 8.5f, 20, 11.5f, 20, 10.5f, 15);
+			poly(h, 20, 9.5f, 20, 13.5f);
+			break;
+		case "parceldata": // the parcel's data: a parcel's outline and lines
+			poly(h, 3, 4, 13, 3, 11, 11, 3, 12); h.close();
+			poly(h, 15, 6, 21, 6); poly(h, 15, 10, 21, 10); poly(h, 4, 16, 21, 16); poly(h, 4, 20, 16, 20);
+			break;
+		case "footbar": // the bottom buttons: a screen's lower edge with a capsule of three
+			h.moveTo(3, 4); h.lineTo(3, 18); h.quadTo(3, 21, 6, 21); h.lineTo(18, 21); h.quadTo(21, 21, 21, 18); h.lineTo(21, 4);
+			h.addRoundRect(new RectF(5.5f, 12.5f, 18.5f, 18), 2.7f, 2.7f, Path.Direction.CW);
+			h.addCircle(9, 15.25f, 0.5f, Path.Direction.CW); h.addCircle(12, 15.25f, 0.5f, Path.Direction.CW); h.addCircle(15, 15.25f, 0.5f, Path.Direction.CW);
+			break;
+		case "names": // the buttons' names: a button with its label under it
+			h.addCircle(12, 7.5f, 5, Path.Direction.CW);
+			h.addRoundRect(new RectF(3, 15.5f, 21, 21), 2.5f, 2.5f, Path.Direction.CW);
+			poly(h, 7, 18.25f, 17, 18.25f);
+			break;
 		default:
 			c.drawCircle(12, 12, 8, p);
 			return;

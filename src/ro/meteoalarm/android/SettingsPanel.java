@@ -694,7 +694,10 @@ final class SettingsPanel extends FrameLayout {
 	/** A row that opens something (› at the right, VALUE before it). */
 	void link(String icon, String head, String sub, String value, Runnable tap) {
 		sep();
-		row(icon, head, sub, value(value), false, tap);
+		// v3.025.01 (Robolectric): a long value beside the name left it no room (small phone, large text), and all
+		// the names shrank with it; with no grey line of its own, the value goes under the name.
+		if (sub == null && value != null && value.length() > 0) row(icon, head, value, value(null), false, tap);
+		else row(icon, head, sub, value(value), false, tap);
 	}
 
 	/** A row under the one before, indented, with a smaller icon (opens a page). */

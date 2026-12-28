@@ -1,68 +1,68 @@
-Huidige versie: v.3.025 · 28.12.2026
+Huidige versie: v.3.025.01 · 28.12.2026
 » Kort gezegd, wat deze versie brengt:
-»@map Terrein op de kaart|De knop onder het oog opent het reliëf van het perceel.
-»@map Knop Terrein|Opent vanuit het omtrekvak het reliëf van het perceel.
-»@map Terrein vanzelf|Het reliëf van het perceel wordt vanzelf gedownload, zonder knop; het PDF-rapport wacht erop.
-»@help Pictogrammen|Elke functie heeft nu een eigen pictogram.
+»@mountain Terrein op de kaart|De knop onder het oog opent het reliëf van het perceel.
+»@mountain Knop Terrein|Opent vanuit het omtrekvak het reliëf van het perceel.
+»@mountain Terrein vanzelf|Het reliëf van het perceel wordt vanzelf gedownload, zonder knop; het PDF-rapport wacht erop.
+»@icons Pictogrammen|Elke functie heeft nu een eigen pictogram.
 »@help Nieuwe Help|Op het hele scherm, met het tabblad "Begin hier" en knoppen "Laat zien" die de rondleiding bij de juiste stap openen.
 »@log Waarschuwingen per plaats|Het logboek toont of het gebied van een plaats een waarschuwing had of dat de namen niet kloppen.
-»@parcel Splitsen op het hele scherm|Kies lengte of breedte, het aantal delen en elke oppervlakte; verschuif of typ de punten en kies het gewas.
-»@map Coördinaten|Lezen, bewerken en exporteren (CSV, KML) in het stelsel van het land; in Roemenië Stereo 70 met RomGEO-gegevens.
-»@map Punt hier|In het veld komt de hoek waar je staat, met de GPS-fout ernaast.
-»@parcel Gevouwen kaartjes|De perceelnamen staan in een schuivende rij; de terreinlegenda is een gekleurde lijn.
-»@parcel Fermier 3.0, fase 2|Nieuwe pagina met vier tabbladen: Vandaag, Logboek, Productie, Geschiedenis. Spuiten, zaaien en oogsten noteer je in 2-3 tikken, met Ongedaan maken na het opslaan.
-»@parcel PDF met terrein|De pdf van het perceel heeft bovenaan het onderdeel „Terrein van het perceel”: reliëf in kleur, noorden, schaal en cijfers.
-»@parcel Kaartknoppen|Schaal en terreinlegenda staan rechtsboven; Coördinaten opent de hoeken.
-»@map Terrein|Het beeld toont hoogte, helling en waar water zich kan verzamelen, met legenda.
+»@split Splitsen op het hele scherm|Kies lengte of breedte, het aantal delen en elke oppervlakte; verschuif of typ de punten en kies het gewas.
+»@coords Coördinaten|Lezen, bewerken en exporteren (CSV, KML) in het stelsel van het land; in Roemenië Stereo 70 met RomGEO-gegevens.
+»@pointhere Punt hier|In het veld komt de hoek waar je staat, met de GPS-fout ernaast.
+»@compact Gevouwen kaartjes|De perceelnamen staan in een schuivende rij; de terreinlegenda is een gekleurde lijn.
+»@f3 Fermier 3.0, fase 2|Nieuwe pagina met vier tabbladen: Vandaag, Logboek, Productie, Geschiedenis. Spuiten, zaaien en oogsten noteer je in 2-3 tikken, met Ongedaan maken na het opslaan.
+»@pdf PDF met terrein|De pdf van het perceel heeft bovenaan het onderdeel „Terrein van het perceel”: reliëf in kleur, noorden, schaal en cijfers.
+»@mapbtns Kaartknoppen|Schaal en terreinlegenda staan rechtsboven; Coördinaten opent de hoeken.
+»@mountain Terrein|Het beeld toont hoogte, helling en waar water zich kan verzamelen, met legenda.
 »@map Op de kaart|In de statistiek van een perceel opent het de kaart daarop.
-»@parcel Perceel op de kaart (Fermier 3.0)|Het potlood opent de kaart: Contour en Splitsen, met één keer Opslaan.
-»@map Terrein|Een laag over satelliet of kaart; het reliëf wordt vanzelf gedownload.
-»@map Kaartschaal|Een lijn van 2 cm; tik erop voor uitleg. De zoom stopt op 18.
+»@outline Perceel op de kaart (Fermier 3.0)|Het potlood opent de kaart: Contour en Splitsen, met één keer Opslaan.
+»@mountain Terrein|Een laag over satelliet of kaart; het reliëf wordt vanzelf gedownload.
+»@scale Kaartschaal|Een lijn van 2 cm; tik erop voor uitleg. De zoom stopt op 18.
 »@parcel Percelenlijst|Namen, gewassen en waarschuwingen zijn volledig te lezen.
-»@parcel Fermier 3.0 (in bewerking)|De tutorial in Instellingen bevat nu ook Fermier 3.0. Annuleren en Opslaan zijn altijd zichtbaar bij de perceelgegevens.
-»@parcel Gewas verloren|Datum, oorzaak en hoeveel; blijft in Seizoenen en in de PDF.
+»@f3 Fermier 3.0 (in bewerking)|De tutorial in Instellingen bevat nu ook Fermier 3.0. Annuleren en Opslaan zijn altijd zichtbaar bij de perceelgegevens.
+»@lost Gewas verloren|Datum, oorzaak en hoeveel; blijft in Seizoenen en in de PDF.
 »@log Logboek|Bewaart de laatste 30 dagen.
-»@parcel Percelen kiezen|Een lijst met vinkjes die blijft staan als je aanvinkt.
-»@parcel Alles exporteren|Alle gegevens van het perceel als tabellen voor Excel, in één archief.
-»@parcel Kopieën zonder map te kiezen|De app bewaart ze zelf en toont ze bij het terugzetten.
-»@parcel Seizoenen|De oogsten van het perceel met regen, beregening en behandelingen; vergelijk er twee.
-»@parcel Reservekopie|Van de percelen, handmatig of automatisch, met export naar Google Drive.
-»@info Herinnering voor de kopie|Melding en gekleurd vak in ⚙︎.
-»@parcel Werkzame stof|Nieuw veld bij de behandeling, afgedrukt in de PDF.
-»@parcel Oogstschatting|Rijptijd van het ras (vroeg, middenvroeg, laat) en de eigen temperaturen van het perceel.
-»@parcel Perceelmeldingen|Onder ⚙︎ › Meldingen: bericht bij hoog ziekterisico en aan het eind van de veiligheidstermijn.
-»@parcel Spuitregister|Het PDF-rapport van Statistieken eindigt met alle behandelingen van het perceel.
-»@parcel Geschatte watervoorraad|In Statistieken, Water & Bodem: het water dat in de bodem overblijft, dag na dag, volgens het gewasstadium en uw irrigatie.
-»@info De tutorial verschuift de pagina|Het uitgelegde deel staat helemaal in het kader, ook als de pagina gescrold was.
-»@info Rondleiding in drie delen|Weer met widgets, boerenmodus en navigatie; de (?) ook op de gewone schermen.
-»@parcel De knop (?)|Op elk boerenscherm; de hulp past altijd op het scherm.
-»@parcel Fermier-tutorial|Simulatie stap voor stap; de knop (?) legt het scherm uit.
-»@parcel Ziekterisico per gewas|Aardappel, wijnstok en graan hebben eigen regels.
-»@parcel Vandaag op het perceel|Spuiten, ziekte, water en wachttijd op één regel.
-»@about Bronnen en licenties|Onder „Over”, knop „Openen”.
-»@parcel Wachttijd|Na een behandeling toont het perceel tot wanneer niet geoogst mag worden.
-»@map Mijn spoor|Elke 10 minuten een punt.
-»@map Begeleide terugweg|Terug langs je eigen spoor.
-»@map Opgeslagen gebied|Werkt zonder internet, met reliëf.
-»@share App versturen|Kortere tekst en een afbeelding.
+»@ticklist Percelen kiezen|Een lijst met vinkjes die blijft staan als je aanvinkt.
+»@upload Alles exporteren|Alle gegevens van het perceel als tabellen voor Excel, in één archief.
+»@transfer Kopieën zonder map te kiezen|De app bewaart ze zelf en toont ze bij het terugzetten.
+»@history Seizoenen|De oogsten van het perceel met regen, beregening en behandelingen; vergelijk er twee.
+»@transfer Reservekopie|Van de percelen, handmatig of automatisch, met export naar Google Drive.
+»@reminder Herinnering voor de kopie|Melding en gekleurd vak in ⚙︎.
+»@spray Werkzame stof|Nieuw veld bij de behandeling, afgedrukt in de PDF.
+»@wheat Oogstschatting|Rijptijd van het ras (vroeg, middenvroeg, laat) en de eigen temperaturen van het perceel.
+»@disease Perceelmeldingen|Onder ⚙︎ › Meldingen: bericht bij hoog ziekterisico en aan het eind van de veiligheidstermijn.
+»@pdf Spuitregister|Het PDF-rapport van Statistieken eindigt met alle behandelingen van het perceel.
+»@reserve Geschatte watervoorraad|In Statistieken, Water & Bodem: het water dat in de bodem overblijft, dag na dag, volgens het gewasstadium en uw irrigatie.
+»@tour De tutorial verschuift de pagina|Het uitgelegde deel staat helemaal in het kader, ook als de pagina gescrold was.
+»@tour Rondleiding in drie delen|Weer met widgets, boerenmodus en navigatie; de (?) ook op de gewone schermen.
+»@help De knop (?)|Op elk boerenscherm; de hulp past altijd op het scherm.
+»@tour Fermier-tutorial|Simulatie stap voor stap; de knop (?) legt het scherm uit.
+»@disease Ziekterisico per gewas|Aardappel, wijnstok en graan hebben eigen regels.
+»@today Vandaag op het perceel|Spuiten, ziekte, water en wachttijd op één regel.
+»@info Bronnen en licenties|Onder „Over”, knop „Openen”.
+»@hourglass Wachttijd|Na een behandeling toont het perceel tot wanneer niet geoogst mag worden.
+»@trail Mijn spoor|Elke 10 minuten een punt.
+»@goback Begeleide terugweg|Terug langs je eigen spoor.
+»@offmap Opgeslagen gebied|Werkt zonder internet, met reliëf.
+»@plane App versturen|Kortere tekst en een afbeelding.
 »@log Logboek|Per e-mail gaat het rechtstreeks naar de maker.
 =- Ontwerp|Echt uitfaden aan de randen van scrollende vakken, het venster Plaatsenlijsten is ondoorzichtig, het kompas opent altijd je echte positie.
 »? Bekijk alle details|Details · v.2.334
 »» Kort gezegd, wat versies 2.280 – 2.334 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
-»»@city Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
+»»@houses Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 »»@map Kaarten|Lagen, legenda en ▶ op alle kaarten gelijk. Voeg een plaats in het buitenland toe en de app downloadt de straten, de regio en de plaatsen van het land. Zonder internet zie je waar je bent en de richting naar de dichtstbijzijnde plaats. Een download toont het percentage, gaat buiten de app door met een melding en start vanzelf opnieuw zodra er weer internet is.
-»»@map Navigatie|Routes over wegen naar de 3 dichtstbijzijnde plaatsen, met pijl, afstand en coördinaten, vanaf de kompasknop; begeleiding met scherm uit; het alarmnummer van je land; de wegen van het gebied downloaden zichzelf zodra er internet is.
+»»@bigcompass Navigatie|Routes over wegen naar de 3 dichtstbijzijnde plaatsen, met pijl, afstand en coördinaten, vanaf de kompasknop; begeleiding met scherm uit; het alarmnummer van je land; de wegen van het gebied downloaden zichzelf zodra er internet is.
 »»@gear Instellingen|Een eenvoudiger menu.
-»»@update Updates|Download in de browser; zijn Openen start de installatie. De voorspelling verschijnt meteen; waarschuwingen en aardbevingen volgen daarna. Waarschuwingen worden hoogstens elke 15 minuten opgevraagd. ’s Nachts één update per uur; ook bij het ontgrendelen van de telefoon, als het weer ouder is dan 15 minuten.
-»»@layers Hoofdscherm|De knoppen van de telefoon bedekken het niet meer.
+»»@download Updates|Download in de browser; zijn Openen start de installatie. De voorspelling verschijnt meteen; waarschuwingen en aardbevingen volgen daarna. Waarschuwingen worden hoogstens elke 15 minuten opgevraagd. ’s Nachts één update per uur; ook bij het ontgrendelen van de telefoon, als het weer ouder is dan 15 minuten.
+»»@mainscreen Hoofdscherm|De knoppen van de telefoon bedekken het niet meer.
 »»@widget Widgets|Eén kleur en Licht of Donker voor alle widgets met „Widgetthema”, vanuit elk ervan te wijzigen; het thema van de app verandert ze niet. Zolang de waarschuwingen niet beschikbaar zijn, toont de widget de tijd van de laatste goede. De plaats volgt de positie van de telefoon (standaard) of blijft op de gekozen, per widget. Alle instellingen in één venster, met het voorbeeld altijd in zicht. In het buitenland zoekt de widget met internet de naam van de plaats online op.
-»»@check Rechten|„Altijd toestaan”, zodat de widgets je positie volgen met de app gesloten.
+»»@shield Rechten|„Altijd toestaan”, zodat de widgets je positie volgen met de app gesloten.
 »»@log Logboek|Na een update worden al bekeken fouten niet meer geteld. Bewaart de laatste 14 dagen; test de nieuwe MeteoAlarm-dienst. „Geanalyseerde fouten wissen” verwijdert de al bekeken fouten voorgoed. De duur van elk deel van een download.
-»»@roll Waarschuwingen|Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd. De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
+»»@alert Waarschuwingen|Als MeteoAlarm niet reageert, blijven de laatste goede waarschuwingen staan en worden ze over 3 minuten opnieuw opgevraagd. De melding „servers reageren niet” verdwijnt vanzelf zodra de waarschuwingen terug zijn.
 »»@quake Aardbevingen|De opgeslagen lijst verschijnt meteen; bij een serverfout blijft de laatste goede lijst staan.
-»»@info Wat is er nieuw|Een korte samenvatting van de versie en, op verzoek, alle details.
-@map NAVIGATIE
+»»@news Wat is er nieuw|Een korte samenvatting van de versie en, op verzoek, alle details.
+@bigcompass NAVIGATIE
 - Geen straten zoeken meer: zolang de noodnavigatie loopt, bewaart de app elke 10 minuten een punt als je meer dan 100 m bent verplaatst. „Mijn spoor” toont ze en leidt je terug naar het punt dat je aanraakt, met een waarschuwing als je de verkeerde kant op gaat. Als je de app verlaat, verandert het scherm niet en gaan er geen gegevens verloren. Sla de zone op (25 km, 40 km in de bergen) en de kaart toont het reliëf, ook zonder internet.
 - Routes over wegen naar de 3 dichtstbijzijnde plaatsen, met pijl, afstand en coördinaten, vanaf de kompasknop; begeleiding met scherm uit; het alarmnummer van je land; de wegen van het gebied downloaden zichzelf zodra er internet is.
 - Geluiden en trillingen zeggen wanneer je moet afslaan en wanneer je van de weg af bent; sta locatie altijd toe.
@@ -81,14 +81,14 @@ Huidige versie: v.3.025 · 28.12.2026
 - De blauwe stip is je telefoon; de knop ⌖ centreert de kaart op jou.
 - Sneeuw in plaats van Regen als het sneeuwt; de kleurenbalk toont het bereik op de kaart.
 - Lagenkolom, legenda en ▶ zoals op de kaart Percelen; ▶ speelt de uren rond het moment dat je drukt.
-@city PLAATSEN
+@houses PLAATSEN
 - Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.
 - Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties.
 - Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert.
 - Lang drukken: aanvinken, verplaatsen met het verplaatsteken, Label (Thuis, Boerderij of een eigen naam) en Verwijderen.
 @bell MELDINGEN
 - Ochtendoverzicht (6–10 uur): max./min., de beste uren buiten, biometeo.
-@update UPDATES
+@download UPDATES
 - Updatemodus ▾: Uit de browser of Uit de app (met waarschuwing van Play Protect).
 - Na een nieuwe download gaat de oude APK naar de prullenbak.
 - Je kunt een versie overslaan.
@@ -96,7 +96,7 @@ Huidige versie: v.3.025 · 28.12.2026
 - Plaats: volgt je positie of blijft op de gekozen; de instellingen openen ter plekke.
 - Decoratie naar het weer: sneeuw, mist, regen, zon…
 - Tikken: de app, vernieuwen of het kompas.
-@check VOORDAT JE BEGINT
+@shield VOORDAT JE BEGINT
 - Altijd toestaan: locatie op de achtergrond, voor de widgets.
 - Alle machtigingen op één pagina.
 @gear INSTELLINGEN
@@ -105,7 +105,7 @@ Huidige versie: v.3.025 · 28.12.2026
 
 Versie 2 (v.2.000 – v.2.241)
 » Boerenmodus met percelen en statistieken, weerkaart, meerdere plaatsen, aardbevingen en nieuwe thema's.
-@layers HOOFDSCHERM
+@mainscreen HOOFDSCHERM
 - Aardbevingsinformatie: een tik op het vak Aardbeving opent ze in het hoofdscherm: de kaart, daaronder de voelbare zones en de geschiedenis van de waarde; het gekleurde vierkant of de kaart opent ze op het hele scherm, zoals een beving uit ⚙︎ › Aardbevingen. In Roemenië, Frankrijk, Italië, Nederland, Zwitserland en Griekenland komen de officiële waarden eerst van het instituut van het land (INFP, BCSF, INGV, KNMI, SED, NOA), daarna van EMSC. In Roemenië krijgen ook de bevingen rond het land de waarde van INFP (van infp.ro).
 - Beste uren buiten: in de ballon van de neerslaggrafiek: de twee uren bij daglicht met de minste regen en wind en de mildste temperatuur.
 - Biometeo: in het luchtdrukvak een opmerking als de druk snel verandert (3 hPa of meer) of het morgen 8° kouder of warmer is; alleen ter indicatie.
@@ -145,11 +145,11 @@ Versie 2 (v.2.000 – v.2.241)
 - Statistieken: voor elk perceel de Actie van de dag en 4 tabbladen: Operationeel (spuitvenster per uur, druppeldroging (ΔT), wind, nat blad), Water & Bodem (regen, verdamping, bodem op 6 en 18 cm), Seizoen (graaddagen tegenover vorig jaar, geschat stadium) en Risico's 72 u (schimmelziekten, grondvorst, hitte, wind en hagel); opslaan als PDF of CSV.
 - Verleden en verwachting: sleep de aanwijzer naar een dag in het verleden; de waarden verschijnen in een vak onder de grafiek en na 10 s keert hij terug naar vandaag.
 - Weerlagen: op de kaart van de percelen opent het vak onder ＋ en − met Satelliet, Kaart, Wolken, Temperaturen (kleuren) en Regen (mm per uur) en klapt daarna dicht op je keuze; één laag tegelijk, met naam, tijd en legenda boven de kaarten; Regen gaat alleen aan als het nu of in de komende 2 uur regent (in plaats van de radar).
-@city PLAATSEN
+@houses PLAATSEN
 - Lijst met plaatsen: de knop Plaatsen opent de lijst, in de kleur van het thema; Selecteren verwijdert er één of meer (de laatste blijft), en het teken ⌃⌄ vasthouden en omhoog of omlaag slepen verandert de volgorde; elke plaats houdt haar opgeslagen weer.
 - Plaatskaarten: op een tablet en liggend zijn ze zo breed als hun tekst en staan ze in rijen en kolommen; staand op een telefoon krijgt een te lange naam kleinere letters; liggend houdt het zoeken zijn staande grootte.
 - Zoeken op de kaart: het vergrootglas opent de kaart met het zoeken onderaan; een tik op een plek of op de naam van een plaats toont de temperatuur, Details (de volgende dagen) en Toevoegen. De kaart is eenvoudig en licht, met de namen van de plaatsen groot geschreven (ook op de kaart van de percelen). Andere plaatsen verschijnen alleen als ze beginnen zoals de getypte naam (minstens 6 letters of 60% ervan).
-@update UPDATES
+@download UPDATES
 - Vak Nieuwe versie: bovenaan ⚙︎ een kort vak als er een nieuwe versie is; een tik erop start de download.
 - Ontwerpverbeteringen en oplossingen voor gemelde fouten.
 - Zoeken naar updates, of het vak bovenaan in ⚙︎ als er een nieuwe versie is gevonden. Downloaden: de telefoon downloadt ze naar Downloads en de app controleert ze; Installeren opent Downloads, waar je op het bestand tikt. Deze versie overslaan: ze wordt niet meer aangekondigd. De app controleert het gedownloade bestand: deze app, een nieuwere versie, dezelfde handtekening; anders verwijdert ze het. Op Samsung herinnert ze je eraan Auto Blocker uit te zetten; Beveiliging opent de pagina ervan.
@@ -164,7 +164,7 @@ Versie 1.4 (v.1.400 – v.1.520)
 - Boerenknop: de bladknop naast de knoppen zet de boerenmodus uit; een andere plaats houdt hem aan.
 - Operationele status: op het scherm van een perceel, alleen als het nodig is, het oordeel over spuiten, de reden en de risico's van de komende 24 uur.
 - Tabbladen: de plaats en de percelen in tabbladen onder de naam (liggend onderaan); het scherm van een perceel in secties 1–4.
-@layers HOOFDSCHERM
+@mainscreen HOOFDSCHERM
 - Groot kompas: een tik op een plaats in de lijst toont zijn teken op het kompas; plaatsen in dezelfde richting overlappen niet meer.
 - Hoofdscherm: de pagina scrollt op en neer onder het glas bovenaan, in secties (Volgende uren, Vijfdaagse voorspelling, Weerdetails); de knoppen en de batterij zweven onderaan.
 - Vijfdaagse voorspelling: dag 3–5 schuiven elke 3 seconden vanzelf door tot de eerste aanraking.
@@ -183,13 +183,13 @@ Versie 1.4 (v.1.400 – v.1.520)
 - Prullenbak: een verwijderd perceel gaat 15 dagen naar de prullenbak onder de GPS-knop en kan daar worden teruggezet.
 - Punten van het perceel: + Punt voegt tot 3 extra punten toe (hoogstens 7), Cirkel zet ze gelijkmatig op een cirkel, lang drukken op een punt verwijdert het.
 - Spelden op de kaart: een tik op een speld zoomt de kaart in op het perceel en toont de naam; een tweede tik toont de punten.
-@update UPDATES
+@download UPDATES
 - Updates: de app zoekt niet meer zelf naar updates, alleen als je op ⚙︎ › Zoeken naar updates tikt; de nieuwe versie wordt in de browser gedownload en jij installeert hem vanuit het gedownloade bestand.
 - Ontwerpverbeteringen en oplossingen voor gemelde fouten.
 
 Versie 1.3 (v.1.300 – v.1.352)
 » Het grote kompas, vakken met uitleg en de widget 4x2 · lijst.
-@layers HOOFDSCHERM
+@mainscreen HOOFDSCHERM
 - Exporteren / Importeren: zet je plaatsen, favorieten, percelen en instellingen via een bestand over naar een ander apparaat (Opslaan, Delen; Importeren met Toevoegen of Vervangen).
 - Groot kompas: de plaats waar u bent staat eerst (grijs); Delen stuurt ook een afbeelding van het venster, de plaatsen in de buurt met afstanden, de batterij, de temperaturen (lucht, grond, op de hoogte van de telefoon) en de wind.
 - Groot kompas: een tik op het vak Kompas toont het kompas, de GPS-coördinaten en de 3 dichtstbijzijnde plaatsen in kleuren; Delen stuurt de coördinaten.
@@ -207,7 +207,7 @@ Versie 1.2 (v.1.200 – v.1.292)
 @farm BOERENMODUS
 - Boerenmodus: nieuwe vakken na Water in de bodem: Spuiten, Waterbalans, Onweer, Graaddagen, 16 dagen.
 - In de VS, in boerenmodus: de vakken NWS, Droogte, Brand, Hagel.
-@layers HOOFDSCHERM
+@mainscreen HOOFDSCHERM
 - Camerabalk: staand staan de klok, de verbinding en de datum naast de camera (Android 9+).
 - INFORMATIE-vakken in Europa: rijp, vorst, mist, ijzel, harde wind.
 - Neerslag 12 uur: als het maar een deel van de tijd regent of sneeuwt, vakken van 4 uur (Regen of Sneeuw, met de uren) in plaats van de grafiek.
@@ -223,7 +223,7 @@ Versie 1.2 (v.1.200 – v.1.292)
 - Meldingen voor percelen, gekozen met de belknop op de kaart: regen, wind, sneeuw, droogte.
 @palette THEMA'S
 - 6 kleurthema's (Monochroom, Salie, Lavendel, Lucht, Perzik, Roos), elk licht en donker: ⚙︎ › Thema.
-@update UPDATES
+@download UPDATES
 - Updates uit drie bronnen: GitHub, een tweede GitHub-server en Google Drive.
 - Updates: eerst wordt de verbinding gecontroleerd, een al gedownloade versie wordt meteen geïnstalleerd, tot 5 pogingen als GitHub niet antwoordt, en de reden wordt getoond.
 - Voor een update controle van de installatietoestemming en een notitie over Auto Blocker (Samsung) met knop naar de instellingen.

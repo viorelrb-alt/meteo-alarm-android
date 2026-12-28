@@ -1,68 +1,68 @@
-Současná verze: v.3.025 · 28.12.2026
+Současná verze: v.3.025.01 · 28.12.2026
 » Stručně, co přináší tato verze:
-»@map Terén na mapě|Tlačítko pod okem otevře reliéf parcely.
-»@map Tlačítko Terén|Z pole obrysu otevře reliéf parcely.
-»@map Terén sám|Reliéf parcely se stahuje sám, bez tlačítka; zpráva PDF na něj počká.
-»@help Ikony|Každá funkce má nyní svou ikonu.
+»@mountain Terén na mapě|Tlačítko pod okem otevře reliéf parcely.
+»@mountain Tlačítko Terén|Z pole obrysu otevře reliéf parcely.
+»@mountain Terén sám|Reliéf parcely se stahuje sám, bez tlačítka; zpráva PDF na něj počká.
+»@icons Ikony|Každá funkce má nyní svou ikonu.
 »@help Nová nápověda|Na celou obrazovku, s kartou „Začněte zde“ a tlačítky „Ukaž mi“, která otevřou průvodce na správném kroku.
 »@log Výstrahy po městech|Protokol ukazuje, zda oblast města měla výstrahu, nebo se názvy neshodují.
-»@parcel Dělení na celé obrazovce|Zvolíte podélně nebo napříč, počet částí a výměry; body posunete nebo zapíšete a vyberete plodinu.
-»@map Souřadnice|Čtou se, upravují a exportují (CSV, KML) v systému země; v Rumunsku Stereo 70 s daty RomGEO.
-»@map Bod zde|V poli se roh položí tam, kde stojíte, s chybou GPS vedle.
-»@parcel Sbalené karty|Názvy pozemků jsou v pohyblivé řadě; legenda terénu je barevná čára.
-»@parcel Fermier 3.0, fáze 2|Nová stránka se čtyřmi kartami: Dnes, Deník, Produkce, Historie. Postřik, setí a sklizeň se zapíší 2-3 klepnutími, po uložení lze Vrátit.
-»@parcel PDF s terénem|PDF parcely má nahoře oddíl „Terén parcely“: barevný reliéf, sever, měřítko a čísla.
-»@parcel Tlačítka mapy|Měřítko a legenda terénu jsou vpravo nahoře; Souřadnice otevřou rohy.
-»@map Terén|Obrázek ukazuje výšku, sklon a kde se může hromadit voda, s legendou.
+»@split Dělení na celé obrazovce|Zvolíte podélně nebo napříč, počet částí a výměry; body posunete nebo zapíšete a vyberete plodinu.
+»@coords Souřadnice|Čtou se, upravují a exportují (CSV, KML) v systému země; v Rumunsku Stereo 70 s daty RomGEO.
+»@pointhere Bod zde|V poli se roh položí tam, kde stojíte, s chybou GPS vedle.
+»@compact Sbalené karty|Názvy pozemků jsou v pohyblivé řadě; legenda terénu je barevná čára.
+»@f3 Fermier 3.0, fáze 2|Nová stránka se čtyřmi kartami: Dnes, Deník, Produkce, Historie. Postřik, setí a sklizeň se zapíší 2-3 klepnutími, po uložení lze Vrátit.
+»@pdf PDF s terénem|PDF parcely má nahoře oddíl „Terén parcely“: barevný reliéf, sever, měřítko a čísla.
+»@mapbtns Tlačítka mapy|Měřítko a legenda terénu jsou vpravo nahoře; Souřadnice otevřou rohy.
+»@mountain Terén|Obrázek ukazuje výšku, sklon a kde se může hromadit voda, s legendou.
 »@map Na mapě|Ve statistice parcely otevře mapu na ní.
-»@parcel Parcela na mapě (Fermier 3.0)|Tužka otevře mapu: Obrys a Rozdělit, s jedním uložením.
-»@map Terén|Vrstva přes satelit nebo mapu; reliéf se stahuje sám.
-»@map Měřítko mapy|Čára 2 cm; klepnutím zobrazíte vysvětlení. Přiblížení končí na 18.
+»@outline Parcela na mapě (Fermier 3.0)|Tužka otevře mapu: Obrys a Rozdělit, s jedním uložením.
+»@mountain Terén|Vrstva přes satelit nebo mapu; reliéf se stahuje sám.
+»@scale Měřítko mapy|Čára 2 cm; klepnutím zobrazíte vysvětlení. Přiblížení končí na 18.
 »@parcel Seznam parcel|Názvy, plodiny a výstrahy jsou vidět celé.
-»@parcel Fermier 3.0 (rozpracováno)|Tutoriál v Nastavení nyní zahrnuje Fermier 3.0. Zrušit a Uložit jsou u údajů o parcele vždy vidět.
-»@parcel Ztracená plodina|Datum, příčina a kolik; zůstává v Sezónách a v PDF.
+»@f3 Fermier 3.0 (rozpracováno)|Tutoriál v Nastavení nyní zahrnuje Fermier 3.0. Zrušit a Uložit jsou u údajů o parcele vždy vidět.
+»@lost Ztracená plodina|Datum, příčina a kolik; zůstává v Sezónách a v PDF.
 »@log Deník|Uchovává posledních 30 dní.
-»@parcel Výběr pozemků|Seznam se zaškrtávátky, který se při výběru nehýbe.
-»@parcel Export všeho|Všechna data pozemku jako tabulky pro Excel v jednom archivu.
-»@parcel Kopie bez výběru složky|Aplikace je ukládá sama a při obnovení je ukáže.
-»@parcel Sezóny|Sklizně pozemku s deštěm, závlahou a ošetřeními; porovnejte dvě.
-»@parcel Záložní kopie|Pozemků, ručně nebo automaticky, s exportem na Disk Google.
-»@info Připomínka zálohy|Oznámení a barevný rámeček v ⚙︎.
-»@parcel Účinná látka|Nové pole u ošetření, tiskne se do PDF.
-»@parcel Odhad sklizně|Ranost odrůdy (raná, středně raná, pozdní) a vlastní teploty parcely.
-»@parcel Upozornění pro parcely|V ⚙︎ › Upozornění: zpráva při vysokém riziku chorob a na konci ochranné lhůty.
-»@parcel Evidence ošetření|PDF z obrazovky Statistiky končí všemi ošetřeními pozemku.
-»@parcel Odhad zásoby vody|Ve Statistikách, Voda a půda: voda, která zůstala v půdě, den po dni, podle fáze plodiny a vaší závlahy.
-»@info Průvodce posouvá stránku|Vysvětlovaná část je v rámečku celá, i když byla stránka posunutá.
-»@info Průvodce ve třech částech|Počasí s widgety, režim zemědělce a navigace; (?) je i na běžných obrazovkách.
-»@parcel Tlačítko (?)|Na každé obrazovce zemědělce; nápověda se vždy vejde na obrazovku.
-»@parcel Výuka Fermier|Simulace krok za krokem; tlačítko (?) vysvětlí obrazovku.
-»@parcel Riziko nemocí podle plodiny|Brambory, réva a obilniny mají vlastní pravidla.
-»@parcel Dnes na parcele|Postřik, choroby, voda a ochranná lhůta na jednom řádku.
-»@about Zdroje a licence|V části „O aplikaci“, tlačítko „Otevřít“.
-»@parcel Ochranná lhůta|Po ošetření pozemek ukazuje, do kdy nesklízet.
-»@map Moje stopa|Bod každých 10 minut.
-»@map Vedený návrat|Zpět po vlastní stopě.
-»@map Uložená oblast|Funguje bez internetu, s reliéfem.
-»@share Poslat aplikaci|Kratší text a obrázek.
+»@ticklist Výběr pozemků|Seznam se zaškrtávátky, který se při výběru nehýbe.
+»@upload Export všeho|Všechna data pozemku jako tabulky pro Excel v jednom archivu.
+»@transfer Kopie bez výběru složky|Aplikace je ukládá sama a při obnovení je ukáže.
+»@history Sezóny|Sklizně pozemku s deštěm, závlahou a ošetřeními; porovnejte dvě.
+»@transfer Záložní kopie|Pozemků, ručně nebo automaticky, s exportem na Disk Google.
+»@reminder Připomínka zálohy|Oznámení a barevný rámeček v ⚙︎.
+»@spray Účinná látka|Nové pole u ošetření, tiskne se do PDF.
+»@wheat Odhad sklizně|Ranost odrůdy (raná, středně raná, pozdní) a vlastní teploty parcely.
+»@disease Upozornění pro parcely|V ⚙︎ › Upozornění: zpráva při vysokém riziku chorob a na konci ochranné lhůty.
+»@pdf Evidence ošetření|PDF z obrazovky Statistiky končí všemi ošetřeními pozemku.
+»@reserve Odhad zásoby vody|Ve Statistikách, Voda a půda: voda, která zůstala v půdě, den po dni, podle fáze plodiny a vaší závlahy.
+»@tour Průvodce posouvá stránku|Vysvětlovaná část je v rámečku celá, i když byla stránka posunutá.
+»@tour Průvodce ve třech částech|Počasí s widgety, režim zemědělce a navigace; (?) je i na běžných obrazovkách.
+»@help Tlačítko (?)|Na každé obrazovce zemědělce; nápověda se vždy vejde na obrazovku.
+»@tour Výuka Fermier|Simulace krok za krokem; tlačítko (?) vysvětlí obrazovku.
+»@disease Riziko nemocí podle plodiny|Brambory, réva a obilniny mají vlastní pravidla.
+»@today Dnes na parcele|Postřik, choroby, voda a ochranná lhůta na jednom řádku.
+»@info Zdroje a licence|V části „O aplikaci“, tlačítko „Otevřít“.
+»@hourglass Ochranná lhůta|Po ošetření pozemek ukazuje, do kdy nesklízet.
+»@trail Moje stopa|Bod každých 10 minut.
+»@goback Vedený návrat|Zpět po vlastní stopě.
+»@offmap Uložená oblast|Funguje bez internetu, s reliéfem.
+»@plane Poslat aplikaci|Kratší text a obrázek.
 »@log Deník|E-mailem jde přímo autorovi.
 =- Design|Skutečné vyblednutí na okrajích posouvaných polí, okno Seznamy obcí je neprůhledné, kompas vždy otevře tvou skutečnou polohu.
 »? Zobrazit všechny podrobnosti|Podrobnosti · v.2.334
 »» Stručně, co přinášejí verze 2.280 – 2.334:
 »»@parcel Pozemky|Plodiny na dílčích pozemcích, záznamy a sklizeň. Na šířku jsou parcely ve dvou sloupcích.
-»»@city Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy. Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
+»»@houses Obce|Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš. Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy. Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 »»@map Mapy|Vrstvy, legenda a ▶ stejné na všech mapách. Přidej obec v zahraničí a aplikace stáhne její ulice, region a obce země. Bez internetu vidíš, kde jsi, a směr k nejbližší obci. Stahování ukazuje procenta, pokračuje mimo aplikaci s oznámením a samo se obnoví, až se vrátí internet.
-»»@map Navigace|Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
+»»@bigcompass Navigace|Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
 »»@gear Nastavení|Jednodušší nabídka.
-»»@update Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
-»»@layers Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
+»»@download Aktualizace|Stažení v prohlížeči; instalace začne přes Otevřít. Předpověď se zobrazí hned; varování a zemětřesení přijdou potom. Varování se žádají nejvýše každých 15 minut. V noci jedna aktualizace za hodinu; také při odemknutí telefonu, je-li počasí starší než 15 minut.
+»»@mainscreen Hlavní obrazovka|Tlačítka telefonu ji už nezakrývají.
 »»@widget Widgety|Jedna barva a Světlý nebo Tmavý pro všechny widgety s „Motiv widgetu“, měnitelné z kteréhokoli; motiv aplikace je nemění. Dokud výstrahy nejsou dostupné, widget ukazuje čas posledních dobrých. Místo sleduje polohu telefonu (výchozí) nebo zůstává na zvoleném, pro každý widget. Všechna nastavení v jednom okně, náhled vždy na očích. V zahraničí widget s internetem najde název obce online.
-»»@check Oprávnění|„Povolit vždy“, aby widgety sledovaly vaši polohu i při zavřené aplikaci.
+»»@shield Oprávnění|„Povolit vždy“, aby widgety sledovaly vaši polohu i při zavřené aplikaci.
 »»@log Deník|Po aktualizaci se již prověřené chyby nepočítají. Uchovává posledních 14 dní; zkouší novou službu MeteoAlarm. „Smazat analyzované chyby“ navždy odstraní již prověřené chyby. Doba trvání každé části stahování.
-»»@roll Výstrahy|Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu. Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
+»»@alert Výstrahy|Když MeteoAlarm neodpovídá, zůstanou poslední dobré výstrahy a za 3 minuty se vyžádají znovu. Zpráva „servery neodpovídají“ sama zmizí, když se výstrahy vrátí.
 »»@quake Zemětřesení|Uložený seznam se zobrazí hned; při chybě serveru zůstane poslední dobrý seznam.
-»»@info Co je nového|Krátké shrnutí verze a na požádání všechny podrobnosti.
-@map NAVIGACE
+»»@news Co je nového|Krátké shrnutí verze a na požádání všechny podrobnosti.
+@bigcompass NAVIGACE
 - Žádné hledání ulic: když běží nouzová navigace, aplikace každých 10 minut uloží bod, pokud ses pohnul o víc než 100 m. „Moje stopa“ je ukáže a vede tě zpět k bodu, kterého se dotkneš, a varuje, když jdeš špatným směrem. Opuštění aplikace nemění obrazovku a data se neztratí. Uložíš zónu (25 km, v horách 40 km) a mapa ukáže reliéf, i bez internetu.
 - Trasy po silnicích ke 3 nejbližším obcím se šipkou, vzdáleností a souřadnicemi z tlačítka s kompasem; navádění s vypnutou obrazovkou; tísňové číslo vaší země; silnice oblasti se stáhnou samy, když se objeví internet.
 - Zvuky a vibrace vám řeknou, kdy odbočit a kdy jste mimo cestu; povolte polohu pořád.
@@ -81,14 +81,14 @@ Současná verze: v.3.025 · 28.12.2026
 - Modrá tečka je tvůj telefon; tlačítko ⌖ vystředí mapu na tebe.
 - Sníh místo Déšť, když sněží; barevný pruh ukazuje rozsah na mapě.
 - Sloupec vrstev, legenda a ▶ jako na mapě Pozemky; ▶ přehraje hodiny kolem okamžiku stisknutí.
-@city OBCE
+@houses OBCE
 - Když napíšete obec z jiné země, aplikace sama přepne zemi; tlačítko země ukáže nápovědu; okno stahování říká, co se stahuje, a má Zkusit znovu.
 - Města a vesnice Evropy a USA jsou v aplikaci (Overture Maps, OpenStreetMap); po výběru země se stáhnou jen menší obce. Při chybném názvu dostaneš návrhy.
 - Hledání v celé Evropě a v USA: kruh EU / US, pak země nebo stát. Napiš název ve svém jazyce nebo v místním. První obec je vždy ta, ve které jsi; přidané zůstávají, dokud je nesmažeš.
 - Dlouhé podržení: zaškrtnutí, přesun značkou přesunu, Štítek (Domov, Farma nebo vlastní název) a Smazat.
 @bell OZNÁMENÍ
 - Ranní souhrn (6–10): max./min., nejlepší hodiny venku, biometeo.
-@update AKTUALIZACE
+@download AKTUALIZACE
 - Režim aktualizace ▾: Z prohlížeče nebo Z aplikace (s varováním Play Protect).
 - Po novém stažení jde starý APK do koše.
 - Verzi můžeš přeskočit.
@@ -96,7 +96,7 @@ Současná verze: v.3.025 · 28.12.2026
 - Místo: sleduje vaši polohu nebo zůstává na zvoleném; nastavení se otevírají na místě.
 - Zdobení podle počasí: sníh, mlha, déšť, slunce…
 - Klepnutí: aplikace, aktualizace nebo kompas.
-@check NEŽ ZAČNETE
+@shield NEŽ ZAČNETE
 - Povolit vždy: poloha na pozadí, pro widgety.
 - Všechna oprávnění na jedné stránce.
 @gear NASTAVENÍ
@@ -105,10 +105,10 @@ Současná verze: v.3.025 · 28.12.2026
 
 Verze 2 (v.2.000 – v.2.241)
 » Režim farmáře s parcelami a statistikami, mapa počasí, více míst, zemětřesení a nové motivy.
-@update AKTUALIZACE
+@download AKTUALIZACE
 - Pole Nová verze: krátké pole nahoře v ⚙︎, když existuje nová verze; klepnutí na něj spustí stahování.
 - Zkontrolovat aktualizace, nebo rámeček nahoře v ⚙︎, když byla nalezena nová verze. Stáhnout: telefon ji stáhne do Stažených a aplikace ji zkontroluje; Instalovat otevře Stažené, kde klepnete na soubor. Přeskočit tuto verzi: už se neohlašuje. Aplikace zkontroluje stažený soubor: tato aplikace, novější verze, stejný podpis; jinak ho smaže. Na Samsungu připomene vypnout Auto Blocker; Zabezpečení otevře jeho stránku.
-@layers HLAVNÍ OBRAZOVKA
+@mainscreen HLAVNÍ OBRAZOVKA
 - Biometeo: v rámečku tlaku poznámka, když se tlak rychle mění (3 hPa a více) nebo bude zítra o 8° chladněji či tepleji; jen orientačně.
 - Hlavní obrazovky: karty pod názvem (na šířku dole): obec a jedna na každý pozemek; klepnutí nebo posun do strany mění obrazovku, + otevře pole nového pozemku. Když se všechny nevejdou, řada se každé 3 sekundy posune o jedno; prst na ní ji na chvíli zastaví.
 - Informace o zemětřesení: klepnutí na pole Zemětřesení je otevře na hlavní obrazovce: mapa, pod ní zóny pocitu a historie hodnoty; barevný čtverec nebo mapa je otevře na celé obrazovce, jako zemětřesení z ⚙︎ › Zemětřesení. V Rumunsku, Francii, Itálii, Nizozemsku, Švýcarsku a Řecku pocházejí oficiální hodnoty nejprve z národního ústavu (INFP, BCSF, INGV, KNMI, SED, NOA), pak z EMSC. V Rumunsku dostávají hodnotu INFP (z infp.ro) i zemětřesení v okolí země.
@@ -132,7 +132,7 @@ Verze 2 (v.2.000 – v.2.241)
 - Pokročilé funkce: karta pod Obcemi: Režim zemědělce a stránka Zemětřesení.
 - Návod: v kartě Upozornění: krátký návod, co ukazuje každá část obrazovek. Brzy (zatím šedé).
 - Protokol: velikost, řádky a chyby na kartě; Zobrazit protokol otevře řádky (Vše, Chyby, Dnes, Včera; dlouhé klepnutí zkopíruje řádek); Sdílet a Uložit dole na obrazovce. Opravené chyby jsou na konci protokolu a nepočítají se; problémy sítě jsou varování.
-@city OBCE
+@houses OBCE
 - Hledání na mapě: lupa otevře mapu s hledáním dole; klepnutí na místo nebo na název obce ukáže její teplotu, Podrobnosti (další dny) a Přidat. Mapa je jednoduchá a světlá, s názvy obcí psanými velkým písmem (i na mapě pozemků). Jiné obce se ukážou, jen když začínají jako zadaný název (aspoň 6 písmen nebo 60 % z něj).
 - Karty obcí: na tabletu a na šířku jsou široké jako jejich text a stojí v řádcích a sloupcích; na výšku na telefonu má příliš dlouhý název menší písmo; na šířku si hledání drží velikost z výšky.
 - Seznam obcí: tlačítko Obce otevře seznam v barvě motivu; Vybrat smaže jednu nebo více (poslední zůstane) a znak ⌃⌄ podržený a tažený nahoru nebo dolů mění pořadí; každá obec si ponechá uložené počasí.
@@ -160,9 +160,9 @@ Verze 2 (v.2.000 – v.2.241)
 
 Verze 1.4 (v.1.400 – v.1.520)
 » Stránka Parcely, hlavní obrazovka po oddílech, nová nastavení a motivy ikon.
-@update AKTUALIZACE
+@download AKTUALIZACE
 - Aktualizace: aplikace už sama aktualizace nehledá, jen když klepnete na ⚙︎ › Zkontrolovat aktualizace; nová verze se stáhne v prohlížeči a nainstalujete ji ze staženého souboru.
-@layers HLAVNÍ OBRAZOVKA
+@mainscreen HLAVNÍ OBRAZOVKA
 - Hlavní obrazovka: stránka se posouvá pod sklem nahoře, po částech (Příští hodiny, Předpověď na pět dní, Podrobnosti počasí); tlačítka a baterie plují dole.
 - Předpověď na pět dní: dny 3–5 se posouvají samy každé 3 sekundy až do prvního dotyku.
 - Velký kompas: klepnutí na obec v seznamu ukáže její značku na kompasu; obce ve stejném směru se už nepřekrývají.
@@ -189,7 +189,7 @@ Verze 1.4 (v.1.400 – v.1.520)
 
 Verze 1.3 (v.1.300 – v.1.352)
 » Velký kompas, okénka s vysvětlením a widget 4x2 · seznam.
-@layers HLAVNÍ OBRAZOVKA
+@mainscreen HLAVNÍ OBRAZOVKA
 - Export / Import: přenese místa, oblíbené, parcely a nastavení do jiného zařízení pomocí souboru (Uložit, Sdílet; Import s volbou Přidat nebo Nahradit).
 - Ikony počasí: v barvách motivu; všechny se 3 sekundy pohybují, i po každém obnovení a na widgetech.
 - Pole: klepnutí na kterékoli pole ukáže hodnotu nahoře a vysvětlení pod ní.
@@ -204,11 +204,11 @@ Verze 1.3 (v.1.300 – v.1.352)
 
 Verze 1.2 (v.1.200 – v.1.292)
 » Aktualizace ze tří zdrojů, větší režim farmáře, nová oznámení a 6 barevných motivů.
-@update AKTUALIZACE
+@download AKTUALIZACE
 - Aktualizace ze tří zdrojů: GitHub, druhý server GitHubu a Google Drive.
 - Aktualizace: nejdřív se ověří připojení, již stažená verze se hned nainstaluje, až 5 pokusů, když GitHub neodpovídá, a zobrazí se důvod.
 - Před aktualizací kontrola oprávnění k instalaci a poznámka o Auto Blocker (Samsung) s tlačítkem do nastavení.
-@layers HLAVNÍ OBRAZOVKA
+@mainscreen HLAVNÍ OBRAZOVKA
 - Graf srážek a pole 4 hodin: klepnutí ukáže pravděpodobnost a množství pro každou hodinu a pak vysvětlí graf.
 - Ikona připojení vedle hodin: Wi-Fi nebo mobilní data se silou signálu a typem (Wi-Fi 6, 5G…), nebo bez internetu.
 - Ikony počasí: v barvách motivu; velká a ty u dnů se 3 sekundy pohybují, i po každém obnovení.
