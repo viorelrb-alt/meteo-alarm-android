@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Valitse luonnoksen alla jokaiselle osalle nykyinen ja seuraava kasvi. Osan voi poistaa: jaat vapautuneen alan tai koko lohkon uudelleen; historia jää lohkolle. Tallenna säilyttää jaon.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Muokkaa pisteitä: kirjoita joka kulman luvut, lisää tai poista piste. Saat varoituksen, jos luvut näyttävät vaihtuneen tai piste on kaukana lohkolta. Tallenna siirtää ääriviivan sinne.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 -koordinaatit: virallinen hila, muuttamattomana.
+Start here	Aloita tästä
+Learn on screen	Opi näytöllä
+The screen, the settings, the widgets.	Näyttö, asetukset, widgetit.
+Parcels, spraying, statistics.	Lohkot, ruiskutus, tilastot.
+For emergencies only.	Vain hätätilanteisiin.
+A simulation with made-up data. Nothing is saved.	Simulaatio keksityillä tiedoilla. Mitään ei tallenneta.
+What do you want to do?	Mitä haluat tehdä?
+Open the list of towns and search for it.	Avaa paikkakuntaluettelo ja etsi se.
+How do I add a town?	Miten lisään paikkakunnan?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Talopainike avaa luettelon. Suurennuslasi avaa kartan ja haun: kirjoita nimi ja paina Lisää.
+Turn Notifications on in the settings.	Ota Ilmoitukset käyttöön asetuksissa.
+How do I get warnings?	Miten saan varoitukset?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Varoitukset ja toiminta › Ilmoitukset. Jotta ne tulevat myös sovelluksen ollessa kiinni, anna luvat: ⚙︎ › Luvat.
+Hold the phone's home screen and choose Widgets.	Paina aloitusnäyttöä pitkään ja valitse Widgetit.
+How do I put the widget on the screen?	Miten lisään widgetin näytölle?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Paina aloitusnäyttöä pitkään › Widgetit › Meteo Alarm. Vedä se haluamaasi kohtaan; reunoista vetämällä muutat asettelua.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Ota Viljelijätila käyttöön ja paina ＋ Lohkot-sivulla.
+How do I add a parcel?	Miten lisään lohkon?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Lohkot, sitten ＋. Aseta nasta pellolle ja paina Tallenna. Valitse sitten kasvi ja kylvöpäivä.
+Open the parcel and choose Treatment.	Avaa lohko ja valitse Käsittely.
+How do I record a spraying?	Miten kirjaan ruiskutuksen?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Lohkon tilastoissa, kohdassa Kirjaa, paina Käsittely: aine, tyyppi ja annos.
+Check the internet, then pull the page down.	Tarkista internet ja vedä sivua alaspäin.
+What if it does not update?	Entä jos ei päivity?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Jos ei vieläkään päivity: ⚙︎ › Luvat › Toiminta taustalla › Salli. Etsi sitten uusi versio: ⚙︎ › Päivitä.
+Miles and °F for towns in the US.	Mailit ja °F Yhdysvaltain paikkakunnille.
+Official US warnings, coloured by how serious they are.	Viralliset USA:n varoitukset, väri vakavuuden mukaan.
+The clock shows the town's own time.	Kello näyttää paikkakunnan ajan.
+The weather now is on top. Slide the page up to see more.	Nykyinen sää on ylimpänä. Vedä ylös nähdäksesi lisää.
+Towns, location, brightness and theme.	Paikkakunnat, sijainti, kirkkaus ja teema.
+A tap on it downloads the weather again.	Napautus lataa sään uudelleen.
+The next days, with their weather.	Seuraavat päivät ja niiden sää.
+Sun, UV, wind and more. A tap explains a box.	Aurinko, UV, tuuli ym. Napautus selittää ruudun.
+The two best daylight hours to go out.	Kaksi parasta valoisaa tuntia ulkoiluun.
+A tap shows the rain hour by hour.	Napautus näyttää sateen tunneittain.
+Slide a row with your finger to see the rest.	Vedä riviä sormella nähdäksesi loput.
+Pull the page down to refresh the weather.	Päivitä sää vetämällä sivua alaspäin.
+A round button shows its name when tapped.	Pyöreä painike näyttää nimensä napautettaessa.
+The icons move for a few seconds, then stay still.	Kuvakkeet liikkuvat hetken ja pysähtyvät.
+It points where the wind is blowing.	Se osoittaa, minne tuuli puhaltaa.
+Shows if you have Wi-Fi or mobile data.	Näyttää, onko Wi-Fi tai mobiilidata.
+The clock and the date sit next to the camera.	Kello ja päivä ovat kameran vieressä.
+The Aa button makes the text larger or smaller.	Aa-painike suurentaa tai pienentää tekstiä.
+With the screen off, the app closes by itself.	Kun näyttö sammuu, sovellus sulkeutuu itse.
+The button with houses opens your towns.	Talopainike avaa paikkakuntasi.
+Add, order, rename or delete your towns.	Lisää, järjestä, nimeä tai poista paikkakuntia.
+Choose the country, then write the town's name.	Valitse maa ja kirjoita paikan nimi.
+Keep a town's map on the phone, for when there is no internet.	Säilytä paikan kartta puhelimessa, kun nettiä ei ole.
+Your own towns stay until you delete them.	Omat paikkakuntasi säilyvät, kunnes poistat ne.
+Download a country's towns before a trip.	Lataa maan paikkakunnat ennen matkaa.
+The same towns, also at the top of the settings.	Samat paikat myös asetusten yläosassa.
+Slide sideways to go to the next town.	Pyyhkäise sivulle seuraavaan paikkaan.
+It looks for your position once.	Etsii sijaintisi kerran.
+When on, the weather follows you.	Kun päällä, sää seuraa sinua.
+The same switch, in the settings.	Sama kytkin asetuksissa.
+One tab for your town and one for each parcel.	Välilehti paikkakunnalle ja yksi joka lohkolle.
+A map with clouds, temperatures or rain.	Kartta pilvistä, lämpötiloista tai sateesta.
+Move it with one finger, zoom with two.	Siirrä yhdellä sormella, zoomaa kahdella.
+The other maps work the same way.	Muut kartat toimivat samoin.
+The warnings are under the town. A tap shows details.	Varoitukset ovat paikan alla. Napauta lisätietoja.
+Blue boxes about frost, fog or wind. They are not official.	Siniset ruudut hallasta, sumusta tai tuulesta. Eivät virallisia.
+It appears when there was an earthquake in the last day.	Näkyy, jos viime vuorokautena oli maanjäristys.
+On a day with an earthquake, it opens the list.	Järistyspäivänä se avaa luettelon.
+The list stays saved, even without internet.	Luettelo säilyy myös ilman internetiä.
+A tap on an earthquake shows the map and details.	Järistyksen napautus näyttää kartan ja tiedot.
+Recent earthquakes around you, with notifications.	Tuoreet maanjäristykset lähelläsi, ilmoituksin.
+Notifications about tornado warnings for your town.	Ilmoitukset tornadovaroituksista paikkakunnallesi.
+Rain, snow, warnings and earthquakes, on your phone.	Sade, lumi, varoitukset ja järistykset puhelimeesi.
+A quiet notice in the morning, with the day's weather.	Hiljainen aamuilmoitus päivän säästä.
+The permissions the app needs, on one page.	Sovelluksen luvat yhdellä sivulla.
+A help for emergencies: your position and the way back.	Apu hätätilanteessa: sijaintisi ja paluureitti.
+A large compass with the nearest towns.	Suuri kompassi ja lähimmät paikkakunnat.
+It adds parcels and farm data. Turn it on in the settings.	Lisää lohkot ja tilan tiedot. Kytke asetuksista.
+It says if this is a good time to spray.	Kertoo, onko hyvä hetki ruiskuttaa.
+The weather, soil and risks of one parcel.	Yhden lohkon sää, maa ja riskit.
+A tap shows the hour's details.	Napautus näyttää tunnin tiedot.
+An estimate of the water held in the soil.	Arvio maahan sitoutuneesta vedestä.
+Spraying, water, storms and degree days.	Ruiskutus, vesi, myrskyt ja lämpösumma.
+Extra official data for US towns.	Lisää virallisia tietoja Yhdysvaltoihin.
+All your parcels. ＋ adds a new one.	Kaikki lohkosi. ＋ lisää uuden.
+The crop, its stage and what you did on the field.	Kasvi, sen vaihe ja peltotyösi.
+One parcel with up to four crops.	Yksi lohko, enintään neljä kasvia.
+When the crop is ripe, the app asks you.	Kun kasvi on kypsä, sovellus kysyy.
+Your parcels on the map: add, edit, delete.	Lohkot kartalla: lisää, muokkaa, poista.
+Choose satellite or map and one weather layer.	Valitse satelliitti tai kartta ja säätaso.
+A deleted parcel can be brought back for 15 days.	Poistetun lohkon voi palauttaa 15 päivän ajan.
+Small windows with explanations. X closes them.	Pieniä selitysikkunoita. X sulkee ne.
+A picture of the slopes around the parcel.	Kuva lohkoa ympäröivistä rinteistä.
+Shows how long a distance on the map is.	Näyttää etäisyyden pituuden kartalla.
+Draw the parcel's outline and split it.	Piirrä lohkon rajat ja jaa se.
+The blue dot shows where you are.	Sininen piste näyttää, missä olet.
+Charts for each parcel, on four tabs.	Lohkon kaaviot neljällä välilehdellä.
+The bell on a parcel turns its notices on.	Lohkon kello kytkee sen ilmoitukset.
+Notices about disease risk and the wait before harvest.	Ilmoitukset tautiriskistä ja varoajasta ennen satoa.
+The soil data are estimates, not measurements.	Maaperätiedot ovat arvioita, eivät mittauksia.
+Choose the colours of the app.	Valitse sovelluksen värit.
+Choose how the weather icons look.	Valitse sääkuvakkeiden ulkoasu.
+New farm functions, still being worked on.	Uudet tilatoiminnot, vielä työn alla.
+Switches between light and dark.	Vaihtaa vaalean ja tumman välillä.
+The theme follows the light around you.	Teema seuraa ympäristön valoa.
+A bar that makes the screen brighter or dimmer.	Palkki, joka kirkastaa tai himmentää näyttöä.
+Slide up or down on the left edge for brightness.	Kirkkaus: pyyhkäise vasenta reunaa ylös tai alas.
+Choose the language of the app.	Valitse sovelluksen kieli.
+°C or °F, 12-hour or 24-hour clock.	°C tai °F, 12 tai 24 tunnin kello.
+A dim clock while the phone charges at night.	Himmeä kello yölatauksen aikana.
+The screen does not turn off while the app is open.	Näyttö ei sammu, kun sovellus on auki.
+The weather on your phone's home screen.	Sää puhelimen aloitusnäytöllä.
+The temperature and the next days or hours.	Lämpötila ja seuraavat päivät tai tunnit.
+Coloured lines show the warnings.	Värilliset viivat näyttävät varoitukset.
+Choose the town, the background and the colours.	Valitse paikka, tausta ja värit.
+The widget follows you or stays on one town.	Widget seuraa sinua tai pysyy yhdessä paikassa.
+Each setting opens in its place.	Jokainen asetus avautuu paikallaan.
+One colour for all your widgets.	Yksi väri kaikille widgeteille.
+Snow, rain or sun drawn on the widget.	Lunta, sadetta tai aurinkoa piirrettynä widgetiin.
+Choose what a tap on the widget does.	Valitse, mitä widgetin napautus tekee.
+The weather updates by itself, more rarely at night.	Sää päivittyy itse, öisin harvemmin.
+⚙︎ opens the settings.	⚙︎ avaa asetukset.
+A short tour with made-up data.	Lyhyt kierros keksityillä tiedoilla.
+It explains the screen you are on.	Selittää näytön, jolla olet.
+The bar at the bottom of the settings.	Palkki asetusten alaosassa.
+Location, notifications and running in the background.	Sijainti, ilmoitukset ja toiminta taustalla.
+Save your data or move it to another phone.	Tallenna tiedot tai siirrä toiseen puhelimeen.
+A record of what the app did, for reporting problems.	Sovelluksen loki ongelmien ilmoittamiseen.
+The page you are reading, with search.	Lukemasi sivu, jossa on haku.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Ohje täyttää näytön; paluunuoli sulkee sen. Ensimmäisellä välilehdellä, Aloita tästä, ovat opastukset ja yleisimmät kysymykset. ”Näytä” avaa opastuksen oikeasta kohdasta ja tuo takaisin. Haku: kirjoita vähintään 2 kirjainta.
+Send the download link to someone.	Lähetä latauslinkki jollekulle.
+About the app and what is new.	Tietoa sovelluksesta ja uutuudet.
+See if there is a new version.	Katso, onko uusi versio.
+The steps to install a new version.	Uuden version asennusvaiheet.
+Choose how new versions are downloaded.	Valitse, miten uudet versiot ladataan.
+On Samsung, this can stop the installing.	Samsungissa tämä voi estää asennuksen.
+The app checks the file before installing it.	Sovellus tarkistaa tiedoston ennen asennusta.
+Try again or use the browser.	Yritä uudelleen tai käytä selainta.
+Less ▴	Vähemmän ▴
+Details ▾	Lisätiedot ▾
+Read	Lue
+Start	Aloita
+Show me	Näytä
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Ohje. Aloita ensimmäisestä välilehdestä, Aloita tästä: opastukset ja yleisimmät kysymykset. ”Näytä” avaa oikean kohdan ja tuo takaisin.

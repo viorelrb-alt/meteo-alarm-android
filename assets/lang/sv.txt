@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Under skissen väljer du för varje del grödan nu och nästa. En del kan raderas: du delar den frigjorda arealen eller hela skiftet igen; historiken stannar hos skiftet. Spara behåller delningen.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Redigera punkterna: skriv siffrorna för varje hörn, lägg till eller radera en punkt. Du varnas om talen verkar omkastade eller en punkt hamnar långt från skiftet. Spara lägger konturen där.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70-koordinater: det officiella rutnätet, oförändrat.
+Start here	Börja här
+Learn on screen	Lär på skärmen
+The screen, the settings, the widgets.	Skärmen, inställningarna, widgetarna.
+Parcels, spraying, statistics.	Skiften, sprutning, statistik.
+For emergencies only.	Endast för nödsituationer.
+A simulation with made-up data. Nothing is saved.	En simulering med påhittade data. Inget sparas.
+What do you want to do?	Vad vill du göra?
+Open the list of towns and search for it.	Öppna ortslistan och sök efter orten.
+How do I add a town?	Hur lägger jag till en ort?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Knappen med hus öppnar listan. Förstoringsglaset öppnar kartan med sökning: skriv namnet och tryck Lägg till.
+Turn Notifications on in the settings.	Slå på Aviseringar i inställningarna.
+How do I get warnings?	Hur får jag varningar?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Varningar och beteende › Aviseringar. Ska de komma även med appen stängd, ge behörigheterna: ⚙︎ › Behörigheter.
+Hold the phone's home screen and choose Widgets.	Håll på hemskärmen och välj Widgetar.
+How do I put the widget on the screen?	Hur lägger jag widgeten på skärmen?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Håll på hemskärmen › Widgetar › Meteo Alarm. Dra den dit du vill; dra i kanterna för att ändra layouten.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Slå på Lantbruksläge och tryck ＋ på sidan Skiften.
+How do I add a parcel?	Hur lägger jag till ett skifte?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Skiften, sedan ＋. Sätt nålen på fältet och tryck Spara. Välj sedan gröda och sådatum.
+Open the parcel and choose Treatment.	Öppna skiftet och välj Behandling.
+How do I record a spraying?	Hur noterar jag en sprutning?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	I skiftets statistik, under Registrera, tryck Behandling: medel, typ och dos.
+Check the internet, then pull the page down.	Kontrollera internet och dra sedan ned sidan.
+What if it does not update?	Om det inte uppdateras?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Uppdateras det ändå inte: ⚙︎ › Behörigheter › Kör i bakgrunden › Tillåt. Sök sedan efter en ny version: ⚙︎ › Uppdatera.
+Miles and °F for towns in the US.	Miles och °F för orter i USA.
+Official US warnings, coloured by how serious they are.	Officiella amerikanska varningar, färgade efter allvar.
+The clock shows the town's own time.	Klockan visar ortens egen tid.
+The weather now is on top. Slide the page up to see more.	Vädret nu står överst. Dra sidan uppåt för mer.
+Towns, location, brightness and theme.	Orter, plats, ljusstyrka och tema.
+A tap on it downloads the weather again.	Ett tryck hämtar vädret igen.
+The next days, with their weather.	De kommande dagarna med sitt väder.
+Sun, UV, wind and more. A tap explains a box.	Sol, UV, vind och mer. Ett tryck förklarar en ruta.
+The two best daylight hours to go out.	De två bästa ljusa timmarna att gå ut.
+A tap shows the rain hour by hour.	Ett tryck visar regnet timme för timme.
+Slide a row with your finger to see the rest.	Dra en rad med fingret för att se resten.
+Pull the page down to refresh the weather.	Dra ned sidan för att uppdatera vädret.
+A round button shows its name when tapped.	En rund knapp visar sitt namn vid tryck.
+The icons move for a few seconds, then stay still.	Ikonerna rör sig en stund och står sedan stilla.
+It points where the wind is blowing.	Den pekar dit vinden blåser.
+Shows if you have Wi-Fi or mobile data.	Visar om du har wifi eller mobildata.
+The clock and the date sit next to the camera.	Klocka och datum sitter bredvid kameran.
+The Aa button makes the text larger or smaller.	Knappen Aa gör texten större eller mindre.
+With the screen off, the app closes by itself.	Med släckt skärm stängs appen av sig själv.
+The button with houses opens your towns.	Knappen med hus öppnar dina orter.
+Add, order, rename or delete your towns.	Lägg till, ordna, byt namn på eller ta bort orter.
+Choose the country, then write the town's name.	Välj land och skriv ortens namn.
+Keep a town's map on the phone, for when there is no internet.	Behåll en orts karta i telefonen, för när internet saknas.
+Your own towns stay until you delete them.	Dina egna orter finns kvar tills du tar bort dem.
+Download a country's towns before a trip.	Hämta ett lands orter före en resa.
+The same towns, also at the top of the settings.	Samma orter, även överst i inställningarna.
+Slide sideways to go to the next town.	Svep i sidled till nästa ort.
+It looks for your position once.	Söker din position en gång.
+When on, the weather follows you.	När det är på följer vädret dig.
+The same switch, in the settings.	Samma reglage, i inställningarna.
+One tab for your town and one for each parcel.	En flik för din ort och en för varje skifte.
+A map with clouds, temperatures or rain.	En karta med moln, temperaturer eller regn.
+Move it with one finger, zoom with two.	Flytta med ett finger, zooma med två.
+The other maps work the same way.	De andra kartorna fungerar likadant.
+The warnings are under the town. A tap shows details.	Varningarna står under orten. Ett tryck visar detaljer.
+Blue boxes about frost, fog or wind. They are not official.	Blå rutor om frost, dimma eller vind. De är inte officiella.
+It appears when there was an earthquake in the last day.	Visas när det varit en jordbävning senaste dygnet.
+On a day with an earthquake, it opens the list.	En dag med jordbävning öppnar den listan.
+The list stays saved, even without internet.	Listan sparas, även utan internet.
+A tap on an earthquake shows the map and details.	Tryck på en jordbävning för karta och detaljer.
+Recent earthquakes around you, with notifications.	Nya jordbävningar nära dig, med aviseringar.
+Notifications about tornado warnings for your town.	Aviseringar om tornadovarningar för din ort.
+Rain, snow, warnings and earthquakes, on your phone.	Regn, snö, varningar och jordbävningar i telefonen.
+A quiet notice in the morning, with the day's weather.	En tyst notis på morgonen med dagens väder.
+The permissions the app needs, on one page.	Behörigheterna som appen behöver, på en sida.
+A help for emergencies: your position and the way back.	Hjälp i nödlägen: din position och vägen tillbaka.
+A large compass with the nearest towns.	En stor kompass med de närmaste orterna.
+It adds parcels and farm data. Turn it on in the settings.	Lägger till skiften och gårdsdata. Slå på i inställningarna.
+It says if this is a good time to spray.	Säger om det är ett bra läge att spruta.
+The weather, soil and risks of one parcel.	Väder, mark och risker för ett skifte.
+A tap shows the hour's details.	Ett tryck visar timmens detaljer.
+An estimate of the water held in the soil.	En uppskattning av vattnet i marken.
+Spraying, water, storms and degree days.	Sprutning, vatten, oväder och graddagar.
+Extra official data for US towns.	Extra officiella data för orter i USA.
+All your parcels. ＋ adds a new one.	Alla dina skiften. ＋ lägger till ett nytt.
+The crop, its stage and what you did on the field.	Grödan, dess stadium och vad du gjort på fältet.
+One parcel with up to four crops.	Ett skifte med upp till fyra grödor.
+When the crop is ripe, the app asks you.	När grödan är mogen frågar appen dig.
+Your parcels on the map: add, edit, delete.	Dina skiften på kartan: lägg till, ändra, ta bort.
+Choose satellite or map and one weather layer.	Välj satellit eller karta och ett väderlager.
+A deleted parcel can be brought back for 15 days.	Ett borttaget skifte kan hämtas tillbaka i 15 dagar.
+Small windows with explanations. X closes them.	Små fönster med förklaringar. X stänger dem.
+A picture of the slopes around the parcel.	En bild av sluttningarna runt skiftet.
+Shows how long a distance on the map is.	Visar hur långt ett avstånd på kartan är.
+Draw the parcel's outline and split it.	Rita skiftets kontur och dela det.
+The blue dot shows where you are.	Den blå pricken visar var du är.
+Charts for each parcel, on four tabs.	Diagram för varje skifte, på fyra flikar.
+The bell on a parcel turns its notices on.	Klockan på ett skifte slår på dess notiser.
+Notices about disease risk and the wait before harvest.	Notiser om sjukdomsrisk och karenstid före skörd.
+The soil data are estimates, not measurements.	Markdata är uppskattningar, inte mätningar.
+Choose the colours of the app.	Välj appens färger.
+Choose how the weather icons look.	Välj väderikonernas utseende.
+New farm functions, still being worked on.	Nya gårdsfunktioner, fortfarande under arbete.
+Switches between light and dark.	Växlar mellan ljust och mörkt.
+The theme follows the light around you.	Temat följer ljuset omkring dig.
+A bar that makes the screen brighter or dimmer.	Ett reglage som gör skärmen ljusare eller mörkare.
+Slide up or down on the left edge for brightness.	Svep upp eller ned på vänstra kanten för ljusstyrka.
+Choose the language of the app.	Välj appens språk.
+°C or °F, 12-hour or 24-hour clock.	°C eller °F, 12- eller 24-timmarsklocka.
+A dim clock while the phone charges at night.	En dämpad klocka medan telefonen laddar på natten.
+The screen does not turn off while the app is open.	Skärmen släcks inte medan appen är öppen.
+The weather on your phone's home screen.	Vädret på telefonens hemskärm.
+The temperature and the next days or hours.	Temperaturen och kommande dagar eller timmar.
+Coloured lines show the warnings.	Färgade linjer visar varningarna.
+Choose the town, the background and the colours.	Välj ort, bakgrund och färger.
+The widget follows you or stays on one town.	Widgeten följer dig eller stannar på en ort.
+Each setting opens in its place.	Varje inställning öppnas på sin plats.
+One colour for all your widgets.	En färg för alla dina widgetar.
+Snow, rain or sun drawn on the widget.	Snö, regn eller sol ritade på widgeten.
+Choose what a tap on the widget does.	Välj vad ett tryck på widgeten gör.
+The weather updates by itself, more rarely at night.	Vädret uppdateras själv, mer sällan på natten.
+⚙︎ opens the settings.	⚙︎ öppnar inställningarna.
+A short tour with made-up data.	En kort rundtur med påhittade data.
+It explains the screen you are on.	Förklarar skärmen du är på.
+The bar at the bottom of the settings.	Fältet längst ned i inställningarna.
+Location, notifications and running in the background.	Plats, aviseringar och körning i bakgrunden.
+Save your data or move it to another phone.	Spara dina data eller flytta dem till en annan telefon.
+A record of what the app did, for reporting problems.	En logg över appen, för felanmälan.
+The page you are reading, with search.	Sidan du läser, med sökning.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Hjälpen fyller skärmen; bakåtpilen stänger den. Första fliken, Börja här, har genomgångarna och de vanligaste frågorna. ”Visa mig” öppnar genomgången vid rätt steg och för dig tillbaka. Sök: skriv 2 bokstäver eller fler.
+Send the download link to someone.	Skicka nedladdningslänken till någon.
+About the app and what is new.	Om appen och nyheterna.
+See if there is a new version.	Se om det finns en ny version.
+The steps to install a new version.	Stegen för att installera en ny version.
+Choose how new versions are downloaded.	Välj hur nya versioner hämtas.
+On Samsung, this can stop the installing.	På Samsung kan detta stoppa installationen.
+The app checks the file before installing it.	Appen kontrollerar filen före installationen.
+Try again or use the browser.	Försök igen eller använd webbläsaren.
+Less ▴	Mindre ▴
+Details ▾	Detaljer ▾
+Read	Läs
+Start	Starta
+Show me	Visa mig
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Hjälp. Börja med första fliken, Börja här: genomgångarna och de vanligaste frågorna. ”Visa mig” öppnar rätt steg och för dig tillbaka.

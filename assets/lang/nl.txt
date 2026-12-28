@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Kies onder de schets voor elk deel het gewas van nu en het volgende. Een deel kan worden gewist: je splitst de vrije oppervlakte of het hele perceel opnieuw; de geschiedenis blijft bij het perceel. Opslaan bewaart de splitsing.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Punten bewerken: typ de cijfers van elke hoek, voeg een punt toe of wis er een. Je wordt gewaarschuwd als de twee getallen omgewisseld lijken of een punt ver van het perceel valt. Opslaan zet de omtrek daar.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70-coördinaten: het officiële raster, ongewijzigd gebruikt.
+Start here	Begin hier
+Learn on screen	Leer op het scherm
+The screen, the settings, the widgets.	Het scherm, de instellingen, de widgets.
+Parcels, spraying, statistics.	Percelen, spuiten, statistieken.
+For emergencies only.	Alleen voor noodgevallen.
+A simulation with made-up data. Nothing is saved.	Een simulatie met verzonnen gegevens. Er wordt niets opgeslagen.
+What do you want to do?	Wat wil je doen?
+Open the list of towns and search for it.	Open de plaatsenlijst en zoek de plaats.
+How do I add a town?	Hoe voeg ik een plaats toe?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	De knop met huisjes opent de lijst. Het vergrootglas opent de kaart met zoeken: typ de naam en druk op Toevoegen.
+Turn Notifications on in the settings.	Zet Meldingen aan in de instellingen.
+How do I get warnings?	Hoe krijg ik alarmen?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Meldingen en gedrag › Meldingen. Ook met de app gesloten? Geef dan de machtigingen: ⚙︎ › Machtigingen.
+Hold the phone's home screen and choose Widgets.	Houd het startscherm ingedrukt en kies Widgets.
+How do I put the widget on the screen?	Hoe zet ik de widget op het scherm?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Houd het startscherm ingedrukt › Widgets › Meteo Alarm. Sleep hem waar je wilt; sleep de randen voor een andere indeling.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Zet de Boerenmodus aan en druk op ＋ op de pagina Percelen.
+How do I add a parcel?	Hoe voeg ik een perceel toe?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Percelen, dan ＋. Zet de speld op het veld en druk op Opslaan. Kies daarna het gewas en de zaaidatum.
+Open the parcel and choose Treatment.	Open het perceel en kies Behandel.
+How do I record a spraying?	Hoe noteer ik een bespuiting?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	In de statistieken van het perceel, onder Vastleggen, druk op Behandel.: middel, type en dosis.
+Check the internet, then pull the page down.	Controleer internet en trek de pagina omlaag.
+What if it does not update?	Wat als er niet wordt bijgewerkt?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Werkt het nog niet: ⚙︎ › Machtigingen › Op de achtergrond uitvoeren › Toestaan. Zoek daarna een nieuwe versie: ⚙︎ › Bijwerken.
+Miles and °F for towns in the US.	Mijlen en °F voor plaatsen in de VS.
+Official US warnings, coloured by how serious they are.	Officiële VS-waarschuwingen, gekleurd naar ernst.
+The clock shows the town's own time.	De klok toont de tijd van de plaats.
+The weather now is on top. Slide the page up to see more.	Het weer van nu staat bovenaan. Schuif omhoog voor meer.
+Towns, location, brightness and theme.	Plaatsen, locatie, helderheid en thema.
+A tap on it downloads the weather again.	Een tik haalt het weer opnieuw op.
+The next days, with their weather.	De komende dagen, met hun weer.
+Sun, UV, wind and more. A tap explains a box.	Zon, uv, wind en meer. Een tik legt een vak uit.
+The two best daylight hours to go out.	De twee beste uren met daglicht om naar buiten te gaan.
+A tap shows the rain hour by hour.	Een tik toont de regen per uur.
+Slide a row with your finger to see the rest.	Schuif een rij met je vinger om de rest te zien.
+Pull the page down to refresh the weather.	Trek de pagina omlaag om het weer te vernieuwen.
+A round button shows its name when tapped.	Een ronde knop toont zijn naam als je erop tikt.
+The icons move for a few seconds, then stay still.	De pictogrammen bewegen even en staan dan stil.
+It points where the wind is blowing.	Hij wijst waarheen de wind waait.
+Shows if you have Wi-Fi or mobile data.	Toont of je wifi of mobiele data hebt.
+The clock and the date sit next to the camera.	Klok en datum staan naast de camera.
+The Aa button makes the text larger or smaller.	De knop Aa maakt de tekst groter of kleiner.
+With the screen off, the app closes by itself.	Met het scherm uit sluit de app vanzelf.
+The button with houses opens your towns.	De knop met huisjes opent je plaatsen.
+Add, order, rename or delete your towns.	Plaatsen toevoegen, ordenen, hernoemen of wissen.
+Choose the country, then write the town's name.	Kies het land en typ de plaatsnaam.
+Keep a town's map on the phone, for when there is no internet.	Bewaar de kaart van een plaats op de telefoon, voor als er geen internet is.
+Your own towns stay until you delete them.	Je eigen plaatsen blijven tot je ze wist.
+Download a country's towns before a trip.	Download de plaatsen van een land vóór een reis.
+The same towns, also at the top of the settings.	Dezelfde plaatsen, ook boven in de instellingen.
+Slide sideways to go to the next town.	Veeg opzij voor de volgende plaats.
+It looks for your position once.	Zoekt één keer je positie.
+When on, the weather follows you.	Aan: het weer volgt je.
+The same switch, in the settings.	Dezelfde schakelaar, in de instellingen.
+One tab for your town and one for each parcel.	Een tabblad voor je plaats en één per perceel.
+A map with clouds, temperatures or rain.	Een kaart met wolken, temperaturen of regen.
+Move it with one finger, zoom with two.	Verschuif met één vinger, zoom met twee.
+The other maps work the same way.	De andere kaarten werken hetzelfde.
+The warnings are under the town. A tap shows details.	De waarschuwingen staan onder de plaats. Tik voor details.
+Blue boxes about frost, fog or wind. They are not official.	Blauwe vakken over vorst, mist of wind. Niet officieel.
+It appears when there was an earthquake in the last day.	Verschijnt als er de laatste dag een aardbeving was.
+On a day with an earthquake, it opens the list.	Op een dag met een aardbeving opent het de lijst.
+The list stays saved, even without internet.	De lijst blijft bewaard, ook zonder internet.
+A tap on an earthquake shows the map and details.	Tik op een aardbeving voor kaart en details.
+Recent earthquakes around you, with notifications.	Recente aardbevingen bij jou, met meldingen.
+Notifications about tornado warnings for your town.	Meldingen van tornadowaarschuwingen voor je plaats.
+Rain, snow, warnings and earthquakes, on your phone.	Regen, sneeuw, waarschuwingen en aardbevingen op je telefoon.
+A quiet notice in the morning, with the day's weather.	Een stil bericht 's ochtends, met het weer van de dag.
+The permissions the app needs, on one page.	De machtigingen van de app, op één pagina.
+A help for emergencies: your position and the way back.	Hulp bij nood: je positie en de weg terug.
+A large compass with the nearest towns.	Een groot kompas met de dichtstbijzijnde plaatsen.
+It adds parcels and farm data. Turn it on in the settings.	Voegt percelen en bedrijfsgegevens toe. Zet aan in de instellingen.
+It says if this is a good time to spray.	Zegt of het een goed moment is om te spuiten.
+The weather, soil and risks of one parcel.	Weer, bodem en risico's van één perceel.
+A tap shows the hour's details.	Een tik toont de details van het uur.
+An estimate of the water held in the soil.	Een schatting van het water in de bodem.
+Spraying, water, storms and degree days.	Spuiten, water, onweer en graaddagen.
+Extra official data for US towns.	Extra officiële gegevens voor plaatsen in de VS.
+All your parcels. ＋ adds a new one.	Al je percelen. ＋ voegt er een toe.
+The crop, its stage and what you did on the field.	Het gewas, zijn stadium en wat je op het veld deed.
+One parcel with up to four crops.	Eén perceel met maximaal vier gewassen.
+When the crop is ripe, the app asks you.	Is het gewas rijp, dan vraagt de app het je.
+Your parcels on the map: add, edit, delete.	Je percelen op de kaart: toevoegen, wijzigen, wissen.
+Choose satellite or map and one weather layer.	Kies satelliet of kaart en één weerlaag.
+A deleted parcel can be brought back for 15 days.	Een gewist perceel kun je 15 dagen terughalen.
+Small windows with explanations. X closes them.	Kleine vensters met uitleg. X sluit ze.
+A picture of the slopes around the parcel.	Een beeld van de hellingen rond het perceel.
+Shows how long a distance on the map is.	Toont hoe lang een afstand op de kaart is.
+Draw the parcel's outline and split it.	Teken de omtrek van het perceel en splits het.
+The blue dot shows where you are.	De blauwe stip toont waar je bent.
+Charts for each parcel, on four tabs.	Grafieken per perceel, op vier tabbladen.
+The bell on a parcel turns its notices on.	De bel bij een perceel zet de berichten aan.
+Notices about disease risk and the wait before harvest.	Berichten over ziekterisico en wachttijd voor de oogst.
+The soil data are estimates, not measurements.	De bodemgegevens zijn schattingen, geen metingen.
+Choose the colours of the app.	Kies de kleuren van de app.
+Choose how the weather icons look.	Kies hoe de weerpictogrammen eruitzien.
+New farm functions, still being worked on.	Nieuwe bedrijfsfuncties, nog in de maak.
+Switches between light and dark.	Wisselt tussen licht en donker.
+The theme follows the light around you.	Het thema volgt het licht om je heen.
+A bar that makes the screen brighter or dimmer.	Een balk die het scherm lichter of donkerder maakt.
+Slide up or down on the left edge for brightness.	Veeg omhoog of omlaag aan de linkerrand voor helderheid.
+Choose the language of the app.	Kies de taal van de app.
+°C or °F, 12-hour or 24-hour clock.	°C of °F, klok met 12 of 24 uur.
+A dim clock while the phone charges at night.	Een gedimde klok terwijl de telefoon 's nachts laadt.
+The screen does not turn off while the app is open.	Het scherm blijft aan zolang de app open is.
+The weather on your phone's home screen.	Het weer op het startscherm van je telefoon.
+The temperature and the next days or hours.	De temperatuur en de komende dagen of uren.
+Coloured lines show the warnings.	Gekleurde lijnen tonen de waarschuwingen.
+Choose the town, the background and the colours.	Kies de plaats, de achtergrond en de kleuren.
+The widget follows you or stays on one town.	De widget volgt je of blijft bij één plaats.
+Each setting opens in its place.	Elke instelling opent op zijn plek.
+One colour for all your widgets.	Eén kleur voor al je widgets.
+Snow, rain or sun drawn on the widget.	Sneeuw, regen of zon getekend op de widget.
+Choose what a tap on the widget does.	Kies wat een tik op de widget doet.
+The weather updates by itself, more rarely at night.	Het weer werkt zichzelf bij, 's nachts minder vaak.
+⚙︎ opens the settings.	⚙︎ opent de instellingen.
+A short tour with made-up data.	Een korte rondleiding met verzonnen gegevens.
+It explains the screen you are on.	Legt het scherm uit waarop je bent.
+The bar at the bottom of the settings.	De balk onderaan de instellingen.
+Location, notifications and running in the background.	Locatie, meldingen en uitvoeren op de achtergrond.
+Save your data or move it to another phone.	Bewaar je gegevens of zet ze op een andere telefoon.
+A record of what the app did, for reporting problems.	Een logboek van de app, om problemen te melden.
+The page you are reading, with search.	De pagina die je leest, met zoeken.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Help vult het scherm; de pijl terug sluit het. Het eerste tabblad, Begin hier, heeft de rondleidingen en de meestgestelde vragen. "Laat zien" opent de rondleiding bij de juiste stap en brengt je hier terug. Zoeken: typ 2 letters of meer.
+Send the download link to someone.	Stuur iemand de downloadlink.
+About the app and what is new.	Over de app en wat nieuw is.
+See if there is a new version.	Kijk of er een nieuwe versie is.
+The steps to install a new version.	De stappen om een nieuwe versie te installeren.
+Choose how new versions are downloaded.	Kies hoe nieuwe versies worden gedownload.
+On Samsung, this can stop the installing.	Op Samsung kan dit het installeren blokkeren.
+The app checks the file before installing it.	De app controleert het bestand vóór installatie.
+Try again or use the browser.	Probeer opnieuw of gebruik de browser.
+Less ▴	Minder ▴
+Details ▾	Details ▾
+Read	Lees
+Start	Start
+Show me	Laat zien
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Help. Begin met het eerste tabblad, Begin hier: de rondleidingen en de meestgestelde vragen. "Laat zien" opent de juiste stap en brengt je terug.

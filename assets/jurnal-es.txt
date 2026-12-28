@@ -1,5 +1,6 @@
-Versión actual: v.3.022 · 28.12.2026
+Versión actual: v.3.023 · 28.12.2026
 » En resumen, lo que trae esta versión:
+»@help Nueva ayuda|A pantalla completa, con la pestaña «Empieza aquí» y botones «Muéstrame» que abren el tutorial en el paso justo.
 »@log Avisos por localidad|El registro muestra si la zona de la localidad tenía un aviso o si los nombres no coinciden.
 »@parcel Dividir a pantalla completa|Elija a lo largo o a lo ancho, cuántas partes y cada superficie; mueva o escriba los puntos y elija el cultivo.
 »@map Coordenadas|Se leen, editan y exportan (CSV, KML) en el sistema del país; en Rumanía, Stereo 70 con datos RomGEO.

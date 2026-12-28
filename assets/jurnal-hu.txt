@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.022 · 28.12.2026
+Jelenlegi verzió: v.3.023 · 28.12.2026
 » Röviden, mit hoz ez a verzió:
+»@help Új súgó|Teljes képernyőn, „Kezdje itt” füllel és „Mutasd” gombokkal, amelyek a megfelelő lépésnél nyitják a bemutatót.
 »@log Riasztások településenként|A napló mutatja, volt-e riasztás a település körzetében, vagy nem egyeznek a nevek.
 »@parcel Felosztás teljes képernyőn|Válassza a hosszt vagy a szélességet, a részek számát és területét; mozgassa vagy írja be a pontokat és a kultúrát.
 »@map Koordináták|Olvashatók, szerkeszthetők és exportálhatók (CSV, KML) az ország rendszerében; Romániában Stereo 70, RomGEO adatokkal.

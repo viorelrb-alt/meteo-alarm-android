@@ -1,5 +1,6 @@
-Nykyinen versio: v.3.022 · 28.12.2026
+Nykyinen versio: v.3.023 · 28.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@help Uusi ohje|Koko näytöllä, välilehti ”Aloita tästä” ja ”Näytä”-painikkeet, jotka avaavat opastuksen oikeasta kohdasta.
 »@log Varoitukset paikkakunnittain|Loki näyttää, oliko paikkakunnan alueella varoitus vai eivätkö nimet täsmää.
 »@parcel Jako koko näytöllä|Valitse suunta, osien määrä ja kunkin ala; siirrä tai kirjoita pisteet ja valitse kasvi.
 »@map Koordinaatit|Lue, muokkaa ja vie (CSV, KML) maan järjestelmässä; Romaniassa Stereo 70 RomGEO-tiedoilla.

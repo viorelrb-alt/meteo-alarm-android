@@ -1,5 +1,6 @@
-Současná verze: v.3.022 · 28.12.2026
+Současná verze: v.3.023 · 28.12.2026
 » Stručně, co přináší tato verze:
+»@help Nová nápověda|Na celou obrazovku, s kartou „Začněte zde“ a tlačítky „Ukaž mi“, která otevřou průvodce na správném kroku.
 »@log Výstrahy po městech|Protokol ukazuje, zda oblast města měla výstrahu, nebo se názvy neshodují.
 »@parcel Dělení na celé obrazovce|Zvolíte podélně nebo napříč, počet částí a výměry; body posunete nebo zapíšete a vyberete plodinu.
 »@map Souřadnice|Čtou se, upravují a exportují (CSV, KML) v systému země; v Rumunsku Stereo 70 s daty RomGEO.

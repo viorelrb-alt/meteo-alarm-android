@@ -1,5 +1,6 @@
-Current version: v.3.022 · 28.12.2026
+Current version: v.3.023 · 28.12.2026
 » In short, what this version brings:
+»@help New Help|A full screen, with a “Start here” tab and “Show me” buttons that open the tutorial at the right step.
 »@log Warnings per town|The log shows whether the town's area had a warning or the names do not match.
 »@parcel Split on the whole screen|Choose lengthwise or widthwise, how many parts and each area; move or type the points and choose the crop.
 »@map Coordinates|Read, edit and export them (CSV, KML) in the country's system; in Romania, Stereo 70 with the RomGEO data.

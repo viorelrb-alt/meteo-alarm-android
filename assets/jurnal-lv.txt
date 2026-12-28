@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.022 · 28.12.2026
+Pašreizējā versija: v.3.023 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
+»@help Jauna palīdzība|Pa visu ekrānu, ar cilni “Sāciet šeit” un pogām “Parādi”, kas atver pamācību īstajā solī.
 »@log Brīdinājumi pa vietām|Žurnāls rāda, vai vietas apgabalam bija brīdinājums, vai nesakrīt nosaukumi.
 »@parcel Dalīšana pa visu ekrānu|Izvēlieties virzienu, daļu skaitu un platības; pārvietojiet vai ierakstiet punktus un izvēlieties kultūru.
 »@map Koordinātas|Lasāmas, rediģējamas un eksportējamas (CSV, KML) valsts sistēmā; Rumānijā Stereo 70 ar RomGEO datiem.

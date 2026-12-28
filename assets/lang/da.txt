@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Under skitsen vælger du for hver del afgrøden nu og den næste. En del kan slettes: du deler det frigjorte areal eller hele marken igen; historikken bliver hos marken. Gem bevarer delingen.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Redigér punkterne: skriv tallene for hvert hjørne, tilføj eller slet et punkt. Du advares, hvis tallene ser ombyttede ud, eller et punkt falder langt fra marken. Gem lægger omridset der.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70-koordinater: det officielle net, brugt uændret.
+Start here	Start her
+Learn on screen	Lær på skærmen
+The screen, the settings, the widgets.	Skærmen, indstillingerne, widgets.
+Parcels, spraying, statistics.	Marker, sprøjtning, statistik.
+For emergencies only.	Kun til nødsituationer.
+A simulation with made-up data. Nothing is saved.	En simulation med opdigtede data. Intet gemmes.
+What do you want to do?	Hvad vil du gøre?
+Open the list of towns and search for it.	Åbn listen over byer og søg efter den.
+How do I add a town?	Hvordan tilføjer jeg en by?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Knappen med huse åbner listen. Luppen åbner kortet med søgning: skriv navnet og tryk Tilføj.
+Turn Notifications on in the settings.	Slå Notifikationer til i indstillingerne.
+How do I get warnings?	Hvordan får jeg advarsler?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Advarsler og adfærd › Notifikationer. Skal de også komme med appen lukket, så giv tilladelserne: ⚙︎ › Tilladelser.
+Hold the phone's home screen and choose Widgets.	Hold på startskærmen og vælg Widgets.
+How do I put the widget on the screen?	Hvordan sætter jeg widgetten på skærmen?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Hold på startskærmen › Widgets › Meteo Alarm. Træk den, hvor du vil; træk i kanterne for at ændre layoutet.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Slå Landmandstilstand til, og tryk ＋ på siden Marker.
+How do I add a parcel?	Hvordan tilføjer jeg en mark?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Marker, derefter ＋. Sæt nålen på marken og tryk Gem. Vælg så afgrøde og sådato.
+Open the parcel and choose Treatment.	Åbn marken og vælg Behandling.
+How do I record a spraying?	Hvordan noterer jeg en sprøjtning?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	I markens statistik, under Registrér, tryk Behandling: middel, type og dosis.
+Check the internet, then pull the page down.	Tjek internettet, og træk så siden ned.
+What if it does not update?	Hvad hvis det ikke opdateres?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Opdateres det stadig ikke: ⚙︎ › Tilladelser › Kør i baggrunden › Tillad. Se så efter en ny version: ⚙︎ › Opdater.
+Miles and °F for towns in the US.	Miles og °F for byer i USA.
+Official US warnings, coloured by how serious they are.	Officielle amerikanske advarsler, farvet efter alvor.
+The clock shows the town's own time.	Uret viser byens egen tid.
+The weather now is on top. Slide the page up to see more.	Vejret nu står øverst. Skub siden op for mere.
+Towns, location, brightness and theme.	Byer, placering, lysstyrke og tema.
+A tap on it downloads the weather again.	Et tryk henter vejret igen.
+The next days, with their weather.	De næste dage med deres vejr.
+Sun, UV, wind and more. A tap explains a box.	Sol, UV, vind og mere. Et tryk forklarer et felt.
+The two best daylight hours to go out.	De to bedste lyse timer til at gå ud.
+A tap shows the rain hour by hour.	Et tryk viser regnen time for time.
+Slide a row with your finger to see the rest.	Skub en række med fingeren for at se resten.
+Pull the page down to refresh the weather.	Træk siden ned for at opdatere vejret.
+A round button shows its name when tapped.	En rund knap viser sit navn, når du trykker.
+The icons move for a few seconds, then stay still.	Ikonerne bevæger sig kort og står så stille.
+It points where the wind is blowing.	Den peger derhen, hvor vinden blæser.
+Shows if you have Wi-Fi or mobile data.	Viser om du har Wi-Fi eller mobildata.
+The clock and the date sit next to the camera.	Ur og dato står ved siden af kameraet.
+The Aa button makes the text larger or smaller.	Knappen Aa gør teksten større eller mindre.
+With the screen off, the app closes by itself.	Med slukket skærm lukker appen sig selv.
+The button with houses opens your towns.	Knappen med huse åbner dine byer.
+Add, order, rename or delete your towns.	Tilføj, sortér, omdøb eller slet dine byer.
+Choose the country, then write the town's name.	Vælg land, og skriv byens navn.
+Keep a town's map on the phone, for when there is no internet.	Gem en bys kort på telefonen, til når der ikke er internet.
+Your own towns stay until you delete them.	Dine egne byer bliver, til du sletter dem.
+Download a country's towns before a trip.	Hent et lands byer før en rejse.
+The same towns, also at the top of the settings.	De samme byer, også øverst i indstillingerne.
+Slide sideways to go to the next town.	Stryg til siden for næste by.
+It looks for your position once.	Finder din position én gang.
+When on, the weather follows you.	Når den er slået til, følger vejret dig.
+The same switch, in the settings.	Samme kontakt, i indstillingerne.
+One tab for your town and one for each parcel.	En fane til din by og en til hver mark.
+A map with clouds, temperatures or rain.	Et kort med skyer, temperaturer eller regn.
+Move it with one finger, zoom with two.	Flyt med én finger, zoom med to.
+The other maps work the same way.	De andre kort virker på samme måde.
+The warnings are under the town. A tap shows details.	Advarslerne står under byen. Et tryk viser detaljer.
+Blue boxes about frost, fog or wind. They are not official.	Blå felter om frost, tåge eller vind. De er ikke officielle.
+It appears when there was an earthquake in the last day.	Vises, når der har været jordskælv det sidste døgn.
+On a day with an earthquake, it opens the list.	På en dag med jordskælv åbner det listen.
+The list stays saved, even without internet.	Listen bliver gemt, også uden internet.
+A tap on an earthquake shows the map and details.	Tryk på et jordskælv for kort og detaljer.
+Recent earthquakes around you, with notifications.	Nye jordskælv omkring dig, med notifikationer.
+Notifications about tornado warnings for your town.	Notifikationer om tornadoadvarsler for din by.
+Rain, snow, warnings and earthquakes, on your phone.	Regn, sne, advarsler og jordskælv på din telefon.
+A quiet notice in the morning, with the day's weather.	En stille besked om morgenen med dagens vejr.
+The permissions the app needs, on one page.	Appens tilladelser samlet på én side.
+A help for emergencies: your position and the way back.	Hjælp i nødsituationer: din position og vejen tilbage.
+A large compass with the nearest towns.	Et stort kompas med de nærmeste byer.
+It adds parcels and farm data. Turn it on in the settings.	Tilføjer marker og bedriftsdata. Slå til i indstillingerne.
+It says if this is a good time to spray.	Siger om det er et godt tidspunkt at sprøjte.
+The weather, soil and risks of one parcel.	Vejr, jord og risici for én mark.
+A tap shows the hour's details.	Et tryk viser timens detaljer.
+An estimate of the water held in the soil.	Et skøn over vandet i jorden.
+Spraying, water, storms and degree days.	Sprøjtning, vand, uvejr og graddage.
+Extra official data for US towns.	Ekstra officielle data for byer i USA.
+All your parcels. ＋ adds a new one.	Alle dine marker. ＋ tilføjer en ny.
+The crop, its stage and what you did on the field.	Afgrøden, dens stadie og dit arbejde på marken.
+One parcel with up to four crops.	Én mark med op til fire afgrøder.
+When the crop is ripe, the app asks you.	Når afgrøden er moden, spørger appen dig.
+Your parcels on the map: add, edit, delete.	Dine marker på kortet: tilføj, ret, slet.
+Choose satellite or map and one weather layer.	Vælg satellit eller kort og ét vejrlag.
+A deleted parcel can be brought back for 15 days.	En slettet mark kan hentes tilbage i 15 dage.
+Small windows with explanations. X closes them.	Små vinduer med forklaringer. X lukker dem.
+A picture of the slopes around the parcel.	Et billede af skråningerne omkring marken.
+Shows how long a distance on the map is.	Viser hvor lang en afstand på kortet er.
+Draw the parcel's outline and split it.	Tegn markens omrids og del den.
+The blue dot shows where you are.	Den blå prik viser, hvor du er.
+Charts for each parcel, on four tabs.	Grafer for hver mark i fire faner.
+The bell on a parcel turns its notices on.	Klokken på en mark slår dens beskeder til.
+Notices about disease risk and the wait before harvest.	Beskeder om sygdomsrisiko og ventetid før høst.
+The soil data are estimates, not measurements.	Jorddata er skøn, ikke målinger.
+Choose the colours of the app.	Vælg appens farver.
+Choose how the weather icons look.	Vælg vejrikonernes udseende.
+New farm functions, still being worked on.	Nye bedriftsfunktioner, stadig under arbejde.
+Switches between light and dark.	Skifter mellem lyst og mørkt.
+The theme follows the light around you.	Temaet følger lyset omkring dig.
+A bar that makes the screen brighter or dimmer.	En bjælke, der gør skærmen lysere eller mørkere.
+Slide up or down on the left edge for brightness.	Stryg op eller ned i venstre kant for lysstyrke.
+Choose the language of the app.	Vælg appens sprog.
+°C or °F, 12-hour or 24-hour clock.	°C eller °F, 12- eller 24-timers ur.
+A dim clock while the phone charges at night.	Et dæmpet ur, mens telefonen lader om natten.
+The screen does not turn off while the app is open.	Skærmen slukker ikke, mens appen er åben.
+The weather on your phone's home screen.	Vejret på telefonens startskærm.
+The temperature and the next days or hours.	Temperaturen og de næste dage eller timer.
+Coloured lines show the warnings.	Farvede linjer viser advarslerne.
+Choose the town, the background and the colours.	Vælg by, baggrund og farver.
+The widget follows you or stays on one town.	Widgetten følger dig eller bliver ved én by.
+Each setting opens in its place.	Hver indstilling åbner på sin plads.
+One colour for all your widgets.	Én farve til alle dine widgets.
+Snow, rain or sun drawn on the widget.	Sne, regn eller sol tegnet på widgetten.
+Choose what a tap on the widget does.	Vælg hvad et tryk på widgetten gør.
+The weather updates by itself, more rarely at night.	Vejret opdateres selv, sjældnere om natten.
+⚙︎ opens the settings.	⚙︎ åbner indstillingerne.
+A short tour with made-up data.	En kort rundtur med opdigtede data.
+It explains the screen you are on.	Forklarer den skærm, du er på.
+The bar at the bottom of the settings.	Bjælken nederst i indstillingerne.
+Location, notifications and running in the background.	Placering, notifikationer og kørsel i baggrunden.
+Save your data or move it to another phone.	Gem dine data eller flyt dem til en anden telefon.
+A record of what the app did, for reporting problems.	En log over appen til fejlmeldinger.
+The page you are reading, with search.	Siden du læser, med søgning.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Hjælpen fylder skærmen; tilbagepilen lukker den. Første fane, Start her, har gennemgangene og de oftest stillede spørgsmål. "Vis mig" åbner gennemgangen ved det rette trin og bringer dig tilbage. Søg: skriv 2 bogstaver eller mere.
+Send the download link to someone.	Send downloadlinket til nogen.
+About the app and what is new.	Om appen og nyhederne.
+See if there is a new version.	Se om der er en ny version.
+The steps to install a new version.	Trinene til at installere en ny version.
+Choose how new versions are downloaded.	Vælg hvordan nye versioner hentes.
+On Samsung, this can stop the installing.	På Samsung kan dette stoppe installationen.
+The app checks the file before installing it.	Appen tjekker filen før installation.
+Try again or use the browser.	Prøv igen eller brug browseren.
+Less ▴	Mindre ▴
+Details ▾	Detaljer ▾
+Read	Læs
+Start	Start
+Show me	Vis mig
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Hjælp. Begynd med første fane, Start her: gennemgangene og de oftest stillede spørgsmål. "Vis mig" åbner det rette trin og bringer dig tilbage.

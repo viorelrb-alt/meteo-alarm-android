@@ -3094,3 +3094,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Под схемой выберите для каждой части нынешнюю и следующую культуру. Часть можно удалить: освободившуюся площадь или весь участок делите заново; история остаётся у участка. «Сохранить» сохраняет разделение.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Изменить точки: введите числа каждого угла, добавьте или удалите точку. Вас предупредят, если числа похожи на переставленные или точка далеко от участка. «Сохранить» переносит туда контур.
 Stereo 70 coordinates: the official grid, used unchanged.	Координаты Stereo 70: официальная сетка, использована без изменений.
+Start here	Начните здесь
+Learn on screen	Учитесь на экране
+The screen, the settings, the widgets.	Экран, настройки, виджеты.
+Parcels, spraying, statistics.	Участки, опрыскивание, статистика.
+For emergencies only.	Только для экстренных случаев.
+A simulation with made-up data. Nothing is saved.	Симуляция с выдуманными данными. Ничего не сохраняется.
+What do you want to do?	Что вы хотите сделать?
+Open the list of towns and search for it.	Откройте список населённых пунктов и найдите его.
+How do I add a town?	Как добавить населённый пункт?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Кнопка с домиками открывает список. Лупа открывает карту с поиском: введите название и нажмите «Добавить».
+Turn Notifications on in the settings.	Включите «Уведомл.» в настройках.
+How do I get warnings?	Как получать оповещения?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Оповещения и поведение › Уведомл. Чтобы они приходили и при закрытом приложении, дайте разрешения: ⚙︎ › Разрешения.
+Hold the phone's home screen and choose Widgets.	Удерживайте главный экран и выберите «Виджеты».
+How do I put the widget on the screen?	Как поставить виджет на экран?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Удерживайте главный экран › Виджеты › Meteo Alarm. Перетащите куда нужно; потяните края, чтобы сменить вид.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Включите «Режим фермера» и нажмите ＋ на странице «Участки».
+How do I add a parcel?	Как добавить участок?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Участки, затем ＋. Поставьте метку на поле и нажмите «Сохранить». Затем выберите культуру и дату сева.
+Open the parcel and choose Treatment.	Откройте участок и выберите «Обраб.».
+How do I record a spraying?	Как записать обработку?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	В статистике участка в разделе «Записать» нажмите «Обраб.»: препарат, тип и доза.
+Check the internet, then pull the page down.	Проверьте интернет и потяните страницу вниз.
+What if it does not update?	Что, если не обновляется?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Если всё ещё не обновляется: ⚙︎ › Разрешения › Работа в фоне › Разрешить. Затем поищите новую версию: ⚙︎ › Обновить.
+Miles and °F for towns in the US.	Мили и °F для пунктов в США.
+Official US warnings, coloured by how serious they are.	Официальные предупреждения США, цвет по серьёзности.
+The clock shows the town's own time.	Часы показывают местное время пункта.
+The weather now is on top. Slide the page up to see more.	Погода сейчас наверху. Сдвиньте вверх, чтобы увидеть больше.
+Towns, location, brightness and theme.	Пункты, местоположение, яркость и тема.
+A tap on it downloads the weather again.	Касание загружает погоду заново.
+The next days, with their weather.	Следующие дни и их погода.
+Sun, UV, wind and more. A tap explains a box.	Солнце, УФ, ветер и другое. Касание объясняет поле.
+The two best daylight hours to go out.	Два лучших светлых часа для прогулки.
+A tap shows the rain hour by hour.	Касание показывает дождь по часам.
+Slide a row with your finger to see the rest.	Проведите по ряду пальцем, чтобы увидеть остальное.
+Pull the page down to refresh the weather.	Потяните страницу вниз, чтобы обновить погоду.
+A round button shows its name when tapped.	Круглая кнопка при касании показывает название.
+The icons move for a few seconds, then stay still.	Значки немного двигаются, потом замирают.
+It points where the wind is blowing.	Показывает, куда дует ветер.
+Shows if you have Wi-Fi or mobile data.	Показывает, есть ли Wi-Fi или мобильные данные.
+The clock and the date sit next to the camera.	Часы и дата рядом с камерой.
+The Aa button makes the text larger or smaller.	Кнопка Aa увеличивает или уменьшает текст.
+With the screen off, the app closes by itself.	При выключенном экране приложение закрывается само.
+The button with houses opens your towns.	Кнопка с домиками открывает ваши пункты.
+Add, order, rename or delete your towns.	Добавляйте, упорядочивайте, переименуйте или удаляйте.
+Choose the country, then write the town's name.	Выберите страну и введите название пункта.
+Keep a town's map on the phone, for when there is no internet.	Храните карту пункта в телефоне на случай без интернета.
+Your own towns stay until you delete them.	Ваши пункты остаются, пока вы их не удалите.
+Download a country's towns before a trip.	Скачайте пункты страны перед поездкой.
+The same towns, also at the top of the settings.	Те же пункты и вверху настроек.
+Slide sideways to go to the next town.	Смахните вбок к следующему пункту.
+It looks for your position once.	Один раз ищет ваше положение.
+When on, the weather follows you.	Когда включено, погода следует за вами.
+The same switch, in the settings.	Тот же переключатель в настройках.
+One tab for your town and one for each parcel.	Вкладка для пункта и по одной на участок.
+A map with clouds, temperatures or rain.	Карта с облаками, температурой или дождём.
+Move it with one finger, zoom with two.	Двигайте одним пальцем, масштабируйте двумя.
+The other maps work the same way.	Другие карты работают так же.
+The warnings are under the town. A tap shows details.	Предупреждения под названием пункта. Коснитесь для подробностей.
+Blue boxes about frost, fog or wind. They are not official.	Синие поля о заморозках, тумане, ветре. Неофициальные.
+It appears when there was an earthquake in the last day.	Появляется, если за сутки было землетрясение.
+On a day with an earthquake, it opens the list.	В день с землетрясением открывает список.
+The list stays saved, even without internet.	Список сохраняется даже без интернета.
+A tap on an earthquake shows the map and details.	Касание землетрясения показывает карту и детали.
+Recent earthquakes around you, with notifications.	Недавние землетрясения рядом, с уведомлениями.
+Notifications about tornado warnings for your town.	Уведомления о торнадо для вашего пункта.
+Rain, snow, warnings and earthquakes, on your phone.	Дождь, снег, предупреждения и землетрясения в телефоне.
+A quiet notice in the morning, with the day's weather.	Тихое утреннее сообщение с погодой на день.
+The permissions the app needs, on one page.	Разрешения приложения на одной странице.
+A help for emergencies: your position and the way back.	Помощь в экстренном случае: ваше положение и путь назад.
+A large compass with the nearest towns.	Большой компас с ближайшими пунктами.
+It adds parcels and farm data. Turn it on in the settings.	Добавляет участки и данные хозяйства. Включается в настройках.
+It says if this is a good time to spray.	Подсказывает, подходит ли время для опрыскивания.
+The weather, soil and risks of one parcel.	Погода, почва и риски одного участка.
+A tap shows the hour's details.	Касание показывает подробности часа.
+An estimate of the water held in the soil.	Оценка воды, удерживаемой почвой.
+Spraying, water, storms and degree days.	Опрыскивание, вода, грозы и суммы температур.
+Extra official data for US towns.	Дополнительные официальные данные для США.
+All your parcels. ＋ adds a new one.	Все ваши участки. ＋ добавляет новый.
+The crop, its stage and what you did on the field.	Культура, её фаза и работы на поле.
+One parcel with up to four crops.	Один участок с четырьмя культурами максимум.
+When the crop is ripe, the app asks you.	Когда культура созреет, приложение спросит.
+Your parcels on the map: add, edit, delete.	Участки на карте: добавить, изменить, удалить.
+Choose satellite or map and one weather layer.	Выберите спутник или карту и слой погоды.
+A deleted parcel can be brought back for 15 days.	Удалённый участок можно вернуть 15 дней.
+Small windows with explanations. X closes them.	Небольшие окна с пояснениями. X закрывает.
+A picture of the slopes around the parcel.	Картина склонов вокруг участка.
+Shows how long a distance on the map is.	Показывает длину расстояния на карте.
+Draw the parcel's outline and split it.	Нарисуйте контур участка и разделите его.
+The blue dot shows where you are.	Синяя точка показывает, где вы.
+Charts for each parcel, on four tabs.	Графики по участкам на четырёх вкладках.
+The bell on a parcel turns its notices on.	Колокольчик участка включает его уведомления.
+Notices about disease risk and the wait before harvest.	О риске болезней и сроке ожидания до уборки.
+The soil data are estimates, not measurements.	Данные о почве — оценки, а не измерения.
+Choose the colours of the app.	Выберите цвета приложения.
+Choose how the weather icons look.	Выберите вид значков погоды.
+New farm functions, still being worked on.	Новые функции для фермы, ещё в разработке.
+Switches between light and dark.	Переключает светлую и тёмную.
+The theme follows the light around you.	Тема следует за освещением вокруг.
+A bar that makes the screen brighter or dimmer.	Полоса, делающая экран светлее или темнее.
+Slide up or down on the left edge for brightness.	Яркость: проведите вверх или вниз по левому краю.
+Choose the language of the app.	Выберите язык приложения.
+°C or °F, 12-hour or 24-hour clock.	°C или °F, 12- или 24-часовые часы.
+A dim clock while the phone charges at night.	Приглушённые часы при ночной зарядке.
+The screen does not turn off while the app is open.	Экран не гаснет, пока приложение открыто.
+The weather on your phone's home screen.	Погода на главном экране телефона.
+The temperature and the next days or hours.	Температура и следующие дни или часы.
+Coloured lines show the warnings.	Цветные линии показывают предупреждения.
+Choose the town, the background and the colours.	Выберите пункт, фон и цвета.
+The widget follows you or stays on one town.	Виджет следует за вами или остаётся на одном пункте.
+Each setting opens in its place.	Каждая настройка открывается на своём месте.
+One colour for all your widgets.	Один цвет для всех виджетов.
+Snow, rain or sun drawn on the widget.	Снег, дождь или солнце, нарисованные на виджете.
+Choose what a tap on the widget does.	Выберите действие по касанию виджета.
+The weather updates by itself, more rarely at night.	Погода обновляется сама, ночью реже.
+⚙︎ opens the settings.	⚙︎ открывает настройки.
+A short tour with made-up data.	Короткий тур с выдуманными данными.
+It explains the screen you are on.	Объясняет экран, на котором вы находитесь.
+The bar at the bottom of the settings.	Панель внизу настроек.
+Location, notifications and running in the background.	Местоположение, уведомления и работа в фоне.
+Save your data or move it to another phone.	Сохраните данные или перенесите на другой телефон.
+A record of what the app did, for reporting problems.	Журнал приложения для сообщений о проблемах.
+The page you are reading, with search.	Страница, которую вы читаете, с поиском.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Справка занимает весь экран; стрелка назад закрывает её. На первой вкладке, «Начните здесь», уроки и частые вопросы. «Покажи» открывает урок на нужном шаге и возвращает сюда. Поиск: введите от 2 букв.
+Send the download link to someone.	Отправьте кому-нибудь ссылку на скачивание.
+About the app and what is new.	О приложении и что нового.
+See if there is a new version.	Проверьте, есть ли новая версия.
+The steps to install a new version.	Шаги установки новой версии.
+Choose how new versions are downloaded.	Выберите способ загрузки новых версий.
+On Samsung, this can stop the installing.	На Samsung это может помешать установке.
+The app checks the file before installing it.	Приложение проверяет файл перед установкой.
+Try again or use the browser.	Повторите или используйте браузер.
+Less ▴	Меньше ▴
+Details ▾	Подробнее ▾
+Read	Читать
+Start	Начать
+Show me	Покажи
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Справка. Начните с первой вкладки, «Начните здесь»: уроки и частые вопросы. «Покажи» открывает нужный шаг и возвращает назад.

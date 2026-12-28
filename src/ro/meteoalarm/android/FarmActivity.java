@@ -403,7 +403,7 @@ public final class FarmActivity extends Activity {
 				finish();
 			}
 		});
-		demo.start();
+		demo.start(getIntent().getStringExtra("tourAt"));
 	}
 
 	/** v2.352: the whole tutorial (⚙︎ › Tutorial): a step-by-step simulation on drawings of the screens; nothing is read or saved. */

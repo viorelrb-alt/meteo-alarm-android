@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Κάτω από το σκίτσο διαλέξτε για κάθε μέρος την καλλιέργεια τώρα και την επόμενη. Ένα μέρος μπορεί να διαγραφεί: διαιρείτε ξανά την ελεύθερη έκταση ή όλο το αγροτεμάχιο· το ιστορικό μένει στο αγροτεμάχιο. Η Αποθήκευση κρατά τη διαίρεση.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Επεξεργασία σημείων: γράψτε τους αριθμούς κάθε γωνίας, προσθέστε ή διαγράψτε σημείο. Προειδοποιείστε αν οι δύο αριθμοί φαίνονται ανεστραμμένοι ή ένα σημείο πέφτει μακριά. Η Αποθήκευση βάζει εκεί το περίγραμμα.
 Stereo 70 coordinates: the official grid, used unchanged.	Συντεταγμένες Stereo 70: το επίσημο πλέγμα, χωρίς αλλαγές.
+Start here	Ξεκινήστε εδώ
+Learn on screen	Μάθετε στην οθόνη
+The screen, the settings, the widgets.	Η οθόνη, οι ρυθμίσεις, τα widget.
+Parcels, spraying, statistics.	Αγροτεμάχια, ψεκασμοί, στατιστικά.
+For emergencies only.	Μόνο για έκτακτη ανάγκη.
+A simulation with made-up data. Nothing is saved.	Προσομοίωση με φανταστικά δεδομένα. Τίποτα δεν αποθηκεύεται.
+What do you want to do?	Τι θέλετε να κάνετε;
+Open the list of towns and search for it.	Ανοίξτε τη λίστα τοποθεσιών και αναζητήστε την.
+How do I add a town?	Πώς προσθέτω τοποθεσία;
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	Το κουμπί με τα σπίτια ανοίγει τη λίστα. Ο φακός ανοίγει τον χάρτη με αναζήτηση: γράψτε το όνομα και πατήστε Προσθήκη.
+Turn Notifications on in the settings.	Ενεργοποιήστε τις Ειδοποιήσεις στις ρυθμίσεις.
+How do I get warnings?	Πώς λαμβάνω ειδοποιήσεις;
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Ειδοποιήσεις και συμπεριφορά › Ειδοποιήσεις. Για να έρχονται και με κλειστή εφαρμογή, δώστε τις άδειες: ⚙︎ › Άδειες.
+Hold the phone's home screen and choose Widgets.	Κρατήστε πατημένη την αρχική οθόνη και επιλέξτε Widget.
+How do I put the widget on the screen?	Πώς βάζω το widget στην οθόνη;
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Κρατήστε την αρχική οθόνη › Widget › Meteo Alarm. Σύρετέ το όπου θέλετε· σύρετε τις άκρες για άλλη διάταξη.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Ενεργοποιήστε τη Λειτουργία αγρότη και πατήστε ＋ στη σελίδα Αγροτεμ.
+How do I add a parcel?	Πώς προσθέτω αγροτεμάχιο;
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Αγροτεμ., μετά ＋. Βάλτε την πινέζα στο χωράφι και πατήστε Αποθ/ση. Μετά διαλέξτε καλλιέργεια και ημερομηνία σποράς.
+Open the parcel and choose Treatment.	Ανοίξτε το αγροτεμάχιο και επιλέξτε Επέμβαση.
+How do I record a spraying?	Πώς καταγράφω έναν ψεκασμό;
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	Στα στατιστικά του αγροτεμαχίου, στην Καταγραφή, πατήστε Επέμβαση: σκεύασμα, τύπος και δόση.
+Check the internet, then pull the page down.	Ελέγξτε το διαδίκτυο και τραβήξτε τη σελίδα κάτω.
+What if it does not update?	Αν δεν ενημερώνεται;
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Αν πάλι δεν ενημερώνεται: ⚙︎ › Άδειες › Εκτέλεση στο παρασκήνιο › Επιτρέπεται. Μετά αναζητήστε νέα έκδοση: ⚙︎ › Ενημέρωση.
+Miles and °F for towns in the US.	Μίλια και °F για τοποθεσίες των ΗΠΑ.
+Official US warnings, coloured by how serious they are.	Επίσημες προειδοποιήσεις ΗΠΑ, με χρώμα ανά σοβαρότητα.
+The clock shows the town's own time.	Το ρολόι δείχνει την ώρα της τοποθεσίας.
+The weather now is on top. Slide the page up to see more.	Ο τωρινός καιρός είναι πάνω. Σύρετε πάνω για περισσότερα.
+Towns, location, brightness and theme.	Τοποθεσίες, θέση, φωτεινότητα και θέμα.
+A tap on it downloads the weather again.	Ένα άγγιγμα κατεβάζει ξανά τον καιρό.
+The next days, with their weather.	Οι επόμενες ημέρες με τον καιρό τους.
+Sun, UV, wind and more. A tap explains a box.	Ήλιος, UV, άνεμος και άλλα. Άγγιγμα για εξήγηση.
+The two best daylight hours to go out.	Οι δύο καλύτερες ώρες με φως για έξοδο.
+A tap shows the rain hour by hour.	Ένα άγγιγμα δείχνει τη βροχή ανά ώρα.
+Slide a row with your finger to see the rest.	Σύρετε μια σειρά για να δείτε τα υπόλοιπα.
+Pull the page down to refresh the weather.	Τραβήξτε τη σελίδα κάτω για ανανέωση του καιρού.
+A round button shows its name when tapped.	Το στρογγυλό κουμπί δείχνει το όνομά του στο άγγιγμα.
+The icons move for a few seconds, then stay still.	Τα εικονίδια κινούνται λίγο και μετά σταματούν.
+It points where the wind is blowing.	Δείχνει προς τα πού φυσά ο άνεμος.
+Shows if you have Wi-Fi or mobile data.	Δείχνει αν έχετε Wi-Fi ή δεδομένα κινητού.
+The clock and the date sit next to the camera.	Ρολόι και ημερομηνία δίπλα στην κάμερα.
+The Aa button makes the text larger or smaller.	Το κουμπί Aa μεγαλώνει ή μικραίνει το κείμενο.
+With the screen off, the app closes by itself.	Με σβηστή οθόνη η εφαρμογή κλείνει μόνη της.
+The button with houses opens your towns.	Το κουμπί με τα σπίτια ανοίγει τις τοποθεσίες σας.
+Add, order, rename or delete your towns.	Προσθέστε, ταξινομήστε, μετονομάστε ή διαγράψτε.
+Choose the country, then write the town's name.	Επιλέξτε χώρα και γράψτε το όνομα.
+Keep a town's map on the phone, for when there is no internet.	Κρατήστε τον χάρτη μιας τοποθεσίας για χωρίς διαδίκτυο.
+Your own towns stay until you delete them.	Οι τοποθεσίες σας μένουν ώσπου να τις διαγράψετε.
+Download a country's towns before a trip.	Κατεβάστε τις τοποθεσίες μιας χώρας πριν από ταξίδι.
+The same towns, also at the top of the settings.	Οι ίδιες τοποθεσίες και πάνω στις ρυθμίσεις.
+Slide sideways to go to the next town.	Σύρετε πλάγια για την επόμενη τοποθεσία.
+It looks for your position once.	Ψάχνει τη θέση σας μία φορά.
+When on, the weather follows you.	Όταν είναι ενεργό, ο καιρός σας ακολουθεί.
+The same switch, in the settings.	Ο ίδιος διακόπτης, στις ρυθμίσεις.
+One tab for your town and one for each parcel.	Καρτέλα για την τοποθεσία και μία ανά αγροτεμάχιο.
+A map with clouds, temperatures or rain.	Χάρτης με σύννεφα, θερμοκρασίες ή βροχή.
+Move it with one finger, zoom with two.	Μετακίνηση με ένα δάχτυλο, ζουμ με δύο.
+The other maps work the same way.	Οι άλλοι χάρτες λειτουργούν το ίδιο.
+The warnings are under the town. A tap shows details.	Οι προειδοποιήσεις είναι κάτω από την τοποθεσία. Άγγιγμα για λεπτομέρειες.
+Blue boxes about frost, fog or wind. They are not official.	Μπλε πλαίσια για παγετό, ομίχλη ή άνεμο. Δεν είναι επίσημα.
+It appears when there was an earthquake in the last day.	Εμφανίζεται αν έγινε σεισμός την τελευταία ημέρα.
+On a day with an earthquake, it opens the list.	Σε ημέρα με σεισμό ανοίγει τη λίστα.
+The list stays saved, even without internet.	Η λίστα μένει αποθηκευμένη και χωρίς διαδίκτυο.
+A tap on an earthquake shows the map and details.	Άγγιγμα σε σεισμό δείχνει χάρτη και λεπτομέρειες.
+Recent earthquakes around you, with notifications.	Πρόσφατοι σεισμοί γύρω σας, με ειδοποιήσεις.
+Notifications about tornado warnings for your town.	Ειδοποιήσεις για ανεμοστρόβιλο στην τοποθεσία σας.
+Rain, snow, warnings and earthquakes, on your phone.	Βροχή, χιόνι, προειδοποιήσεις και σεισμοί στο κινητό.
+A quiet notice in the morning, with the day's weather.	Αθόρυβη πρωινή ειδοποίηση με τον καιρό της ημέρας.
+The permissions the app needs, on one page.	Οι άδειες της εφαρμογής σε μία σελίδα.
+A help for emergencies: your position and the way back.	Βοήθεια σε ανάγκη: η θέση σας και ο δρόμος πίσω.
+A large compass with the nearest towns.	Μεγάλη πυξίδα με τις κοντινότερες τοποθεσίες.
+It adds parcels and farm data. Turn it on in the settings.	Προσθέτει αγροτεμάχια και δεδομένα. Ενεργοποιείται στις ρυθμίσεις.
+It says if this is a good time to spray.	Λέει αν είναι καλή στιγμή για ψεκασμό.
+The weather, soil and risks of one parcel.	Καιρός, έδαφος και κίνδυνοι ενός αγροτεμαχίου.
+A tap shows the hour's details.	Ένα άγγιγμα δείχνει τις λεπτομέρειες της ώρας.
+An estimate of the water held in the soil.	Εκτίμηση του νερού στο έδαφος.
+Spraying, water, storms and degree days.	Ψεκασμοί, νερό, καταιγίδες και βαθμοημέρες.
+Extra official data for US towns.	Επιπλέον επίσημα δεδομένα για τις ΗΠΑ.
+All your parcels. ＋ adds a new one.	Όλα τα αγροτεμάχια. Το ＋ προσθέτει νέο.
+The crop, its stage and what you did on the field.	Η καλλιέργεια, το στάδιο και οι εργασίες σας.
+One parcel with up to four crops.	Ένα αγροτεμάχιο με έως τέσσερις καλλιέργειες.
+When the crop is ripe, the app asks you.	Όταν ωριμάσει η καλλιέργεια, η εφαρμογή ρωτά.
+Your parcels on the map: add, edit, delete.	Αγροτεμάχια στον χάρτη: προσθήκη, αλλαγή, διαγραφή.
+Choose satellite or map and one weather layer.	Δορυφόρος ή χάρτης και ένα επίπεδο καιρού.
+A deleted parcel can be brought back for 15 days.	Διαγραμμένο αγροτεμάχιο επανέρχεται για 15 ημέρες.
+Small windows with explanations. X closes them.	Μικρά παράθυρα με εξηγήσεις. Το X τα κλείνει.
+A picture of the slopes around the parcel.	Εικόνα των κλίσεων γύρω από το αγροτεμάχιο.
+Shows how long a distance on the map is.	Δείχνει το μήκος μιας απόστασης στον χάρτη.
+Draw the parcel's outline and split it.	Σχεδιάστε το περίγραμμα και χωρίστε το.
+The blue dot shows where you are.	Η μπλε κουκκίδα δείχνει πού είστε.
+Charts for each parcel, on four tabs.	Γραφήματα ανά αγροτεμάχιο σε τέσσερις καρτέλες.
+The bell on a parcel turns its notices on.	Το κουδούνι ανοίγει τις ειδοποιήσεις του.
+Notices about disease risk and the wait before harvest.	Για κίνδυνο ασθενειών και αναμονή πριν τη συγκομιδή.
+The soil data are estimates, not measurements.	Τα δεδομένα εδάφους είναι εκτιμήσεις, όχι μετρήσεις.
+Choose the colours of the app.	Διαλέξτε τα χρώματα της εφαρμογής.
+Choose how the weather icons look.	Διαλέξτε την όψη των εικονιδίων καιρού.
+New farm functions, still being worked on.	Νέες αγροτικές λειτουργίες, ακόμα υπό κατασκευή.
+Switches between light and dark.	Εναλλαγή φωτεινού και σκούρου.
+The theme follows the light around you.	Το θέμα ακολουθεί το φως γύρω σας.
+A bar that makes the screen brighter or dimmer.	Μπάρα που φωτίζει ή σκουραίνει την οθόνη.
+Slide up or down on the left edge for brightness.	Φωτεινότητα: σύρετε πάνω ή κάτω στην αριστερή άκρη.
+Choose the language of the app.	Διαλέξτε τη γλώσσα της εφαρμογής.
+°C or °F, 12-hour or 24-hour clock.	°C ή °F, ρολόι 12 ή 24 ωρών.
+A dim clock while the phone charges at night.	Χαμηλό ρολόι όσο φορτίζει τη νύχτα.
+The screen does not turn off while the app is open.	Η οθόνη δεν σβήνει όσο η εφαρμογή είναι ανοιχτή.
+The weather on your phone's home screen.	Ο καιρός στην αρχική οθόνη του κινητού.
+The temperature and the next days or hours.	Θερμοκρασία και οι επόμενες ημέρες ή ώρες.
+Coloured lines show the warnings.	Χρωματιστές γραμμές δείχνουν τις προειδοποιήσεις.
+Choose the town, the background and the colours.	Διαλέξτε τοποθεσία, φόντο και χρώματα.
+The widget follows you or stays on one town.	Το widget σας ακολουθεί ή μένει σε μία τοποθεσία.
+Each setting opens in its place.	Κάθε ρύθμιση ανοίγει στη θέση της.
+One colour for all your widgets.	Ένα χρώμα για όλα τα widget.
+Snow, rain or sun drawn on the widget.	Χιόνι, βροχή ή ήλιος σχεδιασμένα στο widget.
+Choose what a tap on the widget does.	Διαλέξτε τι κάνει το άγγιγμα στο widget.
+The weather updates by itself, more rarely at night.	Ο καιρός ανανεώνεται μόνος, τη νύχτα πιο αραιά.
+⚙︎ opens the settings.	Το ⚙︎ ανοίγει τις ρυθμίσεις.
+A short tour with made-up data.	Σύντομη περιήγηση με φανταστικά δεδομένα.
+It explains the screen you are on.	Εξηγεί την οθόνη όπου βρίσκεστε.
+The bar at the bottom of the settings.	Η μπάρα στο κάτω μέρος των ρυθμίσεων.
+Location, notifications and running in the background.	Τοποθεσία, ειδοποιήσεις και εκτέλεση στο παρασκήνιο.
+Save your data or move it to another phone.	Αποθηκεύστε ή μεταφέρετε τα δεδομένα σε άλλο κινητό.
+A record of what the app did, for reporting problems.	Αρχείο καταγραφής για αναφορά προβλημάτων.
+The page you are reading, with search.	Η σελίδα που διαβάζετε, με αναζήτηση.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	Η βοήθεια γεμίζει την οθόνη· το βέλος πίσω την κλείνει. Η πρώτη καρτέλα, Ξεκινήστε εδώ, έχει τους οδηγούς και τις συχνές ερωτήσεις. Το «Δείξε μου» ανοίγει τον οδηγό στο σωστό βήμα και σας φέρνει πίσω εδώ. Αναζήτηση: γράψτε 2 γράμματα ή περισσότερα.
+Send the download link to someone.	Στείλτε σε κάποιον τον σύνδεσμο λήψης.
+About the app and what is new.	Σχετικά με την εφαρμογή και τα νέα.
+See if there is a new version.	Δείτε αν υπάρχει νέα έκδοση.
+The steps to install a new version.	Τα βήματα εγκατάστασης νέας έκδοσης.
+Choose how new versions are downloaded.	Διαλέξτε πώς κατεβαίνουν οι νέες εκδόσεις.
+On Samsung, this can stop the installing.	Σε Samsung αυτό μπορεί να εμποδίσει την εγκατάσταση.
+The app checks the file before installing it.	Η εφαρμογή ελέγχει το αρχείο πριν την εγκατάσταση.
+Try again or use the browser.	Δοκιμάστε ξανά ή χρησιμοποιήστε τον browser.
+Less ▴	Λιγότερα ▴
+Details ▾	Λεπτομέρειες ▾
+Read	Διαβάστε
+Start	Έναρξη
+Show me	Δείξε μου
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Βοήθεια. Ξεκινήστε από την πρώτη καρτέλα, Ξεκινήστε εδώ: οδηγοί και συχνές ερωτήσεις. Το «Δείξε μου» ανοίγει το σωστό βήμα και σας φέρνει πίσω.

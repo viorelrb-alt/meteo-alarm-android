@@ -7,6 +7,7 @@ import android.graphics.drawable.GradientDrawable;
 import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
@@ -114,6 +115,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		col.addView(top);
 		OnTouchListener drag = new OnTouchListener() {
 			public boolean onTouch(View v, MotionEvent e) {
+				// v3.023 (Viorel 28.12): Help is a whole page, left by its back arrow, not by a swipe.
+				if (full) return false;
 				return swipe(e);
 			}
 		};
@@ -249,6 +252,11 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	@Override
 	protected void onConfigurationChanged(android.content.res.Configuration cfg) {
 		super.onConfigurationChanged(cfg);
+		if (open && full) post(new Runnable() {
+			public void run() {
+				topBand();
+			}
+		});
 		if (open && paged && side != (cfg.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) && reopen != null) {
 			final int k = shown;
 			post(new Runnable() {
@@ -337,10 +345,236 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		query.setText("");
 		query.setHint(hint);
 		searchRow.setVisibility(VISIBLE);
+		whole(true);
 		boolean land = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		if (land) {
 			arrange(true);
 		}
+	}
+
+	// --- v3.023 (Viorel 28.12): the new Help: a whole page, a back arrow, "Start here" -----------------
+
+	/** The whole screen as on the Parcels page (Help only; the earthquake pages stay windows). */
+	private boolean full;
+	private TopBand band;
+
+	private void whole(boolean on) {
+		if (on == full) return;
+		full = on;
+		LayoutParams cl = (LayoutParams) panel.getLayoutParams();
+		cl.leftMargin = cl.rightMargin = cl.topMargin = cl.bottomMargin = on ? 0 : (int) (14 * dp);
+		panel.setLayoutParams(cl);
+		handle.setVisibility(on ? GONE : VISIBLE);
+		// the back arrow before the title; a window's X after the buttons
+		top.removeView(close);
+		top.addView(close, on ? 0 : top.getChildCount());
+		// the search box over the tabs on the whole page
+		panel.removeView(searchRow);
+		panel.addView(searchRow, panel.indexOfChild(tabsScroll) + (on ? 0 : 1));
+		// the tabs stay where they are put, the open one in sight
+		tabsScroll.setTag(on ? Boolean.FALSE : null);
+		if (band != null) {
+			removeView(band);
+			band = null;
+		}
+		int pad = (int) (16 * dp);
+		top.setPadding(on ? (int) (12 * dp) : pad, (int) ((on ? 10 : 6) * dp), pad, (int) (12 * dp));
+		title.setPadding(on ? (int) (12 * dp) : 0, 0, (int) (8 * dp), 0);
+		if (!on) return;
+		GradientDrawable bg = new GradientDrawable();
+		bg.setColor(ro.meteoalarm.android.core.Theme.page(dark) | 0xFF000000);
+		panel.setBackground(bg);
+		close.setText("‹");
+		TextSize.size(close, 26, 1);
+		close.setPadding(0, 0, 0, (int) (4 * dp));
+		close.setContentDescription(ro.meteoalarm.android.core.Tr.t("Back", "Înapoi"));
+		close.setBackground(Glass.pill(Glass.disc(dark), 0, 24 * dp, dp));
+		close.setLayoutParams(new LinearLayout.LayoutParams((int) (48 * dp), (int) (48 * dp)));
+	}
+
+	/**
+	 * The day and the clock on top, as on the Parcels page. With a camera band the main screen shows it above the
+	 * page; without one, on an upright phone, the page draws its own (the phone's status bar is hidden).
+	 */
+	private void topBand() {
+		ViewGroup.MarginLayoutParams own = getLayoutParams() instanceof ViewGroup.MarginLayoutParams ? (ViewGroup.MarginLayoutParams) getLayoutParams() : null;
+		boolean wanted = full && (own == null || own.topMargin == 0) && TopBand.phonePortrait(getContext());
+		if (band != null) removeView(band);
+		band = null;
+		int h = wanted ? TopBand.height(getContext(), this) : 0;
+		if (wanted) {
+			band = new TopBand(getContext(), null, new ro.meteoalarm.android.core.Texts(ro.meteoalarm.android.core.Tr.lang()), clk12, dark, reg, bold, 0, 0, false);
+			addView(band, new LayoutParams(LayoutParams.MATCH_PARENT, h, Gravity.TOP));
+		}
+		LayoutParams cl = (LayoutParams) panel.getLayoutParams();
+		int m = full ? h : (int) (14 * dp);
+		if (cl.topMargin != m) {
+			cl.topMargin = m;
+			panel.setLayoutParams(cl);
+		}
+		setBackgroundColor(full ? ro.meteoalarm.android.core.Theme.page(dark) | 0xFF000000 : 0);
+	}
+
+	boolean clk12;
+
+	/** Opens a tutorial at a step: KEY is "topic:mark" or "topic:mark/n" (n-th step so marked); "topic:" from the start. */
+	interface Show {
+		void show(String key);
+	}
+
+	private Show shower;
+
+	void setShow(Show s) {
+		shower = s;
+	}
+
+	/** "Read": the button that unfolds the text of a card that has no tutorial. */
+	static final String READ = "read";
+
+	private String brief, key;
+	private final java.util.List<View> cards = new java.util.ArrayList<View>();
+
+	/** The next card shows TEXT, the button of KEY (null: none) and its long text folded under "Details". */
+	HelpPanel brief(String text, String k) {
+		brief = text;
+		key = k;
+		return this;
+	}
+
+	/** A heading inside a section (no tab of its own). */
+	void heading(String text) {
+		TextView t = new TextView(getContext());
+		t.setTypeface(bold);
+		TextSize.size(t, 19, ts);
+		t.setTextColor(ink());
+		t.setText(text);
+		t.setPadding((int) (4 * dp), (int) (8 * dp), 0, (int) (10 * dp));
+		pair = null;
+		into().addView(t);
+	}
+
+	/** A note under the cards of a part. */
+	void note(String text) {
+		text(text, 14);
+	}
+
+	/** The folded part of a card. */
+	private final class Fold {
+		final java.util.List<View> parts = new java.util.ArrayList<View>();
+		TextView button;
+		boolean open;
+
+		void add(View v) {
+			v.setTag(this);
+			v.setVisibility(open ? VISIBLE : GONE);
+			parts.add(v);
+		}
+
+		void toggle() {
+			open = !open;
+			for (View v : parts) v.setVisibility(open ? VISIBLE : GONE);
+			if (button != null) button.setText(label());
+		}
+
+		String label;
+
+		String label() {
+			if (label != null) return label;
+			return open ? ro.meteoalarm.android.core.Tr.t("Less ▴", "Mai puțin ▴") : ro.meteoalarm.android.core.Tr.t("Details ▾", "Detalii ▾");
+		}
+	}
+
+	private Fold fold;
+
+	/** The buttons of a card: the tutorial's (filled) and "Details". */
+	private void buttons(LinearLayout txt, final String k, final Fold f, final View card, boolean details) {
+		if (k == null && !details) return;
+		Flow row = new Flow(getContext());
+		row.wrap = true;
+		int h = (int) (48 * dp);
+		if (k != null) {
+			final boolean read = READ.equals(k);
+			TextView b = new TextView(getContext());
+			b.setTypeface(bold);
+			TextSize.size(b, 15, ts);
+			b.setText(read ? ro.meteoalarm.android.core.Tr.t("Read", "Citește") : "▶ " + (k.endsWith(":") ? ro.meteoalarm.android.core.Tr.t("Start", "Pornește") : ro.meteoalarm.android.core.Tr.t("Show me", "Arată-mi")));
+			int acc = ro.meteoalarm.android.core.Theme.accent(dark);
+			b.setTextColor(Tour.onAccent(acc));
+			b.setGravity(Gravity.CENTER);
+			b.setMinHeight(h);
+			b.setMinimumHeight(h);
+			b.setPadding((int) (18 * dp), (int) (6 * dp), (int) (18 * dp), (int) (6 * dp));
+			b.setBackground(Glass.pill(acc, 0, 24 * dp, dp));
+			if (read) {
+				f.button = b;
+				f.label = b.getText().toString();
+			}
+			b.setOnClickListener(new OnClickListener() {
+				public void onClick(View v) {
+					if (read) f.toggle();
+					else {
+						View x = card;
+						while (x != null && !cards.contains(x)) x = x.getParent() instanceof View ? (View) x.getParent() : null;
+						pressed = cards.indexOf(x);
+						if (shower != null) shower.show(k);
+					}
+				}
+			});
+			MarginLayoutParams lp = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
+			lp.rightMargin = (int) (12 * dp);
+			row.addView(b, lp);
+		}
+		if (details) {
+			TextView m = new TextView(getContext());
+			m.setTypeface(bold);
+			TextSize.size(m, 14, ts);
+			m.setTextColor(ro.meteoalarm.android.core.Theme.accent(dark));
+			m.setGravity(Gravity.CENTER_VERTICAL);
+			m.setMinHeight(h);
+			m.setMinimumHeight(h);
+			m.setPadding((int) (4 * dp), 0, (int) (12 * dp), 0);
+			f.button = m;
+			m.setText(f.label());
+			m.setOnClickListener(new OnClickListener() {
+				public void onClick(View v) {
+					f.toggle();
+				}
+			});
+			row.addView(m, new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT));
+		}
+		LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+		rl.topMargin = (int) (8 * dp);
+		txt.addView(row, rl);
+	}
+
+	/** The card whose button was pressed last. */
+	private int pressed = -1;
+
+	/** Where the reader is: the tab, the card whose button was pressed and how far down the screen it stands. */
+	int[] place() {
+		int y = 0;
+		if (pressed >= 0 && pressed < cards.size()) y = topOf(cards.get(pressed)) - scroll.getScrollY();
+		return new int[] { shown, pressed, y };
+	}
+
+	/** Back at PLACE (after show()). */
+	void restore(final int[] p) {
+		showSection(p[0]);
+		pressed = p[1];
+		postDelayed(new Runnable() {
+			public void run() {
+				if (p[1] >= 0 && p[1] < cards.size()) scroll.scrollTo(0, Math.max(0, topOf(cards.get(p[1])) - p[2]));
+			}
+		}, 80);
+	}
+
+	private int topOf(View v) {
+		int y = 0;
+		while (v != null && v != list) {
+			y += v.getTop();
+			v = (View) v.getParent();
+		}
+		return y;
 	}
 
 	/** Shows section K only (paged), its tab coloured and in sight. */
@@ -350,15 +584,22 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		for (int i = 0; i < boxes.size(); i++) boxes.get(i).setVisibility(!paged || i == k ? VISIBLE : GONE);
 		for (int i = 0; i < tabViews.size(); i++) colourTab(tabViews.get(i), i == k);
 		final TextView t = tabViews.get(k);
-		tabsScroll.post(new Runnable() {
+		tabsScroll.postDelayed(new Runnable() {
 			public void run() {
 				if (side) ((ScrollView) sideTabs).smoothScrollTo(0, Math.max(0, t.getTop() - (int) (8 * dp)));
 				else tabsScroll.smoothScrollTo(Math.max(0, t.getLeft() - (int) (16 * dp)), 0);
 			}
-		});
+		}, 40);
 	}
 
 	private void colourTab(TextView o, boolean on) {
+		if (full) {
+			// v3.023: the open tab black (white on a dark theme).
+			o.setTextColor(on ? ro.meteoalarm.android.core.Theme.page(dark) | 0xFF000000 : ink());
+			o.setBackground(Glass.pill(on ? ink() | 0xFF000000 : Glass.disc(dark), 0, 20 * dp, dp));
+			o.setSelected(on);
+			return;
+		}
 		o.setTextColor(on ? ro.meteoalarm.android.core.Theme.onPastel(dark) : ink());
 		o.setBackground(Glass.pill(on ? ro.meteoalarm.android.core.Theme.pastel(dark) : Glass.disc(dark), on ? ro.meteoalarm.android.core.Theme.accent(dark) : 0, 20 * dp, dp));
 	}
@@ -376,14 +617,23 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		lastQ = norm(q);
 		if (lastQ.length() < 2) {
 			found.setText("");
+			nextButton();
 			return;
 		}
 		for (int k = 0; k < boxes.size(); k++) collect(boxes.get(k), k);
+		nextButton();
 		if (hits.isEmpty()) {
 			found.setText(ro.meteoalarm.android.core.Tr.t("Nothing found", "Nimic găsit"));
 			return;
 		}
 		goHit(0);
+	}
+
+	/** v3.023: in the side column "›" shows only with places found, so that the hint of the box is not cut. */
+	private void nextButton() {
+		boolean none = side && hits.isEmpty();
+		next.setVisibility(none ? GONE : VISIBLE);
+		found.setVisibility(none && found.length() == 0 ? GONE : VISIBLE);
 	}
 
 	private void collect(View v, int k) {
@@ -408,6 +658,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		found.setText((k + 1) + "/" + hits.size());
 		showSection((Integer) h[0]);
 		final TextView tv = (TextView) h[1];
+		for (View v = tv; v != null && v != list; v = (View) v.getParent()) if (v.getTag() instanceof Fold && !((Fold) v.getTag()).open) ((Fold) v.getTag()).toggle();
 		final int at = (Integer) h[2];
 		if (tv.getMaxLines() == 2 && tv.getEllipsize() != null) {
 			tv.setMaxLines(Integer.MAX_VALUE);
@@ -464,6 +715,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		TextSize.size(t, 15, 1);
 		t.setText(name);
 		t.setSingleLine(true);
+		t.setEllipsize(android.text.TextUtils.TruncateAt.END); // v3.023: a long name in the side column ends with "…"
 		t.setTextColor(ink());
 		t.setPadding((int) (16 * dp), (int) (8 * dp), (int) (16 * dp), (int) (8 * dp));
 		t.setBackground(Glass.pill(Glass.disc(dark), 0, 20 * dp, dp));
@@ -541,11 +793,15 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		close.setBackground(Glass.closeIcon(dark, dp));
 		close.setLayoutParams(new LinearLayout.LayoutParams((int) (42 * dp), (int) (42 * dp)));
 		close.setPadding(0, 0, 0, 0);
+		close.setTextColor(ink());
 		sizeBtn.setTextColor(ink());
 		sizeBtn.setBackground(Glass.pill(Glass.disc(dark), 0, 21 * dp, dp));
 		sizeBtn.setMinHeight((int) (42 * dp));
 		list.removeAllViews();
 		tabs.removeAllViews();
+		cards.clear();
+		brief = key = null;
+		fold = null;
 		sections.clear();
 		tabViews.clear();
 		boxes.clear();
@@ -555,6 +811,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		shown = -1;
 		searchRow.setVisibility(GONE);
 		arrange(false);
+		whole(false);
 		box = null;
 		pair = null;
 		twoCols = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
@@ -787,6 +1044,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		head.setBackground(null);
 		head.setPadding(0, 0, 0, 0);
 		card.addView(head, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		Fold f = fold;
+		if (f != null) cards.set(cards.indexOf(head), card);
 		for (int k = 0; k < whats.length; k++) {
 			LinearLayout r = new LinearLayout(c);
 			r.setGravity(heads != null ? android.view.Gravity.TOP : android.view.Gravity.CENTER_VERTICAL);
@@ -819,6 +1078,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
 			rl.topMargin = (int) (12 * dp);
 			card.addView(r, rl);
+			if (f != null) f.add(r);
 		}
 		add(card);
 	}
@@ -857,9 +1117,31 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		w.setTextColor(dim());
 		w.setLineSpacing(0, 1.1f);
 		w.setText(what);
-		txt.addView(w);
-		// v2.190 (Viorel): a long text shows 2 lines and "Show all ▾".
-		if (what != null && what.length() > LONG) more(txt, w);
+		fold = null;
+		if (brief != null) {
+			TextView b = new TextView(c);
+			b.setTypeface(reg);
+			TextSize.size(b, 15, ts);
+			b.setTextColor(dim());
+			b.setLineSpacing(0, 1.1f);
+			b.setText(brief);
+			txt.addView(b);
+			fold = new Fold();
+			cards.add(row);
+			boolean long1 = what != null && what.length() > 0;
+			buttons(txt, key, fold, row, long1 && !READ.equals(key));
+			if (long1) {
+				w.setPadding(0, (int) (6 * dp), 0, 0);
+				txt.addView(w);
+				fold.add(w);
+			}
+			// a card of several rows unfolds them too
+			brief = key = null;
+		} else {
+			txt.addView(w);
+			// v2.190 (Viorel): a long text shows 2 lines and "Show all ▾".
+			if (what != null && what.length() > LONG) more(txt, w);
+		}
 		row.addView(txt, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
 		return row;
 	}
@@ -1004,7 +1286,9 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	}
 
 	void show() {
+		topBand();
 		if (paged) {
+			pressed = -1;
 			int ink = ink();
 			query.setTextColor(ink);
 			query.setHintTextColor(dim());
@@ -1014,6 +1298,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			TextSize.size(found, 14, 1);
 			next.setTextColor(ink);
 			next.setBackground(Glass.pill(Glass.disc(dark), 0, 23 * dp, dp));
+			nextButton();
 			showSection(0);
 			tabsScroll.setVisibility(side ? GONE : VISIBLE);
 		}

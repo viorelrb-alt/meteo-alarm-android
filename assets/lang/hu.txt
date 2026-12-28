@@ -3160,3 +3160,142 @@ Tap a part to make it exact: drag its points with a finger or type their coordin
 Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	A vázlat alatt válassza ki minden részhez a mostani és a következő kultúrát. Egy rész törölhető: a felszabadult területet vagy az egész parcellát újra felosztja; a történet a parcellánál marad. A Mentés megtartja a felosztást.
 Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Pontok szerkesztése: írja be minden sarok számait, adjon hozzá vagy töröljön pontot. Figyelmeztetést kap, ha a két szám felcseréltnek tűnik, vagy egy pont messze esik. A Mentés oda teszi a körvonalat.
 Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordináták: a hivatalos rács, változtatás nélkül.
+Start here	Kezdje itt
+Learn on screen	Tanulás a képernyőn
+The screen, the settings, the widgets.	A képernyő, a beállítások, a widgetek.
+Parcels, spraying, statistics.	Parcellák, permetezés, statisztika.
+For emergencies only.	Csak vészhelyzetre.
+A simulation with made-up data. Nothing is saved.	Szimuláció kitalált adatokkal. Semmi sem mentődik.
+What do you want to do?	Mit szeretne tenni?
+Open the list of towns and search for it.	Nyissa meg a települések listáját, és keresse meg.
+How do I add a town?	Hogyan adok hozzá települést?
+The button with houses opens the list. The magnifier opens the map with the search: write the name and press Add.	A házikós gomb megnyitja a listát. A nagyító a térképet keresővel: írja be a nevet, és nyomja meg a Hozzáadás gombot.
+Turn Notifications on in the settings.	Kapcsolja be az Értesítések kapcsolót a beállításokban.
+How do I get warnings?	Hogyan kapok riasztást?
+⚙︎ › Alerts & behaviour › Notifications. So that they also come with the app closed, give the permissions too: ⚙︎ › Permissions.	⚙︎ › Riasztások és működés › Értesítések. Hogy bezárt appnál is jöjjenek, adja meg az engedélyeket: ⚙︎ › Engedélyek.
+Hold the phone's home screen and choose Widgets.	Tartsa nyomva a kezdőképernyőt, és válassza a Widgeteket.
+How do I put the widget on the screen?	Hogyan teszem ki a widgetet?
+Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.	Tartsa nyomva a kezdőképernyőt › Widgetek › Meteo Alarm. Húzza, ahova szeretné; a széleit húzva változik az elrendezés.
+Turn on Farmer mode, then press ＋ on the Parcels page.	Kapcsolja be a Gazda módot, majd nyomja meg a ＋ gombot a Parcellák oldalon.
+How do I add a parcel?	Hogyan adok hozzá parcellát?
+⚙︎ › Parcels, then ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcellák, majd ＋. Tegye a jelölőt a táblára, és nyomja meg a Mentés gombot. Utána válasszon növényt és vetési dátumot.
+Open the parcel and choose Treatment.	Nyissa meg a parcellát, és válassza a Kezelés pontot.
+How do I record a spraying?	Hogyan jegyzek fel permetezést?
+In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.	A parcella statisztikájában, a Rögzítés alatt nyomja meg a Kezelés gombot: szer, típus és dózis.
+Check the internet, then pull the page down.	Ellenőrizze az internetet, majd húzza le az oldalt.
+What if it does not update?	Mi van, ha nem frissül?
+If it still does not update: ⚙︎ › Permissions › Run in the background › Allow. Then look for a new version: ⚙︎ › Update.	Ha még mindig nem frissül: ⚙︎ › Engedélyek › Futás a háttérben › Engedélyezés. Majd keressen új verziót: ⚙︎ › Frissítés.
+Miles and °F for towns in the US.	Mérföld és °F az USA településeihez.
+Official US warnings, coloured by how serious they are.	Hivatalos USA-riasztások, súlyosság szerint színezve.
+The clock shows the town's own time.	Az óra a település helyi idejét mutatja.
+The weather now is on top. Slide the page up to see more.	A mostani időjárás felül van. Húzza fel a többiért.
+Towns, location, brightness and theme.	Települések, helyzet, fényerő és téma.
+A tap on it downloads the weather again.	Koppintásra újra letölti az időjárást.
+The next days, with their weather.	A következő napok időjárása.
+Sun, UV, wind and more. A tap explains a box.	Nap, UV, szél és más. Koppintásra magyarázat.
+The two best daylight hours to go out.	A két legjobb világos óra a kimozdulásra.
+A tap shows the rain hour by hour.	Koppintásra óránkénti eső.
+Slide a row with your finger to see the rest.	Húzza az ujjával a sort a többiért.
+Pull the page down to refresh the weather.	Az időjárás frissítéséhez húzza le az oldalt.
+A round button shows its name when tapped.	A kerek gomb koppintásra mutatja a nevét.
+The icons move for a few seconds, then stay still.	Az ikonok pár másodpercig mozognak, majd megállnak.
+It points where the wind is blowing.	Azt mutatja, merre fúj a szél.
+Shows if you have Wi-Fi or mobile data.	Mutatja, van-e Wi-Fi vagy mobiladat.
+The clock and the date sit next to the camera.	Az óra és a dátum a kamera mellett van.
+The Aa button makes the text larger or smaller.	Az Aa gomb nagyítja vagy kicsinyíti a szöveget.
+With the screen off, the app closes by itself.	Kikapcsolt képernyőnél az app magától bezárul.
+The button with houses opens your towns.	A házikós gomb megnyitja a településeit.
+Add, order, rename or delete your towns.	Hozzáadás, rendezés, átnevezés vagy törlés.
+Choose the country, then write the town's name.	Válasszon országot, majd írja be a nevet.
+Keep a town's map on the phone, for when there is no internet.	Tartsa egy település térképét a telefonon, ha nincs internet.
+Your own towns stay until you delete them.	A saját települései megmaradnak, amíg nem törli.
+Download a country's towns before a trip.	Utazás előtt töltse le egy ország településeit.
+The same towns, also at the top of the settings.	Ugyanezek a beállítások tetején is.
+Slide sideways to go to the next town.	Oldalra húzva a következő település jön.
+It looks for your position once.	Egyszer megkeresi a helyzetét.
+When on, the weather follows you.	Bekapcsolva az időjárás követi Önt.
+The same switch, in the settings.	Ugyanez a kapcsoló a beállításokban.
+One tab for your town and one for each parcel.	Egy fül a településnek és egy minden parcellának.
+A map with clouds, temperatures or rain.	Térkép felhőkkel, hőmérséklettel vagy esővel.
+Move it with one finger, zoom with two.	Egy ujjal mozgassa, kettővel nagyítsa.
+The other maps work the same way.	A többi térkép ugyanígy működik.
+The warnings are under the town. A tap shows details.	A riasztások a település alatt vannak. Koppintson a részletekért.
+Blue boxes about frost, fog or wind. They are not official.	Kék mezők fagyról, ködről, szélről. Nem hivatalosak.
+It appears when there was an earthquake in the last day.	Akkor jelenik meg, ha volt földrengés az elmúlt napban.
+On a day with an earthquake, it opens the list.	Földrengéses napon a listát nyitja meg.
+The list stays saved, even without internet.	A lista mentve marad, internet nélkül is.
+A tap on an earthquake shows the map and details.	Koppintásra térkép és részletek.
+Recent earthquakes around you, with notifications.	Friss földrengések a közelben, értesítéssel.
+Notifications about tornado warnings for your town.	Értesítés tornádóriasztásról a településén.
+Rain, snow, warnings and earthquakes, on your phone.	Eső, hó, riasztás és földrengés a telefonon.
+A quiet notice in the morning, with the day's weather.	Halk reggeli értesítés a napi időjárással.
+The permissions the app needs, on one page.	Az app engedélyei egy oldalon.
+A help for emergencies: your position and the way back.	Segítség vészhelyzetben: helyzet és visszaút.
+A large compass with the nearest towns.	Nagy iránytű a legközelebbi településekkel.
+It adds parcels and farm data. Turn it on in the settings.	Parcellákat és gazdasági adatokat ad. A beállításokban kapcsolható.
+It says if this is a good time to spray.	Megmondja, jó-e most permetezni.
+The weather, soil and risks of one parcel.	Egy parcella időjárása, talaja és kockázatai.
+A tap shows the hour's details.	Koppintásra az óra részletei.
+An estimate of the water held in the soil.	Becslés a talajban tárolt vízről.
+Spraying, water, storms and degree days.	Permetezés, víz, vihar és hőösszeg.
+Extra official data for US towns.	További hivatalos adatok az USA-ban.
+All your parcels. ＋ adds a new one.	Az összes parcella. A ＋ újat ad hozzá.
+The crop, its stage and what you did on the field.	A növény, fejlettsége és az elvégzett munkák.
+One parcel with up to four crops.	Egy parcella legfeljebb négy növénnyel.
+When the crop is ripe, the app asks you.	Ha beérett a növény, az app megkérdezi.
+Your parcels on the map: add, edit, delete.	Parcellák a térképen: hozzáadás, módosítás, törlés.
+Choose satellite or map and one weather layer.	Műhold vagy térkép és egy időjárási réteg.
+A deleted parcel can be brought back for 15 days.	A törölt parcella 15 napig visszahozható.
+Small windows with explanations. X closes them.	Kis magyarázó ablakok. Az X bezárja.
+A picture of the slopes around the parcel.	Kép a parcella körüli lejtőkről.
+Shows how long a distance on the map is.	Mutatja egy távolság hosszát a térképen.
+Draw the parcel's outline and split it.	Rajzolja meg a parcella körvonalát, és ossza fel.
+The blue dot shows where you are.	A kék pont mutatja, hol van.
+Charts for each parcel, on four tabs.	Grafikonok parcellánként, négy fülön.
+The bell on a parcel turns its notices on.	A parcella csengője bekapcsolja az értesítéseit.
+Notices about disease risk and the wait before harvest.	Betegségveszély és várakozási idő aratás előtt.
+The soil data are estimates, not measurements.	A talajadatok becslések, nem mérések.
+Choose the colours of the app.	Válassza ki az app színeit.
+Choose how the weather icons look.	Válassza ki az időjárás-ikonok kinézetét.
+New farm functions, still being worked on.	Új gazdasági funkciók, még fejlesztés alatt.
+Switches between light and dark.	Világos és sötét között vált.
+The theme follows the light around you.	A téma a környező fényt követi.
+A bar that makes the screen brighter or dimmer.	Sáv, amely világosítja vagy sötétíti a képernyőt.
+Slide up or down on the left edge for brightness.	Fényerő: húzza fel vagy le a bal szélen.
+Choose the language of the app.	Válassza ki az app nyelvét.
+°C or °F, 12-hour or 24-hour clock.	°C vagy °F, 12 vagy 24 órás óra.
+A dim clock while the phone charges at night.	Halvány óra éjszakai töltés közben.
+The screen does not turn off while the app is open.	A képernyő nem kapcsol ki, amíg az app nyitva van.
+The weather on your phone's home screen.	Időjárás a telefon kezdőképernyőjén.
+The temperature and the next days or hours.	Hőmérséklet és a következő napok vagy órák.
+Coloured lines show the warnings.	Színes vonalak mutatják a riasztásokat.
+Choose the town, the background and the colours.	Válasszon települést, hátteret és színeket.
+The widget follows you or stays on one town.	A widget követi Önt, vagy egy településen marad.
+Each setting opens in its place.	Minden beállítás a helyén nyílik meg.
+One colour for all your widgets.	Egy szín az összes widgetre.
+Snow, rain or sun drawn on the widget.	Hó, eső vagy nap rajzolva a widgetre.
+Choose what a tap on the widget does.	Mit tegyen a koppintás a widgeten.
+The weather updates by itself, more rarely at night.	Az időjárás magától frissül, éjjel ritkábban.
+⚙︎ opens the settings.	A ⚙︎ megnyitja a beállításokat.
+A short tour with made-up data.	Rövid bemutató kitalált adatokkal.
+It explains the screen you are on.	Elmagyarázza az aktuális képernyőt.
+The bar at the bottom of the settings.	A sáv a beállítások alján.
+Location, notifications and running in the background.	Helyzet, értesítések és futás a háttérben.
+Save your data or move it to another phone.	Mentse az adatait, vagy vigye át másik telefonra.
+A record of what the app did, for reporting problems.	Az app naplója hibabejelentéshez.
+The page you are reading, with search.	Az oldal, amelyet olvas, kereséssel.
+Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. "Show me" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.	A súgó kitölti a képernyőt; a vissza nyíl bezárja. Az első fülön, a Kezdje itt alatt vannak a bemutatók és a gyakori kérdések. A „Mutasd” a megfelelő lépésnél nyitja a bemutatót, majd visszahozza ide. Keresés: legalább 2 betű.
+Send the download link to someone.	Küldje el valakinek a letöltési linket.
+About the app and what is new.	Az appról és az újdonságokról.
+See if there is a new version.	Nézze meg, van-e új verzió.
+The steps to install a new version.	Az új verzió telepítésének lépései.
+Choose how new versions are downloaded.	Válassza ki, hogyan töltődjenek az új verziók.
+On Samsung, this can stop the installing.	Samsungon ez megakadályozhatja a telepítést.
+The app checks the file before installing it.	Telepítés előtt az app ellenőrzi a fájlt.
+Try again or use the browser.	Próbálja újra, vagy használja a böngészőt.
+Less ▴	Kevesebb ▴
+Details ▾	Részletek ▾
+Read	Olvas
+Start	Indítás
+Show me	Mutasd
+⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Súgó. Kezdje az első füllel, ez a Kezdje itt: bemutatók és gyakori kérdések. A „Mutasd” a megfelelő lépést nyitja, majd visszahozza.

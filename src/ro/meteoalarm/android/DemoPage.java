@@ -155,7 +155,8 @@ final class DemoPage {
 		return st;
 	}
 
-	void start() {
+	/** MARK: the step to open at ("mark" or "mark/n", the n-th step so marked, from 0); "": the start. */
+	void start(String mark) {
 		root.addView(screen, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		List<Tour.Step> st = topic.equals("weather") ? DemoScenes.weather() : topic.equals("navigation") ? DemoScenes.navigation() : farmer();
 		tour = new Tour(a, root, dark, st, new Tour.Driver() {
@@ -175,8 +176,20 @@ final class DemoPage {
 			}
 		});
 		Tour.makeRoom(root);
-		draw(st.get(0).tab);
-		tour.start(0);
+		int at = indexOf(st, mark);
+		draw(st.get(at).tab);
+		tour.start(at);
+	}
+
+	private static int indexOf(List<Tour.Step> st, String mark) {
+		if (mark == null || mark.length() == 0) return 0;
+		int n = 0, slash = mark.indexOf('/');
+		if (slash > 0) {
+			n = Integer.parseInt(mark.substring(slash + 1));
+			mark = mark.substring(0, slash);
+		}
+		for (int i = 0; i < st.size(); i++) if (st.get(i).mark.equals(mark) && n-- == 0) return i;
+		return 0;
 	}
 
 	// --- the drawings --------------------------------------------------------------------------------
