@@ -529,6 +529,18 @@ final class UiKit {
 					close();
 				}
 			});
+			// v3.023.03: the window's own (?), left of its ✕
+			final String about = SheetHelp.of(icon, title);
+			if (about != null) {
+				HelpButton q = new HelpButton((android.app.Activity) a, dark);
+				final String name = title;
+				q.setOnClickListener(new View.OnClickListener() {
+					public void onClick(View v) {
+						SheetHelp.show((android.app.Activity) a, dark, name, about);
+					}
+				});
+				top.addView(q, new LinearLayout.LayoutParams(px(48), px(44)));
+			}
 			top.addView(x, new LinearLayout.LayoutParams(px(44), px(44)));
 			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 			tl.bottomMargin = px(10); // the buttons and ✕ must not touch the box under them

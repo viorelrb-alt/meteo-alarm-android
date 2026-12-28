@@ -441,6 +441,14 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		return this;
 	}
 
+	private View picture;
+
+	/** The next card with a short text shows this picture under it. */
+	HelpPanel picture(View v) {
+		picture = v;
+		return this;
+	}
+
 	/** A heading inside a section (no tab of its own). */
 	void heading(String text) {
 		TextView t = new TextView(getContext());
@@ -1143,6 +1151,12 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			b.setLineSpacing(0, 1.1f);
 			b.setText(brief);
 			txt.addView(b);
+			if (picture != null) {
+				LinearLayout.LayoutParams pl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+				pl.topMargin = (int) (8 * dp);
+				txt.addView(picture, pl);
+				picture = null;
+			}
 			fold = new Fold();
 			cards.add(row);
 			boolean long1 = what != null && what.length() > 0;

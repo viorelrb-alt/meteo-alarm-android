@@ -15,7 +15,7 @@ import ro.meteoalarm.android.core.Tr;
  */
 final class DemoFarm {
 	static final int FIRST = 30, SWITCH = 30, EXAMPLES = 31, DATA = 32, PLOT = 33, COORDS = 34, HOW = 35, POINTS = 36, CROPS = 37, HERE = 38,
-			TERRAIN = 39, SCALE = 40, CARDS = 41;
+			TERRAIN = 39, SCALE = 40, CARDS = 41, TWIN = 42, PDF = 43;
 
 	private final DemoPage d;
 	private final LinearLayout c;
@@ -173,6 +173,21 @@ final class DemoFarm {
 			lp.setMargins(0, d.px(8), d.px(8), 0);
 			m.addView(mark(sc, "scale"), lp);
 			add(m, 10);
+			break;
+		}
+		case TWIN: {
+			head(Tr.t("Terrain", "Terenul"));
+			LinearLayout win = d.col();
+			win.addView(field(110));
+			win.addView(line(Tr.t("Slope", "Pantă"), "1–3 %"), d.gap(8));
+			win.addView(line(Tr.t("Falls towards", "Coboară spre"), Tr.t("south-east", "sud-est")), d.gap(6));
+			win.addView(line(Tr.t("Where water may gather", "Unde se poate aduna apa"), "0,3 ha"), d.gap(6));
+			add(mark(win, "twin"), 10);
+			break;
+		}
+		case PDF: {
+			head(Tr.t("PDF report", "Raport PDF"));
+			add(mark(new PdfSample(d.a), "pdfpage"), 14);
 			break;
 		}
 		default: {

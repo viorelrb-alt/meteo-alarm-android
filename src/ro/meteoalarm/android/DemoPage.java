@@ -117,6 +117,7 @@ final class DemoPage {
 		st.add(new Tour.Step(Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Tutorial", "Tutorial"), Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează."), "map", 1));
 		st.add(new Tour.Step(Tr.t("Terrain", "Terenul"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpGround(), "layers", DemoFarm.TERRAIN));
+		st.add(new Tour.Step(Tr.t("Terrain: slope and water", "Terenul: panta și apa"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpTerrainWindow(), "twin", DemoFarm.TWIN));
 		st.add(new Tour.Step(Tr.t("Map scale", "Scara hărții"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpScale(), "scale", DemoFarm.SCALE));
 		st.add(new Tour.Step(Tr.t("The parcels on the map", "Parcelele pe hartă"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpCards(), "cards", DemoFarm.CARDS));
 		st.add(new Tour.Step(Tr.t("Name", "Nume"), Tr.t("Tutorial", "Tutorial"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.",
@@ -132,6 +133,7 @@ final class DemoPage {
 			if (i == 1) st.add(new Tour.Step(tn[i], Tr.t("Estimated reserve", "Rezervă estimată"), StatsPage.reserveText(), "reserve", 3 + i));
 		}
 		st.add(new Tour.Step("PDF · CSV", Tr.t("Tutorial", "Tutorial"), Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente.") + " " + Tr.t("Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.", "Export tot (CSV, ZIP) salvează toate datele parcelei într-o arhivă: jurnalul, tratamentele, irigările, vremea pe zile, recoltele și sezoanele, ca tabele pentru Excel."), "pdf", 3));
+		st.add(new Tour.Step(Tr.t("The terrain in the PDF", "Terenul în raportul PDF"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpPdfTerrain(), "pdfpage", DemoFarm.PDF));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Then the four screens fill with data: Operational, Water & Soil, Season, Risks. On a real parcel's Statistics the round (?) explains the screen you are on.",
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
