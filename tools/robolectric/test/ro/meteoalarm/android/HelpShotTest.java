@@ -39,6 +39,7 @@ import java.util.Locale;
  * on the screen, the card off the ring; before it, the (?) over no other button.
  * v2.354: also the three tutorials (demo, meteo, nav), the (?) of the screens outside Farmer mode and the Settings row;
  * the X is measured like Back and Next. -Dmodes=meteo,nav,normal,compass,position,guide,trail,settings,places,select,search,widget
+ * v3.023.03: plus coords,splitwin,f3today,f3plist (all of them: run-audit.sh).
  * -Dmodes=demo,plist,empty,list,new,map,pedit,split,stats,town,parcel,mstats -Dsizes=a54,small,tablet -Dts -Ddark -Dout [-Dlang=de]
  */
 @RunWith(RobolectricTestRunner.class)
@@ -336,6 +337,8 @@ public class HelpShotTest {
 		else if (mode.equals("water")) in.putExtra("open", "stats").putExtra("id", 7L);
 		else if (mode.equals("pedit") || mode.equals("split") || mode.equals("corners")) in.putExtra("open", "edit").putExtra("id", 7L);
 		else if (mode.equals("demo")) in.putExtra("tour", true);
+		else if (mode.equals("f3sheets") || mode.equals("f3wait")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
+		else if (mode.equals("f3today")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, in);
 		a = ctl.get();
 		ctl.setup();
@@ -349,8 +352,25 @@ public class HelpShotTest {
 			insets();
 		}
 		if (mode.equals("split")) call(a, "showSplit", new Class<?>[] { Parcels.Parcel.class, ro.meteoalarm.android.core.Crops.State.class }, Parcels.get(a, 7), CropStore.state(a, Parcels.get(a, 7)));
+		if (mode.equals("coords")) call(a, "coordsAsked", new Class<?>[] { Parcels.Parcel.class }, Parcels.get(a, 7));
+		if (mode.equals("splitwin")) {
+			call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
+			settle(3);
+			Object pp = get(a, "plot");
+			call(a, "openSplit", new Class<?>[] { PlotPage.class }, pp);
+		}
 		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
+		if (mode.equals("f3sheets")) {
+			sheets();
+			ctl.pause().stop().destroy();
+			return;
+		}
+		if (mode.equals("f3wait")) {
+			terrainWait();
+			ctl.pause().stop().destroy();
+			return;
+		}
 		if (mode.equals("water")) {
 			water();
 			ctl.pause().stop().destroy();
@@ -374,6 +394,111 @@ public class HelpShotTest {
 		}
 		walk();
 		if (!a.isFinishing()) ctl.pause().stop().destroy();
+	}
+
+	/** v3.023.03: the windows of Farmer mode have their (?) in the title row, and it explains them. */
+	private void sheets() throws Exception {
+		Object f3 = get(a, "farm3");
+		Object pd = null;
+		for (String which : new String[] { "note", "export", "terrain" }) {
+			if (which.equals("note")) call(f3, "chooser", new Class<?>[] { Parcels.Parcel.class }, Parcels.get(a, 880001L));
+			else if (which.equals("export")) call(f3, "exportSheet", new Class<?>[] { Parcels.Parcel.class }, Parcels.get(a, 880001L));
+			else {
+				pd = new ParcelData3(a, (UiKit) call(a, "kit", new Class<?>[0]));
+				call(pd, "data", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, Parcels.get(a, 880001L), get(a, "root"));
+			}
+			settle(4);
+			List<HelpButton> b = new ArrayList<HelpButton>();
+			all(top, HelpButton.class, b);
+			HelpButton q = null;
+			for (HelpButton x : b) if (x.isShown() && x.getParent() instanceof android.widget.LinearLayout) q = x;
+			if (q == null) {
+				fail("no (?) in window " + which);
+				continue;
+			}
+			shot("sheet-" + which);
+			q.performClick();
+			settle(2);
+			android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
+			if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+			else {
+				System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
+				d.dismiss();
+			}
+			// the window closes before the next one
+			android.view.View x2 = top.findViewWithTag(null);
+			call(a, "onBackPressed", new Class<?>[0]);
+			settle(4);
+		}
+	}
+
+	/** The screens shown while the relief is on its way (the downloader is held). */
+	private void terrainWait() throws Exception {
+		java.lang.reflect.Field held = TerrainLayer.class.getDeclaredField("running");
+		held.setAccessible(true);
+		held.setBoolean(null, true); // the downloader never starts
+		TerrainLayer.auto = true;
+		Object f3 = get(a, "farm3");
+		Parcels.Parcel p = Parcels.get(a, 880001L);
+		new java.io.File(a.getFilesDir(), ParcelData3.Terrain.file(p.id)).delete();
+		ParcelData3 pd = new ParcelData3(a, (UiKit) call(a, "kit", new Class<?>[0]));
+		call(pd, "terrain", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, p, get(a, "root"));
+		settle(3);
+		shot("window");
+		call(pd, "data", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, p, get(a, "root"));
+		settle(3);
+		List<android.widget.TextView> t = new ArrayList<android.widget.TextView>();
+		all(top, android.widget.TextView.class, t);
+		for (android.widget.TextView x : t) if (x.getText().toString().startsWith("Se descarc")) x.requestRectangleOnScreen(new Rect(0, 0, x.getWidth(), x.getHeight()), true);
+		settle(3);
+		shot("data");
+		new java.io.File(a.getFilesDir(), ParcelData3.Terrain.file(p.id)).delete(); // a download started before the hold may have brought it
+		call(a, "exportStats", new Class<?>[] { Parcels.Parcel.class, int.class }, p, 0);
+		android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
+		if (d == null || !d.isShowing()) fail("no wait window before the PDF: ready=" + TerrainLayer.ready(a, p) + " dialog=" + (d == null ? "none" : String.valueOf(org.robolectric.Shadows.shadowOf(d).getMessage())));
+		else {
+			ViewGroup old = top;
+			top = (ViewGroup) d.getWindow().getDecorView();
+			settle(3);
+			shot("pdfwait");
+			d.dismiss();
+			top = old;
+		}
+		steps++;
+	}
+
+	/** A panel shown as a window of its own. */
+	private void dialog(String which) throws Exception {
+		settle(4);
+		android.app.Dialog d = org.robolectric.shadows.ShadowDialog.getLatestDialog();
+		ViewGroup old = top;
+		top = (ViewGroup) d.getWindow().getDecorView();
+		settle(3);
+		asks(which);
+		d.dismiss();
+		top = old;
+		settle(3);
+	}
+
+	/** The (?) of the window shown: a picture, a tap, and the explanation must open. */
+	private void asks(String which) throws Exception {
+		List<HelpButton> b = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, b);
+		HelpButton q = null;
+		for (HelpButton x : b) if (x.isShown() && x.getParent() instanceof android.widget.LinearLayout) q = x;
+		shot(which);
+		if (q == null) {
+			fail("no (?) in " + which);
+			return;
+		}
+		q.performClick();
+		settle(2);
+		android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
+		if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+		else {
+			System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
+			d.dismiss();
+		}
 	}
 
 	/** v2.356: Water & Soil by itself, then after 20 mm of irrigation, then turned: the estimated reserve grows and stays. */
@@ -527,6 +652,32 @@ public class HelpShotTest {
 			walk();
 			return;
 		}
+		if (mode.equals("asks")) {
+			// v3.023.03: the windows that got their (?): Earthquakes, Sources and the Log
+			call(a, "quakesPage", new Class<?>[0]);
+			settle(6);
+			asks("quakes");
+			call(a, "onBackPressed", new Class<?>[0]);
+			settle(4);
+			call(a, "sources", new Class<?>[0]);
+			settle(6);
+			asks("sources");
+			WeatherView wv = (WeatherView) get(a, "view");
+			android.graphics.Typeface reg = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Regular.ttf");
+			ListsPanel lp = new ListsPanel(a, dark, reg, reg, wv.screen);
+			call(lp, "show", new Class<?>[0]);
+			dialog("lists");
+			Object bp = call(a, "backupPanel", new Class<?>[0]);
+			call(bp, "log", new Class<?>[] { String.class, BackupPanel.Done.class }, "x", null);
+			dialog("backup");
+			ActivityController<LogActivity> lc = Robolectric.buildActivity(LogActivity.class);
+			m.invoke(lc.get().getAssets(), System.getProperty("apk"));
+			Activity log = lc.create().visible().get();
+			top = (ViewGroup) ((ViewGroup) log.findViewById(android.R.id.content)).getChildAt(0);
+			settle(4);
+			asks("log");
+			return;
+		}
 		if (mode.equals("settings")) {
 			call(a, "onMenu", new Class<?>[0]);
 			settle(4);
@@ -609,11 +760,14 @@ public class HelpShotTest {
 				TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
 				for (Parcels.Parcel p : new ArrayList<Parcels.Parcel>(Parcels.all(app))) if (mode.equals("empty")) Parcels.trash(app, p.id);
 				if (!mode.equals("empty")) parcels(app);
+				Demo3.set(app, false);
+				Fetcher.prefs(app).edit().putBoolean("farmer", true).commit();
+				if (mode.startsWith("f3")) Demo3.set(app, true);
 				Fetcher.prefs(app).edit().putBoolean("dark", dark).commit();
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;
 				try {
-					if (",town,parcel,mstats,meteo,nav,settings,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
+					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
 					else if (",places,select,search,widget,".contains("," + mode + ",")) other(mode);
 					else farm(mode, land == 1);
 				} catch (Throwable t) {

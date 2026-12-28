@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Terreno non ancora scaricato
 works without internet	funziona senza internet
 Slope and lower places, from the relief of the area	Pendenza e zone basse, dal rilievo della zona
 Terrain ›	Terreno ›
-Download the terrain	Scarica il terreno
 Soil type	Tipo di suolo
 Texture	Tessitura
 Soil depth, cm	Profondità del suolo, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Qui può ristagnare l'acqua
 lower ground	più basso
 ↓ downhill	↓ discesa
 higher	più alto
-Downloaded last: %s. It also downloads by itself when the corners change.	Ultimo download: %s. Si scarica anche da solo quando cambiano gli angoli.
+Downloaded last: %s. It downloads again by itself when the corners change.	Ultimo download: %s. Si scarica di nuovo da solo quando cambiano gli angoli.
 On the map	Sulla mappa
 Choose a parcel first: tap its card.	Prima scegli un appezzamento: tocca il suo riquadro.
 water may gather here	qui può raccogliersi l'acqua
@@ -3103,7 +3102,7 @@ Open the card	Apri la scheda
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	In Fermier 3.0 la matita apre la particella sulla mappa. Contorno: trascina un angolo, + su un lato ne aggiunge uno, una pressione lunga lo elimina, «Trova i bordi» li legge dal satellite, «Coordinate» apre i punti in una finestra. Dividi apre una finestra: scegli per lungo o per largo e quante parti, scrivi ogni superficie (l'ultima prende il resto), tocca una parte per spostare o scrivere i suoi punti, poi la coltura attuale e la successiva. Salva conserva entrambi; sul contorno, ↶ annulla un passo.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	In campo: il pulsante mirino mostra dove sei e l'errore GPS. Vai a un angolo e premi «Punto qui»; tocca prima un angolo per spostarlo lì. L'errore resta accanto a ogni punto; la media è in basso. Per maggiore precisione, misura con uno strumento specializzato e scrivi le coordinate.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	«Coordinate», nella scheda della particella scelta, apre una finestra con i suoi punti: scegli il sistema (del paese, gradi GPS o UTM), esportali in CSV (Excel) o KML (Google Earth) o modificali.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Nel riquadro dei livelli, il terreno va sopra il satellite o la mappa: verde più basso, arancio più alto, le linee bianche uniscono quote uguali, le frecce indicano la discesa e le zone tratteggiate possono trattenere acqua (tocca l'avviso). La legenda lo spiega; sulla mappa delle particelle è una linea colorata che si apre con un tocco. Il rilievo si scarica da solo; nella pagina della particella «Terreno» mostra la stessa immagine e la scarica a mano.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Nel riquadro dei livelli, il terreno va sopra il satellite o la mappa: verde più basso, arancio più alto, le linee bianche uniscono quote uguali, le frecce indicano la discesa e le zone tratteggiate possono trattenere acqua (tocca l'avviso). La legenda lo spiega; sulla mappa delle particelle è una linea colorata che si apre con un tocco. Il rilievo si scarica da solo; nella pagina della particella «Terreno» mostra la stessa immagine.
 Allow the location to use “Point here”.	Consenti la posizione per usare «Punto qui».
 Waiting for the GPS… Keep the location on, under open sky.	In attesa del GPS… Tieni la posizione attiva, a cielo aperto.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Precisione debole: ±%s m. Resta fermo un momento, a cielo aperto.
@@ -3299,3 +3298,12 @@ Read	Leggi
 Start	Avvia
 Show me	Mostrami
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Aiuto. Comincia dalla prima scheda, Inizia qui: i tutorial e le domande più frequenti. «Mostrami» apre il passo giusto e ti riporta.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Parcelle › Statistica · PDF › scheda Operativo › Terreno (o Dati della parcella › Terreno). La finestra mostra la pendenza, da che parte scende il terreno e dove può raccogliersi l’acqua. La parcella deve avere gli angoli sulla mappa; il rilievo si scarica da solo (serve internet una volta).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Parcelle › Statistica · PDF › PDF · CSV › Rapporto PDF. La prima pagina ha il disegno del terreno della parcella. Il disegno richiede gli angoli della parcella; l’app scarica da sola il rilievo e il rapporto lo aspetta. In Fermier 3.0 lo stesso rapporto è sotto Esporta › PDF.
+Terrain: slope and water	Terreno: pendenza e acqua
+The terrain in the PDF	Il terreno nel rapporto PDF
+Where the parcel slopes and where water may stay.	Da che parte scende la parcella e dove può restare l’acqua.
+The PDF report of a parcel has its drawing on the first page.	Il rapporto PDF della parcella ha il suo disegno sulla prima pagina.
+example	esempio
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Manca il disegno del terreno: non è stato possibile scaricare il rilievo. Con internet si scarica da solo; poi salva di nuovo il rapporto.
+It downloads by itself when the internet is back.	Si scarica da solo quando torna internet.

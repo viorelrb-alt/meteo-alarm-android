@@ -53,7 +53,11 @@ public final class LogActivity extends Activity {
 		title.setTextSize(22);
 		title.setTypeface(Fonts.bold(title.getContext()));
 		title.setTextColor(ink);
-		col.addView(title);
+		LinearLayout th = new LinearLayout(this);
+		th.setGravity(Gravity.CENTER_VERTICAL);
+		th.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		th.addView(SheetHelp.button(this, dark, Tr.t("Diary (log)", "Jurnal"), SheetHelp.log()));
+		col.addView(th);
 		TextView sub = new TextView(this);
 		sub.setTypeface(Fonts.reg(this));
 		sub.setText(Tr.t("Everything the app did in the last 30 days; errors stay longer.", "Tot ce a făcut aplicația în ultimele 30 de zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile."));

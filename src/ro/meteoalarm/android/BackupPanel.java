@@ -153,6 +153,8 @@ final class BackupPanel {
 		t.setTextSize(26);
 		t.setText(title);
 		head.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		// v3.023.03: the (?) of the window
+		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.button((android.app.Activity) ctx, dark, title, title.equals(Tr.t("Diary (log)", "Jurnal")) ? SheetHelp.log() : SheetHelp.backup()));
 		// Aa: the text-size bar, as on Help.
 		final SizeOverlay sizer = screen != null ? new SizeOverlay(ctx, screen) : null;
 		if (sizer != null) {

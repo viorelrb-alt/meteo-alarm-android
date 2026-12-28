@@ -225,9 +225,10 @@ final class LineIcon extends Drawable {
 			h.addRoundRect(new RectF(3, 4, 11, 20), 2, 2, Path.Direction.CW);
 			h.addRoundRect(new RectF(13, 4, 21, 20), 2, 2, Path.Direction.CW);
 			break;
-		case "tour": // v2.190: the tour (a compass)
-			h.addCircle(12, 12, 9, Path.Direction.CW);
-			h.moveTo(15.5f, 8.5f); h.lineTo(13.5f, 13.5f); h.lineTo(8.5f, 15.5f); h.lineTo(10.5f, 10.5f); h.close();
+		case "tour": // v3.023.03 (Viorel 28.12): a graduation cap (the compass is Navigation's)
+			poly(h, 2, 9, 12, 4.5f, 22, 9, 12, 13.5f); h.close();
+			h.moveTo(6.5f, 11.5f); h.lineTo(6.5f, 16.5f); h.cubicTo(9, 19.5f, 15, 19.5f, 17.5f, 16.5f); h.lineTo(17.5f, 11.5f);
+			poly(h, 22, 9, 22, 15);
 			break;
 		case "houses": // v2.211: the towns (two houses, as the main screen's Towns button)
 			h.moveTo(10.5f, 8.5f); h.lineTo(15.5f, 4); h.lineTo(21.5f, 9.5f);
@@ -241,11 +242,172 @@ final class LineIcon extends Drawable {
 			h.moveTo(3, 12.5f); h.lineTo(12, 16.5f); h.lineTo(21, 12.5f);
 			h.moveTo(3, 17); h.lineTo(12, 21); h.lineTo(21, 17);
 			break;
+		// v3.023.03 (Viorel 28.12): functions that are different get different icons.
+		case "f3": // Fermier 3.0: the plant with a star
+			poly(h, 10, 21, 10, 13);
+			h.moveTo(10, 14.5f); h.cubicTo(10, 11, 7.5f, 9.5f, 4, 9.5f); h.cubicTo(4, 13, 6.5f, 14.5f, 10, 14.5f);
+			h.moveTo(10, 13); h.cubicTo(10, 10, 12, 8, 15, 8); h.cubicTo(15, 11.5f, 13, 13, 10, 13);
+			poly(h, 4, 21, 18, 21);
+			h.moveTo(18, 2.5f); h.cubicTo(18.4f, 5.2f, 19.3f, 6.1f, 22, 6.5f); h.cubicTo(19.3f, 6.9f, 18.4f, 7.8f, 18, 10.5f);
+			h.cubicTo(17.6f, 7.8f, 16.7f, 6.9f, 14, 6.5f); h.cubicTo(16.7f, 6.1f, 17.6f, 5.2f, 18, 2.5f);
+			break;
+		case "crops": // the parcel's crops: a plant on a field
+			poly(h, 12, 11, 21, 15.5f, 12, 20, 3, 15.5f); h.close();
+			poly(h, 12, 15, 12, 8);
+			h.moveTo(12, 10); h.cubicTo(12, 7, 10, 5, 7, 5); h.cubicTo(7, 8, 9, 10, 12, 10);
+			h.moveTo(12, 8); h.cubicTo(12, 5, 14, 3, 17, 3); h.cubicTo(17, 6, 15, 8, 12, 8);
+			break;
+		case "seed": // sown: seeds falling into the furrow
+			poly(h, 3, 20, 8, 20); h.moveTo(8, 20); h.cubicTo(9.5f, 17, 14.5f, 17, 16, 20); poly(h, 16, 20, 21, 20);
+			poly(h, 12, 11, 12, 15); poly(h, 9.8f, 13, 12, 15.2f, 14.2f, 13);
+			h.addOval(new RectF(6.2f, 3.5f, 9.4f, 8), Path.Direction.CW);
+			h.addOval(new RectF(14.6f, 3.5f, 17.8f, 8), Path.Direction.CW);
+			h.addOval(new RectF(10.4f, 2.5f, 13.6f, 7), Path.Direction.CW);
+			break;
+		case "phase": // a phase seen: a stem with its stages
+			poly(h, 12, 21, 12, 4); poly(h, 12, 18, 7, 15); poly(h, 12, 13, 17, 9.5f); poly(h, 6, 21, 18, 21);
+			h.addCircle(12, 3.5f, 1.4f, Path.Direction.CW); h.addCircle(6, 14.5f, 1.6f, Path.Direction.CW); h.addCircle(18, 8.8f, 1.6f, Path.Direction.CW);
+			break;
+		case "wheat":
+		case "lost": // crop lost: the ear, crossed out
+			poly(h, 12, 21, 12, 5);
+			for (int i = 0; i < 3; i++) {
+				float y = 7 + i * 4;
+				h.moveTo(12, y + 3); h.cubicTo(9, y + 3, 8, y + 1, 8, y - 1); h.cubicTo(10.5f, y - 1, 12, y + 1, 12, y + 3);
+				h.moveTo(12, y + 3); h.cubicTo(15, y + 3, 16, y + 1, 16, y - 1); h.cubicTo(13.5f, y - 1, 12, y + 1, 12, y + 3);
+			}
+			if (name.equals("lost")) poly(h, 3.5f, 20.5f, 20.5f, 3.5f);
+			break;
+		case "memo": // a note on a parcel: a sheet with a folded corner
+			poly(h, 4, 4, 20, 4, 20, 14, 14, 20, 4, 20); h.close();
+			poly(h, 20, 14, 14, 14, 14, 20); poly(h, 8, 9, 16, 9); poly(h, 8, 13, 11, 13);
+			break;
+		case "history":
+			h.addArc(new RectF(4, 4, 20, 20), 215, 320);
+			poly(h, 3.2f, 4.5f, 5.3f, 8.2f, 9.2f, 7.2f); poly(h, 12, 8, 12, 12.3f, 15, 14);
+			break;
+		case "parcelscreen":
+			h.addRoundRect(new RectF(5, 2.5f, 19, 21.5f), 2.5f, 2.5f, Path.Direction.CW);
+			poly(h, 8, 9, 12, 7, 16, 9, 12, 11); h.close();
+			poly(h, 8, 14, 16, 14); poly(h, 8, 17.5f, 13, 17.5f);
+			break;
+		case "signal": // the operational status: a traffic light
+			h.addRoundRect(new RectF(7, 2.5f, 17, 19), 3, 3, Path.Direction.CW);
+			h.addCircle(12, 6.5f, 1.7f, Path.Direction.CW); h.addCircle(12, 10.8f, 1.7f, Path.Direction.CW); h.addCircle(12, 15.1f, 1.7f, Path.Direction.CW);
+			poly(h, 12, 19, 12, 22);
+			break;
+		case "pdf":
+			poly(h, 6, 3, 14, 3, 19, 8, 19, 21, 5, 21, 5, 4); h.close();
+			poly(h, 14, 3, 14, 8, 19, 8);
+			c.drawPath(h, p);
+			p.setStyle(Paint.Style.FILL);
+			p.setTextSize(6.2f);
+			p.setFakeBoldText(true);
+			p.setTextAlign(Paint.Align.CENTER);
+			c.drawText("PDF", 12, 17, p);
+			p.setFakeBoldText(false);
+			return;
+		case "scale":
+			poly(h, 3, 9, 3, 15); poly(h, 3, 12, 21, 12); poly(h, 21, 9, 21, 15); poly(h, 9, 10, 9, 14); poly(h, 15, 10, 15, 14);
+			break;
+		case "outline": // the parcel's outline, split
+			poly(h, 4, 7, 15, 3.5f, 20.5f, 15, 7, 20.5f); h.close();
+			poly(h, 9.5f, 8, 10.5f, 10.5f); poly(h, 11.5f, 13, 12.5f, 15.5f);
+			c.drawPath(h, p);
+			p.setStyle(Paint.Style.FILL);
+			c.drawCircle(4, 7, 2, p); c.drawCircle(15, 3.5f, 2, p); c.drawCircle(20.5f, 15, 2, p); c.drawCircle(7, 20.5f, 2, p);
+			return;
+		case "coords": // a point between two axes
+			poly(h, 4, 3, 4, 20, 21, 20); poly(h, 14, 20, 14, 17); poly(h, 14, 14, 14, 12.5f); poly(h, 4, 9, 7, 9); poly(h, 10, 9, 11, 9);
+			h.addCircle(14, 9, 2.6f, Path.Direction.CW);
+			c.drawPath(h, p);
+			p.setStyle(Paint.Style.FILL);
+			c.drawCircle(14, 9, 1.1f, p);
+			return;
+		case "disease": // a leaf with "!"
+			h.moveTo(4, 19); h.cubicTo(3, 9, 9, 3.5f, 20, 4); h.cubicTo(20.5f, 15, 14, 21, 4, 19); h.close();
+			poly(h, 12, 8.5f, 12, 13);
+			c.drawPath(h, p);
+			p.setStyle(Paint.Style.FILL);
+			c.drawCircle(12, 16, 1.3f, p);
+			return;
+		case "hourglass": // the pre-harvest interval
+			poly(h, 6, 3, 18, 3); poly(h, 6, 21, 18, 21);
+			h.moveTo(8, 3); h.cubicTo(8, 8, 12, 10, 12, 12); h.cubicTo(12, 14, 8, 16, 8, 21);
+			h.moveTo(16, 3); h.cubicTo(16, 8, 12, 10, 12, 12); h.cubicTo(12, 14, 16, 16, 16, 21);
+			poly(h, 10, 18.5f, 14, 18.5f);
+			break;
+		case "icontheme": // an app's tile with a cloud
+			h.addRoundRect(new RectF(3, 3, 21, 21), 5, 5, Path.Direction.CW);
+			h.moveTo(8.5f, 16.5f); h.cubicTo(5.5f, 16.5f, 5.8f, 12.3f, 8.8f, 12.6f); h.cubicTo(9.3f, 9.2f, 14.4f, 9.2f, 15, 12.3f); h.cubicTo(18.4f, 11.8f, 18.8f, 16.5f, 15.8f, 16.5f); h.close();
+			h.addCircle(16, 8, 1.4f, Path.Direction.CW);
+			break;
+		case "night": // the night clock: a clock and a crescent
+			h.addCircle(10, 13.5f, 7.5f, Path.Direction.CW);
+			poly(h, 10, 9.5f, 10, 13.5f, 13, 13.5f);
+			h.moveTo(18.5f, 2.5f); h.cubicTo(16, 4.5f, 17.5f, 9, 21.8f, 8); h.cubicTo(20, 10.8f, 15.8f, 9.8f, 15.3f, 6.5f); h.cubicTo(15, 4.3f, 16.5f, 2.7f, 18.5f, 2.5f); h.close();
+			break;
+		case "mainscreen": // a phone with the weather on it
+			h.addRoundRect(new RectF(6, 2.5f, 18, 21.5f), 2.5f, 2.5f, Path.Direction.CW);
+			h.addCircle(12, 9, 2.6f, Path.Direction.CW);
+			poly(h, 9, 15, 15, 15); poly(h, 9, 18, 13, 18);
+			break;
+		case "5days": // a calendar page with a sun
+			h.addRoundRect(new RectF(3.5f, 5, 20.5f, 20.5f), 2.5f, 2.5f, Path.Direction.CW);
+			poly(h, 3.5f, 9.5f, 20.5f, 9.5f); poly(h, 8, 3, 8, 6.5f); poly(h, 16, 3, 16, 6.5f);
+			h.addCircle(12, 15, 2.3f, Path.Direction.CW);
+			rays(h, 12, 15, 3.6f, 4.4f);
+			break;
+		case "besthours": // a sun with a clock in it
+			h.addCircle(12, 12, 6, Path.Direction.CW);
+			poly(h, 12, 9, 12, 12, 14.3f, 13.3f);
+			rays(h, 12, 12, 8.6f, 10.3f);
+			break;
+		case "townlist": // the lists of towns: a pin and lines
+			h.moveTo(7, 13); h.cubicTo(7, 13, 3, 9.3f, 3, 6.5f); h.cubicTo(3, 1.5f, 11, 1.5f, 11, 6.5f); h.cubicTo(11, 9.3f, 7, 13, 7, 13);
+			h.addCircle(7, 6.5f, 1.3f, Path.Direction.CW);
+			poly(h, 14, 5, 21, 5); poly(h, 14, 10, 21, 10); poly(h, 3, 16, 21, 16); poly(h, 3, 21, 21, 21);
+			break;
+		case "countries": // a globe and a pin
+			h.addCircle(9, 9, 6.2f, Path.Direction.CW);
+			poly(h, 2.8f, 9, 15.2f, 9);
+			h.addOval(new RectF(6, 2.8f, 12, 15.2f), Path.Direction.CW);
+			h.moveTo(17.5f, 22); h.cubicTo(17.5f, 22, 13.5f, 18.3f, 13.5f, 15.5f); h.cubicTo(13.5f, 10.5f, 21.5f, 10.5f, 21.5f, 15.5f); h.cubicTo(21.5f, 18.3f, 17.5f, 22, 17.5f, 22);
+			h.addCircle(17.5f, 15.5f, 1.1f, Path.Direction.CW);
+			break;
+		case "offmap": // a map with a download arrow
+			poly(h, 3, 6, 9, 3.5f, 15, 6, 21, 3.5f, 21, 10); poly(h, 3, 6, 3, 20.5f, 9, 18, 11, 19); poly(h, 9, 3.5f, 9, 18);
+			poly(h, 17, 11, 17, 20.5f); poly(h, 13.5f, 17, 17, 20.5f, 20.5f, 17);
+			break;
+		case "background": // runs in the background: a battery with "play"
+			h.addRoundRect(new RectF(2.5f, 7, 19, 17), 2.5f, 2.5f, Path.Direction.CW);
+			poly(h, 21.5f, 10.5f, 21.5f, 13.5f); poly(h, 9, 9.5f, 14, 12, 9, 14.5f); h.close();
+			break;
+		case "blocker": // the phone that stops an install
+			h.addRoundRect(new RectF(4, 2.5f, 15, 21.5f), 2.5f, 2.5f, Path.Direction.CW);
+			poly(h, 8, 18.5f, 11, 18.5f);
+			h.addCircle(16.5f, 13, 5, Path.Direction.CW);
+			poly(h, 13, 16.5f, 20, 9.5f);
+			break;
 		default:
 			c.drawCircle(12, 12, 8, p);
 			return;
 		}
 		c.drawPath(h, p);
+	}
+
+	/** Lines through the points X, Y, X, Y… */
+	private static void poly(Path h, float... v) {
+		h.moveTo(v[0], v[1]);
+		for (int i = 2; i + 1 < v.length; i += 2) h.lineTo(v[i], v[i + 1]);
+	}
+
+	/** Eight rays around CX, CY, from radius R0 to R1. */
+	private static void rays(Path h, float cx, float cy, float r0, float r1) {
+		for (int i = 0; i < 8; i++) {
+			float x = (float) Math.cos(Math.PI / 4 * i), y = (float) Math.sin(Math.PI / 4 * i);
+			poly(h, cx + r0 * x, cy + r0 * y, cx + r1 * x, cy + r1 * y);
+		}
 	}
 
 	@Override

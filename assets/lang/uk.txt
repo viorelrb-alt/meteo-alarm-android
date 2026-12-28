@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Рельєф ще не завантажено
 works without internet	працює без інтернету
 Slope and lower places, from the relief of the area	Схил і низини, за рельєфом місцевості
 Terrain ›	Рельєф ›
-Download the terrain	Завантажити рельєф
 Soil type	Тип ґрунту
 Texture	Текстура
 Soil depth, cm	Глибина ґрунту, см
@@ -2984,7 +2983,7 @@ Water may stand here	Тут може стояти вода
 lower ground	нижче
 ↓ downhill	↓ униз
 higher	вище
-Downloaded last: %s. It also downloads by itself when the corners change.	Останнє завантаження: %s. Він завантажується й сам, коли змінюються кути.
+Downloaded last: %s. It downloads again by itself when the corners change.	Останнє завантаження: %s. Він сам завантажується знову, коли змінюються кути.
 On the map	На карті
 Choose a parcel first: tap its card.	Спершу виберіть ділянку: торкніться її картки.
 water may gather here	тут може накопичуватися вода
@@ -3103,7 +3102,7 @@ Open the card	Відкрити картку
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	У Fermier 3.0 олівець відкриває ділянку на карті. Контур: тягніть кут, + на стороні додає новий, довге натискання видаляє, «Знайти краї» читає їх із супутника, «Координати» відкривають точки у вікні. «Розділити» відкриває вікно: виберіть уздовж чи впоперек і кількість частин, введіть кожну площу (остання бере залишок), торкніться частини, щоб рухати чи ввести точки, потім нинішню й наступну культуру. «Зберегти» зберігає все; у контурі ↶ скасовує крок.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	У полі: кнопка-мішень показує, де ви, і похибку GPS. Дійдіть до кута й натисніть «Точка тут»; спершу торкніться кута, щоб перенести його туди. Похибка лишається біля кожної точки; середня внизу. Для більшої точності виміряйте спеціальним приладом і введіть координати.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	«Координати» в картці вибраної ділянки відкривають вікно з точками: виберіть систему (країни, градуси GPS чи UTM), експортуйте в CSV (Excel) або KML (Google Earth) чи змініть.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	У вікні шарів «Рельєф» накладається на супутник чи карту: зелене нижче, помаранчеве вище, білі лінії з’єднують однакові висоти, стрілки вказують униз, а заштриховані місця можуть тримати воду (торкніться попередження). Легенда пояснює; на карті ділянок це кольорова лінія, що відкривається дотиком. Рельєф завантажується сам; на сторінці ділянки «Рельєф» показує ту саму картину й завантажує вручну.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	У вікні шарів «Рельєф» накладається на супутник чи карту: зелене нижче, помаранчеве вище, білі лінії з’єднують однакові висоти, стрілки вказують униз, а заштриховані місця можуть тримати воду (торкніться попередження). Легенда пояснює; на карті ділянок це кольорова лінія, що відкривається дотиком. Рельєф завантажується сам; на сторінці ділянки «Рельєф» показує ту саму картину.
 Allow the location to use “Point here”.	Дозвольте місцеположення, щоб користуватися «Точка тут».
 Waiting for the GPS… Keep the location on, under open sky.	Очікування GPS… Не вимикайте місцеположення, під відкритим небом.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Низька точність: ±%s м. Постійте мить під відкритим небом.
@@ -3299,3 +3298,12 @@ Read	Читати
 Start	Почати
 Show me	Покажи
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Довідка. Почніть із першої вкладки, «Почніть тут»: уроки та часті запитання. «Покажи» відкриває потрібний крок і повертає назад.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Ділянки › Статист. · PDF › вкладка Робоче › Рельєф (або Дані ділянки › Рельєф). Вікно показує ухил, куди знижується місцевість і де може збиратися вода. Ділянка повинна мати кути на карті; рельєф завантажується сам (один раз потрібен інтернет).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Ділянки › Статист. · PDF › PDF · CSV › Звіт PDF. На першій сторінці є креслення рельєфу ділянки. Для креслення потрібні кути ділянки; застосунок сам завантажує рельєф, а звіт на нього чекає. У Fermier 3.0 той самий звіт у Експорт › PDF.
+Terrain: slope and water	Рельєф: ухил і вода
+The terrain in the PDF	Рельєф у звіті PDF
+Where the parcel slopes and where water may stay.	Куди знижується ділянка і де може залишитися вода.
+The PDF report of a parcel has its drawing on the first page.	У звіті PDF на першій сторінці є креслення ділянки.
+example	приклад
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Бракує креслення рельєфу: рельєф не вдалося завантажити. З інтернетом він завантажиться сам; потім збережіть звіт ще раз.
+It downloads by itself when the internet is back.	Завантажиться сам, коли повернеться інтернет.

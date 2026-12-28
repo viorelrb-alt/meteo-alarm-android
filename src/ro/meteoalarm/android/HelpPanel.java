@@ -104,6 +104,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		LinearLayout.LayoutParams sbp = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
 		sbp.rightMargin = (int) (10 * dp);
 		top.addView(sizeBtn, sbp);
+		topRow = top;
 		top.addView(close);
 		// v5.24 (Viorel): the same bar on top as About; swiping it (or the title) down closes Help.
 		handle = new View(c);
@@ -441,6 +442,22 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		return this;
 	}
 
+	private View picture;
+	private View about;
+	private LinearLayout topRow;
+
+	/** v3.023.03: a (?) in the title row, for the pages that use this window (not for Help itself). */
+	void about(String title, String text) {
+		about = SheetHelp.button((android.app.Activity) getContext(), dark, title, text);
+		topRow.addView(about, topRow.indexOfChild(sizeBtn));
+	}
+
+	/** The next card with a short text shows this picture under it. */
+	HelpPanel picture(View v) {
+		picture = v;
+		return this;
+	}
+
 	/** A heading inside a section (no tab of its own). */
 	void heading(String text) {
 		TextView t = new TextView(getContext());
@@ -771,6 +788,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	/** Starts a new help text: TITLE, the close button's label, the theme. */
 	void begin(String head, String closeLabel, boolean d) {
 		dark = d;
+		if (about != null) topRow.removeView(about);
+		about = null;
 		setBackgroundColor(0);
 		// v5.24 (Viorel): the window itself is frosted glass; the screen behind it stays sharp.
 		panel.setBackground(Glass.frostBg(panel, 30 * dp, dark, dp, false));
@@ -802,6 +821,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		cards.clear();
 		brief = key = null;
 		fold = null;
+		group = null;
 		sections.clear();
 		tabViews.clear();
 		boxes.clear();
@@ -820,6 +840,20 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		ts = TextSize.get(getContext());
 		TextSize.apply(title, ts);
 	}
+
+	/** The sections that follow, until the next group, share one tab NAME. */
+	void group(String name) {
+		group = new LinearLayout(getContext());
+		group.setOrientation(LinearLayout.VERTICAL);
+		list.addView(group);
+		box = null;
+		pair = null;
+		tab(name, group);
+		tabsScroll.setVisibility(!side && tabViews.size() >= 3 ? VISIBLE : GONE);
+	}
+
+	/** The open group (null: every section has its own tab). */
+	private LinearLayout group;
 
 	/** A section title. */
 	void section(String text) {
@@ -846,7 +880,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		box.setOrientation(LinearLayout.VERTICAL);
 		box.setPadding((int) (4 * dp), 0, (int) (4 * dp), (int) (4 * dp));
 		pair = null;
-		list.addView(box);
+		(group != null ? group : list).addView(box);
 		box.addView(t);
 		sections.add(t);
 		if (two) {
@@ -854,8 +888,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			list.removeCallbacks(sameSize);
 			list.post(sameSize);
 		}
-		tab(text, box);
-		tabsScroll.setVisibility(!side && sections.size() >= 3 ? VISIBLE : GONE);
+		if (group == null) tab(text, box);
+		tabsScroll.setVisibility(!side && tabViews.size() >= 3 ? VISIBLE : GONE);
 	}
 
 	/** v2.108 (Viorel): a row with a round ↻ button and WHAT (when the list was last updated). */
@@ -1128,6 +1162,12 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 			b.setLineSpacing(0, 1.1f);
 			b.setText(brief);
 			txt.addView(b);
+			if (picture != null) {
+				LinearLayout.LayoutParams pl = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
+				pl.topMargin = (int) (8 * dp);
+				txt.addView(picture, pl);
+				picture = null;
+			}
 			fold = new Fold();
 			cards.add(row);
 			boolean long1 = what != null && what.length() > 0;

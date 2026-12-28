@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Teren još nije preuzet
 works without internet	radi bez interneta
 Slope and lower places, from the relief of the area	Nagib i niža mjesta, iz reljefa područja
 Terrain ›	Teren ›
-Download the terrain	Preuzmi teren
 Soil type	Tip tla
 Texture	Tekstura
 Soil depth, cm	Dubina tla, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Ovdje može stajati voda
 lower ground	niže
 ↓ downhill	↓ nizbrdo
 higher	više
-Downloaded last: %s. It also downloads by itself when the corners change.	Zadnje preuzimanje: %s. Preuzima se i sam kad se promijene kutovi.
+Downloaded last: %s. It downloads again by itself when the corners change.	Zadnje preuzimanje: %s. Ponovno se preuzima sam kad se promijene kutovi.
 On the map	Na karti
 Choose a parcel first: tap its card.	Najprije odaberite parcelu: dodirnite njezinu pločicu.
 water may gather here	ovdje se može skupljati voda
@@ -3103,7 +3102,7 @@ Open the card	Otvori karticu
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	U Fermier 3.0 olovka otvara parcelu na karti. Obris: povucite kut, + na stranici dodaje novi, dugi pritisak ga briše, „Nađi rubove“ čita ih sa satelita, „Koordinate“ otvaraju točke u prozoru. Podijeli otvara prozor: odaberite po duljini ili širini i broj dijelova, upišite svaku površinu (zadnji dobiva ostatak), dodirnite dio za pomicanje ili upis točaka, zatim sadašnju i sljedeću kulturu. Spremi čuva oboje; kod obrisa ↶ poništava korak.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Na polju: gumb mete pokazuje gdje ste i GPS pogrešku. Dođite do kuta i pritisnite „Točka ovdje“; najprije dodirnite kut da ga premjestite tamo. Pogreška ostaje uz svaku točku; prosjek je dolje. Za veću preciznost mjerite stručnom opremom i upišite koordinate.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Koordinate“ na kartici odabrane parcele otvaraju prozor s točkama: odaberite sustav (države, GPS stupnjeve ili UTM), izvezite kao CSV (Excel) ili KML (Google Earth) ili ih uredite.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	U okviru slojeva Teren ide preko satelita ili karte: zeleno je niže, narančasto više, bijele crte spajaju jednake visine, strelice pokazuju nizbrdo, a šrafirana mjesta mogu zadržati vodu (dodirnite upozorenje). Legenda to objašnjava; na karti parcela to je obojena crta koja se otvara dodirom. Reljef se preuzima sam; na stranici parcele „Teren“ pokazuje istu sliku i preuzima je ručno.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	U okviru slojeva Teren ide preko satelita ili karte: zeleno je niže, narančasto više, bijele crte spajaju jednake visine, strelice pokazuju nizbrdo, a šrafirana mjesta mogu zadržati vodu (dodirnite upozorenje). Legenda to objašnjava; na karti parcela to je obojena crta koja se otvara dodirom. Reljef se preuzima sam; na stranici parcele „Teren“ pokazuje istu sliku.
 Allow the location to use “Point here”.	Dopustite lokaciju za „Točka ovdje“.
 Waiting for the GPS… Keep the location on, under open sky.	Čeka se GPS… Neka lokacija bude uključena, pod otvorenim nebom.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Slaba preciznost: ±%s m. Stanite na trenutak, pod otvorenim nebom.
@@ -3299,3 +3298,12 @@ Read	Čitaj
 Start	Pokreni
 Show me	Pokaži mi
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Pomoć. Počnite s prvom karticom, Počnite ovdje: vodiči i najčešća pitanja. „Pokaži mi“ otvara pravi korak i vraća vas.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Parcele › Statistika · PDF › kartica Operativno › Teren (ili Podaci o parceli › Teren). Prozor pokazuje nagib, kamo se teren spušta i gdje se može skupljati voda. Parcela treba imati kutove na karti; reljef se preuzima sam (jednom treba internet).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Parcele › Statistika · PDF › PDF · CSV › Izvješće PDF. Na prvoj stranici je crtež terena parcele. Za crtež su potrebni kutovi parcele; aplikacija sama preuzima reljef i izvješće ga čeka. U Fermier 3.0 isto je izvješće pod Izvoz › PDF.
+Terrain: slope and water	Teren: nagib i voda
+The terrain in the PDF	Teren u izvješću PDF
+Where the parcel slopes and where water may stay.	Kamo se parcela spušta i gdje voda može ostati.
+The PDF report of a parcel has its drawing on the first page.	Izvješće PDF o parceli ima njezin crtež na prvoj stranici.
+example	primjer
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Nedostaje crtež terena: reljef nije bilo moguće preuzeti. S internetom se preuzima sam; zatim ponovno spremite izvješće.
+It downloads by itself when the internet is back.	Preuzima se sam kad se internet vrati.

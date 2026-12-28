@@ -185,7 +185,7 @@ final class FirstAsks {
 		card.setPadding(Math.round(14 * dp), Math.round(4 * dp), Math.round(10 * dp), Math.round(4 * dp));
 		String[][] rows = { { "locate", Tr.t("Location", "Localizare"), Tr.t("The forecast and the warnings for the exact place where you are.", "Prognoza și avertizările pentru locul exact în care ești.") },
 				{ "bell", Tr.t("Notifications", "Notificări"), Tr.t("Rain, warnings and earthquakes, even with the app closed.", "Ploaie, avertizări și cutremure, chiar cu aplicația închisă.") },
-				{ "sync", Tr.t("Run in the background", "Rulare în fundal"), Tr.t("So the rain alerts come on time, not late.", "Ca alertele de ploaie să vină la timp, nu cu întârziere.") },
+				{ "background", Tr.t("Run in the background", "Rulare în fundal"), Tr.t("So the rain alerts come on time, not late.", "Ca alertele de ploaie să vină la timp, nu cu întârziere.") },
 				{ "locate", Tr.t("Allow all the time", "Permite tot timpul"), Tr.t("Location also with the app closed, so the widgets follow your position.", "Locația și cu aplicația închisă, ca widgeturile să urmeze poziția ta.") } };
 		boolean first = true;
 		for (int k = 0; k < ROWS; k++) {

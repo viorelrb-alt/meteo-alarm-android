@@ -22,6 +22,14 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	private final View scrim;
 	private final LinearLayout sheet;
 	private final TextView title, text;
+	private LinearLayout head;
+	private View about;
+
+	/** v3.023.03: a (?) before the ✕ of the window now shown. */
+	void about(android.app.Activity a, boolean dark, String title, String text) {
+		about = SheetHelp.button(a, dark, title, text);
+		head.addView(about, head.indexOfChild(closeX));
+	}
 	private final ScrollView scroll;
 	private final Button primary, secondary, left;
 	private final float dp;
@@ -111,6 +119,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		xl.leftMargin = (int) (10 * dp);
 		head.addView(closeX, xl);
 		sheet.addView(head);
+		this.head = head;
 		// v3.61 (Viorel): with three buttons (Settings · Don't show again · Continue) the row was wider
 		// than the screen and the left button went off the left edge: the labels now get smaller
 		// (and the buttons narrower) until the whole row fits.
@@ -458,6 +467,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	 * button, a tap above, a swipe or Back), instead of closing it: it usually shows another text.
 	 */
 	void show(String t, String msg, String primaryLabel, Runnable action, String closeLabel, Runnable closed) {
+		if (about != null) head.removeView(about);
+		about = null;
 		onClose = closed;
 		title.setText(t);
 		titleTaps(null);

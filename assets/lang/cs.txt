@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Terén zatím není stažen
 works without internet	funguje bez internetu
 Slope and lower places, from the relief of the area	Sklon a nižší místa, z reliéfu oblasti
 Terrain ›	Terén ›
-Download the terrain	Stáhnout terén
 Soil type	Typ půdy
 Texture	Textura
 Soil depth, cm	Hloubka půdy, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Tady může stát voda
 lower ground	níž
 ↓ downhill	↓ z kopce
 higher	výš
-Downloaded last: %s. It also downloads by itself when the corners change.	Naposledy staženo: %s. Stáhne se i sám, když se změní rohy.
+Downloaded last: %s. It downloads again by itself when the corners change.	Naposledy staženo: %s. Když se změní rohy, stáhne se znovu sám.
 On the map	Na mapě
 Choose a parcel first: tap its card.	Nejdřív vyberte parcelu: klepněte na její kartu.
 water may gather here	zde se může hromadit voda
@@ -3103,7 +3102,7 @@ Open the card	Otevřít kartu
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Ve Fermier 3.0 tužka otevře pozemek na mapě. Obrys: táhněte roh, + na straně přidá další, dlouhý stisk ho smaže, „Najít okraje“ je přečte ze satelitu, „Souřadnice“ otevřou body v okně. Rozdělit otevře okno: zvolte podélně nebo napříč a počet částí, zapište každou výměru (poslední dostane zbytek), klepnutím na část posuňte nebo zapište body, pak plodinu nyní a příští. Uložit zachová obojí; u obrysu ↶ vrátí krok.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	V poli: tlačítko terče ukáže, kde jste, a chybu GPS. Dojděte do rohu a stiskněte „Bod zde“; nejprve klepněte na roh, chcete-li ho tam přesunout. Chyba zůstává u každého bodu; průměr je dole. Pro větší přesnost měřte odborným přístrojem a souřadnice zapište.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Souřadnice“ na kartě vybraného pozemku otevřou okno s body: zvolte systém (dané země, stupně GPS nebo UTM), exportujte jako CSV (Excel) či KML (Google Earth) nebo upravte.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V nabídce vrstev se Terén klade na satelit nebo mapu: zelená je níž, oranžová výš, bílé čáry spojují stejnou výšku, šipky míří dolů a šrafovaná místa mohou držet vodu (klepněte na varování). Legenda to vysvětluje; na mapě pozemků je to barevná čára, která se otevře klepnutím. Reliéf se stahuje sám; na stránce pozemku „Terén“ ukáže stejný obraz a stáhne ho ručně.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	V nabídce vrstev se Terén klade na satelit nebo mapu: zelená je níž, oranžová výš, bílé čáry spojují stejnou výšku, šipky míří dolů a šrafovaná místa mohou držet vodu (klepněte na varování). Legenda to vysvětluje; na mapě pozemků je to barevná čára, která se otevře klepnutím. Reliéf se stahuje sám; na stránce pozemku „Terén“ ukáže stejný obraz.
 Allow the location to use “Point here”.	Povolte polohu, abyste mohli použít „Bod zde“.
 Waiting for the GPS… Keep the location on, under open sky.	Čekání na GPS… Nechte polohu zapnutou, pod otevřeným nebem.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Slabá přesnost: ±%s m. Chvíli stůjte, pod otevřeným nebem.
@@ -3299,3 +3298,12 @@ Read	Číst
 Start	Spustit
 Show me	Ukaž mi
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Nápověda. Začněte první kartou, Začněte zde: průvodci a nejčastější otázky. „Ukaž mi“ otevře správný krok a vrátí vás.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Pozemky › Statistika · PDF › karta Provoz › Terén (nebo Údaje o parcele › Terén). Okno ukazuje sklon, kam se terén svažuje a kde se může držet voda. Pozemek musí mít rohy na mapě; reliéf se stáhne sám (jednou potřebuje internet).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Pozemky › Statistika · PDF › PDF · CSV › Zpráva PDF. Na první stránce je nákres terénu pozemku. Nákres potřebuje rohy pozemku; aplikace stáhne reliéf sama a zpráva na něj počká. Ve Fermier 3.0 je stejná zpráva pod Export › PDF.
+Terrain: slope and water	Terén: sklon a voda
+The terrain in the PDF	Terén ve zprávě PDF
+Where the parcel slopes and where water may stay.	Kam se pozemek svažuje a kde může zůstat voda.
+The PDF report of a parcel has its drawing on the first page.	Zpráva PDF o pozemku má na první stránce jeho nákres.
+example	příklad
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Chybí nákres terénu: reliéf se nepodařilo stáhnout. S internetem se stáhne sám; pak zprávu uložte znovu.
+It downloads by itself when the internet is back.	Stáhne se sám, až se obnoví internet.

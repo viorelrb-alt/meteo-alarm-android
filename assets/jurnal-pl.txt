@@ -1,5 +1,7 @@
-Obecna wersja: v.3.023.01 · 28.12.2026
+Obecna wersja: v.3.023.03 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
+»@map Teren sam|Rzeźba działki pobiera się sama, bez przycisku; raport PDF na nią czeka.
+»@help Ikony|Każda funkcja ma teraz własną ikonę.
 »@help Nowa pomoc|Na całym ekranie, z kartą „Zacznij tutaj” i przyciskami „Pokaż”, które otwierają samouczek na właściwym kroku.
 »@log Ostrzeżenia według miejscowości|Dziennik pokazuje, czy obszar miejscowości miał ostrzeżenie, czy nazwy się nie zgadzają.
 »@parcel Podział na całym ekranie|Wybierz wzdłuż lub w poprzek, liczbę części i powierzchnie; przesuń lub wpisz punkty i wybierz uprawę.

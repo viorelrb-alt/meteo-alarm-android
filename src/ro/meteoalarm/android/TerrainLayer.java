@@ -394,15 +394,24 @@ final class TerrainLayer {
 	/** Off in the screen tests that need the relief to stay missing. */
 	static boolean auto = true;
 
-	/** Downloads (or works out again) the terrain of the parcels that miss it; CHANGED runs after each one. */
+	/** Those waiting for one parcel's relief: run once, when it comes (WANTS) or at the first try that fails (FAILS). */
+	private static final Map<Long, List<Runnable>> wants = new java.util.HashMap<Long, List<Runnable>>(), fails = new java.util.HashMap<Long, List<Runnable>>();
+	/** The parcels that failed in this pass: the others go on, these are tried again later. */
+	private static final java.util.Set<Long> failed = new java.util.HashSet<Long>();
+
+	/** True when the parcel's relief is saved and was worked out for its corners of now. */
+	static boolean ready(Context ctx, Parcels.Parcel p) {
+		ParcelData3.Terrain t = ParcelData3.Terrain.load(ctx, p.id);
+		return t != null && (t.key == 0 || t.key == key(p.corners));
+	}
+
+	/** Downloads (or works out again) the terrain of the parcels that miss it; CHANGED (may be null) runs after each one. */
 	static void sync(Context ctx, List<Parcels.Parcel> parcels, Runnable after) {
 		if (!auto) return;
 		final Context app = ctx.getApplicationContext();
-		changed = after;
+		if (after != null) changed = after;
 		for (Parcels.Parcel p : parcels) {
-			if (p.corners == null || p.corners.length < 6) continue;
-			ParcelData3.Terrain t = ParcelData3.Terrain.load(app, p.id);
-			if (t != null && (t.key == 0 || t.key == key(p.corners))) continue;
+			if (p.corners == null || p.corners.length < 6 || ready(app, p)) continue;
 			synchronized (waiting) {
 				waiting.put(p.id, p);
 			}
@@ -411,48 +420,117 @@ final class TerrainLayer {
 		work(app);
 	}
 
+	/** v3.023.03 (Viorel 28.12): when the app starts, every parcel that misses its relief gets it; the check is off the screen's thread. */
+	static void start(Context ctx) {
+		final Context app = ctx.getApplicationContext();
+		ui.postDelayed(new Runnable() {
+			public void run() {
+				new Thread(new Runnable() {
+					public void run() {
+						sync(app, Parcels.all(app), null);
+					}
+				}).start();
+			}
+		}, 3000);
+	}
+
+	/** This parcel's relief is wanted now: first in the queue. */
+	static void need(Context ctx, Parcels.Parcel p, Runnable ok, Runnable fail) {
+		final Context app = ctx.getApplicationContext();
+		boolean corners = p.corners != null && p.corners.length >= 6;
+		if (corners && ready(app, p)) {
+			if (ok != null) ok.run();
+			return;
+		}
+		if (!corners || !auto) {
+			if (fail != null) ui.post(fail);
+			return;
+		}
+		synchronized (waiting) {
+			Map<Long, Parcels.Parcel> rest = new LinkedHashMap<Long, Parcels.Parcel>(waiting);
+			rest.remove(p.id);
+			waiting.clear();
+			waiting.put(p.id, p);
+			waiting.putAll(rest);
+			failed.remove(p.id);
+			if (ok != null) add(wants, p.id, ok);
+			if (fail != null) add(fails, p.id, fail);
+		}
+		watch(app);
+		work(app);
+	}
+
+	private static void add(Map<Long, List<Runnable>> m, long id, Runnable r) {
+		List<Runnable> l = m.get(id);
+		if (l == null) m.put(id, l = new ArrayList<Runnable>());
+		l.add(r);
+	}
+
 	private static void work(final Context app) {
 		synchronized (waiting) {
 			if (running || waiting.isEmpty()) return;
 			running = true;
+			failed.clear();
 		}
 		new Thread(new Runnable() {
 			public void run() {
-				boolean failed = false;
-				while (!failed) {
-					Parcels.Parcel p;
+				while (true) {
+					Parcels.Parcel p = null;
 					synchronized (waiting) {
-						if (waiting.isEmpty()) break;
-						p = waiting.values().iterator().next();
+						for (Parcels.Parcel q : waiting.values()) if (!failed.contains(q.id)) {
+							p = q;
+							break;
+						}
+						if (p == null) {
+							running = false;
+							break;
+						}
 					}
+					final long id = p.id;
+					List<Runnable> run = null;
+					boolean done = false;
 					try {
 						ParcelData3.Terrain t = ParcelData3.Terrain.compute(app, p, null);
 						Log3.i(app, "TEREN", p.name + ": descărcat singur · " + t.summary());
-						synchronized (waiting) {
-							waiting.remove(p.id);
-						}
-						ui.post(new Runnable() {
-							public void run() {
-								if (changed != null) changed.run();
-							}
-						});
+						done = true;
 					} catch (Exception e) {
 						Log.i(app, "TEREN", p.name + ": fără relief acum (" + e.getMessage() + "), se reia");
-						failed = true;
 					}
+					synchronized (waiting) {
+						if (done) {
+							waiting.remove(id);
+							fails.remove(id);
+							run = wants.remove(id);
+						} else {
+							failed.add(id);
+							run = fails.remove(id);
+						}
+					}
+					final List<Runnable> then = run;
+					final boolean came = done;
+					ui.post(new Runnable() {
+						public void run() {
+							if (came && changed != null) changed.run();
+							if (then != null) for (Runnable r : then) r.run();
+						}
+					});
 				}
 				synchronized (waiting) {
-					running = false;
+					if (waiting.isEmpty()) return;
 				}
-				if (failed) ui.postDelayed(new Runnable() {
-					public void run() {
-						work(app);
-					}
-				}, 60000);
-				else work(app);
+				ui.removeCallbacks(again);
+				retryFor = app;
+				ui.postDelayed(again, 60000);
 			}
 		}).start();
 	}
+
+	private static Context retryFor;
+	private static final Runnable again = new Runnable() {
+		public void run() {
+			work(retryFor);
+		}
+	};
 
 	/** The internet came back: try at once. */
 	private static void watch(final Context app) {

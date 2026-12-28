@@ -147,9 +147,21 @@ final class PlotPage {
 				"Linia din dreapta sus a hărților cu parcele, sub butoane, are mereu 2 cm; cifrele ei se schimbă când mărești. Atinge-o ca să vezi cât înseamnă 1 cm de pe ecran pe teren. Harta nu mărește mai mult decât are imagini clare.");
 	}
 
+	/** v3.023.03 (Viorel 28.12): the window "Terrain" of a parcel: what it shows and the way to it. */
+	static String helpTerrainWindow() {
+		return Tr.t("Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).",
+				"Parcele › Statistică · PDF › fila Operațional › Terenul (sau Datele parcelei › Terenul). Fereastra arată panta, încotro coboară terenul și unde se poate aduna apa. Parcela are nevoie de colțuri pe hartă; relieful se descarcă singur (cu internet, o dată).");
+	}
+
+	/** v3.023.03: the drawing in the PDF report of a parcel. */
+	static String helpPdfTerrain() {
+		return Tr.t("Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.",
+				"Parcele › Statistică · PDF › PDF · CSV › Raport PDF. Prima pagină are desenul terenului parcelei. Desenul cere colțurile parcelei; aplicația descarcă singură relieful, iar raportul îl așteaptă. În Fermier 3.0, același raport e la Exportă › PDF.");
+	}
+
 	static String helpGround() {
-		return Tr.t("In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.",
-				"În caseta de straturi, Terenul se pune peste satelit sau hartă: verde e mai jos, portocaliu mai sus, liniile albe unesc locurile de aceeași înălțime, săgețile arată încotro coboară, iar în locurile hașurate poate bălti apa (atinge avertizarea). Legenda le explică; pe harta Parcele e o linie colorată care se deschide cu o atingere. Relieful se descarcă singur; pe pagina parcelei, Terenul arată aceeași imagine și îl descarcă manual.");
+		return Tr.t("In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.",
+				"În caseta de straturi, Terenul se pune peste satelit sau hartă: verde e mai jos, portocaliu mai sus, liniile albe unesc locurile de aceeași înălțime, săgețile arată încotro coboară, iar în locurile hașurate poate bălti apa (atinge avertizarea). Legenda le explică; pe harta Parcele e o linie colorată care se deschide cu o atingere. Relieful se descarcă singur; pe pagina parcelei, Terenul arată aceeași imagine.");
 	}
 
 	boolean back() {
@@ -317,7 +329,7 @@ final class PlotPage {
 		});
 		LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(fb, fb);
 		gl.leftMargin = k.px(6);
-		cap.addView(gps, gl);
+		cap.addView(Tour.mark(gps, "gps"), gl);
 		FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.RIGHT);
 		cl.setMargins(0, mg, land ? panelW + 2 * mg : mg, 0);
 		page.addView(cap, cl);

@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	It-terren għadu ma niżżilx
 works without internet	jaħdem mingħajr internet
 Slope and lower places, from the relief of the area	Inklinazzjoni u postijiet baxxi, mir-rilief taż-żona
 Terrain ›	Terren ›
-Download the terrain	Niżżel it-terren
 Soil type	Tip ta' ħamrija
 Texture	Struttura
 Soil depth, cm	Fond tal-ħamrija, ċm
@@ -2984,7 +2983,7 @@ Water may stand here	Hawn jista' joqgħod l-ilma
 lower ground	aktar baxx
 ↓ downhill	↓ niżla
 higher	aktar għoli
-Downloaded last: %s. It also downloads by itself when the corners change.	L-aħħar tniżżil: %s. Jitniżżel ukoll waħdu meta jinbidlu l-irkejjen.
+Downloaded last: %s. It downloads again by itself when the corners change.	L-aħħar tniżżil: %s. Jerġa’ jitniżżel waħdu meta jinbidlu l-irkejjen.
 On the map	Fuq il-mappa
 Choose a parcel first: tap its card.	L-ewwel agħżel għalqa: agħfas il-kaxxa tagħha.
 water may gather here	hawn jista' jinġema' l-ilma
@@ -3103,7 +3102,7 @@ Open the card	Iftaħ il-karta
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	F’Fermier 3.0 il-lapes jiftaħ ir-raba’ fuq il-mappa. Kontorn: iġbed kantuniera, + fuq naħa żżid waħda, għafsa twila tħassarha, “Sib it-truf” taqrahom mis-satellita, “Koordinati” tiftaħ il-punti f’tieqa. Aqsam tiftaħ tieqa: agħżel fit-tul jew fil-wisa’ u kemm partijiet, ikteb kull erja (l-aħħar waħda tieħu l-bqija), agħfas parti biex tmexxi jew tikteb punti, imbagħad l-uċuħ ta’ issa u li jmiss. Issejvja żżomm it-tnejn; fil-kontorn ↶ jannulla pass.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Fil-għalqa: il-buttuna tal-mira turi fejn int u l-iżball GPS. Mur f’kantuniera u agħfas “Punt hawn”; l-ewwel agħfas kantuniera biex tmexxiha hemm. L-iżball jibqa’ ħdejn kull punt; il-medja tinsab isfel. Għal aktar preċiżjoni, kejjel b’tagħmir speċjalizzat u ikteb il-koordinati.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	“Koordinati”, fil-karta tar-raba’ magħżul, tiftaħ tieqa bil-punti: agħżel is-sistema (tal-pajjiż, gradi GPS jew UTM), esporta bħala CSV (Excel) jew KML (Google Earth), jew editjahom.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Fil-kaxxa tas-saffi, it-Terren imur fuq is-satellita jew il-mappa: aħdar aktar baxx, oranġjo aktar għoli, il-linji bojod jgħaqqdu għoli ugwali, il-vleġeġ juru n-niżla u l-postijiet imrammġin jistgħu jżommu l-ilma (agħfas it-twissija). Il-leġġenda tispjegahom; fuq il-mappa tar-raba’ hija linja kkulurita li tinfetaħ b’għafsa. Ir-riljiev jitniżżel waħdu; fil-paġna tar-raba’, “Terren” juri l-istess stampa u jniżżilha bl-idejn.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Fil-kaxxa tas-saffi, it-Terren imur fuq is-satellita jew il-mappa: aħdar aktar baxx, oranġjo aktar għoli, il-linji bojod jgħaqqdu għoli ugwali, il-vleġeġ juru n-niżla u l-postijiet imrammġin jistgħu jżommu l-ilma (agħfas it-twissija). Il-leġġenda tispjegahom; fuq il-mappa tar-raba’ hija linja kkulurita li tinfetaħ b’għafsa. Ir-riljiev jitniżżel waħdu; fil-paġna tar-raba’, “Terren” juri l-istess stampa.
 Allow the location to use “Point here”.	Ippermetti l-post biex tuża “Punt hawn”.
 Waiting for the GPS… Keep the location on, under open sky.	Nistennew il-GPS… Ħalli l-post mixgħul, taħt sema miftuħ.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Preċiżjoni dgħajfa: ±%s m. Ieqaf mument, taħt sema miftuħ.
@@ -3299,3 +3298,12 @@ Read	Aqra
 Start	Ibda
 Show me	Urini
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Għajnuna. Ibda bl-ewwel tab, Ibda minn hawn: it-tutorials u l-aktar mistoqsijiet komuni. "Urini" jiftaħ il-pass it-tajjeb u jġibek lura.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Għelieqi › Statistika · PDF › it-tab Operattiv › Terren (jew Dejta tal-parcella › Terren). It-tieqa turi ż-żurżieqa, lejn fejn tinżel l-art u fejn jista’ jinġabar l-ilma. Il-parcella trid ikollha l-kantunieri fuq il-mappa; ir-riljiev jitniżżel waħdu (jeħtieġ l-internet darba).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Għelieqi › Statistika · PDF › PDF · CSV › Rapport PDF. L-ewwel paġna fiha d-disinn tat-terren tal-parcella. Id-disinn jeħtieġ il-kantunieri tal-parcella; l-app tniżżel ir-riljiev waħedha u r-rapport jistennieh. F’Fermier 3.0 l-istess rapport jinsab taħt Esporta › PDF.
+Terrain: slope and water	Terren: żurżieqa u ilma
+The terrain in the PDF	It-terren fir-rapport PDF
+Where the parcel slopes and where water may stay.	Lejn fejn tinżel il-parcella u fejn jista’ jibqa’ l-ilma.
+The PDF report of a parcel has its drawing on the first page.	Ir-rapport PDF tal-parcella fih id-disinn tagħha fl-ewwel paġna.
+example	eżempju
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Id-disinn tat-terren huwa nieqes: ir-riljiev ma setax jitniżżel. Bl-internet jitniżżel waħdu; imbagħad erġa’ ssejvja r-rapport.
+It downloads by itself when the internet is back.	Jitniżżel waħdu meta jerġa’ jiġi l-internet.

@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Níl an tír-raon íoslódáilte fós
 works without internet	oibríonn sé gan idirlíon
 Slope and lower places, from the relief of the area	Fána agus áiteanna níos ísle, ó thaobhchruth an cheantair
 Terrain ›	Tír-raon ›
-Download the terrain	Íoslódáil an tír-raon
 Soil type	Cineál ithreach
 Texture	Uigeacht
 Soil depth, cm	Doimhneacht na hithreach, cm
@@ -2984,7 +2983,7 @@ Water may stand here	D'fhéadfadh uisce fanacht anseo
 lower ground	níos ísle
 ↓ downhill	↓ le fána
 higher	níos airde
-Downloaded last: %s. It also downloads by itself when the corners change.	Íoslódáilte go deireanach: %s. Íoslódálann sí léi féin freisin nuair a athraíonn na cúinní.
+Downloaded last: %s. It downloads again by itself when the corners change.	Íoslódáilte go deireanach: %s. Íoslódálann sí léi féin arís nuair a athraíonn na cúinní.
 On the map	Ar an léarscáil
 Choose a parcel first: tap its card.	Roghnaigh gort ar dtús: tapáil a thíl.
 water may gather here	d'fhéadfadh uisce bailiú anseo
@@ -3103,7 +3102,7 @@ Open the card	Oscail an cárta
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	In Fermier 3.0 osclaíonn an peann luaidhe an píosa talún ar an léarscáil. Imlíne: tarraing cúinne, cuireann + ar thaobh ceann leis, scriosann brú fada é, léann “Aimsigh na himill” ón tsatailít iad, osclaíonn “Comhordanáidí” na pointí i bhfuinneog. Osclaíonn Roinn fuinneog: roghnaigh ar fad nó ar leithead agus cé mhéad cuid, clóscríobh gach achar (faigheann an ceann deiridh an fuílleach), tapáil cuid chun pointí a bhogadh nó a chlóscríobh, ansin an barr anois agus an chéad cheann eile. Coinníonn Sábháil an dá rud; ar an imlíne cealaíonn ↶ céim.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Sa pháirc: taispeánann cnaipe na sprice cá bhfuil tú agus an earráid GPS. Siúil go cúinne agus brúigh “Pointe anseo”; tapáil cúinne ar dtús chun é a bhogadh ansin. Fanann an earráid in aice gach pointe; tá an meán ag an mbun. Le haghaidh tuilleadh cruinnis, tomhais le trealamh speisialta agus clóscríobh na comhordanáidí.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Osclaíonn “Comhordanáidí”, i gcárta an phíosa roghnaithe, fuinneog lena phointí: roghnaigh an córas (córas na tíre, céimeanna GPS nó UTM), easpórtáil mar CSV (Excel) nó KML (Google Earth), nó cuir in eagar iad.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I mbosca na sraitheanna téann Tír-raon os cionn na satailíte nó na léarscáile: tá glas níos ísle, oráiste níos airde, ceanglaíonn na línte bána airdí cothroma, díríonn na saigheada le fána agus féadfaidh na háiteanna scáthlínithe uisce a choinneáil (tapáil an rabhadh). Míníonn an eochair iad; ar léarscáil na bpíosaí is líne dhaite í a osclaíonn le tapáil. Íoslódáiltear an rilíf léi féin; ar leathanach an phíosa taispeánann “Tír-raon” an pictiúr céanna agus íoslódálann de láimh é.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	I mbosca na sraitheanna téann Tír-raon os cionn na satailíte nó na léarscáile: tá glas níos ísle, oráiste níos airde, ceanglaíonn na línte bána airdí cothroma, díríonn na saigheada le fána agus féadfaidh na háiteanna scáthlínithe uisce a choinneáil (tapáil an rabhadh). Míníonn an eochair iad; ar léarscáil na bpíosaí is líne dhaite í a osclaíonn le tapáil. Íoslódáiltear an rilíf léi féin; ar leathanach an phíosa taispeánann “Tír-raon” an pictiúr céanna.
 Allow the location to use “Point here”.	Ceadaigh an suíomh chun “Pointe anseo” a úsáid.
 Waiting for the GPS… Keep the location on, under open sky.	Ag fanacht leis an GPS… Coinnigh an suíomh ar siúl, faoin spéir oscailte.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Cruinneas lag: ±%s m. Fan socair nóiméad, faoin spéir oscailte.
@@ -3299,3 +3298,12 @@ Read	Léigh
 Start	Tosaigh
 Show me	Taispeáin
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Cabhair. Tosaigh leis an gcéad chluaisín, Tosaigh anseo: na treoracha agus na ceisteanna is coitianta. Osclaíonn "Taispeáin" an chéim cheart agus tugann ar ais thú.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Páirceanna › Staitisticí · PDF › an cluaisín Oibríochtúil › Tír-raon (nó Sonraí na páirce › Tír-raon). Taispeánann an fhuinneog an fána, cá dtiteann an talamh agus cá bhféadfadh uisce bailiú. Ní mór coirnéil na páirce a bheith ar an léarscáil; íoslódáiltear an rilíf léi féin (teastaíonn idirlíon uair amháin).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Páirceanna › Staitisticí · PDF › PDF · CSV › Tuarascáil PDF. Tá líníocht thír-raon na páirce ar an gcéad leathanach. Teastaíonn coirnéil na páirce don líníocht; íoslódálann an aip an rilíf í féin agus fanann an tuarascáil léi. In Fermier 3.0 tá an tuarascáil chéanna faoi Easpórtáil › PDF.
+Terrain: slope and water	Tír-raon: fána agus uisce
+The terrain in the PDF	An tír-raon sa tuarascáil PDF
+Where the parcel slopes and where water may stay.	Cá dtiteann an pháirc agus cá bhféadfadh uisce fanacht.
+The PDF report of a parcel has its drawing on the first page.	Tá líníocht na páirce ar an gcéad leathanach dá tuarascáil PDF.
+example	sampla
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Tá líníocht an tír-raoin ar iarraidh: níorbh fhéidir an rilíf a íoslódáil. Le hidirlíon íoslódáiltear í léi féin; ansin sábháil an tuarascáil arís.
+It downloads by itself when the internet is back.	Íoslódáiltear í léi féin nuair a fhilleann an t-idirlíon.

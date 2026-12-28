@@ -1155,7 +1155,7 @@ final class CropUi {
 		// an orchard or a vineyard stays after its year's fruit is lost
 		final boolean stays = cr.type == Agro.TREES;
 		String code = st.split() ? " · " + Crops.code(p.name, s.code, true) : "";
-		sheet = k.new Sheet(root, "wheat", Tr.t("Crop lost", "Cultură pierdută") + code);
+		sheet = k.new Sheet(root, "lost", Tr.t("Crop lost", "Cultură pierdută") + code);
 		LinearLayout c = k.col();
 		c.addView(k.text(cr.name() + (s.variety.length() > 0 ? " · " + s.variety : ""), 16, k.ink, true), k.lp(-1, -2, 4));
 		final String[] date = { today() };
@@ -1299,9 +1299,9 @@ final class CropUi {
 		case Crops.SOW:
 			return new String[] { "sprout", Tr.t("Sown", "Semănat"), cn + (e.get("variety").length() > 0 ? " · " + e.get("variety") : "") + where };
 		case Crops.CROP:
-			return new String[] { "sprout", Tr.t("Crop chosen", "Cultură aleasă"), cn + where };
+			return new String[] { "crops", Tr.t("Crop chosen", "Cultură aleasă"), cn + where };
 		case Crops.LOST:
-			return new String[] { "wheat", Tr.t("Crop lost", "Cultură pierdută"), cn + " · " + lossText(e) + where };
+			return new String[] { "lost", Tr.t("Crop lost", "Cultură pierdută"), cn + " · " + lossText(e) + where };
 		case Crops.HARVEST:
 			return new String[] { "wheat", Tr.t("Harvested", "Recoltat"), cn + (Double.isNaN(e.num("tha")) ? "" : " · " + n1(e.num("tha")) + " t/ha") + (Double.isNaN(e.num("t")) ? "" : " · " + n1(e.num("t")) + " t") + where };
 		case Crops.SPLIT:

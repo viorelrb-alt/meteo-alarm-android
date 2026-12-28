@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Terrängen är inte hämtad än
 works without internet	fungerar utan internet
 Slope and lower places, from the relief of the area	Lutning och lägre platser, från områdets relief
 Terrain ›	Terräng ›
-Download the terrain	Hämta terrängen
 Soil type	Jordtyp
 Texture	Textur
 Soil depth, cm	Jorddjup, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Vatten kan bli stående här
 lower ground	lägre
 ↓ downhill	↓ nedför
 higher	högre
-Downloaded last: %s. It also downloads by itself when the corners change.	Senast hämtad: %s. Den hämtas också av sig själv när hörnen ändras.
+Downloaded last: %s. It downloads again by itself when the corners change.	Senast hämtad: %s. Den hämtas själv igen när hörnen ändras.
 On the map	På kartan
 Choose a parcel first: tap its card.	Välj först ett skifte: tryck på dess ruta.
 water may gather here	här kan vatten samlas
@@ -3103,7 +3102,7 @@ Open the card	Öppna kortet
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	I Fermier 3.0 öppnar pennan skiftet på kartan. Kontur: dra ett hörn, + på en sida lägger till ett, lång tryckning tar bort det, ”Hitta kanterna” läser dem från satelliten, ”Koordinater” öppnar punkterna i ett fönster. Dela öppnar ett fönster: välj på längden eller bredden och hur många delar, skriv varje areal (den sista får resten), tryck på en del för att flytta eller skriva punkter, sedan grödan nu och nästa. Spara behåller båda; på konturen ångrar ↶ ett steg.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	I fält: målknappen visar var du är och GPS-felet. Gå till ett hörn och tryck ”Punkt här”; tryck först på ett hörn för att flytta det dit. Felet står kvar vid varje punkt; medelvärdet står längst ned. För högre precision, mät med specialutrustning och skriv in koordinaterna.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	”Koordinater” i det valda skiftets kort öppnar ett fönster med punkterna: välj system (landets, GPS-grader eller UTM), exportera som CSV (Excel) eller KML (Google Earth) eller redigera dem.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I lagerrutan läggs Terräng över satelliten eller kartan: grönt är lägre, orange högre, vita linjer förbinder lika höjder, pilar pekar nedför och streckade platser kan hålla vatten (tryck på varningen). Teckenförklaringen förklarar; på skifteskartan är den en färgad linje som öppnas med ett tryck. Reliefen hämtas av sig själv; på skiftets sida visar ”Terräng” samma bild och hämtar den för hand.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	I lagerrutan läggs Terräng över satelliten eller kartan: grönt är lägre, orange högre, vita linjer förbinder lika höjder, pilar pekar nedför och streckade platser kan hålla vatten (tryck på varningen). Teckenförklaringen förklarar; på skifteskartan är den en färgad linje som öppnas med ett tryck. Reliefen hämtas av sig själv; på skiftets sida visar ”Terräng” samma bild.
 Allow the location to use “Point here”.	Tillåt platsen för att använda ”Punkt här”.
 Waiting for the GPS… Keep the location on, under open sky.	Väntar på GPS… Ha platsen påslagen, under öppen himmel.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Svag precision: ±%s m. Stå stilla en stund, under öppen himmel.
@@ -3299,3 +3298,12 @@ Read	Läs
 Start	Starta
 Show me	Visa mig
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Hjälp. Börja med första fliken, Börja här: genomgångarna och de vanligaste frågorna. ”Visa mig” öppnar rätt steg och för dig tillbaka.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Skiften › Statistik · PDF › fliken Drift › Terräng (eller Skiftets uppgifter › Terräng). Fönstret visar lutningen, åt vilket håll marken sluttar och var vatten kan samlas. Skiftet behöver sina hörn på kartan; reliefen laddas ner av sig själv (internet behövs en gång).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Skiften › Statistik · PDF › PDF · CSV › PDF-rapport. Första sidan har ritningen av skiftets terräng. Ritningen kräver skiftets hörn; appen laddar själv ner reliefen och rapporten väntar på den. I Fermier 3.0 finns samma rapport under Exportera › PDF.
+Terrain: slope and water	Terräng: lutning och vatten
+The terrain in the PDF	Terrängen i PDF-rapporten
+Where the parcel slopes and where water may stay.	Åt vilket håll skiftet sluttar och var vatten kan bli stående.
+The PDF report of a parcel has its drawing on the first page.	Skiftets PDF-rapport har dess ritning på första sidan.
+example	exempel
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Ritningen av terrängen saknas: reliefen kunde inte laddas ner. Med internet laddas den ner av sig själv; spara sedan rapporten igen.
+It downloads by itself when the internet is back.	Den laddas ner av sig själv när internet är tillbaka.

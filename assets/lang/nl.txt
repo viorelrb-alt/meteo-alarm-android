@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Terrein nog niet gedownload
 works without internet	werkt zonder internet
 Slope and lower places, from the relief of the area	Helling en lagere plekken, uit het reliëf van het gebied
 Terrain ›	Terrein ›
-Download the terrain	Terrein downloaden
 Soil type	Grondsoort
 Texture	Textuur
 Soil depth, cm	Bodemdiepte, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Hier kan water blijven staan
 lower ground	lager
 ↓ downhill	↓ bergaf
 higher	hoger
-Downloaded last: %s. It also downloads by itself when the corners change.	Laatst gedownload: %s. Het wordt ook vanzelf gedownload als de hoeken veranderen.
+Downloaded last: %s. It downloads again by itself when the corners change.	Laatst gedownload: %s. Het wordt vanzelf opnieuw gedownload als de hoeken veranderen.
 On the map	Op de kaart
 Choose a parcel first: tap its card.	Kies eerst een perceel: tik op zijn tegel.
 water may gather here	hier kan water zich verzamelen
@@ -3103,7 +3102,7 @@ Open the card	Kaartje openen
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	In Fermier 3.0 opent het potlood het perceel op de kaart. Omtrek: sleep een hoek, + op een zijde voegt er een toe, lang drukken wist hem, ‘Randen zoeken’ leest ze van de satelliet, ‘Coördinaten’ opent de punten in een venster. Splitsen opent een venster: kies in de lengte of de breedte en hoeveel delen, typ elke oppervlakte (het laatste neemt de rest), tik op een deel om punten te verschuiven of te typen, daarna het gewas van nu en het volgende. Opslaan bewaart beide; bij de omtrek maakt ↶ een stap ongedaan.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	In het veld: de doelknop toont waar je bent en de GPS-fout. Loop naar een hoek en druk op ‘Punt hier’; tik eerst op een hoek om die daarheen te verplaatsen. De fout blijft naast elk punt staan; het gemiddelde staat onderaan. Meet voor meer precisie met speciale apparatuur en typ de coördinaten in.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	‘Coördinaten’, in het kaartje van het gekozen perceel, opent een venster met de punten: kies het stelsel (van het land, GPS-graden of UTM), exporteer als CSV (Excel) of KML (Google Earth) of bewerk ze.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	In het lagenvak ligt Terrein over de satelliet of de kaart: groen is lager, oranje hoger, witte lijnen verbinden gelijke hoogten, pijlen wijzen bergaf en gearceerde plekken kunnen water vasthouden (tik op de waarschuwing). De legenda legt ze uit; op de percelenkaart is het een gekleurde lijn die met een tik opengaat. Het reliëf wordt vanzelf gedownload; op de pagina van het perceel toont ‘Terrein’ hetzelfde beeld en downloadt het met de hand.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	In het lagenvak ligt Terrein over de satelliet of de kaart: groen is lager, oranje hoger, witte lijnen verbinden gelijke hoogten, pijlen wijzen bergaf en gearceerde plekken kunnen water vasthouden (tik op de waarschuwing). De legenda legt ze uit; op de percelenkaart is het een gekleurde lijn die met een tik opengaat. Het reliëf wordt vanzelf gedownload; op de pagina van het perceel toont ‘Terrein’ hetzelfde beeld.
 Allow the location to use “Point here”.	Sta de locatie toe om ‘Punt hier’ te gebruiken.
 Waiting for the GPS… Keep the location on, under open sky.	Wachten op GPS… Houd de locatie aan, onder open hemel.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Zwakke precisie: ±%s m. Sta even stil, onder open hemel.
@@ -3299,3 +3298,12 @@ Read	Lees
 Start	Start
 Show me	Laat zien
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Help. Begin met het eerste tabblad, Begin hier: de rondleidingen en de meestgestelde vragen. "Laat zien" opent de juiste stap en brengt je terug.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Percelen › Statistiek · PDF › tabblad In bedrijf › Terrein (of Perceelgegevens › Terrein). Het venster toont de helling, waarheen het terrein afloopt en waar water kan blijven staan. Het perceel heeft zijn hoeken op de kaart nodig; het reliëf wordt vanzelf gedownload (één keer is internet nodig).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Percelen › Statistiek · PDF › PDF · CSV › PDF-rapport. De eerste pagina heeft de tekening van het terrein van het perceel. De tekening heeft de hoeken van het perceel nodig; de app downloadt het reliëf zelf en het rapport wacht erop. In Fermier 3.0 staat hetzelfde rapport onder Exporteren › PDF.
+Terrain: slope and water	Terrein: helling en water
+The terrain in the PDF	Het terrein in het PDF-rapport
+Where the parcel slopes and where water may stay.	Waarheen het perceel afloopt en waar water kan blijven staan.
+The PDF report of a parcel has its drawing on the first page.	Het PDF-rapport van het perceel heeft zijn tekening op de eerste pagina.
+example	voorbeeld
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	De tekening van het terrein ontbreekt: het reliëf kon niet worden gedownload. Met internet gebeurt dat vanzelf; bewaar daarna het rapport opnieuw.
+It downloads by itself when the internet is back.	Het wordt vanzelf gedownload zodra er weer internet is.

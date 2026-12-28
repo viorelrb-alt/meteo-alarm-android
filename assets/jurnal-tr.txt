@@ -1,5 +1,7 @@
-Geçerli sürüm: v.3.023.01 · 28.12.2026
+Geçerli sürüm: v.3.023.03 · 28.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@map Arazi kendiliğinden|Parselin kabartması düğme olmadan kendiliğinden indirilir; PDF raporu onu bekler.
+»@help Simgeler|Artık her işlevin kendi simgesi var.
 »@help Yeni yardım|Tam ekran; "Buradan başlayın" sekmesi ve öğreticiyi doğru adımda açan "Göster" düğmeleri.
 »@log Yerlere göre uyarılar|Günlük, yerin bölgesinde uyarı olup olmadığını veya adların uyuşmadığını gösterir.
 »@parcel Tam ekranda bölme|Boyuna veya enine, parça sayısı ve her alanı seçin; noktaları taşıyın veya yazın ve ürünü seçin.

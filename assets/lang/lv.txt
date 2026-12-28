@@ -2873,7 +2873,6 @@ Terrain not downloaded yet	Reljefs vēl nav lejupielādēts
 works without internet	darbojas bez interneta
 Slope and lower places, from the relief of the area	Slīpums un zemākas vietas pēc apvidus reljefa
 Terrain ›	Reljefs ›
-Download the terrain	Lejupielādēt reljefu
 Soil type	Augsnes tips
 Texture	Struktūra
 Soil depth, cm	Augsnes dziļums, cm
@@ -2984,7 +2983,7 @@ Water may stand here	Šeit var stāvēt ūdens
 lower ground	zemāk
 ↓ downhill	↓ lejup
 higher	augstāk
-Downloaded last: %s. It also downloads by itself when the corners change.	Pēdējoreiz lejupielādēts: %s. Tas lejupielādējas arī pats, kad mainās stūri.
+Downloaded last: %s. It downloads again by itself when the corners change.	Pēdējoreiz lejupielādēts: %s. Kad mainās stūri, tas pats lejupielādējas no jauna.
 On the map	Kartē
 Choose a parcel first: tap its card.	Vispirms izvēlieties lauku: pieskarieties tā kartītei.
 water may gather here	šeit var krāties ūdens
@@ -3103,7 +3102,7 @@ Open the card	Atvērt kartīti
 In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0 zīmulis atver lauku kartē. Kontūra: velciet stūri, + malā pievieno jaunu, ilgs pieskāriens dzēš, “Atrast malas” nolasa tās no satelīta, “Koordinātas” atver punktus logā. Sadalīt atver logu: izvēlieties gareniski vai šķērsām un daļu skaitu, ierakstiet katru platību (pēdējā saņem atlikumu), pieskarieties daļai, lai pārvietotu vai ierakstītu punktus, tad pašreizējo un nākamo kultūru. Saglabāt patur abus; kontūrā ↶ atsauc soli.
 In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Laukā: mērķa poga rāda, kur esat, un GPS kļūdu. Aizejiet līdz stūrim un nospiediet “Punkts šeit”; vispirms pieskarieties stūrim, lai to pārceltu turp. Kļūda paliek pie katra punkta; vidējā ir apakšā. Lielākai precizitātei mēriet ar speciālu aprīkojumu un ierakstiet koordinātas.
 Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Izvēlētā lauka kartītē “Koordinātas” atver logu ar punktiem: izvēlieties sistēmu (valsts, GPS grādus vai UTM), eksportējiet kā CSV (Excel) vai KML (Google Earth) vai rediģējiet.
-In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Slāņu lodziņā Reljefs tiek likts virs satelīta vai kartes: zaļš ir zemāk, oranžs augstāk, baltās līnijas savieno vienādus augstumus, bultas rāda lejup, un svītrotās vietas var aizturēt ūdeni (pieskarieties brīdinājumam). Apzīmējumi to skaidro; lauku kartē tā ir krāsaina līnija, kas atveras ar pieskārienu. Reljefs lejupielādējas pats; lauka lapā “Reljefs” rāda to pašu attēlu un lejupielādē to ar roku.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture.	Slāņu lodziņā Reljefs tiek likts virs satelīta vai kartes: zaļš ir zemāk, oranžs augstāk, baltās līnijas savieno vienādus augstumus, bultas rāda lejup, un svītrotās vietas var aizturēt ūdeni (pieskarieties brīdinājumam). Apzīmējumi to skaidro; lauku kartē tā ir krāsaina līnija, kas atveras ar pieskārienu. Reljefs lejupielādējas pats; lauka lapā “Reljefs” rāda to pašu attēlu.
 Allow the location to use “Point here”.	Atļaujiet atrašanās vietu, lai lietotu “Punkts šeit”.
 Waiting for the GPS… Keep the location on, under open sky.	Gaida GPS… Atstājiet atrašanās vietu ieslēgtu, zem klajas debess.
 Weak precision: ±%s m. Stay still a moment, under open sky.	Vāja precizitāte: ±%s m. Brīdi pastāviet zem klajas debess.
@@ -3299,3 +3298,12 @@ Read	Lasīt
 Start	Sākt
 Show me	Parādi
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Palīdzība. Sāciet ar pirmo cilni, Sāciet šeit: pamācības un biežākie jautājumi. “Parādi” atver īsto soli un atgriež.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads by itself (it needs internet once).	Lauki › Statistika · PDF › cilne Darbība › Reljefs (vai Lauka dati › Reljefs). Logs rāda slīpumu, uz kuru pusi zeme krīt un kur var krāties ūdens. Laukam kartē jābūt stūriem; reljefs lejupielādējas pats (vienreiz vajag internetu).
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. The drawing needs the parcel's corners; the app downloads the relief by itself and the report waits for it. In Fermier 3.0 the same report is under Export › PDF.	Lauki › Statistika · PDF › PDF · CSV › PDF pārskats. Pirmajā lapā ir lauka reljefa zīmējums. Zīmējumam vajag lauka stūrus; lietotne pati lejupielādē reljefu, un pārskats to sagaida. Fermier 3.0 tas pats pārskats ir sadaļā Eksports › PDF.
+Terrain: slope and water	Reljefs: slīpums un ūdens
+The terrain in the PDF	Reljefs PDF pārskatā
+Where the parcel slopes and where water may stay.	Uz kuru pusi lauks krīt un kur var palikt ūdens.
+The PDF report of a parcel has its drawing on the first page.	Lauka PDF pārskata pirmajā lapā ir tā zīmējums.
+example	piemērs
+The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Trūkst reljefa zīmējuma: reljefu neizdevās lejupielādēt. Ar internetu tas lejupielādējas pats; pēc tam saglabājiet pārskatu vēlreiz.
+It downloads by itself when the internet is back.	Tas lejupielādēsies pats, kad atgriezīsies internets.

@@ -28,7 +28,7 @@ final class PdfTerrain {
 
 	/** True when the parcel has its terrain (corners and the downloaded relief). */
 	static boolean has(Context ctx, Parcels.Parcel p) {
-		return p != null && p.corners != null && p.corners.length >= 6 && ParcelData3.Terrain.load(ctx, p.id) != null;
+		return p != null && p.corners != null && p.corners.length >= 6 && TerrainLayer.ready(ctx, p);
 	}
 
 	/** Draws the block at (X, Y) over WIDTH points; returns its height. */

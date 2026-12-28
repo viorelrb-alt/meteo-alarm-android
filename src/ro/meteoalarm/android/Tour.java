@@ -496,6 +496,12 @@ final class Tour {
 		}
 		if (hole != null && floor > 0 && drawn == null) hole.bottom = Math.min(hole.bottom, floor - r0[1] - px(6));
 		if (hole != null && !hole.intersect(cv[0] + px(2), cv[1] + px(2), w - cv[2] - px(2), h - cv[3] - px(2))) hole = null;
+		// v3.023.03: the text does not fit and the part is small: the card takes the room left, the last line is not cut
+		if (hole != null && !large && !two && bodyScroll.getMeasuredHeight() < body.getMeasuredHeight()) {
+			// only what is free under the part or over it: the part stays whole in its ring
+			int room = Math.round(Math.max(B - hole.bottom, hole.top - T) - px(12));
+			if (room > ch) ch = fit(cw, room);
+		}
 		float x, y;
 		if (large) {
 			// in the middle; moved off the ring: under it, over it, beside it

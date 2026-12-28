@@ -1,5 +1,7 @@
-Súčasná verzia: v.3.023.01 · 28.12.2026
+Súčasná verzia: v.3.023.03 · 28.12.2026
 » Stručne, čo prináša táto verzia:
+»@map Terén sám|Reliéf parcely sa sťahuje sám, bez tlačidla; správa PDF naň počká.
+»@help Ikony|Každá funkcia má teraz svoju ikonu.
 »@help Nový pomocník|Na celú obrazovku, s kartou „Začnite tu“ a tlačidlami „Ukáž mi“, ktoré otvoria sprievodcu na správnom kroku.
 »@log Výstrahy po mestách|Denník ukazuje, či oblasť mesta mala výstrahu, alebo sa názvy nezhodujú.
 »@parcel Delenie na celej obrazovke|Zvolíte pozdĺžne alebo naprieč, počet častí a výmery; body posuniete alebo zapíšete a vyberiete plodinu.
