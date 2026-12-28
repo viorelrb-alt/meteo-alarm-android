@@ -1,5 +1,6 @@
-Nuværende version: v.3.024 · 28.12.2026
+Nuværende version: v.3.025 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@map Terræn på kortet|Knappen under øjet åbner markens relief.
 »@map Knappen Terræn|Fra omridsets boks åbner den markens relief.
 »@map Terræn af sig selv|Markens relief hentes selv, uden knap; PDF-rapporten venter på det.
 »@help Ikoner|Hver funktion har nu sit eget ikon.

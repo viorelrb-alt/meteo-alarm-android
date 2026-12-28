@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Il se télécharge tout seul au retour d’internet.
 Terrain opens the relief of the saved outline.	Terrain ouvre le relief du contour enregistré.
 The terrain shows the saved outline.	Le terrain montre le contour enregistré.
+The mountain under the eye opens the parcel's terrain.	La montagne sous l'œil ouvre le terrain de la parcelle.

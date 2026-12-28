@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Es lädt sich von selbst, sobald das Internet zurück ist.
 Terrain opens the relief of the saved outline.	Gelände öffnet das Relief des gespeicherten Umrisses.
 The terrain shows the saved outline.	Das Gelände zeigt den gespeicherten Umriss.
+The mountain under the eye opens the parcel's terrain.	Der Berg unter dem Auge öffnet das Gelände der Parzelle.

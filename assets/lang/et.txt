@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	See laaditakse ise alla, kui internet tagasi tuleb.
 Terrain opens the relief of the saved outline.	Maastik avab salvestatud piirjoone reljeefi.
 The terrain shows the saved outline.	Maastik näitab salvestatud piirjoont.
+The mountain under the eye opens the parcel's terrain.	Mägi silma all avab põllu maastiku.

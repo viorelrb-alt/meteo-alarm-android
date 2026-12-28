@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Magától letöltődik, amint visszatér az internet.
 Terrain opens the relief of the saved outline.	A Terep a mentett körvonal domborzatát nyitja meg.
 The terrain shows the saved outline.	A terep a mentett körvonalat mutatja.
+The mountain under the eye opens the parcel's terrain.	A szem alatti hegy megnyitja a parcella terepét.

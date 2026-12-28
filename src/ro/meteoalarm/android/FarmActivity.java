@@ -447,6 +447,7 @@ public final class FarmActivity extends Activity {
 			if (!split.back()) closeSplit();
 			return;
 		}
+		if (screen.equals("list") && crops != null && crops.closeSheet()) return;
 		if (closeOverlay()) return;
 		// v2.001: the Statistics and the parcel's edit page.
 		if (screen.equals("farm3")) {
@@ -2899,7 +2900,7 @@ public final class FarmActivity extends Activity {
 	 * v2.212 (Viorel): a parcel's square card of frosted glass, the same in portrait and landscape:
 	 * at the top right a round eye button that opens the parcel's main screen; the name (bold, 2-3
 	 * lines, left of the eye); the short coordinates as large as the width allows, just above a row
-	 * of 4 small buttons: the pencil, the statistics, the bell and the red bin. A tap elsewhere on
+	 * of 4 small buttons: the pencil, the statistics, the bell and the red bin; under the eye, the terrain. A tap elsewhere on
 	 * the card shows its corners.
 	 */
 	private View squareCard(final Parcels.Parcel p, int side, boolean tab, float[] fonts) {
@@ -2926,6 +2927,8 @@ public final class FarmActivity extends Activity {
 			}
 		});
 		card.addView(eye, new FrameLayout.LayoutParams(ic, ic, Gravity.TOP | Gravity.RIGHT));
+		// v3.025 (Viorel 28.12, mockup B): the Terrain window, the button under the eye.
+		card.addView(terrainButton(p), terrainPlace(ic, g));
 		// The coordinates, as large as fit, just above the buttons; in the chosen card (v3.021) the
 		// button that opens them stands there instead.
 		double[] nw = p.nw();
@@ -2999,6 +3002,37 @@ public final class FarmActivity extends Activity {
 			}
 		});
 		return card;
+	}
+
+	private FrameLayout.LayoutParams terrainPlace(int ic, int g) {
+		FrameLayout.LayoutParams l = new FrameLayout.LayoutParams(ic, ic, Gravity.TOP | Gravity.RIGHT);
+		l.topMargin = ic + g;
+		return l;
+	}
+
+	/** v3.025: a card button like the pencil's, with the mountain; opens the parcel's Terrain window over the map. */
+	private View terrainButton(final Parcels.Parcel p) {
+		View v = new View(this) {
+			final Paint pt = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+			@Override
+			protected void onDraw(Canvas c) {
+				float s = Math.min(getWidth(), getHeight());
+				pt.setColor(ink);
+				pt.setStyle(Paint.Style.STROKE);
+				pt.setStrokeWidth(dp * 1.5f);
+				c.drawRoundRect(new android.graphics.RectF(dp, dp, s - dp, s - dp), dp * 8, dp * 8, pt);
+				UiKit.icon(c, "mountain", s / 2f, s / 2f, s * 0.66f, ink);
+			}
+		};
+		v.setContentDescription(Tr.t("Terrain", "Terenul") + ": " + p.name);
+		v.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View x) {
+				Log.i(FarmActivity.this, "FERMIER", "terenul parcelei " + p.name);
+				crops().terrain(p, listBox);
+			}
+		});
+		return v;
 	}
 
 	/** Smaller text until T fits in WIDTH (with its icon and padding). */

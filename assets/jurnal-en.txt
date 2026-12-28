@@ -1,5 +1,6 @@
-Current version: v.3.024 · 28.12.2026
+Current version: v.3.025 · 28.12.2026
 » In short, what this version brings:
+»@map Terrain on the map|The button under the eye opens the parcel’s relief.
 »@map Terrain button|From the outline’s box it opens the parcel’s relief.
 »@map Terrain by itself|The parcel's relief downloads by itself, with no button; the PDF report waits for it.
 »@help Icons|Each function now has its own icon.

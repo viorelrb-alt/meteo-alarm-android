@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.024 · 28.12.2026
+Pašreizējā versija: v.3.025 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
+»@map Reljefs kartē|Poga zem acs atver lauka reljefu.
 »@map Poga Reljefs|No kontūras lodziņa atver lauka reljefu.
 »@map Reljefs pats|Lauka reljefs lejupielādējas pats, bez pogas; PDF atskaite to sagaida.
 »@help Ikonas|Katrai funkcijai tagad ir sava ikona.

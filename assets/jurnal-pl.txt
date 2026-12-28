@@ -1,5 +1,6 @@
-Obecna wersja: v.3.024 · 28.12.2026
+Obecna wersja: v.3.025 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
+»@map Teren na mapie|Przycisk pod okiem otwiera rzeźbę działki.
 »@map Przycisk Teren|Z pola obrysu otwiera rzeźbę działki.
 »@map Teren sam|Rzeźba działki pobiera się sama, bez przycisku; raport PDF na nią czeka.
 »@help Ikony|Każda funkcja ma teraz własną ikonę.
