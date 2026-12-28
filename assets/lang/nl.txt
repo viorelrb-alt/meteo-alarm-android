@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Het wordt vanzelf gedownload zodra er weer internet is.
 Terrain opens the relief of the saved outline.	Terrein opent het reliëf van de opgeslagen omtrek.
 The terrain shows the saved outline.	Het terrein toont de opgeslagen omtrek.
+The mountain under the eye opens the parcel's terrain.	De berg onder het oog opent het terrein van het perceel.

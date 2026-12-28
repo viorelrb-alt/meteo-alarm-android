@@ -1,5 +1,6 @@
-Geçerli sürüm: v.3.024 · 28.12.2026
+Geçerli sürüm: v.3.025 · 28.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@map Haritada arazi|Gözün altındaki düğme parselin kabartmasını açar.
 »@map Arazi düğmesi|Sınır kutusundan parselin kabartmasını açar.
 »@map Arazi kendiliğinden|Parselin kabartması düğme olmadan kendiliğinden indirilir; PDF raporu onu bekler.
 »@help Simgeler|Artık her işlevin kendi simgesi var.

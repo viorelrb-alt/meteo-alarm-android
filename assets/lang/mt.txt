@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Jitniżżel waħdu meta jerġa’ jiġi l-internet.
 Terrain opens the relief of the saved outline.	Terren jiftaħ ir-riljiev tal-kontorn salvat.
 The terrain shows the saved outline.	It-terren juri l-kontorn salvat.
+The mountain under the eye opens the parcel's terrain.	Il-muntanja taħt l-għajn tiftaħ it-terren tar-raba’.

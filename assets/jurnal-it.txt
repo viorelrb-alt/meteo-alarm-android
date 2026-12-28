@@ -1,5 +1,6 @@
-Versione attuale: v.3.024 · 28.12.2026
+Versione attuale: v.3.025 · 28.12.2026
 » In breve, cosa porta questa versione:
+»@map Terreno sulla mappa|Il pulsante sotto l'occhio apre il rilievo della parcella.
 »@map Pulsante Terreno|Dal riquadro del contorno apre il rilievo della parcella.
 »@map Terreno automatico|Il rilievo della parcella si scarica da solo, senza pulsanti; il rapporto PDF lo aspetta.
 »@help Icone|Ora ogni funzione ha la sua icona.

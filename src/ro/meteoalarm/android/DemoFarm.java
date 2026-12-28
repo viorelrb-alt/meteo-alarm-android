@@ -201,7 +201,10 @@ final class DemoFarm {
 			h2.addView(d.t("P1", 18, true, d.ink), weight(0));
 			h2.addView(d.t("👁", 18, false, d.ink));
 			card.addView(h2);
-			card.addView(d.t("12,4 ha", 14, false, d.dim));
+			LinearLayout h3 = row();
+			h3.addView(d.t("12,4 ha", 14, false, d.dim), weight(0));
+			h3.addView(pill(Tr.t("Terrain", "Terenul"), false));
+			card.addView(h3);
 			card.addView(pill(Tr.t("Coordinates", "Coordonate"), false), d.gap(8));
 			add(mark(card, "cards"), 10);
 		}

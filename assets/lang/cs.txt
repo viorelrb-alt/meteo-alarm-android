@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Stáhne se sám, až se obnoví internet.
 Terrain opens the relief of the saved outline.	Terén otevře reliéf uloženého obrysu.
 The terrain shows the saved outline.	Terén ukazuje uložený obrys.
+The mountain under the eye opens the parcel's terrain.	Hora pod okem otevře terén parcely.

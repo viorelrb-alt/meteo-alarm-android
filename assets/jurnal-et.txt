@@ -1,5 +1,6 @@
-Praegune versioon: v.3.024 · 28.12.2026
+Praegune versioon: v.3.025 · 28.12.2026
 » Lühidalt, mida see versioon toob:
+»@map Maastik kaardil|Nupp silma all avab põllu reljeefi.
 »@map Nupp Maastik|Avab piirjoone kastist põllu reljeefi.
 »@map Maastik iseenesest|Põllu reljeef laaditakse ise, ilma nuputa; PDF-aruanne ootab selle ära.
 »@help Ikoonid|Igal funktsioonil on nüüd oma ikoon.

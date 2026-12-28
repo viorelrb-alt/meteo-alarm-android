@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.024 · 28.12.2026
+Trenutačna verzija: v.3.025 · 28.12.2026
 » Ukratko, što donosi ova verzija:
+»@map Teren na karti|Gumb ispod oka otvara reljef parcele.
 »@map Gumb Teren|Iz okvira obrisa otvara reljef parcele.
 »@map Teren sam|Reljef parcele preuzima se sam, bez gumba; PDF izvještaj ga pričeka.
 »@help Ikone|Svaka funkcija sada ima svoju ikonu.

@@ -1,5 +1,6 @@
-Trenutna različica: v.3.024 · 28.12.2026
+Trenutna različica: v.3.025 · 28.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@map Teren na zemljevidu|Gumb pod očesom odpre relief parcele.
 »@map Gumb Teren|Iz okvirja obrisa odpre relief parcele.
 »@map Teren sam|Relief parcele se prenese sam, brez gumba; poročilo PDF nanj počaka.
 »@help Ikone|Vsaka funkcija ima zdaj svojo ikono.

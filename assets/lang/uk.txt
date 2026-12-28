@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Завантажиться сам, коли повернеться інтернет.
 Terrain opens the relief of the saved outline.	«Рельєф» відкриває рельєф збереженого контуру.
 The terrain shows the saved outline.	Рельєф показує збережений контур.
+The mountain under the eye opens the parcel's terrain.	Гора під оком відкриває рельєф ділянки.

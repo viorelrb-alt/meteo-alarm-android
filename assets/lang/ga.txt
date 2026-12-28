@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Íoslódáiltear í léi féin nuair a fhilleann an t-idirlíon.
 Terrain opens the relief of the saved outline.	Osclaíonn Tír-raon rilíf na himlíne sábháilte.
 The terrain shows the saved outline.	Taispeánann an tír-raon an imlíne shábháilte.
+The mountain under the eye opens the parcel's terrain.	Osclaíonn an sliabh faoin tsúil tír-raon na páirce.

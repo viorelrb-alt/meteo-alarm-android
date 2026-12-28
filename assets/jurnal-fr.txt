@@ -1,5 +1,6 @@
-Version actuelle : v.3.024 · 28.12.2026
+Version actuelle : v.3.025 · 28.12.2026
 » En bref, ce qu’apporte cette version :
+»@map Terrain sur la carte|Le bouton sous l'œil ouvre le relief de la parcelle.
 »@map Bouton Terrain|Depuis le cadre du contour, ouvre le relief de la parcelle.
 »@map Terrain automatique|Le relief de la parcelle se télécharge seul, sans bouton ; le rapport PDF l'attend.
 »@help Icônes|Chaque fonction a maintenant sa propre icône.

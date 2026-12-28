@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.024 · 28.12.2026
+Jelenlegi verzió: v.3.025 · 28.12.2026
 » Röviden, mit hoz ez a verzió:
+»@map Terep a térképen|A szem alatti gomb megnyitja a parcella domborzatát.
 »@map Terep gomb|A körvonal dobozából megnyitja a parcella domborzatát.
 »@map Terep magától|A parcella domborzata magától letöltődik, gomb nélkül; a PDF-jelentés megvárja.
 »@help Ikonok|Minden funkciónak saját ikonja van.

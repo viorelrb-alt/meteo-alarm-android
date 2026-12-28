@@ -1,5 +1,6 @@
-Versión actual: v.3.024 · 28.12.2026
+Versión actual: v.3.025 · 28.12.2026
 » En resumen, lo que trae esta versión:
+»@map Terreno en el mapa|El botón bajo el ojo abre el relieve de la parcela.
 »@map Botón Terreno|Desde el recuadro del contorno abre el relieve de la parcela.
 »@map Terreno automático|El relieve de la parcela se descarga solo, sin botón; el informe PDF lo espera.
 »@help Iconos|Cada función tiene ahora su propio icono.

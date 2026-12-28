@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Κατεβαίνει μόνο του όταν επιστρέψει το ίντερνετ.
 Terrain opens the relief of the saved outline.	Το Έδαφος ανοίγει το ανάγλυφο του αποθηκευμένου περιγράμματος.
 The terrain shows the saved outline.	Το έδαφος δείχνει το αποθηκευμένο περίγραμμα.
+The mountain under the eye opens the parcel's terrain.	Το βουνό κάτω από το μάτι ανοίγει το έδαφος του αγροτεμαχίου.

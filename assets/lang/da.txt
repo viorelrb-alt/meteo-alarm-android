@@ -3309,3 +3309,4 @@ The terrain drawing is missing: the relief could not be downloaded. With interne
 It downloads by itself when the internet is back.	Det hentes af sig selv, når internettet er tilbage.
 Terrain opens the relief of the saved outline.	Terræn åbner reliefet for den gemte omrids.
 The terrain shows the saved outline.	Terræn viser det gemte omrids.
+The mountain under the eye opens the parcel's terrain.	Bjerget under øjet åbner markens terræn.

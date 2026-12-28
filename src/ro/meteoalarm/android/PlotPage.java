@@ -129,6 +129,7 @@ final class PlotPage {
 	static String helpCards() {
 		return Tr.t("With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.",
 				"Cu două parcele sau mai multe, casetele stau strânse într-un rând de nume care se mișcă: atingi un nume ca să-i deschizi caseta, atingi harta ca s-o strângi la loc. Ochiul deschide ecranul principal al parcelei; atingerea casetei în altă parte mărește harta pe parcelă.")
+				+ " " + Tr.t("The mountain under the eye opens the parcel's terrain.", "Muntele de sub ochi deschide terenul parcelei.")
 				+ " " + helpCoords();
 	}
 

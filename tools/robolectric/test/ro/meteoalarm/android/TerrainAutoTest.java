@@ -248,6 +248,25 @@ public class TerrainAutoTest {
 				ShadowLooper.idleMainLooper(1, java.util.concurrent.TimeUnit.SECONDS);
 				check("plot".equals(get(f, "screen")) && !all(f).contains("Coboară spre"), "Back closes the window, the outline stays");
 			}
+			// 10. v3.025: the Terrain button of the map card opens the window; Back closes only the window
+			java.lang.reflect.Field open = f.getClass().getDeclaredField("listOpen");
+			open.setAccessible(true);
+			open.set(f, p.id);
+			call(f, "showList", new Class<?>[0]);
+			ShadowLooper.idleMainLooper(1, java.util.concurrent.TimeUnit.SECONDS);
+			View mountain = described(f.findViewById(android.R.id.content), "Terenul: " + p.name);
+			check(mountain != null, "map card: the Terrain button");
+			if (mountain != null) {
+				mountain.performClick();
+				check(waitFor(60, new Until() {
+					public boolean done() {
+						return all(f).contains("Coboară spre");
+					}
+				}), "the map card's button opens the Terrain window");
+				f.onBackPressed();
+				ShadowLooper.idleMainLooper(1, java.util.concurrent.TimeUnit.SECONDS);
+				check("list".equals(get(f, "screen")) && !all(f).contains("Coboară spre"), "Back closes the window, the map stays");
+			}
 			ctl.pause().stop().destroy();
 		}
 		if (bad > 0) throw new AssertionError(bad + " problems");
@@ -259,6 +278,15 @@ public class TerrainAutoTest {
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) {
 			android.widget.TextView t = find(((ViewGroup) v).getChildAt(i), text);
 			if (t != null) return t;
+		}
+		return null;
+	}
+
+	private static View described(View v, String d) {
+		if (d.contentEquals(String.valueOf(v.getContentDescription()))) return v;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) {
+			View x = described(((ViewGroup) v).getChildAt(i), d);
+			if (x != null) return x;
 		}
 		return null;
 	}
