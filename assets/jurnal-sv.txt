@@ -1,4 +1,4 @@
-Nuvarande version: v.3.023.02 · 28.12.2026
+Nuvarande version: v.3.023.03 · 28.12.2026
 » Kort sagt, vad den här versionen ger:
 »@help Ny hjälp|På hela skärmen, med fliken ”Börja här” och knappar ”Visa mig” som öppnar genomgången vid rätt steg.
 »@log Varningar per ort|Loggen visar om ortens område hade en varning eller om namnen inte stämmer.

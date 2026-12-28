@@ -1,4 +1,4 @@
-Тренутна верзија: v.3.023.02 · 28.12.2026
+Тренутна верзија: v.3.023.03 · 28.12.2026
 » Укратко, шта доноси ова верзија:
 »@help Нова помоћ|Преко целог екрана, са картицом „Почните овде“ и дугмадима „Покажи ми“ која отварају водич на правом кораку.
 »@log Upozorenja po mestima|Dnevnik pokazuje da li je područje mesta imalo upozorenje ili se nazivi ne poklapaju.

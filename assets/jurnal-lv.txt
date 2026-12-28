@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.023.02 · 28.12.2026
+Pašreizējā versija: v.3.023.03 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
 »@help Jauna palīdzība|Pa visu ekrānu, ar cilni “Sāciet šeit” un pogām “Parādi”, kas atver pamācību īstajā solī.
 »@log Brīdinājumi pa vietām|Žurnāls rāda, vai vietas apgabalam bija brīdinājums, vai nesakrīt nosaukumi.

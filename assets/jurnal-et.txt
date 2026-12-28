@@ -1,4 +1,4 @@
-Praegune versioon: v.3.023.02 · 28.12.2026
+Praegune versioon: v.3.023.03 · 28.12.2026
 » Lühidalt, mida see versioon toob:
 »@help Uus abi|Üle kogu ekraani, sakiga „Alusta siit“ ja nuppudega „Näita“, mis avavad õpetuse õigest sammust.
 »@log Hoiatused asulate kaupa|Logi näitab, kas asula piirkonnal oli hoiatus või nimed ei klapi.
