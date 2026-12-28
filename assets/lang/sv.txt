@@ -3299,3 +3299,10 @@ Read	Läs
 Start	Starta
 Show me	Visa mig
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Hjälp. Börja med första fliken, Börja här: genomgångarna och de vanligaste frågorna. ”Visa mig” öppnar rätt steg och för dig tillbaka.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Skiften › Statistik · PDF › fliken Drift › Terräng (eller Skiftets uppgifter › Terräng). Fönstret visar lutningen, åt vilket håll marken sluttar och var vatten kan samlas. Skiftet behöver sina hörn på kartan; reliefen laddas ner en gång, med internet.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Skiften › Statistik · PDF › PDF · CSV › PDF-rapport. Första sidan har ritningen av skiftets terräng. Den finns bara om skiftet har hörn och reliefen är nedladdad. I Fermier 3.0 finns samma rapport under Exportera › PDF.
+Terrain: slope and water	Terräng: lutning och vatten
+The terrain in the PDF	Terrängen i PDF-rapporten
+Where the parcel slopes and where water may stay.	Åt vilket håll skiftet sluttar och var vatten kan bli stående.
+The PDF report of a parcel has its drawing on the first page.	Skiftets PDF-rapport har dess ritning på första sidan.
+example	exempel

@@ -3299,3 +3299,10 @@ Read	Lasīt
 Start	Sākt
 Show me	Parādi
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Palīdzība. Sāciet ar pirmo cilni, Sāciet šeit: pamācības un biežākie jautājumi. “Parādi” atver īsto soli un atgriež.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Lauki › Statistika · PDF › cilne Darbība › Reljefs (vai Lauka dati › Reljefs). Logs rāda slīpumu, uz kuru pusi zeme krīt un kur var krāties ūdens. Laukam kartē jābūt stūriem; reljefu lejupielādē vienreiz, ar internetu.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Lauki › Statistika · PDF › PDF · CSV › PDF pārskats. Pirmajā lapā ir lauka reljefa zīmējums. Tas ir tikai tad, ja laukam ir stūri un reljefs ir lejupielādēts. Fermier 3.0 tas pats pārskats ir sadaļā Eksports › PDF.
+Terrain: slope and water	Reljefs: slīpums un ūdens
+The terrain in the PDF	Reljefs PDF pārskatā
+Where the parcel slopes and where water may stay.	Uz kuru pusi lauks krīt un kur var palikt ūdens.
+The PDF report of a parcel has its drawing on the first page.	Lauka PDF pārskata pirmajā lapā ir tā zīmējums.
+example	piemērs

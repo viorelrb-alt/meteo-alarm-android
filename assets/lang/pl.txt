@@ -3299,3 +3299,10 @@ Read	Czytaj
 Start	Start
 Show me	Pokaż
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Pomoc. Zacznij od pierwszej karty, Zacznij tutaj: samouczki i najczęstsze pytania. „Pokaż” otwiera właściwy krok i wraca.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Działki › Statyst. · PDF › karta Operacyjne › Teren (lub Dane działki › Teren). Okno pokazuje nachylenie, w którą stronę teren opada i gdzie może zbierać się woda. Działka musi mieć narożniki na mapie; rzeźbę terenu pobiera się raz, z internetem.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Działki › Statyst. · PDF › PDF · CSV › Raport PDF. Na pierwszej stronie jest rysunek terenu działki. Pojawia się tylko, gdy działka ma narożniki, a rzeźba terenu jest pobrana. W Fermier 3.0 ten sam raport jest w Eksport › PDF.
+Terrain: slope and water	Teren: spadek i woda
+The terrain in the PDF	Teren w raporcie PDF
+Where the parcel slopes and where water may stay.	W którą stronę opada działka i gdzie może zostać woda.
+The PDF report of a parcel has its drawing on the first page.	Raport PDF działki ma jej rysunek na pierwszej stronie.
+example	przykład

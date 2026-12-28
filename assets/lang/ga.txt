@@ -3299,3 +3299,10 @@ Read	Léigh
 Start	Tosaigh
 Show me	Taispeáin
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Cabhair. Tosaigh leis an gcéad chluaisín, Tosaigh anseo: na treoracha agus na ceisteanna is coitianta. Osclaíonn "Taispeáin" an chéim cheart agus tugann ar ais thú.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Páirceanna › Staitisticí · PDF › an cluaisín Oibríochtúil › Tír-raon (nó Sonraí na páirce › Tír-raon). Taispeánann an fhuinneog an fána, cá dtiteann an talamh agus cá bhféadfadh uisce bailiú. Ní mór coirnéil na páirce a bheith ar an léarscáil; íoslódáiltear an rilíf uair amháin, le hidirlíon.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Páirceanna › Staitisticí · PDF › PDF · CSV › Tuarascáil PDF. Tá líníocht thír-raon na páirce ar an gcéad leathanach. Ní bhíonn sí ann ach amháin má tá coirnéil ag an bpáirc agus an rilíf íoslódáilte. In Fermier 3.0 tá an tuarascáil chéanna faoi Easpórtáil › PDF.
+Terrain: slope and water	Tír-raon: fána agus uisce
+The terrain in the PDF	An tír-raon sa tuarascáil PDF
+Where the parcel slopes and where water may stay.	Cá dtiteann an pháirc agus cá bhféadfadh uisce fanacht.
+The PDF report of a parcel has its drawing on the first page.	Tá líníocht na páirce ar an gcéad leathanach dá tuarascáil PDF.
+example	sampla

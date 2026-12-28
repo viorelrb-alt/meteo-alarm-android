@@ -3299,3 +3299,10 @@ Read	Διαβάστε
 Start	Έναρξη
 Show me	Δείξε μου
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Βοήθεια. Ξεκινήστε από την πρώτη καρτέλα, Ξεκινήστε εδώ: οδηγοί και συχνές ερωτήσεις. Το «Δείξε μου» ανοίγει το σωστό βήμα και σας φέρνει πίσω.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Αγροτεμ. › Στατιστικά · PDF › καρτέλα Εν χρήσει › Έδαφος (ή Στοιχεία αγροτεμαχίου › Έδαφος). Το παράθυρο δείχνει την κλίση, προς τα πού κατεβαίνει το έδαφος και πού μπορεί να μαζευτεί νερό. Το αγροτεμάχιο χρειάζεται γωνίες στον χάρτη· το ανάγλυφο κατεβαίνει μία φορά, με ίντερνετ.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Αγροτεμ. › Στατιστικά · PDF › PDF · CSV › Αναφορά PDF. Η πρώτη σελίδα έχει το σχέδιο του εδάφους του αγροτεμαχίου. Υπάρχει μόνο αν το αγροτεμάχιο έχει γωνίες και το ανάγλυφο έχει κατέβει. Στο Fermier 3.0 η ίδια αναφορά βρίσκεται στην Εξαγωγή › PDF.
+Terrain: slope and water	Έδαφος: κλίση και νερό
+The terrain in the PDF	Το έδαφος στην αναφορά PDF
+Where the parcel slopes and where water may stay.	Προς τα πού γέρνει το αγροτεμάχιο και πού μπορεί να μείνει νερό.
+The PDF report of a parcel has its drawing on the first page.	Η αναφορά PDF του αγροτεμαχίου έχει το σχέδιό του στην πρώτη σελίδα.
+example	παράδειγμα

@@ -3299,3 +3299,10 @@ Read	Skaityti
 Start	Pradėti
 Show me	Parodyk
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Pagalba. Pradėkite nuo pirmos kortelės, Pradėkite čia: pamokos ir dažniausi klausimai. „Parodyk“ atveria reikiamą žingsnį ir grąžina.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Laukai › Statistika · PDF › kortelė Darbai › Reljefas (arba Sklypo duomenys › Reljefas). Langas rodo nuolydį, į kurią pusę leidžiasi žemė ir kur gali kauptis vanduo. Sklypas žemėlapyje turi turėti kampus; reljefas atsisiunčiamas vieną kartą, su internetu.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Laukai › Statistika · PDF › PDF · CSV › PDF ataskaita. Pirmame puslapyje yra sklypo reljefo brėžinys. Jis yra tik tada, kai sklypas turi kampus ir reljefas atsisiųstas. Fermier 3.0 ta pati ataskaita yra Eksportas › PDF.
+Terrain: slope and water	Reljefas: nuolydis ir vanduo
+The terrain in the PDF	Reljefas PDF ataskaitoje
+Where the parcel slopes and where water may stay.	Į kurią pusę leidžiasi sklypas ir kur gali likti vanduo.
+The PDF report of a parcel has its drawing on the first page.	Sklypo PDF ataskaitos pirmame puslapyje yra jo brėžinys.
+example	pavyzdys

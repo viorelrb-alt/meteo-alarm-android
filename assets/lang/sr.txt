@@ -3233,3 +3233,10 @@ Read	Читај
 Start	Покрени
 Show me	Покажи
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Помоћ. Почните од прве картице, Почните овде: водичи и најчешћа питања. „Покажи“ отвара прави корак и враћа вас.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Парцеле › Статист. · PDF › картица Радно › Терен (или Подаци о парцели › Терен). Прозор показује нагиб, куда се терен спушта и где може да се скупља вода. Парцела мора имати углове на мапи; рељеф се преузима једном, са интернетом.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Парцеле › Статист. · PDF › PDF · CSV › Извештај PDF. На првој страни је цртеж терена парцеле. Постоји само ако парцела има углове и рељеф је преузет. У Fermier 3.0 исти извештај је под Извоз › PDF.
+Terrain: slope and water	Терен: нагиб и вода
+The terrain in the PDF	Терен у PDF извештају
+Where the parcel slopes and where water may stay.	Куда се парцела спушта и где вода може да остане.
+The PDF report of a parcel has its drawing on the first page.	PDF извештај о парцели има њен цртеж на првој страни.
+example	пример

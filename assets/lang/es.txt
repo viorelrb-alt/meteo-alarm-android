@@ -3416,3 +3416,10 @@ Read	Leer
 Start	Empezar
 Show me	Muéstrame
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Ayuda. Empieza por la primera pestaña, Empieza aquí: los tutoriales y las preguntas más frecuentes. «Muéstrame» abre el paso justo y te trae de vuelta.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Parcelas › Estadíst. · PDF › pestaña Operativo › Terreno (o Datos de la parcela › Terreno). La ventana muestra la pendiente, hacia dónde baja el terreno y dónde puede acumularse agua. La parcela necesita sus esquinas en el mapa; el relieve se descarga una vez, con internet.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Parcelas › Estadíst. · PDF › PDF · CSV › Informe PDF. La primera página tiene el dibujo del terreno de la parcela. Solo aparece si la parcela tiene esquinas y el relieve está descargado. En Fermier 3.0 el mismo informe está en Exportar › PDF.
+Terrain: slope and water	Terreno: pendiente y agua
+The terrain in the PDF	El terreno en el informe PDF
+Where the parcel slopes and where water may stay.	Hacia dónde baja la parcela y dónde puede quedarse el agua.
+The PDF report of a parcel has its drawing on the first page.	El informe PDF de la parcela tiene su dibujo en la primera página.
+example	ejemplo

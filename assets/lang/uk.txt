@@ -3299,3 +3299,10 @@ Read	Читати
 Start	Почати
 Show me	Покажи
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Довідка. Почніть із першої вкладки, «Почніть тут»: уроки та часті запитання. «Покажи» відкриває потрібний крок і повертає назад.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Ділянки › Статист. · PDF › вкладка Робоче › Рельєф (або Дані ділянки › Рельєф). Вікно показує ухил, куди знижується місцевість і де може збиратися вода. Ділянка повинна мати кути на карті; рельєф завантажується один раз, з інтернетом.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Ділянки › Статист. · PDF › PDF · CSV › Звіт PDF. На першій сторінці є креслення рельєфу ділянки. Воно є лише якщо ділянка має кути й рельєф завантажено. У Fermier 3.0 той самий звіт у Експорт › PDF.
+Terrain: slope and water	Рельєф: ухил і вода
+The terrain in the PDF	Рельєф у звіті PDF
+Where the parcel slopes and where water may stay.	Куди знижується ділянка і де може залишитися вода.
+The PDF report of a parcel has its drawing on the first page.	У звіті PDF на першій сторінці є креслення ділянки.
+example	приклад

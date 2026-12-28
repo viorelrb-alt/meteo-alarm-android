@@ -3299,3 +3299,10 @@ Read	Aqra
 Start	Ibda
 Show me	Urini
 ⚙︎ › Help. Start with the first tab, Start here: the tutorials and the questions asked most. "Show me" opens the right step and brings you back.	⚙︎ › Għajnuna. Ibda bl-ewwel tab, Ibda minn hawn: it-tutorials u l-aktar mistoqsijiet komuni. "Urini" jiftaħ il-pass it-tajjeb u jġibek lura.
+Parcels › Statistics · PDF › the Operational tab › Terrain (or Parcel data › Terrain). The window shows the slope, the way the ground falls and where water may gather. The parcel needs its corners on the map; the relief downloads once, with internet.	Għelieqi › Statistika · PDF › it-tab Operattiv › Terren (jew Dejta tal-parcella › Terren). It-tieqa turi ż-żurżieqa, lejn fejn tinżel l-art u fejn jista’ jinġabar l-ilma. Il-parcella trid ikollha l-kantunieri fuq il-mappa; ir-riljiev jitniżżel darba, bl-internet.
+Parcels › Statistics · PDF › PDF · CSV › PDF report. The first page has the drawing of the parcel's terrain. It is there only if the parcel has its corners and the relief is downloaded. In Fermier 3.0 the same report is under Export › PDF.	Għelieqi › Statistika · PDF › PDF · CSV › Rapport PDF. L-ewwel paġna fiha d-disinn tat-terren tal-parcella. Jidher biss jekk il-parcella għandha l-kantunieri u r-riljiev ikun imniżżel. F’Fermier 3.0 l-istess rapport jinsab taħt Esporta › PDF.
+Terrain: slope and water	Terren: żurżieqa u ilma
+The terrain in the PDF	It-terren fir-rapport PDF
+Where the parcel slopes and where water may stay.	Lejn fejn tinżel il-parcella u fejn jista’ jibqa’ l-ilma.
+The PDF report of a parcel has its drawing on the first page.	Ir-rapport PDF tal-parcella fih id-disinn tagħha fl-ewwel paġna.
+example	eżempju
