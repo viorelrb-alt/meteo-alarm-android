@@ -366,10 +366,17 @@ final class MapView extends View {
 					double left = wx(lon, world) - getWidth() / 2.0, top = wy(lat, world) - getHeight() / 2.0;
 					double cy = Math.max(0, Math.min(world, top + e.getY()));
 					mapTap.at(latOf(cy, world), lonOf((((left + e.getX()) % world) + world) % world, world));
-				} else if (id != Long.MIN_VALUE && pinTap != null) pinTap.tapped(id);
-				else if (focusId != Long.MIN_VALUE) {
-					focusId = Long.MIN_VALUE;
-					invalidate();
+				} else {
+					// v3.021: on a parcel's ground too; elsewhere the open card folds.
+					if (id == Long.MIN_VALUE && outsideTap != null) id = parcelAt(e.getX(), e.getY());
+					if (id != Long.MIN_VALUE && pinTap != null) pinTap.tapped(id);
+					else {
+						if (focusId != Long.MIN_VALUE) {
+							focusId = Long.MIN_VALUE;
+							invalidate();
+						}
+						if (outsideTap != null) outsideTap.run();
+					}
 				}
 				return true;
 			}
@@ -562,6 +569,32 @@ final class MapView extends View {
 	}
 
 	/** The id of the pin under X, Y (the head of the pin or its name), else Long.MIN_VALUE. */
+	private Runnable outsideTap;
+
+	/** v3.021: told of a touch on the map beside every parcel. */
+	void setOutsideTap(Runnable r) {
+		outsideTap = r;
+	}
+
+	/** The parcel whose outline holds the point (x, y) of the view. */
+	private long parcelAt(float x, float y) {
+		if (pins == null) return Long.MIN_VALUE;
+		double world = tile * Math.pow(2, zoom);
+		double left = wx(lon, world) - getWidth() / 2.0, top = wy(lat, world) - getHeight() / 2.0;
+		for (Pin p : pins) {
+			if (p.poly == null) continue;
+			boolean in = false;
+			int n = p.poly.length / 2;
+			for (int i = 0, j = n - 1; i < n; j = i++) {
+				double xi = wx(p.poly[2 * i + 1], world) - left, yi = wy(p.poly[2 * i], world) - top;
+				double xj = wx(p.poly[2 * j + 1], world) - left, yj = wy(p.poly[2 * j], world) - top;
+				if ((yi > y) != (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) in = !in;
+			}
+			if (in) return p.id;
+		}
+		return Long.MIN_VALUE;
+	}
+
 	private long pinAt(float x, float y) {
 		if (pins == null) return Long.MIN_VALUE;
 		double world = tile * Math.pow(2, zoom);

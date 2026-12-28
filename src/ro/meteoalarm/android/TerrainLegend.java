@@ -19,7 +19,7 @@ import ro.meteoalarm.android.core.Tr;
 final class TerrainLegend extends LinearLayout {
 	private final float dp;
 	private final boolean dark;
-	private final TextView low, high, lineText, note;
+	private final TextView low, high, lineText, note, fold;
 
 	TerrainLegend(Context ctx, boolean dark) {
 		super(ctx);
@@ -48,7 +48,22 @@ final class TerrainLegend extends LinearLayout {
 		note = words("");
 		note.setTextSize(11 * scale(ctx));
 		addView(note);
+		fold = words(Tr.t("Fold", "Restrânge"));
+		fold.setText("\u25B4 " + fold.getText());
+		fold.setPadding(Math.round(12 * dp), Math.round(7 * dp), Math.round(12 * dp), Math.round(7 * dp));
+		fold.setBackground(Glass.pill(Glass.disc(dark), 0, 20 * dp, dp));
+		LayoutParams fl = new LayoutParams(-2, -2);
+		fl.gravity = Gravity.RIGHT;
+		fl.topMargin = Math.round(4 * dp);
+		addView(fold, fl);
+		fold.setVisibility(GONE);
 		values(Float.NaN, 0, 27);
+	}
+
+	/** v3.021: folded to the coloured line, or whole (with the "Fold" pill). */
+	void setOpen(boolean open) {
+		for (int k = 1; k < getChildCount(); k++) getChildAt(k).setVisibility(open ? VISIBLE : GONE);
+		if (!open) setContentDescription(Tr.t("Terrain legend", "Legenda terenului"));
 	}
 
 	/** A low screen (small phone, landscape): the legend keeps small, so the parcel stays in sight. */
