@@ -1,6 +1,9 @@
 package ro.meteoalarm.android;
 
 import android.graphics.Bitmap;
+import android.location.Location;
+import android.location.LocationListener;
+import android.location.LocationManager;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -61,6 +64,19 @@ final class PlotPage {
 	private double keptLat = Double.NaN, keptLon, keptZoom;
 	private int findRun;
 	private boolean wasLand, sideways;
+	// v3.021: "Point here": the phone followed while this page is open, after the target button.
+	private boolean gpsWanted;
+	private LocationListener gpsListener;
+	private double fixLat = Double.NaN, fixLon;
+	private float fixAcc;
+	private long fixAt;
+	/** The corner chosen by a tap (-1: none, "Point here" adds one). */
+	private int pick = -1;
+	/** What the last press did (empty: nothing to say). */
+	private String pressed = "";
+	private LinearLayout gpsBox;
+	/** Above this error (metres) the fix is called weak. */
+	private static final float WEAK = 20;
 	/** The message under the hint (the edges not found), empty otherwise. */
 	private String note = "";
 
@@ -132,6 +148,8 @@ final class PlotPage {
 		st.polys.addAll(s.st.copy().polys);
 		st.gps.clear();
 		st.gps.putAll(s.st.gps);
+		pick = -1;
+		pressed = "";
 		last = new Snap(corners, st);
 		undoBtn.setAlpha(undo.isEmpty() ? 0.4f : 1f);
 		undoBtn.setEnabled(!undo.isEmpty());
@@ -222,6 +240,11 @@ final class PlotPage {
 		gps.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				act.gpsOnMap();
+				if (PlotPage.this.mode == OUTLINE) {
+					gpsWanted = true;
+					gpsStart();
+					refresh();
+				}
 			}
 		});
 		LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(fb, fb);
@@ -389,6 +412,14 @@ final class PlotPage {
 					Log3.i(act, "CONTUR", p.name + ": punct șters (" + n() + ")");
 				}
 			});
+			if (pick >= n()) pick = -1;
+			map.setCornerTap(!gpsWanted ? null : new MapView.CornerTap() {
+				public void tapped(int i) {
+					pick = pick == i ? -1 : i;
+					pressed = "";
+					refresh();
+				}
+			}, gpsWanted ? pick : -1);
 			map.setOnDragging(new Runnable() {
 				public void run() {
 					if (haText != null) haText.setText(ha(hectares(map.cornersNow())));
@@ -598,11 +629,161 @@ final class PlotPage {
 				}
 			}));
 		}
-		if (!sideways) panelBody.addView(hint, k.lp(-1, -2, 4));
+		gpsBox = null;
+		if (gpsWanted && mode == OUTLINE) {
+			gpsBox = k.col();
+			panelBody.addView(gpsBox, k.lp(-1, -2, 2));
+			gpsFill();
+		}
+		if (!sideways && gpsBox == null) panelBody.addView(hint, k.lp(-1, -2, 4));
 		panelBody.addView(chips, k.lp(-1, -2, 8));
 		if (TerrainLayer.on(act)) panelBody.addView(ScaleBar.legendRow(act, k), k.lp(-1, -2, 8));
-		if (sideways) panelBody.addView(hint, k.lp(-1, -2, 8));
+		if (sideways && gpsBox == null) panelBody.addView(hint, k.lp(-1, -2, 8));
 		if (note.length() > 0) panelBody.addView(k.text(note, 14, k.warnO, true), k.lp(-1, -2, 8));
+	}
+
+	// --- "Point here" (v3.021, mockup 6) ----------------------------------------------------------
+
+	/** Follows the phone (when the target button asked for it and the permission is there). */
+	void gpsStart() {
+		if (!gpsWanted || gpsListener != null || !Locator.allowed(act)) return;
+		final LocationManager lm = (LocationManager) act.getSystemService(android.content.Context.LOCATION_SERVICE);
+		if (lm == null || !lm.getAllProviders().contains(LocationManager.GPS_PROVIDER)) return;
+		gpsListener = new LocationListener() {
+			public void onLocationChanged(Location l) {
+				if (page == null || page.getParent() == null) {
+					gpsStop();
+					return;
+				}
+				fixLat = l.getLatitude();
+				fixLon = l.getLongitude();
+				fixAcc = l.hasAccuracy() ? l.getAccuracy() : 99;
+				fixAt = android.os.SystemClock.elapsedRealtime();
+				map.setMe(fixLat, fixLon, fixAcc, 0);
+				gpsFill();
+			}
+
+			public void onStatusChanged(String p, int status, android.os.Bundle extras) {
+			}
+
+			public void onProviderEnabled(String p) {
+			}
+
+			public void onProviderDisabled(String p) {
+				fixLat = Double.NaN;
+				gpsFill();
+			}
+		};
+		try {
+			lm.requestLocationUpdates(LocationManager.GPS_PROVIDER, 1000, 0, gpsListener, android.os.Looper.getMainLooper());
+			Log3.i(act, "CONTUR", p.name + ": GPS urmărit pentru „Punct aici”");
+		} catch (Exception e) {
+			gpsListener = null;
+			Log.e(act, "CONTUR", "GPS", e);
+		}
+	}
+
+	void gpsStop() {
+		if (gpsListener == null) return;
+		LocationManager lm = (LocationManager) act.getSystemService(android.content.Context.LOCATION_SERVICE);
+		if (lm != null) lm.removeUpdates(gpsListener);
+		gpsListener = null;
+		fixLat = Double.NaN;
+	}
+
+	private boolean fresh() {
+		return !Double.isNaN(fixLat) && android.os.SystemClock.elapsedRealtime() - fixAt < 10000;
+	}
+
+	/** The GPS part of the panel, drawn again at each fix (the rest of the panel stays). */
+	private void gpsFill() {
+		if (gpsBox == null) return;
+		gpsBox.removeAllViews();
+		boolean has = fresh(), weak = has && fixAcc > WEAK;
+		String acc = has ? CoordsPage.metres(fixAcc) : "";
+		String say;
+		if (!Locator.allowed(act)) say = Tr.t("Allow the location to use \u201CPoint here\u201D.", "Permite localizarea ca să folosești „Punct aici”.");
+		else if (!has) say = Tr.t("Waiting for the GPS\u2026 Keep the location on, under open sky.", "Aștept GPS-ul… Ține localizarea pornită, sub cer liber.");
+		else if (weak) say = "\u26A0 " + Tr.t("Weak precision: \u00B1%s m. Stay still a moment, under open sky.", "Precizie slabă: ±%s m. Stai puțin pe loc, sub cer liber.").replace("%s", acc);
+		else if (pick >= 0) say = Tr.t("Corner %1 chosen. GPS precision: \u00B1%2 m.", "Colțul %1 ales. Precizie GPS: ±%2 m.").replace("%1", "" + (pick + 1)).replace("%2", acc);
+		else say = "\uD83D\uDCCD " + Tr.t("You are here. GPS precision: \u00B1%s m.", "Ești aici. Precizie GPS: ±%s m.").replace("%s", acc);
+		if (pressed.length() > 0) gpsBox.addView(tinted(pressed, k.dark ? 0xFF17301F : 0xFFE9F0E6), k.lp(-1, -2, 4));
+		gpsBox.addView(tinted(say, weak ? k.dark ? 0xFF4A3200 : 0xFFFFE7C2 : k.dark ? 0xFF17301F : 0xFFE9F0E6), k.lp(-1, -2, 6));
+		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		TextView here = chip("\u2316 " + (pick >= 0 ? Tr.t("Point here (corner %s)", "Punct aici (colțul %s)").replace("%s", "" + (pick + 1)) : Tr.t("Point here", "Punct aici")), new Runnable() {
+			public void run() {
+				pointHere();
+			}
+		});
+		here.setTextColor(k.onAcc);
+		here.setBackground(k.round(k.accent, k.px(22), 0));
+		here.setAlpha(has ? 1f : 0.45f);
+		here.setEnabled(has);
+		w.addView(here);
+		if (pick >= 0) w.addView(chip(Tr.t("Drop the choice", "Renunță la alegere"), new Runnable() {
+			public void run() {
+				pick = -1;
+				refresh();
+			}
+		}));
+		if (pressed.length() > 0 && !undo.isEmpty()) w.addView(chip("\u21B6 " + Tr.t("Undo", "Anulează"), new Runnable() {
+			public void run() {
+				stepBack();
+			}
+		}));
+		gpsBox.addView(w, k.lp(-1, -2, 8));
+		gpsBox.addView(k.text(pick >= 0 ? Tr.t("Walk to the field's corner, then press. \u21B6 takes it back.", "Mergi în colțul câmpului, apoi apeși. ↶ anulează.")
+				: Tr.t("At each corner press \u201CPoint here\u201D. To correct a corner, tap it first.", "La fiecare colț apeși „Punct aici”. Ca să corectezi un colț, atinge-l întâi."), 13, k.dim, false), k.lp(-1, -2, 6));
+		View avg = CoordsPage.average(k, corners, st.gps);
+		if (avg != null) gpsBox.addView(avg, k.lp(-1, -2, 8));
+	}
+
+	private TextView tinted(String s, int colour) {
+		TextView t = k.text(s, 14.5f, k.ink, true);
+		t.setPadding(k.px(12), k.px(9), k.px(12), k.px(9));
+		t.setBackground(k.round(colour, k.px(12), 0));
+		return t;
+	}
+
+	/** The phone's place becomes a corner: the chosen one moves there, else one more is added. */
+	private void pointHere() {
+		if (!fresh()) return;
+		double la = fixLat, lo = fixLon;
+		double[] c;
+		int at;
+		if (pick >= 0) {
+			c = corners.clone();
+			at = pick;
+		} else {
+			if (n() >= 7) {
+				act.toast(Tr.t("At most 7 points. Tap a corner to move it here.", "Cel mult 7 puncte. Atinge un colț ca să-l muți aici."));
+				return;
+			}
+			// between the two ends of the nearest side
+			double cos = Math.cos(Math.toRadians(la)), best = Double.MAX_VALUE;
+			int after = 0;
+			for (int i = 0; i < n(); i++) {
+				int j = (i + 1) % n();
+				double dx = (corners[2 * j + 1] - corners[2 * i + 1]) * cos, dy = corners[2 * j] - corners[2 * i];
+				double px = (lo - corners[2 * i + 1]) * cos, py = la - corners[2 * i], l2 = dx * dx + dy * dy;
+				double t = l2 == 0 ? 0 : Math.max(0, Math.min(1, (px * dx + py * dy) / l2)), d = Math.hypot(px - t * dx, py - t * dy);
+				if (d < best) {
+					best = d;
+					after = i;
+				}
+			}
+			at = after + 1;
+			c = new double[corners.length + 2];
+			System.arraycopy(corners, 0, c, 0, 2 * at);
+			System.arraycopy(corners, 2 * at, c, 2 * at + 2, corners.length - 2 * at);
+		}
+		c[2 * at] = la;
+		c[2 * at + 1] = lo;
+		st.gps.put(Crops.gpsKey(la, lo), (double) fixAcc);
+		pressed = "\u2713 " + Tr.t("Corner %1 put. Error at the moment of pressing: \u00B1%2 m.", "Colțul %1 pus. Eroarea în momentul apăsării: ±%2 m.").replace("%1", "" + (at + 1)).replace("%2", CoordsPage.metres(fixAcc));
+		pick = -1;
+		Log3.i(act, "CONTUR", p.name + ": punct aici (" + (at + 1) + ") ±" + Math.round(fixAcc) + " m");
+		setCorners(c);
 	}
 
 	private TextView chip(String s, final Runnable r) {

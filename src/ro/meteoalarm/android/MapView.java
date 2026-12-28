@@ -648,6 +648,20 @@ final class MapView extends View {
 
 	private Runnable cornersDragging;
 
+	/** v3.021: a corner tapped (not moved): chosen for "Point here"; the chosen one is ringed. */
+	interface CornerTap {
+		void tapped(int k);
+	}
+
+	private CornerTap cornerTap;
+	private int chosen = -1;
+
+	void setCornerTap(CornerTap t, int chosenCorner) {
+		cornerTap = t;
+		chosen = chosenCorner;
+		invalidate();
+	}
+
 	/** v3.012: R runs while a corner is under the finger (the hectares follow it). */
 	void setOnDragging(Runnable r) {
 		cornersDragging = r;
@@ -1023,6 +1037,12 @@ final class MapView extends View {
 				if (cornersDragging != null) cornersDragging.run();
 			} else if (am == MotionEvent.ACTION_UP || am == MotionEvent.ACTION_CANCEL || am == MotionEvent.ACTION_POINTER_DOWN) {
 				removeCallbacks(longPress);
+				if (am == MotionEvent.ACTION_UP && cornerTap != null && Math.hypot(e.getX() - downX, e.getY() - downY) <= 4 * dp) {
+					int k = drag;
+					drag = -1;
+					cornerTap.tapped(k);
+					return true;
+				}
 				if (cornersMoved != null) cornersMoved.moved(corners.clone());
 				drag = -1;
 			}
@@ -1542,6 +1562,11 @@ final class MapView extends View {
 			paint.setStrokeWidth(3 * dp);
 			paint.setColor(0xFFE0A800);
 			c.drawCircle(x, y, 10 * dp, paint);
+			if (k == chosen) {
+				paint.setStrokeWidth(3.5f * dp);
+				paint.setColor(0xFF111111);
+				c.drawCircle(x, y, 14 * dp, paint);
+			}
 		}
 		paint.setStyle(Paint.Style.FILL);
 	}

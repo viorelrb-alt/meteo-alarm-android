@@ -2139,8 +2139,15 @@ public final class FarmActivity extends Activity {
 	}
 
 	@Override
+	protected void onPause() {
+		super.onPause();
+		if (plot != null) plot.gpsStop();
+	}
+
+	@Override
 	protected void onResume() {
 		super.onResume();
+		if ("plot".equals(screen) && plot != null) plot.gpsStart();
 		// v2.360: the parcels' automatic copy, when due
 		final android.content.Context app = getApplicationContext();
 		new Thread(new Runnable() {
