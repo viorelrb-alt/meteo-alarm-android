@@ -1,5 +1,6 @@
-Nykyinen versio: v.3.023.03 · 28.12.2026
+Nykyinen versio: v.3.024 · 28.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@map Maasto-painike|Avaa rajauksen ruudusta lohkon korkeustiedot.
 »@map Maasto itsestään|Lohkon korkeustiedot latautuvat itse ilman painiketta; PDF-raportti odottaa niitä.
 »@help Kuvakkeet|Jokaisella toiminnolla on nyt oma kuvakkeensa.
 »@help Uusi ohje|Koko näytöllä, välilehti ”Aloita tästä” ja ”Näytä”-painikkeet, jotka avaavat opastuksen oikeasta kohdasta.

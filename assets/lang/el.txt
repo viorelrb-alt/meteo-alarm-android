@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Η αναφορά 
 example	παράδειγμα
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Λείπει το σχέδιο του εδάφους: το ανάγλυφο δεν κατέβηκε. Με ίντερνετ κατεβαίνει μόνο του· μετά αποθηκεύστε ξανά την αναφορά.
 It downloads by itself when the internet is back.	Κατεβαίνει μόνο του όταν επιστρέψει το ίντερνετ.
+Terrain opens the relief of the saved outline.	Το Έδαφος ανοίγει το ανάγλυφο του αποθηκευμένου περιγράμματος.
+The terrain shows the saved outline.	Το έδαφος δείχνει το αποθηκευμένο περίγραμμα.

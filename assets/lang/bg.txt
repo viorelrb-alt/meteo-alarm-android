@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	PDF отчетът
 example	пример
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Липсва чертежът на терена: релефът не можа да се изтегли. С интернет се изтегля сам; после запазете отчета отново.
 It downloads by itself when the internet is back.	Изтегля се сам, когато интернетът се върне.
+Terrain opens the relief of the saved outline.	Теренът отваря релефа на записания контур.
+The terrain shows the saved outline.	Теренът показва записания контур.

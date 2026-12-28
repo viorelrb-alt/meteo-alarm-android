@@ -1,5 +1,6 @@
-Současná verze: v.3.023.03 · 28.12.2026
+Současná verze: v.3.024 · 28.12.2026
 » Stručně, co přináší tato verze:
+»@map Tlačítko Terén|Z pole obrysu otevře reliéf parcely.
 »@map Terén sám|Reliéf parcely se stahuje sám, bez tlačítka; zpráva PDF na něj počká.
 »@help Ikony|Každá funkce má nyní svou ikonu.
 »@help Nová nápověda|Na celou obrazovku, s kartou „Začněte zde“ a tlačítky „Ukaž mi“, která otevřou průvodce na správném kroku.

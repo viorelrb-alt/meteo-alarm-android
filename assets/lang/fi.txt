@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Lohkon PDF-raporti
 example	esimerkki
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Maaston piirros puuttuu: korkeustietoja ei voitu ladata. Internetillä ne latautuvat itsestään; tallenna raportti sitten uudelleen.
 It downloads by itself when the internet is back.	Ne latautuvat itsestään, kun internet palaa.
+Terrain opens the relief of the saved outline.	Maasto avaa tallennetun rajan korkeustiedot.
+The terrain shows the saved outline.	Maasto näyttää tallennetun rajan.

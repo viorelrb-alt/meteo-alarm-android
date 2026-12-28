@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Zpráva PDF o poze
 example	příklad
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Chybí nákres terénu: reliéf se nepodařilo stáhnout. S internetem se stáhne sám; pak zprávu uložte znovu.
 It downloads by itself when the internet is back.	Stáhne se sám, až se obnoví internet.
+Terrain opens the relief of the saved outline.	Terén otevře reliéf uloženého obrysu.
+The terrain shows the saved outline.	Terén ukazuje uložený obrys.

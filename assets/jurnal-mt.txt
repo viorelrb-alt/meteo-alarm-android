@@ -1,5 +1,6 @@
-Verżjoni attwali: v.3.023.03 · 28.12.2026
+Verżjoni attwali: v.3.024 · 28.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@map Buttuna Terren|Mill-kaxxa tal-kontorn tiftaħ ir-riljiev tar-raba’.
 »@map Terren waħdu|Ir-riljiev tar-raba’ jitniżżel waħdu, mingħajr buttuna; ir-rapport PDF jistennieh.
 »@help Ikoni|Kull funzjoni issa għandha l-ikona tagħha.
 »@help Għajnuna ġdida|Fuq l-iskrin kollu, bit-tab "Ibda minn hawn" u buttuni "Urini" li jiftħu t-tutorial fil-pass it-tajjeb.

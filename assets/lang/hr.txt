@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Izvješće PDF o p
 example	primjer
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	Nedostaje crtež terena: reljef nije bilo moguće preuzeti. S internetom se preuzima sam; zatim ponovno spremite izvješće.
 It downloads by itself when the internet is back.	Preuzima se sam kad se internet vrati.
+Terrain opens the relief of the saved outline.	Teren otvara reljef spremljenog obrisa.
+The terrain shows the saved outline.	Teren prikazuje spremljeni obris.

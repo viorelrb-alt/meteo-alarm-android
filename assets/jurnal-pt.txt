@@ -1,5 +1,6 @@
-Versão atual: v.3.023.03 · 28.12.2026
+Versão atual: v.3.024 · 28.12.2026
 » Em resumo, o que traz esta versão:
+»@map Botão Terreno|A partir da caixa do contorno, abre o relevo da parcela.
 »@map Terreno automático|O relevo da parcela descarrega-se sozinho, sem botão; o relatório PDF espera por ele.
 »@help Ícones|Cada função tem agora o seu ícone.
 »@help Nova ajuda|Em ecrã inteiro, com o separador «Comece aqui» e botões «Mostrar» que abrem o tutorial no passo certo.

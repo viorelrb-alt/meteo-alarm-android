@@ -1,5 +1,6 @@
-Huidige versie: v.3.023.03 · 28.12.2026
+Huidige versie: v.3.024 · 28.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@map Knop Terrein|Opent vanuit het omtrekvak het reliëf van het perceel.
 »@map Terrein vanzelf|Het reliëf van het perceel wordt vanzelf gedownload, zonder knop; het PDF-rapport wacht erop.
 »@help Pictogrammen|Elke functie heeft nu een eigen pictogram.
 »@help Nieuwe Help|Op het hele scherm, met het tabblad "Begin hier" en knoppen "Laat zien" die de rondleiding bij de juiste stap openen.

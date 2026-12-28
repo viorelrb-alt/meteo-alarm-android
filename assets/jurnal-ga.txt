@@ -1,5 +1,6 @@
-Leagan reatha: v.3.023.03 · 28.12.2026
+Leagan reatha: v.3.024 · 28.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@map Cnaipe Tír-raon|Osclaíonn sé rilíf na páirce ó bhosca na himlíne.
 »@map Tír-raon uathoibríoch|Íoslódálann rilíf na páirce léi féin, gan chnaipe; fanann an tuarascáil PDF léi.
 »@help Deilbhíní|Tá a deilbhín féin ag gach feidhm anois.
 »@help Cabhair nua|Ar an scáileán iomlán, leis an gcluaisín "Tosaigh anseo" agus cnaipí "Taispeáin dom" a osclaíonn an treoir ag an gcéim cheart.

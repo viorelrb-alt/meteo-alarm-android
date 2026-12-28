@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.023.03 · 28.12.2026
+Versiunea curentă: v.3.024 · 28.12.2026
 » Pe scurt, ce aduce această versiune:
+»@map Butonul Terenul|Din caseta conturului deschide relieful parcelei.
 »@map Teren automat|Relieful parcelei se descarcă singur, fără buton; raportul PDF îl așteaptă.
 »@help Iconuri|Fiecare funcție are acum iconul ei.
 »@help Ajutor nou|Ecran întreg, cu fila „Începe aici” și butoane „Arată-mi” care deschid tutorialul la pasul potrivit.

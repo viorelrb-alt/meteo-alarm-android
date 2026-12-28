@@ -3307,3 +3307,5 @@ The PDF report of a parcel has its drawing on the first page.	Het PDF-rapport va
 example	voorbeeld
 The terrain drawing is missing: the relief could not be downloaded. With internet it downloads by itself; then save the report again.	De tekening van het terrein ontbreekt: het reliëf kon niet worden gedownload. Met internet gebeurt dat vanzelf; bewaar daarna het rapport opnieuw.
 It downloads by itself when the internet is back.	Het wordt vanzelf gedownload zodra er weer internet is.
+Terrain opens the relief of the saved outline.	Terrein opent het reliëf van de opgeslagen omtrek.
+The terrain shows the saved outline.	Het terrein toont de opgeslagen omtrek.

@@ -79,6 +79,9 @@ final class DemoFarm {
 			a.addView(pill(Tr.t("Find the edges", "Găsește marginile"), false), weight(0));
 			a.addView(pill(Tr.t("Coordinates", "Coordonate"), false), weight(8));
 			panel.addView(a, d.gap(8));
+			LinearLayout tr = row();
+			tr.addView(pill(Tr.t("Terrain", "Terenul"), false), weight(0));
+			panel.addView(tr, d.gap(8));
 			LinearLayout z = row();
 			z.addView(pill("↶", false), weight(0));
 			z.addView(pill("✓ " + Tr.t("Save", "Salvează"), true), weight(8));
