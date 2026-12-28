@@ -3005,3 +3005,63 @@ Source of the data	Източник на данните
 estimated from the relief	изчислено от релефа
 water may gather here (also hatched, for black and white)	тук може да се събира вода (и с щриховка, за черно-бяло)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Изчислено от релефа: една точка на около %s м. Малките локви в равно поле не се виждат.
+Journal	Дневник
+All the parcels	Всички парцели
+Production	Продукция
+The harvest, and what it is made of	Жътвата и от какво се състои
+History	История
+seasons	сезони
+nothing to do	няма какво да се прави
+%n to do	%n за правене
+open	отворен
+Harvest: %s may be ripe	Жътва: %s може да е узряла
+Sow today: %s	Сей днес: %s
+To sow: %s	За сеитба: %s
+Note the sowing when you do it.	Запиши сеитбата, когато я направиш.
+Spray %s	Пръскай %s
+Do not spray today	Не пръскай днес
+Spray only with care	Пръскай само внимателно
+No parcels yet.	Още няма парцели.
+do not spray	не пръскай
+to do	за правене
+Sprayed	Напръскано
+Nothing to do today	Днес няма какво да се прави
+No records yet. Tap Note to write the first.	Още няма записи. Докосни Запиши, за да напишеш първия.
+Harvest expected %s	Очаквана жътва %s
+set by you	зададена от теб
+The date you set; the app does not change it.	Датата, която си задал; приложението не я променя.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Изчислено от натрупаната топлина (градусо-дни) от сеитбата, зрелостта на сорта (%m) и %n дни, запазени за този парцел.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Изчислено от натрупаната топлина (градусо-дни) от сеитбата, зрелостта на сорта (%m) и месечните средни за района.
+early	ранна
+late	късна
+medium	средна
+No sowing date yet: the harvest cannot be estimated.	Още няма дата на сеитба: жътвата не може да се оцени.
+to fill in	за попълване
+no yield written	няма записана продукция
+Last harvest: %s	Последна жътва: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Прогноза за продукцията като интервал идва в по-късна фаза. Дотогава приложението показва само това, което може да изчисли.
+No harvested crop yet. Each harvest becomes a season here.	Още няма прибрана култура. Всяка жътва става тук сезон.
+Seasons and comparison	Сезони и сравнение
+All the records	Всички записи
+Saved in Downloads.	Запазва се в Изтегляния.
+Everything (ZIP)	Всичко (ZIP)
+What do you note?	Какво записваш?
+This parcel has no crop to harvest.	Този парцел няма култура за жътва.
+as last time	както миналия път
+no dose written	няма записана доза
+No product written yet. Write the first one in the full form.	Още няма записан продукт. Напиши първия в пълния формуляр.
+When: now · all the parcel	Кога: сега · целият парцел
+The pre-harvest pause and the weather of the hour are written with it.	Срокът преди жътва и времето в часа се записват заедно с него.
+Another product, more details	Друг продукт, повече подробности
+Sprayed: noted in the journal	Напръскано: записано в дневника
+Area: %a · When: today	Площ: %a · Кога: днес
+The density and the fertiliser can be added later.	Гъстотата и торът могат да се добавят по-късно.
+Another crop or date	Друга култура или дата
+Sown: noted in the journal	Засято: записано в дневника
+Undo	Отмяна
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Какво има за правене днес, парцел по парцел: жътва, сеитба, пръскане или не. Бутонът с дума го записва в дневника с няколко докосвания.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Горе, на всички раздели: избираш парцела и какво записваш (пръскане, сеитба, жътва, напояване, измерване, бележка). Веднага след запис Отмяна го връща.
+Every record of every parcel, newest first. The chips filter by kind.	Всички записи на всички парцели, най-новите първи. Бутоните филтрират по вид.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Очакваният ден на жътва и от какво се състои; продукцията в добра година от Данните за парцела. Прогноза като интервал идва в по-късна фаза.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Сезоните на парцела, сравнението между тях, всички записи и експортите.
+in the next 24 h	в следващите 24 ч

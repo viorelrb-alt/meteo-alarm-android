@@ -2939,3 +2939,63 @@ Source of the data	Izvor podataka
 estimated from the relief	procena iz reljefa
 water may gather here (also hatched, for black and white)	ovde se može skupljati voda (i šrafirano, za crno-belo)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Procena iz reljefa: jedna tačka otprilike na svakih %s m. Male bare na ravnom polju se ne vide.
+Journal	Dnevnik
+All the parcels	Sve parcele
+Production	Proizvodnja
+The harvest, and what it is made of	Žetva i od čega se sastoji
+History	Istorija
+seasons	sezone
+nothing to do	nema šta da se radi
+%n to do	%n za uraditi
+open	otvoreno
+Harvest: %s may be ripe	Žetva: %s je možda zrelo
+Sow today: %s	Seti danas: %s
+To sow: %s	Za setvu: %s
+Note the sowing when you do it.	Zabeleži setvu kad je obaviš.
+Spray %s	Prskaj %s
+Do not spray today	Danas ne prskaj
+Spray only with care	Prskaj samo oprezno
+No parcels yet.	Još nema parcela.
+do not spray	ne prskaj
+to do	za uraditi
+Sprayed	Poprskano
+Nothing to do today	Danas nema šta da se radi
+No records yet. Tap Note to write the first.	Još nema zapisa. Dodirni Zabeleži da napišeš prvi.
+Harvest expected %s	Očekivana žetva %s
+set by you	postavio si ti
+The date you set; the app does not change it.	Datum koji si postavio; aplikacija ga ne menja.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Izračunato iz nakupljene toplote (stepen-dani) od setve, zrelosti sorte (%m) i %n dana sačuvanih za ovu parcelu.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Izračunato iz nakupljene toplote (stepen-dani) od setve, zrelosti sorte (%m) i mesečnih proseka područja.
+early	rana
+late	kasna
+medium	srednja
+No sowing date yet: the harvest cannot be estimated.	Još nema datuma setve: žetva se ne može proceniti.
+to fill in	za popunjavanje
+no yield written	prinos nije upisan
+Last harvest: %s	Poslednja žetva: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Prognoza prinosa kao raspon stiže u kasnijoj fazi. Do tada aplikacija prikazuje samo ono što može da izračuna.
+No harvested crop yet. Each harvest becomes a season here.	Još nema požnjevene kulture. Svaka žetva ovde postaje sezona.
+Seasons and comparison	Sezone i poređenje
+All the records	Svi zapisi
+Saved in Downloads.	Čuva se u Preuzimanjima.
+Everything (ZIP)	Sve (ZIP)
+What do you note?	Šta beležiš?
+This parcel has no crop to harvest.	Ova parcela nema kulturu za žetvu.
+as last time	kao prošli put
+no dose written	doza nije upisana
+No product written yet. Write the first one in the full form.	Još nije upisan nijedan preparat. Upiši prvi u punom obrascu.
+When: now · all the parcel	Kada: sada · cela parcela
+The pre-harvest pause and the weather of the hour are written with it.	Karenca i vreme tog sata upisuju se uz njega.
+Another product, more details	Drugi preparat, više detalja
+Sprayed: noted in the journal	Poprskano: zabeleženo u dnevnik
+Area: %a · When: today	Površina: %a · Kada: danas
+The density and the fertiliser can be added later.	Gustina i đubrivo mogu se dodati kasnije.
+Another crop or date	Druga kultura ili datum
+Sown: noted in the journal	Posejano: zabeleženo u dnevnik
+Undo	Poništi
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Šta je danas za uraditi, parcelu po parcelu: žetva, setva, prskanje ili ne. Dugme sa rečju to upisuje u dnevnik u nekoliko dodira.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Gore, na svim karticama: biraš parcelu i šta beležiš (prskanje, setva, žetva, navodnjavanje, merenje, beleška). Odmah posle čuvanja Poništi to vraća.
+Every record of every parcel, newest first. The chips filter by kind.	Svi zapisi svih parcela, najnoviji prvi. Dugmad filtriraju po vrsti.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Očekivani dan žetve i od čega se sastoji; prinos u dobroj godini iz Podataka o parceli. Prognoza prinosa kao raspon stiže u kasnijoj fazi.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Sezone parcele, njihovo poređenje, svi zapisi i izvozi.
+in the next 24 h	u sledećih 24 h

@@ -3005,3 +3005,63 @@ Source of the data	Andmete allikas
 estimated from the relief	hinnatud reljeefi põhjal
 water may gather here (also hatched, for black and white)	siia võib koguneda vett (ka viirutatud, mustvalgeks)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Hinnatud reljeefi põhjal: üks punkt ligikaudu iga %s m järel. Väikesed lombid tasasel põllul ei paista.
+Journal	Päevik
+All the parcels	Kõik põllud
+Production	Toodang
+The harvest, and what it is made of	Saak ja millest see koosneb
+History	Ajalugu
+seasons	hooajad
+nothing to do	pole midagi teha
+%n to do	%n teha
+open	avatud
+Harvest: %s may be ripe	Saak: %s võib olla küps
+Sow today: %s	Külva täna: %s
+To sow: %s	Külvata: %s
+Note the sowing when you do it.	Märgi külv üles, kui oled selle teinud.
+Spray %s	Pritsi %s
+Do not spray today	Täna ära pritsi
+Spray only with care	Pritsi ainult ettevaatlikult
+No parcels yet.	Põlde veel pole.
+do not spray	ära pritsi
+to do	teha
+Sprayed	Pritsitud
+Nothing to do today	Täna pole midagi teha
+No records yet. Tap Note to write the first.	Kirjeid veel pole. Puuduta Märgi, et kirjutada esimene.
+Harvest expected %s	Oodatav saak %s
+set by you	sinu määratud
+The date you set; the app does not change it.	Kuupäev, mille määrasid; rakendus ei muuda seda.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Arvutatud külvist kogutud soojusest (kraadipäevad), sordi küpsusest (%m) ja selle põllu jaoks salvestatud %n päevast.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Arvutatud külvist kogutud soojusest (kraadipäevad), sordi küpsusest (%m) ja piirkonna kuukeskmistest.
+early	vara
+late	hiline
+medium	keskmine
+No sowing date yet: the harvest cannot be estimated.	Külvikuupäeva veel pole: saaki ei saa hinnata.
+to fill in	täita
+no yield written	saaki pole kirjas
+Last harvest: %s	Viimane saak: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Saagi prognoos vahemikuna tuleb hilisemas etapis. Seni näitab rakendus ainult seda, mida ta arvutada oskab.
+No harvested crop yet. Each harvest becomes a season here.	Koristatud kultuuri veel pole. Iga saak muutub siin hooajaks.
+Seasons and comparison	Hooajad ja võrdlus
+All the records	Kõik kirjed
+Saved in Downloads.	Salvestatakse allalaadimistesse.
+Everything (ZIP)	Kõik (ZIP)
+What do you note?	Mida märgid?
+This parcel has no crop to harvest.	Sellel põllul pole koristatavat kultuuri.
+as last time	nagu eelmine kord
+no dose written	annus pole kirjas
+No product written yet. Write the first one in the full form.	Vahendit veel pole kirjas. Kirjuta esimene täisvormis.
+When: now · all the parcel	Millal: praegu · terve põld
+The pre-harvest pause and the weather of the hour are written with it.	Ooteaeg ja tunni ilm kirjutatakse koos sellega.
+Another product, more details	Teine vahend, rohkem andmeid
+Sprayed: noted in the journal	Pritsitud: märgitud päevikusse
+Area: %a · When: today	Pindala: %a · Millal: täna
+The density and the fertiliser can be added later.	Tiheduse ja väetise saab hiljem lisada.
+Another crop or date	Teine kultuur või kuupäev
+Sown: noted in the journal	Külvatud: märgitud päevikusse
+Undo	Võta tagasi
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Mis on täna teha, põld põllu haaval: koristus, külv, pritsimine või mitte. Sõnaga nupp kirjutab selle päevikusse mõne puudutusega.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Üleval, kõigil sakkidel: vali põld ja mida märgid (pritsimine, külv, koristus, niisutus, mõõtmine, märge). Kohe pärast salvestamist võtab Võta tagasi selle tagasi.
+Every record of every parcel, newest first. The chips filter by kind.	Kõigi põldude kõik kirjed, uuemad enne. Nupud filtreerivad liigi järgi.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Oodatav koristuspäev ja millest see koosneb; saak heal aastal põllu andmetest. Saagi prognoos vahemikuna tuleb hilisemas etapis.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Põllu hooajad, nende võrdlus, kõik kirjed ja ekspordid.
+in the next 24 h	järgmise 24 tunni jooksul

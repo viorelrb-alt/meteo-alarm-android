@@ -3005,3 +3005,63 @@ Source of the data	Datu avots
 estimated from the relief	aprēķināts pēc reljefa
 water may gather here (also hatched, for black and white)	šeit var uzkrāties ūdens (arī ar svītrojumu, melnbaltai drukai)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Aprēķināts pēc reljefa: viens punkts aptuveni ik pēc %s m. Mazas peļķes līdzenā laukā nav redzamas.
+Journal	Žurnāls
+All the parcels	Visi lauki
+Production	Raža
+The harvest, and what it is made of	Ražas novākšana un no kā tā sastāv
+History	Vēsture
+seasons	sezonas
+nothing to do	nav ko darīt
+%n to do	%n jādara
+open	atvērts
+Harvest: %s may be ripe	Raža: %s var būt nogatavojusies
+Sow today: %s	Sēt šodien: %s
+To sow: %s	Jāsēj: %s
+Note the sowing when you do it.	Atzīmē sēšanu, kad esi to izdarījis.
+Spray %s	Miglot %s
+Do not spray today	Šodien nemiglot
+Spray only with care	Miglot tikai uzmanīgi
+No parcels yet.	Lauku vēl nav.
+do not spray	nemiglot
+to do	jādara
+Sprayed	Apmiglots
+Nothing to do today	Šodien nav ko darīt
+No records yet. Tap Note to write the first.	Ierakstu vēl nav. Pieskaries Atzīmēt, lai uzrakstītu pirmo.
+Harvest expected %s	Gaidāmā raža %s
+set by you	tavs iestatījums
+The date you set; the app does not change it.	Datums, ko iestatīji; lietotne to nemaina.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Aprēķināts no sēšanas laikā uzkrātā siltuma (grādu dienas), škirnes briedības (%m) un šim laukam saglabātajām %n dienām.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Aprēķināts no sēšanas laikā uzkrātā siltuma (grādu dienas), škirnes briedības (%m) un apvidus mēneša vidējiem.
+early	agrīna
+late	vēla
+medium	vidēja
+No sowing date yet: the harvest cannot be estimated.	Sēšanas datuma vēl nav: ražu nevar novērtēt.
+to fill in	aizpildāms
+no yield written	raža nav ierakstīta
+Last harvest: %s	Pēdējā raža: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Ražas prognoze kā intervāls būs vēlākā posmā. Līdz tam lietotne rāda tikai to, ko spēj aprēķināt.
+No harvested crop yet. Each harvest becomes a season here.	Novāktas kultūras vēl nav. Katra raža šeit kļūst par sezonu.
+Seasons and comparison	Sezonas un salīdzinājums
+All the records	Visi ieraksti
+Saved in Downloads.	Saglabā mapē Lejupielādes.
+Everything (ZIP)	Viss (ZIP)
+What do you note?	Ko atzīmē?
+This parcel has no crop to harvest.	Šim laukam nav kultūras, ko novākt.
+as last time	kā iepriekš
+no dose written	deva nav ierakstīta
+No product written yet. Write the first one in the full form.	Līdzekļa vēl nav ierakstīts. Uzraksti pirmo pilnajā veidlapā.
+When: now · all the parcel	Kad: tagad · viss lauks
+The pre-harvest pause and the weather of the hour are written with it.	Gaidīšanas laiks un tās stundas laiks tiek ierakstīts kopā ar to.
+Another product, more details	Cits līdzeklis, vairāk datu
+Sprayed: noted in the journal	Apmiglots: atzīmēts žurnālā
+Area: %a · When: today	Platība: %a · Kad: šodien
+The density and the fertiliser can be added later.	Blīvumu un mēslojumu var pievienot vēlāk.
+Another crop or date	Cita kultūra vai datums
+Sown: noted in the journal	Apsēts: atzīmēts žurnālā
+Undo	Atsaukt
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Kas šodien jādara, lauks pa laukam: ražas novākšana, sēšana, miglošana vai nē. Poga ar vārdu to ieraksta žurnālā ar dažiem pieskārieniem.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Augšā, visās cilnēs: izvēlies lauku un ko atzīmē (miglošana, sēšana, raža, apūdeņošana, mērījums, piezīme). Uzreiz pēc saglabāšanas Atsaukt to atņem.
+Every record of every parcel, newest first. The chips filter by kind.	Visu lauku visi ieraksti, jaunākie pirmie. Pogas filtrē pēc veida.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Gaidāmā ražas novākšanas diena un no kā tā sastāv; raža labā gadā no Lauka datiem. Ražas prognoze kā intervāls būs vēlākā posmā.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Lauka sezonas, to salīdzinājums, visi ieraksti un eksports.
+in the next 24 h	nākamajās 24 h

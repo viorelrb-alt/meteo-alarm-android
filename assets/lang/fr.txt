@@ -3005,3 +3005,63 @@ Source of the data	Source des données
 estimated from the relief	estimé d'après le relief
 water may gather here (also hatched, for black and white)	l'eau peut s'accumuler ici (aussi hachuré, pour le noir et blanc)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Estimé d'après le relief : un point tous les %s m environ. Les petites flaques sur un champ plat ne se voient pas.
+Journal	Journal
+All the parcels	Toutes les parcelles
+Production	Production
+The harvest, and what it is made of	La récolte et de quoi elle est faite
+History	Historique
+seasons	campagnes
+nothing to do	rien à faire
+%n to do	%n à faire
+open	ouvert
+Harvest: %s may be ripe	Récolte : %s peut être mûr
+Sow today: %s	Semer aujourd'hui : %s
+To sow: %s	À semer : %s
+Note the sowing when you do it.	Note le semis quand tu le fais.
+Spray %s	Traiter %s
+Do not spray today	Ne pas traiter aujourd'hui
+Spray only with care	Traiter seulement avec prudence
+No parcels yet.	Pas encore de parcelles.
+do not spray	ne pas traiter
+to do	à faire
+Sprayed	Traité
+Nothing to do today	Rien à faire aujourd'hui
+No records yet. Tap Note to write the first.	Pas encore d'enregistrements. Touche Noter pour écrire le premier.
+Harvest expected %s	Récolte attendue %s
+set by you	fixée par toi
+The date you set; the app does not change it.	La date que tu as fixée ; l'application ne la change pas.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Calculé d'après la chaleur accumulée (degrés-jours) depuis le semis, la maturité de la variété (%m) et %n jours gardés pour cette parcelle.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Calculé d'après la chaleur accumulée (degrés-jours) depuis le semis, la maturité de la variété (%m) et les moyennes mensuelles de la région.
+early	précoce
+late	tardive
+medium	moyenne
+No sowing date yet: the harvest cannot be estimated.	Pas encore de date de semis : la récolte ne peut pas être estimée.
+to fill in	à remplir
+no yield written	pas de rendement noté
+Last harvest: %s	Dernière récolte : %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Une prévision du rendement sous forme de fourchette viendra dans une phase ultérieure. D'ici là, l'application montre seulement ce qu'elle sait calculer.
+No harvested crop yet. Each harvest becomes a season here.	Pas encore de culture récoltée. Chaque récolte devient ici une campagne.
+Seasons and comparison	Campagnes et comparaison
+All the records	Tous les enregistrements
+Saved in Downloads.	Enregistré dans Téléchargements.
+Everything (ZIP)	Tout (ZIP)
+What do you note?	Que notes-tu ?
+This parcel has no crop to harvest.	Cette parcelle n'a pas de culture à récolter.
+as last time	comme la dernière fois
+no dose written	pas de dose notée
+No product written yet. Write the first one in the full form.	Pas encore de produit noté. Écris le premier dans le formulaire complet.
+When: now · all the parcel	Quand : maintenant · toute la parcelle
+The pre-harvest pause and the weather of the hour are written with it.	Le délai avant récolte et la météo de l'heure sont notés avec lui.
+Another product, more details	Autre produit, plus de détails
+Sprayed: noted in the journal	Traité : noté dans le journal
+Area: %a · When: today	Surface : %a · Quand : aujourd'hui
+The density and the fertiliser can be added later.	La densité et l'engrais pourront être ajoutés plus tard.
+Another crop or date	Autre culture ou autre date
+Sown: noted in the journal	Semé : noté dans le journal
+Undo	Annuler
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Ce qu'il y a à faire aujourd'hui, parcelle par parcelle : récolte, semis, traitement ou pas. Le bouton avec un mot l'inscrit au journal en quelques appuis.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	En haut, sur tous les onglets : tu choisis la parcelle et ce que tu notes (traitement, semis, récolte, irrigation, mesure, note). Juste après l'enregistrement, Annuler le reprend.
+Every record of every parcel, newest first. The chips filter by kind.	Tous les enregistrements de toutes les parcelles, les plus récents d'abord. Les boutons filtrent par type.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Le jour de récolte attendu et de quoi il est fait ; le rendement d'une bonne année tiré des Données de la parcelle. Une prévision du rendement sous forme de fourchette viendra dans une phase ultérieure.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Les campagnes de la parcelle, leur comparaison, tous les enregistrements et les exports.
+in the next 24 h	dans les 24 prochaines h

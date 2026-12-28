@@ -3005,3 +3005,63 @@ Source of the data	Πηγή δεδομένων
 estimated from the relief	εκτίμηση από το ανάγλυφο
 water may gather here (also hatched, for black and white)	εδώ μπορεί να συγκεντρωθεί νερό (και διαγραμμισμένο, για ασπρόμαυρη εκτύπωση)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Εκτίμηση από το ανάγλυφο: ένα σημείο περίπου κάθε %s μ. Οι μικρές λακκούβες σε επίπεδο χωράφι δεν φαίνονται.
+Journal	Ημερολόγιο
+All the parcels	Όλα τα αγροτεμάχια
+Production	Παραγωγή
+The harvest, and what it is made of	Η συγκομιδή και από τι προκύπτει
+History	Ιστορικό
+seasons	περίοδοι
+nothing to do	τίποτα να γίνει
+%n to do	%n να γίνουν
+open	ανοιχτό
+Harvest: %s may be ripe	Συγκομιδή: το %s μπορεί να είναι ώριμο
+Sow today: %s	Σπείρε σήμερα: %s
+To sow: %s	Για σπορά: %s
+Note the sowing when you do it.	Σημείωσε τη σπορά όταν την κάνεις.
+Spray %s	Ψέκασε %s
+Do not spray today	Μην ψεκάσεις σήμερα
+Spray only with care	Ψέκασε μόνο με προσοχή
+No parcels yet.	Δεν υπάρχουν ακόμη αγροτεμάχια.
+do not spray	μην ψεκάσεις
+to do	να γίνει
+Sprayed	Ψεκάστηκε
+Nothing to do today	Τίποτα να γίνει σήμερα
+No records yet. Tap Note to write the first.	Δεν υπάρχουν ακόμη εγγραφές. Πάτησε Σημείωση για να γράψεις την πρώτη.
+Harvest expected %s	Αναμενόμενη συγκομιδή %s
+set by you	ορίστηκε από εσένα
+The date you set; the app does not change it.	Η ημερομηνία που όρισες· η εφαρμογή δεν την αλλάζει.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Υπολογίστηκε από τη θερμότητα που συσσωρεύτηκε (βαθμοημέρες) από τη σπορά, την ωριμότητα της ποικιλίας (%m) και %n ημέρες που κρατήθηκαν για αυτό το αγροτεμάχιο.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Υπολογίστηκε από τη θερμότητα που συσσωρεύτηκε (βαθμοημέρες) από τη σπορά, την ωριμότητα της ποικιλίας (%m) και τους μηνιαίους μέσους όρους της περιοχής.
+early	πρώιμη
+late	όψιμη
+medium	μέση
+No sowing date yet: the harvest cannot be estimated.	Δεν υπάρχει ακόμη ημερομηνία σποράς: η συγκομιδή δεν μπορεί να εκτιμηθεί.
+to fill in	προς συμπλήρωση
+no yield written	δεν έχει γραφτεί απόδοση
+Last harvest: %s	Τελευταία συγκομιδή: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Πρόβλεψη απόδοσης ως εύρος έρχεται σε επόμενη φάση. Μέχρι τότε η εφαρμογή δείχνει μόνο ό,τι μπορεί να υπολογίσει.
+No harvested crop yet. Each harvest becomes a season here.	Δεν υπάρχει ακόμη καλλιέργεια που συγκομίστηκε. Κάθε συγκομιδή γίνεται εδώ περίοδος.
+Seasons and comparison	Περίοδοι και σύγκριση
+All the records	Όλες οι εγγραφές
+Saved in Downloads.	Αποθηκεύεται στις Λήψεις.
+Everything (ZIP)	Όλα (ZIP)
+What do you note?	Τι σημειώνεις;
+This parcel has no crop to harvest.	Αυτό το αγροτεμάχιο δεν έχει καλλιέργεια για συγκομιδή.
+as last time	όπως την προηγούμενη φορά
+no dose written	δεν έχει γραφτεί δόση
+No product written yet. Write the first one in the full form.	Δεν έχει γραφτεί ακόμη προϊόν. Γράψε το πρώτο στην πλήρη φόρμα.
+When: now · all the parcel	Πότε: τώρα · όλο το αγροτεμάχιο
+The pre-harvest pause and the weather of the hour are written with it.	Ο χρόνος αναμονής και ο καιρός της ώρας γράφονται μαζί του.
+Another product, more details	Άλλο προϊόν, περισσότερες λεπτομέρειες
+Sprayed: noted in the journal	Ψεκάστηκε: σημειώθηκε στο ημερολόγιο
+Area: %a · When: today	Έκταση: %a · Πότε: σήμερα
+The density and the fertiliser can be added later.	Η πυκνότητα και το λίπασμα μπορούν να προστεθούν αργότερα.
+Another crop or date	Άλλη καλλιέργεια ή ημερομηνία
+Sown: noted in the journal	Σπάρθηκε: σημειώθηκε στο ημερολόγιο
+Undo	Αναίρεση
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Τι υπάρχει να γίνει σήμερα, αγροτεμάχιο προς αγροτεμάχιο: συγκομιδή, σπορά, ψεκασμός ή όχι. Το κουμπί με λέξη το γράφει στο ημερολόγιο με λίγα πατήματα.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Πάνω, σε όλες τις καρτέλες: διαλέγεις αγροτεμάχιο και τι σημειώνεις (ψεκασμός, σπορά, συγκομιδή, άρδευση, μέτρηση, σημείωση). Αμέσως μετά την αποθήκευση η Αναίρεση το επαναφέρει.
+Every record of every parcel, newest first. The chips filter by kind.	Όλες οι εγγραφές όλων των αγροτεμαχίων, οι νεότερες πρώτες. Τα κουμπιά φιλτράρουν ανά είδος.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Η αναμενόμενη ημέρα συγκομιδής και από τι προκύπτει· η απόδοση σε μια καλή χρονιά από τα Δεδομένα αγροτεμαχίου. Πρόβλεψη απόδοσης ως εύρος έρχεται σε επόμενη φάση.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Οι περίοδοι του αγροτεμαχίου, η σύγκρισή τους, όλες οι εγγραφές και οι εξαγωγές.
+in the next 24 h	τις επόμενες 24 ώρες

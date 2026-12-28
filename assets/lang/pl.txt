@@ -3005,3 +3005,63 @@ Source of the data	Źródło danych
 estimated from the relief	oszacowano z rzeźby terenu
 water may gather here (also hatched, for black and white)	tu może gromadzić się woda (także kreskowane, do druku czarno-białego)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Oszacowano z rzeźby terenu: jeden punkt mniej więcej co %s m. Małe kałuże na płaskim polu nie są widoczne.
+Journal	Dziennik
+All the parcels	Wszystkie działki
+Production	Produkcja
+The harvest, and what it is made of	Zbiór i z czego się składa
+History	Historia
+seasons	sezony
+nothing to do	nic do zrobienia
+%n to do	%n do zrobienia
+open	otwarte
+Harvest: %s may be ripe	Zbiór: %s może być dojrzałe
+Sow today: %s	Dziś siej: %s
+To sow: %s	Do siewu: %s
+Note the sowing when you do it.	Zanotuj siew, gdy go wykonasz.
+Spray %s	Opryskaj %s
+Do not spray today	Dziś nie opryskuj
+Spray only with care	Opryskuj tylko ostrożnie
+No parcels yet.	Jeszcze nie ma działek.
+do not spray	nie opryskuj
+to do	do zrobienia
+Sprayed	Opryskano
+Nothing to do today	Dziś nic do zrobienia
+No records yet. Tap Note to write the first.	Jeszcze nie ma wpisów. Dotknij Notuj, aby napisać pierwszy.
+Harvest expected %s	Oczekiwany zbiór %s
+set by you	ustalona przez Ciebie
+The date you set; the app does not change it.	Data, którą ustawiłeś; aplikacja jej nie zmienia.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Obliczone z zebranego ciepła (stopniodni) od siewu, dojrzałości odmiany (%m) i %n dni zapisanych dla tej działki.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Obliczone z zebranego ciepła (stopniodni) od siewu, dojrzałości odmiany (%m) i miesięcznych średnich dla okolicy.
+early	wczesna
+late	późna
+medium	średnia
+No sowing date yet: the harvest cannot be estimated.	Jeszcze nie ma daty siewu: zbioru nie da się oszacować.
+to fill in	do uzupełnienia
+no yield written	brak wpisanego plonu
+Last harvest: %s	Ostatni zbiór: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Prognoza plonu jako przedział pojawi się w późniejszej fazie. Do tego czasu aplikacja pokazuje tylko to, co potrafi obliczyć.
+No harvested crop yet. Each harvest becomes a season here.	Jeszcze nie ma zebranej uprawy. Każdy zbiór staje się tu sezonem.
+Seasons and comparison	Sezony i porównanie
+All the records	Wszystkie wpisy
+Saved in Downloads.	Zapisuje się w Pobranych.
+Everything (ZIP)	Wszystko (ZIP)
+What do you note?	Co notujesz?
+This parcel has no crop to harvest.	Ta działka nie ma uprawy do zbioru.
+as last time	jak ostatnio
+no dose written	brak wpisanej dawki
+No product written yet. Write the first one in the full form.	Jeszcze nie wpisano środka. Wpisz pierwszy w pełnym formularzu.
+When: now · all the parcel	Kiedy: teraz · cała działka
+The pre-harvest pause and the weather of the hour are written with it.	Okres karencji i pogoda z tej godziny zapisują się razem z nim.
+Another product, more details	Inny środek, więcej szczegółów
+Sprayed: noted in the journal	Opryskano: zapisano w dzienniku
+Area: %a · When: today	Powierzchnia: %a · Kiedy: dziś
+The density and the fertiliser can be added later.	Gęstość i nawóz można dodać później.
+Another crop or date	Inna uprawa lub data
+Sown: noted in the journal	Posiano: zapisano w dzienniku
+Undo	Cofnij
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Co jest dziś do zrobienia, działka po działce: zbiór, siew, oprysk lub nie. Przycisk ze słowem zapisuje to w dzienniku kilkoma dotknięciami.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Na górze, na wszystkich kartach: wybierasz działkę i co notujesz (oprysk, siew, zbiór, nawadnianie, pomiar, notatka). Zaraz po zapisaniu Cofnij to cofa.
+Every record of every parcel, newest first. The chips filter by kind.	Wszystkie wpisy wszystkich działek, najnowsze pierwsze. Przyciski filtrują według rodzaju.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Oczekiwany dzień zbioru i z czego się składa; plon w dobrym roku z Danych działki. Prognoza plonu jako przedział pojawi się w późniejszej fazie.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Sezony działki, ich porównanie, wszystkie wpisy i eksporty.
+in the next 24 h	w ciągu najbliższych 24 godz.

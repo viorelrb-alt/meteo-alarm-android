@@ -3005,3 +3005,63 @@ Source of the data	Bron van de gegevens
 estimated from the relief	geschat uit het reliëf
 water may gather here (also hatched, for black and white)	hier kan water samenkomen (ook gearceerd, voor zwart-wit)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Geschat uit het reliëf: ongeveer om de %s m een punt. Kleine plassen op een vlak veld zijn niet te zien.
+Journal	Logboek
+All the parcels	Alle percelen
+Production	Productie
+The harvest, and what it is made of	De oogst en waaruit die bestaat
+History	Geschiedenis
+seasons	seizoenen
+nothing to do	niets te doen
+%n to do	%n te doen
+open	open
+Harvest: %s may be ripe	Oogst: %s kan rijp zijn
+Sow today: %s	Vandaag zaaien: %s
+To sow: %s	Te zaaien: %s
+Note the sowing when you do it.	Noteer het zaaien als je het gedaan hebt.
+Spray %s	Spuit %s
+Do not spray today	Vandaag niet spuiten
+Spray only with care	Alleen voorzichtig spuiten
+No parcels yet.	Nog geen percelen.
+do not spray	niet spuiten
+to do	te doen
+Sprayed	Gespoten
+Nothing to do today	Vandaag niets te doen
+No records yet. Tap Note to write the first.	Nog geen registraties. Tik op Noteer om de eerste te schrijven.
+Harvest expected %s	Verwachte oogst %s
+set by you	door jou ingesteld
+The date you set; the app does not change it.	De datum die je instelde; de app verandert die niet.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Berekend uit de opgebouwde warmte (graaddagen) sinds het zaaien, de rijpheid van het ras (%m) en %n bewaarde dagen van dit perceel.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Berekend uit de opgebouwde warmte (graaddagen) sinds het zaaien, de rijpheid van het ras (%m) en de maandgemiddelden van de streek.
+early	vroeg
+late	laat
+medium	middel
+No sowing date yet: the harvest cannot be estimated.	Nog geen zaaidatum: de oogst kan niet worden geschat.
+to fill in	in te vullen
+no yield written	geen opbrengst genoteerd
+Last harvest: %s	Laatste oogst: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Een opbrengstverwachting als bereik komt in een latere fase. Tot dan toont de app alleen wat ze kan berekenen.
+No harvested crop yet. Each harvest becomes a season here.	Nog geen geoogst gewas. Elke oogst wordt hier een seizoen.
+Seasons and comparison	Seizoenen en vergelijking
+All the records	Alle registraties
+Saved in Downloads.	Wordt opgeslagen in Downloads.
+Everything (ZIP)	Alles (ZIP)
+What do you note?	Wat noteer je?
+This parcel has no crop to harvest.	Dit perceel heeft geen gewas om te oogsten.
+as last time	zoals de vorige keer
+no dose written	geen dosis genoteerd
+No product written yet. Write the first one in the full form.	Nog geen middel genoteerd. Schrijf het eerste in het volledige formulier.
+When: now · all the parcel	Wanneer: nu · heel het perceel
+The pre-harvest pause and the weather of the hour are written with it.	De wachttijd en het weer van het uur worden erbij geschreven.
+Another product, more details	Ander middel, meer details
+Sprayed: noted in the journal	Gespoten: genoteerd in het logboek
+Area: %a · When: today	Oppervlak: %a · Wanneer: vandaag
+The density and the fertiliser can be added later.	De dichtheid en de meststof kun je later toevoegen.
+Another crop or date	Ander gewas of andere datum
+Sown: noted in the journal	Gezaaid: genoteerd in het logboek
+Undo	Ongedaan maken
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Wat er vandaag te doen is, perceel voor perceel: oogsten, zaaien, spuiten of niet. De knop met een woord schrijft het met een paar tikken in het logboek.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Bovenaan, op alle tabbladen: kies het perceel en wat je noteert (spuiten, zaaien, oogst, beregenen, meting, notitie). Direct na het opslaan maakt Ongedaan maken het weer ongedaan.
+Every record of every parcel, newest first. The chips filter by kind.	Alle registraties van alle percelen, de nieuwste eerst. De knoppen filteren op soort.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	De verwachte oogstdag en waaruit die bestaat; de opbrengst in een goed jaar uit de Perceelgegevens. Een opbrengstverwachting als bereik komt in een latere fase.
+The seasons of the parcel, the comparison between them, all the records and the exports.	De seizoenen van het perceel, hun vergelijking, alle registraties en de exports.
+in the next 24 h	in de komende 24 u

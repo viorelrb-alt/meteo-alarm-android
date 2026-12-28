@@ -3005,3 +3005,63 @@ Source of the data	Duomenų šaltinis
 estimated from the relief	apskaičiuota pagal reljefą
 water may gather here (also hatched, for black and white)	čia gali kauptis vanduo (taip pat brūkšniuota, nespalvotam spausdinimui)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Apskaičiuota pagal reljefą: vienas taškas maždaug kas %s m. Mažų balų lygiame lauke nesimato.
+Journal	Žurnalas
+All the parcels	Visi sklypai
+Production	Derlius
+The harvest, and what it is made of	Derliaus nuėmimas ir iš ko jis susideda
+History	Istorija
+seasons	sezonai
+nothing to do	nėra ką daryti
+%n to do	%n padaryti
+open	atidaryta
+Harvest: %s may be ripe	Derlius: %s gali būti prinokęs
+Sow today: %s	Šiandien sėti: %s
+To sow: %s	Sėti: %s
+Note the sowing when you do it.	Užrašyk sėją, kai ją atliksi.
+Spray %s	Purkšti %s
+Do not spray today	Šiandien nepurkšti
+Spray only with care	Purkšti tik atsargiai
+No parcels yet.	Sklypų dar nėra.
+do not spray	nepurkšti
+to do	padaryti
+Sprayed	Apipurkšta
+Nothing to do today	Šiandien nėra ką daryti
+No records yet. Tap Note to write the first.	Įrašų dar nėra. Palieskite Užrašyti, kad parašytumėte pirmąjį.
+Harvest expected %s	Numatomas derlius %s
+set by you	nustatyta jūsų
+The date you set; the app does not change it.	Jūsų nustatyta data; programa jos nekeičia.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Apskaičiuota iš sukauptos šilumos (laipsniadieniai) nuo sėjos, veislės brandos (%m) ir šiam sklypui išsaugotų %n dienų.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Apskaičiuota iš sukauptos šilumos (laipsniadieniai) nuo sėjos, veislės brandos (%m) ir vietovės mėnesio vidurkių.
+early	ankstyva
+late	vėlyva
+medium	vidutinė
+No sowing date yet: the harvest cannot be estimated.	Sėjos datos dar nėra: derliaus įvertinti negalima.
+to fill in	užpildyti
+no yield written	derlius neįrašytas
+Last harvest: %s	Paskutinis derlius: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Derliaus prognozė intervalu bus vėlesniame etape. Iki tol programa rodo tik tai, ką gali apskaičiuoti.
+No harvested crop yet. Each harvest becomes a season here.	Nuimtos kultūros dar nėra. Kiekvienas derlius čia tampa sezonu.
+Seasons and comparison	Sezonai ir palyginimas
+All the records	Visi įrašai
+Saved in Downloads.	Išsaugoma Atsisiuntimuose.
+Everything (ZIP)	Viskas (ZIP)
+What do you note?	Ką užrašai?
+This parcel has no crop to harvest.	Šiame sklype nėra kultūros derliui nuimti.
+as last time	kaip praėjusį kartą
+no dose written	norma neįrašyta
+No product written yet. Write the first one in the full form.	Priemonės dar neįrašyta. Parašykite pirmąją pilnoje formoje.
+When: now · all the parcel	Kada: dabar · visas sklypas
+The pre-harvest pause and the weather of the hour are written with it.	Laukimo laikas ir tos valandos oras įrašomi kartu.
+Another product, more details	Kita priemonė, daugiau duomenų
+Sprayed: noted in the journal	Apipurkšta: užrašyta žurnale
+Area: %a · When: today	Plotas: %a · Kada: šiandien
+The density and the fertiliser can be added later.	Tankį ir trąšas galima pridėti vėliau.
+Another crop or date	Kita kultūra ar data
+Sown: noted in the journal	Pasėta: užrašyta žurnale
+Undo	Atšaukti
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Ką šiandien reikia daryti, sklypas po sklypo: derliaus nuėmimas, sėja, purškimas ar ne. Mygtukas su žodžiu tai įrašo į žurnalą keliais palietimais.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Viršuje, visuose skirtukuose: pasirenki sklypą ir ką užrašai (purškimas, sėja, derlius, drėkinimas, matavimas, pastaba). Iškart po išsaugojimo Atšaukti tai grąžina.
+Every record of every parcel, newest first. The chips filter by kind.	Visų sklypų visi įrašai, naujausi pirmi. Mygtukai filtruoja pagal rūšį.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Numatoma derliaus nuėmimo diena ir iš ko ji susideda; derlius geru metu iš Sklypo duomenų. Derliaus prognozė intervalu bus vėlesniame etape.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Sklypo sezonai, jų palyginimas, visi įrašai ir eksportas.
+in the next 24 h	per artimiausias 24 val.

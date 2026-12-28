@@ -2939,3 +2939,63 @@ Source of the data	Источник данных
 estimated from the relief	оценка по рельефу
 water may gather here (also hatched, for black and white)	здесь может скапливаться вода (также штриховка, для чёрно-белой печати)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Оценка по рельефу: одна точка примерно через каждые %s м. Небольшие лужи на ровном поле не видны.
+Journal	Журнал
+All the parcels	Все участки
+Production	Продукция
+The harvest, and what it is made of	Урожай и из чего он складывается
+History	История
+seasons	сезоны
+nothing to do	делать нечего
+%n to do	%n сделать
+open	открыто
+Harvest: %s may be ripe	Уборка: %s может быть созрело
+Sow today: %s	Сеять сегодня: %s
+To sow: %s	Посеять: %s
+Note the sowing when you do it.	Запиши посев, когда сделаешь его.
+Spray %s	Опрыскать %s
+Do not spray today	Сегодня не опрыскивать
+Spray only with care	Опрыскивать только осторожно
+No parcels yet.	Участков пока нет.
+do not spray	не опрыскивать
+to do	сделать
+Sprayed	Опрыскано
+Nothing to do today	Сегодня делать нечего
+No records yet. Tap Note to write the first.	Записей пока нет. Нажми Записать, чтобы написать первую.
+Harvest expected %s	Ожидаемая уборка %s
+set by you	задана тобой
+The date you set; the app does not change it.	Дата, которую ты задал; приложение её не меняет.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Рассчитано по накопленному теплу (градусо-дни) с посева, зрелости сорта (%m) и %n дням, сохранённым для этого участка.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Рассчитано по накопленному теплу (градусо-дни) с посева, зрелости сорта (%m) и среднемесячным данным местности.
+early	ранняя
+late	поздняя
+medium	средняя
+No sowing date yet: the harvest cannot be estimated.	Даты посева пока нет: уборку оценить нельзя.
+to fill in	заполнить
+no yield written	урожайность не записана
+Last harvest: %s	Последняя уборка: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Прогноз урожайности в виде диапазона появится на более позднем этапе. До тех пор приложение показывает только то, что умеет считать.
+No harvested crop yet. Each harvest becomes a season here.	Убранной культуры пока нет. Каждая уборка станет здесь сезоном.
+Seasons and comparison	Сезоны и сравнение
+All the records	Все записи
+Saved in Downloads.	Сохраняется в Загрузки.
+Everything (ZIP)	Всё (ZIP)
+What do you note?	Что ты записываешь?
+This parcel has no crop to harvest.	На этом участке нет культуры для уборки.
+as last time	как в прошлый раз
+no dose written	доза не записана
+No product written yet. Write the first one in the full form.	Препарат пока не записан. Напиши первый в полной форме.
+When: now · all the parcel	Когда: сейчас · весь участок
+The pre-harvest pause and the weather of the hour are written with it.	Срок ожидания и погода этого часа записываются вместе с ним.
+Another product, more details	Другой препарат, больше подробностей
+Sprayed: noted in the journal	Опрыскано: записано в журнал
+Area: %a · When: today	Площадь: %a · Когда: сегодня
+The density and the fertiliser can be added later.	Густоту и удобрение можно добавить позже.
+Another crop or date	Другая культура или дата
+Sown: noted in the journal	Посеяно: записано в журнал
+Undo	Отменить
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Что нужно сделать сегодня, участок за участком: уборка, посев, опрыскивание или нет. Кнопка со словом записывает это в журнал в несколько касаний.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Вверху, на всех вкладках: выбираешь участок и что записываешь (опрыскивание, посев, уборка, полив, измерение, заметка). Сразу после сохранения Отменить возвращает запись назад.
+Every record of every parcel, newest first. The chips filter by kind.	Все записи всех участков, новые сначала. Кнопки фильтруют по виду.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Ожидаемый день уборки и из чего он складывается; урожайность в хороший год из Данных участка. Прогноз урожайности в виде диапазона появится на более позднем этапе.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Сезоны участка, их сравнение, все записи и экспорт.
+in the next 24 h	в ближайшие 24 ч

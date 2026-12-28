@@ -3005,3 +3005,63 @@ Source of the data	Datenquelle
 estimated from the relief	aus dem Relief geschätzt
 water may gather here (also hatched, for black and white)	hier kann sich Wasser sammeln (auch schraffiert, für Schwarzweiß)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Aus dem Relief geschätzt: ein Punkt etwa alle %s m. Kleine Pfützen auf ebenem Feld sind nicht zu sehen.
+Journal	Journal
+All the parcels	Alle Schläge
+Production	Ertrag
+The harvest, and what it is made of	Die Ernte und woraus sie sich ergibt
+History	Verlauf
+seasons	Saisons
+nothing to do	nichts zu tun
+%n to do	%n zu tun
+open	geöffnet
+Harvest: %s may be ripe	Ernte: %s kann reif sein
+Sow today: %s	Heute säen: %s
+To sow: %s	Zu säen: %s
+Note the sowing when you do it.	Notiere die Aussaat, wenn du sie machst.
+Spray %s	%s spritzen
+Do not spray today	Heute nicht spritzen
+Spray only with care	Nur mit Vorsicht spritzen
+No parcels yet.	Noch keine Schläge.
+do not spray	nicht spritzen
+to do	zu tun
+Sprayed	Gespritzt
+Nothing to do today	Heute nichts zu tun
+No records yet. Tap Note to write the first.	Noch keine Einträge. Tippe auf Notieren, um den ersten zu schreiben.
+Harvest expected %s	Erwartete Ernte %s
+set by you	von dir gesetzt
+The date you set; the app does not change it.	Das Datum, das du gesetzt hast; die App ändert es nicht.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Berechnet aus der gesammelten Wärme (Gradtage) seit der Aussaat, der Reife der Sorte (%m) und %n gespeicherten Tagen für diesen Schlag.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Berechnet aus der gesammelten Wärme (Gradtage) seit der Aussaat, der Reife der Sorte (%m) und den Monatsmitteln der Gegend.
+early	früh
+late	spät
+medium	mittel
+No sowing date yet: the harvest cannot be estimated.	Noch kein Aussaatdatum: die Ernte lässt sich nicht schätzen.
+to fill in	auszufüllen
+no yield written	kein Ertrag eingetragen
+Last harvest: %s	Letzte Ernte: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Eine Ertragsprognose als Spanne kommt in einer späteren Phase. Bis dahin zeigt die App nur, was sie berechnen kann.
+No harvested crop yet. Each harvest becomes a season here.	Noch keine geerntete Kultur. Jede Ernte wird hier zu einer Saison.
+Seasons and comparison	Saisons und Vergleich
+All the records	Alle Einträge
+Saved in Downloads.	Wird in Downloads gespeichert.
+Everything (ZIP)	Alles (ZIP)
+What do you note?	Was notierst du?
+This parcel has no crop to harvest.	Dieser Schlag hat keine Kultur zum Ernten.
+as last time	wie beim letzten Mal
+no dose written	keine Menge eingetragen
+No product written yet. Write the first one in the full form.	Noch kein Mittel eingetragen. Schreibe das erste im vollen Formular.
+When: now · all the parcel	Wann: jetzt · ganzer Schlag
+The pre-harvest pause and the weather of the hour are written with it.	Die Wartezeit und das Wetter der Stunde werden mit eingetragen.
+Another product, more details	Anderes Mittel, mehr Angaben
+Sprayed: noted in the journal	Gespritzt: im Journal notiert
+Area: %a · When: today	Fläche: %a · Wann: heute
+The density and the fertiliser can be added later.	Dichte und Dünger lassen sich später ergänzen.
+Another crop or date	Andere Kultur oder anderes Datum
+Sown: noted in the journal	Gesät: im Journal notiert
+Undo	Rückgängig
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Was heute zu tun ist, Schlag für Schlag: Ernte, Aussaat, Spritzen oder nicht spritzen. Die Taste mit einem Wort trägt es mit wenigen Tipps ins Journal ein.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Oben, auf allen Reitern: Schlag und Art des Eintrags wählen (Spritzen, Aussaat, Ernte, Bewässerung, Messung, Notiz). Direkt nach dem Speichern nimmt Rückgängig ihn zurück.
+Every record of every parcel, newest first. The chips filter by kind.	Alle Einträge aller Schläge, die neuesten zuerst. Die Tasten filtern nach Art.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Der erwartete Erntetag und woraus er sich ergibt; der Ertrag in einem guten Jahr aus den Schlagdaten. Eine Ertragsprognose als Spanne kommt in einer späteren Phase.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Die Saisons des Schlags, ihr Vergleich, alle Einträge und die Exporte.
+in the next 24 h	in den nächsten 24 Std.

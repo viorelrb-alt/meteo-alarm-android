@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.020 · 27.12.2026
+Pašreizējā versija: v.3.020.01 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
 »@parcel Fermier 3.0, 2. posms|Jauna lapa ar četrām cilnēm: Šodien, Žurnāls, Raža, Vēsture. Miglošanu, sēšanu un ražas novākšanu atzīmē ar 2-3 pieskārieniem, pēc saglabāšanas – Atsaukt.
 »@parcel PDF ar reljefu|Lauka PDF augšā ir sadaļa „Lauka reljefs“: krāsains reljefs, ziemeļi, mērogs un skaitļi.

@@ -3005,3 +3005,63 @@ Source of the data	Datakälla
 estimated from the relief	uppskattat från terrängen
 water may gather here (also hatched, for black and white)	här kan vatten samlas (även skrafferat, för svartvitt)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Uppskattat från terrängen: en punkt ungefär var %s m. Små vattenpölar på en plan åker syns inte.
+Journal	Journal
+All the parcels	Alla skiften
+Production	Produktion
+The harvest, and what it is made of	Skörden och vad den bygger på
+History	Historik
+seasons	säsonger
+nothing to do	inget att göra
+%n to do	%n att göra
+open	öppen
+Harvest: %s may be ripe	Skörd: %s kan vara mogen
+Sow today: %s	Så idag: %s
+To sow: %s	Att så: %s
+Note the sowing when you do it.	Anteckna sådden när du har gjort den.
+Spray %s	Spruta %s
+Do not spray today	Spruta inte idag
+Spray only with care	Spruta bara försiktigt
+No parcels yet.	Inga skiften ännu.
+do not spray	spruta inte
+to do	att göra
+Sprayed	Besprutat
+Nothing to do today	Inget att göra idag
+No records yet. Tap Note to write the first.	Inga anteckningar ännu. Tryck på Anteckna för att skriva den första.
+Harvest expected %s	Väntad skörd %s
+set by you	satt av dig
+The date you set; the app does not change it.	Datumet du satte; appen ändrar det inte.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Beräknat från den ackumulerade värmen (graddagar) sedan sådden, sortens mognad (%m) och %n sparade dagar för det här skiftet.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Beräknat från den ackumulerade värmen (graddagar) sedan sådden, sortens mognad (%m) och områdets månadsmedelvärden.
+early	tidig
+late	sen
+medium	medel
+No sowing date yet: the harvest cannot be estimated.	Inget sådatum ännu: skörden kan inte uppskattas.
+to fill in	att fylla i
+no yield written	ingen avkastning antecknad
+Last harvest: %s	Senaste skörd: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	En avkastningsprognos som intervall kommer i en senare fas. Tills dess visar appen bara det den kan räkna ut.
+No harvested crop yet. Each harvest becomes a season here.	Ingen skördad gröda ännu. Varje skörd blir här en säsong.
+Seasons and comparison	Säsonger och jämförelse
+All the records	Alla anteckningar
+Saved in Downloads.	Sparas i Nedladdningar.
+Everything (ZIP)	Allt (ZIP)
+What do you note?	Vad antecknar du?
+This parcel has no crop to harvest.	Det här skiftet har ingen gröda att skörda.
+as last time	som förra gången
+no dose written	ingen dos antecknad
+No product written yet. Write the first one in the full form.	Inget medel antecknat ännu. Skriv det första i hela formuläret.
+When: now · all the parcel	När: nu · hela skiftet
+The pre-harvest pause and the weather of the hour are written with it.	Karenstiden och timmens väder skrivs med den.
+Another product, more details	Annat medel, fler detaljer
+Sprayed: noted in the journal	Besprutat: antecknat i journalen
+Area: %a · When: today	Areal: %a · När: idag
+The density and the fertiliser can be added later.	Utsädesmängd och gödsel kan läggas till senare.
+Another crop or date	Annan gröda eller datum
+Sown: noted in the journal	Sått: antecknat i journalen
+Undo	Ångra
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Vad som ska göras idag, skifte för skifte: skörd, sådd, besprutning eller inte. Knappen med ett ord skriver in det i journalen med några tryck.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Överst, på alla flikar: du väljer skifte och vad du antecknar (besprutning, sådd, skörd, bevattning, mätning, anteckning). Direkt efter sparandet tar Ångra tillbaka det.
+Every record of every parcel, newest first. The chips filter by kind.	Alla anteckningar för alla skiften, de nyaste först. Knapparna filtrerar efter slag.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Den väntade skördedagen och vad den bygger på; avkastningen ett bra år från Skiftets uppgifter. En avkastningsprognos som intervall kommer i en senare fas.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Skiftets säsonger, jämförelsen mellan dem, alla anteckningar och exporterna.
+in the next 24 h	inom de närmaste 24 tim.

@@ -3005,3 +3005,63 @@ Source of the data	Fonte dei dati
 estimated from the relief	stimato dal rilievo
 water may gather here (also hatched, for black and white)	qui può raccogliersi l'acqua (anche tratteggiato, per il bianco e nero)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Stimato dal rilievo: un punto ogni %s m circa. Le piccole pozze in un campo piatto non si vedono.
+Journal	Diario
+All the parcels	Tutti gli appezzamenti
+Production	Produzione
+The harvest, and what it is made of	Il raccolto e di cosa è fatto
+History	Storico
+seasons	stagioni
+nothing to do	niente da fare
+%n to do	%n da fare
+open	aperto
+Harvest: %s may be ripe	Raccolto: %s può essere maturo
+Sow today: %s	Semina oggi: %s
+To sow: %s	Da seminare: %s
+Note the sowing when you do it.	Annota la semina quando la fai.
+Spray %s	Tratta %s
+Do not spray today	Oggi non trattare
+Spray only with care	Tratta solo con cautela
+No parcels yet.	Ancora nessun appezzamento.
+do not spray	non trattare
+to do	da fare
+Sprayed	Trattato
+Nothing to do today	Oggi niente da fare
+No records yet. Tap Note to write the first.	Ancora nessuna registrazione. Tocca Annota per scrivere la prima.
+Harvest expected %s	Raccolto previsto %s
+set by you	fissata da te
+The date you set; the app does not change it.	La data che hai fissato; l'app non la cambia.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Calcolato dal calore accumulato (gradi-giorno) dalla semina, dalla maturità della varietà (%m) e da %n giorni conservati per questo appezzamento.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Calcolato dal calore accumulato (gradi-giorno) dalla semina, dalla maturità della varietà (%m) e dalle medie mensili della zona.
+early	precoce
+late	tardiva
+medium	media
+No sowing date yet: the harvest cannot be estimated.	Ancora nessuna data di semina: il raccolto non si può stimare.
+to fill in	da compilare
+no yield written	nessuna resa scritta
+Last harvest: %s	Ultimo raccolto: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Una previsione della resa come intervallo arriverà in una fase successiva. Fino ad allora l'app mostra solo ciò che sa calcolare.
+No harvested crop yet. Each harvest becomes a season here.	Ancora nessuna coltura raccolta. Ogni raccolto diventa qui una stagione.
+Seasons and comparison	Stagioni e confronto
+All the records	Tutte le registrazioni
+Saved in Downloads.	Salvato in Download.
+Everything (ZIP)	Tutto (ZIP)
+What do you note?	Cosa annoti?
+This parcel has no crop to harvest.	Questo appezzamento non ha colture da raccogliere.
+as last time	come l'ultima volta
+no dose written	nessuna dose scritta
+No product written yet. Write the first one in the full form.	Ancora nessun prodotto scritto. Scrivi il primo nel modulo completo.
+When: now · all the parcel	Quando: adesso · tutto l'appezzamento
+The pre-harvest pause and the weather of the hour are written with it.	Il tempo di carenza e il meteo dell'ora vengono scritti con esso.
+Another product, more details	Altro prodotto, più dettagli
+Sprayed: noted in the journal	Trattato: annotato nel diario
+Area: %a · When: today	Superficie: %a · Quando: oggi
+The density and the fertiliser can be added later.	La densità e il concime si possono aggiungere più tardi.
+Another crop or date	Altra coltura o data
+Sown: noted in the journal	Seminato: annotato nel diario
+Undo	Annulla
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Cosa c'è da fare oggi, appezzamento per appezzamento: raccolto, semina, trattamento o no. Il pulsante con una parola lo scrive nel diario in pochi tocchi.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	In alto, su tutte le schede: scegli l'appezzamento e cosa annoti (trattamento, semina, raccolto, irrigazione, misura, nota). Subito dopo il salvataggio, Annulla lo riprende.
+Every record of every parcel, newest first. The chips filter by kind.	Tutte le registrazioni di tutti gli appezzamenti, le più recenti per prime. I pulsanti filtrano per tipo.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Il giorno di raccolto previsto e di cosa è fatto; la resa in un buon anno dai Dati dell'appezzamento. Una previsione della resa come intervallo arriverà in una fase successiva.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Le stagioni dell'appezzamento, il loro confronto, tutte le registrazioni e le esportazioni.
+in the next 24 h	nelle prossime 24 h

@@ -3005,3 +3005,63 @@ Source of the data	Vir podatkov
 estimated from the relief	ocena iz reliefa
 water may gather here (also hatched, for black and white)	tu se lahko zbira voda (tudi črtkano, za črno-belo)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Ocena iz reliefa: ena točka približno na vsakih %s m. Majhnih luž na ravnem polju ni videti.
+Journal	Dnevnik
+All the parcels	Vse parcele
+Production	Pridelek
+The harvest, and what it is made of	Žetev in iz česa je sestavljena
+History	Zgodovina
+seasons	sezone
+nothing to do	ni kaj početi
+%n to do	%n za narediti
+open	odprto
+Harvest: %s may be ripe	Žetev: %s je morda zrelo
+Sow today: %s	Danes sejati: %s
+To sow: %s	Za setev: %s
+Note the sowing when you do it.	Setev zabeleži, ko jo opraviš.
+Spray %s	Škropi %s
+Do not spray today	Danes ne škropi
+Spray only with care	Škropi samo previdno
+No parcels yet.	Parcel še ni.
+do not spray	ne škropi
+to do	za narediti
+Sprayed	Poškropljeno
+Nothing to do today	Danes ni kaj početi
+No records yet. Tap Note to write the first.	Zapisov še ni. Tapni Zabeleži, da napišeš prvega.
+Harvest expected %s	Pričakovana žetev %s
+set by you	nastavil si ti
+The date you set; the app does not change it.	Datum, ki si ga nastavil; aplikacija ga ne spreminja.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Izračunano iz nabrane toplote (stopinjski dnevi) od setve, zrelosti sorte (%m) in %n dni, shranjenih za to parcelo.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Izračunano iz nabrane toplote (stopinjski dnevi) od setve, zrelosti sorte (%m) in mesečnih povprečij območja.
+early	zgodnja
+late	pozna
+medium	srednja
+No sowing date yet: the harvest cannot be estimated.	Datuma setve še ni: žetve ni mogoče oceniti.
+to fill in	za izpolniti
+no yield written	pridelek ni vpisan
+Last harvest: %s	Zadnja žetev: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Napoved pridelka kot razpon pride v kasnejši fazi. Do takrat aplikacija kaže le to, kar zna izračunati.
+No harvested crop yet. Each harvest becomes a season here.	Požete kulture še ni. Vsaka žetev tu postane sezona.
+Seasons and comparison	Sezone in primerjava
+All the records	Vsi zapisi
+Saved in Downloads.	Shrani se v Prenose.
+Everything (ZIP)	Vse (ZIP)
+What do you note?	Kaj beležiš?
+This parcel has no crop to harvest.	Ta parcela nima kulture za žetev.
+as last time	kot zadnjič
+no dose written	odmerek ni vpisan
+No product written yet. Write the first one in the full form.	Sredstva še ni vpisanega. Prvo vpiši v polnem obrazcu.
+When: now · all the parcel	Kdaj: zdaj · cela parcela
+The pre-harvest pause and the weather of the hour are written with it.	Karenca in vreme te ure se vpišeta zraven.
+Another product, more details	Drugo sredstvo, več podrobnosti
+Sprayed: noted in the journal	Poškropljeno: zabeleženo v dnevnik
+Area: %a · When: today	Površina: %a · Kdaj: danes
+The density and the fertiliser can be added later.	Gostoto in gnojilo lahko dodaš pozneje.
+Another crop or date	Druga kultura ali datum
+Sown: noted in the journal	Posejano: zabeleženo v dnevnik
+Undo	Razveljavi
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Kaj je danes za narediti, parcelo za parcelo: žetev, setev, škropljenje ali ne. Gumb z besedo to vpiše v dnevnik z nekaj dotiki.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Zgoraj, na vseh zavihkih: izbereš parcelo in kaj beležiš (škropljenje, setev, žetev, namakanje, meritev, opomba). Takoj po shranjevanju Razveljavi to vrne.
+Every record of every parcel, newest first. The chips filter by kind.	Vsi zapisi vseh parcel, najnovejši prvi. Gumbi filtrirajo po vrsti.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Pričakovani dan žetve in iz česa je sestavljen; pridelek v dobrem letu iz Podatkov o parceli. Napoved pridelka kot razpon pride v kasnejši fazi.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Sezone parcele, njihova primerjava, vsi zapisi in izvozi.
+in the next 24 h	v naslednjih 24 h

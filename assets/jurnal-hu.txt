@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.020 · 27.12.2026
+Jelenlegi verzió: v.3.020.01 · 28.12.2026
 » Röviden, mit hoz ez a verzió:
 »@parcel Fermier 3.0, 2. fázis|Új oldal négy lappal: Ma, Napló, Termés, Előzmények. A permetezés, vetés és aratás 2-3 érintéssel rögzíthető, mentés után Visszavonás.
 »@parcel PDF a tereppel|A parcella PDF-jének tetején ott van „A parcella terepe” rész: színes domborzat, észak, méretarány és a számok.

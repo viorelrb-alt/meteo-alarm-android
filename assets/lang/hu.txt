@@ -3005,3 +3005,63 @@ Source of the data	Az adatok forrása
 estimated from the relief	a domborzatból becsülve
 water may gather here (also hatched, for black and white)	itt gyűlhet össze a víz (vonalkázva is, fekete-fehér nyomtatáshoz)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	A domborzatból becsülve: egy pont körülbelül %s m-enként. A sík földön a kis pocsolyák nem látszanak.
+Journal	Napló
+All the parcels	Minden parcella
+Production	Termés
+The harvest, and what it is made of	Az aratás és miből áll össze
+History	Előzmények
+seasons	szezonok
+nothing to do	nincs teendő
+%n to do	%n teendő
+open	nyitva
+Harvest: %s may be ripe	Aratás: a(z) %s érett lehet
+Sow today: %s	Ma vess: %s
+To sow: %s	Vetendő: %s
+Note the sowing when you do it.	Jegyezd fel a vetést, ha megtetted.
+Spray %s	Permetezz %s
+Do not spray today	Ma ne permetezz
+Spray only with care	Csak óvatosan permetezz
+No parcels yet.	Még nincs parcella.
+do not spray	ne permetezz
+to do	teendő
+Sprayed	Permetezve
+Nothing to do today	Ma nincs teendő
+No records yet. Tap Note to write the first.	Még nincs bejegyzés. Érintsd meg a Feljegyzés gombot az elsőhöz.
+Harvest expected %s	Várható aratás %s
+set by you	általad megadott
+The date you set; the app does not change it.	A dátum, amit megadtál; az alkalmazás nem változtatja meg.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	A vetés óta felgyűlt hőből (hőösszeg), a fajta érettségéből (%m) és a parcellához mentett %n napból számolva.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	A vetés óta felgyűlt hőből (hőösszeg), a fajta érettségéből (%m) és a környék havi átlagaiból számolva.
+early	korai
+late	kései
+medium	középérésű
+No sowing date yet: the harvest cannot be estimated.	Még nincs vetési dátum: az aratás nem becsülhető.
+to fill in	kitöltendő
+no yield written	nincs termés beírva
+Last harvest: %s	Utolsó aratás: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	A termés előrejelzése tartományként egy későbbi fázisban jön. Addig az alkalmazás csak azt mutatja, amit ki tud számolni.
+No harvested crop yet. Each harvest becomes a season here.	Még nincs betakarított növény. Minden aratás itt szezonná válik.
+Seasons and comparison	Szezonok és összehasonlítás
+All the records	Minden bejegyzés
+Saved in Downloads.	A Letöltések mappába kerül.
+Everything (ZIP)	Minden (ZIP)
+What do you note?	Mit jegyzel fel?
+This parcel has no crop to harvest.	Ezen a parcellán nincs betakarítandó növény.
+as last time	mint legutóbb
+no dose written	nincs adag beírva
+No product written yet. Write the first one in the full form.	Még nincs beírt szer. Írd be az elsőt a teljes űrlapon.
+When: now · all the parcel	Mikor: most · az egész parcella
+The pre-harvest pause and the weather of the hour are written with it.	A várakozási idő és az óra időjárása vele együtt kerül beírásra.
+Another product, more details	Másik szer, több részlet
+Sprayed: noted in the journal	Permetezve: feljegyezve a naplóba
+Area: %a · When: today	Terület: %a · Mikor: ma
+The density and the fertiliser can be added later.	A vetőmagmennyiség és a műtrágya később is hozzáadható.
+Another crop or date	Másik növény vagy dátum
+Sown: noted in the journal	Elvetve: feljegyezve a naplóba
+Undo	Visszavonás
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Mi a teendő ma, parcellánként: aratás, vetés, permetezés vagy sem. A szavas gomb néhány érintéssel beírja a naplóba.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Fent, minden lapon: kiválasztod a parcellát és hogy mit jegyzel fel (permetezés, vetés, aratás, öntözés, mérés, jegyzet). Mentés után rögtön a Visszavonás visszaveszi.
+Every record of every parcel, newest first. The chips filter by kind.	Az összes parcella összes bejegyzése, a legújabbak elöl. A gombok fajta szerint szűrnek.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	A várható aratási nap és miből áll össze; a termés jó évben a Parcella adataiból. A termés előrejelzése tartományként egy későbbi fázisban jön.
+The seasons of the parcel, the comparison between them, all the records and the exports.	A parcella szezonjai, az összehasonlításuk, az összes bejegyzés és az exportok.
+in the next 24 h	a következő 24 órában

@@ -1,4 +1,4 @@
-Versione attuale: v.3.020 · 27.12.2026
+Versione attuale: v.3.020.01 · 28.12.2026
 » In breve, cosa porta questa versione:
 »@parcel Fermier 3.0, fase 2|Nuova pagina con quattro schede: Oggi, Diario, Produzione, Storico. Trattare, seminare e raccogliere si annotano in 2-3 tocchi, con Annulla dopo il salvataggio.
 »@parcel PDF con il terreno|Il PDF dell'appezzamento ha in alto la sezione «Terreno dell'appezzamento»: rilievo a colori, nord, scala e cifre.

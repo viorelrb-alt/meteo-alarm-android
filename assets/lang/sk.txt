@@ -3005,3 +3005,63 @@ Source of the data	Zdroj údajov
 estimated from the relief	odhad z reliéfu
 water may gather here (also hatched, for black and white)	tu sa môže zhromažďovať voda (aj šrafované, pre čiernobielu tlač)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Odhad z reliéfu: jeden bod približne každých %s m. Malé mláky na rovnom poli nie sú vidieť.
+Journal	Denník
+All the parcels	Všetky parcely
+Production	Produkcia
+The harvest, and what it is made of	Zber a z čoho sa skladá
+History	História
+seasons	sezóny
+nothing to do	nie je čo robiť
+%n to do	%n na urobenie
+open	otvorené
+Harvest: %s may be ripe	Zber: %s môže byť zrelé
+Sow today: %s	Dnes siať: %s
+To sow: %s	Na siatie: %s
+Note the sowing when you do it.	Siatie zapíš, keď ho urobíš.
+Spray %s	Postrek %s
+Do not spray today	Dnes nestriekať
+Spray only with care	Striekať len opatrne
+No parcels yet.	Zatiaľ žiadne parcely.
+do not spray	nestriekať
+to do	na urobenie
+Sprayed	Postriekané
+Nothing to do today	Dnes nie je čo robiť
+No records yet. Tap Note to write the first.	Zatiaľ žiadne záznamy. Ťukni na Zapísať a napíš prvý.
+Harvest expected %s	Očakávaný zber %s
+set by you	nastavené vami
+The date you set; the app does not change it.	Dátum, ktorý ste nastavili; aplikácia ho nemení.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Vypočítané zo zhromaždeného tepla (stupne-dni) od siatia, zrelosti odrody (%m) a %n dní uložených pre túto parcelu.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Vypočítané zo zhromaždeného tepla (stupne-dni) od siatia, zrelosti odrody (%m) a mesačných priemerov oblasti.
+early	skorá
+late	neskorá
+medium	stredná
+No sowing date yet: the harvest cannot be estimated.	Zatiaľ bez dátumu siatia: zber sa nedá odhadnúť.
+to fill in	na vyplnenie
+no yield written	úroda nezapísaná
+Last harvest: %s	Posledný zber: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Odhad úrody ako rozsah príde v neskoršej fáze. Dovtedy aplikácia ukazuje len to, čo vie vypočítať.
+No harvested crop yet. Each harvest becomes a season here.	Zatiaľ žiadna zožatá plodina. Každý zber sa tu stane sezónou.
+Seasons and comparison	Sezóny a porovnanie
+All the records	Všetky záznamy
+Saved in Downloads.	Uloží sa do Stiahnutých súborov.
+Everything (ZIP)	Všetko (ZIP)
+What do you note?	Čo zapisuješ?
+This parcel has no crop to harvest.	Táto parcela nemá plodinu na zber.
+as last time	ako naposledy
+no dose written	dávka nezapísaná
+No product written yet. Write the first one in the full form.	Zatiaľ nie je zapísaný žiadny prípravok. Zapíš prvý v plnom formulári.
+When: now · all the parcel	Kedy: teraz · celá parcela
+The pre-harvest pause and the weather of the hour are written with it.	Ochranná lehota a počasie tej hodiny sa zapíšu spolu s ním.
+Another product, more details	Iný prípravok, viac podrobností
+Sprayed: noted in the journal	Postriekané: zapísané do denníka
+Area: %a · When: today	Plocha: %a · Kedy: dnes
+The density and the fertiliser can be added later.	Hustotu a hnojivo možno doplniť neskôr.
+Another crop or date	Iná plodina alebo dátum
+Sown: noted in the journal	Zasiate: zapísané do denníka
+Undo	Späť
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Čo je dnes na urobenie, parcelu po parcele: zber, siatie, postrek alebo nie. Tlačidlo so slovom to zapíše do denníka niekoľkými ťuknutiami.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Hore, na všetkých kartách: vyberieš parcelu a čo zapisuješ (postrek, siatie, zber, zavlažovanie, meranie, poznámka). Hneď po uložení to Späť vráti.
+Every record of every parcel, newest first. The chips filter by kind.	Všetky záznamy všetkých parciel, najnovšie prvé. Tlačidlá filtrujú podľa druhu.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Očakávaný deň zberu a z čoho sa skladá; úroda v dobrom roku z Údajov o parcele. Odhad úrody ako rozsah príde v neskoršej fáze.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Sezóny parcely, ich porovnanie, všetky záznamy a exporty.
+in the next 24 h	v nasledujúcich 24 h

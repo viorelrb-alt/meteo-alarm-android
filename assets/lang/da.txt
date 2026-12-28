@@ -3005,3 +3005,63 @@ Source of the data	Datakilde
 estimated from the relief	anslået ud fra terrænet
 water may gather here (also hatched, for black and white)	her kan vandet samle sig (også skraveret, til sort-hvid)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Anslået ud fra terrænet: et punkt omkring hver %s m. Små vandpytter på en flad mark ses ikke.
+Journal	Journal
+All the parcels	Alle marker
+Production	Produktion
+The harvest, and what it is made of	Høsten og hvad den bygger på
+History	Historik
+seasons	sæsoner
+nothing to do	intet at gøre
+%n to do	%n at gøre
+open	åben
+Harvest: %s may be ripe	Høst: %s kan være moden
+Sow today: %s	Så i dag: %s
+To sow: %s	At så: %s
+Note the sowing when you do it.	Notér såningen, når du har gjort den.
+Spray %s	Sprøjt %s
+Do not spray today	Sprøjt ikke i dag
+Spray only with care	Sprøjt kun med forsigtighed
+No parcels yet.	Ingen marker endnu.
+do not spray	sprøjt ikke
+to do	at gøre
+Sprayed	Sprøjtet
+Nothing to do today	Intet at gøre i dag
+No records yet. Tap Note to write the first.	Ingen registreringer endnu. Tryk på Notér for at skrive den første.
+Harvest expected %s	Forventet høst %s
+set by you	sat af dig
+The date you set; the app does not change it.	Datoen du satte; appen ændrer den ikke.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Beregnet ud fra den opsamlede varme (gradsdage) siden såning, sortens modenhed (%m) og %n dage gemt for denne mark.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Beregnet ud fra den opsamlede varme (gradsdage) siden såning, sortens modenhed (%m) og områdets månedlige gennemsnit.
+early	tidlig
+late	sen
+medium	middel
+No sowing date yet: the harvest cannot be estimated.	Ingen såningsdato endnu: høsten kan ikke vurderes.
+to fill in	skal udfyldes
+no yield written	intet udbytte noteret
+Last harvest: %s	Sidste høst: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Et udbytteoverslag som interval kommer i en senere fase. Indtil da viser appen kun det, den kan beregne.
+No harvested crop yet. Each harvest becomes a season here.	Ingen høstet afgrøde endnu. Hver høst bliver her til en sæson.
+Seasons and comparison	Sæsoner og sammenligning
+All the records	Alle registreringer
+Saved in Downloads.	Gemmes i Downloads.
+Everything (ZIP)	Alt (ZIP)
+What do you note?	Hvad noterer du?
+This parcel has no crop to harvest.	Denne mark har ingen afgrøde at høste.
+as last time	som sidst
+no dose written	ingen dosis noteret
+No product written yet. Write the first one in the full form.	Intet middel noteret endnu. Skriv det første i den fulde formular.
+When: now · all the parcel	Hvornår: nu · hele marken
+The pre-harvest pause and the weather of the hour are written with it.	Karensperioden og vejret i timen skrives sammen med den.
+Another product, more details	Et andet middel, flere detaljer
+Sprayed: noted in the journal	Sprøjtet: noteret i journalen
+Area: %a · When: today	Areal: %a · Hvornår: i dag
+The density and the fertiliser can be added later.	Sædmængde og gødning kan tilføjes senere.
+Another crop or date	En anden afgrøde eller dato
+Sown: noted in the journal	Sået: noteret i journalen
+Undo	Fortryd
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Hvad der skal gøres i dag, mark for mark: høst, såning, sprøjtning eller ikke. Knappen med et ord skriver det i journalen med få tryk.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Øverst, på alle faner: vælg marken og hvad du noterer (sprøjtning, såning, høst, vanding, måling, notat). Lige efter gem tager Fortryd det tilbage.
+Every record of every parcel, newest first. The chips filter by kind.	Alle registreringer for alle marker, de nyeste først. Knapperne filtrerer efter art.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Den forventede høstdag og hvad den bygger på; udbyttet i et godt år fra Markens data. Et udbytteoverslag som interval kommer i en senere fase.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Markens sæsoner, sammenligningen mellem dem, alle registreringer og eksporterne.
+in the next 24 h	inden for de næste 24 t

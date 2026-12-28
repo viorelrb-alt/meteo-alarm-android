@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.020 · 27.12.2026
+Geçerli sürüm: v.3.020.01 · 28.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@parcel Fermier 3.0, 2. aşama|Dört sekmeli yeni sayfa: Bugün, Günlük, Üretim, Geçmiş. İlaçlama, ekim ve hasat 2-3 dokunuşla kaydedilir, kayıttan sonra Geri al.
 »@parcel Araziyle PDF|Parselin PDF'inin en üstünde „Parselin arazisi” bölümü var: renkli kabartı, kuzey, ölçek ve rakamlar.
