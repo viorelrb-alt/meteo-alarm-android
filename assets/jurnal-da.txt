@@ -1,4 +1,4 @@
-Nuværende version: v.3.020 · 27.12.2026
+Nuværende version: v.3.020.01 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
 »@parcel Fermier 3.0, fase 2|Ny side med fire faner: I dag, Journal, Produktion, Historik. Sprøjtning, såning og høst noteres med 2-3 tryk, med Fortryd efter gem.
 »@parcel PDF med terræn|Markens PDF har øverst afsnittet „Markens terræn“: reliefet i farver, nord, målestok og tallene.

@@ -1,4 +1,4 @@
-Současná verze: v.3.020 · 27.12.2026
+Současná verze: v.3.020.01 · 28.12.2026
 » Stručně, co přináší tato verze:
 »@parcel Fermier 3.0, fáze 2|Nová stránka se čtyřmi kartami: Dnes, Deník, Produkce, Historie. Postřik, setí a sklizeň se zapíší 2-3 klepnutími, po uložení lze Vrátit.
 »@parcel PDF s terénem|PDF parcely má nahoře oddíl „Terén parcely“: barevný reliéf, sever, měřítko a čísla.

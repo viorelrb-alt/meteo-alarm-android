@@ -3005,3 +3005,63 @@ Source of the data	Tietojen lähde
 estimated from the relief	arvio maastosta
 water may gather here (also hatched, for black and white)	tähän voi kertyä vettä (myös viivoitettu, mustavalkoista varten)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Arvio maastosta: yksi piste noin %s m välein. Pienet lätäköt tasaisella pellolla eivät näy.
+Journal	Päiväkirja
+All the parcels	Kaikki lohkot
+Production	Tuotanto
+The harvest, and what it is made of	Sato ja mistä se muodostuu
+History	Historia
+seasons	kaudet
+nothing to do	ei mitään tehtävää
+%n to do	%n tehtävää
+open	auki
+Harvest: %s may be ripe	Sato: %s voi olla kypsää
+Sow today: %s	Kylvä tänään: %s
+To sow: %s	Kylvettävä: %s
+Note the sowing when you do it.	Kirjaa kylvö, kun olet tehnyt sen.
+Spray %s	Ruiskuta %s
+Do not spray today	Älä ruiskuta tänään
+Spray only with care	Ruiskuta vain varoen
+No parcels yet.	Ei vielä lohkoja.
+do not spray	älä ruiskuta
+to do	tehtävää
+Sprayed	Ruiskutettu
+Nothing to do today	Tänään ei ole tehtävää
+No records yet. Tap Note to write the first.	Ei vielä merkintöjä. Napauta Kirjaa kirjoittaaksesi ensimmäisen.
+Harvest expected %s	Odotettu sato %s
+set by you	asettamasi
+The date you set; the app does not change it.	Päivä, jonka asetit; sovellus ei muuta sitä.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Laskettu kylvöstä kertyneestä lämmöstä (lämpösumma), lajikkeen kypsyydestä (%m) ja tälle lohkolle tallennetuista %n päivästä.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Laskettu kylvöstä kertyneestä lämmöstä (lämpösumma), lajikkeen kypsyydestä (%m) ja alueen kuukausikeskiarvoista.
+early	aikainen
+late	myöhäinen
+medium	keskivaihe
+No sowing date yet: the harvest cannot be estimated.	Kylvöpäivää ei vielä ole: satoa ei voi arvioida.
+to fill in	täytettävä
+no yield written	satoa ei kirjattu
+Last harvest: %s	Viimeisin sato: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Satoennuste vaihteluvälinä tulee myöhemmässä vaiheessa. Siihen asti sovellus näyttää vain sen, minkä se osaa laskea.
+No harvested crop yet. Each harvest becomes a season here.	Ei vielä korjattua kasvia. Jokainen sato muuttuu tässä kaudeksi.
+Seasons and comparison	Kaudet ja vertailu
+All the records	Kaikki merkinnät
+Saved in Downloads.	Tallennetaan Latauksiin.
+Everything (ZIP)	Kaikki (ZIP)
+What do you note?	Mitä kirjaat?
+This parcel has no crop to harvest.	Tällä lohkolla ei ole korjattavaa kasvia.
+as last time	kuten viimeksi
+no dose written	annosta ei kirjattu
+No product written yet. Write the first one in the full form.	Valmistetta ei ole vielä kirjattu. Kirjoita ensimmäinen täydessä lomakkeessa.
+When: now · all the parcel	Milloin: nyt · koko lohko
+The pre-harvest pause and the weather of the hour are written with it.	Varoaika ja tunnin sää kirjataan sen mukana.
+Another product, more details	Toinen valmiste, lisätietoja
+Sprayed: noted in the journal	Ruiskutettu: kirjattu päiväkirjaan
+Area: %a · When: today	Ala: %a · Milloin: tänään
+The density and the fertiliser can be added later.	Siemenmäärän ja lannoitteen voi lisätä myöhemmin.
+Another crop or date	Toinen kasvi tai päivä
+Sown: noted in the journal	Kylvetty: kirjattu päiväkirjaan
+Undo	Kumoa
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	Mitä tänään on tehtävä, lohko lohkolta: sadonkorjuu, kylvö, ruiskutus tai ei. Sanallinen painike kirjaa sen päiväkirjaan muutamalla napautuksella.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Ylhäällä, kaikilla välilehdillä: valitset lohkon ja mitä kirjaat (ruiskutus, kylvö, sato, kastelu, mittaus, muistiinpano). Heti tallennuksen jälkeen Kumoa ottaa sen takaisin.
+Every record of every parcel, newest first. The chips filter by kind.	Kaikkien lohkojen kaikki merkinnät, uusimmat ensin. Painikkeet suodattavat lajin mukaan.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Odotettu sadonkorjuupäivä ja mistä se muodostuu; sato hyvänä vuonna Lohkon tiedoista. Satoennuste vaihteluvälinä tulee myöhemmässä vaiheessa.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Lohkon kaudet, niiden vertailu, kaikki merkinnät ja viennit.
+in the next 24 h	seuraavien 24 tunnin aikana

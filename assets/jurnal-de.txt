@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.020 · 27.12.2026
+Aktuelle Version: v.3.020.01 · 28.12.2026
 » Kurz gesagt, was diese Version bringt:
 »@parcel Fermier 3.0, Phase 2|Neue Seite mit vier Reitern: Heute, Journal, Ertrag, Verlauf. Spritzen, Säen und Ernte werden mit 2-3 Tipps notiert, nach dem Speichern mit Rückgängig.
 »@parcel PDF mit Gelände|Das PDF des Schlags hat oben den Abschnitt „Gelände des Schlags“: Relief in Farbe, Norden, Maßstab und Zahlen.

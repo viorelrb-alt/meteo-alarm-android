@@ -3005,3 +3005,63 @@ Source of the data	Foinse na sonraí
 estimated from the relief	measta ón dreacha
 water may gather here (also hatched, for black and white)	d'fhéadfadh uisce bailiú anseo (scáthaithe freisin, don dubh agus bán)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Measta ón dreacha: pointe gach %s m nó mar sin. Ní fheictear locháin bheaga i ngort cothrom.
+Journal	Dialann
+All the parcels	Gach gcuid talún
+Production	Táirgeadh
+The harvest, and what it is made of	An fómhar agus cad as a bhfuil sé déanta
+History	Stair
+seasons	séasúir
+nothing to do	tada le déanamh
+%n to do	%n le déanamh
+open	oscailte
+Harvest: %s may be ripe	Fómhar: d'fhéadfadh an %s a bheith aibí
+Sow today: %s	Cuir inniu: %s
+To sow: %s	Le cur: %s
+Note the sowing when you do it.	Taifead an cur nuair a dhéanann tú é.
+Spray %s	Spraeáil %s
+Do not spray today	Ná spraeáil inniu
+Spray only with care	Ná spraeáil ach go cúramach
+No parcels yet.	Níl aon talamh ann fós.
+do not spray	ná spraeáil
+to do	le déanamh
+Sprayed	Spraeáilte
+Nothing to do today	Tada le déanamh inniu
+No records yet. Tap Note to write the first.	Níl aon taifead ann fós. Tapáil Nóta chun an chéad cheann a scríobh.
+Harvest expected %s	Fómhar ag teacht %s
+set by you	socraithe agat
+The date you set; the app does not change it.	An dáta a shocraigh tú; ní athraíonn an aip é.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Ríofa ón teas carntha (céimeanna-lae) ón gcur, aibíocht an chineáil (%m) agus %n lá a coinníodh don talamh seo.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Ríofa ón teas carntha (céimeanna-lae) ón gcur, aibíocht an chineáil (%m) agus meáin mhíosúla an cheantair.
+early	luath
+late	déanach
+medium	measartha
+No sowing date yet: the harvest cannot be estimated.	Níl aon dáta cuir ann fós: ní féidir an fómhar a mheas.
+to fill in	le líonadh
+no yield written	níl aon fhoráil scríofa
+Last harvest: %s	An fómhar deireanach: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Tiocfaidh réamhaisnéis ar an bhforáil mar raon i gcéim níos déanaí. Go dtí sin ní thaispeánann an aip ach an méid is féidir léi a ríomh.
+No harvested crop yet. Each harvest becomes a season here.	Níl aon bharr bainte ann fós. Éiríonn gach fómhar ina shéasúr anseo.
+Seasons and comparison	Séasúir agus comparáid
+All the records	Na taifid go léir
+Saved in Downloads.	Sábháiltear in Íoslódálacha.
+Everything (ZIP)	Gach rud (ZIP)
+What do you note?	Cad a thaifeadann tú?
+This parcel has no crop to harvest.	Níl aon bharr le baint ag an talamh seo.
+as last time	mar a bhí an uair dheireanach
+no dose written	níl aon dáileog scríofa
+No product written yet. Write the first one in the full form.	Níl aon táirge scríofa fós. Scríobh an chéad cheann sa fhoirm iomlán.
+When: now · all the parcel	Cathain: anois · an talamh ar fad
+The pre-harvest pause and the weather of the hour are written with it.	Scríobhtar an tréimhse feithimh agus aimsir na huaire leis.
+Another product, more details	Táirge eile, tuilleadh sonraí
+Sprayed: noted in the journal	Spraeáilte: taifeadta sa dialann
+Area: %a · When: today	Achar: %a · Cathain: inniu
+The density and the fertiliser can be added later.	Is féidir an dlús agus an leasú a chur leis níos déanaí.
+Another crop or date	Barr nó dáta eile
+Sown: noted in the journal	Curtha: taifeadta sa dialann
+Undo	Cealaigh
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	An méid atá le déanamh inniu, talamh ar thalamh: fómhar, cur, spraeáil nó gan spraeáil. Scríobhann an cnaipe le focal sa dialann é i gcúpla tapáil.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Ag an mbarr, ar gach cluaisín: roghnaíonn tú an talamh agus cad a thaifeadann tú (spraeáil, cur, fómhar, uisciú, tomhas, nóta). Díreach tar éis sábháil, tógann Cealaigh ar ais é.
+Every record of every parcel, newest first. The chips filter by kind.	Gach taifead de gach talamh, na cinn is nuaí ar dtús. Scagann na cnaipí de réir cineáil.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	An lá fómhair a bhfuiltear ag súil leis agus cad as a bhfuil sé déanta; an fhoráil i mbliain mhaith ó Shonraí na talún. Tiocfaidh réamhaisnéis ar an bhforáil mar raon i gcéim níos déanaí.
+The seasons of the parcel, the comparison between them, all the records and the exports.	Séasúir na talún, a gcomparáid, na taifid go léir agus na honnmhairí.
+in the next 24 h	sna 24 uair seo chugainn

@@ -3005,3 +3005,63 @@ Source of the data	Is-sors tad-data
 estimated from the relief	stmat mir-rilievo
 water may gather here (also hatched, for black and white)	hawn jista' jinġabar l-ilma (ukoll bi tratteġġ, għall-iswed u l-abjad)
 Estimated from the relief: a point about every %s m. Small puddles in a flat field do not show.	Stmat mir-rilievo: punt kull madwar %s m. Il-bwiebi ż-żgħar f'għalqa ċatta ma jidhrux.
+Journal	Ġurnal
+All the parcels	L-appezzamenti kollha
+Production	Produzzjoni
+The harvest, and what it is made of	Il-ħsad u minn xiex jinħadem
+History	Storja
+seasons	staġuni
+nothing to do	xejn x'issir
+%n to do	%n x'issir
+open	miftuħ
+Harvest: %s may be ripe	Ħsad: il-%s jista' jkun misjur
+Sow today: %s	Izra' illum: %s
+To sow: %s	Biex jinżara': %s
+Note the sowing when you do it.	Ikteb iż-żrigħ meta tagħmlu.
+Spray %s	Sprejja %s
+Do not spray today	Tisprejjax illum
+Spray only with care	Sprejja biss b'attenzjoni
+No parcels yet.	Għad m'hemm l-ebda appezzament.
+do not spray	tisprejjax
+to do	x'issir
+Sprayed	Sprejjat
+Nothing to do today	Xejn x'issir illum
+No records yet. Tap Note to write the first.	Għad m'hemm l-ebda reġistru. Messu Nota biex tikteb l-ewwel wieħed.
+Harvest expected %s	Ħsad mistenni %s
+set by you	stabbilit minnek
+The date you set; the app does not change it.	Id-data li stabbilixxejt; l-app ma tbiddilhiex.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.	Ikkalkulat mis-sħana miġburha (gradi-jiem) miż-żrigħ, mill-maturità tal-varjetà (%m) u %n jum maħżuna għal dan l-appezzament.
+Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.	Ikkalkulat mis-sħana miġburha (gradi-jiem) miż-żrigħ, mill-maturità tal-varjetà (%m) u mill-medji ta' kull xahar taż-żona.
+early	bikrija
+late	tardiva
+medium	medja
+No sowing date yet: the harvest cannot be estimated.	Għad m'hemmx data taż-żrigħ: il-ħsad ma jistax jiġi stmat.
+to fill in	biex timtela
+no yield written	l-ebda rendiment miktub
+Last harvest: %s	L-aħħar ħsad: %s
+A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.	Previżjoni tar-rendiment bħala firxa tiġi f'fażi aktar tard. Sa dakinhar l-app turi biss dak li tista' tikkalkula.
+No harvested crop yet. Each harvest becomes a season here.	Għad m'hemm l-ebda raba' maħsud. Kull ħsad isir hawn staġun.
+Seasons and comparison	Staġuni u tqabbil
+All the records	Ir-reġistri kollha
+Saved in Downloads.	Jinħażen fid-Downloads.
+Everything (ZIP)	Kollox (ZIP)
+What do you note?	X'qed tinnota?
+This parcel has no crop to harvest.	Dan l-appezzament m'għandux raba' biex jinħasad.
+as last time	bħall-aħħar darba
+no dose written	l-ebda doża miktuba
+No product written yet. Write the first one in the full form.	Għad m'hemm l-ebda prodott miktub. Ikteb l-ewwel wieħed fil-formola sħiħa.
+When: now · all the parcel	Meta: issa · l-appezzament kollu
+The pre-harvest pause and the weather of the hour are written with it.	Il-ħin ta' stennija u t-temp tas-siegħa jinkitbu miegħu.
+Another product, more details	Prodott ieħor, aktar dettalji
+Sprayed: noted in the journal	Sprejjat: innutat fil-ġurnal
+Area: %a · When: today	Erja: %a · Meta: illum
+The density and the fertiliser can be added later.	Id-densità u s-sulari jistgħu jiżdiedu aktar tard.
+Another crop or date	Raba' jew data oħra
+Sown: noted in the journal	Miżrugħ: innutat fil-ġurnal
+Undo	Ikkanċella
+What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.	X'hemm x'jsir illum, appezzament b'appezzament: ħsad, żrigħ, sprej jew le. Il-buttuna b'kelma tikteb fil-ġurnal b'xi tapes.
+At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.	Fuq, fuq it-tabs kollha: tagħżel l-appezzament u x'tinnota (sprej, żrigħ, ħsad, irrigazzjoni, kejl, nota). Eżatt wara l-ħażna, Ikkanċella terġa' tneħħih.
+Every record of every parcel, newest first. The chips filter by kind.	Ir-reġistri kollha tal-appezzamenti kollha, l-aktar ġodda l-ewwel. Il-buttuni jiffiltraw skont it-tip.
+The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Il-jum tal-ħsad mistenni u minn xiex jinħadem; ir-rendiment f'sena tajba mid-Dejta tal-appezzament. Previżjoni tar-rendiment bħala firxa tiġi f'fażi aktar tard.
+The seasons of the parcel, the comparison between them, all the records and the exports.	L-istaġuni tal-appezzament, it-tqabbil tagħhom, ir-reġistri kollha u l-esportazzjonijiet.
+in the next 24 h	fl-24 siegħa li ġejjin

@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.020 · 27.12.2026
+Dabartinė versija: v.3.020.01 · 28.12.2026
 » Trumpai, ką atneša ši versija:
 »@parcel Fermier 3.0, 2 etapas|Naujas puslapis su keturiais skirtukais: Šiandien, Žurnalas, Derlius, Istorija. Purškimas, sėja ir derliaus nuėmimas įrašomi 2-3 palietimais, po išsaugojimo – Atšaukti.
 »@parcel PDF su reljefu|Sklypo PDF viršuje yra skyrius „Sklypo reljefas“: spalvotas reljefas, šiaurė, mastelis ir skaičiai.

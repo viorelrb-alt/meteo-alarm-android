@@ -1,4 +1,4 @@
-Тренутна верзија: v.3.020 · 27.12.2026
+Тренутна верзија: v.3.020.01 · 28.12.2026
 » Укратко, шта доноси ова верзија:
 »@parcel Fermier 3.0, faza 2|Nova stranica sa četiri kartice: Danas, Dnevnik, Proizvodnja, Istorija. Prskanje, setva i žetva beleže se u 2-3 dodira, sa Poništi posle čuvanja.
 »@parcel PDF sa terenom|PDF parcele na vrhu ima odeljak „Teren parcele“: reljef u boji, sever, razmeru i brojke.

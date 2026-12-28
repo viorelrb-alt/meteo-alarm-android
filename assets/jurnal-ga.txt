@@ -1,4 +1,4 @@
-Leagan reatha: v.3.020 · 27.12.2026
+Leagan reatha: v.3.020.01 · 28.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »@parcel Fermier 3.0, céim 2|Leathanach nua le ceithre chluaisín: Inniu, Dialann, Táirgeadh, Stair. Déantar spraeáil, cur agus fómhar a thaifeadadh in 2-3 thapáil, le Cealaigh tar éis sábháil.
 »@parcel PDF le tír-raon|Tá roinn „Tír-raon na gcuid talún“ ag barr PDF na gcuid talún: an dreacha i ndathanna, an tuaisceart, scála agus na figiúirí.

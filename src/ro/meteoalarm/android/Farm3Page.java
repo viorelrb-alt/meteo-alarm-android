@@ -178,7 +178,7 @@ final class Farm3Page {
 			return new String[] { Tr.t("History", "Istoric"), p != null ? p.name + " · " + Tr.t("seasons", "sezoane") : Tr.t("seasons", "sezoane") };
 		default:
 			int n = tasks().size();
-			return new String[] { Tr.t("Today", "Azi"), date + " · " + (n == 0 ? Tr.t("nothing to do", "nimic de făcut") : n + " " + Tr.t("to do", "de făcut")) };
+			return new String[] { Tr.t("Today", "Azi"), date + " · " + (n == 0 ? Tr.t("nothing to do", "nimic de făcut") : Tr.t("%n to do", "%n de făcut").replace("%n", "" + n)) };
 		}
 	}
 
@@ -416,18 +416,18 @@ final class Farm3Page {
 			String line = d.t.text.replaceFirst("^[^:]*: ", "");
 			if (d.ripe >= 0) {
 				t.kind = 0;
-				t.head = Tr.t("Harvest: ", "Recoltare: ") + cropName(st.subs.get(d.ripe)).toLowerCase(Locale.ROOT) + Tr.t(" may be ripe", " poate fi copt");
+				t.head = Tr.t("Harvest: %s may be ripe", "Recoltare: %s poate fi copt").replace("%s", cropName(st.subs.get(d.ripe)).toLowerCase(Locale.ROOT));
 				t.why = Tr.t("Ripening estimated from ", "Coacere estimată de pe ") + dm(d.ripeFrom) + ".";
 				t.level = 0;
 			} else if (d.sow >= 0) {
 				t.kind = 1;
 				Crops.Sub s = st.subs.get(d.sow);
-				t.head = (d.sowToday ? Tr.t("Sow today: ", "Seamănă azi: ") : Tr.t("To sow: ", "De semănat: ")) + cropName(s).toLowerCase(Locale.ROOT);
+				t.head = (d.sowToday ? Tr.t("Sow today: %s", "Seamănă azi: %s") : Tr.t("To sow: %s", "De semănat: %s")).replace("%s", cropName(s).toLowerCase(Locale.ROOT));
 				t.why = d.sowToday ? line : Tr.t("Note the sowing when you do it.", "Notează semănatul când îl faci.");
 				t.level = 0;
 			} else if (d.risk >= 30 && d.spray == 0) {
 				t.kind = 2;
-				t.head = Tr.t("Spray ", "Stropește ") + d.hours;
+				t.head = Tr.t("Spray %s", "Stropește %s").replace("%s", d.hours);
 				t.why = line;
 				t.level = d.risk >= 60 ? 2 : 1;
 			} else if (d.risk >= 30 && d.spray > 0 || d.spray == 2 && d.t.level >= 1 && d.risk >= 30) {
@@ -698,15 +698,17 @@ final class Farm3Page {
 				String est = Crops.harvestEst(cr, s.sow, today, days, p.lat, s.mat);
 				String set = s.harvestSet.length() == 10 ? s.harvestSet : "";
 				String when = set.length() > 0 ? set : est;
-				c.addView(k.text(Tr.t("Harvest expected ", "Recoltă așteptată ") + dm(when), 20, k.ink, true), k.lp(-1, -2, 10));
+				c.addView(k.text(Tr.t("Harvest expected %s", "Recoltă așteptată %s").replace("%s", dm(when)), 20, k.ink, true), k.lp(-1, -2, 10));
 				ViewGroup tags = new UiKit.Wrap(act, k.px(6));
 				tags.addView(chip(set.length() > 0 ? Tr.t("set by you", "stabilită de tine") : Tr.t("estimated", "estimat"), k.dark ? k.warnY : 0xFF9A5B00));
 				c.addView(tags, k.lp(-2, -2, 4));
 				int known = days == null ? 0 : days.date.size();
 				String made = set.length() > 0 ? Tr.t("The date you set; the app does not change it.", "Data pusă de tine; aplicația nu o schimbă.")
-						: Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (", "Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (")
-								+ (s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie")) + ") "
-								+ Tr.t("and ", "și ") + (known > 0 ? known + Tr.t(" days kept for this parcel.", " zile păstrate pentru parcelă.") : Tr.t("the monthly means of the area.", "mediile lunare ale zonei."));
+						: (known > 0 ? Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.",
+								"Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (%m) și %n zile păstrate pentru parcelă.")
+								: Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.",
+										"Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (%m) și mediile lunare ale zonei."))
+										.replace("%m", s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie")).replace("%n", "" + known);
 				c.addView(k.text(made, 13, k.dim, false), k.lp(-1, -2, 4));
 				break;
 			}
@@ -727,7 +729,7 @@ final class Farm3Page {
 			if (!ss.isEmpty()) {
 				Crops.Season s = ss.get(0);
 				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Crops.num(s.tha) + " t/ha";
-				c.addView(k.text(Tr.t("Last harvest: ", "Ultima recoltă: ") + (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t, 13.5f, k.ink, false), k.lp(-1, -2, 8));
+				c.addView(k.text(Tr.t("Last harvest: %s", "Ultima recoltă: %s").replace("%s", (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t), 13.5f, k.ink, false), k.lp(-1, -2, 8));
 			}
 			c.addView(k.text(Tr.t("A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.",
 					"Prognoza producției, ca interval, vine într-o fază următoare. Până atunci aplicația arată doar ce poate calcula."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
@@ -941,7 +943,7 @@ final class Farm3Page {
 			LinearLayout box = k.cardBox();
 			box.addView(k.text(Tr.t("Dose", "Doză"), 12, k.dim, false));
 			box.addView(dose);
-			box.addView(k.text(Tr.t("When", "Când") + ": " + Tr.t("now", "acum") + " · " + Tr.t("all the parcel", "toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
+			box.addView(k.text(Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 			c.addView(box, k.lp(-1, -2, 10));
 			c.addView(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
 			fill.run();
@@ -984,7 +986,7 @@ final class Farm3Page {
 		box.addView(k.text(Tr.t("Crop", "Cultura"), 12, k.dim, false));
 		box.addView(k.text(cropName(s) + (s.variety.length() > 0 ? " · " + s.variety : ""), 17, k.ink, true));
 		double h = CropStore.hectares(p, st, sub);
-		box.addView(k.text(Tr.t("Area", "Suprafață") + ": " + (Double.isNaN(h) ? "–" : ha(h)) + " · " + Tr.t("When", "Când") + ": " + Tr.t("today", "azi"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
+		box.addView(k.text(Tr.t("Area: %a · When: today", "Suprafață: %a · Când: azi").replace("%a", Double.isNaN(h) ? "–" : ha(h)), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 		c.addView(box);
 		c.addView(k.text(Tr.t("The density and the fertiliser can be added later.", "Densitatea și îngrășământul se pot adăuga mai târziu."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
 		ViewGroup more = new UiKit.Wrap(act, k.px(8));

@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.020 · 27.12.2026
+Nykyinen versio: v.3.020.01 · 28.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@parcel Fermier 3.0, vaihe 2|Uusi sivu neljällä välilehdellä: Tänään, Päiväkirja, Tuotanto, Historia. Ruiskutus, kylvö ja sato kirjataan 2-3 napautuksella, tallennuksen jälkeen Kumoa.
 »@parcel PDF maastolla|Lohkon PDF:n alussa on osio ”Lohkon maasto”: väreillä näytetty maasto, pohjoinen, mittakaava ja luvut.

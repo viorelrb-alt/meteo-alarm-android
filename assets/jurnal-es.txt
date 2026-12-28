@@ -1,4 +1,4 @@
-Versión actual: v.3.020 · 27.12.2026
+Versión actual: v.3.020.01 · 28.12.2026
 » En resumen, lo que trae esta versión:
 »@parcel Fermier 3.0, fase 2|Página nueva con cuatro pestañas: Hoy, Diario, Producción, Historial. Pulverizar, sembrar y cosechar se anotan en 2-3 toques, con Deshacer tras guardar.
 »@parcel PDF con terreno|El PDF de la parcela lleva arriba la sección «Terreno de la parcela»: relieve en color, norte, escala y cifras.
