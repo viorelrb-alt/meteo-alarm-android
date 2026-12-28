@@ -46,6 +46,9 @@ final class Farm3Page {
 
 		/** Saves the parcel's statistics: 0 PDF, 1 CSV, 2 everything (ZIP of CSV files). */
 		void export(Parcels.Parcel p, int kind);
+
+		/** The row of tabs has its size. */
+		void placed();
 	}
 
 	static final int TODAY = 0, JOURNAL = 1, PRODUCTION = 2, HISTORY = 3;
@@ -56,6 +59,7 @@ final class Farm3Page {
 	private final CropUi crops;
 	private final Host host;
 	private int tab;
+	private View barView;
 	private long focus;
 	private int filter;
 	private boolean rest;
@@ -68,6 +72,11 @@ final class Farm3Page {
 		this.root = root;
 		this.crops = crops;
 		this.host = host;
+	}
+
+	/** The height the tabs under the page take (upright), 0 sideways. */
+	int barRoom() {
+		return barView == null || !barView.isAttachedToWindow() || barView.getHeight() == 0 ? 0 : barView.getHeight() + k.px(12);
 	}
 
 	int tab() {
@@ -97,6 +106,7 @@ final class Farm3Page {
 			}
 		};
 		boolean land = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		barView = null;
 		final String[] ti = titles();
 		View top = topSheet(ti[0], ti[1]);
 		sv = new ScrollView(act);
@@ -134,9 +144,19 @@ final class Farm3Page {
 			col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-1, -2);
 			bl.setMargins(k.px(8), k.px(4), k.px(8), k.px(8));
-			col.addView(bar(), bl);
+			barView = bar();
+			barView.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+				public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+					if (b - t != ob - ot) v.post(new Runnable() {
+						public void run() {
+							host.placed();
+						}
+					});
+				}
+			});
+			col.addView(barView, bl);
 			root.addView(col, 0, Tour.pageLp());
-			inner.setPadding(k.px(12), k.px(8), k.px(12), k.px(12));
+			inner.setPadding(k.px(12), k.px(8), k.px(12), k.px(HelpButton.ROOM)); // the (?) stands over its end
 		}
 		int availW = Tour.pageW(act) - (land ? k.px(170) : 0);
 		int cols = availW >= k.px(land ? 600 : 760) ? 2 : 1;
@@ -206,7 +226,7 @@ final class Farm3Page {
 				chooser(null);
 			}
 		});
-		r.addView(note, new LinearLayout.LayoutParams(-2, -2));
+		r.addView(Tour.mark(note, "plus"), new LinearLayout.LayoutParams(-2, -2));
 		return r;
 	}
 
@@ -240,7 +260,7 @@ final class Farm3Page {
 					go(to);
 				}
 			});
-			r.addView(c, new LinearLayout.LayoutParams(0, -2, 1));
+			r.addView(Tour.mark(c, ICONS[i]), new LinearLayout.LayoutParams(0, -2, 1));
 		}
 		return r;
 	}
@@ -272,7 +292,7 @@ final class Farm3Page {
 			});
 			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(-2, -2);
 			rl.topMargin = k.px(4);
-			c.addView(r, rl);
+			c.addView(Tour.mark(r, ICONS[i]), rl);
 		}
 		return c;
 	}

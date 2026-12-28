@@ -116,9 +116,9 @@ final class DemoPage {
 				"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), "transfer", 0));
 		st.add(new Tour.Step(Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Tutorial", "Tutorial"), Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează."), "map", 1));
-		st.add(new Tour.Step(Tr.t("Terrain", "Terenul"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpGround(), "map", 1));
-		st.add(new Tour.Step(Tr.t("Map scale", "Scara hărții"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpScale(), "map", 1));
-		st.add(new Tour.Step(Tr.t("The parcels on the map", "Parcelele pe hartă"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpCards(), "map", 1));
+		st.add(new Tour.Step(Tr.t("Terrain", "Terenul"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpGround(), "layers", DemoFarm.TERRAIN));
+		st.add(new Tour.Step(Tr.t("Map scale", "Scara hărții"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpScale(), "scale", DemoFarm.SCALE));
+		st.add(new Tour.Step(Tr.t("The parcels on the map", "Parcelele pe hartă"), Tr.t("Tutorial", "Tutorial"), PlotPage.helpCards(), "cards", DemoFarm.CARDS));
 		st.add(new Tour.Step(Tr.t("Name", "Nume"), Tr.t("Tutorial", "Tutorial"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.",
 				"Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name", 2));
 		st.add(new Tour.Step(Tr.t("Crop", "Cultura"), Tr.t("Tutorial", "Tutorial"), Tr.t("In Edit parcel (the pencil) choose the crop from a list and the sowing date. Without them the Season screen and the disease risks cannot work.",
@@ -135,23 +135,23 @@ final class DemoPage {
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Then the four screens fill with data: Operational, Water & Soil, Season, Risks. On a real parcel's Statistics the round (?) explains the screen you are on.",
 				"Apoi cele patru ecrane se umplu cu date: Operațional, Apă & Sol, Sezon, Riscuri. La Statisticile unei parcele adevărate, butonul rotund (?) explică ecranul pe care ești."), "tabs", 3));
 		st.add(new Tour.Step(Tr.t("Statistics", "Statistici"), Tr.t("Tutorial", "Tutorial"), Tr.t("Reading the screens: green is good, yellow asks for care, red is a warning. A tap on a box explains it. The numbers are estimates from weather models: check them in the field.",
-				"Cum citești ecranele: verde e bine, galben cere grijă, roșu e avertizare. Atingerea unei casete o explică. Cifrele sunt estimări din modele meteo: verifică-le în câmp."), "tabs", 3));
+				"Cum citești ecranele: verde e bine, galben cere grijă, roșu e avertizare. Atingerea unei casete o explică. Cifrele sunt estimări din modele meteo: verifică-le în câmp."), "see", 3));
 		// v3.011 (Viorel 26.12 22:51): Fermier 3.0, Phase 1, in the same tutorial
 		String t3 = Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru");
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("New functions are being worked on. In Settings, under Icon theme, the Fermier 3.0 section has a switch, off at the start. It shows only with Farmer mode on.",
-				"Se lucrează la funcții noi. În Setări, sub Temă icon, secțiunea Fermier 3.0 are un comutator, oprit la început. Apare doar cu Modul Fermier pornit.") + no, "farmer", 7));
+				"Se lucrează la funcții noi. În Setări, sub Temă icon, secțiunea Fermier 3.0 are un comutator, oprit la început. Apare doar cu Modul Fermier pornit.") + no, "f3switch", DemoFarm.SWITCH));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.",
-				"Cu comutatorul pornit, Parcele arată 5 parcele de exemplu lângă Călărași. Parcelele tale sunt ascunse, neatinse. Exemplele nu trimit notificări și nu intră în copia de rezervă.") + no, "plus", 0));
+				"Cu comutatorul pornit, Parcele arată 5 parcele de exemplu lângă Călărași. Parcelele tale sunt ascunse, neatinse. Exemplele nu trimit notificări și nu intră în copia de rezervă.") + no, "examples", DemoFarm.EXAMPLES));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.",
-				"La o parcelă de exemplu, Datele parcelei țin solul, semănatul și irigarea: ce scrii tu are prioritate, restul e marcat estimat. Terenul arată panta și locurile mai joase, descărcate doar pentru zona parcelei.") + no, "tabs", 3));
-		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpPlot() + no, "map", 1));
-		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpCoords() + " " + PlotPage.helpEditPoints() + no, "map", 1));
-		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpSplitAreas() + no, "map", 1));
-		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpSplitPoints() + no, "map", 1));
-		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpSplitCrops() + no, "map", 1));
-		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpHere(), "map", 1));
+				"La o parcelă de exemplu, Datele parcelei țin solul, semănatul și irigarea: ce scrii tu are prioritate, restul e marcat estimat. Terenul arată panta și locurile mai joase, descărcate doar pentru zona parcelei.") + no, "f3data", DemoFarm.DATA));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpPlot() + no, "plot", DemoFarm.PLOT));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpCoords() + " " + PlotPage.helpEditPoints() + no, "coords", DemoFarm.COORDS));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpSplitAreas() + no, "s_how", DemoFarm.HOW));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpSplitPoints() + no, "s_points", DemoFarm.POINTS));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpSplitCrops() + no, "s_crop", DemoFarm.CROPS));
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), PlotPage.helpHere(), "here", DemoFarm.HERE));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.",
-				"Jurnalul de probă, deschis din ecranul parcelelor de exemplu, notează doar ce face Fermier 3.0. Îl salvezi în telefon și îl trimiți pentru analiză."), "plus", 0));
+				"Jurnalul de probă, deschis din ecranul parcelelor de exemplu, notează doar ce face Fermier 3.0. Îl salvezi în telefon și îl trimiți pentru analiză."), "log", DemoFarm.EXAMPLES));
 		return st;
 	}
 
@@ -247,6 +247,45 @@ final class DemoPage {
 		return two;
 	}
 
+	/** A field with its corners and the blue dot, drawn. */
+	View fieldMap() {
+		return new View(a) {
+				final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+				@Override
+				protected void onDraw(Canvas cv) {
+					float w = getWidth(), h = getHeight();
+					p.setStyle(Paint.Style.FILL);
+					p.setColor(dark ? 0xFF2E3A2C : 0xFFCFE3C2);
+					cv.drawRoundRect(0, 0, w, h, 16 * dp, 16 * dp, p);
+					p.setColor(dark ? 0xFF3C4F38 : 0xFFB9D6A8);
+					Path f = new Path();
+					f.moveTo(w * 0.22f, h * 0.30f);
+					f.lineTo(w * 0.74f, h * 0.22f);
+					f.lineTo(w * 0.80f, h * 0.68f);
+					f.lineTo(w * 0.30f, h * 0.78f);
+					f.close();
+					cv.drawPath(f, p);
+					p.setStyle(Paint.Style.STROKE);
+					p.setStrokeWidth(3 * dp);
+					p.setColor(accent);
+					cv.drawPath(f, p);
+					p.setStyle(Paint.Style.FILL);
+					float[][] q = { { 0.22f, 0.30f }, { 0.74f, 0.22f }, { 0.80f, 0.68f }, { 0.30f, 0.78f } };
+					for (float[] z : q) {
+						p.setColor(0xFFFFFFFF);
+						cv.drawCircle(w * z[0], h * z[1], 8 * dp, p);
+						p.setColor(accent);
+						cv.drawCircle(w * z[0], h * z[1], 5 * dp, p);
+					}
+					p.setColor(0xFFFFFFFF);
+					cv.drawCircle(w * 0.5f, h * 0.52f, 11 * dp, p);
+					p.setColor(0xFF1E88E5);
+					cv.drawCircle(w * 0.5f, h * 0.52f, 8 * dp, p);
+				}
+			};
+	}
+
 	/** The tab bar with tab SEL chosen. */
 	private View tabBar(int sel) {
 		LinearLayout tabs = new LinearLayout(a);
@@ -307,7 +346,16 @@ final class DemoPage {
 				g.addView(row, gap(r == 0 ? 0 : 8));
 			}
 		}
-		c.addView(Tour.mark(g, "see"), gap(12));
+		if (sel == 1 || sel == 2) {
+			// the chart the text speaks of
+			LinearLayout all = col();
+			all.addView(g);
+			LinearLayout chart = box();
+			chart.addView(t(sel == 1 ? Tr.t("Soil temperature 6 / 18 cm", "Temperatura solului 6 / 18 cm") : Tr.t("Growing degree days (GDD)", "Grade-zile utile (GDD)"), 12.5f, true, dim));
+			chart.addView(t("▁▂▃▄▅▆▇", 22, false, sel == 1 ? blue : green), gap(4));
+			all.addView(chart, gap(8));
+			c.addView(Tour.mark(all, "see"), gap(12));
+		} else c.addView(Tour.mark(g, "see"), gap(12));
 		if (sel == 1) c.addView(Tour.mark(kpi(Tr.t("Estimated reserve", "Rezervă estimată"), "42 mm · 42 %", amber), "reserve"), gap(8));
 	}
 
@@ -329,6 +377,11 @@ final class DemoPage {
 		sheet.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		LinearLayout c = col();
 		c.setPadding(px(16), px(14) + band(), px(16), px(90));
+		if (k >= DemoFarm.FIRST) {
+			DemoFarm.draw(this, k, c);
+			sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			return;
+		}
 		if (k > DemoScenes.MAIN) {
 			scenes.draw(k, screen, c);
 			sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
@@ -387,7 +440,18 @@ final class DemoPage {
 			pl.setBackground(Glass.pill(Glass.disc(dark), edge, px(22), dp));
 			LinearLayout.LayoutParams pll = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 			pll.leftMargin = px(10);
-			hd.addView(Tour.mark(pl, k == 0 ? "transfer" : "pdf"), pll);
+			if (k == 0) hd.addView(Tour.mark(pl, "transfer"), pll);
+			else {
+				LinearLayout ex = new LinearLayout(a);
+				ex.addView(pl);
+				TextView zip = t("ZIP", 15, true, ink);
+				zip.setPadding(px(14), px(8), px(14), px(8));
+				zip.setBackground(Glass.pill(Glass.disc(dark), edge, px(22), dp));
+				LinearLayout.LayoutParams zl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+				zl.leftMargin = px(6);
+				ex.addView(zip, zl);
+				hd.addView(Tour.mark(ex, "pdf"), pll);
+			}
 		}
 		c.addView(hd);
 		if (k == 0) {
@@ -406,41 +470,7 @@ final class DemoPage {
 			return;
 		}
 		if (k == 1) {
-			View map = new View(a) {
-				final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-
-				@Override
-				protected void onDraw(Canvas cv) {
-					float w = getWidth(), h = getHeight();
-					p.setStyle(Paint.Style.FILL);
-					p.setColor(dark ? 0xFF2E3A2C : 0xFFCFE3C2);
-					cv.drawRoundRect(0, 0, w, h, 16 * dp, 16 * dp, p);
-					p.setColor(dark ? 0xFF3C4F38 : 0xFFB9D6A8);
-					Path f = new Path();
-					f.moveTo(w * 0.22f, h * 0.30f);
-					f.lineTo(w * 0.74f, h * 0.22f);
-					f.lineTo(w * 0.80f, h * 0.68f);
-					f.lineTo(w * 0.30f, h * 0.78f);
-					f.close();
-					cv.drawPath(f, p);
-					p.setStyle(Paint.Style.STROKE);
-					p.setStrokeWidth(3 * dp);
-					p.setColor(accent);
-					cv.drawPath(f, p);
-					p.setStyle(Paint.Style.FILL);
-					float[][] q = { { 0.22f, 0.30f }, { 0.74f, 0.22f }, { 0.80f, 0.68f }, { 0.30f, 0.78f } };
-					for (float[] z : q) {
-						p.setColor(0xFFFFFFFF);
-						cv.drawCircle(w * z[0], h * z[1], 8 * dp, p);
-						p.setColor(accent);
-						cv.drawCircle(w * z[0], h * z[1], 5 * dp, p);
-					}
-					p.setColor(0xFFFFFFFF);
-					cv.drawCircle(w * 0.5f, h * 0.52f, 11 * dp, p);
-					p.setColor(0xFF1E88E5);
-					cv.drawCircle(w * 0.5f, h * 0.52f, 8 * dp, p);
-				}
-			};
+			View map = fieldMap();
 			c.addView(Tour.mark(map, "map"), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(wide ? 220 : 340)));
 			((LinearLayout.LayoutParams) map.getLayoutParams()).topMargin = px(14);
 			TextView save = t("✓ " + Tr.t("Save", "Salvează"), 15, true, Tour.onAccent(accent));
@@ -490,7 +520,17 @@ final class DemoPage {
 				if (i > 0) cl.leftMargin = px(4);
 				hs.addView(cell, cl);
 			}
-			c.addView(Tour.mark(hs, "see"), gap(12));
+			LinearLayout all = col();
+			LinearLayout act = box();
+			act.addView(t(Tr.t("Action of the day", "Acțiunea zilei"), 12.5f, true, dim));
+			act.addView(t("06:00–10:00 · 82/100", 16, true, ink));
+			all.addView(act);
+			LinearLayout crop = box();
+			crop.addView(t(Tr.t("Current crop", "Cultura actuală"), 12.5f, true, dim));
+			crop.addView(t("P1", 16, true, ink));
+			all.addView(crop, gap(8));
+			all.addView(hs, gap(8));
+			c.addView(Tour.mark(all, "see"), gap(12));
 			c.addView(t(Tr.t("Record", "Înregistrează").toUpperCase(), 13, true, dim), gap(18));
 			LinearLayout r = new LinearLayout(a);
 			String[] b = { Tr.t("Irrigation", "Irigare"), Tr.t("Measurement", "Măsurătoare"), Tr.t("Treatment", "Tratament"), Tr.t("Note", "Notă") };

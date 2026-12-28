@@ -317,7 +317,7 @@ final class PlotPage {
 		});
 		LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(fb, fb);
 		gl.leftMargin = k.px(6);
-		cap.addView(gps, gl);
+		cap.addView(Tour.mark(gps, "gps"), gl);
 		FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(-2, -2, Gravity.TOP | Gravity.RIGHT);
 		cl.setMargins(0, mg, land ? panelW + 2 * mg : mg, 0);
 		page.addView(cap, cl);

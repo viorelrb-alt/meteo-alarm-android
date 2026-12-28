@@ -39,6 +39,7 @@ import java.util.Locale;
  * on the screen, the card off the ring; before it, the (?) over no other button.
  * v2.354: also the three tutorials (demo, meteo, nav), the (?) of the screens outside Farmer mode and the Settings row;
  * the X is measured like Back and Next. -Dmodes=meteo,nav,normal,compass,position,guide,trail,settings,places,select,search,widget
+ * v3.023.03: plus coords,splitwin,f3today,f3plist (all of them: run-audit.sh).
  * -Dmodes=demo,plist,empty,list,new,map,pedit,split,stats,town,parcel,mstats -Dsizes=a54,small,tablet -Dts -Ddark -Dout [-Dlang=de]
  */
 @RunWith(RobolectricTestRunner.class)
@@ -336,6 +337,7 @@ public class HelpShotTest {
 		else if (mode.equals("water")) in.putExtra("open", "stats").putExtra("id", 7L);
 		else if (mode.equals("pedit") || mode.equals("split") || mode.equals("corners")) in.putExtra("open", "edit").putExtra("id", 7L);
 		else if (mode.equals("demo")) in.putExtra("tour", true);
+		else if (mode.equals("f3today")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, in);
 		a = ctl.get();
 		ctl.setup();
@@ -349,6 +351,13 @@ public class HelpShotTest {
 			insets();
 		}
 		if (mode.equals("split")) call(a, "showSplit", new Class<?>[] { Parcels.Parcel.class, ro.meteoalarm.android.core.Crops.State.class }, Parcels.get(a, 7), CropStore.state(a, Parcels.get(a, 7)));
+		if (mode.equals("coords")) call(a, "coordsAsked", new Class<?>[] { Parcels.Parcel.class }, Parcels.get(a, 7));
+		if (mode.equals("splitwin")) {
+			call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
+			settle(3);
+			Object pp = get(a, "plot");
+			call(a, "openSplit", new Class<?>[] { PlotPage.class }, pp);
+		}
 		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
 		if (mode.equals("water")) {
@@ -609,6 +618,9 @@ public class HelpShotTest {
 				TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
 				for (Parcels.Parcel p : new ArrayList<Parcels.Parcel>(Parcels.all(app))) if (mode.equals("empty")) Parcels.trash(app, p.id);
 				if (!mode.equals("empty")) parcels(app);
+				Demo3.set(app, false);
+				Fetcher.prefs(app).edit().putBoolean("farmer", true).commit();
+				if (mode.startsWith("f3")) Demo3.set(app, true);
 				Fetcher.prefs(app).edit().putBoolean("dark", dark).commit();
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;

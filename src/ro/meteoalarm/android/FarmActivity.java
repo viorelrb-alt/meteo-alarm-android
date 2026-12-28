@@ -238,7 +238,9 @@ public final class FarmActivity extends Activity {
 		boolean on = (windowOnTop() || ("plist list map pedit split stats plot farm3".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1) && !keys;
 		fab.setVisibility(on ? View.VISIBLE : View.GONE);
 		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
-		fab.setTranslationY(-root.getPaddingBottom());
+		// v3.023.03: on the Today page upright, above its row of tabs (it covered "History")
+		int over = screen.equals("farm3") && farm3 != null && !windowOnTop() ? farm3.barRoom() : 0;
+		fab.setTranslationY(-root.getPaddingBottom() - over);
 	}
 
 	/** v3.021: the coordinates or the split window is the top thing on the screen. */
@@ -250,6 +252,8 @@ public final class FarmActivity extends Activity {
 	// --- v2.353: the help of the page shown ----------------------------------------------------------
 
 	private Tour tour;
+	/** The help opened a parcel's card: it folds it back at its end. */
+	private boolean helpOpened;
 	/** The page was laid out in the left column for the tour (a phone sideways). */
 	private boolean tourSide;
 
@@ -267,14 +271,14 @@ public final class FarmActivity extends Activity {
 			// v3.021: the windows over the screens have their own (?)
 			l.add(step(Tr.t("How you split", "Cum împarți"), PlotPage.helpSplitAreas(), "s_how"));
 			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpSplitPoints(), "s_points"));
-			l.add(step(Tr.t("Crop", "Cultura"), PlotPage.helpSplitCrops(), "s_crop"));
+			// no part has its crop boxes yet: the sketch, under which they appear
+			l.add(step(Tr.t("Crop", "Cultura"), PlotPage.helpSplitCrops(), Tour.find(root, "s_crop") != null ? "s_crop" : "s_points"));
 		} else if (this.coords != null) {
 			l.add(step(Tr.t("Coordinate system", "Sistem de coordonate"), PlotPage.helpCoords(), "c_sys"));
 			l.add(step(Tr.t("Edit the points", "Editezi punctele"), PlotPage.helpEditPoints(), "c_points"));
-			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "c_points"));
 		} else if (screen.equals("plot")) {
 			l.add(step(Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot(), "plotmode"));
-			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "plotpanel"));
+			l.add(step(Tr.t("Point here", "Punct aici"), PlotPage.helpHere(), "gps"));
 			l.add(step(Tr.t("One step back", "Înapoi un pas"), Tr.t("↶ undoes the last change. Back leaves without saving.", "↶ anulează ultima schimbare. Înapoi iese fără salvare."), "undo"));
 			l.add(step(Tr.t("Save", "Salvează"), Tr.t("One Save keeps the outline and the split together.", "O singură salvare păstrează și conturul, și împărțirea."), "plotsave"));
 			l.add(step(Tr.t("Terrain", "Terenul"), PlotPage.helpGround(), "layers"));
@@ -365,6 +369,11 @@ public final class FarmActivity extends Activity {
 		if (tourSide) helpRedraw();
 		tour = new Tour(this, root, dark, l, new Tour.Driver() {
 			public void prepare(Tour.Step s, Runnable ready) {
+				// the steps about a parcel's card: with the cards folded to names, one is opened for them
+				if (s.mark.equals("cards") && screen.equals("list") && listOpen < 0 && Parcels.all(FarmActivity.this).size() > 1) {
+					openCard(Parcels.all(FarmActivity.this).get(0).id);
+					helpOpened = true;
+				}
 				ready.run();
 			}
 
@@ -373,6 +382,8 @@ public final class FarmActivity extends Activity {
 			}
 
 			public void ended() {
+				if (helpOpened) closeCards();
+				helpOpened = false;
 				helpBack();
 			}
 		});
@@ -2409,7 +2420,9 @@ public final class FarmActivity extends Activity {
 		}
 		cardsView = strip;
 		listBox.addView(strip, at, sl);
-		Tour.mark(inner.getChildAt(0), "cards");
+		View ringed = inner.getChildAt(0);
+		for (int k = 0; names && k < all.size(); k++) if (all.get(k).id == listOpen && k < inner.getChildCount()) ringed = inner.getChildAt(k);
+		Tour.mark(ringed, "cards");
 	}
 
 	/** v3.021: a parcel folded to its name (dark: the one last chosen). */
@@ -5012,6 +5025,10 @@ public final class FarmActivity extends Activity {
 
 			public void data(Parcels.Parcel q) {
 				crops().parcelData(q, root);
+			}
+
+			public void placed() {
+				fabSync();
 			}
 
 			public void export(Parcels.Parcel q, int kind) {
