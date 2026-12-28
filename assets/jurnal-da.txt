@@ -1,5 +1,7 @@
 Nuværende version: v.3.023.03 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@map Terræn af sig selv|Markens relief hentes selv, uden knap; PDF-rapporten venter på det.
+»@help Ikoner|Hver funktion har nu sit eget ikon.
 »@help Ny hjælp|På hele skærmen, med fanen „Start her“ og knapperne „Vis mig“, der åbner gennemgangen ved det rette trin.
 »@log Varsler pr. by|Loggen viser, om byens område havde et varsel, eller om navnene ikke passer.
 »@parcel Del på hele skærmen|Vælg på langs eller tværs, antal dele og hvert areal; flyt eller skriv punkterne, og vælg afgrøden.

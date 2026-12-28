@@ -1,5 +1,7 @@
 Dabartinė versija: v.3.023.03 · 28.12.2026
 » Trumpai, ką atneša ši versija:
+»@map Reljefas savaime|Sklypo reljefas atsisiunčia pats, be mygtuko; PDF ataskaita jo palaukia.
+»@help Piktogramos|Dabar kiekviena funkcija turi savo piktogramą.
 »@help Nauja pagalba|Per visą ekraną, su kortele „Pradėkite čia“ ir mygtukais „Parodyk“, atveriančiais pamoką reikiamame žingsnyje.
 »@log Įspėjimai pagal vietoves|Žurnalas rodo, ar vietovės zonai buvo įspėjimas, ar nesutampa pavadinimai.
 »@parcel Dalijimas per visą ekraną|Pasirinkite išilgai ar skersai, dalių skaičių ir plotus; perkelkite ar įrašykite taškus ir pasirinkite pasėlį.

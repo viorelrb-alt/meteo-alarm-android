@@ -1,5 +1,7 @@
 Verżjoni attwali: v.3.023.03 · 28.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@map Terren waħdu|Ir-riljiev tar-raba’ jitniżżel waħdu, mingħajr buttuna; ir-rapport PDF jistennieh.
+»@help Ikoni|Kull funzjoni issa għandha l-ikona tagħha.
 »@help Għajnuna ġdida|Fuq l-iskrin kollu, bit-tab "Ibda minn hawn" u buttuni "Urini" li jiftħu t-tutorial fil-pass it-tajjeb.
 »@log Twissijiet skont il-belt|Ir-reġistru juri jekk iż-żona tal-belt kellhiex twissija jew jekk l-ismijiet ma jaqblux.
 »@parcel Qsim fuq l-iskrin kollu|Agħżel fit-tul jew fil-wisa’, kemm partijiet u kull erja; mexxi jew ikteb il-punti u agħżel l-uċuħ.

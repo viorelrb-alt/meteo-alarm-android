@@ -1,5 +1,7 @@
 Versión actual: v.3.023.03 · 28.12.2026
 » En resumen, lo que trae esta versión:
+»@map Terreno automático|El relieve de la parcela se descarga solo, sin botón; el informe PDF lo espera.
+»@help Iconos|Cada función tiene ahora su propio icono.
 »@help Nueva ayuda|A pantalla completa, con la pestaña «Empieza aquí» y botones «Muéstrame» que abren el tutorial en el paso justo.
 »@log Avisos por localidad|El registro muestra si la zona de la localidad tenía un aviso o si los nombres no coinciden.
 »@parcel Dividir a pantalla completa|Elija a lo largo o a lo ancho, cuántas partes y cada superficie; mueva o escriba los puntos y elija el cultivo.

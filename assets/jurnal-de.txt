@@ -1,5 +1,7 @@
 Aktuelle Version: v.3.023.03 · 28.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@map Gelände von selbst|Das Relief der Parzelle lädt sich selbst, ohne Taste; der PDF-Bericht wartet darauf.
+»@help Symbole|Jede Funktion hat jetzt ihr eigenes Symbol.
 »@help Neue Hilfe|Über den ganzen Bildschirm, mit dem Reiter „Start“ und Tasten „Zeig es mir“, die das Tutorial am richtigen Schritt öffnen.
 »@log Warnungen je Ort|Das Protokoll zeigt, ob das Gebiet eines Ortes eine Warnung hatte oder die Namen nicht passen.
 »@parcel Teilen auf dem ganzen Bildschirm|Längs oder quer, Zahl der Teile und jede Fläche wählen; Punkte verschieben oder eintippen und die Kultur wählen.

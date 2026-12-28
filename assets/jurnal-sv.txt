@@ -1,5 +1,7 @@
 Nuvarande version: v.3.023.03 · 28.12.2026
 » Kort sagt, vad den här versionen ger:
+»@map Terräng av sig själv|Skiftets relief hämtas av sig själv, utan knapp; PDF-rapporten väntar på den.
+»@help Ikoner|Varje funktion har nu sin egen ikon.
 »@help Ny hjälp|På hela skärmen, med fliken ”Börja här” och knappar ”Visa mig” som öppnar genomgången vid rätt steg.
 »@log Varningar per ort|Loggen visar om ortens område hade en varning eller om namnen inte stämmer.
 »@parcel Dela på hela skärmen|Välj längd eller bredd, antal delar och varje areal; flytta eller skriv punkterna och välj gröda.

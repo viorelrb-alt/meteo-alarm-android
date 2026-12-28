@@ -1,5 +1,7 @@
 Versione attuale: v.3.023.03 · 28.12.2026
 » In breve, cosa porta questa versione:
+»@map Terreno automatico|Il rilievo della parcella si scarica da solo, senza pulsanti; il rapporto PDF lo aspetta.
+»@help Icone|Ora ogni funzione ha la sua icona.
 »@help Nuovo aiuto|A schermo intero, con la scheda «Inizia qui» e pulsanti «Mostrami» che aprono il tutorial al passo giusto.
 »@log Allerte per località|Il registro mostra se la zona della località aveva un'allerta o se i nomi non corrispondono.
 »@parcel Divisione a schermo intero|Scegli per lungo o per largo, quante parti e ogni superficie; sposta o scrivi i punti e scegli la coltura.

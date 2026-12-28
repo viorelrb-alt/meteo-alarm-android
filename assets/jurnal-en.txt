@@ -1,5 +1,7 @@
 Current version: v.3.023.03 · 28.12.2026
 » In short, what this version brings:
+»@map Terrain by itself|The parcel's relief downloads by itself, with no button; the PDF report waits for it.
+»@help Icons|Each function now has its own icon.
 »@help New Help|A full screen, with a “Start here” tab and “Show me” buttons that open the tutorial at the right step.
 »@log Warnings per town|The log shows whether the town's area had a warning or the names do not match.
 »@parcel Split on the whole screen|Choose lengthwise or widthwise, how many parts and each area; move or type the points and choose the crop.

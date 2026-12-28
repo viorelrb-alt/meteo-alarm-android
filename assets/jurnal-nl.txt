@@ -1,5 +1,7 @@
 Huidige versie: v.3.023.03 · 28.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@map Terrein vanzelf|Het reliëf van het perceel wordt vanzelf gedownload, zonder knop; het PDF-rapport wacht erop.
+»@help Pictogrammen|Elke functie heeft nu een eigen pictogram.
 »@help Nieuwe Help|Op het hele scherm, met het tabblad "Begin hier" en knoppen "Laat zien" die de rondleiding bij de juiste stap openen.
 »@log Waarschuwingen per plaats|Het logboek toont of het gebied van een plaats een waarschuwing had of dat de namen niet kloppen.
 »@parcel Splitsen op het hele scherm|Kies lengte of breedte, het aantal delen en elke oppervlakte; verschuif of typ de punten en kies het gewas.
