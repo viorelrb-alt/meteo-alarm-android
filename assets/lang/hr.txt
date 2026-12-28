@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Svi zapisi
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Očekivani dan žetve i od čega se sastoji; prinos u dobroj godini iz Podataka parcele. Prognoza prinosa kao raspon dolazi u kasnijoj fazi.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Sezone parcele, njihova usporedba, svi zapisi i izvozi.
 in the next 24 h	u sljedeća 24 h
+GPS: decimal degrees	GPS: decimalni stupnjevi
+GPS: degrees, minutes, seconds	GPS: stupnjevi, minute, sekunde
+metres	metri
+feet	stope
+X (north), %s	X (sjever), %s
+Y (east), %s	Y (istok), %s
+E (east), %s	E (istok), %s
+N (north), %s	N (sjever), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	GPS pogreška ovog telefona: u prosjeku ±%s m. Za veću preciznost mjerite stručnom opremom i upišite koordinate.
+Coordinate system	Koordinatni sustav
+no error	bez pogreške
+Stereo 70 converted with the official RomGEO data.	Stereo 70 pretvoren službenim podacima RomGEO.
+Precision of the conversion from %1: about %2 m.	Preciznost pretvorbe iz %1: oko %2 m.
+Export CSV	Izvezi CSV
+Export KML	Izvezi KML
+proposed for the parcel's country	predloženo prema državi parcele
+metres, by zones	metri, po zonama
+Another national system…	Drugi nacionalni sustav…
+by country	po državi
+Edit the points	Uredi točke
+Point	Točka
+At most %s points.	Najviše %s točaka.
+delete	obriši
+Delete point %s	Obriši točku %s
+At least %s points.	Najmanje %s točke.
+Point %s: check the figures.	Točka %s: provjerite brojke.
+Point %s: the two numbers look swapped. Tap to swap them.	Točka %s: dva broja izgledaju zamijenjena. Dodirnite za zamjenu.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Točka %1 pada %2 km od parcele. Provjerite brojke i sustav.
+Area from the points: %1 (was %2)	Površina iz točaka: %1 (bilo %2)
+GPS error (m)	GPS pogreška (m)
+Point here	Točka ovdje
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	S dvije ili više parcela kartice su složene u pomični niz naziva: dodirnite naziv za otvaranje kartice, dodirnite kartu za sklapanje. Oko otvara glavni zaslon parcele; dodir drugdje na kartici približava parcelu.
+It could not be saved.	Spremanje nije uspjelo.
+Open the card	Otvori karticu
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	U Fermier 3.0 olovka otvara parcelu na karti. Obris: povucite kut, + na stranici dodaje novi, dugi pritisak ga briše, „Nađi rubove“ čita ih sa satelita, „Koordinate“ otvaraju točke u prozoru. Podijeli otvara prozor: odaberite po duljini ili širini i broj dijelova, upišite svaku površinu (zadnji dobiva ostatak), dodirnite dio za pomicanje ili upis točaka, zatim sadašnju i sljedeću kulturu. Spremi čuva oboje; kod obrisa ↶ poništava korak.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Na polju: gumb mete pokazuje gdje ste i GPS pogrešku. Dođite do kuta i pritisnite „Točka ovdje“; najprije dodirnite kut da ga premjestite tamo. Pogreška ostaje uz svaku točku; prosjek je dolje. Za veću preciznost mjerite stručnom opremom i upišite koordinate.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Koordinate“ na kartici odabrane parcele otvaraju prozor s točkama: odaberite sustav (države, GPS stupnjeve ili UTM), izvezite kao CSV (Excel) ili KML (Google Earth) ili ih uredite.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	U okviru slojeva Teren ide preko satelita ili karte: zeleno je niže, narančasto više, bijele crte spajaju jednake visine, strelice pokazuju nizbrdo, a šrafirana mjesta mogu zadržati vodu (dodirnite upozorenje). Legenda to objašnjava; na karti parcela to je obojena crta koja se otvara dodirom. Reljef se preuzima sam; na stranici parcele „Teren“ pokazuje istu sliku i preuzima je ručno.
+Allow the location to use “Point here”.	Dopustite lokaciju za „Točka ovdje“.
+Waiting for the GPS… Keep the location on, under open sky.	Čeka se GPS… Neka lokacija bude uključena, pod otvorenim nebom.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Slaba preciznost: ±%s m. Stanite na trenutak, pod otvorenim nebom.
+Corner %1 chosen. GPS precision: ±%2 m.	Odabran kut %1. GPS preciznost: ±%2 m.
+You are here. GPS precision: ±%s m.	Ovdje ste. GPS preciznost: ±%s m.
+Point here (corner %s)	Točka ovdje (kut %s)
+Drop the choice	Poništi odabir
+Walk to the field's corner, then press. ↶ takes it back.	Dođite do kuta polja i pritisnite. ↶ poništava.
+At each corner press “Point here”. To correct a corner, tap it first.	U svakom kutu pritisnite „Točka ovdje“. Za ispravak kuta najprije ga dodirnite.
+At most 7 points. Tap a corner to move it here.	Najviše 7 točaka. Dodirnite kut da ga premjestite ovamo.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Postavljen kut %1. Pogreška u trenutku pritiska: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Dio %1: točke %2 izlaze izvan parcele. 
+Part %2 goes over part %1. 	Dio %2 prelazi preko dijela %1. 
+Split the parcel	Podijeli parcelu
+Lengthwise	Po duljini
+Widthwise	Po širini
+%s parts	%s dijelova
+How you split	Kako dijeliti
+In how many parts	Na koliko dijelova
+Other number	Drugi broj
+Split the whole parcel	Podijeli cijelu parcelu
+Part %s	Dio %s
+the rest, worked out	ostatak, izračunat
+Part %s, hectares	Dio %s, hektari
+points	točke
+Number of parts (2 to %s)	Broj dijelova (od 2 do %s)
+Part %1 can have at most %2.	Dio %1 može imati najviše %2.
+The area is used up. You cannot define part %s any more.	Površina je potrošena. Dio %s više se ne može odrediti.
+Split in %s	Podijeli na %s
+Make %s smaller	Smanji %s
+Only %1 left for %2. You can go on.	Ostaje samo %1 za %2. Možete nastaviti.
+%1 left for %2.	Ostaje %1 za %2.
+Part %1 will have %2, much more than the others.	Dio %1 imat će %2, mnogo više od ostalih.
+Tap a part to move its points or type the coordinates.	Dodirnite dio za pomicanje točaka ili upis koordinata.
+ %1, the neighbour, takes the difference: %2.	 %1, susjed, preuzima razliku: %2.
+all parts	svi dijelovi
+Take the shared points	Preuzmi zajedničke točke
+Press + Point for each point of the part, or take the shared points.	Pritisnite + Točka za svaku točku dijela ili preuzmite zajedničke točke.
+GPS precision: ±%s m. Choose a point of the part.	GPS preciznost: ±%s m. Odaberite točku dijela.
+Point here (point %s)	Točka ovdje (točka %s)
+Point here (new)	Točka ovdje (nova)
+One part is left: on Save it takes the whole parcel.	Ostaje jedan dio: pri spremanju dobiva cijelu parcelu.
+Split again	Podijeli ponovno
+Delete part %s	Obriši dio %s
+Next crop · part 	Sljedeća kultura · dio 
+Part %1 deleted. %2 are free. Split them again.	Dio %1 obrisan. %2 je slobodno. Podijelite ih ponovno.
+Delete part %s?	Obrisati dio %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Ima kulturu. Njezina povijest ostaje uz cijelu parcelu. Njegovih %s vraća se u ostatak.
+Sketch of the parcel with its parts	Skica parcele s dijelovima
+free	slobodno
+Fold	Sklopi
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Odaberite po duljini ili širini i broj dijelova, zatim upišite svaku površinu u hektarima. Skica se mijenja nakon svake brojke, a zadnji dio dobiva ostatak. Upozorit ćemo vas kad ostaje premalo ili previše i zaustaviti kad se površina potroši.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Dodirnite dio da ga precizirate: povlačite točke prstom ili upišite koordinate. + Točka dodaje novu, „Preuzmi zajedničke točke“ kopira susjedove, „Točka ovdje“ postavlja točku gdje stojite. Crvena točka je izvan parcele ili preko drugog dijela i ne može se spremiti.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Ispod skice za svaki dio odaberite sadašnju i sljedeću kulturu. Dio se može obrisati: oslobođenu površinu ili cijelu parcelu dijelite ponovno; povijest ostaje uz parcelu. Spremi čuva podjelu.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Uredi točke: upišite brojke svakog kuta, dodajte ili obrišite točku. Upozorit ćemo vas ako dva broja izgledaju zamijenjena ili točka pada daleko od parcele. Spremi ondje postavlja obris.
+Stereo 70 coordinates: the official grid, used unchanged.	Koordinate Stereo 70: službena mreža, korištena bez izmjena.

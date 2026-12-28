@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Ir-reġist
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Il-jum tal-ħsad mistenni u minn xiex jinħadem; ir-rendiment f'sena tajba mid-Dejta tal-appezzament. Previżjoni tar-rendiment bħala firxa tiġi f'fażi aktar tard.
 The seasons of the parcel, the comparison between them, all the records and the exports.	L-istaġuni tal-appezzament, it-tqabbil tagħhom, ir-reġistri kollha u l-esportazzjonijiet.
 in the next 24 h	fl-24 siegħa li ġejjin
+GPS: decimal degrees	GPS: gradi deċimali
+GPS: degrees, minutes, seconds	GPS: gradi, minuti, sekondi
+metres	metri
+feet	piedi
+X (north), %s	X (tramuntana), %s
+Y (east), %s	Y (lvant), %s
+E (east), %s	E (lvant), %s
+N (north), %s	N (tramuntana), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Żball GPS ta’ dan it-telefon: medja ta’ ±%s m. Għal aktar preċiżjoni, kejjel b’tagħmir speċjalizzat u ikteb il-koordinati.
+Coordinate system	Sistema ta’ koordinati
+no error	bla żball
+Stereo 70 converted with the official RomGEO data.	Stereo 70 ikkonvertit bid-dejta uffiċjali RomGEO.
+Precision of the conversion from %1: about %2 m.	Preċiżjoni tal-konverżjoni minn %1: madwar %2 m.
+Export CSV	Esporta CSV
+Export KML	Esporta KML
+proposed for the parcel's country	propost skont il-pajjiż tar-raba’
+metres, by zones	metri, skont iż-żoni
+Another national system…	Sistema nazzjonali oħra…
+by country	skont il-pajjiż
+Edit the points	Editja l-punti
+Point	Punt
+At most %s points.	Mhux aktar minn %s punti.
+delete	ħassar
+Delete point %s	Ħassar il-punt %s
+At least %s points.	Mill-inqas %s punti.
+Point %s: check the figures.	Punt %s: iċċekkja ċ-ċifri.
+Point %s: the two numbers look swapped. Tap to swap them.	Punt %s: iż-żewġ numri jidhru maqlubin. Agħfas biex taqlibhom.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Il-punt %1 jaqa’ %2 km mir-raba’. Iċċekkja ċ-ċifri u s-sistema.
+Area from the points: %1 (was %2)	Erja mill-punti: %1 (kienet %2)
+GPS error (m)	Żball GPS (m)
+Point here	Punt hawn
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	B’żewġ biċċiet raba’ jew aktar, il-karti jintwew f’ringiela mexjin ta’ ismijiet: agħfas isem biex tiftaħ il-karta, agħfas il-mappa biex tingħalaq. L-għajn tiftaħ l-iskrin ewlieni tar-raba’; għafsa band’oħra fuq il-karta tkabbar ir-raba’.
+It could not be saved.	Ma setax jiġi ssejvjat.
+Open the card	Iftaħ il-karta
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	F’Fermier 3.0 il-lapes jiftaħ ir-raba’ fuq il-mappa. Kontorn: iġbed kantuniera, + fuq naħa żżid waħda, għafsa twila tħassarha, “Sib it-truf” taqrahom mis-satellita, “Koordinati” tiftaħ il-punti f’tieqa. Aqsam tiftaħ tieqa: agħżel fit-tul jew fil-wisa’ u kemm partijiet, ikteb kull erja (l-aħħar waħda tieħu l-bqija), agħfas parti biex tmexxi jew tikteb punti, imbagħad l-uċuħ ta’ issa u li jmiss. Issejvja żżomm it-tnejn; fil-kontorn ↶ jannulla pass.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Fil-għalqa: il-buttuna tal-mira turi fejn int u l-iżball GPS. Mur f’kantuniera u agħfas “Punt hawn”; l-ewwel agħfas kantuniera biex tmexxiha hemm. L-iżball jibqa’ ħdejn kull punt; il-medja tinsab isfel. Għal aktar preċiżjoni, kejjel b’tagħmir speċjalizzat u ikteb il-koordinati.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	“Koordinati”, fil-karta tar-raba’ magħżul, tiftaħ tieqa bil-punti: agħżel is-sistema (tal-pajjiż, gradi GPS jew UTM), esporta bħala CSV (Excel) jew KML (Google Earth), jew editjahom.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Fil-kaxxa tas-saffi, it-Terren imur fuq is-satellita jew il-mappa: aħdar aktar baxx, oranġjo aktar għoli, il-linji bojod jgħaqqdu għoli ugwali, il-vleġeġ juru n-niżla u l-postijiet imrammġin jistgħu jżommu l-ilma (agħfas it-twissija). Il-leġġenda tispjegahom; fuq il-mappa tar-raba’ hija linja kkulurita li tinfetaħ b’għafsa. Ir-riljiev jitniżżel waħdu; fil-paġna tar-raba’, “Terren” juri l-istess stampa u jniżżilha bl-idejn.
+Allow the location to use “Point here”.	Ippermetti l-post biex tuża “Punt hawn”.
+Waiting for the GPS… Keep the location on, under open sky.	Nistennew il-GPS… Ħalli l-post mixgħul, taħt sema miftuħ.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Preċiżjoni dgħajfa: ±%s m. Ieqaf mument, taħt sema miftuħ.
+Corner %1 chosen. GPS precision: ±%2 m.	Kantuniera %1 magħżula. Preċiżjoni GPS: ±%2 m.
+You are here. GPS precision: ±%s m.	Qiegħed hawn. Preċiżjoni GPS: ±%s m.
+Point here (corner %s)	Punt hawn (kantuniera %s)
+Drop the choice	Neħħi l-għażla
+Walk to the field's corner, then press. ↶ takes it back.	Mur fil-kantuniera tal-għalqa u agħfas. ↶ jannulla.
+At each corner press “Point here”. To correct a corner, tap it first.	F’kull kantuniera agħfas “Punt hawn”. Biex tikkoreġi kantuniera, l-ewwel agħfasha.
+At most 7 points. Tap a corner to move it here.	Mhux aktar minn 7 punti. Agħfas kantuniera biex iġġibha hawn.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Kantuniera %1 tqiegħdet. Żball fil-ħin tal-għafsa: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Parti %1: il-punti %2 joħorġu barra r-raba’. 
+Part %2 goes over part %1. 	Il-parti %2 titla’ fuq il-parti %1. 
+Split the parcel	Aqsam ir-raba’
+Lengthwise	Fit-tul
+Widthwise	Fil-wisa’
+%s parts	%s partijiet
+How you split	Kif taqsam
+In how many parts	F’kemm partijiet
+Other number	Numru ieħor
+Split the whole parcel	Aqsam ir-raba’ kollu
+Part %s	Parti %s
+the rest, worked out	il-bqija, ikkalkulata
+Part %s, hectares	Parti %s, ettari
+points	punti
+Number of parts (2 to %s)	Numru ta’ partijiet (2 sa %s)
+Part %1 can have at most %2.	Il-parti %1 ma tistax tkun aktar minn %2.
+The area is used up. You cannot define part %s any more.	L-erja spiċċat. Ma tistax tiddefinixxi aktar il-parti %s.
+Split in %s	Aqsam f’%s
+Make %s smaller	Ċekken %s
+Only %1 left for %2. You can go on.	Fadal biss %1 għal %2. Tista’ tkompli.
+%1 left for %2.	Fadal %1 għal %2.
+Part %1 will have %2, much more than the others.	Il-parti %1 se jkollha %2, ħafna aktar mill-oħrajn.
+Tap a part to move its points or type the coordinates.	Agħfas parti biex tmexxi l-punti jew tikteb il-koordinati.
+ %1, the neighbour, takes the difference: %2.	 %1, il-ġara, tieħu d-differenza: %2.
+all parts	il-partijiet kollha
+Take the shared points	Ħu l-punti komuni
+Press + Point for each point of the part, or take the shared points.	Agħfas + Punt għal kull punt tal-parti, jew ħu l-punti komuni.
+GPS precision: ±%s m. Choose a point of the part.	Preċiżjoni GPS: ±%s m. Agħżel punt tal-parti.
+Point here (point %s)	Punt hawn (punt %s)
+Point here (new)	Punt hawn (ġdid)
+One part is left: on Save it takes the whole parcel.	Fadal parti waħda: meta tissejvja tieħu r-raba’ kollu.
+Split again	Erġa’ aqsam
+Delete part %s	Ħassar il-parti %s
+Next crop · part 	Uċuħ li jmiss · parti 
+Part %1 deleted. %2 are free. Split them again.	Il-parti %1 tħassret. %2 huma ħielsa. Erġa’ aqsamhom.
+Delete part %s?	Tħassar il-parti %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Fiha uċuħ tar-raba’. L-istorja tagħhom tibqa’ mar-raba’ kollu. %s tagħha jerġgħu lura għall-bqija.
+Sketch of the parcel with its parts	Skeċċ tar-raba’ bil-partijiet tiegħu
+free	ħieles
+Fold	Itwi
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Agħżel fit-tul jew fil-wisa’ u f’kemm partijiet, imbagħad ikteb kull erja f’ettari. L-iskeċċ jinbidel wara kull ċifra u l-aħħar parti tieħu l-bqija. Tiġi mwissi meta jibqa’ wisq ftit jew wisq, u mwaqqaf meta l-erja tispiċċa.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Agħfas parti biex tagħmilha eżatta: iġbed il-punti b’subgħajk jew ikteb il-koordinati. + Punt iżid wieħed, “Ħu l-punti komuni” jikkopja tal-ġara, “Punt hawn” ipoġġi wieħed fejn qiegħed. Punt aħmar jinsab barra r-raba’ jew fuq parti oħra u ma jistax jiġi ssejvjat.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Taħt l-iskeċċ, agħżel għal kull parti l-uċuħ ta’ issa u li jmiss. Parti tista’ titħassar: terġa’ taqsam l-erja meħlusa jew ir-raba’ kollu; l-istorja tibqa’ mar-raba’. Issejvja żżomm il-qsim.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Editja l-punti: ikteb iċ-ċifri ta’ kull kantuniera, żid jew ħassar punt. Tiġi mwissi jekk iż-żewġ numri jidhru maqlubin jew punt jaqa’ ’l bogħod mir-raba’. Issejvja tpoġġi l-kontorn hemm.
+Stereo 70 coordinates: the official grid, used unchanged.	Koordinati Stereo 70: il-grilja uffiċjali, użata bla bidliet.

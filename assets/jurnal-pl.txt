@@ -1,5 +1,9 @@
-Obecna wersja: v.3.020.01 · 28.12.2026
+Obecna wersja: v.3.021 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Podział na całym ekranie|Wybierz wzdłuż lub w poprzek, liczbę części i powierzchnie; przesuń lub wpisz punkty i wybierz uprawę.
+»@map Współrzędne|Odczyt, edycja i eksport (CSV, KML) w układzie kraju; w Rumunii Stereo 70 z danymi RomGEO.
+»@map Punkt tutaj|W polu róg trafia tam, gdzie stoisz, z błędem GPS obok.
+»@parcel Zwinięte karty|Nazwy działek są w przesuwającym się rzędzie; legenda terenu to kolorowa linia.
 »@parcel Fermier 3.0, faza 2|Nowa strona z czterema kartami: Dziś, Dziennik, Produkcja, Historia. Opryski, siew i zbiór notuje się w 2-3 dotknięciach, z Cofnij po zapisie.
 »@parcel PDF z terenem|PDF działki ma u góry sekcję „Teren działki”: rzeźbę w kolorze, północ, skalę i liczby.
 »@parcel Przyciski mapy|Skala i legenda terenu są w prawym górnym rogu; Współrzędne otwierają narożniki.

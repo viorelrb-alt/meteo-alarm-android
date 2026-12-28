@@ -1,5 +1,9 @@
-Versão atual: v.3.020.01 · 28.12.2026
+Versão atual: v.3.021 · 28.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Dividir em ecrã inteiro|Escolha ao comprido ou à largura, quantas partes e cada área; mova ou escreva os pontos e escolha a cultura.
+»@map Coordenadas|Lêem-se, editam-se e exportam-se (CSV, KML) no sistema do país; na Roménia, Stereo 70 com dados RomGEO.
+»@map Ponto aqui|No campo, o canto fica onde está, com o erro de GPS ao lado.
+»@parcel Fichas recolhidas|Os nomes das parcelas estão numa fila móvel; a legenda do terreno é uma linha colorida.
 »@parcel Fermier 3.0, fase 2|Página nova com quatro separadores: Hoje, Diário, Produção, Histórico. Pulverizar, semear e colher anotam-se em 2-3 toques, com Anular depois de guardar.
 »@parcel PDF com o terreno|O PDF da parcela tem no topo a secção «Terreno da parcela»: relevo a cores, norte, escala e números.
 »@parcel Botões do mapa|A escala e a legenda do terreno estão em cima à direita; Coordenadas abre os cantos.

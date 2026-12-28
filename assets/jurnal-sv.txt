@@ -1,5 +1,9 @@
-Nuvarande version: v.3.020.01 · 28.12.2026
+Nuvarande version: v.3.021 · 28.12.2026
 » Kort sagt, vad den här versionen ger:
+»@parcel Dela på hela skärmen|Välj längd eller bredd, antal delar och varje areal; flytta eller skriv punkterna och välj gröda.
+»@map Koordinater|Läs, redigera och exportera (CSV, KML) i landets system; i Rumänien Stereo 70 med RomGEO-data.
+»@map Punkt här|I fält hamnar hörnet där du står, med GPS-felet bredvid.
+»@parcel Hopfällda kort|Skiftenas namn står i en rullande rad; terrängens teckenförklaring är en färgad linje.
 »@parcel Fermier 3.0, fas 2|Ny sida med fyra flikar: Idag, Journal, Produktion, Historik. Besprutning, sådd och skörd noteras med 2-3 tryck, med Ångra efter sparande.
 »@parcel PDF med terräng|Skiftets PDF har överst avsnittet ”Skiftets terräng”: relief i färg, norr, skala och siffror.
 »@parcel Kartknappar|Skalan och terrängförklaringen finns uppe till höger; Koordinater öppnar hörnen.

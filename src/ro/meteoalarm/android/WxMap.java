@@ -41,6 +41,7 @@ final class WxMap {
 	float[] leg;
 	/** v2.280 (Viorel 01.12): a split parcel's lines and its subparcels' colours (null: not split). */
 	java.util.List<double[]> cuts;
+	java.util.List<double[]> parts;
 	int[] cols;
 	private String splitSig = "";
 	/** v2.280 (Viorel 01.12): the map's look (MapView.setStyle: 0 map, 1 satellite). */
@@ -113,6 +114,7 @@ final class WxMap {
 		}
 		StringBuilder sig = new StringBuilder();
 		if (cuts != null) for (double[] c : cuts) sig.append(java.util.Arrays.toString(c));
+		if (parts != null) for (double[] c : parts) sig.append(java.util.Arrays.toString(c));
 		if (cols != null) sig.append(java.util.Arrays.toString(cols));
 		if (!sig.toString().equals(splitSig)) {
 			splitSig = sig.toString();
@@ -127,6 +129,7 @@ final class WxMap {
 				MapView.Pin pin = new MapView.Pin(-1, la, lo, "");
 				pin.poly = poly;
 				pin.cuts = cuts;
+				pin.parts = parts;
 				pin.cols = cols;
 				java.util.List<MapView.Pin> ps = new java.util.ArrayList<MapView.Pin>();
 				ps.add(pin);

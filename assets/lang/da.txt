@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Alle regis
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Den forventede høstdag og hvad den bygger på; udbyttet i et godt år fra Markens data. Et udbytteoverslag som interval kommer i en senere fase.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Markens sæsoner, sammenligningen mellem dem, alle registreringer og eksporterne.
 in the next 24 h	inden for de næste 24 t
+GPS: decimal degrees	GPS: decimalgrader
+GPS: degrees, minutes, seconds	GPS: grader, minutter, sekunder
+metres	meter
+feet	fod
+X (north), %s	X (nord), %s
+Y (east), %s	Y (øst), %s
+E (east), %s	E (øst), %s
+N (north), %s	N (nord), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Telefonens GPS-fejl: i gennemsnit ±%s m. For større præcision, mål med specialudstyr og skriv koordinaterne.
+Coordinate system	Koordinatsystem
+no error	uden fejl
+Stereo 70 converted with the official RomGEO data.	Stereo 70 omregnet med de officielle RomGEO-data.
+Precision of the conversion from %1: about %2 m.	Omregningens præcision fra %1: omkring %2 m.
+Export CSV	Eksportér CSV
+Export KML	Eksportér KML
+proposed for the parcel's country	foreslået efter markens land
+metres, by zones	meter, i zoner
+Another national system…	Andet nationalt system…
+by country	efter land
+Edit the points	Redigér punkterne
+Point	Punkt
+At most %s points.	Højst %s punkter.
+delete	slet
+Delete point %s	Slet punkt %s
+At least %s points.	Mindst %s punkter.
+Point %s: check the figures.	Punkt %s: tjek tallene.
+Point %s: the two numbers look swapped. Tap to swap them.	Punkt %s: de to tal ser ombyttede ud. Tryk for at bytte dem.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Punkt %1 falder %2 km fra marken. Tjek tallene og systemet.
+Area from the points: %1 (was %2)	Areal ud fra punkterne: %1 (var %2)
+GPS error (m)	GPS-fejl (m)
+Point here	Punkt her
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Med to marker eller flere er kortene foldet til en rullende række af navne: tryk på et navn for at åbne kortet, tryk på landkortet for at folde det. Øjet åbner markens hovedskærm; et tryk andetsteds på kortet zoomer ind på marken.
+It could not be saved.	Kunne ikke gemmes.
+Open the card	Åbn kortet
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	I Fermier 3.0 åbner blyanten marken på kortet. Omrids: træk et hjørne, + på en side tilføjer et, langt tryk sletter det, »Find kanterne« læser dem fra satellitten, »Koordinater« åbner punkterne i et vindue. Del åbner et vindue: vælg på langs eller på tværs og hvor mange dele, skriv hvert areal (den sidste får resten), tryk på en del for at flytte eller skrive punkter, derefter afgrøden nu og den næste. Gem bevarer begge; på omridset fortryder ↶ et trin.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	I marken: målknappen viser, hvor du er, og GPS-fejlen. Gå til et hjørne og tryk »Punkt her«; tryk først på et hjørne for at flytte det dertil. Fejlen står ved hvert punkt; gennemsnittet står nederst. For større præcision, mål med specialudstyr og skriv koordinaterne.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	»Koordinater« på den valgte marks kort åbner et vindue med punkterne: vælg system (landets, GPS-grader eller UTM), eksportér som CSV (Excel) eller KML (Google Earth) eller redigér dem.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	I lagboksen lægges Terræn oven på satellit eller kort: grønt er lavere, orange højere, hvide linjer forbinder samme højde, pile peger nedad, og skraverede steder kan holde vand (tryk på advarslen). Signaturforklaringen forklarer; på markkortet er den en farvet linje, der åbner ved et tryk. Reliefet hentes selv; på markens side viser »Terræn« samme billede og henter det manuelt.
+Allow the location to use “Point here”.	Tillad placering for at bruge »Punkt her«.
+Waiting for the GPS… Keep the location on, under open sky.	Venter på GPS… Hold placering tændt, under åben himmel.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Svag præcision: ±%s m. Stå stille et øjeblik, under åben himmel.
+Corner %1 chosen. GPS precision: ±%2 m.	Hjørne %1 valgt. GPS-præcision: ±%2 m.
+You are here. GPS precision: ±%s m.	Du er her. GPS-præcision: ±%s m.
+Point here (corner %s)	Punkt her (hjørne %s)
+Drop the choice	Fjern valget
+Walk to the field's corner, then press. ↶ takes it back.	Gå til markens hjørne og tryk. ↶ fortryder.
+At each corner press “Point here”. To correct a corner, tap it first.	Tryk »Punkt her« ved hvert hjørne. For at rette et hjørne, tryk først på det.
+At most 7 points. Tap a corner to move it here.	Højst 7 punkter. Tryk på et hjørne for at flytte det hertil.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Hjørne %1 sat. Fejl i trykøjeblikket: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Del %1: punkterne %2 går uden for marken. 
+Part %2 goes over part %1. 	Del %2 går ind over del %1. 
+Split the parcel	Del marken
+Lengthwise	På langs
+Widthwise	På tværs
+%s parts	%s dele
+How you split	Hvordan der deles
+In how many parts	I hvor mange dele
+Other number	Andet antal
+Split the whole parcel	Del hele marken
+Part %s	Del %s
+the rest, worked out	resten, beregnet
+Part %s, hectares	Del %s, hektar
+points	punkter
+Number of parts (2 to %s)	Antal dele (2 til %s)
+Part %1 can have at most %2.	Del %1 kan højst have %2.
+The area is used up. You cannot define part %s any more.	Arealet er brugt op. Du kan ikke længere angive del %s.
+Split in %s	Del i %s
+Make %s smaller	Gør %s mindre
+Only %1 left for %2. You can go on.	Kun %1 tilbage til %2. Du kan fortsætte.
+%1 left for %2.	%1 tilbage til %2.
+Part %1 will have %2, much more than the others.	Del %1 får %2, meget mere end de andre.
+Tap a part to move its points or type the coordinates.	Tryk på en del for at flytte punkter eller skrive koordinater.
+ %1, the neighbour, takes the difference: %2.	 %1, naboen, tager forskellen: %2.
+all parts	alle dele
+Take the shared points	Tag de fælles punkter
+Press + Point for each point of the part, or take the shared points.	Tryk + Punkt for hvert punkt i delen, eller tag de fælles punkter.
+GPS precision: ±%s m. Choose a point of the part.	GPS-præcision: ±%s m. Vælg et punkt i delen.
+Point here (point %s)	Punkt her (punkt %s)
+Point here (new)	Punkt her (nyt)
+One part is left: on Save it takes the whole parcel.	Én del er tilbage: når der gemmes, får den hele marken.
+Split again	Del igen
+Delete part %s	Slet del %s
+Next crop · part 	Næste afgrøde · del 
+Part %1 deleted. %2 are free. Split them again.	Del %1 slettet. %2 er ledige. Del dem igen.
+Delete part %s?	Slet del %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Den har en afgrøde. Dens historik bliver hos hele marken. Dens %s går tilbage til resten.
+Sketch of the parcel with its parts	Skitse af marken med dens dele
+free	ledigt
+Fold	Fold sammen
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Vælg på langs eller på tværs og hvor mange dele, og skriv hvert areal i hektar. Skitsen ændres efter hvert tal, og den sidste del får resten. Du advares, når der bliver for lidt eller for meget tilbage, og stoppes, når arealet er brugt op.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Tryk på en del for at gøre den nøjagtig: træk punkterne med fingeren eller skriv koordinaterne. + Punkt tilføjer et, »Tag de fælles punkter« kopierer naboens, »Punkt her« sætter et, hvor du står. Et rødt punkt ligger uden for marken eller over en anden del og kan ikke gemmes.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Under skitsen vælger du for hver del afgrøden nu og den næste. En del kan slettes: du deler det frigjorte areal eller hele marken igen; historikken bliver hos marken. Gem bevarer delingen.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Redigér punkterne: skriv tallene for hvert hjørne, tilføj eller slet et punkt. Du advares, hvis tallene ser ombyttede ud, eller et punkt falder langt fra marken. Gem lægger omridset der.
+Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70-koordinater: det officielle net, brugt uændret.

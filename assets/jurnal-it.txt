@@ -1,5 +1,9 @@
-Versione attuale: v.3.020.01 · 28.12.2026
+Versione attuale: v.3.021 · 28.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Divisione a schermo intero|Scegli per lungo o per largo, quante parti e ogni superficie; sposta o scrivi i punti e scegli la coltura.
+»@map Coordinate|Si leggono, modificano ed esportano (CSV, KML) nel sistema del paese; in Romania Stereo 70 con i dati RomGEO.
+»@map Punto qui|In campo l'angolo va dove sei, con l'errore GPS accanto.
+»@parcel Schede piegate|I nomi delle particelle stanno in una fila mobile; la legenda del terreno è una linea colorata.
 »@parcel Fermier 3.0, fase 2|Nuova pagina con quattro schede: Oggi, Diario, Produzione, Storico. Trattare, seminare e raccogliere si annotano in 2-3 tocchi, con Annulla dopo il salvataggio.
 »@parcel PDF con il terreno|Il PDF dell'appezzamento ha in alto la sezione «Terreno dell'appezzamento»: rilievo a colori, nord, scala e cifre.
 »@parcel Pulsanti della mappa|Scala e legenda del terreno sono in alto a destra; Coordinate apre gli angoli.

@@ -1,5 +1,9 @@
-Nuværende version: v.3.020.01 · 28.12.2026
+Nuværende version: v.3.021 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Del på hele skærmen|Vælg på langs eller tværs, antal dele og hvert areal; flyt eller skriv punkterne, og vælg afgrøden.
+»@map Koordinater|Læs, redigér og eksportér dem (CSV, KML) i landets system; i Rumænien Stereo 70 med RomGEO-data.
+»@map Punkt her|I marken sættes hjørnet, hvor du står, med GPS-fejlen ved siden af.
+»@parcel Foldede kort|Markernes navne står i en rullende række; terrænets forklaring er en farvet linje.
 »@parcel Fermier 3.0, fase 2|Ny side med fire faner: I dag, Journal, Produktion, Historik. Sprøjtning, såning og høst noteres med 2-3 tryk, med Fortryd efter gem.
 »@parcel PDF med terræn|Markens PDF har øverst afsnittet „Markens terræn“: reliefet i farver, nord, målestok og tallene.
 »@parcel Kortets knapper|Målestok og terrænforklaring står øverst til højre; Koordinater åbner hjørnerne.

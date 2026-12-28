@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Visų skly
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Numatoma derliaus nuėmimo diena ir iš ko ji susideda; derlius geru metu iš Sklypo duomenų. Derliaus prognozė intervalu bus vėlesniame etape.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Sklypo sezonai, jų palyginimas, visi įrašai ir eksportas.
 in the next 24 h	per artimiausias 24 val.
+GPS: decimal degrees	GPS: dešimtainiai laipsniai
+GPS: degrees, minutes, seconds	GPS: laipsniai, minutės, sekundės
+metres	metrai
+feet	pėdos
+X (north), %s	X (šiaurė), %s
+Y (east), %s	Y (rytai), %s
+E (east), %s	E (rytai), %s
+N (north), %s	N (šiaurė), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Šio telefono GPS paklaida: vidutiniškai ±%s m. Didesniam tikslumui matuokite specialia įranga ir įrašykite koordinates.
+Coordinate system	Koordinačių sistema
+no error	be paklaidos
+Stereo 70 converted with the official RomGEO data.	Stereo 70 perskaičiuota oficialiais RomGEO duomenimis.
+Precision of the conversion from %1: about %2 m.	Perskaičiavimo tikslumas iš %1: apie %2 m.
+Export CSV	Eksportuoti CSV
+Export KML	Eksportuoti KML
+proposed for the parcel's country	pasiūlyta pagal sklypo šalį
+metres, by zones	metrai, pagal zonas
+Another national system…	Kita nacionalinė sistema…
+by country	pagal šalį
+Edit the points	Taisyti taškus
+Point	Taškas
+At most %s points.	Daugiausia %s taškai.
+delete	trinti
+Delete point %s	Trinti tašką %s
+At least %s points.	Bent %s taškai.
+Point %s: check the figures.	Taškas %s: patikrinkite skaičius.
+Point %s: the two numbers look swapped. Tap to swap them.	Taškas %s: du skaičiai atrodo sukeisti. Palieskite, kad sukeistumėte.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Taškas %1 yra %2 km nuo sklypo. Patikrinkite skaičius ir sistemą.
+Area from the points: %1 (was %2)	Plotas pagal taškus: %1 (buvo %2)
+GPS error (m)	GPS paklaida (m)
+Point here	Taškas čia
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Kai sklypų du ar daugiau, kortelės sulankstytos į judančią pavadinimų eilę: palieskite pavadinimą kortelei atverti, palieskite žemėlapį jai sulankstyti. Akis atveria pagrindinį sklypo ekraną; palietus kitur kortelėje priartinamas sklypas.
+It could not be saved.	Nepavyko įrašyti.
+Open the card	Atverti kortelę
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0 pieštukas atveria sklypą žemėlapyje. Kontūras: tempkite kampą, + ant kraštinės prideda naują, ilgas paspaudimas ištrina, „Rasti kraštus“ nuskaito juos iš palydovo, „Koordinatės“ atveria taškus lange. Dalyti atveria langą: pasirinkite išilgai ar skersai ir dalių skaičių, įrašykite kiekvieną plotą (paskutinė gauna likutį), palieskite dalį taškams perkelti ar įrašyti, paskui dabartinį ir kitą pasėlį. Įrašyti išsaugo abu; kontūre ↶ atšaukia žingsnį.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Lauke: taikinio mygtukas parodo, kur esate, ir GPS paklaidą. Nueikite į kampą ir paspauskite „Taškas čia“; pirma palieskite kampą, kad perkeltumėte jį ten. Paklaida lieka prie kiekvieno taško; vidurkis apačioje. Didesniam tikslumui matuokite specialia įranga ir įrašykite koordinates.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Pasirinkto sklypo kortelėje „Koordinatės“ atveria langą su taškais: pasirinkite sistemą (šalies, GPS laipsnius ar UTM), eksportuokite į CSV (Excel) ar KML (Google Earth) arba taisykite.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Sluoksnių laukelyje Reljefas dedamas ant palydovo ar žemėlapio: žalia žemiau, oranžinė aukščiau, baltos linijos jungia vienodus aukščius, rodyklės rodo žemyn, o subrūkšniuotos vietos gali laikyti vandenį (palieskite įspėjimą). Legenda paaiškina; sklypų žemėlapyje tai spalvota linija, atsiverianti palietus. Reljefas atsisiunčia pats; sklypo puslapyje „Reljefas“ rodo tą patį vaizdą ir atsisiunčia ranka.
+Allow the location to use “Point here”.	Leiskite vietovę, kad naudotumėte „Taškas čia“.
+Waiting for the GPS… Keep the location on, under open sky.	Laukiama GPS… Palikite vietovę įjungtą, po atviru dangumi.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Silpnas tikslumas: ±%s m. Akimirką pastovėkite po atviru dangumi.
+Corner %1 chosen. GPS precision: ±%2 m.	Pasirinktas kampas %1. GPS tikslumas: ±%2 m.
+You are here. GPS precision: ±%s m.	Jūs esate čia. GPS tikslumas: ±%s m.
+Point here (corner %s)	Taškas čia (kampas %s)
+Drop the choice	Atšaukti pasirinkimą
+Walk to the field's corner, then press. ↶ takes it back.	Nueikite į lauko kampą ir paspauskite. ↶ atšaukia.
+At each corner press “Point here”. To correct a corner, tap it first.	Kiekviename kampe paspauskite „Taškas čia“. Kampui pataisyti pirma jį palieskite.
+At most 7 points. Tap a corner to move it here.	Daugiausia 7 taškai. Palieskite kampą, kad perkeltumėte jį čia.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Padėtas kampas %1. Paklaida paspaudimo akimirką: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Dalis %1: taškai %2 išeina už sklypo. 
+Part %2 goes over part %1. 	Dalis %2 užeina ant dalies %1. 
+Split the parcel	Dalyti sklypą
+Lengthwise	Išilgai
+Widthwise	Skersai
+%s parts	%s dalys
+How you split	Kaip dalyti
+In how many parts	Į kiek dalių
+Other number	Kitas skaičius
+Split the whole parcel	Dalyti visą sklypą
+Part %s	Dalis %s
+the rest, worked out	likutis, apskaičiuotas
+Part %s, hectares	Dalis %s, hektarai
+points	taškai
+Number of parts (2 to %s)	Dalių skaičius (nuo 2 iki %s)
+Part %1 can have at most %2.	Dalis %1 gali būti daugiausia %2.
+The area is used up. You cannot define part %s any more.	Plotas išnaudotas. Dalies %s nebegalima nustatyti.
+Split in %s	Dalyti į %s
+Make %s smaller	Sumažinti %s
+Only %1 left for %2. You can go on.	Lieka tik %1 dalims %2. Galite tęsti.
+%1 left for %2.	Lieka %1 dalims %2.
+Part %1 will have %2, much more than the others.	Dalis %1 turės %2, daug daugiau už kitas.
+Tap a part to move its points or type the coordinates.	Palieskite dalį taškams perkelti ar koordinatėms įrašyti.
+ %1, the neighbour, takes the difference: %2.	 Kaimynė %1 perima skirtumą: %2.
+all parts	visos dalys
+Take the shared points	Perimti bendrus taškus
+Press + Point for each point of the part, or take the shared points.	Spauskite + Taškas kiekvienam dalies taškui arba perimkite bendrus taškus.
+GPS precision: ±%s m. Choose a point of the part.	GPS tikslumas: ±%s m. Pasirinkite dalies tašką.
+Point here (point %s)	Taškas čia (taškas %s)
+Point here (new)	Taškas čia (naujas)
+One part is left: on Save it takes the whole parcel.	Lieka viena dalis: įrašant ji užima visą sklypą.
+Split again	Dalyti iš naujo
+Delete part %s	Trinti dalį %s
+Next crop · part 	Kitas pasėlis · dalis 
+Part %1 deleted. %2 are free. Split them again.	Dalis %1 ištrinta. %2 laisvi. Padalykite juos iš naujo.
+Delete part %s?	Trinti dalį %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Joje yra pasėlis. Jo istorija lieka prie viso sklypo. Jos %s grįžta į likutį.
+Sketch of the parcel with its parts	Sklypo su dalimis eskizas
+free	laisva
+Fold	Suskleisti
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Pasirinkite išilgai ar skersai ir dalių skaičių, tada įrašykite kiekvieną plotą hektarais. Eskizas keičiasi po kiekvieno skaičiaus, paskutinė dalis gauna likutį. Jus įspėja, kai lieka per mažai ar per daug, ir sustabdo, kai plotas išnaudotas.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Palieskite dalį jai patikslinti: tempkite taškus pirštu arba įrašykite koordinates. + Taškas prideda naują, „Perimti bendrus taškus“ nukopijuoja kaimynės, „Taškas čia“ padeda tašką ten, kur stovite. Raudonas taškas yra už sklypo ar ant kitos dalies ir jo įrašyti negalima.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Po eskizu kiekvienai daliai pasirinkite dabartinį ir kitą pasėlį. Dalį galima ištrinti: atlaisvintą plotą ar visą sklypą dalijate iš naujo; istorija lieka prie sklypo. Įrašyti išsaugo padalijimą.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Taisyti taškus: įrašykite kiekvieno kampo skaičius, pridėkite ar ištrinkite tašką. Jus įspėja, jei skaičiai atrodo sukeisti ar taškas toli nuo sklypo. Įrašyti perkelia kontūrą ten.
+Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordinatės: oficialus tinklelis, naudojamas nepakeistas.

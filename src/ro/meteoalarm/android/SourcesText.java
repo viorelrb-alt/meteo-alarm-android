@@ -65,6 +65,8 @@ final class SourcesText {
 				"Țări, regiuni și capitale. Domeniu public."));
 		entry(b, ink, "github.com/catalin87/baza-de-date-localitati-romania · Unlicense", Tr.t("Localities of Romania.",
 				"Localitățile din România."));
+		entry(b, ink, "RomGEO · ANCPI (CC BY-ND 4.0) · github.com/cartografie-ro/romgeo-grid", Tr.t("Stereo 70 coordinates: the official grid, used unchanged.",
+				"Coordonatele Stereo 70: grila oficială, folosită nemodificată."));
 		entry(b, ink, "Mapzen Terrain Tiles", Tr.t("Relief on the emergency map.", "Relieful de pe harta de avarie.") + "\n" + RELIEF);
 
 		b = icons;

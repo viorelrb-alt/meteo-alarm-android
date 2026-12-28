@@ -283,6 +283,8 @@ final class MapView extends View {
 		/** v2.280 (Viorel 01.12): the split lines (lat1, lon1, lat2, lon2) and the subparcels' colours, or null. */
 		java.util.List<double[]> cuts;
 		int[] cols;
+		/** v3.021: the subparcels' own outlines (when the split is not by lines). */
+		java.util.List<double[]> parts;
 
 		Pin(long id, double lat, double lon, String name) {
 			this.id = id;
@@ -366,10 +368,17 @@ final class MapView extends View {
 					double left = wx(lon, world) - getWidth() / 2.0, top = wy(lat, world) - getHeight() / 2.0;
 					double cy = Math.max(0, Math.min(world, top + e.getY()));
 					mapTap.at(latOf(cy, world), lonOf((((left + e.getX()) % world) + world) % world, world));
-				} else if (id != Long.MIN_VALUE && pinTap != null) pinTap.tapped(id);
-				else if (focusId != Long.MIN_VALUE) {
-					focusId = Long.MIN_VALUE;
-					invalidate();
+				} else {
+					// v3.021: on a parcel's ground too; elsewhere the open card folds.
+					if (id == Long.MIN_VALUE && outsideTap != null) id = parcelAt(e.getX(), e.getY());
+					if (id != Long.MIN_VALUE && pinTap != null) pinTap.tapped(id);
+					else {
+						if (focusId != Long.MIN_VALUE) {
+							focusId = Long.MIN_VALUE;
+							invalidate();
+						}
+						if (outsideTap != null) outsideTap.run();
+					}
 				}
 				return true;
 			}
@@ -562,6 +571,32 @@ final class MapView extends View {
 	}
 
 	/** The id of the pin under X, Y (the head of the pin or its name), else Long.MIN_VALUE. */
+	private Runnable outsideTap;
+
+	/** v3.021: told of a touch on the map beside every parcel. */
+	void setOutsideTap(Runnable r) {
+		outsideTap = r;
+	}
+
+	/** The parcel whose outline holds the point (x, y) of the view. */
+	private long parcelAt(float x, float y) {
+		if (pins == null) return Long.MIN_VALUE;
+		double world = tile * Math.pow(2, zoom);
+		double left = wx(lon, world) - getWidth() / 2.0, top = wy(lat, world) - getHeight() / 2.0;
+		for (Pin p : pins) {
+			if (p.poly == null) continue;
+			boolean in = false;
+			int n = p.poly.length / 2;
+			for (int i = 0, j = n - 1; i < n; j = i++) {
+				double xi = wx(p.poly[2 * i + 1], world) - left, yi = wy(p.poly[2 * i], world) - top;
+				double xj = wx(p.poly[2 * j + 1], world) - left, yj = wy(p.poly[2 * j], world) - top;
+				if ((yi > y) != (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) in = !in;
+			}
+			if (in) return p.id;
+		}
+		return Long.MIN_VALUE;
+	}
+
 	private long pinAt(float x, float y) {
 		if (pins == null) return Long.MIN_VALUE;
 		double world = tile * Math.pow(2, zoom);
@@ -612,6 +647,20 @@ final class MapView extends View {
 	};
 
 	private Runnable cornersDragging;
+
+	/** v3.021: a corner tapped (not moved): chosen for "Point here"; the chosen one is ringed. */
+	interface CornerTap {
+		void tapped(int k);
+	}
+
+	private CornerTap cornerTap;
+	private int chosen = -1;
+
+	void setCornerTap(CornerTap t, int chosenCorner) {
+		cornerTap = t;
+		chosen = chosenCorner;
+		invalidate();
+	}
 
 	/** v3.012: R runs while a corner is under the finger (the hectares follow it). */
 	void setOnDragging(Runnable r) {
@@ -988,6 +1037,12 @@ final class MapView extends View {
 				if (cornersDragging != null) cornersDragging.run();
 			} else if (am == MotionEvent.ACTION_UP || am == MotionEvent.ACTION_CANCEL || am == MotionEvent.ACTION_POINTER_DOWN) {
 				removeCallbacks(longPress);
+				if (am == MotionEvent.ACTION_UP && cornerTap != null && Math.hypot(e.getX() - downX, e.getY() - downY) <= 4 * dp) {
+					int k = drag;
+					drag = -1;
+					cornerTap.tapped(k);
+					return true;
+				}
 				if (cornersMoved != null) cornersMoved.moved(corners.clone());
 				drag = -1;
 			}
@@ -1140,7 +1195,8 @@ final class MapView extends View {
 			paint.setTextSize(13 * dp);
 			paint.setFakeBoldText(true);
 			for (Pin p : pins) if (p.poly != null) {
-				if (p.cuts != null && !p.cuts.isEmpty() && p.cols != null) drawSplit(c, p.poly, p.cuts, p.cols, null, world, left, top, false);
+				if (p.parts != null && p.cols != null) drawParts(c, p.poly, p.parts, p.cols, world, left, top);
+				else if (p.cuts != null && !p.cuts.isEmpty() && p.cols != null) drawSplit(c, p.poly, p.cuts, p.cols, null, world, left, top, false);
 				else drawPoly(c, p.poly, world, left, top, false);
 			}
 			drawTerrain(c);
@@ -1506,6 +1562,11 @@ final class MapView extends View {
 			paint.setStrokeWidth(3 * dp);
 			paint.setColor(0xFFE0A800);
 			c.drawCircle(x, y, 10 * dp, paint);
+			if (k == chosen) {
+				paint.setStrokeWidth(3.5f * dp);
+				paint.setColor(0xFF111111);
+				c.drawCircle(x, y, 14 * dp, paint);
+			}
 		}
 		paint.setStyle(Paint.Style.FILL);
 	}
@@ -1588,6 +1649,29 @@ final class MapView extends View {
 	}
 
 	/** The parcel's pieces in their colours, its outline, the dotted white lines; EDIT: the numbered points and the labels. */
+	/** v3.021: the parcel's parts, each with its colour and a dotted edge. */
+	private void drawParts(Canvas c, double[] poly, java.util.List<double[]> parts, int[] cols, double world, double left, double top) {
+		for (int i = 0; i < parts.size(); i++) {
+			paint.setStyle(Paint.Style.FILL);
+			int col = i < cols.length ? cols[i] : 0xFFB0B0A8;
+			paint.setColor((col & 0x00FFFFFF) | (terrain != null ? 0x30000000 : 0xA0000000));
+			c.drawPath(pathOf(parts.get(i), world, left, top), paint);
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(2.2f * dp);
+			paint.setColor(0xFFFFFFFF);
+			paint.setPathEffect(new android.graphics.DashPathEffect(new float[] { 7 * dp, 5 * dp }, 0));
+			c.drawPath(pathOf(parts.get(i), world, left, top), paint);
+			paint.setPathEffect(null);
+		}
+		if (poly != null) {
+			paint.setStyle(Paint.Style.STROKE);
+			paint.setStrokeWidth(2.5f * dp);
+			paint.setColor(0xFFFFFFFF);
+			c.drawPath(pathOf(poly, world, left, top), paint);
+		}
+		paint.setStyle(Paint.Style.FILL);
+	}
+
 	private void drawSplit(Canvas c, double[] poly, java.util.List<double[]> cuts, int[] cols, String[] labels, double world, double left, double top, boolean edit) {
 		java.util.List<double[]> pcs = ro.meteoalarm.android.core.Crops.pieces(poly, cuts);
 		paint.setStyle(Paint.Style.FILL);

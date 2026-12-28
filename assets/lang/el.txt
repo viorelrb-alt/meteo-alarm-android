@@ -2119,7 +2119,7 @@ Declared area	Δηλωμένη έκταση
 ha, optional	ha, προαιρετικά
 Declared area, hectares	Δηλωμένη έκταση, εκτάρια
 The statistics use the declared area when there is one.	Τα στατιστικά χρησιμοποιούν τη δηλωμένη έκταση όταν υπάρχει.
-Split	Διαχωρισμός
+Split	Χώρισμα
 Not split	Ολόκληρο
 one crop on the whole parcel	μία καλλιέργεια
 Put the parcel's corners on the map first.	Βάλε πρώτα τις γωνίες του αγροτεμαχίου στον χάρτη.
@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Όλες �
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Η αναμενόμενη ημέρα συγκομιδής και από τι προκύπτει· η απόδοση σε μια καλή χρονιά από τα Δεδομένα αγροτεμαχίου. Πρόβλεψη απόδοσης ως εύρος έρχεται σε επόμενη φάση.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Οι περίοδοι του αγροτεμαχίου, η σύγκρισή τους, όλες οι εγγραφές και οι εξαγωγές.
 in the next 24 h	τις επόμενες 24 ώρες
+GPS: decimal degrees	GPS: δεκαδικές μοίρες
+GPS: degrees, minutes, seconds	GPS: μοίρες, λεπτά, δευτερόλεπτα
+metres	μέτρα
+feet	πόδια
+X (north), %s	X (βορράς), %s
+Y (east), %s	Y (ανατολή), %s
+E (east), %s	E (ανατολή), %s
+N (north), %s	N (βορράς), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Σφάλμα GPS αυτού του τηλεφώνου: κατά μέσο όρο ±%s μ. Για μεγαλύτερη ακρίβεια μετρήστε με ειδικό εξοπλισμό και γράψτε τις συντεταγμένες.
+Coordinate system	Σύστημα συντεταγμένων
+no error	χωρίς σφάλμα
+Stereo 70 converted with the official RomGEO data.	Stereo 70 με μετατροπή από τα επίσημα δεδομένα RomGEO.
+Precision of the conversion from %1: about %2 m.	Ακρίβεια της μετατροπής από %1: περίπου %2 μ.
+Export CSV	Εξαγωγή CSV
+Export KML	Εξαγωγή KML
+proposed for the parcel's country	προτείνεται από τη χώρα του αγροτεμαχίου
+metres, by zones	μέτρα, ανά ζώνες
+Another national system…	Άλλο εθνικό σύστημα…
+by country	ανά χώρα
+Edit the points	Επεξεργασία σημείων
+Point	Σημείο
+At most %s points.	Το πολύ %s σημεία.
+delete	διαγραφή
+Delete point %s	Διαγραφή σημείου %s
+At least %s points.	Τουλάχιστον %s σημεία.
+Point %s: check the figures.	Σημείο %s: ελέγξτε τους αριθμούς.
+Point %s: the two numbers look swapped. Tap to swap them.	Σημείο %s: οι δύο αριθμοί φαίνονται ανεστραμμένοι. Πατήστε για αλλαγή.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Το σημείο %1 πέφτει %2 χλμ. από το αγροτεμάχιο. Ελέγξτε αριθμούς και σύστημα.
+Area from the points: %1 (was %2)	Έκταση από τα σημεία: %1 (ήταν %2)
+GPS error (m)	Σφάλμα GPS (μ)
+Point here	Σημείο εδώ
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Με δύο ή περισσότερα αγροτεμάχια οι κάρτες διπλώνουν σε κινούμενη σειρά ονομάτων: πατήστε ένα όνομα για να ανοίξει η κάρτα, πατήστε τον χάρτη για να διπλώσει. Το μάτι ανοίγει την κύρια οθόνη του αγροτεμαχίου· πάτημα αλλού στην κάρτα το μεγεθύνει.
+It could not be saved.	Η αποθήκευση απέτυχε.
+Open the card	Άνοιγμα κάρτας
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Στο Fermier 3.0 το μολύβι ανοίγει το αγροτεμάχιο στον χάρτη. Περίγραμμα: σύρετε μια γωνία, το + σε πλευρά προσθέτει, παρατεταμένο πάτημα σβήνει, η «Εύρεση ορίων» τα διαβάζει από τον δορυφόρο, οι «Συντεταγμένες» ανοίγουν τα σημεία σε παράθυρο. Η Διαίρεση ανοίγει παράθυρο: διαλέξτε κατά μήκος ή κατά πλάτος και πόσα μέρη, γράψτε κάθε έκταση (το τελευταίο παίρνει το υπόλοιπο), πατήστε ένα μέρος για να μετακινήσετε ή να γράψετε σημεία, μετά την καλλιέργεια τώρα και την επόμενη. Η Αποθήκευση κρατά και τα δύο· στο περίγραμμα το ↶ αναιρεί ένα βήμα.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Στο χωράφι: το κουμπί-στόχος δείχνει πού είστε και το σφάλμα GPS. Πηγαίνετε σε μια γωνία και πατήστε «Σημείο εδώ»· πατήστε πρώτα μια γωνία για να τη μεταφέρετε εκεί. Το σφάλμα μένει δίπλα σε κάθε σημείο· ο μέσος όρος είναι κάτω. Για μεγαλύτερη ακρίβεια μετρήστε με ειδικό εξοπλισμό και γράψτε τις συντεταγμένες.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Οι «Συντεταγμένες» στην κάρτα του επιλεγμένου αγροτεμαχίου ανοίγουν παράθυρο με τα σημεία: διαλέξτε σύστημα (της χώρας, μοίρες GPS ή UTM), εξαγάγετε σε CSV (Excel) ή KML (Google Earth) ή επεξεργαστείτε τα.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Στο πλαίσιο των στρωμάτων το «Ανάγλυφο» μπαίνει πάνω από δορυφόρο ή χάρτη: πράσινο χαμηλότερα, πορτοκαλί ψηλότερα, οι λευκές γραμμές ενώνουν ίσα ύψη, τα βέλη δείχνουν την κατηφόρα και τα γραμμοσκιασμένα σημεία μπορεί να κρατούν νερό (πατήστε την προειδοποίηση). Το υπόμνημα τα εξηγεί· στον χάρτη αγροτεμαχίων είναι μια έγχρωμη γραμμή που ανοίγει με πάτημα. Το ανάγλυφο κατεβαίνει μόνο του· στη σελίδα του αγροτεμαχίου το «Ανάγλυφο» δείχνει την ίδια εικόνα και την κατεβάζει χειροκίνητα.
+Allow the location to use “Point here”.	Επιτρέψτε την τοποθεσία για το «Σημείο εδώ».
+Waiting for the GPS… Keep the location on, under open sky.	Αναμονή GPS… Κρατήστε την τοποθεσία ανοιχτή, σε ανοιχτό ουρανό.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Χαμηλή ακρίβεια: ±%s μ. Σταθείτε λίγο, σε ανοιχτό ουρανό.
+Corner %1 chosen. GPS precision: ±%2 m.	Επιλέχθηκε η γωνία %1. Ακρίβεια GPS: ±%2 μ.
+You are here. GPS precision: ±%s m.	Είστε εδώ. Ακρίβεια GPS: ±%s μ.
+Point here (corner %s)	Σημείο εδώ (γωνία %s)
+Drop the choice	Ακύρωση επιλογής
+Walk to the field's corner, then press. ↶ takes it back.	Πηγαίνετε στη γωνία του χωραφιού και πατήστε. Το ↶ το αναιρεί.
+At each corner press “Point here”. To correct a corner, tap it first.	Σε κάθε γωνία πατήστε «Σημείο εδώ». Για διόρθωση γωνίας πατήστε την πρώτα.
+At most 7 points. Tap a corner to move it here.	Το πολύ 7 σημεία. Πατήστε μια γωνία για να τη μεταφέρετε εδώ.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Μπήκε η γωνία %1. Σφάλμα τη στιγμή του πατήματος: ±%2 μ.
+Part %1: points %2 go outside the parcel. 	Μέρος %1: τα σημεία %2 βγαίνουν από το αγροτεμάχιο. 
+Part %2 goes over part %1. 	Το μέρος %2 καλύπτει το μέρος %1. 
+Split the parcel	Διαίρεση αγροτεμαχίου
+Lengthwise	Κατά μήκος
+Widthwise	Κατά πλάτος
+%s parts	%s μέρη
+How you split	Πώς διαιρείται
+In how many parts	Σε πόσα μέρη
+Other number	Άλλος αριθμός
+Split the whole parcel	Διαίρεση όλου του αγροτεμαχίου
+Part %s	Μέρος %s
+the rest, worked out	το υπόλοιπο, υπολογισμένο
+Part %s, hectares	Μέρος %s, εκτάρια
+points	σημεία
+Number of parts (2 to %s)	Αριθμός μερών (2 έως %s)
+Part %1 can have at most %2.	Το μέρος %1 μπορεί να έχει το πολύ %2.
+The area is used up. You cannot define part %s any more.	Η έκταση εξαντλήθηκε. Δεν μπορείτε πια να ορίσετε το μέρος %s.
+Split in %s	Διαίρεση σε %s
+Make %s smaller	Μείωση του %s
+Only %1 left for %2. You can go on.	Μένουν μόνο %1 για %2. Μπορείτε να συνεχίσετε.
+%1 left for %2.	Μένουν %1 για %2.
+Part %1 will have %2, much more than the others.	Το μέρος %1 θα έχει %2, πολύ περισσότερο από τα άλλα.
+Tap a part to move its points or type the coordinates.	Πατήστε ένα μέρος για να μετακινήσετε σημεία ή να γράψετε συντεταγμένες.
+ %1, the neighbour, takes the difference: %2.	 Το %1, το διπλανό, παίρνει τη διαφορά: %2.
+all parts	όλα τα μέρη
+Take the shared points	Πάρτε τα κοινά σημεία
+Press + Point for each point of the part, or take the shared points.	Πατήστε + Σημείο για κάθε σημείο του μέρους ή πάρτε τα κοινά σημεία.
+GPS precision: ±%s m. Choose a point of the part.	Ακρίβεια GPS: ±%s μ. Διαλέξτε σημείο του μέρους.
+Point here (point %s)	Σημείο εδώ (σημείο %s)
+Point here (new)	Σημείο εδώ (νέο)
+One part is left: on Save it takes the whole parcel.	Μένει ένα μέρος: με την αποθήκευση παίρνει όλο το αγροτεμάχιο.
+Split again	Νέα διαίρεση
+Delete part %s	Διαγραφή μέρους %s
+Next crop · part 	Επόμενη καλλιέργεια · μέρος 
+Part %1 deleted. %2 are free. Split them again.	Το μέρος %1 διαγράφηκε. %2 είναι ελεύθερα. Διαιρέστε τα ξανά.
+Delete part %s?	Διαγραφή μέρους %s;
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Έχει καλλιέργεια. Το ιστορικό της μένει σε όλο το αγροτεμάχιο. Τα %s του επιστρέφουν στο υπόλοιπο.
+Sketch of the parcel with its parts	Σκίτσο του αγροτεμαχίου με τα μέρη του
+free	ελεύθερο
+Fold	Σύμπτυξη
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Διαλέξτε κατά μήκος ή κατά πλάτος και σε πόσα μέρη, μετά γράψτε κάθε έκταση σε εκτάρια. Το σκίτσο αλλάζει μετά από κάθε αριθμό και το τελευταίο μέρος παίρνει το υπόλοιπο. Προειδοποιείστε όταν μένει πολύ λίγο ή πολύ και σταματάτε όταν η έκταση εξαντληθεί.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Πατήστε ένα μέρος για να το κάνετε ακριβές: σύρετε τα σημεία με το δάχτυλο ή γράψτε τις συντεταγμένες. Το + Σημείο προσθέτει, το «Πάρτε τα κοινά σημεία» αντιγράφει του διπλανού, το «Σημείο εδώ» βάζει ένα εκεί που στέκεστε. Κόκκινο σημείο είναι έξω από το αγροτεμάχιο ή πάνω σε άλλο μέρος και δεν αποθηκεύεται.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Κάτω από το σκίτσο διαλέξτε για κάθε μέρος την καλλιέργεια τώρα και την επόμενη. Ένα μέρος μπορεί να διαγραφεί: διαιρείτε ξανά την ελεύθερη έκταση ή όλο το αγροτεμάχιο· το ιστορικό μένει στο αγροτεμάχιο. Η Αποθήκευση κρατά τη διαίρεση.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Επεξεργασία σημείων: γράψτε τους αριθμούς κάθε γωνίας, προσθέστε ή διαγράψτε σημείο. Προειδοποιείστε αν οι δύο αριθμοί φαίνονται ανεστραμμένοι ή ένα σημείο πέφτει μακριά. Η Αποθήκευση βάζει εκεί το περίγραμμα.
+Stereo 70 coordinates: the official grid, used unchanged.	Συντεταγμένες Stereo 70: το επίσημο πλέγμα, χωρίς αλλαγές.

@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Tous les e
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Le jour de récolte attendu et de quoi il est fait ; le rendement d'une bonne année tiré des Données de la parcelle. Une prévision du rendement sous forme de fourchette viendra dans une phase ultérieure.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Les campagnes de la parcelle, leur comparaison, tous les enregistrements et les exports.
 in the next 24 h	dans les 24 prochaines h
+GPS: decimal degrees	GPS : degrés décimaux
+GPS: degrees, minutes, seconds	GPS : degrés, minutes, secondes
+metres	mètres
+feet	pieds
+X (north), %s	X (nord), %s
+Y (east), %s	Y (est), %s
+E (east), %s	E (est), %s
+N (north), %s	N (nord), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Erreur GPS de ce téléphone : en moyenne ±%s m. Pour plus de précision, mesurez avec un appareil spécialisé et saisissez les coordonnées.
+Coordinate system	Système de coordonnées
+no error	sans erreur
+Stereo 70 converted with the official RomGEO data.	Stereo 70 converti avec les données officielles RomGEO.
+Precision of the conversion from %1: about %2 m.	Précision de la conversion depuis %1 : environ %2 m.
+Export CSV	Exporter CSV
+Export KML	Exporter KML
+proposed for the parcel's country	proposé selon le pays de la parcelle
+metres, by zones	mètres, par zones
+Another national system…	Autre système national…
+by country	par pays
+Edit the points	Modifier les points
+Point	Point
+At most %s points.	%s points au maximum.
+delete	supprimer
+Delete point %s	Supprimer le point %s
+At least %s points.	%s points au minimum.
+Point %s: check the figures.	Point %s : vérifiez les chiffres.
+Point %s: the two numbers look swapped. Tap to swap them.	Point %s : les deux nombres semblent inversés. Touchez pour les échanger.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Le point %1 tombe à %2 km de la parcelle. Vérifiez les chiffres et le système.
+Area from the points: %1 (was %2)	Surface d'après les points : %1 (avant %2)
+GPS error (m)	Erreur GPS (m)
+Point here	Point ici
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	À partir de deux parcelles, les fiches sont repliées en une rangée de noms mobile : touchez un nom pour ouvrir sa fiche, touchez la carte pour la replier. L'œil ouvre l'écran principal de la parcelle ; toucher ailleurs sur la fiche zoome sur la parcelle.
+It could not be saved.	Enregistrement impossible.
+Open the card	Ouvrir la fiche
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Dans Fermier 3.0, le crayon ouvre la parcelle sur la carte. Contour : tirez un coin, + sur un côté en ajoute un, un appui long le supprime, « Trouver les bords » les lit sur le satellite, « Coordonnées » ouvre les points dans une fenêtre. Diviser ouvre une fenêtre : choisissez en longueur ou en largeur et le nombre de parts, saisissez chaque surface (la dernière prend le reste), touchez une part pour déplacer ou saisir ses points, puis la culture actuelle et la suivante. Enregistrer garde les deux ; sur le contour, ↶ annule un pas.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Au champ : le bouton cible montre où vous êtes et l'erreur GPS. Allez à un coin et appuyez sur « Point ici » ; touchez d'abord un coin pour l'y déplacer. L'erreur reste à côté de chaque point ; la moyenne est en bas. Pour plus de précision, mesurez avec un appareil spécialisé et saisissez les coordonnées.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	« Coordonnées », dans la fiche de la parcelle choisie, ouvre une fenêtre avec ses points : choisissez le système (du pays, degrés GPS ou UTM), exportez-les en CSV (Excel) ou KML (Google Earth) ou modifiez-les.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Dans la boîte des couches, le terrain se superpose au satellite ou à la carte : vert plus bas, orange plus haut, les lignes blanches relient les mêmes hauteurs, les flèches indiquent la descente et les zones hachurées peuvent retenir l'eau (touchez l'avertissement). La légende l'explique ; sur la carte des parcelles, c'est une ligne colorée qui s'ouvre d'une touche. Le relief se télécharge seul ; sur la page de la parcelle, « Terrain » montre la même image et la télécharge à la main.
+Allow the location to use “Point here”.	Autorisez la localisation pour utiliser « Point ici ».
+Waiting for the GPS… Keep the location on, under open sky.	En attente du GPS… Gardez la localisation activée, à ciel ouvert.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Précision faible : ±%s m. Restez immobile un instant, à ciel ouvert.
+Corner %1 chosen. GPS precision: ±%2 m.	Coin %1 choisi. Précision GPS : ±%2 m.
+You are here. GPS precision: ±%s m.	Vous êtes ici. Précision GPS : ±%s m.
+Point here (corner %s)	Point ici (coin %s)
+Drop the choice	Annuler le choix
+Walk to the field's corner, then press. ↶ takes it back.	Allez au coin du champ, puis appuyez. ↶ annule.
+At each corner press “Point here”. To correct a corner, tap it first.	À chaque coin appuyez sur « Point ici ». Pour corriger un coin, touchez-le d'abord.
+At most 7 points. Tap a corner to move it here.	7 points au maximum. Touchez un coin pour le déplacer ici.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Coin %1 posé. Erreur au moment de l'appui : ±%2 m.
+Part %1: points %2 go outside the parcel. 	Part %1 : les points %2 sortent de la parcelle. 
+Part %2 goes over part %1. 	La part %2 recouvre la part %1. 
+Split the parcel	Diviser la parcelle
+Lengthwise	En longueur
+Widthwise	En largeur
+%s parts	%s parts
+How you split	Comment diviser
+In how many parts	En combien de parts
+Other number	Autre nombre
+Split the whole parcel	Diviser toute la parcelle
+Part %s	Part %s
+the rest, worked out	le reste, calculé
+Part %s, hectares	Part %s, hectares
+points	points
+Number of parts (2 to %s)	Nombre de parts (2 à %s)
+Part %1 can have at most %2.	La part %1 peut avoir au plus %2.
+The area is used up. You cannot define part %s any more.	La surface est épuisée. Vous ne pouvez plus définir la part %s.
+Split in %s	Diviser en %s
+Make %s smaller	Réduire %s
+Only %1 left for %2. You can go on.	Il ne reste que %1 pour %2. Vous pouvez continuer.
+%1 left for %2.	Il reste %1 pour %2.
+Part %1 will have %2, much more than the others.	La part %1 aura %2, bien plus que les autres.
+Tap a part to move its points or type the coordinates.	Touchez une part pour déplacer ses points ou saisir les coordonnées.
+ %1, the neighbour, takes the difference: %2.	 %1, la voisine, prend la différence : %2.
+all parts	toutes les parts
+Take the shared points	Prendre les points communs
+Press + Point for each point of the part, or take the shared points.	Appuyez sur + Point pour chaque point de la part, ou prenez les points communs.
+GPS precision: ±%s m. Choose a point of the part.	Précision GPS : ±%s m. Choisissez un point de la part.
+Point here (point %s)	Point ici (point %s)
+Point here (new)	Point ici (nouveau)
+One part is left: on Save it takes the whole parcel.	Il reste une seule part : à l'enregistrement elle prend toute la parcelle.
+Split again	Rediviser
+Delete part %s	Supprimer la part %s
+Next crop · part 	Culture suivante · part 
+Part %1 deleted. %2 are free. Split them again.	Part %1 supprimée. %2 sont libres. Divisez-les à nouveau.
+Delete part %s?	Supprimer la part %s ?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Elle a une culture. Son historique reste sur la parcelle entière. Ses %s retournent au reste.
+Sketch of the parcel with its parts	Croquis de la parcelle avec ses parts
+free	libre
+Fold	Replier
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Choisissez en longueur ou en largeur et le nombre de parts, puis saisissez chaque surface en hectares. Le croquis change après chaque chiffre et la dernière part prend le reste. Vous êtes averti quand il reste trop peu ou trop, et arrêté quand la surface est épuisée.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Touchez une part pour la préciser : tirez ses points du doigt ou saisissez leurs coordonnées. + Point en ajoute un, « Prendre les points communs » copie ceux de la voisine, « Point ici » en pose un où vous êtes. Un point rouge est hors de la parcelle ou sur une autre part et ne peut pas être enregistré.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Sous le croquis, choisissez pour chaque part la culture actuelle et la suivante. Une part peut être supprimée : vous redivisez la surface libérée ou toute la parcelle ; l'historique reste sur la parcelle. Enregistrer garde la division.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Modifier les points : saisissez les chiffres de chaque coin, ajoutez ou supprimez un point. Vous êtes averti si les deux nombres semblent inversés ou si un point tombe loin de la parcelle. Enregistrer y place le contour.
+Stereo 70 coordinates: the official grid, used unchanged.	Coordonnées Stereo 70 : la grille officielle, utilisée sans modification.

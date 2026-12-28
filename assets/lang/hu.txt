@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Az összes
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	A várható aratási nap és miből áll össze; a termés jó évben a Parcella adataiból. A termés előrejelzése tartományként egy későbbi fázisban jön.
 The seasons of the parcel, the comparison between them, all the records and the exports.	A parcella szezonjai, az összehasonlításuk, az összes bejegyzés és az exportok.
 in the next 24 h	a következő 24 órában
+GPS: decimal degrees	GPS: tizedes fok
+GPS: degrees, minutes, seconds	GPS: fok, perc, másodperc
+metres	méter
+feet	láb
+X (north), %s	X (észak), %s
+Y (east), %s	Y (kelet), %s
+E (east), %s	E (kelet), %s
+N (north), %s	N (észak), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	A telefon GPS-hibája: átlagosan ±%s m. Nagyobb pontossághoz mérjen szakműszerrel, és írja be a koordinátákat.
+Coordinate system	Koordináta-rendszer
+no error	hiba nélkül
+Stereo 70 converted with the official RomGEO data.	Stereo 70, a hivatalos RomGEO adatokkal átszámítva.
+Precision of the conversion from %1: about %2 m.	Az átszámítás pontossága innen: %1, kb. %2 m.
+Export CSV	CSV exportálása
+Export KML	KML exportálása
+proposed for the parcel's country	a parcella országa alapján javasolt
+metres, by zones	méter, zónánként
+Another national system…	Más nemzeti rendszer…
+by country	ország szerint
+Edit the points	Pontok szerkesztése
+Point	Pont
+At most %s points.	Legfeljebb %s pont.
+delete	törlés
+Delete point %s	%s. pont törlése
+At least %s points.	Legalább %s pont.
+Point %s: check the figures.	%s. pont: ellenőrizze a számokat.
+Point %s: the two numbers look swapped. Tap to swap them.	%s. pont: a két szám felcseréltnek tűnik. Érintse meg a cseréhez.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	A(z) %1. pont %2 km-re van a parcellától. Ellenőrizze a számokat és a rendszert.
+Area from the points: %1 (was %2)	Terület a pontokból: %1 (volt %2)
+GPS error (m)	GPS-hiba (m)
+Point here	Pont ide
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Két vagy több parcellánál a kártyák mozgó névsorrá vannak összecsukva: a névre koppintva nyílik a kártya, a térképre koppintva becsukódik. A szem a parcella főképernyőjét nyitja; a kártya más részére koppintva a parcella nagyítódik.
+It could not be saved.	Nem sikerült menteni.
+Open the card	Kártya megnyitása
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	A Fermier 3.0-ban a ceruza a parcellát a térképen nyitja meg. Körvonal: húzzon egy sarkot, az oldalon a + újat ad, hosszú nyomás törli, a „Szélek keresése” műholdról olvassa be, a „Koordináták” ablakban nyitja a pontokat. A Felosztás ablakot nyit: válasszon hosszában vagy keresztben és a részek számát, írja be az egyes területeket (az utolsó kapja a maradékot), a részre koppintva mozgassa vagy írja be a pontokat, majd a mostani és a következő kultúrát. A Mentés mindkettőt megtartja; a körvonalnál a ↶ visszavon egy lépést.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	A földön: a célgomb megmutatja, hol van, és a GPS-hibát. Menjen egy sarokhoz, és nyomja meg a „Pont ide” gombot; előbb koppintson egy sarokra, hogy oda helyezze át. A hiba minden pont mellett megmarad; az átlag alul van. Nagyobb pontossághoz mérjen szakműszerrel, és írja be a koordinátákat.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	A kiválasztott parcella kártyáján a „Koordináták” ablakot nyit a pontokkal: válasszon rendszert (az országét, GPS-fokot vagy UTM-et), exportálja CSV-be (Excel) vagy KML-be (Google Earth), vagy szerkessze.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	A rétegek dobozában a Domborzat a műhold vagy a térkép fölé kerül: zöld alacsonyabb, narancs magasabb, a fehér vonalak azonos magasságot kötnek össze, a nyilak lefelé mutatnak, a vonalkázott helyek megtarthatják a vizet (koppintson a figyelmeztetésre). A jelmagyarázat elmondja; a parcellatérképen színes vonal, amely koppintásra nyílik. A domborzat magától letöltődik; a parcella oldalán a „Domborzat” ugyanezt a képet mutatja, és kézzel is letölti.
+Allow the location to use “Point here”.	Engedélyezze a helyet a „Pont ide” használatához.
+Waiting for the GPS… Keep the location on, under open sky.	Várakozás a GPS-re… Hagyja bekapcsolva a helyet, nyílt ég alatt.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Gyenge pontosság: ±%s m. Álljon egy percet nyílt ég alatt.
+Corner %1 chosen. GPS precision: ±%2 m.	A(z) %1. sarok kiválasztva. GPS-pontosság: ±%2 m.
+You are here. GPS precision: ±%s m.	Ön itt van. GPS-pontosság: ±%s m.
+Point here (corner %s)	Pont ide (%s. sarok)
+Drop the choice	Kiválasztás elvetése
+Walk to the field's corner, then press. ↶ takes it back.	Menjen a föld sarkához, és nyomja meg. A ↶ visszavonja.
+At each corner press “Point here”. To correct a corner, tap it first.	Minden saroknál nyomja meg a „Pont ide” gombot. Sarok javításához előbb koppintson rá.
+At most 7 points. Tap a corner to move it here.	Legfeljebb 7 pont. Koppintson egy sarokra, hogy ide helyezze.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	A(z) %1. sarok lerakva. Hiba a megnyomás pillanatában: ±%2 m.
+Part %1: points %2 go outside the parcel. 	%1. rész: a(z) %2 pontok kilógnak a parcellából. 
+Part %2 goes over part %1. 	A(z) %2. rész átfedi a(z) %1. részt. 
+Split the parcel	Parcella felosztása
+Lengthwise	Hosszában
+Widthwise	Keresztben
+%s parts	%s rész
+How you split	A felosztás módja
+In how many parts	Hány részre
+Other number	Más szám
+Split the whole parcel	Az egész parcella felosztása
+Part %s	%s. rész
+the rest, worked out	a maradék, kiszámítva
+Part %s, hectares	%s. rész, hektár
+points	pontok
+Number of parts (2 to %s)	A részek száma (2–%s)
+Part %1 can have at most %2.	A(z) %1. rész legfeljebb %2 lehet.
+The area is used up. You cannot define part %s any more.	A terület elfogyott. A(z) %s. rész már nem adható meg.
+Split in %s	Felosztás %s részre
+Make %s smaller	%s csökkentése
+Only %1 left for %2. You can go on.	Csak %1 maradt erre: %2. Folytathatja.
+%1 left for %2.	%1 maradt erre: %2.
+Part %1 will have %2, much more than the others.	A(z) %1. rész %2 lesz, sokkal több a többinél.
+Tap a part to move its points or type the coordinates.	Koppintson egy részre a pontok mozgatásához vagy koordináták beírásához.
+ %1, the neighbour, takes the difference: %2.	 A szomszéd, %1, átveszi a különbséget: %2.
+all parts	minden rész
+Take the shared points	Közös pontok átvétele
+Press + Point for each point of the part, or take the shared points.	Nyomja meg a + Pont gombot a rész minden pontjához, vagy vegye át a közös pontokat.
+GPS precision: ±%s m. Choose a point of the part.	GPS-pontosság: ±%s m. Válassza ki a rész egy pontját.
+Point here (point %s)	Pont ide (%s. pont)
+Point here (new)	Pont ide (új)
+One part is left: on Save it takes the whole parcel.	Egy rész marad: mentéskor az egész parcellát kapja.
+Split again	Újraosztás
+Delete part %s	%s. rész törlése
+Next crop · part 	Következő kultúra · rész 
+Part %1 deleted. %2 are free. Split them again.	A(z) %1. rész törölve. %2 szabad. Ossza fel újra.
+Delete part %s?	Törli a(z) %s. részt?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Van rajta kultúra. Története az egész parcellánál marad. A(z) %s visszakerül a maradékhoz.
+Sketch of the parcel with its parts	A parcella vázlata a részeivel
+free	szabad
+Fold	Összecsukás
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Válasszon hosszában vagy keresztben és a részek számát, majd írja be az egyes területeket hektárban. A vázlat minden szám után változik, az utolsó rész kapja a maradékot. Figyelmeztetést kap, ha túl kevés vagy túl sok marad, és megáll, ha a terület elfogyott.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Koppintson egy részre a pontosításhoz: húzza a pontokat ujjal, vagy írja be a koordinátákat. A + Pont újat ad, a „Közös pontok átvétele” a szomszédét másolja, a „Pont ide” oda tesz egyet, ahol áll. A piros pont a parcellán kívül vagy másik részen van, és nem menthető.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	A vázlat alatt válassza ki minden részhez a mostani és a következő kultúrát. Egy rész törölhető: a felszabadult területet vagy az egész parcellát újra felosztja; a történet a parcellánál marad. A Mentés megtartja a felosztást.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Pontok szerkesztése: írja be minden sarok számait, adjon hozzá vagy töröljön pontot. Figyelmeztetést kap, ha a két szám felcseréltnek tűnik, vagy egy pont messze esik. A Mentés oda teszi a körvonalat.
+Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 koordináták: a hivatalos rács, változtatás nélkül.
