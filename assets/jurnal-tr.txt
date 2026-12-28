@@ -1,68 +1,68 @@
-Geçerli sürüm: v.3.025 · 28.12.2026
+Geçerli sürüm: v.3.025.01 · 28.12.2026
 » Kısaca, bu sürümün getirdikleri:
-»@map Haritada arazi|Gözün altındaki düğme parselin kabartmasını açar.
-»@map Arazi düğmesi|Sınır kutusundan parselin kabartmasını açar.
-»@map Arazi kendiliğinden|Parselin kabartması düğme olmadan kendiliğinden indirilir; PDF raporu onu bekler.
-»@help Simgeler|Artık her işlevin kendi simgesi var.
+»@mountain Haritada arazi|Gözün altındaki düğme parselin kabartmasını açar.
+»@mountain Arazi düğmesi|Sınır kutusundan parselin kabartmasını açar.
+»@mountain Arazi kendiliğinden|Parselin kabartması düğme olmadan kendiliğinden indirilir; PDF raporu onu bekler.
+»@icons Simgeler|Artık her işlevin kendi simgesi var.
 »@help Yeni yardım|Tam ekran; "Buradan başlayın" sekmesi ve öğreticiyi doğru adımda açan "Göster" düğmeleri.
 »@log Yerlere göre uyarılar|Günlük, yerin bölgesinde uyarı olup olmadığını veya adların uyuşmadığını gösterir.
-»@parcel Tam ekranda bölme|Boyuna veya enine, parça sayısı ve her alanı seçin; noktaları taşıyın veya yazın ve ürünü seçin.
-»@map Koordinatlar|Ülkenin sisteminde okunur, düzenlenir ve dışa aktarılır (CSV, KML); Romanya’da RomGEO verileriyle Stereo 70.
-»@map Noktayı buraya koy|Tarlada köşe durduğunuz yere konur, yanında GPS hatasıyla.
-»@parcel Katlanan kartlar|Parsel adları kayan bir sıradadır; arazi lejantı renkli bir çizgidir.
-»@parcel Fermier 3.0, 2. aşama|Dört sekmeli yeni sayfa: Bugün, Günlük, Üretim, Geçmiş. İlaçlama, ekim ve hasat 2-3 dokunuşla kaydedilir, kayıttan sonra Geri al.
-»@parcel Araziyle PDF|Parselin PDF'inin en üstünde „Parselin arazisi” bölümü var: renkli kabartı, kuzey, ölçek ve rakamlar.
-»@parcel Harita düğmeleri|Ölçek ve arazi açıklaması sağ üsttedir; Koordinatlar köşeleri açar.
-»@map Arazi|Resim yüksekliği, eğimi ve suyun birikebileceği yeri açıklamayla gösterir.
+»@split Tam ekranda bölme|Boyuna veya enine, parça sayısı ve her alanı seçin; noktaları taşıyın veya yazın ve ürünü seçin.
+»@coords Koordinatlar|Ülkenin sisteminde okunur, düzenlenir ve dışa aktarılır (CSV, KML); Romanya’da RomGEO verileriyle Stereo 70.
+»@pointhere Noktayı buraya koy|Tarlada köşe durduğunuz yere konur, yanında GPS hatasıyla.
+»@compact Katlanan kartlar|Parsel adları kayan bir sıradadır; arazi lejantı renkli bir çizgidir.
+»@f3 Fermier 3.0, 2. aşama|Dört sekmeli yeni sayfa: Bugün, Günlük, Üretim, Geçmiş. İlaçlama, ekim ve hasat 2-3 dokunuşla kaydedilir, kayıttan sonra Geri al.
+»@pdf Araziyle PDF|Parselin PDF'inin en üstünde „Parselin arazisi” bölümü var: renkli kabartı, kuzey, ölçek ve rakamlar.
+»@mapbtns Harita düğmeleri|Ölçek ve arazi açıklaması sağ üsttedir; Koordinatlar köşeleri açar.
+»@mountain Arazi|Resim yüksekliği, eğimi ve suyun birikebileceği yeri açıklamayla gösterir.
 »@map Haritada|Parsel istatistiğinde haritayı o parselde açar.
-»@parcel Haritada parsel (Fermier 3.0)|Kalem haritayı açar: Kontur ve Böl, tek Kaydet ile.
-»@map Arazi|Uydu veya harita üzerinde bir katman; kabartma kendiliğinden indirilir.
-»@map Harita ölçeği|2 cm'lik çizgi; açıklama için dokunun. Yakınlaştırma 18'de durur.
+»@outline Haritada parsel (Fermier 3.0)|Kalem haritayı açar: Kontur ve Böl, tek Kaydet ile.
+»@mountain Arazi|Uydu veya harita üzerinde bir katman; kabartma kendiliğinden indirilir.
+»@scale Harita ölçeği|2 cm'lik çizgi; açıklama için dokunun. Yakınlaştırma 18'de durur.
 »@parcel Parsel listesi|Adlar, ürünler ve uyarılar tam görünür.
-»@parcel Fermier 3.0 (hazırlanıyor)|Ayarlar'daki öğretici artık Fermier 3.0'ı da kapsıyor. İptal ve Kaydet, parsel verilerinde hep görünür.
-»@parcel Ürün kaybı|Tarih, neden ve miktar; Sezonlarda ve PDF içinde kalır.
+»@f3 Fermier 3.0 (hazırlanıyor)|Ayarlar'daki öğretici artık Fermier 3.0'ı da kapsıyor. İptal ve Kaydet, parsel verilerinde hep görünür.
+»@lost Ürün kaybı|Tarih, neden ve miktar; Sezonlarda ve PDF içinde kalır.
 »@log Günlük|Son 30 günü saklar.
-»@parcel Tarla seçimi|İşaretlerken yerinde duran bir onay listesi.
-»@parcel Tümünü dışa aktar|Parselin tüm verileri Excel tabloları olarak tek arşivde.
-»@parcel Klasör seçmeden kopyalar|Uygulama bunları kendisi saklar ve geri yüklerken gösterir.
-»@parcel Sezonlar|Tarlanın hasatları yağmur, sulama ve ilaçlamalarla; ikisini karşılaştırın.
-»@parcel Yedek kopya|Tarlaların, elle veya otomatik, Google Drive'a aktarma ile.
-»@info Yedek hatırlatması|Bildirim ve ⚙︎ içinde renkli kutu.
-»@parcel Etken madde|İlaçlamada yeni alan, PDF'de yazdırılır.
-»@parcel Hasat tahmini|Çeşidin olgunlaşması (erkenci, orta, geççi) ve parselin kendi sıcaklıkları.
-»@parcel Parsel uyarıları|⚙︎ › Uyarılar: yüksek hastalık riskinde ve bekleme süresi bitince bildirim.
-»@parcel İlaçlama kaydı|İstatistik PDF raporu parselin tüm ilaçlamalarıyla biter.
-»@parcel Tahmini su rezervi|İstatistikler, Su ve Toprak: toprakta kalan su, ürünün dönemine ve sulamanıza göre gün gün.
-»@info Eğitim sayfayı kaydırır|Anlatılan bölüm, sayfa kaydırılmış olsa bile çerçevede tam görünür.
-»@info Üç bölümlü tanıtım|Widget'larla hava durumu, çiftçi modu ve navigasyon; (?) normal ekranlarda da var.
-»@parcel (?) düğmesi|Her çiftçi ekranında; yardım her zaman ekrana sığar.
-»@parcel Fermier eğitimi|Adım adım simülasyon; (?) düğmesi ekranı açıklar.
-»@parcel Ürüne göre hastalık riski|Patates, asma ve tahıllar kendi kurallarını kullanır.
-»@parcel Bugün parselde|İlaçlama, hastalık, su ve bekleme tek satırda.
-»@about Kaynaklar ve lisanslar|„Hakkında“ içinde, „Aç“ düğmesi.
-»@parcel Bekleme süresi|İlaçlamadan sonra parsel, ne zamana kadar hasat edilmeyeceğini gösterir.
-»@map İzim|Her 10 dakikada bir nokta.
-»@map Yönlendirmeli dönüş|Kendi izinden geri.
-»@map Kayıtlı bölge|İnternetsiz çalışır, rölyefle birlikte.
-»@share Uygulamayı gönder|Daha kısa metin ve bir resim.
+»@ticklist Tarla seçimi|İşaretlerken yerinde duran bir onay listesi.
+»@upload Tümünü dışa aktar|Parselin tüm verileri Excel tabloları olarak tek arşivde.
+»@transfer Klasör seçmeden kopyalar|Uygulama bunları kendisi saklar ve geri yüklerken gösterir.
+»@history Sezonlar|Tarlanın hasatları yağmur, sulama ve ilaçlamalarla; ikisini karşılaştırın.
+»@transfer Yedek kopya|Tarlaların, elle veya otomatik, Google Drive'a aktarma ile.
+»@reminder Yedek hatırlatması|Bildirim ve ⚙︎ içinde renkli kutu.
+»@spray Etken madde|İlaçlamada yeni alan, PDF'de yazdırılır.
+»@wheat Hasat tahmini|Çeşidin olgunlaşması (erkenci, orta, geççi) ve parselin kendi sıcaklıkları.
+»@disease Parsel uyarıları|⚙︎ › Uyarılar: yüksek hastalık riskinde ve bekleme süresi bitince bildirim.
+»@pdf İlaçlama kaydı|İstatistik PDF raporu parselin tüm ilaçlamalarıyla biter.
+»@reserve Tahmini su rezervi|İstatistikler, Su ve Toprak: toprakta kalan su, ürünün dönemine ve sulamanıza göre gün gün.
+»@tour Eğitim sayfayı kaydırır|Anlatılan bölüm, sayfa kaydırılmış olsa bile çerçevede tam görünür.
+»@tour Üç bölümlü tanıtım|Widget'larla hava durumu, çiftçi modu ve navigasyon; (?) normal ekranlarda da var.
+»@help (?) düğmesi|Her çiftçi ekranında; yardım her zaman ekrana sığar.
+»@tour Fermier eğitimi|Adım adım simülasyon; (?) düğmesi ekranı açıklar.
+»@disease Ürüne göre hastalık riski|Patates, asma ve tahıllar kendi kurallarını kullanır.
+»@today Bugün parselde|İlaçlama, hastalık, su ve bekleme tek satırda.
+»@info Kaynaklar ve lisanslar|„Hakkında“ içinde, „Aç“ düğmesi.
+»@hourglass Bekleme süresi|İlaçlamadan sonra parsel, ne zamana kadar hasat edilmeyeceğini gösterir.
+»@trail İzim|Her 10 dakikada bir nokta.
+»@goback Yönlendirmeli dönüş|Kendi izinden geri.
+»@offmap Kayıtlı bölge|İnternetsiz çalışır, rölyefle birlikte.
+»@plane Uygulamayı gönder|Daha kısa metin ve bir resim.
 »@log Günlük|E-postayla doğrudan yazara gider.
 =- Tasarım|Kayan kutuların kenarlarında gerçek solma, Yerleşim listeleri penceresi opak, pusula her zaman gerçek konumunu açar.
 »? Tüm ayrıntıları gör|Ayrıntılar · v.2.334
 »» Kısaca, 2.280 – 2.334 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
-»»@city Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
+»»@houses Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 »»@map Haritalar|Katmanlar, gösterge ve ▶ tüm haritalarda aynı. Yurt dışında bir yer ekle; uygulama sokaklarını, bölgeyi ve ülkenin yerleşim yerlerini indirir. İnternet yokken nerede olduğunu ve en yakın yerleşim yerinin yönünü görürsün. İndirme yüzdeyi gösterir, uygulama dışında bildirimle sürer ve internet geri gelince kendiliğinden yeniden başlar.
-»»@map Navigasyon|Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
+»»@bigcompass Navigasyon|Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
 »»@gear Ayarlar|Daha sade bir menü.
-»»@update Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
-»»@layers Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
+»»@download Güncellemeler|Tarayıcıda indirme; onun Aç düğmesi kurulumu başlatır. Tahmin hemen görünür; uyarılar ve depremler sonra gelir. Uyarılar en fazla 15 dakikada bir istenir. Geceleri saatte bir güncelleme; telefonun kilidi açıldığında da, hava durumu 15 dakikadan eskiyse.
+»»@mainscreen Ana ekran|Telefonun düğmeleri artık onu kapatmıyor.
 »»@widget Widget'lar|„Widget teması” olan tüm widget'lar için tek renk ve Açık ya da Koyu; herhangi birinden değiştirilir, uygulama teması onları değiştirmez. Uyarılar kullanılamazken widget, son iyi uyarıların saatini gösterir. Yerleşim yeri telefonun konumunu izler (varsayılan) veya seçilende kalır, her widget için. Tüm ayarlar tek pencerede, önizleme hep görünür. Yurt dışında, internet varken, widget yerin adını çevrimiçi bulur.
-»»@check İzinler|“Her zaman izin ver”, böylece widget'lar uygulama kapalıyken konumunu izler.
+»»@shield İzinler|“Her zaman izin ver”, böylece widget'lar uygulama kapalıyken konumunu izler.
 »»@log Günlük|Güncellemeden sonra daha önce incelenen hatalar artık sayılmaz. Son 14 günü saklar; MeteoAlarm'ın yeni hizmetini dener. „Çözümlenen hataları sil” zaten incelenmiş hataları kalıcı olarak kaldırır. İndirmenin her bölümünün süresi.
-»»@roll Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir. „Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
+»»@alert Uyarılar|MeteoAlarm yanıt vermezse son iyi uyarılar kalır ve 3 dakika sonra yeniden istenir. „Sunucular yanıt vermiyor” iletisi, uyarılar geri gelince kendiliğinden kaybolur.
 »»@quake Depremler|Kayıtlı liste hemen görünür; sunucu hatasında son iyi liste kalır.
-»»@info Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
-@map NAVİGASYON
+»»@news Yenilikler|Sürümün kısa özeti ve isteğe bağlı olarak tüm ayrıntılar.
+@bigcompass NAVİGASYON
 - Artık sokak araması yok: acil durum navigasyonu çalışırken uygulama, 100 m'den fazla hareket ettiysen her 10 dakikada bir nokta kaydeder. „İzim“ onları gösterir ve dokunduğun noktaya geri götürür; yanlış yöne gidersen uyarır. Uygulamadan çıkmak ekranı değiştirmez ve veri kaybettirmez. Bölgeyi kaydet (25 km, dağlarda 40 km) ve harita, internet olmadan da kabartıyı gösterir.
 - Pusula düğmesinden, oka, mesafeye ve koordinatlara sahip, yollardan en yakın 3 yerleşime rotalar; ekran kapalıyken yönlendirme; ülkenin acil durum numarası; bölgenin yolları internet gelince kendiliğinden iner.
 - Sesler ve titreşim ne zaman döneceğini ve yoldan çıktığını söyler; konuma her zaman izin ver.
@@ -81,14 +81,14 @@ Geçerli sürüm: v.3.025 · 28.12.2026
 - Mavi nokta telefonun; ⌖ düğmesi haritayı sana ortalar.
 - Kar yağarken Yağmur yerine Kar; renk çubuğu haritadaki aralığı gösterir.
 - Parseller haritasındaki gibi katman sütunu, lejant ve ▶; ▶ bastığın anın çevresindeki saatleri oynatır.
-@city YERLER
+@houses YERLER
 - Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.
 - Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın.
 - Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır.
 - Uzun basma: işaretle, taşıma işaretiyle taşı, Etiket (Ev, Çiftlik veya kendi adın) ve Sil.
 @bell BILDIRIMLER
 - Sabah özeti (6–10): en yüksek/en düşük, dışarıdaki en iyi saatler, biyometeo.
-@update GÜNCELLEMELER
+@download GÜNCELLEMELER
 - Güncelleme modu ▾: Tarayıcıdan veya Uygulamadan (Play Protect uyarısıyla).
 - Yeni bir indirmeden sonra eski APK çöp kutusuna gider.
 - Bir sürümü atlayabilirsin.
@@ -96,7 +96,7 @@ Geçerli sürüm: v.3.025 · 28.12.2026
 - Yer: konumunu izler veya seçilende kalır; ayarlar yerinde açılır.
 - Havaya göre süs: kar, sis, yağmur, güneş…
 - Dokunma: uygulama, yenileme veya pusula.
-@check BAŞLAMADAN ÖNCE
+@shield BAŞLAMADAN ÖNCE
 - Her zaman izin ver: arka planda konum, widget'lar için.
 - Tüm izinler tek sayfada.
 @gear AYARLAR
@@ -105,7 +105,7 @@ Geçerli sürüm: v.3.025 · 28.12.2026
 
 Sürüm 2 (v.2.000 – v.2.241)
 » Parseller ve istatistiklerle çiftçi modu, hava haritası, birden çok yer, depremler ve yeni temalar.
-@layers ANA EKRAN
+@mainscreen ANA EKRAN
 - Alt düğmeler: ekran açılınca adları 3 saniye altlarında görünür, sonra yalnızca düğmeler kalır; yeniden görmek için kapsülü yukarı çekin. Açık düğme basılı görünür, halkalı.
 - Ana ekranlar: adın altındaki sekmeler (yatayda altta): yerleşim yeri ve her parsel için bir tane; dokunmak veya yana kaydırmak ekranı değiştirir, + yeni parsel kutusunu açar. Hepsi sığmadığında satır her 3 saniyede bir ilerler; üzerine konan bir parmak onu bir süre durdurur.
 - Biyometeoroloji: basınç kutusunda, basınç hızla değiştiğinde (3 hPa veya daha fazla) ya da yarın 8° daha soğuk veya sıcak olduğunda bir not; yalnızca bilgi amaçlı.
@@ -134,7 +134,7 @@ Sürüm 2 (v.2.000 – v.2.241)
 - Kendi kanalları: hava uyarıları, yağmur ve kar, depremler, parseller ve güncellemelerin her birinin telefon ayarlarında kendi kanalı vardır; birini kapatıp diğerlerini tutabilirsiniz.
 - Sabah özeti: sabah bir kez (6–10) günün en yüksek ve en düşük sıcaklığı, yağmur, dışarıda en iyi saatler ve basınç ya da sıcaklık hızla değiştiğinde bir biyometeoroloji notu içeren sessiz bir bildirim (yalnızca bilgi amaçlı). Telefonun bildirim ayarlarından sessize alınabilir.
 - Yeni sürüm: bildirimler açıkken uygulama güncellemeden sonra 2 hafta her gün, sonra 7 günde bir GitHub'ı denetler ve yeni sürümü Android bildirimlerinde duyurur; dokunmak Güncellemeleri denetle'yi açar.
-@update GÜNCELLEMELER
+@download GÜNCELLEMELER
 - Güncellemeleri denetle ya da yeni sürüm bulunduğunda ⚙︎ üstündeki kutu. İndir: telefon onu İndirilenler'e indirir ve uygulama denetler; Yükle İndirilenler'i açar, orada dosyaya dokunursunuz. Bu sürümü atla: artık duyurulmaz. Uygulama indirilen dosyayı denetler: bu uygulama, daha yeni sürüm, aynı imza; aksi halde siler. Samsung'da Auto Blocker'ı kapatmanızı hatırlatır; Güvenlik onun sayfasını açar.
 - Yeni sürüm kutusu: yeni bir sürüm olduğunda ⚙︎ üstünde kısa bir kutu; ona dokunmak indirmeyi başlatır.
 @parcel PARSELLER
@@ -152,7 +152,7 @@ Sürüm 2 (v.2.000 – v.2.241)
 - Havaya göre süsleme: widget'ın arka planında, şu anki havaya göre: kenarda kar, buz sarkıtları, sis, kırağı, yağmur, fırtına, rüzgâr, sıcak ya da güneş. Hareketsiz, her yenilemede çizilir; widget ayarlarında bir anahtar.
 - Uygulamanın teması: widget'a basılı tutun › Ayarlar veya ⚙︎ › Widget'lar: yerleşim, arka plan, renkler (havaya göre, telefonun, uygulamanın teması veya koyu).
 - Widget'a dokunma: widget ayarlarında: uygulamayı açar, havayı günceller ya da pusulayı açar.
-@city YERLER
+@houses YERLER
 - Haritada arama: büyüteç altta aramayla haritayı açar; bir yere ya da bir yerleşimin adına dokunmak sıcaklığını, Ayrıntılar'ı (sonraki günler) ve Ekle'yi gösterir. Harita sade ve açıktır, yer adları büyük yazılır (parsellerin haritasında da). Başka yerler yalnızca yazılan ad gibi başlıyorlarsa görünür (en az 6 harf ya da adın %60'ı).
 - Yer kartları: tablette ve yatayda metinleri kadar geniştir ve satır ve sütunlarda durur; telefonda dikeyde çok uzun bir ad daha küçük harf alır; yatayda arama dikeydeki boyutunu korur.
 - Yerler listesi: Yerler düğmesi listeyi temanın renginde açar; Seç bir ya da birkaç yeri siler (sonuncusu kalır), ⌃⌄ işareti basılı tutulup yukarı ya da aşağı sürüklenince sırayı değiştirir; her yer kayıtlı havasını korur.
@@ -160,7 +160,7 @@ Sürüm 2 (v.2.000 – v.2.241)
 
 Sürüm 1.4 (v.1.400 – v.1.520)
 » Parseller sayfası, bölümlere ayrılmış ana ekran, yeni ayarlar ve simge temaları.
-@layers ANA EKRAN
+@mainscreen ANA EKRAN
 - Ana ekran: sayfa üstteki camın altında bölümler halinde kayar (Sonraki saatler, Beş günlük tahmin, Hava ayrıntıları); düğmeler ve pil altta yüzer.
 - Beş günlük tahmin: 3–5. günler ilk dokunuşa kadar her 3 saniyede kendiliğinden ilerler.
 - Büyük pusula: listedeki bir yere dokunmak işaretini pusulada gösterir; aynı yöndeki yerler artık üst üste binmez.
@@ -175,7 +175,7 @@ Sürüm 1.4 (v.1.400 – v.1.520)
 - Çiftçi düğmesi: düğmelerin yanındaki yaprak düğmesi çiftçi modunu kapatır; başka bir yer onu korur.
 - Operasyonel durum: bir parselin ekranında, yalnızca gerektiğinde, ilaçlama kararı, nedeni ve sonraki 24 saatin riskleri.
 - Sekmeler: yer ve parseller adın altında sekmelerde (yatayda altta); parsel ekranı 1–4. bölümlerde.
-@update GÜNCELLEMELER
+@download GÜNCELLEMELER
 - Güncellemeler: uygulama artık kendi başına güncelleme aramıyor, yalnızca ⚙︎ › Güncellemeleri denetle'ye dokunduğunuzda; yeni sürüm tarayıcıda iner ve siz onu indirilen dosyadan yüklersiniz.
 @parcel PARSELLER
 - Çöp kutusu: silinen parsel 15 gün boyunca GPS düğmesinin altındaki çöp kutusuna gider ve oradan geri yüklenebilir.
@@ -189,7 +189,7 @@ Sürüm 1.4 (v.1.400 – v.1.520)
 
 Sürüm 1.3 (v.1.300 – v.1.352)
 » Büyük pusula, açıklamalı kutular ve 4x2 · liste widget'ı.
-@layers ANA EKRAN
+@mainscreen ANA EKRAN
 - Büyük pusula: bulunduğunuz yer ilk sırada (gri); Paylaş ayrıca pencerenin görüntüsünü, yakındaki yerleri mesafeleriyle, pili, sıcaklıkları (hava, zemin, telefonun yüksekliğinde) ve rüzgârı gönderir.
 - Büyük pusula: Pusula kutusuna dokunmak pusulayı, GPS koordinatlarını ve en yakın 3 yerleşim yerini renkli gösterir; Paylaş koordinatları gönderir.
 - Dışa aktar / İçe aktar: yerlerinizi, favorilerinizi, parsellerinizi ve ayarlarınızı bir dosya ile başka bir cihaza taşır (Kaydet, Paylaş; Ekle veya Değiştir ile içe aktar).
@@ -204,7 +204,7 @@ Sürüm 1.3 (v.1.300 – v.1.352)
 
 Sürüm 1.2 (v.1.200 – v.1.292)
 » Üç kaynaktan güncellemeler, daha geniş çiftçi modu, yeni bildirimler ve 6 renk teması.
-@layers ANA EKRAN
+@mainscreen ANA EKRAN
 - Avrupa'da BİLGİ kutuları: kırağı, don, sis, donan yağmur, kuvvetli rüzgâr.
 - Hava simgeleri: temanın renklerinde; büyük olan ve günlerinkiler 3 saniye hareket eder, her yenilemeden sonra da.
 - Kamera şeridi: dikeyde saat, bağlantı ve tarih kameranın yanında durur (Android 9+).
@@ -219,7 +219,7 @@ Sürüm 1.2 (v.1.200 – v.1.292)
 @farm ÇIFTÇI MODU
 - ABD'de, çiftçi modunda: NWS, Kuraklık, Yangın, Dolu kutuları.
 - Çiftçi modu: Topraktaki sudan sonra yeni kutular: İlaçlama, Su dengesi, Fırtınalar, Sıcaklık toplamı, 16 gün.
-@update GÜNCELLEMELER
+@download GÜNCELLEMELER
 - Güncellemeden önce yükleme izni kontrolü ve ayarlara düğmeli Auto Blocker (Samsung) notu.
 - Güncellemeler: önce bağlantı kontrol edilir, zaten indirilmiş sürüm hemen kurulur, GitHub yanıt vermezse 5 denemeye kadar, ve neden gösterilir.
 - Üç kaynaktan güncelleme: GitHub, ikinci bir GitHub sunucusu ve Google Drive.

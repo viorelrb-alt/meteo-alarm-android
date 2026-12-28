@@ -16,7 +16,7 @@ final class SheetHelp {
 	static String of(String icon, String title) {
 		if (icon == null) return null;
 		if (icon.equals("mountain")) return title.equals(Tr.t("Terrain", "Terenul")) ? PlotPage.helpTerrainWindow() + "\n\n" + PlotPage.helpGround() : PlotPage.helpGround();
-		if (icon.equals("layers")) return PlotPage.helpTerrainWindow() + "\n\n" + Tr.t("Soil data are Open-Meteo model estimates, not measurements; nearby parcels can show the same values.",
+		if (icon.equals("parceldata")) return PlotPage.helpTerrainWindow() + "\n\n" + Tr.t("Soil data are Open-Meteo model estimates, not measurements; nearby parcels can show the same values.",
 				"Datele solului sunt estimări ale modelului Open-Meteo, nu măsurători; parcelele apropiate pot avea aceleași valori.");
 		if (icon.equals("history")) return Tr.t("The seasons of the parcel, the comparison between them, all the records and the exports.",
 					"Sezoanele parcelei, compararea lor, toate înregistrările și exporturile.");
@@ -29,7 +29,7 @@ final class SheetHelp {
 		if (icon.equals("upload") && title.startsWith(Tr.t("Export", "Exportă"))) return Tr.t("PDF · CSV saves the summary, the next 72 hours and the days in Downloads; the PDF also has the treatment register.", "PDF · CSV salvează rezumatul, următoarele 72 de ore și zilele în Descărcări; PDF-ul are și registrul de tratamente.") + " " + Tr.t("Export all (CSV, ZIP) saves all of the parcel's data in one archive: the log, the treatments, the irrigation, the weather days, the harvests and the seasons, as tables for Excel.", "Export tot (CSV, ZIP) salvează toate datele parcelei într-o arhivă: jurnalul, tratamentele, irigările, vremea pe zile, recoltele și sezoanele, ca tabele pentru Excel.");
 		if (icon.equals("log") && title.startsWith(Tr.t("Trial log", "Jurnal de probă"))) return Tr.t("The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.",
 				"Jurnalul de probă, deschis din ecranul parcelelor de exemplu, notează doar ce face Fermier 3.0. Îl salvezi în telefon și îl trimiți pentru analiză.");
-		if (icon.equals("map")) return null;
+		if (icon.equals("parcel")) return null;
 		return Tr.t("In Statistics, under RECORD, you add Irrigation, Measurement, Treatment and Note, each with its date. They feed the water balance and the pre-harvest interval.",
 				"În Statistici, sub ÎNREGISTREAZĂ, adaugi Irigare, Măsurătoare, Tratament și Notă, fiecare cu data ei. Ele intră în bilanțul apei și în timpul de pauză.") + "\n\n" + Tr.t("At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.",
 					"Sus, pe toate filele: alegi parcela și ce notezi (stropit, semănat, recoltat, irigare, măsurătoare, notă). Imediat după salvare, Anulează îl ia înapoi.");

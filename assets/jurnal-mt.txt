@@ -1,68 +1,68 @@
-Verżjoni attwali: v.3.025 · 28.12.2026
+Verżjoni attwali: v.3.025.01 · 28.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»@map Terren fuq il-mappa|Il-buttuna taħt l-għajn tiftaħ ir-riljiev tar-raba’.
-»@map Buttuna Terren|Mill-kaxxa tal-kontorn tiftaħ ir-riljiev tar-raba’.
-»@map Terren waħdu|Ir-riljiev tar-raba’ jitniżżel waħdu, mingħajr buttuna; ir-rapport PDF jistennieh.
-»@help Ikoni|Kull funzjoni issa għandha l-ikona tagħha.
+»@mountain Terren fuq il-mappa|Il-buttuna taħt l-għajn tiftaħ ir-riljiev tar-raba’.
+»@mountain Buttuna Terren|Mill-kaxxa tal-kontorn tiftaħ ir-riljiev tar-raba’.
+»@mountain Terren waħdu|Ir-riljiev tar-raba’ jitniżżel waħdu, mingħajr buttuna; ir-rapport PDF jistennieh.
+»@icons Ikoni|Kull funzjoni issa għandha l-ikona tagħha.
 »@help Għajnuna ġdida|Fuq l-iskrin kollu, bit-tab "Ibda minn hawn" u buttuni "Urini" li jiftħu t-tutorial fil-pass it-tajjeb.
 »@log Twissijiet skont il-belt|Ir-reġistru juri jekk iż-żona tal-belt kellhiex twissija jew jekk l-ismijiet ma jaqblux.
-»@parcel Qsim fuq l-iskrin kollu|Agħżel fit-tul jew fil-wisa’, kemm partijiet u kull erja; mexxi jew ikteb il-punti u agħżel l-uċuħ.
-»@map Koordinati|Aqrahom, editjahom u esportahom (CSV, KML) fis-sistema tal-pajjiż; fir-Rumanija Stereo 70 bid-dejta RomGEO.
-»@map Punt hawn|Fil-għalqa l-kantuniera titqiegħed fejn qiegħed, bl-iżball GPS ħdejha.
-»@parcel Karti mitwijin|L-ismijiet tar-raba’ jinsabu f’ringiela mexjin; il-leġġenda tat-terren hija linja kkulurita.
-»@parcel Fermier 3.0, fażi 2|Paġna ġdida b'erba' tabs: Illum, Ġurnal, Produzzjoni, Storja. Ir-raxx, iż-żrigħ u l-ħsad jitniżżlu f'2-3 tapes, b'Ikkanċella wara l-ħażna.
-»@parcel PDF bit-territorju|Il-PDF tal-appezzament għandu fuq nett it-taqsima „It-territorju tal-appezzament“: ir-rilievo bil-kulur, it-tramuntana, l-iskala u ċ-ċifri.
-»@parcel Buttuni tal-mappa|L-iskala u l-leġġenda huma fuq il-lemin; Koordinati jiftaħ il-kantunieri.
-»@map Terren|L-istampa turi l-għoli, iż-żurżieqa u fejn jinġema' l-ilma, b'leġġenda.
+»@split Qsim fuq l-iskrin kollu|Agħżel fit-tul jew fil-wisa’, kemm partijiet u kull erja; mexxi jew ikteb il-punti u agħżel l-uċuħ.
+»@coords Koordinati|Aqrahom, editjahom u esportahom (CSV, KML) fis-sistema tal-pajjiż; fir-Rumanija Stereo 70 bid-dejta RomGEO.
+»@pointhere Punt hawn|Fil-għalqa l-kantuniera titqiegħed fejn qiegħed, bl-iżball GPS ħdejha.
+»@compact Karti mitwijin|L-ismijiet tar-raba’ jinsabu f’ringiela mexjin; il-leġġenda tat-terren hija linja kkulurita.
+»@f3 Fermier 3.0, fażi 2|Paġna ġdida b'erba' tabs: Illum, Ġurnal, Produzzjoni, Storja. Ir-raxx, iż-żrigħ u l-ħsad jitniżżlu f'2-3 tapes, b'Ikkanċella wara l-ħażna.
+»@pdf PDF bit-territorju|Il-PDF tal-appezzament għandu fuq nett it-taqsima „It-territorju tal-appezzament“: ir-rilievo bil-kulur, it-tramuntana, l-iskala u ċ-ċifri.
+»@mapbtns Buttuni tal-mappa|L-iskala u l-leġġenda huma fuq il-lemin; Koordinati jiftaħ il-kantunieri.
+»@mountain Terren|L-istampa turi l-għoli, iż-żurżieqa u fejn jinġema' l-ilma, b'leġġenda.
 »@map Fuq il-mappa|Fl-istatistika ta' għalqa, tiftaħ il-mappa fuqha.
-»@parcel Raba' fuq il-mappa (Fermier 3.0)|Il-lapes jiftaħ il-mappa: Kontorn u Aqsam, b'issejvjar wieħed.
-»@map Terren|Saff fuq is-satellita jew il-mappa; ir-riljiev jitniżżel waħdu.
-»@map Skala tal-mappa|Linja ta' 2 cm; messha għall-ispjegazzjoni. Iż-żoom jieqaf fi 18.
+»@outline Raba' fuq il-mappa (Fermier 3.0)|Il-lapes jiftaħ il-mappa: Kontorn u Aqsam, b'issejvjar wieħed.
+»@mountain Terren|Saff fuq is-satellita jew il-mappa; ir-riljiev jitniżżel waħdu.
+»@scale Skala tal-mappa|Linja ta' 2 cm; messha għall-ispjegazzjoni. Iż-żoom jieqaf fi 18.
 »@parcel Lista tar-raba'|L-ismijiet, l-uċuħ u t-twissijiet jidhru sħaħ.
-»@parcel Fermier 3.0 (qed isir)|It-tutorja fis-Settings issa jinkludi Fermier 3.0. Ikkanċella u Salva dejjem jidhru fid-dejta tal-parcella.
-»@parcel Wiċċ mitluf|Id-data, il-kawża u kemm; jibqa' fl-Istaġuni u fil-PDF.
+»@f3 Fermier 3.0 (qed isir)|It-tutorja fis-Settings issa jinkludi Fermier 3.0. Ikkanċella u Salva dejjem jidhru fid-dejta tal-parcella.
+»@lost Wiċċ mitluf|Id-data, il-kawża u kemm; jibqa' fl-Istaġuni u fil-PDF.
 »@log Djarju|Iżomm l-aħħar 30 jum.
-»@parcel Għażla tal-għelieqi|Lista bil-marki li ma titħarrikx meta tagħżel.
-»@parcel Esporta kollox|Id-dejta kollha tal-għalqa bħala tabelli għal Excel, f'arkivju wieħed.
-»@parcel Kopji bla għażla ta' folder|L-app iżżommhom waħidha u turihom meta tirrestawra.
-»@parcel Staġuni|Il-ħsad tal-għalqa bix-xita, tisqija u trattamenti; qabbel tnejn.
-»@parcel Kopja ta' riżerva|Tal-għelieqi, bl-idejn jew awtomatika, b'esportazzjoni għal Google Drive.
-»@info Tfakkira tal-kopja|Notifika u kaxxa kkulurita f'⚙︎.
-»@parcel Sustanza attiva|Kamp ġdid fit-trattament, stampat fil-PDF.
-»@parcel Stima tal-ħsad|Il-maturità tal-varjetà (bikrija, nofs, tard) u t-temperaturi tar-raba' stess.
-»@parcel Twissijiet tal-għelieqi|Minn ⚙︎ › Twissijiet: avviż għal riskju għoli ta’ mard u fi tmiem il-perjodu ta’ stennija.
-»@parcel Reġistru tat-trattamenti|Ir-rapport PDF tal-Istatistiċi jispiċċa bit-trattamenti kollha tar-raba'.
-»@parcel Riżerva tal-ilma stmata|Fl-Istatistika, Ilma u Ħamrija: l-ilma li fadal fil-ħamrija, jum b’jum, skont l-istadju tal-wiċċ tar-raba’ u t-tisqija tiegħek.
-»@info It-tutorial iċaqlaq il-paġna|Il-parti spjegata tidher sħiħa fil-qafas, anke jekk il-paġna kienet skrolljata.
-»@info Tutorja fi tliet partijiet|It-temp bil-widgets, il-modalità tal-bidwi u n-navigazzjoni; il-(?) ukoll fuq l-iskrins normali.
-»@parcel Il-buttuna (?)|Fuq kull skrin tal-bidwi; l-għajnuna dejjem toqgħod fl-iskrin.
-»@parcel Tutorja Fermier|Simulazzjoni pass pass; il-buttuna (?) tispjega l-iskrin.
-»@parcel Riskju ta’ mard skont il-għalla|Il-patata, id-dielja u ċ-ċereali għandhom regoli tagħhom.
-»@parcel Illum fuq l-għalqa|Bexx, mard, ilma u stennija f’linja waħda.
-»@about Sorsi u liċenzji|F’„Dwar“, buttuna „Iftaħ“.
-»@parcel Intervall qabel il-ħsad|Wara trattament l-għalqa turi sa meta m’għandekx taħsad.
-»@map Il-marka tiegħi|Punt kull 10 minuti.
-»@map Ritorn gwidat|Lura mal-marka tiegħek.
-»@map Żona ssejvjata|Taħdem mingħajr internet, bir-rilievo.
-»@share Ibgħat l-app|Test iqsar u stampa.
+»@ticklist Għażla tal-għelieqi|Lista bil-marki li ma titħarrikx meta tagħżel.
+»@upload Esporta kollox|Id-dejta kollha tal-għalqa bħala tabelli għal Excel, f'arkivju wieħed.
+»@transfer Kopji bla għażla ta' folder|L-app iżżommhom waħidha u turihom meta tirrestawra.
+»@history Staġuni|Il-ħsad tal-għalqa bix-xita, tisqija u trattamenti; qabbel tnejn.
+»@transfer Kopja ta' riżerva|Tal-għelieqi, bl-idejn jew awtomatika, b'esportazzjoni għal Google Drive.
+»@reminder Tfakkira tal-kopja|Notifika u kaxxa kkulurita f'⚙︎.
+»@spray Sustanza attiva|Kamp ġdid fit-trattament, stampat fil-PDF.
+»@wheat Stima tal-ħsad|Il-maturità tal-varjetà (bikrija, nofs, tard) u t-temperaturi tar-raba' stess.
+»@disease Twissijiet tal-għelieqi|Minn ⚙︎ › Twissijiet: avviż għal riskju għoli ta’ mard u fi tmiem il-perjodu ta’ stennija.
+»@pdf Reġistru tat-trattamenti|Ir-rapport PDF tal-Istatistiċi jispiċċa bit-trattamenti kollha tar-raba'.
+»@reserve Riżerva tal-ilma stmata|Fl-Istatistika, Ilma u Ħamrija: l-ilma li fadal fil-ħamrija, jum b’jum, skont l-istadju tal-wiċċ tar-raba’ u t-tisqija tiegħek.
+»@tour It-tutorial iċaqlaq il-paġna|Il-parti spjegata tidher sħiħa fil-qafas, anke jekk il-paġna kienet skrolljata.
+»@tour Tutorja fi tliet partijiet|It-temp bil-widgets, il-modalità tal-bidwi u n-navigazzjoni; il-(?) ukoll fuq l-iskrins normali.
+»@help Il-buttuna (?)|Fuq kull skrin tal-bidwi; l-għajnuna dejjem toqgħod fl-iskrin.
+»@tour Tutorja Fermier|Simulazzjoni pass pass; il-buttuna (?) tispjega l-iskrin.
+»@disease Riskju ta’ mard skont il-għalla|Il-patata, id-dielja u ċ-ċereali għandhom regoli tagħhom.
+»@today Illum fuq l-għalqa|Bexx, mard, ilma u stennija f’linja waħda.
+»@info Sorsi u liċenzji|F’„Dwar“, buttuna „Iftaħ“.
+»@hourglass Intervall qabel il-ħsad|Wara trattament l-għalqa turi sa meta m’għandekx taħsad.
+»@trail Il-marka tiegħi|Punt kull 10 minuti.
+»@goback Ritorn gwidat|Lura mal-marka tiegħek.
+»@offmap Żona ssejvjata|Taħdem mingħajr internet, bir-rilievo.
+»@plane Ibgħat l-app|Test iqsar u stampa.
 »@log Log|Bl-email imur dritt għand l-awtur.
 =- Disinn|Tisfumar vera fit-truf tal-kaxxi li jiskrollaw, it-tieqa Listi tal-bliet hija opaka, il-kumpass dejjem jiftaħ il-pożizzjoni vera tiegħek.
 »? Ara d-dettalji kollha|Dettalji · v.2.334
 »» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.334:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
-»»@city Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti. Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
+»»@houses Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti. Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
 »»@map Mapep|Saffi, leġġenda u ▶ l-istess fuq il-mapep kollha. Żid lokalità barra mill-pajjiż u l-app tniżżel it-toroq tagħha, ir-reġjun u l-lokalitajiet tal-pajjiż. Bla internet tara fejn qiegħed u d-direzzjoni lejn l-eqreb lokalità. Tniżżil juri l-persentaġġ, ikompli barra l-app b'notifika u jerġa' jibda waħdu meta jerġa' jiġi l-internet.
-»»@map Navigazzjoni|Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
+»»@bigcompass Navigazzjoni|Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
 »»@gear Settings|Menu aktar sempliċi.
-»»@update Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni. It-tbassir jidher minnufih; twissijiet u terrimoti jiġu wara. It-twissijiet jintalbu l-aktar kull 15-il minuta. Bil-lejl, aġġornament wieħed fis-siegħa; u meta jinfetaħ it-telefon, jekk it-temp ikun eqdem minn 15-il minuta.
-»»@layers Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
+»»@download Aġġornamenti|Download fil-browser; l-Iftaħ tiegħu jibda l-installazzjoni. It-tbassir jidher minnufih; twissijiet u terrimoti jiġu wara. It-twissijiet jintalbu l-aktar kull 15-il minuta. Bil-lejl, aġġornament wieħed fis-siegħa; u meta jinfetaħ it-telefon, jekk it-temp ikun eqdem minn 15-il minuta.
+»»@mainscreen Skrin ewlieni|Il-buttuni tat-telefon ma jgħattuhx aktar.
 »»@widget Widgets|Kulur wieħed u Ċar jew Skur għall-widgets kollha b'“Tema tal-widget”, li jinbidel minn kwalunkwe wieħed; it-tema tal-app ma tbiddilhomx. Sakemm it-twissijiet ma jkunux disponibbli, il-widget juri l-ħin tal-aħħar tajbin. Il-lokalità ssegwi l-pożizzjoni tat-telefon (default) jew tibqa' fil-magħżula, għal kull widget. Is-settings kollha f'tieqa waħda, bid-dehra minn qabel dejjem tidher. Barra mill-pajjiż, bl-internet, il-widget isib l-isem tal-lokalità online.
-»»@check Permessi|“Ippermetti l-ħin kollu”, biex il-widgets isegwu l-pożizzjoni tiegħek bl-app magħluqa.
+»»@shield Permessi|“Ippermetti l-ħin kollu”, biex il-widgets isegwu l-pożizzjoni tiegħek bl-app magħluqa.
 »»@log Log|Wara aġġornament, l-iżbalji li diġà ġew eżaminati ma jibqgħux jingħaddu. Iżżomm l-aħħar 14-il jum; tittestja s-servizz il-ġdid ta' MeteoAlarm. “Neħħi l-iżbalji analizzati” ineħħi għal dejjem l-iżbalji li diġà ġew eżaminati. Id-durata ta’ kull parti tat-tniżżil.
-»»@roll Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti. Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
+»»@alert Twissijiet|Jekk MeteoAlarm ma jirrispondix, jibqgħu l-aħħar twissijiet tajbin u jintalbu mill-ġdid wara 3 minuti. Il-messaġġ “is-servers ma jwiġbux” jisparixxi weħdu meta jerġgħu jiġu t-twissijiet.
 »»@quake Terremoti|Il-lista ssejvjata tidher mill-ewwel; jekk is-server jonqos, tibqa’ l-aħħar lista tajba.
-»»@info X'hemm ġdid|Sommarju qasir tal-verżjoni u, meta titlob, id-dettalji kollha.
-@map NAVIGAZZJONI
+»»@news X'hemm ġdid|Sommarju qasir tal-verżjoni u, meta titlob, id-dettalji kollha.
+@bigcompass NAVIGAZZJONI
 - M'hemmx aktar tfittxija ta' toroq: sakemm tkun għaddejja n-navigazzjoni tal-emerġenza, l-app tisejvja punt kull 10 minuti jekk mxejt aktar minn 100 m. „It-traċċa tiegħi“ turihom u twasslek lura lejn dak li tmiss, b'twissija jekk tmur fid-direzzjoni ħażina. Meta toħroġ mill-app, l-iskrin ma jinbidilx u ma jintilfu l-ebda dejta. Issejvja ż-żona (25 km, 40 km fil-muntanji) u l-mappa turi r-relief, anke mingħajr internet.
 - Rotot fuq toroq lejn l-eqreb 3 lokalitajiet, b'vleġġa, distanza u koordinati, mill-buttuna tal-kumpass; gwida bi skrin mitfi; in-numru tal-emerġenza tal-pajjiż tiegħek; it-toroq taż-żona jitniżżlu weħidhom meta jidher l-internet.
 - Ħsejjes u vibrazzjoni jgħidulek meta ddur u meta tkun barra mit-triq; ippermetti l-pożizzjoni dejjem.
@@ -81,14 +81,14 @@ Verżjoni attwali: v.3.025 · 28.12.2026
 - It-tikka l-blu hija t-telefown tiegħek; il-buttuna ⌖ tiċċentra l-mappa fuqek.
 - Borra minflok Xita meta tagħmel il-borra; il-medda tal-kuluri turi l-firxa fuq il-mappa.
 - Kolonna tas-saffi, leġenda u ▶ bħal fuq il-mappa Għelieqi; ▶ idoqq is-sigħat madwar il-mument li tagħfsu.
-@city LOKALITAJIET
+@houses LOKALITAJIET
 - Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.
 - L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti.
 - Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom.
 - Għafsa twila: immarka, ċaqlaq bis-sinjal taċ-ċaqliq, Tikketta (Dar, Razzett jew isem tiegħek) u Ħassar.
 @bell NOTIFIKI
 - Sommarju ta' filgħodu (6–10): massimu/minimu, l-aqwa sigħat barra, bijometeo.
-@update AĠĠORNAMENTI
+@download AĠĠORNAMENTI
 - Mod tal-aġġornament ▾: Mill-browser jew Mill-app (b'twissija ta' Play Protect).
 - Wara download ġdid, l-APK il-qadim imur fil-landa.
 - Tista' taqbeż verżjoni.
@@ -96,7 +96,7 @@ Verżjoni attwali: v.3.025 · 28.12.2026
 - Lokalità: issegwi l-pożizzjoni tiegħek jew tibqa' fil-magħżula; is-settings jinfetħu f'posthom.
 - Żina skont it-temp: borra, ċpar, xita, xemx…
 - Tmiss: l-app, aġġornament jew boxxla.
-@check QABEL MA TIBDA
+@shield QABEL MA TIBDA
 - Ippermetti l-ħin kollu: il-post fl-isfond, għall-widgets.
 - Il-permessi kollha f'paġna waħda.
 @gear SETTINGS
@@ -105,7 +105,7 @@ Verżjoni attwali: v.3.025 · 28.12.2026
 
 Verżjoni 2 (v.2.000 – v.2.241)
 » Modalità tal-bidwi b'biċċiet ta' art u statistika, mappa tat-temp, diversi lokalitajiet, terremoti u temi ġodda.
-@update AĠĠORNAMENTI
+@download AĠĠORNAMENTI
 - Iċċekkja għal aġġornamenti, jew il-kaxxa fuq nett ta' ⚙︎ meta tinstab verżjoni ġdida. Niżżel: it-telefon iniżżilha f'Downloads u l-app tiċċekkjaha; Installa jiftaħ Downloads, fejn tektek il-fajl. Aqbeż din il-verżjoni: ma titħabbarx aktar. L-app tiċċekkja l-fajl imniżżel: din l-app, verżjoni aktar ġdida, l-istess firma; inkella tħassru. Fuq Samsung tfakkrek titfi l-Auto Blocker; Sigurtà tiftaħ il-paġna tiegħu.
 - Kaxxa Verżjoni ġdida: kaxxa qasira fuq nett ta' ⚙︎ meta jkun hemm verżjoni ġdida; tagħfisa fuqha tibda t-tniżżil.
 @parcel GĦELIEQI
@@ -119,7 +119,7 @@ Verżjoni 2 (v.2.000 – v.2.241)
 - Statistika: għal kull għalqa, l-Azzjoni tal-ġurnata u 4 tabs: Operazzjonali (it-tieqa tal-isprejjar siegħa b'siegħa, tnixxif tal-qtar (ΔT), riħ, werqa mxarrba), Ilma u Ħamrija (xita, evaporazzjoni, ħamrija f'6 u 18 cm), Staġun (gradi-jum kontra s-sena l-oħra, stadju stmat) u Riskji 72 h (mard fungali, ġlata fl-art, sħana, riħ u silġ); issejvjar bħala PDF jew CSV.
 - Status operazzjonali: fuq, il-wiċċ u d-data taż-żriegħ; b'wiċċ, is-sentenza tqis ukoll it-tnixxif tal-qtar (ΔT) u l-marda tiegħu.
 - Storja u tbassir: kaxkar l-indikatur fuq jum li għadda; il-valuri tiegħu jidhru f'kaxxa taħt il-grafika u wara 10 s jerġa' lura għal-lum.
-@city LOKALITAJIET
+@houses LOKALITAJIET
 - Kards tal-lokalitajiet: fuq tablet u f'landscape huma wesgħin daqs it-test tagħhom u joqogħdu f'ringieli u kolonni; f'portrait fuq telefon isem twil wisq jieħu ittri iżgħar; f'landscape it-tfittxija żżomm id-daqs tal-portrait.
 - Lista tal-lokalitajiet: il-buttuna Lokalitajiet tiftaħ il-lista fil-kulur tat-tema; Agħżel tħassar waħda jew aktar (l-aħħar waħda tibqa'), u s-sinjal ⌃⌄ miżmum u mkaxkar 'il fuq jew 'l isfel jibdel l-ordni; kull lokalità żżomm it-temp issejvjat tagħha.
 - Tfittxija fuq il-mappa: il-lenti tiftaħ il-mappa bit-tfittxija t'isfel; tagħfisa fuq post jew fuq l-isem ta' lokalità turi t-temperatura tagħha, Dettalji (il-jiem li ġejjin) u Żid. Il-mappa hija sempliċi u ċara, bl-ismijiet tal-lokalitajiet miktubin kbar (anki fuq il-mappa tal-għelieqi). Lokalitajiet oħra jidhru biss meta jibdew bħall-isem miktub (mill-inqas 6 ittri jew 60% minnu).
@@ -139,7 +139,7 @@ Verżjoni 2 (v.2.000 – v.2.241)
 - Qabel ma tibda: fl-ewwel bidu u wara aġġornament, sakemm jonqos xi ħaġa: Post, Notifiki u Ħidma fl-isfond f'paġna waħda, kull waħda b'Ippermetti; Ippermetti kollox jitlobhom wieħed wara l-ieħor.
 - Reġistru: daqs, linji u żbalji fuq karta; Ara r-reġistru jiftaħ il-linji (Kollha, Żbalji, Illum, Ilbieraħ; messa twila tikkopja linja); Aqsam u Issejvja fil-qiegħ tal-iskrin. L-iżbalji solvuti huma fl-aħħar tar-reġistru u ma jingħaddux; il-problemi tan-netwerk huma twissijiet.
 - Temi: 6 temi bl-isfond, il-kards u l-kulur tagħhom (Grafit, Pewnija, Għasel, Foresta, Oċean, Lavanda), kull waħda ċara u skura; it-tikek f'⚙︎ › Tema għandhom il-kulur tat-tema.
-@layers SKRIN EWLIENI
+@mainscreen SKRIN EWLIENI
 - Aktar lokalitajiet: kull lokalità fil-lista għandha l-iskrin prinċipali tagħha; swajp lejn ix-xellug jew il-lemin fuq it-temp issa jgħaddi għal dik ta' wara, fl-ordni tal-lista.
 - Bijometeo: fil-kaxxa tal-pressjoni, nota meta l-pressjoni tinbidel malajr (3 hPa jew aktar) jew għada jkun 8° iktar kiesaħ jew sħun; indikattiv biss.
 - Buttuna Lokalitajiet: il-buttuna tonda bl-ikona tad-djar (f'portrait fuq il-lemin tal-isem, f'landscape fuq il-faxxa ta' fuq, qabel ir-rokna tagħha) tiftaħ il-lista tal-lokalitajiet.
@@ -160,7 +160,7 @@ Verżjoni 2 (v.2.000 – v.2.241)
 
 Verżjoni 1.4 (v.1.400 – v.1.520)
 » Il-paġna Biċċiet ta' art, l-iskrin ewlieni f'taqsimiet, settings ġodda u temi tal-ikoni.
-@update AĠĠORNAMENTI
+@download AĠĠORNAMENTI
 - Aġġornamenti: l-app ma tibqax tfittex aġġornamenti waħedha, biss meta tagħfas ⚙︎ › Iċċekkja għal aġġornamenti; il-verżjoni l-ġdida titniżżel fil-browser u int tinstallaha mill-fajl imniżżel.
 @parcel GĦELIEQI
 - Biċċa art ġdida: il-labra tibda f'nofs il-mappa li tara; il-buttuna GPS iġġibha fejn int.
@@ -181,7 +181,7 @@ Verżjoni 1.4 (v.1.400 – v.1.520)
 - Lingwa tal-wiri: buttuni f'⚙︎, 2 f'kull ringiela: Ingliż u l-lingwi tal-pajjiż (fl-Istati Uniti Ingliż u Spanjol); fir-Rumanija “Lingwi oħra (minoranzi)” turi l-bqija.
 - Settings: il-menu ⚙︎ issa huwa tieqa b'taqsimiet, swiċċijiet, temi tal-kulur u l-bar Sistema u appoġġ; tiġġedded billi tiġbed l-iskrin 'l isfel jew tmiss “aġġornat”.
 - Tema tal-ikoni: 6 temi tal-ikoni tat-temp (Klassiku, Tleqq, Ċatt, Realistiku, Atmosferiku, Kontorn), jintgħażlu b'tikek ikkuluriti f'⚙︎; fl-app u fuq il-widgets.
-@layers SKRIN EWLIENI
+@mainscreen SKRIN EWLIENI
 - Boxxla kbira: mess fuq lokalità fil-lista juri l-marka tagħha fuq il-boxxla; lokalitajiet fl-istess direzzjoni ma jirkbux aktar fuq xulxin.
 - Skrin ewlieni: il-paġna tiskrolla taħt il-ħġieġ ta' fuq, f'taqsimiet (Is-siegħat li ġejjin, Tbassir għal ħamest ijiem, Dettalji tat-temp); il-buttuni u l-batterija jżommu f'wiċċ l-ilma isfel.
 - Tbassir għal ħamest ijiem: il-jiem 3–5 jinbidlu waħedhom kull 3 sekondi sal-ewwel mess.
@@ -189,7 +189,7 @@ Verżjoni 1.4 (v.1.400 – v.1.520)
 
 Verżjoni 1.3 (v.1.300 – v.1.352)
 » Il-boxxla l-kbira, kaxxi bi spjegazzjonijiet u l-widget 4x2 · lista.
-@layers SKRIN EWLIENI
+@mainscreen SKRIN EWLIENI
 - Boxxla kbira: il-lokalità fejn int tidher l-ewwel (griż); Aqsam jibgħat ukoll stampa tat-tieqa, il-lokalitajiet fil-qrib bid-distanzi, il-batterija, it-temperaturi (arja, art, fl-għoli tat-telefon) u r-riħ.
 - Boxxla kbira: tagħfisa fuq il-kaxxa Boxxla turi l-boxxla, il-koordinati GPS u l-eqreb 3 lokalitajiet bil-kuluri; Aqsam jibgħat il-koordinati.
 - Esporta / Importa: jittrasferixxi l-postijiet, il-favoriti, il-biċċiet tal-art u s-settings tiegħek għal apparat ieħor permezz ta' fajl (Issejvja, Aqsam; Importa b'Żid jew Ibdel).
@@ -204,7 +204,7 @@ Verżjoni 1.3 (v.1.300 – v.1.352)
 
 Verżjoni 1.2 (v.1.200 – v.1.292)
 » Aġġornamenti minn tliet sorsi, modalità tal-bidwi akbar, notifiki ġodda u 6 temi ta' kulur.
-@update AĠĠORNAMENTI
+@download AĠĠORNAMENTI
 - Aġġornamenti minn tliet sorsi: GitHub, it-tieni server ta' GitHub u Google Drive.
 - Aġġornamenti: l-ewwel tiġi ċċekkjata l-konnessjoni, verżjoni diġà mniżżla tiġi installata mill-ewwel, sa 5 tentattivi meta GitHub ma jwieġibx, u tintwera r-raġuni.
 - Qabel aġġornament, kontroll tal-permess tal-installazzjoni u nota dwar Auto Blocker (Samsung) b'buttuna għas-settings.
@@ -218,7 +218,7 @@ Verżjoni 1.2 (v.1.200 – v.1.292)
 - Notifika ta’ INFORMAZZJONI separata anke għall-lokalità.
 - Notifiki bħall-app tat-Temp tat-telefon (“Post | Xita”): xita jew borra fis-siegħa li ġejja u, wara t-8 ta' filgħaxija, għal għada, għall-lokalità u l-għelieqi; l-ebda avviż meta Open-Meteo jerġa' jwieġeb.
 - Notifiki ta' INFORMAZZJONI separati għal kull għalqa: ġlata bajda, silġ, ċpar, xita ffriżata, buffuri qawwija.
-@layers SKRIN EWLIENI
+@mainscreen SKRIN EWLIENI
 - Faxxa tal-kamera: f'portrait l-arloġġ, il-konnessjoni u d-data huma ħdejn il-kamera (Android 9+).
 - Grafika tal-preċipitazzjoni u kaxxi ta' 4 sigħat: tagħfisa turi ċ-ċans u l-ammont ta' kull siegħa, imbagħad tispjega l-grafika.
 - Ikona tal-konnessjoni ħdejn l-arloġġ: Wi-Fi jew data mobbli bis-saħħa tas-sinjal u t-tip (Wi-Fi 6, 5G…), jew mingħajr internet.

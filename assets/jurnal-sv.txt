@@ -1,68 +1,68 @@
-Nuvarande version: v.3.025 · 28.12.2026
+Nuvarande version: v.3.025.01 · 28.12.2026
 » Kort sagt, vad den här versionen ger:
-»@map Terräng på kartan|Knappen under ögat öppnar skiftets relief.
-»@map Knappen Terräng|Öppnar skiftets relief från konturens ruta.
-»@map Terräng av sig själv|Skiftets relief hämtas av sig själv, utan knapp; PDF-rapporten väntar på den.
-»@help Ikoner|Varje funktion har nu sin egen ikon.
+»@mountain Terräng på kartan|Knappen under ögat öppnar skiftets relief.
+»@mountain Knappen Terräng|Öppnar skiftets relief från konturens ruta.
+»@mountain Terräng av sig själv|Skiftets relief hämtas av sig själv, utan knapp; PDF-rapporten väntar på den.
+»@icons Ikoner|Varje funktion har nu sin egen ikon.
 »@help Ny hjälp|På hela skärmen, med fliken ”Börja här” och knappar ”Visa mig” som öppnar genomgången vid rätt steg.
 »@log Varningar per ort|Loggen visar om ortens område hade en varning eller om namnen inte stämmer.
-»@parcel Dela på hela skärmen|Välj längd eller bredd, antal delar och varje areal; flytta eller skriv punkterna och välj gröda.
-»@map Koordinater|Läs, redigera och exportera (CSV, KML) i landets system; i Rumänien Stereo 70 med RomGEO-data.
-»@map Punkt här|I fält hamnar hörnet där du står, med GPS-felet bredvid.
-»@parcel Hopfällda kort|Skiftenas namn står i en rullande rad; terrängens teckenförklaring är en färgad linje.
-»@parcel Fermier 3.0, fas 2|Ny sida med fyra flikar: Idag, Journal, Produktion, Historik. Besprutning, sådd och skörd noteras med 2-3 tryck, med Ångra efter sparande.
-»@parcel PDF med terräng|Skiftets PDF har överst avsnittet ”Skiftets terräng”: relief i färg, norr, skala och siffror.
-»@parcel Kartknappar|Skalan och terrängförklaringen finns uppe till höger; Koordinater öppnar hörnen.
-»@map Terräng|Bilden visar höjd, lutning och var vatten kan samlas, med förklaring.
+»@split Dela på hela skärmen|Välj längd eller bredd, antal delar och varje areal; flytta eller skriv punkterna och välj gröda.
+»@coords Koordinater|Läs, redigera och exportera (CSV, KML) i landets system; i Rumänien Stereo 70 med RomGEO-data.
+»@pointhere Punkt här|I fält hamnar hörnet där du står, med GPS-felet bredvid.
+»@compact Hopfällda kort|Skiftenas namn står i en rullande rad; terrängens teckenförklaring är en färgad linje.
+»@f3 Fermier 3.0, fas 2|Ny sida med fyra flikar: Idag, Journal, Produktion, Historik. Besprutning, sådd och skörd noteras med 2-3 tryck, med Ångra efter sparande.
+»@pdf PDF med terräng|Skiftets PDF har överst avsnittet ”Skiftets terräng”: relief i färg, norr, skala och siffror.
+»@mapbtns Kartknappar|Skalan och terrängförklaringen finns uppe till höger; Koordinater öppnar hörnen.
+»@mountain Terräng|Bilden visar höjd, lutning och var vatten kan samlas, med förklaring.
 »@map På kartan|I ett skiftes statistik öppnar den kartan på det.
-»@parcel Skiftet på kartan (Fermier 3.0)|Pennan öppnar kartan: Kontur och Dela, med ett Spara.
-»@map Terräng|Ett lager över satellit eller karta; reliefen hämtas själv.
-»@map Kartans skala|En linje på 2 cm; tryck för förklaring. Zoomen stannar på 18.
+»@outline Skiftet på kartan (Fermier 3.0)|Pennan öppnar kartan: Kontur och Dela, med ett Spara.
+»@mountain Terräng|Ett lager över satellit eller karta; reliefen hämtas själv.
+»@scale Kartans skala|En linje på 2 cm; tryck för förklaring. Zoomen stannar på 18.
 »@parcel Skifteslistan|Namn, grödor och varningar visas i sin helhet.
-»@parcel Fermier 3.0 (under arbete)|Handledningen i Inställningar omfattar nu även Fermier 3.0. Avbryt och Spara syns alltid i skiftets uppgifter.
-»@parcel Gröda förlorad|Datum, orsak och hur mycket; sparas i Säsonger och i PDF.
+»@f3 Fermier 3.0 (under arbete)|Handledningen i Inställningar omfattar nu även Fermier 3.0. Avbryt och Spara syns alltid i skiftets uppgifter.
+»@lost Gröda förlorad|Datum, orsak och hur mycket; sparas i Säsonger och i PDF.
 »@log Loggbok|Sparar de senaste 30 dagarna.
-»@parcel Val av skiften|En lista med bockar som ligger still när du väljer.
-»@parcel Exportera allt|Skiftets alla data som tabeller för Excel, i ett arkiv.
-»@parcel Kopior utan att välja mapp|Appen sparar dem själv och visar dem vid återställning.
-»@parcel Säsonger|Skiftets skördar med regn, bevattning och behandlingar; jämför två.
-»@parcel Säkerhetskopia|Av skiftena, för hand eller automatiskt, med export till Google Drive.
-»@info Påminnelse om kopia|Avisering och färgad ruta i ⚙︎.
-»@parcel Verksamt ämne|Nytt fält vid behandling, med i PDF:en.
-»@parcel Skördeuppskattning|Sortens mognad (tidig, medel, sen) och skiftets egna temperaturer.
-»@parcel Skiftesvarningar|Under ⚙︎ › Varningar: avisering vid hög sjukdomsrisk och när karenstiden tar slut.
-»@parcel Sprutjournal|PDF-rapporten från Statistik slutar med skiftets alla behandlingar.
-»@parcel Beräknad vattenreserv|I Statistik, Vatten & mark: vattnet som finns kvar i jorden, dag för dag, efter grödans stadium och din bevattning.
-»@info Guiden flyttar sidan|Delen som förklaras syns hel i ramen, även om sidan var rullad.
-»@info Rundtur i tre delar|Väder med widgetar, lantbruksläge och navigering; (?) finns även på de vanliga skärmarna.
-»@parcel Knappen (?)|På varje lantbruksskärm; hjälpen ryms alltid på skärmen.
-»@parcel Fermier-guide|Simulering steg för steg; knappen (?) förklarar skärmen.
-»@parcel Sjukdomsrisk per gröda|Potatis, vin och spannmål har egna regler.
-»@parcel I dag på skiftet|Sprutning, sjukdom, vatten och karens på en rad.
-»@about Källor och licenser|Under ”Om”, knappen ”Öppna”.
-»@parcel Karenstid|Efter en behandling visar skiftet hur länge du inte får skörda.
-»@map Mitt spår|En punkt var 10:e minut.
-»@map Guidad återfärd|Tillbaka längs ditt eget spår.
-»@map Sparat område|Fungerar utan internet, med terräng.
-»@share Skicka appen|Kortare text och en bild.
+»@ticklist Val av skiften|En lista med bockar som ligger still när du väljer.
+»@upload Exportera allt|Skiftets alla data som tabeller för Excel, i ett arkiv.
+»@transfer Kopior utan att välja mapp|Appen sparar dem själv och visar dem vid återställning.
+»@history Säsonger|Skiftets skördar med regn, bevattning och behandlingar; jämför två.
+»@transfer Säkerhetskopia|Av skiftena, för hand eller automatiskt, med export till Google Drive.
+»@reminder Påminnelse om kopia|Avisering och färgad ruta i ⚙︎.
+»@spray Verksamt ämne|Nytt fält vid behandling, med i PDF:en.
+»@wheat Skördeuppskattning|Sortens mognad (tidig, medel, sen) och skiftets egna temperaturer.
+»@disease Skiftesvarningar|Under ⚙︎ › Varningar: avisering vid hög sjukdomsrisk och när karenstiden tar slut.
+»@pdf Sprutjournal|PDF-rapporten från Statistik slutar med skiftets alla behandlingar.
+»@reserve Beräknad vattenreserv|I Statistik, Vatten & mark: vattnet som finns kvar i jorden, dag för dag, efter grödans stadium och din bevattning.
+»@tour Guiden flyttar sidan|Delen som förklaras syns hel i ramen, även om sidan var rullad.
+»@tour Rundtur i tre delar|Väder med widgetar, lantbruksläge och navigering; (?) finns även på de vanliga skärmarna.
+»@help Knappen (?)|På varje lantbruksskärm; hjälpen ryms alltid på skärmen.
+»@tour Fermier-guide|Simulering steg för steg; knappen (?) förklarar skärmen.
+»@disease Sjukdomsrisk per gröda|Potatis, vin och spannmål har egna regler.
+»@today I dag på skiftet|Sprutning, sjukdom, vatten och karens på en rad.
+»@info Källor och licenser|Under ”Om”, knappen ”Öppna”.
+»@hourglass Karenstid|Efter en behandling visar skiftet hur länge du inte får skörda.
+»@trail Mitt spår|En punkt var 10:e minut.
+»@goback Guidad återfärd|Tillbaka längs ditt eget spår.
+»@offmap Sparat område|Fungerar utan internet, med terräng.
+»@plane Skicka appen|Kortare text och en bild.
 »@log Logg|Via e-post går den direkt till utvecklaren.
 =- Design|Äkta toning vid kanterna på rullande rutor, fönstret Ortslistor är ogenomskinligt, kompassen öppnar alltid din verkliga position.
 »? Visa alla detaljer|Detaljer · v.2.334
 »» Kort sagt, vad version 2.280 – 2.334 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
-»»@city Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag. Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.
+»»@houses Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag. Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.
 »»@map Kartor|Lager, teckenförklaring och ▶ lika på alla kartor. Lägg till en ort utomlands så laddar appen ned dess gator, regionen och landets orter. Utan internet ser du var du är och riktningen till närmaste ort. En nedladdning visar procenten, fortsätter utanför appen med en avisering och startar om av sig själv när internet är tillbaka.
-»»@map Navigering|Rutter på vägar till de 3 närmaste orterna med pil, avstånd och koordinater, från kompassknappen; vägledning med skärmen av; landets nödnummer; områdets vägar hämtas själva när internet dyker upp.
+»»@bigcompass Navigering|Rutter på vägar till de 3 närmaste orterna med pil, avstånd och koordinater, från kompassknappen; vägledning med skärmen av; landets nödnummer; områdets vägar hämtas själva när internet dyker upp.
 »»@gear Inställningar|En enklare meny.
-»»@update Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen. Prognosen visas direkt; varningar och jordbävningar kommer efteråt. Varningar hämtas högst var 15:e minut. På natten en uppdatering i timmen; också när telefonen låses upp, om vädret är äldre än 15 minuter.
-»»@layers Huvudskärm|Telefonens knappar täcker den inte längre.
+»»@download Uppdateringar|Hämtas i webbläsaren; dess Öppna startar installationen. Prognosen visas direkt; varningar och jordbävningar kommer efteråt. Varningar hämtas högst var 15:e minut. På natten en uppdatering i timmen; också när telefonen låses upp, om vädret är äldre än 15 minuter.
+»»@mainscreen Huvudskärm|Telefonens knappar täcker den inte längre.
 »»@widget Widgetar|En färg och Ljus eller Mörk för alla widgetar med ”Widgettema”, ändras från vilken som helst; appens tema ändrar dem inte. Så länge varningarna inte är tillgängliga visar widgeten tiden för de senaste goda. Orten följer telefonens position (standard) eller stannar på den valda, för varje widget. Alla inställningar i ett fönster, med förhandsvisningen alltid synlig. Utomlands hittar widgeten ortens namn online när det finns internet.
-»»@check Behörigheter|”Tillåt alltid”, så att widgetarna följer din position när appen är stängd.
+»»@shield Behörigheter|”Tillåt alltid”, så att widgetarna följer din position när appen är stängd.
 »»@log Logg|Efter en uppdatering räknas fel som redan granskats inte längre. Sparar de senaste 14 dagarna; testar den nya MeteoAlarm-tjänsten. ”Radera analyserade fel” tar bort de redan granskade felen för gott. Tiden för varje del av en hämtning.
-»»@roll Varningar|Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter. Meddelandet ”servrarna svarar inte” försvinner av sig självt när varningarna är tillbaka.
+»»@alert Varningar|Svarar inte MeteoAlarm ligger de senaste goda varningarna kvar och hämtas igen om 3 minuter. Meddelandet ”servrarna svarar inte” försvinner av sig självt när varningarna är tillbaka.
 »»@quake Jordbävningar|Den sparade listan visas direkt; vid serverfel finns den senaste goda listan kvar.
-»»@info Nyheter|En kort sammanfattning av versionen och, vid behov, alla detaljer.
-@map NAVIGERING
+»»@news Nyheter|En kort sammanfattning av versionen och, vid behov, alla detaljer.
+@bigcompass NAVIGERING
 - Ingen gatusökning längre: medan nödnavigeringen pågår sparar appen en punkt var 10:e minut om du rört dig mer än 100 m. „Mitt spår“ visar dem och guidar dig tillbaka till den punkt du trycker på, med en varning om du går fel håll. När du lämnar appen ändras inte skärmen och inga data förloras. Spara zonen (25 km, 40 km i bergen) så visar kartan terrängen, även utan internet.
 - Rutter på vägar till de 3 närmaste orterna med pil, avstånd och koordinater, från kompassknappen; vägledning med skärmen av; landets nödnummer; områdets vägar hämtas själva när internet dyker upp.
 - Ljud och vibrationer säger när du ska svänga och när du är utanför vägen; tillåt plats alltid.
@@ -81,14 +81,14 @@ Nuvarande version: v.3.025 · 28.12.2026
 - Den blå pricken är din telefon; knappen ⌖ centrerar kartan på dig.
 - Snö i stället för Regn när det snöar; färgfältet visar intervallet på kartan.
 - Lagerkolumn, teckenförklaring och ▶ som på kartan Skiften; ▶ spelar timmarna runt ögonblicket du trycker.
-@city ORTER
+@houses ORTER
 - Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.
 - Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag.
 - Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem.
 - Långt tryck: bocka för, flytta med flyttecknet, Etikett (Hem, Gård eller ett eget namn) och Ta bort.
 @bell AVISERINGAR
 - Morgonsammanfattning (6–10): max/min, de bästa timmarna ute, biometeo.
-@update UPPDATERINGAR
+@download UPPDATERINGAR
 - Uppdateringsläge ▾: Från webbläsaren eller Från appen (med varning från Play Protect).
 - Efter en ny nedladdning hamnar den gamla APK:n i papperskorgen.
 - Du kan hoppa över en version.
@@ -96,7 +96,7 @@ Nuvarande version: v.3.025 · 28.12.2026
 - Ort: följer din position eller stannar på den valda; inställningarna öppnas på plats.
 - Dekor efter vädret: snö, dimma, regn, sol…
 - Ett tryck: appen, uppdatering eller kompassen.
-@check INNAN DU BÖRJAR
+@shield INNAN DU BÖRJAR
 - Tillåt alltid: plats i bakgrunden, för widgetarna.
 - Alla behörigheter på en sida.
 @gear INSTÄLLNINGAR
@@ -110,7 +110,7 @@ Version 2 (v.2.000 – v.2.241)
 - Jordbävningar: kontrolleras var 10:e minut, även på natten med skärmen av; en reviderad magnitud uppdaterar aviseringen och ett tryck på den öppnar kartan.
 - Morgonsammanfattning: en gång på morgonen (6–10) en tyst avisering med dagens högsta och lägsta temperatur, regn, de bästa timmarna utomhus och, när trycket eller temperaturen ändras snabbt, en biometeo-anteckning (endast vägledande). Den kan stängas av i telefonens aviseringsinställningar.
 - Ny version: med aviseringar på kontrollerar appen GitHub varje dag i 2 veckor efter en uppdatering, sedan en gång var 7:e dag, och meddelar en ny version i Androids aviseringar; ett tryck öppnar Sök efter uppdateringar.
-@layers HUVUDSKÄRM
+@mainscreen HUVUDSKÄRM
 - Biometeo: i tryckrutan en anteckning när trycket ändras snabbt (3 hPa eller mer) eller det blir 8° kallare eller varmare i morgon; endast vägledande.
 - Bästa timmarna utomhus: I nederbördsdiagrammets bubbla: de två timmarna i dagsljus med minst regn och vind och den mildaste temperaturen.
 - Fler orter: varje ort i listan har sin egen huvudskärm; ett svep åt vänster eller höger över vädret nu går till nästa, i listans ordning.
@@ -134,7 +134,7 @@ Version 2 (v.2.000 – v.2.241)
 - Guide: i kortet Larm: en kort guide till vad varje del av skärmarna visar. Snart (grå tills vidare).
 - Sidan Jordbävningar: öppnas direkt med de senast sparade listorna i telefonen och uppdaterar dem i bakgrunden.
 - Teman: 6 teman med egen bakgrund, egna kort och egen färg (Grafit, Pion, Honung, Skog, Ocean, Lavendel), alla ljusa och mörka; prickarna i ⚙︎ › Tema har temats färg.
-@city ORTER
+@houses ORTER
 - Ortkort: på en surfplatta och i liggande läge är de lika breda som sin text och står i rader och kolumner; i stående på en telefon får ett för långt namn mindre bokstäver; i liggande behåller sökningen sin stående storlek.
 - Ortlista: knappen Orter öppnar listan i temats färg; Välj tar bort en eller flera (den sista stannar), och tecknet ⌃⌄ hållet och draget uppåt eller nedåt ändrar ordningen; varje ort behåller sitt sparade väder.
 - Sökning på kartan: förstoringsglaset öppnar kartan med sökningen längst ned; ett tryck på en plats eller på en orts namn visar dess temperatur, Detaljer (de kommande dagarna) och Lägg till. Kartan är enkel och ljus, med orternas namn skrivna stort (även på skiftenas karta). Andra orter visas bara när de börjar som namnet du skrev (minst 6 bokstäver eller 60 % av det).
@@ -149,7 +149,7 @@ Version 2 (v.2.000 – v.2.241)
 - Statistik: för varje skifte Dagens åtgärd och 4 flikar: Drift (sprutfönstret timme för timme, dropptorkning (ΔT), vind, blött blad), Vatten & mark (regn, avdunstning, mark på 6 och 18 cm), Säsong (graddagar mot i fjol, uppskattat stadium) och Risker 72 h (svampsjukdomar, markfrost, värme, vind och hagel); sparas som PDF eller CSV.
 - Väderlager: på skiftenas karta öppnas rutan under ＋ och − med Satellit, Karta, Moln, Temperaturer (färger) och Regn (mm per timme) och fälls sedan ihop till ditt val; ett lager i taget, med namn, tid och förklaring ovanför korten; Regn slås på bara när det regnar nu eller de kommande 2 timmarna (i stället för radarn).
 - Ögat uppe till höger på varje kort öppnar skiftets huvudskärm. Ett tryck någon annanstans på kortet zoomar kartan till skiftet och visar dess punkter.
-@update UPPDATERINGAR
+@download UPPDATERINGAR
 - Rutan Ny version: en kort ruta överst i ⚙︎ när det finns en ny version; ett tryck på den startar nedladdningen.
 - Designförbättringar och rättningar av rapporterade fel.
 - Sök efter uppdateringar, eller rutan överst i ⚙︎ när en ny version har hittats. Ladda ned: telefonen hämtar den till Nedladdningar och appen kontrollerar den; Installera öppnar Nedladdningar, där du trycker på filen. Hoppa över den här versionen: den meddelas inte längre. Appen kontrollerar den nedladdade filen: den här appen, en nyare version, samma signatur; annars raderar den filen. På Samsung påminner den dig om att stänga av Auto Blocker; Säkerhet öppnar dess sida.
@@ -163,7 +163,7 @@ Version 1.4 (v.1.400 – v.1.520)
 @bell AVISERINGAR
 - Jordbävningar: aviseringar bara för jordbävningar högst 300 km från din plats; slås på eller av i ⚙︎.
 - Tornador (USA): tornadoaviseringarna för din ort slås på eller av i ⚙︎.
-@layers HUVUDSKÄRM
+@mainscreen HUVUDSKÄRM
 - Femdagarsprognos: dag 3–5 byts av sig själva var 3:e sekund fram till första beröringen.
 - Huvudskärm: sidan rullar under glaset överst, i avsnitt (Kommande timmar, Femdagarsprognos, Väderdetaljer); knapparna och batteriet svävar längst ner.
 - Stor kompass: ett tryck på en ort i listan visar dess märke på kompassen; orter i samma riktning överlappar inte längre.
@@ -183,13 +183,13 @@ Version 1.4 (v.1.400 – v.1.520)
 - Sidan Skiften: skiftenas kort (namn, koordinater, penna, Statistik · PDF, klocka, papperskorg) svävar över kartan, i en rad nederst eller en kolumn till höger; ＋, även fliken ＋, öppnar rutan för ett nytt skifte.
 - Skiftets hörn: i satellitvyn hittas de 4 hörnen i bilden och flyttas med fingret; ett tryck på kortet zoomar till skiftet och visar hörnen, Statistik öppnar dess statistik.
 - Skiftets punkter: + Punkt lägger till upp till 3 punkter till (högst 7), Cirkel fördelar dem jämnt på en cirkel, ett långt tryck på en punkt tar bort den.
-@update UPPDATERINGAR
+@download UPPDATERINGAR
 - Uppdateringar: appen söker inte längre själv efter uppdateringar, bara när du trycker på ⚙︎ › Sök efter uppdateringar; den nya versionen laddas ned i webbläsaren och du installerar den från den nedladdade filen.
 - Designförbättringar och rättningar av rapporterade fel.
 
 Version 1.3 (v.1.300 – v.1.352)
 » Den stora kompassen, rutor med förklaringar och widgeten 4x2 · lista.
-@layers HUVUDSKÄRM
+@mainscreen HUVUDSKÄRM
 - Export / Import: flyttar dina orter, favoriter, skiften och inställningar till en annan enhet via en fil (Spara, Dela; Importera med Lägg till eller Ersätt).
 - Plats: byar du passerar kommer med i länets lista (i 7 dagar, eller för gott om du ofta är där); kompassen visar även byarna.
 - Plats: i ett annat land eller en annan amerikansk delstat laddas de små orterna ner en gång, första gången du är där med internet, för kompassen och ortslistan.
@@ -209,7 +209,7 @@ Version 1.2 (v.1.200 – v.1.292)
 - En egen INFORMATION-avisering även för orten.
 - När du byter ort tas den gamla ortens aviseringar bort.
 - Separata INFORMATION-aviseringar för varje skifte: rimfrost, frost, dimma, underkylt regn, kraftiga byar.
-@layers HUVUDSKÄRM
+@mainscreen HUVUDSKÄRM
 - Anslutningsikon bredvid klockan: wifi eller mobildata med signalstyrka och typ (Wi-Fi 6, 5G…), eller inget internet.
 - INFORMATION-rutor i Europa: rimfrost, frost, dimma, underkylt regn, hård vind.
 - Kameraband: i stående läge står klockan, anslutningen och datumet bredvid kameran (Android 9+).
@@ -223,7 +223,7 @@ Version 1.2 (v.1.200 – v.1.292)
 - Aviseringar för skiften, väljs med klockknappen på kartan: regn, vind, snö, torka.
 @palette TEMAN
 - 6 färgteman (Monokrom, Salvia, Lavendel, Himmel, Persika, Ros), vart och ett ljust och mörkt: ⚙︎ › Tema.
-@update UPPDATERINGAR
+@download UPPDATERINGAR
 - Före en uppdatering kontroll av installationsbehörigheten och en notis om Auto Blocker (Samsung) med knapp till inställningarna.
 - Uppdateringar från tre källor: GitHub, en andra GitHub-server och Google Drive.
 - Uppdateringar: anslutningen kontrolleras först, en redan hämtad version installeras direkt, upp till 5 försök när GitHub inte svarar, och orsaken visas.

@@ -1,68 +1,68 @@
-Leagan reatha: v.3.025 · 28.12.2026
+Leagan reatha: v.3.025.01 · 28.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»@map Tír-raon ar an léarscáil|Osclaíonn an cnaipe faoin tsúil rilíf na páirce.
-»@map Cnaipe Tír-raon|Osclaíonn sé rilíf na páirce ó bhosca na himlíne.
-»@map Tír-raon uathoibríoch|Íoslódálann rilíf na páirce léi féin, gan chnaipe; fanann an tuarascáil PDF léi.
-»@help Deilbhíní|Tá a deilbhín féin ag gach feidhm anois.
+»@mountain Tír-raon ar an léarscáil|Osclaíonn an cnaipe faoin tsúil rilíf na páirce.
+»@mountain Cnaipe Tír-raon|Osclaíonn sé rilíf na páirce ó bhosca na himlíne.
+»@mountain Tír-raon uathoibríoch|Íoslódálann rilíf na páirce léi féin, gan chnaipe; fanann an tuarascáil PDF léi.
+»@icons Deilbhíní|Tá a deilbhín féin ag gach feidhm anois.
 »@help Cabhair nua|Ar an scáileán iomlán, leis an gcluaisín "Tosaigh anseo" agus cnaipí "Taispeáin dom" a osclaíonn an treoir ag an gcéim cheart.
 »@log Rabhaidh de réir baile|Taispeánann an loga an raibh rabhadh do limistéar an bhaile nó nach bhfuil na hainmneacha ag teacht le chéile.
-»@parcel Roinnt ar an scáileán iomlán|Roghnaigh ar fad nó ar leithead, líon na gcodanna agus gach achar; bog nó clóscríobh na pointí agus roghnaigh an barr.
-»@map Comhordanáidí|Léigh, cuir in eagar agus easpórtáil (CSV, KML) i gcóras na tíre; sa Rómáin Stereo 70 le sonraí RomGEO.
-»@map Pointe anseo|Sa pháirc cuirtear an cúinne san áit a bhfuil tú, leis an earráid GPS lena thaobh.
-»@parcel Cártaí fillte|Tá ainmneacha na bpíosaí i sraith ghluaisteach; is líne dhaite í eochair na tír-raoin.
-»@parcel Fermier 3.0, céim 2|Leathanach nua le ceithre chluaisín: Inniu, Dialann, Táirgeadh, Stair. Déantar spraeáil, cur agus fómhar a thaifeadadh in 2-3 thapáil, le Cealaigh tar éis sábháil.
-»@parcel PDF le tír-raon|Tá roinn „Tír-raon na gcuid talún“ ag barr PDF na gcuid talún: an dreacha i ndathanna, an tuaisceart, scála agus na figiúirí.
-»@parcel Cnaipí na léarscáile|Tá an scála agus an eochair ag barr ar dheis; osclaíonn Comhordanáidí na coirnéil.
-»@map Tír-raon|Léiríonn an pictiúr airde, fána agus áit a mbaileodh uisce, le heochair.
+»@split Roinnt ar an scáileán iomlán|Roghnaigh ar fad nó ar leithead, líon na gcodanna agus gach achar; bog nó clóscríobh na pointí agus roghnaigh an barr.
+»@coords Comhordanáidí|Léigh, cuir in eagar agus easpórtáil (CSV, KML) i gcóras na tíre; sa Rómáin Stereo 70 le sonraí RomGEO.
+»@pointhere Pointe anseo|Sa pháirc cuirtear an cúinne san áit a bhfuil tú, leis an earráid GPS lena thaobh.
+»@compact Cártaí fillte|Tá ainmneacha na bpíosaí i sraith ghluaisteach; is líne dhaite í eochair na tír-raoin.
+»@f3 Fermier 3.0, céim 2|Leathanach nua le ceithre chluaisín: Inniu, Dialann, Táirgeadh, Stair. Déantar spraeáil, cur agus fómhar a thaifeadadh in 2-3 thapáil, le Cealaigh tar éis sábháil.
+»@pdf PDF le tír-raon|Tá roinn „Tír-raon na gcuid talún“ ag barr PDF na gcuid talún: an dreacha i ndathanna, an tuaisceart, scála agus na figiúirí.
+»@mapbtns Cnaipí na léarscáile|Tá an scála agus an eochair ag barr ar dheis; osclaíonn Comhordanáidí na coirnéil.
+»@mountain Tír-raon|Léiríonn an pictiúr airde, fána agus áit a mbaileodh uisce, le heochair.
 »@map Ar an léarscáil|I staitisticí goirt, osclaíonn an léarscáil air.
-»@parcel Páirc ar an léarscáil (Fermier 3.0)|Osclaíonn an peann luaidhe an léarscáil: Imlíne agus Roinn, le Sábháil amháin.
-»@map Tír-raon|Sraith thar an satailít nó an léarscáil; íoslódálann an rilíf léi féin.
-»@map Scála na léarscáile|Líne 2 cm; tapáil í le haghaidh míniú. Stopann an zúmáil ag 18.
+»@outline Páirc ar an léarscáil (Fermier 3.0)|Osclaíonn an peann luaidhe an léarscáil: Imlíne agus Roinn, le Sábháil amháin.
+»@mountain Tír-raon|Sraith thar an satailít nó an léarscáil; íoslódálann an rilíf léi féin.
+»@scale Scála na léarscáile|Líne 2 cm; tapáil í le haghaidh míniú. Stopann an zúmáil ag 18.
 »@parcel Liosta páirceanna|Feictear ainmneacha, barra agus rabhaidh ina n-iomláine.
-»@parcel Fermier 3.0 (á chruthú)|Cuimsíonn an teagasc sna Socruithe Fermier 3.0 anois. Feictear Cealaigh agus Sábháil i gcónaí i sonraí na páirce.
-»@parcel Barr caillte|An dáta, an chúis agus an méid; fanann sé sna Séasúir agus sa PDF.
+»@f3 Fermier 3.0 (á chruthú)|Cuimsíonn an teagasc sna Socruithe Fermier 3.0 anois. Feictear Cealaigh agus Sábháil i gcónaí i sonraí na páirce.
+»@lost Barr caillte|An dáta, an chúis agus an méid; fanann sé sna Séasúir agus sa PDF.
 »@log Dialann|Coinníonn sé na 30 lá deireanacha.
-»@parcel Roghnú páirceanna|Liosta le ticeanna a fhanann socair agus tú ag roghnú.
-»@parcel Easpórtáil gach rud|Sonraí uile na páirce mar tháblaí Excel, in aon chartlann amháin.
-»@parcel Cóipeanna gan fillteán a roghnú|Coinníonn an aip féin iad agus taispeánann sí iad le linn athchóirithe.
-»@parcel Séasúir|Fómhair na páirce le báisteach, uisciú agus cóireálacha; cuir dhá cheann i gcomparáid.
-»@parcel Cóip chúltaca|De na páirceanna, de láimh nó go huathoibríoch, le heaspórtáil go Google Drive.
-»@info Meabhrúchán cóipe|Fógra agus bosca daite in ⚙︎.
-»@parcel Substaint ghníomhach|Réimse nua sa chóireáil, priontáilte sa PDF.
-»@parcel Meastachán fómhair|Aibíocht an chineáil (luath, meánluath, déanach) agus teochtaí na dáileachta féin.
-»@parcel Foláirimh páirceanna|Ó ⚙︎ › Foláirimh: fógra le riosca ard galair agus ag deireadh na tréimhse réamhbhainte.
-»@parcel Clár cóireálacha|Críochnaíonn tuarascáil PDF na Staitisticí le gach cóireáil ar an ngort.
-»@parcel Cúlchiste uisce measta|I Staitisticí, Uisce & Ithir: an t-uisce atá fágtha san ithir, lá i ndiaidh lae, de réir chéim an bharra agus d’uiscithe.
-»@info Bogann an rang teagaisc an leathanach|Feictear an chuid a mhínítear ina hiomláine sa fhráma, fiú má bhí an leathanach scrollaithe.
-»@info Teagaisc i dtrí chuid|Aimsir le widgets, mód feirmeora agus loingseoireacht; tá (?) ar na gnáthscáileáin freisin.
-»@parcel An cnaipe (?)|Ar gach scáileán feirmeora; luíonn an chabhair ar an scáileán i gcónaí.
-»@parcel Teagaisc Fermier|Insamhlú céim ar chéim; míníonn an cnaipe (?) an scáileán.
-»@parcel Riosca galair de réir barr|Tá rialacha dá gcuid féin ag an bpráta, an fhíniúin agus na gráinní.
-»@parcel Inniu ar an dáileacht|Spraeáil, galar, uisce agus tréimhse in aon líne.
-»@about Foinsí agus ceadúnais|Faoi „Maidir leis“, cnaipe „Oscail“.
-»@parcel Eatramh roimh fhómhar|Tar éis cóireála taispeánann an cheapach cé go dtí nach cóir an fómhar a bhaint.
-»@map Mo rian|Pointe gach 10 nóiméad.
-»@map Filleadh treoraithe|Ar ais ar do rian féin.
-»@map Limistéar sábháilte|Oibríonn gan idirlíon, le hurlabhra.
-»@share Seol an aip|Téacs níos giorra agus pictiúr.
+»@ticklist Roghnú páirceanna|Liosta le ticeanna a fhanann socair agus tú ag roghnú.
+»@upload Easpórtáil gach rud|Sonraí uile na páirce mar tháblaí Excel, in aon chartlann amháin.
+»@transfer Cóipeanna gan fillteán a roghnú|Coinníonn an aip féin iad agus taispeánann sí iad le linn athchóirithe.
+»@history Séasúir|Fómhair na páirce le báisteach, uisciú agus cóireálacha; cuir dhá cheann i gcomparáid.
+»@transfer Cóip chúltaca|De na páirceanna, de láimh nó go huathoibríoch, le heaspórtáil go Google Drive.
+»@reminder Meabhrúchán cóipe|Fógra agus bosca daite in ⚙︎.
+»@spray Substaint ghníomhach|Réimse nua sa chóireáil, priontáilte sa PDF.
+»@wheat Meastachán fómhair|Aibíocht an chineáil (luath, meánluath, déanach) agus teochtaí na dáileachta féin.
+»@disease Foláirimh páirceanna|Ó ⚙︎ › Foláirimh: fógra le riosca ard galair agus ag deireadh na tréimhse réamhbhainte.
+»@pdf Clár cóireálacha|Críochnaíonn tuarascáil PDF na Staitisticí le gach cóireáil ar an ngort.
+»@reserve Cúlchiste uisce measta|I Staitisticí, Uisce & Ithir: an t-uisce atá fágtha san ithir, lá i ndiaidh lae, de réir chéim an bharra agus d’uiscithe.
+»@tour Bogann an rang teagaisc an leathanach|Feictear an chuid a mhínítear ina hiomláine sa fhráma, fiú má bhí an leathanach scrollaithe.
+»@tour Teagaisc i dtrí chuid|Aimsir le widgets, mód feirmeora agus loingseoireacht; tá (?) ar na gnáthscáileáin freisin.
+»@help An cnaipe (?)|Ar gach scáileán feirmeora; luíonn an chabhair ar an scáileán i gcónaí.
+»@tour Teagaisc Fermier|Insamhlú céim ar chéim; míníonn an cnaipe (?) an scáileán.
+»@disease Riosca galair de réir barr|Tá rialacha dá gcuid féin ag an bpráta, an fhíniúin agus na gráinní.
+»@today Inniu ar an dáileacht|Spraeáil, galar, uisce agus tréimhse in aon líne.
+»@info Foinsí agus ceadúnais|Faoi „Maidir leis“, cnaipe „Oscail“.
+»@hourglass Eatramh roimh fhómhar|Tar éis cóireála taispeánann an cheapach cé go dtí nach cóir an fómhar a bhaint.
+»@trail Mo rian|Pointe gach 10 nóiméad.
+»@goback Filleadh treoraithe|Ar ais ar do rian féin.
+»@offmap Limistéar sábháilte|Oibríonn gan idirlíon, le hurlabhra.
+»@plane Seol an aip|Téacs níos giorra agus pictiúr.
 »@log Logchomhad|Ar ríomhphost téann sé díreach chuig an údar.
 =- Dearadh|Céimniú fíor ag imill na mbosca scrollaithe, tá fuinneog Liostaí bailte as cuimse, osclaíonn an compás do shuíomh fíor i gcónaí.
 »? Féach ar gach sonra|Sonraí · v.2.334
 »» Go hachomair, cad a thugann leaganacha 2.280 – 2.334:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
-»»@city Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart. Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.
+»»@houses Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart. Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.
 »»@map Léarscáileanna|Sraitheanna, eochair agus ▶ mar an gcéanna ar gach léarscáil. Cuir baile thar lear leis agus íoslódálann an aip a shráideanna, an réigiún agus bailte na tíre. Gan idirlíon feiceann tú cá bhfuil tú agus an treo chuig an mbaile is gaire. Taispeánann íoslódáil a céatadán, leanann sí lasmuigh den aip le fógra agus tosaíonn sí arís léi féin nuair a fhilleann an t-idirlíon.
-»»@map Loingseoireacht|Bealaí ar bhóithre chuig an 3 bhaile is gaire, le saighead, achar agus comhordanáidí, ón gcnaipe compáis; treoir le scáileán múchta; uimhir éigeandála do thíre; íoslódálann bóithre an limistéir iad féin nuair a thagann an t-idirlíon.
+»»@bigcompass Loingseoireacht|Bealaí ar bhóithre chuig an 3 bhaile is gaire, le saighead, achar agus comhordanáidí, ón gcnaipe compáis; treoir le scáileán múchta; uimhir éigeandála do thíre; íoslódálann bóithre an limistéir iad féin nuair a thagann an t-idirlíon.
 »»@gear Socruithe|Roghchlár níos simplí.
-»»@update Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil. Taispeántar an réamhaisnéis láithreach; tagann na rabhaidh agus na crith talún ina dhiaidh. Iarrtar na rabhaidh gach 15 nóiméad ar a mhéad. San oíche, nuashonrú amháin san uair; agus nuair a dhíghlasáiltear an fón, má tá an aimsir níos sine ná 15 nóiméad.
-»»@layers Príomhscáileán|Ní chlúdaíonn cnaipí an fhóin é a thuilleadh.
+»»@download Nuashonruithe|Íoslódáil sa bhrabhsálaí; tosaíonn a Oscail an tsuiteáil. Taispeántar an réamhaisnéis láithreach; tagann na rabhaidh agus na crith talún ina dhiaidh. Iarrtar na rabhaidh gach 15 nóiméad ar a mhéad. San oíche, nuashonrú amháin san uair; agus nuair a dhíghlasáiltear an fón, má tá an aimsir níos sine ná 15 nóiméad.
+»»@mainscreen Príomhscáileán|Ní chlúdaíonn cnaipí an fhóin é a thuilleadh.
 »»@widget Giuirléidí|Dath amháin agus Éadrom nó Dorcha do na widgeoga uile atá ar „Téama an widget“, inathraithe ó cheann ar bith; ní athraíonn téama na haipe iad. Fad is nach bhfuil na rabhaidh ar fáil, taispeánann an widget am na rabhaidh dheireanacha mhaithe. Leanann an baile suíomh an fhóin (réamhshocrú) nó fanann sé ar an gceann roghnaithe, do gach giuirléid. Na socruithe uile in aon fhuinneog amháin, an réamhamharc le feiceáil i gcónaí. Thar lear, le hidirlíon, aimsíonn an ghiuirléid ainm an bhaile ar líne.
-»»@check Ceadanna|„Ceadaigh an t-am ar fad“, ionas go leanfaidh na giuirléidí do shuíomh leis an aip dúnta.
+»»@shield Ceadanna|„Ceadaigh an t-am ar fad“, ionas go leanfaidh na giuirléidí do shuíomh leis an aip dúnta.
 »»@log Logchomhad|Tar éis nuashonraithe, ní chuirtear na hearráidí a ndearnadh scrúdú orthu cheana san áireamh a thuilleadh. Coinníonn sí na 14 lá seo caite; tástálann sí seirbhís nua MeteoAlarm. Baineann „Scrios earráidí anailísithe“ na hearráidí a bhí scrúdaithe cheana go buan. An t-am a thógann gach cuid d’íoslódáil.
-»»@roll Rabhaidh|Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad. Imíonn an teachtaireacht „níl na freastalaithe ag freagairt“ léi féin nuair a thagann na rabhaidh ar ais.
+»»@alert Rabhaidh|Mura bhfreagraíonn MeteoAlarm, fanann na rabhaidh mhaithe is déanaí agus iarrtar arís iad i gceann 3 nóiméad. Imíonn an teachtaireacht „níl na freastalaithe ag freagairt“ léi féin nuair a thagann na rabhaidh ar ais.
 »»@quake Creathanna talún|Taispeántar an liosta sábháilte láithreach; má theipeann ar an bhfreastalaí, fanann an liosta maith deireanach.
-»»@info Cad atá nua|Achoimre ghearr ar an leagan agus, ar iarratas, na sonraí go léir.
-@map LOINGSEOIREACHT
+»»@news Cad atá nua|Achoimre ghearr ar an leagan agus, ar iarratas, na sonraí go léir.
+@bigcompass LOINGSEOIREACHT
 - Níl cuardach sráideanna ann a thuilleadh: fad a bhíonn an nascleanúint éigeandála ar siúl, sábhálann an aip pointe gach 10 nóiméad má bhog tú níos mó ná 100 m. Taispeánann „Mo rian“ iad agus treoraíonn sé ar ais thú chuig an gceann a bhainfidh tú leis, le rabhadh má théann tú an bealach mícheart. Nuair a fhágann tú an aip, ní athraíonn an scáileán agus ní chailltear sonraí. Sábhálann tú an limistéar (25 km, 40 km sna sléibhte) agus taispeánann an mapa an cruth tíre, fiú gan idirlíon.
 - Bealaí ar bhóithre chuig an 3 bhaile is gaire, le saighead, achar agus comhordanáidí, ón gcnaipe compáis; treoir le scáileán múchta; uimhir éigeandála do thíre; íoslódálann bóithre an limistéir iad féin nuair a thagann an t-idirlíon.
 - Insíonn fuaimeanna agus creathadh duit cathain a thiocfaidh tú casadh agus cathain atá tú as an mbealach; ceadaigh an suíomh i gcónaí.
@@ -81,14 +81,14 @@ Leagan reatha: v.3.025 · 28.12.2026
 - Is é an ponc gorm do ghuthán; láraíonn an cnaipe ⌖ an léarscáil ort.
 - Sneachta in áit Báistí nuair a bhíonn sé ag cur sneachta; taispeánann an barra dathanna an raon ar an léarscáil.
 - Colún na gciseal, an eochair agus ▶ mar ar léarscáil na bPáirceanna; seinneann ▶ na huaireanta timpeall ar an nóiméad a bhrúnn tú é.
-@city BAILTE
+@houses BAILTE
 - Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.
 - Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart.
 - Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad.
 - Brú fada: tic, bog leis an gcomhartha bogtha, Lipéad (Baile, Feirm nó d’ainm féin) agus Scrios.
 @bell FÓGRAÍ
 - Achoimre na maidine (6–10): uas./íos., na huaireanta is fearr amuigh, bithaimsir.
-@update NUASHONRUITHE
+@download NUASHONRUITHE
 - Mód nuashonraithe ▾: Ón mbrabhsálaí nó Ón aip (le rabhadh Play Protect).
 - Tar éis íoslódáil nua, téann an sean-APK sa bhruscar.
 - Is féidir leat leagan a scipeáil.
@@ -96,7 +96,7 @@ Leagan reatha: v.3.025 · 28.12.2026
 - Baile: leanann sé do shuíomh nó fanann sé ar an gceann roghnaithe; osclaíonn na socruithe ina n-áit féin.
 - Maisiú de réir na haimsire: sneachta, ceo, báisteach, grian…
 - Tapáil: an aip, athnuachan nó an compás.
-@check SULA DTOSAÍONN TÚ
+@shield SULA DTOSAÍONN TÚ
 - Ceadaigh an t-am ar fad: suíomh sa chúlra, do na giuirléidí.
 - Na ceadanna go léir ar leathanach amháin.
 @gear SOCRUITHE
@@ -105,7 +105,7 @@ Leagan reatha: v.3.025 · 28.12.2026
 
 Leagan 2 (v.2.000 – v.2.241)
 » Mód feirmeora le ceapacha agus staitisticí, léarscáil aimsire, roinnt bailte, creathanna talún agus téamaí nua.
-@city BAILTE
+@houses BAILTE
 - Cártaí na mbailte: ar thaibléad agus i dtírdhreach tá siad chomh leathan lena dtéacs agus seasann siad i sraitheanna agus i gcolúin; i bportráid ar fhón faigheann ainm rófhada litreacha níos lú; i dtírdhreach coinníonn an cuardach a mhéid portráide.
 - Cuardach ar an léarscáil: osclaíonn an ghloine formhéadúcháin an léarscáil leis an gcuardach thíos; taispeánann tapáil ar áit nó ar ainm baile a theocht, Sonraí (na laethanta romhainn) agus Cuir leis. Tá an léarscáil simplí agus geal, le hainmneacha na mbailte scríofa go mór (ar léarscáil na bpáirceanna freisin). Ní thaispeántar bailte eile ach nuair a thosaíonn siad cosúil leis an ainm a clóscríobhadh (6 litir ar a laghad nó 60% de).
 - Liosta na mbailte: osclaíonn cnaipe na mBailte an liosta i ndath an téama; scriosann Roghnaigh ceann amháin nó níos mó (fanann an ceann deireanach), agus athraíonn an comhartha ⌃⌄, coinnithe agus tarraingthe suas nó síos, an t-ord; coinníonn gach baile a aimsir shábháilte.
@@ -129,10 +129,10 @@ Leagan 2 (v.2.000 – v.2.241)
 - Maisiú de réir na haimsire: ar chúlra na giuirléide, de réir na haimsire anois: sneachta ar an imeall, coinnle oighir, ceo, sioc, báisteach, stoirm, gaoth, teas nó grian. Socair, tarraingthe ag gach athnuachan; lasc i socruithe na giuirléide.
 - Tapáil ar an ngiuirléid: I socruithe na giuirléide: osclaíonn sé an aip, nuashonraíonn sé an aimsir nó osclaíonn sé an compás.
 - Téama na haipe: coinnigh an ghiuirléid › Socruithe, nó ⚙︎ › Giuirléidí: baile, cúlra, dathanna (de réir na haimsire, an fhóin, téama na haipe nó dorcha).
-@update NUASHONRUITHE
+@download NUASHONRUITHE
 - Bosca Leagan nua: bosca gearr ag barr ⚙︎ nuair atá leagan nua ann; tosaíonn tapáil air an íoslódáil.
 - Seiceáil le haghaidh nuashonruithe, nó an bosca ag barr ⚙︎ nuair a aimsíodh leagan nua. Íoslódáil: íoslódálann an fón é chuig Íoslódálacha agus seiceálann an aip é; osclaíonn Suiteáil Íoslódálacha, áit a dtapálann tú an comhad. Scipeáil an leagan seo: ní fhógraítear é a thuilleadh. Seiceálann an aip an comhad íoslódáilte: an aip seo, leagan níos nuaí, an síniú céanna; murach sin scriosann sí é. Ar Samsung meabhraíonn sí duit Auto Blocker a mhúchadh; osclaíonn Slándáil a leathanach.
-@layers PRÍOMHSCÁILEÁN
+@mainscreen PRÍOMHSCÁILEÁN
 - Ainmneacha cnaipí: taispeánann cnaipe cruinn a fhanann ar an scáileán nuair a thapáiltear é a ainm i mbolgán beag ar feadh thart ar 1.5 soicind.
 - Bithaimsir: i mbosca an bhrú, nóta nuair a athraíonn an brú go tapa (3 hPa nó níos mó) nó nuair a bheidh sé 8° níos fuaire nó níos teo amárach; treoir amháin.
 - Cnaipe na mBailte: osclaíonn an cnaipe cruinn le deilbhín na dtithe (i bportráid ar dheis an ainm, i dtírdhreach ar an mbanda uachtarach, roimh a chúinne) liosta na mbailte.
@@ -175,9 +175,9 @@ Leagan 1.4 (v.1.400 – v.1.520)
 - Cluaisíní: an baile agus na ceapacha i gcluaisíní faoin ainm (go cothrománach, thíos); scáileán ceapaigh i gcodanna 1–4.
 - Cnaipe feirmeora: múchann an cnaipe duille in aice leis na cnaipí an mód feirmeora; coinníonn baile eile é.
 - Stádas oibríochta: ar scáileán ceapaigh, nuair is gá amháin, an breithiúnas ar spré, an chúis agus rioscaí na 24 uair an chloig seo chugainn.
-@update NUASHONRUITHE
+@download NUASHONRUITHE
 - Nuashonruithe: ní lorgaíonn an aip nuashonruithe léi féin a thuilleadh, ach amháin nuair a thapálann tú ⚙︎ › Seiceáil le haghaidh nuashonruithe; íoslódáiltear an leagan nua sa bhrabhsálaí agus suiteálann tú é ón gcomhad a íoslódáladh.
-@layers PRÍOMHSCÁILEÁN
+@mainscreen PRÍOMHSCÁILEÁN
 - Compás mór: taispeánann tadhall ar bhaile sa liosta a mharc ar an gcompás; ní fhorluíonn bailte sa treo céanna a thuilleadh.
 - Príomhscáileán: scrollaíonn an leathanach faoin ngloine thuas, ina gcodanna (Na huaireanta seo chugainn, Réamhaisnéis cúig lá, Mionsonraí aimsire); snámhann na cnaipí agus an ceallra thíos.
 - Réamhaisnéis cúig lá: athraíonn laethanta 3–5 leo féin gach 3 soicind go dtí an chéad teagmháil.
@@ -192,7 +192,7 @@ Leagan 1.3 (v.1.300 – v.1.352)
 @widget GIUIRLÉIDÍ
 - Giuirléid 4x2 · liosta: teocht mhór agus na 4 lá eile (deilbhín amháin an ceann) nó uaireanta, le roghnú sna socruithe; an baile le marc baile an chompáis.
 - Giuirléidí: línte daite na gcód ar gach giuirléid, gan an téacs RABHADH; gan chóid, líne ghorm amháin leis an gcéad fhaisnéis bhailí (m.sh. Sioc bán).
-@layers PRÍOMHSCÁILEÁN
+@mainscreen PRÍOMHSCÁILEÁN
 - Boscaí: taispeánann tapáil ar aon bhosca an luach thuas agus na mínithe faoi.
 - Compás mór: tagann an baile ina bhfuil tú ar dtús (liath); seolann Comhroinn pictiúr den fhuinneog freisin, na bailte in aice láimhe lena bhfaid, an ceallra, na teochtaí (aer, talamh, ag airde an fhóin) agus an ghaoth.
 - Compás mór: taispeánann tapáil ar an mbosca Compás an compás, comhordanáidí GPS agus na 3 bhaile is gaire i ndathanna; seolann Comhroinn na comhordanáidí.
@@ -214,11 +214,11 @@ Leagan 1.2 (v.1.200 – v.1.292)
 @farm MÓD FEIRMEORA
 - Mód feirmeora: boscaí nua i ndiaidh Uisce san ithir: Spréáil, Comhardú uisce, Stoirmeacha, Céimlaethanta, 16 lá.
 - Sna SA, i mód feirmeora: na boscaí NWS, Triomach, Dóiteán, Clocha sneachta.
-@update NUASHONRUITHE
+@download NUASHONRUITHE
 - Nuashonruithe ó thrí fhoinse: GitHub, dara freastalaí GitHub agus Google Drive.
 - Nuashonruithe: seiceáiltear an ceangal ar dtús, suiteáiltear leagan atá íoslódáilte cheana láithreach, suas le 5 iarracht nuair nach bhfreagraíonn GitHub, agus taispeántar an chúis.
 - Roimh nuashonrú, seiceáil ar chead suiteála agus nóta Auto Blocker (Samsung) le cnaipe chuig na socruithe.
-@layers PRÍOMHSCÁILEÁN
+@mainscreen PRÍOMHSCÁILEÁN
 - Banda an cheamara: sa phortráid, tá an clog, an ceangal agus an dáta in aice leis an gceamara (Android 9+).
 - Boscaí FAISNÉIS san Eoraip: sioc bán, reo, ceo, báisteach reoite, gaoth láidir.
 - Deilbhín ceangail in aice leis an gclog: Wi-Fi nó sonraí móibíleacha le neart an chomhartha agus an cineál (Wi-Fi 6, 5G…), nó gan idirlíon.

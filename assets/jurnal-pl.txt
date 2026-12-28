@@ -1,68 +1,68 @@
-Obecna wersja: v.3.025 · 28.12.2026
+Obecna wersja: v.3.025.01 · 28.12.2026
 » W skrócie, co przynosi ta wersja:
-»@map Teren na mapie|Przycisk pod okiem otwiera rzeźbę działki.
-»@map Przycisk Teren|Z pola obrysu otwiera rzeźbę działki.
-»@map Teren sam|Rzeźba działki pobiera się sama, bez przycisku; raport PDF na nią czeka.
-»@help Ikony|Każda funkcja ma teraz własną ikonę.
+»@mountain Teren na mapie|Przycisk pod okiem otwiera rzeźbę działki.
+»@mountain Przycisk Teren|Z pola obrysu otwiera rzeźbę działki.
+»@mountain Teren sam|Rzeźba działki pobiera się sama, bez przycisku; raport PDF na nią czeka.
+»@icons Ikony|Każda funkcja ma teraz własną ikonę.
 »@help Nowa pomoc|Na całym ekranie, z kartą „Zacznij tutaj” i przyciskami „Pokaż”, które otwierają samouczek na właściwym kroku.
 »@log Ostrzeżenia według miejscowości|Dziennik pokazuje, czy obszar miejscowości miał ostrzeżenie, czy nazwy się nie zgadzają.
-»@parcel Podział na całym ekranie|Wybierz wzdłuż lub w poprzek, liczbę części i powierzchnie; przesuń lub wpisz punkty i wybierz uprawę.
-»@map Współrzędne|Odczyt, edycja i eksport (CSV, KML) w układzie kraju; w Rumunii Stereo 70 z danymi RomGEO.
-»@map Punkt tutaj|W polu róg trafia tam, gdzie stoisz, z błędem GPS obok.
-»@parcel Zwinięte karty|Nazwy działek są w przesuwającym się rzędzie; legenda terenu to kolorowa linia.
-»@parcel Fermier 3.0, faza 2|Nowa strona z czterema kartami: Dziś, Dziennik, Produkcja, Historia. Opryski, siew i zbiór notuje się w 2-3 dotknięciach, z Cofnij po zapisie.
-»@parcel PDF z terenem|PDF działki ma u góry sekcję „Teren działki”: rzeźbę w kolorze, północ, skalę i liczby.
-»@parcel Przyciski mapy|Skala i legenda terenu są w prawym górnym rogu; Współrzędne otwierają narożniki.
-»@map Teren|Obraz pokazuje wysokość, spadek i gdzie może zbierać się woda, z legendą.
+»@split Podział na całym ekranie|Wybierz wzdłuż lub w poprzek, liczbę części i powierzchnie; przesuń lub wpisz punkty i wybierz uprawę.
+»@coords Współrzędne|Odczyt, edycja i eksport (CSV, KML) w układzie kraju; w Rumunii Stereo 70 z danymi RomGEO.
+»@pointhere Punkt tutaj|W polu róg trafia tam, gdzie stoisz, z błędem GPS obok.
+»@compact Zwinięte karty|Nazwy działek są w przesuwającym się rzędzie; legenda terenu to kolorowa linia.
+»@f3 Fermier 3.0, faza 2|Nowa strona z czterema kartami: Dziś, Dziennik, Produkcja, Historia. Opryski, siew i zbiór notuje się w 2-3 dotknięciach, z Cofnij po zapisie.
+»@pdf PDF z terenem|PDF działki ma u góry sekcję „Teren działki”: rzeźbę w kolorze, północ, skalę i liczby.
+»@mapbtns Przyciski mapy|Skala i legenda terenu są w prawym górnym rogu; Współrzędne otwierają narożniki.
+»@mountain Teren|Obraz pokazuje wysokość, spadek i gdzie może zbierać się woda, z legendą.
 »@map Na mapie|W statystyce działki otwiera mapę na niej.
-»@parcel Działka na mapie (Fermier 3.0)|Ołówek otwiera mapę: Kontur i Podziel, z jednym zapisem.
-»@map Teren|Warstwa na satelicie lub mapie; rzeźba terenu pobiera się sama.
-»@map Skala mapy|Linia 2 cm; dotknij, aby zobaczyć objaśnienie. Powiększenie kończy się na 18.
+»@outline Działka na mapie (Fermier 3.0)|Ołówek otwiera mapę: Kontur i Podziel, z jednym zapisem.
+»@mountain Teren|Warstwa na satelicie lub mapie; rzeźba terenu pobiera się sama.
+»@scale Skala mapy|Linia 2 cm; dotknij, aby zobaczyć objaśnienie. Powiększenie kończy się na 18.
 »@parcel Lista działek|Nazwy, uprawy i ostrzeżenia widać w całości.
-»@parcel Fermier 3.0 (w toku)|Samouczek w Ustawieniach obejmuje teraz Fermier 3.0. Anuluj i Zapisz są zawsze widoczne w danych działki.
-»@parcel Uprawa stracona|Data, przyczyna i ile; zostaje w Sezonach i w PDF.
+»@f3 Fermier 3.0 (w toku)|Samouczek w Ustawieniach obejmuje teraz Fermier 3.0. Anuluj i Zapisz są zawsze widoczne w danych działki.
+»@lost Uprawa stracona|Data, przyczyna i ile; zostaje w Sezonach i w PDF.
 »@log Dziennik|Przechowuje ostatnie 30 dni.
-»@parcel Wybór działek|Lista z polami wyboru, która nie przesuwa się przy zaznaczaniu.
-»@parcel Eksport wszystkiego|Wszystkie dane działki jako tabele dla Excela, w jednym archiwum.
-»@parcel Kopie bez wybierania folderu|Aplikacja przechowuje je sama i pokazuje przy przywracaniu.
-»@parcel Sezony|Zbiory z działki z deszczem, nawadnianiem i zabiegami; porównaj dwa.
-»@parcel Kopia zapasowa|Działek, ręczna lub automatyczna, z eksportem na Dysk Google.
-»@info Przypomnienie o kopii|Powiadomienie i kolorowa ramka w ⚙︎.
-»@parcel Substancja czynna|Nowe pole przy zabiegu, drukowane w PDF.
-»@parcel Szacunek zbioru|Wczesność odmiany (wczesna, średnia, późna) i temperatury samej działki.
-»@parcel Alerty dla działek|W ⚙︎ › Alerty: powiadomienie o wysokim ryzyku choroby i o końcu karencji.
-»@parcel Ewidencja zabiegów|Raport PDF ze Statystyk kończy się wszystkimi zabiegami na działce.
-»@parcel Szacowany zapas wody|W Statystykach, Woda i gleba: woda pozostała w glebie, dzień po dniu, zależnie od fazy uprawy i twojego nawadniania.
-»@info Samouczek przesuwa stronę|Objaśniana część jest cała w ramce, także gdy strona była przewinięta.
-»@info Przewodnik w trzech częściach|Pogoda z widżetami, tryb rolnika i nawigacja; (?) także na zwykłych ekranach.
-»@parcel Przycisk (?)|Na każdym ekranie rolnika; pomoc zawsze mieści się na ekranie.
-»@parcel Samouczek Fermier|Symulacja krok po kroku; przycisk (?) wyjaśnia ekran.
-»@parcel Ryzyko chorób według uprawy|Ziemniak, winorośl i zboża mają własne zasady.
-»@parcel Dziś na działce|Oprysk, choroby, woda i karencja w jednym wierszu.
-»@about Źródła i licencje|W „O aplikacji”, przycisk „Otwórz”.
-»@parcel Karencja|Po zabiegu działka pokazuje, do kiedy nie zbierać.
-»@map Mój ślad|Punkt co 10 minut.
-»@map Prowadzony powrót|Z powrotem własnym śladem.
-»@map Zapisany obszar|Działa bez internetu, z rzeźbą terenu.
-»@share Wyślij aplikację|Krótszy tekst i obrazek.
+»@ticklist Wybór działek|Lista z polami wyboru, która nie przesuwa się przy zaznaczaniu.
+»@upload Eksport wszystkiego|Wszystkie dane działki jako tabele dla Excela, w jednym archiwum.
+»@transfer Kopie bez wybierania folderu|Aplikacja przechowuje je sama i pokazuje przy przywracaniu.
+»@history Sezony|Zbiory z działki z deszczem, nawadnianiem i zabiegami; porównaj dwa.
+»@transfer Kopia zapasowa|Działek, ręczna lub automatyczna, z eksportem na Dysk Google.
+»@reminder Przypomnienie o kopii|Powiadomienie i kolorowa ramka w ⚙︎.
+»@spray Substancja czynna|Nowe pole przy zabiegu, drukowane w PDF.
+»@wheat Szacunek zbioru|Wczesność odmiany (wczesna, średnia, późna) i temperatury samej działki.
+»@disease Alerty dla działek|W ⚙︎ › Alerty: powiadomienie o wysokim ryzyku choroby i o końcu karencji.
+»@pdf Ewidencja zabiegów|Raport PDF ze Statystyk kończy się wszystkimi zabiegami na działce.
+»@reserve Szacowany zapas wody|W Statystykach, Woda i gleba: woda pozostała w glebie, dzień po dniu, zależnie od fazy uprawy i twojego nawadniania.
+»@tour Samouczek przesuwa stronę|Objaśniana część jest cała w ramce, także gdy strona była przewinięta.
+»@tour Przewodnik w trzech częściach|Pogoda z widżetami, tryb rolnika i nawigacja; (?) także na zwykłych ekranach.
+»@help Przycisk (?)|Na każdym ekranie rolnika; pomoc zawsze mieści się na ekranie.
+»@tour Samouczek Fermier|Symulacja krok po kroku; przycisk (?) wyjaśnia ekran.
+»@disease Ryzyko chorób według uprawy|Ziemniak, winorośl i zboża mają własne zasady.
+»@today Dziś na działce|Oprysk, choroby, woda i karencja w jednym wierszu.
+»@info Źródła i licencje|W „O aplikacji”, przycisk „Otwórz”.
+»@hourglass Karencja|Po zabiegu działka pokazuje, do kiedy nie zbierać.
+»@trail Mój ślad|Punkt co 10 minut.
+»@goback Prowadzony powrót|Z powrotem własnym śladem.
+»@offmap Zapisany obszar|Działa bez internetu, z rzeźbą terenu.
+»@plane Wyślij aplikację|Krótszy tekst i obrazek.
 »@log Dziennik|E-mailem trafia prosto do autora.
 =- Wygląd|Prawdziwe zanikanie na brzegach przewijanych pól, okno Listy miejscowości jest nieprzezroczyste, kompas zawsze otwiera twoją rzeczywistą pozycję.
 »? Zobacz wszystkie szczegóły|Szczegóły · v.2.334
 »» W skrócie, co przynoszą wersje 2.280 – 2.334:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
-»»@city Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
+»»@houses Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 »»@map Mapy|Warstwy, legenda i ▶ takie same na wszystkich mapach. Dodaj miejscowość za granicą, a aplikacja pobierze jej ulice, region i miejscowości kraju. Bez internetu widzisz, gdzie jesteś, i kierunek do najbliższej miejscowości. Pobieranie pokazuje procent, trwa poza aplikacją z powiadomieniem i samo rusza znowu po powrocie internetu.
-»»@map Nawigacja|Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
+»»@bigcompass Nawigacja|Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
 »»@gear Ustawienia|Prostsze menu.
-»»@update Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację. Prognoza pojawia się od razu; ostrzeżenia i trzęsienia ziemi przychodzą później. Ostrzeżenia są pobierane najwyżej co 15 minut. W nocy jedna aktualizacja na godzinę; także po odblokowaniu telefonu, jeśli pogoda jest starsza niż 15 minut.
-»»@layers Ekran główny|Przyciski telefonu już go nie zasłaniają.
+»»@download Aktualizacje|Pobieranie w przeglądarce; jej Otwórz uruchamia instalację. Prognoza pojawia się od razu; ostrzeżenia i trzęsienia ziemi przychodzą później. Ostrzeżenia są pobierane najwyżej co 15 minut. W nocy jedna aktualizacja na godzinę; także po odblokowaniu telefonu, jeśli pogoda jest starsza niż 15 minut.
+»»@mainscreen Ekran główny|Przyciski telefonu już go nie zasłaniają.
 »»@widget Widżety|Jeden kolor oraz Jasny lub Ciemny dla wszystkich widżetów z „Motywem widżetu”, zmieniany z dowolnego z nich; motyw aplikacji ich nie zmienia. Gdy ostrzeżenia są niedostępne, widżet pokazuje godzinę ostatnich dobrych. Miejscowość podąża za pozycją telefonu (domyślnie) lub zostaje przy wybranej, dla każdego widżetu. Wszystkie ustawienia w jednym oknie, z podglądem zawsze widocznym. Za granicą, z internetem, widżet znajduje nazwę miejscowości online.
-»»@check Uprawnienia|„Zezwalaj zawsze”, aby widżety podążały za Twoją pozycją przy zamkniętej aplikacji.
+»»@shield Uprawnienia|„Zezwalaj zawsze”, aby widżety podążały za Twoją pozycją przy zamkniętej aplikacji.
 »»@log Dziennik|Po aktualizacji błędy już przejrzane nie są liczone. Przechowuje ostatnie 14 dni; testuje nową usługę MeteoAlarm. „Usuń przeanalizowane błędy” trwale usuwa błędy już sprawdzone. Czas trwania każdej części pobierania.
-»»@roll Ostrzeżenia|Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty. Komunikat „serwery nie odpowiadają” znika sam, gdy ostrzeżenia wrócą.
+»»@alert Ostrzeżenia|Jeśli MeteoAlarm nie odpowiada, zostają ostatnie dobre ostrzeżenia i są pobierane ponownie za 3 minuty. Komunikat „serwery nie odpowiadają” znika sam, gdy ostrzeżenia wrócą.
 »»@quake Trzęsienia ziemi|Zapisana lista pokazuje się od razu; przy błędzie serwera zostaje ostatnia dobra lista.
-»»@info Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
-@map NAWIGACJA
+»»@news Co nowego|Krótkie podsumowanie wersji i, na życzenie, wszystkie szczegóły.
+@bigcompass NAWIGACJA
 - Koniec z wyszukiwaniem ulic: gdy działa nawigacja awaryjna, aplikacja zapisuje punkt co 10 minut, jeśli przemieściłeś się o ponad 100 m. „Mój ślad” je pokazuje i prowadzi z powrotem do dotkniętego punktu, ostrzegając, gdy idziesz w złą stronę. Wyjście z aplikacji nie zmienia ekranu i nie gubi danych. Zapisz strefę (25 km, w górach 40 km), a mapa pokaże rzeźbę terenu, także bez internetu.
 - Trasy drogami do 3 najbliższych miejscowości ze strzałką, odległością i współrzędnymi, z przycisku kompasu; prowadzenie z wyłączonym ekranem; numer alarmowy twojego kraju; drogi obszaru pobierają się same, gdy pojawi się internet.
 - Dźwięki i wibracje mówią, kiedy skręcić i kiedy zboczysz z drogi; zezwól na lokalizację zawsze.
@@ -81,14 +81,14 @@ Obecna wersja: v.3.025 · 28.12.2026
 - Niebieska kropka to twój telefon; przycisk ⌖ wyśrodkowuje mapę na tobie.
 - Śnieg zamiast Deszczu, gdy pada śnieg; pasek kolorów pokazuje zakres na mapie.
 - Kolumna warstw, legenda i ▶ jak na mapie Działki; ▶ odtwarza godziny wokół chwili naciśnięcia.
-@city MIEJSCOWOŚCI
+@houses MIEJSCOWOŚCI
 - Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.
 - Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi.
 - Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz.
 - Długie naciśnięcie: zaznacz, przenieś znakiem przenoszenia, Etykieta (Dom, Gospodarstwo lub własna nazwa) i Usuń.
 @bell POWIADOMIENIA
 - Poranne podsumowanie (6–10): maks./min., najlepsze godziny na zewnątrz, biometeo.
-@update AKTUALIZACJE
+@download AKTUALIZACJE
 - Tryb aktualizacji ▾: Z przeglądarki lub Z aplikacji (z ostrzeżeniem Play Protect).
 - Po nowym pobraniu stary APK trafia do kosza.
 - Możesz pominąć wersję.
@@ -96,7 +96,7 @@ Obecna wersja: v.3.025 · 28.12.2026
 - Miejscowość: podąża za Twoją pozycją lub zostaje przy wybranej; ustawienia otwierają się na miejscu.
 - Ozdoba zależna od pogody: śnieg, mgła, deszcz, słońce…
 - Dotknięcie: aplikacja, odświeżenie lub kompas.
-@check ZANIM ZACZNIESZ
+@shield ZANIM ZACZNIESZ
 - Zezwalaj zawsze: lokalizacja w tle, dla widżetów.
 - Wszystkie uprawnienia na jednej stronie.
 @gear USTAWIENIA
@@ -105,7 +105,7 @@ Obecna wersja: v.3.025 · 28.12.2026
 
 Wersja 2 (v.2.000 – v.2.241)
 » Tryb rolnika z działkami i statystykami, mapa pogody, kilka miejscowości, trzęsienia ziemi i nowe motywy.
-@update AKTUALIZACJE
+@download AKTUALIZACJE
 - Pole Nowa wersja: krótkie pole u góry ⚙︎, gdy jest nowa wersja; dotknięcie go rozpoczyna pobieranie.
 - Sprawdź aktualizacje albo pole na górze ⚙︎, gdy znaleziono nową wersję. Pobierz: telefon pobiera ją do Pobranych, a aplikacja ją sprawdza; Zainstaluj otwiera Pobrane, gdzie dotykasz pliku. Pomiń tę wersję: nie jest już ogłaszana. Aplikacja sprawdza pobrany plik: ta aplikacja, nowsza wersja, ten sam podpis; w przeciwnym razie go usuwa. Na Samsungu przypomina o wyłączeniu Auto Blocker; Zabezpieczenia otwiera jego stronę.
 @parcel DZIAŁKI
@@ -119,7 +119,7 @@ Wersja 2 (v.2.000 – v.2.241)
 - Statystyki: dla każdej działki Działanie dnia i 4 karty: Operacyjne (okno oprysku godzina po godzinie, schnięcie kropel (ΔT), wiatr, mokry liść), Woda i gleba (deszcz, parowanie, gleba na 6 i 18 cm), Sezon (stopniodni wobec zeszłego roku, szacowana faza) i Ryzyka 72 h (choroby grzybowe, przymrozek przy gruncie, upał, wiatr i grad); zapis do PDF lub CSV.
 - Warstwy pogody: na mapie działek pole pod ＋ i − otwiera się z Satelitą, Mapą, Chmurami, Temperaturami (kolory) i Deszczem (mm na godzinę), a potem zwija się do wyboru; jedna warstwa naraz, z nazwą, godziną i legendą nad kartami; Deszcz włącza się tylko, gdy pada teraz lub w ciągu najbliższych 2 godzin (zamiast radaru).
 - Współrzędne działki: na stronie edycji wpisuje się współrzędne GPS każdego punktu, a pod nimi widok satelitarny pokazuje działkę.
-@layers EKRAN GŁÓWNY
+@mainscreen EKRAN GŁÓWNY
 - Biometeo: w polu ciśnienia notka, gdy ciśnienie szybko się zmienia (3 hPa lub więcej) albo jutro będzie o 8° zimniej lub cieplej; tylko orientacyjnie.
 - Dolne przyciski: ich nazwy pokazują się pod nimi przez 3 sekundy po otwarciu ekranu, potem tylko przyciski; pociągnij kapsułę w górę, by znów je zobaczyć. Włączony przycisk wygląda na wciśnięty, z pierścieniem.
 - Ekrany główne: karty pod nazwą (w poziomie na dole): miejscowość i jedna na działkę; dotknięcie lub przesunięcie w bok zmienia ekran, + otwiera pole nowej działki. Gdy nie mieszczą się wszystkie, rząd co 3 sekundy przesuwa się o jeden; palec na nim zatrzymuje go na chwilę.
@@ -132,7 +132,7 @@ Wersja 2 (v.2.000 – v.2.241)
 - Przycisk „zaktualizowano”: unosi się nad stroną, po prawej: pionowo pod ostrzeżeniami (bez nich pod rzędem miejscowości), poziomo pod zegarem. Podczas aktualizacji strzałka się obraca, także jako małe kółko; potem przez 4 sekundy widać godzinę i składa się w ⟳. Dotknięcie aktualizuje.
 - Przycisk „Trzęsienie ziemi”: Unosi się po lewej, w rzędzie przycisku „zaktualizowano”: tylko w dniu, w którym w twoim kraju było trzęsienie ziemi albo wstrząs z innego kraju był prawdopodobnie odczuwalny w twojej miejscowości; znika z końcem dnia. Pokazuje swoją nazwę i drży, dopóki „zaktualizowano” pokazuje godzinę, potem zostaje okrągły. Dotknięcie otwiera ⚙︎ › Trzęsienia ziemi.
 - Więcej miejscowości: każda miejscowość z listy ma swój ekran główny; przesunięcie w lewo lub w prawo na pogodzie teraz przechodzi do następnej, w kolejności listy.
-@city MIEJSCOWOŚCI
+@houses MIEJSCOWOŚCI
 - Karty miejscowości: na tablecie i poziomo są tak szerokie jak ich tekst i stoją w wierszach i kolumnach; pionowo na telefonie zbyt długa nazwa ma mniejsze litery; poziomo wyszukiwanie zachowuje rozmiar z pionu.
 - Lista miejscowości: przycisk Miejscowości otwiera listę w kolorze motywu; Zaznacz usuwa jedną lub więcej (ostatnia zostaje), a znak ⌃⌄ przytrzymany i przeciągnięty w górę lub w dół zmienia kolejność; każda miejscowość zachowuje zapisaną pogodę.
 - Wyszukiwanie na mapie: lupa otwiera mapę z wyszukiwaniem na dole; dotknięcie miejsca lub nazwy miejscowości pokazuje jej temperaturę, Szczegóły (następne dni) i Dodaj. Mapa jest prosta i jasna, z dużymi nazwami miejscowości (także na mapie działek). Inne miejscowości pojawiają się tylko, gdy zaczynają się jak wpisana nazwa (co najmniej 6 liter lub 60% nazwy).
@@ -160,7 +160,7 @@ Wersja 2 (v.2.000 – v.2.241)
 
 Wersja 1.4 (v.1.400 – v.1.520)
 » Strona Działki, ekran główny w sekcjach, nowe ustawienia i motywy ikon.
-@update AKTUALIZACJE
+@download AKTUALIZACJE
 - Aktualizacje: aplikacja nie szuka już sama aktualizacji, tylko po dotknięciu ⚙︎ › Sprawdź aktualizacje; nowa wersja pobiera się w przeglądarce, a Ty instalujesz ją z pobranego pliku.
 @parcel DZIAŁKI
 - Kosz: usunięta działka trafia na 15 dni do kosza pod przyciskiem GPS i można ją stamtąd przywrócić.
@@ -170,7 +170,7 @@ Wersja 1.4 (v.1.400 – v.1.520)
 - Punkty działki: + Punkt dodaje do 3 dodatkowych punktów (najwyżej 7), Okrąg rozkłada je równo na okręgu, długie przytrzymanie punktu usuwa go.
 - Strona Działki: karty działek (nazwa, współrzędne, ołówek, Statystyka · PDF, dzwonek, kosz) unoszą się nad mapą, w rzędzie na dole lub w kolumnie po prawej; ＋, także karta ＋, otwiera okno nowej działki.
 - Widoki mapy: okrągłe przyciski pod ＋/− przełączają satelitę i mapę oraz pokazują radar opadów z ostatnich 2 godzin.
-@layers EKRAN GŁÓWNY
+@mainscreen EKRAN GŁÓWNY
 - Duży kompas: dotknięcie miejscowości na liście pokazuje jej znak na kompasie; miejscowości w tym samym kierunku już się nie nakładają.
 - Ekran główny: strona przewija się pod szkłem u góry, w sekcjach (Najbliższe godziny, Prognoza na pięć dni, Szczegóły pogody); przyciski i bateria unoszą się na dole.
 - Prognoza na pięć dni: dni 3–5 przesuwają się same co 3 sekundy aż do pierwszego dotknięcia.
@@ -189,7 +189,7 @@ Wersja 1.4 (v.1.400 – v.1.520)
 
 Wersja 1.3 (v.1.300 – v.1.352)
 » Duży kompas, pola z objaśnieniami i widżet 4x2 · lista.
-@layers EKRAN GŁÓWNY
+@mainscreen EKRAN GŁÓWNY
 - Duży kompas: dotknięcie pola Kompas pokazuje kompas, współrzędne GPS i 3 najbliższe miejscowości w kolorach; Udostępnij wysyła współrzędne.
 - Duży kompas: miejscowość, w której jesteś, jest pierwsza (szara); Udostępnij wysyła też obraz okna, pobliskie miejscowości z odległościami, baterię, temperatury (powietrze, grunt, na wysokości telefonu) i wiatr.
 - Eksport / Import: przenosi miejscowości, ulubione, działki i ustawienia na inne urządzenie za pomocą pliku (Zapisz, Udostępnij; Importuj z opcją Dodaj lub Zastąp).
@@ -204,13 +204,13 @@ Wersja 1.3 (v.1.300 – v.1.352)
 
 Wersja 1.2 (v.1.200 – v.1.292)
 » Aktualizacje z trzech źródeł, większy tryb rolnika, nowe powiadomienia i 6 motywów kolorystycznych.
-@update AKTUALIZACJE
+@download AKTUALIZACJE
 - Aktualizacje z trzech źródeł: GitHub, drugi serwer GitHub i Google Drive.
 - Aktualizacje: najpierw sprawdzane jest połączenie, już pobrana wersja instaluje się od razu, do 5 prób, gdy GitHub nie odpowiada, i pokazywany jest powód.
 - Przed aktualizacją sprawdzenie zgody na instalację i uwaga o Auto Blocker (Samsung) z przyciskiem do ustawień.
 @parcel DZIAŁKI
 - Powiadomienia dla działek, wybierane przyciskiem dzwonka na mapie: deszcz, wiatr, śnieg, susza.
-@layers EKRAN GŁÓWNY
+@mainscreen EKRAN GŁÓWNY
 - Ikona połączenia obok zegara: Wi-Fi lub dane komórkowe z siłą sygnału i typem (Wi-Fi 6, 5G…) albo brak internetu.
 - Ikony pogody: w kolorach motywu; duża i te dni poruszają się przez 3 sekundy, także po każdym odświeżeniu.
 - Opady 12 godzin: gdy pada deszcz lub śnieg tylko przez część czasu, pola po 4 godziny (Deszcze lub Opady śniegu, z godzinami) zamiast wykresu.

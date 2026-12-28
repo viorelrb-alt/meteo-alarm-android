@@ -1,68 +1,68 @@
-Nuværende version: v.3.025 · 28.12.2026
+Nuværende version: v.3.025.01 · 28.12.2026
 » Kort fortalt, hvad denne version bringer:
-»@map Terræn på kortet|Knappen under øjet åbner markens relief.
-»@map Knappen Terræn|Fra omridsets boks åbner den markens relief.
-»@map Terræn af sig selv|Markens relief hentes selv, uden knap; PDF-rapporten venter på det.
-»@help Ikoner|Hver funktion har nu sit eget ikon.
+»@mountain Terræn på kortet|Knappen under øjet åbner markens relief.
+»@mountain Knappen Terræn|Fra omridsets boks åbner den markens relief.
+»@mountain Terræn af sig selv|Markens relief hentes selv, uden knap; PDF-rapporten venter på det.
+»@icons Ikoner|Hver funktion har nu sit eget ikon.
 »@help Ny hjælp|På hele skærmen, med fanen „Start her“ og knapperne „Vis mig“, der åbner gennemgangen ved det rette trin.
 »@log Varsler pr. by|Loggen viser, om byens område havde et varsel, eller om navnene ikke passer.
-»@parcel Del på hele skærmen|Vælg på langs eller tværs, antal dele og hvert areal; flyt eller skriv punkterne, og vælg afgrøden.
-»@map Koordinater|Læs, redigér og eksportér dem (CSV, KML) i landets system; i Rumænien Stereo 70 med RomGEO-data.
-»@map Punkt her|I marken sættes hjørnet, hvor du står, med GPS-fejlen ved siden af.
-»@parcel Foldede kort|Markernes navne står i en rullende række; terrænets forklaring er en farvet linje.
-»@parcel Fermier 3.0, fase 2|Ny side med fire faner: I dag, Journal, Produktion, Historik. Sprøjtning, såning og høst noteres med 2-3 tryk, med Fortryd efter gem.
-»@parcel PDF med terræn|Markens PDF har øverst afsnittet „Markens terræn“: reliefet i farver, nord, målestok og tallene.
-»@parcel Kortets knapper|Målestok og terrænforklaring står øverst til højre; Koordinater åbner hjørnerne.
-»@map Terræn|Billedet viser højde, hældning og hvor vand kan samle sig, med forklaring.
+»@split Del på hele skærmen|Vælg på langs eller tværs, antal dele og hvert areal; flyt eller skriv punkterne, og vælg afgrøden.
+»@coords Koordinater|Læs, redigér og eksportér dem (CSV, KML) i landets system; i Rumænien Stereo 70 med RomGEO-data.
+»@pointhere Punkt her|I marken sættes hjørnet, hvor du står, med GPS-fejlen ved siden af.
+»@compact Foldede kort|Markernes navne står i en rullende række; terrænets forklaring er en farvet linje.
+»@f3 Fermier 3.0, fase 2|Ny side med fire faner: I dag, Journal, Produktion, Historik. Sprøjtning, såning og høst noteres med 2-3 tryk, med Fortryd efter gem.
+»@pdf PDF med terræn|Markens PDF har øverst afsnittet „Markens terræn“: reliefet i farver, nord, målestok og tallene.
+»@mapbtns Kortets knapper|Målestok og terrænforklaring står øverst til højre; Koordinater åbner hjørnerne.
+»@mountain Terræn|Billedet viser højde, hældning og hvor vand kan samle sig, med forklaring.
 »@map På kortet|I en marks statistik åbner den kortet på marken.
-»@parcel Marken på kortet (Fermier 3.0)|Blyanten åbner kortet: Kontur og Opdel, med ét Gem.
-»@map Terræn|Et lag over satellit eller kort; reliefet hentes selv.
-»@map Kortets målestok|En streg på 2 cm; tryk for forklaring. Zoom stopper ved 18.
+»@outline Marken på kortet (Fermier 3.0)|Blyanten åbner kortet: Kontur og Opdel, med ét Gem.
+»@mountain Terræn|Et lag over satellit eller kort; reliefet hentes selv.
+»@scale Kortets målestok|En streg på 2 cm; tryk for forklaring. Zoom stopper ved 18.
 »@parcel Marklisten|Navne, afgrøder og varsler vises i deres fulde længde.
-»@parcel Fermier 3.0 (under udvikling)|Vejledningen i Indstillinger omfatter nu også Fermier 3.0. Annuller og Gem er altid synlige i markens oplysninger.
-»@parcel Afgrøde tabt|Dato, årsag og hvor meget; gemmes i Sæsoner og i PDF.
+»@f3 Fermier 3.0 (under udvikling)|Vejledningen i Indstillinger omfatter nu også Fermier 3.0. Annuller og Gem er altid synlige i markens oplysninger.
+»@lost Afgrøde tabt|Dato, årsag og hvor meget; gemmes i Sæsoner og i PDF.
 »@log Logbog|Gemmer de sidste 30 dage.
-»@parcel Valg af marker|En liste med flueben, der står stille, når du vælger.
-»@parcel Eksportér alt|Alle markens data som tabeller til Excel i ét arkiv.
-»@parcel Kopier uden valg af mappe|Appen gemmer dem selv og viser dem ved gendannelse.
-»@parcel Sæsoner|Markens høster med regn, vanding og behandlinger; sammenlign to.
-»@parcel Sikkerhedskopi|Af markerne, manuelt eller automatisk, med eksport til Google Drev.
-»@info Påmindelse om kopi|Notifikation og farvet boks i ⚙︎.
-»@parcel Aktivstof|Nyt felt ved behandling, med i PDF'en.
-»@parcel Høstskøn|Sortens modning (tidlig, middel, sen) og parcellens egne temperaturer.
-»@parcel Varsler for marker|Under ⚙︎ › Advarsler: besked ved høj sygdomsrisiko og når sprøjtefristen udløber.
-»@parcel Sprøjtejournal|PDF-rapporten fra Statistik slutter med alle markens behandlinger.
-»@parcel Anslået vandreserve|I Statistik, Vand & jord: vandet tilbage i jorden, dag for dag, efter afgrødens stadie og din vanding.
-»@info Vejledningen flytter siden|Den forklarede del ses hel i rammen, også når siden var rullet.
-»@info Rundvisning i tre dele|Vejret med widgets, landmandstilstand og navigation; (?) er også på de almindelige skærme.
-»@parcel Knappen (?)|På alle landmandens skærme; hjælpen er altid hel på skærmen.
-»@parcel Fermier-vejledning|Trin-for-trin-simulering; knappen (?) forklarer skærmen.
-»@parcel Sygdomsrisiko pr. afgrøde|Kartofler, vin og korn har deres egne regler.
-»@parcel I dag på parcellen|Sprøjtning, sygdom, vand og sprøjtefrist på én linje.
-»@about Kilder og licenser|Under „Om“, knappen „Åbn“.
-»@parcel Behandlingsfrist|Efter en behandling viser marken, hvornår du tidligst må høste.
-»@map Mit spor|Et punkt hvert 10. minut.
-»@map Guidet tilbagevenden|Tilbage ad dit eget spor.
-»@map Gemt område|Virker uden internet, med terræn.
-»@share Send appen|Kortere tekst og et billede.
+»@ticklist Valg af marker|En liste med flueben, der står stille, når du vælger.
+»@upload Eksportér alt|Alle markens data som tabeller til Excel i ét arkiv.
+»@transfer Kopier uden valg af mappe|Appen gemmer dem selv og viser dem ved gendannelse.
+»@history Sæsoner|Markens høster med regn, vanding og behandlinger; sammenlign to.
+»@transfer Sikkerhedskopi|Af markerne, manuelt eller automatisk, med eksport til Google Drev.
+»@reminder Påmindelse om kopi|Notifikation og farvet boks i ⚙︎.
+»@spray Aktivstof|Nyt felt ved behandling, med i PDF'en.
+»@wheat Høstskøn|Sortens modning (tidlig, middel, sen) og parcellens egne temperaturer.
+»@disease Varsler for marker|Under ⚙︎ › Advarsler: besked ved høj sygdomsrisiko og når sprøjtefristen udløber.
+»@pdf Sprøjtejournal|PDF-rapporten fra Statistik slutter med alle markens behandlinger.
+»@reserve Anslået vandreserve|I Statistik, Vand & jord: vandet tilbage i jorden, dag for dag, efter afgrødens stadie og din vanding.
+»@tour Vejledningen flytter siden|Den forklarede del ses hel i rammen, også når siden var rullet.
+»@tour Rundvisning i tre dele|Vejret med widgets, landmandstilstand og navigation; (?) er også på de almindelige skærme.
+»@help Knappen (?)|På alle landmandens skærme; hjælpen er altid hel på skærmen.
+»@tour Fermier-vejledning|Trin-for-trin-simulering; knappen (?) forklarer skærmen.
+»@disease Sygdomsrisiko pr. afgrøde|Kartofler, vin og korn har deres egne regler.
+»@today I dag på parcellen|Sprøjtning, sygdom, vand og sprøjtefrist på én linje.
+»@info Kilder og licenser|Under „Om“, knappen „Åbn“.
+»@hourglass Behandlingsfrist|Efter en behandling viser marken, hvornår du tidligst må høste.
+»@trail Mit spor|Et punkt hvert 10. minut.
+»@goback Guidet tilbagevenden|Tilbage ad dit eget spor.
+»@offmap Gemt område|Virker uden internet, med terræn.
+»@plane Send appen|Kortere tekst og et billede.
 »@log Log|Via e-mail går den direkte til udvikleren.
 =- Design|Ægte udtoning ved kanten af rullende felter, vinduet Lister over byer er uigennemsigtigt, kompasset åbner altid din rigtige position.
 »? Se alle detaljer|Detaljer · v.2.334
 »» Kort fortalt, hvad version 2.280 – 2.334 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
-»»@city Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
+»»@houses Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 »»@map Kort|Lag, signaturforklaring og ▶ ens på alle kort. Tilføj en by i udlandet, og appen henter dens gader, regionen og landets byer. Uden internet ser du, hvor du er, og retningen til den nærmeste by. En download viser procenten, fortsætter uden for appen med en meddelelse og starter igen af sig selv, når internettet er tilbage.
-»»@map Navigation|Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
+»»@bigcompass Navigation|Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
 »»@gear Indstillinger|En enklere menu.
-»»@update Opdateringer|Hentes i browseren; Åbn starter installationen. Vejrudsigten vises med det samme; advarsler og jordskælv kommer bagefter. Advarsler hentes højst hvert 15. minut. Om natten én opdatering i timen; også når telefonen låses op, hvis vejret er ældre end 15 minutter.
-»»@layers Hovedskærm|Telefonens knapper dækker den ikke længere.
+»»@download Opdateringer|Hentes i browseren; Åbn starter installationen. Vejrudsigten vises med det samme; advarsler og jordskælv kommer bagefter. Advarsler hentes højst hvert 15. minut. Om natten én opdatering i timen; også når telefonen låses op, hvis vejret er ældre end 15 minutter.
+»»@mainscreen Hovedskærm|Telefonens knapper dækker den ikke længere.
 »»@widget Widgets|Én farve og Lys eller Mørk for alle widgets med „Widget-tema“, ændres fra enhver af dem; appens tema ændrer dem ikke. Så længe advarslerne ikke er tilgængelige, viser widget'en tidspunktet for de sidste gode. Byen følger telefonens position (standard) eller bliver på den valgte, for hver widget. Alle indstillinger i ét vindue, med forhåndsvisningen altid synlig. I udlandet finder widgetten byens navn online, når der er internet.
-»»@check Tilladelser|„Tillad altid“, så widgets følger din position med appen lukket.
+»»@shield Tilladelser|„Tillad altid“, så widgets følger din position med appen lukket.
 »»@log Log|Efter en opdatering tælles fejl, der allerede er gennemgået, ikke mere. Gemmer de seneste 14 dage; tester den nye MeteoAlarm-tjeneste. „Slet analyserede fejl“ fjerner for altid de fejl, der allerede er gennemgået. Tiden for hver del af en hentning.
-»»@roll Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter. Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
+»»@alert Varsler|Svarer MeteoAlarm ikke, bliver de sidste gode varsler stående og hentes igen om 3 minutter. Beskeden „serverne svarer ikke“ forsvinder af sig selv, når advarslerne er tilbage.
 »»@quake Jordskælv|Den gemte liste vises med det samme; ved serverfejl bliver den sidste gode liste stående.
-»»@info Nyheder|Et kort resumé af versionen og, ved behov, alle detaljerne.
-@map NAVIGATION
+»»@news Nyheder|Et kort resumé af versionen og, ved behov, alle detaljerne.
+@bigcompass NAVIGATION
 - Ingen gadesøgning mere: mens nødnavigationen kører, gemmer appen et punkt hvert 10. minut, hvis du har bevæget dig over 100 m. „Mit spor“ viser dem og guider dig tilbage til det punkt, du rører, med en advarsel, hvis du går den forkerte vej. Når du forlader appen, ændres skærmen ikke, og data går ikke tabt. Gem zonen (25 km, 40 km i bjergene), så viser kortet terrænet, også uden internet.
 - Ruter på veje til de 3 nærmeste byer med pil, afstand og koordinater fra kompasknappen; vejledning med slukket skærm; landets nødnummer; områdets veje hentes selv, når der kommer internet.
 - Lyde og vibrationer fortæller, hvornår du skal dreje, og når du er væk fra vejen; tillad placering altid.
@@ -81,14 +81,14 @@ Nuværende version: v.3.025 · 28.12.2026
 - Den blå prik er din telefon; knappen ⌖ centrerer kortet på dig.
 - Sne i stedet for Regn, når det sner; farvebjælken viser intervallet på kortet.
 - Lagkolonne, signatur og ▶ som på kortet Marker; ▶ afspiller timerne omkring det øjeblik, du trykker.
-@city BYER
+@houses BYER
 - Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.
 - Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag.
 - Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem.
 - Langt tryk: markér, flyt med flyttetegnet, Etiket (Hjem, Gård eller dit eget navn) og Slet.
 @bell NOTIFIKATIONER
 - Morgenoversigt (6–10): maks./min., de bedste timer udenfor, biometeo.
-@update OPDATERINGER
+@download OPDATERINGER
 - Opdateringstilstand ▾: Fra browseren eller Fra appen (med advarsel fra Play Protect).
 - Efter en ny overførsel ryger den gamle APK i papirkurven.
 - Du kan springe en version over.
@@ -96,7 +96,7 @@ Nuværende version: v.3.025 · 28.12.2026
 - By: følger din position eller bliver på den valgte; indstillingerne åbner på stedet.
 - Pynt efter vejret: sne, tåge, regn, sol…
 - Tryk: appen, opdatering eller kompas.
-@check FØR DU STARTER
+@shield FØR DU STARTER
 - Tillad altid: placering i baggrunden, til widgets.
 - Alle tilladelser på én side.
 @gear INDSTILLINGER
@@ -105,11 +105,11 @@ Nuværende version: v.3.025 · 28.12.2026
 
 Version 2 (v.2.000 – v.2.241)
 » Landmandstilstand med marker og statistik, vejrkort, flere byer, jordskælv og nye temaer.
-@city BYER
+@houses BYER
 - Bykort: på en tablet og i liggende er de lige så brede som deres tekst og står i rækker og kolonner; i portræt på en telefon får et for langt navn mindre bogstaver; i liggende beholder søgningen sin portrætstørrelse.
 - Byliste: knappen Byer åbner listen i temaets farve; Vælg sletter én eller flere (den sidste bliver), og tegnet ⌃⌄ holdt og trukket op eller ned ændrer rækkefølgen; hver by beholder sit gemte vejr.
 - Søgning på kortet: luppen åbner kortet med søgningen nederst; et tryk på et sted eller på en bys navn viser dens temperatur, Detaljer (de næste dage) og Tilføj. Kortet er enkelt og lyst, med byernes navne skrevet stort (også på markernes kort). Andre byer vises kun, når de begynder som det indtastede navn (mindst 6 bogstaver eller 60 % af det).
-@layers HOVEDSKÆRM
+@mainscreen HOVEDSKÆRM
 - Bedste timer udendørs: I nedbørsdiagrammets boble: de to timer i dagslys med mindst regn og vind og den mildeste temperatur.
 - Biometeo: i trykboksen en note, når trykket ændrer sig hurtigt (3 hPa eller mere) eller i morgen er 8° koldere eller varmere; kun vejledende.
 - Flere byer: hver by på listen har sin egen hovedskærm; et stryg til venstre eller højre over vejret nu går til den næste, i listens rækkefølge.
@@ -149,7 +149,7 @@ Version 2 (v.2.000 – v.2.241)
 - Jordskælv: tjekket hvert 10. minut, også om natten med skærmen slukket; en revideret magnitude opdaterer meddelelsen, og et tryk på den åbner kortet.
 - Morgenoversigt: én gang om morgenen (6–10) en stille besked med dagens høj- og lavtemperatur, regn, de bedste timer udendørs og, når trykket eller temperaturen ændrer sig hurtigt, en biometeo-note (kun vejledende). Den kan slås fra i telefonens notifikationsindstillinger.
 - Ny version: med notifikationer slået til tjekker appen GitHub hver dag i 2 uger efter en opdatering, derefter en gang hver 7. dag, og melder en ny version i Androids notifikationer; et tryk åbner Søg efter opdateringer.
-@update OPDATERINGER
+@download OPDATERINGER
 - Boksen Ny version: en kort boks øverst i ⚙︎, når der findes en ny version; et tryk på den starter downloadet.
 - Designforbedringer og rettelser af indrapporterede fejl.
 - Søg efter opdateringer, eller boksen øverst i ⚙︎, når en ny version er fundet. Download: telefonen henter den til Overførsler, og appen tjekker den; Installer åbner Overførsler, hvor du trykker på filen. Spring denne version over: den annonceres ikke længere. Appen tjekker den hentede fil: denne app, en nyere version, samme signatur; ellers sletter den filen. På Samsung minder den dig om at slå Auto Blocker fra; Sikkerhed åbner dens side.
@@ -160,7 +160,7 @@ Version 2 (v.2.000 – v.2.241)
 
 Version 1.4 (v.1.400 – v.1.520)
 » Siden Marker, hovedskærmen i afsnit, nye indstillinger og ikontemaer.
-@layers HOVEDSKÆRM
+@mainscreen HOVEDSKÆRM
 - Femdagesprognose: dag 3–5 skifter af sig selv hvert 3. sekund indtil første berøring.
 - Hovedskærm: siden ruller under glasset øverst, i afsnit (Næste timer, Femdagesprognose, Vejrdetaljer); knapperne og batteriet svæver nederst.
 - Stort kompas: et tryk på en by i listen viser dens mærke på kompasset; byer i samme retning overlapper ikke længere.
@@ -183,13 +183,13 @@ Version 1.4 (v.1.400 – v.1.520)
 @bell NOTIFIKATIONER
 - Jordskælv: notifikationer kun for jordskælv højst 300 km fra dit sted; slås til eller fra i ⚙︎.
 - Tornadoer (USA): tornadonotifikationerne for din by slås til eller fra i ⚙︎.
-@update OPDATERINGER
+@download OPDATERINGER
 - Opdateringer: appen søger ikke længere selv efter opdateringer, kun når du trykker på ⚙︎ › Søg efter opdateringer; den nye version downloades i browseren, og du installerer den fra den downloadede fil.
 - Designforbedringer og rettelser af indrapporterede fejl.
 
 Version 1.3 (v.1.300 – v.1.352)
 » Det store kompas, felter med forklaringer og widgetten 4x2 · liste.
-@layers HOVEDSKÆRM
+@mainscreen HOVEDSKÆRM
 - Eksport / Import: flytter dine byer, favoritter, marker og indstillinger til en anden enhed via en fil (Gem, Del; Import med Tilføj eller Erstat).
 - Felter: et tryk på et felt viser værdien øverst og forklaringerne under den.
 - Placering: i et andet land eller en anden amerikansk delstat hentes de små steder én gang, første gang du er der med internet, til kompasset og listen over steder.
@@ -204,7 +204,7 @@ Version 1.3 (v.1.300 – v.1.352)
 
 Version 1.2 (v.1.200 – v.1.292)
 » Opdateringer fra tre kilder, en større landmandstilstand, nye notifikationer og 6 farvetemaer.
-@layers HOVEDSKÆRM
+@mainscreen HOVEDSKÆRM
 - Forbindelsesikon ved uret: Wi-Fi eller mobildata med signalstyrke og type (Wi-Fi 6, 5G…), eller intet internet.
 - INFORMATION-felter i Europa: rimfrost, frost, tåge, isslag, kraftig vind.
 - Kamerabånd: i portræt står uret, forbindelsen og datoen ved siden af kameraet (Android 9+).
@@ -221,7 +221,7 @@ Version 1.2 (v.1.200 – v.1.292)
 - Når du skifter by, fjernes den gamle bys notifikationer.
 - Notifikationer som telefonens Vejr-app (”Sted | Regn”): regn eller sne inden for en time og efter kl. 20 for i morgen, for byen og markerne; ingen besked, når Open-Meteo svarer igen.
 - Separate INFORMATION-notifikationer for hver mark: rimfrost, frost, tåge, isslag, kraftige vindstød.
-@update OPDATERINGER
+@download OPDATERINGER
 - Før en opdatering tjek af installationstilladelsen og note om Auto Blocker (Samsung) med knap til indstillingerne.
 - Opdateringer fra tre kilder: GitHub, en anden GitHub-server og Google Drive.
 - Opdateringer: forbindelsen tjekkes først, en allerede hentet version installeres straks, op til 5 forsøg, når GitHub ikke svarer, og årsagen vises.

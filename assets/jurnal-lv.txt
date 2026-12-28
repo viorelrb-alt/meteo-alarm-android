@@ -1,68 +1,68 @@
-Pašreizējā versija: v.3.025 · 28.12.2026
+Pašreizējā versija: v.3.025.01 · 28.12.2026
 » Īsumā, ko sniedz šī versija:
-»@map Reljefs kartē|Poga zem acs atver lauka reljefu.
-»@map Poga Reljefs|No kontūras lodziņa atver lauka reljefu.
-»@map Reljefs pats|Lauka reljefs lejupielādējas pats, bez pogas; PDF atskaite to sagaida.
-»@help Ikonas|Katrai funkcijai tagad ir sava ikona.
+»@mountain Reljefs kartē|Poga zem acs atver lauka reljefu.
+»@mountain Poga Reljefs|No kontūras lodziņa atver lauka reljefu.
+»@mountain Reljefs pats|Lauka reljefs lejupielādējas pats, bez pogas; PDF atskaite to sagaida.
+»@icons Ikonas|Katrai funkcijai tagad ir sava ikona.
 »@help Jauna palīdzība|Pa visu ekrānu, ar cilni “Sāciet šeit” un pogām “Parādi”, kas atver pamācību īstajā solī.
 »@log Brīdinājumi pa vietām|Žurnāls rāda, vai vietas apgabalam bija brīdinājums, vai nesakrīt nosaukumi.
-»@parcel Dalīšana pa visu ekrānu|Izvēlieties virzienu, daļu skaitu un platības; pārvietojiet vai ierakstiet punktus un izvēlieties kultūru.
-»@map Koordinātas|Lasāmas, rediģējamas un eksportējamas (CSV, KML) valsts sistēmā; Rumānijā Stereo 70 ar RomGEO datiem.
-»@map Punkts šeit|Laukā stūris tiek likts tur, kur stāvat, ar GPS kļūdu blakus.
-»@parcel Salocītas kartītes|Lauku nosaukumi ir kustīgā rindā; reljefa apzīmējumi ir krāsaina līnija.
-»@parcel Fermier 3.0, 2. posms|Jauna lapa ar četrām cilnēm: Šodien, Žurnāls, Raža, Vēsture. Miglošanu, sēšanu un ražas novākšanu atzīmē ar 2-3 pieskārieniem, pēc saglabāšanas – Atsaukt.
-»@parcel PDF ar reljefu|Lauka PDF augšā ir sadaļa „Lauka reljefs“: krāsains reljefs, ziemeļi, mērogs un skaitļi.
-»@parcel Kartes pogas|Mērogs un reljefa skaidrojums ir augšā pa labi; Koordinātas atver stūrus.
-»@map Reljefs|Attēls rāda augstumu, slīpumu un kur var krāties ūdens, ar skaidrojumu.
+»@split Dalīšana pa visu ekrānu|Izvēlieties virzienu, daļu skaitu un platības; pārvietojiet vai ierakstiet punktus un izvēlieties kultūru.
+»@coords Koordinātas|Lasāmas, rediģējamas un eksportējamas (CSV, KML) valsts sistēmā; Rumānijā Stereo 70 ar RomGEO datiem.
+»@pointhere Punkts šeit|Laukā stūris tiek likts tur, kur stāvat, ar GPS kļūdu blakus.
+»@compact Salocītas kartītes|Lauku nosaukumi ir kustīgā rindā; reljefa apzīmējumi ir krāsaina līnija.
+»@f3 Fermier 3.0, 2. posms|Jauna lapa ar četrām cilnēm: Šodien, Žurnāls, Raža, Vēsture. Miglošanu, sēšanu un ražas novākšanu atzīmē ar 2-3 pieskārieniem, pēc saglabāšanas – Atsaukt.
+»@pdf PDF ar reljefu|Lauka PDF augšā ir sadaļa „Lauka reljefs“: krāsains reljefs, ziemeļi, mērogs un skaitļi.
+»@mapbtns Kartes pogas|Mērogs un reljefa skaidrojums ir augšā pa labi; Koordinātas atver stūrus.
+»@mountain Reljefs|Attēls rāda augstumu, slīpumu un kur var krāties ūdens, ar skaidrojumu.
 »@map Kartē|Lauka statistikā atver karti uz šī lauka.
-»@parcel Lauks kartē (Fermier 3.0)|Zīmulis atver karti: Kontūra un Sadalīt, ar vienu saglabāšanu.
-»@map Reljefs|Slānis virs satelīta vai kartes; reljefs lejupielādējas pats.
-»@map Kartes mērogs|2 cm līnija; pieskarieties skaidrojumam. Tālummaiņa apstājas pie 18.
+»@outline Lauks kartē (Fermier 3.0)|Zīmulis atver karti: Kontūra un Sadalīt, ar vienu saglabāšanu.
+»@mountain Reljefs|Slānis virs satelīta vai kartes; reljefs lejupielādējas pats.
+»@scale Kartes mērogs|2 cm līnija; pieskarieties skaidrojumam. Tālummaiņa apstājas pie 18.
 »@parcel Lauku saraksts|Nosaukumi, kultūras un brīdinājumi redzami pilnībā.
-»@parcel Fermier 3.0 (izstrādē)|Iestatījumu apmācība tagad ietver arī Fermier 3.0. Atcelt un Saglabāt lauka datos vienmēr ir redzami.
-»@parcel Kultūra zaudēta|Datums, cēlonis un apjoms; paliek Sezonās un PDF.
+»@f3 Fermier 3.0 (izstrādē)|Iestatījumu apmācība tagad ietver arī Fermier 3.0. Atcelt un Saglabāt lauka datos vienmēr ir redzami.
+»@lost Kultūra zaudēta|Datums, cēlonis un apjoms; paliek Sezonās un PDF.
 »@log Žurnāls|Glabā pēdējās 30 dienas.
-»@parcel Lauku izvēle|Saraksts ar ķekšiem, kas atzīmējot nekustas.
-»@parcel Eksportēt visu|Visi lauka dati kā Excel tabulas vienā arhīvā.
-»@parcel Kopijas bez mapes izvēles|Lietotne tās glabā pati un parāda atjaunojot.
-»@parcel Sezonas|Lauka ražas ar lietu, laistīšanu un apstrādēm; salīdziniet divas.
-»@parcel Rezerves kopija|Lauku, ar roku vai automātiska, ar eksportu uz Google disku.
-»@info Kopijas atgādinājums|Paziņojums un krāsains lodziņš ⚙︎.
-»@parcel Aktīvā viela|Jauns lauks pie apstrādes, drukāts PDF.
-»@parcel Ražas aplēse|Šķirnes agrīnums (agrīna, vidēja, vēlīna) un paša lauka temperatūras.
-»@parcel Lauku brīdinājumi|⚙︎ › Brīdinājumi: paziņojums par augstu slimības risku un nogaidīšanas laika beigām.
-»@parcel Apstrāžu žurnāls|Statistikas PDF atskaites beigās ir visas lauka apstrādes.
-»@parcel Aplēstā ūdens rezerve|Statistikā, Ūdens un augsne: augsnē palikušais ūdens pa dienām, atkarībā no kultūras stadijas un jūsu laistīšanas.
-»@info Pamācība pārvieto lapu|Skaidrotā daļa rāmī redzama pilnībā, arī ja lapa bija ritināta.
-»@info Pamācība trīs daļās|Laikapstākļi ar logrīkiem, lauksaimnieka režīms un navigācija; (?) arī parastajos ekrānos.
-»@parcel Poga (?)|Katrā lauksaimnieka ekrānā; palīdzība vienmēr ietilpst ekrānā.
-»@parcel Fermier apmācība|Simulācija soli pa solim; poga (?) izskaidro ekrānu.
-»@parcel Slimību risks pēc kultūras|Kartupeļiem, vīnogulājiem un graudaugiem ir savi noteikumi.
-»@parcel Šodien laukā|Smidzināšana, slimības, ūdens un nogaidīšana vienā rindā.
-»@about Avoti un licences|Sadaļā „Par“, poga „Atvērt“.
-»@parcel Nogaidīšanas laiks|Pēc apstrādes lauks rāda, līdz kuram laikam nenovākt ražu.
-»@map Mana pēda|Punkts ik pēc 10 minūtēm.
-»@map Vadīta atgriešanās|Atpakaļ pa savu pēdu.
-»@map Saglabātā zona|Darbojas bez interneta, ar reljefu.
-»@share Sūtīt lietotni|Īsāks teksts un attēls.
+»@ticklist Lauku izvēle|Saraksts ar ķekšiem, kas atzīmējot nekustas.
+»@upload Eksportēt visu|Visi lauka dati kā Excel tabulas vienā arhīvā.
+»@transfer Kopijas bez mapes izvēles|Lietotne tās glabā pati un parāda atjaunojot.
+»@history Sezonas|Lauka ražas ar lietu, laistīšanu un apstrādēm; salīdziniet divas.
+»@transfer Rezerves kopija|Lauku, ar roku vai automātiska, ar eksportu uz Google disku.
+»@reminder Kopijas atgādinājums|Paziņojums un krāsains lodziņš ⚙︎.
+»@spray Aktīvā viela|Jauns lauks pie apstrādes, drukāts PDF.
+»@wheat Ražas aplēse|Šķirnes agrīnums (agrīna, vidēja, vēlīna) un paša lauka temperatūras.
+»@disease Lauku brīdinājumi|⚙︎ › Brīdinājumi: paziņojums par augstu slimības risku un nogaidīšanas laika beigām.
+»@pdf Apstrāžu žurnāls|Statistikas PDF atskaites beigās ir visas lauka apstrādes.
+»@reserve Aplēstā ūdens rezerve|Statistikā, Ūdens un augsne: augsnē palikušais ūdens pa dienām, atkarībā no kultūras stadijas un jūsu laistīšanas.
+»@tour Pamācība pārvieto lapu|Skaidrotā daļa rāmī redzama pilnībā, arī ja lapa bija ritināta.
+»@tour Pamācība trīs daļās|Laikapstākļi ar logrīkiem, lauksaimnieka režīms un navigācija; (?) arī parastajos ekrānos.
+»@help Poga (?)|Katrā lauksaimnieka ekrānā; palīdzība vienmēr ietilpst ekrānā.
+»@tour Fermier apmācība|Simulācija soli pa solim; poga (?) izskaidro ekrānu.
+»@disease Slimību risks pēc kultūras|Kartupeļiem, vīnogulājiem un graudaugiem ir savi noteikumi.
+»@today Šodien laukā|Smidzināšana, slimības, ūdens un nogaidīšana vienā rindā.
+»@info Avoti un licences|Sadaļā „Par“, poga „Atvērt“.
+»@hourglass Nogaidīšanas laiks|Pēc apstrādes lauks rāda, līdz kuram laikam nenovākt ražu.
+»@trail Mana pēda|Punkts ik pēc 10 minūtēm.
+»@goback Vadīta atgriešanās|Atpakaļ pa savu pēdu.
+»@offmap Saglabātā zona|Darbojas bez interneta, ar reljefu.
+»@plane Sūtīt lietotni|Īsāks teksts un attēls.
 »@log Žurnāls|E-pastā nonāk tieši pie autora.
 =- Dizains|Īsta izbalēšana ritināmo lodziņu malās, logs Apdzīvoto vietu saraksti ir necaurspīdīgs, kompass vienmēr atver tavu īsto atrašanās vietu.
 »? Skatīt visas detaļas|Detaļas · v.2.334
 »» Īsumā, ko sniedz versijas 2.280 – 2.334:
 »»@parcel Lauki|Kultūras pa apakšlaukiem, ieraksti un raža. Ainavas orientācijā parcelas ir divās kolonnās.
-»»@city Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus. Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
+»»@houses Vietas|Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs. Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus. Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 »»@map Kartes|Slāņi, leģenda un ▶ vienādi visās kartēs. Pievieno vietu ārzemēs, un lietotne lejupielādē tās ielas, reģionu un valsts apdzīvotās vietas. Bez interneta redzi, kur esi, un virzienu uz tuvāko vietu. Lejupielāde rāda procentus, turpinās ārpus lietotnes ar paziņojumu un pati atsākas, kad atgriežas internets.
-»»@map Navigācija|Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
+»»@bigcompass Navigācija|Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
 »»@gear Iestatījumi|Vienkāršāka izvēlne.
-»»@update Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu. Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
-»»@layers Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
+»»@download Atjauninājumi|Lejupielāde pārlūkā; tā Atvērt sāk instalēšanu. Prognoze parādās uzreiz; brīdinājumi un zemestrīces nāk pēc tam. Brīdinājumus pieprasa ne biežāk kā ik pēc 15 minūtēm. Naktī – viens atjauninājums stundā; arī tālruņa atslēgšanas brīdī, ja laika dati ir vecāki par 15 minūtēm.
+»»@mainscreen Galvenais ekrāns|Tālruņa pogas to vairs neaizsedz.
 »»@widget Logrīki|Viena krāsa un Gaišs vai Tumšs visiem logrīkiem ar „Logrīka motīvu“, maināms no jebkura; lietotnes motīvs tos nemaina. Kamēr brīdinājumi nav pieejami, logrīks rāda pēdējo labo laiku. Vieta seko tālruņa pozīcijai (noklusējums) vai paliek izvēlētajā, katram logrīkam. Visi iestatījumi vienā logā, priekšskatījums vienmēr redzams. Ārzemēs, ar internetu, logrīks atrod vietas nosaukumu tiešsaistē.
-»»@check Atļaujas|“Atļaut vienmēr”, lai logrīki sekotu jūsu pozīcijai ar aizvērtu lietotni.
+»»@shield Atļaujas|“Atļaut vienmēr”, lai logrīki sekotu jūsu pozīcijai ar aizvērtu lietotni.
 »»@log Žurnāls|Pēc atjaunināšanas jau pārbaudītās kļūdas vairs netiek skaitītas. Glabā pēdējās 14 dienas; testē jauno MeteoAlarm pakalpojumu. „Dzēst analizētās kļūdas“ neatgriezeniski noņem jau pārbaudītās kļūdas. Katras lejupielādes daļas ilgums.
-»»@roll Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm. Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
+»»@alert Brīdinājumi|Ja MeteoAlarm neatbild, paliek pēdējie labie brīdinājumi, un tos pieprasa vēlreiz pēc 3 minūtēm. Paziņojums „serveri neatbild“ pazūd pats, kad brīdinājumi atgriežas.
 »»@quake Zemestrīces|Saglabātais saraksts parādās uzreiz; servera kļūdas gadījumā paliek pēdējais labais saraksts.
-»»@info Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
-@map NAVIGĀCIJA
+»»@news Kas jauns|Īss versijas kopsavilkums un, pēc vēlēšanās, visas detaļas.
+@bigcompass NAVIGĀCIJA
 - Ielu meklēšanas vairs nav: kamēr darbojas ārkārtas navigācija, lietotne ik pēc 10 minūtēm saglabā punktu, ja esi pārvietojies vairāk nekā 100 m. „Mana pēda“ tos parāda un ved atpakaļ uz punktu, kuram pieskaries, brīdinot, ja ej nepareizā virzienā. Izejot no lietotnes, ekrāns nemainās un dati netiek zaudēti. Saglabā zonu (25 km, kalnos 40 km) un karte rādīs reljefu arī bez interneta.
 - Maršruti pa ceļiem uz 3 tuvākajām apdzīvotajām vietām ar bultiņu, attālumu un koordinātām no kompasa pogas; vadība ar izslēgtu ekrānu; tavas valsts ārkārtas numurs; apvidus ceļi tiek lejupielādēti paši, kad parādās internets.
 - Skaņas un vibrācija pasaka, kad pagriezties un kad esi nogriezies no ceļa; vienmēr atļauj atrašanās vietu.
@@ -81,14 +81,14 @@ Pašreizējā versija: v.3.025 · 28.12.2026
 - Zilais punkts ir tavs tālrunis; poga ⌖ centrē karti uz tevi.
 - Sniegs Lietus vietā, kad snieg; krāsu josla rāda kartes diapazonu.
 - Slāņu kolonna, leģenda un ▶ kā kartē Lauki; ▶ atskaņo stundas ap nospiešanas brīdi.
-@city VIETAS
+@houses VIETAS
 - Ja ieraksti citas valsts apdzīvoto vietu, lietotne pati nomaina valsti; valsts poga rāda mājienu; lejupielādes lodziņš saka, kas tiek lejupielādēts, un ir Mēģināt vēlreiz.
 - Eiropas un ASV pilsētas un ciemi ir lietotnē (Overture Maps, OpenStreetMap); izvēloties valsti, lejupielādējas tikai mazākās vietas. Nepareizam nosaukumam saņem ieteikumus.
 - Meklēšana visā Eiropā un ASV: aplis EU / US, tad valsts vai štats. Raksti nosaukumu savā valodā vai vietējā. Pirmā vieta vienmēr ir tā, kurā esi; pievienotās paliek, līdz tās izdzēs.
 - Ilgs spiediens: atzīmē, pārvieto ar pārvietošanas zīmi, Etiķete (Mājas, Saimniecība vai savs nosaukums) un Dzēst.
 @bell PAZIŅOJUMI
 - Rīta kopsavilkums (6–10): maks./min., labākās stundas ārā, biometeo.
-@update ATJAUNINĀJUMI
+@download ATJAUNINĀJUMI
 - Atjaunināšanas režīms ▾: No pārlūka vai No lietotnes (ar Play Protect brīdinājumu).
 - Pēc jaunas lejupielādes vecais APK nonāk atkritnē.
 - Versiju var izlaist.
@@ -96,7 +96,7 @@ Pašreizējā versija: v.3.025 · 28.12.2026
 - Vieta: seko jūsu pozīcijai vai paliek izvēlētajā; iestatījumi atveras savā vietā.
 - Rotājums pēc laikapstākļiem: sniegs, migla, lietus, saule…
 - Pieskāriens: lietotne, atjaunošana vai kompass.
-@check PIRMS SĀKAT
+@shield PIRMS SĀKAT
 - Atļaut vienmēr: atrašanās vieta fonā, logrīkiem.
 - Visas atļaujas vienā lapā.
 @gear IESTATĪJUMI
@@ -105,10 +105,10 @@ Pašreizējā versija: v.3.025 · 28.12.2026
 
 Versija 2 (v.2.000 – v.2.241)
 » Zemnieka režīms ar zemes gabaliem un statistiku, laikapstākļu karte, vairākas vietas, zemestrīces un jauni motīvi.
-@update ATJAUNINĀJUMI
+@download ATJAUNINĀJUMI
 - Lodziņš Jauna versija: īss lodziņš ⚙︎ augšā, kad ir jauna versija; pieskāriens tam sāk lejupielādi.
 - Pārbaudīt atjauninājumus vai lodziņš ⚙︎ augšā, kad atrasta jauna versija. Lejupielādēt: tālrunis to lejupielādē Lejupielādēs un lietotne to pārbauda; Instalēt atver Lejupielādes, kur pieskaraties failam. Izlaist šo versiju: par to vairs neziņo. Lietotne pārbauda lejupielādēto failu: šī lietotne, jaunāka versija, tas pats paraksts; citādi to izdzēš. Samsung tālrunī atgādina izslēgt Auto Blocker; Drošība atver tā lapu.
-@layers GALVENAIS EKRĀNS
+@mainscreen GALVENAIS EKRĀNS
 - Apakšējās pogas: to nosaukumi, atverot ekrānu, 3 sekundes redzami zem tām, pēc tam tikai pogas; pavelciet kapsulu uz augšu, lai tos redzētu atkal. Ieslēgtā poga izskatās nospiesta, ar gredzenu.
 - Biometeo: spiediena lodziņā piezīme, kad spiediens strauji mainās (3 hPa vai vairāk) vai rīt būs par 8° aukstāks vai siltāks; tikai orientējoši.
 - Galvenie ekrāni: cilnes zem nosaukuma (horizontāli apakšā): apdzīvotā vieta un pa vienai katram laukam; pieskāriens vai vilkšana uz sāniem maina ekrānu, + atver jauna lauka lodziņu. Kad visi neietilpst, rinda ik pēc 3 sekundēm pavirzās par vienu; pirksts uz tās to uz brīdi aptur.
@@ -152,7 +152,7 @@ Versija 2 (v.2.000 – v.2.241)
 - Rīta kopsavilkums: reizi rītā (6–10) kluss paziņojums ar dienas augstāko un zemāko temperatūru, lietu, labākajām stundām ārā un, ja spiediens vai temperatūra strauji mainās, biometeo piezīmi (tikai orientējoši). To var izslēgt tālruņa paziņojumu iestatījumos.
 - Savi kanāli: laikapstākļu brīdinājumiem, lietum un sniegam, zemestrīcēm, laukiem un atjauninājumiem katram ir savs kanāls tālruņa iestatījumos; varat izslēgt vienu un paturēt pārējos.
 - Zemestrīces: pārbaudītas ik pēc 10 minūtēm, arī naktī ar izslēgtu ekrānu; precizēta magnitūda atjaunina paziņojumu, un pieskāriens tam atver karti.
-@city VIETAS
+@houses VIETAS
 - Meklēšana kartē: lupa atver karti ar meklēšanu apakšā; pieskāriens vietai vai apdzīvotas vietas nosaukumam rāda tās temperatūru, Sīkāk (nākamās dienas) un Pievienot. Karte ir vienkārša un gaiša, ar lieliem vietu nosaukumiem (arī lauku kartē). Citas vietas parādās tikai tad, ja sākas kā ievadītais nosaukums (vismaz 6 burti vai 60% no tā).
 - Vietu kartītes: planšetē un ainavā tās ir tik platas kā to teksts un stāv rindās un kolonnās; portretā tālrunī pārāk garš nosaukums saņem mazākus burtus; ainavā meklēšana saglabā portreta izmēru.
 - Vietu saraksts: poga Vietas atver sarakstu motīva krāsā; Atlasīt izdzēš vienu vai vairākas (pēdējā paliek), un zīme ⌃⌄, turēta un vilkta augšup vai lejup, maina secību; katra vieta saglabā savus saglabātos laikapstākļus.
@@ -160,9 +160,9 @@ Versija 2 (v.2.000 – v.2.241)
 
 Versija 1.4 (v.1.400 – v.1.520)
 » Lapa Zemes gabali, galvenais ekrāns pa sadaļām, jauni iestatījumi un ikonu motīvi.
-@update ATJAUNINĀJUMI
+@download ATJAUNINĀJUMI
 - Atjauninājumi: lietotne vairs pati nemeklē atjauninājumus, tikai kad pieskaraties ⚙︎ › Pārbaudīt atjauninājumus; jaunā versija tiek lejupielādēta pārlūkā, un jūs to instalējat no lejupielādētā faila.
-@layers GALVENAIS EKRĀNS
+@mainscreen GALVENAIS EKRĀNS
 - Galvenais ekrāns: lapa ritinās zem stikla augšā, pa sadaļām (Nākamās stundas, Piecu dienu prognoze, Laikapstākļu detaļas); pogas un akumulators peld apakšā.
 - Liels kompass: pieskāriens vietai sarakstā rāda tās zīmi uz kompasa; vietas vienā virzienā vairs nepārklājas.
 - Piecu dienu prognoze: 3.–5. diena mainās pati ik pēc 3 sekundēm līdz pirmajam pieskārienam.
@@ -189,7 +189,7 @@ Versija 1.4 (v.1.400 – v.1.520)
 
 Versija 1.3 (v.1.300 – v.1.352)
 » Lielais kompass, lodziņi ar skaidrojumiem un logrīks 4x2 · saraksts.
-@layers GALVENAIS EKRĀNS
+@mainscreen GALVENAIS EKRĀNS
 - Atrašanās vieta: ciemi, caur kuriem braucat, tiek pievienoti apriņķa sarakstam (uz 7 dienām vai pastāvīgi, ja tur braucat bieži); kompass rāda arī ciemus.
 - Atrašanās vieta: citā valstī vai ASV štatā mazās apdzīvotās vietas tiek lejupielādētas vienreiz, kad tur pirmo reizi esi ar internetu, kompasam un vietu sarakstam.
 - Brīdinājumi: pieskāriens koda vai informācijas lodziņam augšā parāda prognozes vērtības (brāzmas, daudzumus, temperatūras), tad laikposmu un skaidrojumus.
@@ -204,11 +204,11 @@ Versija 1.3 (v.1.300 – v.1.352)
 
 Versija 1.2 (v.1.200 – v.1.292)
 » Atjauninājumi no trim avotiem, plašāks zemnieka režīms, jauni paziņojumi un 6 krāsu motīvi.
-@update ATJAUNINĀJUMI
+@download ATJAUNINĀJUMI
 - Atjauninājumi no trim avotiem: GitHub, otrs GitHub serveris un Google Drive.
 - Atjauninājumi: vispirms pārbauda savienojumu, jau lejupielādēta versija tiek uzreiz instalēta, līdz 5 mēģinājumiem, ja GitHub neatbild, un tiek parādīts iemesls.
 - Pirms atjaunināšanas instalēšanas atļaujas pārbaude un Auto Blocker (Samsung) piezīme ar pogu uz iestatījumiem.
-@layers GALVENAIS EKRĀNS
+@mainscreen GALVENAIS EKRĀNS
 - INFORMĀCIJAS lodziņi Eiropā: sarma, salna, migla, salstošs lietus, stiprs vējš.
 - Kameras josla: portretā pulkstenis, savienojums un datums ir blakus kamerai (Android 9+).
 - Laika ikonas: tēmas krāsās; lielā un dienu ikonas kustas 3 sekundes, arī pēc katras atsvaidzināšanas.
