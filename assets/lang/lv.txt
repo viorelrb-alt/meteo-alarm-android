@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Tas lejupielādēsies pats, ka
 Terrain opens the relief of the saved outline.	Reljefs atver saglabātās kontūras reljefu.
 The terrain shows the saved outline.	Reljefs rāda saglabāto kontūru.
 The mountain under the eye opens the parcel's terrain.	Kalns zem acs atver lauka reljefu.
+View the parcels on the map	Skatīt laukus kartē
+Open the map and choose your first parcel	Atver karti un izvēlies savu pirmo lauku
+Fold the map card	Salocīt kartes karti
+Unfold the map card	Atlocīt kartes karti
+The map card	Kartes karte
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Lauka zīmējums atver karti. Pieskaries tās baltajai līnijai vai velc to uz augšu, lai karte salocītos plānā līnijā; pieskaries līnijai, lai to atlocītu. Bez laukiem karte paliek atvērta un sāk tavu pirmo lauku.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Lauki, tad kartes karte vai ＋. Uzliec adatu uz lauka un spied Saglabāt. Tad izvēlies kultūru un sējas datumu.

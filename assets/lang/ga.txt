@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Íoslódáiltear í léi féin
 Terrain opens the relief of the saved outline.	Osclaíonn Tír-raon rilíf na himlíne sábháilte.
 The terrain shows the saved outline.	Taispeánann an tír-raon an imlíne shábháilte.
 The mountain under the eye opens the parcel's terrain.	Osclaíonn an sliabh faoin tsúil tír-raon na páirce.
+View the parcels on the map	Féach na páirceanna ar an léarscáil
+Open the map and choose your first parcel	Oscail an léarscáil agus roghnaigh do chéad pháirc
+Fold the map card	Fill cárta na léarscáile
+Unfold the map card	Oscail cárta na léarscáile
+The map card	Cárta na léarscáile
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Osclaíonn líníocht de pháirc an léarscáil. Tapáil a líne bhán nó tarraing suas é chun an cárta a fhilleadh ina líne tanaí; tapáil an líne chun é a oscailt. Gan páirc, fanann an cárta oscailte agus cuireann sé tús le do chéad pháirc.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Páirceanna, ansin cárta na léarscáile nó ＋. Cuir an biorán ar an bpáirc agus brúigh Sábháil. Ansin roghnaigh an barr agus dáta na ceirtlise.

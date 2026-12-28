@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Si scarica da solo quando torn
 Terrain opens the relief of the saved outline.	Terreno apre il rilievo del contorno salvato.
 The terrain shows the saved outline.	Il terreno mostra il contorno salvato.
 The mountain under the eye opens the parcel's terrain.	La montagna sotto l'occhio apre il terreno della parcella.
+View the parcels on the map	Vedi le parcelle sulla mappa
+Open the map and choose your first parcel	Apri la mappa e scegli la tua prima parcella
+Fold the map card	Chiudi la scheda della mappa
+Unfold the map card	Apri la scheda della mappa
+The map card	La scheda della mappa
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Il disegno di una parcella apre la mappa. Tocca la sua linea bianca o trascinala verso l’alto per ridurre la scheda a una linea sottile; tocca la linea per riaprirla. Senza parcelle la scheda resta aperta e avvia la tua prima parcella.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcelle, poi la scheda della mappa o ＋. Metti il segnaposto sul campo e premi Salva. Poi scegli la coltura e la data di semina.

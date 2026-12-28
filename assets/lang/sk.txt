@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Stiahne sa sám, keď sa obnov
 Terrain opens the relief of the saved outline.	Terén otvorí reliéf uloženého obrysu.
 The terrain shows the saved outline.	Terén ukazuje uložený obrys.
 The mountain under the eye opens the parcel's terrain.	Hora pod okom otvorí terén parcely.
+View the parcels on the map	Zobraziť pozemky na mape
+Open the map and choose your first parcel	Otvor mapu a vyber svoj prvý pozemok
+Fold the map card	Zbaliť kartu mapy
+Unfold the map card	Rozbaliť kartu mapy
+The map card	Karta mapy
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Kresba pozemku otvorí mapu. Klepni na jej bielu čiaru alebo ju potiahni nahor a karta sa zbalí do tenkej čiary; klepnutím na čiaru ju rozbalíš. Bez pozemkov zostane karta otvorená a spustí tvoj prvý pozemok.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Pozemky, potom karta mapy alebo ＋. Daj špendlík na pole a stlač Uložiť. Potom vyber plodinu a dátum siatia.

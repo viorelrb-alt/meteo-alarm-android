@@ -1,5 +1,6 @@
-Dabartinė versija: v.3.025.01 · 28.12.2026
+Dabartinė versija: v.3.026 · 29.12.2026
 » Trumpai, ką atneša ši versija:
+»@map Žemėlapio kortelė|Languose kortelė su lauko piešiniu atidaro žemėlapį; ji susilanksto į ploną liniją.
 »@mountain Reljefas žemėlapyje|Mygtukas po akimi atveria sklypo reljefą.
 »@mountain Mygtukas „Reljefas“|Iš kontūro langelio atveria sklypo reljefą.
 »@mountain Reljefas savaime|Sklypo reljefas atsisiunčia pats, be mygtuko; PDF ataskaita jo palaukia.

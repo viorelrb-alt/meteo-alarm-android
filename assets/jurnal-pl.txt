@@ -1,5 +1,6 @@
-Obecna wersja: v.3.025.01 · 28.12.2026
+Obecna wersja: v.3.026 · 29.12.2026
 » W skrócie, co przynosi ta wersja:
+»@map Karta mapy|W Działkach karta z rysunkiem działki otwiera mapę; zwija się do cienkiej linii.
 »@mountain Teren na mapie|Przycisk pod okiem otwiera rzeźbę działki.
 »@mountain Przycisk Teren|Z pola obrysu otwiera rzeźbę działki.
 »@mountain Teren sam|Rzeźba działki pobiera się sama, bez przycisku; raport PDF na nią czeka.

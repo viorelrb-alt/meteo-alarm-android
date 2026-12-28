@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Изтегля се сам, к
 Terrain opens the relief of the saved outline.	Теренът отваря релефа на записания контур.
 The terrain shows the saved outline.	Теренът показва записания контур.
 The mountain under the eye opens the parcel's terrain.	Планината под окото отваря терена на парцела.
+View the parcels on the map	Виж парцелите на картата
+Open the map and choose your first parcel	Отвори картата и избери първия си парцел
+Fold the map card	Свий картата с парцела
+Unfold the map card	Разгъни картата с парцела
+The map card	Картата с парцела
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Рисунката на парцел отваря картата. Докосни бялата ѝ линия или я плъзни нагоре, за да свиеш картата в тънка линия; докосни линията, за да я разгънеш. Без парцел картата остава отворена и започва първия ти парцел.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Парцели, после картата с картата или ＋. Сложи маркера на нивата и натисни Запази. После избери културата и датата на сеитбата.

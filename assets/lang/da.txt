@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Det hentes af sig selv, når i
 Terrain opens the relief of the saved outline.	Terræn åbner reliefet for den gemte omrids.
 The terrain shows the saved outline.	Terræn viser det gemte omrids.
 The mountain under the eye opens the parcel's terrain.	Bjerget under øjet åbner markens terræn.
+View the parcels on the map	Se markerne på kortet
+Open the map and choose your first parcel	Åbn kortet og vælg din første mark
+Fold the map card	Fold kortfeltet sammen
+Unfold the map card	Fold kortfeltet ud
+The map card	Kortfeltet
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Tegningen af en mark åbner kortet. Tryk på den hvide linje eller træk den op for at folde kortet sammen til en tynd linje; tryk på linjen for at folde det ud. Uden marker bliver kortet åbent og starter din første mark.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Marker, derefter kortet eller ＋. Sæt nålen på marken og tryk Gem. Vælg så afgrøde og såtidspunkt.

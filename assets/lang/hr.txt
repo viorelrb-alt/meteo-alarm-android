@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Preuzima se sam kad se interne
 Terrain opens the relief of the saved outline.	Teren otvara reljef spremljenog obrisa.
 The terrain shows the saved outline.	Teren prikazuje spremljeni obris.
 The mountain under the eye opens the parcel's terrain.	Planina ispod oka otvara teren parcele.
+View the parcels on the map	Pogledaj parcele na karti
+Open the map and choose your first parcel	Otvori kartu i odaberi svoju prvu parcelu
+Fold the map card	Sklopi karticu karte
+Unfold the map card	Rasklopi karticu karte
+The map card	Kartica karte
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Crtež parcele otvara kartu. Dodirni njezinu bijelu crtu ili je povuci prema gore da se kartica sklopi u tanku crtu; dodirni crtu da je rasklopiš. Bez parcela kartica ostaje otvorena i pokreće tvoju prvu parcelu.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcele, zatim kartica karte ili ＋. Stavi pribadaču na polje i pritisni Spremi. Zatim odaberi kulturu i datum sjetve.

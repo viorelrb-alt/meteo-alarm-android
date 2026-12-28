@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	See laaditakse ise alla, kui i
 Terrain opens the relief of the saved outline.	Maastik avab salvestatud piirjoone reljeefi.
 The terrain shows the saved outline.	Maastik näitab salvestatud piirjoont.
 The mountain under the eye opens the parcel's terrain.	Mägi silma all avab põllu maastiku.
+View the parcels on the map	Vaata põlde kaardil
+Open the map and choose your first parcel	Ava kaart ja vali oma esimene põld
+Fold the map card	Voldi kaardikaart kokku
+Unfold the map card	Voldi kaardikaart lahti
+The map card	Kaardikaart
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Põllu joonis avab kaardi. Puuduta selle valget joont või lohista seda üles, et kaart õhukeseks jooneks kokku voltida; joone puudutamine voldib selle lahti. Ilma põldudeta jääb kaart lahti ja alustab sinu esimest põldu.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Põllud, siis kaardikaart või ＋. Aseta nööpnõel põllule ja vajuta Salvesta. Seejärel vali kultuur ja külvikuupäev.

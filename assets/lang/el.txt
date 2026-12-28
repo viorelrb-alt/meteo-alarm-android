@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Κατεβαίνει μόνο 
 Terrain opens the relief of the saved outline.	Το Έδαφος ανοίγει το ανάγλυφο του αποθηκευμένου περιγράμματος.
 The terrain shows the saved outline.	Το έδαφος δείχνει το αποθηκευμένο περίγραμμα.
 The mountain under the eye opens the parcel's terrain.	Το βουνό κάτω από το μάτι ανοίγει το έδαφος του αγροτεμαχίου.
+View the parcels on the map	Δες τα αγροτεμάχια στον χάρτη
+Open the map and choose your first parcel	Άνοιξε τον χάρτη και διάλεξε το πρώτο σου αγροτεμάχιο
+Fold the map card	Σύμπτυξη της κάρτας χάρτη
+Unfold the map card	Ανάπτυξη της κάρτας χάρτη
+The map card	Η κάρτα χάρτη
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Το σχέδιο ενός αγροτεμαχίου ανοίγει τον χάρτη. Πάτησε τη λευκή γραμμή ή σύρε την προς τα πάνω για να συμπτυχθεί η κάρτα σε λεπτή γραμμή· πάτησε τη γραμμή για να την αναπτύξεις. Χωρίς αγροτεμάχιο η κάρτα μένει ανοιχτή και ξεκινά το πρώτο σου αγροτεμάχιο.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Αγροτεμάχια, μετά η κάρτα χάρτη ή το ＋. Βάλε την καρφίτσα στο χωράφι και πάτησε Αποθήκευση. Μετά διάλεξε την καλλιέργεια και την ημερομηνία σποράς.

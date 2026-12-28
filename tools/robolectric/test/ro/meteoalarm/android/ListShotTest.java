@@ -42,7 +42,7 @@ import java.util.Locale;
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = 33, manifest = Config.NONE, shadows = ShadowPdf.class)
 public class ListShotTest {
-	private int pw = 1152, ph = 2400, lw = 2410, lh = 1017;
+	private int pw = 1152, ph = 2400, lw = 2410, lh = Integer.getInteger("lh", 1017);
 	private Activity a;
 	private boolean dark, land;
 	private String out, lang;
@@ -103,9 +103,10 @@ public class ListShotTest {
 
 	/** The sheet or page scrolled to its end, shot, then left there. */
 	private void end(String name) throws Exception {
-		shot(name);
 		List<ScrollView> l = new ArrayList<ScrollView>();
 		all(top(), ScrollView.class, l);
+		for (ScrollView s : l) s.scrollTo(0, Integer.getInteger("scroll", 0));
+		shot(name);
 		for (ScrollView s : l) s.scrollTo(0, 100000);
 		shot(name + "-end");
 		for (ScrollView s : l) s.scrollTo(0, 0);
@@ -146,11 +147,12 @@ public class ListShotTest {
 		Locale.setDefault(new Locale("ro", "RO"));
 		Activity app = Robolectric.buildActivity(Activity.class).setup().get();
 		TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
-		Fetcher.prefs(app).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", lang).putInt("mapStyle", 1).commit();
+		Fetcher.prefs(app).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", lang).putInt("mapStyle", 1).putBoolean("plist_map_min", Boolean.getBoolean("fold")).commit();
 		Lang.apply(app);
 		TerrainLayer.auto = false;
-		Demo3.set(app, true);
-		for (Parcels.Parcel p : Parcels.all(app)) {
+		boolean empty = Boolean.getBoolean("empty");
+		Demo3.set(app, !empty);
+		if (!empty) for (Parcels.Parcel p : Parcels.all(app)) {
 			Fetcher.write(app, Parcels.dataFile(p.id), TodayShotTest.weatherJson());
 			Fetcher.prefs(app).edit().putLong("pf_" + p.id, System.currentTimeMillis()).commit();
 		}
@@ -159,6 +161,12 @@ public class ListShotTest {
 		size();
 		ctl.setup();
 		ShadowLooper.idleMainLooper();
+		if (empty) {
+			end("1-port");
+			turn(true);
+			end("2-land");
+			return;
+		}
 		hard("1-port");
 		turn(true);
 		hard("2-land");

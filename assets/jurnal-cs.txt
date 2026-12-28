@@ -1,5 +1,6 @@
-Současná verze: v.3.025.01 · 28.12.2026
+Současná verze: v.3.026 · 29.12.2026
 » Stručně, co přináší tato verze:
+»@map Karta s mapou|V Pozemcích karta s kresbou pozemku otevře mapu; sbalí se do tenké čáry.
 »@mountain Terén na mapě|Tlačítko pod okem otevře reliéf parcely.
 »@mountain Tlačítko Terén|Z pole obrysu otevře reliéf parcely.
 »@mountain Terén sám|Reliéf parcely se stahuje sám, bez tlačítka; zpráva PDF na něj počká.

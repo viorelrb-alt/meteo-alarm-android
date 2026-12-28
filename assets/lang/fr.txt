@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Il se télécharge tout seul a
 Terrain opens the relief of the saved outline.	Terrain ouvre le relief du contour enregistré.
 The terrain shows the saved outline.	Le terrain montre le contour enregistré.
 The mountain under the eye opens the parcel's terrain.	La montagne sous l'œil ouvre le terrain de la parcelle.
+View the parcels on the map	Voir les parcelles sur la carte
+Open the map and choose your first parcel	Ouvre la carte et choisis ta première parcelle
+Fold the map card	Replier la carte du plan
+Unfold the map card	Déplier la carte du plan
+The map card	La carte du plan
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Le dessin d’une parcelle ouvre la carte. Touche sa ligne blanche ou tire-la vers le haut pour replier la carte en une ligne fine ; touche la ligne pour la déplier. Sans parcelle, la carte reste ouverte et lance ta première parcelle.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcelles, puis la carte du plan ou ＋. Place l’épingle sur le champ et appuie sur Enregistrer. Choisis ensuite la culture et la date de semis.

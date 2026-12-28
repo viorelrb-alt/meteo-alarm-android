@@ -3310,3 +3310,10 @@ It downloads by itself when the internet is back.	Завантажиться с�
 Terrain opens the relief of the saved outline.	«Рельєф» відкриває рельєф збереженого контуру.
 The terrain shows the saved outline.	Рельєф показує збережений контур.
 The mountain under the eye opens the parcel's terrain.	Гора під оком відкриває рельєф ділянки.
+View the parcels on the map	Переглянути ділянки на мапі
+Open the map and choose your first parcel	Відкрий мапу й вибери свою першу ділянку
+Fold the map card	Згорнути картку мапи
+Unfold the map card	Розгорнути картку мапи
+The map card	Картка мапи
+The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Малюнок ділянки відкриває мапу. Торкнись білої лінії або потягни її вгору, щоб згорнути картку в тонку лінію; торкнись лінії, щоб розгорнути. Без ділянок картка лишається відкритою й запускає твою першу ділянку.
+⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Ділянки, потім картка мапи або ＋. Постав позначку на полі й натисни «Зберегти». Потім вибери культуру та дату сівби.
