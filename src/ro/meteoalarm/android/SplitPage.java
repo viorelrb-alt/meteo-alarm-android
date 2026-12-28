@@ -374,6 +374,7 @@ final class SplitPage {
 		}
 		st.cuts.clear();
 		st.cuts.addAll(cuts);
+		st.polys.clear();
 		st.subs.clear();
 		st.subs.addAll(subs);
 		Log.i(act, "FERMIER", "împărțire gata: " + subs.size() + " subparcele (se salvează cu Salvează)");

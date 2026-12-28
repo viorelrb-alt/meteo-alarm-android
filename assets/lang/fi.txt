@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Kaikkien l
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Odotettu sadonkorjuupäivä ja mistä se muodostuu; sato hyvänä vuonna Lohkon tiedoista. Satoennuste vaihteluvälinä tulee myöhemmässä vaiheessa.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Lohkon kaudet, niiden vertailu, kaikki merkinnät ja viennit.
 in the next 24 h	seuraavien 24 tunnin aikana
+GPS: decimal degrees	GPS: desimaaliasteet
+GPS: degrees, minutes, seconds	GPS: asteet, minuutit, sekunnit
+metres	metrit
+feet	jalat
+X (north), %s	X (pohjoinen), %s
+Y (east), %s	Y (itä), %s
+E (east), %s	E (itä), %s
+N (north), %s	N (pohjoinen), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Tämän puhelimen GPS-virhe: keskimäärin ±%s m. Tarkempaan tulokseen mittaa erikoislaitteella ja kirjoita koordinaatit.
+Coordinate system	Koordinaattijärjestelmä
+no error	ei virhettä
+Stereo 70 converted with the official RomGEO data.	Stereo 70 muunnettu virallisilla RomGEO-tiedoilla.
+Precision of the conversion from %1: about %2 m.	Muunnoksen tarkkuus lähteestä %1: noin %2 m.
+Export CSV	Vie CSV
+Export KML	Vie KML
+proposed for the parcel's country	ehdotettu lohkon maan mukaan
+metres, by zones	metrit, vyöhykkeittäin
+Another national system…	Muu kansallinen järjestelmä…
+by country	maittain
+Edit the points	Muokkaa pisteitä
+Point	Piste
+At most %s points.	Enintään %s pistettä.
+delete	poista
+Delete point %s	Poista piste %s
+At least %s points.	Vähintään %s pistettä.
+Point %s: check the figures.	Piste %s: tarkista luvut.
+Point %s: the two numbers look swapped. Tap to swap them.	Piste %s: luvut näyttävät vaihtuneen. Vaihda napauttamalla.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Piste %1 on %2 km:n päässä lohkolta. Tarkista luvut ja järjestelmä.
+Area from the points: %1 (was %2)	Ala pisteistä: %1 (oli %2)
+GPS error (m)	GPS-virhe (m)
+Point here	Piste tähän
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Kahden tai useamman lohkon kortit on taitettu liikkuvaksi nimiriviksi: napauta nimeä avataksesi kortin, napauta karttaa sulkeaksesi. Silmä avaa lohkon päänäytön; napautus muualle korttiin lähentää lohkoon.
+It could not be saved.	Tallennus ei onnistunut.
+Open the card	Avaa kortti
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Fermier 3.0:ssa kynä avaa lohkon kartalle. Ääriviiva: vedä kulmaa, + sivulla lisää uuden, pitkä painallus poistaa, ”Etsi reunat” lukee ne satelliitista, ”Koordinaatit” avaa pisteet ikkunaan. Jaa avaa ikkunan: valitse pituus- tai leveyssuunta ja osien määrä, kirjoita kunkin ala (viimeinen saa loput), napauta osaa siirtääksesi tai kirjoittaaksesi pisteet, sitten nykyinen ja seuraava kasvi. Tallenna säilyttää molemmat; ääriviivassa ↶ kumoaa vaiheen.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	Pellolla: tähtäinpainike näyttää sijaintisi ja GPS-virheen. Mene kulmaan ja paina ”Piste tähän”; napauta ensin kulmaa siirtääksesi sen sinne. Virhe jää jokaisen pisteen viereen; keskiarvo on alhaalla. Tarkempaan tulokseen mittaa erikoislaitteella ja kirjoita koordinaatit.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	Valitun lohkon kortin ”Koordinaatit” avaa ikkunan pisteineen: valitse järjestelmä (maan, GPS-asteet tai UTM), vie CSV:ksi (Excel) tai KML:ksi (Google Earth) tai muokkaa.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	Tasoruudussa Maasto tulee satelliitin tai kartan päälle: vihreä on matalampaa, oranssi korkeampaa, valkoiset viivat yhdistävät samat korkeudet, nuolet osoittavat alamäkeen ja viivoitetut kohdat voivat pidättää vettä (napauta varoitusta). Selite kertoo tarkemmin; lohkokartalla se on värillinen viiva, joka avautuu napauttamalla. Korkeustiedot latautuvat itse; lohkon sivulla ”Maasto” näyttää saman kuvan ja lataa sen käsin.
+Allow the location to use “Point here”.	Salli sijainti, niin voit käyttää ”Piste tähän” -painiketta.
+Waiting for the GPS… Keep the location on, under open sky.	Odotetaan GPS:ää… Pidä sijainti päällä, avoimen taivaan alla.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Heikko tarkkuus: ±%s m. Pysy hetki paikallasi avoimen taivaan alla.
+Corner %1 chosen. GPS precision: ±%2 m.	Kulma %1 valittu. GPS-tarkkuus: ±%2 m.
+You are here. GPS precision: ±%s m.	Olet tässä. GPS-tarkkuus: ±%s m.
+Point here (corner %s)	Piste tähän (kulma %s)
+Drop the choice	Poista valinta
+Walk to the field's corner, then press. ↶ takes it back.	Mene pellon kulmaan ja paina. ↶ peruu.
+At each corner press “Point here”. To correct a corner, tap it first.	Paina joka kulmassa ”Piste tähän”. Korjataksesi kulman napauta sitä ensin.
+At most 7 points. Tap a corner to move it here.	Enintään 7 pistettä. Napauta kulmaa siirtääksesi sen tähän.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Kulma %1 asetettu. Virhe painallushetkellä: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Osa %1: pisteet %2 menevät lohkon ulkopuolelle. 
+Part %2 goes over part %1. 	Osa %2 menee osan %1 päälle. 
+Split the parcel	Jaa lohko
+Lengthwise	Pituussuunnassa
+Widthwise	Leveyssuunnassa
+%s parts	%s osaa
+How you split	Miten jaetaan
+In how many parts	Kuinka moneen osaan
+Other number	Muu määrä
+Split the whole parcel	Jaa koko lohko
+Part %s	Osa %s
+the rest, worked out	loput, laskettu
+Part %s, hectares	Osa %s, hehtaaria
+points	pisteet
+Number of parts (2 to %s)	Osien määrä (2–%s)
+Part %1 can have at most %2.	Osa %1 voi olla enintään %2.
+The area is used up. You cannot define part %s any more.	Ala on käytetty. Osaa %s ei voi enää määrittää.
+Split in %s	Jaa %s osaan
+Make %s smaller	Pienennä %s
+Only %1 left for %2. You can go on.	Vain %1 jää osille %2. Voit jatkaa.
+%1 left for %2.	%1 jää osille %2.
+Part %1 will have %2, much more than the others.	Osa %1 saa %2, paljon enemmän kuin muut.
+Tap a part to move its points or type the coordinates.	Napauta osaa siirtääksesi pisteitä tai kirjoittaaksesi koordinaatit.
+ %1, the neighbour, takes the difference: %2.	 Naapuri %1 ottaa erotuksen: %2.
+all parts	kaikki osat
+Take the shared points	Ota yhteiset pisteet
+Press + Point for each point of the part, or take the shared points.	Paina + Piste jokaiselle osan pisteelle tai ota yhteiset pisteet.
+GPS precision: ±%s m. Choose a point of the part.	GPS-tarkkuus: ±%s m. Valitse osan piste.
+Point here (point %s)	Piste tähän (piste %s)
+Point here (new)	Piste tähän (uusi)
+One part is left: on Save it takes the whole parcel.	Yksi osa jää: tallennettaessa se saa koko lohkon.
+Split again	Jaa uudelleen
+Delete part %s	Poista osa %s
+Next crop · part 	Seuraava kasvi · osa 
+Part %1 deleted. %2 are free. Split them again.	Osa %1 poistettu. %2 on vapaana. Jaa ne uudelleen.
+Delete part %s?	Poistetaanko osa %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Siinä on kasvi. Sen historia jää koko lohkolle. Sen %s palaa loppuosaan.
+Sketch of the parcel with its parts	Luonnos lohkosta ja sen osista
+free	vapaa
+Fold	Sulje
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Valitse pituus- tai leveyssuunta ja osien määrä, kirjoita sitten kunkin ala hehtaareina. Luonnos muuttuu jokaisen luvun jälkeen, ja viimeinen osa saa loput. Saat varoituksen, kun jää liian vähän tai paljon, ja sinut pysäytetään, kun ala on käytetty.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Napauta osaa tarkentaaksesi sitä: vedä pisteitä sormella tai kirjoita koordinaatit. + Piste lisää uuden, ”Ota yhteiset pisteet” kopioi naapurin pisteet, ”Piste tähän” laittaa pisteen olinpaikkaasi. Punainen piste on lohkon ulkopuolella tai toisen osan päällä, eikä sitä voi tallentaa.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Valitse luonnoksen alla jokaiselle osalle nykyinen ja seuraava kasvi. Osan voi poistaa: jaat vapautuneen alan tai koko lohkon uudelleen; historia jää lohkolle. Tallenna säilyttää jaon.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Muokkaa pisteitä: kirjoita joka kulman luvut, lisää tai poista piste. Saat varoituksen, jos luvut näyttävät vaihtuneen tai piste on kaukana lohkolta. Tallenna siirtää ääriviivan sinne.
+Stereo 70 coordinates: the official grid, used unchanged.	Stereo 70 -koordinaatit: virallinen hila, muuttamattomana.

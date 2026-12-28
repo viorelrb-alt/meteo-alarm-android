@@ -1,5 +1,9 @@
-Leagan reatha: v.3.020.01 · 28.12.2026
+Leagan reatha: v.3.021 · 28.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»@parcel Roinnt ar an scáileán iomlán|Roghnaigh ar fad nó ar leithead, líon na gcodanna agus gach achar; bog nó clóscríobh na pointí agus roghnaigh an barr.
+»@map Comhordanáidí|Léigh, cuir in eagar agus easpórtáil (CSV, KML) i gcóras na tíre; sa Rómáin Stereo 70 le sonraí RomGEO.
+»@map Pointe anseo|Sa pháirc cuirtear an cúinne san áit a bhfuil tú, leis an earráid GPS lena thaobh.
+»@parcel Cártaí fillte|Tá ainmneacha na bpíosaí i sraith ghluaisteach; is líne dhaite í eochair na tír-raoin.
 »@parcel Fermier 3.0, céim 2|Leathanach nua le ceithre chluaisín: Inniu, Dialann, Táirgeadh, Stair. Déantar spraeáil, cur agus fómhar a thaifeadadh in 2-3 thapáil, le Cealaigh tar éis sábháil.
 »@parcel PDF le tír-raon|Tá roinn „Tír-raon na gcuid talún“ ag barr PDF na gcuid talún: an dreacha i ndathanna, an tuaisceart, scála agus na figiúirí.
 »@parcel Cnaipí na léarscáile|Tá an scála agus an eochair ag barr ar dheis; osclaíonn Comhordanáidí na coirnéil.

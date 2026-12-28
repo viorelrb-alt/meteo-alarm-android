@@ -1,5 +1,9 @@
-Versiunea curentă: v.3.020.01 · 28.12.2026
+Versiunea curentă: v.3.021 · 28.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Împarte pe tot ecranul|Alegi lungime sau lățime, câte părți și suprafața fiecăreia; poți muta sau scrie punctele, și alegi cultura.
+»@map Coordonate|Se citesc, se editează și se exportă (CSV, KML) în sistemul țării; în România, Stereo 70 cu datele RomGEO.
+»@map Punct aici|Pe teren pui colțul unde stai, cu eroarea GPS lângă el.
+»@parcel Casete strânse|Numele parcelelor stau într-un rând care se mișcă; legenda terenului e o linie colorată.
 »@parcel Fermier 3.0, faza 2|Pagină nouă cu patru file: Azi, Jurnal, Producție, Istoric. Stropit, Semănat, Recoltat se notează în 2-3 atingeri, cu Anulează după salvare.
 »@parcel Fișa PDF cu teren|PDF-ul parcelei are sus secțiunea „Terenul parcelei”: relieful color, nordul, scara și cifrele.
 »@parcel Butoanele hărții|Scara și legenda terenului sunt sus în dreapta; Coordonate deschide colțurile.

@@ -3065,3 +3065,97 @@ Every record of every parcel, newest first. The chips filter by kind.	Všetky z�
 The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.	Očakávaný deň zberu a z čoho sa skladá; úroda v dobrom roku z Údajov o parcele. Odhad úrody ako rozsah príde v neskoršej fáze.
 The seasons of the parcel, the comparison between them, all the records and the exports.	Sezóny parcely, ich porovnanie, všetky záznamy a exporty.
 in the next 24 h	v nasledujúcich 24 h
+GPS: decimal degrees	GPS: desatinné stupne
+GPS: degrees, minutes, seconds	GPS: stupne, minúty, sekundy
+metres	metre
+feet	stopy
+X (north), %s	X (sever), %s
+Y (east), %s	Y (východ), %s
+E (east), %s	E (východ), %s
+N (north), %s	N (sever), %s
+The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.	Chyba GPS tohto telefónu: v priemere ±%s m. Pre väčšiu presnosť merajte odborným prístrojom a súradnice zapíšte.
+Coordinate system	Súradnicový systém
+no error	bez chyby
+Stereo 70 converted with the official RomGEO data.	Stereo 70 prevedené úradnými údajmi RomGEO.
+Precision of the conversion from %1: about %2 m.	Presnosť prevodu z %1: asi %2 m.
+Export CSV	Exportovať CSV
+Export KML	Exportovať KML
+proposed for the parcel's country	navrhnuté podľa krajiny pozemku
+metres, by zones	metre, po zónach
+Another national system…	Iný národný systém…
+by country	podľa krajiny
+Edit the points	Upraviť body
+Point	Bod
+At most %s points.	Najviac %s bodov.
+delete	zmazať
+Delete point %s	Zmazať bod %s
+At least %s points.	Aspoň %s body.
+Point %s: check the figures.	Bod %s: skontrolujte čísla.
+Point %s: the two numbers look swapped. Tap to swap them.	Bod %s: obe čísla vyzerajú vymenené. Ťuknutím ich vymeníte.
+Point %1 falls %2 km from the parcel. Check the figures and the system.	Bod %1 leží %2 km od pozemku. Skontrolujte čísla a systém.
+Area from the points: %1 (was %2)	Výmera z bodov: %1 (bolo %2)
+GPS error (m)	Chyba GPS (m)
+Point here	Bod tu
+With two parcels or more, the cards are folded into a moving row of names: tap a name to open its card, tap the map to fold it back. The eye opens the parcel's main screen; a tap elsewhere on the card zooms the map on the parcel.	Od dvoch pozemkov sú karty zložené do pohyblivého radu názvov: ťuknutím na názov kartu otvoríte, ťuknutím na mapu zložíte. Oko otvorí hlavnú obrazovku pozemku; ťuknutie inde na kartu pozemok priblíži.
+It could not be saved.	Uložiť sa nepodarilo.
+Open the card	Otvoriť kartu
+In Fermier 3.0 the pencil opens the parcel on the map. Outline: drag a corner, + on a side adds one, a long press deletes it, Find the edges reads them from the satellite, Coordinates opens the points in a window. Split opens a window: choose lengthwise or widthwise and how many parts, type each area (the last takes the rest), tap a part to move or type its points, then the crop now and the next one. Save keeps both; on the outline, ↶ undoes a step.	Vo Fermier 3.0 ceruzka otvorí pozemok na mape. Obrys: ťahajte roh, + na strane pridá ďalší, dlhé stlačenie ho zmaže, „Nájsť okraje“ ich prečíta zo satelitu, „Súradnice“ otvoria body v okne. Rozdeliť otvorí okno: zvoľte pozdĺžne alebo naprieč a počet častí, zapíšte každú výmeru (posledná dostane zvyšok), ťuknutím na časť posuňte alebo zapíšte body, potom plodinu teraz a ďalšiu. Uložiť zachová oboje; pri obryse ↶ vráti krok.
+In the field: the target button shows where you are and the GPS error. Walk to a corner and press Point here; tap a corner first to move it there. The error stays beside each point; their average is at the bottom. For more precision, measure with specialised equipment and type the coordinates.	V poli: tlačidlo terča ukáže, kde ste, a chybu GPS. Dôjdite do rohu a stlačte „Bod tu“; najprv ťuknite na roh, ak ho tam chcete presunúť. Chyba ostáva pri každom bode; priemer je dole. Pre väčšiu presnosť merajte odborným prístrojom a súradnice zapíšte.
+Coordinates, in the chosen parcel's card, opens a window with its points: choose the system (the country's, GPS degrees or UTM), export them as CSV (Excel) or KML (Google Earth), or edit them.	„Súradnice“ na karte vybraného pozemku otvoria okno s bodmi: zvoľte systém (krajiny, stupne GPS alebo UTM), exportujte ako CSV (Excel) či KML (Google Earth) alebo upravte.
+In the layers' box, Terrain goes over the satellite or the map: green is lower, orange higher, the white lines join places of the same height, the arrows point downhill and the hatched places may hold water (tap the warning). The legend explains them; on the Parcels map it is a coloured line that opens with a tap. The relief downloads by itself; on the parcel's page, Terrain shows the same picture and downloads it by hand.	V ponuke vrstiev sa Terén kladie na satelit alebo mapu: zelená je nižšie, oranžová vyššie, biele čiary spájajú rovnakú výšku, šípky mieria dolu a šrafované miesta môžu držať vodu (ťuknite na varovanie). Legenda to vysvetľuje; na mape pozemkov je to farebná čiara, ktorá sa otvorí ťuknutím. Reliéf sa sťahuje sám; na stránke pozemku „Terén“ ukáže rovnaký obraz a stiahne ho ručne.
+Allow the location to use “Point here”.	Povoľte polohu, aby ste mohli použiť „Bod tu“.
+Waiting for the GPS… Keep the location on, under open sky.	Čaká sa na GPS… Nechajte polohu zapnutú, pod otvoreným nebom.
+Weak precision: ±%s m. Stay still a moment, under open sky.	Slabá presnosť: ±%s m. Chvíľu stojte, pod otvoreným nebom.
+Corner %1 chosen. GPS precision: ±%2 m.	Vybraný roh %1. Presnosť GPS: ±%2 m.
+You are here. GPS precision: ±%s m.	Ste tu. Presnosť GPS: ±%s m.
+Point here (corner %s)	Bod tu (roh %s)
+Drop the choice	Zrušiť výber
+Walk to the field's corner, then press. ↶ takes it back.	Dôjdite do rohu poľa a stlačte. ↶ to vráti.
+At each corner press “Point here”. To correct a corner, tap it first.	V každom rohu stlačte „Bod tu“. Ak chcete roh opraviť, najprv naň ťuknite.
+At most 7 points. Tap a corner to move it here.	Najviac 7 bodov. Ťuknutím na roh ho presuniete sem.
+Corner %1 put. Error at the moment of pressing: ±%2 m.	Roh %1 položený. Chyba v okamihu stlačenia: ±%2 m.
+Part %1: points %2 go outside the parcel. 	Časť %1: body %2 vybočujú z pozemku. 
+Part %2 goes over part %1. 	Časť %2 zasahuje do časti %1. 
+Split the parcel	Rozdeliť pozemok
+Lengthwise	Pozdĺžne
+Widthwise	Naprieč
+%s parts	%s častí
+How you split	Ako deliť
+In how many parts	Na koľko častí
+Other number	Iný počet
+Split the whole parcel	Rozdeliť celý pozemok
+Part %s	Časť %s
+the rest, worked out	zvyšok, dopočítaný
+Part %s, hectares	Časť %s, hektáre
+points	body
+Number of parts (2 to %s)	Počet častí (2 až %s)
+Part %1 can have at most %2.	Časť %1 môže mať najviac %2.
+The area is used up. You cannot define part %s any more.	Výmera je vyčerpaná. Časť %s už určiť nemožno.
+Split in %s	Rozdeliť na %s
+Make %s smaller	Zmenšiť %s
+Only %1 left for %2. You can go on.	Zostáva len %1 pre %2. Môžete pokračovať.
+%1 left for %2.	Zostáva %1 pre %2.
+Part %1 will have %2, much more than the others.	Časť %1 bude mať %2, oveľa viac ako ostatné.
+Tap a part to move its points or type the coordinates.	Ťuknutím na časť posuňte body alebo zapíšte súradnice.
+ %1, the neighbour, takes the difference: %2.	 %1, susedná, berie rozdiel: %2.
+all parts	všetky časti
+Take the shared points	Prevziať spoločné body
+Press + Point for each point of the part, or take the shared points.	Stlačte + Bod pre každý bod časti alebo prevezmite spoločné body.
+GPS precision: ±%s m. Choose a point of the part.	Presnosť GPS: ±%s m. Vyberte bod časti.
+Point here (point %s)	Bod tu (bod %s)
+Point here (new)	Bod tu (nový)
+One part is left: on Save it takes the whole parcel.	Zostáva jedna časť: po uložení zaberie celý pozemok.
+Split again	Rozdeliť znova
+Delete part %s	Zmazať časť %s
+Next crop · part 	Ďalšia plodina · časť 
+Part %1 deleted. %2 are free. Split them again.	Časť %1 zmazaná. %2 je voľných. Rozdeľte ich znova.
+Delete part %s?	Zmazať časť %s?
+It has a crop. Its history stays with the whole parcel. Its %s go back to the rest.	Má plodinu. Jej história zostane pri celom pozemku. Jej %s sa vráti do zvyšku.
+Sketch of the parcel with its parts	Náčrt pozemku s časťami
+free	voľné
+Fold	Zbaliť
+Choose lengthwise or widthwise and in how many parts, then type each area in hectares. The sketch changes after each figure and the last part takes the rest. You are told when too little or too much is left, and stopped when the area is used up.	Zvoľte pozdĺžne alebo naprieč a počet častí, potom zapíšte každú výmeru v hektároch. Náčrt sa mení po každom čísle a posledná časť dostane zvyšok. Dostanete upozornenie, keď zostáva málo alebo veľa, a zastavenie, keď je výmera vyčerpaná.
+Tap a part to make it exact: drag its points with a finger or type their coordinates. + Point adds one, Take the shared points copies the neighbour's, Point here puts one where you stand. A red point is outside the parcel or over another part, and it cannot be saved.	Ťuknutím na časť ju spresníte: ťahajte body prstom alebo zapíšte súradnice. + Bod pridá ďalší, „Prevziať spoločné body“ skopíruje susedné, „Bod tu“ položí bod, kde stojíte. Červený bod je mimo pozemku alebo cez inú časť a nedá sa uložiť.
+Under the sketch, choose for each part the crop now and the next one. A part can be deleted: you split the freed area again, or the whole parcel; the history stays with the parcel. Save keeps the split.	Pod náčrtom vyberte pre každú časť plodinu teraz a ďalšiu. Časť možno zmazať: uvoľnenú výmeru alebo celý pozemok rozdelíte znova; história zostáva pri pozemku. Uložiť zachová rozdelenie.
+Edit the points: type the figures of each corner, add a point or delete one. You are warned if the two numbers look swapped or a point falls far from the parcel. Save puts the outline there.	Upraviť body: zapíšte čísla každého rohu, pridajte alebo zmažte bod. Dostanete upozornenie, keď čísla vyzerajú vymenené alebo bod leží ďaleko od pozemku. Uložiť tam presunie obrys.
+Stereo 70 coordinates: the official grid, used unchanged.	Súradnice Stereo 70: úradná mriežka, použitá bez zmeny.

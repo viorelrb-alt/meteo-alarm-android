@@ -1125,11 +1125,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.280 (Viorel 01.12): a split parcel with its subparcels' colours and the dotted lines.
 		if (pp == null) {
 			wx.cuts = null;
+			wx.parts = null;
 			wx.cols = null;
 		} else if (wxSplitOf != pp.id) {
 			wxSplitOf = pp.id;
 			ro.meteoalarm.android.core.Crops.State cst = CropStore.state(this, pp);
 			wx.cuts = cst.split() ? cst.cuts : null;
+			wx.parts = cst.split() && !cst.polys.isEmpty() ? cst.polys : null;
 			wx.cols = cst.split() ? ro.meteoalarm.android.core.Crops.colors(cst) : null;
 		}
 		wx.set(w, h, r, pp != null ? pp.lat : s.city.lat, pp != null ? pp.lon : s.city.lon, poly, s.dark, Region.imperial(this, s.city), s.wxLayer, me, onMe);
@@ -5841,7 +5843,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"O fereastră de sticlă mată în mijlocul ecranului (ecranul rămâne clar); se închide cu X sau cu o atingere în afara ei. Sub titlu, locul; ▲ și ▼ derulează; sursa e jos."));
 		help.entry(mini("layers"), Tr.t("Terrain", "Terenul"), PlotPage.helpGround());
 		help.entry(mini("map"), Tr.t("Map scale", "Scara hărții"), PlotPage.helpScale());
-		help.entry(mini("map"), Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot());
+		help.entry(mini("map"), Tr.t("Outline and Split", "Contur și Împarte"), PlotPage.helpPlot() + " " + PlotPage.helpHere() + " " + PlotPage.helpCoords() + " " + PlotPage.helpEditPoints() + " " + PlotPage.helpSplitAreas() + " " + PlotPage.helpSplitPoints() + " " + PlotPage.helpSplitCrops());
 		help.entry(mini("gps"), Tr.t("Precise location (GPS)", "Localizare precisă (GPS)"), Tr.t("On the parcel maps the blue dot shows where you are: the GPS starts with the page; the GPS button takes the map there.",
 				"Pe hărțile parcelelor punctul albastru arată unde ești: GPS-ul pornește odată cu pagina; butonul GPS duce harta acolo."));
 		// v2.001 (Viorel): the farmer's Statistics, a paragraph per part with its icon.

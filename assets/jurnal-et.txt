@@ -1,5 +1,9 @@
-Praegune versioon: v.3.020.01 · 28.12.2026
+Praegune versioon: v.3.021 · 28.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Jagamine täisekraanil|Valige piki või risti, osade arv ja iga pindala; nihutage või kirjutage punktid ja valige kultuur.
+»@map Koordinaadid|Loe, muuda ja ekspordi (CSV, KML) riigi süsteemis; Rumeenias Stereo 70 RomGEO andmetega.
+»@map Punkt siia|Põllul läheb nurk sinna, kus seisate, GPS-viga kõrval.
+»@parcel Volditud kaardid|Põldude nimed on liikuvas reas; reljeefi legend on värviline joon.
 »@parcel Fermier 3.0, 2. etapp|Uus leht nelja sakiga: Täna, Päevik, Toodang, Ajalugu. Pritsimise, külvi ja saagi saab märkida 2-3 puudutusega, salvestamise järel on Võta tagasi.
 »@parcel PDF maastikuga|Põllu PDF-i ülaosas on jaotis „Põllu maastik“: värviline reljeef, põhi, mõõtkava ja arvud.
 »@parcel Kaardi nupud|Mõõtkava ja maastiku seletus on üleval paremal; Koordinaadid avab nurgad.

@@ -209,7 +209,7 @@ final class CropStore {
 		q.ctype = s.ctype;
 		q.sow = s.sow;
 		q.seasonSow = p.seasonSow != null ? p.seasonSow : p.sow;
-		List<double[]> pc = Crops.pieces(p.corners, st.cuts);
+		List<double[]> pc = Crops.pieces(p.corners, st);
 		if (st.split() && k < pc.size()) q.corners = pc.get(k);
 		q.subCode = st.split() ? Crops.code(p.name, s.code, true) : "";
 		return q;
@@ -217,7 +217,7 @@ final class CropStore {
 
 	/** The area of parcel P's subparcel K (ha): the declared area shared out, else the corners'. */
 	static double hectares(Parcels.Parcel p, Crops.State st, int k) {
-		List<double[]> pc = Crops.pieces(p.corners, st.cuts);
+		List<double[]> pc = Crops.pieces(p.corners, st);
 		double[] sh = Crops.shares(st, pc);
 		double all = !Double.isNaN(st.declared) ? st.declared : p.hectares();
 		return Double.isNaN(all) ? Double.NaN : all * sh[k] / 100;

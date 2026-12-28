@@ -1,5 +1,9 @@
-Současná verze: v.3.020.01 · 28.12.2026
+Současná verze: v.3.021 · 28.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Dělení na celé obrazovce|Zvolíte podélně nebo napříč, počet částí a výměry; body posunete nebo zapíšete a vyberete plodinu.
+»@map Souřadnice|Čtou se, upravují a exportují (CSV, KML) v systému země; v Rumunsku Stereo 70 s daty RomGEO.
+»@map Bod zde|V poli se roh položí tam, kde stojíte, s chybou GPS vedle.
+»@parcel Sbalené karty|Názvy pozemků jsou v pohyblivé řadě; legenda terénu je barevná čára.
 »@parcel Fermier 3.0, fáze 2|Nová stránka se čtyřmi kartami: Dnes, Deník, Produkce, Historie. Postřik, setí a sklizeň se zapíší 2-3 klepnutími, po uložení lze Vrátit.
 »@parcel PDF s terénem|PDF parcely má nahoře oddíl „Terén parcely“: barevný reliéf, sever, měřítko a čísla.
 »@parcel Tlačítka mapy|Měřítko a legenda terénu jsou vpravo nahoře; Souřadnice otevřou rohy.
