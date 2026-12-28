@@ -39,6 +39,16 @@ final class SheetHelp {
 		return Tr.t("⚙︎ › Earthquakes: a tap on a quake's square or title opens it on the whole screen; in landscape the map at the left, the information at the right.", "⚙︎ › Cutremure: atingerea pătratului sau a titlului unui cutremur îl deschide pe tot ecranul; în peisaj harta în stânga, informațiile în dreapta.") + "\n\n" + Tr.t("The Earthquakes page opens at once with the last saved lists; ↻ turns while they update.", "Pagina Cutremure se deschide imediat cu ultimele liste salvate; ↻ se rotește cât timp se actualizează.");
 	}
 
+	static String lists() {
+		return Tr.t("⚙︎ › Locations › Town lists: the countries whose lists are on the phone. Check now reads GitHub at once and says what changed. Add a country downloads a list before a trip; the bin deletes it (your saved towns stay). A list that came by itself on arrival is deleted after 60 days without use; the switch turns that download off.",
+				"⚙︎ › Locații › Liste de localități: țările ale căror liste sunt în telefon. Verifică acum citește GitHub pe loc și spune ce s-a schimbat. Adaugă o țară descarcă o listă înainte de drum; coșul o șterge (localitățile tale salvate rămân). O listă venită singură la sosire se șterge după 60 de zile fără folosire; comutatorul oprește acea descărcare.");
+	}
+
+	static String backup() {
+		return Tr.t("On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.",
+				"Pe pagina Parcele, ⇄ de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Pune la loc” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.");
+	}
+
 	static String settings() {
 		return Tr.t("⚙︎ opens the settings.", "⚙︎ deschide setările.");
 	}

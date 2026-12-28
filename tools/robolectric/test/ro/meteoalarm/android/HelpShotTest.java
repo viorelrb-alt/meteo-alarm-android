@@ -427,6 +427,19 @@ public class HelpShotTest {
 		}
 	}
 
+	/** A panel shown as a window of its own. */
+	private void dialog(String which) throws Exception {
+		settle(4);
+		android.app.Dialog d = org.robolectric.shadows.ShadowDialog.getLatestDialog();
+		ViewGroup old = top;
+		top = (ViewGroup) d.getWindow().getDecorView();
+		settle(3);
+		asks(which);
+		d.dismiss();
+		top = old;
+		settle(3);
+	}
+
 	/** The (?) of the window shown: a picture, a tap, and the explanation must open. */
 	private void asks(String which) throws Exception {
 		List<HelpButton> b = new ArrayList<HelpButton>();
@@ -609,6 +622,14 @@ public class HelpShotTest {
 			call(a, "sources", new Class<?>[0]);
 			settle(6);
 			asks("sources");
+			WeatherView wv = (WeatherView) get(a, "view");
+			android.graphics.Typeface reg = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Regular.ttf");
+			ListsPanel lp = new ListsPanel(a, dark, reg, reg, wv.screen);
+			call(lp, "show", new Class<?>[0]);
+			dialog("lists");
+			Object bp = call(a, "backupPanel", new Class<?>[0]);
+			call(bp, "log", new Class<?>[] { String.class, BackupPanel.Done.class }, "x", null);
+			dialog("backup");
 			ActivityController<LogActivity> lc = Robolectric.buildActivity(LogActivity.class);
 			m.invoke(lc.get().getAssets(), System.getProperty("apk"));
 			Activity log = lc.create().visible().get();

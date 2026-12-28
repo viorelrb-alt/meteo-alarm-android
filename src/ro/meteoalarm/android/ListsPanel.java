@@ -162,6 +162,8 @@ final class ListsPanel {
 		st.setPadding(0, px(3), 0, 0);
 		tt.addView(st);
 		head.addView(tt, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		// v3.023.03: the (?) of the window
+		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.button((android.app.Activity) ctx, dark, title, SheetHelp.lists()));
 		if (extra != null) for (View v : extra) {
 			LinearLayout.LayoutParams el = new LinearLayout.LayoutParams(v.getTag() instanceof Integer ? 0 : ViewGroup.LayoutParams.WRAP_CONTENT,
 					ViewGroup.LayoutParams.WRAP_CONTENT, v.getTag() instanceof Integer ? (Integer) v.getTag() : 0);
