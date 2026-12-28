@@ -16,7 +16,7 @@ final class SheetHelp {
 	static String of(String icon, String title) {
 		if (icon == null) return null;
 		if (icon.equals("mountain")) return title.equals(Tr.t("Terrain", "Terenul")) ? PlotPage.helpTerrainWindow() + "\n\n" + PlotPage.helpGround() : PlotPage.helpGround();
-		if (icon.equals("layers")) return Tr.t("Soil data are Open-Meteo model estimates, not measurements; nearby parcels can show the same values.",
+		if (icon.equals("layers")) return PlotPage.helpTerrainWindow() + "\n\n" + Tr.t("Soil data are Open-Meteo model estimates, not measurements; nearby parcels can show the same values.",
 				"Datele solului sunt estimări ale modelului Open-Meteo, nu măsurători; parcelele apropiate pot avea aceleași valori.");
 		if (icon.equals("history")) return Tr.t("The seasons of the parcel, the comparison between them, all the records and the exports.",
 					"Sezoanele parcelei, compararea lor, toate înregistrările și exporturile.");
@@ -33,6 +33,46 @@ final class SheetHelp {
 		return Tr.t("In Statistics, under RECORD, you add Irrigation, Measurement, Treatment and Note, each with its date. They feed the water balance and the pre-harvest interval.",
 				"În Statistici, sub ÎNREGISTREAZĂ, adaugi Irigare, Măsurătoare, Tratament și Notă, fiecare cu data ei. Ele intră în bilanțul apei și în timpul de pauză.") + "\n\n" + Tr.t("At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.",
 					"Sus, pe toate filele: alegi parcela și ce notezi (stropit, semănat, recoltat, irigare, măsurătoare, notă). Imediat după salvare, Anulează îl ia înapoi.");
+	}
+
+	static String quakes() {
+		return Tr.t("⚙︎ › Earthquakes: a tap on a quake's square or title opens it on the whole screen; in landscape the map at the left, the information at the right.", "⚙︎ › Cutremure: atingerea pătratului sau a titlului unui cutremur îl deschide pe tot ecranul; în peisaj harta în stânga, informațiile în dreapta.") + "\n\n" + Tr.t("The Earthquakes page opens at once with the last saved lists; ↻ turns while they update.", "Pagina Cutremure se deschide imediat cu ultimele liste salvate; ↻ se rotește cât timp se actualizează.");
+	}
+
+	static String settings() {
+		return Tr.t("⚙︎ opens the settings.", "⚙︎ deschide setările.");
+	}
+
+	static String log() {
+		return Tr.t("What the app did, with the time: its size, lines and errors. See the log opens the lines (All, Errors, Today, Yesterday; a long touch copies a line); Share and Save are at the bottom.",
+				"Ce a făcut aplicația, cu ora: mărimea, liniile și erorile. Vezi jurnalul deschide liniile (Toate, Erori, Azi, Ieri; atingerea lungă copiază o linie); Trimite și Salvează sunt jos.");
+	}
+
+	static String update() {
+		return Tr.t("⚙︎ › Alerts & behaviour › Update mode ▾: From the browser (at first) or From the app. From the app: the next update is the version that may install apps; Play Protect reports it as harmful, tap Install anyway. Then Install starts the install itself; you only confirm it. After a new download, the old APK goes to the bin.",
+				"⚙︎ › Alerte & Comportament › Mod actualizare ▾: Din browser (la început) sau Din aplicație. Din aplicație: următoarea actualizare e versiunea care poate instala aplicații; Play Protect o raportează ca dăunătoare, apasă Instalează oricum. Apoi Instalează pornește singur instalarea; tu doar o confirmi. După o descărcare nouă, APK-ul vechi trece în coșul de gunoi.");
+	}
+
+	static String bin() {
+		return Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără.");
+	}
+
+	static String sources() {
+		return Tr.t("The data, maps, icons, font and methods the app uses.",
+				"Datele, hărțile, iconurile, fontul și metodele folosite de aplicație.");
+	}
+
+	/** A (?) for the title row of a window: 48 x 44 dp; a tap shows TEXT. */
+	static android.view.View button(final Activity a, final boolean dark, final String title, final String text) {
+		HelpButton q = new HelpButton(a, dark);
+		q.setOnClickListener(new android.view.View.OnClickListener() {
+			public void onClick(android.view.View v) {
+				show(a, dark, title, text);
+			}
+		});
+		float d = a.getResources().getDisplayMetrics().density;
+		q.setLayoutParams(new android.widget.LinearLayout.LayoutParams(Math.round(48 * d), Math.round(44 * d)));
+		return q;
 	}
 
 	static void show(Activity a, boolean dark, String title, String text) {

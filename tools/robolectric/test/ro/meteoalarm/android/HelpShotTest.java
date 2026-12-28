@@ -337,6 +337,7 @@ public class HelpShotTest {
 		else if (mode.equals("water")) in.putExtra("open", "stats").putExtra("id", 7L);
 		else if (mode.equals("pedit") || mode.equals("split") || mode.equals("corners")) in.putExtra("open", "edit").putExtra("id", 7L);
 		else if (mode.equals("demo")) in.putExtra("tour", true);
+		else if (mode.equals("f3sheets")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
 		else if (mode.equals("f3today")) in.putExtra("open", "farm3").putExtra("id", 880001L).putExtra("tab", 0);
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, in);
 		a = ctl.get();
@@ -360,6 +361,11 @@ public class HelpShotTest {
 		}
 		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
+		if (mode.equals("f3sheets")) {
+			sheets();
+			ctl.pause().stop().destroy();
+			return;
+		}
 		if (mode.equals("water")) {
 			water();
 			ctl.pause().stop().destroy();
@@ -383,6 +389,42 @@ public class HelpShotTest {
 		}
 		walk();
 		if (!a.isFinishing()) ctl.pause().stop().destroy();
+	}
+
+	/** v3.023.03: the windows of Farmer mode have their (?) in the title row, and it explains them. */
+	private void sheets() throws Exception {
+		Object f3 = get(a, "farm3");
+		Object pd = null;
+		for (String which : new String[] { "note", "export", "terrain" }) {
+			if (which.equals("note")) call(f3, "chooser", new Class<?>[] { Parcels.Parcel.class }, Parcels.get(a, 880001L));
+			else if (which.equals("export")) call(f3, "exportSheet", new Class<?>[] { Parcels.Parcel.class }, Parcels.get(a, 880001L));
+			else {
+				pd = new ParcelData3(a, (UiKit) call(a, "kit", new Class<?>[0]));
+				call(pd, "data", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, Parcels.get(a, 880001L), get(a, "root"));
+			}
+			settle(4);
+			List<HelpButton> b = new ArrayList<HelpButton>();
+			all(top, HelpButton.class, b);
+			HelpButton q = null;
+			for (HelpButton x : b) if (x.isShown() && x.getParent() instanceof android.widget.LinearLayout) q = x;
+			if (q == null) {
+				fail("no (?) in window " + which);
+				continue;
+			}
+			shot("sheet-" + which);
+			q.performClick();
+			settle(2);
+			android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
+			if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+			else {
+				System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
+				d.dismiss();
+			}
+			// the window closes before the next one
+			android.view.View x2 = top.findViewWithTag(null);
+			call(a, "onBackPressed", new Class<?>[0]);
+			settle(4);
+		}
 	}
 
 	/** v2.356: Water & Soil by itself, then after 20 mm of irrigation, then turned: the estimated reserve grows and stays. */

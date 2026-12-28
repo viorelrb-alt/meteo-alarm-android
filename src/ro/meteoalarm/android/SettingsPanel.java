@@ -44,6 +44,7 @@ final class SettingsPanel extends FrameLayout {
 	private final TextView title, subtitle, footTitle;
 	private final View closeX, headLine;
 	private boolean dark, open;
+	private View about;
 	private float zk = 1;
 	private Runnable onClose;
 	/** The card being filled. */
@@ -394,6 +395,10 @@ final class SettingsPanel extends FrameLayout {
 		role("subtitle", subtitle);
 		subtitle.setTextColor(dim());
 		closeX.setBackground(Glass.closeIcon(dark, dp));
+		// v3.023.03: the (?) of the window, before the buttons of the title row
+		if (about != null) headRow.removeView(about);
+		about = SheetHelp.button((android.app.Activity) getContext(), dark, Tr.t("Settings", "Setări"), SheetHelp.settings());
+		headRow.addView(about, 1);
 		headLine.setBackgroundColor(Glass.edge(dark));
 		GradientDrawable pb = Glass.panelBg(dark, 30 * dp, dp);
 		// v2.344: in landscape the screen stays sharp round the menu, so the menu itself is opaque.

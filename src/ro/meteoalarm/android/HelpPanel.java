@@ -104,6 +104,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		LinearLayout.LayoutParams sbp = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
 		sbp.rightMargin = (int) (10 * dp);
 		top.addView(sizeBtn, sbp);
+		topRow = top;
 		top.addView(close);
 		// v5.24 (Viorel): the same bar on top as About; swiping it (or the title) down closes Help.
 		handle = new View(c);
@@ -442,6 +443,14 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	}
 
 	private View picture;
+	private View about;
+	private LinearLayout topRow;
+
+	/** v3.023.03: a (?) in the title row, for the pages that use this window (not for Help itself). */
+	void about(String title, String text) {
+		about = SheetHelp.button((android.app.Activity) getContext(), dark, title, text);
+		topRow.addView(about, topRow.indexOfChild(sizeBtn));
+	}
 
 	/** The next card with a short text shows this picture under it. */
 	HelpPanel picture(View v) {
@@ -779,6 +788,8 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	/** Starts a new help text: TITLE, the close button's label, the theme. */
 	void begin(String head, String closeLabel, boolean d) {
 		dark = d;
+		if (about != null) topRow.removeView(about);
+		about = null;
 		setBackgroundColor(0);
 		// v5.24 (Viorel): the window itself is frosted glass; the screen behind it stays sharp.
 		panel.setBackground(Glass.frostBg(panel, 30 * dp, dark, dp, false));
