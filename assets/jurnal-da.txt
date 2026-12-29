@@ -1,4 +1,4 @@
-Nuværende version: v.3.029 · 30.12.2026
+Nuværende version: v.3.029.01 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
 »+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.
 »+ 2.334 @houses Hele Europa og USA|Tilføj byer i Europa og USA, med kort der virker uden internet.

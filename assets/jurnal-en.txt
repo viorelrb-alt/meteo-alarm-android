@@ -1,4 +1,4 @@
-Current version: v.3.029 · 30.12.2026
+Current version: v.3.029.01 · 30.12.2026
 » In short, what this version brings:
 »+ 3.020 @f3 Farmer 3.0|Note spraying, sowing and harvest in a few taps.
 »+ 2.334 @houses All of Europe and the USA|Add towns in Europe and the USA, with maps that work offline.

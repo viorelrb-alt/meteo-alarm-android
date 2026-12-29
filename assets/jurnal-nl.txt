@@ -1,4 +1,4 @@
-Huidige versie: v.3.029 · 30.12.2026
+Huidige versie: v.3.029.01 · 30.12.2026
 » Kort gezegd, wat deze versie brengt:
 »+ 3.020 @f3 Boer 3.0|Noteer spuiten, zaaien en oogst met een paar tikken.
 »+ 2.334 @houses Heel Europa en de VS|Voeg plaatsen in Europa en de VS toe, met kaarten die offline werken.

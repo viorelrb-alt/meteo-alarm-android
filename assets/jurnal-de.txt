@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.029 · 30.12.2026
+Aktuelle Version: v.3.029.01 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
 »+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.
 »+ 2.334 @houses Ganz Europa und die USA|Orte in Europa und den USA hinzufügen, mit Karten, die offline funktionieren.

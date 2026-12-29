@@ -1,4 +1,4 @@
-Versión actual: v.3.029 · 30.12.2026
+Versión actual: v.3.029.01 · 30.12.2026
 » En resumen, lo que trae esta versión:
 »+ 3.020 @f3 Agricultor 3.0|Anota fumigación, siembra y cosecha con pocos toques.
 »+ 2.334 @houses Toda Europa y EE. UU.|Añade localidades de Europa y EE. UU., con mapas que funcionan sin internet.

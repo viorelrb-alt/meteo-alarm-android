@@ -1,4 +1,4 @@
-Současná verze: v.3.029 · 30.12.2026
+Současná verze: v.3.029.01 · 30.12.2026
 » Stručně, co přináší tato verze:
 »+ 3.020 @f3 Farmář 3.0|Postřik, setí a sklizeň zapíšete několika klepnutími.
 »+ 2.334 @houses Celá Evropa a USA|Přidáte místa v Evropě a USA, s mapami, které fungují bez internetu.

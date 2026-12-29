@@ -1,4 +1,4 @@
-Praegune versioon: v.3.029 · 30.12.2026
+Praegune versioon: v.3.029.01 · 30.12.2026
 » Lühidalt, mida see versioon toob:
 »+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.
 »+ 2.334 @houses Kogu Euroopa ja USA|Lisage kohti Euroopas ja USA-s, kaardid töötavad ka võrguta.

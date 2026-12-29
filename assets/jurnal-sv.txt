@@ -1,4 +1,4 @@
-Nuvarande version: v.3.029 · 30.12.2026
+Nuvarande version: v.3.029.01 · 30.12.2026
 » Kort sagt, vad den här versionen ger:
 »+ 3.020 @f3 Lantbrukare 3.0|Anteckna sprutning, sådd och skörd med några tryck.
 »+ 2.334 @houses Hela Europa och USA|Lägg till orter i Europa och USA, med kartor som fungerar offline.

@@ -1,4 +1,4 @@
-Leagan reatha: v.3.029 · 30.12.2026
+Leagan reatha: v.3.029.01 · 30.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »+ 3.020 @f3 Feirmeoir 3.0|Breac síos spraeáil, cur agus fómhar le cúpla tapáil.
 »+ 2.334 @houses An Eoraip ar fad agus SAM|Cuir bailte san Eoraip agus i SAM leis, le léarscáileanna as líne.

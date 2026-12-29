@@ -1,4 +1,4 @@
-Trenutačna verzija: v.3.029 · 30.12.2026
+Trenutačna verzija: v.3.029.01 · 30.12.2026
 » Ukratko, što donosi ova verzija:
 »+ 3.020 @f3 Poljoprivrednik 3.0|Zabilježite prskanje, sjetvu i žetvu s nekoliko dodira.
 »+ 2.334 @houses Cijela Europa i SAD|Dodajte mjesta u Europi i SAD-u, s kartama koje rade bez interneta.

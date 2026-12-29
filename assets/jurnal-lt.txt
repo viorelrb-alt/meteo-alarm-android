@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.029 · 30.12.2026
+Dabartinė versija: v.3.029.01 · 30.12.2026
 » Trumpai, ką atneša ši versija:
 »+ 3.020 @f3 Ūkininkas 3.0|Purškimą, sėją ir derlių pažymėkite keliais palietimais.
 »+ 2.334 @houses Visa Europa ir JAV|Pridėkite vietoves Europoje ir JAV, su žemėlapiais, veikiančiais be interneto.

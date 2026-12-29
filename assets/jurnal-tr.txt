@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.029 · 30.12.2026
+Geçerli sürüm: v.3.029.01 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
 »+ 2.334 @houses Tüm Avrupa ve ABD|Avrupa ve ABD’den yerler ekleyin; haritalar internetsiz çalışır.

@@ -30,6 +30,17 @@ public class NewsCheck {
 		News.Notes n = News.fromNotes(two, "Română", "3.028.02");
 		ok(n.features.size() == 2 && n.improvements.size() == 2 && n.all.size() == 3, "two versions, a generic line once: " + n.improvements);
 		ok(News.fromNotes(two, "Română", "3.029.01").features.size() == 1, "only what is newer");
+		// The first line of every change log names the version of AndroidManifest.
+		String manifest = new String(Files.readAllBytes(Paths.get("AndroidManifest.xml")), "UTF-8");
+		java.util.regex.Matcher m = java.util.regex.Pattern.compile("versionName=\"([^\"]+)\"").matcher(manifest);
+		ok(m.find(), "versionName in the manifest");
+		java.util.regex.Pattern now = java.util.regex.Pattern.compile("v\\." + java.util.regex.Pattern.quote(m.group(1)) + "(?![.\\d])");
+		int logs = 0;
+		for (java.io.File f : new java.io.File("assets").listFiles()) if (f.getName().startsWith("jurnal-")) {
+			logs++;
+			ok(now.matcher(Files.readAllLines(f.toPath()).get(0)).find(), "first line of " + f.getName() + " is not v." + m.group(1));
+		}
+		ok(logs == 28, "28 change logs: " + logs);
 		String[] log = Files.readAllLines(Paths.get("assets/jurnal-ro.txt")).toArray(new String[0]);
 		for (String from : new String[] { "", "2.200", "3.027", "3.028.02" }) {
 			News.Short b = News.shortText(log, from);

@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.029 · 30.12.2026
+Jelenlegi verzió: v.3.029.01 · 30.12.2026
 » Röviden, mit hoz ez a verzió:
 »+ 3.020 @f3 Gazda 3.0|A permetezést, vetést és aratást néhány érintéssel jegyezheti fel.
 »+ 2.334 @houses Egész Európa és az USA|Adjon hozzá településeket Európából és az USA-ból, offline is működő térképekkel.

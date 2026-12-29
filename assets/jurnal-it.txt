@@ -1,4 +1,4 @@
-Versione attuale: v.3.029 · 30.12.2026
+Versione attuale: v.3.029.01 · 30.12.2026
 » In breve, cosa porta questa versione:
 »+ 3.020 @f3 Agricoltore 3.0|Annota trattamenti, semina e raccolto in pochi tocchi.
 »+ 2.334 @houses Tutta l’Europa e gli USA|Aggiungi località in Europa e negli USA, con mappe che funzionano offline.

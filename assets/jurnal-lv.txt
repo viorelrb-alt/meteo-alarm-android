@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.029 · 30.12.2026
+Pašreizējā versija: v.3.029.01 · 30.12.2026
 » Īsumā, ko sniedz šī versija:
 »+ 3.020 @f3 Zemnieks 3.0|Atzīmējiet smidzināšanu, sēju un ražu ar dažiem pieskārieniem.
 »+ 2.334 @houses Visa Eiropa un ASV|Pievienojiet vietas Eiropā un ASV ar kartēm, kas darbojas bez interneta.

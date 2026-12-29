@@ -1,4 +1,4 @@
-Trenutna različica: v.3.029 · 30.12.2026
+Trenutna različica: v.3.029.01 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
 »+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
 »+ 2.334 @houses Vsa Evropa in ZDA|Dodajte kraje v Evropi in ZDA, z zemljevidi, ki delujejo brez interneta.

@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.029 · 30.12.2026
+Versiunea curentă: v.3.029.01 · 30.12.2026
 » Pe scurt, ce aduce această versiune:
 »+ 3.020 @f3 Fermier 3.0|Notezi stropitul, semănatul și recolta în câteva atingeri.
 »+ 2.334 @houses Toată Europa și SUA|Adaugi localități din Europa și SUA, cu hărți care merg fără internet.
