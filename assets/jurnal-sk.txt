@@ -1,4 +1,4 @@
-Súčasná verzia: v.3.028.01 · 29.12.2026
+Súčasná verzia: v.3.028.02 · 29.12.2026
 » Stručne, čo prináša táto verzia:
 »@map Mapa na poslednom pozemku|Mapa sa otvorí na naposledy otvorenom pozemku, alebo ak žiadny nie je, tam, kde si. Karty pozemkov sú rovnako vysoké ako karty miest.
 »@parcel Tvar pozemku|Karta pozemku ukazuje jeho tvar za textom a malý farebný pruh ako semafor (zelená, žltá, červená).

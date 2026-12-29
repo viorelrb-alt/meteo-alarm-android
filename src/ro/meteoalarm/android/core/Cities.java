@@ -75,6 +75,11 @@ public final class Cities {
 		/** The names a warning's area is matched against. */
 		public String[] warnNames() {
 			if (!abroad()) return new String[] { county };
+			// v3.028.02: Italy's feed names regions; only the region is searched, so "Roma" no longer matches "Emilia e Romagna".
+			if (country.equals("it")) {
+				String r = ItZones.region(county, match);
+				if (r != null) return new String[] { r };
+			}
 			List<String> l = new ArrayList<String>();
 			l.add(county);
 			l.add(name.replaceFirst(",.*$", ""));

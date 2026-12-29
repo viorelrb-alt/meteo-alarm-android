@@ -138,6 +138,7 @@ public final class WarnZones {
 	/** True when the town's county or region is not known, so only its own name can be searched. */
 	public static boolean unknownZone(Cities.City c) {
 		if (!c.abroad()) return Cities.countyCode(c.county).length() == 0;
+		if (c.country.equals("it") && ItZones.region(c.county, c.match) != null) return false;
 		if (c.county.trim().length() == 0) return true;
 		return Warnings.fold(c.county).equals(Warnings.fold(c.name)) && c.match.trim().length() == 0;
 	}

@@ -65,7 +65,8 @@ public final class Quakes {
 			return o;
 		}
 		if (c.equals("it")) return new Official(c, "INGV", "Istituto Nazionale di Geofisica e Vulcanologia", "ingv.it",
-				"https://webservices.ingv.it/fdsnws/event/1/query?minmag=-1&format=text&timezone=UTC&limit=300&orderby=time", false);
+				// v3.028.02: without a start time INGV answers from midnight UTC only, so "24 h" emptied every night.
+				"https://webservices.ingv.it/fdsnws/event/1/query?minmag=-1&format=text&timezone=UTC&limit=300&orderby=time&starttime={start}", false);
 		if (c.equals("fr")) return new Official(c, "BCSF", "BCSF-Rénass", "franceseisme.fr",
 				"https://api.franceseisme.fr/fdsnws/event/1/query?minmag=-1&format=text&timezone=UTC&limit=300&orderby=time", false);
 		if (c.equals("nl")) return new Official(c, "KNMI", "Koninklijk Nederlands Meteorologisch Instituut", "knmi.nl",

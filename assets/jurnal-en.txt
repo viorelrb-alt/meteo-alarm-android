@@ -1,4 +1,4 @@
-Current version: v.3.028.01 · 29.12.2026
+Current version: v.3.028.02 · 29.12.2026
 » In short, what this version brings:
 »@map Map on the last parcel|The map opens on the parcel you opened last or, if none, where you are. Parcel cards are as tall as the towns' cards.
 »@parcel Parcel shape|The parcel card shows the parcel's shape behind the text and a small coloured bar like a traffic light (green, yellow, red).
