@@ -18,7 +18,8 @@ public class NewsCheck {
 		for (boolean ro : new boolean[] { true, false }) {
 			String s = Release.summary(notes, ro);
 			System.out.println("--- old app, " + (ro ? "ro" : "en") + ":\n" + s);
-			ok(s.split("\n").length == 4 && !s.contains("#") && !s.contains("* ui"), "old apps see only the short text");
+			ok(s.equals(ro ? "Îmbunătățiri:\n• Informații mai clare înainte de actualizare" : "Improvements:\n• Clearer information before updating"),
+					"old apps see only the short text");
 		}
 		ok(News.fromNotes(notes, "Deutsch", "3.028.02").features.get(0).startsWith("Neues in Kürze"), "German");
 		ok(News.fromNotes(notes, "English (US)", "3.028.02").features.get(0).startsWith("News in short"), "fallback to English");

@@ -1,10 +1,8 @@
 # Meteo Alarm Android v3.029
 
 ## Română
-Funcții noi:
-- Noutăți pe scurt: Vezi întâi ce te ajută; lista completă e la „Detalii”.
 Îmbunătățiri:
-- Îmbunătățiri ale interfeței
+- Informații mai clare înainte de actualizare
 ### Detalii
 #### v3.029
 + Noutăți pe scurt: Vezi întâi ce te ajută; lista completă e la „Detalii”.
@@ -12,10 +10,8 @@ Funcții noi:
 - Noutăți pe scurt: Vezi întâi ce te ajută; lista completă e la „Detalii”.
 
 ## English
-New features:
-- News in short: First what helps you; the full list is under “Details”.
 Improvements:
-- Interface improvements
+- Clearer information before updating
 ### Details
 #### v3.029
 + News in short: First what helps you; the full list is under “Details”.
@@ -26,10 +22,8 @@ Improvements:
 <summary>Other languages</summary>
 
 ## Български
-Нови функции:
-- Новостите накратко: Първо това, което ви помага; пълният списък е в „Подробности“.
 Подобрения:
-- Подобрения в интерфейса
+- По-ясна информация преди обновяване
 ### Подробности
 #### v3.029
 + Новостите накратко: Първо това, което ви помага; пълният списък е в „Подробности“.
@@ -37,10 +31,8 @@ Improvements:
 - Новостите накратко: Първо това, което ви помага; пълният списък е в „Подробности“.
 
 ## Čeština
-Nové funkce:
-- Novinky stručně: Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
 Vylepšení:
-- Vylepšení rozhraní
+- Srozumitelnější informace před aktualizací
 ### Podrobnosti
 #### v3.029
 + Novinky stručně: Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
@@ -48,10 +40,8 @@ Vylepšení:
 - Novinky stručně: Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
 
 ## Dansk
-Nye funktioner:
-- Nyheder kort fortalt: Først det der hjælper dig; den fulde liste er under „Detaljer“.
 Forbedringer:
-- Forbedringer af brugerfladen
+- Tydeligere information før opdatering
 ### Detaljer
 #### v3.029
 + Nyheder kort fortalt: Først det der hjælper dig; den fulde liste er under „Detaljer“.
@@ -59,10 +49,8 @@ Forbedringer:
 - Nyheder kort fortalt: Først det der hjælper dig; den fulde liste er under „Detaljer“.
 
 ## Deutsch
-Neue Funktionen:
-- Neues in Kürze: Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
 Verbesserungen:
-- Verbesserungen der Oberfläche
+- Klarere Informationen vor dem Update
 ### Details
 #### v3.029
 + Neues in Kürze: Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
@@ -70,10 +58,8 @@ Verbesserungen:
 - Neues in Kürze: Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
 
 ## Ελληνικά
-Νέες λειτουργίες:
-- Τα νέα με λίγα λόγια: Πρώτα ό,τι σας βοηθά· η πλήρης λίστα είναι στις «Λεπτομέρειες».
 Βελτιώσεις:
-- Βελτιώσεις στο περιβάλλον χρήσης
+- Πιο σαφείς πληροφορίες πριν από την ενημέρωση
 ### Λεπτομέρειες
 #### v3.029
 + Τα νέα με λίγα λόγια: Πρώτα ό,τι σας βοηθά· η πλήρης λίστα είναι στις «Λεπτομέρειες».
@@ -81,10 +67,8 @@ Verbesserungen:
 - Τα νέα με λίγα λόγια: Πρώτα ό,τι σας βοηθά· η πλήρης λίστα είναι στις «Λεπτομέρειες».
 
 ## Español
-Funciones nuevas:
-- Novedades en breve: Primero lo que te ayuda; la lista completa está en «Detalles».
 Mejoras:
-- Mejoras de la interfaz
+- Información más clara antes de actualizar
 ### Detalles
 #### v3.029
 + Novedades en breve: Primero lo que te ayuda; la lista completa está en «Detalles».
@@ -92,10 +76,8 @@ Mejoras:
 - Novedades en breve: Primero lo que te ayuda; la lista completa está en «Detalles».
 
 ## Eesti
-Uued funktsioonid:
-- Uudised lühidalt: Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
 Täiustused:
-- Kasutajaliidese täiustused
+- Selgem teave enne uuendamist
 ### Üksikasjad
 #### v3.029
 + Uudised lühidalt: Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
@@ -103,10 +85,8 @@ Täiustused:
 - Uudised lühidalt: Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
 
 ## Suomi
-Uudet toiminnot:
-- Uutuudet lyhyesti: Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
 Parannukset:
-- Käyttöliittymän parannuksia
+- Selkeämmät tiedot ennen päivitystä
 ### Tiedot
 #### v3.029
 + Uutuudet lyhyesti: Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
@@ -114,10 +94,8 @@ Parannukset:
 - Uutuudet lyhyesti: Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
 
 ## Français
-Nouvelles fonctions:
-- Les nouveautés en bref: D’abord ce qui vous aide ; la liste complète est sous « Détails ».
 Améliorations:
-- Améliorations de l’interface
+- Des informations plus claires avant la mise à jour
 ### Détails
 #### v3.029
 + Les nouveautés en bref: D’abord ce qui vous aide ; la liste complète est sous « Détails ».
@@ -125,10 +103,8 @@ Améliorations:
 - Les nouveautés en bref: D’abord ce qui vous aide ; la liste complète est sous « Détails ».
 
 ## Gaeilge
-Gnéithe nua:
-- An nuacht go gairid: Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
 Feabhsúcháin:
-- Feabhsuithe ar an gcomhéadan
+- Eolas níos soiléire roimh an nuashonrú
 ### Sonraí
 #### v3.029
 + An nuacht go gairid: Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
@@ -136,10 +112,8 @@ Feabhsúcháin:
 - An nuacht go gairid: Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
 
 ## Hrvatski
-Nove funkcije:
-- Novosti ukratko: Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
 Poboljšanja:
-- Poboljšanja sučelja
+- Jasnije informacije prije ažuriranja
 ### Pojedinosti
 #### v3.029
 + Novosti ukratko: Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
@@ -147,10 +121,8 @@ Poboljšanja:
 - Novosti ukratko: Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
 
 ## Magyar
-Új funkciók:
-- Újdonságok röviden: Először ami segít; a teljes lista a „Részletek” alatt van.
 Fejlesztések:
-- A felület fejlesztései
+- Érthetőbb tájékoztatás frissítés előtt
 ### Részletek
 #### v3.029
 + Újdonságok röviden: Először ami segít; a teljes lista a „Részletek” alatt van.
@@ -158,10 +130,8 @@ Fejlesztések:
 - Újdonságok röviden: Először ami segít; a teljes lista a „Részletek” alatt van.
 
 ## Italiano
-Nuove funzioni:
-- Le novità in breve: Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
 Miglioramenti:
-- Miglioramenti dell’interfaccia
+- Informazioni più chiare prima dell’aggiornamento
 ### Dettagli
 #### v3.029
 + Le novità in breve: Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
@@ -169,10 +139,8 @@ Miglioramenti:
 - Le novità in breve: Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
 
 ## Lietuvių
-Naujos funkcijos:
-- Naujienos trumpai: Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
 Patobulinimai:
-- Sąsajos patobulinimai
+- Aiškesnė informacija prieš atnaujinant
 ### Išsamiau
 #### v3.029
 + Naujienos trumpai: Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
@@ -180,10 +148,8 @@ Patobulinimai:
 - Naujienos trumpai: Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
 
 ## Latviešu
-Jaunas funkcijas:
-- Jaunumi īsumā: Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
 Uzlabojumi:
-- Saskarnes uzlabojumi
+- Skaidrāka informācija pirms atjaunināšanas
 ### Sīkāk
 #### v3.029
 + Jaunumi īsumā: Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
@@ -191,10 +157,8 @@ Uzlabojumi:
 - Jaunumi īsumā: Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
 
 ## Malti
-Funzjonijiet ġodda:
-- L-aħbarijiet fil-qosor: L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
 Titjib:
-- Titjib fl-interfaċċja
+- Informazzjoni aktar ċara qabel l-aġġornament
 ### Dettalji
 #### v3.029
 + L-aħbarijiet fil-qosor: L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
@@ -202,10 +166,8 @@ Titjib:
 - L-aħbarijiet fil-qosor: L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
 
 ## Nederlands
-Nieuwe functies:
-- Nieuws in het kort: Eerst wat je helpt; de volledige lijst staat onder „Details”.
 Verbeteringen:
-- Verbeteringen aan de interface
+- Duidelijkere informatie vóór het updaten
 ### Details
 #### v3.029
 + Nieuws in het kort: Eerst wat je helpt; de volledige lijst staat onder „Details”.
@@ -213,10 +175,8 @@ Verbeteringen:
 - Nieuws in het kort: Eerst wat je helpt; de volledige lijst staat onder „Details”.
 
 ## Polski
-Nowe funkcje:
-- Nowości w skrócie: Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
 Ulepszenia:
-- Ulepszenia interfejsu
+- Jaśniejsze informacje przed aktualizacją
 ### Szczegóły
 #### v3.029
 + Nowości w skrócie: Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
@@ -224,10 +184,8 @@ Ulepszenia:
 - Nowości w skrócie: Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
 
 ## Português
-Novas funções:
-- Novidades em resumo: Primeiro o que o ajuda; a lista completa está em «Detalhes».
 Melhorias:
-- Melhorias na interface
+- Informação mais clara antes de atualizar
 ### Detalhes
 #### v3.029
 + Novidades em resumo: Primeiro o que o ajuda; a lista completa está em «Detalhes».
@@ -235,10 +193,8 @@ Melhorias:
 - Novidades em resumo: Primeiro o que o ajuda; a lista completa está em «Detalhes».
 
 ## Русский
-Новые функции:
-- Новости кратко: Сначала то, что поможет; полный список — в «Подробнее».
 Улучшения:
-- Улучшения интерфейса
+- Более понятная информация перед обновлением
 ### Подробнее
 #### v3.029
 + Новости кратко: Сначала то, что поможет; полный список — в «Подробнее».
@@ -246,10 +202,8 @@ Melhorias:
 - Новости кратко: Сначала то, что поможет; полный список — в «Подробнее».
 
 ## Slovenčina
-Nové funkcie:
-- Novinky stručne: Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
 Vylepšenia:
-- Vylepšenia rozhrania
+- Zrozumiteľnejšie informácie pred aktualizáciou
 ### Podrobnosti
 #### v3.029
 + Novinky stručne: Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
@@ -257,10 +211,8 @@ Vylepšenia:
 - Novinky stručne: Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
 
 ## Slovenščina
-Nove funkcije:
-- Novosti na kratko: Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
 Izboljšave:
-- Izboljšave vmesnika
+- Jasnejše informacije pred posodobitvijo
 ### Podrobnosti
 #### v3.029
 + Novosti na kratko: Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
@@ -268,10 +220,8 @@ Izboljšave:
 - Novosti na kratko: Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
 
 ## Српски
-Нове функције:
-- Новости укратко: Прво оно што вам помаже; потпуни списак је под „Детаљи“.
 Побољшања:
-- Побољшања интерфејса
+- Јасније информације пре ажурирања
 ### Детаљи
 #### v3.029
 + Новости укратко: Прво оно што вам помаже; потпуни списак је под „Детаљи“.
@@ -279,10 +229,8 @@ Izboljšave:
 - Новости укратко: Прво оно што вам помаже; потпуни списак је под „Детаљи“.
 
 ## Svenska
-Nya funktioner:
-- Nyheter i korthet: Först det som hjälper dig; hela listan finns under ”Detaljer”.
 Förbättringar:
-- Förbättringar av gränssnittet
+- Tydligare information före uppdatering
 ### Detaljer
 #### v3.029
 + Nyheter i korthet: Först det som hjälper dig; hela listan finns under ”Detaljer”.
@@ -290,10 +238,8 @@ Förbättringar:
 - Nyheter i korthet: Först det som hjälper dig; hela listan finns under ”Detaljer”.
 
 ## Türkçe
-Yeni özellikler:
-- Kısaca yenilikler: Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
 İyileştirmeler:
-- Arayüz iyileştirmeleri
+- Güncellemeden önce daha net bilgiler
 ### Ayrıntılar
 #### v3.029
 + Kısaca yenilikler: Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
@@ -301,10 +247,8 @@ Yeni özellikler:
 - Kısaca yenilikler: Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
 
 ## Українська
-Нові функції:
-- Новини коротко: Спершу те, що допоможе; повний список — у «Докладніше».
 Покращення:
-- Покращення інтерфейсу
+- Зрозуміліша інформація перед оновленням
 ### Докладніше
 #### v3.029
 + Новини коротко: Спершу те, що допоможе; повний список — у «Докладніше».
