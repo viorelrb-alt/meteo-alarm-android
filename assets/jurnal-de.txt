@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.028 · 29.12.2026
+Aktuelle Version: v.3.028.01 · 29.12.2026
 » Kurz gesagt, was diese Version bringt:
 »@map Karte auf der letzten Parzelle|Die Karte öffnet sich auf der zuletzt geöffneten Parzelle oder, falls keine, dort, wo du bist. Parzellenkarten sind so hoch wie die Karten der Orte.
 »@parcel Form der Parzelle|Die Parzellenkarte zeigt die Form der Parzelle hinter dem Text und einen kleinen farbigen Balken wie eine Ampel (grün, gelb, rot).

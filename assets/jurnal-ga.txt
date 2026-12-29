@@ -1,4 +1,4 @@
-Leagan reatha: v.3.028 · 29.12.2026
+Leagan reatha: v.3.028.01 · 29.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »@map Léarscáil ar an gcuid talún deireanach|Osclaíonn an léarscáil ar an gcuid talún a d’oscail tú go deireanach nó, mura bhfuil ceann ann, san áit a bhfuil tú. Tá cártaí na gcodanna talún chomh hard le cártaí na n-áiteanna.
 »@parcel Cruth an phaisil|Taispeánann cárta an phaisil a chruth taobh thiar den téacs agus barra beag daite cosúil le soilse tráchta (glas, buí, dearg).

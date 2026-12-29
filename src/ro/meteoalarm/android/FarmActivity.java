@@ -372,7 +372,7 @@ public final class FarmActivity extends Activity {
 			public void prepare(Tour.Step s, Runnable ready) {
 				// the steps about a parcel's card: with the cards folded to names, one is opened for them
 				if (s.mark.equals("cards") && screen.equals("list") && listOpen < 0 && Parcels.all(FarmActivity.this).size() > 1) {
-					openCard(Parcels.all(FarmActivity.this).get(0).id);
+					tourOpen(Parcels.all(FarmActivity.this).get(0).id);
 					helpOpened = true;
 				}
 				ready.run();
@@ -1648,6 +1648,24 @@ public final class FarmActivity extends Activity {
 	private static final String LAST_PARCEL = "farm_last_parcel";
 	private long lastFocus = -1;
 
+	/** v3.028.01: the parcel the map opens on next time. */
+	private void rememberParcel(long id) {
+		Fetcher.prefs(this).edit().putLong(LAST_PARCEL, id).apply();
+	}
+
+	/** v3.028.01: true while the tutorial opens a card for its step (that card is not remembered). */
+	private boolean tourOpening;
+
+	/** The card the tutorial opens for its step; the parcel is not kept as the last opened. */
+	private void tourOpen(long id) {
+		tourOpening = true;
+		try {
+			openCard(id);
+		} finally {
+			tourOpening = false;
+		}
+	}
+
 	/** v3.021: the parcel whose card is open on the map, and the last one chosen (-1: none). */
 	private long listOpen = -1, listPick = -1;
 	/** v3.021: the Terrain legend unfolded (it starts as the coloured line only). */
@@ -1730,7 +1748,8 @@ public final class FarmActivity extends Activity {
 		// Never so little room that the map zooms far out: then the parcel may reach under the legend.
 		m.extraRight = land() ? px(40) : 0;
 		m.extraBottom = land() ? 0 : px(30); // v3.028: sideways the row of names is already in the map's bottom room
-		m.bubbleRoom = land() ? 30 : 110;
+		m.bubbleRoom = land() ? 50 : 110;
+		m.bubbleShift = land() ? 20 : 35; // sideways the pin's name stays under the top buttons
 		if (land()) top += px(16); // the pin's name stays under the top buttons
 		lastFocus = id;
 		// v3.027 (Viorel 29.12): sideways, with a card open at one edge the parcel is centred in the free room at the other side
@@ -1779,7 +1798,7 @@ public final class FarmActivity extends Activity {
 
 	private void openCard(long id) {
 		listOpen = listPick = id;
-		Fetcher.prefs(this).edit().putLong(LAST_PARCEL, id).apply(); // v3.028: the map opens on it next time
+		if (!tourOpening) rememberParcel(id); // v3.028: the map opens on it next time (not for a card the tutorial opens)
 		lastFocus = id;
 		legendOpen = false;
 		cardStrip();
@@ -2309,6 +2328,7 @@ public final class FarmActivity extends Activity {
 	}
 
 	private void showList() {
+		final boolean wasList = screen.equals("list"); // v3.028.01: turned on this page
 		scr("list");
 		bandOn(true);
 		if (listMap != null && listMap.getWidth() > 0) {
@@ -2361,7 +2381,7 @@ public final class FarmActivity extends Activity {
 		});
 		final boolean entering = entryOnce;
 		entryOnce = false;
-		if (!entering) entryMode = 0;
+		if (!entering && !wasList) entryMode = 0; // a turn before the position answers keeps the entry (else the map jumped to all the parcels)
 		Parcels.Parcel ep = entering && entryMode == 1 ? Parcels.get(this, entryParcel) : null;
 		if (ep != null) {
 			m.setZoom(17);
@@ -4970,6 +4990,7 @@ public final class FarmActivity extends Activity {
 	/** v2.001 (Viorel, mockups 1–5): parcel ID's Statistics. */
 	private void showStats(final long id) {
 		final Parcels.Parcel p = Parcels.get(this, id);
+		if (p != null) rememberParcel(id); // v3.028.01: a parcel opened from the list is the last one too
 		if (p == null) {
 			home();
 			return;
@@ -5175,6 +5196,7 @@ public final class FarmActivity extends Activity {
 	/** v3.020 (Fermier 3.0, faza 2): Today / Journal / Production / History, on frosted sheets. */
 	private void showFarm3(long id, int tab) {
 		Parcels.Parcel p = Parcels.get(this, id);
+		if (p != null) rememberParcel(id);
 		if (p == null) {
 			home();
 			return;

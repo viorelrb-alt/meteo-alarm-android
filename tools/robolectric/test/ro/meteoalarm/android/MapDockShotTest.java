@@ -156,6 +156,10 @@ public class MapDockShotTest {
 		ShadowLooper.idleMainLooper();
 		shot(false, "01-list-p");
 		if (n == 0) return;
+		if (Boolean.getBoolean("cases")) {
+			cases(app);
+			return;
+		}
 		tap("Vezi parcelele pe hartă");
 		ShadowLooper.idleMainLooper();
 		shot(false, "02-map-p");
@@ -174,5 +178,81 @@ public class MapDockShotTest {
 		shot(false, "06-card-turned-p");
 		turn(true);
 		shot(true, "07-card-turned-back-l");
+	}
+
+	private Object field(String name) throws Exception {
+		Field f = FarmActivity.class.getDeclaredField(name);
+		f.setAccessible(true);
+		return f.get(a);
+	}
+
+	private Object call(String name, Class<?>[] types, Object... args) throws Exception {
+		Method m = FarmActivity.class.getDeclaredMethod(name, types);
+		m.setAccessible(true);
+		return m.invoke(a, args);
+	}
+
+	private void fresh(Activity app) throws Exception {
+		ActivityController<FarmActivity> c = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("dark", dark));
+		a = c.get();
+		size(false);
+		c.setup();
+		ShadowLooper.idleMainLooper();
+	}
+
+	private long last(Activity app) {
+		return Fetcher.prefs(app).getLong("farm_last_parcel", -1);
+	}
+
+	private void fix(double la, double lo) throws Exception {
+		android.location.Location l = new android.location.Location("gps");
+		l.setLatitude(la);
+		l.setLongitude(lo);
+		l.setAccuracy(10);
+		l.setTime(System.currentTimeMillis());
+		call("found", new Class<?>[] { android.location.Location.class, boolean.class, boolean.class }, l, false, false);
+		ShadowLooper.idleMainLooper();
+	}
+
+	/** v3.028.01: the cases of the map's entry. */
+	private void cases(Activity app) throws Exception {
+		// 1: a parcel opened from the list is the last one
+		Fetcher.prefs(app).edit().remove("farm_last_parcel").commit();
+		fresh(app);
+		call("showStats", new Class<?>[] { long.class }, 12L);
+		ShadowLooper.idleMainLooper();
+		if (last(app) != 12) throw new AssertionError("1: last parcel " + last(app));
+		fresh(app);
+		tap("Vezi parcelele pe hartă");
+		ShadowLooper.idleMainLooper();
+		if ((Long) field("listPick") != 12L) throw new AssertionError("1: map entered on " + field("listPick"));
+		MapView mv = (MapView) field("listMap");
+		if (mv.zoom() < 15) throw new AssertionError("1: zoom " + mv.zoom());
+		shot(false, "c1-entry-on-last");
+		System.out.println("CASE 1 OK (zoom " + mv.zoom() + ")");
+		// 2: a turn before the position answers, then the position answers
+		turn(true);
+		double z0 = ((MapView) field("listMap")).zoom();
+		fix(44.2, 27.3);
+		MapView m2 = (MapView) field("listMap");
+		if (m2.zoom() < 15 || Math.abs(m2.zoom() - z0) > 0.5) throw new AssertionError("2a: zoom " + z0 + " -> " + m2.zoom());
+		shot(true, "c2a-turned-then-fix");
+		Fetcher.prefs(app).edit().remove("farm_last_parcel").commit();
+		fresh(app);
+		tap("Vezi parcelele pe hartă");
+		turn(true);
+		fix(44.25, 27.35);
+		MapView m3 = (MapView) field("listMap");
+		if (m3.zoom() < 17.9 || Math.abs(m3.lat() - 44.25) > 0.001) throw new AssertionError("2b: zoom " + m3.zoom() + " at " + m3.lat());
+		shot(true, "c2b-position-turned-then-fix");
+		System.out.println("CASE 2 OK (parcel: zoom stays; position: zoom " + m3.zoom() + ")");
+		// 3: the card the tutorial opens is not remembered
+		Fetcher.prefs(app).edit().putLong("farm_last_parcel", 13).commit();
+		fresh(app);
+		tap("Vezi parcelele pe hartă");
+		call("tourOpen", new Class<?>[] { long.class }, 11L);
+		ShadowLooper.idleMainLooper();
+		if (last(app) != 13) throw new AssertionError("3: last parcel " + last(app));
+		System.out.println("CASE 3 OK");
 	}
 }

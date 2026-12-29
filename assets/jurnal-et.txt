@@ -1,4 +1,4 @@
-Praegune versioon: v.3.028 · 29.12.2026
+Praegune versioon: v.3.028.01 · 29.12.2026
 » Lühidalt, mida see versioon toob:
 »@map Kaart viimasel põllul|Kaart avaneb viimati avatud põllul või, kui sellist pole, seal, kus oled. Põldude kaardid on sama kõrged kui kohtade kaardid.
 »@parcel Põllu kuju|Põllukaart näitab põllu kuju teksti taga ja väikest värvilist riba nagu valgusfoor (roheline, kollane, punane).

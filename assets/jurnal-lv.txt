@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.028 · 29.12.2026
+Pašreizējā versija: v.3.028.01 · 29.12.2026
 » Īsumā, ko sniedz šī versija:
 »@map Karte pēdējā zemes gabalā|Karte atveras pēdējā atvērtajā zemes gabalā vai, ja tāda nav, tur, kur esi. Zemes gabalu kartītes ir tikpat augstas kā vietu kartītes.
 »@parcel Lauka forma|Lauka kartīte rāda lauka formu aiz teksta un mazu krāsainu joslu kā luksoforu (zaļš, dzeltens, sarkans).
