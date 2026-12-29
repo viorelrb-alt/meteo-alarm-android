@@ -1748,8 +1748,8 @@ public final class FarmActivity extends Activity {
 		// Never so little room that the map zooms far out: then the parcel may reach under the legend.
 		m.extraRight = land() ? px(40) : 0;
 		m.extraBottom = land() ? 0 : px(30); // v3.028: sideways the row of names is already in the map's bottom room
-		m.bubbleRoom = land() ? 50 : 110;
-		m.bubbleShift = land() ? 20 : 35; // sideways the pin's name stays under the top buttons
+		m.bubbleRoom = land() ? 30 : 110;
+		m.bubbleShift = land() ? -5 : 35; // as in v3.028 (the name under the top buttons: not confirmed, would shrink the parcel)
 		if (land()) top += px(16); // the pin's name stays under the top buttons
 		lastFocus = id;
 		// v3.027 (Viorel 29.12): sideways, with a card open at one edge the parcel is centred in the free room at the other side
