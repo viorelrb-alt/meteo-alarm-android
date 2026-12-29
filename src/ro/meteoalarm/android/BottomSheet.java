@@ -49,9 +49,14 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	/** v2.242 (Viorel's mockup 1): "Ce e nou" drawn as a summary box and areas with lines between them. */
 	private final LinearLayout rich;
 	private String newsLog, newsIntro;
-	/** v2.288: the "Ce e nou" details page (the link "Vezi toate detaliile") is open; the title to bring back. */
-	private boolean detailsOpen;
-	private CharSequence newsTitle;
+	/** v3.029: "Ce e nou" shows the short text; "Detalii" adds the full list under it. */
+	private boolean fullNews;
+	/** v3.029: the version the phone had before the last update ("" unknown). */
+	private String newsFrom = "";
+	/** v3.029: "Detalii" / "Ascunde detaliile": in the buttons' row, or above it when the row is too narrow. */
+	private final Button more;
+	private final LinearLayout row, row2;
+	private Runnable onMore;
 	private Icons newsIcons;
 
 	/** The icon of an area of "Ce e nou" (the key after @ in the change log). */
@@ -123,7 +128,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		// v3.61 (Viorel): with three buttons (Settings · Don't show again · Continue) the row was wider
 		// than the screen and the left button went off the left edge: the labels now get smaller
 		// (and the buttons narrower) until the whole row fits.
-		LinearLayout row = new LinearLayout(c) {
+		row = new LinearLayout(c) {
 			@Override
 			protected void onMeasure(int ws, int hs) {
 				fitRow(this, MeasureSpec.getSize(ws));
@@ -136,6 +141,13 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		row.addView(left);
 		// Free room between the left button and the ones on the right.
 		row.addView(new View(c), new LinearLayout.LayoutParams(0, 1, 1));
+		more = button(c);
+		more.setVisibility(GONE);
+		row.addView(more, moreParams());
+		row2 = new LinearLayout(c);
+		row2.setGravity(Gravity.END);
+		row2.setPadding(0, 0, 0, (int) (8 * dp));
+		row2.setVisibility(GONE);
 		size = button(c);
 		size.setText("Aa");
 		size.setVisibility(GONE);
@@ -228,13 +240,20 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		mid.addView(fadeV, new FrameLayout.LayoutParams(LayoutParams.MATCH_PARENT, (int) (84 * dp), Gravity.BOTTOM));
 		FrameLayout.LayoutParams rfl = new FrameLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT, Gravity.BOTTOM);
 		rfl.bottomMargin = (int) (18 * dp);
-		mid.addView(row, rfl);
-		row.addOnLayoutChangeListener(new OnLayoutChangeListener() {
+		final LinearLayout bar = new LinearLayout(c);
+		bar.setOrientation(LinearLayout.VERTICAL);
+		bar.addView(row2, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		bar.addView(row, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+		mid.addView(bar, rfl);
+		bar.addOnLayoutChangeListener(new OnLayoutChangeListener() {
 			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
 				int want = (b - t) + (int) (36 * dp);
 				if (scroll.getPaddingBottom() != want) scroll.post(new Runnable() {
 					public void run() {
-						scroll.setPadding(0, 0, 0, want0(row));
+						scroll.setPadding(0, 0, 0, want0(bar));
+						fadeV.getLayoutParams().height = bar.getHeight() + (int) (40 * dp);
+						fadeV.requestLayout();
+						fade();
 					}
 				});
 			}
@@ -265,6 +284,11 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 				if (onPrimary != null) onPrimary.run();
 			}
 		});
+		more.setOnClickListener(new OnClickListener() {
+			public void onClick(View v) {
+				if (onMore != null) onMore.run();
+			}
+		});
 		left.setOnClickListener(new OnClickListener() {
 			public void onClick(View v) {
 				if (onLeft != null) onLeft.run();
@@ -285,6 +309,13 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	static boolean probe;
 
 	private View fadeV;
+
+	/** The text fades out under the buttons; under two rows of them (v3.029) it is covered sooner. */
+	private void fade() {
+		int solid = ro.meteoalarm.android.core.Theme.surface(dark) | 0xFF000000, none = solid & 0x00FFFFFF;
+		fadeV.setBackground(new android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM,
+				row2.getVisibility() == VISIBLE ? new int[] { none, solid, solid, solid } : new int[] { none, solid }));
+	}
 
 	private int want0(View row) {
 		return row.getHeight() + (int) (36 * dp);
@@ -388,7 +419,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 				return android.graphics.PixelFormat.OPAQUE;
 			}
 		});
-		fadeV.setBackground(new android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM, new int[] { solid & 0x00FFFFFF, solid }));
+		fade();
 		sheet.findViewWithTag("handle").setBackground(shape(ro.meteoalarm.android.core.Theme.veil(dark, 0.3f), 0, 2 * dp, dp, false));
 		title.setTextColor(ink);
 		closeX.setBackground(Glass.closeIcon(dark, dp));
@@ -400,6 +431,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		secondary.setTextColor(ink);
 		left.setBackground(shape(bg, line, 22 * dp, dp, false));
 		left.setTextColor(ink);
+		more.setBackground(shape(bg, line, 22 * dp, dp, false));
+		more.setTextColor(ink);
 		size.setBackground(shape(bg, line, 22 * dp, dp, false));
 		size.setTextColor(ink);
 		// v2.288 (Viorel, A54 11.12: the text above the card unreadable): the colours of "Ce e nou" are chosen when it is built, so a change of theme builds it again.
@@ -481,6 +514,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		scroll.requestLayout();
 		left.setVisibility(GONE);
 		onLeft = null;
+		noDetails();
 		note.setVisibility(GONE);
 		onNote = null;
 		sizeBar(false);
@@ -577,6 +611,93 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		left.setText(label);
 		left.setVisibility(VISIBLE);
 		onLeft = action;
+		placeMore();
+	}
+
+	/** v3.029: the button "Detalii" (OPEN: "Ascunde detaliile"), which runs TOGGLE; after show, which removes it. */
+	void details(boolean open, Runnable toggle) {
+		more.setText(open ? ro.meteoalarm.android.core.Tr.t("Hide details", "Ascunde detaliile") : ro.meteoalarm.android.core.Tr.t("Details", "Detalii"));
+		more.setVisibility(VISIBLE);
+		onMore = toggle;
+		placeMore();
+	}
+
+	private void noDetails() {
+		more.setVisibility(GONE);
+		row2.setVisibility(GONE);
+		onMore = null;
+	}
+
+	private LinearLayout.LayoutParams moreParams() {
+		LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
+		p.rightMargin = (int) (8 * dp);
+		return p;
+	}
+
+	/**
+	 * "Detalii" goes with the other buttons when they all fit at 13 sp or more, else on a line of its own above
+	 * them; the left button joins it there when the rest still do not fit (German "Diese Version überspringen", 320 dp).
+	 */
+	private void placeMore() {
+		placeMore(getWidth() > 0 ? getWidth() : getResources().getDisplayMetrics().widthPixels);
+	}
+
+	private void placeMore(int window) {
+		if (window <= 0) return;
+		int width = window - sheet.getPaddingLeft() - sheet.getPaddingRight();
+		boolean details = more.getVisibility() == VISIBLE, leftOn = left.getVisibility() == VISIBLE;
+		// The longer of the two labels, so the button does not jump when tapped.
+		float detailsNeed = !details ? 0 : Math.max(width13(ro.meteoalarm.android.core.Tr.t("Hide details", "Ascunde detaliile"), 13),
+				width13(ro.meteoalarm.android.core.Tr.t("Details", "Detalii"), 13)) + 30 * dp;
+		boolean moreUp = details && need(13, leftOn) + detailsNeed > width;
+		boolean leftUp = leftOn && need(11, true) > width;
+		if (leftUp) moreUp = details;
+		move(left, leftUp ? row2 : row, 0, leftUp ? moreParams() : new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT));
+		move(more, moreUp ? row2 : row, moreUp ? row2.getChildCount() - (more.getParent() == row2 ? 1 : 0) : -1, moreParams());
+		// Both up there and too wide side by side: one under the other.
+		int way = leftUp && moreUp && width13(left.getText().toString(), 16) + detailsNeed + 40 * dp > width ? LinearLayout.VERTICAL : LinearLayout.HORIZONTAL;
+		if (row2.getOrientation() != way) row2.setOrientation(way);
+		((LinearLayout.LayoutParams) left.getLayoutParams()).bottomMargin = leftUp && way == LinearLayout.VERTICAL ? (int) (8 * dp) : 0;
+		((LinearLayout.LayoutParams) left.getLayoutParams()).rightMargin = leftUp && way == LinearLayout.HORIZONTAL ? (int) (8 * dp) : 0;
+		if (leftUp) ((LinearLayout.LayoutParams) left.getLayoutParams()).gravity = Gravity.END;
+		((LinearLayout.LayoutParams) more.getLayoutParams()).gravity = way == LinearLayout.VERTICAL ? Gravity.END : -1;
+		int up = moreUp && details || leftUp ? VISIBLE : GONE;
+		if (row2.getVisibility() != up) row2.setVisibility(up);
+	}
+
+	private void move(Button b, LinearLayout to, int at, LinearLayout.LayoutParams p) {
+		if (b.getParent() == to) return;
+		((LinearLayout) b.getParent()).removeView(b);
+		to.addView(b, at < 0 ? to.indexOfChild(size) : at, p);
+	}
+
+	private float width13(String label, int sp) {
+		android.graphics.Paint p = new android.graphics.Paint(primary.getPaint());
+		p.setTextSize(sp * getResources().getDisplayMetrics().scaledDensity);
+		return p.measureText(label);
+	}
+
+	/** The width the buttons of the row need at SP, without "Detalii" (LEFT_TOO: with the left one). */
+	private float need(int sp, boolean leftToo) {
+		float need = 0;
+		for (Button b : new Button[] { left, size, secondary, primary }) {
+			if (b.getVisibility() != VISIBLE || b == left && !leftToo) continue;
+			LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) b.getLayoutParams();
+			need += lp.leftMargin + lp.rightMargin + (b == size ? width13("Aa", sp) + 20 * dp : width13(b.getText().toString(), sp) + (sp >= 13 ? 22 : 20) * dp);
+		}
+		return need;
+	}
+
+	/** Before the children are measured: a turned screen puts "Detalii" where it fits. */
+	@Override
+	protected void onMeasure(int ws, int hs) {
+		placeMore(MeasureSpec.getSize(ws));
+		super.onMeasure(ws, hs);
+	}
+
+	/** v3.029: the version before the last update, for the short text of "Ce e nou". */
+	void newsSince(String from) {
+		newsFrom = from;
 	}
 
 	/** Other text and title in the same window: its size stays, the new text scrolls from the top. */
@@ -588,6 +709,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		text.setVisibility(VISIBLE);
 		rich.setVisibility(GONE);
 		side = null;
+		noDetails();
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();
 	}
@@ -598,7 +720,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		if (h > 0) scroll.getLayoutParams().height = h;
 		title.setText(t);
 		newsIntro = null;
-		detailsOpen = false;
+		fullNews = false;
 		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();
@@ -607,7 +729,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	/** After show (with the Aa bar): INTRO, then LOG drawn as in replaceNews. */
 	void news(String intro, String log, Icons icons) {
 		newsIntro = intro;
-		detailsOpen = false;
+		fullNews = false;
 		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
 	}
 
@@ -622,6 +744,8 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		side = null;
 		String[] blocks = log.split("\n\\s*\n");
 		String[] first = blocks[0].split("\n");
+		ro.meteoalarm.android.core.News.Short brief = ro.meteoalarm.android.core.News.shortText(first, newsFrom);
+		if (brief != null) first = brief.rest;
 		if (first.length < 2 || !first[1].startsWith("» ")) {
 			text.setText(log);
 			text.setVisibility(VISIBLE);
@@ -633,27 +757,31 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		rich.removeAllViews();
 		rich.setVisibility(VISIBLE);
 		int dim = ro.meteoalarm.android.core.Theme.dim(dark);
-		// v2.288 (Viorel 11.12): the first block with a "»» " line is the short summary (this version only,
-		// the design line, the link) and the details page behind the link.
 		int dd = -1;
 		for (int k = 2; k < first.length; k++) if (first[k].startsWith("»» ")) {
 			dd = k;
 			break;
 		}
-		if (dd > 0 && detailsOpen) {
-			buildDetails(c, first, dd, icons, z);
-			return;
-		}
-		if (newsIntro != null) {
-			// v2.288: ink at 80%, not the "dim" colour of the theme before it was applied (contrast about 2:1 on the dark sheet).
-			int ink0 = ro.meteoalarm.android.core.Theme.ink(dark);
-			TextView in = label(c, newsIntro, (ink0 & 0xFFFFFF) | 0xCC000000, 16 * z, false);
-			in.setPadding(0, 0, 0, (int) (14 * dp));
-			rich.addView(in);
-		}
-		if (dd > 0) {
-			buildShort(c, first, dd, icons, z);
-			olderBlocks(c, blocks, icons, z, dim);
+		if (brief != null) {
+			buildShort(c, first[0], brief, icons, z);
+			details(fullNews, new Runnable() {
+				public void run() {
+					fullNews = !fullNews;
+					buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
+					if (!fullNews) scroll.scrollTo(0, 0);
+					// Opened: the full list comes into view (the short card can fill a small screen).
+					else scroll.post(new Runnable() {
+						public void run() {
+							if (rich.getChildCount() > 1) scroll.smoothScrollTo(0, Math.max(0, rich.getTop() + rich.getChildAt(1).getTop() - (int) (48 * dp)));
+						}
+					});
+				}
+			});
+		} else noDetails();
+		// v3.029: with the short text, the hint about updates comes last, so the full list starts right under the card.
+		if (brief == null) intro(c, z);
+		else if (!fullNews) {
+			intro(c, z);
 			return;
 		}
 		// v2.284 (Viorel 01.12, machete-ce-e-nou-v2284): "»@key Name|text" lines after the summary are its rows.
@@ -661,12 +789,23 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		while (n1 < first.length && first[n1].startsWith("»@")) n1++;
 		String[] rows = new String[n1 - 2];
 		System.arraycopy(first, 2, rows, 0, rows.length);
-		LinearLayout sb = summary(c, first[0], first[1].substring(2), z, rows, icons);
+		LinearLayout sb = summary(c, brief != null ? null : first[0], first[1].substring(2), z, rows, icons);
 		LinearLayout.LayoutParams sp0 = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
 		sp0.bottomMargin = (int) (8 * dp);
 		rich.addView(sb, sp0);
-		areas(c, rich, first, n1, icons, z);
+		if (dd > 0) buildDetails(c, first, dd, icons, z);
+		else areas(c, rich, first, n1, icons, z);
 		olderBlocks(c, blocks, icons, z, dim);
+		if (brief != null) intro(c, z);
+	}
+
+	private void intro(Context c, float z) {
+		if (newsIntro == null) return;
+		// v2.288: ink at 80%, not the "dim" colour of the theme before it was applied (contrast about 2:1 on the dark sheet).
+		int ink0 = ro.meteoalarm.android.core.Theme.ink(dark);
+		TextView in = label(c, newsIntro, (ink0 & 0xFFFFFF) | 0xCC000000, 16 * z, false);
+		in.setPadding(0, (int) (6 * dp), 0, (int) (14 * dp));
+		rich.addView(in);
 	}
 
 	private void olderBlocks(Context c, String[] blocks, Icons icons, float z, int dim) {
@@ -703,69 +842,40 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		}
 	}
 
-	/** v2.288: the short summary: the card (the version and date, the rows of this version, the design line, the link) and nothing else. */
-	private void buildShort(Context c, String[] first, int dd, Icons icons, float z) {
-		int n1 = 2;
-		while (n1 < dd && first[n1].startsWith("»@")) n1++;
-		String[] rows = new String[n1 - 2];
-		System.arraycopy(first, 2, rows, 0, rows.length);
-		LinearLayout sb = summary(c, first[0], first[1].substring(2), z, rows, icons);
-		int ink = ro.meteoalarm.android.core.Theme.ink(dark), acc = ro.meteoalarm.android.core.Theme.tint(dark);
-		String link = null;
-		for (int k = n1; k < dd; k++) {
-			String l = first[k].trim();
-			if (l.startsWith("=- ") || l.startsWith("=+ ")) {
-				// "Design|minor improvements." : the first word group in bold.
-				String t = l.substring(3);
-				int bar = t.indexOf('|');
-				android.text.SpannableString sp = new android.text.SpannableString(bar > 0 ? t.substring(0, bar) + " " + t.substring(bar + 1) : t);
-				if (bar > 0) sp.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD), 0, bar, 0);
+	/** v3.029: the short text: the version, at most three new functions and the generic lines. */
+	private void buildShort(Context c, String head, ro.meteoalarm.android.core.News.Short brief, Icons icons, float z) {
+		int ink = ro.meteoalarm.android.core.Theme.ink(dark), tint = ro.meteoalarm.android.core.Theme.tint(dark);
+		String[] rows = new String[brief.features.size()];
+		for (int k = 0; k < rows.length; k++) rows[k] = "»" + brief.features.get(k);
+		String lead = rows.length > 0 ? ro.meteoalarm.android.core.Tr.t("New features", "Funcții noi") : ro.meteoalarm.android.core.Tr.t("Improvements", "Îmbunătățiri");
+		LinearLayout sb;
+		if (rows.length > 0) sb = summary(c, head, lead, z, rows, icons);
+		else sb = summary(c, head, lead, z, new String[0], icons);
+		if (rows.length > 0) {
+			TextView t = (TextView) sb.getChildAt(1);
+			t.setTypeface(Fonts.bold(c));
+			t.setTextColor(tint);
+			t.setTextSize(16.5f * z);
+			if (!brief.improvements.isEmpty()) {
 				sb.addView(rule(c));
-				TextView d = label(c, "", ink, 15.5f * z, false);
-				d.setText(sp);
-				d.setPadding(0, (int) (10 * dp), 0, (int) (4 * dp));
-				sb.addView(d);
-			} else if (l.startsWith("»? ")) link = l.substring(3);
+				TextView h = label(c, ro.meteoalarm.android.core.Tr.t("Improvements", "Îmbunătățiri"), tint, 16.5f * z, true);
+				h.setPadding(0, (int) (10 * dp), 0, 0);
+				sb.addView(h);
+			}
+		}
+		for (String line : brief.improvements) {
+			TextView d = label(c, "• " + line, ink, 15.5f * z, false);
+			d.setPadding(0, (int) (6 * dp), 0, 0);
+			sb.addView(d);
 		}
 		LinearLayout.LayoutParams sp0 = new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
 		sp0.bottomMargin = (int) (8 * dp);
-		if (link != null) {
-			final String[] lk = link.split("\\|", -1);
-			final TextView a = label(c, lk[0] + " ›", acc, 16.5f * z, true);
-			a.setPaintFlags(a.getPaintFlags() | android.graphics.Paint.UNDERLINE_TEXT_FLAG);
-			a.setMinHeight((int) (48 * dp));
-			a.setGravity(Gravity.CENTER_VERTICAL);
-			a.setPadding(0, (int) (6 * dp), 0, 0);
-			a.setContentDescription(lk[0]);
-			a.setOnClickListener(new OnClickListener() {
-				public void onClick(View v) {
-					newsTitle = title.getText();
-					if (lk.length > 1 && lk[1].length() > 0) title.setText(lk[1]);
-					detailsOpen = true;
-					buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
-					scroll.scrollTo(0, 0);
-				}
-			});
-			sb.addView(a);
-		}
 		rich.addView(sb, sp0);
 	}
 
-	/** v2.288: the details page: "Back", what moved ("»~ Name|Before: …|Now: …"), then everything new since the last big version. */
+	/** v2.288: the details: what moved ("»~ Name|Before: …|Now: …"), then everything new since the last big version. */
 	private void buildDetails(Context c, String[] first, int dd, Icons icons, float z) {
 		int ink = ro.meteoalarm.android.core.Theme.ink(dark), dim = ro.meteoalarm.android.core.Theme.dim(dark), acc = ro.meteoalarm.android.core.Theme.tint(dark);
-		TextView back = label(c, "‹ " + ro.meteoalarm.android.core.Tr.t("Back", "Înapoi"), acc, 16.5f * z, true);
-		back.setMinHeight((int) (48 * dp));
-		back.setGravity(Gravity.CENTER_VERTICAL);
-		back.setOnClickListener(new OnClickListener() {
-			public void onClick(View v) {
-				detailsOpen = false;
-				if (newsTitle != null) title.setText(newsTitle);
-				buildNews(newsLog, newsIcons, sized ? TextSize.get(getContext()) : 1);
-				scroll.scrollTo(0, 0);
-			}
-		});
-		rich.addView(back);
 		// What moved, was removed or was made better: a card with "Before → now" lines.
 		java.util.List<String[]> moves = new java.util.ArrayList<String[]>();
 		for (int k = 2; k < dd; k++) if (first[k].startsWith("»~ ")) moves.add(first[k].substring(3).split("\\|", -1));
@@ -823,7 +933,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		bg.setLayerInset(1, (int) (4 * dp), 0, 0, 0);
 		box.setBackground(bg);
 		box.setPadding((int) (20 * dp), (int) (12 * dp), (int) (14 * dp), (int) (14 * dp));
-		if (rows == null || rows.length == 0) {
+		if (rows == null) {
 			if (head != null) box.addView(label(c, head, dim, 14 * z, false));
 			TextView t = label(c, sum, ink, (head != null ? 18 : 16.5f) * z, true);
 			if (head != null) t.setPadding(0, (int) (4 * dp), 0, 0);

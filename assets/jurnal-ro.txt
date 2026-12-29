@@ -1,5 +1,15 @@
-Versiunea curentă: v.3.028.02 · 29.12.2026
+Versiunea curentă: v.3.029 · 30.12.2026
 » Pe scurt, ce aduce această versiune:
+»+ 3.020 @f3 Fermier 3.0|Notezi stropitul, semănatul și recolta în câteva atingeri.
+»+ 2.334 @houses Toată Europa și SUA|Adaugi localități din Europa și SUA, cu hărți care merg fără internet.
+»+ 2.340 @bigcompass Drumul înapoi|Dacă te rătăcești, te întorci pe urma ta, și fără internet.
+»+ 3.028 @map Parcela ta pe hartă|Harta se deschide direct pe parcela pe care o urmărești.
+»+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
+»+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
+»+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
+»* 3.029 Îmbunătățiri ale interfeței
+»* 3.028.02 Corecturi și funcționare mai stabilă
+»@info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
 »@map Harta pe ultima parcelă|Harta se deschide pe parcela deschisă ultima dată sau, dacă nu e niciuna, pe locul unde ești. Casetele parcelelor au înălțimea celor de la Localități.
 »@parcel Forma parcelei|Caseta parcelei arată forma ei în fundal și o bară mică colorată ca un semafor (verde, galben, roșu).
 »@flag Icon pentru localitate|La o localitate cu etichetă alegi iconul ei: casă, părinți, serviciu, școală, cabană, munte, mare, grădină, inimă, steag.
@@ -50,8 +60,6 @@ Versiunea curentă: v.3.028.02 · 29.12.2026
 »@offmap Zona salvată|Merge fără internet, cu relief.
 »@plane Trimite aplicația|Text mai scurt și o poză.
 »@log Jurnal|Pe email merge direct la autor.
-=- Design|Estompare reală la marginea casetelor care se derulează, fereastra Liste de localități e opacă, busola deschide mereu poziția ta reală.
-»? Vezi toate detaliile|Detalii · v.2.334
 »» Pe scurt, ce aduce versiunea 2.280 – 2.334:
 »»@parcel Parcele|Culturi pe subparcele, înregistrări și recoltă. În peisaj, parcelele sunt pe două coloane.
 »»@houses Localități|Caută în toată Europa și în SUA: cercul EU / US, apoi țara sau statul. Scrie numele în limba ta sau în cea locală. Prima localitate e mereu cea în care te afli; cele adăugate rămân până le ștergi tu. Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii. Dacă scrii o localitate din altă țară, aplicația trece singură la țara ei; butonul țării are un indiciu; caseta de descărcare spune ce se descarcă și are Reîncearcă.

@@ -1,5 +1,15 @@
-Praegune versioon: v.3.028.02 · 29.12.2026
+Praegune versioon: v.3.029 · 30.12.2026
 » Lühidalt, mida see versioon toob:
+»+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.
+»+ 2.334 @houses Kogu Euroopa ja USA|Lisage kohti Euroopas ja USA-s, kaardid töötavad ka võrguta.
+»+ 2.340 @bigcompass Tagasitee|Kui eksite, lähete oma jälge mööda tagasi, ka võrguta.
+»+ 3.028 @map Teie põld kaardil|Kaart avaneb otse põllul, mida jälgite.
+»+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
+»+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
+»+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+»* 3.029 Kasutajaliidese täiustused
+»* 3.028.02 Parandused ja stabiilsem töö
+»@info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
 »@map Kaart viimasel põllul|Kaart avaneb viimati avatud põllul või, kui sellist pole, seal, kus oled. Põldude kaardid on sama kõrged kui kohtade kaardid.
 »@parcel Põllu kuju|Põllukaart näitab põllu kuju teksti taga ja väikest värvilist riba nagu valgusfoor (roheline, kollane, punane).
 »@flag Koha ikoon|Sildiga kohal valid ikooni: kodu, vanemad, töö, kool, onn, mägi, meri, aed, süda, lipp.
@@ -50,8 +60,6 @@ Praegune versioon: v.3.028.02 · 29.12.2026
 »@offmap Salvestatud ala|Töötab ilma internetita, reljeefiga.
 »@plane Saada rakendus|Lühem tekst ja pilt.
 »@log Logi|E-kirjaga läheb otse autorile.
-=- Kujundus|Tõeline hajumine kerivate kastide servades, aken Asulate loendid on läbipaistmatu, kompass avab alati sinu tegeliku asukoha.
-»? Vaata kõiki üksikasju|Üksikasjad · v.2.334
 »» Lühidalt, mida toovad versioonid 2.280 – 2.334:
 »»@parcel Põllud|Kultuurid alampõldude kaupa, kirjed ja saak. Rõhtpaigutuses on põllud kahes veerus.
 »»@houses Asulad|Otsing kogu Euroopas ja USA-s: ring EU / US, seejärel riik või osariik. Kirjuta nimi oma keeles või kohalikus keeles. Esimene asula on alati see, kus sa oled; lisatud jäävad, kuni need kustutad. Euroopa ja USA linnad ja külad on rakenduses (Overture Maps, OpenStreetMap); riigi valimisel laaditakse alla ainult väiksemad asulad. Vale nime korral saad soovitusi. Kui kirjutad teise riigi asula, vahetab rakendus riiki ise; riiginupp näitab vihjet; allalaadimise kast ütleb, mis laaditakse, ja sellel on Proovi uuesti.

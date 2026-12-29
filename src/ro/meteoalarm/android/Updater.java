@@ -13,6 +13,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 import ro.meteoalarm.android.core.Tr;
+import ro.meteoalarm.android.core.News;
 import ro.meteoalarm.android.core.Release;
 
 /**
@@ -367,15 +368,19 @@ final class Updater {
 		// v2.240 (inventar §7): a skipped version is said only when asked for.
 		if (!manual && r.version.equals(prefs().getString("updSkip", ""))) return;
 		remember(a, r, cur);
-		String msg = (Tr.t("Installed: v", "Instalată: v")) + cur + "    " + (Tr.t("New: v", "Nouă: v")) + r.version;
-		String what = Release.summary(r.notes, "ro".equals(Tr.lang()));
-		if (what.length() > 0) msg += "\n\n" + what;
-		msg += "\n\n" + protectNote(en) + "\n\n" + autoBlocker();
+		final String head = (Tr.t("Installed: v", "Instalată: v")) + cur + "    " + (Tr.t("New: v", "Nouă: v")) + r.version;
+		final String tail = "\n\n" + protectNote(en) + "\n\n" + autoBlocker();
+		// v3.029: the short text first; "Detalii" adds the full list under it.
+		final News.Notes news = News.fromNotes(r.notes, Tr.name(Tr.lang()), cur);
+		String what = news == null ? Release.summary(r.notes, "ro".equals(Tr.lang())) : shortNews(news);
+		final String brief = what.length() > 0 ? head + "\n\n" + what : head;
+		String msg = brief + tail;
 		sheet.show(Tr.t("New version: v", "Versiune nouă: v") + r.version, msg, Tr.t("Download", "Descarcă"), new Runnable() {
 			public void run() {
 				download(r);
 			}
 		}, close());
+		if (news != null && !news.all.isEmpty()) moreButton(brief, news, tail, false);
 		// v2.232: this version was downloaded already and is still not installed: say so (as KoLib 3.6).
 		if (r.version.equals(notInstalled())) {
 			notInstalledNote();
@@ -391,6 +396,37 @@ final class Updater {
 		else sheet.setLeft(Tr.t("Skip this version", "Sari peste versiune"), new Runnable() {
 			public void run() {
 				skip(r.version);
+			}
+		});
+	}
+
+	/** v3.029: "New features" (at most three) and "Improvements" (the generic lines, each once). */
+	static String shortNews(News.Notes n) {
+		StringBuilder b = new StringBuilder();
+		if (!n.features.isEmpty()) {
+			b.append(Tr.t("New features", "Funcții noi")).append(':');
+			for (String f : n.features) b.append("\n• ").append(f);
+		}
+		if (!n.improvements.isEmpty()) {
+			if (b.length() > 0) b.append("\n\n");
+			b.append(Tr.t("Improvements", "Îmbunătățiri")).append(':');
+			for (String k : n.improvements) b.append("\n• ").append("ui".equals(k) ? Tr.t("Interface improvements", "Îmbunătățiri ale interfeței")
+					: "data".equals(k) ? Tr.t("Faster data updates", "Actualizare mai rapidă a datelor")
+					: Tr.t("Fixes and more stable running", "Corecturi și funcționare mai stabilă"));
+		}
+		return b.toString();
+	}
+
+	private void moreButton(final String brief, final News.Notes n, final String tail, final boolean open) {
+		sheet.details(open, new Runnable() {
+			public void run() {
+				StringBuilder all = new StringBuilder(brief);
+				if (!open) {
+					all.append("\n\n").append(Tr.t("All the news", "Toate noutățile")).append(':');
+					for (String l : n.all) all.append("\n• ").append(l);
+				}
+				sheet.setMessage(all.append(tail).toString());
+				moreButton(brief, n, tail, !open);
 			}
 		});
 	}

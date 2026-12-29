@@ -3320,3 +3320,11 @@ Several crops	Vairākas kultūras
 Icon	Ikona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Lauki atver lauku sarakstu, kā Vietas. Katra kartīte: nosaukums, platība, apakšlauki, kultūras, temperatūra, lauka forma fonā un augšā pa labi maza josla kā luksofors: zaļš smidzini, dzeltens uzmanīgi, sarkans nesmidzini.
 The map opens on the parcel you opened last, or where you are.	Karte atveras pēdējā atvērtajā zemes gabalā vai tur, kur esi.
+New features	Jaunas funkcijas
+Improvements	Uzlabojumi
+Hide details	Paslēpt detaļas
+All the news	Visi jaunumi
+Interface improvements	Saskarnes uzlabojumi
+Fixes and more stable running	Labojumi un stabilāka darbība
+Faster data updates	Ātrāka datu atjaunināšana
+Under About › What's new you see the short list first; Details adds the full one.	Sadaļā Par › Kas jauns vispirms redzat īso sarakstu; “Sīkāk” pievieno pilno.

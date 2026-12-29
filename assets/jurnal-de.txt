@@ -1,5 +1,15 @@
-Aktuelle Version: v.3.028.02 · 29.12.2026
+Aktuelle Version: v.3.029 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
+»+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.
+»+ 2.334 @houses Ganz Europa und die USA|Orte in Europa und den USA hinzufügen, mit Karten, die offline funktionieren.
+»+ 2.340 @bigcompass Der Weg zurück|Wenn Sie sich verirren, gehen Sie auf Ihrer Spur zurück, auch offline.
+»+ 3.028 @map Ihr Feld auf der Karte|Die Karte öffnet sich direkt auf dem Feld, das Sie beobachten.
+»+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
+»+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
+»+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.029 Verbesserungen der Oberfläche
+»* 3.028.02 Korrekturen und stabilerer Betrieb
+»@info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
 »@map Karte auf der letzten Parzelle|Die Karte öffnet sich auf der zuletzt geöffneten Parzelle oder, falls keine, dort, wo du bist. Parzellenkarten sind so hoch wie die Karten der Orte.
 »@parcel Form der Parzelle|Die Parzellenkarte zeigt die Form der Parzelle hinter dem Text und einen kleinen farbigen Balken wie eine Ampel (grün, gelb, rot).
 »@flag Symbol für einen Ort|Bei einem Ort mit Etikett wählst du sein Symbol: Zuhause, Eltern, Arbeit, Schule, Hütte, Berg, Meer, Garten, Herz, Flagge.
@@ -50,8 +60,6 @@ Aktuelle Version: v.3.028.02 · 29.12.2026
 »@offmap Gespeichertes Gebiet|Funktioniert ohne Internet, mit Relief.
 »@plane App senden|Kürzerer Text und ein Bild.
 »@log Protokoll|Per E-Mail geht es direkt an den Autor.
-=- Design|Echtes Ausblenden am Rand scrollender Felder, das Fenster Ortslisten ist undurchsichtig, der Kompass öffnet immer deine echte Position.
-»? Alle Details ansehen|Details · v.2.334
 »» Kurz gesagt, was die Versionen 2.280 – 2.334 bringen:
 »»@parcel Parzellen|Kulturen je Teilparzelle, Einträge und Ernte. Im Querformat stehen die Parzellen in zwei Spalten.
 »»@houses Orte|Suche in ganz Europa und den USA: der Kreis EU / US, dann Land oder Bundesstaat. Schreib den Namen in deiner Sprache oder in der örtlichen. Der erste Ort ist immer der, in dem du bist; die hinzugefügten bleiben, bis du sie löschst. Städte und Dörfer Europas und der USA sind in der App (Overture Maps, OpenStreetMap); wählst du ein Land, werden nur seine kleineren Orte geladen. Bei einem falschen Namen gibt es Vorschläge. Wenn du einen Ort aus einem anderen Land eingibst, wechselt die App selbst das Land; die Landestaste zeigt einen Hinweis; das Download-Feld sagt, was geladen wird, und hat Erneut versuchen.

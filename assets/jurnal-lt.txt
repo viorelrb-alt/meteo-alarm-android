@@ -1,5 +1,15 @@
-Dabartinė versija: v.3.028.02 · 29.12.2026
+Dabartinė versija: v.3.029 · 30.12.2026
 » Trumpai, ką atneša ši versija:
+»+ 3.020 @f3 Ūkininkas 3.0|Purškimą, sėją ir derlių pažymėkite keliais palietimais.
+»+ 2.334 @houses Visa Europa ir JAV|Pridėkite vietoves Europoje ir JAV, su žemėlapiais, veikiančiais be interneto.
+»+ 2.340 @bigcompass Kelias atgal|Pasiklydę grįšite savo pėdsakais, net ir be interneto.
+»+ 3.028 @map Jūsų sklypas žemėlapyje|Žemėlapis atsidaro tiesiai ties stebimu sklypu.
+»+ 3.012 @mountain Sklypo reljefas|Matykite, kur gali kauptis vanduo ir koks nuolydis.
+»+ 3.027 @flag Vietovės piktograma|Namus, darbą ar sodybą atpažinsite iš pirmo žvilgsnio.
+»+ 3.029 @info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+»* 3.029 Sąsajos patobulinimai
+»* 3.028.02 Pataisymai ir stabilesnis veikimas
+»@info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
 »@map Žemėlapis paskutiniame sklype|Žemėlapis atsidaro paskutiniame atidarytame sklype arba, jei tokio nėra, ten, kur esi. Sklypų kortelės tokio paties aukščio kaip vietų.
 »@parcel Sklypo forma|Sklypo kortelė rodo sklypo formą už teksto ir mažą spalvotą juostą kaip šviesoforą (žalia, geltona, raudona).
 »@flag Vietovės piktograma|Vietovei su etikete pasirenki piktogramą: namai, tėvai, darbas, mokykla, trobelė, kalnas, jūra, sodas, širdis, vėliava.
@@ -50,8 +60,6 @@ Dabartinė versija: v.3.028.02 · 29.12.2026
 »@offmap Išsaugota zona|Veikia be interneto, su reljefu.
 »@plane Siųsti programėlę|Trumpesnis tekstas ir paveikslėlis.
 »@log Žurnalas|El. paštu keliauja tiesiai autoriui.
-=- Dizainas|Tikras išblukimas slenkamų langelių pakraščiuose, langas Gyvenviečių sąrašai yra nepermatomas, kompasas visada atveria tikrąją tavo vietą.
-»? Žiūrėti visas detales|Detalės · v.2.334
 »» Trumpai, ką atneša 2.280 – 2.334 versijos:
 »»@parcel Sklypai|Kultūros pagal posklypius, įrašai ir derlius. Gulsčiai sklypai rodomi dviem stulpeliais.
 »»@houses Vietovės|Paieška visoje Europoje ir JAV: apskritimas EU / US, tada šalis arba valstija. Rašyk pavadinimą savo arba vietine kalba. Pirmoji vietovė visada yra ta, kurioje esi; pridėtos lieka, kol jas ištrini. Europos ir JAV miestai ir kaimai yra programėlėje (Overture Maps, OpenStreetMap); pasirinkus šalį, atsisiunčiamos tik mažesnės vietovės. Klaidingam pavadinimui siūlomi variantai. Jei įrašai kitos šalies gyvenvietę, programa pati pakeičia šalį; šalies mygtukas rodo patarimą; atsisiuntimo langelis sako, kas siunčiama, ir turi Bandyti dar kartą.

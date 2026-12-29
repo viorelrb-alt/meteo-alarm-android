@@ -3254,3 +3254,11 @@ Several crops	Birden çok ürün
 Icon	Simge
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parseller, Yerler gibi parsel listesini açar. Her kart: ad, alan, alt parseller, ürünler, sıcaklık, arkada parselin şekli ve sağ üstte trafik ışığı gibi küçük bir çubuk: yeşil ilaçla, sarı dikkat, kırmızı ilaçlama.
 The map opens on the parcel you opened last, or where you are.	Harita son açtığın parselde veya bulunduğun yerde açılır.
+New features	Yeni özellikler
+Improvements	İyileştirmeler
+Hide details	Ayrıntıları gizle
+All the news	Tüm yenilikler
+Interface improvements	Arayüz iyileştirmeleri
+Fixes and more stable running	Düzeltmeler ve daha kararlı çalışma
+Faster data updates	Daha hızlı veri güncelleme
+Under About › What's new you see the short list first; Details adds the full one.	Hakkında › Yenilikler bölümünde önce kısa liste görünür; “Ayrıntılar” tam listeyi ekler.

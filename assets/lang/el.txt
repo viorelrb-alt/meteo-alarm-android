@@ -3320,3 +3320,11 @@ Several crops	Πολλές καλλιέργειες
 Icon	Εικονίδιο
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Τα Αγροτεμάχια ανοίγουν τη λίστα των αγροτεμαχίων, όπως οι Τοποθεσίες. Κάθε κάρτα: όνομα, έκταση, υποτεμάχια, οι καλλιέργειες, η θερμοκρασία, το σχήμα του αγροτεμαχίου πίσω και πάνω δεξιά μια μικρή λωρίδα σαν φανάρι: πράσινο ψέκασε, κίτρινο προσοχή, κόκκινο μην ψεκάσεις.
 The map opens on the parcel you opened last, or where you are.	Ο χάρτης ανοίγει στο αγροτεμάχιο που άνοιξες τελευταίο ή εκεί που βρίσκεσαι.
+New features	Νέες λειτουργίες
+Improvements	Βελτιώσεις
+Hide details	Απόκρυψη λεπτομερειών
+All the news	Όλα τα νέα
+Interface improvements	Βελτιώσεις στο περιβάλλον χρήσης
+Fixes and more stable running	Διορθώσεις και πιο σταθερή λειτουργία
+Faster data updates	Ταχύτερη ενημέρωση δεδομένων
+Under About › What's new you see the short list first; Details adds the full one.	Στο Πληροφορίες › Τι νέο υπάρχει βλέπετε πρώτα τη σύντομη λίστα· το «Λεπτομέρειες» προσθέτει την πλήρη.

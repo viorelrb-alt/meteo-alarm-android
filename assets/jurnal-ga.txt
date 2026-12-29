@@ -1,5 +1,15 @@
-Leagan reatha: v.3.028.02 · 29.12.2026
+Leagan reatha: v.3.029 · 30.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»+ 3.020 @f3 Feirmeoir 3.0|Breac síos spraeáil, cur agus fómhar le cúpla tapáil.
+»+ 2.334 @houses An Eoraip ar fad agus SAM|Cuir bailte san Eoraip agus i SAM leis, le léarscáileanna as líne.
+»+ 2.340 @bigcompass An bealach ar ais|Má théann tú amú, fill ar do lorg féin, fiú gan idirlíon.
+»+ 3.028 @map Do pháirc ar an léarscáil|Osclaíonn an léarscáil díreach ar an bpáirc a leanann tú.
+»+ 3.012 @mountain Rilíf na páirce|Feic cá bhféadfadh uisce bailiú agus cé chomh géar is atá an fhána.
+»+ 3.027 @flag Deilbhín do bhaile|Aithin an teach, an obair nó an cábán le súil amháin.
+»+ 3.029 @info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+»* 3.029 Feabhsuithe ar an gcomhéadan
+»* 3.028.02 Ceartúcháin agus oibriú níos cobhsaí
+»@info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
 »@map Léarscáil ar an gcuid talún deireanach|Osclaíonn an léarscáil ar an gcuid talún a d’oscail tú go deireanach nó, mura bhfuil ceann ann, san áit a bhfuil tú. Tá cártaí na gcodanna talún chomh hard le cártaí na n-áiteanna.
 »@parcel Cruth an phaisil|Taispeánann cárta an phaisil a chruth taobh thiar den téacs agus barra beag daite cosúil le soilse tráchta (glas, buí, dearg).
 »@flag Deilbhín áite|I gcás áite le lipéad roghnaíonn tú a dheilbhín: baile, tuismitheoirí, obair, scoil, bothán, sliabh, farraige, gairdín, croí, bratach.
@@ -50,8 +60,6 @@ Leagan reatha: v.3.028.02 · 29.12.2026
 »@offmap Limistéar sábháilte|Oibríonn gan idirlíon, le hurlabhra.
 »@plane Seol an aip|Téacs níos giorra agus pictiúr.
 »@log Logchomhad|Ar ríomhphost téann sé díreach chuig an údar.
-=- Dearadh|Céimniú fíor ag imill na mbosca scrollaithe, tá fuinneog Liostaí bailte as cuimse, osclaíonn an compás do shuíomh fíor i gcónaí.
-»? Féach ar gach sonra|Sonraí · v.2.334
 »» Go hachomair, cad a thugann leaganacha 2.280 – 2.334:
 »»@parcel Ceapacha|Barraí de réir fo-cheapach, taifid agus fómhar. I dtreo thírdhreacha tá na paircéil in dhá cholún.
 »»@houses Bailte|Cuardach ar fud na hEorpa agus na Stát Aontaithe: an ciorcal EU / US, ansin an tír nó an stát. Scríobh an t-ainm i do theanga féin nó sa teanga áitiúil. Is é an chéad bhaile i gcónaí an ceann ina bhfuil tú; fanann na cinn a chuir tú leis go dtí go scriosann tú iad. Tá bailte agus sráidbhailte na hEorpa agus SAM san aip (Overture Maps, OpenStreetMap); nuair a roghnaíonn tú tír, ní íoslódáiltear ach a háiteanna beaga. Faigheann tú moltaí d'ainm mícheart. Má scríobhann tú baile tír eile, athraíonn an aip an tír í féin; taispeánann cnaipe na tíre leid; deir an bosca íoslódála cad atá á íoslódáil agus tá Triail arís ann.

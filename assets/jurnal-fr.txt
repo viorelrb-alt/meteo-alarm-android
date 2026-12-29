@@ -1,5 +1,15 @@
-Version actuelle : v.3.028.02 · 29.12.2026
+Version actuelle : v.3.029 · 30.12.2026
 » En bref, ce qu’apporte cette version :
+»+ 3.020 @f3 Fermier 3.0|Notez traitement, semis et récolte en quelques touches.
+»+ 2.334 @houses Toute l’Europe et les USA|Ajoutez des villes d’Europe et des USA, avec des cartes hors ligne.
+»+ 2.340 @bigcompass Le chemin du retour|Si vous vous perdez, revenez sur vos traces, même sans internet.
+»+ 3.028 @map Votre parcelle sur la carte|La carte s’ouvre directement sur la parcelle suivie.
+»+ 3.012 @mountain Relief de la parcelle|Voyez où l’eau peut s’accumuler et la pente.
+»+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
+»+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+»* 3.029 Améliorations de l’interface
+»* 3.028.02 Corrections et fonctionnement plus stable
+»@info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
 »@map Carte sur la dernière parcelle|La carte s’ouvre sur la dernière parcelle ouverte ou, s’il n’y en a pas, là où tu es. Les cartes de parcelle ont la hauteur de celles des lieux.
 »@parcel Forme de la parcelle|La carte de la parcelle montre sa forme derrière le texte et une petite barre colorée comme un feu (vert, jaune, rouge).
 »@flag Icône du lieu|Pour un lieu avec étiquette, tu choisis son icône : maison, parents, travail, école, cabane, montagne, mer, jardin, cœur, drapeau.
@@ -50,8 +60,6 @@ Version actuelle : v.3.028.02 · 29.12.2026
 »@offmap Zone enregistrée|Fonctionne sans internet, avec le relief.
 »@plane Envoyer l'application|Texte plus court et une image.
 »@log Journal|Par e-mail, il va directement à l'auteur.
-=- Design|Vrai fondu aux bords des boîtes qui défilent, la fenêtre Listes de localités est opaque, la boussole ouvre toujours ta position réelle.
-»? Voir tous les détails|Détails · v.2.334
 »» En bref, ce qu’apportent les versions 2.280 – 2.334 :
 »»@parcel Parcelles|Cultures par sous-parcelle, enregistrements et récolte. En paysage, les parcelles sont sur deux colonnes.
 »»@houses Localités|Recherche dans toute l'Europe et aux États-Unis : le cercle EU / US, puis le pays ou l'État. Écris le nom dans ta langue ou dans la langue locale. La première localité est toujours celle où tu es ; celles que tu as ajoutées restent jusqu'à ce que tu les supprimes. Les villes et villages d'Europe et des États-Unis sont dans l'application (Overture Maps, OpenStreetMap) ; quand tu choisis un pays, seules ses petites localités sont téléchargées. Pour un nom erroné, des suggestions apparaissent. Si tu écris une localité d'un autre pays, l'appli change seule de pays ; le bouton du pays montre un indice ; la boîte de téléchargement dit ce qui se télécharge et a Réessayer.

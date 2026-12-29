@@ -1,5 +1,15 @@
-Nuvarande version: v.3.028.02 · 29.12.2026
+Nuvarande version: v.3.029 · 30.12.2026
 » Kort sagt, vad den här versionen ger:
+»+ 3.020 @f3 Lantbrukare 3.0|Anteckna sprutning, sådd och skörd med några tryck.
+»+ 2.334 @houses Hela Europa och USA|Lägg till orter i Europa och USA, med kartor som fungerar offline.
+»+ 2.340 @bigcompass Vägen tillbaka|Går du vilse går du tillbaka i dina spår, även utan internet.
+»+ 3.028 @map Ditt skifte på kartan|Kartan öppnas direkt på skiftet du följer.
+»+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
+»+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
+»+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.029 Förbättringar av gränssnittet
+»* 3.028.02 Rättningar och stabilare drift
+»@info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
 »@map Karta på senaste fältet|Kartan öppnas på det fält du öppnade senast eller, om inget, där du är. Fältkorten är lika höga som ortskorten.
 »@parcel Skiftets form|Skiftkortet visar skiftets form bakom texten och ett litet färgat streck som ett trafikljus (grönt, gult, rött).
 »@flag Ikon för en plats|För en plats med etikett väljer du ikonen: hem, föräldrar, jobb, skola, stuga, berg, hav, trädgård, hjärta, flagga.
@@ -50,8 +60,6 @@ Nuvarande version: v.3.028.02 · 29.12.2026
 »@offmap Sparat område|Fungerar utan internet, med terräng.
 »@plane Skicka appen|Kortare text och en bild.
 »@log Logg|Via e-post går den direkt till utvecklaren.
-=- Design|Äkta toning vid kanterna på rullande rutor, fönstret Ortslistor är ogenomskinligt, kompassen öppnar alltid din verkliga position.
-»? Visa alla detaljer|Detaljer · v.2.334
 »» Kort sagt, vad version 2.280 – 2.334 ger:
 »»@parcel Skiften|Grödor per delskifte, registreringar och skörd. I liggande läge ligger skiftena i två kolumner.
 »»@houses Orter|Sökning i hela Europa och USA: cirkeln EU / US, sedan landet eller delstaten. Skriv namnet på ditt språk eller på det lokala. Den första orten är alltid den du är i; de du lagt till stannar tills du raderar dem. Städer och byar i Europa och USA finns i appen (Overture Maps, OpenStreetMap); när du väljer ett land laddas bara de mindre orterna ned. Vid fel namn får du förslag. Skriver du en ort i ett annat land byter appen land själv; landknappen visar ett tips; nedladdningsrutan säger vad som hämtas och har Försök igen.

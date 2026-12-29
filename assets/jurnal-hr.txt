@@ -1,5 +1,15 @@
-Trenutačna verzija: v.3.028.02 · 29.12.2026
+Trenutačna verzija: v.3.029 · 30.12.2026
 » Ukratko, što donosi ova verzija:
+»+ 3.020 @f3 Poljoprivrednik 3.0|Zabilježite prskanje, sjetvu i žetvu s nekoliko dodira.
+»+ 2.334 @houses Cijela Europa i SAD|Dodajte mjesta u Europi i SAD-u, s kartama koje rade bez interneta.
+»+ 2.340 @bigcompass Put natrag|Ako se izgubite, vraćate se po svom tragu, i bez interneta.
+»+ 3.028 @map Vaša parcela na karti|Karta se otvara izravno na parceli koju pratite.
+»+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
+»+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
+»+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+»* 3.029 Poboljšanja sučelja
+»* 3.028.02 Ispravci i stabilniji rad
+»@info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
 »@map Karta na zadnjoj parceli|Karta se otvara na posljednje otvorenoj parceli ili, ako je nema, tamo gdje si. Kartice parcela jednako su visoke kao kartice mjesta.
 »@parcel Oblik parcele|Kartica parcele prikazuje njezin oblik iza teksta i malu obojenu traku kao semafor (zeleno, žuto, crveno).
 »@flag Ikona mjesta|Za mjesto s oznakom biraš ikonu: dom, roditelji, posao, škola, koliba, planina, more, vrt, srce, zastava.
@@ -50,8 +60,6 @@ Trenutačna verzija: v.3.028.02 · 29.12.2026
 »@offmap Spremljeno područje|Radi bez interneta, s reljefom.
 »@plane Pošalji aplikaciju|Kraći tekst i slika.
 »@log Dnevnik|E-poštom ide izravno autoru.
-=- Dizajn|Pravo pretapanje na rubovima kutija koje se pomiču, prozor Popisi mjesta je neproziran, kompas uvijek otvara tvoj stvarni položaj.
-»? Prikaži sve pojedinosti|Pojedinosti · v.2.334
 »» Ukratko, što donose verzije 2.280 – 2.334:
 »»@parcel Parcele|Kulture po podparcelama, zapisi i berba. U položenom prikazu parcele su u dva stupca.
 »»@houses Mjesta|Pretraživanje po cijeloj Europi i SAD-u: krug EU / US, zatim država ili savezna država. Napiši ime na svom jeziku ili na mjesnom. Prvo mjesto uvijek je ono u kojem si; dodana ostaju dok ih ne izbrišeš. Gradovi i sela Europe i SAD-a su u aplikaciji (Overture Maps, OpenStreetMap); kad odabereš državu, preuzimaju se samo manja mjesta. Za pogrešno ime dobiješ prijedloge. Ako upišeš naselje iz druge države, aplikacija sama promijeni državu; gumb države pokazuje savjet; okvir preuzimanja kaže što se preuzima i ima Pokušaj ponovno.

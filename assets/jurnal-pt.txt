@@ -1,5 +1,15 @@
-Versão atual: v.3.028.02 · 29.12.2026
+Versão atual: v.3.029 · 30.12.2026
 » Em resumo, o que traz esta versão:
+»+ 3.020 @f3 Agricultor 3.0|Registe pulverização, sementeira e colheita com poucos toques.
+»+ 2.334 @houses Toda a Europa e os EUA|Adicione localidades da Europa e dos EUA, com mapas que funcionam sem internet.
+»+ 2.340 @bigcompass O caminho de volta|Se se perder, volta pelo seu rasto, mesmo sem internet.
+»+ 3.028 @map A sua parcela no mapa|O mapa abre diretamente na parcela que acompanha.
+»+ 3.012 @mountain Relevo da parcela|Veja onde a água se pode acumular e qual é o declive.
+»+ 3.027 @flag Ícone para uma localidade|Reconheça casa, trabalho ou cabana num relance.
+»+ 3.029 @info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».
+»* 3.029 Melhorias na interface
+»* 3.028.02 Correções e funcionamento mais estável
+»@info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».
 »@map Mapa na última parcela|O mapa abre na última parcela aberta ou, se não houver, onde estás. Os cartões das parcelas têm a altura dos das localidades.
 »@parcel Forma da parcela|O cartão da parcela mostra a forma dela atrás do texto e uma barra colorida pequena como um semáforo (verde, amarelo, vermelho).
 »@flag Ícone do local|Num local com etiqueta escolhes o ícone: casa, pais, trabalho, escola, cabana, montanha, mar, jardim, coração, bandeira.
@@ -50,8 +60,6 @@ Versão atual: v.3.028.02 · 29.12.2026
 »@offmap Zona guardada|Funciona sem internet, com relevo.
 »@plane Enviar a app|Texto mais curto e uma imagem.
 »@log Registo|Por e-mail vai direto para o autor.
-=- Design|Desvanecimento real nas margens das caixas que deslizam, a janela Listas de localidades é opaca, a bússola abre sempre a tua posição real.
-»? Ver todos os detalhes|Detalhes · v.2.334
 »» Em resumo, o que trazem as versões 2.280 – 2.334:
 »»@parcel Parcelas|Culturas por subparcela, registos e colheita. Na horizontal, as parcelas ficam em duas colunas.
 »»@houses Localidades|Pesquisa em toda a Europa e nos Estados Unidos: o círculo EU / US, depois o país ou o estado. Escreve o nome na tua língua ou na local. A primeira localidade é sempre aquela onde estás; as que adicionaste ficam até as apagares. As cidades e aldeias da Europa e dos EUA estão na aplicação (Overture Maps, OpenStreetMap); ao escolheres um país, só são transferidas as localidades mais pequenas. Se o nome estiver errado, recebes sugestões. Se escreveres uma localidade de outro país, a app muda sozinha de país; o botão do país mostra uma dica; a caixa de descarga diz o que se descarrega e tem Tentar de novo.

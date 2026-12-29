@@ -3320,3 +3320,11 @@ Several crops	Več kultur
 Icon	Ikona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parcele odpre seznam parcel, kot Kraji. Vsaka kartica: ime, površina, podparcele, kulture, temperatura, oblika parcele v ozadju in zgoraj desno majhen trak kot semafor: zeleno škropi, rumeno previdno, rdeče ne škropi.
 The map opens on the parcel you opened last, or where you are.	Zemljevid se odpre na nazadnje odprti parceli ali tam, kjer si.
+New features	Nove funkcije
+Improvements	Izboljšave
+Hide details	Skrij podrobnosti
+All the news	Vse novosti
+Interface improvements	Izboljšave vmesnika
+Fixes and more stable running	Popravki in stabilnejše delovanje
+Faster data updates	Hitrejše posodabljanje podatkov
+Under About › What's new you see the short list first; Details adds the full one.	V O aplikaciji › Kaj je novega najprej vidite kratek seznam; »Podrobnosti« doda celotnega.

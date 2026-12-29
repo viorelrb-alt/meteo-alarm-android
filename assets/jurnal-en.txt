@@ -1,5 +1,15 @@
-Current version: v.3.028.02 · 29.12.2026
+Current version: v.3.029 · 30.12.2026
 » In short, what this version brings:
+»+ 3.020 @f3 Farmer 3.0|Note spraying, sowing and harvest in a few taps.
+»+ 2.334 @houses All of Europe and the USA|Add towns in Europe and the USA, with maps that work offline.
+»+ 2.340 @bigcompass The way back|If you get lost, you go back along your trail, even offline.
+»+ 3.028 @map Your parcel on the map|The map opens straight on the parcel you follow.
+»+ 3.012 @mountain Parcel relief|See where water can collect and how steep it is.
+»+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
+»+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
+»* 3.029 Interface improvements
+»* 3.028.02 Fixes and more stable running
+»@info News in short|First what helps you; the full list is under “Details”.
 »@map Map on the last parcel|The map opens on the parcel you opened last or, if none, where you are. Parcel cards are as tall as the towns' cards.
 »@parcel Parcel shape|The parcel card shows the parcel's shape behind the text and a small coloured bar like a traffic light (green, yellow, red).
 »@flag Icon for a town|For a labelled town you choose its icon: home, parents, work, school, cabin, mountain, sea, garden, heart, flag.
@@ -50,8 +60,6 @@ Current version: v.3.028.02 · 29.12.2026
 »@offmap Saved zone|Works without internet, with relief.
 »@plane Send the app|Shorter text and a picture.
 »@log Log|By email it goes straight to the author.
-=- Design|True fade at the edges of scrolling boxes, the town lists window is opaque, the compass always opens at your real position.
-»? See all details|Details · v.2.334
 »» In short, what versions 2.280 – 2.334 bring:
 »»@parcel Parcels|Crops per subparcel, records and harvest. In landscape the parcels are in two columns.
 »»@houses Towns|Search across Europe and the United States: the EU / US circle, then the country or the state. Write the name in your language or the local one. The first town is always the one you are in; those you added stay until you delete them. The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions. Typing a town of another country switches the country by itself; the country button shows a hint; the download box says what is downloading and has Retry.

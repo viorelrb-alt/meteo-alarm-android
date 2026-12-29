@@ -1,5 +1,15 @@
-Verżjoni attwali: v.3.028.02 · 29.12.2026
+Verżjoni attwali: v.3.029 · 30.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»+ 3.020 @f3 Bidwi 3.0|Niżżel bexx, żrigħ u ħsad bi ftit taptipiet.
+»+ 2.334 @houses L-Ewropa kollha u l-Istati Uniti|Żid postijiet fl-Ewropa u l-Istati Uniti, b’mapep li jaħdmu bla internet.
+»+ 2.340 @bigcompass It-triq lura|Jekk tintilef, tmur lura fuq il-passi tiegħek, anke bla internet.
+»+ 3.028 @map Ir-raba’ tiegħek fuq il-mappa|Il-mappa tinfetaħ dritt fuq ir-raba’ li ssegwi.
+»+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
+»+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
+»+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+»* 3.029 Titjib fl-interfaċċja
+»* 3.028.02 Tiswijiet u tħaddim aktar stabbli
+»@info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
 »@map Mappa fl-aħħar biċċa raba’|Il-mappa tinfetaħ fuq l-aħħar biċċa raba’ miftuħa jew, jekk m’hemm xejn, fejn int. Il-kartijiet tal-bċejjeċ tar-raba’ għandhom l-istess għoli bħal tal-postijiet.
 »@parcel Forma tal-għalqa|Il-karta tal-għalqa turi l-forma tagħha wara t-test u xriti żgħira kkuluriti bħal sinjali tat-traffiku (aħdar, isfar, aħmar).
 »@flag Ikona tal-post|Għal post b'tikketta tagħżel l-ikona tiegħu: dar, ġenituri, xogħol, skola, kabina, muntanja, baħar, ġnien, qalb, bandiera.
@@ -50,8 +60,6 @@ Verżjoni attwali: v.3.028.02 · 29.12.2026
 »@offmap Żona ssejvjata|Taħdem mingħajr internet, bir-rilievo.
 »@plane Ibgħat l-app|Test iqsar u stampa.
 »@log Log|Bl-email imur dritt għand l-awtur.
-=- Disinn|Tisfumar vera fit-truf tal-kaxxi li jiskrollaw, it-tieqa Listi tal-bliet hija opaka, il-kumpass dejjem jiftaħ il-pożizzjoni vera tiegħek.
-»? Ara d-dettalji kollha|Dettalji · v.2.334
 »» Fil-qosor, x’iġibu l-verżjonijiet 2.280 – 2.334:
 »»@parcel Għelieqi|Uċuħ skont is-sottoparċella, reġistrazzjonijiet u ħsad. B'orjentazzjoni orizzontali l-parcelli huma f'żewġ kolonni.
 »»@houses Lokalitajiet|Tiftix fl-Ewropa kollha u fl-Istati Uniti: iċ-ċirku EU / US, imbagħad il-pajjiż jew l-istat. Ikteb l-isem bil-lingwa tiegħek jew b'dik lokali. L-ewwel lokalità hija dejjem dik li tinsab fiha; dawk li żidt jibqgħu sakemm tħassarhom. L-ibliet u l-irħula tal-Ewropa u tal-Istati Uniti jinsabu fl-app (Overture Maps, OpenStreetMap); meta tagħżel pajjiż, jitniżżlu biss il-lokalitajiet iż-żgħar tiegħu. Għal isem żbaljat tirċievi suġġerimenti. Jekk tikteb lokalità ta' pajjiż ieħor, l-app tbiddel il-pajjiż weħidha; il-buttuna tal-pajjiż turi suġġeriment; il-kaxxa tat-tniżżil tgħid x'qed jitniżżel u għandha Erġa' pprova.

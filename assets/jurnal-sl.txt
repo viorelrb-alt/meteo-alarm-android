@@ -1,5 +1,15 @@
-Trenutna različica: v.3.028.02 · 29.12.2026
+Trenutna različica: v.3.029 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
+»+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
+»+ 2.334 @houses Vsa Evropa in ZDA|Dodajte kraje v Evropi in ZDA, z zemljevidi, ki delujejo brez interneta.
+»+ 2.340 @bigcompass Pot nazaj|Če se izgubite, se vrnete po svoji sledi, tudi brez interneta.
+»+ 3.028 @map Vaša parcela na zemljevidu|Zemljevid se odpre naravnost na parceli, ki jo spremljate.
+»+ 3.012 @mountain Relief parcele|Vidite, kje se lahko nabira voda in kakšen je naklon.
+»+ 3.027 @flag Ikona za kraj|Dom, službo ali vikend prepoznate na prvi pogled.
+»+ 3.029 @info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+»* 3.029 Izboljšave vmesnika
+»* 3.028.02 Popravki in stabilnejše delovanje
+»@info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
 »@map Zemljevid na zadnji parceli|Zemljevid se odpre na nazadnje odprti parceli ali, če je ni, tam, kjer si. Kartice parcel so enako visoke kot kartice krajev.
 »@parcel Oblika parcele|Kartica parcele prikazuje njeno obliko za besedilom in majhen barvni trak kot semafor (zeleno, rumeno, rdeče).
 »@flag Ikona kraja|Za kraj z oznako izbereš ikono: dom, starši, služba, šola, koča, gora, morje, vrt, srce, zastava.
@@ -50,8 +60,6 @@ Trenutna različica: v.3.028.02 · 29.12.2026
 »@offmap Shranjeno območje|Deluje brez interneta, z reliefom.
 »@plane Pošlji aplikacijo|Krajše besedilo in slika.
 »@log Dnevnik|Po e-pošti gre neposredno avtorju.
-=- Oblikovanje|Pravo bledenje na robovih drsečih polj, okno Seznami krajev je neprozorno, kompas vedno odpre tvoj pravi položaj.
-»? Prikaži vse podrobnosti|Podrobnosti · v.2.334
 »» Na kratko, kaj prinašajo različice 2.280 – 2.334:
 »»@parcel Parcele|Posevki po podparcelah, zapisi in žetev. V ležečem načinu so parcele v dveh stolpcih.
 »»@houses Kraji|Iskanje po vsej Evropi in ZDA: krog EU / US, nato država ali zvezna država. Napiši ime v svojem jeziku ali v krajevnem. Prvi kraj je vedno tisti, v katerem si; dodani ostanejo, dokler jih ne izbrišeš. Mesta in vasi Evrope in ZDA so v aplikaciji (Overture Maps, OpenStreetMap); ko izbereš državo, se prenesejo le manjši kraji. Pri napačnem imenu dobiš predloge. Če vneseš naselje iz druge države, aplikacija sama zamenja državo; gumb države prikaže namig; okno prenosa pove, kaj se prenaša, in ima Poskusi znova.

@@ -3437,3 +3437,11 @@ Several crops	Varios cultivos
 Icon	Icono
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parcelas abre la lista de parcelas, como Lugares. Cada tarjeta: nombre, superficie, subparcelas, los cultivos, la temperatura, la forma de la parcela al fondo y arriba a la derecha una barra pequeña como un semáforo: verde pulveriza, amarillo con cuidado, rojo no pulverices.
 The map opens on the parcel you opened last, or where you are.	El mapa se abre en la última parcela abierta o donde estás.
+New features	Funciones nuevas
+Improvements	Mejoras
+Hide details	Ocultar detalles
+All the news	Todas las novedades
+Interface improvements	Mejoras de la interfaz
+Fixes and more stable running	Correcciones y funcionamiento más estable
+Faster data updates	Actualización de datos más rápida
+Under About › What's new you see the short list first; Details adds the full one.	En Acerca de › Novedades ves primero la lista corta; «Detalles» añade la completa.

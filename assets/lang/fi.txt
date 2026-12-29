@@ -3320,3 +3320,11 @@ Several crops	Useita viljoja
 Icon	Kuvake
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Lohkot avaa lohkojen luettelon, kuten Paikat. Jokainen kortti: nimi, ala, alalohkot, viljat, lämpötila, lohkon muoto taustalla ja oikealla ylhäällä pieni palkki kuin liikennevalo: vihreä ruiskuta, keltainen varovasti, punainen älä ruiskuta.
 The map opens on the parcel you opened last, or where you are.	Kartta avautuu viimeksi avatulle lohkolle tai paikkaan, jossa olet.
+New features	Uudet toiminnot
+Improvements	Parannukset
+Hide details	Piilota tiedot
+All the news	Kaikki uutuudet
+Interface improvements	Käyttöliittymän parannuksia
+Fixes and more stable running	Korjauksia ja vakaampi toiminta
+Faster data updates	Nopeampi tietojen päivitys
+Under About › What's new you see the short list first; Details adds the full one.	Kohdassa Tietoja › Mitä uutta näet ensin lyhyen luettelon; ”Tiedot” lisää koko luettelon.

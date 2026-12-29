@@ -6025,7 +6025,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.brief(Tr.t("The page you are reading, with search.", "Pagina pe care o citești, cu căutare."), "weather:helppage").entry(mini("help"), Tr.t("Help", "Ajutor"), Tr.t("Help fills the screen; the back arrow closes it. The first tab, Start here, has the tutorials and the questions asked most. \"Show me\" opens the tutorial at the right step and brings you back here. Search: write 2 letters or more.",
 				"Ajutorul ocupă tot ecranul; săgeata înapoi îl închide. Prima filă, Începe aici, are tutorialele și întrebările cele mai dese. „Arată-mi” deschide tutorialul la pasul potrivit și apoi te aduce înapoi. Căutare: scrii 2 litere sau mai multe."));
 		help.brief(Tr.t("Send the download link to someone.", "Trimite cuiva linkul de descărcare."), "weather:menu").entry(mini("share"), Tr.t("Send the app", "Trimite aplicația"), Tr.t("Sends the download link, e.g. on WhatsApp.", "Trimite linkul de descărcare, de exemplu pe WhatsApp.") + " " + Tr.t("A picture of the app goes with it.", "Merge și o poză a aplicației."));
-		help.brief(Tr.t("About the app and what is new.", "Despre aplicație și ce e nou."), "weather:menu").entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its sources and licences, and what's new.", "Despre aplicație, sursele și licențele ei și ce e nou."));
+		help.brief(Tr.t("About the app and what is new.", "Despre aplicație și ce e nou."), "weather:menu").entry(mini("about"), Tr.t("About", "Despre"), Tr.t("About the app, its sources and licences, and what's new.", "Despre aplicație, sursele și licențele ei și ce e nou.") + " " + Tr.t("Under About › What's new you see the short list first; Details adds the full one.", "La Despre › Ce e nou vezi întâi lista scurtă; „Detalii” o arată pe cea completă."));
 		help.section(Tr.t("Updates", "Actualizări"));
 		help.brief(Tr.t("See if there is a new version.", "Vezi dacă există o versiune nouă."), "weather:menu").entry(mini("updnew"), Tr.t("Check for updates", "Verifică actualizări"), Tr.t("Looks for a new version on GitHub, with your consent. The app also checks by itself every day for 2 weeks after an update, then once in 7 days; a new version shows as a box at the top of ⚙︎, and a tap on it starts the download.",
 				"Caută o versiune nouă pe GitHub, cu acordul tău. Aplicația verifică și singură zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile; o versiune nouă apare într-o casetă sus în ⚙︎, iar atingerea ei pornește descărcarea."));
@@ -6051,8 +6051,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// Marked as seen only once it is really on the screen (on the A54 the app went to the
 		// background right after the update and the window was never seen).
 		if (!resumed) return;
+		// v3.029: the short text gathers what came after the version the phone had.
+		String had = prefs.getString("seenVersion", "");
+		if (!had.equals(updater.installed())) prefs.edit().putString("newsFrom", had).apply();
 		prefs.edit().putString("seenVersion", updater.installed()).apply();
-		Log.i(this, "APP", "fereastra Ce e nou afișată");
+		Log.i(this, "APP", "fereastra Ce e nou afișată (de la v." + had + ")");
 		asked = true;
 		sheet.show((Tr.t("What's new", "Ce e nou")) + " · v." + updater.installed(), Updater.howTo(s.T.en) + "\n\n" + log, null, null, Tr.t("Close", "Închide"),
 				new Runnable() {
@@ -6064,6 +6067,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.288 (Viorel, A54 11.12): the sheet takes the theme before its content is built (the colours were the light theme's).
 		sheet.setDark(s.dark);
 		// v2.242 (Viorel's mockup 1): the short summary on top, the areas with lines between them.
+		sheet.newsSince(prefs.getString("newsFrom", ""));
 		sheet.news(Updater.howTo(s.T.en), log, newsIcons());
 	}
 
@@ -6186,6 +6190,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				onNews = !onNews;
 				if (onNews) {
 					sheet.setDark(s.dark);
+					sheet.newsSince(prefs.getString("newsFrom", ""));
 					sheet.replaceNews(newsL, changeLog(), newsIcons());
 				}
 				else sheet.replace(VERSION, aboutMsg);
