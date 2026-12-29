@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.028 · 29.12.2026
+Jelenlegi verzió: v.3.028.01 · 29.12.2026
 » Röviden, mit hoz ez a verzió:
 »@map Térkép az utolsó parcellán|A térkép az utoljára megnyitott parcellán nyílik meg, ha nincs ilyen, ott, ahol vagy. A parcellakártyák ugyanolyan magasak, mint a helyek kártyái.
 »@parcel A parcella alakja|A parcellakártya a szöveg mögött mutatja az alakját, és egy kis színes sávot, mint a lámpa (zöld, sárga, piros).
