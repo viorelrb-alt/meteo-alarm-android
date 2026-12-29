@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, i temaets farve, åbner begge bokse og afspiller timerne én efter én: 6 før og 6 efter det øjeblik, du trykker (ældre timer hentes først igen). Efter én gennemgang folder de sig. Ens på alle kort.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kortene Marker, søgning og jordskælv viser også din blå prik; ⌖ centrerer kortet på dig, ≡ vælger Kort eller Satellit og et vejrlag. Med et aktivt lag virker signaturen og ▶ som på vejrkortet.
 Parcels page	Siden Marker
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Marker åbner listen over marker, som Byer. Hvert kort: navn, areal, delmarker, afgrødernes farver, temperatur, sprøjtedom og varsel.
 ＋ adds a parcel on the map.	＋ tilføjer en mark på kortet.
 The map shows all the parcels (see Parcels below).	Kortet viser alle marker (se Marker nedenfor).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Papirkurven gemmer slettede marker i 15 dage; den røde prik tæller dem.
@@ -3317,3 +3316,6 @@ Unfold the map card	Fold kortfeltet ud
 The map card	Kortfeltet
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Tegningen af en mark åbner kortet. Tryk på den hvide linje eller træk den op for at folde kortet sammen til en tynd linje; tryk på linjen for at folde det ud. Uden marker bliver kortet åbent og starter din første mark.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Marker, derefter kortet eller ＋. Sæt nålen på marken og tryk Gem. Vælg så afgrøde og såtidspunkt.
+Several crops	Flere afgrøder
+Icon	Ikon
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Marker åbner listen over marker, som Steder. Hvert kort: navn, areal, delmarker, afgrøderne, temperaturen, markens form bagved og øverst til højre en lille bjælke som et trafiklys: grøn sprøjt, gul pas på, rød sprøjt ikke.

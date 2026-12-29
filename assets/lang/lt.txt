@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, temos spalvos, atidaro abu langelius ir paeiliui rodo valandas: 6 prieš ir 6 po paspaudimo momento (senesnės valandos pirmiausia atsiunčiamos iš naujo). Po vieno praėjimo jos susiskleidžia. Taip pat visuose žemėlapiuose.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Žemėlapiai Laukai, paieška ir žemės drebėjimai taip pat rodo tavo mėlyną tašką; ⌖ centruoja žemėlapį į tave, ≡ pasirenka Žemėlapį ar Palydovą ir orų sluoksnį. Su įjungtu sluoksniu legenda ir ▶ veikia kaip orų žemėlapyje.
 Parcels page	Puslapis Laukai
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Laukai atidaro laukų sąrašą, kaip Vietovės. Kiekviena kortelė: pavadinimas, plotas, daliniai laukai, kultūrų spalvos, temperatūra, purškimo įvertinimas ir įspėjimas.
 ＋ adds a parcel on the map.	＋ prideda lauką žemėlapyje.
 The map shows all the parcels (see Parcels below).	Žemėlapis rodo visus laukus (žr. Laukai žemiau).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Šiukšlinė laiko ištrintus laukus 15 dienų; raudonas taškas juos skaičiuoja.
@@ -3317,3 +3316,6 @@ Unfold the map card	Išlankstyti žemėlapio kortelę
 The map card	Žemėlapio kortelė
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Lauko piešinys atidaro žemėlapį. Palieski baltą liniją arba patempk ją aukštyn, kad kortelė susilankstytų į ploną liniją; palietęs liniją ją išlanksti. Be laukų kortelė lieka atidaryta ir pradeda tavo pirmąjį lauką.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Laukai, tada žemėlapio kortelė arba ＋. Padėk smeigtuką ant lauko ir spausk Išsaugoti. Tada pasirink kultūrą ir sėjos datą.
+Several crops	Keli augalai
+Icon	Piktograma
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Sklypai atidaro sklypų sąrašą, kaip Vietovės. Kiekviena kortelė: pavadinimas, plotas, posklypiai, augalai, temperatūra, sklypo forma fone ir viršuje dešinėje maža juosta kaip šviesoforas: žalia purkšk, geltona atsargiai, raudona nepurkšk.

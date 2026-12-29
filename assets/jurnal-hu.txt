@@ -1,5 +1,7 @@
-Jelenlegi verzió: v.3.026.01 · 29.12.2026
+Jelenlegi verzió: v.3.027 · 29.12.2026
 » Röviden, mit hoz ez a verzió:
+»@parcel A parcella alakja|A parcellakártya a szöveg mögött mutatja az alakját, és egy kis színes sávot, mint a lámpa (zöld, sárga, piros).
+»@flag A hely ikonja|A címkés helyhez ikont választasz: otthon, szülők, munka, iskola, kunyhó, hegy, tenger, kert, szív, zászló.
 »@map Térképkártya|A Parcellákban egy parcellarajzos kártya megnyitja a térképet; vékony vonallá csukódik.
 »@mountain Terep a térképen|A szem alatti gomb megnyitja a parcella domborzatát.
 »@mountain Terep gomb|A körvonal dobozából megnyitja a parcella domborzatát.

@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, vo farbe motívu, otvorí obe polia a prehrá hodiny jednu po druhej: 6 pred a 6 po okamihu stlačenia (staršie hodiny sa najprv stiahnu znova). Po jednom prechode sa zbalia. Rovnako na všetkých mapách.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Mapy Pozemky, hľadanie a zemetrasenia tiež ukazujú tvoju modrú bodku; ⌖ vycentruje mapu na teba, ≡ volí Mapu alebo Satelit a vrstvu počasia. So zapnutou vrstvou fungujú legenda a ▶ ako na mape počasia.
 Parcels page	Stránka Pozemky
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Pozemky otvorí zoznam parciel, ako Obce. Každá karta: názov, výmera, čiastkové parcely, farby plodín, teplota, verdikt postreku a výstraha.
 ＋ adds a parcel on the map.	＋ pridá parcelu na mape.
 The map shows all the parcels (see Parcels below).	Mapa ukazuje všetky parcely (pozri Pozemky nižšie).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Kôš uchováva zmazané parcely 15 dní; červená bodka ich počíta.
@@ -3317,3 +3316,6 @@ Unfold the map card	Rozbaliť kartu mapy
 The map card	Karta mapy
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Kresba pozemku otvorí mapu. Klepni na jej bielu čiaru alebo ju potiahni nahor a karta sa zbalí do tenkej čiary; klepnutím na čiaru ju rozbalíš. Bez pozemkov zostane karta otvorená a spustí tvoj prvý pozemok.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Pozemky, potom karta mapy alebo ＋. Daj špendlík na pole a stlač Uložiť. Potom vyber plodinu a dátum siatia.
+Several crops	Viac plodín
+Icon	Ikona
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Pozemky otvorí zoznam pozemkov, ako Miesta. Každá karta: názov, výmera, podpozemky, plodiny, teplota, tvar pozemku v pozadí a vpravo hore malý pruh ako semafor: zelená strieklaj, žltá opatrne, červená nestrieklaj.

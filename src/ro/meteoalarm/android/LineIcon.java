@@ -200,6 +200,56 @@ final class LineIcon extends Drawable {
 		case "chevron":
 			h.moveTo(9, 5.5f); h.lineTo(15.5f, 12); h.lineTo(9, 18.5f);
 			break;
+		case "parents":
+			h.addCircle(7, 7.5f, 2.6f, Path.Direction.CW); h.addCircle(17, 7.5f, 2.6f, Path.Direction.CW);
+			h.moveTo(3, 20); h.lineTo(3, 18); h.cubicTo(3, 15.5f, 5, 14, 7, 14); h.cubicTo(9, 14, 11, 15.5f, 11, 18); h.lineTo(11, 20);
+			h.moveTo(13, 20); h.lineTo(13, 18); h.cubicTo(13, 15.5f, 15, 14, 17, 14); h.cubicTo(19, 14, 21, 15.5f, 21, 18); h.lineTo(21, 20);
+			break;
+		case "work":
+			h.addRoundRect(new RectF(3, 8, 21, 20), 2, 2, Path.Direction.CW);
+			h.moveTo(9, 8); h.lineTo(9, 6); h.cubicTo(9, 5.4f, 9.4f, 5, 10, 5); h.lineTo(14, 5); h.cubicTo(14.6f, 5, 15, 5.4f, 15, 6); h.lineTo(15, 8);
+			h.moveTo(3, 13.5f); h.lineTo(21, 13.5f);
+			break;
+		case "school":
+			h.moveTo(2, 9); h.lineTo(12, 4); h.lineTo(22, 9); h.lineTo(12, 14); h.close();
+			h.moveTo(6, 11.5f); h.lineTo(6, 16); h.cubicTo(6, 17.5f, 9, 19, 12, 19); h.cubicTo(15, 19, 18, 17.5f, 18, 16); h.lineTo(18, 11.5f);
+			h.moveTo(22, 9); h.lineTo(22, 14.5f);
+			break;
+		case "cabin":
+			h.moveTo(2.5f, 12); h.lineTo(12, 4.5f); h.lineTo(21.5f, 12);
+			h.moveTo(5.5f, 10.5f); h.lineTo(5.5f, 20); h.lineTo(18.5f, 20); h.lineTo(18.5f, 10.5f);
+			h.moveTo(5.5f, 14); h.lineTo(18.5f, 14); h.moveTo(5.5f, 17); h.lineTo(18.5f, 17);
+			h.moveTo(16, 8.5f); h.lineTo(16, 5); h.lineTo(18, 5); h.lineTo(18, 10);
+			break;
+		case "mountain":
+			// v3.027: a peak with a fir beside it (the plain mountain is the icon of "Terenul")
+			h.moveTo(2, 20); h.lineTo(8.5f, 7.5f); h.lineTo(15, 20);
+			h.moveTo(5.5f, 13); h.lineTo(8.5f, 15f); h.lineTo(11, 12.5f);
+			h.moveTo(19, 20); h.lineTo(19, 17.5f);
+			h.moveTo(19, 7.5f); h.lineTo(16.2f, 12.5f); h.lineTo(17.4f, 12.5f); h.lineTo(15.6f, 17.5f); h.lineTo(22.4f, 17.5f); h.lineTo(20.6f, 12.5f); h.lineTo(21.8f, 12.5f); h.close();
+			break;
+		case "sea":
+			for (int wy = 0; wy < 3; wy++) {
+				float yy = 7.5f + wy * 5;
+				h.moveTo(3, yy); h.quadTo(5.25f, yy - 3, 7.5f, yy); h.quadTo(9.75f, yy + 3, 12, yy); h.quadTo(14.25f, yy - 3, 16.5f, yy); h.quadTo(18.75f, yy + 3, 21, yy);
+			}
+			break;
+		case "garden":
+			h.moveTo(12, 21); h.lineTo(12, 13.5f);
+			h.moveTo(12, 18); h.cubicTo(12, 15.5f, 9.5f, 14.5f, 7, 14.5f); h.cubicTo(7, 17, 9, 18, 12, 18);
+			for (int pt = 0; pt < 5; pt++) {
+				double an = -Math.PI / 2 + pt * 2 * Math.PI / 5;
+				h.addCircle(12 + 3.5f * (float) Math.cos(an), 8.5f + 3.5f * (float) Math.sin(an), 2.2f, Path.Direction.CW);
+			}
+			break;
+		case "heart":
+			h.moveTo(12, 20); h.cubicTo(5, 14.5f, 3, 11, 3, 8.2f); h.cubicTo(3, 5.8f, 4.8f, 4, 7.2f, 4); h.cubicTo(9.2f, 4, 11, 5, 12, 6.8f);
+			h.cubicTo(13, 5, 14.8f, 4, 16.8f, 4); h.cubicTo(19.2f, 4, 21, 5.8f, 21, 8.2f); h.cubicTo(21, 11, 19, 14.5f, 12, 20); h.close();
+			break;
+		case "flag":
+			h.moveTo(5.5f, 21); h.lineTo(5.5f, 3.5f);
+			h.moveTo(5.5f, 4.5f); h.lineTo(18.5f, 4.5f); h.lineTo(15, 8.75f); h.lineTo(18.5f, 13); h.lineTo(5.5f, 13);
+			break;
 		case "pin": // v3.013: "Coordinates"
 			h.moveTo(12, 21);
 			h.cubicTo(12, 21, 6, 15.4f, 6, 10);

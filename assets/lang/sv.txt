@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, i temats färg, öppnar båda rutorna och spelar timmarna en efter en: 6 före och 6 efter ögonblicket du trycker (äldre timmar hämtas först på nytt). Efter ett varv fälls de ihop. Likadant på alla kartor.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kartorna Skiften, sökning och jordbävningar visar också din blå prick; ⌖ centrerar kartan på dig, ≡ väljer Karta eller Satellit och ett väderlager. Med ett aktivt lager fungerar teckenförklaringen och ▶ som på väderkartan.
 Parcels page	Sidan Skiften
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Skiften öppnar listan över skiften, som Orter. Varje kort: namn, areal, delskiften, grödornas färger, temperatur, sprutbedömning och varning.
 ＋ adds a parcel on the map.	＋ lägger till ett skifte på kartan.
 The map shows all the parcels (see Parcels below).	Kartan visar alla skiften (se Skiften nedan).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Papperskorgen sparar raderade skiften i 15 dagar; den röda pricken räknar dem.
@@ -3317,3 +3316,6 @@ Unfold the map card	Fäll ut kartkortet
 The map card	Kartkortet
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Teckningen av ett skifte öppnar kartan. Tryck på den vita linjen eller dra den uppåt så fälls kortet ihop till en tunn linje; tryck på linjen för att fälla ut det. Utan skiften förblir kortet öppet och startar ditt första skifte.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Skiften, sedan kartkortet eller ＋. Sätt nålen på fältet och tryck Spara. Välj sedan gröda och sådatum.
+Several crops	Flera grödor
+Icon	Ikon
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Skiften öppnar listan över skiften, som Platser. Varje kort: namn, areal, delskiften, grödorna, temperaturen, skiftets form i bakgrunden och uppe till höger ett litet streck som ett trafikljus: grönt spruta, gult var försiktig, rött spruta inte.

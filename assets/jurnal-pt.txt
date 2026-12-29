@@ -1,5 +1,7 @@
-Versão atual: v.3.026.01 · 29.12.2026
+Versão atual: v.3.027 · 29.12.2026
 » Em resumo, o que traz esta versão:
+»@parcel Forma da parcela|O cartão da parcela mostra a forma dela atrás do texto e uma barra colorida pequena como um semáforo (verde, amarelo, vermelho).
+»@flag Ícone do local|Num local com etiqueta escolhes o ícone: casa, pais, trabalho, escola, cabana, montanha, mar, jardim, coração, bandeira.
 »@map Cartão do mapa|Em Parcelas, um cartão com o desenho de uma parcela abre o mapa; recolhe-se numa linha fina.
 »@mountain Terreno no mapa|O botão por baixo do olho abre o relevo da parcela.
 »@mountain Botão Terreno|A partir da caixa do contorno, abre o relevo da parcela.

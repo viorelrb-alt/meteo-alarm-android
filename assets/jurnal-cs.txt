@@ -1,5 +1,7 @@
-Současná verze: v.3.026.01 · 29.12.2026
+Současná verze: v.3.027 · 29.12.2026
 » Stručně, co přináší tato verze:
+»@parcel Tvar pozemku|Karta pozemku ukazuje jeho tvar za textem a malý barevný pruh jako semafor (zelená, žlutá, červená).
+»@flag Ikona místa|U místa se štítkem vybereš jeho ikonu: domov, rodiče, práce, škola, chata, hory, moře, zahrada, srdce, vlajka.
 »@map Karta s mapou|V Pozemcích karta s kresbou pozemku otevře mapu; sbalí se do tenké čáry.
 »@mountain Terén na mapě|Tlačítko pod okem otevře reliéf parcely.
 »@mountain Tlačítko Terén|Z pole obrysu otevře reliéf parcely.

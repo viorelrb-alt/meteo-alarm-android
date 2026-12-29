@@ -1,5 +1,7 @@
-Current version: v.3.026.01 · 29.12.2026
+Current version: v.3.027 · 29.12.2026
 » In short, what this version brings:
+»@parcel Parcel shape|The parcel card shows the parcel's shape behind the text and a small coloured bar like a traffic light (green, yellow, red).
+»@flag Icon for a town|For a labelled town you choose its icon: home, parents, work, school, cabin, mountain, sea, garden, heart, flag.
 »@map Map card|In Parcels, a card with a drawing of a parcel opens the map; it folds into a thin line.
 »@mountain Terrain on the map|The button under the eye opens the parcel’s relief.
 »@mountain Terrain button|From the outline’s box it opens the parcel’s relief.

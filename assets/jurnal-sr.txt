@@ -1,5 +1,7 @@
-Тренутна верзија: v.3.026.01 · 29.12.2026
+Тренутна верзија: v.3.027 · 29.12.2026
 » Укратко, шта доноси ова верзија:
+»@parcel Oblik parcele|Kartica parcele prikazuje njen oblik iza teksta i malu obojenu traku kao semafor (zeleno, žuto, crveno).
+»@flag Ikona mesta|Za mesto sa oznakom biraš ikonu: kuća, roditelji, posao, škola, koliba, planina, more, bašta, srce, zastava.
 »@map Картица мапе|У Парцелама картица са цртежом парцеле отвара мапу; склапа се у танку црту.
 »@mountain Терен на мапи|Дугме испод ока отвара рељеф парцеле.
 »@mountain Дугме Терен|Из оквира обриса отвара рељеф парцеле.

@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, tēmas krāsā, atver abus lodziņus un atskaņo stundas vienu pēc otras: 6 pirms un 6 pēc brīža, kad to nospied (vecākās stundas vispirms lejupielādē no jauna). Pēc viena gājiena tās sakļaujas. Vienādi visās kartēs.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kartes Lauki, meklēšana un zemestrīces arī rāda tavu zilo punktu; ⌖ centrē karti uz tevi, ≡ izvēlas Karti vai Satelītu un laikapstākļu slāni. Ar ieslēgtu slāni leģenda un ▶ darbojas kā laikapstākļu kartē.
 Parcels page	Lapa Lauki
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Lauki atver lauku sarakstu, kā Vietas. Katra kartīte: nosaukums, platība, apakšlauki, kultūru krāsas, temperatūra, smidzināšanas vērtējums un brīdinājums.
 ＋ adds a parcel on the map.	＋ pievieno lauku kartē.
 The map shows all the parcels (see Parcels below).	Karte rāda visus laukus (sk. Lauki zemāk).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Atkritne glabā izdzēstos laukus 15 dienas; sarkanais punkts tos skaita.
@@ -3317,3 +3316,6 @@ Unfold the map card	Atlocīt kartes karti
 The map card	Kartes karte
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Lauka zīmējums atver karti. Pieskaries tās baltajai līnijai vai velc to uz augšu, lai karte salocītos plānā līnijā; pieskaries līnijai, lai to atlocītu. Bez laukiem karte paliek atvērta un sāk tavu pirmo lauku.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Lauki, tad kartes karte vai ＋. Uzliec adatu uz lauka un spied Saglabāt. Tad izvēlies kultūru un sējas datumu.
+Several crops	Vairākas kultūras
+Icon	Ikona
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Lauki atver lauku sarakstu, kā Vietas. Katra kartīte: nosaukums, platība, apakšlauki, kultūras, temperatūra, lauka forma fonā un augšā pa labi maza josla kā luksofors: zaļš smidzini, dzeltens uzmanīgi, sarkans nesmidzini.

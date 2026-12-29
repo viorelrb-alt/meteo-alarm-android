@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, bil-kulur tat-tema, jiftaħ iż-żewġ kaxxi u jdoqq is-sigħat waħda wara l-oħra: 6 qabel u 6 wara l-mument li tagħfsu (is-sigħat qodma jitniżżlu mill-ġdid l-ewwel). Wara dawra waħda jingħalqu. L-istess fuq kull mappa.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Il-mapep Għelieqi, tfittxija u terremoti juru wkoll it-tikka blu tiegħek; ⌖ iċċentra l-mappa fuqek, ≡ jagħżel Mappa jew Satellita u saff tat-temp. B'saff mixgħul, il-leġenda u ▶ jaħdmu bħal fuq il-mappa tat-temp.
 Parcels page	Paġna Għelieqi
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Għelieqi tiftaħ il-lista tal-għelieqi, bħal Lokalitajiet. Kull karta: isem, erja, sub-għelieqi, il-kuluri tal-għelejjel, temperatura, verdett tal-irxix u twissija.
 ＋ adds a parcel on the map.	＋ iżżid għalqa fuq il-mappa.
 The map shows all the parcels (see Parcels below).	Il-mappa turi l-għelieqi kollha (ara Għelieqi hawn taħt).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Il-barmil iżomm l-għelieqi mħassra għal 15-il jum; it-tikka ħamra tgħoddhom.
@@ -3317,3 +3316,6 @@ Unfold the map card	Iftaħ il-karta tal-mappa
 The map card	Il-karta tal-mappa
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Id-disinn ta’ għalqa jiftaħ il-mappa. Applika fuq il-linja bajda jew iġbidha 'l fuq biex il-karta tinġema’ f’linja rqiqa; applika fuq il-linja biex tiftaħha. Mingħajr għelieqi l-karta tibqa’ miftuħa u tibda l-ewwel għalqa tiegħek.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Għelieqi, imbagħad il-karta tal-mappa jew ＋. Poġġi l-labra fuq l-għalqa u agħfas Issejvja. Imbagħad agħżel il-għelejjel u d-data taż-żrigħ.
+Several crops	Diversi għelejjel
+Icon	Ikona
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Għelieqi jiftaħ il-lista tal-għelieqi, bħal Postijiet. Kull karta: isem, erja, sottogħelieqi, l-għelejjel, it-temperatura, il-forma tal-għalqa fl-isfond u fuq lemin xriti żgħira bħal sinjali tat-traffiku: aħdar sprejja, isfar attenzjoni, aħmar tisprejjax.

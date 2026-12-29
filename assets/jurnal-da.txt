@@ -1,5 +1,7 @@
-Nuværende version: v.3.026.01 · 29.12.2026
+Nuværende version: v.3.027 · 29.12.2026
 » Kort fortalt, hvad denne version bringer:
+»@parcel Markens form|Markkortet viser markens form bag teksten og en lille farvet bjælke som et trafiklys (grøn, gul, rød).
+»@flag Ikon til et sted|Til et sted med mærkat vælger du ikonet: hjem, forældre, arbejde, skole, hytte, bjerg, hav, have, hjerte, flag.
 »@map Kortfelt|I Marker åbner et kort med en tegning af en mark kortet; det foldes sammen til en tynd linje.
 »@mountain Terræn på kortet|Knappen under øjet åbner markens relief.
 »@mountain Knappen Terræn|Fra omridsets boks åbner den markens relief.

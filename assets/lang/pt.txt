@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, na cor do tema, abre as duas caixas e reproduz as horas uma a uma: 6 antes e 6 depois do momento em que o premes (as horas antigas são primeiro descarregadas de novo). Após uma passagem recolhem-se. Igual em todos os mapas.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Os mapas Parcelas, pesquisa e sismos também mostram o teu ponto azul; ⌖ centra o mapa em ti, ≡ escolhe Mapa ou Satélite e uma camada meteorológica. Com uma camada ativa, a legenda e ▶ funcionam como no mapa meteorológico.
 Parcels page	Página Parcelas
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Parcelas abre a lista das parcelas, como Localidades. Cada cartão: nome, área, subparcelas, cores das culturas, temperatura, veredicto de pulverização e aviso.
 ＋ adds a parcel on the map.	＋ adiciona uma parcela no mapa.
 The map shows all the parcels (see Parcels below).	O mapa mostra todas as parcelas (ver Parcelas abaixo).
 The bin keeps deleted parcels 15 days; its red dot counts them.	O lixo guarda as parcelas apagadas 15 dias; o ponto vermelho conta-as.
@@ -3317,3 +3316,6 @@ Unfold the map card	Expandir o cartão do mapa
 The map card	O cartão do mapa
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	O desenho de uma parcela abre o mapa. Toca na linha branca ou arrasta-a para cima para recolher o cartão numa linha fina; toca na linha para o expandir. Sem parcelas, o cartão fica aberto e inicia a tua primeira parcela.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcelas, depois o cartão do mapa ou ＋. Põe o alfinete no campo e carrega em Guardar. Depois escolhe a cultura e a data de sementeira.
+Several crops	Várias culturas
+Icon	Ícone
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parcelas abre a lista de parcelas, como Locais. Cada cartão: nome, área, subparcelas, as culturas, a temperatura, a forma da parcela ao fundo e, em cima à direita, uma barra pequena como um semáforo: verde pulveriza, amarelo cuidado, vermelho não pulverizes.

@@ -1,5 +1,7 @@
-Versiunea curentă: v.3.026.01 · 29.12.2026
+Versiunea curentă: v.3.027 · 29.12.2026
 » Pe scurt, ce aduce această versiune:
+»@parcel Forma parcelei|Caseta parcelei arată forma ei în fundal și o bară mică colorată ca un semafor (verde, galben, roșu).
+»@flag Icon pentru localitate|La o localitate cu etichetă alegi iconul ei: casă, părinți, serviciu, școală, cabană, munte, mare, grădină, inimă, steag.
 »@map Cardul hărții|În Parcele, un card cu desenul unei parcele deschide harta; se strânge într-o linie subțire.
 »@mountain Teren pe hartă|Butonul de sub ochi deschide relieful parcelei.
 »@mountain Butonul Terenul|Din caseta conturului deschide relieful parcelei.

@@ -1,5 +1,7 @@
-Pašreizējā versija: v.3.026.01 · 29.12.2026
+Pašreizējā versija: v.3.027 · 29.12.2026
 » Īsumā, ko sniedz šī versija:
+»@parcel Lauka forma|Lauka kartīte rāda lauka formu aiz teksta un mazu krāsainu joslu kā luksoforu (zaļš, dzeltens, sarkans).
+»@flag Vietas ikona|Vietai ar etiķeti izvēlies ikonu: māja, vecāki, darbs, skola, būda, kalns, jūra, dārzs, sirds, karogs.
 »@map Kartes karte|Laukos karte ar lauka zīmējumu atver karti; tā salokās plānā līnijā.
 »@mountain Reljefs kartē|Poga zem acs atver lauka reljefu.
 »@mountain Poga Reljefs|No kontūras lodziņa atver lauka reljefu.

@@ -1,5 +1,7 @@
-Praegune versioon: v.3.026.01 · 29.12.2026
+Praegune versioon: v.3.027 · 29.12.2026
 » Lühidalt, mida see versioon toob:
+»@parcel Põllu kuju|Põllukaart näitab põllu kuju teksti taga ja väikest värvilist riba nagu valgusfoor (roheline, kollane, punane).
+»@flag Koha ikoon|Sildiga kohal valid ikooni: kodu, vanemad, töö, kool, onn, mägi, meri, aed, süda, lipp.
 »@map Kaardikaart|Põldudes avab põllujoonisega kaart kaardi; see voldib end õhukeseks jooneks.
 »@mountain Maastik kaardil|Nupp silma all avab põllu reljeefi.
 »@mountain Nupp Maastik|Avab piirjoone kastist põllu reljeefi.

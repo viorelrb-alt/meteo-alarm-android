@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, у кольорі теми, відкриває обидва поля й програє години одну за одною: 6 до і 6 після моменту натискання (старі години спершу завантажуються знову). Після одного проходу згортаються. Так само на всіх мапах.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Мапи Ділянки, пошуку й землетрусів теж показують твою синю крапку; ⌖ центрує мапу на тобі, ≡ вибирає Мапу або Супутник і шар погоди. З увімкненим шаром легенда й ▶ працюють як на мапі погоди.
 Parcels page	Сторінка Ділянки
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Ділянки відкриває список ділянок, як Пункти. Кожна картка: назва, площа, підділянки, кольори культур, температура, вердикт обприскування й попередження.
 ＋ adds a parcel on the map.	＋ додає ділянку на мапі.
 The map shows all the parcels (see Parcels below).	Мапа показує всі ділянки (див. Ділянки нижче).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Кошик зберігає видалені ділянки 15 днів; червона крапка їх рахує.
@@ -3317,3 +3316,6 @@ Unfold the map card	Розгорнути картку мапи
 The map card	Картка мапи
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Малюнок ділянки відкриває мапу. Торкнись білої лінії або потягни її вгору, щоб згорнути картку в тонку лінію; торкнись лінії, щоб розгорнути. Без ділянок картка лишається відкритою й запускає твою першу ділянку.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Ділянки, потім картка мапи або ＋. Постав позначку на полі й натисни «Зберегти». Потім вибери культуру та дату сівби.
+Several crops	Кілька культур
+Icon	Значок
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Ділянки відкриває список ділянок, як Місця. Кожна картка: назва, площа, підділянки, культури, температура, форма ділянки на тлі та вгорі праворуч маленька смужка як світлофор: зелений — обприскуй, жовтий — обережно, червоний — не обприскуй.

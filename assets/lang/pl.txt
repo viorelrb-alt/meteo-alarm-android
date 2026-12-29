@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, w kolorze motywu, otwiera oba pola i odtwarza godziny jedna po drugiej: 6 przed i 6 po chwili naciśnięcia (starsze godziny są najpierw pobierane ponownie). Po jednym przebiegu zwijają się. Tak samo na każdej mapie.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Mapy Działki, wyszukiwania i trzęsień ziemi też pokazują twoją niebieską kropkę; ⌖ centruje mapę na tobie, ≡ wybiera Mapę lub Satelitę i warstwę pogody. Z włączoną warstwą legenda i ▶ działają jak na mapie pogody.
 Parcels page	Strona Działki
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Działki otwiera listę działek, jak Miejscowości. Każda karta: nazwa, powierzchnia, poddziałki, kolory upraw, temperatura, ocena oprysku i ostrzeżenie.
 ＋ adds a parcel on the map.	＋ dodaje działkę na mapie.
 The map shows all the parcels (see Parcels below).	Mapa pokazuje wszystkie działki (zob. Działki niżej).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Kosz przechowuje usunięte działki 15 dni; czerwona kropka je liczy.
@@ -3317,3 +3316,6 @@ Unfold the map card	Rozwiń kartę mapy
 The map card	Karta mapy
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Rysunek działki otwiera mapę. Dotknij jej białej linii lub przeciągnij ją w górę, by zwinąć kartę do cienkiej linii; dotknij linii, by ją rozwinąć. Bez działek karta zostaje otwarta i rozpoczyna twoją pierwszą działkę.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Działki, potem karta mapy lub ＋. Ustaw pinezkę na polu i naciśnij Zapisz. Potem wybierz uprawę i datę siewu.
+Several crops	Kilka upraw
+Icon	Ikona
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Działki otwiera listę działek, jak Miejscowości. Każda karta: nazwa, powierzchnia, poddziałki, uprawy, temperatura, kształt działki w tle i w prawym górnym rogu mały pasek jak sygnalizator: zielony pryskaj, żółty ostrożnie, czerwony nie pryskaj.

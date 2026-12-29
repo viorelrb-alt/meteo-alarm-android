@@ -1,5 +1,7 @@
-Versione attuale: v.3.026.01 · 29.12.2026
+Versione attuale: v.3.027 · 29.12.2026
 » In breve, cosa porta questa versione:
+»@parcel Forma dell'appezzamento|La scheda mostra la forma dell'appezzamento dietro il testo e una piccola barra colorata come un semaforo (verde, giallo, rosso).
+»@flag Icona del luogo|Per un luogo con etichetta scegli la sua icona: casa, genitori, lavoro, scuola, baita, montagna, mare, giardino, cuore, bandiera.
 »@map Scheda mappa|In Parcelle, una scheda con il disegno di una parcella apre la mappa; si riduce a una linea sottile.
 »@mountain Terreno sulla mappa|Il pulsante sotto l'occhio apre il rilievo della parcella.
 »@mountain Pulsante Terreno|Dal riquadro del contorno apre il rilievo della parcella.

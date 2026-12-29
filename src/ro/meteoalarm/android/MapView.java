@@ -530,6 +530,9 @@ final class MapView extends View {
 	/** v3.013: more room taken at the right and at the bottom (the legend, the "Coordinates" button). */
 	float extraRight, extraBottom;
 
+	/** v3.027: where the last touch began (the screen's x), to place a card at the nearest edge. */
+	float lastDownX = -1;
+
 	/** v1.520: the same with the free room starting at LEFT and TOP (a bubble over the map). */
 	void focusIn(long id, float left, float top) {
 		top = Math.max(top, 0);
@@ -999,7 +1002,10 @@ final class MapView extends View {
 		int am = e.getActionMasked();
 		if (splitPoly != null && splitTouch(e, am)) return true;
 		if (splitPoly != null && drawTouch(e, am)) return true;
-		if (am == MotionEvent.ACTION_DOWN) plusDown = plusAt(e.getX(), e.getY());
+		if (am == MotionEvent.ACTION_DOWN) {
+			lastDownX = e.getRawX();
+			plusDown = plusAt(e.getX(), e.getY());
+		}
 		if (plusDown >= 0) {
 			if (am == MotionEvent.ACTION_UP) {
 				int k = plusDown;

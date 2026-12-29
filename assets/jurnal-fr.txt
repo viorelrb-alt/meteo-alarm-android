@@ -1,5 +1,7 @@
-Version actuelle : v.3.026.01 · 29.12.2026
+Version actuelle : v.3.027 · 29.12.2026
 » En bref, ce qu’apporte cette version :
+»@parcel Forme de la parcelle|La carte de la parcelle montre sa forme derrière le texte et une petite barre colorée comme un feu (vert, jaune, rouge).
+»@flag Icône du lieu|Pour un lieu avec étiquette, tu choisis son icône : maison, parents, travail, école, cabane, montagne, mer, jardin, cœur, drapeau.
 »@map Carte du plan|Dans Parcelles, une carte avec le dessin d’une parcelle ouvre la carte ; elle se replie en une ligne fine.
 »@mountain Terrain sur la carte|Le bouton sous l'œil ouvre le relief de la parcelle.
 »@mountain Bouton Terrain|Depuis le cadre du contour, ouvre le relief de la parcelle.
