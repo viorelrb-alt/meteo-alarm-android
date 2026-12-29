@@ -517,6 +517,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		noDetails();
 		note.setVisibility(GONE);
 		onNote = null;
+		sizeUp(false);
 		sizeBar(false);
 		cancelable = closeLabel != null;
 		closeX.setContentDescription(closeLabel);
@@ -681,7 +682,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	private float need(int sp, boolean leftToo) {
 		float need = 0;
 		for (Button b : new Button[] { left, size, secondary, primary }) {
-			if (b.getVisibility() != VISIBLE || b == left && !leftToo) continue;
+			if (b.getVisibility() != VISIBLE || b == left && !leftToo || b == size && b.getParent() != row) continue;
 			LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) b.getLayoutParams();
 			need += lp.leftMargin + lp.rightMargin + (b == size ? width13("Aa", sp) + 20 * dp : width13(b.getText().toString(), sp) + (sp >= 13 ? 22 : 20) * dp);
 		}
@@ -693,6 +694,24 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 	protected void onMeasure(int ws, int hs) {
 		placeMore(MeasureSpec.getSize(ws));
 		super.onMeasure(ws, hs);
+	}
+
+	/** v3.029.01 (Viorel): in About › What's new "Aa" sits at the top, opposite the title, so the two buttons below fit on one line. */
+	private void sizeUp(boolean up) {
+		if (size.getParent() == (up ? head : row)) return;
+		((android.view.ViewGroup) size.getParent()).removeView(size);
+		LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, up ? (int) (40 * dp) : LayoutParams.WRAP_CONTENT);
+		p.leftMargin = (int) ((up ? 10 : 6) * dp);
+		p.rightMargin = up ? 0 : (int) (8 * dp);
+		if (up) {
+			size.setTextSize(16);
+			size.setMinHeight(0);
+			size.setMinimumHeight(0);
+			head.addView(size, head.indexOfChild(closeX), p);
+		} else {
+			size.setMinHeight((int) (44 * dp));
+			row.addView(size, row.indexOfChild(secondary), p);
+		}
 	}
 
 	/** v3.029: the version before the last update, for the short text of "Ce e nou". */
@@ -710,6 +729,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		rich.setVisibility(GONE);
 		side = null;
 		noDetails();
+		sizeUp(false);
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();
 	}
@@ -721,6 +741,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		title.setText(t);
 		newsIntro = null;
 		fullNews = false;
+		sizeUp(true);
 		buildNews(log, icons, sized ? TextSize.get(getContext()) : 1);
 		scroll.scrollTo(0, 0);
 		scroll.requestLayout();

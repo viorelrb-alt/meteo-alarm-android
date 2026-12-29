@@ -151,6 +151,13 @@ public class NewsShotTest {
 		settle(8);
 	}
 
+	/** v3.029.01: "Aa" at the top, and "About" and "Details" side by side below. */
+	private void oneRow(String n) throws Exception {
+		Object sheet = get(a, "sheet");
+		if (button("Aa") == null || button("Aa").getParent() != get(sheet, "head")) fail(n + " Aa is not at the top");
+		if (((View) get(sheet, "row2")).getVisibility() == View.VISIBLE) fail(n + " the buttons are on two lines");
+	}
+
 	/** Opens "Details", checks it, turns the screen and back, closes it again. */
 	private void toggle(String n, String mustFull) throws Exception {
 		String d = ro.meteoalarm.android.core.Tr.t("Details", "Detalii"), hd = ro.meteoalarm.android.core.Tr.t("Hide details", "Ascunde detaliile");
@@ -187,8 +194,8 @@ public class NewsShotTest {
 		m.invoke(am, System.getProperty("apk"));
 		dark = Boolean.getBoolean("dark");
 		android.content.pm.PackageInfo pi = Shadows.shadowOf(RuntimeEnvironment.getApplication().getPackageManager()).getInternalMutablePackageInfo(RuntimeEnvironment.getApplication().getPackageName());
-		pi.versionName = "3.029";
-		pi.versionCode = 284;
+		pi.versionName = "3.029.01";
+		pi.versionCode = 285;
 		BottomSheet.probe = true;
 		for (String size : System.getProperty("sizes", "a54").split(",")) for (int land = 0; land < 2; land++) {
 			int dw = size.equals("small") ? 320 : size.equals("tablet") ? 800 : 384, dh = size.equals("small") ? 568 : size.equals("tablet") ? 1280 : 832;
@@ -230,9 +237,16 @@ public class NewsShotTest {
 			button(ro.meteoalarm.android.core.Tr.t("What's new", "Ce e nou")).performClick();
 			settle(8);
 			toggle("about", fullOnly);
+			oneRow("about-short");
+			button(ro.meteoalarm.android.core.Tr.t("Details", "Detalii")).performClick();
+			settle(8);
+			oneRow("about-full");
+			button(ro.meteoalarm.android.core.Tr.t("Hide details", "Ascunde detaliile")).performClick();
+			settle(8);
 			button(ro.meteoalarm.android.core.Tr.t("About", "Despre")).performClick();
 			settle(6);
 			if (button(ro.meteoalarm.android.core.Tr.t("Details", "Detalii")) != null) fail("Details stays in About");
+			if (button("Aa") == null || button("Aa").getParent() != get(get(a, "sheet"), "row")) fail("Aa is not back at the bottom in About");
 			call(get(a, "sheet"), "cancel", new Class<?>[0]);
 			settle(6);
 

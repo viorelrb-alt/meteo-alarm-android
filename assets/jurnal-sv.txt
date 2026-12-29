@@ -7,6 +7,7 @@ Nuvarande version: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.029.01 Förbättringar av gränssnittet
 »* 3.029 Förbättringar av gränssnittet
 »* 3.028.02 Rättningar och stabilare drift
 »@info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.

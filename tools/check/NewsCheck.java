@@ -2,7 +2,7 @@ import ro.meteoalarm.android.core.News;
 import ro.meteoalarm.android.core.Release;
 import java.nio.file.*;
 
-/** v3.029: what apps before and after v3.029 take from dist/notes-v3.029.md, and the short text from the change log. */
+/** v3.029.01: what apps before and after v3.029 take from dist/notes-v3.029.01.md, and the short text from the change log. */
 public class NewsCheck {
 	static int bad;
 
@@ -14,7 +14,7 @@ public class NewsCheck {
 	}
 
 	public static void main(String[] args) throws Exception {
-		String notes = new String(Files.readAllBytes(Paths.get("dist/notes-v3.029.md")), "UTF-8");
+		String notes = new String(Files.readAllBytes(Paths.get("dist/notes-v3.029.01.md")), "UTF-8");
 		for (boolean ro : new boolean[] { true, false }) {
 			String s = Release.summary(notes, ro);
 			System.out.println("--- old app, " + (ro ? "ro" : "en") + ":\n" + s);
@@ -23,18 +23,22 @@ public class NewsCheck {
 		}
 		ok(News.fromNotes(notes, "Deutsch", "3.028.02").features.get(0).startsWith("Neues in Kürze"), "German");
 		ok(News.fromNotes(notes, "English (US)", "3.028.02").features.get(0).startsWith("News in short"), "fallback to English");
-		ok(News.fromNotes(notes, "Română", "3.029") == null, "nothing newer than 3.029");
-		String two = notes.replace("#### v3.029\n", "#### v3.030\n+ A\n* ui\n* fix\n- a\n#### v3.029\n");
+		News.Notes one = News.fromNotes(notes, "Română", "3.029");
+		ok(one.features.isEmpty() && one.improvements.size() == 1 && one.all.size() == 1, "from 3.029 only the interface line");
+		ok(News.fromNotes(notes, "Română", "3.029.01") == null, "nothing newer than 3.029.01");
+		String two = notes.replace("#### v3.029.01\n", "#### v3.030\n+ A\n* ui\n* fix\n- a\n#### v3.029.01\n");
 		News.Notes n = News.fromNotes(two, "Română", "3.028.02");
-		ok(n.features.size() == 2 && n.improvements.size() == 2 && n.all.size() == 2, "two versions, a generic line once: " + n.improvements);
-		ok(News.fromNotes(two, "Română", "3.029").features.size() == 1, "only what is newer");
+		ok(n.features.size() == 2 && n.improvements.size() == 2 && n.all.size() == 3, "two versions, a generic line once: " + n.improvements);
+		ok(News.fromNotes(two, "Română", "3.029.01").features.size() == 1, "only what is newer");
 		String[] log = Files.readAllLines(Paths.get("assets/jurnal-ro.txt")).toArray(new String[0]);
-		for (String from : new String[] { "", "2.200", "3.027", "3.028.02", "3.029" }) {
+		for (String from : new String[] { "", "2.200", "3.027", "3.028.02" }) {
 			News.Short b = News.shortText(log, from);
 			System.out.println("--- from " + from + ": " + b.features + " " + b.improvements);
 			ok(b.features.size() >= 1 && b.features.size() <= 3, "1 to 3 functions from " + from);
 		}
 		ok(News.shortText(log, "3.028.02").features.size() == 1, "from 3.028.02 one function");
+		News.Short last = News.shortText(log, "3.029");
+		ok(last.features.isEmpty() && last.improvements.size() == 1, "from 3.029 only the interface line");
 		System.out.println(bad == 0 ? "OK NewsCheck" : bad + " FAIL");
 		System.exit(bad == 0 ? 0 : 1);
 	}

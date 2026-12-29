@@ -7,6 +7,7 @@ Aktuelle Version: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
 »+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
 »+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.029.01 Verbesserungen der Oberfläche
 »* 3.029 Verbesserungen der Oberfläche
 »* 3.028.02 Korrekturen und stabilerer Betrieb
 »@info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
