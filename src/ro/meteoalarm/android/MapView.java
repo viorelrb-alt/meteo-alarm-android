@@ -534,11 +534,26 @@ final class MapView extends View {
 	float lastDownX = -1;
 
 	/** v1.520: the same with the free room starting at LEFT and TOP (a bubble over the map). */
-	void focusIn(long id, float left, float top) {
-		top = Math.max(top, 0);
+	/** v3.028: the room kept above the parcel for the pin's name (dp); sideways the name is on the card, so less. */
+	float bubbleRoom = 110;
+
+	/** v3.028 (Viorel 29.12): a focus asked before the map has its size waits for it (else the first view stayed on all the parcels). */
+	private Runnable focusLater;
+
+	void focusIn(final long id, final float left, float top0) {
+		final float top = Math.max(top0, 0);
 		Pin f = null;
 		if (pins != null) for (Pin p : pins) if (p.id == id) f = p;
-		if (f == null || getWidth() == 0) return;
+		if (f == null) return;
+		if (getWidth() == 0 || getHeight() == 0) {
+			focusLater = new Runnable() {
+				public void run() {
+					focusIn(id, left, top);
+				}
+			};
+			return;
+		}
+		focusLater = null;
 		focusId = id;
 		touched = true;
 		double la0 = f.lat, la1 = f.lat, lo0 = f.lon, lo1 = f.lon;
@@ -551,7 +566,7 @@ final class MapView extends View {
 		// The free part of the screen: under the top sheet, left of / above the cards; the pin
 		// and its bubble need about 80 dp above the parcel.
 		float rp = rightPad + extraRight, bp = bottomPad + extraBottom;
-		float fw = getWidth() - left - rp - 80 * dp, fh = getHeight() - top - bp - 110 * dp;
+		float fw = getWidth() - left - rp - 80 * dp, fh = getHeight() - top - bp - bubbleRoom * dp;
 		fw = Math.max(fw, 60 * dp);
 		fh = Math.max(fh, 60 * dp);
 		double z = 18;
@@ -564,7 +579,7 @@ final class MapView extends View {
 		double bx = (wx(lo0, world) + wx(lo1, world)) / 2, by = (wy(la0, world) + wy(la1, world)) / 2;
 		// Where the parcel's middle should stand on the screen (the free part's middle, a bit
 		// lower for the pin), and so the map's middle.
-		float sx = left + (getWidth() - left - rp) / 2f, sy = top + (getHeight() - top - bp) / 2f + 35 * dp;
+		float sx = left + (getWidth() - left - rp) / 2f, sy = top + (getHeight() - top - bp) / 2f + (bubbleRoom - 40) / 2f * dp;
 		double cx = bx - (sx - getWidth() / 2.0), cy = by - (sy - getHeight() / 2.0);
 		cy = Math.max(0, Math.min(world, cy));
 		lon = lonOf(((cx % world) + world) % world, world);
@@ -1318,6 +1333,11 @@ final class MapView extends View {
 	@Override
 	protected void onSizeChanged(int w, int h, int ow, int oh) {
 		super.onSizeChanged(w, h, ow, oh);
+		if (w > 0 && h > 0 && focusLater != null) {
+			final Runnable fl = focusLater;
+			focusLater = null;
+			post(fl);
+		}
 		if (w > 0 && h > 0 && fitLater != null) {
 			final Runnable f = fitLater;
 			fitLater = null;

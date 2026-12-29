@@ -1,5 +1,6 @@
-Geçerli sürüm: v.3.027 · 29.12.2026
+Geçerli sürüm: v.3.028 · 29.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»@map Harita son parselde|Harita son açtığın parselde, yoksa bulunduğun yerde açılır. Parsel kartları yerlerin kartlarıyla aynı yüksekliktedir.
 »@parcel Parsel şekli|Parsel kartı, parselin şeklini yazının arkasında ve trafik ışığı gibi küçük renkli bir çubuk (yeşil, sarı, kırmızı) gösterir.
 »@flag Yer simgesi|Etiketli bir yer için simgesini seçersin: ev, ebeveynler, iş, okul, kulübe, dağ, deniz, bahçe, kalp, bayrak.
 »@map Harita kartı|Parsellerde bir parsel çizimli kart haritayı açar; ince bir çizgiye katlanır.

@@ -299,7 +299,7 @@ public final class FarmActivity extends Activity {
 			// v3.010 (Fermier 3.0, faza 1): the card of the examples, first
 			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
 					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți."), "f3card"));
-			if (!plist.selecting()) l.add(step(Tr.t("The map card", "Cardul hărții"), Tr.t("The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.", "Desenul unei parcele deschide harta. Atinge linia albă sau trage-o în sus ca să strângi cardul într-o linie subțire; atinge linia ca să-l desfaci. Fără nicio parcelă, cardul rămâne deschis și pornește prima ta parcelă."), "mapcard"));
+			if (!plist.selecting()) l.add(step(Tr.t("The map card", "Cardul hărții"), Tr.t("The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.", "Desenul unei parcele deschide harta. Atinge linia albă sau trage-o în sus ca să strângi cardul într-o linie subțire; atinge linia ca să-l desfaci. Fără nicio parcelă, cardul rămâne deschis și pornește prima ta parcelă.") + " " + Tr.t("The map opens on the parcel you opened last, or where you are.", "Harta se deschide pe parcela deschisă ultima dată sau pe locul unde ești."), "mapcard"));
 			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
 			if (!plist.selecting()) {
 				l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."), "plus"));
@@ -593,21 +593,19 @@ public final class FarmActivity extends Activity {
 
 			public void map() {
 				Log.i(FarmActivity.this, "FERMIER", "lista parcelelor: harta");
+				// v3.028 (Viorel 29.12): the map opens at once on the parcel opened last, as large as it fits, its card closed;
+				// none opened (or deleted): at the highest zoom where the phone is (the compass's way), else its last known place, else the town
+				entryPrepare();
 				showList();
 				centerMe = false;
-				// v3.027 (Viorel 29.12): the map opens on the first parcel, as large as it fits, its card closed, with the ground's elements on
 				final List<Parcels.Parcel> firstOnes = Parcels.sorted(FarmActivity.this);
 				if (!firstOnes.isEmpty() && listMap != null) {
 					listOpen = -1;
-					listPick = firstOnes.get(0).id;
 					TerrainLayer.set(FarmActivity.this, true);
 					terrainRefresh();
+					if (entryParcel >= 0) listPick = entryParcel;
 					cardStrip();
-					listMap.post(new Runnable() {
-						public void run() {
-							if (listMap != null && listOpen < 0) focusParcel(firstOnes.get(0).id);
-						}
-					});
+					if (entryParcel >= 0) focusParcel(entryParcel);
 				}
 				locate();
 			}
@@ -1407,8 +1405,12 @@ public final class FarmActivity extends Activity {
 			helpBack();
 		} else if (stats != null) k = stats.dropTour();
 		// The list and the edit list change their layout with the phone's position (v2.80).
-		if (screen.equals("list")) showList();
-		else if (screen.equals("plist") && plist != null) plist.show(); // v2.290: the Parcels page changes its columns
+		if (screen.equals("list")) {
+			showList();
+			// v3.028: the parcel on the map stays centred in the free room of the turned screen
+			long rf = listOpen >= 0 ? listOpen : lastFocus;
+			if (rf >= 0 && listMap != null && Parcels.get(this, rf) != null) focusParcel(rf);
+		} else if (screen.equals("plist") && plist != null) plist.show(); // v2.290: the Parcels page changes its columns
 		else if (screen.equals("edit")) showEditList();
 		// v3.11: the square boxes and the tables take the new width.
 		else if (screen.equals("parcel")) showParcel(curId);
@@ -1642,6 +1644,10 @@ public final class FarmActivity extends Activity {
 	/** v3.013 (Viorel 27.12): the Parcels map's scale at the top right, the Terrain legend under it, "Coordinates" above the cards. */
 	private ScaleBar listScale;
 	private TerrainLegend listLegend;
+	/** v3.028 (Viorel 29.12): the parcel opened last, kept for the map's entry; the one the map is centred on now. */
+	private static final String LAST_PARCEL = "farm_last_parcel";
+	private long lastFocus = -1;
+
 	/** v3.021: the parcel whose card is open on the map, and the last one chosen (-1: none). */
 	private long listOpen = -1, listPick = -1;
 	/** v3.021: the Terrain legend unfolded (it starts as the coloured line only). */
@@ -1683,6 +1689,39 @@ public final class FarmActivity extends Activity {
 	}
 
 	/** The map on parcel ID, in the room the scale, the legend and the cards leave. */
+	/** v3.028: how the map was entered: 1 on a parcel, 2 on the phone's place, 0 not from the Parcels page. */
+	private int entryMode;
+	private boolean entryOnce;
+	private long entryParcel = -1;
+	private double entryLa = Double.NaN, entryLo = Double.NaN;
+
+	private void entryPrepare() {
+		entryMode = 0;
+		entryParcel = -1;
+		entryLa = entryLo = Double.NaN;
+		entryOnce = true;
+		List<Parcels.Parcel> all = Parcels.sorted(this);
+		if (all.isEmpty()) return;
+		long last = Fetcher.prefs(this).getLong(LAST_PARCEL, -1);
+		if (all.size() == 1) last = all.get(0).id; // the only parcel is always the one on the screen
+		if (last >= 0 && Parcels.get(this, last) != null) {
+			entryMode = 1;
+			entryParcel = last;
+			return;
+		}
+		entryMode = 2;
+		lastFocus = -1;
+		Location b = Locator.lastKnown(this);
+		if (b != null) {
+			entryLa = b.getLatitude();
+			entryLo = b.getLongitude();
+		} else {
+			Cities.City c = Cities.City.fromKey(Fetcher.prefs(this).getString("city", ""));
+			entryLa = c != null ? c.lat : 44.2058;
+			entryLo = c != null ? c.lon : 27.3306;
+		}
+	}
+
 	private void focusParcel(long id) {
 		MapView m = listMap;
 		if (m == null) return;
@@ -1690,7 +1729,10 @@ public final class FarmActivity extends Activity {
 		float top = scaleTop() + (land() || listScale == null ? 0 : listScale.barHeight() + (ground ? px(34) : 0)) - px(40);
 		// Never so little room that the map zooms far out: then the parcel may reach under the legend.
 		m.extraRight = land() ? px(40) : 0;
-		m.extraBottom = land() ? px(48) : px(30);
+		m.extraBottom = land() ? 0 : px(30); // v3.028: sideways the row of names is already in the map's bottom room
+		m.bubbleRoom = land() ? 30 : 110;
+		if (land()) top += px(16); // the pin's name stays under the top buttons
+		lastFocus = id;
 		// v3.027 (Viorel 29.12): sideways, with a card open at one edge the parcel is centred in the free room at the other side
 		float left = 0;
 		if (land() && listOpen >= 0 && Parcels.all(this).size() > 1) {
@@ -1718,14 +1760,27 @@ public final class FarmActivity extends Activity {
 		return x;
 	}
 
+	/** v3.028: where the last finger came down (the screen's x), read before any view, so it is right on every phone. */
+	private float lastTouchX = -1;
+
+	@Override
+	public boolean dispatchTouchEvent(android.view.MotionEvent e) {
+		if (e.getActionMasked() == android.view.MotionEvent.ACTION_DOWN) lastTouchX = e.getRawX();
+		return super.dispatchTouchEvent(e);
+	}
+
 	private void openCard(long id, float touchX) {
 		int w = getResources().getDisplayMetrics().widthPixels;
+		if (lastTouchX >= 0) touchX = lastTouchX;
+		lastTouchX = -1;
 		if (touchX >= 0 && land()) cardLeft = touchX < w / 2f;
 		openCard(id);
 	}
 
 	private void openCard(long id) {
 		listOpen = listPick = id;
+		Fetcher.prefs(this).edit().putLong(LAST_PARCEL, id).apply(); // v3.028: the map opens on it next time
+		lastFocus = id;
 		legendOpen = false;
 		cardStrip();
 		listScalePlace();
@@ -2304,7 +2359,17 @@ public final class FarmActivity extends Activity {
 				closeCards();
 			}
 		});
-		if (!Double.isNaN(listLat)) {
+		final boolean entering = entryOnce;
+		entryOnce = false;
+		if (!entering) entryMode = 0;
+		Parcels.Parcel ep = entering && entryMode == 1 ? Parcels.get(this, entryParcel) : null;
+		if (ep != null) {
+			m.setZoom(17);
+			m.center(ep.lat, ep.lon);
+		} else if (entering && entryMode == 2 && !Double.isNaN(entryLa)) {
+			m.setZoom(18);
+			m.center(entryLa, entryLo);
+		} else if (!Double.isNaN(listLat)) {
 			m.setZoom(listZoom);
 			m.center(listLat, listLon);
 		} else if (all.isEmpty()) {
@@ -4303,7 +4368,7 @@ public final class FarmActivity extends Activity {
 			meLa = best.getLatitude();
 			meLo = best.getLongitude();
 			map.setMe(meLa, meLo);
-			if (map == listMap && !map.touched() && !centerMe) map.fitPins();
+			if (map == listMap && !map.touched() && !centerMe && entryMode == 0) map.fitPins();
 		}
 		List<String> on = lm.getProviders(true);
 		String prov = on.contains(LocationManager.GPS_PROVIDER) ? LocationManager.GPS_PROVIDER
@@ -4371,7 +4436,12 @@ public final class FarmActivity extends Activity {
 				// v2.91: the GPS button takes the map there; when the Parcels page opens, the
 				// map only makes room for the blue dot next to the parcels (if not moved yet).
 				if (go) map.center(l.getLatitude(), l.getLongitude());
-				else if (map == listMap && !map.touched() && newBox == null) map.fitPins();
+				else if (entryMode == 2 && map == listMap && !map.touched() && newBox == null) {
+					// v3.028: the map entered on the phone's place goes to the new position at the highest zoom
+					map.setZoom(18);
+					map.center(l.getLatitude(), l.getLongitude());
+					if (!late) entryMode = 0;
+				} else if (entryMode == 0 && map == listMap && !map.touched() && newBox == null) map.fitPins();
 			} else if (l == null && go) toast(Tr.t("The position was not found.", "Poziția nu a fost găsită."));
 			return;
 		}

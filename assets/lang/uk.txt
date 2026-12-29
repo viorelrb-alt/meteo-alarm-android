@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Кілька культур
 Icon	Значок
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Ділянки відкриває список ділянок, як Місця. Кожна картка: назва, площа, підділянки, культури, температура, форма ділянки на тлі та вгорі праворуч маленька смужка як світлофор: зелений — обприскуй, жовтий — обережно, червоний — не обприскуй.
+The map opens on the parcel you opened last, or where you are.	Карта відкривається на останній відкритій ділянці або там, де ти.

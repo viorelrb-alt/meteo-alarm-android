@@ -1,5 +1,6 @@
-Obecna wersja: v.3.027 · 29.12.2026
+Obecna wersja: v.3.028 · 29.12.2026
 » W skrócie, co przynosi ta wersja:
+»@map Mapa na ostatniej działce|Mapa otwiera się na ostatnio otwartej działce albo, jeśli nie ma takiej, tam, gdzie jesteś. Karty działek mają taką samą wysokość jak karty miejscowości.
 »@parcel Kształt działki|Karta działki pokazuje jej kształt za tekstem i mały kolorowy pasek jak sygnalizator (zielony, żółty, czerwony).
 »@flag Ikona miejscowości|Dla miejscowości z etykietą wybierasz ikonę: dom, rodzice, praca, szkoła, chata, góry, morze, ogród, serce, flaga.
 »@map Karta mapy|W Działkach karta z rysunkiem działki otwiera mapę; zwija się do cienkiej linii.

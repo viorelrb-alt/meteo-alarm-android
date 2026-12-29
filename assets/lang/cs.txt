@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Více plodin
 Icon	Ikona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Pozemky otevře seznam pozemků, jako Místa. Každá karta: název, výměra, podpozemky, plodiny, teplota, tvar pozemku vzadu a vpravo nahoře malý pruh jako semafor: zelená stříkej, žlutá opatrně, červená nestříkej.
+The map opens on the parcel you opened last, or where you are.	Mapa se otevře na naposledy otevřeném pozemku, nebo tam, kde jsi.

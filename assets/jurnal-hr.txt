@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.027 · 29.12.2026
+Trenutačna verzija: v.3.028 · 29.12.2026
 » Ukratko, što donosi ova verzija:
+»@map Karta na zadnjoj parceli|Karta se otvara na posljednje otvorenoj parceli ili, ako je nema, tamo gdje si. Kartice parcela jednako su visoke kao kartice mjesta.
 »@parcel Oblik parcele|Kartica parcele prikazuje njezin oblik iza teksta i malu obojenu traku kao semafor (zeleno, žuto, crveno).
 »@flag Ikona mjesta|Za mjesto s oznakom biraš ikonu: dom, roditelji, posao, škola, koliba, planina, more, vrt, srce, zastava.
 »@map Kartica karte|U Parcelama kartica s crtežom parcele otvara kartu; sklapa se u tanku crtu.

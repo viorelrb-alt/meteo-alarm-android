@@ -1,5 +1,6 @@
-Nuvarande version: v.3.027 · 29.12.2026
+Nuvarande version: v.3.028 · 29.12.2026
 » Kort sagt, vad den här versionen ger:
+»@map Karta på senaste fältet|Kartan öppnas på det fält du öppnade senast eller, om inget, där du är. Fältkorten är lika höga som ortskorten.
 »@parcel Skiftets form|Skiftkortet visar skiftets form bakom texten och ett litet färgat streck som ett trafikljus (grönt, gult, rött).
 »@flag Ikon för en plats|För en plats med etikett väljer du ikonen: hem, föräldrar, jobb, skola, stuga, berg, hav, trädgård, hjärta, flagga.
 »@map Kartkort|I Skiften öppnar ett kort med en teckning av ett skifte kartan; det fälls ihop till en tunn linje.

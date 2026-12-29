@@ -1,5 +1,6 @@
-Dabartinė versija: v.3.027 · 29.12.2026
+Dabartinė versija: v.3.028 · 29.12.2026
 » Trumpai, ką atneša ši versija:
+»@map Žemėlapis paskutiniame sklype|Žemėlapis atsidaro paskutiniame atidarytame sklype arba, jei tokio nėra, ten, kur esi. Sklypų kortelės tokio paties aukščio kaip vietų.
 »@parcel Sklypo forma|Sklypo kortelė rodo sklypo formą už teksto ir mažą spalvotą juostą kaip šviesoforą (žalia, geltona, raudona).
 »@flag Vietovės piktograma|Vietovei su etikete pasirenki piktogramą: namai, tėvai, darbas, mokykla, trobelė, kalnas, jūra, sodas, širdis, vėliava.
 »@map Žemėlapio kortelė|Languose kortelė su lauko piešiniu atidaro žemėlapį; ji susilanksto į ploną liniją.

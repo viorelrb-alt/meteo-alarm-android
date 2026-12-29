@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Kilka upraw
 Icon	Ikona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Działki otwiera listę działek, jak Miejscowości. Każda karta: nazwa, powierzchnia, poddziałki, uprawy, temperatura, kształt działki w tle i w prawym górnym rogu mały pasek jak sygnalizator: zielony pryskaj, żółty ostrożnie, czerwony nie pryskaj.
+The map opens on the parcel you opened last, or where you are.	Mapa otwiera się na ostatnio otwartej działce albo tam, gdzie jesteś.

@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Flere afgrøder
 Icon	Ikon
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Marker åbner listen over marker, som Steder. Hvert kort: navn, areal, delmarker, afgrøderne, temperaturen, markens form bagved og øverst til højre en lille bjælke som et trafiklys: grøn sprøjt, gul pas på, rød sprøjt ikke.
+The map opens on the parcel you opened last, or where you are.	Kortet åbner på den mark, du åbnede sidst, eller dér hvor du er.

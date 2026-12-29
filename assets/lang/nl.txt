@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Meerdere gewassen
 Icon	Pictogram
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Percelen opent de lijst met percelen, zoals Plaatsen. Elke kaart: naam, oppervlakte, deelpercelen, de gewassen, de temperatuur, de vorm van het perceel op de achtergrond en rechtsboven een kleine balk als een stoplicht: groen spuiten, geel opletten, rood niet spuiten.
+The map opens on the parcel you opened last, or where you are.	De kaart opent op het laatst geopende perceel of waar je bent.

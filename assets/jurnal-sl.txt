@@ -1,5 +1,6 @@
-Trenutna različica: v.3.027 · 29.12.2026
+Trenutna različica: v.3.028 · 29.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@map Zemljevid na zadnji parceli|Zemljevid se odpre na nazadnje odprti parceli ali, če je ni, tam, kjer si. Kartice parcel so enako visoke kot kartice krajev.
 »@parcel Oblika parcele|Kartica parcele prikazuje njeno obliko za besedilom in majhen barvni trak kot semafor (zeleno, rumeno, rdeče).
 »@flag Ikona kraja|Za kraj z oznako izbereš ikono: dom, starši, služba, šola, koča, gora, morje, vrt, srce, zastava.
 »@map Kartica zemljevida|V Parcelah kartica z risbo parcele odpre zemljevid; strne se v tanko črto.
