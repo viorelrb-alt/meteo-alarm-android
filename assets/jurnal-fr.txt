@@ -1,4 +1,4 @@
-Version actuelle : v.3.029 · 30.12.2026
+Version actuelle : v.3.029.01 · 30.12.2026
 » En bref, ce qu’apporte cette version :
 »+ 3.020 @f3 Fermier 3.0|Notez traitement, semis et récolte en quelques touches.
 »+ 2.334 @houses Toute l’Europe et les USA|Ajoutez des villes d’Europe et des USA, avec des cartes hors ligne.
@@ -7,6 +7,7 @@ Version actuelle : v.3.029 · 30.12.2026
 »+ 3.012 @mountain Relief de la parcelle|Voyez où l’eau peut s’accumuler et la pente.
 »+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
 »+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+»* 3.029.01 Améliorations de l’interface
 »* 3.029 Améliorations de l’interface
 »* 3.028.02 Corrections et fonctionnement plus stable
 »@info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».

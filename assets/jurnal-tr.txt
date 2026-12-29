@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.029 · 30.12.2026
+Geçerli sürüm: v.3.029.01 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
 »+ 2.334 @houses Tüm Avrupa ve ABD|Avrupa ve ABD’den yerler ekleyin; haritalar internetsiz çalışır.
@@ -7,6 +7,7 @@ Geçerli sürüm: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Parselin arazi yapısı|Suyun nerede birikebileceğini ve eğimi görün.
 »+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
 »+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+»* 3.029.01 Arayüz iyileştirmeleri
 »* 3.029 Arayüz iyileştirmeleri
 »* 3.028.02 Düzeltmeler ve daha kararlı çalışma
 »@info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.

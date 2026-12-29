@@ -1,4 +1,4 @@
-Versione attuale: v.3.029 · 30.12.2026
+Versione attuale: v.3.029.01 · 30.12.2026
 » In breve, cosa porta questa versione:
 »+ 3.020 @f3 Agricoltore 3.0|Annota trattamenti, semina e raccolto in pochi tocchi.
 »+ 2.334 @houses Tutta l’Europa e gli USA|Aggiungi località in Europa e negli USA, con mappe che funzionano offline.
@@ -7,6 +7,7 @@ Versione attuale: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Rilievo dell’appezzamento|Vedi dove può raccogliersi l’acqua e quanta pendenza c’è.
 »+ 3.027 @flag Icona per una località|Riconosci a colpo d’occhio casa, lavoro o baita.
 »+ 3.029 @info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
+»* 3.029.01 Miglioramenti dell’interfaccia
 »* 3.029 Miglioramenti dell’interfaccia
 »* 3.028.02 Correzioni e funzionamento più stabile
 »@info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».

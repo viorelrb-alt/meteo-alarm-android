@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.029 · 30.12.2026
+Nykyinen versio: v.3.029.01 · 30.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »+ 3.020 @f3 Viljelijä 3.0|Kirjaa ruiskutus, kylvö ja sato muutamalla napautuksella.
 »+ 2.334 @houses Koko Eurooppa ja USA|Lisää paikkakuntia Euroopasta ja USA:sta, kartat toimivat ilman nettiä.
@@ -7,6 +7,7 @@ Nykyinen versio: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Lohkon maasto|Näet, minne vesi voi kertyä ja kuinka jyrkkä rinne on.
 »+ 3.027 @flag Paikkakunnan kuvake|Tunnistat kodin, työn tai mökin yhdellä silmäyksellä.
 »+ 3.029 @info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
+»* 3.029.01 Käyttöliittymän parannuksia
 »* 3.029 Käyttöliittymän parannuksia
 »* 3.028.02 Korjauksia ja vakaampi toiminta
 »@info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.

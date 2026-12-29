@@ -1,4 +1,4 @@
-Trenutna različica: v.3.029 · 30.12.2026
+Trenutna različica: v.3.029.01 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
 »+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
 »+ 2.334 @houses Vsa Evropa in ZDA|Dodajte kraje v Evropi in ZDA, z zemljevidi, ki delujejo brez interneta.
@@ -7,6 +7,7 @@ Trenutna različica: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Relief parcele|Vidite, kje se lahko nabira voda in kakšen je naklon.
 »+ 3.027 @flag Ikona za kraj|Dom, službo ali vikend prepoznate na prvi pogled.
 »+ 3.029 @info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+»* 3.029.01 Izboljšave vmesnika
 »* 3.029 Izboljšave vmesnika
 »* 3.028.02 Popravki in stabilnejše delovanje
 »@info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.

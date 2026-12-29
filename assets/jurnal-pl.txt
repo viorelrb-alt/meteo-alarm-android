@@ -1,4 +1,4 @@
-Obecna wersja: v.3.029 · 30.12.2026
+Obecna wersja: v.3.029.01 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
 »+ 3.020 @f3 Rolnik 3.0|Zapisz oprysk, siew i zbiór kilkoma dotknięciami.
 »+ 2.334 @houses Cała Europa i USA|Dodawaj miejscowości z Europy i USA, z mapami działającymi bez internetu.
@@ -7,6 +7,7 @@ Obecna wersja: v.3.029 · 30.12.2026
 »+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.029.01 Ulepszenia interfejsu
 »* 3.029 Ulepszenia interfejsu
 »* 3.028.02 Poprawki i stabilniejsze działanie
 »@info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
