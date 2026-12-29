@@ -1,5 +1,15 @@
-Obecna wersja: v.3.028.02 · 29.12.2026
+Obecna wersja: v.3.029 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
+»+ 3.020 @f3 Rolnik 3.0|Zapisz oprysk, siew i zbiór kilkoma dotknięciami.
+»+ 2.334 @houses Cała Europa i USA|Dodawaj miejscowości z Europy i USA, z mapami działającymi bez internetu.
+»+ 2.340 @bigcompass Droga powrotna|Gdy się zgubisz, wrócisz po swoim śladzie, także bez internetu.
+»+ 3.028 @map Twoja działka na mapie|Mapa otwiera się od razu na śledzonej działce.
+»+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
+»+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
+»+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.029 Ulepszenia interfejsu
+»* 3.028.02 Poprawki i stabilniejsze działanie
+»@info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
 »@map Mapa na ostatniej działce|Mapa otwiera się na ostatnio otwartej działce albo, jeśli nie ma takiej, tam, gdzie jesteś. Karty działek mają taką samą wysokość jak karty miejscowości.
 »@parcel Kształt działki|Karta działki pokazuje jej kształt za tekstem i mały kolorowy pasek jak sygnalizator (zielony, żółty, czerwony).
 »@flag Ikona miejscowości|Dla miejscowości z etykietą wybierasz ikonę: dom, rodzice, praca, szkoła, chata, góry, morze, ogród, serce, flaga.
@@ -50,8 +60,6 @@ Obecna wersja: v.3.028.02 · 29.12.2026
 »@offmap Zapisany obszar|Działa bez internetu, z rzeźbą terenu.
 »@plane Wyślij aplikację|Krótszy tekst i obrazek.
 »@log Dziennik|E-mailem trafia prosto do autora.
-=- Wygląd|Prawdziwe zanikanie na brzegach przewijanych pól, okno Listy miejscowości jest nieprzezroczyste, kompas zawsze otwiera twoją rzeczywistą pozycję.
-»? Zobacz wszystkie szczegóły|Szczegóły · v.2.334
 »» W skrócie, co przynoszą wersje 2.280 – 2.334:
 »»@parcel Działki|Uprawy na poddziałkach, wpisy i zbiory. W poziomie działki są w dwóch kolumnach.
 »»@houses Miejscowości|Wyszukiwanie w całej Europie i USA: kółko EU / US, potem kraj lub stan. Wpisz nazwę w swoim języku lub w miejscowym. Pierwsza miejscowość to zawsze ta, w której jesteś; dodane zostają, dopóki ich nie usuniesz. Miasta i wsie Europy i USA są w aplikacji (Overture Maps, OpenStreetMap); po wybraniu kraju pobierają się tylko mniejsze miejscowości. Przy błędnej nazwie dostajesz podpowiedzi. Jeśli wpiszesz miejscowość z innego kraju, aplikacja sama zmieni kraj; przycisk kraju pokazuje podpowiedź; okno pobierania mówi, co się pobiera, i ma Spróbuj ponownie.

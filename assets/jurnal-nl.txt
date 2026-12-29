@@ -1,5 +1,15 @@
-Huidige versie: v.3.028.02 · 29.12.2026
+Huidige versie: v.3.029 · 30.12.2026
 » Kort gezegd, wat deze versie brengt:
+»+ 3.020 @f3 Boer 3.0|Noteer spuiten, zaaien en oogst met een paar tikken.
+»+ 2.334 @houses Heel Europa en de VS|Voeg plaatsen in Europa en de VS toe, met kaarten die offline werken.
+»+ 2.340 @bigcompass De weg terug|Verdwaald? Volg je spoor terug, ook zonder internet.
+»+ 3.028 @map Je perceel op de kaart|De kaart opent meteen op het perceel dat je volgt.
+»+ 3.012 @mountain Reliëf van het perceel|Zie waar water kan blijven staan en hoe steil het is.
+»+ 3.027 @flag Pictogram voor een plaats|Herken huis, werk of huisje in één oogopslag.
+»+ 3.029 @info Nieuws in het kort|Eerst wat je helpt; de volledige lijst staat onder „Details”.
+»* 3.029 Verbeteringen aan de interface
+»* 3.028.02 Fouten hersteld en stabielere werking
+»@info Nieuws in het kort|Eerst wat je helpt; de volledige lijst staat onder „Details”.
 »@map Kaart op het laatste perceel|De kaart opent op het laatst geopende perceel of, als er geen is, waar je bent. Perceelkaarten zijn even hoog als de kaarten van plaatsen.
 »@parcel Vorm van het perceel|De perceelkaart toont de vorm van het perceel achter de tekst en een kleine gekleurde balk als een stoplicht (groen, geel, rood).
 »@flag Pictogram voor een plaats|Voor een plaats met label kies je het pictogram: thuis, ouders, werk, school, hut, berg, zee, tuin, hart, vlag.
@@ -50,8 +60,6 @@ Huidige versie: v.3.028.02 · 29.12.2026
 »@offmap Opgeslagen gebied|Werkt zonder internet, met reliëf.
 »@plane App versturen|Kortere tekst en een afbeelding.
 »@log Logboek|Per e-mail gaat het rechtstreeks naar de maker.
-=- Ontwerp|Echt uitfaden aan de randen van scrollende vakken, het venster Plaatsenlijsten is ondoorzichtig, het kompas opent altijd je echte positie.
-»? Bekijk alle details|Details · v.2.334
 »» Kort gezegd, wat versies 2.280 – 2.334 brengen:
 »»@parcel Percelen|Gewassen per deelperceel, registraties en oogst. In liggende stand staan de percelen in twee kolommen.
 »»@houses Plaatsen|Zoeken in heel Europa en de Verenigde Staten: de cirkel EU / US, dan het land of de staat. Schrijf de naam in je eigen taal of in de plaatselijke. De eerste plaats is altijd die waar je bent; de toegevoegde blijven tot je ze verwijdert. Steden en dorpen van Europa en de VS zitten in de app (Overture Maps, OpenStreetMap); als je een land kiest, worden alleen de kleinere plaatsen gedownload. Bij een verkeerde naam krijg je suggesties. Typ je een plaats uit een ander land, dan wisselt de app zelf van land; de landknop toont een hint; het downloadvak zegt wat er wordt gedownload en heeft Opnieuw proberen.

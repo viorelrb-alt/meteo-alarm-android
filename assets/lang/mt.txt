@@ -3320,3 +3320,11 @@ Several crops	Diversi għelejjel
 Icon	Ikona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Għelieqi jiftaħ il-lista tal-għelieqi, bħal Postijiet. Kull karta: isem, erja, sottogħelieqi, l-għelejjel, it-temperatura, il-forma tal-għalqa fl-isfond u fuq lemin xriti żgħira bħal sinjali tat-traffiku: aħdar sprejja, isfar attenzjoni, aħmar tisprejjax.
 The map opens on the parcel you opened last, or where you are.	Il-mappa tinfetaħ fuq l-aħħar biċċa raba’ miftuħa jew fejn int.
+New features	Funzjonijiet ġodda
+Improvements	Titjib
+Hide details	Aħbi d-dettalji
+All the news	L-aħbarijiet kollha
+Interface improvements	Titjib fl-interfaċċja
+Fixes and more stable running	Tiswijiet u tħaddim aktar stabbli
+Faster data updates	Aġġornament tad-dejta aktar mgħaġġel
+Under About › What's new you see the short list first; Details adds the full one.	F’Dwar › X'hemm ġdid l-ewwel tara l-lista qasira; “Dettalji” iżżid dik sħiħa.

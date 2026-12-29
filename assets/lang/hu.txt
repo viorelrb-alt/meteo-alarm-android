@@ -3320,3 +3320,11 @@ Several crops	Több kultúra
 Icon	Ikon
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › A Parcellák megnyitja a parcellák listáját, mint a Helyek. Minden kártya: név, terület, részparcellák, a kultúrák, a hőmérséklet, a parcella alakja a háttérben és jobbra fent egy kis sáv, mint a lámpa: zöld permetezz, sárga óvatosan, piros ne permetezz.
 The map opens on the parcel you opened last, or where you are.	A térkép az utoljára megnyitott parcellán nyílik meg, vagy ott, ahol vagy.
+New features	Új funkciók
+Improvements	Fejlesztések
+Hide details	Részletek elrejtése
+All the news	Az összes újdonság
+Interface improvements	A felület fejlesztései
+Fixes and more stable running	Javítások és stabilabb működés
+Faster data updates	Gyorsabb adatfrissítés
+Under About › What's new you see the short list first; Details adds the full one.	A Névjegy › Újdonságok alatt először a rövid lista látszik; a „Részletek” a teljeset is hozzáadja.

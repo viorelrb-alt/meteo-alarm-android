@@ -3320,3 +3320,11 @@ Several crops	Più colture
 Icon	Icona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Appezzamenti apre l'elenco degli appezzamenti, come Luoghi. Ogni scheda: nome, superficie, sotto-appezzamenti, le colture, la temperatura, la forma dell'appezzamento sullo sfondo e in alto a destra una piccola barra come un semaforo: verde tratta, giallo attenzione, rosso non trattare.
 The map opens on the parcel you opened last, or where you are.	La mappa si apre sull'ultimo appezzamento aperto o dove sei.
+New features	Nuove funzioni
+Improvements	Miglioramenti
+Hide details	Nascondi dettagli
+All the news	Tutte le novità
+Interface improvements	Miglioramenti dell’interfaccia
+Fixes and more stable running	Correzioni e funzionamento più stabile
+Faster data updates	Aggiornamento dei dati più rapido
+Under About › What's new you see the short list first; Details adds the full one.	In Informazioni › Novità vedi prima l’elenco breve; «Dettagli» aggiunge quello completo.

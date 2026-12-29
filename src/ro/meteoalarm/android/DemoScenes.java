@@ -114,7 +114,7 @@ final class DemoScenes {
 		l.add(new Tour.Step(Tr.t("Bottom buttons", "Butoanele de jos"), m, Tr.t("From left to right: Towns, Location (your place by GPS, on or off), Brightness and Theme (light or dark). The button that is on has a ring.",
 				"De la stânga la dreapta: Localități, Localizare (locul tău prin GPS, pornit sau oprit), Luminozitate și Temă (luminoasă sau întunecată). Butonul pornit are un inel."), "foot", MAIN));
 		l.add(new Tour.Step(Tr.t("Settings", "Setări"), m, Tr.t("⚙︎ opens the settings. A switch turns a function on or off at once; X or a tap outside the window closes them.",
-				"⚙︎ deschide setările. Un comutator pornește sau oprește o funcție pe loc; X sau o atingere în afara ferestrei le închide."), "menu", MAIN));
+				"⚙︎ deschide setările. Un comutator pornește sau oprește o funcție pe loc; X sau o atingere în afara ferestrei le închide.") + " " + Tr.t("Under About › What's new you see the short list first; Details adds the full one.", "La Despre › Ce e nou vezi întâi lista scurtă; „Detalii” o arată pe cea completă."), "menu", MAIN));
 		l.add(new Tour.Step(Tr.t("Help for this screen", "Ajutor pentru acest ecran"), m, Tr.t("The (?) at the bottom right explains, part by part, the screen you are on. It is also on Towns, the compass, the map and the widget settings.",
 				"Semnul (?) din dreapta jos explică, pe rând, ecranul pe care ești. Îl găsești și la Localități, busolă, hartă și setările widget-ului."), "help", MAIN));
 	}

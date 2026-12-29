@@ -3320,3 +3320,11 @@ Several crops	Viac plodín
 Icon	Ikona
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Pozemky otvorí zoznam pozemkov, ako Miesta. Každá karta: názov, výmera, podpozemky, plodiny, teplota, tvar pozemku v pozadí a vpravo hore malý pruh ako semafor: zelená strieklaj, žltá opatrne, červená nestrieklaj.
 The map opens on the parcel you opened last, or where you are.	Mapa sa otvorí na naposledy otvorenom pozemku alebo tam, kde si.
+New features	Nové funkcie
+Improvements	Vylepšenia
+Hide details	Skryť podrobnosti
+All the news	Všetky novinky
+Interface improvements	Vylepšenia rozhrania
+Fixes and more stable running	Opravy a stabilnejší chod
+Faster data updates	Rýchlejšia aktualizácia údajov
+Under About › What's new you see the short list first; Details adds the full one.	V O aplikácii › Čo je nové vidíte najprv krátky zoznam; „Podrobnosti“ pridá úplný.

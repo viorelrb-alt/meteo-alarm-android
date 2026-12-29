@@ -3320,3 +3320,11 @@ Several crops	Keli augalai
 Icon	Piktograma
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Sklypai atidaro sklypų sąrašą, kaip Vietovės. Kiekviena kortelė: pavadinimas, plotas, posklypiai, augalai, temperatūra, sklypo forma fone ir viršuje dešinėje maža juosta kaip šviesoforas: žalia purkšk, geltona atsargiai, raudona nepurkšk.
 The map opens on the parcel you opened last, or where you are.	Žemėlapis atsidaro paskutiniame atidarytame sklype arba ten, kur esi.
+New features	Naujos funkcijos
+Improvements	Patobulinimai
+Hide details	Slėpti išsamią informaciją
+All the news	Visos naujienos
+Interface improvements	Sąsajos patobulinimai
+Fixes and more stable running	Pataisymai ir stabilesnis veikimas
+Faster data updates	Greitesnis duomenų atnaujinimas
+Under About › What's new you see the short list first; Details adds the full one.	Skiltyje Apie › Kas naujo pirmiausia matote trumpą sąrašą; „Išsamiau“ prideda visą.

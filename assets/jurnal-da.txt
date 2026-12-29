@@ -1,5 +1,15 @@
-Nuværende version: v.3.028.02 · 29.12.2026
+Nuværende version: v.3.029 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
+»+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.
+»+ 2.334 @houses Hele Europa og USA|Tilføj byer i Europa og USA, med kort der virker uden internet.
+»+ 2.340 @bigcompass Vejen tilbage|Farer du vild, går du tilbage ad dit spor, også uden internet.
+»+ 3.028 @map Din mark på kortet|Kortet åbner direkte på den mark, du følger.
+»+ 3.012 @mountain Markens terræn|Se hvor vandet kan samle sig, og hvor stejlt der er.
+»+ 3.027 @flag Ikon for en by|Kend hjemmet, arbejdet eller hytten på et øjeblik.
+»+ 3.029 @info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
+»* 3.029 Forbedringer af brugerfladen
+»* 3.028.02 Rettelser og mere stabil drift
+»@info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
 »@map Kort på sidste mark|Kortet åbner på den mark, du åbnede sidst, eller hvis ingen, dér hvor du er. Markkortene er lige så høje som stedernes kort.
 »@parcel Markens form|Markkortet viser markens form bag teksten og en lille farvet bjælke som et trafiklys (grøn, gul, rød).
 »@flag Ikon til et sted|Til et sted med mærkat vælger du ikonet: hjem, forældre, arbejde, skole, hytte, bjerg, hav, have, hjerte, flag.
@@ -50,8 +60,6 @@ Nuværende version: v.3.028.02 · 29.12.2026
 »@offmap Gemt område|Virker uden internet, med terræn.
 »@plane Send appen|Kortere tekst og et billede.
 »@log Log|Via e-mail går den direkte til udvikleren.
-=- Design|Ægte udtoning ved kanten af rullende felter, vinduet Lister over byer er uigennemsigtigt, kompasset åbner altid din rigtige position.
-»? Se alle detaljer|Detaljer · v.2.334
 »» Kort fortalt, hvad version 2.280 – 2.334 bringer:
 »»@parcel Marker|Afgrøder pr. delmark, registreringer og høst. I landskab står parcellerne i to kolonner.
 »»@houses Byer|Søgning i hele Europa og USA: cirklen EU / US, derefter landet eller staten. Skriv navnet på dit eget sprog eller på det lokale. Den første by er altid den, du er i; de tilføjede bliver, indtil du sletter dem. Byer og landsbyer i Europa og USA er i appen (Overture Maps, OpenStreetMap); når du vælger et land, hentes kun de mindre steder. Ved et forkert navn får du forslag. Skriver du en by fra et andet land, skifter appen selv land; landeknappen viser et hint; download-boksen siger, hvad der hentes, og har Prøv igen.

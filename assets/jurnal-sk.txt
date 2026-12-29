@@ -1,5 +1,15 @@
-Súčasná verzia: v.3.028.02 · 29.12.2026
+Súčasná verzia: v.3.029 · 30.12.2026
 » Stručne, čo prináša táto verzia:
+»+ 3.020 @f3 Farmár 3.0|Postrek, sejbu a zber zapíšete niekoľkými ťuknutiami.
+»+ 2.334 @houses Celá Európa a USA|Pridáte miesta v Európe a USA, s mapami, ktoré fungujú bez internetu.
+»+ 2.340 @bigcompass Cesta späť|Ak zablúdite, vrátite sa po svojej stope aj bez internetu.
+»+ 3.028 @map Váš pozemok na mape|Mapa sa otvorí priamo na pozemku, ktorý sledujete.
+»+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde sa môže držať voda a aký je sklon.
+»+ 3.027 @flag Ikona miesta|Domov, prácu alebo chatu spoznáte na prvý pohľad.
+»+ 3.029 @info Novinky stručne|Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
+»* 3.029 Vylepšenia rozhrania
+»* 3.028.02 Opravy a stabilnejší chod
+»@info Novinky stručne|Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
 »@map Mapa na poslednom pozemku|Mapa sa otvorí na naposledy otvorenom pozemku, alebo ak žiadny nie je, tam, kde si. Karty pozemkov sú rovnako vysoké ako karty miest.
 »@parcel Tvar pozemku|Karta pozemku ukazuje jeho tvar za textom a malý farebný pruh ako semafor (zelená, žltá, červená).
 »@flag Ikona miesta|Pri mieste so štítkom vyberieš jeho ikonu: domov, rodičia, práca, škola, chata, hory, more, záhrada, srdce, vlajka.
@@ -50,8 +60,6 @@ Súčasná verzia: v.3.028.02 · 29.12.2026
 »@offmap Uložená oblasť|Funguje bez internetu, s reliéfom.
 »@plane Poslať aplikáciu|Kratší text a obrázok.
 »@log Denník|E-mailom ide priamo autorovi.
-=- Dizajn|Skutočné vyblednutie na okrajoch posúvaných políčok, okno Zoznamy obcí je nepriehľadné, kompas vždy otvorí tvoju skutočnú polohu.
-»? Zobraziť všetky podrobnosti|Podrobnosti · v.2.334
 »» Stručne, čo prinášajú verzie 2.280 – 2.334:
 »»@parcel Pozemky|Plodiny na čiastkových pozemkoch, záznamy a zber. Na šírku sú parcely v dvoch stĺpcoch.
 »»@houses Obce|Hľadanie v celej Európe a v USA: kruh EU / US, potom krajina alebo štát. Napíš názov vo svojom jazyku alebo v miestnom. Prvá obec je vždy tá, v ktorej si; pridané zostávajú, kým ich nevymažeš. Mestá a dediny Európy a USA sú v aplikácii (Overture Maps, OpenStreetMap); po výbere krajiny sa stiahnu len menšie obce. Pri chybnom názve dostaneš návrhy. Keď napíšete obec z inej krajiny, aplikácia sama prepne krajinu; tlačidlo krajiny ukáže nápovedu; okno sťahovania hovorí, čo sa sťahuje, a má Skúsiť znova.

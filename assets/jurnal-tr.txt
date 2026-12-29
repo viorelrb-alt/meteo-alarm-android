@@ -1,5 +1,15 @@
-Geçerli sürüm: v.3.028.02 · 29.12.2026
+Geçerli sürüm: v.3.029 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
+»+ 2.334 @houses Tüm Avrupa ve ABD|Avrupa ve ABD’den yerler ekleyin; haritalar internetsiz çalışır.
+»+ 2.340 @bigcompass Dönüş yolu|Kaybolursanız internet olmasa da izinizden geri dönersiniz.
+»+ 3.028 @map Haritada parseliniz|Harita doğrudan takip ettiğiniz parselde açılır.
+»+ 3.012 @mountain Parselin arazi yapısı|Suyun nerede birikebileceğini ve eğimi görün.
+»+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
+»+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+»* 3.029 Arayüz iyileştirmeleri
+»* 3.028.02 Düzeltmeler ve daha kararlı çalışma
+»@info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
 »@map Harita son parselde|Harita son açtığın parselde, yoksa bulunduğun yerde açılır. Parsel kartları yerlerin kartlarıyla aynı yüksekliktedir.
 »@parcel Parsel şekli|Parsel kartı, parselin şeklini yazının arkasında ve trafik ışığı gibi küçük renkli bir çubuk (yeşil, sarı, kırmızı) gösterir.
 »@flag Yer simgesi|Etiketli bir yer için simgesini seçersin: ev, ebeveynler, iş, okul, kulübe, dağ, deniz, bahçe, kalp, bayrak.
@@ -50,8 +60,6 @@ Geçerli sürüm: v.3.028.02 · 29.12.2026
 »@offmap Kayıtlı bölge|İnternetsiz çalışır, rölyefle birlikte.
 »@plane Uygulamayı gönder|Daha kısa metin ve bir resim.
 »@log Günlük|E-postayla doğrudan yazara gider.
-=- Tasarım|Kayan kutuların kenarlarında gerçek solma, Yerleşim listeleri penceresi opak, pusula her zaman gerçek konumunu açar.
-»? Tüm ayrıntıları gör|Ayrıntılar · v.2.334
 »» Kısaca, 2.280 – 2.334 sürümlerinin getirdikleri:
 »»@parcel Parseller|Alt parsel başına ürünler, kayıtlar ve hasat. Yatay konumda parseller iki sütunda durur.
 »»@houses Yerler|Tüm Avrupa'da ve ABD'de arama: EU / US dairesi, sonra ülke veya eyalet. Adı kendi dilinde veya yerel dilde yaz. İlk yer her zaman bulunduğun yerdir; eklediklerin sen silene kadar kalır. Avrupa ve ABD'nin şehir ve köyleri uygulamada (Overture Maps, OpenStreetMap); bir ülke seçtiğinde yalnızca küçük yerleşim yerleri indirilir. Yanlış adda öneriler alırsın. Başka bir ülkenin yerleşimini yazarsan uygulama ülkeyi kendisi değiştirir; ülke düğmesi bir ipucu gösterir; indirme kutusu neyin indiğini söyler ve Yeniden dene içerir.

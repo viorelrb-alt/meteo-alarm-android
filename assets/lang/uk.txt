@@ -3320,3 +3320,11 @@ Several crops	Кілька культур
 Icon	Значок
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Ділянки відкриває список ділянок, як Місця. Кожна картка: назва, площа, підділянки, культури, температура, форма ділянки на тлі та вгорі праворуч маленька смужка як світлофор: зелений — обприскуй, жовтий — обережно, червоний — не обприскуй.
 The map opens on the parcel you opened last, or where you are.	Карта відкривається на останній відкритій ділянці або там, де ти.
+New features	Нові функції
+Improvements	Покращення
+Hide details	Сховати подробиці
+All the news	Усі новини
+Interface improvements	Покращення інтерфейсу
+Fixes and more stable running	Виправлення та стабільніша робота
+Faster data updates	Швидше оновлення даних
+Under About › What's new you see the short list first; Details adds the full one.	У розділі Про застосунок › Що нового спершу видно короткий список; «Докладніше» додає повний.

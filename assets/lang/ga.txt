@@ -3320,3 +3320,11 @@ Several crops	Barraí éagsúla
 Icon	Deilbhín
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Osclaíonn Paisil liosta na bpaiséal, mar Áiteanna. Gach cárta: ainm, achar, fo-phaisil, na barraí, an teocht, cruth an phaisil sa chúlra agus barra beag ag barr ar dheis cosúil le soilse tráchta: glas sprae, buí aire, dearg ná spraeáil.
 The map opens on the parcel you opened last, or where you are.	Osclaíonn an léarscáil ar an gcuid talún a d’oscail tú go deireanach nó san áit a bhfuil tú.
+New features	Gnéithe nua
+Improvements	Feabhsúcháin
+Hide details	Folaigh na sonraí
+All the news	An nuacht ar fad
+Interface improvements	Feabhsuithe ar an gcomhéadan
+Fixes and more stable running	Ceartúcháin agus oibriú níos cobhsaí
+Faster data updates	Nuashonrú sonraí níos tapúla
+Under About › What's new you see the short list first; Details adds the full one.	Faoi Faoi › Cad atá nua feiceann tú an liosta gearr ar dtús; cuireann “Sonraí” an liosta iomlán leis.
