@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, teema värvi, avab mõlemad kastid ja mängib tunnid ükshaaval: 6 enne ja 6 pärast vajutamise hetke (vanemad tunnid laaditakse esmalt uuesti). Pärast ühte ringi volditakse need kokku. Kõigil kaartidel sama.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Kaardid Põllud, otsing ja maavärinad näitavad samuti sinu sinist täppi; ⌖ tsentreerib kaardi sinule, ≡ valib Kaardi või Satelliidi ja ilmakihi. Sisselülitatud kihiga töötavad legend ja ▶ nagu ilmakaardil.
 Parcels page	Leht Põllud
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Põllud avab põldude loendi, nagu Asulad. Iga kaart: nimi, pindala, osapõllud, kultuuride värvid, temperatuur, pritsimise hinnang ja hoiatus.
 ＋ adds a parcel on the map.	＋ lisab põllu kaardile.
 The map shows all the parcels (see Parcels below).	Kaart näitab kõiki põlde (vt Põllud allpool).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Prügikast hoiab kustutatud põlde 15 päeva; punane täpp loeb neid.
@@ -3317,3 +3316,6 @@ Unfold the map card	Voldi kaardikaart lahti
 The map card	Kaardikaart
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Põllu joonis avab kaardi. Puuduta selle valget joont või lohista seda üles, et kaart õhukeseks jooneks kokku voltida; joone puudutamine voldib selle lahti. Ilma põldudeta jääb kaart lahti ja alustab sinu esimest põldu.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Põllud, siis kaardikaart või ＋. Aseta nööpnõel põllule ja vajuta Salvesta. Seejärel vali kultuur ja külvikuupäev.
+Several crops	Mitu kultuuri
+Icon	Ikoon
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Põllud avab põldude loendi, nagu Kohad. Iga kaart: nimi, pindala, alapõllud, kultuurid, temperatuur, taustal põllu kuju ja üleval paremal väike riba nagu valgusfoor: roheline pritsi, kollane ettevaatust, punane ära pritsi.

@@ -1,5 +1,7 @@
-Verżjoni attwali: v.3.026.01 · 29.12.2026
+Verżjoni attwali: v.3.027 · 29.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@parcel Forma tal-għalqa|Il-karta tal-għalqa turi l-forma tagħha wara t-test u xriti żgħira kkuluriti bħal sinjali tat-traffiku (aħdar, isfar, aħmar).
+»@flag Ikona tal-post|Għal post b'tikketta tagħżel l-ikona tiegħu: dar, ġenituri, xogħol, skola, kabina, muntanja, baħar, ġnien, qalb, bandiera.
 »@map Karta tal-mappa|F’Għelieqi, karta b’disinn ta’ għalqa tiftaħ il-mappa; tinġema’ f’linja rqiqa.
 »@mountain Terren fuq il-mappa|Il-buttuna taħt l-għajn tiftaħ ir-riljiev tar-raba’.
 »@mountain Buttuna Terren|Mill-kaxxa tal-kontorn tiftaħ ir-riljiev tar-raba’.

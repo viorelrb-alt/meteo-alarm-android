@@ -306,9 +306,22 @@ final class ParcelList {
 				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
 				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
 		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4), k.px(14)); // the (?) button stands at its right
-		// v3.026.01 (Viorel 29.12): sideways the explanation comes under the cards and scrolls with them (the screen is low).
+		if (act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) { // fixed at the bottom edge: two lines at most, the text shrinks to fit
+			note.setMaxLines(2);
+			note.setEllipsize(android.text.TextUtils.TruncateAt.END);
+			note.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
+		}
 		boolean sideways = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
-		(sideways ? inner : col).addView(note);
+		// v3.027 (Viorel 29.12): upright the explanation is the last row of the list (low on the screen when the parcels are few, after the last one when they scroll);
+		// sideways it stays fixed at the bottom edge, on one or two lines, and does not scroll with the cards.
+		sv.setFillViewport(true);
+		if (!list.isEmpty()) { // only once there are parcels
+			if (sideways) col.addView(note);
+			else {
+				inner.addView(new View(act), new LinearLayout.LayoutParams(-1, 0, 1));
+				inner.addView(note);
+			}
+		}
 		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)
 		if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
 		if (select) {
@@ -400,14 +413,22 @@ final class ParcelList {
 
 	// --- What a card shows -----------------------------------------------------------------------
 
+	static final boolean SHOW_ASK = false; // v3.027: "Ai recoltat?" is not in the cards
+	static final boolean SHOW_WARN = false; // v3.027: the warning codes are not in the cards
+
 	static final class Look {
 		String temp = "", verdict = "", warn = "", line2 = "";
 		boolean good;
+		boolean hasCrop = true; // v3.027: the rectangle only shows when the parcel has a crop and there are values
+		int tl = 2; // v3.027: traffic light of the pill: 0 green, 1 yellow, 2 red
 		int level;
 		final List<String> crops = new ArrayList<String>();
 		final List<Integer> cols = new ArrayList<Integer>();
 		/** The subparcel waiting for "Have you harvested?" (its index), -1 none. */
 		int due = -1;
+		/** v3.027: the parcel's shape (polygons) and the colour of each. */
+		float[][] shape;
+		int[] shapeCols;
 	}
 
 	private Look look(Parcels.Parcel p) {
@@ -432,8 +453,28 @@ final class ParcelList {
 					if (stg[0] >= 0) name += " · " + Agro.stageNames(c.type)[stg[0]].toLowerCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang()));
 				}
 				o.crops.add(name);
+				if (c == null) o.hasCrop = false;
 				o.cols.add(cols[i]);
 				if (o.due < 0 && c != null && Crops.harvestDue(s, Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat), today)) o.due = i;
+			}
+			// v3.027 (Viorel 29.12): the parcel's own shape, drawn faintly behind the texts (each subparcel in its colour)
+			if (p.corners != null && p.corners.length >= 6) {
+				java.util.List<double[]> pcs = st.split() ? Crops.pieces(p.corners, st) : java.util.Collections.singletonList(p.corners);
+				if (pcs.size() == (st.split() ? st.subs.size() : 1)) {
+					double kx = Math.cos(Math.toRadians(p.lat));
+					o.shape = new float[pcs.size()][];
+					o.shapeCols = new int[pcs.size()];
+					for (int q = 0; q < pcs.size(); q++) {
+						double[] g = pcs.get(q);
+						float[] xy = new float[g.length];
+						for (int j = 0; j + 1 < g.length; j += 2) {
+							xy[j] = (float) (g[j + 1] * kx);
+							xy[j + 1] = (float) -g[j];
+						}
+						o.shape[q] = xy;
+						o.shapeCols[q] = cols[Math.min(q, cols.length - 1)];
+					}
+				}
 			}
 			Farm.Data d = Parcels.data(act, p.id);
 			if (d != null) {
@@ -445,7 +486,8 @@ final class ParcelList {
 					if (w != null && Agro.level(w[2]) == 0) {
 						o.good = true;
 						String a = d.hourOf(w[0]), b = Agro.windowEnd(d, w);
-						o.verdict = Tr.t("Good ", "Bun ") + (w[1] - w[0] >= 24 ? "24 h" : hh(a) + "–" + hh(b));
+						o.verdict = Tr.t("Good", "Bun");
+						o.tl = 0;
 					} else {
 						int[] n = new int[7];
 						for (int i = cur; i < Math.min(d.size(), cur + 24); i++) {
@@ -456,7 +498,9 @@ final class ParcelList {
 						for (int i = 1; i < 7; i++) if (n[i] > n[best]) best = i;
 						String why = best == 1 ? Tr.t("rain", "ploaie") : best == 2 ? Tr.t("wind", "vânt") : best == 3 ? (!Double.isNaN(t) && t <= 0 ? Tr.t("frost", "ger") : Tr.t("cold", "frig"))
 								: best == 4 ? Tr.t("heat", "caniculă") : best >= 5 ? "ΔT" : "";
-						o.verdict = why.length() > 0 ? Tr.t("No spraying: ", "Nu stropi: ") + why : Tr.t("No spraying", "Nu stropi");
+						boolean care = w != null && Agro.level(w[2]) == 1;
+						o.tl = care ? 1 : 2;
+						o.verdict = care ? Tr.t("Caution", "Atenție") : Tr.t("No spraying", "Nu stropi");
 					}
 				}
 			}
@@ -608,33 +652,30 @@ final class ParcelList {
 		private float lay(Canvas c, float w, float h) {
 			float x = k.px(18) + (select ? k.px(28) + k.px(12) : 0);
 			float top = k.px(14);
+			final float tile = 0;
+			if (o.shape != null && c != null) ParcelShape.draw(c, p, w / 2 - Math.min(w * 0.42f, k.px(170)) / 2, k.px(10), Math.min(w * 0.42f, k.px(170)), h - k.px(20), o.shape, o.shapeCols, k.px(1.4f), 0.34f);
+			if (o.verdict.length() > 0 && o.hasCrop && c != null) { // v3.027: the traffic light, same size everywhere, no text
+				int bg = o.tl == 0 ? k.good : o.tl == 1 ? k.warnY : k.warnR;
+				RectF tr = new RectF(w - k.px(16) - k.px(72), k.px(8), w - k.px(16), k.px(24)); // top-right, 72 dp wide
+				p.setStyle(Paint.Style.FILL);
+				p.setColor(bg);
+				c.drawRoundRect(tr, k.px(3), k.px(3), p);
+				p.setStyle(Paint.Style.STROKE);
+				p.setStrokeWidth(k.px(1));
+				p.setColor(UiKit.mix(bg, 0xFF000000, 0.45f));
+				c.drawRoundRect(tr, k.px(3), k.px(3), p);
+				p.setStyle(Paint.Style.FILL);
+			}
+
 			float right = select ? w - k.px(64) : w - k.px(16);
 			float full = right, under = 0;
 			// the right column: the verdict on two lines, the temperature under it
 			if (!select && (o.temp.length() > 0 || o.verdict.length() > 0)) {
-				float tsz = sp(32), rw = 0, ry = top - k.px(3);
-				if (o.verdict.length() > 0) {
-					float fs = sp(13), max = w * 0.42f - k.px(16);
-					int cut = o.verdict.indexOf(": ") >= 0 ? o.verdict.indexOf(": ") + 1 : o.verdict.indexOf(' ');
-					java.util.List<String> vl = new java.util.ArrayList<String>();
-					if (cut > 0) {
-						vl.addAll(wrap(o.verdict.substring(0, cut), max, true, fs));
-						vl.addAll(wrap(o.verdict.substring(cut + 1), max, true, fs));
-					} else vl.addAll(wrap(o.verdict, max, true, fs));
-					float vw = widest(vl) + k.px(20), vh = vl.size() * fs * 1.3f + fs * 0.6f;
-					if (c != null) {
-						int bg = o.good ? k.good : k.warnR;
-						p.setColor(Glass.alpha(bg, dark() ? 0.22f : 0.14f));
-						c.drawRoundRect(new RectF(full - vw, ry, full, ry + vh), k.px(12), k.px(12), p);
-						int ink = dark() ? UiKit.mix(bg, 0xFFFFFFFF, 0.35f) : UiKit.mix(bg, 0xFF000000, 0.45f);
-						for (int i = 0; i < vl.size(); i++) text(c, true, fs, vl.get(i), full - vw / 2, ry + fs * 1.3f * i + fs * 1.3f, ink, Paint.Align.CENTER);
-					}
-					rw = vw;
-					ry += vh;
-				}
+				float tsz = sp(34), rw = 0, ry = top - k.px(3);
+				// v3.027: no pill in the right column; the traffic light is a small coloured rectangle in the top-left corner (below)
 				if (o.temp.length() > 0) {
 					float base = ry + tsz * (o.verdict.length() > 0 ? 0.9f : 0.82f) + (o.verdict.length() > 0 ? 0 : k.px(3));
-					if (c != null) text(c, true, tsz, o.temp, full, base, k.ink, Paint.Align.RIGHT);
+					if (c != null) text(c, true, tsz, o.temp, full, h / 2 + tsz * 0.36f, k.ink, Paint.Align.RIGHT); // v3.027: centred vertically, right-aligned
 					p.setTypeface(Fonts.bold(act));
 					p.setTextSize(tsz);
 					rw = Math.max(rw, p.measureText(o.temp));
@@ -643,9 +684,18 @@ final class ParcelList {
 				under = ry;
 				right -= rw + k.px(10);
 			}
-			float ns = sp(22);
+			float ns = sp(22) * (k.ts > 1f ? 0.82f : 1f); // v3.027: a little smaller when the text is enlarged
 			float y = top + ns * 0.95f;
-			java.util.List<String> name = wrap(list.get(idx).name, right - x, true, ns);
+			String nm = list.get(idx).name;
+			java.util.List<String> name = wrap(nm, right - x, true, ns);
+			if (name.size() > 2) { // v3.027: at most 2 lines, the rest cut with …
+				String l2 = name.get(1);
+				p.setTypeface(Fonts.of(act, true));
+				p.setTextSize(ns);
+				while (l2.length() > 1 && p.measureText(l2 + "…") > right - x) l2 = l2.substring(0, l2.length() - 1);
+				name = new java.util.ArrayList<String>(name.subList(0, 1));
+				name.add(l2.trim() + "…");
+			}
 			for (int i = 0; i < name.size(); i++) {
 				if (i > 0) y += ns * 1.18f;
 				if (c != null) text(c, true, ns, name.get(i), x, y, k.ink, Paint.Align.LEFT);
@@ -658,13 +708,15 @@ final class ParcelList {
 					if (c != null) text(c, false, sp(14), l2.get(i), x, y, k.dim, Paint.Align.LEFT);
 				}
 			}
-			if (!o.crops.isEmpty()) {
+			final java.util.List<String> cr = o.crops.size() > 1 ? java.util.Arrays.asList(Tr.t("Several crops", "Mai multe culturi")) : o.crops; // v3.027
+			final boolean multi = o.crops.size() > 1;
+			if (!cr.isEmpty()) {
 				float fs = sp(14.5f), sw = fs * 0.85f, cx = x;
 				y += fs * 1.6f;
-				for (int i = 0; i < o.crops.size(); i++) {
+				for (int i = 0; i < cr.size(); i++) {
 					p.setTypeface(Fonts.reg(act));
 					p.setTextSize(fs);
-					float tw = p.measureText(o.crops.get(i));
+					float tw = p.measureText(cr.get(i));
 					// under the right column a row has the whole card
 					float end = y - fs > under ? full : right;
 					if (cx > x && cx + sw + k.px(6) + tw > end) {
@@ -672,12 +724,14 @@ final class ParcelList {
 						y += fs * 1.45f;
 						end = y - fs > under ? full : right;
 					}
-					if (c != null) {
+					boolean noSwatch = multi;
+					if (noSwatch) sw = -k.px(6);
+					if (c != null && !noSwatch) {
 						p.setColor(o.cols.get(i));
 						c.drawRoundRect(new RectF(cx, y - sw * 0.95f, cx + sw, y - sw * 0.95f + sw), k.px(3), k.px(3), p);
 					}
 					cx += sw + k.px(6);
-					java.util.List<String> cl = wrap(o.crops.get(i), end - cx, false, fs);
+					java.util.List<String> cl = wrap(cr.get(i), end - cx, false, fs);
 					for (int j = 0; j < cl.size(); j++) {
 						if (j > 0) y += fs * 1.3f;
 						if (c != null) text(c, false, fs, cl.get(j), cx, y, k.ink, Paint.Align.LEFT);
@@ -685,14 +739,17 @@ final class ParcelList {
 					cx += (cl.size() > 1 ? full : tw) + k.px(14);
 				}
 			}
-			float bottom = Math.max(y + k.px(5) + top, under + k.px(10));
+			float bottom = Math.max(Math.max(y + k.px(5) + top, under + k.px(10)), tile > 0 ? top + tile + k.px(14) : 0);
+			// v3.027: every card has the same size, as the towns' cards
+			float fixedH = sp(124);
+			bottom = fixedH;
 			if (c != null) duePill.setEmpty();
-			boolean due = o.due >= 0 && !select;
-			if (o.warn.length() > 0 || due) {
+			boolean due = SHOW_ASK && o.due >= 0 && !select;
+			if (SHOW_WARN || due) {
 				float fs = sp(13), by = bottom - k.px(6), bx = x;
 				float lineEnd = bx;
 				float boxBottom = by;
-				if (o.warn.length() > 0) {
+				if (SHOW_WARN) {
 					java.util.List<String> wl = wrap(o.warn, w - x - k.px(32), true, fs);
 					float tw = widest(wl), bh = wl.size() * fs * 1.3f + fs * 0.55f;
 					if (c != null) {
@@ -710,8 +767,8 @@ final class ParcelList {
 					java.util.List<String> dl = wrap(t, w - x - k.px(32), true, fs);
 					float tw = widest(dl), bh = dl.size() * fs * 1.3f + fs * 0.55f;
 					float py = by;
-					if (o.warn.length() > 0 && lineEnd + tw + k.px(16) <= w - k.px(16)) bx = lineEnd;
-					else if (o.warn.length() > 0) py = boxBottom + k.px(8);
+					if (SHOW_WARN && lineEnd + tw + k.px(16) <= w - k.px(16)) bx = lineEnd;
+					else if (SHOW_WARN) py = boxBottom + k.px(8);
 					if (c != null) {
 						p.setColor(Glass.alpha(k.warnY, dark() ? 0.25f : 0.35f));
 						RectF pr = new RectF(bx, py, bx + tw + k.px(16), py + bh);
@@ -811,7 +868,7 @@ final class ParcelList {
 			p.setStyle(Paint.Style.FILL);
 			p.setColor(dragging ? k.page : sel ? k.sel : k.card);
 			c.drawRoundRect(rf, r, r, p);
-			if (o.warn.length() > 0) {
+			if (SHOW_WARN && o.warn.length() > 0) { // v3.027: no coloured edge band
 				c.save();
 				Path clip = new Path();
 				clip.addRoundRect(rf, r, r, Path.Direction.CW);

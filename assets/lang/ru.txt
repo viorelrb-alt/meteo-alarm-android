@@ -2020,7 +2020,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, в цвете темы, открывает оба поля и проигрывает часы один за другим: 6 до и 6 после момента нажатия (старые часы сначала загружаются заново). После одного прохода они сворачиваются. Так же на всех картах.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Карты Участки, поиска и землетрясений тоже показывают твою синюю точку; ⌖ центрирует карту на тебе, ≡ выбирает Карту или Спутник и слой погоды. С включённым слоем легенда и ▶ работают как на карте погоды.
 Parcels page	Страница Участки
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Участки открывает список участков, как Пункты. Каждая карточка: название, площадь, подучастки, цвета культур, температура, вердикт опрыскивания и предупреждение.
 ＋ adds a parcel on the map.	＋ добавляет участок на карте.
 The map shows all the parcels (see Parcels below).	Карта показывает все участки (см. Участки ниже).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Корзина хранит удалённые участки 15 дней; красная точка их считает.
@@ -3251,3 +3250,6 @@ Unfold the map card	Развернуть карточку карты
 The map card	Карточка карты
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Рисунок участка открывает карту. Коснись белой линии или потяни её вверх, чтобы свернуть карточку в тонкую линию; коснись линии, чтобы развернуть. Без участков карточка остаётся открытой и запускает твой первый участок.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Участки, затем карточка карты или ＋. Поставь метку на поле и нажми «Сохранить». Затем выбери культуру и дату посева.
+Several crops	Несколько культур
+Icon	Значок
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Участки открывает список участков, как Места. Каждая карточка: название, площадь, подучастки, культуры, температура, форма участка на фоне и вверху справа маленькая полоса как светофор: зелёный — опрыскивай, жёлтый — осторожно, красный — не опрыскивай.

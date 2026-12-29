@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, v barvi teme, odpre obe polji in predvaja ure eno za drugo: 6 pred in 6 po trenutku, ko ga pritisneš (starejše ure se najprej znova prenesejo). Po enem prehodu se strnejo. Enako na vseh zemljevidih.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Zemljevidi Parcele, iskanje in potresi prav tako kažejo tvojo modro piko; ⌖ usredini zemljevid nate, ≡ izbere Zemljevid ali Satelit in vremensko plast. Z vklopljeno plastjo legenda in ▶ delujeta kot na vremenskem zemljevidu.
 Parcels page	Stran Parcele
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Parcele odpre seznam parcel, kot Kraji. Vsaka kartica: ime, površina, podparcele, barve kultur, temperatura, ocena škropljenja in opozorilo.
 ＋ adds a parcel on the map.	＋ doda parcelo na zemljevidu.
 The map shows all the parcels (see Parcels below).	Zemljevid kaže vse parcele (glej Parcele spodaj).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Koš hrani izbrisane parcele 15 dni; rdeča pika jih šteje.
@@ -3317,3 +3316,6 @@ Unfold the map card	Razširi kartico zemljevida
 The map card	Kartica zemljevida
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Risba parcele odpre zemljevid. Tapni njeno belo črto ali jo povleci navzgor, da se kartica strne v tanko črto; tapni črto, da jo razširiš. Brez parcel kartica ostane odprta in zažene tvojo prvo parcelo.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Parcele, nato kartica zemljevida ali ＋. Postavi buciko na njivo in pritisni Shrani. Nato izberi kulturo in datum setve.
+Several crops	Več kultur
+Icon	Ikona
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parcele odpre seznam parcel, kot Kraji. Vsaka kartica: ime, površina, podparcele, kulture, temperatura, oblika parcele v ozadju in zgoraj desno majhen trak kot semafor: zeleno škropi, rumeno previdno, rdeče ne škropi.

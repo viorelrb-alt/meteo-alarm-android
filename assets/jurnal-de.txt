@@ -1,5 +1,7 @@
-Aktuelle Version: v.3.026.01 · 29.12.2026
+Aktuelle Version: v.3.027 · 29.12.2026
 » Kurz gesagt, was diese Version bringt:
+»@parcel Form der Parzelle|Die Parzellenkarte zeigt die Form der Parzelle hinter dem Text und einen kleinen farbigen Balken wie eine Ampel (grün, gelb, rot).
+»@flag Symbol für einen Ort|Bei einem Ort mit Etikett wählst du sein Symbol: Zuhause, Eltern, Arbeit, Schule, Hütte, Berg, Meer, Garten, Herz, Flagge.
 »@map Kartenfeld|In Parzellen öffnet eine Karte mit der Zeichnung einer Parzelle die Karte; sie klappt zu einer dünnen Linie zusammen.
 »@mountain Gelände auf der Karte|Die Taste unter dem Auge öffnet das Relief der Parzelle.
 »@mountain Taste Gelände|Öffnet vom Umrissfeld aus das Relief der Parzelle.

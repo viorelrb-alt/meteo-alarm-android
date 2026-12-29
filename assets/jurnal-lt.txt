@@ -1,5 +1,7 @@
-Dabartinė versija: v.3.026.01 · 29.12.2026
+Dabartinė versija: v.3.027 · 29.12.2026
 » Trumpai, ką atneša ši versija:
+»@parcel Sklypo forma|Sklypo kortelė rodo sklypo formą už teksto ir mažą spalvotą juostą kaip šviesoforą (žalia, geltona, raudona).
+»@flag Vietovės piktograma|Vietovei su etikete pasirenki piktogramą: namai, tėvai, darbas, mokykla, trobelė, kalnas, jūra, sodas, širdis, vėliava.
 »@map Žemėlapio kortelė|Languose kortelė su lauko piešiniu atidaro žemėlapį; ji susilanksto į ploną liniją.
 »@mountain Reljefas žemėlapyje|Mygtukas po akimi atveria sklypo reljefą.
 »@mountain Mygtukas „Reljefas“|Iš kontūro langelio atveria sklypo reljefą.

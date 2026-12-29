@@ -1,5 +1,7 @@
-Huidige versie: v.3.026.01 · 29.12.2026
+Huidige versie: v.3.027 · 29.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@parcel Vorm van het perceel|De perceelkaart toont de vorm van het perceel achter de tekst en een kleine gekleurde balk als een stoplicht (groen, geel, rood).
+»@flag Pictogram voor een plaats|Voor een plaats met label kies je het pictogram: thuis, ouders, werk, school, hut, berg, zee, tuin, hart, vlag.
 »@map Kaartvak|In Percelen opent een kaart met de tekening van een perceel de kaart; hij klapt in tot een dunne lijn.
 »@mountain Terrein op de kaart|De knop onder het oog opent het reliëf van het perceel.
 »@mountain Knop Terrein|Opent vanuit het omtrekvak het reliëf van het perceel.

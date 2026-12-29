@@ -1,5 +1,7 @@
-Obecna wersja: v.3.026.01 · 29.12.2026
+Obecna wersja: v.3.027 · 29.12.2026
 » W skrócie, co przynosi ta wersja:
+»@parcel Kształt działki|Karta działki pokazuje jej kształt za tekstem i mały kolorowy pasek jak sygnalizator (zielony, żółty, czerwony).
+»@flag Ikona miejscowości|Dla miejscowości z etykietą wybierasz ikonę: dom, rodzice, praca, szkoła, chata, góry, morze, ogród, serce, flaga.
 »@map Karta mapy|W Działkach karta z rysunkiem działki otwiera mapę; zwija się do cienkiej linii.
 »@mountain Teren na mapie|Przycisk pod okiem otwiera rzeźbę działki.
 »@mountain Przycisk Teren|Z pola obrysu otwiera rzeźbę działki.

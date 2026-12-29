@@ -1,5 +1,7 @@
-Trenutna različica: v.3.026.01 · 29.12.2026
+Trenutna različica: v.3.027 · 29.12.2026
 » Na kratko, kaj prinaša ta različica:
+»@parcel Oblika parcele|Kartica parcele prikazuje njeno obliko za besedilom in majhen barvni trak kot semafor (zeleno, rumeno, rdeče).
+»@flag Ikona kraja|Za kraj z oznako izbereš ikono: dom, starši, služba, šola, koča, gora, morje, vrt, srce, zastava.
 »@map Kartica zemljevida|V Parcelah kartica z risbo parcele odpre zemljevid; strne se v tanko črto.
 »@mountain Teren na zemljevidu|Gumb pod očesom odpre relief parcele.
 »@mountain Gumb Teren|Iz okvirja obrisa odpre relief parcele.

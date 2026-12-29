@@ -434,10 +434,12 @@ public final class PlacesActivity extends Activity {
 		Tour.mark(rows, "rows");
 		// v2.153 (Viorel): the explanation at the bottom of the screen, small like the source line.
 		// v2.354: while selecting on a low screen (a phone on its side) it goes after the list, so the towns keep their room.
-		// v3.026.01 (Viorel 29.12): sideways the explanation always comes under the cards and scrolls with them.
 		boolean sideways = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		if (sideways && !sel) inner.setPadding(px(HelpButton.SIZE + 4), px(4), px(HelpButton.SIZE + 4), px(16)); // clear of the (?) button
-		LinearLayout under = sideways || sel && dm.heightPixels / dm.density < 480 ? inner : col;
+		// v3.027 (Viorel 29.12): upright the explanation is the last row of the list; sideways it stays fixed at the bottom edge, on one or two lines.
+		LinearLayout under = sideways ? col : inner;
+		sv.setFillViewport(true);
+		if (!sideways && (mode.equals("list") || sel)) inner.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1));
 		if (mode.equals("list")) {
 			under.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
 					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
@@ -859,7 +861,7 @@ public final class PlacesActivity extends Activity {
 			float nx = x;
 			String lab = labelOf(list.get(idx));
 			if (lab != null) {
-				icon(c, labelIcon(lab), nx + sp(9), y - sp(7.5f), sp(18), accent);
+				icon(c, iconOf(list.get(idx), lab), nx + sp(9), y - sp(7.5f), sp(18), accent);
 				nx += sp(22);
 			} else if (idx == 0 && autoLoc) {
 				icon(c, "pin", nx + sp(9), y - sp(7.5f), sp(18), accent);
@@ -981,6 +983,29 @@ public final class PlacesActivity extends Activity {
 		}
 	}
 
+	// --- v3.027: the icon of a labelled town -------------------------------------------------------------
+	static final String[] PICK = { "home", "parents", "work", "school", "cabin", "mountain", "sea", "garden", "heart", "flag" };
+	static final String[][] SUGGEST = { { "acas", "home" }, { "părin", "parents" }, { "paren", "parents" }, { "mama", "parents" }, { "tata", "parents" }, { "serviciu", "work" }, { "birou", "work" }, { "job", "work" }, { "școal", "school" }, { "scoal", "school" }, { "vacan", "cabin" }, { "cabană", "cabin" }, { "cabana", "cabin" }, { "munte", "mountain" }, { "munți", "mountain" }, { "mare", "sea" }, { "litoral", "sea" }, { "grădin", "garden" }, { "gradin", "garden" }, { "inim", "heart" }, { "drag", "heart" }, { "favorit", "flag" } };
+
+	private static String suggest(String l) {
+		String s = l.trim().toLowerCase();
+		for (String[] q : SUGGEST) if (s.contains(q[0])) return q[1];
+		return null;
+	}
+
+	private String iconOf(Cities.City c, String lab) {
+		try {
+			org.json.JSONObject o = new org.json.JSONObject(prefs.getString("townIcons", "{}"));
+			String i = o.optString(c.key(), "");
+			if (i.length() > 0) return i;
+		} catch (Exception e) {
+			// the old icon
+		}
+		return labelIcon(lab);
+	}
+
+	private String picked;
+
 	/** The icon of a label: a house for Home, a sprout for Farm, else a tag. */
 	private static String labelIcon(String l) {
 		String s = l.trim().toLowerCase();
@@ -1093,6 +1118,67 @@ public final class PlacesActivity extends Activity {
 			chips.addView(ch, cl);
 		}
 		box.addView(chips, lp(-1, -2, 14, 6));
+		// v3.027: the icon to choose
+		box.addView(text(Tr.t("Icon", "Icon"), 14, dim, false), lp(-1, -2, 14, 2));
+		final java.util.List<View> cells = new java.util.ArrayList<View>();
+		picked = null;
+		try {
+			picked = new org.json.JSONObject(prefs.getString("townIcons", "{}")).optString(c.key(), null);
+		} catch (Exception e) {
+			picked = null;
+		}
+		if (picked == null && old != null) picked = suggest(old);
+		final Runnable paint = new Runnable() {
+			public void run() {
+				for (int q = 0; q < cells.size(); q++) {
+					boolean on = PICK[q].equals(picked);
+					cells.get(q).setBackground(round(on ? Glass.alpha(accent, 0.18f) : cardC, px(24), on ? accent : edge));
+					cells.get(q).setSelected(on);
+				}
+			}
+		};
+		final boolean sideways = getResources().getDisplayMetrics().widthPixels > getResources().getDisplayMetrics().heightPixels;
+		final int perRow = sideways ? 10 : 5;
+		for (int rr = 0; rr < 10 / perRow; rr++) {
+			LinearLayout ir = new LinearLayout(this);
+			for (int cc = 0; cc < perRow; cc++) {
+				final int q = rr * perRow + cc;
+				FrameLayout cell = new FrameLayout(this);
+				IconView iv = new IconView(PICK[q], ink);
+				iv.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+				cell.addView(iv, new FrameLayout.LayoutParams(-1, -1));
+				cell.setClickable(true);
+				cell.setContentDescription(PICK[q]);
+				cell.setOnClickListener(new View.OnClickListener() {
+					public void onClick(View v) {
+						picked = PICK[q].equals(picked) ? null : PICK[q];
+						paint.run();
+					}
+				});
+				cells.add(cell);
+				LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, px(48), 1);
+				cl.leftMargin = cl.rightMargin = px(4);
+				cl.topMargin = px(6);
+				ir.addView(cell, cl);
+			}
+			box.addView(ir, lp(-1, -2, 0, 0));
+		}
+		paint.run();
+		in.addTextChangedListener(new TextWatcher() {
+			public void beforeTextChanged(CharSequence s, int a, int b2, int c2) {
+			}
+
+			public void onTextChanged(CharSequence s, int a, int b2, int c2) {
+			}
+
+			public void afterTextChanged(Editable e) {
+				String sg2 = suggest(e.toString());
+				if (sg2 != null) {
+					picked = sg2;
+					paint.run();
+				}
+			}
+		});
 		LinearLayout btns = new LinearLayout(this);
 		final Runnable close = new Runnable() {
 			public void run() {
@@ -1122,6 +1208,14 @@ public final class PlacesActivity extends Activity {
 			public void onClick(View v) {
 				String l = in.getText().toString().trim();
 				setLabel(c, l);
+				try {
+					org.json.JSONObject ic = new org.json.JSONObject(prefs.getString("townIcons", "{}"));
+					if (picked != null && l.length() > 0) ic.put(c.key(), picked);
+					else ic.remove(c.key());
+					prefs.edit().putString("townIcons", ic.toString()).apply();
+				} catch (Exception e) {
+					// no icon
+				}
 				Log.i(PlacesActivity.this, "LOC", l.length() > 0 ? "etichetă: " + c.name + " = " + l : "etichetă ștearsă: " + c.name);
 				close.run();
 				showList();
@@ -1138,8 +1232,9 @@ public final class PlacesActivity extends Activity {
 		});
 		box.setClickable(true);
 		android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
-		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(Math.min(dm.widthPixels, dm.heightPixels) - px(32), -2, Gravity.CENTER_HORIZONTAL | Gravity.TOP);
-		bl.topMargin = px(120);
+		boolean side = dm.widthPixels > dm.heightPixels;
+		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(side ? Math.min(dm.widthPixels - px(64), px(680)) : Math.min(dm.widthPixels, dm.heightPixels) - px(32), -2, Gravity.CENTER_HORIZONTAL | Gravity.TOP);
+		bl.topMargin = side ? px(8) : px(120);
 		shade.addView(box, bl);
 		root.addView(shade, new FrameLayout.LayoutParams(-1, -1));
 		in.requestFocus();
@@ -3104,6 +3199,12 @@ public final class PlacesActivity extends Activity {
 	/** The small explanation at the bottom of the screen. */
 	private TextView note(String t) {
 		TextView v = small(t, 12);
+		// v3.027: sideways the note is fixed at the bottom edge: at most two lines, the text shrinks to fit
+		if (getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) {
+			v.setMaxLines(2);
+			v.setEllipsize(android.text.TextUtils.TruncateAt.END);
+			v.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
+		}
 		v.setPadding(px(20), px(6), px(HelpButton.SIZE + 4), px(14)); // the (?) button stands at its right
 		return v;
 	}
@@ -3144,7 +3245,7 @@ public final class PlacesActivity extends Activity {
 	}
 
 	private TextView pillText(String t, boolean filled) {
-		TextView v = text(t, 15, filled ? priInk : ink, true);
+		TextView v = fit(t, 15, filled ? priInk : ink, true, 1);
 		v.setGravity(Gravity.CENTER);
 		v.setMinHeight(px(48));
 		v.setPadding(px(14), 0, px(14), 0);
@@ -3269,6 +3370,15 @@ public final class PlacesActivity extends Activity {
 			h.addCircle(12, 10, 2.2f, Path.Direction.CW);
 			break;
 		default:
+			if (java.util.Arrays.asList(PICK).contains(name) || name.equals("flag")) {
+				c.restore();
+				c.save();
+				c.translate(cx - 12 * s, cy - 12 * s);
+				c.scale(s, s);
+				LineIcon.draw(c, p, name, color);
+				c.restore();
+				return;
+			}
 			break;
 		}
 		c.drawPath(h, p);

@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, teeman värissä, avaa molemmat laatikot ja toistaa tunnit yksi kerrallaan: 6 ennen ja 6 jälkeen painamishetken (vanhemmat tunnit ladataan ensin uudelleen). Yhden kierroksen jälkeen ne sulkeutuvat. Sama kaikilla kartoilla.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	Lohkot-, haku- ja maanjäristyskartat näyttävät myös sinisen pisteesi; ⌖ keskittää kartan sinuun, ≡ valitsee Kartan tai Satelliitin ja säätason. Kun taso on päällä, selite ja ▶ toimivat kuten säkartalla.
 Parcels page	Lohkot-sivu
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Lohkot avaa lohkojen luettelon, kuten Paikkakunnat. Jokainen kortti: nimi, pinta-ala, osalohkot, kasvien värit, lämpötila, ruiskutusarvio ja varoitus.
 ＋ adds a parcel on the map.	＋ lisää lohkon kartalle.
 The map shows all the parcels (see Parcels below).	Kartta näyttää kaikki lohkot (katso Lohkot alla).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Roskakori säilyttää poistettuja lohkoja 15 päivää; punainen piste laskee ne.
@@ -3317,3 +3316,6 @@ Unfold the map card	Avaa karttakortti
 The map card	Karttakortti
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	Lohkon piirros avaa kartan. Napauta sen valkoista viivaa tai vedä sitä ylös, niin kortti taittuu ohueksi viivaksi; napauta viivaa avataksesi sen. Ilman lohkoja kortti pysyy auki ja aloittaa ensimmäisen lohkosi.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Lohkot, sitten karttakortti tai ＋. Aseta nuppineula pellolle ja paina Tallenna. Valitse sitten kasvi ja kylvöpäivä.
+Several crops	Useita viljoja
+Icon	Kuvake
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Lohkot avaa lohkojen luettelon, kuten Paikat. Jokainen kortti: nimi, ala, alalohkot, viljat, lämpötila, lohkon muoto taustalla ja oikealla ylhäällä pieni palkki kuin liikennevalo: vihreä ruiskuta, keltainen varovasti, punainen älä ruiskuta.

@@ -2086,7 +2086,6 @@ The legend and the hours stand in one row at the bottom of the map, with the sam
 ▶, in the theme's colour, opens both boxes and plays the hours one by one: 6 before and 6 after the moment you press it (older hours are downloaded again first). After one pass they fold back. The same on every map.	▶, in de kleur van het thema, opent beide vakken en speelt de uren na elkaar af: 6 voor en 6 na het moment dat je drukt (oudere uren worden eerst opnieuw geladen). Na één ronde klappen ze weer in. Op elke kaart hetzelfde.
 The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.	De kaarten Percelen, zoeken en aardbevingen tonen ook je blauwe stip; ⌖ centreert de kaart op jou, ≡ kiest Kaart of Satelliet en een weerlaag. Met een actieve laag werken legenda en ▶ zoals op de weerkaart.
 Parcels page	Pagina Percelen
-⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops' colours, the temperature, the spray verdict and the warning.	⚙︎ › Percelen opent de lijst van percelen, zoals Plaatsen. Elke kaart: naam, oppervlakte, deelpercelen, kleuren van de gewassen, temperatuur, spuitoordeel en waarschuwing.
 ＋ adds a parcel on the map.	＋ voegt een perceel toe op de kaart.
 The map shows all the parcels (see Parcels below).	De kaart toont alle percelen (zie Percelen hieronder).
 The bin keeps deleted parcels 15 days; its red dot counts them.	De prullenbak bewaart verwijderde percelen 15 dagen; de rode stip telt ze.
@@ -3317,3 +3316,6 @@ Unfold the map card	Klap het kaartvak uit
 The map card	Het kaartvak
 The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.	De tekening van een perceel opent de kaart. Tik op de witte lijn of sleep hem omhoog om de kaart tot een dunne lijn in te klappen; tik op de lijn om hem uit te klappen. Zonder percelen blijft de kaart open en start je eerste perceel.
 ⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.	⚙︎ › Percelen, dan het kaartvak of ＋. Zet de speld op het veld en tik op Opslaan. Kies daarna het gewas en de zaaidatum.
+Several crops	Meerdere gewassen
+Icon	Pictogram
+⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Percelen opent de lijst met percelen, zoals Plaatsen. Elke kaart: naam, oppervlakte, deelpercelen, de gewassen, de temperatuur, de vorm van het perceel op de achtergrond en rechtsboven een kleine balk als een stoplicht: groen spuiten, geel opletten, rood niet spuiten.

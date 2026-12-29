@@ -595,6 +595,20 @@ public final class FarmActivity extends Activity {
 				Log.i(FarmActivity.this, "FERMIER", "lista parcelelor: harta");
 				showList();
 				centerMe = false;
+				// v3.027 (Viorel 29.12): the map opens on the first parcel, as large as it fits, its card closed, with the ground's elements on
+				final List<Parcels.Parcel> firstOnes = Parcels.sorted(FarmActivity.this);
+				if (!firstOnes.isEmpty() && listMap != null) {
+					listOpen = -1;
+					listPick = firstOnes.get(0).id;
+					TerrainLayer.set(FarmActivity.this, true);
+					terrainRefresh();
+					cardStrip();
+					listMap.post(new Runnable() {
+						public void run() {
+							if (listMap != null && listOpen < 0) focusParcel(firstOnes.get(0).id);
+						}
+					});
+				}
 				locate();
 			}
 
@@ -1677,12 +1691,39 @@ public final class FarmActivity extends Activity {
 		// Never so little room that the map zooms far out: then the parcel may reach under the legend.
 		m.extraRight = land() ? px(40) : 0;
 		m.extraBottom = land() ? px(48) : px(30);
+		// v3.027 (Viorel 29.12): sideways, with a card open at one edge the parcel is centred in the free room at the other side
+		float left = 0;
+		if (land() && listOpen >= 0 && Parcels.all(this).size() > 1) {
+			int room = stripSide + px(12) + px(8);
+			if (cardLeft) left = room + px(46);
+			else m.extraRight = room + px(HelpButton.ROOM);
+		}
 		if (!land() && m.getHeight() > 0) top = Math.min(top, m.getHeight() - listCards - m.extraBottom - px(110) - px(100));
-		m.focusIn(id, 0, top);
+		m.focusIn(id, left, top);
 		if (listLegend != null) listLegend.values(m.terrainShown());
 	}
 
 	/** v3.021: parcel ID's card opened (the others stay names), the map on it. */
+	/** v3.027 (Viorel 29.12): sideways the open card stands at the edge nearest to where it was touched (true: left). */
+	private boolean cardLeft;
+
+	/** The x of the view's middle in the screen, by its parents (the row's scroll counted). */
+	private float centreX(View v) {
+		float x = v.getWidth() / 2f;
+		View c = v;
+		while (c != null && c != root) {
+			x += c.getLeft() - (c.getParent() instanceof View ? ((View) c.getParent()).getScrollX() : 0);
+			c = c.getParent() instanceof View ? (View) c.getParent() : null;
+		}
+		return x;
+	}
+
+	private void openCard(long id, float touchX) {
+		int w = getResources().getDisplayMetrics().widthPixels;
+		if (touchX >= 0 && land()) cardLeft = touchX < w / 2f;
+		openCard(id);
+	}
+
 	private void openCard(long id) {
 		listOpen = listPick = id;
 		legendOpen = false;
@@ -2255,7 +2296,7 @@ public final class FarmActivity extends Activity {
 				// v6.10 (Viorel): the map zooms on the parcel with a bubble of its name; a second tap
 				// v3.013 (Viorel 27.12): the corners open only from "Coordinates".
 				Log.i(FarmActivity.this, "FERMIER", "parcelă arătată pe hartă: " + p.name);
-				openCard(id);
+				openCard(id, listMap != null ? listMap.lastDownX : -1);
 			}
 		});
 		m.setOutsideTap(new Runnable() {
@@ -2388,6 +2429,36 @@ public final class FarmActivity extends Activity {
 			sl = new FrameLayout.LayoutParams(side, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.RIGHT);
 			sl.setMargins(0, 0, px(4), px(HelpButton.ROOM));
 			strip = sv;
+		} else if (land && names && listOpen >= 0 && Parcels.get(this, listOpen) != null) {
+			// v3.027 (Viorel 29.12): sideways the open card stands at the nearest edge (left or right), the other parcels stay as names in the row beside it
+			FrameLayout dock = new FrameLayout(this);
+			Parcels.Parcel op = Parcels.get(this, listOpen);
+			FrameLayout.LayoutParams ol = new FrameLayout.LayoutParams(side, side, Gravity.BOTTOM | (cardLeft ? Gravity.LEFT : Gravity.RIGHT));
+			ol.setMargins(cardLeft ? mg + px(46) : mg, 0, mg, 0); // at the left the map's buttons keep their column
+			dock.addView(squareCard(op, side, tab, fonts), ol);
+			final android.widget.HorizontalScrollView hv = new android.widget.HorizontalScrollView(this);
+			hv.setHorizontalScrollBarEnabled(false);
+			hv.setClipToPadding(false);
+			hv.setPadding(mg, 0, mg, 0);
+			inner = new LinearLayout(this);
+			inner.setGravity(Gravity.BOTTOM);
+			int n = 0;
+			for (int k = 0; k < all.size(); k++) {
+				Parcels.Parcel p = all.get(k);
+				if (p.id == listOpen) continue;
+				LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+				if (n++ > 0) cl.leftMargin = gap;
+				inner.addView(nameChip(p, tab), cl);
+			}
+			hv.addView(inner);
+			FrameLayout.LayoutParams hl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM);
+			if (cardLeft) hl.leftMargin = side + 2 * mg + px(46);
+			else hl.rightMargin = side + 2 * mg;
+			dock.addView(hv, hl);
+			AutoScroll.attach(hv, inner);
+			sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, side, Gravity.BOTTOM);
+			sl.setMargins(0, 0, px(HelpButton.ROOM), mg + px(14) + up);
+			strip = dock;
 		} else {
 			// One row at the bottom, the first parcel at the left.
 			final android.widget.HorizontalScrollView hv = new android.widget.HorizontalScrollView(this);
@@ -2422,6 +2493,7 @@ public final class FarmActivity extends Activity {
 			}
 		}
 		cardsView = strip;
+		listSide = land && !names ? side : land && names && listOpen >= 0 && !cardLeft && Parcels.get(this, listOpen) != null ? side + px(HelpButton.ROOM) : 0; // the scale and legend keep clear of a card at the right
 		listBox.addView(strip, at, sl);
 		View ringed = inner.getChildAt(0);
 		for (int k = 0; names && k < all.size(); k++) if (all.get(k).id == listOpen && k < inner.getChildCount()) ringed = inner.getChildAt(k);
@@ -2449,7 +2521,7 @@ public final class FarmActivity extends Activity {
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				Log.i(FarmActivity.this, "FERMIER", "caseta parcelei deschisă: " + p.name);
-				openCard(p.id);
+				openCard(p.id, centreX(v));
 			}
 		});
 		return t;

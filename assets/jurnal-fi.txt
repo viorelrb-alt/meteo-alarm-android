@@ -1,5 +1,7 @@
-Nykyinen versio: v.3.026.01 · 29.12.2026
+Nykyinen versio: v.3.027 · 29.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»@parcel Lohkon muoto|Lohkokortti näyttää lohkon muodon tekstin takana ja pienen värillisen palkin kuin liikennevalo (vihreä, keltainen, punainen).
+»@flag Paikan kuvake|Nimilapulliselle paikalle valitset kuvakkeen: koti, vanhemmat, työ, koulu, mökki, vuori, meri, puutarha, sydän, lippu.
 »@map Karttakortti|Lohkoissa lohkon piirroksella varustettu kortti avaa kartan; se taittuu ohueksi viivaksi.
 »@mountain Maasto kartalla|Silmän alla oleva painike avaa lohkon korkeustiedot.
 »@mountain Maasto-painike|Avaa rajauksen ruudusta lohkon korkeustiedot.
