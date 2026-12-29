@@ -1,5 +1,6 @@
-Version actuelle : v.3.027 · 29.12.2026
+Version actuelle : v.3.028 · 29.12.2026
 » En bref, ce qu’apporte cette version :
+»@map Carte sur la dernière parcelle|La carte s’ouvre sur la dernière parcelle ouverte ou, s’il n’y en a pas, là où tu es. Les cartes de parcelle ont la hauteur de celles des lieux.
 »@parcel Forme de la parcelle|La carte de la parcelle montre sa forme derrière le texte et une petite barre colorée comme un feu (vert, jaune, rouge).
 »@flag Icône du lieu|Pour un lieu avec étiquette, tu choisis son icône : maison, parents, travail, école, cabane, montagne, mer, jardin, cœur, drapeau.
 »@map Carte du plan|Dans Parcelles, une carte avec le dessin d’une parcelle ouvre la carte ; elle se replie en une ligne fine.

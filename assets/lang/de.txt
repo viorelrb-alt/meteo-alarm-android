@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Mehrere Kulturen
 Icon	Symbol
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parzellen öffnet die Liste der Parzellen, wie bei Orte. Jede Karte: Name, Fläche, Teilparzellen, die Kulturen, Temperatur, dahinter die Form der Parzelle und oben rechts ein kleiner Balken wie eine Ampel: grün spritzen, gelb Vorsicht, rot nicht spritzen.
+The map opens on the parcel you opened last, or where you are.	Die Karte öffnet sich auf der zuletzt geöffneten Parzelle oder dort, wo du bist.

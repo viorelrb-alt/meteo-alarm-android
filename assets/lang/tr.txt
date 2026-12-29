@@ -3253,3 +3253,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Birden çok ürün
 Icon	Simge
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Parseller, Yerler gibi parsel listesini açar. Her kart: ad, alan, alt parseller, ürünler, sıcaklık, arkada parselin şekli ve sağ üstte trafik ışığı gibi küçük bir çubuk: yeşil ilaçla, sarı dikkat, kırmızı ilaçlama.
+The map opens on the parcel you opened last, or where you are.	Harita son açtığın parselde veya bulunduğun yerde açılır.

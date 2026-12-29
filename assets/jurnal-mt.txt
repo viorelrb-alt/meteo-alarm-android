@@ -1,5 +1,6 @@
-Verżjoni attwali: v.3.027 · 29.12.2026
+Verżjoni attwali: v.3.028 · 29.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»@map Mappa fl-aħħar biċċa raba’|Il-mappa tinfetaħ fuq l-aħħar biċċa raba’ miftuħa jew, jekk m’hemm xejn, fejn int. Il-kartijiet tal-bċejjeċ tar-raba’ għandhom l-istess għoli bħal tal-postijiet.
 »@parcel Forma tal-għalqa|Il-karta tal-għalqa turi l-forma tagħha wara t-test u xriti żgħira kkuluriti bħal sinjali tat-traffiku (aħdar, isfar, aħmar).
 »@flag Ikona tal-post|Għal post b'tikketta tagħżel l-ikona tiegħu: dar, ġenituri, xogħol, skola, kabina, muntanja, baħar, ġnien, qalb, bandiera.
 »@map Karta tal-mappa|F’Għelieqi, karta b’disinn ta’ għalqa tiftaħ il-mappa; tinġema’ f’linja rqiqa.

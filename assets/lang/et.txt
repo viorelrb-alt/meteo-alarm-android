@@ -3319,3 +3319,4 @@ The drawing of a parcel opens the map. Tap its white line or drag it up to fold 
 Several crops	Mitu kultuuri
 Icon	Ikoon
 ⚙︎ › Parcels opens the list of parcels, like Towns. Each card: name, area, subparcels, the crops, the temperature, the parcel's shape behind and, at the top right, a small bar like a traffic light: green spray, yellow take care, red do not spray.	⚙︎ › Põllud avab põldude loendi, nagu Kohad. Iga kaart: nimi, pindala, alapõllud, kultuurid, temperatuur, taustal põllu kuju ja üleval paremal väike riba nagu valgusfoor: roheline pritsi, kollane ettevaatust, punane ära pritsi.
+The map opens on the parcel you opened last, or where you are.	Kaart avaneb viimati avatud põllul või seal, kus oled.

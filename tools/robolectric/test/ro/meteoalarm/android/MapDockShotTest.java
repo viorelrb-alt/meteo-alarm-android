@@ -148,6 +148,7 @@ public class MapDockShotTest {
 			Parcels.put(app, p);
 		}
 		Fetcher.prefs(app).edit().putBoolean("dark", dark).commit();
+		if (System.getProperty("last") != null) Fetcher.prefs(app).edit().putLong("farm_last_parcel", 11 + Integer.parseInt(System.getProperty("last"))).commit(); // v3.028: the parcel opened last
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("dark", dark));
 		a = ctl.get();
 		size(false);
@@ -156,8 +157,10 @@ public class MapDockShotTest {
 		shot(false, "01-list-p");
 		if (n == 0) return;
 		tap("Vezi parcelele pe hartă");
+		ShadowLooper.idleMainLooper();
 		shot(false, "02-map-p");
 		turn(true);
+		ShadowLooper.idleMainLooper();
 		shot(true, "03-map-l");
 		if (n < 2) return;
 		// the last chip (at the right): the card goes to the right; a chip at the left: the card goes to the left

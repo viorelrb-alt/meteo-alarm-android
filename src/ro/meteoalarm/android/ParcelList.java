@@ -651,7 +651,7 @@ final class ParcelList {
 		 */
 		private float lay(Canvas c, float w, float h) {
 			float x = k.px(18) + (select ? k.px(28) + k.px(12) : 0);
-			float top = k.px(14);
+			float top = k.px(12);
 			final float tile = 0;
 			if (o.shape != null && c != null) ParcelShape.draw(c, p, w / 2 - Math.min(w * 0.42f, k.px(170)) / 2, k.px(10), Math.min(w * 0.42f, k.px(170)), h - k.px(20), o.shape, o.shapeCols, k.px(1.4f), 0.34f);
 			if (o.verdict.length() > 0 && o.hasCrop && c != null) { // v3.027: the traffic light, same size everywhere, no text
@@ -684,7 +684,7 @@ final class ParcelList {
 				under = ry;
 				right -= rw + k.px(10);
 			}
-			float ns = sp(22) * (k.ts > 1f ? 0.82f : 1f); // v3.027: a little smaller when the text is enlarged
+			float ns = sp(20) * (k.ts > 1f ? 0.82f : 1f); // v3.027: a little smaller when the text is enlarged
 			float y = top + ns * 0.95f;
 			String nm = list.get(idx).name;
 			java.util.List<String> name = wrap(nm, right - x, true, ns);
@@ -697,10 +697,10 @@ final class ParcelList {
 				name.add(l2.trim() + "…");
 			}
 			for (int i = 0; i < name.size(); i++) {
-				if (i > 0) y += ns * 1.18f;
+				if (i > 0) y += ns * 1.12f;
 				if (c != null) text(c, true, ns, name.get(i), x, y, k.ink, Paint.Align.LEFT);
 			}
-			y += sp(14) * 1.45f;
+			y += sp(14) * 1.4f;
 			if (o.line2.length() > 0) {
 				java.util.List<String> l2 = wrap(o.line2, right - x, false, sp(14));
 				for (int i = 0; i < l2.size(); i++) {
@@ -712,7 +712,7 @@ final class ParcelList {
 			final boolean multi = o.crops.size() > 1;
 			if (!cr.isEmpty()) {
 				float fs = sp(14.5f), sw = fs * 0.85f, cx = x;
-				y += fs * 1.6f;
+				y += fs * 1.5f;
 				for (int i = 0; i < cr.size(); i++) {
 					p.setTypeface(Fonts.reg(act));
 					p.setTextSize(fs);
@@ -741,8 +741,9 @@ final class ParcelList {
 			}
 			float bottom = Math.max(Math.max(y + k.px(5) + top, under + k.px(10)), tile > 0 ? top + tile + k.px(14) : 0);
 			// v3.027: every card has the same size, as the towns' cards
-			float fixedH = sp(124);
-			bottom = fixedH;
+			// v3.028 (Viorel 29.12): the same height as a town's card (its minimum 104 dp, or what its texts need when enlarged)
+			float fixedH = Math.max(k.px(104), Math.max(k.px(16) + sp(21) + sp(14) * 1.35f + sp(13) * 1.45f + sp(6) + k.px(14), sp(34) * 1.2f + sp(14) * 1.4f + k.px(30)));
+			bottom = Math.max(fixedH, y + k.px(9)); // enlarged, a card grows just enough to show all its texts
 			if (c != null) duePill.setEmpty();
 			boolean due = SHOW_ASK && o.due >= 0 && !select;
 			if (SHOW_WARN || due) {

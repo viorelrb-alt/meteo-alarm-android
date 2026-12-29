@@ -1,5 +1,6 @@
-Huidige versie: v.3.027 · 29.12.2026
+Huidige versie: v.3.028 · 29.12.2026
 » Kort gezegd, wat deze versie brengt:
+»@map Kaart op het laatste perceel|De kaart opent op het laatst geopende perceel of, als er geen is, waar je bent. Perceelkaarten zijn even hoog als de kaarten van plaatsen.
 »@parcel Vorm van het perceel|De perceelkaart toont de vorm van het perceel achter de tekst en een kleine gekleurde balk als een stoplicht (groen, geel, rood).
 »@flag Pictogram voor een plaats|Voor een plaats met label kies je het pictogram: thuis, ouders, werk, school, hut, berg, zee, tuin, hart, vlag.
 »@map Kaartvak|In Percelen opent een kaart met de tekening van een perceel de kaart; hij klapt in tot een dunne lijn.

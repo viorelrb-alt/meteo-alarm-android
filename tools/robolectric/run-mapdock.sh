@@ -8,4 +8,4 @@ CPL="$(ls lib/*.jar | tr '\n' ':')"
 CP="$REPO/build/classes:t_out:stub_out:$CPL"
 javac -encoding UTF-8 -nowarn -cp "$CP" -d t_out test/ro/meteoalarm/android/CropShotTest.java test/ro/meteoalarm/android/MapDockShotTest.java 2>&1 | grep -v "Picked\|Note:"
 APK=$(ls $REPO/build/MeteoAlarmAndroid-v*.apk | grep -v direct | head -1)
-java -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -Dout=$1 -Dts=$2 -Ddark=$3 -D${4:-phone}=true -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.MapDockShotTest 2>&1 | grep -v "Picked up" | grep -i -A8 "fail\|exception\|error\|OK "
+java -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -Dout=$1 -Dts=$2 -Ddark=$3 -D${4:-phone}=true $EXTRA -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.MapDockShotTest 2>&1 | grep -v "Picked up" | grep -i -A8 "fail\|exception\|error\|OK "
