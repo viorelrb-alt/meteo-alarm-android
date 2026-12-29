@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.028.01 · 29.12.2026
+Nykyinen versio: v.3.028.02 · 29.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »@map Kartta viimeisellä lohkolla|Kartta avautuu viimeksi avatulle lohkolle tai, jos sellaista ei ole, siihen paikkaan, jossa olet. Lohkokortit ovat yhtä korkeita kuin paikkojen kortit.
 »@parcel Lohkon muoto|Lohkokortti näyttää lohkon muodon tekstin takana ja pienen värillisen palkin kuin liikennevalo (vihreä, keltainen, punainen).

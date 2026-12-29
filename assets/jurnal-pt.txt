@@ -1,4 +1,4 @@
-Versão atual: v.3.028.01 · 29.12.2026
+Versão atual: v.3.028.02 · 29.12.2026
 » Em resumo, o que traz esta versão:
 »@map Mapa na última parcela|O mapa abre na última parcela aberta ou, se não houver, onde estás. Os cartões das parcelas têm a altura dos das localidades.
 »@parcel Forma da parcela|O cartão da parcela mostra a forma dela atrás do texto e uma barra colorida pequena como um semáforo (verde, amarelo, vermelho).

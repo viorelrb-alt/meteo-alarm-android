@@ -56,7 +56,7 @@ public class ZoneLogTest {
 		Locale.setDefault(new Locale("ro", "RO"));
 		long h = 3600000L;
 		Cities.City pisa = new Cities.City("it", "Toscana", "Pisa", 43.7, 10.4, "Pisa");
-		Cities.City fio = new Cities.City("it", "Sondrio", "Fiorenza", 46, 9.8, "");
+		Cities.City fio = new Cities.City("it", "Qqq", "Fiorenza", 46, 9.8, "");
 		Cities.City ro = new Cities.City("Călărași", "Călărași", 44.2, 27.3);
 		Cities.City odd = new Cities.City("it", "", "Borgo", 45, 9, "");
 		String other = entry("Sardegna", "Yellow Wind Warning", NOW - h, NOW + h);

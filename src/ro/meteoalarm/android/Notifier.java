@@ -161,8 +161,10 @@ final class Notifier {
 				for (Warnings.Warn wr : ws) {
 					// v5.00 (Viorel): ⚙︎ › Tornade off: no tornado notices (the other NWS warnings stay).
 					if (wr.nws && !tornadoes(ctx) && wr.type.toLowerCase(java.util.Locale.US).contains("tornado")) continue;
-					String key = "nW_" + Warnings.fold(c.key() + "_" + wr.level + "_" + wr.type + "_" + wr.from).replaceAll("[^a-z0-9_]+", "");
-					if (p.getLong(key, 0) > 0) continue;
+					// v3.028.02 (Viorel 29.12: the same warning for Pisa twice): the town without its point, which moves
+					// with the phone. The old key is still looked at, so the update itself does not notify again.
+					String key = warnKey(c.country + "_" + c.county + "_" + c.name, wr);
+					if (p.getLong(key, 0) > 0 || p.getLong(warnKey(c.key(), wr), 0) > 0) continue;
 					p.edit().putLong(key, now).apply();
 					String lvl = T.warn[Math.max(0, Math.min(2, wr.level - 1))];
 					String title = c.name + " | " + Tr.t("Warning", "Avertizare") + " " + T.warnCode.toLowerCase() + " " + lvl.toLowerCase();
@@ -187,6 +189,11 @@ final class Notifier {
 		} catch (Exception e) {
 			Log.e(ctx, "NOTIF", "verificarea notificărilor", e);
 		}
+	}
+
+	/** The mark of a warning already notified for TOWN. */
+	static String warnKey(String town, Warnings.Warn w) {
+		return "nW_" + Warnings.fold(town + "_" + w.level + "_" + w.type + "_" + w.from).replaceAll("[^a-z0-9_]+", "");
 	}
 
 	/**

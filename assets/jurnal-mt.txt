@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.028.01 · 29.12.2026
+Verżjoni attwali: v.3.028.02 · 29.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »@map Mappa fl-aħħar biċċa raba’|Il-mappa tinfetaħ fuq l-aħħar biċċa raba’ miftuħa jew, jekk m’hemm xejn, fejn int. Il-kartijiet tal-bċejjeċ tar-raba’ għandhom l-istess għoli bħal tal-postijiet.
 »@parcel Forma tal-għalqa|Il-karta tal-għalqa turi l-forma tagħha wara t-test u xriti żgħira kkuluriti bħal sinjali tat-traffiku (aħdar, isfar, aħmar).

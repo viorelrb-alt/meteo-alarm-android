@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.028.01 · 29.12.2026
+Versiunea curentă: v.3.028.02 · 29.12.2026
 » Pe scurt, ce aduce această versiune:
 »@map Harta pe ultima parcelă|Harta se deschide pe parcela deschisă ultima dată sau, dacă nu e niciuna, pe locul unde ești. Casetele parcelelor au înălțimea celor de la Localități.
 »@parcel Forma parcelei|Caseta parcelei arată forma ei în fundal și o bară mică colorată ca un semafor (verde, galben, roșu).

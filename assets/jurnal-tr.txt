@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.028.01 · 29.12.2026
+Geçerli sürüm: v.3.028.02 · 29.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »@map Harita son parselde|Harita son açtığın parselde, yoksa bulunduğun yerde açılır. Parsel kartları yerlerin kartlarıyla aynı yüksekliktedir.
 »@parcel Parsel şekli|Parsel kartı, parselin şeklini yazının arkasında ve trafik ışığı gibi küçük renkli bir çubuk (yeşil, sarı, kırmızı) gösterir.

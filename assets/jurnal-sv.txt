@@ -1,4 +1,4 @@
-Nuvarande version: v.3.028.01 · 29.12.2026
+Nuvarande version: v.3.028.02 · 29.12.2026
 » Kort sagt, vad den här versionen ger:
 »@map Karta på senaste fältet|Kartan öppnas på det fält du öppnade senast eller, om inget, där du är. Fältkorten är lika höga som ortskorten.
 »@parcel Skiftets form|Skiftkortet visar skiftets form bakom texten och ett litet färgat streck som ett trafikljus (grönt, gult, rött).
