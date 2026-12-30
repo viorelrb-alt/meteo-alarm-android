@@ -272,6 +272,22 @@ public class DragShotTest {
 		e.recycle();
 	}
 
+	/** v3.030.04: sideways two columns: the card goes where the finger is, with the finger down. */
+	private void dragCols() throws Exception {
+		String before = order(a);
+		View r = rowAt(1), t = rowAt(4);
+		float x = r.getWidth() - 20, y = 100;
+		float dx = t.getLeft() - r.getLeft(), dy = t.getTop() - r.getTop();
+		System.out.println("DRAG cols row " + r.getWidth() + "x" + r.getHeight() + " to " + dx + "," + dy);
+		touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 20; i++) touch(r, android.view.MotionEvent.ACTION_MOVE, x + dx * i / 20, y + dy * i / 20, i * 10);
+		touch(r, android.view.MotionEvent.ACTION_UP, x + dx, y + dy, 300);
+		String after = order(a);
+		System.out.println("DRAG cols: " + before + " -> " + after);
+		String[] b = before.split(" \\| "), c = after.split(" \\| ");
+		check(c[4].equals(b[1]), "two columns: the card reached the cell under the finger: " + after);
+	}
+
 	/** v3.030.04: a card dragged with the finger down goes over as many places as the finger does; a cancel gives it back. */
 	private void dragCheck() throws Exception {
 		String before = order(a);
@@ -654,6 +670,7 @@ public class DragShotTest {
 				String o = "-" + n + (l ? "-l" : "");
 				shot("select" + o);
 				if (n == 7 && !l) dragCheck();
+				if (n == 7 && l) dragCols();
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
