@@ -246,7 +246,7 @@ final class EditPage {
 		dc.addView(declared);
 		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
 		dl.leftMargin = px(10);
-		two.addView(dc, dl);
+		two.addView(Tour.mark(dc, "sowdate"), dl);
 		body.addView(Tour.mark(two, "area"));
 		body.addView(tv(Tr.t("The statistics use the declared area when there is one.", "Statisticile folosesc suprafața declarată, dacă există."), 13, false, dim), wide(6));
 

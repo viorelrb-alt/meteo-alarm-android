@@ -3390,3 +3390,62 @@ Losses, kg/ha	Hävikki, kg/ha
 Observed	Havaittu
 How much	Kuinka paljon
 Counted	Laskettu
+Minimize	Pienennä
+Guide: touch to open, hold and drag to move	Opas: avaa napauttamalla, siirrä pitämällä painettuna ja vetämällä
+Stop the guide	Pysäytä opas
+Add a parcel	Lisää lohko
+Note a work	Kirjaa työ
+Choose a crop	Valitse kasvi
+Look at "Today"	Katso ”Tänään”
+Look at the Statistics	Katso tilastot
+Copy and export	Kopio ja vienti
+Exit Farmer mode	Poistu viljelijätilasta
+What do you want to do now?	Mitä haluat tehdä nyt?
+Which work?	Mikä työ?
+Which parcel?	Mikä lohko?
+Got it	Selvä
+In this window	Tässä ikkunassa
+What else do you want?	Mitä muuta haluat tehdä?
+What does it mean?	Mitä tämä tarkoittaa?
+Where does the number come from?	Mistä luku tulee?
+When was it updated?	Milloin päivitetty?
+Take me to…	Vie minut kohtaan…
+What do I want to do?	Mitä haluan tehdä?
+How can I help?	Miten voin auttaa?
+Other questions	Muut kysymykset
+The parcels	Lohkot
+"Today" of this parcel	Tämän lohkon ”Tänään”
+Statistics of this parcel	Tämän lohkon tilastot
+Edit this parcel	Muokkaa tätä lohkoa
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Jos olet jo kirjannut valmisteen, se on valittuna annoksineen: tarkista ja paina Tallenna. Jos et, kirjoita se täydellä lomakkeella.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Valitse kasvi ja kylvöpäivä. Ne tallentuvat lohkon historiaan. Sitten Tallenna.
+Check the harvest date. Moisture and losses are optional. Then Save.	Tarkista korjuupäivä. Kosteus ja tappiot ovat valinnaisia. Sitten Tallenna.
+Check the harvest date, then Save.	Tarkista korjuupäivä, sitten Tallenna.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Kirjoita annettu vesi mm:nä ja päivä. Se menee vesitaseeseen. Sitten Tallenna.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Kirjoita, mitä mittasit: sade, maan kosteus, alin ja ylin lämpötila. Sade ja lämpötilat korvaavat mallin arvot sille päivälle. Sitten Tallenna.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Valitse, mitä näit: rikkakasveja, tauti, tuholaisia tai kasveja neliömetrillä. Sitten Tallenna.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Kirjoita valmiste. Vaikuttava aine, annos ja varoaika ovat valinnaisia. Sitten Tallenna.
+Write your note and Save. It stays in the parcel's history.	Kirjoita muistiinpano ja tallenna. Se jää lohkon historiaan.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Lohkojesi luettelo kasveineen ja niiden vaiheineen. Avaa lohko napauttamalla. + lisää lohkon kartalle.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operatiivinen: ruiskutusikkuna seuraaville tunneille ja mitä tehdä tänään. Pisteet tulevat tuulesta, pisaroiden kuivumisesta (Delta-T, Stull 2011) ja lämpötilasta. Vihreä on hyvä, keltainen vaatii varovaisuutta, punainen on varoitus.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Riskit: halla, helle, tuuli ja %1-riski 48 tunnissa, ennustetuista märän lehden tunneista. Ne ovat säämallien arvioita: tarkista pellolla.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Tänään: mitä tänään on tehtävä, lohko lohkolta. Jokainen rivi kertoo miksi, esimerkiksi että kypsyminen arvioidaan päivämäärästä.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Päiväkirja: kaikkien lohkojen kaikki kirjaukset, uusimmat ensin. Ylänapit suodattavat ne lajin mukaan.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Tuotanto: odotettu korjuupäivä, laskettu kylvöstä kertyneistä lämpösummista, tai päivä, jonka asetit kohdassa Muokkaa lohkoa.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historia: lohkon kaudet, niiden vertailu, kaikki kirjaukset ja viennit.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Muokkaa lohkoa: nimi, ala, jako, koordinaatit, kasvi, lajike ja kylvöpäivä. Kasvin tai päivän muutos kirjataan lohkon historiaan; aiempi jää sinne.
+Here you note what you did on the parcels and read what the app works out for them.	Tässä kirjaat, mitä teit lohkoilla, ja luet, mitä sovellus laskee niille.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Vesi ja maa: maan vesivaranto on arvio. Sovellus ei tunne maatasi ja olettaa %1 mm juurivyöhykkeessä. Se aloittaa puolillaan %2 päivää sitten, lisää sateen ja kastelun ja vähentää kasvin käyttämän veden (ET0 sääläheteestä tai Hargreaves–Samani-kaava, kerrottuna kasvikertoimella). Mittaamasi sade korvaa mallin sateen sille päivälle.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Kausi: kasvin vaihe lasketaan lämpösummasta, kylvöpäivästä kertyneestä lämmöstä. Valitse kasvi ja kylvöpäivä kohdassa Muokkaa lohkoa nähdäksesi vaiheen.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Kausi: kasvin vaihe lasketaan lämpösummasta, kylvöpäivästä kertyneestä lämmöstä. Kasville %1: %2 (vuorokausiasteet). Sovellus näyttää viimeksi ohitetun vaiheen. Rajat koskevat kasvityyppiä, eivät lajiketta. Ne ovat arvioita: tarkista pellolla.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Säätiedot tulevat Open-Meteosta (mallit). Maa ja riskit ovat arvioita. Ruiskutusikkuna on pistemäärä tuulesta, pisaroiden kuivumisesta ja lämpötilasta; tautiriski tulee ennustetuista märän lehden tunneista. Mitä kirjaat (mittaukset, kastelu, käsittelyt), on sinun ja menee lohkon historiaan.
+I do not have the time of this data.	Minulla ei ole näiden tietojen kellonaikaa.
+The data of this parcel were updated at %1.	Tämän lohkon tiedot päivitettiin klo %1.
+The guide (round book)	Opas (pyöreä kirja)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Pyöreä kirja kysyy, mitä haluat tehdä, ja vie oikeaan ikkunaan. Napauta sitä paneelia varten; siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” sammuttaa sen; ⚙︎ › Viljelijän opas tuo sen takaisin.
+Guide for the farmer	Viljelijän opas
+On · the round book asks what you want to do	Päällä · pyöreä kirja kysyy, mitä haluat tehdä
+Off · switch it on to have the guide back	Pois · kytke päälle, niin opas palaa
+The round book asks what you want to do.	Pyöreä kirja kysyy, mitä haluat tehdä.
+The guide for the farmer	Viljelijän opas
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Viljelijän sivuilla pyöreä kirja kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.

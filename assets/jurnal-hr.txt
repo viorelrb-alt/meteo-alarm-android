@@ -1,6 +1,6 @@
 Trenutačna verzija: v.3.031 · 30.12.2026
 » Ukratko, što donosi ova verzija:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Vodič za poljoprivrednika|Okrugla knjiga pita što želite učiniti.
 »+ 3.030 @f3 Potpuniji dnevnik|Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
 »+ 3.020 @f3 Poljoprivrednik 3.0|Zabilježite prskanje, sjetvu i žetvu s nekoliko dodira.
 »+ 2.334 @houses Cijela Europa i SAD|Dodajte mjesta u Europi i SAD-u, s kartama koje rade bez interneta.
@@ -9,12 +9,12 @@ Trenutačna verzija: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
-»* 3.031 Guide for the farmer
+»* 3.031 Vodič za poljoprivrednika
 »* 3.030.01 Ispravci i stabilniji rad
 »* 3.029.01 Poboljšanja sučelja
 »* 3.029 Poboljšanja sučelja
 »* 3.028.02 Ispravci i stabilniji rad
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Vodič za poljoprivrednika|Na stranicama poljoprivrednika okrugla knjiga pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite je da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njoj ili ⚙︎ › Vodič za poljoprivrednika isključuje je i uključuje. Nikad sama ništa ne zapisuje: spremate samo vi.
 »@f3 Fermier 3.0 · potpuni dnevnik|Pri sjetvi možete dodati gustoću, redove i gnojivo; „Bilješka“ ima Opažanje za korove, bolesti, štetnike i biljke po m²; pri žetvi možete upisati vlagu i gubitke. Zob je na popisu usjeva.
 »@today Probni datum|„Probni datum“ pušta primjere da žive u danu koji odaberete.
 »@info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.

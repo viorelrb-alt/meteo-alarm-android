@@ -191,6 +191,66 @@ public class CompanionShotTest {
 		if (over) said.add(where + ": the panel covers the book (clamped)");
 	}
 
+	private void turn(boolean l) throws Exception {
+		land = l;
+		size();
+		a.onConfigurationChanged(a.getResources().getConfiguration());
+		idle();
+	}
+
+	/** Weighted overlap of the book (or the panel) with what the farmer touches or reads in the window. */
+	private long overlapWith(int[] r, int minWeight) throws Exception {
+		long s = 0;
+		for (int[] o : comp().debugObstacles()) {
+			if (o[4] < minWeight) continue;
+			long w = Math.min(r[2], o[2]) - Math.max(r[0], o[0]), h = Math.min(r[3], o[3]) - Math.max(r[1], o[1]);
+			if (w > 0 && h > 0) s += w * h;
+		}
+		return s;
+	}
+
+	/** Is there a place for the book that touches nothing (a 64 dp square on the 8 dp grid)? */
+	private boolean freeSpot() throws Exception {
+		return freeSpot(1);
+	}
+
+	private boolean freeSpot(int minWeight) throws Exception {
+		float dp = a.getResources().getDisplayMetrics().density;
+		int bp = Math.round(64 * dp), m = Math.round(10 * dp), step = Math.round(8 * dp);
+		int w = land ? lw : pw, h = land ? lh : ph;
+		ViewGroup ly = layer();
+		int x0 = ly.getPaddingLeft() + m, y0 = ly.getPaddingTop() + m, x1 = w - ly.getPaddingRight() - m - bp, y1 = h - ly.getPaddingBottom() - m - bp;
+		for (int y = y0; y <= y1; y += step)
+			for (int x = x0; x <= x1; x += step)
+				if (overlapWith(new int[] { x, y, x + bp, y + bp }, minWeight) == 0) return true;
+		return false;
+	}
+
+	/** The book touches nothing of the window under it (when a free place exists); the panel does not cover Save. */
+	private void clear(String where, boolean panelOpen) throws Exception {
+		shot("tmp");
+		if (!panelOpen) comp().dodge(); // after the layout of the test's size, as the phone does it
+		int[] bb = rect(book(), layer());
+		long fields = overlapWith(bb, 300), labels = overlapWith(bb, 1);
+		if (!panelOpen) {
+			if (fields > 0 && freeSpot(300)) bad.add(where + ": the book covers a button or a field although there is a free place");
+			else if (fields > 0) said.add(where + ": the book covers a field, no free place");
+			if (labels > 0 && freeSpot()) bad.add(where + ": the book covers a label although there is a free place");
+			else if (labels > 0) said.add(where + ": the book covers a label, no free place");
+		} else {
+			int[] pr = rect(panel(), layer());
+			TextView sv = find(root(), Tr.t("Save", "Salvează"));
+			if (sv == null) sv = find(root(), "✓ " + Tr.t("Save", "Salvează"));
+			if (sv != null) {
+				int[] sr = rect(sv, outer());
+				boolean over = pr[0] < sr[2] && pr[2] > sr[0] && pr[1] < sr[3] && pr[3] > sr[1];
+				check(!over, where + ": the panel covers Save");
+			}
+			long pf = overlapWith(pr, 300);
+			if (pf > 0) said.add(where + ": the panel covers some buttons or fields");
+		}
+	}
+
 	private static boolean isIn(View v, View anc) {
 		View c = v;
 		while (c != null) {
@@ -326,9 +386,12 @@ public class CompanionShotTest {
 			check(comp().isOpen() && find(panel(), Tr.t("Got it", "Am înțeles")) != null, name + ": no hint (" + texts(panel()) + ")");
 			check(find(panel(), CompanionText.hint(k, f3)) != null, name + ": hint text is not the one for it");
 			inside("04 window " + name);
+			clear("04 hint " + name, true);
 			shot("04-" + k + "-fereastra");
 			tapPanel(Tr.t("Got it", "Am înțeles"));
 			check(!comp().isOpen() && comp().visible(), name + ": the panel did not fold into the book");
+			idle();
+			clear("05 book " + name, false);
 			shot("05-" + k + "-carte");
 			// the fields have an outline
 			List<EditText> ed = new ArrayList<EditText>();
@@ -376,6 +439,22 @@ public class CompanionShotTest {
 			tapPanel(Tr.t("What does it mean?", "Ce înseamnă?"));
 			inside("panel " + nm[i]);
 			shot("07-" + nm[i]);
+			comp().close();
+		}
+
+		// 4b. the phone is turned with the panel open: the book and the panel are inside the new screen
+		for (int i = 0; i < 2; i++) {
+			boolean was = land;
+			comp().place(i == 0 ? 1f : 0f, i == 0 ? 1f : 0f);
+			comp().close();
+			idle();
+			tapBook();
+			tapPanel(Tr.t("What does it mean?", "Ce înseamnă?"));
+			turn(!was);
+			inside("turned panel open " + (was ? "to portrait" : "to landscape"));
+			shot("08-rotit-" + (was ? "portret" : "peisaj"));
+			turn(was);
+			inside("turned back " + (was ? "to landscape" : "to portrait"));
 			comp().close();
 		}
 

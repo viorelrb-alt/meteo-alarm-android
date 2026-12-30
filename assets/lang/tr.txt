@@ -3324,3 +3324,62 @@ Losses, kg/ha	Kayıp, kg/ha
 Observed	Gözlenen
 How much	Ne kadar
 Counted	Sayım
+Minimize	Küçült
+Guide: touch to open, hold and drag to move	Rehber: açmak için dokunun, taşımak için basılı tutup sürükleyin
+Stop the guide	Rehberi durdur
+Add a parcel	Parsel ekle
+Note a work	İş kaydet
+Choose a crop	Ürün seç
+Look at "Today"	“Bugün”e bak
+Look at the Statistics	İstatistiklere bak
+Copy and export	Yedek ve dışa aktarma
+Exit Farmer mode	Çiftçi modundan çık
+What do you want to do now?	Şimdi ne yapmak istersiniz?
+Which work?	Hangi iş?
+Which parcel?	Hangi parsel?
+Got it	Anladım
+In this window	Bu pencerede
+What else do you want?	Başka ne yapmak istersiniz?
+What does it mean?	Bu ne anlama geliyor?
+Where does the number come from?	Bu sayı nereden geliyor?
+When was it updated?	Ne zaman güncellendi?
+Take me to…	Beni şuraya götür…
+What do I want to do?	Ne yapmak istiyorum?
+How can I help?	Nasıl yardımcı olabilirim?
+Other questions	Diğer sorular
+The parcels	Parseller
+"Today" of this parcel	Bu parselin “Bugün” sayfası
+Statistics of this parcel	Bu parselin istatistikleri
+Edit this parcel	Bu parseli düzenle
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Daha önce bir ürün kaydettiyseniz dozuyla birlikte seçilidir: kontrol edip Kaydet’e basın. Değilse tam formda yazın.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Ürünü ve ekim tarihini seçin. Parselin geçmişine kaydedilir. Sonra Kaydet.
+Check the harvest date. Moisture and losses are optional. Then Save.	Hasat tarihini kontrol edin. Nem ve kayıp isteğe bağlıdır. Sonra Kaydet.
+Check the harvest date, then Save.	Hasat tarihini kontrol edin, sonra Kaydet.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Verdiğiniz suyu mm olarak ve tarihi yazın. Su bilançosuna girer. Sonra Kaydet.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Ölçtüğünüzü yazın: yağmur, toprak nemi, en düşük ve en yüksek sıcaklık. Yağmur ve sıcaklıklar o gün için modelinkilerin yerine geçer. Sonra Kaydet.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Ne gördüğünüzü seçin: yabani ot, hastalık, zararlı veya m² başına bitki. Sonra Kaydet.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Ürünü yazın. Etken madde, doz ve bekleme süresi isteğe bağlıdır. Sonra Kaydet.
+Write your note and Save. It stays in the parcel's history.	Notunuzu yazıp kaydedin. Parselin geçmişinde kalır.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Parsellerinizin listesi, her birinde ürün ve evresiyle. Açmak için bir parsele dokunun. + haritada parsel ekler.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operasyonel: önümüzdeki saatler için ilaçlama penceresi ve bugün yapılacaklar. Puan rüzgârdan, damlaların kurumasından (Delta-T, Stull 2011) ve sıcaklıktan gelir. Yeşil iyi, sarı dikkat ister, kırmızı uyarıdır.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Riskler: don, sıcak, rüzgâr ve 48 saat içinde %1 riski, tahmin edilen ıslak yaprak saatlerine göre. Bunlar hava modellerinin tahminleridir: tarlada kontrol edin.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Bugün: bugün yapılması gerekenler, parsel parsel. Her satır nedenini söyler, örneğin olgunlaşmanın bir tarihten tahmin edildiğini.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Günlük: tüm parsellerin tüm kayıtları, en yeniler önde. Üstteki düğmeler türe göre süzer.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Verim: ekimden bu yana toplanan sıcaklık toplamlarından hesaplanan beklenen hasat günü ya da Parseli düzenle’de girdiğiniz tarih.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Geçmiş: parselin sezonları, karşılaştırmaları, tüm kayıtlar ve dışa aktarmalar.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Parseli düzenle: ad, alan, bölme, koordinatlar, ürün, çeşit ve ekim tarihi. Ürün veya tarih değişikliği parselin geçmişine yazılır; öncekiler orada kalır.
+Here you note what you did on the parcels and read what the app works out for them.	Burada parsellerde ne yaptığınızı kaydeder, uygulamanın onlar için ne hesapladığını okursunuz.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Su ve toprak: toprağın su rezervi bir tahmindir. Uygulama toprağınızı bilmez ve kök bölgesinde %1 mm varsayar. %2 gün önce yarı dolu başlar, yağmuru ve sulamayı ekler, ürünün kullandığı suyu çıkarır (hava kaynağından ET0 veya Hargreaves–Samani formülü, ürün katsayısıyla çarpılmış). Ölçtüğünüz yağmur o gün için modelin yağmurunun yerine geçer.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Sezon: ürünün evresi sıcaklık toplamlarından, ekim tarihinden beri biriken sıcaktan hesaplanır. Evreyi görmek için Parseli düzenle’de ürünü ve ekim tarihini seçin.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Sezon: ürünün evresi sıcaklık toplamlarından, ekim tarihinden beri biriken sıcaktan hesaplanır. %1 için: %2 (derece-gün). Uygulama geçilen son evreyi gösterir. Eşikler ürün türü içindir, çeşit için değil. Bunlar tahmindir: tarlada kontrol edin.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Hava değerleri Open-Meteo’dan gelir (modeller). Toprak ve riskler tahmindir. İlaçlama penceresi rüzgâr, damlaların kuruması ve sıcaklıktan bir puandır; hastalık riski tahmin edilen ıslak yaprak saatlerinden gelir. Kaydettikleriniz (ölçümler, sulama, uygulamalar) sizindir ve parselin geçmişine girer.
+I do not have the time of this data.	Bu verilerin saati bende yok.
+The data of this parcel were updated at %1.	Bu parselin verileri saat %1’de güncellendi.
+The guide (round book)	Rehber (yuvarlak kitap)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Yuvarlak kitap ne yapmak istediğinizi sorar ve sizi doğru pencereye götürür. Paneli için dokunun; taşımak için basılı tutup sürükleyin. “Rehberi durdur” onu kapatır; ⚙︎ › Çiftçi rehberi geri getirir.
+Guide for the farmer	Çiftçi rehberi
+On · the round book asks what you want to do	Açık · yuvarlak kitap ne yapmak istediğinizi sorar
+Off · switch it on to have the guide back	Kapalı · rehberin dönmesi için açın
+The round book asks what you want to do.	Yuvarlak kitap ne yapmak istediğinizi sorar.
+The guide for the farmer	Çiftçi rehberi
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Çiftçi sayfalarında yuvarlak bir kitap ne yapmak istediğinizi sorar, sizi doğru pencereye götürür ve kaydettikten sonra başka ne istediğinizi sorar. Bir sayının ne anlama geldiğini, nereden geldiğini ve ne zaman güncellendiğini sormak için dokunun. Taşımak için basılı tutup sürükleyin. İçindeki “Rehberi durdur” ya da ⚙︎ › Çiftçi rehberi onu kapatır ve açar. Kendi başına asla bir şey yazmaz: yalnızca siz kaydedersiniz.

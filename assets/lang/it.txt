@@ -3390,3 +3390,62 @@ Losses, kg/ha	Perdite, kg/ha
 Observed	Osservato
 How much	Quanto
 Counted	Contato
+Minimize	Riduci
+Guide: touch to open, hold and drag to move	Guida: tocca per aprire, tieni premuto e trascina per spostare
+Stop the guide	Ferma la guida
+Add a parcel	Aggiungi una particella
+Note a work	Annota un lavoro
+Choose a crop	Scegli una coltura
+Look at "Today"	Guarda «Oggi»
+Look at the Statistics	Guarda le statistiche
+Copy and export	Copia ed esportazione
+Exit Farmer mode	Esci dalla modalità agricoltore
+What do you want to do now?	Cosa vuoi fare adesso?
+Which work?	Quale lavoro?
+Which parcel?	Quale particella?
+Got it	Capito
+In this window	In questa finestra
+What else do you want?	Cos'altro vuoi fare?
+What does it mean?	Cosa significa?
+Where does the number come from?	Da dove viene il numero?
+When was it updated?	Quando è stato aggiornato?
+Take me to…	Portami a…
+What do I want to do?	Cosa voglio fare?
+How can I help?	Come posso aiutare?
+Other questions	Altre domande
+The parcels	Le particelle
+"Today" of this parcel	«Oggi» di questa particella
+Statistics of this parcel	Statistiche di questa particella
+Edit this parcel	Modifica questa particella
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Se hai già scritto un prodotto, è spuntato con la sua dose: controlla, poi Salva. Altrimenti scrivilo nel modulo completo.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Scegli la coltura e la data di semina. Vengono salvate nella cronologia della particella. Poi Salva.
+Check the harvest date. Moisture and losses are optional. Then Save.	Controlla la data del raccolto. Umidità e perdite sono facoltative. Poi Salva.
+Check the harvest date, then Save.	Controlla la data del raccolto, poi Salva.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Scrivi l'acqua data, in mm, e la data. Entra nel bilancio idrico. Poi Salva.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Scrivi cosa hai misurato: pioggia, umidità del suolo, temperatura minima e massima. Pioggia e temperature sostituiscono quelle del modello per quel giorno. Poi Salva.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Scegli cosa hai visto: erbe infestanti, malattia, parassiti o piante per m². Poi Salva.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Scrivi il prodotto. Principio attivo, dose e intervallo di sicurezza sono facoltativi. Poi Salva.
+Write your note and Save. It stays in the parcel's history.	Scrivi la tua nota e salva. Resta nella cronologia della particella.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	L'elenco delle tue particelle, con la coltura e la sua fase su ciascuna. Tocca una particella per aprirla. + aggiunge una particella sulla mappa.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operativo: la finestra di trattamento per le prossime ore e cosa fare oggi. Il punteggio viene da vento, asciugatura delle gocce (Delta-T, Stull 2011) e temperatura. Verde è bene, giallo chiede attenzione, rosso è un'allerta.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Rischi: gelo, caldo, vento e rischio di %1 nelle 48 ore, dalle ore di foglia bagnata previste. Sono stime di modelli meteo: controlla in campo.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Oggi: cosa c'è da fare oggi, particella per particella. Ogni riga dice perché, per esempio che la maturazione è stimata da una data.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Diario: ogni registrazione di ogni particella, le più recenti prima. I tasti in alto le filtrano per tipo.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Produzione: il giorno di raccolta atteso, calcolato dai gradi-giorno dalla semina, o la data impostata in Modifica particella.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Storico: le stagioni della particella, il confronto tra loro, tutte le registrazioni e le esportazioni.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Modifica particella: nome, superficie, divisione, coordinate, coltura, varietà e data di semina. Un cambio di coltura o di data si scrive nella cronologia della particella; il precedente resta lì.
+Here you note what you did on the parcels and read what the app works out for them.	Qui annoti cosa hai fatto sulle particelle e leggi cosa calcola l'app per loro.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Acqua e suolo: la riserva d'acqua del suolo è una stima. L'app non conosce il tuo suolo e assume %1 mm nella zona radicale. Parte a metà piena %2 giorni fa, aggiunge pioggia e irrigazione e sottrae l'acqua usata dalla coltura (ET0 dalla fonte meteo, o formula di Hargreaves–Samani, per il coefficiente colturale). La pioggia che misuri sostituisce quella del modello per quel giorno.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Stagione: la fase della coltura si calcola dai gradi-giorno, il calore sommato dalla data di semina. Scegli coltura e data di semina in Modifica particella per vedere la fase.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Stagione: la fase della coltura si calcola dai gradi-giorno, il calore sommato dalla data di semina. Per %1: %2 (gradi-giorno). L'app mostra l'ultima fase superata. Le soglie sono per tipo di coltura, non per varietà. Sono stime: controlla in campo.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	I valori meteo vengono da Open-Meteo (modelli). Suolo e rischi sono stime. La finestra di trattamento è un punteggio da vento, asciugatura delle gocce e temperatura; il rischio di malattia viene dalle ore di foglia bagnata previste. Ciò che registri (misure, irrigazione, trattamenti) è tuo e va nella cronologia della particella.
+I do not have the time of this data.	Non ho l'ora di questi dati.
+The data of this parcel were updated at %1.	I dati di questa particella sono stati aggiornati alle %1.
+The guide (round book)	La guida (libro rotondo)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Il libro rotondo chiede cosa vuoi fare e ti porta alla finestra giusta. Toccalo per il suo pannello; tieni premuto e trascina per spostarlo. «Ferma la guida» lo spegne; ⚙︎ › Guida per l'agricoltore lo riporta.
+Guide for the farmer	Guida per l'agricoltore
+On · the round book asks what you want to do	Attiva · il libro rotondo chiede cosa vuoi fare
+Off · switch it on to have the guide back	Disattiva · attivala per riavere la guida
+The round book asks what you want to do.	Il libro rotondo chiede cosa vuoi fare.
+The guide for the farmer	La guida per l'agricoltore
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Nelle pagine dell'agricoltore un libro rotondo chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.

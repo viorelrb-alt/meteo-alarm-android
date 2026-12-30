@@ -312,35 +312,220 @@ final class Companion {
 			// from the size asked, not from the laid out one: the first question comes before the first layout
 			int availW = w - getPaddingLeft() - getPaddingRight() - 2 * px(MARGIN_DP), availH = h - getPaddingTop() - getPaddingBottom() - 2 * px(MARGIN_DP);
 			int pw = land ? Math.min(availW, Math.min(px(360), Math.round(availW * 0.5f))) : Math.min(availW, px(420));
-			int ph = Math.round(availH * (land ? 1f : (big() ? 0.5f : 0.6f)));
+			int ph = Math.round(availH * (land ? 0.5f : (big() ? 0.5f : 0.6f)));
 			panel.measure(MeasureSpec.makeMeasureSpec(pw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ph, MeasureSpec.AT_MOST));
 		}
+
+		private int lastW, lastH;
 
 		@Override
 		protected void onLayout(boolean ch, int l, int t, int r, int b) {
 			int w = r - l, h = b - t, bp = bookPx();
-			float bx = clampX(book.getX() == 0 && book.getY() == 0 ? left() + fx * (w - left() - px(MARGIN_DP) - bp) : book.getX());
-			float by = clampY(book.getX() == 0 && book.getY() == 0 ? top() + fy * (h - top() - px(MARGIN_DP) - bp) : book.getY());
+			boolean turned = (w != lastW || h != lastH) && lastW != 0;
+			boolean unplaced = book.getX() == 0 && book.getY() == 0;
+			float bx = clampX(unplaced || turned ? left() + fx * Math.max(0, w - left() - px(MARGIN_DP) - bp) : book.getX());
+			float by = clampY(unplaced || turned ? top() + fy * Math.max(0, h - top() - px(MARGIN_DP) - bp) : book.getY());
+			lastW = w;
+			lastH = h;
 			book.layout(0, 0, bp, bp);
 			book.setX(bx);
 			book.setY(by);
+			if (turned || unplaced) dodgeSoon();
 			if (panel.getVisibility() != View.VISIBLE) return;
 			int pw = panel.getMeasuredWidth(), ph = panel.getMeasuredHeight();
 			boolean land = w > h;
-			int px0, py0;
+			// the place where the panel covers least of what the farmer touches or reads (the Save button, the fields, the labels),
+			// near the book; always inside the screen
+			List<Obs> obs = obstacles();
+			int bestX = left(), bestY = top();
+			double best = Double.MAX_VALUE;
+			int step = px(12);
+			int x0 = left(), x1 = Math.max(left(), right() - pw), y0 = top(), y1 = Math.max(top(), bottom() - ph);
+			List<int[]> cand = new ArrayList<int[]>();
 			if (land) {
-				// the free side: the panel in the half where the book is not
-				px0 = (bx + bp / 2f < w / 2f) ? right() - pw : left();
-				py0 = top();
+				for (int y = y0; y <= y1; y += step * 3) {
+					cand.add(new int[] { x0, y });
+					cand.add(new int[] { x1, y });
+				}
 			} else {
-				px0 = Math.round(bx + bp / 2f - pw / 2f);
-				// above the book when it is low, below when it is high
-				py0 = (by + bp / 2f > h / 2f) ? Math.round(by) - px(8) - ph : Math.round(by) + bp + px(8);
+				int cx = Math.max(x0, Math.min(x1, Math.round(bx + bp / 2f - pw / 2f)));
+				for (int y = y0; y <= y1; y += step) cand.add(new int[] { cx, y });
+				if (x1 > x0) for (int y = y0; y <= y1; y += step * 4) {
+					cand.add(new int[] { x0, y });
+					cand.add(new int[] { x1, y });
+				}
 			}
-			px0 = Math.max(left(), Math.min(px0, right() - pw));
-			py0 = Math.max(top(), Math.min(py0, bottom() - ph));
-			panel.layout(px0, py0, px0 + pw, py0 + ph);
+			for (int[] c : cand) {
+				int gap = px(6); // a little air round the panel, so it does not touch the Save button or a field
+				double sc = score(obs, c[0] - gap, c[1] - gap, c[0] + pw + gap, c[1] + ph + gap);
+				// the book itself: a little, so the panel does not sit on it
+				sc += overlap(Math.round(bx), Math.round(by), Math.round(bx) + bp, Math.round(by) + bp, c[0], c[1], c[0] + pw, c[1] + ph) * 200000.0 / (dp * dp);
+				// near the book
+				double d = Math.hypot(c[0] + pw / 2.0 - (bx + bp / 2.0), c[1] + ph / 2.0 - (by + bp / 2.0)) / dp;
+				sc += d * 0.05;
+				if (sc < best) {
+					best = sc;
+					bestX = c[0];
+					bestY = c[1];
+				}
+			}
+			panel.layout(bestX, bestY, bestX + pw, bestY + ph);
 		}
+	}
+
+	// --- what is under the companion ----------------------------------------------------------------
+
+	/** A thing the farmer touches or reads, in the layer's coordinates, with its weight (a field or a button counts more than a label). */
+	private static final class Obs {
+		final int l, t, r, b, w;
+
+		Obs(int l, int t, int r, int b, int w) {
+			this.l = l;
+			this.t = t;
+			this.r = r;
+			this.b = b;
+			this.w = w;
+		}
+	}
+
+	private static long overlap(int al, int at, int ar, int ab, int bl, int bt, int br, int bb) {
+		long w = Math.min(ar, br) - Math.max(al, bl), h = Math.min(ab, bb) - Math.max(at, bt);
+		return w > 0 && h > 0 ? w * h : 0;
+	}
+
+	/** The overlap with what is under, in dp² times the weight. */
+	private double score(List<Obs> obs, int l, int t, int r, int b) {
+		double s = 0;
+		for (Obs o : obs) s += overlap(l, t, r, b, o.l, o.t, o.r, o.b) * (double) o.w;
+		return s / (dp * dp);
+	}
+
+	/** For the book: touching a button, a field or the open panel at all costs far more than any amount of text. */
+	private double bookScore(List<Obs> obs, int l, int t, int r, int b) {
+		double s = score(obs, l, t, r, b);
+		for (Obs o : obs) if (o.w >= 300 && overlap(l, t, r, b, o.l, o.t, o.r, o.b) > 0) s += 100000.0;
+		return s;
+	}
+
+	List<int[]> debugObstacles() {
+		List<int[]> l = new ArrayList<int[]>();
+		for (Obs o : obstacles()) l.add(new int[] { o.l, o.t, o.r, o.b, o.w });
+		return l;
+	}
+
+	private List<Obs> obstacles() {
+		List<Obs> out = new ArrayList<Obs>();
+		if (!(layer.getParent() instanceof ViewGroup)) return out;
+		ViewGroup p = (ViewGroup) layer.getParent();
+		int W = layer.getWidth(), H = layer.getHeight();
+		for (int i = 0; i < p.getChildCount(); i++) {
+			View c = p.getChildAt(i);
+			if (c != layer) collect(c, 0, 0, new int[] { 0, 0, W, H }, out, false);
+		}
+		// the parts the hint speaks of (the crop, the sowing date): the panel must not cover them
+		if (isOpen() || panel.getVisibility() == View.VISIBLE) for (String m : hintMarks) {
+			View v = Tour.find(p, m);
+			if (v == null || v.getVisibility() != View.VISIBLE || v.getWidth() <= 0) continue;
+			int x = 0, y = 0;
+			View c = v;
+			while (c != null && c != p) {
+				x += c.getLeft() + Math.round(c.getTranslationX());
+				y += c.getTop() + Math.round(c.getTranslationY());
+				View par = c.getParent() instanceof View ? (View) c.getParent() : null;
+				if (par instanceof ViewGroup && par != p) {
+					x -= par.getScrollX();
+					y -= par.getScrollY();
+				}
+				c = par;
+			}
+			out.add(new Obs(x, y, x + v.getWidth(), y + v.getHeight(), 600));
+		}
+		return out;
+	}
+
+	private void collect(View v, int ox, int oy, int[] clip, List<Obs> out, boolean inTouch) {
+		if (v.getVisibility() != View.VISIBLE || v.getAlpha() < 0.05f || v.getWidth() <= 0 || v.getHeight() <= 0) return;
+		int l = ox + v.getLeft() + Math.round(v.getTranslationX()), t = oy + v.getTop() + Math.round(v.getTranslationY()), r = l + v.getWidth(), b = t + v.getHeight();
+		int cl = Math.max(l, clip[0]), ct = Math.max(t, clip[1]), cr = Math.min(r, clip[2]), cb = Math.min(b, clip[3]);
+		if (cr <= cl || cb <= ct) return;
+		boolean own = v.isClickable() || v.hasOnClickListeners();
+		boolean touch = own || inTouch;
+		// a pill or a card that is a button: all of it counts (its text is inside)
+		if (own && v instanceof ViewGroup && (long) (cr - cl) * (cb - ct) < (long) clip[2] * clip[3] / 6) out.add(new Obs(cl, ct, cr, cb, 300));
+		if (v instanceof EditText) out.add(new Obs(cl, ct, cr, cb, 400));
+		else if (v instanceof TextView) {
+			TextView tv = (TextView) v;
+			if (tv.getText().length() > 0) {
+				int tl = l, tr = r;
+				android.text.Layout lay = tv.getLayout();
+				if (lay != null) {
+					float mx = 0;
+					for (int i = 0; i < lay.getLineCount(); i++) mx = Math.max(mx, lay.getLineWidth(i));
+					int tw = Math.round(mx) + tv.getPaddingLeft() + tv.getPaddingRight();
+					int g = tv.getGravity() & Gravity.HORIZONTAL_GRAVITY_MASK;
+					if (g == Gravity.CENTER_HORIZONTAL) {
+						tl = l + (v.getWidth() - tw) / 2;
+						tr = tl + tw;
+					} else if (g == Gravity.RIGHT || g == Gravity.END) {
+						tl = r - tw;
+					} else tr = Math.min(r, l + tw);
+				}
+				tl = Math.max(tl, cl);
+				tr = Math.min(tr, cr);
+				// Save is never covered: it weighs most
+				String tx = tv.getText().toString();
+				boolean save = tx.endsWith(Tr.t("Save", "Salvează")) && tx.length() < 20;
+				if (tr > tl) out.add(new Obs(tl, ct, tr, cb, save ? 4000 : touch ? 400 : 12));
+			}
+		} else if (!(v instanceof ViewGroup) && touch) out.add(new Obs(cl, ct, cr, cb, 300));
+		if (v instanceof ViewGroup) {
+			ViewGroup g = (ViewGroup) v;
+			int[] nc = { cl, ct, cr, cb };
+			for (int i = 0; i < g.getChildCount(); i++) collect(g.getChildAt(i), l - g.getScrollX(), t - g.getScrollY(), nc, out, touch);
+		}
+	}
+
+	private final Runnable dodgeRun = new Runnable() {
+		public void run() {
+			dodge();
+		}
+	};
+
+	/** Soon, once the page under has been laid out. */
+	void dodgeSoon() {
+		layer.removeCallbacks(dodgeRun);
+		layer.postDelayed(dodgeRun, 160);
+	}
+
+	/**
+	 * The book goes to the side of the buttons, fields and labels of the window (it does not stay on them): its place is the one the farmer
+	 * chose when that is free, else the nearest free one. The farmer's own place is not changed.
+	 */
+	void dodge() {
+		if (!visible() || layer.getWidth() == 0) return;
+		int bp = layer.bookPx(), w = layer.getWidth(), h = layer.getHeight();
+		List<Obs> obs = obstacles();
+		// with the panel open, the book keeps out of the panel too
+		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
+		float sx = layer.clampX(layer.left() + fx * Math.max(0, w - layer.left() - px(MARGIN_DP) - bp)), sy = layer.clampY(layer.top() + fy * Math.max(0, h - layer.top() - px(MARGIN_DP) - bp));
+		double now = bookScore(obs, Math.round(sx), Math.round(sy), Math.round(sx) + bp, Math.round(sy) + bp);
+		float bx = sx, by = sy;
+		if (now > 0) {
+			double best = now;
+			int step = px(8);
+			for (int y = layer.top(); y <= layer.bottom() - bp; y += step)
+				for (int x = layer.left(); x <= layer.right() - bp; x += step) {
+					double sc = bookScore(obs, x, y, x + bp, y + bp) + Math.hypot(x - sx, y - sy) / dp * 0.0005;
+					if (sc < best) {
+						best = sc;
+						bx = x;
+						by = y;
+					}
+				}
+		}
+		book.setX(bx);
+		book.setY(by);
+		if (panel.getVisibility() == View.VISIBLE) layer.requestLayout();
 	}
 
 	/** The pages' bars and the keyboard: the layer follows the root's padding. */
@@ -365,7 +550,10 @@ final class Companion {
 		if (!show) {
 			open = false;
 			panel.setVisibility(View.GONE);
-		} else if (host.keys() && open) close();
+		} else {
+			if (host.keys() && open) close();
+			dodgeSoon();
+		}
 	}
 
 	/** For the tests and the first start: the book at the place FX, FY (0..1 of the free space). */
@@ -403,6 +591,7 @@ final class Companion {
 		open = false;
 		panel.setVisibility(View.GONE);
 		layer.requestLayout();
+		dodgeSoon();
 	}
 
 	private void show(String head) {
@@ -489,7 +678,7 @@ final class Companion {
 							close();
 							waiting = true;
 							host.edit(p);
-							fieldsHint(CompanionText.what("pedit", 0, null, false));
+							fieldsHint(CompanionText.what("pedit", 0, null, false), "crop", "sowdate");
 						}
 					});
 				}
@@ -532,7 +721,8 @@ final class Companion {
 						close();
 						waiting = true;
 						host.work(k, p);
-						fieldsHint(CompanionText.hint(k, host.f3()));
+						if (k == CompanionText.SOW && !host.f3()) fieldsHint(CompanionText.hint(k, false), "crop", "sowdate");
+						else fieldsHint(CompanionText.hint(k, host.f3()));
 					}
 				});
 			}
@@ -573,8 +763,10 @@ final class Companion {
 	}
 
 	/** The window is open: what it is for; then the panel folds into the book while the farmer writes. */
-	private void fieldsHint(String hint) {
+	private void fieldsHint(String hint, final String... marks) {
+		hintMarks = marks;
 		body.removeAllViews();
+		if (marks.length == 0) hintMarks = new String[0];
 		note(hint);
 		option(Tr.t("Got it", "Am înțeles"), new Runnable() {
 			public void run() {
@@ -590,10 +782,52 @@ final class Companion {
 		}, 350);
 	}
 
+	private String[] hintMarks = new String[0];
+
+	/** The parts of the page named by the Tour's marks: the page scrolls to the first, each gets the thick outline. */
+	private void highlight(String[] marks) {
+		if (!(layer.getParent() instanceof View)) return;
+		View first = null;
+		for (String m : marks) {
+			View v = Tour.find((View) layer.getParent(), m);
+			if (v == null || android.os.Build.VERSION.SDK_INT < 23) continue;
+			v.setForeground(frame(true));
+			if (first == null) first = v;
+		}
+		if (first == null) return;
+		int top = 0;
+		View c = first;
+		ScrollView sv = null;
+		while (c.getParent() instanceof View) {
+			top += c.getTop();
+			c = (View) c.getParent();
+			if (c instanceof ScrollView) {
+				sv = (ScrollView) c;
+				break;
+			}
+		}
+		if (sv != null) {
+			// the top of the first part, in the scrolled content, a little under the top of the window
+			final ScrollView s = sv;
+			final int y = Math.max(0, top - px(16));
+			s.post(new Runnable() {
+				public void run() {
+					s.scrollTo(0, y);
+				}
+			});
+		}
+	}
+
 	/** The fields that can be filled get a thin outline, the one touched a thick one; the screen is not darkened. */
 	void outline() {
+		if (hintMarks.length > 0) {
+			highlight(hintMarks);
+			dodge();
+			return;
+		}
 		View top = layer.getParent() instanceof ViewGroup ? (View) layer.getParent() : null;
 		if (top != null) outline(top);
+		dodge();
 	}
 
 	private void outline(View v) {

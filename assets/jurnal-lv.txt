@@ -1,6 +1,6 @@
 Pašreizējā versija: v.3.031 · 30.12.2026
 » Īsumā, ko sniedz šī versija:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Lauksaimnieka pavadonis|Apaļā grāmata jautā, ko vēlaties darīt.
 »+ 3.030 @f3 Pilnīgāks žurnāls|Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
 »+ 3.020 @f3 Zemnieks 3.0|Atzīmējiet smidzināšanu, sēju un ražu ar dažiem pieskārieniem.
 »+ 2.334 @houses Visa Eiropa un ASV|Pievienojiet vietas Eiropā un ASV ar kartēm, kas darbojas bez interneta.
@@ -9,12 +9,12 @@ Pašreizējā versija: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Lauka reljefs|Redziet, kur var krāties ūdens un cik stāvs ir slīpums.
 »+ 3.027 @flag Vietas ikona|Mājas, darbu vai vasarnīcu pazīsiet uzreiz.
 »+ 3.029 @info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
-»* 3.031 Guide for the farmer
+»* 3.031 Lauksaimnieka pavadonis
 »* 3.030.01 Labojumi un stabilāka darbība
 »* 3.029.01 Saskarnes uzlabojumi
 »* 3.029 Saskarnes uzlabojumi
 »* 3.028.02 Labojumi un stabilāka darbība
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Lauksaimnieka pavadonis|Lauksaimnieka lapās apaļa grāmata jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tai, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tā nekad pati neko neraksta: saglabājat tikai jūs.
 »@f3 Fermier 3.0 · pilnais žurnāls|Sējot var pievienot biezību, rindas un mēslojumu; „Piezīme” ir Novērojums nezālēm, slimībām, kaitēkļiem un augiem uz m²; ražas novākšanā var pierakstīt mitrumu un zudumus. Auzas ir kultūru sarakstā.
 »@today Izmēģinājuma datums|„Izmēģinājuma datums” ļauj piemēriem dzīvot jūsu izvēlētā dienā.
 »@info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.

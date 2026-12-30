@@ -1,6 +1,6 @@
 Současná verze: v.3.031 · 30.12.2026
 » Stručně, co přináší tato verze:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Průvodce pro zemědělce|Kulatá kniha se ptá, co chcete dělat.
 »+ 3.030 @f3 Úplnější deník|Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmář 3.0|Postřik, setí a sklizeň zapíšete několika klepnutími.
 »+ 2.334 @houses Celá Evropa a USA|Přidáte místa v Evropě a USA, s mapami, které fungují bez internetu.
@@ -9,12 +9,12 @@ Současná verze: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde se může držet voda a jaký je sklon.
 »+ 3.027 @flag Ikona místa|Domov, práci nebo chatu poznáte na první pohled.
 »+ 3.029 @info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
-»* 3.031 Guide for the farmer
+»* 3.031 Průvodce pro zemědělce
 »* 3.030.01 Opravy a stabilnější chod
 »* 3.029.01 Vylepšení rozhraní
 »* 3.029 Vylepšení rozhraní
 »* 3.028.02 Opravy a stabilnější chod
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Průvodce pro zemědělce|Na stránkách zemědělce se kulatá kniha ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na ni a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v ní nebo ⚙︎ › Průvodce pro zemědělce ji vypne a zapne. Nikdy sama nic nezapisuje: ukládáte jen vy.
 »@f3 Fermier 3.0 · úplný deník|Při setí můžete přidat hustotu, řádky a hnojivo; „Poznámka“ má Pozorování pro plevele, choroby, škůdce a rostliny na m²; při sklizni můžete zapsat vlhkost a ztráty. Oves je v seznamu plodin.
 »@today Zkušební datum|„Zkušební datum“ nechá ukázky žít ve dni, který si vyberete.
 »@info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.

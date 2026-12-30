@@ -3390,3 +3390,62 @@ Losses, kg/ha	Straty, kg/ha
 Observed	Pozorované
 How much	Koľko
 Counted	Spočítané
+Minimize	Minimalizovať
+Guide: touch to open, hold and drag to move	Sprievodca: ťuknutím otvoríte, podržaním a ťahaním presuniete
+Stop the guide	Zastaviť sprievodcu
+Add a parcel	Pridať pozemok
+Note a work	Zapísať prácu
+Choose a crop	Vybrať plodinu
+Look at "Today"	Zobraziť „Dnes“
+Look at the Statistics	Zobraziť štatistiku
+Copy and export	Kópia a export
+Exit Farmer mode	Opustiť režim farmára
+What do you want to do now?	Čo chcete teraz robiť?
+Which work?	Akú prácu?
+Which parcel?	Ktorý pozemok?
+Got it	Rozumiem
+In this window	V tomto okne
+What else do you want?	Čo ešte chcete robiť?
+What does it mean?	Čo to znamená?
+Where does the number come from?	Odkiaľ je to číslo?
+When was it updated?	Kedy sa to aktualizovalo?
+Take me to…	Zober ma na…
+What do I want to do?	Čo chcem robiť?
+How can I help?	Ako môžem pomôcť?
+Other questions	Ďalšie otázky
+The parcels	Pozemky
+"Today" of this parcel	„Dnes“ tohto pozemku
+Statistics of this parcel	Štatistika tohto pozemku
+Edit this parcel	Upraviť tento pozemok
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Ak ste prípravok už zapísali, je zaškrtnutý s dávkou: skontrolujte a stlačte Uložiť. Ak nie, zapíšte ho v úplnom formulári.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Vyberte plodinu a dátum siatia. Uložia sa do histórie pozemku. Potom Uložiť.
+Check the harvest date. Moisture and losses are optional. Then Save.	Skontrolujte dátum zberu. Vlhkosť a straty sú voliteľné. Potom Uložiť.
+Check the harvest date, then Save.	Skontrolujte dátum zberu, potom Uložiť.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Zapíšte dodanú vodu v mm a dátum. Vstupuje do vodnej bilancie. Potom Uložiť.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Zapíšte, čo ste namerali: dážď, vlhkosť pôdy, najnižšiu a najvyššiu teplotu. Dážď a teploty nahradia pre ten deň hodnoty z modelu. Potom Uložiť.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Vyberte, čo ste videli: burinu, chorobu, škodcov alebo rastliny na m². Potom Uložiť.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Zapíšte prípravok. Účinná látka, dávka a ochranná lehota sú voliteľné. Potom Uložiť.
+Write your note and Save. It stays in the parcel's history.	Napíšte poznámku a uložte. Zostane v histórii pozemku.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Zoznam vašich pozemkov s plodinou a jej fázou pri každom. Ťuknutím pozemok otvoríte. + pridá pozemok na mape.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Prevádzkové: okno na postrek na najbližšie hodiny a čo robiť dnes. Skóre vychádza z vetra, schnutia kvapiek (Delta-T, Stull 2011) a teploty. Zelená je dobre, žltá vyžaduje opatrnosť, červená je varovanie.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Riziká: mráz, horúčava, vietor a riziko %1 do 48 hodín, z predpovedaných hodín mokrého listu. Sú to odhady z meteorologických modelov: skontrolujte v poli.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Dnes: čo treba dnes urobiť, pozemok po pozemku. Každý riadok hovorí prečo, napríklad že zrelosť sa odhaduje od dátumu.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Denník: každý záznam každého pozemku, najnovšie prvé. Tlačidlá hore ich filtrujú podľa druhu.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Produkcia: očakávaný deň zberu, vypočítaný zo súčtov teplôt od siatia, alebo dátum, ktorý ste nastavili v Upraviť pozemok.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	História: sezóny pozemku, ich porovnanie, všetky záznamy a exporty.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Upraviť pozemok: názov, plocha, rozdelenie, súradnice, plodina, odroda a dátum siatia. Zmena plodiny alebo dátumu siatia sa zapíše do histórie pozemku; skoršie údaje tam zostanú.
+Here you note what you did on the parcels and read what the app works out for them.	Tu zapisujete, čo ste na pozemkoch urobili, a čítate, čo pre ne aplikácia počíta.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Voda a pôda: zásoba vody v pôde je odhad. Aplikácia vašu pôdu nepozná a predpokladá %1 mm v koreňovej zóne. Začína z polovice plná pred %2 dňami, pripočítava dážď a zavlažovanie a odpočítava vodu spotrebovanú plodinou (ET0 zo zdroja počasia alebo vzorec Hargreaves–Samani, krát koeficient plodiny). Dážď, ktorý nameriate, nahradí pre ten deň dážď z modelu.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Sezóna: fáza plodiny sa počíta zo súčtov teplôt, tepla nasčítaného od dátumu siatia. Vyberte plodinu a dátum siatia v Upraviť pozemok, aby ste videli fázu.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Sezóna: fáza plodiny sa počíta zo súčtov teplôt, tepla nasčítaného od dátumu siatia. Pre %1: %2 (stupňodni). Aplikácia ukazuje poslednú prekročenú fázu. Prahy platia pre typ plodiny, nie pre odrodu. Sú to odhady: skontrolujte v poli.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Hodnoty počasia pochádzajú z Open-Meteo (modely). Pôda a riziká sú odhady. Okno na postrek je skóre z vetra, schnutia kvapiek a teploty; riziko choroby vychádza z predpovedaných hodín mokrého listu. To, čo zapíšete (merania, zavlažovanie, ošetrenia), je vaše a ide do histórie pozemku.
+I do not have the time of this data.	Čas týchto údajov nemám.
+The data of this parcel were updated at %1.	Údaje tohto pozemku boli aktualizované o %1.
+The guide (round book)	Sprievodca (okrúhla kniha)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Okrúhla kniha sa pýta, čo chcete robiť, a zavedie vás do správneho okna. Ťuknite na ňu pre panel; podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ ju vypne; ⚙︎ › Sprievodca pre farmára ju vráti.
+Guide for the farmer	Sprievodca pre farmára
+On · the round book asks what you want to do	Zapnuté · okrúhla kniha sa pýta, čo chcete robiť
+Off · switch it on to have the guide back	Vypnuté · zapnite, aby sa sprievodca vrátil
+The round book asks what you want to do.	Okrúhla kniha sa pýta, čo chcete robiť.
+The guide for the farmer	Sprievodca pre farmára
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Na stránkach farmára sa okrúhla kniha pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na ňu a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v nej alebo ⚙︎ › Sprievodca pre farmára ju vypne a zapne. Nikdy sama nič nezapisuje: ukladáte len vy.

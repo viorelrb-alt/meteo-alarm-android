@@ -3390,3 +3390,62 @@ Losses, kg/ha	Förluster, kg/ha
 Observed	Observerat
 How much	Hur mycket
 Counted	Räknat
+Minimize	Minimera
+Guide: touch to open, hold and drag to move	Guide: tryck för att öppna, håll och dra för att flytta
+Stop the guide	Stoppa guiden
+Add a parcel	Lägg till skifte
+Note a work	Notera arbete
+Choose a crop	Välj gröda
+Look at "Today"	Se ”Idag”
+Look at the Statistics	Se statistik
+Copy and export	Kopia och export
+Exit Farmer mode	Lämna lantbrukarläget
+What do you want to do now?	Vad vill du göra nu?
+Which work?	Vilket arbete?
+Which parcel?	Vilket skifte?
+Got it	Uppfattat
+In this window	I det här fönstret
+What else do you want?	Vad mer vill du göra?
+What does it mean?	Vad betyder det?
+Where does the number come from?	Varifrån kommer siffran?
+When was it updated?	När uppdaterades det?
+Take me to…	Ta mig till…
+What do I want to do?	Vad vill jag göra?
+How can I help?	Hur kan jag hjälpa till?
+Other questions	Andra frågor
+The parcels	Skiften
+"Today" of this parcel	Det här skiftets ”Idag”
+Statistics of this parcel	Det här skiftets statistik
+Edit this parcel	Redigera det här skiftet
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Om du redan har noterat ett preparat är det valt med sin dos: kontrollera och tryck Spara. Om inte, skriv det i det fullständiga formuläret.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Välj gröda och sådatum. De sparas i skiftets historik. Sedan Spara.
+Check the harvest date. Moisture and losses are optional. Then Save.	Kontrollera skördedatum. Fukt och förluster är valfria. Sedan Spara.
+Check the harvest date, then Save.	Kontrollera skördedatum, sedan Spara.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Skriv det vatten du gav, i mm, och datum. Det ingår i vattenbalansen. Sedan Spara.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Skriv vad du mätte: regn, markfukt, lägsta och högsta temperatur. Regn och temperaturer ersätter modellens för den dagen. Sedan Spara.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Välj vad du såg: ogräs, sjukdom, skadedjur eller plantor per m². Sedan Spara.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Skriv preparatet. Verksamt ämne, dos och karenstid är valfria. Sedan Spara.
+Write your note and Save. It stays in the parcel's history.	Skriv din anteckning och spara. Den stannar i skiftets historik.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Listan över dina skiften med gröda och dess fas på varje. Tryck på ett skifte för att öppna det. + lägger till ett skifte på kartan.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operativt: spruttningsfönstret för de närmaste timmarna och vad som ska göras idag. Poängen kommer från vind, droppars uttorkning (Delta-T, Stull 2011) och temperatur. Grönt är bra, gult kräver försiktighet, rött är en varning.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Risker: frost, värme, vind och risk för %1 inom 48 timmar, utifrån de prognostiserade timmarna med vått blad. Det är uppskattningar från vädermodeller: kontrollera på fältet.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Idag: vad som ska göras idag, skifte för skifte. Varje rad säger varför, till exempel att mognaden uppskattas från ett datum.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Journal: alla anteckningar för alla skiften, nyaste först. Knapparna överst filtrerar efter typ.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Skörd: förväntad skördedag, beräknad från temperatursummor sedan sådd, eller datumet du angav i Redigera skifte.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historik: skiftets säsonger, jämförelsen mellan dem, alla anteckningar och exporter.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Redigera skifte: namn, areal, delning, koordinater, gröda, sort och sådatum. En ändring av gröda eller datum skrivs i skiftets historik; det tidigare finns kvar där.
+Here you note what you did on the parcels and read what the app works out for them.	Här noterar du vad du gjorde på skiftena och läser vad appen beräknar för dem.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Vatten och mark: markens vattenförråd är en uppskattning. Appen känner inte din mark och antar %1 mm i rotzonen. Den börjar halvfull för %2 dagar sedan, lägger till regn och bevattning och drar bort vattnet grödan använder (ET0 från väderkällan eller Hargreaves–Samani-formeln, gånger grödfaktorn). Regn du mäter ersätter modellens regn för den dagen.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Säsong: grödans fas beräknas från temperatursummor, värmen som samlats sedan sådatumet. Välj gröda och sådatum i Redigera skifte för att se fasen.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Säsong: grödans fas beräknas från temperatursummor, värmen som samlats sedan sådatumet. För %1: %2 (graddagar). Appen visar den senast passerade fasen. Gränserna gäller grödtypen, inte sorten. Det är uppskattningar: kontrollera på fältet.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Vädervärdena kommer från Open-Meteo (modeller). Mark och risker är uppskattningar. Spruttningsfönstret är en poäng från vind, droppars uttorkning och temperatur; sjukdomsrisken kommer från de prognostiserade timmarna med vått blad. Det du noterar (mätningar, bevattning, behandlingar) är ditt och hamnar i skiftets historik.
+I do not have the time of this data.	Jag har inte klockslaget för de här uppgifterna.
+The data of this parcel were updated at %1.	Det här skiftets data uppdaterades kl. %1.
+The guide (round book)	Guiden (den runda boken)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Den runda boken frågar vad du vill göra och för dig till rätt fönster. Tryck på den för panelen; håll och dra för att flytta den. ”Stoppa guiden” stänger av den; ⚙︎ › Guide för lantbrukaren för tillbaka den.
+Guide for the farmer	Guide för lantbrukaren
+On · the round book asks what you want to do	På · den runda boken frågar vad du vill göra
+Off · switch it on to have the guide back	Av · slå på så kommer guiden tillbaka
+The round book asks what you want to do.	Den runda boken frågar vad du vill göra.
+The guide for the farmer	Guiden för lantbrukaren
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	På lantbrukarens sidor frågar en rund bok vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.

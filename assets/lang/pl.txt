@@ -3390,3 +3390,62 @@ Losses, kg/ha	Straty, kg/ha
 Observed	Zaobserwowano
 How much	Ile
 Counted	Liczono
+Minimize	Zwiń
+Guide: touch to open, hold and drag to move	Przewodnik: dotknij, aby otworzyć, przytrzymaj i przeciągnij, aby przesunąć
+Stop the guide	Zatrzymaj przewodnik
+Add a parcel	Dodaj działkę
+Note a work	Zapisz pracę
+Choose a crop	Wybierz uprawę
+Look at "Today"	Zobacz „Dziś”
+Look at the Statistics	Zobacz statystyki
+Copy and export	Kopia i eksport
+Exit Farmer mode	Wyjdź z trybu rolnika
+What do you want to do now?	Co chcesz teraz zrobić?
+Which work?	Jaką pracę?
+Which parcel?	Którą działkę?
+Got it	Rozumiem
+In this window	W tym oknie
+What else do you want?	Co jeszcze chcesz zrobić?
+What does it mean?	Co to znaczy?
+Where does the number come from?	Skąd się wzięła ta liczba?
+When was it updated?	Kiedy to zaktualizowano?
+Take me to…	Zabierz mnie do…
+What do I want to do?	Co chcę zrobić?
+How can I help?	W czym mogę pomóc?
+Other questions	Inne pytania
+The parcels	Działki
+"Today" of this parcel	„Dziś” tej działki
+Statistics of this parcel	Statystyki tej działki
+Edit this parcel	Edytuj tę działkę
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Jeśli wcześniej zapisano środek, jest zaznaczony wraz z dawką: sprawdź i naciśnij Zapisz. Jeśli nie, wpisz go w pełnym formularzu.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Wybierz uprawę i datę siewu. Zapiszą się w historii działki. Potem Zapisz.
+Check the harvest date. Moisture and losses are optional. Then Save.	Sprawdź datę zbioru. Wilgotność i straty są opcjonalne. Potem Zapisz.
+Check the harvest date, then Save.	Sprawdź datę zbioru, potem Zapisz.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Wpisz podaną wodę w mm i datę. Wchodzi do bilansu wodnego. Potem Zapisz.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Wpisz, co zmierzyłeś: deszcz, wilgotność gleby, temperaturę minimalną i maksymalną. Deszcz i temperatury zastępują w tym dniu wartości z modelu. Potem Zapisz.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Wybierz, co zobaczyłeś: chwasty, chorobę, szkodniki lub rośliny na m². Potem Zapisz.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Wpisz środek. Substancja czynna, dawka i okres karencji są opcjonalne. Potem Zapisz.
+Write your note and Save. It stays in the parcel's history.	Napisz notatkę i zapisz. Zostaje w historii działki.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Lista Twoich działek z uprawą i jej fazą przy każdej. Dotknij działki, aby ją otworzyć. + dodaje działkę na mapie.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operacyjnie: okno oprysku na najbliższe godziny i co zrobić dziś. Ocena wynika z wiatru, wysychania kropli (Delta-T, Stull 2011) i temperatury. Zielony to dobrze, żółty wymaga ostrożności, czerwony to ostrzeżenie.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Ryzyka: przymrozek, upał, wiatr i ryzyko %1 w ciągu 48 godzin, z prognozowanych godzin mokrego liścia. To szacunki z modeli pogodowych: sprawdź w polu.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Dziś: co jest do zrobienia dziś, działka po działce. Każdy wiersz mówi dlaczego, na przykład że dojrzewanie jest szacowane od daty.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Dziennik: każdy wpis każdej działki, najnowsze pierwsze. Przyciski u góry filtrują je według rodzaju.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Produkcja: oczekiwany dzień zbioru, obliczony z sum temperatur od siewu, lub data ustawiona w Edytuj działkę.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historia: sezony działki, ich porównanie, wszystkie wpisy i eksporty.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Edytuj działkę: nazwa, powierzchnia, podział, współrzędne, uprawa, odmiana i data siewu. Zmiana uprawy lub daty siewu zapisuje się w historii działki; wcześniejsze dane tam zostają.
+Here you note what you did on the parcels and read what the app works out for them.	Tu zapisujesz, co zrobiłeś na działkach, i czytasz, co aplikacja dla nich oblicza.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Woda i gleba: zapas wody w glebie jest szacunkiem. Aplikacja nie zna Twojej gleby i przyjmuje %1 mm w strefie korzeni. Zaczyna od połowy %2 dni temu, dodaje deszcz i nawadnianie i odejmuje wodę zużytą przez uprawę (ET0 ze źródła pogody lub wzór Hargreavesa–Samaniego, razy współczynnik uprawy). Deszcz, który zmierzysz, zastępuje deszcz z modelu w tym dniu.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Sezon: faza uprawy jest liczona z sum temperatur, ciepła zsumowanego od daty siewu. Wybierz uprawę i datę siewu w Edytuj działkę, aby zobaczyć fazę.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Sezon: faza uprawy jest liczona z sum temperatur, ciepła zsumowanego od daty siewu. Dla %1: %2 (stopniodni). Aplikacja pokazuje ostatnią przekroczoną fazę. Progi dotyczą typu uprawy, nie odmiany. To szacunki: sprawdź w polu.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Wartości pogodowe pochodzą z Open-Meteo (modele). Gleba i ryzyka to szacunki. Okno oprysku to ocena z wiatru, wysychania kropli i temperatury; ryzyko choroby pochodzi z prognozowanych godzin mokrego liścia. To, co zapisujesz (pomiary, nawadnianie, zabiegi), jest Twoje i trafia do historii działki.
+I do not have the time of this data.	Nie mam godziny tych danych.
+The data of this parcel were updated at %1.	Dane tej działki zaktualizowano o %1.
+The guide (round book)	Przewodnik (okrągła książka)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Okrągła książka pyta, co chcesz zrobić, i prowadzi do właściwego okna. Dotknij jej, aby zobaczyć panel; przytrzymaj i przeciągnij, aby przesunąć. „Zatrzymaj przewodnik” wyłącza ją; ⚙︎ › Przewodnik dla rolnika włącza ją z powrotem.
+Guide for the farmer	Przewodnik dla rolnika
+On · the round book asks what you want to do	Włączony · okrągła książka pyta, co chcesz zrobić
+Off · switch it on to have the guide back	Wyłączony · włącz, aby przewodnik wrócił
+The round book asks what you want to do.	Okrągła książka pyta, co chcesz zrobić.
+The guide for the farmer	Przewodnik dla rolnika
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Na stronach rolnika okrągła książka pyta, co chcesz zrobić, prowadzi do właściwego okna, a po zapisaniu pyta, co jeszcze. Dotknij jej, aby zapytać, co znaczy liczba, skąd pochodzi i kiedy ją zaktualizowano. Przytrzymaj i przeciągnij, aby przesunąć. „Zatrzymaj przewodnik” w niej lub ⚙︎ › Przewodnik dla rolnika wyłącza ją i włącza. Nigdy nie zapisuje niczego sama: zapisujesz tylko Ty.

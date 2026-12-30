@@ -40,8 +40,8 @@ final class CompanionText {
 	static String hint(int k, boolean f3) {
 		switch (k) {
 		case SPRAY:
-			return Tr.t("If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write the first one in the full form (Another product, more details).",
-					"Dacă ai mai scris un produs, e bifat cu doza lui: verifică-le, apoi Salvează. Dacă nu, scrie-l pe primul în formularul complet („Alt produs, mai multe detalii”).");
+			return Tr.t("If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.",
+					"Dacă ai mai scris un produs, e bifat cu doza lui: verifică-le, apoi Salvează. Dacă nu, scrie-l în formularul complet.");
 		case SOW:
 			return Tr.t("Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.",
 					"Alegi cultura și data semănatului. Ele se scriu în istoricul parcelei. Apoi Salvează.");
@@ -80,8 +80,9 @@ final class CompanionText {
 			case 2:
 				return stage(crop, sown);
 			default:
-				return Tr.t("Risks: frost, heat, wind and the risk of " + (crop != null ? crop.disease().toLowerCase() : "fungal diseases") + " in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.",
-						"Riscuri: îngheț, căldură, vânt și riscul de " + (crop != null ? crop.disease().toLowerCase() : "boli fungice") + " în 48 de ore, din orele de frunză umedă prevăzute. Sunt estimări din modele meteo: verifică în câmp.");
+				return Tr.t("Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.",
+						"Riscuri: îngheț, căldură, vânt și riscul de %1 în 48 de ore, din orele de frunză umedă prevăzute. Sunt estimări din modele meteo: verifică în câmp.")
+						.replace("%1", crop != null ? crop.disease().toLowerCase() : Tr.t("fungal diseases", "boli fungice"));
 			}
 		}
 		if (screen.equals("farm3")) {
@@ -108,10 +109,9 @@ final class CompanionText {
 
 	/** The water reserve (Agro.SOIL_CAP_MM, RESERVE_DAYS, kc, soilStore). */
 	static String water() {
-		return Tr.t("Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes " + (int) Agro.SOIL_CAP_MM + " mm in the root zone. It starts half full " + Agro.RESERVE_DAYS
-				+ " days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.",
-				"Apă și sol: rezerva de apă din sol e o estimare. Aplicația nu cunoaște solul tău și presupune " + (int) Agro.SOIL_CAP_MM + " mm în zona rădăcinilor. Pornește de la jumătate plină, de acum " + Agro.RESERVE_DAYS
-						+ " de zile, adaugă ploaia și irigarea și scade apa folosită de cultură (ET0 din sursa meteo, sau formula Hargreaves–Samani, înmulțită cu coeficientul culturii). Ploaia măsurată de tine înlocuiește ploaia din model pentru ziua aceea.");
+		return Tr.t("Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.",
+				"Apă și sol: rezerva de apă din sol e o estimare. Aplicația nu cunoaște solul tău și presupune %1 mm în zona rădăcinilor. Pornește de la jumătate plină, de acum %2 de zile, adaugă ploaia și irigarea și scade apa folosită de cultură (ET0 din sursa meteo, sau formula Hargreaves–Samani, înmulțită cu coeficientul culturii). Ploaia măsurată de tine înlocuiește ploaia din model pentru ziua aceea.")
+				.replace("%1", String.valueOf((int) Agro.SOIL_CAP_MM)).replace("%2", String.valueOf(Agro.RESERVE_DAYS));
 	}
 
 	/** The stage of the crop (Agro.stageGdd and stageNames of its type). */
@@ -122,9 +122,10 @@ final class CompanionText {
 		String[] n = Agro.stageNames(crop.type);
 		double[] g = Agro.stageGdd(crop.type);
 		StringBuilder b = new StringBuilder();
-		for (int i = 0; i < n.length && i < g.length; i++) b.append(i > 0 ? ", " : "").append(n[i].toLowerCase()).append(" ").append(Tr.t("at ", "la ")).append((int) g[i]);
-		return Tr.t("Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For " + Agro.typeName(crop.type).toLowerCase() + ": " + b + " degree days. The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.",
-				"Sezon: faza culturii se calculează din gradele-zile, căldura adunată de la data semănatului. Pentru " + Agro.typeName(crop.type).toLowerCase() + ": " + b + " grade-zile. Aplicația arată ultima fază trecută. Pragurile sunt pe tip de cultură, nu pe soi. Sunt estimări: verifică în câmp.");
+		for (int i = 0; i < n.length && i < g.length; i++) b.append(i > 0 ? ", " : "").append(n[i].toLowerCase()).append(" ").append((int) g[i]);
+		return Tr.t("Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.",
+				"Sezon: faza culturii se calculează din gradele-zile, căldura adunată de la data semănatului. Pentru %1: %2 (grade-zile). Aplicația arată ultima fază trecută. Pragurile sunt pe tip de cultură, nu pe soi. Sunt estimări: verifică în câmp.")
+				.replace("%1", Agro.typeName(crop.type).toLowerCase()).replace("%2", b.toString());
 	}
 
 	/** "Where does the number come from?" */
@@ -138,6 +139,6 @@ final class CompanionText {
 	}
 
 	static String updated(String hhmm) {
-		return Tr.t("The data of this parcel were updated at ", "Datele acestei parcele au fost actualizate la ") + hhmm + ".";
+		return Tr.t("The data of this parcel were updated at %1.", "Datele acestei parcele au fost actualizate la %1.").replace("%1", hhmm);
 	}
 }

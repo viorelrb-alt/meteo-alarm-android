@@ -3390,3 +3390,62 @@ Losses, kg/ha	Pertes, kg/ha
 Observed	Observé
 How much	Quantité
 Counted	Compté
+Minimize	Réduire
+Guide: touch to open, hold and drag to move	Guide : touchez pour ouvrir, maintenez et glissez pour déplacer
+Stop the guide	Arrêter le guide
+Add a parcel	Ajouter une parcelle
+Note a work	Noter un travail
+Choose a crop	Choisir une culture
+Look at "Today"	Voir « Aujourd'hui »
+Look at the Statistics	Voir les statistiques
+Copy and export	Copie et export
+Exit Farmer mode	Quitter le mode agriculteur
+What do you want to do now?	Que voulez-vous faire maintenant ?
+Which work?	Quel travail ?
+Which parcel?	Quelle parcelle ?
+Got it	Compris
+In this window	Dans cette fenêtre
+What else do you want?	Que voulez-vous faire d'autre ?
+What does it mean?	Qu'est-ce que cela signifie ?
+Where does the number come from?	D'où vient ce chiffre ?
+When was it updated?	Quand a-t-il été mis à jour ?
+Take me to…	Emmenez-moi à…
+What do I want to do?	Que veux-je faire ?
+How can I help?	Comment puis-je aider ?
+Other questions	Autres questions
+The parcels	Les parcelles
+"Today" of this parcel	« Aujourd'hui » de cette parcelle
+Statistics of this parcel	Statistiques de cette parcelle
+Edit this parcel	Modifier cette parcelle
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Si vous avez déjà noté un produit, il est coché avec sa dose : vérifiez-les, puis Enregistrer. Sinon, saisissez-le dans le formulaire complet.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Choisissez la culture et la date de semis. Elles sont inscrites dans l'historique de la parcelle. Puis Enregistrer.
+Check the harvest date. Moisture and losses are optional. Then Save.	Vérifiez la date de récolte. L'humidité et les pertes sont facultatives. Puis Enregistrer.
+Check the harvest date, then Save.	Vérifiez la date de récolte, puis Enregistrer.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Saisissez l'eau apportée, en mm, et la date. Elle entre dans le bilan hydrique. Puis Enregistrer.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Saisissez ce que vous avez mesuré : pluie, humidité du sol, température minimale et maximale. La pluie et les températures remplacent celles du modèle pour ce jour. Puis Enregistrer.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Choisissez ce que vous avez vu : mauvaises herbes, maladie, ravageurs ou plantes par m². Puis Enregistrer.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Saisissez le produit. La matière active, la dose et le délai avant récolte sont facultatifs. Puis Enregistrer.
+Write your note and Save. It stays in the parcel's history.	Écrivez votre note et enregistrez. Elle reste dans l'historique de la parcelle.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	La liste de vos parcelles, avec la culture et son stade pour chacune. Touchez une parcelle pour l'ouvrir. + ajoute une parcelle sur la carte.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Opérationnel : la fenêtre de pulvérisation pour les prochaines heures et ce qu'il y a à faire aujourd'hui. Le score vient du vent, du séchage des gouttelettes (Delta-T, Stull 2011) et de la température. Vert : bon, jaune : prudence, rouge : alerte.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Risques : gel, chaleur, vent et risque de %1 dans les 48 heures, d'après les heures de feuille mouillée prévues. Ce sont des estimations de modèles météo : vérifiez dans le champ.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Aujourd'hui : ce qu'il y a à faire aujourd'hui, parcelle par parcelle. Chaque ligne dit pourquoi, par exemple que la maturité est estimée à partir d'une date.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Journal : toutes les entrées de toutes les parcelles, les plus récentes d'abord. Les boutons du haut les filtrent par type.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Production : le jour de récolte attendu, calculé à partir des degrés-jours depuis le semis, ou la date fixée dans Modifier parcelle.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historique : les saisons de la parcelle, leur comparaison, toutes les entrées et les exports.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Modifier parcelle : nom, surface, division, coordonnées, culture, variété et date de semis. Un changement de culture ou de date de semis est inscrit dans l'historique de la parcelle ; ce qui précède y reste.
+Here you note what you did on the parcels and read what the app works out for them.	Ici vous notez ce que vous avez fait sur les parcelles et lisez ce que l'application calcule pour elles.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Eau et sol : la réserve d'eau du sol est une estimation. L'application ne connaît pas votre sol et suppose %1 mm dans la zone racinaire. Elle part d'une réserve à moitié pleine il y a %2 jours, ajoute la pluie et l'irrigation, et retire l'eau consommée par la culture (ET0 de la source météo, ou formule de Hargreaves–Samani, fois le coefficient cultural). La pluie que vous mesurez remplace celle du modèle pour ce jour.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Saison : le stade de la culture est calculé à partir des degrés-jours, la chaleur cumulée depuis la date de semis. Choisissez la culture et la date de semis dans Modifier parcelle pour voir le stade.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Saison : le stade de la culture est calculé à partir des degrés-jours, la chaleur cumulée depuis la date de semis. Pour %1 : %2 (degrés-jours). L'application montre le dernier stade franchi. Les seuils sont ceux du type de culture, pas de la variété. Ce sont des estimations : vérifiez dans le champ.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Les valeurs météo viennent d'Open-Meteo (modèles). Le sol et les risques sont des estimations. La fenêtre de pulvérisation est un score issu du vent, du séchage des gouttelettes et de la température ; le risque de maladie vient des heures de feuille mouillée prévues. Ce que vous notez (mesures, irrigation, traitements) vous appartient et va dans l'historique de la parcelle.
+I do not have the time of this data.	Je n'ai pas l'heure de ces données.
+The data of this parcel were updated at %1.	Les données de cette parcelle ont été mises à jour à %1.
+The guide (round book)	Le guide (livre rond)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Le livre rond demande ce que vous voulez faire et vous emmène à la bonne fenêtre. Touchez-le pour son panneau ; maintenez et glissez pour le déplacer. « Arrêter le guide » l'éteint ; ⚙︎ › Guide de l'agriculteur le rallume.
+Guide for the farmer	Guide de l'agriculteur
+On · the round book asks what you want to do	Activé · le livre rond demande ce que vous voulez faire
+Off · switch it on to have the guide back	Désactivé · activez-le pour retrouver le guide
+The round book asks what you want to do.	Le livre rond demande ce que vous voulez faire.
+The guide for the farmer	Le guide de l'agriculteur
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Sur les pages Agriculteur, un livre rond demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.

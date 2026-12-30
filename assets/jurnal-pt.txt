@@ -1,6 +1,6 @@
 Versão atual: v.3.031 · 30.12.2026
 » Em resumo, o que traz esta versão:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Guia do agricultor|O livro redondo pergunta o que quer fazer.
 »+ 3.030 @f3 Um diário mais completo|Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Registe pulverização, sementeira e colheita com poucos toques.
 »+ 2.334 @houses Toda a Europa e os EUA|Adicione localidades da Europa e dos EUA, com mapas que funcionam sem internet.
@@ -9,12 +9,12 @@ Versão atual: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Relevo da parcela|Veja onde a água se pode acumular e qual é o declive.
 »+ 3.027 @flag Ícone para uma localidade|Reconheça casa, trabalho ou cabana num relance.
 »+ 3.029 @info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».
-»* 3.031 Guide for the farmer
+»* 3.031 Guia do agricultor
 »* 3.030.01 Correções e funcionamento mais estável
 »* 3.029.01 Melhorias na interface
 »* 3.029 Melhorias na interface
 »* 3.028.02 Correções e funcionamento mais estável
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Guia do agricultor|Nas páginas do agricultor, um livro redondo pergunta o que quer fazer, leva-o à janela certa e, depois de guardar, pergunta o que mais. Toque nele para perguntar o que significa um número, de onde vem e quando foi atualizado. Mantenha pressionado e arraste para o mover. «Parar o guia» nele, ou ⚙︎ › Guia do agricultor, desliga-o e liga-o. Nunca escreve nada sozinho: só você guarda.
 »@f3 Fermier 3.0 · o diário completo|Na sementeira pode juntar a densidade, as linhas e o adubo; «Nota» tem Observação para infestantes, doenças, pragas e plantas por m²; na colheita pode anotar a humidade e as perdas. A aveia está na lista de culturas.
 »@today Data de teste|«Data de teste» faz os exemplos viver no dia que escolher.
 »@info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».

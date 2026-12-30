@@ -59,16 +59,16 @@ Improvements:
 
 ## Български
 Нови функции:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Водач за фермера: Кръглата книга пита какво искате да направите.
 - По-пълен дневник: При сеитба и жътва записвате повече и отбелязвате видяното на полето (Fermier 3.0).
 Подобрения:
 - Корекции и по-стабилна работа
 ### Подробности
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Водач за фермера: Кръглата книга пита какво искате да направите.
+- Водач за фермера: На страниците на фермера кръгла книга пита какво искате да направите, води ви до правилния прозорец и след запазване пита какво още. Докоснете я, за да попитате какво означава число, откъде идва и кога е обновено. Задръжте и плъзнете за преместване. „Спри водача“ в нея или ⚙︎ › Водач за фермера я изключва и включва. Никога не записва нищо сама: запазвате само вие.
 * ui
-- Guide for the farmer
+- Водач за фермера
 #### v3.030.01
 * fix
 - Корекции и по-стабилна работа
@@ -86,16 +86,16 @@ Improvements:
 
 ## Čeština
 Nové funkce:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Průvodce pro zemědělce: Kulatá kniha se ptá, co chcete dělat.
 - Úplnější deník: Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
 Vylepšení:
 - Opravy a stabilnější chod
 ### Podrobnosti
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Průvodce pro zemědělce: Kulatá kniha se ptá, co chcete dělat.
+- Průvodce pro zemědělce: Na stránkách zemědělce se kulatá kniha ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na ni a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v ní nebo ⚙︎ › Průvodce pro zemědělce ji vypne a zapne. Nikdy sama nic nezapisuje: ukládáte jen vy.
 * ui
-- Guide for the farmer
+- Průvodce pro zemědělce
 #### v3.030.01
 * fix
 - Opravy a stabilnější chod
@@ -113,16 +113,16 @@ Vylepšení:
 
 ## Dansk
 Nye funktioner:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Guide til landmanden: Den runde bog spørger, hvad du vil gøre.
 - En fyldigere journal: Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 Forbedringer:
 - Rettelser og mere stabil drift
 ### Detaljer
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Guide til landmanden: Den runde bog spørger, hvad du vil gøre.
+- Guide til landmanden: På landmandens sider spørger en rund bog, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
 * ui
-- Guide for the farmer
+- Guide til landmanden
 #### v3.030.01
 * fix
 - Rettelser og mere stabil drift
@@ -140,16 +140,16 @@ Forbedringer:
 
 ## Deutsch
 Neue Funktionen:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Ratgeber für Landwirte: Das runde Buch fragt, was Sie tun möchten.
 - Volleres Journal: Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 Verbesserungen:
 - Korrekturen und stabilerer Betrieb
 ### Details
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Ratgeber für Landwirte: Das runde Buch fragt, was Sie tun möchten.
+- Ratgeber für Landwirte: Auf den Landwirt-Seiten fragt ein rundes Buch, was Sie tun möchten, bringt Sie zum richtigen Fenster und fragt nach dem Speichern, was noch. Tippen Sie darauf, um zu fragen, was eine Zahl bedeutet, woher sie kommt und wann sie aktualisiert wurde. Gedrückt halten und ziehen zum Verschieben. „Ratgeber beenden“ darin oder ⚙︎ › Ratgeber für Landwirte schaltet es aus und ein. Es schreibt nie selbst etwas: Nur Sie speichern.
 * ui
-- Guide for the farmer
+- Ratgeber für Landwirte
 #### v3.030.01
 * fix
 - Korrekturen und stabilerer Betrieb
@@ -167,16 +167,16 @@ Verbesserungen:
 
 ## Ελληνικά
 Νέες λειτουργίες:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Οδηγός για τον αγρότη: Το στρογγυλό βιβλίο ρωτά τι θέλετε να κάνετε.
 - Πληρέστερο ημερολόγιο: Γράφετε περισσότερα σε σπορά και συγκομιδή και ό,τι βλέπετε στο χωράφι (Fermier 3.0).
 Βελτιώσεις:
 - Διορθώσεις και πιο σταθερή λειτουργία
 ### Λεπτομέρειες
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Οδηγός για τον αγρότη: Το στρογγυλό βιβλίο ρωτά τι θέλετε να κάνετε.
+- Οδηγός για τον αγρότη: Στις σελίδες του αγρότη ένα στρογγυλό βιβλίο ρωτά τι θέλετε να κάνετε, σας πάει στο σωστό παράθυρο και μετά την αποθήκευση ρωτά τι άλλο. Αγγίξτε το για να ρωτήσετε τι σημαίνει ένας αριθμός, από πού προέρχεται και πότε ενημερώθηκε. Κρατήστε και σύρετε για μετακίνηση. Το «Διακοπή οδηγού» μέσα του ή το ⚙︎ › Οδηγός για τον αγρότη το κλείνει και το ανοίγει. Δεν γράφει ποτέ τίποτα μόνο του: αποθηκεύετε μόνο εσείς.
 * ui
-- Guide for the farmer
+- Οδηγός για τον αγρότη
 #### v3.030.01
 * fix
 - Διορθώσεις και πιο σταθερή λειτουργία
@@ -194,16 +194,16 @@ Verbesserungen:
 
 ## Español
 Funciones nuevas:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Guía para el agricultor: El libro redondo pregunta qué quieres hacer.
 - Un diario más completo: Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
 Mejoras:
 - Correcciones y funcionamiento más estable
 ### Detalles
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Guía para el agricultor: El libro redondo pregunta qué quieres hacer.
+- Guía para el agricultor: En las páginas del agricultor, un libro redondo pregunta qué quieres hacer, te lleva a la ventana adecuada y, al guardar, pregunta qué más. Tócalo para preguntar qué significa una cifra, de dónde viene y cuándo se actualizó. Mantén pulsado y arrastra para moverlo. «Detener la guía» en él, o ⚙︎ › Guía para el agricultor, lo apaga y lo enciende. Nunca escribe nada por sí mismo: solo guardas tú.
 * ui
-- Guide for the farmer
+- Guía para el agricultor
 #### v3.030.01
 * fix
 - Correcciones y funcionamiento más estable
@@ -221,16 +221,16 @@ Mejoras:
 
 ## Eesti
 Uued funktsioonid:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Põllumehe juhend: Ümar raamat küsib, mida soovite teha.
 - Põhjalikum päevik: Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 Täiustused:
 - Parandused ja stabiilsem töö
 ### Üksikasjad
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Põllumehe juhend: Ümar raamat küsib, mida soovite teha.
+- Põllumehe juhend: Põllumehe lehtedel küsib ümar raamat, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 * ui
-- Guide for the farmer
+- Põllumehe juhend
 #### v3.030.01
 * fix
 - Parandused ja stabiilsem töö
@@ -248,16 +248,16 @@ Täiustused:
 
 ## Suomi
 Uudet toiminnot:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Viljelijän opas: Pyöreä kirja kysyy, mitä haluat tehdä.
 - Kattavampi päiväkirja: Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
 Parannukset:
 - Korjauksia ja vakaampi toiminta
 ### Tiedot
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Viljelijän opas: Pyöreä kirja kysyy, mitä haluat tehdä.
+- Viljelijän opas: Viljelijän sivuilla pyöreä kirja kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.
 * ui
-- Guide for the farmer
+- Viljelijän opas
 #### v3.030.01
 * fix
 - Korjauksia ja vakaampi toiminta
@@ -275,16 +275,16 @@ Parannukset:
 
 ## Français
 Nouvelles fonctions:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Guide de l'agriculteur: Le livre rond demande ce que vous voulez faire.
 - Un journal plus complet: Notez plus au semis et à la récolte, et ce que vous voyez au champ (Fermier 3.0).
 Améliorations:
 - Corrections et fonctionnement plus stable
 ### Détails
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Guide de l'agriculteur: Le livre rond demande ce que vous voulez faire.
+- Guide de l'agriculteur: Sur les pages Agriculteur, un livre rond demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.
 * ui
-- Guide for the farmer
+- Guide de l'agriculteur
 #### v3.030.01
 * fix
 - Corrections et fonctionnement plus stable
@@ -302,16 +302,16 @@ Améliorations:
 
 ## Gaeilge
 Gnéithe nua:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Treoir don fheirmeoir: Fiafraíonn an leabhar cruinn cad ba mhaith leat a dhéanamh.
 - Dialann níos iomláine: Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
 Feabhsúcháin:
 - Ceartúcháin agus oibriú níos cobhsaí
 ### Sonraí
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Treoir don fheirmeoir: Fiafraíonn an leabhar cruinn cad ba mhaith leat a dhéanamh.
+- Treoir don fheirmeoir: Ar leathanaigh an fheirmeora fiafraíonn leabhar cruinn cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
 * ui
-- Guide for the farmer
+- Treoir don fheirmeoir
 #### v3.030.01
 * fix
 - Ceartúcháin agus oibriú níos cobhsaí
@@ -329,16 +329,16 @@ Feabhsúcháin:
 
 ## Hrvatski
 Nove funkcije:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Vodič za poljoprivrednika: Okrugla knjiga pita što želite učiniti.
 - Potpuniji dnevnik: Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
 Poboljšanja:
 - Ispravci i stabilniji rad
 ### Pojedinosti
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Vodič za poljoprivrednika: Okrugla knjiga pita što želite učiniti.
+- Vodič za poljoprivrednika: Na stranicama poljoprivrednika okrugla knjiga pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite je da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njoj ili ⚙︎ › Vodič za poljoprivrednika isključuje je i uključuje. Nikad sama ništa ne zapisuje: spremate samo vi.
 * ui
-- Guide for the farmer
+- Vodič za poljoprivrednika
 #### v3.030.01
 * fix
 - Ispravci i stabilniji rad
@@ -356,16 +356,16 @@ Poboljšanja:
 
 ## Magyar
 Új funkciók:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Útmutató gazdáknak: A kerek könyv megkérdezi, mit szeretne tenni.
 - Teljesebb napló: Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 Fejlesztések:
 - Javítások és stabilabb működés
 ### Részletek
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Útmutató gazdáknak: A kerek könyv megkérdezi, mit szeretne tenni.
+- Útmutató gazdáknak: A gazda oldalakon egy kerek könyv megkérdezi, mit szeretne tenni, a megfelelő ablakhoz viszi, és mentés után megkérdezi, mi még. Érintse meg, hogy megkérdezze, mit jelent egy szám, honnan van és mikor frissült. Tartsa nyomva és húzza az áthelyezéshez. Az „Útmutató leállítása” benne, vagy a ⚙︎ › Útmutató gazdáknak ki- és bekapcsolja. Soha nem ír semmit magától: csak Ön ment.
 * ui
-- Guide for the farmer
+- Útmutató gazdáknak
 #### v3.030.01
 * fix
 - Javítások és stabilabb működés
@@ -383,16 +383,16 @@ Fejlesztések:
 
 ## Italiano
 Nuove funzioni:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Guida per l'agricoltore: Il libro rotondo chiede cosa vuoi fare.
 - Un diario più completo: Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
 Miglioramenti:
 - Correzioni e funzionamento più stabile
 ### Dettagli
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Guida per l'agricoltore: Il libro rotondo chiede cosa vuoi fare.
+- Guida per l'agricoltore: Nelle pagine dell'agricoltore un libro rotondo chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
 * ui
-- Guide for the farmer
+- Guida per l'agricoltore
 #### v3.030.01
 * fix
 - Correzioni e funzionamento più stabile
@@ -410,16 +410,16 @@ Miglioramenti:
 
 ## Lietuvių
 Naujos funkcijos:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Ūkininko gidas: Apvali knyga klausia, ką norite daryti.
 - Išsamesnis žurnalas: Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
 Patobulinimai:
 - Pataisymai ir stabilesnis veikimas
 ### Išsamiau
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Ūkininko gidas: Apvali knyga klausia, ką norite daryti.
+- Ūkininko gidas: Ūkininko puslapiuose apvali knyga klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite ją, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ joje arba ⚙︎ › Ūkininko gidas ją išjungia ir įjungia. Ji niekada pati nieko neįrašo: išsaugote tik jūs.
 * ui
-- Guide for the farmer
+- Ūkininko gidas
 #### v3.030.01
 * fix
 - Pataisymai ir stabilesnis veikimas
@@ -437,16 +437,16 @@ Patobulinimai:
 
 ## Latviešu
 Jaunas funkcijas:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Lauksaimnieka pavadonis: Apaļā grāmata jautā, ko vēlaties darīt.
 - Pilnīgāks žurnāls: Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
 Uzlabojumi:
 - Labojumi un stabilāka darbība
 ### Sīkāk
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Lauksaimnieka pavadonis: Apaļā grāmata jautā, ko vēlaties darīt.
+- Lauksaimnieka pavadonis: Lauksaimnieka lapās apaļa grāmata jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tai, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tā nekad pati neko neraksta: saglabājat tikai jūs.
 * ui
-- Guide for the farmer
+- Lauksaimnieka pavadonis
 #### v3.030.01
 * fix
 - Labojumi un stabilāka darbība
@@ -464,16 +464,16 @@ Uzlabojumi:
 
 ## Malti
 Funzjonijiet ġodda:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Gwida għall-bidwi: Il-ktieb tond jistaqsi x’tixtieq tagħmel.
 - Djarju aktar sħiħ: Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
 Titjib:
 - Tiswijiet u tħaddim aktar stabbli
 ### Dettalji
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Gwida għall-bidwi: Il-ktieb tond jistaqsi x’tixtieq tagħmel.
+- Gwida għall-bidwi: Fil-paġni tal-bidwi ktieb tond jistaqsi x’tixtieq tagħmel, jeħodok lejn it-tieqa t-tajba u wara s-sejvjar jistaqsi x’aktar. Messu biex tistaqsi xi jfisser numru, minn fejn ġej u meta ġie aġġornat. Żomm u kaxkar biex tmexxih. “Waqqaf il-gwida” fih jew ⚙︎ › Gwida għall-bidwi jitfih u jixgħelu. Qatt ma jikteb xejn waħdu: int biss issejvja.
 * ui
-- Guide for the farmer
+- Gwida għall-bidwi
 #### v3.030.01
 * fix
 - Tiswijiet u tħaddim aktar stabbli
@@ -491,16 +491,16 @@ Titjib:
 
 ## Nederlands
 Nieuwe functies:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Gids voor de boer: Het ronde boek vraagt wat u wilt doen.
 - Een voller logboek: Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
 Verbeteringen:
 - Fouten hersteld en stabielere werking
 ### Details
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Gids voor de boer: Het ronde boek vraagt wat u wilt doen.
+- Gids voor de boer: Op de boerenpagina's vraagt een rond boek wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet het uit en aan. Het schrijft nooit zelf iets: alleen u slaat op.
 * ui
-- Guide for the farmer
+- Gids voor de boer
 #### v3.030.01
 * fix
 - Fouten hersteld en stabielere werking
@@ -518,16 +518,16 @@ Verbeteringen:
 
 ## Polski
 Nowe funkcje:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Przewodnik dla rolnika: Okrągła książka pyta, co chcesz zrobić.
 - Pełniejszy dziennik: Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
 Ulepszenia:
 - Poprawki i stabilniejsze działanie
 ### Szczegóły
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Przewodnik dla rolnika: Okrągła książka pyta, co chcesz zrobić.
+- Przewodnik dla rolnika: Na stronach rolnika okrągła książka pyta, co chcesz zrobić, prowadzi do właściwego okna, a po zapisaniu pyta, co jeszcze. Dotknij jej, aby zapytać, co znaczy liczba, skąd pochodzi i kiedy ją zaktualizowano. Przytrzymaj i przeciągnij, aby przesunąć. „Zatrzymaj przewodnik” w niej lub ⚙︎ › Przewodnik dla rolnika wyłącza ją i włącza. Nigdy nie zapisuje niczego sama: zapisujesz tylko Ty.
 * ui
-- Guide for the farmer
+- Przewodnik dla rolnika
 #### v3.030.01
 * fix
 - Poprawki i stabilniejsze działanie
@@ -545,16 +545,16 @@ Ulepszenia:
 
 ## Português
 Novas funções:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Guia do agricultor: O livro redondo pergunta o que quer fazer.
 - Um diário mais completo: Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
 Melhorias:
 - Correções e funcionamento mais estável
 ### Detalhes
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Guia do agricultor: O livro redondo pergunta o que quer fazer.
+- Guia do agricultor: Nas páginas do agricultor, um livro redondo pergunta o que quer fazer, leva-o à janela certa e, depois de guardar, pergunta o que mais. Toque nele para perguntar o que significa um número, de onde vem e quando foi atualizado. Mantenha pressionado e arraste para o mover. «Parar o guia» nele, ou ⚙︎ › Guia do agricultor, desliga-o e liga-o. Nunca escreve nada sozinho: só você guarda.
 * ui
-- Guide for the farmer
+- Guia do agricultor
 #### v3.030.01
 * fix
 - Correções e funcionamento mais estável
@@ -572,16 +572,16 @@ Melhorias:
 
 ## Русский
 Новые функции:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Помощник фермера: Круглая книга спрашивает, что вы хотите сделать.
 - Более полный журнал: Записывайте больше при посеве и уборке и то, что видите в поле (Fermier 3.0).
 Улучшения:
 - Исправления и более стабильная работа
 ### Подробнее
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Помощник фермера: Круглая книга спрашивает, что вы хотите сделать.
+- Помощник фермера: На страницах фермера круглая книга спрашивает, что вы хотите сделать, ведёт к нужному окну и после сохранения спрашивает, что ещё. Коснитесь её, чтобы спросить, что значит число, откуда оно и когда обновлено. Удерживайте и тяните, чтобы переместить. «Остановить помощника» в ней или ⚙︎ › Помощник фермера выключает и включает её. Она никогда ничего не записывает сама: сохраняете только вы.
 * ui
-- Guide for the farmer
+- Помощник фермера
 #### v3.030.01
 * fix
 - Исправления и более стабильная работа
@@ -599,16 +599,16 @@ Melhorias:
 
 ## Slovenčina
 Nové funkcie:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Sprievodca pre farmára: Okrúhla kniha sa pýta, čo chcete robiť.
 - Úplnejší denník: Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
 Vylepšenia:
 - Opravy a stabilnejší chod
 ### Podrobnosti
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Sprievodca pre farmára: Okrúhla kniha sa pýta, čo chcete robiť.
+- Sprievodca pre farmára: Na stránkach farmára sa okrúhla kniha pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na ňu a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v nej alebo ⚙︎ › Sprievodca pre farmára ju vypne a zapne. Nikdy sama nič nezapisuje: ukladáte len vy.
 * ui
-- Guide for the farmer
+- Sprievodca pre farmára
 #### v3.030.01
 * fix
 - Opravy a stabilnejší chod
@@ -626,16 +626,16 @@ Vylepšenia:
 
 ## Slovenščina
 Nove funkcije:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Vodnik za kmeta: Okrogla knjiga vpraša, kaj želite početi.
 - Popolnejši dnevnik: Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
 Izboljšave:
 - Popravki in stabilnejše delovanje
 ### Podrobnosti
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Vodnik za kmeta: Okrogla knjiga vpraša, kaj želite početi.
+- Vodnik za kmeta: Na straneh kmeta okrogla knjiga vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite jo in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njej ali ⚙︎ › Vodnik za kmeta jo izklopi in vklopi. Nikoli sama ničesar ne zapiše: shranite le vi.
 * ui
-- Guide for the farmer
+- Vodnik za kmeta
 #### v3.030.01
 * fix
 - Popravki in stabilnejše delovanje
@@ -653,16 +653,16 @@ Izboljšave:
 
 ## Српски
 Нове функције:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Водич за пољопривредника: Округла књига пита шта желите да урадите.
 - Потпунији дневник: При сетви и жетви упишите више и забележите шта видите у пољу (Fermier 3.0).
 Побољшања:
 - Исправке и стабилнији рад
 ### Детаљи
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Водич за пољопривредника: Округла књига пита шта желите да урадите.
+- Водич за пољопривредника: На страницама пољопривредника округла књига пита шта желите да урадите, води вас до правог прозора и после чувања пита шта још. Додирните је да питате шта број значи, одакле долази и када је ажуриран. Држите и превуците за померање. „Заустави водич“ у њој или ⚙︎ › Водич за пољопривредника искључује је и укључује. Никад сама ништа не записује: чувате само ви.
 * ui
-- Guide for the farmer
+- Водич за пољопривредника
 #### v3.030.01
 * fix
 - Исправке и стабилнији рад
@@ -680,16 +680,16 @@ Izboljšave:
 
 ## Svenska
 Nya funktioner:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Guide för lantbrukaren: Den runda boken frågar vad du vill göra.
 - En fylligare journal: Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
 Förbättringar:
 - Rättningar och stabilare drift
 ### Detaljer
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Guide för lantbrukaren: Den runda boken frågar vad du vill göra.
+- Guide för lantbrukaren: På lantbrukarens sidor frågar en rund bok vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.
 * ui
-- Guide for the farmer
+- Guide för lantbrukaren
 #### v3.030.01
 * fix
 - Rättningar och stabilare drift
@@ -707,16 +707,16 @@ Förbättringar:
 
 ## Türkçe
 Yeni özellikler:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Çiftçi rehberi: Yuvarlak kitap ne yapmak istediğinizi sorar.
 - Daha kapsamlı günlük: Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
 İyileştirmeler:
 - Düzeltmeler ve daha kararlı çalışma
 ### Ayrıntılar
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Çiftçi rehberi: Yuvarlak kitap ne yapmak istediğinizi sorar.
+- Çiftçi rehberi: Çiftçi sayfalarında yuvarlak bir kitap ne yapmak istediğinizi sorar, sizi doğru pencereye götürür ve kaydettikten sonra başka ne istediğinizi sorar. Bir sayının ne anlama geldiğini, nereden geldiğini ve ne zaman güncellendiğini sormak için dokunun. Taşımak için basılı tutup sürükleyin. İçindeki “Rehberi durdur” ya da ⚙︎ › Çiftçi rehberi onu kapatır ve açar. Kendi başına asla bir şey yazmaz: yalnızca siz kaydedersiniz.
 * ui
-- Guide for the farmer
+- Çiftçi rehberi
 #### v3.030.01
 * fix
 - Düzeltmeler ve daha kararlı çalışma
@@ -734,16 +734,16 @@ Yeni özellikler:
 
 ## Українська
 Нові функції:
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+- Помічник фермера: Кругла книга питає, що ви хочете зробити.
 - Повніший журнал: Під час сівби й жнив записуйте більше та те, що бачите в полі (Fermier 3.0).
 Покращення:
 - Виправлення та стабільніша робота
 ### Докладніше
 #### v3.031
-+ Guide for the farmer: The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
-- Guide for the farmer: The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
++ Помічник фермера: Кругла книга питає, що ви хочете зробити.
+- Помічник фермера: На сторінках фермера кругла книга питає, що ви хочете зробити, веде до потрібного вікна й після збереження питає, що ще. Торкніться її, щоб запитати, що означає число, звідки воно та коли оновлено. Утримуйте й тягніть, щоб перемістити. «Зупинити помічника» в ній або ⚙︎ › Помічник фермера вимикає й вмикає її. Вона ніколи нічого не записує сама: зберігаєте лише ви.
 * ui
-- Guide for the farmer
+- Помічник фермера
 #### v3.030.01
 * fix
 - Виправлення та стабільніша робота

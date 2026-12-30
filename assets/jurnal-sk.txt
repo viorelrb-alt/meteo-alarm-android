@@ -1,6 +1,6 @@
 Súčasná verzia: v.3.031 · 30.12.2026
 » Stručne, čo prináša táto verzia:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Sprievodca pre farmára|Okrúhla kniha sa pýta, čo chcete robiť.
 »+ 3.030 @f3 Úplnejší denník|Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmár 3.0|Postrek, sejbu a zber zapíšete niekoľkými ťuknutiami.
 »+ 2.334 @houses Celá Európa a USA|Pridáte miesta v Európe a USA, s mapami, ktoré fungujú bez internetu.
@@ -9,12 +9,12 @@ Súčasná verzia: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde sa môže držať voda a aký je sklon.
 »+ 3.027 @flag Ikona miesta|Domov, prácu alebo chatu spoznáte na prvý pohľad.
 »+ 3.029 @info Novinky stručne|Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
-»* 3.031 Guide for the farmer
+»* 3.031 Sprievodca pre farmára
 »* 3.030.01 Opravy a stabilnejší chod
 »* 3.029.01 Vylepšenia rozhrania
 »* 3.029 Vylepšenia rozhrania
 »* 3.028.02 Opravy a stabilnejší chod
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Sprievodca pre farmára|Na stránkach farmára sa okrúhla kniha pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na ňu a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v nej alebo ⚙︎ › Sprievodca pre farmára ju vypne a zapne. Nikdy sama nič nezapisuje: ukladáte len vy.
 »@f3 Fermier 3.0 · úplný denník|Pri sejbe môžete pridať hustotu, riadky a hnojivo; „Poznámka“ má Pozorovanie pre buriny, choroby, škodcov a rastliny na m²; pri zbere môžete zapísať vlhkosť a straty. Ovos je v zozname plodín.
 »@today Skúšobný dátum|„Skúšobný dátum“ nechá ukážky žiť v dni, ktorý si vyberiete.
 »@info Novinky stručne|Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.

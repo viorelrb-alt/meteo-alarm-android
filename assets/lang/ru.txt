@@ -3324,3 +3324,62 @@ Losses, kg/ha	Потери, кг/га
 Observed	Замечено
 How much	Сколько
 Counted	Подсчёт
+Minimize	Свернуть
+Guide: touch to open, hold and drag to move	Помощник: коснитесь, чтобы открыть, удерживайте и тяните, чтобы переместить
+Stop the guide	Остановить помощника
+Add a parcel	Добавить участок
+Note a work	Записать работу
+Choose a crop	Выбрать культуру
+Look at "Today"	Смотреть «Сегодня»
+Look at the Statistics	Смотреть статистику
+Copy and export	Копия и экспорт
+Exit Farmer mode	Выйти из режима фермера
+What do you want to do now?	Что вы хотите сделать сейчас?
+Which work?	Какую работу?
+Which parcel?	Какой участок?
+Got it	Понятно
+In this window	В этом окне
+What else do you want?	Что ещё вы хотите сделать?
+What does it mean?	Что это значит?
+Where does the number come from?	Откуда это число?
+When was it updated?	Когда обновлено?
+Take me to…	Перейти к…
+What do I want to do?	Что я хочу сделать?
+How can I help?	Чем помочь?
+Other questions	Другие вопросы
+The parcels	Участки
+"Today" of this parcel	«Сегодня» этого участка
+Statistics of this parcel	Статистика этого участка
+Edit this parcel	Править этот участок
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Если вы уже записывали препарат, он отмечен с дозой: проверьте и нажмите «Сохранить». Если нет, запишите его в полной форме.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Выберите культуру и дату посева. Они сохранятся в истории участка. Затем «Сохранить».
+Check the harvest date. Moisture and losses are optional. Then Save.	Проверьте дату уборки. Влажность и потери необязательны. Затем «Сохранить».
+Check the harvest date, then Save.	Проверьте дату уборки, затем «Сохранить».
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Запишите внесённую воду в мм и дату. Она войдёт в водный баланс. Затем «Сохранить».
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Запишите, что вы измерили: дождь, влажность почвы, минимальную и максимальную температуру. Дождь и температуры заменяют данные модели за этот день. Затем «Сохранить».
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Выберите, что вы увидели: сорняки, болезнь, вредителей или растения на м². Затем «Сохранить».
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Запишите препарат. Действующее вещество, доза и срок ожидания необязательны. Затем «Сохранить».
+Write your note and Save. It stays in the parcel's history.	Напишите заметку и сохраните. Она останется в истории участка.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Список ваших участков с культурой и её фазой на каждом. Коснитесь участка, чтобы открыть его. + добавляет участок на карте.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Оперативно: окно для опрыскивания на ближайшие часы и что делать сегодня. Оценка складывается из ветра, высыхания капель (Delta-T, Stull 2011) и температуры. Зелёный — хорошо, жёлтый требует осторожности, красный — предупреждение.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Риски: заморозок, жара, ветер и риск %1 в ближайшие 48 часов, по прогнозируемым часам мокрого листа. Это оценки по погодным моделям: проверяйте в поле.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Сегодня: что нужно сделать сегодня, участок за участком. Каждая строка говорит почему, например что созревание оценивается от даты.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Журнал: все записи по всем участкам, новые сверху. Кнопки сверху фильтруют их по виду.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Урожай: ожидаемый день уборки, рассчитанный по суммам температур с посева, или дата, заданная в «Править участок».
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	История: сезоны участка, их сравнение, все записи и экспорт.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Править участок: название, площадь, разделение, координаты, культура, сорт и дата посева. Смена культуры или даты посева записывается в историю участка; прежнее там остаётся.
+Here you note what you did on the parcels and read what the app works out for them.	Здесь вы записываете, что сделали на участках, и читаете, что приложение для них рассчитывает.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Вода и почва: запас воды в почве — оценка. Приложение не знает вашу почву и принимает %1 мм в зоне корней. Оно начинает с половины %2 дн. назад, прибавляет дождь и полив и вычитает воду, использованную культурой (ET0 из источника погоды или формула Харгривза–Самани, умноженная на коэффициент культуры). Дождь, который вы измерите, заменяет дождь модели за этот день.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Сезон: фаза культуры рассчитывается по суммам температур, теплу, накопленному с даты посева. Выберите культуру и дату посева в «Править участок», чтобы увидеть фазу.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Сезон: фаза культуры рассчитывается по суммам температур, теплу, накопленному с даты посева. Для %1: %2 (градусо-дни). Приложение показывает последнюю пройденную фазу. Пороги даны для типа культуры, а не для сорта. Это оценки: проверяйте в поле.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Значения погоды берутся из Open-Meteo (модели). Почва и риски — оценки. Окно опрыскивания — оценка по ветру, высыханию капель и температуре; риск болезни берётся из прогнозируемых часов мокрого листа. То, что вы записываете (измерения, полив, обработки), принадлежит вам и попадает в историю участка.
+I do not have the time of this data.	У меня нет времени этих данных.
+The data of this parcel were updated at %1.	Данные этого участка обновлены в %1.
+The guide (round book)	Помощник (круглая книга)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Круглая книга спрашивает, что вы хотите сделать, и ведёт к нужному окну. Коснитесь её, чтобы открыть панель; удерживайте и тяните, чтобы переместить. «Остановить помощника» выключает её; ⚙︎ › Помощник фермера возвращает её.
+Guide for the farmer	Помощник фермера
+On · the round book asks what you want to do	Включён · круглая книга спрашивает, что вы хотите сделать
+Off · switch it on to have the guide back	Выключен · включите, чтобы помощник вернулся
+The round book asks what you want to do.	Круглая книга спрашивает, что вы хотите сделать.
+The guide for the farmer	Помощник фермера
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	На страницах фермера круглая книга спрашивает, что вы хотите сделать, ведёт к нужному окну и после сохранения спрашивает, что ещё. Коснитесь её, чтобы спросить, что значит число, откуда оно и когда обновлено. Удерживайте и тяните, чтобы переместить. «Остановить помощника» в ней или ⚙︎ › Помощник фермера выключает и включает её. Она никогда ничего не записывает сама: сохраняете только вы.

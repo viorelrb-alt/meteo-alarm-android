@@ -3390,3 +3390,62 @@ Losses, kg/ha	Verliezen, kg/ha
 Observed	Waargenomen
 How much	Hoeveel
 Counted	Geteld
+Minimize	Verkleinen
+Guide: touch to open, hold and drag to move	Gids: tik om te openen, houd ingedrukt en sleep om te verplaatsen
+Stop the guide	Gids stoppen
+Add a parcel	Een perceel toevoegen
+Note a work	Een werkzaamheid noteren
+Choose a crop	Een gewas kiezen
+Look at "Today"	Bekijk „Vandaag”
+Look at the Statistics	Bekijk de statistiek
+Copy and export	Kopie en export
+Exit Farmer mode	Boerenmodus verlaten
+What do you want to do now?	Wat wilt u nu doen?
+Which work?	Welke werkzaamheid?
+Which parcel?	Welk perceel?
+Got it	Begrepen
+In this window	In dit venster
+What else do you want?	Wat wilt u nog meer doen?
+What does it mean?	Wat betekent dit?
+Where does the number come from?	Waar komt het getal vandaan?
+When was it updated?	Wanneer is het bijgewerkt?
+Take me to…	Breng me naar…
+What do I want to do?	Wat wil ik doen?
+How can I help?	Hoe kan ik helpen?
+Other questions	Andere vragen
+The parcels	De percelen
+"Today" of this parcel	„Vandaag” van dit perceel
+Statistics of this parcel	Statistiek van dit perceel
+Edit this parcel	Dit perceel bewerken
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Als u eerder een middel hebt genoteerd, is het aangevinkt met zijn dosis: controleer ze en kies Opslaan. Zo niet, schrijf het in het volledige formulier.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Kies het gewas en de zaaidatum. Ze komen in de geschiedenis van het perceel. Dan Opslaan.
+Check the harvest date. Moisture and losses are optional. Then Save.	Controleer de oogstdatum. Vocht en verliezen zijn optioneel. Dan Opslaan.
+Check the harvest date, then Save.	Controleer de oogstdatum en kies Opslaan.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Schrijf het gegeven water in mm en de datum. Het gaat in de waterbalans. Dan Opslaan.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Schrijf wat u hebt gemeten: regen, bodemvocht, laagste en hoogste temperatuur. Regen en temperaturen vervangen die van het model voor die dag. Dan Opslaan.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Kies wat u zag: onkruid, ziekte, plagen of planten per m². Dan Opslaan.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Schrijf het middel. Werkzame stof, dosis en veiligheidstermijn zijn optioneel. Dan Opslaan.
+Write your note and Save. It stays in the parcel's history.	Schrijf uw notitie en sla op. Ze blijft in de geschiedenis van het perceel.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	De lijst van uw percelen, met het gewas en de fase bij elk. Tik op een perceel om het te openen. + voegt een perceel toe op de kaart.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operationeel: het spuitvenster voor de komende uren en wat er vandaag te doen is. De score komt van wind, het opdrogen van druppels (Delta-T, Stull 2011) en temperatuur. Groen is goed, geel vraagt zorg, rood is een waarschuwing.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Risico's: vorst, hitte, wind en het risico op %1 in 48 uur, uit de voorspelde uren met nat blad. Dit zijn schattingen uit weermodellen: controleer in het veld.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Vandaag: wat er vandaag te doen is, perceel voor perceel. Elke regel zegt waarom, bijvoorbeeld dat rijping wordt geschat vanaf een datum.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Dagboek: elke registratie van elk perceel, de nieuwste eerst. De knoppen bovenaan filteren op soort.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Productie: de verwachte oogstdag, berekend uit de graaddagen sinds het zaaien, of de datum die u instelde bij Perceel bewerken.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Geschiedenis: de seizoenen van het perceel, de vergelijking ertussen, alle registraties en de exports.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Perceel bewerken: naam, oppervlakte, verdeling, coördinaten, gewas, ras en zaaidatum. Een wijziging van gewas of zaaidatum komt in de geschiedenis van het perceel; het eerdere blijft daar.
+Here you note what you did on the parcels and read what the app works out for them.	Hier noteert u wat u op de percelen deed en leest u wat de app ervoor berekent.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Water en bodem: de waterreserve van de bodem is een schatting. De app kent uw bodem niet en neemt %1 mm in de wortelzone aan. Ze begint %2 dagen terug halfvol, telt regen en beregening op en trekt het water af dat het gewas gebruikt (ET0 uit de weerbron, of de formule van Hargreaves–Samani, maal de gewascoëfficiënt). De regen die u meet vervangt die van het model voor die dag.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Seizoen: de fase van het gewas wordt berekend uit de graaddagen, de warmte opgeteld sinds de zaaidatum. Kies gewas en zaaidatum bij Perceel bewerken om de fase te zien.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Seizoen: de fase van het gewas wordt berekend uit de graaddagen, de warmte opgeteld sinds de zaaidatum. Voor %1: %2 (graaddagen). De app toont de laatst bereikte fase. De drempels gelden voor het gewastype, niet voor het ras. Het zijn schattingen: controleer in het veld.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	De weerwaarden komen van Open-Meteo (modellen). Bodem en risico's zijn schattingen. Het spuitvenster is een score uit wind, het opdrogen van druppels en temperatuur; het ziekterisico komt uit de voorspelde uren met nat blad. Wat u registreert (metingen, beregening, behandelingen) is van u en komt in de geschiedenis van het perceel.
+I do not have the time of this data.	Ik heb de tijd van deze gegevens niet.
+The data of this parcel were updated at %1.	De gegevens van dit perceel zijn om %1 bijgewerkt.
+The guide (round book)	De gids (ronde boek)
+The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Het ronde boek vraagt wat u wilt doen en brengt u naar het juiste venster. Tik erop voor het paneel; houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” zet het uit; ⚙︎ › Gids voor de boer zet het weer aan.
+Guide for the farmer	Gids voor de boer
+On · the round book asks what you want to do	Aan · het ronde boek vraagt wat u wilt doen
+Off · switch it on to have the guide back	Uit · zet aan om de gids terug te krijgen
+The round book asks what you want to do.	Het ronde boek vraagt wat u wilt doen.
+The guide for the farmer	De gids voor de boer
+On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Op de boerenpagina's vraagt een rond boek wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet het uit en aan. Het schrijft nooit zelf iets: alleen u slaat op.

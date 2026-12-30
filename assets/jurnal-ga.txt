@@ -1,6 +1,6 @@
 Leagan reatha: v.3.031 · 30.12.2026
 » Go hachomair, cad a thugann an leagan seo:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Treoir don fheirmeoir|Fiafraíonn an leabhar cruinn cad ba mhaith leat a dhéanamh.
 »+ 3.030 @f3 Dialann níos iomláine|Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
 »+ 3.020 @f3 Feirmeoir 3.0|Breac síos spraeáil, cur agus fómhar le cúpla tapáil.
 »+ 2.334 @houses An Eoraip ar fad agus SAM|Cuir bailte san Eoraip agus i SAM leis, le léarscáileanna as líne.
@@ -9,12 +9,12 @@ Leagan reatha: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Rilíf na páirce|Feic cá bhféadfadh uisce bailiú agus cé chomh géar is atá an fhána.
 »+ 3.027 @flag Deilbhín do bhaile|Aithin an teach, an obair nó an cábán le súil amháin.
 »+ 3.029 @info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
-»* 3.031 Guide for the farmer
+»* 3.031 Treoir don fheirmeoir
 »* 3.030.01 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.029.01 Feabhsuithe ar an gcomhéadan
 »* 3.029 Feabhsuithe ar an gcomhéadan
 »* 3.028.02 Ceartúcháin agus oibriú níos cobhsaí
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Treoir don fheirmeoir|Ar leathanaigh an fheirmeora fiafraíonn leabhar cruinn cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
 »@f3 Fermier 3.0 · an dialann iomlán|Agus tú ag cur, cuir an dlús, na sraitheanna agus an leasachán leis; tá Breathnú faoi “Nóta” le haghaidh fiailí, galair, lotnaidí agus plandaí in aghaidh an m²; ag an mbaint, scríobh an taise agus na caillteanais. Tá coirce ar liosta na mbarr.
 »@today Dáta trialach|Ligeann “Dáta trialach” do na samplaí maireachtáil ar lá a roghnaíonn tú.
 »@info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.

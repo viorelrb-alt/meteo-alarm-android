@@ -1,6 +1,6 @@
 Verżjoni attwali: v.3.031 · 30.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
-»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.031 @book Gwida għall-bidwi|Il-ktieb tond jistaqsi x’tixtieq tagħmel.
 »+ 3.030 @f3 Djarju aktar sħiħ|Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
 »+ 3.020 @f3 Bidwi 3.0|Niżżel bexx, żrigħ u ħsad bi ftit taptipiet.
 »+ 2.334 @houses L-Ewropa kollha u l-Istati Uniti|Żid postijiet fl-Ewropa u l-Istati Uniti, b’mapep li jaħdmu bla internet.
@@ -9,12 +9,12 @@ Verżjoni attwali: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
-»* 3.031 Guide for the farmer
+»* 3.031 Gwida għall-bidwi
 »* 3.030.01 Tiswijiet u tħaddim aktar stabbli
 »* 3.029.01 Titjib fl-interfaċċja
 »* 3.029 Titjib fl-interfaċċja
 »* 3.028.02 Tiswijiet u tħaddim aktar stabbli
-»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@book Gwida għall-bidwi|Fil-paġni tal-bidwi ktieb tond jistaqsi x’tixtieq tagħmel, jeħodok lejn it-tieqa t-tajba u wara s-sejvjar jistaqsi x’aktar. Messu biex tistaqsi xi jfisser numru, minn fejn ġej u meta ġie aġġornat. Żomm u kaxkar biex tmexxih. “Waqqaf il-gwida” fih jew ⚙︎ › Gwida għall-bidwi jitfih u jixgħelu. Qatt ma jikteb xejn waħdu: int biss issejvja.
 »@f3 Fermier 3.0 · id-djarju sħiħ|Fiż-żrigħ tista’ żżid id-densità, il-filati u l-fertilizzant; “Nota” għandha Osservazzjoni għal ħaxix ħażin, mard, organiżmi ta’ ħsara u pjanti f’kull m²; fil-ħsad tista’ tikteb l-umdità u t-telf. Il-ħafur jinsab fil-lista tal-uċuħ.
 »@today Data ta’ prova|“Data ta’ prova” tħalli l-eżempji jgħixu f’jum li tagħżel.
 »@info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
