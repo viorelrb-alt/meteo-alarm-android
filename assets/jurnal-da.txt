@@ -10,7 +10,6 @@ Nuværende version: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Markens terræn|Se hvor vandet kan samle sig, og hvor stejlt der er.
 »+ 3.027 @flag Ikon for en by|Kend hjemmet, arbejdet eller hytten på et øjeblik.
 »+ 3.029 @info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
-»* 3.031 Guide til landmanden
 »* 3.030.03 Rettelser og mere stabil drift
 »* 3.030.02 Forbedringer af brugerfladen
 »* 3.030.01 Rettelser og mere stabil drift

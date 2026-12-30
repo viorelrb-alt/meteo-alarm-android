@@ -100,6 +100,10 @@ public class CompanionShotTest {
 		return (ViewGroup) outer().getChildAt(outer().getChildCount() - 1);
 	}
 
+	private int h0() throws Exception {
+		return layer().getHeight();
+	}
+
 	private ViewGroup panel() throws Exception {
 		return (ViewGroup) layer().getChildAt(0);
 	}
@@ -445,6 +449,25 @@ public class CompanionShotTest {
 			check(find(panel(), o) != null, "no choice " + o);
 		check(find(panel(), f3 ? Tr.t("Look at \"Today\"", "Mă uit la „Azi”") : Tr.t("Look at the Statistics", "Mă uit la Statistici")) != null, "no look choice");
 		inside("01 question");
+		// v3.031: the list of options ends at a whole option (none cut at the edge) and shows at least three when they fit
+		{
+			ScrollView sv0 = null;
+			List<ScrollView> ss0 = new ArrayList<ScrollView>();
+			all(panel(), ScrollView.class, ss0);
+			if (!ss0.isEmpty()) sv0 = ss0.get(0);
+			if (sv0 != null && sv0.getChildAt(0) instanceof ViewGroup) {
+				ViewGroup lst = (ViewGroup) sv0.getChildAt(0);
+				int vh = sv0.getHeight(), whole = 0, cut = 0;
+				for (int i = 0; i < lst.getChildCount(); i++) {
+					View c = lst.getChildAt(i);
+					if (c.getBottom() <= vh) whole++;
+					else if (c.getTop() < vh) cut++;
+				}
+				System.out.println("COMPANION ROWS " + (land ? "land " : "port ") + whole + " whole of " + lst.getChildCount() + ", cut " + cut + ", window " + vh);
+				check(cut == 0, "01 question: an option is cut at the edge of the list (" + whole + " whole of " + lst.getChildCount() + ")");
+				if (lst.getChildCount() >= 3 && whole < 3 && !land) bad.add("01 question: only " + whole + " options show in portrait (the panel has room: " + (h0() - rect(panel(), layer())[3]) + " px under it)");
+			}
+		}
 		shot("01-intrebare");
 
 		// 2. the list of works

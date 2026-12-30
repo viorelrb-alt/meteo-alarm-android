@@ -10,7 +10,6 @@ Huidige versie: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Reliëf van het perceel|Zie waar water kan blijven staan en hoe steil het is.
 »+ 3.027 @flag Pictogram voor een plaats|Herken huis, werk of huisje in één oogopslag.
 »+ 3.029 @info Nieuws in het kort|Eerst wat je helpt; de volledige lijst staat onder „Details”.
-»* 3.031 Gids voor de boer
 »* 3.030.03 Fouten hersteld en stabielere werking
 »* 3.030.02 Verbeteringen aan de interface
 »* 3.030.01 Fouten hersteld en stabielere werking

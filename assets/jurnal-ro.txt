@@ -9,7 +9,6 @@ Versiunea curentă: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
 »+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
 »+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
-»* 3.031 Ghid pentru fermier
 »* 3.030.03 Corecturi și funcționare mai stabilă
 »* 3.030.02 Îmbunătățiri ale interfeței
 »* 3.030.01 Corecturi și funcționare mai stabilă

@@ -10,7 +10,6 @@ Praegune versioon: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
 »+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
 »+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
-»* 3.031 Põllumehe juhend
 »* 3.030.03 Parandused ja stabiilsem töö
 »* 3.030.02 Kasutajaliidese täiustused
 »* 3.030.01 Parandused ja stabiilsem töö

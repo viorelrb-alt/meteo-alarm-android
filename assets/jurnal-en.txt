@@ -10,7 +10,6 @@ Current version: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Parcel relief|See where water can collect and how steep it is.
 »+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
 »+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
-»* 3.031 Guide for the farmer
 »* 3.030.03 Fixes and more stable running
 »* 3.030.02 Interface improvements
 »* 3.030.01 Fixes and more stable running

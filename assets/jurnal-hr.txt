@@ -10,7 +10,6 @@ Trenutačna verzija: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
-»* 3.031 Vodič za poljoprivrednika
 »* 3.030.03 Ispravci i stabilniji rad
 »* 3.030.02 Poboljšanja sučelja
 »* 3.030.01 Ispravci i stabilniji rad

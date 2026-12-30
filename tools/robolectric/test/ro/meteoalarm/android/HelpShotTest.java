@@ -199,7 +199,33 @@ public class HelpShotTest {
 				float pd = 6 * 3; // the drawing is 6 dp inside the view (density 3 in the probe)
 				RectF art = new RectF(bp[0] - tp[0] + pd, bp[1] - tp[1] + pd, bp[0] - tp[0] + bk.getWidth() - pd, bp[1] - tp[1] + bk.getHeight() - pd);
 				boolean onRing = RectF.intersects(art, o), onCard = RectF.intersects(art, new RectF(r));
-				tr("ROBOT " + name + " " + k + " art " + Math.round(art.left) + " " + Math.round(art.top) + " " + Math.round(art.right) + " " + Math.round(art.bottom) + (onRing ? " ON-RING" : "") + (onCard ? " ON-CARD" : ""));
+				// v3.031: also a button, a field or a title of the page that the robot's drawing touches (the page's text under the dark is not counted)
+				boolean onHeavy = false;
+				try {
+					Object comp = get(a, "companion");
+					View lay = (View) get(comp, "layer");
+					int[] lp = new int[2];
+					lay.getLocationInWindow(lp);
+					for (int[] ob : (List<int[]>) call(comp, "debugObstacles", new Class<?>[0])) {
+						if (ob[4] < 300 || ob[4] >= 5000) continue;
+						RectF q2 = new RectF(ob[0] + lp[0] - tp[0], ob[1] + lp[1] - tp[1], ob[2] + lp[0] - tp[0], ob[3] + lp[1] - tp[1]);
+						if (RectF.intersects(art, q2)) onHeavy = true;
+					}
+				} catch (Throwable e) {
+					// no companion in this window
+				}
+				tr("ROBOT " + name + " " + k + " art " + Math.round(art.left) + " " + Math.round(art.top) + " " + Math.round(art.right) + " " + Math.round(art.bottom) + (onRing ? " ON-RING" : "") + (onCard ? " ON-CARD" : "") + (onHeavy ? " ON-HEAVY" : ""));
+			}
+			else if (bk != null) tr("ROBOT-HIDDEN " + name + " " + k);
+			// v3.031: touched in a tutorial the robot only goes away (no panel); it is back with the next tutorial
+			if (bk != null && bk.isShown() && System.getProperty("taptest") != null && k == 1) {
+				long t0 = android.os.SystemClock.uptimeMillis();
+				bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0, android.view.MotionEvent.ACTION_DOWN, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
+				bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0 + 30, android.view.MotionEvent.ACTION_UP, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
+				org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper()).idle();
+				boolean panelOpen = (Boolean) call(get(a, "companion"), "isOpen", new Class<?>[0]);
+				tr("TAPTEST " + name + " robotShown=" + bk.isShown() + " panelOpen=" + panelOpen);
+				if (bk.isShown() || panelOpen) fail("step " + k + ": the robot touched in a tutorial must go away without opening its panel");
 			}
 			if (RectF.intersects(o, new RectF(r))) fail("step " + k + ": ring " + o + " under the card " + r);
 			if (o.width() < 40 || o.height() < 40) fail("step " + k + ": ring small " + o);
@@ -452,6 +478,20 @@ public class HelpShotTest {
 			shot("sheet-" + which);
 			q.performClick();
 			settle(2);
+			if (Tour.current != null) {
+				// v3.031: a tutorial of a window (Terrain...): the robot is there and keeps off its card and ring
+				View bk2 = findBook(top);
+				boolean shown = bk2 != null && bk2.isShown(), hit = false;
+				if (shown) {
+					int[] bp2 = new int[2];
+					bk2.getLocationInWindow(bp2);
+					float pd2 = 6 * 3;
+					RectF art2 = new RectF(bp2[0] + pd2, bp2[1] + pd2, bp2[0] + bk2.getWidth() - pd2, bp2[1] + bk2.getHeight() - pd2);
+					for (RectF z : Tour.current.zones()) if (RectF.intersects(art2, z)) hit = true;
+				}
+				tr("SHEETTOUR " + name + " " + which + " step " + Tour.current.step() + " robotShown=" + shown + " onZone=" + hit);
+				if (hit) fail("window " + which + ": the robot is on the card or the ring of its tutorial");
+			}
 			android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
 			if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
 			else {

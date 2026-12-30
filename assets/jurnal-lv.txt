@@ -10,7 +10,6 @@ Pašreizējā versija: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Lauka reljefs|Redziet, kur var krāties ūdens un cik stāvs ir slīpums.
 »+ 3.027 @flag Vietas ikona|Mājas, darbu vai vasarnīcu pazīsiet uzreiz.
 »+ 3.029 @info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
-»* 3.031 Lauksaimnieka pavadonis
 »* 3.030.03 Labojumi un stabilāka darbība
 »* 3.030.02 Saskarnes uzlabojumi
 »* 3.030.01 Labojumi un stabilāka darbība

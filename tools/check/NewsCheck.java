@@ -60,9 +60,9 @@ public class NewsCheck {
 			System.out.println("--- from " + from + ": " + b.features + " " + b.improvements);
 			ok(b.features.size() >= 1 && b.features.size() <= 3, "1 to 3 functions from " + from);
 		}
-		ok(News.shortText(log, "3.028.02").features.size() == 2, "from 3.028.02 two functions");
+		ok(News.shortText(log, "3.028.02").features.size() == 3, "from 3.028.02 three functions (v3.031 added the robot)");
 		News.Short last = News.shortText(log, "3.029");
-		ok(last.features.size() == 1 && last.improvements.size() == 2, "from 3.029 the new journal, the interface and the fixes lines");
+		ok(last.features.size() == 2 && last.improvements.size() == 2, "from 3.029 the new journal, the interface and the fixes lines");
 		System.out.println(bad == 0 ? "OK NewsCheck" : bad + " FAIL");
 		System.exit(bad == 0 ? 0 : 1);
 	}

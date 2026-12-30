@@ -156,7 +156,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 
 			public java.util.List<android.graphics.RectF> zones() {
-				return tour == null ? null : tour.zones();
+				// v3.031: every tutorial of this window (Parcels, Statistics, Terrain...), not only the page's own
+				Tour t = Tour.current;
+				return t != null && t.activity() == FarmActivity.this ? t.zones() : null;
 			}
 
 			public void room(int bottomPx) {
@@ -328,7 +330,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		// v3.031: the book follows the same pages as (?) and the bars' padding; it folds when the keyboard opens
 		if (companion != null) {
 			companion.pad(root.getPaddingLeft(), root.getPaddingTop(), root.getPaddingRight(), root.getPaddingBottom());
-			companion.sync("plist stats pedit farm3".indexOf(screen) >= 0 && screen.length() > 0);
+			companion.sync("plist stats pedit farm3 demo".indexOf(screen) >= 0 && screen.length() > 0); // v3.031: also the full tutorial (simulation)
 		}
 		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
 		// v3.023.03: on the Today page upright, above its row of tabs (it covered "History")
@@ -492,12 +494,6 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 		});
 		tour.topRoom = topIn;
-		if (companion != null) companion.close(); // v3.031: the robot's panel does not stay open under the tutorial's card
-		tour.onPlaced = new Runnable() {
-			public void run() {
-				if (companion != null) companion.dodgeSoon();
-			}
-		};
 		tour.start(at);
 	}
 
@@ -790,6 +786,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 	protected void onDestroy() {
 		stopLoc();
 		if (farmTools != null) farmTools.stop();
+		if (companion != null) companion.release();
 		super.onDestroy();
 	}
 

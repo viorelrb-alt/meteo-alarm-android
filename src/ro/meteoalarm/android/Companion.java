@@ -113,6 +113,16 @@ final class Companion {
 	private boolean merged;
 	private final int card, ink, dim, accent, line;
 	private float fx, fy;
+	/** A tutorial is shown: the robot keeps off its card and ring; touched there it goes away until the next tutorial. */
+	private boolean tourGone, tourNoRoom;
+	/** The panel shows option buttons (not text): its window ends at a whole option, and at least three show when they fit. */
+	private boolean rows;
+	private Tour.Watch myWatch;
+
+	/** The activity goes away: its robot stops watching the tutorials. */
+	void release() {
+		if (Tour.watch == myWatch) Tour.watch = null;
+	}
 
 	Companion(Context ctx, FrameLayout parent, boolean dark, Host host) {
 		this.ctx = ctx;
@@ -125,9 +135,29 @@ final class Companion {
 		accent = ro.meteoalarm.android.core.Theme.accent(dark);
 		line = ro.meteoalarm.android.core.Theme.line(dark);
 		SharedPreferences sp = Fetcher.prefs(ctx);
-		fx = sp.getFloat("cmpX", 0f);
+		fx = sp.getFloat("cmpX", 1f); // the right edge, everywhere, until the farmer moves it
 		fy = sp.getFloat("cmpY", 0.72f);
 		layer = new Layer(ctx);
+		Tour.watch = myWatch = new Tour.Watch() {
+			public void started(Tour t) {
+				if (t.activity() != Companion.this.ctx) return;
+				tourGone = false;
+				tourNoRoom = false;
+				close(); // the robot's panel does not stay open under a tutorial's card
+				dodgeSoon();
+			}
+
+			public void placed(Tour t) {
+				if (t.activity() == Companion.this.ctx) dodgeSoon();
+			}
+
+			public void ended(Tour t) {
+				if (t.activity() != Companion.this.ctx) return;
+				tourGone = false;
+				tourNoRoom = false;
+				dodgeSoon();
+			}
+		};
 		layer.setClipChildren(false);
 		panel = new LinearLayout(ctx) {
 			// the head and the foot (Got it, Stop the guide) keep their place; only the text between them scrolls
@@ -156,6 +186,12 @@ final class Companion {
 					if (lastText instanceof TextView && ((TextView) lastText).getLayout() != null && lines <= ((TextView) lastText).getLineCount())
 						wh = Math.max(wh, ((LinearLayout.LayoutParams) lastText.getLayoutParams()).topMargin + ((TextView) lastText).getLayout().getLineBottom(lines - 1));
 					scroll.measure(inner, MeasureSpec.makeMeasureSpec(wh, MeasureSpec.EXACTLY));
+				}
+				// v3.031: a list of options ends at a whole option (never one cut at the edge)
+				if (rows && inside != null && inside.getMeasuredHeight() > scroll.getMeasuredHeight()) {
+					int vh = scroll.getMeasuredHeight(), k = 1;
+					for (int i = 1; i <= body.getChildCount(); i++) if (rowsHeight(i) <= vh) k = i;
+					scroll.measure(inner, MeasureSpec.makeMeasureSpec(rowsHeight(k), MeasureSpec.EXACTLY));
 				}
 				int total = used + scroll.getMeasuredHeight();
 				setMeasuredDimension(w, hMode == MeasureSpec.EXACTLY ? hSize : hMode == MeasureSpec.AT_MOST ? Math.min(total, hSize) : total);
@@ -381,7 +417,11 @@ final class Companion {
 					book.snap();
 					save();
 				} else if (open) close();
-				else openMenu();
+				else if (tourOn()) {
+					// in a tutorial the robot only gets out of the way; it is back with the next tutorial
+					tourGone = true;
+					applyBook();
+				} else openMenu();
 				return true;
 			case MotionEvent.ACTION_CANCEL:
 				down = false;
@@ -507,7 +547,7 @@ final class Companion {
 			if (turned || unplaced) dodgeSoon();
 			boolean bandOpen = band(w, h) && panel.getVisibility() == View.VISIBLE;
 			bandHead(bandOpen && foot.getVisibility() != View.GONE);
-			book.setVisibility(bandOpen ? View.INVISIBLE : View.VISIBLE);
+			applyBook();
 			if (panel.getVisibility() != View.VISIBLE) {
 				applyRoom(0);
 				return;
@@ -533,7 +573,7 @@ final class Companion {
 			float[] hf = { 1f, 0.8f, 0.65f, 0.5f, 0.4f };
 			// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
 			int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
-			int minH = Math.min(natH, fixedH + (snapLine > 0 ? px(4) + 2 * snapLine : px(80)));
+			int minH = Math.min(natH, fixedH + (snapLine > 0 ? px(4) + 2 * snapLine : rows ? rowsHeight(Math.min(3, body.getChildCount())) : px(80)));
 			for (float fw : wf) {
 				for (float fh : hf) {
 					int cw = Math.round(natW * fw), chh = Math.max(minH, Math.round(natH * fh));
@@ -786,7 +826,20 @@ final class Companion {
 		int bp = layer.bookPx();
 		// Fermier 3.0: the right edge, above the (?) (the sheet's top row has no free gap); Fermier 2.0: the left edge, in the middle of its height (the window's side margins are free there)
 		if (host.f3()) return new float[] { layer.sideX(true), layer.clampY(layer.bottom() - bp - px(HelpButton.SIZE + 12)) };
-		return new float[] { layer.sideX(false), layer.clampY((layer.top() + layer.bottom() - bp) / 2f) };
+		return new float[] { layer.sideX(true), layer.clampY((layer.top() + layer.bottom() - bp) / 2f) };
+	}
+
+	/** A tutorial of this activity is shown now. */
+	private boolean tourOn() {
+		Tour t = Tour.current;
+		return t != null && t.activity() == ctx && t.active();
+	}
+
+	/** The robot's visibility: away while the band is open, after a touch in a tutorial, or when a tutorial step leaves it no free place. */
+	private void applyBook() {
+		int w = layer.getWidth(), h = layer.getHeight();
+		boolean bandOpen = layer.band(w, h) && panel.getVisibility() == View.VISIBLE;
+		book.setVisibility(bandOpen || (tourOn() && (tourGone || tourNoRoom)) ? View.INVISIBLE : View.VISIBLE);
 	}
 
 	void dodgeSoon() {
@@ -838,8 +891,24 @@ final class Companion {
 					}
 				}
 		}
+		boolean movedNow = Math.abs(book.getX() - bx) > 1 || Math.abs(book.getY() - by) > 1;
 		book.setX(bx);
 		book.setY(by);
+		// the step that explains the robot: its ring follows it where it stands (the card has been placed already)
+		if (movedNow && tourOn() && "book".equals(Tour.current.stepMark())) Tour.current.again();
+		// a tutorial step that leaves no free place at an edge off the card and the ring: no robot at that step
+		boolean aboutBook = tourOn() && "book".equals(Tour.current.stepMark());
+		// (the page's own buttons under the dark do not count: only the card and the ring are places the robot must never touch)
+		boolean noRoom = false;
+		if (tourOn() && !aboutBook) {
+			int pd = px(PAD_DP);
+			for (Obs o : obs)
+				if (o.w == 5000 && overlap(Math.round(bx) + pd, Math.round(by) + pd, Math.round(bx) + bp - pd, Math.round(by) + bp - pd, o.l, o.t, o.r, o.b) > 0) noRoom = true;
+		}
+		if (noRoom != tourNoRoom) {
+			tourNoRoom = noRoom;
+			applyBook();
+		}
 		if (panel.getVisibility() == View.VISIBLE) layer.requestLayout();
 	}
 
@@ -910,6 +979,17 @@ final class Companion {
 		dodgeSoon();
 	}
 
+	/** The height of the first K options of the panel's list, with their margins (they are measured already). */
+	private int rowsHeight(int k) {
+		int h = body.getPaddingTop() + px(4);
+		for (int i = 0; i < k && i < body.getChildCount(); i++) {
+			View c = body.getChildAt(i);
+			LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) c.getLayoutParams();
+			h += lp.topMargin + c.getMeasuredHeight() + lp.bottomMargin;
+		}
+		return h;
+	}
+
 	private void show(String head) {
 		bandHead(false);
 		title.setText(head);
@@ -918,6 +998,8 @@ final class Companion {
 		footUsed = false;
 		snapLine = snapNext;
 		snapNext = 0;
+		rows = snapLine == 0 && body.getChildCount() > 1;
+		for (int i = 0; rows && i < body.getChildCount(); i++) if (!body.getChildAt(i).hasOnClickListeners()) rows = false;
 		panel.setVisibility(View.VISIBLE);
 		scroll.scrollTo(0, 0);
 		layer.requestLayout();
