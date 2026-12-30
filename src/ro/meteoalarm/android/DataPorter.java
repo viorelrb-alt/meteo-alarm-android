@@ -28,6 +28,14 @@ final class DataPorter {
 	/** True when the result was one of this window's (the file to save to, or the file to import). */
 	boolean result(int code, int res, Intent data) {
 		if (code != reqSave && code != reqOpen) return false;
+		if (code == reqSave && picking) { // v3.030.05: the window of the folder of the copies (it uses the Save request code)
+			picking = false;
+			if (res == Activity.RESULT_OK && data != null && data.getData() != null) {
+				ParcelCopy.keepTree(a, data.getData());
+				if (!a.isFinishing() && kit != null && pickBack) ParcelCopy.showRestoreAgain(a, kit, root, host);
+			} else Log.i(a, "EXPORT", "folderul copiilor: nu a fost ales");
+			return true;
+		}
 		if (res == Activity.RESULT_OK && data != null && data.getData() != null) {
 			if (code == reqSave) saveData(data.getData());
 			else openData(data.getData());
@@ -39,6 +47,27 @@ final class DataPorter {
 
 	private UiKit kit;
 	private android.widget.FrameLayout root;
+	private ParcelCopy.Host host;
+	/** True while the phone's window of the folder is open (it comes back with the Save request code). */
+	private static boolean picking;
+	/** The folder was asked for from the Import window: it opens again with the copies. */
+	private static boolean pickBack;
+
+	/** v3.030.05 (Viorel 30.12): the folder of the copies, allowed once: from then on Import lists all of them. */
+	private void pickFolder(boolean back) {
+		pickBack = back;
+		Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION | Intent.FLAG_GRANT_PREFIX_URI_PERMISSION);
+		android.net.Uri hint = ParcelCopy.treeHint(a);
+		if (hint != null && android.os.Build.VERSION.SDK_INT >= 26) i.putExtra(android.provider.DocumentsContract.EXTRA_INITIAL_URI, hint);
+		toast(Tr.t("Choose the folder of your copies, once: Import will show all of them.", "Alege folderul copiilor, o singură dată: Importul le arată pe toate."), 4000);
+		picking = true;
+		try {
+			a.startActivityForResult(i, reqSave);
+		} catch (Exception e) {
+			picking = false;
+			Log.e(a, "EXPORT", "alegerea folderului", e);
+		}
+	}
 	/** The next Save is a parcels' copy (its name, and it counts as the last copy). */
 	private static boolean copying;
 
@@ -47,7 +76,11 @@ final class DataPorter {
 		this.kit = kit;
 		this.root = root;
 		Log.i(a, "EXPORT", "fereastra Copie de rezervă");
-		ParcelCopy.show(a, kit, root, new ParcelCopy.Host() {
+		host = new ParcelCopy.Host() {
+			public void pickFolder() {
+				DataPorter.this.pickFolder(true);
+			}
+
 			public void save() {
 				copying = true;
 				exportSel = ParcelCopy.chosen();
@@ -89,7 +122,8 @@ final class DataPorter {
 			public void changed() {
 				autoCopy();
 			}
-		});
+		};
+		ParcelCopy.show(a, kit, root, host);
 	}
 
 	private void start(Intent i, int code) {
@@ -263,6 +297,7 @@ final class DataPorter {
 				ParcelCopy.remember(a, where, savedName(where), n);
 				toast(Tr.t("The copy is saved", "Copia e salvată"), 2500);
 				refreshWindow();
+				if (!ParcelCopy.treeKept(a)) pickFolder(false); // v3.030.05: once; refusing it does not stop the saving
 			} else toast(Tr.t("Saved: ", "Salvată: ") + savedName(where), 2500);
 		} catch (Exception e) {
 			Log.e(a, "EXPORT", "salvare", e);

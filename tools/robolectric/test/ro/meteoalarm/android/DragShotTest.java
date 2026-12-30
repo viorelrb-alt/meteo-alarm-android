@@ -652,6 +652,96 @@ public class DragShotTest {
 		}
 	}
 
+	/** v3.030.05: a stand-in for the phone's storage provider: the folder "Test Meteo" with the files of FOLDER. */
+	public static class FakeDocs extends android.content.ContentProvider {
+		static java.io.File folder;
+
+		public Object $$robo$getData() { // the instrumented class of the test classpath asks for it
+			return null;
+		}
+
+		public boolean onCreate() {
+			return true;
+		}
+
+		public android.database.Cursor query(android.net.Uri u, String[] cols, String sel, String[] args, String order) {
+			android.database.MatrixCursor c = new android.database.MatrixCursor(cols);
+			if (!u.getPath().endsWith("/children")) return c;
+			java.io.File[] all = folder.listFiles();
+			if (all != null) for (java.io.File f : all) {
+				Object[] row = new Object[cols.length];
+				for (int i = 0; i < cols.length; i++) {
+					if (cols[i].equals("document_id")) row[i] = "primary:Test Meteo/" + f.getName();
+					else if (cols[i].equals("_display_name")) row[i] = f.getName();
+					else if (cols[i].equals("last_modified")) row[i] = f.lastModified();
+					else if (cols[i].equals("_size")) row[i] = f.length();
+					else if (cols[i].equals("mime_type")) row[i] = f.isDirectory() ? "vnd.android.document/directory" : "application/json";
+				}
+				c.addRow(row);
+			}
+			return c;
+		}
+
+		public android.os.ParcelFileDescriptor openFile(android.net.Uri u, String mode) throws java.io.FileNotFoundException {
+			String id = android.provider.DocumentsContract.getDocumentId(u);
+			return android.os.ParcelFileDescriptor.open(new java.io.File(folder, id.substring(id.lastIndexOf('/') + 1)), android.os.ParcelFileDescriptor.MODE_READ_ONLY);
+		}
+
+		public String getType(android.net.Uri u) {
+			return "application/json";
+		}
+
+		public android.net.Uri insert(android.net.Uri u, android.content.ContentValues v) {
+			return null;
+		}
+
+		public int delete(android.net.Uri u, String s, String[] a) {
+			return 0;
+		}
+
+		public int update(android.net.Uri u, android.content.ContentValues v, String s, String[] a) {
+			return 0;
+		}
+	}
+
+	/** v3.030.05 (Viorel 30.12): once the folder is allowed, Import lists every copy in it (newest first), not the foreign .json; a lost permission says so. */
+	private void folderCopies() throws Exception {
+		java.io.File dir = java.nio.file.Files.createTempDirectory("testmeteo").toFile();
+		FakeDocs.folder = dir;
+		org.robolectric.Robolectric.buildContentProvider(FakeDocs.class).create("com.android.externalstorage.documents");
+		String text = Backup.export(a);
+		long now = System.currentTimeMillis();
+		String[][] files = { { "Date parcele - 30.12.2026 (1).json", "n" }, { "Date parcele - 30.12.2026.json", "n" }, { "MeteoAlarm-parcele-2026-11-02-0900.json", "o" },
+				{ "jurnal.json", "x" }, { "alta.txt", "t" }, { "stricat.json", "b" } };
+		for (int i = 0; i < files.length; i++) {
+			java.io.File f = new java.io.File(dir, files[i][0]);
+			java.nio.file.Files.write(f.toPath(), (files[i][1].equals("x") ? "{\"altceva\":1}" : files[i][1].equals("b") ? "{ nu e json" : files[i][1].equals("t") ? "text" : text).getBytes("UTF-8"));
+			f.setLastModified(now - i * 3600000L);
+		}
+		android.net.Uri tree = android.provider.DocumentsContract.buildTreeDocumentUri("com.android.externalstorage.documents", "primary:Test Meteo");
+		ParcelCopy.keepTree(a, tree);
+		check(ParcelCopy.treeKept(a), "the folder is kept");
+		ParcelCopy.Scan sc = ParcelCopy.scan(a);
+		StringBuilder nm = new StringBuilder();
+		for (ParcelCopy.Found f : sc.list) nm.append(f.name).append(" | ");
+		System.out.println("DRAG folder: " + nm + " lost=" + sc.lost);
+		check(!sc.lost && sc.list.size() == 3 && sc.list.get(0).name.equals("Date parcele - 30.12.2026 (1).json") && sc.list.get(2).name.startsWith("MeteoAlarm-parcele-2026"),
+				"the three copies, newest first, no foreign file: " + nm);
+		check(sc.list.get(0).parcels > 0, "the number of parcels is read");
+		// a permission the phone dropped: the folder is lost, the saving is not stopped
+		a.getContentResolver().releasePersistableUriPermission(tree, Intent.FLAG_GRANT_READ_URI_PERMISSION);
+		check(ParcelCopy.scan(a).lost && !ParcelCopy.treeKept(a), "a dropped permission is a lost folder");
+		ParcelCopy.keepTree(a, tree);
+	}
+
+	/** Waits for the folder's copies to come into the Import window. */
+	private void waitFolder() throws Exception {
+		for (int i = 0; i < 60; i++) {
+			Thread.sleep(50);
+			ShadowLooper.idleMainLooper();
+		}
+	}
+
 	/** v3.030.04: a card dragged with the finger down goes over as many places as the finger does; a cancel gives it back. */
 	private void dragCheck() throws Exception {
 		String before = order(a);
@@ -901,11 +991,13 @@ public class DragShotTest {
 				java.nio.file.Files.write(sf.toPath(), Backup.export(a).getBytes("UTF-8"));
 				ParcelCopy.remember(a, android.net.Uri.fromFile(sf), sn, 7);
 			}
+			if (!l) folderCopies();
 			for (String n : new String[] { "copy", "restore", "history", "seasons", "terrain" }) {
 				if (n.equals("history")) ui.history(Parcels.get(a, 7));
 				else if (n.equals("seasons")) ui.seasons(Parcels.get(a, 7), new ArrayList<Integer>());
 				else if (n.equals("terrain")) ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
 				else callStatic(ParcelCopy.class, n.equals("copy") ? "show" : "showRestore", a, get(ui, "k"), root(), none);
+				if (n.equals("restore")) waitFolder();
 				layout();
 				boolean mine = !n.equals("copy") && !n.equals("restore");
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
