@@ -10,6 +10,7 @@ Trenutna različica: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ikona za kraj|Dom, službo ali vikend prepoznate na prvi pogled.
 »+ 3.029 @info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
 »* 3.031 Vodnik za kmeta
+»* 3.030.02 Izboljšave vmesnika
 »* 3.030.01 Popravki in stabilnejše delovanje
 »* 3.029.01 Izboljšave vmesnika
 »* 3.029 Izboljšave vmesnika

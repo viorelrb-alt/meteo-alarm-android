@@ -10,6 +10,7 @@ Geçerli sürüm: v.3.031 · 30.12.2026
 »+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
 »+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
 »* 3.031 Çiftçi rehberi
+»* 3.030.02 Arayüz iyileştirmeleri
 »* 3.030.01 Düzeltmeler ve daha kararlı çalışma
 »* 3.029.01 Arayüz iyileştirmeleri
 »* 3.029 Arayüz iyileştirmeleri

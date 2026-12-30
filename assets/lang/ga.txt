@@ -2730,11 +2730,11 @@ Back up your parcels	Cuir páirceanna i dtaisce
 Data not saved. Tap to export	Gan sábháil. Tapáil
 Tap to export	Tapáil chun easpórtáil
 Update available: 	Nuashonrú ar fáil: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus aischur. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus iad a iompórtáil ar ais. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
 Active substance (optional) goes into the treatment register of the PDF.	Téann an tsubstaint ghníomhach (roghnach) i gclár cóireálacha an PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Sa stair, taispeánann Séasúir gach fómhar leis an mbáisteach, céimlaethanta, uisciú agus cóireálacha, agus cuireann sé dhá cheann i gcomparáid.
 Backup copy, Export / Import	Cóip chúltaca, Easpórtáil / Iompórtáil
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, ⇄ ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí a choinníonn an aip (na 4 cinn is déanaí; cailltear iad má bhaintear an aip). Taispeánann Athchóirigh iad. Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, ⇄ ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí a choinníonn an aip (na 4 cinn is déanaí; cailltear iad má bhaintear an aip). Taispeánann „Iompórtáil ó chóip“ iad. Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
 The automatic backup copy failed ›	Theip ar an gcóip uathoibríoch ›
 Spray at any hour of the next 24 h	Spraeáil am ar bith sna 24 u amach romhainn
 Spray with care at any hour of the next 24 h	Spraeáil go cúramach am ar bith sna 24 u amach romhainn
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Fiafraíonn an róbat cad ba mhaith leat a d
 The guide for the farmer	An treoir don fheirmeoir
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Ar leathanaigh an fheirmeora fiafraíonn róbat cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
 more ›	tuilleadh ›
+Import from a copy	Iompórtáil ó chóip
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Agus tú ag iompórtáil roghnaíonn tú: coinníonn „Cuir leis“ a bhfuil agat, déanann „Ionadaigh“ é mar atá sa chóip.
+Export / Import: towns and settings too ›	Easpórtáil / Iompórtáil: bailte agus socruithe freisin ›
+Data selection	Roghnú sonraí
+All parcels ({1})	Gach páirc ({1})
+{1} of {2} parcels	{1} as {2} páirc
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Sa fhuinneog a osclaíonn: ☰, Drive, roghnaigh nó cruthaigh fillteán, ansin Sábháil.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	An pháirc ón mbarr: tá an glas níos ísle, an t-oráiste níos airde. Ceanglaíonn na línte bána áiteanna ar comhairde, taispeánann na saigheada cá dtiteann an talamh.
+The legend explains the colours and the signs on the picture.	Míníonn an eochair dathanna agus comharthaí na pictiúir.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Difríocht airde, fána agus an taobh a dtiteann an talamh. Meastacháin ón rilíf iad uile.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Cá bhféadfadh uisce bailiú. Má sheasann sé ann, abair é in „Sonraí na páirce“.

@@ -10,6 +10,7 @@ Verżjoni attwali: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
 »* 3.031 Gwida għall-bidwi
+»* 3.030.02 Titjib fl-interfaċċja
 »* 3.030.01 Tiswijiet u tħaddim aktar stabbli
 »* 3.029.01 Titjib fl-interfaċċja
 »* 3.029 Titjib fl-interfaċċja

@@ -10,6 +10,7 @@ Obecna wersja: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
 »* 3.031 Przewodnik dla rolnika
+»* 3.030.02 Ulepszenia interfejsu
 »* 3.030.01 Poprawki i stabilniejsze działanie
 »* 3.029.01 Ulepszenia interfejsu
 »* 3.029 Ulepszenia interfejsu

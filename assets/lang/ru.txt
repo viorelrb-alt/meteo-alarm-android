@@ -2664,11 +2664,11 @@ Back up your parcels	Сохраните участки
 Data not saved. Tap to export	Данные не сохранены. Нажмите
 Tap to export	Нажмите для экспорта
 Update available: 	Доступно обновление: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Резервная копия: участков и их истории, вручную или автоматически (раз в 14 дней, в месяц, в 2 месяца), и восстановление. В том же окне Экспорт / Импорт переносит и населённые пункты и настройки.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Резервная копия: участков и их истории, вручную или автоматически (раз в 14 дней, в месяц, в 2 месяца), и обратный импорт. В том же окне Экспорт / Импорт переносит и населённые пункты и настройки.
 Active substance (optional) goes into the treatment register of the PDF.	Действующее вещество (необязательно) попадает в журнал обработок в PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В истории «Сезоны» показывают каждый урожай с дождём, суммой температур, поливом и обработками и сравнивают два.
 Backup copy, Export / Import	Резервная копия, Экспорт / Импорт
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» ⇄ вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца хранятся приложением (4 последние; пропадут при удалении приложения). «Восстановить» их показывает. Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» ⇄ вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца хранятся приложением (4 последние; пропадут при удалении приложения). «Импортировать из копии» их показывает. Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
 The automatic backup copy failed ›	Автоматическая копия не удалась ›
 Spray at any hour of the next 24 h	Опрыскивайте в любой час ближайших 24 ч
 Spray with care at any hour of the next 24 h	Опрыскивайте осторожно в любой час ближайших 24 ч
@@ -3384,3 +3384,14 @@ The robot asks what you want to do.	Робот спрашивает, что вы
 The guide for the farmer	Помощник фермера
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	На страницах фермера робот спрашивает, что вы хотите сделать, ведёт к нужному окну и после сохранения спрашивает, что ещё. Коснитесь его, чтобы спросить, что значит число, откуда оно и когда обновлено. Удерживайте и тяните, чтобы переместить. «Остановить помощника» в нём или ⚙︎ › Помощник фермера выключает и включает его. Он никогда ничего не записывает сам: сохраняете только вы.
 more ›	ещё ›
+Import from a copy	Импортировать из копии
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	При импорте вы выбираете: «Добавить» сохраняет ваши данные, «Заменить» делает всё как в копии.
+Export / Import: towns and settings too ›	Экспорт / Импорт: и населённые пункты и настройки ›
+Data selection	Выбор данных
+All parcels ({1})	Все участки ({1})
+{1} of {2} parcels	{1} из {2} участков
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	В открывшемся окне: ☰, Drive, выберите или создайте папку, затем Сохранить.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Участок сверху: зелёное ниже, оранжевое выше. Белые линии соединяют точки одной высоты, стрелки показывают, куда понижается земля.
+The legend explains the colours and the signs on the picture.	Легенда объясняет цвета и знаки на картинке.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Перепад высот, уклон и сторона, куда понижается земля. Всё это оценки по рельефу.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Где может скапливаться вода. Стоит ли она там, укажите в «Данные участка».

@@ -2730,11 +2730,11 @@ Back up your parcels	Varmuuskopioi lohkot
 Data not saved. Tap to export	Tietoja ei tallennettu. Napauta
 Tap to export	Vie napauttamalla
 Update available: 	Päivitys saatavilla: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja palautus. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja tuonti takaisin. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
 Active substance (optional) goes into the treatment register of the PDF.	Tehoaine (valinnainen) tulee PDF:n käsittelykirjanpitoon.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Historiassa Kaudet näyttää jokaisen sadon sateineen, lämpösummineen, kasteluineen ja käsittelyineen ja vertaa kahta.
 Backup copy, Export / Import	Varmuuskopio, Vienti / Tuonti
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lohkot-sivulla ⇄ ylhäällä. Varmuuskopio: Tallenna, Vie Google Driveen tai Lähetä; automaattisesti 14 päivän, kuukauden tai 2 kuukauden välein ja sovellus säilyttää ne (4 uusinta; häviävät, jos sovellus poistetaan). Palautus näyttää ne. Jos tiedot ovat muuttuneet eikä niitä ole viety, ilmoitus ja laatikko ⚙︎-valikon yläosassa muistuttavat (oranssi, myöhemmin punainen). Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lohkot-sivulla ⇄ ylhäällä. Varmuuskopio: Tallenna, Vie Google Driveen tai Lähetä; automaattisesti 14 päivän, kuukauden tai 2 kuukauden välein ja sovellus säilyttää ne (4 uusinta; häviävät, jos sovellus poistetaan). ”Tuo kopiosta” näyttää ne. Jos tiedot ovat muuttuneet eikä niitä ole viety, ilmoitus ja laatikko ⚙︎-valikon yläosassa muistuttavat (oranssi, myöhemmin punainen). Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
 The automatic backup copy failed ›	Automaattinen varmuuskopio epäonnistui ›
 Spray at any hour of the next 24 h	Ruiskuta milloin tahansa seuraavan 24 h aikana
 Spray with care at any hour of the next 24 h	Ruiskuta varoen milloin tahansa seuraavan 24 h aikana
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Robotti kysyy, mitä haluat tehdä.
 The guide for the farmer	Viljelijän opas
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Viljelijän sivuilla robotti kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.
 more ›	lisää ›
+Import from a copy	Tuo kopiosta
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Tuonnissa valitset: ”Lisää” säilyttää omasi, ”Korvaa” tekee kaiken kopion mukaiseksi.
+Export / Import: towns and settings too ›	Vienti / Tuonti: myös paikkakunnat ja asetukset ›
+Data selection	Tietojen valinta
+All parcels ({1})	Kaikki lohkot ({1})
+{1} of {2} parcels	{1}/{2} lohkoa
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Avautuvassa ikkunassa: ☰, Drive, valitse tai luo kansio ja paina Tallenna.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Lohko ylhäältä: vihreä on matalammalla, oranssi korkeammalla. Valkoiset viivat yhdistävät samalla korkeudella olevat kohdat, nuolet näyttävät, minne maa laskee.
+The legend explains the colours and the signs on the picture.	Selite kertoo kuvan värit ja merkit.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Korkeusero, kaltevuus ja suunta, johon maa laskee. Kaikki ovat arvioita maaston muodosta.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Minne vettä voi kertyä. Seisooko se siellä, kerrot kohdassa ”Lohkon tiedot”.

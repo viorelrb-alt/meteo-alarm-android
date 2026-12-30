@@ -226,7 +226,10 @@ final class ParcelList {
 				if (hdr.getChildAt(i) instanceof UiKit.IconView) hdr.getChildAt(i).getLayoutParams().width = k.px(44);
 		final ScrollView sv = new ScrollView(act);
 		listSv = sv;
-		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
+		// v3.030.02 (Viorel 30.12): while ticking, the buttons float over the list, so the list sits in a frame
+		final FrameLayout area = new FrameLayout(act);
+		area.addView(sv, new FrameLayout.LayoutParams(-1, -1));
+		col.addView(area, new LinearLayout.LayoutParams(-1, 0, 1));
 		LinearLayout inner = k.col();
 		inner.setPadding(k.px(16), k.px(4), k.px(16), k.px(16));
 		sv.addView(inner);
@@ -321,7 +324,7 @@ final class ParcelList {
 				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
 				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
 		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4), k.px(14)); // the (?) button stands at its right
-		if (act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) { // fixed at the bottom edge: two lines at most, the text shrinks to fit
+		if (!select && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) { // fixed at the bottom edge: two lines at most, the text shrinks to fit
 			note.setMaxLines(2);
 			note.setEllipsize(android.text.TextUtils.TruncateAt.END);
 			note.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
@@ -331,7 +334,7 @@ final class ParcelList {
 		// sideways it stays fixed at the bottom edge, on one or two lines, and does not scroll with the cards.
 		sv.setFillViewport(true);
 		if (!list.isEmpty()) { // only once there are parcels
-			if (sideways) col.addView(note);
+			if (sideways && !select) col.addView(note);
 			else {
 				inner.addView(new View(act), new LinearLayout.LayoutParams(-1, 0, 1));
 				inner.addView(note);
@@ -340,17 +343,18 @@ final class ParcelList {
 		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)
 		if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
 		if (select) {
+			// v3.030.02 (Viorel 30.12): smaller buttons on a frosted glass floating over the list, like the (?); no strip under
 			LinearLayout bar = k.row();
 			bar.setGravity(Gravity.CENTER);
-			bar.setPadding(k.px(10), k.px(8), k.px(10), k.px(8));
-			bar.setBackground(k.round(Glass.alpha(k.card, 0.88f), k.px(32), k.edge));
-			if (Build.VERSION.SDK_INT >= 21) bar.setElevation(k.px(6));
+			bar.setClickable(true);
+			bar.setPadding(k.px(8), k.px(4), k.px(8), k.px(4));
+			bar.setBackground(new LiveFrost(bar, sv));
 			final boolean one = ticked.size() == 1;
 			bar.addView(footBtn("pencil", Tr.t("Edit", "Editează"), one, k.ink, new Runnable() {
 				public void run() {
 					if (ticked.size() == 1) host.edit(ticked.iterator().next());
 				}
-			}, Tr.t("Tick one parcel to edit it.", "Bifează o singură parcelă ca s-o editezi.")), new LinearLayout.LayoutParams(k.px(132), -2));
+			}, Tr.t("Tick one parcel to edit it.", "Bifează o singură parcelă ca s-o editezi.")), new LinearLayout.LayoutParams(-2, -2));
 			final boolean ok = ticked.size() > 0;
 			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.warnR, new Runnable() {
 				public void run() {
@@ -359,11 +363,75 @@ final class ParcelList {
 					select = false;
 					host.trash(l);
 				}
-			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(k.px(132), -2));
-			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
-			bl.gravity = Gravity.CENTER_HORIZONTAL;
-			bl.setMargins(0, k.px(4), 0, k.px(HelpButton.ROOM));
-			col.addView(bar, bl);
+			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(-2, -2));
+			FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			bl.bottomMargin = k.px(6);
+			area.addView(bar, bl);
+			// the end of the list comes up just over the buttons, however tall they are
+			bar.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			note.setPadding(note.getPaddingLeft(), note.getPaddingTop(), note.getPaddingRight(), k.px(2));
+			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), bar.getMeasuredHeight() + k.px(8));
+		}
+	}
+
+	/** v3.030.02: frosted glass that follows the list under it: a small copy of what is behind, drawn large and veiled. */
+	private final class LiveFrost extends android.graphics.drawable.Drawable {
+		private final View bar;
+		private final ScrollView under;
+		private final android.graphics.Paint p = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG | android.graphics.Paint.FILTER_BITMAP_FLAG);
+		private android.graphics.Bitmap small;
+
+		LiveFrost(final View bar, ScrollView under) {
+			this.bar = bar;
+			this.under = under;
+			under.getViewTreeObserver().addOnScrollChangedListener(new android.view.ViewTreeObserver.OnScrollChangedListener() {
+				public void onScrollChanged() {
+					bar.invalidate();
+				}
+			});
+		}
+
+		@Override
+		public void draw(android.graphics.Canvas c) {
+			android.graphics.RectF r = new android.graphics.RectF(getBounds());
+			float rad = Math.min(r.height() / 2, k.px(28));
+			int w = Math.max(1, getBounds().width() / 12), h = Math.max(1, getBounds().height() / 12);
+			if (small == null || small.getWidth() != w || small.getHeight() != h)
+				small = android.graphics.Bitmap.createBitmap(w, h, android.graphics.Bitmap.Config.ARGB_8888);
+			small.eraseColor(k.page);
+			android.graphics.Canvas s = new android.graphics.Canvas(small);
+			s.scale(w / r.width(), h / r.height());
+			s.translate(under.getLeft() - bar.getLeft(), under.getTop() - bar.getTop() - under.getScrollY());
+			if (under.getChildCount() > 0) under.getChildAt(0).draw(s);
+			android.graphics.Path clip = new android.graphics.Path();
+			clip.addRoundRect(r, rad, rad, android.graphics.Path.Direction.CW);
+			c.save();
+			c.clipPath(clip);
+			c.drawBitmap(small, null, r, p);
+			c.restore();
+			p.setStyle(android.graphics.Paint.Style.FILL);
+			p.setColor(Glass.alpha(k.card, 0.62f));
+			c.drawRoundRect(r, rad, rad, p);
+			p.setStyle(android.graphics.Paint.Style.STROKE);
+			p.setStrokeWidth(k.px(1));
+			p.setColor(k.edge);
+			r.inset(k.px(1) / 2f, k.px(1) / 2f);
+			c.drawRoundRect(r, rad, rad, p);
+			p.setStyle(android.graphics.Paint.Style.FILL);
+			p.setColor(0xFF000000);
+		}
+
+		@Override
+		public void setAlpha(int a) {
+		}
+
+		@Override
+		public void setColorFilter(android.graphics.ColorFilter f) {
+		}
+
+		@Override
+		public int getOpacity() {
+			return android.graphics.PixelFormat.TRANSLUCENT;
 		}
 	}
 
@@ -389,13 +457,15 @@ final class ParcelList {
 	private View footBtn(String icon, String name, final boolean on, int col, final Runnable r, final String why) {
 		LinearLayout c = k.col();
 		c.setGravity(Gravity.CENTER_HORIZONTAL);
-		c.setPadding(0, k.px(4), 0, k.px(4));
+		c.setPadding(k.px(6), k.px(2), k.px(6), k.px(2));
+		c.setMinimumWidth(k.px(84));
+		c.setMinimumHeight(k.px(48));
 		UiKit.IconView iv = k.new IconView(icon, on ? col : k.dim);
 		iv.disc = true;
-		c.addView(iv, new LinearLayout.LayoutParams(k.px(48), k.px(48)));
-		TextView t = k.text(name, 14, on ? k.ink : k.dim, false);
+		c.addView(iv, new LinearLayout.LayoutParams(k.px(36), k.px(36)));
+		TextView t = k.text(name, 12, on ? k.ink : k.dim, false);
 		t.setGravity(Gravity.CENTER);
-		c.addView(t, k.lp(-2, -2, 4));
+		c.addView(t, k.lp(-2, -2, 2));
 		c.setAlpha(on ? 1f : 0.55f);
 		c.setContentDescription(name);
 		c.setOnClickListener(new View.OnClickListener() {

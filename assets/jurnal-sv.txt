@@ -10,6 +10,7 @@ Nuvarande version: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
 »* 3.031 Guide för lantbrukaren
+»* 3.030.02 Förbättringar av gränssnittet
 »* 3.030.01 Rättningar och stabilare drift
 »* 3.029.01 Förbättringar av gränssnittet
 »* 3.029 Förbättringar av gränssnittet

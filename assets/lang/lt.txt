@@ -2730,11 +2730,11 @@ Back up your parcels	Išsaugokite sklypus
 Data not saved. Tap to export	Duomenys neišsaugoti. Palieskite
 Tap to export	Palieskite eksportui
 Update available: 	Yra atnaujinimas: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Atsarginė kopija: sklypų ir jų istorijos, rankinė ar automatinė (kas 14 dienų, mėnesį, 2 mėnesius), ir atkūrimas. Tame pačiame lange Eksportas / Importas perkelia ir vietoves bei nustatymus.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Atsarginė kopija: sklypų ir jų istorijos, rankinė ar automatinė (kas 14 dienų, mėnesį, 2 mėnesius), ir importavimas atgal. Tame pačiame lange Eksportas / Importas perkelia ir vietoves bei nustatymus.
 Active substance (optional) goes into the treatment register of the PDF.	Veiklioji medžiaga (neprivaloma) įrašoma į PDF purškimų registrą.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Istorijoje Sezonai rodo kiekvieną derlių su lietumi, temperatūrų suma, laistymu ir purškimais ir palygina du.
 Backup copy, Export / Import	Atsarginė kopija, Eksportas / Importas
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Puslapyje Sklypai ⇄ viršuje. Atsarginė kopija: Išsaugoti, Eksportuoti į „Google“ diską arba Siųsti; automatiškai kas 14 dienų, mėnesį ar 2 mėnesius saugomas programėlės (4 naujausios; prarandamos ją pašalinus). Atkūrimas jas parodo. Jei duomenys pasikeitė ir neeksportuoti, primena pranešimas ir langelis ⚙︎ viršuje (oranžinis, vėliau raudonas). Eksportas / Importas perkelia ir vietoves bei nustatymus.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Puslapyje Sklypai ⇄ viršuje. Atsarginė kopija: Išsaugoti, Eksportuoti į „Google“ diską arba Siųsti; automatiškai kas 14 dienų, mėnesį ar 2 mėnesius saugomas programėlės (4 naujausios; prarandamos ją pašalinus). „Importuoti iš kopijos“ jas parodo. Jei duomenys pasikeitė ir neeksportuoti, primena pranešimas ir langelis ⚙︎ viršuje (oranžinis, vėliau raudonas). Eksportas / Importas perkelia ir vietoves bei nustatymus.
 The automatic backup copy failed ›	Automatinė kopija nepavyko ›
 Spray at any hour of the next 24 h	Purkškite bet kurią artimiausių 24 val. valandą
 Spray with care at any hour of the next 24 h	Atsargiai purkškite bet kurią artimiausių 24 val. valandą
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Robotas klausia, ką norite daryti.
 The guide for the farmer	Ūkininko gidas
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
 more ›	daugiau ›
+Import from a copy	Importuoti iš kopijos
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Importuodami pasirenkate: „Pridėti“ palieka turimus, „Pakeisti“ padaro taip, kaip kopijoje.
+Export / Import: towns and settings too ›	Eksportas / Importas: ir vietovės bei nustatymai ›
+Data selection	Duomenų pasirinkimas
+All parcels ({1})	Visi sklypai ({1})
+{1} of {2} parcels	{1} iš {2} sklypų
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Atsidariusiame lange: ☰, Drive, pasirinkite ar sukurkite aplanką, tada Išsaugoti.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Sklypas iš viršaus: žalia yra žemiau, oranžinė aukščiau. Baltos linijos jungia vienodo aukščio vietas, rodyklės rodo, kur leidžiasi žemė.
+The legend explains the colours and the signs on the picture.	Legenda paaiškina paveikslo spalvas ir ženklus.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Aukščių skirtumas, nuolydis ir pusė, į kurią leidžiasi žemė. Tai įverčiai iš reljefo.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Kur gali kauptis vanduo. Ar jis ten laikosi, nurodote „Sklypo duomenyse“.

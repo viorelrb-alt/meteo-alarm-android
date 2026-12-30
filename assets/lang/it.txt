@@ -2730,11 +2730,11 @@ Back up your parcels	Salva le tue parcelle
 Data not saved. Tap to export	Dati non salvati. Tocca
 Tap to export	Tocca per esportare
 Update available: 	Aggiornamento disponibile: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Copia di sicurezza: delle parcelle e del loro storico, a mano o automatica (ogni 14 giorni, mensile, ogni 2 mesi), e ripristino. Nella stessa finestra, Esporta / Importa sposta anche località e impostazioni.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Copia di sicurezza: delle parcelle e del loro storico, a mano o automatica (ogni 14 giorni, mensile, ogni 2 mesi), e importazione. Nella stessa finestra, Esporta / Importa sposta anche località e impostazioni.
 Active substance (optional) goes into the treatment register of the PDF.	Il principio attivo (facoltativo) va nel registro dei trattamenti del PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Nello storico, Stagioni mostra ogni raccolto con pioggia, gradi giorno, irrigazione e trattamenti, e ne confronta due.
 Backup copy, Export / Import	Copia di sicurezza, Esporta / Importa
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Nella pagina Parcelle, ⇄ in alto. Copia di sicurezza: Salva, Esporta su Google Drive o Invia; automatica ogni 14 giorni, mensile o ogni 2 mesi conservata dall’app (le ultime 4; si perdono se si rimuove l’app). Ripristina le mostra. Se i dati sono cambiati e non esportati, una notifica e un riquadro in alto in ⚙︎ lo ricordano (arancione, poi rosso). Esporta / Importa sposta anche località e impostazioni.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Nella pagina Parcelle, ⇄ in alto. Copia di sicurezza: Salva, Esporta su Google Drive o Invia; automatica ogni 14 giorni, mensile o ogni 2 mesi conservata dall’app (le ultime 4; si perdono se si rimuove l’app). «Importa da una copia» le mostra. Se i dati sono cambiati e non esportati, una notifica e un riquadro in alto in ⚙︎ lo ricordano (arancione, poi rosso). Esporta / Importa sposta anche località e impostazioni.
 The automatic backup copy failed ›	La copia automatica non è riuscita ›
 Spray at any hour of the next 24 h	Trattare a qualsiasi ora delle prossime 24 h
 Spray with care at any hour of the next 24 h	Trattare con cautela a qualsiasi ora delle prossime 24 h
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Il robot chiede cosa vuoi fare.
 The guide for the farmer	La guida per l'agricoltore
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Nelle pagine dell'agricoltore un robot chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
 more ›	altro ›
+Import from a copy	Importa da una copia
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	All’importazione scegli: «Aggiungi» mantiene ciò che hai, «Sostituisci» rende tutto come nella copia.
+Export / Import: towns and settings too ›	Esporta / Importa: anche località e impostazioni ›
+Data selection	Selezione dati
+All parcels ({1})	Tutte le parcelle ({1})
+{1} of {2} parcels	{1} parcelle su {2}
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Nella finestra che si apre: ☰, Drive, scegli o crea la cartella, poi Salva.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	La parcella vista dall’alto: il verde è più basso, l’arancione più alto. Le linee bianche uniscono i punti alla stessa altezza, le frecce indicano dove scende il terreno.
+The legend explains the colours and the signs on the picture.	La legenda spiega i colori e i segni dell’immagine.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Dislivello, pendenza e lato verso cui scende il terreno. Sono tutte stime ricavate dal rilievo.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Dove può raccogliersi l’acqua. Se vi ristagna, lo indichi in «Dati della parcella».

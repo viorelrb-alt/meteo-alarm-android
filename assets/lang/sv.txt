@@ -2730,11 +2730,11 @@ Back up your parcels	Säkra dina skiften
 Data not saved. Tap to export	Data ej sparad. Tryck
 Tap to export	Tryck för att exportera
 Update available: 	Uppdatering finns: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och återställning. I samma fönster flyttar Export / Import även orter och inställningar.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och import tillbaka. I samma fönster flyttar Export / Import även orter och inställningar.
 Active substance (optional) goes into the treatment register of the PDF.	Verksamt ämne (valfritt) tas med i behandlingsjournalen i PDF:en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historiken visar Säsonger varje skörd med regn, graddagar, bevattning och behandlingar och jämför två.
 Backup copy, Export / Import	Säkerhetskopia, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På sidan Skiften, ⇄ överst. Säkerhetskopia: Spara, Exportera till Google Drive eller Skicka; automatiskt var 14:e dag, varje månad eller varannan månad sparad av appen (de 4 senaste; försvinner om appen tas bort). Återställ visar dem. Har data ändrats utan att exporteras påminner en avisering och en ruta överst i ⚙︎ (orange, senare röd). Export / Import flyttar även orter och inställningar.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På sidan Skiften, ⇄ överst. Säkerhetskopia: Spara, Exportera till Google Drive eller Skicka; automatiskt var 14:e dag, varje månad eller varannan månad sparad av appen (de 4 senaste; försvinner om appen tas bort). ”Importera från en kopia” visar dem. Har data ändrats utan att exporteras påminner en avisering och en ruta överst i ⚙︎ (orange, senare röd). Export / Import flyttar även orter och inställningar.
 The automatic backup copy failed ›	Den automatiska kopian misslyckades ›
 Spray at any hour of the next 24 h	Spruta när som helst de kommande 24 h
 Spray with care at any hour of the next 24 h	Spruta försiktigt när som helst de kommande 24 h
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Roboten frågar vad du vill göra.
 The guide for the farmer	Guiden för lantbrukaren
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	På lantbrukarens sidor frågar en robot vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.
 more ›	mer ›
+Import from a copy	Importera från en kopia
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Vid import väljer du: ”Lägg till” behåller dina data, ”Ersätt” gör allt som i kopian.
+Export / Import: towns and settings too ›	Export / Import: även orter och inställningar ›
+Data selection	Val av data
+All parcels ({1})	Alla skiften ({1})
+{1} of {2} parcels	{1} av {2} skiften
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	I fönstret som öppnas: ☰, Drive, välj eller skapa mappen och tryck på Spara.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Skiftet uppifrån: grönt ligger lägre, orange högre. De vita linjerna förbinder platser på samma höjd, pilarna visar vart marken lutar.
+The legend explains the colours and the signs on the picture.	Teckenförklaringen förklarar bildens färger och tecken.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Höjdskillnad, lutning och åt vilket håll marken lutar. Allt är uppskattningar från reliefen.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Var vatten kan samlas. Om det blir stående anger du i ”Skiftets data”.

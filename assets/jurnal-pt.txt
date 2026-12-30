@@ -10,6 +10,7 @@ Versão atual: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ícone para uma localidade|Reconheça casa, trabalho ou cabana num relance.
 »+ 3.029 @info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».
 »* 3.031 Guia do agricultor
+»* 3.030.02 Melhorias na interface
 »* 3.030.01 Correções e funcionamento mais estável
 »* 3.029.01 Melhorias na interface
 »* 3.029 Melhorias na interface

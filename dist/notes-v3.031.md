@@ -6,12 +6,16 @@ Funcții noi:
 - Jurnal mai complet: Scrii mai mult la semănat și recoltare și notezi ce vezi în câmp (Fermier 3.0).
 Îmbunătățiri:
 - Corecturi și funcționare mai stabilă
+- Îmbunătățiri ale interfeței
 ### Detalii
 #### v3.031
 + Ghid pentru fermier: Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită și îți explică ce vezi, în Fermier 2.0 și 3.0.
 - Ghid pentru fermier: Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită, îți arată ce poți completa acolo și îți explică ce înseamnă o cifră, de unde vine și când s-a actualizat. Îl muți cu degetul, iar panoul rămâne mereu în ecran. Îl oprești din panou sau din Setări › Ghid pentru fermier.
 * ui
 - Ghid pentru fermier
+#### v3.030.02
+* ui
+- Îmbunătățiri ale interfeței
 #### v3.030.01
 * fix
 - Corecturi și funcționare mai stabilă
@@ -33,12 +37,16 @@ New features:
 - A fuller journal: Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
 Improvements:
 - Fixes and more stable running
+- Interface improvements
 ### Details
 #### v3.031
 + Guide for the farmer: The robot asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 - Guide for the farmer: The robot asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 * ui
 - Guide for the farmer
+#### v3.030.02
+* ui
+- Interface improvements
 #### v3.030.01
 * fix
 - Fixes and more stable running
@@ -63,12 +71,16 @@ Improvements:
 - По-пълен дневник: При сеитба и жътва записвате повече и отбелязвате видяното на полето (Fermier 3.0).
 Подобрения:
 - Корекции и по-стабилна работа
+- Подобрения в интерфейса
 ### Подробности
 #### v3.031
 + Водач за фермера: Роботът пита какво искате да направите.
 - Водач за фермера: На страниците на фермера робот пита какво искате да направите, води ви до правилния прозорец и след запазване пита какво още. Докоснете го, за да попитате какво означава число, откъде идва и кога е обновено. Задръжте и плъзнете за преместване. „Спри водача“ в него или ⚙︎ › Водач за фермера го изключва и включва. Никога не записва нищо сам: запазвате само вие.
 * ui
 - Водач за фермера
+#### v3.030.02
+* ui
+- Подобрения в интерфейса
 #### v3.030.01
 * fix
 - Корекции и по-стабилна работа
@@ -90,12 +102,16 @@ Nové funkce:
 - Úplnější deník: Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
 Vylepšení:
 - Opravy a stabilnější chod
+- Vylepšení rozhraní
 ### Podrobnosti
 #### v3.031
 + Průvodce pro zemědělce: Robot se ptá, co chcete dělat.
 - Průvodce pro zemědělce: Na stránkách zemědělce se robot ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na něj a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v něm nebo ⚙︎ › Průvodce pro zemědělce ho vypne a zapne. Nikdy sám nic nezapisuje: ukládáte jen vy.
 * ui
 - Průvodce pro zemědělce
+#### v3.030.02
+* ui
+- Vylepšení rozhraní
 #### v3.030.01
 * fix
 - Opravy a stabilnější chod
@@ -117,12 +133,16 @@ Nye funktioner:
 - En fyldigere journal: Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 Forbedringer:
 - Rettelser og mere stabil drift
+- Forbedringer af brugerfladen
 ### Detaljer
 #### v3.031
 + Guide til landmanden: Robotten spørger, hvad du vil gøre.
 - Guide til landmanden: På landmandens sider spørger en rund bog, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
 * ui
 - Guide til landmanden
+#### v3.030.02
+* ui
+- Forbedringer af brugerfladen
 #### v3.030.01
 * fix
 - Rettelser og mere stabil drift
@@ -144,12 +164,16 @@ Neue Funktionen:
 - Volleres Journal: Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 Verbesserungen:
 - Korrekturen und stabilerer Betrieb
+- Verbesserungen der Oberfläche
 ### Details
 #### v3.031
 + Ratgeber für Landwirte: Der Roboter fragt, was Sie tun möchten.
 - Ratgeber für Landwirte: Auf den Landwirt-Seiten fragt ein Roboter, was Sie tun möchten, bringt Sie zum richtigen Fenster und fragt nach dem Speichern, was noch. Tippen Sie ihn an, um zu fragen, was eine Zahl bedeutet, woher sie kommt und wann sie aktualisiert wurde. Gedrückt halten und ziehen zum Verschieben. „Ratgeber beenden“ darin oder ⚙︎ › Ratgeber für Landwirte schaltet ihn aus und ein. Er schreibt nie selbst etwas: Nur Sie speichern.
 * ui
 - Ratgeber für Landwirte
+#### v3.030.02
+* ui
+- Verbesserungen der Oberfläche
 #### v3.030.01
 * fix
 - Korrekturen und stabilerer Betrieb
@@ -171,12 +195,16 @@ Verbesserungen:
 - Πληρέστερο ημερολόγιο: Γράφετε περισσότερα σε σπορά και συγκομιδή και ό,τι βλέπετε στο χωράφι (Fermier 3.0).
 Βελτιώσεις:
 - Διορθώσεις και πιο σταθερή λειτουργία
+- Βελτιώσεις στο περιβάλλον χρήσης
 ### Λεπτομέρειες
 #### v3.031
 + Οδηγός για τον αγρότη: Το ρομπότ ρωτά τι θέλετε να κάνετε.
 - Οδηγός για τον αγρότη: Στις σελίδες του αγρότη ένα ρομπότ ρωτά τι θέλετε να κάνετε, σας πάει στο σωστό παράθυρο και μετά την αποθήκευση ρωτά τι άλλο. Αγγίξτε το για να ρωτήσετε τι σημαίνει ένας αριθμός, από πού προέρχεται και πότε ενημερώθηκε. Κρατήστε και σύρετε για μετακίνηση. Το «Διακοπή οδηγού» μέσα του ή το ⚙︎ › Οδηγός για τον αγρότη το κλείνει και το ανοίγει. Δεν γράφει ποτέ τίποτα μόνο του: αποθηκεύετε μόνο εσείς.
 * ui
 - Οδηγός για τον αγρότη
+#### v3.030.02
+* ui
+- Βελτιώσεις στο περιβάλλον χρήσης
 #### v3.030.01
 * fix
 - Διορθώσεις και πιο σταθερή λειτουργία
@@ -198,12 +226,16 @@ Funciones nuevas:
 - Un diario más completo: Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
 Mejoras:
 - Correcciones y funcionamiento más estable
+- Mejoras de la interfaz
 ### Detalles
 #### v3.031
 + Guía para el agricultor: El robot pregunta qué quieres hacer.
 - Guía para el agricultor: En las páginas del agricultor, un robot pregunta qué quieres hacer, te lleva a la ventana adecuada y, al guardar, pregunta qué más. Tócalo para preguntar qué significa una cifra, de dónde viene y cuándo se actualizó. Mantén pulsado y arrastra para moverlo. «Detener la guía» en él, o ⚙︎ › Guía para el agricultor, lo apaga y lo enciende. Nunca escribe nada por sí mismo: solo guardas tú.
 * ui
 - Guía para el agricultor
+#### v3.030.02
+* ui
+- Mejoras de la interfaz
 #### v3.030.01
 * fix
 - Correcciones y funcionamiento más estable
@@ -225,12 +257,16 @@ Uued funktsioonid:
 - Põhjalikum päevik: Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 Täiustused:
 - Parandused ja stabiilsem töö
+- Kasutajaliidese täiustused
 ### Üksikasjad
 #### v3.031
 + Põllumehe juhend: Robot küsib, mida soovite teha.
 - Põllumehe juhend: Põllumehe lehtedel küsib robot, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 * ui
 - Põllumehe juhend
+#### v3.030.02
+* ui
+- Kasutajaliidese täiustused
 #### v3.030.01
 * fix
 - Parandused ja stabiilsem töö
@@ -252,12 +288,16 @@ Uudet toiminnot:
 - Kattavampi päiväkirja: Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
 Parannukset:
 - Korjauksia ja vakaampi toiminta
+- Käyttöliittymän parannuksia
 ### Tiedot
 #### v3.031
 + Viljelijän opas: Robotti kysyy, mitä haluat tehdä.
 - Viljelijän opas: Viljelijän sivuilla robotti kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.
 * ui
 - Viljelijän opas
+#### v3.030.02
+* ui
+- Käyttöliittymän parannuksia
 #### v3.030.01
 * fix
 - Korjauksia ja vakaampi toiminta
@@ -279,12 +319,16 @@ Nouvelles fonctions:
 - Un journal plus complet: Notez plus au semis et à la récolte, et ce que vous voyez au champ (Fermier 3.0).
 Améliorations:
 - Corrections et fonctionnement plus stable
+- Améliorations de l’interface
 ### Détails
 #### v3.031
 + Guide de l'agriculteur: Le robot demande ce que vous voulez faire.
 - Guide de l'agriculteur: Sur les pages Agriculteur, un robot demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.
 * ui
 - Guide de l'agriculteur
+#### v3.030.02
+* ui
+- Améliorations de l’interface
 #### v3.030.01
 * fix
 - Corrections et fonctionnement plus stable
@@ -306,12 +350,16 @@ Gnéithe nua:
 - Dialann níos iomláine: Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
 Feabhsúcháin:
 - Ceartúcháin agus oibriú níos cobhsaí
+- Feabhsuithe ar an gcomhéadan
 ### Sonraí
 #### v3.031
 + Treoir don fheirmeoir: Fiafraíonn an róbat cad ba mhaith leat a dhéanamh.
 - Treoir don fheirmeoir: Ar leathanaigh an fheirmeora fiafraíonn róbat cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
 * ui
 - Treoir don fheirmeoir
+#### v3.030.02
+* ui
+- Feabhsuithe ar an gcomhéadan
 #### v3.030.01
 * fix
 - Ceartúcháin agus oibriú níos cobhsaí
@@ -333,12 +381,16 @@ Nove funkcije:
 - Potpuniji dnevnik: Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
 Poboljšanja:
 - Ispravci i stabilniji rad
+- Poboljšanja sučelja
 ### Pojedinosti
 #### v3.031
 + Vodič za poljoprivrednika: Robot pita što želite učiniti.
 - Vodič za poljoprivrednika: Na stranicama poljoprivrednika robot pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite ga da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njemu ili ⚙︎ › Vodič za poljoprivrednika isključuje ga i uključuje. Nikad sam ništa ne zapisuje: spremate samo vi.
 * ui
 - Vodič za poljoprivrednika
+#### v3.030.02
+* ui
+- Poboljšanja sučelja
 #### v3.030.01
 * fix
 - Ispravci i stabilniji rad
@@ -360,12 +412,16 @@ Poboljšanja:
 - Teljesebb napló: Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 Fejlesztések:
 - Javítások és stabilabb működés
+- A felület fejlesztései
 ### Részletek
 #### v3.031
 + Útmutató gazdáknak: A robot megkérdezi, mit szeretne tenni.
 - Útmutató gazdáknak: A gazda oldalakon egy robot megkérdezi, mit szeretne tenni, a megfelelő ablakhoz viszi, és mentés után megkérdezi, mi még. Érintse meg, hogy megkérdezze, mit jelent egy szám, honnan van és mikor frissült. Tartsa nyomva és húzza az áthelyezéshez. Az „Útmutató leállítása” benne, vagy a ⚙︎ › Útmutató gazdáknak ki- és bekapcsolja. Soha nem ír semmit magától: csak Ön ment.
 * ui
 - Útmutató gazdáknak
+#### v3.030.02
+* ui
+- A felület fejlesztései
 #### v3.030.01
 * fix
 - Javítások és stabilabb működés
@@ -387,12 +443,16 @@ Nuove funzioni:
 - Un diario più completo: Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
 Miglioramenti:
 - Correzioni e funzionamento più stabile
+- Miglioramenti dell’interfaccia
 ### Dettagli
 #### v3.031
 + Guida per l'agricoltore: Il robot chiede cosa vuoi fare.
 - Guida per l'agricoltore: Nelle pagine dell'agricoltore un robot chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
 * ui
 - Guida per l'agricoltore
+#### v3.030.02
+* ui
+- Miglioramenti dell’interfaccia
 #### v3.030.01
 * fix
 - Correzioni e funzionamento più stabile
@@ -414,12 +474,16 @@ Naujos funkcijos:
 - Išsamesnis žurnalas: Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
 Patobulinimai:
 - Pataisymai ir stabilesnis veikimas
+- Sąsajos patobulinimai
 ### Išsamiau
 #### v3.031
 + Ūkininko gidas: Robotas klausia, ką norite daryti.
 - Ūkininko gidas: Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
 * ui
 - Ūkininko gidas
+#### v3.030.02
+* ui
+- Sąsajos patobulinimai
 #### v3.030.01
 * fix
 - Pataisymai ir stabilesnis veikimas
@@ -441,12 +505,16 @@ Jaunas funkcijas:
 - Pilnīgāks žurnāls: Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
 Uzlabojumi:
 - Labojumi un stabilāka darbība
+- Saskarnes uzlabojumi
 ### Sīkāk
 #### v3.031
 + Lauksaimnieka pavadonis: Robots jautā, ko vēlaties darīt.
 - Lauksaimnieka pavadonis: Lauksaimnieka lapās robots jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tam, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tas nekad pats neko neraksta: saglabājat tikai jūs.
 * ui
 - Lauksaimnieka pavadonis
+#### v3.030.02
+* ui
+- Saskarnes uzlabojumi
 #### v3.030.01
 * fix
 - Labojumi un stabilāka darbība
@@ -468,12 +536,16 @@ Funzjonijiet ġodda:
 - Djarju aktar sħiħ: Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
 Titjib:
 - Tiswijiet u tħaddim aktar stabbli
+- Titjib fl-interfaċċja
 ### Dettalji
 #### v3.031
 + Gwida għall-bidwi: Ir-robot jistaqsi x’tixtieq tagħmel.
 - Gwida għall-bidwi: Fil-paġni tal-bidwi robot jistaqsi x’tixtieq tagħmel, jeħodok lejn it-tieqa t-tajba u wara s-sejvjar jistaqsi x’aktar. Messu biex tistaqsi xi jfisser numru, minn fejn ġej u meta ġie aġġornat. Żomm u kaxkar biex tmexxih. “Waqqaf il-gwida” fih jew ⚙︎ › Gwida għall-bidwi jitfih u jixgħelu. Qatt ma jikteb xejn waħdu: int biss issejvja.
 * ui
 - Gwida għall-bidwi
+#### v3.030.02
+* ui
+- Titjib fl-interfaċċja
 #### v3.030.01
 * fix
 - Tiswijiet u tħaddim aktar stabbli
@@ -495,12 +567,16 @@ Nieuwe functies:
 - Een voller logboek: Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
 Verbeteringen:
 - Fouten hersteld en stabielere werking
+- Verbeteringen aan de interface
 ### Details
 #### v3.031
 + Gids voor de boer: De robot vraagt wat u wilt doen.
 - Gids voor de boer: Op de boerenpagina's vraagt een robot wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet hem uit en aan. Hij schrijft nooit zelf iets: alleen u slaat op.
 * ui
 - Gids voor de boer
+#### v3.030.02
+* ui
+- Verbeteringen aan de interface
 #### v3.030.01
 * fix
 - Fouten hersteld en stabielere werking
@@ -522,12 +598,16 @@ Nowe funkcje:
 - Pełniejszy dziennik: Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
 Ulepszenia:
 - Poprawki i stabilniejsze działanie
+- Ulepszenia interfejsu
 ### Szczegóły
 #### v3.031
 + Przewodnik dla rolnika: Robot pyta, co chcesz zrobić.
 - Przewodnik dla rolnika: Na stronach rolnika robot pyta, co chcesz zrobić, prowadzi do właściwego okna, a po zapisaniu pyta, co jeszcze. Dotknij go, aby zapytać, co znaczy liczba, skąd pochodzi i kiedy ją zaktualizowano. Przytrzymaj i przeciągnij, aby przesunąć. „Zatrzymaj przewodnik” w nim lub ⚙︎ › Przewodnik dla rolnika wyłącza go i włącza. Nigdy nie zapisuje niczego sam: zapisujesz tylko Ty.
 * ui
 - Przewodnik dla rolnika
+#### v3.030.02
+* ui
+- Ulepszenia interfejsu
 #### v3.030.01
 * fix
 - Poprawki i stabilniejsze działanie
@@ -549,12 +629,16 @@ Novas funções:
 - Um diário mais completo: Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
 Melhorias:
 - Correções e funcionamento mais estável
+- Melhorias na interface
 ### Detalhes
 #### v3.031
 + Guia do agricultor: O robô pergunta o que quer fazer.
 - Guia do agricultor: Nas páginas do agricultor, um robô pergunta o que quer fazer, leva-o à janela certa e, depois de guardar, pergunta o que mais. Toque nele para perguntar o que significa um número, de onde vem e quando foi atualizado. Mantenha pressionado e arraste para o mover. «Parar o guia» nele, ou ⚙︎ › Guia do agricultor, desliga-o e liga-o. Nunca escreve nada sozinho: só você guarda.
 * ui
 - Guia do agricultor
+#### v3.030.02
+* ui
+- Melhorias na interface
 #### v3.030.01
 * fix
 - Correções e funcionamento mais estável
@@ -576,12 +660,16 @@ Melhorias:
 - Более полный журнал: Записывайте больше при посеве и уборке и то, что видите в поле (Fermier 3.0).
 Улучшения:
 - Исправления и более стабильная работа
+- Улучшения интерфейса
 ### Подробнее
 #### v3.031
 + Помощник фермера: Робот спрашивает, что вы хотите сделать.
 - Помощник фермера: На страницах фермера робот спрашивает, что вы хотите сделать, ведёт к нужному окну и после сохранения спрашивает, что ещё. Коснитесь его, чтобы спросить, что значит число, откуда оно и когда обновлено. Удерживайте и тяните, чтобы переместить. «Остановить помощника» в нём или ⚙︎ › Помощник фермера выключает и включает его. Он никогда ничего не записывает сам: сохраняете только вы.
 * ui
 - Помощник фермера
+#### v3.030.02
+* ui
+- Улучшения интерфейса
 #### v3.030.01
 * fix
 - Исправления и более стабильная работа
@@ -603,12 +691,16 @@ Nové funkcie:
 - Úplnejší denník: Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
 Vylepšenia:
 - Opravy a stabilnejší chod
+- Vylepšenia rozhrania
 ### Podrobnosti
 #### v3.031
 + Sprievodca pre farmára: Robot sa pýta, čo chcete robiť.
 - Sprievodca pre farmára: Na stránkach farmára sa robot pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na neho a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v ňom alebo ⚙︎ › Sprievodca pre farmára ho vypne a zapne. Nikdy sám nič nezapisuje: ukladáte len vy.
 * ui
 - Sprievodca pre farmára
+#### v3.030.02
+* ui
+- Vylepšenia rozhrania
 #### v3.030.01
 * fix
 - Opravy a stabilnejší chod
@@ -630,12 +722,16 @@ Nove funkcije:
 - Popolnejši dnevnik: Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
 Izboljšave:
 - Popravki in stabilnejše delovanje
+- Izboljšave vmesnika
 ### Podrobnosti
 #### v3.031
 + Vodnik za kmeta: Robot vpraša, kaj želite početi.
 - Vodnik za kmeta: Na straneh kmeta robot vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite ga in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njem ali ⚙︎ › Vodnik za kmeta ga izklopi in vklopi. Nikoli sam ničesar ne zapiše: shranite le vi.
 * ui
 - Vodnik za kmeta
+#### v3.030.02
+* ui
+- Izboljšave vmesnika
 #### v3.030.01
 * fix
 - Popravki in stabilnejše delovanje
@@ -657,12 +753,16 @@ Izboljšave:
 - Потпунији дневник: При сетви и жетви упишите више и забележите шта видите у пољу (Fermier 3.0).
 Побољшања:
 - Исправке и стабилнији рад
+- Побољшања интерфејса
 ### Детаљи
 #### v3.031
 + Водич за пољопривредника: Робот пита шта желите да урадите.
 - Водич за пољопривредника: На страницама пољопривредника робот пита шта желите да урадите, води вас до правог прозора и после чувања пита шта још. Додирните га да питате шта број значи, одакле долази и када је ажуриран. Држите и превуците за померање. „Заустави водич“ у њему или ⚙︎ › Водич за пољопривредника искључује га и укључује. Никад сам ништа не записује: чувате само ви.
 * ui
 - Водич за пољопривредника
+#### v3.030.02
+* ui
+- Побољшања интерфејса
 #### v3.030.01
 * fix
 - Исправке и стабилнији рад
@@ -684,12 +784,16 @@ Nya funktioner:
 - En fylligare journal: Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
 Förbättringar:
 - Rättningar och stabilare drift
+- Förbättringar av gränssnittet
 ### Detaljer
 #### v3.031
 + Guide för lantbrukaren: Roboten frågar vad du vill göra.
 - Guide för lantbrukaren: På lantbrukarens sidor frågar en robot vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.
 * ui
 - Guide för lantbrukaren
+#### v3.030.02
+* ui
+- Förbättringar av gränssnittet
 #### v3.030.01
 * fix
 - Rättningar och stabilare drift
@@ -711,12 +815,16 @@ Yeni özellikler:
 - Daha kapsamlı günlük: Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
 İyileştirmeler:
 - Düzeltmeler ve daha kararlı çalışma
+- Arayüz iyileştirmeleri
 ### Ayrıntılar
 #### v3.031
 + Çiftçi rehberi: Robot ne yapmak istediğinizi sorar.
 - Çiftçi rehberi: Çiftçi sayfalarında bir robot ne yapmak istediğinizi sorar, sizi doğru pencereye götürür ve kaydettikten sonra başka ne istediğinizi sorar. Bir sayının ne anlama geldiğini, nereden geldiğini ve ne zaman güncellendiğini sormak için dokunun. Taşımak için basılı tutup sürükleyin. İçindeki “Rehberi durdur” ya da ⚙︎ › Çiftçi rehberi onu kapatır ve açar. Kendi başına asla bir şey yazmaz: yalnızca siz kaydedersiniz.
 * ui
 - Çiftçi rehberi
+#### v3.030.02
+* ui
+- Arayüz iyileştirmeleri
 #### v3.030.01
 * fix
 - Düzeltmeler ve daha kararlı çalışma
@@ -738,12 +846,16 @@ Yeni özellikler:
 - Повніший журнал: Під час сівби й жнив записуйте більше та те, що бачите в полі (Fermier 3.0).
 Покращення:
 - Виправлення та стабільніша робота
+- Покращення інтерфейсу
 ### Докладніше
 #### v3.031
 + Помічник фермера: Робот питає, що ви хочете зробити.
 - Помічник фермера: На сторінках фермера робот питає, що ви хочете зробити, веде до потрібного вікна й після збереження питає, що ще. Торкніться його, щоб запитати, що означає число, звідки воно та коли оновлено. Утримуйте й тягніть, щоб перемістити. «Зупинити помічника» в ньому або ⚙︎ › Помічник фермера вимикає й вмикає його. Він ніколи нічого не записує сам: зберігаєте лише ви.
 * ui
 - Помічник фермера
+#### v3.030.02
+* ui
+- Покращення інтерфейсу
 #### v3.030.01
 * fix
 - Виправлення та стабільніша робота

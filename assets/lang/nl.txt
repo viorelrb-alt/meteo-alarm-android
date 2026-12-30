@@ -2730,11 +2730,11 @@ Back up your parcels	Bewaar je percelen
 Data not saved. Tap to export	Niet bewaard. Tik
 Tap to export	Tik om te exporteren
 Update available: 	Update beschikbaar: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en terugzetten. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en weer importeren. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
 Active substance (optional) goes into the treatment register of the PDF.	De werkzame stof (optioneel) komt in het behandelingsregister van de PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	In de geschiedenis toont Seizoenen elke oogst met regen, graaddagen, beregening en behandelingen, en vergelijkt er twee.
 Backup copy, Export / Import	Reservekopie, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Op de pagina Percelen, ⇄ bovenaan. Reservekopie: Opslaan, naar Google Drive exporteren of Verzenden; automatisch elke 14 dagen, maandelijks of elke 2 maanden door de app bewaard (de laatste 4; weg als je de app verwijdert). Terugzetten toont ze. Zijn gegevens gewijzigd en niet geëxporteerd, dan herinneren een melding en een vak bovenaan in ⚙︎ je eraan (oranje, later rood). Export / Import verplaatst ook plaatsen en instellingen.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Op de pagina Percelen, ⇄ bovenaan. Reservekopie: Opslaan, naar Google Drive exporteren of Verzenden; automatisch elke 14 dagen, maandelijks of elke 2 maanden door de app bewaard (de laatste 4; weg als je de app verwijdert). „Importeren uit een kopie” toont ze. Zijn gegevens gewijzigd en niet geëxporteerd, dan herinneren een melding en een vak bovenaan in ⚙︎ je eraan (oranje, later rood). Export / Import verplaatst ook plaatsen en instellingen.
 The automatic backup copy failed ›	De automatische reservekopie is mislukt ›
 Spray at any hour of the next 24 h	Spuiten kan elk uur van de komende 24 u
 Spray with care at any hour of the next 24 h	Voorzichtig spuiten kan elk uur van de komende 24 u
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	De robot vraagt wat u wilt doen.
 The guide for the farmer	De gids voor de boer
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Op de boerenpagina's vraagt een robot wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet hem uit en aan. Hij schrijft nooit zelf iets: alleen u slaat op.
 more ›	meer ›
+Import from a copy	Importeren uit een kopie
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Bij het importeren kies je: „Toevoegen” houdt wat je hebt, „Vervangen” maakt het zoals in de kopie.
+Export / Import: towns and settings too ›	Export / Import: ook plaatsen en instellingen ›
+Data selection	Gegevensselectie
+All parcels ({1})	Alle percelen ({1})
+{1} of {2} parcels	{1} van {2} percelen
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	In het venster dat opent: ☰, Drive, kies of maak de map en tik op Opslaan.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Het perceel van bovenaf: groen ligt lager, oranje hoger. De witte lijnen verbinden punten van gelijke hoogte, de pijlen tonen waar het terrein daalt.
+The legend explains the colours and the signs on the picture.	De legenda verklaart de kleuren en tekens op de afbeelding.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Hoogteverschil, helling en de kant waarnaar het terrein daalt. Alles zijn schattingen uit het reliëf.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Waar water zich kan verzamelen. Of het daar blijft staan, geef je aan in „Perceelgegevens”.

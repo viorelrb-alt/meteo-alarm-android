@@ -2730,11 +2730,11 @@ Back up your parcels	Zálohujte pozemky
 Data not saved. Tap to export	Data neuložena. Klepněte
 Tap to export	Klepnutím exportujte
 Update available: 	Dostupná aktualizace: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Záložní kopie: pozemků a jejich historie, ručně nebo automaticky (po 14 dnech, měsíčně, po 2 měsících), a obnovení. Ve stejném okně Export / Import přenese i obce a nastavení.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Záložní kopie: pozemků a jejich historie, ručně nebo automaticky (po 14 dnech, měsíčně, po 2 měsících), a import zpět. Ve stejném okně Export / Import přenese i obce a nastavení.
 Active substance (optional) goes into the treatment register of the PDF.	Účinná látka (nepovinné) se zapisuje do evidence ošetření v PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V historii Sezóny ukazují každou sklizeň s deštěm, sumou teplot, závlahou a ošetřeními a porovnají dvě.
 Backup copy, Export / Import	Záložní kopie, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránce Pozemky, ⇄ nahoře. Záložní kopie: Uložit, Exportovat na Disk Google nebo Odeslat; automaticky po 14 dnech, měsíčně nebo po 2 měsících které si aplikace ukládá sama (4 poslední; odinstalováním se ztratí). Obnovení je ukáže. Když se data změnila a nebyla exportována, připomene to oznámení a rámeček nahoře v ⚙︎ (oranžový, později červený). Export / Import přenese i obce a nastavení.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránce Pozemky, ⇄ nahoře. Záložní kopie: Uložit, Exportovat na Disk Google nebo Odeslat; automaticky po 14 dnech, měsíčně nebo po 2 měsících které si aplikace ukládá sama (4 poslední; odinstalováním se ztratí). „Importovat z kopie“ je ukáže. Když se data změnila a nebyla exportována, připomene to oznámení a rámeček nahoře v ⚙︎ (oranžový, později červený). Export / Import přenese i obce a nastavení.
 The automatic backup copy failed ›	Automatická záloha selhala ›
 Spray at any hour of the next 24 h	Postřik kdykoli v příštích 24 h
 Spray with care at any hour of the next 24 h	Opatrný postřik kdykoli v příštích 24 h
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Robot se ptá, co chcete dělat.
 The guide for the farmer	Průvodce pro zemědělce
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Na stránkách zemědělce se robot ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na něj a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v něm nebo ⚙︎ › Průvodce pro zemědělce ho vypne a zapne. Nikdy sám nic nezapisuje: ukládáte jen vy.
 more ›	více ›
+Import from a copy	Importovat z kopie
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Při importu vybíráte: „Přidat“ zachová, co máte, „Nahradit“ udělá vše jako v kopii.
+Export / Import: towns and settings too ›	Export / Import: i obce a nastavení ›
+Data selection	Výběr dat
+All parcels ({1})	Všechny pozemky ({1})
+{1} of {2} parcels	{1} z {2} pozemků
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	V okně, které se otevře: ☰, Drive, vyberte nebo vytvořte složku, pak Uložit.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Pozemek shora: zelená je níž, oranžová výš. Bílé čáry spojují místa stejné výšky, šipky ukazují, kam terén klesá.
+The legend explains the colours and the signs on the picture.	Legenda vysvětluje barvy a značky na obrázku.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Výškový rozdíl, sklon a strana, ke které terén klesá. Vše jsou odhady z reliéfu.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Kde se může hromadit voda. Jestli tam stojí, řeknete v „Údaje o pozemku“.

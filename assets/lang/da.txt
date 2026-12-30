@@ -2730,11 +2730,11 @@ Back up your parcels	Gem dine marker
 Data not saved. Tap to export	Data ikke gemt. Tryk
 Tap to export	Tryk for at eksportere
 Update available: 	Opdatering klar: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og gendannelse. I samme vindue flytter Eksport / Import også byer og indstillinger.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og import tilbage. I samme vindue flytter Eksport / Import også byer og indstillinger.
 Active substance (optional) goes into the treatment register of the PDF.	Aktivstoffet (valgfrit) kommer med i behandlingsjournalen i PDF'en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historikken viser Sæsoner hver høst med regn, graddage, vanding og behandlinger og sammenligner to.
 Backup copy, Export / Import	Sikkerhedskopi, Eksport / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, ⇄ øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned gemt af appen (de 4 seneste; mistes, hvis appen fjernes). Gendan viser dem. Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, ⇄ øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned gemt af appen (de 4 seneste; mistes, hvis appen fjernes). „Importér fra en kopi“ viser dem. Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
 The automatic backup copy failed ›	Den automatiske kopi mislykkedes ›
 Spray at any hour of the next 24 h	Sprøjt når som helst de næste 24 t
 Spray with care at any hour of the next 24 h	Sprøjt forsigtigt når som helst de næste 24 t
@@ -3450,3 +3450,14 @@ The robot asks what you want to do.	Robotten spørger, hvad du vil gøre.
 The guide for the farmer	Guiden til landmanden
 On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	På landmandens sider spørger en robot, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
 more ›	mere ›
+Import from a copy	Importér fra en kopi
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Ved import vælger du: „Tilføj“ beholder dit, „Erstat“ gør det som i kopien.
+Export / Import: towns and settings too ›	Eksport / Import: også byer og indstillinger ›
+Data selection	Valg af data
+All parcels ({1})	Alle marker ({1})
+{1} of {2} parcels	{1} af {2} marker
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	I vinduet, der åbnes: ☰, Drive, vælg eller opret mappen, og tryk Gem.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Marken set ovenfra: grøn er lavere, orange er højere. De hvide linjer forbinder steder i samme højde, pilene viser, hvor terrænet falder.
+The legend explains the colours and the signs on the picture.	Signaturforklaringen forklarer farver og tegn på billedet.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Højdeforskel, hældning og den side, terrænet falder mod. Alt er skøn ud fra reliefet.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Hvor vand kan samle sig. Om det bliver stående, angiver du i „Markens data“.

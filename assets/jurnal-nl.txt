@@ -10,6 +10,7 @@ Huidige versie: v.3.031 · 30.12.2026
 »+ 3.027 @flag Pictogram voor een plaats|Herken huis, werk of huisje in één oogopslag.
 »+ 3.029 @info Nieuws in het kort|Eerst wat je helpt; de volledige lijst staat onder „Details”.
 »* 3.031 Gids voor de boer
+»* 3.030.02 Verbeteringen aan de interface
 »* 3.030.01 Fouten hersteld en stabielere werking
 »* 3.029.01 Verbeteringen aan de interface
 »* 3.029 Verbeteringen aan de interface

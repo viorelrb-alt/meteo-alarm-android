@@ -10,6 +10,7 @@ Trenutačna verzija: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
 »* 3.031 Vodič za poljoprivrednika
+»* 3.030.02 Poboljšanja sučelja
 »* 3.030.01 Ispravci i stabilniji rad
 »* 3.029.01 Poboljšanja sučelja
 »* 3.029 Poboljšanja sučelja

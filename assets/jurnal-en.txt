@@ -10,6 +10,7 @@ Current version: v.3.031 · 30.12.2026
 »+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
 »+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
 »* 3.031 Guide for the farmer
+»* 3.030.02 Interface improvements
 »* 3.030.01 Fixes and more stable running
 »* 3.029.01 Interface improvements
 »* 3.029 Interface improvements
