@@ -30,6 +30,12 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		about = SheetHelp.button(a, dark, title, text);
 		head.addView(about, head.indexOfChild(closeX));
 	}
+	/** v3.030.06: the (?) starts a tour of the zones STEPS. */
+	void about(android.app.Activity a, boolean dark, String title, String text, java.util.List<Tour.Step> steps) {
+		about = SheetHelp.tourButton(a, dark, title, text, steps);
+		head.addView(about, head.indexOfChild(closeX));
+	}
+
 	private final ScrollView scroll;
 	private final Button primary, secondary, left;
 	private final float dp;
@@ -162,6 +168,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		row.addView(size, zp);
 		secondary = button(c);
 		primary = button(c);
+		Tour.mark(primary, "bs_ok");
 		row.addView(secondary);
 		LinearLayout.LayoutParams pp = new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
 		pp.leftMargin = (int) (12 * dp);
@@ -175,6 +182,10 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		text.setLineSpacing(0, 1.15f);
 		// The text scrolls; at most about two thirds of the screen high.
 		scroll = new ScrollView(c) {
+			{
+				Tour.mark(this, "bs_text");
+			}
+
 			@Override
 			protected void onMeasure(int wSpec, int hSpec) {
 				int fixed = getLayoutParams().height;

@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.030.05 · 30.12.2026
+Pašreizējā versija: v.3.030.06 · 30.12.2026
 » Īsumā, ko sniedz šī versija:
+»+ 3.030.06 @help Pamācība logos|Pieskaries (?) un loga daļas pa vienai iedegas ar paskaidrojumiem.
 »+ 3.030 @f3 Pilnīgāks žurnāls|Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
 »+ 3.020 @f3 Zemnieks 3.0|Atzīmējiet smidzināšanu, sēju un ražu ar dažiem pieskārieniem.
 »+ 2.334 @houses Visa Eiropa un ASV|Pievienojiet vietas Eiropā un ASV ar kartēm, kas darbojas bez interneta.
@@ -8,6 +9,7 @@ Pašreizējā versija: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Lauka reljefs|Redziet, kur var krāties ūdens un cik stāvs ir slīpums.
 »+ 3.027 @flag Vietas ikona|Mājas, darbu vai vasarnīcu pazīsiet uzreiz.
 »+ 3.029 @info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
+»* 3.030.06 Saskarnes uzlabojumi
 »* 3.030.05 Labojumi un stabilāka darbība
 »* 3.030.04 Labojumi un stabilāka darbība
 »* 3.030.03 Labojumi un stabilāka darbība
@@ -16,6 +18,7 @@ Pašreizējā versija: v.3.030.05 · 30.12.2026
 »* 3.029.01 Saskarnes uzlabojumi
 »* 3.029 Saskarnes uzlabojumi
 »* 3.028.02 Labojumi un stabilāka darbība
+»@help Pamācība katrā logā|(?) loga virsrakstā sāk apskati: daļas pa vienai iedegas, un redzi, ko katra dara. Lielam tekstam vārdi uz pogām vairs netiek lauzti.
 »@f3 Fermier 3.0 · pilnais žurnāls|Sējot var pievienot biezību, rindas un mēslojumu; „Piezīme” ir Novērojums nezālēm, slimībām, kaitēkļiem un augiem uz m²; ražas novākšanā var pierakstīt mitrumu un zudumus. Auzas ir kultūru sarakstā.
 »@today Izmēģinājuma datums|„Izmēģinājuma datums” ļauj piemēriem dzīvot jūsu izvēlētā dienā.
 »@info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.

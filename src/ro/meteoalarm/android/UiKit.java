@@ -95,6 +95,16 @@ final class UiKit {
 		return v;
 	}
 
+	/** v3.030.06: a label of up to 3 rows whose words are never broken: when one does not fit its room, the size goes down (to 60%). */
+	TextView label(String t, float sp, int color) {
+		FitText v = new FitText(a, 3, 0.6f);
+		v.setText(t);
+		v.setTextColor(color);
+		v.setTypeface(Fonts.of(a, false));
+		TextSize.size(v, sp, ts);
+		return v;
+	}
+
 	/** A section's title in small capitals. */
 	TextView caps(String t) {
 		TextView v = text(t.toUpperCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang())), 12, dim, true);
@@ -159,7 +169,8 @@ final class UiKit {
 	}
 
 	TextView button(String t, boolean filled) {
-		TextView v = text(t, 16, filled ? onAcc : ink, true);
+		// v3.030.06 (Viorel 30.12): the word stays whole: at a large text it gets smaller (to 60%), it is not broken or cut
+		TextView v = line(t, 16, filled ? onAcc : ink, true);
 		v.setGravity(Gravity.CENTER);
 		v.setMinHeight(px(50));
 		v.setPadding(px(12), 0, px(12), 0);
@@ -229,7 +240,7 @@ final class UiKit {
 		LinearLayout b = col();
 		b.setBackground(round(card, px(14), edge));
 		b.setPadding(px(14), px(8), px(14), px(6));
-		b.addView(text(label, 12.5f, dim, false));
+		b.addView(label(label, 12.5f, dim));
 		EditText e = new EditText(a);
 		e.setText(value);
 		e.setHint(hint);
@@ -503,7 +514,15 @@ final class UiKit {
 
 	/** Arranges again the windows open over ROOT. */
 	static void turnAll(ViewGroup root) {
-		for (int i = 0; i < root.getChildCount(); i++) if (root.getChildAt(i).getTag() instanceof Turn) ((Turn) root.getChildAt(i).getTag()).turned();
+		turnAll(root, 0);
+	}
+
+	private static void turnAll(ViewGroup root, int depth) {
+		for (int i = 0; i < root.getChildCount(); i++) {
+			View c = root.getChildAt(i);
+			if (c.getTag() instanceof Turn) ((Turn) c.getTag()).turned();
+			else if (c instanceof ViewGroup && depth < 3) turnAll((ViewGroup) c, depth + 1); // an activity's own root under the content
+		}
 	}
 
 	final class Sheet implements Turn {
@@ -577,13 +596,15 @@ final class UiKit {
 			final String about = SheetHelp.of(icon, title);
 			aboutText = about;
 			aboutName = title;
-			if (about != null) {
+			// v3.030.06 (Viorel 30.12): the (?) of the title starts the window's tour when it has one (help), else the text; none: no (?)
+			{
 				HelpButton q = new HelpButton((android.app.Activity) a, dark);
 				question = q;
 				final String name = title;
 				q.setOnClickListener(new View.OnClickListener() {
 					public void onClick(View v) {
-						SheetHelp.show((android.app.Activity) a, dark, name, about);
+						if (help != null) help.run();
+						else if (aboutText != null) SheetHelp.show((android.app.Activity) a, dark, name, aboutText);
 					}
 				});
 				top.addView(q, new LinearLayout.LayoutParams(px(48), px(44)));
@@ -600,8 +621,52 @@ final class UiKit {
 			});
 		}
 
+		/**
+		 * v3.030.06 (Viorel 30.12): the (?) walks through the zones of the window, one step each (the zones are marked with
+		 * Tour.mark). A step whose zone is not on the screen now (an empty list, a hidden row) is left out.
+		 */
+		void tour(final List<Tour.Step> steps) {
+			help = new Runnable() {
+				public void run() {
+					List<Tour.Step> l = new java.util.ArrayList<Tour.Step>();
+					for (Tour.Step st : steps) {
+						View z = st.mark == null || st.mark.length() == 0 ? null : Tour.find(scrim, st.mark);
+						if (st.mark == null || st.mark.length() == 0 || (z != null && z.isShown())) l.add(st);
+					}
+					if (l.isEmpty()) {
+						if (aboutText != null) SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
+						return;
+					}
+					// v3.030.06: sideways on a phone the window narrows to the left column while the tour runs
+					Tour.makeRoom(root);
+					if (holder != null && Tour.besideW() > 0) holder.setLayoutParams(place());
+					tour = new Tour((android.app.Activity) a, scrim, dark, l, new Tour.Driver() {
+						public void prepare(Tour.Step st, Runnable ready) {
+							// v3.030.06: the floating buttons and the (?) do not cover the zone a step lights; only the step
+							// that explains Save shows them
+							floaters(st.mark);
+							lift(st.mark);
+							ready.run();
+						}
+
+						public android.graphics.RectF rect(Tour.Step st, float bottom) {
+							return null;
+						}
+
+						public void ended() {
+							floaters(null);
+							unlift();
+							giveRoom();
+						}
+					});
+					tour.start(0);
+				}
+			};
+		}
+
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
+			if (help == null && aboutText == null && question != null) head.removeView(question);
 			// v2.347: as many columns as the width holds, in the form's order
 			if (!one && content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(270) * Math.max(1f, ts * 0.85f)), px(14));
 			ScrollView sv = new ScrollView(a);
@@ -761,7 +826,7 @@ final class UiKit {
 		/** The window's width and place for the screen as it is now. */
 		private FrameLayout.LayoutParams place() {
 			android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
-			two = dm.widthPixels >= px(600);
+			two = dm.widthPixels >= px(600) && Tour.besideW() == 0; // narrowed beside a tour: Cancel and Save go down
 			// a phone on its side: less empty room, so more of the form shows
 			boolean low = dm.heightPixels < px(520);
 			if (full) {
@@ -769,6 +834,8 @@ final class UiKit {
 				((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 2 : 8);
 				arrange();
 				lift();
+				// v3.030.06: a phone sideways, a tour runs: the window keeps to the left column, the card has the right one
+				if (Tour.besideW() > 0) return new FrameLayout.LayoutParams(Tour.besideW(), ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
 				return new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 			}
 			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
@@ -776,6 +843,10 @@ final class UiKit {
 			arrange();
 			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 			sl.topMargin = low ? px(4) : two ? px(8) : px(40);
+			if (Tour.besideW() > 0) {
+				sl.width = Math.min(sl.width, Tour.besideW());
+				sl.gravity = Gravity.BOTTOM | Gravity.LEFT;
+			}
 			return sl;
 		}
 
@@ -851,8 +922,83 @@ final class UiKit {
 			});
 		}
 
+		/**
+		 * Upright on a phone the card takes the lower half: a tall zone is brought up so its top is at the top of the
+		 * window's scroll and the card does not hide the part that matters (v3.030.06).
+		 */
+		private void lift(String mark) {
+			if (mark == null || mark.length() == 0 || Tour.besideW() > 0 || a.getResources().getConfiguration().screenWidthDp >= 600) return;
+			View z = Tour.find(scrim, mark);
+			if (z == null || !z.isShown()) return;
+			android.widget.ScrollView sv = null;
+			for (android.view.ViewParent p = z.getParent(); p != null && sv == null; p = p.getParent()) if (p instanceof android.widget.ScrollView) sv = (android.widget.ScrollView) p;
+			if (sv == null) return;
+			// room under the content, so that even the last zone can come up under the title
+			final View child = sv.getChildAt(0);
+			if (child != null) {
+				if (lifted == null) {
+					lifted = child;
+					liftedPad = child.getPaddingBottom();
+				}
+				int want = liftedPad + a.getResources().getDisplayMetrics().heightPixels / 2;
+				if (child.getPaddingBottom() != want) child.setPadding(child.getPaddingLeft(), child.getPaddingTop(), child.getPaddingRight(), want);
+			}
+			final android.widget.ScrollView s2 = sv;
+			final View z2 = z;
+			Runnable go = new Runnable() {
+				public void run() {
+					int[] zl = new int[2], sl = new int[2];
+					z2.getLocationInWindow(zl);
+					s2.getLocationInWindow(sl);
+					s2.scrollTo(0, Math.max(0, s2.getScrollY() + (zl[1] - sl[1]) - px(8)));
+				}
+			};
+			s2.post(go);
+			s2.postDelayed(go, 80);
+		}
+
+		private View lifted;
+		private int liftedPad;
+
+		private void unlift() {
+			if (lifted != null) lifted.setPadding(lifted.getPaddingLeft(), lifted.getPaddingTop(), lifted.getPaddingRight(), liftedPad);
+			lifted = null;
+		}
+
+		/** What floats over the end of the window while a tour runs (a probe reads it): the buttons, the footer, the (?). */
+		final List<View> floating = new java.util.ArrayList<View>();
+
+		private boolean inside(View z, View parent) {
+			for (View v = z; v != null; v = v.getParent() instanceof View ? (View) v.getParent() : null) if (v == parent) return true;
+			return false;
+		}
+
+		/**
+		 * The buttons floating at the bottom, the footer and the (?) are hidden (keeping the room) while a step lights a zone,
+		 * except the one that holds the zone (MARK; null: the tour is over, all show).
+		 */
+		private void floaters(String mark) {
+			View z = mark == null || mark.length() == 0 ? null : Tour.find(scrim, mark);
+			floating.clear();
+			if (dock != null && bottom != null && bottom.getParent() == dock) floating.add(bottom);
+			if (dock != null && footer != null && footer.getParent() == dock) floating.add(footer);
+			if (about != null) floating.add(about);
+			Tour.floatsProbe = floating;
+			for (View f : floating) f.setVisibility(mark == null || (z != null && inside(z, f)) ? View.VISIBLE : View.INVISIBLE);
+		}
+
+		/** The tour is over: the window has its width again (v3.030.06). */
+		private void giveRoom() {
+			boolean was = Tour.besideW() > 0;
+			Tour.giveBack();
+			if (was && holder != null) holder.setLayoutParams(place());
+		}
+
 		void close() {
-			if (tour != null) tour.drop();
+			if (tour != null) {
+				tour.drop();
+				Tour.giveBack();
+			}
 			if (fit != null && scrim.getViewTreeObserver().isAlive()) scrim.getViewTreeObserver().removeOnGlobalLayoutListener(fit);
 			hideKeys(scrim);
 			root.removeView(scrim);
@@ -876,6 +1022,7 @@ final class UiKit {
 			// Viorel 30.12: matte also over a list: the Cancel pill is one solid colour (the veil laid on the page's)
 			cancel.setBackground(round(UiKit.solid(Glass.disc(dark), page), px(25), edge));
 			save = button(saveLabel, true);
+			Tour.mark(save, "save");
 			save.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					run.run();

@@ -3433,3 +3433,202 @@ The folder of the copies cannot be reached any more.	Kopiju mapei vairs nevar pi
 Choose the folder	Izvēlēties mapi
 Choose the folder of your copies, once: Import will show all of them.	Vienreiz izvēlieties savu kopiju mapi: imports tās parādīs visas.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Eksportēt uz Google Drive“ uzreiz atver Drive lietotni. Pirmajā „Saglabāt kopiju“ reizē lietotne vienreiz pajautā mapi; pēc tam „Importēt no kopijas“ parāda visas tajā esošās kopijas, jaunākās vispirms.
+Repeats your last irrigation with one tap and saves it.	Ar vienu pieskārienu atkārto tavu pēdējo laistīšanu un saglabā to.
+The day you watered. It is today unless you change it.	Diena, kad laistīji. Tā ir šodien, ja nemaini.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Cik iedevi, mm vai m³. 1 mm uz hektāru ir 10 m³ ūdens. Lai skaitītu m³, lietotnei vajag lauka platību.
+How you watered, for example “drip, 6 hours”.	Kā laistīji, piemēram, “pilienu laistīšana, 6 stundas”.
+The day you measured.	Diena, kad mērīji.
+What your own rain gauge showed, in mm.	Ko parādīja tavs lietusmērs, mm.
+The percent read with your own device.	Procents, nolasīts ar tavu paša ierīci.
+The low and the high of the day, in °C.	Dienas zemākā un augstākā temperatūra, °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Pieskaries tam, ko pamanīji: salna, krusa, apledojums vai stāvošs ūdens.
+The estimate for today	Šodienas novērtējums
+The rain and the low the app estimated for that day, to compare with what you measured.	Lietus un zemākā temperatūra, ko lietotne novērtēja šai dienai, lai salīdzinātu ar to, ko izmērīji.
+When you sprayed. It is now unless you change it.	Kad smidzināji. Tas ir tagad, ja nemaini.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Nosaukums uz pudeles vai maisa. Agrāk lietotie līdzekļi ir zem “Lietots:”, un tu tos izvēlies ar pieskārienu.
+It is on the label. It helps keep the record of treatments.	Tas ir uz etiķetes. Palīdz vest apstrāžu žurnālu.
+Fungicide, insecticide, herbicide or foliar.	Fungicīds, insekticīds, herbicīds vai lapu mēslojums.
+Write the amount and pick the unit: l/ha or kg/ha.	Ieraksti daudzumu un izvēlies vienību: l/ha vai kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Dienas, kam jāpaiet starp smidzināšanu un ražas novākšanu, no 0 līdz 365. Lietotne to atceras un brīdina tevi.
+The weather	Laiks
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Pasaka, vai bija piemērots laiks smidzināšanai: vējš un vai 12 stundu laikā lija lietus.
+The day of the note.	Piezīmes diena.
+What you write	Ko raksti
+Anything you saw or did that fits no other form.	Visu, ko redzēji vai darīji un kas neder citai formai.
+Estimated phase	Aptuvenais posms
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Lietotne novērtē posmu pēc dienām kopš sējas. Te redzi, ko tā domā.
+Another phase?	Cits posms?
+If you see something else in the field, pick the phase you saw.	Ja laukā redzi ko citu, izvēlies redzēto posmu.
+The day you saw it.	Diena, kad to redzēji.
+The day you harvested.	Diena, kad novāci ražu.
+Yield (optional)	Raža (neobligāti)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	t/ha vai kopā, kā ieraksti. Tā ietilpst sezonu salīdzinājumā.
+Moisture and losses	Mitrums un zudumi
+The grain moisture in % and the losses in kg/ha. Both optional.	Graudu mitrums % un zudumi kg/ha. Abi neobligāti.
+For example “crop lodged at the edge”.	Piemēram, “sējums nolīdzis malā”.
+The day you lost the crop.	Diena, kad zaudēji kultūru.
+The reason	Iemesls
+Pick it from the list. It is required.	Izvēlies to no saraksta. Tas ir obligāts.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	“Viss” vai “Daļa”. Daļai ieraksti procentu (1–100) un platību.
+A few words about what happened.	Daži vārdi par notikušo.
+Change the day of the record.	Maini ieraksta dienu.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Ieliek ierakstu vēsturē sadaļā “Dzēstie”, no kurienes pieskāriens to atgriež.
+Opens the list of the parcel's seasons and lets you compare two of them.	Atver lauka sezonu sarakstu un ļauj salīdzināt divas.
+The records	Ieraksti
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Viss darbs laukā, jaunākie vispirms. Pieskāriens ierakstam maina tā datumu vai vērtības vai to dzēš.
+Nothing yet	Vēl nekā
+Irrigations, treatments and notes appear here after you write them.	Laistīšanas, apstrādes un piezīmes šeit parādās pēc tam, kad tās ieraksti.
+Deleted	Dzēstie
+What you deleted is kept here for a while. A tap brings a record back.	Dzēstais šeit tiek glabāts kādu laiku. Pieskāriens atgriež ierakstu.
+Pick two seasons	Izvēlies divas sezonas
+Tap two seasons to tick them, then press Compare.	Pieskaries divām sezonām, lai tās atzīmētu, tad spied Salīdzināt.
+One box, one season	Viena kartīte, viena sezona
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Kultūra un šķirne, raža, sēja un novākšana ar dienu skaitu, apstrādes, laistīšana, lietus un augšanas grādi (GDD).
+It turns on when exactly two seasons are ticked.	Ieslēdzas, kad atzīmētas tieši divas sezonas.
+The second harvest	Otrā novākšana
+The comparison appears after the second harvest.	Salīdzinājums parādās pēc otrās novākšanas.
+The two seasons	Divas sezonas
+The two seasons face to face, each with its period and its number of days.	Divas sezonas vienu pret otru, katra ar savu periodu un dienu skaitu.
+The change between the seasons. Green is more, red is less.	Izmaiņas starp sezonām. Zaļš ir vairāk, sarkans ir mazāk.
+One bar for each season. The longest bar is the rainier season.	Viena josla katrai sezonai. Garākā josla ir lietainākā sezona.
+How warm the season was for the plant. Same kind of bars.	Cik silta sezona bija augam. Tādas pašas joslas.
+The water you gave. If it is the same in both seasons, one line says so.	Ūdens, ko iedevi. Ja abās sezonās tas ir vienāds, to pasaka viena rinda.
+How many treatments in each season. The same count shows in one line.	Cik apstrāžu katrā sezonā. Tas pats skaitlis redzams vienā rindā.
+The length of each season, from sowing to harvest.	Katras sezonas ilgums, no sējas līdz novākšanai.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Kopsavilkums, nākamās 72 stundas un dienas, Lejupielādēs. PDF ietver arī apstrāžu žurnālu.
+The same data as a table you can open in Excel.	Tie paši dati kā tabula, ko vari atvērt Excel.
+All the data of the parcel in one archive, as tables for Excel.	Visi lauka dati vienā arhīvā, kā tabulas Excel.
+The parcel	Lauks
+Pick the parcel you are writing about.	Izvēlies lauku, par kuru raksti.
+What you note	Ko atzīmē
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Septiņi veidi: smidzināšana, sēja, novākšana, laistīšana, mērījums, novērojums, piezīme. Pieskāriens atver pareizo formu.
+The product	Līdzeklis
+Pick one of the products you used before. The first one is written in the full form.	Izvēlies vienu no agrāk lietotajiem līdzekļiem. Pirmo raksta pilnajā formā.
+The dose	Deva
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Tā vajadzīga saglabāšanai: ieraksti daudzumu un vienību. “Kā pēdējo reizi” to aizpilda. Smidzina tagad, visā laukā.
+Another product	Cits līdzeklis
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Atver pilno formu: līdzeklis, aktīvā viela, veids, datums un karence pirms ražas novākšanas.
+The crop	Kultūra
+What you sow. The area and the day (today) are already filled in.	Ko sēj. Platība un diena (šodien) jau ir aizpildītas.
+Add details	Pievienot detaļas
+Density and rows, and the fertiliser, only if you want to write them.	Blīvums un rindas, kā arī mēslojums, tikai ja vēlies tos ierakstīt.
+Density and row	Blīvums un rinda
+The density and the distance between rows, in cm.	Blīvums un attālums starp rindām, cm.
+What you put and how many kg per hectare.	Ko iestrādāji un cik kg uz hektāru.
+Opens the full form if it is another crop or another day.	Atver pilno formu, ja tā ir cita kultūra vai cita diena.
+What you saw	Ko redzēji
+Weeds, diseases, pests or plants per m².	Nezāles, slimības, kaitēkļi vai augi uz m².
+Which one and how much	Kādi un cik
+The name, if you know it, and a level: little, some or much.	Nosaukums, ja zini, un līmenis: maz, nedaudz vai daudz.
+Counting plants	Augu skaitīšana
+When you counted, and the number of plants per m² (required).	Kad skaitīji un augu skaits uz m² (obligāti).
+A few words, if you want.	Daži vārdi, ja vēlies.
+The last copy	Pēdējā kopija
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Cik lauku tev ir un kad izveidota pēdējā kopija. “Kopijas vēl nav” nozīmē, ka tu neesi neviena izveidojis.
+All the parcels or only some of them.	Visi lauki vai tikai daži.
+A copy on this phone. The next time the window opens where you saved it.	Kopija šajā tālrunī. Nākamreiz logs atveras tur, kur saglabāji.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Atver lietotni Google Drive: izvēlies vai izveido mapi, tad pieskaries Saglabāt.
+Sends the copy to someone, by the apps of your phone.	Nosūta kopiju kādam ar tava tālruņa lietotnēm.
+Automatic copy	Automātiskā kopija
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Izslēgta, ik pēc 14 dienām, katru mēnesi vai ik pēc 2 mēnešiem. Lietotne glabā pēdējās 4 sevī; tās pazūd, ja noņem lietotni. Izmēģinājuma lauku tajās nav.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Atgriež kopiju. Tu izvēlies: Pievienot saglabā to, kas tev ir, Aizstāt izdara kā kopijā.
+Towns and settings	Vietas un iestatījumi
+The other export: your towns, favourites and settings too.	Otra eksportēšana: arī tavas vietas, izlase un iestatījumi.
+Choose the parcels	Izvēlies laukus
+Tick what goes into the copy.	Atzīmē, kas iekļaujams kopijā.
+Your choice shows on the “Data selection” button.	Tava izvēle redzama pogā “Datu izvēle”.
+The ones the app made by itself.	Tās, ko lietotne izveidoja pati.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Tās, ko saglabāji izvēlētajā mapē, ar datumu. Pieskaries vienai, lai importētu.
+“Choose a file” opens where you saved the last copy.	“Izvēlēties failu” atveras tur, kur saglabāji pēdējo kopiju.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Slīpums un zemākās vietas pēc apvidus reljefa; darbojas bez interneta. Atver logu Reljefs.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Veids, tekstūra un dziļums: tos raksti tu (augsnes kartes lietotnē nav).
+Whether water stands on the parcel and whether you irrigate.	Vai laukā stāv ūdens un vai tu laisti.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humuss, fosfors un kālijs, tikai tas, ko saka tava analīze. Nekas nav obligāts.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha kultūrai laukā. Palīdz novērtēt ražu.
+Crops of past years	Iepriekšējo gadu kultūras
+The year, the crop and the yield; “Add a year” puts one more.	Gads, kultūra un raža; “Pievienot gadu” pievieno vēl vienu.
+What it shows	Ko rāda
+The area of the lower place and the note that water may stand there, estimated from the relief.	Zemākās vietas platību un piezīmi, ka tur var stāvēt ūdens, novērtētu pēc reljefa.
+Stands here / does not	Stāv šeit / nē
+You say it. It is saved in the parcel data.	Tu pasaki. Tas tiek saglabāts lauka datos.
+The trial day	Izmēģinājuma diena
+The day the example parcels “live” in. Tap to change it.	Diena, kurā “dzīvo” paraugu lauki. Pieskaries, lai mainītu.
+Ready-made days	Gatavas dienas
+Autumn sowing, spring or harvest: the next such day.	Rudens sēja, pavasaris vai novākšana: nākamā šāda diena.
+What is written	Ko raksta
+Only what Fermier 3.0 does with the examples.	Tikai to, ko Fermier 3.0 dara ar piemēriem.
+Saves the log on the phone, to send and read.	Saglabā žurnālu tālrunī, lai nosūtītu un lasītu.
+Empties the trial log.	Iztukšo izmēģinājuma žurnālu.
+Towns and parcels	Vietas un lauki
+Your towns and favourites, the lists of towns and the parcels with their copies.	Tavas vietas un izlase, vietu saraksti un lauki ar to kopijām.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Paziņojumi, atjaunināšanas režīms, logrīki un pārējais, ko lietotne dara pati.
+Temperature unit, the clock, the language, the theme and the icons.	Temperatūras vienība, pulkstenis, valoda, motīvs un ikonas.
+Shows while the examples are on: the example parcels and the trial day.	Redzams, kamēr piemēri ir ieslēgti: paraugu lauki un izmēģinājuma diena.
+Hidden mode	Slēptais režīms
+Settings for tests, kept apart.	Iestatījumi testiem, glabāti atsevišķi.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Lauksaimnieka režīms, atļaujas, žurnāls, atjaunināšana, lietotnes kopīgošana, Palīdzība un Par lietotni.
+Reads the lists on GitHub at once and tells you what changed.	Uzreiz nolasa sarakstus GitHub un pasaka, kas mainījies.
+Downloads a country's list before a trip, so you have it without internet.	Lejupielādē valsts sarakstu pirms ceļojuma, lai tas būtu bez interneta.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Valstis, kuru saraksti ir tālrunī, ar izmēru. Miskaste dzēš sarakstu; tavas vietas paliek.
+Automatic download	Automātiskā lejupielāde
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Slēdzis aptur sarakstu lejupielādi, ierodoties citā valstī. Saraksts tiek dzēsts pēc 60 dienām bez lietošanas.
+Size and errors	Izmērs un kļūdas
+What the app did in the last 30 days, with its size. Errors stay longer.	Ko lietotne darīja pēdējās 30 dienās, ar tā izmēru. Kļūdas tiek glabātas ilgāk.
+The log	Žurnāls
+The lines, newest first. A long tap copies a line.	Rindas, jaunākās vispirms. Ilgs pieskāriens nokopē rindu.
+Send and Save	Sūtīt un saglabāt
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Nosūti žurnālu kādam vai saglabā tālrunī. Saglabāt atveras tur, kur saglabāji pēdējo reizi.
+The share	Daļa
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Lauka daļa, ko aizņem šis gabals. Tukšs: aprēķina no līnijām.
+The north-south position of the point.	Punkta atrašanās vieta ziemeļi–dienvidi.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Atrašanās vieta austrumi–rietumi. Punkts tiek novietots lauka malā, tuvāk šīm koordinātām.
+The number of parts	Daļu skaits
+From 2 up to the maximum shown.	No 2 līdz parādītajam maksimumam.
+The crop of the part	Daļas kultūra
+Tap the crop. “None” (for the next crop) leaves the part free.	Pieskaries kultūrai. “Neviena” (nākamajai kultūrai) atstāj daļu brīvu.
+Update the list	Atjaunināt sarakstu
+The round arrow downloads the list again. Under it you see when it was last updated.	Apaļā bultiņa atkal lejupielādē sarakstu. Zem tās redzi, kad tas pēdējoreiz atjaunināts.
+The earthquakes	Zemestrīces
+The recent earthquakes: Romania first, then Europe and Turkey.	Nesenās zemestrīces: vispirms Rumānija, tad Eiropa un Turcija.
+What it changes	Ko maina
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Atjaunināšanai no lietotnes vajadzīga atļauja instalēt lietotnes. Play Protect par to brīdina.
+Turn it on	Ieslēgt
+Turns the mode on. Cancel leaves the update in the browser.	Ieslēdz režīmu. Atcelt atstāj atjauninājumu pārlūkā.
+The sources	Avoti
+The data, maps, icons, font and methods the app uses, with their licences.	Dati, kartes, ikonas, fonts un metodes, ko lietotne izmanto, ar to licencēm.
+The deleted parcels	Dzēstie lauki
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Tie šeit paliek 15 dienas, ar dzēšanas datumu. Pēc tam pazūd uz visiem laikiem.
+The irrigation goes into the history and into the water balance.	Laistīšana nonāk vēsturē un ūdens bilancē.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Vajadzīga vismaz viena vērtība. Tavas aizstāj šīs dienas novērtējumu statistikā.
+The treatment goes into the history and into the record of treatments.	Apstrāde nonāk vēsturē un apstrāžu žurnālā.
+Without text there is nothing to save.	Bez teksta nav ko saglabāt.
+The phase you saw shows with a blue dot; the next estimates start from it.	Redzētais posms tiek parādīts ar zilu punktu; nākamie novērtējumi sākas no tā.
+The crop goes into the parcel's history and the field rests until the next crop.	Kultūra nonāk lauka vēsturē, un lauks atpūšas līdz nākamajai kultūrai.
+The loss goes into the parcel's history.	Zudums nonāk lauka vēsturē.
+The record keeps its values and takes the new date.	Ieraksts saglabā savas vērtības un iegūst jauno datumu.
+You see “Sprayed: noted in the journal” and can undo it at once.	Redzi “Apsmidzināts: ierakstīts dienasgrāmatā” un vari uzreiz atsaukt.
+The sowing goes into the journal.	Sēja nonāk dienasgrāmatā.
+The observation goes into the journal.	Novērojums nonāk dienasgrāmatā.
+Nothing is required: it saves what you wrote.	Nekas nav obligāts: saglabā to, ko uzrakstīji.
+The examples start as if it were that day.	Piemēri sākas tā, it kā būtu tā diena.
+The share is kept and the page is drawn again.	Daļa tiek saglabāta, un lapa tiek pārzīmēta.
+The point moves and the lines are drawn again.	Punkts pārvietojas, un līnijas tiek pārzīmētas.
+The parcel is split in that many equal parts, which you can move.	Lauks tiek sadalīts tik vienādās daļās, ko vari pārvietot.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ja produktu jau esi lietojis, iepriekšējā deva ir jau ierakstīta. Citādi ieraksti daudzumu un vienību. Tā ir obligāta saglabāšanai. Smidzina tagad, visu lauku.
+Maximum temperature	Maksimālā temperatūra
+Minimum temperature	Minimālā temperatūra
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Lietotne novērtē fāzi pēc kopš sējas uzkrātā siltuma. Šeit redzi, ko tā domā.
+The high of the day, in °C.	Dienas augstākā, °C.
+The low of the day, in °C.	Dienas zemākā, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Raža, reizināta ar apakšlauka platību. To tikai parāda, tu to nerakstī.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Raksti t/ha; kopsumma tiek aprēķināta pati. Tā iet sezonu salīdzinājumā.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Viss” vai “Daļa”. Daļai ieraksti zaudēto procentu (1–100); skartā platība tiek aprēķināta.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Nosaukums no pudeles vai maisa. Agrāk lietotie produkti ir zem „Lietoti iepriekš:“, un tos izvēlies ar pieskārienu.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Pasaka, vai bija piemērots laiks smidzināšanai, pēc vēja, ΔT un nākamo 12 stundu lietus.
+The lines, newest first. A long tap selects text, which you can copy.	Rindas, jaunākās pirmās. Ilgs pieskāriens atlasa tekstu, ko vari kopēt.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nesenās zemestrīces: vispirms pēdējās 7 dienas parādītās vietas valstī, tad pēdējās 48 stundas Eiropā un Turcijā.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Līdz trim agrāk lietotiem produktiem: pieskaries vienam. Pirmo reizi produktu ieraksti pilnajā veidlapā.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Redzams tikai, kamēr ieslēgts testa režīms (ASV). Izslēgts: lietotne atgriežas Eiropā un kartīte pazūd.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Zemās vietas platība, tās slīpums un kurp tā krītas, un piezīme, ka tur var stāvēt ūdens, novērtēts pēc reljefa.
+The name, if you know it, and a level: little, medium or a lot.	Nosaukums, ja zini, un līmenis: maz, vidēji vai daudz.

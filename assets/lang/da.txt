@@ -3433,3 +3433,202 @@ The folder of the copies cannot be reached any more.	Mappen med kopierne kan ikk
 Choose the folder	Vælg mappen
 Choose the folder of your copies, once: Import will show all of them.	Vælg mappen med dine kopier én gang: Import viser dem alle.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Eksportér til Google Drev“ åbner Drev-appen med det samme. Ved din første „Gem en kopi“ spørger appen én gang om mappen; derefter viser „Importér fra en kopi“ alle kopier i den, de nyeste først.
+Repeats your last irrigation with one tap and saves it.	Gentager din sidste vanding med ét tryk og gemmer den.
+The day you watered. It is today unless you change it.	Dagen, du vandede. Det er i dag, medmindre du ændrer det.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Hvor meget du gav, i mm eller m³. 1 mm på en hektar er 10 m³ vand. Til m³ skal appen bruge parcellens areal.
+How you watered, for example “drip, 6 hours”.	Hvordan du vandede, for eksempel „dryp, 6 timer“.
+The day you measured.	Dagen, du målte.
+What your own rain gauge showed, in mm.	Hvad din egen regnmåler viste, i mm.
+The percent read with your own device.	Procenten aflæst med dit eget instrument.
+The low and the high of the day, in °C.	Dagens minimum og maksimum, i °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Tryk på det, du lagde mærke til: frost, hagl, isslag eller stående vand.
+The estimate for today	Skønnet for i dag
+The rain and the low the app estimated for that day, to compare with what you measured.	Regnen og minimum, som appen skønnede for den dag, til at sammenligne med det, du målte.
+When you sprayed. It is now unless you change it.	Hvornår du sprøjtede. Det er nu, medmindre du ændrer det.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Navnet på flasken eller sækken. Tidligere brugte midler står under „Brugt:“, og du vælger dem med et tryk.
+It is on the label. It helps keep the record of treatments.	Det står på etiketten. Det hjælper med at føre registret over behandlinger.
+Fungicide, insecticide, herbicide or foliar.	Svampemiddel, insektmiddel, ukrudtsmiddel eller bladgødning.
+Write the amount and pick the unit: l/ha or kg/ha.	Skriv mængden og vælg enheden: l/ha eller kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	De dage, der skal gå mellem sprøjtning og høst, fra 0 til 365. Appen husker det og advarer dig.
+The weather	Vejret
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Siger, om det var et godt tidspunkt at sprøjte: vinden og om det regnede inden for 12 timer.
+The day of the note.	Dagen for noten.
+What you write	Hvad du skriver
+Anything you saw or did that fits no other form.	Alt, du så eller gjorde, som ikke passer i en anden formular.
+Estimated phase	Anslået fase
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Appen anslår fasen ud fra dagene siden såning. Her ser du, hvad den mener.
+Another phase?	En anden fase?
+If you see something else in the field, pick the phase you saw.	Hvis du ser noget andet på marken, så vælg den fase, du så.
+The day you saw it.	Dagen, du så det.
+The day you harvested.	Dagen, du høstede.
+Yield (optional)	Udbytte (valgfrit)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	I t/ha eller samlet, som du skriver det. Det indgår i sammenligningen af sæsoner.
+Moisture and losses	Fugt og tab
+The grain moisture in % and the losses in kg/ha. Both optional.	Kornets fugt i % og tabene i kg/ha. Begge valgfri.
+For example “crop lodged at the edge”.	For eksempel „afgrøden lagt ned i kanten“.
+The day you lost the crop.	Dagen, du mistede afgrøden.
+The reason	Årsagen
+Pick it from the list. It is required.	Vælg den fra listen. Den er påkrævet.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Alt“ eller „En del“. For en del skriver du procenten (1–100) og arealet.
+A few words about what happened.	Et par ord om, hvad der skete.
+Change the day of the record.	Ændr dagen for registreringen.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Lægger registreringen i „Slettede“ i historikken, hvor et tryk henter den tilbage.
+Opens the list of the parcel's seasons and lets you compare two of them.	Åbner listen over parcellens sæsoner og lader dig sammenligne to af dem.
+The records	Registreringerne
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Alt arbejdet på parcellen, de nyeste først. Et tryk på en registrering ændrer dens dato eller værdier eller sletter den.
+Nothing yet	Intet endnu
+Irrigations, treatments and notes appear here after you write them.	Vandinger, behandlinger og noter vises her, når du har skrevet dem.
+Deleted	Slettede
+What you deleted is kept here for a while. A tap brings a record back.	Det, du har slettet, gemmes her et stykke tid. Et tryk henter en registrering tilbage.
+Pick two seasons	Vælg to sæsoner
+Tap two seasons to tick them, then press Compare.	Tryk på to sæsoner for at afkrydse dem, og tryk så på Sammenlign.
+One box, one season	Én boks, én sæson
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Afgrøden og sorten, udbyttet, såning og høst med antal dage, behandlingerne, vandingen, regnen og vækstgraderne (GDD).
+It turns on when exactly two seasons are ticked.	Den aktiveres, når præcis to sæsoner er afkrydset.
+The second harvest	Den anden høst
+The comparison appears after the second harvest.	Sammenligningen vises efter den anden høst.
+The two seasons	De to sæsoner
+The two seasons face to face, each with its period and its number of days.	De to sæsoner ansigt til ansigt, hver med sin periode og sit antal dage.
+The change between the seasons. Green is more, red is less.	Ændringen mellem sæsonerne. Grøn er mere, rød er mindre.
+One bar for each season. The longest bar is the rainier season.	Én søjle for hver sæson. Den længste søjle er den mest regnfulde sæson.
+How warm the season was for the plant. Same kind of bars.	Hvor varm sæsonen var for planten. Samme slags søjler.
+The water you gave. If it is the same in both seasons, one line says so.	Det vand, du gav. Hvis det er det samme i begge sæsoner, siger én linje det.
+How many treatments in each season. The same count shows in one line.	Hvor mange behandlinger i hver sæson. Det samme antal vises i én linje.
+The length of each season, from sowing to harvest.	Længden af hver sæson, fra såning til høst.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Opsummeringen, de næste 72 timer og dagene, i Downloads. PDF'en indeholder også registret over behandlinger.
+The same data as a table you can open in Excel.	De samme data som en tabel, du kan åbne i Excel.
+All the data of the parcel in one archive, as tables for Excel.	Alle parcellens data i ét arkiv, som tabeller til Excel.
+The parcel	Parcellen
+Pick the parcel you are writing about.	Vælg den parcel, du skriver om.
+What you note	Hvad du noterer
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Syv slags: sprøjtet, sået, høstet, vanding, måling, observation, note. Et tryk åbner den rigtige formular.
+The product	Midlet
+Pick one of the products you used before. The first one is written in the full form.	Vælg et af de midler, du har brugt før. Det første skrives i den fulde formular.
+The dose	Dosis
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Den skal bruges for at gemme: skriv mængden og enheden. „Som sidst“ udfylder den. Der sprøjtes nu, på hele parcellen.
+Another product	Et andet middel
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Åbner den fulde formular: middel, aktivstof, type, dato og tilbageholdelsestid før høst.
+The crop	Afgrøden
+What you sow. The area and the day (today) are already filled in.	Hvad du sår. Arealet og dagen (i dag) er allerede udfyldt.
+Add details	Tilføj detaljer
+Density and rows, and the fertiliser, only if you want to write them.	Tæthed og rækker samt gødning, kun hvis du vil skrive dem.
+Density and row	Tæthed og række
+The density and the distance between rows, in cm.	Tætheden og afstanden mellem rækkerne, i cm.
+What you put and how many kg per hectare.	Hvad du kom på, og hvor mange kg pr. hektar.
+Opens the full form if it is another crop or another day.	Åbner den fulde formular, hvis det er en anden afgrøde eller en anden dag.
+What you saw	Hvad du så
+Weeds, diseases, pests or plants per m².	Ukrudt, sygdomme, skadedyr eller planter pr. m².
+Which one and how much	Hvilken og hvor meget
+The name, if you know it, and a level: little, some or much.	Navnet, hvis du kender det, og et niveau: lidt, noget eller meget.
+Counting plants	Optælling af planter
+When you counted, and the number of plants per m² (required).	Hvornår du talte, og antal planter pr. m² (påkrævet).
+A few words, if you want.	Et par ord, hvis du vil.
+The last copy	Den sidste kopi
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Hvor mange parceller du har, og hvornår den sidste kopi blev lavet. „Ingen kopi endnu“ betyder, at du ikke har lavet nogen.
+All the parcels or only some of them.	Alle parceller eller kun nogle af dem.
+A copy on this phone. The next time the window opens where you saved it.	En kopi på denne telefon. Næste gang åbner vinduet, hvor du gemte.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Åbner Google Drive-appen: vælg eller opret mappen, og tryk så på Gem.
+Sends the copy to someone, by the apps of your phone.	Sender kopien til nogen, via din telefons apps.
+Automatic copy	Automatisk kopi
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Fra, hver 14. dag, månedligt eller hver 2. måned. Appen beholder de sidste 4 i sig selv; de går tabt, hvis du fjerner appen. Prøveparcellerne er ikke med.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Henter en kopi tilbage. Du vælger: Tilføj beholder det, du har, Erstat gør det som i kopien.
+Towns and settings	Steder og indstillinger
+The other export: your towns, favourites and settings too.	Den anden eksport: også dine steder, favoritter og indstillinger.
+Choose the parcels	Vælg parcellerne
+Tick what goes into the copy.	Sæt kryds ved det, der kommer med i kopien.
+Your choice shows on the “Data selection” button.	Dit valg vises på knappen „Datavalg“.
+The ones the app made by itself.	Dem, appen selv har lavet.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Dem, du har gemt, i den valgte mappe, med datoen. Tryk på en for at importere den.
+“Choose a file” opens where you saved the last copy.	„Vælg en fil“ åbner, hvor du gemte den sidste kopi.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Hældningen og de lavere steder, ud fra områdets relief; det virker uden internet. Åbner vinduet Terræn.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Typen, teksturen og dybden: du skriver dem (jordkortet er ikke i appen).
+Whether water stands on the parcel and whether you irrigate.	Om der står vand på parcellen, og om du vander.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, fosfor og kalium, kun det, din analyse siger. Intet er påkrævet.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha for afgrøden på parcellen. Det hjælper med at anslå høsten.
+Crops of past years	Afgrøder fra tidligere år
+The year, the crop and the yield; “Add a year” puts one more.	Året, afgrøden og udbyttet; „Tilføj et år“ sætter et til.
+What it shows	Hvad det viser
+The area of the lower place and the note that water may stand there, estimated from the relief.	Arealet af det lavere sted og noten om, at der kan stå vand, anslået ud fra reliefet.
+Stands here / does not	Står her / ikke
+You say it. It is saved in the parcel data.	Du siger det. Det gemmes i parcellens data.
+The trial day	Prøvedagen
+The day the example parcels “live” in. Tap to change it.	Dagen, eksempelparcellerne „lever“ i. Tryk for at ændre den.
+Ready-made days	Færdige dage
+Autumn sowing, spring or harvest: the next such day.	Efterårssåning, forår eller høst: den næste sådan dag.
+What is written	Hvad der skrives
+Only what Fermier 3.0 does with the examples.	Kun det, Fermier 3.0 gør med eksemplerne.
+Saves the log on the phone, to send and read.	Gemmer loggen på telefonen, så du kan sende og læse den.
+Empties the trial log.	Tømmer prøveloggen.
+Towns and parcels	Steder og parceller
+Your towns and favourites, the lists of towns and the parcels with their copies.	Dine steder og favoritter, listerne over steder og parcellerne med deres kopier.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Notifikationer, opdateringstilstanden, widgets og det andet, appen gør af sig selv.
+Temperature unit, the clock, the language, the theme and the icons.	Temperaturenhed, uret, sproget, temaet og ikonerne.
+Shows while the examples are on: the example parcels and the trial day.	Vises, mens eksemplerne er slået til: eksempelparcellerne og prøvedagen.
+Hidden mode	Skjult tilstand
+Settings for tests, kept apart.	Indstillinger til test, holdt for sig.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Landmandstilstand, tilladelser, loggen, opdateringen, deling af appen, Hjælp og Om.
+Reads the lists on GitHub at once and tells you what changed.	Læser straks listerne på GitHub og fortæller dig, hvad der er ændret.
+Downloads a country's list before a trip, so you have it without internet.	Henter et lands liste før en rejse, så du har den uden internet.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	De lande, hvis lister ligger på telefonen, med størrelsen. Skraldespanden sletter en liste; dine egne steder bliver.
+Automatic download	Automatisk download
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Kontakten stopper download af lister ved ankomst til et andet land. En liste slettes efter 60 dage uden brug.
+Size and errors	Størrelse og fejl
+What the app did in the last 30 days, with its size. Errors stay longer.	Hvad appen har gjort de sidste 30 dage, med dens størrelse. Fejl bliver længere.
+The log	Loggen
+The lines, newest first. A long tap copies a line.	Linjerne, de nyeste først. Et langt tryk kopierer en linje.
+Send and Save	Send og gem
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Send loggen til nogen eller gem den på telefonen. Gem åbner, hvor du gemte sidst.
+The share	Andelen
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Den del af parcellen, dette stykke fylder. Tom: den beregnes ud fra linjerne.
+The north-south position of the point.	Punktets nord–syd-position.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Øst–vest-positionen. Punktet sættes på parcellens kant, nærmest disse koordinater.
+The number of parts	Antal dele
+From 2 up to the maximum shown.	Fra 2 op til det viste maksimum.
+The crop of the part	Delens afgrøde
+Tap the crop. “None” (for the next crop) leaves the part free.	Tryk på afgrøden. „Ingen“ (til næste afgrøde) lader delen stå fri.
+Update the list	Opdater listen
+The round arrow downloads the list again. Under it you see when it was last updated.	Den runde pil henter listen igen. Under den ser du, hvornår den sidst blev opdateret.
+The earthquakes	Jordskælvene
+The recent earthquakes: Romania first, then Europe and Turkey.	De seneste jordskælv: først Rumænien, så Europa og Tyrkiet.
+What it changes	Hvad det ændrer
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Opdatering fra appen kræver tilladelse til at installere apps. Play Protect advarer om det.
+Turn it on	Slå til
+Turns the mode on. Cancel leaves the update in the browser.	Slår tilstanden til. Annuller lader opdateringen ske i browseren.
+The sources	Kilderne
+The data, maps, icons, font and methods the app uses, with their licences.	Data, kort, ikoner, skrifttype og metoder, appen bruger, med deres licenser.
+The deleted parcels	De slettede parceller
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	De bliver her i 15 dage, med datoen for sletningen. Derefter er de væk for altid.
+The irrigation goes into the history and into the water balance.	Vandingen kommer i historikken og i vandbalancen.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Mindst én værdi er nødvendig. Dine erstatter dagens skøn i statistikken.
+The treatment goes into the history and into the record of treatments.	Behandlingen kommer i historikken og i registret over behandlinger.
+Without text there is nothing to save.	Uden tekst er der intet at gemme.
+The phase you saw shows with a blue dot; the next estimates start from it.	Den fase, du så, vises med en blå prik; de næste skøn starter fra den.
+The crop goes into the parcel's history and the field rests until the next crop.	Afgrøden kommer i parcellens historik, og marken hviler til næste afgrøde.
+The loss goes into the parcel's history.	Tabet kommer i parcellens historik.
+The record keeps its values and takes the new date.	Registreringen beholder sine værdier og får den nye dato.
+You see “Sprayed: noted in the journal” and can undo it at once.	Du ser „Sprøjtet: noteret i dagbogen“ og kan fortryde det med det samme.
+The sowing goes into the journal.	Såningen kommer i dagbogen.
+The observation goes into the journal.	Observationen kommer i dagbogen.
+Nothing is required: it saves what you wrote.	Intet er påkrævet: det gemmer det, du skrev.
+The examples start as if it were that day.	Eksemplerne starter, som om det var den dag.
+The share is kept and the page is drawn again.	Andelen bevares, og siden tegnes igen.
+The point moves and the lines are drawn again.	Punktet flyttes, og linjerne tegnes igen.
+The parcel is split in that many equal parts, which you can move.	Parcellen deles i så mange lige store dele, som du kan flytte.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Hvis du har brugt midlet før, er dosen fra sidste gang allerede udfyldt. Ellers skriver du mængden og enheden. Den er påkrævet for at gemme. Der sprøjtes nu, på hele marken.
+Maximum temperature	Maksimumtemperatur
+Minimum temperature	Minimumtemperatur
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Appen anslår fasen ud fra varmen samlet siden såning. Her ser du, hvad den mener.
+The high of the day, in °C.	Dagens højeste, i °C.
+The low of the day, in °C.	Dagens laveste, i °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Udbyttet gange delmarkens areal. Det vises kun, du skriver det ikke.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Du skriver det i t/ha; totalen beregnes selv. Den indgår i sammenligningen af sæsoner.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	»Alt« eller »En del«. For en del skriver du den tabte procent (1–100); det berørte areal beregnes.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Navnet fra flasken eller sækken. Midler brugt før står under „Brugt før:“, og du vælger dem med et tryk.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Siger om det var et godt tidspunkt at sprøjte, ud fra vinden, ΔT og regnen de næste 12 timer.
+The lines, newest first. A long tap selects text, which you can copy.	Linjerne, de nyeste først. Et langt tryk vælger tekst, som du kan kopiere.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	De seneste jordskælv: først de sidste 7 dage i den viste bys land, så de sidste 48 timer i Europa og Tyrkiet.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Op til tre midler brugt før: tryk på ét. Første gang skriver du midlet i den fulde formular.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Vises kun mens testtilstanden (USA) er slået til. Fra: appen vender tilbage til Europa, og kortet forsvinder.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Det lave steds areal, dets hældning og hvor det falder, og noten om at der kan stå vand, anslået ud fra terrænet.
+The name, if you know it, and a level: little, medium or a lot.	Navnet, hvis du kender det, og et niveau: lidt, middel eller meget.

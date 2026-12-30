@@ -3367,3 +3367,202 @@ The folder of the copies cannot be reached any more.	Kopyaların klasörüne art
 Choose the folder	Klasörü seçin
 Choose the folder of your copies, once: Import will show all of them.	Kopyalarınızın klasörünü bir kez seçin: İçe aktarma hepsini gösterir.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	“Google Drive’a aktar” doğrudan Drive uygulamasını açar. İlk “Kopya kaydet” işleminizde uygulama klasörü bir kez sorar; ardından “Kopyadan içe aktar” içindeki tüm kopyaları, en yenisi önce olmak üzere listeler.
+Repeats your last irrigation with one tap and saves it.	Son sulamanı tek dokunuşla tekrarlar ve kaydeder.
+The day you watered. It is today unless you change it.	Sulama yaptığın gün. Değiştirmezsen bugündür.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Ne kadar verdin, mm veya m³ olarak. Bir hektarda 1 mm, 10 m³ sudur. m³ için uygulamanın parselin alanına ihtiyacı var.
+How you watered, for example “drip, 6 hours”.	Nasıl suladın, örneğin “damla, 6 saat”.
+The day you measured.	Ölçüm yaptığın gün.
+What your own rain gauge showed, in mm.	Kendi yağmur ölçerinin gösterdiği, mm olarak.
+The percent read with your own device.	Kendi cihazınla okuduğun yüzde.
+The low and the high of the day, in °C.	Günün en düşük ve en yüksek sıcaklığı, °C olarak.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Fark ettiğine dokun: don, dolu, buzlanma veya durgun su.
+The estimate for today	Bugünün tahmini
+The rain and the low the app estimated for that day, to compare with what you measured.	Uygulamanın o gün için tahmin ettiği yağmur ve en düşük sıcaklık; ölçtüğünle karşılaştırmak için.
+When you sprayed. It is now unless you change it.	İlaçlama yaptığın zaman. Değiştirmezsen şimdidir.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Şişenin veya çuvalın üzerindeki ad. Daha önce kullanılan ürünler “Kullanılan:” altındadır ve dokunarak seçersin.
+It is on the label. It helps keep the record of treatments.	Etikette yazar. İlaçlama kaydını tutmaya yardım eder.
+Fungicide, insecticide, herbicide or foliar.	Fungisit, insektisit, herbisit veya yapraktan gübre.
+Write the amount and pick the unit: l/ha or kg/ha.	Miktarı yaz ve birimi seç: l/ha veya kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	İlaçlama ile hasat arasında geçmesi gereken günler, 0 ile 365 arası. Uygulama bunu hatırlar ve seni uyarır.
+The weather	Hava durumu
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	İlaçlama için uygun bir zaman olup olmadığını söyler: rüzgâr ve 12 saat içinde yağmur yağıp yağmadığı.
+The day of the note.	Notun günü.
+What you write	Ne yazarsın
+Anything you saw or did that fits no other form.	Gördüğün veya yaptığın ve başka bir forma uymayan her şey.
+Estimated phase	Tahmini evre
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Uygulama evreyi ekimden bu yana geçen günlere göre tahmin eder. Burada ne düşündüğünü görürsün.
+Another phase?	Başka bir evre mi?
+If you see something else in the field, pick the phase you saw.	Tarlada başka bir şey görürsen gördüğün evreyi seç.
+The day you saw it.	Gördüğün gün.
+The day you harvested.	Hasat ettiğin gün.
+Yield (optional)	Verim (isteğe bağlı)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	t/ha olarak veya toplam, yazdığın gibi. Sezon karşılaştırmasına girer.
+Moisture and losses	Nem ve kayıplar
+The grain moisture in % and the losses in kg/ha. Both optional.	Tanenin nemi % olarak ve kayıplar kg/ha olarak. İkisi de isteğe bağlı.
+For example “crop lodged at the edge”.	Örneğin “ürün kenarda yattı”.
+The day you lost the crop.	Ürünü kaybettiğin gün.
+The reason	Neden
+Pick it from the list. It is required.	Listeden seç. Zorunludur.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	“Hepsi” veya “Bir kısmı”. Bir kısım için yüzdeyi (1–100) ve alanı yazarsın.
+A few words about what happened.	Ne olduğu hakkında birkaç kelime.
+Change the day of the record.	Kaydın gününü değiştir.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Kaydı geçmişte “Silinenler”e koyar, oradan bir dokunuşla geri getirilir.
+Opens the list of the parcel's seasons and lets you compare two of them.	Parselin sezon listesini açar ve ikisini karşılaştırmanı sağlar.
+The records	Kayıtlar
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Parseldeki tüm iş, en yenisi önce. Bir kayda dokunmak tarihini veya değerlerini değiştirir ya da siler.
+Nothing yet	Henüz yok
+Irrigations, treatments and notes appear here after you write them.	Sulamalar, ilaçlamalar ve notlar yazdıktan sonra burada görünür.
+Deleted	Silinenler
+What you deleted is kept here for a while. A tap brings a record back.	Sildiklerin burada bir süre saklanır. Dokunmak kaydı geri getirir.
+Pick two seasons	İki sezon seç
+Tap two seasons to tick them, then press Compare.	İşaretlemek için iki sezona dokun, sonra Karşılaştır’a bas.
+One box, one season	Bir kutu, bir sezon
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Ürün ve çeşit, verim, ekim ve hasat gün sayısıyla, ilaçlamalar, sulama, yağmur ve büyüme dereceleri (GDD).
+It turns on when exactly two seasons are ticked.	Tam iki sezon işaretlenince açılır.
+The second harvest	İkinci hasat
+The comparison appears after the second harvest.	Karşılaştırma ikinci hasattan sonra görünür.
+The two seasons	İki sezon
+The two seasons face to face, each with its period and its number of days.	İki sezon karşı karşıya, her biri kendi dönemi ve gün sayısıyla.
+The change between the seasons. Green is more, red is less.	Sezonlar arasındaki değişim. Yeşil daha fazla, kırmızı daha az.
+One bar for each season. The longest bar is the rainier season.	Her sezon için bir çubuk. En uzun çubuk, daha yağışlı sezondur.
+How warm the season was for the plant. Same kind of bars.	Sezonun bitki için ne kadar sıcak olduğu. Aynı çubuklar.
+The water you gave. If it is the same in both seasons, one line says so.	Verdiğin su. İki sezonda aynıysa tek bir satır bunu söyler.
+How many treatments in each season. The same count shows in one line.	Her sezonda kaç ilaçlama. Aynı sayı tek satırda gösterilir.
+The length of each season, from sowing to harvest.	Her sezonun süresi, ekimden hasada.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Özet, önümüzdeki 72 saat ve günler, İndirilenler’de. PDF ayrıca ilaçlama kaydını da içerir.
+The same data as a table you can open in Excel.	Excel’de açabileceğin tablo olarak aynı veriler.
+All the data of the parcel in one archive, as tables for Excel.	Parselin tüm verileri tek arşivde, Excel için tablolar olarak.
+The parcel	Parsel
+Pick the parcel you are writing about.	Hakkında yazdığın parseli seç.
+What you note	Ne kaydedersin
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Yedi tür: ilaçlama, ekim, hasat, sulama, ölçüm, gözlem, not. Dokunmak doğru formu açar.
+The product	Ürün
+Pick one of the products you used before. The first one is written in the full form.	Daha önce kullandığın ürünlerden birini seç. İlki tam formda yazılır.
+The dose	Doz
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Kaydetmek için gerekir: miktarı ve birimi yaz. “Geçen seferki gibi” onu doldurur. İlaçlama şimdi, parselin tamamına yapılır.
+Another product	Başka ürün
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Tam formu açar: ürün, etken madde, tür, tarih ve hasat öncesi bekleme süresi.
+The crop	Ürün
+What you sow. The area and the day (today) are already filled in.	Ne ekiyorsun. Alan ve gün (bugün) zaten dolu.
+Add details	Ayrıntı ekle
+Density and rows, and the fertiliser, only if you want to write them.	Yoğunluk ve sıralar ile gübre, yalnızca yazmak istersen.
+Density and row	Yoğunluk ve sıra
+The density and the distance between rows, in cm.	Yoğunluk ve sıra arası mesafe, cm olarak.
+What you put and how many kg per hectare.	Ne uyguladığın ve hektara kaç kg.
+Opens the full form if it is another crop or another day.	Başka bir ürün veya başka bir gün ise tam formu açar.
+What you saw	Ne gördün
+Weeds, diseases, pests or plants per m².	Yabancı otlar, hastalıklar, zararlılar veya m² başına bitki.
+Which one and how much	Hangisi ve ne kadar
+The name, if you know it, and a level: little, some or much.	Biliyorsan adı ve bir düzey: az, biraz veya çok.
+Counting plants	Bitki sayımı
+When you counted, and the number of plants per m² (required).	Ne zaman saydığın ve m² başına bitki sayısı (zorunlu).
+A few words, if you want.	İstersen birkaç kelime.
+The last copy	Son kopya
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Kaç parselin olduğu ve son kopyanın ne zaman alındığı. “Henüz kopya yok” hiç almadığın anlamına gelir.
+All the parcels or only some of them.	Tüm parseller veya yalnızca bazıları.
+A copy on this phone. The next time the window opens where you saved it.	Bu telefonda bir kopya. Bir dahaki sefere pencere kaydettiğin yerde açılır.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Google Drive uygulamasını açar: klasörü seç veya oluştur, sonra Kaydet’e dokun.
+Sends the copy to someone, by the apps of your phone.	Kopyayı telefonundaki uygulamalar aracılığıyla birine gönderir.
+Automatic copy	Otomatik kopya
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Kapalı, her 14 günde, aylık veya iki ayda bir. Uygulama son 4’ünü kendi içinde tutar; uygulamayı kaldırırsan kaybolurlar. Deneme parselleri içlerinde yoktur.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Bir kopyayı geri getirir. Sen seçersin: Ekle sahip olduğunu korur, Değiştir kopyadaki gibi yapar.
+Towns and settings	Yerler ve ayarlar
+The other export: your towns, favourites and settings too.	Diğer dışa aktarma: yerlerin, favorilerin ve ayarların da.
+Choose the parcels	Parselleri seç
+Tick what goes into the copy.	Kopyaya nelerin gireceğini işaretle.
+Your choice shows on the “Data selection” button.	Seçimin “Veri seçimi” düğmesinde görünür.
+The ones the app made by itself.	Uygulamanın kendisinin aldıkları.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Kaydettiklerin, seçtiğin klasörde, tarihle. İçe aktarmak için birine dokun.
+“Choose a file” opens where you saved the last copy.	“Dosya seç” son kopyayı kaydettiğin yerde açılır.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Eğim ve alçak yerler, bölgenin kabartmasından; internetsiz çalışır. Arazi penceresini açar.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Tür, doku ve derinlik: onları sen yazarsın (toprak haritası uygulamada yok).
+Whether water stands on the parcel and whether you irrigate.	Parselde su durup durmadığı ve sulama yapıp yapmadığın.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Hümus, fosfor ve potasyum, yalnızca analizinin söylediği. Hiçbiri zorunlu değil.
+t/ha for the crop on the parcel. It helps estimate the harvest.	Parseldeki ürün için t/ha. Hasadı tahmin etmeye yardım eder.
+Crops of past years	Önceki yılların ürünleri
+The year, the crop and the yield; “Add a year” puts one more.	Yıl, ürün ve verim; “Yıl ekle” bir tane daha ekler.
+What it shows	Ne gösterir
+The area of the lower place and the note that water may stand there, estimated from the relief.	Alçak yerin alanı ve orada su durabileceği notu, kabartmadan tahmin edilmiş.
+Stands here / does not	Burada duruyor / durmuyor
+You say it. It is saved in the parcel data.	Sen söylersin. Parsel verilerine kaydedilir.
+The trial day	Deneme günü
+The day the example parcels “live” in. Tap to change it.	Örnek parsellerin “yaşadığı” gün. Değiştirmek için dokun.
+Ready-made days	Hazır günler
+Autumn sowing, spring or harvest: the next such day.	Sonbahar ekimi, ilkbahar veya hasat: bir sonraki böyle gün.
+What is written	Ne yazılır
+Only what Fermier 3.0 does with the examples.	Yalnızca Fermier 3.0’ın örneklerle yaptığı.
+Saves the log on the phone, to send and read.	Günlüğü gönderip okumak için telefona kaydeder.
+Empties the trial log.	Deneme günlüğünü boşaltır.
+Towns and parcels	Yerler ve parseller
+Your towns and favourites, the lists of towns and the parcels with their copies.	Yerlerin ve favorilerin, yer listeleri ve kopyalarıyla parseller.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Bildirimler, güncelleme modu, widget’lar ve uygulamanın kendi yaptığı diğer şeyler.
+Temperature unit, the clock, the language, the theme and the icons.	Sıcaklık birimi, saat, dil, tema ve simgeler.
+Shows while the examples are on: the example parcels and the trial day.	Örnekler açıkken görünür: örnek parseller ve deneme günü.
+Hidden mode	Gizli mod
+Settings for tests, kept apart.	Testler için ayarlar, ayrı tutulur.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Çiftçi modu, izinler, günlük, güncelleme, uygulamayı paylaşma, Yardım ve Hakkında.
+Reads the lists on GitHub at once and tells you what changed.	GitHub’daki listeleri hemen okur ve neyin değiştiğini söyler.
+Downloads a country's list before a trip, so you have it without internet.	Bir ülkenin listesini yolculuktan önce indirir, internetsiz olması için.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Listeleri telefonda olan ülkeler, boyutuyla. Çöp kutusu bir listeyi siler; yerlerin kalır.
+Automatic download	Otomatik indirme
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Düğme, başka bir ülkeye varınca liste indirmeyi durdurur. Bir liste 60 gün kullanılmazsa silinir.
+Size and errors	Boyut ve hatalar
+What the app did in the last 30 days, with its size. Errors stay longer.	Uygulamanın son 30 günde yaptıkları, boyutuyla. Hatalar daha uzun kalır.
+The log	Günlük
+The lines, newest first. A long tap copies a line.	Satırlar, en yenisi önce. Uzun dokunuş bir satırı kopyalar.
+Send and Save	Gönder ve kaydet
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Günlüğü birine gönder veya telefona kaydet. Kaydet en son kaydettiğin yerde açılır.
+The share	Pay
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Bu parçanın kapladığı parsel bölümü. Boşsa çizgilerden hesaplanır.
+The north-south position of the point.	Noktanın kuzey–güney konumu.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Doğu–batı konumu. Nokta, bu koordinatlara en yakın parsel kenarına konur.
+The number of parts	Parça sayısı
+From 2 up to the maximum shown.	2’den gösterilen en büyük sayıya kadar.
+The crop of the part	Parçanın ürünü
+Tap the crop. “None” (for the next crop) leaves the part free.	Ürüne dokun. “Hiçbiri” (sonraki ürün için) parçayı boş bırakır.
+Update the list	Listeyi güncelle
+The round arrow downloads the list again. Under it you see when it was last updated.	Yuvarlak ok listeyi yeniden indirir. Altında en son ne zaman güncellendiğini görürsün.
+The earthquakes	Depremler
+The recent earthquakes: Romania first, then Europe and Turkey.	Son depremler: önce Romanya, sonra Avrupa ve Türkiye.
+What it changes	Ne değiştirir
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Uygulamadan güncelleme, uygulama yükleme izni gerektirir. Play Protect bu konuda uyarır.
+Turn it on	Aç
+Turns the mode on. Cancel leaves the update in the browser.	Modu açar. İptal, güncellemeyi tarayıcıda bırakır.
+The sources	Kaynaklar
+The data, maps, icons, font and methods the app uses, with their licences.	Uygulamanın kullandığı veriler, haritalar, simgeler, yazı tipi ve yöntemler, lisanslarıyla.
+The deleted parcels	Silinen parseller
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Burada 15 gün kalırlar, silinme tarihiyle. Sonra sonsuza dek kaybolurlar.
+The irrigation goes into the history and into the water balance.	Sulama geçmişe ve su dengesine girer.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	En az bir değer gerekir. Seninkiler istatistiklerde o günün tahminini değiştirir.
+The treatment goes into the history and into the record of treatments.	İlaçlama geçmişe ve ilaçlama kaydına girer.
+Without text there is nothing to save.	Metin olmadan kaydedilecek bir şey yok.
+The phase you saw shows with a blue dot; the next estimates start from it.	Gördüğün evre mavi noktayla görünür; sonraki tahminler ondan başlar.
+The crop goes into the parcel's history and the field rests until the next crop.	Ürün parselin geçmişine girer ve tarla bir sonraki ürüne kadar dinlenir.
+The loss goes into the parcel's history.	Kayıp parselin geçmişine girer.
+The record keeps its values and takes the new date.	Kayıt değerlerini korur ve yeni tarihi alır.
+You see “Sprayed: noted in the journal” and can undo it at once.	“İlaçlandı: günlüğe not edildi” görürsün ve hemen geri alabilirsin.
+The sowing goes into the journal.	Ekim günlüğe girer.
+The observation goes into the journal.	Gözlem günlüğe girer.
+Nothing is required: it saves what you wrote.	Hiçbir şey zorunlu değil: yazdığını kaydeder.
+The examples start as if it were that day.	Örnekler o günmüş gibi başlar.
+The share is kept and the page is drawn again.	Pay korunur ve sayfa yeniden çizilir.
+The point moves and the lines are drawn again.	Nokta kayar ve çizgiler yeniden çizilir.
+The parcel is split in that many equal parts, which you can move.	Parsel, taşıyabileceğin o kadar eşit parçaya bölünür.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ürünü daha önce kullandıysan, geçen seferki doz zaten yazılıdır. Yoksa miktarı ve birimi yazarsın. Kaydetmek için zorunludur. Şimdi ilaçlanır, tüm parsel.
+Maximum temperature	En yüksek sıcaklık
+Minimum temperature	En düşük sıcaklık
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Uygulama evreyi ekimden beri biriken ısıya göre tahmin eder. Burada ne düşündüğünü görürsün.
+The high of the day, in °C.	Günün en yükseği, °C olarak.
+The low of the day, in °C.	Günün en düşüğü, °C olarak.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Verim çarpı alt parselin alanı. Sadece gösterilir, sen yazmazsın.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	t/ha olarak yazarsın; toplam kendiliğinden hesaplanır. Sezon karşılaştırmasına girer.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Hepsi” veya “Bir kısmı”. Bir kısım için kaybedilen yüzdeyi yazarsın (1–100); etkilenen alan hesaplanır.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Şişedeki veya çuvaldaki ad. Daha önce kullanılan ürünler “Daha önce kullanılan:” altında görünür ve dokunarak seçersin.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Rüzgâra, ΔT'ye ve sonraki 12 saatteki yağmura göre ilaçlama için iyi bir zaman olup olmadığını söyler.
+The lines, newest first. A long tap selects text, which you can copy.	Satırlar, en yeniler önce. Uzun dokunuş, kopyalayabileceğin metni seçer.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Son depremler: önce gösterilen yerleşimin ülkesindeki son 7 gün, sonra Avrupa ve Türkiye'deki son 48 saat.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Daha önce kullanılan en çok üç ürün: birine dokunursun. İlk seferde ürünü tam formda yazarsın.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Yalnızca test modu (ABD) açıkken görünür. Kapalıyken: uygulama Avrupa'ya döner ve kart kaybolur.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Alçak yerin alanı, eğimi ve nereye indiği ve orada suyun birikebileceği notu, kabartıdan tahmin edilir.
+The name, if you know it, and a level: little, medium or a lot.	Adı, biliyorsan, ve bir düzey: az, orta veya çok.

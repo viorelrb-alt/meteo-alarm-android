@@ -148,7 +148,7 @@ final class SettingsPanel extends FrameLayout {
 		content.setPadding(px(14), px(4), px(14), px(18));
 		scroll.addView(content);
 		panel.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-		foot = new LinearLayout(c) {
+		foot = new LinearLayout(c) { // marked "st_foot" below: the tour keeps its rings above it when it floats (landscape)
 			// v5.01 (Viorel): pulled up, the names show under the icons; pulled down, only the icons.
 			float y0;
 			boolean drag;
@@ -190,6 +190,7 @@ final class SettingsPanel extends FrameLayout {
 			}
 		};
 		foot.setOrientation(LinearLayout.VERTICAL);
+		Tour.mark(foot, "st_foot");
 		foot.setPadding(px(10), px(4), px(10), px(8));
 		// v3.030.05 (Viorel 30.12): no entry/exit animation of the bottom bar: it blinked at every tap
 		footTitle = text(c, 12.5f, true);
@@ -397,7 +398,7 @@ final class SettingsPanel extends FrameLayout {
 		closeX.setBackground(Glass.closeIcon(dark, dp));
 		// v3.023.03: the (?) of the window, before the buttons of the title row
 		if (about != null) headRow.removeView(about);
-		about = SheetHelp.button((android.app.Activity) getContext(), dark, Tr.t("Settings", "Setări"), SheetHelp.settings());
+		about = SheetHelp.tourButton((android.app.Activity) getContext(), dark, Tr.t("Settings", "Setări"), SheetHelp.settings(), WinTours.settings());
 		headRow.addView(about, 1);
 		headLine.setBackgroundColor(Glass.edge(dark));
 		GradientDrawable pb = Glass.panelBg(dark, 30 * dp, dp);
@@ -502,8 +503,16 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** A section's title (accent, spaced capitals) and a new card under it; DASHED: the hidden test card. */
+	/** The title of the section just made is a zone of the tour of the (?). */
+	void markSection(String key) {
+		if (lastSection != null) Tour.mark(lastSection, key);
+	}
+
+	private TextView lastSection;
+
 	void section(String name, boolean dashed) {
 		TextView t = role("section", text(getContext(), 12.5f * zk, true));
+		lastSection = t;
 		t.setText(name.toUpperCase());
 		t.setTextColor(accentText());
 		t.setLetterSpacing(0.1f);
@@ -1339,6 +1348,7 @@ final class SettingsPanel extends FrameLayout {
 
 	/** The fixed bar's title. */
 	void footTitle(String s) {
+		Tour.mark(footTitle, "st_system");
 		footTitle.setText(s.toUpperCase());
 		footTitle.setTextColor(accentText());
 		footTitle.setTextSize(12.5f * zk);

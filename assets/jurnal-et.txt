@@ -1,5 +1,6 @@
-Praegune versioon: v.3.030.05 · 30.12.2026
+Praegune versioon: v.3.030.06 · 30.12.2026
 » Lühidalt, mida see versioon toob:
+»+ 3.030.06 @help Juhend akendes|Puuduta (?) ja akna osad süttivad ükshaaval selgitustega.
 »+ 3.030 @f3 Põhjalikum päevik|Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 »+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.
 »+ 2.334 @houses Kogu Euroopa ja USA|Lisage kohti Euroopas ja USA-s, kaardid töötavad ka võrguta.
@@ -8,6 +9,7 @@ Praegune versioon: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
 »+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
 »+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+»* 3.030.06 Kasutajaliidese täiustused
 »* 3.030.05 Parandused ja stabiilsem töö
 »* 3.030.04 Parandused ja stabiilsem töö
 »* 3.030.03 Parandused ja stabiilsem töö
@@ -16,6 +18,7 @@ Praegune versioon: v.3.030.05 · 30.12.2026
 »* 3.029.01 Kasutajaliidese täiustused
 »* 3.029 Kasutajaliidese täiustused
 »* 3.028.02 Parandused ja stabiilsem töö
+»@help Juhend igas aknas|Akna pealkirja (?) käivitab ringkäigu: osad süttivad ükshaaval ja näed, mida iga teeb. Suure teksti korral ei katkestata nuppude sõnu enam.
 »@f3 Fermier 3.0 · täielik päevik|Külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.
 »@today Proovikuupäev|„Proovikuupäev“ laseb näidistel elada sinu valitud päevas.
 »@info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.

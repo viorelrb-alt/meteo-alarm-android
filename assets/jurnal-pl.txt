@@ -1,5 +1,6 @@
-Obecna wersja: v.3.030.05 · 30.12.2026
+Obecna wersja: v.3.030.06 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
+»+ 3.030.06 @help Samouczek w oknach|Dotknij (?), a części okna rozjaśniają się po kolei, z objaśnieniami.
 »+ 3.030 @f3 Pełniejszy dziennik|Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
 »+ 3.020 @f3 Rolnik 3.0|Zapisz oprysk, siew i zbiór kilkoma dotknięciami.
 »+ 2.334 @houses Cała Europa i USA|Dodawaj miejscowości z Europy i USA, z mapami działającymi bez internetu.
@@ -8,6 +9,7 @@ Obecna wersja: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.030.06 Ulepszenia interfejsu
 »* 3.030.05 Poprawki i stabilniejsze działanie
 »* 3.030.04 Poprawki i stabilniejsze działanie
 »* 3.030.03 Poprawki i stabilniejsze działanie
@@ -16,6 +18,7 @@ Obecna wersja: v.3.030.05 · 30.12.2026
 »* 3.029.01 Ulepszenia interfejsu
 »* 3.029 Ulepszenia interfejsu
 »* 3.028.02 Poprawki i stabilniejsze działanie
+»@help Samouczek w każdym oknie|(?) w tytule okna uruchamia przewodnik: części rozjaśniają się po kolei i widzisz, co każda robi. Przy dużym tekście słowa na przyciskach nie są już łamane.
 »@f3 Fermier 3.0 · pełny dziennik|Przy siewie możesz dodać obsadę, rzędy i nawóz; „Notatka” ma Obserwację dla chwastów, chorób, szkodników i roślin na m²; przy zbiorze możesz zapisać wilgotność i straty. Owies jest na liście upraw.
 »@today Data próbna|„Data próbna” pozwala przykładom żyć w wybranym dniu.
 »@info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.

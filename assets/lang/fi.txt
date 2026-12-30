@@ -3433,3 +3433,202 @@ The folder of the copies cannot be reached any more.	Kopioiden kansioon ei enä�
 Choose the folder	Valitse kansio
 Choose the folder of your copies, once: Import will show all of them.	Valitse kopioidesi kansio kerran: Tuonti näyttää ne kaikki.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Vie Google Driveen“ avaa Drive-sovelluksen heti. Ensimmäisellä „Tallenna kopio“ -kerralla sovellus kysyy kansiota kerran; sen jälkeen „Tuo kopiosta“ näyttää kaikki sen kopiot, uusimmat ensin.
+Repeats your last irrigation with one tap and saves it.	Toistaa viimeisen kastelusi yhdellä napautuksella ja tallentaa sen.
+The day you watered. It is today unless you change it.	Päivä, jona kastelit. Se on tänään, ellet muuta sitä.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Kuinka paljon annoit, mm tai m³. 1 mm hehtaarilla on 10 m³ vettä. M³:ää varten sovellus tarvitsee lohkon pinta-alan.
+How you watered, for example “drip, 6 hours”.	Miten kastelit, esimerkiksi ”tippukastelu, 6 tuntia”.
+The day you measured.	Päivä, jona mittasit.
+What your own rain gauge showed, in mm.	Mitä oma sademittarisi näytti, mm.
+The percent read with your own device.	Omalla laitteellasi luettu prosentti.
+The low and the high of the day, in °C.	Päivän minimi ja maksimi, °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Napauta sitä, minkä huomasit: halla, rakeet, jäätävä sade tai seisova vesi.
+The estimate for today	Tämän päivän arvio
+The rain and the low the app estimated for that day, to compare with what you measured.	Sade ja minimi, jonka sovellus arvioi sille päivälle, vertailtavaksi mittaustesi kanssa.
+When you sprayed. It is now unless you change it.	Milloin ruiskutit. Se on nyt, ellet muuta sitä.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Nimi pullossa tai säkissä. Aiemmin käytetyt aineet näkyvät kohdassa ”Käytetyt:” ja valitset ne napautuksella.
+It is on the label. It helps keep the record of treatments.	Se on etiketissä. Se auttaa pitämään kirjaa käsittelyistä.
+Fungicide, insecticide, herbicide or foliar.	Sienitautien torjunta-aine, hyönteismyrkky, rikkakasvimyrkky tai lehtilannoite.
+Write the amount and pick the unit: l/ha or kg/ha.	Kirjoita määrä ja valitse yksikkö: l/ha tai kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Päivät, joiden on kuluttava ruiskutuksesta sadonkorjuuseen, 0–365. Sovellus muistaa sen ja varoittaa sinua.
+The weather	Sää
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Kertoo, oliko ruiskutukseen hyvä hetki: tuuli ja satoiko 12 tunnin aikana.
+The day of the note.	Muistiinpanon päivä.
+What you write	Mitä kirjoitat
+Anything you saw or did that fits no other form.	Kaikki, minkä näit tai teit ja mikä ei sovi muuhun lomakkeeseen.
+Estimated phase	Arvioitu vaihe
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Sovellus arvioi vaiheen kylvöstä kuluneiden päivien mukaan. Tässä näet, mitä se ajattelee.
+Another phase?	Toinen vaihe?
+If you see something else in the field, pick the phase you saw.	Jos näet pellolla jotain muuta, valitse näkemäsi vaihe.
+The day you saw it.	Päivä, jona näit sen.
+The day you harvested.	Päivä, jona korjasit sadon.
+Yield (optional)	Sato (valinnainen)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	Yksikkönä t/ha tai kokonaismäärä, kuten kirjoitat. Se menee kausien vertailuun.
+Moisture and losses	Kosteus ja tappiot
+The grain moisture in % and the losses in kg/ha. Both optional.	Jyvien kosteus % ja tappiot kg/ha. Molemmat valinnaisia.
+For example “crop lodged at the edge”.	Esimerkiksi ”kasvusto lakoontui reunasta”.
+The day you lost the crop.	Päivä, jona menetit kasvuston.
+The reason	Syy
+Pick it from the list. It is required.	Valitse se luettelosta. Se on pakollinen.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	”Kaikki” tai ”Osa”. Osasta kirjoitat prosentin (1–100) ja pinta-alan.
+A few words about what happened.	Muutama sana siitä, mitä tapahtui.
+Change the day of the record.	Muuta merkinnän päivää.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Siirtää merkinnän historian kohtaan ”Poistetut”, mistä napautus palauttaa sen.
+Opens the list of the parcel's seasons and lets you compare two of them.	Avaa lohkon kausien luettelon ja antaa vertailla kahta niistä.
+The records	Merkinnät
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Kaikki lohkon työt, uusimmat ensin. Merkinnän napautus muuttaa sen päivämäärää tai arvoja tai poistaa sen.
+Nothing yet	Ei vielä mitään
+Irrigations, treatments and notes appear here after you write them.	Kastelut, käsittelyt ja muistiinpanot näkyvät tässä, kun olet kirjoittanut ne.
+Deleted	Poistetut
+What you deleted is kept here for a while. A tap brings a record back.	Poistamasi säilyy täällä jonkin aikaa. Napautus palauttaa merkinnän.
+Pick two seasons	Valitse kaksi kautta
+Tap two seasons to tick them, then press Compare.	Napauta kahta kautta merkitäksesi ne ja paina sitten Vertaa.
+One box, one season	Yksi laatikko, yksi kausi
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Kasvi ja lajike, sato, kylvö ja sadonkorjuu päivien määrällä, käsittelyt, kastelu, sade ja kasvuasteet (GDD).
+It turns on when exactly two seasons are ticked.	Se kytkeytyy päälle, kun täsmälleen kaksi kautta on merkitty.
+The second harvest	Toinen sadonkorjuu
+The comparison appears after the second harvest.	Vertailu ilmestyy toisen sadonkorjuun jälkeen.
+The two seasons	Kaksi kautta
+The two seasons face to face, each with its period and its number of days.	Kaksi kautta vastakkain, kummallakin oma jaksonsa ja päivien määrä.
+The change between the seasons. Green is more, red is less.	Muutos kausien välillä. Vihreä on enemmän, punainen vähemmän.
+One bar for each season. The longest bar is the rainier season.	Yksi palkki kutakin kautta kohti. Pisin palkki on sateisempi kausi.
+How warm the season was for the plant. Same kind of bars.	Kuinka lämmin kausi oli kasville. Samanlaiset palkit.
+The water you gave. If it is the same in both seasons, one line says so.	Antamasi vesi. Jos se on sama molemmilla kausilla, yksi rivi kertoo sen.
+How many treatments in each season. The same count shows in one line.	Kuinka monta käsittelyä kullakin kaudella. Sama määrä näkyy yhdellä rivillä.
+The length of each season, from sowing to harvest.	Kunkin kauden pituus kylvöstä sadonkorjuuseen.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Yhteenveto, seuraavat 72 tuntia ja päivät, Lataukset-kansiossa. PDF sisältää myös käsittelyjen kirjanpidon.
+The same data as a table you can open in Excel.	Samat tiedot taulukkona, jonka voit avata Excelissä.
+All the data of the parcel in one archive, as tables for Excel.	Kaikki lohkon tiedot yhdessä arkistossa, Excel-taulukkoina.
+The parcel	Lohko
+Pick the parcel you are writing about.	Valitse lohko, josta kirjoitat.
+What you note	Mitä merkitset
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Seitsemän lajia: ruiskutettu, kylvetty, korjattu, kastelu, mittaus, havainto, muistiinpano. Napautus avaa oikean lomakkeen.
+The product	Aine
+Pick one of the products you used before. The first one is written in the full form.	Valitse yksi aiemmin käyttämistäsi aineista. Ensimmäinen kirjoitetaan täydessä lomakkeessa.
+The dose	Annos
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Sitä tarvitaan tallennukseen: kirjoita määrä ja yksikkö. ”Kuten viimeksi” täyttää sen. Ruiskutetaan nyt, koko lohkolle.
+Another product	Toinen aine
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Avaa täyden lomakkeen: aine, vaikuttava aine, laji, päivämäärä ja varoaika ennen sadonkorjuuta.
+The crop	Kasvi
+What you sow. The area and the day (today) are already filled in.	Mitä kylvät. Pinta-ala ja päivä (tänään) on jo täytetty.
+Add details	Lisää tietoja
+Density and rows, and the fertiliser, only if you want to write them.	Tiheys ja rivit sekä lannoite, vain jos haluat kirjoittaa ne.
+Density and row	Tiheys ja rivi
+The density and the distance between rows, in cm.	Tiheys ja riviväli, cm.
+What you put and how many kg per hectare.	Mitä levitit ja montako kg hehtaarille.
+Opens the full form if it is another crop or another day.	Avaa täyden lomakkeen, jos kyseessä on toinen kasvi tai toinen päivä.
+What you saw	Mitä näit
+Weeds, diseases, pests or plants per m².	Rikkakasvit, taudit, tuholaiset tai kasvit neliömetrillä.
+Which one and how much	Mikä ja kuinka paljon
+The name, if you know it, and a level: little, some or much.	Nimi, jos tiedät sen, ja taso: vähän, jonkin verran tai paljon.
+Counting plants	Kasvien laskeminen
+When you counted, and the number of plants per m² (required).	Milloin laskit, ja kasvien määrä neliömetrillä (pakollinen).
+A few words, if you want.	Muutama sana, jos haluat.
+The last copy	Viimeisin kopio
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Kuinka monta lohkoa sinulla on ja milloin viimeisin kopio tehtiin. ”Ei vielä kopiota” tarkoittaa, ettet ole tehnyt yhtään.
+All the parcels or only some of them.	Kaikki lohkot tai vain jotkin niistä.
+A copy on this phone. The next time the window opens where you saved it.	Kopio tähän puhelimeen. Ensi kerralla ikkuna aukeaa siellä, minne tallensit.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Avaa Google Drive -sovelluksen: valitse tai luo kansio ja napauta sitten Tallenna.
+Sends the copy to someone, by the apps of your phone.	Lähettää kopion jollekin puhelimesi sovellusten kautta.
+Automatic copy	Automaattinen kopio
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Pois, 14 päivän välein, kuukausittain tai 2 kuukauden välein. Sovellus säilyttää viimeiset 4 itsessään; ne menetetään, jos poistat sovelluksen. Koelohkot eivät ole niissä.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Tuo kopion takaisin. Sinä valitset: Lisää säilyttää sen, mitä sinulla on, Korvaa tekee kuten kopiossa.
+Towns and settings	Paikkakunnat ja asetukset
+The other export: your towns, favourites and settings too.	Toinen vienti: myös paikkakuntasi, suosikkisi ja asetuksesi.
+Choose the parcels	Valitse lohkot
+Tick what goes into the copy.	Merkitse, mikä menee kopioon.
+Your choice shows on the “Data selection” button.	Valintasi näkyy ”Tietojen valinta” -painikkeessa.
+The ones the app made by itself.	Ne, jotka sovellus teki itse.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Ne, jotka tallensit valitsemaasi kansioon, päivämäärineen. Napauta yhtä tuodaksesi sen.
+“Choose a file” opens where you saved the last copy.	”Valitse tiedosto” avautuu siellä, minne tallensit viimeisen kopion.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Rinne ja alavammat kohdat alueen maastonmuodoista; toimii ilman internetiä. Avaa Maasto-ikkunan.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Laji, rakenne ja syvyys: kirjoitat ne itse (maaperäkarttaa ei ole sovelluksessa).
+Whether water stands on the parcel and whether you irrigate.	Seisooko vesi lohkolla ja kastelatko.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, fosfori ja kalium, vain se, mitä analyysisi kertoo. Mikään ei ole pakollista.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha lohkon kasville. Se auttaa arvioimaan satoa.
+Crops of past years	Aiempien vuosien kasvit
+The year, the crop and the yield; “Add a year” puts one more.	Vuosi, kasvi ja sato; ”Lisää vuosi” lisää yhden lisää.
+What it shows	Mitä se näyttää
+The area of the lower place and the note that water may stand there, estimated from the relief.	Alavan kohdan pinta-alan ja huomautuksen, että siinä voi seistä vettä, arvioituna maastonmuodoista.
+Stands here / does not	Seisoo tässä / ei
+You say it. It is saved in the parcel data.	Sinä kerrot sen. Se tallennetaan lohkon tietoihin.
+The trial day	Koepäivä
+The day the example parcels “live” in. Tap to change it.	Päivä, jossa esimerkkilohkot ”elävät”. Napauta muuttaaksesi sitä.
+Ready-made days	Valmiit päivät
+Autumn sowing, spring or harvest: the next such day.	Syyskylvö, kevät tai sadonkorjuu: seuraava sellainen päivä.
+What is written	Mitä kirjoitetaan
+Only what Fermier 3.0 does with the examples.	Vain se, mitä Fermier 3.0 tekee esimerkeillä.
+Saves the log on the phone, to send and read.	Tallentaa lokin puhelimeen lähetettäväksi ja luettavaksi.
+Empties the trial log.	Tyhjentää koelokin.
+Towns and parcels	Paikkakunnat ja lohkot
+Your towns and favourites, the lists of towns and the parcels with their copies.	Paikkakuntasi ja suosikkisi, paikkakuntaluettelot ja lohkot kopioineen.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Ilmoitukset, päivitystila, widgetit ja muut asiat, joita sovellus tekee itse.
+Temperature unit, the clock, the language, the theme and the icons.	Lämpötilayksikkö, kello, kieli, teema ja kuvakkeet.
+Shows while the examples are on: the example parcels and the trial day.	Näkyy, kun esimerkit ovat päällä: esimerkkilohkot ja koepäivä.
+Hidden mode	Piilotettu tila
+Settings for tests, kept apart.	Testien asetukset, pidetty erillään.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Viljelijätila, käyttöoikeudet, loki, päivitys, sovelluksen jakaminen, Ohje ja Tietoja.
+Reads the lists on GitHub at once and tells you what changed.	Lukee luettelot GitHubista heti ja kertoo, mikä muuttui.
+Downloads a country's list before a trip, so you have it without internet.	Lataa maan luettelon ennen matkaa, jotta se on käytössä ilman internetiä.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Maat, joiden luettelot ovat puhelimessa, kokoineen. Roskakori poistaa luettelon; omat paikkakuntasi säilyvät.
+Automatic download	Automaattinen lataus
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Kytkin pysäyttää luetteloiden latauksen, kun saavut toiseen maahan. Luettelo poistetaan 60 päivän käyttämättömyyden jälkeen.
+Size and errors	Koko ja virheet
+What the app did in the last 30 days, with its size. Errors stay longer.	Mitä sovellus teki viimeisten 30 päivän aikana, kokoineen. Virheet säilyvät pidempään.
+The log	Loki
+The lines, newest first. A long tap copies a line.	Rivit, uusimmat ensin. Pitkä napautus kopioi rivin.
+Send and Save	Lähetä ja tallenna
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Lähetä loki jollekin tai tallenna se puhelimeen. Tallenna avautuu siellä, minne tallensit viimeksi.
+The share	Osuus
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Lohkon osa, jonka tämä pala ottaa. Tyhjä: se lasketaan viivoista.
+The north-south position of the point.	Pisteen pohjois–etelä-sijainti.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Itä–länsi-sijainti. Piste asetetaan lohkon reunalle, lähimmäksi näitä koordinaatteja.
+The number of parts	Osien määrä
+From 2 up to the maximum shown.	Kahdesta näytettyyn enimmäismäärään.
+The crop of the part	Osan kasvi
+Tap the crop. “None” (for the next crop) leaves the part free.	Napauta kasvia. ”Ei mitään” (seuraavaa kasvia varten) jättää osan vapaaksi.
+Update the list	Päivitä luettelo
+The round arrow downloads the list again. Under it you see when it was last updated.	Pyöreä nuoli lataa luettelon uudelleen. Sen alla näet, milloin se päivitettiin viimeksi.
+The earthquakes	Maanjäristykset
+The recent earthquakes: Romania first, then Europe and Turkey.	Viimeaikaiset maanjäristykset: ensin Romania, sitten Eurooppa ja Turkki.
+What it changes	Mitä se muuttaa
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Päivitys sovelluksesta tarvitsee luvan asentaa sovelluksia. Play Protect varoittaa siitä.
+Turn it on	Ota käyttöön
+Turns the mode on. Cancel leaves the update in the browser.	Ottaa tilan käyttöön. Peruuta jättää päivityksen selaimeen.
+The sources	Lähteet
+The data, maps, icons, font and methods the app uses, with their licences.	Tiedot, kartat, kuvakkeet, fontti ja menetelmät, joita sovellus käyttää, lisensseineen.
+The deleted parcels	Poistetut lohkot
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Ne pysyvät täällä 15 päivää poistopäivämäärineen. Sen jälkeen ne ovat lopullisesti poissa.
+The irrigation goes into the history and into the water balance.	Kastelu menee historiaan ja vesitaseeseen.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Tarvitaan vähintään yksi arvo. Omasi korvaavat sen päivän arvion tilastoissa.
+The treatment goes into the history and into the record of treatments.	Käsittely menee historiaan ja käsittelyjen kirjanpitoon.
+Without text there is nothing to save.	Ilman tekstiä ei ole mitään tallennettavaa.
+The phase you saw shows with a blue dot; the next estimates start from it.	Näkemäsi vaihe näkyy sinisellä pisteellä; seuraavat arviot alkavat siitä.
+The crop goes into the parcel's history and the field rests until the next crop.	Kasvi menee lohkon historiaan ja pelto lepää seuraavaan kasviin asti.
+The loss goes into the parcel's history.	Tappio menee lohkon historiaan.
+The record keeps its values and takes the new date.	Merkintä säilyttää arvonsa ja saa uuden päivämäärän.
+You see “Sprayed: noted in the journal” and can undo it at once.	Näet ”Ruiskutettu: merkitty päiväkirjaan” ja voit perua sen heti.
+The sowing goes into the journal.	Kylvö menee päiväkirjaan.
+The observation goes into the journal.	Havainto menee päiväkirjaan.
+Nothing is required: it saves what you wrote.	Mikään ei ole pakollista: se tallentaa sen, mitä kirjoitit.
+The examples start as if it were that day.	Esimerkit alkavat ikään kuin se olisi se päivä.
+The share is kept and the page is drawn again.	Osuus säilyy ja sivu piirretään uudelleen.
+The point moves and the lines are drawn again.	Piste siirtyy ja viivat piirretään uudelleen.
+The parcel is split in that many equal parts, which you can move.	Lohko jaetaan niin moneen yhtä suureen osaan, joita voit siirtää.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Jos olet käyttänyt valmistetta ennen, viime kerran annos on jo täytetty. Muuten kirjoitat määrän ja yksikön. Se vaaditaan tallennukseen. Ruiskutetaan nyt, koko lohkolle.
+Maximum temperature	Ylin lämpötila
+Minimum temperature	Alin lämpötila
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Sovellus arvioi vaiheen kylvöstä kertyneen lämmön perusteella. Tässä näet, mitä se arvioi.
+The high of the day, in °C.	Päivän ylin, °C.
+The low of the day, in °C.	Päivän alin, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Sato kerrottuna osalohkon alalla. Se vain näytetään, et kirjoita sitä.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Kirjoitat sen t/ha; summa lasketaan itse. Se menee kausien vertailuun.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	”Kaikki” tai ”Osa”. Osasta kirjoitat menetetyn prosentin (1–100); vaurioitunut ala lasketaan.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Nimi pullosta tai säkistä. Aiemmin käytetyt valmisteet ovat kohdassa ”Käytetty aiemmin:”, ja valitset ne napautuksella.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Kertoo, oliko ruiskutukseen hyvä aika, tuulen, ΔT:n ja seuraavien 12 tunnin sateen perusteella.
+The lines, newest first. A long tap selects text, which you can copy.	Rivit, uusimmat ensin. Pitkä painallus valitsee tekstin, jonka voit kopioida.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Viimeaikaiset maanjäristykset: ensin viimeiset 7 päivää näytetyn paikan maassa, sitten viimeiset 48 tuntia Euroopassa ja Turkissa.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Enintään kolme aiemmin käytettyä valmistetta: napautat yhtä. Ensimmäisellä kerralla kirjoitat valmisteen täyteen lomakkeeseen.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Näkyy vain kun testitila (USA) on päällä. Pois: sovellus palaa Eurooppaan ja kortti poistuu.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Alavan paikan ala, sen kaltevuus ja minne se laskee, sekä merkintä, että siinä voi seistä vettä, arvioitu maastosta.
+The name, if you know it, and a level: little, medium or a lot.	Nimi, jos tiedät, ja taso: vähän, kohtalaisesti tai paljon.

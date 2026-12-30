@@ -1,5 +1,6 @@
-Geçerli sürüm: v.3.030.05 · 30.12.2026
+Geçerli sürüm: v.3.030.06 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»+ 3.030.06 @help Pencerelerde rehber|(?) simgesine dokun, pencerenin bölümleri sırayla ışıklanır ve açıklanır.
 »+ 3.030 @f3 Daha kapsamlı günlük|Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
 »+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
 »+ 2.334 @houses Tüm Avrupa ve ABD|Avrupa ve ABD’den yerler ekleyin; haritalar internetsiz çalışır.
@@ -8,6 +9,7 @@ Geçerli sürüm: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Parselin arazi yapısı|Suyun nerede birikebileceğini ve eğimi görün.
 »+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
 »+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+»* 3.030.06 Arayüz iyileştirmeleri
 »* 3.030.05 Düzeltmeler ve daha kararlı çalışma
 »* 3.030.04 Düzeltmeler ve daha kararlı çalışma
 »* 3.030.03 Düzeltmeler ve daha kararlı çalışma
@@ -16,6 +18,7 @@ Geçerli sürüm: v.3.030.05 · 30.12.2026
 »* 3.029.01 Arayüz iyileştirmeleri
 »* 3.029 Arayüz iyileştirmeleri
 »* 3.028.02 Düzeltmeler ve daha kararlı çalışma
+»@help Her pencerede bir rehber|Bir pencerenin başlığındaki (?) bir tur başlatır: bölümler sırayla ışıklanır ve her birinin ne yaptığını görürsün. Büyük metinde düğmelerdeki sözcükler artık bölünmez.
 »@f3 Fermier 3.0 · tam günlük|Ekimde sıklık, sıralar ve gübre ekleyebilirsin; “Not” içinde yabancı ot, hastalık, zararlı ve m² başına bitki için Gözlem var; hasatta nem ve kaybı yazabilirsin. Yulaf ürün listesinde.
 »@today Deneme tarihi|“Deneme tarihi” örnekleri seçtiğin günde yaşatır.
 »@info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.

@@ -3367,3 +3367,202 @@ The folder of the copies cannot be reached any more.	Fascikla sa kopijama više 
 Choose the folder	Izaberi fasciklu
 Choose the folder of your copies, once: Import will show all of them.	Jednom izaberite fasciklu svojih kopija: uvoz će ih prikazati sve.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Izvezi na Google Drive“ odmah otvara aplikaciju Drive. Pri prvom „Sačuvaj kopiju“ aplikacija jednom pita za fasciklu; posle toga „Uvezi iz kopije“ prikazuje sve kopije u njoj, najnovije prve.
+Repeats your last irrigation with one tap and saves it.	Једним додиром понавља твоје последње наводњавање и чува га.
+The day you watered. It is today unless you change it.	Дан када си наводњавао. Данас је, осим ако га промениш.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Колико си дао, у мм или м³. 1 мм на хектар је 10 м³ воде. За м³ апликацији је потребна површина парцеле.
+How you watered, for example “drip, 6 hours”.	Како си наводњавао, на пример „кап по кап, 6 сати”.
+The day you measured.	Дан када си мерио.
+What your own rain gauge showed, in mm.	Шта је показао твој кишомер, у мм.
+The percent read with your own device.	Проценат очитан твојим уређајем.
+The low and the high of the day, in °C.	Најнижа и највиша температура дана, у °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Додирни шта си приметио: мраз, град, поледицу или стајаћу воду.
+The estimate for today	Процена за данас
+The rain and the low the app estimated for that day, to compare with what you measured.	Киша и најнижа температура које је апликација проценила за тај дан, ради поређења са оним што си измерио.
+When you sprayed. It is now unless you change it.	Када си прскао. Сада је, осим ако га промениш.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Назив на боци или врећи. Раније коришћена средства су под „Коришћено:” и бираш их додиром.
+It is on the label. It helps keep the record of treatments.	Налази се на етикети. Помаже у вођењу евиденције третмана.
+Fungicide, insecticide, herbicide or foliar.	Фунгицид, инсектицид, хербицид или прихрана преко листа.
+Write the amount and pick the unit: l/ha or kg/ha.	Упиши количину и изабери јединицу: л/ха или кг/ха.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Дани који морају проћи између прскања и жетве, од 0 до 365. Апликација то памти и упозорава те.
+The weather	Време
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Каже да ли је био добар тренутак за прскање: ветар и да ли је падала киша у року од 12 сати.
+The day of the note.	Дан белешке.
+What you write	Шта пишеш
+Anything you saw or did that fits no other form.	Све што си видео или урадио, а не уклапа се у други образац.
+Estimated phase	Процењена фаза
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Апликација процењује фазу према данима од сетве. Овде видиш шта мисли.
+Another phase?	Друга фаза?
+If you see something else in the field, pick the phase you saw.	Ако на њиви видиш нешто друго, изабери фазу коју си видео.
+The day you saw it.	Дан када си то видео.
+The day you harvested.	Дан када си жњео.
+Yield (optional)	Принос (необавезно)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	У т/ха или укупно, како упишеш. Улази у поређење сезона.
+Moisture and losses	Влага и губици
+The grain moisture in % and the losses in kg/ha. Both optional.	Влага зрна у % и губици у кг/ха. Оба необавезна.
+For example “crop lodged at the edge”.	На пример „усев полегао на ивици”.
+The day you lost the crop.	Дан када си изгубио усев.
+The reason	Разлог
+Pick it from the list. It is required.	Изабери га са листе. Обавезан је.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Све” или „Део”. За део уписујеш проценат (1–100) и површину.
+A few words about what happened.	Неколико речи о томе шта се догодило.
+Change the day of the record.	Промени дан уноса.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Ставља унос у „Обрисано” у историји, одакле га додир враћа.
+Opens the list of the parcel's seasons and lets you compare two of them.	Отвара листу сезона парцеле и омогућава ти да упоредиш две.
+The records	Уноси
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Сав рад на парцели, најновији први. Додир на унос мења његов датум или вредности или га брише.
+Nothing yet	Још ништа
+Irrigations, treatments and notes appear here after you write them.	Наводњавања, третмани и белешке појављују се овде након што их упишеш.
+Deleted	Обрисано
+What you deleted is kept here for a while. A tap brings a record back.	Оно што си обрисао овде се чува неко време. Додир враћа унос.
+Pick two seasons	Изабери две сезоне
+Tap two seasons to tick them, then press Compare.	Додирни две сезоне да их означиш, затим притисни Упореди.
+One box, one season	Једна кутија, једна сезона
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Усев и сорта, принос, сетва и жетва са бројем дана, третмани, наводњавање, киша и степени раста (GDD).
+It turns on when exactly two seasons are ticked.	Укључује се када су означене тачно две сезоне.
+The second harvest	Друга жетва
+The comparison appears after the second harvest.	Поређење се појављује после друге жетве.
+The two seasons	Две сезоне
+The two seasons face to face, each with its period and its number of days.	Две сезоне лицем у лице, свака са својим периодом и бројем дана.
+The change between the seasons. Green is more, red is less.	Промена између сезона. Зелено је више, црвено је мање.
+One bar for each season. The longest bar is the rainier season.	Један стубић по сезони. Најдужи стубић је кишовитија сезона.
+How warm the season was for the plant. Same kind of bars.	Колико је сезона била топла за биљку. Исти стубићи.
+The water you gave. If it is the same in both seasons, one line says so.	Вода коју си дао. Ако је иста у обе сезоне, један ред то каже.
+How many treatments in each season. The same count shows in one line.	Колико третмана у свакој сезони. Исти број приказује се у једном реду.
+The length of each season, from sowing to harvest.	Трајање сваке сезоне, од сетве до жетве.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Сажетак, наредна 72 сата и дани, у Преузимањима. PDF садржи и евиденцију третмана.
+The same data as a table you can open in Excel.	Исти подаци као табела коју можеш отворити у Екселу.
+All the data of the parcel in one archive, as tables for Excel.	Сви подаци парцеле у једној архиви, као табеле за Ексел.
+The parcel	Парцела
+Pick the parcel you are writing about.	Изабери парцелу о којој пишеш.
+What you note	Шта бележиш
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Седам врста: прскање, сетва, жетва, наводњавање, мерење, посматрање, белешка. Додир отвара прави образац.
+The product	Средство
+Pick one of the products you used before. The first one is written in the full form.	Изабери једно од средстава које си раније користио. Прво се уписује у пуном обрасцу.
+The dose	Доза
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Потребна је за чување: упиши количину и јединицу. „Као прошли пут” је попуњава. Прска се сада, по целој парцели.
+Another product	Друго средство
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Отвара пун образац: средство, активна супстанца, врста, датум и каренца пре жетве.
+The crop	Усев
+What you sow. The area and the day (today) are already filled in.	Шта сејеш. Површина и дан (данас) већ су попуњени.
+Add details	Додај појединости
+Density and rows, and the fertiliser, only if you want to write them.	Густина и редови и ђубриво, само ако желиш да их упишеш.
+Density and row	Густина и ред
+The density and the distance between rows, in cm.	Густина и размак између редова, у цм.
+What you put and how many kg per hectare.	Шта си применио и колико кг по хектару.
+Opens the full form if it is another crop or another day.	Отвара пун образац ако је други усев или други дан.
+What you saw	Шта си видео
+Weeds, diseases, pests or plants per m².	Корови, болести, штеточине или биљке по м².
+Which one and how much	Који и колико
+The name, if you know it, and a level: little, some or much.	Назив, ако га знаш, и ниво: мало, нешто или много.
+Counting plants	Бројање биљака
+When you counted, and the number of plants per m² (required).	Када си бројао и број биљака по м² (обавезно).
+A few words, if you want.	Неколико речи, ако желиш.
+The last copy	Последња копија
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Колико парцела имаш и када је направљена последња копија. „Још нема копије” значи да је ниси направио.
+All the parcels or only some of them.	Све парцеле или само неке.
+A copy on this phone. The next time the window opens where you saved it.	Копија на овом телефону. Следећи пут се прозор отвара где си сачувао.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Отвара апликацију Google Drive: изабери или направи фасциклу, затим додирни Сачувај.
+Sends the copy to someone, by the apps of your phone.	Шаље копију некоме преко апликација твог телефона.
+Automatic copy	Аутоматска копија
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Искључено, на сваких 14 дана, месечно или на 2 месеца. Апликација чува последње 4 у себи; губе се ако уклониш апликацију. Пробних парцела нема у њима.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Враћа копију. Ти бираш: Додај задржава оно што имаш, Замени то чини као у копији.
+Towns and settings	Места и подешавања
+The other export: your towns, favourites and settings too.	Други извоз: и твоја места, омиљена и подешавања.
+Choose the parcels	Изабери парцеле
+Tick what goes into the copy.	Означи шта улази у копију.
+Your choice shows on the “Data selection” button.	Твој избор види се на дугмету „Избор података”.
+The ones the app made by itself.	Оне које је апликација сама направила.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Оне које си сачувао, у изабрану фасциклу, са датумом. Додирни једну да је увезеш.
+“Choose a file” opens where you saved the last copy.	„Изабери датотеку” се отвара тамо где си сачувао последњу копију.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Нагиб и нижа места, из рељефа подручја; ради без интернета. Отвара прозор Терен.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Врста, текстура и дубина: уписујеш их ти (карте земљишта нема у апликацији).
+Whether water stands on the parcel and whether you irrigate.	Да ли вода стоји на парцели и да ли наводњаваш.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Хумус, фосфор и калијум, само оно што каже твоја анализа. Ништа није обавезно.
+t/ha for the crop on the parcel. It helps estimate the harvest.	т/ха за усев на парцели. Помаже у процени жетве.
+Crops of past years	Усеви ранијих година
+The year, the crop and the yield; “Add a year” puts one more.	Година, усев и принос; „Додај годину” додаје још једну.
+What it shows	Шта приказује
+The area of the lower place and the note that water may stand there, estimated from the relief.	Површину нижег места и напомену да ту може стајати вода, процењену из рељефа.
+Stands here / does not	Стоји овде / не
+You say it. It is saved in the parcel data.	Ти кажеш. Чува се у подацима парцеле.
+The trial day	Пробни дан
+The day the example parcels “live” in. Tap to change it.	Дан у којем „живе” примерне парцеле. Додирни да га промениш.
+Ready-made days	Готови дани
+Autumn sowing, spring or harvest: the next such day.	Јесења сетва, пролеће или жетва: следећи такав дан.
+What is written	Шта се уписује
+Only what Fermier 3.0 does with the examples.	Само оно што Fermier 3.0 ради са примерима.
+Saves the log on the phone, to send and read.	Чува дневник на телефону, за слање и читање.
+Empties the trial log.	Празни пробни дневник.
+Towns and parcels	Места и парцеле
+Your towns and favourites, the lists of towns and the parcels with their copies.	Твоја места и омиљена, листе места и парцеле са њиховим копијама.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Обавештења, режим ажурирања, виџети и остало што апликација ради сама.
+Temperature unit, the clock, the language, the theme and the icons.	Јединица температуре, сат, језик, тема и иконе.
+Shows while the examples are on: the example parcels and the trial day.	Приказује се док су примери укључени: примерне парцеле и пробни дан.
+Hidden mode	Скривени режим
+Settings for tests, kept apart.	Подешавања за тестове, држана одвојено.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Режим пољопривредника, дозволе, дневник, ажурирање, дељење апликације, Помоћ и О апликацији.
+Reads the lists on GitHub at once and tells you what changed.	Одмах чита листе на GitHub-у и каже ти шта се променило.
+Downloads a country's list before a trip, so you have it without internet.	Преузима листу земље пре пута, да је имаш без интернета.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Земље чије су листе на телефону, са величином. Корпа брише листу; твоја места остају.
+Automatic download	Аутоматско преузимање
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Прекидач зауставља преузимање листа при доласку у другу земљу. Листа се брише након 60 дана без коришћења.
+Size and errors	Величина и грешке
+What the app did in the last 30 days, with its size. Errors stay longer.	Шта је апликација радила последњих 30 дана, са њеном величином. Грешке остају дуже.
+The log	Дневник
+The lines, newest first. A long tap copies a line.	Редови, најновији први. Дуги додир копира ред.
+Send and Save	Пошаљи и сачувај
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Пошаљи дневник некоме или га сачувај на телефону. Сачувај се отвара тамо где си последњи пут сачувао.
+The share	Удео
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Део парцеле који овај комад заузима. Празно: рачуна се из линија.
+The north-south position of the point.	Положај тачке север–југ.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Положај исток–запад. Тачка се ставља на ивицу парцеле, најближе овим координатама.
+The number of parts	Број делова
+From 2 up to the maximum shown.	Од 2 до приказаног максимума.
+The crop of the part	Усев дела
+Tap the crop. “None” (for the next crop) leaves the part free.	Додирни усев. „Ниједан” (за следећи усев) оставља део слободним.
+Update the list	Ажурирај листу
+The round arrow downloads the list again. Under it you see when it was last updated.	Округла стрелица поново преузима листу. Испод видиш када је последњи пут ажурирана.
+The earthquakes	Земљотреси
+The recent earthquakes: Romania first, then Europe and Turkey.	Недавни земљотреси: прво Румунија, затим Европа и Турска.
+What it changes	Шта мења
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Ажурирање из апликације тражи дозволу за инсталирање апликација. Play Protect на то упозорава.
+Turn it on	Укључи
+Turns the mode on. Cancel leaves the update in the browser.	Укључује режим. Откажи оставља ажурирање у прегледачу.
+The sources	Извори
+The data, maps, icons, font and methods the app uses, with their licences.	Подаци, карте, иконе, фонт и методе које апликација користи, са њиховим лиценцама.
+The deleted parcels	Обрисане парцеле
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Остају овде 15 дана, са датумом брисања. После тога нестају заувек.
+The irrigation goes into the history and into the water balance.	Наводњавање улази у историју и у водни биланс.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Потребна је бар једна вредност. Твоје замењују процену тог дана у статистици.
+The treatment goes into the history and into the record of treatments.	Третман улази у историју и у евиденцију третмана.
+Without text there is nothing to save.	Без текста нема шта да се сачува.
+The phase you saw shows with a blue dot; the next estimates start from it.	Фаза коју си видео приказује се плавом тачком; следеће процене крећу од ње.
+The crop goes into the parcel's history and the field rests until the next crop.	Усев улази у историју парцеле и њива мирује до следећег усева.
+The loss goes into the parcel's history.	Губитак улази у историју парцеле.
+The record keeps its values and takes the new date.	Унос задржава своје вредности и добија нови датум.
+You see “Sprayed: noted in the journal” and can undo it at once.	Видиш „Прскано: забележено у дневнику” и можеш одмах да поништиш.
+The sowing goes into the journal.	Сетва улази у дневник.
+The observation goes into the journal.	Посматрање улази у дневник.
+Nothing is required: it saves what you wrote.	Ништа није обавезно: чува оно што си написао.
+The examples start as if it were that day.	Примери крећу као да је тај дан.
+The share is kept and the page is drawn again.	Удео се задржава и страница се поново исцртава.
+The point moves and the lines are drawn again.	Тачка се помера и линије се поново исцртавају.
+The parcel is split in that many equal parts, which you can move.	Парцела се дели на толико једнаких делова, које можеш померати.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ако си производ већ користио, доза од прошли пут је већ уписана. Иначе упишеш количину и јединицу. Обавезна је за чување. Прска се сада, по целој парцели.
+Maximum temperature	Максимална температура
+Minimum temperature	Минимална температура
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Апликација процењује фазу према топлоти накупљеној од сетве. Овде видиш шта мисли.
+The high of the day, in °C.	Највиша температура дана, у °C.
+The low of the day, in °C.	Најнижа температура дана, у °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Принос помножен површином подпарцеле. Само се приказује, не уписујеш га.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Уписујеш у t/ha; укупно се израчуна само. Улази у поређење сезона.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Све“ или „Део“. За део упишеш изгубљени проценат (1–100); захваћена површина се израчуна.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Назив са боце или џака. Раније коришћени производи су под „Коришћени раније:“ и бираш их додиром.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Каже да ли је било добро време за прскање, према ветру, ΔT и киши у наредних 12 сати.
+The lines, newest first. A long tap selects text, which you can copy.	Редови, најновији први. Дуги додир бира текст који можеш копирати.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Недавни земљотреси: прво последњих 7 дана у земљи приказаног места, затим последњих 48 сати у Европи и Турској.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	До три раније коришћена производа: додирнеш један. Први пут производ уписујеш у пуном обрасцу.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Приказује се само док је тестни режим (САД) укључен. Искључен: апликација се враћа у Европу и картица нестаје.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Површина ниског места, његов нагиб и куда пада, и напомена да ту може стајати вода, процењено из рељефа.
+The name, if you know it, and a level: little, medium or a lot.	Назив, ако га знаш, и ниво: мало, средње или много.

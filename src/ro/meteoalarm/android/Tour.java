@@ -96,14 +96,40 @@ final class Tour {
 	/** The room (px) at the top of the root taken by a band over it (the day and the clock on the Parcels map). */
 	int topRoom;
 	/** The top (window px) of the buttons floating over the end of the page: no ring over them; 0: none. */
+	/** For the probes: the zone of the step as it is (before the card takes room), as it is ringed, and the card, in window pixels. */
+	RectF zoneTrue, zoneShown;
+	/** The tour on show and what floats over its window (probes only). */
+	static Tour current;
+	static List<View> floatsProbe = new java.util.ArrayList<View>();
+
+	RectF cardRect() {
+		return card == null ? null : new RectF(card.getX() + cardOff()[0], card.getY() + cardOff()[1], card.getX() + cardOff()[0] + card.getWidth(), card.getY() + cardOff()[1] + card.getHeight());
+	}
+
+	private int[] cardOff() {
+		int[] o = new int[2];
+		ov.getLocationInWindow(o);
+		return o;
+	}
+
 	float floor;
+	/** The mark of a step for which FLOOR does not hold (the part is the floating bar itself). */
+	String floorSkip;
 	private int padWas;
 
 	Tour(Activity a, FrameLayout root, boolean dark, List<Step> steps, Driver drv) {
 		this.a = a;
 		this.root = root;
 		this.dark = dark;
-		this.steps = steps;
+		// v3.030.06: a step on a button is named like the button ("Salvează", "Pornește", ...), whatever the window calls it
+		List<Step> named = new java.util.ArrayList<Step>();
+		for (Step st : steps) {
+			View z = "save".equals(st.mark) ? find(root, "save") : null;
+			CharSequence bt = z instanceof android.widget.TextView ? ((android.widget.TextView) z).getText() : null;
+			if (bt != null && bt.toString().trim().length() > 0) named.add(new Step(bt.toString().trim(), st.label, st.text, st.mark, st.tab));
+			else named.add(st);
+		}
+		this.steps = named;
 		this.drv = drv;
 		dp = a.getResources().getDisplayMetrics().density;
 		fs = TextSize.get(a);
@@ -127,6 +153,7 @@ final class Tour {
 	/** Starts at step AT. */
 	void start(int at) {
 		end0();
+		current = this;
 		build();
 		root.addView(ov, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		Log.i(a, "TUTORIAL", "pornit la pasul " + at);
@@ -219,6 +246,11 @@ final class Tour {
 		return beside > 0;
 	}
 
+	/** The width of the column a page has beside a tour; 0: the whole screen. */
+	static int besideW() {
+		return beside;
+	}
+
 	static void giveBack() {
 		beside = 0;
 	}
@@ -303,10 +335,12 @@ final class Tour {
 				else end();
 			}
 		});
-		nav.addView(back, new LinearLayout.LayoutParams(0, px(48), 1));
-		LinearLayout.LayoutParams nl = new LinearLayout.LayoutParams(0, px(48), 1);
-		nl.leftMargin = px(10);
-		nav.addView(next, nl);
+		// v3.030.06 (Viorel 30.12): the two buttons only as wide as their words ("Back" on the left, "Next" on the right)
+		back.setPadding(px(22), 0, px(22), 0);
+		next.setPadding(px(22), 0, px(22), 0);
+		nav.addView(back, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)));
+		nav.addView(new View(a), new LinearLayout.LayoutParams(0, 1, 1));
+		nav.addView(next, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)));
 		LinearLayout.LayoutParams nvl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		nvl.topMargin = px(10);
 		nvl.rightMargin = px(4);
@@ -391,7 +425,7 @@ final class Tour {
 	private int fit(int cw, int max) {
 		float sp = a.getResources().getDisplayMetrics().scaledDensity * fs, min = Math.min(1, Math.max(0.6f, 12 / (14.5f * fs)));
 		int wide = View.MeasureSpec.makeMeasureSpec(cw, View.MeasureSpec.EXACTLY), free = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
-		int room = (cw - card.getPaddingLeft() - card.getPaddingRight() - px(14)) / 2 - px(20), ch;
+		int room = (cw - card.getPaddingLeft() - card.getPaddingRight() - px(14)) / 2 - px(46), ch; // v3.030.06: the buttons have 22 dp of padding on each side
 		ViewGroup.LayoutParams bl = bodyScroll.getLayoutParams();
 		bl.height = ViewGroup.LayoutParams.WRAP_CONTENT;
 		for (float k = 1;; k = Math.max(min, k - 0.05f)) {
@@ -430,6 +464,7 @@ final class Tour {
 			return;
 		}
 		Step s = steps.get(at);
+		float floor = this.floor > 0 && !(floorSkip != null && floorSkip.equals(s.mark)) ? this.floor : 0;
 		int[] cv = covered(w, h);
 		int L = cv[0] + px(12), T = Math.max(cv[1], topRoom) + px(8), R = w - cv[2] - px(12), B = h - cv[3] - px(10);
 		boolean large = large(w, h, dp), two = two(w, h, dp);
@@ -438,6 +473,8 @@ final class Tour {
 		// how far down the part may go: the card waits below it, on a phone upright and on a large screen
 		float limit = two ? B : B - ch - px(12);
 		RectF hole = null;
+		zoneTrue = null;
+		zoneShown = null;
 		boolean moves = false; // the part is on a page that scrolls
 		int[] r0 = new int[2];
 		ov.getLocationInWindow(r0); // the root may have padding (the system bars): the ring is placed in the overlay's own frame
@@ -496,6 +533,7 @@ final class Tour {
 		}
 		if (hole != null && floor > 0 && drawn == null) hole.bottom = Math.min(hole.bottom, floor - r0[1] - px(6));
 		if (hole != null && !hole.intersect(cv[0] + px(2), cv[1] + px(2), w - cv[2] - px(2), h - cv[3] - px(2))) hole = null;
+		zoneTrue = hole == null ? null : new RectF(hole.left + r0[0], hole.top + r0[1], hole.right + r0[0], hole.bottom + r0[1]);
 		// v3.023.03: the text does not fit and the part is small: the card takes the room left, the last line is not cut
 		if (hole != null && !large && !two && bodyScroll.getMeasuredHeight() < body.getMeasuredHeight()) {
 			// only what is free under the part or over it: the part stays whole in its ring
@@ -554,6 +592,7 @@ final class Tour {
 				else hole.bottom = Math.min(hole.bottom, y - px(12));
 			}
 		}
+		zoneShown = hole == null ? null : new RectF(hole.left + r0[0], hole.top + r0[1], hole.right + r0[0], hole.bottom + r0[1]);
 		dimView.set(hole != null && hole.width() > px(16) && hole.height() > px(16) ? hole : null, dark, accent, dp);
 		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ch, Gravity.TOP | Gravity.LEFT));
 		card.setTranslationX(x);

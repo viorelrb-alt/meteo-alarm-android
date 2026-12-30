@@ -163,7 +163,7 @@ final class ListsPanel {
 		tt.addView(st);
 		head.addView(tt, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		// v3.023.03: the (?) of the window
-		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.button((android.app.Activity) ctx, dark, title, SheetHelp.lists()));
+		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.tourButton((android.app.Activity) ctx, dark, title, SheetHelp.lists(), WinTours.lists()));
 		if (extra != null) for (View v : extra) {
 			LinearLayout.LayoutParams el = new LinearLayout.LayoutParams(v.getTag() instanceof Integer ? 0 : ViewGroup.LayoutParams.WRAP_CONTENT,
 					ViewGroup.LayoutParams.WRAP_CONTENT, v.getTag() instanceof Integer ? (Integer) v.getTag() : 0);
@@ -533,8 +533,8 @@ final class ListsPanel {
 				pick();
 			}
 		};
-		TextView b1 = button(busy ? Tr.t("Checking…", "Se verifică…") : again, true, check);
-		TextView b2 = button(Tr.t("Add a country", "Adaugă o țară"), false, add);
+		TextView b1 = (TextView) Tour.mark(button(busy ? Tr.t("Checking…", "Se verifică…") : again, true, check), "ls_check");
+		TextView b2 = (TextView) Tour.mark(button(Tr.t("Add a country", "Adaugă o țară"), false, add), "ls_add");
 		int need = Math.round(b1.getPaint().measureText(b1.getText().toString()) + b2.getPaint().measureText(b2.getText().toString())) + px(22 * 4 + 10);
 		LinearLayout bs = new LinearLayout(ctx);
 		if (need > (wide ? (inner - px(12)) * 42 / 100 - px(28) : inner - px(28))) {
@@ -585,7 +585,7 @@ final class ListsPanel {
 		TextView hd = text(13, true, dim());
 		hd.setText((Tr.t("On the phone", "În telefon") + " · " + n + " " + (n == 1 ? Tr.t("country", "țară") : Tr.t("countries", "țări")) + (total > 0 ? " · " + mb(total) : "")).toUpperCase());
 		hd.setPadding(px(4), px(2), 0, px(6));
-		out.addView(hd);
+		out.addView(Tour.mark(hd, "ls_countries"));
 		LinearLayout c = card();
 		c.setPadding(px(14), px(4), px(14), px(4));
 		List<View> rows = new ArrayList<View>();
@@ -666,6 +666,7 @@ final class ListsPanel {
 
 	private LinearLayout autoCard() {
 		LinearLayout c = card();
+		Tour.mark(c, "ls_auto");
 		c.setOrientation(LinearLayout.HORIZONTAL);
 		c.setGravity(Gravity.CENTER_VERTICAL);
 		LinearLayout tx = new LinearLayout(ctx);

@@ -63,7 +63,7 @@ public final class LogActivity extends Activity {
 		LinearLayout th = new LinearLayout(this);
 		th.setGravity(Gravity.CENTER_VERTICAL);
 		th.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		th.addView(SheetHelp.button(this, dark, Tr.t("Diary (log)", "Jurnal"), SheetHelp.log()));
+		th.addView(SheetHelp.tourButton(this, dark, Tr.t("Diary (log)", "Jurnal"), SheetHelp.log(), WinTours.log()));
 		col.addView(th);
 		TextView sub = new TextView(this);
 		sub.setTypeface(Fonts.reg(this));
@@ -71,7 +71,7 @@ public final class LogActivity extends Activity {
 		sub.setTextSize(13);
 		sub.setTextColor(ro.meteoalarm.android.core.Theme.dim(dark));
 		sub.setPadding(0, (int) (2 * dp), 0, (int) (8 * dp));
-		col.addView(sub);
+		col.addView(Tour.mark(sub, "lg_size"));
 
 		String text = Log.export(this);
 		// The newest at the end; long diaries are shown from their last 400 KB (the file has it all).
@@ -85,7 +85,7 @@ public final class LogActivity extends Activity {
 		body.setTextIsSelectable(true);
 		final ScrollView sv = new ScrollView(this);
 		sv.addView(body);
-		col.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+		col.addView(Tour.mark(sv, "lg_see"), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		sv.post(new Runnable() {
 			public void run() {
 				sv.fullScroll(View.FOCUS_DOWN);
@@ -109,7 +109,7 @@ public final class LogActivity extends Activity {
 				finish();
 			}
 		}), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		col.addView(row);
+		col.addView(Tour.mark(row, "lg_share"));
 		// v2.289: the same top zone as on every page; before Android 11 the plain page (Edge.pad).
 		View zone = TopBand.zone(this, col, dark, Region.clk12(this, ro.meteoalarm.android.core.Cities.City.fromKey(Fetcher.prefs(this).getString("city", ""))));
 		setContentView(zone);

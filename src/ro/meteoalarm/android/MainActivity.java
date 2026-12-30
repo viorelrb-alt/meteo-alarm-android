@@ -4480,7 +4480,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.200 (Viorel): "Towns", with farmer mode "Towns & Parcels" (the parcels in the same card).
 		final boolean farmer = prefs.getBoolean("farmer", false);
 		// v2.281 (Viorel 01.12): the section is called "Locații".
-		p.section(farmer ? Tr.t("Towns & Parcels", "Locații & Parcele") : Tr.t("Towns", "Locații"), false);
+		p.section(farmer ? Tr.t("Towns & Parcels", "Locații & Parcele") : Tr.t("Towns", "Locații"), false); p.markSection("st_towns");
 		final Runnable towns = new Runnable() {
 			public void run() {
 				onCity(s.btnMenu);
@@ -4531,7 +4531,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.280 (Viorel 01.12): no Advanced functions card: Farmer is in System & support, the
 		// Earthquakes page in Alerts & behaviour (first, only while the notifications are on).
 		// Alerts & behaviour.
-		p.section(Tr.t("Alerts & behaviour", "Alerte & Comportament"), false);
+		p.section(Tr.t("Alerts & behaviour", "Alerte & Comportament"), false); p.markSection("st_alerts");
 		// v2.200 (Viorel): the rows in a fixed order (see below).
 		final List<Object[]> al = new ArrayList<Object[]>();
 		al.add(new Object[] { Tr.t("Auto location", "Localizare auto"), new Runnable() {
@@ -4647,7 +4647,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 										uh[0].set(false, modes[1] + "  ▾");
 									}
 								}, Tr.t("Cancel", "Anulează"));
-						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update());
+						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update(), WinTours.updateMode());
 					}
 				});
 				ug[0].setVisibility(updMore ? View.VISIBLE : View.GONE);
@@ -4723,7 +4723,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		for (Object[] r : al) ((Runnable) r[1]).run();
 		// Preferences & display (v2.190, Viorel: after the alerts; in landscape the right column).
 		p.nextColumn();
-		p.section(Tr.t("Preferences & display", "Preferințe & Afișaj"), false);
+		p.section(Tr.t("Preferences & display", "Preferințe & Afișaj"), false); p.markSection("st_prefs");
 		final SettingsPanel.Handle[] hu = new SettingsPanel.Handle[1];
 		hu[0] = p.segmented("thermo", Tr.t("Temperature", "Temperatură"), new String[] { "°C", "°F" }, s.unitF ? 1 : 0, new SettingsPanel.Choice() {
 			public void chose(int k) {
@@ -4828,7 +4828,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				});
 		// v3.010 (Fermier 3.0, faza 1.a; Viorel 26.12): a switch, off at the start, under the themes, only with Farmer mode on.
 		if (farmer) {
-			p.section("Fermier 3.0", false);
+			p.section("Fermier 3.0", false); p.markSection("st_f3");
 			final boolean f3 = Demo3.on(this);
 			final SettingsPanel.Handle[] hf = new SettingsPanel.Handle[1], hp = new SettingsPanel.Handle[1];
 			hf[0] = p.toggle("f3", Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Demo3.sub(f3), f3, new Runnable() {
@@ -4859,7 +4859,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {
-			p.section(Tr.t("Hidden mode", "Mod ascuns"), true);
+			p.section(Tr.t("Hidden mode", "Mod ascuns"), true); p.markSection("st_hidden");
 			p.toggle("flask", Tr.t("Test mode · USA", "Mod de test · SUA"), Tr.t("On · the app believes it is in the US", "Pornit · aplicația se crede în SUA"), true, new Runnable() {
 				public void run() {
 					prefs.edit().putBoolean("usTest", false).apply();
@@ -5399,7 +5399,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		quakesOpen = true;
 		tornOpen = false;
 		help.begin(Tr.t("Earthquakes", "Cutremure"), Tr.t("Close", "Închide"), s.dark);
-		help.about(Tr.t("Earthquakes", "Cutremure"), SheetHelp.quakes());
+		help.about(Tr.t("Earthquakes", "Cutremure"), SheetHelp.quakes(), WinTours.quakes());
 		help.setOnClose(new Runnable() {
 			public void run() {
 				quakesOpen = false;
@@ -6276,7 +6276,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		sheet.show(Tr.t("Sources and licences", "Surse și licențe"), "", null, null, Tr.t("Close", "Închide"));
 		sheet.sizeBar(true);
 		int dp = getResources().getConfiguration().screenWidthDp;
-		sheet.about(this, s.dark, Tr.t("Sources and licences", "Surse și licențe"), SheetHelp.sources());
+		sheet.about(this, s.dark, Tr.t("Sources and licences", "Surse și licențe"), SheetHelp.sources(), WinTours.sources());
 		sheet.columns(SourcesText.columns(s.dark, dp >= 1100 ? 3 : dp >= 600 ? 2 : 1));
 		sheet.setLeft(Tr.t("About", "Despre"), new Runnable() {
 			public void run() {

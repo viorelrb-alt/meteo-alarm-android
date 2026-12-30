@@ -588,6 +588,11 @@ final class CropUi {
 	}
 
 	/** The field's box (a field made with into = null). */
+	private static EditText mk(EditText e, String key) {
+		Tour.mark(boxOf(e), key);
+		return e;
+	}
+
 	private static View boxOf(EditText e) {
 		return (View) e.getTag();
 	}
@@ -708,12 +713,12 @@ final class CropUi {
 					save(p, null, date[0], where[0], q, false, note);
 				}
 			});
-			c.addView(same, k.lp(-1, -2, 4));
+			c.addView(Tour.mark(same, "same"), k.lp(-1, -2, 4));
 		}
-		c.addView(dBox, k.lp(-1, -2, 10));
-		c.addView(amt, k.lp(-1, -2, 8));
+		c.addView(Tour.mark(dBox, "date"), k.lp(-1, -2, 10));
+		c.addView(Tour.mark(amt, "amount"), k.lp(-1, -2, 8));
 		where(c, p, st, where, true);
-		c.addView(boxOf(note), k.lp(-1, -2, 10));
+		c.addView(Tour.mark(boxOf(note), "note"), k.lp(-1, -2, 10));
 		convert(p, st, where[0], q, false, conv);
 		deleteButton(c, p, old);
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
@@ -721,6 +726,7 @@ final class CropUi {
 				save(p, old, date[0], where[0], q, m3[0], note);
 			}
 		});
+		sheet.tour(WinTours.irrigation());
 		sheet.show(c);
 	}
 
@@ -771,28 +777,28 @@ final class CropUi {
 		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" };
-		c.addView(dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 4));
+		c.addView(Tour.mark(dateBox(date, Tr.t("Date", "Data")), "date"), k.lp(-1, -2, 4));
 		final EditText rain = k.field(null, Tr.t("Rain (gauge), mm", "Ploaie (pluviometru), mm"), old != null ? fmtNum(old, "rain") : "", "—", true);
 		final EditText soil = k.field(null, Tr.t("Soil moisture, %", "Umiditate sol, %"), old != null ? fmtNum(old, "soil") : "", "—", true);
 		final EditText mn = k.field(null, Tr.t("Low temp., °C", "Temp. minimă, °C"), old != null ? fmtNum(old, "min") : "", "—", true);
 		final EditText mx = k.field(null, Tr.t("High temp., °C", "Temp. maximă, °C"), old != null ? fmtNum(old, "max") : "", "—", true);
-		c.addView(two(boxOf(rain), boxOf(soil)), k.lp(-1, -2, 8));
-		c.addView(two(boxOf(mn), boxOf(mx)), k.lp(-1, -2, 8));
+		c.addView(two(Tour.mark(boxOf(rain), "m_rain"), Tour.mark(boxOf(soil), "m_soil")), k.lp(-1, -2, 8));
+		c.addView(two(Tour.mark(boxOf(mn), "m_tmin"), Tour.mark(boxOf(mx), "m_tmax")), k.lp(-1, -2, 8));
 		c.addView(k.caps(Tr.t("You saw", "Ai văzut")));
 		final String[] seenKeys = { "frost", "hail", "ice", "pool" };
 		final String[] seenNames = { Tr.t("Hoarfrost", "Brumă"), Tr.t("Hail", "Grindină"), Tr.t("Glaze ice", "Polei"), Tr.t("Pooling", "Băltire") };
 		final boolean[] seen = new boolean[4];
 		if (old != null) for (int i = 0; i < 4; i++) seen[i] = old.get("seen").contains(seenKeys[i]);
-		c.addView(k.chipsWrap(seenNames, seen, true, new UiKit.Pick() {
+		c.addView(Tour.mark(k.chipsWrap(seenNames, seen, true, new UiKit.Pick() {
 			public void pick(int i) {
 				if (i >= 0) seen[i] = !seen[i];
 			}
-		}));
+		}), "m_seen"));
 		where(c, p, st, where, true);
 		Farm.Data d = Parcels.data(a, p.id);
 		if (d != null && old == null) {
 			int t = d.dayIndex(today());
-			if (t >= 0) c.addView(k.text(Tr.t("The estimate for today: rain ", "Estimarea pentru azi: ploaie ") + n1(d.dRain[t]) + " mm, " + Tr.t("low ", "minima ") + n1(d.dMin[t]) + " °C.", 13, k.dim, false), k.lp(-1, -2, 8));
+			if (t >= 0) c.addView(Tour.mark(k.text(Tr.t("The estimate for today: rain ", "Estimarea pentru azi: ploaie ") + n1(d.dRain[t]) + " mm, " + Tr.t("low ", "minima ") + n1(d.dMin[t]) + " °C.", 13, k.dim, false), "m_est"), k.lp(-1, -2, 8));
 		}
 		c.addView(k.text(Tr.t("Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as \"measured\".",
 				"Completezi doar ce ai măsurat. Valorile tale înlocuiesc estimarea zilei în statistici și apar marcate „măsurat”."), 13, k.dim, false), k.lp(-1, -2, 6));
@@ -817,6 +823,7 @@ final class CropUi {
 				keep(p, e, old == null, "măsurătoare");
 			}
 		});
+		sheet.tour(WinTours.measurement());
 		sheet.show(c);
 	}
 
@@ -839,8 +846,8 @@ final class CropUi {
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" },
 				time = { old != null && old.time.length() == 5 ? old.time : String.format(Locale.US, "%02d:%02d", now.get(Calendar.HOUR_OF_DAY), now.get(Calendar.MINUTE)) };
 		// v2.347: date and time side by side when both fit whole
-		c.addView(new Pair(a, dateBox(date, Tr.t("Date", "Data")), timeBox(time), k.px(8)), k.lp(-1, -2, 4));
-		final EditText prod = k.field(c, Tr.t("Product", "Produs"), old != null ? old.get("product") : "", Tr.t("e.g. Fungicide X", "ex. Fungicid X"), false);
+		c.addView(Tour.mark(new Pair(a, dateBox(date, Tr.t("Date", "Data")), timeBox(time), k.px(8)), "date"), k.lp(-1, -2, 4));
+		final EditText prod = mk(k.field(c, Tr.t("Product", "Produs"), old != null ? old.get("product") : "", Tr.t("e.g. Fungicide X", "ex. Fungicid X"), false), "tr_product");
 		prod.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		List<String> used = CropStore.products(a);
 		if (!used.isEmpty()) {
@@ -858,18 +865,18 @@ final class CropUi {
 			c.addView(products, k.lp(-1, -2, 8));
 		}
 		// v2.360: the active substance, from the label; the treatment register of the PDF prints it after the product
-		final EditText subst = k.field(c, Tr.t("Active substance (optional)", "Substanță activă (opțional)"), old != null ? old.get("subst") : "", Tr.t("from the label", "de pe etichetă"), false);
+		final EditText subst = mk(k.field(c, Tr.t("Active substance (optional)", "Substanță activă (opțional)"), old != null ? old.get("subst") : "", Tr.t("from the label", "de pe etichetă"), false), "tr_active");
 		subst.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		final String[] typeKeys = { "fungicide", "insecticide", "herbicide", "foliar" };
 		final String[] typeNames = { Tr.t("Fungicide", "Fungicid"), Tr.t("Insecticide", "Insecticid"), Tr.t("Herbicide", "Erbicid"), Tr.t("Foliar", "Foliar") };
 		final int[] type = { old != null ? java.util.Arrays.asList(typeKeys).indexOf(old.get("type")) : -1 };
 		boolean[] typeOn = new boolean[typeNames.length];
 		if (type[0] >= 0) typeOn[type[0]] = true;
-		c.addView(k.chipsWrap(typeNames, typeOn, false, new UiKit.Pick() {
+		c.addView(Tour.mark(k.chipsWrap(typeNames, typeOn, false, new UiKit.Pick() {
 			public void pick(int i) {
 				type[0] = i;
 			}
-		}), k.lp(-1, -2, 10));
+		}), "tr_type"), k.lp(-1, -2, 10));
 		final boolean[] kg = { old != null && old.get("unit").equals("kg/ha") };
 		final EditText dose = k.field(null, Tr.t("Dose (optional)", "Doză (opțional)"), old != null ? fmtNum(old, "dose") : "", "0,8", true);
 		LinearLayout dr = k.row();
@@ -881,14 +888,14 @@ final class CropUi {
 				kg[0] = i == 1;
 			}
 		}), ul);
-		c.addView(dr, k.lp(-1, -2, 8));
+		c.addView(Tour.mark(dr, "tr_dose"), k.lp(-1, -2, 8));
 		// v2.347: the pre-harvest interval, from the product's label (the app does not know it)
-		final EditText phi = k.field(c, Tr.t("Pre-harvest interval (days)", "Timp de pauză (zile până la recoltare)"), old != null ? old.get("phi") : "", "14", true);
+		final EditText phi = mk(k.field(c, Tr.t("Pre-harvest interval (days)", "Timp de pauză (zile până la recoltare)"), old != null ? old.get("phi") : "", "14", true), "tr_phi");
 		phi.setInputType(InputType.TYPE_CLASS_NUMBER);
 		where(c, p, st, where, true);
 		final TextView verdict = k.text("", 14, k.ink, false);
 		verdict.setPadding(k.px(12), k.px(10), k.px(12), k.px(10));
-		c.addView(verdict, k.lp(-1, -2, 10));
+		c.addView(Tour.mark(verdict, "tr_verdict"), k.lp(-1, -2, 10));
 		final Runnable check = new Runnable() {
 			public void run() {
 				sprayCheck(p, date[0], time[0], verdict);
@@ -950,6 +957,7 @@ final class CropUi {
 				if (back != null) back.run();
 			}
 		});
+		sheet.tour(WinTours.treatment());
 		sheet.show(c);
 	}
 
@@ -1018,8 +1026,8 @@ final class CropUi {
 		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" };
-		c.addView(dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 4));
-		final EditText t = k.field(c, Tr.t("Note", "Notă"), old != null ? old.get("text") : "", Tr.t("what you saw or did", "ce ai văzut sau ai făcut"), false);
+		c.addView(Tour.mark(dateBox(date, Tr.t("Date", "Data")), "date"), k.lp(-1, -2, 4));
+		final EditText t = mk(k.field(c, Tr.t("Note", "Notă"), old != null ? old.get("text") : "", Tr.t("what you saw or did", "ce ai văzut sau ai făcut"), false), "note");
 		t.setSingleLine(false);
 		t.setMinLines(3);
 		t.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES | InputType.TYPE_TEXT_FLAG_MULTI_LINE);
@@ -1040,6 +1048,7 @@ final class CropUi {
 				keep(p, e, old == null, "notă");
 			}
 		});
+		sheet.tour(WinTours.note());
 		sheet.show(c);
 	}
 
@@ -1058,8 +1067,8 @@ final class CropUi {
 		double sum = Crops.sumFilled(cr, s.sow, today(), days, p.lat), total = Crops.total(cr.type, s.mat);
 		int est = Double.isNaN(sum) ? -1 : Agro.stage(cr.type, sum, s.mat);
 		final String[] names = Agro.stageNames(cr.type);
-		c.addView(k.text(Tr.t("Estimated: ", "Estimată: ") + (est >= 0 ? names[est].toLowerCase(loc()) : Tr.t("before emergence", "înainte de răsărire"))
-				+ (Double.isNaN(sum) ? "" : " · " + Math.round(sum) + Tr.t(" of ", " din ") + String.format(Locale.ROOT, "%,d", Math.round(total)).replace(',', ' ') + " °C·" + Tr.t("days", "zile")), 15, k.ink, false), k.lp(-1, -2, 4));
+		c.addView(Tour.mark(k.text(Tr.t("Estimated: ", "Estimată: ") + (est >= 0 ? names[est].toLowerCase(loc()) : Tr.t("before emergence", "înainte de răsărire"))
+				+ (Double.isNaN(sum) ? "" : " · " + Math.round(sum) + Tr.t(" of ", " din ") + String.format(Locale.ROOT, "%,d", Math.round(total)).replace(',', ' ') + " °C·" + Tr.t("days", "zile")), 15, k.ink, false), "ph_est"), k.lp(-1, -2, 4));
 		c.addView(bar((float) (Double.isNaN(sum) ? 0 : Math.min(1, sum / total))), k.lp(-1, k.px(10), 8));
 		c.addView(k.caps(Tr.t("Have you seen another phase?", "Ai observat altă fază?")));
 		final int[] pick = { s.seen >= 0 ? s.seen : est };
@@ -1067,13 +1076,13 @@ final class CropUi {
 		if (pick[0] >= 0 && pick[0] < on.length) on[pick[0]] = true;
 		String[] low = new String[names.length];
 		for (int j = 0; j < names.length; j++) low[j] = names[j].toLowerCase(loc());
-		c.addView(k.chipsWrap(low, on, false, new UiKit.Pick() {
+		c.addView(Tour.mark(k.chipsWrap(low, on, false, new UiKit.Pick() {
 			public void pick(int j) {
 				pick[0] = j;
 			}
-		}));
+		}), "ph_seen"));
 		final String[] date = { s.seenOn.length() == 10 ? s.seenOn : today() };
-		c.addView(dateBox(date, Tr.t("Date seen", "Data observării")), k.lp(-1, -2, 10));
+		c.addView(Tour.mark(dateBox(date, Tr.t("Date seen", "Data observării")), "date"), k.lp(-1, -2, 10));
 		c.addView(k.text(Tr.t("The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.",
 				"Faza observată apare cu punct albastru și intră în istoric; estimările următoare pornesc de la ea."), 13, k.dim, false), k.lp(-1, -2, 8));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
@@ -1091,6 +1100,7 @@ final class CropUi {
 				keep(p, e, true, "fază observată " + names[pick[0]]);
 			}
 		});
+		sheet.tour(WinTours.phase());
 		sheet.show(c);
 	}
 
@@ -1108,12 +1118,12 @@ final class CropUi {
 		final String[] date = { today() };
 		String until = CropStore.phiUntil(a, p.id, st.split() ? String.valueOf(s.code) : "", today());
 		if (until.length() > 0) c.addView(phiLine(until), k.lp(-1, -2, 4));
-		c.addView(dateBox(date, Tr.t("Harvest date", "Data recoltării")), k.lp(-1, -2, 4));
+		c.addView(Tour.mark(dateBox(date, Tr.t("Harvest date", "Data recoltării")), "date"), k.lp(-1, -2, 4));
 		final double area = CropStore.hectares(p, st, i);
 		final EditText y = k.field(null, Tr.t("Yield (optional), t/ha", "Producție (opțional), t/ha"), "", "6,2", true);
 		final LinearLayout tot = k.tapBox(Tr.t("Total", "Total"), "–", null, null);
 		tot.setClickable(false);
-		c.addView(two(boxOf(y), tot), k.lp(-1, -2, 8));
+		c.addView(two(Tour.mark(boxOf(y), "hv_yield"), Tour.mark(tot, "hv_total")), k.lp(-1, -2, 8));
 		y.addTextChangedListener(new android.text.TextWatcher() {
 			public void beforeTextChanged(CharSequence q, int a1, int b1, int c1) {
 			}
@@ -1131,10 +1141,10 @@ final class CropUi {
 		final EditText moist = k.field(null, Tr.t("Moisture, % (optional)", "Umiditate, % (opțional)"), "", "14", true);
 		final EditText loss = k.field(null, Tr.t("Losses, kg/ha (optional)", "Pierderi, kg/ha (opțional)"), "", "", true);
 		if (full) {
-			c.addView(boxOf(moist), k.lp(-1, -2, 8));
+			c.addView(Tour.mark(boxOf(moist), "hv_moist"), k.lp(-1, -2, 8));
 			c.addView(boxOf(loss), k.lp(-1, -2, 8));
 		}
-		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", full ? Tr.t("crop lodged at the edge", "lan culcat pe margine") : Tr.t("moisture 14%", "umiditate 14%"), false);
+		final EditText note = mk(k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", full ? Tr.t("crop lodged at the edge", "lan culcat pe margine") : Tr.t("moisture 14%", "umiditate 14%"), false), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		String others = st.split() && st.subs.size() > 1 ? Tr.t(" The other subparcels keep their crops.", " Celelalte subparcele își continuă cultura.") : "";
 		c.addView(k.text(Tr.t("After saving, the crop goes into the parcel's history and the field rests until the next crop.",
@@ -1173,6 +1183,7 @@ final class CropUi {
 				keep(p, e, true, "recoltat " + (cr != null ? cr.key : s.crop) + (Double.isNaN(v) ? "" : " " + n1(v) + " t/ha"));
 			}
 		});
+		sheet.tour(WinTours.harvest());
 		sheet.show(c);
 	}
 
@@ -1201,7 +1212,7 @@ final class CropUi {
 		LinearLayout c = k.col();
 		c.addView(k.text(cr.name() + (s.variety.length() > 0 ? " · " + s.variety : ""), 16, k.ink, true), k.lp(-1, -2, 4));
 		final String[] date = { today() };
-		c.addView(dateBox(date, Tr.t("Date of the loss", "Data pierderii")), k.lp(-1, -2, 8));
+		c.addView(Tour.mark(dateBox(date, Tr.t("Date of the loss", "Data pierderii")), "date"), k.lp(-1, -2, 8));
 		LinearLayout why = k.col();
 		why.addView(k.caps(Tr.t("Cause", "Motivul")));
 		final int[] cause = { -1 };
@@ -1212,7 +1223,7 @@ final class CropUi {
 				cause[0] = j;
 			}
 		}));
-		c.addView(why);
+		c.addView(Tour.mark(why, "lost_why"));
 		final double area = CropStore.hectares(p, st, i);
 		final boolean[] whole = { true };
 		LinearLayout how = k.col();
@@ -1230,7 +1241,7 @@ final class CropUi {
 			}
 		}));
 		how.addView(part);
-		c.addView(how);
+		c.addView(Tour.mark(how, "lost_how"));
 		pc.addTextChangedListener(new android.text.TextWatcher() {
 			public void beforeTextChanged(CharSequence q, int a1, int b1, int c1) {
 			}
@@ -1243,7 +1254,7 @@ final class CropUi {
 			public void afterTextChanged(android.text.Editable q) {
 			}
 		});
-		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false);
+		final EditText note = mk(k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		c.addView(k.text(stays ? Tr.t("The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.", "Pierderea intră în istoricul parcelei. Livada sau via rămâne pe parcelă.")
 				: Tr.t("The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.",
@@ -1287,6 +1298,7 @@ final class CropUi {
 				if (all && !stays && resow != null) resowAsk(p, s.code);
 			}
 		});
+		sheet.tour(WinTours.lost());
 		sheet.show(c);
 	}
 
@@ -1402,14 +1414,16 @@ final class CropUi {
 		LinearLayout c = k.col();
 		if (d[2].length() > 0) c.addView(k.text(d[2], 15, k.ink, false), k.lp(-1, -2, 4));
 		final String[] date = { e.date };
-		c.addView(dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 10));
+		c.addView(Tour.mark(dateBox(date, Tr.t("Date", "Data")), "date"), k.lp(-1, -2, 10));
 		deleteButton(c, p, e);
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "del");
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				e.date = date[0];
 				keep(p, e, false, e.kind + " " + e.date);
 			}
 		});
+		sheet.tour(WinTours.editRecord());
 		sheet.show(c);
 	}
 
@@ -1428,7 +1442,8 @@ final class CropUi {
 			}
 		});
 		seasons.setTag(Columns.KEEP);
-		c.addView(seasons);
+		c.addView(Tour.mark(seasons, "hi_seasons"));
+		final boolean[] firstBox = { false };
 		String year = "";
 		LinearLayout box = null;
 		for (int i = evs.size() - 1; i >= 0; i--) {
@@ -1440,10 +1455,14 @@ final class CropUi {
 				box = k.cardBox();
 				box.setPadding(k.px(12), k.px(2), k.px(12), k.px(2));
 				c.addView(box);
+				if (!firstBox[0]) {
+					firstBox[0] = true;
+					Tour.mark(box, "hi_list");
+				}
 			} else if (box != null) box.addView(rule());
 			if (box != null) box.addView(evRow(p, st, e));
 		}
-		if (evs.isEmpty()) c.addView(k.text(Tr.t("Nothing recorded yet.", "Nimic înregistrat încă."), 15, k.dim, false), k.lp(-1, -2, 8));
+		if (evs.isEmpty()) c.addView(Tour.mark(k.text(Tr.t("Nothing recorded yet.", "Nimic înregistrat încă."), 15, k.dim, false), "hi_empty"), k.lp(-1, -2, 8));
 		final List<Object[]> bin = CropStore.bin(a, p.id);
 		if (!bin.isEmpty()) {
 			c.addView(k.caps(Tr.t("Deleted · tap to bring back", "Șterse · atinge ca să le aduci înapoi")));
@@ -1470,10 +1489,11 @@ final class CropUi {
 				});
 				bb.addView(r);
 			}
-			c.addView(bb);
+			c.addView(Tour.mark(bb, "hi_deleted"));
 		}
 		c.addView(k.text(Tr.t("A tap on a record changes its date or values, or deletes it.", "O atingere pe o înregistrare îi schimbă data sau valorile, sau o șterge."), 12.5f, k.dim, false), k.lp(-1, -2, 10));
 		Log.i(a, "FERMIER", "istoricul parcelei " + p.name + " (" + evs.size() + " fapte)");
+		sheet.tour(WinTours.history());
 		sheet.show(c);
 	}
 
@@ -1531,11 +1551,11 @@ final class CropUi {
 		if (list.size() < 2) {
 			TextView none = k.text(Tr.t("Comparison appears after the second harvest.", "Compararea apare după a doua recoltă."), 15, k.ink, false);
 			none.setTag(Columns.KEEP);
-			c.addView(none, k.lp(-1, -2, 4));
+			c.addView(Tour.mark(none, "se_empty"), k.lp(-1, -2, 4));
 		} else {
 			TextView how = k.text(Tr.t("Tick two seasons, then Compare.", "Bifează două sezoane, apoi Compară."), 14, k.dim, false);
 			how.setTag(Columns.KEEP);
-			c.addView(how, k.lp(-1, -2, 4));
+			c.addView(Tour.mark(how, "se_hint"), k.lp(-1, -2, 4));
 		}
 		final List<LinearLayout> cards = new ArrayList<LinearLayout>();
 		final List<TextView> ticks = new ArrayList<TextView>();
@@ -1600,6 +1620,7 @@ final class CropUi {
 					}
 				});
 			}
+			if (i == 0) Tour.mark(card, "se_card");
 			c.addView(card, k.lp(-1, -2, 8));
 		}
 		if (list.size() > 1) {
@@ -1633,6 +1654,7 @@ final class CropUi {
 			show[0].run();
 		}
 		Log.i(a, "FERMIER", "sezoanele parcelei " + p.name + " (" + list.size() + ")");
+		sheet.tour(WinTours.seasons());
 		sheet.show(c);
 	}
 
@@ -1694,6 +1716,7 @@ final class CropUi {
 			}
 		}), k.lp(-1, -2, 4));
 		Log.i(a, "FERMIER", "compar două sezoane pe " + p.name + ": " + x.harvest + " și " + y.harvest);
+		sheet.tour(WinTours.compare());
 		sheet.show(c);
 	}
 

@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.030.05 · 30.12.2026
+Aktuelle Version: v.3.030.06 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
+»+ 3.030.06 @help Anleitung in Fenstern|Tippe auf (?) und die Teile des Fensters leuchten nacheinander auf, mit Erklärungen.
 »+ 3.030 @f3 Volleres Journal|Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 »+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.
 »+ 2.334 @houses Ganz Europa und die USA|Orte in Europa und den USA hinzufügen, mit Karten, die offline funktionieren.
@@ -8,6 +9,7 @@ Aktuelle Version: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
 »+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
 »+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.030.06 Verbesserungen der Oberfläche
 »* 3.030.05 Korrekturen und stabilerer Betrieb
 »* 3.030.04 Korrekturen und stabilerer Betrieb
 »* 3.030.03 Korrekturen und stabilerer Betrieb
@@ -16,6 +18,7 @@ Aktuelle Version: v.3.030.05 · 30.12.2026
 »* 3.029.01 Verbesserungen der Oberfläche
 »* 3.029 Verbesserungen der Oberfläche
 »* 3.028.02 Korrekturen und stabilerer Betrieb
+»@help Eine Anleitung in jedem Fenster|Das (?) im Titel eines Fensters startet eine Tour: Die Teile leuchten nacheinander auf und du siehst, was jedes tut. Bei großer Schrift werden Wörter auf Schaltflächen nicht mehr getrennt.
 »@f3 Fermier 3.0 · das volle Journal|Bei der Saat kannst du Saatdichte, Reihen und Dünger ergänzen; „Notiz“ hat Beobachtung für Unkraut, Krankheiten, Schädlinge und Pflanzen pro m²; bei der Ernte kannst du Feuchte und Verluste eintragen. Hafer steht in der Kulturliste.
 »@today Testdatum|„Testdatum“ lässt die Beispiele an einem Tag deiner Wahl leben.
 »@info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.

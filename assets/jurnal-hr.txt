@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.030.05 · 30.12.2026
+Trenutačna verzija: v.3.030.06 · 30.12.2026
 » Ukratko, što donosi ova verzija:
+»+ 3.030.06 @help Vodič u prozorima|Dodirni (?) i dijelovi prozora redom se osvijetle, uz objašnjenja.
 »+ 3.030 @f3 Potpuniji dnevnik|Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
 »+ 3.020 @f3 Poljoprivrednik 3.0|Zabilježite prskanje, sjetvu i žetvu s nekoliko dodira.
 »+ 2.334 @houses Cijela Europa i SAD|Dodajte mjesta u Europi i SAD-u, s kartama koje rade bez interneta.
@@ -8,6 +9,7 @@ Trenutačna verzija: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+»* 3.030.06 Poboljšanja sučelja
 »* 3.030.05 Ispravci i stabilniji rad
 »* 3.030.04 Ispravci i stabilniji rad
 »* 3.030.03 Ispravci i stabilniji rad
@@ -16,6 +18,7 @@ Trenutačna verzija: v.3.030.05 · 30.12.2026
 »* 3.029.01 Poboljšanja sučelja
 »* 3.029 Poboljšanja sučelja
 »* 3.028.02 Ispravci i stabilniji rad
+»@help Vodič u svakom prozoru|(?) u naslovu prozora pokreće obilazak: dijelovi se redom osvijetle i vidiš što koji radi. Kod velikog teksta riječi na gumbima se više ne lome.
 »@f3 Fermier 3.0 · potpuni dnevnik|Pri sjetvi možete dodati gustoću, redove i gnojivo; „Bilješka“ ima Opažanje za korove, bolesti, štetnike i biljke po m²; pri žetvi možete upisati vlagu i gubitke. Zob je na popisu usjeva.
 »@today Probni datum|„Probni datum“ pušta primjere da žive u danu koji odaberete.
 »@info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.

@@ -558,6 +558,8 @@ final class SplitWindow {
 				count((int) v);
 			}
 		});
+				Tour.mark((View) n.getTag(), "sp_n");
+		sheet.tour(WinTours.splitParts());
 		sheet.show(c);
 	}
 
@@ -1191,7 +1193,8 @@ final class SplitWindow {
 				choose(p, true, "", -1);
 			}
 		}));
-		c.addView(w, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(w, "pn_crop"), k.lp(-1, -2, 4));
+		sheet.tour(WinTours.splitCrop());
 		sheet.show(c);
 	}
 

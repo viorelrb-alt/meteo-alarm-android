@@ -1,5 +1,6 @@
-Nuvarande version: v.3.030.05 · 30.12.2026
+Nuvarande version: v.3.030.06 · 30.12.2026
 » Kort sagt, vad den här versionen ger:
+»+ 3.030.06 @help Guide i fönstren|Tryck på (?) så lyser fönstrets delar upp en efter en, med förklaringar.
 »+ 3.030 @f3 En fylligare journal|Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
 »+ 3.020 @f3 Lantbrukare 3.0|Anteckna sprutning, sådd och skörd med några tryck.
 »+ 2.334 @houses Hela Europa och USA|Lägg till orter i Europa och USA, med kartor som fungerar offline.
@@ -8,6 +9,7 @@ Nuvarande version: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.030.06 Förbättringar av gränssnittet
 »* 3.030.05 Rättningar och stabilare drift
 »* 3.030.04 Rättningar och stabilare drift
 »* 3.030.03 Rättningar och stabilare drift
@@ -16,6 +18,7 @@ Nuvarande version: v.3.030.05 · 30.12.2026
 »* 3.029.01 Förbättringar av gränssnittet
 »* 3.029 Förbättringar av gränssnittet
 »* 3.028.02 Rättningar och stabilare drift
+»@help En guide i varje fönster|(?) i ett fönsters titel startar en rundtur: delarna lyser upp en efter en och du ser vad var och en gör. Vid stor text bryts orden på knapparna inte längre.
 »@f3 Fermier 3.0 · den fullständiga journalen|Vid sådd kan du lägga till täthet, rader och gödsel; ”Anteckning” har Observation för ogräs, sjukdomar, skadedjur och plantor per m²; vid skörd kan du skriva vattenhalt och förluster. Havre finns i grödlistan.
 »@today Testdatum|”Testdatum” låter exemplen leva på en dag du väljer.
 »@info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
