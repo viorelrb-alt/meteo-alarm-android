@@ -4800,9 +4800,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					onMenu();
 				}
 			});
-			// v3.031 (Viorel 30.12): the farmer's guide, the round book; "Oprește ghidul" in it switches it off, here it comes back
+			// v3.031 (Viorel 30.12): the farmer's guide, the robot; "Oprește ghidul" in it switches it off, here it comes back
 			final boolean gd = Companion.on(this);
-			p.toggle("book", Tr.t("Guide for the farmer", "Ghid pentru fermier"), gd ? Tr.t("On · the round book asks what you want to do", "Pornit · cartea rotundă te întreabă ce vrei să faci")
+			p.toggle("book", Tr.t("Guide for the farmer", "Ghid pentru fermier"), gd ? Tr.t("On · the robot asks what you want to do", "Pornit · robotul te întreabă ce vrei să faci")
 					: Tr.t("Off · switch it on to have the guide back", "Oprit · pornește-l ca să revină ghidul"), gd, new Runnable() {
 				public void run() {
 					Companion.set(MainActivity.this, !Companion.on(MainActivity.this));
@@ -5731,9 +5731,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Tr.t("Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.", "Ține apăsat pe ecranul de pornire › Widgeturi › Meteo Alarm. Trage-l unde vrei; trage de margini ca să schimbi modelul."));
 		help.brief(Tr.t("Turn on Farmer mode, then press ＋ on the Parcels page.", "Pornește Modul Fermier, apoi apasă ＋ pe pagina Parcele."), "farmer:plus").entry(mini("parcel"), Tr.t("How do I add a parcel?", "Cum adaug o parcelă?"),
 				Tr.t("⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.", "⚙︎ › Parcele, apoi cardul cu harta sau ＋. Pui acul pe teren și apeși Salvează. Apoi alegi cultura și data semănatului."));
-		help.brief(Tr.t("The round book asks what you want to do.", "Cartea rotundă te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
-				Tr.t("On the Farmer pages a round book asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
-						"Pe paginile Fermierului o carte rotundă te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-o ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-o apăsată și trage ca s-o muți. „Oprește ghidul” din ea, sau ⚙︎ › Ghid pentru fermier, o oprește și o pornește. Nu scrie niciodată nimic singură: salvezi doar tu."));
+		help.brief(Tr.t("The robot asks what you want to do.", "Robotul te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
+				Tr.t("On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
+						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu."));
 		help.brief(Tr.t("Open the parcel and choose Treatment.", "Deschide parcela și alege Tratament."), "farmer:record").entry(line("spray"), Tr.t("How do I record a spraying?", "Cum notez un stropit?"),
 				Tr.t("In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.", "În Statisticile parcelei, sub Înregistrează, apasă Tratament: produsul, tipul și doza."));
 		help.brief(Tr.t("Check the internet, then pull the page down.", "Verifică internetul, apoi trage pagina în jos."), HelpPanel.READ).entry(mini("refresh"), Tr.t("What if it does not update?", "Ce fac dacă nu se actualizează?"),

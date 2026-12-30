@@ -1,6 +1,6 @@
 Versione attuale: v.3.031 · 30.12.2026
 » In breve, cosa porta questa versione:
-»+ 3.031 @book Guida per l'agricoltore|Il libro rotondo chiede cosa vuoi fare.
+»+ 3.031 @book Guida per l'agricoltore|Il robot chiede cosa vuoi fare.
 »+ 3.030 @f3 Un diario più completo|Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
 »+ 3.020 @f3 Agricoltore 3.0|Annota trattamenti, semina e raccolto in pochi tocchi.
 »+ 2.334 @houses Tutta l’Europa e gli USA|Aggiungi località in Europa e negli USA, con mappe che funzionano offline.
@@ -14,7 +14,7 @@ Versione attuale: v.3.031 · 30.12.2026
 »* 3.029.01 Miglioramenti dell’interfaccia
 »* 3.029 Miglioramenti dell’interfaccia
 »* 3.028.02 Correzioni e funzionamento più stabile
-»@book Guida per l'agricoltore|Nelle pagine dell'agricoltore un libro rotondo chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
+»@book Guida per l'agricoltore|Nelle pagine dell'agricoltore un robot chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
 »@f3 Fermier 3.0 · il diario completo|Alla semina puoi aggiungere densità, file e concime; «Nota» ha Osservazione per infestanti, malattie, parassiti e piante al m²; al raccolto puoi annotare umidità e perdite. L’avena è nell’elenco delle colture.
 »@today Data di prova|«Data di prova» fa vivere gli esempi nel giorno che scegli.
 »@info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».

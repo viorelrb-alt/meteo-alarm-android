@@ -2,6 +2,7 @@ package ro.meteoalarm.android;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.Path;
@@ -25,7 +26,7 @@ import ro.meteoalarm.android.core.Tr;
 
 /**
  * v3.031 (Viorel 30.12): the companion of the farmer, for Fermier 2.0 and 3.0.
- * A round book of 64 dp, over every Farmer page, that the finger can move; a touch opens a small panel that asks what the
+ * A robot (a 64 dp drawing), over every Farmer page, that the finger can move; a touch opens a small panel that asks what the
  * farmer wants, takes him to the right window, and answers "What does it mean?", "Where does the number come from?",
  * "When was it updated?". It never writes data: only the farmer saves. The panel is always inside the screen.
  * Stopped from the panel ("Oprește ghidul") or from Settings: the book disappears until it is switched on in Settings.
@@ -67,10 +68,14 @@ final class Companion {
 
 		/** v3.031 (landscape phone): the open panel is a band at the bottom; the page makes room for it (0 = none). */
 		void room(int bottomPx);
+
+		/** v3.031: the card and the ring of a running tutorial, in window pixels (the robot keeps off them). */
+		java.util.List<RectF> zones();
 	}
 
 	static final String PREF = "companion";
-	static final int BOOK_DP = 64, MARGIN_DP = 10;
+	/** The robot's drawing is a 64 dp square (the size agreed with Viorel); the view is 6 dp larger on every side for its shadow. It sits on the left or the right edge, never in the middle. */
+	static final int BOOK_DP = 64, PAD_DP = 6, EDGE_DP = 2, MARGIN_DP = 10;
 
 	/** A phone held sideways (a low screen). */
 	static boolean sideways(Context c) {
@@ -240,48 +245,118 @@ final class Companion {
 
 	// --- the book and the layer ------------------------------------------------------------------
 
-	/** The round book, 64 dp whatever the text size. */
+	/** The robot, 64 dp whatever the text size. */
+	/** The farmer's robot (the drawing Viorel chose, 30.12): body, waving arm, shadow (light page) and halo (dark page). One decode for the whole app. */
+	private static Bitmap[] robot;
+
+	private static synchronized Bitmap[] robot(Context c) {
+		if (robot == null) {
+			String[] n = { "body", "arm", "shadow", "halo" };
+			Bitmap[] b = new Bitmap[n.length];
+			try {
+				for (int k = 0; k < n.length; k++) {
+					java.io.InputStream in = c.getAssets().open("robot/" + n[k] + ".png");
+					try {
+						b[k] = android.graphics.BitmapFactory.decodeStream(in);
+					} finally {
+						in.close();
+					}
+				}
+			} catch (java.io.IOException e) {
+				return null;
+			}
+			robot = b;
+		}
+		return robot;
+	}
+
+	/** Where the arm turns: the shoulder, as a part of the picture. */
+	private static final float ARM_X = 0.3586f, ARM_Y = 0.6266f, WAVE_DEG = 9f, WAVE_MS = 3000;
+
 	private final class Book extends View {
-		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-		private final Path path = new Path();
-		private float dx, dy, downX, downY;
+		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
+		private float dx, dy, downX, downY, wave;
 		private boolean moved, down;
-		private long downAt;
+		private long downAt, waved;
+		private android.animation.ValueAnimator waving;
 
 		Book(Context c) {
 			super(c);
 			setContentDescription(Tr.t("Guide: touch to open, hold and drag to move", "Ghid: atinge ca să deschizi, ține apăsat și trage ca să muți"));
-			setElevation(px(6));
+		}
+
+		/** The robot waves for 3 seconds when it appears (not again within 10 seconds; not at all when the phone has animations off). */
+		void wave() {
+			if (System.getProperty("companion.nowave") != null || waving != null) return;
+			long now = android.os.SystemClock.uptimeMillis();
+			if (waved != 0 && now - waved < 10000) return;
+			if (android.provider.Settings.Global.getFloat(getContext().getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f) return;
+			waved = now;
+			waving = android.animation.ValueAnimator.ofFloat(0f, 1f);
+			waving.setDuration((long) WAVE_MS);
+			waving.setInterpolator(new android.view.animation.LinearInterpolator());
+			waving.addUpdateListener(new android.animation.ValueAnimator.AnimatorUpdateListener() {
+				@Override
+				public void onAnimationUpdate(android.animation.ValueAnimator a) {
+					float t = (Float) a.getAnimatedValue();
+					wave = (float) (WAVE_DEG * Math.sin(4 * Math.PI * t) * Math.sqrt(Math.sin(Math.PI * t)));
+					invalidate();
+				}
+			});
+			waving.addListener(new android.animation.AnimatorListenerAdapter() {
+				@Override
+				public void onAnimationEnd(android.animation.Animator a) {
+					waving = null;
+					wave = 0;
+					invalidate();
+				}
+			});
+			waving.start();
+		}
+
+		@Override
+		protected void onAttachedToWindow() {
+			super.onAttachedToWindow();
+			if (getVisibility() == VISIBLE && layer.getVisibility() == VISIBLE) wave();
+		}
+
+		@Override
+		protected void onVisibilityChanged(View v, int vis) {
+			super.onVisibilityChanged(v, vis);
+			if (vis == VISIBLE && isAttachedToWindow() && layer.getVisibility() == VISIBLE) wave();
+		}
+
+		@Override
+		protected void onDetachedFromWindow() {
+			if (waving != null) waving.cancel();
+			super.onDetachedFromWindow();
 		}
 
 		@Override
 		protected void onDraw(Canvas c) {
-			float w = getWidth(), h = getHeight(), r = Math.min(w, h) / 2f - px(2);
-			p.setStyle(Paint.Style.FILL);
-			p.setColor(accent);
-			c.drawCircle(w / 2, h / 2, r, p);
-			// the open book, whole inside the circle: two pages and a spine
-			int paper = dark ? 0xFF10161C : 0xFFFFFFFF;
-			float bw = r * 1.15f, bh = r * 0.8f, l = w / 2 - bw / 2, t = h / 2 - bh / 2;
-			RectF left = new RectF(l, t, w / 2 - px(1), t + bh), right = new RectF(w / 2 + px(1), t, l + bw, t + bh);
-			p.setColor(paper);
-			c.drawRoundRect(left, px(3), px(3), p);
-			c.drawRoundRect(right, px(3), px(3), p);
-			p.setColor(accent);
-			p.setStyle(Paint.Style.STROKE);
-			p.setStrokeWidth(Math.max(1.5f, px(1.5f)));
-			for (int i = 1; i <= 3; i++) {
-				float y = t + bh * i / 4f;
-				c.drawLine(left.left + px(5), y, left.right - px(4), y, p);
-				c.drawLine(right.left + px(4), y, right.right - px(5), y, p);
-			}
-			p.setStyle(Paint.Style.FILL);
+			Bitmap[] r = robot(getContext());
+			if (r == null) return;
+			android.graphics.Rect to = new android.graphics.Rect(0, 0, getWidth(), getHeight());
+			if (dark) c.drawBitmap(r[3], null, to, p);
+			c.drawBitmap(r[2], null, to, p);
+			c.drawBitmap(r[0], null, to, p);
+			c.save();
+			c.rotate(wave, ARM_X * getWidth(), ARM_Y * getHeight());
+			c.drawBitmap(r[1], null, to, p);
+			c.restore();
+		}
+
+		/** Let go: the robot goes to the nearer edge (left or right), never stays in the middle. */
+		void snap() {
+			boolean rightSide = getX() + getWidth() / 2f >= layer.getWidth() / 2f;
+			animate().x(layer.sideX(rightSide)).setDuration(140).start();
 		}
 
 		@Override
 		public boolean onTouchEvent(MotionEvent e) {
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
+				animate().cancel();
 				down = true;
 				moved = false;
 				downX = e.getRawX();
@@ -302,13 +377,18 @@ final class Companion {
 				return true;
 			case MotionEvent.ACTION_UP:
 				down = false;
-				if (moved) save();
-				else if (open) close();
+				if (moved) {
+					book.snap();
+					save();
+				} else if (open) close();
 				else openMenu();
 				return true;
 			case MotionEvent.ACTION_CANCEL:
 				down = false;
-				if (moved) save();
+				if (moved) {
+					book.snap();
+					save();
+				}
 				return true;
 			}
 			return true;
@@ -327,7 +407,20 @@ final class Companion {
 		}
 
 		int bookPx() {
-			return px(BOOK_DP);
+			return px(BOOK_DP + 2 * PAD_DP);
+		}
+
+		/** The view's x on the left edge / the right edge (the drawing sits PAD_DP inside the view). */
+		int edgeL() {
+			return getPaddingLeft() + px(EDGE_DP);
+		}
+
+		int edgeR() {
+			return getWidth() - getPaddingRight() - px(EDGE_DP) - bookPx();
+		}
+
+		float sideX(boolean rightSide) {
+			return rightSide ? edgeR() : edgeL();
 		}
 
 		int left() {
@@ -347,7 +440,7 @@ final class Companion {
 		}
 
 		float clampX(float x) {
-			return Math.max(left(), Math.min(x, right() - bookPx()));
+			return Math.max(edgeL(), Math.min(x, edgeR()));
 		}
 
 		float clampY(float y) {
@@ -396,7 +489,7 @@ final class Companion {
 			int w = r - l, h = b - t, bp = bookPx();
 			boolean turned = (w != lastW || h != lastH) && lastW != 0;
 			boolean unplaced = book.getX() == 0 && book.getY() == 0;
-			float bx = clampX(unplaced || turned ? left() + fx * Math.max(0, w - left() - px(MARGIN_DP) - bp) : book.getX());
+			float bx = unplaced || turned ? sideX(fx >= 0.5f) : clampX(book.getX());
 			float by = clampY(unplaced || turned ? top() + fy * Math.max(0, h - top() - px(MARGIN_DP) - bp) : book.getY());
 			// held sideways and not moved by the farmer: the book starts in the gap of the window's top row
 			if ((unplaced || turned) && band(w, h) && !Fetcher.prefs(ctx).getBoolean("cmpMoved", false)) {
@@ -507,6 +600,11 @@ final class Companion {
 
 	/** For the book: touching a button, a field or the open panel at all costs far more than any amount of text. */
 	private double bookScore(List<Obs> obs, int l, int t, int r, int b) {
+		int pd = px(PAD_DP); // the view is larger than the drawing: the drawing's square counts
+		l += pd;
+		t += pd;
+		r -= pd;
+		b -= pd;
 		double s = score(obs, l, t, r, b);
 		for (Obs o : obs) if (o.w >= 300 && overlap(l, t, r, b, o.l, o.t, o.r, o.b) > 0) s += 100000.0;
 		return s;
@@ -526,6 +624,14 @@ final class Companion {
 		for (int i = 0; i < p.getChildCount(); i++) {
 			View c = p.getChildAt(i);
 			if (c != layer) collect(c, 0, 0, new int[] { 0, 0, W, H }, out, false);
+		}
+		// a tutorial is running: the robot stays on the dark part, off its card and its ring
+		java.util.List<RectF> zs = host.zones();
+		if (zs != null && !zs.isEmpty()) {
+			int[] at = new int[2];
+			layer.getLocationInWindow(at);
+			int g = px(10);
+			for (RectF z : zs) out.add(new Obs(Math.round(z.left) - at[0] - g, Math.round(z.top) - at[1] - g, Math.round(z.right) - at[0] + g, Math.round(z.bottom) - at[1] + g, 5000));
 		}
 		// the parts the hint speaks of (the crop, the sowing date): the panel must not cover them
 		if (isOpen() || panel.getVisibility() == View.VISIBLE) for (String m : hintMarks) {
@@ -673,31 +779,14 @@ final class Companion {
 	}
 
 	/**
-	 * The book's own place on a phone held sideways, until the farmer moves it: in the empty part of the window's top row, between the title
-	 * and the first button (Save is the mark of that row). Null when the row has no gap that wide.
+	 * The robot's own place on a phone held sideways, until the farmer moves it: always on an edge. Fermier 2.0: the left edge, in the middle of
+	 * its height (the window's side margins are free there); Fermier 3.0: the right edge above the (?).
 	 */
 	private float[] home() {
 		int bp = layer.bookPx();
-		// Fermier 3.0: its window is a sheet whose top row has no gap that fits the book at the larger text sizes: the book starts in the free corner, beside the (?)
-		if (host.f3()) return new float[] { layer.clampX(layer.right() - bp - px(HelpButton.SIZE + 12)), layer.clampY(layer.bottom() - bp) };
-		List<Obs> obs = obstacles();
-		Obs save = null;
-		for (Obs o : obs) if (o.w == 4000 && (save == null || o.t < save.t)) save = o;
-		if (save == null) return null;
-		int t0 = save.t - px(4), b0 = save.b + px(4), textR = layer.left(), heavyL = save.l;
-		for (Obs o : obs) {
-			if (o.b < t0 || o.t > b0) continue;
-			if (o.w == 12 && o.r <= save.l) textR = Math.max(textR, o.r);
-		}
-		for (Obs o : obs) {
-			if (o.b < t0 || o.t > b0 || o.w < 300) continue;
-			if (o.l >= textR && o.l < heavyL) heavyL = o.l;
-		}
-		heavyL -= px(26); // the button is wider than its text, and the book needs a little air next to it
-		int gap = heavyL - textR;
-		if (gap < bp + px(8)) return null;
-		float x = textR + (gap - bp) / 2f, y = (save.t + save.b) / 2f - bp / 2f;
-		return new float[] { layer.clampX(x), layer.clampY(y) };
+		// Fermier 3.0: the right edge, above the (?) (the sheet's top row has no free gap); Fermier 2.0: the left edge, in the middle of its height (the window's side margins are free there)
+		if (host.f3()) return new float[] { layer.sideX(true), layer.clampY(layer.bottom() - bp - px(HelpButton.SIZE + 12)) };
+		return new float[] { layer.sideX(false), layer.clampY((layer.top() + layer.bottom() - bp) / 2f) };
 	}
 
 	void dodgeSoon() {
@@ -715,7 +804,7 @@ final class Companion {
 		List<Obs> obs = obstacles();
 		// with the panel open, the book keeps out of the panel too
 		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
-		float sx = layer.clampX(layer.left() + fx * Math.max(0, w - layer.left() - px(MARGIN_DP) - bp)), sy = layer.clampY(layer.top() + fy * Math.max(0, h - layer.top() - px(MARGIN_DP) - bp));
+		float sx = layer.sideX(fx >= 0.5f), sy = layer.clampY(layer.top() + fy * Math.max(0, h - layer.top() - px(MARGIN_DP) - bp));
 		boolean homed = false;
 		// v3.031: held sideways and not moved by the farmer yet: the book starts in the gap of the top row
 		if (layer.band(w, h) && !Fetcher.prefs(ctx).getBoolean("cmpMoved", false)) {
@@ -738,8 +827,9 @@ final class Companion {
 		if (now > 0) {
 			double best = now;
 			int step = px(8);
+			// only the two edges: the robot is never in the middle
 			for (int y = layer.top(); y <= layer.bottom() - bp; y += step)
-				for (int x = layer.left(); x <= layer.right() - bp; x += step) {
+				for (int x : new int[] { Math.round(layer.edgeL()), Math.round(layer.edgeR()) }) {
 					double sc = bookScore(obs, x, y, x + bp, y + bp) + Math.hypot(x - sx, y - sy) / dp * 0.0005;
 					if (sc < best) {
 						best = sc;
@@ -760,8 +850,8 @@ final class Companion {
 	}
 
 	private void save() {
-		float w = layer.getWidth() - layer.left() - px(MARGIN_DP) - px(BOOK_DP), h = layer.getHeight() - layer.top() - px(MARGIN_DP) - px(BOOK_DP);
-		if (w > 0) fx = Math.max(0f, Math.min(1f, (book.getX() - layer.left()) / w));
+		float h = layer.getHeight() - layer.top() - px(MARGIN_DP) - layer.bookPx();
+		fx = book.getX() + layer.bookPx() / 2f >= layer.getWidth() / 2f ? 1f : 0f;
 		if (h > 0) fy = Math.max(0f, Math.min(1f, (book.getY() - layer.top()) / h));
 		Fetcher.prefs(ctx).edit().putFloat("cmpX", fx).putFloat("cmpY", fy).putBoolean("cmpMoved", true).apply();
 	}
@@ -784,7 +874,7 @@ final class Companion {
 
 	/** For the tests and the first start: the book at the place FX, FY (0..1 of the free space). */
 	void place(float x, float y) {
-		fx = x;
+		fx = x >= 0.5f ? 1f : 0f;
 		fy = y;
 		book.setX(0);
 		book.setY(0);
@@ -855,6 +945,45 @@ final class Companion {
 	private void note(String s) {
 		TextView t = text(s, 14, ink, false);
 		t.setLineSpacing(0, 1.1f);
+		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
+		lp.topMargin = px(4);
+		body.addView(t, lp);
+	}
+
+	/**
+	 * What the window is for. Held sideways at the largest text the band is short: the first sentence and "more ›" (v3.031, the drawing Viorel
+	 * accepted 30.12); touching it shows the whole text.
+	 */
+	private void noteHint(final String hint) {
+		int cut = hint.indexOf(". ");
+		if (!Companion.sideways(ctx) || scale() < 1.8f || cut < 0) {
+			note(hint);
+			return;
+		}
+		final String first = hint.substring(0, cut + 1), more = Tr.t("more ›", "mai mult ›");
+		final TextView t = text("", 14, ink, false);
+		t.setLineSpacing(0, 1.1f);
+		android.text.SpannableStringBuilder sb = new android.text.SpannableStringBuilder(first + " ");
+		int from = sb.length();
+		sb.append(more);
+		sb.setSpan(new android.text.style.StyleSpan(Typeface.BOLD), from, sb.length(), 0);
+		sb.setSpan(new android.text.style.ClickableSpan() {
+			@Override
+			public void onClick(View v) {
+				t.setText(hint);
+				snapNext = t.getLineHeight();
+				snapLine = snapNext;
+				layer.requestLayout();
+			}
+
+			@Override
+			public void updateDrawState(android.text.TextPaint ds) {
+				ds.setUnderlineText(false);
+				ds.setColor(ink);
+			}
+		}, from, sb.length(), 0);
+		t.setText(sb);
+		t.setMovementMethod(android.text.method.LinkMovementMethod.getInstance());
 		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
 		lp.topMargin = px(4);
 		body.addView(t, lp);
@@ -1002,7 +1131,7 @@ final class Companion {
 		hintMarks = marks;
 		body.removeAllViews();
 		if (marks.length == 0) hintMarks = new String[0];
-		note(hint);
+		noteHint(hint);
 		snapNext = ((TextView) body.getChildAt(body.getChildCount() - 1)).getLineHeight();
 		foot.removeAllViews();
 		footUsed = true;

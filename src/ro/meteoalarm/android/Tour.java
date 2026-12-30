@@ -84,6 +84,8 @@ final class Tour {
 	private final float dp, fs;
 	private final int ink, dim, accent;
 	private FrameLayout ov;
+	/** v3.031: told whenever the card and the ring are set (the robot keeps off them). */
+	Runnable onPlaced;
 	private Dim dimView;
 	private LinearLayout card;
 	private TextView count, title, label, body, back, next;
@@ -122,6 +124,19 @@ final class Tour {
 
 	int step() {
 		return at;
+	}
+
+	/** v3.031: the card and the ring of the step shown, in window pixels (empty when no tour is shown). */
+	java.util.List<RectF> zones() {
+		java.util.List<RectF> z = new java.util.ArrayList<RectF>();
+		if (!active() || ov == null) return z;
+		int[] o = new int[2];
+		ov.getLocationInWindow(o);
+		if (card != null && card.getVisibility() == View.VISIBLE && card.getWidth() > 0)
+			z.add(new RectF(o[0] + card.getTranslationX(), o[1] + card.getTranslationY(), o[0] + card.getTranslationX() + card.getWidth(), o[1] + card.getTranslationY() + card.getHeight()));
+		RectF h = dimView == null ? null : dimView.hole();
+		if (h != null) z.add(new RectF(o[0] + h.left, o[1] + h.top, o[0] + h.right, o[1] + h.bottom));
+		return z;
 	}
 
 	/** Starts at step AT. */
@@ -555,6 +570,7 @@ final class Tour {
 			}
 		}
 		dimView.set(hole != null && hole.width() > px(16) && hole.height() > px(16) ? hole : null, dark, accent, dp);
+		if (onPlaced != null) ov.post(onPlaced);
 		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ch, Gravity.TOP | Gravity.LEFT));
 		card.setTranslationX(x);
 		card.setTranslationY(y);
@@ -601,6 +617,10 @@ final class Tour {
 			super(a);
 			clear.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
 			setLayerType(LAYER_TYPE_HARDWARE, null);
+		}
+
+		RectF hole() {
+			return hole;
 		}
 
 		void set(RectF hole, boolean dark, int ring, float dp) {

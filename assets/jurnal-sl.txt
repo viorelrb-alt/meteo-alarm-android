@@ -1,6 +1,6 @@
 Trenutna različica: v.3.031 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
-»+ 3.031 @book Vodnik za kmeta|Okrogla knjiga vpraša, kaj želite početi.
+»+ 3.031 @book Vodnik za kmeta|Robot vpraša, kaj želite početi.
 »+ 3.030 @f3 Popolnejši dnevnik|Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
 »+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
 »+ 2.334 @houses Vsa Evropa in ZDA|Dodajte kraje v Evropi in ZDA, z zemljevidi, ki delujejo brez interneta.
@@ -14,7 +14,7 @@ Trenutna različica: v.3.031 · 30.12.2026
 »* 3.029.01 Izboljšave vmesnika
 »* 3.029 Izboljšave vmesnika
 »* 3.028.02 Popravki in stabilnejše delovanje
-»@book Vodnik za kmeta|Na straneh kmeta okrogla knjiga vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite jo in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njej ali ⚙︎ › Vodnik za kmeta jo izklopi in vklopi. Nikoli sama ničesar ne zapiše: shranite le vi.
+»@book Vodnik za kmeta|Na straneh kmeta robot vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite ga in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njem ali ⚙︎ › Vodnik za kmeta ga izklopi in vklopi. Nikoli sam ničesar ne zapiše: shranite le vi.
 »@f3 Fermier 3.0 · celoten dnevnik|Pri setvi lahko dodate gostoto, vrste in gnojilo; »Opomba« ima Opažanje za plevel, bolezni, škodljivce in rastline na m²; pri žetvi lahko vpišete vlago in izgube. Oves je na seznamu posevkov.
 »@today Poskusni datum|»Poskusni datum« pusti vzorcem živeti na dan, ki ga izberete.
 »@info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.

@@ -1,6 +1,6 @@
 Versiunea curentă: v.3.031 · 30.12.2026
 » Pe scurt, ce aduce această versiune:
-»+ 3.031 @book Ghid pentru fermier|Cartea rotundă te întreabă ce vrei să faci, te duce la fereastra potrivită și îți explică ce vezi, în Fermier 2.0 și 3.0.
+»+ 3.031 @book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită și îți explică ce vezi, în Fermier 2.0 și 3.0.
 »+ 3.030 @f3 Jurnal mai complet|Scrii mai mult la semănat și recoltare și notezi ce vezi în câmp (Fermier 3.0).
 »+ 3.020 @f3 Fermier 3.0|Notezi stropitul, semănatul și recolta în câteva atingeri.
 »+ 2.334 @houses Toată Europa și SUA|Adaugi localități din Europa și SUA, cu hărți care merg fără internet.
@@ -14,7 +14,7 @@ Versiunea curentă: v.3.031 · 30.12.2026
 »* 3.029.01 Îmbunătățiri ale interfeței
 »* 3.029 Îmbunătățiri ale interfeței
 »* 3.028.02 Corecturi și funcționare mai stabilă
-»@book Ghid pentru fermier|Cartea rotundă te întreabă ce vrei să faci, te duce la fereastra potrivită, îți arată ce poți completa acolo și îți explică ce înseamnă o cifră, de unde vine și când s-a actualizat. O muți cu degetul, iar panoul rămâne mereu în ecran. O oprești din panou sau din Setări › Ghid pentru fermier.
+»@book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită, îți arată ce poți completa acolo și îți explică ce înseamnă o cifră, de unde vine și când s-a actualizat. Îl muți cu degetul, iar panoul rămâne mereu în ecran. Îl oprești din panou sau din Setări › Ghid pentru fermier.
 »@f3 Fermier 3.0 · jurnalul complet|La semănat poți adăuga densitatea, rândurile și îngrășământul; „Notează” are Observație, pentru buruieni, boli, dăunători și plante pe m²; la recoltare poți scrie umiditatea și pierderile. Ovăzul e în lista de culturi.
 »@today Data de probă|„Data de probă” le face pe exemple să trăiască într-o zi aleasă de tine.
 »@info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.

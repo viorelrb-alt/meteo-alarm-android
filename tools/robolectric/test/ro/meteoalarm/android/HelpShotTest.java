@@ -98,8 +98,30 @@ public class HelpShotTest {
 		return bmp;
 	}
 
+	private static void tr(String line) {
+		try (java.io.FileWriter fw = new java.io.FileWriter("/tmp/w/rh/tourrects.txt", true)) {
+			fw.write(line + "\n");
+		} catch (Exception e) {
+		}
+	}
+
+	private static View findBook(View v) {
+		if (v.getClass().getName().endsWith("Companion$Book")) return v;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) {
+			View f = findBook(((ViewGroup) v).getChildAt(i));
+			if (f != null) return f;
+		}
+		return null;
+	}
+
+	private static void hideBook(View v) {
+		if (v.getClass().getName().endsWith("Companion$Book")) v.setAlpha(0f);
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) hideBook(((ViewGroup) v).getChildAt(i));
+	}
+
 	private void shot(String n) throws Exception {
 		if (!shots) return;
+		if (System.getProperty("hidebook") != null) hideBook(top);
 		Bitmap b = canvas();
 		Canvas c = new Canvas(b);
 		c.drawColor(ro.meteoalarm.android.core.Theme.page(dark));
@@ -168,6 +190,17 @@ public class HelpShotTest {
 			top.getLocationInWindow(q);
 			RectF o = new RectF(hole);
 			o.offset(ov[0] - q[0], ov[1] - q[1]);
+			tr("TOURRECT " + name + " " + k + " " + w + " " + h + " hole " + Math.round(o.left) + " " + Math.round(o.top) + " " + Math.round(o.right) + " " + Math.round(o.bottom) + " card " + r.left + " " + r.top + " " + r.right + " " + r.bottom);
+			View bk = findBook(top);
+			if (bk != null && bk.isShown()) {
+				int[] bp = new int[2], tp = new int[2];
+				bk.getLocationInWindow(bp);
+				top.getLocationInWindow(tp);
+				float pd = 6 * 3; // the drawing is 6 dp inside the view (density 3 in the probe)
+				RectF art = new RectF(bp[0] - tp[0] + pd, bp[1] - tp[1] + pd, bp[0] - tp[0] + bk.getWidth() - pd, bp[1] - tp[1] + bk.getHeight() - pd);
+				boolean onRing = RectF.intersects(art, o), onCard = RectF.intersects(art, new RectF(r));
+				tr("ROBOT " + name + " " + k + " art " + Math.round(art.left) + " " + Math.round(art.top) + " " + Math.round(art.right) + " " + Math.round(art.bottom) + (onRing ? " ON-RING" : "") + (onCard ? " ON-CARD" : ""));
+			}
 			if (RectF.intersects(o, new RectF(r))) fail("step " + k + ": ring " + o + " under the card " + r);
 			if (o.width() < 40 || o.height() < 40) fail("step " + k + ": ring small " + o);
 		}

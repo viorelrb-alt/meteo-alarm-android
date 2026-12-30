@@ -14,4 +14,4 @@ SIZE=${4:-phone}
 LAND=false; [ "$SIZE" = "land" ] && LAND=true
 SMALL=false; [ "$SIZE" = "small" ] && SMALL=true
 TAB=false; [ "$SIZE" = "tablet" ] && TAB=true
-java --add-opens java.base/java.io=ALL-UNNAMED -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -Dout=$1 -Dts=$2 -Ddark=$3 -Df3=$F3 -Dland=$LAND -Dsmall=$SMALL -Dtablet=$TAB -Dlang=${6:-ro} -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.CompanionShotTest 2>&1 | grep -v "Picked up" | grep "COMPANION\|OK \|xception\|ailure\|rror\|at ro.meteoalarm" | head -60
+java --add-opens java.base/java.io=ALL-UNNAMED -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -Dout=$1 -Dts=$2 -Ddark=$3 -Df3=$F3 -Dland=$LAND -Dsmall=$SMALL -Dtablet=$TAB -Dcompanion.nowave=1 -Dlang=${6:-ro} -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.CompanionShotTest 2>&1 | grep -v "Picked up" | grep "COMPANION\|OK \|xception\|ailure\|rror\|at ro.meteoalarm" | head -60

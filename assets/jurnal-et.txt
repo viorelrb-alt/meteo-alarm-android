@@ -1,6 +1,6 @@
 Praegune versioon: v.3.031 · 30.12.2026
 » Lühidalt, mida see versioon toob:
-»+ 3.031 @book Põllumehe juhend|Ümar raamat küsib, mida soovite teha.
+»+ 3.031 @book Põllumehe juhend|Robot küsib, mida soovite teha.
 »+ 3.030 @f3 Põhjalikum päevik|Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 »+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.
 »+ 2.334 @houses Kogu Euroopa ja USA|Lisage kohti Euroopas ja USA-s, kaardid töötavad ka võrguta.
@@ -14,7 +14,7 @@ Praegune versioon: v.3.031 · 30.12.2026
 »* 3.029.01 Kasutajaliidese täiustused
 »* 3.029 Kasutajaliidese täiustused
 »* 3.028.02 Parandused ja stabiilsem töö
-»@book Põllumehe juhend|Põllumehe lehtedel küsib ümar raamat, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
+»@book Põllumehe juhend|Põllumehe lehtedel küsib robot, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 »@f3 Fermier 3.0 · täielik päevik|Külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.
 »@today Proovikuupäev|„Proovikuupäev“ laseb näidistel elada sinu valitud päevas.
 »@info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.

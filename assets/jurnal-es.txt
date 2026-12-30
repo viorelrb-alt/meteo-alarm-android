@@ -1,6 +1,6 @@
 Versión actual: v.3.031 · 30.12.2026
 » En resumen, lo que trae esta versión:
-»+ 3.031 @book Guía para el agricultor|El libro redondo pregunta qué quieres hacer.
+»+ 3.031 @book Guía para el agricultor|El robot pregunta qué quieres hacer.
 »+ 3.030 @f3 Un diario más completo|Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Anota fumigación, siembra y cosecha con pocos toques.
 »+ 2.334 @houses Toda Europa y EE. UU.|Añade localidades de Europa y EE. UU., con mapas que funcionan sin internet.
@@ -14,7 +14,7 @@ Versión actual: v.3.031 · 30.12.2026
 »* 3.029.01 Mejoras de la interfaz
 »* 3.029 Mejoras de la interfaz
 »* 3.028.02 Correcciones y funcionamiento más estable
-»@book Guía para el agricultor|En las páginas del agricultor, un libro redondo pregunta qué quieres hacer, te lleva a la ventana adecuada y, al guardar, pregunta qué más. Tócalo para preguntar qué significa una cifra, de dónde viene y cuándo se actualizó. Mantén pulsado y arrastra para moverlo. «Detener la guía» en él, o ⚙︎ › Guía para el agricultor, lo apaga y lo enciende. Nunca escribe nada por sí mismo: solo guardas tú.
+»@book Guía para el agricultor|En las páginas del agricultor, un robot pregunta qué quieres hacer, te lleva a la ventana adecuada y, al guardar, pregunta qué más. Tócalo para preguntar qué significa una cifra, de dónde viene y cuándo se actualizó. Mantén pulsado y arrastra para moverlo. «Detener la guía» en él, o ⚙︎ › Guía para el agricultor, lo apaga y lo enciende. Nunca escribe nada por sí mismo: solo guardas tú.
 »@f3 Fermier 3.0 · el diario completo|En la siembra puedes añadir la densidad, las hileras y el abono; «Nota» tiene Observación para malas hierbas, enfermedades, plagas y plantas por m²; en la cosecha puedes anotar la humedad y las pérdidas. La avena está en la lista de cultivos.
 »@today Fecha de prueba|«Fecha de prueba» hace que los ejemplos vivan el día que elijas.
 »@info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».

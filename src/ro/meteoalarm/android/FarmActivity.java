@@ -141,7 +141,7 @@ public final class FarmActivity extends Activity {
 		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(fs, fs, Gravity.BOTTOM | Gravity.RIGHT);
 		fl.rightMargin = px(4);
 		outer.addView(fab, fl);
-		// v3.031 (Viorel 30.12): the companion, the round book that guides the farmer (Fermier 2.0 and 3.0)
+		// v3.031 (Viorel 30.12): the companion, the robot that guides the farmer (Fermier 2.0 and 3.0)
 		companion = new Companion(this, outer, dark, new Companion.Host() {
 			public String screen() {
 				return screen;
@@ -153,6 +153,10 @@ public final class FarmActivity extends Activity {
 
 			public boolean f3() {
 				return Demo3.on(FarmActivity.this);
+			}
+
+			public java.util.List<android.graphics.RectF> zones() {
+				return tour == null ? null : tour.zones();
 			}
 
 			public void room(int bottomPx) {
@@ -384,10 +388,10 @@ public final class FarmActivity extends Activity {
 			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
 					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți.") + " " + Tr.t("“Trial date” lets the examples live on a day you choose.", "„Data de probă” le face pe exemple să trăiască într-o zi aleasă de tine."), "f3card"));
 			if (!plist.selecting()) l.add(step(Tr.t("The map card", "Cardul hărții"), Tr.t("The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.", "Desenul unei parcele deschide harta. Atinge linia albă sau trage-o în sus ca să strângi cardul într-o linie subțire; atinge linia ca să-l desfaci. Fără nicio parcelă, cardul rămâne deschis și pornește prima ta parcelă.") + " " + Tr.t("The map opens on the parcel you opened last, or where you are.", "Harta se deschide pe parcela deschisă ultima dată sau pe locul unde ești."), "mapcard"));
-			// v3.031: the round book (the farmer's guide)
-			if (!plist.selecting() && companion != null && companion.visible()) l.add(step(Tr.t("The guide (round book)", "Ghidul (cartea rotundă)"),
-					Tr.t("The round book asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.",
-							"Cartea rotundă te întreabă ce vrei să faci și te duce la fereastra potrivită. Atinge-o pentru panoul ei; ține-o apăsată și trage ca s-o muți. „Oprește ghidul” o oprește; ⚙︎ › Ghid pentru fermier o aduce înapoi."), "book"));
+			// v3.031: the robot (the farmer's guide)
+			if (!plist.selecting() && companion != null && companion.visible()) l.add(step(Tr.t("The guide (farmer robot)", "Ghidul (robotul fermier)"),
+					Tr.t("The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.",
+							"Robotul te întreabă ce vrei să faci și te duce la fereastra potrivită. Atinge-l pentru panoul lui; ține-l apăsat și trage ca să-l muți. „Oprește ghidul” îl oprește; ⚙︎ › Ghid pentru fermier îl aduce înapoi."), "book"));
 			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
 			if (!plist.selecting()) {
 				l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."), "plus"));
@@ -467,7 +471,7 @@ public final class FarmActivity extends Activity {
 			}
 
 			public android.graphics.RectF rect(Tour.Step s, float bottom) {
-				// v3.031: the round book is not in the page: its place on the window
+				// v3.031: the robot is not in the page: its place on the window
 				if ("book".equals(s.mark) && companion != null) return companion.bookRect();
 				return null;
 			}
@@ -479,6 +483,12 @@ public final class FarmActivity extends Activity {
 			}
 		});
 		tour.topRoom = topIn;
+		if (companion != null) companion.close(); // v3.031: the robot's panel does not stay open under the tutorial's card
+		tour.onPlaced = new Runnable() {
+			public void run() {
+				if (companion != null) companion.dodgeSoon();
+			}
+		};
 		tour.start(at);
 	}
 

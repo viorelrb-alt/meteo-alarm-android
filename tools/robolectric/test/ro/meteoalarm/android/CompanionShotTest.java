@@ -71,6 +71,19 @@ public class CompanionShotTest {
 
 	private void shot(String name) throws Exception {
 		CropShotTest.shot(outer(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+		try {
+			Field bf = Companion.class.getDeclaredField("book");
+			bf.setAccessible(true);
+			View bk = (View) bf.get(comp());
+			if (System.getProperty("bookpos") != null) System.out.println("COMPANION BOOKPOS " + name + " " + Math.round(bk.getX()) + " " + Math.round(bk.getY()) + " " + bk.getWidth() + " " + bk.getVisibility());
+			if (name.length() > 2 && Character.isDigit(name.charAt(0))) {
+				int vis = bk.getVisibility();
+				bk.setVisibility(View.INVISIBLE); bk.setAlpha(0f);
+				CropShotTest.shot(outer(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + "-CLEAN.png");
+				bk.setVisibility(vis); bk.setAlpha(1f);
+			}
+		} catch (Exception e) {
+		}
 	}
 
 	private static <T> void all(View v, Class<T> c, List<T> to) {
@@ -93,6 +106,13 @@ public class CompanionShotTest {
 
 	private View book() throws Exception {
 		return layer().getChildAt(1);
+	}
+
+	private boolean startsWithText(View in, String prefix) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		for (TextView t : l) if (t.isShown() && t.getText().toString().startsWith(prefix)) return true;
+		return false;
 	}
 
 	private TextView find(View in, String text) {
@@ -165,7 +185,9 @@ public class CompanionShotTest {
 		float dp = a.getResources().getDisplayMetrics().density;
 		View b = book();
 		int[] bb = rect(b, layer());
-		check(Math.abs(b.getWidth() - Math.round(64 * dp)) <= 1 && b.getHeight() == b.getWidth(), where + ": the book is " + b.getWidth() + " px, not 64 dp");
+		check(Math.abs(b.getWidth() - Math.round(76 * dp)) <= 1 && b.getHeight() == b.getWidth(), where + ": the robot view is " + b.getWidth() + " px, not 76 dp (64 dp drawing + 6 dp shadow each side)");
+		float mid = bb[0] + b.getWidth() / 2f, edge = 2 * dp + 1;
+		check(mid < w / 2f ? bb[0] <= (a.getResources().getDisplayMetrics().density * 2 + layer().getPaddingLeft() + 1) : bb[2] >= w - layer().getPaddingRight() - edge, where + ": the robot is not on an edge " + java.util.Arrays.toString(bb));
 		check(bb[0] >= 0 && bb[1] >= 0 && bb[2] <= w && bb[3] <= h, where + ": the book out of the screen " + java.util.Arrays.toString(bb));
 		ViewGroup pn = panel();
 		if (pn.getVisibility() != View.VISIBLE) return;
@@ -216,13 +238,18 @@ public class CompanionShotTest {
 
 	private boolean freeSpot(int minWeight) throws Exception {
 		float dp = a.getResources().getDisplayMetrics().density;
-		int bp = Math.round(64 * dp), m = Math.round(10 * dp), step = Math.round(8 * dp);
+		int bp = Math.round(64 * dp), pad = Math.round(6 * dp), m = Math.round(10 * dp), step = Math.round(8 * dp), e = Math.round(2 * dp);
 		int w = land ? lw : pw, h = land ? lh : ph;
 		ViewGroup ly = layer();
-		int x0 = ly.getPaddingLeft() + m, y0 = ly.getPaddingTop() + m, x1 = w - ly.getPaddingRight() - m - bp, y1 = h - ly.getPaddingBottom() - m - bp;
+		// the drawing (64 dp) sits on the left edge or the right edge of the screen
+		int y0 = ly.getPaddingTop() + m + pad, y1 = h - ly.getPaddingBottom() - m - pad - bp; // the 76 dp view stays inside the layer's margin, so the drawing is 6 dp further in
+		int[] xs = { ly.getPaddingLeft() + e + pad, w - ly.getPaddingRight() - e - pad - bp };
 		for (int y = y0; y <= y1; y += step)
-			for (int x = x0; x <= x1; x += step)
-				if (overlapWith(new int[] { x, y, x + bp, y + bp }, minWeight) == 0) return true;
+			for (int x : xs)
+				if (overlapWith(new int[] { x, y, x + bp, y + bp }, minWeight) == 0) {
+					if (System.getProperty("bookpos") != null) System.out.println("COMPANION FREE " + x + " " + y + " w" + minWeight);
+					return true;
+				}
 		return false;
 	}
 
@@ -250,6 +277,8 @@ public class CompanionShotTest {
 		shot("tmp");
 		if (!panelOpen) comp().dodge(); // after the layout of the test's size, as the phone does it
 		int[] bb = rect(book(), layer());
+		int pd = Math.round(6 * a.getResources().getDisplayMetrics().density); // the robot's drawing is 6 dp inside its view
+		bb = new int[] { bb[0] + pd, bb[1] + pd, bb[2] - pd, bb[3] - pd };
 		long fields = overlapWith(bb, 300), labels = overlapWith(bb, 1);
 		if (!panelOpen) {
 			if (fields > 0 && freeSpot(300)) bad.add(where + ": the book covers a button or a field although there is a free place");
@@ -445,7 +474,10 @@ public class CompanionShotTest {
 			check(!screen().equals("plist") || find(root(), "Salvează") != null || find(root(), "Save") != null, name + ": no window opened (screen " + screen() + ")");
 			check(comp().waiting, name + ": the companion does not wait for the record");
 			check(comp().isOpen() && find(panel(), Tr.t("Got it", "Am înțeles")) != null, name + ": no hint (" + texts(panel()) + ")");
-			check(find(panel(), CompanionText.hint(k, f3)) != null, name + ": hint text is not the one for it");
+			String fullHint = CompanionText.hint(k, f3);
+			int dot = fullHint.indexOf(". ");
+			// landscape at large text shows the first sentence and "more ›" (the full text appears on tap)
+			check(find(panel(), fullHint) != null || (dot > 0 && startsWithText(panel(), fullHint.substring(0, dot + 1) + " ")), name + ": hint text is not the one for it");
 			inside("04 window " + name);
 			clear("04 hint " + name, true);
 			shot("04-" + k + "-fereastra");

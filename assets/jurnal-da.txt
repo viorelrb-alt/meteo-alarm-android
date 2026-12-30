@@ -1,6 +1,6 @@
 Nuværende version: v.3.031 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
-»+ 3.031 @book Guide til landmanden|Den runde bog spørger, hvad du vil gøre.
+»+ 3.031 @book Guide til landmanden|Robotten spørger, hvad du vil gøre.
 »+ 3.030 @f3 En fyldigere journal|Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 »+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.
 »+ 2.334 @houses Hele Europa og USA|Tilføj byer i Europa og USA, med kort der virker uden internet.
@@ -14,7 +14,7 @@ Nuværende version: v.3.031 · 30.12.2026
 »* 3.029.01 Forbedringer af brugerfladen
 »* 3.029 Forbedringer af brugerfladen
 »* 3.028.02 Rettelser og mere stabil drift
-»@book Guide til landmanden|På landmandens sider spørger en rund bog, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
+»@book Guide til landmanden|På landmandens sider spørger en robot, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
 »@f3 Fermier 3.0 · den fulde journal|Ved såning kan du tilføje plantetæthed, rækker og gødning; “Note” har Observation for ukrudt, sygdomme, skadedyr og planter pr. m²; ved høst kan du skrive vandindhold og tab. Havre er på afgrødelisten.
 »@today Testdato|“Testdato” lader eksemplerne leve på en dag, du vælger.
 »@info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
