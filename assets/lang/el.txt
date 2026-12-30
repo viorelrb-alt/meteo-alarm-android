@@ -2090,7 +2090,7 @@ Parcels page	Σελίδα Αγροτεμάχια
 The map shows all the parcels (see Parcels below).	Ο χάρτης δείχνει όλα τα αγροτεμάχια (δες Αγροτεμάχια πιο κάτω).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Ο κάδος κρατά τα διαγραμμένα αγροτεμάχια 15 ημέρες· η κόκκινη τελεία τα μετρά.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Το σήμα μετακίνησης ή ένα παρατεταμένο πάτημα σε κάρτα ανοίγει την επεξεργασία: σημείωσε αγροτεμάχια, σύρε μια κάρτα πάνω ή κάτω, Επεξεργασία και Διαγραφή κάτω.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Εξαγωγή / Εισαγωγή: μεταφέρει τοποθεσίες, αγροτεμάχια με το ιστορικό καλλιεργειών και ρυθμίσεις σε άλλο τηλέφωνο μέσω αρχείου.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Εξαγωγή / Εισαγωγή: μεταφέρει τοποθεσίες, αγροτεμάχια με το ιστορικό καλλιεργειών και ρυθμίσεις σε άλλο τηλέφωνο μέσω αρχείου.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Ένα πάτημα σε κάρτα ανοίγει τη σελίδα του αγροτεμαχίου· το «Συγκόμισες; ›» ρωτά για τη συγκομιδή.
 Parcel page: crops	Σελίδα αγροτεμαχίου: καλλιέργειες
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ΤΡΕΧΟΥΣΑ ΚΑΛΛΙΕΡΓΕΙΑ: μια κάρτα για κάθε υποτεμάχιο με το στάδιο, τη μπάρα της σεζόν και την εκτιμώμενη συγκομιδή.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Το κουμπί χάρτη στη σελίδα Αγροτεμάχια: ο χάρτης με τις κάρτες των αγροτεμαχίων (κατακόρυφα μια σειρά κάτω, οριζόντια μια στήλη δεξιά). Αποθηκεύονται μόνο σε αυτό το τηλέφωνο.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Η μπάρα στο κάτω μέρος του παραθύρου: Widget, Άδειες, Αρχείο, Ενημέρωση, Κοινοποίηση, Βοήθεια, Σχετικά. Τραβηγμένη πάνω δείχνει τα ονόματα κάτω από τα εικονίδια.
 Location, Notifications and Run in the background on one page, each with Allow.	Τοποθεσία, Ειδοποιήσεις και Εκτέλεση στο παρασκήνιο σε μία σελίδα, το καθένα με Να επιτρέπεται.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Στη σελίδα Αγροτεμάχια, το κουμπί ⇄ πάνω: μεταφέρει τις τοποθεσίες, τα αγαπημένα, τα αγροτεμάχια (με το ιστορικό καλλιεργειών) και τις ρυθμίσεις σου σε άλλη συσκευή μέσω αρχείου.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Μπορείς να εξαγάγεις τις ρυθμίσεις της εφαρμογής (τοποθεσίες, αγαπημένα, αγροτεμάχια και προτιμήσεις, ό,τι ρύθμισες σε μια συσκευή) και να τις εισαγάγεις εύκολα σε δεύτερη συσκευή Android ή όταν αλλάζεις τηλέφωνο: ⚙︎ › Αγροτεμάχια › ⇄ Εξαγωγή / Εισαγωγή.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Στη σελίδα Αγροτεμάχια, το κουμπί 📲 πάνω: μεταφέρει τις τοποθεσίες, τα αγαπημένα, τα αγροτεμάχια (με το ιστορικό καλλιεργειών) και τις ρυθμίσεις σου σε άλλη συσκευή μέσω αρχείου.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Μπορείς να εξαγάγεις τις ρυθμίσεις της εφαρμογής (τοποθεσίες, αγαπημένα, αγροτεμάχια και προτιμήσεις, ό,τι ρύθμισες σε μια συσκευή) και να τις εισαγάγεις εύκολα σε δεύτερη συσκευή Android ή όταν αλλάζεις τηλέφωνο: ⚙︎ › Αγροτεμάχια › 📲 Εξαγωγή / Εισαγωγή.
 Area from the corners	Έκταση από τις γωνίες
 Declared area	Δηλωμένη έκταση
 ha, optional	ha, προαιρετικά
@@ -2724,17 +2724,17 @@ Days	Ημέρες
 Google Drive is not on this phone	Το Google Drive δεν υπάρχει σε αυτό το τηλέφωνο
 The copy is saved	Το αντίγραφο αποθηκεύτηκε
 Backup copy	Αντίγραφο ασφαλείας
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: αντίγραφο ασφαλείας των αγροτεμαχίων, χειροκίνητα ή αυτόματα, και Εξαγωγή / Εισαγωγή.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: αντίγραφο ασφαλείας των αγροτεμαχίων, χειροκίνητα ή αυτόματα, και Εξαγωγή / Εισαγωγή.
 Backup late	Καθυστέρηση αντιγράφου
 Back up your parcels	Αποθηκεύστε τα χωράφια
 Data not saved. Tap to export	Μη αποθηκευμένα. Πατήστε
 Tap to export	Πατήστε για εξαγωγή
 Update available: 	Διαθέσιμη ενημέρωση: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και εισαγωγή τους. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και εισαγωγή τους. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
 Active substance (optional) goes into the treatment register of the PDF.	Η δραστική ουσία (προαιρετικό) μπαίνει στο μητρώο ψεκασμών του PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Στο ιστορικό, οι Περίοδοι δείχνουν κάθε συγκομιδή με βροχή, ημεροβαθμούς, άρδευση και ψεκασμούς και συγκρίνουν δύο.
 Backup copy, Export / Import	Αντίγραφο ασφαλείας, Εξαγωγή / Εισαγωγή
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Στη σελίδα Αγροτεμάχια, ⇄ επάνω. Αντίγραφο ασφαλείας: Αποθήκευση, Εξαγωγή στο Google Drive ή Αποστολή· αυτόματα κάθε 14 ημέρες, μήνα ή 2 μήνες που τα κρατά η εφαρμογή (τα 4 τελευταία· χάνονται αν αφαιρεθεί). Η «Εισαγωγή από αντίγραφο» τα δείχνει. Αν τα δεδομένα άλλαξαν και δεν εξήχθησαν, το θυμίζουν μια ειδοποίηση και ένα πλαίσιο πάνω στο ⚙︎ (πορτοκαλί, αργότερα κόκκινο). Η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Στη σελίδα Αγροτεμάχια, 📲 επάνω. Αντίγραφο ασφαλείας: Αποθήκευση, Εξαγωγή στο Google Drive ή Αποστολή· αυτόματα κάθε 14 ημέρες, μήνα ή 2 μήνες που τα κρατά η εφαρμογή (τα 4 τελευταία· χάνονται αν αφαιρεθεί). Η «Εισαγωγή από αντίγραφο» τα δείχνει. Αν τα δεδομένα άλλαξαν και δεν εξήχθησαν, το θυμίζουν μια ειδοποίηση και ένα πλαίσιο πάνω στο ⚙︎ (πορτοκαλί, αργότερα κόκκινο). Η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
 The automatic backup copy failed ›	Το αυτόματο αντίγραφο απέτυχε ›
 Spray at any hour of the next 24 h	Ψεκασμός οποιαδήποτε ώρα στις επόμενες 24 ώρες
 Spray with care at any hour of the next 24 h	Προσεκτικός ψεκασμός οποιαδήποτε ώρα στις επόμενες 24 ώρες
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Αντίγραφο από το Google Drive: στο παράθυρο που ανοίγει, πατήστε ☰ και επιλέξτε Drive.
 Restore from a copy	Επαναφορά από αντίγραφο
 Towns and settings too: Export / Import ›	Και τοποθεσίες και ρυθμίσεις: Εξαγωγή / Εισαγωγή ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Μπορείς να εξαγάγεις τις ρυθμίσεις της εφαρμογής (τοποθεσίες, αγαπημένα, αγροτεμάχια και προτιμήσεις, ό,τι ρύθμισες σε μια συσκευή) και να τις εισαγάγεις εύκολα σε δεύτερη συσκευή Android ή όταν αλλάζεις τηλέφωνο: ⚙︎ › Αγροτεμάχια › ⇄ › Εξαγωγή / Εισαγωγή.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Μπορείς να εξαγάγεις τις ρυθμίσεις της εφαρμογής (τοποθεσίες, αγαπημένα, αγροτεμάχια και προτιμήσεις, ό,τι ρύθμισες σε μια συσκευή) και να τις εισαγάγεις εύκολα σε δεύτερη συσκευή Android ή όταν αλλάζεις τηλέφωνο: ⚙︎ › Αγροτεμάχια › 📲 › Εξαγωγή / Εισαγωγή.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Η εφαρμογή κρατά μόνη της τα 4 τελευταία αυτόματα αντίγραφα. Χάνονται αν την αφαιρέσετε: εξάγετε ένα πού και πού.
 Automatic copies	Αυτόματα αντίγραφα
 From elsewhere	Από αλλού
@@ -3468,3 +3468,21 @@ Touch a tab to see another part.	Άγγιξε μια καρτέλα για να 
 See you later!	Τα λέμε αργότερα!
 Welcome! Good luck with the harvest!	Καλώς ήρθες! Καλή επιτυχία με τη σοδειά!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Σε χαιρετά και στους οδηγούς και όταν ξεκινά η λειτουργία αγρότη· αν τον αγγίξεις σε οδηγό, αποχαιρετά. Μερικές σύντομες υποδείξεις εμφανίζονται μία φορά σε κάθε οθόνη.
+Dose (required)	Δόση (υποχρεωτική)
+Write the dose and its unit, to be able to save.	Γράψτε τη δόση και τη μονάδα της για να αποθηκεύσετε.
+Write the dose	Γράψτε τη δόση
+Your copies	Τα αντίγραφά σας
+saved 	αποθηκεύτηκε 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Άλλο αρχείο: το παράθυρο ανοίγει εκεί όπου αποθηκεύσατε το τελευταίο αντίγραφο. Αντίγραφο από το Google Drive: στο παράθυρο που ανοίγει, πατήστε το μενού και επιλέξτε Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Ανοίγει η εφαρμογή Google Drive: επιλέξτε ή δημιουργήστε φάκελο και μετά Αποθήκευση.
+Trial parcels	Δοκιμαστικά αγροτεμάχια
+On · 3 parcels named PROBĂ, 3 seasons of history	Ενεργό · 3 αγροτεμάχια με όνομα PROBĂ, ιστορικό 3 περιόδων
+Off · adds 3 parcels with a history of several years	Ανενεργό · προσθέτει 3 αγροτεμάχια με ιστορικό πολλών ετών
+Google Drive is not on this phone: choose where to send it	Το Google Drive δεν υπάρχει σε αυτό το τηλέφωνο: επιλέξτε πού θα σταλεί
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	Η «Εξαγωγή στο Google Drive» ανοίγει αμέσως την εφαρμογή Drive. Η «Εισαγωγή από αντίγραφο» δείχνει και τα αντίγραφα που αποθηκεύσατε, και η «Επιλογή αρχείου» ανοίγει εκεί όπου αποθηκεύσατε το τελευταίο αντίγραφο.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Από κάτω, τα «Δοκιμαστικά αγροτεμάχια» προσθέτουν 3 αγροτεμάχια με όνομα PROBĂ με ιστορικό πολλών ετών, για να δοκιμάσετε τη Σύγκριση περιόδων· διαγράφουν μόνο αυτά.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Από κάτω, τα «Δοκιμαστικά αγροτεμάχια» προσθέτουν 3 αγροτεμάχια με ιστορικό πολλών ετών.
+Nothing to import in this file	Δεν υπάρχει τίποτα για εισαγωγή σε αυτό το αρχείο
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Όσο κρατάτε το δάχτυλο κάτω, η κάρτα περνά πάνω από όσες θέσεις θέλετε· αποθηκεύεται όταν σηκώσετε το δάχτυλο και το «Πίσω» την επαναφέρει.
+Save opens where you saved last time.	Η Αποθήκευση ανοίγει εκεί που αποθηκεύσατε την προηγούμενη φορά.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Τα δοκιμαστικά αγροτεμάχια (PROBĂ) δεν περιλαμβάνονται στα αυτόματα αντίγραφα· ένα αντίγραφο που φτιάχνετε εσείς τα κρατά.

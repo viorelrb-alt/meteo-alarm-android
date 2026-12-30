@@ -29,7 +29,14 @@ public final class LogActivity extends Activity {
 	private boolean en;
 
 	@Override
+	protected void onDestroy() {
+		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
+		super.onDestroy();
+	}
+
+	@Override
 	protected void onCreate(Bundle b) {
+		MainActivity.subs++;
 		// The phone's light or dark look.
 		boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
 		setTheme(night ? android.R.style.Theme_DeviceDefault_NoActionBar : android.R.style.Theme_DeviceDefault_Light_NoActionBar);
@@ -165,8 +172,8 @@ public final class LogActivity extends Activity {
 
 	/** Saves the diary as a file where the user picks (Downloads, Documents…). */
 	private void save() {
-		Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain")
-				.putExtra(Intent.EXTRA_TITLE, Log.exportName());
+		Intent i = SavePlace.at(this, "log", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain")
+				.putExtra(Intent.EXTRA_TITLE, Log.exportName()));
 		try {
 			startActivityForResult(i, SAVE);
 		} catch (Exception e) {
@@ -182,6 +189,7 @@ public final class LogActivity extends Activity {
 			Log.markSeen(this);
 			out.write(Log.export(this).getBytes("UTF-8"));
 			out.close();
+			SavePlace.keep(this, "log", data.getData());
 			Log.i(this, "JURNAL", "salvat pe telefon");
 			Toast.makeText(this, Tr.t("Log saved", "Jurnal salvat"), Toast.LENGTH_SHORT).show();
 		} catch (Exception e) {

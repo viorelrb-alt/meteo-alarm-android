@@ -84,6 +84,11 @@ final class ParcelList {
 
 	/** True when back was used here (leaving the ticking). */
 	boolean back() {
+		// v3.030.04: "Back" with the finger still on a card gives the card its place back; the ticking stays
+		if (dragRow != null) {
+			dragRow.cancelDrag();
+			return true;
+		}
 		if (!select) return false;
 		select = false;
 		ticked.clear();
@@ -146,6 +151,21 @@ final class ParcelList {
 
 	/** v2.328 (Viorel 24.12): the page stays where it is when a parcel is ticked. */
 	private ScrollView listSv;
+	private Row dragRow;
+
+	/** v3.030.04: the list scrolls by itself when the dragged card's finger is near its top or bottom edge. */
+	private int edgeScroll(float rawY, Row r) {
+		if (listSv == null) return 0;
+		int[] at = new int[2];
+		listSv.getLocationOnScreen(at);
+		int zone = k.px(72), step = k.px(14), d = 0;
+		if (rawY < at[1] + zone) d = -step;
+		else if (rawY > at[1] + listSv.getHeight() - zone) d = step;
+		if (d == 0) return 0;
+		int before = listSv.getScrollY();
+		listSv.scrollBy(0, d);
+		return listSv.getScrollY() - before;
+	}
 
 	void show() {
 		final int keepY = listSv != null && listSv.isAttachedToWindow() ? listSv.getScrollY() : -1;
@@ -233,6 +253,21 @@ final class ParcelList {
 		LinearLayout inner = k.col();
 		inner.setPadding(k.px(16), k.px(4), k.px(16), k.px(16));
 		sv.addView(inner);
+		if (keepY > 0) sv.getViewTreeObserver().addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+			private int passes;
+
+			public void onGlobalLayout() { // Viorel 30.12: again after each layout until it holds (sideways the list jumped to the top)
+				if (sv.getChildCount() == 0 || sv.getChildAt(0).getHeight() <= 0) return;
+				sv.scrollTo(0, keepY);
+				int room = sv.getChildAt(0).getHeight() - sv.getHeight();
+				if (++passes >= 6 || sv.getScrollY() == keepY || (room > 0 && sv.getScrollY() == room)) sv.getViewTreeObserver().removeOnGlobalLayoutListener(this);
+			}
+		});
+		if (keepY > 0) sv.post(new Runnable() {
+			public void run() {
+				sv.scrollTo(0, keepY);
+			}
+		});
 		if (keepY > 0) sv.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
 			public boolean onPreDraw() {
 				sv.getViewTreeObserver().removeOnPreDrawListener(this);
@@ -356,7 +391,7 @@ final class ParcelList {
 				}
 			}, Tr.t("Tick one parcel to edit it.", "Bifează o singură parcelă ca s-o editezi.")), new LinearLayout.LayoutParams(-2, -2));
 			final boolean ok = ticked.size() > 0;
-			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.warnR, new Runnable() {
+			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.dark ? k.warnR : 0xFFB3261E, new Runnable() {
 				public void run() {
 					List<Long> l = new ArrayList<Long>(ticked);
 					ticked.clear();
@@ -410,15 +445,24 @@ final class ParcelList {
 			c.drawBitmap(small, null, r, p);
 			c.restore();
 			p.setStyle(android.graphics.Paint.Style.FILL);
-			p.setColor(Glass.alpha(k.card, 0.62f));
+			p.setColor(solid(k.card, k.page)); // v3.030.04 (Viorel 30.12): matte, the cards under it no longer show through
 			c.drawRoundRect(r, rad, rad, p);
 			p.setStyle(android.graphics.Paint.Style.STROKE);
-			p.setStrokeWidth(k.px(1));
-			p.setColor(k.edge);
-			r.inset(k.px(1) / 2f, k.px(1) / 2f);
+			p.setStrokeWidth(k.px(2));
+			p.setColor(Glass.alpha(k.ink, 0.45f));
+			r.inset(k.px(1), k.px(1));
 			c.drawRoundRect(r, rad, rad, p);
 			p.setStyle(android.graphics.Paint.Style.FILL);
 			p.setColor(0xFF000000);
+		}
+
+		/** FRONT (maybe translucent) over BACK, as one opaque colour. */
+		private int solid(int front, int back) {
+			int a = front >>> 24;
+			int r = ((front >> 16 & 255) * a + (back >> 16 & 255) * (255 - a)) / 255;
+			int g = ((front >> 8 & 255) * a + (back >> 8 & 255) * (255 - a)) / 255;
+			int b = ((front & 255) * a + (back & 255) * (255 - a)) / 255;
+			return 0xFF000000 | r << 16 | g << 8 | b;
 		}
 
 		@Override
@@ -463,10 +507,10 @@ final class ParcelList {
 		UiKit.IconView iv = k.new IconView(icon, on ? col : k.dim);
 		iv.disc = true;
 		c.addView(iv, new LinearLayout.LayoutParams(k.px(36), k.px(36)));
-		TextView t = k.text(name, 12, on ? k.ink : k.dim, false);
+		TextView t = k.text(name, 13, on ? col : k.dim, true); // v3.030.04: bolder, the colour of its icon
 		t.setGravity(Gravity.CENTER);
 		c.addView(t, k.lp(-2, -2, 2));
-		c.setAlpha(on ? 1f : 0.55f);
+		c.setAlpha(on ? 1f : 0.8f);
 		c.setContentDescription(name);
 		c.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -482,9 +526,7 @@ final class ParcelList {
 		if (from == to || to < 0 || to >= list.size()) return;
 		Parcels.Parcel p = list.remove(from);
 		list.add(to, p);
-		View v = rows.getChildAt(from + rows.lead);
-		rows.removeViewAt(from + rows.lead);
-		rows.addView(v, to + rows.lead);
+		rows.reorder(from + rows.lead, to + rows.lead);
 		for (int i = rows.lead; i < rows.getChildCount(); i++) {
 			Row r = (Row) rows.getChildAt(i);
 			r.idx = i - rows.lead;
@@ -622,6 +664,20 @@ final class ParcelList {
 		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 		private float dragY, startTop, dragX, startX;
 		private boolean dragging;
+		private int from0 = -1;
+		private boolean cancelled;
+
+		/** v3.030.04: the drag is called off (Back with the finger down): the card returns, nothing is saved. */
+		void cancelDrag() {
+			if (!dragging) return;
+			dragging = false;
+			dragRow = null;
+			cancelled = true;
+			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
+			animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+			if (Build.VERSION.SDK_INT >= 21) setElevation(0);
+			invalidate();
+		}
 		/** The "Have you harvested?" pill's place (for the tap). */
 		private final RectF duePill = new RectF();
 
@@ -887,10 +943,17 @@ final class ParcelList {
 				}
 				return super.onTouchEvent(e);
 			}
+			if (cancelled) { // the rest of a called-off drag is swallowed until the finger is lifted
+				int a = e.getActionMasked();
+				if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) cancelled = false;
+				return true;
+			}
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
 				dragging = true;
+				dragRow = this;
+				from0 = idx;
 				dragY = e.getRawY();
 				dragX = e.getRawX();
 				startTop = 0;
@@ -916,25 +979,41 @@ final class ParcelList {
 						setTranslationX(e.getRawX() - dragX + startX);
 						setTranslationY(e.getRawY() - dragY + startTop);
 					}
+					startTop += edgeScroll(e.getRawY(), this); // Viorel 30.12: near the top or bottom edge the list scrolls
+					setTranslationY(e.getRawY() - dragY + startTop);
 					return true;
 				}
 				float dy = e.getRawY() - dragY + startTop;
 				setTranslationY(dy);
 				float step = getHeight() + k.px(12);
-				if (dy < -step / 2 && idx > 0) {
+				// v3.030.04 (Viorel 30.12): as long as the finger is down, the card passes over as many places as it goes
+				while (dy < -step / 2 && idx > 0) {
 					move(idx, idx - 1);
 					startTop += step;
-					setTranslationY(e.getRawY() - dragY + startTop);
-				} else if (dy > step / 2 && idx < list.size() - 1) {
+					dy = e.getRawY() - dragY + startTop;
+				}
+				while (dy > step / 2 && idx < list.size() - 1) {
 					move(idx, idx + 1);
 					startTop -= step;
-					setTranslationY(e.getRawY() - dragY + startTop);
+					dy = e.getRawY() - dragY + startTop;
 				}
+				setTranslationY(dy);
+				startTop += edgeScroll(e.getRawY(), this);
+				setTranslationY(e.getRawY() - dragY + startTop);
 				return true;
 			case MotionEvent.ACTION_UP:
 			case MotionEvent.ACTION_CANCEL:
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
+				dragRow = null;
+				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
+					// v3.030.04: a cancelled touch gives the card back its old place, nothing is saved
+					move(idx, from0);
+					animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+					if (Build.VERSION.SDK_INT >= 21) setElevation(0);
+					invalidate();
+					return true;
+				}
 				animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(act) ? 0 : 150).start();
 				if (Build.VERSION.SDK_INT >= 21) setElevation(0);
 				saveOrder();

@@ -2090,7 +2090,7 @@ Parcels page	Sidan Skiften
 The map shows all the parcels (see Parcels below).	Kartan visar alla skiften (se Skiften nedan).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Papperskorgen sparar raderade skiften i 15 dagar; den röda pricken räknar dem.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Flyttecknet eller ett långt tryck på ett kort öppnar redigeringen: bocka för skiften, dra ett kort upp eller ner, Redigera och Radera längst ner.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: flyttar orter, skiften med sin grödhistorik och inställningar till en annan telefon via en fil.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: flyttar orter, skiften med sin grödhistorik och inställningar till en annan telefon via en fil.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Ett tryck på ett kort öppnar skiftets sida; ”Skördat? ›” frågar om skörden.
 Parcel page: crops	Skiftessida: grödor
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NUVARANDE GRÖDA: ett kort för varje delskifte med stadium, säsongsstapel och uppskattad skörd.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kartknappen på sidan Skiften: kartan med skiftenas kort (stående en rad längst ner, liggande en kolumn till höger). Sparas bara i den här telefonen.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Fältet längst ner i fönstret: Widgetar, Behörigheter, Logg, Uppdatering, Dela, Hjälp, Om. Uppdraget visar det namnen under ikonerna.
 Location, Notifications and Run in the background on one page, each with Allow.	Plats, Aviseringar och Kör i bakgrunden på en sida, var och en med Tillåt.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	På sidan Skiften, knappen ⇄ överst: flyttar dina orter, favoriter, skiften (med sin grödhistorik) och inställningar till en annan enhet via en fil.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Du kan exportera appens inställningar (orter, favoriter, skiften och preferenser, allt du har ställt in på en enhet) och enkelt importera dem på en andra Android-enhet eller när du byter telefon: ⚙︎ › Skiften › ⇄ Export / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	På sidan Skiften, knappen 📲 överst: flyttar dina orter, favoriter, skiften (med sin grödhistorik) och inställningar till en annan enhet via en fil.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Du kan exportera appens inställningar (orter, favoriter, skiften och preferenser, allt du har ställt in på en enhet) och enkelt importera dem på en andra Android-enhet eller när du byter telefon: ⚙︎ › Skiften › 📲 Export / Import.
 Area from the corners	Areal från hörnen
 Declared area	Angiven areal
 ha, optional	ha, valfritt
@@ -2724,17 +2724,17 @@ Days	Dagar
 Google Drive is not on this phone	Google Drive finns inte på den här telefonen
 The copy is saved	Kopian är sparad
 Backup copy	Säkerhetskopia
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: säkerhetskopia av skiften, för hand eller automatiskt, och Export / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: säkerhetskopia av skiften, för hand eller automatiskt, och Export / Import.
 Backup late	Kopian är försenad
 Back up your parcels	Säkra dina skiften
 Data not saved. Tap to export	Data ej sparad. Tryck
 Tap to export	Tryck för att exportera
 Update available: 	Uppdatering finns: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och import tillbaka. I samma fönster flyttar Export / Import även orter och inställningar.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och import tillbaka. I samma fönster flyttar Export / Import även orter och inställningar.
 Active substance (optional) goes into the treatment register of the PDF.	Verksamt ämne (valfritt) tas med i behandlingsjournalen i PDF:en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historiken visar Säsonger varje skörd med regn, graddagar, bevattning och behandlingar och jämför två.
 Backup copy, Export / Import	Säkerhetskopia, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På sidan Skiften, ⇄ överst. Säkerhetskopia: Spara, Exportera till Google Drive eller Skicka; automatiskt var 14:e dag, varje månad eller varannan månad sparad av appen (de 4 senaste; försvinner om appen tas bort). ”Importera från en kopia” visar dem. Har data ändrats utan att exporteras påminner en avisering och en ruta överst i ⚙︎ (orange, senare röd). Export / Import flyttar även orter och inställningar.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På sidan Skiften, 📲 överst. Säkerhetskopia: Spara, Exportera till Google Drive eller Skicka; automatiskt var 14:e dag, varje månad eller varannan månad sparad av appen (de 4 senaste; försvinner om appen tas bort). ”Importera från en kopia” visar dem. Har data ändrats utan att exporteras påminner en avisering och en ruta överst i ⚙︎ (orange, senare röd). Export / Import flyttar även orter och inställningar.
 The automatic backup copy failed ›	Den automatiska kopian misslyckades ›
 Spray at any hour of the next 24 h	Spruta när som helst de kommande 24 h
 Spray with care at any hour of the next 24 h	Spruta försiktigt när som helst de kommande 24 h
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	En kopia från Google Drive: tryck på ☰ i fönstret och välj Drive.
 Restore from a copy	Återställ från en kopia
 Towns and settings too: Export / Import ›	Även orter och inställningar: Export / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Du kan exportera appens inställningar (orter, favoriter, skiften och preferenser, allt du har ställt in på en enhet) och enkelt importera dem på en andra Android-enhet eller när du byter telefon: ⚙︎ › Skiften › ⇄ › Export / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Du kan exportera appens inställningar (orter, favoriter, skiften och preferenser, allt du har ställt in på en enhet) och enkelt importera dem på en andra Android-enhet eller när du byter telefon: ⚙︎ › Skiften › 📲 › Export / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Appen sparar själv de 4 senaste automatiska kopiorna. De försvinner om appen tas bort: exportera en kopia då och då.
 Automatic copies	Automatiska kopior
 From elsewhere	Från annat håll
@@ -3468,3 +3468,21 @@ Touch a tab to see another part.	Tryck på en flik för att se en annan del.
 See you later!	Vi ses senare!
 Welcome! Good luck with the harvest!	Välkommen! Lycka till med skörden!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Den hälsar på dig i guiderna och när lantbrukarläget startar; om du trycker på den i en guide säger den hejdå. Några korta tips visas en gång för varje skärm.
+Dose (required)	Dos (obligatorisk)
+Write the dose and its unit, to be able to save.	Skriv dosen och dess enhet för att kunna spara.
+Write the dose	Skriv dosen
+Your copies	Dina kopior
+saved 	sparad 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Annan fil: fönstret öppnas där du sparade den senaste kopian. En kopia från Google Drive: tryck på menyn i fönstret som öppnas och välj Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Google Drive-appen öppnas: välj eller skapa mappen och tryck sedan på Spara.
+Trial parcels	Provskiften
+On · 3 parcels named PROBĂ, 3 seasons of history	På · 3 skiften med namnet PROBĂ, 3 säsongers historik
+Off · adds 3 parcels with a history of several years	Av · lägger till 3 skiften med flera års historik
+Google Drive is not on this phone: choose where to send it	Google Drive finns inte på den här telefonen: välj vart den ska skickas
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	”Exportera till Google Drive” öppnar Drive-appen direkt. ”Importera från en kopia” visar också kopiorna du sparat, och ”Välj en fil” öppnas där du sparade den senaste kopian.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Under den lägger ”Provskiften” till 3 skiften med namnet PROBĂ med flera års historik, för att prova Jämför säsonger; bara de tas bort.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Under den lägger ”Provskiften” till 3 skiften med flera års historik.
+Nothing to import in this file	Det finns inget att importera i den här filen
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Så länge fingret är nere passerar kortet så många platser du vill; det sparas när du lyfter fingret och „Tillbaka” ställer tillbaka det.
+Save opens where you saved last time.	Spara öppnas där du sparade senast.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Provparcellerna (PROBĂ) finns inte i de automatiska kopiorna; en kopia du gör själv behåller dem.

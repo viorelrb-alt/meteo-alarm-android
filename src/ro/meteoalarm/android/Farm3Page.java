@@ -745,7 +745,7 @@ final class Farm3Page {
 		String x = "";
 		if (e.kind.equals(Crops.TREAT)) {
 			x = e.get("product");
-			if (e.get("dose").length() > 0) x += " · " + e.get("dose") + " " + e.get("unit");
+			if (e.get("dose").length() > 0) x += " · " + dec(e.get("dose")) + " " + e.get("unit");
 		} else if (e.kind.equals(Crops.SOW) || e.kind.equals(Crops.CROP) || e.kind.equals(Crops.HARVEST)) {
 			Agro.Crop c = Agro.crop(e.get("crop"));
 			x = c != null ? c.name() : e.get("crop");
@@ -1010,7 +1010,13 @@ final class Farm3Page {
 		sowSheet(p, i);
 	}
 
-	/** Sprayed: the product used last time is ticked, with its dose; one tap on Save. */
+	/** Sprayed: the product used last time is ticked, with its dose; one tap on Save. A product with no dose asks for it (v3.030.04, Viorel 30.12). */
+	/** A number written with a point shows with the language's decimal sign (a comma, but in English). */
+	private static String dec(String s) {
+		String l = Tr.lang();
+		return "en".equals(l) || "us".equals(l) ? s : s.replace('.', ',');
+	}
+
 	private void spraySheet(final Parcels.Parcel p) {
 		closeSheet();
 		crops.attach(root);
@@ -1020,11 +1026,31 @@ final class Farm3Page {
 		final List<String> used = CropStore.products(act);
 		final String[] pick = { used.isEmpty() ? "" : used.get(0) };
 		final TextView dose = k.text("", 14, k.ink, true);
+		// the dose is written here when the product has none from before: a number and its unit, as in the full form
+		final EditText doseIn = k.field(null, Tr.t("Dose (required)", "Doză (cerută)"), "", "0,8", true);
+		final String[] unit = { "l/ha" };
+		final LinearLayout doseRow = k.row();
+		doseRow.addView((View) doseIn.getTag(), new LinearLayout.LayoutParams(0, -2, 1));
+		LinearLayout.LayoutParams ul = new LinearLayout.LayoutParams(-2, -2);
+		ul.leftMargin = k.px(8);
+		doseRow.addView(k.chips(new String[] { "l/ha", "kg/ha" }, 0, new UiKit.Pick() {
+			public void pick(int i) {
+				unit[0] = i == 1 ? "kg/ha" : "l/ha";
+			}
+		}), ul);
+		final TextView need = k.text(Tr.t("Write the dose and its unit, to be able to save.", "Scrie doza și unitatea, ca să poți salva."), 13, k.dark ? k.warnR : 0xFFB3261E, false);
+		final Box<Boolean> asks = new Box<Boolean>(false);
+		final View[] doseLab = new View[1];
 		final Runnable fill = new Runnable() {
 			public void run() {
 				Crops.Ev last = crops.lastTreat(p, pick[0]);
-				dose.setText(pick[0].length() == 0 ? "–" : last != null && last.get("dose").length() > 0 ? last.get("dose") + " " + last.get("unit") + " · " + Tr.t("as last time", "ca data trecută")
-						: Tr.t("no dose written", "fără doză scrisă"));
+				boolean has = pick[0].length() > 0 && last != null && last.get("dose").length() > 0;
+				asks.v = pick[0].length() > 0 && !has;
+				dose.setVisibility(asks.v ? View.GONE : View.VISIBLE);
+				doseRow.setVisibility(asks.v ? View.VISIBLE : View.GONE);
+				need.setVisibility(asks.v ? View.VISIBLE : View.GONE);
+				if (doseLab[0] != null) doseLab[0].setVisibility(asks.v ? View.GONE : View.VISIBLE);
+				dose.setText(pick[0].length() == 0 ? "–" : has ? dec(last.get("dose")) + " " + last.get("unit") + " · " + Tr.t("as last time", "ca data trecută") : "");
 			}
 		};
 		if (used.isEmpty()) {
@@ -1040,8 +1066,12 @@ final class Farm3Page {
 				}
 			}), k.lp(-1, -2, 4));
 			LinearLayout box = k.cardBox();
-			box.addView(k.text(Tr.t("Dose", "Doză"), 12, k.dim, false));
+			final TextView doseLabel = k.text(Tr.t("Dose", "Doză"), 12, k.dim, false);
+			box.addView(doseLabel);
 			box.addView(dose);
+			doseLab[0] = doseLabel;
+			box.addView(doseRow, k.lp(-1, -2, 4));
+			box.addView(need, k.lp(-1, -2, 4));
 			box.addView(k.text(Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 			c.addView(box, k.lp(-1, -2, 10));
 			c.addView(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
@@ -1053,6 +1083,12 @@ final class Farm3Page {
 				closeSheet();
 				crops.attach(root);
 				crops.treatment(p, null);
+				// v3.030.04 (Viorel 30.12): after the new product is saved, back to "Sprayed" with it chosen
+				crops.thenSpray = new Runnable() {
+					public void run() {
+						spraySheet(p);
+					}
+				};
 			}
 		}));
 		c.addView(more, k.lp(-2, -2, 10));
@@ -1061,10 +1097,31 @@ final class Farm3Page {
 			sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 				public void run() {
 					if (pick[0].length() == 0) return;
-					done(Tr.t("Sprayed: noted in the journal", "Stropit: notat în jurnal"), crops.quickTreat(p, pick[0]));
+					double dv = Double.NaN;
+					String un = null;
+					if (asks.v) {
+						double d = UiKit.num(doseIn);
+						if (Double.isNaN(d) || d <= 0) {
+							doseIn.setError(Tr.t("Write the dose", "Scrie doza"));
+							need.setVisibility(View.VISIBLE);
+							return;
+						}
+						dv = d;
+						un = unit[0];
+					}
+					done(Tr.t("Sprayed: noted in the journal", "Stropit: notat în jurnal"), crops.quickTreat(p, pick[0], dv, un));
 				}
 			});
 			sheet.show(c);
+		}
+	}
+
+	/** A value a closure can change. */
+	private static final class Box<T> {
+		T v;
+
+		Box(T v) {
+			this.v = v;
 		}
 	}
 

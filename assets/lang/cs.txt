@@ -2090,7 +2090,7 @@ Parcels page	Stránka Pozemky
 The map shows all the parcels (see Parcels below).	Mapa ukazuje všechny parcely (viz Pozemky níže).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Koš uchovává smazané parcely 15 dní; červená tečka je počítá.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Značka přesunu nebo dlouhé stisknutí karty otevře úpravy: zaškrtni parcely, přetáhni kartu nahoru či dolů, Upravit a Smazat dole.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: přenese obce, parcely s historií plodin a nastavení do jiného telefonu přes soubor.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: přenese obce, parcely s historií plodin a nastavení do jiného telefonu přes soubor.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Klepnutí na kartu otevře stránku parcely; „Sklizeno? ›“ se ptá na sklizeň.
 Parcel page: crops	Stránka parcely: plodiny
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	SOUČASNÁ PLODINA: karta pro každou dílčí parcelu s fází, pruhem sezóny a odhadem sklizně.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Tlačítko mapy na stránce Pozemky: mapa s kartami parcel (na výšku řada dole, na šířku sloupec vpravo). Uloženo jen v tomto telefonu.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Lišta dole v okně: Widgety, Oprávnění, Protokol, Aktualizace, Sdílet, Nápověda, O aplikaci. Vytažená nahoru ukazuje názvy pod ikonami.
 Location, Notifications and Run in the background on one page, each with Allow.	Poloha, Oznámení a Běh na pozadí na jedné stránce, každé s Povolit.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Na stránce Pozemky tlačítko ⇄ nahoře: přenese tvé obce, oblíbené, parcely (s historií plodin) a nastavení do jiného zařízení přes soubor.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Nastavení aplikace můžeš exportovat (obce, oblíbené, parcely a předvolby, vše, co jsi nastavil na jednom zařízení) a snadno je importovat do druhého zařízení Android nebo při přechodu na nový telefon: ⚙︎ › Pozemky › ⇄ Export / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Na stránce Pozemky tlačítko 📲 nahoře: přenese tvé obce, oblíbené, parcely (s historií plodin) a nastavení do jiného zařízení přes soubor.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Nastavení aplikace můžeš exportovat (obce, oblíbené, parcely a předvolby, vše, co jsi nastavil na jednom zařízení) a snadno je importovat do druhého zařízení Android nebo při přechodu na nový telefon: ⚙︎ › Pozemky › 📲 Export / Import.
 Area from the corners	Výměra z rohů
 Declared area	Deklarovaná výměra
 ha, optional	ha, nepovinné
@@ -2724,17 +2724,17 @@ Days	Dny
 Google Drive is not on this phone	V tomto telefonu není Disk Google
 The copy is saved	Kopie je uložena
 Backup copy	Záložní kopie
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: záložní kopie pozemků, ručně nebo automaticky, a Export / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: záložní kopie pozemků, ručně nebo automaticky, a Export / Import.
 Backup late	Kopie se opozdila
 Back up your parcels	Zálohujte pozemky
 Data not saved. Tap to export	Data neuložena. Klepněte
 Tap to export	Klepnutím exportujte
 Update available: 	Dostupná aktualizace: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Záložní kopie: pozemků a jejich historie, ručně nebo automaticky (po 14 dnech, měsíčně, po 2 měsících), a import zpět. Ve stejném okně Export / Import přenese i obce a nastavení.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Záložní kopie: pozemků a jejich historie, ručně nebo automaticky (po 14 dnech, měsíčně, po 2 měsících), a import zpět. Ve stejném okně Export / Import přenese i obce a nastavení.
 Active substance (optional) goes into the treatment register of the PDF.	Účinná látka (nepovinné) se zapisuje do evidence ošetření v PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V historii Sezóny ukazují každou sklizeň s deštěm, sumou teplot, závlahou a ošetřeními a porovnají dvě.
 Backup copy, Export / Import	Záložní kopie, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránce Pozemky, ⇄ nahoře. Záložní kopie: Uložit, Exportovat na Disk Google nebo Odeslat; automaticky po 14 dnech, měsíčně nebo po 2 měsících které si aplikace ukládá sama (4 poslední; odinstalováním se ztratí). „Importovat z kopie“ je ukáže. Když se data změnila a nebyla exportována, připomene to oznámení a rámeček nahoře v ⚙︎ (oranžový, později červený). Export / Import přenese i obce a nastavení.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránce Pozemky, 📲 nahoře. Záložní kopie: Uložit, Exportovat na Disk Google nebo Odeslat; automaticky po 14 dnech, měsíčně nebo po 2 měsících které si aplikace ukládá sama (4 poslední; odinstalováním se ztratí). „Importovat z kopie“ je ukáže. Když se data změnila a nebyla exportována, připomene to oznámení a rámeček nahoře v ⚙︎ (oranžový, později červený). Export / Import přenese i obce a nastavení.
 The automatic backup copy failed ›	Automatická záloha selhala ›
 Spray at any hour of the next 24 h	Postřik kdykoli v příštích 24 h
 Spray with care at any hour of the next 24 h	Opatrný postřik kdykoli v příštích 24 h
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopie z Disku Google: v otevřeném okně klepněte na ☰ a vyberte Disk.
 Restore from a copy	Obnovit z kopie
 Towns and settings too: Export / Import ›	I obce a nastavení: Export / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Nastavení aplikace můžeš exportovat (obce, oblíbené, parcely a předvolby, vše, co jsi nastavil na jednom zařízení) a snadno je importovat do druhého zařízení Android nebo při přechodu na nový telefon: ⚙︎ › Pozemky › ⇄ › Export / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Nastavení aplikace můžeš exportovat (obce, oblíbené, parcely a předvolby, vše, co jsi nastavil na jednom zařízení) a snadno je importovat do druhého zařízení Android nebo při přechodu na nový telefon: ⚙︎ › Pozemky › 📲 › Export / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Aplikace si sama nechává 4 poslední automatické kopie. Odinstalováním se ztratí: občas kopii exportujte.
 Automatic copies	Automatické kopie
 From elsewhere	Odjinud
@@ -3468,3 +3468,21 @@ Touch a tab to see another part.	Klepni na záložku a uvidíš další část.
 See you later!	Zatím se měj!
 Welcome! Good luck with the harvest!	Vítej! Hodně úspěchů se sklizní!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Pozdraví tě také v návodech a při spuštění režimu zemědělce; když na ni v návodu klepneš, rozloučí se. Několik krátkých rad se ukáže jednou na každé obrazovce.
+Dose (required)	Dávka (povinná)
+Write the dose and its unit, to be able to save.	Napište dávku a její jednotku, abyste mohli uložit.
+Write the dose	Napište dávku
+Your copies	Vaše kopie
+saved 	uloženo 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Jiný soubor: okno se otevře tam, kam jste uložili poslední kopii. Kopie z Google Drive: v okně, které se otevře, klepněte na nabídku a vyberte Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Otevře se aplikace Google Drive: vyberte nebo vytvořte složku a pak Uložit.
+Trial parcels	Zkušební pozemky
+On · 3 parcels named PROBĂ, 3 seasons of history	Zapnuto · 3 pozemky s názvem PROBĂ, 3 sezony historie
+Off · adds 3 parcels with a history of several years	Vypnuto · přidá 3 pozemky s historií několika let
+Google Drive is not on this phone: choose where to send it	Google Drive není v tomto telefonu: vyberte, kam odeslat
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Exportovat na Google Drive“ rovnou otevře aplikaci Drive. „Importovat z kopie“ ukazuje i kopie, které jste uložili, a „Vybrat soubor“ se otevře tam, kam jste uložili poslední kopii.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Pod tím „Zkušební pozemky“ přidají 3 pozemky s názvem PROBĂ s historií několika let, abyste vyzkoušeli Porovnat sezony; odstraní jen je.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Pod tím „Zkušební pozemky“ přidají 3 pozemky s historií několika let.
+Nothing to import in this file	V tomto souboru není nic k importu
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dokud držíte prst dole, karta přejde přes tolik míst, kolik chcete; uloží se, když prst zvednete, a „Zpět“ ji vrátí na místo.
+Save opens where you saved last time.	Uložit se otevře tam, kam jste uložili naposledy.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Zkušební parcely (PROBĂ) nejsou v automatických kopiích; kopie, kterou uděláte sami, je obsahuje.

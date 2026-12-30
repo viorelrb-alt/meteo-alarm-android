@@ -2090,7 +2090,7 @@ Parcels page	Parcellák oldal
 The map shows all the parcels (see Parcels below).	A térkép mutatja az összes parcellát (lásd lent: Parcellák).
 The bin keeps deleted parcels 15 days; its red dot counts them.	A kuka 15 napig őrzi a törölt parcellákat; piros pontja számolja őket.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Az áthelyezés jele vagy egy kártya hosszú megnyomása megnyitja a szerkesztést: jelöld be a parcellákat, húzz egy kártyát fel vagy le, lent Szerkesztés és Törlés.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: fájlon keresztül átviszi a településeket, a parcellákat a kultúra-előzményeikkel és a beállításokat egy másik telefonra.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: fájlon keresztül átviszi a településeket, a parcellákat a kultúra-előzményeikkel és a beállításokat egy másik telefonra.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Egy kártyára koppintva megnyílik a parcella oldala; a „Betakarítottál? ›” a betakarításra kérdez.
 Parcel page: crops	Parcella oldala: kultúrák
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	JELENLEGI KULTÚRA: részparcellánként egy kártya a fázissal, a szezon sávjával és a becsült betakarítással.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	A térkép gomb a Parcellák oldalon: a térkép a parcellák kártyáival (állóban egy sor lent, fekvőben egy oszlop jobbra). Csak ezen a telefonon tárolva.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Az ablak alján lévő sáv: Widgetek, Engedélyek, Napló, Frissítés, Megosztás, Súgó, Névjegy. Felhúzva mutatja a neveket az ikonok alatt.
 Location, Notifications and Run in the background on one page, each with Allow.	Helymeghatározás, Értesítések és Futás a háttérben egy oldalon, mindegyik Engedélyezés gombbal.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	A Parcellák oldalon a fenti ⇄ gomb: fájlon keresztül átviszi a településeidet, kedvenceidet, parcelláidat (kultúra-előzményeikkel) és beállításaidat egy másik eszközre.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › ⇄ Export / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	A Parcellák oldalon a fenti 📲 gomb: fájlon keresztül átviszi a településeidet, kedvenceidet, parcelláidat (kultúra-előzményeikkel) és beállításaidat egy másik eszközre.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › 📲 Export / Import.
 Area from the corners	Terület a sarkokból
 Declared area	Bejelentett terület
 ha, optional	ha, nem kötelező
@@ -2724,17 +2724,17 @@ Days	Napok
 Google Drive is not on this phone	Ezen a telefonon nincs Google Drive
 The copy is saved	A másolat mentve
 Backup copy	Biztonsági másolat
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: a parcellák biztonsági másolata, kézzel vagy automatikusan, és Export / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: a parcellák biztonsági másolata, kézzel vagy automatikusan, és Export / Import.
 Backup late	Késik a mentés
 Back up your parcels	Mentse a parcellákat
 Data not saved. Tap to export	Nincs mentve. Koppintson
 Tap to export	Koppintson az exporthoz
 Update available: 	Frissítés érhető el: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaimportálás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaimportálás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
 Active substance (optional) goes into the treatment register of the PDF.	A hatóanyag (nem kötelező) bekerül a PDF kezelési naplójába.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Az előzményekben a Szezonok minden betakarítást mutat esővel, hőösszeggel, öntözéssel és kezelésekkel, és kettőt összehasonlít.
 Backup copy, Export / Import	Biztonsági másolat, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent ⇄. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta az alkalmazás őrzi (az utolsó 4; az alkalmazás törlésével elvesznek). Az „Importálás másolatból” mutatja őket. Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent 📲. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta az alkalmazás őrzi (az utolsó 4; az alkalmazás törlésével elvesznek). Az „Importálás másolatból” mutatja őket. Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
 The automatic backup copy failed ›	Az automatikus mentés nem sikerült ›
 Spray at any hour of the next 24 h	Permetezhet a következő 24 óra bármely órájában
 Spray with care at any hour of the next 24 h	Óvatosan permetezhet a következő 24 óra bármely órájában
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Másolat a Google Drive-ról: a megnyíló ablakban koppintson a ☰ jelre, és válassza a Drive-ot.
 Restore from a copy	Visszaállítás másolatból
 Towns and settings too: Export / Import ›	Települések és beállítások is: Export / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › ⇄ › Export / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Exportálhatod az alkalmazás beállításait (települések, kedvencek, parcellák és preferenciák, minden, amit egy eszközön beállítottál), és könnyen importálhatod őket egy második Android-eszközre vagy új telefonra váltáskor: ⚙︎ › Parcellák › 📲 › Export / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Az alkalmazás maga őrzi az utolsó 4 automatikus másolatot. Törléskor elvesznek: időnként exportáljon egyet.
 Automatic copies	Automatikus másolatok
 From elsewhere	Máshonnan
@@ -3468,3 +3468,21 @@ Touch a tab to see another part.	Érints meg egy fület, hogy másik részt lás
 See you later!	Később találkozunk!
 Welcome! Good luck with the harvest!	Isten hozott! Sok sikert az aratáshoz!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Köszönt az útmutatókban és a gazda mód indításakor is; útmutatóban megérintve elköszön. Néhány rövid tipp képernyőnként egyszer jelenik meg.
+Dose (required)	Adag (kötelező)
+Write the dose and its unit, to be able to save.	Írja be az adagot és a mértékegységet, hogy menthessen.
+Write the dose	Írja be az adagot
+Your copies	Az Ön másolatai
+saved 	mentve 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Másik fájl: az ablak ott nyílik meg, ahol az utolsó másolatot mentette. Másolat a Google Drive-ról: a megnyíló ablakban koppintson a menüre, és válassza a Drive-ot.
+The Google Drive app opens: choose or make the folder, then Save.	Megnyílik a Google Drive alkalmazás: válasszon vagy hozzon létre mappát, majd Mentés.
+Trial parcels	Próbaparcellák
+On · 3 parcels named PROBĂ, 3 seasons of history	Be · 3 PROBĂ nevű parcella, 3 szezon előzménnyel
+Off · adds 3 parcels with a history of several years	Ki · hozzáad 3 parcellát többéves előzménnyel
+Google Drive is not on this phone: choose where to send it	A Google Drive nincs ezen a telefonon: válassza ki, hová küldje
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	A „Exportálás Google Drive-ra” rögtön megnyitja a Drive alkalmazást. Az „Importálás másolatból” az Ön mentett másolatait is felsorolja, a „Fájl választása” pedig ott nyílik meg, ahol az utolsó másolatot mentette.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Alatta a „Próbaparcellák” 3 PROBĂ nevű parcellát ad hozzá többéves előzménnyel, a Szezonok összehasonlításának kipróbálásához; csak ezeket törli.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Alatta a „Próbaparcellák” 3 parcellát ad hozzá többéves előzménnyel.
+Nothing to import in this file	Ebben a fájlban nincs mit importálni
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Amíg az ujjad lent van, a kártya annyi helyen halad át, amennyit akarsz; az ujj felemelésekor mentődik, a „Vissza” pedig a helyére teszi.
+Save opens where you saved last time.	A Mentés ott nyílik meg, ahová utoljára mentettél.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	A próbaparcellák (PROBĂ) nincsenek benne az automatikus másolatokban; a saját kezűleg készített másolat megtartja őket.

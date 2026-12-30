@@ -88,7 +88,14 @@ public final class PlacesActivity extends Activity {
 	private int orient;
 
 	@Override
+	protected void onDestroy() {
+		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
+		super.onDestroy();
+	}
+
+	@Override
 	protected void onCreate(Bundle b) {
+		MainActivity.subs++;
 		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
 		prefs = Fetcher.prefs(this);
@@ -287,8 +294,28 @@ public final class PlacesActivity extends Activity {
 		}
 	}
 
+	private Row dragRow;
+
+	/** v3.030.04: the list scrolls by itself near the top or the bottom edge while a card is dragged. */
+	private int edgeScroll(float rawY) {
+		if (listSv == null) return 0;
+		int[] at = new int[2];
+		listSv.getLocationOnScreen(at);
+		int zone = px(72), step = px(14), d = 0;
+		if (rawY < at[1] + zone) d = -step;
+		else if (rawY > at[1] + listSv.getHeight() - zone) d = step;
+		if (d == 0) return 0;
+		int before = listSv.getScrollY();
+		listSv.scrollBy(0, d);
+		return listSv.getScrollY() - before;
+	}
+
 	@Override
 	public void onBackPressed() {
+		if (dragRow != null) {
+			dragRow.cancelDrag();
+			return;
+		}
 		if (tour != null && tour.active()) {
 			tour.end();
 			return;
@@ -425,7 +452,7 @@ public final class PlacesActivity extends Activity {
 			inner.addView(centre, lp(-1, -2, 0, 12));
 			for (int k = 0; k < list.size(); k++) rows.addView(new Row(k));
 		} else {
-			LinearLayout l = new LinearLayout(this);
+			LinearLayout l = new Stack(this);
 			l.setOrientation(LinearLayout.VERTICAL);
 			rows = l;
 			inner.addView(rows, new LinearLayout.LayoutParams(-1, -2));
@@ -513,6 +540,23 @@ public final class PlacesActivity extends Activity {
 		toast(Tr.t("Deleted: ", "Șterse: ") + names);
 	}
 
+	/** v3.030.04: a column of cards where one can change place without leaving the window (the finger keeps it). */
+	private static final class Stack extends LinearLayout {
+		Stack(Context c) {
+			super(c);
+		}
+
+		void reorder(int from, int to) {
+			if (from == to) return;
+			View v = getChildAt(from);
+			ViewGroup.LayoutParams lp = v.getLayoutParams();
+			detachViewFromParent(from);
+			attachViewToParent(v, to, lp);
+			requestLayout();
+			invalidate();
+		}
+	}
+
 	/** Moves the town at FROM to TO (the rows follow) and keeps the list. */
 	private void move(int from, int to) {
 		if (from == to || to < 0 || to >= list.size()) return;
@@ -525,9 +569,14 @@ public final class PlacesActivity extends Activity {
 		ticked.clear();
 		ticked.addAll(moved);
 		if (was) ticked.add(to);
-		View v = rows.getChildAt(from);
-		rows.removeViewAt(from);
-		rows.addView(v, to);
+		// v3.030.04 (Viorel 30.12): the card under the finger stays in the window, so the drag goes on over many places
+		if (rows instanceof Stack) ((Stack) rows).reorder(from, to);
+		else if (rows instanceof CardGrid) ((CardGrid) rows).reorder(from, to);
+		else {
+			View v = rows.getChildAt(from);
+			rows.removeViewAt(from);
+			rows.addView(v, to);
+		}
 		for (int k = 0; k < rows.getChildCount(); k++) ((Row) rows.getChildAt(k)).idx = k;
 		rows.invalidate();
 		for (int k = 0; k < rows.getChildCount(); k++) rows.getChildAt(k).invalidate();
@@ -595,7 +644,20 @@ public final class PlacesActivity extends Activity {
 		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 		private final AndroidGfx g = new AndroidGfx(getAssets());
 		private float dragY, startTop;
-		private boolean dragging;
+		private boolean dragging, cancelled;
+		private int from0 = -1;
+
+		/** v3.030.04: Back with the finger down: the card returns, nothing is saved, the ticks stay. */
+		void cancelDrag() {
+			if (!dragging) return;
+			dragging = false;
+			dragRow = null;
+			cancelled = true;
+			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
+			animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+			setElevation(0);
+			invalidate();
+		}
 
 		Row(int k) {
 			super(PlacesActivity.this);
@@ -716,11 +778,18 @@ public final class PlacesActivity extends Activity {
 				}
 				return true;
 			}
+			if (cancelled) {
+				int a = e.getActionMasked();
+				if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) cancelled = false;
+				return true;
+			}
 			if (!mode.equals("sort") && !mode.equals("select")) return super.onTouchEvent(e);
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
 				dragging = true;
+				dragRow = this;
+				from0 = idx;
 				dragY = e.getRawY();
 				startTop = 0;
 				getParent().requestDisallowInterceptTouchEvent(true);
@@ -732,24 +801,32 @@ public final class PlacesActivity extends Activity {
 			case MotionEvent.ACTION_MOVE:
 				if (!dragging) return super.onTouchEvent(e);
 				float dy = e.getRawY() - dragY + startTop;
-				setTranslationY(dy);
 				float step = getHeight() + px(12);
-				if (dy < -step / 2 && idx > 0) {
-					int from = idx;
-					move(from, from - 1);
+				while (dy < -step / 2 && idx > 0) {
+					move(idx, idx - 1);
 					startTop += step;
-					setTranslationY(e.getRawY() - dragY + startTop);
-				} else if (dy > step / 2 && idx < list.size() - 1) {
-					int from = idx;
-					move(from, from + 1);
-					startTop -= step;
-					setTranslationY(e.getRawY() - dragY + startTop);
+					dy = e.getRawY() - dragY + startTop;
 				}
+				while (dy > step / 2 && idx < list.size() - 1) {
+					move(idx, idx + 1);
+					startTop -= step;
+					dy = e.getRawY() - dragY + startTop;
+				}
+				startTop += edgeScroll(e.getRawY());
+				setTranslationY(e.getRawY() - dragY + startTop);
 				return true;
 			case MotionEvent.ACTION_UP:
 			case MotionEvent.ACTION_CANCEL:
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
+				dragRow = null;
+				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
+					move(idx, from0); // a called-off touch: the old place, nothing is saved
+					animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+					setElevation(0);
+					invalidate();
+					return true;
+				}
 				animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(PlacesActivity.this) ? 0 : 150).start();
 				setElevation(0);
 				save();

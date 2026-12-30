@@ -2024,7 +2024,7 @@ Parcels page	Parseller sayfası
 The map shows all the parcels (see Parcels below).	Harita tüm parselleri gösterir (aşağıda Parseller'e bak).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Çöp kutusu silinen parselleri 15 gün tutar; kırmızı noktası onları sayar.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Taşıma işareti veya bir karta uzun basmak düzenlemeyi açar: parselleri işaretle, bir kartı yukarı veya aşağı sürükle, altta Düzenle ve Sil.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Dışa / İçe aktar: yerleri, ürün geçmişiyle parselleri ve ayarları bir dosyayla başka bir telefona taşır.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Dışa / İçe aktar: yerleri, ürün geçmişiyle parselleri ve ayarları bir dosyayla başka bir telefona taşır.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Bir karta dokunmak parselin sayfasını açar; "Hasat ettin mi? ›" hasadı sorar.
 Parcel page: crops	Parsel sayfası: ürünler
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	MEVCUT ÜRÜN: her alt parsel için evresi, sezon çubuğu ve tahmini hasadıyla bir kart.
@@ -2045,8 +2045,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Parseller sayfasındaki harita düğmesi: parsel kartlarıyla harita (dikeyde altta bir sıra, yatayda sağda bir sütun). Yalnızca bu telefonda tutulur.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Pencerenin altındaki çubuk: Widget'lar, İzinler, Günlük, Güncelleme, Paylaş, Yardım, Hakkında. Yukarı çekilince simgelerin altında adları gösterir.
 Location, Notifications and Run in the background on one page, each with Allow.	Konum, Bildirimler ve Arka planda çalışma tek sayfada, her biri İzin ver ile.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Parseller sayfasında üstteki ⇄ düğmesi: yerlerini, favorilerini, parsellerini (ürün geçmişleriyle) ve ayarlarını bir dosyayla başka bir cihaza taşır.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Uygulama ayarlarını (yerler, favoriler, parseller ve tercihler, bir cihazda kurduğun her şey) dışa aktarabilir ve ikinci bir Android cihaza ya da yeni telefona geçerken kolayca içe aktarabilirsin: ⚙︎ › Parseller › ⇄ Dışa / İçe aktar.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Parseller sayfasında üstteki 📲 düğmesi: yerlerini, favorilerini, parsellerini (ürün geçmişleriyle) ve ayarlarını bir dosyayla başka bir cihaza taşır.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Uygulama ayarlarını (yerler, favoriler, parseller ve tercihler, bir cihazda kurduğun her şey) dışa aktarabilir ve ikinci bir Android cihaza ya da yeni telefona geçerken kolayca içe aktarabilirsin: ⚙︎ › Parseller › 📲 Dışa / İçe aktar.
 Area from the corners	Köşelerden alan
 Declared area	Beyan edilen alan
 ha, optional	ha, isteğe bağlı
@@ -2658,17 +2658,17 @@ Days	Günler
 Google Drive is not on this phone	Bu telefonda Google Drive yok
 The copy is saved	Kopya kaydedildi
 Backup copy	Yedek kopya
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: tarlaların yedek kopyası, elle veya otomatik, ve Dışa / İçe aktarma.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: tarlaların yedek kopyası, elle veya otomatik, ve Dışa / İçe aktarma.
 Backup late	Yedek gecikti
 Back up your parcels	Tarlaları yedekle
 Data not saved. Tap to export	Veri kaydedilmedi. Dokun
 Tap to export	Aktarmak için dokun
 Update available: 	Güncelleme var: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Yedek kopya: tarlalar ve geçmişleri için, elle veya otomatik (14 günde bir, ayda bir, 2 ayda bir), ve geri içe aktarma. Aynı pencereden Dışa / İçe aktarma yerleri ve ayarları da taşır.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Yedek kopya: tarlalar ve geçmişleri için, elle veya otomatik (14 günde bir, ayda bir, 2 ayda bir), ve geri içe aktarma. Aynı pencereden Dışa / İçe aktarma yerleri ve ayarları da taşır.
 Active substance (optional) goes into the treatment register of the PDF.	Etken madde (isteğe bağlı) PDF'deki ilaçlama kaydına girer.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Geçmişte Sezonlar her hasadı yağmur, sıcaklık toplamı, sulama ve ilaçlamalarla gösterir ve ikisini karşılaştırır.
 Backup copy, Export / Import	Yedek kopya, Dışa / İçe aktarma
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte ⇄. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak uygulamada saklanır (son 4; uygulama kaldırılırsa silinir). “Kopyadan içe aktar” bunları gösterir. Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte 📲. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak uygulamada saklanır (son 4; uygulama kaldırılırsa silinir). “Kopyadan içe aktar” bunları gösterir. Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
 The automatic backup copy failed ›	Otomatik yedek başarısız oldu ›
 Spray at any hour of the next 24 h	Önümüzdeki 24 saatte her saat ilaçlanabilir
 Spray with care at any hour of the next 24 h	Önümüzdeki 24 saatte her saat dikkatle ilaçlanabilir
@@ -2698,7 +2698,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Google Drive'dan kopya: açılan pencerede ☰ simgesine dokunun ve Drive'ı seçin.
 Restore from a copy	Kopyadan geri yükle
 Towns and settings too: Export / Import ›	Yerler ve ayarlar da: Dışa / İçe aktarma ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Uygulama ayarlarını (yerler, favoriler, parseller ve tercihler, bir cihazda kurduğun her şey) dışa aktarabilir ve ikinci bir Android cihaza ya da yeni telefona geçerken kolayca içe aktarabilirsin: ⚙︎ › Parseller › ⇄ › Dışa / İçe aktar.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Uygulama ayarlarını (yerler, favoriler, parseller ve tercihler, bir cihazda kurduğun her şey) dışa aktarabilir ve ikinci bir Android cihaza ya da yeni telefona geçerken kolayca içe aktarabilirsin: ⚙︎ › Parseller › 📲 › Dışa / İçe aktar.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Uygulama son 4 otomatik kopyayı kendisi saklar. Uygulama kaldırılırsa silinirler: ara sıra bir kopya aktarın.
 Automatic copies	Otomatik kopyalar
 From elsewhere	Başka yerden
@@ -3402,3 +3402,21 @@ Touch a tab to see another part.	Başka bir bölümü görmek için bir sekmeye 
 See you later!	Sonra görüşürüz!
 Welcome! Good luck with the harvest!	Hoş geldin! Hasatta bol şans!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Seni rehberlerde ve çiftçi modu başladığında da selamlar; bir rehberde dokunursan veda eder. Birkaç kısa ipucu her ekranda bir kez görünür.
+Dose (required)	Doz (zorunlu)
+Write the dose and its unit, to be able to save.	Kaydetmek için dozu ve birimini yazın.
+Write the dose	Dozu yazın
+Your copies	Kopyalarınız
+saved 	kaydedildi 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Başka dosya: pencere, son kopyayı kaydettiğiniz yerde açılır. Google Drive’dan bir kopya: açılan pencerede menüye dokunun ve Drive’ı seçin.
+The Google Drive app opens: choose or make the folder, then Save.	Google Drive uygulaması açılır: klasörü seçin veya oluşturun, sonra Kaydet.
+Trial parcels	Deneme parselleri
+On · 3 parcels named PROBĂ, 3 seasons of history	Açık · PROBĂ adlı 3 parsel, 3 sezonluk geçmiş
+Off · adds 3 parcels with a history of several years	Kapalı · birkaç yıllık geçmişi olan 3 parsel ekler
+Google Drive is not on this phone: choose where to send it	Google Drive bu telefonda yok: nereye gönderileceğini seçin
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	“Google Drive’a aktar” doğrudan Drive uygulamasını açar. “Kopyadan içe aktar” kaydettiğiniz kopyaları da listeler, “Dosya seç” ise son kopyayı kaydettiğiniz yerde açılır.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Altında “Deneme parselleri”, Sezonları karşılaştır’ı denemek için PROBĂ adlı, birkaç yıllık geçmişi olan 3 parsel ekler; yalnızca onları siler.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Altında “Deneme parselleri” birkaç yıllık geçmişi olan 3 parsel ekler.
+Nothing to import in this file	Bu dosyada içe aktarılacak bir şey yok
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Parmağınız aşağıdayken kart istediğiniz kadar yerin üzerinden geçer; parmağınızı kaldırınca kaydedilir, „Geri” onu yerine koyar.
+Save opens where you saved last time.	Kaydet, en son kaydettiğiniz yerde açılır.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Deneme parselleri (PROBĂ) otomatik kopyalarda yer almaz; kendi aldığınız kopya onları korur.

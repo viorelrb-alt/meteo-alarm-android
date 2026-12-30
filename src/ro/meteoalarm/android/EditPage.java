@@ -885,11 +885,7 @@ final class EditPage {
 		sh.setBackground(bg);
 		sh.setPadding(px(16), px(10), px(16), px(18));
 		sh.setClickable(true);
-		View grip = new View(a);
-		grip.setBackground(Glass.pill(Glass.edge(dark), 0, px(3), dp));
-		LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(px(40), px(5));
-		gl.gravity = Gravity.CENTER_HORIZONTAL;
-		sh.addView(grip, gl);
+		// v3.030.04 (Viorel 30.12): no grip line: the window has its ✕
 		LinearLayout top = row();
 		LinearLayout tt = col();
 		tt.addView(tv(Tr.t("Choose the crop", "Alege cultura"), 20, true, ink));

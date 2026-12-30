@@ -446,6 +446,12 @@ public class WinShotTest {
 			java.io.File dir = (java.io.File) callStatic(ParcelCopy.class, "dir", a);
 			dir.mkdirs();
 			java.nio.file.Files.write(new java.io.File(dir, "MeteoAlarm-parcele-20261229-1200.json").toPath(), Backup.export(a).getBytes("UTF-8"));
+			// v3.030.04: the copies the farmer saved (kept by address) show in "Your copies"
+			for (String sn : new String[] { "Date parcele - 30.12.2026.json", "Date parcele - 14.12.2026.json" }) {
+				java.io.File sf = new java.io.File(dir, sn);
+				java.nio.file.Files.write(sf.toPath(), Backup.export(a).getBytes("UTF-8"));
+				ParcelCopy.remember(a, android.net.Uri.fromFile(sf), sn, 7);
+			}
 			for (String n : new String[] { "copy", "restore", "history", "seasons", "terrain" }) {
 				if (n.equals("history")) ui.history(Parcels.get(a, 7));
 				else if (n.equals("seasons")) ui.seasons(Parcels.get(a, 7), new ArrayList<Integer>());

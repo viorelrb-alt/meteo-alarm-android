@@ -2476,11 +2476,7 @@ final class StatsPage {
 		sh.setBackground(bg);
 		sh.setPadding(px(18), px(10), px(18), px(20));
 		sh.setClickable(true);
-		View grip = new View(a);
-		grip.setBackground(Glass.pill(Glass.edge(dark), 0, px(3), dp));
-		LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(px(40), px(5));
-		gl.gravity = Gravity.CENTER_HORIZONTAL;
-		sh.addView(grip, gl);
+		// v3.030.04 (Viorel 30.12): no grip line: the window has its ✕
 		LinearLayout top = row();
 		top.addView(badge(lvl + " · " + Math.max(0, pct) + "%", color));
 		top.addView(new View(a), new LinearLayout.LayoutParams(0, 1, 1));

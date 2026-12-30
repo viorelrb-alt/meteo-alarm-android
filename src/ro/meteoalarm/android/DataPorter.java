@@ -40,7 +40,7 @@ final class DataPorter {
 	private UiKit kit;
 	private android.widget.FrameLayout root;
 	/** The next Save is a parcels' copy (its name, and it counts as the last copy). */
-	private boolean copying;
+	private static boolean copying;
 
 	/** The window of the parcels' backup copies, over ROOT. */
 	void backup(UiKit kit, android.widget.FrameLayout root) {
@@ -60,15 +60,26 @@ final class DataPorter {
 				if (shareData()) copySent();
 			}
 
-			/** v3.030.02 (Viorel 30.12): the phone's own "Save" window: the folder first (Drive too), then Save. */
+			/** v3.030.04 (Viorel 30.12): straight into the Google Drive app (its window: folder, then Save); without Drive, the Send menu. */
 			public void drive() {
-				Log.i(a, "EXPORT", "export în Google Drive: fereastra de salvare");
-				save();
+				Log.i(a, "EXPORT", "export în Google Drive: aplicația Drive");
+				exportSel = ParcelCopy.chosen();
+				if (shareData("com.google.android.apps.docs")) copySent();
 			}
 
 			public void restore(java.io.File copy) {
 				if (copy != null) openData(android.net.Uri.fromFile(copy));
-				else start(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), reqOpen);
+				else {
+					Intent pick = new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*");
+					// v3.030.04 (Viorel 30.12): the window opens where the last copy was saved
+					android.net.Uri where = ParcelCopy.lastSaved(a);
+					if (where != null && android.os.Build.VERSION.SDK_INT >= 26) pick.putExtra(android.provider.DocumentsContract.EXTRA_INITIAL_URI, where);
+					start(pick, reqOpen);
+				}
+			}
+
+			public void restoreUri(android.net.Uri copy) {
+				openData(copy);
 			}
 
 			public void all() {
@@ -149,7 +160,8 @@ final class DataPorter {
 	}
 
 	/** v2.120: what the next Save writes (chosen in the Export window). */
-	private Backup.Sel exportSel = Backup.Sel.all();
+	// v3.030.04: kept for the whole process: the page may be built again under the phone's Save window (a turn), and the choice must not be lost
+	private static Backup.Sel exportSel = Backup.Sel.all();
 
 	/** v2.120 (Viorel): the Export window with a switch for each kind of data. */
 	private void exportPanel() {
@@ -177,6 +189,11 @@ final class DataPorter {
 
 	/** The file through the phone's share menu: WhatsApp, e-mail, Google Drive, Bluetooth… */
 	private boolean shareData() {
+		return shareData(null);
+	}
+
+	/** PKG not null: only that app (Google Drive); when it is not there, the Send menu as for everybody. */
+	private boolean shareData(String pkg) {
 		java.io.File f = Backup.exportFile(a, exportSel);
 		if (f == null) { toast(Tr.t("Could not save", "Nu s-a putut salva")); return false; }
 		Log.i(a, "EXPORT", "trimis " + f.getName() + " " + f.length() + " B");
@@ -188,6 +205,15 @@ final class DataPorter {
 				.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
 		send.setClipData(android.content.ClipData.newRawUri(f.getName(), u));
 		try {
+			if (pkg != null) {
+				try {
+					a.startActivity(new Intent(send).setPackage(pkg));
+					return true;
+				} catch (android.content.ActivityNotFoundException none) {
+					Log.i(a, "EXPORT", "Google Drive nu e pe telefon: meniul Trimite");
+					toast(Tr.t("Google Drive is not on this phone: choose where to send it", "Google Drive nu e pe telefon: alege unde trimiți"));
+				}
+			}
 			a.startActivity(Intent.createChooser(send, Tr.t("Share", "Trimite")));
 			return true;
 		} catch (Exception e) {
@@ -227,6 +253,14 @@ final class DataPorter {
 			ParcelCopy.sent(a, exportSel);
 			if (copying) {
 				copying = false;
+				try {
+					a.getContentResolver().takePersistableUriPermission(where, Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
+				} catch (Exception none) {
+					Log.i(a, "EXPORT", "adresa copiei nu se poate păstra: " + none);
+				}
+				int n = 0;
+				for (Parcels.Parcel q : Parcels.real(a)) if (!exportSel.offParcels.contains(q.id)) n++;
+				ParcelCopy.remember(a, where, savedName(where), n);
 				toast(Tr.t("The copy is saved", "Copia e salvată"), 2500);
 				refreshWindow();
 			} else toast(Tr.t("Saved: ", "Salvată: ") + savedName(where), 2500);

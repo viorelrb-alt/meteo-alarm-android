@@ -2024,7 +2024,7 @@ Parcels page	Страница Участки
 The map shows all the parcels (see Parcels below).	Карта показывает все участки (см. Участки ниже).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Корзина хранит удалённые участки 15 дней; красная точка их считает.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Знак перемещения или долгое нажатие на карточку открывает редактирование: отметь участки, перетащи карточку вверх или вниз, Изменить и Удалить внизу.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Экспорт / Импорт: переносит пункты, участки с историей культур и настройки на другой телефон через файл.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Экспорт / Импорт: переносит пункты, участки с историей культур и настройки на другой телефон через файл.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Нажатие на карточку открывает страницу участка; «Убрал урожай? ›» спрашивает об уборке.
 Parcel page: crops	Страница участка: культуры
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ТЕКУЩАЯ КУЛЬТУРА: карточка для каждого подучастка с фазой, полосой сезона и ожидаемой уборкой.
@@ -2045,8 +2045,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Кнопка карты на странице Участки: карта с карточками участков (в портрете ряд внизу, в ландшафте столбец справа). Хранятся только на этом телефоне.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Панель внизу окна: Виджеты, Разрешения, Журнал, Обновление, Поделиться, Справка, О приложении. Если потянуть вверх, показывает названия под значками.
 Location, Notifications and Run in the background on one page, each with Allow.	Местоположение, Уведомления и Работа в фоне на одной странице, у каждого кнопка Разрешить.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	На странице Участки кнопка ⇄ вверху: переносит твои пункты, избранное, участки (с историей культур) и настройки на другое устройство через файл.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Ты можешь экспортировать настройки приложения (пункты, избранное, участки и предпочтения, всё настроенное на одном устройстве) и легко импортировать их на второе устройство Android или при смене телефона: ⚙︎ › Участки › ⇄ Экспорт / Импорт.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	На странице Участки кнопка 📲 вверху: переносит твои пункты, избранное, участки (с историей культур) и настройки на другое устройство через файл.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Ты можешь экспортировать настройки приложения (пункты, избранное, участки и предпочтения, всё настроенное на одном устройстве) и легко импортировать их на второе устройство Android или при смене телефона: ⚙︎ › Участки › 📲 Экспорт / Импорт.
 Area from the corners	Площадь по углам
 Declared area	Заявл. площадь
 ha, optional	га, необязательно
@@ -2658,17 +2658,17 @@ Days	Дни
 Google Drive is not on this phone	На этом телефоне нет Google Диска
 The copy is saved	Копия сохранена
 Backup copy	Резервная копия
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: резервная копия участков, вручную или автоматически, и Экспорт / Импорт.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: резервная копия участков, вручную или автоматически, и Экспорт / Импорт.
 Backup late	Копия просрочена
 Back up your parcels	Сохраните участки
 Data not saved. Tap to export	Данные не сохранены. Нажмите
 Tap to export	Нажмите для экспорта
 Update available: 	Доступно обновление: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Резервная копия: участков и их истории, вручную или автоматически (раз в 14 дней, в месяц, в 2 месяца), и обратный импорт. В том же окне Экспорт / Импорт переносит и населённые пункты и настройки.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Резервная копия: участков и их истории, вручную или автоматически (раз в 14 дней, в месяц, в 2 месяца), и обратный импорт. В том же окне Экспорт / Импорт переносит и населённые пункты и настройки.
 Active substance (optional) goes into the treatment register of the PDF.	Действующее вещество (необязательно) попадает в журнал обработок в PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В истории «Сезоны» показывают каждый урожай с дождём, суммой температур, поливом и обработками и сравнивают два.
 Backup copy, Export / Import	Резервная копия, Экспорт / Импорт
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» ⇄ вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца хранятся приложением (4 последние; пропадут при удалении приложения). «Импортировать из копии» их показывает. Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На странице «Участки» 📲 вверху. Резервная копия: Сохранить, Экспорт в Google Диск или Отправить; автоматически раз в 14 дней, в месяц или в 2 месяца хранятся приложением (4 последние; пропадут при удалении приложения). «Импортировать из копии» их показывает. Если данные изменились и не экспортированы, напомнят уведомление и плашка вверху ⚙︎ (оранжевая, потом красная). Экспорт / Импорт переносит и населённые пункты и настройки.
 The automatic backup copy failed ›	Автоматическая копия не удалась ›
 Spray at any hour of the next 24 h	Опрыскивайте в любой час ближайших 24 ч
 Spray with care at any hour of the next 24 h	Опрыскивайте осторожно в любой час ближайших 24 ч
@@ -2698,7 +2698,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Копия из Google Диска: в открывшемся окне нажмите ☰ и выберите Диск.
 Restore from a copy	Восстановить из копии
 Towns and settings too: Export / Import ›	И населённые пункты и настройки: Экспорт / Импорт ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Ты можешь экспортировать настройки приложения (пункты, избранное, участки и предпочтения, всё настроенное на одном устройстве) и легко импортировать их на второе устройство Android или при смене телефона: ⚙︎ › Участки › ⇄ › Экспорт / Импорт.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Ты можешь экспортировать настройки приложения (пункты, избранное, участки и предпочтения, всё настроенное на одном устройстве) и легко импортировать их на второе устройство Android или при смене телефона: ⚙︎ › Участки › 📲 › Экспорт / Импорт.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Приложение само хранит 4 последние автоматические копии. При удалении приложения они пропадут: иногда экспортируйте копию.
 Automatic copies	Автоматические копии
 From elsewhere	Из другого места
@@ -3402,3 +3402,21 @@ Touch a tab to see another part.	Коснись вкладки, чтобы ув�
 See you later!	До скорого!
 Welcome! Good luck with the harvest!	Добро пожаловать! Удачи с урожаем!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Он приветствует тебя и в обучении, и при включении режима фермера; если коснуться его в обучении, он прощается. Несколько коротких подсказок показываются один раз на каждом экране.
+Dose (required)	Доза (обязательно)
+Write the dose and its unit, to be able to save.	Введите дозу и единицу, чтобы сохранить.
+Write the dose	Введите дозу
+Your copies	Ваши копии
+saved 	сохранена 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Другой файл: окно открывается там, где вы сохранили последнюю копию. Копия из Google Drive: в открывшемся окне коснитесь меню и выберите Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Откроется приложение Google Drive: выберите или создайте папку, затем нажмите «Сохранить».
+Trial parcels	Пробные участки
+On · 3 parcels named PROBĂ, 3 seasons of history	Включено · 3 участка с названием PROBĂ, история за 3 сезона
+Off · adds 3 parcels with a history of several years	Выключено · добавляет 3 участка с историей за несколько лет
+Google Drive is not on this phone: choose where to send it	Google Drive нет на этом телефоне: выберите, куда отправить
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	«Экспорт в Google Drive» сразу открывает приложение Drive. «Импорт из копии» показывает и сохранённые вами копии, а «Выбрать файл» открывается там, где вы сохранили последнюю копию.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Ниже «Пробные участки» добавляют 3 участка с названием PROBĂ с историей за несколько лет, чтобы попробовать «Сравнить сезоны»; удаляют только их.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Ниже «Пробные участки» добавляют 3 участка с историей за несколько лет.
+Nothing to import in this file	В этом файле нечего импортировать
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Пока палец прижат, карточка проходит через сколько угодно мест; она сохраняется, когда вы поднимаете палец, а «Назад» возвращает её на место.
+Save opens where you saved last time.	«Сохранить» открывается там, где вы сохраняли в прошлый раз.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробные участки (PROBĂ) не входят в автоматические копии; копия, сделанная вами вручную, их сохраняет.

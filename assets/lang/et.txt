@@ -2090,7 +2090,7 @@ Parcels page	Leht Põllud
 The map shows all the parcels (see Parcels below).	Kaart näitab kõiki põlde (vt Põllud allpool).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Prügikast hoiab kustutatud põlde 15 päeva; punane täpp loeb neid.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Liigutamismärk või pikk vajutus kaardil avab muutmise: märgi põllud, lohista kaarti üles või alla, all Muuda ja Kustuta.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksport / Import: viib asulad, põllud koos kultuuride ajalooga ja seaded faili kaudu teise telefoni.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksport / Import: viib asulad, põllud koos kultuuride ajalooga ja seaded faili kaudu teise telefoni.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Kaardi puudutus avab põllu lehe; „Koristatud? ›“ küsib koristuse kohta.
 Parcel page: crops	Põllu leht: kultuurid
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	PRAEGUNE KULTUUR: kaart iga osapõllu kohta faasi, hooaja riba ja hinnangulise koristusega.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kaardinupp lehel Põllud: kaart põldude kaartidega (püstises rida all, rõhtsas veerg paremal). Hoitakse ainult selles telefonis.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Akna allosa riba: Vidinad, Load, Logi, Uuendus, Jaga, Abi, Teave. Üles tõmmatuna näitab see nimesid ikoonide all.
 Location, Notifications and Run in the background on one page, each with Allow.	Asukoht, Teavitused ja Taustal töötamine ühel lehel, igaüks nupuga Luba.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lehel Põllud ülemine nupp ⇄: viib sinu asulad, lemmikud, põllud (koos kultuuride ajalooga) ja seaded faili kaudu teise seadmesse.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › ⇄ Eksport / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lehel Põllud ülemine nupp 📲: viib sinu asulad, lemmikud, põllud (koos kultuuride ajalooga) ja seaded faili kaudu teise seadmesse.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › 📲 Eksport / Import.
 Area from the corners	Pindala nurkadest
 Declared area	Deklar. pindala
 ha, optional	ha, valikuline
@@ -2724,17 +2724,17 @@ Days	Päevad
 Google Drive is not on this phone	Selles telefonis pole Google Drive'i
 The copy is saved	Koopia on salvestatud
 Backup copy	Varukoopia
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: põldude varukoopia, käsitsi või automaatselt, ning Eksport / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: põldude varukoopia, käsitsi või automaatselt, ning Eksport / Import.
 Backup late	Koopia hilineb
 Back up your parcels	Varunda põllud
 Data not saved. Tap to export	Andmed salvestamata. Puuduta
 Tap to export	Puuduta eksportimiseks
 Update available: 	Uuendus saadaval: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Varukoopia: põldudest ja nende ajaloost, käsitsi või automaatselt (iga 14 päeva, kuu või 2 kuu tagant), ja tagasi importimine. Samas aknas viib Eksport / Import üle ka asulad ja seaded.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Varukoopia: põldudest ja nende ajaloost, käsitsi või automaatselt (iga 14 päeva, kuu või 2 kuu tagant), ja tagasi importimine. Samas aknas viib Eksport / Import üle ka asulad ja seaded.
 Active substance (optional) goes into the treatment register of the PDF.	Toimeaine (valikuline) läheb PDF-i pritsimiste registrisse.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Ajaloos näitab Hooajad iga saaki koos vihma, efektiivsete temperatuuride summa, kastmise ja pritsimistega ning võrdleb kahte.
 Backup copy, Export / Import	Varukoopia, Eksport / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lehel Põllud ⇄ üleval. Varukoopia: Salvesta, Ekspordi Google Drive'i või Saada; automaatselt iga 14 päeva, kuu või 2 kuu tagant mida hoiab rakendus (4 viimast; kaovad rakenduse eemaldamisel). „Impordi koopiast“ näitab neid. Kui andmed on muutunud ja eksportimata, tuletavad meelde teavitus ja kast ⚙︎ ülaosas (oranž, hiljem punane). Eksport / Import viib üle ka asulad ja seaded.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lehel Põllud 📲 üleval. Varukoopia: Salvesta, Ekspordi Google Drive'i või Saada; automaatselt iga 14 päeva, kuu või 2 kuu tagant mida hoiab rakendus (4 viimast; kaovad rakenduse eemaldamisel). „Impordi koopiast“ näitab neid. Kui andmed on muutunud ja eksportimata, tuletavad meelde teavitus ja kast ⚙︎ ülaosas (oranž, hiljem punane). Eksport / Import viib üle ka asulad ja seaded.
 The automatic backup copy failed ›	Automaatne varukoopia ebaõnnestus ›
 Spray at any hour of the next 24 h	Pritsida võib igal ajal järgmise 24 h jooksul
 Spray with care at any hour of the next 24 h	Pritsida võib ettevaatlikult igal ajal järgmise 24 h jooksul
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Koopia Google Drive'ist: puuduta avanevas aknas ☰ ja vali Drive.
 Restore from a copy	Taasta koopiast
 Towns and settings too: Export / Import ›	Ka asulad ja seaded: Eksport / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › ⇄ › Eksport / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Saad rakenduse seaded eksportida (asulad, lemmikud, põllud ja eelistused, kõik, mis ühes seadmes seadistasid) ning need hõlpsalt importida teise Android-seadmesse või uue telefoni võtmisel: ⚙︎ › Põllud › 📲 › Eksport / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Rakendus hoiab ise 4 viimast automaatset koopiat. Need kaovad rakenduse eemaldamisel: eksportige aeg-ajalt koopia.
 Automatic copies	Automaatsed koopiad
 From elsewhere	Mujalt
@@ -3468,3 +3468,21 @@ Touch a tab to see another part.	Puuduta sakki, et näha teist osa.
 See you later!	Nägemist hiljem!
 Welcome! Good luck with the harvest!	Tere tulemast! Edu lõikusel!
 It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	See tervitab sind ka õpetustes ja põllumehe režiimi alguses; õpetuses puudutatuna jätab ta hüvasti. Mõned lühikesed vihjed ilmuvad üks kord iga ekraani kohta.
+Dose (required)	Doos (kohustuslik)
+Write the dose and its unit, to be able to save.	Kirjuta doos ja selle ühik, et salvestada.
+Write the dose	Kirjuta doos
+Your copies	Sinu koopiad
+saved 	salvestatud 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Muu fail: aken avaneb seal, kuhu viimase koopia salvestasid. Koopia Google Drive’ist: koputa avanevas aknas menüüd ja vali Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Avaneb Google Drive’i rakendus: vali või loo kaust, siis Salvesta.
+Trial parcels	Katsepõllud
+On · 3 parcels named PROBĂ, 3 seasons of history	Sees · 3 põldu nimega PROBĂ, 3 hooaja ajalugu
+Off · adds 3 parcels with a history of several years	Väljas · lisab 3 põldu mitme aasta ajalooga
+Google Drive is not on this phone: choose where to send it	Google Drive’i pole selles telefonis: vali, kuhu saata
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Ekspordi Google Drive’i” avab kohe Drive’i rakenduse. „Impordi koopiast” loetleb ka sinu salvestatud koopiad ning „Vali fail” avaneb seal, kuhu viimase koopia salvestasid.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Selle all lisab „Katsepõllud” 3 põldu nimega PROBĂ mitme aasta ajalooga, et proovida Võrdle hooaegu; eemaldab ainult need.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Selle all lisab „Katsepõllud” 3 põldu mitme aasta ajalooga.
+Nothing to import in this file	Selles failis pole midagi importida
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kuni sõrm on all, liigub kaart üle nii paljude kohtade, kui soovid; see salvestatakse sõrme tõstmisel ja „Tagasi“ viib selle oma kohale.
+Save opens where you saved last time.	Salvesta avaneb seal, kuhu viimati salvestasid.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prooviparcellid (PROBĂ) ei ole automaatsetes koopiates; ise tehtud koopia säilitab need.
