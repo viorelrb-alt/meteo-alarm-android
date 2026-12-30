@@ -1441,7 +1441,8 @@ final class CropUi {
 			}
 		});
 		seasons.setTag(Columns.KEEP);
-		c.addView(seasons);
+		c.addView(Tour.mark(seasons, "hi_seasons"));
+		final boolean[] firstBox = { false };
 		String year = "";
 		LinearLayout box = null;
 		for (int i = evs.size() - 1; i >= 0; i--) {
@@ -1453,10 +1454,14 @@ final class CropUi {
 				box = k.cardBox();
 				box.setPadding(k.px(12), k.px(2), k.px(12), k.px(2));
 				c.addView(box);
+				if (!firstBox[0]) {
+					firstBox[0] = true;
+					Tour.mark(box, "hi_list");
+				}
 			} else if (box != null) box.addView(rule());
 			if (box != null) box.addView(evRow(p, st, e));
 		}
-		if (evs.isEmpty()) c.addView(k.text(Tr.t("Nothing recorded yet.", "Nimic înregistrat încă."), 15, k.dim, false), k.lp(-1, -2, 8));
+		if (evs.isEmpty()) c.addView(Tour.mark(k.text(Tr.t("Nothing recorded yet.", "Nimic înregistrat încă."), 15, k.dim, false), "hi_empty"), k.lp(-1, -2, 8));
 		final List<Object[]> bin = CropStore.bin(a, p.id);
 		if (!bin.isEmpty()) {
 			c.addView(k.caps(Tr.t("Deleted · tap to bring back", "Șterse · atinge ca să le aduci înapoi")));
@@ -1483,10 +1488,11 @@ final class CropUi {
 				});
 				bb.addView(r);
 			}
-			c.addView(bb);
+			c.addView(Tour.mark(bb, "hi_deleted"));
 		}
 		c.addView(k.text(Tr.t("A tap on a record changes its date or values, or deletes it.", "O atingere pe o înregistrare îi schimbă data sau valorile, sau o șterge."), 12.5f, k.dim, false), k.lp(-1, -2, 10));
 		Log.i(a, "FERMIER", "istoricul parcelei " + p.name + " (" + evs.size() + " fapte)");
+		sheet.tour(WinTours.history());
 		sheet.show(c);
 	}
 
@@ -1544,11 +1550,11 @@ final class CropUi {
 		if (list.size() < 2) {
 			TextView none = k.text(Tr.t("Comparison appears after the second harvest.", "Compararea apare după a doua recoltă."), 15, k.ink, false);
 			none.setTag(Columns.KEEP);
-			c.addView(none, k.lp(-1, -2, 4));
+			c.addView(Tour.mark(none, "se_empty"), k.lp(-1, -2, 4));
 		} else {
 			TextView how = k.text(Tr.t("Tick two seasons, then Compare.", "Bifează două sezoane, apoi Compară."), 14, k.dim, false);
 			how.setTag(Columns.KEEP);
-			c.addView(how, k.lp(-1, -2, 4));
+			c.addView(Tour.mark(how, "se_hint"), k.lp(-1, -2, 4));
 		}
 		final List<LinearLayout> cards = new ArrayList<LinearLayout>();
 		final List<TextView> ticks = new ArrayList<TextView>();
@@ -1613,6 +1619,7 @@ final class CropUi {
 					}
 				});
 			}
+			if (i == 0) Tour.mark(card, "se_card");
 			c.addView(card, k.lp(-1, -2, 8));
 		}
 		if (list.size() > 1) {
@@ -1646,6 +1653,7 @@ final class CropUi {
 			show[0].run();
 		}
 		Log.i(a, "FERMIER", "sezoanele parcelei " + p.name + " (" + list.size() + ")");
+		sheet.tour(WinTours.seasons());
 		sheet.show(c);
 	}
 
@@ -1707,6 +1715,7 @@ final class CropUi {
 			}
 		}), k.lp(-1, -2, 4));
 		Log.i(a, "FERMIER", "compar două sezoane pe " + p.name + ": " + x.harvest + " și " + y.harvest);
+		sheet.tour(WinTours.compare());
 		sheet.show(c);
 	}
 

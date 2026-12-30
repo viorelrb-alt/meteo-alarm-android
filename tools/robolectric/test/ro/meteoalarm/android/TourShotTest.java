@@ -196,7 +196,11 @@ public class TourShotTest {
 		Lang.apply(app);
 		CropShotTest.ev(app, 7, Crops.TREAT, "", Agro.plus(today(), -30), "product", "Fungicid X", "type", "fungicide");
 		CropShotTest.ev(app, 7, Crops.IRRIG, "", Agro.plus(today(), -20), "mm", "35");
+		CropShotTest.ev(app, 7, Crops.HARVEST, "", "2025-07-12", "crop", "wheat", "variety", "Glosa", "sow", "2024-10-12", "tha", "5.8", "t", "26.1", "ha", "4.5");
+		CropShotTest.ev(app, 7, Crops.HARVEST, "", "2026-07-05", "crop", "wheat", "variety", "Glosa", "sow", "2025-10-08", "tha", "6.4", "t", "28.8", "ha", "4.5");
 		StringBuilder kept = new StringBuilder();
+		for (String d = "2024-10-12"; d.compareTo("2025-07-12") <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t20\t9\t1.5\n");
+		for (String d = "2025-10-08"; d.compareTo("2026-07-05") <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t21\t10\t1.1\n");
 		for (String d = Agro.plus(today(), -90); d.compareTo(today()) <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t21\t10\t1.1\n");
 		Fetcher.write(app, "crop-7-days.txt", kept.toString());
 		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark));
@@ -206,7 +210,7 @@ public class TourShotTest {
 		ShadowLooper.idleMainLooper();
 		if (land) turn(true);
 		String only = System.getProperty("only", "");
-		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history" };
+		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare" };
 		for (String nm : names) {
 			if (only.length() > 0 && !only.contains(nm)) continue;
 			Parcels.Parcel q = Parcels.get(a, 7);
@@ -219,6 +223,12 @@ public class TourShotTest {
 			else if (nm.equals("harvest")) u.harvest(q, 0);
 			else if (nm.equals("lost")) u.lost(q, 0);
 			else if (nm.equals("history")) u.history(q);
+			else if (nm.equals("seasons")) u.seasons(q, new ArrayList<Integer>());
+			else if (nm.equals("compare")) {
+				Method cm = CropUi.class.getDeclaredMethod("compare", Parcels.Parcel.class, List.class);
+				cm.setAccessible(true);
+				cm.invoke(u, q, new ArrayList<Integer>(Arrays.asList(0, 1)));
+			}
 			ShadowLooper.idleMainLooper();
 			walk(nm);
 			sheetOf(u).close();

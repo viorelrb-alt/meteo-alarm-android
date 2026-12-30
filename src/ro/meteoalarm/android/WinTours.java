@@ -103,4 +103,35 @@ final class WinTours {
 		save(l, "The record keeps its values and takes the new date.", "Înregistrarea își păstrează valorile și primește data nouă.");
 		return l;
 	}
+
+	static List<Tour.Step> history() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Seasons ›", "Sezoane ›"), Tr.t("Opens the list of the parcel's seasons and lets you compare two of them.", "Deschide lista sezoanelor parcelei și compararea lor."), "hi_seasons");
+		add(l, Tr.t("The records", "Înregistrările"), Tr.t("All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.", "Toate lucrările parcelei, cele noi primele. O atingere pe o înregistrare îi schimbă data sau valorile, sau o șterge."), "hi_list");
+		add(l, Tr.t("Nothing yet", "Nimic încă"), Tr.t("Irrigations, treatments and notes appear here after you write them.", "Aici apar irigările, tratamentele și notele după ce le scrii."), "hi_empty");
+		add(l, Tr.t("Deleted", "Șterse"), Tr.t("What you deleted is kept here for a while. A tap brings a record back.", "Ce ai șters rămâne aici o vreme. O atingere readuce înregistrarea."), "hi_deleted");
+		return l;
+	}
+
+	static List<Tour.Step> seasons() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Pick two seasons", "Alegi două sezoane"), Tr.t("Tap two seasons to tick them, then press Compare.", "Bifezi două sezoane, apoi apeși Compară."), "se_hint");
+		add(l, Tr.t("One box, one season", "O casetă = un sezon"), Tr.t("The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).",
+				"Cultura și soiul, producția, semănatul și recoltarea cu numărul de zile, tratamentele, irigarea, ploaia și gradele-zile (GDD)."), "se_card");
+		add(l, Tr.t("Compare", "Compară"), Tr.t("It turns on when exactly two seasons are ticked.", "Se activează după ce ai bifat exact două sezoane."), "save");
+		add(l, Tr.t("The second harvest", "A doua recoltă"), Tr.t("The comparison appears after the second harvest.", "Compararea apare după a doua recoltă."), "se_empty");
+		return l;
+	}
+
+	static List<Tour.Step> compare() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The two seasons", "Cele două sezoane"), Tr.t("The two seasons face to face, each with its period and its number of days.", "Cele două sezoane față în față, fiecare cu perioada și numărul de zile."), "cmp-seasons");
+		add(l, Tr.t("Yield", "Producția"), Tr.t("The change between the seasons. Green is more, red is less.", "Schimbarea dintre sezoane. Verde înseamnă mai mult, roșu mai puțin."), "cmp-yield");
+		add(l, Tr.t("Rain", "Ploaia"), Tr.t("One bar for each season. The longest bar is the rainier season.", "O bară pentru fiecare sezon. Cea mai lungă bară e sezonul mai ploios."), "cmp-rain");
+		add(l, Tr.t("Growing degrees (GDD)", "Căldura adunată (GDD)"), Tr.t("How warm the season was for the plant. Same kind of bars.", "Cât de cald a fost sezonul pentru plantă. Același fel de bare."), "cmp-gdd");
+		add(l, Tr.t("Irrigation", "Irigarea"), Tr.t("The water you gave. If it is the same in both seasons, one line says so.", "Apa dată. Dacă e la fel în ambele sezoane, o singură linie o spune."), "cmp-irrig");
+		add(l, Tr.t("Treatments", "Tratamentele"), Tr.t("How many treatments in each season. The same count shows in one line.", "Câte tratamente în fiecare sezon. Același număr apare într-o singură linie."), "cmp-treat");
+		add(l, Tr.t("Days", "Zilele"), Tr.t("The length of each season, from sowing to harvest.", "Durata fiecărui sezon, de la semănat la recoltare."), "cmp-days");
+		return l;
+	}
 }
