@@ -1,4 +1,4 @@
-Praegune versioon: v.3.030.04 · 30.12.2026
+Praegune versioon: v.3.030.05 · 30.12.2026
 » Lühidalt, mida see versioon toob:
 »+ 3.030 @f3 Põhjalikum päevik|Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 »+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.
@@ -8,6 +8,7 @@ Praegune versioon: v.3.030.04 · 30.12.2026
 »+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
 »+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
 »+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+»* 3.030.05 Parandused ja stabiilsem töö
 »* 3.030.04 Parandused ja stabiilsem töö
 »* 3.030.03 Parandused ja stabiilsem töö
 »* 3.030.02 Kasutajaliidese täiustused

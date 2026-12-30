@@ -598,6 +598,29 @@ public class DragShotTest {
 		check(to != 1 && c.length == b.length, "two columns: the card moved to another cell: " + after);
 	}
 
+	/** v3.030.05 (Viorel 30.12): a card dragged far below or above the list stops at its ends and keeps its colour (no white sheet). */
+	private void lift(String o) throws Exception {
+		ScrollView sv = (ScrollView) get(plist(), "listSv");
+		ViewGroup rows = (ViewGroup) get(plist(), "rows");
+		int n = rows.getChildCount();
+		for (int pass = 0; pass < 2; pass++) {
+			sv.scrollTo(0, 0);
+			View r = rowAt(pass == 0 ? 0 : n - 1);
+			float x = r.getWidth() - 20, y = 100, far = pass == 0 ? 4000 : -4000;
+			touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+			for (int i = 1; i <= 12; i++) {
+				touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + far * i / 12, i * 10);
+				layout(); // the phone lays out between two touches
+			}
+			float slack = 12;
+			float top = r.getTop() + r.getTranslationY(), bottom = r.getBottom() + r.getTranslationY();
+			System.out.println("DRAG lift " + (pass == 0 ? "down" : "up") + o + ": card " + top + ".." + bottom + " of 0.." + rows.getHeight() + ", cards " + n);
+			check(top >= -slack && bottom <= rows.getHeight() + slack, "the lifted card stays inside the list: " + top + ".." + bottom + " of " + rows.getHeight());
+			shot("lift-" + (pass == 0 ? "down" : "up") + o);
+			touch(r, android.view.MotionEvent.ACTION_UP, x, y + far, 300);
+		}
+	}
+
 	/** v3.030.04: a card dragged with the finger down goes over as many places as the finger does; a cancel gives it back. */
 	private void dragCheck() throws Exception {
 		String before = order(a);
@@ -1009,6 +1032,7 @@ public class DragShotTest {
 				}
 				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); probeCheck(); autoCopy(); }
 				if (n == 7 && l) { dragCols(); edgeCols(); }
+				lift(o);
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);

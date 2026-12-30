@@ -969,22 +969,22 @@ final class ParcelList {
 				if (rows.cols > 1) {
 					// Two columns: the card goes where the finger is (the cell under it), in reading order.
 					int x0 = getLeft(), y0 = getTop();
-					setTranslationX(e.getRawX() - dragX + startX);
-					setTranslationY(e.getRawY() - dragY + startTop);
+					placeX((e.getRawX() - dragX + startX));
+					placeY((e.getRawY() - dragY + startTop));
 					int to = rows.cellAt(getLeft() + getWidth() / 2f + getTranslationX(), getTop() + getHeight() / 2f + getTranslationY());
 					if (to >= 0 && to != idx && to < list.size()) {
 						move(idx, to);
 						startX -= getLeft() - x0;
 						startTop -= getTop() - y0;
-						setTranslationX(e.getRawX() - dragX + startX);
-						setTranslationY(e.getRawY() - dragY + startTop);
+						placeX((e.getRawX() - dragX + startX));
+						placeY((e.getRawY() - dragY + startTop));
 					}
 					startTop += edgeScroll(e.getRawY(), this); // Viorel 30.12: near the top or bottom edge the list scrolls
-					setTranslationY(e.getRawY() - dragY + startTop);
+					placeY((e.getRawY() - dragY + startTop));
 					return true;
 				}
 				float dy = e.getRawY() - dragY + startTop;
-				setTranslationY(dy);
+				placeY((dy));
 				float step = getHeight() + k.px(12);
 				// v3.030.04 (Viorel 30.12): as long as the finger is down, the card passes over as many places as it goes
 				while (dy < -step / 2 && idx > 0) {
@@ -997,9 +997,9 @@ final class ParcelList {
 					startTop -= step;
 					dy = e.getRawY() - dragY + startTop;
 				}
-				setTranslationY(dy);
+				placeY((dy));
 				startTop += edgeScroll(e.getRawY(), this);
-				setTranslationY(e.getRawY() - dragY + startTop);
+				placeY((e.getRawY() - dragY + startTop));
 				return true;
 			case MotionEvent.ACTION_UP:
 			case MotionEvent.ACTION_CANCEL:
@@ -1025,13 +1025,50 @@ final class ParcelList {
 			}
 		}
 
+		/** v3.030.05: the lifted card stops inside the list (top of the first card, bottom of the last one, the sides). */
+		private float rawTy, rawTx;
+
+		private void placeY(float ty) {
+			rawTy = ty;
+			setTranslationY(limitY(ty));
+		}
+
+		private void placeX(float tx) {
+			rawTx = tx;
+			setTranslationX(limitX(tx));
+		}
+
+		/** After a move the card is laid out at its new place: the stop is worked out again from there. */
+		@Override
+		protected void onLayout(boolean changed, int l, int t, int r, int b) {
+			super.onLayout(changed, l, t, r, b);
+			if (dragging) {
+				setTranslationY(limitY(rawTy));
+				if (rows.cols > 1) setTranslationX(limitX(rawTx));
+			}
+		}
+
+		private float limitY(float ty) {
+			float lo = -getTop(), hi = rows.getHeight() - getBottom();
+			return Math.max(lo, Math.min(hi, ty));
+		}
+
+		private float limitX(float tx) {
+			float lo = -getLeft(), hi = rows.getWidth() - getRight();
+			return Math.max(lo, Math.min(hi, tx));
+		}
+
+		private int solidOver(int c) {
+			return (c >>> 24) == 255 ? c : UiKit.mix(k.page, c | 0xFF000000, (c >>> 24) / 255f);
+		}
+
 		@Override
 		protected void onDraw(Canvas c) {
 			float w = getWidth(), h = getHeight(), r = k.px(16);
 			boolean sel = select && ticked.contains(list.get(idx).id);
 			RectF rf = new RectF(k.px(1), k.px(1), w - k.px(1), h - k.px(1));
 			p.setStyle(Paint.Style.FILL);
-			p.setColor(dragging ? k.page : sel ? k.sel : k.card);
+			p.setColor(solidOver(sel ? k.sel : k.card)); // v3.030.05: the lifted card keeps its colour
 			c.drawRoundRect(rf, r, r, p);
 			if (SHOW_WARN && o.warn.length() > 0) { // v3.027: no coloured edge band
 				c.save();
