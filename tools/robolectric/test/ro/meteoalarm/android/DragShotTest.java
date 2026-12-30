@@ -547,7 +547,9 @@ public class DragShotTest {
 		sv.scrollTo(0, 100000);
 		decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
 		decor.layout(0, 0, dw, dh);
-		String[] what = { Tr.t("Trial parcels", "Parcele de probă"), Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), "°F", "24 h" };
+		String[] what = { Tr.t("Trial parcels", "Parcele de probă"), Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), "°F", "24 h",
+				Tr.t("Disease risk alert", "Alertă risc de boală"), Tr.t("Update mode", "Mod actualizare"), Tr.t("Tutorial", "Tutorial") };
+		final int firstExpand = what.length - 2; // the last two open a list under them: what is under them moves by design
 		for (int i = 0; i <= what.length; i++) {
 			ArrayList<View> before = new ArrayList<View>();
 			ViewGroup content = (ViewGroup) sv.getChildAt(0);
@@ -591,7 +593,7 @@ public class DragShotTest {
 			l.clear();
 			all((View) get(m, "settings"), TextView.class, l);
 			for (int k = 0; k < 0; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) System.out.println("DRAGDBG " + what[k] + " top " + absTop(x) + " vis " + x.getVisibility() + " shown " + x.isShown() + " h " + x.getHeight());
-			for (int k = 0; k < what.length; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) check(absTop(x) == tops[k], "the row " + what[k] + " does not move after " + n + ": " + tops[k] + " -> " + absTop(x));
+			for (int k = 0; k < what.length; k++) for (TextView x : l) if (x.getText().toString().equals(what[k]) && i < firstExpand) check(absTop(x) == tops[k], "the row " + what[k] + " does not move after " + n + ": " + tops[k] + " -> " + absTop(x));
 		}
 		check(ro.meteoalarm.android.Demo3.on(m), "Fermier 3.0 is on");
 		// Fermier 3.0 on: "Trial parcels" stays, grey and not tappable
@@ -601,6 +603,15 @@ public class DragShotTest {
 			View row = x;
 			while (row != null && row.isEnabled() && row.getParent() instanceof View) row = (View) row.getParent();
 			check(row != null && !row.isEnabled(), "the Trial parcels row is grey and not tappable while Fermier 3.0 is on");
+		}
+		for (int st = 0; st < 2; st++) {
+			ArrayList<TextView> fl = new ArrayList<TextView>();
+			all((View) get(m, "settings"), TextView.class, fl);
+			for (TextView x : fl) if (x.getText().toString().equals(Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"))) scrollTo((View) get(m, "settings"), x);
+			CropShotTest.shot((View) get(m, "settings"), land ? lw : pw, land ? lh : ph, dark, out + "-f3row-" + (st == 0 ? "on" : "off") + (land ? "-l" : "") + ".png");
+			ro.meteoalarm.android.Demo3.set(m, false);
+			m.onMenu();
+			ShadowLooper.idleMainLooper();
 		}
 		ro.meteoalarm.android.Demo3.set(m, false);
 		ProbeParcels.remove(m);
@@ -676,6 +687,28 @@ public class DragShotTest {
 		System.out.println("DRAG stats first frame: scroll " + sy + " -> " + st2.getScrollY());
 		check(sy == 0 || st2.getScrollY() == sy, "Statistics is at its place in the first frame: " + sy + " -> " + st2.getScrollY());
 		ShadowLooper.idleMainLooper();
+		// Fermier 3.0 page built again: the same, in the first frame
+		Demo3.set(a, true);
+		Method f3 = FarmActivity.class.getDeclaredMethod("showFarm3", long.class, int.class);
+		f3.setAccessible(true);
+		f3.invoke(a, 7L, 0);
+		layout();
+		ScrollView fs = UiKit.firstScroll(root());
+		if (fs != null) {
+			fs.scrollTo(0, 100000);
+			layout();
+			int fy = fs.getScrollY();
+			f3.invoke(a, 7L, 0);
+			View fr = root();
+			fr.measure(View.MeasureSpec.makeMeasureSpec(rw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(rh, View.MeasureSpec.EXACTLY));
+			fr.layout(0, 0, rw, rh);
+			fr.getViewTreeObserver().dispatchOnPreDraw();
+			ScrollView fs2 = UiKit.firstScroll(root());
+			System.out.println("DRAG farm3 first frame: scroll " + fy + " -> " + fs2.getScrollY());
+			check(fy == 0 || fs2.getScrollY() == fy, "Fermier 3.0 is at its place in the first frame: " + fy + " -> " + fs2.getScrollY());
+			ShadowLooper.idleMainLooper();
+		} else System.out.println("DRAG farm3: no scroll");
+		Demo3.set(a, false);
 		Method hm = FarmActivity.class.getDeclaredMethod("home");
 		hm.setAccessible(true);
 		hm.invoke(a);

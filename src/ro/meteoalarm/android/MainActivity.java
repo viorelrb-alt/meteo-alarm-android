@@ -2487,7 +2487,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/** v2.358: one of the parcel alerts' switches; turned on, it checks at once. */
 	private void farmAlertRow(SettingsPanel p, final String key, String icon, final String head, String sub) {
-		p.toggle(icon, head, sub, FarmAlerts.on(this, key), new Runnable() {
+		final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+		h[0] = p.toggle(icon, head, sub, FarmAlerts.on(this, key), new Runnable() {
 			public void run() {
 				boolean on = !FarmAlerts.on(MainActivity.this, key);
 				prefs.edit().putBoolean(key, on).apply();
@@ -2498,7 +2499,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					else if (!Notifier.allowed(MainActivity.this)) openSettings(true);
 					else checkFarmAlerts();
 				}
-				onMenu();
+				h[0].set(on, null); // v3.030.05: in place
 			}
 		});
 	}
@@ -4566,13 +4567,14 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		} });
 		if (us) al.add(new Object[] { Tr.t("Tornadoes", "Tornade"), new Runnable() {
 			public void run() {
-				p.toggle("tornado", Tr.t("Tornadoes", "Tornade"), Tr.t("Notifications for your place", "Notificări pentru locul tău"), Notifier.tornadoes(MainActivity.this), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("tornado", Tr.t("Tornadoes", "Tornade"), Tr.t("Notifications for your place", "Notificări pentru locul tău"), Notifier.tornadoes(MainActivity.this), new Runnable() {
 					public void run() {
 						boolean on = !Notifier.tornadoes(MainActivity.this);
 						prefs.edit().putBoolean("tornadoNotify", on).apply();
 						Log.i(MainActivity.this, "MENIU", "notificări tornade: " + (on ? "PORNITE" : "OPRITE"));
 						note(on ? Tr.t("Tornado warnings for your town", "Avertizări de tornadă pentru localitatea ta") : Tr.t("No tornado notices", "Fără notificări de tornadă"), 2200);
-						onMenu();
+						h[0].set(on, null); // v3.030.05: in place
 					}
 				});
 				p.subLink("alert", Tr.t("Alerts and reports nearby", "Alerte și raportări din jur"), Tr.t("What to do in a tornado", "Ce faci la tornadă"), new Runnable() {
@@ -4607,27 +4609,33 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				// no warning) or From the app (the variant with the install permission; Play Protect warns).
 				final boolean dir = Updater.direct(MainActivity.this);
 				final String[] modes = { Tr.t("From the browser", "Din browser"), Tr.t("From the app", "Din aplicație") };
-				p.subLink("download", Tr.t("Update mode", "Mod actualizare"), modes[dir ? 1 : 0] + (updMore ? "  ▴" : "  ▾"), new Runnable() {
+				// v3.030.05 (Viorel 30.12): the list opens and closes IN PLACE (shown and hidden), the window is not built again
+				final SettingsPanel.Handle[] uh = new SettingsPanel.Handle[1];
+				final android.widget.LinearLayout[] ug = new android.widget.LinearLayout[1];
+				uh[0] = p.subLink("download", Tr.t("Update mode", "Mod actualizare"), modes[dir ? 1 : 0] + (updMore ? "  ▴" : "  ▾"), new Runnable() {
 					public void run() {
 						updMore = !updMore;
-						onMenu();
+						ug[0].setVisibility(updMore ? View.VISIBLE : View.GONE);
+						uh[0].set(false, modes[Updater.direct(MainActivity.this) ? 1 : 0] + (updMore ? "  ▴" : "  ▾"));
 					}
 				});
-				if (updMore) p.choiceButtons(modes, dir ? 1 : 0, new SettingsPanel.Choice() {
+				ug[0] = p.choiceButtons(modes, dir ? 1 : 0, new SettingsPanel.Choice() {
 					public void chose(int k) {
 						updMore = false;
-						if ((k == 1) == dir) {
-							onMenu();
+						ug[0].setVisibility(View.GONE);
+						if ((k == 1) == Updater.direct(MainActivity.this)) {
+							uh[0].set(false, modes[k] + "  ▾");
 							return;
 						}
 						if (k == 0) {
 							prefs.edit().putBoolean("updVariant", false).apply();
 							Log.i(MainActivity.this, "MENIU", "mod actualizare: din browser");
-							onMenu();
+							p.markChoice(ug[0], 0);
+							uh[0].set(false, modes[0] + "  ▾");
 							if (Updater.declared(MainActivity.this)) note(Tr.t("From the next update: the usual version, without the warning", "De la următoarea actualizare: versiunea obișnuită, fără avertizare"), 3500);
 							return;
 						}
-						onMenu();
+						uh[0].set(false, modes[Updater.direct(MainActivity.this) ? 1 : 0] + "  ▾");
 						sheet.show(Tr.t("Update from the app", "Actualizare din aplicație"),
 								Tr.t("To install by itself, the app needs the permission to install apps. Google Play Protect reports any app with this permission, outside Google Play, as harmful: at the next update it shows \"Harmful app blocked\". It is the same app, signed by the same author: tap Install anyway. From then on, the updates install from the app. You can turn the option off at any time.",
 										"Ca să instaleze singură, aplicația are nevoie de permisiunea de a instala aplicații. Google Play Protect raportează ca dăunătoare orice aplicație cu această permisiune, din afara Google Play: la următoarea actualizare arată „S-a blocat aplicația dăunătoare”. E aceeași aplicație, semnată de același autor: apasă Instalează oricum. De atunci, actualizările se instalează din aplicație. Poți opri opțiunea oricând."),
@@ -4635,12 +4643,14 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 									public void run() {
 										prefs.edit().putBoolean("updVariant", true).apply();
 										Log.i(MainActivity.this, "MENIU", "mod actualizare: din aplicație (după avertizarea Play Protect)");
-										onMenu();
+										p.markChoice(ug[0], 1);
+										uh[0].set(false, modes[1] + "  ▾");
 									}
 								}, Tr.t("Cancel", "Anulează"));
 						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update());
 					}
 				});
+				ug[0].setVisibility(updMore ? View.VISIBLE : View.GONE);
 			}
 		} });
 		al.add(new Object[] { Tr.t("Night clock", "Ceas noapte"), new Runnable() {
@@ -4676,15 +4686,21 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			public void run() {
 				// v2.354 (Viorel 26.12): three tutorials under the row; the Farmer one works with Farmer mode off too (it shows how to turn it on)
 				final String[] names = { Tr.t("Weather", "Meteo"), Tr.t("Farmer mode", "Mod Fermier"), Tr.t("Navigation", "Navigare") };
-				p.link("tour", Tr.t("Tutorial", "Tutorial"), names[0] + " · " + names[1] + " · " + names[2] + (tutMore ? "  ▴" : "  ▾"), "", new Runnable() {
+				final SettingsPanel.Handle[] th = new SettingsPanel.Handle[1];
+				final android.widget.LinearLayout[] tg = new android.widget.LinearLayout[1];
+				final String tsub = names[0] + " · " + names[1] + " · " + names[2];
+				th[0] = p.link("tour", Tr.t("Tutorial", "Tutorial"), tsub + (tutMore ? "  ▴" : "  ▾"), "", new Runnable() {
 					public void run() {
 						tutMore = !tutMore;
-						onMenu();
+						tg[0].setVisibility(tutMore ? View.VISIBLE : View.GONE);
+						th[0].set(false, tsub + (tutMore ? "  ▴" : "  ▾"));
 					}
 				});
-				if (tutMore) p.choiceButtons(names, -1, new SettingsPanel.Choice() {
+				tg[0] = p.choiceButtons(names, -1, new SettingsPanel.Choice() {
 					public void chose(int k) {
 						tutMore = false;
+						tg[0].setVisibility(View.GONE);
+						th[0].set(false, tsub + "  ▾");
 						Log.i(MainActivity.this, "MENIU", "tutorial: " + names[k]);
 						if (k == 1) {
 							startActivityForResult(new Intent(MainActivity.this, FarmActivity.class).putExtra("dark", s.dark).putExtra("tour", true), REQ_PARCELS);
@@ -4694,6 +4710,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						startDemo(k == 0 ? "weather" : "navigation");
 					}
 				});
+				tg[0].setVisibility(tutMore ? View.VISIBLE : View.GONE);
 			}
 		} });
 		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquakes", "Cutremure"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), Tr.t("Widgets", "Widget-uri"), "farmAlerts", "tour",
@@ -4740,20 +4757,24 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		});
 		if (!lm.isEmpty()) {
 			boolean mine = lm.contains(s.T.lang);
-			p.wideButton(Tr.t("Other languages", "Alte limbi") + (mine ? " · " + Tr.name(s.T.lang) : ""), mine, langMore, new Runnable() {
+			final View[] lch = new View[1];
+			final android.widget.LinearLayout[] lg = new android.widget.LinearLayout[1];
+			lch[0] = p.wideButton(Tr.t("Other languages", "Alte limbi") + (mine ? " · " + Tr.name(s.T.lang) : ""), mine, langMore, new Runnable() {
 				public void run() {
 					langMore = !langMore;
 					Log.i(MainActivity.this, "LIMBA", "alte limbi: " + (langMore ? "deschise " + lm : "închise"));
-					onMenu();
+					lg[0].setVisibility(langMore ? View.VISIBLE : View.GONE);
+					lch[0].setRotation(langMore ? -90 : 90);
 				}
 			});
-			if (langMore) p.langButtons(lm.toArray(new String[0]), langNames(lm), lm.indexOf(s.T.lang), new SettingsPanel.Choice() {
+			lg[0] = p.langButtons(lm.toArray(new String[0]), langNames(lm), lm.indexOf(s.T.lang), new SettingsPanel.Choice() {
 				public void chose(int k) {
 					langMore = false;
 					setLang(lm.get(k));
 					onMenu();
 				}
 			});
+			lg[0].setVisibility(langMore ? View.VISIBLE : View.GONE);
 		}
 		final int nt = ro.meteoalarm.android.core.Theme.NAMES.length;
 		String[] tn = new String[nt];

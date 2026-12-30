@@ -692,18 +692,46 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** A row that opens something (› at the right, VALUE before it). */
-	void link(String icon, String head, String sub, String value, Runnable tap) {
+	Handle link(String icon, String head, String sub, String value, Runnable tap) {
 		sep();
 		// v3.025.01 (Robolectric): a long value beside the name left it no room (small phone, large text), and all
 		// the names shrank with it; with no grey line of its own, the value goes under the name.
-		if (sub == null && value != null && value.length() > 0) row(icon, head, value, value(null), false, tap);
-		else row(icon, head, sub, value(value), false, tap);
+		if (sub == null && value != null && value.length() > 0) return new Handle(row(icon, head, value, value(null), false, tap), null, null, null);
+		return new Handle(row(icon, head, sub, value(value), false, tap), null, null, null);
+	}
+
+	/** The views added to the card since FROM, taken out and put in one group (to show and hide them together, in place). */
+	private LinearLayout groupFrom(int from) {
+		LinearLayout g = new LinearLayout(getContext());
+		g.setOrientation(LinearLayout.VERTICAL);
+		java.util.ArrayList<View> vs = new java.util.ArrayList<View>();
+		for (int i = from; i < card.getChildCount(); i++) vs.add(card.getChildAt(i));
+		for (View v : vs) {
+			ViewGroup.LayoutParams lp = v.getLayoutParams();
+			card.removeView(v);
+			g.addView(v, lp);
+		}
+		card.addView(g, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		return g;
+	}
+
+	/** The chosen one of a group of choice buttons (choiceButtons) marked again, in place. */
+	void markChoice(LinearLayout g, int sel) {
+		for (int i = 0; i < g.getChildCount(); i++) {
+			View v = g.getChildAt(i);
+			if (!(v instanceof TextView)) continue;
+			boolean on = i == sel;
+			TextView b = (TextView) v;
+			b.setTextColor(on ? onAccent() : ink());
+			b.setTypeface(on ? bold : reg);
+			b.setBackground(on ? Glass.pill(Theme.pastel(dark), 0, 22 * dp * zk, dp) : Glass.pill(Glass.disc(dark), Glass.edge(dark), 22 * dp * zk, dp));
+		}
 	}
 
 	/** A row under the one before, indented, with a smaller icon (opens a page). */
-	void subLink(String icon, String head, String sub, Runnable tap) {
+	Handle subLink(String icon, String head, String sub, Runnable tap) {
 		cardFirst = false;
-		row(icon, head, sub, value(null), true, tap);
+		return new Handle(row(icon, head, sub, value(null), true, tap), null, null, null);
 	}
 
 	/** A row with a switch; TAP runs on a tap anywhere on the row. */
@@ -871,7 +899,8 @@ final class SettingsPanel extends FrameLayout {
 	 * v5.53 (Viorel): the languages as buttons, 2 on a row: the language's code in a frame and its
 	 * name; the chosen one filled in the theme's colour.
 	 */
-	void langButtons(String[] codes, String[] names, int sel, final Choice pick) {
+	LinearLayout langButtons(String[] codes, String[] names, int sel, final Choice pick) {
+		final int from = card.getChildCount();
 		for (int i = 0; i < codes.length; i += 2) {
 			LinearLayout r = new LinearLayout(getContext());
 			for (int j = i; j < i + 2; j++) {
@@ -912,10 +941,12 @@ final class SettingsPanel extends FrameLayout {
 			rl.leftMargin = rl.rightMargin = px(4);
 			card.addView(r, rl);
 		}
+		return groupFrom(from);
 	}
 
 	/** v2.260 (Viorel 30.11): the options of a hidden list, one wide button each, the chosen one filled. */
-	void choiceButtons(String[] names, int sel, final Choice pick) {
+	LinearLayout choiceButtons(String[] names, int sel, final Choice pick) {
+		final int from = card.getChildCount();
 		for (int j = 0; j < names.length; j++) {
 			final int k = j;
 			boolean on = j == sel;
@@ -936,10 +967,11 @@ final class SettingsPanel extends FrameLayout {
 			rl.leftMargin = rl.rightMargin = px(4);
 			card.addView(b, rl);
 		}
+		return groupFrom(from);
 	}
 
 	/** v5.53: a wide button (Other languages): MARKED in the theme's colour, its arrow down or (OPEN) up. */
-	void wideButton(String label, boolean marked, boolean open, final Runnable tap) {
+	View wideButton(String label, boolean marked, boolean open, final Runnable tap) {
 		LinearLayout b = new LinearLayout(getContext());
 		b.setGravity(Gravity.CENTER_VERTICAL);
 		b.setPadding(px(16), 0, px(12), 0);
@@ -962,6 +994,7 @@ final class SettingsPanel extends FrameLayout {
 		rl.bottomMargin = px(10);
 		rl.leftMargin = rl.rightMargin = px(4);
 		card.addView(b, rl);
+		return ch;
 	}
 
 	/** v5.53: a row with only its icon, name and (v6.00) a picture at the right, as the current language's icon (no tap). */
