@@ -830,12 +830,14 @@ public class HelpShotTest {
 			ShadowLooper.idleMainLooper(8, java.util.concurrent.TimeUnit.SECONDS);
 			View lay = (View) get(g, "layer");
 			if (lay.getVisibility() == View.VISIBLE) fail("welcome: the robot did not go away after the wish");
+			shot("welcome-after");
 			// with the guide off nothing shows
 			call(a, "toggleFarmer", new Class<?>[0]);
 			Companion.set(a, false);
 			call(a, "toggleFarmer", new Class<?>[0]);
 			settle(8);
 			if (lay.getVisibility() == View.VISIBLE) fail("welcome: the robot came with the guide off");
+			Companion.set(a, true);
 			return;
 		}
 		if (mode.equals("meteo") || mode.equals("nav")) {

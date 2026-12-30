@@ -1263,7 +1263,9 @@ final class Companion {
 		layer.postDelayed(new Runnable() {
 			public void run() {
 				dodge();
-				boolean ok = say(Tr.t("Welcome! Good luck with the harvest!", "Bine ai venit! Mult succes cu recolta!"), false, 4500, true);
+				String wish = Tr.t("Welcome! Good luck with the harvest!", "Bine ai venit! Mult succes cu recolta!");
+				// the first appearance must be seen: where buttons leave no place, the wish may lie over the page (never over a tutorial card)
+				boolean ok = say(wish, false, 4500, true) || say(wish, true, 4500, true);
 				layer.postDelayed(new Runnable() {
 					public void run() {
 						welcoming = false;
