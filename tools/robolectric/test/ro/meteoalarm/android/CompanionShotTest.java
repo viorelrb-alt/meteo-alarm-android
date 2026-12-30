@@ -226,6 +226,25 @@ public class CompanionShotTest {
 		return false;
 	}
 
+	/** Is there a place for a panel of this size that touches nothing of weight minWeight or more (24 px grid)? */
+	private boolean panelFreeSpot(int pw0, int ph0, int minWeight) throws Exception {
+		float dp = a.getResources().getDisplayMetrics().density;
+		int step = Math.round(12 * dp), m = Math.round(10 * dp);
+		int w = land ? lw : pw, h = land ? lh : ph;
+		ViewGroup ly = layer();
+		int x0 = ly.getPaddingLeft() + m, y0 = ly.getPaddingTop() + m, x1 = w - ly.getPaddingRight() - m - pw0, y1 = h - ly.getPaddingBottom() - m - ph0;
+		for (int y = y0; y <= y1; y += step)
+			for (int x = x0; x <= x1; x += step)
+				if (overlapWith(new int[] { x, y, x + pw0, y + ph0 }, minWeight) == 0) return true;
+		return false;
+	}
+
+	private static int countBooks(View v) {
+		int n = v.getClass().getName().endsWith("Companion$Book") ? 1 : 0;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) n += countBooks(((ViewGroup) v).getChildAt(i));
+		return n;
+	}
+
 	/** The book touches nothing of the window under it (when a free place exists); the panel does not cover Save. */
 	private void clear(String where, boolean panelOpen) throws Exception {
 		shot("tmp");
@@ -246,8 +265,27 @@ public class CompanionShotTest {
 				boolean over = pr[0] < sr[2] && pr[2] > sr[0] && pr[1] < sr[3] && pr[3] > sr[1];
 				check(!over, where + ": the panel covers Save");
 			}
+			// the panel must not cover a button, a field, Save or the part the hint speaks of (weight 300+),
+			// unless there is no place of its size that touches none of them (then it is said, never passed as good)
+			// Save and the part the hint names (weight 600+) are never covered when a place of the panel's size avoids them
+			if (overlapWith(pr, 600) > 0) {
+				if (panelFreeSpot(pr[2] - pr[0], pr[3] - pr[1], 600)) bad.add(where + ": the panel covers Save or the part it names although there is a place that does not");
+				else said.add(where + ": NO PLACE avoiding Save and the named part");
+			}
 			long pf = overlapWith(pr, 300);
-			if (pf > 0) said.add(where + ": the panel covers some buttons or fields");
+			if (pf > 0) {
+				if (panelFreeSpot(pr[2] - pr[0], pr[3] - pr[1], 300)) bad.add(where + ": the panel covers a button, a field or the part it speaks of although there is a free place");
+				else said.add(where + ": NO FREE PLACE for the panel: it covers a button, a field or the part it speaks of");
+			}
+			java.lang.reflect.Field hf = Companion.class.getDeclaredField("hintMarks");
+			hf.setAccessible(true);
+			for (String mk : (String[]) hf.get(comp())) {
+				View mv = ro.meteoalarm.android.Tour.find(outer(), mk);
+				if (mv == null || mv.getVisibility() != View.VISIBLE) said.add(where + ": part '" + mk + "' not on screen");
+				else check(mv.getForeground() != null, where + ": the part '" + mk + "' the hint speaks of is not outlined");
+			}
+			int books = countBooks(a.getWindow().getDecorView());
+			check(books == 1, where + ": " + books + " books on screen");
 		}
 	}
 

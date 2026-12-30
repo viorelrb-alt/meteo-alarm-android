@@ -84,6 +84,9 @@ final class Companion {
 	private final Layer layer;
 	private final Book book;
 	private final LinearLayout panel;
+	private LinearLayout foot;
+	private boolean footUsed;
+	private LinearLayout into;
 	private final TextView title;
 	private final LinearLayout body;
 	private final ScrollView scroll;
@@ -108,7 +111,26 @@ final class Companion {
 		fy = sp.getFloat("cmpY", 0.72f);
 		layer = new Layer(ctx);
 		layer.setClipChildren(false);
-		panel = new LinearLayout(ctx);
+		panel = new LinearLayout(ctx) {
+			// the head and the foot (Got it, Stop the guide) keep their place; only the text between them scrolls
+			@Override
+			protected void onMeasure(int wm, int hm) {
+				int w = MeasureSpec.getSize(wm), hMode = MeasureSpec.getMode(hm), hSize = MeasureSpec.getSize(hm);
+				int inner = MeasureSpec.makeMeasureSpec(Math.max(0, w - getPaddingLeft() - getPaddingRight()), MeasureSpec.EXACTLY);
+				int unspec = MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED);
+				View hd = getChildAt(0);
+				hd.measure(inner, unspec);
+				int used = getPaddingTop() + getPaddingBottom() + hd.getMeasuredHeight();
+				if (foot.getVisibility() != View.GONE) {
+					foot.measure(inner, unspec);
+					used += foot.getMeasuredHeight();
+				}
+				int room = hMode == MeasureSpec.UNSPECIFIED ? 1 << 24 : Math.max(0, hSize - used);
+				scroll.measure(inner, MeasureSpec.makeMeasureSpec(room, MeasureSpec.AT_MOST));
+				int total = used + scroll.getMeasuredHeight();
+				setMeasuredDimension(w, hMode == MeasureSpec.EXACTLY ? hSize : hMode == MeasureSpec.AT_MOST ? Math.min(total, hSize) : total);
+			}
+		};
 		panel.setOrientation(LinearLayout.VERTICAL);
 		GradientDrawable bg = new GradientDrawable();
 		bg.setColor(card);
@@ -136,6 +158,10 @@ final class Companion {
 		scroll = new ScrollView(ctx);
 		scroll.addView(body);
 		panel.addView(scroll, new LinearLayout.LayoutParams(-1, -2));
+		foot = new LinearLayout(ctx);
+		foot.setOrientation(LinearLayout.VERTICAL);
+		foot.setVisibility(View.GONE);
+		panel.addView(foot, new LinearLayout.LayoutParams(-1, -2));
 		panel.setVisibility(View.GONE);
 		book = new Book(ctx);
 		layer.addView(panel);
@@ -312,7 +338,7 @@ final class Companion {
 			// from the size asked, not from the laid out one: the first question comes before the first layout
 			int availW = w - getPaddingLeft() - getPaddingRight() - 2 * px(MARGIN_DP), availH = h - getPaddingTop() - getPaddingBottom() - 2 * px(MARGIN_DP);
 			int pw = land ? Math.min(availW, Math.min(px(360), Math.round(availW * 0.5f))) : Math.min(availW, px(420));
-			int ph = Math.round(availH * (land ? 0.5f : (big() ? 0.5f : 0.6f)));
+			int ph = Math.round(availH * (land ? 0.8f : (big() ? 0.5f : 0.6f)));
 			panel.measure(MeasureSpec.makeMeasureSpec(pw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ph, MeasureSpec.AT_MOST));
 		}
 
@@ -334,42 +360,51 @@ final class Companion {
 			if (panel.getVisibility() != View.VISIBLE) return;
 			int pw = panel.getMeasuredWidth(), ph = panel.getMeasuredHeight();
 			boolean land = w > h;
-			// the place where the panel covers least of what the farmer touches or reads (the Save button, the fields, the labels),
-			// near the book; always inside the screen
+			// the place where the panel covers least of what the farmer touches or reads (the Save button, the fields, the part the
+			// hint speaks of, the labels), near the book; always inside the screen. When no place of the full size touches none of the
+			// buttons, fields and named parts, the panel is made narrower and lower (its text scrolls) until one does.
 			List<Obs> obs = obstacles();
-			int bestX = left(), bestY = top();
+			int gap = px(6), step = px(12);
+			int natW = pw, natH = ph;
+			int bestX = left(), bestY = top(), bestW = natW, bestH = natH;
 			double best = Double.MAX_VALUE;
-			int step = px(12);
-			int x0 = left(), x1 = Math.max(left(), right() - pw), y0 = top(), y1 = Math.max(top(), bottom() - ph);
-			List<int[]> cand = new ArrayList<int[]>();
-			if (land) {
-				for (int y = y0; y <= y1; y += step * 3) {
-					cand.add(new int[] { x0, y });
-					cand.add(new int[] { x1, y });
-				}
-			} else {
-				int cx = Math.max(x0, Math.min(x1, Math.round(bx + bp / 2f - pw / 2f)));
-				for (int y = y0; y <= y1; y += step) cand.add(new int[] { cx, y });
-				if (x1 > x0) for (int y = y0; y <= y1; y += step * 4) {
-					cand.add(new int[] { x0, y });
-					cand.add(new int[] { x1, y });
+			float[] wf = land ? new float[] { 1f, 0.75f } : new float[] { 1f };
+			float[] hf = { 1f, 0.8f, 0.65f, 0.5f, 0.4f };
+			int minH = Math.min(natH, px(190));
+			for (float fw : wf) {
+				for (float fh : hf) {
+					int cw = Math.round(natW * fw), chh = Math.max(minH, Math.round(natH * fh));
+					panel.measure(MeasureSpec.makeMeasureSpec(cw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(chh, MeasureSpec.AT_MOST));
+					int tw = panel.getMeasuredWidth(), th = panel.getMeasuredHeight();
+					int x0 = left(), x1 = Math.max(left(), right() - tw), y0 = top(), y1 = Math.max(top(), bottom() - th);
+					// less room = a small cost, so the biggest panel that touches nothing wins
+					double lessRoom = ((natW * (double) natH) - tw * (double) th) / (dp * dp) * 0.5;
+					for (int y = y0; ; y += step) {
+						int cy = Math.min(y, y1);
+						for (int x = x0; ; x += step) {
+							int cx = Math.min(x, x1);
+							double sc = score(obs, cx - gap, cy - gap, cx + tw + gap, cy + th + gap);
+							for (Obs o : obs) if (o.w >= 300 && overlap(cx, cy, cx + tw, cy + th, o.l, o.t, o.r, o.b) > 0) sc += o.w >= 600 ? 1000000.0 : 100000.0; // the part the hint names and Save weigh most
+							// the book itself: a little, so the panel does not sit on it
+							sc += overlap(Math.round(bx), Math.round(by), Math.round(bx) + bp, Math.round(by) + bp, cx, cy, cx + tw, cy + th) * 20.0 / (dp * dp); // less than touching one button: the book moves away afterwards
+							sc += lessRoom;
+							// near the book
+							sc += Math.hypot(cx + tw / 2.0 - (bx + bp / 2.0), cy + th / 2.0 - (by + bp / 2.0)) / dp * 0.05;
+							if (sc < best) {
+								best = sc;
+								bestX = cx;
+								bestY = cy;
+								bestW = tw;
+								bestH = th;
+							}
+							if (cx >= x1) break;
+						}
+						if (cy >= y1) break;
+					}
 				}
 			}
-			for (int[] c : cand) {
-				int gap = px(6); // a little air round the panel, so it does not touch the Save button or a field
-				double sc = score(obs, c[0] - gap, c[1] - gap, c[0] + pw + gap, c[1] + ph + gap);
-				// the book itself: a little, so the panel does not sit on it
-				sc += overlap(Math.round(bx), Math.round(by), Math.round(bx) + bp, Math.round(by) + bp, c[0], c[1], c[0] + pw, c[1] + ph) * 200000.0 / (dp * dp);
-				// near the book
-				double d = Math.hypot(c[0] + pw / 2.0 - (bx + bp / 2.0), c[1] + ph / 2.0 - (by + bp / 2.0)) / dp;
-				sc += d * 0.05;
-				if (sc < best) {
-					best = sc;
-					bestX = c[0];
-					bestY = c[1];
-				}
-			}
-			panel.layout(bestX, bestY, bestX + pw, bestY + ph);
+			panel.measure(MeasureSpec.makeMeasureSpec(bestW, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(bestH, MeasureSpec.EXACTLY));
+			panel.layout(bestX, bestY, bestX + bestW, bestY + bestH);
 		}
 	}
 
@@ -597,6 +632,8 @@ final class Companion {
 	private void show(String head) {
 		title.setText(head);
 		open = true;
+		foot.setVisibility(footUsed ? View.VISIBLE : View.GONE);
+		footUsed = false;
 		panel.setVisibility(View.VISIBLE);
 		scroll.scrollTo(0, 0);
 		layer.requestLayout();
@@ -617,7 +654,7 @@ final class Companion {
 		});
 		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
 		lp.topMargin = px(6);
-		body.addView(b, lp);
+		(into != null ? into : body).addView(b, lp);
 	}
 
 	private void note(String s) {
@@ -642,7 +679,7 @@ final class Companion {
 				Log.i(ctx, "GHID", "oprit de fermier (se repornește din Setări)");
 			}
 		});
-		body.addView(t, new LinearLayout.LayoutParams(-2, -2));
+		(into != null ? into : body).addView(t, new LinearLayout.LayoutParams(-2, -2));
 	}
 
 	/** "Ce vrei să faci acum?": the choices, from what exists in the app now. */
@@ -768,11 +805,15 @@ final class Companion {
 		body.removeAllViews();
 		if (marks.length == 0) hintMarks = new String[0];
 		note(hint);
+		foot.removeAllViews();
+		footUsed = true;
+		into = foot;
 		option(Tr.t("Got it", "Am înțeles"), new Runnable() {
 			public void run() {
 				close();
 			}
 		});
+		into = null;
 		stopOption();
 		show(Tr.t("In this window", "În această fereastră"));
 		layer.postDelayed(new Runnable() {
