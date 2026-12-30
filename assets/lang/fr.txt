@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Le guide se dé
 Touch a parcel to open it.	Touchez une parcelle pour l'ouvrir.
 Choose "Note a work" to add a work.	Choisissez « Noter un travail » pour ajouter un travail.
 The button with the robot's face beside (?) calls the guide with a short tip.	Le bouton au visage du robot, à côté de (?), appelle le guide avec un court conseil.
+Yield	Rendement
+{1} t/ha more in {2}	{1} t/ha de plus en {2}
+{1} t/ha less in {2}	{1} t/ha de moins en {2}
+the same yield in both seasons	même rendement les deux saisons
+Comparison	Comparaison
+Growing degrees (GDD)	Degrés-jours de croissance (GDD)
+later season: 	saison récente : 
+earlier season: 	saison précédente : 
+none	aucune
+, in both seasons	, les deux saisons
+The folder of the copies cannot be reached any more.	Le dossier des copies n’est plus accessible.
+Choose the folder	Choisir le dossier
+Choose the folder of your copies, once: Import will show all of them.	Choisissez une fois le dossier de vos copies : l’import les affichera toutes.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	« Exporter vers Google Drive » ouvre directement l’application Drive. Lors de votre première « Enregistrer une copie », l’application demande une fois le dossier ; ensuite « Importer depuis une copie » liste toutes les copies qu’il contient, les plus récentes d’abord.
+Repeats your last irrigation with one tap and saves it.	Répète ta dernière irrigation d'un seul geste et l'enregistre.
+The day you watered. It is today unless you change it.	Le jour où tu as arrosé. C'est aujourd'hui si tu ne le changes pas.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	La quantité donnée, en mm ou en m³. 1 mm sur un hectare font 10 m³ d'eau. Pour les m³, l'application a besoin de la surface de la parcelle.
+How you watered, for example “drip, 6 hours”.	Comment tu as arrosé, par exemple « goutte-à-goutte, 6 heures ».
+The day you measured.	Le jour où tu as mesuré.
+What your own rain gauge showed, in mm.	Ce qu'a indiqué ton propre pluviomètre, en mm.
+The percent read with your own device.	Le pourcentage lu avec ton propre appareil.
+The low and the high of the day, in °C.	Le minimum et le maximum du jour, en °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Touche ce que tu as remarqué : gel, grêle, verglas ou eau stagnante.
+The estimate for today	L'estimation pour aujourd'hui
+The rain and the low the app estimated for that day, to compare with what you measured.	La pluie et le minimum estimés par l'application pour ce jour, à comparer avec tes mesures.
+When you sprayed. It is now unless you change it.	Quand tu as pulvérisé. C'est maintenant si tu ne le changes pas.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Le nom sur le flacon ou le sac. Les produits déjà utilisés apparaissent sous « Utilisés : » et tu les choisis d'un geste.
+It is on the label. It helps keep the record of treatments.	Elle figure sur l'étiquette. Elle aide à tenir le registre des traitements.
+Fungicide, insecticide, herbicide or foliar.	Fongicide, insecticide, herbicide ou foliaire.
+Write the amount and pick the unit: l/ha or kg/ha.	Écris la quantité et choisis l'unité : l/ha ou kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Les jours à laisser passer entre la pulvérisation et la récolte, de 0 à 365. L'application s'en souvient et te prévient.
+The weather	La météo
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Dit si c'était le bon moment pour pulvériser : le vent et s'il a plu dans les 12 heures.
+The day of the note.	Le jour de la note.
+What you write	Ce que tu écris
+Anything you saw or did that fits no other form.	Tout ce que tu as vu ou fait et qui n'entre dans aucun autre formulaire.
+Estimated phase	Stade estimé
+The app estimates the phase from the days since sowing. Here you see what it thinks.	L'application estime le stade d'après les jours depuis le semis. Ici tu vois ce qu'elle en pense.
+Another phase?	Un autre stade ?
+If you see something else in the field, pick the phase you saw.	Si tu vois autre chose dans le champ, choisis le stade que tu as vu.
+The day you saw it.	Le jour où tu l'as vu.
+The day you harvested.	Le jour où tu as récolté.
+Yield (optional)	Rendement (facultatif)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	En t/ha ou en total, comme tu l'écris. Il entre dans la comparaison des saisons.
+Moisture and losses	Humidité et pertes
+The grain moisture in % and the losses in kg/ha. Both optional.	L'humidité du grain en % et les pertes en kg/ha. Les deux sont facultatives.
+For example “crop lodged at the edge”.	Par exemple « culture versée en bordure ».
+The day you lost the crop.	Le jour où tu as perdu la culture.
+The reason	La raison
+Pick it from the list. It is required.	Choisis-la dans la liste. Elle est obligatoire.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	« Tout » ou « Une partie ». Pour une partie, tu écris le pourcentage (1–100) et la surface.
+A few words about what happened.	Quelques mots sur ce qui s'est passé.
+Change the day of the record.	Change le jour de l'enregistrement.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Met l'enregistrement dans « Supprimés » de l'historique, d'où un geste le ramène.
+Opens the list of the parcel's seasons and lets you compare two of them.	Ouvre la liste des saisons de la parcelle et te laisse en comparer deux.
+The records	Les enregistrements
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Tous les travaux de la parcelle, les plus récents d'abord. Un geste sur un enregistrement change sa date ou ses valeurs, ou le supprime.
+Nothing yet	Rien pour l'instant
+Irrigations, treatments and notes appear here after you write them.	Les irrigations, les traitements et les notes apparaissent ici après que tu les as écrits.
+Deleted	Supprimés
+What you deleted is kept here for a while. A tap brings a record back.	Ce que tu as supprimé est gardé ici un moment. Un geste ramène un enregistrement.
+Pick two seasons	Choisis deux saisons
+Tap two seasons to tick them, then press Compare.	Touche deux saisons pour les cocher, puis appuie sur Comparer.
+One box, one season	Une case, une saison
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	La culture et la variété, le rendement, le semis et la récolte avec le nombre de jours, les traitements, l'irrigation, la pluie et les degrés de croissance (GDD).
+It turns on when exactly two seasons are ticked.	Il s'active quand exactement deux saisons sont cochées.
+The second harvest	La deuxième récolte
+The comparison appears after the second harvest.	La comparaison apparaît après la deuxième récolte.
+The two seasons	Les deux saisons
+The two seasons face to face, each with its period and its number of days.	Les deux saisons face à face, chacune avec sa période et son nombre de jours.
+The change between the seasons. Green is more, red is less.	Le changement entre les saisons. Vert : plus, rouge : moins.
+One bar for each season. The longest bar is the rainier season.	Une barre par saison. La barre la plus longue est la saison la plus pluvieuse.
+How warm the season was for the plant. Same kind of bars.	La chaleur de la saison pour la plante. Même type de barres.
+The water you gave. If it is the same in both seasons, one line says so.	L'eau que tu as donnée. Si elle est la même les deux saisons, une ligne le dit.
+How many treatments in each season. The same count shows in one line.	Combien de traitements dans chaque saison. Le même nombre s'affiche sur une seule ligne.
+The length of each season, from sowing to harvest.	La durée de chaque saison, du semis à la récolte.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Le résumé, les 72 prochaines heures et les jours, dans Téléchargements. Le PDF contient aussi le registre des traitements.
+The same data as a table you can open in Excel.	Les mêmes données sous forme de tableau à ouvrir dans Excel.
+All the data of the parcel in one archive, as tables for Excel.	Toutes les données de la parcelle dans une archive, sous forme de tableaux pour Excel.
+The parcel	La parcelle
+Pick the parcel you are writing about.	Choisis la parcelle dont tu parles.
+What you note	Ce que tu notes
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Sept sortes : pulvérisé, semé, récolté, irrigation, mesure, observation, note. Un geste ouvre le bon formulaire.
+The product	Le produit
+Pick one of the products you used before. The first one is written in the full form.	Choisis l'un des produits déjà utilisés. Le premier s'écrit dans le formulaire complet.
+The dose	La dose
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Elle est nécessaire pour enregistrer : écris la quantité et l'unité. « Comme la dernière fois » la remplit. La pulvérisation se fait maintenant, sur toute la parcelle.
+Another product	Un autre produit
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Ouvre le formulaire complet : produit, substance active, type, date et délai avant récolte.
+The crop	La culture
+What you sow. The area and the day (today) are already filled in.	Ce que tu sèmes. La surface et le jour (aujourd'hui) sont déjà remplis.
+Add details	Ajouter des détails
+Density and rows, and the fertiliser, only if you want to write them.	La densité, les rangs et l'engrais, seulement si tu veux les écrire.
+Density and row	Densité et rang
+The density and the distance between rows, in cm.	La densité et l'écart entre les rangs, en cm.
+What you put and how many kg per hectare.	Ce que tu as mis et combien de kg par hectare.
+Opens the full form if it is another crop or another day.	Ouvre le formulaire complet s'il s'agit d'une autre culture ou d'un autre jour.
+What you saw	Ce que tu as vu
+Weeds, diseases, pests or plants per m².	Mauvaises herbes, maladies, ravageurs ou plantes par m².
+Which one and how much	Lequel et combien
+The name, if you know it, and a level: little, some or much.	Le nom, si tu le connais, et un niveau : peu, un peu ou beaucoup.
+Counting plants	Compter les plantes
+When you counted, and the number of plants per m² (required).	Quand tu as compté, et le nombre de plantes par m² (obligatoire).
+A few words, if you want.	Quelques mots, si tu veux.
+The last copy	La dernière copie
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Combien de parcelles tu as et quand la dernière copie a été faite. « Pas encore de copie » signifie que tu n'en as fait aucune.
+All the parcels or only some of them.	Toutes les parcelles ou seulement certaines.
+A copy on this phone. The next time the window opens where you saved it.	Une copie sur ce téléphone. La prochaine fois, la fenêtre s'ouvre là où tu as enregistré.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Ouvre l'application Google Drive : choisis ou crée le dossier, puis touche Enregistrer.
+Sends the copy to someone, by the apps of your phone.	Envoie la copie à quelqu'un, par les applications de ton téléphone.
+Automatic copy	Copie automatique
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Désactivée, tous les 14 jours, chaque mois ou tous les 2 mois. L'application garde les 4 dernières en elle-même ; elles sont perdues si tu supprimes l'application. Les parcelles d'essai n'y sont pas.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Ramène une copie. Tu choisis : Ajouter garde ce que tu as, Remplacer met tout comme dans la copie.
+Towns and settings	Localités et réglages
+The other export: your towns, favourites and settings too.	L'autre export : aussi tes localités, favoris et réglages.
+Choose the parcels	Choisir les parcelles
+Tick what goes into the copy.	Coche ce qui entre dans la copie.
+Your choice shows on the “Data selection” button.	Ton choix s'affiche sur le bouton « Sélection des données ».
+The ones the app made by itself.	Celles que l'application a faites toute seule.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Celles que tu as enregistrées, dans le dossier choisi, avec la date. Touche-en une pour l'importer.
+“Choose a file” opens where you saved the last copy.	« Choisir un fichier » s'ouvre là où tu as enregistré la dernière copie.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	La pente et les bas-fonds, d'après le relief de la zone ; ça marche sans internet. Ouvre la fenêtre Terrain.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Le type, la texture et la profondeur : tu les écris (la carte des sols n'est pas dans l'application).
+Whether water stands on the parcel and whether you irrigate.	Si l'eau stagne sur la parcelle et si tu irrigues.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, phosphore et potassium, seulement ce que dit ton analyse. Rien n'est obligatoire.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha pour la culture de la parcelle. Ça aide à estimer la récolte.
+Crops of past years	Cultures des années passées
+The year, the crop and the yield; “Add a year” puts one more.	L'année, la culture et le rendement ; « Ajouter une année » en met une de plus.
+What it shows	Ce que ça montre
+The area of the lower place and the note that water may stand there, estimated from the relief.	La surface du bas-fond et la note que l'eau peut y stagner, estimée d'après le relief.
+Stands here / does not	Stagne ici / non
+You say it. It is saved in the parcel data.	Tu le dis. C'est enregistré dans les données de la parcelle.
+The trial day	Le jour d'essai
+The day the example parcels “live” in. Tap to change it.	Le jour dans lequel « vivent » les parcelles d'exemple. Touche pour le changer.
+Ready-made days	Jours prêts à l'emploi
+Autumn sowing, spring or harvest: the next such day.	Semis d'automne, printemps ou récolte : le prochain jour de ce genre.
+What is written	Ce qui est écrit
+Only what Fermier 3.0 does with the examples.	Seulement ce que Fermier 3.0 fait avec les exemples.
+Saves the log on the phone, to send and read.	Enregistre le journal sur le téléphone, pour l'envoyer et le lire.
+Empties the trial log.	Vide le journal d'essai.
+Towns and parcels	Localités et parcelles
+Your towns and favourites, the lists of towns and the parcels with their copies.	Tes localités et favoris, les listes de localités et les parcelles avec leurs copies.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Les notifications, le mode de mise à jour, les widgets et le reste de ce que l'application fait toute seule.
+Temperature unit, the clock, the language, the theme and the icons.	L'unité de température, l'horloge, la langue, le thème et les icônes.
+Shows while the examples are on: the example parcels and the trial day.	S'affiche tant que les exemples sont activés : les parcelles d'exemple et le jour d'essai.
+Hidden mode	Mode caché
+Settings for tests, kept apart.	Réglages pour les tests, tenus à part.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Mode agriculteur, autorisations, le journal, la mise à jour, le partage de l'application, l'Aide et À propos.
+Reads the lists on GitHub at once and tells you what changed.	Lit tout de suite les listes sur GitHub et te dit ce qui a changé.
+Downloads a country's list before a trip, so you have it without internet.	Télécharge la liste d'un pays avant un voyage, pour l'avoir sans internet.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Les pays dont les listes sont sur le téléphone, avec la taille. La corbeille supprime une liste ; tes propres localités restent.
+Automatic download	Téléchargement automatique
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	L'interrupteur arrête le téléchargement des listes à l'arrivée dans un autre pays. Une liste est supprimée après 60 jours sans usage.
+Size and errors	Taille et erreurs
+What the app did in the last 30 days, with its size. Errors stay longer.	Ce que l'application a fait ces 30 derniers jours, avec sa taille. Les erreurs restent plus longtemps.
+The log	Le journal
+The lines, newest first. A long tap copies a line.	Les lignes, les plus récentes d'abord. Un appui long copie une ligne.
+Send and Save	Envoyer et enregistrer
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Envoie le journal à quelqu'un ou enregistre-le sur le téléphone. Enregistrer s'ouvre là où tu as enregistré la dernière fois.
+The share	La part
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	La partie de la parcelle que prend ce morceau. Vide : elle est calculée d'après les lignes.
+The north-south position of the point.	La position nord-sud du point.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	La position est-ouest. Le point est placé sur le bord de la parcelle, au plus près de ces coordonnées.
+The number of parts	Le nombre de parties
+From 2 up to the maximum shown.	De 2 jusqu'au maximum affiché.
+The crop of the part	La culture de la partie
+Tap the crop. “None” (for the next crop) leaves the part free.	Touche la culture. « Aucune » (pour la culture suivante) laisse la partie libre.
+Update the list	Mettre la liste à jour
+The round arrow downloads the list again. Under it you see when it was last updated.	La flèche ronde télécharge de nouveau la liste. Dessous, tu vois quand elle a été mise à jour pour la dernière fois.
+The earthquakes	Les séismes
+The recent earthquakes: Romania first, then Europe and Turkey.	Les séismes récents : la Roumanie d'abord, puis l'Europe et la Turquie.
+What it changes	Ce que ça change
+Updating from the app needs the permission to install apps. Play Protect warns about it.	La mise à jour depuis l'application demande l'autorisation d'installer des applications. Play Protect le signale.
+Turn it on	L'activer
+Turns the mode on. Cancel leaves the update in the browser.	Active le mode. Annuler laisse la mise à jour dans le navigateur.
+The sources	Les sources
+The data, maps, icons, font and methods the app uses, with their licences.	Les données, cartes, icônes, police et méthodes utilisées par l'application, avec leurs licences.
+The deleted parcels	Les parcelles supprimées
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Elles restent ici 15 jours, avec la date de suppression. Ensuite, elles disparaissent pour de bon.
+The irrigation goes into the history and into the water balance.	L'irrigation entre dans l'historique et dans le bilan hydrique.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Il faut au moins une valeur. Les tiennes remplacent l'estimation de ce jour dans les statistiques.
+The treatment goes into the history and into the record of treatments.	Le traitement entre dans l'historique et dans le registre des traitements.
+Without text there is nothing to save.	Sans texte, il n'y a rien à enregistrer.
+The phase you saw shows with a blue dot; the next estimates start from it.	Le stade que tu as vu s'affiche avec un point bleu ; les prochaines estimations partent de lui.
+The crop goes into the parcel's history and the field rests until the next crop.	La culture entre dans l'historique de la parcelle et le champ se repose jusqu'à la culture suivante.
+The loss goes into the parcel's history.	La perte entre dans l'historique de la parcelle.
+The record keeps its values and takes the new date.	L'enregistrement garde ses valeurs et prend la nouvelle date.
+You see “Sprayed: noted in the journal” and can undo it at once.	Tu vois « Pulvérisé : noté dans le journal » et tu peux l'annuler tout de suite.
+The sowing goes into the journal.	Le semis entre dans le journal.
+The observation goes into the journal.	L'observation entre dans le journal.
+Nothing is required: it saves what you wrote.	Rien n'est obligatoire : ça enregistre ce que tu as écrit.
+The examples start as if it were that day.	Les exemples démarrent comme si c'était ce jour-là.
+The share is kept and the page is drawn again.	La part est conservée et la page est redessinée.
+The point moves and the lines are drawn again.	Le point se déplace et les lignes sont redessinées.
+The parcel is split in that many equal parts, which you can move.	La parcelle est divisée en autant de parties égales, que tu peux déplacer.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Si tu as déjà utilisé le produit, la dose de la dernière fois est déjà remplie. Sinon, tu écris la quantité et l’unité. Elle est obligatoire pour enregistrer. On pulvérise maintenant, sur toute la parcelle.
+Maximum temperature	Température maximale
+Minimum temperature	Température minimale
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	L’appli estime la phase d’après la chaleur accumulée depuis le semis. Ici tu vois ce qu’elle pense.
+The high of the day, in °C.	Le maximum de la journée, en °C.
+The low of the day, in °C.	Le minimum de la journée, en °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Le rendement multiplié par la surface de la sous-parcelle. Il s’affiche seulement, tu ne l’écris pas.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Tu l’écris en t/ha ; le total se calcule tout seul. Il entre dans la comparaison des saisons.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	« Tout » ou « Une partie ». Pour une partie, tu écris le pourcentage perdu (1–100) ; la surface touchée se calcule.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Le nom sur la bouteille ou le sac. Les produits déjà utilisés sont sous « Déjà utilisés: » et tu les choisis d’un toucher.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Dit si c’était le bon moment pour pulvériser, d’après le vent, le ΔT et la pluie des 12 heures suivantes.
+The lines, newest first. A long tap selects text, which you can copy.	Les lignes, les plus récentes d’abord. Un appui long sélectionne du texte que tu peux copier.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Les séismes récents : d’abord les 7 derniers jours dans le pays de la localité affichée, puis les 48 dernières heures en Europe et en Turquie.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Jusqu’à trois produits déjà utilisés : touches-en un. La première fois, tu écris le produit dans le formulaire complet.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Visible seulement tant que le mode test (États-Unis) est actif. Éteint : l’appli revient à l’Europe et cette carte disparaît.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	La surface du point bas, sa pente et vers où il descend, et la note que l’eau peut y stagner, estimées d’après le relief.
+The name, if you know it, and a level: little, medium or a lot.	Le nom, si tu le connais, et un niveau : peu, moyen ou beaucoup.

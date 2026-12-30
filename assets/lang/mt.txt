@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Tista' tfaqqa' 
 Touch a parcel to open it.	Mess parcella biex tiftaħha.
 Choose "Note a work" to add a work.	Agħżel “Ikteb xogħol” biex iżżid xogħol.
 The button with the robot's face beside (?) calls the guide with a short tip.	Il-buttuna bil-wiċċ tar-robot ħdejn (?) issejjaħ il-gwida b'parir qasir.
+Yield	Rendiment
+{1} t/ha more in {2}	{1} t/ha aktar fl-{2}
+{1} t/ha less in {2}	{1} t/ha inqas fl-{2}
+the same yield in both seasons	l-istess rendiment fiż-żewġ staġuni
+Comparison	Tqabbil
+Growing degrees (GDD)	Gradi-jum tat-tkabbir (GDD)
+later season: 	l-istaġun ta’ wara: 
+earlier season: 	l-istaġun ta’ qabel: 
+none	xejn
+, in both seasons	, fiż-żewġ staġuni
+The folder of the copies cannot be reached any more.	Il-folder tal-kopji ma jistax jintlaħaq aktar.
+Choose the folder	Agħżel il-folder
+Choose the folder of your copies, once: Import will show all of them.	Agħżel darba l-folder tal-kopji tiegħek: l-Importazzjoni se turihom kollha.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	“Esporta lil Google Drive” jiftaħ direttament l-app Drive. Fl-ewwel “Issejvja kopja”, l-app tistaqsi darba għall-folder; wara dan “Importa minn kopja” jelenka l-kopji kollha fih, l-aktar riċenti l-ewwel.
+Repeats your last irrigation with one tap and saves it.	Bmessa waħda tirrepeti l-aħħar irrigazzjoni tiegħek u żżommha.
+The day you watered. It is today unless you change it.	Il-ġurnata meta rrigajt. Illum, jekk ma tbiddilhiex.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Kemm tajt, f’mm jew m³. 1 mm fuq ettaru huwa 10 m³ ta’ ilma. Għal m³ l-app teħtieġ l-erja tal-parcel.
+How you watered, for example “drip, 6 hours”.	Kif rrigajt, pereżempju “qatra qatra, 6 sigħat”.
+The day you measured.	Il-ġurnata meta kejjel.
+What your own rain gauge showed, in mm.	Dak li wera l-kejjel tax-xita tiegħek, f’mm.
+The percent read with your own device.	Il-perċentwali moqrija bl-apparat tiegħek stess.
+The low and the high of the day, in °C.	Il-minimu u l-massimu tal-ġurnata, f’°C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Messu dak li innutajt: ġlata, silġ, silġ fuq l-art jew ilma wieqaf.
+The estimate for today	L-istima ta’ illum
+The rain and the low the app estimated for that day, to compare with what you measured.	Ix-xita u l-minimu li l-app stmat għal dik il-ġurnata, biex tqabbel ma’ dak li kejjel.
+When you sprayed. It is now unless you change it.	Meta bxaxt. Issa, jekk ma tbiddilhiex.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	L-isem fuq il-flixkun jew is-sagħan. Il-prodotti użati qabel huma taħt “Użat:” u tagħżilhom b’messa.
+It is on the label. It helps keep the record of treatments.	Jinsab fuq it-tikketta. Jgħin iżżomm ir-reġistru tat-trattamenti.
+Fungicide, insecticide, herbicide or foliar.	Fungiċida, insettiċida, erbiċida jew fogliari.
+Write the amount and pick the unit: l/ha or kg/ha.	Ikteb il-kwantità u agħżel l-unità: l/ha jew kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Il-jiem li jridu jgħaddu bejn l-ibbuxxar u l-ħsad, minn 0 sa 365. L-app tiftakar u twissik.
+The weather	It-temp
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Tgħid jekk kienx waqt tajjeb għall-ibbuxxar: ir-riħ u jekk xtiet fi żmien 12-il siegħa.
+The day of the note.	Il-ġurnata tan-nota.
+What you write	X’tikteb
+Anything you saw or did that fits no other form.	Kull ma rajt jew għamilt u ma jaqbilx f’formola oħra.
+Estimated phase	Fażi stmata
+The app estimates the phase from the days since sowing. Here you see what it thinks.	L-app tistma l-fażi skont il-jiem mit-tisjir. Hawnhekk tara x’taħseb.
+Another phase?	Fażi oħra?
+If you see something else in the field, pick the phase you saw.	Jekk tara xi ħaġa oħra fl-għalqa, agħżel il-fażi li rajt.
+The day you saw it.	Il-ġurnata meta rajtha.
+The day you harvested.	Il-ġurnata meta ħsadt.
+Yield (optional)	Rendiment (mhux obbligatorju)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	F’t/ha jew it-total, kif tikteb. Jidħol fit-tqabbil tal-istaġuni.
+Moisture and losses	Umdità u telf
+The grain moisture in % and the losses in kg/ha. Both optional.	L-umdità tal-ħabba f’% u t-telf f’kg/ha. It-tnejn mhux obbligatorji.
+For example “crop lodged at the edge”.	Pereżempju “il-qamħ inżel fuq it-tarf”.
+The day you lost the crop.	Il-ġurnata meta tlift il-ħsad.
+The reason	Ir-raġuni
+Pick it from the list. It is required.	Agħżilha mil-lista. Hija obbligatorja.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	“Kollox” jew “Parti”. Għal parti tikteb il-perċentwali (1–100) u l-erja.
+A few words about what happened.	Ftit kliem dwar dak li ġara.
+Change the day of the record.	Bidel il-jum tad-dħul.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Iqiegħed id-dħul f’“Imħassar” fl-istorja, minn fejn messa terġa’ tirritornah.
+Opens the list of the parcel's seasons and lets you compare two of them.	Jiftaħ il-lista tal-istaġuni tal-parcel u jħallik tqabbel tnejn.
+The records	Id-dħul
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Ix-xogħol kollu fuq il-parcel, l-aħħar l-ewwel. Messa fuq dħul tbiddel id-data jew il-valuri tiegħu, jew tħassru.
+Nothing yet	Għad xejn
+Irrigations, treatments and notes appear here after you write them.	L-irrigazzjonijiet, it-trattamenti u n-noti jidhru hawn wara li tiktibhom.
+Deleted	Imħassar
+What you deleted is kept here for a while. A tap brings a record back.	Dak li ħassart jinżamm hawn għal ftit żmien. Messa tirritorna dħul.
+Pick two seasons	Agħżel żewġ staġuni
+Tap two seasons to tick them, then press Compare.	Messu żewġ staġuni biex timmarkahom, imbagħad agħfas Qabbel.
+One box, one season	Kaxxa waħda, staġun wieħed
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Il-ħsad u l-varjetà, ir-rendiment, iż-żrigħ u l-ħsad bin-numru ta’ jiem, it-trattamenti, l-irrigazzjoni, ix-xita u l-gradi tat-tkabbir (GDD).
+It turns on when exactly two seasons are ticked.	Jixgħel meta jkunu mmarkati eżattament żewġ staġuni.
+The second harvest	It-tieni ħsad
+The comparison appears after the second harvest.	It-tqabbil jidher wara t-tieni ħsad.
+The two seasons	Iż-żewġ staġuni
+The two seasons face to face, each with its period and its number of days.	Iż-żewġ staġuni wiċċ imb’wiċċ, kull wieħed bil-perjodu u bin-numru ta’ jiem tiegħu.
+The change between the seasons. Green is more, red is less.	Il-bidla bejn l-istaġuni. Aħdar huwa aktar, aħmar huwa inqas.
+One bar for each season. The longest bar is the rainier season.	Strixxa waħda għal kull staġun. L-itwal strixxa hija l-aktar staġun xita.
+How warm the season was for the plant. Same kind of bars.	Kemm kien sħun l-istaġun għall-pjanta. Strixxi bħal dawn.
+The water you gave. If it is the same in both seasons, one line says so.	L-ilma li tajt. Jekk huwa l-istess fiż-żewġ staġuni, linja waħda tgħid dan.
+How many treatments in each season. The same count shows in one line.	Kemm trattamenti f’kull staġun. L-istess numru jidher f’linja waħda.
+The length of each season, from sowing to harvest.	It-tul ta’ kull staġun, miż-żrigħ sal-ħsad.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Is-sommarju, it-72 siegħa li ġejjin u l-jiem, fit-Tniżżil. Il-PDF fih ukoll ir-reġistru tat-trattamenti.
+The same data as a table you can open in Excel.	L-istess dejta bħala tabella li tista’ tiftaħ f’Excel.
+All the data of the parcel in one archive, as tables for Excel.	Id-dejta kollha tal-parcel f’arkivju wieħed, bħala tabelli għal Excel.
+The parcel	Il-parcel
+Pick the parcel you are writing about.	Agħżel il-parcel li qed tikteb dwaru.
+What you note	X’tiffirma
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Seba’ tipi: ibbuxxar, żrigħ, ħsad, irrigazzjoni, kejl, osservazzjoni, nota. Messa tiftaħ il-formola t-tajba.
+The product	Il-prodott
+Pick one of the products you used before. The first one is written in the full form.	Agħżel wieħed mill-prodotti li użajt qabel. L-ewwel jinkiteb fil-formola sħiħa.
+The dose	Id-doża
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Meħtieġa biex iżżomm: ikteb il-kwantità u l-unità. “Bħall-aħħar darba” timlaha. Jinbuxxar issa, fuq il-parcel kollu.
+Another product	Prodott ieħor
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Jiftaħ il-formola sħiħa: prodott, sustanza attiva, tip, data u perjodu ta’ sigurtà qabel il-ħsad.
+The crop	Il-ħsad
+What you sow. The area and the day (today) are already filled in.	Dak li tiżra’. L-erja u l-ġurnata (illum) diġà mimlija.
+Add details	Żid dettalji
+Density and rows, and the fertiliser, only if you want to write them.	Id-densità u l-ringieli, u l-fertilizzant, biss jekk trid tikteb.
+Density and row	Densità u ringiela
+The density and the distance between rows, in cm.	Id-densità u d-distanza bejn ir-ringieli, f’cm.
+What you put and how many kg per hectare.	Dak li applikajt u kemm kg għal kull ettaru.
+Opens the full form if it is another crop or another day.	Jiftaħ il-formola sħiħa jekk huwa ħsad ieħor jew jum ieħor.
+What you saw	X’rajt
+Weeds, diseases, pests or plants per m².	Ħaxix ħażin, mard, insetti jew pjanti għal kull m².
+Which one and how much	Liema u kemm
+The name, if you know it, and a level: little, some or much.	L-isem, jekk taf, u livell: ftit, xi ftit jew ħafna.
+Counting plants	Għadd ta’ pjanti
+When you counted, and the number of plants per m² (required).	Meta għadd u n-numru ta’ pjanti għal kull m² (obbligatorju).
+A few words, if you want.	Ftit kliem, jekk trid.
+The last copy	L-aħħar kopja
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Kemm għandek parcels u meta saret l-aħħar kopja. “Għad ebda kopja” tfisser li ma għamilt ebda waħda.
+All the parcels or only some of them.	Il-parcels kollha jew xi wħud biss.
+A copy on this phone. The next time the window opens where you saved it.	Kopja fuq dan it-telefon. Id-darba li jmiss it-tieqa tinfetaħ fejn żammejt.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Jiftaħ l-app Google Drive: agħżel jew oħloq il-folder, imbagħad messu Ħażen.
+Sends the copy to someone, by the apps of your phone.	Jibgħat il-kopja lil xi ħadd permezz tal-apps tat-telefon tiegħek.
+Automatic copy	Kopja awtomatika
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Mitfija, kull 14-il jum, kull xahar jew kull xahrejn. L-app iżżomm l-aħħar 4 fiha nnifisha; jintilfu jekk tneħħi l-app. Il-parcels tal-prova mhumiex fihom.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Terġa’ ġġib kopja. Int tagħżel: Żid iżomm dak li għandek, Ibdel jagħmilha bħall-kopja.
+Towns and settings	Postijiet u settings
+The other export: your towns, favourites and settings too.	L-esportazzjoni l-oħra: ukoll il-postijiet, il-favoriti u s-settings tiegħek.
+Choose the parcels	Agħżel il-parcels
+Tick what goes into the copy.	Immarka dak li jidħol fil-kopja.
+Your choice shows on the “Data selection” button.	L-għażla tiegħek tidher fuq il-buttuna “Għażla tad-dejta”.
+The ones the app made by itself.	Dawk li għamlet l-app waħedha.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Dawk li ħażint fil-folder magħżul, bid-data. Messu waħda biex timportaha.
+“Choose a file” opens where you saved the last copy.	“Agħżel fajl” jinfetaħ fejn ħażint l-aħħar kopja.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	L-inklinazzjoni u l-postijiet baxxi, mir-rilief taż-żona; jaħdem mingħajr internet. Jiftaħ it-tieqa Terren.
+The type, the texture and the depth: you write them (the soil map is not in the app).	It-tip, it-tessitura u l-fond: tiktibhom int (il-mappa tal-ħamrija mhix fl-app).
+Whether water stands on the parcel and whether you irrigate.	Jekk l-ilma joqgħod fuq il-parcel u jekk tirrigax.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, fosfru u potassju, biss dak li tgħid l-analiżi tiegħek. Xejn mhu obbligatorju.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha għall-ħsad tal-parcel. Jgħin biex tistma l-ħsad.
+Crops of past years	Ħsad tas-snin ta’ qabel
+The year, the crop and the yield; “Add a year” puts one more.	Is-sena, il-ħsad u r-rendiment; “Żid sena” iżid oħra.
+What it shows	X’juri
+The area of the lower place and the note that water may stand there, estimated from the relief.	L-erja tal-post baxx u n-nota li hemm jista’ joqgħod l-ilma, stmata mir-rilief.
+Stands here / does not	Joqgħod hawn / le
+You say it. It is saved in the parcel data.	Int tgħid. Jinħażen fid-dejta tal-parcel.
+The trial day	Jum tal-prova
+The day the example parcels “live” in. Tap to change it.	Il-jum li fih “jgħixu” il-parcels tal-eżempju. Messu biex tbiddlu.
+Ready-made days	Jiem lesti
+Autumn sowing, spring or harvest: the next such day.	Żrigħ tal-ħarifa, ir-rebbiegħa jew il-ħsad: l-eqreb jum bħal dan.
+What is written	X’jinkiteb
+Only what Fermier 3.0 does with the examples.	Biss dak li jagħmel Fermier 3.0 bl-eżempji.
+Saves the log on the phone, to send and read.	Iħażen il-ġurnal fuq it-telefon, biex tibgħat u taqra.
+Empties the trial log.	Ifarrak il-ġurnal tal-prova.
+Towns and parcels	Postijiet u parcels
+Your towns and favourites, the lists of towns and the parcels with their copies.	Il-postijiet u l-favoriti tiegħek, il-listi tal-postijiet u l-parcels bil-kopji tagħhom.
+Notifications, the update mode, the widgets and the other things the app does by itself.	In-notifiki, il-modalità ta’ aġġornament, il-widgets u l-bqija ta’ dak li l-app tagħmel waħedha.
+Temperature unit, the clock, the language, the theme and the icons.	L-unità tat-temperatura, l-arloġġ, il-lingwa, it-tema u l-ikoni.
+Shows while the examples are on: the example parcels and the trial day.	Jidher sakemm l-eżempji huma mixgħula: il-parcels tal-eżempju u l-jum tal-prova.
+Hidden mode	Modalità moħbija
+Settings for tests, kept apart.	Settings għat-testijiet, miżmuma separati.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Modalità tal-bidwi, permessi, il-ġurnal, l-aġġornament, il-qsim tal-app, l-Għajnuna u Dwar.
+Reads the lists on GitHub at once and tells you what changed.	Jaqra l-listi fuq GitHub minnufih u jgħidlek x’inbidel.
+Downloads a country's list before a trip, so you have it without internet.	Iniżżel il-lista ta’ pajjiż qabel vjaġġ, biex ikollok mingħajr internet.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Il-pajjiżi li l-listi tagħhom huma fuq it-telefon, bid-daqs. L-iskart iħassar lista; il-postijiet tiegħek jibqgħu.
+Automatic download	Tniżżil awtomatiku
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	L-iswiċċ iwaqqaf it-tniżżil tal-listi malli tasal f’pajjiż ieħor. Lista titħassar wara 60 jum mingħajr użu.
+Size and errors	Daqs u żbalji
+What the app did in the last 30 days, with its size. Errors stay longer.	X’għamlet l-app fl-aħħar 30 jum, bid-daqs tagħha. L-iżbalji jinżammu aktar.
+The log	Il-ġurnal
+The lines, newest first. A long tap copies a line.	Il-linji, l-aħħar l-ewwel. Messa twila tikkopja linja.
+Send and Save	Ibgħat u ħażen
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Ibgħat il-ġurnal lil xi ħadd jew ħażnu fuq it-telefon. Ħażen jinfetaħ fejn ħażint l-aħħar darba.
+The share	Is-sehem
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Il-parti tal-parcel li jokkupa dan il-biċċa. Vojt: jiġi kkalkulat mil-linji.
+The north-south position of the point.	Il-pożizzjoni tal-punt tramuntana–nofsinhar.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Il-pożizzjoni lvant–punent. Il-punt jitqiegħed fuq it-tarf tal-parcel, l-eqreb għal dawn il-koordinati.
+The number of parts	In-numru ta’ partijiet
+From 2 up to the maximum shown.	Minn 2 sal-massimu murija.
+The crop of the part	Il-ħsad tal-parti
+Tap the crop. “None” (for the next crop) leaves the part free.	Messu l-ħsad. “Ebda wieħed” (għall-ħsad li jmiss) iħalli l-parti ħielsa.
+Update the list	Aġġorna l-lista
+The round arrow downloads the list again. Under it you see when it was last updated.	Vleġġa tonda terġa’ tniżżel il-lista. Taħtha tara meta ġie aġġornat l-aħħar.
+The earthquakes	It-terremoti
+The recent earthquakes: Romania first, then Europe and Turkey.	It-terremoti riċenti: l-ewwel ir-Rumanija, imbagħad l-Ewropa u t-Turkija.
+What it changes	X’jibdel
+Updating from the app needs the permission to install apps. Play Protect warns about it.	L-aġġornament mill-app jeħtieġ permess biex tinstalla apps. Play Protect iwissi dwar dan.
+Turn it on	Ixgħel
+Turns the mode on. Cancel leaves the update in the browser.	Jixgħel il-modalità. Ikkanċella jħalli l-aġġornament fil-brawżer.
+The sources	Is-sorsi
+The data, maps, icons, font and methods the app uses, with their licences.	Id-dejta, il-mapep, l-ikoni, l-font u l-metodi li tuża l-app, bil-liċenzji tagħhom.
+The deleted parcels	Il-parcels imħassra
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Jibqgħu hawn 15-il jum, bid-data tat-tħassir. Imbagħad jisparixxu għal dejjem.
+The irrigation goes into the history and into the water balance.	L-irrigazzjoni tidħol fl-istorja u fil-bilanċ tal-ilma.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Teħtieġ mill-inqas valur wieħed. Tiegħek jibdlu l-istima ta’ dak il-jum fl-istatistika.
+The treatment goes into the history and into the record of treatments.	It-trattament jidħol fl-istorja u fir-reġistru tat-trattamenti.
+Without text there is nothing to save.	Mingħajr test m’hemm xejn x’tħażen.
+The phase you saw shows with a blue dot; the next estimates start from it.	Il-fażi li rajt tidher b’punt blu; l-istimi li jmiss jibdew minnha.
+The crop goes into the parcel's history and the field rests until the next crop.	Il-ħsad jidħol fl-istorja tal-parcel u l-għalqa tistrieħ sal-ħsad li jmiss.
+The loss goes into the parcel's history.	It-telf jidħol fl-istorja tal-parcel.
+The record keeps its values and takes the new date.	Id-dħul iżomm il-valuri tiegħu u jieħu d-data l-ġdida.
+You see “Sprayed: noted in the journal” and can undo it at once.	Tara “Ibbuxxat: innutat fid-djarju” u tista’ tħassru minnufih.
+The sowing goes into the journal.	Iż-żrigħ jidħol fid-djarju.
+The observation goes into the journal.	L-osservazzjoni tidħol fid-djarju.
+Nothing is required: it saves what you wrote.	Xejn mhu obbligatorju: iħażen dak li kitbet.
+The examples start as if it were that day.	L-eżempji jibdew bħallikieku kien dak il-jum.
+The share is kept and the page is drawn again.	Is-sehem jinżamm u l-paġna terġa’ tinġibed.
+The point moves and the lines are drawn again.	Il-punt jiċċaqlaq u l-linji jerġgħu jinġibdu.
+The parcel is split in that many equal parts, which you can move.	Il-parcel jinqasam f’daqstant partijiet indaqs, li tista’ ċċaqlaq.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Jekk diġà użajt il-prodott, id-doża tal-aħħar darba hi diġà mimlija. Inkella tikteb l-ammont u l-unità. Hi obbligatorja biex issejvja. Jitrajjex issa, fuq il-biċċa art kollha.
+Maximum temperature	Temperatura massima
+Minimum temperature	Temperatura minima
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	L-app tistma l-fażi skont is-sħana miġbura mit-tiżrigħ. Hawn tara x’taħseb.
+The high of the day, in °C.	L-ogħla tal-jum, f’°C.
+The low of the day, in °C.	L-inqas tal-jum, f’°C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Ir-rendiment immultiplikat bl-erja tas-sottoparcella. Jintwera biss, ma tikteb.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Tikteb f’t/ha; it-total jinħadem waħdu. Jidħol fit-tqabbil tal-istaġuni.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Kollox” jew “Parti”. Għal parti tikteb il-perċentwal mitluf (1–100); l-erja affettwata tinħadem.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	L-isem mill-flixkun jew mis-sakk. Il-prodotti użati qabel jidhru taħt “Użati qabel:” u tagħżilhom b’tikkjatura.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Tgħid jekk kienx ħin tajjeb biex tirraxxa, skont ir-riħ, ΔT u x-xita tat-12-il siegħa li jmiss.
+The lines, newest first. A long tap selects text, which you can copy.	Il-linji, l-aħħar l-ewwel. Tikkja twila tagħżel test li tista’ tikkopja.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	It-terremoti reċenti: l-ewwel l-aħħar 7 ijiem fil-pajjiż tal-lokalità murija, imbagħad l-aħħar 48 siegħa fl-Ewropa u t-Turkija.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Sa tliet prodotti użati qabel: tikkja wieħed. L-ewwel darba tikteb il-prodott fil-formola sħiħa.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Jidher biss waqt li l-modalità tat-test (USA) hi mixgħula. Mitfija: l-app terġa’ lura għall-Ewropa u l-karta tisparixxi.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	L-erja tal-post baxx, il-pendenza tiegħu u lejn fejn jinżel, u n-nota li hemm jista’ joqgħod l-ilma, stmati mir-rilief.
+The name, if you know it, and a level: little, medium or a lot.	L-isem, jekk taf, u livell: ftit, medju jew ħafna.

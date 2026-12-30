@@ -185,6 +185,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		});
 		col.addView(searchRow);
 		scroll = new ScrollView(c);
+		Tour.mark(scroll, "hp_list");
 		list = new LinearLayout(c);
 		list.setOrientation(LinearLayout.VERTICAL);
 		list.setPadding(pad, 0, pad, (int) (24 * dp));
@@ -450,6 +451,12 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	/** v3.023.03: a (?) in the title row, for the pages that use this window (not for Help itself). */
 	void about(String title, String text) {
 		about = SheetHelp.button((android.app.Activity) getContext(), dark, title, text);
+		topRow.addView(about, topRow.indexOfChild(sizeBtn));
+	}
+
+	/** v3.030.06: the (?) starts a tour of the zones STEPS (the text when none of them is on the screen). */
+	void about(String title, String text, java.util.List<Tour.Step> steps) {
+		about = SheetHelp.tourButton((android.app.Activity) getContext(), dark, title, text, steps);
 		topRow.addView(about, topRow.indexOfChild(sizeBtn));
 	}
 
@@ -905,6 +912,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 	 */
 	void refreshRow(String what, String sub, int state, final Runnable tap) {
 		LinearLayout r = new LinearLayout(getContext());
+		Tour.mark(r, "hp_refresh");
 		r.setOrientation(LinearLayout.HORIZONTAL);
 		r.setGravity(android.view.Gravity.CENTER_VERTICAL);
 		r.setPadding(0, (int) (10 * dp), 0, 0);

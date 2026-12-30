@@ -2502,7 +2502,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/** v2.358: one of the parcel alerts' switches; turned on, it checks at once. */
 	private void farmAlertRow(SettingsPanel p, final String key, String icon, final String head, String sub) {
-		p.toggle(icon, head, sub, FarmAlerts.on(this, key), new Runnable() {
+		final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+		h[0] = p.toggle(icon, head, sub, FarmAlerts.on(this, key), new Runnable() {
 			public void run() {
 				boolean on = !FarmAlerts.on(MainActivity.this, key);
 				prefs.edit().putBoolean(key, on).apply();
@@ -2513,7 +2514,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					else if (!Notifier.allowed(MainActivity.this)) openSettings(true);
 					else checkFarmAlerts();
 				}
-				onMenu();
+				h[0].set(on, null); // v3.030.05: in place
 			}
 		});
 	}
@@ -4482,6 +4483,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	 * section, in cards, and the fixed bar SISTEM & SUPORT under them. Refresh left the menu (pull
 	 * the screen down, or tap the "updated" pill). Changes show at once in the open window.
 	 */
+	/** The grey line of the "Trial parcels" row. */
+	private String guideSub(boolean on) {
+		return on ? Tr.t("On · the robot asks what you want to do", "Pornit · robotul te întreabă ce vrei să faci")
+				: Tr.t("Off · switch it on to have the guide back", "Oprit · pornește-l ca să revină ghidul");
+	}
+
+	private String probeSub(boolean on) {
+		return on ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
+				: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani");
+	}
+
 	public void onMenu() {
 		// v2.190 (Viorel): no more turning to portrait: in landscape the settings open on two columns.
 		if (!settings.isOpen()) Log.i(this, "BUTON", "meniu ⚙︎ (setări)");
@@ -4529,7 +4541,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.200 (Viorel): "Towns", with farmer mode "Towns & Parcels" (the parcels in the same card).
 		final boolean farmer = prefs.getBoolean("farmer", false);
 		// v2.281 (Viorel 01.12): the section is called "Locații".
-		p.section(farmer ? Tr.t("Towns & Parcels", "Locații & Parcele") : Tr.t("Towns", "Locații"), false);
+		p.section(farmer ? Tr.t("Towns & Parcels", "Locații & Parcele") : Tr.t("Towns", "Locații"), false); p.markSection("st_towns");
 		final Runnable towns = new Runnable() {
 			public void run() {
 				onCity(s.btnMenu);
@@ -4580,15 +4592,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.280 (Viorel 01.12): no Advanced functions card: Farmer is in System & support, the
 		// Earthquakes page in Alerts & behaviour (first, only while the notifications are on).
 		// Alerts & behaviour.
-		p.section(Tr.t("Alerts & behaviour", "Alerte & Comportament"), false);
+		p.section(Tr.t("Alerts & behaviour", "Alerte & Comportament"), false); p.markSection("st_alerts");
 		// v2.200 (Viorel): the rows in a fixed order (see below).
 		final List<Object[]> al = new ArrayList<Object[]>();
 		al.add(new Object[] { Tr.t("Auto location", "Localizare auto"), new Runnable() {
 			public void run() {
-				p.toggle("locate", Tr.t("Auto location", "Localizare auto"), Tr.t("Follows your position by GPS", "Actualizează poziția prin GPS"), autoLoc(), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("locate", Tr.t("Auto location", "Localizare auto"), Tr.t("Follows your position by GPS", "Actualizează poziția prin GPS"), autoLoc(), new Runnable() {
 					public void run() {
 						onLocate();
-						onMenu();
+						h[0].set(autoLoc(), null); // v3.030.05: in place, the window is not built again
 					}
 				});
 			}
@@ -4615,13 +4628,14 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		} });
 		if (us) al.add(new Object[] { Tr.t("Tornadoes", "Tornade"), new Runnable() {
 			public void run() {
-				p.toggle("tornado", Tr.t("Tornadoes", "Tornade"), Tr.t("Notifications for your place", "Notificări pentru locul tău"), Notifier.tornadoes(MainActivity.this), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("tornado", Tr.t("Tornadoes", "Tornade"), Tr.t("Notifications for your place", "Notificări pentru locul tău"), Notifier.tornadoes(MainActivity.this), new Runnable() {
 					public void run() {
 						boolean on = !Notifier.tornadoes(MainActivity.this);
 						prefs.edit().putBoolean("tornadoNotify", on).apply();
 						Log.i(MainActivity.this, "MENIU", "notificări tornade: " + (on ? "PORNITE" : "OPRITE"));
 						note(on ? Tr.t("Tornado warnings for your town", "Avertizări de tornadă pentru localitatea ta") : Tr.t("No tornado notices", "Fără notificări de tornadă"), 2200);
-						onMenu();
+						h[0].set(on, null); // v3.030.05: in place
 					}
 				});
 				p.subLink("alert", Tr.t("Alerts and reports nearby", "Alerte și raportări din jur"), Tr.t("What to do in a tornado", "Ce faci la tornadă"), new Runnable() {
@@ -4656,27 +4670,33 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				// no warning) or From the app (the variant with the install permission; Play Protect warns).
 				final boolean dir = Updater.direct(MainActivity.this);
 				final String[] modes = { Tr.t("From the browser", "Din browser"), Tr.t("From the app", "Din aplicație") };
-				p.subLink("download", Tr.t("Update mode", "Mod actualizare"), modes[dir ? 1 : 0] + (updMore ? "  ▴" : "  ▾"), new Runnable() {
+				// v3.030.05 (Viorel 30.12): the list opens and closes IN PLACE (shown and hidden), the window is not built again
+				final SettingsPanel.Handle[] uh = new SettingsPanel.Handle[1];
+				final android.widget.LinearLayout[] ug = new android.widget.LinearLayout[1];
+				uh[0] = p.subLink("download", Tr.t("Update mode", "Mod actualizare"), modes[dir ? 1 : 0] + (updMore ? "  ▴" : "  ▾"), new Runnable() {
 					public void run() {
 						updMore = !updMore;
-						onMenu();
+						ug[0].setVisibility(updMore ? View.VISIBLE : View.GONE);
+						uh[0].set(false, modes[Updater.direct(MainActivity.this) ? 1 : 0] + (updMore ? "  ▴" : "  ▾"));
 					}
 				});
-				if (updMore) p.choiceButtons(modes, dir ? 1 : 0, new SettingsPanel.Choice() {
+				ug[0] = p.choiceButtons(modes, dir ? 1 : 0, new SettingsPanel.Choice() {
 					public void chose(int k) {
 						updMore = false;
-						if ((k == 1) == dir) {
-							onMenu();
+						ug[0].setVisibility(View.GONE);
+						if ((k == 1) == Updater.direct(MainActivity.this)) {
+							uh[0].set(false, modes[k] + "  ▾");
 							return;
 						}
 						if (k == 0) {
 							prefs.edit().putBoolean("updVariant", false).apply();
 							Log.i(MainActivity.this, "MENIU", "mod actualizare: din browser");
-							onMenu();
+							p.markChoice(ug[0], 0);
+							uh[0].set(false, modes[0] + "  ▾");
 							if (Updater.declared(MainActivity.this)) note(Tr.t("From the next update: the usual version, without the warning", "De la următoarea actualizare: versiunea obișnuită, fără avertizare"), 3500);
 							return;
 						}
-						onMenu();
+						uh[0].set(false, modes[Updater.direct(MainActivity.this) ? 1 : 0] + "  ▾");
 						sheet.show(Tr.t("Update from the app", "Actualizare din aplicație"),
 								Tr.t("To install by itself, the app needs the permission to install apps. Google Play Protect reports any app with this permission, outside Google Play, as harmful: at the next update it shows \"Harmful app blocked\". It is the same app, signed by the same author: tap Install anyway. From then on, the updates install from the app. You can turn the option off at any time.",
 										"Ca să instaleze singură, aplicația are nevoie de permisiunea de a instala aplicații. Google Play Protect raportează ca dăunătoare orice aplicație cu această permisiune, din afara Google Play: la următoarea actualizare arată „S-a blocat aplicația dăunătoare”. E aceeași aplicație, semnată de același autor: apasă Instalează oricum. De atunci, actualizările se instalează din aplicație. Poți opri opțiunea oricând."),
@@ -4684,36 +4704,40 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 									public void run() {
 										prefs.edit().putBoolean("updVariant", true).apply();
 										Log.i(MainActivity.this, "MENIU", "mod actualizare: din aplicație (după avertizarea Play Protect)");
-										onMenu();
+										p.markChoice(ug[0], 1);
+										uh[0].set(false, modes[1] + "  ▾");
 									}
 								}, Tr.t("Cancel", "Anulează"));
-						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update());
+						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update(), WinTours.updateMode());
 					}
 				});
+				ug[0].setVisibility(updMore ? View.VISIBLE : View.GONE);
 			}
 		} });
 		al.add(new Object[] { Tr.t("Night clock", "Ceas noapte"), new Runnable() {
 			public void run() {
-				p.toggle("night", Tr.t("Night clock", "Ceas noapte"), Tr.t("Clock while charging", "Afișare ceas la încărcare"), prefs.getBoolean("nightClock", true), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("night", Tr.t("Night clock", "Ceas noapte"), Tr.t("Clock while charging", "Afișare ceas la încărcare"), prefs.getBoolean("nightClock", true), new Runnable() {
 					public void run() {
 						boolean on = !prefs.getBoolean("nightClock", true);
 						prefs.edit().putBoolean("nightClock", on).apply();
 						Log.i(MainActivity.this, "MENIU", "ceas noapte " + on);
 						applySettings();
-						onMenu();
+						h[0].set(on, null);
 					}
 				});
 			}
 		} });
 		al.add(new Object[] { Tr.t("Screen on", "Ecran aprins"), new Runnable() {
 			public void run() {
-				p.toggle("screen", Tr.t("Screen on", "Ecran aprins"), Tr.t("The screen does not go off", "Ecranul nu se stinge"), prefs.getBoolean("keepOn", true), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("screen", Tr.t("Screen on", "Ecran aprins"), Tr.t("The screen does not go off", "Ecranul nu se stinge"), prefs.getBoolean("keepOn", true), new Runnable() {
 					public void run() {
 						boolean on = !prefs.getBoolean("keepOn", true);
 						prefs.edit().putBoolean("keepOn", on).apply();
 						Log.i(MainActivity.this, "MENIU", "ecran aprins " + on);
 						applySettings();
-						onMenu();
+						h[0].set(on, null);
 					}
 				});
 			}
@@ -4723,15 +4747,21 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			public void run() {
 				// v2.354 (Viorel 26.12): three tutorials under the row; the Farmer one works with Farmer mode off too (it shows how to turn it on)
 				final String[] names = { Tr.t("Weather", "Meteo"), Tr.t("Farmer mode", "Mod Fermier"), Tr.t("Navigation", "Navigare") };
-				p.link("tour", Tr.t("Tutorial", "Tutorial"), names[0] + " · " + names[1] + " · " + names[2] + (tutMore ? "  ▴" : "  ▾"), "", new Runnable() {
+				final SettingsPanel.Handle[] th = new SettingsPanel.Handle[1];
+				final android.widget.LinearLayout[] tg = new android.widget.LinearLayout[1];
+				final String tsub = names[0] + " · " + names[1] + " · " + names[2];
+				th[0] = p.link("tour", Tr.t("Tutorial", "Tutorial"), tsub + (tutMore ? "  ▴" : "  ▾"), "", new Runnable() {
 					public void run() {
 						tutMore = !tutMore;
-						onMenu();
+						tg[0].setVisibility(tutMore ? View.VISIBLE : View.GONE);
+						th[0].set(false, tsub + (tutMore ? "  ▴" : "  ▾"));
 					}
 				});
-				if (tutMore) p.choiceButtons(names, -1, new SettingsPanel.Choice() {
+				tg[0] = p.choiceButtons(names, -1, new SettingsPanel.Choice() {
 					public void chose(int k) {
 						tutMore = false;
+						tg[0].setVisibility(View.GONE);
+						th[0].set(false, tsub + "  ▾");
 						Log.i(MainActivity.this, "MENIU", "tutorial: " + names[k]);
 						if (k == 1) {
 							startActivityForResult(new Intent(MainActivity.this, FarmActivity.class).putExtra("dark", s.dark).putExtra("tour", true), REQ_PARCELS);
@@ -4741,6 +4771,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						startDemo(k == 0 ? "weather" : "navigation");
 					}
 				});
+				tg[0].setVisibility(tutMore ? View.VISIBLE : View.GONE);
 			}
 		} });
 		final List<String> order = java.util.Arrays.asList(Tr.t("Earthquakes", "Cutremure"), Tr.t("Tornadoes", "Tornade"), Tr.t("Auto location", "Localizare auto"), Tr.t("Notifications", "Notificări"), Tr.t("Widgets", "Widget-uri"), "farmAlerts", "tour",
@@ -4753,14 +4784,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		for (Object[] r : al) ((Runnable) r[1]).run();
 		// Preferences & display (v2.190, Viorel: after the alerts; in landscape the right column).
 		p.nextColumn();
-		p.section(Tr.t("Preferences & display", "Preferințe & Afișaj"), false);
-		p.segmented("thermo", Tr.t("Temperature", "Temperatură"), new String[] { "°C", "°F" }, s.unitF ? 1 : 0, new SettingsPanel.Choice() {
+		p.section(Tr.t("Preferences & display", "Preferințe & Afișaj"), false); p.markSection("st_prefs");
+		final SettingsPanel.Handle[] hu = new SettingsPanel.Handle[1];
+		hu[0] = p.segmented("thermo", Tr.t("Temperature", "Temperatură"), new String[] { "°C", "°F" }, s.unitF ? 1 : 0, new SettingsPanel.Choice() {
 			public void chose(int k) {
 				if ((k == 1) != s.unitF) toggleUnits();
-				onMenu();
+				hu[0].select(s.unitF ? 1 : 0); // v3.030.05: in place
 			}
 		});
-		p.segmented("clock", Tr.t("Clock", "Ceas"), new String[] { "12 h", "24 h" }, s.clk12 ? 0 : 1, new SettingsPanel.Choice() {
+		final SettingsPanel.Handle[] hc = new SettingsPanel.Handle[1];
+		hc[0] = p.segmented("clock", Tr.t("Clock", "Ceas"), new String[] { "12 h", "24 h" }, s.clk12 ? 0 : 1, new SettingsPanel.Choice() {
 			public void chose(int k) {
 				if ((k == 0) != s.clk12) {
 					Region.setClk12(MainActivity.this, s.city, k == 0);
@@ -4768,7 +4801,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					applySettings();
 					view.invalidate();
 				}
-				onMenu();
+				hc[0].select(s.clk12 ? 0 : 1);
 			}
 		});
 		// v2.045 (Viorel): the language right after the clock.
@@ -4785,20 +4818,24 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		});
 		if (!lm.isEmpty()) {
 			boolean mine = lm.contains(s.T.lang);
-			p.wideButton(Tr.t("Other languages", "Alte limbi") + (mine ? " · " + Tr.name(s.T.lang) : ""), mine, langMore, new Runnable() {
+			final View[] lch = new View[1];
+			final android.widget.LinearLayout[] lg = new android.widget.LinearLayout[1];
+			lch[0] = p.wideButton(Tr.t("Other languages", "Alte limbi") + (mine ? " · " + Tr.name(s.T.lang) : ""), mine, langMore, new Runnable() {
 				public void run() {
 					langMore = !langMore;
 					Log.i(MainActivity.this, "LIMBA", "alte limbi: " + (langMore ? "deschise " + lm : "închise"));
-					onMenu();
+					lg[0].setVisibility(langMore ? View.VISIBLE : View.GONE);
+					lch[0].setRotation(langMore ? -90 : 90);
 				}
 			});
-			if (langMore) p.langButtons(lm.toArray(new String[0]), langNames(lm), lm.indexOf(s.T.lang), new SettingsPanel.Choice() {
+			lg[0] = p.langButtons(lm.toArray(new String[0]), langNames(lm), lm.indexOf(s.T.lang), new SettingsPanel.Choice() {
 				public void chose(int k) {
 					langMore = false;
 					setLang(lm.get(k));
 					onMenu();
 				}
 			});
+			lg[0].setVisibility(langMore ? View.VISIBLE : View.GONE);
 		}
 		final int nt = ro.meteoalarm.android.core.Theme.NAMES.length;
 		String[] tn = new String[nt];
@@ -4835,7 +4872,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final int nIc = ro.meteoalarm.android.core.WxIcon.SETS.length;
 		String[] icn = new String[nIc];
 		for (int k = 0; k < nIc; k++) icn[k] = Tr.t(ro.meteoalarm.android.core.WxIcon.SET_NAMES[k][0], ro.meteoalarm.android.core.WxIcon.SET_NAMES[k][1]);
-		p.dots("icontheme", Tr.t("Icon theme", "Temă icon"), icn[ro.meteoalarm.android.core.WxIcon.set], icn, ro.meteoalarm.android.core.WxIcon.SET_DOTS,
+		final SettingsPanel.Handle[] hd = new SettingsPanel.Handle[1];
+		hd[0] = p.dots("icontheme", Tr.t("Icon theme", "Temă icon"), icn[ro.meteoalarm.android.core.WxIcon.set], icn, ro.meteoalarm.android.core.WxIcon.SET_DOTS,
 				ro.meteoalarm.android.core.WxIcon.set, new SettingsPanel.Choice() {
 					public void chose(int k) {
 						prefs.edit().putInt("iconTheme", k).apply();
@@ -4845,51 +4883,53 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						view.replayIcon();
 						view.invalidate();
 						Widget.show(MainActivity.this);
-						onMenu();
+						hd[0].set(false, icn[k]);
+						hd[0].select(k);
 					}
 				});
 		// v3.010 (Fermier 3.0, faza 1.a; Viorel 26.12): a switch, off at the start, under the themes, only with Farmer mode on.
 		if (farmer) {
-			p.section("Fermier 3.0", false);
+			p.section("Fermier 3.0", false); p.markSection("st_f3");
 			final boolean f3 = Demo3.on(this);
-			p.toggle("f3", Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Demo3.sub(f3), f3, new Runnable() {
+			final SettingsPanel.Handle[] hf = new SettingsPanel.Handle[1], hp = new SettingsPanel.Handle[1];
+			hf[0] = p.toggle("f3", Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Demo3.sub(f3), f3, new Runnable() {
 				public void run() {
 					Demo3.set(MainActivity.this, !Demo3.on(MainActivity.this));
 					Log.i(MainActivity.this, "MENIU", "Fermier 3.0 " + Demo3.on(MainActivity.this));
 					if (pageId > 0) showPage(0);
 					pageState();
 					view.invalidate();
-					onMenu();
+					// v3.030.05 (Viorel 30.12): in place; "Trial parcels" stays where it is, grey while Fermier 3.0 is on
+					boolean now = Demo3.on(MainActivity.this);
+					hf[0].set(now, Demo3.sub(now));
+					hp[0].grey(now);
+				}
+			}).twoLines();
+			// v3.030.04 (Viorel 30.12): three trial parcels with a history of several years for Fermier 2.0, next to Fermier 3.0
+			final boolean probe = ProbeParcels.has(this);
+			hp[0] = p.toggle("f3", Tr.t("Trial parcels", "Parcele de probă"), probeSub(probe), probe, new Runnable() {
+				public void run() {
+					if (ProbeParcels.has(MainActivity.this)) ProbeParcels.remove(MainActivity.this);
+					else ProbeParcels.add(MainActivity.this);
+					Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
+					pageState();
+					hp[0].set(ProbeParcels.has(MainActivity.this), probeSub(ProbeParcels.has(MainActivity.this)));
 				}
 			});
-			// v3.031 (Viorel 30.12): the farmer's guide, the robot; "Oprește ghidul" in it switches it off, here it comes back
-			final boolean gd = Companion.on(this);
-			p.toggle("book", Tr.t("Guide for the farmer", "Ghid pentru fermier"), gd ? Tr.t("On · the robot asks what you want to do", "Pornit · robotul te întreabă ce vrei să faci")
-					: Tr.t("Off · switch it on to have the guide back", "Oprit · pornește-l ca să revină ghidul"), gd, new Runnable() {
+			// v3.031 (Viorel 30.12): the farmer's guide, the robot; "Oprește ghidul" in it switches it off, here it comes back (in place, like the others)
+			final SettingsPanel.Handle[] hg = new SettingsPanel.Handle[1];
+			hg[0] = p.toggle("book", Tr.t("Guide for the farmer", "Ghid pentru fermier"), guideSub(Companion.on(this)), Companion.on(this), new Runnable() {
 				public void run() {
 					Companion.set(MainActivity.this, !Companion.on(MainActivity.this));
 					Log.i(MainActivity.this, "MENIU", "ghid fermier " + Companion.on(MainActivity.this));
-					onMenu();
+					hg[0].set(Companion.on(MainActivity.this), guideSub(Companion.on(MainActivity.this)));
 				}
 			});
-			// v3.030.04 (Viorel 30.12): three trial parcels with a history of several years for Fermier 2.0, next to Fermier 3.0
-			if (!f3) {
-				final boolean probe = ProbeParcels.has(this);
-				p.toggle("f3", Tr.t("Trial parcels", "Parcele de probă"), probe ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
-						: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani"), probe, new Runnable() {
-							public void run() {
-								if (ProbeParcels.has(MainActivity.this)) ProbeParcels.remove(MainActivity.this);
-								else ProbeParcels.add(MainActivity.this);
-								Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
-								pageState();
-								onMenu();
-							}
-						});
-			}
+			hp[0].grey(f3);
 		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {
-			p.section(Tr.t("Hidden mode", "Mod ascuns"), true);
+			p.section(Tr.t("Hidden mode", "Mod ascuns"), true); p.markSection("st_hidden");
 			p.toggle("flask", Tr.t("Test mode · USA", "Mod de test · SUA"), Tr.t("On · the app believes it is in the US", "Pornit · aplicația se crede în SUA"), true, new Runnable() {
 				public void run() {
 					prefs.edit().putBoolean("usTest", false).apply();
@@ -5429,7 +5469,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		quakesOpen = true;
 		tornOpen = false;
 		help.begin(Tr.t("Earthquakes", "Cutremure"), Tr.t("Close", "Închide"), s.dark);
-		help.about(Tr.t("Earthquakes", "Cutremure"), SheetHelp.quakes());
+		help.about(Tr.t("Earthquakes", "Cutremure"), SheetHelp.quakes(), WinTours.quakes());
 		help.setOnClose(new Runnable() {
 			public void run() {
 				quakesOpen = false;
@@ -6098,8 +6138,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.brief(Tr.t("Location, notifications and running in the background.", "Localizare, notificări și rulare în fundal."), "weather:menu").entry(mini("shield"), Tr.t("Permissions", "Permisiuni"), Tr.t("Location, Notifications and Run in the background on one page, each with Allow.",
 				"Locație, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite."));
 		help.brief(Tr.t("Save your data or move it to another phone.", "Salvezi datele sau le muți pe alt telefon."), "farmer:transfer").entry(mini("transfer"), Tr.t("Backup copy, Export / Import", "Copie de rezervă, Export / Import"), Tr.t("On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.",
-				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.",
-				"Exportă în Google Drive deschide direct aplicația Drive. „Importă dintr-o copie” arată și copiile salvate de tine, iar „Alege un fișier” se deschide unde ai salvat ultima copie.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.")
+				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.",
+				"Exportă în Google Drive deschide direct aplicația Drive. La prima „Salvează o copie”, aplicația îți cere o dată folderul; de atunci „Importă dintr-o copie” arată toate copiile din el, cele mai noi primele.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.")
 				+ " " + Tr.t("Export and Import: switches choose what goes in; ▾ opens the towns and the parcels to tick them one by one. Crops and growing data have their own switch. Aa sets the text size.",
 						"Export și Import: comutatoarele aleg ce intră; ▾ deschide localitățile și parcelele, ca să le bifezi pe rând. Culturile și datele de cultivare au comutatorul lor. Aa schimbă mărimea textului.")
 				+ " " + Tr.t("A parcels copy ends in .mpj; older .json copies still import.", "O copie a parcelelor se termină în .mpj; copiile vechi .json se importă în continuare."));
@@ -6311,7 +6351,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		sheet.show(Tr.t("Sources and licences", "Surse și licențe"), "", null, null, Tr.t("Close", "Închide"));
 		sheet.sizeBar(true);
 		int dp = getResources().getConfiguration().screenWidthDp;
-		sheet.about(this, s.dark, Tr.t("Sources and licences", "Surse și licențe"), SheetHelp.sources());
+		sheet.about(this, s.dark, Tr.t("Sources and licences", "Surse și licențe"), SheetHelp.sources(), WinTours.sources());
 		sheet.columns(SourcesText.columns(s.dark, dp >= 1100 ? 3 : dp >= 600 ? 2 : 1));
 		sheet.setLeft(Tr.t("About", "Despre"), new Runnable() {
 			public void run() {

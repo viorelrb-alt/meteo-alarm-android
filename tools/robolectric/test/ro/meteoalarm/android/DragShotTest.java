@@ -529,6 +529,213 @@ public class DragShotTest {
 		}
 	}
 
+	/** v3.030.05 (Viorel 30.12): the switches and choices of the Settings change in place: the window is not built again and nothing moves. */
+	private void switchStay() throws Exception {
+		RuntimeEnvironment.setQualifiers("ro-rRO-w" + (land ? lw : pw) / 3 + "dp-h" + (land ? lh : ph) / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
+		MainActivity m = Robolectric.buildActivity(MainActivity.class).setup().get();
+		Fetcher.prefs(m).edit().putBoolean("farmer", true).putBoolean("menuTwo", false).commit();
+		ProbeParcels.remove(m);
+		ro.meteoalarm.android.Demo3.set(m, false);
+		m.onMenu();
+		ShadowLooper.idleMainLooper();
+		View sp = (View) get(m, "settings");
+		ScrollView sv = (ScrollView) get(sp, "scroll");
+		View decor = m.getWindow().getDecorView();
+		int dw = land ? lw : pw, dh = land ? lh : ph;
+		decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+		decor.layout(0, 0, dw, dh);
+		sv.scrollTo(0, 100000);
+		decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+		decor.layout(0, 0, dw, dh);
+		String[] what = { Tr.t("Trial parcels", "Parcele de probă"), Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), "°F", "24 h",
+				Tr.t("Disease risk alert", "Alertă risc de boală"), Tr.t("Update mode", "Mod actualizare"), Tr.t("Tutorial", "Tutorial") };
+		final int firstExpand = what.length - 2; // the last two open a list under them: what is under them moves by design
+		for (int i = 0; i <= what.length; i++) {
+			ArrayList<View> before = new ArrayList<View>();
+			ViewGroup content = (ViewGroup) sv.getChildAt(0);
+			collect(content, before);
+			int[] tops = new int[what.length];
+			ArrayList<TextView> l = new ArrayList<TextView>();
+			all((View) get(m, "settings"), TextView.class, l);
+			for (int k = 0; k < what.length; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) tops[k] = absTop(x);
+			int y = sv.getScrollY();
+			View target = null;
+			if (i < what.length) {
+				for (TextView x : l) if (x.getText().toString().equals(what[i])) target = x;
+				if (target == null) {
+					check(false, "the row " + what[i] + " is in the Settings");
+					continue;
+				}
+				View row = target;
+				while (row != null && !row.isClickable() && row.getParent() instanceof View) row = (View) row.getParent();
+				check(row != null && row.isEnabled(), "the row " + what[i] + " can be tapped");
+				row.performClick();
+			} else {
+				ArrayList<View> dv = new ArrayList<View>();
+				collect(content, dv);
+				for (View v : dv) if (Tr.t(ro.meteoalarm.android.core.WxIcon.SET_NAMES[1][0], ro.meteoalarm.android.core.WxIcon.SET_NAMES[1][1]).equals(String.valueOf(v.getContentDescription()))) target = v;
+				check(target != null, "the icon theme dots are in the Settings");
+				if (target == null) continue;
+				target.performClick();
+			}
+			ShadowLooper.idleMainLooper();
+			decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+			decor.layout(0, 0, dw, dh);
+			ViewGroup c2 = (ViewGroup) sv.getChildAt(0);
+			ArrayList<View> after = new ArrayList<View>();
+			collect(c2, after);
+			int same = 0;
+			for (View v : before) if (after.contains(v)) same++;
+			String n = i < what.length ? what[i] : "icon theme";
+			System.out.println("DRAG switch " + n + ": views " + same + "/" + before.size() + ", scroll " + y + " -> " + sv.getScrollY());
+			check(same == before.size() && after.size() == before.size(), "the window is not built again after " + n + ": " + same + "/" + before.size());
+			check(sv.getScrollY() == y, "the list stays where it was after " + n + ": " + y + " -> " + sv.getScrollY());
+			l.clear();
+			all((View) get(m, "settings"), TextView.class, l);
+			for (int k = 0; k < 0; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) System.out.println("DRAGDBG " + what[k] + " top " + absTop(x) + " vis " + x.getVisibility() + " shown " + x.isShown() + " h " + x.getHeight());
+			for (int k = 0; k < what.length; k++) for (TextView x : l) if (x.getText().toString().equals(what[k]) && i < firstExpand) check(absTop(x) == tops[k], "the row " + what[k] + " does not move after " + n + ": " + tops[k] + " -> " + absTop(x));
+		}
+		check(ro.meteoalarm.android.Demo3.on(m), "Fermier 3.0 is on");
+		// Fermier 3.0 on: "Trial parcels" stays, grey and not tappable
+		ArrayList<TextView> l = new ArrayList<TextView>();
+		all((View) get(m, "settings"), TextView.class, l);
+		for (TextView x : l) if (x.getText().toString().equals(Tr.t("Trial parcels", "Parcele de probă"))) {
+			View row = x;
+			while (row != null && row.isEnabled() && row.getParent() instanceof View) row = (View) row.getParent();
+			check(row != null && !row.isEnabled(), "the Trial parcels row is grey and not tappable while Fermier 3.0 is on");
+		}
+		for (int st = 0; st < 2; st++) {
+			ArrayList<TextView> fl = new ArrayList<TextView>();
+			all((View) get(m, "settings"), TextView.class, fl);
+			for (TextView x : fl) if (x.getText().toString().equals(Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"))) scrollTo((View) get(m, "settings"), x);
+			CropShotTest.shot((View) get(m, "settings"), land ? lw : pw, land ? lh : ph, dark, out + "-f3row-" + (st == 0 ? "on" : "off") + (land ? "-l" : "") + ".png");
+			ro.meteoalarm.android.Demo3.set(m, false);
+			m.onMenu();
+			ShadowLooper.idleMainLooper();
+		}
+		ro.meteoalarm.android.Demo3.set(m, false);
+		ProbeParcels.remove(m);
+		check(!ProbeParcels.has(m), "the trial parcels are gone again");
+	}
+
+	/** v3.030.05 (Viorel 30.12): a switch or a tap that builds a page again keeps its place: the list of countries, the parcel's edit page. */
+	private void pagesStay() throws Exception {
+		// the edit page of the parcel: a tap on the maturity builds the page again
+		Method se = FarmActivity.class.getDeclaredMethod("showEdit", Parcels.Parcel.class);
+		se.setAccessible(true);
+		se.invoke(a, Parcels.get(a, 7));
+		layout();
+		ScrollView sv = UiKit.firstScroll(root());
+		check(sv != null, "the edit page has a scroll");
+		sv.scrollTo(0, 100000);
+		layout();
+		int y = sv.getScrollY();
+		View chip = null;
+		ArrayList<View> vs = new ArrayList<View>();
+		collect(root(), vs);
+		for (View v : vs) if (v.getContentDescription() != null && v.getContentDescription().toString().startsWith(Tr.t("Maturity", "Maturitate") + " ") && v.isClickable()) chip = v;
+		check(chip != null, "the maturity chips are on the edit page");
+		chip.performClick();
+		layout();
+		ScrollView sv2 = UiKit.firstScroll(root());
+		System.out.println("DRAG edit page: scroll " + y + " -> " + sv2.getScrollY());
+		check(sv2.getScrollY() == y, "the edit page keeps its place after a tap: " + y + " -> " + sv2.getScrollY());
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		// the lists of countries: the automatic list switch builds the window again
+		android.graphics.Typeface reg = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Regular.ttf"), bold = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Bold.ttf");
+		ListsPanel lp = new ListsPanel(a, dark, reg, bold, null);
+		lp.show();
+		final View dec = ((android.app.Dialog) get(lp, "d")).getWindow().getDecorView();
+		relay(dec);
+		ScrollView ls = UiKit.firstScroll(dec);
+		if (ls == null) {
+			System.out.println("DRAG lists: no scroll (wide)");
+			return;
+		}
+		ls.scrollTo(0, 100000);
+		relay(dec);
+		int ly = ls.getScrollY();
+		vs.clear();
+		collect(dec, vs);
+		View auto = null;
+		for (View v : vs) if (v.getContentDescription() != null && v.getContentDescription().toString().startsWith(Tr.t("Download automatically when I arrive in another country", "Descarcă automat când ajung în altă țară"))) auto = v;
+		check(auto != null, "the automatic list row is in the lists window");
+		auto.performClick();
+		relay(dec);
+		ScrollView ls2 = UiKit.firstScroll(dec);
+		System.out.println("DRAG lists: scroll " + ly + " -> " + ls2.getScrollY());
+		check(ls2.getScrollY() == ly, "the lists window keeps its place after the switch: " + ly + " -> " + ls2.getScrollY());
+		Places.auto(a, false);
+		// Statistics built again (a chip, a tab): the scroll is back BEFORE the first frame, not after it (post)
+		Method ss = FarmActivity.class.getDeclaredMethod("showStats", long.class);
+		ss.setAccessible(true);
+		ss.invoke(a, 7L);
+		layout();
+		ScrollView st = UiKit.firstScroll(root());
+		check(st != null, "Statistics has a scroll");
+		st.scrollTo(0, 100000);
+		layout();
+		int sy = st.getScrollY();
+		ss.invoke(a, 7L);
+		View r = root();
+		int rw = land ? lw : pw, rh = land ? lh : ph;
+		r.measure(View.MeasureSpec.makeMeasureSpec(rw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(rh, View.MeasureSpec.EXACTLY));
+		r.layout(0, 0, rw, rh);
+		r.getViewTreeObserver().dispatchOnPreDraw(); // the first frame: no waiting for the message queue
+		ScrollView st2 = UiKit.firstScroll(root());
+		System.out.println("DRAG stats first frame: scroll " + sy + " -> " + st2.getScrollY());
+		check(sy == 0 || st2.getScrollY() == sy, "Statistics is at its place in the first frame: " + sy + " -> " + st2.getScrollY());
+		ShadowLooper.idleMainLooper();
+		// Fermier 3.0 page built again: the same, in the first frame
+		Demo3.set(a, true);
+		Method f3 = FarmActivity.class.getDeclaredMethod("showFarm3", long.class, int.class);
+		f3.setAccessible(true);
+		f3.invoke(a, 7L, 0);
+		layout();
+		ScrollView fs = UiKit.firstScroll(root());
+		if (fs != null) {
+			fs.scrollTo(0, 100000);
+			layout();
+			int fy = fs.getScrollY();
+			f3.invoke(a, 7L, 0);
+			View fr = root();
+			fr.measure(View.MeasureSpec.makeMeasureSpec(rw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(rh, View.MeasureSpec.EXACTLY));
+			fr.layout(0, 0, rw, rh);
+			fr.getViewTreeObserver().dispatchOnPreDraw();
+			ScrollView fs2 = UiKit.firstScroll(root());
+			System.out.println("DRAG farm3 first frame: scroll " + fy + " -> " + fs2.getScrollY());
+			check(fy == 0 || fs2.getScrollY() == fy, "Fermier 3.0 is at its place in the first frame: " + fy + " -> " + fs2.getScrollY());
+			ShadowLooper.idleMainLooper();
+		} else System.out.println("DRAG farm3: no scroll");
+		Demo3.set(a, false);
+		Method hm = FarmActivity.class.getDeclaredMethod("home");
+		hm.setAccessible(true);
+		hm.invoke(a);
+		layout();
+	}
+
+	private void relay(View decor) {
+		int dw = land ? lw : pw, dh = land ? lh : ph;
+		for (int k = 0; k < 2; k++) {
+			decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+			decor.layout(0, 0, dw, dh);
+			decor.getViewTreeObserver().dispatchOnPreDraw();
+			ShadowLooper.idleMainLooper();
+		}
+	}
+
+	private static void collect(View v, List<View> to) {
+		to.add(v);
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collect(((ViewGroup) v).getChildAt(i), to);
+	}
+
+	private static int absTop(View v) {
+		int[] at = new int[2];
+		v.getLocationInWindow(at);
+		return at[1];
+	}
+
 	/** v3.030.04 (Viorel 30.12): the automatic copies leave the trial parcels out; the copies made by hand keep them. */
 	private void autoCopy() throws Exception {
 		int own = Parcels.real(a).size();
@@ -596,6 +803,150 @@ public class DragShotTest {
 		// the finger ends in the edge zone of this small screen, so the list scrolls under it too: the card went on past its cell
 		int to = Arrays.asList(c).indexOf(b[1]);
 		check(to != 1 && c.length == b.length, "two columns: the card moved to another cell: " + after);
+	}
+
+	/** v3.030.05: the lifted card's outline is whole: on each of the four sides the pixel is the outline, not the card's fill or the page. */
+	static void outline(String png, View r, String what) throws Exception {
+		java.awt.image.BufferedImage img = javax.imageio.ImageIO.read(new java.io.File(png));
+		int[] at = new int[2];
+		r.getLocationInWindow(at);
+		int x0 = at[0], y0 = at[1], x1 = x0 + r.getWidth(), y1 = y0 + r.getHeight(), xm = (x0 + x1) / 2, ym = (y0 + y1) / 2;
+		int bg = img.getRGB(2, 2);
+		int[][] sides = { { xm, y0 + 3 }, { xm, y1 - 4 }, { x0 + 3, y0 + r.getHeight() / 5 }, { x1 - 4, y0 + r.getHeight() / 5 } };
+		String[] names = { "top", "bottom", "left", "right" };
+		for (int i = 0; i < 4; i++) {
+			if (sides[i][0] < 0 || sides[i][1] < 0 || sides[i][0] >= img.getWidth() || sides[i][1] >= img.getHeight())
+				throw new AssertionError(what + ": the " + names[i] + " side is off the picture: " + sides[i][0] + "," + sides[i][1] + " of " + img.getWidth() + "x" + img.getHeight());
+			int px = img.getRGB(sides[i][0], sides[i][1]);
+			int d = Math.abs(((px >> 16) & 255) - ((bg >> 16) & 255)) + Math.abs(((px >> 8) & 255) - ((bg >> 8) & 255)) + Math.abs((px & 255) - (bg & 255));
+			System.out.println("OUTLINE " + what + " " + names[i] + " " + Integer.toHexString(px) + " bg " + Integer.toHexString(bg) + " d=" + d);
+			if (d < 120) throw new AssertionError(what + ": the " + names[i] + " side of the outline is missing (" + Integer.toHexString(px) + ")");
+		}
+	}
+
+	/** v3.030.05 (Viorel 30.12): a card dragged far below or above the list stops at its ends and keeps its colour (no white sheet). */
+	private void lift(String o) throws Exception {
+		ScrollView sv = (ScrollView) get(plist(), "listSv");
+		ViewGroup rows = (ViewGroup) get(plist(), "rows");
+		int n = rows.getChildCount();
+		for (int pass = 0; pass < 2; pass++) {
+			sv.scrollTo(0, 0);
+			View r = rowAt(pass == 0 ? 0 : n - 1);
+			int hh = land ? lh : ph; // the finger stays on the screen, as on a phone: at its lower or upper edge
+			float x = r.getWidth() - 20, y = hh / 2f, far = pass == 0 ? hh / 2f - 30 : -(hh / 2f - 30);
+			touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+			for (int i = 1; i <= 40; i++) {
+				touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + far * Math.min(1f, i / 8f), i * 10);
+				layout(); // the phone lays out between two touches
+			}
+			float slack = 12;
+			float top = r.getTop() + r.getTranslationY(), bottom = r.getBottom() + r.getTranslationY();
+			System.out.println("DRAGDBG left=" + r.getLeft() + " top=" + r.getTop() + " tx=" + r.getTranslationX() + " ty=" + r.getTranslationY() + " w=" + r.getWidth() + " rowsW=" + rows.getWidth() + " scrollY=" + sv.getScrollY());
+			System.out.println("DRAG lift " + (pass == 0 ? "down" : "up") + o + ": card " + top + ".." + bottom + " of 0.." + rows.getHeight() + ", cards " + n);
+			check(top >= -slack && bottom <= rows.getHeight() + slack, "the lifted card stays inside the list: " + top + ".." + bottom + " of " + rows.getHeight());
+			sv.scrollTo(0, pass == 0 ? 100000 : 0); // the card is at the end of the list: its end is on the screen
+			{ // and the whole card, below the title row
+				shot("lift-probe");
+				int[] ca = new int[2], sa = new int[2];
+				r.getLocationInWindow(ca);
+				sv.getLocationInWindow(sa);
+				if (ca[1] < sa[1]) sv.scrollBy(0, ca[1] - sa[1] - 12);
+				else if (ca[1] + r.getHeight() > sa[1] + sv.getHeight()) sv.scrollBy(0, ca[1] + r.getHeight() - sa[1] - sv.getHeight() + 12);
+			}
+			shot("lift-" + (pass == 0 ? "down" : "up") + o);
+			outline(out + "-lift-" + (pass == 0 ? "down" : "up") + o + ".png", r, "Parcels " + (pass == 0 ? "bottom" : "top") + o);
+			touch(r, android.view.MotionEvent.ACTION_UP, x, y + far, 300);
+		}
+	}
+
+	/** v3.030.05: a stand-in for the phone's storage provider: the folder "Test Meteo" with the files of FOLDER. */
+	public static class FakeDocs extends android.content.ContentProvider {
+		static java.io.File folder;
+
+		public Object $$robo$getData() { // the instrumented class of the test classpath asks for it
+			return null;
+		}
+
+		public boolean onCreate() {
+			return true;
+		}
+
+		public android.database.Cursor query(android.net.Uri u, String[] cols, String sel, String[] args, String order) {
+			android.database.MatrixCursor c = new android.database.MatrixCursor(cols);
+			if (!u.getPath().endsWith("/children")) return c;
+			java.io.File[] all = folder.listFiles();
+			if (all != null) for (java.io.File f : all) {
+				Object[] row = new Object[cols.length];
+				for (int i = 0; i < cols.length; i++) {
+					if (cols[i].equals("document_id")) row[i] = "primary:Test Meteo/" + f.getName();
+					else if (cols[i].equals("_display_name")) row[i] = f.getName();
+					else if (cols[i].equals("last_modified")) row[i] = f.lastModified();
+					else if (cols[i].equals("_size")) row[i] = f.length();
+					else if (cols[i].equals("mime_type")) row[i] = f.isDirectory() ? "vnd.android.document/directory" : "application/json";
+				}
+				c.addRow(row);
+			}
+			return c;
+		}
+
+		public android.os.ParcelFileDescriptor openFile(android.net.Uri u, String mode) throws java.io.FileNotFoundException {
+			String id = android.provider.DocumentsContract.getDocumentId(u);
+			return android.os.ParcelFileDescriptor.open(new java.io.File(folder, id.substring(id.lastIndexOf('/') + 1)), android.os.ParcelFileDescriptor.MODE_READ_ONLY);
+		}
+
+		public String getType(android.net.Uri u) {
+			return "application/json";
+		}
+
+		public android.net.Uri insert(android.net.Uri u, android.content.ContentValues v) {
+			return null;
+		}
+
+		public int delete(android.net.Uri u, String s, String[] a) {
+			return 0;
+		}
+
+		public int update(android.net.Uri u, android.content.ContentValues v, String s, String[] a) {
+			return 0;
+		}
+	}
+
+	/** v3.030.05 (Viorel 30.12): once the folder is allowed, Import lists every copy in it (newest first), not the foreign .json; a lost permission says so. */
+	private void folderCopies() throws Exception {
+		java.io.File dir = java.nio.file.Files.createTempDirectory("testmeteo").toFile();
+		FakeDocs.folder = dir;
+		org.robolectric.Robolectric.buildContentProvider(FakeDocs.class).create("com.android.externalstorage.documents");
+		String text = Backup.export(a);
+		long now = System.currentTimeMillis();
+		String[][] files = { { "Date parcele - 30.12.2026 (1).json", "n" }, { "Date parcele - 30.12.2026.json", "n" }, { "MeteoAlarm-parcele-2026-11-02-0900.json", "o" },
+				{ "jurnal.json", "x" }, { "alta.txt", "t" }, { "stricat.json", "b" } };
+		for (int i = 0; i < files.length; i++) {
+			java.io.File f = new java.io.File(dir, files[i][0]);
+			java.nio.file.Files.write(f.toPath(), (files[i][1].equals("x") ? "{\"altceva\":1}" : files[i][1].equals("b") ? "{ nu e json" : files[i][1].equals("t") ? "text" : text).getBytes("UTF-8"));
+			f.setLastModified(now - i * 3600000L);
+		}
+		android.net.Uri tree = android.provider.DocumentsContract.buildTreeDocumentUri("com.android.externalstorage.documents", "primary:Test Meteo");
+		ParcelCopy.keepTree(a, tree);
+		check(ParcelCopy.treeKept(a), "the folder is kept");
+		ParcelCopy.Scan sc = ParcelCopy.scan(a);
+		StringBuilder nm = new StringBuilder();
+		for (ParcelCopy.Found f : sc.list) nm.append(f.name).append(" | ");
+		System.out.println("DRAG folder: " + nm + " lost=" + sc.lost);
+		check(!sc.lost && sc.list.size() == 3 && sc.list.get(0).name.equals("Date parcele - 30.12.2026 (1).json") && sc.list.get(2).name.startsWith("MeteoAlarm-parcele-2026"),
+				"the three copies, newest first, no foreign file: " + nm);
+		check(sc.list.get(0).parcels > 0, "the number of parcels is read");
+		// a permission the phone dropped: the folder is lost, the saving is not stopped
+		a.getContentResolver().releasePersistableUriPermission(tree, Intent.FLAG_GRANT_READ_URI_PERMISSION);
+		check(ParcelCopy.scan(a).lost && !ParcelCopy.treeKept(a), "a dropped permission is a lost folder");
+		ParcelCopy.keepTree(a, tree);
+	}
+
+	/** Waits for the folder's copies to come into the Import window. */
+	private void waitFolder() throws Exception {
+		for (int i = 0; i < 60; i++) {
+			Thread.sleep(50);
+			ShadowLooper.idleMainLooper();
+		}
 	}
 
 	/** v3.030.04: a card dragged with the finger down goes over as many places as the finger does; a cancel gives it back. */
@@ -847,11 +1198,13 @@ public class DragShotTest {
 				java.nio.file.Files.write(sf.toPath(), Backup.export(a).getBytes("UTF-8"));
 				ParcelCopy.remember(a, android.net.Uri.fromFile(sf), sn, 7);
 			}
+			if (!l) folderCopies();
 			for (String n : new String[] { "copy", "restore", "history", "seasons", "terrain" }) {
 				if (n.equals("history")) ui.history(Parcels.get(a, 7));
 				else if (n.equals("seasons")) ui.seasons(Parcels.get(a, 7), new ArrayList<Integer>());
 				else if (n.equals("terrain")) ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
 				else callStatic(ParcelCopy.class, n.equals("copy") ? "show" : "showRestore", a, get(ui, "k"), root(), none);
+				if (n.equals("restore")) waitFolder();
 				layout();
 				boolean mine = !n.equals("copy") && !n.equals("restore");
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
@@ -1007,8 +1360,9 @@ public class DragShotTest {
 					sh2.invoke(pl2);
 					layout();
 				}
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); probeCheck(); autoCopy(); }
-				if (n == 7 && l) { dragCols(); edgeCols(); }
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); switchStay(); pagesStay(); probeCheck(); autoCopy(); }
+				if (n == 7 && l) { dragCols(); edgeCols(); switchStay(); }
+				lift(o);
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);

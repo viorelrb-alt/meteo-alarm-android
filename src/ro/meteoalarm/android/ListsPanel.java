@@ -163,7 +163,7 @@ final class ListsPanel {
 		tt.addView(st);
 		head.addView(tt, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		// v3.023.03: the (?) of the window
-		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.button((android.app.Activity) ctx, dark, title, SheetHelp.lists()));
+		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.tourButton((android.app.Activity) ctx, dark, title, SheetHelp.lists(), WinTours.lists()));
 		if (extra != null) for (View v : extra) {
 			LinearLayout.LayoutParams el = new LinearLayout.LayoutParams(v.getTag() instanceof Integer ? 0 : ViewGroup.LayoutParams.WRAP_CONTENT,
 					ViewGroup.LayoutParams.WRAP_CONTENT, v.getTag() instanceof Integer ? (Integer) v.getTag() : 0);
@@ -381,6 +381,32 @@ final class ListsPanel {
 
 	private void draw() {
 		if (body == null) return;
+		// v3.030.05 (Viorel 30.12): the scroll stays where it was (a switch or a deletion built the window anew and it jumped up)
+		final int[] ys = scrollYs(body);
+		drawNew();
+		restoreYs(body, ys);
+	}
+
+	private static void collectScrolls(View v, List<ScrollView> to) {
+		if (v instanceof ScrollView) to.add((ScrollView) v);
+		else if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collectScrolls(((ViewGroup) v).getChildAt(i), to);
+	}
+
+	private static int[] scrollYs(ViewGroup host) {
+		List<ScrollView> l = new ArrayList<ScrollView>();
+		collectScrolls(host, l);
+		int[] y = new int[l.size()];
+		for (int i = 0; i < y.length; i++) y[i] = l.get(i).isAttachedToWindow() ? l.get(i).getScrollY() : 0;
+		return y;
+	}
+
+	private static void restoreYs(ViewGroup host, int[] ys) {
+		List<ScrollView> l = new ArrayList<ScrollView>();
+		collectScrolls(host, l);
+		for (int i = 0; i < l.size() && i < ys.length; i++) UiKit.restoreY(l.get(i), ys[i]);
+	}
+
+	private void drawNew() {
 		body.removeAllViews();
 		final LinearLayout summary = summary(), list = listCard(), auto = autoCard();
 		if (wide) {
@@ -507,8 +533,8 @@ final class ListsPanel {
 				pick();
 			}
 		};
-		TextView b1 = button(busy ? Tr.t("Checking…", "Se verifică…") : again, true, check);
-		TextView b2 = button(Tr.t("Add a country", "Adaugă o țară"), false, add);
+		TextView b1 = (TextView) Tour.mark(button(busy ? Tr.t("Checking…", "Se verifică…") : again, true, check), "ls_check");
+		TextView b2 = (TextView) Tour.mark(button(Tr.t("Add a country", "Adaugă o țară"), false, add), "ls_add");
 		int need = Math.round(b1.getPaint().measureText(b1.getText().toString()) + b2.getPaint().measureText(b2.getText().toString())) + px(22 * 4 + 10);
 		LinearLayout bs = new LinearLayout(ctx);
 		if (need > (wide ? (inner - px(12)) * 42 / 100 - px(28) : inner - px(28))) {
@@ -559,7 +585,7 @@ final class ListsPanel {
 		TextView hd = text(13, true, dim());
 		hd.setText((Tr.t("On the phone", "În telefon") + " · " + n + " " + (n == 1 ? Tr.t("country", "țară") : Tr.t("countries", "țări")) + (total > 0 ? " · " + mb(total) : "")).toUpperCase());
 		hd.setPadding(px(4), px(2), 0, px(6));
-		out.addView(hd);
+		out.addView(Tour.mark(hd, "ls_countries"));
 		LinearLayout c = card();
 		c.setPadding(px(14), px(4), px(14), px(4));
 		List<View> rows = new ArrayList<View>();
@@ -640,6 +666,7 @@ final class ListsPanel {
 
 	private LinearLayout autoCard() {
 		LinearLayout c = card();
+		Tour.mark(c, "ls_auto");
 		c.setOrientation(LinearLayout.HORIZONTAL);
 		c.setGravity(Gravity.CENTER_VERTICAL);
 		LinearLayout tx = new LinearLayout(ctx);

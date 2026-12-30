@@ -196,6 +196,151 @@ final class ParcelCopy {
 		return m.isEmpty() ? null : m.get(0).uri;
 	}
 
+	// --- v3.030.05 (Viorel 30.12): the folder of the copies: once allowed, all of them are listed at Import ----------
+
+	private static final String TREE = "copyTree";
+
+	/** The folder of the copies the farmer allowed (null: none yet). */
+	static android.net.Uri tree(Context ctx) {
+		String t = Fetcher.prefs(ctx).getString(TREE, "");
+		return t.length() == 0 ? null : android.net.Uri.parse(t);
+	}
+
+	/** True when the folder is allowed and the phone still keeps the permission. */
+	static boolean treeKept(Context ctx) {
+		android.net.Uri t = tree(ctx);
+		if (t == null || android.os.Build.VERSION.SDK_INT < 21) return false;
+		try {
+			for (android.content.UriPermission up : ctx.getContentResolver().getPersistedUriPermissions())
+				if (up.getUri().equals(t) && up.isReadPermission()) return true;
+		} catch (Exception e) {
+			Log.e(ctx, "EXPORT", "permisiunile păstrate", e);
+		}
+		return false;
+	}
+
+	/** The folder is kept: the phone keeps the permission, the app the address. */
+	static void keepTree(Context ctx, android.net.Uri tree) {
+		try {
+			ctx.getContentResolver().takePersistableUriPermission(tree, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
+			android.net.Uri old = tree(ctx);
+			if (old != null && !old.equals(tree)) {
+				try {
+					ctx.getContentResolver().releasePersistableUriPermission(old, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
+				} catch (Exception none) {
+					// the old one was already gone
+				}
+			}
+			Fetcher.prefs(ctx).edit().putString(TREE, tree.toString()).apply();
+			Log.i(ctx, "EXPORT", "folderul copiilor: " + tree);
+		} catch (Exception e) {
+			Log.e(ctx, "EXPORT", "folderul copiilor nu poate fi păstrat", e);
+		}
+	}
+
+	/** Where the window of the folder opens: the folder of the last saved copy (the phone's own storage and the card; null elsewhere). */
+	static android.net.Uri treeHint(Context ctx) {
+		android.net.Uri f = lastSaved(ctx);
+		if (f == null || android.os.Build.VERSION.SDK_INT < 21) return null;
+		try {
+			String id = android.provider.DocumentsContract.getDocumentId(f);
+			int slash = id.lastIndexOf('/');
+			if (slash < 0 || !"com.android.externalstorage.documents".equals(f.getAuthority())) return null;
+			return android.provider.DocumentsContract.buildTreeDocumentUri(f.getAuthority(), id.substring(0, slash));
+		} catch (Exception e) {
+			return null;
+		}
+	}
+
+	/** A copy found in the folder. */
+	static final class Found {
+		android.net.Uri uri;
+		String id, name;
+		long at;
+		int parcels;
+	}
+
+	/** What reading the folder gave: the copies, or that the folder cannot be reached any more (LOST), or that none was allowed. */
+	static final class Scan {
+		final List<Found> list = new ArrayList<Found>();
+		boolean lost, none;
+	}
+
+	private static final long BIGGEST = 30L * 1024 * 1024;
+
+	/** The copies of this app in the allowed folder, the newest first; off the main thread. A file that is not an export of this app is left out. */
+	static Scan scan(Context ctx) {
+		Scan r = new Scan();
+		android.net.Uri tree = tree(ctx);
+		if (tree == null) {
+			r.none = true;
+			return r;
+		}
+		if (!treeKept(ctx)) {
+			r.lost = true;
+			return r;
+		}
+		List<Found> cand = new ArrayList<Found>();
+		android.database.Cursor c = null;
+		try {
+			android.net.Uri kids = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree, android.provider.DocumentsContract.getTreeDocumentId(tree));
+			c = ctx.getContentResolver().query(kids, new String[] { android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID, android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+					android.provider.DocumentsContract.Document.COLUMN_LAST_MODIFIED, android.provider.DocumentsContract.Document.COLUMN_SIZE, android.provider.DocumentsContract.Document.COLUMN_MIME_TYPE }, null, null, null);
+			if (c == null) {
+				r.lost = true;
+				return r;
+			}
+			while (c.moveToNext()) {
+				String name = c.getString(1);
+				if (name == null || !name.toLowerCase(java.util.Locale.ROOT).endsWith(".json") || android.provider.DocumentsContract.Document.MIME_TYPE_DIR.equals(c.getString(4))) continue;
+				if (c.getLong(3) > BIGGEST) continue;
+				Found f = new Found();
+				f.id = c.getString(0);
+				f.name = name;
+				f.at = c.getLong(2);
+				f.uri = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, f.id);
+				cand.add(f);
+			}
+		} catch (Exception e) {
+			Log.e(ctx, "EXPORT", "folderul copiilor nu se poate citi", e);
+			r.lost = true;
+			return r;
+		} finally {
+			if (c != null) c.close();
+		}
+		Collections.sort(cand, new java.util.Comparator<Found>() {
+			public int compare(Found x, Found y) {
+				return x.at == y.at ? 0 : x.at < y.at ? 1 : -1;
+			}
+		});
+		for (int i = 0; i < cand.size() && i < 60 && r.list.size() < 40; i++) {
+			Found f = cand.get(i);
+			try {
+				java.io.InputStream in = ctx.getContentResolver().openInputStream(f.uri);
+				if (in == null) continue;
+				java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
+				byte[] b = new byte[16384];
+				for (int n; (n = in.read(b)) > 0;) out.write(b, 0, n);
+				in.close();
+				org.json.JSONObject o = Backup.read(out.toString("UTF-8"));
+				if (o == null) continue;
+				f.parcels = Backup.fileParcels(o).size();
+				r.list.add(f);
+			} catch (Exception e) {
+				Log.i(ctx, "EXPORT", "fișier sărit: " + f.name + " " + e);
+			}
+		}
+		Log.i(ctx, "EXPORT", "copii în folder: " + r.list.size() + " din " + cand.size() + " fișiere .json");
+		return r;
+	}
+
+	/** A line of a copy for its button: the name without ".json", then the time and the parcels. */
+	static String copyText(String name, long at, int parcels) {
+		String n = name.toLowerCase(java.util.Locale.ROOT).endsWith(".json") ? name.substring(0, name.length() - 5) : name;
+		return n + "\n" + new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US).format(new java.util.Date(at))
+				+ (parcels > 0 ? " · " + parcels + " " + Tr.t("parcels", "parcele") : "");
+	}
+
 	static void sent(Context ctx, Backup.Sel used) {
 		if (!used.on[Backup.PARCELS] || !used.on[Backup.CROPS] || !used.offParcels.isEmpty()) return;
 		try {
@@ -316,6 +461,9 @@ final class ParcelCopy {
 		/** v3.030.04: a copy the farmer saved (the address was kept when it was saved). */
 		void restoreUri(android.net.Uri copy);
 
+		/** v3.030.05: the window to allow the folder of the copies. */
+		void pickFolder();
+
 		void all();
 
 		/** A copy by itself may be due (a new frequency). */
@@ -368,7 +516,7 @@ final class ParcelCopy {
 				k.lp(-1, -2, 4));
 		if (p.getString(ERR, "").length() > 0) state.addView(k.text(Tr.t("The automatic copy of {1} failed. Export a copy by hand.",
 				"Copia automată din {1} nu a reușit. Exportă o copie cu mâna.").replace("{1}", p.getString(ERR, "")), 14, red, true), k.lp(-1, -2, 4));
-		c.addView(state, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(state, "bk_last"), k.lp(-1, -2, 4));
 
 		c.addView(k.caps(Tr.t("Copy now", "Copie acum")));
 		final List<Parcels.Parcel> list = Parcels.real(a);
@@ -391,7 +539,7 @@ final class ParcelCopy {
 					: Tr.t("{1} of {2} parcels", "{1} din {2} parcele").replace("{1}", "" + in).replace("{2}", "" + list.size()), 13, k.dim, false);
 			count.setPadding(k.px(20), 0, 0, 0);
 			pick.addView(count, k.lp(-1, -2, 4));
-			c.addView(pick, k.lp(-1, -2, 0));
+			c.addView(Tour.mark(pick, "bk_what"), k.lp(-1, -2, 0));
 			((LinearLayout.LayoutParams) pick.getLayoutParams()).bottomMargin = k.px(10);
 		}
 		c.addView(button(k, Tr.t("Save a copy", "Salvează o copie"), true, new Runnable() {
@@ -399,11 +547,13 @@ final class ParcelCopy {
 				host.save();
 			}
 		}), k.lp(-2, -2, 0));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_save");
 		c.addView(button(k, Tr.t("Export to Google Drive", "Exportă în Google Drive"), false, new Runnable() {
 			public void run() {
 				host.drive();
 			}
 		}), k.lp(-2, -2, 8));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_drive");
 		c.addView(k.text(Tr.t("The Google Drive app opens: choose or make the folder, then Save.",
 				"Se deschide aplicația Google Drive: alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), k.lp(-1, -2, 4));
 		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
@@ -411,6 +561,7 @@ final class ParcelCopy {
 				host.share();
 			}
 		}), k.lp(-2, -2, 8));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_send");
 
 		c.addView(k.caps(Tr.t("Automatic copy and reminder", "Copie automată și amintire")));
 		final int freq = freq(a);
@@ -425,6 +576,7 @@ final class ParcelCopy {
 				host.changed();
 			}
 		}), k.lp(-1, -2, 0));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_auto");
 		if (freq > 0) {
 			c.addView(k.text(Tr.t("At this interval the app reminds you to export a copy, if the data changed.",
 					"La acest interval aplicația îți amintește să exporți o copie, dacă datele s-au schimbat."), 13, k.dim, false), k.lp(-1, -2, 8));
@@ -438,6 +590,7 @@ final class ParcelCopy {
 				showRestore(a, k, root, host);
 			}
 		}), k.lp(-2, -2, 0));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_import");
 		c.addView(k.text(Tr.t("At import you choose: Add keeps what you have, Replace makes it as in the copy.",
 				"La import alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), 13, k.dim, false), k.lp(-1, -2, 8));
 		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);
@@ -449,7 +602,8 @@ final class ParcelCopy {
 				host.all();
 			}
 		});
-		c.addView(all, k.lp(-2, -2, 6));
+		c.addView(Tour.mark(all, "bk_all"), k.lp(-2, -2, 6));
+		sheet.tour(WinTours.backup());
 		sheet.show(c);
 		if (again) sheet.stay(keepY);
 	}
@@ -510,6 +664,7 @@ final class ParcelCopy {
 		LinearLayout foot = k.col();
 		foot.setGravity(android.view.Gravity.RIGHT);
 		foot.addView(done, new LinearLayout.LayoutParams(-2, -2));
+		Tour.mark(done, "wp_ok");
 		sheet.footer = foot;
 		sheet.onClose = new Runnable() {
 			public void run() {
@@ -519,6 +674,8 @@ final class ParcelCopy {
 			}
 		};
 		sheet.one = true;
+		Tour.mark(c, "wp_list");
+		sheet.tour(WinTours.whichParcels());
 		sheet.show(c);
 	}
 
@@ -561,6 +718,11 @@ final class ParcelCopy {
 		return r;
 	}
 
+	/** The Import window again (after the folder was chosen). */
+	static void showRestoreAgain(Activity a, UiKit k, FrameLayout root, Host host) {
+		if (host != null) showRestore(a, k, root, host);
+	}
+
 	/** The app's own copies (a tap asks Add or Replace), and a file from elsewhere. */
 	static void showRestore(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
 		drop();
@@ -583,19 +745,22 @@ final class ParcelCopy {
 				}
 			}), k.lp(-2, -2, i == 0 ? 0 : 8));
 		}
-		List<Mine> saved = mine(a);
-		if (!saved.isEmpty()) {
-			g2.addView(k.caps(Tr.t("Your copies", "Copiile tale")));
-			for (int i = 0; i < saved.size(); i++) {
-				final Mine m = saved.get(i);
-				String when = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US).format(new java.util.Date(m.at));
-				g2.addView(button(k, m.name + "\n" + Tr.t("saved ", "salvată ") + when + (m.parcels > 0 ? " · " + m.parcels + " " + Tr.t("parcels", "parcele") : ""), false, new Runnable() {
-					public void run() {
-						drop();
-						host.restoreUri(m.uri);
-					}
-				}), k.lp(-2, -2, i == 0 ? 0 : 8));
-			}
+		// v3.030.05 (Viorel 30.12): the copies of the farmer: the ones the app remembers, and (once the folder is allowed) all of the folder
+		final List<Mine> saved = mine(a);
+		fillYours(a, k, host, g2, saved, null);
+		if (tree(a) != null) {
+			final LinearLayout box = g2;
+			new Thread(new Runnable() {
+				public void run() {
+					final Scan found = scan(a.getApplicationContext());
+					a.runOnUiThread(new Runnable() {
+						public void run() {
+							if (sheet == null || box.getParent() == null || a.isFinishing()) return;
+							fillYours(a, k, host, box, saved, found);
+						}
+					});
+				}
+			}).start();
 		}
 		g3.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
 		g3.addView(k.text(Tr.t("Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.",
@@ -605,9 +770,9 @@ final class ParcelCopy {
 				host.restore(null);
 			}
 		}), k.lp(-2, -2, 8));
-		c.addView(g1, k.lp(-1, -2, 0));
-		if (g2.getChildCount() > 0) c.addView(g2, k.lp(-1, -2, 0));
-		c.addView(g3, k.lp(-1, -2, 0));
+		c.addView(Tour.mark(g1, "im_auto"), k.lp(-1, -2, 0));
+		c.addView(Tour.mark(g2, "im_mine"), k.lp(-1, -2, 0));
+		c.addView(Tour.mark(g3, "im_file"), k.lp(-1, -2, 0));
 		TextView back = k.text(Tr.t("‹ Backup copy", "‹ Copie de rezervă"), 15, k.accent, true);
 		back.setGravity(android.view.Gravity.CENTER);
 		back.setMinHeight(k.px(48));
@@ -617,7 +782,101 @@ final class ParcelCopy {
 			}
 		});
 		c.addView(back, k.lp(-1, -2, 6));
+		sheet.tour(WinTours.importCopy());
 		sheet.show(c);
+	}
+
+	/** "Your copies": what the app remembers and what the allowed folder holds, together, the newest first. */
+	private static void fillYours(final Activity a, final UiKit k, final Host host, LinearLayout g, List<Mine> saved, Scan found) {
+		g.removeAllViews();
+		List<Found> all = new ArrayList<Found>();
+		java.util.Set<String> seen = new java.util.HashSet<String>();
+		if (found != null) for (Found f : found.list) if (seen.add(f.id)) all.add(f);
+		for (Mine m : saved) {
+			String id;
+			try {
+				id = android.os.Build.VERSION.SDK_INT >= 19 ? android.provider.DocumentsContract.getDocumentId(m.uri) : m.uri.toString();
+			} catch (Exception e) {
+				id = m.uri.toString();
+			}
+			if (!seen.add(id)) continue;
+			Found f = new Found();
+			f.uri = m.uri;
+			f.id = id;
+			f.name = m.name;
+			f.at = m.at;
+			f.parcels = m.parcels;
+			all.add(f);
+		}
+		Collections.sort(all, new java.util.Comparator<Found>() {
+			public int compare(Found x, Found y) {
+				return x.at == y.at ? 0 : x.at < y.at ? 1 : -1;
+			}
+		});
+		boolean lost = found != null && found.lost;
+		if (all.isEmpty() && !lost) {
+			g.setVisibility(View.GONE);
+			return;
+		}
+		g.setVisibility(View.VISIBLE);
+		g.addView(k.caps(Tr.t("Your copies", "Copiile tale")));
+		for (int i = 0; i < all.size(); i++) {
+			final Found f = all.get(i);
+			g.addView(twoLines(k, copyText(f.name, f.at, f.parcels), new Runnable() {
+				public void run() {
+					drop();
+					host.restoreUri(f.uri);
+				}
+			}), k.lp(-2, -2, i == 0 ? 0 : 8));
+		}
+		if (lost) {
+			g.addView(k.text(Tr.t("The folder of the copies cannot be reached any more.", "Folderul copiilor nu mai poate fi citit."), 13, k.dim, false), k.lp(-1, -2, all.isEmpty() ? 0 : 10));
+			g.addView(button(k, Tr.t("Choose the folder", "Alege folderul"), false, new Runnable() {
+				public void run() {
+					host.pickFolder();
+				}
+			}), k.lp(-2, -2, 8));
+		}
+	}
+
+	/** A button of two lines (the name, then the time and the parcels) as wide as its words; when a line does not fit, the letters get smaller. */
+	private static TextView twoLines(UiKit k, String text, final Runnable run) {
+		final TextView proto = k.button(text, false);
+		TextView b = new TextView(k.a) {
+			@Override
+			protected void onMeasure(int w, int h) {
+				float size = getTextSize(), floor = size * 0.5f;
+				int avail = View.MeasureSpec.getSize(w) - getPaddingLeft() - getPaddingRight();
+				android.text.TextPaint p = new android.text.TextPaint(getPaint());
+				String[] lines = getText().toString().split("\\n");
+				if (avail > 0) {
+					boolean fits = false;
+					for (; size >= floor && !fits; size *= 0.94f) {
+						p.setTextSize(size);
+						fits = true;
+						for (String l : lines) fits &= p.measureText(l) <= avail;
+					}
+					if (fits) setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, size / 0.94f);
+				}
+				super.onMeasure(w, h);
+			}
+		};
+		b.setText(text);
+		b.setMaxLines(2);
+		b.setEllipsize(android.text.TextUtils.TruncateAt.END);
+		b.setTextColor(proto.getTextColors());
+		b.setTypeface(proto.getTypeface());
+		b.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, proto.getTextSize());
+		b.setGravity(proto.getGravity());
+		b.setMinHeight(proto.getMinHeight());
+		b.setBackground(proto.getBackground());
+		b.setPadding(k.px(20), k.px(6), k.px(20), k.px(6));
+		b.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				run.run();
+			}
+		});
+		return b;
 	}
 
 	private static TextView button(UiKit k, String text, boolean filled, final Runnable run) {

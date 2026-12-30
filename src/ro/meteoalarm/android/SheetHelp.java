@@ -21,8 +21,8 @@ final class SheetHelp {
 		if (icon.equals("history")) return Tr.t("The seasons of the parcel, the comparison between them, all the records and the exports.",
 					"Sezoanele parcelei, compararea lor, toate înregistrările și exporturile.");
 		if (icon.equals("transfer")) return Tr.t("On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.",
-				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.",
-				"Exportă în Google Drive deschide direct aplicația Drive. „Importă dintr-o copie” arată și copiile salvate de tine, iar „Alege un fișier” se deschide unde ai salvat ultima copie.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.");
+				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.",
+				"Exportă în Google Drive deschide direct aplicația Drive. La prima „Salvează o copie”, aplicația îți cere o dată folderul; de atunci „Importă dintr-o copie” arată toate copiile din el, cele mai noi primele.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.");
 		if (icon.equals("pencil")) return PlotPage.helpEditPoints() + "\n\n" + PlotPage.helpSplitPoints();
 		if (icon.equals("split")) return PlotPage.helpSplitAreas();
 		if (icon.equals("eye")) return Tr.t("When the crop should be ripe (growing degrees from sowing, or the date you set), the parcel's page and a notification ask once; Not yet asks again in 7 days. Yes records the harvest and the subparcel is ready for a new crop.",
@@ -47,8 +47,8 @@ final class SheetHelp {
 
 	static String backup() {
 		return Tr.t("On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.",
-				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.",
-				"Exportă în Google Drive deschide direct aplicația Drive. „Importă dintr-o copie” arată și copiile salvate de tine, iar „Alege un fișier” se deschide unde ai salvat ultima copie.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.");
+				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.",
+				"Exportă în Google Drive deschide direct aplicația Drive. La prima „Salvează o copie”, aplicația îți cere o dată folderul; de atunci „Importă dintr-o copie” arată toate copiile din el, cele mai noi primele.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.");
 	}
 
 	static String settings() {
@@ -80,6 +80,59 @@ final class SheetHelp {
 		q.setOnClickListener(new android.view.View.OnClickListener() {
 			public void onClick(android.view.View v) {
 				show(a, dark, title, text);
+			}
+		});
+		float d = a.getResources().getDisplayMetrics().density;
+		q.setLayoutParams(new android.widget.LinearLayout.LayoutParams(Math.round(48 * d), Math.round(44 * d)));
+		return q;
+	}
+
+	/**
+	 * v3.030.06 (Viorel 30.12): a (?) for the title row of a panel whose zones are marked with Tour.mark: a tap walks through
+	 * the zones that are on the screen now; none: the TEXT, as before. The card goes over the activity's content.
+	 */
+	static android.view.View tourButton(final Activity a, final boolean dark, final String title, final String text, final java.util.List<Tour.Step> steps) {
+		HelpButton q = new HelpButton(a, dark);
+		q.setOnClickListener(new android.view.View.OnClickListener() {
+			public void onClick(android.view.View v) {
+				android.widget.FrameLayout root = (android.widget.FrameLayout) a.findViewById(android.R.id.content);
+				java.util.List<Tour.Step> l = new java.util.ArrayList<Tour.Step>();
+				for (Tour.Step st : steps) {
+					android.view.View z = st.mark == null || st.mark.length() == 0 ? null : Tour.find(root, st.mark);
+					if (z != null && z.isShown()) l.add(st);
+				}
+				if (l.isEmpty()) {
+					show(a, dark, title, text);
+					return;
+				}
+				final android.view.View ft = Tour.find(root, "st_foot");
+				// a window (a Sheet) that is open keeps to the left column while the tour runs, sideways on a phone
+				final android.widget.FrameLayout fr = root;
+				if (Tour.makeRoom(root)) UiKit.turnAll(root);
+				Tour tr = new Tour(a, root, dark, l, new Tour.Driver() {
+					public void prepare(Tour.Step st, Runnable ready) {
+						ready.run();
+					}
+
+					public android.graphics.RectF rect(Tour.Step st, float bottom) {
+						return null;
+					}
+
+					public void ended() {
+						if (Tour.besideW() > 0) {
+							Tour.giveBack();
+							UiKit.turnAll(fr);
+						}
+					}
+				});
+				// the Settings bar floats over the end of the page when it is sideways: the rings stay above it
+				if (ft != null && ft.isShown() && ft.getWidth() < root.getWidth() * 0.8f) {
+					int[] xy = new int[2];
+					ft.getLocationInWindow(xy);
+					tr.floor = xy[1];
+					tr.floorSkip = "st_system"; // the bar itself is a part of the tour
+				}
+				tr.start(0);
 			}
 		});
 		float d = a.getResources().getDisplayMetrics().density;

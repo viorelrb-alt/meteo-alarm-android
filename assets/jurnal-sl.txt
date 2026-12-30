@@ -2,6 +2,8 @@ Trenutna različica: v.3.031 · 30.12.2026
 Trenutna različica: v.3.030.03 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
 »+ 3.031 @book Vodnik za kmeta|Robot vpraša, kaj želite početi.
+Trenutna različica: v.3.030.06 · 30.12.2026
+»+ 3.030.06 @help Vodič v oknih|Tapni (?) in deli okna se zaporedoma osvetlijo, s pojasnili.
 »+ 3.030 @f3 Popolnejši dnevnik|Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
 »+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
 »+ 2.334 @houses Vsa Evropa in ZDA|Dodajte kraje v Evropi in ZDA, z zemljevidi, ki delujejo brez interneta.
@@ -10,6 +12,8 @@ Trenutna različica: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Relief parcele|Vidite, kje se lahko nabira voda in kakšen je naklon.
 »+ 3.027 @flag Ikona za kraj|Dom, službo ali vikend prepoznate na prvi pogled.
 »+ 3.029 @info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+»* 3.030.06 Izboljšave vmesnika
+»* 3.030.05 Popravki in stabilnejše delovanje
 »* 3.030.04 Popravki in stabilnejše delovanje
 »* 3.030.03 Popravki in stabilnejše delovanje
 »* 3.030.02 Izboljšave vmesnika
@@ -18,6 +22,7 @@ Trenutna različica: v.3.030.03 · 30.12.2026
 »* 3.029 Izboljšave vmesnika
 »* 3.028.02 Popravki in stabilnejše delovanje
 »@book Vodnik za kmeta|Na straneh kmeta robot vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite ga in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njem ali ⚙︎ › Vodnik za kmeta ga izklopi in vklopi. Nikoli sam ničesar ne zapiše: shranite le vi.
+»@help Vodič v vsakem oknu|(?) v naslovu okna zažene ogled: deli se zaporedoma osvetlijo in vidiš, kaj kateri počne. Pri velikem besedilu se besede na gumbih ne lomijo več.
 »@f3 Fermier 3.0 · celoten dnevnik|Pri setvi lahko dodate gostoto, vrste in gnojilo; »Opomba« ima Opažanje za plevel, bolezni, škodljivce in rastline na m²; pri žetvi lahko vpišete vlago in izgube. Oves je na seznamu posevkov.
 »@today Poskusni datum|»Poskusni datum« pusti vzorcem živeti na dan, ki ga izberete.
 »@info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.

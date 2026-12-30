@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Vodnik lahko iz
 Touch a parcel to open it.	Tapnite parcelo, da jo odprete.
 Choose "Note a work" to add a work.	Izberite „Zapiši delo“, da dodate delo.
 The button with the robot's face beside (?) calls the guide with a short tip.	Gumb z obrazom robota ob (?) pokliče vodnika s kratkim nasvetom.
+Yield	Pridelek
+{1} t/ha more in {2}	za {1} t/ha več v {2}
+{1} t/ha less in {2}	za {1} t/ha manj v {2}
+the same yield in both seasons	enak pridelek v obeh sezonah
+Comparison	Primerjava
+Growing degrees (GDD)	Vsota temperatur (GDD)
+later season: 	kasnejša sezona: 
+earlier season: 	prejšnja sezona: 
+none	brez
+, in both seasons	, v obeh sezonah
+The folder of the copies cannot be reached any more.	Mapa s kopijami ni več dosegljiva.
+Choose the folder	Izberi mapo
+Choose the folder of your copies, once: Import will show all of them.	Enkrat izberite mapo svojih kopij: uvoz jih bo prikazal vse.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Izvozi v Google Drive“ takoj odpre aplikacijo Drive. Ob prvem „Shrani kopijo“ aplikacija enkrat vpraša za mapo; nato „Uvozi iz kopije“ prikaže vse kopije v njej, najnovejše prve.
+Repeats your last irrigation with one tap and saves it.	Z enim dotikom ponovi tvoje zadnje namakanje in ga shrani.
+The day you watered. It is today unless you change it.	Dan, ko si namakal. Je danes, če ga ne spremeniš.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Koliko si dal, v mm ali m³. 1 mm na hektar je 10 m³ vode. Za m³ aplikacija potrebuje površino parcele.
+How you watered, for example “drip, 6 hours”.	Kako si namakal, na primer »kapljično, 6 ur«.
+The day you measured.	Dan, ko si meril.
+What your own rain gauge showed, in mm.	Kaj je pokazal tvoj dežemer, v mm.
+The percent read with your own device.	Odstotek, odčitan s tvojo napravo.
+The low and the high of the day, in °C.	Najnižja in najvišja temperatura dneva, v °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Dotakni se tega, kar si opazil: slana, toča, poledica ali stoječa voda.
+The estimate for today	Ocena za danes
+The rain and the low the app estimated for that day, to compare with what you measured.	Dež in najnižja temperatura, ki ju je aplikacija ocenila za ta dan, za primerjavo s tem, kar si izmeril.
+When you sprayed. It is now unless you change it.	Kdaj si škropil. Je zdaj, če ga ne spremeniš.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Ime na steklenici ali vreči. Prej uporabljeni pripravki so pod »Uporabljeno:« in jih izbereš z dotikom.
+It is on the label. It helps keep the record of treatments.	Je na etiketi. Pomaga pri vodenju evidence tretiranj.
+Fungicide, insecticide, herbicide or foliar.	Fungicid, insekticid, herbicid ali foliarno.
+Write the amount and pick the unit: l/ha or kg/ha.	Vpiši količino in izberi enoto: l/ha ali kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Dnevi, ki morajo miniti med škropljenjem in žetvijo, od 0 do 365. Aplikacija si jih zapomni in te opozori.
+The weather	Vreme
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Pove, ali je bil primeren čas za škropljenje: veter in ali je deževalo v 12 urah.
+The day of the note.	Dan zapiska.
+What you write	Kaj pišeš
+Anything you saw or did that fits no other form.	Vse, kar si videl ali naredil in ne spada v drug obrazec.
+Estimated phase	Ocenjena faza
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Aplikacija oceni fazo po dnevih od setve. Tu vidiš, kaj misli.
+Another phase?	Druga faza?
+If you see something else in the field, pick the phase you saw.	Če na polju vidiš nekaj drugega, izberi fazo, ki si jo videl.
+The day you saw it.	Dan, ko si to videl.
+The day you harvested.	Dan, ko si požel.
+Yield (optional)	Pridelek (neobvezno)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	V t/ha ali skupaj, kot vpišeš. Vstopi v primerjavo sezon.
+Moisture and losses	Vlaga in izgube
+The grain moisture in % and the losses in kg/ha. Both optional.	Vlaga zrnja v % in izgube v kg/ha. Oboje neobvezno.
+For example “crop lodged at the edge”.	Na primer »posevek poleglo ob robu«.
+The day you lost the crop.	Dan, ko si izgubil posevek.
+The reason	Razlog
+Pick it from the list. It is required.	Izberi ga s seznama. Obvezen je.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	»Vse« ali »Del«. Za del vpišeš odstotek (1–100) in površino.
+A few words about what happened.	Nekaj besed o tem, kaj se je zgodilo.
+Change the day of the record.	Spremeni dan vnosa.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Da vnos med »Izbrisano« v zgodovini, od koder ga dotik vrne.
+Opens the list of the parcel's seasons and lets you compare two of them.	Odpre seznam sezon parcele in ti omogoči primerjavo dveh.
+The records	Vnosi
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Vse delo na parceli, najnovejše prvo. Dotik vnosa spremeni njegov datum ali vrednosti ali ga izbriše.
+Nothing yet	Še nič
+Irrigations, treatments and notes appear here after you write them.	Namakanja, tretiranja in zapiski se tu pojavijo, ko jih vpišeš.
+Deleted	Izbrisano
+What you deleted is kept here for a while. A tap brings a record back.	Kar si izbrisal, se tu nekaj časa hrani. Dotik vrne vnos.
+Pick two seasons	Izberi dve sezoni
+Tap two seasons to tick them, then press Compare.	Dotakni se dveh sezon, da ju označiš, nato pritisni Primerjaj.
+One box, one season	Ena kartica, ena sezona
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Poljščina in sorta, pridelek, setev in žetev s številom dni, tretiranja, namakanje, dež in stopinje rasti (GDD).
+It turns on when exactly two seasons are ticked.	Vklopi se, ko sta označeni natanko dve sezoni.
+The second harvest	Druga žetev
+The comparison appears after the second harvest.	Primerjava se pojavi po drugi žetvi.
+The two seasons	Dve sezoni
+The two seasons face to face, each with its period and its number of days.	Dve sezoni drug ob drugem, vsaka s svojim obdobjem in številom dni.
+The change between the seasons. Green is more, red is less.	Sprememba med sezonama. Zeleno je več, rdeče je manj.
+One bar for each season. The longest bar is the rainier season.	En stolpec na sezono. Najdaljši stolpec je bolj deževna sezona.
+How warm the season was for the plant. Same kind of bars.	Kako topla je bila sezona za rastlino. Enaki stolpci.
+The water you gave. If it is the same in both seasons, one line says so.	Voda, ki si jo dal. Če je v obeh sezonah enaka, to pove ena vrstica.
+How many treatments in each season. The same count shows in one line.	Koliko tretiranj v vsaki sezoni. Enako število je v eni vrstici.
+The length of each season, from sowing to harvest.	Trajanje vsake sezone, od setve do žetve.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Povzetek, naslednjih 72 ur in dnevi, v Prenosih. PDF vsebuje tudi evidenco tretiranj.
+The same data as a table you can open in Excel.	Isti podatki kot tabela, ki jo lahko odpreš v Excelu.
+All the data of the parcel in one archive, as tables for Excel.	Vsi podatki parcele v enem arhivu, kot tabele za Excel.
+The parcel	Parcela
+Pick the parcel you are writing about.	Izberi parcelo, o kateri pišeš.
+What you note	Kaj beležiš
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Sedem vrst: škropljenje, setev, žetev, namakanje, meritev, opazovanje, zapisek. Dotik odpre pravi obrazec.
+The product	Pripravek
+Pick one of the products you used before. The first one is written in the full form.	Izberi enega od pripravkov, ki si jih uporabil prej. Prvi se vpiše v polnem obrazcu.
+The dose	Odmerek
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Potreben je za shranjevanje: vpiši količino in enoto. »Kot zadnjič« ga izpolni. Škropi se zdaj, po vsej parceli.
+Another product	Drug pripravek
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Odpre poln obrazec: pripravek, učinkovina, vrsta, datum in karenca pred žetvijo.
+The crop	Poljščina
+What you sow. The area and the day (today) are already filled in.	Kaj seješ. Površina in dan (danes) sta že izpolnjena.
+Add details	Dodaj podrobnosti
+Density and rows, and the fertiliser, only if you want to write them.	Gostota in vrste ter gnojilo, samo če jih želiš vpisati.
+Density and row	Gostota in vrsta
+The density and the distance between rows, in cm.	Gostota in razmik med vrstami, v cm.
+What you put and how many kg per hectare.	Kaj si dodal in koliko kg na hektar.
+Opens the full form if it is another crop or another day.	Odpre poln obrazec, če je druga poljščina ali drug dan.
+What you saw	Kaj si videl
+Weeds, diseases, pests or plants per m².	Plevel, bolezni, škodljivci ali rastline na m².
+Which one and how much	Kateri in koliko
+The name, if you know it, and a level: little, some or much.	Ime, če ga poznaš, in stopnja: malo, nekaj ali veliko.
+Counting plants	Štetje rastlin
+When you counted, and the number of plants per m² (required).	Kdaj si štel in število rastlin na m² (obvezno).
+A few words, if you want.	Nekaj besed, če želiš.
+The last copy	Zadnja kopija
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Koliko parcel imaš in kdaj je bila narejena zadnja kopija. »Še brez kopije« pomeni, da je nisi naredil.
+All the parcels or only some of them.	Vse parcele ali samo nekatere.
+A copy on this phone. The next time the window opens where you saved it.	Kopija na tem telefonu. Naslednjič se okno odpre tam, kjer si shranil.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Odpre aplikacijo Google Drive: izberi ali ustvari mapo, nato tapni Shrani.
+Sends the copy to someone, by the apps of your phone.	Pošlje kopijo nekomu prek aplikacij tvojega telefona.
+Automatic copy	Samodejna kopija
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Izklopljeno, vsakih 14 dni, mesečno ali vsaka 2 meseca. Aplikacija hrani zadnje 4 v sebi; izgubijo se, če aplikacijo odstraniš. Poskusnih parcel v njih ni.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Vrne kopijo. Ti izbereš: Dodaj ohrani, kar imaš, Zamenjaj naredi kot v kopiji.
+Towns and settings	Kraji in nastavitve
+The other export: your towns, favourites and settings too.	Drug izvoz: tudi tvoji kraji, priljubljeni in nastavitve.
+Choose the parcels	Izberi parcele
+Tick what goes into the copy.	Označi, kaj gre v kopijo.
+Your choice shows on the “Data selection” button.	Tvoja izbira je vidna na gumbu »Izbira podatkov«.
+The ones the app made by itself.	Tiste, ki jih je aplikacija naredila sama.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Tiste, ki si jih shranil, v izbrano mapo, z datumom. Tapni eno, da jo uvoziš.
+“Choose a file” opens where you saved the last copy.	»Izberi datoteko« se odpre tam, kjer si shranil zadnjo kopijo.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Naklon in nižja mesta iz reliefa območja; deluje brez interneta. Odpre okno Teren.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Vrsta, tekstura in globina: vpišeš jih ti (karte tal v aplikaciji ni).
+Whether water stands on the parcel and whether you irrigate.	Ali na parceli stoji voda in ali namakaš.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, fosfor in kalij, samo to, kar pravi tvoja analiza. Nič ni obvezno.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha za poljščino na parceli. Pomaga oceniti žetev.
+Crops of past years	Poljščine prejšnjih let
+The year, the crop and the yield; “Add a year” puts one more.	Leto, poljščina in pridelek; »Dodaj leto« doda še eno.
+What it shows	Kaj prikazuje
+The area of the lower place and the note that water may stand there, estimated from the relief.	Površino nižjega mesta in opombo, da tam lahko stoji voda, ocenjeno iz reliefa.
+Stands here / does not	Tu stoji / ne
+You say it. It is saved in the parcel data.	Ti poveš. Shrani se v podatke parcele.
+The trial day	Poskusni dan
+The day the example parcels “live” in. Tap to change it.	Dan, v katerem »živijo« vzorčne parcele. Tapni, da ga spremeniš.
+Ready-made days	Gotovi dnevi
+Autumn sowing, spring or harvest: the next such day.	Jesenska setev, pomlad ali žetev: naslednji tak dan.
+What is written	Kaj se vpisuje
+Only what Fermier 3.0 does with the examples.	Samo to, kar Fermier 3.0 počne z zgledi.
+Saves the log on the phone, to send and read.	Shrani dnevnik v telefon, za pošiljanje in branje.
+Empties the trial log.	Izprazni poskusni dnevnik.
+Towns and parcels	Kraji in parcele
+Your towns and favourites, the lists of towns and the parcels with their copies.	Tvoji kraji in priljubljeni, seznami krajev in parcele z njihovimi kopijami.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Obvestila, način posodobitve, pripomočki in drugo, kar aplikacija počne sama.
+Temperature unit, the clock, the language, the theme and the icons.	Enota temperature, ura, jezik, tema in ikone.
+Shows while the examples are on: the example parcels and the trial day.	Prikazuje se, dokler so zgledi vklopljeni: vzorčne parcele in poskusni dan.
+Hidden mode	Skriti način
+Settings for tests, kept apart.	Nastavitve za teste, shranjene ločeno.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Način kmeta, dovoljenja, dnevnik, posodobitev, deljenje aplikacije, Pomoč in O aplikaciji.
+Reads the lists on GitHub at once and tells you what changed.	Takoj prebere sezname na GitHubu in ti pove, kaj se je spremenilo.
+Downloads a country's list before a trip, so you have it without internet.	Prenese seznam države pred potjo, da ga imaš brez interneta.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Države, katerih seznami so v telefonu, z velikostjo. Koš izbriše seznam; tvoji kraji ostanejo.
+Automatic download	Samodejni prenos
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Stikalo ustavi prenos seznamov ob prihodu v drugo državo. Seznam se izbriše po 60 dneh brez uporabe.
+Size and errors	Velikost in napake
+What the app did in the last 30 days, with its size. Errors stay longer.	Kaj je aplikacija počela zadnjih 30 dni, z njeno velikostjo. Napake ostanejo dlje.
+The log	Dnevnik
+The lines, newest first. A long tap copies a line.	Vrstice, najnovejše prve. Dolg dotik kopira vrstico.
+Send and Save	Pošlji in shrani
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Pošlji dnevnik nekomu ali ga shrani v telefon. Shrani se odpre tam, kjer si shranil zadnjič.
+The share	Delež
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Del parcele, ki ga zaseda ta kos. Prazno: izračuna se iz črt.
+The north-south position of the point.	Položaj točke sever–jug.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Položaj vzhod–zahod. Točka se postavi na rob parcele, najbližje tem koordinatam.
+The number of parts	Število delov
+From 2 up to the maximum shown.	Od 2 do prikazanega največjega.
+The crop of the part	Poljščina dela
+Tap the crop. “None” (for the next crop) leaves the part free.	Tapni poljščino. »Nobena« (za naslednjo poljščino) pusti del prost.
+Update the list	Posodobi seznam
+The round arrow downloads the list again. Under it you see when it was last updated.	Okrogla puščica znova prenese seznam. Pod njo vidiš, kdaj je bil nazadnje posodobljen.
+The earthquakes	Potresi
+The recent earthquakes: Romania first, then Europe and Turkey.	Nedavni potresi: najprej Romunija, nato Evropa in Turčija.
+What it changes	Kaj spremeni
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Posodobitev iz aplikacije zahteva dovoljenje za nameščanje aplikacij. Play Protect na to opozarja.
+Turn it on	Vklopi
+Turns the mode on. Cancel leaves the update in the browser.	Vklopi način. Prekliči pusti posodobitev v brskalniku.
+The sources	Viri
+The data, maps, icons, font and methods the app uses, with their licences.	Podatki, karte, ikone, pisava in metode, ki jih aplikacija uporablja, z njihovimi licencami.
+The deleted parcels	Izbrisane parcele
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Ostanejo tu 15 dni, z datumom izbrisa. Nato izginejo za vedno.
+The irrigation goes into the history and into the water balance.	Namakanje gre v zgodovino in v vodno bilanco.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Potrebna je vsaj ena vrednost. Tvoje nadomestijo oceno tega dne v statistiki.
+The treatment goes into the history and into the record of treatments.	Tretiranje gre v zgodovino in v evidenco tretiranj.
+Without text there is nothing to save.	Brez besedila ni kaj shraniti.
+The phase you saw shows with a blue dot; the next estimates start from it.	Faza, ki si jo videl, se prikaže z modro piko; naslednje ocene začnejo od nje.
+The crop goes into the parcel's history and the field rests until the next crop.	Poljščina gre v zgodovino parcele in polje počiva do naslednje poljščine.
+The loss goes into the parcel's history.	Izguba gre v zgodovino parcele.
+The record keeps its values and takes the new date.	Vnos obdrži svoje vrednosti in dobi nov datum.
+You see “Sprayed: noted in the journal” and can undo it at once.	Vidiš »Pokropljeno: zapisano v dnevnik« in lahko takoj razveljaviš.
+The sowing goes into the journal.	Setev gre v dnevnik.
+The observation goes into the journal.	Opazovanje gre v dnevnik.
+Nothing is required: it saves what you wrote.	Nič ni obvezno: shrani, kar si napisal.
+The examples start as if it were that day.	Zgledi se začnejo, kot da je ta dan.
+The share is kept and the page is drawn again.	Delež se ohrani in stran se znova nariše.
+The point moves and the lines are drawn again.	Točka se premakne in črte se znova narišejo.
+The parcel is split in that many equal parts, which you can move.	Parcela se razdeli na toliko enakih delov, ki jih lahko premikaš.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Če si pripravek že uporabil, je odmerek od zadnjič že vpisan. Sicer vpišeš količino in enoto. Obvezen je za shranjevanje. Škropi se zdaj, po vsej parceli.
+Maximum temperature	Najvišja temperatura
+Minimum temperature	Najnižja temperatura
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Aplikacija oceni fazo po toploti, nabrani od setve. Tu vidiš, kaj misli.
+The high of the day, in °C.	Najvišja temperatura dneva, v °C.
+The low of the day, in °C.	Najnižja temperatura dneva, v °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Pridelek krat površina podparcele. Samo se prikaže, ne vpisuješ ga.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Vpišeš v t/ha; skupno se izračuna samo. Vstopi v primerjavo sezon.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	»Vse« ali »Del«. Pri delu vpišeš izgubljeni odstotek (1–100); prizadeta površina se izračuna.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Ime s steklenice ali vreče. Prej uporabljeni pripravki so pod »Uporabljeno prej:« in jih izbereš z dotikom.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Pove, ali je bil dober čas za škropljenje, glede na veter, ΔT in dež v naslednjih 12 urah.
+The lines, newest first. A long tap selects text, which you can copy.	Vrstice, najnovejše prve. Dolg dotik izbere besedilo, ki ga lahko kopiraš.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nedavni potresi: najprej zadnjih 7 dni v državi prikazanega kraja, nato zadnjih 48 ur v Evropi in Turčiji.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Do trije prej uporabljeni pripravki: dotakneš se enega. Prvič pripravek vpišeš v polnem obrazcu.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Prikazano le, dokler je testni način (ZDA) vklopljen. Izklopljen: aplikacija se vrne v Evropo in kartica izgine.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Površina nizkega mesta, njegov naklon in kam pada, ter opomba, da tam lahko stoji voda, ocenjeno iz reliefa.
+The name, if you know it, and a level: little, medium or a lot.	Ime, če ga poznaš, in stopnja: malo, srednje ali veliko.

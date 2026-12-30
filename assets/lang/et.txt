@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Juhendi saab v�
 Touch a parcel to open it.	Puuduta krunti, et seda avada.
 Choose "Note a work" to add a work.	Valige „Märgi töö“, et lisada töö.
 The button with the robot's face beside (?) calls the guide with a short tip.	Roboti näoga nupp (?) kõrval kutsub juhendi lühikese nõuandega.
+Yield	Saak
+{1} t/ha more in {2}	{1} t/ha rohkem {2}
+{1} t/ha less in {2}	{1} t/ha vähem {2}
+the same yield in both seasons	sama saak mõlemal hooajal
+Comparison	Võrdlus
+Growing degrees (GDD)	Temperatuurisumma (GDD)
+later season: 	hilisem hooaeg: 
+earlier season: 	varasem hooaeg: 
+none	puudub
+, in both seasons	, mõlemal hooajal
+The folder of the copies cannot be reached any more.	Koopiate kaust ei ole enam kättesaadav.
+Choose the folder	Vali kaust
+Choose the folder of your copies, once: Import will show all of them.	Vali oma koopiate kaust üks kord: import näitab neid kõiki.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Ekspordi Google Drive’i“ avab Drive’i rakenduse kohe. Esimesel „Salvesta koopia“ korral küsib rakendus kausta ühe korra; pärast seda näitab „Impordi koopiast“ kõiki selle koopiaid, uusimad enne.
+Repeats your last irrigation with one tap and saves it.	Kordab sinu viimast kastmist ühe puudutusega ja salvestab selle.
+The day you watered. It is today unless you change it.	Päev, mil kastsid. See on täna, kui sa seda ei muuda.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Kui palju andsid, mm või m³. 1 mm hektari kohta on 10 m³ vett. m³ jaoks vajab rakendus põllu pindala.
+How you watered, for example “drip, 6 hours”.	Kuidas kastsid, näiteks „tilkkastmine, 6 tundi“.
+The day you measured.	Päev, mil mõõtsid.
+What your own rain gauge showed, in mm.	Mida näitas sinu oma sadememõõtja, mm.
+The percent read with your own device.	Oma seadmega loetud protsent.
+The low and the high of the day, in °C.	Päeva miinimum ja maksimum, °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Puuduta seda, mida märkasid: öökülm, rahe, jäide või seisev vesi.
+The estimate for today	Tänane hinnang
+The rain and the low the app estimated for that day, to compare with what you measured.	Vihm ja miinimum, mille rakendus selle päeva kohta hindas, et võrrelda sinu mõõtmistega.
+When you sprayed. It is now unless you change it.	Millal pritsisid. See on praegu, kui sa seda ei muuda.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Nimi pudelil või kotil. Varem kasutatud preparaadid on rea „Kasutatud:“ all ja sa valid need puudutusega.
+It is on the label. It helps keep the record of treatments.	See on etiketil. See aitab pidada töötluste registrit.
+Fungicide, insecticide, herbicide or foliar.	Fungitsiid, insektitsiid, herbitsiid või lehekaudne.
+Write the amount and pick the unit: l/ha or kg/ha.	Kirjuta kogus ja vali ühik: l/ha või kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Päevad, mis peavad pritsimise ja koristuse vahel mööduma, 0 kuni 365. Rakendus jätab selle meelde ja hoiatab sind.
+The weather	Ilm
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Ütleb, kas pritsimiseks oli hea aeg: tuul ja kas 12 tunni jooksul sadas.
+The day of the note.	Märkme päev.
+What you write	Mida kirjutad
+Anything you saw or did that fits no other form.	Kõik, mida nägid või tegid ja mis ei sobi ühtegi teise vormi.
+Estimated phase	Hinnanguline faas
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Rakendus hindab faasi külvist möödunud päevade järgi. Siin näed, mida ta arvab.
+Another phase?	Mõni teine faas?
+If you see something else in the field, pick the phase you saw.	Kui näed põllul midagi muud, vali faas, mida nägid.
+The day you saw it.	Päev, mil seda nägid.
+The day you harvested.	Päev, mil koristasid.
+Yield (optional)	Saak (valikuline)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	t/ha või kokku, nii nagu kirjutad. See läheb hooaegade võrdlusse.
+Moisture and losses	Niiskus ja kaod
+The grain moisture in % and the losses in kg/ha. Both optional.	Tera niiskus % ja kaod kg/ha. Mõlemad valikulised.
+For example “crop lodged at the edge”.	Näiteks „kultuur lamandus servas“.
+The day you lost the crop.	Päev, mil kultuuri kaotasid.
+The reason	Põhjus
+Pick it from the list. It is required.	Vali see loendist. See on kohustuslik.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Kõik“ või „Osa“. Osa puhul kirjutad protsendi (1–100) ja pindala.
+A few words about what happened.	Paar sõna selle kohta, mis juhtus.
+Change the day of the record.	Muuda kirje päeva.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Paneb kirje ajaloos jaotisse „Kustutatud“, kust puudutus selle tagasi toob.
+Opens the list of the parcel's seasons and lets you compare two of them.	Avab põllu hooaegade loendi ja laseb võrrelda kahte neist.
+The records	Kirjed
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Kogu töö põllul, uuemad ees. Puudutus kirjel muudab selle kuupäeva või väärtusi või kustutab selle.
+Nothing yet	Veel mitte midagi
+Irrigations, treatments and notes appear here after you write them.	Kastmised, töötlused ja märkmed ilmuvad siia pärast nende kirjutamist.
+Deleted	Kustutatud
+What you deleted is kept here for a while. A tap brings a record back.	See, mille kustutasid, säilib siin mõnda aega. Puudutus toob kirje tagasi.
+Pick two seasons	Vali kaks hooaega
+Tap two seasons to tick them, then press Compare.	Puuduta kahte hooaega, et need linnukesega märkida, siis vajuta Võrdle.
+One box, one season	Üks kast, üks hooaeg
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Kultuur ja sort, saak, külv ja koristus päevade arvuga, töötlused, kastmine, vihm ja kasvukraadid (GDD).
+It turns on when exactly two seasons are ticked.	See lülitub sisse, kui täpselt kaks hooaega on märgitud.
+The second harvest	Teine koristus
+The comparison appears after the second harvest.	Võrdlus ilmub pärast teist koristust.
+The two seasons	Kaks hooaega
+The two seasons face to face, each with its period and its number of days.	Kaks hooaega vastamisi, kummalgi oma periood ja päevade arv.
+The change between the seasons. Green is more, red is less.	Muutus hooaegade vahel. Roheline on rohkem, punane vähem.
+One bar for each season. The longest bar is the rainier season.	Üks tulp iga hooaja kohta. Pikim tulp on vihmasem hooaeg.
+How warm the season was for the plant. Same kind of bars.	Kui soe oli hooaeg taimele. Samasugused tulbad.
+The water you gave. If it is the same in both seasons, one line says so.	Vesi, mille andsid. Kui see on mõlemal hooajal sama, ütleb seda üks rida.
+How many treatments in each season. The same count shows in one line.	Kui palju töötlusi igal hooajal. Sama arv näidatakse ühel real.
+The length of each season, from sowing to harvest.	Iga hooaja pikkus, külvist koristuseni.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Kokkuvõte, järgmised 72 tundi ja päevad, kaustas Allalaadimised. PDF sisaldab ka töötluste registrit.
+The same data as a table you can open in Excel.	Samad andmed tabelina, mida saad Excelis avada.
+All the data of the parcel in one archive, as tables for Excel.	Kõik põllu andmed ühes arhiivis, Exceli tabelitena.
+The parcel	Põld
+Pick the parcel you are writing about.	Vali põld, millest kirjutad.
+What you note	Mida märgid
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Seitse liiki: pritsitud, külvatud, koristatud, kastmine, mõõtmine, vaatlus, märge. Puudutus avab õige vormi.
+The product	Preparaat
+Pick one of the products you used before. The first one is written in the full form.	Vali üks varem kasutatud preparaatidest. Esimene kirjutatakse täisvormis.
+The dose	Doos
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Seda on salvestamiseks vaja: kirjuta kogus ja ühik. „Nagu eelmine kord“ täidab selle. Pritsitakse praegu, kogu põllule.
+Another product	Teine preparaat
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Avab täisvormi: preparaat, toimeaine, liik, kuupäev ja ooteaeg enne koristust.
+The crop	Kultuur
+What you sow. The area and the day (today) are already filled in.	Mida külvad. Pindala ja päev (täna) on juba täidetud.
+Add details	Lisa üksikasju
+Density and rows, and the fertiliser, only if you want to write them.	Tihedus ja read ning väetis, ainult kui tahad neid kirjutada.
+Density and row	Tihedus ja rida
+The density and the distance between rows, in cm.	Tihedus ja reavahe, cm.
+What you put and how many kg per hectare.	Mida andsid ja mitu kg hektari kohta.
+Opens the full form if it is another crop or another day.	Avab täisvormi, kui see on teine kultuur või teine päev.
+What you saw	Mida nägid
+Weeds, diseases, pests or plants per m².	Umbrohud, haigused, kahjurid või taimed m² kohta.
+Which one and how much	Milline ja kui palju
+The name, if you know it, and a level: little, some or much.	Nimi, kui tead, ja tase: vähe, mõnevõrra või palju.
+Counting plants	Taimede lugemine
+When you counted, and the number of plants per m² (required).	Millal luges ja taimede arv m² kohta (kohustuslik).
+A few words, if you want.	Paar sõna, kui soovid.
+The last copy	Viimane koopia
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Mitu põldu sul on ja millal viimane koopia tehti. „Koopiat veel pole“ tähendab, et sa pole ühtegi teinud.
+All the parcels or only some of them.	Kõik põllud või ainult mõned.
+A copy on this phone. The next time the window opens where you saved it.	Koopia sellel telefonil. Järgmisel korral avaneb aken seal, kuhu salvestasid.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Avab Google Drive'i rakenduse: vali või loo kaust, siis puuduta Salvesta.
+Sends the copy to someone, by the apps of your phone.	Saadab koopia kellelegi, telefoni rakenduste kaudu.
+Automatic copy	Automaatne koopia
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Väljas, iga 14 päeva järel, igakuiselt või iga 2 kuu järel. Rakendus hoiab viimast 4 enda sees; need lähevad kaduma, kui rakenduse eemaldad. Proovipõlde neis pole.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Toob koopia tagasi. Sina valid: Lisa jätab alles selle, mis sul on, Asenda teeb nagu koopias.
+Towns and settings	Asulad ja seaded
+The other export: your towns, favourites and settings too.	Teine eksport: ka sinu asulad, lemmikud ja seaded.
+Choose the parcels	Vali põllud
+Tick what goes into the copy.	Märgi, mis koopiasse läheb.
+Your choice shows on the “Data selection” button.	Sinu valik on näha nupul „Andmete valik“.
+The ones the app made by itself.	Need, mille rakendus ise tegi.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Need, mille salvestasid valitud kausta, kuupäevaga. Puuduta ühte, et see importida.
+“Choose a file” opens where you saved the last copy.	„Vali fail“ avaneb seal, kuhu viimase koopia salvestasid.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Kalle ja madalamad kohad, piirkonna reljeefi järgi; töötab ilma internetita. Avab akna Maastik.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Tüüp, tekstuur ja sügavus: need kirjutad sina (mullakaarti rakenduses pole).
+Whether water stands on the parcel and whether you irrigate.	Kas põllul seisab vesi ja kas kastad.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Huumus, fosfor ja kaalium, ainult see, mida sinu analüüs ütleb. Miski pole kohustuslik.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha põllu kultuuri kohta. See aitab saaki hinnata.
+Crops of past years	Varasemate aastate kultuurid
+The year, the crop and the yield; “Add a year” puts one more.	Aasta, kultuur ja saak; „Lisa aasta“ lisab veel ühe.
+What it shows	Mida see näitab
+The area of the lower place and the note that water may stand there, estimated from the relief.	Madalama koha pindala ja märge, et seal võib vesi seista, hinnatud reljeefi järgi.
+Stands here / does not	Seisab siin / ei
+You say it. It is saved in the parcel data.	Sa ütled seda. See salvestatakse põllu andmetesse.
+The trial day	Proovipäev
+The day the example parcels “live” in. Tap to change it.	Päev, milles näidispõllud „elavad“. Puuduta, et seda muuta.
+Ready-made days	Valmis päevad
+Autumn sowing, spring or harvest: the next such day.	Sügisene külv, kevad või koristus: järgmine selline päev.
+What is written	Mis kirjutatakse
+Only what Fermier 3.0 does with the examples.	Ainult see, mida Fermier 3.0 näidetega teeb.
+Saves the log on the phone, to send and read.	Salvestab logi telefoni, saatmiseks ja lugemiseks.
+Empties the trial log.	Tühjendab proovilogi.
+Towns and parcels	Asulad ja põllud
+Your towns and favourites, the lists of towns and the parcels with their copies.	Sinu asulad ja lemmikud, asulate loendid ja põllud koopiatega.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Teavitused, uuendamise režiim, vidinad ja muu, mida rakendus ise teeb.
+Temperature unit, the clock, the language, the theme and the icons.	Temperatuuriühik, kell, keel, teema ja ikoonid.
+Shows while the examples are on: the example parcels and the trial day.	Näidatakse, kuni näited on sees: näidispõllud ja proovipäev.
+Hidden mode	Peidetud režiim
+Settings for tests, kept apart.	Testide seaded, hoitud eraldi.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Põllumehe režiim, load, logi, uuendamine, rakenduse jagamine, Abi ja Teave.
+Reads the lists on GitHub at once and tells you what changed.	Loeb loendid kohe GitHubist ja ütleb, mis muutus.
+Downloads a country's list before a trip, so you have it without internet.	Laadib riigi loendi enne reisi alla, et see oleks sul ilma internetita olemas.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Riigid, mille loendid on telefonis, suurusega. Prügikast kustutab loendi; sinu enda asulad jäävad.
+Automatic download	Automaatne allalaadimine
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Lüliti peatab loendite allalaadimise teise riiki jõudes. Loend kustutatakse pärast 60 päeva kasutamata.
+Size and errors	Suurus ja vead
+What the app did in the last 30 days, with its size. Errors stay longer.	Mida rakendus viimase 30 päeva jooksul tegi, koos selle suurusega. Vead jäävad kauemaks.
+The log	Logi
+The lines, newest first. A long tap copies a line.	Read, uuemad ees. Pikk puudutus kopeerib rea.
+Send and Save	Saada ja salvesta
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Saada logi kellelegi või salvesta telefoni. Salvesta avaneb seal, kuhu viimati salvestasid.
+The share	Osa
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Põllu osa, mille see tükk võtab. Tühi: see arvutatakse joontest.
+The north-south position of the point.	Punkti põhja–lõuna asukoht.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Ida–lääne asukoht. Punkt pannakse põllu servale, nendele koordinaatidele kõige lähemale.
+The number of parts	Osade arv
+From 2 up to the maximum shown.	Kahest kuni näidatud maksimumini.
+The crop of the part	Osa kultuur
+Tap the crop. “None” (for the next crop) leaves the part free.	Puuduta kultuuri. „Pole“ (järgmise kultuuri jaoks) jätab osa vabaks.
+Update the list	Uuenda loendit
+The round arrow downloads the list again. Under it you see when it was last updated.	Ümmargune nool laadib loendi uuesti alla. Selle all näed, millal see viimati uuendati.
+The earthquakes	Maavärinad
+The recent earthquakes: Romania first, then Europe and Turkey.	Hiljutised maavärinad: kõigepealt Rumeenia, siis Euroopa ja Türgi.
+What it changes	Mida see muudab
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Rakendusest uuendamine vajab luba rakenduste paigaldamiseks. Play Protect hoiatab selle eest.
+Turn it on	Lülita sisse
+Turns the mode on. Cancel leaves the update in the browser.	Lülitab režiimi sisse. Tühista jätab uuenduse brauserisse.
+The sources	Allikad
+The data, maps, icons, font and methods the app uses, with their licences.	Andmed, kaardid, ikoonid, kirjatüüp ja meetodid, mida rakendus kasutab, litsentsidega.
+The deleted parcels	Kustutatud põllud
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Nad jäävad siia 15 päevaks, kustutamise kuupäevaga. Pärast seda on nad päriselt kadunud.
+The irrigation goes into the history and into the water balance.	Kastmine läheb ajalukku ja veebilanssi.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Vaja on vähemalt ühte väärtust. Sinu omad asendavad selle päeva hinnangu statistikas.
+The treatment goes into the history and into the record of treatments.	Töötlus läheb ajalukku ja töötluste registrisse.
+Without text there is nothing to save.	Ilma tekstita pole midagi salvestada.
+The phase you saw shows with a blue dot; the next estimates start from it.	Nähtud faas näidatakse sinise punktiga; järgmised hinnangud algavad sellest.
+The crop goes into the parcel's history and the field rests until the next crop.	Kultuur läheb põllu ajalukku ja põld puhkab järgmise kultuurini.
+The loss goes into the parcel's history.	Kadu läheb põllu ajalukku.
+The record keeps its values and takes the new date.	Kirje säilitab oma väärtused ja saab uue kuupäeva.
+You see “Sprayed: noted in the journal” and can undo it at once.	Näed „Pritsitud: märgitud päevikusse“ ja saad selle kohe tagasi võtta.
+The sowing goes into the journal.	Külv läheb päevikusse.
+The observation goes into the journal.	Vaatlus läheb päevikusse.
+Nothing is required: it saves what you wrote.	Miski pole kohustuslik: see salvestab, mida kirjutasid.
+The examples start as if it were that day.	Näited algavad nii, nagu oleks see päev.
+The share is kept and the page is drawn again.	Osa säilib ja leht joonistatakse uuesti.
+The point moves and the lines are drawn again.	Punkt liigub ja jooned joonistatakse uuesti.
+The parcel is split in that many equal parts, which you can move.	Põld jagatakse nii mitmeks võrdseks osaks, mida saad liigutada.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Kui oled toodet varem kasutanud, on eelmine doos juba täidetud. Muidu kirjutad koguse ja ühiku. Salvestamiseks on see kohustuslik. Pritsitakse praegu, kogu põllule.
+Maximum temperature	Maksimumtemperatuur
+Minimum temperature	Miinimumtemperatuur
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Rakendus hindab faasi külvist kogunenud soojuse järgi. Siin näed, mida see arvab.
+The high of the day, in °C.	Päeva kõrgeim, °C.
+The low of the day, in °C.	Päeva madalaim, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Saak korrutatud alamlapi pindalaga. Seda ainult näidatakse, sa ei kirjuta seda.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Kirjutad selle t/ha; kogusumma arvutatakse ise. See läheb hooaegade võrdlusse.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Kõik“ või „Osa“. Osa korral kirjutad kaotatud protsendi (1–100); mõjutatud pind arvutatakse.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Nimi pudelilt või kotilt. Varem kasutatud tooted on „Varem kasutatud:“ all ja valid need puudutusega.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Ütleb, kas oli hea aeg pritsimiseks, tuule, ΔT ja järgmise 12 tunni vihma järgi.
+The lines, newest first. A long tap selects text, which you can copy.	Read, uuemad enne. Pikk vajutus valib teksti, mida saad kopeerida.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Hiljutised maavärinad: kõigepealt viimased 7 päeva näidatud asula riigis, siis viimased 48 tundi Euroopas ja Türgis.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Kuni kolm varem kasutatud toodet: puudutad ühte. Esimesel korral kirjutad toote täisvormis.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Näidatakse ainult siis, kui testrežiim (USA) on sees. Väljas: rakendus naaseb Euroopasse ja kaart kaob.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Madala koha pindala, kalle ja kuhu see langeb, ning märge, et seal võib vesi seista, hinnatud reljeefi järgi.
+The name, if you know it, and a level: little, medium or a lot.	Nimi, kui tead, ja tase: vähe, keskmiselt või palju.

@@ -2,6 +2,8 @@ Version actuelle : v.3.031 · 30.12.2026
 Version actuelle : v.3.030.03 · 30.12.2026
 » En bref, ce qu’apporte cette version :
 »+ 3.031 @book Guide de l'agriculteur|Le robot demande ce que vous voulez faire.
+Version actuelle : v.3.030.06 · 30.12.2026
+»+ 3.030.06 @help Tutoriel dans les fenêtres|Touche (?) et les zones de la fenêtre s’éclairent une à une, avec des explications.
 »+ 3.030 @f3 Un journal plus complet|Notez plus au semis et à la récolte, et ce que vous voyez au champ (Fermier 3.0).
 »+ 3.020 @f3 Fermier 3.0|Notez traitement, semis et récolte en quelques touches.
 »+ 2.334 @houses Toute l’Europe et les USA|Ajoutez des villes d’Europe et des USA, avec des cartes hors ligne.
@@ -10,6 +12,8 @@ Version actuelle : v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Relief de la parcelle|Voyez où l’eau peut s’accumuler et la pente.
 »+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
 »+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+»* 3.030.06 Améliorations de l’interface
+»* 3.030.05 Corrections et fonctionnement plus stable
 »* 3.030.04 Corrections et fonctionnement plus stable
 »* 3.030.03 Corrections et fonctionnement plus stable
 »* 3.030.02 Améliorations de l’interface
@@ -18,6 +22,7 @@ Version actuelle : v.3.030.03 · 30.12.2026
 »* 3.029 Améliorations de l’interface
 »* 3.028.02 Corrections et fonctionnement plus stable
 »@book Guide de l'agriculteur|Sur les pages Agriculteur, un robot demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.
+»@help Un tutoriel dans chaque fenêtre|Le (?) du titre d’une fenêtre lance une visite : les zones s’éclairent une à une et tu vois ce que fait chacune. Avec un grand texte, les mots des boutons ne sont plus coupés.
 »@f3 Fermier 3.0 · le journal complet|Au semis, ajoutez la densité, les rangs et l’engrais ; « Note » propose Observation pour les adventices, maladies, ravageurs et plantes par m² ; à la récolte, notez l’humidité et les pertes. L’avoine est dans la liste des cultures.
 »@today Date d’essai|« Date d’essai » fait vivre les exemples le jour de votre choix.
 »@info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».

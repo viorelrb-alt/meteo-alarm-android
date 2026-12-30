@@ -460,6 +460,31 @@ public class HelpShotTest {
 		all(top, android.widget.ScrollView.class, l);
 		for (android.widget.ScrollView v : l) v.scrollTo(0, 1000000);
 		settle(4);
+		fabCheck();
+	}
+
+	/** v3.030.06: at the end of the page the (?) must not touch the last thing (a text or a button) under it. */
+	private void fabCheck() throws Exception {
+		if (!(a instanceof FarmActivity)) return;
+		List<HelpButton> hb = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, hb);
+		for (HelpButton f : hb) {
+			if (!f.isShown() || f.getParent() instanceof android.widget.LinearLayout) continue;
+			int[] fp = new int[2];
+			f.getLocationInWindow(fp);
+			android.graphics.Rect fr = new android.graphics.Rect(fp[0], fp[1], fp[0] + f.getWidth(), fp[1] + f.getHeight());
+			List<TextView> tv = new ArrayList<TextView>();
+			all(top, TextView.class, tv);
+			for (TextView t : tv) {
+				if (!t.isShown() || t.getText().length() == 0 || t.getWidth() == 0) continue;
+				int[] tp = new int[2];
+				t.getLocationInWindow(tp);
+				android.graphics.Rect r = new android.graphics.Rect(tp[0] + t.getTotalPaddingLeft(), tp[1] + t.getTotalPaddingTop(), tp[0] + t.getWidth() - t.getTotalPaddingRight(), tp[1] + t.getHeight() - t.getTotalPaddingBottom());
+				android.graphics.Rect vis = new android.graphics.Rect();
+				if (!t.getGlobalVisibleRect(vis)) continue;
+				if (android.graphics.Rect.intersects(fr, r) && android.graphics.Rect.intersects(fr, vis)) System.out.println("DBG FAB " + a.getClass().getSimpleName() + " (?) " + fr + " touches \"" + t.getText().toString().replace('\n', ' ') + "\" " + r);
+			}
+		}
 	}
 
 	private Tour tour() throws Exception {

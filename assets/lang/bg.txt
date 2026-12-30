@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Можете д
 Touch a parcel to open it.	Докосни парцел, за да го отвориш.
 Choose "Note a work" to add a work.	Изберете „Запиши работа“, за да добавите работа.
 The button with the robot's face beside (?) calls the guide with a short tip.	Бутонът с лицето на робота до (?) извиква ръководството с кратък съвет.
+Yield	Добив
+{1} t/ha more in {2}	с {1} т/ха повече през {2}
+{1} t/ha less in {2}	с {1} т/ха по-малко през {2}
+the same yield in both seasons	същият добив в двата сезона
+Comparison	Сравнение
+Growing degrees (GDD)	Сума на ефективните температури (GDD)
+later season: 	по-късен сезон: 
+earlier season: 	по-ранен сезон: 
+none	няма
+, in both seasons	, в двата сезона
+The folder of the copies cannot be reached any more.	Папката с копията вече не е достъпна.
+Choose the folder	Избери папката
+Choose the folder of your copies, once: Import will show all of them.	Изберете веднъж папката с вашите копия: Импортът ще ги покаже всички.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Експортиране в Google Drive“ отваря направо приложението Drive. При първото „Запазване на копие“ приложението веднъж пита за папката; след това „Импортиране от копие“ показва всички копия в нея, най-новите първи.
+Repeats your last irrigation with one tap and saves it.	Повтаря последното ти поливане с едно докосване и го записва.
+The day you watered. It is today unless you change it.	Денят, в който си поливал. Днес е, ако не го смениш.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Колко си дал, в mm или m³. 1 mm на хектар са 10 m³ вода. За m³ приложението има нужда от площта на парцела.
+How you watered, for example “drip, 6 hours”.	Как си поливал, например „капково, 6 часа“.
+The day you measured.	Денят, в който си измерил.
+What your own rain gauge showed, in mm.	Какво е показал твоят дъждомер, в mm.
+The percent read with your own device.	Процентът, отчетен с твоя уред.
+The low and the high of the day, in °C.	Минималната и максималната за деня, в °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Докосни какво си забелязал: слана, градушка, заледяване или стояща вода.
+The estimate for today	Оценката за днес
+The rain and the low the app estimated for that day, to compare with what you measured.	Дъждът и минималната, които приложението е оценило за този ден, за сравнение с твоите измервания.
+When you sprayed. It is now unless you change it.	Кога си пръскал. Сега е, ако не го смениш.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Името на бутилката или чувала. Използваните преди продукти се показват под „Използвани:“ и ги избираш с докосване.
+It is on the label. It helps keep the record of treatments.	Има я на етикета. Помага за воденето на регистъра на третиранията.
+Fungicide, insecticide, herbicide or foliar.	Фунгицид, инсектицид, хербицид или листен.
+Write the amount and pick the unit: l/ha or kg/ha.	Напиши количеството и избери единицата: l/ha или kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Дните, които трябва да минат между пръскането и жътвата, от 0 до 365. Приложението го помни и те предупреждава.
+The weather	Времето
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Казва дали е било подходящо време за пръскане: вятърът и дали е валяло през последните 12 часа.
+The day of the note.	Денят на бележката.
+What you write	Какво пишеш
+Anything you saw or did that fits no other form.	Всичко, което си видял или направил и не пасва на друг формуляр.
+Estimated phase	Оценена фаза
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Приложението оценява фазата по дните от сеитбата. Тук виждаш какво мисли.
+Another phase?	Друга фаза?
+If you see something else in the field, pick the phase you saw.	Ако видиш нещо друго на полето, избери фазата, която си видял.
+The day you saw it.	Денят, в който си го видял.
+The day you harvested.	Денят, в който си жънал.
+Yield (optional)	Добив (по желание)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	В t/ha или общо, както го напишеш. Влиза в сравнението на сезоните.
+Moisture and losses	Влажност и загуби
+The grain moisture in % and the losses in kg/ha. Both optional.	Влажността на зърното в % и загубите в kg/ha. И двете по желание.
+For example “crop lodged at the edge”.	Например „културата е полегнала по края“.
+The day you lost the crop.	Денят, в който си загубил културата.
+The reason	Причината
+Pick it from the list. It is required.	Избери я от списъка. Задължителна е.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Всичко“ или „Част“. За част пишеш процента (1–100) и площта.
+A few words about what happened.	Няколко думи за случилото се.
+Change the day of the record.	Смени деня на записа.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Слага записа в „Изтрити“ в историята, откъдето с докосване се връща.
+Opens the list of the parcel's seasons and lets you compare two of them.	Отваря списъка със сезоните на парцела и ти позволява да сравниш два от тях.
+The records	Записите
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Цялата работа по парцела, най-новите първи. Докосване върху запис променя датата или стойностите му, или го изтрива.
+Nothing yet	Още нищо
+Irrigations, treatments and notes appear here after you write them.	Поливанията, третиранията и бележките се появяват тук, след като ги запишеш.
+Deleted	Изтрити
+What you deleted is kept here for a while. A tap brings a record back.	Каквото си изтрил, се пази тук известно време. Докосване връща запис.
+Pick two seasons	Избери два сезона
+Tap two seasons to tick them, then press Compare.	Докосни два сезона, за да ги отбележиш, после натисни Сравни.
+One box, one season	Една кутия, един сезон
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Културата и сортът, добивът, сеитбата и жътвата с броя дни, третиранията, поливането, дъждът и градусите растеж (GDD).
+It turns on when exactly two seasons are ticked.	Включва се, когато са отбелязани точно два сезона.
+The second harvest	Втората жътва
+The comparison appears after the second harvest.	Сравнението се появява след втората жътва.
+The two seasons	Двата сезона
+The two seasons face to face, each with its period and its number of days.	Двата сезона един срещу друг, всеки със своя период и брой дни.
+The change between the seasons. Green is more, red is less.	Промяната между сезоните. Зелено е повече, червено е по-малко.
+One bar for each season. The longest bar is the rainier season.	По една лента за всеки сезон. Най-дългата лента е по-дъждовният сезон.
+How warm the season was for the plant. Same kind of bars.	Колко топъл е бил сезонът за растението. Същите ленти.
+The water you gave. If it is the same in both seasons, one line says so.	Водата, която си дал. Ако е еднаква в двата сезона, един ред го казва.
+How many treatments in each season. The same count shows in one line.	Колко третирания във всеки сезон. Същият брой се показва в един ред.
+The length of each season, from sowing to harvest.	Продължителността на всеки сезон, от сеитбата до жътвата.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Обобщението, следващите 72 часа и дните, в Изтегляния. PDF-ът съдържа и регистъра на третиранията.
+The same data as a table you can open in Excel.	Същите данни като таблица, която можеш да отвориш в Excel.
+All the data of the parcel in one archive, as tables for Excel.	Всички данни на парцела в един архив, като таблици за Excel.
+The parcel	Парцелът
+Pick the parcel you are writing about.	Избери парцела, за който пишеш.
+What you note	Какво отбелязваш
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Седем вида: пръскане, сеитба, жътва, поливане, измерване, наблюдение, бележка. Докосване отваря точния формуляр.
+The product	Продуктът
+Pick one of the products you used before. The first one is written in the full form.	Избери един от продуктите, които си използвал преди. Първият се пише в пълния формуляр.
+The dose	Дозата
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Нужна е за записа: напиши количеството и единицата. „Както миналия път“ я попълва. Пръска се сега, по целия парцел.
+Another product	Друг продукт
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Отваря пълния формуляр: продукт, активно вещество, вид, дата и карантинен срок преди жътва.
+The crop	Културата
+What you sow. The area and the day (today) are already filled in.	Какво сееш. Площта и денят (днес) вече са попълнени.
+Add details	Добави подробности
+Density and rows, and the fertiliser, only if you want to write them.	Гъстота и редове, и тор, само ако искаш да ги напишеш.
+Density and row	Гъстота и ред
+The density and the distance between rows, in cm.	Гъстотата и разстоянието между редовете, в cm.
+What you put and how many kg per hectare.	Какво си внесъл и колко kg на хектар.
+Opens the full form if it is another crop or another day.	Отваря пълния формуляр, ако е друга култура или друг ден.
+What you saw	Какво си видял
+Weeds, diseases, pests or plants per m².	Плевели, болести, вредители или растения на m².
+Which one and how much	Кое и колко
+The name, if you know it, and a level: little, some or much.	Името, ако го знаеш, и степен: малко, средно или много.
+Counting plants	Броене на растения
+When you counted, and the number of plants per m² (required).	Кога си броил и броят растения на m² (задължително).
+A few words, if you want.	Няколко думи, ако искаш.
+The last copy	Последното копие
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Колко парцела имаш и кога е направено последното копие. „Още няма копие“ значи, че не си правил.
+All the parcels or only some of them.	Всички парцели или само някои.
+A copy on this phone. The next time the window opens where you saved it.	Копие на този телефон. Следващия път прозорецът се отваря там, където си записал.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Отваря приложението Google Drive: избери или създай папката, после докосни Запази.
+Sends the copy to someone, by the apps of your phone.	Изпраща копието на някого, през приложенията на телефона ти.
+Automatic copy	Автоматично копие
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Изключено, на 14 дни, месечно или на 2 месеца. Приложението пази последните 4 в себе си; губят се, ако премахнеш приложението. Пробните парцели не са в тях.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Връща копие. Ти избираш: Добави запазва каквото имаш, Замени го прави като в копието.
+Towns and settings	Населени места и настройки
+The other export: your towns, favourites and settings too.	Другият износ: и твоите населени места, любими и настройки.
+Choose the parcels	Избери парцелите
+Tick what goes into the copy.	Отбележи какво влиза в копието.
+Your choice shows on the “Data selection” button.	Изборът ти се вижда на бутона „Избор на данни“.
+The ones the app made by itself.	Тези, които приложението е направило само.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Тези, които си записал, в избраната папка, с датата. Докосни едно, за да го внесеш.
+“Choose a file” opens where you saved the last copy.	„Избери файл“ се отваря там, където си записал последното копие.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Наклонът и ниските места, от релефа на района; работи без интернет. Отваря прозореца Терен.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Видът, механичният състав и дълбочината: пишеш ги ти (почвената карта не е в приложението).
+Whether water stands on the parcel and whether you irrigate.	Дали водата застоява на парцела и дали поливаш.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Хумус, фосфор и калий, само каквото казва анализът ти. Нищо не е задължително.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha за културата на парцела. Помага да се оцени жътвата.
+Crops of past years	Култури от минали години
+The year, the crop and the yield; “Add a year” puts one more.	Годината, културата и добивът; „Добави година“ добавя още една.
+What it shows	Какво показва
+The area of the lower place and the note that water may stand there, estimated from the relief.	Площта на ниското място и бележката, че там може да застоява вода, оценена по релефа.
+Stands here / does not	Застоява тук / не
+You say it. It is saved in the parcel data.	Ти го казваш. Записва се в данните на парцела.
+The trial day	Пробният ден
+The day the example parcels “live” in. Tap to change it.	Денят, в който „живеят“ примерните парцели. Докосни, за да го смениш.
+Ready-made days	Готови дни
+Autumn sowing, spring or harvest: the next such day.	Есенна сеитба, пролет или жътва: следващият такъв ден.
+What is written	Какво се записва
+Only what Fermier 3.0 does with the examples.	Само каквото Fermier 3.0 прави с примерите.
+Saves the log on the phone, to send and read.	Записва дневника на телефона, за да го изпратиш и прочетеш.
+Empties the trial log.	Изпразва пробния дневник.
+Towns and parcels	Населени места и парцели
+Your towns and favourites, the lists of towns and the parcels with their copies.	Твоите населени места и любими, списъците с населени места и парцелите с копията им.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Известията, режимът на обновяване, джаджите и другото, което приложението прави само.
+Temperature unit, the clock, the language, the theme and the icons.	Мерната единица за температура, часовникът, езикът, темата и иконите.
+Shows while the examples are on: the example parcels and the trial day.	Показва се, докато примерите са включени: примерните парцели и пробният ден.
+Hidden mode	Скрит режим
+Settings for tests, kept apart.	Настройки за тестове, отделени.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Режим фермер, разрешения, дневникът, обновяването, споделянето на приложението, Помощта и Относно.
+Reads the lists on GitHub at once and tells you what changed.	Прочита веднага списъците в GitHub и ти казва какво се е променило.
+Downloads a country's list before a trip, so you have it without internet.	Изтегля списъка на една държава преди пътуване, за да го имаш без интернет.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Държавите, чиито списъци са на телефона, с размера. Кошчето изтрива списък; твоите населени места остават.
+Automatic download	Автоматично изтегляне
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Превключвателят спира изтеглянето на списъци при пристигане в друга държава. Списък се изтрива след 60 дни без употреба.
+Size and errors	Размер и грешки
+What the app did in the last 30 days, with its size. Errors stay longer.	Какво е правило приложението през последните 30 дни, с размера му. Грешките стоят по-дълго.
+The log	Дневникът
+The lines, newest first. A long tap copies a line.	Редовете, най-новите първи. Дълго докосване копира ред.
+Send and Save	Изпрати и запази
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Изпрати дневника на някого или го запази на телефона. Запази се отваря там, където си запазил последния път.
+The share	Делът
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Частта от парцела, която заема това парче. Празно: изчислява се от линиите.
+The north-south position of the point.	Позицията север–юг на точката.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Позицията изток–запад. Точката се поставя на края на парцела, най-близо до тези координати.
+The number of parts	Броят на частите
+From 2 up to the maximum shown.	От 2 до показания максимум.
+The crop of the part	Културата на частта
+Tap the crop. “None” (for the next crop) leaves the part free.	Докосни културата. „Никоя“ (за следващата култура) оставя частта свободна.
+Update the list	Обнови списъка
+The round arrow downloads the list again. Under it you see when it was last updated.	Кръглата стрелка изтегля списъка отново. Под нея виждаш кога е бил обновен за последно.
+The earthquakes	Земетресенията
+The recent earthquakes: Romania first, then Europe and Turkey.	Скорошните земетресения: първо Румъния, после Европа и Турция.
+What it changes	Какво променя
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Обновяването от приложението изисква разрешение за инсталиране на приложения. Play Protect предупреждава за това.
+Turn it on	Включи го
+Turns the mode on. Cancel leaves the update in the browser.	Включва режима. Отказ оставя обновяването в браузъра.
+The sources	Източниците
+The data, maps, icons, font and methods the app uses, with their licences.	Данните, картите, иконите, шрифтът и методите, които използва приложението, с техните лицензи.
+The deleted parcels	Изтритите парцели
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Остават тук 15 дни, с датата на изтриване. След това изчезват завинаги.
+The irrigation goes into the history and into the water balance.	Поливането влиза в историята и във водния баланс.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Нужна е поне една стойност. Твоите заместват оценката за този ден в статистиките.
+The treatment goes into the history and into the record of treatments.	Третирането влиза в историята и в регистъра на третиранията.
+Without text there is nothing to save.	Без текст няма какво да се запише.
+The phase you saw shows with a blue dot; the next estimates start from it.	Видяната фаза се показва със синя точка; следващите оценки тръгват от нея.
+The crop goes into the parcel's history and the field rests until the next crop.	Културата влиза в историята на парцела и нивата почива до следващата култура.
+The loss goes into the parcel's history.	Загубата влиза в историята на парцела.
+The record keeps its values and takes the new date.	Записът запазва стойностите си и получава новата дата.
+You see “Sprayed: noted in the journal” and can undo it at once.	Виждаш „Напръскано: записано в дневника“ и можеш да го отмениш веднага.
+The sowing goes into the journal.	Сеитбата влиза в дневника.
+The observation goes into the journal.	Наблюдението влиза в дневника.
+Nothing is required: it saves what you wrote.	Нищо не е задължително: записва каквото си написал.
+The examples start as if it were that day.	Примерите започват, като че ли е този ден.
+The share is kept and the page is drawn again.	Делът се запазва и страницата се прерисува.
+The point moves and the lines are drawn again.	Точката се премества и линиите се прерисуват.
+The parcel is split in that many equal parts, which you can move.	Парцелът се разделя на толкова равни части, които можеш да местиш.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ако си ползвал продукта преди, дозата от миналия път е вече попълнена. Иначе пишеш количеството и мерната единица. Задължителна е, за да запазиш. Пръска се сега, по цялата парцела.
+Maximum temperature	Максимална температура
+Minimum temperature	Минимална температура
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Приложението оценява фазата по натрупаната топлина от сеитбата. Тук виждаш какво мисли.
+The high of the day, in °C.	Най-високата стойност на деня, в °C.
+The low of the day, in °C.	Най-ниската стойност на деня, в °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Добивът, умножен по площта на подпарцела. Само се показва, не го пишеш.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Пишеш го в t/ха; общото се изчислява само. Влиза в сравнението на сезоните.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Всичко“ или „Част“. При част пишеш процента загуба (1–100); засегнатата площ се изчислява.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Името от шишето или торбата. Продуктите, използвани преди, са под „Използвани преди:“ и ги избираш с докосване.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Показва дали е било подходящо време за пръскане, по вятъра, ΔT и дъжда през следващите 12 часа.
+The lines, newest first. A long tap selects text, which you can copy.	Редовете, най-новите първи. Дългото докосване избира текст, който можеш да копираш.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Скорошните земетресения: първо последните 7 дни в страната на показаното селище, после последните 48 часа в Европа и Турция.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	До три продукта, използвани преди: докосваш един. Първия път продукта го пишеш в пълната форма.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Показва се само докато тестовият режим (САЩ) е включен. Изключен: приложението се връща към Европа и тази карта изчезва.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Площта на ниското място, наклонът му и накъде се спуска, и бележката, че там може да се задържа вода, изчислени от релефа.
+The name, if you know it, and a level: little, medium or a lot.	Името, ако го знаеш, и степен: малко, средно или много.

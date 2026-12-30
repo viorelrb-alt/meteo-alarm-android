@@ -319,12 +319,7 @@ final class SplitWindow {
 			}
 		}));
 		update();
-		final int y = at;
-		page.scroll.post(new Runnable() {
-			public void run() {
-				page.scroll.scrollTo(0, y);
-			}
-		});
+		UiKit.restoreY(page.scroll, at);
 	}
 
 	private void addSketch() {
@@ -563,6 +558,8 @@ final class SplitWindow {
 				count((int) v);
 			}
 		});
+				Tour.mark((View) n.getTag(), "sp_n");
+		sheet.tour(WinTours.splitParts());
 		sheet.show(c);
 	}
 
@@ -1196,7 +1193,8 @@ final class SplitWindow {
 				choose(p, true, "", -1);
 			}
 		}));
-		c.addView(w, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(w, "pn_crop"), k.lp(-1, -2, 4));
+		sheet.tour(WinTours.splitCrop());
 		sheet.show(c);
 	}
 

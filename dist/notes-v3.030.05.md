@@ -1,0 +1,958 @@
+# Meteo Alarm Android v3.030.05
+
+## Română
+Funcții noi:
+- Jurnal mai complet: Scrii mai mult la semănat și recoltare și notezi ce vezi în câmp (Fermier 3.0).
+Îmbunătățiri:
+- Îmbunătățiri ale interfeței
+- Corecturi și funcționare mai stabilă
+### Detalii
+#### v3.030.05
+* fix
+- Corecturi și funcționare mai stabilă
+#### v3.030.04
+* fix
+- Corecturi și funcționare mai stabilă
+#### v3.030.03
+* fix
+- Corecturi și funcționare mai stabilă
+#### v3.030.02
+* ui
+- Îmbunătățiri ale interfeței
+#### v3.030.01
+* fix
+- Corecturi și funcționare mai stabilă
+#### v3.030
++ Jurnal mai complet: Scrii mai mult la semănat și recoltare și notezi ce vezi în câmp (Fermier 3.0).
+- Fermier 3.0 · jurnalul complet: La semănat poți adăuga densitatea, rândurile și îngrășământul; „Notează” are Observație, pentru buruieni, boli, dăunători și plante pe m²; la recoltare poți scrie umiditatea și pierderile. Ovăzul e în lista de culturi.
+- Data de probă: „Data de probă” le face pe exemple să trăiască într-o zi aleasă de tine.
+#### v3.029.01
+* ui
+- Îmbunătățiri ale interfeței
+#### v3.029
++ Noutăți pe scurt: Vezi întâi ce te ajută; lista completă e la „Detalii”.
+* ui
+- Noutăți pe scurt: Vezi întâi ce te ajută; lista completă e la „Detalii”.
+
+## English
+New features:
+- A fuller journal: Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
+Improvements:
+- Interface improvements
+- Fixes and more stable running
+### Details
+#### v3.030.05
+* fix
+- Fixes and more stable running
+#### v3.030.04
+* fix
+- Fixes and more stable running
+#### v3.030.03
+* fix
+- Fixes and more stable running
+#### v3.030.02
+* ui
+- Interface improvements
+#### v3.030.01
+* fix
+- Fixes and more stable running
+#### v3.030
++ A fuller journal: Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
+- Fermier 3.0 · the full journal: At sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.
+- Trial date: “Trial date” lets the examples live on a day you choose.
+#### v3.029.01
+* ui
+- Interface improvements
+#### v3.029
++ News in short: First what helps you; the full list is under “Details”.
+* ui
+- News in short: First what helps you; the full list is under “Details”.
+
+<details>
+<summary>Other languages</summary>
+
+## Български
+Нови функции:
+- По-пълен дневник: При сеитба и жътва записвате повече и отбелязвате видяното на полето (Fermier 3.0).
+Подобрения:
+- Подобрения в интерфейса
+- Корекции и по-стабилна работа
+### Подробности
+#### v3.030.05
+* fix
+- Корекции и по-стабилна работа
+#### v3.030.04
+* fix
+- Корекции и по-стабилна работа
+#### v3.030.03
+* fix
+- Корекции и по-стабилна работа
+#### v3.030.02
+* ui
+- Подобрения в интерфейса
+#### v3.030.01
+* fix
+- Корекции и по-стабилна работа
+#### v3.030
++ По-пълен дневник: При сеитба и жътва записвате повече и отбелязвате видяното на полето (Fermier 3.0).
+- Fermier 3.0 · пълният дневник: При сеитба може да добавите гъстотата, редовете и торенето; „Бележка“ има Наблюдение за плевели, болести, вредители и растения на м²; при жътва може да запишете влажността и загубите. Овесът е в списъка с култури.
+- Пробна дата: „Пробна дата“ кара примерите да живеят в избран от вас ден.
+#### v3.029.01
+* ui
+- Подобрения в интерфейса
+#### v3.029
++ Новостите накратко: Първо това, което ви помага; пълният списък е в „Подробности“.
+* ui
+- Новостите накратко: Първо това, което ви помага; пълният списък е в „Подробности“.
+
+## Čeština
+Nové funkce:
+- Úplnější deník: Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
+Vylepšení:
+- Vylepšení rozhraní
+- Opravy a stabilnější chod
+### Podrobnosti
+#### v3.030.05
+* fix
+- Opravy a stabilnější chod
+#### v3.030.04
+* fix
+- Opravy a stabilnější chod
+#### v3.030.03
+* fix
+- Opravy a stabilnější chod
+#### v3.030.02
+* ui
+- Vylepšení rozhraní
+#### v3.030.01
+* fix
+- Opravy a stabilnější chod
+#### v3.030
++ Úplnější deník: Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
+- Fermier 3.0 · úplný deník: Při setí můžete přidat hustotu, řádky a hnojivo; „Poznámka“ má Pozorování pro plevele, choroby, škůdce a rostliny na m²; při sklizni můžete zapsat vlhkost a ztráty. Oves je v seznamu plodin.
+- Zkušební datum: „Zkušební datum“ nechá ukázky žít ve dni, který si vyberete.
+#### v3.029.01
+* ui
+- Vylepšení rozhraní
+#### v3.029
++ Novinky stručně: Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
+* ui
+- Novinky stručně: Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
+
+## Dansk
+Nye funktioner:
+- En fyldigere journal: Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
+Forbedringer:
+- Forbedringer af brugerfladen
+- Rettelser og mere stabil drift
+### Detaljer
+#### v3.030.05
+* fix
+- Rettelser og mere stabil drift
+#### v3.030.04
+* fix
+- Rettelser og mere stabil drift
+#### v3.030.03
+* fix
+- Rettelser og mere stabil drift
+#### v3.030.02
+* ui
+- Forbedringer af brugerfladen
+#### v3.030.01
+* fix
+- Rettelser og mere stabil drift
+#### v3.030
++ En fyldigere journal: Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
+- Fermier 3.0 · den fulde journal: Ved såning kan du tilføje plantetæthed, rækker og gødning; “Note” har Observation for ukrudt, sygdomme, skadedyr og planter pr. m²; ved høst kan du skrive vandindhold og tab. Havre er på afgrødelisten.
+- Testdato: “Testdato” lader eksemplerne leve på en dag, du vælger.
+#### v3.029.01
+* ui
+- Forbedringer af brugerfladen
+#### v3.029
++ Nyheder kort fortalt: Først det der hjælper dig; den fulde liste er under „Detaljer“.
+* ui
+- Nyheder kort fortalt: Først det der hjælper dig; den fulde liste er under „Detaljer“.
+
+## Deutsch
+Neue Funktionen:
+- Volleres Journal: Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
+Verbesserungen:
+- Verbesserungen der Oberfläche
+- Korrekturen und stabilerer Betrieb
+### Details
+#### v3.030.05
+* fix
+- Korrekturen und stabilerer Betrieb
+#### v3.030.04
+* fix
+- Korrekturen und stabilerer Betrieb
+#### v3.030.03
+* fix
+- Korrekturen und stabilerer Betrieb
+#### v3.030.02
+* ui
+- Verbesserungen der Oberfläche
+#### v3.030.01
+* fix
+- Korrekturen und stabilerer Betrieb
+#### v3.030
++ Volleres Journal: Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
+- Fermier 3.0 · das volle Journal: Bei der Saat kannst du Saatdichte, Reihen und Dünger ergänzen; „Notiz“ hat Beobachtung für Unkraut, Krankheiten, Schädlinge und Pflanzen pro m²; bei der Ernte kannst du Feuchte und Verluste eintragen. Hafer steht in der Kulturliste.
+- Testdatum: „Testdatum“ lässt die Beispiele an einem Tag deiner Wahl leben.
+#### v3.029.01
+* ui
+- Verbesserungen der Oberfläche
+#### v3.029
++ Neues in Kürze: Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+* ui
+- Neues in Kürze: Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+
+## Ελληνικά
+Νέες λειτουργίες:
+- Πληρέστερο ημερολόγιο: Γράφετε περισσότερα σε σπορά και συγκομιδή και ό,τι βλέπετε στο χωράφι (Fermier 3.0).
+Βελτιώσεις:
+- Βελτιώσεις στο περιβάλλον χρήσης
+- Διορθώσεις και πιο σταθερή λειτουργία
+### Λεπτομέρειες
+#### v3.030.05
+* fix
+- Διορθώσεις και πιο σταθερή λειτουργία
+#### v3.030.04
+* fix
+- Διορθώσεις και πιο σταθερή λειτουργία
+#### v3.030.03
+* fix
+- Διορθώσεις και πιο σταθερή λειτουργία
+#### v3.030.02
+* ui
+- Βελτιώσεις στο περιβάλλον χρήσης
+#### v3.030.01
+* fix
+- Διορθώσεις και πιο σταθερή λειτουργία
+#### v3.030
++ Πληρέστερο ημερολόγιο: Γράφετε περισσότερα σε σπορά και συγκομιδή και ό,τι βλέπετε στο χωράφι (Fermier 3.0).
+- Fermier 3.0 · το πλήρες ημερολόγιο: Στη σπορά προσθέτεις πυκνότητα, γραμμές και λίπασμα· η «Σημείωση» έχει Παρατήρηση για ζιζάνια, ασθένειες, εχθρούς και φυτά ανά m²· στη συγκομιδή γράφεις υγρασία και απώλειες. Η βρώμη είναι στη λίστα καλλιεργειών.
+- Δοκιμαστική ημερομηνία: Η «Δοκιμαστική ημερομηνία» βάζει τα παραδείγματα να ζουν τη μέρα που διαλέγεις.
+#### v3.029.01
+* ui
+- Βελτιώσεις στο περιβάλλον χρήσης
+#### v3.029
++ Τα νέα με λίγα λόγια: Πρώτα ό,τι σας βοηθά· η πλήρης λίστα είναι στις «Λεπτομέρειες».
+* ui
+- Τα νέα με λίγα λόγια: Πρώτα ό,τι σας βοηθά· η πλήρης λίστα είναι στις «Λεπτομέρειες».
+
+## Español
+Funciones nuevas:
+- Un diario más completo: Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
+Mejoras:
+- Mejoras de la interfaz
+- Correcciones y funcionamiento más estable
+### Detalles
+#### v3.030.05
+* fix
+- Correcciones y funcionamiento más estable
+#### v3.030.04
+* fix
+- Correcciones y funcionamiento más estable
+#### v3.030.03
+* fix
+- Correcciones y funcionamiento más estable
+#### v3.030.02
+* ui
+- Mejoras de la interfaz
+#### v3.030.01
+* fix
+- Correcciones y funcionamiento más estable
+#### v3.030
++ Un diario más completo: Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
+- Fermier 3.0 · el diario completo: En la siembra puedes añadir la densidad, las hileras y el abono; «Nota» tiene Observación para malas hierbas, enfermedades, plagas y plantas por m²; en la cosecha puedes anotar la humedad y las pérdidas. La avena está en la lista de cultivos.
+- Fecha de prueba: «Fecha de prueba» hace que los ejemplos vivan el día que elijas.
+#### v3.029.01
+* ui
+- Mejoras de la interfaz
+#### v3.029
++ Novedades en breve: Primero lo que te ayuda; la lista completa está en «Detalles».
+* ui
+- Novedades en breve: Primero lo que te ayuda; la lista completa está en «Detalles».
+
+## Eesti
+Uued funktsioonid:
+- Põhjalikum päevik: Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
+Täiustused:
+- Kasutajaliidese täiustused
+- Parandused ja stabiilsem töö
+### Üksikasjad
+#### v3.030.05
+* fix
+- Parandused ja stabiilsem töö
+#### v3.030.04
+* fix
+- Parandused ja stabiilsem töö
+#### v3.030.03
+* fix
+- Parandused ja stabiilsem töö
+#### v3.030.02
+* ui
+- Kasutajaliidese täiustused
+#### v3.030.01
+* fix
+- Parandused ja stabiilsem töö
+#### v3.030
++ Põhjalikum päevik: Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
+- Fermier 3.0 · täielik päevik: Külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.
+- Proovikuupäev: „Proovikuupäev“ laseb näidistel elada sinu valitud päevas.
+#### v3.029.01
+* ui
+- Kasutajaliidese täiustused
+#### v3.029
++ Uudised lühidalt: Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+* ui
+- Uudised lühidalt: Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+
+## Suomi
+Uudet toiminnot:
+- Kattavampi päiväkirja: Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
+Parannukset:
+- Käyttöliittymän parannuksia
+- Korjauksia ja vakaampi toiminta
+### Tiedot
+#### v3.030.05
+* fix
+- Korjauksia ja vakaampi toiminta
+#### v3.030.04
+* fix
+- Korjauksia ja vakaampi toiminta
+#### v3.030.03
+* fix
+- Korjauksia ja vakaampi toiminta
+#### v3.030.02
+* ui
+- Käyttöliittymän parannuksia
+#### v3.030.01
+* fix
+- Korjauksia ja vakaampi toiminta
+#### v3.030
++ Kattavampi päiväkirja: Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
+- Fermier 3.0 · täysi päiväkirja: Kylvössä voit lisätä tiheyden, rivit ja lannoitteen; ”Muistiinpano” sisältää Havainnon rikkakasveille, taudeille, tuholaisille ja kasveille per m²; korjuussa voit kirjata kosteuden ja hävikin. Kaura on viljelykasvien luettelossa.
+- Koepäivä: ”Koepäivä” antaa esimerkkien elää valitsemaasi päivää.
+#### v3.029.01
+* ui
+- Käyttöliittymän parannuksia
+#### v3.029
++ Uutuudet lyhyesti: Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
+* ui
+- Uutuudet lyhyesti: Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
+
+## Français
+Nouvelles fonctions:
+- Un journal plus complet: Notez plus au semis et à la récolte, et ce que vous voyez au champ (Fermier 3.0).
+Améliorations:
+- Améliorations de l’interface
+- Corrections et fonctionnement plus stable
+### Détails
+#### v3.030.05
+* fix
+- Corrections et fonctionnement plus stable
+#### v3.030.04
+* fix
+- Corrections et fonctionnement plus stable
+#### v3.030.03
+* fix
+- Corrections et fonctionnement plus stable
+#### v3.030.02
+* ui
+- Améliorations de l’interface
+#### v3.030.01
+* fix
+- Corrections et fonctionnement plus stable
+#### v3.030
++ Un journal plus complet: Notez plus au semis et à la récolte, et ce que vous voyez au champ (Fermier 3.0).
+- Fermier 3.0 · le journal complet: Au semis, ajoutez la densité, les rangs et l’engrais ; « Note » propose Observation pour les adventices, maladies, ravageurs et plantes par m² ; à la récolte, notez l’humidité et les pertes. L’avoine est dans la liste des cultures.
+- Date d’essai: « Date d’essai » fait vivre les exemples le jour de votre choix.
+#### v3.029.01
+* ui
+- Améliorations de l’interface
+#### v3.029
++ Les nouveautés en bref: D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+* ui
+- Les nouveautés en bref: D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+
+## Gaeilge
+Gnéithe nua:
+- Dialann níos iomláine: Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
+Feabhsúcháin:
+- Feabhsuithe ar an gcomhéadan
+- Ceartúcháin agus oibriú níos cobhsaí
+### Sonraí
+#### v3.030.05
+* fix
+- Ceartúcháin agus oibriú níos cobhsaí
+#### v3.030.04
+* fix
+- Ceartúcháin agus oibriú níos cobhsaí
+#### v3.030.03
+* fix
+- Ceartúcháin agus oibriú níos cobhsaí
+#### v3.030.02
+* ui
+- Feabhsuithe ar an gcomhéadan
+#### v3.030.01
+* fix
+- Ceartúcháin agus oibriú níos cobhsaí
+#### v3.030
++ Dialann níos iomláine: Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
+- Fermier 3.0 · an dialann iomlán: Agus tú ag cur, cuir an dlús, na sraitheanna agus an leasachán leis; tá Breathnú faoi “Nóta” le haghaidh fiailí, galair, lotnaidí agus plandaí in aghaidh an m²; ag an mbaint, scríobh an taise agus na caillteanais. Tá coirce ar liosta na mbarr.
+- Dáta trialach: Ligeann “Dáta trialach” do na samplaí maireachtáil ar lá a roghnaíonn tú.
+#### v3.029.01
+* ui
+- Feabhsuithe ar an gcomhéadan
+#### v3.029
++ An nuacht go gairid: Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+* ui
+- An nuacht go gairid: Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+
+## Hrvatski
+Nove funkcije:
+- Potpuniji dnevnik: Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
+Poboljšanja:
+- Poboljšanja sučelja
+- Ispravci i stabilniji rad
+### Pojedinosti
+#### v3.030.05
+* fix
+- Ispravci i stabilniji rad
+#### v3.030.04
+* fix
+- Ispravci i stabilniji rad
+#### v3.030.03
+* fix
+- Ispravci i stabilniji rad
+#### v3.030.02
+* ui
+- Poboljšanja sučelja
+#### v3.030.01
+* fix
+- Ispravci i stabilniji rad
+#### v3.030
++ Potpuniji dnevnik: Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
+- Fermier 3.0 · potpuni dnevnik: Pri sjetvi možete dodati gustoću, redove i gnojivo; „Bilješka“ ima Opažanje za korove, bolesti, štetnike i biljke po m²; pri žetvi možete upisati vlagu i gubitke. Zob je na popisu usjeva.
+- Probni datum: „Probni datum“ pušta primjere da žive u danu koji odaberete.
+#### v3.029.01
+* ui
+- Poboljšanja sučelja
+#### v3.029
++ Novosti ukratko: Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+* ui
+- Novosti ukratko: Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+
+## Magyar
+Új funkciók:
+- Teljesebb napló: Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
+Fejlesztések:
+- A felület fejlesztései
+- Javítások és stabilabb működés
+### Részletek
+#### v3.030.05
+* fix
+- Javítások és stabilabb működés
+#### v3.030.04
+* fix
+- Javítások és stabilabb működés
+#### v3.030.03
+* fix
+- Javítások és stabilabb működés
+#### v3.030.02
+* ui
+- A felület fejlesztései
+#### v3.030.01
+* fix
+- Javítások és stabilabb működés
+#### v3.030
++ Teljesebb napló: Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
+- Fermier 3.0 · a teljes napló: Vetéskor megadhatod a tőszámot, a sorokat és a műtrágyát; a „Jegyzet” alatt a Megfigyelés a gyomoké, betegségeké, kártevőké és a m²-enkénti növényeké; aratáskor beírhatod a nedvességet és a veszteséget. A zab szerepel a kultúrák listáján.
+- Próbadátum: A „Próbadátum” a példákat egy választott napon élteti.
+#### v3.029.01
+* ui
+- A felület fejlesztései
+#### v3.029
++ Újdonságok röviden: Először ami segít; a teljes lista a „Részletek” alatt van.
+* ui
+- Újdonságok röviden: Először ami segít; a teljes lista a „Részletek” alatt van.
+
+## Italiano
+Nuove funzioni:
+- Un diario più completo: Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
+Miglioramenti:
+- Miglioramenti dell’interfaccia
+- Correzioni e funzionamento più stabile
+### Dettagli
+#### v3.030.05
+* fix
+- Correzioni e funzionamento più stabile
+#### v3.030.04
+* fix
+- Correzioni e funzionamento più stabile
+#### v3.030.03
+* fix
+- Correzioni e funzionamento più stabile
+#### v3.030.02
+* ui
+- Miglioramenti dell’interfaccia
+#### v3.030.01
+* fix
+- Correzioni e funzionamento più stabile
+#### v3.030
++ Un diario più completo: Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
+- Fermier 3.0 · il diario completo: Alla semina puoi aggiungere densità, file e concime; «Nota» ha Osservazione per infestanti, malattie, parassiti e piante al m²; al raccolto puoi annotare umidità e perdite. L’avena è nell’elenco delle colture.
+- Data di prova: «Data di prova» fa vivere gli esempi nel giorno che scegli.
+#### v3.029.01
+* ui
+- Miglioramenti dell’interfaccia
+#### v3.029
++ Le novità in breve: Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
+* ui
+- Le novità in breve: Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
+
+## Lietuvių
+Naujos funkcijos:
+- Išsamesnis žurnalas: Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
+Patobulinimai:
+- Sąsajos patobulinimai
+- Pataisymai ir stabilesnis veikimas
+### Išsamiau
+#### v3.030.05
+* fix
+- Pataisymai ir stabilesnis veikimas
+#### v3.030.04
+* fix
+- Pataisymai ir stabilesnis veikimas
+#### v3.030.03
+* fix
+- Pataisymai ir stabilesnis veikimas
+#### v3.030.02
+* ui
+- Sąsajos patobulinimai
+#### v3.030.01
+* fix
+- Pataisymai ir stabilesnis veikimas
+#### v3.030
++ Išsamesnis žurnalas: Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
+- Fermier 3.0 · visas žurnalas: Sėjant galima pridėti tankį, eiles ir trąšas; „Pastaba“ turi Stebėjimą piktžolėms, ligoms, kenkėjams ir augalams m²; nuimant derlių galima įrašyti drėgmę ir nuostolius. Avižos yra kultūrų sąraše.
+- Bandomoji data: „Bandomoji data“ leidžia pavyzdžiams gyventi jūsų pasirinktą dieną.
+#### v3.029.01
+* ui
+- Sąsajos patobulinimai
+#### v3.029
++ Naujienos trumpai: Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+* ui
+- Naujienos trumpai: Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+
+## Latviešu
+Jaunas funkcijas:
+- Pilnīgāks žurnāls: Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
+Uzlabojumi:
+- Saskarnes uzlabojumi
+- Labojumi un stabilāka darbība
+### Sīkāk
+#### v3.030.05
+* fix
+- Labojumi un stabilāka darbība
+#### v3.030.04
+* fix
+- Labojumi un stabilāka darbība
+#### v3.030.03
+* fix
+- Labojumi un stabilāka darbība
+#### v3.030.02
+* ui
+- Saskarnes uzlabojumi
+#### v3.030.01
+* fix
+- Labojumi un stabilāka darbība
+#### v3.030
++ Pilnīgāks žurnāls: Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
+- Fermier 3.0 · pilnais žurnāls: Sējot var pievienot biezību, rindas un mēslojumu; „Piezīme” ir Novērojums nezālēm, slimībām, kaitēkļiem un augiem uz m²; ražas novākšanā var pierakstīt mitrumu un zudumus. Auzas ir kultūru sarakstā.
+- Izmēģinājuma datums: „Izmēģinājuma datums” ļauj piemēriem dzīvot jūsu izvēlētā dienā.
+#### v3.029.01
+* ui
+- Saskarnes uzlabojumi
+#### v3.029
++ Jaunumi īsumā: Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
+* ui
+- Jaunumi īsumā: Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
+
+## Malti
+Funzjonijiet ġodda:
+- Djarju aktar sħiħ: Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
+Titjib:
+- Titjib fl-interfaċċja
+- Tiswijiet u tħaddim aktar stabbli
+### Dettalji
+#### v3.030.05
+* fix
+- Tiswijiet u tħaddim aktar stabbli
+#### v3.030.04
+* fix
+- Tiswijiet u tħaddim aktar stabbli
+#### v3.030.03
+* fix
+- Tiswijiet u tħaddim aktar stabbli
+#### v3.030.02
+* ui
+- Titjib fl-interfaċċja
+#### v3.030.01
+* fix
+- Tiswijiet u tħaddim aktar stabbli
+#### v3.030
++ Djarju aktar sħiħ: Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
+- Fermier 3.0 · id-djarju sħiħ: Fiż-żrigħ tista’ żżid id-densità, il-filati u l-fertilizzant; “Nota” għandha Osservazzjoni għal ħaxix ħażin, mard, organiżmi ta’ ħsara u pjanti f’kull m²; fil-ħsad tista’ tikteb l-umdità u t-telf. Il-ħafur jinsab fil-lista tal-uċuħ.
+- Data ta’ prova: “Data ta’ prova” tħalli l-eżempji jgħixu f’jum li tagħżel.
+#### v3.029.01
+* ui
+- Titjib fl-interfaċċja
+#### v3.029
++ L-aħbarijiet fil-qosor: L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+* ui
+- L-aħbarijiet fil-qosor: L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+
+## Nederlands
+Nieuwe functies:
+- Een voller logboek: Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
+Verbeteringen:
+- Verbeteringen aan de interface
+- Fouten hersteld en stabielere werking
+### Details
+#### v3.030.05
+* fix
+- Fouten hersteld en stabielere werking
+#### v3.030.04
+* fix
+- Fouten hersteld en stabielere werking
+#### v3.030.03
+* fix
+- Fouten hersteld en stabielere werking
+#### v3.030.02
+* ui
+- Verbeteringen aan de interface
+#### v3.030.01
+* fix
+- Fouten hersteld en stabielere werking
+#### v3.030
++ Een voller logboek: Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
+- Fermier 3.0 · het volledige logboek: Bij het zaaien voeg je dichtheid, rijen en mest toe; “Notitie” heeft Waarneming voor onkruid, ziekten, plagen en planten per m²; bij de oogst noteer je vocht en verliezen. Haver staat in de gewassenlijst.
+- Testdatum: Met “Testdatum” leven de voorbeelden op een dag naar keuze.
+#### v3.029.01
+* ui
+- Verbeteringen aan de interface
+#### v3.029
++ Nieuws in het kort: Eerst wat je helpt; de volledige lijst staat onder „Details”.
+* ui
+- Nieuws in het kort: Eerst wat je helpt; de volledige lijst staat onder „Details”.
+
+## Polski
+Nowe funkcje:
+- Pełniejszy dziennik: Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
+Ulepszenia:
+- Ulepszenia interfejsu
+- Poprawki i stabilniejsze działanie
+### Szczegóły
+#### v3.030.05
+* fix
+- Poprawki i stabilniejsze działanie
+#### v3.030.04
+* fix
+- Poprawki i stabilniejsze działanie
+#### v3.030.03
+* fix
+- Poprawki i stabilniejsze działanie
+#### v3.030.02
+* ui
+- Ulepszenia interfejsu
+#### v3.030.01
+* fix
+- Poprawki i stabilniejsze działanie
+#### v3.030
++ Pełniejszy dziennik: Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
+- Fermier 3.0 · pełny dziennik: Przy siewie możesz dodać obsadę, rzędy i nawóz; „Notatka” ma Obserwację dla chwastów, chorób, szkodników i roślin na m²; przy zbiorze możesz zapisać wilgotność i straty. Owies jest na liście upraw.
+- Data próbna: „Data próbna” pozwala przykładom żyć w wybranym dniu.
+#### v3.029.01
+* ui
+- Ulepszenia interfejsu
+#### v3.029
++ Nowości w skrócie: Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+* ui
+- Nowości w skrócie: Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+
+## Português
+Novas funções:
+- Um diário mais completo: Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
+Melhorias:
+- Melhorias na interface
+- Correções e funcionamento mais estável
+### Detalhes
+#### v3.030.05
+* fix
+- Correções e funcionamento mais estável
+#### v3.030.04
+* fix
+- Correções e funcionamento mais estável
+#### v3.030.03
+* fix
+- Correções e funcionamento mais estável
+#### v3.030.02
+* ui
+- Melhorias na interface
+#### v3.030.01
+* fix
+- Correções e funcionamento mais estável
+#### v3.030
++ Um diário mais completo: Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
+- Fermier 3.0 · o diário completo: Na sementeira pode juntar a densidade, as linhas e o adubo; «Nota» tem Observação para infestantes, doenças, pragas e plantas por m²; na colheita pode anotar a humidade e as perdas. A aveia está na lista de culturas.
+- Data de teste: «Data de teste» faz os exemplos viver no dia que escolher.
+#### v3.029.01
+* ui
+- Melhorias na interface
+#### v3.029
++ Novidades em resumo: Primeiro o que o ajuda; a lista completa está em «Detalhes».
+* ui
+- Novidades em resumo: Primeiro o que o ajuda; a lista completa está em «Detalhes».
+
+## Русский
+Новые функции:
+- Более полный журнал: Записывайте больше при посеве и уборке и то, что видите в поле (Fermier 3.0).
+Улучшения:
+- Улучшения интерфейса
+- Исправления и более стабильная работа
+### Подробнее
+#### v3.030.05
+* fix
+- Исправления и более стабильная работа
+#### v3.030.04
+* fix
+- Исправления и более стабильная работа
+#### v3.030.03
+* fix
+- Исправления и более стабильная работа
+#### v3.030.02
+* ui
+- Улучшения интерфейса
+#### v3.030.01
+* fix
+- Исправления и более стабильная работа
+#### v3.030
++ Более полный журнал: Записывайте больше при посеве и уборке и то, что видите в поле (Fermier 3.0).
+- Fermier 3.0 · полный журнал: При посеве можно добавить густоту, ряды и удобрение; в «Заметка» есть Наблюдение для сорняков, болезней, вредителей и растений на м²; при уборке можно записать влажность и потери. Овёс есть в списке культур.
+- Пробная дата: «Пробная дата» позволяет примерам жить в выбранный вами день.
+#### v3.029.01
+* ui
+- Улучшения интерфейса
+#### v3.029
++ Новости кратко: Сначала то, что поможет; полный список — в «Подробнее».
+* ui
+- Новости кратко: Сначала то, что поможет; полный список — в «Подробнее».
+
+## Slovenčina
+Nové funkcie:
+- Úplnejší denník: Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
+Vylepšenia:
+- Vylepšenia rozhrania
+- Opravy a stabilnejší chod
+### Podrobnosti
+#### v3.030.05
+* fix
+- Opravy a stabilnejší chod
+#### v3.030.04
+* fix
+- Opravy a stabilnejší chod
+#### v3.030.03
+* fix
+- Opravy a stabilnejší chod
+#### v3.030.02
+* ui
+- Vylepšenia rozhrania
+#### v3.030.01
+* fix
+- Opravy a stabilnejší chod
+#### v3.030
++ Úplnejší denník: Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
+- Fermier 3.0 · úplný denník: Pri sejbe môžete pridať hustotu, riadky a hnojivo; „Poznámka“ má Pozorovanie pre buriny, choroby, škodcov a rastliny na m²; pri zbere môžete zapísať vlhkosť a straty. Ovos je v zozname plodín.
+- Skúšobný dátum: „Skúšobný dátum“ nechá ukážky žiť v dni, ktorý si vyberiete.
+#### v3.029.01
+* ui
+- Vylepšenia rozhrania
+#### v3.029
++ Novinky stručne: Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
+* ui
+- Novinky stručne: Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
+
+## Slovenščina
+Nove funkcije:
+- Popolnejši dnevnik: Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
+Izboljšave:
+- Izboljšave vmesnika
+- Popravki in stabilnejše delovanje
+### Podrobnosti
+#### v3.030.05
+* fix
+- Popravki in stabilnejše delovanje
+#### v3.030.04
+* fix
+- Popravki in stabilnejše delovanje
+#### v3.030.03
+* fix
+- Popravki in stabilnejše delovanje
+#### v3.030.02
+* ui
+- Izboljšave vmesnika
+#### v3.030.01
+* fix
+- Popravki in stabilnejše delovanje
+#### v3.030
++ Popolnejši dnevnik: Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
+- Fermier 3.0 · celoten dnevnik: Pri setvi lahko dodate gostoto, vrste in gnojilo; »Opomba« ima Opažanje za plevel, bolezni, škodljivce in rastline na m²; pri žetvi lahko vpišete vlago in izgube. Oves je na seznamu posevkov.
+- Poskusni datum: »Poskusni datum« pusti vzorcem živeti na dan, ki ga izberete.
+#### v3.029.01
+* ui
+- Izboljšave vmesnika
+#### v3.029
++ Novosti na kratko: Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+* ui
+- Novosti na kratko: Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+
+## Српски
+Нове функције:
+- Потпунији дневник: При сетви и жетви упишите више и забележите шта видите у пољу (Fermier 3.0).
+Побољшања:
+- Побољшања интерфејса
+- Исправке и стабилнији рад
+### Детаљи
+#### v3.030.05
+* fix
+- Исправке и стабилнији рад
+#### v3.030.04
+* fix
+- Исправке и стабилнији рад
+#### v3.030.03
+* fix
+- Исправке и стабилнији рад
+#### v3.030.02
+* ui
+- Побољшања интерфејса
+#### v3.030.01
+* fix
+- Исправке и стабилнији рад
+#### v3.030
++ Потпунији дневник: При сетви и жетви упишите више и забележите шта видите у пољу (Fermier 3.0).
+- Fermier 3.0 · потпуни дневник: При сетви можете додати густину, редове и ђубриво; „Белешка“ има Запажање за корове, болести, штеточине и биљке по m²; при жетви можете уписати влагу и губитке. Овас је на списку усева.
+- Пробни датум: „Пробни датум“ пушта примере да живе у дану који изаберете.
+#### v3.029.01
+* ui
+- Побољшања интерфејса
+#### v3.029
++ Новости укратко: Прво оно што вам помаже; потпуни списак је под „Детаљи“.
+* ui
+- Новости укратко: Прво оно што вам помаже; потпуни списак је под „Детаљи“.
+
+## Svenska
+Nya funktioner:
+- En fylligare journal: Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
+Förbättringar:
+- Förbättringar av gränssnittet
+- Rättningar och stabilare drift
+### Detaljer
+#### v3.030.05
+* fix
+- Rättningar och stabilare drift
+#### v3.030.04
+* fix
+- Rättningar och stabilare drift
+#### v3.030.03
+* fix
+- Rättningar och stabilare drift
+#### v3.030.02
+* ui
+- Förbättringar av gränssnittet
+#### v3.030.01
+* fix
+- Rättningar och stabilare drift
+#### v3.030
++ En fylligare journal: Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
+- Fermier 3.0 · den fullständiga journalen: Vid sådd kan du lägga till täthet, rader och gödsel; ”Anteckning” har Observation för ogräs, sjukdomar, skadedjur och plantor per m²; vid skörd kan du skriva vattenhalt och förluster. Havre finns i grödlistan.
+- Testdatum: ”Testdatum” låter exemplen leva på en dag du väljer.
+#### v3.029.01
+* ui
+- Förbättringar av gränssnittet
+#### v3.029
++ Nyheter i korthet: Först det som hjälper dig; hela listan finns under ”Detaljer”.
+* ui
+- Nyheter i korthet: Först det som hjälper dig; hela listan finns under ”Detaljer”.
+
+## Türkçe
+Yeni özellikler:
+- Daha kapsamlı günlük: Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
+İyileştirmeler:
+- Arayüz iyileştirmeleri
+- Düzeltmeler ve daha kararlı çalışma
+### Ayrıntılar
+#### v3.030.05
+* fix
+- Düzeltmeler ve daha kararlı çalışma
+#### v3.030.04
+* fix
+- Düzeltmeler ve daha kararlı çalışma
+#### v3.030.03
+* fix
+- Düzeltmeler ve daha kararlı çalışma
+#### v3.030.02
+* ui
+- Arayüz iyileştirmeleri
+#### v3.030.01
+* fix
+- Düzeltmeler ve daha kararlı çalışma
+#### v3.030
++ Daha kapsamlı günlük: Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
+- Fermier 3.0 · tam günlük: Ekimde sıklık, sıralar ve gübre ekleyebilirsin; “Not” içinde yabancı ot, hastalık, zararlı ve m² başına bitki için Gözlem var; hasatta nem ve kaybı yazabilirsin. Yulaf ürün listesinde.
+- Deneme tarihi: “Deneme tarihi” örnekleri seçtiğin günde yaşatır.
+#### v3.029.01
+* ui
+- Arayüz iyileştirmeleri
+#### v3.029
++ Kısaca yenilikler: Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+* ui
+- Kısaca yenilikler: Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+
+## Українська
+Нові функції:
+- Повніший журнал: Під час сівби й жнив записуйте більше та те, що бачите в полі (Fermier 3.0).
+Покращення:
+- Покращення інтерфейсу
+- Виправлення та стабільніша робота
+### Докладніше
+#### v3.030.05
+* fix
+- Виправлення та стабільніша робота
+#### v3.030.04
+* fix
+- Виправлення та стабільніша робота
+#### v3.030.03
+* fix
+- Виправлення та стабільніша робота
+#### v3.030.02
+* ui
+- Покращення інтерфейсу
+#### v3.030.01
+* fix
+- Виправлення та стабільніша робота
+#### v3.030
++ Повніший журнал: Під час сівби й жнив записуйте більше та те, що бачите в полі (Fermier 3.0).
+- Fermier 3.0 · повний журнал: Під час сівби можна додати густоту, рядки й добриво; у «Нотатка» є Спостереження для бур'янів, хвороб, шкідників і рослин на м²; під час жнив можна записати вологість і втрати. Овес є у списку культур.
+- Пробна дата: «Пробна дата» дає прикладам жити у вибраний вами день.
+#### v3.029.01
+* ui
+- Покращення інтерфейсу
+#### v3.029
++ Новини коротко: Спершу те, що допоможе; повний список — у «Докладніше».
+* ui
+- Новини коротко: Спершу те, що допоможе; повний список — у «Докладніше».
+
+</details>

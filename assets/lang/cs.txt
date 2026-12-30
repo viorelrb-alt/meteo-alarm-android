@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Průvodce můž
 Touch a parcel to open it.	Klepnutím na parcelu ji otevřete.
 Choose "Note a work" to add a work.	Vyberte „Zapsat práci“ a přidejte práci.
 The button with the robot's face beside (?) calls the guide with a short tip.	Tlačítko s obličejem robota vedle (?) zavolá průvodce s krátkou radou.
+Yield	Výnos
+{1} t/ha more in {2}	o {1} t/ha více v {2}
+{1} t/ha less in {2}	o {1} t/ha méně v {2}
+the same yield in both seasons	stejný výnos v obou sezónách
+Comparison	Porovnání
+Growing degrees (GDD)	Teplotní sumy (GDD)
+later season: 	pozdější sezóna: 
+earlier season: 	dřívější sezóna: 
+none	žádné
+, in both seasons	, v obou sezónách
+The folder of the copies cannot be reached any more.	Složka s kopiemi už není dostupná.
+Choose the folder	Vybrat složku
+Choose the folder of your copies, once: Import will show all of them.	Jednou vyberte složku svých kopií: Import je zobrazí všechny.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Exportovat na Disk Google“ rovnou otevře aplikaci Disk. Při prvním „Uložit kopii“ se aplikace jednou zeptá na složku; potom „Importovat z kopie“ zobrazí všechny kopie v ní, nejnovější první.
+Repeats your last irrigation with one tap and saves it.	Jedním dotykem zopakuje tvé poslední zavlažování a uloží ho.
+The day you watered. It is today unless you change it.	Den, kdy jsi zaléval. Je to dnes, pokud ho nezměníš.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Kolik jsi dal, v mm nebo m³. 1 mm na hektar je 10 m³ vody. Pro m³ aplikace potřebuje plochu pozemku.
+How you watered, for example “drip, 6 hours”.	Jak jsi zaléval, například „kapkově, 6 hodin“.
+The day you measured.	Den, kdy jsi měřil.
+What your own rain gauge showed, in mm.	Co ukázal tvůj vlastní srážkoměr, v mm.
+The percent read with your own device.	Procento odečtené tvým vlastním přístrojem.
+The low and the high of the day, in °C.	Minimum a maximum dne, v °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Dotkni se toho, čeho sis všiml: mráz, kroupy, náledí nebo stojící voda.
+The estimate for today	Odhad na dnes
+The rain and the low the app estimated for that day, to compare with what you measured.	Déšť a minimum, které aplikace odhadla pro ten den, pro porovnání s tím, co jsi naměřil.
+When you sprayed. It is now unless you change it.	Kdy jsi stříkal. Je to teď, pokud to nezměníš.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Název na láhvi nebo pytli. Dříve použité přípravky jsou pod „Použité:“ a vybereš je dotykem.
+It is on the label. It helps keep the record of treatments.	Je na etiketě. Pomáhá vést záznam ošetření.
+Fungicide, insecticide, herbicide or foliar.	Fungicid, insekticid, herbicid nebo listové hnojivo.
+Write the amount and pick the unit: l/ha or kg/ha.	Napiš množství a vyber jednotku: l/ha nebo kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Dny, které musí uplynout mezi postřikem a sklizní, od 0 do 365. Aplikace si je pamatuje a upozorní tě.
+The weather	Počasí
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Říká, zda byla dobrá doba na postřik: vítr a zda pršelo během 12 hodin.
+The day of the note.	Den poznámky.
+What you write	Co píšeš
+Anything you saw or did that fits no other form.	Cokoli, co jsi viděl nebo udělal a nehodí se to do jiného formuláře.
+Estimated phase	Odhadnutá fáze
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Aplikace odhaduje fázi podle dnů od setí. Tady vidíš, co si myslí.
+Another phase?	Jiná fáze?
+If you see something else in the field, pick the phase you saw.	Pokud na poli vidíš něco jiného, vyber fázi, kterou jsi viděl.
+The day you saw it.	Den, kdy jsi to viděl.
+The day you harvested.	Den, kdy jsi sklízel.
+Yield (optional)	Výnos (nepovinné)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	V t/ha nebo celkem, jak to napíšeš. Vstupuje do porovnání sezón.
+Moisture and losses	Vlhkost a ztráty
+The grain moisture in % and the losses in kg/ha. Both optional.	Vlhkost zrna v % a ztráty v kg/ha. Obojí nepovinné.
+For example “crop lodged at the edge”.	Například „porost polehl na okraji“.
+The day you lost the crop.	Den, kdy jsi o plodinu přišel.
+The reason	Důvod
+Pick it from the list. It is required.	Vyber ho ze seznamu. Je povinný.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Vše“ nebo „Část“. U části napíšeš procento (1–100) a plochu.
+A few words about what happened.	Pár slov o tom, co se stalo.
+Change the day of the record.	Změň den záznamu.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Přesune záznam do „Smazaných“ v historii, odkud ho dotyk vrátí.
+Opens the list of the parcel's seasons and lets you compare two of them.	Otevře seznam sezón pozemku a umožní ti porovnat dvě z nich.
+The records	Záznamy
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Všechna práce na pozemku, nejnovější první. Dotyk na záznam změní jeho datum či hodnoty, nebo ho smaže.
+Nothing yet	Zatím nic
+Irrigations, treatments and notes appear here after you write them.	Zavlažování, ošetření a poznámky se zde objeví po zapsání.
+Deleted	Smazané
+What you deleted is kept here for a while. A tap brings a record back.	Co jsi smazal, se tu chvíli uchovává. Dotyk záznam vrátí.
+Pick two seasons	Vyber dvě sezóny
+Tap two seasons to tick them, then press Compare.	Dotkni se dvou sezón, abys je zaškrtl, a pak stiskni Porovnat.
+One box, one season	Jedno pole, jedna sezóna
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Plodina a odrůda, výnos, setí a sklizeň s počtem dnů, ošetření, zavlažování, déšť a stupně růstu (GDD).
+It turns on when exactly two seasons are ticked.	Zapne se, když jsou zaškrtnuté přesně dvě sezóny.
+The second harvest	Druhá sklizeň
+The comparison appears after the second harvest.	Porovnání se objeví po druhé sklizni.
+The two seasons	Dvě sezóny
+The two seasons face to face, each with its period and its number of days.	Dvě sezóny tváří v tvář, každá se svým obdobím a počtem dnů.
+The change between the seasons. Green is more, red is less.	Změna mezi sezónami. Zelená je víc, červená je méně.
+One bar for each season. The longest bar is the rainier season.	Jeden sloupec pro každou sezónu. Nejdelší sloupec je deštivější sezóna.
+How warm the season was for the plant. Same kind of bars.	Jak teplá byla sezóna pro rostlinu. Stejné sloupce.
+The water you gave. If it is the same in both seasons, one line says so.	Voda, kterou jsi dal. Pokud je v obou sezónách stejná, říká to jeden řádek.
+How many treatments in each season. The same count shows in one line.	Kolik ošetření v každé sezóně. Stejný počet se zobrazí v jednom řádku.
+The length of each season, from sowing to harvest.	Délka každé sezóny, od setí po sklizeň.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Shrnutí, příštích 72 hodin a dny, ve Stažených. PDF obsahuje i záznam ošetření.
+The same data as a table you can open in Excel.	Stejná data jako tabulka, kterou otevřeš v Excelu.
+All the data of the parcel in one archive, as tables for Excel.	Všechna data pozemku v jednom archivu, jako tabulky pro Excel.
+The parcel	Pozemek
+Pick the parcel you are writing about.	Vyber pozemek, o kterém píšeš.
+What you note	Co zapisuješ
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Sedm druhů: postřik, setí, sklizeň, zavlažování, měření, pozorování, poznámka. Dotyk otevře správný formulář.
+The product	Přípravek
+Pick one of the products you used before. The first one is written in the full form.	Vyber jeden z přípravků, které jsi dříve použil. První se píše v úplném formuláři.
+The dose	Dávka
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Je potřeba k uložení: napiš množství a jednotku. „Jako minule“ ji vyplní. Stříká se teď, na celém pozemku.
+Another product	Jiný přípravek
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Otevře úplný formulář: přípravek, účinná látka, druh, datum a ochranná lhůta před sklizní.
+The crop	Plodina
+What you sow. The area and the day (today) are already filled in.	Co zaséváš. Plocha a den (dnes) jsou už vyplněné.
+Add details	Přidat podrobnosti
+Density and rows, and the fertiliser, only if you want to write them.	Hustota a řádky a hnojivo, jen pokud je chceš napsat.
+Density and row	Hustota a řádek
+The density and the distance between rows, in cm.	Hustota a vzdálenost mezi řádky, v cm.
+What you put and how many kg per hectare.	Co jsi dal a kolik kg na hektar.
+Opens the full form if it is another crop or another day.	Otevře úplný formulář, pokud jde o jinou plodinu nebo jiný den.
+What you saw	Co jsi viděl
+Weeds, diseases, pests or plants per m².	Plevele, choroby, škůdci nebo rostliny na m².
+Which one and how much	Který a kolik
+The name, if you know it, and a level: little, some or much.	Název, pokud ho znáš, a úroveň: málo, trochu nebo hodně.
+Counting plants	Počítání rostlin
+When you counted, and the number of plants per m² (required).	Kdy jsi počítal a počet rostlin na m² (povinné).
+A few words, if you want.	Pár slov, pokud chceš.
+The last copy	Poslední kopie
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Kolik máš pozemků a kdy byla pořízena poslední kopie. „Zatím žádná kopie“ znamená, že jsi žádnou neudělal.
+All the parcels or only some of them.	Všechny pozemky nebo jen některé.
+A copy on this phone. The next time the window opens where you saved it.	Kopie v tomto telefonu. Příště se okno otevře tam, kam jsi uložil.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Otevře aplikaci Google Drive: vyber nebo vytvoř složku, pak klepni na Uložit.
+Sends the copy to someone, by the apps of your phone.	Pošle kopii někomu, přes aplikace tvého telefonu.
+Automatic copy	Automatická kopie
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Vypnuto, každých 14 dní, měsíčně nebo každé 2 měsíce. Aplikace drží poslední 4 v sobě; ztratí se, když aplikaci odstraníš. Zkušební pozemky v nich nejsou.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Vrátí kopii. Vybíráš ty: Přidat ponechá, co máš, Nahradit to udělá jako v kopii.
+Towns and settings	Obce a nastavení
+The other export: your towns, favourites and settings too.	Druhý export: i tvé obce, oblíbené a nastavení.
+Choose the parcels	Vyber pozemky
+Tick what goes into the copy.	Zaškrtni, co půjde do kopie.
+Your choice shows on the “Data selection” button.	Tvůj výběr je vidět na tlačítku „Výběr dat“.
+The ones the app made by itself.	Ty, které aplikace udělala sama.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Ty, které jsi uložil, do zvolené složky, s datem. Klepni na jednu a naimportuješ ji.
+“Choose a file” opens where you saved the last copy.	„Vybrat soubor“ se otevře tam, kam jsi uložil poslední kopii.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Sklon a nižší místa, z reliéfu oblasti; funguje bez internetu. Otevře okno Terén.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Typ, struktura a hloubka: píšeš je ty (půdní mapa v aplikaci není).
+Whether water stands on the parcel and whether you irrigate.	Zda na pozemku stojí voda a zda zavlažuješ.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, fosfor a draslík, jen to, co říká tvůj rozbor. Nic není povinné.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha pro plodinu na pozemku. Pomáhá odhadnout sklizeň.
+Crops of past years	Plodiny minulých let
+The year, the crop and the yield; “Add a year” puts one more.	Rok, plodina a výnos; „Přidat rok“ přidá další.
+What it shows	Co ukazuje
+The area of the lower place and the note that water may stand there, estimated from the relief.	Plochu nižšího místa a poznámku, že tam může stát voda, odhadnutou z reliéfu.
+Stands here / does not	Stojí tu / ne
+You say it. It is saved in the parcel data.	Říkáš to ty. Uloží se do dat pozemku.
+The trial day	Zkušební den
+The day the example parcels “live” in. Tap to change it.	Den, ve kterém „žijí“ ukázkové pozemky. Klepnutím ho změníš.
+Ready-made days	Hotové dny
+Autumn sowing, spring or harvest: the next such day.	Podzimní setí, jaro nebo sklizeň: nejbližší takový den.
+What is written	Co se zapisuje
+Only what Fermier 3.0 does with the examples.	Jen to, co Fermier 3.0 dělá s ukázkami.
+Saves the log on the phone, to send and read.	Uloží deník do telefonu, k odeslání a čtení.
+Empties the trial log.	Vyprázdní zkušební deník.
+Towns and parcels	Obce a pozemky
+Your towns and favourites, the lists of towns and the parcels with their copies.	Tvé obce a oblíbené, seznamy obcí a pozemky s jejich kopiemi.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Oznámení, režim aktualizace, widgety a další věci, které aplikace dělá sama.
+Temperature unit, the clock, the language, the theme and the icons.	Jednotka teploty, hodiny, jazyk, motiv a ikony.
+Shows while the examples are on: the example parcels and the trial day.	Zobrazí se, dokud jsou ukázky zapnuté: ukázkové pozemky a zkušební den.
+Hidden mode	Skrytý režim
+Settings for tests, kept apart.	Nastavení pro testy, uložená stranou.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Režim zemědělce, oprávnění, deník, aktualizace, sdílení aplikace, Nápověda a O aplikaci.
+Reads the lists on GitHub at once and tells you what changed.	Okamžitě přečte seznamy na GitHubu a řekne ti, co se změnilo.
+Downloads a country's list before a trip, so you have it without internet.	Stáhne seznam země před cestou, abys ho měl bez internetu.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Země, jejichž seznamy jsou v telefonu, s velikostí. Koš smaže seznam; tvé vlastní obce zůstanou.
+Automatic download	Automatické stahování
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Přepínač zastaví stahování seznamů při příjezdu do jiné země. Seznam se smaže po 60 dnech bez použití.
+Size and errors	Velikost a chyby
+What the app did in the last 30 days, with its size. Errors stay longer.	Co aplikace dělala za posledních 30 dní, s její velikostí. Chyby zůstávají déle.
+The log	Deník
+The lines, newest first. A long tap copies a line.	Řádky, nejnovější první. Dlouhý dotyk zkopíruje řádek.
+Send and Save	Odeslat a uložit
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Pošli deník někomu nebo ho ulož do telefonu. Uložit se otevře tam, kam jsi uložil naposledy.
+The share	Podíl
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Část pozemku, kterou tento kus zabírá. Prázdné: spočítá se z čar.
+The north-south position of the point.	Poloha bodu sever–jih.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Poloha východ–západ. Bod se umístí na okraj pozemku, nejblíže těmto souřadnicím.
+The number of parts	Počet částí
+From 2 up to the maximum shown.	Od 2 do zobrazeného maxima.
+The crop of the part	Plodina části
+Tap the crop. “None” (for the next crop) leaves the part free.	Dotkni se plodiny. „Žádná“ (pro příští plodinu) nechá část volnou.
+Update the list	Aktualizovat seznam
+The round arrow downloads the list again. Under it you see when it was last updated.	Kulatá šipka stáhne seznam znovu. Pod ní vidíš, kdy byl naposledy aktualizován.
+The earthquakes	Zemětřesení
+The recent earthquakes: Romania first, then Europe and Turkey.	Poslední zemětřesení: nejdřív Rumunsko, pak Evropa a Turecko.
+What it changes	Co mění
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Aktualizace z aplikace potřebuje oprávnění instalovat aplikace. Play Protect na to upozorňuje.
+Turn it on	Zapnout
+Turns the mode on. Cancel leaves the update in the browser.	Zapne režim. Zrušit nechá aktualizaci v prohlížeči.
+The sources	Zdroje
+The data, maps, icons, font and methods the app uses, with their licences.	Data, mapy, ikony, písmo a metody, které aplikace používá, s jejich licencemi.
+The deleted parcels	Smazané pozemky
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Zůstávají tu 15 dní, s datem smazání. Pak jsou pryč nadobro.
+The irrigation goes into the history and into the water balance.	Zavlažování se zapíše do historie a do vodní bilance.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Je potřeba alespoň jedna hodnota. Tvé nahradí odhad toho dne ve statistikách.
+The treatment goes into the history and into the record of treatments.	Ošetření se zapíše do historie a do záznamu ošetření.
+Without text there is nothing to save.	Bez textu není co uložit.
+The phase you saw shows with a blue dot; the next estimates start from it.	Fáze, kterou jsi viděl, se ukáže s modrou tečkou; další odhady z ní vycházejí.
+The crop goes into the parcel's history and the field rests until the next crop.	Plodina se zapíše do historie pozemku a pole odpočívá do příští plodiny.
+The loss goes into the parcel's history.	Ztráta se zapíše do historie pozemku.
+The record keeps its values and takes the new date.	Záznam si ponechá své hodnoty a dostane nové datum.
+You see “Sprayed: noted in the journal” and can undo it at once.	Uvidíš „Postříkáno: zapsáno v deníku“ a můžeš to hned vrátit.
+The sowing goes into the journal.	Setí se zapíše do deníku.
+The observation goes into the journal.	Pozorování se zapíše do deníku.
+Nothing is required: it saves what you wrote.	Nic není povinné: uloží, co jsi napsal.
+The examples start as if it were that day.	Ukázky začnou, jako by byl ten den.
+The share is kept and the page is drawn again.	Podíl se zachová a stránka se překreslí.
+The point moves and the lines are drawn again.	Bod se posune a čáry se překreslí.
+The parcel is split in that many equal parts, which you can move.	Pozemek se rozdělí na tolik stejných částí, které můžeš posouvat.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Pokud jsi přípravek už použil, dávka z minula je už vyplněná. Jinak napíšeš množství a jednotku. Je povinná k uložení. Stříká se teď, na celý pozemek.
+Maximum temperature	Maximální teplota
+Minimum temperature	Minimální teplota
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Aplikace odhaduje fázi podle tepla nasbíraného od setí. Tady vidíš, co si myslí.
+The high of the day, in °C.	Nejvyšší teplota dne, v °C.
+The low of the day, in °C.	Nejnižší teplota dne, v °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Výnos krát plocha podparcely. Jen se zobrazuje, nepíšeš ho.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Píšeš ho v t/ha; celek se spočítá sám. Vstupuje do porovnání sezón.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Vše“ nebo „Část“. U části napíšeš procento ztráty (1–100); zasažená plocha se spočítá.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Název z lahve nebo pytle. Dříve použité přípravky jsou pod „Dříve použité:“ a vybereš je dotykem.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Říká, zda byl vhodný čas na postřik, podle větru, ΔT a deště v následujících 12 hodinách.
+The lines, newest first. A long tap selects text, which you can copy.	Řádky, nejnovější první. Dlouhý dotyk vybere text, který můžeš zkopírovat.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nedávná zemětřesení: nejdřív posledních 7 dní v zemi zobrazené obce, pak posledních 48 hodin v Evropě a Turecku.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Nejvýš tři dříve použité přípravky: klepneš na jeden. Poprvé přípravek napíšeš v úplném formuláři.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Zobrazí se jen při zapnutém testovacím režimu (USA). Vypnutý: aplikace se vrátí do Evropy a tato karta zmizí.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Plocha nízkého místa, jeho sklon a kam klesá, a poznámka, že tam může stát voda, odhadnuté z reliéfu.
+The name, if you know it, and a level: little, medium or a lot.	Název, pokud ho znáš, a stupeň: málo, středně nebo hodně.

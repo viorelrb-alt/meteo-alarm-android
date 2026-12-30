@@ -1777,8 +1777,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				});
 				w.addView(b);
 			}
-			c.addView(w, k.lp(-1, -2, 10));
+			c.addView(Tour.mark(w, "lj_choice"), k.lp(-1, -2, 10));
 		}
+		sh.tour(WinTours.lowPlace());
 		sh.show(c);
 		Log3.i(this, "TEREN", it.name + ": atinsă avertizarea de pe hartă");
 	}
@@ -4115,7 +4116,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		final FrameLayout scrim = new FrameLayout(this);
 		scrim.setBackgroundColor(0x33000000);
 		scrim.setClickable(true);
-		LinearLayout win = column();
+		final LinearLayout win = column();
 		win.setBackground(Glass.pill(Glass.alpha(page, 0.97f), Glass.edge(dark), px(22), dp));
 		win.setElevation(px(8));
 		win.setPadding(px(18), px(14), px(18), px(16));
@@ -4129,10 +4130,11 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		TextView x = text("✕", 18, true, ink);
 		x.setGravity(Gravity.CENTER);
 		x.setBackground(Glass.pill(Glass.disc(dark), 0, px(18), dp));
-		head.addView(SheetHelp.button(this, dark, Tr.t("Bin", "Coș de gunoi"), SheetHelp.bin()), 1);
+		head.addView(SheetHelp.tourButton(this, dark, Tr.t("Bin", "Coș de gunoi"), SheetHelp.bin(), WinTours.bin()), 1);
 		head.addView(x, new LinearLayout.LayoutParams(px(36), px(36)));
 		win.addView(head);
 		LinearLayout list = column();
+		Tour.mark(list, "bin_list");
 		int line = ro.meteoalarm.android.core.Theme.grid(dark);
 		java.text.SimpleDateFormat df = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.US);
 		for (int k = 0; k < bin.size(); k++) {
@@ -4172,6 +4174,14 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		win.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, Math.min(maxH, list.getMeasuredHeight() + px(4))));
 		int w = Math.min(px(tab ? 460 : 380), getResources().getDisplayMetrics().widthPixels - px(32));
 		scrim.addView(win, new FrameLayout.LayoutParams(w, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+		// v3.030.06: sideways on a phone, while a tour runs the window keeps to the left column
+		final int wide = w;
+		scrim.setTag(new UiKit.Turn() {
+			public void turned() {
+				boolean b = Tour.besideW() > 0;
+				win.setLayoutParams(new FrameLayout.LayoutParams(b ? Math.min(wide, Tour.besideW() - px(8)) : wide, ViewGroup.LayoutParams.WRAP_CONTENT, b ? Gravity.CENTER_VERTICAL | Gravity.LEFT : Gravity.CENTER));
+			}
+		});
 		View.OnClickListener close = new View.OnClickListener() {
 			public void onClick(View v) {
 				root.removeView(scrim);
@@ -5071,11 +5081,14 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			addStatus(body, f, tx, p);
 			root.addView(body, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		}
-		if (!keep.isEmpty()) root.post(new Runnable() {
-			public void run() {
+		// v3.030.05 (Viorel 30.12): the scrolls come back before the first frame (not after it, with post)
+		if (!keep.isEmpty()) root.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				root.getViewTreeObserver().removeOnPreDrawListener(this);
 				List<View> views = new java.util.ArrayList<View>();
 				scrollViews(root, views);
 				for (int k = 0; k < views.size() && k < keep.size(); k++) views.get(k).scrollTo(keep.get(k)[0], keep.get(k)[1]);
+				return true;
 			}
 		});
 		if (d == null || System.currentTimeMillis() - f > FRESH_MS) download(p);
@@ -5324,11 +5337,11 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				Dlg.show(d);
 			}
 		});
-		c.addView(box, k.lp(-1, -2, 10));
+		c.addView(Tour.mark(box, "dp_day"), k.lp(-1, -2, 10));
 		// the next such day of the year (the year before when the next one is too far to have weather)
 		final String[] quick = { "-10-10", "-04-15", "-07-10" };
 		String[] names = { Tr.t("Autumn sowing", "Semănat de toamnă"), Tr.t("Spring", "Primăvară"), Tr.t("Harvest", "Recoltare") };
-		c.addView(k.chipsWrap(names, null, false, new UiKit.Pick() {
+		c.addView(Tour.mark(k.chipsWrap(names, null, false, new UiKit.Pick() {
 			public void pick(int i) {
 				if (i < 0) return;
 				int y = Integer.parseInt(today.substring(0, 4));
@@ -5338,7 +5351,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				day[0] = iso;
 				UiKit.setValue(box, Farm3Page.longDay(iso));
 			}
-		}), k.lp(-1, -2, 10));
+		}), "dp_presets"), k.lp(-1, -2, 10));
 		c.addView(k.text(Tr.t("The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.",
 				"Vremea se ia din aceeași zi a anului trecut. Ce notezi rămâne în exemple. Parcelele tale nu se ating."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
 		Runnable go = new Runnable() {
@@ -5354,6 +5367,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		if (m.widthPixels < k.px(600) && (m.heightPixels < k.px(700) || TextSize.get(this) * getResources().getConfiguration().fontScale > 1))
 			sh.footer = into = k.col();
 		sh.buttons(into, Tr.t("Start", "Pornește"), go);
+		sh.tour(WinTours.trialDay());
 		sh.show(c);
 	}
 
@@ -5398,7 +5412,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		tv.setTypeface(android.graphics.Typeface.MONOSPACE);
 		tv.setTextIsSelectable(true);
 		card.addView(tv);
-		c.addView(card, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(card, "jp_text"), k.lp(-1, -2, 4));
 		c.addView(k.text(Tr.t("Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.", "Aici se scrie doar ce folosește Fermier 3.0. Îl salvezi în telefon și îl atașezi în chat ca să fie citit."), 13, k.dim, false), k.lp(-1, -2, 8));
 		android.widget.TextView save = k.button(Tr.t("Save on the phone", "Salvează în telefon"), true);
 		save.setMinHeight(k.px(44));
@@ -5425,9 +5439,10 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 		});
 		android.view.ViewGroup row = new UiKit.Wrap(this, k.px(8));
-		row.addView(save);
-		row.addView(clear);
+		row.addView(Tour.mark(save, "jp_save"));
+		row.addView(Tour.mark(clear, "jp_delete"));
 		c.addView(row, k.lp(-1, -2, 12));
+		sh.tour(WinTours.trialLog());
 		sh.show(c);
 		Log3.i(this, "JURNAL", "fereastra Jurnal de probă deschisă");
 	}

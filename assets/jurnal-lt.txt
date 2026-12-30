@@ -2,6 +2,8 @@ Dabartinė versija: v.3.031 · 30.12.2026
 Dabartinė versija: v.3.030.03 · 30.12.2026
 » Trumpai, ką atneša ši versija:
 »+ 3.031 @book Ūkininko gidas|Robotas klausia, ką norite daryti.
+Dabartinė versija: v.3.030.06 · 30.12.2026
+»+ 3.030.06 @help Pamoka languose|Palies (?) ir lango dalys po vieną sušvinta su paaiškinimais.
 »+ 3.030 @f3 Išsamesnis žurnalas|Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
 »+ 3.020 @f3 Ūkininkas 3.0|Purškimą, sėją ir derlių pažymėkite keliais palietimais.
 »+ 2.334 @houses Visa Europa ir JAV|Pridėkite vietoves Europoje ir JAV, su žemėlapiais, veikiančiais be interneto.
@@ -10,6 +12,8 @@ Dabartinė versija: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Sklypo reljefas|Matykite, kur gali kauptis vanduo ir koks nuolydis.
 »+ 3.027 @flag Vietovės piktograma|Namus, darbą ar sodybą atpažinsite iš pirmo žvilgsnio.
 »+ 3.029 @info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+»* 3.030.06 Sąsajos patobulinimai
+»* 3.030.05 Pataisymai ir stabilesnis veikimas
 »* 3.030.04 Pataisymai ir stabilesnis veikimas
 »* 3.030.03 Pataisymai ir stabilesnis veikimas
 »* 3.030.02 Sąsajos patobulinimai
@@ -18,6 +22,7 @@ Dabartinė versija: v.3.030.03 · 30.12.2026
 »* 3.029 Sąsajos patobulinimai
 »* 3.028.02 Pataisymai ir stabilesnis veikimas
 »@book Ūkininko gidas|Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
+»@help Pamoka kiekviename lange|(?) lango pavadinime paleidžia apžvalgą: dalys po vieną sušvinta ir matai, ką kiekviena daro. Esant dideliam tekstui žodžiai ant mygtukų nebelaužomi.
 »@f3 Fermier 3.0 · visas žurnalas|Sėjant galima pridėti tankį, eiles ir trąšas; „Pastaba“ turi Stebėjimą piktžolėms, ligoms, kenkėjams ir augalams m²; nuimant derlių galima įrašyti drėgmę ir nuostolius. Avižos yra kultūrų sąraše.
 »@today Bandomoji data|„Bandomoji data“ leidžia pavyzdžiams gyventi jūsų pasirinktą dieną.
 »@info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.

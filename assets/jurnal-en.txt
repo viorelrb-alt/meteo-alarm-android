@@ -1,7 +1,7 @@
 Current version: v.3.031 · 30.12.2026
-Current version: v.3.030.03 · 30.12.2026
 » In short, what this version brings:
 »+ 3.031 @book Guide for the farmer|The robot asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
+»+ 3.030.06 @help Tutorial in windows|Tap (?) and the parts of the window light up one by one, with explanations.
 »+ 3.030 @f3 A fuller journal|Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
 »+ 3.020 @f3 Farmer 3.0|Note spraying, sowing and harvest in a few taps.
 »+ 2.334 @houses All of Europe and the USA|Add towns in Europe and the USA, with maps that work offline.
@@ -10,6 +10,8 @@ Current version: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Parcel relief|See where water can collect and how steep it is.
 »+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
 »+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
+»* 3.030.06 Interface improvements
+»* 3.030.05 Fixes and more stable running
 »* 3.030.04 Fixes and more stable running
 »* 3.030.03 Fixes and more stable running
 »* 3.030.02 Interface improvements
@@ -18,6 +20,7 @@ Current version: v.3.030.03 · 30.12.2026
 »* 3.029 Interface improvements
 »* 3.028.02 Fixes and more stable running
 »@book Guide for the farmer|The robot asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
+»@help A tutorial in every window|The (?) in a window's title starts a tour: the parts light up one by one and you see what each does. At a large text the words on buttons are no longer broken.
 »@f3 Fermier 3.0 · the full journal|At sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.
 »@today Trial date|“Trial date” lets the examples live on a day you choose.
 »@info News in short|First what helps you; the full list is under “Details”.

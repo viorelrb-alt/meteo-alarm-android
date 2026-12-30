@@ -3494,3 +3494,216 @@ You can turn the guide off in Settings › Guide for the farmer.	Is féidir leat
 Touch a parcel to open it.	Tadhaill paiste chun é a oscailt.
 Choose "Note a work" to add a work.	Roghnaigh “Taifead obair” chun obair a chur leis.
 The button with the robot's face beside (?) calls the guide with a short tip.	Glaonn an cnaipe le haghaidh an róbait in aice le (?) ar an treoir le leid ghearr.
+Yield	Táirgeacht
+{1} t/ha more in {2}	{1} t/ha níos mó in {2}
+{1} t/ha less in {2}	{1} t/ha níos lú in {2}
+the same yield in both seasons	an táirgeacht chéanna sa dá shéasúr
+Comparison	Comparáid
+Growing degrees (GDD)	Céimeanna fáis-lae (GDD)
+later season: 	séasúr níos déanaí: 
+earlier season: 	séasúr níos luaithe: 
+none	ceann ar bith
+, in both seasons	, sa dá shéasúr
+The folder of the copies cannot be reached any more.	Ní féidir teacht ar fhillteán na gcóipeanna a thuilleadh.
+Choose the folder	Roghnaigh an fillteán
+Choose the folder of your copies, once: Import will show all of them.	Roghnaigh fillteán do chóipeanna uair amháin: taispeánfaidh an t-iompórtáil iad go léir.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	Osclaíonn “Easpórtáil chuig Google Drive” an aip Drive láithreach. Ag do chéad “Sábháil cóip”, fiafraíonn an aip den fhillteán uair amháin; ina dhiaidh sin liostaíonn “Iompórtáil ó chóip” gach cóip ann, an ceann is nuaí ar dtús.
+Repeats your last irrigation with one tap and saves it.	Déanann sé do dheireadh uisciúcháin a athdhéanamh le teagmháil amháin agus sábhálann sé é.
+The day you watered. It is today unless you change it.	An lá a d’uisciúil tú. Is é inniu é, mura n-athraíonn tú é.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Cé mhéad a thug tú, i mm nó i m³. Is é 10 m³ uisce atá in 1 mm ar heicteár. Do m³ teastaíonn achar an phlota ón aip.
+How you watered, for example “drip, 6 hours”.	Conas a d’uisciúil tú, mar shampla “braon ar bhraon, 6 uair”.
+The day you measured.	An lá a thomhais tú.
+What your own rain gauge showed, in mm.	An rud a thaispeáin do thomhsaire báistí féin, i mm.
+The percent read with your own device.	An chéatadán a léadh le d’fheiste féin.
+The low and the high of the day, in °C.	Íosmhéid agus uasmhéid an lae, i °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Bain leis an rud a thug tú faoi deara: sioc, clocha sneachta, flaithiúlacht nó uisce marbh.
+The estimate for today	Meastachán an lae inniu
+The rain and the low the app estimated for that day, to compare with what you measured.	An bháisteach agus an t-íosmhéid a mheas an aip don lá sin, le comparáid a dhéanamh leis an méid a thomhais tú.
+When you sprayed. It is now unless you change it.	Cathain a spraeáil tú. Anois atá sé, mura n-athraíonn tú é.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	An t-ainm ar an mbuidéal nó ar an mála. Tá táirgí a úsáideadh roimhe seo faoi “Úsáidte:” agus roghnaíonn tú iad le teagmháil.
+It is on the label. It helps keep the record of treatments.	Tá sé ar an lipéad. Cabhraíonn sé le clár na gcóireálacha a choinneáil.
+Fungicide, insecticide, herbicide or foliar.	Fungaicíd, feithidicíd, luibhicíd nó duilleach.
+Write the amount and pick the unit: l/ha or kg/ha.	Scríobh an chainníocht agus roghnaigh an t-aonad: l/ha nó kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	An líon laethanta ar chóir dóibh dul thart idir spraeáil agus bainte, ó 0 go 365. Cuimhníonn an aip air agus tugann sí rabhadh duit.
+The weather	An aimsir
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Insíonn sé an raibh am maith ann le spraeáil: an ghaoth agus ar thit báisteach laistigh de 12 uair.
+The day of the note.	Lá na nóta.
+What you write	Cad a scríobhann tú
+Anything you saw or did that fits no other form.	An rud ar fad a chonaic tú nó a rinne tú nach n-oireann d’fhoirm eile.
+Estimated phase	Céim mheasta
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Measann an aip an chéim de réir na laethanta ó chuir tú. Anseo feiceann tú an rud a cheapann sí.
+Another phase?	Céim eile?
+If you see something else in the field, pick the phase you saw.	Má fheiceann tú rud éigin eile sa pháirc, roghnaigh an chéim a chonaic tú.
+The day you saw it.	An lá a chonaic tú é.
+The day you harvested.	An lá a bhain tú.
+Yield (optional)	Toradh (roghnach)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	I t/ha nó an t-iomlán, mar a scríobhann tú. Téann sé isteach i gcomparáid na séasúr.
+Moisture and losses	Taise agus caillteanais
+The grain moisture in % and the losses in kg/ha. Both optional.	Taise an ghráinne i % agus na caillteanais i kg/ha. Roghnach an dá cheann.
+For example “crop lodged at the edge”.	Mar shampla “thit an barr ar an imeall”.
+The day you lost the crop.	An lá a chaill tú an barr.
+The reason	An chúis
+Pick it from the list. It is required.	Roghnaigh í ón liosta. Tá sí éigeantach.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	“Gach rud” nó “Cuid”. Do chuid, scríobhann tú an chéatadán (1–100) agus an t-achar.
+A few words about what happened.	Cúpla focal faoin méid a tharla.
+Change the day of the record.	Athraigh lá an iontrála.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Cuireann sé an iontráil faoi “Scriosta” sa stair, as a dtugann teagmháil ar ais í.
+Opens the list of the parcel's seasons and lets you compare two of them.	Osclaíonn sé liosta séasúr an phlota agus ligeann duit dhá cheann a chur i gcomparáid.
+The records	Na hiontrálacha
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	An obair ar fad ar an bplota, an ceann is nuaí ar dtús. Athraíonn teagmháil le hiontráil a dáta nó a luachanna, nó scriosann sí é.
+Nothing yet	Faic go fóill
+Irrigations, treatments and notes appear here after you write them.	Taispeánann uisciúcháin, cóireálacha agus nótaí anseo tar éis duit iad a scríobh.
+Deleted	Scriosta
+What you deleted is kept here for a while. A tap brings a record back.	Coinnítear anseo rud a scrios tú ar feadh tamaill. Tugann teagmháil iontráil ar ais.
+Pick two seasons	Roghnaigh dhá shéasúr
+Tap two seasons to tick them, then press Compare.	Bain le dhá shéasúr chun iad a mharcáil, ansin brúigh Cuir i gcomparáid.
+One box, one season	Bosca amháin, séasúr amháin
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	An barr agus an cineál, an toradh, cur agus bainte leis an líon laethanta, cóireálacha, uisciú, báisteach agus céimeanna fáis (GDD).
+It turns on when exactly two seasons are ticked.	Casann sé air nuair atá dhá shéasúr marcáilte go díreach.
+The second harvest	An dara bainte
+The comparison appears after the second harvest.	Taispeánann an chomparáid tar éis an dara bainte.
+The two seasons	An dá shéasúr
+The two seasons face to face, each with its period and its number of days.	An dá shéasúr os comhair a chéile, gach ceann lena thréimhse agus lena líon laethanta.
+The change between the seasons. Green is more, red is less.	An t-athrú idir na séasúir. Is glas níos mó, is dearg níos lú.
+One bar for each season. The longest bar is the rainier season.	Barra amháin do gach séasúr. Is é an barra is faide an séasúr is báistí.
+How warm the season was for the plant. Same kind of bars.	Cé chomh te is a bhí an séasúr don phlanda. An cineál céanna barraí.
+The water you gave. If it is the same in both seasons, one line says so.	An t-uisce a thug tú. Má tá sé mar a chéile sa dá shéasúr, deir líne amháin é.
+How many treatments in each season. The same count shows in one line.	Cé mhéad cóireáil i ngach séasúr. Taispeántar an uimhir chéanna i líne amháin.
+The length of each season, from sowing to harvest.	Fad gach séasúir, ón gcur go dtí an bainte.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	An achoimre, na 72 uair eile agus na laethanta, in Íoslódálacha. Tá clár na gcóireálacha sa PDF freisin.
+The same data as a table you can open in Excel.	An sonraí céanna mar tábla is féidir leat a oscailt in Excel.
+All the data of the parcel in one archive, as tables for Excel.	Sonraí uile an phlota in cartlann amháin, mar táblaí le haghaidh Excel.
+The parcel	An plota
+Pick the parcel you are writing about.	Roghnaigh an plota a bhfuil tú ag scríobh faoi.
+What you note	Cad a thaifeadann tú
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Seacht gcineál: spraeáil, cur, bainte, uisciú, tomhas, breathnú, nóta. Osclaíonn teagmháil an fhoirm cheart.
+The product	An táirge
+Pick one of the products you used before. The first one is written in the full form.	Roghnaigh ceann de na táirgí a d’úsáid tú roimhe seo. Scríobhtar an chéad cheann san fhoirm iomlán.
+The dose	An dáileog
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Tá sí de dhíth le sábháil: scríobh an chainníocht agus an t-aonad. Líonann “Mar a bhí an uair dheireanach” í. Spraeáiltear anois, ar an bplota ar fad.
+Another product	Táirge eile
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Osclaíonn sé an fhoirm iomlán: táirge, comhábhar gníomhach, cineál, dáta agus tréimhse fanachta roimh bhainte.
+The crop	An barr
+What you sow. The area and the day (today) are already filled in.	An rud a chuireann tú. Tá an t-achar agus an lá (inniu) líonta cheana.
+Add details	Cuir sonraí leis
+Density and rows, and the fertiliser, only if you want to write them.	An dlús agus na sraitheanna, agus an todhchaí, mura bhfuil fonn ort iad a scríobh.
+Density and row	Dlús agus sraith
+The density and the distance between rows, in cm.	An dlús agus an fad idir sraitheanna, i cm.
+What you put and how many kg per hectare.	An rud a chuir tú agus cé mhéad kg in aghaidh an heicteár.
+Opens the full form if it is another crop or another day.	Osclaíonn sé an fhoirm iomlán má tá barr eile nó lá eile i gceist.
+What you saw	An rud a chonaic tú
+Weeds, diseases, pests or plants per m².	Fiailí, galair, lotnaidí nó plandaí in aghaidh an m².
+Which one and how much	Cé acu agus cé mhéad
+The name, if you know it, and a level: little, some or much.	An t-ainm, má tá a fhios agat, agus leibhéal: beagán, roinnt nó a lán.
+Counting plants	Plandaí a chomhaireamh
+When you counted, and the number of plants per m² (required).	Cathain a chomhair tú agus líon na bplandaí in aghaidh an m² (éigeantach).
+A few words, if you want.	Cúpla focal, más maith leat.
+The last copy	An chóip dheireanach
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Cé mhéad plota atá agat agus cathain a rinneadh an chóip dheireanach. Ciallaíonn “Níl cóip ann go fóill” nár dhein tú ceann.
+All the parcels or only some of them.	Na plotaí ar fad nó cuid acu amháin.
+A copy on this phone. The next time the window opens where you saved it.	Cóip ar an bhfón seo. An chéad uair eile osclaíonn an fhuinneog san áit ar shábháil tú.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Osclaíonn sé an aip Google Drive: roghnaigh nó cruthaigh an fillteán, ansin tapáil Sábháil.
+Sends the copy to someone, by the apps of your phone.	Seolann sé an chóip chuig duine éigin trí aipeanna do ghutháin.
+Automatic copy	Cóip uathoibríoch
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	As, gach 14 lá, go míosúil nó gach 2 mhí. Coinníonn an aip na 4 dheireanacha ann féin; cailltear iad má bhainfidh tú an aip. Níl na plotaí triail iontu.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Tugann sé cóip ar ais. Roghnaíonn tú: Coinníonn Cuir leis an méid atá agat, déanann Ionadaigh mar atá sa chóip é.
+Towns and settings	Áiteanna agus socruithe
+The other export: your towns, favourites and settings too.	An onnmhairiú eile: do chuid áiteanna, ceanáin agus socruithe freisin.
+Choose the parcels	Roghnaigh na plotaí
+Tick what goes into the copy.	Marcáil cad a théann sa chóip.
+Your choice shows on the “Data selection” button.	Feictear do rogha ar an gcnaipe “Roghnú sonraí”.
+The ones the app made by itself.	Iad a rinne an aip í féin.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Iad a shábháil tú, san fhillteán roghnaithe, leis an dáta. Tapáil ceann chun é a iompórtáil.
+“Choose a file” opens where you saved the last copy.	Osclaíonn “Roghnaigh comhad” san áit ar shábháil tú an chóip dheireanach.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	An fána agus na háiteanna íseal, ó chuas an cheantair; oibríonn sé gan idirlíon. Osclaíonn sé an fhuinneog Tír-raon.
+The type, the texture and the depth: you write them (the soil map is not in the app).	An cineál, an uigeacht agus an doimhneacht: scríobhann tú féin iad (níl léarscáil na ithreach san aip).
+Whether water stands on the parcel and whether you irrigate.	An bhfuil uisce marbh ar an bplota agus an ndéanann tú uisciú.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Múnla, fosfar agus potaisiam, an méid a deir d’anailís amháin. Níl aon rud éigeantach.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha don bharr ar an bplota. Cabhraíonn sé leis an mbainte a mheas.
+Crops of past years	Barra na mblianta roimhe
+The year, the crop and the yield; “Add a year” puts one more.	An bhliain, an barr agus an toradh; cuireann “Cuir bliain leis” ceann eile leis.
+What it shows	Cad a thaispeánann sé
+The area of the lower place and the note that water may stand there, estimated from the relief.	Achar an áit íseal agus an nóta go bhféadfadh uisce seasamh ann, measta ón gcuas.
+Stands here / does not	Seasann anseo / ní sheasann
+You say it. It is saved in the parcel data.	Insíonn tusa. Sábháiltear é i sonraí an phlota.
+The trial day	Lá na trialach
+The day the example parcels “live” in. Tap to change it.	An lá ina “mbíonn cónaí” ar na plotaí samplacha. Tapáil chun é a athrú.
+Ready-made days	Laethanta réidh
+Autumn sowing, spring or harvest: the next such day.	Cur an fhómhair, an t-earrach nó bainte: an chéad lá eile den chineál sin.
+What is written	Cad a scríobhtar
+Only what Fermier 3.0 does with the examples.	An méid a dhéanann Fermier 3.0 leis na samplaí amháin.
+Saves the log on the phone, to send and read.	Sábhálann sé an logleabhar ar an bhfón, le seoladh agus le léamh.
+Empties the trial log.	Folmhaíonn sé an logleabhar trialach.
+Towns and parcels	Áiteanna agus plotaí
+Your towns and favourites, the lists of towns and the parcels with their copies.	Do chuid áiteanna agus ceanáin, liostaí áiteanna agus plotaí lena gcóipeanna.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Na fógraí, an mód nuashonraithe, na giuirléidí agus an chuid eile de na rudaí a dhéanann an aip léi féin.
+Temperature unit, the clock, the language, the theme and the icons.	Aonad na teochta, an clog, an teanga, an téama agus na deilbhíní.
+Shows while the examples are on: the example parcels and the trial day.	Le feiceáil fad atá na samplaí ar siúl: na plotaí samplacha agus lá na trialach.
+Hidden mode	Mód folaithe
+Settings for tests, kept apart.	Socruithe do thrialacha, coinnithe ar leith.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Mód feirmeora, ceadanna, an logleabhar, an nuashonrú, roinnt na haipe, an Chabhair agus Faoi.
+Reads the lists on GitHub at once and tells you what changed.	Léann sé na liostaí ar GitHub láithreach agus insíonn sé duit cad a d’athraigh.
+Downloads a country's list before a trip, so you have it without internet.	Íoslódálann sé liosta tíre roimh thuras, le go mbeadh sé agat gan idirlíon.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Na tíortha a bhfuil a liostaí ar an bhfón, leis an méid. Scriosann an bosca bruscair liosta; fanann d’áiteanna.
+Automatic download	Íoslódáil uathoibríoch
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Stopann an lasc íoslódáil liostaí ar theacht chuig tír eile. Scriostar liosta tar éis 60 lá gan úsáid.
+Size and errors	Méid agus earráidí
+What the app did in the last 30 days, with its size. Errors stay longer.	An méid a rinne an aip le 30 lá anuas, lena méid. Fanann earráidí níos faide.
+The log	An logleabhar
+The lines, newest first. A long tap copies a line.	Na línte, an ceann is nuaí ar dtús. Cóipeálann teagmháil fhada líne.
+Send and Save	Seol agus sábháil
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Seol an logleabhar chuig duine éigin nó sábháil ar an bhfón é. Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.
+The share	An sciar
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	An chuid den phlota a ghlacann an píosa seo. Folamh: ríomhtar ó na línte é.
+The north-south position of the point.	Suíomh an phointe ó thuaidh–ó dheas.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Suíomh soir–siar. Cuirtear an pointe ar imeall an phlota, is gaire do na comhordanáidí seo.
+The number of parts	Líon na gcodanna
+From 2 up to the maximum shown.	Ó 2 go dtí an t-uasmhéid a thaispeántar.
+The crop of the part	Barr na coda
+Tap the crop. “None” (for the next crop) leaves the part free.	Tapáil an barr. Fágann “Gan aon cheann” (don chéad bharr eile) an chuid saor.
+Update the list	Nuashonraigh an liosta
+The round arrow downloads the list again. Under it you see when it was last updated.	Íoslódálann an tsaighead chruinn an liosta arís. Faoina bun feiceann tú cathain a nuashonraíodh é go deireanach.
+The earthquakes	Creathanna talún
+The recent earthquakes: Romania first, then Europe and Turkey.	Na creathanna talún le déanaí: an Rómáin ar dtús, ansin an Eoraip agus an Tuirc.
+What it changes	Cad a athraíonn sé
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Teastaíonn cead aipeanna a shuiteáil don nuashonrú ón aip. Tugann Play Protect rabhadh faoi.
+Turn it on	Cuir ar siúl
+Turns the mode on. Cancel leaves the update in the browser.	Cuireann sé an mód ar siúl. Fágann Cealaigh an nuashonrú sa bhrabhsálaí.
+The sources	Foinsí
+The data, maps, icons, font and methods the app uses, with their licences.	Na sonraí, na léarscáileanna, na deilbhíní, an cló agus na modhanna a úsáideann an aip, lena gceadúnais.
+The deleted parcels	Plotaí scriosta
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Fanann siad anseo 15 lá, le dáta an scriosta. Ansin imíonn siad go deo.
+The irrigation goes into the history and into the water balance.	Téann an t-uisciú sa stair agus sa chothromaíocht uisce.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Teastaíonn luach amháin ar a laghad. Cuireann do chuid féin in ionad mheastachán an lae sin sna staitisticí.
+The treatment goes into the history and into the record of treatments.	Téann an chóireáil sa stair agus i gclár na gcóireálacha.
+Without text there is nothing to save.	Gan téacs níl aon rud le sábháil.
+The phase you saw shows with a blue dot; the next estimates start from it.	Taispeántar an chéim a chonaic tú le ponc gorm; tosaíonn na meastacháin eile uaithi.
+The crop goes into the parcel's history and the field rests until the next crop.	Téann an barr i stair an phlota agus scíth an pháirc go dtí an chéad bharr eile.
+The loss goes into the parcel's history.	Téann an chaillteanas i stair an phlota.
+The record keeps its values and takes the new date.	Coinníonn an iontráil a luachanna agus faigheann sí an dáta nua.
+You see “Sprayed: noted in the journal” and can undo it at once.	Feiceann tú “Spraeáilte: nótáilte sa dialann” agus is féidir leat é a chealú láithreach.
+The sowing goes into the journal.	Téann an cur sa dialann.
+The observation goes into the journal.	Téann an breathnú sa dialann.
+Nothing is required: it saves what you wrote.	Níl aon rud éigeantach: sábhálann sé an méid a scríobh tú.
+The examples start as if it were that day.	Tosaíonn na samplaí amhail is dá mba é an lá sin é.
+The share is kept and the page is drawn again.	Coinnítear an sciar agus tarraingítear an leathanach arís.
+The point moves and the lines are drawn again.	Bogann an pointe agus tarraingítear na línte arís.
+The parcel is split in that many equal parts, which you can move.	Roinntear an plota i gcodanna comhionanna, ar féidir leat a bhogadh.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Má d’úsáid tú an táirge cheana, tá an dáileog ón uair dheireanach líonta isteach cheana. Seachas sin, scríobhann tú an méid agus an t-aonad. Tá sé éigeantach chun sábháil. Spraeáiltear anois é, ar an bpáirc ar fad.
+Maximum temperature	Teocht uasta
+Minimum temperature	Teocht íosta
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Measann an aip an chéim de réir na teasa a bailíodh ó shíolú. Anseo feiceann tú a thuairim.
+The high of the day, in °C.	Uasteocht an lae, i °C.
+The low of the day, in °C.	Íosteocht an lae, i °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	An táirgeacht méadaithe faoi limistéar an fho-phíosa. Ní thaispeántar é ach, ní scríobhann tú é.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Scríobhann tú i t/ha é; áirítear an iomlán é féin. Téann sé isteach i gcomparáid na séasúr.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Uile” nó “Cuid”. I gcás cuid, scríobhann tú an céatadán caillte (1–100); áirítear an limistéar a cuireadh i gcrích.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	An t-ainm ón mbuidéal nó ón mála. Taispeántar táirgí a úsáideadh roimhe faoi “Úsáidte roimhe:” agus roghnaíonn tú iad le tadhall.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Insíonn sé an raibh sé in am maith le spraeáil, de réir na gaoithe, ΔT agus báisteach na 12 uair an chloig seo chugainn.
+The lines, newest first. A long tap selects text, which you can copy.	Na línte, na cinn is nuaí ar dtús. Roghnaíonn tadhall fada téacs ar féidir leat é a chóipeáil.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Crith talún le déanaí: ar dtús na 7 lá is déanaí i dtír an bhaile a thaispeántar, ansin na 48 uair is déanaí san Eoraip agus sa Tuirc.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Suas le trí tháirge a úsáideadh roimhe: tadhlaíonn tú ceann. An chéad uair, scríobhann tú an táirge sa fhoirm iomlán.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Ní thaispeántar é ach amháin nuair atá an mód tástála (SAM) ar siúl. As: filleann an aip ar an Eoraip agus imíonn an cárta.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Achar an áite íseal, a fhána agus cá dtéann sé síos, agus an nóta go bhféadfadh uisce seasamh ann, measta ón tailte.
+The name, if you know it, and a level: little, medium or a lot.	An t-ainm, má tá sé ar eolas agat, agus leibhéal: beagán, measartha nó go leor.
