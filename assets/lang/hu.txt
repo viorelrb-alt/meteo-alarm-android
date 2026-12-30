@@ -3433,3 +3433,185 @@ The folder of the copies cannot be reached any more.	A másolatok mappája már 
 Choose the folder	Mappa kiválasztása
 Choose the folder of your copies, once: Import will show all of them.	Egyszer válassza ki a másolatai mappáját: az Importálás mindet megmutatja.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	A „Exportálás Google Drive-ra” rögtön megnyitja a Drive alkalmazást. Az első „Másolat mentése” során az alkalmazás egyszer rákérdez a mappára; utána az „Importálás másolatból” felsorolja a benne lévő összes másolatot, a legújabbakkal kezdve.
+Repeats your last irrigation with one tap and saves it.	Egy érintéssel megismétli az utolsó öntözésedet, és elmenti.
+The day you watered. It is today unless you change it.	A nap, amikor öntöztél. Ma van, ha nem módosítod.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Mennyit adtál, mm-ben vagy m³-ben. Hektáronként 1 mm 10 m³ víz. Az m³-hez az alkalmazásnak szüksége van a parcella területére.
+How you watered, for example “drip, 6 hours”.	Hogyan öntöztél, például „csepegtető, 6 óra”.
+The day you measured.	A nap, amikor mértél.
+What your own rain gauge showed, in mm.	Amit a saját csapadékmérőd mutatott, mm-ben.
+The percent read with your own device.	A saját készülékeddel leolvasott százalék.
+The low and the high of the day, in °C.	A nap minimuma és maximuma, °C-ban.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Érintsd meg, amit észleltél: fagy, jégeső, ónos eső vagy pangó víz.
+The estimate for today	A mai becslés
+The rain and the low the app estimated for that day, to compare with what you measured.	Az eső és a minimum, amit az alkalmazás becsült arra a napra, hogy összevethesd a méréseiddel.
+When you sprayed. It is now unless you change it.	Mikor permeteztél. Most van, ha nem módosítod.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	A név a palackon vagy a zsákon. A korábban használt szerek a „Használt:” alatt jelennek meg, egy érintéssel kiválasztod őket.
+It is on the label. It helps keep the record of treatments.	A címkén van. Segít a kezelések nyilvántartásában.
+Fungicide, insecticide, herbicide or foliar.	Gombaölő, rovarölő, gyomirtó vagy lombtrágya.
+Write the amount and pick the unit: l/ha or kg/ha.	Írd be a mennyiséget és válaszd ki az egységet: l/ha vagy kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	A permetezés és a betakarítás között eltelő napok, 0-tól 365-ig. Az alkalmazás megjegyzi, és figyelmeztet.
+The weather	Az időjárás
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Megmondja, jó időpont volt-e a permetezésre: a szél, és hogy esett-e az elmúlt 12 órában.
+The day of the note.	A jegyzet napja.
+What you write	Amit írsz
+Anything you saw or did that fits no other form.	Bármi, amit láttál vagy tettél, és nem fér más űrlapra.
+Estimated phase	Becsült fenofázis
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Az alkalmazás a vetés óta eltelt napokból becsüli a fázist. Itt látod, mit gondol.
+Another phase?	Másik fázis?
+If you see something else in the field, pick the phase you saw.	Ha mást látsz a táblán, válaszd ki a látott fázist.
+The day you saw it.	A nap, amikor láttad.
+The day you harvested.	A nap, amikor betakarítottál.
+Yield (optional)	Termés (nem kötelező)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	t/ha-ban vagy összesen, ahogy beírod. Bekerül a szezonok összehasonlításába.
+Moisture and losses	Nedvesség és veszteségek
+The grain moisture in % and the losses in kg/ha. Both optional.	A szem nedvessége %-ban és a veszteségek kg/ha-ban. Mindkettő nem kötelező.
+For example “crop lodged at the edge”.	Például „a növény megdőlt a szélén”.
+The day you lost the crop.	A nap, amikor elvesztetted a termést.
+The reason	Az ok
+Pick it from the list. It is required.	Válaszd ki a listából. Kötelező.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Az egész” vagy „Egy rész”. Résznél a százalékot (1–100) és a területet írod be.
+A few words about what happened.	Néhány szó arról, mi történt.
+Change the day of the record.	Módosítsd a bejegyzés napját.
+Puts the record in “Deleted” in the history, where a tap brings it back.	A bejegyzést a történet „Törölt” részébe teszi, ahonnan egy érintéssel visszahozható.
+Opens the list of the parcel's seasons and lets you compare two of them.	Megnyitja a parcella szezonjainak listáját, és két szezont összehasonlíthatsz.
+The records	A bejegyzések
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	A parcella minden munkája, legújabbak elöl. A bejegyzésre érintve módosíthatod a dátumát vagy az értékeit, vagy törölheted.
+Nothing yet	Még semmi
+Irrigations, treatments and notes appear here after you write them.	Az öntözések, kezelések és jegyzetek itt jelennek meg, miután beírtad őket.
+Deleted	Törölt
+What you deleted is kept here for a while. A tap brings a record back.	Amit töröltél, egy ideig itt marad. Egy érintés visszahoz egy bejegyzést.
+Pick two seasons	Válassz két szezont
+Tap two seasons to tick them, then press Compare.	Érints meg két szezont a bejelöléshez, aztán nyomd meg az Összehasonlítás gombot.
+One box, one season	Egy doboz, egy szezon
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	A kultúra és a fajta, a termés, a vetés és a betakarítás a napok számával, a kezelések, az öntözés, az eső és a hőösszeg (GDD).
+It turns on when exactly two seasons are ticked.	Akkor kapcsol be, ha pontosan két szezon van bejelölve.
+The second harvest	A második betakarítás
+The comparison appears after the second harvest.	Az összehasonlítás a második betakarítás után jelenik meg.
+The two seasons	A két szezon
+The two seasons face to face, each with its period and its number of days.	A két szezon szemtől szemben, mindegyik az időszakával és a napjainak számával.
+The change between the seasons. Green is more, red is less.	A szezonok közötti változás. A zöld több, a piros kevesebb.
+One bar for each season. The longest bar is the rainier season.	Minden szezonhoz egy sáv. A leghosszabb sáv a csapadékosabb szezon.
+How warm the season was for the plant. Same kind of bars.	Milyen meleg volt a szezon a növénynek. Ugyanolyan sávok.
+The water you gave. If it is the same in both seasons, one line says so.	A víz, amit adtál. Ha mindkét szezonban ugyanannyi, egy sor ezt mondja.
+How many treatments in each season. The same count shows in one line.	Hány kezelés volt az egyes szezonokban. Ugyanaz a szám egy sorban jelenik meg.
+The length of each season, from sowing to harvest.	Az egyes szezonok hossza, a vetéstől a betakarításig.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Az összefoglaló, a következő 72 óra és a napok, a Letöltésekben. A PDF a kezelések nyilvántartását is tartalmazza.
+The same data as a table you can open in Excel.	Ugyanezek az adatok táblázatként, amit megnyithatsz Excelben.
+All the data of the parcel in one archive, as tables for Excel.	A parcella minden adata egy archívumban, Excel-táblázatokként.
+The parcel	A parcella
+Pick the parcel you are writing about.	Válaszd ki a parcellát, amelyről írsz.
+What you note	Amit rögzítesz
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Hét fajta: permetezés, vetés, betakarítás, öntözés, mérés, megfigyelés, jegyzet. Egy érintés megnyitja a megfelelő űrlapot.
+The product	A szer
+Pick one of the products you used before. The first one is written in the full form.	Válassz egyet a korábban használt szerek közül. Az elsőt a teljes űrlapban kell beírni.
+The dose	Az adag
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	A mentéshez kell: írd be a mennyiséget és az egységet. Az „Mint legutóbb” kitölti. Most permetezel, az egész parcellán.
+Another product	Másik szer
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Megnyitja a teljes űrlapot: szer, hatóanyag, típus, dátum és élelmezés-egészségügyi várakozási idő.
+The crop	A kultúra
+What you sow. The area and the day (today) are already filled in.	Amit vetsz. A terület és a nap (ma) már ki van töltve.
+Add details	Részletek hozzáadása
+Density and rows, and the fertiliser, only if you want to write them.	A sűrűség és a sorok, valamint a műtrágya, csak ha be akarod írni.
+Density and row	Sűrűség és sor
+The density and the distance between rows, in cm.	A sűrűség és a sortávolság, cm-ben.
+What you put and how many kg per hectare.	Amit kijuttattál, és hány kg hektáronként.
+Opens the full form if it is another crop or another day.	Megnyitja a teljes űrlapot, ha más kultúra vagy más nap.
+What you saw	Amit láttál
+Weeds, diseases, pests or plants per m².	Gyomok, betegségek, kártevők vagy növények m²-enként.
+Which one and how much	Melyik és mennyi
+The name, if you know it, and a level: little, some or much.	A név, ha tudod, és egy szint: kevés, valamennyi vagy sok.
+Counting plants	Növények számlálása
+When you counted, and the number of plants per m² (required).	Mikor számoltál, és a növények száma m²-enként (kötelező).
+A few words, if you want.	Néhány szó, ha szeretnél.
+The last copy	Az utolsó másolat
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Hány parcellád van, és mikor készült az utolsó másolat. „Még nincs másolat” azt jelenti, hogy nem készítettél.
+All the parcels or only some of them.	Az összes parcella vagy csak néhány.
+A copy on this phone. The next time the window opens where you saved it.	Egy másolat ezen a telefonon. Legközelebb az ablak ott nyílik meg, ahová mentettél.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Megnyitja a Google Drive alkalmazást: válaszd ki vagy hozd létre a mappát, majd érintsd meg a Mentés gombot.
+Sends the copy to someone, by the apps of your phone.	Elküldi a másolatot valakinek, a telefonod alkalmazásain át.
+Automatic copy	Automatikus másolat
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Ki, 14 naponta, havonta vagy 2 havonta. Az alkalmazás az utolsó 4-et magában tartja; elvesznek, ha eltávolítod az alkalmazást. A próbaparcellák nincsenek bennük.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Visszahoz egy másolatot. Te választasz: a Hozzáadás megtartja, amid van, a Csere olyanná teszi, mint a másolatban.
+Towns and settings	Települések és beállítások
+The other export: your towns, favourites and settings too.	A másik exportálás: a településeid, kedvenceid és beállításaid is.
+Choose the parcels	Parcellák kiválasztása
+Tick what goes into the copy.	Jelöld be, mi kerüljön a másolatba.
+Your choice shows on the “Data selection” button.	A választásod az „Adatválasztás” gombon látszik.
+The ones the app made by itself.	Amiket az alkalmazás magától készített.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Amiket elmentettél a választott mappába, dátummal. Érints meg egyet az importáláshoz.
+“Choose a file” opens where you saved the last copy.	A „Fájl kiválasztása” ott nyílik meg, ahová az utolsó másolatot mentetted.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	A lejtés és az alacsonyabb helyek, a terület domborzatából; internet nélkül is működik. Megnyitja a Terep ablakot.
+The type, the texture and the depth: you write them (the soil map is not in the app).	A típus, a szerkezet és a mélység: te írod be (a talajtérkép nincs az alkalmazásban).
+Whether water stands on the parcel and whether you irrigate.	Áll-e víz a parcellán, és öntözöl-e.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humusz, foszfor és kálium, csak amit az elemzésed mond. Semmi sem kötelező.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha a parcellán lévő kultúrára. Segít a termés becslésében.
+Crops of past years	Korábbi évek kultúrái
+The year, the crop and the yield; “Add a year” puts one more.	Az év, a kultúra és a termés; az „Év hozzáadása” még egyet tesz hozzá.
+What it shows	Mit mutat
+The area of the lower place and the note that water may stand there, estimated from the relief.	Az alacsonyabb hely területe és a megjegyzés, hogy ott megállhat a víz, a domborzatból becsülve.
+Stands here / does not	Itt áll / nem áll
+You say it. It is saved in the parcel data.	Te mondod meg. A parcella adataiban mentődik.
+The trial day	A próbanap
+The day the example parcels “live” in. Tap to change it.	A nap, amelyben a példaparcellák „élnek”. Érintsd meg a módosításhoz.
+Ready-made days	Kész napok
+Autumn sowing, spring or harvest: the next such day.	Őszi vetés, tavasz vagy betakarítás: a következő ilyen nap.
+What is written	Mi kerül bele
+Only what Fermier 3.0 does with the examples.	Csak az, amit a Fermier 3.0 a példákkal csinál.
+Saves the log on the phone, to send and read.	Elmenti a naplót a telefonra, hogy elküldhesd és olvashasd.
+Empties the trial log.	Kiüríti a próbanaplót.
+Towns and parcels	Települések és parcellák
+Your towns and favourites, the lists of towns and the parcels with their copies.	A településeid és kedvenceid, a településlisták és a parcellák a másolataikkal.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Az értesítések, a frissítési mód, a widgetek és minden más, amit az alkalmazás magától csinál.
+Temperature unit, the clock, the language, the theme and the icons.	A hőmérsékleti egység, az óra, a nyelv, a téma és az ikonok.
+Shows while the examples are on: the example parcels and the trial day.	Addig látszik, amíg a példák be vannak kapcsolva: a példaparcellák és a próbanap.
+Hidden mode	Rejtett mód
+Settings for tests, kept apart.	A tesztekhez tartozó beállítások, külön tartva.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Gazda mód, engedélyek, a napló, a frissítés, az alkalmazás megosztása, a Súgó és a Névjegy.
+Reads the lists on GitHub at once and tells you what changed.	Azonnal beolvassa a listákat a GitHubról, és megmondja, mi változott.
+Downloads a country's list before a trip, so you have it without internet.	Utazás előtt letölti egy ország listáját, hogy internet nélkül is meglegyen.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Az országok, amelyeknek a listája a telefonon van, mérettel. A kuka töröl egy listát; a saját településeid megmaradnak.
+Automatic download	Automatikus letöltés
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	A kapcsoló leállítja a listák letöltését, amikor másik országba érkezel. A listát 60 nap használat nélkül törli.
+Size and errors	Méret és hibák
+What the app did in the last 30 days, with its size. Errors stay longer.	Amit az alkalmazás az elmúlt 30 napban csinált, a méretével. A hibák tovább megmaradnak.
+The log	A napló
+The lines, newest first. A long tap copies a line.	A sorok, legújabbak elöl. Hosszú érintés kimásol egy sort.
+Send and Save	Küldés és mentés
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Küldd el a naplót valakinek, vagy mentsd a telefonra. A Mentés ott nyílik meg, ahová legutóbb mentettél.
+The share	Az arány
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	A parcella azon része, amelyet ez a darab elfoglal. Üres: a vonalakból számítódik.
+The north-south position of the point.	A pont észak–déli helyzete.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	A kelet–nyugati helyzet. A pontot a parcella szélére teszi, ezekhez a koordinátákhoz legközelebb.
+The number of parts	A részek száma
+From 2 up to the maximum shown.	2-től a megjelenített maximumig.
+The crop of the part	A rész kultúrája
+Tap the crop. “None” (for the next crop) leaves the part free.	Érintsd meg a kultúrát. A „Nincs” (a következő kultúrához) szabadon hagyja a részt.
+Update the list	A lista frissítése
+The round arrow downloads the list again. Under it you see when it was last updated.	A kerek nyíl újra letölti a listát. Alatta látod, mikor frissült utoljára.
+The earthquakes	A földrengések
+The recent earthquakes: Romania first, then Europe and Turkey.	A közelmúlt földrengései: először Románia, aztán Európa és Törökország.
+What it changes	Mit változtat
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Az alkalmazásból való frissítéshez engedély kell alkalmazások telepítésére. A Play Protect figyelmeztet erre.
+Turn it on	Bekapcsolás
+Turns the mode on. Cancel leaves the update in the browser.	Bekapcsolja a módot. A Mégse a böngészőben hagyja a frissítést.
+The sources	A források
+The data, maps, icons, font and methods the app uses, with their licences.	Az alkalmazás által használt adatok, térképek, ikonok, betűtípus és módszerek, a licenceikkel.
+The deleted parcels	A törölt parcellák
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	15 napig maradnak itt, a törlés dátumával. Utána végleg eltűnnek.
+The irrigation goes into the history and into the water balance.	Az öntözés bekerül a történetbe és a vízmérlegbe.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Legalább egy érték kell. A tiéd felváltja az adott nap becslését a statisztikákban.
+The treatment goes into the history and into the record of treatments.	A kezelés bekerül a történetbe és a kezelések nyilvántartásába.
+Without text there is nothing to save.	Szöveg nélkül nincs mit menteni.
+The phase you saw shows with a blue dot; the next estimates start from it.	A látott fázis kék ponttal jelenik meg; a következő becslések ebből indulnak.
+The crop goes into the parcel's history and the field rests until the next crop.	A kultúra bekerül a parcella történetébe, és a tábla pihen a következő kultúráig.
+The loss goes into the parcel's history.	A veszteség bekerül a parcella történetébe.
+The record keeps its values and takes the new date.	A bejegyzés megtartja az értékeit, és megkapja az új dátumot.
+You see “Sprayed: noted in the journal” and can undo it at once.	Látod: „Permetezve: a naplóba jegyezve”, és azonnal visszavonhatod.
+The sowing goes into the journal.	A vetés bekerül a naplóba.
+The observation goes into the journal.	A megfigyelés bekerül a naplóba.
+Nothing is required: it saves what you wrote.	Semmi sem kötelező: azt menti, amit írtál.
+The examples start as if it were that day.	A példák úgy indulnak, mintha az a nap lenne.
+The share is kept and the page is drawn again.	Az arány megmarad, és az oldal újrarajzolódik.
+The point moves and the lines are drawn again.	A pont elmozdul, és a vonalak újrarajzolódnak.
+The parcel is split in that many equal parts, which you can move.	A parcella annyi egyenlő részre oszlik, amelyeket mozgathatsz.
