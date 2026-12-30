@@ -233,6 +233,7 @@ final class Companion {
 				}
 				tourGone = false;
 				tourNoRoom = false;
+				if (!byeRunning) hideBubbleNow(); // a bubble of before does not stay under a new tutorial
 				close(); // the robot's panel does not stay open under a tutorial's card
 				dodgeSoon();
 			}
@@ -240,6 +241,9 @@ final class Companion {
 			public void placed(Tour t) {
 				if (t.activity() != Companion.this.ctx) return;
 				if (guest && visible()) layer.bringToFront(); // above the tutorial's dark
+				// a new step: the bubble of before waits out of sight until the robot has found its place off the new card (dodge)
+				if (saying && !byeRunning) bubble.setVisibility(View.INVISIBLE);
+				dodge(); // at once (the robot does not stay on the new card), and once more when the layout has settled
 				dodgeSoon();
 			}
 
@@ -820,6 +824,15 @@ final class Companion {
 		int x = leftOfRobot ? Math.round(ax) - air - bw : Math.round(ax + aw) + air;
 		List<Obs> obs = obstacles();
 		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
+		// the ring of the step, also the one round the robot itself (the bubble never covers it)
+		if (tourOn()) {
+			RectF rg = Tour.current.ring();
+			if (rg != null) {
+				int[] at = new int[2];
+				layer.getLocationInWindow(at);
+				obs.add(new Obs(Math.round(rg.left) - at[0], Math.round(rg.top) - at[1], Math.round(rg.right) - at[0], Math.round(rg.bottom) - at[1], 5000));
+			}
+		}
 		int cy = Math.round(ay + aw / 2f), top = layer.top(), bot = layer.bottom() - bh;
 		if (bot < top) return false;
 		int best = Integer.MIN_VALUE;
@@ -868,6 +881,14 @@ final class Companion {
 		return true;
 	}
 
+	/** The bubble goes at once, without the fade. */
+	private void hideBubbleNow() {
+		layer.removeCallbacks(bubbleOff);
+		saying = false;
+		bubble.animate().cancel();
+		bubble.setVisibility(View.GONE);
+	}
+
 	void hideBubble() {
 		layer.removeCallbacks(bubbleOff);
 		if (!saying) return;
@@ -891,10 +912,9 @@ final class Companion {
 		boolean animated = System.getProperty("companion.nowave") == null && android.provider.Settings.Global.getFloat(ctx.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) != 0f;
 		long ms = animated ? 3000 : 1800;
 		byeAfter = after;
-		if (!say(Tr.t("See you later!", "Ne revedem mai târziu!"), tourOn(), ms, true)) {
-			byeEnds(after);
-			return;
-		}
+		boolean shown = say(Tr.t("See you later!", "Ne revedem mai târziu!"), tourOn(), ms, true);
+		// no free place for the bubble (a big card and ring): the robot still waves, without the words, then goes
+		if (!shown) book.wave(true);
 		layer.postDelayed(byeEnd, ms + 20);
 	}
 
@@ -1214,8 +1234,11 @@ final class Companion {
 		if (panel.getVisibility() == View.VISIBLE) layer.requestLayout();
 		else if (saying) {
 			// the robot moved (a rotation, the next step): the bubble follows or goes
-			if (!placeBubble(bubble.getText().toString(), bubbleTour)) hideBubble();
-			else layer.requestLayout();
+			if (!placeBubble(bubble.getText().toString(), bubbleTour)) hideBubbleNow();
+			else {
+				bubble.setVisibility(View.VISIBLE);
+				layer.requestLayout();
+			}
 		}
 		greetNow();
 	}
@@ -1269,6 +1292,7 @@ final class Companion {
 
 	/** The book is shown on the farmer's pages when the guide is on. */
 	void sync(boolean pageOk) {
+		if (byeRunning) return; // the goodbye is on its way: it ends by itself
 		boolean show = pageOk && on(ctx);
 		layer.setVisibility(show ? View.VISIBLE : View.GONE);
 		if (!show) applyRoom(0);
@@ -1434,12 +1458,14 @@ final class Companion {
 		t.setClickable(true);
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
-				set(ctx, false);
 				waiting = false;
 				close();
 				applyRoom(0);
+				applyBook(); // the robot comes back at once (a band over the page hid it) to say goodbye
+				dodge();
 				bye(new Runnable() {
 					public void run() {
+						set(ctx, false); // the guide is off only after the goodbye (a page change meanwhile must not take the robot away)
 						layer.setVisibility(View.GONE);
 					}
 				});

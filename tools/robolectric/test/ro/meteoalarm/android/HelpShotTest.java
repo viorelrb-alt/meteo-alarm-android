@@ -147,6 +147,17 @@ public class HelpShotTest {
 
 	private int barB, barL, barR;
 
+	private Object dbgFlag(Object act, String f) {
+		try {
+			Object c = compOf(act);
+			java.lang.reflect.Field fl = c.getClass().getDeclaredField(f);
+			fl.setAccessible(true);
+			return fl.get(c);
+		} catch (Throwable e) {
+			return "?";
+		}
+	}
+
 	/** The robot of the activity: the farmer's own, or the guest of the weather screens. */
 	private Object compOf(Object act) throws Exception {
 		try {
@@ -249,15 +260,24 @@ public class HelpShotTest {
 			} catch (Throwable e) {
 				if (e instanceof AssertionError) throw (AssertionError) e;
 			}
-			// v3.031: touched in a tutorial the robot only goes away (no panel); it is back with the next tutorial
+			// v3.031: touched in a tutorial the robot says goodbye (bubble + wave, 3 s), then goes away; a second touch meanwhile does nothing; no panel
 			if (bk != null && bk.isShown() && System.getProperty("taptest") != null && k == 1) {
-				long t0 = android.os.SystemClock.uptimeMillis();
-				bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0, android.view.MotionEvent.ACTION_DOWN, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
-				bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0 + 30, android.view.MotionEvent.ACTION_UP, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
-				org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper()).idle();
-				boolean panelOpen = (Boolean) call(compOf(a), "isOpen", new Class<?>[0]);
-				tr("TAPTEST " + name + " robotShown=" + bk.isShown() + " panelOpen=" + panelOpen);
-				if (bk.isShown() || panelOpen) fail("step " + k + ": the robot touched in a tutorial must go away without opening its panel");
+				Object cm2 = compOf(a);
+				for (int n = 0; n < 2; n++) {
+					long t0 = android.os.SystemClock.uptimeMillis();
+					bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0, android.view.MotionEvent.ACTION_DOWN, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
+					bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0 + 30, android.view.MotionEvent.ACTION_UP, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
+				}
+				TextView bye = (TextView) get(cm2, "bubble");
+				boolean said = bye.getVisibility() == View.VISIBLE && bye.getText().toString().length() > 0;
+				String saidText = bye.getText().toString();
+				boolean midShown = bk.isShown();
+				ShadowLooper.idleMainLooper(3500, java.util.concurrent.TimeUnit.MILLISECONDS);
+				boolean panelOpen = (Boolean) call(cm2, "isOpen", new Class<?>[0]);
+				tr("TAPTEST " + name + " bubble=\"" + saidText + "\" said=" + said + " robotDuringBye=" + midShown + " robotAfter=" + bk.isShown() + " panelOpen=" + panelOpen);
+				if (!midShown) fail("step " + k + ": touched in a tutorial the robot must stay on screen while it says goodbye");
+				if (!said) tr("TAPNOTE " + name + " no free place for the goodbye bubble: the robot waves without words");
+				if (bk.isShown() || panelOpen) fail("step " + k + ": after the goodbye the robot must go away without opening its panel");
 			}
 			if (RectF.intersects(o, new RectF(r))) fail("step " + k + ": ring " + o + " under the card " + r);
 			if (o.width() < 40 || o.height() < 40) fail("step " + k + ": ring small " + o);
@@ -508,6 +528,7 @@ public class HelpShotTest {
 				continue;
 			}
 			shot("sheet-" + which);
+			Tour.current = null; // a tutorial of the window before (another activity of this run) is not this one's
 			q.performClick();
 			settle(2);
 			if (Tour.current != null) {
@@ -521,7 +542,7 @@ public class HelpShotTest {
 					RectF art2 = new RectF(bp2[0] + pd2, bp2[1] + pd2, bp2[0] + bk2.getWidth() - pd2, bp2[1] + bk2.getHeight() - pd2);
 					for (RectF z : Tour.current.zones()) if (RectF.intersects(art2, z)) hit = true;
 				}
-				tr("SHEETTOUR " + name + " " + which + " step " + Tour.current.step() + " robotShown=" + shown + " onZone=" + hit);
+				tr("SHEETTOUR " + name + " " + which + " step " + Tour.current.step() + " robotShown=" + shown + " onZone=" + hit + (hit ? " zones=" + Tour.current.zones() + " bookXY=" + bk2.getX() + "," + bk2.getY() + " noRoom=" + dbgFlag(a, "tourNoRoom") : ""));
 				if (hit) fail("window " + which + ": the robot is on the card or the ring of its tutorial");
 			}
 			android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
@@ -557,7 +578,7 @@ public class HelpShotTest {
 						RectF art3 = new RectF(bp3[0] + 18, bp3[1] + 18, bp3[0] + bk3.getWidth() - 18, bp3[1] + bk3.getHeight() - 18);
 						for (RectF z : cur.zones()) if (RectF.intersects(art3, z)) hit3 = true;
 					}
-					tr("TERRAINTOUR " + name + " step " + cur.step() + " robotShown=" + shown3 + " onZone=" + hit3);
+					tr("TERRAINTOUR " + name + " step " + cur.step() + " robotShown=" + shown3 + " onZone=" + hit3 + (hit3 ? " zones=" + cur.zones() + " art=" + (bk3 == null ? "" : bk3.getX() + "," + bk3.getY()) + " noRoom=" + dbgFlag(a, "tourNoRoom") + " gone=" + dbgFlag(a, "tourGone") : ""));
 					if (hit3) fail("Terrain tutorial step " + cur.step() + ": the robot is on the card or the ring");
 					if (cur.step() + 1 >= ((List<?>) get(cur, "steps")).size()) break;
 					call(cur, "go", new Class<?>[] { int.class }, cur.step() + 1);
@@ -784,6 +805,39 @@ public class HelpShotTest {
 		if (mode.equals("mstats")) call(a, "openStats", new Class<?>[0]);
 		view.invalidate();
 		settle(6);
+		if (mode.equals("welcome")) {
+			// v3.031: the farmer mode starts: the robot comes, waves, says the good wish and goes away after a few seconds; not with the guide off
+			Companion.set(a, true);
+			call(a, "toggleFarmer", new Class<?>[0]);
+			settle(8);
+			Object g = get(a, "guest");
+			TextView bb = (TextView) get(g, "bubble");
+			View bk = findBook(top);
+			boolean on = bb.getVisibility() == View.VISIBLE && bb.getWidth() > 0 && bk != null && bk.isShown();
+			tr("WELCOME " + name + " shown=" + on + " text=\"" + bb.getText() + "\"");
+			if (!on) fail("welcome: no robot or no bubble when the farmer mode starts");
+			else {
+				int[] bq = new int[2], tq = new int[2];
+				bb.getLocationInWindow(bq);
+				top.getLocationInWindow(tq);
+				RectF br = new RectF(bq[0] - tq[0], bq[1] - tq[1], bq[0] - tq[0] + bb.getWidth(), bq[1] - tq[1] + bb.getHeight());
+				if (br.left < barL || br.top < 0 || br.right > w - barR || br.bottom > h - barB) fail("welcome: the bubble is off the screen " + br);
+				if (!bb.getText().toString().equals(ro.meteoalarm.android.core.Tr.t("Welcome! Good luck with the harvest!", "Bine ai venit! Mult succes cu recolta!"))) fail("welcome: wrong text " + bb.getText());
+				shot("welcome");
+				float cx = bk.getX() + bk.getWidth() / 2f;
+				if (cx > w * 0.35f && cx < w * 0.65f) fail("welcome: the robot is in the middle (" + cx + " of " + w + ")");
+			}
+			ShadowLooper.idleMainLooper(8, java.util.concurrent.TimeUnit.SECONDS);
+			View lay = (View) get(g, "layer");
+			if (lay.getVisibility() == View.VISIBLE) fail("welcome: the robot did not go away after the wish");
+			// with the guide off nothing shows
+			call(a, "toggleFarmer", new Class<?>[0]);
+			Companion.set(a, false);
+			call(a, "toggleFarmer", new Class<?>[0]);
+			settle(8);
+			if (lay.getVisibility() == View.VISIBLE) fail("welcome: the robot came with the guide off");
+			return;
+		}
 		if (mode.equals("meteo") || mode.equals("nav")) {
 			call(a, "startDemo", new Class<?>[] { String.class }, mode.equals("nav") ? "navigation" : "weather");
 			walk();
@@ -904,7 +958,7 @@ public class HelpShotTest {
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;
 				try {
-					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
+					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,welcome,".contains("," + mode + ",")) main(mode);
 					else if (",places,select,search,widget,".contains("," + mode + ",")) other(mode);
 					else farm(mode, land == 1);
 				} catch (Throwable t) {

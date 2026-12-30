@@ -91,6 +91,22 @@ public class CompanionShotTest {
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
 	}
 
+	/** v3.031: the bubble shows TEXT, whole on the screen, off the buttons and the fields, and the text is not smaller than the tutorials' (14.5 sp). */
+	private void bubbleCheck(String where, String text) throws Exception {
+		java.lang.reflect.Field f = Companion.class.getDeclaredField("bubble");
+		f.setAccessible(true);
+		TextView b = (TextView) f.get(comp());
+		check(b.getVisibility() == View.VISIBLE && b.getWidth() > 0, where + ": no bubble");
+		if (b.getVisibility() != View.VISIBLE) return;
+		check(text.equals(b.getText().toString()), where + ": the bubble says \"" + b.getText() + "\"");
+		int[] r = rect(b, layer());
+		int[] lr = { 0, 0, layer().getWidth(), layer().getHeight() };
+		check(r[0] >= lr[0] && r[1] >= lr[1] && r[2] <= lr[2] && r[3] <= lr[3], where + ": the bubble is not whole on the screen " + java.util.Arrays.toString(r));
+		check(overlapWith(r, 300) == 0, where + ": the bubble covers a button or a field " + java.util.Arrays.toString(r));
+		check(b.getTextSize() >= 14.5f * a.getResources().getDisplayMetrics().scaledDensity - 1, where + ": the bubble's text is smaller than the tutorials' " + b.getTextSize());
+		said.add(where + ": \"" + text + "\" " + java.util.Arrays.toString(r) + " textsize " + b.getTextSize());
+	}
+
 	private void idle() {
 		ShadowLooper.idleMainLooper(600, TimeUnit.MILLISECONDS);
 	}
@@ -595,10 +611,37 @@ public class CompanionShotTest {
 		idle();
 		check(!comp().isOpen() && !a.isFinishing(), "back did not close the panel only");
 
-		// 6. stop and restart
+		// 5b. v3.031 (bubbles): a hint shows once, whole on the screen, off the buttons and the fields; it goes by itself and does not come back
+		{
+			android.content.SharedPreferences.Editor ed0 = Fetcher.prefs(a).edit();
+			for (String key : new ArrayList<String>(Fetcher.prefs(a).getAll().keySet())) if (key.startsWith("cmpHint_")) ed0.remove(key);
+			ed0.commit();
+			if (comp().isOpen()) comp().close();
+			idle();
+			Method ho = Companion.class.getDeclaredMethod("hintOnce", String.class, String.class, long.class);
+			ho.setAccessible(true);
+			String ht = Tr.t("Touch a lit field to fill it in.", "Atinge un câmp luminat ca să-l completezi.");
+			ho.invoke(comp(), "fields", ht, 0L);
+			ShadowLooper.idleMainLooper(400, TimeUnit.MILLISECONDS);
+			bubbleCheck("06 hint", ht);
+			shot("06-bula-indiciu");
+			ShadowLooper.idleMainLooper(5500, TimeUnit.MILLISECONDS);
+			check(!comp().saying(), "06 hint: the bubble does not go by itself");
+			ho.invoke(comp(), "fields", ht, 0L);
+			ShadowLooper.idleMainLooper(400, TimeUnit.MILLISECONDS);
+			check(!comp().saying(), "06 hint: the same hint came back on the same screen");
+		}
+
+		// 6. stop and restart: the robot says goodbye first (the bubble and the wave), then goes away
 		tapBook();
 		tapPanel(Tr.t("Stop the guide", "Oprește ghidul"));
-		check(!Companion.on(a) && layer().getVisibility() != View.VISIBLE, "the guide did not stop");
+		ShadowLooper.idleMainLooper(700, TimeUnit.MILLISECONDS);
+		bubbleCheck("07 goodbye", Tr.t("See you later!", "Ne revedem mai târziu!"));
+		check(book().isShown(), "07 goodbye: the robot is not on the screen while it says goodbye");
+		shot("07-bula-ramas-bun");
+		ShadowLooper.idleMainLooper(3500, TimeUnit.MILLISECONDS);
+		check(layer().getVisibility() != View.VISIBLE, "07 goodbye: the robot did not go away after it");
+		check(!Companion.on(a), "the guide did not stop");
 		home();
 		check(layer().getVisibility() != View.VISIBLE && !comp().isOpen(), "the stopped guide came back by itself");
 		Companion.set(a, true);
@@ -611,6 +654,22 @@ public class CompanionShotTest {
 		idle();
 		home();
 		check(layer().getVisibility() == View.VISIBLE && comp().isOpen(), "the guide did not come back after Settings");
+
+		// 6b. animations off in the phone: no wave, the goodbye is shorter (the bubble, then the robot goes)
+		android.provider.Settings.Global.putFloat(a.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 0f);
+		tapPanel(Tr.t("Stop the guide", "Oprește ghidul"));
+		ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS);
+		bubbleCheck("08 goodbye, animations off", Tr.t("See you later!", "Ne revedem mai târziu!"));
+		ShadowLooper.idleMainLooper(2200, TimeUnit.MILLISECONDS);
+		check(layer().getVisibility() != View.VISIBLE, "08 animations off: the robot did not go away after the short goodbye");
+		android.provider.Settings.Global.putFloat(a.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f);
+		Companion.set(a, true);
+		fs.invoke(a);
+		if (f3) look.invoke(a, id, 0);
+		else look.invoke(a, id);
+		idle();
+		home();
+		check(layer().getVisibility() == View.VISIBLE && comp().isOpen(), "the guide did not come back after the second Settings");
 
 		// 7. Exit Farmer mode
 		tapPanel(Tr.t("Exit Farmer mode", "Ies din Modul Fermier"));

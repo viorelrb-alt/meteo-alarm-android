@@ -172,6 +172,16 @@ final class Tour {
 		return z;
 	}
 
+	/** The ring of the step in window pixels, also when the step explains the robot (null: no ring). */
+	RectF ring() {
+		if (!active() || ov == null) return null;
+		RectF h = dimView == null ? null : dimView.hole();
+		if (h == null) return null;
+		int[] o = new int[2];
+		ov.getLocationInWindow(o);
+		return new RectF(o[0] + h.left, o[1] + h.top, o[0] + h.right, o[1] + h.bottom);
+	}
+
 	/** Starts at step AT. */
 	void start(int at) {
 		end0();
