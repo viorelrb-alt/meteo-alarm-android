@@ -424,11 +424,7 @@ public final class WidgetConfig extends Activity {
 	private void rebuild() {
 		final int y = optScroll.getScrollY();
 		buildOptions();
-		optScroll.post(new Runnable() {
-			public void run() {
-				optScroll.scrollTo(0, y);
-			}
-		});
+		UiKit.restoreY(optScroll, y);
 		refresh();
 	}
 

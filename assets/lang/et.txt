@@ -3419,3 +3419,17 @@ Nothing to import in this file	Selles failis pole midagi importida
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kuni sõrm on all, liigub kaart üle nii paljude kohtade, kui soovid; see salvestatakse sõrme tõstmisel ja „Tagasi“ viib selle oma kohale.
 Save opens where you saved last time.	Salvesta avaneb seal, kuhu viimati salvestasid.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prooviparcellid (PROBĂ) ei ole automaatsetes koopiates; ise tehtud koopia säilitab need.
+Yield	Saak
+{1} t/ha more in {2}	{1} t/ha rohkem {2}
+{1} t/ha less in {2}	{1} t/ha vähem {2}
+the same yield in both seasons	sama saak mõlemal hooajal
+Comparison	Võrdlus
+Growing degrees (GDD)	Temperatuurisumma (GDD)
+later season: 	hilisem hooaeg: 
+earlier season: 	varasem hooaeg: 
+none	puudub
+, in both seasons	, mõlemal hooajal
+The folder of the copies cannot be reached any more.	Koopiate kaust ei ole enam kättesaadav.
+Choose the folder	Vali kaust
+Choose the folder of your copies, once: Import will show all of them.	Vali oma koopiate kaust üks kord: import näitab neid kõiki.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Ekspordi Google Drive’i“ avab Drive’i rakenduse kohe. Esimesel „Salvesta koopia“ korral küsib rakendus kausta ühe korra; pärast seda näitab „Impordi koopiast“ kõiki selle koopiaid, uusimad enne.

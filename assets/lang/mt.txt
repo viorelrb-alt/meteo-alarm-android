@@ -3419,3 +3419,17 @@ Nothing to import in this file	M’hemm xejn x’timporta f’dan il-fajl
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Sakemm tibqa’ minfud subgħajk, il-kard tgħaddi minn kemm trid postijiet; tiġi ssejvjata meta tgħolli subgħajk, u „Lura“ terġa’ tpoġġiha fil-post.
 Save opens where you saved last time.	Issejvja tinfetaħ fejn issejvjajt l-aħħar darba.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Il-parcelli tat-test (PROBĂ) mhumiex fil-kopji awtomatiċi; kopja li tagħmel int tżommhom.
+Yield	Rendiment
+{1} t/ha more in {2}	{1} t/ha aktar fl-{2}
+{1} t/ha less in {2}	{1} t/ha inqas fl-{2}
+the same yield in both seasons	l-istess rendiment fiż-żewġ staġuni
+Comparison	Tqabbil
+Growing degrees (GDD)	Gradi-jum tat-tkabbir (GDD)
+later season: 	l-istaġun ta’ wara: 
+earlier season: 	l-istaġun ta’ qabel: 
+none	xejn
+, in both seasons	, fiż-żewġ staġuni
+The folder of the copies cannot be reached any more.	Il-folder tal-kopji ma jistax jintlaħaq aktar.
+Choose the folder	Agħżel il-folder
+Choose the folder of your copies, once: Import will show all of them.	Agħżel darba l-folder tal-kopji tiegħek: l-Importazzjoni se turihom kollha.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	“Esporta lil Google Drive” jiftaħ direttament l-app Drive. Fl-ewwel “Issejvja kopja”, l-app tistaqsi darba għall-folder; wara dan “Importa minn kopja” jelenka l-kopji kollha fih, l-aktar riċenti l-ewwel.

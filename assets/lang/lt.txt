@@ -3419,3 +3419,17 @@ Nothing to import in this file	Šiame faile nėra ką importuoti
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kol pirštas nuspaustas, kortelė pereina per tiek vietų, kiek norite; ji išsaugoma pakėlus pirštą, o „Atgal“ grąžina ją į vietą.
 Save opens where you saved last time.	Išsaugoti atsidaro ten, kur paskutinį kartą išsaugojote.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Bandomieji sklypai (PROBĂ) nepatenka į automatines kopijas; pačių padaryta kopija juos išsaugo.
+Yield	Derlius
+{1} t/ha more in {2}	{1} t/ha daugiau {2} m.
+{1} t/ha less in {2}	{1} t/ha mažiau {2} m.
+the same yield in both seasons	vienodas derlius abiem sezonais
+Comparison	Palyginimas
+Growing degrees (GDD)	Temperatūrų suma (GDD)
+later season: 	vėlesnis sezonas: 
+earlier season: 	ankstesnis sezonas: 
+none	nėra
+, in both seasons	, abiem sezonais
+The folder of the copies cannot be reached any more.	Kopijų aplankas nebepasiekiamas.
+Choose the folder	Pasirinkti aplanką
+Choose the folder of your copies, once: Import will show all of them.	Vieną kartą pasirinkite savo kopijų aplanką: importas parodys jas visas.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Eksportuoti į Google Drive“ iškart atidaro Drive programėlę. Pirmą kartą spaudžiant „Išsaugoti kopiją“, programėlė vieną kartą paklausia aplanko; vėliau „Importuoti iš kopijos“ parodo visas jame esančias kopijas, naujausios pirmos.

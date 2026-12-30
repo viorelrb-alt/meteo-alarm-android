@@ -4962,11 +4962,14 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			addStatus(body, f, tx, p);
 			root.addView(body, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		}
-		if (!keep.isEmpty()) root.post(new Runnable() {
-			public void run() {
+		// v3.030.05 (Viorel 30.12): the scrolls come back before the first frame (not after it, with post)
+		if (!keep.isEmpty()) root.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				root.getViewTreeObserver().removeOnPreDrawListener(this);
 				List<View> views = new java.util.ArrayList<View>();
 				scrollViews(root, views);
 				for (int k = 0; k < views.size() && k < keep.size(); k++) views.get(k).scrollTo(keep.get(k)[0], keep.get(k)[1]);
+				return true;
 			}
 		});
 		if (d == null || System.currentTimeMillis() - f > FRESH_MS) download(p);

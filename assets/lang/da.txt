@@ -3419,3 +3419,17 @@ Nothing to import in this file	Der er intet at importere i denne fil
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Så længe fingeren er nede, passerer kortet så mange pladser, du vil; det gemmes, når du løfter fingeren, og „Tilbage“ sætter det tilbage.
 Save opens where you saved last time.	Gem åbner, hvor du sidst gemte.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prøveparcellerne (PROBĂ) er ikke med i de automatiske kopier; en kopi, du selv laver, beholder dem.
+Yield	Udbytte
+{1} t/ha more in {2}	{1} t/ha mere i {2}
+{1} t/ha less in {2}	{1} t/ha mindre i {2}
+the same yield in both seasons	samme udbytte i begge sæsoner
+Comparison	Sammenligning
+Growing degrees (GDD)	Væksttemperatursum (GDD)
+later season: 	senere sæson: 
+earlier season: 	tidligere sæson: 
+none	ingen
+, in both seasons	, i begge sæsoner
+The folder of the copies cannot be reached any more.	Mappen med kopierne kan ikke længere nås.
+Choose the folder	Vælg mappen
+Choose the folder of your copies, once: Import will show all of them.	Vælg mappen med dine kopier én gang: Import viser dem alle.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Eksportér til Google Drev“ åbner Drev-appen med det samme. Ved din første „Gem en kopi“ spørger appen én gang om mappen; derefter viser „Importér fra en kopi“ alle kopier i den, de nyeste først.

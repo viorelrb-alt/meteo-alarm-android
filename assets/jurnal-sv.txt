@@ -1,4 +1,4 @@
-Nuvarande version: v.3.030.04 · 30.12.2026
+Nuvarande version: v.3.030.05 · 30.12.2026
 » Kort sagt, vad den här versionen ger:
 »+ 3.030 @f3 En fylligare journal|Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
 »+ 3.020 @f3 Lantbrukare 3.0|Anteckna sprutning, sådd och skörd med några tryck.
@@ -8,6 +8,7 @@ Nuvarande version: v.3.030.04 · 30.12.2026
 »+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.030.05 Rättningar och stabilare drift
 »* 3.030.04 Rättningar och stabilare drift
 »* 3.030.03 Rättningar och stabilare drift
 »* 3.030.02 Förbättringar av gränssnittet

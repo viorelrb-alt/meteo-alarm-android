@@ -191,7 +191,7 @@ final class SettingsPanel extends FrameLayout {
 		};
 		foot.setOrientation(LinearLayout.VERTICAL);
 		foot.setPadding(px(10), px(4), px(10), px(8));
-		foot.setLayoutTransition(new android.animation.LayoutTransition());
+		// v3.030.05 (Viorel 30.12): no entry/exit animation of the bottom bar: it blinked at every tap
 		footTitle = text(c, 12.5f, true);
 		footTitle.setLetterSpacing(0.12f);
 		footTitle.setSingleLine(true);
@@ -692,28 +692,127 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** A row that opens something (› at the right, VALUE before it). */
-	void link(String icon, String head, String sub, String value, Runnable tap) {
+	Handle link(String icon, String head, String sub, String value, Runnable tap) {
 		sep();
 		// v3.025.01 (Robolectric): a long value beside the name left it no room (small phone, large text), and all
 		// the names shrank with it; with no grey line of its own, the value goes under the name.
-		if (sub == null && value != null && value.length() > 0) row(icon, head, value, value(null), false, tap);
-		else row(icon, head, sub, value(value), false, tap);
+		if (sub == null && value != null && value.length() > 0) return new Handle(row(icon, head, value, value(null), false, tap), null, null, null);
+		return new Handle(row(icon, head, sub, value(value), false, tap), null, null, null);
+	}
+
+	/** The views added to the card since FROM, taken out and put in one group (to show and hide them together, in place). */
+	private LinearLayout groupFrom(int from) {
+		LinearLayout g = new LinearLayout(getContext());
+		g.setOrientation(LinearLayout.VERTICAL);
+		java.util.ArrayList<View> vs = new java.util.ArrayList<View>();
+		for (int i = from; i < card.getChildCount(); i++) vs.add(card.getChildAt(i));
+		for (View v : vs) {
+			ViewGroup.LayoutParams lp = v.getLayoutParams();
+			card.removeView(v);
+			g.addView(v, lp);
+		}
+		card.addView(g, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		return g;
+	}
+
+	/** The chosen one of a group of choice buttons (choiceButtons) marked again, in place. */
+	void markChoice(LinearLayout g, int sel) {
+		for (int i = 0; i < g.getChildCount(); i++) {
+			View v = g.getChildAt(i);
+			if (!(v instanceof TextView)) continue;
+			boolean on = i == sel;
+			TextView b = (TextView) v;
+			b.setTextColor(on ? onAccent() : ink());
+			b.setTypeface(on ? bold : reg);
+			b.setBackground(on ? Glass.pill(Theme.pastel(dark), 0, 22 * dp * zk, dp) : Glass.pill(Glass.disc(dark), Glass.edge(dark), 22 * dp * zk, dp));
+		}
 	}
 
 	/** A row under the one before, indented, with a smaller icon (opens a page). */
-	void subLink(String icon, String head, String sub, Runnable tap) {
+	Handle subLink(String icon, String head, String sub, Runnable tap) {
 		cardFirst = false;
-		row(icon, head, sub, value(null), true, tap);
+		return new Handle(row(icon, head, sub, value(null), true, tap), null, null, null);
 	}
 
 	/** A row with a switch; TAP runs on a tap anywhere on the row. */
-	void toggle(String icon, String head, String sub, boolean on, Runnable tap) {
+	Handle toggle(String icon, String head, String sub, boolean on, Runnable tap) {
 		sep();
 		Switch sw = new Switch(on);
 		LinearLayout r = row(icon, head, sub, null, false, tap);
 		LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(px(48 * zk), px(28 * zk));
 		rl.leftMargin = px(10);
 		r.addView(sw, rl);
+		return new Handle(r, sw, null, null);
+	}
+
+	/**
+	 * v3.030.05 (Viorel 30.12): a row changed IN PLACE, without building the window again: the switch,
+	 * the grey line, greyed out and not tappable, or the chosen option of a choice.
+	 */
+	final class Handle {
+		private final LinearLayout row;
+		private final Switch sw;
+		private final LinearLayout seg;
+		private final Dot[] dots;
+
+		Handle(LinearLayout row, Switch sw, LinearLayout seg, Dot[] dots) {
+			this.row = row;
+			this.sw = sw;
+			this.seg = seg;
+			this.dots = dots;
+		}
+
+		/** The switch on or off; SUB (when not null) is the new grey line. */
+		void set(boolean on, String sub) {
+			if (sw != null) {
+				sw.on = on;
+				sw.invalidate();
+			}
+			if (sub == null || row == null) return;
+			if (row.getHeight() > 0) row.setMinimumHeight(row.getHeight()); // a shorter text does not pull the rows under it up
+			for (int i = 0; i < row.getChildCount(); i++) {
+				View v = row.getChildAt(i);
+				if (v instanceof ViewGroup && ((ViewGroup) v).getChildCount() > 1 && ((ViewGroup) v).getChildAt(1) instanceof TextView) {
+					TextView g = (TextView) ((ViewGroup) v).getChildAt(1);
+					if (g.getHeight() > 0) g.setMinHeight(g.getHeight()); // the name above it keeps its place
+					g.setText(sub);
+					return;
+				}
+			}
+		}
+
+		/** The grey line always takes two lines, so that a longer text later moves nothing under it. */
+		Handle twoLines() {
+			for (int i = 0; i < row.getChildCount(); i++) {
+				View v = row.getChildAt(i);
+				if (v instanceof ViewGroup && ((ViewGroup) v).getChildCount() > 1 && ((ViewGroup) v).getChildAt(1) instanceof TextView) ((TextView) ((ViewGroup) v).getChildAt(1)).setMinLines(2);
+			}
+			return this;
+		}
+
+		/** The row greyed out and not tappable (a function that waits for another to be off). */
+		void grey(boolean g) {
+			row.setAlpha(g ? 0.45f : 1f);
+			row.setEnabled(!g);
+			row.setClickable(!g);
+		}
+
+		/** The chosen option of a choice (the segments, the dots). */
+		void select(int sel) {
+			if (seg != null) {
+				for (int i = 0; i < seg.getChildCount(); i++) {
+					TextView t = (TextView) seg.getChildAt(i);
+					t.setTextColor(i == sel ? onAccent() : dim());
+					t.setBackground(i == sel ? Glass.pill(Theme.pastel(dark), 0, 11 * dp, dp) : null);
+				}
+			}
+			if (dots != null) {
+				for (int i = 0; i < dots.length; i++) {
+					dots[i].on = i == sel;
+					dots[i].invalidate();
+				}
+			}
+		}
 	}
 
 	/** v2.190 (Viorel): a row with its switch greyed out: a function to come (it does nothing yet). */
@@ -730,7 +829,7 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	private final class Switch extends View {
-		final boolean on;
+		boolean on;
 		final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 
 		Switch(boolean on) {
@@ -750,18 +849,21 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** A row with a choice of 2–3 short options at the right (°C / °F, 12 h / 24 h). */
-	void segmented(String icon, String head, String[] opts, int sel, Choice ch) {
+	Handle segmented(String icon, String head, String[] opts, int sel, Choice ch) {
 		sep();
 		if (!narrow()) {
-			row(icon, head, null, seg(opts, sel, ch, false), false, null);
-			return;
+			LinearLayout sg = seg(opts, sel, ch, false);
+			row(icon, head, null, sg, false, null);
+			return new Handle(null, null, sg, null);
 		}
 		// v2.344 (Viorel 25.12): two columns with large text: the choice under the name, nothing cut.
 		row(icon, head, null, null, false, null);
 		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		l.leftMargin = l.rightMargin = px(4);
 		l.bottomMargin = px(10);
-		card.addView(seg(opts, sel, ch, true), l);
+		LinearLayout sg = seg(opts, sel, ch, true);
+		card.addView(sg, l);
+		return new Handle(null, null, sg, null);
 	}
 
 	/** v2.344: two columns on a phone too narrow for them at this text size. */
@@ -797,7 +899,8 @@ final class SettingsPanel extends FrameLayout {
 	 * v5.53 (Viorel): the languages as buttons, 2 on a row: the language's code in a frame and its
 	 * name; the chosen one filled in the theme's colour.
 	 */
-	void langButtons(String[] codes, String[] names, int sel, final Choice pick) {
+	LinearLayout langButtons(String[] codes, String[] names, int sel, final Choice pick) {
+		final int from = card.getChildCount();
 		for (int i = 0; i < codes.length; i += 2) {
 			LinearLayout r = new LinearLayout(getContext());
 			for (int j = i; j < i + 2; j++) {
@@ -838,10 +941,12 @@ final class SettingsPanel extends FrameLayout {
 			rl.leftMargin = rl.rightMargin = px(4);
 			card.addView(r, rl);
 		}
+		return groupFrom(from);
 	}
 
 	/** v2.260 (Viorel 30.11): the options of a hidden list, one wide button each, the chosen one filled. */
-	void choiceButtons(String[] names, int sel, final Choice pick) {
+	LinearLayout choiceButtons(String[] names, int sel, final Choice pick) {
+		final int from = card.getChildCount();
 		for (int j = 0; j < names.length; j++) {
 			final int k = j;
 			boolean on = j == sel;
@@ -862,10 +967,11 @@ final class SettingsPanel extends FrameLayout {
 			rl.leftMargin = rl.rightMargin = px(4);
 			card.addView(b, rl);
 		}
+		return groupFrom(from);
 	}
 
 	/** v5.53: a wide button (Other languages): MARKED in the theme's colour, its arrow down or (OPEN) up. */
-	void wideButton(String label, boolean marked, boolean open, final Runnable tap) {
+	View wideButton(String label, boolean marked, boolean open, final Runnable tap) {
 		LinearLayout b = new LinearLayout(getContext());
 		b.setGravity(Gravity.CENTER_VERTICAL);
 		b.setPadding(px(16), 0, px(12), 0);
@@ -888,6 +994,7 @@ final class SettingsPanel extends FrameLayout {
 		rl.bottomMargin = px(10);
 		rl.leftMargin = rl.rightMargin = px(4);
 		card.addView(b, rl);
+		return ch;
 	}
 
 	/** v5.53: a row with only its icon, name and (v6.00) a picture at the right, as the current language's icon (no tap). */
@@ -935,15 +1042,17 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** v5.20 (Viorel): a row with its name, the chosen one under it, and coloured dots to choose (as the theme's colours). */
-	void dots(String icon, String head, String sub, String[] names, int[] colors, int sel, final Choice pick) {
+	Handle dots(String icon, String head, String sub, String[] names, int[] colors, int sel, final Choice pick) {
 		sep();
-		row(icon, head, sub, null, false, null);
+		LinearLayout hr = row(icon, head, sub, null, false, null);
+		final Dot[] all = new Dot[names.length];
 		LinearLayout dots = new LinearLayout(getContext());
 		dots.setPadding(0, 0, 0, px(12));
 		for (int i = 0; i < names.length; i++) {
 			final int k = i;
 			FrameLayout col = new FrameLayout(getContext());
 			Dot d = new Dot(colors[i], i == sel);
+			all[i] = d;
 			FrameLayout.LayoutParams dl = new FrameLayout.LayoutParams(px(38 * zk), px(38 * zk));
 			dl.gravity = Gravity.CENTER;
 			col.addView(d, dl);
@@ -956,11 +1065,12 @@ final class SettingsPanel extends FrameLayout {
 			dots.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		}
 		card.addView(dots);
+		return new Handle(hr, null, null, all);
 	}
 
 	private final class Dot extends View {
 		final int color;
-		final boolean on;
+		boolean on;
 		final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 
 		Dot(int color, boolean on) {

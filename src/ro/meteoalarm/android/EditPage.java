@@ -171,6 +171,7 @@ final class EditPage {
 	}
 
 	private void draw() {
+		final int y0 = UiKit.firstY(root); // v3.030.05 (Viorel 30.12): the page does not jump to the top at every tap
 		UiKit.clearPage(root);
 		LinearLayout page = col();
 		LinearLayout top = row();
@@ -320,6 +321,7 @@ final class EditPage {
 		page.setPadding(0, 0, 0, px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
 		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
+		UiKit.restoreY(sv, y0);
 	}
 
 	/** "5 corners · perimeter 2.61 km", or no corners yet. */

@@ -1,4 +1,4 @@
-Trenutačna verzija: v.3.030.04 · 30.12.2026
+Trenutačna verzija: v.3.030.05 · 30.12.2026
 » Ukratko, što donosi ova verzija:
 »+ 3.030 @f3 Potpuniji dnevnik|Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
 »+ 3.020 @f3 Poljoprivrednik 3.0|Zabilježite prskanje, sjetvu i žetvu s nekoliko dodira.
@@ -8,6 +8,7 @@ Trenutačna verzija: v.3.030.04 · 30.12.2026
 »+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+»* 3.030.05 Ispravci i stabilniji rad
 »* 3.030.04 Ispravci i stabilniji rad
 »* 3.030.03 Ispravci i stabilniji rad
 »* 3.030.02 Poboljšanja sučelja

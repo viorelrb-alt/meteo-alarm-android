@@ -794,8 +794,7 @@ public final class PlacesActivity extends Activity {
 				startTop = 0;
 				getParent().requestDisallowInterceptTouchEvent(true);
 				setElevation(px(8));
-				setScaleX(1.02f);
-				setScaleY(1.02f);
+				// v3.030.05: no enlarging: the container cut the edge of the outline
 				invalidate();
 				return true;
 			case MotionEvent.ACTION_MOVE:
@@ -813,7 +812,7 @@ public final class PlacesActivity extends Activity {
 					dy = e.getRawY() - dragY + startTop;
 				}
 				startTop += edgeScroll(e.getRawY());
-				setTranslationY(e.getRawY() - dragY + startTop);
+				placeY((e.getRawY() - dragY + startTop));
 				return true;
 			case MotionEvent.ACTION_UP:
 			case MotionEvent.ACTION_CANCEL:
@@ -837,6 +836,31 @@ public final class PlacesActivity extends Activity {
 			return super.onTouchEvent(e);
 		}
 
+		/** v3.030.05: the lifted card stops at the top of the first card and the bottom of the last one. */
+		private float rawTy;
+
+		private void placeY(float ty) {
+			rawTy = ty;
+			setTranslationY(limitY(ty));
+		}
+
+		/** After a move the row is laid out at its new place: the stop is worked out again from there. */
+		@Override
+		protected void onLayout(boolean changed, int l, int t, int r, int b) {
+			super.onLayout(changed, l, t, r, b);
+			if (dragging) setTranslationY(limitY(rawTy));
+		}
+
+		private float limitY(float ty) {
+			if (rows == null) return ty;
+			float lo = -getTop(), hi = rows.getHeight() - getBottom();
+			return Math.max(lo, Math.min(hi, ty));
+		}
+
+		private int solidOver(int c) {
+			return (c >>> 24) == 255 ? c : mix(page, c | 0xFF000000, (c >>> 24) / 255f);
+		}
+
 		@Override
 		protected void onDraw(Canvas c) {
 			float w = getWidth(), h = getHeight(), r = px(16);
@@ -844,7 +868,7 @@ public final class PlacesActivity extends Activity {
 			boolean lifted = dragging;
 			RectF rf = new RectF(px(1), px(1), w - px(1), h - px(1));
 			p.setStyle(Paint.Style.FILL);
-			p.setColor(lifted ? page : sel ? selC : cardC);
+			p.setColor(solidOver(sel ? selC : cardC)); // v3.030.05: the lifted card keeps its colour (Viorel 30.12: no white sheet)
 			c.drawRoundRect(rf, r, r, p);
 			if (o.warn.length() > 0) {
 				c.save();

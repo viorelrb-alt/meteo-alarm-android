@@ -3419,3 +3419,17 @@ Nothing to import in this file	Δεν υπάρχει τίποτα για εισ�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Όσο κρατάτε το δάχτυλο κάτω, η κάρτα περνά πάνω από όσες θέσεις θέλετε· αποθηκεύεται όταν σηκώσετε το δάχτυλο και το «Πίσω» την επαναφέρει.
 Save opens where you saved last time.	Η Αποθήκευση ανοίγει εκεί που αποθηκεύσατε την προηγούμενη φορά.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Τα δοκιμαστικά αγροτεμάχια (PROBĂ) δεν περιλαμβάνονται στα αυτόματα αντίγραφα· ένα αντίγραφο που φτιάχνετε εσείς τα κρατά.
+Yield	Απόδοση
+{1} t/ha more in {2}	{1} t/ha περισσότερο το {2}
+{1} t/ha less in {2}	{1} t/ha λιγότερο το {2}
+the same yield in both seasons	ίδια απόδοση και στις δύο περιόδους
+Comparison	Σύγκριση
+Growing degrees (GDD)	Βαθμοημέρες ανάπτυξης (GDD)
+later season: 	μεταγενέστερη περίοδος: 
+earlier season: 	προηγούμενη περίοδος: 
+none	καμία
+, in both seasons	, και στις δύο περιόδους
+The folder of the copies cannot be reached any more.	Ο φάκελος των αντιγράφων δεν είναι πια προσβάσιμος.
+Choose the folder	Επιλογή φακέλου
+Choose the folder of your copies, once: Import will show all of them.	Επιλέξτε μία φορά τον φάκελο των αντιγράφων σας: η Εισαγωγή θα τα δείξει όλα.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	Η «Εξαγωγή στο Google Drive» ανοίγει απευθείας την εφαρμογή Drive. Στην πρώτη «Αποθήκευση αντιγράφου» η εφαρμογή ρωτά μία φορά για τον φάκελο· μετά η «Εισαγωγή από αντίγραφο» εμφανίζει όλα τα αντίγραφα που περιέχει, τα νεότερα πρώτα.

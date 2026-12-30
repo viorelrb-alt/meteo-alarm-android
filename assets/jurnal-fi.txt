@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.030.04 · 30.12.2026
+Nykyinen versio: v.3.030.05 · 30.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »+ 3.030 @f3 Kattavampi päiväkirja|Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
 »+ 3.020 @f3 Viljelijä 3.0|Kirjaa ruiskutus, kylvö ja sato muutamalla napautuksella.
@@ -8,6 +8,7 @@ Nykyinen versio: v.3.030.04 · 30.12.2026
 »+ 3.012 @mountain Lohkon maasto|Näet, minne vesi voi kertyä ja kuinka jyrkkä rinne on.
 »+ 3.027 @flag Paikkakunnan kuvake|Tunnistat kodin, työn tai mökin yhdellä silmäyksellä.
 »+ 3.029 @info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
+»* 3.030.05 Korjauksia ja vakaampi toiminta
 »* 3.030.04 Korjauksia ja vakaampi toiminta
 »* 3.030.03 Korjauksia ja vakaampi toiminta
 »* 3.030.02 Käyttöliittymän parannuksia

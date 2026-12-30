@@ -3419,3 +3419,17 @@ Nothing to import in this file	Não há nada para importar neste ficheiro
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Enquanto mantém o dedo em baixo, o cartão passa por tantos lugares quantos quiser; guarda-se ao levantar o dedo e «Voltar» devolve-o ao lugar.
 Save opens where you saved last time.	Guardar abre onde guardou da última vez.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	As parcelas de teste (PROBĂ) não entram nas cópias automáticas; uma cópia feita por si mantém-nas.
+Yield	Produção
+{1} t/ha more in {2}	{1} t/ha a mais em {2}
+{1} t/ha less in {2}	{1} t/ha a menos em {2}
+the same yield in both seasons	mesma produção nas duas campanhas
+Comparison	Comparação
+Growing degrees (GDD)	Graus-dia de crescimento (GDD)
+later season: 	campanha posterior: 
+earlier season: 	campanha anterior: 
+none	nenhum
+, in both seasons	, nas duas campanhas
+The folder of the copies cannot be reached any more.	A pasta das cópias já não está acessível.
+Choose the folder	Escolher a pasta
+Choose the folder of your copies, once: Import will show all of them.	Escolha uma vez a pasta das suas cópias: a importação mostra-as todas.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	«Exportar para o Google Drive» abre logo a app Drive. Na primeira «Guardar uma cópia», a app pede uma vez a pasta; depois «Importar de uma cópia» mostra todas as cópias que ela contém, as mais recentes primeiro.
