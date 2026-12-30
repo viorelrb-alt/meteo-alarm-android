@@ -154,6 +154,44 @@ public class TourMainShotTest {
 			sf.setAccessible(true);
 			walk("sources", (View) sf.get(mm));
 		}
+		if (System.getProperty("only", "").contains("updmode")) {
+			TextView link = find(sp, "Mod actualizare");
+			check(link != null, "updmode: no Update mode row");
+			View row = link;
+			while (row != null && !row.isClickable()) row = (View) row.getParent();
+			check(row != null, "updmode: row not clickable");
+			row.performClick();
+			layout(mm.findViewById(android.R.id.content));
+			TextView ch = find(sp, "Din aplicație");
+			check(ch != null, "updmode: no choice Din aplicație");
+			View cv = ch;
+			while (cv != null && !cv.isClickable()) cv = (View) cv.getParent();
+			cv.performClick();
+			ShadowLooper.idleMainLooper();
+			layout(mm.findViewById(android.R.id.content));
+			Field shf = MainActivity.class.getDeclaredField("sheet");
+			shf.setAccessible(true);
+			for (int r = 0; r < 40; r++) {
+				ShadowLooper.idleMainLooper(100, java.util.concurrent.TimeUnit.MILLISECONDS);
+				layout(mm.findViewById(android.R.id.content));
+			}
+			View bsv = (View) shf.get(mm);
+			// Robolectric does not advance ViewPropertyAnimator: settle the sheet as it is after 220 ms on a phone
+			Field inner = bsv.getClass().getDeclaredField("sheet");
+			inner.setAccessible(true);
+			View innerSheet = (View) inner.get(bsv);
+			innerSheet.animate().cancel();
+			innerSheet.setTranslationY(0);
+			innerSheet.setAlpha(1);
+			Field scr = bsv.getClass().getDeclaredField("scrim");
+			scr.setAccessible(true);
+			View scrimV = (View) scr.get(bsv);
+			scrimV.animate().cancel();
+			scrimV.setAlpha(1);
+			bsv.bringToFront(); // in the test a first-run sheet is already open, so show() skipped its own bringToFront
+			layout(mm.findViewById(android.R.id.content));
+			walk("updmode", bsv);
+		}
 		if (System.getProperty("only", "").contains("quakes")) {
 			mm.onBackPressed();
 			ShadowLooper.idleMainLooper();

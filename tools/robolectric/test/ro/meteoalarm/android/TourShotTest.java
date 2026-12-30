@@ -62,7 +62,14 @@ public class TourShotTest {
 	}
 
 	private void shot(String name) throws Exception {
-		CropShotTest.shot(root(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+		View sr = root();
+		if (name.startsWith("bin")) {
+			// the bin window and its tour card sit in the activity's content, around the page
+			sr = a.findViewById(android.R.id.content);
+			sr.measure(View.MeasureSpec.makeMeasureSpec(land ? lw : pw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(land ? lh : ph, View.MeasureSpec.EXACTLY));
+			sr.layout(0, 0, land ? lw : pw, land ? lh : ph);
+		}
+		CropShotTest.shot(sr, land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
 	}
 
 	/** Lays the page out at the screen's size, as a phone would between two taps. */
@@ -178,16 +185,24 @@ public class TourShotTest {
 		List<HelpButton> hb = new ArrayList<HelpButton>();
 		all(top(), HelpButton.class, hb);
 		check(!hb.isEmpty(), name + ": the window has no (?)");
+		if (name.equals("bin")) {
+			View bl = Tour.find((android.widget.FrameLayout) a.findViewById(android.R.id.content), "bin_list");
+			System.out.println("DBG bin_list found=" + (bl != null) + " shown=" + (bl != null && bl.isShown()) + " w=" + (bl == null ? 0 : bl.getWidth()) + " h=" + (bl == null ? 0 : bl.getHeight()) + " hb=" + hb.size());
+		}
 		hb.get(name.equals("bin") ? hb.size() - 1 : 0).performClick();
 		ShadowLooper.idleMainLooper();
 		layout();
+		if (name.equals("bin")) {
+			android.widget.FrameLayout cr = (android.widget.FrameLayout) a.findViewById(android.R.id.content);
+			System.out.println("DBG bin content children=" + cr.getChildCount() + " top=" + cr.getChildAt(cr.getChildCount() - 1).getClass().getSimpleName() + " root()==content " + (root() == cr));
+		}
 		int n = 0;
 		for (; n < 14; n++) {
 			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
 			layout();
 			shot(name + "-" + (n + 1));
-			TextView nx = find(root(), ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
-			if (nx == null) nx = find(root(), "\u0000" + ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
+			TextView nx = find((View) a.findViewById(android.R.id.content), ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
+			if (nx == null) nx = find((View) a.findViewById(android.R.id.content), "\u0000" + ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			check(nx != null, name + ": no card at step " + n);
 			boolean last = nx.getText().toString().startsWith(ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			// the two buttons are only as wide as their words
