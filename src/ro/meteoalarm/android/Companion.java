@@ -72,6 +72,12 @@ final class Companion {
 	static final String PREF = "companion";
 	static final int BOOK_DP = 64, MARGIN_DP = 10;
 
+	/** A phone held sideways (a low screen). */
+	static boolean sideways(Context c) {
+		android.content.res.Configuration cf = c.getResources().getConfiguration();
+		return cf.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE && cf.screenHeightDp < 500;
+	}
+
 	static boolean on(Context c) {
 		return Fetcher.prefs(c).getBoolean(PREF, true);
 	}
@@ -97,6 +103,9 @@ final class Companion {
 	private boolean open;
 	/** The farmer has opened a window by the companion's way: after "Salvează" it asks what else. */
 	boolean waiting;
+	private LinearLayout headRow;
+	private TextView minBtn;
+	private boolean merged;
 	private final int card, ink, dim, accent, line;
 	private float fx, fy;
 
@@ -123,8 +132,8 @@ final class Companion {
 				int inner = MeasureSpec.makeMeasureSpec(Math.max(0, w - getPaddingLeft() - getPaddingRight()), MeasureSpec.EXACTLY);
 				int unspec = MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED);
 				View hd = getChildAt(0);
-				hd.measure(inner, unspec);
-				int used = getPaddingTop() + getPaddingBottom() + hd.getMeasuredHeight();
+				if (hd.getVisibility() != View.GONE) hd.measure(inner, unspec);
+				int used = getPaddingTop() + getPaddingBottom() + (hd.getVisibility() == View.GONE ? 0 : hd.getMeasuredHeight());
 				if (foot.getVisibility() != View.GONE) {
 					foot.measure(inner, unspec);
 					used += foot.getMeasuredHeight();
@@ -154,13 +163,14 @@ final class Companion {
 		bg.setStroke(Math.max(1, px(1)), line);
 		panel.setBackground(bg);
 		panel.setPadding(px(14), px(10), px(14), px(12));
+		panel.setClipToPadding(false); // the foot's buttons are never cut at the inner edge
 		panel.setElevation(px(8));
-		LinearLayout head = new LinearLayout(ctx);
+		LinearLayout head = headRow = new LinearLayout(ctx);
 		head.setOrientation(LinearLayout.HORIZONTAL);
 		head.setGravity(Gravity.CENTER_VERTICAL);
 		title = text("", 15, ink, true);
 		head.addView(title, new LinearLayout.LayoutParams(0, -2, 1f));
-		TextView min = button("–", false);
+		TextView min = minBtn = button("–", false);
 		min.setContentDescription(Tr.t("Minimize", "Micșorează"));
 		min.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -358,9 +368,15 @@ final class Companion {
 				int bw = Math.max(px(160), availW - px(HelpButton.SIZE + 14)), cap = Math.round(h * (scale() >= 1.8f ? 0.38f : 0.42f));
 				panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
 				// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
-				int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + panel.getChildAt(0).getMeasuredHeight() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
+				int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
 				int minH = Math.min(panel.getMeasuredHeight(), fixedH + (snapLine > 0 ? px(4) + (scale() >= 1.4f ? 1 : 2) * snapLine + px(4) : px(60)));
-				panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(Math.max(cap, minH), MeasureSpec.AT_MOST));
+				int cah = Math.max(cap, minH);
+				for (int k = 0; k < 3; k++) {
+					panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(cah, MeasureSpec.AT_MOST));
+					int need = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0) + scroll.getMeasuredHeight();
+					if (need <= panel.getMeasuredHeight()) break;
+					cah = need; // the window of whole lines needs a little more than asked: never cut the foot
+				}
 				return;
 			}
 			int pw = land ? Math.min(availW, Math.min(px(360), Math.round(availW * 0.5f))) : Math.min(availW, px(420));
@@ -397,6 +413,7 @@ final class Companion {
 			book.setY(by);
 			if (turned || unplaced) dodgeSoon();
 			boolean bandOpen = band(w, h) && panel.getVisibility() == View.VISIBLE;
+			bandHead(bandOpen && foot.getVisibility() != View.GONE);
 			book.setVisibility(bandOpen ? View.INVISIBLE : View.VISIBLE);
 			if (panel.getVisibility() != View.VISIBLE) {
 				applyRoom(0);
@@ -422,7 +439,7 @@ final class Companion {
 			float[] wf = { 1f };
 			float[] hf = { 1f, 0.8f, 0.65f, 0.5f, 0.4f };
 			// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
-			int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + panel.getChildAt(0).getMeasuredHeight() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
+			int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
 			int minH = Math.min(natH, fixedH + (snapLine > 0 ? px(4) + 2 * snapLine : px(80)));
 			for (float fw : wf) {
 				for (float fh : hf) {
@@ -542,6 +559,8 @@ final class Companion {
 		boolean touch = own || inTouch;
 		// a pill or a card that is a button: all of it counts (its text is inside)
 		if (own && v instanceof ViewGroup && (long) (cr - cl) * (cb - ct) < (long) clip[2] * clip[3] / 6) out.add(new Obs(cl, ct, cr, cb, 300));
+		// a text button: the whole button counts, not only its text (the book must not sit on its edge or on its "+")
+		else if (own && v instanceof TextView && !(v instanceof EditText) && (long) (cr - cl) * (cb - ct) < (long) clip[2] * clip[3] / 6) out.add(new Obs(cl, ct, cr, cb, 300));
 		if (v instanceof EditText) out.add(new Obs(cl, ct, cr, cb, 400));
 		else if (v instanceof TextView) {
 			TextView tv = (TextView) v;
@@ -583,6 +602,29 @@ final class Companion {
 
 	/** Soon, once the page under has been laid out. */
 	private int roomNow;
+
+	/** Sideways, with a hint: the title row goes away and the minimize button joins the foot row, so the band is lower. */
+	private void bandHead(boolean on) {
+		if (on == merged || headRow == null || minBtn == null) return;
+		if (on) {
+			if (foot.getChildCount() == 0 || !(foot.getChildAt(0) instanceof LinearLayout)) return;
+			merged = true;
+			headRow.setVisibility(View.GONE);
+			if (minBtn.getParent() instanceof ViewGroup) ((ViewGroup) minBtn.getParent()).removeView(minBtn);
+			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, px(48));
+			lp.leftMargin = px(12);
+			((LinearLayout) foot.getChildAt(0)).addView(minBtn, lp);
+		} else {
+			merged = false;
+			headRow.setVisibility(View.VISIBLE);
+			if (minBtn.getParent() instanceof ViewGroup) ((ViewGroup) minBtn.getParent()).removeView(minBtn);
+			headRow.addView(minBtn, new LinearLayout.LayoutParams(-2, px(48)));
+		}
+	}
+
+	private int headH() {
+		return headRow == null || headRow.getVisibility() == View.GONE ? 0 : headRow.getMeasuredHeight();
+	}
 
 	/** The page above the band: the host shrinks its pages by the height of the band (0 when there is no band). */
 	private void applyRoom(final int bottom) {
@@ -635,9 +677,9 @@ final class Companion {
 	 * and the first button (Save is the mark of that row). Null when the row has no gap that wide.
 	 */
 	private float[] home() {
-		// Fermier 3.0: its window is a sheet whose top row has no gap that fits the book at the larger text sizes (and the row's buttons are wider than their text): not used
-		if (host.f3()) return null;
 		int bp = layer.bookPx();
+		// Fermier 3.0: its window is a sheet whose top row has no gap that fits the book at the larger text sizes: the book starts in the free corner, beside the (?)
+		if (host.f3()) return new float[] { layer.clampX(layer.right() - bp - px(HelpButton.SIZE + 12)), layer.clampY(layer.bottom() - bp) };
 		List<Obs> obs = obstacles();
 		Obs save = null;
 		for (Obs o : obs) if (o.w == 4000 && (save == null || o.t < save.t)) save = o;
@@ -779,6 +821,7 @@ final class Companion {
 	}
 
 	private void show(String head) {
+		bandHead(false);
 		title.setText(head);
 		open = true;
 		foot.setVisibility(footUsed ? View.VISIBLE : View.GONE);
@@ -805,6 +848,7 @@ final class Companion {
 		});
 		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
 		lp.topMargin = px(6);
+		if (into != null) lp.bottomMargin = px(4); // the foot row is a little lower than its button, so the button's edge is never cut
 		(into != null ? into : body).addView(b, lp);
 	}
 
@@ -1024,6 +1068,12 @@ final class Companion {
 		if (hintMarks.length > 0) {
 			highlight(hintMarks);
 			dodge();
+			// the band is open: the page, scrolled to the first part, goes on to the last one if both do not fit above the band
+			if (roomNow > 0) layer.postDelayed(new Runnable() {
+				public void run() {
+					reveal();
+				}
+			}, 120);
 			return;
 		}
 		View top = layer.getParent() instanceof ViewGroup ? (View) layer.getParent() : null;

@@ -176,6 +176,7 @@ final class EditPage {
 		LinearLayout top = row();
 		top.setPadding(px(14), px(10), px(14), px(10));
 		top.setBackground(Glass.panelBg(dark, 0, dp));
+		if (Companion.on(a) && Companion.sideways(a)) top.setMinimumHeight(px(72)); // sideways, with the guide: room for the round book in the top row
 		View x = new View(a);
 		x.setBackground(Glass.closeIcon(dark, dp));
 		x.setContentDescription(Tr.t("Close", "Închide"));
