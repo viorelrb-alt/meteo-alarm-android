@@ -1,0 +1,228 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.res.AssetManager;
+import android.net.Uri;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
+import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
+import org.robolectric.android.controller.ActivityController;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.GraphicsMode;
+import org.robolectric.shadows.ShadowLooper;
+import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Crops;
+import ro.meteoalarm.android.core.Farm;
+import java.io.File;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Locale;
+
+/** v2.360: seasons and their comparison, the parcels' backup copy, the active substance, the tutorial's records. -Dts -Ddark -Dout [-Dtablet | -Dsmall] [-Dlang=de] */
+@RunWith(RobolectricTestRunner.class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = 33, manifest = Config.NONE)
+public class TourShotTest {
+	private int pw = 1152, ph = 2400, lw = 2410, lh = 1017;
+	private Activity a;
+	private boolean dark, land;
+	private String out, lang;
+
+	private void size() {
+		int w = land ? lw : pw, h = land ? lh : ph;
+		RuntimeEnvironment.setQualifiers((lang.equals("ro") ? "ro-rRO-" : lang + "-") + "w" + w / 3 + "dp-h" + h / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
+		a.getResources().getDisplayMetrics().widthPixels = w;
+		a.getResources().getDisplayMetrics().heightPixels = h;
+	}
+
+	private void turn(boolean l) {
+		land = l;
+		size();
+		a.onConfigurationChanged(a.getResources().getConfiguration());
+		ShadowLooper.idleMainLooper();
+	}
+
+	private FrameLayout root() throws Exception {
+		Field f = FarmActivity.class.getDeclaredField("root");
+		f.setAccessible(true);
+		return (FrameLayout) f.get(a);
+	}
+
+	private void shot(String name) throws Exception {
+		CropShotTest.shot(root(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+	}
+
+	/** Lays the page out at the screen's size, as a phone would between two taps. */
+	private void layout() throws Exception {
+		View r = root();
+		int w = land ? lw : pw, h = land ? lh : ph;
+		r.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
+		r.layout(0, 0, w, h);
+		r.getViewTreeObserver().dispatchOnPreDraw();
+		ShadowLooper.idleMainLooper();
+	}
+
+	private static <T> void all(View v, Class<T> c, List<T> to) {
+		if (c.isInstance(v)) to.add(c.cast(v));
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
+	}
+
+	/** The top window (or the page). */
+	private View top() throws Exception {
+		return root().getChildAt(root().getChildCount() - 1);
+	}
+
+	private TextView find(View in, String text) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		for (TextView t : l) if (t.getText().toString().startsWith(text)) return t;
+		return null;
+	}
+
+	private void tap(String text) throws Exception {
+		TextView t = find(top(), text);
+		if (t == null) t = find(root(), text);
+		if (t == null) throw new AssertionError("no text " + text);
+		View v = t;
+		while (v != null && !v.hasOnClickListeners()) v = (View) v.getParent();
+		v.performClick();
+		ShadowLooper.idleMainLooper();
+	}
+
+	private void bottom() throws Exception {
+		shot("scroll");
+		List<ScrollView> l = new ArrayList<ScrollView>();
+		all(top(), ScrollView.class, l);
+		for (ScrollView s : l) s.scrollTo(0, 100000);
+	}
+
+	private static String today() {
+		return String.format(Locale.US, "%tF", new java.util.Date());
+	}
+
+	private CropUi ui() throws Exception {
+		Field cu = FarmActivity.class.getDeclaredField("crops");
+		cu.setAccessible(true);
+		return (CropUi) cu.get(a);
+	}
+
+	private UiKit.Sheet sheetOf(CropUi ui) throws Exception {
+		Field f = CropUi.class.getDeclaredField("sheet");
+		f.setAccessible(true);
+		return (UiKit.Sheet) f.get(ui);
+	}
+
+	/** Opens the window's tour and goes through every step: a shot of each, and the card is on the screen. */
+	private void walk(String name) throws Exception {
+		UiKit.Sheet sh = sheetOf(ui());
+		layout();
+		check(sh != null && sh.help != null, name + ": the (?) has no tour");
+		shot(name + "-0-window");
+		sh.help.run();
+		ShadowLooper.idleMainLooper();
+		layout();
+		int n = 0;
+		for (; n < 14; n++) {
+			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+			layout();
+			shot(name + "-" + (n + 1));
+			TextView nx = find(root(), ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
+			if (nx == null) nx = find(root(), ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
+			check(nx != null, name + ": no card at step " + n);
+			boolean last = nx.getText().toString().startsWith(ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
+			// the two buttons are only as wide as their words
+			check(nx.getWidth() < root().getWidth() / 2 && nx.getWidth() > 0, name + ": Next is " + nx.getWidth() + " px wide");
+			nx.performClick();
+			ShadowLooper.idleMainLooper();
+			if (last) break;
+		}
+		System.out.println("TOUR " + name + ": " + (n + 1) + " steps");
+		check(n + 1 >= 2, name + ": too few steps");
+	}
+
+	private static void check(boolean ok, String what) {
+		if (!ok) throw new AssertionError(what);
+	}
+
+	@Test
+	public void run() throws Exception {
+		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
+		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
+		m.setAccessible(true);
+		m.invoke(am, System.getProperty("apk"));
+		dark = Boolean.getBoolean("dark");
+		out = System.getProperty("out", "/tmp/s");
+		lang = System.getProperty("lang", "ro");
+		if (Boolean.getBoolean("tablet")) {
+			pw = 2400;
+			ph = 3780;
+			lw = 3840;
+			lh = 2250;
+		}
+		if (Boolean.getBoolean("small")) {
+			pw = 1080;
+			ph = 1848;
+			lw = 1920;
+			lh = 1008;
+		}
+		land = Boolean.getBoolean("land");
+		RuntimeEnvironment.setQualifiers("ro-rRO-port-xxhdpi");
+		java.util.Locale.setDefault(new java.util.Locale("ro", "RO"));
+		Activity app = Robolectric.buildActivity(Activity.class).setup().get();
+		TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
+		Parcels.Parcel p = new Parcels.Parcel();
+		p.id = 7;
+		p.name = "Parcela 4";
+		p.lat = 44.2;
+		p.lon = 27.3;
+		p.crop = "maize";
+		p.sow = Agro.plus(today(), -80);
+		p.ctype = Agro.crop("maize").type;
+		Parcels.put(app, p);
+		Fetcher.prefs(app).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", lang).commit();
+		CropStore.state(app, p);
+		Lang.apply(app);
+		CropShotTest.ev(app, 7, Crops.TREAT, "", Agro.plus(today(), -30), "product", "Fungicid X", "type", "fungicide");
+		CropShotTest.ev(app, 7, Crops.IRRIG, "", Agro.plus(today(), -20), "mm", "35");
+		StringBuilder kept = new StringBuilder();
+		for (String d = Agro.plus(today(), -90); d.compareTo(today()) <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t21\t10\t1.1\n");
+		Fetcher.write(app, "crop-7-days.txt", kept.toString());
+		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark));
+		a = ctl.get();
+		size();
+		ctl.setup();
+		ShadowLooper.idleMainLooper();
+		if (land) turn(true);
+		String only = System.getProperty("only", "");
+		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history" };
+		for (String nm : names) {
+			if (only.length() > 0 && !only.contains(nm)) continue;
+			Parcels.Parcel q = Parcels.get(a, 7);
+			CropUi u = ui();
+			if (nm.equals("irrigation")) u.irrigation(q, null);
+			else if (nm.equals("measurement")) u.measurement(q, null);
+			else if (nm.equals("treatment")) u.treatment(q, null);
+			else if (nm.equals("note")) u.note(q, null);
+			else if (nm.equals("phase")) u.phase(q, 0);
+			else if (nm.equals("harvest")) u.harvest(q, 0);
+			else if (nm.equals("lost")) u.lost(q, 0);
+			else if (nm.equals("history")) u.history(q);
+			ShadowLooper.idleMainLooper();
+			walk(nm);
+			sheetOf(u).close();
+			ShadowLooper.idleMainLooper();
+		}
+	}
+}

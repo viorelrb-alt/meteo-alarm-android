@@ -909,6 +909,7 @@ final class UiKit {
 			// Viorel 30.12: matte also over a list: the Cancel pill is one solid colour (the veil laid on the page's)
 			cancel.setBackground(round(UiKit.solid(Glass.disc(dark), page), px(25), edge));
 			save = button(saveLabel, true);
+			Tour.mark(save, "save");
 			save.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					run.run();

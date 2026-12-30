@@ -303,10 +303,12 @@ final class Tour {
 				else end();
 			}
 		});
-		nav.addView(back, new LinearLayout.LayoutParams(0, px(48), 1));
-		LinearLayout.LayoutParams nl = new LinearLayout.LayoutParams(0, px(48), 1);
-		nl.leftMargin = px(10);
-		nav.addView(next, nl);
+		// v3.030.06 (Viorel 30.12): the two buttons only as wide as their words ("Back" on the left, "Next" on the right)
+		back.setPadding(px(22), 0, px(22), 0);
+		next.setPadding(px(22), 0, px(22), 0);
+		nav.addView(back, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)));
+		nav.addView(new View(a), new LinearLayout.LayoutParams(0, 1, 1));
+		nav.addView(next, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)));
 		LinearLayout.LayoutParams nvl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 		nvl.topMargin = px(10);
 		nvl.rightMargin = px(4);
