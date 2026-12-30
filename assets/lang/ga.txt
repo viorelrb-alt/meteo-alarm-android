@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Níl Google Drive ar 
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	Osclaíonn “Easpórtáil chuig Google Drive” an aip Drive láithreach. Liostaíonn “Iompórtáil ó chóip” na cóipeanna a shábháil tú freisin, agus osclaítear “Roghnaigh comhad” san áit ar shábháil tú an chóip dheireanach.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Faoi bhun, cuireann “Paistí tástála” 3 phaiste darb ainm PROBĂ le stair roinnt blianta leis, chun Compáraigh séasúir a thriail; bainíonn sé siúd amháin.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Faoi bhun, cuireann “Paistí tástála” 3 phaiste le stair roinnt blianta leis.
+Nothing to import in this file	Níl aon rud le hiompórtáil sa chomhad seo

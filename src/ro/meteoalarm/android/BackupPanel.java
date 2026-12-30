@@ -254,6 +254,7 @@ final class BackupPanel {
 		}
 		if (sel != null) {
 			ScrollView sv = new ScrollView(ctx);
+			sv.setScrollBarStyle(View.SCROLLBARS_OUTSIDE_INSET); // Viorel 30.12: the bar beside the rows, not over the switches
 			rows = new LinearLayout(ctx);
 			rows.setOrientation(LinearLayout.VERTICAL);
 			rows.setBackground(Glass.cardBg(dark, 18 * dp, dp));
@@ -625,14 +626,16 @@ final class BackupPanel {
 		int[] n = Backup.what(ctx, o);
 		String[] ti = titles(), su = subs();
 		String in = Tr.t("in the file: ", "în fișier: ");
+		int shown = 0;
 		for (int k : Backup.ORDER) {
 			if (k == Backup.LOG) continue;
 			boolean has = n[k] > 0;
 			sel.on[k] = has;
+			if (!has) continue; // Viorel 30.12: what the file does not hold is not drawn
+			shown++;
 			String sub;
 			View list = null;
-			if (!has) sub = Tr.t("not in the file", "nu e în fișier");
-			else if (k == Backup.TOWNS) {
+			if (k == Backup.TOWNS) {
 				final java.util.List<String> tl = new java.util.ArrayList<String>();
 				java.util.List<String[]> td = new java.util.ArrayList<String[]>();
 				String[] keys = { "myCities", "favs", "favsUS" };
@@ -683,6 +686,12 @@ final class BackupPanel {
 			else if (k == Backup.LOOK || k == Backup.ALERT || k == Backup.MAPS) sub = in + n[k] + " " + Tr.t("settings", "setări");
 			else sub = in + n[k];
 			row(ti[k], sub, sel.on, k, has, null);
+		}
+		if (shown == 0) {
+			TextView none = text(15, false, ink());
+			none.setText(Tr.t("Nothing to import in this file", "Nu e nimic de importat în acest fișier"));
+			none.setPadding(px(14), px(14), px(14), px(14));
+			rows.addView(none);
 		}
 		show();
 	}
@@ -856,8 +865,8 @@ final class BackupPanel {
 						btns.addView(who, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 					}
 					View bt = buttons.get(i);
-					bt.setPadding(px(land ? 26 : 12), 0, px(land ? 26 : 12), 0);
-					LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(land ? ViewGroup.LayoutParams.WRAP_CONTENT : ViewGroup.LayoutParams.MATCH_PARENT, px(50));
+					bt.setPadding(px(26), 0, px(26), 0);
+					LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(50)); // Viorel 30.12: only as wide as the words
 					bl.topMargin = land ? (i == 0 ? 0 : px(10)) : px(!land && i == 1 ? 6 : 10);
 					btns.addView(bt, bl);
 				}

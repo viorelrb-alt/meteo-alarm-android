@@ -88,6 +88,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 
 	@Override
 	protected void onCreate(Bundle b) {
+		MainActivity.subs++;
 		Demo3.on(this); // v3.030: the trial day holds from the first screen
 		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
@@ -693,6 +694,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 
 	@Override
 	protected void onDestroy() {
+		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
 		stopLoc();
 		if (farmTools != null) farmTools.stop();
 		super.onDestroy();
@@ -5680,8 +5682,8 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				out.close();
 				saved(u);
 			} else {
-				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mime)
-						.putExtra(Intent.EXTRA_TITLE, pdfName);
+				Intent i = SavePlace.at(this, "doc", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mime)
+						.putExtra(Intent.EXTRA_TITLE, pdfName));
 				startActivityForResult(i, SAVE_PDF);
 			}
 		}
@@ -5695,6 +5697,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			OutputStream out = getContentResolver().openOutputStream(data.getData());
 			out.write(pdfBytes);
 			out.close();
+			SavePlace.keep(this, "doc", data.getData());
 			saved(data.getData());
 		} catch (Exception e) {
 			Log.e(this, "FERMIER", "PDF", e);

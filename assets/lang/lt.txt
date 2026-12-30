@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	„Google Drive“ n�
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Eksportuoti į Google Drive“ iškart atidaro „Drive“ programą. „Importuoti iš kopijos“ rodo ir jūsų išsaugotas kopijas, o „Pasirinkti failą“ atsidaro ten, kur išsaugojote paskutinę kopiją.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Žemiau „Bandomieji sklypai“ prideda 3 sklypus pavadinimu PROBĂ su kelerių metų istorija, kad išbandytumėte Palyginti sezonus; pašalina tik juos.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Žemiau „Bandomieji sklypai“ prideda 3 sklypus su kelerių metų istorija.
+Nothing to import in this file	Šiame faile nėra ką importuoti

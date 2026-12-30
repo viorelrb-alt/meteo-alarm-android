@@ -85,7 +85,24 @@ public final class ApkProvider extends ContentProvider {
 
 	@Override
 	public ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
-		return ParcelFileDescriptor.open(target(uri), ParcelFileDescriptor.MODE_READ_ONLY);
+		try {
+			ParcelFileDescriptor d = ParcelFileDescriptor.open(target(uri), ParcelFileDescriptor.MODE_READ_ONLY);
+			Log.i(getContext(), "PROVIDER", "openFile " + uri.getLastPathSegment() + " de la " + who() + " mod " + mode + " ok");
+			return d;
+		} catch (FileNotFoundException e) {
+			Log.i(getContext(), "PROVIDER", "openFile " + uri + " de la " + who() + " lipsește");
+			throw e;
+		}
+	}
+
+	/** The app that asks (for the log, when a mail app does not attach the file). */
+	private String who() {
+		try {
+			String p = getCallingPackage();
+			return p == null ? "?" : p;
+		} catch (Exception e) {
+			return "?";
+		}
 	}
 
 	@Override
@@ -96,19 +113,31 @@ public final class ApkProvider extends ContentProvider {
 		} catch (FileNotFoundException e) {
 			return null;
 		}
-		return n.endsWith(".txt") ? "text/plain" : n.endsWith(".json") ? "application/json" : n.endsWith(".png") ? "image/png" : n.endsWith(".jpg") ? "image/jpeg" : "application/vnd.android.package-archive";
+		String t = n.endsWith(".txt") ? "text/plain" : n.endsWith(".json") ? "application/json" : n.endsWith(".png") ? "image/png" : n.endsWith(".jpg") ? "image/jpeg" : "application/vnd.android.package-archive";
+		Log.i(getContext(), "PROVIDER", "getType " + n + " de la " + who() + " = " + t);
+		return t;
 	}
 
+	/** Only the columns asked for, in the order asked (a mail app that reads by position got the wrong one before). */
 	@Override
 	public Cursor query(Uri uri, String[] projection, String sel, String[] args, String sort) {
-		MatrixCursor c = new MatrixCursor(new String[] { OpenableColumns.DISPLAY_NAME, OpenableColumns.SIZE });
+		String[] cols = projection == null || projection.length == 0 ? new String[] { OpenableColumns.DISPLAY_NAME, OpenableColumns.SIZE } : projection;
+		MatrixCursor c = new MatrixCursor(cols);
 		File f;
 		try {
 			f = target(uri);
 		} catch (FileNotFoundException e) {
+			Log.i(getContext(), "PROVIDER", "query " + uri + " de la " + who() + " lipsește");
 			return c;
 		}
-		c.addRow(new Object[] { f.getName(), f.length() });
+		Object[] row = new Object[cols.length];
+		for (int k = 0; k < cols.length; k++) {
+			if (OpenableColumns.DISPLAY_NAME.equals(cols[k])) row[k] = f.getName();
+			else if (OpenableColumns.SIZE.equals(cols[k])) row[k] = f.length();
+			else row[k] = null;
+		}
+		c.addRow(row);
+		Log.i(getContext(), "PROVIDER", "query " + f.getName() + " " + f.length() + " B de la " + who() + " coloane " + java.util.Arrays.toString(cols));
 		return c;
 	}
 

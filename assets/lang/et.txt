@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive’i pole
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Ekspordi Google Drive’i” avab kohe Drive’i rakenduse. „Impordi koopiast” loetleb ka sinu salvestatud koopiad ning „Vali fail” avaneb seal, kuhu viimase koopia salvestasid.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Selle all lisab „Katsepõllud” 3 põldu nimega PROBĂ mitme aasta ajalooga, et proovida Võrdle hooaegu; eemaldab ainult need.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Selle all lisab „Katsepõllud” 3 põldu mitme aasta ajalooga.
+Nothing to import in this file	Selles failis pole midagi importida

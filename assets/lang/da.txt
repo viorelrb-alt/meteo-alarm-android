@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive er ikke 
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	»Eksportér til Google Drive« åbner Drive-appen med det samme. »Importér fra en kopi« viser også de kopier, du har gemt, og »Vælg en fil« åbner, hvor du gemte den seneste kopi.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Under den tilføjer »Prøvemarker« 3 marker med navnet PROBĂ med flere års historik, så du kan prøve Sammenlign sæsoner; kun de fjernes.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Under den tilføjer »Prøvemarker« 3 marker med flere års historik.
+Nothing to import in this file	Der er intet at importere i denne fil

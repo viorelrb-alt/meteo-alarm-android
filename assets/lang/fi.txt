@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive ei ole t
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	”Vie Google Driveen” avaa Drive-sovelluksen heti. ”Tuo kopiosta” näyttää myös tallentamasi kopiot, ja ”Valitse tiedosto” avautuu sinne, minne tallensit viimeisimmän kopion.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Sen alla ”Koelohkot” lisää 3 lohkoa nimeltä PROBĂ usean vuoden historialla, jotta voit kokeilla Vertaa kausia; vain ne poistetaan.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Sen alla ”Koelohkot” lisää 3 lohkoa usean vuoden historialla.
+Nothing to import in this file	Tiedostossa ei ole mitään tuotavaa

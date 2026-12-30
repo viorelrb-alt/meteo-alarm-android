@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive mhuwiex 
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	“Esporta lil Google Drive” jiftaħ direttament l-app Drive. “Importa minn kopja” jelenka wkoll il-kopji li ssejvjajt, u “Agħżel fajl” jinfetaħ fejn issejvjajt l-aħħar kopja.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Taħtu, “Biċċiet ta’ prova” iżid 3 biċċiet jismu PROBĂ b’storja ta’ diversi snin, biex tipprova Qabbel l-istaġuni; ineħħi lil dawn biss.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Taħtu, “Biċċiet ta’ prova” iżid 3 biċċiet b’storja ta’ diversi snin.
+Nothing to import in this file	M’hemm xejn x’timporta f’dan il-fajl

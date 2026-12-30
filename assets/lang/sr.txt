@@ -3349,3 +3349,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive nije na 
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Izvezi na Google Drive” odmah otvara aplikaciju Drive. „Uvezi iz kopije” prikazuje i kopije koje ste sačuvali, a „Izaberi datoteku” se otvara tamo gde ste sačuvali poslednju kopiju.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Ispod toga „Probne parcele” dodaju 3 parcele pod imenom PROBĂ sa višegodišnjom istorijom, da isprobate Uporedi sezone; brišu samo njih.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Ispod toga „Probne parcele” dodaju 3 parcele sa višegodišnjom istorijom.
+Nothing to import in this file	У овој датотеци нема ничега за увоз

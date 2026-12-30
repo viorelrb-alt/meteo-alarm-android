@@ -360,6 +360,69 @@ public class DragShotTest {
 		check(n > 20 && new String(b, 0, n, "UTF-8").contains("meteo-alarm-android"), "the address gives the data, not the app");
 	}
 
+	/** v3.030.04: the log window (buttons as wide as their words), the import window without empty rows, the provider's columns. */
+	private void panels() throws Exception {
+		java.io.File lf = Log.exportFile(a);
+		android.net.Uri u = ApkProvider.logUri(lf.getName());
+		android.database.Cursor c = a.getContentResolver().query(u, new String[] { android.provider.OpenableColumns.SIZE, android.provider.OpenableColumns.DISPLAY_NAME }, null, null, null);
+		check(c != null && c.moveToFirst() && c.getColumnCount() == 2 && c.getColumnName(0).equals("_size") && c.getString(1).equals(lf.getName()), "the provider gives the columns asked, in order");
+		c.close();
+		c = a.getContentResolver().query(u, null, null, null, null);
+		check(c.moveToFirst() && c.getColumnCount() == 2 && c.getColumnName(0).equals("_display_name"), "no projection: name and size");
+		c.close();
+		BackupPanel.Done none = new BackupPanel.Done() {
+			public void run(Backup.Sel sel, int b) {
+			}
+		};
+		android.graphics.Typeface reg = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Regular.ttf"), bold = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Bold.ttf");
+		BackupPanel lp = new BackupPanel(a, dark, reg, bold, null);
+		lp.log(Log.export(a), none);
+		shotDialog(lp, "win-log");
+		ArrayList<TextView> l = new ArrayList<TextView>();
+		all(((android.app.Dialog) get(lp, "d")).getWindow().getDecorView(), TextView.class, l);
+		for (TextView t : l) if (t.getText().toString().contains(Tr.t("Share", "Trimite")) && t.isClickable()) {
+			check(t.getWidth() < (land ? lw : pw) * 0.8f, "the log button is as wide as its words (" + t.getWidth() + ")");
+			check(t.getLineCount() == 1, "the log button on one line");
+		}
+		((android.app.Dialog) get(lp, "d")).dismiss();
+		BackupPanel ip = new BackupPanel(a, dark, reg, bold, null);
+		ip.imports(new org.json.JSONObject(Backup.export(a, ParcelCopy.sel())), "test", none);
+		shotDialog(ip, "win-import");
+		l.clear();
+		all(((android.app.Dialog) get(ip, "d")).getWindow().getDecorView(), TextView.class, l);
+		for (TextView t : l) check(!t.getText().toString().contains(Tr.t("not in the file", "nu e în fișier")), "no empty rows");
+		((android.app.Dialog) get(ip, "d")).dismiss();
+		BackupPanel ep = new BackupPanel(a, dark, reg, bold, null);
+		ep.imports(new org.json.JSONObject(), "test", none);
+		shotDialog(ep, "win-import-empty");
+		l.clear();
+		all(((android.app.Dialog) get(ep, "d")).getWindow().getDecorView(), TextView.class, l);
+		boolean said = false;
+		for (TextView t : l) said |= t.getText().toString().equals(Tr.t("Nothing to import in this file", "Nu e nimic de importat în acest fișier"));
+		check(said, "an empty file says so");
+		((android.app.Dialog) get(ep, "d")).dismiss();
+	}
+
+	private void shotDialog(BackupPanel p, String name) throws Exception {
+		View v = ((android.app.Dialog) get(p, "d")).getWindow().getDecorView();
+		CropShotTest.shot(v, land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+	}
+
+	/** Screen off 10 s while another screen of the app is open: the main page does not close. */
+	private void keepOpen() throws Exception {
+		MainActivity m = Robolectric.buildActivity(MainActivity.class).setup().get();
+		Method q = MainActivity.class.getDeclaredMethod("quitAfterScreenOff");
+		q.setAccessible(true);
+		check(MainActivity.subs > 0, "the farmer page counts as open (" + MainActivity.subs + ")");
+		q.invoke(m);
+		check(!m.isFinishing(), "main page stays while the farmer page is open");
+		int keep = MainActivity.subs;
+		MainActivity.subs = 0;
+		q.invoke(m);
+		check(m.isFinishing(), "main page closes when nothing else is open");
+		MainActivity.subs = keep;
+	}
+
 	/** Back from the farmer's page when it is the only activity: the main page opens. */
 	private void taskRoot() throws Exception {
 		org.robolectric.Shadows.shadowOf(a).clearNextStartedActivities();
@@ -774,7 +837,7 @@ public class DragShotTest {
 				layout();
 				String o = "-" + n + (l ? "-l" : "");
 				shot("select" + o);
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); taskRoot(); probeCheck(); }
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); taskRoot(); keepOpen(); probeCheck(); }
 				if (n == 7 && l) dragCols();
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);

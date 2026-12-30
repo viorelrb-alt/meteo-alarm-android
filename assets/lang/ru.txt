@@ -3349,3 +3349,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive нет �
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	«Экспорт в Google Drive» сразу открывает приложение Drive. «Импорт из копии» показывает и сохранённые вами копии, а «Выбрать файл» открывается там, где вы сохранили последнюю копию.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Ниже «Пробные участки» добавляют 3 участка с названием PROBĂ с историей за несколько лет, чтобы попробовать «Сравнить сезоны»; удаляют только их.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Ниже «Пробные участки» добавляют 3 участка с историей за несколько лет.
+Nothing to import in this file	В этом файле нечего импортировать

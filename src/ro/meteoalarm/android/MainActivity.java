@@ -1592,7 +1592,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				out.write(saveBytes);
 				out.close();
 				statsSaved(u);
-			} else startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(saveMime).putExtra(Intent.EXTRA_TITLE, saveName), REQ_SAVE_STATS);
+			} else startActivityForResult(SavePlace.at(this, "doc", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(saveMime).putExtra(Intent.EXTRA_TITLE, saveName)), REQ_SAVE_STATS);
 		} catch (Exception e) {
 			Log.e(this, "FERMIER", "export statistici", e);
 			note(Tr.t("The file could not be saved: ", "Fișierul nu a putut fi salvat: ") + e.getClass().getSimpleName(), 3000);
@@ -1646,6 +1646,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				java.io.OutputStream out = getContentResolver().openOutputStream(data.getData());
 				out.write(saveBytes);
 				out.close();
+				SavePlace.keep(this, "doc", data.getData());
 				statsSaved(data.getData());
 			} catch (Exception e) {
 				Log.e(this, "FERMIER", "export statistici", e);
@@ -1658,6 +1659,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Log.markSeen(this);
 				out.write(Log.export(this).getBytes("UTF-8"));
 				out.close();
+				SavePlace.keep(this, "log", data.getData());
 				Log.i(this, "JURNAL", "salvat pe telefon");
 				note(Tr.t("Log saved", "Jurnal salvat"), 2000);
 			} catch (Exception e) {
@@ -3562,9 +3564,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		return NavService.running();
 	}
 
+	/** Farm, Towns and Log screens open over the main one (Viorel 30.12: Back must not leave the app). */
+	static int subs;
+
 	private void quitAfterScreenOff() {
 		screenOffAt = 0;
 		closeWindows();
+		if (subs > 0) return; // another screen of the app is open: it stays
 		if (navActive()) return; // the navigation goes on: the app does not close, the window stays
 		if (updater != null && updater.working()) return; // an update being downloaded goes on
 		Log.i(this, "APP", "închisă: ecranul a fost stins 10 s");
@@ -4962,7 +4968,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					}
 					return;
 				}
-				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain").putExtra(Intent.EXTRA_TITLE, Log.exportName());
+				Intent i = SavePlace.at(MainActivity.this, "log", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain").putExtra(Intent.EXTRA_TITLE, Log.exportName()));
 				try {
 					startActivityForResult(i, REQ_SAVE_LOG);
 				} catch (Exception e) {

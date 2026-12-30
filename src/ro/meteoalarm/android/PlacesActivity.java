@@ -88,7 +88,14 @@ public final class PlacesActivity extends Activity {
 	private int orient;
 
 	@Override
+	protected void onDestroy() {
+		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
+		super.onDestroy();
+	}
+
+	@Override
 	protected void onCreate(Bundle b) {
+		MainActivity.subs++;
 		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
 		prefs = Fetcher.prefs(this);

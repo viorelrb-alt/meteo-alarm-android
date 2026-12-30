@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	O Google Drive não e
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	«Exportar para o Google Drive» abre logo a app Drive. «Importar de uma cópia» também lista as cópias que guardou, e «Escolher um ficheiro» abre onde guardou a última cópia.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Por baixo, «Parcelas de teste» adiciona 3 parcelas chamadas PROBĂ com vários anos de histórico, para experimentar Comparar campanhas; remove só essas.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Por baixo, «Parcelas de teste» adiciona 3 parcelas com vários anos de histórico.
+Nothing to import in this file	Não há nada para importar neste ficheiro

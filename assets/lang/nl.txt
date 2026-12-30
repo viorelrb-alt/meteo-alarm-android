@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive staat ni
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	‘Exporteren naar Google Drive’ opent meteen de Drive-app. ‘Importeren uit een kopie’ toont ook de kopieën die u opsloeg, en ‘Kies een bestand’ opent waar u de laatste kopie opsloeg.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Daaronder voegt ‘Proefpercelen’ 3 percelen genaamd PROBĂ met meerdere jaren geschiedenis toe, om Seizoenen vergelijken uit te proberen; alleen die worden verwijderd.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Daaronder voegt ‘Proefpercelen’ 3 percelen met meerdere jaren geschiedenis toe.
+Nothing to import in this file	Er valt niets te importeren in dit bestand

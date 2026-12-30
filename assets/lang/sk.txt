@@ -3415,3 +3415,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive nie je v
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Exportovať na Google Drive“ hneď otvorí aplikáciu Drive. „Importovať z kópie“ ukazuje aj kópie, ktoré ste uložili, a „Vybrať súbor“ sa otvorí tam, kam ste uložili poslednú kópiu.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Pod tým „Skúšobné pozemky“ pridajú 3 pozemky s názvom PROBĂ s históriou niekoľkých rokov, aby ste vyskúšali Porovnať sezóny; odstránia len ich.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Pod tým „Skúšobné pozemky“ pridajú 3 pozemky s históriou niekoľkých rokov.
+Nothing to import in this file	V tomto súbore nie je nič na import

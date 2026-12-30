@@ -3349,3 +3349,4 @@ Google Drive is not on this phone: choose where to send it	Google Drive bu telef
 Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	“Google Drive’a aktar” doğrudan Drive uygulamasını açar. “Kopyadan içe aktar” kaydettiğiniz kopyaları da listeler, “Dosya seç” ise son kopyayı kaydettiğiniz yerde açılır.
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Altında “Deneme parselleri”, Sezonları karşılaştır’ı denemek için PROBĂ adlı, birkaç yıllık geçmişi olan 3 parsel ekler; yalnızca onları siler.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Altında “Deneme parselleri” birkaç yıllık geçmişi olan 3 parsel ekler.
+Nothing to import in this file	Bu dosyada içe aktarılacak bir şey yok
