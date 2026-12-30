@@ -89,6 +89,7 @@ public final class PlacesActivity extends Activity {
 
 	@Override
 	protected void onDestroy() {
+		if (guestBot != null) guestBot.release();
 		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
 		super.onDestroy();
 	}
@@ -262,7 +263,8 @@ public final class PlacesActivity extends Activity {
 						}
 						ui.post(new Runnable() {
 							public void run() {
-								if (found == null && mode != null && !"map".equals(mode) && !isFinishing()) showList();
+								// not under a running tutorial: the page built again would end it
+								if (found == null && mode != null && !"map".equals(mode) && !isFinishing() && !(tour != null && tour.active())) showList();
 							}
 						});
 					}
@@ -1398,7 +1400,11 @@ public final class PlacesActivity extends Activity {
 	private HelpButton helpBtn;
 
 	/** The (?) at the bottom right of the page just built; hidden while the keyboard is open. */
+	private Companion guestBot;
+
 	private void helpButton() {
+		if (guestBot == null) guestBot = Companion.guest(this, root, dark);
+		else guestBot.reattach();
 		helpBtn = HelpButton.add(this, root, dark, new View.OnClickListener() {
 			public void onClick(View v) {
 				Log.i(PlacesActivity.this, "TUTORIAL", "butonul (?) pe localități: " + mode);
@@ -3306,7 +3312,7 @@ public final class PlacesActivity extends Activity {
 			v.setEllipsize(android.text.TextUtils.TruncateAt.END);
 			v.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
 		}
-		v.setPadding(px(20), px(6), px(HelpButton.SIZE + 4), px(14)); // the (?) button stands at its right
+		v.setPadding(px(20), px(6), px(HelpButton.SIZE + 4 + 37), px(14)); // the (?) button and the robot's stand at its right
 		return v;
 	}
 

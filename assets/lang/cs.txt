@@ -3390,6 +3390,66 @@ Losses, kg/ha	Ztráty, kg/ha
 Observed	Pozorováno
 How much	Kolik
 Counted	Spočítáno
+Minimize	Minimalizovat
+Guide: touch to open, hold and drag to move	Průvodce: klepnutím otevřete, podržením a tažením přesunete
+Stop the guide	Zastavit průvodce
+Add a parcel	Přidat pozemek
+Note a work	Zapsat práci
+Choose a crop	Vybrat plodinu
+Look at "Today"	Zobrazit „Dnes“
+Look at the Statistics	Zobrazit statistiku
+Copy and export	Kopie a export
+Exit Farmer mode	Opustit režim zemědělce
+What do you want to do now?	Co chcete nyní dělat?
+Which work?	Jakou práci?
+Which parcel?	Který pozemek?
+Got it	Rozumím
+In this window	V tomto okně
+What else do you want?	Co dalšího chcete dělat?
+What does it mean?	Co to znamená?
+Where does the number come from?	Odkud je to číslo?
+When was it updated?	Kdy se to aktualizovalo?
+Take me to…	Vezmi mě na…
+What do I want to do?	Co chci dělat?
+How can I help?	Jak mohu pomoci?
+Other questions	Další otázky
+The parcels	Pozemky
+"Today" of this parcel	„Dnes“ tohoto pozemku
+Statistics of this parcel	Statistika tohoto pozemku
+Edit this parcel	Upravit tento pozemek
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Pokud jste přípravek už zapsali, je zaškrtnutý s dávkou: zkontrolujte a stiskněte Uložit. Jinak ho zapište v úplném formuláři.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Vyberte plodinu a datum setí. Uloží se do historie pozemku. Potom Uložit.
+Check the harvest date. Moisture and losses are optional. Then Save.	Zkontrolujte datum sklizně. Vlhkost a ztráty jsou volitelné. Potom Uložit.
+Check the harvest date, then Save.	Zkontrolujte datum sklizně, potom Uložit.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Zapište dodanou vodu v mm a datum. Vstupuje do vodní bilance. Potom Uložit.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Zapište, co jste změřili: déšť, vlhkost půdy, nejnižší a nejvyšší teplotu. Déšť a teploty nahradí pro ten den hodnoty z modelu. Potom Uložit.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Vyberte, co jste viděli: plevel, chorobu, škůdce nebo rostliny na m². Potom Uložit.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Zapište přípravek. Účinná látka, dávka a ochranná lhůta jsou volitelné. Potom Uložit.
+Write your note and Save. It stays in the parcel's history.	Napište poznámku a uložte. Zůstane v historii pozemku.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Seznam vašich pozemků s plodinou a její fází u každého. Klepnutím pozemek otevřete. + přidá pozemek na mapě.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Provozní: okno pro postřik na příští hodiny a co dělat dnes. Skóre vychází z větru, vysychání kapek (Delta-T, Stull 2011) a teploty. Zelená je dobře, žlutá vyžaduje opatrnost, červená je varování.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Rizika: mráz, vedro, vítr a riziko %1 do 48 hodin, z předpovídaných hodin mokrého listu. Jsou to odhady z meteorologických modelů: zkontrolujte v poli.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Dnes: co je dnes třeba udělat, pozemek po pozemku. Každý řádek říká proč, například že zralost se odhaduje od data.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Deník: každý záznam každého pozemku, nejnovější první. Tlačítka nahoře je filtrují podle druhu.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Produkce: očekávaný den sklizně, vypočtený ze sum teplot od setí, nebo datum, které jste nastavili v Upravit pozemek.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historie: sezóny pozemku, jejich srovnání, všechny záznamy a exporty.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Upravit pozemek: název, plocha, rozdělení, souřadnice, plodina, odrůda a datum setí. Změna plodiny nebo data setí se zapíše do historie pozemku; dřívější údaje tam zůstanou.
+Here you note what you did on the parcels and read what the app works out for them.	Zde zapisujete, co jste na pozemcích udělali, a čtete, co pro ně aplikace počítá.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Voda a půda: zásoba vody v půdě je odhad. Aplikace vaši půdu nezná a předpokládá %1 mm v kořenové zóně. Začíná z poloviny plná před %2 dny, přičítá déšť a zavlažování a odečítá vodu spotřebovanou plodinou (ET0 ze zdroje počasí nebo vzorec Hargreaves–Samani, krát koeficient plodiny). Déšť, který změříte, nahradí pro ten den déšť z modelu.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Sezóna: fáze plodiny se počítá ze sum teplot, tepla nasčítaného od data setí. Vyberte plodinu a datum setí v Upravit pozemek, abyste viděli fázi.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Sezóna: fáze plodiny se počítá ze sum teplot, tepla nasčítaného od data setí. Pro %1: %2 (stupňodny). Aplikace ukazuje poslední překročenou fázi. Prahy platí pro typ plodiny, ne pro odrůdu. Jsou to odhady: zkontrolujte v poli.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Hodnoty počasí pocházejí z Open-Meteo (modely). Půda a rizika jsou odhady. Okno pro postřik je skóre z větru, vysychání kapek a teploty; riziko choroby vychází z předpovídaných hodin mokrého listu. Co zapíšete (měření, zavlažování, ošetření), je vaše a jde do historie pozemku.
+I do not have the time of this data.	Čas těchto dat nemám.
+The data of this parcel were updated at %1.	Data tohoto pozemku byla aktualizována v %1.
+The guide (farmer robot)	Průvodce (robot farmář)
+The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Robot se ptá, co chcete dělat, a zavede vás do správného okna. Klepněte na něj pro panel; podržte a táhněte pro přesun. „Zastavit průvodce“ ho vypne; ⚙︎ › Průvodce pro zemědělce ho vrátí.
+Guide for the farmer	Průvodce pro zemědělce
+On · the robot asks what you want to do	Zapnuto · robot se ptá, co chcete dělat
+Off · switch it on to have the guide back	Vypnuto · zapněte, aby se průvodce vrátil
+The robot asks what you want to do.	Robot se ptá, co chcete dělat.
+The guide for the farmer	Průvodce pro zemědělce
+On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Na stránkách zemědělce se robot ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na něj a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v něm nebo ⚙︎ › Průvodce pro zemědělce ho vypne a zapne. Nikdy sám nic nezapisuje: ukládáte jen vy.
+more ›	více ›
 Import from a copy	Importovat z kopie
 At import you choose: Add keeps what you have, Replace makes it as in the copy.	Při importu vybíráte: „Přidat“ zachová, co máte, „Nahradit“ udělá vše jako v kopii.
 Export / Import: towns and settings too ›	Export / Import: i obce a nastavení ›
@@ -3401,6 +3461,13 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Legenda vysvětluje barvy a značky na obrázku.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Výškový rozdíl, sklon a strana, ke které terén klesá. Vše jsou odhady z reliéfu.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Kde se může hromadit voda. Jestli tam stojí, řeknete v „Údaje o pozemku“.
+Hi! The tutorial shows you what you can do.	Ahoj! Návod ti ukáže, co můžeš dělat.
+Touch a lit field to fill it in.	Klepni na zvýrazněné pole a vyplň ho.
+Touch "%1" to add a work.	Klepni na „%1“ a přidej práci.
+Touch a tab to see another part.	Klepni na záložku a uvidíš další část.
+See you later!	Zatím se měj!
+Welcome! Good luck with the harvest!	Vítej! Hodně úspěchů se sklizní!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Pozdraví tě také v návodech a při spuštění režimu zemědělce; když na ni v návodu klepneš, rozloučí se. Několik krátkých rad se ukáže jednou na každé obrazovce.
 Dose (required)	Dávka (povinná)
 Write the dose and its unit, to be able to save.	Napište dávku a její jednotku, abyste mohli uložit.
 Write the dose	Napište dávku
@@ -3419,6 +3486,14 @@ Nothing to import in this file	V tomto souboru není nic k importu
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dokud držíte prst dole, karta přejde přes tolik míst, kolik chcete; uloží se, když prst zvednete, a „Zpět“ ji vrátí na místo.
 Save opens where you saved last time.	Uložit se otevře tam, kam jste uložili naposledy.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Zkušební parcely (PROBĂ) nejsou v automatických kopiích; kopie, kterou uděláte sami, je obsahuje.
+A parcels copy ends in .mpj; older .json copies still import.	Kopie parcel končí na .mpj; starší kopie .json se dál importují.
+Call the guide	Zavolat průvodce
+Don't know what to do? Touch (?)	Nevíte, co dělat? Klepněte na (?)
+Touch (?) to find out what you can do here.	Klepnutím na (?) zjistíte, co tu můžete dělat.
+You can turn the guide off in Settings › Guide for the farmer.	Průvodce můžete vypnout v Nastavení › Průvodce pro zemědělce.
+Touch a parcel to open it.	Klepnutím na parcelu ji otevřete.
+Choose "Note a work" to add a work.	Vyberte „Zapsat práci“ a přidejte práci.
+The button with the robot's face beside (?) calls the guide with a short tip.	Tlačítko s obličejem robota vedle (?) zavolá průvodce s krátkou radou.
 Yield	Výnos
 {1} t/ha more in {2}	o {1} t/ha více v {2}
 {1} t/ha less in {2}	o {1} t/ha méně v {2}

@@ -84,6 +84,33 @@ final class Tour {
 	private final float dp, fs;
 	private final int ink, dim, accent;
 	private FrameLayout ov;
+	/** v3.031: the farmer's robot watches every tutorial of its activity, whoever started it (Parcels, Statistics, Terrain...). */
+	interface Watch {
+		void started(Tour t);
+
+		void placed(Tour t);
+
+		void ended(Tour t);
+	}
+
+	static final java.util.List<Watch> watchers = new java.util.concurrent.CopyOnWriteArrayList<Watch>();
+	/** Tells every watcher (the robot of each open activity). */
+	static final Watch watch = new Watch() {
+		public void started(Tour t) {
+			for (Watch w : watchers) w.started(t);
+		}
+
+		public void placed(Tour t) {
+			for (Watch w : watchers) w.placed(t);
+		}
+
+		public void ended(Tour t) {
+			for (Watch w : watchers) w.ended(t);
+		}
+	};
+	Activity activity() {
+		return a;
+	}
 	private Dim dimView;
 	private LinearLayout card;
 	private TextView count, title, label, body, back, next;
@@ -116,6 +143,8 @@ final class Tour {
 	/** The mark of a step for which FLOOR does not hold (the part is the floating bar itself). */
 	String floorSkip;
 	private int padWas;
+	private final java.util.List<ScrollView> pages = new java.util.ArrayList<ScrollView>();
+	private final java.util.List<Integer> pagesAt = new java.util.ArrayList<Integer>();
 
 	Tour(Activity a, FrameLayout root, boolean dark, List<Step> steps, Driver drv) {
 		this.a = a;
@@ -150,10 +179,42 @@ final class Tour {
 		return at;
 	}
 
+	/** The mark of the step shown ("book": the step explains the robot itself, so its ring is not a place to keep off). */
+	String stepMark() {
+		return at >= 0 && at < steps.size() ? steps.get(at).mark : "";
+	}
+
+	/** v3.031: the card and the ring of the step shown, in window pixels (empty when no tour is shown). */
+	java.util.List<RectF> zones() {
+		java.util.List<RectF> z = new java.util.ArrayList<RectF>();
+		if (!active() || ov == null) return z;
+		int[] o = new int[2];
+		ov.getLocationInWindow(o);
+		if (card != null && card.getVisibility() == View.VISIBLE && card.getWidth() > 0)
+			z.add(new RectF(o[0] + card.getTranslationX(), o[1] + card.getTranslationY(), o[0] + card.getTranslationX() + card.getWidth(), o[1] + card.getTranslationY() + card.getHeight()));
+		RectF h = dimView == null ? null : dimView.hole();
+		if (h != null && !"book".equals(stepMark())) z.add(new RectF(o[0] + h.left, o[1] + h.top, o[0] + h.right, o[1] + h.bottom));
+		return z;
+	}
+
+	/** The ring of the step in window pixels, also when the step explains the robot (null: no ring). */
+	RectF ring() {
+		if (!active() || ov == null) return null;
+		RectF h = dimView == null ? null : dimView.hole();
+		if (h == null) return null;
+		int[] o = new int[2];
+		ov.getLocationInWindow(o);
+		return new RectF(o[0] + h.left, o[1] + h.top, o[0] + h.right, o[1] + h.bottom);
+	}
+
 	/** Starts at step AT. */
 	void start(int at) {
 		end0();
 		current = this;
+		pages.clear();
+		pagesAt.clear();
+		collect(root); // v3.031: the pages go back to where they were when the tour ends (the farmer cannot scroll them meanwhile)
+		if (watch != null) watch.started(this);
 		build();
 		root.addView(ov, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		Log.i(a, "TUTORIAL", "pornit la pasul " + at);
@@ -184,6 +245,12 @@ final class Tour {
 		end0();
 	}
 
+	/** v3.031: C is the content of a scroll view to which the running tour has added room (the window leaves its bottom padding alone). */
+	static boolean holds(View c) {
+		Tour t = current;
+		return t != null && t.padded != null && t.padded.getChildCount() > 0 && t.padded.getChildAt(0) == c;
+	}
+
 	private void unpad() {
 		if (padded != null && padded.getChildCount() > 0) {
 			View c = padded.getChildAt(0);
@@ -192,9 +259,33 @@ final class Tour {
 		padded = null;
 	}
 
+	private void collect(View v) {
+		if (v == null || v == ov) return;
+		if (v instanceof ScrollView && v.isShown()) {
+			pages.add((ScrollView) v);
+			pagesAt.add(((ScrollView) v).getScrollY());
+		}
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collect(((ViewGroup) v).getChildAt(i));
+	}
+
 	private void end0() {
 		unpad();
+		for (int i = 0; i < pages.size(); i++) {
+			final ScrollView pg = pages.get(i);
+			final int to = pagesAt.get(i);
+			if (pg.isAttachedToWindow() && pg.getScrollY() != to) pg.post(new Runnable() {
+				public void run() {
+					pg.scrollTo(0, to);
+				}
+			});
+		}
+		pages.clear();
+		pagesAt.clear();
 		if (ov != null && ov.getParent() instanceof ViewGroup) ((ViewGroup) ov.getParent()).removeView(ov);
+		if (current == this) {
+			current = null;
+			if (watch != null) watch.ended(this);
+		}
 	}
 
 	private TextView text(float sp, boolean bold, int color) {
@@ -455,6 +546,30 @@ final class Tour {
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) relay(((ViewGroup) v).getChildAt(i));
 	}
 
+	private int watchTok;
+
+	/**
+	 * v3.031: the page may move after the ring was placed (the window sets its own bottom room again on the next layout, and the
+	 * page scrolls back). The part is looked at once more after the layout: if it moved, the ring is placed again.
+	 */
+	private void watchPart(final Step s, final View t, final float l, final float tp) {
+		final int me = ++watchTok;
+		final int[] o0 = new int[2];
+		ov.getLocationInWindow(o0);
+		ov.postDelayed(new Runnable() {
+			public void run() {
+				if (!active() || me != watchTok || steps.get(at) != s || !t.isAttachedToWindow()) return;
+				int[] o = new int[2], r = new int[2];
+				ov.getLocationInWindow(o);
+				t.getLocationInWindow(r);
+				if (Math.abs((r[0] - o[0]) - l) + Math.abs((r[1] - o[1]) - tp) > px(3)) {
+					tries = 0;
+					later(30);
+				}
+			}
+		}, 220);
+	}
+
 	/** Rings the step's part (scrolled into view) and places the card, always whole on the screen and off the ring. */
 	private void place() {
 		if (!active()) return;
@@ -522,6 +637,7 @@ final class Tour {
 						return;
 					}
 				}
+				watchPart(s, t, l, tp);
 				hole = new RectF(l - px(6), tp - px(6), l + t.getWidth() + px(6), tp + t.getHeight() + px(6));
 				if (sv != null) { // only what is seen of it
 					int[] s0 = new int[2];
@@ -594,6 +710,11 @@ final class Tour {
 		}
 		zoneShown = hole == null ? null : new RectF(hole.left + r0[0], hole.top + r0[1], hole.right + r0[0], hole.bottom + r0[1]);
 		dimView.set(hole != null && hole.width() > px(16) && hole.height() > px(16) ? hole : null, dark, accent, dp);
+		if (!watchers.isEmpty()) ov.post(new Runnable() {
+			public void run() {
+				if (current == Tour.this) watch.placed(Tour.this);
+			}
+		});
 		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ch, Gravity.TOP | Gravity.LEFT));
 		card.setTranslationX(x);
 		card.setTranslationY(y);
@@ -640,6 +761,10 @@ final class Tour {
 			super(a);
 			clear.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
 			setLayerType(LAYER_TYPE_HARDWARE, null);
+		}
+
+		RectF hole() {
+			return hole;
 		}
 
 		void set(RectF hole, boolean dark, int ring, float dp) {

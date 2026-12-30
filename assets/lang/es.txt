@@ -3507,6 +3507,66 @@ Losses, kg/ha	Pérdidas, kg/ha
 Observed	Observado
 How much	Cuánto
 Counted	Contado
+Minimize	Minimizar
+Guide: touch to open, hold and drag to move	Guía: toca para abrir, mantén pulsado y arrastra para mover
+Stop the guide	Detener la guía
+Add a parcel	Añadir una parcela
+Note a work	Anotar un trabajo
+Choose a crop	Elegir un cultivo
+Look at "Today"	Ver «Hoy»
+Look at the Statistics	Ver las estadísticas
+Copy and export	Copia y exportación
+Exit Farmer mode	Salir del modo agricultor
+What do you want to do now?	¿Qué quieres hacer ahora?
+Which work?	¿Qué trabajo?
+Which parcel?	¿Qué parcela?
+Got it	Entendido
+In this window	En esta ventana
+What else do you want?	¿Qué más quieres hacer?
+What does it mean?	¿Qué significa?
+Where does the number come from?	¿De dónde viene la cifra?
+When was it updated?	¿Cuándo se actualizó?
+Take me to…	Llévame a…
+What do I want to do?	¿Qué quiero hacer?
+How can I help?	¿Cómo puedo ayudar?
+Other questions	Otras preguntas
+The parcels	Las parcelas
+"Today" of this parcel	«Hoy» de esta parcela
+Statistics of this parcel	Estadísticas de esta parcela
+Edit this parcel	Editar esta parcela
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Si ya anotaste un producto, aparece marcado con su dosis: compruébalos y pulsa Guardar. Si no, escríbelo en el formulario completo.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Elige el cultivo y la fecha de siembra. Se guardan en el historial de la parcela. Luego Guardar.
+Check the harvest date. Moisture and losses are optional. Then Save.	Comprueba la fecha de cosecha. La humedad y las pérdidas son opcionales. Luego Guardar.
+Check the harvest date, then Save.	Comprueba la fecha de cosecha y pulsa Guardar.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Escribe el agua aportada, en mm, y la fecha. Entra en el balance hídrico. Luego Guardar.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Escribe lo que mediste: lluvia, humedad del suelo, temperatura mínima y máxima. La lluvia y las temperaturas sustituyen las del modelo para ese día. Luego Guardar.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Elige lo que viste: malas hierbas, enfermedad, plagas o plantas por m². Luego Guardar.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Escribe el producto. La materia activa, la dosis y el plazo de seguridad son opcionales. Luego Guardar.
+Write your note and Save. It stays in the parcel's history.	Escribe tu nota y guarda. Queda en el historial de la parcela.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	La lista de tus parcelas, con el cultivo y su fase en cada una. Toca una parcela para abrirla. + añade una parcela en el mapa.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operativo: la ventana de pulverización de las próximas horas y qué hacer hoy. La puntuación viene del viento, el secado de las gotas (Delta-T, Stull 2011) y la temperatura. Verde es bueno, amarillo pide cuidado, rojo es una alerta.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Riesgos: helada, calor, viento y riesgo de %1 en 48 horas, según las horas de hoja mojada previstas. Son estimaciones de modelos meteorológicos: comprueba en el campo.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Hoy: qué hay que hacer hoy, parcela por parcela. Cada línea dice por qué, por ejemplo que la madurez se estima desde una fecha.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Diario: todos los registros de todas las parcelas, los más recientes primero. Los botones de arriba los filtran por tipo.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Producción: el día de cosecha esperado, calculado con los grados-día desde la siembra, o la fecha que fijaste en Editar parcela.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historial: las campañas de la parcela, su comparación, todos los registros y las exportaciones.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Editar parcela: nombre, superficie, división, coordenadas, cultivo, variedad y fecha de siembra. Un cambio de cultivo o de fecha se guarda en el historial de la parcela; lo anterior queda allí.
+Here you note what you did on the parcels and read what the app works out for them.	Aquí anotas lo que hiciste en las parcelas y lees lo que la aplicación calcula para ellas.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Agua y suelo: la reserva de agua del suelo es una estimación. La aplicación no conoce tu suelo y supone %1 mm en la zona de raíces. Empieza medio llena hace %2 días, suma la lluvia y el riego y resta el agua que usa el cultivo (ET0 de la fuente meteorológica, o la fórmula de Hargreaves–Samani, por el coeficiente del cultivo). La lluvia que mides sustituye la del modelo para ese día.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Campaña: la fase del cultivo se calcula con los grados-día, el calor acumulado desde la fecha de siembra. Elige el cultivo y la fecha de siembra en Editar parcela para ver la fase.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Campaña: la fase del cultivo se calcula con los grados-día, el calor acumulado desde la fecha de siembra. Para %1: %2 (grados-día). La aplicación muestra la última fase superada. Los umbrales son del tipo de cultivo, no de la variedad. Son estimaciones: comprueba en el campo.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Los valores meteorológicos vienen de Open-Meteo (modelos). El suelo y los riesgos son estimaciones. La ventana de pulverización es una puntuación del viento, el secado de las gotas y la temperatura; el riesgo de enfermedad viene de las horas de hoja mojada previstas. Lo que registras (mediciones, riego, tratamientos) es tuyo y va al historial de la parcela.
+I do not have the time of this data.	No tengo la hora de estos datos.
+The data of this parcel were updated at %1.	Los datos de esta parcela se actualizaron a las %1.
+The guide (farmer robot)	La guía (robot agricultor)
+The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	El robot pregunta qué quieres hacer y te lleva a la ventana adecuada. Tócalo para ver su panel; mantén pulsado y arrastra para moverlo. «Detener la guía» lo apaga; ⚙︎ › Guía para el agricultor lo devuelve.
+Guide for the farmer	Guía para el agricultor
+On · the robot asks what you want to do	Activada · el robot pregunta qué quieres hacer
+Off · switch it on to have the guide back	Desactivada · actívala para recuperar la guía
+The robot asks what you want to do.	El robot pregunta qué quieres hacer.
+The guide for the farmer	La guía para el agricultor
+On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	En las páginas del agricultor, un robot pregunta qué quieres hacer, te lleva a la ventana adecuada y, al guardar, pregunta qué más. Tócalo para preguntar qué significa una cifra, de dónde viene y cuándo se actualizó. Mantén pulsado y arrastra para moverlo. «Detener la guía» en él, o ⚙︎ › Guía para el agricultor, lo apaga y lo enciende. Nunca escribe nada por sí mismo: solo guardas tú.
+more ›	más ›
 Import from a copy	Importar de una copia
 At import you choose: Add keeps what you have, Replace makes it as in the copy.	Al importar eliges: «Añadir» conserva lo tuyo, «Reemplazar» lo deja como en la copia.
 Export / Import: towns and settings too ›	Exportar / Importar: también localidades y ajustes ›
@@ -3518,6 +3578,13 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	La leyenda explica los colores y signos de la imagen.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Desnivel, pendiente y el lado hacia el que cae el terreno. Todo son estimaciones a partir del relieve.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Dónde puede acumularse agua. Si se encharca allí, lo indicas en «Datos de la parcela».
+Hi! The tutorial shows you what you can do.	¡Hola! El tutorial te muestra lo que puedes hacer.
+Touch a lit field to fill it in.	Toca un campo iluminado para rellenarlo.
+Touch "%1" to add a work.	Toca «%1» para añadir una labor.
+Touch a tab to see another part.	Toca una pestaña para ver otra parte.
+See you later!	¡Hasta luego!
+Welcome! Good luck with the harvest!	¡Bienvenido! ¡Mucho éxito con la cosecha!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	También te saluda en los tutoriales y cuando empieza el modo agricultor; si lo tocas en un tutorial, se despide. Unas pocas pistas breves aparecen una vez en cada pantalla.
 Dose (required)	Dosis (obligatoria)
 Write the dose and its unit, to be able to save.	Escribe la dosis y su unidad para poder guardar.
 Write the dose	Escribe la dosis
@@ -3536,6 +3603,14 @@ Nothing to import in this file	No hay nada que importar en este archivo
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Mientras mantienes el dedo abajo, la tarjeta pasa por tantos lugares como quieras; se guarda al levantar el dedo y «Atrás» la devuelve a su sitio.
 Save opens where you saved last time.	Guardar se abre donde guardaste la última vez.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Las parcelas de prueba (PROBĂ) no entran en las copias automáticas; una copia que haces tú las conserva.
+A parcels copy ends in .mpj; older .json copies still import.	Una copia de las parcelas termina en .mpj; las copias antiguas .json se siguen importando.
+Call the guide	Llamar a la guía
+Don't know what to do? Touch (?)	¿No sabes qué hacer? Toca (?)
+Touch (?) to find out what you can do here.	Toca (?) para saber qué puedes hacer aquí.
+You can turn the guide off in Settings › Guide for the farmer.	Puedes desactivar la guía en Ajustes › Guía para el agricultor.
+Touch a parcel to open it.	Toca una parcela para abrirla.
+Choose "Note a work" to add a work.	Elige «Anotar un trabajo» para añadir un trabajo.
+The button with the robot's face beside (?) calls the guide with a short tip.	El botón con la cara del robot junto a (?) llama a la guía con un consejo breve.
 Yield	Rendimiento
 {1} t/ha more in {2}	{1} t/ha más en {2}
 {1} t/ha less in {2}	{1} t/ha menos en {2}

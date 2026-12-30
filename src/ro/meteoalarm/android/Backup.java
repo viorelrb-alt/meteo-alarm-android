@@ -270,13 +270,18 @@ final class Backup {
 		return exportFile(ctx, Sel.all());
 	}
 
+	/** Only the parcels (with their crops, bells and bin): a parcels' copy, its own name and type (.mpj). */
+	static boolean parcelsOnly(Sel sel) {
+		return sel.on[PARCELS] && !sel.on[TOWNS] && !sel.on[LOOK];
+	}
+
 	static File exportFile(Context ctx, Sel sel) {
 		try {
 			File dir = new File(ctx.getCacheDir(), "data");
 			dir.mkdirs();
 			File[] old = dir.listFiles();
 			if (old != null) for (File f : old) f.delete();
-			boolean parcels = sel.on[PARCELS] && !sel.on[TOWNS] && !sel.on[LOOK];
+			boolean parcels = parcelsOnly(sel);
 			File f = new File(dir, parcels ? ParcelCopy.exportName(System.currentTimeMillis()) : fileName());
 			FileOutputStream out = new FileOutputStream(f);
 			out.write(export(ctx, sel).getBytes("UTF-8"));

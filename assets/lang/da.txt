@@ -3390,6 +3390,66 @@ Losses, kg/ha	Tab, kg/ha
 Observed	Observeret
 How much	Hvor meget
 Counted	Talt
+Minimize	Minimér
+Guide: touch to open, hold and drag to move	Guide: tryk for at åbne, hold og træk for at flytte
+Stop the guide	Stop guiden
+Add a parcel	Tilføj mark
+Note a work	Notér arbejde
+Choose a crop	Vælg afgrøde
+Look at "Today"	Se »I dag«
+Look at the Statistics	Se statistik
+Copy and export	Kopi og eksport
+Exit Farmer mode	Forlad landmandstilstand
+What do you want to do now?	Hvad vil du gøre nu?
+Which work?	Hvilket arbejde?
+Which parcel?	Hvilken mark?
+Got it	Forstået
+In this window	I dette vindue
+What else do you want?	Hvad vil du ellers gøre?
+What does it mean?	Hvad betyder det?
+Where does the number come from?	Hvor kommer tallet fra?
+When was it updated?	Hvornår blev det opdateret?
+Take me to…	Tag mig til…
+What do I want to do?	Hvad vil jeg gøre?
+How can I help?	Hvordan kan jeg hjælpe?
+Other questions	Andre spørgsmål
+The parcels	Marker
+"Today" of this parcel	Denne marks »I dag«
+Statistics of this parcel	Denne marks statistik
+Edit this parcel	Redigér denne mark
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Hvis du allerede har noteret et middel, er det valgt med sin dosis: kontrollér og tryk Gem. Hvis ikke, skriv det i den fulde formular.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Vælg afgrøde og sådato. De gemmes i markens historik. Derefter Gem.
+Check the harvest date. Moisture and losses are optional. Then Save.	Kontrollér høstdatoen. Fugtighed og tab er valgfrie. Derefter Gem.
+Check the harvest date, then Save.	Kontrollér høstdatoen, derefter Gem.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Skriv det vand, du har givet, i mm og datoen. Det indgår i vandbalancen. Derefter Gem.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Skriv, hvad du målte: regn, jordfugtighed, laveste og højeste temperatur. Regn og temperaturer erstatter modellens for den dag. Derefter Gem.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Vælg, hvad du så: ukrudt, sygdom, skadedyr eller planter pr. m². Derefter Gem.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Skriv midlet. Aktivstof, dosis og tilbageholdelsestid er valgfrie. Derefter Gem.
+Write your note and Save. It stays in the parcel's history.	Skriv din note og gem. Den bliver i markens historik.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Listen over dine marker med afgrøde og fase på hver. Tryk på en mark for at åbne den. + tilføjer en mark på kortet.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operativt: sprøjtevinduet de næste timer og hvad der skal gøres i dag. Scoren kommer fra vind, dråbernes tørring (Delta-T, Stull 2011) og temperatur. Grøn er godt, gul kræver forsigtighed, rød er en advarsel.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Risici: frost, varme, vind og risiko for %1 inden for 48 timer, ud fra de varslede timer med vådt blad. Det er skøn fra vejrmodeller: kontrollér på marken.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	I dag: hvad der skal gøres i dag, mark for mark. Hver linje siger hvorfor, fx at modning skønnes ud fra en dato.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Journal: alle indførsler for alle marker, nyeste først. Knapperne øverst filtrerer efter type.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Udbytte: den forventede høstdag, beregnet ud fra temperatursummer siden såning, eller datoen du satte i Redigér mark.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Historik: markens sæsoner, sammenligning af dem, alle indførsler og eksporter.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Redigér mark: navn, areal, deling, koordinater, afgrøde, sort og sådato. En ændring af afgrøde eller dato skrives i markens historik; det tidligere bliver der.
+Here you note what you did on the parcels and read what the app works out for them.	Her noterer du, hvad du gjorde på markerne, og læser, hvad appen beregner for dem.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Vand og jord: jordens vandlager er et skøn. Appen kender ikke din jord og antager %1 mm i rodzonen. Den starter halvfuld for %2 dage siden, lægger regn og vanding til og trækker afgrødens vandforbrug fra (ET0 fra vejrkilden eller Hargreaves–Samani-formlen, ganget med afgrødekoefficienten). Regn, du måler, erstatter modellens regn for den dag.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Sæson: afgrødens fase beregnes ud fra temperatursummer, varmen samlet siden sådatoen. Vælg afgrøde og sådato i Redigér mark for at se fasen.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Sæson: afgrødens fase beregnes ud fra temperatursummer, varmen samlet siden sådatoen. For %1: %2 (graddage). Appen viser den sidste passerede fase. Tærsklerne gælder afgrødetypen, ikke sorten. Det er skøn: kontrollér på marken.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Vejrværdierne kommer fra Open-Meteo (modeller). Jord og risici er skøn. Sprøjtevinduet er en score ud fra vind, dråbernes tørring og temperatur; sygdomsrisikoen kommer fra de varslede timer med vådt blad. Det du noterer (målinger, vanding, behandlinger) er dit og indgår i markens historik.
+I do not have the time of this data.	Jeg har ikke tidspunktet for disse data.
+The data of this parcel were updated at %1.	Denne marks data blev opdateret kl. %1.
+The guide (farmer robot)	Guiden (landmandsrobotten)
+The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Robotten spørger, hvad du vil gøre, og fører dig til det rigtige vindue. Tryk på den for panelet; hold og træk for at flytte den. »Stop guiden« slår den fra; ⚙︎ › Guide til landmanden bringer den tilbage.
+Guide for the farmer	Guide til landmanden
+On · the robot asks what you want to do	Til · robotten spørger, hvad du vil gøre
+Off · switch it on to have the guide back	Fra · slå til, så guiden vender tilbage
+The robot asks what you want to do.	Robotten spørger, hvad du vil gøre.
+The guide for the farmer	Guiden til landmanden
+On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	På landmandens sider spørger en robot, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
+more ›	mere ›
 Import from a copy	Importér fra en kopi
 At import you choose: Add keeps what you have, Replace makes it as in the copy.	Ved import vælger du: „Tilføj“ beholder dit, „Erstat“ gør det som i kopien.
 Export / Import: towns and settings too ›	Eksport / Import: også byer og indstillinger ›
@@ -3401,6 +3461,13 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Signaturforklaringen forklarer farver og tegn på billedet.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Højdeforskel, hældning og den side, terrænet falder mod. Alt er skøn ud fra reliefet.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Hvor vand kan samle sig. Om det bliver stående, angiver du i „Markens data“.
+Hi! The tutorial shows you what you can do.	Hej! Vejledningen viser dig, hvad du kan gøre.
+Touch a lit field to fill it in.	Tryk på et lyst felt for at udfylde det.
+Touch "%1" to add a work.	Tryk på „%1“ for at tilføje et arbejde.
+Touch a tab to see another part.	Tryk på en fane for at se en anden del.
+See you later!	Vi ses senere!
+Welcome! Good luck with the harvest!	Velkommen! Held og lykke med høsten!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Den hilser også på dig i vejledningerne og når landmandstilstanden starter; rører du den i en vejledning, siger den farvel. Nogle få korte tip vises én gang for hver skærm.
 Dose (required)	Dosis (påkrævet)
 Write the dose and its unit, to be able to save.	Skriv dosis og enhed for at kunne gemme.
 Write the dose	Skriv dosis
@@ -3419,6 +3486,14 @@ Nothing to import in this file	Der er intet at importere i denne fil
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Så længe fingeren er nede, passerer kortet så mange pladser, du vil; det gemmes, når du løfter fingeren, og „Tilbage“ sætter det tilbage.
 Save opens where you saved last time.	Gem åbner, hvor du sidst gemte.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prøveparcellerne (PROBĂ) er ikke med i de automatiske kopier; en kopi, du selv laver, beholder dem.
+A parcels copy ends in .mpj; older .json copies still import.	En kopi af parcellerne ender på .mpj; ældre .json-kopier kan stadig importeres.
+Call the guide	Kald guiden
+Don't know what to do? Touch (?)	Ved du ikke, hvad du skal gøre? Tryk på (?)
+Touch (?) to find out what you can do here.	Tryk på (?) for at se, hvad du kan her.
+You can turn the guide off in Settings › Guide for the farmer.	Du kan slå guiden fra i Indstillinger › Guide til landmanden.
+Touch a parcel to open it.	Tryk på en parcel for at åbne den.
+Choose "Note a work" to add a work.	Vælg „Notér arbejde“ for at tilføje et arbejde.
+The button with the robot's face beside (?) calls the guide with a short tip.	Knappen med robottens ansigt ved siden af (?) kalder guiden frem med et kort tip.
 Yield	Udbytte
 {1} t/ha more in {2}	{1} t/ha mere i {2}
 {1} t/ha less in {2}	{1} t/ha mindre i {2}

@@ -93,7 +93,10 @@ public class ExportSendTest {
 			byte[] got = all(new ParcelFileDescriptor.AutoCloseInputStream(fd));
 			Assert.assertArrayEquals(code, all(new FileInputStream(written)), got);
 			Assert.assertNotNull(code, Backup.read(new String(got, "UTF-8")));
-			Assert.assertEquals(code, "application/json", p.getType(u));
+			// v3.031: a parcels' copy ends in .mpj, with the type the phone's Save keeps as it is (octet-stream); nothing asks for application/json
+			Assert.assertTrue(code + " " + name, name.endsWith(".mpj"));
+			Assert.assertEquals(code, ParcelCopy.MIME, send.getType());
+			Assert.assertEquals(code, ParcelCopy.MIME, p.getType(u));
 			Cursor c = p.query(u, null, null, null, null);
 			Assert.assertTrue(c.moveToFirst());
 			Assert.assertEquals(code, name, c.getString(c.getColumnIndex(OpenableColumns.DISPLAY_NAME)));
@@ -103,7 +106,7 @@ public class ExportSendTest {
 		}
 		Assert.assertEquals("APK", new String(all(new ParcelFileDescriptor.AutoCloseInputStream(p.openFile(ApkProvider.uri(), "r"))), "UTF-8"));
 		for (String bad : new String[] { "/data/x.txt", "/data/..%2Fupdate%2Fx.json", "/data/..%5Cx.json", "/data/.x.json",
-				"/data/a/b.json", "/other/x.json", "/x.json", "" }) refused(p, bad);
+				"/data/a/b.json", "/other/x.json", "/x.json", "/data/..%2Fupdate%2Fx.mpj", "/data/..%5Cx.mpj", "/data/.x.mpj", "/data/a/b.mpj", "/other/x.mpj", "/x.mpj", "" }) refused(p, bad);
 		System.out.println("OK export-send " + langs + " languages");
 	}
 }

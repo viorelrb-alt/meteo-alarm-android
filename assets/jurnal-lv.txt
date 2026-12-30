@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.030.06 · 30.12.2026
+Pašreizējā versija: v.3.031 · 30.12.2026
 » Īsumā, ko sniedz šī versija:
+»+ 3.031 @book Lauksaimnieka pavadonis|Robots jautā, ko vēlaties darīt.
 »+ 3.030.06 @help Pamācība logos|Pieskaries (?) un loga daļas pa vienai iedegas ar paskaidrojumiem.
 »+ 3.030 @f3 Pilnīgāks žurnāls|Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
 »+ 3.020 @f3 Zemnieks 3.0|Atzīmējiet smidzināšanu, sēju un ražu ar dažiem pieskārieniem.
@@ -18,6 +19,7 @@ Pašreizējā versija: v.3.030.06 · 30.12.2026
 »* 3.029.01 Saskarnes uzlabojumi
 »* 3.029 Saskarnes uzlabojumi
 »* 3.028.02 Labojumi un stabilāka darbība
+»@book Lauksaimnieka pavadonis|Lauksaimnieka lapās robots jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tam, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tas nekad pats neko neraksta: saglabājat tikai jūs.
 »@help Pamācība katrā logā|(?) loga virsrakstā sāk apskati: daļas pa vienai iedegas, un redzi, ko katra dara. Lielam tekstam vārdi uz pogām vairs netiek lauzti.
 »@f3 Fermier 3.0 · pilnais žurnāls|Sējot var pievienot biezību, rindas un mēslojumu; „Piezīme” ir Novērojums nezālēm, slimībām, kaitēkļiem un augiem uz m²; ražas novākšanā var pierakstīt mitrumu un zudumus. Auzas ir kultūru sarakstā.
 »@today Izmēģinājuma datums|„Izmēģinājuma datums” ļauj piemēriem dzīvot jūsu izvēlētā dienā.

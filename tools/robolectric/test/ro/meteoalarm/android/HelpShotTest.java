@@ -98,8 +98,30 @@ public class HelpShotTest {
 		return bmp;
 	}
 
+	private static void tr(String line) {
+		try (java.io.FileWriter fw = new java.io.FileWriter(System.getProperty("trfile", "/tmp/w/rh/tourrects.txt"), true)) {
+			fw.write(line + "\n");
+		} catch (Exception e) {
+		}
+	}
+
+	private static View findBook(View v) {
+		if (v.getClass().getName().endsWith("Companion$Book")) return v;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) {
+			View f = findBook(((ViewGroup) v).getChildAt(i));
+			if (f != null) return f;
+		}
+		return null;
+	}
+
+	private static void hideBook(View v) {
+		if (v.getClass().getName().endsWith("Companion$Book")) v.setAlpha(0f);
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) hideBook(((ViewGroup) v).getChildAt(i));
+	}
+
 	private void shot(String n) throws Exception {
 		if (!shots) return;
+		if (System.getProperty("hidebook") != null) hideBook(top);
 		Bitmap b = canvas();
 		Canvas c = new Canvas(b);
 		c.drawColor(ro.meteoalarm.android.core.Theme.page(dark));
@@ -125,15 +147,176 @@ public class HelpShotTest {
 
 	private int barB, barL, barR;
 
+	private Object dbgFlag(Object act, String f) {
+		try {
+			Object c = compOf(act);
+			java.lang.reflect.Field fl = c.getClass().getDeclaredField(f);
+			fl.setAccessible(true);
+			return fl.get(c);
+		} catch (Throwable e) {
+			return "?";
+		}
+	}
+
+	/** The robot of the activity: the farmer's own, or the guest of the weather screens. */
+	private Object compOf(Object act) throws Exception {
+		try {
+			return get(act, "companion");
+		} catch (Throwable e) {
+			return get(act, "guest");
+		}
+	}
+
 	/** The (?) covers no button (a view that can be clicked) and is whole on the screen. */
 	private void checkButton(Rect q) {
 		if (q.left < barL || q.right > w - barR || q.bottom > h - barB || q.top < 0) fail("(?) off the screen " + q);
 		List<View> l = new ArrayList<View>();
 		all(top, View.class, l);
-		for (View v : l) if (!(v instanceof HelpButton) && !(v instanceof MapView) && !(v instanceof WeatherView) && v.hasOnClickListeners()) {
+		for (View v : l) if (!(v instanceof HelpButton) && !(v instanceof RobotButton) && !(v instanceof MapView) && !(v instanceof WeatherView) && v.hasOnClickListeners()) {
 			Rect r = at(v);
 			for (android.view.ViewParent p = v.getParent(); p instanceof ViewGroup && p != top; p = p.getParent()) if (!r.intersect(at((View) p))) r.setEmpty();
 			if (!r.isEmpty() && Rect.intersects(r, q)) fail("(?) " + q + " over a button " + r + " " + v.getClass().getSimpleName() + " " + (v instanceof TextView ? ((TextView) v).getText() : v.getContentDescription()));
+		}
+	}
+
+	/**
+	 * v3.031 (Viorel 30.12): the robot button beside the (?) at Q: there (when the guide is on), as big as the (?), 8 dp to its left, on the
+	 * screen, over no button and no text (so over no row of the page).
+	 */
+	private void checkRobot(Rect q) throws Exception {
+		List<RobotButton> l = new ArrayList<RobotButton>();
+		all(top, RobotButton.class, l);
+		boolean want = Companion.of(a) != null && Companion.on(a);
+		RobotButton rb = null;
+		for (RobotButton r : l) if (r.getVisibility() == View.VISIBLE && r.isShown()) rb = r;
+		if (!want) {
+			if (rb != null) fail("the robot button is there with the guide off");
+			return;
+		}
+		if (rb == null) {
+			fail("no robot button beside the (?)");
+			return;
+		}
+		float d = a.getResources().getDisplayMetrics().density;
+		Rect v = at(rb);
+		Rect r = new Rect(v.right - Math.round(39 * d), v.bottom - Math.round(35 * d), v.right - Math.round(9 * d), v.bottom - Math.round(5 * d));
+		Rect want0 = new Rect(q);
+		want0.offset(-Math.round(37 * d), 0);
+		if (Math.abs(r.left - want0.left) > 4 || Math.abs(r.top - want0.top) > 4 || Math.abs(r.width() - want0.width()) > 4) fail("the robot button " + r + " is not where it belongs " + want0);
+		if (Rect.intersects(r, q)) fail("the robot button " + r + " over the (?) " + q);
+		checkBox(r, "robot button");
+		// the robot's own panel (the question, the works) never covers the (?) or the robot's button: both stay touchable
+		Object comp0 = Companion.of(a);
+		View pn = comp0 == null ? null : (View) get(comp0, "panel");
+		if (pn != null && pn.getVisibility() == View.VISIBLE && pn.isShown() && pn.getWidth() > 0) {
+			Rect pr = at(pn);
+			if (Rect.intersects(pr, q)) fail("the guide's panel " + pr + " covers the (?) " + q);
+			if (Rect.intersects(pr, r)) fail("the guide's panel " + pr + " covers the robot button " + r);
+		}
+		tr("ROBOTBTN " + name + " " + r.flattenToString() + " (?) " + q.flattenToString());
+	}
+
+	/**
+	 * v3.031: the robot button touched three times: the robot comes, waves and says the first tip, then the next ones; the bubble is whole on the screen
+	 * and over neither (?) nor the button; it goes away by itself (the guest robot too); with the guide off the button is gone.
+	 */
+	private void tapRobot(View rb, Rect q) throws Exception {
+		Object comp = Companion.of(a);
+		TextView bub = (TextView) get(comp, "bubble");
+		View lay = (View) get(comp, "layer");
+		String first = null;
+		java.util.Set<String> seen = new java.util.LinkedHashSet<String>();
+		// the page's own bubble (a hint on entering) goes first: a touch meanwhile leaves it to say its words
+		ShadowLooper.idleMainLooper(7000, java.util.concurrent.TimeUnit.MILLISECONDS);
+		for (int k = 0; k < 4; k++) {
+			rb.performClick();
+			ShadowLooper.idleMainLooper(900, java.util.concurrent.TimeUnit.MILLISECONDS);
+			boolean on = bub.getVisibility() == View.VISIBLE && bub.getWidth() > 0 && lay.getVisibility() == View.VISIBLE;
+			String t = on ? bub.getText().toString() : null;
+			tr("ROBOTTAP " + name + " " + k + " bubble=" + t + " layer=" + (lay.getVisibility() == View.VISIBLE));
+			if (lay.getVisibility() != View.VISIBLE) fail("the robot did not come after the touch " + k);
+			if (t != null) {
+				seen.add(t);
+				if (k == 0 && !t.equals(ro.meteoalarm.android.core.Tr.t("Don't know what to do? Touch (?)", "Nu știi ce să faci? Apasă (?)"))) fail("the first tip is not the agreed one: " + t);
+				int[] bq = new int[2], tq = new int[2];
+				bub.getLocationInWindow(bq);
+				top.getLocationInWindow(tq);
+				Rect br = new Rect(bq[0] - tq[0], bq[1] - tq[1], bq[0] - tq[0] + bub.getWidth(), bq[1] - tq[1] + bub.getHeight());
+				if (br.left < barL || br.top < 0 || br.right > w - barR || br.bottom > h - barB) fail("the tip is off the screen " + br);
+				if (Rect.intersects(br, q)) fail("the tip " + br + " over the (?) " + q);
+				if (k == 0) shot("tap");
+			} else if (k == 0) {
+				boolean smallLand = w > h && h < 420 * 3;
+				tr("ROBOTTAP " + name + " no bubble (small phone on its side, big text: " + smallLand + ")");
+				if (!(smallLand && Float.parseFloat(System.getProperty("ts", "1")) >= 1.8f)) fail("no tip after the first touch");
+				shot("tap");
+			}
+			if (k == 0) { // a touch while it speaks does not start it again
+				rb.performClick();
+			}
+			ShadowLooper.idleMainLooper(7, java.util.concurrent.TimeUnit.SECONDS);
+			if (bub.getVisibility() == View.VISIBLE && bub.getWidth() > 0) fail("the tip stayed on the screen");
+		}
+		tr("ROBOTTIPS " + name + " " + seen.size() + " " + seen);
+		Companion.set(a, false);
+		top.invalidate();
+		settle(3);
+		top.draw(new Canvas(canvas()));
+		List<RobotButton> l = new ArrayList<RobotButton>();
+		all(top, RobotButton.class, l);
+		for (RobotButton r : l) if (r.getVisibility() == View.VISIBLE && r.isShown()) fail("the robot button stayed with the guide off");
+		Companion.set(a, true);
+		top.invalidate();
+		settle(3);
+		top.draw(new Canvas(canvas()));
+		ShadowLooper.idleMainLooper(7000, java.util.concurrent.TimeUnit.MILLISECONDS); // the guest robot goes away again
+	}
+
+	private List<RobotButton> firstRobots() {
+		List<RobotButton> l = new ArrayList<RobotButton>(), out = new ArrayList<RobotButton>();
+		all(top, RobotButton.class, l);
+		for (RobotButton r : l) if (r.isShown()) out.add(r);
+		return out;
+	}
+
+	private RobotButton firstRobot() {
+		List<RobotButton> l = new ArrayList<RobotButton>();
+		all(top, RobotButton.class, l);
+		for (RobotButton r : l) if (r.getVisibility() == View.VISIBLE && r.isShown()) return r;
+		return null;
+	}
+
+	/** Nothing the finger can touch and no text under the box R (a button of the page, a row of text). */
+	private void checkBox(Rect r, String what) {
+		if (r.left < barL || r.right > w - barR || r.bottom > h - barB || r.top < 0) fail(what + " off the screen " + r);
+		List<View> l = new ArrayList<View>();
+		all(top, View.class, l);
+		for (View v : l) {
+			if (v instanceof HelpButton || v instanceof RobotButton || v instanceof MapView || v instanceof WeatherView) continue;
+			boolean btn = v.hasOnClickListeners(), txt = v instanceof TextView && ((TextView) v).getText().length() > 0 && v.isShown();
+			if (!btn && !txt) continue;
+			Rect z = at(v);
+			for (android.view.ViewParent p = v.getParent(); p instanceof ViewGroup && p != top; p = p.getParent()) if (!z.intersect(at((View) p))) z.setEmpty();
+			if (z.isEmpty() || !Rect.intersects(z, r)) continue;
+			if (txt && !btn) {
+				// the text itself, not the box of the line: measured on its width
+				TextView t = (TextView) v;
+				android.text.Layout lay = t.getLayout();
+				boolean hit = false;
+				if (lay != null) for (int i = 0; i < lay.getLineCount(); i++) {
+					Rect ln = new Rect(Math.round(v.getLeft() + t.getTotalPaddingLeft() + lay.getLineLeft(i)), Math.round(lay.getLineTop(i)), Math.round(v.getLeft() + t.getTotalPaddingLeft() + lay.getLineRight(i)), Math.round(lay.getLineBottom(i)));
+					int[] at0 = new int[2], top0 = new int[2];
+					v.getLocationInWindow(at0);
+					top.getLocationInWindow(top0);
+					ln.offsetTo(at0[0] - top0[0] + t.getTotalPaddingLeft() + Math.round(lay.getLineLeft(i)), at0[1] - top0[1] + t.getTotalPaddingTop() + lay.getLineTop(i));
+					ln.right = ln.left + Math.round(lay.getLineRight(i) - lay.getLineLeft(i));
+					ln.bottom = ln.top + lay.getLineBottom(i) - lay.getLineTop(i);
+					if (Rect.intersects(ln, r)) hit = true;
+				}
+				else hit = true;
+				if (!hit) continue;
+			}
+			fail(what + " " + r + " over " + (btn ? "a button " : "text ") + z + " " + v.getClass().getSimpleName() + " " + (v instanceof TextView ? ((TextView) v).getText() : ""));
 		}
 	}
 
@@ -168,6 +351,75 @@ public class HelpShotTest {
 			top.getLocationInWindow(q);
 			RectF o = new RectF(hole);
 			o.offset(ov[0] - q[0], ov[1] - q[1]);
+			tr("TOURRECT " + name + " " + k + " " + w + " " + h + " hole " + Math.round(o.left) + " " + Math.round(o.top) + " " + Math.round(o.right) + " " + Math.round(o.bottom) + " card " + r.left + " " + r.top + " " + r.right + " " + r.bottom);
+			View bk = findBook(top);
+			if (bk != null && bk.isShown()) {
+				int[] bp = new int[2], tp = new int[2];
+				bk.getLocationInWindow(bp);
+				top.getLocationInWindow(tp);
+				float pd = 6 * 3; // the drawing is 6 dp inside the view (density 3 in the probe)
+				RectF art = new RectF(bp[0] - tp[0] + pd, bp[1] - tp[1] + pd, bp[0] - tp[0] + bk.getWidth() - pd, bp[1] - tp[1] + bk.getHeight() - pd);
+				boolean onRing = RectF.intersects(art, o), onCard = RectF.intersects(art, new RectF(r));
+				// v3.031: also a button, a field or a title of the page that the robot's drawing touches (the page's text under the dark is not counted)
+				boolean onHeavy = false;
+				try {
+					Object comp = compOf(a);
+					View lay = (View) get(comp, "layer");
+					int[] lp = new int[2];
+					lay.getLocationInWindow(lp);
+					for (int[] ob : (List<int[]>) call(comp, "debugObstacles", new Class<?>[0])) {
+						if (ob[4] < 300 || ob[4] >= 5000) continue;
+						RectF q2 = new RectF(ob[0] + lp[0] - tp[0], ob[1] + lp[1] - tp[1], ob[2] + lp[0] - tp[0], ob[3] + lp[1] - tp[1]);
+						if (RectF.intersects(art, q2)) onHeavy = true;
+					}
+				} catch (Throwable e) {
+					// no companion in this window
+				}
+				tr("ROBOT " + name + " " + k + " art " + Math.round(art.left) + " " + Math.round(art.top) + " " + Math.round(art.right) + " " + Math.round(art.bottom) + (onRing ? " ON-RING" : "") + (onCard ? " ON-CARD" : "") + (onHeavy ? " ON-HEAVY" : ""));
+			}
+			else if (bk != null) tr("ROBOT-HIDDEN " + name + " " + k);
+			// v3.031 (bubbles): a bubble shown now is whole on the screen, off the card and the ring, and its text is not smaller than the card's
+			try {
+				Object cm = compOf(a);
+				TextView bb = (TextView) get(cm, "bubble");
+				if (bb.getVisibility() == View.VISIBLE && bb.getWidth() > 0) {
+					int[] bq = new int[2], tq = new int[2];
+					bb.getLocationInWindow(bq);
+					top.getLocationInWindow(tq);
+					RectF br = new RectF(bq[0] - tq[0], bq[1] - tq[1], bq[0] - tq[0] + bb.getWidth(), bq[1] - tq[1] + bb.getHeight());
+					boolean offScreen = br.left < barL || br.top < 0 || br.right > w - barR || br.bottom > h - barB;
+					boolean onCardRing = RectF.intersects(br, new RectF(r)) || RectF.intersects(br, o);
+					float bs = bb.getTextSize(), cs = ((TextView) ((ViewGroup) card).getChildAt(1)).getTextSize();
+					bb.animate().cancel();
+					bb.setAlpha(1f); // the probe does not wait for the fade-in
+					ViewGroup lp0 = (ViewGroup) ((View) get(cm, "layer")).getParent();
+					tr("ORDER " + name + " " + k + " layer " + lp0.indexOfChild((View) get(cm, "layer")) + " ov " + lp0.indexOfChild((View) get(t, "ov")) + " of " + lp0.getChildCount());
+					tr("BUBBLE " + name + " " + k + " " + Math.round(br.left) + " " + Math.round(br.top) + " " + Math.round(br.right) + " " + Math.round(br.bottom) + " \"" + bb.getText() + "\"" + (offScreen ? " OFF-SCREEN" : "") + (onCardRing ? " ON-CARD-OR-RING" : ""));
+					if (offScreen) fail("step " + k + ": the bubble is off the screen " + br);
+					if (onCardRing) fail("step " + k + ": the bubble covers the card or the ring " + br);
+				}
+			} catch (Throwable e) {
+				if (e instanceof AssertionError) throw (AssertionError) e;
+			}
+			// v3.031: touched in a tutorial the robot says goodbye (bubble + wave, 3 s), then goes away; a second touch meanwhile does nothing; no panel
+			if (bk != null && bk.isShown() && System.getProperty("taptest") != null && k == 1) {
+				Object cm2 = compOf(a);
+				for (int n = 0; n < 2; n++) {
+					long t0 = android.os.SystemClock.uptimeMillis();
+					bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0, android.view.MotionEvent.ACTION_DOWN, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
+					bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0 + 30, android.view.MotionEvent.ACTION_UP, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
+				}
+				TextView bye = (TextView) get(cm2, "bubble");
+				boolean said = bye.getVisibility() == View.VISIBLE && bye.getText().toString().length() > 0;
+				String saidText = bye.getText().toString();
+				boolean midShown = bk.isShown();
+				ShadowLooper.idleMainLooper(3500, java.util.concurrent.TimeUnit.MILLISECONDS);
+				boolean panelOpen = (Boolean) call(cm2, "isOpen", new Class<?>[0]);
+				tr("TAPTEST " + name + " bubble=\"" + saidText + "\" said=" + said + " robotDuringBye=" + midShown + " robotAfter=" + bk.isShown() + " panelOpen=" + panelOpen);
+				if (!midShown) fail("step " + k + ": touched in a tutorial the robot must stay on screen while it says goodbye");
+				if (!said) tr("TAPNOTE " + name + " no free place for the goodbye bubble: the robot waves without words");
+				if (bk.isShown() || panelOpen) fail("step " + k + ": after the goodbye the robot must go away without opening its panel");
+			}
 			if (RectF.intersects(o, new RectF(r))) fail("step " + k + ": ring " + o + " under the card " + r);
 			if (o.width() < 40 || o.height() < 40) fail("step " + k + ": ring small " + o);
 		}
@@ -219,7 +471,71 @@ public class HelpShotTest {
 	}
 
 	/** v3.030.06: at the end of the page the (?) must not touch the last thing (a text or a button) under it. */
+	/** v3.031: -Dendpage=true: the page is taken to its very end (every tab of the statistics) and the last text is measured against the buttons. */
+	private void endPage(String mode) throws Exception {
+		final String base0 = name;
+		String[] tabs = mode.equals("stats") ? new String[] { "Operațional", "Apă & Sol", "Sezon", "Riscuri" } : new String[] { "" };
+		for (String tb : tabs) {
+			if (tb.length() > 0) {
+				List<TextView> l = new ArrayList<TextView>();
+				all(top, TextView.class, l);
+				for (TextView t : l) if (t.getText().toString().equals(tb) && t.isShown()) {
+					View v = t;
+					while (v != null && !v.hasOnClickListeners() && v.getParent() instanceof View) v = (View) v.getParent();
+					if (v != null) v.performClick();
+					break;
+				}
+				settle(4);
+			}
+			List<android.widget.ScrollView> svs = new ArrayList<android.widget.ScrollView>();
+			all(top, android.widget.ScrollView.class, svs);
+			for (android.widget.ScrollView v : svs) v.scrollTo(0, 1000000);
+			settle(4);
+			name = base0 + (tb.length() > 0 ? "-" + tb : "");
+			endMeasure();
+			List<HelpButton> hbe = new ArrayList<HelpButton>();
+			all(top, HelpButton.class, hbe);
+			for (HelpButton hq : hbe) if (hq.isShown()) {
+				Rect q = at(hq);
+				checkButton(q); // at the end of the page the (?) covers no card or button
+				q.offset(-q.width() - 24, 0);
+				checkButton(q); // nor the robot's button, which stands at its left
+			}
+			shot("pageend");
+		}
+	}
+
+	private void endMeasure() {
+		System.out.println("DBG END called " + name);
+		View dec = a.getWindow().getDecorView();
+		List<android.widget.ScrollView> svx = new ArrayList<android.widget.ScrollView>();
+		all(dec, android.widget.ScrollView.class, svx);
+		List<HelpButton> hbx = new ArrayList<HelpButton>();
+		all(dec, HelpButton.class, hbx);
+		int bt = -1, bl = Integer.MAX_VALUE;
+		for (HelpButton f : hbx) if (f.isShown()) { int[] q = new int[2]; f.getLocationInWindow(q); bt = bt < 0 ? q[1] : Math.min(bt, q[1]); bl = Math.min(bl, q[0] - f.getWidth() - 24); }
+		for (android.widget.ScrollView sx : svx) {
+			if (!sx.isShown() || sx.getChildCount() == 0 || sx.getHeight() == 0) continue;
+			int[] sp = new int[2];
+			sx.getLocationInWindow(sp);
+			View c = sx.getChildAt(0);
+			int low = -1, lowR = 0;
+			String lowT = "";
+			List<TextView> tx = new ArrayList<TextView>();
+			all(sx, TextView.class, tx);
+			for (TextView t : tx) {
+				if (t.getVisibility() != View.VISIBLE || t.getText().length() == 0 || t.getHeight() == 0) continue;
+				int[] tq = new int[2];
+				t.getLocationInWindow(tq);
+				int b = tq[1] + t.getHeight() - t.getTotalPaddingBottom();
+				if (b > low) { low = b; lowT = t.getText().toString(); lowR = t.getLayout() == null ? tq[0] + t.getWidth() : tq[0] + t.getTotalPaddingLeft() + (int) t.getLayout().getLineRight(t.getLayout().getLineCount() - 1); }
+			}
+			System.out.println("DBG END " + name + " sv@" + sp[1] + " viewH=" + sx.getHeight() + " contentH=" + c.getHeight() + " padB=" + c.getPaddingBottom() + " scrollY=" + sx.getScrollY() + " maxScroll=" + Math.max(0, c.getHeight() - sx.getHeight()) + " lastTextBottom=" + low + " \"" + lowT.substring(0, Math.min(24, lowT.length())) + "\" buttonsTop=" + bt + (low > 0 && bt > 0 && low > bt - 2 && lowR > bl ? "  <<< UNDER THE BUTTONS" : (low > bt - 2 ? "  (beside the buttons)" : "")));
+		}
+	}
+
 	private void fabCheck() throws Exception {
+		endMeasure();
 		if (!(a instanceof FarmActivity)) return;
 		List<HelpButton> hb = new ArrayList<HelpButton>();
 		all(top, HelpButton.class, hb);
@@ -386,6 +702,11 @@ public class HelpShotTest {
 		}
 		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
+		if (Boolean.getBoolean("endpage") && (mode.equals("plist") || mode.equals("stats"))) {
+			endPage(mode);
+			ctl.pause().stop().destroy();
+			return;
+		}
 		if (mode.equals("f3sheets")) {
 			sheets();
 			ctl.pause().stop().destroy();
@@ -414,7 +735,13 @@ public class HelpShotTest {
 			float d = a.getResources().getDisplayMetrics().density;
 			q.set(Math.round(q.right - 39 * d), Math.round(q.bottom - 35 * d), Math.round(q.right - 9 * d), Math.round(q.bottom - 5 * d)); // the button drawn, not its touch area
 			checkButton(q);
+			checkRobot(q);
+			if (System.getProperty("robottap") != null) { RobotButton rb0 = firstRobot(); if (rb0 != null) tapRobot(rb0, q); }
+			tr("HELPQ " + name + " " + at(b.get(0)).flattenToString() + " dp " + a.getResources().getDisplayMetrics().density);
+			if (System.getProperty("noguide") != null) { Object cc = compOf(a); if (cc != null) ((View) get(cc, "layer")).setVisibility(View.GONE); }
 			shot("before");
+			b.clear(); // the page may have been built again while the robot was tried
+			all(top, HelpButton.class, b);
 			b.get(0).performClick();
 		}
 		walk();
@@ -442,10 +769,45 @@ public class HelpShotTest {
 				continue;
 			}
 			shot("sheet-" + which);
+			// v3.031: the robot's button stands in the title row, left of the (?), the same size, and calls the robot
+			{
+				android.widget.LinearLayout row = (android.widget.LinearLayout) q.getParent();
+				int iq = row.indexOfChild(q);
+				View prev = iq > 0 ? row.getChildAt(iq - 1) : null;
+				if (!(prev instanceof RobotButton) || !prev.isShown()) fail("window " + which + ": no robot button left of the (?)");
+				else {
+					float d3 = a.getResources().getDisplayMetrics().density;
+					Rect rq = at(q), rr = at(prev);
+					if (rr.right > rq.left + 1 || rr.width() != rq.width()) fail("window " + which + ": the robot button " + rr + " is not left of the (?) " + rq + " at its size");
+					Rect qd = new Rect(Math.round(rq.right - 39 * d3), Math.round(rq.bottom - 35 * d3), Math.round(rq.right - 9 * d3), Math.round(rq.bottom - 5 * d3));
+					tr("SHEETROBOT " + name + " " + which + " robot " + rr.flattenToString() + " (?) " + rq.flattenToString());
+					if (System.getProperty("robottap") != null) tapRobot(prev, qd);
+				}
+			}
+			Tour.current = null; // a tutorial of the window before (another activity of this run) is not this one's
 			q.performClick();
 			settle(2);
+			if (Tour.current != null) {
+				// v3.031: a tutorial of a window (Terrain...): the robot is there and keeps off its card and ring
+				View bk2 = findBook(top);
+				boolean shown = bk2 != null && bk2.isShown(), hit = false;
+				if (shown) {
+					int[] bp2 = new int[2];
+					bk2.getLocationInWindow(bp2);
+					float pd2 = 6 * 3;
+					RectF art2 = new RectF(bp2[0] + pd2, bp2[1] + pd2, bp2[0] + bk2.getWidth() - pd2, bp2[1] + bk2.getHeight() - pd2);
+					for (RectF z : Tour.current.zones()) if (RectF.intersects(art2, z)) hit = true;
+				}
+				tr("SHEETTOUR " + name + " " + which + " step " + Tour.current.step() + " robotShown=" + shown + " onZone=" + hit + (hit ? " zones=" + Tour.current.zones() + " bookXY=" + bk2.getX() + "," + bk2.getY() + " noRoom=" + dbgFlag(a, "tourNoRoom") : ""));
+				if (hit) fail("window " + which + ": the robot is on the card or the ring of its tutorial");
+			}
 			android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
-			if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+			if (Tour.current != null && Tour.current.active()) {
+				// v3.030.06: the (?) of a window starts its tour; the robot's button is hidden meanwhile
+				for (RobotButton rbx : firstRobots()) fail("window " + which + ": the robot button is shown during its tour");
+				Tour.current.end();
+				settle(2);
+			} else if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
 			else {
 				System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
 				d.dismiss();
@@ -454,6 +816,38 @@ public class HelpShotTest {
 			android.view.View x2 = top.findViewWithTag(null);
 			call(a, "onBackPressed", new Class<?>[0]);
 			settle(4);
+		}
+		// v3.031: the Terrain window's own tutorial, started the way its (?) starts it: the robot keeps off its card and ring
+		try {
+			Object pd2 = new ParcelData3(a, (UiKit) call(a, "kit", new Class<?>[0]));
+			call(pd2, "terrain", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, Parcels.get(a, 880001L), get(a, "root"));
+			settle(4);
+			Object sh = get(pd2, "sheet");
+			Runnable hp = sh == null ? null : (Runnable) get(sh, "help");
+			tr("TERRAINTOUR " + name + " sheet=" + (sh != null) + " help=" + (hp != null));
+			if (hp != null) {
+				hp.run();
+				settle(4);
+				Tour cur = Tour.current;
+				tr("TERRAINTOUR " + name + " tour=" + (cur != null));
+				for (int k2 = 0; cur != null && k2 < 12; k2++) {
+					View bk3 = findBook(top);
+					boolean shown3 = bk3 != null && bk3.isShown(), hit3 = false;
+					if (shown3) {
+						int[] bp3 = new int[2];
+						bk3.getLocationInWindow(bp3);
+						RectF art3 = new RectF(bp3[0] + 18, bp3[1] + 18, bp3[0] + bk3.getWidth() - 18, bp3[1] + bk3.getHeight() - 18);
+						for (RectF z : cur.zones()) if (RectF.intersects(art3, z)) hit3 = true;
+					}
+					tr("TERRAINTOUR " + name + " step " + cur.step() + " robotShown=" + shown3 + " onZone=" + hit3 + (hit3 ? " zones=" + cur.zones() + " art=" + (bk3 == null ? "" : bk3.getX() + "," + bk3.getY()) + " noRoom=" + dbgFlag(a, "tourNoRoom") + " gone=" + dbgFlag(a, "tourGone") : ""));
+					if (hit3) fail("Terrain tutorial step " + cur.step() + ": the robot is on the card or the ring");
+					if (cur.step() + 1 >= ((List<?>) get(cur, "steps")).size()) break;
+					call(cur, "go", new Class<?>[] { int.class }, cur.step() + 1);
+					settle(3);
+				}
+			}
+		} catch (Throwable e) {
+			tr("TERRAINTOUR " + name + " not run: " + e);
 		}
 	}
 
@@ -591,6 +985,7 @@ public class HelpShotTest {
 		Rect q = at(b.get(0));
 		q.set(q.right - 39 * 3, q.bottom - 35 * 3, q.right - 9 * 3, q.bottom - 5 * 3);
 		checkButton(q);
+		checkRobot(q);
 		if (a instanceof MainActivity) {
 			View c = (View) get(a, "compassPanel"), n = (View) get(a, "navPanel");
 			List<RectF> l = new ArrayList<RectF>();
@@ -598,9 +993,22 @@ public class HelpShotTest {
 			else for (String f : new String[] { "box", "bZone", "bTrailDel", "bStopG", "bGuide", "bGet", "bOut", "bGoNav" }) l.add((RectF) get(n, f));
 			for (RectF z : l) if (!z.isEmpty() && RectF.intersects(z, new RectF(q))) fail("(?) " + q + " over " + z);
 		}
+		tr("HELPQ " + name + " " + at(b.get(0)).flattenToString() + " dp " + a.getResources().getDisplayMetrics().density);
+			if (System.getProperty("noguide") != null) { Object cc = compOf(a); if (cc != null) ((View) get(cc, "layer")).setVisibility(View.GONE); }
 		shot("before");
+		// the question about the maps ("Download the map for ...?") comes by itself, at a time that varies: with it open the (?) does nothing
+		if (a instanceof PlacesActivity && get(a, "ask") != null) {
+			call(a, "askDone", new Class<?>[] { boolean.class }, false);
+			settle(2);
+		}
+		// the page may be built again by itself meanwhile (the list of towns): click the (?) that is there now
+		settle(3);
+		List<HelpButton> b2 = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, b2);
+		if (!b2.isEmpty()) b = b2;
 		b.get(0).performClick();
 		settle(4);
+		if (a instanceof PlacesActivity) tr("PLACESDBG " + name + " ask=" + get(a, "ask") + " tour=" + get(a, "tour") + " mode=" + get(a, "mode") + " btnShown=" + b.get(0).isShown() + " attached=" + b.get(0).isAttachedToWindow() + " clickable=" + b.get(0).hasOnClickListeners());
 		return true;
 	}
 
@@ -672,6 +1080,41 @@ public class HelpShotTest {
 		if (mode.equals("mstats")) call(a, "openStats", new Class<?>[0]);
 		view.invalidate();
 		settle(6);
+		if (mode.equals("welcome")) {
+			// v3.031: the farmer mode starts: the robot comes, waves, says the good wish and goes away after a few seconds; not with the guide off
+			Companion.set(a, true);
+			call(a, "toggleFarmer", new Class<?>[0]);
+			settle(8);
+			Object g = get(a, "guest");
+			TextView bb = (TextView) get(g, "bubble");
+			View bk = findBook(top);
+			boolean on = bb.getVisibility() == View.VISIBLE && bb.getWidth() > 0 && bk != null && bk.isShown();
+			tr("WELCOME " + name + " shown=" + on + " text=\"" + bb.getText() + "\"");
+			if (!on) fail("welcome: no robot or no bubble when the farmer mode starts");
+			else {
+				int[] bq = new int[2], tq = new int[2];
+				bb.getLocationInWindow(bq);
+				top.getLocationInWindow(tq);
+				RectF br = new RectF(bq[0] - tq[0], bq[1] - tq[1], bq[0] - tq[0] + bb.getWidth(), bq[1] - tq[1] + bb.getHeight());
+				if (br.left < barL || br.top < 0 || br.right > w - barR || br.bottom > h - barB) fail("welcome: the bubble is off the screen " + br);
+				if (!bb.getText().toString().equals(ro.meteoalarm.android.core.Tr.t("Welcome! Good luck with the harvest!", "Bine ai venit! Mult succes cu recolta!"))) fail("welcome: wrong text " + bb.getText());
+				shot("welcome");
+				float cx = bk.getX() + bk.getWidth() / 2f;
+				if (cx > w * 0.35f && cx < w * 0.65f) fail("welcome: the robot is in the middle (" + cx + " of " + w + ")");
+			}
+			ShadowLooper.idleMainLooper(8, java.util.concurrent.TimeUnit.SECONDS);
+			View lay = (View) get(g, "layer");
+			if (lay.getVisibility() == View.VISIBLE) fail("welcome: the robot did not go away after the wish");
+			shot("welcome-after");
+			// with the guide off nothing shows
+			call(a, "toggleFarmer", new Class<?>[0]);
+			Companion.set(a, false);
+			call(a, "toggleFarmer", new Class<?>[0]);
+			settle(8);
+			if (lay.getVisibility() == View.VISIBLE) fail("welcome: the robot came with the guide off");
+			Companion.set(a, true);
+			return;
+		}
 		if (mode.equals("meteo") || mode.equals("nav")) {
 			call(a, "startDemo", new Class<?>[] { String.class }, mode.equals("nav") ? "navigation" : "weather");
 			walk();
@@ -756,6 +1199,29 @@ public class HelpShotTest {
 			in.inset(q.width() * 10 / 72, q.width() * 10 / 72); // the button drawn, without the room around it
 			if (z != null && RectF.intersects(in, z)) fail("(?) " + in + " over a main button " + z);
 		}
+		// v3.031: the robot button beside the canvas (?)
+		View rmv = (View) get(a, "robotMain");
+		if (Companion.on(a)) {
+			if (rmv.getVisibility() != View.VISIBLE) fail("no robot button beside the (?)");
+			else {
+				float side = ((Number) get(rmv, "side")).floatValue(), step = (52 + 14.3f) / 72f * q.width();
+				int[] pos = new int[2], top0 = new int[2];
+				rmv.getLocationInWindow(pos);
+				top.getLocationInWindow(top0);
+				RectF rr = new RectF(pos[0] - top0[0] + rmv.getWidth() / 2f - side / 2, pos[1] - top0[1] + rmv.getHeight() / 2f - side / 2, pos[0] - top0[0] + rmv.getWidth() / 2f + side / 2, pos[1] - top0[1] + rmv.getHeight() / 2f + side / 2);
+				RectF in = new RectF(q);
+				in.inset(q.width() * 10 / 72, q.width() * 10 / 72);
+				if (Math.abs(rr.left - (in.left - step)) > 4 || Math.abs(rr.top - in.top) > 4 || Math.abs(rr.width() - in.width()) > 4) fail("the robot button " + rr + " is not where it belongs " + in);
+				if (RectF.intersects(rr, in)) fail("the robot button " + rr + " over the (?) " + in);
+				for (float[] o : new float[][] { s.btnTowns, s.btnNav, s.btnCity, s.btnLocate, s.btnBright, s.btnSensor, s.btnMenu, s.updArea, (float[]) get(s, "battArea"), s.quakeArea, s.btnFarm }) {
+					RectF z = o[2] > 0 ? view.part(o, false, h) : null;
+					if (z != null && RectF.intersects(rr, z)) fail("the robot button " + rr + " over a main button " + z);
+				}
+				if (rr.left < barL || rr.right > w - barR) fail("the robot button off the screen " + rr);
+				tr("ROBOTBTN " + name + " " + rr + " (?) " + in);
+				if (System.getProperty("robottap") != null) tapRobot(rmv, new Rect(Math.round(in.left), Math.round(in.top), Math.round(in.right), Math.round(in.bottom)));
+			}
+		} else if (rmv.getVisibility() == View.VISIBLE) fail("the robot button is there with the guide off");
 		shot("before");
 		((WeatherView.Taps) a).onHelp();
 		walk();
@@ -792,7 +1258,7 @@ public class HelpShotTest {
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;
 				try {
-					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,".contains("," + mode + ",")) main(mode);
+					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,welcome,".contains("," + mode + ",")) main(mode);
 					else if (",places,select,search,widget,".contains("," + mode + ",")) other(mode);
 					else farm(mode, land == 1);
 				} catch (Throwable t) {

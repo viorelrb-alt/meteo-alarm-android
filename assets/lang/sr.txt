@@ -3324,6 +3324,66 @@ Losses, kg/ha	Губици, kg/ha
 Observed	Запажено
 How much	Колико
 Counted	Бројано
+Minimize	Смањи
+Guide: touch to open, hold and drag to move	Водич: додирните за отварање, држите и превуците за померање
+Stop the guide	Заустави водич
+Add a parcel	Додај парцелу
+Note a work	Забележи радове
+Choose a crop	Изабери културу
+Look at "Today"	Погледај „Данас“
+Look at the Statistics	Погледај статистику
+Copy and export	Копија и извоз
+Exit Farmer mode	Изађи из режима пољопривредника
+What do you want to do now?	Шта желите да урадите сада?
+Which work?	Који рад?
+Which parcel?	Која парцела?
+Got it	Разумем
+In this window	У овом прозору
+What else do you want?	Шта још желите да урадите?
+What does it mean?	Шта то значи?
+Where does the number come from?	Одакле долази број?
+When was it updated?	Када је ажурирано?
+Take me to…	Одведи ме на…
+What do I want to do?	Шта желим да урадим?
+How can I help?	Како могу да помогнем?
+Other questions	Друга питања
+The parcels	Парцеле
+"Today" of this parcel	„Данас“ ове парцеле
+Statistics of this parcel	Статистика ове парцеле
+Edit this parcel	Уреди ову парцелу
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Ако сте средство већ записали, означено је дозом: проверите и притисните Сачувај. Ако не, упишите га у пуном обрасцу.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Изаберите културу и датум сетве. Чувају се у историји парцеле. Затим Сачувај.
+Check the harvest date. Moisture and losses are optional. Then Save.	Проверите датум жетве. Влага и губици нису обавезни. Затим Сачувај.
+Check the harvest date, then Save.	Проверите датум жетве, затим Сачувај.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Упишите додату воду у mm и датум. Улази у водни биланс. Затим Сачувај.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Упишите шта сте измерили: кишу, влагу земљишта, најнижу и највишу температуру. Киша и температуре за тај дан замењују оне из модела. Затим Сачувај.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Изаберите шта сте видели: коров, болест, штеточине или биљке по m². Затим Сачувај.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Упишите средство. Активна материја, доза и каренца нису обавезни. Затим Сачувај.
+Write your note and Save. It stays in the parcel's history.	Напишите белешку и сачувајте. Остаје у историји парцеле.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Списак ваших парцела са културом и њеном фазом на свакој. Додирните парцелу да је отворите. + додаје парцелу на мапи.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Оперативно: прозор за прскање за наредне сате и шта урадити данас. Оцена долази из ветра, сушења капи (Delta-T, Stull 2011) и температуре. Зелено је добро, жуто тражи опрез, црвено је упозорење.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Ризици: мраз, врућина, ветар и ризик од %1 у 48 сати, из прогнозираних сати мокрог листа. То су процене из временских модела: проверите на пољу.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Данас: шта је данас за урадити, парцелу по парцелу. Сваки ред каже зашто, на пример да се зрелост процењује од датума.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Дневник: сваки запис сваке парцеле, најновији први. Дугмад на врху их филтрирају по врсти.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Производња: очекивани дан жетве, израчунат из збира температура од сетве, или датум који сте поставили у Уреди парцелу.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Историја: сезоне парцеле, поређење међу њима, сви записи и извози.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Уреди парцелу: назив, површина, подела, координате, култура, сорта и датум сетве. Промена културе или датума сетве уписује се у историју парцеле; раније остаје тамо.
+Here you note what you did on the parcels and read what the app works out for them.	Овде бележите шта сте радили на парцелама и читате шта апликација за њих израчунава.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Вода и земљиште: залиха воде у земљишту је процена. Апликација не познаје ваше земљиште и претпоставља %1 mm у зони корена. Креће напола пуна пре %2 дана, додаје кишу и наводњавање и одузима воду коју култура троши (ET0 из извора времена или формула Hargreaves–Samani, пута коефицијент културе). Киша коју измерите замењује кишу из модела за тај дан.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Сезона: фаза културе се израчунава из збира температура, топлоте сабране од датума сетве. Изаберите културу и датум сетве у Уреди парцелу да видите фазу.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Сезона: фаза културе се израчунава из збира температура, топлоте сабране од датума сетве. За %1: %2 (степен-дани). Апликација приказује последњу пређену фазу. Прагови важе за врсту културе, не за сорту. То су процене: проверите на пољу.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Вредности времена долазе из Open-Meteo (модели). Земљиште и ризици су процене. Прозор за прскање је оцена из ветра, сушења капи и температуре; ризик од болести долази из прогнозираних сати мокрог листа. Оно што забележите (мерења, наводњавање, третмани) ваше је и иде у историју парцеле.
+I do not have the time of this data.	Немам време ових података.
+The data of this parcel were updated at %1.	Подаци ове парцеле ажурирани су у %1.
+The guide (farmer robot)	Водич (робот пољопривредник)
+The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Робот пита шта желите да урадите и води вас до правог прозора. Додирните га за таблу; држите и превуците за померање. „Заустави водич“ га искључује; ⚙︎ › Водич за пољопривредника га враћа.
+Guide for the farmer	Водич за пољопривредника
+On · the robot asks what you want to do	Укључено · робот пита шта желите да урадите
+Off · switch it on to have the guide back	Искључено · укључите да се водич врати
+The robot asks what you want to do.	Робот пита шта желите да урадите.
+The guide for the farmer	Водич за пољопривредника
+On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	На страницама пољопривредника робот пита шта желите да урадите, води вас до правог прозора и после чувања пита шта још. Додирните га да питате шта број значи, одакле долази и када је ажуриран. Држите и превуците за померање. „Заустави водич“ у њему или ⚙︎ › Водич за пољопривредника искључује га и укључује. Никад сам ништа не записује: чувате само ви.
+more ›	више ›
 Import from a copy	Увези из копије
 At import you choose: Add keeps what you have, Replace makes it as in the copy.	При увозу бирате: „Додај“ чува ваше, „Замени“ чини све као у копији.
 Export / Import: towns and settings too ›	Извоз / Увоз: и места и подешавања ›
@@ -3335,6 +3395,13 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Легенда објашњава боје и знакове на слици.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Висинска разлика, нагиб и страна ка којој терен пада. Све су то процене из рељефа.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Где се може скупљати вода. Да ли тамо стоји, кажете у „Подаци о парцели“.
+Hi! The tutorial shows you what you can do.	Здраво! Водич ти показује шта можеш да радиш.
+Touch a lit field to fill it in.	Додирни осветљено поље да га попуниш.
+Touch "%1" to add a work.	Додирни „%1“ да додаш радњу.
+Touch a tab to see another part.	Додирни картицу да видиш други део.
+See you later!	Видимо се касније!
+Welcome! Good luck with the harvest!	Добродошао! Пуно успеха са жетвом!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Поздравља те и у водичима и када се покрене режим за пољопривредника; ако га додирнеш у водичу, опрашта се. Неколико кратких савета појави се једном за сваки екран.
 Dose (required)	Doza (obavezno)
 Write the dose and its unit, to be able to save.	Upišite dozu i njenu jedinicu da biste mogli da sačuvate.
 Write the dose	Upišite dozu
@@ -3353,6 +3420,14 @@ Nothing to import in this file	У овој датотеци нема ничег�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Док држите прст доле, картица прелази преко колико год места желите; чува се када подигнете прст, а „Назад“ је враћа на место.
 Save opens where you saved last time.	Сачувај се отвара тамо где сте последњи пут сачували.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробне парцеле (PROBĂ) нису у аутоматским копијама; копија коју сами направите их задржава.
+A parcels copy ends in .mpj; older .json copies still import.	Копија парцела се завршава на .mpj; старије .json копије се и даље увозе.
+Call the guide	Позови водича
+Don't know what to do? Touch (?)	Не знате шта да радите? Додирните (?)
+Touch (?) to find out what you can do here.	Додирните (?) да сазнате шта овде можете да урадите.
+You can turn the guide off in Settings › Guide for the farmer.	Водич можете да искључите у Подешавања › Водич за пољопривредника.
+Touch a parcel to open it.	Додирните парцелу да је отворите.
+Choose "Note a work" to add a work.	Изаберите „Забележи радове“ да бисте додали радњу.
+The button with the robot's face beside (?) calls the guide with a short tip.	Дугме са лицем робота поред (?) позива водича са кратким саветом.
 Yield	Prinos
 {1} t/ha more in {2}	za {1} t/ha više u {2}.
 {1} t/ha less in {2}	za {1} t/ha manje u {2}.

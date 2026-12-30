@@ -105,6 +105,7 @@ final class Farm3Page {
 		crops.onSaved = new CropUi.Saved() {
 			public void saved(String what, Runnable undo) {
 				showUndo(what, undo);
+				if (changed != null) changed.run();
 			}
 		};
 		boolean land = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
@@ -974,6 +975,19 @@ final class Farm3Page {
 		sheet.show(c);
 	}
 
+	/** v3.031: the companion opens the window of one kind of note (the numbers of the "Note" sheet), on the parcel P. */
+	void noteKind(int which, Parcels.Parcel p) {
+		closeSheet();
+		crops.attach(root);
+		if (which == 0) spraySheet(p);
+		else if (which == 1) sowChoose(p);
+		else if (which == 2) harvestChoose(p);
+		else if (which == 3) crops.irrigation(p, null);
+		else if (which == 4) crops.measurement(p, null);
+		else if (which == 5) observe(p);
+		else crops.note(p, null);
+	}
+
 	private void harvestChoose(Parcels.Parcel p) {
 		Crops.State st = CropStore.state(act, p);
 		int i = -1;
@@ -1304,11 +1318,15 @@ sheet.tour(WinTours.sow());
 
 	private View undoBar;
 
+	/** v3.031: the farmer saved a record here (the companion asks what else). */
+	Runnable changed;
+
 	private void done(String msg, final Runnable undo) {
 		if (sheet != null) sheet.close();
 		sheet = null;
 		show(focus, tab);
 		showUndo(msg, undo);
+		if (changed != null) changed.run();
 	}
 
 	private void showUndo(String msg, final Runnable undo) {

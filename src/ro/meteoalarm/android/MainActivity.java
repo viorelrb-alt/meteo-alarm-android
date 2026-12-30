@@ -209,6 +209,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final android.widget.FrameLayout root = new android.widget.FrameLayout(this);
 		tourRoot = root;
 		root.addView(view);
+		// v3.031 (Viorel 30.12): the button with the robot's face beside the weather screen's own (?), which is drawn on the canvas
+		robotMain = new RobotButton(this, s.dark);
+		robotMain.centered = true;
+		robotMain.setVisibility(View.GONE);
+		root.addView(robotMain, new android.widget.FrameLayout.LayoutParams(1, 1));
+		view.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				robotMainPlace();
+				return true;
+			}
+		});
 		statsBox = new android.widget.FrameLayout(this);
 		statsBox.setVisibility(View.GONE);
 		root.addView(statsBox, new android.widget.FrameLayout.LayoutParams(0, 0));
@@ -343,7 +354,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		backdrop.watch(root);
 		cutout(root);
 		setContentView(root);
+		// v3.031 (Viorel 30.12): the farmer's robot is a guest here: in the tutorials, and for a few seconds when the farmer mode starts
+		guest = Companion.guest(this, root, s.dark);
 	}
+
+	private Companion guest;
 
 	/**
 	 * v3.61 (Viorel): the page reaches up into the band of the camera (the hidden status bar was a
@@ -3493,6 +3508,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		handler.removeCallbacks(offClose);
 		handler.removeCallbacks(offQuit);
 		watchScreen(false);
+		if (guest != null) guest.release();
 		super.onDestroy();
 	}
 
@@ -3891,6 +3907,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		note(on ? Tr.t("Farmer mode: tap an hour or a rain box for details", "Mod Fermier: atinge o oră sau o casetă de ploaie pentru detalii")
 				: Tr.t("Normal mode", "Mod Normal"), 2500);
 		if (on && s.farm == null) fetchFarm();
+		if (on && guest != null) guest.welcome();
 	}
 
 	/** Downloads only the farmer's forecast for the town shown. */
@@ -3984,6 +4001,45 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/** v2.354 (Viorel 26.12): the (?) of the compass and of the map, over them; the main screen's hides meanwhile. */
 	private HelpButton panelHelp;
+	private RobotButton robotMain;
+
+	/** Beside the canvas (?): 8 dp (14 canvas units) to its left, its size, only while the (?) shows and no tutorial runs. */
+	private void robotMainPlace() {
+		if (robotMain == null) return;
+		// the guest robot takes the screen's theme (the bubble is dark on the dark screens)
+		if (guest != null && guest.dark() != s.dark && tourRoot instanceof android.widget.FrameLayout) {
+			guest.release();
+			guest = Companion.guest(this, (android.widget.FrameLayout) tourRoot, s.dark);
+		}
+		android.graphics.RectF r = view.getVisibility() == View.VISIBLE && !s.helpHidden && s.helpArea[2] > 0 ? view.part(s.helpArea, false, 0) : null;
+		if (r == null || !RobotButton.wanted(this) || tour != null && tour.active()) {
+			if (robotMain.getVisibility() != View.GONE) robotMain.setVisibility(View.GONE);
+			return;
+		}
+		if (robotMain.dark != s.dark) {
+			ViewGroup.LayoutParams lp = robotMain.getLayoutParams();
+			int at = tourRoot.indexOfChild(robotMain);
+			tourRoot.removeViewAt(at);
+			robotMain = new RobotButton(this, s.dark);
+			robotMain.centered = true;
+			tourRoot.addView(robotMain, at, lp);
+		}
+		float d = getResources().getDisplayMetrics().density, sc = r.width() / 72f, side = 52 * sc, step = (52 + 14.3f) * sc;
+		int[] at = new int[2];
+		tourRoot.getLocationInWindow(at);
+		int sz = Math.round(Math.max(48 * d, side + 16 * d));
+		ViewGroup.LayoutParams lp = robotMain.getLayoutParams();
+		if (lp.width != sz || lp.height != sz) {
+			lp.width = sz;
+			lp.height = sz;
+			robotMain.setLayoutParams(lp);
+		}
+		robotMain.side = side;
+		robotMain.setX(r.centerX() - step - at[0] - sz / 2f);
+		robotMain.setY(r.centerY() - at[1] - sz / 2f);
+		if (robotMain.getVisibility() != View.VISIBLE) robotMain.setVisibility(View.VISIBLE);
+		robotMain.invalidate();
+	}
 
 	private void panelHelpSync() {
 		boolean on = navPanel != null && navPanel.isOpen() || compassPanel != null && compassPanel.isOpen();
@@ -4428,6 +4484,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	 * the screen down, or tap the "updated" pill). Changes show at once in the open window.
 	 */
 	/** The grey line of the "Trial parcels" row. */
+	private String guideSub(boolean on) {
+		return on ? Tr.t("On · the robot asks what you want to do", "Pornit · robotul te întreabă ce vrei să faci")
+				: Tr.t("Off · switch it on to have the guide back", "Oprit · pornește-l ca să revină ghidul");
+	}
+
 	private String probeSub(boolean on) {
 		return on ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
 				: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani");
@@ -4853,6 +4914,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
 					pageState();
 					hp[0].set(ProbeParcels.has(MainActivity.this), probeSub(ProbeParcels.has(MainActivity.this)));
+				}
+			});
+			// v3.031 (Viorel 30.12): the farmer's guide, the robot; "Oprește ghidul" in it switches it off, here it comes back (in place, like the others)
+			final SettingsPanel.Handle[] hg = new SettingsPanel.Handle[1];
+			hg[0] = p.toggle("book", Tr.t("Guide for the farmer", "Ghid pentru fermier"), guideSub(Companion.on(this)), Companion.on(this), new Runnable() {
+				public void run() {
+					Companion.set(MainActivity.this, !Companion.on(MainActivity.this));
+					Log.i(MainActivity.this, "MENIU", "ghid fermier " + Companion.on(MainActivity.this));
+					hg[0].set(Companion.on(MainActivity.this), guideSub(Companion.on(MainActivity.this)));
 				}
 			});
 			hp[0].grey(f3);
@@ -5777,6 +5847,10 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Tr.t("Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.", "Ține apăsat pe ecranul de pornire › Widgeturi › Meteo Alarm. Trage-l unde vrei; trage de margini ca să schimbi modelul."));
 		help.brief(Tr.t("Turn on Farmer mode, then press ＋ on the Parcels page.", "Pornește Modul Fermier, apoi apasă ＋ pe pagina Parcele."), "farmer:plus").entry(mini("parcel"), Tr.t("How do I add a parcel?", "Cum adaug o parcelă?"),
 				Tr.t("⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.", "⚙︎ › Parcele, apoi cardul cu harta sau ＋. Pui acul pe teren și apeși Salvează. Apoi alegi cultura și data semănatului."));
+		help.brief(Tr.t("The robot asks what you want to do.", "Robotul te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
+				Tr.t("On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
+						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu.") + " " + Tr.t("It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.", "Te salută și în tutoriale și când pornește Modul Fermier; atins într-un tutorial, își ia rămas-bun. Câteva indicii scurte apar o singură dată pentru fiecare ecran.")
+				+ " " + Tr.t("The button with the robot's face beside (?) calls the guide with a short tip.", "Butonul cu fața robotului de lângă (?) cheamă ghidul cu un sfat scurt."));
 		help.brief(Tr.t("Open the parcel and choose Treatment.", "Deschide parcela și alege Tratament."), "farmer:record").entry(line("spray"), Tr.t("How do I record a spraying?", "Cum notez un stropit?"),
 				Tr.t("In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.", "În Statisticile parcelei, sub Înregistrează, apasă Tratament: produsul, tipul și doza."));
 		help.brief(Tr.t("Check the internet, then pull the page down.", "Verifică internetul, apoi trage pagina în jos."), HelpPanel.READ).entry(mini("refresh"), Tr.t("What if it does not update?", "Ce fac dacă nu se actualizează?"),
@@ -6067,7 +6141,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.",
 				"Exportă în Google Drive deschide direct aplicația Drive. La prima „Salvează o copie”, aplicația îți cere o dată folderul; de atunci „Importă dintr-o copie” arată toate copiile din el, cele mai noi primele.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.")
 				+ " " + Tr.t("Export and Import: switches choose what goes in; ▾ opens the towns and the parcels to tick them one by one. Crops and growing data have their own switch. Aa sets the text size.",
-						"Export și Import: comutatoarele aleg ce intră; ▾ deschide localitățile și parcelele, ca să le bifezi pe rând. Culturile și datele de cultivare au comutatorul lor. Aa schimbă mărimea textului."));
+						"Export și Import: comutatoarele aleg ce intră; ▾ deschide localitățile și parcelele, ca să le bifezi pe rând. Culturile și datele de cultivare au comutatorul lor. Aa schimbă mărimea textului.")
+				+ " " + Tr.t("A parcels copy ends in .mpj; older .json copies still import.", "O copie a parcelelor se termină în .mpj; copiile vechi .json se importă în continuare."));
 		help.brief(Tr.t("A record of what the app did, for reporting problems.", "Ce a făcut aplicația, pentru raportarea problemelor."), "weather:menu").entry(mini("log"), Tr.t("Log", "Jurnal"), Tr.t("What the app did, with the time: its size, lines and errors. See the log opens the lines (All, Errors, Today, Yesterday; a long touch copies a line); Share and Save are at the bottom.",
 				"Ce a făcut aplicația, cu ora: mărimea, liniile și erorile. Vezi jurnalul deschide liniile (Toate, Erori, Azi, Ieri; atingerea lungă copiază o linie); Trimite și Salvează sunt jos.") + " "
 				+ Tr.t("By email, the author's address is already filled in.", "Pe email, adresa autorului este deja pusă.") + " "

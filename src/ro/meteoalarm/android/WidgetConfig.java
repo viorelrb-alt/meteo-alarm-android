@@ -338,6 +338,7 @@ public final class WidgetConfig extends Activity {
 		root.addView(Tour.mark(bar, "save"), bl);
 		page0 = root;
 		saveBar = bar;
+		guestBot = Companion.guest(this, root, dark);
 		helpBtn = HelpButton.add(this, root, dark, new View.OnClickListener() {
 			public void onClick(View v) {
 				Log.i(WidgetConfig.this, "TUTORIAL", "butonul (?) pe setările widgetului");
@@ -789,8 +790,11 @@ public final class WidgetConfig extends Activity {
 		if (opts != null && opened.equals("town")) rebuild(); // back from the phone's settings
 	}
 
+	private Companion guestBot;
+
 	@Override
 	protected void onDestroy() {
+		if (guestBot != null) guestBot.release();
 		ui.removeCallbacks(autoClose);
 		super.onDestroy();
 	}

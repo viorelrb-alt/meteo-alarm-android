@@ -1,0 +1,686 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.res.AssetManager;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
+import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
+import org.robolectric.android.controller.ActivityController;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.GraphicsMode;
+import org.robolectric.shadows.ShadowLooper;
+import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Tr;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+import java.util.concurrent.TimeUnit;
+
+/**
+ * v3.031: the companion of the farmer (the round book) in Fermier 2.0 and 3.0.
+ * Per kind of work: the whole road (the question, the work, the parcel, the window, the record, "What else?"), the book's places
+ * (four corners and the middle of the edges), the panel always inside the screen, the keyboard, stop and restart.
+ * -Dts -Ddark -Dout [-Df3=false] [-Dsmall | -Dtablet] [-Dland] [-Dlang=de]
+ */
+@RunWith(RobolectricTestRunner.class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = 33, manifest = Config.NONE, shadows = ShadowPdf.class)
+public class CompanionShotTest {
+	private int pw = 1152, ph = 2400, lw = 2410, lh = 1017;
+	private Activity a;
+	private boolean dark, land, f3;
+	private String out, lang;
+	private final List<String> bad = new ArrayList<String>();
+	private final List<String> said = new ArrayList<String>();
+
+	private void size() {
+		int w = land ? lw : pw, h = land ? lh : ph;
+		RuntimeEnvironment.setQualifiers((lang.equals("ro") ? "ro-rRO-" : lang + "-") + "w" + w / 3 + "dp-h" + h / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
+		a.getResources().getDisplayMetrics().widthPixels = w;
+		a.getResources().getDisplayMetrics().heightPixels = h;
+	}
+
+	private Object get(String name) throws Exception {
+		Field f = FarmActivity.class.getDeclaredField(name);
+		f.setAccessible(true);
+		return f.get(a);
+	}
+
+	private FrameLayout outer() throws Exception {
+		return (FrameLayout) get("outerView");
+	}
+
+	private FrameLayout root() throws Exception {
+		return (FrameLayout) get("root");
+	}
+
+	private Companion comp() throws Exception {
+		return (Companion) get("companion");
+	}
+
+	private void shot(String name) throws Exception {
+		CropShotTest.shot(outer(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+		try {
+			Field bf = Companion.class.getDeclaredField("book");
+			bf.setAccessible(true);
+			View bk = (View) bf.get(comp());
+			if (System.getProperty("bookpos") != null) System.out.println("COMPANION BOOKPOS " + name + " " + Math.round(bk.getX()) + " " + Math.round(bk.getY()) + " " + bk.getWidth() + " " + bk.getVisibility());
+			if (name.length() > 2 && Character.isDigit(name.charAt(0))) {
+				int vis = bk.getVisibility();
+				bk.setVisibility(View.INVISIBLE); bk.setAlpha(0f);
+				CropShotTest.shot(outer(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + "-CLEAN.png");
+				bk.setVisibility(vis); bk.setAlpha(1f);
+			}
+		} catch (Exception e) {
+		}
+	}
+
+	private static <T> void all(View v, Class<T> c, List<T> to) {
+		if (c.isInstance(v)) to.add(c.cast(v));
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
+	}
+
+	/** v3.031: the bubble shows TEXT, whole on the screen, off the buttons and the fields, and the text is not smaller than the tutorials' (14.5 sp). */
+	private void bubbleCheck(String where, String text) throws Exception {
+		java.lang.reflect.Field f = Companion.class.getDeclaredField("bubble");
+		f.setAccessible(true);
+		TextView b = (TextView) f.get(comp());
+		if (b.getVisibility() != View.VISIBLE || b.getWidth() <= 0) {
+			// a dense window at the largest text leaves no free place for a bubble: it does not show (designed); anywhere else it must
+			if (Float.parseFloat(System.getProperty("ts", "1")) >= 2f) said.add(where + ": NO FREE PLACE for the bubble (text x2, dense window)");
+			else bad.add(where + ": no bubble");
+			return;
+		}
+		check(text.equals(b.getText().toString()), where + ": the bubble says \"" + b.getText() + "\"");
+		int[] r = rect(b, layer());
+		int[] lr = { 0, 0, layer().getWidth(), layer().getHeight() };
+		check(r[0] >= lr[0] && r[1] >= lr[1] && r[2] <= lr[2] && r[3] <= lr[3], where + ": the bubble is not whole on the screen " + java.util.Arrays.toString(r));
+		check(overlapWith(r, 300) == 0, where + ": the bubble covers a button or a field " + java.util.Arrays.toString(r));
+		check(b.getTextSize() >= 14.5f * a.getResources().getDisplayMetrics().scaledDensity - 1, where + ": the bubble's text is smaller than the tutorials' " + b.getTextSize());
+		said.add(where + ": \"" + text + "\" " + java.util.Arrays.toString(r) + " textsize " + b.getTextSize());
+	}
+
+	private void idle() {
+		ShadowLooper.idleMainLooper(600, TimeUnit.MILLISECONDS);
+	}
+
+	/** The layer of the companion (the last child of the outer frame). */
+	private ViewGroup layer() throws Exception {
+		return (ViewGroup) outer().getChildAt(outer().getChildCount() - 1);
+	}
+
+	private int h0() throws Exception {
+		return layer().getHeight();
+	}
+
+	private ViewGroup panel() throws Exception {
+		return (ViewGroup) layer().getChildAt(0);
+	}
+
+	private View book() throws Exception {
+		return layer().getChildAt(1);
+	}
+
+	private boolean startsWithText(View in, String prefix) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		for (TextView t : l) if (t.isShown() && t.getText().toString().startsWith(prefix)) return true;
+		return false;
+	}
+
+	private TextView find(View in, String text) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		for (TextView t : l) if (t.getText().toString().equals(text) && t.isShown()) return t;
+		return null;
+	}
+
+	private void click(View v) {
+		while (v != null && !v.hasOnClickListeners()) v = (View) v.getParent();
+		v.performClick();
+		idle();
+	}
+
+	/** A touch on the book (it handles the touch itself: down, up, no move). */
+	private void tapBook() throws Exception {
+		View b = book();
+		long t = android.os.SystemClock.uptimeMillis();
+		b.dispatchTouchEvent(android.view.MotionEvent.obtain(t, t, android.view.MotionEvent.ACTION_DOWN, 5, 5, 0));
+		b.dispatchTouchEvent(android.view.MotionEvent.obtain(t, t + 50, android.view.MotionEvent.ACTION_UP, 5, 5, 0));
+		idle();
+	}
+
+	private boolean tapPanel(String text) throws Exception {
+		TextView t = find(panel(), text);
+		if (t == null) {
+			bad.add("no option in the panel: " + text + " (panel: " + texts(panel()) + ")");
+			return false;
+		}
+		click(t);
+		return true;
+	}
+
+	private boolean tapIn(View in, String text) throws Exception {
+		TextView t = find(in, text);
+		if (t == null) return false;
+		click(t);
+		return true;
+	}
+
+	private String texts(View v) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(v, TextView.class, l);
+		StringBuilder b = new StringBuilder();
+		for (TextView t : l) b.append(b.length() > 0 ? " | " : "").append(t.getText());
+		return b.toString();
+	}
+
+	private void check(boolean ok, String what) {
+		if (!ok) bad.add(what);
+	}
+
+	/** The rectangle of V in the layer's coordinates. */
+	private int[] rect(View v, View ancestor) {
+		int x = 0, y = 0;
+		View c = v;
+		while (c != null && c != ancestor) {
+			x += c.getLeft() + Math.round(c.getTranslationX());
+			y += c.getTop() + Math.round(c.getTranslationY());
+			c = (View) c.getParent();
+		}
+		return new int[] { x, y, x + v.getWidth(), y + v.getHeight() };
+	}
+
+	/** The book and the panel inside the screen; every text of the panel inside the panel; the book 64 dp. */
+	private void inside(String where) throws Exception {
+		int w = land ? lw : ph == 0 ? 0 : pw, h = land ? lh : ph;
+		shot("tmp");
+		float dp = a.getResources().getDisplayMetrics().density;
+		View b = book();
+		int[] bb = rect(b, layer());
+		check(Math.abs(b.getWidth() - Math.round(76 * dp)) <= 1 && b.getHeight() == b.getWidth(), where + ": the robot view is " + b.getWidth() + " px, not 76 dp (64 dp drawing + 6 dp shadow each side)");
+		float mid = bb[0] + b.getWidth() / 2f, edge = 2 * dp + 1;
+		check(mid < w / 2f ? bb[0] <= (a.getResources().getDisplayMetrics().density * 2 + layer().getPaddingLeft() + 1) : bb[2] >= w - layer().getPaddingRight() - edge, where + ": the robot is not on an edge " + java.util.Arrays.toString(bb));
+		check(bb[0] >= 0 && bb[1] >= 0 && bb[2] <= w && bb[3] <= h, where + ": the book out of the screen " + java.util.Arrays.toString(bb));
+		ViewGroup pn = panel();
+		if (pn.getVisibility() != View.VISIBLE) return;
+		int[] pr = rect(pn, layer());
+		check(pr[0] >= 0 && pr[1] >= 0 && pr[2] <= w && pr[3] <= h, where + ": the panel out of the screen " + java.util.Arrays.toString(pr) + " in " + w + "x" + h);
+		List<TextView> l = new ArrayList<TextView>();
+		all(pn, TextView.class, l);
+		ScrollView sv = null;
+		List<ScrollView> ss = new ArrayList<ScrollView>();
+		all(pn, ScrollView.class, ss);
+		if (!ss.isEmpty()) sv = ss.get(0);
+		for (TextView t : l) {
+			if (!t.isShown() || sv == null) continue;
+			int[] r = rect(t, pn);
+			boolean inScroll = isIn(t, sv);
+			// a text of the scrolling body may go below the visible part (it scrolls); its width must be inside
+			check(r[0] >= 0 && r[2] <= pn.getWidth(), where + ": text wider than the panel: " + t.getText());
+			if (!inScroll) check(r[1] >= 0 && r[3] <= pn.getHeight(), where + ": head text outside the panel: " + t.getText());
+			check(t.getEllipsize() == null, where + ": ellipsis on " + t.getText());
+		}
+		// the book and the panel do not cover each other
+		boolean over = bb[0] < pr[2] && bb[2] > pr[0] && bb[1] < pr[3] && bb[3] > pr[1];
+		if (over) said.add(where + ": the panel covers the book (clamped)");
+	}
+
+	private void turn(boolean l) throws Exception {
+		land = l;
+		size();
+		a.onConfigurationChanged(a.getResources().getConfiguration());
+		idle();
+	}
+
+	/** Weighted overlap of the book (or the panel) with what the farmer touches or reads in the window. */
+	private long overlapWith(int[] r, int minWeight) throws Exception {
+		long s = 0;
+		for (int[] o : comp().debugObstacles()) {
+			if (o[4] < minWeight) continue;
+			long w = Math.min(r[2], o[2]) - Math.max(r[0], o[0]), h = Math.min(r[3], o[3]) - Math.max(r[1], o[1]);
+			if (w > 0 && h > 0) s += w * h;
+		}
+		return s;
+	}
+
+	/** Is there a place for the book that touches nothing (a 64 dp square on the 8 dp grid)? */
+	private boolean freeSpot() throws Exception {
+		return freeSpot(1);
+	}
+
+	private boolean freeSpot(int minWeight) throws Exception {
+		float dp = a.getResources().getDisplayMetrics().density;
+		int bp = Math.round(64 * dp), pad = Math.round(6 * dp), m = Math.round(10 * dp), step = Math.round(8 * dp), e = Math.round(2 * dp);
+		int w = land ? lw : pw, h = land ? lh : ph;
+		ViewGroup ly = layer();
+		// the drawing (64 dp) sits on the left edge or the right edge of the screen
+		int y0 = ly.getPaddingTop() + m + pad, y1 = h - ly.getPaddingBottom() - m - pad - bp; // the 76 dp view stays inside the layer's margin, so the drawing is 6 dp further in
+		int[] xs = { ly.getPaddingLeft() + e + pad, w - ly.getPaddingRight() - e - pad - bp };
+		for (int y = y0; y <= y1; y += step)
+			for (int x : xs)
+				if (overlapWith(new int[] { x, y, x + bp, y + bp }, minWeight) == 0) {
+					if (System.getProperty("bookpos") != null) System.out.println("COMPANION FREE " + x + " " + y + " w" + minWeight);
+					return true;
+				}
+		return false;
+	}
+
+	/** Is there a place for a panel of this size that touches nothing of weight minWeight or more (24 px grid)? */
+	private boolean panelFreeSpot(int pw0, int ph0, int minWeight) throws Exception {
+		float dp = a.getResources().getDisplayMetrics().density;
+		int step = Math.round(12 * dp), m = Math.round(10 * dp);
+		int w = land ? lw : pw, h = land ? lh : ph;
+		ViewGroup ly = layer();
+		int x0 = ly.getPaddingLeft() + m, y0 = ly.getPaddingTop() + m, x1 = w - ly.getPaddingRight() - m - pw0, y1 = h - ly.getPaddingBottom() - m - ph0;
+		for (int y = y0; y <= y1; y += step)
+			for (int x = x0; x <= x1; x += step)
+				if (overlapWith(new int[] { x, y, x + pw0, y + ph0 }, minWeight) == 0) return true;
+		return false;
+	}
+
+	private static int countBooks(View v) {
+		int n = v.getClass().getName().endsWith("Companion$Book") ? 1 : 0;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) n += countBooks(((ViewGroup) v).getChildAt(i));
+		return n;
+	}
+
+	/** The book touches nothing of the window under it (when a free place exists); the panel does not cover Save. */
+	private void clear(String where, boolean panelOpen) throws Exception {
+		shot("tmp");
+		if (!panelOpen) comp().dodge(); // after the layout of the test's size, as the phone does it
+		int[] bb = rect(book(), layer());
+		int pd = Math.round(6 * a.getResources().getDisplayMetrics().density); // the robot's drawing is 6 dp inside its view
+		bb = new int[] { bb[0] + pd, bb[1] + pd, bb[2] - pd, bb[3] - pd };
+		long fields = overlapWith(bb, 300), labels = overlapWith(bb, 1);
+		if (!panelOpen) {
+			if (fields > 0 && freeSpot(300)) bad.add(where + ": the book covers a button or a field although there is a free place");
+			else if (fields > 0) said.add(where + ": the book covers a field, no free place");
+			if (labels > 0 && freeSpot()) bad.add(where + ": the book covers a label although there is a free place");
+			else if (labels > 0) said.add(where + ": the book covers a label, no free place");
+		} else {
+			int[] pr = rect(panel(), layer());
+			TextView sv = find(root(), Tr.t("Save", "Salvează"));
+			if (sv == null) sv = find(root(), "✓ " + Tr.t("Save", "Salvează"));
+			if (sv != null) {
+				int[] sr = rect(sv, outer());
+				boolean over = pr[0] < sr[2] && pr[2] > sr[0] && pr[1] < sr[3] && pr[3] > sr[1];
+				check(!over, where + ": the panel covers Save");
+			}
+			// the panel must not cover a button, a field, Save or the part the hint speaks of (weight 300+),
+			// unless there is no place of its size that touches none of them (then it is said, never passed as good)
+			// Save and the part the hint names (weight 600+) are never covered when a place of the panel's size avoids them
+			if (overlapWith(pr, 600) > 0) {
+				if (panelFreeSpot(pr[2] - pr[0], pr[3] - pr[1], 600)) bad.add(where + ": the panel covers Save or the part it names although there is a place that does not");
+				else said.add(where + ": NO PLACE avoiding Save and the named part");
+			}
+			long pf = overlapWith(pr, 300);
+			if (pf > 0) {
+				if (panelFreeSpot(pr[2] - pr[0], pr[3] - pr[1], 300)) bad.add(where + ": the panel covers a button, a field or the part it speaks of although there is a free place");
+				else said.add(where + ": NO FREE PLACE for the panel: it covers a button, a field or the part it speaks of");
+			}
+			java.lang.reflect.Field hf = Companion.class.getDeclaredField("hintMarks");
+			hf.setAccessible(true);
+			for (String mk : (String[]) hf.get(comp())) {
+				View mv = ro.meteoalarm.android.Tour.find(outer(), mk);
+				if (mv == null || mv.getVisibility() != View.VISIBLE) said.add(where + ": part '" + mk + "' not on screen");
+				else check(mv.getForeground() != null, where + ": the part '" + mk + "' the hint speaks of is not outlined");
+			}
+			// the hint text shows whole lines at the edge of its window, and Got it / Stop the guide are fully in the panel
+			java.lang.reflect.Field sf = Companion.class.getDeclaredField("scroll");
+			sf.setAccessible(true);
+			android.widget.ScrollView scr = (android.widget.ScrollView) sf.get(comp());
+			if (scr.getHeight() > 0 && scr.getChildAt(0) instanceof ViewGroup) {
+				ViewGroup bd = (ViewGroup) scr.getChildAt(0);
+				for (int i = 0; i < bd.getChildCount(); i++) {
+					if (!(bd.getChildAt(i) instanceof TextView)) continue;
+					TextView nt = (TextView) bd.getChildAt(i);
+					android.text.Layout lay = nt.getLayout();
+					if (lay == null) continue;
+					int edge = scr.getHeight() + scr.getScrollY() - nt.getTop();
+					for (int ln = 0; ln < lay.getLineCount(); ln++) {
+						int lt = lay.getLineTop(ln), lb = lay.getLineBottom(ln);
+						if (lt < edge && lb > edge + 2) check(false, where + ": half a line at the bottom of the hint text (line " + ln + ")");
+					}
+				}
+			}
+			TextView stop = find(panel(), Tr.t("Stop the guide", "Oprește ghidul"));
+			if (stop != null) {
+				int[] st = rect(stop, layer());
+				check(st[1] >= pr[1] && st[3] <= pr[3] && st[0] >= pr[0] && st[2] <= pr[2], where + ": 'Stop the guide' is not whole inside the panel");
+			}
+			int books = countBooks(a.getWindow().getDecorView());
+			check(books == 1, where + ": " + books + " books on screen");
+		}
+	}
+
+	private static boolean isIn(View v, View anc) {
+		View c = v;
+		while (c != null) {
+			if (c == anc) return true;
+			c = c.getParent() instanceof View ? (View) c.getParent() : null;
+		}
+		return false;
+	}
+
+	private static String today() {
+		return String.format(Locale.US, "%tF", new java.util.Date());
+	}
+
+	private int events(long id) {
+		return CropStore.events(a, id).size();
+	}
+
+	private void ask() throws Exception {
+		Method m = Companion.class.getDeclaredMethod("ask", String.class);
+		m.setAccessible(true);
+		m.invoke(comp(), Tr.t("What do you want to do now?", "Ce vrei să faci acum?"));
+		idle();
+	}
+
+	private void home() throws Exception {
+		Method m = FarmActivity.class.getDeclaredMethod("home");
+		m.setAccessible(true);
+		m.invoke(a);
+		idle();
+	}
+
+	private String screen() throws Exception {
+		return (String) get("screen");
+	}
+
+	@Test
+	public void run() throws Exception {
+		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
+		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
+		m.setAccessible(true);
+		m.invoke(am, System.getProperty("apk"));
+		dark = Boolean.getBoolean("dark");
+		f3 = !"false".equals(System.getProperty("f3"));
+		out = System.getProperty("out", "/tmp/cmp/s");
+		lang = System.getProperty("lang", "ro");
+		if (Boolean.getBoolean("tablet")) {
+			pw = 2400;
+			ph = 3780;
+			lw = 3840;
+			lh = 2250;
+		}
+		if (Boolean.getBoolean("small")) {
+			pw = 1080;
+			ph = 1848;
+			lw = 1920;
+			lh = 1008;
+		}
+		RuntimeEnvironment.setQualifiers("ro-rRO-port-xxhdpi");
+		Locale.setDefault(new Locale("ro", "RO"));
+		Activity app = Robolectric.buildActivity(Activity.class).setup().get();
+		TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
+		Fetcher.prefs(app).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", lang).commit();
+		Lang.apply(app);
+		TerrainLayer.auto = false;
+		Companion.set(app, true);
+		if (f3) {
+			Demo3.set(app, true);
+			Demo3.reset(app);
+		} else {
+			Demo3.set(app, false);
+			for (int i = 1; i <= 2; i++) {
+				Parcels.Parcel p = new Parcels.Parcel();
+				p.id = 900 + i;
+				p.name = "Parcela " + i;
+				p.lat = 44.2 + i / 100.0;
+				p.lon = 27.3;
+				if (i == 1) {
+					p.crop = "wheat";
+					p.sow = Agro.plus(today(), -80);
+					p.ctype = Agro.crop("wheat").type;
+				}
+				Parcels.put(app, p);
+			}
+		}
+		for (Parcels.Parcel p : Parcels.all(app)) {
+			Fetcher.write(app, Parcels.dataFile(p.id), TodayShotTest.weatherJson());
+			Fetcher.prefs(app).edit().putLong("pf_" + p.id, System.currentTimeMillis()).commit();
+		}
+		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("dark", dark));
+		a = ctl.get();
+		land = Boolean.getBoolean("land");
+		size();
+		ctl.setup();
+		idle();
+
+		// 1. entering the Parcels page: the question, the choices from what exists
+		check("plist".equals(screen()), "not on the Parcels page: " + screen());
+		check(comp().isOpen(), "the companion does not ask on entering the Parcels");
+		check(find(panel(), Tr.t("What do you want to do now?", "Ce vrei să faci acum?")) != null, "no question: " + texts(panel()));
+		for (String o : new String[] { Tr.t("Note a work", "Notez o lucrare"), Tr.t("Add a parcel", "Adaug o parcelă"), Tr.t("Copy and export", "Copie și export"),
+				Tr.t("Exit Farmer mode", "Ies din Modul Fermier"), Tr.t("Stop the guide", "Oprește ghidul") })
+			check(find(panel(), o) != null, "no choice " + o);
+		check(find(panel(), f3 ? Tr.t("Look at \"Today\"", "Mă uit la „Azi”") : Tr.t("Look at the Statistics", "Mă uit la Statistici")) != null, "no look choice");
+		inside("01 question");
+		// v3.031: the list of options ends at a whole option (none cut at the edge) and shows at least three when they fit
+		{
+			ScrollView sv0 = null;
+			List<ScrollView> ss0 = new ArrayList<ScrollView>();
+			all(panel(), ScrollView.class, ss0);
+			if (!ss0.isEmpty()) sv0 = ss0.get(0);
+			if (sv0 != null && sv0.getChildAt(0) instanceof ViewGroup) {
+				ViewGroup lst = (ViewGroup) sv0.getChildAt(0);
+				int vh = sv0.getHeight(), whole = 0, cut = 0;
+				for (int i = 0; i < lst.getChildCount(); i++) {
+					View c = lst.getChildAt(i);
+					if (c.getBottom() <= vh) whole++;
+					else if (c.getTop() < vh) cut++;
+				}
+				System.out.println("COMPANION ROWS " + (land ? "land " : "port ") + whole + " whole of " + lst.getChildCount() + ", cut " + cut + ", window " + vh);
+				check(cut == 0, "01 question: an option is cut at the edge of the list (" + whole + " whole of " + lst.getChildCount() + ")");
+				if (lst.getChildCount() >= 3 && whole < 3 && !land) bad.add("01 question: only " + whole + " options show in portrait (the panel has room: " + (h0() - rect(panel(), layer())[3]) + " px under it)");
+			}
+		}
+		shot("01-intrebare");
+
+		// 2. the list of works
+		tapPanel(Tr.t("Note a work", "Notez o lucrare"));
+		int[] kinds = f3 ? new int[] { CompanionText.SPRAY, CompanionText.SOW, CompanionText.HARVEST, CompanionText.IRRIG, CompanionText.MEAS, CompanionText.OBS, CompanionText.NOTE }
+				: new int[] { CompanionText.SOW, CompanionText.HARVEST, CompanionText.IRRIG, CompanionText.MEAS, CompanionText.TREAT, CompanionText.NOTE };
+		for (int k : kinds) check(find(panel(), CompanionText.workName(k)) != null, "no work " + CompanionText.workName(k));
+		inside("02 works");
+		shot("02-lucrari");
+
+		// 3. each work: the road from the question to "What else?"
+		long id = Parcels.sorted(a).get(0).id;
+		for (int k : kinds) {
+			home();
+			ask();
+			if (!tapPanel(Tr.t("Note a work", "Notez o lucrare"))) continue;
+			if (!tapPanel(CompanionText.workName(k))) continue;
+			// two parcels: which one
+			Parcels.Parcel first = Parcels.sorted(a).get(0);
+			if (Parcels.sorted(a).size() > 1) {
+				check(find(panel(), Tr.t("Which parcel?", "Pe ce parcelă?")) != null, "no parcel question for " + CompanionText.workName(k));
+				inside("03 parcel " + k);
+				if (k == kinds[0]) shot("03-parcela");
+				tapPanel(first.name);
+			}
+			String name = CompanionText.workName(k);
+			check(!screen().equals("plist") || find(root(), "Salvează") != null || find(root(), "Save") != null, name + ": no window opened (screen " + screen() + ")");
+			check(comp().waiting, name + ": the companion does not wait for the record");
+			check(comp().isOpen() && find(panel(), Tr.t("Got it", "Am înțeles")) != null, name + ": no hint (" + texts(panel()) + ")");
+			String fullHint = CompanionText.hint(k, f3);
+			int dot = fullHint.indexOf(". ");
+			// landscape at large text shows the first sentence and "more ›" (the full text appears on tap)
+			check(find(panel(), fullHint) != null || (dot > 0 && startsWithText(panel(), fullHint.substring(0, dot + 1) + " ")), name + ": hint text is not the one for it");
+			inside("04 window " + name);
+			clear("04 hint " + name, true);
+			shot("04-" + k + "-fereastra");
+			tapPanel(Tr.t("Got it", "Am înțeles"));
+			check(!comp().isOpen() && comp().visible(), name + ": the panel did not fold into the book");
+			idle();
+			clear("05 book " + name, false);
+			shot("05-" + k + "-carte");
+			// the fields have an outline
+			List<EditText> ed = new ArrayList<EditText>();
+			all(root(), EditText.class, ed);
+			int outlined = 0;
+			for (EditText e : ed) if (e.isShown() && e.getForeground() != null) outlined++;
+			said.add(name + ": " + ed.size() + " fields, " + outlined + " outlined; screen " + screen());
+			// the farmer fills and saves (a sheet without a Save asks for the full form first)
+			if (find(root(), Tr.t("Save", "Salvează")) == null && find(root(), "✓ " + Tr.t("Save", "Salvează")) == null)
+				if (tapIn(root(), Tr.t("Another product, more details", "Alt produs, mai multe detalii") + " ›")) {
+					ed.clear();
+					all(root(), EditText.class, ed);
+				}
+			int before = events(first.id);
+			for (EditText e : ed) if (e.isShown() && e.getText().length() == 0 && e.getInputType() != 0) {
+				e.setText(k == CompanionText.NOTE ? "O notă" : "5");
+				break;
+			}
+			boolean saved = tapIn(root(), Tr.t("Save", "Salvează")) || tapIn(root(), "✓ " + Tr.t("Save", "Salvează"));
+			idle();
+			if (saved) {
+				boolean gained = events(first.id) > before || (!f3 && k == CompanionText.SOW);
+				said.add(name + ": saved=" + gained);
+				if (gained) {
+					check(comp().isOpen() && find(panel(), Tr.t("What else do you want?", "Ce mai dorești?")) != null, name + ": no \"What else?\" after saving (" + texts(panel()) + ")");
+					if (k == kinds[0]) {
+						inside("06 what else");
+						shot("06-ce-mai-doresti");
+					}
+				}
+			} else said.add(name + ": no Save button found on the page");
+		}
+
+		// 4. the book's places: four corners and the middle of the edges, with the panel open on a long text
+		home();
+		float[][] at = { { 0, 0 }, { 1, 0 }, { 0, 1 }, { 1, 1 }, { 0.5f, 0 }, { 0.5f, 1 }, { 0, 0.5f }, { 1, 0.5f } };
+		String[] nm = { "sus-stanga", "sus-dreapta", "jos-stanga", "jos-dreapta", "sus-mijloc", "jos-mijloc", "stanga-mijloc", "dreapta-mijloc" };
+		for (int i = 0; i < at.length; i++) {
+			comp().place(at[i][0], at[i][1]);
+			comp().close();
+			idle();
+			inside("book " + nm[i]);
+			tapBook();
+			if (!comp().isOpen()) bad.add("book " + nm[i] + ": a touch does not open the panel");
+			tapPanel(Tr.t("What does it mean?", "Ce înseamnă?"));
+			inside("panel " + nm[i]);
+			shot("07-" + nm[i]);
+			comp().close();
+		}
+
+		// 4b. the phone is turned with the panel open: the book and the panel are inside the new screen
+		for (int i = 0; i < 2; i++) {
+			boolean was = land;
+			comp().place(i == 0 ? 1f : 0f, i == 0 ? 1f : 0f);
+			comp().close();
+			idle();
+			tapBook();
+			tapPanel(Tr.t("What does it mean?", "Ce înseamnă?"));
+			turn(!was);
+			inside("turned panel open " + (was ? "to portrait" : "to landscape"));
+			shot("08-rotit-" + (was ? "portret" : "peisaj"));
+			turn(was);
+			inside("turned back " + (was ? "to landscape" : "to portrait"));
+			comp().close();
+		}
+
+		// 5. the keyboard folds the panel; back closes it first
+		comp().place(0.5f, 0.5f);
+		comp().close();
+		tapBook();
+		check(comp().isOpen(), "the panel does not open");
+		Field kf = FarmActivity.class.getDeclaredField("keys");
+		kf.setAccessible(true);
+		kf.set(a, true);
+		Method fs = FarmActivity.class.getDeclaredMethod("fabSync");
+		fs.setAccessible(true);
+		fs.invoke(a);
+		idle();
+		check(!comp().isOpen(), "the keyboard did not fold the panel");
+		kf.set(a, false);
+		fs.invoke(a);
+		tapBook();
+		check(comp().isOpen(), "the panel does not open again");
+		a.onBackPressed();
+		idle();
+		check(!comp().isOpen() && !a.isFinishing(), "back did not close the panel only");
+
+		// 5b. v3.031 (bubbles): a hint shows once, whole on the screen, off the buttons and the fields; it goes by itself and does not come back
+		{
+			android.content.SharedPreferences.Editor ed0 = Fetcher.prefs(a).edit();
+			for (String key : new ArrayList<String>(Fetcher.prefs(a).getAll().keySet())) if (key.startsWith("cmpHint_")) ed0.remove(key);
+			ed0.commit();
+			if (comp().isOpen()) comp().close();
+			idle();
+			Method ho = Companion.class.getDeclaredMethod("hintOnce", String.class, String.class, long.class);
+			ho.setAccessible(true);
+			String ht = Tr.t("Touch a lit field to fill it in.", "Atinge un câmp luminat ca să-l completezi.");
+			ho.invoke(comp(), "fields", ht, 0L);
+			ShadowLooper.idleMainLooper(400, TimeUnit.MILLISECONDS);
+			bubbleCheck("06 hint", ht);
+			shot("06-bula-indiciu");
+			ShadowLooper.idleMainLooper(5500, TimeUnit.MILLISECONDS);
+			check(!comp().saying(), "06 hint: the bubble does not go by itself");
+			ho.invoke(comp(), "fields", ht, 0L);
+			ShadowLooper.idleMainLooper(400, TimeUnit.MILLISECONDS);
+			check(!comp().saying(), "06 hint: the same hint came back on the same screen");
+		}
+
+		// 6. stop and restart: the robot says goodbye first (the bubble and the wave), then goes away
+		tapBook();
+		tapPanel(Tr.t("Stop the guide", "Oprește ghidul"));
+		ShadowLooper.idleMainLooper(700, TimeUnit.MILLISECONDS);
+		bubbleCheck("07 goodbye", Tr.t("See you later!", "Ne revedem mai târziu!"));
+		check(book().isShown() || Float.parseFloat(System.getProperty("ts", "1")) >= 2f, "07 goodbye: the robot is not on the screen while it says goodbye");
+		shot("07-bula-ramas-bun");
+		ShadowLooper.idleMainLooper(3500, TimeUnit.MILLISECONDS);
+		check(layer().getVisibility() != View.VISIBLE, "07 goodbye: the robot did not go away after it");
+		check(!Companion.on(a), "the guide did not stop");
+		home();
+		check(layer().getVisibility() != View.VISIBLE && !comp().isOpen(), "the stopped guide came back by itself");
+		Companion.set(a, true);
+		fs.invoke(a);
+		// the farmer comes back to the Parcels from another page: a parcel first
+		Method look = FarmActivity.class.getDeclaredMethod(f3 ? "showFarm3" : "showStats", f3 ? new Class[] { long.class, int.class } : new Class[] { long.class });
+		look.setAccessible(true);
+		if (f3) look.invoke(a, id, 0);
+		else look.invoke(a, id);
+		idle();
+		home();
+		check(layer().getVisibility() == View.VISIBLE && comp().isOpen(), "the guide did not come back after Settings");
+
+		// 6b. animations off in the phone: no wave, the goodbye is shorter (the bubble, then the robot goes)
+		android.provider.Settings.Global.putFloat(a.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 0f);
+		tapPanel(Tr.t("Stop the guide", "Oprește ghidul"));
+		ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS);
+		bubbleCheck("08 goodbye, animations off", Tr.t("See you later!", "Ne revedem mai târziu!"));
+		ShadowLooper.idleMainLooper(2200, TimeUnit.MILLISECONDS);
+		check(layer().getVisibility() != View.VISIBLE, "08 animations off: the robot did not go away after the short goodbye");
+		android.provider.Settings.Global.putFloat(a.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f);
+		Companion.set(a, true);
+		fs.invoke(a);
+		if (f3) look.invoke(a, id, 0);
+		else look.invoke(a, id);
+		idle();
+		home();
+		check(layer().getVisibility() == View.VISIBLE && comp().isOpen(), "the guide did not come back after the second Settings");
+
+		// 7. Exit Farmer mode
+		tapPanel(Tr.t("Exit Farmer mode", "Ies din Modul Fermier"));
+		check(a.isFinishing(), "\"Exit Farmer mode\" did not leave the Farmer pages");
+
+		for (String s : said) System.out.println("COMPANION " + s);
+		for (String s : bad) System.out.println("COMPANION-BAD " + s);
+		if (!bad.isEmpty()) throw new AssertionError(bad.size() + " problems: " + bad);
+	}
+}

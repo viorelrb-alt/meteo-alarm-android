@@ -446,8 +446,12 @@ public class WinShotTest {
 			java.io.File dir = (java.io.File) callStatic(ParcelCopy.class, "dir", a);
 			dir.mkdirs();
 			java.nio.file.Files.write(new java.io.File(dir, "MeteoAlarm-parcele-20261229-1200.json").toPath(), Backup.export(a).getBytes("UTF-8"));
+			// v3.031: a newer copy (.mpj) next to the older one (.json): both are listed
+			java.io.File mpj = new java.io.File(dir, "MeteoAlarm-parcele-2026-12-30-0900.mpj");
+			java.nio.file.Files.write(mpj.toPath(), Backup.export(a).getBytes("UTF-8"));
+			mpj.setLastModified(System.currentTimeMillis());
 			// v3.030.04: the copies the farmer saved (kept by address) show in "Your copies"
-			for (String sn : new String[] { "Date parcele - 30.12.2026.json", "Date parcele - 14.12.2026.json" }) {
+			for (String sn : new String[] { "Date parcele - 30.12.2026.mpj", "Date parcele - 14.12.2026.json" }) {
 				java.io.File sf = new java.io.File(dir, sn);
 				java.nio.file.Files.write(sf.toPath(), Backup.export(a).getBytes("UTF-8"));
 				ParcelCopy.remember(a, android.net.Uri.fromFile(sf), sn, 7);

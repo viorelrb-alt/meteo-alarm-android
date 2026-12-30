@@ -3390,6 +3390,66 @@ Losses, kg/ha	Caillteanais, kg/ha
 Observed	Breathnaithe
 How much	Cé mhéad
 Counted	Comhairthe
+Minimize	Laghdaigh
+Guide: touch to open, hold and drag to move	Treoir: tadhaill chun oscailt, coinnigh agus tarraing chun corraí
+Stop the guide	Stop an treoir
+Add a parcel	Cuir páirc leis
+Note a work	Taifead obair
+Choose a crop	Roghnaigh barr
+Look at "Today"	Féach ar “Inniu”
+Look at the Statistics	Féach ar na staitisticí
+Copy and export	Cóip agus easpórtáil
+Exit Farmer mode	Imigh as mód an fheirmeora
+What do you want to do now?	Cad ba mhaith leat a dhéanamh anois?
+Which work?	Cén obair?
+Which parcel?	Cén pháirc?
+Got it	Tuigim
+In this window	Sa fhuinneog seo
+What else do you want?	Cad eile ba mhaith leat a dhéanamh?
+What does it mean?	Cad is brí leis seo?
+Where does the number come from?	Cá as a dtagann an uimhir seo?
+When was it updated?	Cathain a nuashonraíodh é?
+Take me to…	Tóg mé go…
+What do I want to do?	Cad ba mhaith liom a dhéanamh?
+How can I help?	Conas is féidir liom cabhrú?
+Other questions	Ceisteanna eile
+The parcels	Na páirceanna
+"Today" of this parcel	“Inniu” na páirce seo
+Statistics of this parcel	Staitisticí na páirce seo
+Edit this parcel	Cuir an pháirc seo in eagar
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Má thaifead tú táirge cheana, tá sé roghnaithe lena dháileog: seiceáil é agus brúigh Sábháil. Mura bhfuil, scríobh é sa fhoirm iomlán.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Roghnaigh an barr agus dáta na síolta. Sábháiltear iad i stair na páirce. Ansin Sábháil.
+Check the harvest date. Moisture and losses are optional. Then Save.	Seiceáil dáta an fhómhair. Tá an taise agus na caillteanais roghnach. Ansin Sábháil.
+Check the harvest date, then Save.	Seiceáil dáta an fhómhair, ansin Sábháil.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Scríobh an t-uisce a thug tú i mm agus an dáta. Téann sé isteach i gcothromaíocht an uisce. Ansin Sábháil.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Scríobh an méid a thomhais tú: báisteach, taise na hithreach, an teocht is ísle agus is airde. Cuireann an bháisteach agus na teochtaí ionad iad siúd den tsamhail don lá sin. Ansin Sábháil.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Roghnaigh an méid a chonaic tú: fiailí, galar, lotnaidí nó plandaí in aghaidh an m². Ansin Sábháil.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Scríobh an táirge. Tá an tsubstaint ghníomhach, an dáileog agus an tréimhse feithimh roghnach. Ansin Sábháil.
+Write your note and Save. It stays in the parcel's history.	Scríobh do nóta agus sábháil é. Fanann sé i stair na páirce.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Liosta do pháirceanna le barr agus céim gach ceann. Tadhaill páirc chun í a oscailt. Cuireann + páirc leis an léarscáil.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Oibríochtúil: fuinneog an spraeála do na huaireanta atá romhainn agus an méid atá le déanamh inniu. Tagann an scór ón ngaoth, ó thriomú na ndeoir (Delta-T, Stull 2011) agus ón teocht. Is maith é glas, éilíonn buí aire, is rabhadh é dearg.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Rioscaí: sioc, teas, gaoth agus riosca %1 laistigh de 48 uair, ó uaireanta réamh-mheasta na duille fliuch. Is meastacháin iad ó shamhlacha aimsire: seiceáil sa pháirc.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Inniu: an méid atá le déanamh inniu, páirc ar pháirc. Insíonn gach líne cén fáth, mar shampla go meastar aibiú ó dháta.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Dialann: gach iontráil de gach páirc, an ceann is nuaí ar tús. Scagann na cnaipí ag an mbarr de réir cineáil iad.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Táirgeacht: an lá fómhair a bhfuiltear ag súil leis, ríofa ó shuimeanna teochta ó cuireadh, nó an dáta a leag tú in Cuir páirc in eagar.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Stair: séasúir na páirce, a gcomparáid, gach iontráil agus easpórtálacha.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Cuir páirc in eagar: ainm, achar, deighilt, comhordanáidí, barr, saghas agus dáta na síolta. Scríobhtar athrú barr nó dáta i stair na páirce; fanann an ceann roimhe sin ann.
+Here you note what you did on the parcels and read what the app works out for them.	Anseo taifeadann tú an méid a rinne tú sna páirceanna agus léann tú an méid a ríomhann an aip dóibh.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Uisce agus ithir: is meastachán é stóras uisce na hithreach. Ní aithníonn an aip d’ithir agus glacann sí le %1 mm i gcrios na bhfréamh. Tosaíonn sí leathlán %2 lá ó shin, cuireann sí báisteach agus uisciú leis agus bainíonn sí an t-uisce a úsáideann an barr (ET0 ón bhfoinse aimsire nó foirmle Hargreaves–Samani, méadaithe faoi chomhéifeacht an bharra). Cuireann an bháisteach a thomhaiseann tú ionad bháisteach na samhla don lá sin.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Séasúr: ríomhtar céim an bharra ó shuimeanna teochta, an teas a bailíodh ó dháta na síolta. Roghnaigh barr agus dáta síolta in Cuir páirc in eagar chun an chéim a fheiceáil.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Séasúr: ríomhtar céim an bharra ó shuimeanna teochta, an teas a bailíodh ó dháta na síolta. Do %1: %2 (céim-laethanta). Taispeánann an aip an chéim dheireanach a ritheadh. Baineann na tairseacha leis an gcineál barr, ní leis an saghas. Is meastacháin iad: seiceáil sa pháirc.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Tagann luachanna aimsire ó Open-Meteo (samhlacha). Is meastacháin iad an ithir agus na rioscaí. Is scór é fuinneog an spraeála ón ngaoth, ó thriomú na ndeoir agus ón teocht; tagann riosca an ghalair ó uaireanta réamh-mheasta na duille fliuch. Is leatsa an méid a thaifeadann tú (tomhais, uisciú, cóireálacha) agus téann sé i stair na páirce.
+I do not have the time of this data.	Níl am na sonraí seo agam.
+The data of this parcel were updated at %1.	Nuashonraíodh sonraí na páirce seo ag %1.
+The guide (farmer robot)	An treoir (an róbat feirmeora)
+The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Fiafraíonn an róbat cad ba mhaith leat a dhéanamh agus tugann sé go dtí an fhuinneog cheart thú. Tadhaill é don phainéal; coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” as é; tugann ⚙︎ › Treoir don fheirmeoir ar ais é.
+Guide for the farmer	Treoir don fheirmeoir
+On · the robot asks what you want to do	Air · fiafraíonn an róbat cad ba mhaith leat a dhéanamh
+Off · switch it on to have the guide back	As · cuir air chun an treoir a thabhairt ar ais
+The robot asks what you want to do.	Fiafraíonn an róbat cad ba mhaith leat a dhéanamh.
+The guide for the farmer	An treoir don fheirmeoir
+On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Ar leathanaigh an fheirmeora fiafraíonn róbat cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
+more ›	tuilleadh ›
 Import from a copy	Iompórtáil ó chóip
 At import you choose: Add keeps what you have, Replace makes it as in the copy.	Agus tú ag iompórtáil roghnaíonn tú: coinníonn „Cuir leis“ a bhfuil agat, déanann „Ionadaigh“ é mar atá sa chóip.
 Export / Import: towns and settings too ›	Easpórtáil / Iompórtáil: bailte agus socruithe freisin ›
@@ -3401,6 +3461,13 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Míníonn an eochair dathanna agus comharthaí na pictiúir.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Difríocht airde, fána agus an taobh a dtiteann an talamh. Meastacháin ón rilíf iad uile.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Cá bhféadfadh uisce bailiú. Má sheasann sé ann, abair é in „Sonraí na páirce“.
+Hi! The tutorial shows you what you can do.	Haigh! Taispeánann an teagasc duit cad is féidir leat a dhéanamh.
+Touch a lit field to fill it in.	Teagmháil le réimse soilsithe chun é a líonadh.
+Touch "%1" to add a work.	Teagmháil le “%1” chun obair a chur leis.
+Touch a tab to see another part.	Teagmháil le cluaisín chun cuid eile a fheiceáil.
+See you later!	Slán go fóill!
+Welcome! Good luck with the harvest!	Fáilte! Go n-éirí leat leis an bhfómhar!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Beannaíonn sé duit sna teagaisc agus nuair a thosaíonn mód an fheirmeora; má bhainfidh tú leis i dteagasc, deir sé slán. Tagann cúpla leid ghairid aníos uair amháin ar gach scáileán.
 Dose (required)	Dáileog (riachtanach)
 Write the dose and its unit, to be able to save.	Scríobh an dáileog agus a haonad chun sábháil.
 Write the dose	Scríobh an dáileog
@@ -3419,6 +3486,14 @@ Nothing to import in this file	Níl aon rud le hiompórtáil sa chomhad seo
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Cé go bhfuil do mhéar síos, téann an cárta thar an oiread áiteanna is mian leat; sábháiltear é nuair a ardaíonn tú do mhéar, agus cuireann „Ar ais“ ar ais é.
 Save opens where you saved last time.	Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Níl na paiste turgnamhacha (PROBĂ) sna cóipeanna uathoibríocha; coinníonn cóip a dhéanann tú féin iad.
+A parcels copy ends in .mpj; older .json copies still import.	Críochnaíonn cóip de na paistí le .mpj; is féidir seanchóipeanna .json a iompórtáil i gcónaí.
+Call the guide	Glaoigh ar an treoir
+Don't know what to do? Touch (?)	Níl a fhios agat cad atá le déanamh? Tadhaill (?)
+Touch (?) to find out what you can do here.	Tadhaill (?) chun a fháil amach cad is féidir leat a dhéanamh anseo.
+You can turn the guide off in Settings › Guide for the farmer.	Is féidir leat an treoir a mhúchadh in Socruithe › Treoir don fheirmeoir.
+Touch a parcel to open it.	Tadhaill paiste chun é a oscailt.
+Choose "Note a work" to add a work.	Roghnaigh “Taifead obair” chun obair a chur leis.
+The button with the robot's face beside (?) calls the guide with a short tip.	Glaonn an cnaipe le haghaidh an róbait in aice le (?) ar an treoir le leid ghearr.
 Yield	Táirgeacht
 {1} t/ha more in {2}	{1} t/ha níos mó in {2}
 {1} t/ha less in {2}	{1} t/ha níos lú in {2}

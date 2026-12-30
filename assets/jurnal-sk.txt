@@ -1,5 +1,6 @@
-Súčasná verzia: v.3.030.06 · 30.12.2026
+Súčasná verzia: v.3.031 · 30.12.2026
 » Stručne, čo prináša táto verzia:
+»+ 3.031 @book Sprievodca pre farmára|Robot sa pýta, čo chcete robiť.
 »+ 3.030.06 @help Návod v oknách|Ťukni na (?) a časti okna sa postupne rozsvietia s vysvetlením.
 »+ 3.030 @f3 Úplnejší denník|Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmár 3.0|Postrek, sejbu a zber zapíšete niekoľkými ťuknutiami.
@@ -18,6 +19,7 @@ Súčasná verzia: v.3.030.06 · 30.12.2026
 »* 3.029.01 Vylepšenia rozhrania
 »* 3.029 Vylepšenia rozhrania
 »* 3.028.02 Opravy a stabilnejší chod
+»@book Sprievodca pre farmára|Na stránkach farmára sa robot pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na neho a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v ňom alebo ⚙︎ › Sprievodca pre farmára ho vypne a zapne. Nikdy sám nič nezapisuje: ukladáte len vy.
 »@help Návod v každom okne|(?) v názve okna spustí prehliadku: časti sa postupne rozsvietia a vidíš, čo každá robí. Pri veľkom texte sa slová na tlačidlách už nelámu.
 »@f3 Fermier 3.0 · úplný denník|Pri sejbe môžete pridať hustotu, riadky a hnojivo; „Poznámka“ má Pozorovanie pre buriny, choroby, škodcov a rastliny na m²; pri zbere môžete zapísať vlhkosť a straty. Ovos je v zozname plodín.
 »@today Skúšobný dátum|„Skúšobný dátum“ nechá ukážky žiť v dni, ktorý si vyberiete.

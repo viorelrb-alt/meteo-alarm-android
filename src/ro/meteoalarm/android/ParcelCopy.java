@@ -41,11 +41,26 @@ final class ParcelCopy {
 	/** v3.030.02 (Viorel 30.12): the name of a file the farmer takes out: "Parcel data - <date of the export>". */
 	static String exportName(long at) {
 		// v3.030.03: a translation never adds a folder to the name
-		return Tr.t("Parcel data", "Date parcele").replaceAll("[\\\\/:*?\"<>|]", "-") + " - " + new java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.US).format(new java.util.Date(at)) + ".json";
+		return Tr.t("Parcel data", "Date parcele").replaceAll("[\\\\/:*?\"<>|]", "-") + " - " + new java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.US).format(new java.util.Date(at)) + EXT;
+	}
+
+	/**
+	 * v3.031 (Viorel 30.12): the parcels' copies end in .mpj (Meteo Alarm parcels); the text inside is the same JSON as before. The older
+	 * copies (.json) are still read, listed and cleaned. An extension the phone's "Save" does not know is kept as it is (with the
+	 * "application/octet-stream" type it adds none); the picker of an import shows every file (the type is any).
+	 */
+	static final String EXT = ".mpj", OLD_EXT = ".json";
+
+	/** The type the phone's Save and Send are given for a copy. */
+	static final String MIME = "application/octet-stream";
+
+	/** A copy of the parcels, by its name: .mpj, or .json from before. */
+	static boolean isCopy(String name) {
+		return name != null && (name.endsWith(EXT) || name.endsWith(OLD_EXT));
 	}
 
 	static String fileName(long at) {
-		return PREFIX + new java.text.SimpleDateFormat("yyyy-MM-dd-HHmm", java.util.Locale.US).format(new java.util.Date(at)) + ".json";
+		return PREFIX + new java.text.SimpleDateFormat("yyyy-MM-dd-HHmm", java.util.Locale.US).format(new java.util.Date(at)) + EXT;
 	}
 
 	static int freq(Context ctx) {
@@ -63,7 +78,7 @@ final class ParcelCopy {
 	static List<java.io.File> copies(Context ctx) {
 		java.io.File[] all = dir(ctx).listFiles();
 		List<java.io.File> out = new ArrayList<java.io.File>();
-		if (all != null) for (java.io.File f : all) if (f.getName().startsWith(PREFIX) && f.getName().endsWith(".json")) out.add(f);
+		if (all != null) for (java.io.File f : all) if (f.getName().startsWith(PREFIX) && isCopy(f.getName())) out.add(f);
 		Collections.sort(out, new java.util.Comparator<java.io.File>() {
 			public int compare(java.io.File x, java.io.File y) {
 				return y.getName().compareTo(x.getName());
@@ -98,7 +113,7 @@ final class ParcelCopy {
 	/** The newest KEEP names stay; the others of this app's copies are returned, to be removed. */
 	static List<String> old(List<String> names) {
 		List<String> ours = new ArrayList<String>();
-		for (String n : names) if (n != null && n.startsWith(PREFIX) && n.endsWith(".json")) ours.add(n);
+		for (String n : names) if (n != null && n.startsWith(PREFIX) && isCopy(n)) ours.add(n);
 		Collections.sort(ours, Collections.reverseOrder());
 		return ours.size() <= KEEP ? new ArrayList<String>() : new ArrayList<String>(ours.subList(KEEP, ours.size()));
 	}

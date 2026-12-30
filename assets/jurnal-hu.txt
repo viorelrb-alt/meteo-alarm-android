@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.030.06 · 30.12.2026
+Jelenlegi verzió: v.3.031 · 30.12.2026
 » Röviden, mit hoz ez a verzió:
+»+ 3.031 @book Útmutató gazdáknak|A robot megkérdezi, mit szeretne tenni.
 »+ 3.030.06 @help Útmutató az ablakokban|Érintsd meg a (?) jelet, és az ablak részei sorban kivilágosodnak, magyarázattal.
 »+ 3.030 @f3 Teljesebb napló|Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 »+ 3.020 @f3 Gazda 3.0|A permetezést, vetést és aratást néhány érintéssel jegyezheti fel.
@@ -18,6 +19,7 @@ Jelenlegi verzió: v.3.030.06 · 30.12.2026
 »* 3.029.01 A felület fejlesztései
 »* 3.029 A felület fejlesztései
 »* 3.028.02 Javítások és stabilabb működés
+»@book Útmutató gazdáknak|A gazda oldalakon egy robot megkérdezi, mit szeretne tenni, a megfelelő ablakhoz viszi, és mentés után megkérdezi, mi még. Érintse meg, hogy megkérdezze, mit jelent egy szám, honnan van és mikor frissült. Tartsa nyomva és húzza az áthelyezéshez. Az „Útmutató leállítása” benne, vagy a ⚙︎ › Útmutató gazdáknak ki- és bekapcsolja. Soha nem ír semmit magától: csak Ön ment.
 »@help Útmutató minden ablakban|Az ablak címében a (?) körútat indít: a részek sorban kivilágosodnak, és látod, mit csinál mindegyik. Nagy szövegnél a gombok szavai már nem törnek el.
 »@f3 Fermier 3.0 · a teljes napló|Vetéskor megadhatod a tőszámot, a sorokat és a műtrágyát; a „Jegyzet” alatt a Megfigyelés a gyomoké, betegségeké, kártevőké és a m²-enkénti növényeké; aratáskor beírhatod a nedvességet és a veszteséget. A zab szerepel a kultúrák listáján.
 »@today Próbadátum|A „Próbadátum” a példákat egy választott napon élteti.

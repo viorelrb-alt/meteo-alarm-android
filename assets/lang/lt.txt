@@ -3390,6 +3390,66 @@ Losses, kg/ha	Nuostoliai, kg/ha
 Observed	Pastebėta
 How much	Kiek
 Counted	Suskaičiuota
+Minimize	Sumažinti
+Guide: touch to open, hold and drag to move	Gidas: palieskite atidaryti, palaikykite ir tempkite perkelti
+Stop the guide	Sustabdyti gidą
+Add a parcel	Pridėti lauką
+Note a work	Užrašyti darbą
+Choose a crop	Pasirinkti kultūrą
+Look at "Today"	Žiūrėti „Šiandien“
+Look at the Statistics	Žiūrėti statistiką
+Copy and export	Kopija ir eksportas
+Exit Farmer mode	Išeiti iš ūkininko režimo
+What do you want to do now?	Ką norite daryti dabar?
+Which work?	Kokį darbą?
+Which parcel?	Kurį lauką?
+Got it	Supratau
+In this window	Šiame lange
+What else do you want?	Ką dar norite daryti?
+What does it mean?	Ką tai reiškia?
+Where does the number come from?	Iš kur šis skaičius?
+When was it updated?	Kada atnaujinta?
+Take me to…	Nuvesk mane į…
+What do I want to do?	Ką noriu daryti?
+How can I help?	Kuo galiu padėti?
+Other questions	Kiti klausimai
+The parcels	Laukai
+"Today" of this parcel	Šio lauko „Šiandien“
+Statistics of this parcel	Šio lauko statistika
+Edit this parcel	Redaguoti šį lauką
+If you wrote a product before, it is ticked with its dose: check them, then Save. If not, write it in the full form.	Jei jau užrašėte preparatą, jis pažymėtas su doze: patikrinkite ir spauskite Išsaugoti. Jei ne, įrašykite jį pilnoje formoje.
+Choose the crop and the sowing date. The crop and the date are saved in the parcel's history. Then Save.	Pasirinkite kultūrą ir sėjos datą. Jos išsaugomos lauko istorijoje. Tada Išsaugoti.
+Check the harvest date. Moisture and losses are optional. Then Save.	Patikrinkite derliaus nuėmimo datą. Drėgmė ir nuostoliai neprivalomi. Tada Išsaugoti.
+Check the harvest date, then Save.	Patikrinkite derliaus nuėmimo datą, tada Išsaugoti.
+Write the water given, in mm, and the date. It goes into the water balance. Then Save.	Įrašykite suteiktą vandenį mm ir datą. Jis patenka į vandens balansą. Tada Išsaugoti.
+Write what you measured: rain, soil moisture, lowest and highest temperature. The rain and the temperatures replace the model's for that day. Then Save.	Įrašykite, ką išmatavote: lietų, dirvos drėgmę, mažiausią ir didžiausią temperatūrą. Lietus ir temperatūros tai dienai pakeičia modelio. Tada Išsaugoti.
+Choose what you saw: weeds, disease, pests or plants per m². Then Save.	Pasirinkite, ką pamatėte: piktžolių, ligą, kenkėjų ar augalų kiekį m². Tada Išsaugoti.
+Write the product. The active substance, the dose and the pre-harvest interval are optional. Then Save.	Įrašykite preparatą. Veiklioji medžiaga, dozė ir laukimo laikas neprivalomi. Tada Išsaugoti.
+Write your note and Save. It stays in the parcel's history.	Parašykite pastabą ir išsaugokite. Ji lieka lauko istorijoje.
+The list of your parcels, with the crop and its stage on each. Touch a parcel to open it. + adds a parcel on the map.	Jūsų laukų sąrašas su kultūra ir jos faze kiekviename. Palieskite lauką, kad jį atidarytumėte. + prideda lauką žemėlapyje.
+Operational: the spray window for the next hours and what to do today. The score comes from the wind, the drying of the droplets (Delta-T, Stull 2011) and the temperature. Green is good, yellow asks for care, red is a warning.	Operatyviai: purškimo langas artimiausioms valandoms ir ką daryti šiandien. Įvertis gaunamas iš vėjo, lašų džiūvimo (Delta-T, Stull 2011) ir temperatūros. Žalia gerai, geltona reikalauja atsargumo, raudona yra įspėjimas.
+Risks: frost, heat, wind and the risk of %1 in 48 hours, from the hours of wet leaf forecast. These are estimates from weather models: check in the field.	Rizikos: šalna, karštis, vėjas ir %1 rizika per 48 valandas pagal prognozuojamas šlapio lapo valandas. Tai orų modelių įverčiai: patikrinkite lauke.
+Today: what there is to do today, parcel by parcel. Each line says why, for example that ripening is estimated from a date.	Šiandien: ką reikia daryti šiandien, laukas po lauko. Kiekviena eilutė sako kodėl, pavyzdžiui, kad brendimas vertinamas pagal datą.
+Journal: every record of every parcel, newest first. The chips at the top filter them by kind.	Žurnalas: visi visų laukų įrašai, naujausi pirmi. Viršutiniai mygtukai filtruoja pagal rūšį.
+Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.	Derlius: laukiama derliaus nuėmimo diena, apskaičiuota iš temperatūrų sumų nuo sėjos, arba data, kurią nustatėte Redaguoti lauką.
+History: the seasons of the parcel, the comparison between them, all the records and the exports.	Istorija: lauko sezonai, jų palyginimas, visi įrašai ir eksportai.
+Edit parcel: name, area, split, coordinates, crop, variety and sowing date. A change of crop or sowing date is written in the parcel's history; the earlier facts stay there.	Redaguoti lauką: pavadinimas, plotas, padalijimas, koordinatės, kultūra, veislė ir sėjos data. Kultūros ar datos pakeitimas įrašomas į lauko istoriją; ankstesnis lieka ten.
+Here you note what you did on the parcels and read what the app works out for them.	Čia užrašote, ką nuveikėte laukuose, ir skaitote, ką programa jiems apskaičiuoja.
+Water and soil: the water reserve of the soil is an estimate. The app does not know your soil and takes %1 mm in the root zone. It starts half full %2 days back, adds the rain and the irrigation, and subtracts the water the crop uses (ET0 from the weather source, or the Hargreaves–Samani formula, times the crop coefficient). The rain you measure replaces the model's rain for that day.	Vanduo ir dirva: dirvos vandens atsargos yra įvertis. Programa nepažįsta jūsų dirvos ir daro prielaidą %1 mm šaknų zonoje. Ji pradeda pusiau pilna prieš %2 d., prideda lietų ir laistymą ir atima kultūros sunaudotą vandenį (ET0 iš orų šaltinio arba Hargreaves–Samani formulė, padauginta iš kultūros koeficiento). Jūsų išmatuotas lietus tai dienai pakeičia modelio lietų.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. Choose the crop and the sowing date in Edit parcel to see the stage.	Sezonas: kultūros fazė skaičiuojama iš temperatūrų sumų, šilumos, sukauptos nuo sėjos datos. Pasirinkite kultūrą ir sėjos datą Redaguoti lauką, kad pamatytumėte fazę.
+Season: the stage of the crop is worked out from the growing degree days, the heat added up since the sowing date. For %1: %2 (degree days). The app shows the last stage passed. The thresholds are for the crop type, not the variety. They are estimates: check in the field.	Sezonas: kultūros fazė skaičiuojama iš temperatūrų sumų, šilumos, sukauptos nuo sėjos datos. Kultūrai %1: %2 (laipsniadieniai). Programa rodo paskutinę pereitą fazę. Ribos taikomos kultūros tipui, ne veislei. Tai įverčiai: patikrinkite lauke.
+The weather values come from Open-Meteo (models). The soil and the risks are estimates. The spray window is a score from the wind, the drying of the droplets and the temperature; the disease risk comes from the hours of wet leaf forecast. What you record (measurements, irrigation, treatments) is yours and goes into the parcel's history.	Orų reikšmės gaunamos iš Open-Meteo (modeliai). Dirva ir rizikos yra įverčiai. Purškimo langas yra įvertis pagal vėją, lašų džiūvimą ir temperatūrą; ligos rizika gaunama iš prognozuojamų šlapio lapo valandų. Ką užrašote (matavimai, laistymas, apdorojimai), yra jūsų ir patenka į lauko istoriją.
+I do not have the time of this data.	Neturiu šių duomenų laiko.
+The data of this parcel were updated at %1.	Šio lauko duomenys atnaujinti %1.
+The guide (farmer robot)	Gidas (ūkininko robotas)
+The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.	Robotas klausia, ką norite daryti, ir nuveda į reikiamą langą. Palieskite jį skydeliui; palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jį išjungia; ⚙︎ › Ūkininko gidas jį grąžina.
+Guide for the farmer	Ūkininko gidas
+On · the robot asks what you want to do	Įjungta · robotas klausia, ką norite daryti
+Off · switch it on to have the guide back	Išjungta · įjunkite, kad gidas sugrįžtų
+The robot asks what you want to do.	Robotas klausia, ką norite daryti.
+The guide for the farmer	Ūkininko gidas
+On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.	Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
+more ›	daugiau ›
 Import from a copy	Importuoti iš kopijos
 At import you choose: Add keeps what you have, Replace makes it as in the copy.	Importuodami pasirenkate: „Pridėti“ palieka turimus, „Pakeisti“ padaro taip, kaip kopijoje.
 Export / Import: towns and settings too ›	Eksportas / Importas: ir vietovės bei nustatymai ›
@@ -3401,6 +3461,13 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Legenda paaiškina paveikslo spalvas ir ženklus.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Aukščių skirtumas, nuolydis ir pusė, į kurią leidžiasi žemė. Tai įverčiai iš reljefo.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Kur gali kauptis vanduo. Ar jis ten laikosi, nurodote „Sklypo duomenyse“.
+Hi! The tutorial shows you what you can do.	Sveiki! Mokymas parodo, ką galite daryti.
+Touch a lit field to fill it in.	Palieskite paryškintą lauką, kad jį užpildytumėte.
+Touch "%1" to add a work.	Palieskite „%1“, kad pridėtumėte darbą.
+Touch a tab to see another part.	Palieskite skirtuką, kad pamatytumėte kitą dalį.
+See you later!	Iki pasimatymo!
+Welcome! Good luck with the harvest!	Sveiki atvykę! Sėkmės su derliumi!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Jis pasveikina ir mokymuose, ir paleidus ūkininko režimą; paliestas mokyme atsisveikina. Keli trumpi patarimai parodomi vieną kartą kiekviename ekrane.
 Dose (required)	Dozė (privaloma)
 Write the dose and its unit, to be able to save.	Įrašykite dozę ir jos vienetą, kad galėtumėte išsaugoti.
 Write the dose	Įrašykite dozę
@@ -3419,6 +3486,14 @@ Nothing to import in this file	Šiame faile nėra ką importuoti
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kol pirštas nuspaustas, kortelė pereina per tiek vietų, kiek norite; ji išsaugoma pakėlus pirštą, o „Atgal“ grąžina ją į vietą.
 Save opens where you saved last time.	Išsaugoti atsidaro ten, kur paskutinį kartą išsaugojote.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Bandomieji sklypai (PROBĂ) nepatenka į automatines kopijas; pačių padaryta kopija juos išsaugo.
+A parcels copy ends in .mpj; older .json copies still import.	Sklypų kopija baigiasi .mpj; senesnės .json kopijos vis dar importuojamos.
+Call the guide	Iškviesti vadovą
+Don't know what to do? Touch (?)	Nežinote, ką daryti? Palieskite (?)
+Touch (?) to find out what you can do here.	Palieskite (?), kad sužinotumėte, ką čia galite daryti.
+You can turn the guide off in Settings › Guide for the farmer.	Vadovą galite išjungti skiltyje Nustatymai › Ūkininko gidas.
+Touch a parcel to open it.	Palieskite sklypą, kad jį atidarytumėte.
+Choose "Note a work" to add a work.	Pasirinkite „Užrašyti darbą“, kad pridėtumėte darbą.
+The button with the robot's face beside (?) calls the guide with a short tip.	Mygtukas su roboto veidu šalia (?) iškviečia vadovą su trumpu patarimu.
 Yield	Derlius
 {1} t/ha more in {2}	{1} t/ha daugiau {2} m.
 {1} t/ha less in {2}	{1} t/ha mažiau {2} m.

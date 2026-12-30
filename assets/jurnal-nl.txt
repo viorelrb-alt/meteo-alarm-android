@@ -1,5 +1,6 @@
-Huidige versie: v.3.030.06 · 30.12.2026
+Huidige versie: v.3.031 · 30.12.2026
 » Kort gezegd, wat deze versie brengt:
+»+ 3.031 @book Gids voor de boer|De robot vraagt wat u wilt doen.
 »+ 3.030.06 @help Uitleg in vensters|Tik op (?) en de delen van het venster lichten een voor een op, met uitleg.
 »+ 3.030 @f3 Een voller logboek|Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
 »+ 3.020 @f3 Boer 3.0|Noteer spuiten, zaaien en oogst met een paar tikken.
@@ -18,6 +19,7 @@ Huidige versie: v.3.030.06 · 30.12.2026
 »* 3.029.01 Verbeteringen aan de interface
 »* 3.029 Verbeteringen aan de interface
 »* 3.028.02 Fouten hersteld en stabielere werking
+»@book Gids voor de boer|Op de boerenpagina's vraagt een robot wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet hem uit en aan. Hij schrijft nooit zelf iets: alleen u slaat op.
 »@help Uitleg in elk venster|De (?) in de titel van een venster start een rondleiding: de delen lichten een voor een op en je ziet wat elk doet. Bij grote tekst worden woorden op knoppen niet meer afgebroken.
 »@f3 Fermier 3.0 · het volledige logboek|Bij het zaaien voeg je dichtheid, rijen en mest toe; “Notitie” heeft Waarneming voor onkruid, ziekten, plagen en planten per m²; bij de oogst noteer je vocht en verliezen. Haver staat in de gewassenlijst.
 »@today Testdatum|Met “Testdatum” leven de voorbeelden op een dag naar keuze.

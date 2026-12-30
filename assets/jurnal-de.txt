@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.030.06 · 30.12.2026
+Aktuelle Version: v.3.031 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
+»+ 3.031 @book Ratgeber für Landwirte|Der Roboter fragt, was Sie tun möchten.
 »+ 3.030.06 @help Anleitung in Fenstern|Tippe auf (?) und die Teile des Fensters leuchten nacheinander auf, mit Erklärungen.
 »+ 3.030 @f3 Volleres Journal|Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 »+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.
@@ -18,6 +19,7 @@ Aktuelle Version: v.3.030.06 · 30.12.2026
 »* 3.029.01 Verbesserungen der Oberfläche
 »* 3.029 Verbesserungen der Oberfläche
 »* 3.028.02 Korrekturen und stabilerer Betrieb
+»@book Ratgeber für Landwirte|Auf den Landwirt-Seiten fragt ein Roboter, was Sie tun möchten, bringt Sie zum richtigen Fenster und fragt nach dem Speichern, was noch. Tippen Sie ihn an, um zu fragen, was eine Zahl bedeutet, woher sie kommt und wann sie aktualisiert wurde. Gedrückt halten und ziehen zum Verschieben. „Ratgeber beenden“ darin oder ⚙︎ › Ratgeber für Landwirte schaltet ihn aus und ein. Er schreibt nie selbst etwas: Nur Sie speichern.
 »@help Eine Anleitung in jedem Fenster|Das (?) im Titel eines Fensters startet eine Tour: Die Teile leuchten nacheinander auf und du siehst, was jedes tut. Bei großer Schrift werden Wörter auf Schaltflächen nicht mehr getrennt.
 »@f3 Fermier 3.0 · das volle Journal|Bei der Saat kannst du Saatdichte, Reihen und Dünger ergänzen; „Notiz“ hat Beobachtung für Unkraut, Krankheiten, Schädlinge und Pflanzen pro m²; bei der Ernte kannst du Feuchte und Verluste eintragen. Hafer steht in der Kulturliste.
 »@today Testdatum|„Testdatum“ lässt die Beispiele an einem Tag deiner Wahl leben.
