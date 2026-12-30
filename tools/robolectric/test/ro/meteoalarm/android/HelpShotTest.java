@@ -471,7 +471,71 @@ public class HelpShotTest {
 	}
 
 	/** v3.030.06: at the end of the page the (?) must not touch the last thing (a text or a button) under it. */
+	/** v3.031: -Dendpage=true: the page is taken to its very end (every tab of the statistics) and the last text is measured against the buttons. */
+	private void endPage(String mode) throws Exception {
+		final String base0 = name;
+		String[] tabs = mode.equals("stats") ? new String[] { "Operațional", "Apă & Sol", "Sezon", "Riscuri" } : new String[] { "" };
+		for (String tb : tabs) {
+			if (tb.length() > 0) {
+				List<TextView> l = new ArrayList<TextView>();
+				all(top, TextView.class, l);
+				for (TextView t : l) if (t.getText().toString().equals(tb) && t.isShown()) {
+					View v = t;
+					while (v != null && !v.hasOnClickListeners() && v.getParent() instanceof View) v = (View) v.getParent();
+					if (v != null) v.performClick();
+					break;
+				}
+				settle(4);
+			}
+			List<android.widget.ScrollView> svs = new ArrayList<android.widget.ScrollView>();
+			all(top, android.widget.ScrollView.class, svs);
+			for (android.widget.ScrollView v : svs) v.scrollTo(0, 1000000);
+			settle(4);
+			name = base0 + (tb.length() > 0 ? "-" + tb : "");
+			endMeasure();
+			List<HelpButton> hbe = new ArrayList<HelpButton>();
+			all(top, HelpButton.class, hbe);
+			for (HelpButton hq : hbe) if (hq.isShown()) {
+				Rect q = at(hq);
+				checkButton(q); // at the end of the page the (?) covers no card or button
+				q.offset(-q.width() - 24, 0);
+				checkButton(q); // nor the robot's button, which stands at its left
+			}
+			shot("pageend");
+		}
+	}
+
+	private void endMeasure() {
+		System.out.println("DBG END called " + name);
+		View dec = a.getWindow().getDecorView();
+		List<android.widget.ScrollView> svx = new ArrayList<android.widget.ScrollView>();
+		all(dec, android.widget.ScrollView.class, svx);
+		List<HelpButton> hbx = new ArrayList<HelpButton>();
+		all(dec, HelpButton.class, hbx);
+		int bt = -1, bl = Integer.MAX_VALUE;
+		for (HelpButton f : hbx) if (f.isShown()) { int[] q = new int[2]; f.getLocationInWindow(q); bt = bt < 0 ? q[1] : Math.min(bt, q[1]); bl = Math.min(bl, q[0] - f.getWidth() - 24); }
+		for (android.widget.ScrollView sx : svx) {
+			if (!sx.isShown() || sx.getChildCount() == 0 || sx.getHeight() == 0) continue;
+			int[] sp = new int[2];
+			sx.getLocationInWindow(sp);
+			View c = sx.getChildAt(0);
+			int low = -1, lowR = 0;
+			String lowT = "";
+			List<TextView> tx = new ArrayList<TextView>();
+			all(sx, TextView.class, tx);
+			for (TextView t : tx) {
+				if (t.getVisibility() != View.VISIBLE || t.getText().length() == 0 || t.getHeight() == 0) continue;
+				int[] tq = new int[2];
+				t.getLocationInWindow(tq);
+				int b = tq[1] + t.getHeight() - t.getTotalPaddingBottom();
+				if (b > low) { low = b; lowT = t.getText().toString(); lowR = t.getLayout() == null ? tq[0] + t.getWidth() : tq[0] + t.getTotalPaddingLeft() + (int) t.getLayout().getLineRight(t.getLayout().getLineCount() - 1); }
+			}
+			System.out.println("DBG END " + name + " sv@" + sp[1] + " viewH=" + sx.getHeight() + " contentH=" + c.getHeight() + " padB=" + c.getPaddingBottom() + " scrollY=" + sx.getScrollY() + " maxScroll=" + Math.max(0, c.getHeight() - sx.getHeight()) + " lastTextBottom=" + low + " \"" + lowT.substring(0, Math.min(24, lowT.length())) + "\" buttonsTop=" + bt + (low > 0 && bt > 0 && low > bt - 2 && lowR > bl ? "  <<< UNDER THE BUTTONS" : (low > bt - 2 ? "  (beside the buttons)" : "")));
+		}
+	}
+
 	private void fabCheck() throws Exception {
+		endMeasure();
 		if (!(a instanceof FarmActivity)) return;
 		List<HelpButton> hb = new ArrayList<HelpButton>();
 		all(top, HelpButton.class, hb);
@@ -638,6 +702,11 @@ public class HelpShotTest {
 		}
 		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
+		if (Boolean.getBoolean("endpage") && (mode.equals("plist") || mode.equals("stats"))) {
+			endPage(mode);
+			ctl.pause().stop().destroy();
+			return;
+		}
 		if (mode.equals("f3sheets")) {
 			sheets();
 			ctl.pause().stop().destroy();

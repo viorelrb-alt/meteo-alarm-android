@@ -317,7 +317,8 @@ public class TourShotTest {
 		List<android.widget.ScrollView> svs0 = new ArrayList<android.widget.ScrollView>();
 		all(top(), android.widget.ScrollView.class, svs0);
 		List<Integer> pads0 = new ArrayList<Integer>();
-		for (android.widget.ScrollView q : svs0) pads0.add(q.getChildCount() > 0 ? q.getChildAt(0).getPaddingBottom() : -1);
+		List<Integer> scr0 = new ArrayList<Integer>();
+		for (android.widget.ScrollView q : svs0) { pads0.add(q.getChildCount() > 0 ? q.getChildAt(0).getPaddingBottom() : -1); scr0.add(q.getScrollY()); }
 		hb.get(name.equals("bin") ? hb.size() - 1 : 0).performClick();
 		ShadowLooper.idleMainLooper();
 		layout();
@@ -363,6 +364,10 @@ public class TourShotTest {
 			all(top(), android.widget.ScrollView.class, svs1);
 			for (int q = 0; q < svs0.size() && q < svs1.size(); q++) if (svs0.get(q) == svs1.get(q) && svs1.get(q).getChildCount() > 0)
 				check(svs1.get(q).getChildAt(0).getPaddingBottom() == pads0.get(q), name + ": the page's bottom room is " + svs1.get(q).getChildAt(0).getPaddingBottom() + " after the tour, was " + pads0.get(q));
+			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+			layout();
+			for (int q = 0; q < svs0.size() && q < svs1.size(); q++) if (svs0.get(q) == svs1.get(q))
+				check(svs1.get(q).getScrollY() == scr0.get(q), name + ": the page is scrolled to " + svs1.get(q).getScrollY() + " after the tour, was " + scr0.get(q));
 		}
 		check(ro.meteoalarm.android.Tour.besideW() == 0, name + ": the column is still taken after the tour (" + ro.meteoalarm.android.Tour.besideW() + ")");
 		check(((View) hb.get(0).getParent()).getWidth() == parentBefore, name + ": the window is " + ((View) hb.get(0).getParent()).getWidth() + " px wide after the tour, was " + parentBefore);

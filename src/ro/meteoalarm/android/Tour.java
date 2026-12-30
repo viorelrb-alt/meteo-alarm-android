@@ -143,6 +143,8 @@ final class Tour {
 	/** The mark of a step for which FLOOR does not hold (the part is the floating bar itself). */
 	String floorSkip;
 	private int padWas;
+	private final java.util.List<ScrollView> pages = new java.util.ArrayList<ScrollView>();
+	private final java.util.List<Integer> pagesAt = new java.util.ArrayList<Integer>();
 
 	Tour(Activity a, FrameLayout root, boolean dark, List<Step> steps, Driver drv) {
 		this.a = a;
@@ -209,6 +211,9 @@ final class Tour {
 	void start(int at) {
 		end0();
 		current = this;
+		pages.clear();
+		pagesAt.clear();
+		collect(root); // v3.031: the pages go back to where they were when the tour ends (the farmer cannot scroll them meanwhile)
 		if (watch != null) watch.started(this);
 		build();
 		root.addView(ov, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
@@ -254,8 +259,28 @@ final class Tour {
 		padded = null;
 	}
 
+	private void collect(View v) {
+		if (v == null || v == ov) return;
+		if (v instanceof ScrollView && v.isShown()) {
+			pages.add((ScrollView) v);
+			pagesAt.add(((ScrollView) v).getScrollY());
+		}
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collect(((ViewGroup) v).getChildAt(i));
+	}
+
 	private void end0() {
 		unpad();
+		for (int i = 0; i < pages.size(); i++) {
+			final ScrollView pg = pages.get(i);
+			final int to = pagesAt.get(i);
+			if (pg.isAttachedToWindow() && pg.getScrollY() != to) pg.post(new Runnable() {
+				public void run() {
+					pg.scrollTo(0, to);
+				}
+			});
+		}
+		pages.clear();
+		pagesAt.clear();
 		if (ov != null && ov.getParent() instanceof ViewGroup) ((ViewGroup) ov.getParent()).removeView(ov);
 		if (current == this) {
 			current = null;

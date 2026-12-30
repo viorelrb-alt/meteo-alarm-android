@@ -1505,6 +1505,7 @@ final class Companion {
 	}
 
 	private void show(String head) {
+		if (!byeRunning) hideBubbleNow(); // v3.031: a hint of the window before does not stay over the options of the panel
 		bandHead(false);
 		title.setText(head);
 		open = true;
@@ -1819,6 +1820,8 @@ final class Companion {
 		if (v instanceof EditText && v.getVisibility() == View.VISIBLE && android.os.Build.VERSION.SDK_INT >= 23) {
 			final EditText e = (EditText) v;
 			e.setForeground(frame(e.hasFocus()));
+			// v3.031: the frame is drawn over the edge of the field: the text keeps clear of it (the first letter was cut)
+			e.setPadding(Math.max(e.getPaddingLeft(), px(8)), Math.max(e.getPaddingTop(), px(4)), Math.max(e.getPaddingRight(), px(8)), Math.max(e.getPaddingBottom(), px(4)));
 			e.setOnFocusChangeListener(new View.OnFocusChangeListener() {
 				public void onFocusChange(View x, boolean f) {
 					e.setForeground(frame(f));
