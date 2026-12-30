@@ -284,6 +284,29 @@ public class CompanionShotTest {
 				if (mv == null || mv.getVisibility() != View.VISIBLE) said.add(where + ": part '" + mk + "' not on screen");
 				else check(mv.getForeground() != null, where + ": the part '" + mk + "' the hint speaks of is not outlined");
 			}
+			// the hint text shows whole lines at the edge of its window, and Got it / Stop the guide are fully in the panel
+			java.lang.reflect.Field sf = Companion.class.getDeclaredField("scroll");
+			sf.setAccessible(true);
+			android.widget.ScrollView scr = (android.widget.ScrollView) sf.get(comp());
+			if (scr.getHeight() > 0 && scr.getChildAt(0) instanceof ViewGroup) {
+				ViewGroup bd = (ViewGroup) scr.getChildAt(0);
+				for (int i = 0; i < bd.getChildCount(); i++) {
+					if (!(bd.getChildAt(i) instanceof TextView)) continue;
+					TextView nt = (TextView) bd.getChildAt(i);
+					android.text.Layout lay = nt.getLayout();
+					if (lay == null) continue;
+					int edge = scr.getHeight() + scr.getScrollY() - nt.getTop();
+					for (int ln = 0; ln < lay.getLineCount(); ln++) {
+						int lt = lay.getLineTop(ln), lb = lay.getLineBottom(ln);
+						if (lt < edge && lb > edge + 2) check(false, where + ": half a line at the bottom of the hint text (line " + ln + ")");
+					}
+				}
+			}
+			TextView stop = find(panel(), Tr.t("Stop the guide", "Oprește ghidul"));
+			if (stop != null) {
+				int[] st = rect(stop, layer());
+				check(st[1] >= pr[1] && st[3] <= pr[3] && st[0] >= pr[0] && st[2] <= pr[2], where + ": 'Stop the guide' is not whole inside the panel");
+			}
 			int books = countBooks(a.getWindow().getDecorView());
 			check(books == 1, where + ": " + books + " books on screen");
 		}

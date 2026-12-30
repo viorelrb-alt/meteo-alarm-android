@@ -87,6 +87,7 @@ final class Companion {
 	private LinearLayout foot;
 	private boolean footUsed;
 	private LinearLayout into;
+	private int snapLine, snapNext;
 	private final TextView title;
 	private final LinearLayout body;
 	private final ScrollView scroll;
@@ -127,6 +128,13 @@ final class Companion {
 				}
 				int room = hMode == MeasureSpec.UNSPECIFIED ? 1 << 24 : Math.max(0, hSize - used);
 				scroll.measure(inner, MeasureSpec.makeMeasureSpec(room, MeasureSpec.AT_MOST));
+				// the text that does not fit scrolls, but the window shows whole lines (never half a line at the edge)
+				View inside = scroll.getChildAt(0);
+				if (snapLine > 0 && inside != null && inside.getMeasuredHeight() > scroll.getMeasuredHeight()) {
+					int lead = px(4), vh = scroll.getMeasuredHeight();
+					int lines = Math.max(1, (vh - lead) / snapLine);
+					scroll.measure(inner, MeasureSpec.makeMeasureSpec(lead + lines * snapLine, MeasureSpec.EXACTLY));
+				}
 				int total = used + scroll.getMeasuredHeight();
 				setMeasuredDimension(w, hMode == MeasureSpec.EXACTLY ? hSize : hMode == MeasureSpec.AT_MOST ? Math.min(total, hSize) : total);
 			}
@@ -338,7 +346,7 @@ final class Companion {
 			// from the size asked, not from the laid out one: the first question comes before the first layout
 			int availW = w - getPaddingLeft() - getPaddingRight() - 2 * px(MARGIN_DP), availH = h - getPaddingTop() - getPaddingBottom() - 2 * px(MARGIN_DP);
 			int pw = land ? Math.min(availW, Math.min(px(360), Math.round(availW * 0.5f))) : Math.min(availW, px(420));
-			int ph = Math.round(availH * (land ? 0.8f : (big() ? 0.5f : 0.6f)));
+			int ph = Math.round(availH * (land ? 0.92f : (big() ? 0.5f : 0.6f)));
 			panel.measure(MeasureSpec.makeMeasureSpec(pw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ph, MeasureSpec.AT_MOST));
 		}
 
@@ -368,9 +376,11 @@ final class Companion {
 			int natW = pw, natH = ph;
 			int bestX = left(), bestY = top(), bestW = natW, bestH = natH;
 			double best = Double.MAX_VALUE;
-			float[] wf = land ? new float[] { 1f, 0.75f } : new float[] { 1f };
+			float[] wf = { 1f };
 			float[] hf = { 1f, 0.8f, 0.65f, 0.5f, 0.4f };
-			int minH = Math.min(natH, px(190));
+			// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
+			int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + panel.getChildAt(0).getMeasuredHeight() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
+			int minH = Math.min(natH, fixedH + (snapLine > 0 ? px(4) + 2 * snapLine : px(80)));
 			for (float fw : wf) {
 				for (float fh : hf) {
 					int cw = Math.round(natW * fw), chh = Math.max(minH, Math.round(natH * fh));
@@ -634,6 +644,8 @@ final class Companion {
 		open = true;
 		foot.setVisibility(footUsed ? View.VISIBLE : View.GONE);
 		footUsed = false;
+		snapLine = snapNext;
+		snapNext = 0;
 		panel.setVisibility(View.VISIBLE);
 		scroll.scrollTo(0, 0);
 		layer.requestLayout();
@@ -679,7 +691,9 @@ final class Companion {
 				Log.i(ctx, "GHID", "oprit de fermier (se repornește din Setări)");
 			}
 		});
-		(into != null ? into : body).addView(t, new LinearLayout.LayoutParams(-2, -2));
+		LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(into != null ? 0 : -2, -2, into != null ? 1f : 0f);
+		if (into != null) slp.leftMargin = px(12);
+		(into != null ? into : body).addView(t, slp);
 	}
 
 	/** "Ce vrei să faci acum?": the choices, from what exists in the app now. */
@@ -805,16 +819,22 @@ final class Companion {
 		body.removeAllViews();
 		if (marks.length == 0) hintMarks = new String[0];
 		note(hint);
+		snapNext = ((TextView) body.getChildAt(body.getChildCount() - 1)).getLineHeight();
 		foot.removeAllViews();
 		footUsed = true;
-		into = foot;
+		// Got it and Stop the guide on one row, always in view (the text above scrolls); on a narrow panel the second wraps
+		LinearLayout row = new LinearLayout(ctx);
+		row.setOrientation(LinearLayout.HORIZONTAL);
+		row.setGravity(Gravity.CENTER_VERTICAL);
+		foot.addView(row, new LinearLayout.LayoutParams(-1, -2));
+		into = row;
 		option(Tr.t("Got it", "Am înțeles"), new Runnable() {
 			public void run() {
 				close();
 			}
 		});
-		into = null;
 		stopOption();
+		into = null;
 		show(Tr.t("In this window", "În această fereastră"));
 		layer.postDelayed(new Runnable() {
 			public void run() {
