@@ -300,4 +300,24 @@ final class WinTours {
 		add(l, Tr.t("The crop of the part", "Cultura părții"), Tr.t("Tap the crop. “None” (for the next crop) leaves the part free.", "Atingi cultura. „Niciuna” (la cultura următoare) lasă partea liberă."), "pn_crop");
 		return l;
 	}
+
+	static List<Tour.Step> quakes() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Update the list", "Actualizează lista"), Tr.t("The round arrow downloads the list again. Under it you see when it was last updated.", "Săgeata rotundă descarcă lista din nou. Sub ea vezi când a fost actualizată ultima dată."), "hp_refresh");
+		add(l, Tr.t("The earthquakes", "Cutremurele"), Tr.t("The recent earthquakes: Romania first, then Europe and Turkey.", "Cutremurele recente: întâi România, apoi Europa și Turcia."), "hp_list");
+		return l;
+	}
+
+	static List<Tour.Step> updateMode() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("What it changes", "Ce schimbă"), Tr.t("Updating from the app needs the permission to install apps. Play Protect warns about it.", "Actualizarea din aplicație cere permisiunea de a instala aplicații. Play Protect avertizează în legătură cu ea."), "bs_text");
+		add(l, Tr.t("Turn it on", "Pornește"), Tr.t("Turns the mode on. Cancel leaves the update in the browser.", "Pornește modul. Anulează lasă actualizarea din browser."), "bs_ok");
+		return l;
+	}
+
+	static List<Tour.Step> sources() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The sources", "Sursele"), Tr.t("The data, maps, icons, font and methods the app uses, with their licences.", "Datele, hărțile, iconurile, fontul și metodele folosite de aplicație, cu licențele lor."), "bs_text");
+		return l;
+	}
 }

@@ -4647,7 +4647,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 										uh[0].set(false, modes[1] + "  ▾");
 									}
 								}, Tr.t("Cancel", "Anulează"));
-						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update());
+						sheet.about(MainActivity.this, s.dark, Tr.t("Update mode", "Mod actualizare"), SheetHelp.update(), WinTours.updateMode());
 					}
 				});
 				ug[0].setVisibility(updMore ? View.VISIBLE : View.GONE);
@@ -5399,7 +5399,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		quakesOpen = true;
 		tornOpen = false;
 		help.begin(Tr.t("Earthquakes", "Cutremure"), Tr.t("Close", "Închide"), s.dark);
-		help.about(Tr.t("Earthquakes", "Cutremure"), SheetHelp.quakes());
+		help.about(Tr.t("Earthquakes", "Cutremure"), SheetHelp.quakes(), WinTours.quakes());
 		help.setOnClose(new Runnable() {
 			public void run() {
 				quakesOpen = false;
@@ -6276,7 +6276,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		sheet.show(Tr.t("Sources and licences", "Surse și licențe"), "", null, null, Tr.t("Close", "Închide"));
 		sheet.sizeBar(true);
 		int dp = getResources().getConfiguration().screenWidthDp;
-		sheet.about(this, s.dark, Tr.t("Sources and licences", "Surse și licențe"), SheetHelp.sources());
+		sheet.about(this, s.dark, Tr.t("Sources and licences", "Surse și licențe"), SheetHelp.sources(), WinTours.sources());
 		sheet.columns(SourcesText.columns(s.dark, dp >= 1100 ? 3 : dp >= 600 ? 2 : 1));
 		sheet.setLeft(Tr.t("About", "Despre"), new Runnable() {
 			public void run() {

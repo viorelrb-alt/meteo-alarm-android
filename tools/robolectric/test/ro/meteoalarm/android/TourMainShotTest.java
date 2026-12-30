@@ -98,7 +98,7 @@ public class TourMainShotTest {
 			if (last) break;
 		}
 		System.out.println("TOUR " + name + ": " + (n + 1) + " steps");
-		check(n + 1 >= 2, name + ": too few steps");
+		check(n + 1 >= 1, name + ": too few steps");
 	}
 
 	@Test
@@ -138,6 +138,28 @@ public class TourMainShotTest {
 			if (t != null) t.getLocationInWindow(xy);
 			System.out.println("DBG " + k + " found=" + (t != null) + " y=" + xy[1] + " w=" + (t == null ? 0 : t.getWidth()) + " panelTY=" + sp.getTranslationY() + " alpha=" + sp.getAlpha() + " cls=" + sp.getClass().getSimpleName() + " parent=" + sp.getParent().getClass().getSimpleName());
 		}
-		walk("settings", sp);
+		if (System.getProperty("only", "").length() == 0 || System.getProperty("only").contains("settings")) walk("settings", sp);
+		if (System.getProperty("only", "").contains("sources")) {
+			Method so = MainActivity.class.getDeclaredMethod("sources");
+			so.setAccessible(true);
+			mm.onBackPressed();
+			ShadowLooper.idleMainLooper();
+			so.invoke(mm);
+			layout(mm.findViewById(android.R.id.content));
+			Field sf = MainActivity.class.getDeclaredField("sheet");
+			sf.setAccessible(true);
+			walk("sources", (View) sf.get(mm));
+		}
+		if (System.getProperty("only", "").contains("quakes")) {
+			mm.onBackPressed();
+			ShadowLooper.idleMainLooper();
+			Method qo = MainActivity.class.getDeclaredMethod("showQuakes");
+			qo.setAccessible(true);
+			qo.invoke(mm);
+			layout(mm.findViewById(android.R.id.content));
+			Field hf = MainActivity.class.getDeclaredField("help");
+			hf.setAccessible(true);
+			walk("quakes", (View) hf.get(mm));
+		}
 	}
 }
