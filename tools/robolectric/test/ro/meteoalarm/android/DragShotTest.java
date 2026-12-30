@@ -607,6 +607,91 @@ public class DragShotTest {
 		check(!ProbeParcels.has(m), "the trial parcels are gone again");
 	}
 
+	/** v3.030.05 (Viorel 30.12): a switch or a tap that builds a page again keeps its place: the list of countries, the parcel's edit page. */
+	private void pagesStay() throws Exception {
+		// the edit page of the parcel: a tap on the maturity builds the page again
+		Method se = FarmActivity.class.getDeclaredMethod("showEdit", Parcels.Parcel.class);
+		se.setAccessible(true);
+		se.invoke(a, Parcels.get(a, 7));
+		layout();
+		ScrollView sv = UiKit.firstScroll(root());
+		check(sv != null, "the edit page has a scroll");
+		sv.scrollTo(0, 100000);
+		layout();
+		int y = sv.getScrollY();
+		View chip = null;
+		ArrayList<View> vs = new ArrayList<View>();
+		collect(root(), vs);
+		for (View v : vs) if (v.getContentDescription() != null && v.getContentDescription().toString().startsWith(Tr.t("Maturity", "Maturitate") + " ") && v.isClickable()) chip = v;
+		check(chip != null, "the maturity chips are on the edit page");
+		chip.performClick();
+		layout();
+		ScrollView sv2 = UiKit.firstScroll(root());
+		System.out.println("DRAG edit page: scroll " + y + " -> " + sv2.getScrollY());
+		check(sv2.getScrollY() == y, "the edit page keeps its place after a tap: " + y + " -> " + sv2.getScrollY());
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+		// the lists of countries: the automatic list switch builds the window again
+		android.graphics.Typeface reg = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Regular.ttf"), bold = android.graphics.Typeface.createFromAsset(a.getAssets(), "fonts/LiberationSans-Bold.ttf");
+		ListsPanel lp = new ListsPanel(a, dark, reg, bold, null);
+		lp.show();
+		final View dec = ((android.app.Dialog) get(lp, "d")).getWindow().getDecorView();
+		relay(dec);
+		ScrollView ls = UiKit.firstScroll(dec);
+		if (ls == null) {
+			System.out.println("DRAG lists: no scroll (wide)");
+			return;
+		}
+		ls.scrollTo(0, 100000);
+		relay(dec);
+		int ly = ls.getScrollY();
+		vs.clear();
+		collect(dec, vs);
+		View auto = null;
+		for (View v : vs) if (v.getContentDescription() != null && v.getContentDescription().toString().startsWith(Tr.t("Download automatically when I arrive in another country", "Descarcă automat când ajung în altă țară"))) auto = v;
+		check(auto != null, "the automatic list row is in the lists window");
+		auto.performClick();
+		relay(dec);
+		ScrollView ls2 = UiKit.firstScroll(dec);
+		System.out.println("DRAG lists: scroll " + ly + " -> " + ls2.getScrollY());
+		check(ls2.getScrollY() == ly, "the lists window keeps its place after the switch: " + ly + " -> " + ls2.getScrollY());
+		Places.auto(a, false);
+		// Statistics built again (a chip, a tab): the scroll is back BEFORE the first frame, not after it (post)
+		Method ss = FarmActivity.class.getDeclaredMethod("showStats", long.class);
+		ss.setAccessible(true);
+		ss.invoke(a, 7L);
+		layout();
+		ScrollView st = UiKit.firstScroll(root());
+		check(st != null, "Statistics has a scroll");
+		st.scrollTo(0, 100000);
+		layout();
+		int sy = st.getScrollY();
+		ss.invoke(a, 7L);
+		View r = root();
+		int rw = land ? lw : pw, rh = land ? lh : ph;
+		r.measure(View.MeasureSpec.makeMeasureSpec(rw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(rh, View.MeasureSpec.EXACTLY));
+		r.layout(0, 0, rw, rh);
+		r.getViewTreeObserver().dispatchOnPreDraw(); // the first frame: no waiting for the message queue
+		ScrollView st2 = UiKit.firstScroll(root());
+		System.out.println("DRAG stats first frame: scroll " + sy + " -> " + st2.getScrollY());
+		check(sy == 0 || st2.getScrollY() == sy, "Statistics is at its place in the first frame: " + sy + " -> " + st2.getScrollY());
+		ShadowLooper.idleMainLooper();
+		Method hm = FarmActivity.class.getDeclaredMethod("home");
+		hm.setAccessible(true);
+		hm.invoke(a);
+		layout();
+	}
+
+	private void relay(View decor) {
+		int dw = land ? lw : pw, dh = land ? lh : ph;
+		for (int k = 0; k < 2; k++) {
+			decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+			decor.layout(0, 0, dw, dh);
+			decor.getViewTreeObserver().dispatchOnPreDraw();
+			ShadowLooper.idleMainLooper();
+		}
+	}
+
 	private static void collect(View v, List<View> to) {
 		to.add(v);
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collect(((ViewGroup) v).getChildAt(i), to);
@@ -1242,7 +1327,7 @@ public class DragShotTest {
 					sh2.invoke(pl2);
 					layout();
 				}
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); switchStay(); probeCheck(); autoCopy(); }
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); switchStay(); pagesStay(); probeCheck(); autoCopy(); }
 				if (n == 7 && l) { dragCols(); edgeCols(); switchStay(); }
 				lift(o);
 				ScrollView s = scroll();

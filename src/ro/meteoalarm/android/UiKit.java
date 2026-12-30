@@ -466,6 +466,41 @@ final class UiKit {
 		for (int i = root.getChildCount() - 1; i >= 0; i--) if (!(root.getChildAt(i).getTag() instanceof Turn)) root.removeViewAt(i);
 	}
 
+	/**
+	 * v3.030.05 (Viorel 30.12): the scroll of SV put back to Y BEFORE the first frame of a page built again (not
+	 * with post, which lets one frame be drawn at the top first); AFTER runs once it is there.
+	 */
+	static void restoreY(final ScrollView sv, final int y, final Runnable after) {
+		if (y <= 0) return;
+		sv.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				sv.getViewTreeObserver().removeOnPreDrawListener(this);
+				sv.scrollTo(0, y);
+				if (after != null) after.run();
+				return true;
+			}
+		});
+	}
+
+	static void restoreY(ScrollView sv, int y) {
+		restoreY(sv, y, null);
+	}
+
+	/** The scroll of the first ScrollView found under V (0 when there is none or it is not shown yet). */
+	static int firstY(View v) {
+		ScrollView s = firstScroll(v);
+		return s != null && s.isAttachedToWindow() ? s.getScrollY() : 0;
+	}
+
+	static ScrollView firstScroll(View v) {
+		if (v instanceof ScrollView) return (ScrollView) v;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) {
+			ScrollView s = firstScroll(((ViewGroup) v).getChildAt(i));
+			if (s != null) return s;
+		}
+		return null;
+	}
+
 	/** Arranges again the windows open over ROOT. */
 	static void turnAll(ViewGroup root) {
 		for (int i = 0; i < root.getChildCount(); i++) if (root.getChildAt(i).getTag() instanceof Turn) ((Turn) root.getChildAt(i).getTag()).turned();

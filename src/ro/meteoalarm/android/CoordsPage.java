@@ -341,12 +341,19 @@ final class CoordsPage {
 		return w.points;
 	}
 
+	/** v3.030.05 (Viorel 30.12): adding or deleting a point keeps the list where it is (the other changes of view go to the top). */
+	private boolean stay;
+
 	private void draw() {
+		final int y = page.scroll.getScrollY();
+		final boolean st = stay;
+		stay = false;
 		page.clear();
 		if (view == 0) list();
 		else if (view == 1) edit();
 		else choose(view == 3);
-		page.scroll.scrollTo(0, 0);
+		if (st) UiKit.restoreY(page.scroll, y);
+		else page.scroll.scrollTo(0, 0);
 	}
 
 	private View selector() {
@@ -529,6 +536,7 @@ final class CoordsPage {
 				}
 				keep();
 				rows.add(new Row());
+				stay = true;
 				draw();
 				page.scroll.post(new Runnable() {
 					public void run() {
@@ -612,6 +620,7 @@ final class CoordsPage {
 				}
 				keep();
 				rows.remove(i);
+				stay = true;
 				draw();
 			}
 		});

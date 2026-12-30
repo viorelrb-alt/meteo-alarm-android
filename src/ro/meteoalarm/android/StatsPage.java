@@ -458,11 +458,7 @@ final class StatsPage {
 		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
 		if (tour != null) tour.again();
-		if (oldY > 0) sv.post(new Runnable() {
-			public void run() {
-				sv.scrollTo(0, oldY);
-			}
-		});
+		UiKit.restoreY(sv, oldY);
 	}
 
 	/** v2.348: the page's parts in as many columns as the width holds. */
@@ -527,9 +523,8 @@ final class StatsPage {
 		root.addView(sv, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		if (tour != null) tour.again();
 		host.scrolled(y0);
-		if (y0 > 0) sv.post(new Runnable() {
+		UiKit.restoreY(sv, y0, new Runnable() {
 			public void run() {
-				sv.scrollTo(0, y0);
 				host.scrolled(sv.getScrollY());
 			}
 		});

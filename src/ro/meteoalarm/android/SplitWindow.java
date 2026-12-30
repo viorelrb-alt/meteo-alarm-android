@@ -319,12 +319,7 @@ final class SplitWindow {
 			}
 		}));
 		update();
-		final int y = at;
-		page.scroll.post(new Runnable() {
-			public void run() {
-				page.scroll.scrollTo(0, y);
-			}
-		});
+		UiKit.restoreY(page.scroll, at);
 	}
 
 	private void addSketch() {

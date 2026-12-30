@@ -381,6 +381,32 @@ final class ListsPanel {
 
 	private void draw() {
 		if (body == null) return;
+		// v3.030.05 (Viorel 30.12): the scroll stays where it was (a switch or a deletion built the window anew and it jumped up)
+		final int[] ys = scrollYs(body);
+		drawNew();
+		restoreYs(body, ys);
+	}
+
+	private static void collectScrolls(View v, List<ScrollView> to) {
+		if (v instanceof ScrollView) to.add((ScrollView) v);
+		else if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collectScrolls(((ViewGroup) v).getChildAt(i), to);
+	}
+
+	private static int[] scrollYs(ViewGroup host) {
+		List<ScrollView> l = new ArrayList<ScrollView>();
+		collectScrolls(host, l);
+		int[] y = new int[l.size()];
+		for (int i = 0; i < y.length; i++) y[i] = l.get(i).isAttachedToWindow() ? l.get(i).getScrollY() : 0;
+		return y;
+	}
+
+	private static void restoreYs(ViewGroup host, int[] ys) {
+		List<ScrollView> l = new ArrayList<ScrollView>();
+		collectScrolls(host, l);
+		for (int i = 0; i < l.size() && i < ys.length; i++) UiKit.restoreY(l.get(i), ys[i]);
+	}
+
+	private void drawNew() {
 		body.removeAllViews();
 		final LinearLayout summary = summary(), list = listCard(), auto = autoCard();
 		if (wide) {

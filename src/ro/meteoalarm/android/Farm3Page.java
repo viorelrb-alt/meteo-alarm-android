@@ -180,11 +180,7 @@ final class Farm3Page {
 			for (int i = 0; i < items.size(); i++) (i % 2 == 0 ? a : b).addView(items.get(i), k.lp(-1, -2, i < 2 ? 0 : 10));
 			inner.addView(two, k.lp(-1, -2, head > 0 ? 10 : 0));
 		}
-		if (keepY > 0) sv.post(new Runnable() {
-			public void run() {
-				sv.scrollTo(0, keepY);
-			}
-		});
+		UiKit.restoreY(sv, keepY);
 	}
 
 	private String[] titles() {
