@@ -960,8 +960,7 @@ final class ParcelList {
 				startX = 0;
 				getParent().requestDisallowInterceptTouchEvent(true);
 				if (Build.VERSION.SDK_INT >= 21) setElevation(k.px(8));
-				setScaleX(1.02f);
-				setScaleY(1.02f);
+				// v3.030.05: no enlarging: the container cut the edge of the outline
 				invalidate();
 				return true;
 			case MotionEvent.ACTION_MOVE:

@@ -67,6 +67,25 @@ public class TownsShotTest {
 		ctl.pause().stop().destroy();
 	}
 
+	/** v3.030.05: the lifted card's outline is whole: on each of the four sides the pixel is the outline, not the card's fill or the page. */
+	static void outline(String png, View r, String what) throws Exception {
+		java.awt.image.BufferedImage img = javax.imageio.ImageIO.read(new java.io.File(png));
+		int[] at = new int[2];
+		r.getLocationInWindow(at);
+		int x0 = at[0], y0 = at[1], x1 = x0 + r.getWidth(), y1 = y0 + r.getHeight(), xm = (x0 + x1) / 2, ym = (y0 + y1) / 2;
+		int bg = img.getRGB(2, 2);
+		int[][] sides = { { xm, y0 + 3 }, { xm, y1 - 4 }, { x0 + 3, y0 + r.getHeight() / 5 }, { x1 - 4, y0 + r.getHeight() / 5 } };
+		String[] names = { "top", "bottom", "left", "right" };
+		for (int i = 0; i < 4; i++) {
+			if (sides[i][0] < 0 || sides[i][1] < 0 || sides[i][0] >= img.getWidth() || sides[i][1] >= img.getHeight())
+				throw new AssertionError(what + ": the " + names[i] + " side is off the picture: " + sides[i][0] + "," + sides[i][1] + " of " + img.getWidth() + "x" + img.getHeight());
+			int px = img.getRGB(sides[i][0], sides[i][1]);
+			int d = Math.abs(((px >> 16) & 255) - ((bg >> 16) & 255)) + Math.abs(((px >> 8) & 255) - ((bg >> 8) & 255)) + Math.abs((px & 255) - (bg & 255));
+			System.out.println("OUTLINE " + what + " " + names[i] + " " + Integer.toHexString(px) + " bg " + Integer.toHexString(bg) + " d=" + d);
+			if (d < 120) throw new AssertionError(what + ": the " + names[i] + " side of the outline is missing (" + Integer.toHexString(px) + ")");
+		}
+	}
+
 	/** v3.030.05 (Viorel 30.12): a town dragged far below or above the list stops at its ends and keeps its colour. */
 	private void lift(boolean land, int w, int h, String name) throws Exception {
 		RuntimeEnvironment.setQualifiers("ro-rRO-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
@@ -102,7 +121,23 @@ public class TownsShotTest {
 			float top = r.getTop() + r.getTranslationY(), bottom = r.getBottom() + r.getTranslationY();
 			System.out.println("LIFT " + name + " " + (pass == 0 ? "down" : "up") + ": card " + top + ".." + bottom + " of 0.." + rows.getHeight() + ", towns " + n);
 			if (top < -12 || bottom > rows.getHeight() + 12) throw new AssertionError("the lifted town left the list: " + top + ".." + bottom + " of " + rows.getHeight());
-			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-lift-" + (pass == 0 ? "down" : "up") + ".png"));
+			List<ScrollView> svs = new ArrayList<ScrollView>();
+			all(root, svs, ScrollView.class);
+			for (ScrollView v : svs) v.scrollTo(0, pass == 0 ? 100000 : 0); // the card is at the end of the list: its end is on the screen
+			for (ScrollView v : svs) if (pass == 0) { // and the whole card, below the title row (a short window shows only a part of the list)
+				CropShotTest.shot(root, w, h, dark, name.replace(".png", "-probe.png"));
+				int[] ca = new int[2], sa = new int[2];
+				r.getLocationInWindow(ca);
+				v.getLocationInWindow(sa);
+				if (ca[1] < sa[1]) v.scrollBy(0, ca[1] - sa[1] - 12);
+				else if (ca[1] + r.getHeight() > sa[1] + v.getHeight()) v.scrollBy(0, ca[1] + r.getHeight() - sa[1] - v.getHeight() + 12);
+			}
+			java.lang.reflect.Field df = r.getClass().getDeclaredField("dragging");
+			df.setAccessible(true);
+			System.out.println("LIFTDBG pass " + pass + " dragging=" + df.get(r) + " idx=" + rows.indexOfChild(r) + " ty=" + r.getTranslationY() + " top=" + r.getTop());
+			String png = name.replace(".png", "-lift-" + (pass == 0 ? "down" : "up") + ".png");
+			CropShotTest.shot(root, w, h, dark, png);
+			outline(png, r, "Towns " + (pass == 0 ? "bottom" : "top") + " " + name);
 			touch(r, android.view.MotionEvent.ACTION_UP, x, y + far, 300);
 		}
 		ctl.pause().stop().destroy();

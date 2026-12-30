@@ -598,6 +598,25 @@ public class DragShotTest {
 		check(to != 1 && c.length == b.length, "two columns: the card moved to another cell: " + after);
 	}
 
+	/** v3.030.05: the lifted card's outline is whole: on each of the four sides the pixel is the outline, not the card's fill or the page. */
+	static void outline(String png, View r, String what) throws Exception {
+		java.awt.image.BufferedImage img = javax.imageio.ImageIO.read(new java.io.File(png));
+		int[] at = new int[2];
+		r.getLocationInWindow(at);
+		int x0 = at[0], y0 = at[1], x1 = x0 + r.getWidth(), y1 = y0 + r.getHeight(), xm = (x0 + x1) / 2, ym = (y0 + y1) / 2;
+		int bg = img.getRGB(2, 2);
+		int[][] sides = { { xm, y0 + 3 }, { xm, y1 - 4 }, { x0 + 3, y0 + r.getHeight() / 5 }, { x1 - 4, y0 + r.getHeight() / 5 } };
+		String[] names = { "top", "bottom", "left", "right" };
+		for (int i = 0; i < 4; i++) {
+			if (sides[i][0] < 0 || sides[i][1] < 0 || sides[i][0] >= img.getWidth() || sides[i][1] >= img.getHeight())
+				throw new AssertionError(what + ": the " + names[i] + " side is off the picture: " + sides[i][0] + "," + sides[i][1] + " of " + img.getWidth() + "x" + img.getHeight());
+			int px = img.getRGB(sides[i][0], sides[i][1]);
+			int d = Math.abs(((px >> 16) & 255) - ((bg >> 16) & 255)) + Math.abs(((px >> 8) & 255) - ((bg >> 8) & 255)) + Math.abs((px & 255) - (bg & 255));
+			System.out.println("OUTLINE " + what + " " + names[i] + " " + Integer.toHexString(px) + " bg " + Integer.toHexString(bg) + " d=" + d);
+			if (d < 120) throw new AssertionError(what + ": the " + names[i] + " side of the outline is missing (" + Integer.toHexString(px) + ")");
+		}
+	}
+
 	/** v3.030.05 (Viorel 30.12): a card dragged far below or above the list stops at its ends and keeps its colour (no white sheet). */
 	private void lift(String o) throws Exception {
 		ScrollView sv = (ScrollView) get(plist(), "listSv");
@@ -606,17 +625,29 @@ public class DragShotTest {
 		for (int pass = 0; pass < 2; pass++) {
 			sv.scrollTo(0, 0);
 			View r = rowAt(pass == 0 ? 0 : n - 1);
-			float x = r.getWidth() - 20, y = 100, far = pass == 0 ? 4000 : -4000;
+			int hh = land ? lh : ph; // the finger stays on the screen, as on a phone: at its lower or upper edge
+			float x = r.getWidth() - 20, y = hh / 2f, far = pass == 0 ? hh / 2f - 30 : -(hh / 2f - 30);
 			touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
-			for (int i = 1; i <= 12; i++) {
-				touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + far * i / 12, i * 10);
+			for (int i = 1; i <= 40; i++) {
+				touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + far * Math.min(1f, i / 8f), i * 10);
 				layout(); // the phone lays out between two touches
 			}
 			float slack = 12;
 			float top = r.getTop() + r.getTranslationY(), bottom = r.getBottom() + r.getTranslationY();
+			System.out.println("DRAGDBG left=" + r.getLeft() + " top=" + r.getTop() + " tx=" + r.getTranslationX() + " ty=" + r.getTranslationY() + " w=" + r.getWidth() + " rowsW=" + rows.getWidth() + " scrollY=" + sv.getScrollY());
 			System.out.println("DRAG lift " + (pass == 0 ? "down" : "up") + o + ": card " + top + ".." + bottom + " of 0.." + rows.getHeight() + ", cards " + n);
 			check(top >= -slack && bottom <= rows.getHeight() + slack, "the lifted card stays inside the list: " + top + ".." + bottom + " of " + rows.getHeight());
+			sv.scrollTo(0, pass == 0 ? 100000 : 0); // the card is at the end of the list: its end is on the screen
+			{ // and the whole card, below the title row
+				shot("lift-probe");
+				int[] ca = new int[2], sa = new int[2];
+				r.getLocationInWindow(ca);
+				sv.getLocationInWindow(sa);
+				if (ca[1] < sa[1]) sv.scrollBy(0, ca[1] - sa[1] - 12);
+				else if (ca[1] + r.getHeight() > sa[1] + sv.getHeight()) sv.scrollBy(0, ca[1] + r.getHeight() - sa[1] - sv.getHeight() + 12);
+			}
 			shot("lift-" + (pass == 0 ? "down" : "up") + o);
+			outline(out + "-lift-" + (pass == 0 ? "down" : "up") + o + ".png", r, "Parcels " + (pass == 0 ? "bottom" : "top") + o);
 			touch(r, android.view.MotionEvent.ACTION_UP, x, y + far, 300);
 		}
 	}
