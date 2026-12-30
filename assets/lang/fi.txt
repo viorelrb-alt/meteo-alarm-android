@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Sen 
 Nothing to import in this file	Tiedostossa ei ole mitään tuotavaa
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Niin kauan kuin sormi on alhaalla, kortti kulkee niin monen paikan yli kuin haluat; se tallentuu, kun nostat sormen, ja „Takaisin“ palauttaa sen paikalleen.
 Save opens where you saved last time.	Tallenna avautuu siihen, minne viimeksi tallensit.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Kokeilulohkot (PROBĂ) eivät ole automaattisissa kopioissa; itse tekemäsi kopio säilyttää ne.

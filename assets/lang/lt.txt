@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Žem
 Nothing to import in this file	Šiame faile nėra ką importuoti
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kol pirštas nuspaustas, kortelė pereina per tiek vietų, kiek norite; ji išsaugoma pakėlus pirštą, o „Atgal“ grąžina ją į vietą.
 Save opens where you saved last time.	Išsaugoti atsidaro ten, kur paskutinį kartą išsaugojote.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Bandomieji sklypai (PROBĂ) nepatenka į automatines kopijas; pačių padaryta kopija juos išsaugo.

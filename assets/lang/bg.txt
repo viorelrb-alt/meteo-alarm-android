@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	По
 Nothing to import in this file	Няма нищо за импортиране в този файл
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Докато държите пръста надолу, картата минава през колкото места искате; запазва се, когато вдигнете пръста, а „Назад“ я връща на мястото ѝ.
 Save opens where you saved last time.	Запазване се отваря там, където сте запазили последния път.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробните парцели (PROBĂ) не влизат в автоматичните копия; копие, което правите сами, ги запазва.

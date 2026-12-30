@@ -3535,3 +3535,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Deba
 Nothing to import in this file	No hay nada que importar en este archivo
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Mientras mantienes el dedo abajo, la tarjeta pasa por tantos lugares como quieras; se guarda al levantar el dedo y «Atrás» la devuelve a su sitio.
 Save opens where you saved last time.	Guardar se abre donde guardaste la última vez.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Las parcelas de prueba (PROBĂ) no entran en las copias automáticas; una copia que haces tú las conserva.

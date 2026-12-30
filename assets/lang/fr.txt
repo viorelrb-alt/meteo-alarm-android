@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	En d
 Nothing to import in this file	Il n’y a rien à importer dans ce fichier
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Tant que le doigt reste appuyé, la carte passe par autant de places que vous voulez ; elle est enregistrée quand vous levez le doigt, et « Retour » la remet à sa place.
 Save opens where you saved last time.	Enregistrer s’ouvre là où vous avez enregistré la dernière fois.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Les parcelles d’essai (PROBĂ) ne sont pas dans les copies automatiques ; une copie que vous faites vous-même les garde.

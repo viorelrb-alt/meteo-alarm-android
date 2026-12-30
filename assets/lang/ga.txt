@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Faoi
 Nothing to import in this file	Níl aon rud le hiompórtáil sa chomhad seo
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Cé go bhfuil do mhéar síos, téann an cárta thar an oiread áiteanna is mian leat; sábháiltear é nuair a ardaíonn tú do mhéar, agus cuireann „Ar ais“ ar ais é.
 Save opens where you saved last time.	Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Níl na paiste turgnamhacha (PROBĂ) sna cóipeanna uathoibríocha; coinníonn cóip a dhéanann tú féin iad.

@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Sell
 Nothing to import in this file	Selles failis pole midagi importida
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kuni sõrm on all, liigub kaart üle nii paljude kohtade, kui soovid; see salvestatakse sõrme tõstmisel ja „Tagasi“ viib selle oma kohale.
 Save opens where you saved last time.	Salvesta avaneb seal, kuhu viimati salvestasid.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prooviparcellid (PROBĂ) ei ole automaatsetes koopiates; ise tehtud koopia säilitab need.

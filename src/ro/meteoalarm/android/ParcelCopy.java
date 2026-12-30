@@ -184,7 +184,7 @@ final class ParcelCopy {
 	static void sent(Context ctx, Backup.Sel used) {
 		if (!used.on[Backup.PARCELS] || !used.on[Backup.CROPS] || !used.offParcels.isEmpty()) return;
 		try {
-			Fetcher.prefs(ctx).edit().putLong(SENT, System.currentTimeMillis()).putString(SENT_HASH, hash(Backup.export(ctx, sel()))).remove(SINCE).apply();
+			Fetcher.prefs(ctx).edit().putLong(SENT, System.currentTimeMillis()).putString(SENT_HASH, hash(Backup.export(ctx, autoSel()))).remove(SINCE).apply();
 		} catch (Exception e) {
 			Log.e(ctx, "EXPORT", "amintirea copiei de rezervă", e);
 			return;
@@ -196,9 +196,9 @@ final class ParcelCopy {
 	/** True when the farmer should be reminded: the data changed since the last export, and it is time (by the chosen frequency). */
 	static boolean remind(Context ctx, long now) {
 		SharedPreferences p = Fetcher.prefs(ctx);
-		if (!p.getBoolean("farmer", false) || Parcels.real(ctx).isEmpty() || !due(freq(ctx), p.getLong(SENT, 0), now)) return false;
+		if (!p.getBoolean("farmer", false) || !ownParcels(ctx) || !due(freq(ctx), p.getLong(SENT, 0), now)) return false;
 		try {
-			if (hash(Backup.export(ctx, sel())).equals(p.getString(SENT_HASH, ""))) return false;
+			if (hash(Backup.export(ctx, autoSel())).equals(p.getString(SENT_HASH, ""))) return false;
 			if (p.getLong(SINCE, 0) == 0) p.edit().putLong(SINCE, now).apply();
 			return true;
 		} catch (Exception e) {
@@ -229,6 +229,19 @@ final class ParcelCopy {
 	/** The parcels left out of the export by hand (chosen in the window; none at first). */
 	static final java.util.Set<Long> off = new java.util.HashSet<Long>();
 
+	/** What the automatic copy holds: as sel(), without the trial parcels PROBĂ (Viorel 30.12). */
+	static Backup.Sel autoSel() {
+		Backup.Sel s = sel();
+		s.noProbe = true;
+		return s;
+	}
+
+	/** Parcels that are the farmer's own (the trial ones left out). */
+	private static boolean ownParcels(Context ctx) {
+		for (Parcels.Parcel x : Parcels.real(ctx)) if (!ProbeParcels.is(x.id)) return true;
+		return false;
+	}
+
 	/** What the export by hand holds. */
 	static Backup.Sel chosen() {
 		Backup.Sel s = sel();
@@ -242,9 +255,9 @@ final class ParcelCopy {
 		long now = System.currentTimeMillis();
 		// with no copy in the folder yet, the first one is made at once
 		boolean none = copies(ctx).isEmpty();
-		if (freq(ctx) == 0 || !none && !due(freq(ctx), p.getLong(LAST, 0), now) || Parcels.real(ctx).isEmpty()) return;
+		if (freq(ctx) == 0 || !none && !due(freq(ctx), p.getLong(LAST, 0), now) || !ownParcels(ctx)) return;
 		try {
-			String text = Backup.export(ctx, sel()), h = hash(text);
+			String text = Backup.export(ctx, autoSel()), h = hash(text);
 			// nothing new since the last copy: that one is still the whole data
 			if (!none && p.getString(ERR, "").length() == 0 && h.equals(p.getString(HASH, ""))) return;
 			write(ctx, text, now);
@@ -401,7 +414,7 @@ final class ParcelCopy {
 			c.addView(k.text(Tr.t("At this interval the app reminds you to export a copy, if the data changed.",
 					"La acest interval aplicația îți amintește să exporți o copie, dacă datele s-au schimbat."), 13, k.dim, false), k.lp(-1, -2, 8));
 			c.addView(k.text(Tr.t("The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.",
-					"Aplicația păstrează singură ultimele 4 copii automate. Se pierd dacă ștergi aplicația: exportă din când în când."), 13, k.dim, false), k.lp(-1, -2, 8));
+					"Aplicația păstrează singură ultimele 4 copii automate. Se pierd dacă ștergi aplicația: exportă din când în când.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează."), 13, k.dim, false), k.lp(-1, -2, 8));
 		}
 
 		c.addView(k.caps(Tr.t("Import", "Import")));

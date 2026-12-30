@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Poni
 Nothing to import in this file	W tym pliku nie ma nic do zaimportowania
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dopóki trzymasz palec, karta przechodzi przez tyle miejsc, ile chcesz; zapisuje się po uniesieniu palca, a „Wstecz” stawia ją z powrotem.
 Save opens where you saved last time.	Zapisz otwiera się tam, gdzie ostatnio zapisano.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Działki próbne (PROBĂ) nie trafiają do kopii automatycznych; kopia wykonana przez ciebie je zachowuje.

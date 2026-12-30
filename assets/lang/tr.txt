@@ -3352,3 +3352,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Alt�
 Nothing to import in this file	Bu dosyada içe aktarılacak bir şey yok
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Parmağınız aşağıdayken kart istediğiniz kadar yerin üzerinden geçer; parmağınızı kaldırınca kaydedilir, „Geri” onu yerine koyar.
 Save opens where you saved last time.	Kaydet, en son kaydettiğiniz yerde açılır.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Deneme parselleri (PROBĂ) otomatik kopyalarda yer almaz; kendi aldığınız kopya onları korur.

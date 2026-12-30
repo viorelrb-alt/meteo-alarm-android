@@ -3418,3 +3418,4 @@ Below it, “Trial parcels” adds 3 parcels with several years of history.	Pod 
 Nothing to import in this file	V tomto súbore nie je nič na import
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kým držíte prst dole, karta prejde cez toľko miest, koľko chcete; uloží sa, keď prst zdvihnete, a „Späť“ ju vráti na miesto.
 Save opens where you saved last time.	Uložiť sa otvorí tam, kam ste naposledy ukladali.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Skúšobné parcely (PROBĂ) nie sú v automatických kópiách; kópia, ktorú urobíte sami, ich zachová.

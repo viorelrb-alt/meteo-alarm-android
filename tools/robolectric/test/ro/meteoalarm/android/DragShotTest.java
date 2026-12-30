@@ -529,6 +529,46 @@ public class DragShotTest {
 		}
 	}
 
+	/** v3.030.04 (Viorel 30.12): the automatic copies leave the trial parcels out; the copies made by hand keep them. */
+	private void autoCopy() throws Exception {
+		int own = Parcels.real(a).size();
+		ProbeParcels.add(a);
+		org.json.JSONObject auto = new org.json.JSONObject(Backup.export(a, ParcelCopy.autoSel()));
+		org.json.JSONObject hand = new org.json.JSONObject(Backup.export(a, ParcelCopy.chosen()));
+		int na = Backup.fileParcels(auto).size(), nh = Backup.fileParcels(hand).size();
+		System.out.println("DRAG autoCopy: own=" + own + " auto=" + na + " hand=" + nh);
+		check(na == own, "the automatic copy holds only the farmer's parcels: " + na);
+		check(nh == own + 3, "the copy by hand keeps the trial ones: " + nh);
+		org.json.JSONObject cf = auto.optJSONObject("cropFiles");
+		for (long id = ProbeParcels.FIRST; id <= ProbeParcels.LAST; id++) {
+			check(cf == null || !cf.has(String.valueOf(id)), "no history of PROBĂ " + id + " in the automatic copy");
+			check(hand.optJSONObject("cropFiles").has(String.valueOf(id)), "the history of PROBĂ " + id + " is in the copy by hand");
+		}
+		// only trial parcels: no automatic copy is made
+		String keep = Fetcher.prefs(a).getString("parcels", "");
+		Fetcher.prefs(a).edit().putString("parcels", "").commit();
+		ProbeParcels.add(a);
+		int before = ParcelCopy.copies(a).size();
+		ParcelCopy.run(a);
+		check(ParcelCopy.copies(a).size() == before, "only trial parcels: no automatic copy");
+		ProbeParcels.remove(a);
+		Fetcher.prefs(a).edit().putString("parcels", keep).commit();
+		ProbeParcels.remove(a);
+		check(Parcels.real(a).size() == own, "back to the farmer's own parcels: " + Parcels.real(a).size());
+		// with own parcels as well: the copy is made, without the trial ones
+		for (File old : ParcelCopy.copies(a)) old.delete(); // none yet: the first copy is made at once
+		ProbeParcels.add(a);
+		ParcelCopy.run(a);
+		java.util.List<File> cs = ParcelCopy.copies(a);
+		check(cs.size() == 1, "own and trial parcels: an automatic copy is made");
+		java.io.FileInputStream in = new java.io.FileInputStream(cs.get(0));
+		byte[] b = new byte[(int) cs.get(0).length()];
+		in.read(b);
+		in.close();
+		check(Backup.fileParcels(new org.json.JSONObject(new String(b, "UTF-8"))).size() == own, "the file written holds only the own parcels");
+		ProbeParcels.remove(a);
+	}
+
 	/** Back from the farmer's page when it is the only activity: the main page opens. */
 	private void taskRoot() throws Exception {
 		org.robolectric.Shadows.shadowOf(a).clearNextStartedActivities();
@@ -967,7 +1007,7 @@ public class DragShotTest {
 					sh2.invoke(pl2);
 					layout();
 				}
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); probeCheck(); }
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); probeCheck(); autoCopy(); }
 				if (n == 7 && l) { dragCols(); edgeCols(); }
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
