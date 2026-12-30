@@ -610,7 +610,10 @@ final class UiKit {
 			help = new Runnable() {
 				public void run() {
 					List<Tour.Step> l = new java.util.ArrayList<Tour.Step>();
-					for (Tour.Step st : steps) if (st.mark == null || st.mark.length() == 0 || Tour.find(scrim, st.mark) != null) l.add(st);
+					for (Tour.Step st : steps) {
+						View z = st.mark == null || st.mark.length() == 0 ? null : Tour.find(scrim, st.mark);
+						if (st.mark == null || st.mark.length() == 0 || (z != null && z.isShown())) l.add(st);
+					}
 					if (l.isEmpty()) {
 						if (aboutText != null) SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
 						return;

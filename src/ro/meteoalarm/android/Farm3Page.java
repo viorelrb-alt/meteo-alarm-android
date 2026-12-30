@@ -915,6 +915,10 @@ final class Farm3Page {
 			}
 		}));
 		c.addView(w, k.lp(-1, -2, 10));
+		Tour.mark(w.getChildAt(0), "ex_pdf");
+		Tour.mark(w.getChildAt(1), "ex_csv");
+		Tour.mark(w.getChildAt(2), "ex_all");
+		sheet.tour(WinTours.export());
 		sheet.show(c);
 	}
 
@@ -943,6 +947,7 @@ final class Farm3Page {
 				}
 			}), k.lp(-1, -2, 4));
 		} else c.addView(k.text(cur[0].name, 15, k.dim, true));
+		if (c.getChildCount() >= 2) Tour.mark(c.getChildAt(1), "n3_parcel");
 		c.addView(k.text(Tr.t("What do you note?", "Ce notezi?"), 13, k.dim, false), k.lp(-1, -2, 12));
 		final Runnable[] runs = new Runnable[7];
 		String[][] opts = { { "spray", Tr.t("Sprayed", "Stropit") }, { "sprout", Tr.t("Sown", "Semănat") }, { "wheat", Tr.t("Harvested", "Recoltat") },
@@ -965,7 +970,8 @@ final class Farm3Page {
 				}
 			}));
 		}
-		c.addView(w, k.lp(-1, -2, 6));
+		c.addView(Tour.mark(w, "n3_kind"), k.lp(-1, -2, 6));
+		sheet.tour(WinTours.chooser());
 		sheet.show(c);
 	}
 
@@ -1047,6 +1053,7 @@ final class Farm3Page {
 					fill.run();
 				}
 			}), k.lp(-1, -2, 4));
+			Tour.mark(c.getChildAt(c.getChildCount() - 1), "sp_product");
 			LinearLayout box = k.cardBox();
 			final TextView doseLabel = k.text(Tr.t("Dose", "Doză"), 12, k.dim, false);
 			box.addView(doseLabel);
@@ -1055,7 +1062,7 @@ final class Farm3Page {
 			box.addView(doseRow, k.lp(-1, -2, 4));
 			box.addView(need, k.lp(-1, -2, 4));
 			box.addView(k.text(Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
-			c.addView(box, k.lp(-1, -2, 10));
+			c.addView(Tour.mark(box, "sp_dose"), k.lp(-1, -2, 10));
 			c.addView(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
 			fill.run();
 		}
@@ -1073,8 +1080,9 @@ final class Farm3Page {
 				};
 			}
 		}));
-		c.addView(more, k.lp(-2, -2, 10));
-		if (used.isEmpty()) sheet.show(c);
+		c.addView(Tour.mark(more, "sp_more"), k.lp(-2, -2, 10));
+sheet.tour(WinTours.spray());
+				if (used.isEmpty()) sheet.show(c);
 		else {
 			sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 				public void run() {
@@ -1125,7 +1133,7 @@ final class Farm3Page {
 		box.addView(k.text(cropName(s) + (s.variety.length() > 0 ? " · " + s.variety : ""), 17, k.ink, true));
 		double h = CropStore.hectares(p, st, sub);
 		box.addView(k.text(Tr.t("Area: %a · When: today", "Suprafață: %a · Când: azi").replace("%a", Double.isNaN(h) ? "–" : ha(h)), 13.5f, k.ink, false), k.lp(-1, -2, 6));
-		c.addView(box);
+		c.addView(Tour.mark(box, "sw_crop"));
 		// v3.030 (faza 3.a): what was sown, in more detail, only for who wants to write it
 		final String unit = Crops.densityUnit(s.crop);
 		final EditText dens = k.field(null, Tr.t("Density, %s", "Densitate, %s").replace("%s", Crops.densityUnitName(unit)), "", unit.equals("plants") ? "70000" : "500", true);
@@ -1147,8 +1155,8 @@ final class Farm3Page {
 		manure.addView((View) fertKg.getTag(), k.lp(-1, -2, 8));
 		rows.setVisibility(View.GONE);
 		manure.setVisibility(View.GONE);
-		c.addView(rows);
-		c.addView(manure);
+		c.addView(Tour.mark(rows, "sw_density"));
+		c.addView(Tour.mark(manure, "sw_fert"));
 		ViewGroup add = new UiKit.Wrap(act, k.px(8));
 		final View[] plus = new View[2];
 		plus[0] = word("plus", unit.length() > 0 ? Tr.t("Density and rows", "Densitate și rând") : Tr.t("Between rows", "Între rânduri"), false, new Runnable() {
@@ -1165,7 +1173,7 @@ final class Farm3Page {
 		});
 		add.addView(plus[0]);
 		add.addView(plus[1]);
-		c.addView(add, k.lp(-1, -2, 10));
+		c.addView(Tour.mark(add, "sw_more"), k.lp(-1, -2, 10));
 		LinearLayout more = word(null, Tr.t("Another crop or date", "Altă cultură sau dată") + "\u00a0›", false, new Runnable() {
 			public void run() {
 				closeSheet();
@@ -1177,7 +1185,7 @@ final class Farm3Page {
 		other.setSingleLine(false);
 		other.setMaxLines(2);
 		more.setPadding(k.px(14), k.px(6), k.px(16), k.px(6));
-		c.addView(more, k.lp(-2, -2, 10));
+		c.addView(Tour.mark(more, "sw_other"), k.lp(-2, -2, 10));
 		pin(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				java.util.Map<String, String> x = new java.util.LinkedHashMap<String, String>();
@@ -1191,7 +1199,8 @@ final class Farm3Page {
 				done(Tr.t("Sown: noted in the journal", "Semănat: notat în jurnal"), crops.quickSow(p, sub, x));
 			}
 		});
-		sheet.show(c);
+sheet.tour(WinTours.sow());
+				sheet.show(c);
 	}
 
 	/** The number written in E ("" none or not a number). */
@@ -1237,7 +1246,7 @@ final class Farm3Page {
 				count.setVisibility(i == 3 ? View.VISIBLE : View.GONE);
 			}
 		}), k.lp(-1, -2, 4));
-		c.addView(g);
+		c.addView(Tour.mark(g, "ob_what"));
 		final EditText name = k.field(null, Tr.t("Which one (optional)", "Care anume (opțional)"), "", "", false);
 		name.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		some.addView((View) name.getTag(), k.lp(-1, -2, 8));
@@ -1249,7 +1258,7 @@ final class Farm3Page {
 				if (i >= 0) amount[0] = i;
 			}
 		}), k.lp(-1, -2, 4));
-		c.addView(some);
+		c.addView(Tour.mark(some, "ob_how"));
 		count.addView(k.text(Tr.t("When did you count?", "Când ai numărat?"), 13, k.dim, false), k.lp(-1, -2, 12));
 		String[] times = { Crops.countName("emerge"), Crops.countName("winter") };
 		count.addView(k.chipsWrap(times, new boolean[] { true, false }, false, new UiKit.Pick() {
@@ -1260,10 +1269,11 @@ final class Farm3Page {
 		final EditText plants = k.field(null, Tr.t("Plants per m²", "Plante pe m²"), "", "", true);
 		count.addView((View) plants.getTag(), k.lp(-1, -2, 8));
 		count.setVisibility(View.GONE);
-		c.addView(count);
+		c.addView(Tour.mark(count, "ob_count"));
 		final String[] date = { Crops.today() };
-		c.addView(crops.dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 10));
+		c.addView(Tour.mark(crops.dateBox(date, Tr.t("Date", "Data")), "date"), k.lp(-1, -2, 10));
 		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false);
+		Tour.mark((View) note.getTag(), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		pin(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
@@ -1289,6 +1299,7 @@ final class Farm3Page {
 				});
 			}
 		});
+		sheet.tour(WinTours.observe());
 		sheet.show(c);
 	}
 

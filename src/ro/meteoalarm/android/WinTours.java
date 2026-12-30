@@ -134,4 +134,50 @@ final class WinTours {
 		add(l, Tr.t("Days", "Zilele"), Tr.t("The length of each season, from sowing to harvest.", "Durata fiecărui sezon, de la semănat la recoltare."), "cmp-days");
 		return l;
 	}
+
+	static List<Tour.Step> export() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, "PDF", Tr.t("The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.", "Rezumatul, următoarele 72 de ore și zilele, în Descărcări. PDF-ul are și registrul de tratamente."), "ex_pdf");
+		add(l, "Excel (CSV)", Tr.t("The same data as a table you can open in Excel.", "Aceleași date ca tabel, pe care îl deschizi în Excel."), "ex_csv");
+		add(l, Tr.t("Everything (ZIP)", "Tot (ZIP)"), Tr.t("All the data of the parcel in one archive, as tables for Excel.", "Toate datele parcelei într-o arhivă, ca tabele pentru Excel."), "ex_all");
+		return l;
+	}
+
+	static List<Tour.Step> chooser() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The parcel", "Parcela"), Tr.t("Pick the parcel you are writing about.", "Alegi parcela pentru care scrii."), "n3_parcel");
+		add(l, Tr.t("What you note", "Ce notezi"), Tr.t("Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.", "Șapte feluri: stropit, semănat, recoltat, irigare, măsurătoare, observație, notă. O atingere deschide formularul potrivit."), "n3_kind");
+		return l;
+	}
+
+	static List<Tour.Step> spray() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The product", "Produsul"), Tr.t("Pick one of the products you used before. The first one is written in the full form.", "Alegi unul din produsele folosite înainte. Primul îl scrii în formularul complet."), "sp_product");
+		add(l, Tr.t("The dose", "Doza"), Tr.t("It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.", "Este obligatorie ca să salvezi: scrie cantitatea și unitatea. „Ca data trecută” o completează. Se stropește acum, pe toată parcela."), "sp_dose");
+		add(l, Tr.t("Another product", "Alt produs"), Tr.t("Opens the full form: product, active substance, type, date and the pre-harvest interval.", "Deschide formularul complet: produs, substanță activă, tip, dată și timp de pauză."), "sp_more");
+		save(l, "You see “Sprayed: noted in the journal” and can undo it at once.", "Vezi „Stropit: notat în jurnal” și poți anula imediat.");
+		return l;
+	}
+
+	static List<Tour.Step> sow() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The crop", "Cultura"), Tr.t("What you sow, the area and the day (today) are already filled in.", "Ce semeni, suprafața și ziua (azi) sunt deja puse."), "sw_crop");
+		add(l, Tr.t("Add details", "Detalii în plus"), Tr.t("Density and rows, and the fertiliser, only if you want to write them.", "Densitatea și rândurile, și îngrășământul, doar dacă vrei să le scrii."), "sw_more");
+		add(l, Tr.t("Density and row", "Densitate și rând"), Tr.t("The density and the distance between rows, in cm.", "Densitatea și distanța între rânduri, în cm."), "sw_density");
+		add(l, Tr.t("Fertiliser", "Îngrășământ"), Tr.t("What you put and how many kg per hectare.", "Ce ai pus și câte kg pe hectar."), "sw_fert");
+		add(l, Tr.t("Another crop or date", "Altă cultură sau dată"), Tr.t("Opens the full form if it is another crop or another day.", "Deschide formularul complet dacă e altă cultură sau altă zi."), "sw_other");
+		save(l, "The sowing goes into the journal.", "Semănatul intră în jurnal.");
+		return l;
+	}
+
+	static List<Tour.Step> observe() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("What you saw", "Ce ai văzut"), Tr.t("Weeds, diseases, pests or plants per m².", "Buruieni, boli, dăunători sau plante pe m²."), "ob_what");
+		add(l, Tr.t("Which one and how much", "Care și cât de mult"), Tr.t("The name, if you know it, and a level: little, some or much.", "Numele, dacă îl știi, și o treaptă: puțin, mediu sau mult."), "ob_how");
+		add(l, Tr.t("Counting plants", "Numărarea plantelor"), Tr.t("When you counted, and the number of plants per m² (required).", "Când ai numărat și câte plante pe m² (obligatoriu)."), "ob_count");
+		add(l, Tr.t("Date", "Data"), Tr.t("The day you saw it.", "Ziua în care ai văzut."), "date");
+		add(l, Tr.t("Note (optional)", "Nota (poți sări)"), Tr.t("A few words, if you want.", "Câteva cuvinte, dacă vrei."), "note");
+		save(l, "The observation goes into the journal.", "Observația intră în jurnal.");
+		return l;
+	}
 }

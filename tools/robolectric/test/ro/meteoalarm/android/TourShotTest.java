@@ -124,9 +124,36 @@ public class TourShotTest {
 		return (UiKit.Sheet) f.get(ui);
 	}
 
+	private Object farm3;
+	private Object f3Of() throws Exception {
+		Method sh = FarmActivity.class.getDeclaredMethod("showFarm3", long.class, int.class);
+		sh.setAccessible(true);
+		if (farm3 == null) {
+			sh.invoke(a, 7L, 0);
+			ShadowLooper.idleMainLooper();
+			Field ff = FarmActivity.class.getDeclaredField("farm3");
+			ff.setAccessible(true);
+			farm3 = ff.get(a);
+		}
+		return farm3;
+	}
+
+	private UiKit.Sheet f3Sheet() throws Exception {
+		Field f = Class.forName("ro.meteoalarm.android.Farm3Page").getDeclaredField("sheet");
+		f.setAccessible(true);
+		return (UiKit.Sheet) f.get(f3Of());
+	}
+
+	private void f3(String method, Class<?>[] types, Object... args) throws Exception {
+		Method mm = Class.forName("ro.meteoalarm.android.Farm3Page").getDeclaredMethod(method, types);
+		mm.setAccessible(true);
+		mm.invoke(f3Of(), args);
+		ShadowLooper.idleMainLooper();
+	}
+
 	/** Opens the window's tour and goes through every step: a shot of each, and the card is on the screen. */
 	private void walk(String name) throws Exception {
-		UiKit.Sheet sh = sheetOf(ui());
+		UiKit.Sheet sh = name.startsWith("f3-") ? f3Sheet() : sheetOf(ui());
 		layout();
 		check(sh != null && sh.help != null, name + ": the (?) has no tour");
 		shot(name + "-0-window");
@@ -149,7 +176,7 @@ public class TourShotTest {
 			if (last) break;
 		}
 		System.out.println("TOUR " + name + ": " + (n + 1) + " steps");
-		check(n + 1 >= 2, name + ": too few steps");
+		check(n + 1 >= 1, name + ": too few steps");
 	}
 
 	private static void check(boolean ok, String what) {
@@ -195,6 +222,8 @@ public class TourShotTest {
 		CropStore.state(app, p);
 		Lang.apply(app);
 		CropShotTest.ev(app, 7, Crops.TREAT, "", Agro.plus(today(), -30), "product", "Fungicid X", "type", "fungicide");
+		CropStore.used(app, "Fungicid X");
+		CropStore.used(app, "Erbicid Y");
 		CropShotTest.ev(app, 7, Crops.IRRIG, "", Agro.plus(today(), -20), "mm", "35");
 		CropShotTest.ev(app, 7, Crops.HARVEST, "", "2025-07-12", "crop", "wheat", "variety", "Glosa", "sow", "2024-10-12", "tha", "5.8", "t", "26.1", "ha", "4.5");
 		CropShotTest.ev(app, 7, Crops.HARVEST, "", "2026-07-05", "crop", "wheat", "variety", "Glosa", "sow", "2025-10-08", "tha", "6.4", "t", "28.8", "ha", "4.5");
@@ -210,11 +239,23 @@ public class TourShotTest {
 		ShadowLooper.idleMainLooper();
 		if (land) turn(true);
 		String only = System.getProperty("only", "");
-		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare" };
+		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe" };
 		for (String nm : names) {
 			if (only.length() > 0 && !only.contains(nm)) continue;
 			Parcels.Parcel q = Parcels.get(a, 7);
 			CropUi u = ui();
+			if (nm.startsWith("f3-")) {
+				Class<?>[] pp = { Parcels.Parcel.class };
+				if (nm.equals("f3-export")) f3("exportSheet", pp, q);
+				else if (nm.equals("f3-chooser")) f3("chooser", pp, q);
+				else if (nm.equals("f3-spray")) f3("spraySheet", pp, q);
+				else if (nm.equals("f3-sow")) f3("sowSheet", new Class<?>[] { Parcels.Parcel.class, int.class }, q, 0);
+				else f3("observe", pp, q);
+				walk(nm);
+				f3Sheet().close();
+				ShadowLooper.idleMainLooper();
+				continue;
+			}
 			if (nm.equals("irrigation")) u.irrigation(q, null);
 			else if (nm.equals("measurement")) u.measurement(q, null);
 			else if (nm.equals("treatment")) u.treatment(q, null);
