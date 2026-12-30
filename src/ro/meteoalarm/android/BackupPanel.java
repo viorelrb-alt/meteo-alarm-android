@@ -254,6 +254,7 @@ final class BackupPanel {
 		}
 		if (sel != null) {
 			ScrollView sv = new ScrollView(ctx);
+			sv.setScrollBarStyle(View.SCROLLBARS_OUTSIDE_INSET); // Viorel 30.12: the bar beside the rows, not over the switches
 			rows = new LinearLayout(ctx);
 			rows.setOrientation(LinearLayout.VERTICAL);
 			rows.setBackground(Glass.cardBg(dark, 18 * dp, dp));
@@ -271,6 +272,7 @@ final class BackupPanel {
 		}
 		LinearLayout bs = new LinearLayout(ctx);
 		bs.setPadding(side ? px(14) : 0, side || full ? 0 : px(14), 0, 0);
+		if (!side && !full) bs.setGravity(Gravity.CENTER_HORIZONTAL);
 		if (side) {
 			bs.setOrientation(LinearLayout.VERTICAL);
 			bs.setGravity(Gravity.CENTER);
@@ -284,7 +286,7 @@ final class BackupPanel {
 			b.setTextSize(17);
 			b.setText(i == 0 ? b1 : b2);
 			b.setGravity(Gravity.CENTER);
-			b.setPadding(px(side ? 26 : 8), 0, px(side ? 26 : 8), 0);
+			b.setPadding(px(26), 0, px(26), 0);
 			b.setBackground(Glass.pill(i == 0 ? Theme.pastel(dark) : Glass.disc(dark), i == 0 ? 0 : Glass.edge(dark), 24 * dp, dp));
 			b.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
@@ -292,9 +294,8 @@ final class BackupPanel {
 					done.run(sel, k);
 				}
 			});
-			if (full && !side) b.setPadding(px(22), 0, px(22), 0);
-			LinearLayout.LayoutParams bl = side || full ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48))
-					: new LinearLayout.LayoutParams(0, px(48), 1);
+			if (full && !side) b.setPadding(px(26), 0, px(26), 0);
+			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)); // Viorel 30.12: only as wide as the words
 			if (i > 0) {
 				if (side) bl.topMargin = px(12);
 				else bl.leftMargin = px(12);
@@ -512,6 +513,7 @@ final class BackupPanel {
 		};
 		sv.setVerticalScrollBarEnabled(true);
 		sv.setScrollbarFadingEnabled(false);
+		sv.setScrollBarStyle(View.SCROLLBARS_OUTSIDE_INSET); // Viorel 30.12: the bar beside the rows
 		sv.addView(items);
 		box.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, names.length > 5 ? px(5 * 46) : ViewGroup.LayoutParams.WRAP_CONTENT));
 		LinearLayout wrap = new LinearLayout(ctx);
@@ -619,20 +621,25 @@ final class BackupPanel {
 	 */
 	void imports(org.json.JSONObject o, String line, Done done) {
 		final Backup.Sel sel = new Backup.Sel();
-		frame(Tr.t("Import", "Import"), line, Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește"), done, sel,
-				Tr.t("Add keeps what you have; Replace makes it as in the file, only for the rows switched on.",
-						"Adaugă păstrează ce ai pe telefon; Înlocuiește face totul ca în fișier, doar pentru rândurile pornite."), false);
 		int[] n = Backup.what(ctx, o);
+		boolean any = false;
+		for (int k : Backup.ORDER) if (k != Backup.LOG && n[k] > 0) any = true;
+		// Viorel 30.12: with nothing to import, Add and Replace have nothing to do: only the words and the ✕
+		frame(Tr.t("Import", "Import"), line, any ? Tr.t("Add", "Adaugă") : null, any ? Tr.t("Replace", "Înlocuiește") : null, done, sel,
+				any ? Tr.t("Add keeps what you have; Replace makes it as in the file, only for the rows switched on.",
+						"Adaugă păstrează ce ai pe telefon; Înlocuiește face totul ca în fișier, doar pentru rândurile pornite.") : null, false);
 		String[] ti = titles(), su = subs();
 		String in = Tr.t("in the file: ", "în fișier: ");
+		int shown = 0;
 		for (int k : Backup.ORDER) {
 			if (k == Backup.LOG) continue;
 			boolean has = n[k] > 0;
 			sel.on[k] = has;
+			if (!has) continue; // Viorel 30.12: what the file does not hold is not drawn
+			shown++;
 			String sub;
 			View list = null;
-			if (!has) sub = Tr.t("not in the file", "nu e în fișier");
-			else if (k == Backup.TOWNS) {
+			if (k == Backup.TOWNS) {
 				final java.util.List<String> tl = new java.util.ArrayList<String>();
 				java.util.List<String[]> td = new java.util.ArrayList<String[]>();
 				String[] keys = { "myCities", "favs", "favsUS" };
@@ -683,6 +690,12 @@ final class BackupPanel {
 			else if (k == Backup.LOOK || k == Backup.ALERT || k == Backup.MAPS) sub = in + n[k] + " " + Tr.t("settings", "setări");
 			else sub = in + n[k];
 			row(ti[k], sub, sel.on, k, has, null);
+		}
+		if (shown == 0) {
+			TextView none = text(15, false, ink());
+			none.setText(Tr.t("Nothing to import in this file", "Nu e nimic de importat în acest fișier"));
+			none.setPadding(px(14), px(14), px(14), px(14));
+			rows.addView(none);
 		}
 		show();
 	}
@@ -856,8 +869,8 @@ final class BackupPanel {
 						btns.addView(who, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 					}
 					View bt = buttons.get(i);
-					bt.setPadding(px(land ? 26 : 12), 0, px(land ? 26 : 12), 0);
-					LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(land ? ViewGroup.LayoutParams.WRAP_CONTENT : ViewGroup.LayoutParams.MATCH_PARENT, px(50));
+					bt.setPadding(px(26), 0, px(26), 0);
+					LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(50)); // Viorel 30.12: only as wide as the words
 					bl.topMargin = land ? (i == 0 ? 0 : px(10)) : px(!land && i == 1 ? 6 : 10);
 					btns.addView(bt, bl);
 				}

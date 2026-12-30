@@ -43,6 +43,12 @@ final class Backup {
 		/** The town lines and parcel ids left out (all others go in). */
 		final java.util.Set<String> offTowns = new java.util.HashSet<String>();
 		final java.util.Set<Long> offParcels = new java.util.HashSet<Long>();
+		/** The automatic copies leave the trial parcels (PROBĂ) out; a copy made by hand keeps them (Viorel 30.12). */
+		boolean noProbe;
+
+		boolean leaves(long id) {
+			return offParcels.contains(id) || noProbe && ProbeParcels.is(id);
+		}
 
 		/** The last choice of this phone (everything on but the bin, the quakes and the log the first time). */
 		static Sel load(Context ctx) {
@@ -136,7 +142,7 @@ final class Backup {
 		if (sel.on[PARCELS]) {
 			StringBuilder b = new StringBuilder();
 			for (Parcels.Parcel x : Parcels.real(ctx)) {
-				if (sel.offParcels.contains(x.id)) continue;
+				if (sel.leaves(x.id)) continue;
 				b.append((sel.on[CROPS] ? x : bare(x)).line()).append('\n');
 				ids.add(x.id);
 			}
@@ -146,12 +152,12 @@ final class Backup {
 		if (sel.on[CROPS]) {
 			JSONObject cr = new JSONObject();
 			for (Parcels.Parcel x : Parcels.real(ctx))
-				if (!sel.offParcels.contains(x.id) && hasCrop(x)) cr.put(String.valueOf(x.id), x.crop + "\t" + x.ctype + "\t" + x.sow);
+				if (!sel.leaves(x.id) && hasCrop(x)) cr.put(String.valueOf(x.id), x.crop + "\t" + x.ctype + "\t" + x.sow);
 			o.put("crops", cr);
 			// v2.280 (Viorel 01.12): each parcel's crops and history (its subparcels, its log of facts, its daily weather).
 			JSONObject cf = new JSONObject();
 			for (Parcels.Parcel x : Parcels.real(ctx)) {
-				if (sel.offParcels.contains(x.id)) continue;
+				if (sel.leaves(x.id)) continue;
 				JSONObject one = new JSONObject();
 				String[] fs = CropStore.files(x.id), keys = { "state", "log", "days", "bin" };
 				for (int k = 0; k < fs.length; k++) {

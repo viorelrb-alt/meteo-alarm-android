@@ -88,6 +88,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 
 	@Override
 	protected void onCreate(Bundle b) {
+		MainActivity.subs++;
 		Demo3.on(this); // v3.030: the trial day holds from the first screen
 		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
@@ -317,9 +318,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 						"Butonul hartă de pe pagina Parcele: harta cu casetele parcelelor (în portret un rând jos, în peisaj o coloană la dreapta). Rămân doar în acest telefon."), "map"));
 				l.add(step(Tr.t("Bin", "Coș de gunoi"), Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."), "bin"));
 				l.add(step(Tr.t("Edit", "Editează"), Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.",
-						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos."), "move"));
-				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.",
-						"⇄: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
+						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos.") + " " + Tr.t("Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.", "Cât ții degetul jos, caseta trece peste oricâte locuri vrei; se salvează când ridici degetul, iar „Înapoi” o pune la loc."), "move"));
+				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("📲: a backup copy of the parcels, by hand or by itself, and Export / Import.",
+						"📲: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
 			}
 		} else if (screen.equals("pedit")) {
 			l.add(step(Tr.t("Name", "Nume"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.", "Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name"));
@@ -434,6 +435,23 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		screen = "demo";
 		Log.i(this, "TUTORIAL", "tutorialul complet (simulare)");
 		startDemo();
+	}
+
+	private boolean leaving;
+
+	/** v3.030.04 (Viorel 30.12): when the farmer's page is the only one left (the app's main page closed itself
+	 *  while the screen was off), "Back" opens the main page instead of dropping out of the app. */
+	@Override
+	public void finish() {
+		if (!leaving && isTaskRoot()) {
+			leaving = true;
+			try {
+				startActivity(new android.content.Intent(this, MainActivity.class).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK));
+			} catch (RuntimeException e) {
+				Log3.i(this, "FERMIER", "pagina principală nu s-a deschis: " + e);
+			}
+		}
+		super.finish();
 	}
 
 	@Override
@@ -676,6 +694,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 
 	@Override
 	protected void onDestroy() {
+		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
 		stopLoc();
 		if (farmTools != null) farmTools.stop();
 		super.onDestroy();
@@ -5663,8 +5682,8 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				out.close();
 				saved(u);
 			} else {
-				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mime)
-						.putExtra(Intent.EXTRA_TITLE, pdfName);
+				Intent i = SavePlace.at(this, "doc", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mime)
+						.putExtra(Intent.EXTRA_TITLE, pdfName));
 				startActivityForResult(i, SAVE_PDF);
 			}
 		}
@@ -5678,6 +5697,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			OutputStream out = getContentResolver().openOutputStream(data.getData());
 			out.write(pdfBytes);
 			out.close();
+			SavePlace.keep(this, "doc", data.getData());
 			saved(data.getData());
 		} catch (Exception e) {
 			Log.e(this, "FERMIER", "PDF", e);

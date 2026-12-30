@@ -1,4 +1,4 @@
-Versión actual: v.3.030.03 · 30.12.2026
+Versión actual: v.3.030.04 · 30.12.2026
 » En resumen, lo que trae esta versión:
 »+ 3.030 @f3 Un diario más completo|Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Anota fumigación, siembra y cosecha con pocos toques.
@@ -8,6 +8,7 @@ Versión actual: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Relieve de la parcela|Ves dónde puede acumularse el agua y cuánta pendiente hay.
 »+ 3.027 @flag Icono para una localidad|Distingues de un vistazo tu casa, trabajo o cabaña.
 »+ 3.029 @info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».
+»* 3.030.04 Correcciones y funcionamiento más estable
 »* 3.030.03 Correcciones y funcionamiento más estable
 »* 3.030.02 Mejoras de la interfaz
 »* 3.030.01 Correcciones y funcionamiento más estable

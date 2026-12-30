@@ -149,6 +149,15 @@ final class UiKit {
 	}
 
 	/** A big button: FILLED in the theme's accent, or framed. */
+	/** FRONT (maybe translucent) over BACK, as one opaque colour. */
+	static int solid(int front, int back) {
+		int a = front >>> 24;
+		int r = ((front >> 16 & 255) * a + (back >> 16 & 255) * (255 - a)) / 255;
+		int g = ((front >> 8 & 255) * a + (back >> 8 & 255) * (255 - a)) / 255;
+		int b = ((front & 255) * a + (back & 255) * (255 - a)) / 255;
+		return 0xFF000000 | r << 16 | g << 8 | b;
+	}
+
 	TextView button(String t, boolean filled) {
 		TextView v = text(t, 16, filled ? onAcc : ink, true);
 		v.setGravity(Gravity.CENTER);
@@ -385,8 +394,10 @@ final class UiKit {
 			for (int dy = 0; dy < 3; dy++) for (int dx = 0; dx < 2; dx++) h.addCircle(14 + dx * 6, 6 + dy * 6, 0.9f, Path.Direction.CW);
 			break;
 		case "transfer":
-			h.moveTo(8, 4); h.lineTo(8, 18); h.moveTo(4.5f, 14.5f); h.lineTo(8, 18); h.lineTo(11.5f, 14.5f);
-			h.moveTo(16, 20); h.lineTo(16, 6); h.moveTo(12.5f, 9.5f); h.lineTo(16, 6); h.lineTo(19.5f, 9.5f);
+			h.addRoundRect(new RectF(2, 2, 13, 22), 2.5f, 2.5f, Path.Direction.CW);
+			h.moveTo(6.5f, 18.5f); h.lineTo(8.5f, 18.5f);
+			h.moveTo(16, 9); h.lineTo(22, 9); h.moveTo(20, 7); h.lineTo(22, 9); h.lineTo(20, 11);
+			h.moveTo(22, 15); h.lineTo(16, 15); h.moveTo(18, 13); h.lineTo(16, 15); h.lineTo(18, 17);
 			break;
 		case "pencil":
 			h.moveTo(4, 20); h.lineTo(5, 15.5f); h.lineTo(16, 4.5f); h.lineTo(19.5f, 8); h.lineTo(8.5f, 19); h.close();
@@ -510,12 +521,7 @@ final class UiKit {
 			body.setPadding(px(18), px(10), px(18), px(18));
 			body.setClickable(true);
 			scrim.setTag(this);
-			View grip = new View(a);
-			grip.setBackground(round(edge, px(3), 0));
-			LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(px(40), px(5));
-			gl.gravity = Gravity.CENTER_HORIZONTAL;
-			gl.bottomMargin = px(8);
-			body.addView(grip, gl);
+			// v3.030.04 (Viorel 30.12): no grip line: the window has its \u2715
 			LinearLayout top = row();
 			if (icon != null) {
 				IconView iv = new IconView(icon, accent);
@@ -591,7 +597,6 @@ final class UiKit {
 
 		/** v3.030.02: the title row on top, the content scrolling under it, the (?) floating over its bottom right. */
 		private View whole(ScrollView sv) {
-			body.removeViewAt(0); // the grip line
 			body.removeView(head);
 			if (question != null) head.removeView(question);
 			body.setBackground(null);
@@ -732,7 +737,6 @@ final class UiKit {
 				return new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 			}
 			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
-			((LinearLayout.LayoutParams) body.getChildAt(0).getLayoutParams()).bottomMargin = px(low ? 2 : 8);
 			((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 4 : 10);
 			arrange();
 			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
@@ -834,6 +838,8 @@ final class UiKit {
 					close();
 				}
 			});
+			// Viorel 30.12: matte also over a list: the Cancel pill is one solid colour (the veil laid on the page's)
+			cancel.setBackground(round(UiKit.solid(Glass.disc(dark), page), px(25), edge));
 			save = button(saveLabel, true);
 			save.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {

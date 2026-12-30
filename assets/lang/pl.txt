@@ -2090,7 +2090,7 @@ Parcels page	Strona Działki
 The map shows all the parcels (see Parcels below).	Mapa pokazuje wszystkie działki (zob. Działki niżej).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Kosz przechowuje usunięte działki 15 dni; czerwona kropka je liczy.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Znak przesuwania lub długie naciśnięcie karty otwiera edycję: zaznacz działki, przeciągnij kartę w górę lub w dół, Edytuj i Usuń na dole.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksport / Import: przenosi miejscowości, działki z historią upraw i ustawienia na inny telefon przez plik.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksport / Import: przenosi miejscowości, działki z historią upraw i ustawienia na inny telefon przez plik.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Dotknięcie karty otwiera stronę działki; „Zebrane? ›” pyta o zbiór.
 Parcel page: crops	Strona działki: uprawy
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	OBECNA UPRAWA: karta dla każdej podziałki z fazą, paskiem sezonu i szacowanym zbiorem.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Przycisk mapy na stronie Działki: mapa z kartami działek (pionowo rząd na dole, poziomo kolumna po prawej). Przechowywane tylko na tym telefonie.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Pasek na dole okna: Widżety, Uprawnienia, Dziennik, Aktualizacja, Udostępnij, Pomoc, O aplikacji. Pociągnięty w górę pokazuje nazwy pod ikonami.
 Location, Notifications and Run in the background on one page, each with Allow.	Lokalizacja, Powiadomienia i Działanie w tle na jednej stronie, każde z Zezwól.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Na stronie Działki przycisk ⇄ u góry: przenosi twoje miejscowości, ulubione, działki (z historią upraw) i ustawienia na inne urządzenie przez plik.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Możesz wyeksportować ustawienia aplikacji (miejscowości, ulubione, działki i preferencje, wszystko, co skonfigurowałeś na jednym urządzeniu) i łatwo zaimportować je na drugie urządzenie z Androidem lub przy zmianie telefonu: ⚙︎ › Działki › ⇄ Eksport / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Na stronie Działki przycisk 📲 u góry: przenosi twoje miejscowości, ulubione, działki (z historią upraw) i ustawienia na inne urządzenie przez plik.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Możesz wyeksportować ustawienia aplikacji (miejscowości, ulubione, działki i preferencje, wszystko, co skonfigurowałeś na jednym urządzeniu) i łatwo zaimportować je na drugie urządzenie z Androidem lub przy zmianie telefonu: ⚙︎ › Działki › 📲 Eksport / Import.
 Area from the corners	Powierzchnia z naroży
 Declared area	Zadekl. powierzchnia
 ha, optional	ha, opcjonalnie
@@ -2724,17 +2724,17 @@ Days	Dni
 Google Drive is not on this phone	Na tym telefonie nie ma Dysku Google
 The copy is saved	Kopia zapisana
 Backup copy	Kopia zapasowa
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: kopia zapasowa działek, ręczna lub automatyczna, oraz Eksport / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: kopia zapasowa działek, ręczna lub automatyczna, oraz Eksport / Import.
 Backup late	Kopia spóźniona
 Back up your parcels	Zabezpiecz działki
 Data not saved. Tap to export	Dane niezapisane. Dotknij
 Tap to export	Dotknij, aby wyeksportować
 Update available: 	Dostępna aktualizacja: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Kopia zapasowa: działek i ich historii, ręczna lub automatyczna (co 14 dni, co miesiąc, co 2 miesiące), oraz ponowny import. W tym samym oknie Eksport / Import przenosi też miejscowości i ustawienia.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Kopia zapasowa: działek i ich historii, ręczna lub automatyczna (co 14 dni, co miesiąc, co 2 miesiące), oraz ponowny import. W tym samym oknie Eksport / Import przenosi też miejscowości i ustawienia.
 Active substance (optional) goes into the treatment register of the PDF.	Substancja czynna (opcjonalnie) trafia do rejestru zabiegów w PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	W historii Sezony pokazują każde zbiory z deszczem, stopniodniami, nawadnianiem i zabiegami oraz porównują dwa.
 Backup copy, Export / Import	Kopia zapasowa, Eksport / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stronie Działki, ⇄ u góry. Kopia zapasowa: Zapisz, Eksportuj na Dysk Google lub Wyślij; automatycznie co 14 dni, co miesiąc lub co 2 miesiące przechowywane przez aplikację (4 ostatnie; znikają po jej usunięciu). „Importuj z kopii” je pokazuje. Gdy dane się zmieniły i nie zostały wyeksportowane, przypomina o tym powiadomienie i ramka na górze ⚙︎ (pomarańczowa, potem czerwona). Eksport / Import przenosi też miejscowości i ustawienia.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stronie Działki, 📲 u góry. Kopia zapasowa: Zapisz, Eksportuj na Dysk Google lub Wyślij; automatycznie co 14 dni, co miesiąc lub co 2 miesiące przechowywane przez aplikację (4 ostatnie; znikają po jej usunięciu). „Importuj z kopii” je pokazuje. Gdy dane się zmieniły i nie zostały wyeksportowane, przypomina o tym powiadomienie i ramka na górze ⚙︎ (pomarańczowa, potem czerwona). Eksport / Import przenosi też miejscowości i ustawienia.
 The automatic backup copy failed ›	Automatyczna kopia się nie udała ›
 Spray at any hour of the next 24 h	Pryskaj o dowolnej godzinie w ciągu 24 h
 Spray with care at any hour of the next 24 h	Pryskaj ostrożnie o dowolnej godzinie w ciągu 24 h
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopia z Dysku Google: w otwartym oknie dotknij ☰ i wybierz Dysk.
 Restore from a copy	Przywróć z kopii
 Towns and settings too: Export / Import ›	Także miejscowości i ustawienia: Eksport / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Możesz wyeksportować ustawienia aplikacji (miejscowości, ulubione, działki i preferencje, wszystko, co skonfigurowałeś na jednym urządzeniu) i łatwo zaimportować je na drugie urządzenie z Androidem lub przy zmianie telefonu: ⚙︎ › Działki › ⇄ › Eksport / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Możesz wyeksportować ustawienia aplikacji (miejscowości, ulubione, działki i preferencje, wszystko, co skonfigurowałeś na jednym urządzeniu) i łatwo zaimportować je na drugie urządzenie z Androidem lub przy zmianie telefonu: ⚙︎ › Działki › 📲 › Eksport / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Aplikacja sama przechowuje 4 ostatnie kopie automatyczne. Znikają po jej usunięciu: co jakiś czas wyeksportuj kopię.
 Automatic copies	Kopie automatyczne
 From elsewhere	Z innego miejsca
@@ -3401,3 +3401,21 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Legenda objaśnia kolory i znaki na obrazie.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Różnica wysokości, nachylenie i strona, w którą opada teren. To szacunki z rzeźby terenu.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Gdzie może zbierać się woda. Czy tam stoi, podajesz w „Dane działki”.
+Dose (required)	Dawka (wymagana)
+Write the dose and its unit, to be able to save.	Wpisz dawkę i jednostkę, aby móc zapisać.
+Write the dose	Wpisz dawkę
+Your copies	Twoje kopie
+saved 	zapisana 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Inny plik: okno otwiera się tam, gdzie zapisano ostatnią kopię. Kopia z Google Drive: w otwartym oknie dotknij menu i wybierz Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Otwiera się aplikacja Google Drive: wybierz lub utwórz folder, potem Zapisz.
+Trial parcels	Działki testowe
+On · 3 parcels named PROBĂ, 3 seasons of history	Włączone · 3 działki o nazwie PROBĂ, 3 sezony historii
+Off · adds 3 parcels with a history of several years	Wyłączone · dodaje 3 działki z kilkuletnią historią
+Google Drive is not on this phone: choose where to send it	Google Drive nie ma na tym telefonie: wybierz, dokąd wysłać
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	„Eksportuj do Google Drive” od razu otwiera aplikację Drive. „Importuj z kopii” pokazuje też zapisane przez Ciebie kopie, a „Wybierz plik” otwiera się tam, gdzie zapisano ostatnią kopię.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Poniżej „Działki testowe” dodają 3 działki o nazwie PROBĂ z kilkuletnią historią, by wypróbować Porównaj sezony; usuwają tylko je.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Poniżej „Działki testowe” dodają 3 działki z kilkuletnią historią.
+Nothing to import in this file	W tym pliku nie ma nic do zaimportowania
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dopóki trzymasz palec, karta przechodzi przez tyle miejsc, ile chcesz; zapisuje się po uniesieniu palca, a „Wstecz” stawia ją z powrotem.
+Save opens where you saved last time.	Zapisz otwiera się tam, gdzie ostatnio zapisano.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Działki próbne (PROBĂ) nie trafiają do kopii automatycznych; kopia wykonana przez ciebie je zachowuje.

@@ -1,4 +1,4 @@
-Trenutna različica: v.3.030.03 · 30.12.2026
+Trenutna različica: v.3.030.04 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
 »+ 3.030 @f3 Popolnejši dnevnik|Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
 »+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
@@ -8,6 +8,7 @@ Trenutna različica: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Relief parcele|Vidite, kje se lahko nabira voda in kakšen je naklon.
 »+ 3.027 @flag Ikona za kraj|Dom, službo ali vikend prepoznate na prvi pogled.
 »+ 3.029 @info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+»* 3.030.04 Popravki in stabilnejše delovanje
 »* 3.030.03 Popravki in stabilnejše delovanje
 »* 3.030.02 Izboljšave vmesnika
 »* 3.030.01 Popravki in stabilnejše delovanje

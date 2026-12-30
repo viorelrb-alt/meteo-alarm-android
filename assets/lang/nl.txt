@@ -2090,7 +2090,7 @@ Parcels page	Pagina Percelen
 The map shows all the parcels (see Parcels below).	De kaart toont alle percelen (zie Percelen hieronder).
 The bin keeps deleted parcels 15 days; its red dot counts them.	De prullenbak bewaart verwijderde percelen 15 dagen; de rode stip telt ze.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Het verplaatsteken, of lang drukken op een kaart, opent het bewerken: percelen aanvinken, een kaart omhoog of omlaag slepen, Bewerken en Verwijderen onderaan.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Export / Import: zet plaatsen, percelen met hun gewasgeschiedenis en instellingen via een bestand over naar een andere telefoon.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: zet plaatsen, percelen met hun gewasgeschiedenis en instellingen via een bestand over naar een andere telefoon.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Een tik op een kaart opent de pagina van het perceel; „Geoogst? ›” vraagt naar de oogst.
 Parcel page: crops	Perceelpagina: gewassen
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	HUIDIG GEWAS: een kaart per deelperceel met stadium, seizoensbalk en geschatte oogst.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	De kaartknop op de pagina Percelen: de kaart met de kaarten van de percelen (staand een rij onderaan, liggend een kolom rechts). Alleen op deze telefoon bewaard.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	De balk onderaan het venster: Widgets, Machtigingen, Logboek, Update, Delen, Help, Over. Omhoog getrokken toont hij de namen onder de iconen.
 Location, Notifications and Run in the background on one page, each with Allow.	Locatie, Meldingen en Op de achtergrond uitvoeren op één pagina, elk met Toestaan.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Op de pagina Percelen, de knop ⇄ bovenaan: zet je plaatsen, favorieten, percelen (met hun gewasgeschiedenis) en instellingen via een bestand over naar een ander apparaat.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › ⇄ Export / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Op de pagina Percelen, de knop 📲 bovenaan: zet je plaatsen, favorieten, percelen (met hun gewasgeschiedenis) en instellingen via een bestand over naar een ander apparaat.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › 📲 Export / Import.
 Area from the corners	Oppervlakte hoeken
 Declared area	Opgegeven opp.
 ha, optional	ha, optioneel
@@ -2724,17 +2724,17 @@ Days	Dagen
 Google Drive is not on this phone	Google Drive staat niet op deze telefoon
 The copy is saved	De kopie is opgeslagen
 Backup copy	Reservekopie
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: een reservekopie van de percelen, handmatig of automatisch, en Export / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: een reservekopie van de percelen, handmatig of automatisch, en Export / Import.
 Backup late	Kopie te laat
 Back up your parcels	Bewaar je percelen
 Data not saved. Tap to export	Niet bewaard. Tik
 Tap to export	Tik om te exporteren
 Update available: 	Update beschikbaar: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en weer importeren. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en weer importeren. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
 Active substance (optional) goes into the treatment register of the PDF.	De werkzame stof (optioneel) komt in het behandelingsregister van de PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	In de geschiedenis toont Seizoenen elke oogst met regen, graaddagen, beregening en behandelingen, en vergelijkt er twee.
 Backup copy, Export / Import	Reservekopie, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Op de pagina Percelen, ⇄ bovenaan. Reservekopie: Opslaan, naar Google Drive exporteren of Verzenden; automatisch elke 14 dagen, maandelijks of elke 2 maanden door de app bewaard (de laatste 4; weg als je de app verwijdert). „Importeren uit een kopie” toont ze. Zijn gegevens gewijzigd en niet geëxporteerd, dan herinneren een melding en een vak bovenaan in ⚙︎ je eraan (oranje, later rood). Export / Import verplaatst ook plaatsen en instellingen.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Op de pagina Percelen, 📲 bovenaan. Reservekopie: Opslaan, naar Google Drive exporteren of Verzenden; automatisch elke 14 dagen, maandelijks of elke 2 maanden door de app bewaard (de laatste 4; weg als je de app verwijdert). „Importeren uit een kopie” toont ze. Zijn gegevens gewijzigd en niet geëxporteerd, dan herinneren een melding en een vak bovenaan in ⚙︎ je eraan (oranje, later rood). Export / Import verplaatst ook plaatsen en instellingen.
 The automatic backup copy failed ›	De automatische reservekopie is mislukt ›
 Spray at any hour of the next 24 h	Spuiten kan elk uur van de komende 24 u
 Spray with care at any hour of the next 24 h	Voorzichtig spuiten kan elk uur van de komende 24 u
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Een kopie uit Google Drive: tik in het venster op ☰ en kies Drive.
 Restore from a copy	Terugzetten uit een kopie
 Towns and settings too: Export / Import ›	Ook plaatsen en instellingen: Export / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › ⇄ › Export / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Je kunt de instellingen van de app exporteren (plaatsen, favorieten, percelen en voorkeuren, alles wat je op een apparaat hebt ingesteld) en ze eenvoudig importeren op een tweede Android-apparaat of als je een nieuwe telefoon neemt: ⚙︎ › Percelen › 📲 › Export / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	De app bewaart zelf de laatste 4 automatische kopieën. Ze gaan verloren als je de app verwijdert: exporteer er af en toe een.
 Automatic copies	Automatische kopieën
 From elsewhere	Van elders
@@ -3401,3 +3401,21 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	De legenda verklaart de kleuren en tekens op de afbeelding.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Hoogteverschil, helling en de kant waarnaar het terrein daalt. Alles zijn schattingen uit het reliëf.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Waar water zich kan verzamelen. Of het daar blijft staan, geef je aan in „Perceelgegevens”.
+Dose (required)	Dosis (verplicht)
+Write the dose and its unit, to be able to save.	Schrijf de dosis en de eenheid om te kunnen opslaan.
+Write the dose	Schrijf de dosis
+Your copies	Uw kopieën
+saved 	opgeslagen 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Ander bestand: het venster opent waar u de laatste kopie hebt opgeslagen. Een kopie uit Google Drive: tik in het geopende venster op het menu en kies Drive.
+The Google Drive app opens: choose or make the folder, then Save.	De Google Drive-app opent: kies of maak de map en tik dan op Opslaan.
+Trial parcels	Proefpercelen
+On · 3 parcels named PROBĂ, 3 seasons of history	Aan · 3 percelen genaamd PROBĂ, 3 seizoenen geschiedenis
+Off · adds 3 parcels with a history of several years	Uit · voegt 3 percelen met een geschiedenis van meerdere jaren toe
+Google Drive is not on this phone: choose where to send it	Google Drive staat niet op deze telefoon: kies waarheen u verstuurt
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	‘Exporteren naar Google Drive’ opent meteen de Drive-app. ‘Importeren uit een kopie’ toont ook de kopieën die u opsloeg, en ‘Kies een bestand’ opent waar u de laatste kopie opsloeg.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Daaronder voegt ‘Proefpercelen’ 3 percelen genaamd PROBĂ met meerdere jaren geschiedenis toe, om Seizoenen vergelijken uit te proberen; alleen die worden verwijderd.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Daaronder voegt ‘Proefpercelen’ 3 percelen met meerdere jaren geschiedenis toe.
+Nothing to import in this file	Er valt niets te importeren in dit bestand
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Zolang je vinger omlaag blijft, gaat de kaart over zoveel plaatsen als je wilt; ze wordt opgeslagen als je loslaat en „Terug” zet haar terug.
+Save opens where you saved last time.	Opslaan opent waar je de vorige keer hebt opgeslagen.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	De proefpercelen (PROBĂ) zitten niet in de automatische kopieën; een kopie die je zelf maakt bewaart ze.

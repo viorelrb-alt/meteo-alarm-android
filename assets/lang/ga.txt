@@ -2090,7 +2090,7 @@ Parcels page	Leathanach na bPáirceanna
 The map shows all the parcels (see Parcels below).	Taispeánann an léarscáil na páirceanna go léir (féach Páirceanna thíos).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Coinníonn an bosca bruscair páirceanna scriosta 15 lá; comhaireann a phonc dearg iad.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Osclaíonn an comhartha bogtha, nó brú fada ar chárta, an t-eagarthóireacht: cuir tic le páirceanna, tarraing cárta suas nó síos, Cuir in eagar agus Scrios thíos.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Easpórtáil / Iompórtáil: aistríonn sé bailte, páirceanna lena stair bharr agus socruithe chuig fón eile trí chomhad.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Easpórtáil / Iompórtáil: aistríonn sé bailte, páirceanna lena stair bharr agus socruithe chuig fón eile trí chomhad.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Osclaíonn tapáil ar chárta leathanach na páirce; fiafraíonn "Bainte? ›" faoin bhfómhar.
 Parcel page: crops	Leathanach na páirce: barra
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	BARR REATHA: cárta do gach fophháirc lena céim, barra an tséasúir agus an fómhar measta.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Cnaipe na léarscáile ar leathanach na bPáirceanna: an léarscáil le cártaí na bpáirceanna (portráid líne thíos, tírdhreach colún ar dheis). Coinnithe ar an bhfón seo amháin.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	An barra ag bun na fuinneoige: Giuirléidí, Ceadanna, Logáil, Nuashonrú, Comhroinn, Cabhair, Faoi. Tarraingthe suas taispeánann sé na hainmneacha faoi na deilbhíní.
 Location, Notifications and Run in the background on one page, each with Allow.	Suíomh, Fógraí agus Rith sa chúlra ar leathanach amháin, gach ceann le Ceadaigh.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Ar leathanach na bPáirceanna, an cnaipe ⇄ thuas: aistríonn sé do bhailte, do cheanáin, do pháirceanna (lena stair bharr) agus do shocruithe chuig gléas eile trí chomhad.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › ⇄ Easpórtáil / Iompórtáil.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Ar leathanach na bPáirceanna, an cnaipe 📲 thuas: aistríonn sé do bhailte, do cheanáin, do pháirceanna (lena stair bharr) agus do shocruithe chuig gléas eile trí chomhad.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › 📲 Easpórtáil / Iompórtáil.
 Area from the corners	Achar ó na coirnéil
 Declared area	Achar dearbhaithe
 ha, optional	ha, roghnach
@@ -2724,17 +2724,17 @@ Days	Laethanta
 Google Drive is not on this phone	Níl Google Drive ar an bhfón seo
 The copy is saved	Sábháladh an chóip
 Backup copy	Cóip chúltaca
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: cóip chúltaca de na páirceanna, de láimh nó go huathoibríoch, agus Easpórtáil / Iompórtáil.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: cóip chúltaca de na páirceanna, de láimh nó go huathoibríoch, agus Easpórtáil / Iompórtáil.
 Backup late	Cóip mhall
 Back up your parcels	Cuir páirceanna i dtaisce
 Data not saved. Tap to export	Gan sábháil. Tapáil
 Tap to export	Tapáil chun easpórtáil
 Update available: 	Nuashonrú ar fáil: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus iad a iompórtáil ar ais. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus iad a iompórtáil ar ais. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
 Active substance (optional) goes into the treatment register of the PDF.	Téann an tsubstaint ghníomhach (roghnach) i gclár cóireálacha an PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Sa stair, taispeánann Séasúir gach fómhar leis an mbáisteach, céimlaethanta, uisciú agus cóireálacha, agus cuireann sé dhá cheann i gcomparáid.
 Backup copy, Export / Import	Cóip chúltaca, Easpórtáil / Iompórtáil
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, ⇄ ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí a choinníonn an aip (na 4 cinn is déanaí; cailltear iad má bhaintear an aip). Taispeánann „Iompórtáil ó chóip“ iad. Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Ar leathanach na bPáirceanna, 📲 ag an mbarr. Cóip chúltaca: Sábháil, Easpórtáil go Google Drive nó Seol; go huathoibríoch gach 14 lá, gach mí nó gach 2 mhí a choinníonn an aip (na 4 cinn is déanaí; cailltear iad má bhaintear an aip). Taispeánann „Iompórtáil ó chóip“ iad. Má athraíodh na sonraí gan easpórtáil, cuireann fógra agus bosca ag barr ⚙︎ i gcuimhne duit (oráiste, ansin dearg). Aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
 The automatic backup copy failed ›	Theip ar an gcóip uathoibríoch ›
 Spray at any hour of the next 24 h	Spraeáil am ar bith sna 24 u amach romhainn
 Spray with care at any hour of the next 24 h	Spraeáil go cúramach am ar bith sna 24 u amach romhainn
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Cóip ó Google Drive: san fhuinneog a osclaítear, tapáil ☰ agus roghnaigh Drive.
 Restore from a copy	Aischuir ó chóip
 Towns and settings too: Export / Import ›	Bailte agus socruithe freisin: Easpórtáil / Iompórtáil ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › ⇄ › Easpórtáil / Iompórtáil.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Is féidir leat socruithe na haipe a easpórtáil (bailte, ceanáin, páirceanna agus roghanna, gach rud a shocraigh tú ar ghléas amháin) agus iad a iompórtáil go héasca ar dhara gléas Android nó nuair a athraíonn tú fón: ⚙︎ › Páirceanna › 📲 › Easpórtáil / Iompórtáil.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Coinníonn an aip féin na 4 chóip uathoibríocha is déanaí. Cailltear iad má bhaintear an aip: easpórtáil cóip anois is arís.
 Automatic copies	Cóipeanna uathoibríocha
 From elsewhere	Ó áit eile
@@ -3401,3 +3401,21 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Míníonn an eochair dathanna agus comharthaí na pictiúir.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Difríocht airde, fána agus an taobh a dtiteann an talamh. Meastacháin ón rilíf iad uile.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Cá bhféadfadh uisce bailiú. Má sheasann sé ann, abair é in „Sonraí na páirce“.
+Dose (required)	Dáileog (riachtanach)
+Write the dose and its unit, to be able to save.	Scríobh an dáileog agus a haonad chun sábháil.
+Write the dose	Scríobh an dáileog
+Your copies	Do chóipeanna
+saved 	sábháilte 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Comhad eile: osclaítear an fhuinneog san áit ar shábháil tú an chóip dheireanach. Cóip ó Google Drive: san fhuinneog a osclaítear, tapáil an roghchlár agus roghnaigh Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Osclaítear an aip Google Drive: roghnaigh nó cruthaigh an fillteán, ansin Sábháil.
+Trial parcels	Paistí tástála
+On · 3 parcels named PROBĂ, 3 seasons of history	Ar siúl · 3 phaiste darb ainm PROBĂ, stair 3 shéasúr
+Off · adds 3 parcels with a history of several years	As · cuireann sé 3 phaiste le stair roinnt blianta leis
+Google Drive is not on this phone: choose where to send it	Níl Google Drive ar an bhfón seo: roghnaigh cá seolfaidh tú
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	Osclaíonn “Easpórtáil chuig Google Drive” an aip Drive láithreach. Liostaíonn “Iompórtáil ó chóip” na cóipeanna a shábháil tú freisin, agus osclaítear “Roghnaigh comhad” san áit ar shábháil tú an chóip dheireanach.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Faoi bhun, cuireann “Paistí tástála” 3 phaiste darb ainm PROBĂ le stair roinnt blianta leis, chun Compáraigh séasúir a thriail; bainíonn sé siúd amháin.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Faoi bhun, cuireann “Paistí tástála” 3 phaiste le stair roinnt blianta leis.
+Nothing to import in this file	Níl aon rud le hiompórtáil sa chomhad seo
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Cé go bhfuil do mhéar síos, téann an cárta thar an oiread áiteanna is mian leat; sábháiltear é nuair a ardaíonn tú do mhéar, agus cuireann „Ar ais“ ar ais é.
+Save opens where you saved last time.	Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Níl na paiste turgnamhacha (PROBĂ) sna cóipeanna uathoibríocha; coinníonn cóip a dhéanann tú féin iad.

@@ -59,10 +59,17 @@ public final class Tr {
 
 	/** The text in the current language: RO in Romanian, else the translation of EN, else EN. */
 	public static String t(String en, String ro) {
-		if ("ro".equals(lang)) return ro;
-		if ("en".equals(lang)) return en;
+		if ("ro".equals(lang)) return xfer(ro);
+		if ("en".equals(lang)) return xfer(en);
 		String v = map.get(en);
-		return v != null ? v : en;
+		return xfer(v != null ? v : en);
+	}
+
+	/** Viorel 30.12: the Export / Import icon in a sentence is the name of its button, in the language. */
+	private static String xfer(String s) {
+		if (s.indexOf("\uD83D\uDCF2") < 0) return s;
+		String n = "ro".equals(lang) ? "Copie de rezervă" : t("Backup copy");
+		return s.replace("\uD83D\uDCF2", "„" + n + "”");
 	}
 
 	/** The translation of an English text (EN itself when none). */

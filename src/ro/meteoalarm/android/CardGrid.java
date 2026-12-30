@@ -97,6 +97,20 @@ final class CardGrid extends ViewGroup {
 		requestLayout();
 	}
 
+	/**
+	 * v3.030.04 (Viorel 30.12): moves the child at FROM to TO without taking it out of the window: a card under the
+	 * finger that is removed and added again gets ACTION_CANCEL and the drag stops after one place.
+	 */
+	void reorder(int from, int to) {
+		if (from == to || from < 0 || to < 0 || from >= getChildCount() || to >= getChildCount()) return;
+		View v = getChildAt(from);
+		ViewGroup.LayoutParams lp = v.getLayoutParams();
+		detachViewFromParent(from);
+		attachViewToParent(v, to, lp);
+		settle();
+		invalidate();
+	}
+
 	/** The index of the cell under the point (grid coordinates), not counting the leading cards, or -1. */
 	int cellAt(float x, float y) {
 		for (int i = 0; i < getChildCount(); i++)

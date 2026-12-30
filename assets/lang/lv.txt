@@ -2090,7 +2090,7 @@ Parcels page	Lapa Lauki
 The map shows all the parcels (see Parcels below).	Karte rāda visus laukus (sk. Lauki zemāk).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Atkritne glabā izdzēstos laukus 15 dienas; sarkanais punkts tos skaita.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Pārvietošanas zīme vai ilgs spiediens uz kartītes atver rediģēšanu: atzīmē laukus, velc kartīti uz augšu vai leju, apakšā Rediģēt un Dzēst.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksports / Imports: pārnes vietas, laukus ar to kultūru vēsturi un iestatījumus uz citu tālruni ar failu.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksports / Imports: pārnes vietas, laukus ar to kultūru vēsturi un iestatījumus uz citu tālruni ar failu.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Pieskāriens kartītei atver lauka lapu; “Novākts? ›” jautā par ražu.
 Parcel page: crops	Lauka lapa: kultūras
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	PAŠREIZĒJĀ KULTŪRA: kartīte katram apakšlaukam ar fāzi, sezonas joslu un aplēsto ražu.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kartes poga lapā Lauki: karte ar lauku kartītēm (vertikāli rinda apakšā, horizontāli kolonna pa labi). Glabājas tikai šajā tālrunī.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Josla loga apakšā: Logrīki, Atļaujas, Žurnāls, Atjaunināšana, Kopīgot, Palīdzība, Par. Pavilkta uz augšu, tā rāda nosaukumus zem ikonām.
 Location, Notifications and Run in the background on one page, each with Allow.	Atrašanās vieta, Paziņojumi un Darbība fonā vienā lapā, katram poga Atļaut.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lapā Lauki augšējā poga ⇄: pārnes tavas vietas, izlasi, laukus (ar to kultūru vēsturi) un iestatījumus uz citu ierīci ar failu.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › ⇄ Eksports / Imports.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lapā Lauki augšējā poga 📲: pārnes tavas vietas, izlasi, laukus (ar to kultūru vēsturi) un iestatījumus uz citu ierīci ar failu.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › 📲 Eksports / Imports.
 Area from the corners	Platība no stūriem
 Declared area	Deklarētā platība
 ha, optional	ha, nav obligāta
@@ -2724,17 +2724,17 @@ Days	Dienas
 Google Drive is not on this phone	Šajā tālrunī nav Google diska
 The copy is saved	Kopija saglabāta
 Backup copy	Rezerves kopija
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: lauku rezerves kopija, ar roku vai automātiska, un Eksports / Imports.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: lauku rezerves kopija, ar roku vai automātiska, un Eksports / Imports.
 Backup late	Kopija kavējas
 Back up your parcels	Saglabājiet laukus
 Data not saved. Tap to export	Dati nav saglabāti. Pieskarieties
 Tap to export	Pieskarieties, lai eksportētu
 Update available: 	Pieejams atjauninājums: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Rezerves kopija: laukiem un to vēsturei, ar roku vai automātiska (ik pēc 14 dienām, mēneša, 2 mēnešiem), un importēšana atpakaļ. Tajā pašā logā Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Rezerves kopija: laukiem un to vēsturei, ar roku vai automātiska (ik pēc 14 dienām, mēneša, 2 mēnešiem), un importēšana atpakaļ. Tajā pašā logā Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
 Active substance (optional) goes into the treatment register of the PDF.	Aktīvā viela (neobligāti) nonāk PDF apstrāžu reģistrā.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Vēsturē Sezonas rāda katru ražu ar lietu, aktīvo temperatūru summu, laistīšanu un apstrādēm un salīdzina divas.
 Backup copy, Export / Import	Rezerves kopija, Eksports / Imports
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lapā Lauki ⇄ augšā. Rezerves kopija: Saglabāt, Eksportēt uz Google disku vai Nosūtīt; automātiski ik pēc 14 dienām, mēneša vai 2 mēnešiem ko glabā lietotne (4 pēdējās; zūd, ja lietotni noņem). „Importēt no kopijas“ tās parāda. Ja dati mainīti un nav eksportēti, atgādina paziņojums un lodziņš ⚙︎ augšā (oranžs, vēlāk sarkans). Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lapā Lauki 📲 augšā. Rezerves kopija: Saglabāt, Eksportēt uz Google disku vai Nosūtīt; automātiski ik pēc 14 dienām, mēneša vai 2 mēnešiem ko glabā lietotne (4 pēdējās; zūd, ja lietotni noņem). „Importēt no kopijas“ tās parāda. Ja dati mainīti un nav eksportēti, atgādina paziņojums un lodziņš ⚙︎ augšā (oranžs, vēlāk sarkans). Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
 The automatic backup copy failed ›	Automātiskā kopija neizdevās ›
 Spray at any hour of the next 24 h	Smidziniet jebkurā stundā nākamajās 24 h
 Spray with care at any hour of the next 24 h	Uzmanīgi smidziniet jebkurā stundā nākamajās 24 h
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopija no Google diska: atvērtajā logā pieskarieties ☰ un izvēlieties Disku.
 Restore from a copy	Atjaunot no kopijas
 Towns and settings too: Export / Import ›	Arī vietas un iestatījumi: Eksports / Imports ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › ⇄ › Eksports / Imports.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Vari eksportēt lietotnes iestatījumus (vietas, izlasi, laukus un preferences, visu, ko iestatīji vienā ierīcē) un viegli importēt tos otrā Android ierīcē vai pārejot uz jaunu tālruni: ⚙︎ › Lauki › 📲 › Eksports / Imports.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Lietotne pati glabā 4 pēdējās automātiskās kopijas. Tās zūd, ja lietotni noņem: laiku pa laikam eksportējiet kopiju.
 Automatic copies	Automātiskās kopijas
 From elsewhere	No citurienes
@@ -3401,3 +3401,21 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Apzīmējumi izskaidro attēla krāsas un zīmes.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Augstuma starpība, slīpums un puse, uz kuru zeme krīt. Tie visi ir aprēķini no reljefa.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Kur var krāties ūdens. Vai tas tur stāv, norādāt sadaļā „Lauka dati“.
+Dose (required)	Deva (obligāta)
+Write the dose and its unit, to be able to save.	Ierakstiet devu un tās vienību, lai varētu saglabāt.
+Write the dose	Ierakstiet devu
+Your copies	Jūsu kopijas
+saved 	saglabāta 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Cits fails: logs atveras tur, kur saglabājāt pēdējo kopiju. Kopija no Google Drive: atvērtajā logā pieskarieties izvēlnei un izvēlieties Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Atveras lietotne Google Drive: izvēlieties vai izveidojiet mapi un pēc tam Saglabāt.
+Trial parcels	Izmēģinājuma lauki
+On · 3 parcels named PROBĂ, 3 seasons of history	Ieslēgts · 3 lauki ar nosaukumu PROBĂ, 3 sezonu vēsture
+Off · adds 3 parcels with a history of several years	Izslēgts · pievieno 3 laukus ar vairāku gadu vēsturi
+Google Drive is not on this phone: choose where to send it	Google Drive nav šajā tālrunī: izvēlieties, kur sūtīt
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	“Eksportēt uz Google Drive” uzreiz atver Drive lietotni. “Importēt no kopijas” rāda arī jūsu saglabātās kopijas, un “Izvēlēties failu” atveras tur, kur saglabājāt pēdējo kopiju.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Zem tā “Izmēģinājuma lauki” pievieno 3 laukus ar nosaukumu PROBĂ ar vairāku gadu vēsturi, lai izmēģinātu Salīdzināt sezonas; noņem tikai tos.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Zem tā “Izmēģinājuma lauki” pievieno 3 laukus ar vairāku gadu vēsturi.
+Nothing to import in this file	Šajā failā nav ko importēt
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kamēr pirksts ir nospiests, kartīte pāriet pāri tik daudz vietām, cik vēlaties; tā tiek saglabāta, kad pacelat pirkstu, un „Atpakaļ“ to atgriež vietā.
+Save opens where you saved last time.	Saglabāt atveras tur, kur pēdējoreiz saglabājāt.
+The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Izmēģinājuma parcelas (PROBĂ) nav automātiskajās kopijās; pašu veidota kopija tās saglabā.

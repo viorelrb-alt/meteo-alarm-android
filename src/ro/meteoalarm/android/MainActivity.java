@@ -1592,7 +1592,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				out.write(saveBytes);
 				out.close();
 				statsSaved(u);
-			} else startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(saveMime).putExtra(Intent.EXTRA_TITLE, saveName), REQ_SAVE_STATS);
+			} else startActivityForResult(SavePlace.at(this, "doc", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(saveMime).putExtra(Intent.EXTRA_TITLE, saveName)), REQ_SAVE_STATS);
 		} catch (Exception e) {
 			Log.e(this, "FERMIER", "export statistici", e);
 			note(Tr.t("The file could not be saved: ", "Fișierul nu a putut fi salvat: ") + e.getClass().getSimpleName(), 3000);
@@ -1646,6 +1646,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				java.io.OutputStream out = getContentResolver().openOutputStream(data.getData());
 				out.write(saveBytes);
 				out.close();
+				SavePlace.keep(this, "doc", data.getData());
 				statsSaved(data.getData());
 			} catch (Exception e) {
 				Log.e(this, "FERMIER", "export statistici", e);
@@ -1658,6 +1659,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Log.markSeen(this);
 				out.write(Log.export(this).getBytes("UTF-8"));
 				out.close();
+				SavePlace.keep(this, "log", data.getData());
 				Log.i(this, "JURNAL", "salvat pe telefon");
 				note(Tr.t("Log saved", "Jurnal salvat"), 2000);
 			} catch (Exception e) {
@@ -3562,9 +3564,13 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		return NavService.running();
 	}
 
+	/** Farm, Towns and Log screens open over the main one (Viorel 30.12: Back must not leave the app). */
+	static int subs;
+
 	private void quitAfterScreenOff() {
 		screenOffAt = 0;
 		closeWindows();
+		if (subs > 0) return; // another screen of the app is open: it stays
 		if (navActive()) return; // the navigation goes on: the app does not close, the window stays
 		if (updater != null && updater.working()) return; // an update being downloaded goes on
 		Log.i(this, "APP", "închisă: ecranul a fost stins 10 s");
@@ -4800,6 +4806,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					onMenu();
 				}
 			});
+			// v3.030.04 (Viorel 30.12): three trial parcels with a history of several years for Fermier 2.0, next to Fermier 3.0
+			if (!f3) {
+				final boolean probe = ProbeParcels.has(this);
+				p.toggle("f3", Tr.t("Trial parcels", "Parcele de probă"), probe ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
+						: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani"), probe, new Runnable() {
+							public void run() {
+								if (ProbeParcels.has(MainActivity.this)) ProbeParcels.remove(MainActivity.this);
+								else ProbeParcels.add(MainActivity.this);
+								Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
+								pageState();
+								onMenu();
+							}
+						});
+			}
 		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {
@@ -4948,7 +4968,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					}
 					return;
 				}
-				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain").putExtra(Intent.EXTRA_TITLE, Log.exportName());
+				Intent i = SavePlace.at(MainActivity.this, "log", new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain").putExtra(Intent.EXTRA_TITLE, Log.exportName()));
 				try {
 					startActivityForResult(i, REQ_SAVE_LOG);
 				} catch (Exception e) {
@@ -5770,7 +5790,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.brief(Tr.t("The button with houses opens your towns.", "Butonul cu case deschide localitățile tale."), "weather:towns").entry(mini("city"), Tr.t("Towns button", "Butonul Localități"), Tr.t("The round button with the houses icon: in portrait at the right of the town's name, in landscape on the top band, before its corner. It opens the list of towns.",
 				"Butonul rotund cu iconul cu case: în portret în dreapta numelui localității, în peisaj pe banda de sus, înainte de colț. Deschide lista localităților."));
 		help.brief(Tr.t("Add, order, rename or delete your towns.", "Adaugă, ordonează, redenumește sau șterge localități."), "weather:towns").entry(mini("city"), Tr.t("Towns", "Localități"), Tr.t("Opens the list of towns; each has its own main screen, in the list's order (the first one: widgets and notices). Magnifier: the map with the search (your country first), Add; a tap on the town's name shows the forecast. A long press on a town or the move sign at the top opens the editing: tick towns, drag the move sign of a card up or down, Label (Home, Farm or your own name) and Delete (never the last town).",
-				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta cu căutarea (întâi țara ta), Adaugă; atingerea numelui localității arată prognoza. Apăsarea lungă pe o localitate sau semnul de mutare de sus deschide editarea: bifezi localități, tragi în sus sau în jos de semnul de mutare al unui card, Etichetă (Acasă, Fermă sau un nume al tău) și Șterge (niciodată ultima localitate)."));
+				"Deschide lista localităților; fiecare are ecranul ei principal, în ordinea din listă (prima: widget-uri și notificări). Lupa: harta cu căutarea (întâi țara ta), Adaugă; atingerea numelui localității arată prognoza. Apăsarea lungă pe o localitate sau semnul de mutare de sus deschide editarea: bifezi localități, tragi în sus sau în jos de semnul de mutare al unui card, Etichetă (Acasă, Fermă sau un nume al tău) și Șterge (niciodată ultima localitate).") + " " + Tr.t("Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.", "Cât ții degetul jos, caseta trece peste oricâte locuri vrei; se salvează când ridici degetul, iar „Înapoi” o pune la loc."));
 		help.brief(Tr.t("Choose the country, then write the town's name.", "Alege țara, apoi scrie numele localității."), "weather:towns").entry(line("countries"), Tr.t("Other countries", "Alte țări"), Tr.t("On the search map, EU / US changes the continent; under it you choose the country (IT) or the state (TX). The map goes to the capital. Write the name in the app's language or in the local one; for 5 seconds you see how it is written there.",
 				"Pe harta de căutare, EU / US schimbă continentul; sub el alegi țara (IT) sau statul (TX). Harta merge la capitală. Scrie numele în limba aplicației sau în cea locală; 5 secunde vezi cum se scrie acolo."
 				+ " " + Tr.t("The towns and villages of Europe and the US are in the app (Overture Maps, OpenStreetMap); when you choose a country, only its smaller localities are downloaded. A wrong name gets suggestions.", "Orașele și satele din Europa și SUA sunt în aplicație (Overture Maps, OpenStreetMap); la alegerea țării se descarcă doar localitățile mici. La un nume greșit primești sugestii.") + " " + Tr.t("A download shows its percentage, goes on outside the app with a notification and starts again by itself when the internet is back.", "Descărcarea arată procentul, continuă și în afara aplicației, cu o notificare, și se reia singură când revine internetul.")));
@@ -5868,8 +5888,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."),
 						Tr.t("The map shows all the parcels (see Parcels below).", "Harta arată toate parcelele (vezi Parcele mai jos)."),
 						Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."),
-						Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.", "Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos."),
-						Tr.t("⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.", "⇄ Copie de rezervă: a parcelelor și a istoricului, cu mâna sau singură (la 14 zile, lunar, la 2 luni), și importul lor. Din aceeași fereastră, Export / Import mută și localitățile și setările."),
+						Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.", "Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos.") + " " + Tr.t("Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.", "Cât ții degetul jos, caseta trece peste oricâte locuri vrei; se salvează când ridici degetul, iar „Înapoi” o pune la loc."),
+						Tr.t("Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.", "Copie de rezervă: a parcelelor și a istoricului, cu mâna sau singură (la 14 zile, lunar, la 2 luni), și importul lor. Din aceeași fereastră, Export / Import mută și localitățile și setările."),
 						Tr.t("A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.", "Atingerea casetei deschide pagina parcelei; „Ai recoltat? ›” întreabă de recoltă.") });
 		help.brief(Tr.t("The crop, its stage and what you did on the field.", "Cultura, stadiul ei și lucrările făcute."), "farmer:record").steps(line("crops"), Tr.t("Parcel page: crops", "Pagina parcelei: culturi"), Tr.t("CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.",
 				"CULTURA ACTUALĂ: câte o casetă pentru fiecare subparcelă, cu faza, bara sezonului și recolta estimată.") + " " + Tr.t("Pencil › Maturity: early, mid-season or late. The harvest estimate also uses the parcel's own temperatures, for a month with at least 20 days kept.",
@@ -5961,7 +5981,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.brief(Tr.t("Choose the colours of the app.", "Alege culorile aplicației."), "weather:prefs").entry(mini("palette"), Tr.t("Theme", "Temă"), Tr.t("6 themes, each with its own background, cards and colour (Graphite, Peony, Honey, Forest, Ocean, Lavender): a tap on a dot, which has the theme's colour; under them Light, Dark or Automatic (phone sensor).", "6 teme, fiecare cu fundalul, casetele și culoarea ei (Grafit, Bujor, Miere, Pădure, Ocean, Lavandă): atingi o bulină, care are culoarea temei; sub ele Luminos, Întunecat sau Automat (senzor telefon)."));
 		help.brief(Tr.t("Choose how the weather icons look.", "Alege cum arată iconurile vremii."), "weather:prefs").entry(line("icontheme"), Tr.t("Icon theme", "Temă icon"), Tr.t("6 weather icon themes: a tap on a dot. Classic and Outline take the theme's colours; they move for 3 seconds. The widgets take the same icons.", "6 teme de iconuri: atingi o bulină. Clasic și Contur iau culorile temei; se mișcă 3 secunde. Widgeturile iau aceleași iconuri."));
 		// v3.010 (Fermier 3.0, faza 1)
-		help.brief(Tr.t("New farm functions, still being worked on.", "Funcții noi pentru fermă, încă în lucru."), "farmer:f3switch").entry(line("f3"), Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Tr.t("A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.", "Un comutator în Setări, doar în Modul Fermier și oprit la început. Pornit, pagina Parcele arată 5 parcele de exemplu lângă Călărași, cu Datele parcelei și Terenul; parcelele tale sunt ascunse și în siguranță, și revin când îl oprești. Jurnalul de probă e pe pagina Parcele."));
+		help.brief(Tr.t("New farm functions, still being worked on.", "Funcții noi pentru fermă, încă în lucru."), "farmer:f3switch").entry(line("f3"), Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Tr.t("A switch in Settings, only in Farmer mode and off at the start. On, the Parcels page shows 5 example parcels near Călărași, with Parcel data and Terrain; your own parcels are hidden and safe, and come back when you turn it off. The Trial log is on the Parcels page.", "Un comutator în Setări, doar în Modul Fermier și oprit la început. Pornit, pagina Parcele arată 5 parcele de exemplu lângă Călărași, cu Datele parcelei și Terenul; parcelele tale sunt ascunse și în siguranță, și revin când îl oprești. Jurnalul de probă e pe pagina Parcele.") + " " + Tr.t("Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.", "Dedesubt, „Parcele de probă” adaugă 3 parcele numite PROBĂ cu istoric pe mai mulți ani, ca să încerci Compară sezoanele; le șterge doar pe ele."));
 		// v3.030 (Fermier 3.0, faza 3)
 		help.brief(Tr.t("Density, observations, moisture, losses and a trial date.", "Densitate, observații, umiditate, pierderi și o dată de probă."), "farmer:f3switch").entry(line("f3"), Tr.t("Fermier 3.0 · the full journal", "Fermier 3.0 · jurnalul complet"), Tr.t("Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.", "Doar cu Fermier 3.0 pornit. La semănat, cele două butoane „+” adaugă densitatea, distanța dintre rânduri și îngrășământul. „Notează” are Observație: buruieni, boli, dăunători sau plante pe m². La recoltare poți scrie umiditatea boabelor și pierderile. Ovăzul nu are stadii și dată de recoltare estimate. „Data de probă” le face pe exemple să trăiască într-o zi aleasă, cu vremea din anul trecut; parcelele tale nu se ating."));
 		help.brief(Tr.t("Switches between light and dark.", "Schimbă între luminos și întunecat."), "weather:foot").entry(mini("moon"), Tr.t("Light / dark theme", "Temă luminoasă / întunecată"), Tr.t("Over the brightness bar: switches the theme.", "Deasupra barei de luminozitate: schimbă tema."));
@@ -6007,8 +6027,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"Bara de jos a ferestrei: Fermier, Permisiuni, Jurnal, Actualizare, Partajare, Ajutor, Despre. Trasă în sus, arată numele de sub iconuri."));
 		help.brief(Tr.t("Location, notifications and running in the background.", "Localizare, notificări și rulare în fundal."), "weather:menu").entry(mini("shield"), Tr.t("Permissions", "Permisiuni"), Tr.t("Location, Notifications and Run in the background on one page, each with Allow.",
 				"Locație, Notificări și Rulare în fundal pe o pagină, fiecare cu Permite."));
-		help.brief(Tr.t("Save your data or move it to another phone.", "Salvezi datele sau le muți pe alt telefon."), "farmer:transfer").entry(mini("transfer"), Tr.t("Backup copy, Export / Import", "Copie de rezervă, Export / Import"), Tr.t("On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.",
-				"Pe pagina Parcele, ⇄ de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.")
+		help.brief(Tr.t("Save your data or move it to another phone.", "Salvezi datele sau le muți pe alt telefon."), "farmer:transfer").entry(mini("transfer"), Tr.t("Backup copy, Export / Import", "Copie de rezervă, Export / Import"), Tr.t("On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.",
+				"Pe pagina Parcele, 📲 de sus. Copie de rezervă: Salvează, Exportă în Google Drive sau Trimite; automată la 14 zile, lunar sau la 2 luni, păstrată de aplicație (ultimele 4; se pierd dacă o ștergi). „Importă dintr-o copie” le arată. Dacă datele s-au schimbat și nu le-ai exportat, o notificare și o casetă sus în ⚙︎ îți amintesc (portocalie, apoi roșie). Export / Import mută și localitățile și setările.") + " " + Tr.t("Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.",
+				"Exportă în Google Drive deschide direct aplicația Drive. „Importă dintr-o copie” arată și copiile salvate de tine, iar „Alege un fișier” se deschide unde ai salvat ultima copie.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează.")
 				+ " " + Tr.t("Export and Import: switches choose what goes in; ▾ opens the towns and the parcels to tick them one by one. Crops and growing data have their own switch. Aa sets the text size.",
 						"Export și Import: comutatoarele aleg ce intră; ▾ deschide localitățile și parcelele, ca să le bifezi pe rând. Culturile și datele de cultivare au comutatorul lor. Aa schimbă mărimea textului."));
 		help.brief(Tr.t("A record of what the app did, for reporting problems.", "Ce a făcut aplicația, pentru raportarea problemelor."), "weather:menu").entry(mini("log"), Tr.t("Log", "Jurnal"), Tr.t("What the app did, with the time: its size, lines and errors. See the log opens the lines (All, Errors, Today, Yesterday; a long touch copies a line); Share and Save are at the bottom.",
@@ -6160,8 +6181,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				"În Modul Fermier, lista indicatorilor și a alertelor urmărite crește mult. Fie că vrei să știi când vântul e potrivit pentru stropit, temperatura la nivelul solului, umiditatea sau cantitatea de precipitații, toate se pot urmări în Modul Fermier pentru fiecare parcelă adăugată în aplicație, cu statistici care se pot salva ca PDF.")
 				+ "\n\n" + Tr.t("All this information stays strictly on your device. No one else has access to it. Each farmer only tracks the locations they are interested in.",
 				"Toate aceste informații rămân strict pe dispozitivul tău. Nimeni altcineva nu are acces la ele. Fiecare fermier urmărește doar locurile care îl interesează.")
-				+ "\n\n" + Tr.t("You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.",
-				"Poți exporta setările aplicației (localitățile, favoritele, parcelele și preferințele, tot ce ai configurat pe un dispozitiv) și le poți importa ușor pe un al doilea dispozitiv Android sau când treci pe un telefon nou: ⚙︎ › Parcele › ⇄ › Export / Import.")
+				+ "\n\n" + Tr.t("You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.",
+				"Poți exporta setările aplicației (localitățile, favoritele, parcelele și preferințele, tot ce ai configurat pe un dispozitiv) și le poți importa ușor pe un al doilea dispozitiv Android sau când treci pe un telefon nou: ⚙︎ › Parcele › 📲 › Export / Import.")
 				+ "\n\n" + Tr.t("The app is currently available only in the EU and the US, and only works on Android devices. It updates itself from GitHub: ⚙︎ › Check for updates.",
 				"Aplicația este disponibilă deocamdată doar în UE și în SUA și funcționează doar pe dispozitive Android. Se actualizează singură de pe GitHub: ⚙︎ › Verifică actualizări.")
 ;
