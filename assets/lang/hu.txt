@@ -3328,3 +3328,65 @@ Interface improvements	A felület fejlesztései
 Fixes and more stable running	Javítások és stabilabb működés
 Faster data updates	Gyorsabb adatfrissítés
 Under About › What's new you see the short list first; Details adds the full one.	A Névjegy › Újdonságok alatt először a rövid lista látszik; a „Részletek” a teljeset is hozzáadja.
+Moisture, % (optional)	Nedvesség, % (nem kötelező)
+Losses, kg/ha (optional)	Veszteség, kg/ha (nem kötelező)
+crop lodged at the edge	megdőlt állomány a szélen
+Observation	Megfigyelés
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	A teljes napló: vetéskor megadhatod a tőszámot, a sorokat és a műtrágyát; a „Jegyzet” alatt a Megfigyelés a gyomoké, betegségeké, kártevőké és a m²-enkénti növényeké; aratáskor beírhatod a nedvességet és a veszteséget. A zab szerepel a kultúrák listáján.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Próbadátum” a példaparcellák képernyőjén: válassz egy napot, és a példák úgy viselkednek, mint azon a napon, az egy évvel korábbi ugyanazon nap időjárásával. A „Vissza a mai napra” befejezi.
+Trial date: %s	Próbadátum: %s
+The weather is that of %s.	Az időjárás: %s.
+Another day	Másik dátum
+Back to today	Vissza a mai napra
+Observations	Megfigyelések
+No estimated harvest date for this crop	Ennél a kultúránál nincs becsült aratási dátum
+Density, %s	Sűrűség, %s
+Between rows, cm	Sorköz, cm
+Fertiliser (optional)	Műtrágya (nem kötelező)
+Amount, kg/ha	Mennyiség, kg/ha
+Density and rows	Sűrűség és sorok
+Between rows	Sorköz
+Fertiliser	Műtrágya
+What did you see?	Mit láttál?
+Which one (optional)	Melyik (nem kötelező)
+How much?	Mennyi?
+When did you count?	Mikor számoltál?
+Plants per m²	Növény m²-enként
+Write the number of plants.	Írd be a növények számát.
+Observation: noted in the journal	Megfigyelés: beírva a naplóba
+Observation holds the weeds, diseases, pests and plants per m² you saw.	A Megfigyelésbe a látott gyomokat, betegségeket, kártevőket és a m²-enkénti növényeket írod.
+“Trial date” lets the examples live on a day you choose.	A „Próbadátum” a példákat egy választott napon élteti.
+Trial date	Próbadátum
+Choose a day and the example parcels behave as if it were that day.	Válassz egy napot, és a példaparcellák úgy viselkednek, mint azon a napon.
+Trial day	Próbanap
+Autumn sowing	Őszi vetés
+Spring	Tavasz
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Az időjárás az egy évvel korábbi ugyanazon napé. A jegyzeteid a példákban maradnak. A saját parcelláid nem változnak.
+Could not get the weather	Az időjárást nem sikerült letölteni
+Density, observations, moisture, losses and a trial date.	Sűrűség, megfigyelések, nedvesség, veszteség és próbadátum.
+Fermier 3.0 · the full journal	Fermier 3.0 · a teljes napló
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Csak bekapcsolt Fermier 3.0 mellett. Vetéskor a két „+” gomb a tőszámot, a sorközt és a műtrágyát adja hozzá. A „Jegyzet” alatt a Megfigyelés: gyomok, betegségek, kártevők vagy növény m²-enként. Aratáskor beírhatod a szemnedvességet és a veszteséget. A zabnál nincs becsült fenofázis és aratási dátum. A „Próbadátum” a példákat egy választott napon élteti az előző év időjárásával; a saját parcelláid nem változnak.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	A zabnál az alkalmazás nem becsül hőösszeget, fenofázist és aratási dátumot: nem találtunk megerősített küszöböket.
+Spring cereals	Tavaszi kalászosok
+plants/ha	növény/ha
+seeds/m²	szem/m²
+Weeds	Gyomok
+Diseases	Betegségek
+Pests	Kártevők
+Little	Kevés
+A lot	Sok
+Medium	Közepes
+After winter	Tél után
+At emergence	Keléskor
+rows %s cm	sorköz %s cm
+fertiliser	műtrágya
+moisture %s %	nedvesség %s %
+losses %s kg/ha	veszteség %s kg/ha
+Density	Sűrűség
+Density unit	A sűrűség egysége
+Fertiliser, kg/ha	Műtrágya, kg/ha
+Moisture, %	Nedvesség, %
+Losses, kg/ha	Veszteség, kg/ha
+Observed	Megfigyelt
+How much	Mennyi
+Counted	Számlálva

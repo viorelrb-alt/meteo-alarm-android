@@ -3328,3 +3328,65 @@ Interface improvements	Izboljšave vmesnika
 Fixes and more stable running	Popravki in stabilnejše delovanje
 Faster data updates	Hitrejše posodabljanje podatkov
 Under About › What's new you see the short list first; Details adds the full one.	V O aplikaciji › Kaj je novega najprej vidite kratek seznam; »Podrobnosti« doda celotnega.
+Moisture, % (optional)	Vlaga, % (neobvezno)
+Losses, kg/ha (optional)	Izgube, kg/ha (neobvezno)
+crop lodged at the edge	polegel posevek ob robu
+Observation	Opažanje
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Celoten dnevnik: pri setvi lahko dodate gostoto, vrste in gnojilo; »Opomba« ima Opažanje za plevel, bolezni, škodljivce in rastline na m²; pri žetvi lahko vpišete vlago in izgube. Oves je na seznamu posevkov.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	»Poskusni datum« na zaslonu vzorčnih parcel: izberite dan in vzorci se vedejo kot tisti dan, z vremenom istega dne leto prej. »Nazaj na danes« ga konča.
+Trial date: %s	Poskusni datum: %s
+The weather is that of %s.	Vreme je z dne %s.
+Another day	Drug datum
+Back to today	Nazaj na danes
+Observations	Opažanja
+No estimated harvest date for this crop	Za ta posevek se datum žetve ne ocenjuje
+Density, %s	Gostota, %s
+Between rows, cm	Med vrstami, cm
+Fertiliser (optional)	Gnojilo (neobvezno)
+Amount, kg/ha	Količina, kg/ha
+Density and rows	Gostota in vrste
+Between rows	Med vrstami
+Fertiliser	Gnojilo
+What did you see?	Kaj ste videli?
+Which one (optional)	Katera vrsta (neobvezno)
+How much?	Koliko?
+When did you count?	Kdaj ste šteli?
+Plants per m²	Rastline na m²
+Write the number of plants.	Vpišite število rastlin.
+Observation: noted in the journal	Opažanje: zapisano v dnevnik
+Observation holds the weeds, diseases, pests and plants per m² you saw.	V Opažanje vpišete videni plevel, bolezni, škodljivce in rastline na m².
+“Trial date” lets the examples live on a day you choose.	»Poskusni datum« pusti vzorcem živeti na dan, ki ga izberete.
+Trial date	Poskusni datum
+Choose a day and the example parcels behave as if it were that day.	Izberite dan in vzorčne parcele se bodo vedle kot tisti dan.
+Trial day	Poskusni dan
+Autumn sowing	Jesenska setev
+Spring	Pomlad
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Vreme se vzame od istega dne leto prej. Vaši zapisi ostanejo v vzorcih. Vaše parcele ostanejo nedotaknjene.
+Could not get the weather	Vremena ni bilo mogoče prenesti
+Density, observations, moisture, losses and a trial date.	Gostota, opažanja, vlaga, izgube in poskusni datum.
+Fermier 3.0 · the full journal	Fermier 3.0 · celoten dnevnik
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Samo z vklopljenim Fermier 3.0. Pri setvi dva gumba »+« dodata gostoto, razdaljo med vrstami in gnojilo. »Opomba« ima Opažanje: plevel, bolezni, škodljivci ali rastline na m². Pri žetvi lahko vpišete vlago zrnja in izgube. Oves nima ocenjenih faz in datuma žetve. »Poskusni datum« pusti vzorcem živeti na izbrani dan z vremenom prejšnjega leta; vaše parcele ostanejo nedotaknjene.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Za oves aplikacija ne ocenjuje temperaturnih vsot, faz in datuma žetve: potrjenih pragov ni.
+Spring cereals	Jara žita
+plants/ha	rastlin/ha
+seeds/m²	zrn/m²
+Weeds	Plevel
+Diseases	Bolezni
+Pests	Škodljivci
+Little	Malo
+A lot	Veliko
+Medium	Srednje
+After winter	Po zimi
+At emergence	Ob vzniku
+rows %s cm	vrste %s cm
+fertiliser	gnojilo
+moisture %s %	vlaga %s %
+losses %s kg/ha	izgube %s kg/ha
+Density	Gostota
+Density unit	Enota gostote
+Fertiliser, kg/ha	Gnojilo, kg/ha
+Moisture, %	Vlaga, %
+Losses, kg/ha	Izgube, kg/ha
+Observed	Opaženo
+How much	Koliko
+Counted	Štetje

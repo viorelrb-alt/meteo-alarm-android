@@ -3328,3 +3328,65 @@ Interface improvements	Подобрения в интерфейса
 Fixes and more stable running	Корекции и по-стабилна работа
 Faster data updates	По-бързо обновяване на данните
 Under About › What's new you see the short list first; Details adds the full one.	В Относно › Какво ново първо виждате краткия списък; „Подробности“ добавя пълния.
+Moisture, % (optional)	Влажност, % (по избор)
+Losses, kg/ha (optional)	Загуби, кг/ха (по избор)
+crop lodged at the edge	полегнал посев в края
+Observation	Наблюдение
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Пълният дневник: при сеитба може да добавите гъстотата, редовете и торенето; „Бележка“ има Наблюдение за плевели, болести, вредители и растения на м²; при жътва може да запишете влажността и загубите. Овесът е в списъка с култури.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Пробна дата“, на екрана с примерните парцели: изберете ден и примерите се държат като в този ден, с времето от същия ден на предишната година. „Обратно към днес“ я прекратява.
+Trial date: %s	Пробна дата: %s
+The weather is that of %s.	Времето е от %s.
+Another day	Друга дата
+Back to today	Обратно към днес
+Observations	Наблюдения
+No estimated harvest date for this crop	Без прогнозна дата на жътва за тази култура
+Density, %s	Гъстота, %s
+Between rows, cm	Между редовете, см
+Fertiliser (optional)	Тор (по избор)
+Amount, kg/ha	Количество, кг/ха
+Density and rows	Гъстота и редове
+Between rows	Между редовете
+Fertiliser	Тор
+What did you see?	Какво видяхте?
+Which one (optional)	Кое точно (по избор)
+How much?	Колко?
+When did you count?	Кога преброихте?
+Plants per m²	Растения на м²
+Write the number of plants.	Напишете броя на растенията.
+Observation: noted in the journal	Наблюдение: записано в дневника
+Observation holds the weeds, diseases, pests and plants per m² you saw.	В „Наблюдение“ записвате видените плевели, болести, вредители и растения на м².
+“Trial date” lets the examples live on a day you choose.	„Пробна дата“ кара примерите да живеят в избран от вас ден.
+Trial date	Пробна дата
+Choose a day and the example parcels behave as if it were that day.	Изберете ден и примерните парцели ще се държат като в него.
+Trial day	Пробен ден
+Autumn sowing	Есенна сеитба
+Spring	Пролет
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Времето се взема от същия ден на предишната година. Бележките остават в примерите. Вашите парцели не се пипат.
+Could not get the weather	Времето не можа да се изтегли
+Density, observations, moisture, losses and a trial date.	Гъстота, наблюдения, влажност, загуби и пробна дата.
+Fermier 3.0 · the full journal	Fermier 3.0 · пълният дневник
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Само при включен Fermier 3.0. При сеитба двата бутона „+“ добавят гъстотата, разстоянието между редовете и торенето. „Бележка“ има Наблюдение: плевели, болести, вредители или растения на м². При жътва може да запишете влажността на зърното и загубите. За овеса няма прогнозни фази и дата на жътва. „Пробна дата“ кара примерите да живеят в избран ден, с времето от предишната година; вашите парцели не се пипат.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	За овеса приложението не изчислява градусодни, фази и дата на жътва: не са намерени потвърдени прагове.
+Spring cereals	Пролетни житни
+plants/ha	растения/ха
+seeds/m²	семена/м²
+Weeds	Плевели
+Diseases	Болести
+Pests	Вредители
+Little	Малко
+A lot	Много
+Medium	Средно
+After winter	След зимата
+At emergence	При поникване
+rows %s cm	редове %s см
+fertiliser	тор
+moisture %s %	влажност %s %
+losses %s kg/ha	загуби %s кг/ха
+Density	Гъстота
+Density unit	Мярка за гъстота
+Fertiliser, kg/ha	Тор, кг/ха
+Moisture, %	Влажност, %
+Losses, kg/ha	Загуби, кг/ха
+Observed	Наблюдавано
+How much	Колко
+Counted	Преброено

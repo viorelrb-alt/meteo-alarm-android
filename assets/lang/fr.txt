@@ -3328,3 +3328,65 @@ Interface improvements	Améliorations de l’interface
 Fixes and more stable running	Corrections et fonctionnement plus stable
 Faster data updates	Mise à jour des données plus rapide
 Under About › What's new you see the short list first; Details adds the full one.	Dans À propos › Nouveautés, la liste courte s’affiche d’abord ; « Détails » ajoute la liste complète.
+Moisture, % (optional)	Humidité, % (facultatif)
+Losses, kg/ha (optional)	Pertes, kg/ha (facultatif)
+crop lodged at the edge	culture versée en bordure
+Observation	Observation
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Le journal complet : au semis, ajoutez la densité, les rangs et l’engrais ; « Note » propose Observation pour les adventices, maladies, ravageurs et plantes par m² ; à la récolte, notez l’humidité et les pertes. L’avoine est dans la liste des cultures.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	« Date d’essai », sur l’écran des parcelles d’exemple : choisissez un jour et les exemples se comportent comme ce jour-là, avec la météo du même jour un an avant. « Revenir à aujourd’hui » l’arrête.
+Trial date: %s	Date d’essai : %s
+The weather is that of %s.	La météo est celle du %s.
+Another day	Autre date
+Back to today	Revenir à aujourd’hui
+Observations	Observations
+No estimated harvest date for this crop	Pas de date de récolte estimée pour cette culture
+Density, %s	Densité, %s
+Between rows, cm	Entre rangs, cm
+Fertiliser (optional)	Engrais (facultatif)
+Amount, kg/ha	Quantité, kg/ha
+Density and rows	Densité et rangs
+Between rows	Entre rangs
+Fertiliser	Engrais
+What did you see?	Qu’avez-vous vu ?
+Which one (optional)	Lequel (facultatif)
+How much?	Combien ?
+When did you count?	Quand avez-vous compté ?
+Plants per m²	Plantes par m²
+Write the number of plants.	Saisissez le nombre de plantes.
+Observation: noted in the journal	Observation : notée au journal
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Dans Observation, notez les adventices, maladies, ravageurs et plantes par m² vus.
+“Trial date” lets the examples live on a day you choose.	« Date d’essai » fait vivre les exemples le jour de votre choix.
+Trial date	Date d’essai
+Choose a day and the example parcels behave as if it were that day.	Choisissez un jour et les parcelles d’exemple se comportent comme ce jour-là.
+Trial day	Jour d’essai
+Autumn sowing	Semis d’automne
+Spring	Printemps
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	La météo est celle du même jour un an avant. Vos notes restent dans les exemples. Vos parcelles ne sont pas touchées.
+Could not get the weather	Impossible de télécharger la météo
+Density, observations, moisture, losses and a trial date.	Densité, observations, humidité, pertes et date d’essai.
+Fermier 3.0 · the full journal	Fermier 3.0 · le journal complet
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Seulement avec Fermier 3.0 activé. Au semis, les deux boutons « + » ajoutent la densité, l’écart entre rangs et l’engrais. « Note » propose Observation : adventices, maladies, ravageurs ou plantes par m². À la récolte, notez l’humidité du grain et les pertes. L’avoine n’a ni stades ni date de récolte estimés. « Date d’essai » fait vivre les exemples un jour choisi, avec la météo de l’année précédente ; vos parcelles ne sont pas touchées.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Pour l’avoine, l’application n’estime ni degrés-jours, ni stades, ni date de récolte : aucun seuil confirmé n’a été trouvé.
+Spring cereals	Céréales de printemps
+plants/ha	plantes/ha
+seeds/m²	grains/m²
+Weeds	Adventices
+Diseases	Maladies
+Pests	Ravageurs
+Little	Peu
+A lot	Beaucoup
+Medium	Moyen
+After winter	Après l’hiver
+At emergence	À la levée
+rows %s cm	rangs %s cm
+fertiliser	engrais
+moisture %s %	humidité %s %
+losses %s kg/ha	pertes %s kg/ha
+Density	Densité
+Density unit	Unité de densité
+Fertiliser, kg/ha	Engrais, kg/ha
+Moisture, %	Humidité, %
+Losses, kg/ha	Pertes, kg/ha
+Observed	Observé
+How much	Quantité
+Counted	Compté

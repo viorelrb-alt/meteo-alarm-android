@@ -1,5 +1,6 @@
-Praegune versioon: v.3.029.01 · 30.12.2026
+Praegune versioon: v.3.030 · 30.12.2026
 » Lühidalt, mida see versioon toob:
+»+ 3.030 @f3 Põhjalikum päevik|Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 »+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.
 »+ 2.334 @houses Kogu Euroopa ja USA|Lisage kohti Euroopas ja USA-s, kaardid töötavad ka võrguta.
 »+ 2.340 @bigcompass Tagasitee|Kui eksite, lähete oma jälge mööda tagasi, ka võrguta.
@@ -10,6 +11,8 @@ Praegune versioon: v.3.029.01 · 30.12.2026
 »* 3.029.01 Kasutajaliidese täiustused
 »* 3.029 Kasutajaliidese täiustused
 »* 3.028.02 Parandused ja stabiilsem töö
+»@f3 Fermier 3.0 · täielik päevik|Külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.
+»@today Proovikuupäev|„Proovikuupäev“ laseb näidistel elada sinu valitud päevas.
 »@info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
 »@map Kaart viimasel põllul|Kaart avaneb viimati avatud põllul või, kui sellist pole, seal, kus oled. Põldude kaardid on sama kõrged kui kohtade kaardid.
 »@parcel Põllu kuju|Põllukaart näitab põllu kuju teksti taga ja väikest värvilist riba nagu valgusfoor (roheline, kollane, punane).

@@ -123,9 +123,24 @@ final class ParcelList {
 				act.jurnal3();
 			}
 		});
+		TextView trial = k.button(Tr.t("Trial date", "Data de probă"), false);
+		trial.setMinHeight(k.px(44));
+		trial.setPadding(k.px(18), 0, k.px(18), 0);
+		trial.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				act.trialDay(new Runnable() {
+					public void run() {
+						show();
+					}
+				});
+			}
+		});
 		r.addView(again);
+		r.addView(trial);
 		r.addView(log);
 		b.addView(r, k.lp(-1, -2, 10));
+		String day = Demo3.day(act);
+		if (day.length() == 10) b.addView(k.text(Tr.t("Trial date: %s", "Dată de probă: %s").replace("%s", Farm3Page.longDay(day)), 14, k.accent, true), k.lp(-1, -2, 8));
 		return b;
 	}
 
@@ -478,7 +493,7 @@ final class ParcelList {
 			}
 			Farm.Data d = Parcels.data(act, p.id);
 			if (d != null) {
-				int cur = d.nowIndex(Calendar.getInstance());
+				int cur = d.nowIndex(Crops.now());
 				double t = cur >= 0 && d.has(cur) ? d.temp[cur] : d.cTemp;
 				if (!Double.isNaN(t)) o.temp = Math.round(imp ? t * 9 / 5 + 32 : t) + "°";
 				if (cur >= 0) {

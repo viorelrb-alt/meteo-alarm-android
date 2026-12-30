@@ -3445,3 +3445,65 @@ Interface improvements	Mejoras de la interfaz
 Fixes and more stable running	Correcciones y funcionamiento más estable
 Faster data updates	Actualización de datos más rápida
 Under About › What's new you see the short list first; Details adds the full one.	En Acerca de › Novedades ves primero la lista corta; «Detalles» añade la completa.
+Moisture, % (optional)	Humedad, % (opcional)
+Losses, kg/ha (optional)	Pérdidas, kg/ha (opcional)
+crop lodged at the edge	cultivo encamado en el borde
+Observation	Observación
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	El diario completo: en la siembra puedes añadir la densidad, las hileras y el abono; «Nota» tiene Observación para malas hierbas, enfermedades, plagas y plantas por m²; en la cosecha puedes anotar la humedad y las pérdidas. La avena está en la lista de cultivos.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	«Fecha de prueba», en la pantalla de parcelas de ejemplo: elige un día y los ejemplos actúan como ese día, con el tiempo del mismo día del año anterior. «Volver a hoy» la termina.
+Trial date: %s	Fecha de prueba: %s
+The weather is that of %s.	El tiempo es el del %s.
+Another day	Otra fecha
+Back to today	Volver a hoy
+Observations	Observaciones
+No estimated harvest date for this crop	Sin fecha estimada de cosecha para este cultivo
+Density, %s	Densidad, %s
+Between rows, cm	Entre hileras, cm
+Fertiliser (optional)	Abono (opcional)
+Amount, kg/ha	Cantidad, kg/ha
+Density and rows	Densidad e hileras
+Between rows	Entre hileras
+Fertiliser	Abono
+What did you see?	¿Qué has visto?
+Which one (optional)	Cuál (opcional)
+How much?	¿Cuánto?
+When did you count?	¿Cuándo contaste?
+Plants per m²	Plantas por m²
+Write the number of plants.	Escribe el número de plantas.
+Observation: noted in the journal	Observación: anotada en el diario
+Observation holds the weeds, diseases, pests and plants per m² you saw.	En Observación anotas las malas hierbas, enfermedades, plagas y plantas por m² que viste.
+“Trial date” lets the examples live on a day you choose.	«Fecha de prueba» hace que los ejemplos vivan el día que elijas.
+Trial date	Fecha de prueba
+Choose a day and the example parcels behave as if it were that day.	Elige un día y las parcelas de ejemplo actuarán como ese día.
+Trial day	Día de prueba
+Autumn sowing	Siembra de otoño
+Spring	Primavera
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	El tiempo se toma del mismo día del año anterior. Lo que anotas queda en los ejemplos. Tus parcelas no se tocan.
+Could not get the weather	No se pudo descargar el tiempo
+Density, observations, moisture, losses and a trial date.	Densidad, observaciones, humedad, pérdidas y fecha de prueba.
+Fermier 3.0 · the full journal	Fermier 3.0 · el diario completo
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Solo con Fermier 3.0 activado. En la siembra, los dos botones «+» añaden la densidad, la distancia entre hileras y el abono. «Nota» tiene Observación: malas hierbas, enfermedades, plagas o plantas por m². En la cosecha puedes anotar la humedad del grano y las pérdidas. La avena no tiene fases ni fecha de cosecha estimadas. «Fecha de prueba» hace que los ejemplos vivan un día elegido, con el tiempo del año anterior; tus parcelas no se tocan.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Para la avena la aplicación no estima grados-día, fases ni fecha de cosecha: no se hallaron umbrales confirmados.
+Spring cereals	Cereales de primavera
+plants/ha	plantas/ha
+seeds/m²	granos/m²
+Weeds	Malas hierbas
+Diseases	Enfermedades
+Pests	Plagas
+Little	Poco
+A lot	Mucho
+Medium	Medio
+After winter	Tras el invierno
+At emergence	En la nascencia
+rows %s cm	hileras %s cm
+fertiliser	abono
+moisture %s %	humedad %s %
+losses %s kg/ha	pérdidas %s kg/ha
+Density	Densidad
+Density unit	Unidad de densidad
+Fertiliser, kg/ha	Abono, kg/ha
+Moisture, %	Humedad, %
+Losses, kg/ha	Pérdidas, kg/ha
+Observed	Observado
+How much	Cuánto
+Counted	Contado

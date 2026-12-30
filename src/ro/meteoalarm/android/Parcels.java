@@ -419,7 +419,8 @@ final class Parcels {
 	 * kept one, null when none).
 	 */
 	static String season(Context ctx, Parcel p, boolean download) {
-		Calendar now = Calendar.getInstance();
+		boolean example = Demo3.isExample(p.id);
+		Calendar now = example ? ro.meteoalarm.android.core.Crops.now() : Calendar.getInstance();
 		String today = Farm.date(now, 0), start = seasonStart(p, today);
 		if (start.length() == 0) return null;
 		String key = start + "|" + today + "|" + p.lat + "|" + p.lon, kept = Fetcher.read(ctx, seasonFile(p.id));
@@ -428,7 +429,12 @@ final class Parcels {
 		try {
 			String from = ro.meteoalarm.android.core.Agro.plus(start, -365), to = Farm.date(now, -2);
 			if (from.compareTo(to) > 0) return kept;
-			String json = Weather.get(ro.meteoalarm.android.core.Agro.archiveUrl(p.lat, p.lon, from, to, tz()));
+			// v3.030: on a trial day the season is read a year earlier and moved forward
+			String trial = example ? ro.meteoalarm.android.core.Crops.testDay() : "";
+			int shift = trial.length() == 0 ? 0 : ro.meteoalarm.android.core.Agro.between(Demo3.lastYear(trial), trial);
+			String json = Weather.get(ro.meteoalarm.android.core.Agro.archiveUrl(p.lat, p.lon, ro.meteoalarm.android.core.Agro.plus(from, -shift),
+					ro.meteoalarm.android.core.Agro.plus(to, -shift), tz()));
+			if (shift != 0) json = ro.meteoalarm.android.core.Agro.shiftDates(json, shift);
 			Fetcher.write(ctx, seasonFile(p.id), json);
 			prefs(ctx).edit().putString("ps_" + p.id, key).apply();
 			Log.i(ctx, "FERMIER", "sezonul parcelei " + p.name + " descărcat: " + from + " – " + to);
@@ -453,10 +459,19 @@ final class Parcels {
 	 * the statistics; throws when Open-Meteo does not answer.
 	 */
 	static Farm.Data fetch(Context ctx, Parcel p) throws Exception {
-		String json = Weather.get(Farm.url(p.lat, p.lon, tz(), Farm.KEEP_DAYS, Farm.AHEAD));
+		boolean example = Demo3.isExample(p.id);
+		String trial = example ? ro.meteoalarm.android.core.Crops.testDay() : "";
+		String json;
+		if (trial.length() > 0) {
+			// v3.030: the trial day's weather is the one of the same day of the year before (the archive)
+			String then = Demo3.lastYear(trial);
+			json = ro.meteoalarm.android.core.Agro.shiftDates(Weather.get(ro.meteoalarm.android.core.Agro.archiveHourlyUrl(p.lat, p.lon,
+					ro.meteoalarm.android.core.Agro.plus(then, -Farm.KEEP_DAYS), ro.meteoalarm.android.core.Agro.plus(then, Farm.AHEAD), tz())),
+					ro.meteoalarm.android.core.Agro.between(then, trial));
+		} else json = Weather.get(Farm.url(p.lat, p.lon, tz(), Farm.KEEP_DAYS, Farm.AHEAD));
 		Farm.Data d = Farm.parse(json);
 		Fetcher.write(ctx, dataFile(p.id), json);
-		Calendar now = Calendar.getInstance();
+		Calendar now = example ? ro.meteoalarm.android.core.Crops.now() : Calendar.getInstance();
 		String today = Farm.date(now, 0), oldest = Farm.date(now, -Farm.KEEP_DAYS);
 		Fetcher.write(ctx, statsFile(p.id), Farm.merge(stats(ctx, p.id), Farm.days(d, today), oldest));
 		prefs(ctx).edit().putLong("pf_" + p.id, System.currentTimeMillis()).apply();
@@ -534,7 +549,7 @@ final class Parcels {
 	 */
 	static void harvestAsk(Context ctx, Parcel p) {
 		try {
-			String today = ro.meteoalarm.android.core.Crops.today();
+			String today = ro.meteoalarm.android.core.Crops.realToday();
 			SharedPreferences sp = prefs(ctx);
 			if (today.equals(sp.getString("ph_" + p.id, ""))) return;
 			ro.meteoalarm.android.core.Crops.State st = CropStore.state(ctx, p);

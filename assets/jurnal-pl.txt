@@ -1,5 +1,6 @@
-Obecna wersja: v.3.029.01 · 30.12.2026
+Obecna wersja: v.3.030 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
+»+ 3.030 @f3 Pełniejszy dziennik|Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
 »+ 3.020 @f3 Rolnik 3.0|Zapisz oprysk, siew i zbiór kilkoma dotknięciami.
 »+ 2.334 @houses Cała Europa i USA|Dodawaj miejscowości z Europy i USA, z mapami działającymi bez internetu.
 »+ 2.340 @bigcompass Droga powrotna|Gdy się zgubisz, wrócisz po swoim śladzie, także bez internetu.
@@ -10,6 +11,8 @@ Obecna wersja: v.3.029.01 · 30.12.2026
 »* 3.029.01 Ulepszenia interfejsu
 »* 3.029 Ulepszenia interfejsu
 »* 3.028.02 Poprawki i stabilniejsze działanie
+»@f3 Fermier 3.0 · pełny dziennik|Przy siewie możesz dodać obsadę, rzędy i nawóz; „Notatka” ma Obserwację dla chwastów, chorób, szkodników i roślin na m²; przy zbiorze możesz zapisać wilgotność i straty. Owies jest na liście upraw.
+»@today Data próbna|„Data próbna” pozwala przykładom żyć w wybranym dniu.
 »@info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
 »@map Mapa na ostatniej działce|Mapa otwiera się na ostatnio otwartej działce albo, jeśli nie ma takiej, tam, gdzie jesteś. Karty działek mają taką samą wysokość jak karty miejscowości.
 »@parcel Kształt działki|Karta działki pokazuje jej kształt za tekstem i mały kolorowy pasek jak sygnalizator (zielony, żółty, czerwony).

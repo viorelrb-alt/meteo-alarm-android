@@ -3262,3 +3262,65 @@ Interface improvements	Arayüz iyileştirmeleri
 Fixes and more stable running	Düzeltmeler ve daha kararlı çalışma
 Faster data updates	Daha hızlı veri güncelleme
 Under About › What's new you see the short list first; Details adds the full one.	Hakkında › Yenilikler bölümünde önce kısa liste görünür; “Ayrıntılar” tam listeyi ekler.
+Moisture, % (optional)	Nem, % (isteğe bağlı)
+Losses, kg/ha (optional)	Kayıp, kg/ha (isteğe bağlı)
+crop lodged at the edge	kenarda yatmış ekin
+Observation	Gözlem
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Tam günlük: ekimde sıklık, sıralar ve gübre ekleyebilirsin; “Not” içinde yabancı ot, hastalık, zararlı ve m² başına bitki için Gözlem var; hasatta nem ve kaybı yazabilirsin. Yulaf ürün listesinde.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	Örnek parseller ekranındaki “Deneme tarihi”: bir gün seç, örnekler o günmüş gibi davranır, hava bir önceki yılın aynı günününkidir. “Bugüne dön” bunu bitirir.
+Trial date: %s	Deneme tarihi: %s
+The weather is that of %s.	Hava %s tarihindendir.
+Another day	Başka tarih
+Back to today	Bugüne dön
+Observations	Gözlemler
+No estimated harvest date for this crop	Bu ürün için tahmini hasat tarihi yok
+Density, %s	Sıklık, %s
+Between rows, cm	Sıra arası, cm
+Fertiliser (optional)	Gübre (isteğe bağlı)
+Amount, kg/ha	Miktar, kg/ha
+Density and rows	Sıklık ve sıralar
+Between rows	Sıra arası
+Fertiliser	Gübre
+What did you see?	Ne gördün?
+Which one (optional)	Hangisi (isteğe bağlı)
+How much?	Ne kadar?
+When did you count?	Ne zaman saydın?
+Plants per m²	m² başına bitki
+Write the number of plants.	Bitki sayısını yaz.
+Observation: noted in the journal	Gözlem: günlüğe yazıldı
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Gözlem’e gördüğün yabancı ot, hastalık, zararlı ve m² başına bitkiyi yazarsın.
+“Trial date” lets the examples live on a day you choose.	“Deneme tarihi” örnekleri seçtiğin günde yaşatır.
+Trial date	Deneme tarihi
+Choose a day and the example parcels behave as if it were that day.	Bir gün seç; örnek parseller o günmüş gibi davranır.
+Trial day	Deneme günü
+Autumn sowing	Güz ekimi
+Spring	İlkbahar
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Hava bir önceki yılın aynı gününden alınır. Notların örneklerde kalır. Kendi parsellerine dokunulmaz.
+Could not get the weather	Hava durumu indirilemedi
+Density, observations, moisture, losses and a trial date.	Sıklık, gözlemler, nem, kayıp ve deneme tarihi.
+Fermier 3.0 · the full journal	Fermier 3.0 · tam günlük
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Yalnız Fermier 3.0 açıkken. Ekimde iki “+” düğmesi sıklığı, sıra arasını ve gübreyi ekler. “Not” içinde Gözlem var: yabancı ot, hastalık, zararlı veya m² başına bitki. Hasatta tane nemini ve kaybı yazabilirsin. Yulaf için tahmini evre ve hasat tarihi yoktur. “Deneme tarihi” örnekleri seçilen günde, geçen yılın havasıyla yaşatır; kendi parsellerine dokunulmaz.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Yulaf için uygulama sıcaklık toplamı, evre ya da hasat tarihi tahmin etmez: doğrulanmış eşik bulunamadı.
+Spring cereals	Yazlık tahıllar
+plants/ha	bitki/ha
+seeds/m²	tohum/m²
+Weeds	Yabancı otlar
+Diseases	Hastalıklar
+Pests	Zararlılar
+Little	Az
+A lot	Çok
+Medium	Orta
+After winter	Kıştan sonra
+At emergence	Çıkışta
+rows %s cm	sıra %s cm
+fertiliser	gübre
+moisture %s %	nem %s %
+losses %s kg/ha	kayıp %s kg/ha
+Density	Sıklık
+Density unit	Sıklık birimi
+Fertiliser, kg/ha	Gübre, kg/ha
+Moisture, %	Nem, %
+Losses, kg/ha	Kayıp, kg/ha
+Observed	Gözlenen
+How much	Ne kadar
+Counted	Sayım

@@ -3328,3 +3328,65 @@ Interface improvements	Forbedringer af brugerfladen
 Fixes and more stable running	Rettelser og mere stabil drift
 Faster data updates	Hurtigere opdatering af data
 Under About › What's new you see the short list first; Details adds the full one.	Under Om › Nyheder ser du først den korte liste; „Detaljer“ tilføjer den fulde.
+Moisture, % (optional)	Vandindhold, % (valgfrit)
+Losses, kg/ha (optional)	Tab, kg/ha (valgfrit)
+crop lodged at the edge	lejesæd i kanten
+Observation	Observation
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Den fulde journal: ved såning kan du tilføje plantetæthed, rækker og gødning; “Note” har Observation for ukrudt, sygdomme, skadedyr og planter pr. m²; ved høst kan du skrive vandindhold og tab. Havre er på afgrødelisten.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	“Testdato” på skærmen med eksempelmarker: vælg en dag, og eksemplerne opfører sig som den dag, med vejret fra samme dag året før. “Tilbage til i dag” afslutter den.
+Trial date: %s	Testdato: %s
+The weather is that of %s.	Vejret er fra %s.
+Another day	Anden dato
+Back to today	Tilbage til i dag
+Observations	Observationer
+No estimated harvest date for this crop	Ingen anslået høstdato for denne afgrøde
+Density, %s	Tæthed, %s
+Between rows, cm	Mellem rækker, cm
+Fertiliser (optional)	Gødning (valgfrit)
+Amount, kg/ha	Mængde, kg/ha
+Density and rows	Tæthed og rækker
+Between rows	Mellem rækker
+Fertiliser	Gødning
+What did you see?	Hvad har du set?
+Which one (optional)	Hvilken (valgfrit)
+How much?	Hvor meget?
+When did you count?	Hvornår talte du?
+Plants per m²	Planter pr. m²
+Write the number of plants.	Skriv antallet af planter.
+Observation: noted in the journal	Observation: noteret i journalen
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Under Observation noterer du ukrudt, sygdomme, skadedyr og planter pr. m², du har set.
+“Trial date” lets the examples live on a day you choose.	“Testdato” lader eksemplerne leve på en dag, du vælger.
+Trial date	Testdato
+Choose a day and the example parcels behave as if it were that day.	Vælg en dag, og eksempelmarkerne opfører sig som den dag.
+Trial day	Testdag
+Autumn sowing	Efterårssåning
+Spring	Forår
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Vejret hentes fra samme dag året før. Dine noter bliver i eksemplerne. Dine egne marker røres ikke.
+Could not get the weather	Vejret kunne ikke hentes
+Density, observations, moisture, losses and a trial date.	Tæthed, observationer, vandindhold, tab og testdato.
+Fermier 3.0 · the full journal	Fermier 3.0 · den fulde journal
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Kun med Fermier 3.0 slået til. Ved såning tilføjer de to “+”-knapper plantetæthed, rækkeafstand og gødning. “Note” har Observation: ukrudt, sygdomme, skadedyr eller planter pr. m². Ved høst kan du skrive kornets vandindhold og tab. Havre har ingen anslåede stadier eller høstdato. “Testdato” lader eksemplerne leve på en valgt dag med vejret fra året før; dine egne marker røres ikke.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	For havre anslår appen ikke graddage, stadier eller høstdato: der blev ikke fundet bekræftede tærskler.
+Spring cereals	Vårsæd
+plants/ha	planter/ha
+seeds/m²	kerner/m²
+Weeds	Ukrudt
+Diseases	Sygdomme
+Pests	Skadedyr
+Little	Lidt
+A lot	Meget
+Medium	Middel
+After winter	Efter vinteren
+At emergence	Ved fremspiring
+rows %s cm	rækker %s cm
+fertiliser	gødning
+moisture %s %	vandindhold %s %
+losses %s kg/ha	tab %s kg/ha
+Density	Tæthed
+Density unit	Enhed for tæthed
+Fertiliser, kg/ha	Gødning, kg/ha
+Moisture, %	Vandindhold, %
+Losses, kg/ha	Tab, kg/ha
+Observed	Observeret
+How much	Hvor meget
+Counted	Talt

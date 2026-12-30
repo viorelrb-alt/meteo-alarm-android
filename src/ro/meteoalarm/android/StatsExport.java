@@ -109,7 +109,7 @@ final class StatsExport {
 		out.add(new String[] { Tr.t("Soil temperature 6 / 18 cm", "Temperatura solului 6 / 18 cm"), s.degU(d.soilT6[cur]) + " / " + s.degU(d.soilT18[cur]) });
 		out.add(new String[] { Tr.t("Surface moisture 0–1 cm", "Umiditate suprafață 0–1 cm"), Double.isNaN(d.soilM1[cur]) ? "–" : Math.round(d.soilM1[cur] * 100) + " %" });
 
-		if (s.crop != null && s.p.sow.length() == 10) {
+		if (s.crop != null && !s.crop.noGdd() && s.p.sow.length() == 10) {
 			out.add(new String[] { Tr.t("Season", "Sezon") });
 			List<double[]> now = s.days.cum(s.seasonStart, s.today, s.crop.base, s.crop.cap);
 			List<double[]> last = s.days.cum(Agro.plus(s.seasonStart, -365), Agro.plus(s.today, -365), s.crop.base, s.crop.cap);
@@ -144,7 +144,7 @@ final class StatsExport {
 		if (s.cur < 0) return out;
 		for (int k = s.cur; k < Math.min(d.size(), s.cur + 72); k++)
 			out.add(new String[] { s.dayMonth(d.dateOf(k)) + " " + s.clock(k), s.deg(d.temp[k]), Math.round(nz(d.hum[k])) + "%", s.kmh(d.wind[k]), s.kmh(d.gust[k]),
-					s.f1(Agro.deltaT(d, k)), String.valueOf(Math.max(0, Agro.score(d, k))), Math.round(nz(d.prob[k])) + "%", s.f1(nz(d.precip[k])),
+					s.f1(Agro.deltaT(d, k)), String.valueOf(Math.max(0, Agro.score(d, k))), Double.isNaN(d.prob[k]) ? "–" : Math.round(d.prob[k]) + "%", s.f1(nz(d.precip[k])),
 					Agro.wet(d, k) ? Tr.t("yes", "da") : "–" });
 		return out;
 	}
@@ -161,7 +161,7 @@ final class StatsExport {
 			String date = d.dDate[k];
 			if (date == null || date.compareTo(Agro.plus(s.today, 7)) > 0) continue;
 			out.add(new String[] { s.dayMonth(date) + (date.compareTo(s.today) > 0 ? " *" : ""), s.deg(d.dMax[k]), s.deg(d.dMin[k]), s.mm(d.dRain[k]), s.f1(Agro.et0(d, k, s.p.lat)),
-					s.f1(Agro.gdd(d.dMax[k], d.dMin[k], base, cap)) });
+					s.crop != null && s.crop.noGdd() ? "–" : s.f1(Agro.gdd(d.dMax[k], d.dMin[k], base, cap)) });
 		}
 		return out;
 	}
@@ -441,7 +441,7 @@ final class StatsExport {
 			Parcels.Parcel q = CropStore.asParcel(s.whole, s.cst, k);
 			Agro.Crop crop = q.crop();
 			String start = Parcels.seasonStart(q, s.today);
-			if (crop == null || start.length() == 0) continue;
+			if (crop == null || crop.noGdd() || start.length() == 0) continue;
 			double g = Crops.sum(crop, start, s.today, s.days);
 			String who = s.cst.split() ? q.subCode + " · " + crop.name() : crop.name();
 			out.add(who + ": " + Tr.t("GDD since ", "GDD de la ") + s.longDate(start) + " " + (Double.isNaN(g) ? "—" : Math.round(g) + " °C·" + Tr.t("days", "zile")));

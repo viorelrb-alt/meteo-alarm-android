@@ -3328,3 +3328,65 @@ Interface improvements	Melhorias na interface
 Fixes and more stable running	Correções e funcionamento mais estável
 Faster data updates	Atualização de dados mais rápida
 Under About › What's new you see the short list first; Details adds the full one.	Em Acerca de › Novidades vê primeiro a lista curta; «Detalhes» acrescenta a completa.
+Moisture, % (optional)	Humidade, % (opcional)
+Losses, kg/ha (optional)	Perdas, kg/ha (opcional)
+crop lodged at the edge	seara acamada na borda
+Observation	Observação
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	O diário completo: na sementeira pode juntar a densidade, as linhas e o adubo; «Nota» tem Observação para infestantes, doenças, pragas e plantas por m²; na colheita pode anotar a humidade e as perdas. A aveia está na lista de culturas.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	«Data de teste», no ecrã das parcelas de exemplo: escolha um dia e os exemplos comportam-se como nesse dia, com o tempo do mesmo dia do ano anterior. «Voltar a hoje» termina.
+Trial date: %s	Data de teste: %s
+The weather is that of %s.	O tempo é o de %s.
+Another day	Outra data
+Back to today	Voltar a hoje
+Observations	Observações
+No estimated harvest date for this crop	Sem data de colheita estimada para esta cultura
+Density, %s	Densidade, %s
+Between rows, cm	Entre linhas, cm
+Fertiliser (optional)	Adubo (opcional)
+Amount, kg/ha	Quantidade, kg/ha
+Density and rows	Densidade e linhas
+Between rows	Entre linhas
+Fertiliser	Adubo
+What did you see?	O que viu?
+Which one (optional)	Qual (opcional)
+How much?	Quanto?
+When did you count?	Quando contou?
+Plants per m²	Plantas por m²
+Write the number of plants.	Escreva o número de plantas.
+Observation: noted in the journal	Observação: anotada no diário
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Em Observação anota as infestantes, doenças, pragas e plantas por m² que viu.
+“Trial date” lets the examples live on a day you choose.	«Data de teste» faz os exemplos viver no dia que escolher.
+Trial date	Data de teste
+Choose a day and the example parcels behave as if it were that day.	Escolha um dia e as parcelas de exemplo comportam-se como nesse dia.
+Trial day	Dia de teste
+Autumn sowing	Sementeira de outono
+Spring	Primavera
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	O tempo é o do mesmo dia do ano anterior. O que anota fica nos exemplos. As suas parcelas não são alteradas.
+Could not get the weather	Não foi possível obter o tempo
+Density, observations, moisture, losses and a trial date.	Densidade, observações, humidade, perdas e data de teste.
+Fermier 3.0 · the full journal	Fermier 3.0 · o diário completo
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Só com o Fermier 3.0 ligado. Na sementeira, os dois botões «+» juntam a densidade, a distância entre linhas e o adubo. «Nota» tem Observação: infestantes, doenças, pragas ou plantas por m². Na colheita pode anotar a humidade do grão e as perdas. A aveia não tem fases nem data de colheita estimadas. «Data de teste» faz os exemplos viver num dia escolhido, com o tempo do ano anterior; as suas parcelas não são alteradas.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Para a aveia a aplicação não estima graus-dia, fases nem data de colheita: não foram encontrados limiares confirmados.
+Spring cereals	Cereais de primavera
+plants/ha	plantas/ha
+seeds/m²	sementes/m²
+Weeds	Infestantes
+Diseases	Doenças
+Pests	Pragas
+Little	Pouco
+A lot	Muito
+Medium	Médio
+After winter	Após o inverno
+At emergence	À emergência
+rows %s cm	linhas %s cm
+fertiliser	adubo
+moisture %s %	humidade %s %
+losses %s kg/ha	perdas %s kg/ha
+Density	Densidade
+Density unit	Unidade de densidade
+Fertiliser, kg/ha	Adubo, kg/ha
+Moisture, %	Humidade, %
+Losses, kg/ha	Perdas, kg/ha
+Observed	Observado
+How much	Quanto
+Counted	Contado

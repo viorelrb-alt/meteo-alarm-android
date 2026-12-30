@@ -3328,3 +3328,65 @@ Interface improvements	Titjib fl-interfaċċja
 Fixes and more stable running	Tiswijiet u tħaddim aktar stabbli
 Faster data updates	Aġġornament tad-dejta aktar mgħaġġel
 Under About › What's new you see the short list first; Details adds the full one.	F’Dwar › X'hemm ġdid l-ewwel tara l-lista qasira; “Dettalji” iżżid dik sħiħa.
+Moisture, % (optional)	Umdità, % (mhux obbligatorju)
+Losses, kg/ha (optional)	Telf, kg/ha (mhux obbligatorju)
+crop lodged at the edge	wiċċ mimdud max-xifer
+Observation	Osservazzjoni
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Id-djarju sħiħ: fiż-żrigħ tista’ żżid id-densità, il-filati u l-fertilizzant; “Nota” għandha Osservazzjoni għal ħaxix ħażin, mard, organiżmi ta’ ħsara u pjanti f’kull m²; fil-ħsad tista’ tikteb l-umdità u t-telf. Il-ħafur jinsab fil-lista tal-uċuħ.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	“Data ta’ prova”, fuq l-iskrin tal-għelieqi ta’ eżempju: agħżel jum u l-eżempji jġibu ruħhom bħal dak il-jum, bit-temp tal-istess jum sena qabel. “Lura għal-lum” ittemmha.
+Trial date: %s	Data ta’ prova: %s
+The weather is that of %s.	It-temp huwa ta’ %s.
+Another day	Data oħra
+Back to today	Lura għal-lum
+Observations	Osservazzjonijiet
+No estimated harvest date for this crop	L-ebda data stmata tal-ħsad għal dan il-wiċċ
+Density, %s	Densità, %s
+Between rows, cm	Bejn il-filati, cm
+Fertiliser (optional)	Fertilizzant (mhux obbligatorju)
+Amount, kg/ha	Ammont, kg/ha
+Density and rows	Densità u filati
+Between rows	Bejn il-filati
+Fertiliser	Fertilizzant
+What did you see?	X’rajt?
+Which one (optional)	Liema (mhux obbligatorju)
+How much?	Kemm?
+When did you count?	Meta għadditt?
+Plants per m²	Pjanti f’kull m²
+Write the number of plants.	Ikteb in-numru ta’ pjanti.
+Observation: noted in the journal	Osservazzjoni: miktuba fid-djarju
+Observation holds the weeds, diseases, pests and plants per m² you saw.	F’Osservazzjoni tikteb il-ħaxix ħażin, il-mard, l-organiżmi ta’ ħsara u l-pjanti f’kull m² li rajt.
+“Trial date” lets the examples live on a day you choose.	“Data ta’ prova” tħalli l-eżempji jgħixu f’jum li tagħżel.
+Trial date	Data ta’ prova
+Choose a day and the example parcels behave as if it were that day.	Agħżel jum u l-għelieqi ta’ eżempju jġibu ruħhom bħal dak il-jum.
+Trial day	Jum ta’ prova
+Autumn sowing	Żrigħ tal-ħarifa
+Spring	Rebbiegħa
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	It-temp jittieħed mill-istess jum sena qabel. In-noti tiegħek jibqgħu fl-eżempji. L-għelieqi tiegħek ma jintmessux.
+Could not get the weather	It-temp ma setax jitniżżel
+Density, observations, moisture, losses and a trial date.	Densità, osservazzjonijiet, umdità, telf u data ta’ prova.
+Fermier 3.0 · the full journal	Fermier 3.0 · id-djarju sħiħ
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Biss b’Fermier 3.0 mixgħul. Fiż-żrigħ iż-żewġ buttuni “+” iżidu d-densità, id-distanza bejn il-filati u l-fertilizzant. “Nota” għandha Osservazzjoni: ħaxix ħażin, mard, organiżmi ta’ ħsara jew pjanti f’kull m². Fil-ħsad tista’ tikteb l-umdità tal-qamħ u t-telf. Il-ħafur m’għandux stadji jew data tal-ħsad stmati. “Data ta’ prova” tħalli l-eżempji jgħixu f’jum magħżul bit-temp tas-sena ta’ qabel; l-għelieqi tiegħek ma jintmessux.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Għall-ħafur l-app ma tistmax gradi-jiem, stadji jew data tal-ħsad: ma nstabux limiti kkonfermati.
+Spring cereals	Ċereali tar-rebbiegħa
+plants/ha	pjanti/ha
+seeds/m²	żerriegħa/m²
+Weeds	Ħaxix ħażin
+Diseases	Mard
+Pests	Organiżmi ta’ ħsara
+Little	Ftit
+A lot	Ħafna
+Medium	Medju
+After winter	Wara x-xitwa
+At emergence	Meta jinbet
+rows %s cm	filati %s cm
+fertiliser	fertilizzant
+moisture %s %	umdità %s %
+losses %s kg/ha	telf %s kg/ha
+Density	Densità
+Density unit	Unità tad-densità
+Fertiliser, kg/ha	Fertilizzant, kg/ha
+Moisture, %	Umdità, %
+Losses, kg/ha	Telf, kg/ha
+Observed	Osservat
+How much	Kemm
+Counted	Magħdud

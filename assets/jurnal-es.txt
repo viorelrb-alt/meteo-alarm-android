@@ -1,5 +1,6 @@
-Versión actual: v.3.029.01 · 30.12.2026
+Versión actual: v.3.030 · 30.12.2026
 » En resumen, lo que trae esta versión:
+»+ 3.030 @f3 Un diario más completo|Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Anota fumigación, siembra y cosecha con pocos toques.
 »+ 2.334 @houses Toda Europa y EE. UU.|Añade localidades de Europa y EE. UU., con mapas que funcionan sin internet.
 »+ 2.340 @bigcompass El camino de vuelta|Si te pierdes, vuelves por tu rastro, incluso sin internet.
@@ -10,6 +11,8 @@ Versión actual: v.3.029.01 · 30.12.2026
 »* 3.029.01 Mejoras de la interfaz
 »* 3.029 Mejoras de la interfaz
 »* 3.028.02 Correcciones y funcionamiento más estable
+»@f3 Fermier 3.0 · el diario completo|En la siembra puedes añadir la densidad, las hileras y el abono; «Nota» tiene Observación para malas hierbas, enfermedades, plagas y plantas por m²; en la cosecha puedes anotar la humedad y las pérdidas. La avena está en la lista de cultivos.
+»@today Fecha de prueba|«Fecha de prueba» hace que los ejemplos vivan el día que elijas.
 »@info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».
 »@map Mapa en la última parcela|El mapa se abre en la última parcela abierta o, si no hay ninguna, donde estás. Las tarjetas de parcela tienen la altura de las de localidades.
 »@parcel Forma de la parcela|La tarjeta de la parcela muestra su forma detrás del texto y una barra de color como un semáforo (verde, amarillo, rojo).

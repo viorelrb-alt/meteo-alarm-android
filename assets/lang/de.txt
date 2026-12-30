@@ -3328,3 +3328,65 @@ Interface improvements	Verbesserungen der Oberfläche
 Fixes and more stable running	Korrekturen und stabilerer Betrieb
 Faster data updates	Schnellere Datenaktualisierung
 Under About › What's new you see the short list first; Details adds the full one.	Unter Über › Was ist neu sehen Sie zuerst die kurze Liste; „Details“ fügt die vollständige hinzu.
+Moisture, % (optional)	Feuchte, % (optional)
+Losses, kg/ha (optional)	Verluste, kg/ha (optional)
+crop lodged at the edge	Lager am Feldrand
+Observation	Beobachtung
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Das volle Journal: Bei der Saat kannst du Saatdichte, Reihen und Dünger ergänzen; „Notiz“ hat Beobachtung für Unkraut, Krankheiten, Schädlinge und Pflanzen pro m²; bei der Ernte kannst du Feuchte und Verluste eintragen. Hafer steht in der Kulturliste.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Testdatum“ auf der Seite der Beispielflächen: Wähle einen Tag, und die Beispiele verhalten sich wie an diesem Tag, mit dem Wetter desselben Tages im Vorjahr. „Zurück zu heute“ beendet es.
+Trial date: %s	Testdatum: %s
+The weather is that of %s.	Das Wetter ist vom %s.
+Another day	Anderes Datum
+Back to today	Zurück zu heute
+Observations	Beobachtungen
+No estimated harvest date for this crop	Für diese Kultur wird kein Erntetermin geschätzt
+Density, %s	Saatdichte, %s
+Between rows, cm	Reihenabstand, cm
+Fertiliser (optional)	Dünger (optional)
+Amount, kg/ha	Menge, kg/ha
+Density and rows	Dichte und Reihen
+Between rows	Reihenabstand
+Fertiliser	Dünger
+What did you see?	Was hast du gesehen?
+Which one (optional)	Welche Art (optional)
+How much?	Wie viel?
+When did you count?	Wann hast du gezählt?
+Plants per m²	Pflanzen pro m²
+Write the number of plants.	Gib die Zahl der Pflanzen ein.
+Observation: noted in the journal	Beobachtung: im Journal notiert
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Unter Beobachtung notierst du Unkraut, Krankheiten, Schädlinge und Pflanzen pro m².
+“Trial date” lets the examples live on a day you choose.	„Testdatum“ lässt die Beispiele an einem Tag deiner Wahl leben.
+Trial date	Testdatum
+Choose a day and the example parcels behave as if it were that day.	Wähle einen Tag, und die Beispielflächen verhalten sich wie an diesem Tag.
+Trial day	Testtag
+Autumn sowing	Herbstsaat
+Spring	Frühjahr
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Das Wetter stammt vom selben Tag des Vorjahres. Deine Einträge bleiben in den Beispielen. Deine Flächen bleiben unberührt.
+Could not get the weather	Wetter konnte nicht geladen werden
+Density, observations, moisture, losses and a trial date.	Saatdichte, Beobachtungen, Feuchte, Verluste und Testdatum.
+Fermier 3.0 · the full journal	Fermier 3.0 · das volle Journal
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Nur mit eingeschaltetem Fermier 3.0. Bei der Saat ergänzen die zwei „+“-Knöpfe Saatdichte, Reihenabstand und Dünger. „Notiz“ hat Beobachtung: Unkraut, Krankheiten, Schädlinge oder Pflanzen pro m². Bei der Ernte kannst du Kornfeuchte und Verluste eintragen. Für Hafer gibt es keine geschätzten Stadien und keinen Erntetermin. „Testdatum“ lässt die Beispiele an einem gewählten Tag mit dem Wetter des Vorjahres leben; deine Flächen bleiben unberührt.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Für Hafer schätzt die App keine Gradtage, Stadien oder Erntetermine: Es wurden keine bestätigten Schwellen gefunden.
+Spring cereals	Sommergetreide
+plants/ha	Pflanzen/ha
+seeds/m²	Körner/m²
+Weeds	Unkraut
+Diseases	Krankheiten
+Pests	Schädlinge
+Little	Wenig
+A lot	Viel
+Medium	Mittel
+After winter	Nach dem Winter
+At emergence	Beim Auflaufen
+rows %s cm	Reihen %s cm
+fertiliser	Dünger
+moisture %s %	Feuchte %s %
+losses %s kg/ha	Verluste %s kg/ha
+Density	Saatdichte
+Density unit	Einheit der Dichte
+Fertiliser, kg/ha	Dünger, kg/ha
+Moisture, %	Feuchte, %
+Losses, kg/ha	Verluste, kg/ha
+Observed	Beobachtet
+How much	Wie viel
+Counted	Gezählt

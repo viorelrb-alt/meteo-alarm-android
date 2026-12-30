@@ -1,11 +1,13 @@
 package ro.meteoalarm.android;
 
+import android.text.InputType;
 import android.graphics.Canvas;
 import android.graphics.Path;
 import android.graphics.RectF;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
@@ -161,6 +163,7 @@ final class Farm3Page {
 		int availW = Tour.pageW(act) - (land ? k.px(170) : 0);
 		int cols = availW >= k.px(land ? 600 : 760) ? 2 : 1;
 		List<View> items = content();
+		if (tab == 0 && Demo3.on(act) && Crops.testDay().length() == 10) items.add(0, trialCard());
 		int head = tab == JOURNAL || tab == HISTORY ? 1 : 0;
 		for (int i = 0; i < head && i < items.size(); i++) inner.addView(items.get(i), k.lp(-1, -2, 0));
 		items = new ArrayList<View>(items.subList(Math.min(head, items.size()), items.size()));
@@ -186,7 +189,7 @@ final class Farm3Page {
 
 	private String[] titles() {
 		java.text.SimpleDateFormat f = new java.text.SimpleDateFormat("EEEE, d MMM", new Locale(Tr.lang().equals("us") ? "en" : Tr.lang()));
-		String date = f.format(new java.util.Date());
+		String date = f.format(Crops.now().getTime());
 		date = date.substring(0, 1).toUpperCase(Locale.ROOT) + date.substring(1);
 		Parcels.Parcel p = Parcels.get(act, focus);
 		switch (tab) {
@@ -590,20 +593,70 @@ final class Farm3Page {
 		return c;
 	}
 
+	// ---- v3.030 (faza 3.d): the trial day ----
+
+	/** "15 Apr 2027" in the app's language. */
+	static String longDay(String iso) {
+		return new java.text.SimpleDateFormat("d MMM yyyy", new Locale(Tr.lang().equals("us") ? "en" : Tr.lang()))
+				.format(new java.util.Date(ro.meteoalarm.android.core.Agro.millis(iso)));
+	}
+
+	/** On "Today", while a trial day is on: which day, which weather, and the way back. */
+	private View trialCard() {
+		String day = Crops.testDay();
+		LinearLayout b = k.cardBox();
+		b.setBackground(k.round(Glass.alpha(k.accent, 0.12f), k.px(18), k.accent));
+		b.addView(k.text(Tr.t("Trial date: %s", "Dată de probă: %s").replace("%s", longDay(day)), 16, k.ink, true));
+		b.addView(k.text(Tr.t("The weather is that of %s.", "Vremea este cea din %s.").replace("%s", longDay(Demo3.lastYear(day))), 13, k.dim, false), k.lp(-1, -2, 2));
+		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		w.addView(word(null, Tr.t("Another day", "Altă dată"), false, new Runnable() {
+			public void run() {
+				act.trialDay(new Runnable() {
+					public void run() {
+						show(focus, tab);
+					}
+				});
+			}
+		}));
+		w.addView(word(null, Tr.t("Back to today", "Înapoi la azi"), false, new Runnable() {
+			public void run() {
+				Demo3.setDay(act, "");
+				show(focus, tab);
+				act.refetchExamples(new Runnable() {
+					public void run() {
+						show(focus, tab);
+					}
+				});
+			}
+		}));
+		b.addView(w, k.lp(-1, -2, 8));
+		return b;
+	}
+
 	// ---- Journal ----
 
 	private static final String[] KINDS = { "", Crops.TREAT, Crops.SOW, Crops.HARVEST };
 
 	private List<View> journal() {
 		List<View> out = new ArrayList<View>();
-		String[] names = { Tr.t("All", "Toate"), Tr.t("Sprayed", "Stropit"), Tr.t("Sown", "Semănat"), Tr.t("Harvested", "Recoltat"), Tr.t("Other", "Altele") };
+		String[] names = { Tr.t("All", "Toate"), Tr.t("Sprayed", "Stropit"), Tr.t("Sown", "Semănat"), Tr.t("Harvested", "Recoltat"), Tr.t("Observations", "Observații"),
+				Tr.t("Other", "Altele") };
 		LinearLayout f = k.col();
-		f.addView(k.chips(names, filter, new UiKit.Pick() {
+		final android.widget.HorizontalScrollView hs = (android.widget.HorizontalScrollView) k.chips(names, filter, new UiKit.Pick() {
 			public void pick(int i) {
 				filter = Math.max(0, i);
 				show(focus, JOURNAL);
 			}
-		}));
+		});
+		// v3.030: with six chips the picked one can be past the edge: it is brought into view
+		hs.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+				if (r - l == or - ol) return;
+				View on = ((ViewGroup) hs.getChildAt(0)).getChildAt(filter);
+				if (on != null) hs.scrollTo(Math.max(0, on.getRight() - (r - l)), 0);
+			}
+		});
+		f.addView(hs);
 		out.add(f);
 		final List<Object[]> rows = new ArrayList<Object[]>();
 		for (Parcels.Parcel p : Parcels.sorted(act))
@@ -611,7 +664,8 @@ final class Farm3Page {
 				if (e.kind.equals(Crops.CREATED) || e.kind.equals(Crops.SPLIT) || e.kind.equals(Crops.MERGE)) continue;
 				boolean main = e.kind.equals(Crops.TREAT) || e.kind.equals(Crops.SOW) || e.kind.equals(Crops.HARVEST);
 				if (filter >= 1 && filter <= 3 && !e.kind.equals(KINDS[filter])) continue;
-				if (filter == 4 && main) continue;
+				if (filter == 4 && !e.kind.equals(Crops.OBS)) continue;
+				if (filter == 5 && (main || e.kind.equals(Crops.OBS))) continue;
 				rows.add(new Object[] { p, e });
 			}
 		Collections.sort(rows, new Comparator<Object[]>() {
@@ -658,6 +712,7 @@ final class Farm3Page {
 	}
 
 	private static String kindIcon(String kind) {
+		if (kind.equals(Crops.OBS)) return "eye";
 		if (kind.equals(Crops.TREAT)) return "spray";
 		if (kind.equals(Crops.SOW)) return "sprout";
 		if (kind.equals(Crops.CROP)) return "crops";
@@ -670,6 +725,7 @@ final class Farm3Page {
 	}
 
 	private static String kindName(String kind) {
+		if (kind.equals(Crops.OBS)) return Tr.t("Observation", "Observație");
 		if (kind.equals(Crops.TREAT)) return Tr.t("Sprayed", "Stropit");
 		if (kind.equals(Crops.SOW)) return Tr.t("Sown", "Semănat");
 		if (kind.equals(Crops.CROP)) return Tr.t("Crop", "Cultură");
@@ -693,9 +749,11 @@ final class Farm3Page {
 			Agro.Crop c = Agro.crop(e.get("crop"));
 			x = c != null ? c.name() : e.get("crop");
 			if (e.kind.equals(Crops.HARVEST) && e.get("tha").length() > 0) x += " · " + e.get("tha") + " t/ha";
+			x += e.kind.equals(Crops.SOW) ? Crops.sowExtra(e) : e.kind.equals(Crops.HARVEST) ? Crops.harvestExtra(e) : "";
 		} else if (e.kind.equals(Crops.IRRIG)) {
 			x = e.get("mm").length() > 0 ? e.get("mm") + " mm" : e.get("m3") + " m³";
 		} else if (e.kind.equals(Crops.NOTE)) x = e.get("note");
+		else if (e.kind.equals(Crops.OBS)) x = Crops.seenText(e);
 		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));
 		return b + (x.length() > 0 ? " · " + x : "");
 	}
@@ -720,6 +778,10 @@ final class Farm3Page {
 				String est = Crops.harvestEst(cr, s.sow, today, days, p.lat, s.mat);
 				String set = s.harvestSet.length() == 10 ? s.harvestSet : "";
 				String when = set.length() > 0 ? set : est;
+				if (cr.noGdd() && set.length() == 0) {
+					c.addView(k.text(Tr.t("No estimated harvest date for this crop", "Fără dată de recoltare estimată la această cultură"), 15, k.ink, true), k.lp(-1, -2, 10));
+					continue;
+				}
 				c.addView(k.text(Tr.t("Harvest expected %s", "Recoltă așteptată %s").replace("%s", dm(when)), 20, k.ink, true), k.lp(-1, -2, 10));
 				ViewGroup tags = new UiKit.Wrap(act, k.px(6));
 				tags.addView(chip(set.length() > 0 ? Tr.t("set by you", "stabilită de tine") : Tr.t("estimated", "estimat"), k.dark ? k.warnY : 0xFF9A5B00));
@@ -886,9 +948,9 @@ final class Farm3Page {
 			}), k.lp(-1, -2, 4));
 		} else c.addView(k.text(cur[0].name, 15, k.dim, true));
 		c.addView(k.text(Tr.t("What do you note?", "Ce notezi?"), 13, k.dim, false), k.lp(-1, -2, 12));
-		final Runnable[] runs = new Runnable[6];
+		final Runnable[] runs = new Runnable[7];
 		String[][] opts = { { "spray", Tr.t("Sprayed", "Stropit") }, { "sprout", Tr.t("Sown", "Semănat") }, { "wheat", Tr.t("Harvested", "Recoltat") },
-				{ "drop", Tr.t("Irrigation", "Irigare") }, { "gauge", Tr.t("Measurement", "Măsurătoare") }, { "note", Tr.t("Note", "Notă") } };
+				{ "drop", Tr.t("Irrigation", "Irigare") }, { "gauge", Tr.t("Measurement", "Măsurătoare") }, { "eye", Tr.t("Observation", "Observație") }, { "note", Tr.t("Note", "Notă") } };
 		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
 		for (int i = 0; i < opts.length; i++) {
 			final int which = i;
@@ -902,6 +964,7 @@ final class Farm3Page {
 					else if (which == 2) harvestChoose(p);
 					else if (which == 3) crops.irrigation(p, null);
 					else if (which == 4) crops.measurement(p, null);
+					else if (which == 5) observe(p);
 					else crops.note(p, null);
 				}
 			}));
@@ -1010,18 +1073,167 @@ final class Farm3Page {
 		double h = CropStore.hectares(p, st, sub);
 		box.addView(k.text(Tr.t("Area: %a · When: today", "Suprafață: %a · Când: azi").replace("%a", Double.isNaN(h) ? "–" : ha(h)), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 		c.addView(box);
-		c.addView(k.text(Tr.t("The density and the fertiliser can be added later.", "Densitatea și îngrășământul se pot adăuga mai târziu."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
-		ViewGroup more = new UiKit.Wrap(act, k.px(8));
-		more.addView(word(null, Tr.t("Another crop or date", "Altă cultură sau dată") + " ›", false, new Runnable() {
+		// v3.030 (faza 3.a): what was sown, in more detail, only for who wants to write it
+		final String unit = Crops.densityUnit(s.crop);
+		final EditText dens = k.field(null, Tr.t("Density, %s", "Densitate, %s").replace("%s", Crops.densityUnitName(unit)), "", unit.equals("plants") ? "70000" : "500", true);
+		final EditText gap = k.field(null, Tr.t("Between rows, cm", "Între rânduri, cm"), "", unit.equals("plants") ? "70" : "12,5", true);
+		final EditText fert = k.field(null, Tr.t("Fertiliser (optional)", "Îngrășământ (opțional)"), "", "DAP 18-46-0", false);
+		fert.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+		final EditText fertKg = k.field(null, Tr.t("Amount, kg/ha", "Cantitate, kg/ha"), "", "150", true);
+		final LinearLayout rows = k.col(), manure = k.col();
+		if (unit.length() > 0) {
+			LinearLayout r = k.row();
+			r.setBaselineAligned(false);
+			r.addView((View) dens.getTag(), new LinearLayout.LayoutParams(0, -1, 1));
+			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(0, -1, 1);
+			l.leftMargin = k.px(10);
+			r.addView((View) gap.getTag(), l);
+			rows.addView(r, k.lp(-1, -2, 8));
+		} else rows.addView((View) gap.getTag(), k.lp(-1, -2, 8));
+		manure.addView((View) fert.getTag(), k.lp(-1, -2, 8));
+		manure.addView((View) fertKg.getTag(), k.lp(-1, -2, 8));
+		rows.setVisibility(View.GONE);
+		manure.setVisibility(View.GONE);
+		c.addView(rows);
+		c.addView(manure);
+		ViewGroup add = new UiKit.Wrap(act, k.px(8));
+		final View[] plus = new View[2];
+		plus[0] = word("plus", unit.length() > 0 ? Tr.t("Density and rows", "Densitate și rând") : Tr.t("Between rows", "Între rânduri"), false, new Runnable() {
+			public void run() {
+				rows.setVisibility(View.VISIBLE);
+				plus[0].setVisibility(View.GONE);
+			}
+		});
+		plus[1] = word("plus", Tr.t("Fertiliser", "Îngrășământ"), false, new Runnable() {
+			public void run() {
+				manure.setVisibility(View.VISIBLE);
+				plus[1].setVisibility(View.GONE);
+			}
+		});
+		add.addView(plus[0]);
+		add.addView(plus[1]);
+		c.addView(add, k.lp(-1, -2, 10));
+		LinearLayout more = word(null, Tr.t("Another crop or date", "Altă cultură sau dată") + "\u00a0›", false, new Runnable() {
 			public void run() {
 				closeSheet();
 				host.edit(p);
 			}
-		}));
+		});
+		// v3.030: a long translation goes on two rows on a small phone, not past the edge
+		TextView other = (TextView) more.getChildAt(0);
+		other.setSingleLine(false);
+		other.setMaxLines(2);
+		more.setPadding(k.px(14), k.px(6), k.px(16), k.px(6));
 		c.addView(more, k.lp(-2, -2, 10));
-		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
+		pin(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
-				done(Tr.t("Sown: noted in the journal", "Semănat: notat în jurnal"), crops.quickSow(p, sub));
+				java.util.Map<String, String> x = new java.util.LinkedHashMap<String, String>();
+				if (unit.length() > 0 && number(dens).length() > 0) {
+					x.put("dens", number(dens));
+					x.put("dunit", unit);
+				}
+				x.put("row", number(gap));
+				x.put("fert", fert.getText().toString().trim());
+				x.put("fertkg", number(fertKg));
+				done(Tr.t("Sown: noted in the journal", "Semănat: notat în jurnal"), crops.quickSow(p, sub, x));
+			}
+		});
+		sheet.show(c);
+	}
+
+	/** The number written in E ("" none or not a number). */
+	private static String number(EditText e) {
+		double v = UiKit.num(e);
+		return Double.isNaN(v) ? "" : Crops.num(v);
+	}
+
+	/** Cancel / Save: held at the bottom of a small phone or with large text, so it is seen without scrolling. */
+	private void pin(LinearLayout c, String label, Runnable run) {
+		android.util.DisplayMetrics m = act.getResources().getDisplayMetrics();
+		boolean tight = m.widthPixels < k.px(600) && (m.heightPixels < k.px(700) || TextSize.get(act) * act.getResources().getConfiguration().fontScale > 1);
+		if (!tight) {
+			sheet.buttons(c, label, run);
+			return;
+		}
+		LinearLayout f = k.col();
+		sheet.buttons(f, label, run);
+		sheet.footer = f;
+	}
+
+	// ---- v3.030 (faza 3.b): an observation: weeds, diseases, pests, plants per square metre ----
+
+	private void observe(final Parcels.Parcel p) {
+		closeSheet();
+		crops.attach(root);
+		sheet = k.new Sheet(root, "eye", Tr.t("Observation", "Observație") + " · " + p.name);
+		sheet.compact = true;
+		LinearLayout c = k.col();
+		final int[] what = { 1 }, amount = { 1 }, when = { 0 };
+		final String[] seen = new String[Crops.SEEN.length];
+		for (int i = 0; i < seen.length; i++) seen[i] = Crops.seenName(Crops.SEEN[i]);
+		final LinearLayout some = k.col(), count = k.col();
+		LinearLayout g = k.col();
+		g.addView(k.text(Tr.t("What did you see?", "Ce ai văzut?"), 13, k.dim, false));
+		boolean[] on = new boolean[seen.length];
+		on[what[0]] = true;
+		g.addView(k.chipsWrap(seen, on, false, new UiKit.Pick() {
+			public void pick(int i) {
+				if (i < 0) return;
+				what[0] = i;
+				some.setVisibility(i == 3 ? View.GONE : View.VISIBLE);
+				count.setVisibility(i == 3 ? View.VISIBLE : View.GONE);
+			}
+		}), k.lp(-1, -2, 4));
+		c.addView(g);
+		final EditText name = k.field(null, Tr.t("Which one (optional)", "Care anume (opțional)"), "", "", false);
+		name.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+		some.addView((View) name.getTag(), k.lp(-1, -2, 8));
+		some.addView(k.text(Tr.t("How much?", "Cât de mult?"), 13, k.dim, false), k.lp(-1, -2, 12));
+		String[] much = new String[Crops.AMOUNTS.length];
+		for (int i = 0; i < much.length; i++) much[i] = Crops.amountName(Crops.AMOUNTS[i]);
+		some.addView(k.chipsWrap(much, new boolean[] { false, true, false }, false, new UiKit.Pick() {
+			public void pick(int i) {
+				if (i >= 0) amount[0] = i;
+			}
+		}), k.lp(-1, -2, 4));
+		c.addView(some);
+		count.addView(k.text(Tr.t("When did you count?", "Când ai numărat?"), 13, k.dim, false), k.lp(-1, -2, 12));
+		String[] times = { Crops.countName("emerge"), Crops.countName("winter") };
+		count.addView(k.chipsWrap(times, new boolean[] { true, false }, false, new UiKit.Pick() {
+			public void pick(int i) {
+				if (i >= 0) when[0] = i;
+			}
+		}), k.lp(-1, -2, 4));
+		final EditText plants = k.field(null, Tr.t("Plants per m²", "Plante pe m²"), "", "", true);
+		count.addView((View) plants.getTag(), k.lp(-1, -2, 8));
+		count.setVisibility(View.GONE);
+		c.addView(count);
+		final String[] date = { Crops.today() };
+		c.addView(crops.dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 10));
+		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false);
+		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+		pin(c, Tr.t("Save", "Salvează"), new Runnable() {
+			public void run() {
+				Crops.Ev e = CropStore.ev(Crops.OBS, "");
+				e.date = date[0];
+				e.put("what", Crops.SEEN[what[0]]);
+				if (what[0] == 3) {
+					if (number(plants).length() == 0) {
+						act.toast(Tr.t("Write the number of plants.", "Scrie numărul de plante."));
+						return;
+					}
+					e.put("plants", number(plants)).put("when", when[0] == 1 ? "winter" : "emerge");
+				} else e.put("name", name.getText().toString().trim()).put("amount", Crops.AMOUNTS[amount[0]]);
+				e.put("note", note.getText().toString().trim());
+				final long id = p.id, at;
+				CropStore.add(act, id, e);
+				at = e.at;
+				Log.i(act, "FERMIER", "observație notată pe " + p.name + ": " + e.get("what"));
+				done(Tr.t("Observation: noted in the journal", "Observație: notată în jurnal"), new Runnable() {
+					public void run() {
+						CropStore.delete(act, id, at);
+					}
+				});
 			}
 		});
 		sheet.show(c);

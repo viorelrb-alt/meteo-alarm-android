@@ -3328,3 +3328,65 @@ Interface improvements	Kasutajaliidese täiustused
 Fixes and more stable running	Parandused ja stabiilsem töö
 Faster data updates	Kiirem andmete uuendamine
 Under About › What's new you see the short list first; Details adds the full one.	Jaotises Teave › Mis on uut näete kõigepealt lühikest loendit; „Üksikasjad“ lisab täieliku.
+Moisture, % (optional)	Niiskus, % (valikuline)
+Losses, kg/ha (optional)	Kaod, kg/ha (valikuline)
+crop lodged at the edge	servas lamandunud vili
+Observation	Vaatlus
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Täielik päevik: külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Proovikuupäev“ näidispõldude vaates: vali päev ja näidised käituvad nagu sel päeval, ilmaga aasta varasemast samast päevast. „Tagasi tänasesse“ lõpetab selle.
+Trial date: %s	Proovikuupäev: %s
+The weather is that of %s.	Ilm on kuupäevalt %s.
+Another day	Muu kuupäev
+Back to today	Tagasi tänasesse
+Observations	Vaatlused
+No estimated harvest date for this crop	Sellele kultuurile koristuspäeva ei hinnata
+Density, %s	Tihedus, %s
+Between rows, cm	Reavahe, cm
+Fertiliser (optional)	Väetis (valikuline)
+Amount, kg/ha	Kogus, kg/ha
+Density and rows	Tihedus ja read
+Between rows	Reavahe
+Fertiliser	Väetis
+What did you see?	Mida sa nägid?
+Which one (optional)	Milline (valikuline)
+How much?	Kui palju?
+When did you count?	Millal sa loendasid?
+Plants per m²	Taimi m² kohta
+Write the number of plants.	Kirjuta taimede arv.
+Observation: noted in the journal	Vaatlus: päevikusse märgitud
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Vaatlusse kirjutad nähtud umbrohud, haigused, kahjurid ja taimed m² kohta.
+“Trial date” lets the examples live on a day you choose.	„Proovikuupäev“ laseb näidistel elada sinu valitud päevas.
+Trial date	Proovikuupäev
+Choose a day and the example parcels behave as if it were that day.	Vali päev ja näidispõllud käituvad nagu sel päeval.
+Trial day	Proovipäev
+Autumn sowing	Sügiskülv
+Spring	Kevad
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Ilm võetakse aasta varasemast samast päevast. Sinu märkmed jäävad näidistesse. Sinu põlde ei puudutata.
+Could not get the weather	Ilma ei õnnestunud laadida
+Density, observations, moisture, losses and a trial date.	Tihedus, vaatlused, niiskus, kaod ja proovikuupäev.
+Fermier 3.0 · the full journal	Fermier 3.0 · täielik päevik
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Ainult sisselülitatud Fermier 3.0-ga. Külvil lisavad kaks „+“ nuppu tiheduse, reavahe ja väetise. „Märkus“ all on Vaatlus: umbrohud, haigused, kahjurid või taimed m² kohta. Koristusel saad kirja panna terade niiskuse ja kaod. Kaeral pole hinnangulisi faase ega koristuspäeva. „Proovikuupäev“ laseb näidistel elada valitud päevas eelmise aasta ilmaga; sinu põlde ei puudutata.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Kaera puhul ei hinda rakendus efektiivtemperatuuride summat, faase ega koristuspäeva: kinnitatud läviväärtusi ei leitud.
+Spring cereals	Suviteraviljad
+plants/ha	taime/ha
+seeds/m²	tera/m²
+Weeds	Umbrohud
+Diseases	Haigused
+Pests	Kahjurid
+Little	Vähe
+A lot	Palju
+Medium	Keskmiselt
+After winter	Pärast talve
+At emergence	Tärkamisel
+rows %s cm	read %s cm
+fertiliser	väetis
+moisture %s %	niiskus %s %
+losses %s kg/ha	kaod %s kg/ha
+Density	Tihedus
+Density unit	Tiheduse ühik
+Fertiliser, kg/ha	Väetis, kg/ha
+Moisture, %	Niiskus, %
+Losses, kg/ha	Kaod, kg/ha
+Observed	Vaadeldud
+How much	Kui palju
+Counted	Loendatud

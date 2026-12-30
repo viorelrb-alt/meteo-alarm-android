@@ -87,3 +87,9 @@ Choose the colours of the app.	Choose the colors of the app.
 Coloured lines show the warnings.	Colored lines show the warnings.
 Choose the town, the background and the colours.	Choose the town, the background and the colors.
 One colour for all your widgets.	One color for all your widgets.
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	The full journal: at sowing you can add the density, the rows and the fertilizer; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.
+Fertiliser (optional)	Fertilizer (optional)
+Fertiliser	Fertilizer
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertilizer. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.
+fertiliser	fertilizer
+Fertiliser, kg/ha	Fertilizer, kg/ha

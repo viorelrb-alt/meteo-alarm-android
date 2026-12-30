@@ -3328,3 +3328,65 @@ Interface improvements	Βελτιώσεις στο περιβάλλον χρήσ
 Fixes and more stable running	Διορθώσεις και πιο σταθερή λειτουργία
 Faster data updates	Ταχύτερη ενημέρωση δεδομένων
 Under About › What's new you see the short list first; Details adds the full one.	Στο Πληροφορίες › Τι νέο υπάρχει βλέπετε πρώτα τη σύντομη λίστα· το «Λεπτομέρειες» προσθέτει την πλήρη.
+Moisture, % (optional)	Υγρασία, % (προαιρετικό)
+Losses, kg/ha (optional)	Απώλειες, kg/ha (προαιρετικό)
+crop lodged at the edge	πλάγιασμα στην άκρη
+Observation	Παρατήρηση
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Το πλήρες ημερολόγιο: στη σπορά προσθέτεις πυκνότητα, γραμμές και λίπασμα· η «Σημείωση» έχει Παρατήρηση για ζιζάνια, ασθένειες, εχθρούς και φυτά ανά m²· στη συγκομιδή γράφεις υγρασία και απώλειες. Η βρώμη είναι στη λίστα καλλιεργειών.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	«Δοκιμαστική ημερομηνία», στην οθόνη των αγροτεμαχίων-παραδειγμάτων: διάλεξε μέρα και τα παραδείγματα φέρονται σαν να είναι εκείνη, με τον καιρό της ίδιας μέρας του προηγούμενου έτους. Το «Πίσω στο σήμερα» τη λήγει.
+Trial date: %s	Δοκιμαστική ημερομηνία: %s
+The weather is that of %s.	Ο καιρός είναι της %s.
+Another day	Άλλη ημερομηνία
+Back to today	Πίσω στο σήμερα
+Observations	Παρατηρήσεις
+No estimated harvest date for this crop	Χωρίς εκτίμηση ημερομηνίας συγκομιδής για αυτή την καλλιέργεια
+Density, %s	Πυκνότητα, %s
+Between rows, cm	Μεταξύ γραμμών, cm
+Fertiliser (optional)	Λίπασμα (προαιρετικό)
+Amount, kg/ha	Ποσότητα, kg/ha
+Density and rows	Πυκνότητα, γραμμές
+Between rows	Μεταξύ γραμμών
+Fertiliser	Λίπασμα
+What did you see?	Τι είδες;
+Which one (optional)	Ποιο ακριβώς (προαιρετικό)
+How much?	Πόσο;
+When did you count?	Πότε μέτρησες;
+Plants per m²	Φυτά ανά m²
+Write the number of plants.	Γράψε τον αριθμό των φυτών.
+Observation: noted in the journal	Παρατήρηση: σημειώθηκε στο ημερολόγιο
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Στην Παρατήρηση γράφεις ζιζάνια, ασθένειες, εχθρούς και φυτά ανά m² που είδες.
+“Trial date” lets the examples live on a day you choose.	Η «Δοκιμαστική ημερομηνία» βάζει τα παραδείγματα να ζουν τη μέρα που διαλέγεις.
+Trial date	Δοκιμαστική ημερομηνία
+Choose a day and the example parcels behave as if it were that day.	Διάλεξε μέρα και τα αγροτεμάχια-παραδείγματα θα φέρονται σαν να είναι εκείνη.
+Trial day	Δοκιμαστική μέρα
+Autumn sowing	Φθινοπωρινή σπορά
+Spring	Άνοιξη
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Ο καιρός είναι της ίδιας μέρας του προηγούμενου έτους. Οι σημειώσεις μένουν στα παραδείγματα. Τα δικά σου αγροτεμάχια δεν αλλάζουν.
+Could not get the weather	Ο καιρός δεν μπόρεσε να ληφθεί
+Density, observations, moisture, losses and a trial date.	Πυκνότητα, παρατηρήσεις, υγρασία, απώλειες και δοκιμαστική ημερομηνία.
+Fermier 3.0 · the full journal	Fermier 3.0 · το πλήρες ημερολόγιο
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Μόνο με ενεργό το Fermier 3.0. Στη σπορά τα δύο κουμπιά «+» προσθέτουν πυκνότητα, απόσταση γραμμών και λίπασμα. Η «Σημείωση» έχει Παρατήρηση: ζιζάνια, ασθένειες, εχθρούς ή φυτά ανά m². Στη συγκομιδή γράφεις υγρασία σπόρου και απώλειες. Η βρώμη δεν έχει εκτίμηση σταδίων ούτε ημερομηνίας συγκομιδής. Η «Δοκιμαστική ημερομηνία» βάζει τα παραδείγματα να ζουν σε επιλεγμένη μέρα με τον καιρό του προηγούμενου έτους· τα δικά σου αγροτεμάχια δεν αλλάζουν.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Για τη βρώμη η εφαρμογή δεν εκτιμά βαθμοημέρες, στάδια ή ημερομηνία συγκομιδής: δεν βρέθηκαν επιβεβαιωμένα όρια.
+Spring cereals	Ανοιξιάτικα σιτηρά
+plants/ha	φυτά/ha
+seeds/m²	σπόροι/m²
+Weeds	Ζιζάνια
+Diseases	Ασθένειες
+Pests	Εχθροί
+Little	Λίγο
+A lot	Πολύ
+Medium	Μέτριο
+After winter	Μετά τον χειμώνα
+At emergence	Στο φύτρωμα
+rows %s cm	γραμμές %s cm
+fertiliser	λίπασμα
+moisture %s %	υγρασία %s %
+losses %s kg/ha	απώλειες %s kg/ha
+Density	Πυκνότητα
+Density unit	Μονάδα πυκνότητας
+Fertiliser, kg/ha	Λίπασμα, kg/ha
+Moisture, %	Υγρασία, %
+Losses, kg/ha	Απώλειες, kg/ha
+Observed	Παρατηρήθηκε
+How much	Πόσο
+Counted	Μέτρηση

@@ -1,5 +1,6 @@
-Verżjoni attwali: v.3.029.01 · 30.12.2026
+Verżjoni attwali: v.3.030 · 30.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»+ 3.030 @f3 Djarju aktar sħiħ|Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
 »+ 3.020 @f3 Bidwi 3.0|Niżżel bexx, żrigħ u ħsad bi ftit taptipiet.
 »+ 2.334 @houses L-Ewropa kollha u l-Istati Uniti|Żid postijiet fl-Ewropa u l-Istati Uniti, b’mapep li jaħdmu bla internet.
 »+ 2.340 @bigcompass It-triq lura|Jekk tintilef, tmur lura fuq il-passi tiegħek, anke bla internet.
@@ -10,6 +11,8 @@ Verżjoni attwali: v.3.029.01 · 30.12.2026
 »* 3.029.01 Titjib fl-interfaċċja
 »* 3.029 Titjib fl-interfaċċja
 »* 3.028.02 Tiswijiet u tħaddim aktar stabbli
+»@f3 Fermier 3.0 · id-djarju sħiħ|Fiż-żrigħ tista’ żżid id-densità, il-filati u l-fertilizzant; “Nota” għandha Osservazzjoni għal ħaxix ħażin, mard, organiżmi ta’ ħsara u pjanti f’kull m²; fil-ħsad tista’ tikteb l-umdità u t-telf. Il-ħafur jinsab fil-lista tal-uċuħ.
+»@today Data ta’ prova|“Data ta’ prova” tħalli l-eżempji jgħixu f’jum li tagħżel.
 »@info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
 »@map Mappa fl-aħħar biċċa raba’|Il-mappa tinfetaħ fuq l-aħħar biċċa raba’ miftuħa jew, jekk m’hemm xejn, fejn int. Il-kartijiet tal-bċejjeċ tar-raba’ għandhom l-istess għoli bħal tal-postijiet.
 »@parcel Forma tal-għalqa|Il-karta tal-għalqa turi l-forma tagħha wara t-test u xriti żgħira kkuluriti bħal sinjali tat-traffiku (aħdar, isfar, aħmar).

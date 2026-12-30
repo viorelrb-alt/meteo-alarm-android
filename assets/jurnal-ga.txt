@@ -1,5 +1,6 @@
-Leagan reatha: v.3.029.01 · 30.12.2026
+Leagan reatha: v.3.030 · 30.12.2026
 » Go hachomair, cad a thugann an leagan seo:
+»+ 3.030 @f3 Dialann níos iomláine|Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
 »+ 3.020 @f3 Feirmeoir 3.0|Breac síos spraeáil, cur agus fómhar le cúpla tapáil.
 »+ 2.334 @houses An Eoraip ar fad agus SAM|Cuir bailte san Eoraip agus i SAM leis, le léarscáileanna as líne.
 »+ 2.340 @bigcompass An bealach ar ais|Má théann tú amú, fill ar do lorg féin, fiú gan idirlíon.
@@ -10,6 +11,8 @@ Leagan reatha: v.3.029.01 · 30.12.2026
 »* 3.029.01 Feabhsuithe ar an gcomhéadan
 »* 3.029 Feabhsuithe ar an gcomhéadan
 »* 3.028.02 Ceartúcháin agus oibriú níos cobhsaí
+»@f3 Fermier 3.0 · an dialann iomlán|Agus tú ag cur, cuir an dlús, na sraitheanna agus an leasachán leis; tá Breathnú faoi “Nóta” le haghaidh fiailí, galair, lotnaidí agus plandaí in aghaidh an m²; ag an mbaint, scríobh an taise agus na caillteanais. Tá coirce ar liosta na mbarr.
+»@today Dáta trialach|Ligeann “Dáta trialach” do na samplaí maireachtáil ar lá a roghnaíonn tú.
 »@info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
 »@map Léarscáil ar an gcuid talún deireanach|Osclaíonn an léarscáil ar an gcuid talún a d’oscail tú go deireanach nó, mura bhfuil ceann ann, san áit a bhfuil tú. Tá cártaí na gcodanna talún chomh hard le cártaí na n-áiteanna.
 »@parcel Cruth an phaisil|Taispeánann cárta an phaisil a chruth taobh thiar den téacs agus barra beag daite cosúil le soilse tráchta (glas, buí, dearg).
