@@ -110,6 +110,77 @@ final class ParcelCopy {
 	static final int NOTICE = 0x300000;
 
 	/** An export by hand was made: the reminder goes. An export of only some parcels does not count. */
+	// --- v3.030.04 (Viorel 30.12): the copies the farmer saved, kept by address ------------------------------
+
+	/** A copy saved by hand: its address, name, time and number of parcels. */
+	static final class Mine {
+		android.net.Uri uri;
+		String name;
+		long at;
+		int parcels;
+	}
+
+	private static final String MINE = "copiiSalvate";
+
+	static void remember(Context ctx, android.net.Uri uri, String name, int parcels) {
+		try {
+			org.json.JSONArray all = new org.json.JSONArray();
+			org.json.JSONObject o = new org.json.JSONObject();
+			o.put("u", uri.toString()).put("n", name).put("t", System.currentTimeMillis()).put("p", parcels);
+			all.put(o);
+			org.json.JSONArray old = new org.json.JSONArray(Fetcher.prefs(ctx).getString(MINE, "[]"));
+			for (int i = 0; i < old.length() && all.length() < 12; i++) if (!old.getJSONObject(i).getString("u").equals(uri.toString())) all.put(old.getJSONObject(i));
+			Fetcher.prefs(ctx).edit().putString(MINE, all.toString()).apply();
+		} catch (Exception e) {
+			Log.e(ctx, "EXPORT", "adresa copiei salvate", e);
+		}
+	}
+
+	/** The saved copies still there (the newest first); one that was deleted or moved is forgotten. */
+	static List<Mine> mine(Context ctx) {
+		List<Mine> r = new ArrayList<Mine>();
+		try {
+			org.json.JSONArray all = new org.json.JSONArray(Fetcher.prefs(ctx).getString(MINE, "[]"));
+			org.json.JSONArray keep = new org.json.JSONArray();
+			for (int i = 0; i < all.length(); i++) {
+				org.json.JSONObject o = all.getJSONObject(i);
+				Mine m = new Mine();
+				m.uri = android.net.Uri.parse(o.getString("u"));
+				m.name = o.optString("n", "");
+				m.at = o.optLong("t");
+				m.parcels = o.optInt("p");
+				if (!readable(ctx, m.uri)) continue;
+				r.add(m);
+				keep.put(o);
+			}
+			if (keep.length() != all.length()) Fetcher.prefs(ctx).edit().putString(MINE, keep.toString()).apply();
+		} catch (Exception e) {
+			Log.e(ctx, "EXPORT", "copiile salvate", e);
+		}
+		return r;
+	}
+
+	private static boolean readable(Context ctx, android.net.Uri u) {
+		try {
+			if ("file".equals(u.getScheme())) return new java.io.File(u.getPath()).exists();
+			android.database.Cursor c = ctx.getContentResolver().query(u, new String[] { android.provider.OpenableColumns.SIZE }, null, null, null);
+			if (c == null) return false;
+			try {
+				return c.moveToFirst();
+			} finally {
+				c.close();
+			}
+		} catch (Exception e) {
+			return false;
+		}
+	}
+
+	/** Where the last copy was saved (the picker of "Choose a file" opens there), null when none is kept. */
+	static android.net.Uri lastSaved(Context ctx) {
+		List<Mine> m = mine(ctx);
+		return m.isEmpty() ? null : m.get(0).uri;
+	}
+
 	static void sent(Context ctx, Backup.Sel used) {
 		if (!used.on[Backup.PARCELS] || !used.on[Backup.CROPS] || !used.offParcels.isEmpty()) return;
 		try {
@@ -213,6 +284,9 @@ final class ParcelCopy {
 
 		/** One of the app's own copies, or (null) a file picked by the farmer. */
 		void restore(java.io.File copy);
+
+		/** v3.030.04: a copy the farmer saved (the address was kept when it was saved). */
+		void restoreUri(android.net.Uri copy);
 
 		void all();
 
@@ -472,16 +546,30 @@ final class ParcelCopy {
 		java.text.SimpleDateFormat show = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US);
 		for (int i = 0; i < mine.size(); i++) {
 			final java.io.File f = mine.get(i);
-			c.addView(button(k, show.format(new java.util.Date(f.lastModified())), i == 0, new Runnable() {
+			c.addView(button(k, show.format(new java.util.Date(f.lastModified())), false, new Runnable() { // v3.030.04: none is picked beforehand, a tap imports that one
 				public void run() {
 					drop();
 					host.restore(f);
 				}
 			}), k.lp(-2, -2, i == 0 ? 0 : 8));
 		}
+		List<Mine> saved = mine(a);
+		if (!saved.isEmpty()) {
+			c.addView(k.caps(Tr.t("Your copies", "Copiile tale")));
+			for (int i = 0; i < saved.size(); i++) {
+				final Mine m = saved.get(i);
+				String when = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US).format(new java.util.Date(m.at));
+				c.addView(button(k, m.name + "\n" + Tr.t("saved ", "salvată ") + when + (m.parcels > 0 ? " · " + m.parcels + " " + Tr.t("parcels", "parcele") : ""), false, new Runnable() {
+					public void run() {
+						drop();
+						host.restoreUri(m.uri);
+					}
+				}), k.lp(-2, -2, i == 0 ? 0 : 8));
+			}
+		}
 		c.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
-		c.addView(k.text(Tr.t("A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.",
-				"O copie din Google Drive: în fereastra care se deschide, atinge ☰ și alege Drive."), 13, k.dim, false), k.lp(-1, -2, 0));
+		c.addView(k.text(Tr.t("Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.",
+				"Alt fișier: fereastra se deschide unde ai salvat ultima copie. O copie din Google Drive: în fereastra care se deschide, atinge meniul și alege Drive."), 13, k.dim, false), k.lp(-1, -2, 0));
 		c.addView(button(k, Tr.t("Choose a file", "Alege un fișier"), false, new Runnable() {
 			public void run() {
 				host.restore(null);

@@ -40,7 +40,7 @@ final class DataPorter {
 	private UiKit kit;
 	private android.widget.FrameLayout root;
 	/** The next Save is a parcels' copy (its name, and it counts as the last copy). */
-	private boolean copying;
+	private static boolean copying;
 
 	/** The window of the parcels' backup copies, over ROOT. */
 	void backup(UiKit kit, android.widget.FrameLayout root) {
@@ -69,7 +69,17 @@ final class DataPorter {
 
 			public void restore(java.io.File copy) {
 				if (copy != null) openData(android.net.Uri.fromFile(copy));
-				else start(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), reqOpen);
+				else {
+					Intent pick = new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*");
+					// v3.030.04 (Viorel 30.12): the window opens where the last copy was saved
+					android.net.Uri where = ParcelCopy.lastSaved(a);
+					if (where != null && android.os.Build.VERSION.SDK_INT >= 26) pick.putExtra(android.provider.DocumentsContract.EXTRA_INITIAL_URI, where);
+					start(pick, reqOpen);
+				}
+			}
+
+			public void restoreUri(android.net.Uri copy) {
+				openData(copy);
 			}
 
 			public void all() {
@@ -150,7 +160,8 @@ final class DataPorter {
 	}
 
 	/** v2.120: what the next Save writes (chosen in the Export window). */
-	private Backup.Sel exportSel = Backup.Sel.all();
+	// v3.030.04: kept for the whole process: the page may be built again under the phone's Save window (a turn), and the choice must not be lost
+	private static Backup.Sel exportSel = Backup.Sel.all();
 
 	/** v2.120 (Viorel): the Export window with a switch for each kind of data. */
 	private void exportPanel() {
@@ -242,6 +253,14 @@ final class DataPorter {
 			ParcelCopy.sent(a, exportSel);
 			if (copying) {
 				copying = false;
+				try {
+					a.getContentResolver().takePersistableUriPermission(where, Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
+				} catch (Exception none) {
+					Log.i(a, "EXPORT", "adresa copiei nu se poate păstra: " + none);
+				}
+				int n = 0;
+				for (Parcels.Parcel q : Parcels.real(a)) if (!exportSel.offParcels.contains(q.id)) n++;
+				ParcelCopy.remember(a, where, savedName(where), n);
 				toast(Tr.t("The copy is saved", "Copia e salvată"), 2500);
 				refreshWindow();
 			} else toast(Tr.t("Saved: ", "Salvată: ") + savedName(where), 2500);

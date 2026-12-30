@@ -4800,6 +4800,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					onMenu();
 				}
 			});
+			// v3.030.04 (Viorel 30.12): three trial parcels with a history of several years for Fermier 2.0, next to Fermier 3.0
+			if (!f3) {
+				final boolean probe = ProbeParcels.has(this);
+				p.toggle("f3", Tr.t("Trial parcels", "Parcele de probă"), probe ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
+						: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani"), probe, new Runnable() {
+							public void run() {
+								if (ProbeParcels.has(MainActivity.this)) ProbeParcels.remove(MainActivity.this);
+								else ProbeParcels.add(MainActivity.this);
+								Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
+								pageState();
+								onMenu();
+							}
+						});
+			}
 		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {

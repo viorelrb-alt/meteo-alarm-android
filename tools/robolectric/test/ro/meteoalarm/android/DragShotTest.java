@@ -276,6 +276,37 @@ public class DragShotTest {
 		return get(a, "plist");
 	}
 
+	/** v3.030.04: the trial parcels: three, with seasons of history, removed alone. */
+	private void probeCheck() throws Exception {
+		int before = Parcels.real(a).size();
+		ProbeParcels.add(a);
+		check(Parcels.real(a).size() == before + 3, "three trial parcels added: " + Parcels.real(a).size());
+		ProbeParcels.add(a);
+		check(Parcels.real(a).size() == before + 3, "adding twice does not double them");
+		List<Crops.Ev> evs = CropStore.events(a, ProbeParcels.FIRST);
+		Agro.Days days = CropStore.days(a, ProbeParcels.FIRST);
+		List<Crops.Season> ss = Crops.seasons(evs, days);
+		StringBuilder b = new StringBuilder();
+		for (Crops.Season x : ss) b.append(x.sow).append(">").append(x.harvest).append(" treats=").append(x.treats).append(" days=").append(x.days).append(" known=").append(x.known).append(" complete=").append(x.complete()).append("; ");
+		System.out.println("DRAG probe seasons: " + b);
+		check(ss.size() >= 3, "three seasons of history on PROBĂ 1: " + ss.size());
+		for (Crops.Season x : ss) if (x.harvest.length() > 0) check(x.treats == 2 && x.complete(), "a closed season is complete with its treatments: " + x.sow);
+		ui().attach(root());
+		ui().seasons(Parcels.get(a, ProbeParcels.FIRST), new ArrayList<Integer>());
+		layout();
+		shot("probe-seasons");
+		ui().closeSheet();
+		ProbeParcels.remove(a);
+		check(Parcels.real(a).size() == before, "only the trial parcels are removed");
+		for (long id = ProbeParcels.FIRST; id <= ProbeParcels.LAST; id++) check(CropStore.events(a, id).isEmpty(), "no facts left");
+	}
+
+	private CropUi ui() throws Exception {
+		Method m = FarmActivity.class.getDeclaredMethod("crops");
+		m.setAccessible(true);
+		return (CropUi) m.invoke(a);
+	}
+
 	/** Back with the finger down: the card returns, the ticking stays, the rest of the touch changes nothing. */
 	private void backWhileDragging() throws Exception {
 		String before = order(a);
@@ -599,6 +630,12 @@ public class DragShotTest {
 			java.io.File dir = (java.io.File) callStatic(ParcelCopy.class, "dir", a);
 			dir.mkdirs();
 			java.nio.file.Files.write(new java.io.File(dir, "MeteoAlarm-parcele-20261229-1200.json").toPath(), Backup.export(a).getBytes("UTF-8"));
+			// v3.030.04: the copies the farmer saved (kept by address) show in "Your copies"
+			for (String sn : new String[] { "Date parcele - 30.12.2026.json", "Date parcele - 14.12.2026.json" }) {
+				java.io.File sf = new java.io.File(dir, sn);
+				java.nio.file.Files.write(sf.toPath(), Backup.export(a).getBytes("UTF-8"));
+				ParcelCopy.remember(a, android.net.Uri.fromFile(sf), sn, 7);
+			}
 			for (String n : new String[] { "copy", "restore", "history", "seasons", "terrain" }) {
 				if (n.equals("history")) ui.history(Parcels.get(a, 7));
 				else if (n.equals("seasons")) ui.seasons(Parcels.get(a, 7), new ArrayList<Integer>());
@@ -737,7 +774,7 @@ public class DragShotTest {
 				layout();
 				String o = "-" + n + (l ? "-l" : "");
 				shot("select" + o);
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); taskRoot(); }
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); taskRoot(); probeCheck(); }
 				if (n == 7 && l) dragCols();
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
