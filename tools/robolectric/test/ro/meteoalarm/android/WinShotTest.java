@@ -132,6 +132,27 @@ public class WinShotTest {
 		if (q != null && buttons) check(h[1] + q.getHeight() <= d[1] + dock.getPaddingTop() + 1, what + ": the (?) stands over the buttons");
 	}
 
+	/**
+	 * v3.030.02 (Viorel 30.12: "the buttons must not be the whole width"): every button (a text with a background that is
+	 * tapped) is only as wide as its words and the usual margin. Fails the test and names the button.
+	 */
+	private void narrow(String what, View in) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		int wide = 0;
+		StringBuilder who = new StringBuilder();
+		for (TextView t : l) {
+			if (t.getBackground() == null || !t.hasOnClickListeners() || t instanceof android.widget.EditText || t.getWidth() == 0 || t.getLayout() == null) continue;
+			if (t.getLineCount() != 1 || t.getText().length() == 0) continue;
+			float words = t.getPaint().measureText(t.getText().toString()) + t.getCompoundPaddingLeft() + t.getCompoundPaddingRight();
+			if (t.getWidth() > Math.max(words, t.getMinimumWidth()) + 24 * 3) { // 24 dp: never more than the usual margin
+				wide++;
+				who.append(" [").append(t.getText()).append(' ').append(t.getWidth()).append(" > ").append((int) words).append(']');
+			}
+		}
+		check(wide == 0, what + ": buttons wider than their words:" + who);
+	}
+
 	private ScrollView scroll() throws Exception {
 		List<ScrollView> l = new ArrayList<ScrollView>();
 		all(root().getChildAt(root().getChildCount() - 1), ScrollView.class, l);
@@ -144,6 +165,15 @@ public class WinShotTest {
 		Field x = c.getDeclaredField(f);
 		x.setAccessible(true);
 		return x.get(null);
+	}
+
+	private static Object callStatic(Class<?> c, String name, Object... args) throws Exception {
+		for (Method m : c.getDeclaredMethods())
+			if (m.getName().equals(name) && m.getParameterTypes().length == args.length) {
+				m.setAccessible(true);
+				return m.invoke(null, args);
+			}
+		throw new NoSuchMethodException(name);
 	}
 
 	private static Object get(Object o, String f) throws Exception {
@@ -391,11 +421,47 @@ public class WinShotTest {
 				layout();
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
 				check(w != null && w.open() && w.full, n + " is a whole window");
+				narrow(n + o, w.scrim);
 				shot("btn-" + n + o);
 				over(n + o, w);
 				shot("btn-" + n + "-end" + o);
 				if (n.equals("which")) ((FrameLayout) root()).removeView(w.scrim);
 				else ui.closeSheet();
+			}
+		}
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
+		// the copy window, the import from a copy, the history: no button as wide as the window
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			String o = l ? "-l" : "";
+			Class<?> host = Class.forName("ro.meteoalarm.android.ParcelCopy$Host");
+			Object none = java.lang.reflect.Proxy.newProxyInstance(host.getClassLoader(), new Class<?>[] { host }, new java.lang.reflect.InvocationHandler() {
+				public Object invoke(Object x, Method m, Object[] v) {
+					return null;
+				}
+			});
+			java.io.File dir = (java.io.File) callStatic(ParcelCopy.class, "dir", a);
+			dir.mkdirs();
+			java.nio.file.Files.write(new java.io.File(dir, "MeteoAlarm-parcele-20261229-1200.json").toPath(), Backup.export(a).getBytes("UTF-8"));
+			for (String n : new String[] { "copy", "restore", "history", "seasons", "terrain" }) {
+				if (n.equals("history")) ui.history(Parcels.get(a, 7));
+				else if (n.equals("seasons")) ui.seasons(Parcels.get(a, 7), new ArrayList<Integer>());
+				else if (n.equals("terrain")) ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
+				else callStatic(ParcelCopy.class, n.equals("copy") ? "show" : "showRestore", a, get(ui, "k"), root(), none);
+				layout();
+				boolean mine = !n.equals("copy") && !n.equals("restore");
+				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
+				check(w != null && w.open() && w.full, n + " is a whole window");
+				narrow(n + o, w.scrim);
+				shot("all-" + n + o);
+				ScrollView sv = (ScrollView) get(w, "scroll");
+				sv.scrollTo(0, 100000);
+				shot("all-" + n + "-end" + o);
+				if (mine) ui.closeSheet();
+				else ((FrameLayout) root()).removeView(w.scrim);
 			}
 		}
 		ctl = start(ctl, false);
@@ -413,6 +479,7 @@ public class WinShotTest {
 			layout();
 			UiKit.Sheet w = (UiKit.Sheet) get(get(ui, "pd3"), "sheet");
 			check(w.full, "Parcel data is a whole window");
+			narrow("data" + o, w.scrim);
 			shot("win-data" + o);
 			scroll().scrollTo(0, 100000);
 			shot("win-data-end" + o);
@@ -473,10 +540,10 @@ public class WinShotTest {
 				check(b.getWidth() <= b.getPaint().measureText(label) + b.getPaddingLeft() + b.getPaddingRight() + 6, label + " is as wide as its words, " + b.getWidth());
 			}
 			if (l) {
-				int[] sa = new int[2];
-				svs.get(0).getLocationInWindow(sa);
+				int[] left = new int[2];
+				svs.get(0).getLocationInWindow(left);
 				hb.get(0).getLocationInWindow(ha);
-				check(ha[0] >= sa[0] + svs.get(0).getWidth(), "sideways the (?) is beside the list, over nothing");
+				check(ha[0] >= left[0] + svs.get(0).getWidth(), "sideways the (?) is beside the list, over nothing");
 			}
 			d.dismiss();
 		}

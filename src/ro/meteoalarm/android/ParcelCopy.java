@@ -283,10 +283,10 @@ final class ParcelCopy {
 			ring.setCornerRadius(k.px(24));
 			ring.setStroke(k.px(2), k.accent);
 			choose.setBackground(ring);
-			pick.addView(choose, k.lp(-1, -2, 0));
+			pick.addView(choose, k.lp(-2, -2, 0));
 			TextView count = k.text(in == list.size() ? Tr.t("All parcels ({1})", "Toate parcelele ({1})").replace("{1}", "" + in)
 					: Tr.t("{1} of {2} parcels", "{1} din {2} parcele").replace("{1}", "" + in).replace("{2}", "" + list.size()), 13, k.dim, false);
-			count.setGravity(android.view.Gravity.CENTER);
+			count.setPadding(k.px(20), 0, 0, 0);
 			pick.addView(count, k.lp(-1, -2, 4));
 			c.addView(pick, k.lp(-1, -2, 0));
 			((LinearLayout.LayoutParams) pick.getLayoutParams()).bottomMargin = k.px(10);
@@ -295,19 +295,19 @@ final class ParcelCopy {
 			public void run() {
 				host.save();
 			}
-		}), k.lp(-1, -2, 0));
+		}), k.lp(-2, -2, 0));
 		c.addView(button(k, Tr.t("Export to Google Drive", "Exportă în Google Drive"), false, new Runnable() {
 			public void run() {
 				host.drive();
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-2, -2, 8));
 		c.addView(k.text(Tr.t("In the window that opens: ☰, Drive, choose or make the folder, then Save.",
 				"În fereastra care se deschide: ☰, Drive, alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), k.lp(-1, -2, 4));
 		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
 			public void run() {
 				host.share();
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-2, -2, 8));
 
 		c.addView(k.caps(Tr.t("Automatic copy and reminder", "Copie automată și amintire")));
 		final int freq = freq(a);
@@ -334,7 +334,7 @@ final class ParcelCopy {
 			public void run() {
 				showRestore(a, k, root, host);
 			}
-		}), k.lp(-1, -2, 0));
+		}), k.lp(-2, -2, 0));
 		c.addView(k.text(Tr.t("At import you choose: Add keeps what you have, Replace makes it as in the copy.",
 				"La import alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), 13, k.dim, false), k.lp(-1, -2, 8));
 		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);
@@ -476,7 +476,7 @@ final class ParcelCopy {
 					drop();
 					host.restore(f);
 				}
-			}), k.lp(-1, -2, i == 0 ? 0 : 8));
+			}), k.lp(-2, -2, i == 0 ? 0 : 8));
 		}
 		c.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
 		c.addView(k.text(Tr.t("A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.",
@@ -485,7 +485,7 @@ final class ParcelCopy {
 			public void run() {
 				host.restore(null);
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-2, -2, 8));
 		TextView back = k.text(Tr.t("‹ Backup copy", "‹ Copie de rezervă"), 15, k.accent, true);
 		back.setGravity(android.view.Gravity.CENTER);
 		back.setMinHeight(k.px(48));
@@ -500,6 +500,8 @@ final class ParcelCopy {
 
 	private static TextView button(UiKit k, String text, boolean filled, final Runnable run) {
 		TextView b = k.button(text, filled);
+		// v3.030.02 (Viorel 30.12): a button is only as wide as its words; two lines at a very large text
+		b.setPadding(k.px(20), k.px(4), k.px(20), k.px(4));
 		b.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				run.run();
