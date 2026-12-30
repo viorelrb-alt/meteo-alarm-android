@@ -577,13 +577,15 @@ final class UiKit {
 			final String about = SheetHelp.of(icon, title);
 			aboutText = about;
 			aboutName = title;
-			if (about != null) {
+			// v3.030.06 (Viorel 30.12): the (?) of the title starts the window's tour when it has one (help), else the text; none: no (?)
+			{
 				HelpButton q = new HelpButton((android.app.Activity) a, dark);
 				question = q;
 				final String name = title;
 				q.setOnClickListener(new View.OnClickListener() {
 					public void onClick(View v) {
-						SheetHelp.show((android.app.Activity) a, dark, name, about);
+						if (help != null) help.run();
+						else if (aboutText != null) SheetHelp.show((android.app.Activity) a, dark, name, aboutText);
 					}
 				});
 				top.addView(q, new LinearLayout.LayoutParams(px(48), px(44)));
@@ -600,8 +602,39 @@ final class UiKit {
 			});
 		}
 
+		/**
+		 * v3.030.06 (Viorel 30.12): the (?) walks through the zones of the window, one step each (the zones are marked with
+		 * Tour.mark). A step whose zone is not on the screen now (an empty list, a hidden row) is left out.
+		 */
+		void tour(final List<Tour.Step> steps) {
+			help = new Runnable() {
+				public void run() {
+					List<Tour.Step> l = new java.util.ArrayList<Tour.Step>();
+					for (Tour.Step st : steps) if (st.mark == null || st.mark.length() == 0 || Tour.find(scrim, st.mark) != null) l.add(st);
+					if (l.isEmpty()) {
+						if (aboutText != null) SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
+						return;
+					}
+					tour = new Tour((android.app.Activity) a, scrim, dark, l, new Tour.Driver() {
+						public void prepare(Tour.Step st, Runnable ready) {
+							ready.run();
+						}
+
+						public android.graphics.RectF rect(Tour.Step st, float bottom) {
+							return null;
+						}
+
+						public void ended() {
+						}
+					});
+					tour.start(0);
+				}
+			};
+		}
+
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
+			if (help == null && aboutText == null && question != null) head.removeView(question);
 			// v2.347: as many columns as the width holds, in the form's order
 			if (!one && content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(270) * Math.max(1f, ts * 0.85f)), px(14));
 			ScrollView sv = new ScrollView(a);
