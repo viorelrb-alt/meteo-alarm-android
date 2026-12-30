@@ -529,6 +529,95 @@ public class DragShotTest {
 		}
 	}
 
+	/** v3.030.05 (Viorel 30.12): the switches and choices of the Settings change in place: the window is not built again and nothing moves. */
+	private void switchStay() throws Exception {
+		RuntimeEnvironment.setQualifiers("ro-rRO-w" + (land ? lw : pw) / 3 + "dp-h" + (land ? lh : ph) / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
+		MainActivity m = Robolectric.buildActivity(MainActivity.class).setup().get();
+		Fetcher.prefs(m).edit().putBoolean("farmer", true).putBoolean("menuTwo", false).commit();
+		ProbeParcels.remove(m);
+		ro.meteoalarm.android.Demo3.set(m, false);
+		m.onMenu();
+		ShadowLooper.idleMainLooper();
+		View sp = (View) get(m, "settings");
+		ScrollView sv = (ScrollView) get(sp, "scroll");
+		View decor = m.getWindow().getDecorView();
+		int dw = land ? lw : pw, dh = land ? lh : ph;
+		decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+		decor.layout(0, 0, dw, dh);
+		sv.scrollTo(0, 100000);
+		decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+		decor.layout(0, 0, dw, dh);
+		String[] what = { Tr.t("Trial parcels", "Parcele de probă"), Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Tr.t("Night clock", "Ceas noapte"), Tr.t("Screen on", "Ecran aprins"), "°F", "24 h" };
+		for (int i = 0; i <= what.length; i++) {
+			ArrayList<View> before = new ArrayList<View>();
+			ViewGroup content = (ViewGroup) sv.getChildAt(0);
+			collect(content, before);
+			int[] tops = new int[what.length];
+			ArrayList<TextView> l = new ArrayList<TextView>();
+			all((View) get(m, "settings"), TextView.class, l);
+			for (int k = 0; k < what.length; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) tops[k] = absTop(x);
+			int y = sv.getScrollY();
+			View target = null;
+			if (i < what.length) {
+				for (TextView x : l) if (x.getText().toString().equals(what[i])) target = x;
+				if (target == null) {
+					check(false, "the row " + what[i] + " is in the Settings");
+					continue;
+				}
+				View row = target;
+				while (row != null && !row.isClickable() && row.getParent() instanceof View) row = (View) row.getParent();
+				check(row != null && row.isEnabled(), "the row " + what[i] + " can be tapped");
+				row.performClick();
+			} else {
+				ArrayList<View> dv = new ArrayList<View>();
+				collect(content, dv);
+				for (View v : dv) if (Tr.t(ro.meteoalarm.android.core.WxIcon.SET_NAMES[1][0], ro.meteoalarm.android.core.WxIcon.SET_NAMES[1][1]).equals(String.valueOf(v.getContentDescription()))) target = v;
+				check(target != null, "the icon theme dots are in the Settings");
+				if (target == null) continue;
+				target.performClick();
+			}
+			ShadowLooper.idleMainLooper();
+			decor.measure(View.MeasureSpec.makeMeasureSpec(dw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(dh, View.MeasureSpec.EXACTLY));
+			decor.layout(0, 0, dw, dh);
+			ViewGroup c2 = (ViewGroup) sv.getChildAt(0);
+			ArrayList<View> after = new ArrayList<View>();
+			collect(c2, after);
+			int same = 0;
+			for (View v : before) if (after.contains(v)) same++;
+			String n = i < what.length ? what[i] : "icon theme";
+			System.out.println("DRAG switch " + n + ": views " + same + "/" + before.size() + ", scroll " + y + " -> " + sv.getScrollY());
+			check(same == before.size() && after.size() == before.size(), "the window is not built again after " + n + ": " + same + "/" + before.size());
+			check(sv.getScrollY() == y, "the list stays where it was after " + n + ": " + y + " -> " + sv.getScrollY());
+			l.clear();
+			all((View) get(m, "settings"), TextView.class, l);
+			for (int k = 0; k < 0; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) System.out.println("DRAGDBG " + what[k] + " top " + absTop(x) + " vis " + x.getVisibility() + " shown " + x.isShown() + " h " + x.getHeight());
+			for (int k = 0; k < what.length; k++) for (TextView x : l) if (x.getText().toString().equals(what[k])) check(absTop(x) == tops[k], "the row " + what[k] + " does not move after " + n + ": " + tops[k] + " -> " + absTop(x));
+		}
+		check(ro.meteoalarm.android.Demo3.on(m), "Fermier 3.0 is on");
+		// Fermier 3.0 on: "Trial parcels" stays, grey and not tappable
+		ArrayList<TextView> l = new ArrayList<TextView>();
+		all((View) get(m, "settings"), TextView.class, l);
+		for (TextView x : l) if (x.getText().toString().equals(Tr.t("Trial parcels", "Parcele de probă"))) {
+			View row = x;
+			while (row != null && row.isEnabled() && row.getParent() instanceof View) row = (View) row.getParent();
+			check(row != null && !row.isEnabled(), "the Trial parcels row is grey and not tappable while Fermier 3.0 is on");
+		}
+		ro.meteoalarm.android.Demo3.set(m, false);
+		ProbeParcels.remove(m);
+		check(!ProbeParcels.has(m), "the trial parcels are gone again");
+	}
+
+	private static void collect(View v, List<View> to) {
+		to.add(v);
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) collect(((ViewGroup) v).getChildAt(i), to);
+	}
+
+	private static int absTop(View v) {
+		int[] at = new int[2];
+		v.getLocationInWindow(at);
+		return at[1];
+	}
+
 	/** v3.030.04 (Viorel 30.12): the automatic copies leave the trial parcels out; the copies made by hand keep them. */
 	private void autoCopy() throws Exception {
 		int own = Parcels.real(a).size();
@@ -1153,8 +1242,8 @@ public class DragShotTest {
 					sh2.invoke(pl2);
 					layout();
 				}
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); probeCheck(); autoCopy(); }
-				if (n == 7 && l) { dragCols(); edgeCols(); }
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); switchStay(); probeCheck(); autoCopy(); }
+				if (n == 7 && l) { dragCols(); edgeCols(); switchStay(); }
 				lift(o);
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);

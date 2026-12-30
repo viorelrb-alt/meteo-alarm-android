@@ -4426,6 +4426,12 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	 * section, in cards, and the fixed bar SISTEM & SUPORT under them. Refresh left the menu (pull
 	 * the screen down, or tap the "updated" pill). Changes show at once in the open window.
 	 */
+	/** The grey line of the "Trial parcels" row. */
+	private String probeSub(boolean on) {
+		return on ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
+				: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani");
+	}
+
 	public void onMenu() {
 		// v2.190 (Viorel): no more turning to portrait: in landscape the settings open on two columns.
 		if (!settings.isOpen()) Log.i(this, "BUTON", "meniu ⚙︎ (setări)");
@@ -4529,10 +4535,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final List<Object[]> al = new ArrayList<Object[]>();
 		al.add(new Object[] { Tr.t("Auto location", "Localizare auto"), new Runnable() {
 			public void run() {
-				p.toggle("locate", Tr.t("Auto location", "Localizare auto"), Tr.t("Follows your position by GPS", "Actualizează poziția prin GPS"), autoLoc(), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("locate", Tr.t("Auto location", "Localizare auto"), Tr.t("Follows your position by GPS", "Actualizează poziția prin GPS"), autoLoc(), new Runnable() {
 					public void run() {
 						onLocate();
-						onMenu();
+						h[0].set(autoLoc(), null); // v3.030.05: in place, the window is not built again
 					}
 				});
 			}
@@ -4638,26 +4645,28 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		} });
 		al.add(new Object[] { Tr.t("Night clock", "Ceas noapte"), new Runnable() {
 			public void run() {
-				p.toggle("night", Tr.t("Night clock", "Ceas noapte"), Tr.t("Clock while charging", "Afișare ceas la încărcare"), prefs.getBoolean("nightClock", true), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("night", Tr.t("Night clock", "Ceas noapte"), Tr.t("Clock while charging", "Afișare ceas la încărcare"), prefs.getBoolean("nightClock", true), new Runnable() {
 					public void run() {
 						boolean on = !prefs.getBoolean("nightClock", true);
 						prefs.edit().putBoolean("nightClock", on).apply();
 						Log.i(MainActivity.this, "MENIU", "ceas noapte " + on);
 						applySettings();
-						onMenu();
+						h[0].set(on, null);
 					}
 				});
 			}
 		} });
 		al.add(new Object[] { Tr.t("Screen on", "Ecran aprins"), new Runnable() {
 			public void run() {
-				p.toggle("screen", Tr.t("Screen on", "Ecran aprins"), Tr.t("The screen does not go off", "Ecranul nu se stinge"), prefs.getBoolean("keepOn", true), new Runnable() {
+				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
+				h[0] = p.toggle("screen", Tr.t("Screen on", "Ecran aprins"), Tr.t("The screen does not go off", "Ecranul nu se stinge"), prefs.getBoolean("keepOn", true), new Runnable() {
 					public void run() {
 						boolean on = !prefs.getBoolean("keepOn", true);
 						prefs.edit().putBoolean("keepOn", on).apply();
 						Log.i(MainActivity.this, "MENIU", "ecran aprins " + on);
 						applySettings();
-						onMenu();
+						h[0].set(on, null);
 					}
 				});
 			}
@@ -4698,13 +4707,15 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// Preferences & display (v2.190, Viorel: after the alerts; in landscape the right column).
 		p.nextColumn();
 		p.section(Tr.t("Preferences & display", "Preferințe & Afișaj"), false);
-		p.segmented("thermo", Tr.t("Temperature", "Temperatură"), new String[] { "°C", "°F" }, s.unitF ? 1 : 0, new SettingsPanel.Choice() {
+		final SettingsPanel.Handle[] hu = new SettingsPanel.Handle[1];
+		hu[0] = p.segmented("thermo", Tr.t("Temperature", "Temperatură"), new String[] { "°C", "°F" }, s.unitF ? 1 : 0, new SettingsPanel.Choice() {
 			public void chose(int k) {
 				if ((k == 1) != s.unitF) toggleUnits();
-				onMenu();
+				hu[0].select(s.unitF ? 1 : 0); // v3.030.05: in place
 			}
 		});
-		p.segmented("clock", Tr.t("Clock", "Ceas"), new String[] { "12 h", "24 h" }, s.clk12 ? 0 : 1, new SettingsPanel.Choice() {
+		final SettingsPanel.Handle[] hc = new SettingsPanel.Handle[1];
+		hc[0] = p.segmented("clock", Tr.t("Clock", "Ceas"), new String[] { "12 h", "24 h" }, s.clk12 ? 0 : 1, new SettingsPanel.Choice() {
 			public void chose(int k) {
 				if ((k == 0) != s.clk12) {
 					Region.setClk12(MainActivity.this, s.city, k == 0);
@@ -4712,7 +4723,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					applySettings();
 					view.invalidate();
 				}
-				onMenu();
+				hc[0].select(s.clk12 ? 0 : 1);
 			}
 		});
 		// v2.045 (Viorel): the language right after the clock.
@@ -4779,7 +4790,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final int nIc = ro.meteoalarm.android.core.WxIcon.SETS.length;
 		String[] icn = new String[nIc];
 		for (int k = 0; k < nIc; k++) icn[k] = Tr.t(ro.meteoalarm.android.core.WxIcon.SET_NAMES[k][0], ro.meteoalarm.android.core.WxIcon.SET_NAMES[k][1]);
-		p.dots("icontheme", Tr.t("Icon theme", "Temă icon"), icn[ro.meteoalarm.android.core.WxIcon.set], icn, ro.meteoalarm.android.core.WxIcon.SET_DOTS,
+		final SettingsPanel.Handle[] hd = new SettingsPanel.Handle[1];
+		hd[0] = p.dots("icontheme", Tr.t("Icon theme", "Temă icon"), icn[ro.meteoalarm.android.core.WxIcon.set], icn, ro.meteoalarm.android.core.WxIcon.SET_DOTS,
 				ro.meteoalarm.android.core.WxIcon.set, new SettingsPanel.Choice() {
 					public void chose(int k) {
 						prefs.edit().putInt("iconTheme", k).apply();
@@ -4789,37 +4801,40 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 						view.replayIcon();
 						view.invalidate();
 						Widget.show(MainActivity.this);
-						onMenu();
+						hd[0].set(false, icn[k]);
+						hd[0].select(k);
 					}
 				});
 		// v3.010 (Fermier 3.0, faza 1.a; Viorel 26.12): a switch, off at the start, under the themes, only with Farmer mode on.
 		if (farmer) {
 			p.section("Fermier 3.0", false);
 			final boolean f3 = Demo3.on(this);
-			p.toggle("f3", Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Demo3.sub(f3), f3, new Runnable() {
+			final SettingsPanel.Handle[] hf = new SettingsPanel.Handle[1], hp = new SettingsPanel.Handle[1];
+			hf[0] = p.toggle("f3", Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru"), Demo3.sub(f3), f3, new Runnable() {
 				public void run() {
 					Demo3.set(MainActivity.this, !Demo3.on(MainActivity.this));
 					Log.i(MainActivity.this, "MENIU", "Fermier 3.0 " + Demo3.on(MainActivity.this));
 					if (pageId > 0) showPage(0);
 					pageState();
 					view.invalidate();
-					onMenu();
+					// v3.030.05 (Viorel 30.12): in place; "Trial parcels" stays where it is, grey while Fermier 3.0 is on
+					boolean now = Demo3.on(MainActivity.this);
+					hf[0].set(now, Demo3.sub(now));
+					hp[0].grey(now);
+				}
+			}).twoLines();
+			// v3.030.04 (Viorel 30.12): three trial parcels with a history of several years for Fermier 2.0, next to Fermier 3.0
+			final boolean probe = ProbeParcels.has(this);
+			hp[0] = p.toggle("f3", Tr.t("Trial parcels", "Parcele de probă"), probeSub(probe), probe, new Runnable() {
+				public void run() {
+					if (ProbeParcels.has(MainActivity.this)) ProbeParcels.remove(MainActivity.this);
+					else ProbeParcels.add(MainActivity.this);
+					Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
+					pageState();
+					hp[0].set(ProbeParcels.has(MainActivity.this), probeSub(ProbeParcels.has(MainActivity.this)));
 				}
 			});
-			// v3.030.04 (Viorel 30.12): three trial parcels with a history of several years for Fermier 2.0, next to Fermier 3.0
-			if (!f3) {
-				final boolean probe = ProbeParcels.has(this);
-				p.toggle("f3", Tr.t("Trial parcels", "Parcele de probă"), probe ? Tr.t("On · 3 parcels named PROBĂ, 3 seasons of history", "Pornit · 3 parcele PROBĂ, istoric pe 3 sezoane")
-						: Tr.t("Off · adds 3 parcels with a history of several years", "Oprit · adaugă 3 parcele cu istoric pe mai mulți ani"), probe, new Runnable() {
-							public void run() {
-								if (ProbeParcels.has(MainActivity.this)) ProbeParcels.remove(MainActivity.this);
-								else ProbeParcels.add(MainActivity.this);
-								Log.i(MainActivity.this, "MENIU", "parcele de probă " + ProbeParcels.has(MainActivity.this));
-								pageState();
-								onMenu();
-							}
-						});
-			}
+			hp[0].grey(f3);
 		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {
