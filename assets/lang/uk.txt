@@ -2730,11 +2730,11 @@ Back up your parcels	Збережіть ділянки
 Data not saved. Tap to export	Дані не збережено. Торкніться
 Tap to export	Торкніться для експорту
 Update available: 	Доступне оновлення: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Резервна копія: ділянок та їхньої історії, вручну або автоматично (раз на 14 днів, на місяць, на 2 місяці), і відновлення. У тому ж вікні Експорт / Імпорт переносить також населені пункти й налаштування.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Резервна копія: ділянок та їхньої історії, вручну або автоматично (раз на 14 днів, на місяць, на 2 місяці), та зворотний імпорт. У тому ж вікні Експорт / Імпорт переносить також населені пункти й налаштування.
 Active substance (optional) goes into the treatment register of the PDF.	Діюча речовина (необов'язково) потрапляє до журналу обробок у PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В історії «Сезони» показують кожен урожай з дощем, сумою температур, поливом і обробками та порівнюють два.
 Backup copy, Export / Import	Резервна копія, Експорт / Імпорт
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На сторінці «Ділянки» ⇄ угорі. Резервна копія: Зберегти, Експорт на Google Диск або Надіслати; автоматично раз на 14 днів, на місяць або на 2 місяці які зберігає застосунок (4 останні; зникнуть, якщо його видалити). «Відновити» їх показує. Якщо дані змінилися й не експортовані, нагадають сповіщення та плашка вгорі ⚙︎ (помаранчева, потім червона). Експорт / Імпорт переносить також населені пункти й налаштування.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	На сторінці «Ділянки» ⇄ угорі. Резервна копія: Зберегти, Експорт на Google Диск або Надіслати; автоматично раз на 14 днів, на місяць або на 2 місяці які зберігає застосунок (4 останні; зникнуть, якщо його видалити). «Імпортувати з копії» їх показує. Якщо дані змінилися й не експортовані, нагадають сповіщення та плашка вгорі ⚙︎ (помаранчева, потім червона). Експорт / Імпорт переносить також населені пункти й налаштування.
 The automatic backup copy failed ›	Автоматична копія не вдалася ›
 Spray at any hour of the next 24 h	Обприскуйте в будь-яку годину найближчих 24 год
 Spray with care at any hour of the next 24 h	Обприскуйте обережно в будь-яку годину найближчих 24 год
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Втрати, кг/га
 Observed	Помічено
 How much	Скільки
 Counted	Підрахунок
+Import from a copy	Імпортувати з копії
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Під час імпорту ви обираєте: «Додати» зберігає ваші дані, «Замінити» робить усе як у копії.
+Export / Import: towns and settings too ›	Експорт / Імпорт: і населені пункти та налаштування ›
+Data selection	Вибір даних
+All parcels ({1})	Усі ділянки ({1})
+{1} of {2} parcels	{1} з {2} ділянок
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	У вікні, що відкриється: ☰, Drive, виберіть або створіть папку, потім Зберегти.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Ділянка згори: зелене нижче, помаранчеве вище. Білі лінії з’єднують точки однієї висоти, стрілки показують, куди знижується земля.
+The legend explains the colours and the signs on the picture.	Легенда пояснює кольори та знаки на зображенні.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Перепад висот, ухил і бік, куди знижується земля. Усе це оцінки за рельєфом.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Де може накопичуватися вода. Чи стоїть вона там, вкажіть у «Дані ділянки».

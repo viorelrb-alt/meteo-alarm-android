@@ -2730,11 +2730,11 @@ Back up your parcels	Αποθηκεύστε τα χωράφια
 Data not saved. Tap to export	Μη αποθηκευμένα. Πατήστε
 Tap to export	Πατήστε για εξαγωγή
 Update available: 	Διαθέσιμη ενημέρωση: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και επαναφορά. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και εισαγωγή τους. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
 Active substance (optional) goes into the treatment register of the PDF.	Η δραστική ουσία (προαιρετικό) μπαίνει στο μητρώο ψεκασμών του PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Στο ιστορικό, οι Περίοδοι δείχνουν κάθε συγκομιδή με βροχή, ημεροβαθμούς, άρδευση και ψεκασμούς και συγκρίνουν δύο.
 Backup copy, Export / Import	Αντίγραφο ασφαλείας, Εξαγωγή / Εισαγωγή
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Στη σελίδα Αγροτεμάχια, ⇄ επάνω. Αντίγραφο ασφαλείας: Αποθήκευση, Εξαγωγή στο Google Drive ή Αποστολή· αυτόματα κάθε 14 ημέρες, μήνα ή 2 μήνες που τα κρατά η εφαρμογή (τα 4 τελευταία· χάνονται αν αφαιρεθεί). Η Επαναφορά τα δείχνει. Αν τα δεδομένα άλλαξαν και δεν εξήχθησαν, το θυμίζουν μια ειδοποίηση και ένα πλαίσιο πάνω στο ⚙︎ (πορτοκαλί, αργότερα κόκκινο). Η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Στη σελίδα Αγροτεμάχια, ⇄ επάνω. Αντίγραφο ασφαλείας: Αποθήκευση, Εξαγωγή στο Google Drive ή Αποστολή· αυτόματα κάθε 14 ημέρες, μήνα ή 2 μήνες που τα κρατά η εφαρμογή (τα 4 τελευταία· χάνονται αν αφαιρεθεί). Η «Εισαγωγή από αντίγραφο» τα δείχνει. Αν τα δεδομένα άλλαξαν και δεν εξήχθησαν, το θυμίζουν μια ειδοποίηση και ένα πλαίσιο πάνω στο ⚙︎ (πορτοκαλί, αργότερα κόκκινο). Η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
 The automatic backup copy failed ›	Το αυτόματο αντίγραφο απέτυχε ›
 Spray at any hour of the next 24 h	Ψεκασμός οποιαδήποτε ώρα στις επόμενες 24 ώρες
 Spray with care at any hour of the next 24 h	Προσεκτικός ψεκασμός οποιαδήποτε ώρα στις επόμενες 24 ώρες
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Απώλειες, kg/ha
 Observed	Παρατηρήθηκε
 How much	Πόσο
 Counted	Μέτρηση
+Import from a copy	Εισαγωγή από αντίγραφο
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Στην εισαγωγή επιλέγετε: «Προσθήκη» κρατά ό,τι έχετε, «Αντικατάσταση» τα κάνει όπως στο αντίγραφο.
+Export / Import: towns and settings too ›	Εξαγωγή / Εισαγωγή: και τοποθεσίες και ρυθμίσεις ›
+Data selection	Επιλογή δεδομένων
+All parcels ({1})	Όλα τα αγροτεμάχια ({1})
+{1} of {2} parcels	{1} από {2} αγροτεμάχια
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Στο παράθυρο που ανοίγει: ☰, Drive, επιλέξτε ή δημιουργήστε φάκελο, μετά Αποθήκευση.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Το αγροτεμάχιο από πάνω: το πράσινο είναι χαμηλότερα, το πορτοκαλί ψηλότερα. Οι λευκές γραμμές ενώνουν σημεία ίδιου ύψους, τα βέλη δείχνουν προς τα πού κατηφορίζει το έδαφος.
+The legend explains the colours and the signs on the picture.	Το υπόμνημα εξηγεί τα χρώματα και τα σύμβολα της εικόνας.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Υψομετρική διαφορά, κλίση και η πλευρά προς την οποία κατηφορίζει το έδαφος. Όλα είναι εκτιμήσεις από το ανάγλυφο.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Πού μπορεί να μαζευτεί νερό. Αν λιμνάζει εκεί, το δηλώνετε στα «Δεδομένα αγροτεμαχίου».

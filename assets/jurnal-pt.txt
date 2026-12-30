@@ -1,4 +1,4 @@
-Versão atual: v.3.030.01 · 30.12.2026
+Versão atual: v.3.030.02 · 30.12.2026
 » Em resumo, o que traz esta versão:
 »+ 3.030 @f3 Um diário mais completo|Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Registe pulverização, sementeira e colheita com poucos toques.
@@ -8,6 +8,7 @@ Versão atual: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Relevo da parcela|Veja onde a água se pode acumular e qual é o declive.
 »+ 3.027 @flag Ícone para uma localidade|Reconheça casa, trabalho ou cabana num relance.
 »+ 3.029 @info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».
+»* 3.030.02 Melhorias na interface
 »* 3.030.01 Correções e funcionamento mais estável
 »* 3.029.01 Melhorias na interface
 »* 3.029 Melhorias na interface

@@ -52,17 +52,18 @@ final class DataPorter {
 				copying = true;
 				exportSel = ParcelCopy.chosen();
 				start(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json")
-						.putExtra(Intent.EXTRA_TITLE, ParcelCopy.fileName(System.currentTimeMillis())), reqSave);
+						.putExtra(Intent.EXTRA_TITLE, ParcelCopy.exportName(System.currentTimeMillis())), reqSave);
 			}
 
 			public void share() {
 				exportSel = ParcelCopy.chosen();
-				if (shareData(null)) copySent();
+				if (shareData()) copySent();
 			}
 
+			/** v3.030.02 (Viorel 30.12): the phone's own "Save" window: the folder first (Drive too), then Save. */
 			public void drive() {
-				exportSel = ParcelCopy.chosen();
-				if (shareData("com.google.android.apps.docs")) copySent();
+				Log.i(a, "EXPORT", "export în Google Drive: fereastra de salvare");
+				save();
 			}
 
 			public void restore(java.io.File copy) {
@@ -160,7 +161,7 @@ final class DataPorter {
 				for (boolean x : sel.on) on.append(x ? '1' : '0');
 				Log.i(a, "EXPORT", "ales " + on + ", fără " + sel.offTowns.size() + " localități și " + sel.offParcels.size() + " parcele");
 				if (b == 2) {
-					shareData(null);
+					shareData();
 					return;
 				}
 				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json")
@@ -175,27 +176,17 @@ final class DataPorter {
 	}
 
 	/** The file through the phone's share menu: WhatsApp, e-mail, Google Drive, Bluetooth… */
-	/** With APP, the file goes straight to that app (Google Drive's "save" screen). */
-	private boolean shareData(String app) {
+	private boolean shareData() {
 		java.io.File f = Backup.exportFile(a, exportSel);
 		if (f == null) { toast(Tr.t("Could not save", "Nu s-a putut salva")); return false; }
 		Log.i(a, "EXPORT", "trimis " + f.getName() + " " + f.length() + " B");
 		android.net.Uri u = ApkProvider.dataUri(f.getName());
 		Intent send = new Intent(Intent.ACTION_SEND).setType("application/json")
 				.putExtra(Intent.EXTRA_STREAM, u)
-				.putExtra(Intent.EXTRA_SUBJECT, "Meteo Alarm — " + Tr.t("Export / Import", "Export / Import"))
+				// v3.030.02: Drive names the file after the subject: the file's own name
+				.putExtra(Intent.EXTRA_SUBJECT, f.getName())
 				.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
 		send.setClipData(android.content.ClipData.newRawUri(f.getName(), u));
-		if (app != null) {
-			try {
-				a.startActivity(new Intent(send).setPackage(app));
-				Log.i(a, "EXPORT", "export în Google Drive: deschis");
-				return true;
-			} catch (android.content.ActivityNotFoundException e) {
-				Log.i(a, "EXPORT", "aplicația Google Drive lipsește: meniul Trimite");
-				toast(Tr.t("Google Drive is not on this phone", "Google Drive nu e pe acest telefon"), 3000);
-			}
-		}
 		try {
 			a.startActivity(Intent.createChooser(send, Tr.t("Share", "Trimite")));
 			return true;
@@ -205,10 +196,25 @@ final class DataPorter {
 		}
 	}
 
-	/** The copy was handed to Google Drive or to the share menu. The app does not learn whether it was then saved. */
+	/** The copy was handed to the share menu. The app does not learn whether it was then saved. */
 	private void copySent() {
 		ParcelCopy.sent(a, exportSel);
 		refreshWindow();
+	}
+
+	/** The name the file was saved with (the farmer may change it in the "Save" window). */
+	private String savedName(android.net.Uri where) {
+		try {
+			android.database.Cursor c = a.getContentResolver().query(where, new String[] { android.provider.OpenableColumns.DISPLAY_NAME }, null, null, null);
+			if (c != null) try {
+				if (c.moveToFirst()) return c.getString(0);
+			} finally {
+				c.close();
+			}
+		} catch (Exception e) {
+			Log.i(a, "EXPORT", "numele fișierului salvat nu se știe");
+		}
+		return Backup.fileName();
 	}
 
 	private void saveData(android.net.Uri where) {
@@ -223,7 +229,7 @@ final class DataPorter {
 				copying = false;
 				toast(Tr.t("The copy is saved", "Copia e salvată"), 2500);
 				refreshWindow();
-			} else toast(Tr.t("Saved: ", "Salvată: ") + Backup.fileName(), 2500);
+			} else toast(Tr.t("Saved: ", "Salvată: ") + savedName(where), 2500);
 		} catch (Exception e) {
 			Log.e(a, "EXPORT", "salvare", e);
 			toast(Tr.t("Could not save", "Nu s-a putut salva"));

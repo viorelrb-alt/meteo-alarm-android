@@ -2730,11 +2730,11 @@ Back up your parcels	Guarde as suas parcelas
 Data not saved. Tap to export	Dados não guardados. Toque
 Tap to export	Toque para exportar
 Update available: 	Atualização disponível: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Cópia de segurança: das parcelas e do histórico, à mão ou automática (cada 14 dias, mensal, cada 2 meses), e reposição. Na mesma janela, Exportar / Importar move também localidades e definições.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Cópia de segurança: das parcelas e do histórico, à mão ou automática (cada 14 dias, mensal, cada 2 meses), e importação. Na mesma janela, Exportar / Importar move também localidades e definições.
 Active substance (optional) goes into the treatment register of the PDF.	A substância ativa (opcional) vai para o registo de tratamentos do PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	No histórico, Épocas mostra cada colheita com chuva, graus-dia, rega e tratamentos, e compara duas.
 Backup copy, Export / Import	Cópia de segurança, Exportar / Importar
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na página Parcelas, ⇄ em cima. Cópia de segurança: Guardar, Exportar para o Google Drive ou Enviar; automática cada 14 dias, mensal ou cada 2 meses guardada pela aplicação (as últimas 4; perdem-se se a remover). Repor mostra-as. Se os dados mudaram e não foram exportados, uma notificação e uma caixa no topo de ⚙︎ lembram (laranja, depois vermelho). Exportar / Importar move também localidades e definições.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na página Parcelas, ⇄ em cima. Cópia de segurança: Guardar, Exportar para o Google Drive ou Enviar; automática cada 14 dias, mensal ou cada 2 meses guardada pela aplicação (as últimas 4; perdem-se se a remover). «Importar de uma cópia» mostra-as. Se os dados mudaram e não foram exportados, uma notificação e uma caixa no topo de ⚙︎ lembram (laranja, depois vermelho). Exportar / Importar move também localidades e definições.
 The automatic backup copy failed ›	A cópia automática falhou ›
 Spray at any hour of the next 24 h	Pulverizar a qualquer hora das próximas 24 h
 Spray with care at any hour of the next 24 h	Pulverizar com cuidado a qualquer hora das próximas 24 h
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Perdas, kg/ha
 Observed	Observado
 How much	Quanto
 Counted	Contado
+Import from a copy	Importar de uma cópia
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Ao importar escolhe: «Adicionar» mantém o que tem, «Substituir» deixa tudo como na cópia.
+Export / Import: towns and settings too ›	Exportar / Importar: também localidades e definições ›
+Data selection	Seleção de dados
+All parcels ({1})	Todas as parcelas ({1})
+{1} of {2} parcels	{1} de {2} parcelas
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Na janela que abre: ☰, Drive, escolha ou crie a pasta e toque em Guardar.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	A parcela vista de cima: o verde é mais baixo, o laranja mais alto. As linhas brancas unem pontos à mesma altura, as setas mostram para onde desce o terreno.
+The legend explains the colours and the signs on the picture.	A legenda explica as cores e os sinais da imagem.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Desnível, inclinação e o lado para onde desce o terreno. São estimativas feitas a partir do relevo.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Onde a água se pode juntar. Se ali fica parada, indique em «Dados da parcela».

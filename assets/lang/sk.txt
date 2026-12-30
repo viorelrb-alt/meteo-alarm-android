@@ -2730,11 +2730,11 @@ Back up your parcels	Zálohujte pozemky
 Data not saved. Tap to export	Údaje neuložené. Ťuknite
 Tap to export	Ťuknutím exportujte
 Update available: 	Dostupná aktualizácia: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Záložná kópia: pozemkov a ich histórie, ručne alebo automaticky (po 14 dňoch, mesačne, po 2 mesiacoch), a obnovenie. V tom istom okne Export / Import prenesie aj obce a nastavenia.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Záložná kópia: pozemkov a ich histórie, ručne alebo automaticky (po 14 dňoch, mesačne, po 2 mesiacoch), a spätný import. V tom istom okne Export / Import prenesie aj obce a nastavenia.
 Active substance (optional) goes into the treatment register of the PDF.	Účinná látka (nepovinné) sa zapisuje do evidencie ošetrení v PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V histórii Sezóny ukazujú každú úrodu s dažďom, sumou teplôt, závlahou a ošetreniami a porovnajú dve.
 Backup copy, Export / Import	Záložná kópia, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránke Pozemky, ⇄ hore. Záložná kópia: Uložiť, Exportovať na Disk Google alebo Odoslať; automaticky po 14 dňoch, mesačne alebo po 2 mesiacoch ktoré si aplikácia ukladá sama (4 posledné; odinštalovaním sa stratia). Obnovenie ich ukáže. Keď sa údaje zmenili a neboli exportované, pripomenie to oznámenie a rámček hore v ⚙︎ (oranžový, neskôr červený). Export / Import prenesie aj obce a nastavenia.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stránke Pozemky, ⇄ hore. Záložná kópia: Uložiť, Exportovať na Disk Google alebo Odoslať; automaticky po 14 dňoch, mesačne alebo po 2 mesiacoch ktoré si aplikácia ukladá sama (4 posledné; odinštalovaním sa stratia). „Importovať z kópie“ ich ukáže. Keď sa údaje zmenili a neboli exportované, pripomenie to oznámenie a rámček hore v ⚙︎ (oranžový, neskôr červený). Export / Import prenesie aj obce a nastavenia.
 The automatic backup copy failed ›	Automatická záloha zlyhala ›
 Spray at any hour of the next 24 h	Postrek kedykoľvek v nasledujúcich 24 h
 Spray with care at any hour of the next 24 h	Opatrný postrek kedykoľvek v nasledujúcich 24 h
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Straty, kg/ha
 Observed	Pozorované
 How much	Koľko
 Counted	Spočítané
+Import from a copy	Importovať z kópie
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Pri importe si vyberáte: „Pridať“ zachová, čo máte, „Nahradiť“ urobí všetko ako v kópii.
+Export / Import: towns and settings too ›	Export / Import: aj obce a nastavenia ›
+Data selection	Výber údajov
+All parcels ({1})	Všetky pozemky ({1})
+{1} of {2} parcels	{1} z {2} pozemkov
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	V okne, ktoré sa otvorí: ☰, Drive, vyberte alebo vytvorte priečinok, potom Uložiť.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Pozemok zhora: zelená je nižšie, oranžová vyššie. Biele čiary spájajú miesta rovnakej výšky, šípky ukazujú, kam terén klesá.
+The legend explains the colours and the signs on the picture.	Legenda vysvetľuje farby a značky na obrázku.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Výškový rozdiel, sklon a strana, ku ktorej terén klesá. Všetko sú odhady z reliéfu.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Kde sa môže hromadiť voda. Či tam stojí, uvediete v „Údaje o pozemku“.
