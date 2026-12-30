@@ -108,9 +108,6 @@ final class Tour {
 			for (Watch w : watchers) w.ended(t);
 		}
 	};
-	/** The tutorial that is shown now (null: none). */
-	static Tour current;
-
 	Activity activity() {
 		return a;
 	}

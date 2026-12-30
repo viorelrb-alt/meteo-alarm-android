@@ -142,6 +142,7 @@ public class TourShotTest {
 	/** A fresh page after a window that is not closed from the outside. */
 	private void ctlReopen() throws Exception {
 		ctl0.pause().stop().destroy();
+		if (System.getProperty("noguide") != null) Fetcher.prefs(RuntimeEnvironment.getApplication()).edit().putBoolean("companion", false).commit();
 		ctl0 = Robolectric.buildActivity(FarmActivity.class, open0);
 		a = ctl0.get();
 		size();
@@ -179,7 +180,7 @@ public class TourShotTest {
 	}
 
 	/** Opens the window's tour and goes through every step: a shot of each, and the card is on the screen. */
-	private int covered, coverFails, tall;
+	private int covered, coverFails, tall, robotSeen;
 
 	/** The lit zone is not under the card, a floating button or the (?) (v3.030.06: asked by the coordinator). */
 	private void probeCover(String name, int step) throws Exception {
@@ -217,6 +218,36 @@ public class TourShotTest {
 				if (sh.intersect(c) && sh.width() * sh.height() > 1) {
 					coverFails++;
 					System.out.println("COVER " + name + " step " + step + ": the card is over the ring itself");
+				}
+			}
+		}
+		// v3.031: while the tour runs the (?) is hidden, and so is the robot's button
+		List<RobotButton> rbs = new ArrayList<RobotButton>();
+		all(top(), RobotButton.class, rbs);
+		for (RobotButton rb : rbs) if (rb.isShown()) {
+			coverFails++;
+			System.out.println("COVER " + name + " step " + step + ": the robot's button is shown during the tour");
+		}
+		// v3.031: the robot and its bubble, on the screen with the tour, are not over the ring or the card
+		Object comp = ro.meteoalarm.android.Companion.of(a);
+		if (comp != null) {
+			for (String fld : new String[] { "book", "bubble" }) {
+				java.lang.reflect.Field fl = comp.getClass().getDeclaredField(fld);
+				fl.setAccessible(true);
+				View rv = (View) fl.get(comp);
+				if (rv == null || !rv.isShown() || rv.getWidth() == 0) continue;
+				int[] rxy = new int[2];
+				rv.getLocationInWindow(rxy);
+				float pd = fld.equals("book") ? 6 * 3 : 0; // the robot's own padding
+				android.graphics.RectF rr = new android.graphics.RectF(rxy[0] + pd, rxy[1] + pd, rxy[0] + rv.getWidth() - pd, rxy[1] + rv.getHeight() - pd);
+				robotSeen++;
+				for (android.graphics.RectF what : new android.graphics.RectF[] { t.zoneShown, c }) {
+					if (what == null) continue;
+					android.graphics.RectF in = new android.graphics.RectF(rr);
+					if (in.intersect(what) && in.width() * in.height() > 4) {
+						coverFails++;
+						System.out.println("COVER " + name + " step " + step + ": the robot's " + fld + " is over the " + (what == c ? "card" : "ring"));
+					}
 				}
 			}
 		}
@@ -274,9 +305,20 @@ public class TourShotTest {
 		}
 		ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
 		layout();
+		// after the tour the (?) and the robot's button are back together (the guide is on)
+		{
+			List<HelpButton> hb3 = new ArrayList<HelpButton>();
+			List<RobotButton> rb3 = new ArrayList<RobotButton>();
+			all(top(), HelpButton.class, hb3);
+			all(top(), RobotButton.class, rb3);
+			int hs = 0, rs = 0;
+			for (HelpButton x : hb3) if (x.isShown() && x.getParent() instanceof android.widget.FrameLayout) hs++;
+			for (RobotButton x : rb3) if (x.isShown()) rs++;
+			check(hs == rs, name + ": after the tour " + hs + " (?) and " + rs + " robot buttons are shown");
+		}
 		check(ro.meteoalarm.android.Tour.besideW() == 0, name + ": the column is still taken after the tour (" + ro.meteoalarm.android.Tour.besideW() + ")");
 		check(((View) hb.get(0).getParent()).getWidth() == parentBefore, name + ": the window is " + ((View) hb.get(0).getParent()).getWidth() + " px wide after the tour, was " + parentBefore);
-		System.out.println("TOUR " + name + ": " + (n + 1) + " steps; checked so far " + covered + ", covers " + coverFails);
+		System.out.println("TOUR " + name + ": " + (n + 1) + " steps; checked so far " + covered + ", covers " + coverFails + ", robot seen " + robotSeen);
 		check(n + 1 >= 1, name + ": too few steps");
 	}
 
@@ -343,6 +385,7 @@ public class TourShotTest {
 		for (String d = Agro.plus(today(), -90); d.compareTo(today()) <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t21\t10\t1.1\n");
 		Fetcher.write(app, "crop-7-days.txt", kept.toString());
 		open0 = new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark);
+		if (System.getProperty("noguide") != null) Fetcher.prefs(RuntimeEnvironment.getApplication()).edit().putBoolean("companion", false).commit();
 		ctl0 = Robolectric.buildActivity(FarmActivity.class, open0);
 		a = ctl0.get();
 		size();

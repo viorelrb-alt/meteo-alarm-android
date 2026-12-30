@@ -1410,6 +1410,7 @@ final class Companion {
 
 	/** The pages' bars and the keyboard: the layer follows the root's padding. */
 	void pad(int l, int t, int r, int b) {
+		if (layer.getPaddingLeft() == l && layer.getPaddingTop() == t && layer.getPaddingRight() == r && layer.getPaddingBottom() == b) return; // nothing new: no layout pass
 		layer.setPadding(l, t, r, b);
 		layer.requestLayout();
 	}

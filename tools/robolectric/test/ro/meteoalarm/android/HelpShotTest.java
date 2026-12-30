@@ -272,6 +272,13 @@ public class HelpShotTest {
 		ShadowLooper.idleMainLooper(7000, java.util.concurrent.TimeUnit.MILLISECONDS); // the guest robot goes away again
 	}
 
+	private List<RobotButton> firstRobots() {
+		List<RobotButton> l = new ArrayList<RobotButton>(), out = new ArrayList<RobotButton>();
+		all(top, RobotButton.class, l);
+		for (RobotButton r : l) if (r.isShown()) out.add(r);
+		return out;
+	}
+
 	private RobotButton firstRobot() {
 		List<RobotButton> l = new ArrayList<RobotButton>();
 		all(top, RobotButton.class, l);
@@ -726,7 +733,12 @@ public class HelpShotTest {
 				if (hit) fail("window " + which + ": the robot is on the card or the ring of its tutorial");
 			}
 			android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
-			if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+			if (Tour.current != null && Tour.current.active()) {
+				// v3.030.06: the (?) of a window starts its tour; the robot's button is hidden meanwhile
+				for (RobotButton rbx : firstRobots()) fail("window " + which + ": the robot button is shown during its tour");
+				Tour.current.end();
+				settle(2);
+			} else if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
 			else {
 				System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
 				d.dismiss();

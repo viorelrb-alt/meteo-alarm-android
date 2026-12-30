@@ -62,7 +62,7 @@ public class NewsCheck {
 		}
 		ok(News.shortText(log, "3.028.02").features.size() == 3, "from 3.028.02 three functions (v3.031 added the robot)");
 		News.Short last = News.shortText(log, "3.029");
-		ok(last.features.size() == 2 && last.improvements.size() == 2, "from 3.029 the new journal, the interface and the fixes lines");
+		ok(last.features.size() == 3 && last.improvements.size() == 2, "from 3.029 three functions (the robot, the tutorial in windows, the fuller journal), the interface and the fixes lines");
 		System.out.println(bad == 0 ? "OK NewsCheck" : bad + " FAIL");
 		System.exit(bad == 0 ? 0 : 1);
 	}
