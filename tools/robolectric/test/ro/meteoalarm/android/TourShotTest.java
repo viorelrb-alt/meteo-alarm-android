@@ -8,6 +8,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import android.widget.FrameLayout;
+import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import org.junit.Test;
@@ -124,6 +125,21 @@ public class TourShotTest {
 		return (UiKit.Sheet) f.get(ui);
 	}
 
+	private ActivityController<FarmActivity> ctl0;
+	private Intent open0;
+
+	/** A fresh page after a window that is not closed from the outside. */
+	private void ctlReopen() throws Exception {
+		ctl0.pause().stop().destroy();
+		ctl0 = Robolectric.buildActivity(FarmActivity.class, open0);
+		a = ctl0.get();
+		size();
+		ctl0.setup();
+		ShadowLooper.idleMainLooper();
+		farm3 = null;
+		if (land) turn(true);
+	}
+
 	private Object farm3;
 	private Object f3Of() throws Exception {
 		Method sh = FarmActivity.class.getDeclaredMethod("showFarm3", long.class, int.class);
@@ -153,11 +169,12 @@ public class TourShotTest {
 
 	/** Opens the window's tour and goes through every step: a shot of each, and the card is on the screen. */
 	private void walk(String name) throws Exception {
-		UiKit.Sheet sh = name.startsWith("f3-") ? f3Sheet() : sheetOf(ui());
 		layout();
-		check(sh != null && sh.help != null, name + ": the (?) has no tour");
 		shot(name + "-0-window");
-		sh.help.run();
+		List<HelpButton> hb = new ArrayList<HelpButton>();
+		all(top(), HelpButton.class, hb);
+		check(!hb.isEmpty(), name + ": the window has no (?)");
+		hb.get(0).performClick();
 		ShadowLooper.idleMainLooper();
 		layout();
 		int n = 0;
@@ -218,6 +235,15 @@ public class TourShotTest {
 		p.sow = Agro.plus(today(), -80);
 		p.ctype = Agro.crop("maize").type;
 		Parcels.put(app, p);
+		Parcels.Parcel p2 = new Parcels.Parcel();
+		p2.id = 8;
+		p2.name = "Parcela 5";
+		p2.lat = 44.3;
+		p2.lon = 27.4;
+		p2.crop = "wheat";
+		p2.sow = Agro.plus(today(), -60);
+		p2.ctype = Agro.crop("wheat").type;
+		Parcels.put(app, p2);
 		Fetcher.prefs(app).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", lang).commit();
 		CropStore.state(app, p);
 		Lang.apply(app);
@@ -232,14 +258,15 @@ public class TourShotTest {
 		for (String d = "2025-10-08"; d.compareTo("2026-07-05") <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t21\t10\t1.1\n");
 		for (String d = Agro.plus(today(), -90); d.compareTo(today()) <= 0; d = Agro.plus(d, 1)) kept.append(d).append("\t21\t10\t1.1\n");
 		Fetcher.write(app, "crop-7-days.txt", kept.toString());
-		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark));
-		a = ctl.get();
+		open0 = new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark);
+		ctl0 = Robolectric.buildActivity(FarmActivity.class, open0);
+		a = ctl0.get();
 		size();
-		ctl.setup();
+		ctl0.setup();
 		ShadowLooper.idleMainLooper();
 		if (land) turn(true);
 		String only = System.getProperty("only", "");
-		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe" };
+		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe", "backup", "which", "import", "pdata", "trialday", "triallog" };
 		for (String nm : names) {
 			if (only.length() > 0 && !only.contains(nm)) continue;
 			Parcels.Parcel q = Parcels.get(a, 7);
@@ -254,6 +281,52 @@ public class TourShotTest {
 				walk(nm);
 				f3Sheet().close();
 				ShadowLooper.idleMainLooper();
+				continue;
+			}
+			if (nm.equals("backup") || nm.equals("which") || nm.equals("import")) {
+				Method porter = FarmActivity.class.getDeclaredMethod("porter");
+				porter.setAccessible(true);
+				Method kit = FarmActivity.class.getDeclaredMethod("kit");
+				kit.setAccessible(true);
+				((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
+				ShadowLooper.idleMainLooper();
+				if (nm.equals("which")) tap("Selecție date");
+				if (nm.equals("import")) tap("Importă dintr-o copie");
+				walk(nm);
+				List<View> xs = new ArrayList<View>();
+				for (int g = 0; g < 3; g++) {
+					View t = top();
+					if (t instanceof ViewGroup) {
+						List<ImageView> ims = new ArrayList<ImageView>();
+						all(t, ImageView.class, ims);
+					}
+				}
+				ShadowLooper.idleMainLooper();
+				ctlReopen();
+				continue;
+			}
+			if (nm.equals("pdata")) {
+				u.parcelData(q, root());
+				ShadowLooper.idleMainLooper();
+				walk(nm);
+				ctlReopen();
+				continue;
+			}
+			if (nm.equals("trialday")) {
+				((FarmActivity) a).trialDay(new Runnable() {
+					public void run() {
+					}
+				});
+				ShadowLooper.idleMainLooper();
+				walk(nm);
+				ctlReopen();
+				continue;
+			}
+			if (nm.equals("triallog")) {
+				((FarmActivity) a).jurnal3();
+				ShadowLooper.idleMainLooper();
+				walk(nm);
+				ctlReopen();
 				continue;
 			}
 			if (nm.equals("irrigation")) u.irrigation(q, null);

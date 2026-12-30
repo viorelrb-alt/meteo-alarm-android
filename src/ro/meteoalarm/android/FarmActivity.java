@@ -1668,8 +1668,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				});
 				w.addView(b);
 			}
-			c.addView(w, k.lp(-1, -2, 10));
+			c.addView(Tour.mark(w, "lj_choice"), k.lp(-1, -2, 10));
 		}
+		sh.tour(WinTours.lowPlace());
 		sh.show(c);
 		Log3.i(this, "TEREN", it.name + ": atinsă avertizarea de pe hartă");
 	}
@@ -5214,11 +5215,11 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				Dlg.show(d);
 			}
 		});
-		c.addView(box, k.lp(-1, -2, 10));
+		c.addView(Tour.mark(box, "dp_day"), k.lp(-1, -2, 10));
 		// the next such day of the year (the year before when the next one is too far to have weather)
 		final String[] quick = { "-10-10", "-04-15", "-07-10" };
 		String[] names = { Tr.t("Autumn sowing", "Semănat de toamnă"), Tr.t("Spring", "Primăvară"), Tr.t("Harvest", "Recoltare") };
-		c.addView(k.chipsWrap(names, null, false, new UiKit.Pick() {
+		c.addView(Tour.mark(k.chipsWrap(names, null, false, new UiKit.Pick() {
 			public void pick(int i) {
 				if (i < 0) return;
 				int y = Integer.parseInt(today.substring(0, 4));
@@ -5228,7 +5229,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				day[0] = iso;
 				UiKit.setValue(box, Farm3Page.longDay(iso));
 			}
-		}), k.lp(-1, -2, 10));
+		}), "dp_presets"), k.lp(-1, -2, 10));
 		c.addView(k.text(Tr.t("The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.",
 				"Vremea se ia din aceeași zi a anului trecut. Ce notezi rămâne în exemple. Parcelele tale nu se ating."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
 		Runnable go = new Runnable() {
@@ -5244,6 +5245,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		if (m.widthPixels < k.px(600) && (m.heightPixels < k.px(700) || TextSize.get(this) * getResources().getConfiguration().fontScale > 1))
 			sh.footer = into = k.col();
 		sh.buttons(into, Tr.t("Start", "Pornește"), go);
+		sh.tour(WinTours.trialDay());
 		sh.show(c);
 	}
 
@@ -5288,7 +5290,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		tv.setTypeface(android.graphics.Typeface.MONOSPACE);
 		tv.setTextIsSelectable(true);
 		card.addView(tv);
-		c.addView(card, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(card, "jp_text"), k.lp(-1, -2, 4));
 		c.addView(k.text(Tr.t("Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.", "Aici se scrie doar ce folosește Fermier 3.0. Îl salvezi în telefon și îl atașezi în chat ca să fie citit."), 13, k.dim, false), k.lp(-1, -2, 8));
 		android.widget.TextView save = k.button(Tr.t("Save on the phone", "Salvează în telefon"), true);
 		save.setMinHeight(k.px(44));
@@ -5315,9 +5317,10 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 		});
 		android.view.ViewGroup row = new UiKit.Wrap(this, k.px(8));
-		row.addView(save);
-		row.addView(clear);
+		row.addView(Tour.mark(save, "jp_save"));
+		row.addView(Tour.mark(clear, "jp_delete"));
 		c.addView(row, k.lp(-1, -2, 12));
+		sh.tour(WinTours.trialLog());
 		sh.show(c);
 		Log3.i(this, "JURNAL", "fereastra Jurnal de probă deschisă");
 	}

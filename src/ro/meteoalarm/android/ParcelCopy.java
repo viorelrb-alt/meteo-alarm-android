@@ -501,7 +501,7 @@ final class ParcelCopy {
 				k.lp(-1, -2, 4));
 		if (p.getString(ERR, "").length() > 0) state.addView(k.text(Tr.t("The automatic copy of {1} failed. Export a copy by hand.",
 				"Copia automată din {1} nu a reușit. Exportă o copie cu mâna.").replace("{1}", p.getString(ERR, "")), 14, red, true), k.lp(-1, -2, 4));
-		c.addView(state, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(state, "bk_last"), k.lp(-1, -2, 4));
 
 		c.addView(k.caps(Tr.t("Copy now", "Copie acum")));
 		final List<Parcels.Parcel> list = Parcels.real(a);
@@ -524,7 +524,7 @@ final class ParcelCopy {
 					: Tr.t("{1} of {2} parcels", "{1} din {2} parcele").replace("{1}", "" + in).replace("{2}", "" + list.size()), 13, k.dim, false);
 			count.setPadding(k.px(20), 0, 0, 0);
 			pick.addView(count, k.lp(-1, -2, 4));
-			c.addView(pick, k.lp(-1, -2, 0));
+			c.addView(Tour.mark(pick, "bk_what"), k.lp(-1, -2, 0));
 			((LinearLayout.LayoutParams) pick.getLayoutParams()).bottomMargin = k.px(10);
 		}
 		c.addView(button(k, Tr.t("Save a copy", "Salvează o copie"), true, new Runnable() {
@@ -532,11 +532,13 @@ final class ParcelCopy {
 				host.save();
 			}
 		}), k.lp(-2, -2, 0));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_save");
 		c.addView(button(k, Tr.t("Export to Google Drive", "Exportă în Google Drive"), false, new Runnable() {
 			public void run() {
 				host.drive();
 			}
 		}), k.lp(-2, -2, 8));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_drive");
 		c.addView(k.text(Tr.t("The Google Drive app opens: choose or make the folder, then Save.",
 				"Se deschide aplicația Google Drive: alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), k.lp(-1, -2, 4));
 		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
@@ -544,6 +546,7 @@ final class ParcelCopy {
 				host.share();
 			}
 		}), k.lp(-2, -2, 8));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_send");
 
 		c.addView(k.caps(Tr.t("Automatic copy and reminder", "Copie automată și amintire")));
 		final int freq = freq(a);
@@ -558,6 +561,7 @@ final class ParcelCopy {
 				host.changed();
 			}
 		}), k.lp(-1, -2, 0));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_auto");
 		if (freq > 0) {
 			c.addView(k.text(Tr.t("At this interval the app reminds you to export a copy, if the data changed.",
 					"La acest interval aplicația îți amintește să exporți o copie, dacă datele s-au schimbat."), 13, k.dim, false), k.lp(-1, -2, 8));
@@ -571,6 +575,7 @@ final class ParcelCopy {
 				showRestore(a, k, root, host);
 			}
 		}), k.lp(-2, -2, 0));
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_import");
 		c.addView(k.text(Tr.t("At import you choose: Add keeps what you have, Replace makes it as in the copy.",
 				"La import alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), 13, k.dim, false), k.lp(-1, -2, 8));
 		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);
@@ -582,7 +587,8 @@ final class ParcelCopy {
 				host.all();
 			}
 		});
-		c.addView(all, k.lp(-2, -2, 6));
+		c.addView(Tour.mark(all, "bk_all"), k.lp(-2, -2, 6));
+		sheet.tour(WinTours.backup());
 		sheet.show(c);
 		if (again) sheet.stay(keepY);
 	}
@@ -643,6 +649,7 @@ final class ParcelCopy {
 		LinearLayout foot = k.col();
 		foot.setGravity(android.view.Gravity.RIGHT);
 		foot.addView(done, new LinearLayout.LayoutParams(-2, -2));
+		Tour.mark(done, "wp_ok");
 		sheet.footer = foot;
 		sheet.onClose = new Runnable() {
 			public void run() {
@@ -652,6 +659,8 @@ final class ParcelCopy {
 			}
 		};
 		sheet.one = true;
+		Tour.mark(c, "wp_list");
+		sheet.tour(WinTours.whichParcels());
 		sheet.show(c);
 	}
 
@@ -746,9 +755,9 @@ final class ParcelCopy {
 				host.restore(null);
 			}
 		}), k.lp(-2, -2, 8));
-		c.addView(g1, k.lp(-1, -2, 0));
-		c.addView(g2, k.lp(-1, -2, 0));
-		c.addView(g3, k.lp(-1, -2, 0));
+		c.addView(Tour.mark(g1, "im_auto"), k.lp(-1, -2, 0));
+		c.addView(Tour.mark(g2, "im_mine"), k.lp(-1, -2, 0));
+		c.addView(Tour.mark(g3, "im_file"), k.lp(-1, -2, 0));
 		TextView back = k.text(Tr.t("‹ Backup copy", "‹ Copie de rezervă"), 15, k.accent, true);
 		back.setGravity(android.view.Gravity.CENTER);
 		back.setMinHeight(k.px(48));
@@ -758,6 +767,7 @@ final class ParcelCopy {
 			}
 		});
 		c.addView(back, k.lp(-1, -2, 6));
+		sheet.tour(WinTours.importCopy());
 		sheet.show(c);
 	}
 

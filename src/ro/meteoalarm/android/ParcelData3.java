@@ -150,7 +150,7 @@ final class ParcelData3 {
 				note.setText(Tr.t("It downloads by itself when the internet is back.", "Se descarcă singur când revine internetul."));
 			}
 		});
-		c.addView(src, k.lp(-1, -2, 4));
+		c.addView(Tour.mark(src, "pd_terrain"), k.lp(-1, -2, 4));
 		// soil
 		LinearLayout soil = k.col();
 		soil.addView(k.caps(Tr.t("Soil", "Sol")));
@@ -169,7 +169,7 @@ final class ParcelData3 {
 		}), k.lp(-1, -2, 4));
 		final EditText depth = k.field(soil, Tr.t("Soil depth, cm", "Adâncimea solului, cm"), d.optString("depth", ""), Tr.t("e.g. 90", "ex. 90"), true);
 		soil.addView(k.text(Tr.t("The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.", "Harta de sol nu e în această versiune: tipul, textura și adâncimea le scrii tu. Ce scrii apare ca „de la tine”; restul rămâne „de completat”."), 13, k.dim, false), k.lp(-1, -2, 6));
-		c.addView(soil);
+		c.addView(Tour.mark(soil, "pd_soil"));
 		// water
 		LinearLayout water = k.col();
 		water.addView(k.caps(Tr.t("Water", "Apa")));
@@ -185,7 +185,7 @@ final class ParcelData3 {
 				irr[0] = j;
 			}
 		}), k.lp(-1, -2, 4));
-		c.addView(water);
+		c.addView(Tour.mark(water, "pd_water"));
 		// analysis
 		LinearLayout an = k.col();
 		an.addView(k.caps(Tr.t("Soil analysis (optional)", "Analiza de sol (opțional)")));
@@ -194,12 +194,12 @@ final class ParcelData3 {
 		final EditText ph2 = k.field(an, Tr.t("Phosphorus (P), mg/kg", "Fosfor (P), mg/kg"), d.optString("p", ""), "", true);
 		final EditText kk = k.field(an, Tr.t("Potassium (K), mg/kg", "Potasiu (K), mg/kg"), d.optString("k", ""), "", true);
 		an.addView(k.text(Tr.t("Write only what your analysis says. Nothing is required.", "Scrii doar ce spune analiza ta. Nimic nu e obligatoriu."), 13, k.dim, false), k.lp(-1, -2, 6));
-		c.addView(an);
+		c.addView(Tour.mark(an, "pd_lab"));
 		// yield
 		LinearLayout yl = k.col();
 		yl.addView(k.caps(Tr.t("Yield in a good year", "Producția într-un an bun")));
 		final EditText yd = k.field(yl, Tr.t("t/ha, for the crop on the parcel", "t/ha, pentru cultura de pe parcelă"), d.optString("yield", ""), Tr.t("e.g. 6,0", "ex. 6,0"), true);
-		c.addView(yl);
+		c.addView(Tour.mark(yl, "pd_yield"));
 		// past crops
 		LinearLayout past = k.col();
 		past.addView(k.caps(Tr.t("Crops of the past years", "Culturi din anii trecuți")));
@@ -257,7 +257,7 @@ final class ParcelData3 {
 			}
 		});
 		past.addView(add, k.lp(-2, -2, 8));
-		c.addView(past);
+		c.addView(Tour.mark(past, "pd_past"));
 		final Runnable save = new Runnable() {
 			public void run() {
 				try {
@@ -314,6 +314,7 @@ final class ParcelData3 {
 			((LinearLayout.LayoutParams) sv.getLayoutParams()).topMargin = k.px(8);
 		}
 		sheet.footer = foot;
+		sheet.tour(WinTours.parcelData());
 		sheet.show(c);
 		Log3.i(a, "DATE", p.name + ": fereastra „Datele parcelei” deschisă");
 	}

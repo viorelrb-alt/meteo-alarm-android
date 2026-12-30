@@ -180,4 +180,68 @@ final class WinTours {
 		save(l, "The observation goes into the journal.", "Observația intră în jurnal.");
 		return l;
 	}
+
+	static List<Tour.Step> backup() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The last copy", "Ultima copie"), Tr.t("How many parcels you have and when the last copy was made. “No copy yet” means you made none.", "Câte parcele ai și când s-a făcut ultima copie. „Nicio copie încă” înseamnă că n-ai făcut niciuna."), "bk_last");
+		add(l, Tr.t("Data selection", "Selecție date"), Tr.t("All the parcels or only some of them.", "Toate parcelele sau doar unele dintre ele."), "bk_what");
+		add(l, Tr.t("Save a copy", "Salvează o copie"), Tr.t("A copy on this phone. The next time the window opens where you saved it.", "O copie pe telefon. Data viitoare fereastra se deschide unde ai salvat-o."), "bk_save");
+		add(l, Tr.t("Google Drive", "Google Drive"), Tr.t("Opens the Google Drive app: choose or make the folder, then Save.", "Deschide aplicația Google Drive: alegi sau faci folderul, apoi Salvezi."), "bk_drive");
+		add(l, Tr.t("Send a copy", "Trimite o copie"), Tr.t("Sends the copy to someone, by the apps of your phone.", "Trimite copia cuiva, prin aplicațiile telefonului."), "bk_send");
+		add(l, Tr.t("Automatic copy", "Copie automată"), Tr.t("Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.",
+				"Oprită, la 14 zile, lunar sau la 2 luni. Aplicația păstrează ultimele 4 în ea; se pierd dacă ștergi aplicația. Parcelele de probă nu intră."), "bk_auto");
+		add(l, Tr.t("Import", "Import"), Tr.t("Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.", "Aduce înapoi o copie. Alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), "bk_import");
+		add(l, Tr.t("Towns and settings", "Localități și setări"), Tr.t("The other export: your towns, favourites and settings too.", "Celălalt export: și localitățile, favoritele și setările."), "bk_all");
+		return l;
+	}
+
+	static List<Tour.Step> whichParcels() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Choose the parcels", "Alegi parcelele"), Tr.t("Tick what goes into the copy.", "Bifezi ce intră în copie."), "wp_list");
+		add(l, Tr.t("Done", "Gata"), Tr.t("Your choice shows on the “Data selection” button.", "Alegerea se vede pe butonul „Selecție date”."), "wp_ok");
+		return l;
+	}
+
+	static List<Tour.Step> importCopy() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Automatic copies", "Copii automate"), Tr.t("The ones the app made by itself.", "Cele făcute de aplicație singură."), "im_auto");
+		add(l, Tr.t("Your copies", "Copiile tale"), Tr.t("The ones you saved, in the folder you chose, with the date. Tap one to import it.", "Cele salvate de tine, din folderul ales, cu data. Atingi una ca s-o imporți."), "im_mine");
+		add(l, Tr.t("From elsewhere", "Din altă parte"), Tr.t("“Choose a file” opens where you saved the last copy.", "„Alege un fișier” se deschide unde ai salvat ultima copie."), "im_file");
+		return l;
+	}
+
+	static List<Tour.Step> parcelData() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Terrain ›", "Terenul ›"), Tr.t("The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.", "Panta și locurile mai joase, din relieful zonei; merge fără internet. Deschide fereastra Terenul."), "pd_terrain");
+		add(l, Tr.t("Soil", "Solul"), Tr.t("The type, the texture and the depth: you write them (the soil map is not in the app).", "Tipul, textura și adâncimea: le scrii tu (harta de sol nu e în aplicație)."), "pd_soil");
+		add(l, Tr.t("Water", "Apa"), Tr.t("Whether water stands on the parcel and whether you irrigate.", "Dacă băltește apa pe parcelă și dacă irigi."), "pd_water");
+		add(l, Tr.t("Soil analysis (optional)", "Analiza de sol (poți sări)"), Tr.t("Humus, phosphorus and potassium, only what your analysis says. Nothing is required.", "Humus, fosfor, potasiu, doar ce spune analiza ta. Nimic nu e obligatoriu."), "pd_lab");
+		add(l, Tr.t("Yield in a good year", "Producția într-un an bun"), Tr.t("t/ha for the crop on the parcel. It helps estimate the harvest.", "t/ha pentru cultura de pe parcelă. Ajută la estimarea recoltei."), "pd_yield");
+		add(l, Tr.t("Crops of past years", "Culturile din anii trecuți"), Tr.t("The year, the crop and the yield; “Add a year” puts one more.", "Anul, cultura, producția; „+ Adaugă un an” mai pune una."), "pd_past");
+		save(l, "Nothing is required: it saves what you wrote.", "Nimic nu e obligatoriu: se salvează ce ai scris.");
+		return l;
+	}
+
+	static List<Tour.Step> lowPlace() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("What it shows", "Ce arată"), Tr.t("The area of the lower place and the note that water may stand there, estimated from the relief.", "Suprafața locului jos și nota că acolo poate bălti apa, estimată din relief."), "lj_info");
+		add(l, Tr.t("Stands here / does not", "Băltește / nu băltește"), Tr.t("You say it. It is saved in the parcel data.", "Spui tu. Se salvează în datele parcelei."), "lj_choice");
+		return l;
+	}
+
+	static List<Tour.Step> trialDay() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The trial day", "Ziua de probă"), Tr.t("The day the example parcels “live” in. Tap to change it.", "Ziua în care „trăiesc” parcelele de exemplu. O schimbi dintr-o atingere."), "dp_day");
+		add(l, Tr.t("Ready-made days", "Gata făcute"), Tr.t("Autumn sowing, spring or harvest: the next such day.", "Semănat de toamnă, primăvară sau recoltare: următoarea zi de felul acesta."), "dp_presets");
+		save(l, "The examples start as if it were that day.", "Exemplele pornesc ca și cum ar fi ziua aceea.");
+		return l;
+	}
+
+	static List<Tour.Step> trialLog() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("What is written", "Ce se scrie"), Tr.t("Only what Fermier 3.0 does with the examples.", "Doar ce face Fermier 3.0 cu exemplele."), "jp_text");
+		add(l, Tr.t("Save", "Salvează"), Tr.t("Saves the log on the phone, to send and read.", "Salvează jurnalul în telefon, ca să-l trimiți și să fie citit."), "jp_save");
+		add(l, Tr.t("Delete the log", "Șterge jurnalul"), Tr.t("Empties the trial log.", "Golește jurnalul de probă."), "jp_delete");
+		return l;
+	}
 }
