@@ -402,7 +402,12 @@ final class ParcelCopy {
 			}
 		});
 		state.run();
-		sheet.footer = done;
+		// v3.030.02: as wide as its words, at the right
+		done.setPadding(k.px(22), done.getPaddingTop(), k.px(22), done.getPaddingBottom());
+		LinearLayout foot = k.col();
+		foot.setGravity(android.view.Gravity.RIGHT);
+		foot.addView(done, new LinearLayout.LayoutParams(-2, -2));
+		sheet.footer = foot;
 		sheet.onClose = new Runnable() {
 			public void run() {
 				if (chosenCount(list) == 0) off.clear(); // none chosen is not a copy: all, as before

@@ -124,6 +124,9 @@ public class WinShotTest {
 		int end = b[1] + body.getHeight() - body.getPaddingBottom();
 		boolean buttons = dock.getHeight() > dock.getPaddingTop() + dock.getPaddingBottom();
 		System.out.println("END " + what + " content " + end + " (?) " + h[1] + ".." + (q == null ? 0 : h[1] + q.getHeight()) + " buttons " + (buttons ? d[1] + dock.getPaddingTop() : -1) + " scroll " + s.getScrollY());
+		List<TextView> words = new ArrayList<TextView>();
+		all(dock, TextView.class, words);
+		for (TextView t : words) check(t.getWidth() <= t.getPaint().measureText(t.getText().toString()) + t.getPaddingLeft() + t.getPaddingRight() + 6, what + ": " + t.getText() + " is as wide as its words, " + t.getWidth());
 		if (q != null) check(end <= h[1] + 1, what + ": the last field stands over the (?)");
 		else check(!buttons || end <= d[1] + dock.getPaddingTop() + 1, what + ": the last row stands over the buttons");
 		if (q != null && buttons) check(h[1] + q.getHeight() <= d[1] + dock.getPaddingTop() + 1, what + ": the (?) stands over the buttons");
@@ -464,6 +467,16 @@ public class WinShotTest {
 				System.out.println("END import content " + (wa[1] + words.getHeight()) + " (?) " + ha[1] + " buttons " + ta[1]);
 				check(wa[1] + words.getHeight() <= ha[1] + 1, "the last row of Import stands over the (?)");
 				check(ha[1] + hb.get(0).getHeight() <= ta[1] + 1, "the (?) stands over Add and Replace");
+			}
+			for (String label : new String[] { Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește") }) {
+				TextView b = find(dv, label);
+				check(b.getWidth() <= b.getPaint().measureText(label) + b.getPaddingLeft() + b.getPaddingRight() + 6, label + " is as wide as its words, " + b.getWidth());
+			}
+			if (l) {
+				int[] sa = new int[2];
+				svs.get(0).getLocationInWindow(sa);
+				hb.get(0).getLocationInWindow(ha);
+				check(ha[0] >= sa[0] + svs.get(0).getWidth(), "sideways the (?) is beside the list, over nothing");
 			}
 			d.dismiss();
 		}

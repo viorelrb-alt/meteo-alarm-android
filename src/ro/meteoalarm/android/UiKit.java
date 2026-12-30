@@ -749,7 +749,7 @@ final class UiKit {
 		private void arrange() {
 			if (save == null) return;
 			for (View v : new View[] { cancel, save, bottom }) if (v.getParent() != null) ((ViewGroup) v.getParent()).removeView(v);
-			int pad = two || compact ? px(22) : buttonPad; // beside the ✕, each as wide as its text
+			int pad = two || compact || full ? px(22) : buttonPad; // beside the ✕, each as wide as its text
 			cancel.setPadding(pad, cancel.getPaddingTop(), pad, cancel.getPaddingBottom());
 			save.setPadding(pad, save.getPaddingTop(), pad, save.getPaddingBottom());
 			if (two) {
@@ -758,7 +758,9 @@ final class UiKit {
 				head.addView(cancel, head.getChildCount() - 1, l);
 				head.addView(save, head.getChildCount() - 1, new LinearLayout.LayoutParams(l));
 			} else {
-				if (compact) {
+				// v3.030.02: in a whole window too the buttons are only as wide as their words
+				bottom.setOrientation(LinearLayout.HORIZONTAL);
+				if (compact || full) {
 					bottom.setGravity(Gravity.CENTER_VERTICAL | Gravity.END);
 					LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 					cl.rightMargin = px(10);
@@ -768,9 +770,20 @@ final class UiKit {
 					bottom.addView(cancel, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 					bottom.addView(save, weight(10));
 				}
+				if (full) stack(bottom);
 				if (dock != null && bottomIn != footer) dock.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0));
 				else bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 			}
+		}
+
+		/** v3.030.02: buttons that do not fit side by side at a very large text stand one under the other, no word broken. */
+		private void stack(LinearLayout row) {
+			row.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			if (row.getMeasuredWidth() <= a.getResources().getDisplayMetrics().widthPixels - px(36)) return;
+			row.setOrientation(LinearLayout.VERTICAL);
+			row.setGravity(Gravity.END);
+			for (int i = 1; i < row.getChildCount(); i++) ((LinearLayout.LayoutParams) row.getChildAt(i).getLayoutParams()).topMargin = px(8);
+			((LinearLayout.LayoutParams) row.getChildAt(0).getLayoutParams()).rightMargin = 0;
 		}
 
 		/** The Save button (after buttons()). */

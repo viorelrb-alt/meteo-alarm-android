@@ -292,7 +292,8 @@ final class BackupPanel {
 					done.run(sel, k);
 				}
 			});
-			LinearLayout.LayoutParams bl = side ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48))
+			if (full && !side) b.setPadding(px(22), 0, px(22), 0);
+			LinearLayout.LayoutParams bl = side || full ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48))
 					: new LinearLayout.LayoutParams(0, px(48), 1);
 			if (i > 0) {
 				if (side) bl.topMargin = px(12);
@@ -303,12 +304,30 @@ final class BackupPanel {
 		if (side) split.addView(bs, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		else if (b1 != null && full && q != null) {
 			// v3.030.02 (Viorel 30.12): the buttons float over the list, the (?) above them
+			// as wide as their words, at the right; one under the other if they do not fit side by side
+			bs.setGravity(Gravity.END);
+			bs.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			int tall = 48;
+			if (bs.getMeasuredWidth() > m.widthPixels - px(36)) {
+				bs.setOrientation(LinearLayout.VERTICAL);
+				((LinearLayout.LayoutParams) bs.getChildAt(1).getLayoutParams()).leftMargin = 0;
+				((LinearLayout.LayoutParams) bs.getChildAt(1).getLayoutParams()).topMargin = px(8);
+				tall = 104;
+			}
 			((android.view.ViewGroup) body.getParent()).addView(bs, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
-			((FrameLayout.LayoutParams) q.getLayoutParams()).bottomMargin = px(56);
+			((FrameLayout.LayoutParams) q.getLayoutParams()).bottomMargin = px(tall + 8);
 			bs.getChildAt(1).setBackground(new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
 					Glass.pill(Theme.page(dark), 0, 24 * dp, dp), bs.getChildAt(1).getBackground() }));
-			list.setPadding(0, 0, 0, px(HelpButton.SIZE + 8 + 56));
+			list.setPadding(0, 0, 0, px(HelpButton.SIZE + 16 + tall));
 		} else if (b1 != null) col.addView(bs);
+		if (side && full && q != null) {
+			// sideways the (?) stands under the two buttons, clear of the list's switches
+			((android.view.ViewGroup) q.getParent()).removeView(q);
+			LinearLayout.LayoutParams ql = new LinearLayout.LayoutParams(px(HelpButton.SIZE), px(HelpButton.SIZE));
+			ql.topMargin = px(12);
+			bs.addView(q, ql);
+			list.setPadding(0, 0, 0, 0);
+		}
 		if (foot != null) {
 			TextView f = text(12, false, dim());
 			f.setText(foot);
