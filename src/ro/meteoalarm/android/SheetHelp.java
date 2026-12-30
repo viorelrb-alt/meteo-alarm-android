@@ -87,6 +87,43 @@ final class SheetHelp {
 		return q;
 	}
 
+	/**
+	 * v3.030.06 (Viorel 30.12): a (?) for the title row of a panel whose zones are marked with Tour.mark: a tap walks through
+	 * the zones that are on the screen now; none: the TEXT, as before. The card goes over the activity's content.
+	 */
+	static android.view.View tourButton(final Activity a, final boolean dark, final String title, final String text, final java.util.List<Tour.Step> steps) {
+		HelpButton q = new HelpButton(a, dark);
+		q.setOnClickListener(new android.view.View.OnClickListener() {
+			public void onClick(android.view.View v) {
+				android.widget.FrameLayout root = (android.widget.FrameLayout) a.findViewById(android.R.id.content);
+				java.util.List<Tour.Step> l = new java.util.ArrayList<Tour.Step>();
+				for (Tour.Step st : steps) {
+					android.view.View z = st.mark == null || st.mark.length() == 0 ? null : Tour.find(root, st.mark);
+					if (z != null && z.isShown()) l.add(st);
+				}
+				if (l.isEmpty()) {
+					show(a, dark, title, text);
+					return;
+				}
+				new Tour(a, root, dark, l, new Tour.Driver() {
+					public void prepare(Tour.Step st, Runnable ready) {
+						ready.run();
+					}
+
+					public android.graphics.RectF rect(Tour.Step st, float bottom) {
+						return null;
+					}
+
+					public void ended() {
+					}
+				}).start(0);
+			}
+		});
+		float d = a.getResources().getDisplayMetrics().density;
+		q.setLayoutParams(new android.widget.LinearLayout.LayoutParams(Math.round(48 * d), Math.round(44 * d)));
+		return q;
+	}
+
 	static void show(Activity a, boolean dark, String title, String text) {
 		AlertDialog.Builder b = new AlertDialog.Builder(a, dark ? android.R.style.Theme_DeviceDefault_Dialog_Alert : android.R.style.Theme_DeviceDefault_Light_Dialog_Alert);
 		b.setTitle(title);

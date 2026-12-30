@@ -502,8 +502,16 @@ final class SettingsPanel extends FrameLayout {
 	}
 
 	/** A section's title (accent, spaced capitals) and a new card under it; DASHED: the hidden test card. */
+	/** The title of the section just made is a zone of the tour of the (?). */
+	void markSection(String key) {
+		if (lastSection != null) Tour.mark(lastSection, key);
+	}
+
+	private TextView lastSection;
+
 	void section(String name, boolean dashed) {
 		TextView t = role("section", text(getContext(), 12.5f * zk, true));
+		lastSection = t;
 		t.setText(name.toUpperCase());
 		t.setTextColor(accentText());
 		t.setLetterSpacing(0.1f);
@@ -1339,6 +1347,7 @@ final class SettingsPanel extends FrameLayout {
 
 	/** The fixed bar's title. */
 	void footTitle(String s) {
+		Tour.mark(footTitle, "st_system");
 		footTitle.setText(s.toUpperCase());
 		footTitle.setTextColor(accentText());
 		footTitle.setTextSize(12.5f * zk);

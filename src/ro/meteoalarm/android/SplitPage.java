@@ -337,6 +337,8 @@ final class SplitPage {
 				refresh();
 			}
 		});
+				Tour.mark((View) e.getTag(), "sh_pct");
+		sheet.tour(WinTours.splitShare());
 		sheet.show(c);
 	}
 
@@ -362,6 +364,9 @@ final class SplitPage {
 				refresh();
 			}
 		});
+				Tour.mark((View) la.getTag(), "pt_lat");
+		Tour.mark((View) lo.getTag(), "pt_lon");
+		sheet.tour(WinTours.splitPoint());
 		sheet.show(box);
 	}
 

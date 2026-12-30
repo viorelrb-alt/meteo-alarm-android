@@ -244,4 +244,60 @@ final class WinTours {
 		add(l, Tr.t("Delete the log", "Șterge jurnalul"), Tr.t("Empties the trial log.", "Golește jurnalul de probă."), "jp_delete");
 		return l;
 	}
+
+	static List<Tour.Step> settings() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Towns and parcels", "Locații și parcele"), Tr.t("Your towns and favourites, the lists of towns and the parcels with their copies.", "Localitățile și favoritele tale, listele de localități și parcelele, cu copiile lor."), "st_towns");
+		add(l, Tr.t("Alerts & behaviour", "Alerte și comportament"), Tr.t("Notifications, the update mode, the widgets and the other things the app does by itself.", "Notificările, modul de actualizare, widget-urile și ce mai face aplicația singură."), "st_alerts");
+		add(l, Tr.t("Preferences & display", "Preferințe și afișaj"), Tr.t("Temperature unit, the clock, the language, the theme and the icons.", "Unitatea de temperatură, ceasul, limba, tema și iconurile."), "st_prefs");
+		add(l, "Fermier 3.0", Tr.t("Shows while the examples are on: the example parcels and the trial day.", "Apare cât timp exemplele sunt pornite: parcelele de exemplu și ziua de probă."), "st_f3");
+		add(l, Tr.t("Hidden mode", "Mod ascuns"), Tr.t("Settings for tests, kept apart.", "Setări pentru teste, ținute deoparte."), "st_hidden");
+		add(l, Tr.t("System & support", "Sistem și suport"), Tr.t("Farmer mode, the Help, the Tutorial and the sources of the app.", "Modul fermier, Ajutorul, Tutorialul și sursele aplicației."), "st_system");
+		return l;
+	}
+
+	static List<Tour.Step> lists() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Check now", "Verifică acum"), Tr.t("Reads the lists on GitHub at once and tells you what changed.", "Citește acum listele de pe GitHub și spune ce s-a schimbat."), "ls_check");
+		add(l, Tr.t("Add a country", "Adaugă o țară"), Tr.t("Downloads a country's list before a trip, so you have it without internet.", "Descarcă lista unei țări înainte de drum, ca s-o ai și fără internet."), "ls_add");
+		add(l, Tr.t("On the phone", "În telefon"), Tr.t("The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.", "Țările ale căror liste sunt în telefon, cu mărimea. Coșul șterge lista; localitățile tale rămân."), "ls_countries");
+		add(l, Tr.t("Automatic download", "Descărcare automată"), Tr.t("The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.", "Comutatorul oprește descărcarea listelor la sosirea în altă țară. O listă se șterge după 60 de zile fără folosire."), "ls_auto");
+		return l;
+	}
+
+	static List<Tour.Step> log() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Size and errors", "Mărimea și erorile"), Tr.t("What the app did in the last 30 days, with its size. Errors stay longer.", "Ce a făcut aplicația în ultimele 30 de zile, cu mărimea. Erorile rămân mai mult."), "lg_size");
+		add(l, Tr.t("The log", "Jurnalul"), Tr.t("The lines, newest first. A long tap copies a line.", "Liniile, cele noi primele. Atingerea lungă copiază o linie."), "lg_see");
+		add(l, Tr.t("Send and Save", "Trimite și Salvează"), Tr.t("Send the log to someone or save it on the phone. Save opens where you saved last time.", "Trimite jurnalul cuiva sau salvează-l în telefon. Salvează se deschide unde ai salvat data trecută."), "lg_share");
+		return l;
+	}
+
+	static List<Tour.Step> splitShare() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The share", "Procentul"), Tr.t("The part of the parcel this piece takes. Empty: it is worked out from the lines.", "Cât din parcelă ia această bucată. Gol: se calculează din linii."), "sh_pct");
+		save(l, "The share is kept and the page is drawn again.", "Procentul se păstrează, iar pagina se desenează din nou.");
+		return l;
+	}
+
+	static List<Tour.Step> splitPoint() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Latitude", "Latitudine"), Tr.t("The north-south position of the point.", "Poziția nord-sud a punctului."), "pt_lat");
+		add(l, Tr.t("Longitude", "Longitudine"), Tr.t("The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.", "Poziția est-vest. Punctul se pune pe marginea parcelei, cel mai aproape de aceste coordonate."), "pt_lon");
+		save(l, "The point moves and the lines are drawn again.", "Punctul se mută, iar liniile se desenează din nou.");
+		return l;
+	}
+
+	static List<Tour.Step> splitParts() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The number of parts", "Numărul de părți"), Tr.t("From 2 up to the maximum shown.", "De la 2 până la maximul arătat."), "sp_n");
+		save(l, "The parcel is split in that many equal parts, which you can move.", "Parcela se împarte în atâtea părți egale, pe care le poți muta.");
+		return l;
+	}
+
+	static List<Tour.Step> splitCrop() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The crop of the part", "Cultura părții"), Tr.t("Tap the crop. “None” (for the next crop) leaves the part free.", "Atingi cultura. „Niciuna” (la cultura următoare) lasă partea liberă."), "pn_crop");
+		return l;
+	}
 }
