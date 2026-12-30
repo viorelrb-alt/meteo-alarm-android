@@ -3328,3 +3328,65 @@ Interface improvements	Sąsajos patobulinimai
 Fixes and more stable running	Pataisymai ir stabilesnis veikimas
 Faster data updates	Greitesnis duomenų atnaujinimas
 Under About › What's new you see the short list first; Details adds the full one.	Skiltyje Apie › Kas naujo pirmiausia matote trumpą sąrašą; „Išsamiau“ prideda visą.
+Moisture, % (optional)	Drėgmė, % (nebūtina)
+Losses, kg/ha (optional)	Nuostoliai, kg/ha (nebūtina)
+crop lodged at the edge	išgulę pakraštyje
+Observation	Stebėjimas
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Visas žurnalas: sėjant galima pridėti tankį, eiles ir trąšas; „Pastaba“ turi Stebėjimą piktžolėms, ligoms, kenkėjams ir augalams m²; nuimant derlių galima įrašyti drėgmę ir nuostolius. Avižos yra kultūrų sąraše.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Bandomoji data“ pavyzdinių laukų ekrane: pasirinkite dieną ir pavyzdžiai elgsis kaip tą dieną, su tos pačios dienos orais prieš metus. „Grįžti į šiandien“ ją baigia.
+Trial date: %s	Bandomoji data: %s
+The weather is that of %s.	Orai yra %s.
+Another day	Kita data
+Back to today	Grįžti į šiandien
+Observations	Stebėjimai
+No estimated harvest date for this crop	Šiai kultūrai derliaus data nevertinama
+Density, %s	Tankis, %s
+Between rows, cm	Tarp eilių, cm
+Fertiliser (optional)	Trąšos (nebūtina)
+Amount, kg/ha	Kiekis, kg/ha
+Density and rows	Tankis ir eilės
+Between rows	Tarp eilių
+Fertiliser	Trąšos
+What did you see?	Ką matėte?
+Which one (optional)	Kas būtent (nebūtina)
+How much?	Kiek?
+When did you count?	Kada skaičiavote?
+Plants per m²	Augalai m²
+Write the number of plants.	Įrašykite augalų skaičių.
+Observation: noted in the journal	Stebėjimas: įrašyta į žurnalą
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Stebėjime užrašote matytas piktžoles, ligas, kenkėjus ir augalus m².
+“Trial date” lets the examples live on a day you choose.	„Bandomoji data“ leidžia pavyzdžiams gyventi jūsų pasirinktą dieną.
+Trial date	Bandomoji data
+Choose a day and the example parcels behave as if it were that day.	Pasirinkite dieną ir pavyzdiniai laukai elgsis kaip tą dieną.
+Trial day	Bandomoji diena
+Autumn sowing	Rudens sėja
+Spring	Pavasaris
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Orai imami iš tos pačios dienos prieš metus. Jūsų įrašai lieka pavyzdžiuose. Jūsų laukai neliečiami.
+Could not get the weather	Nepavyko atsisiųsti orų
+Density, observations, moisture, losses and a trial date.	Tankis, stebėjimai, drėgmė, nuostoliai ir bandomoji data.
+Fermier 3.0 · the full journal	Fermier 3.0 · visas žurnalas
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Tik įjungus Fermier 3.0. Sėjant du „+“ mygtukai prideda tankį, tarpueilius ir trąšas. „Pastaba“ turi Stebėjimą: piktžolės, ligos, kenkėjai arba augalai m². Nuimant derlių galima įrašyti grūdų drėgmę ir nuostolius. Avižoms neįvertinami nei tarpsniai, nei derliaus data. „Bandomoji data“ leidžia pavyzdžiams gyventi pasirinktą dieną su praėjusių metų orais; jūsų laukai neliečiami.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Avižoms programa nevertina temperatūrų sumų, tarpsnių ir derliaus datos: patvirtintų ribų nerasta.
+Spring cereals	Vasariniai javai
+plants/ha	augalai/ha
+seeds/m²	sėklos/m²
+Weeds	Piktžolės
+Diseases	Ligos
+Pests	Kenkėjai
+Little	Mažai
+A lot	Daug
+Medium	Vidutiniškai
+After winter	Po žiemos
+At emergence	Sudygus
+rows %s cm	eilės %s cm
+fertiliser	trąšos
+moisture %s %	drėgmė %s %
+losses %s kg/ha	nuostoliai %s kg/ha
+Density	Tankis
+Density unit	Tankio vienetas
+Fertiliser, kg/ha	Trąšos, kg/ha
+Moisture, %	Drėgmė, %
+Losses, kg/ha	Nuostoliai, kg/ha
+Observed	Pastebėta
+How much	Kiek
+Counted	Suskaičiuota

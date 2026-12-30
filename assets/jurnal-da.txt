@@ -1,5 +1,6 @@
-Nuværende version: v.3.029.01 · 30.12.2026
+Nuværende version: v.3.030 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
+»+ 3.030 @f3 En fyldigere journal|Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 »+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.
 »+ 2.334 @houses Hele Europa og USA|Tilføj byer i Europa og USA, med kort der virker uden internet.
 »+ 2.340 @bigcompass Vejen tilbage|Farer du vild, går du tilbage ad dit spor, også uden internet.
@@ -10,6 +11,8 @@ Nuværende version: v.3.029.01 · 30.12.2026
 »* 3.029.01 Forbedringer af brugerfladen
 »* 3.029 Forbedringer af brugerfladen
 »* 3.028.02 Rettelser og mere stabil drift
+»@f3 Fermier 3.0 · den fulde journal|Ved såning kan du tilføje plantetæthed, rækker og gødning; “Note” har Observation for ukrudt, sygdomme, skadedyr og planter pr. m²; ved høst kan du skrive vandindhold og tab. Havre er på afgrødelisten.
+»@today Testdato|“Testdato” lader eksemplerne leve på en dag, du vælger.
 »@info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
 »@map Kort på sidste mark|Kortet åbner på den mark, du åbnede sidst, eller hvis ingen, dér hvor du er. Markkortene er lige så høje som stedernes kort.
 »@parcel Markens form|Markkortet viser markens form bag teksten og en lille farvet bjælke som et trafiklys (grøn, gul, rød).

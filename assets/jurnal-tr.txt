@@ -1,5 +1,6 @@
-Geçerli sürüm: v.3.029.01 · 30.12.2026
+Geçerli sürüm: v.3.030 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
+»+ 3.030 @f3 Daha kapsamlı günlük|Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
 »+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
 »+ 2.334 @houses Tüm Avrupa ve ABD|Avrupa ve ABD’den yerler ekleyin; haritalar internetsiz çalışır.
 »+ 2.340 @bigcompass Dönüş yolu|Kaybolursanız internet olmasa da izinizden geri dönersiniz.
@@ -10,6 +11,8 @@ Geçerli sürüm: v.3.029.01 · 30.12.2026
 »* 3.029.01 Arayüz iyileştirmeleri
 »* 3.029 Arayüz iyileştirmeleri
 »* 3.028.02 Düzeltmeler ve daha kararlı çalışma
+»@f3 Fermier 3.0 · tam günlük|Ekimde sıklık, sıralar ve gübre ekleyebilirsin; “Not” içinde yabancı ot, hastalık, zararlı ve m² başına bitki için Gözlem var; hasatta nem ve kaybı yazabilirsin. Yulaf ürün listesinde.
+»@today Deneme tarihi|“Deneme tarihi” örnekleri seçtiğin günde yaşatır.
 »@info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
 »@map Harita son parselde|Harita son açtığın parselde, yoksa bulunduğun yerde açılır. Parsel kartları yerlerin kartlarıyla aynı yüksekliktedir.
 »@parcel Parsel şekli|Parsel kartı, parselin şeklini yazının arkasında ve trafik ışığı gibi küçük renkli bir çubuk (yeşil, sarı, kırmızı) gösterir.

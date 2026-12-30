@@ -132,7 +132,7 @@ final class StatsPage {
 		this.p = p;
 		this.d = d;
 		crop = p.crop();
-		Calendar now = Calendar.getInstance();
+		Calendar now = ro.meteoalarm.android.core.Crops.now();
 		today = Farm.date(now, 0);
 		tomorrow = Farm.date(now, 1);
 		cur = d == null ? -1 : d.nowIndex(now);
@@ -1875,6 +1875,15 @@ final class StatsPage {
 	// --- Season ---------------------------------------------------------------------------------
 
 	private void season(LinearLayout body) {
+		if (crop != null && crop.noGdd()) {
+			// v3.030: no degree-day thresholds for oats that a source confirms
+			LinearLayout c = card();
+			c.setPadding(px(16), px(16), px(16), px(16));
+			c.addView(tv(Tr.t("For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.",
+					"La ovăz aplicația nu estimează grade-zile, stadii sau data recoltării: nu am găsit praguri confirmate."), 15, false, ink));
+			body.addView(Tour.mark(c, "gdd"), wide(12));
+			return;
+		}
 		if (p.sow.length() != 10 || crop == null) {
 			LinearLayout c = card();
 			c.setPadding(px(16), px(16), px(16), px(16));

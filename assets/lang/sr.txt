@@ -3262,3 +3262,65 @@ Interface improvements	Побољшања интерфејса
 Fixes and more stable running	Исправке и стабилнији рад
 Faster data updates	Брже ажурирање података
 Under About › What's new you see the short list first; Details adds the full one.	У О апликацији › Шта је ново прво видите кратак списак; „Детаљи“ додаје потпуни.
+Moisture, % (optional)	Влажност, % (необавезно)
+Losses, kg/ha (optional)	Губици, kg/ha (необавезно)
+crop lodged at the edge	полегао усев уз ивицу
+Observation	Запажање
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Потпуни дневник: при сетви можете додати густину, редове и ђубриво; „Белешка“ има Запажање за корове, болести, штеточине и биљке по m²; при жетви можете уписати влагу и губитке. Овас је на списку усева.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Пробни датум“ на екрану парцела-примера: изаберите дан и примери се понашају као тог дана, с временом истог дана годину раније. „Назад на данас“ га завршава.
+Trial date: %s	Пробни датум: %s
+The weather is that of %s.	Време је од %s.
+Another day	Други датум
+Back to today	Назад на данас
+Observations	Запажања
+No estimated harvest date for this crop	За овај усев не процењује се датум жетве
+Density, %s	Густина, %s
+Between rows, cm	Између редова, cm
+Fertiliser (optional)	Ђубриво (необавезно)
+Amount, kg/ha	Количина, kg/ha
+Density and rows	Густина и редови
+Between rows	Између редова
+Fertiliser	Ђубриво
+What did you see?	Шта сте видели?
+Which one (optional)	Која врста (необавезно)
+How much?	Колико?
+When did you count?	Када сте бројали?
+Plants per m²	Биљке по m²
+Write the number of plants.	Упишите број биљака.
+Observation: noted in the journal	Запажање: уписано у дневник
+Observation holds the weeds, diseases, pests and plants per m² you saw.	У Запажање уписујете виђене корове, болести, штеточине и биљке по m².
+“Trial date” lets the examples live on a day you choose.	„Пробни датум“ пушта примере да живе у дану који изаберете.
+Trial date	Пробни датум
+Choose a day and the example parcels behave as if it were that day.	Изаберите дан и парцеле-примери понашаће се као тог дана.
+Trial day	Пробни дан
+Autumn sowing	Јесења сетва
+Spring	Пролеће
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Време се узима од истог дана годину раније. Ваши уписи остају у примерима. Ваше парцеле се не дирају.
+Could not get the weather	Време није могло да се преузме
+Density, observations, moisture, losses and a trial date.	Густина, запажања, влага, губици и пробни датум.
+Fermier 3.0 · the full journal	Fermier 3.0 · потпуни дневник
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Само уз укључен Fermier 3.0. При сетви два дугмета „+“ додају густину, размак редова и ђубриво. „Белешка“ има Запажање: корови, болести, штеточине или биљке по m². При жетви можете уписати влагу зрна и губитке. Овас нема процењене фазе ни датум жетве. „Пробни датум“ пушта примере да живе у изабраном дану, с временом из претходне године; ваше парцеле се не дирају.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	За овас апликација не процењује суме температура, фазе ни датум жетве: нису нађени потврђени прагови.
+Spring cereals	Јара стрна жита
+plants/ha	биљака/ha
+seeds/m²	зрна/m²
+Weeds	Корови
+Diseases	Болести
+Pests	Штеточине
+Little	Мало
+A lot	Много
+Medium	Средње
+After winter	После зиме
+At emergence	При ницању
+rows %s cm	редови %s cm
+fertiliser	ђубриво
+moisture %s %	влага %s %
+losses %s kg/ha	губици %s kg/ha
+Density	Густина
+Density unit	Јединица густине
+Fertiliser, kg/ha	Ђубриво, kg/ha
+Moisture, %	Влага, %
+Losses, kg/ha	Губици, kg/ha
+Observed	Запажено
+How much	Колико
+Counted	Бројано

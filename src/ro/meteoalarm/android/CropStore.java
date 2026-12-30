@@ -230,6 +230,16 @@ final class CropStore {
 
 	// --- The daily weather and the farmer's own measurements ----------------------------------------
 
+	/** v3.030: forgets the kept days from FROM on (a trial day may have left days that have not come yet). */
+	static synchronized void dropDaysFrom(Context ctx, long id, String from) {
+		String s = Fetcher.read(ctx, daysFile(id));
+		if (s == null) return;
+		StringBuilder b = new StringBuilder();
+		for (String l : s.split("\n"))
+			if (l.length() >= 10 && l.substring(0, 10).compareTo(from) < 0) b.append(l).append('\n');
+		Fetcher.write(ctx, daysFile(id), b.toString());
+	}
+
 	/** Keeps the days of DAYS from the earliest sowing on (a line per day: date, high, low, rain). */
 	static synchronized void keepDays(Context ctx, Parcels.Parcel p, Agro.Days days) {
 		String from = p.seasonSow != null ? p.seasonSow : p.sow;
@@ -241,9 +251,10 @@ final class CropStore {
 			if (i == 10) all.put(l.substring(0, 10), l);
 		}
 		int n0 = all.size();
+		String now = Demo3.isExample(p.id) ? Crops.today() : Crops.realToday();
 		for (int k = 0; k < days.date.size(); k++) {
 			String d = days.date.get(k);
-			if (d.compareTo(from) < 0 || d.compareTo(Crops.today()) >= 0) continue;
+			if (d.compareTo(from) < 0 || d.compareTo(now) >= 0) continue;
 			double[] v = days.v.get(k);
 			all.put(d, d + "\t" + Crops.num(Math.round(v[0] * 10) / 10.0) + "\t" + Crops.num(Math.round(v[1] * 10) / 10.0) + "\t"
 					+ (Double.isNaN(v[2]) ? "" : Crops.num(Math.round(v[2] * 10) / 10.0)));

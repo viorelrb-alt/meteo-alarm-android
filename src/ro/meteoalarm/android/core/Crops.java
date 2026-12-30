@@ -202,7 +202,83 @@ public final class Crops {
 
 	/** The kinds of facts. */
 	public static final String CREATED = "created", SPLIT = "split", MERGE = "merge", SOW = "sow", PHASE = "phase", IRRIG = "irrig", MEAS = "meas",
-			TREAT = "treat", NOTE = "note", HARVEST = "harvest", CROP = "crop", LOST = "lost";
+			TREAT = "treat", NOTE = "note", HARVEST = "harvest", CROP = "crop", LOST = "lost",
+			OBS = "obs";
+
+	// --- v3.030 (Fermier 3.0, faza 3): what the full journal adds ----------------------------------
+
+	/** The crop's density is in germinable seeds per m² (the small grains) or plants per ha (maize, sunflower); "" not asked. */
+	public static String densityUnit(String crop) {
+		if (crop.equals("maize") || crop.equals("sunflower")) return "plants";
+		if (crop.equals("wheat") || crop.equals("barley") || crop.equals("triticale") || crop.equals("oats")) return "seeds";
+		return "";
+	}
+
+	public static String densityUnitName(String unit) {
+		return unit.equals("plants") ? Tr.t("plants/ha", "plante/ha") : Tr.t("seeds/m²", "boabe/m²");
+	}
+
+	/** The observations: weeds, diseases, pests, plants per m². */
+	public static final String[] SEEN = { "weeds", "disease", "pest", "plants" };
+
+	public static String seenName(String key) {
+		if (key.equals("weeds")) return Tr.t("Weeds", "Buruieni");
+		if (key.equals("disease")) return Tr.t("Diseases", "Boli");
+		if (key.equals("pest")) return Tr.t("Pests", "Dăunători");
+		return Tr.t("Plants per m²", "Plante pe m²");
+	}
+
+	public static final String[] AMOUNTS = { "low", "mid", "high" };
+
+	public static String amountName(String key) {
+		if (key.equals("low")) return Tr.t("Little", "Puțin");
+		if (key.equals("high")) return Tr.t("A lot", "Mult");
+		return Tr.t("Medium", "Mediu");
+	}
+
+	/** "when" of a plant count: at emergence or after the winter. */
+	public static String countName(String key) {
+		return key.equals("winter") ? Tr.t("After winter", "După iarnă") : Tr.t("At emergence", "La răsărire");
+	}
+
+	private static String dec(String v) {
+		return Tr.lang().equals("en") || Tr.lang().equals("us") ? v : v.replace('.', ',');
+	}
+
+	/** An observation in one line: "Diseases · yellow rust · medium" / "Plants per m²: 412 · after winter". */
+	public static String seenText(Ev e) {
+		String what = e.get("what");
+		StringBuilder b = new StringBuilder(seenName(what));
+		if (what.equals("plants")) {
+			b.append(": ").append(dec(e.get("plants")));
+			if (e.get("when").length() > 0) b.append(" · ").append(countName(e.get("when")).toLowerCase(java.util.Locale.ROOT));
+		} else {
+			if (e.get("name").length() > 0) b.append(" · ").append(e.get("name"));
+			if (e.get("amount").length() > 0) b.append(" · ").append(amountName(e.get("amount")).toLowerCase(java.util.Locale.ROOT));
+		}
+		if (e.get("note").length() > 0) b.append(" · ").append(e.get("note"));
+		return b.toString();
+	}
+
+	/** The density, row spacing and fertiliser written at sowing ("" none), each after " · ". */
+	public static String sowExtra(Ev e) {
+		StringBuilder b = new StringBuilder();
+		if (e.get("dens").length() > 0) b.append(" · ").append(dec(e.get("dens"))).append(' ').append(densityUnitName(e.get("dunit")));
+		if (e.get("row").length() > 0) b.append(" · ").append(Tr.t("rows %s cm", "rânduri %s cm").replace("%s", dec(e.get("row"))));
+		if (e.get("fert").length() > 0 || e.get("fertkg").length() > 0) {
+			b.append(" · ").append(e.get("fert").length() > 0 ? e.get("fert") : Tr.t("fertiliser", "îngrășământ"));
+			if (e.get("fertkg").length() > 0) b.append(' ').append(dec(e.get("fertkg"))).append(" kg/ha");
+		}
+		return b.toString();
+	}
+
+	/** The grain moisture and the losses written at harvest ("" none), each after " · ". */
+	public static String harvestExtra(Ev e) {
+		StringBuilder b = new StringBuilder();
+		if (e.get("moist").length() > 0) b.append(" · ").append(Tr.t("moisture %s %", "umiditate %s %").replace("%s", dec(e.get("moist"))));
+		if (e.get("loss").length() > 0) b.append(" · ").append(Tr.t("losses %s kg/ha", "pierderi %s kg/ha").replace("%s", dec(e.get("loss"))));
+		return b.toString();
+	}
 
 	/** v2.363: why a crop was lost (the keys kept in the log). */
 	public static final String[] CAUSES = { "drought", "frost", "hail", "water", "pest", "other" };
@@ -612,7 +688,7 @@ public final class Crops {
 
 	/** The degree-days from SOW to TODAY from DAYS (NaN: none known). */
 	public static double sum(Agro.Crop c, String sow, String today, Agro.Days days) {
-		if (c == null || sow.length() != 10 || days == null) return Double.NaN;
+		if (c == null || c.noGdd() || sow.length() != 10 || days == null) return Double.NaN;
 		List<double[]> l = days.cum(sow, today, c.base, c.cap);
 		return l.isEmpty() ? Double.NaN : l.get(l.size() - 1)[1];
 	}
@@ -628,7 +704,7 @@ public final class Crops {
 
 	/** The same for a variety of maturity MAT. */
 	public static String harvestEst(Agro.Crop c, String sow, String today, Agro.Days days, double lat, int mat) {
-		if (c == null || sow.length() != 10 || today.compareTo(sow) < 0 && days == null) return "";
+		if (c == null || c.noGdd() || sow.length() != 10 || today.compareTo(sow) < 0 && days == null) return "";
 		double need = total(c.type, mat), s = 0;
 		double[][] own = monthMeans(days, today);
 		String d = sow;
@@ -790,7 +866,31 @@ public final class Crops {
 		if (s.agro() != null) s.gdd = sum(s.agro(), s.sow, s.harvest, days);
 	}
 
+	/** v3.030: the trial day of Fermier 3.0 ("yyyy-MM-dd", "" the real day); only the example parcels see it. */
+	private static volatile String testDay = "";
+
+	public static void setTestDay(String iso) {
+		testDay = iso != null && iso.length() == 10 ? iso : "";
+	}
+
+	public static String testDay() {
+		return testDay;
+	}
+
+	/** The moment the parcel screens live in: now, or the trial day at the present time. */
+	public static Calendar now() {
+		Calendar c = Calendar.getInstance();
+		String t = testDay;
+		if (t.length() == 10) c.set(Integer.parseInt(t.substring(0, 4)), Integer.parseInt(t.substring(5, 7)) - 1, Integer.parseInt(t.substring(8, 10)));
+		return c;
+	}
+
 	public static String today() {
+		return testDay.length() == 10 ? testDay : realToday();
+	}
+
+	/** The phone's day, whatever the trial day is (for the farmer's real parcels). */
+	public static String realToday() {
 		Calendar c = Calendar.getInstance();
 		return String.format(Locale.US, "%04d-%02d-%02d", c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH));
 	}

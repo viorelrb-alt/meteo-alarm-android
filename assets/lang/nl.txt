@@ -3328,3 +3328,65 @@ Interface improvements	Verbeteringen aan de interface
 Fixes and more stable running	Fouten hersteld en stabielere werking
 Faster data updates	Snellere gegevensupdates
 Under About › What's new you see the short list first; Details adds the full one.	Bij Over › Wat is er nieuw zie je eerst de korte lijst; „Details” voegt de volledige toe.
+Moisture, % (optional)	Vocht, % (optioneel)
+Losses, kg/ha (optional)	Verliezen, kg/ha (optioneel)
+crop lodged at the edge	gelegerd gewas aan de rand
+Observation	Waarneming
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Het volledige logboek: bij het zaaien voeg je dichtheid, rijen en mest toe; “Notitie” heeft Waarneming voor onkruid, ziekten, plagen en planten per m²; bij de oogst noteer je vocht en verliezen. Haver staat in de gewassenlijst.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	“Testdatum”, op het scherm met voorbeeldpercelen: kies een dag en de voorbeelden gedragen zich als op die dag, met het weer van dezelfde dag een jaar eerder. “Terug naar vandaag” stopt dit.
+Trial date: %s	Testdatum: %s
+The weather is that of %s.	Het weer is van %s.
+Another day	Andere datum
+Back to today	Terug naar vandaag
+Observations	Waarnemingen
+No estimated harvest date for this crop	Geen geschatte oogstdatum voor dit gewas
+Density, %s	Dichtheid, %s
+Between rows, cm	Tussen rijen, cm
+Fertiliser (optional)	Mest (optioneel)
+Amount, kg/ha	Hoeveelheid, kg/ha
+Density and rows	Dichtheid en rijen
+Between rows	Tussen rijen
+Fertiliser	Mest
+What did you see?	Wat heb je gezien?
+Which one (optional)	Welke (optioneel)
+How much?	Hoeveel?
+When did you count?	Wanneer heb je geteld?
+Plants per m²	Planten per m²
+Write the number of plants.	Vul het aantal planten in.
+Observation: noted in the journal	Waarneming: in het logboek gezet
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Bij Waarneming noteer je onkruid, ziekten, plagen en planten per m² die je zag.
+“Trial date” lets the examples live on a day you choose.	Met “Testdatum” leven de voorbeelden op een dag naar keuze.
+Trial date	Testdatum
+Choose a day and the example parcels behave as if it were that day.	Kies een dag en de voorbeeldpercelen gedragen zich als op die dag.
+Trial day	Testdag
+Autumn sowing	Herfstzaai
+Spring	Voorjaar
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Het weer is van dezelfde dag een jaar eerder. Je notities blijven in de voorbeelden. Je eigen percelen blijven ongemoeid.
+Could not get the weather	Het weer kon niet worden opgehaald
+Density, observations, moisture, losses and a trial date.	Dichtheid, waarnemingen, vocht, verliezen en testdatum.
+Fermier 3.0 · the full journal	Fermier 3.0 · het volledige logboek
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Alleen met Fermier 3.0 aan. Bij het zaaien voegen de twee “+”-knoppen dichtheid, rijafstand en mest toe. “Notitie” heeft Waarneming: onkruid, ziekten, plagen of planten per m². Bij de oogst noteer je korrelvocht en verliezen. Haver heeft geen geschatte stadia of oogstdatum. Met “Testdatum” leven de voorbeelden op een gekozen dag, met het weer van het jaar ervoor; je eigen percelen blijven ongemoeid.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Voor haver schat de app geen graaddagen, stadia of oogstdatum: er zijn geen bevestigde drempels gevonden.
+Spring cereals	Zomergranen
+plants/ha	planten/ha
+seeds/m²	zaden/m²
+Weeds	Onkruid
+Diseases	Ziekten
+Pests	Plagen
+Little	Weinig
+A lot	Veel
+Medium	Gemiddeld
+After winter	Na de winter
+At emergence	Bij opkomst
+rows %s cm	rijen %s cm
+fertiliser	mest
+moisture %s %	vocht %s %
+losses %s kg/ha	verliezen %s kg/ha
+Density	Dichtheid
+Density unit	Eenheid van dichtheid
+Fertiliser, kg/ha	Mest, kg/ha
+Moisture, %	Vocht, %
+Losses, kg/ha	Verliezen, kg/ha
+Observed	Waargenomen
+How much	Hoeveel
+Counted	Geteld

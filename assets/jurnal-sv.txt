@@ -1,5 +1,6 @@
-Nuvarande version: v.3.029.01 · 30.12.2026
+Nuvarande version: v.3.030 · 30.12.2026
 » Kort sagt, vad den här versionen ger:
+»+ 3.030 @f3 En fylligare journal|Skriv mer vid sådd och skörd, och vad du ser i fältet (Fermier 3.0).
 »+ 3.020 @f3 Lantbrukare 3.0|Anteckna sprutning, sådd och skörd med några tryck.
 »+ 2.334 @houses Hela Europa och USA|Lägg till orter i Europa och USA, med kartor som fungerar offline.
 »+ 2.340 @bigcompass Vägen tillbaka|Går du vilse går du tillbaka i dina spår, även utan internet.
@@ -10,6 +11,8 @@ Nuvarande version: v.3.029.01 · 30.12.2026
 »* 3.029.01 Förbättringar av gränssnittet
 »* 3.029 Förbättringar av gränssnittet
 »* 3.028.02 Rättningar och stabilare drift
+»@f3 Fermier 3.0 · den fullständiga journalen|Vid sådd kan du lägga till täthet, rader och gödsel; ”Anteckning” har Observation för ogräs, sjukdomar, skadedjur och plantor per m²; vid skörd kan du skriva vattenhalt och förluster. Havre finns i grödlistan.
+»@today Testdatum|”Testdatum” låter exemplen leva på en dag du väljer.
 »@info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
 »@map Karta på senaste fältet|Kartan öppnas på det fält du öppnade senast eller, om inget, där du är. Fältkorten är lika höga som ortskorten.
 »@parcel Skiftets form|Skiftkortet visar skiftets form bakom texten och ett litet färgat streck som ett trafikljus (grönt, gult, rött).

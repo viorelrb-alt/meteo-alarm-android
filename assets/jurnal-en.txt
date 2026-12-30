@@ -1,5 +1,6 @@
-Current version: v.3.029.01 · 30.12.2026
+Current version: v.3.030 · 30.12.2026
 » In short, what this version brings:
+»+ 3.030 @f3 A fuller journal|Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
 »+ 3.020 @f3 Farmer 3.0|Note spraying, sowing and harvest in a few taps.
 »+ 2.334 @houses All of Europe and the USA|Add towns in Europe and the USA, with maps that work offline.
 »+ 2.340 @bigcompass The way back|If you get lost, you go back along your trail, even offline.
@@ -10,6 +11,8 @@ Current version: v.3.029.01 · 30.12.2026
 »* 3.029.01 Interface improvements
 »* 3.029 Interface improvements
 »* 3.028.02 Fixes and more stable running
+»@f3 Fermier 3.0 · the full journal|At sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.
+»@today Trial date|“Trial date” lets the examples live on a day you choose.
 »@info News in short|First what helps you; the full list is under “Details”.
 »@map Map on the last parcel|The map opens on the parcel you opened last or, if none, where you are. Parcel cards are as tall as the towns' cards.
 »@parcel Parcel shape|The parcel card shows the parcel's shape behind the text and a small coloured bar like a traffic light (green, yellow, red).

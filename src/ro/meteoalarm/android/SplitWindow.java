@@ -1186,7 +1186,7 @@ final class SplitWindow {
 		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
 		final String now = next ? p.sub.next : p.sub.crop;
 		for (final Agro.Crop crop : Agro.CROPS)
-			w.addView(chip((now.equals(crop.key) ? "\u2713 " : "") + crop.name(), false, new Runnable() {
+			if (!crop.noGdd() || Demo3.on(act)) w.addView(chip((now.equals(crop.key) ? "\u2713 " : "") + crop.name(), false, new Runnable() {
 				public void run() {
 					choose(p, next, crop.key, crop.type);
 				}

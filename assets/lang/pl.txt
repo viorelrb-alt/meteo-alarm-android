@@ -3328,3 +3328,65 @@ Interface improvements	Ulepszenia interfejsu
 Fixes and more stable running	Poprawki i stabilniejsze działanie
 Faster data updates	Szybsza aktualizacja danych
 Under About › What's new you see the short list first; Details adds the full one.	W O aplikacji › Co nowego najpierw widać krótką listę; „Szczegóły” dodaje pełną.
+Moisture, % (optional)	Wilgotność, % (opcjonalnie)
+Losses, kg/ha (optional)	Straty, kg/ha (opcjonalnie)
+crop lodged at the edge	wyległy łan na skraju
+Observation	Obserwacja
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Pełny dziennik: przy siewie możesz dodać obsadę, rzędy i nawóz; „Notatka” ma Obserwację dla chwastów, chorób, szkodników i roślin na m²; przy zbiorze możesz zapisać wilgotność i straty. Owies jest na liście upraw.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Data próbna” na ekranie przykładowych działek: wybierz dzień, a przykłady zachowują się jak w tym dniu, z pogodą z tego samego dnia rok wcześniej. „Wróć do dzisiaj” ją kończy.
+Trial date: %s	Data próbna: %s
+The weather is that of %s.	Pogoda pochodzi z %s.
+Another day	Inna data
+Back to today	Wróć do dzisiaj
+Observations	Obserwacje
+No estimated harvest date for this crop	Dla tej uprawy nie szacuje się daty zbioru
+Density, %s	Gęstość, %s
+Between rows, cm	Między rzędami, cm
+Fertiliser (optional)	Nawóz (opcjonalnie)
+Amount, kg/ha	Ilość, kg/ha
+Density and rows	Gęstość i rzędy
+Between rows	Między rzędami
+Fertiliser	Nawóz
+What did you see?	Co widać?
+Which one (optional)	Który dokładnie (opcjonalnie)
+How much?	Ile?
+When did you count?	Kiedy liczono?
+Plants per m²	Rośliny na m²
+Write the number of plants.	Wpisz liczbę roślin.
+Observation: noted in the journal	Obserwacja: zapisana w dzienniku
+Observation holds the weeds, diseases, pests and plants per m² you saw.	W Obserwacji zapiszesz widziane chwasty, choroby, szkodniki i rośliny na m².
+“Trial date” lets the examples live on a day you choose.	„Data próbna” pozwala przykładom żyć w wybranym dniu.
+Trial date	Data próbna
+Choose a day and the example parcels behave as if it were that day.	Wybierz dzień, a przykładowe działki będą zachowywać się jak w tym dniu.
+Trial day	Dzień próbny
+Autumn sowing	Siew jesienny
+Spring	Wiosna
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Pogoda pochodzi z tego samego dnia rok wcześniej. Twoje zapisy zostają w przykładach. Twoje działki pozostają bez zmian.
+Could not get the weather	Nie udało się pobrać pogody
+Density, observations, moisture, losses and a trial date.	Gęstość, obserwacje, wilgotność, straty i data próbna.
+Fermier 3.0 · the full journal	Fermier 3.0 · pełny dziennik
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Tylko przy włączonym Fermier 3.0. Przy siewie dwa przyciski „+” dodają obsadę, rozstaw rzędów i nawóz. „Notatka” ma Obserwację: chwasty, choroby, szkodniki lub rośliny na m². Przy zbiorze możesz zapisać wilgotność ziarna i straty. Owies nie ma szacowanych faz ani daty zbioru. „Data próbna” pozwala przykładom żyć w wybranym dniu, z pogodą z poprzedniego roku; twoje działki pozostają bez zmian.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Dla owsa aplikacja nie szacuje sum temperatur, faz ani daty zbioru: nie znaleziono potwierdzonych progów.
+Spring cereals	Zboża jare
+plants/ha	roślin/ha
+seeds/m²	ziaren/m²
+Weeds	Chwasty
+Diseases	Choroby
+Pests	Szkodniki
+Little	Mało
+A lot	Dużo
+Medium	Średnio
+After winter	Po zimie
+At emergence	Przy wschodach
+rows %s cm	rzędy co %s cm
+fertiliser	nawóz
+moisture %s %	wilgotność %s %
+losses %s kg/ha	straty %s kg/ha
+Density	Gęstość
+Density unit	Jednostka gęstości
+Fertiliser, kg/ha	Nawóz, kg/ha
+Moisture, %	Wilgotność, %
+Losses, kg/ha	Straty, kg/ha
+Observed	Zaobserwowano
+How much	Ile
+Counted	Liczono

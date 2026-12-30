@@ -88,6 +88,7 @@ public final class FarmActivity extends Activity {
 
 	@Override
 	protected void onCreate(Bundle b) {
+		Demo3.on(this); // v3.030: the trial day holds from the first screen
 		orient = getResources().getConfiguration().orientation;
 		dark = getIntent().getBooleanExtra("dark", false);
 		ro.meteoalarm.android.core.Theme.pal = Fetcher.prefs(this).getInt("palette", 0);
@@ -288,7 +289,7 @@ public final class FarmActivity extends Activity {
 			l.add(step(Tr.t("Today", "Azi"), Tr.t("What there is to do today, parcel by parcel: harvest, sowing, spraying or no spraying. The button with a word writes it in the journal in a few taps.",
 					"Ce e de făcut azi, pe parcele: recoltare, semănat, stropit sau nu stropi. Butonul cu cuvânt îl scrie în jurnal în câteva atingeri."), "today"));
 			l.add(step(Tr.t("Note", "Notează"), Tr.t("At the top, on every tab: choose the parcel and what you note (spraying, sowing, harvest, irrigation, measurement, note). Right after saving, Undo takes it back.",
-					"Sus, pe toate filele: alegi parcela și ce notezi (stropit, semănat, recoltat, irigare, măsurătoare, notă). Imediat după salvare, Anulează îl ia înapoi."), "plus"));
+					"Sus, pe toate filele: alegi parcela și ce notezi (stropit, semănat, recoltat, irigare, măsurătoare, notă). Imediat după salvare, Anulează îl ia înapoi.") + " " + Tr.t("Observation holds the weeds, diseases, pests and plants per m² you saw.", "La Observație scrii buruienile, bolile, dăunătorii și plantele pe m² pe care le-ai văzut."), "plus"));
 			l.add(step(Tr.t("Journal", "Jurnal"), Tr.t("Every record of every parcel, newest first. The chips filter by kind.",
 					"Toate înregistrările tuturor parcelelor, cele noi primele. Butoanele de sus filtrează după fel."), "list"));
 			l.add(step(Tr.t("Production", "Producție"), Tr.t("The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.",
@@ -298,7 +299,7 @@ public final class FarmActivity extends Activity {
 		} else if (screen.equals("plist")) {
 			// v3.010 (Fermier 3.0, faza 1): the card of the examples, first
 			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
-					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți."), "f3card"));
+					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți.") + " " + Tr.t("“Trial date” lets the examples live on a day you choose.", "„Data de probă” le face pe exemple să trăiască într-o zi aleasă de tine."), "f3card"));
 			if (!plist.selecting()) l.add(step(Tr.t("The map card", "Cardul hărții"), Tr.t("The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.", "Desenul unei parcele deschide harta. Atinge linia albă sau trage-o în sus ca să strângi cardul într-o linie subțire; atinge linia ca să-l desfaci. Fără nicio parcelă, cardul rămâne deschis și pornește prima ta parcelă.") + " " + Tr.t("The map opens on the parcel you opened last, or where you are.", "Harta se deschide pe parcela deschisă ultima dată sau pe locul unde ești."), "mapcard"));
 			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
 			if (!plist.selecting()) {
@@ -446,6 +447,10 @@ public final class FarmActivity extends Activity {
 		}
 		if (split != null) {
 			if (!split.back()) closeSplit();
+			return;
+		}
+		if (trialSheet != null && trialSheet.open()) {
+			trialSheet.close();
 			return;
 		}
 		if (screen.equals("list") && crops != null && crops.closeSheet()) return;
@@ -2073,7 +2078,7 @@ public final class FarmActivity extends Activity {
 
 	/** The statistics of parcel ID for the last 7 days (the period can be changed there; PDF from there). */
 	private void openStats(long id) {
-		Calendar now = Calendar.getInstance();
+		Calendar now = ro.meteoalarm.android.core.Crops.now();
 		from = Farm.date(now, -6);
 		to = Farm.date(now, 0);
 		showStats(id);
@@ -4150,7 +4155,7 @@ public final class FarmActivity extends Activity {
 		long f = Parcels.fetched(this, p.id);
 		Farm.Data d = Parcels.data(this, p.id);
 		if (d != null) {
-			int i = d.nowIndex(Calendar.getInstance());
+			int i = d.nowIndex(ro.meteoalarm.android.core.Crops.now());
 			if (i >= 0) {
 				String t = Tr.t("temp: ", "temp: ") + deg(d.temp[i]), w = Tr.t("wind ", "vânt ") + dir8(d.dir[i]) + " " + kmh(d.wind[i]);
 				String r = Tr.t("rain ", "ploaie ") + pct(d.prob[i]), s = Tr.t("soil ", "sol ") + soil(d.soilM[i]);
@@ -4733,7 +4738,7 @@ public final class FarmActivity extends Activity {
 		scr("parcel");
 		bandOn(false);
 		curId = id;
-		final Calendar now = Calendar.getInstance();
+		final Calendar now = ro.meteoalarm.android.core.Crops.now();
 		final String oldest = Farm.date(now, -(Farm.KEEP_DAYS - 1)), today = Farm.date(now, 0);
 		if (from == null) from = Farm.date(now, -6);
 		if (to == null) to = today;
@@ -5011,9 +5016,9 @@ public final class FarmActivity extends Activity {
 		sp.show(root, f, st);
 		if (d == null || System.currentTimeMillis() - f > FRESH_MS) download(p);
 		// The season's first days, from the archive, once a day.
-		final String start = Parcels.seasonStart(p, Farm.date(Calendar.getInstance(), 0));
-		if (start.length() > 0 && seasonLoading != id && seasonStale(p) && !seasonTried.contains(p.id + start + Farm.date(Calendar.getInstance(), 0))) {
-			seasonTried.add(p.id + start + Farm.date(Calendar.getInstance(), 0));
+		final String start = Parcels.seasonStart(p, Farm.date(ro.meteoalarm.android.core.Crops.now(), 0));
+		if (start.length() > 0 && seasonLoading != id && seasonStale(p) && !seasonTried.contains(p.id + start + Farm.date(ro.meteoalarm.android.core.Crops.now(), 0))) {
+			seasonTried.add(p.id + start + Farm.date(ro.meteoalarm.android.core.Crops.now(), 0));
 			seasonLoading = id;
 			final android.content.Context app = getApplicationContext();
 			new Thread(new Runnable() {
@@ -5032,7 +5037,7 @@ public final class FarmActivity extends Activity {
 
 	/** The season's archive is missing or from another day / sowing date. */
 	private boolean seasonStale(Parcels.Parcel p) {
-		String today = Farm.date(Calendar.getInstance(), 0), start = Parcels.seasonStart(p, today);
+		String today = Farm.date(ro.meteoalarm.android.core.Crops.now(), 0), start = Parcels.seasonStart(p, today);
 		String key = start + "|" + today + "|" + p.lat + "|" + p.lon;
 		return !key.equals(Fetcher.prefs(this).getString("ps_" + p.id, ""));
 	}
@@ -5146,6 +5151,98 @@ public final class FarmActivity extends Activity {
 	}
 
 	private CropUi crops;
+
+	private UiKit.Sheet trialSheet;
+
+	/**
+	 * v3.030 (Fermier 3.0, faza 3.d): the trial date: one day on which the example parcels behave as if it were today.
+	 * REDRAW puts the page again (at once, and when the weather has come).
+	 */
+	void trialDay(final Runnable redraw) {
+		final UiKit k = kit();
+		final UiKit.Sheet sh = k.new Sheet(root, "today", Tr.t("Trial date", "Data de probă"));
+		trialSheet = sh;
+		sh.compact = true;
+		LinearLayout c = k.col();
+		c.addView(k.text(Tr.t("Choose a day and the example parcels behave as if it were that day.", "Alegi o zi, iar parcelele de exemplu se poartă ca și cum ar fi acea zi."), 14, k.ink, false));
+		final String today = ro.meteoalarm.android.core.Crops.realToday();
+		final String min = ro.meteoalarm.android.core.Agro.plus(today, -365), max = ro.meteoalarm.android.core.Agro.plus(today, 340);
+		final String[] day = { Demo3.day(this).length() == 10 ? Demo3.day(this) : today };
+		final LinearLayout box = k.tapBox(Tr.t("Trial day", "Ziua de probă"), Farm3Page.longDay(day[0]), Tr.t("change", "schimbă"), null);
+		box.setOnClickListener(new View.OnClickListener() {
+			public void onClick(View v) {
+				DatePickerDialog d = new DatePickerDialog(FarmActivity.this, new DatePickerDialog.OnDateSetListener() {
+					public void onDateSet(DatePicker dp, int y, int m, int dd) {
+						day[0] = String.format(Locale.US, "%04d-%02d-%02d", y, m + 1, dd);
+						UiKit.setValue(box, Farm3Page.longDay(day[0]));
+					}
+				}, Integer.parseInt(day[0].substring(0, 4)), Integer.parseInt(day[0].substring(5, 7)) - 1, Integer.parseInt(day[0].substring(8, 10)));
+				d.getDatePicker().setMinDate(ro.meteoalarm.android.core.Agro.millis(min));
+				d.getDatePicker().setMaxDate(ro.meteoalarm.android.core.Agro.millis(max));
+				Dlg.show(d);
+			}
+		});
+		c.addView(box, k.lp(-1, -2, 10));
+		// the next such day of the year (the year before when the next one is too far to have weather)
+		final String[] quick = { "-10-10", "-04-15", "-07-10" };
+		String[] names = { Tr.t("Autumn sowing", "Semănat de toamnă"), Tr.t("Spring", "Primăvară"), Tr.t("Harvest", "Recoltare") };
+		c.addView(k.chipsWrap(names, null, false, new UiKit.Pick() {
+			public void pick(int i) {
+				if (i < 0) return;
+				int y = Integer.parseInt(today.substring(0, 4));
+				String iso = y + quick[i];
+				if (iso.compareTo(today) < 0) iso = (y + 1) + quick[i];
+				if (iso.compareTo(max) > 0) iso = y + quick[i];
+				day[0] = iso;
+				UiKit.setValue(box, Farm3Page.longDay(iso));
+			}
+		}), k.lp(-1, -2, 10));
+		c.addView(k.text(Tr.t("The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.",
+				"Vremea se ia din aceeași zi a anului trecut. Ce notezi rămâne în exemple. Parcelele tale nu se ating."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+		Runnable go = new Runnable() {
+			public void run() {
+				sh.close();
+				Demo3.setDay(FarmActivity.this, day[0].equals(today) ? "" : day[0]);
+				redraw.run();
+				refetchExamples(redraw);
+			}
+		};
+		android.util.DisplayMetrics m = getResources().getDisplayMetrics();
+		LinearLayout into = c;
+		if (m.widthPixels < k.px(600) && (m.heightPixels < k.px(700) || TextSize.get(this) * getResources().getConfiguration().fontScale > 1))
+			sh.footer = into = k.col();
+		sh.buttons(into, Tr.t("Start", "Pornește"), go);
+		sh.show(c);
+	}
+
+	/** Off the main thread: the examples' weather for the day they now live in; REDRAW when it has come. */
+	void refetchExamples(final Runnable redraw) {
+		seasonTried.clear();
+		final android.content.Context app = getApplicationContext();
+		final java.util.List<Parcels.Parcel> all = Parcels.all(this);
+		new Thread(new Runnable() {
+			public void run() {
+				boolean failed = false;
+				for (Parcels.Parcel p : all) {
+					if (!Demo3.isExample(p.id)) continue;
+					try {
+						Parcels.fetch(app, p);
+					} catch (Exception e) {
+						failed = true;
+						Log.e(app, "FERMIER", "data de probă, parcela " + p.name + ": " + Fetcher.reason(e, false));
+					}
+				}
+				final boolean bad = failed;
+				ui.post(new Runnable() {
+					public void run() {
+						if (isFinishing()) return;
+						if (bad) toast(Tr.t("Could not get the weather", "Vremea nu a putut fi descărcată"));
+						if (screen.equals("farm3") || screen.equals("list")) redraw.run();
+					}
+				});
+			}
+		}).start();
+	}
 
 	/** v3.010 (Fermier 3.0, faza 1.a): the trial log: its lines, "Save on the phone" and "Delete". */
 	void jurnal3() {

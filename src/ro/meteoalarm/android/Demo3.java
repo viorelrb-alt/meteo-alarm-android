@@ -29,7 +29,38 @@ final class Demo3 {
 	/** Fermier 3.0 is on (only in farmer mode). */
 	static boolean on(Context ctx) {
 		SharedPreferences p = Fetcher.prefs(ctx);
-		return p.getBoolean("farmer", false) && p.getBoolean("f3", false);
+		boolean on = p.getBoolean("farmer", false) && p.getBoolean("f3", false);
+		ro.meteoalarm.android.core.Crops.setTestDay(on ? p.getString("f3date", "") : "");
+		return on;
+	}
+
+	/** v3.030: the trial day chosen ("" none). */
+	static String day(Context ctx) {
+		return Fetcher.prefs(ctx).getString("f3date", "");
+	}
+
+	/**
+	 * Starts ("yyyy-MM-dd") or ends ("") the trial day: the examples' weather is thrown away, to be taken
+	 * again for that day (or for today); what the farmer noted stays.
+	 */
+	static void setDay(Context ctx, String iso) {
+		SharedPreferences p = Fetcher.prefs(ctx);
+		p.edit().putString("f3date", iso).commit();
+		on(ctx);
+		for (long id = FIRST; id <= LAST; id++) {
+			ctx.deleteFile(Parcels.dataFile(id));
+			ctx.deleteFile(Parcels.statsFile(id));
+			ctx.deleteFile(Parcels.seasonFile(id));
+			p.edit().remove("pf_" + id).remove("ps_" + id).apply();
+			CropStore.dropDaysFrom(ctx, id, ro.meteoalarm.android.core.Crops.realToday());
+		}
+		Log3.i(ctx, "DATA", iso.length() > 0 ? "dată de probă " + iso + " (vremea din " + lastYear(iso) + ")" : "înapoi la azi");
+	}
+
+	/** The same date one year earlier (29 February: the 28th). */
+	static String lastYear(String iso) {
+		String md = iso.substring(4);
+		return (Integer.parseInt(iso.substring(0, 4)) - 1) + (md.equals("-02-29") ? "-02-28" : md);
 	}
 
 	/** Turns Fermier 3.0 on or off; the first time (and when the examples are gone) they are made. */
@@ -45,7 +76,8 @@ final class Demo3 {
 	static void reset(Context ctx) {
 		SharedPreferences p = Fetcher.prefs(ctx);
 		for (long id = FIRST; id <= LAST; id++) forget(ctx, id);
-		p.edit().remove("parcels3").remove("parcelOrder3").remove("parcelBin3").remove("f3gone").commit();
+		p.edit().remove("parcels3").remove("parcelOrder3").remove("parcelBin3").remove("f3gone").remove("f3date").commit();
+		on(ctx);
 		seed(ctx);
 		Log3.i(ctx, "EXEMPLE", "exemplele reluate de la început (" + Parcels.all(ctx).size() + " parcele)");
 	}

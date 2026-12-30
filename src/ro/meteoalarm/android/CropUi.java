@@ -318,7 +318,7 @@ final class CropUi {
 		String until = phiUntil(p, st, Math.max(0, i));
 		double irrig = CropStore.irrigated(a, p.id, where.length() > 0 ? where : null, Agro.plus(today, -6));
 		boolean clk12 = Region.clk12(a, Cities.City.fromKey(Fetcher.prefs(a).getString("city", "")));
-		ParcelToday t = ParcelToday.of(w, w == null ? -1 : w.nowIndex(Calendar.getInstance()), today, dis, rule, irrig, until.length() > 0 ? dMon(until) : "", clk12);
+		ParcelToday t = ParcelToday.of(w, w == null ? -1 : w.nowIndex(ro.meteoalarm.android.core.Crops.now()), today, dis, rule, irrig, until.length() > 0 ? dMon(until) : "", clk12);
 		int col = t.level == 0 ? k.good : t.level == 1 ? (k.dark ? k.warnY : 0xFFCA8A04) : t.level == 2 ? k.warnR : k.dim;
 		TextView v = k.text(t.text, 13.5f, t.level < 0 ? k.dim : k.ink, false);
 		v.setPadding(k.px(12), k.px(9), k.px(12), k.px(9));
@@ -378,13 +378,15 @@ final class CropUi {
 				TextView hv = k.text("   " + Tr.t("harvest ~", "recoltare ~") + dMon(h), 13, k.dim, false);
 				pr.addView(hv);
 			}
-			card.addView(pr);
+			// v3.030: oats have no estimated phases, so no phase line, bar or phase window
+			if (!c.noGdd()) card.addView(pr);
+			else if (h.length() == 10) card.addView(k.text(Tr.t("harvest ~", "recoltare ~") + dMon(h), 13, k.dim, false), k.lp(-1, -2, 8));
 			double total = Crops.total(c.type, s.mat);
 			double f = Double.isNaN(sum) ? 0 : Math.max(0, Math.min(1, sum / total));
 			if (stg[1] == 1 && stg[0] >= 0) f = Math.max(f, Agro.stageGdd(c.type, s.mat)[stg[0]] / total);
-			card.addView(bar((float) f), k.lp(-1, k.px(10), 8));
-			card.setContentDescription(t.getText() + ". " + sub.getText() + ". " + ph.getText() + ". " + (now != null ? now.getText() + ". " : "") + (warn != null ? warn.getText() + ". " : "") + Tr.t("Tap for the phase", "Atinge pentru fază"));
-			card.setOnClickListener(new View.OnClickListener() {
+			if (!c.noGdd()) card.addView(bar((float) f), k.lp(-1, k.px(10), 8));
+			if (!c.noGdd()) card.setContentDescription(t.getText() + ". " + sub.getText() + ". " + ph.getText() + ". " + (now != null ? now.getText() + ". " : "") + (warn != null ? warn.getText() + ". " : "") + Tr.t("Tap for the phase", "Atinge pentru fază"));
+			if (!c.noGdd()) card.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					phase(p, i);
 				}
@@ -534,7 +536,7 @@ final class CropUi {
 	}
 
 	/** A date box: today unless the fact's; tapping picks another. */
-	private LinearLayout dateBox(final String[] date, String label) {
+	LinearLayout dateBox(final String[] date, String label) {
 		final LinearLayout[] box = new LinearLayout[1];
 		box[0] = k.tapBox(label, nice(date[0]), Tr.t("change", "schimbă"), new View.OnClickListener() {
 			public void onClick(View v) {
@@ -545,7 +547,7 @@ final class CropUi {
 						UiKit.setValue(box[0], nice(date[0]));
 					}
 				}, y, m, d);
-				dp.getDatePicker().setMaxDate(System.currentTimeMillis() + 2 * 86400000L);
+				dp.getDatePicker().setMaxDate(ro.meteoalarm.android.core.Crops.now().getTimeInMillis() + 2 * 86400000L);
 				Dlg.show(dp);
 			}
 		});
@@ -1031,7 +1033,7 @@ final class CropUi {
 		final Crops.State st = CropStore.state(a, p);
 		final Crops.Sub s = st.subs.get(i);
 		final Agro.Crop cr = s.crop();
-		if (cr == null) return;
+		if (cr == null || cr.noGdd()) return;
 		String code = st.split() ? Crops.code(p.name, s.code, true) + " " : "";
 		sheet = k.new Sheet(root, "eye", Tr.t("Phase · ", "Faza · ") + code + cr.name());
 		LinearLayout c = k.col();
@@ -1106,12 +1108,24 @@ final class CropUi {
 			public void afterTextChanged(android.text.Editable q) {
 			}
 		});
-		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", Tr.t("moisture 14%", "umiditate 14%"), false);
+		// v3.030 (faza 3.c): moisture and losses, as numbers
+		final boolean full = Demo3.on(a);
+		final EditText moist = k.field(null, Tr.t("Moisture, % (optional)", "Umiditate, % (opțional)"), "", "14", true);
+		final EditText loss = k.field(null, Tr.t("Losses, kg/ha (optional)", "Pierderi, kg/ha (opțional)"), "", "", true);
+		if (full) {
+			c.addView(boxOf(moist), k.lp(-1, -2, 8));
+			c.addView(boxOf(loss), k.lp(-1, -2, 8));
+		}
+		final EditText note = k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", full ? Tr.t("crop lodged at the edge", "lan culcat pe margine") : Tr.t("moisture 14%", "umiditate 14%"), false);
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		String others = st.split() && st.subs.size() > 1 ? Tr.t(" The other subparcels keep their crops.", " Celelalte subparcele își continuă cultura.") : "";
 		c.addView(k.text(Tr.t("After saving, the crop goes into the parcel's history and the field rests until the next crop.",
 				"După salvare, cultura intră în istoricul parcelei, iar terenul rămâne în pauză până la cultura următoare.") + others, 13, k.dim, false), k.lp(-1, -2, 8));
-		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
+		LinearLayout into = c;
+		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
+		if (full && dm.widthPixels < k.px(600) && (dm.heightPixels < k.px(700) || TextSize.get(a) * a.getResources().getConfiguration().fontScale > 1))
+			sheet.footer = into = k.col();
+		sheet.buttons(into, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				double v = UiKit.num(y);
 				Crops.Ev e = CropStore.ev(Crops.HARVEST, st.split() ? String.valueOf(s.code) : "");
@@ -1119,6 +1133,9 @@ final class CropUi {
 				e.put("crop", s.crop).put("type", String.valueOf(s.ctype)).put("variety", s.variety).put("sow", s.sow).put("tha", v);
 				if (!Double.isNaN(v) && !Double.isNaN(area)) e.put("t", Math.round(v * area * 10) / 10.0);
 				if (!Double.isNaN(area)) e.put("ha", Math.round(area * 100) / 100.0);
+				double m = UiKit.num(moist), lost = UiKit.num(loss);
+				if (full && !Double.isNaN(m)) e.put("moist", ro.meteoalarm.android.core.Crops.num(m));
+				if (full && !Double.isNaN(lost)) e.put("loss", ro.meteoalarm.android.core.Crops.num(lost));
 				e.put("note", note.getText().toString().trim());
 				// the crop closes: the subparcel rests (phase 2 follows the pause)
 				Crops.Sub fresh = new Crops.Sub();
@@ -1300,16 +1317,18 @@ final class CropUi {
 					+ (e.time.length() > 0 ? " · " + e.time : "") + (e.get("wx").length() > 0 ? " · " + e.get("wx") : "") };
 		case Crops.NOTE:
 			return new String[] { "note", Tr.t("Note", "Notă"), e.get("text") + where };
+		case Crops.OBS:
+			return new String[] { "eye", Tr.t("Observation", "Observație"), ro.meteoalarm.android.core.Crops.seenText(e) + where };
 		case Crops.PHASE:
 			return new String[] { "eye", Tr.t("Phase seen", "Fază observată"), e.get("name").toLowerCase(loc()) + where };
 		case Crops.SOW:
-			return new String[] { "sprout", Tr.t("Sown", "Semănat"), cn + (e.get("variety").length() > 0 ? " · " + e.get("variety") : "") + where };
+			return new String[] { "sprout", Tr.t("Sown", "Semănat"), cn + (e.get("variety").length() > 0 ? " · " + e.get("variety") : "") + ro.meteoalarm.android.core.Crops.sowExtra(e) + where };
 		case Crops.CROP:
 			return new String[] { "crops", Tr.t("Crop chosen", "Cultură aleasă"), cn + where };
 		case Crops.LOST:
 			return new String[] { "lost", Tr.t("Crop lost", "Cultură pierdută"), cn + " · " + lossText(e) + where };
 		case Crops.HARVEST:
-			return new String[] { "wheat", Tr.t("Harvested", "Recoltat"), cn + (Double.isNaN(e.num("tha")) ? "" : " · " + n1(e.num("tha")) + " t/ha") + (Double.isNaN(e.num("t")) ? "" : " · " + n1(e.num("t")) + " t") + where };
+			return new String[] { "wheat", Tr.t("Harvested", "Recoltat"), cn + (Double.isNaN(e.num("tha")) ? "" : " · " + n1(e.num("tha")) + " t/ha") + (Double.isNaN(e.num("t")) ? "" : " · " + n1(e.num("t")) + " t") + ro.meteoalarm.android.core.Crops.harvestExtra(e) + where };
 		case Crops.SPLIT:
 			return new String[] { "split", Tr.t("Parcel split", "Parcelă împărțită"), e.get("n") + Tr.t(" subparcels", " subparcele") };
 		case Crops.MERGE:
@@ -1711,7 +1730,7 @@ final class CropUi {
 	}
 
 	/** Sowing of subparcel I today (its crop as planned): the date goes into the state and into the log. */
-	Runnable quickSow(final Parcels.Parcel p, final int i) {
+	Runnable quickSow(final Parcels.Parcel p, final int i, java.util.Map<String, String> more) {
 		Crops.State st = CropStore.state(a, p);
 		if (i >= st.subs.size()) return null;
 		Crops.Sub u = st.subs.get(i);
@@ -1724,6 +1743,7 @@ final class CropUi {
 		Crops.Ev e = CropStore.ev(Crops.SOW, st.split() ? String.valueOf(u.code) : "");
 		e.date = u.sow;
 		e.put("crop", u.crop).put("type", String.valueOf(u.ctype)).put("variety", u.variety);
+		if (more != null) for (java.util.Map.Entry<String, String> x : more.entrySet()) e.put(x.getKey(), x.getValue());
 		CropStore.add(a, p.id, e);
 		CropStore.save(a, p, st);
 		Log.i(a, "FERMIER", "înregistrare nouă (notare rapidă) pe " + p.name + ": semănat " + u.crop);
@@ -1784,7 +1804,7 @@ final class CropUi {
 		String until = phiUntil(p, st, probe);
 		double irrig = CropStore.irrigated(a, p.id, null, Agro.plus(today, -6));
 		boolean clk12 = Region.clk12(a, Cities.City.fromKey(Fetcher.prefs(a).getString("city", "")));
-		int now = w == null ? -1 : w.nowIndex(Calendar.getInstance());
+		int now = w == null ? -1 : w.nowIndex(ro.meteoalarm.android.core.Crops.now());
 		r.t = ParcelToday.of(w, now, today, dis, rule, irrig, until.length() > 0 ? dMon(until) : "", clk12);
 		Agro.Days days = CropStore.days(a, p.id);
 		for (int i = 0; i < st.subs.size() && r.ripe < 0; i++) {

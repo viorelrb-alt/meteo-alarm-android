@@ -3328,3 +3328,65 @@ Interface improvements	Saskarnes uzlabojumi
 Fixes and more stable running	Labojumi un stabilāka darbība
 Faster data updates	Ātrāka datu atjaunināšana
 Under About › What's new you see the short list first; Details adds the full one.	Sadaļā Par › Kas jauns vispirms redzat īso sarakstu; “Sīkāk” pievieno pilno.
+Moisture, % (optional)	Mitrums, % (pēc izvēles)
+Losses, kg/ha (optional)	Zudumi, kg/ha (pēc izvēles)
+crop lodged at the edge	veldre malā
+Observation	Novērojums
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Pilnais žurnāls: sējot var pievienot biezību, rindas un mēslojumu; „Piezīme” ir Novērojums nezālēm, slimībām, kaitēkļiem un augiem uz m²; ražas novākšanā var pierakstīt mitrumu un zudumus. Auzas ir kultūru sarakstā.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Izmēģinājuma datums” piemēru lauku ekrānā: izvēlieties dienu, un piemēri uzvedas kā tajā dienā, ar tās pašas dienas laikapstākļiem gadu iepriekš. „Atpakaļ uz šodienu” to pārtrauc.
+Trial date: %s	Izmēģinājuma datums: %s
+The weather is that of %s.	Laikapstākļi ir no %s.
+Another day	Cits datums
+Back to today	Atpakaļ uz šodienu
+Observations	Novērojumi
+No estimated harvest date for this crop	Šai kultūrai ražas datumu neaplēš
+Density, %s	Biezība, %s
+Between rows, cm	Starp rindām, cm
+Fertiliser (optional)	Mēslojums (pēc izvēles)
+Amount, kg/ha	Daudzums, kg/ha
+Density and rows	Biezība un rindas
+Between rows	Starp rindām
+Fertiliser	Mēslojums
+What did you see?	Ko jūs redzējāt?
+Which one (optional)	Kurš tieši (pēc izvēles)
+How much?	Cik daudz?
+When did you count?	Kad skaitījāt?
+Plants per m²	Augi uz m²
+Write the number of plants.	Ierakstiet augu skaitu.
+Observation: noted in the journal	Novērojums: ierakstīts žurnālā
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Novērojumā pieraksta redzētās nezāles, slimības, kaitēkļus un augus uz m².
+“Trial date” lets the examples live on a day you choose.	„Izmēģinājuma datums” ļauj piemēriem dzīvot jūsu izvēlētā dienā.
+Trial date	Izmēģinājuma datums
+Choose a day and the example parcels behave as if it were that day.	Izvēlieties dienu, un piemēru lauki uzvedīsies kā tajā dienā.
+Trial day	Izmēģinājuma diena
+Autumn sowing	Rudens sēja
+Spring	Pavasaris
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Laikapstākļus ņem no tās pašas dienas gadu iepriekš. Jūsu pieraksti paliek piemēros. Jūsu lauki netiek aiztikti.
+Could not get the weather	Neizdevās lejupielādēt laikapstākļus
+Density, observations, moisture, losses and a trial date.	Biezība, novērojumi, mitrums, zudumi un izmēģinājuma datums.
+Fermier 3.0 · the full journal	Fermier 3.0 · pilnais žurnāls
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Tikai ar ieslēgtu Fermier 3.0. Sējot divas „+” pogas pievieno biezību, rindstarpu un mēslojumu. „Piezīme” ir Novērojums: nezāles, slimības, kaitēkļi vai augi uz m². Novākšanā var pierakstīt graudu mitrumu un zudumus. Auzām nav aplēstu fāžu un ražas datuma. „Izmēģinājuma datums” ļauj piemēriem dzīvot izvēlētā dienā ar iepriekšējā gada laikapstākļiem; jūsu lauki netiek aiztikti.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Auzām lietotne neaplēš temperatūru summas, fāzes un ražas datumu: apstiprinātas robežvērtības neatradās.
+Spring cereals	Vasarāju graudaugi
+plants/ha	augi/ha
+seeds/m²	sēklas/m²
+Weeds	Nezāles
+Diseases	Slimības
+Pests	Kaitēkļi
+Little	Maz
+A lot	Daudz
+Medium	Vidēji
+After winter	Pēc ziemas
+At emergence	Sadīgstot
+rows %s cm	rindas %s cm
+fertiliser	mēslojums
+moisture %s %	mitrums %s %
+losses %s kg/ha	zudumi %s kg/ha
+Density	Biezība
+Density unit	Biezības mērvienība
+Fertiliser, kg/ha	Mēslojums, kg/ha
+Moisture, %	Mitrums, %
+Losses, kg/ha	Zudumi, kg/ha
+Observed	Novērots
+How much	Cik daudz
+Counted	Saskaitīts

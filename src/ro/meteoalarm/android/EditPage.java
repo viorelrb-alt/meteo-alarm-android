@@ -620,7 +620,7 @@ final class EditPage {
 		else cr.addView(fmt.sprout(accent), new LinearLayout.LayoutParams(px(36), px(36)));
 		LinearLayout ct = col();
 		ct.addView(caps(Tr.t("Crop", "Cultura"), dim));
-		FitText cn = tv(c == null ? Tr.t("choose…", "alege…") : c.name() + "  ·  " + Agro.typeName(c.type), 16, true, c == null ? accent : ink);
+		FitText cn = tv(c == null ? Tr.t("choose…", "alege…") : c.name() + "  ·  " + c.typeLabel(), 16, true, c == null ? accent : ink);
 		cn.rows(3); // v3.023.01: a crop name stays whole, so a narrow column gets a third row instead of "..."
 		ct.addView(cn, wide(4));
 		LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
@@ -760,7 +760,7 @@ final class EditPage {
 	}
 
 	private void pickHarvest(final ro.meteoalarm.android.core.Crops.Sub u, String start) {
-		Calendar now = Calendar.getInstance();
+		Calendar now = ro.meteoalarm.android.core.Crops.now();
 		int y = now.get(Calendar.YEAR), m = now.get(Calendar.MONTH), dd = now.get(Calendar.DAY_OF_MONTH);
 		if (start != null && start.length() == 10) {
 			y = Integer.parseInt(start.substring(0, 4));
@@ -840,7 +840,7 @@ final class EditPage {
 
 	private void pickDate() {
 		keepName();
-		Calendar now = Calendar.getInstance();
+		Calendar now = ro.meteoalarm.android.core.Crops.now();
 		int y = now.get(Calendar.YEAR), m = now.get(Calendar.MONTH), dd = now.get(Calendar.DAY_OF_MONTH);
 		if (cs.sow.length() == 10) {
 			y = Integer.parseInt(cs.sow.substring(0, 4));
@@ -854,8 +854,8 @@ final class EditPage {
 				draw();
 			}
 		}, y, m, dd);
-		d.getDatePicker().setMaxDate(System.currentTimeMillis() + 60 * 86400000L);
-		d.getDatePicker().setMinDate(System.currentTimeMillis() - 400 * 86400000L);
+		d.getDatePicker().setMaxDate(ro.meteoalarm.android.core.Crops.now().getTimeInMillis() + 60 * 86400000L);
+		d.getDatePicker().setMinDate(ro.meteoalarm.android.core.Crops.now().getTimeInMillis() - 400 * 86400000L);
 		Dlg.show(d);
 	}
 
@@ -865,7 +865,7 @@ final class EditPage {
 
 	/** The month the list is ordered by: the sowing date's, else this one. */
 	private int sowMonth() {
-		return cs.sow.length() == 10 ? month(cs.sow) : Calendar.getInstance().get(Calendar.MONTH) + 1;
+		return cs.sow.length() == 10 ? month(cs.sow) : ro.meteoalarm.android.core.Crops.now().get(Calendar.MONTH) + 1;
 	}
 
 	private void picker() {
@@ -905,7 +905,7 @@ final class EditPage {
 		sh.addView(top, wide(8));
 
 		List<Agro.Crop> fit = new ArrayList<Agro.Crop>(), other = new ArrayList<Agro.Crop>();
-		for (Agro.Crop c : Agro.CROPS) (c.from != 0 && c.fits(m) ? fit : other).add(c);
+		for (Agro.Crop c : Agro.CROPS) if (!c.noGdd() || Demo3.on(a)) (c.from != 0 && c.fits(m) ? fit : other).add(c);
 		sh.addView(caps(Tr.t("Right for ", "Potrivite pentru ") + fmt.monthName(m), G), wide(14));
 		LinearLayout list = col();
 		list.setBackground(Glass.cardBg(dark, px(14), dp));
@@ -922,7 +922,7 @@ final class EditPage {
 			LinearLayout t = col();
 			boolean on = c.key.equals(cs.crop);
 			t.addView(tv(c.name(), 16, true, on ? accent : ink));
-			t.addView(tv(Agro.typeName(c.type).toLowerCase(Locale.getDefault()) + " · " + fmt.season(c), 12.5f, false, dim), wide(2));
+			t.addView(tv(c.typeLabel().toLowerCase(Locale.getDefault()) + " · " + fmt.season(c), 12.5f, false, dim), wide(2));
 			r.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 			if (on) r.addView(tv("✓", 18, true, accent));
 			r.setOnClickListener(new View.OnClickListener() {
@@ -1099,7 +1099,7 @@ final class EditPage {
 				+ "–" + Math.round(c.soilMin + 2) + " °C. " + Tr.t("With this date the degree days and the risks can come out wrong.",
 						"Cu data aceasta, gradele-zile și riscurile pot ieși greșit."), 14.5f, false, dim), wide(8));
 		StringBuilder now = new StringBuilder();
-		for (Agro.Crop k : Agro.CROPS) if (k.from != 0 && k.fits(month(cs.sow))) now.append(now.length() > 0 ? " · " : "").append(k.name());
+		for (Agro.Crop k : Agro.CROPS) if ((!k.noGdd() || Demo3.on(a)) && k.from != 0 && k.fits(month(cs.sow))) now.append(now.length() > 0 ? " · " : "").append(k.name());
 		if (now.length() > 0) {
 			LinearLayout nb = col();
 			nb.setBackground(Glass.cardBg(dark, px(12), dp));

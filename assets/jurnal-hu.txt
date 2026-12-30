@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.029.01 · 30.12.2026
+Jelenlegi verzió: v.3.030 · 30.12.2026
 » Röviden, mit hoz ez a verzió:
+»+ 3.030 @f3 Teljesebb napló|Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 »+ 3.020 @f3 Gazda 3.0|A permetezést, vetést és aratást néhány érintéssel jegyezheti fel.
 »+ 2.334 @houses Egész Európa és az USA|Adjon hozzá településeket Európából és az USA-ból, offline is működő térképekkel.
 »+ 2.340 @bigcompass A visszaút|Ha eltéved, a saját nyomán jut vissza, internet nélkül is.
@@ -10,6 +11,8 @@ Jelenlegi verzió: v.3.029.01 · 30.12.2026
 »* 3.029.01 A felület fejlesztései
 »* 3.029 A felület fejlesztései
 »* 3.028.02 Javítások és stabilabb működés
+»@f3 Fermier 3.0 · a teljes napló|Vetéskor megadhatod a tőszámot, a sorokat és a műtrágyát; a „Jegyzet” alatt a Megfigyelés a gyomoké, betegségeké, kártevőké és a m²-enkénti növényeké; aratáskor beírhatod a nedvességet és a veszteséget. A zab szerepel a kultúrák listáján.
+»@today Próbadátum|A „Próbadátum” a példákat egy választott napon élteti.
 »@info Újdonságok röviden|Először ami segít; a teljes lista a „Részletek” alatt van.
 »@map Térkép az utolsó parcellán|A térkép az utoljára megnyitott parcellán nyílik meg, ha nincs ilyen, ott, ahol vagy. A parcellakártyák ugyanolyan magasak, mint a helyek kártyái.
 »@parcel A parcella alakja|A parcellakártya a szöveg mögött mutatja az alakját, és egy kis színes sávot, mint a lámpa (zöld, sárga, piros).

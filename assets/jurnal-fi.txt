@@ -1,5 +1,6 @@
-Nykyinen versio: v.3.029.01 · 30.12.2026
+Nykyinen versio: v.3.030 · 30.12.2026
 » Lyhyesti, mitä tämä versio tuo:
+»+ 3.030 @f3 Kattavampi päiväkirja|Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
 »+ 3.020 @f3 Viljelijä 3.0|Kirjaa ruiskutus, kylvö ja sato muutamalla napautuksella.
 »+ 2.334 @houses Koko Eurooppa ja USA|Lisää paikkakuntia Euroopasta ja USA:sta, kartat toimivat ilman nettiä.
 »+ 2.340 @bigcompass Paluureitti|Jos eksyt, palaat omaa jälkeäsi pitkin, myös ilman nettiä.
@@ -10,6 +11,8 @@ Nykyinen versio: v.3.029.01 · 30.12.2026
 »* 3.029.01 Käyttöliittymän parannuksia
 »* 3.029 Käyttöliittymän parannuksia
 »* 3.028.02 Korjauksia ja vakaampi toiminta
+»@f3 Fermier 3.0 · täysi päiväkirja|Kylvössä voit lisätä tiheyden, rivit ja lannoitteen; ”Muistiinpano” sisältää Havainnon rikkakasveille, taudeille, tuholaisille ja kasveille per m²; korjuussa voit kirjata kosteuden ja hävikin. Kaura on viljelykasvien luettelossa.
+»@today Koepäivä|”Koepäivä” antaa esimerkkien elää valitsemaasi päivää.
 »@info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
 »@map Kartta viimeisellä lohkolla|Kartta avautuu viimeksi avatulle lohkolle tai, jos sellaista ei ole, siihen paikkaan, jossa olet. Lohkokortit ovat yhtä korkeita kuin paikkojen kortit.
 »@parcel Lohkon muoto|Lohkokortti näyttää lohkon muodon tekstin takana ja pienen värillisen palkin kuin liikennevalo (vihreä, keltainen, punainen).

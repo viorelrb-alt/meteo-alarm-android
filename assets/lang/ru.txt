@@ -3262,3 +3262,65 @@ Interface improvements	Улучшения интерфейса
 Fixes and more stable running	Исправления и более стабильная работа
 Faster data updates	Более быстрое обновление данных
 Under About › What's new you see the short list first; Details adds the full one.	В разделе О приложении › Что нового сначала виден краткий список; «Подробнее» добавляет полный.
+Moisture, % (optional)	Влажность, % (по желанию)
+Losses, kg/ha (optional)	Потери, кг/га (по желанию)
+crop lodged at the edge	полёгший посев с краю
+Observation	Наблюдение
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Полный журнал: при посеве можно добавить густоту, ряды и удобрение; в «Заметка» есть Наблюдение для сорняков, болезней, вредителей и растений на м²; при уборке можно записать влажность и потери. Овёс есть в списке культур.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	«Пробная дата» на экране участков-примеров: выберите день, и примеры ведут себя как в этот день, с погодой того же дня годом раньше. «Вернуться к сегодня» завершает её.
+Trial date: %s	Пробная дата: %s
+The weather is that of %s.	Погода за %s.
+Another day	Другая дата
+Back to today	Вернуться к сегодня
+Observations	Наблюдения
+No estimated harvest date for this crop	Для этой культуры дата уборки не оценивается
+Density, %s	Густота, %s
+Between rows, cm	Между рядами, см
+Fertiliser (optional)	Удобрение (по желанию)
+Amount, kg/ha	Норма, кг/га
+Density and rows	Густота и ряды
+Between rows	Между рядами
+Fertiliser	Удобрение
+What did you see?	Что вы видели?
+Which one (optional)	Что именно (по желанию)
+How much?	Сколько?
+When did you count?	Когда считали?
+Plants per m²	Растения на м²
+Write the number of plants.	Введите число растений.
+Observation: noted in the journal	Наблюдение: записано в журнал
+Observation holds the weeds, diseases, pests and plants per m² you saw.	В «Наблюдение» записывают увиденные сорняки, болезни, вредителей и растения на м².
+“Trial date” lets the examples live on a day you choose.	«Пробная дата» позволяет примерам жить в выбранный вами день.
+Trial date	Пробная дата
+Choose a day and the example parcels behave as if it were that day.	Выберите день, и участки-примеры будут вести себя как в этот день.
+Trial day	Пробный день
+Autumn sowing	Озимый сев
+Spring	Весна
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Погода берётся за тот же день годом раньше. Ваши записи остаются в примерах. Ваши участки не затрагиваются.
+Could not get the weather	Не удалось загрузить погоду
+Density, observations, moisture, losses and a trial date.	Густота, наблюдения, влажность, потери и пробная дата.
+Fermier 3.0 · the full journal	Fermier 3.0 · полный журнал
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Только при включённом Fermier 3.0. При посеве две кнопки «+» добавляют густоту, ширину междурядий и удобрение. В «Заметка» есть Наблюдение: сорняки, болезни, вредители или растения на м². При уборке можно записать влажность зерна и потери. Для овса нет оценки фаз и даты уборки. «Пробная дата» позволяет примерам жить в выбранный день с погодой прошлого года; ваши участки не затрагиваются.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Для овса приложение не оценивает сумму температур, фазы и дату уборки: подтверждённые пороги не найдены.
+Spring cereals	Яровые колосовые
+plants/ha	растений/га
+seeds/m²	семян/м²
+Weeds	Сорняки
+Diseases	Болезни
+Pests	Вредители
+Little	Мало
+A lot	Много
+Medium	Средне
+After winter	После зимы
+At emergence	При всходах
+rows %s cm	ряды %s см
+fertiliser	удобрение
+moisture %s %	влажность %s %
+losses %s kg/ha	потери %s кг/га
+Density	Густота
+Density unit	Единица густоты
+Fertiliser, kg/ha	Удобрение, кг/га
+Moisture, %	Влажность, %
+Losses, kg/ha	Потери, кг/га
+Observed	Замечено
+How much	Сколько
+Counted	Подсчёт

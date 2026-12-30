@@ -26,6 +26,12 @@ public class NewsCheck {
 		News.Notes one = News.fromNotes(notes, "Română", "3.029");
 		ok(one.features.isEmpty() && one.improvements.size() == 1 && one.all.size() == 1, "from 3.029 only the interface line");
 		ok(News.fromNotes(notes, "Română", "3.029.01") == null, "nothing newer than 3.029.01");
+		String now3 = new String(Files.readAllBytes(Paths.get("dist/notes-v3.030.md")), "UTF-8");
+		for (String lang : new String[] { "Română", "English", "Deutsch", "Українська", "Malti" }) {
+			News.Notes v = News.fromNotes(now3, lang, "3.029.01");
+			ok(v != null && v.features.size() == 1 && v.all.size() == 2 && v.improvements.isEmpty(), "3.030 from 3.029.01 in " + lang);
+		}
+		for (boolean ro : new boolean[] { true, false }) System.out.println("--- 3.030, old app:\n" + Release.summary(now3, ro));
 		String two = notes.replace("#### v3.029.01\n", "#### v3.030\n+ A\n* ui\n* fix\n- a\n#### v3.029.01\n");
 		News.Notes n = News.fromNotes(two, "Română", "3.028.02");
 		ok(n.features.size() == 2 && n.improvements.size() == 2 && n.all.size() == 3, "two versions, a generic line once: " + n.improvements);
@@ -47,9 +53,9 @@ public class NewsCheck {
 			System.out.println("--- from " + from + ": " + b.features + " " + b.improvements);
 			ok(b.features.size() >= 1 && b.features.size() <= 3, "1 to 3 functions from " + from);
 		}
-		ok(News.shortText(log, "3.028.02").features.size() == 1, "from 3.028.02 one function");
+		ok(News.shortText(log, "3.028.02").features.size() == 2, "from 3.028.02 two functions");
 		News.Short last = News.shortText(log, "3.029");
-		ok(last.features.isEmpty() && last.improvements.size() == 1, "from 3.029 only the interface line");
+		ok(last.features.size() == 1 && last.improvements.size() == 1, "from 3.029 the new journal and the interface line");
 		System.out.println(bad == 0 ? "OK NewsCheck" : bad + " FAIL");
 		System.exit(bad == 0 ? 0 : 1);
 	}

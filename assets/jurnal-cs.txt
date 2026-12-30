@@ -1,5 +1,6 @@
-Současná verze: v.3.029.01 · 30.12.2026
+Současná verze: v.3.030 · 30.12.2026
 » Stručně, co přináší tato verze:
+»+ 3.030 @f3 Úplnější deník|Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmář 3.0|Postřik, setí a sklizeň zapíšete několika klepnutími.
 »+ 2.334 @houses Celá Evropa a USA|Přidáte místa v Evropě a USA, s mapami, které fungují bez internetu.
 »+ 2.340 @bigcompass Cesta zpět|Když zabloudíte, vrátíte se po své stopě i bez internetu.
@@ -10,6 +11,8 @@ Současná verze: v.3.029.01 · 30.12.2026
 »* 3.029.01 Vylepšení rozhraní
 »* 3.029 Vylepšení rozhraní
 »* 3.028.02 Opravy a stabilnější chod
+»@f3 Fermier 3.0 · úplný deník|Při setí můžete přidat hustotu, řádky a hnojivo; „Poznámka“ má Pozorování pro plevele, choroby, škůdce a rostliny na m²; při sklizni můžete zapsat vlhkost a ztráty. Oves je v seznamu plodin.
+»@today Zkušební datum|„Zkušební datum“ nechá ukázky žít ve dni, který si vyberete.
 »@info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
 »@map Mapa na posledním pozemku|Mapa se otevře na naposledy otevřeném pozemku, nebo když žádný není, tam, kde jsi. Karty pozemků jsou stejně vysoké jako karty míst.
 »@parcel Tvar pozemku|Karta pozemku ukazuje jeho tvar za textem a malý barevný pruh jako semafor (zelená, žlutá, červená).

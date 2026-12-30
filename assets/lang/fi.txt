@@ -3328,3 +3328,65 @@ Interface improvements	Käyttöliittymän parannuksia
 Fixes and more stable running	Korjauksia ja vakaampi toiminta
 Faster data updates	Nopeampi tietojen päivitys
 Under About › What's new you see the short list first; Details adds the full one.	Kohdassa Tietoja › Mitä uutta näet ensin lyhyen luettelon; ”Tiedot” lisää koko luettelon.
+Moisture, % (optional)	Kosteus, % (valinnainen)
+Losses, kg/ha (optional)	Hävikki, kg/ha (valinnainen)
+crop lodged at the edge	lakoutunutta reunassa
+Observation	Havainto
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Täysi päiväkirja: kylvössä voit lisätä tiheyden, rivit ja lannoitteen; ”Muistiinpano” sisältää Havainnon rikkakasveille, taudeille, tuholaisille ja kasveille per m²; korjuussa voit kirjata kosteuden ja hävikin. Kaura on viljelykasvien luettelossa.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	”Koepäivä” esimerkkilohkojen näkymässä: valitse päivä, ja esimerkit toimivat kuin se päivä, säänä saman päivän sää vuotta aiemmin. ”Takaisin tähän päivään” lopettaa sen.
+Trial date: %s	Koepäivä: %s
+The weather is that of %s.	Sää on päivältä %s.
+Another day	Toinen päivä
+Back to today	Takaisin tähän päivään
+Observations	Havainnot
+No estimated harvest date for this crop	Tälle kasville ei arvioida korjuupäivää
+Density, %s	Tiheys, %s
+Between rows, cm	Riviväli, cm
+Fertiliser (optional)	Lannoite (valinnainen)
+Amount, kg/ha	Määrä, kg/ha
+Density and rows	Tiheys ja rivit
+Between rows	Riviväli
+Fertiliser	Lannoite
+What did you see?	Mitä näit?
+Which one (optional)	Mikä (valinnainen)
+How much?	Kuinka paljon?
+When did you count?	Milloin laskit?
+Plants per m²	Kasveja per m²
+Write the number of plants.	Kirjoita kasvien määrä.
+Observation: noted in the journal	Havainto: merkitty päiväkirjaan
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Havaintoon kirjaat näkemäsi rikkakasvit, taudit, tuholaiset ja kasvit per m².
+“Trial date” lets the examples live on a day you choose.	”Koepäivä” antaa esimerkkien elää valitsemaasi päivää.
+Trial date	Koepäivä
+Choose a day and the example parcels behave as if it were that day.	Valitse päivä, ja esimerkkilohkot toimivat kuin se päivä.
+Trial day	Koepäivän ajankohta
+Autumn sowing	Syyskylvö
+Spring	Kevät
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Sää otetaan samalta päivältä vuotta aiemmin. Merkintäsi jäävät esimerkkeihin. Omiin lohkoihisi ei kosketa.
+Could not get the weather	Säätä ei voitu ladata
+Density, observations, moisture, losses and a trial date.	Tiheys, havainnot, kosteus, hävikki ja koepäivä.
+Fermier 3.0 · the full journal	Fermier 3.0 · täysi päiväkirja
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Vain kun Fermier 3.0 on päällä. Kylvössä kaksi ”+”-painiketta lisää tiheyden, rivivälin ja lannoitteen. ”Muistiinpano” sisältää Havainnon: rikkakasvit, taudit, tuholaiset tai kasvit per m². Korjuussa voit kirjata jyvien kosteuden ja hävikin. Kauralle ei arvioida kasvuvaiheita eikä korjuupäivää. ”Koepäivä” antaa esimerkkien elää valittua päivää edellisen vuoden säällä; omiin lohkoihisi ei kosketa.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Kauralle sovellus ei arvioi lämpösummaa, kasvuvaiheita eikä korjuupäivää: vahvistettuja raja-arvoja ei löytynyt.
+Spring cereals	Kevätviljat
+plants/ha	kasvia/ha
+seeds/m²	siementä/m²
+Weeds	Rikkakasvit
+Diseases	Taudit
+Pests	Tuholaiset
+Little	Vähän
+A lot	Paljon
+Medium	Keskimäärin
+After winter	Talven jälkeen
+At emergence	Orastuessa
+rows %s cm	rivit %s cm
+fertiliser	lannoite
+moisture %s %	kosteus %s %
+losses %s kg/ha	hävikki %s kg/ha
+Density	Tiheys
+Density unit	Tiheyden yksikkö
+Fertiliser, kg/ha	Lannoite, kg/ha
+Moisture, %	Kosteus, %
+Losses, kg/ha	Hävikki, kg/ha
+Observed	Havaittu
+How much	Kuinka paljon
+Counted	Laskettu

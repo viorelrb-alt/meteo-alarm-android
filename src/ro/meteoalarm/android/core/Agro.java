@@ -77,6 +77,19 @@ public final class Agro {
 		}
 
 		/** Sown in MONTH (1–12) is in season; planted crops always are. */
+		/**
+		 * v3.030: oats have no degree-day thresholds from a source that could be confirmed, so no estimated
+		 * phases and no estimated harvest date.
+		 */
+		public boolean noGdd() {
+			return key.equals("oats");
+		}
+
+		/** The group shown beside the crop. */
+		public String typeLabel() {
+			return key.equals("oats") ? Tr.t("Spring cereals", "Păioase de primăvară") : typeName(type);
+		}
+
 		public boolean fits(int month) {
 			if (from == 0) return true;
 			return from <= to ? month >= from && month <= to : month >= from || month <= to;
@@ -86,6 +99,7 @@ public final class Agro {
 	public static final Crop[] CROPS = {
 			new Crop("wheat", "Wheat", "Grâu", WINTER, 0, 9, 10, 5, "Septoria", "Septorioză", "grain filling", "umplerea bobului"),
 			new Crop("barley", "Barley", "Orz", WINTER, 0, 9, 10, 5, "Net blotch", "Pătarea în rețea", "grain filling", "umplerea bobului"),
+			new Crop("oats", "Oats", "Ovăz", WINTER, 0, 3, 4, 2, "Crown rust", "Rugină coronată", "heading and flowering", "înspicare-înflorire"),
 			new Crop("triticale", "Triticale", "Triticale", WINTER, 0, 10, 10, 5, "Septoria", "Septorioză", "grain filling", "umplerea bobului"),
 			new Crop("rapeseed", "Rapeseed", "Rapiță", WINTER, 0, 8, 9, 5, "Phoma", "Phoma", "flowering", "înflorire"),
 			new Crop("maize", "Maize", "Porumb", SPRING, 10, 4, 5, 10, "Fusarium", "Fuzarioză", "pollination", "polenizare"),
@@ -679,6 +693,29 @@ public final class Agro {
 	}
 
 	/** The archive's request (ERA5, from FROM to TO). */
+	/** v3.030: the answer JSON with every date (and date-time) moved forward by SHIFT days. */
+	public static String shiftDates(String json, int shift) {
+		java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"(\\d{4}-\\d{2}-\\d{2})(T\\d{2}:\\d{2})?\"").matcher(json);
+		java.util.Map<String, String> done = new java.util.HashMap<String, String>();
+		StringBuffer b = new StringBuffer(json.length());
+		while (m.find()) {
+			String d = done.get(m.group(1));
+			if (d == null) done.put(m.group(1), d = plus(m.group(1), shift));
+			m.appendReplacement(b, "\"" + d + (m.group(2) == null ? "" : m.group(2)) + "\"");
+		}
+		m.appendTail(b);
+		return b.toString();
+	}
+
+	/** v3.030: the hours of the archive (ERA5) for the trial day: what the forecast gives, without the rain chance. */
+	public static String archiveHourlyUrl(double lat, double lon, String from, String to, String tz) throws Exception {
+		return "https://archive-api.open-meteo.com/v1/archive?latitude=" + Weather.fmt(lat) + "&longitude=" + Weather.fmt(lon) + "&start_date=" + from
+				+ "&end_date=" + to + "&hourly=temperature_2m,relative_humidity_2m,precipitation,rain,snowfall,cloud_cover,wind_speed_10m,wind_direction_10m,"
+				+ "wind_gusts_10m,et0_fao_evapotranspiration,weather_code,is_day,soil_temperature_0_to_7cm,soil_temperature_7_to_28cm,soil_moisture_0_to_7cm,"
+				+ "soil_moisture_7_to_28cm&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max,"
+				+ "et0_fao_evapotranspiration&timezone=" + java.net.URLEncoder.encode(tz, "UTF-8");
+	}
+
 	public static String archiveUrl(double lat, double lon, String from, String to, String tz) throws Exception {
 		return "https://archive-api.open-meteo.com/v1/archive?latitude=" + Weather.fmt(lat) + "&longitude=" + Weather.fmt(lon) + "&start_date=" + from
 				+ "&end_date=" + to + "&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=" + java.net.URLEncoder.encode(tz, "UTF-8");

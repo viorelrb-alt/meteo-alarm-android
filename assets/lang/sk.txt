@@ -3328,3 +3328,65 @@ Interface improvements	Vylepšenia rozhrania
 Fixes and more stable running	Opravy a stabilnejší chod
 Faster data updates	Rýchlejšia aktualizácia údajov
 Under About › What's new you see the short list first; Details adds the full one.	V O aplikácii › Čo je nové vidíte najprv krátky zoznam; „Podrobnosti“ pridá úplný.
+Moisture, % (optional)	Vlhkosť, % (nepovinné)
+Losses, kg/ha (optional)	Straty, kg/ha (nepovinné)
+crop lodged at the edge	poľahnutý porast na okraji
+Observation	Pozorovanie
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Úplný denník: pri sejbe môžete pridať hustotu, riadky a hnojivo; „Poznámka“ má Pozorovanie pre buriny, choroby, škodcov a rastliny na m²; pri zbere môžete zapísať vlhkosť a straty. Ovos je v zozname plodín.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	„Skúšobný dátum“ na obrazovke ukážkových pozemkov: vyberte deň a ukážky sa správajú, akoby bol ten deň, s počasím z rovnakého dňa o rok skôr. „Späť na dnešok“ to ukončí.
+Trial date: %s	Skúšobný dátum: %s
+The weather is that of %s.	Počasie je z %s.
+Another day	Iný dátum
+Back to today	Späť na dnešok
+Observations	Pozorovania
+No estimated harvest date for this crop	Pri tejto plodine sa dátum zberu neodhaduje
+Density, %s	Hustota, %s
+Between rows, cm	Medzi riadkami, cm
+Fertiliser (optional)	Hnojivo (nepovinné)
+Amount, kg/ha	Množstvo, kg/ha
+Density and rows	Hustota a riadky
+Between rows	Medzi riadkami
+Fertiliser	Hnojivo
+What did you see?	Čo ste videli?
+Which one (optional)	Ktorý druh (nepovinné)
+How much?	Koľko?
+When did you count?	Kedy ste počítali?
+Plants per m²	Rastliny na m²
+Write the number of plants.	Napíšte počet rastlín.
+Observation: noted in the journal	Pozorovanie: zapísané do denníka
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Do Pozorovania zapíšete videné buriny, choroby, škodcov a rastliny na m².
+“Trial date” lets the examples live on a day you choose.	„Skúšobný dátum“ nechá ukážky žiť v dni, ktorý si vyberiete.
+Trial date	Skúšobný dátum
+Choose a day and the example parcels behave as if it were that day.	Vyberte deň a ukážkové pozemky sa budú správať, akoby bol ten deň.
+Trial day	Skúšobný deň
+Autumn sowing	Jesenná sejba
+Spring	Jar
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Počasie sa berie z rovnakého dňa o rok skôr. Vaše zápisy zostávajú v ukážkach. Vašich pozemkov sa to netýka.
+Could not get the weather	Počasie sa nepodarilo stiahnuť
+Density, observations, moisture, losses and a trial date.	Hustota, pozorovania, vlhkosť, straty a skúšobný dátum.
+Fermier 3.0 · the full journal	Fermier 3.0 · úplný denník
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Len so zapnutým Fermier 3.0. Pri sejbe dve tlačidlá „+“ pridajú hustotu, vzdialenosť riadkov a hnojivo. „Poznámka“ má Pozorovanie: buriny, choroby, škodcov alebo rastliny na m². Pri zbere môžete zapísať vlhkosť zrna a straty. Ovos nemá odhad fáz ani dátumu zberu. „Skúšobný dátum“ nechá ukážky žiť vo vybranom dni s počasím z predchádzajúceho roka; vašich pozemkov sa to netýka.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Pri ovse aplikácia neodhaduje sumy teplôt, fázy ani dátum zberu: nenašli sa potvrdené prahy.
+Spring cereals	Jarné obilniny
+plants/ha	rastlín/ha
+seeds/m²	zŕn/m²
+Weeds	Buriny
+Diseases	Choroby
+Pests	Škodcovia
+Little	Málo
+A lot	Veľa
+Medium	Stredne
+After winter	Po zime
+At emergence	Pri vzchádzaní
+rows %s cm	riadky %s cm
+fertiliser	hnojivo
+moisture %s %	vlhkosť %s %
+losses %s kg/ha	straty %s kg/ha
+Density	Hustota
+Density unit	Jednotka hustoty
+Fertiliser, kg/ha	Hnojivo, kg/ha
+Moisture, %	Vlhkosť, %
+Losses, kg/ha	Straty, kg/ha
+Observed	Pozorované
+How much	Koľko
+Counted	Spočítané

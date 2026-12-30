@@ -3328,3 +3328,65 @@ Interface improvements	Miglioramenti dell’interfaccia
 Fixes and more stable running	Correzioni e funzionamento più stabile
 Faster data updates	Aggiornamento dei dati più rapido
 Under About › What's new you see the short list first; Details adds the full one.	In Informazioni › Novità vedi prima l’elenco breve; «Dettagli» aggiunge quello completo.
+Moisture, % (optional)	Umidità, % (facoltativo)
+Losses, kg/ha (optional)	Perdite, kg/ha (facoltativo)
+crop lodged at the edge	coltura allettata sul bordo
+Observation	Osservazione
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	Il diario completo: alla semina puoi aggiungere densità, file e concime; «Nota» ha Osservazione per infestanti, malattie, parassiti e piante al m²; al raccolto puoi annotare umidità e perdite. L’avena è nell’elenco delle colture.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	«Data di prova», nella pagina delle particelle di esempio: scegli un giorno e gli esempi si comportano come quel giorno, con il meteo dello stesso giorno dell’anno prima. «Torna a oggi» la chiude.
+Trial date: %s	Data di prova: %s
+The weather is that of %s.	Il meteo è quello del %s.
+Another day	Altra data
+Back to today	Torna a oggi
+Observations	Osservazioni
+No estimated harvest date for this crop	Nessuna data di raccolta stimata per questa coltura
+Density, %s	Densità, %s
+Between rows, cm	Tra le file, cm
+Fertiliser (optional)	Concime (facoltativo)
+Amount, kg/ha	Quantità, kg/ha
+Density and rows	Densità e file
+Between rows	Tra le file
+Fertiliser	Concime
+What did you see?	Cosa hai visto?
+Which one (optional)	Quale (facoltativo)
+How much?	Quanto?
+When did you count?	Quando hai contato?
+Plants per m²	Piante al m²
+Write the number of plants.	Scrivi il numero di piante.
+Observation: noted in the journal	Osservazione: annotata nel diario
+Observation holds the weeds, diseases, pests and plants per m² you saw.	In Osservazione annoti infestanti, malattie, parassiti e piante al m² che hai visto.
+“Trial date” lets the examples live on a day you choose.	«Data di prova» fa vivere gli esempi nel giorno che scegli.
+Trial date	Data di prova
+Choose a day and the example parcels behave as if it were that day.	Scegli un giorno e le particelle di esempio si comportano come quel giorno.
+Trial day	Giorno di prova
+Autumn sowing	Semina autunnale
+Spring	Primavera
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Il meteo è quello dello stesso giorno dell’anno prima. Le tue note restano negli esempi. Le tue particelle non vengono toccate.
+Could not get the weather	Impossibile scaricare il meteo
+Density, observations, moisture, losses and a trial date.	Densità, osservazioni, umidità, perdite e data di prova.
+Fermier 3.0 · the full journal	Fermier 3.0 · il diario completo
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Solo con Fermier 3.0 attivo. Alla semina i due pulsanti «+» aggiungono densità, distanza tra le file e concime. «Nota» ha Osservazione: infestanti, malattie, parassiti o piante al m². Al raccolto puoi annotare umidità della granella e perdite. L’avena non ha fasi né data di raccolta stimate. «Data di prova» fa vivere gli esempi in un giorno scelto, con il meteo dell’anno prima; le tue particelle non vengono toccate.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Per l’avena l’app non stima gradi giorno, fasi né data di raccolta: non sono state trovate soglie confermate.
+Spring cereals	Cereali primaverili
+plants/ha	piante/ha
+seeds/m²	semi/m²
+Weeds	Infestanti
+Diseases	Malattie
+Pests	Parassiti
+Little	Poco
+A lot	Molto
+Medium	Medio
+After winter	Dopo l’inverno
+At emergence	All’emergenza
+rows %s cm	file %s cm
+fertiliser	concime
+moisture %s %	umidità %s %
+losses %s kg/ha	perdite %s kg/ha
+Density	Densità
+Density unit	Unità di densità
+Fertiliser, kg/ha	Concime, kg/ha
+Moisture, %	Umidità, %
+Losses, kg/ha	Perdite, kg/ha
+Observed	Osservato
+How much	Quanto
+Counted	Contato

@@ -1,5 +1,6 @@
-Versione attuale: v.3.029.01 · 30.12.2026
+Versione attuale: v.3.030 · 30.12.2026
 » In breve, cosa porta questa versione:
+»+ 3.030 @f3 Un diario più completo|Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
 »+ 3.020 @f3 Agricoltore 3.0|Annota trattamenti, semina e raccolto in pochi tocchi.
 »+ 2.334 @houses Tutta l’Europa e gli USA|Aggiungi località in Europa e negli USA, con mappe che funzionano offline.
 »+ 2.340 @bigcompass La via del ritorno|Se ti perdi, torni sulle tue tracce, anche senza internet.
@@ -10,6 +11,8 @@ Versione attuale: v.3.029.01 · 30.12.2026
 »* 3.029.01 Miglioramenti dell’interfaccia
 »* 3.029 Miglioramenti dell’interfaccia
 »* 3.028.02 Correzioni e funzionamento più stabile
+»@f3 Fermier 3.0 · il diario completo|Alla semina puoi aggiungere densità, file e concime; «Nota» ha Osservazione per infestanti, malattie, parassiti e piante al m²; al raccolto puoi annotare umidità e perdite. L’avena è nell’elenco delle colture.
+»@today Data di prova|«Data di prova» fa vivere gli esempi nel giorno che scegli.
 »@info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
 »@map Mappa sull'ultimo appezzamento|La mappa si apre sull'ultimo appezzamento aperto o, se non ce n'è, dove sei. Le schede degli appezzamenti hanno l'altezza di quelle delle località.
 »@parcel Forma dell'appezzamento|La scheda mostra la forma dell'appezzamento dietro il testo e una piccola barra colorata come un semaforo (verde, giallo, rosso).

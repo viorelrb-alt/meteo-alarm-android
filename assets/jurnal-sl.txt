@@ -1,5 +1,6 @@
-Trenutna različica: v.3.029.01 · 30.12.2026
+Trenutna različica: v.3.030 · 30.12.2026
 » Na kratko, kaj prinaša ta različica:
+»+ 3.030 @f3 Popolnejši dnevnik|Pri setvi in žetvi vpišite več in zabeležite, kaj vidite na polju (Fermier 3.0).
 »+ 3.020 @f3 Kmet 3.0|Škropljenje, setev in pridelek zabeležite z nekaj dotiki.
 »+ 2.334 @houses Vsa Evropa in ZDA|Dodajte kraje v Evropi in ZDA, z zemljevidi, ki delujejo brez interneta.
 »+ 2.340 @bigcompass Pot nazaj|Če se izgubite, se vrnete po svoji sledi, tudi brez interneta.
@@ -10,6 +11,8 @@ Trenutna različica: v.3.029.01 · 30.12.2026
 »* 3.029.01 Izboljšave vmesnika
 »* 3.029 Izboljšave vmesnika
 »* 3.028.02 Popravki in stabilnejše delovanje
+»@f3 Fermier 3.0 · celoten dnevnik|Pri setvi lahko dodate gostoto, vrste in gnojilo; »Opomba« ima Opažanje za plevel, bolezni, škodljivce in rastline na m²; pri žetvi lahko vpišete vlago in izgube. Oves je na seznamu posevkov.
+»@today Poskusni datum|»Poskusni datum« pusti vzorcem živeti na dan, ki ga izberete.
 »@info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
 »@map Zemljevid na zadnji parceli|Zemljevid se odpre na nazadnje odprti parceli ali, če je ni, tam, kjer si. Kartice parcel so enako visoke kot kartice krajev.
 »@parcel Oblika parcele|Kartica parcele prikazuje njeno obliko za besedilom in majhen barvni trak kot semafor (zeleno, rumeno, rdeče).

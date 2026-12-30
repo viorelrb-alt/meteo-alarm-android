@@ -3328,3 +3328,65 @@ Interface improvements	Feabhsuithe ar an gcomhéadan
 Fixes and more stable running	Ceartúcháin agus oibriú níos cobhsaí
 Faster data updates	Nuashonrú sonraí níos tapúla
 Under About › What's new you see the short list first; Details adds the full one.	Faoi Faoi › Cad atá nua feiceann tú an liosta gearr ar dtús; cuireann “Sonraí” an liosta iomlán leis.
+Moisture, % (optional)	Taise, % (roghnach)
+Losses, kg/ha (optional)	Caillteanais, kg/ha (roghnach)
+crop lodged at the edge	barr leagtha ag an imeall
+Observation	Breathnú
+The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.	An dialann iomlán: agus tú ag cur, cuir an dlús, na sraitheanna agus an leasachán leis; tá Breathnú faoi “Nóta” le haghaidh fiailí, galair, lotnaidí agus plandaí in aghaidh an m²; ag an mbaint, scríobh an taise agus na caillteanais. Tá coirce ar liosta na mbarr.
+“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.	“Dáta trialach”, ar scáileán na bpáirceanna samplacha: roghnaigh lá agus iompraíonn na samplaí mar a bheadh an lá sin ann, le haimsir an lae chéanna bliain roimhe. Cuireann “Ar ais go dtí inniu” deireadh leis.
+Trial date: %s	Dáta trialach: %s
+The weather is that of %s.	Is í aimsir %s atá ann.
+Another day	Dáta eile
+Back to today	Ar ais go dtí inniu
+Observations	Breathnuithe
+No estimated harvest date for this crop	Níl dáta bainte measta don bharr seo
+Density, %s	Dlús, %s
+Between rows, cm	Idir sraitheanna, cm
+Fertiliser (optional)	Leasachán (roghnach)
+Amount, kg/ha	Méid, kg/ha
+Density and rows	Dlús agus sraitheanna
+Between rows	Idir sraitheanna
+Fertiliser	Leasachán
+What did you see?	Cad a chonaic tú?
+Which one (optional)	Cé acu (roghnach)
+How much?	Cé mhéad?
+When did you count?	Cathain a chomhair tú?
+Plants per m²	Plandaí in aghaidh an m²
+Write the number of plants.	Scríobh líon na bplandaí.
+Observation: noted in the journal	Breathnú: scríofa sa dialann
+Observation holds the weeds, diseases, pests and plants per m² you saw.	Faoi Breathnú scríobhann tú na fiailí, galair, lotnaidí agus plandaí in aghaidh an m² a chonaic tú.
+“Trial date” lets the examples live on a day you choose.	Ligeann “Dáta trialach” do na samplaí maireachtáil ar lá a roghnaíonn tú.
+Trial date	Dáta trialach
+Choose a day and the example parcels behave as if it were that day.	Roghnaigh lá agus iompróidh na páirceanna samplacha mar a bheadh an lá sin ann.
+Trial day	Lá trialach
+Autumn sowing	Cur an fhómhair
+Spring	Earrach
+The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.	Tógtar aimsir an lae chéanna bliain roimhe. Fanann do nótaí sna samplaí. Ní bhaintear le do pháirceanna féin.
+Could not get the weather	Níorbh fhéidir an aimsir a íoslódáil
+Density, observations, moisture, losses and a trial date.	Dlús, breathnuithe, taise, caillteanais agus dáta trialach.
+Fermier 3.0 · the full journal	Fermier 3.0 · an dialann iomlán
+Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, the space between rows and the fertiliser. “Note” has Observation: weeds, diseases, pests or plants per m². At harvest you can write the grain moisture and the losses. Oats have no estimated stages or harvest date. “Trial date” lets the examples live on a chosen day, with the weather of the year before; your own parcels are not touched.	Le Fermier 3.0 ar siúl amháin. Agus tú ag cur, cuireann an dá chnaipe “+” an dlús, an spás idir sraitheanna agus an leasachán leis. Tá Breathnú faoi “Nóta”: fiailí, galair, lotnaidí nó plandaí in aghaidh an m². Ag an mbaint, scríobh taise an ghráin agus na caillteanais. Níl céimeanna ná dáta bainte measta don choirce. Ligeann “Dáta trialach” do na samplaí maireachtáil ar lá roghnaithe le haimsir na bliana roimhe; ní bhaintear le do pháirceanna féin.
+For oats the app does not estimate degree days, growth stages or the harvest date: no confirmed thresholds were found.	Don choirce ní mheasann an aip céimlaethanta, céimeanna fáis ná dáta bainte: níor aimsíodh tairseacha deimhnithe.
+Spring cereals	Arbhair earraigh
+plants/ha	plandaí/ha
+seeds/m²	síolta/m²
+Weeds	Fiailí
+Diseases	Galair
+Pests	Lotnaidí
+Little	Beagán
+A lot	Go leor
+Medium	Meánach
+After winter	Tar éis an gheimhridh
+At emergence	Ag péacadh
+rows %s cm	sraitheanna %s cm
+fertiliser	leasachán
+moisture %s %	taise %s %
+losses %s kg/ha	caillteanais %s kg/ha
+Density	Dlús
+Density unit	Aonad an dlúis
+Fertiliser, kg/ha	Leasachán, kg/ha
+Moisture, %	Taise, %
+Losses, kg/ha	Caillteanais, kg/ha
+Observed	Breathnaithe
+How much	Cé mhéad
+Counted	Comhairthe

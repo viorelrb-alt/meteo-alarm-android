@@ -123,6 +123,12 @@ public final class Farm {
 		r.soilT6 = nums(h, "soil_temperature_6cm", n);
 		r.soilT18 = nums(h, "soil_temperature_18cm", n);
 		r.soilM1 = nums(h, "soil_moisture_0_to_1cm", n);
+		// v3.030: an archive answer (the trial day) has two thick layers instead: 0-7 cm and 7-28 cm
+		if (h.get("soil_temperature_0_to_7cm") != null) {
+			r.soilT = r.soilT6 = nums(h, "soil_temperature_0_to_7cm", n);
+			r.soilT18 = nums(h, "soil_temperature_7_to_28cm", n);
+			r.soilM = r.soilM1 = nums(h, "soil_moisture_0_to_7cm", n);
+		}
 		if (d != null) {
 			List<Object> dt = Json.arr(d, "time");
 			int m = dt == null ? 0 : dt.size();
