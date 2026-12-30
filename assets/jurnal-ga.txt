@@ -1,4 +1,4 @@
-Leagan reatha: v.3.030.02 · 30.12.2026
+Leagan reatha: v.3.030.03 · 30.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »+ 3.030 @f3 Dialann níos iomláine|Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
 »+ 3.020 @f3 Feirmeoir 3.0|Breac síos spraeáil, cur agus fómhar le cúpla tapáil.
@@ -8,6 +8,7 @@ Leagan reatha: v.3.030.02 · 30.12.2026
 »+ 3.012 @mountain Rilíf na páirce|Feic cá bhféadfadh uisce bailiú agus cé chomh géar is atá an fhána.
 »+ 3.027 @flag Deilbhín do bhaile|Aithin an teach, an obair nó an cábán le súil amháin.
 »+ 3.029 @info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+»* 3.030.03 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.030.02 Feabhsuithe ar an gcomhéadan
 »* 3.030.01 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.029.01 Feabhsuithe ar an gcomhéadan

@@ -1,4 +1,4 @@
-Nuværende version: v.3.030.02 · 30.12.2026
+Nuværende version: v.3.030.03 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
 »+ 3.030 @f3 En fyldigere journal|Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 »+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.
@@ -8,6 +8,7 @@ Nuværende version: v.3.030.02 · 30.12.2026
 »+ 3.012 @mountain Markens terræn|Se hvor vandet kan samle sig, og hvor stejlt der er.
 »+ 3.027 @flag Ikon for en by|Kend hjemmet, arbejdet eller hytten på et øjeblik.
 »+ 3.029 @info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
+»* 3.030.03 Rettelser og mere stabil drift
 »* 3.030.02 Forbedringer af brugerfladen
 »* 3.030.01 Rettelser og mere stabil drift
 »* 3.029.01 Forbedringer af brugerfladen
