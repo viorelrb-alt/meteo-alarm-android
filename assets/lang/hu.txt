@@ -2730,11 +2730,11 @@ Back up your parcels	Mentse a parcellákat
 Data not saved. Tap to export	Nincs mentve. Koppintson
 Tap to export	Koppintson az exporthoz
 Update available: 	Frissítés érhető el: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaállítás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaimportálás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
 Active substance (optional) goes into the treatment register of the PDF.	A hatóanyag (nem kötelező) bekerül a PDF kezelési naplójába.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Az előzményekben a Szezonok minden betakarítást mutat esővel, hőösszeggel, öntözéssel és kezelésekkel, és kettőt összehasonlít.
 Backup copy, Export / Import	Biztonsági másolat, Export / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent ⇄. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta az alkalmazás őrzi (az utolsó 4; az alkalmazás törlésével elvesznek). A Visszaállítás mutatja őket. Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	A Parcellák oldalon fent ⇄. Biztonsági másolat: Mentés, Exportálás a Google Drive-ra vagy Küldés; automatikusan 14 naponta, havonta vagy 2 havonta az alkalmazás őrzi (az utolsó 4; az alkalmazás törlésével elvesznek). Az „Importálás másolatból” mutatja őket. Ha az adatok változtak és nincsenek exportálva, értesítés és egy doboz a ⚙︎ tetején emlékeztet (narancs, később piros). Az Export / Import a településeket és beállításokat is átviszi.
 The automatic backup copy failed ›	Az automatikus mentés nem sikerült ›
 Spray at any hour of the next 24 h	Permetezhet a következő 24 óra bármely órájában
 Spray with care at any hour of the next 24 h	Óvatosan permetezhet a következő 24 óra bármely órájában
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Veszteség, kg/ha
 Observed	Megfigyelt
 How much	Mennyi
 Counted	Számlálva
+Import from a copy	Importálás másolatból
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Importáláskor választ: a „Hozzáadás” megtartja a meglévőt, a „Csere” mindent a másolat szerint állít be.
+Export / Import: towns and settings too ›	Export / Import: települések és beállítások is ›
+Data selection	Adatok kiválasztása
+All parcels ({1})	Minden parcella ({1})
+{1} of {2} parcels	{2} parcellából {1}
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	A megnyíló ablakban: ☰, Drive, válasszon vagy hozzon létre mappát, majd Mentés.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	A parcella felülről: a zöld alacsonyabban, a narancs magasabban van. A fehér vonalak az azonos magasságú helyeket kötik össze, a nyilak a lejtés irányát mutatják.
+The legend explains the colours and the signs on the picture.	A jelmagyarázat a kép színeit és jeleit magyarázza.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Szintkülönbség, lejtés és az oldal, amerre a terep lejt. Mind a domborzatból becsült érték.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Hol gyűlhet össze a víz. Hogy ott megáll-e, a „Parcella adatai” között adhatja meg.

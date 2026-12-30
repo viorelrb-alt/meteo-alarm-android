@@ -440,6 +440,11 @@ final class UiKit {
 
 	/** An open sheet over ROOT; close() takes it away. */
 	/** v2.348: a window open over a page (its scrim's tag). It stays when the page under it is drawn again. */
+	/** v3.030.02: a screen with a band drawn over the top of its pages; the whole windows start under it. */
+	interface Banded {
+		int bandRoom();
+	}
+
 	interface Turn {
 		/** The screen may have another size now: arrange the window for it. */
 		void turned();
@@ -464,8 +469,25 @@ final class UiKit {
 		View footer;
 		/** v2.362: one column also on a wide screen (a list to tick). */
 		boolean one;
+		/**
+		 * v3.030.02 (Viorel 30.12): the window takes the whole screen; its title and ✕ stay, its (?) floats at the
+		 * bottom right and there is no grip line. Set before show().
+		 */
+		boolean full;
+		/** v3.030.02: what the floating (?) of a full window does instead of the window's own explanation. */
+		Runnable help;
+		/** v3.030.02: a step-by-step tutorial over this window. */
+		Tour tour;
+		private View question, about;
+		private int waiting;
+		private String aboutText, aboutName;
+		private int tall;
+		private android.view.ViewTreeObserver.OnGlobalLayoutListener fit;
 		private View holder;
 		private LinearLayout head;
+		/** v3.030.02: the buttons of a full window, floating over the end of its content, the (?) above them. */
+		private LinearLayout dock;
+		private View typing;
 		/** v3.010 (Viorel 26.12): the buttons are as wide as their text, at the right, also in a narrow window (Fermier 3.0 windows). */
 		boolean compact;
 		/** v2.347: a wide screen (sideways or a tablet): columns, and the buttons in the title row. */
@@ -512,8 +534,11 @@ final class UiKit {
 			});
 			// v3.023.03: the window's own (?), left of its ✕
 			final String about = SheetHelp.of(icon, title);
+			aboutText = about;
+			aboutName = title;
 			if (about != null) {
 				HelpButton q = new HelpButton((android.app.Activity) a, dark);
+				question = q;
 				final String name = title;
 				q.setOnClickListener(new View.OnClickListener() {
 					public void onClick(View v) {
@@ -544,7 +569,8 @@ final class UiKit {
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
 			holder = sv;
-			if (footer != null) {
+			if (full) holder = whole(sv);
+			else if (footer != null) {
 				LinearLayout box = col(), foot = col();
 				foot.setBackgroundColor(page);
 				foot.setPadding(px(18), px(8), px(18), px(14));
@@ -563,12 +589,148 @@ final class UiKit {
 			}
 		}
 
+		/** v3.030.02: the title row on top, the content scrolling under it, the (?) floating over its bottom right. */
+		private View whole(ScrollView sv) {
+			body.removeViewAt(0); // the grip line
+			body.removeView(head);
+			if (question != null) head.removeView(question);
+			body.setBackground(null);
+			scrim.setBackgroundColor(page);
+			LinearLayout box = col();
+			box.setClickable(true);
+			LinearLayout top = col();
+			top.setPadding(px(18), px(8), px(18), 0);
+			top.addView(head, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			box.addView(top, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			FrameLayout area = new FrameLayout(a);
+			area.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+			box.addView(area, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+			// v3.030.02 (Viorel 30.12): no white strip under the buttons: they float, the content passes under them
+			dock = col();
+			dock.setPadding(px(18), px(6), px(18), px(10));
+			if (footer != null) {
+				dock.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				solid(footer);
+			}
+			if (cancel != null) solid(cancel);
+			area.addView(dock, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
+			if (aboutText != null || help != null) about = HelpButton.add((android.app.Activity) a, area, dark, new View.OnClickListener() {
+				public void onClick(View v) {
+					hideKeys(scrim);
+					if (help != null) help.run();
+					else SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
+				}
+			});
+			// the window stays clear of the bars, the camera and the band over the page, and the (?) of the keyboard
+			fit = new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+				public void onGlobalLayout() {
+					fit();
+				}
+			};
+			scrim.getViewTreeObserver().addOnGlobalLayoutListener(fit);
+			return box;
+		}
+
+		private void fit() {
+			if (scrim.getParent() == null || scrim.getHeight() == 0) return;
+			android.view.WindowInsets in = Build.VERSION.SDK_INT >= 23 ? scrim.getRootWindowInsets() : null;
+			int l = 0, t = 0, r = 0, b = 0;
+			boolean keys = false;
+			int[] at = new int[2];
+			scrim.getLocationInWindow(at);
+			View decor = scrim.getRootView();
+			if (in != null) {
+				int il, it, ir, ib;
+				if (Build.VERSION.SDK_INT >= 30) {
+					android.graphics.Insets s = in.getInsets(android.view.WindowInsets.Type.systemBars() | android.view.WindowInsets.Type.displayCutout()),
+							ime = in.getInsets(android.view.WindowInsets.Type.ime());
+					il = s.left;
+					it = s.top;
+					ir = s.right;
+					ib = Math.max(s.bottom, ime.bottom);
+					keys = in.isVisible(android.view.WindowInsets.Type.ime());
+				} else {
+					il = in.getSystemWindowInsetLeft();
+					it = in.getSystemWindowInsetTop();
+					ir = in.getSystemWindowInsetRight();
+					ib = in.getSystemWindowInsetBottom();
+				}
+				l = Math.max(0, il - at[0]);
+				t = Math.max(0, it - at[1]);
+				r = Math.max(0, at[0] + scrim.getWidth() - (decor.getWidth() - ir));
+				b = Math.max(0, at[1] + scrim.getHeight() - (decor.getHeight() - ib));
+			}
+			if (a instanceof Banded) t = Math.max(t, ((Banded) a).bandRoom() - at[1]);
+			if (l != scrim.getPaddingLeft() || t != scrim.getPaddingTop() || r != scrim.getPaddingRight() || b != scrim.getPaddingBottom()) scrim.setPadding(l, t, r, b);
+			if (Build.VERSION.SDK_INT < 30) {
+				int h = scrim.getHeight();
+				tall = Math.max(tall, h);
+				keys = tall - h > px(150);
+			}
+			if (about != null && (about.getVisibility() == View.GONE) != keys) about.setVisibility(keys ? View.GONE : View.VISIBLE);
+			int under = lift();
+			// the field being typed in comes up over the floating buttons
+			final View f = keys && under > 0 ? scroll.findFocus() : null;
+			if (f != null && f != typing) scroll.post(new Runnable() {
+				public void run() {
+					if (!f.isShown()) return;
+					android.graphics.Rect box = new android.graphics.Rect();
+					f.getDrawingRect(box);
+					scroll.offsetDescendantRectToMyCoords(f, box);
+					int over = box.bottom - (scroll.getHeight() - dock.getHeight());
+					if (over > 0) scroll.scrollBy(0, over);
+				}
+			});
+			typing = f;
+		}
+
+		/** v3.030.02: the (?) stands over the floating buttons and the content's end scrolls up over both. Returns the buttons' height. */
+		private int lift() {
+			if (dock == null) return 0;
+			int w = scrim.getWidth() > 0 ? scrim.getWidth() - scrim.getPaddingLeft() - scrim.getPaddingRight() : a.getResources().getDisplayMetrics().widthPixels;
+			dock.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+			int h = dock.getMeasuredHeight() > dock.getPaddingTop() + dock.getPaddingBottom() ? dock.getMeasuredHeight() : 0;
+			if (about != null) {
+				FrameLayout.LayoutParams l = (FrameLayout.LayoutParams) about.getLayoutParams();
+				if (l.bottomMargin != h) {
+					l.bottomMargin = h;
+					about.setLayoutParams(l);
+				}
+			}
+			int end = h + (aboutText != null || help != null ? px(HelpButton.SIZE + 8) : h > 0 ? 0 : px(18));
+			if (body.getPaddingBottom() != end) body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), end);
+			return h;
+		}
+
+		/** A see-through button gets the page's colour behind it, so nothing shows through its words. */
+		private void solid(View v) {
+			if (v instanceof TextView && v.getBackground() != null) {
+				int l = v.getPaddingLeft(), t = v.getPaddingTop(), r = v.getPaddingRight(), b = v.getPaddingBottom();
+				v.setBackground(new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] { round(page, px(25), 0), v.getBackground() }));
+				v.setPadding(l, t, r, b);
+			} else if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) solid(((ViewGroup) v).getChildAt(i));
+		}
+
+		/** Back while a tutorial runs over the window: only the tutorial leaves. */
+		boolean endTour() {
+			if (tour == null || !tour.active()) return false;
+			tour.end();
+			return true;
+		}
+
 		/** The window's width and place for the screen as it is now. */
 		private FrameLayout.LayoutParams place() {
 			android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
 			two = dm.widthPixels >= px(600);
 			// a phone on its side: less empty room, so more of the form shows
 			boolean low = dm.heightPixels < px(520);
+			if (full) {
+				// room at the end, so the last row (Save too) comes up over the floating (?)
+				((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 2 : 8);
+				arrange();
+				lift();
+				return new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
+			}
 			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
 			((LinearLayout.LayoutParams) body.getChildAt(0).getLayoutParams()).bottomMargin = px(low ? 2 : 8);
 			((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 4 : 10);
@@ -587,7 +749,7 @@ final class UiKit {
 		private void arrange() {
 			if (save == null) return;
 			for (View v : new View[] { cancel, save, bottom }) if (v.getParent() != null) ((ViewGroup) v.getParent()).removeView(v);
-			int pad = two || compact ? px(22) : buttonPad; // beside the ✕, each as wide as its text
+			int pad = two || compact || full ? px(22) : buttonPad; // beside the ✕, each as wide as its text
 			cancel.setPadding(pad, cancel.getPaddingTop(), pad, cancel.getPaddingBottom());
 			save.setPadding(pad, save.getPaddingTop(), pad, save.getPaddingBottom());
 			if (two) {
@@ -596,7 +758,9 @@ final class UiKit {
 				head.addView(cancel, head.getChildCount() - 1, l);
 				head.addView(save, head.getChildCount() - 1, new LinearLayout.LayoutParams(l));
 			} else {
-				if (compact) {
+				// v3.030.02: in a whole window too the buttons are only as wide as their words
+				bottom.setOrientation(LinearLayout.HORIZONTAL);
+				if (compact || full) {
 					bottom.setGravity(Gravity.CENTER_VERTICAL | Gravity.END);
 					LinearLayout.LayoutParams cl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
 					cl.rightMargin = px(10);
@@ -606,8 +770,20 @@ final class UiKit {
 					bottom.addView(cancel, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 					bottom.addView(save, weight(10));
 				}
-				bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
+				if (full) stack(bottom);
+				if (dock != null && bottomIn != footer) dock.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0));
+				else bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 			}
+		}
+
+		/** v3.030.02: buttons that do not fit side by side at a very large text stand one under the other, no word broken. */
+		private void stack(LinearLayout row) {
+			row.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			if (row.getMeasuredWidth() <= a.getResources().getDisplayMetrics().widthPixels - px(36)) return;
+			row.setOrientation(LinearLayout.VERTICAL);
+			row.setGravity(Gravity.END);
+			for (int i = 1; i < row.getChildCount(); i++) ((LinearLayout.LayoutParams) row.getChildAt(i).getLayoutParams()).topMargin = px(8);
+			((LinearLayout.LayoutParams) row.getChildAt(0).getLayoutParams()).rightMargin = 0;
 		}
 
 		/** The Save button (after buttons()). */
@@ -615,7 +791,30 @@ final class UiKit {
 			return save;
 		}
 
+		/** v3.030.02: how far the content is scrolled, and back there (a window built again stays where it was). */
+		int scrollY() {
+			return waiting > 0 ? waiting : scroll == null ? 0 : scroll.getScrollY();
+		}
+
+		void stay(final int y) {
+			holder.animate().cancel();
+			holder.setTranslationY(0);
+			holder.setAlpha(1);
+			if (y <= 0) return;
+			waiting = y; // built again before it was drawn, it still knows the place
+			scroll.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+				public boolean onPreDraw() {
+					scroll.getViewTreeObserver().removeOnPreDrawListener(this);
+					scroll.scrollTo(0, y);
+					waiting = 0;
+					return true;
+				}
+			});
+		}
+
 		void close() {
+			if (tour != null) tour.drop();
+			if (fit != null && scrim.getViewTreeObserver().isAlive()) scrim.getViewTreeObserver().removeOnGlobalLayoutListener(fit);
 			hideKeys(scrim);
 			root.removeView(scrim);
 			if (onClose != null) onClose.run();

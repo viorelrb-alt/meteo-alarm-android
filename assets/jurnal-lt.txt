@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.030.01 · 30.12.2026
+Dabartinė versija: v.3.030.02 · 30.12.2026
 » Trumpai, ką atneša ši versija:
 »+ 3.030 @f3 Išsamesnis žurnalas|Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
 »+ 3.020 @f3 Ūkininkas 3.0|Purškimą, sėją ir derlių pažymėkite keliais palietimais.
@@ -8,6 +8,7 @@ Dabartinė versija: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Sklypo reljefas|Matykite, kur gali kauptis vanduo ir koks nuolydis.
 »+ 3.027 @flag Vietovės piktograma|Namus, darbą ar sodybą atpažinsite iš pirmo žvilgsnio.
 »+ 3.029 @info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+»* 3.030.02 Sąsajos patobulinimai
 »* 3.030.01 Pataisymai ir stabilesnis veikimas
 »* 3.029.01 Sąsajos patobulinimai
 »* 3.029 Sąsajos patobulinimai

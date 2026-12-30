@@ -1,4 +1,4 @@
-Current version: v.3.030.01 · 30.12.2026
+Current version: v.3.030.02 · 30.12.2026
 » In short, what this version brings:
 »+ 3.030 @f3 A fuller journal|Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
 »+ 3.020 @f3 Farmer 3.0|Note spraying, sowing and harvest in a few taps.
@@ -8,6 +8,7 @@ Current version: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Parcel relief|See where water can collect and how steep it is.
 »+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
 »+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
+»* 3.030.02 Interface improvements
 »* 3.030.01 Fixes and more stable running
 »* 3.029.01 Interface improvements
 »* 3.029 Interface improvements

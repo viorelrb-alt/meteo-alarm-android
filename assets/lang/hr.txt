@@ -2730,11 +2730,11 @@ Back up your parcels	Spremite svoje parcele
 Data not saved. Tap to export	Podaci nespremljeni. Dodirnite
 Tap to export	Dodirnite za izvoz
 Update available: 	Dostupno ažuriranje: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Sigurnosna kopija: parcela i njihove povijesti, ručna ili automatska (svakih 14 dana, mjesečno, svaka 2 mjeseca), i vraćanje. U istom prozoru Izvoz / Uvoz prenosi i mjesta i postavke.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Sigurnosna kopija: parcela i njihove povijesti, ručna ili automatska (svakih 14 dana, mjesečno, svaka 2 mjeseca), i uvoz. U istom prozoru Izvoz / Uvoz prenosi i mjesta i postavke.
 Active substance (optional) goes into the treatment register of the PDF.	Aktivna tvar (neobavezno) upisuje se u evidenciju tretiranja u PDF-u.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	U povijesti Sezone prikazuju svaku žetvu s kišom, zbrojem temperatura, navodnjavanjem i tretiranjima te uspoređuju dvije.
 Backup copy, Export / Import	Sigurnosna kopija, Izvoz / Uvoz
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stranici Parcele, ⇄ gore. Sigurnosna kopija: Spremi, Izvezi na Google Disk ili Pošalji; automatski svakih 14 dana, mjesečno ili svaka 2 mjeseca koju čuva aplikacija (zadnje 4; gube se ako se aplikacija ukloni). Vraćanje ih prikazuje. Ako su se podaci promijenili i nisu izvezeni, podsjećaju obavijest i okvir na vrhu ⚙︎ (narančast, kasnije crven). Izvoz / Uvoz prenosi i mjesta i postavke.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Na stranici Parcele, ⇄ gore. Sigurnosna kopija: Spremi, Izvezi na Google Disk ili Pošalji; automatski svakih 14 dana, mjesečno ili svaka 2 mjeseca koju čuva aplikacija (zadnje 4; gube se ako se aplikacija ukloni). „Uvezi iz kopije“ ih prikazuje. Ako su se podaci promijenili i nisu izvezeni, podsjećaju obavijest i okvir na vrhu ⚙︎ (narančast, kasnije crven). Izvoz / Uvoz prenosi i mjesta i postavke.
 The automatic backup copy failed ›	Automatska sigurnosna kopija nije uspjela ›
 Spray at any hour of the next 24 h	Prskajte u bilo koji sat iduća 24 h
 Spray with care at any hour of the next 24 h	Oprezno prskajte u bilo koji sat iduća 24 h
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Gubici, kg/ha
 Observed	Opaženo
 How much	Koliko
 Counted	Brojano
+Import from a copy	Uvezi iz kopije
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Pri uvozu birate: „Dodaj“ čuva vaše, „Zamijeni“ čini sve kao u kopiji.
+Export / Import: towns and settings too ›	Izvoz / Uvoz: i mjesta i postavke ›
+Data selection	Odabir podataka
+All parcels ({1})	Sve parcele ({1})
+{1} of {2} parcels	{1} od {2} parcela
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	U prozoru koji se otvori: ☰, Drive, odaberite ili napravite mapu, zatim Spremi.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Parcela odozgo: zeleno je niže, narančasto više. Bijele crte spajaju mjesta iste visine, strelice pokazuju kamo teren pada.
+The legend explains the colours and the signs on the picture.	Legenda objašnjava boje i znakove na slici.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Visinska razlika, nagib i strana prema kojoj teren pada. Sve su to procjene iz reljefa.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Gdje se može skupljati voda. Stoji li ondje, kažete u „Podaci o parceli“.

@@ -38,6 +38,11 @@ final class ParcelCopy {
 		return s;
 	}
 
+	/** v3.030.02 (Viorel 30.12): the name of a file the farmer takes out: "Parcel data - <date of the export>". */
+	static String exportName(long at) {
+		return Tr.t("Parcel data", "Date parcele") + " - " + new java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.US).format(new java.util.Date(at)) + ".json";
+	}
+
 	static String fileName(long at) {
 		return PREFIX + new java.text.SimpleDateFormat("yyyy-MM-dd-HHmm", java.util.Locale.US).format(new java.util.Date(at)) + ".json";
 	}
@@ -232,16 +237,21 @@ final class ParcelCopy {
 		picking = false;
 	}
 
-	private static boolean picking;
+	private static boolean picking, main;
 
 	static boolean open() {
 		return !picking && sheet != null && sheet.open();
 	}
 
 	static void show(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
+		// v3.030.02 (Viorel 30.12): built again (a new frequency, a copy made), the window stays where it was
+		final boolean again = sheet != null && sheet.open() && main;
+		final int keepY = again ? sheet.scrollY() : 0;
 		drop();
+		main = true;
 		SharedPreferences p = Fetcher.prefs(a);
 		sheet = k.new Sheet(root, "transfer", Tr.t("Backup copy", "Copie de rezervă"));
+		sheet.full = true;
 		LinearLayout c = k.col();
 		int parcels = Parcels.real(a).size();
 		long last = Math.max(p.getLong(LAST, 0), p.getLong(SENT, 0));
@@ -261,29 +271,43 @@ final class ParcelCopy {
 		final List<Parcels.Parcel> list = Parcels.real(a);
 		if (list.size() > 1) {
 			int in = chosenCount(list);
-			c.addView(button(k, in == list.size() ? Tr.t("Parcels: all ({1}) ›", "Parcele: toate ({1}) ›").replace("{1}", "" + in)
-					: Tr.t("Parcels: {1} of {2} ›", "Parcele: {1} din {2} ›").replace("{1}", "" + in).replace("{2}", "" + list.size()), false, new Runnable() {
+			// v3.030.02 (Viorel 30.12): "Data selection", set apart, with the number of parcels under it
+			LinearLayout pick = k.col();
+			TextView choose = button(k, Tr.t("Data selection", "Selecție date") + " ›", false, new Runnable() {
 				public void run() {
 					showPick(a, k, root, host);
 				}
-			}), k.lp(-1, -2, 0));
-			((LinearLayout.LayoutParams) c.getChildAt(c.getChildCount() - 1).getLayoutParams()).bottomMargin = k.px(8);
+			});
+			android.graphics.drawable.GradientDrawable ring = new android.graphics.drawable.GradientDrawable();
+			ring.setColor(Glass.alpha(k.accent, 0.16f));
+			ring.setCornerRadius(k.px(24));
+			ring.setStroke(k.px(2), k.accent);
+			choose.setBackground(ring);
+			pick.addView(choose, k.lp(-2, -2, 0));
+			TextView count = k.text(in == list.size() ? Tr.t("All parcels ({1})", "Toate parcelele ({1})").replace("{1}", "" + in)
+					: Tr.t("{1} of {2} parcels", "{1} din {2} parcele").replace("{1}", "" + in).replace("{2}", "" + list.size()), 13, k.dim, false);
+			count.setPadding(k.px(20), 0, 0, 0);
+			pick.addView(count, k.lp(-1, -2, 4));
+			c.addView(pick, k.lp(-1, -2, 0));
+			((LinearLayout.LayoutParams) pick.getLayoutParams()).bottomMargin = k.px(10);
 		}
 		c.addView(button(k, Tr.t("Save a copy", "Salvează o copie"), true, new Runnable() {
 			public void run() {
 				host.save();
 			}
-		}), k.lp(-1, -2, 0));
+		}), k.lp(-2, -2, 0));
 		c.addView(button(k, Tr.t("Export to Google Drive", "Exportă în Google Drive"), false, new Runnable() {
 			public void run() {
 				host.drive();
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-2, -2, 8));
+		c.addView(k.text(Tr.t("In the window that opens: ☰, Drive, choose or make the folder, then Save.",
+				"În fereastra care se deschide: ☰, Drive, alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), k.lp(-1, -2, 4));
 		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
 			public void run() {
 				host.share();
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-2, -2, 8));
 
 		c.addView(k.caps(Tr.t("Automatic copy and reminder", "Copie automată și amintire")));
 		final int freq = freq(a);
@@ -305,13 +329,15 @@ final class ParcelCopy {
 					"Aplicația păstrează singură ultimele 4 copii automate. Se pierd dacă ștergi aplicația: exportă din când în când."), 13, k.dim, false), k.lp(-1, -2, 8));
 		}
 
-		c.addView(k.caps(Tr.t("Restore", "Punere la loc")));
-		c.addView(button(k, Tr.t("Restore from a copy", "Pune la loc dintr-o copie"), false, new Runnable() {
+		c.addView(k.caps(Tr.t("Import", "Import")));
+		c.addView(button(k, Tr.t("Import from a copy", "Importă dintr-o copie"), false, new Runnable() {
 			public void run() {
 				showRestore(a, k, root, host);
 			}
-		}), k.lp(-1, -2, 0));
-		TextView all = k.text(Tr.t("Towns and settings too: Export / Import ›", "Și localități, setări: Export / Import ›"), 15, k.accent, true);
+		}), k.lp(-2, -2, 0));
+		c.addView(k.text(Tr.t("At import you choose: Add keeps what you have, Replace makes it as in the copy.",
+				"La import alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), 13, k.dim, false), k.lp(-1, -2, 8));
+		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);
 		all.setGravity(android.view.Gravity.CENTER);
 		all.setMinHeight(k.px(48));
 		all.setOnClickListener(new View.OnClickListener() {
@@ -322,6 +348,7 @@ final class ParcelCopy {
 		});
 		c.addView(all, k.lp(-1, -2, 6));
 		sheet.show(c);
+		if (again) sheet.stay(keepY);
 	}
 
 	private static int chosenCount(List<Parcels.Parcel> list) {
@@ -336,7 +363,9 @@ final class ParcelCopy {
 		drop();
 		final List<Parcels.Parcel> list = Parcels.real(a);
 		sheet = k.new Sheet(root, "parcel", Tr.t("Which parcels", "Ce parcele"));
+		sheet.full = true;
 		picking = true;
+		main = false;
 		final LinearLayout c = k.col();
 		final List<View> ticks = new ArrayList<View>();
 		final TextView done = k.button("", true);
@@ -373,7 +402,12 @@ final class ParcelCopy {
 			}
 		});
 		state.run();
-		sheet.footer = done;
+		// v3.030.02: as wide as its words, at the right
+		done.setPadding(k.px(22), done.getPaddingTop(), k.px(22), done.getPaddingBottom());
+		LinearLayout foot = k.col();
+		foot.setGravity(android.view.Gravity.RIGHT);
+		foot.addView(done, new LinearLayout.LayoutParams(-2, -2));
+		sheet.footer = foot;
 		sheet.onClose = new Runnable() {
 			public void run() {
 				if (chosenCount(list) == 0) off.clear(); // none chosen is not a copy: all, as before
@@ -427,7 +461,9 @@ final class ParcelCopy {
 	/** The app's own copies (a tap asks Add or Replace), and a file from elsewhere. */
 	static void showRestore(final Activity a, final UiKit k, final FrameLayout root, final Host host) {
 		drop();
-		sheet = k.new Sheet(root, "transfer", Tr.t("Restore from a copy", "Pune la loc dintr-o copie"));
+		main = false;
+		sheet = k.new Sheet(root, "transfer", Tr.t("Import from a copy", "Importă dintr-o copie"));
+		sheet.full = true;
 		LinearLayout c = k.col();
 		List<java.io.File> mine = copies(a);
 		c.addView(k.caps(Tr.t("Automatic copies", "Copii automate")));
@@ -440,7 +476,7 @@ final class ParcelCopy {
 					drop();
 					host.restore(f);
 				}
-			}), k.lp(-1, -2, i == 0 ? 0 : 8));
+			}), k.lp(-2, -2, i == 0 ? 0 : 8));
 		}
 		c.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
 		c.addView(k.text(Tr.t("A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.",
@@ -449,7 +485,7 @@ final class ParcelCopy {
 			public void run() {
 				host.restore(null);
 			}
-		}), k.lp(-1, -2, 8));
+		}), k.lp(-2, -2, 8));
 		TextView back = k.text(Tr.t("‹ Backup copy", "‹ Copie de rezervă"), 15, k.accent, true);
 		back.setGravity(android.view.Gravity.CENTER);
 		back.setMinHeight(k.px(48));
@@ -464,6 +500,8 @@ final class ParcelCopy {
 
 	private static TextView button(UiKit k, String text, boolean filled, final Runnable run) {
 		TextView b = k.button(text, filled);
+		// v3.030.02 (Viorel 30.12): a button is only as wide as its words; two lines at a very large text
+		b.setPadding(k.px(20), k.px(4), k.px(20), k.px(4));
 		b.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				run.run();

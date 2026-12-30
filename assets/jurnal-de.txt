@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.030.01 · 30.12.2026
+Aktuelle Version: v.3.030.02 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
 »+ 3.030 @f3 Volleres Journal|Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 »+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.
@@ -8,6 +8,7 @@ Aktuelle Version: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
 »+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
 »+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.030.02 Verbesserungen der Oberfläche
 »* 3.030.01 Korrekturen und stabilerer Betrieb
 »* 3.029.01 Verbesserungen der Oberfläche
 »* 3.029 Verbesserungen der Oberfläche

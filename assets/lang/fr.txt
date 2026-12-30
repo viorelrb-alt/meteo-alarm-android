@@ -2730,11 +2730,11 @@ Back up your parcels	Sauvegardez vos parcelles
 Data not saved. Tap to export	Données non sauvegardées. Toucher
 Tap to export	Toucher pour exporter
 Update available: 	Mise à jour disponible : 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Copie de sauvegarde : des parcelles et de leur historique, à la main ou automatique (tous les 14 jours, chaque mois, tous les 2 mois), et restauration. Dans la même fenêtre, Exporter / Importer déplace aussi les localités et les réglages.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Copie de sauvegarde : des parcelles et de leur historique, à la main ou automatique (tous les 14 jours, chaque mois, tous les 2 mois), et import. Dans la même fenêtre, Exporter / Importer déplace aussi les localités et les réglages.
 Active substance (optional) goes into the treatment register of the PDF.	La substance active (facultatif) figure dans le registre des traitements du PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Dans l'historique, Saisons montre chaque récolte avec sa pluie, ses degrés-jours, l'irrigation et les traitements, et en compare deux.
 Backup copy, Export / Import	Copie de sauvegarde, Exporter / Importer
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Page Parcelles, ⇄ en haut. Copie de sauvegarde : Enregistrer, Exporter vers Google Drive ou Envoyer ; automatique tous les 14 jours, chaque mois ou tous les 2 mois gardée par l’application (les 4 dernières ; perdues si l’application est désinstallée). Restaurer les affiche. Si les données ont changé sans export, une notification et un encadré en haut de ⚙︎ vous le rappellent (orange, puis rouge). Exporter / Importer déplace aussi les localités et les réglages.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Page Parcelles, ⇄ en haut. Copie de sauvegarde : Enregistrer, Exporter vers Google Drive ou Envoyer ; automatique tous les 14 jours, chaque mois ou tous les 2 mois gardée par l’application (les 4 dernières ; perdues si l’application est désinstallée). « Importer depuis une copie » les affiche. Si les données ont changé sans export, une notification et un encadré en haut de ⚙︎ vous le rappellent (orange, puis rouge). Exporter / Importer déplace aussi les localités et les réglages.
 The automatic backup copy failed ›	La sauvegarde automatique a échoué ›
 Spray at any hour of the next 24 h	Traiter à toute heure des prochaines 24 h
 Spray with care at any hour of the next 24 h	Traiter avec prudence à toute heure des prochaines 24 h
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Pertes, kg/ha
 Observed	Observé
 How much	Quantité
 Counted	Compté
+Import from a copy	Importer depuis une copie
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	À l’import, vous choisissez : « Ajouter » garde vos données, « Remplacer » les rend comme dans la copie.
+Export / Import: towns and settings too ›	Exporter / Importer : aussi les localités et réglages ›
+Data selection	Sélection des données
+All parcels ({1})	Toutes les parcelles ({1})
+{1} of {2} parcels	{1} parcelles sur {2}
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Dans la fenêtre qui s’ouvre : ☰, Drive, choisissez ou créez le dossier, puis Enregistrer.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	La parcelle vue d’en haut : le vert est plus bas, l’orange plus haut. Les lignes blanches relient les points de même hauteur, les flèches montrent où le terrain descend.
+The legend explains the colours and the signs on the picture.	La légende explique les couleurs et les signes de l’image.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Dénivelé, pente et côté vers lequel le terrain descend. Ce sont des estimations tirées du relief.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Où l’eau peut s’accumuler. Si elle y stagne, indiquez-le dans « Données de la parcelle ».

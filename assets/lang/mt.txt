@@ -2730,11 +2730,11 @@ Back up your parcels	Ssejvja l-għelieqi
 Data not saved. Tap to export	Dejta mhux salvata. Tektek
 Tap to export	Tektek biex tesporta
 Update available: 	Aġġornament disponibbli: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u restawr. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u importazzjoni lura. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
 Active substance (optional) goes into the treatment register of the PDF.	Is-sustanza attiva (mhux obbligatorja) tidħol fir-reġistru tat-trattamenti tal-PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Fl-istorja, Staġuni juri kull ħsad bix-xita, gradi-jiem, tisqija u trattamenti, u jqabbel tnejn.
 Backup copy, Export / Import	Kopja ta' riżerva, Esporta / Importa
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Fil-paġna Għelieqi, ⇄ fil-quċċata. Kopja ta' riżerva: Salva, Esporta għal Google Drive jew Ibgħat; awtomatika kull 14-il jum, kull xahar jew kull xahrejn miżmuma mill-app (l-aħħar 4; jintilfu jekk tneħħi l-app). Irrestawra juriehom. Jekk id-dejta nbidlet u ma ġietx esportata, notifika u kaxxa fil-quċċata ta' ⚙︎ ifakkruk (oranġjo, imbagħad aħmar). Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Fil-paġna Għelieqi, ⇄ fil-quċċata. Kopja ta' riżerva: Salva, Esporta għal Google Drive jew Ibgħat; awtomatika kull 14-il jum, kull xahar jew kull xahrejn miżmuma mill-app (l-aħħar 4; jintilfu jekk tneħħi l-app). „Importa minn kopja“ juriehom. Jekk id-dejta nbidlet u ma ġietx esportata, notifika u kaxxa fil-quċċata ta' ⚙︎ ifakkruk (oranġjo, imbagħad aħmar). Esporta / Importa jmexxi wkoll lokalitajiet u settings.
 The automatic backup copy failed ›	Il-kopja awtomatika falliet ›
 Spray at any hour of the next 24 h	Roxx fi kwalunkwe siegħa fl-24 siegħa li ġejjin
 Spray with care at any hour of the next 24 h	Roxx b'attenzjoni fi kwalunkwe siegħa fl-24 siegħa li ġejjin
@@ -3390,3 +3390,14 @@ Losses, kg/ha	Telf, kg/ha
 Observed	Osservat
 How much	Kemm
 Counted	Magħdud
+Import from a copy	Importa minn kopja
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	Meta timporta tagħżel: „Żid“ iżomm li għandek, „Ibdel“ jagħmlu bħal fil-kopja.
+Export / Import: towns and settings too ›	Esporta / Importa: anke lokalitajiet u settings ›
+Data selection	Għażla tad-dejta
+All parcels ({1})	L-għelieqi kollha ({1})
+{1} of {2} parcels	{1} minn {2} għelieqi
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Fit-tieqa li tinfetaħ: ☰, Drive, agħżel jew oħloq il-folder, imbagħad Salva.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	L-għalqa minn fuq: l-aħdar huwa aktar baxx, l-oranġjo aktar għoli. Il-linji bojod jgħaqqdu postijiet tal-istess għoli, il-vleġeġ juru fejn tinżel l-art.
+The legend explains the colours and the signs on the picture.	Il-leġġenda tispjega l-kuluri u s-sinjali fl-istampa.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Differenza fl-għoli, inklinazzjoni u n-naħa lejn fejn tinżel l-art. Kollha stimi mir-riljiev.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Fejn jista’ jinġabar l-ilma. Jekk joqgħod hemm, tgħidu int f’„Dejta tal-għalqa“.

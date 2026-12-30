@@ -2664,11 +2664,11 @@ Back up your parcels	Tarlaları yedekle
 Data not saved. Tap to export	Veri kaydedilmedi. Dokun
 Tap to export	Aktarmak için dokun
 Update available: 	Güncelleme var: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and restoring them. From the same window, Export / Import moves towns and settings too.	⇄ Yedek kopya: tarlalar ve geçmişleri için, elle veya otomatik (14 günde bir, ayda bir, 2 ayda bir), ve geri yükleme. Aynı pencereden Dışa / İçe aktarma yerleri ve ayarları da taşır.
+⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Yedek kopya: tarlalar ve geçmişleri için, elle veya otomatik (14 günde bir, ayda bir, 2 ayda bir), ve geri içe aktarma. Aynı pencereden Dışa / İçe aktarma yerleri ve ayarları da taşır.
 Active substance (optional) goes into the treatment register of the PDF.	Etken madde (isteğe bağlı) PDF'deki ilaçlama kaydına girer.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Geçmişte Sezonlar her hasadı yağmur, sıcaklık toplamı, sulama ve ilaçlamalarla gösterir ve ikisini karşılaştırır.
 Backup copy, Export / Import	Yedek kopya, Dışa / İçe aktarma
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). Restore shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte ⇄. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak uygulamada saklanır (son 4; uygulama kaldırılırsa silinir). Geri yükle bunları gösterir. Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
+On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Tarlalar sayfasında üstte ⇄. Yedek kopya: Kaydet, Google Drive'a aktar veya Gönder; 14 günde bir, ayda bir veya 2 ayda bir otomatik olarak uygulamada saklanır (son 4; uygulama kaldırılırsa silinir). “Kopyadan içe aktar” bunları gösterir. Veriler değiştiyse ve aktarılmadıysa bir bildirim ve ⚙︎ üstünde bir kutu hatırlatır (turuncu, sonra kırmızı). Dışa / İçe aktarma yerleri ve ayarları da taşır.
 The automatic backup copy failed ›	Otomatik yedek başarısız oldu ›
 Spray at any hour of the next 24 h	Önümüzdeki 24 saatte her saat ilaçlanabilir
 Spray with care at any hour of the next 24 h	Önümüzdeki 24 saatte her saat dikkatle ilaçlanabilir
@@ -3324,3 +3324,14 @@ Losses, kg/ha	Kayıp, kg/ha
 Observed	Gözlenen
 How much	Ne kadar
 Counted	Sayım
+Import from a copy	Kopyadan içe aktar
+At import you choose: Add keeps what you have, Replace makes it as in the copy.	İçe aktarırken seçersiniz: “Ekle” sizdekini korur, “Değiştir” her şeyi kopyadaki gibi yapar.
+Export / Import: towns and settings too ›	Dışa / İçe aktarma: yerler ve ayarlar da ›
+Data selection	Veri seçimi
+All parcels ({1})	Tüm tarlalar ({1})
+{1} of {2} parcels	{2} tarladan {1}
+In the window that opens: ☰, Drive, choose or make the folder, then Save.	Açılan pencerede: ☰, Drive, klasörü seçin veya oluşturun, sonra Kaydet.
+The parcel seen from above: green is lower, orange is higher. The white lines join places of the same height, the arrows show where the ground falls.	Tarlanın üstten görünümü: yeşil daha alçak, turuncu daha yüksek. Beyaz çizgiler aynı yükseklikteki yerleri birleştirir, oklar arazinin nereye indiğini gösterir.
+The legend explains the colours and the signs on the picture.	Lejant resimdeki renkleri ve işaretleri açıklar.
+Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Yükseklik farkı, eğim ve arazinin indiği yön. Hepsi kabartmadan yapılan tahminlerdir.
+Where water may gather. Whether it stands there, you say in “Parcel data”.	Suyun birikebileceği yer. Orada durup durmadığını “Tarla verileri”nde siz belirtirsiniz.

@@ -253,8 +253,16 @@ final class StatsPage {
 			FitText t = tv(labels[k], 12.5f, true, k == on ? ink : dim);
 			t.setPadding(px(9), px(5), px(9), px(5));
 			if (k == on) t.setBackground(Glass.pill(Glass.alpha(page, 0.9f), 0, px(11), dp));
+			final LinearLayout all = r;
 			t.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
+					// v3.030.02: the choice shows at once, without building the page again
+					for (int j = 0; j < all.getChildCount(); j++) {
+						TextView o = (TextView) all.getChildAt(j);
+						o.setTextColor(j == i ? ink : dim);
+						o.setBackground(j == i ? Glass.pill(Glass.alpha(page, 0.9f), 0, px(11), dp) : null);
+						o.setPadding(px(9), px(5), px(9), px(5));
+					}
 					pick.at(i);
 				}
 			});
@@ -429,6 +437,8 @@ final class StatsPage {
 				+ (status != null ? status : ""), 11.5f, false, dim);
 		body.addView(src, wide(16));
 		if (wide) columns(body);
+		// v3.030.02 (Viorel 30.12): no white strip under the page; the room for the (?) is at the end of what scrolls
+		body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), body.getPaddingBottom() + px(HelpButton.SIZE + 4));
 
 		final ScrollView sv = new ScrollView(a);
 		sv.setFillViewport(true);
@@ -445,7 +455,6 @@ final class StatsPage {
 			sv.addView(centred(body, maxW));
 			page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		}
-		page.setPadding(0, 0, 0, px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
 		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
 		if (tour != null) tour.again();
@@ -1006,19 +1015,38 @@ final class StatsPage {
 
 	// --- Operational ----------------------------------------------------------------------------
 
+	/** v3.030.02: NU takes OLD's place, with its room around it. */
+	private static void swap(View old, View nu) {
+		ViewGroup g = (ViewGroup) old.getParent();
+		if (g == null) return;
+		int i = g.indexOfChild(old);
+		ViewGroup.LayoutParams lp = old.getLayoutParams();
+		g.removeViewAt(i);
+		g.addView(nu, i, lp);
+	}
+
 	private void operational(LinearLayout body) {
+		final View[] spray = new View[1];
 		body.addView(section(Tr.t("Spray window", "Fereastra de stropit"), seg(new String[] { "24 h", "72 h" }, hours == 24 ? 0 : 1, new Pick() {
 			public void at(int k) {
 				hours = k == 0 ? 24 : 72;
-				host.redraw();
+				// v3.030.02 (Viorel 30.12): only the chart changes, the page stays where it is
+				View nu = sprayCard();
+				swap(spray[0], nu);
+				spray[0] = nu;
 			}
 		})));
+		spray[0] = sprayCard();
+		body.addView(spray[0]);
+		afterSpray(body);
+	}
+
+	private View sprayCard() {
 		LinearLayout c = card();
 		c.setPadding(px(10), px(10), px(10), px(12));
 		if (cur < 0) {
 			c.addView(tv(Tr.t("The hours are missing from the data.", "Orele lipsesc din date."), 14, false, dim));
-			body.addView(c);
-			return;
+			return c;
 		}
 		final int n = Math.min(hours, d.size() - cur);
 		if (sel >= cur + n) sel = -1;
@@ -1143,7 +1171,11 @@ final class StatsPage {
 		FitText hint = tv(Tr.t("Tap an hour for its explanation.", "Atinge o oră pentru explicație."), 12, false, dim);
 		hint.one(0.6f);
 		c.addView(hint, wide(6));
-		body.addView(Tour.mark(c, "spray"));
+		return Tour.mark(c, "spray");
+	}
+
+	/** The rest of the Operational tab, under the spray window. */
+	private void afterSpray(LinearLayout body) {
 
 		body.addView(deltaCard(), wide(12));
 
@@ -1508,17 +1540,24 @@ final class StatsPage {
 		body.addView(Tour.mark(kp, "kpi"), wide(12));
 		body.addView(Tour.mark(reserveCard(), "reserve"), wide(8));
 
+		final LinearLayout c = card();
+		// v2.020 (Viorel): the day's values in a box under the chart, following the moved indicator.
+		final LinearLayout info = col();
+		final View[] chart = new View[1];
 		body.addView(section(Tr.t("History and forecast", "Istoric și prognoză"), seg(new String[] { Tr.t("7 d", "7 z"), Tr.t("14 d", "14 z"), Tr.t("28 d", "28 z") },
 				span == 7 ? 0 : span == 14 ? 1 : 2, new Pick() {
 					public void at(int k) {
 						span = k == 0 ? 7 : k == 1 ? 14 : 28;
-						host.redraw();
+						// v3.030.02 (Viorel 30.12): only the chart and the box under it change
+						if (chartPick >= 0 && chartPick < t - span) chartPick = -1;
+						View nu = rainChart(t, info);
+						swap(chart[0], nu);
+						chart[0] = nu;
+						dayInfo(info, chartPick >= 0 ? chartPick : t, t);
 					}
 				})));
-		LinearLayout c = card();
-		// v2.020 (Viorel): the day's values in a box under the chart, following the moved indicator.
-		LinearLayout info = col();
-		c.addView(rainChart(t, info), new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(190)));
+		chart[0] = rainChart(t, info);
+		c.addView(chart[0], new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(190)));
 		LinearLayout lg = row();
 		lg.setPadding(0, px(6), 0, 0);
 		lg.addView(dot(B, Tr.t("rain mm/day", "ploaie mm/zi")));

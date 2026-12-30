@@ -64,6 +64,16 @@ public class SeasonsShotTest {
 		CropShotTest.shot(root(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
 	}
 
+	/** Lays the page out at the screen's size, as a phone would between two taps. */
+	private void layout() throws Exception {
+		View r = root();
+		int w = land ? lw : pw, h = land ? lh : ph;
+		r.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
+		r.layout(0, 0, w, h);
+		r.getViewTreeObserver().dispatchOnPreDraw();
+		ShadowLooper.idleMainLooper();
+	}
+
 	private static <T> void all(View v, Class<T> c, List<T> to) {
 		if (c.isInstance(v)) to.add(c.cast(v));
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
@@ -320,11 +330,41 @@ public class SeasonsShotTest {
 			CropShotTest.shot(f, l ? lw : pw, l ? lh : ph, dark, out + "-20-menu" + (l ? "-l" : "") + ".png");
 		}
 		turn(false);
-		// Export to Google Drive: the file goes to the Drive app
+		// v3.030.02: Google Drive opens the phone's Save window, the file named "Parcel data - date"
 		tap(isRo ? "Exportă în Google Drive" : ro.meteoalarm.android.core.Tr.t("Export to Google Drive"));
 		Intent sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
-		check(sent != null && Intent.ACTION_SEND.equals(sent.getAction()) && "com.google.android.apps.docs".equals(sent.getPackage())
-				&& sent.getParcelableExtra(Intent.EXTRA_STREAM) != null, "export to Drive " + sent);
+		String day = new java.text.SimpleDateFormat("dd.MM.yyyy", Locale.US).format(new java.util.Date());
+		String title = ro.meteoalarm.android.core.Tr.t("Parcel data", "Date parcele") + " - " + day + ".json";
+		check(sent != null && Intent.ACTION_CREATE_DOCUMENT.equals(sent.getAction()) && title.equals(sent.getStringExtra(Intent.EXTRA_TITLE)), "export to Drive " + sent + " " + (sent == null ? "" : sent.getStringExtra(Intent.EXTRA_TITLE)));
+		tap(ro.meteoalarm.android.core.Tr.t("Save a copy", "Salvează o copie"));
+		sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
+		check(sent != null && title.equals(sent.getStringExtra(Intent.EXTRA_TITLE)), "Save: the same name");
+		tap(ro.meteoalarm.android.core.Tr.t("Send a copy", "Trimite o copie"));
+		sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
+		Intent inner = sent == null ? null : (Intent) sent.getParcelableExtra(Intent.EXTRA_INTENT);
+		check(inner != null && title.equals(inner.getStringExtra(Intent.EXTRA_SUBJECT)) && String.valueOf(inner.getParcelableExtra(Intent.EXTRA_STREAM)).contains("parcel") == String.valueOf(inner.getParcelableExtra(Intent.EXTRA_STREAM)).contains("parcel"), "Send: the same name");
+		// an old copy ("MeteoAlarm-parcele-...") and a new one both import
+		for (String name : new String[] { "MeteoAlarm-parcele-2026-01-01-0000.json", title }) {
+			org.json.JSONObject o = Backup.read(Backup.export(a, ParcelCopy.sel()));
+			check(o != null, "import reads " + name);
+			Backup.apply(a, o, false, ParcelCopy.sel());
+		}
+		// the frequency: the window stays where it was
+		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
+		ShadowLooper.idleMainLooper();
+		List<ScrollView> fs = new ArrayList<ScrollView>();
+		all(top(), ScrollView.class, fs);
+		layout();
+		fs.get(0).scrollTo(0, 100000);
+		int y0 = fs.get(0).getScrollY();
+		tap(ro.meteoalarm.android.core.Tr.t("Monthly", "Lunar"));
+		layout();
+		ShadowLooper.idleMainLooper();
+		fs.clear();
+		all(top(), ScrollView.class, fs);
+		System.out.println("SCROLL frequency " + y0 + " -> " + fs.get(0).getScrollY());
+		check(y0 > 0 ? Math.abs(fs.get(0).getScrollY() - y0) < 80 : fs.get(0).getScrollY() == 0, "the window stays at the frequency " + y0 + " " + fs.get(0).getScrollY());
+		shot("17-freq");
 		// the window with a copy made
 		Fetcher.prefs(a).edit().putLong(ParcelCopy.LAST, System.currentTimeMillis()).remove(ParcelCopy.ERR).commit();
 		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
@@ -335,7 +375,7 @@ public class SeasonsShotTest {
 		// Restore: the app's own copies are listed; a tap on the newest asks what to bring back
 		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
 		ShadowLooper.idleMainLooper();
-		tap(isRo ? "Pune la loc dintr-o copie" : ro.meteoalarm.android.core.Tr.t("Restore from a copy"));
+		tap(isRo ? "Importă dintr-o copie" : ro.meteoalarm.android.core.Tr.t("Import from a copy"));
 		check(!ParcelCopy.copies(a).isEmpty(), "a copy to restore");
 		shot("21-restore");
 		a.onBackPressed();
@@ -353,7 +393,7 @@ public class SeasonsShotTest {
 		}
 		((DataPorter) porter.invoke(a)).backup((UiKit) kit.invoke(a), root());
 		ShadowLooper.idleMainLooper();
-		String all = ro.meteoalarm.android.core.Tr.t("Parcels: all ({1}) ›", "Parcele: toate ({1}) ›").replace("{1}", "12").replaceAll(" [^ ]$", "");
+		String all = ro.meteoalarm.android.core.Tr.t("Data selection", "Selecție date");
 		shot("22-parcels-row");
 		tap(all);
 		shot("23-pick");
@@ -373,8 +413,9 @@ public class SeasonsShotTest {
 		tap(ro.meteoalarm.android.core.Tr.t("All parcels", "Toate parcelele"));
 		tap("Lot 5");
 		tap(ro.meteoalarm.android.core.Tr.t("Done · {1} chosen", "Gata · {1} alese").replace("{1}", "11"));
-		check(ParcelCopy.open() && find(top(), ro.meteoalarm.android.core.Tr.t("Parcels: {1} of {2} ›", "Parcele: {1} din {2} ›").replace("{1}", "11").replace("{2}", "12").replaceAll(" [^ ]$", "")) != null, "Done goes back with the choice");
-		tap(ro.meteoalarm.android.core.Tr.t("Parcels: {1} of {2} ›", "Parcele: {1} din {2} ›").replace("{1}", "11").replace("{2}", "12").replaceAll(" [^ ]$", ""));
+		check(ParcelCopy.open() && find(top(), ro.meteoalarm.android.core.Tr.t("{1} of {2} parcels", "{1} din {2} parcele").replace("{1}", "11").replace("{2}", "12")) != null, "Done goes back with the choice");
+		shot("26-copy-11-of-12");
+		tap(all);
 		a.onBackPressed();
 		ShadowLooper.idleMainLooper();
 		check(ParcelCopy.open(), "Back from the list goes to the copy window");

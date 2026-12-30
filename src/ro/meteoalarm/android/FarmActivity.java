@@ -55,7 +55,7 @@ import ro.meteoalarm.android.core.Tr;
  * alerts on or off, and its statistics for a chosen period of the last 28 days, which can be saved
  * as a PDF in Downloads. Everything stays on this phone.
  */
-public final class FarmActivity extends Activity {
+public final class FarmActivity extends Activity implements UiKit.Banded {
 	private static final int ASK_LOC = 11, ASK_NOTIFY = 12, SAVE_PDF = 13;
 	/** A parcel's data are downloaded again when older than this. */
 	private static final long FRESH_MS = 30 * 60000L;
@@ -228,6 +228,11 @@ public final class FarmActivity extends Activity {
 	/** The keyboard is open: no (?) over it. */
 	private boolean keys;
 
+	/** v3.030.02: the height of the day-and-clock band over the page (0: none). */
+	public int bandRoom() {
+		return topBand != null && topBand.getVisibility() == View.VISIBLE ? zoneH : 0;
+	}
+
 	private void scr(String name) {
 		screen = name;
 		fabSync();
@@ -242,6 +247,10 @@ public final class FarmActivity extends Activity {
 		// v3.023.03: on the Today page upright, above its row of tabs (it covered "History")
 		int over = screen.equals("farm3") && farm3 != null && !windowOnTop() ? farm3.barRoom() : 0;
 		fab.setTranslationY(-root.getPaddingBottom() - over);
+	}
+
+	boolean onFarm3() {
+		return screen.equals("farm3");
 	}
 
 	/** v3.021: the coordinates or the split window is the top thing on the screen. */
@@ -2341,7 +2350,8 @@ public final class FarmActivity extends Activity {
 			listLon = listMap.lon();
 			listZoom = listMap.zoom();
 		}
-		root.removeAllViews();
+		if (wasList) UiKit.clearPage(root); // v3.030.02: the Terrain window stays when the phone turns
+		else root.removeAllViews();
 		overlay = null;
 		newBox = null;
 		final boolean tab = TextSize.tablet(this), land = land();
@@ -2404,7 +2414,7 @@ public final class FarmActivity extends Activity {
 		} else m.fitPins();
 		if (!Double.isNaN(meLa)) m.setMe(meLa, meLo);
 		mapBox.addView(m, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-		root.addView(mapBox, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		root.addView(mapBox, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		listBox = mapBox;
 		if (topBand.getVisibility() == View.VISIBLE) {
 			root.setPadding(0, 0, 0, root.getPaddingBottom());
@@ -3192,7 +3202,7 @@ public final class FarmActivity extends Activity {
 		v.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View x) {
 				Log.i(FarmActivity.this, "FERMIER", "terenul parcelei " + p.name);
-				crops().terrain(p, listBox);
+				crops().terrain(p, root); // v3.030.02: the whole screen, over the map and its buttons
 			}
 		});
 		return v;
