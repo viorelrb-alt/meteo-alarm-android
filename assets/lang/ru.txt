@@ -3367,3 +3367,185 @@ The folder of the copies cannot be reached any more.	Папка с копиям�
 Choose the folder	Выбрать папку
 Choose the folder of your copies, once: Import will show all of them.	Один раз выберите папку с вашими копиями: Импорт покажет их все.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	«Экспорт в Google Диск» сразу открывает приложение Диск. При первом «Сохранить копию» приложение один раз спросит папку; затем «Импорт из копии» покажет все копии в ней, самые новые первыми.
+Repeats your last irrigation with one tap and saves it.	Повторяет твой последний полив одним касанием и сохраняет его.
+The day you watered. It is today unless you change it.	День, когда ты поливал. Это сегодня, если не изменишь.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Сколько ты дал, в мм или м³. 1 мм на гектар — это 10 м³ воды. Для м³ приложению нужна площадь участка.
+How you watered, for example “drip, 6 hours”.	Как ты поливал, например «капельно, 6 часов».
+The day you measured.	День, когда ты измерял.
+What your own rain gauge showed, in mm.	Что показал твой собственный дождемер, в мм.
+The percent read with your own device.	Процент, считанный твоим собственным прибором.
+The low and the high of the day, in °C.	Минимум и максимум дня, в °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Коснись того, что заметил: заморозок, град, гололёд или стоячая вода.
+The estimate for today	Оценка на сегодня
+The rain and the low the app estimated for that day, to compare with what you measured.	Дождь и минимум, которые приложение оценило на этот день, чтобы сравнить с твоими измерениями.
+When you sprayed. It is now unless you change it.	Когда ты опрыскивал. Это сейчас, если не изменишь.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Название на бутылке или мешке. Использованные ранее средства показаны под «Использовано:», и ты выбираешь их касанием.
+It is on the label. It helps keep the record of treatments.	Оно есть на этикетке. Помогает вести журнал обработок.
+Fungicide, insecticide, herbicide or foliar.	Фунгицид, инсектицид, гербицид или листовая подкормка.
+Write the amount and pick the unit: l/ha or kg/ha.	Напиши количество и выбери единицу: л/га или кг/га.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Дни, которые должны пройти между опрыскиванием и уборкой, от 0 до 365. Приложение запоминает и предупреждает тебя.
+The weather	Погода
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Говорит, было ли подходящее время для опрыскивания: ветер и шёл ли дождь в течение 12 часов.
+The day of the note.	День заметки.
+What you write	Что ты пишешь
+Anything you saw or did that fits no other form.	Всё, что ты увидел или сделал и что не подходит под другую форму.
+Estimated phase	Оценочная фаза
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Приложение оценивает фазу по дням с момента посева. Здесь ты видишь, что оно думает.
+Another phase?	Другая фаза?
+If you see something else in the field, pick the phase you saw.	Если ты видишь в поле что-то другое, выбери увиденную фазу.
+The day you saw it.	День, когда ты это увидел.
+The day you harvested.	День, когда ты убирал урожай.
+Yield (optional)	Урожайность (необязательно)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	В т/га или общая, как напишешь. Она входит в сравнение сезонов.
+Moisture and losses	Влажность и потери
+The grain moisture in % and the losses in kg/ha. Both optional.	Влажность зерна в % и потери в кг/га. И то и другое необязательно.
+For example “crop lodged at the edge”.	Например «посев полёг по краю».
+The day you lost the crop.	День, когда ты потерял культуру.
+The reason	Причина
+Pick it from the list. It is required.	Выбери её из списка. Она обязательна.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	«Всё» или «Часть». Для части пишешь процент (1–100) и площадь.
+A few words about what happened.	Несколько слов о том, что произошло.
+Change the day of the record.	Измени день записи.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Кладёт запись в «Удалённые» в истории, откуда касание возвращает её.
+Opens the list of the parcel's seasons and lets you compare two of them.	Открывает список сезонов участка и позволяет сравнить два из них.
+The records	Записи
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Все работы на участке, новые первыми. Касание записи меняет её дату или значения либо удаляет её.
+Nothing yet	Пока ничего
+Irrigations, treatments and notes appear here after you write them.	Поливы, обработки и заметки появляются здесь после того, как ты их запишешь.
+Deleted	Удалённые
+What you deleted is kept here for a while. A tap brings a record back.	Удалённое хранится здесь некоторое время. Касание возвращает запись.
+Pick two seasons	Выбери два сезона
+Tap two seasons to tick them, then press Compare.	Коснись двух сезонов, чтобы отметить их, затем нажми «Сравнить».
+One box, one season	Одна карточка — один сезон
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Культура и сорт, урожайность, посев и уборка с числом дней, обработки, полив, дождь и градусы роста (GDD).
+It turns on when exactly two seasons are ticked.	Включается, когда отмечено ровно два сезона.
+The second harvest	Вторая уборка
+The comparison appears after the second harvest.	Сравнение появляется после второй уборки.
+The two seasons	Два сезона
+The two seasons face to face, each with its period and its number of days.	Два сезона лицом к лицу, у каждого свой период и число дней.
+The change between the seasons. Green is more, red is less.	Изменение между сезонами. Зелёный — больше, красный — меньше.
+One bar for each season. The longest bar is the rainier season.	По одной полосе на сезон. Самая длинная полоса — более дождливый сезон.
+How warm the season was for the plant. Same kind of bars.	Насколько тёплым был сезон для растения. Такие же полосы.
+The water you gave. If it is the same in both seasons, one line says so.	Вода, которую ты дал. Если она одинакова в обоих сезонах, об этом говорит одна строка.
+How many treatments in each season. The same count shows in one line.	Сколько обработок в каждом сезоне. Одинаковое число показано в одной строке.
+The length of each season, from sowing to harvest.	Длительность каждого сезона, от посева до уборки.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Сводка, ближайшие 72 часа и дни, в Загрузках. PDF содержит и журнал обработок.
+The same data as a table you can open in Excel.	Те же данные в виде таблицы, которую можно открыть в Excel.
+All the data of the parcel in one archive, as tables for Excel.	Все данные участка в одном архиве, в виде таблиц для Excel.
+The parcel	Участок
+Pick the parcel you are writing about.	Выбери участок, о котором пишешь.
+What you note	Что ты отмечаешь
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Семь видов: опрыскивание, посев, уборка, полив, измерение, наблюдение, заметка. Касание открывает нужную форму.
+The product	Средство
+Pick one of the products you used before. The first one is written in the full form.	Выбери одно из средств, которые использовал раньше. Первое пишется в полной форме.
+The dose	Доза
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Она нужна для сохранения: напиши количество и единицу. «Как в прошлый раз» заполняет её. Опрыскивание сейчас, на всём участке.
+Another product	Другое средство
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Открывает полную форму: средство, действующее вещество, вид, дата и срок ожидания до уборки.
+The crop	Культура
+What you sow. The area and the day (today) are already filled in.	Что ты сеешь. Площадь и день (сегодня) уже заполнены.
+Add details	Добавить подробности
+Density and rows, and the fertiliser, only if you want to write them.	Густота и ряды, а также удобрение — только если хочешь их записать.
+Density and row	Густота и ряд
+The density and the distance between rows, in cm.	Густота и расстояние между рядами, в см.
+What you put and how many kg per hectare.	Что ты внёс и сколько кг на гектар.
+Opens the full form if it is another crop or another day.	Открывает полную форму, если это другая культура или другой день.
+What you saw	Что ты увидел
+Weeds, diseases, pests or plants per m².	Сорняки, болезни, вредители или растения на м².
+Which one and how much	Какой и сколько
+The name, if you know it, and a level: little, some or much.	Название, если знаешь, и уровень: мало, немного или много.
+Counting plants	Подсчёт растений
+When you counted, and the number of plants per m² (required).	Когда ты считал, и число растений на м² (обязательно).
+A few words, if you want.	Несколько слов, если хочешь.
+The last copy	Последняя копия
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Сколько у тебя участков и когда сделана последняя копия. «Копии ещё нет» значит, что ты ни одной не делал.
+All the parcels or only some of them.	Все участки или только некоторые.
+A copy on this phone. The next time the window opens where you saved it.	Копия на этом телефоне. В следующий раз окно откроется там, где ты сохранил.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Открывает приложение Google Drive: выбери или создай папку, затем коснись «Сохранить».
+Sends the copy to someone, by the apps of your phone.	Отправляет копию кому-то через приложения твоего телефона.
+Automatic copy	Автоматическая копия
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Выкл., каждые 14 дней, раз в месяц или раз в 2 месяца. Приложение хранит последние 4 внутри себя; они теряются, если удалить приложение. Пробных участков в них нет.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Возвращает копию. Выбираешь ты: «Добавить» сохраняет то, что есть, «Заменить» делает как в копии.
+Towns and settings	Населённые пункты и настройки
+The other export: your towns, favourites and settings too.	Другой экспорт: ещё и твои населённые пункты, избранное и настройки.
+Choose the parcels	Выбери участки
+Tick what goes into the copy.	Отметь, что войдёт в копию.
+Your choice shows on the “Data selection” button.	Твой выбор виден на кнопке «Выбор данных».
+The ones the app made by itself.	Те, что приложение сделало само.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Те, что ты сохранил в выбранную папку, с датой. Коснись одной, чтобы импортировать.
+“Choose a file” opens where you saved the last copy.	«Выбрать файл» открывается там, где ты сохранил последнюю копию.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Уклон и низкие места по рельефу местности; работает без интернета. Открывает окно «Рельеф».
+The type, the texture and the depth: you write them (the soil map is not in the app).	Тип, текстура и глубина: ты пишешь их сам (карты почв в приложении нет).
+Whether water stands on the parcel and whether you irrigate.	Стоит ли вода на участке и поливаешь ли ты.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Гумус, фосфор и калий, только то, что говорит твой анализ. Ничего не обязательно.
+t/ha for the crop on the parcel. It helps estimate the harvest.	т/га для культуры на участке. Помогает оценить урожай.
+Crops of past years	Культуры прошлых лет
+The year, the crop and the yield; “Add a year” puts one more.	Год, культура и урожайность; «Добавить год» добавляет ещё один.
+What it shows	Что показывает
+The area of the lower place and the note that water may stand there, estimated from the relief.	Площадь низкого места и пометку, что там может стоять вода, оценённую по рельефу.
+Stands here / does not	Стоит здесь / нет
+You say it. It is saved in the parcel data.	Говоришь ты. Это сохраняется в данных участка.
+The trial day	Пробный день
+The day the example parcels “live” in. Tap to change it.	День, в котором «живут» примерные участки. Коснись, чтобы изменить.
+Ready-made days	Готовые дни
+Autumn sowing, spring or harvest: the next such day.	Осенний посев, весна или уборка: ближайший такой день.
+What is written	Что записывается
+Only what Fermier 3.0 does with the examples.	Только то, что Fermier 3.0 делает с примерами.
+Saves the log on the phone, to send and read.	Сохраняет журнал на телефоне, чтобы отправить и прочитать.
+Empties the trial log.	Очищает пробный журнал.
+Towns and parcels	Населённые пункты и участки
+Your towns and favourites, the lists of towns and the parcels with their copies.	Твои населённые пункты и избранное, списки населённых пунктов и участки с их копиями.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Уведомления, режим обновления, виджеты и другое, что приложение делает само.
+Temperature unit, the clock, the language, the theme and the icons.	Единица температуры, часы, язык, тема и значки.
+Shows while the examples are on: the example parcels and the trial day.	Показывается, пока включены примеры: примерные участки и пробный день.
+Hidden mode	Скрытый режим
+Settings for tests, kept apart.	Настройки для тестов, отдельно.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Режим фермера, разрешения, журнал, обновление, как поделиться приложением, Справка и О приложении.
+Reads the lists on GitHub at once and tells you what changed.	Сразу читает списки на GitHub и говорит, что изменилось.
+Downloads a country's list before a trip, so you have it without internet.	Скачивает список страны перед поездкой, чтобы он был без интернета.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Страны, списки которых на телефоне, с размером. Корзина удаляет список; твои населённые пункты остаются.
+Automatic download	Автоматическая загрузка
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Переключатель останавливает загрузку списков при въезде в другую страну. Список удаляется после 60 дней без использования.
+Size and errors	Размер и ошибки
+What the app did in the last 30 days, with its size. Errors stay longer.	Что приложение делало последние 30 дней, с его размером. Ошибки хранятся дольше.
+The log	Журнал
+The lines, newest first. A long tap copies a line.	Строки, новые первыми. Долгое касание копирует строку.
+Send and Save	Отправить и сохранить
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Отправь журнал кому-то или сохрани на телефоне. «Сохранить» открывается там, где ты сохранял в прошлый раз.
+The share	Доля
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Часть участка, которую занимает этот кусок. Пусто: считается по линиям.
+The north-south position of the point.	Положение точки с севера на юг.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Положение с востока на запад. Точка ставится на край участка, ближе всего к этим координатам.
+The number of parts	Число частей
+From 2 up to the maximum shown.	От 2 до показанного максимума.
+The crop of the part	Культура части
+Tap the crop. “None” (for the next crop) leaves the part free.	Коснись культуры. «Нет» (для следующей культуры) оставляет часть свободной.
+Update the list	Обновить список
+The round arrow downloads the list again. Under it you see when it was last updated.	Круглая стрелка заново скачивает список. Под ней видно, когда он обновлялся в последний раз.
+The earthquakes	Землетрясения
+The recent earthquakes: Romania first, then Europe and Turkey.	Недавние землетрясения: сначала Румыния, затем Европа и Турция.
+What it changes	Что меняет
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Обновление из приложения требует разрешения устанавливать приложения. Play Protect предупреждает об этом.
+Turn it on	Включить
+Turns the mode on. Cancel leaves the update in the browser.	Включает режим. «Отмена» оставляет обновление в браузере.
+The sources	Источники
+The data, maps, icons, font and methods the app uses, with their licences.	Данные, карты, значки, шрифт и методы, которые использует приложение, с их лицензиями.
+The deleted parcels	Удалённые участки
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Они остаются здесь 15 дней, с датой удаления. Потом исчезают навсегда.
+The irrigation goes into the history and into the water balance.	Полив попадает в историю и в водный баланс.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Нужно хотя бы одно значение. Твои заменяют оценку этого дня в статистике.
+The treatment goes into the history and into the record of treatments.	Обработка попадает в историю и в журнал обработок.
+Without text there is nothing to save.	Без текста нечего сохранять.
+The phase you saw shows with a blue dot; the next estimates start from it.	Увиденная фаза показана синей точкой; следующие оценки начинаются с неё.
+The crop goes into the parcel's history and the field rests until the next crop.	Культура попадает в историю участка, а поле отдыхает до следующей культуры.
+The loss goes into the parcel's history.	Потеря попадает в историю участка.
+The record keeps its values and takes the new date.	Запись сохраняет свои значения и получает новую дату.
+You see “Sprayed: noted in the journal” and can undo it at once.	Ты видишь «Опрыскано: записано в журнал» и можешь сразу отменить.
+The sowing goes into the journal.	Посев попадает в журнал.
+The observation goes into the journal.	Наблюдение попадает в журнал.
+Nothing is required: it saves what you wrote.	Ничего не обязательно: сохраняется то, что ты написал.
+The examples start as if it were that day.	Примеры стартуют так, как будто это тот день.
+The share is kept and the page is drawn again.	Доля сохраняется, и страница перерисовывается.
+The point moves and the lines are drawn again.	Точка перемещается, и линии перерисовываются.
+The parcel is split in that many equal parts, which you can move.	Участок делится на столько равных частей, которые можно двигать.

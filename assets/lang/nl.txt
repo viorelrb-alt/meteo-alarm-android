@@ -3433,3 +3433,185 @@ The folder of the copies cannot be reached any more.	De map met de kopieën is n
 Choose the folder	Kies de map
 Choose the folder of your copies, once: Import will show all of them.	Kies één keer de map met uw kopieën: Importeren toont ze allemaal.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Exporteren naar Google Drive” opent meteen de Drive-app. Bij uw eerste „Een kopie opslaan” vraagt de app eenmalig om de map; daarna toont „Importeren uit een kopie” alle kopieën erin, de nieuwste eerst.
+Repeats your last irrigation with one tap and saves it.	Herhaalt je laatste beregening met één tik en slaat die op.
+The day you watered. It is today unless you change it.	De dag waarop je water gaf. Het is vandaag, tenzij je het wijzigt.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Hoeveel je gaf, in mm of m³. 1 mm op een hectare is 10 m³ water. Voor m³ heeft de app de oppervlakte van het perceel nodig.
+How you watered, for example “drip, 6 hours”.	Hoe je water gaf, bijvoorbeeld „druppelen, 6 uur”.
+The day you measured.	De dag waarop je mat.
+What your own rain gauge showed, in mm.	Wat je eigen regenmeter aangaf, in mm.
+The percent read with your own device.	Het percentage afgelezen met je eigen apparaat.
+The low and the high of the day, in °C.	Het minimum en het maximum van de dag, in °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Tik op wat je opviel: vorst, hagel, ijzel of staand water.
+The estimate for today	De schatting voor vandaag
+The rain and the low the app estimated for that day, to compare with what you measured.	De regen en het minimum die de app voor die dag schatte, om te vergelijken met wat je mat.
+When you sprayed. It is now unless you change it.	Wanneer je spoot. Het is nu, tenzij je het wijzigt.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	De naam op de fles of de zak. Eerder gebruikte middelen staan onder „Gebruikt:” en je kiest ze met een tik.
+It is on the label. It helps keep the record of treatments.	Het staat op het etiket. Het helpt bij het bijhouden van het behandelregister.
+Fungicide, insecticide, herbicide or foliar.	Fungicide, insecticide, herbicide of bladmeststof.
+Write the amount and pick the unit: l/ha or kg/ha.	Schrijf de hoeveelheid en kies de eenheid: l/ha of kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	De dagen die tussen spuiten en oogst moeten verstrijken, van 0 tot 365. De app onthoudt het en waarschuwt je.
+The weather	Het weer
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Zegt of het een goed moment was om te spuiten: de wind en of het binnen 12 uur regende.
+The day of the note.	De dag van de notitie.
+What you write	Wat je schrijft
+Anything you saw or did that fits no other form.	Alles wat je zag of deed en wat in geen enkel ander formulier past.
+Estimated phase	Geschatte fase
+The app estimates the phase from the days since sowing. Here you see what it thinks.	De app schat de fase aan de hand van de dagen sinds het zaaien. Hier zie je wat ze denkt.
+Another phase?	Een andere fase?
+If you see something else in the field, pick the phase you saw.	Als je iets anders op het veld ziet, kies dan de fase die je zag.
+The day you saw it.	De dag waarop je het zag.
+The day you harvested.	De dag waarop je oogstte.
+Yield (optional)	Opbrengst (optioneel)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	In t/ha of het totaal, zoals je het schrijft. Het gaat mee in de vergelijking van seizoenen.
+Moisture and losses	Vocht en verliezen
+The grain moisture in % and the losses in kg/ha. Both optional.	Het vochtgehalte van de korrel in % en de verliezen in kg/ha. Beide optioneel.
+For example “crop lodged at the edge”.	Bijvoorbeeld „gewas gelegerd aan de rand”.
+The day you lost the crop.	De dag waarop je het gewas verloor.
+The reason	De reden
+Pick it from the list. It is required.	Kies hem uit de lijst. Hij is verplicht.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	„Alles” of „Deel”. Bij een deel schrijf je het percentage (1–100) en de oppervlakte.
+A few words about what happened.	Een paar woorden over wat er gebeurde.
+Change the day of the record.	Wijzig de dag van het item.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Zet het item onder „Verwijderd” in de geschiedenis, waar een tik het terugbrengt.
+Opens the list of the parcel's seasons and lets you compare two of them.	Opent de lijst met seizoenen van het perceel en laat je er twee vergelijken.
+The records	De items
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Al het werk op het perceel, nieuwste eerst. Een tik op een item wijzigt de datum of waarden, of verwijdert het.
+Nothing yet	Nog niets
+Irrigations, treatments and notes appear here after you write them.	Beregeningen, behandelingen en notities verschijnen hier nadat je ze hebt geschreven.
+Deleted	Verwijderd
+What you deleted is kept here for a while. A tap brings a record back.	Wat je verwijderde wordt hier een tijdje bewaard. Een tik brengt een item terug.
+Pick two seasons	Kies twee seizoenen
+Tap two seasons to tick them, then press Compare.	Tik op twee seizoenen om ze aan te vinken en druk dan op Vergelijk.
+One box, one season	Eén vak, één seizoen
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Het gewas en het ras, de opbrengst, zaaien en oogst met het aantal dagen, de behandelingen, de beregening, de regen en de groeigraden (GDD).
+It turns on when exactly two seasons are ticked.	Het gaat aan als precies twee seizoenen zijn aangevinkt.
+The second harvest	De tweede oogst
+The comparison appears after the second harvest.	De vergelijking verschijnt na de tweede oogst.
+The two seasons	De twee seizoenen
+The two seasons face to face, each with its period and its number of days.	De twee seizoenen tegenover elkaar, elk met zijn periode en zijn aantal dagen.
+The change between the seasons. Green is more, red is less.	De verandering tussen de seizoenen. Groen is meer, rood is minder.
+One bar for each season. The longest bar is the rainier season.	Eén balk per seizoen. De langste balk is het regenachtigere seizoen.
+How warm the season was for the plant. Same kind of bars.	Hoe warm het seizoen was voor de plant. Dezelfde soort balken.
+The water you gave. If it is the same in both seasons, one line says so.	Het water dat je gaf. Als het in beide seizoenen gelijk is, zegt één regel dat.
+How many treatments in each season. The same count shows in one line.	Hoeveel behandelingen in elk seizoen. Hetzelfde aantal staat op één regel.
+The length of each season, from sowing to harvest.	De lengte van elk seizoen, van zaaien tot oogst.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	De samenvatting, de komende 72 uur en de dagen, in Downloads. De pdf bevat ook het behandelregister.
+The same data as a table you can open in Excel.	Dezelfde gegevens als tabel die je in Excel kunt openen.
+All the data of the parcel in one archive, as tables for Excel.	Alle gegevens van het perceel in één archief, als tabellen voor Excel.
+The parcel	Het perceel
+Pick the parcel you are writing about.	Kies het perceel waarover je schrijft.
+What you note	Wat je noteert
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Zeven soorten: gespoten, gezaaid, geoogst, beregening, meting, waarneming, notitie. Een tik opent het juiste formulier.
+The product	Het middel
+Pick one of the products you used before. The first one is written in the full form.	Kies een van de middelen die je eerder gebruikte. Het eerste schrijf je in het volledige formulier.
+The dose	De dosis
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Ze is nodig om op te slaan: schrijf de hoeveelheid en de eenheid. „Zoals de vorige keer” vult ze in. Er wordt nu gespoten, op het hele perceel.
+Another product	Een ander middel
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Opent het volledige formulier: middel, werkzame stof, soort, datum en veiligheidstermijn voor de oogst.
+The crop	Het gewas
+What you sow. The area and the day (today) are already filled in.	Wat je zaait. De oppervlakte en de dag (vandaag) zijn al ingevuld.
+Add details	Details toevoegen
+Density and rows, and the fertiliser, only if you want to write them.	Dichtheid en rijen, en de meststof, alleen als je ze wilt schrijven.
+Density and row	Dichtheid en rij
+The density and the distance between rows, in cm.	De dichtheid en de rijafstand, in cm.
+What you put and how many kg per hectare.	Wat je toediende en hoeveel kg per hectare.
+Opens the full form if it is another crop or another day.	Opent het volledige formulier als het een ander gewas of een andere dag is.
+What you saw	Wat je zag
+Weeds, diseases, pests or plants per m².	Onkruid, ziekten, plagen of planten per m².
+Which one and how much	Welke en hoeveel
+The name, if you know it, and a level: little, some or much.	De naam, als je die weet, en een niveau: weinig, wat of veel.
+Counting plants	Planten tellen
+When you counted, and the number of plants per m² (required).	Wanneer je telde, en het aantal planten per m² (verplicht).
+A few words, if you want.	Een paar woorden, als je wilt.
+The last copy	De laatste kopie
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Hoeveel percelen je hebt en wanneer de laatste kopie is gemaakt. „Nog geen kopie” betekent dat je er geen maakte.
+All the parcels or only some of them.	Alle percelen of slechts enkele.
+A copy on this phone. The next time the window opens where you saved it.	Een kopie op deze telefoon. De volgende keer opent het venster waar je opsloeg.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Opent de Google Drive-app: kies of maak de map en tik dan op Opslaan.
+Sends the copy to someone, by the apps of your phone.	Stuurt de kopie naar iemand, via de apps van je telefoon.
+Automatic copy	Automatische kopie
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Uit, elke 14 dagen, maandelijks of elke 2 maanden. De app bewaart de laatste 4 in zichzelf; ze gaan verloren als je de app verwijdert. De proefpercelen zitten er niet in.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Haalt een kopie terug. Jij kiest: Toevoegen behoudt wat je hebt, Vervangen maakt het zoals in de kopie.
+Towns and settings	Plaatsen en instellingen
+The other export: your towns, favourites and settings too.	De andere export: ook je plaatsen, favorieten en instellingen.
+Choose the parcels	Kies de percelen
+Tick what goes into the copy.	Vink aan wat in de kopie komt.
+Your choice shows on the “Data selection” button.	Je keuze staat op de knop „Gegevensselectie”.
+The ones the app made by itself.	Die de app zelf maakte.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Die je opsloeg, in de gekozen map, met de datum. Tik op een kopie om die te importeren.
+“Choose a file” opens where you saved the last copy.	„Kies een bestand” opent waar je de laatste kopie opsloeg.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	De helling en de lagere plekken, uit het reliëf van het gebied; werkt zonder internet. Opent het venster Terrein.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Het type, de textuur en de diepte: je schrijft ze zelf (de bodemkaart zit niet in de app).
+Whether water stands on the parcel and whether you irrigate.	Of er water op het perceel staat en of je beregent.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Humus, fosfor en kalium, alleen wat je analyse zegt. Niets is verplicht.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha voor het gewas op het perceel. Het helpt de oogst te schatten.
+Crops of past years	Gewassen van vorige jaren
+The year, the crop and the yield; “Add a year” puts one more.	Het jaar, het gewas en de opbrengst; „Jaar toevoegen” zet er nog een bij.
+What it shows	Wat het toont
+The area of the lower place and the note that water may stand there, estimated from the relief.	De oppervlakte van de lagere plek en de opmerking dat er water kan blijven staan, geschat uit het reliëf.
+Stands here / does not	Staat hier / niet
+You say it. It is saved in the parcel data.	Jij zegt het. Het wordt opgeslagen in de perceelgegevens.
+The trial day	De proefdag
+The day the example parcels “live” in. Tap to change it.	De dag waarin de voorbeeldpercelen „leven”. Tik om hem te wijzigen.
+Ready-made days	Kant-en-klare dagen
+Autumn sowing, spring or harvest: the next such day.	Herfstzaai, voorjaar of oogst: de eerstvolgende zulke dag.
+What is written	Wat er wordt geschreven
+Only what Fermier 3.0 does with the examples.	Alleen wat Fermier 3.0 met de voorbeelden doet.
+Saves the log on the phone, to send and read.	Slaat het logboek op de telefoon op, om te versturen en te lezen.
+Empties the trial log.	Maakt het proeflogboek leeg.
+Towns and parcels	Plaatsen en percelen
+Your towns and favourites, the lists of towns and the parcels with their copies.	Je plaatsen en favorieten, de lijsten van plaatsen en de percelen met hun kopieën.
+Notifications, the update mode, the widgets and the other things the app does by itself.	De meldingen, de updatemodus, de widgets en de andere dingen die de app zelf doet.
+Temperature unit, the clock, the language, the theme and the icons.	De temperatuureenheid, de klok, de taal, het thema en de pictogrammen.
+Shows while the examples are on: the example parcels and the trial day.	Verschijnt zolang de voorbeelden aan staan: de voorbeeldpercelen en de proefdag.
+Hidden mode	Verborgen modus
+Settings for tests, kept apart.	Instellingen voor tests, apart gehouden.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Boerenmodus, rechten, het logboek, de update, de app delen, de Help en Info.
+Reads the lists on GitHub at once and tells you what changed.	Leest de lijsten op GitHub meteen en vertelt je wat er veranderd is.
+Downloads a country's list before a trip, so you have it without internet.	Downloadt de lijst van een land vóór een reis, zodat je hem zonder internet hebt.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	De landen waarvan de lijsten op de telefoon staan, met de grootte. De prullenbak verwijdert een lijst; je eigen plaatsen blijven.
+Automatic download	Automatisch downloaden
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	De schakelaar stopt het downloaden van lijsten bij aankomst in een ander land. Een lijst wordt na 60 dagen zonder gebruik verwijderd.
+Size and errors	Grootte en fouten
+What the app did in the last 30 days, with its size. Errors stay longer.	Wat de app de afgelopen 30 dagen deed, met zijn grootte. Fouten blijven langer.
+The log	Het logboek
+The lines, newest first. A long tap copies a line.	De regels, nieuwste eerst. Lang tikken kopieert een regel.
+Send and Save	Verzenden en opslaan
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Stuur het logboek naar iemand of sla het op de telefoon op. Opslaan opent waar je de vorige keer opsloeg.
+The share	Het aandeel
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Het deel van het perceel dat dit stuk inneemt. Leeg: het wordt uit de lijnen berekend.
+The north-south position of the point.	De noord-zuidpositie van het punt.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	De oost-westpositie. Het punt komt op de rand van het perceel, het dichtst bij deze coördinaten.
+The number of parts	Het aantal delen
+From 2 up to the maximum shown.	Van 2 tot het getoonde maximum.
+The crop of the part	Het gewas van het deel
+Tap the crop. “None” (for the next crop) leaves the part free.	Tik op het gewas. „Geen” (voor het volgende gewas) laat het deel vrij.
+Update the list	De lijst bijwerken
+The round arrow downloads the list again. Under it you see when it was last updated.	De ronde pijl downloadt de lijst opnieuw. Eronder zie je wanneer hij voor het laatst is bijgewerkt.
+The earthquakes	De aardbevingen
+The recent earthquakes: Romania first, then Europe and Turkey.	De recente aardbevingen: eerst Roemenië, dan Europa en Turkije.
+What it changes	Wat het wijzigt
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Bijwerken vanuit de app heeft toestemming nodig om apps te installeren. Play Protect waarschuwt daarvoor.
+Turn it on	Zet het aan
+Turns the mode on. Cancel leaves the update in the browser.	Zet de modus aan. Annuleren laat de update in de browser.
+The sources	De bronnen
+The data, maps, icons, font and methods the app uses, with their licences.	De gegevens, kaarten, pictogrammen, het lettertype en de methoden die de app gebruikt, met hun licenties.
+The deleted parcels	De verwijderde percelen
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Ze blijven hier 15 dagen, met de datum waarop ze zijn verwijderd. Daarna zijn ze voorgoed weg.
+The irrigation goes into the history and into the water balance.	De beregening komt in de geschiedenis en in de waterbalans.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Minstens één waarde is nodig. De jouwe vervangen de schatting van die dag in de statistieken.
+The treatment goes into the history and into the record of treatments.	De behandeling komt in de geschiedenis en in het behandelregister.
+Without text there is nothing to save.	Zonder tekst valt er niets op te slaan.
+The phase you saw shows with a blue dot; the next estimates start from it.	De fase die je zag verschijnt met een blauwe stip; de volgende schattingen beginnen daar.
+The crop goes into the parcel's history and the field rests until the next crop.	Het gewas komt in de geschiedenis van het perceel en het veld rust tot het volgende gewas.
+The loss goes into the parcel's history.	Het verlies komt in de geschiedenis van het perceel.
+The record keeps its values and takes the new date.	Het item behoudt zijn waarden en krijgt de nieuwe datum.
+You see “Sprayed: noted in the journal” and can undo it at once.	Je ziet „Gespoten: genoteerd in het dagboek” en kunt het meteen ongedaan maken.
+The sowing goes into the journal.	Het zaaien komt in het dagboek.
+The observation goes into the journal.	De waarneming komt in het dagboek.
+Nothing is required: it saves what you wrote.	Niets is verplicht: het slaat op wat je schreef.
+The examples start as if it were that day.	De voorbeelden beginnen alsof het die dag is.
+The share is kept and the page is drawn again.	Het aandeel blijft bewaard en de pagina wordt opnieuw getekend.
+The point moves and the lines are drawn again.	Het punt verschuift en de lijnen worden opnieuw getekend.
+The parcel is split in that many equal parts, which you can move.	Het perceel wordt in zoveel gelijke delen verdeeld, die je kunt verplaatsen.

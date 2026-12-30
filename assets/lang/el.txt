@@ -3433,3 +3433,185 @@ The folder of the copies cannot be reached any more.	Ο φάκελος των α
 Choose the folder	Επιλογή φακέλου
 Choose the folder of your copies, once: Import will show all of them.	Επιλέξτε μία φορά τον φάκελο των αντιγράφων σας: η Εισαγωγή θα τα δείξει όλα.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	Η «Εξαγωγή στο Google Drive» ανοίγει απευθείας την εφαρμογή Drive. Στην πρώτη «Αποθήκευση αντιγράφου» η εφαρμογή ρωτά μία φορά για τον φάκελο· μετά η «Εισαγωγή από αντίγραφο» εμφανίζει όλα τα αντίγραφα που περιέχει, τα νεότερα πρώτα.
+Repeats your last irrigation with one tap and saves it.	Επαναλαμβάνει την τελευταία σου άρδευση με ένα άγγιγμα και την αποθηκεύει.
+The day you watered. It is today unless you change it.	Η μέρα που πότισες. Είναι σήμερα αν δεν την αλλάξεις.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Πόσο έδωσες, σε mm ή m³. 1 mm ανά εκτάριο είναι 10 m³ νερού. Για m³ η εφαρμογή χρειάζεται την έκταση του αγροτεμαχίου.
+How you watered, for example “drip, 6 hours”.	Πώς πότισες, για παράδειγμα «στάγδην, 6 ώρες».
+The day you measured.	Η μέρα που μέτρησες.
+What your own rain gauge showed, in mm.	Τι έδειξε το δικό σου βροχόμετρο, σε mm.
+The percent read with your own device.	Το ποσοστό που διάβασες με τη δική σου συσκευή.
+The low and the high of the day, in °C.	Η ελάχιστη και η μέγιστη της ημέρας, σε °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Άγγιξε ό,τι πρόσεξες: παγετός, χαλάζι, πάγος ή στάσιμο νερό.
+The estimate for today	Η εκτίμηση για σήμερα
+The rain and the low the app estimated for that day, to compare with what you measured.	Η βροχή και η ελάχιστη που εκτίμησε η εφαρμογή για εκείνη τη μέρα, για σύγκριση με όσα μέτρησες.
+When you sprayed. It is now unless you change it.	Πότε ψέκασες. Είναι τώρα αν δεν το αλλάξεις.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Το όνομα στο μπουκάλι ή στο σακί. Τα προϊόντα που χρησιμοποίησες πριν εμφανίζονται κάτω από το «Χρησιμοποιήθηκαν:» και τα διαλέγεις με ένα άγγιγμα.
+It is on the label. It helps keep the record of treatments.	Είναι στην ετικέτα. Βοηθά να τηρείται το μητρώο εφαρμογών.
+Fungicide, insecticide, herbicide or foliar.	Μυκητοκτόνο, εντομοκτόνο, ζιζανιοκτόνο ή διαφυλλικό.
+Write the amount and pick the unit: l/ha or kg/ha.	Γράψε την ποσότητα και διάλεξε τη μονάδα: l/ha ή kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Οι μέρες που πρέπει να περάσουν ανάμεσα στον ψεκασμό και τη συγκομιδή, από 0 έως 365. Η εφαρμογή το θυμάται και σε προειδοποιεί.
+The weather	Ο καιρός
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Λέει αν ήταν καλή ώρα για ψεκασμό: ο άνεμος και αν έβρεξε μέσα σε 12 ώρες.
+The day of the note.	Η μέρα της σημείωσης.
+What you write	Τι γράφεις
+Anything you saw or did that fits no other form.	Ό,τι είδες ή έκανες και δεν ταιριάζει σε άλλη φόρμα.
+Estimated phase	Εκτιμώμενο στάδιο
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Η εφαρμογή εκτιμά το στάδιο από τις μέρες από τη σπορά. Εδώ βλέπεις τι νομίζει.
+Another phase?	Άλλο στάδιο;
+If you see something else in the field, pick the phase you saw.	Αν δεις κάτι άλλο στο χωράφι, διάλεξε το στάδιο που είδες.
+The day you saw it.	Η μέρα που το είδες.
+The day you harvested.	Η μέρα που συγκόμισες.
+Yield (optional)	Απόδοση (προαιρετικά)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	Σε t/ha ή συνολικά, όπως το γράφεις. Μπαίνει στη σύγκριση των περιόδων.
+Moisture and losses	Υγρασία και απώλειες
+The grain moisture in % and the losses in kg/ha. Both optional.	Η υγρασία του σπόρου σε % και οι απώλειες σε kg/ha. Και τα δύο προαιρετικά.
+For example “crop lodged at the edge”.	Για παράδειγμα «η καλλιέργεια ξάπλωσε στην άκρη».
+The day you lost the crop.	Η μέρα που έχασες την καλλιέργεια.
+The reason	Ο λόγος
+Pick it from the list. It is required.	Διάλεξέ τον από τη λίστα. Είναι υποχρεωτικός.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	«Όλη» ή «Μέρος». Για μέρος γράφεις το ποσοστό (1–100) και την έκταση.
+A few words about what happened.	Λίγα λόγια για το τι έγινε.
+Change the day of the record.	Άλλαξε την ημέρα της εγγραφής.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Βάζει την εγγραφή στα «Διαγραμμένα» του ιστορικού, από όπου ένα άγγιγμα την επαναφέρει.
+Opens the list of the parcel's seasons and lets you compare two of them.	Ανοίγει τη λίστα των περιόδων του αγροτεμαχίου και σου επιτρέπει να συγκρίνεις δύο από αυτές.
+The records	Οι εγγραφές
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Όλη η δουλειά στο αγροτεμάχιο, οι πιο νέες πρώτες. Ένα άγγιγμα σε εγγραφή αλλάζει την ημερομηνία ή τις τιμές της ή τη διαγράφει.
+Nothing yet	Τίποτα ακόμη
+Irrigations, treatments and notes appear here after you write them.	Οι αρδεύσεις, οι εφαρμογές και οι σημειώσεις εμφανίζονται εδώ αφού τις γράψεις.
+Deleted	Διαγραμμένα
+What you deleted is kept here for a while. A tap brings a record back.	Ό,τι διέγραψες φυλάσσεται εδώ για λίγο. Ένα άγγιγμα επαναφέρει μια εγγραφή.
+Pick two seasons	Διάλεξε δύο περιόδους
+Tap two seasons to tick them, then press Compare.	Άγγιξε δύο περιόδους για να τις επιλέξεις και μετά πάτα Σύγκριση.
+One box, one season	Ένα κουτί, μία περίοδος
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Η καλλιέργεια και η ποικιλία, η απόδοση, η σπορά και η συγκομιδή με τον αριθμό ημερών, οι εφαρμογές, η άρδευση, η βροχή και οι βαθμοί ανάπτυξης (GDD).
+It turns on when exactly two seasons are ticked.	Ενεργοποιείται όταν είναι επιλεγμένες ακριβώς δύο περίοδοι.
+The second harvest	Η δεύτερη συγκομιδή
+The comparison appears after the second harvest.	Η σύγκριση εμφανίζεται μετά τη δεύτερη συγκομιδή.
+The two seasons	Οι δύο περίοδοι
+The two seasons face to face, each with its period and its number of days.	Οι δύο περίοδοι αντικριστά, η καθεμία με την περίοδο και τον αριθμό ημερών της.
+The change between the seasons. Green is more, red is less.	Η αλλαγή ανάμεσα στις περιόδους. Πράσινο είναι περισσότερο, κόκκινο λιγότερο.
+One bar for each season. The longest bar is the rainier season.	Μία μπάρα για κάθε περίοδο. Η πιο μακριά μπάρα είναι η πιο βροχερή περίοδος.
+How warm the season was for the plant. Same kind of bars.	Πόσο ζεστή ήταν η περίοδος για το φυτό. Το ίδιο είδος μπαρών.
+The water you gave. If it is the same in both seasons, one line says so.	Το νερό που έδωσες. Αν είναι το ίδιο και στις δύο περιόδους, μια γραμμή το λέει.
+How many treatments in each season. The same count shows in one line.	Πόσες εφαρμογές σε κάθε περίοδο. Ο ίδιος αριθμός εμφανίζεται σε μία γραμμή.
+The length of each season, from sowing to harvest.	Η διάρκεια κάθε περιόδου, από τη σπορά ως τη συγκομιδή.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Η σύνοψη, οι επόμενες 72 ώρες και οι μέρες, στις Λήψεις. Το PDF έχει και το μητρώο εφαρμογών.
+The same data as a table you can open in Excel.	Τα ίδια δεδομένα ως πίνακας που ανοίγεις στο Excel.
+All the data of the parcel in one archive, as tables for Excel.	Όλα τα δεδομένα του αγροτεμαχίου σε ένα αρχείο, ως πίνακες για Excel.
+The parcel	Το αγροτεμάχιο
+Pick the parcel you are writing about.	Διάλεξε το αγροτεμάχιο για το οποίο γράφεις.
+What you note	Τι σημειώνεις
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Επτά είδη: ψεκασμός, σπορά, συγκομιδή, άρδευση, μέτρηση, παρατήρηση, σημείωση. Ένα άγγιγμα ανοίγει τη σωστή φόρμα.
+The product	Το προϊόν
+Pick one of the products you used before. The first one is written in the full form.	Διάλεξε ένα από τα προϊόντα που χρησιμοποίησες πριν. Το πρώτο γράφεται στην πλήρη φόρμα.
+The dose	Η δόση
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Χρειάζεται για να αποθηκεύσεις: γράψε την ποσότητα και τη μονάδα. Το «Όπως την προηγούμενη φορά» τη συμπληρώνει. Ψεκάζεται τώρα, σε όλο το αγροτεμάχιο.
+Another product	Άλλο προϊόν
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Ανοίγει την πλήρη φόρμα: προϊόν, δραστική ουσία, είδος, ημερομηνία και διάστημα αναμονής πριν τη συγκομιδή.
+The crop	Η καλλιέργεια
+What you sow. The area and the day (today) are already filled in.	Τι σπέρνεις. Η έκταση και η μέρα (σήμερα) είναι ήδη συμπληρωμένες.
+Add details	Πρόσθεσε λεπτομέρειες
+Density and rows, and the fertiliser, only if you want to write them.	Πυκνότητα και γραμμές, και το λίπασμα, μόνο αν θέλεις να τα γράψεις.
+Density and row	Πυκνότητα και γραμμή
+The density and the distance between rows, in cm.	Η πυκνότητα και η απόσταση μεταξύ γραμμών, σε cm.
+What you put and how many kg per hectare.	Τι έβαλες και πόσα kg ανά εκτάριο.
+Opens the full form if it is another crop or another day.	Ανοίγει την πλήρη φόρμα αν είναι άλλη καλλιέργεια ή άλλη μέρα.
+What you saw	Τι είδες
+Weeds, diseases, pests or plants per m².	Ζιζάνια, ασθένειες, εχθροί ή φυτά ανά m².
+Which one and how much	Ποιο και πόσο
+The name, if you know it, and a level: little, some or much.	Το όνομα, αν το ξέρεις, και ένα επίπεδο: λίγο, κάποιο ή πολύ.
+Counting plants	Μέτρηση φυτών
+When you counted, and the number of plants per m² (required).	Πότε μέτρησες και ο αριθμός φυτών ανά m² (υποχρεωτικό).
+A few words, if you want.	Λίγα λόγια, αν θέλεις.
+The last copy	Το τελευταίο αντίγραφο
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Πόσα αγροτεμάχια έχεις και πότε έγινε το τελευταίο αντίγραφο. «Κανένα αντίγραφο ακόμη» σημαίνει ότι δεν έκανες κανένα.
+All the parcels or only some of them.	Όλα τα αγροτεμάχια ή μόνο μερικά.
+A copy on this phone. The next time the window opens where you saved it.	Ένα αντίγραφο σε αυτό το τηλέφωνο. Την επόμενη φορά το παράθυρο ανοίγει εκεί που αποθήκευσες.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Ανοίγει την εφαρμογή Google Drive: διάλεξε ή φτιάξε τον φάκελο και μετά άγγιξε Αποθήκευση.
+Sends the copy to someone, by the apps of your phone.	Στέλνει το αντίγραφο σε κάποιον, μέσω των εφαρμογών του τηλεφώνου σου.
+Automatic copy	Αυτόματο αντίγραφο
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Ανενεργό, κάθε 14 μέρες, μηνιαίο ή κάθε 2 μήνες. Η εφαρμογή κρατά τα τελευταία 4 μέσα της· χάνονται αν αφαιρέσεις την εφαρμογή. Τα δοκιμαστικά αγροτεμάχια δεν είναι μέσα.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Επαναφέρει ένα αντίγραφο. Διαλέγεις εσύ: Προσθήκη κρατά ό,τι έχεις, Αντικατάσταση το κάνει όπως στο αντίγραφο.
+Towns and settings	Τοποθεσίες και ρυθμίσεις
+The other export: your towns, favourites and settings too.	Η άλλη εξαγωγή: και οι τοποθεσίες, τα αγαπημένα και οι ρυθμίσεις σου.
+Choose the parcels	Διάλεξε τα αγροτεμάχια
+Tick what goes into the copy.	Τσέκαρε τι μπαίνει στο αντίγραφο.
+Your choice shows on the “Data selection” button.	Η επιλογή σου φαίνεται στο κουμπί «Επιλογή δεδομένων».
+The ones the app made by itself.	Αυτά που έφτιαξε η εφαρμογή μόνη της.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Αυτά που αποθήκευσες, στον φάκελο που διάλεξες, με την ημερομηνία. Άγγιξε ένα για να το εισαγάγεις.
+“Choose a file” opens where you saved the last copy.	Το «Διάλεξε αρχείο» ανοίγει εκεί που αποθήκευσες το τελευταίο αντίγραφο.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Η κλίση και τα χαμηλότερα σημεία, από το ανάγλυφο της περιοχής· δουλεύει χωρίς διαδίκτυο. Ανοίγει το παράθυρο Έδαφος.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Ο τύπος, η υφή και το βάθος: τα γράφεις εσύ (ο χάρτης εδαφών δεν είναι στην εφαρμογή).
+Whether water stands on the parcel and whether you irrigate.	Αν στάζει νερό στο αγροτεμάχιο και αν αρδεύεις.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Χούμος, φώσφορος και κάλιο, μόνο ό,τι λέει η ανάλυσή σου. Τίποτα δεν είναι υποχρεωτικό.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha για την καλλιέργεια του αγροτεμαχίου. Βοηθά να εκτιμηθεί η συγκομιδή.
+Crops of past years	Καλλιέργειες προηγούμενων ετών
+The year, the crop and the yield; “Add a year” puts one more.	Το έτος, η καλλιέργεια και η απόδοση· το «Προσθήκη έτους» βάζει ένα ακόμη.
+What it shows	Τι δείχνει
+The area of the lower place and the note that water may stand there, estimated from the relief.	Την έκταση του χαμηλού σημείου και τη σημείωση ότι μπορεί να λιμνάζει νερό, εκτιμημένη από το ανάγλυφο.
+Stands here / does not	Λιμνάζει εδώ / όχι
+You say it. It is saved in the parcel data.	Το λες εσύ. Αποθηκεύεται στα δεδομένα του αγροτεμαχίου.
+The trial day	Η δοκιμαστική μέρα
+The day the example parcels “live” in. Tap to change it.	Η μέρα στην οποία «ζουν» τα παραδειγματικά αγροτεμάχια. Άγγιξε για να την αλλάξεις.
+Ready-made days	Έτοιμες μέρες
+Autumn sowing, spring or harvest: the next such day.	Φθινοπωρινή σπορά, άνοιξη ή συγκομιδή: η επόμενη τέτοια μέρα.
+What is written	Τι γράφεται
+Only what Fermier 3.0 does with the examples.	Μόνο ό,τι κάνει το Fermier 3.0 με τα παραδείγματα.
+Saves the log on the phone, to send and read.	Αποθηκεύει το αρχείο καταγραφής στο τηλέφωνο, για αποστολή και ανάγνωση.
+Empties the trial log.	Αδειάζει το δοκιμαστικό αρχείο καταγραφής.
+Towns and parcels	Τοποθεσίες και αγροτεμάχια
+Your towns and favourites, the lists of towns and the parcels with their copies.	Οι τοποθεσίες και τα αγαπημένα σου, οι λίστες τοποθεσιών και τα αγροτεμάχια με τα αντίγραφά τους.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Οι ειδοποιήσεις, ο τρόπος ενημέρωσης, τα γραφικά στοιχεία και τα άλλα που κάνει η εφαρμογή μόνη της.
+Temperature unit, the clock, the language, the theme and the icons.	Η μονάδα θερμοκρασίας, το ρολόι, η γλώσσα, το θέμα και τα εικονίδια.
+Shows while the examples are on: the example parcels and the trial day.	Εμφανίζεται όσο τα παραδείγματα είναι ενεργά: τα παραδειγματικά αγροτεμάχια και η δοκιμαστική μέρα.
+Hidden mode	Κρυφή λειτουργία
+Settings for tests, kept apart.	Ρυθμίσεις για δοκιμές, χωριστά.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Λειτουργία αγρότη, δικαιώματα, το αρχείο καταγραφής, η ενημέρωση, η κοινοποίηση της εφαρμογής, η Βοήθεια και οι Πληροφορίες.
+Reads the lists on GitHub at once and tells you what changed.	Διαβάζει αμέσως τις λίστες στο GitHub και σου λέει τι άλλαξε.
+Downloads a country's list before a trip, so you have it without internet.	Κατεβάζει τη λίστα μιας χώρας πριν από ένα ταξίδι, ώστε να την έχεις χωρίς διαδίκτυο.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Οι χώρες των οποίων οι λίστες είναι στο τηλέφωνο, με το μέγεθος. Ο κάδος διαγράφει μια λίστα· οι δικές σου τοποθεσίες μένουν.
+Automatic download	Αυτόματη λήψη
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Ο διακόπτης σταματά τη λήψη λιστών όταν φτάνεις σε άλλη χώρα. Μια λίστα διαγράφεται μετά από 60 μέρες χωρίς χρήση.
+Size and errors	Μέγεθος και σφάλματα
+What the app did in the last 30 days, with its size. Errors stay longer.	Τι έκανε η εφαρμογή τις τελευταίες 30 μέρες, με το μέγεθός της. Τα σφάλματα μένουν περισσότερο.
+The log	Το αρχείο καταγραφής
+The lines, newest first. A long tap copies a line.	Οι γραμμές, οι πιο νέες πρώτες. Παρατεταμένο άγγιγμα αντιγράφει μια γραμμή.
+Send and Save	Αποστολή και αποθήκευση
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Στείλε το αρχείο σε κάποιον ή αποθήκευσέ το στο τηλέφωνο. Η Αποθήκευση ανοίγει εκεί που αποθήκευσες την προηγούμενη φορά.
+The share	Το μερίδιο
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Το τμήμα του αγροτεμαχίου που παίρνει αυτό το κομμάτι. Κενό: υπολογίζεται από τις γραμμές.
+The north-south position of the point.	Η θέση βορρά–νότου του σημείου.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Η θέση ανατολής–δύσης. Το σημείο μπαίνει στην άκρη του αγροτεμαχίου, πιο κοντά σε αυτές τις συντεταγμένες.
+The number of parts	Ο αριθμός των τμημάτων
+From 2 up to the maximum shown.	Από 2 μέχρι το μέγιστο που φαίνεται.
+The crop of the part	Η καλλιέργεια του τμήματος
+Tap the crop. “None” (for the next crop) leaves the part free.	Άγγιξε την καλλιέργεια. Το «Καμία» (για την επόμενη καλλιέργεια) αφήνει το τμήμα ελεύθερο.
+Update the list	Ενημέρωση της λίστας
+The round arrow downloads the list again. Under it you see when it was last updated.	Το στρογγυλό βέλος κατεβάζει ξανά τη λίστα. Από κάτω βλέπεις πότε ενημερώθηκε τελευταία φορά.
+The earthquakes	Οι σεισμοί
+The recent earthquakes: Romania first, then Europe and Turkey.	Οι πρόσφατοι σεισμοί: πρώτα η Ρουμανία, μετά η Ευρώπη και η Τουρκία.
+What it changes	Τι αλλάζει
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Η ενημέρωση από την εφαρμογή χρειάζεται την άδεια να εγκαθιστά εφαρμογές. Το Play Protect το επισημαίνει.
+Turn it on	Ενεργοποίησέ το
+Turns the mode on. Cancel leaves the update in the browser.	Ενεργοποιεί τη λειτουργία. Το Άκυρο αφήνει την ενημέρωση στο πρόγραμμα περιήγησης.
+The sources	Οι πηγές
+The data, maps, icons, font and methods the app uses, with their licences.	Τα δεδομένα, οι χάρτες, τα εικονίδια, η γραμματοσειρά και οι μέθοδοι που χρησιμοποιεί η εφαρμογή, με τις άδειές τους.
+The deleted parcels	Τα διαγραμμένα αγροτεμάχια
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Μένουν εδώ 15 μέρες, με την ημερομηνία διαγραφής. Μετά χάνονται οριστικά.
+The irrigation goes into the history and into the water balance.	Η άρδευση μπαίνει στο ιστορικό και στο υδατικό ισοζύγιο.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Χρειάζεται τουλάχιστον μία τιμή. Οι δικές σου αντικαθιστούν την εκτίμηση εκείνης της μέρας στα στατιστικά.
+The treatment goes into the history and into the record of treatments.	Η εφαρμογή μπαίνει στο ιστορικό και στο μητρώο εφαρμογών.
+Without text there is nothing to save.	Χωρίς κείμενο δεν υπάρχει τίποτα να αποθηκευτεί.
+The phase you saw shows with a blue dot; the next estimates start from it.	Το στάδιο που είδες εμφανίζεται με μπλε τελεία· οι επόμενες εκτιμήσεις ξεκινούν από αυτό.
+The crop goes into the parcel's history and the field rests until the next crop.	Η καλλιέργεια μπαίνει στο ιστορικό του αγροτεμαχίου και το χωράφι αναπαύεται μέχρι την επόμενη καλλιέργεια.
+The loss goes into the parcel's history.	Η απώλεια μπαίνει στο ιστορικό του αγροτεμαχίου.
+The record keeps its values and takes the new date.	Η εγγραφή κρατά τις τιμές της και παίρνει τη νέα ημερομηνία.
+You see “Sprayed: noted in the journal” and can undo it at once.	Βλέπεις «Ψεκάστηκε: σημειώθηκε στο ημερολόγιο» και μπορείς να το ακυρώσεις αμέσως.
+The sowing goes into the journal.	Η σπορά μπαίνει στο ημερολόγιο.
+The observation goes into the journal.	Η παρατήρηση μπαίνει στο ημερολόγιο.
+Nothing is required: it saves what you wrote.	Τίποτα δεν είναι υποχρεωτικό: αποθηκεύει ό,τι έγραψες.
+The examples start as if it were that day.	Τα παραδείγματα ξεκινούν σαν να ήταν εκείνη η μέρα.
+The share is kept and the page is drawn again.	Το μερίδιο διατηρείται και η σελίδα ξαναζωγραφίζεται.
+The point moves and the lines are drawn again.	Το σημείο μετακινείται και οι γραμμές ξαναζωγραφίζονται.
+The parcel is split in that many equal parts, which you can move.	Το αγροτεμάχιο χωρίζεται σε τόσα ίσα τμήματα, που μπορείς να μετακινήσεις.
