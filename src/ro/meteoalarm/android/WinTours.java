@@ -100,6 +100,7 @@ final class WinTours {
 	static List<Tour.Step> editRecord() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Date", "Data"), Tr.t("Change the day of the record.", "Schimbi ziua înregistrării."), "date");
+		add(l, Tr.t("Delete", "Șterge"), Tr.t("Puts the record in “Deleted” in the history, where a tap brings it back.", "Pune înregistrarea la „Șterse” din istoric, de unde o readuci cu o atingere."), "del");
 		save(l, "The record keeps its values and takes the new date.", "Înregistrarea își păstrează valorile și primește data nouă.");
 		return l;
 	}
@@ -161,7 +162,7 @@ final class WinTours {
 
 	static List<Tour.Step> sow() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
-		add(l, Tr.t("The crop", "Cultura"), Tr.t("What you sow, the area and the day (today) are already filled in.", "Ce semeni, suprafața și ziua (azi) sunt deja puse."), "sw_crop");
+		add(l, Tr.t("The crop", "Cultura"), Tr.t("What you sow. The area and the day (today) are already filled in.", "Ce semeni. Suprafața și ziua (azi) sunt deja puse."), "sw_crop");
 		add(l, Tr.t("Add details", "Detalii în plus"), Tr.t("Density and rows, and the fertiliser, only if you want to write them.", "Densitatea și rândurile, și îngrășământul, doar dacă vrei să le scrii."), "sw_more");
 		add(l, Tr.t("Density and row", "Densitate și rând"), Tr.t("The density and the distance between rows, in cm.", "Densitatea și distanța între rânduri, în cm."), "sw_density");
 		add(l, Tr.t("Fertiliser", "Îngrășământ"), Tr.t("What you put and how many kg per hectare.", "Ce ai pus și câte kg pe hectar."), "sw_fert");
@@ -186,7 +187,7 @@ final class WinTours {
 		add(l, Tr.t("The last copy", "Ultima copie"), Tr.t("How many parcels you have and when the last copy was made. “No copy yet” means you made none.", "Câte parcele ai și când s-a făcut ultima copie. „Nicio copie încă” înseamnă că n-ai făcut niciuna."), "bk_last");
 		add(l, Tr.t("Data selection", "Selecție date"), Tr.t("All the parcels or only some of them.", "Toate parcelele sau doar unele dintre ele."), "bk_what");
 		add(l, Tr.t("Save a copy", "Salvează o copie"), Tr.t("A copy on this phone. The next time the window opens where you saved it.", "O copie pe telefon. Data viitoare fereastra se deschide unde ai salvat-o."), "bk_save");
-		add(l, Tr.t("Google Drive", "Google Drive"), Tr.t("Opens the Google Drive app: choose or make the folder, then Save.", "Deschide aplicația Google Drive: alegi sau faci folderul, apoi Salvezi."), "bk_drive");
+		add(l, Tr.t("Google Drive", "Google Drive"), Tr.t("Opens the Google Drive app: choose or make the folder, then tap Save.", "Deschide aplicația Google Drive: alegi sau faci folderul, apoi atingi Salvează."), "bk_drive");
 		add(l, Tr.t("Send a copy", "Trimite o copie"), Tr.t("Sends the copy to someone, by the apps of your phone.", "Trimite copia cuiva, prin aplicațiile telefonului."), "bk_send");
 		add(l, Tr.t("Automatic copy", "Copie automată"), Tr.t("Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.",
 				"Oprită, la 14 zile, lunar sau la 2 luni. Aplicația păstrează ultimele 4 în ea; se pierd dacă ștergi aplicația. Parcelele de probă nu intră."), "bk_auto");
@@ -252,7 +253,7 @@ final class WinTours {
 		add(l, Tr.t("Preferences & display", "Preferințe și afișaj"), Tr.t("Temperature unit, the clock, the language, the theme and the icons.", "Unitatea de temperatură, ceasul, limba, tema și iconurile."), "st_prefs");
 		add(l, "Fermier 3.0", Tr.t("Shows while the examples are on: the example parcels and the trial day.", "Apare cât timp exemplele sunt pornite: parcelele de exemplu și ziua de probă."), "st_f3");
 		add(l, Tr.t("Hidden mode", "Mod ascuns"), Tr.t("Settings for tests, kept apart.", "Setări pentru teste, ținute deoparte."), "st_hidden");
-		add(l, Tr.t("System & support", "Sistem și suport"), Tr.t("Farmer mode, the Help, the Tutorial and the sources of the app.", "Modul fermier, Ajutorul, Tutorialul și sursele aplicației."), "st_system");
+		add(l, Tr.t("System & support", "Sistem și suport"), Tr.t("Farmer mode, permissions, the log, the update, sharing the app, the Help and About.", "Modul fermier, permisiunile, jurnalul, actualizarea, partajarea aplicației, Ajutorul și Despre."), "st_system");
 		return l;
 	}
 

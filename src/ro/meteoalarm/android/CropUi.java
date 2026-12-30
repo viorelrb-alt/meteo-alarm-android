@@ -1416,6 +1416,7 @@ final class CropUi {
 		final String[] date = { e.date };
 		c.addView(Tour.mark(dateBox(date, Tr.t("Date", "Data")), "date"), k.lp(-1, -2, 10));
 		deleteButton(c, p, e);
+		Tour.mark(c.getChildAt(c.getChildCount() - 1), "del");
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				e.date = date[0];
