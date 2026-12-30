@@ -178,7 +178,7 @@ public class TourShotTest {
 		List<HelpButton> hb = new ArrayList<HelpButton>();
 		all(top(), HelpButton.class, hb);
 		check(!hb.isEmpty(), name + ": the window has no (?)");
-		hb.get(0).performClick();
+		hb.get(name.equals("bin") ? hb.size() - 1 : 0).performClick();
 		ShadowLooper.idleMainLooper();
 		layout();
 		int n = 0;
@@ -270,7 +270,7 @@ public class TourShotTest {
 		ShadowLooper.idleMainLooper();
 		if (land) turn(true);
 		String only = System.getProperty("only", "");
-		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe", "backup", "which", "import", "pdata", "trialday", "triallog" };
+		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe", "backup", "which", "import", "pdata", "trialday", "triallog", "bin", "editrec" };
 		for (String nm : names) {
 			if (only.length() > 0 && !only.contains(nm)) continue;
 			Parcels.Parcel q = Parcels.get(a, 7);
@@ -324,6 +324,25 @@ public class TourShotTest {
 				ShadowLooper.idleMainLooper();
 				walk(nm);
 				ctlReopen();
+				continue;
+			}
+			if (nm.equals("bin")) {
+				Parcels.trash(a, 8);
+				System.out.println("DBG bin size " + Parcels.bin(a).size() + " root children " + root().getChildCount());
+				Method sb = FarmActivity.class.getDeclaredMethod("showBin");
+				sb.setAccessible(true);
+				sb.invoke(a);
+				ShadowLooper.idleMainLooper();
+				walk(nm);
+				ctlReopen();
+				continue;
+			}
+			if (nm.equals("editrec")) {
+				Method dm = CropUi.class.getDeclaredMethod("dateOnly", Parcels.Parcel.class, Crops.Ev.class);
+				dm.setAccessible(true);
+				dm.invoke(u, q, CropStore.events(a, 7).get(0));
+				ShadowLooper.idleMainLooper();
+				walk(nm);
 				continue;
 			}
 			if (nm.equals("triallog")) {
