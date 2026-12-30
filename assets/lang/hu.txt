@@ -3419,3 +3419,17 @@ Nothing to import in this file	Ebben a fájlban nincs mit importálni
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Amíg az ujjad lent van, a kártya annyi helyen halad át, amennyit akarsz; az ujj felemelésekor mentődik, a „Vissza” pedig a helyére teszi.
 Save opens where you saved last time.	A Mentés ott nyílik meg, ahová utoljára mentettél.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	A próbaparcellák (PROBĂ) nincsenek benne az automatikus másolatokban; a saját kezűleg készített másolat megtartja őket.
+Yield	Termés
+{1} t/ha more in {2}	{1} t/ha-val több {2}-ben
+{1} t/ha less in {2}	{1} t/ha-val kevesebb {2}-ben
+the same yield in both seasons	azonos termés mindkét szezonban
+Comparison	Összehasonlítás
+Growing degrees (GDD)	Hőösszeg (GDD)
+later season: 	későbbi szezon: 
+earlier season: 	korábbi szezon: 
+none	nincs
+, in both seasons	, mindkét szezonban
+The folder of the copies cannot be reached any more.	A másolatok mappája már nem érhető el.
+Choose the folder	Mappa kiválasztása
+Choose the folder of your copies, once: Import will show all of them.	Egyszer válassza ki a másolatai mappáját: az Importálás mindet megmutatja.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	A „Exportálás Google Drive-ra” rögtön megnyitja a Drive alkalmazást. Az első „Másolat mentése” során az alkalmazás egyszer rákérdez a mappára; utána az „Importálás másolatból” felsorolja a benne lévő összes másolatot, a legújabbakkal kezdve.

@@ -3419,3 +3419,17 @@ Nothing to import in this file	У цьому файлі нічого імпор�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Поки палець притиснутий, картка проходить через скільки завгодно місць; вона зберігається, коли ви піднімаєте палець, а «Назад» повертає її на місце.
 Save opens where you saved last time.	«Зберегти» відкривається там, де ви зберігали минулого разу.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробні ділянки (PROBĂ) не входять в автоматичні копії; копія, зроблена вами, їх зберігає.
+Yield	Урожайність
+{1} t/ha more in {2}	на {1} т/га більше у {2}
+{1} t/ha less in {2}	на {1} т/га менше у {2}
+the same yield in both seasons	однакова урожайність в обидва сезони
+Comparison	Порівняння
+Growing degrees (GDD)	Сума активних температур (GDD)
+later season: 	пізніший сезон: 
+earlier season: 	раніший сезон: 
+none	немає
+, in both seasons	, в обидва сезони
+The folder of the copies cannot be reached any more.	Папка з копіями більше недоступна.
+Choose the folder	Вибрати папку
+Choose the folder of your copies, once: Import will show all of them.	Один раз виберіть папку з вашими копіями: Імпорт покаже їх усі.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	«Експорт у Google Диск» одразу відкриває застосунок Диск. Під час першого «Зберегти копію» застосунок один раз запитає папку; потім «Імпорт із копії» покаже всі копії в ній, найновіші першими.

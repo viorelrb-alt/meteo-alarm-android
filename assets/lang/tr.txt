@@ -3353,3 +3353,17 @@ Nothing to import in this file	Bu dosyada içe aktarılacak bir şey yok
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Parmağınız aşağıdayken kart istediğiniz kadar yerin üzerinden geçer; parmağınızı kaldırınca kaydedilir, „Geri” onu yerine koyar.
 Save opens where you saved last time.	Kaydet, en son kaydettiğiniz yerde açılır.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Deneme parselleri (PROBĂ) otomatik kopyalarda yer almaz; kendi aldığınız kopya onları korur.
+Yield	Verim
+{1} t/ha more in {2}	{2} yılında {1} t/ha daha fazla
+{1} t/ha less in {2}	{2} yılında {1} t/ha daha az
+the same yield in both seasons	iki sezonda da aynı verim
+Comparison	Karşılaştırma
+Growing degrees (GDD)	Büyüme derece-günü (GDD)
+later season: 	sonraki sezon: 
+earlier season: 	önceki sezon: 
+none	yok
+, in both seasons	, iki sezonda da
+The folder of the copies cannot be reached any more.	Kopyaların klasörüne artık ulaşılamıyor.
+Choose the folder	Klasörü seçin
+Choose the folder of your copies, once: Import will show all of them.	Kopyalarınızın klasörünü bir kez seçin: İçe aktarma hepsini gösterir.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	“Google Drive’a aktar” doğrudan Drive uygulamasını açar. İlk “Kopya kaydet” işleminizde uygulama klasörü bir kez sorar; ardından “Kopyadan içe aktar” içindeki tüm kopyaları, en yenisi önce olmak üzere listeler.

@@ -3419,3 +3419,17 @@ Nothing to import in this file	Няма нищо за импортиране в 
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Докато държите пръста надолу, картата минава през колкото места искате; запазва се, когато вдигнете пръста, а „Назад“ я връща на мястото ѝ.
 Save opens where you saved last time.	Запазване се отваря там, където сте запазили последния път.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробните парцели (PROBĂ) не влизат в автоматичните копия; копие, което правите сами, ги запазва.
+Yield	Добив
+{1} t/ha more in {2}	с {1} т/ха повече през {2}
+{1} t/ha less in {2}	с {1} т/ха по-малко през {2}
+the same yield in both seasons	същият добив в двата сезона
+Comparison	Сравнение
+Growing degrees (GDD)	Сума на ефективните температури (GDD)
+later season: 	по-късен сезон: 
+earlier season: 	по-ранен сезон: 
+none	няма
+, in both seasons	, в двата сезона
+The folder of the copies cannot be reached any more.	Папката с копията вече не е достъпна.
+Choose the folder	Избери папката
+Choose the folder of your copies, once: Import will show all of them.	Изберете веднъж папката с вашите копия: Импортът ще ги покаже всички.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Експортиране в Google Drive“ отваря направо приложението Drive. При първото „Запазване на копие“ приложението веднъж пита за папката; след това „Импортиране от копие“ показва всички копия в нея, най-новите първи.

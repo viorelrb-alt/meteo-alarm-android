@@ -3353,3 +3353,17 @@ Nothing to import in this file	У овој датотеци нема ничег�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Док држите прст доле, картица прелази преко колико год места желите; чува се када подигнете прст, а „Назад“ је враћа на место.
 Save opens where you saved last time.	Сачувај се отвара тамо где сте последњи пут сачували.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробне парцеле (PROBĂ) нису у аутоматским копијама; копија коју сами направите их задржава.
+Yield	Prinos
+{1} t/ha more in {2}	za {1} t/ha više u {2}.
+{1} t/ha less in {2}	za {1} t/ha manje u {2}.
+the same yield in both seasons	isti prinos u obe sezone
+Comparison	Poređenje
+Growing degrees (GDD)	Zbir temperatura (GDD)
+later season: 	kasnija sezona: 
+earlier season: 	ranija sezona: 
+none	nema
+, in both seasons	, u obe sezone
+The folder of the copies cannot be reached any more.	Fascikla sa kopijama više nije dostupna.
+Choose the folder	Izaberi fasciklu
+Choose the folder of your copies, once: Import will show all of them.	Jednom izaberite fasciklu svojih kopija: uvoz će ih prikazati sve.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Izvezi na Google Drive“ odmah otvara aplikaciju Drive. Pri prvom „Sačuvaj kopiju“ aplikacija jednom pita za fasciklu; posle toga „Uvezi iz kopije“ prikazuje sve kopije u njoj, najnovije prve.

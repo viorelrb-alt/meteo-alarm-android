@@ -3419,3 +3419,17 @@ Nothing to import in this file	V tej datoteki ni ničesar za uvoz
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dokler držite prst dol, kartica preide čez toliko mest, kot želite; shrani se, ko dvignete prst, »Nazaj« pa jo vrne na mesto.
 Save opens where you saved last time.	Shrani se odpre tam, kjer ste nazadnje shranili.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Preskusne parcele (PROBĂ) niso v samodejnih kopijah; kopija, ki jo naredite sami, jih ohrani.
+Yield	Pridelek
+{1} t/ha more in {2}	za {1} t/ha več v {2}
+{1} t/ha less in {2}	za {1} t/ha manj v {2}
+the same yield in both seasons	enak pridelek v obeh sezonah
+Comparison	Primerjava
+Growing degrees (GDD)	Vsota temperatur (GDD)
+later season: 	kasnejša sezona: 
+earlier season: 	prejšnja sezona: 
+none	brez
+, in both seasons	, v obeh sezonah
+The folder of the copies cannot be reached any more.	Mapa s kopijami ni več dosegljiva.
+Choose the folder	Izberi mapo
+Choose the folder of your copies, once: Import will show all of them.	Enkrat izberite mapo svojih kopij: uvoz jih bo prikazal vse.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Izvozi v Google Drive“ takoj odpre aplikacijo Drive. Ob prvem „Shrani kopijo“ aplikacija enkrat vpraša za mapo; nato „Uvozi iz kopije“ prikaže vse kopije v njej, najnovejše prve.

@@ -3419,3 +3419,17 @@ Nothing to import in this file	Níl aon rud le hiompórtáil sa chomhad seo
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Cé go bhfuil do mhéar síos, téann an cárta thar an oiread áiteanna is mian leat; sábháiltear é nuair a ardaíonn tú do mhéar, agus cuireann „Ar ais“ ar ais é.
 Save opens where you saved last time.	Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Níl na paiste turgnamhacha (PROBĂ) sna cóipeanna uathoibríocha; coinníonn cóip a dhéanann tú féin iad.
+Yield	Táirgeacht
+{1} t/ha more in {2}	{1} t/ha níos mó in {2}
+{1} t/ha less in {2}	{1} t/ha níos lú in {2}
+the same yield in both seasons	an táirgeacht chéanna sa dá shéasúr
+Comparison	Comparáid
+Growing degrees (GDD)	Céimeanna fáis-lae (GDD)
+later season: 	séasúr níos déanaí: 
+earlier season: 	séasúr níos luaithe: 
+none	ceann ar bith
+, in both seasons	, sa dá shéasúr
+The folder of the copies cannot be reached any more.	Ní féidir teacht ar fhillteán na gcóipeanna a thuilleadh.
+Choose the folder	Roghnaigh an fillteán
+Choose the folder of your copies, once: Import will show all of them.	Roghnaigh fillteán do chóipeanna uair amháin: taispeánfaidh an t-iompórtáil iad go léir.
+Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	Osclaíonn “Easpórtáil chuig Google Drive” an aip Drive láithreach. Ag do chéad “Sábháil cóip”, fiafraíonn an aip den fhillteán uair amháin; ina dhiaidh sin liostaíonn “Iompórtáil ó chóip” gach cóip ann, an ceann is nuaí ar dtús.
