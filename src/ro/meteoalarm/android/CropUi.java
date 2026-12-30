@@ -783,7 +783,7 @@ final class CropUi {
 		final EditText mn = k.field(null, Tr.t("Low temp., °C", "Temp. minimă, °C"), old != null ? fmtNum(old, "min") : "", "—", true);
 		final EditText mx = k.field(null, Tr.t("High temp., °C", "Temp. maximă, °C"), old != null ? fmtNum(old, "max") : "", "—", true);
 		c.addView(two(Tour.mark(boxOf(rain), "m_rain"), Tour.mark(boxOf(soil), "m_soil")), k.lp(-1, -2, 8));
-		c.addView(Tour.mark(two(boxOf(mn), boxOf(mx)), "m_temp"), k.lp(-1, -2, 8));
+		c.addView(two(Tour.mark(boxOf(mn), "m_tmin"), Tour.mark(boxOf(mx), "m_tmax")), k.lp(-1, -2, 8));
 		c.addView(k.caps(Tr.t("You saw", "Ai văzut")));
 		final String[] seenKeys = { "frost", "hail", "ice", "pool" };
 		final String[] seenNames = { Tr.t("Hoarfrost", "Brumă"), Tr.t("Hail", "Grindină"), Tr.t("Glaze ice", "Polei"), Tr.t("Pooling", "Băltire") };
@@ -1123,7 +1123,7 @@ final class CropUi {
 		final EditText y = k.field(null, Tr.t("Yield (optional), t/ha", "Producție (opțional), t/ha"), "", "6,2", true);
 		final LinearLayout tot = k.tapBox(Tr.t("Total", "Total"), "–", null, null);
 		tot.setClickable(false);
-		c.addView(Tour.mark(two(boxOf(y), tot), "hv_yield"), k.lp(-1, -2, 8));
+		c.addView(two(Tour.mark(boxOf(y), "hv_yield"), Tour.mark(tot, "hv_total")), k.lp(-1, -2, 8));
 		y.addTextChangedListener(new android.text.TextWatcher() {
 			public void beforeTextChanged(CharSequence q, int a1, int b1, int c1) {
 			}

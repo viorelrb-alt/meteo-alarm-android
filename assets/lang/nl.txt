@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	De voorbeelden beginnen alsof het die
 The share is kept and the page is drawn again.	Het aandeel blijft bewaard en de pagina wordt opnieuw getekend.
 The point moves and the lines are drawn again.	Het punt verschuift en de lijnen worden opnieuw getekend.
 The parcel is split in that many equal parts, which you can move.	Het perceel wordt in zoveel gelijke delen verdeeld, die je kunt verplaatsen.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Als je het middel al eerder gebruikte, staat de dosis van de vorige keer al ingevuld. Anders schrijf je de hoeveelheid en de eenheid. Ze is verplicht om op te slaan. Er wordt nu gespoten, op het hele perceel.
+Maximum temperature	Maximumtemperatuur
+Minimum temperature	Minimumtemperatuur
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	De app schat de fase op basis van de warmte die sinds het zaaien is opgebouwd. Hier zie je wat ze denkt.
+The high of the day, in °C.	De hoogste van de dag, in °C.
+The low of the day, in °C.	De laagste van de dag, in °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	De opbrengst maal de oppervlakte van het deelperceel. Wordt alleen getoond, je schrijft het niet.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Je schrijft het in t/ha; het totaal wordt zelf berekend. Het gaat mee in de vergelijking van seizoenen.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	‘Alles’ of ‘Een deel’. Bij een deel schrijf je het verloren percentage (1–100); de getroffen oppervlakte wordt berekend.

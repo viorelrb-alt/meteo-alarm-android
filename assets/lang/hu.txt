@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	A példák úgy indulnak, mintha az a
 The share is kept and the page is drawn again.	Az arány megmarad, és az oldal újrarajzolódik.
 The point moves and the lines are drawn again.	A pont elmozdul, és a vonalak újrarajzolódnak.
 The parcel is split in that many equal parts, which you can move.	A parcella annyi egyenlő részre oszlik, amelyeket mozgathatsz.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ha már használtad a készítményt, a legutóbbi adag már be van írva. Különben beírod a mennyiséget és az egységet. Mentéshez kötelező. Most permetezed, az egész parcellát.
+Maximum temperature	Legmagasabb hőmérséklet
+Minimum temperature	Legalacsonyabb hőmérséklet
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Az alkalmazás a vetés óta felgyűlt hő alapján becsüli a fázist. Itt látod, mit gondol.
+The high of the day, in °C.	A nap legmagasabb értéke, °C-ban.
+The low of the day, in °C.	A nap legalacsonyabb értéke, °C-ban.
+The yield times the area of the subparcel. It is only shown, you do not write it.	A hozam szorozva az alparcella területével. Csak megjelenik, nem te írod.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	t/ha-ban írod; az összeget magától számolja. Beleszámít a szezonok összehasonlításába.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Minden” vagy „Egy rész”. Résznél a elvesztett százalékot írod (1–100); az érintett terület kiszámolódik.

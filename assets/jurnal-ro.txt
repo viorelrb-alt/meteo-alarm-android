@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.030.05 · 30.12.2026
+Versiunea curentă: v.3.030.06 · 30.12.2026
 » Pe scurt, ce aduce această versiune:
+»+ 3.030.06 @help Tutorial în ferestre|Atingi (?) și zonele ferestrei se luminează pe rând, cu explicații.
 »+ 3.030 @f3 Jurnal mai complet|Scrii mai mult la semănat și recoltare și notezi ce vezi în câmp (Fermier 3.0).
 »+ 3.020 @f3 Fermier 3.0|Notezi stropitul, semănatul și recolta în câteva atingeri.
 »+ 2.334 @houses Toată Europa și SUA|Adaugi localități din Europa și SUA, cu hărți care merg fără internet.
@@ -8,6 +9,7 @@ Versiunea curentă: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
 »+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
 »+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
+»* 3.030.06 Îmbunătățiri ale interfeței
 »* 3.030.05 Corecturi și funcționare mai stabilă
 »* 3.030.04 Corecturi și funcționare mai stabilă
 »* 3.030.03 Corecturi și funcționare mai stabilă
@@ -16,6 +18,7 @@ Versiunea curentă: v.3.030.05 · 30.12.2026
 »* 3.029.01 Îmbunătățiri ale interfeței
 »* 3.029 Îmbunătățiri ale interfeței
 »* 3.028.02 Corecturi și funcționare mai stabilă
+»@help Tutorial în fiecare fereastră|(?) din titlul ferestrelor pornește un tur: zonele se luminează pe rând și vezi ce face fiecare. La text mare, cuvintele din butoane nu se mai rup.
 »@f3 Fermier 3.0 · jurnalul complet|La semănat poți adăuga densitatea, rândurile și îngrășământul; „Notează” are Observație, pentru buruieni, boli, dăunători și plante pe m²; la recoltare poți scrie umiditatea și pierderile. Ovăzul e în lista de culturi.
 »@today Data de probă|„Data de probă” le face pe exemple să trăiască într-o zi aleasă de tine.
 »@info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.

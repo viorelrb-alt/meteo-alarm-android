@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Tosaíonn na samplaí amhail is dá m
 The share is kept and the page is drawn again.	Coinnítear an sciar agus tarraingítear an leathanach arís.
 The point moves and the lines are drawn again.	Bogann an pointe agus tarraingítear na línte arís.
 The parcel is split in that many equal parts, which you can move.	Roinntear an plota i gcodanna comhionanna, ar féidir leat a bhogadh.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Má d’úsáid tú an táirge cheana, tá an dáileog ón uair dheireanach líonta isteach cheana. Seachas sin, scríobhann tú an méid agus an t-aonad. Tá sé éigeantach chun sábháil. Spraeáiltear anois é, ar an bpáirc ar fad.
+Maximum temperature	Teocht uasta
+Minimum temperature	Teocht íosta
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Measann an aip an chéim de réir na teasa a bailíodh ó shíolú. Anseo feiceann tú a thuairim.
+The high of the day, in °C.	Uasteocht an lae, i °C.
+The low of the day, in °C.	Íosteocht an lae, i °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	An táirgeacht méadaithe faoi limistéar an fho-phíosa. Ní thaispeántar é ach, ní scríobhann tú é.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Scríobhann tú i t/ha é; áirítear an iomlán é féin. Téann sé isteach i gcomparáid na séasúr.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Uile” nó “Cuid”. I gcás cuid, scríobhann tú an céatadán caillte (1–100); áirítear an limistéar a cuireadh i gcrích.

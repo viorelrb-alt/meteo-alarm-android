@@ -122,11 +122,13 @@ public class TourMainShotTest {
 		}
 		RuntimeEnvironment.setQualifiers("ro-rRO-w" + (land ? lw : pw) / 3 + "dp-h" + (land ? lh : ph) / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
 		java.util.Locale.setDefault(new java.util.Locale("ro", "RO"));
+		// the theme is read when the activity is built: the preferences first
+		Fetcher.prefs(RuntimeEnvironment.getApplication()).edit().putBoolean("dark", dark).putString("theme", dark ? "dark" : "light").putBoolean("farmer", true).putString("lang", "ro").commit();
 		MainActivity mm = Robolectric.buildActivity(MainActivity.class).setup().get();
 		a = mm;
 		size();
 		TextSize.set(mm, Float.parseFloat(System.getProperty("ts", "1")), false);
-		Fetcher.prefs(mm).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", "ro").commit();
+		Fetcher.prefs(mm).edit().putBoolean("dark", dark).putString("theme", dark ? "dark" : "light").putBoolean("farmer", true).putString("lang", "ro").commit();
 		mm.onMenu();
 		ShadowLooper.idleMainLooper();
 		Field f = MainActivity.class.getDeclaredField("settings");

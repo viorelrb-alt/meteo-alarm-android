@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	L-eżempji jibdew bħallikieku kien d
 The share is kept and the page is drawn again.	Is-sehem jinżamm u l-paġna terġa’ tinġibed.
 The point moves and the lines are drawn again.	Il-punt jiċċaqlaq u l-linji jerġgħu jinġibdu.
 The parcel is split in that many equal parts, which you can move.	Il-parcel jinqasam f’daqstant partijiet indaqs, li tista’ ċċaqlaq.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Jekk diġà użajt il-prodott, id-doża tal-aħħar darba hi diġà mimlija. Inkella tikteb l-ammont u l-unità. Hi obbligatorja biex issejvja. Jitrajjex issa, fuq il-biċċa art kollha.
+Maximum temperature	Temperatura massima
+Minimum temperature	Temperatura minima
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	L-app tistma l-fażi skont is-sħana miġbura mit-tiżrigħ. Hawn tara x’taħseb.
+The high of the day, in °C.	L-ogħla tal-jum, f’°C.
+The low of the day, in °C.	L-inqas tal-jum, f’°C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Ir-rendiment immultiplikat bl-erja tas-sottoparcella. Jintwera biss, ma tikteb.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Tikteb f’t/ha; it-total jinħadem waħdu. Jidħol fit-tqabbil tal-istaġuni.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Kollox” jew “Parti”. Għal parti tikteb il-perċentwal mitluf (1–100); l-erja affettwata tinħadem.

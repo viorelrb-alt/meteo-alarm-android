@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Ukázky začnou, jako by byl ten den.
 The share is kept and the page is drawn again.	Podíl se zachová a stránka se překreslí.
 The point moves and the lines are drawn again.	Bod se posune a čáry se překreslí.
 The parcel is split in that many equal parts, which you can move.	Pozemek se rozdělí na tolik stejných částí, které můžeš posouvat.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Pokud jsi přípravek už použil, dávka z minula je už vyplněná. Jinak napíšeš množství a jednotku. Je povinná k uložení. Stříká se teď, na celý pozemek.
+Maximum temperature	Maximální teplota
+Minimum temperature	Minimální teplota
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Aplikace odhaduje fázi podle tepla nasbíraného od setí. Tady vidíš, co si myslí.
+The high of the day, in °C.	Nejvyšší teplota dne, v °C.
+The low of the day, in °C.	Nejnižší teplota dne, v °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Výnos krát plocha podparcely. Jen se zobrazuje, nepíšeš ho.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Píšeš ho v t/ha; celek se spočítá sám. Vstupuje do porovnání sezón.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Vše“ nebo „Část“. U části napíšeš procento ztráty (1–100); zasažená plocha se spočítá.

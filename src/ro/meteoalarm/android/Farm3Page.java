@@ -352,8 +352,7 @@ final class Farm3Page {
 		if (icon != null) {
 			b.addView(k.new IconView(icon, col), new LinearLayout.LayoutParams(k.px(22), k.px(22)));
 		}
-		TextView t = k.text(label, 15, col, true);
-		t.setSingleLine(true);
+		TextView t = k.line(label, 15, col, true); // v3.030.06: smaller instead of cut
 		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(-2, -2);
 		tl.leftMargin = icon != null ? k.px(6) : 0;
 		b.addView(t, tl);

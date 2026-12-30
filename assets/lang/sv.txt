@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Exemplen startar som om det vore den 
 The share is kept and the page is drawn again.	Andelen behålls och sidan ritas om.
 The point moves and the lines are drawn again.	Punkten flyttas och linjerna ritas om.
 The parcel is split in that many equal parts, which you can move.	Skiftet delas i lika många lika delar, som du kan flytta.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Om du har använt medlet förut är dosen från sist redan ifylld. Annars skriver du mängd och enhet. Den krävs för att spara. Det sprutas nu, på hela skiftet.
+Maximum temperature	Högsta temperatur
+Minimum temperature	Lägsta temperatur
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Appen uppskattar fasen efter värmen som samlats sedan sådd. Här ser du vad den tror.
+The high of the day, in °C.	Dagens högsta, i °C.
+The low of the day, in °C.	Dagens lägsta, i °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Skörden gånger delskiftets yta. Den visas bara, du skriver den inte.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Du skriver den i t/ha; totalen räknas ut själv. Den ingår i jämförelsen av säsonger.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	”Allt” eller ”En del”. För en del skriver du förlorad procent (1–100); den berörda ytan räknas ut.

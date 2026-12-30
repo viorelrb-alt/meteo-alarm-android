@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Приклади стартують �
 The share is kept and the page is drawn again.	Частка зберігається, і сторінка перемальовується.
 The point moves and the lines are drawn again.	Точка зсувається, і лінії перемальовуються.
 The parcel is split in that many equal parts, which you can move.	Ділянка ділиться на стільки рівних частин, які можна пересувати.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Якщо ти вже застосовував препарат, доза з минулого разу вже підставлена. Інакше пишеш кількість і одиницю. Вона обов’язкова для збереження. Обприскують зараз, усю ділянку.
+Maximum temperature	Максимальна температура
+Minimum temperature	Мінімальна температура
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Застосунок оцінює фазу за теплом, накопиченим від сівби. Тут видно, що він думає.
+The high of the day, in °C.	Максимум дня, у °C.
+The low of the day, in °C.	Мінімум дня, у °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Урожайність, помножена на площу підділянки. Лише показується, ти її не пишеш.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Пишеш у т/га; підсумок рахується сам. Входить у порівняння сезонів.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	«Усе» або «Частина». Для частини пишеш відсоток втрати (1–100); уражена площа рахується сама.

@@ -3549,3 +3549,12 @@ The examples start as if it were that day.	Örnekler o günmüş gibi başlar.
 The share is kept and the page is drawn again.	Pay korunur ve sayfa yeniden çizilir.
 The point moves and the lines are drawn again.	Nokta kayar ve çizgiler yeniden çizilir.
 The parcel is split in that many equal parts, which you can move.	Parsel, taşıyabileceğin o kadar eşit parçaya bölünür.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ürünü daha önce kullandıysan, geçen seferki doz zaten yazılıdır. Yoksa miktarı ve birimi yazarsın. Kaydetmek için zorunludur. Şimdi ilaçlanır, tüm parsel.
+Maximum temperature	En yüksek sıcaklık
+Minimum temperature	En düşük sıcaklık
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Uygulama evreyi ekimden beri biriken ısıya göre tahmin eder. Burada ne düşündüğünü görürsün.
+The high of the day, in °C.	Günün en yükseği, °C olarak.
+The low of the day, in °C.	Günün en düşüğü, °C olarak.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Verim çarpı alt parselin alanı. Sadece gösterilir, sen yazmazsın.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	t/ha olarak yazarsın; toplam kendiliğinden hesaplanır. Sezon karşılaştırmasına girer.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Hepsi” veya “Bir kısmı”. Bir kısım için kaybedilen yüzdeyi yazarsın (1–100); etkilenen alan hesaplanır.

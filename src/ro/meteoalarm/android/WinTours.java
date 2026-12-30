@@ -37,7 +37,8 @@ final class WinTours {
 		add(l, Tr.t("Date", "Data"), Tr.t("The day you measured.", "Ziua în care ai măsurat."), "date");
 		add(l, Tr.t("Rain", "Ploaia"), Tr.t("What your own rain gauge showed, in mm.", "Ce a arătat pluviometrul tău, în mm."), "m_rain");
 		add(l, Tr.t("Soil moisture", "Umiditatea solului"), Tr.t("The percent read with your own device.", "Procentul citit cu aparatul tău."), "m_soil");
-		add(l, Tr.t("Temperatures", "Temperaturile"), Tr.t("The low and the high of the day, in °C.", "Minima și maxima zilei, în °C."), "m_temp");
+		add(l, Tr.t("Minimum temperature", "Temperatura minimă"), Tr.t("The low of the day, in °C.", "Minima zilei, în °C."), "m_tmin");
+		add(l, Tr.t("Maximum temperature", "Temperatura maximă"), Tr.t("The high of the day, in °C.", "Maxima zilei, în °C."), "m_tmax");
 		add(l, Tr.t("You saw", "Ai văzut"), Tr.t("Tap what you noticed: frost, hail, glaze ice or standing water.", "Atinge ce ai observat: brumă, grindină, polei sau băltire."), "m_seen");
 		add(l, Tr.t("The estimate for today", "Estimarea pentru azi"), Tr.t("The rain and the low the app estimated for that day, to compare with what you measured.",
 				"Ploaia și minima estimate de aplicație pentru ziua aceea, ca să le compari cu ce ai măsurat."), "m_est");
@@ -70,7 +71,7 @@ final class WinTours {
 
 	static List<Tour.Step> phase() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
-		add(l, Tr.t("Estimated phase", "Faza estimată"), Tr.t("The app estimates the phase from the days since sowing. Here you see what it thinks.", "Aplicația estimează faza după zilele trecute de la semănat. Aici vezi ce crede ea."), "ph_est");
+		add(l, Tr.t("Estimated phase", "Faza estimată"), Tr.t("The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.", "Aplicația estimează faza după căldura adunată de la semănat. Aici vezi ce crede ea."), "ph_est");
 		add(l, Tr.t("Another phase?", "Altă fază?"), Tr.t("If you see something else in the field, pick the phase you saw.", "Dacă în câmp vezi altceva, alegi faza văzută de tine."), "ph_seen");
 		add(l, Tr.t("Date seen", "Data observării"), Tr.t("The day you saw it.", "Ziua în care ai văzut-o."), "date");
 		save(l, "The phase you saw shows with a blue dot; the next estimates start from it.", "Faza văzută apare cu un punct albastru; estimările următoare pornesc de la ea.");
@@ -80,7 +81,8 @@ final class WinTours {
 	static List<Tour.Step> harvest() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Harvest date", "Data recoltării"), Tr.t("The day you harvested.", "Ziua recoltării."), "date");
-		add(l, Tr.t("Yield (optional)", "Producția (poți sări)"), Tr.t("In t/ha or the total, as you write it. It goes into the comparison of seasons.", "În t/ha sau totalul, cum scrii tu. Intră în compararea sezoanelor."), "hv_yield");
+		add(l, Tr.t("Yield (optional)", "Producția (poți sări)"), Tr.t("You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.", "Scrii în t/ha; totalul se calculează singur. Intră în compararea sezoanelor."), "hv_yield");
+		add(l, Tr.t("Total", "Total"), Tr.t("The yield times the area of the subparcel. It is only shown, you do not write it.", "Producția înmulțită cu suprafața subparcelei. Doar se arată, nu o scrii."), "hv_total");
 		add(l, Tr.t("Moisture and losses", "Umiditatea și pierderile"), Tr.t("The grain moisture in % and the losses in kg/ha. Both optional.", "Umiditatea boabelor în % și pierderile în kg/ha. Le poți sări."), "hv_moist");
 		add(l, Tr.t("Note (optional)", "Nota (poți sări)"), Tr.t("For example “crop lodged at the edge”.", "De pildă „lan culcat pe margine”."), "note");
 		save(l, "The crop goes into the parcel's history and the field rests until the next crop.", "Cultura intră în istoricul parcelei, iar terenul se odihnește până la următoarea.");
@@ -91,7 +93,7 @@ final class WinTours {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Date of the loss", "Data pierderii"), Tr.t("The day you lost the crop.", "Ziua în care ai pierdut cultura."), "date");
 		add(l, Tr.t("The reason", "Motivul"), Tr.t("Pick it from the list. It is required.", "Alegi din listă. Este obligatoriu."), "lost_why");
-		add(l, Tr.t("How much was lost", "Cât s-a pierdut"), Tr.t("“All” or “Part”. For a part you write the percent (1–100) and the area.", "„Tot” sau „O parte”. La o parte scrii procentul (1–100) și suprafața."), "lost_how");
+		add(l, Tr.t("How much was lost", "Cât s-a pierdut"), Tr.t("“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.", "„Tot” sau „O parte”. La o parte scrii procentul pierdut (1–100); suprafața afectată se calculează singură."), "lost_how");
 		add(l, Tr.t("Note (optional)", "Nota (poți sări)"), Tr.t("A few words about what happened.", "Câteva cuvinte despre ce s-a întâmplat."), "note");
 		save(l, "The loss goes into the parcel's history.", "Pierderea intră în istoricul parcelei.");
 		return l;
@@ -154,7 +156,7 @@ final class WinTours {
 	static List<Tour.Step> spray() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("The product", "Produsul"), Tr.t("Pick one of the products you used before. The first one is written in the full form.", "Alegi unul din produsele folosite înainte. Primul îl scrii în formularul complet."), "sp_product");
-		add(l, Tr.t("The dose", "Doza"), Tr.t("It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.", "Este obligatorie ca să salvezi: scrie cantitatea și unitatea. „Ca data trecută” o completează. Se stropește acum, pe toată parcela."), "sp_dose");
+		add(l, Tr.t("The dose", "Doza"), Tr.t("If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.", "Dacă ai mai folosit produsul, doza de data trecută este deja pusă. Altfel, scrii cantitatea și unitatea. E obligatorie ca să salvezi. Se stropește acum, pe toată parcela."), "sp_dose");
 		add(l, Tr.t("Another product", "Alt produs"), Tr.t("Opens the full form: product, active substance, type, date and the pre-harvest interval.", "Deschide formularul complet: produs, substanță activă, tip, dată și timp de pauză."), "sp_more");
 		save(l, "You see “Sprayed: noted in the journal” and can undo it at once.", "Vezi „Stropit: notat în jurnal” și poți anula imediat.");
 		return l;

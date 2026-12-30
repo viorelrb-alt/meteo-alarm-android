@@ -148,7 +148,7 @@ final class SettingsPanel extends FrameLayout {
 		content.setPadding(px(14), px(4), px(14), px(18));
 		scroll.addView(content);
 		panel.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-		foot = new LinearLayout(c) {
+		foot = new LinearLayout(c) { // marked "st_foot" below: the tour keeps its rings above it when it floats (landscape)
 			// v5.01 (Viorel): pulled up, the names show under the icons; pulled down, only the icons.
 			float y0;
 			boolean drag;
@@ -190,6 +190,7 @@ final class SettingsPanel extends FrameLayout {
 			}
 		};
 		foot.setOrientation(LinearLayout.VERTICAL);
+		Tour.mark(foot, "st_foot");
 		foot.setPadding(px(10), px(4), px(10), px(8));
 		// v3.030.05 (Viorel 30.12): no entry/exit animation of the bottom bar: it blinked at every tap
 		footTitle = text(c, 12.5f, true);

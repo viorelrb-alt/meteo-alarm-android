@@ -3549,3 +3549,12 @@ The examples start as if it were that day.	Примери крећу као да
 The share is kept and the page is drawn again.	Удео се задржава и страница се поново исцртава.
 The point moves and the lines are drawn again.	Тачка се помера и линије се поново исцртавају.
 The parcel is split in that many equal parts, which you can move.	Парцела се дели на толико једнаких делова, које можеш померати.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ако си производ већ користио, доза од прошли пут је већ уписана. Иначе упишеш количину и јединицу. Обавезна је за чување. Прска се сада, по целој парцели.
+Maximum temperature	Максимална температура
+Minimum temperature	Минимална температура
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Апликација процењује фазу према топлоти накупљеној од сетве. Овде видиш шта мисли.
+The high of the day, in °C.	Највиша температура дана, у °C.
+The low of the day, in °C.	Најнижа температура дана, у °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Принос помножен површином подпарцеле. Само се приказује, не уписујеш га.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Уписујеш у t/ha; укупно се израчуна само. Улази у поређење сезона.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Све“ или „Део“. За део упишеш изгубљени проценат (1–100); захваћена површина се израчуна.

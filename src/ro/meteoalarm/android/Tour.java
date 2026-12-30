@@ -97,13 +97,23 @@ final class Tour {
 	int topRoom;
 	/** The top (window px) of the buttons floating over the end of the page: no ring over them; 0: none. */
 	float floor;
+	/** The mark of a step for which FLOOR does not hold (the part is the floating bar itself). */
+	String floorSkip;
 	private int padWas;
 
 	Tour(Activity a, FrameLayout root, boolean dark, List<Step> steps, Driver drv) {
 		this.a = a;
 		this.root = root;
 		this.dark = dark;
-		this.steps = steps;
+		// v3.030.06: a step on a button is named like the button ("Salvează", "Pornește", ...), whatever the window calls it
+		List<Step> named = new java.util.ArrayList<Step>();
+		for (Step st : steps) {
+			View z = "save".equals(st.mark) ? find(root, "save") : null;
+			CharSequence bt = z instanceof android.widget.TextView ? ((android.widget.TextView) z).getText() : null;
+			if (bt != null && bt.toString().trim().length() > 0) named.add(new Step(bt.toString().trim(), st.label, st.text, st.mark, st.tab));
+			else named.add(st);
+		}
+		this.steps = named;
 		this.drv = drv;
 		dp = a.getResources().getDisplayMetrics().density;
 		fs = TextSize.get(a);
@@ -432,6 +442,7 @@ final class Tour {
 			return;
 		}
 		Step s = steps.get(at);
+		float floor = this.floor > 0 && !(floorSkip != null && floorSkip.equals(s.mark)) ? this.floor : 0;
 		int[] cv = covered(w, h);
 		int L = cv[0] + px(12), T = Math.max(cv[1], topRoom) + px(8), R = w - cv[2] - px(12), B = h - cv[3] - px(10);
 		boolean large = large(w, h, dp), two = two(w, h, dp);

@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Piemēri sākas tā, it kā būtu tā
 The share is kept and the page is drawn again.	Daļa tiek saglabāta, un lapa tiek pārzīmēta.
 The point moves and the lines are drawn again.	Punkts pārvietojas, un līnijas tiek pārzīmētas.
 The parcel is split in that many equal parts, which you can move.	Lauks tiek sadalīts tik vienādās daļās, ko vari pārvietot.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ja produktu jau esi lietojis, iepriekšējā deva ir jau ierakstīta. Citādi ieraksti daudzumu un vienību. Tā ir obligāta saglabāšanai. Smidzina tagad, visu lauku.
+Maximum temperature	Maksimālā temperatūra
+Minimum temperature	Minimālā temperatūra
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Lietotne novērtē fāzi pēc kopš sējas uzkrātā siltuma. Šeit redzi, ko tā domā.
+The high of the day, in °C.	Dienas augstākā, °C.
+The low of the day, in °C.	Dienas zemākā, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Raža, reizināta ar apakšlauka platību. To tikai parāda, tu to nerakstī.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Raksti t/ha; kopsumma tiek aprēķināta pati. Tā iet sezonu salīdzinājumā.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Viss” vai “Daļa”. Daļai ieraksti zaudēto procentu (1–100); skartā platība tiek aprēķināta.

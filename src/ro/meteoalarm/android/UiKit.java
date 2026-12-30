@@ -95,6 +95,16 @@ final class UiKit {
 		return v;
 	}
 
+	/** v3.030.06: a label of up to 3 rows whose words are never broken: when one does not fit its room, the size goes down (to 60%). */
+	TextView label(String t, float sp, int color) {
+		FitText v = new FitText(a, 3, 0.6f);
+		v.setText(t);
+		v.setTextColor(color);
+		v.setTypeface(Fonts.of(a, false));
+		TextSize.size(v, sp, ts);
+		return v;
+	}
+
 	/** A section's title in small capitals. */
 	TextView caps(String t) {
 		TextView v = text(t.toUpperCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang())), 12, dim, true);
@@ -159,7 +169,8 @@ final class UiKit {
 	}
 
 	TextView button(String t, boolean filled) {
-		TextView v = text(t, 16, filled ? onAcc : ink, true);
+		// v3.030.06 (Viorel 30.12): the word stays whole: at a large text it gets smaller (to 60%), it is not broken or cut
+		TextView v = line(t, 16, filled ? onAcc : ink, true);
 		v.setGravity(Gravity.CENTER);
 		v.setMinHeight(px(50));
 		v.setPadding(px(12), 0, px(12), 0);
@@ -229,7 +240,7 @@ final class UiKit {
 		LinearLayout b = col();
 		b.setBackground(round(card, px(14), edge));
 		b.setPadding(px(14), px(8), px(14), px(6));
-		b.addView(text(label, 12.5f, dim, false));
+		b.addView(label(label, 12.5f, dim));
 		EditText e = new EditText(a);
 		e.setText(value);
 		e.setHint(hint);

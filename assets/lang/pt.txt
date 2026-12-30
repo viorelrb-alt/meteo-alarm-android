@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Os exemplos arrancam como se fosse es
 The share is kept and the page is drawn again.	A parte é guardada e a página volta a ser desenhada.
 The point moves and the lines are drawn again.	O ponto move-se e as linhas voltam a ser desenhadas.
 The parcel is split in that many equal parts, which you can move.	A parcela é dividida em tantas partes iguais, que podes mover.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Se já usaste o produto, a dose da última vez já está preenchida. Senão, escreves a quantidade e a unidade. É obrigatória para guardar. Pulveriza-se agora, em toda a parcela.
+Maximum temperature	Temperatura máxima
+Minimum temperature	Temperatura mínima
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	A app estima a fase pelo calor acumulado desde a sementeira. Aqui vês o que ela pensa.
+The high of the day, in °C.	A máxima do dia, em °C.
+The low of the day, in °C.	A mínima do dia, em °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	A produtividade vezes a área da subparcela. Só é mostrada, não a escreves.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Escreves em t/ha; o total calcula-se sozinho. Entra na comparação das campanhas.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Tudo” ou “Uma parte”. Numa parte escreves a percentagem perdida (1–100); a área afetada calcula-se.

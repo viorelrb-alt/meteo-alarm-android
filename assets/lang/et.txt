@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Näited algavad nii, nagu oleks see p
 The share is kept and the page is drawn again.	Osa säilib ja leht joonistatakse uuesti.
 The point moves and the lines are drawn again.	Punkt liigub ja jooned joonistatakse uuesti.
 The parcel is split in that many equal parts, which you can move.	Põld jagatakse nii mitmeks võrdseks osaks, mida saad liigutada.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Kui oled toodet varem kasutanud, on eelmine doos juba täidetud. Muidu kirjutad koguse ja ühiku. Salvestamiseks on see kohustuslik. Pritsitakse praegu, kogu põllule.
+Maximum temperature	Maksimumtemperatuur
+Minimum temperature	Miinimumtemperatuur
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Rakendus hindab faasi külvist kogunenud soojuse järgi. Siin näed, mida see arvab.
+The high of the day, in °C.	Päeva kõrgeim, °C.
+The low of the day, in °C.	Päeva madalaim, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Saak korrutatud alamlapi pindalaga. Seda ainult näidatakse, sa ei kirjuta seda.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Kirjutad selle t/ha; kogusumma arvutatakse ise. See läheb hooaegade võrdlusse.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Kõik“ või „Osa“. Osa korral kirjutad kaotatud protsendi (1–100); mõjutatud pind arvutatakse.

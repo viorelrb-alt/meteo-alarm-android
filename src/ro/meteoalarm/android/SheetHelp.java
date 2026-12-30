@@ -105,7 +105,8 @@ final class SheetHelp {
 					show(a, dark, title, text);
 					return;
 				}
-				new Tour(a, root, dark, l, new Tour.Driver() {
+				final android.view.View ft = Tour.find(root, "st_foot");
+				Tour tr = new Tour(a, root, dark, l, new Tour.Driver() {
 					public void prepare(Tour.Step st, Runnable ready) {
 						ready.run();
 					}
@@ -116,7 +117,15 @@ final class SheetHelp {
 
 					public void ended() {
 					}
-				}).start(0);
+				});
+				// the Settings bar floats over the end of the page when it is sideways: the rings stay above it
+				if (ft != null && ft.isShown() && ft.getWidth() < root.getWidth() * 0.8f) {
+					int[] xy = new int[2];
+					ft.getLocationInWindow(xy);
+					tr.floor = xy[1];
+					tr.floorSkip = "st_system"; // the bar itself is a part of the tour
+				}
+				tr.start(0);
 			}
 		});
 		float d = a.getResources().getDisplayMetrics().density;

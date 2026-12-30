@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Τα παραδείγματα ξεκ�
 The share is kept and the page is drawn again.	Το μερίδιο διατηρείται και η σελίδα ξαναζωγραφίζεται.
 The point moves and the lines are drawn again.	Το σημείο μετακινείται και οι γραμμές ξαναζωγραφίζονται.
 The parcel is split in that many equal parts, which you can move.	Το αγροτεμάχιο χωρίζεται σε τόσα ίσα τμήματα, που μπορείς να μετακινήσεις.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Αν έχεις χρησιμοποιήσει το προϊόν ξανά, η δόση της προηγούμενης φοράς είναι ήδη συμπληρωμένη. Αλλιώς γράφεις την ποσότητα και τη μονάδα. Είναι υποχρεωτική για την αποθήκευση. Ψεκάζεται τώρα, σε όλο το αγροτεμάχιο.
+Maximum temperature	Μέγιστη θερμοκρασία
+Minimum temperature	Ελάχιστη θερμοκρασία
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Η εφαρμογή εκτιμά τη φάση από τη θερμότητα που συσσωρεύτηκε από τη σπορά. Εδώ βλέπεις τι νομίζει.
+The high of the day, in °C.	Η υψηλότερη τιμή της ημέρας, σε °C.
+The low of the day, in °C.	Η χαμηλότερη τιμή της ημέρας, σε °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Η απόδοση επί την έκταση του υποτεμαχίου. Μόνο εμφανίζεται, δεν την γράφεις.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Τη γράφεις σε t/ha· το σύνολο υπολογίζεται μόνο του. Μπαίνει στη σύγκριση των σεζόν.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	«Όλο» ή «Ένα μέρος». Για μέρος γράφεις το ποσοστό που χάθηκε (1–100)· η έκταση υπολογίζεται.

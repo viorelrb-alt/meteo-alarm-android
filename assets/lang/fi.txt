@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Esimerkit alkavat ikään kuin se oli
 The share is kept and the page is drawn again.	Osuus säilyy ja sivu piirretään uudelleen.
 The point moves and the lines are drawn again.	Piste siirtyy ja viivat piirretään uudelleen.
 The parcel is split in that many equal parts, which you can move.	Lohko jaetaan niin moneen yhtä suureen osaan, joita voit siirtää.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Jos olet käyttänyt valmistetta ennen, viime kerran annos on jo täytetty. Muuten kirjoitat määrän ja yksikön. Se vaaditaan tallennukseen. Ruiskutetaan nyt, koko lohkolle.
+Maximum temperature	Ylin lämpötila
+Minimum temperature	Alin lämpötila
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Sovellus arvioi vaiheen kylvöstä kertyneen lämmön perusteella. Tässä näet, mitä se arvioi.
+The high of the day, in °C.	Päivän ylin, °C.
+The low of the day, in °C.	Päivän alin, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Sato kerrottuna osalohkon alalla. Se vain näytetään, et kirjoita sitä.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Kirjoitat sen t/ha; summa lasketaan itse. Se menee kausien vertailuun.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	”Kaikki” tai ”Osa”. Osasta kirjoitat menetetyn prosentin (1–100); vaurioitunut ala lasketaan.

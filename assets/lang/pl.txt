@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Przykłady startują tak, jakby to by
 The share is kept and the page is drawn again.	Udział jest zachowany, a strona przerysowana.
 The point moves and the lines are drawn again.	Punkt się przesuwa, a linie są przerysowane.
 The parcel is split in that many equal parts, which you can move.	Działka jest dzielona na tyle równych części, które możesz przesuwać.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Jeśli już użyłeś środka, dawka z ostatniego razu jest już wpisana. Inaczej wpisujesz ilość i jednostkę. Jest wymagana do zapisu. Opryskuje się teraz, całą działkę.
+Maximum temperature	Temperatura maksymalna
+Minimum temperature	Temperatura minimalna
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Aplikacja szacuje fazę według ciepła zebranego od siewu. Tu widzisz, co myśli.
+The high of the day, in °C.	Najwyższa temperatura dnia, w °C.
+The low of the day, in °C.	Najniższa temperatura dnia, w °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Plon razy powierzchnia podpola. Tylko się pokazuje, nie wpisujesz go.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Wpisujesz w t/ha; suma liczy się sama. Wchodzi do porównania sezonów.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Wszystko” albo „Część”. Przy części wpisujesz utracony procent (1–100); dotknięta powierzchnia liczy się sama.

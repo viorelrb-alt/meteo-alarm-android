@@ -3549,3 +3549,12 @@ The examples start as if it were that day.	Примеры стартуют та�
 The share is kept and the page is drawn again.	Доля сохраняется, и страница перерисовывается.
 The point moves and the lines are drawn again.	Точка перемещается, и линии перерисовываются.
 The parcel is split in that many equal parts, which you can move.	Участок делится на столько равных частей, которые можно двигать.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Если ты уже применял препарат, доза с прошлого раза уже подставлена. Иначе пишешь количество и единицу. Она обязательна для сохранения. Опрыскивают сейчас, весь участок.
+Maximum temperature	Максимальная температура
+Minimum temperature	Минимальная температура
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Приложение оценивает фазу по теплу, накопленному с посева. Здесь видно, что оно думает.
+The high of the day, in °C.	Максимум дня, в °C.
+The low of the day, in °C.	Минимум дня, в °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Урожайность, умноженная на площадь подучастка. Только показывается, ты её не пишешь.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Пишешь в т/га; итог считается сам. Входит в сравнение сезонов.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	«Всё» или «Часть». Для части пишешь процент потери (1–100); затронутая площадь считается сама.

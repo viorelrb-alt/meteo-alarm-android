@@ -1,5 +1,6 @@
-Versione attuale: v.3.030.05 · 30.12.2026
+Versione attuale: v.3.030.06 · 30.12.2026
 » In breve, cosa porta questa versione:
+»+ 3.030.06 @help Tutorial nelle finestre|Tocca (?) e le zone della finestra si illuminano una a una, con spiegazioni.
 »+ 3.030 @f3 Un diario più completo|Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
 »+ 3.020 @f3 Agricoltore 3.0|Annota trattamenti, semina e raccolto in pochi tocchi.
 »+ 2.334 @houses Tutta l’Europa e gli USA|Aggiungi località in Europa e negli USA, con mappe che funzionano offline.
@@ -8,6 +9,7 @@ Versione attuale: v.3.030.05 · 30.12.2026
 »+ 3.012 @mountain Rilievo dell’appezzamento|Vedi dove può raccogliersi l’acqua e quanta pendenza c’è.
 »+ 3.027 @flag Icona per una località|Riconosci a colpo d’occhio casa, lavoro o baita.
 »+ 3.029 @info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
+»* 3.030.06 Miglioramenti dell’interfaccia
 »* 3.030.05 Correzioni e funzionamento più stabile
 »* 3.030.04 Correzioni e funzionamento più stabile
 »* 3.030.03 Correzioni e funzionamento più stabile
@@ -16,6 +18,7 @@ Versione attuale: v.3.030.05 · 30.12.2026
 »* 3.029.01 Miglioramenti dell’interfaccia
 »* 3.029 Miglioramenti dell’interfaccia
 »* 3.028.02 Correzioni e funzionamento più stabile
+»@help Un tutorial in ogni finestra|Il (?) nel titolo di una finestra avvia un giro: le zone si illuminano una a una e vedi cosa fa ciascuna. Con testo grande, le parole dei pulsanti non vengono più spezzate.
 »@f3 Fermier 3.0 · il diario completo|Alla semina puoi aggiungere densità, file e concime; «Nota» ha Osservazione per infestanti, malattie, parassiti e piante al m²; al raccolto puoi annotare umidità e perdite. L’avena è nell’elenco delle colture.
 »@today Data di prova|«Data di prova» fa vivere gli esempi nel giorno che scegli.
 »@info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».

@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Pavyzdžiai prasideda lyg tai būtų 
 The share is kept and the page is drawn again.	Dalis išsaugoma ir puslapis perpiešiamas.
 The point moves and the lines are drawn again.	Taškas pasislenka ir linijos perpiešiamos.
 The parcel is split in that many equal parts, which you can move.	Sklypas padalijamas į tiek lygių dalių, kurias gali perkelti.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Jei produktą jau naudojai, praėjusio karto dozė jau įrašyta. Kitaip įrašai kiekį ir vienetą. Jos reikia norint išsaugoti. Purškiama dabar, visas sklypas.
+Maximum temperature	Aukščiausia temperatūra
+Minimum temperature	Žemiausia temperatūra
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Programa fazę vertina pagal nuo sėjos sukauptą šilumą. Čia matai, ką ji mano.
+The high of the day, in °C.	Dienos aukščiausia, °C.
+The low of the day, in °C.	Dienos žemiausia, °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Derlius, padaugintas iš posklypio ploto. Tik rodoma, tu jos nerašai.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Rašai t/ha; suma apskaičiuojama pati. Ji patenka į sezonų palyginimą.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Viskas“ arba „Dalis“. Dalies atveju įrašai prarastą procentą (1–100); paveiktas plotas apskaičiuojamas.

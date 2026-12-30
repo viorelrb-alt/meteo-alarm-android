@@ -3615,3 +3615,12 @@ The examples start as if it were that day.	Primjeri kreću kao da je taj dan.
 The share is kept and the page is drawn again.	Udio se zadržava i stranica se iscrtava ponovno.
 The point moves and the lines are drawn again.	Točka se pomiče i linije se iscrtavaju ponovno.
 The parcel is split in that many equal parts, which you can move.	Parcela se dijeli na toliko jednakih dijelova, koje možeš pomicati.
+If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.	Ako si proizvod već koristio, doza od zadnji put već je upisana. Inače upišeš količinu i jedinicu. Obavezna je za spremanje. Prska se sada, po cijeloj parceli.
+Maximum temperature	Maksimalna temperatura
+Minimum temperature	Minimalna temperatura
+The app estimates the phase from the heat accumulated since sowing. Here you see what it thinks.	Aplikacija procjenjuje fazu prema toplini nakupljenoj od sjetve. Ovdje vidiš što misli.
+The high of the day, in °C.	Najviša temperatura dana, u °C.
+The low of the day, in °C.	Najniža temperatura dana, u °C.
+The yield times the area of the subparcel. It is only shown, you do not write it.	Prinos puta površina podparcele. Samo se prikazuje, ne upisuješ ga.
+You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Upisuješ u t/ha; ukupno se izračuna samo. Ulazi u usporedbu sezona.
+“All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Sve” ili „Dio”. Za dio upišeš izgubljeni postotak (1–100); zahvaćena površina se izračuna.
