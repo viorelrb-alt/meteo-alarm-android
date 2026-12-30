@@ -50,6 +50,11 @@ final class ParcelData3 {
 		this.k = k;
 	}
 
+	/** v3.030.02: the windows fill the screen in Farmer 2.0 only; Farmer 3.0 keeps its own look. */
+	private boolean wholeScreen() {
+		return !(a instanceof FarmActivity && ((FarmActivity) a).onFarm3());
+	}
+
 	boolean closeSheet() {
 		if (sheet != null && sheet.open()) {
 			if (sheet.endTour()) return true;
@@ -107,6 +112,7 @@ final class ParcelData3 {
 		final JSONObject d = read(a, p.id);
 		sheet = k.new Sheet(root, "parceldata", Tr.t("Parcel data", "Datele parcelei"));
 		sheet.compact = true;
+		sheet.full = wholeScreen();
 		final FrameLayout rt = root;
 		LinearLayout c = k.col();
 		c.addView(k.text(p.name, 15, k.dim, true));
@@ -300,6 +306,13 @@ final class ParcelData3 {
 		foot.addView(cn);
 		foot.addView(sv, k.lp(-2, -2, 0));
 		((LinearLayout.LayoutParams) sv.getLayoutParams()).leftMargin = k.px(10);
+		// v3.030.02: at very large text the two do not fit side by side: one under the other, no word broken
+		foot.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+		if (foot.getMeasuredWidth() > a.getResources().getDisplayMetrics().widthPixels - k.px(36)) {
+			foot.setOrientation(LinearLayout.VERTICAL);
+			((LinearLayout.LayoutParams) sv.getLayoutParams()).leftMargin = 0;
+			((LinearLayout.LayoutParams) sv.getLayoutParams()).topMargin = k.px(8);
+		}
 		sheet.footer = foot;
 		sheet.show(c);
 		Log3.i(a, "DATE", p.name + ": fereastra „Datele parcelei” deschisă");
@@ -355,7 +368,7 @@ final class ParcelData3 {
 		}
 		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul"));
 		sheet.compact = true;
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		c.addView(k.text(p.name, 15, k.dim, true));
 		// v3.013 (Viorel 27.12, mockup 4): the same picture as the Terrain layer of the map, over the satellite.
@@ -388,11 +401,11 @@ final class ParcelData3 {
 		LinearLayout st = k.col();
 		st.addView(k.caps(Tr.t("What the relief says", "Ce arată relieful")));
 		// one block: the tutorial rings the three together
-		LinearLayout three = k.col();
+		LinearLayout three = sheet.full ? k.col() : st;
 		if (item != null) three.addView(fact(Tr.t("Height difference in the parcel", "Denivelare în parcelă"), Tr.t("about %s m", "circa %s m").replace("%s", TerrainLegend.metres(item.range)), true));
 		three.addView(fact(Tr.t("Slope", "Pantă"), t.slopeText(), true), k.lp(-1, -2, 8));
 		three.addView(fact(Tr.t("Falls towards", "Coboară spre"), t.aspectText(), true), k.lp(-1, -2, 8));
-		st.addView(Tour.mark(three, "tfacts"));
+		if (three != st) st.addView(Tour.mark(three, "tfacts"));
 		st.addView(Tour.mark(fact(Tr.t("Where water may gather", "Unde se poate aduna apa"), t.lowText(), true), "tlow"), k.lp(-1, -2, 8));
 		st.addView(k.text(Tr.t("A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.",
 				"Un punct de relief are circa 27 m, iar denivelările mici dintr-un câmp plat nu se văd în aceste date. Dacă apa băltește acolo, spui tu, în „Datele parcelei”."), 13, k.dim, false), k.lp(-1, -2, 8));
@@ -456,7 +469,7 @@ final class ParcelData3 {
 	private void arriving(final Parcels.Parcel p, final FrameLayout root) {
 		sheet = k.new Sheet(root, "mountain", Tr.t("Terrain", "Terenul"));
 		sheet.compact = true;
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		c.addView(k.text(p.name, 15, k.dim, true));
 		final TextView msg = k.text(Tr.t("Downloading the relief…", "Se descarcă relieful…"), 16, k.ink, true);

@@ -604,7 +604,7 @@ final class UiKit {
 			box.addView(area, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 			if (footer != null) {
 				LinearLayout foot = col();
-				foot.setPadding(px(18), px(8), px(footer != null && aboutText != null ? HelpButton.SIZE + 8 : 18), px(14));
+				foot.setPadding(px(18), px(8), px(18), px(14)); // the (?) floats above this row, not beside it
 				foot.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 				box.addView(foot, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			}

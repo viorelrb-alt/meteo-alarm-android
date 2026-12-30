@@ -343,11 +343,77 @@ public class WinShotTest {
 			ui.closeSheet();
 		}
 
+		// "Parcel data" and the lower place of the map: whole windows too, Save clear of the (?)
+		Method low = FarmActivity.class.getDeclaredMethod("terrainDetails", TerrainLayer.Item.class);
+		low.setAccessible(true);
+		Parcels.Parcel pp = Parcels.get(a, 7);
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			String o = l ? "-l" : "";
+			ui.parcelData(Parcels.get(a, 7), (FrameLayout) root());
+			layout();
+			UiKit.Sheet w = (UiKit.Sheet) get(get(ui, "pd3"), "sheet");
+			check(w.full, "Parcel data is a whole window");
+			shot("win-data" + o);
+			scroll().scrollTo(0, 100000);
+			shot("win-data-end" + o);
+			TextView save = find(root(), Tr.t("Save", "Salvează"));
+			View q = (View) get(w, "about");
+			int[] sa = new int[2], qa = new int[2];
+			save.getLocationInWindow(sa);
+			q.getLocationInWindow(qa);
+			check(save.getLineCount() == 1, "Save stays on one line");
+			check(sa[0] + save.getWidth() <= qa[0] || sa[0] >= qa[0] + q.getWidth() || sa[1] >= qa[1] + q.getHeight() || qa[1] >= sa[1] + save.getHeight(), "Save is clear of the (?)");
+			ui.closeSheet();
+			low.invoke(a, TerrainLayer.item(a, 7, pp.name, pp.corners));
+			layout();
+			shot("win-low" + o);
+			a.onBackPressed();
+			ShadowLooper.idleMainLooper();
+
+			java.io.File f = new java.io.File(a.getCacheDir(), "copy.json");
+			java.nio.file.Files.write(f.toPath(), Backup.export(a).getBytes("UTF-8"));
+			Method porter = FarmActivity.class.getDeclaredMethod("porter");
+			porter.setAccessible(true);
+			Method open = DataPorter.class.getDeclaredMethod("openData", android.net.Uri.class);
+			open.setAccessible(true);
+			open.invoke(porter.invoke(a), android.net.Uri.fromFile(f));
+			ShadowLooper.idleMainLooper();
+			android.app.Dialog d = org.robolectric.shadows.ShadowDialog.getLatestDialog();
+			View dv = d.getWindow().getDecorView();
+			int sw = land ? lw : pw, sh2 = land ? lh : ph;
+			CropShotTest.shot(dv, sw, sh2, dark, out + "-win-import" + o + ".png");
+			List<ScrollView> svs = new ArrayList<ScrollView>();
+			all(dv, ScrollView.class, svs);
+			svs.get(0).scrollTo(0, 100000);
+			CropShotTest.shot(dv, sw, sh2, dark, out + "-win-import-end" + o + ".png");
+			List<HelpButton> hb = new ArrayList<HelpButton>();
+			all(dv, HelpButton.class, hb);
+			check(hb.size() == 1, "one (?) in the import window");
+			int[] ha = new int[2], ra = new int[2];
+			hb.get(0).getLocationInWindow(ha);
+			for (String label : new String[] { Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește") }) {
+				TextView b = find(dv, label);
+				b.getLocationInWindow(ra);
+				check(b.getHeight() > 0 && (ra[0] + b.getWidth() <= ha[0] || ra[0] >= ha[0] + hb.get(0).getWidth() || ra[1] >= ha[1] + hb.get(0).getHeight() || ha[1] >= ra[1] + b.getHeight()), label + " is clear of the (?)");
+			}
+			d.dismiss();
+		}
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
 		// Farmer 3.0 opens the same windows: they keep their own look there
 		Object was = get(a, "screen");
 		set(a, "screen", "farm3");
 		ui.note(Parcels.get(a, 7), null);
 		check(!((UiKit.Sheet) get(ui, "sheet")).full, "in Farmer 3.0 the window stays as before");
+		ui.closeSheet();
+		ui.parcelData(Parcels.get(a, 7), (FrameLayout) root());
+		check(!((UiKit.Sheet) get(get(ui, "pd3"), "sheet")).full, "3.0: Parcel data as before");
+		ui.closeSheet();
+		ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
+		check(!((UiKit.Sheet) get(get(ui, "pd3"), "sheet")).full, "3.0: Terrain as before");
 		ui.closeSheet();
 		set(a, "screen", was);
 
@@ -374,6 +440,7 @@ public class WinShotTest {
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
+				s.scrollTo(0, 100000); // the picture lays the page out again at another size, which drops a short scroll
 				TextView note = find(root(), Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
 						"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor."));
 				View bar = (View) find(root(), Tr.t("Edit", "Editează")).getParent().getParent();

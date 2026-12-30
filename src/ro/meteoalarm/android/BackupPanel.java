@@ -37,6 +37,8 @@ final class BackupPanel {
 	private final ro.meteoalarm.android.core.Screen screen;
 	private Dialog d;
 	private LinearLayout rows, body, col;
+	/** v3.030.02: the whole screen, title and ✕ fixed, the (?) floating at the bottom right. Set before imports(). */
+	boolean full;
 	/** v2.140: ‹ at the left of the title instead of ✕ (the log's lines, back to the Log). */
 	private boolean backStyle;
 	/** v2.130 (Viorel): the text size of the window (the Aa button, as on Help). */
@@ -104,7 +106,8 @@ final class BackupPanel {
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 26 * dp, dp);
 		// v2.344 (Viorel 25.12): fully opaque — nothing blurs the screen under this window, and it showed through.
 		pb.setColor(Theme.page(dark));
-		col.setBackground(pb);
+		if (full) col.setBackgroundColor(Theme.page(dark));
+		else col.setBackground(pb);
 		final android.util.DisplayMetrics m = ctx.getResources().getDisplayMetrics();
 		// v2.140 (Viorel): no band of its own; the shade starts under the main screen's band,
 		// which stays as it is (the same clock everywhere).
@@ -117,11 +120,35 @@ final class BackupPanel {
 				Gravity.CENTER_HORIZONTAL);
 		cl.topMargin = Math.max(shl.topMargin, px(12)) + px(8);
 		cl.bottomMargin = px(14);
+		if (full) {
+			cl.width = ViewGroup.LayoutParams.MATCH_PARENT;
+			cl.topMargin = cl.bottomMargin = 0;
+			col.setPadding(px(18), shl.topMargin + px(8), px(18), px(14));
+		}
 		root.addView(col, cl);
 		root.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
 			public android.view.WindowInsets onApplyWindowInsets(View v, android.view.WindowInsets in) {
 				int bh = TopBand.shadeTop(ctx, root);
 				shl.topMargin = bh;
+				if (full) {
+					// clear of the bars, the camera and the band over the page
+					int l, t, r, b;
+					if (android.os.Build.VERSION.SDK_INT >= 30) {
+						android.graphics.Insets s = in.getInsets(android.view.WindowInsets.Type.systemBars() | android.view.WindowInsets.Type.displayCutout());
+						l = s.left;
+						t = s.top;
+						r = s.right;
+						b = s.bottom;
+					} else {
+						l = in.getSystemWindowInsetLeft();
+						t = in.getSystemWindowInsetTop();
+						r = in.getSystemWindowInsetRight();
+						b = in.getSystemWindowInsetBottom();
+					}
+					col.setPadding(px(18) + l, Math.max(bh, t) + px(8), px(18) + r, px(14) + b);
+					shade.requestLayout();
+					return in;
+				}
 				cl.topMargin = Math.max(bh, px(12)) + px(8);
 				shade.requestLayout();
 				col.requestLayout();
@@ -154,7 +181,7 @@ final class BackupPanel {
 		t.setText(title);
 		head.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		// v3.023.03: the (?) of the window
-		if (ctx instanceof android.app.Activity) head.addView(SheetHelp.button((android.app.Activity) ctx, dark, title, title.equals(Tr.t("Diary (log)", "Jurnal")) ? SheetHelp.log() : SheetHelp.backup()));
+		if (!full && ctx instanceof android.app.Activity) head.addView(SheetHelp.button((android.app.Activity) ctx, dark, title, title.equals(Tr.t("Diary (log)", "Jurnal")) ? SheetHelp.log() : SheetHelp.backup()));
 		// Aa: the text-size bar, as on Help.
 		final SizeOverlay sizer = screen != null ? new SizeOverlay(ctx, screen) : null;
 		if (sizer != null) {
@@ -206,12 +233,33 @@ final class BackupPanel {
 			split.addView(body, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
 			col.addView(split, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		} else col.addView(body, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+		if (full && ctx instanceof android.app.Activity) {
+			// the (?) floats over the end of the list, never over the buttons
+			android.view.ViewGroup holder = (android.view.ViewGroup) body.getParent();
+			int at = holder.indexOfChild(body);
+			android.view.ViewGroup.LayoutParams lp = body.getLayoutParams();
+			holder.removeViewAt(at);
+			FrameLayout area = new FrameLayout(ctx);
+			area.addView(body, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+			holder.addView(area, at, lp);
+			final String about = title;
+			HelpButton.add((android.app.Activity) ctx, area, dark, new View.OnClickListener() {
+				public void onClick(View v) {
+					SheetHelp.show((android.app.Activity) ctx, dark, about, SheetHelp.backup());
+				}
+			});
+		}
 		if (sel != null) {
 			ScrollView sv = new ScrollView(ctx);
 			rows = new LinearLayout(ctx);
 			rows.setOrientation(LinearLayout.VERTICAL);
 			rows.setBackground(Glass.cardBg(dark, 18 * dp, dp));
 			sv.addView(rows);
+			if (full) {
+				// room at the end, so the last row comes up over the floating (?)
+				sv.setClipToPadding(false);
+				sv.setPadding(0, 0, 0, px(HelpButton.SIZE + 8));
+			}
 			body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 		}
 		LinearLayout bs = new LinearLayout(ctx);

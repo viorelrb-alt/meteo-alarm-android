@@ -258,7 +258,10 @@ final class DataPorter {
 		final org.json.JSONObject data = o;
 		String when = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US).format(new java.util.Date(o.optLong("time")));
 		Log.i(a, "IMPORT", "fișier din " + when + ", " + o.optString("device") + ", " + o.optString("version"));
-		backupPanel().imports(o, when + " · " + o.optString("device") + " · " + o.optString("version").replace("Meteo Alarm Android ", ""), new BackupPanel.Done() {
+		BackupPanel win = backupPanel();
+		// v3.030.02: the import window fills the screen, except in Farmer 3.0
+		win.full = !(a instanceof FarmActivity && ((FarmActivity) a).onFarm3());
+		win.imports(o, when + " · " + o.optString("device") + " · " + o.optString("version").replace("Meteo Alarm Android ", ""), new BackupPanel.Done() {
 			public void run(Backup.Sel sel, int b) {
 				imported(data, b == 2, sel);
 			}

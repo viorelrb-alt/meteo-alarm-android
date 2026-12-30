@@ -1625,6 +1625,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		final UiKit k = kit();
 		final UiKit.Sheet sh = k.new Sheet(root, "mountain", Tr.t("Lower place", "Loc jos"));
 		sh.compact = true;
+		sh.full = !onFarm3(); // v3.030.02
 		LinearLayout c = k.col();
 		c.addView(k.text(it.name, 15, k.dim, true));
 		double area = it.zones.isEmpty() ? 0 : it.zones.get(0)[2];
