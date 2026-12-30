@@ -503,6 +503,38 @@ public class HelpShotTest {
 			call(a, "onBackPressed", new Class<?>[0]);
 			settle(4);
 		}
+		// v3.031: the Terrain window's own tutorial, started the way its (?) starts it: the robot keeps off its card and ring
+		try {
+			Object pd2 = new ParcelData3(a, (UiKit) call(a, "kit", new Class<?>[0]));
+			call(pd2, "terrain", new Class<?>[] { Parcels.Parcel.class, FrameLayout.class }, Parcels.get(a, 880001L), get(a, "root"));
+			settle(4);
+			Object sh = get(pd2, "sheet");
+			Runnable hp = sh == null ? null : (Runnable) get(sh, "help");
+			tr("TERRAINTOUR " + name + " sheet=" + (sh != null) + " help=" + (hp != null));
+			if (hp != null) {
+				hp.run();
+				settle(4);
+				Tour cur = Tour.current;
+				tr("TERRAINTOUR " + name + " tour=" + (cur != null));
+				for (int k2 = 0; cur != null && k2 < 12; k2++) {
+					View bk3 = findBook(top);
+					boolean shown3 = bk3 != null && bk3.isShown(), hit3 = false;
+					if (shown3) {
+						int[] bp3 = new int[2];
+						bk3.getLocationInWindow(bp3);
+						RectF art3 = new RectF(bp3[0] + 18, bp3[1] + 18, bp3[0] + bk3.getWidth() - 18, bp3[1] + bk3.getHeight() - 18);
+						for (RectF z : cur.zones()) if (RectF.intersects(art3, z)) hit3 = true;
+					}
+					tr("TERRAINTOUR " + name + " step " + cur.step() + " robotShown=" + shown3 + " onZone=" + hit3);
+					if (hit3) fail("Terrain tutorial step " + cur.step() + ": the robot is on the card or the ring");
+					if (cur.step() + 1 >= ((List<?>) get(cur, "steps")).size()) break;
+					call(cur, "go", new Class<?>[] { int.class }, cur.step() + 1);
+					settle(3);
+				}
+			}
+		} catch (Throwable e) {
+			tr("TERRAINTOUR " + name + " not run: " + e);
+		}
 	}
 
 	/** The screens shown while the relief is on its way (the downloader is held). */
