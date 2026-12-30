@@ -59,6 +59,11 @@ final class CropUi {
 
 	private ParcelData3 pd3;
 
+	// v3.030.02: the windows fill the screen in Farmer 2.0 only; Farmer 3.0 keeps its own look
+	private boolean wholeScreen() {
+		return !(a instanceof FarmActivity && ((FarmActivity) a).onFarm3());
+	}
+
 	boolean closeSheet() {
 		if (pd3 != null && pd3.closeSheet()) return true;
 		if (sheet != null && sheet.open()) {
@@ -644,7 +649,7 @@ final class CropUi {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
 		sheet = k.new Sheet(root, "drop", Tr.t("Irrigation", "Irigare"));
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" };
 		final boolean[] m3 = { false };
@@ -762,7 +767,7 @@ final class CropUi {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
 		sheet = k.new Sheet(root, "gauge", Tr.t("Measurement", "Măsurătoare"));
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" };
 		c.addView(dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 4));
@@ -824,7 +829,7 @@ final class CropUi {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
 		sheet = k.new Sheet(root, "spray", Tr.t("Treatment", "Tratament"));
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		final LinearLayout c = k.col();
 		Calendar now = Calendar.getInstance();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" },
@@ -1003,7 +1008,7 @@ final class CropUi {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
 		sheet = k.new Sheet(root, "note", Tr.t("Note", "Notă"));
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		final String[] date = { old != null ? old.date : today() }, where = { old != null ? old.where : "" };
 		c.addView(dateBox(date, Tr.t("Date", "Data")), k.lp(-1, -2, 4));
@@ -1040,7 +1045,7 @@ final class CropUi {
 		if (cr == null || cr.noGdd()) return;
 		String code = st.split() ? Crops.code(p.name, s.code, true) + " " : "";
 		sheet = k.new Sheet(root, "eye", Tr.t("Phase · ", "Faza · ") + code + cr.name());
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		Agro.Days days = CropStore.days(a, p.id);
 		double sum = Crops.sumFilled(cr, s.sow, today(), days, p.lat), total = Crops.total(cr.type, s.mat);
@@ -1091,7 +1096,7 @@ final class CropUi {
 		final Agro.Crop cr = s.crop();
 		String code = st.split() ? " · " + Crops.code(p.name, s.code, true) : "";
 		sheet = k.new Sheet(root, "wheat", Tr.t("Harvest", "Recoltare") + code);
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		final String[] date = { today() };
 		String until = CropStore.phiUntil(a, p.id, st.split() ? String.valueOf(s.code) : "", today());
@@ -1185,7 +1190,7 @@ final class CropUi {
 		final boolean stays = cr.type == Agro.TREES;
 		String code = st.split() ? " · " + Crops.code(p.name, s.code, true) : "";
 		sheet = k.new Sheet(root, "lost", Tr.t("Crop lost", "Cultură pierdută") + code);
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		c.addView(k.text(cr.name() + (s.variety.length() > 0 ? " · " + s.variety : ""), 16, k.ink, true), k.lp(-1, -2, 4));
 		final String[] date = { today() };
@@ -1386,7 +1391,7 @@ final class CropUi {
 		final Crops.State st = CropStore.state(a, p);
 		String[] d = describe(p, st, e);
 		sheet = k.new Sheet(root, d[0], d[1]);
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		if (d[2].length() > 0) c.addView(k.text(d[2], 15, k.ink, false), k.lp(-1, -2, 4));
 		final String[] date = { e.date };
@@ -1406,7 +1411,7 @@ final class CropUi {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
 		sheet = k.new Sheet(root, "history", Tr.t("History · ", "Istoric · ") + p.name);
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		List<Crops.Ev> evs = CropStore.events(a, p.id);
 		// v2.360 (plan phase 9): the harvested crops, one season each
@@ -1514,7 +1519,7 @@ final class CropUi {
 		closeSheet();
 		final List<Crops.Season> list = Crops.seasons(CropStore.events(a, p.id), CropStore.days(a, p.id));
 		sheet = k.new Sheet(root, "history", Tr.t("Seasons · ", "Sezoane · ") + p.name);
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		if (list.size() < 2) {
 			TextView none = k.text(Tr.t("Comparison appears after the second harvest.", "Compararea apare după a doua recoltă."), 15, k.ink, false);
@@ -1628,7 +1633,7 @@ final class CropUi {
 		// the list is newest first: the larger position is the earlier season
 		final Crops.Season x = list.get(Math.max(picked.get(0), picked.get(1))), y = list.get(Math.min(picked.get(0), picked.get(1)));
 		sheet = k.new Sheet(root, "history", Tr.t("Compare seasons", "Compară sezoanele"));
-		sheet.full = true;
+		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		LinearLayout t = k.cardBox();
 		t.setPadding(k.px(12), k.px(6), k.px(12), k.px(6));

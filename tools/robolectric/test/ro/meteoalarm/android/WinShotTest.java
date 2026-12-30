@@ -343,6 +343,14 @@ public class WinShotTest {
 			ui.closeSheet();
 		}
 
+		// Farmer 3.0 opens the same windows: they keep their own look there
+		Object was = get(a, "screen");
+		set(a, "screen", "farm3");
+		ui.note(Parcels.get(a, 7), null);
+		check(!((UiKit.Sheet) get(ui, "sheet")).full, "in Farmer 3.0 the window stays as before");
+		ui.closeSheet();
+		set(a, "screen", was);
+
 		// ticking parcels: the buttons float over the list
 		call(a, "showList", new Class<?>[] {});
 		Method pl = null;

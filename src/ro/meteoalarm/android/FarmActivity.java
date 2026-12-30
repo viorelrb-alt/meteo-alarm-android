@@ -249,6 +249,10 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		fab.setTranslationY(-root.getPaddingBottom() - over);
 	}
 
+	boolean onFarm3() {
+		return screen.equals("farm3");
+	}
+
 	/** v3.021: the coordinates or the split window is the top thing on the screen. */
 	private boolean windowOnTop() {
 		View top = root.getChildCount() > 0 ? root.getChildAt(root.getChildCount() - 1) : null;
