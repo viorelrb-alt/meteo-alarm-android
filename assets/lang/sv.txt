@@ -3433,3 +3433,185 @@ The folder of the copies cannot be reached any more.	Mappen med kopiorna går in
 Choose the folder	Välj mappen
 Choose the folder of your copies, once: Import will show all of them.	Välj mappen med dina kopior en gång: Importen visar dem alla.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	„Exportera till Google Drive“ öppnar Drive-appen direkt. Vid din första „Spara en kopia“ frågar appen en gång efter mappen; därefter visar „Importera från en kopia“ alla kopior i den, de nyaste först.
+Repeats your last irrigation with one tap and saves it.	Upprepar din senaste bevattning med en tryckning och sparar den.
+The day you watered. It is today unless you change it.	Dagen då du bevattnade. Det är i dag om du inte ändrar det.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Hur mycket du gav, i mm eller m³. 1 mm på en hektar är 10 m³ vatten. För m³ behöver appen skiftets yta.
+How you watered, for example “drip, 6 hours”.	Hur du bevattnade, till exempel ”droppbevattning, 6 timmar”.
+The day you measured.	Dagen då du mätte.
+What your own rain gauge showed, in mm.	Vad din egen regnmätare visade, i mm.
+The percent read with your own device.	Procenten avläst med din egen apparat.
+The low and the high of the day, in °C.	Dagens lägsta och högsta temperatur, i °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Tryck på det du såg: frost, hagel, isbark eller stående vatten.
+The estimate for today	Uppskattningen för i dag
+The rain and the low the app estimated for that day, to compare with what you measured.	Regnet och lägsta temperaturen som appen uppskattade för den dagen, att jämföra med det du mätte.
+When you sprayed. It is now unless you change it.	När du sprutade. Det är nu om du inte ändrar det.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Namnet på flaskan eller säcken. Tidigare använda medel finns under ”Använt:” och du väljer dem med en tryckning.
+It is on the label. It helps keep the record of treatments.	Det står på etiketten. Det hjälper till att föra behandlingsjournalen.
+Fungicide, insecticide, herbicide or foliar.	Fungicid, insekticid, herbicid eller bladgödsel.
+Write the amount and pick the unit: l/ha or kg/ha.	Skriv mängden och välj enhet: l/ha eller kg/ha.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Dagarna som måste gå mellan sprutning och skörd, från 0 till 365. Appen kommer ihåg dem och varnar dig.
+The weather	Vädret
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Säger om det var rätt tid att spruta: vinden och om det regnade inom 12 timmar.
+The day of the note.	Dagen för anteckningen.
+What you write	Vad du skriver
+Anything you saw or did that fits no other form.	Allt du såg eller gjorde som inte passar i ett annat formulär.
+Estimated phase	Uppskattat stadium
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Appen uppskattar stadiet efter dagarna sedan sådd. Här ser du vad den tror.
+Another phase?	Ett annat stadium?
+If you see something else in the field, pick the phase you saw.	Om du ser något annat på fältet, välj stadiet du såg.
+The day you saw it.	Dagen då du såg det.
+The day you harvested.	Dagen då du skördade.
+Yield (optional)	Avkastning (valfritt)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	I t/ha eller totalt, som du skriver. Den ingår i jämförelsen av säsonger.
+Moisture and losses	Fukt och förluster
+The grain moisture in % and the losses in kg/ha. Both optional.	Spannmålens fukt i % och förlusterna i kg/ha. Båda valfria.
+For example “crop lodged at the edge”.	Till exempel ”grödan har lagt sig vid kanten”.
+The day you lost the crop.	Dagen då du förlorade grödan.
+The reason	Orsaken
+Pick it from the list. It is required.	Välj den i listan. Den är obligatorisk.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	”Allt” eller ”Del”. För en del skriver du procenten (1–100) och ytan.
+A few words about what happened.	Några ord om vad som hände.
+Change the day of the record.	Ändra dagen för posten.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Lägger posten under ”Raderade” i historiken, varifrån en tryckning återför den.
+Opens the list of the parcel's seasons and lets you compare two of them.	Öppnar skiftets säsongslista och låter dig jämföra två.
+The records	Posterna
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Allt arbete på skiftet, de nyaste först. En tryckning på en post ändrar dess datum eller värden, eller raderar den.
+Nothing yet	Ännu inget
+Irrigations, treatments and notes appear here after you write them.	Bevattningar, behandlingar och anteckningar visas här när du har skrivit dem.
+Deleted	Raderade
+What you deleted is kept here for a while. A tap brings a record back.	Det du raderade sparas här en tid. En tryckning återför en post.
+Pick two seasons	Välj två säsonger
+Tap two seasons to tick them, then press Compare.	Tryck på två säsonger för att markera dem och tryck sedan på Jämför.
+One box, one season	En ruta, en säsong
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Grödan och sorten, avkastningen, sådd och skörd med antal dagar, behandlingarna, bevattningen, regnet och tillväxtgraderna (GDD).
+It turns on when exactly two seasons are ticked.	Den slås på när exakt två säsonger är markerade.
+The second harvest	Den andra skörden
+The comparison appears after the second harvest.	Jämförelsen visas efter den andra skörden.
+The two seasons	De två säsongerna
+The two seasons face to face, each with its period and its number of days.	De två säsongerna mot varandra, var och en med sin period och sitt antal dagar.
+The change between the seasons. Green is more, red is less.	Förändringen mellan säsongerna. Grönt är mer, rött är mindre.
+One bar for each season. The longest bar is the rainier season.	Ett streck per säsong. Det längsta strecket är den regnigare säsongen.
+How warm the season was for the plant. Same kind of bars.	Hur varm säsongen var för växten. Samma slags streck.
+The water you gave. If it is the same in both seasons, one line says so.	Vattnet du gav. Om det är lika i båda säsongerna säger en rad det.
+How many treatments in each season. The same count shows in one line.	Hur många behandlingar i varje säsong. Samma antal visas på en rad.
+The length of each season, from sowing to harvest.	Längden på varje säsong, från sådd till skörd.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Sammanfattningen, de kommande 72 timmarna och dagarna, i Nedladdningar. PDF:en har också behandlingsjournalen.
+The same data as a table you can open in Excel.	Samma uppgifter som en tabell du kan öppna i Excel.
+All the data of the parcel in one archive, as tables for Excel.	Alla skiftets uppgifter i ett arkiv, som tabeller för Excel.
+The parcel	Skiftet
+Pick the parcel you are writing about.	Välj skiftet du skriver om.
+What you note	Vad du noterar
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Sju slag: sprutat, sått, skördat, bevattning, mätning, iakttagelse, anteckning. En tryckning öppnar rätt formulär.
+The product	Medlet
+Pick one of the products you used before. The first one is written in the full form.	Välj ett av medlen du använt tidigare. Det första skrivs i hela formuläret.
+The dose	Dosen
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Den behövs för att spara: skriv mängden och enheten. ”Som förra gången” fyller i den. Man sprutar nu, på hela skiftet.
+Another product	Ett annat medel
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Öppnar hela formuläret: medel, verksamt ämne, slag, datum och karenstid före skörd.
+The crop	Grödan
+What you sow. The area and the day (today) are already filled in.	Vad du sår. Ytan och dagen (i dag) är redan ifyllda.
+Add details	Lägg till detaljer
+Density and rows, and the fertiliser, only if you want to write them.	Täthet och rader samt gödsel, bara om du vill skriva dem.
+Density and row	Täthet och rad
+The density and the distance between rows, in cm.	Tätheten och radavståndet, i cm.
+What you put and how many kg per hectare.	Vad du gav och hur många kg per hektar.
+Opens the full form if it is another crop or another day.	Öppnar hela formuläret om det är en annan gröda eller en annan dag.
+What you saw	Vad du såg
+Weeds, diseases, pests or plants per m².	Ogräs, sjukdomar, skadedjur eller plantor per m².
+Which one and how much	Vilket och hur mycket
+The name, if you know it, and a level: little, some or much.	Namnet, om du vet det, och en nivå: lite, en del eller mycket.
+Counting plants	Räkna plantor
+When you counted, and the number of plants per m² (required).	När du räknade och antalet plantor per m² (obligatoriskt).
+A few words, if you want.	Några ord, om du vill.
+The last copy	Den senaste kopian
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Hur många skiften du har och när den senaste kopian gjordes. ”Ingen kopia ännu” betyder att du inte gjort någon.
+All the parcels or only some of them.	Alla skiften eller bara några.
+A copy on this phone. The next time the window opens where you saved it.	En kopia på den här telefonen. Nästa gång öppnas fönstret där du sparade.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Öppnar appen Google Drive: välj eller skapa mappen och tryck sedan på Spara.
+Sends the copy to someone, by the apps of your phone.	Skickar kopian till någon via telefonens appar.
+Automatic copy	Automatisk kopia
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Av, var 14:e dag, varje månad eller varannan månad. Appen behåller de senaste 4 i sig själv; de försvinner om du tar bort appen. Provskiftena finns inte i dem.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Hämtar tillbaka en kopia. Du väljer: Lägg till behåller det du har, Ersätt gör som i kopian.
+Towns and settings	Platser och inställningar
+The other export: your towns, favourites and settings too.	Den andra exporten: även dina platser, favoriter och inställningar.
+Choose the parcels	Välj skiftena
+Tick what goes into the copy.	Markera vad som ska med i kopian.
+Your choice shows on the “Data selection” button.	Ditt val syns på knappen ”Dataval”.
+The ones the app made by itself.	De som appen gjorde själv.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	De du sparade, i den valda mappen, med datum. Tryck på en för att importera den.
+“Choose a file” opens where you saved the last copy.	”Välj en fil” öppnas där du sparade den senaste kopian.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Lutningen och de lägre platserna, från områdets relief; fungerar utan internet. Öppnar fönstret Terräng.
+The type, the texture and the depth: you write them (the soil map is not in the app).	Typ, textur och djup: du skriver dem själv (jordartskartan finns inte i appen).
+Whether water stands on the parcel and whether you irrigate.	Om vatten står kvar på skiftet och om du bevattnar.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Mullhalt, fosfor och kalium, bara det din analys säger. Inget är obligatoriskt.
+t/ha for the crop on the parcel. It helps estimate the harvest.	t/ha för grödan på skiftet. Hjälper till att uppskatta skörden.
+Crops of past years	Tidigare års grödor
+The year, the crop and the yield; “Add a year” puts one more.	Året, grödan och avkastningen; ”Lägg till år” lägger till ett till.
+What it shows	Vad den visar
+The area of the lower place and the note that water may stand there, estimated from the relief.	Den lägre platsens yta och anmärkningen att vatten kan stå där, uppskattad från reliefen.
+Stands here / does not	Står här / inte
+You say it. It is saved in the parcel data.	Du säger. Det sparas i skiftets uppgifter.
+The trial day	Provdagen
+The day the example parcels “live” in. Tap to change it.	Dagen då exempelskiftena ”lever”. Tryck för att ändra den.
+Ready-made days	Färdiga dagar
+Autumn sowing, spring or harvest: the next such day.	Höstsådd, vår eller skörd: nästa sådan dag.
+What is written	Vad som skrivs
+Only what Fermier 3.0 does with the examples.	Bara det Fermier 3.0 gör med exemplen.
+Saves the log on the phone, to send and read.	Sparar loggen i telefonen, för att skicka och läsa.
+Empties the trial log.	Tömmer provloggen.
+Towns and parcels	Platser och skiften
+Your towns and favourites, the lists of towns and the parcels with their copies.	Dina platser och favoriter, platslistorna och skiftena med deras kopior.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Aviseringarna, uppdateringsläget, widgetarna och resten av det appen gör själv.
+Temperature unit, the clock, the language, the theme and the icons.	Temperaturenheten, klockan, språket, temat och ikonerna.
+Shows while the examples are on: the example parcels and the trial day.	Visas så länge exemplen är på: exempelskiftena och provdagen.
+Hidden mode	Dolt läge
+Settings for tests, kept apart.	Inställningar för tester, hållna för sig.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Jordbrukarläge, behörigheter, loggen, uppdatering, dela appen, Hjälp och Om.
+Reads the lists on GitHub at once and tells you what changed.	Läser listorna på GitHub direkt och säger vad som ändrats.
+Downloads a country's list before a trip, so you have it without internet.	Laddar ner ett lands lista före en resa, så att du har den utan internet.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Länderna vars listor finns i telefonen, med storlek. Papperskorgen raderar en lista; dina platser finns kvar.
+Automatic download	Automatisk nedladdning
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Reglaget stoppar nedladdning av listor vid ankomst till ett annat land. En lista raderas efter 60 dagar utan användning.
+Size and errors	Storlek och fel
+What the app did in the last 30 days, with its size. Errors stay longer.	Vad appen gjort de senaste 30 dagarna, med dess storlek. Felen sparas längre.
+The log	Loggen
+The lines, newest first. A long tap copies a line.	Raderna, de nyaste först. Ett långt tryck kopierar en rad.
+Send and Save	Skicka och spara
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Skicka loggen till någon eller spara den i telefonen. Spara öppnas där du sparade senast.
+The share	Andelen
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Den del av skiftet som den här biten tar. Tomt: räknas ut från linjerna.
+The north-south position of the point.	Punktens läge nord–syd.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Läget öst–väst. Punkten läggs på skiftets kant, närmast dessa koordinater.
+The number of parts	Antal delar
+From 2 up to the maximum shown.	Från 2 till det visade maxvärdet.
+The crop of the part	Delens gröda
+Tap the crop. “None” (for the next crop) leaves the part free.	Tryck på grödan. ”Ingen” (för nästa gröda) lämnar delen ledig.
+Update the list	Uppdatera listan
+The round arrow downloads the list again. Under it you see when it was last updated.	Den runda pilen laddar ner listan igen. Under den ser du när den senast uppdaterades.
+The earthquakes	Jordbävningarna
+The recent earthquakes: Romania first, then Europe and Turkey.	De senaste jordbävningarna: först Rumänien, sedan Europa och Turkiet.
+What it changes	Vad det ändrar
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Att uppdatera från appen kräver behörighet att installera appar. Play Protect varnar för det.
+Turn it on	Slå på
+Turns the mode on. Cancel leaves the update in the browser.	Slår på läget. Avbryt lämnar uppdateringen i webbläsaren.
+The sources	Källorna
+The data, maps, icons, font and methods the app uses, with their licences.	Data, kartor, ikoner, typsnitt och metoder som appen använder, med deras licenser.
+The deleted parcels	De raderade skiftena
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	De finns kvar här i 15 dagar, med datum för raderingen. Sedan försvinner de för alltid.
+The irrigation goes into the history and into the water balance.	Bevattningen hamnar i historiken och i vattenbalansen.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Minst ett värde behövs. Dina ersätter dagens uppskattning i statistiken.
+The treatment goes into the history and into the record of treatments.	Behandlingen hamnar i historiken och i behandlingsjournalen.
+Without text there is nothing to save.	Utan text finns inget att spara.
+The phase you saw shows with a blue dot; the next estimates start from it.	Stadiet du såg visas med en blå punkt; nästa uppskattningar utgår från det.
+The crop goes into the parcel's history and the field rests until the next crop.	Grödan hamnar i skiftets historik och fältet vilar till nästa gröda.
+The loss goes into the parcel's history.	Förlusten hamnar i skiftets historik.
+The record keeps its values and takes the new date.	Posten behåller sina värden och får det nya datumet.
+You see “Sprayed: noted in the journal” and can undo it at once.	Du ser ”Sprutat: antecknat i dagboken” och kan ångra direkt.
+The sowing goes into the journal.	Sådden hamnar i dagboken.
+The observation goes into the journal.	Iakttagelsen hamnar i dagboken.
+Nothing is required: it saves what you wrote.	Inget är obligatoriskt: det sparar det du skrev.
+The examples start as if it were that day.	Exemplen startar som om det vore den dagen.
+The share is kept and the page is drawn again.	Andelen behålls och sidan ritas om.
+The point moves and the lines are drawn again.	Punkten flyttas och linjerna ritas om.
+The parcel is split in that many equal parts, which you can move.	Skiftet delas i lika många lika delar, som du kan flytta.

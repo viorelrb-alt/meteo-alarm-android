@@ -3433,3 +3433,185 @@ The folder of the copies cannot be reached any more.	Папка з копіям�
 Choose the folder	Вибрати папку
 Choose the folder of your copies, once: Import will show all of them.	Один раз виберіть папку з вашими копіями: Імпорт покаже їх усі.
 Export to Google Drive opens the Drive app straight away. At your first “Save a copy”, the app asks once for the folder; after that “Import from a copy” lists every copy in it, newest first.	«Експорт у Google Диск» одразу відкриває застосунок Диск. Під час першого «Зберегти копію» застосунок один раз запитає папку; потім «Імпорт із копії» покаже всі копії в ній, найновіші першими.
+Repeats your last irrigation with one tap and saves it.	Повторює твій останній полив одним дотиком і зберігає його.
+The day you watered. It is today unless you change it.	День, коли ти поливав. Це сьогодні, якщо не зміниш.
+How much you gave, in mm or m³. 1 mm on a hectare is 10 m³ of water. For m³ the app needs the parcel's area.	Скільки ти дав, у мм або м³. 1 мм на гектар — це 10 м³ води. Для м³ застосунку потрібна площа ділянки.
+How you watered, for example “drip, 6 hours”.	Як ти поливав, наприклад «краплинно, 6 годин».
+The day you measured.	День, коли ти вимірював.
+What your own rain gauge showed, in mm.	Що показав твій власний дощомір, у мм.
+The percent read with your own device.	Відсоток, зчитаний твоїм власним приладом.
+The low and the high of the day, in °C.	Мінімум і максимум дня, у °C.
+Tap what you noticed: frost, hail, glaze ice or standing water.	Торкнись того, що помітив: заморозок, град, ожеледь або стояча вода.
+The estimate for today	Оцінка на сьогодні
+The rain and the low the app estimated for that day, to compare with what you measured.	Дощ і мінімум, які застосунок оцінив на цей день, щоб порівняти з твоїми вимірами.
+When you sprayed. It is now unless you change it.	Коли ти обприскував. Це зараз, якщо не зміниш.
+The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.	Назва на пляшці або мішку. Раніше використані засоби є під «Використано:», і ти вибираєш їх дотиком.
+It is on the label. It helps keep the record of treatments.	Вона є на етикетці. Допомагає вести журнал обробок.
+Fungicide, insecticide, herbicide or foliar.	Фунгіцид, інсектицид, гербіцид або позакореневе підживлення.
+Write the amount and pick the unit: l/ha or kg/ha.	Напиши кількість і вибери одиницю: л/га або кг/га.
+The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.	Дні, які мають минути між обприскуванням і збором, від 0 до 365. Застосунок запам’ятовує і попереджає тебе.
+The weather	Погода
+Says whether it was a good time to spray: the wind and whether it rained within 12 hours.	Каже, чи був слушний час для обприскування: вітер і чи йшов дощ протягом 12 годин.
+The day of the note.	День нотатки.
+What you write	Що ти пишеш
+Anything you saw or did that fits no other form.	Усе, що ти побачив або зробив і що не підходить під іншу форму.
+Estimated phase	Орієнтовна фаза
+The app estimates the phase from the days since sowing. Here you see what it thinks.	Застосунок оцінює фазу за днями від сівби. Тут ти бачиш, що він думає.
+Another phase?	Інша фаза?
+If you see something else in the field, pick the phase you saw.	Якщо ти бачиш на полі щось інше, вибери побачену фазу.
+The day you saw it.	День, коли ти це побачив.
+The day you harvested.	День, коли ти збирав урожай.
+Yield (optional)	Урожайність (необов’язково)
+In t/ha or the total, as you write it. It goes into the comparison of seasons.	У т/га або загальна, як напишеш. Вона входить до порівняння сезонів.
+Moisture and losses	Вологість і втрати
+The grain moisture in % and the losses in kg/ha. Both optional.	Вологість зерна у % і втрати в кг/га. І те, й інше необов’язкові.
+For example “crop lodged at the edge”.	Наприклад «посів полягав по краю».
+The day you lost the crop.	День, коли ти втратив культуру.
+The reason	Причина
+Pick it from the list. It is required.	Вибери її зі списку. Вона обов’язкова.
+“All” or “Part”. For a part you write the percent (1–100) and the area.	«Усе» або «Частина». Для частини пишеш відсоток (1–100) і площу.
+A few words about what happened.	Кілька слів про те, що сталося.
+Change the day of the record.	Зміни день запису.
+Puts the record in “Deleted” in the history, where a tap brings it back.	Кладе запис у «Видалені» в історії, звідки дотик повертає його.
+Opens the list of the parcel's seasons and lets you compare two of them.	Відкриває список сезонів ділянки і дає порівняти два.
+The records	Записи
+All the work on the parcel, the newest first. A tap on a record changes its date or its values, or deletes it.	Усі роботи на ділянці, нові першими. Дотик до запису змінює його дату чи значення або видаляє його.
+Nothing yet	Ще нічого
+Irrigations, treatments and notes appear here after you write them.	Поливи, обробки й нотатки з’являються тут після того, як ти їх запишеш.
+Deleted	Видалені
+What you deleted is kept here for a while. A tap brings a record back.	Видалене зберігається тут якийсь час. Дотик повертає запис.
+Pick two seasons	Вибери два сезони
+Tap two seasons to tick them, then press Compare.	Торкнись двох сезонів, щоб позначити їх, потім натисни «Порівняти».
+One box, one season	Одна картка — один сезон
+The crop and the variety, the yield, sowing and harvest with the number of days, the treatments, the irrigation, the rain and the growing degrees (GDD).	Культура й сорт, урожайність, сівба й збір із кількістю днів, обробки, полив, дощ і градуси росту (GDD).
+It turns on when exactly two seasons are ticked.	Вмикається, коли позначено рівно два сезони.
+The second harvest	Другий збір
+The comparison appears after the second harvest.	Порівняння з’являється після другого збору.
+The two seasons	Два сезони
+The two seasons face to face, each with its period and its number of days.	Два сезони віч-на-віч, кожен зі своїм періодом і кількістю днів.
+The change between the seasons. Green is more, red is less.	Зміна між сезонами. Зелене — більше, червоне — менше.
+One bar for each season. The longest bar is the rainier season.	Одна смуга на сезон. Найдовша смуга — дощовіший сезон.
+How warm the season was for the plant. Same kind of bars.	Наскільки теплим був сезон для рослини. Такі самі смуги.
+The water you gave. If it is the same in both seasons, one line says so.	Вода, яку ти дав. Якщо вона однакова в обох сезонах, про це каже один рядок.
+How many treatments in each season. The same count shows in one line.	Скільки обробок у кожному сезоні. Однакове число показано в одному рядку.
+The length of each season, from sowing to harvest.	Тривалість кожного сезону, від сівби до збору.
+The summary, the next 72 hours and the days, in Downloads. The PDF also holds the record of treatments.	Зведення, наступні 72 години й дні, у Завантаженнях. PDF містить і журнал обробок.
+The same data as a table you can open in Excel.	Ті самі дані у вигляді таблиці, яку можна відкрити в Excel.
+All the data of the parcel in one archive, as tables for Excel.	Усі дані ділянки в одному архіві, у вигляді таблиць для Excel.
+The parcel	Ділянка
+Pick the parcel you are writing about.	Вибери ділянку, про яку пишеш.
+What you note	Що ти позначаєш
+Seven kinds: sprayed, sown, harvested, irrigation, measurement, observation, note. A tap opens the right form.	Сім видів: обприскування, сівба, збір, полив, вимірювання, спостереження, нотатка. Дотик відкриває потрібну форму.
+The product	Засіб
+Pick one of the products you used before. The first one is written in the full form.	Вибери один із засобів, які використовував раніше. Перший пишеться в повній формі.
+The dose	Доза
+It is needed to save: write the amount and the unit. “As last time” fills it in. It is sprayed now, on the whole parcel.	Вона потрібна для збереження: напиши кількість і одиницю. «Як минулого разу» заповнює її. Обприскування зараз, на всій ділянці.
+Another product	Інший засіб
+Opens the full form: product, active substance, type, date and the pre-harvest interval.	Відкриває повну форму: засіб, діюча речовина, вид, дата й термін очікування до збору.
+The crop	Культура
+What you sow. The area and the day (today) are already filled in.	Що ти сієш. Площа й день (сьогодні) уже заповнені.
+Add details	Додати подробиці
+Density and rows, and the fertiliser, only if you want to write them.	Густота й ряди, а також добриво — лише якщо хочеш їх записати.
+Density and row	Густота й ряд
+The density and the distance between rows, in cm.	Густота й відстань між рядами, у см.
+What you put and how many kg per hectare.	Що ти вніс і скільки кг на гектар.
+Opens the full form if it is another crop or another day.	Відкриває повну форму, якщо це інша культура або інший день.
+What you saw	Що ти побачив
+Weeds, diseases, pests or plants per m².	Бур’яни, хвороби, шкідники або рослини на м².
+Which one and how much	Який і скільки
+The name, if you know it, and a level: little, some or much.	Назва, якщо знаєш, і рівень: мало, трохи або багато.
+Counting plants	Підрахунок рослин
+When you counted, and the number of plants per m² (required).	Коли ти рахував і кількість рослин на м² (обов’язково).
+A few words, if you want.	Кілька слів, якщо хочеш.
+The last copy	Остання копія
+How many parcels you have and when the last copy was made. “No copy yet” means you made none.	Скільки в тебе ділянок і коли зроблено останню копію. «Копії ще немає» означає, що ти жодної не робив.
+All the parcels or only some of them.	Усі ділянки або лише деякі.
+A copy on this phone. The next time the window opens where you saved it.	Копія на цьому телефоні. Наступного разу вікно відкриється там, де ти зберіг.
+Google Drive	Google Drive
+Opens the Google Drive app: choose or make the folder, then tap Save.	Відкриває застосунок Google Drive: вибери або створи папку, потім торкнись «Зберегти».
+Sends the copy to someone, by the apps of your phone.	Надсилає копію комусь через застосунки твого телефона.
+Automatic copy	Автоматична копія
+Off, every 14 days, monthly or every 2 months. The app keeps the last 4 inside itself; they are lost if you remove the app. The trial parcels are not in them.	Вимк., кожні 14 днів, щомісяця або раз на 2 місяці. Застосунок зберігає останні 4 у собі; вони втрачаються, якщо видалити застосунок. Пробних ділянок у них немає.
+Brings back a copy. You choose: Add keeps what you have, Replace makes it as in the copy.	Повертає копію. Вибираєш ти: «Додати» зберігає те, що є, «Замінити» робить як у копії.
+Towns and settings	Місця й налаштування
+The other export: your towns, favourites and settings too.	Інший експорт: ще й твої місця, обране та налаштування.
+Choose the parcels	Вибери ділянки
+Tick what goes into the copy.	Познач, що ввійде в копію.
+Your choice shows on the “Data selection” button.	Твій вибір видно на кнопці «Вибір даних».
+The ones the app made by itself.	Ті, що застосунок зробив сам.
+The ones you saved, in the folder you chose, with the date. Tap one to import it.	Ті, що ти зберіг у вибрану папку, з датою. Торкнись однієї, щоб імпортувати.
+“Choose a file” opens where you saved the last copy.	«Вибрати файл» відкривається там, де ти зберіг останню копію.
+The slope and the lower places, from the relief of the area; it works without internet. Opens the Terrain window.	Нахил і нижчі місця за рельєфом місцевості; працює без інтернету. Відкриває вікно «Рельєф».
+The type, the texture and the depth: you write them (the soil map is not in the app).	Тип, текстура й глибина: ти пишеш їх сам (карти ґрунтів у застосунку немає).
+Whether water stands on the parcel and whether you irrigate.	Чи стоїть вода на ділянці й чи ти поливаєш.
+Humus, phosphorus and potassium, only what your analysis says. Nothing is required.	Гумус, фосфор і калій, лише те, що каже твій аналіз. Нічого не обов’язково.
+t/ha for the crop on the parcel. It helps estimate the harvest.	т/га для культури на ділянці. Допомагає оцінити збір.
+Crops of past years	Культури минулих років
+The year, the crop and the yield; “Add a year” puts one more.	Рік, культура й урожайність; «Додати рік» додає ще один.
+What it shows	Що показує
+The area of the lower place and the note that water may stand there, estimated from the relief.	Площу нижчого місця й примітку, що там може стояти вода, оцінену за рельєфом.
+Stands here / does not	Стоїть тут / ні
+You say it. It is saved in the parcel data.	Кажеш ти. Зберігається в даних ділянки.
+The trial day	Пробний день
+The day the example parcels “live” in. Tap to change it.	День, у якому «живуть» зразкові ділянки. Торкнись, щоб змінити.
+Ready-made days	Готові дні
+Autumn sowing, spring or harvest: the next such day.	Осіння сівба, весна або збір: найближчий такий день.
+What is written	Що записується
+Only what Fermier 3.0 does with the examples.	Лише те, що Fermier 3.0 робить із прикладами.
+Saves the log on the phone, to send and read.	Зберігає журнал на телефоні, щоб надіслати й прочитати.
+Empties the trial log.	Очищає пробний журнал.
+Towns and parcels	Місця й ділянки
+Your towns and favourites, the lists of towns and the parcels with their copies.	Твої місця й обране, списки місць і ділянки з їхніми копіями.
+Notifications, the update mode, the widgets and the other things the app does by itself.	Сповіщення, режим оновлення, віджети та інше, що застосунок робить сам.
+Temperature unit, the clock, the language, the theme and the icons.	Одиниця температури, годинник, мова, тема й значки.
+Shows while the examples are on: the example parcels and the trial day.	Показується, поки ввімкнено приклади: зразкові ділянки й пробний день.
+Hidden mode	Прихований режим
+Settings for tests, kept apart.	Налаштування для тестів, окремо.
+Farmer mode, permissions, the log, the update, sharing the app, the Help and About.	Режим фермера, дозволи, журнал, оновлення, поділитися застосунком, Довідка та Про застосунок.
+Reads the lists on GitHub at once and tells you what changed.	Одразу читає списки на GitHub і каже, що змінилося.
+Downloads a country's list before a trip, so you have it without internet.	Завантажує список країни перед поїздкою, щоб він був без інтернету.
+The countries whose lists are on the phone, with the size. The bin deletes a list; your own towns stay.	Країни, списки яких на телефоні, з розміром. Кошик видаляє список; твої місця залишаються.
+Automatic download	Автоматичне завантаження
+The switch stops the download of lists on arrival in another country. A list is deleted after 60 days without use.	Перемикач зупиняє завантаження списків у разі прибуття в іншу країну. Список видаляється після 60 днів без використання.
+Size and errors	Розмір і помилки
+What the app did in the last 30 days, with its size. Errors stay longer.	Що застосунок робив останні 30 днів, з його розміром. Помилки зберігаються довше.
+The log	Журнал
+The lines, newest first. A long tap copies a line.	Рядки, нові першими. Довгий дотик копіює рядок.
+Send and Save	Надіслати й зберегти
+Send the log to someone or save it on the phone. Save opens where you saved last time.	Надішли журнал комусь або збережи на телефоні. «Зберегти» відкривається там, де ти зберігав минулого разу.
+The share	Частка
+The part of the parcel this piece takes. Empty: it is worked out from the lines.	Частина ділянки, яку займає цей шматок. Порожньо: обчислюється з ліній.
+The north-south position of the point.	Положення точки північ–південь.
+The east-west position. The point is put on the edge of the parcel, nearest to these coordinates.	Положення схід–захід. Точка ставиться на край ділянки, найближче до цих координат.
+The number of parts	Кількість частин
+From 2 up to the maximum shown.	Від 2 до показаного максимуму.
+The crop of the part	Культура частини
+Tap the crop. “None” (for the next crop) leaves the part free.	Торкнись культури. «Жодної» (для наступної культури) залишає частину вільною.
+Update the list	Оновити список
+The round arrow downloads the list again. Under it you see when it was last updated.	Кругла стрілка знову завантажує список. Під нею видно, коли його востаннє оновлено.
+The earthquakes	Землетруси
+The recent earthquakes: Romania first, then Europe and Turkey.	Недавні землетруси: спершу Румунія, потім Європа й Туреччина.
+What it changes	Що змінює
+Updating from the app needs the permission to install apps. Play Protect warns about it.	Оновлення із застосунку потребує дозволу встановлювати застосунки. Play Protect про це попереджає.
+Turn it on	Увімкнути
+Turns the mode on. Cancel leaves the update in the browser.	Вмикає режим. «Скасувати» залишає оновлення в браузері.
+The sources	Джерела
+The data, maps, icons, font and methods the app uses, with their licences.	Дані, карти, значки, шрифт і методи, які використовує застосунок, з їхніми ліцензіями.
+The deleted parcels	Видалені ділянки
+They stay here 15 days, with the date they were deleted. After that they are gone for good.	Вони залишаються тут 15 днів, з датою видалення. Потім зникають назавжди.
+The irrigation goes into the history and into the water balance.	Полив потрапляє в історію й у водний баланс.
+At least one value is needed. Yours replace the estimate of that day in the statistics.	Потрібне хоча б одне значення. Твої замінюють оцінку цього дня в статистиці.
+The treatment goes into the history and into the record of treatments.	Обробка потрапляє в історію й у журнал обробок.
+Without text there is nothing to save.	Без тексту нема що зберігати.
+The phase you saw shows with a blue dot; the next estimates start from it.	Побачена фаза показана синьою точкою; наступні оцінки починаються з неї.
+The crop goes into the parcel's history and the field rests until the next crop.	Культура потрапляє в історію ділянки, а поле відпочиває до наступної культури.
+The loss goes into the parcel's history.	Втрата потрапляє в історію ділянки.
+The record keeps its values and takes the new date.	Запис зберігає свої значення й отримує нову дату.
+You see “Sprayed: noted in the journal” and can undo it at once.	Ти бачиш «Обприскано: записано в журнал» і можеш одразу скасувати.
+The sowing goes into the journal.	Сівба потрапляє в журнал.
+The observation goes into the journal.	Спостереження потрапляє в журнал.
+Nothing is required: it saves what you wrote.	Нічого не обов’язково: зберігається те, що ти написав.
+The examples start as if it were that day.	Приклади стартують так, ніби це той день.
+The share is kept and the page is drawn again.	Частка зберігається, і сторінка перемальовується.
+The point moves and the lines are drawn again.	Точка зсувається, і лінії перемальовуються.
+The parcel is split in that many equal parts, which you can move.	Ділянка ділиться на стільки рівних частин, які можна пересувати.
