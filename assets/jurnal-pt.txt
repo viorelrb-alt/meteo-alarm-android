@@ -1,8 +1,6 @@
 Versão atual: v.3.031 · 30.12.2026
-Versão atual: v.3.030.03 · 30.12.2026
 » Em resumo, o que traz esta versão:
 »+ 3.031 @book Guia do agricultor|O robô pergunta o que quer fazer.
-Versão atual: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Tutorial nas janelas|Toca em (?) e as zonas da janela iluminam-se uma a uma, com explicações.
 »+ 3.030 @f3 Um diário mais completo|Anote mais na sementeira e na colheita, e o que vê no campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Registe pulverização, sementeira e colheita com poucos toques.

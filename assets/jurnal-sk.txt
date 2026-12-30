@@ -1,8 +1,6 @@
 Súčasná verzia: v.3.031 · 30.12.2026
-Súčasná verzia: v.3.030.03 · 30.12.2026
 » Stručne, čo prináša táto verzia:
 »+ 3.031 @book Sprievodca pre farmára|Robot sa pýta, čo chcete robiť.
-Súčasná verzia: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Návod v oknách|Ťukni na (?) a časti okna sa postupne rozsvietia s vysvetlením.
 »+ 3.030 @f3 Úplnejší denník|Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmár 3.0|Postrek, sejbu a zber zapíšete niekoľkými ťuknutiami.

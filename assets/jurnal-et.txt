@@ -1,8 +1,6 @@
 Praegune versioon: v.3.031 · 30.12.2026
-Praegune versioon: v.3.030.03 · 30.12.2026
 » Lühidalt, mida see versioon toob:
 »+ 3.031 @book Põllumehe juhend|Robot küsib, mida soovite teha.
-Praegune versioon: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Juhend akendes|Puuduta (?) ja akna osad süttivad ükshaaval selgitustega.
 »+ 3.030 @f3 Põhjalikum päevik|Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
 »+ 3.020 @f3 Talunik 3.0|Märkige pritsimine, külv ja saak mõne puudutusega.

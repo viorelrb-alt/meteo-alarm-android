@@ -1,8 +1,6 @@
 Nykyinen versio: v.3.031 · 30.12.2026
-Nykyinen versio: v.3.030.03 · 30.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »+ 3.031 @book Viljelijän opas|Robotti kysyy, mitä haluat tehdä.
-Nykyinen versio: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Opas ikkunoissa|Napauta (?), niin ikkunan osat syttyvät yksi kerrallaan selityksineen.
 »+ 3.030 @f3 Kattavampi päiväkirja|Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
 »+ 3.020 @f3 Viljelijä 3.0|Kirjaa ruiskutus, kylvö ja sato muutamalla napautuksella.

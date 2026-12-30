@@ -1,8 +1,6 @@
 Versione attuale: v.3.031 · 30.12.2026
-Versione attuale: v.3.030.03 · 30.12.2026
 » In breve, cosa porta questa versione:
 »+ 3.031 @book Guida per l'agricoltore|Il robot chiede cosa vuoi fare.
-Versione attuale: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Tutorial nelle finestre|Tocca (?) e le zone della finestra si illuminano una a una, con spiegazioni.
 »+ 3.030 @f3 Un diario più completo|Annota di più a semina e raccolto, e ciò che vedi in campo (Fermier 3.0).
 »+ 3.020 @f3 Agricoltore 3.0|Annota trattamenti, semina e raccolto in pochi tocchi.

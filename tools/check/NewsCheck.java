@@ -52,6 +52,23 @@ public class NewsCheck {
 		for (java.io.File f : new java.io.File("assets").listFiles()) if (f.getName().startsWith("jurnal-")) {
 			logs++;
 			ok(now.matcher(Files.readAllLines(f.toPath()).get(0)).find(), "first line of " + f.getName() + " is not v." + m.group(1));
+			// only one "current version" line (a merge once left the old one under the new)
+			int cur = 0;
+			java.util.regex.Pattern curP = java.util.regex.Pattern.compile("^[^»=\\-+*#].* v\\.\\d+\\.\\d+(\\.\\d+)? · \\d\\d\\.\\d\\d\\.\\d{4}$");
+			for (String ln : Files.readAllLines(f.toPath())) if (curP.matcher(ln).find()) cur++;
+			ok(cur == 1, f.getName() + " has " + cur + " lines with the current version");
+		}
+		// every version named in the change log is in the notes of the running version, in every language
+		{
+			java.util.Set<String> vers = new java.util.TreeSet<String>();
+			java.util.regex.Pattern vp = java.util.regex.Pattern.compile("^»[+*] (\\d+\\.\\d+(\\.\\d+)?) ");
+			for (String ln : Files.readAllLines(Paths.get("assets/jurnal-ro.txt"))) {
+				java.util.regex.Matcher vm = vp.matcher(ln);
+				if (vm.find() && vm.group(1).compareTo("3.029") >= 0) vers.add(vm.group(1));
+			}
+			String nt = new String(Files.readAllBytes(Paths.get("dist/notes-v" + m.group(1) + ".md")), "UTF-8");
+			String[] secs = nt.split("(?m)^(?=## )");
+			for (int q = 1; q < secs.length; q++) for (String v : vers) ok(secs[q].contains("#### v" + v + "\n"), "the notes of " + secs[q].split("\n")[0] + " miss v" + v);
 		}
 		ok(logs == 28, "28 change logs: " + logs);
 		String[] log = Files.readAllLines(Paths.get("assets/jurnal-ro.txt")).toArray(new String[0]);

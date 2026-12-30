@@ -1,8 +1,6 @@
 Leagan reatha: v.3.031 · 30.12.2026
-Leagan reatha: v.3.030.03 · 30.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »+ 3.031 @book Treoir don fheirmeoir|Fiafraíonn an róbat cad ba mhaith leat a dhéanamh.
-Leagan reatha: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Teagaisc sna fuinneoga|Tapáil (?) agus soilsíonn codanna na fuinneoige ceann i ndiaidh a chéile, le míniú.
 »+ 3.030 @f3 Dialann níos iomláine|Scríobh níos mó ag an gcur agus ag an mbaint, agus a bhfeiceann tú sa pháirc (Fermier 3.0).
 »+ 3.020 @f3 Feirmeoir 3.0|Breac síos spraeáil, cur agus fómhar le cúpla tapáil.

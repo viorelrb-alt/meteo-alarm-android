@@ -1,8 +1,6 @@
 Obecna wersja: v.3.031 · 30.12.2026
-Obecna wersja: v.3.030.03 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
 »+ 3.031 @book Przewodnik dla rolnika|Robot pyta, co chcesz zrobić.
-Obecna wersja: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Samouczek w oknach|Dotknij (?), a części okna rozjaśniają się po kolei, z objaśnieniami.
 »+ 3.030 @f3 Pełniejszy dziennik|Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
 »+ 3.020 @f3 Rolnik 3.0|Zapisz oprysk, siew i zbiór kilkoma dotknięciami.

@@ -1,8 +1,6 @@
 Huidige versie: v.3.031 · 30.12.2026
-Huidige versie: v.3.030.03 · 30.12.2026
 » Kort gezegd, wat deze versie brengt:
 »+ 3.031 @book Gids voor de boer|De robot vraagt wat u wilt doen.
-Huidige versie: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Uitleg in vensters|Tik op (?) en de delen van het venster lichten een voor een op, met uitleg.
 »+ 3.030 @f3 Een voller logboek|Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
 »+ 3.020 @f3 Boer 3.0|Noteer spuiten, zaaien en oogst met een paar tikken.

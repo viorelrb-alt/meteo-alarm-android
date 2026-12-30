@@ -1,8 +1,6 @@
 Jelenlegi verzió: v.3.031 · 30.12.2026
-Jelenlegi verzió: v.3.030.03 · 30.12.2026
 » Röviden, mit hoz ez a verzió:
 »+ 3.031 @book Útmutató gazdáknak|A robot megkérdezi, mit szeretne tenni.
-Jelenlegi verzió: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Útmutató az ablakokban|Érintsd meg a (?) jelet, és az ablak részei sorban kivilágosodnak, magyarázattal.
 »+ 3.030 @f3 Teljesebb napló|Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 »+ 3.020 @f3 Gazda 3.0|A permetezést, vetést és aratást néhány érintéssel jegyezheti fel.

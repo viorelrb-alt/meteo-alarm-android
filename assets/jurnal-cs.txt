@@ -1,8 +1,6 @@
 Současná verze: v.3.031 · 30.12.2026
-Současná verze: v.3.030.03 · 30.12.2026
 » Stručně, co přináší tato verze:
 »+ 3.031 @book Průvodce pro zemědělce|Robot se ptá, co chcete dělat.
-Současná verze: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Návod v oknech|Klepni na (?) a části okna se postupně rozsvítí s vysvětlením.
 »+ 3.030 @f3 Úplnější deník|Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmář 3.0|Postřik, setí a sklizeň zapíšete několika klepnutími.

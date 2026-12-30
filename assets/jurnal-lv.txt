@@ -1,8 +1,6 @@
 Pašreizējā versija: v.3.031 · 30.12.2026
-Pašreizējā versija: v.3.030.03 · 30.12.2026
 » Īsumā, ko sniedz šī versija:
 »+ 3.031 @book Lauksaimnieka pavadonis|Robots jautā, ko vēlaties darīt.
-Pašreizējā versija: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Pamācība logos|Pieskaries (?) un loga daļas pa vienai iedegas ar paskaidrojumiem.
 »+ 3.030 @f3 Pilnīgāks žurnāls|Sējot un novācot pierakstiet vairāk un to, ko redzat laukā (Fermier 3.0).
 »+ 3.020 @f3 Zemnieks 3.0|Atzīmējiet smidzināšanu, sēju un ražu ar dažiem pieskārieniem.

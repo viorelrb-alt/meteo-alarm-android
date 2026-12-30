@@ -1,8 +1,6 @@
 Trenutačna verzija: v.3.031 · 30.12.2026
-Trenutačna verzija: v.3.030.03 · 30.12.2026
 » Ukratko, što donosi ova verzija:
 »+ 3.031 @book Vodič za poljoprivrednika|Robot pita što želite učiniti.
-Trenutačna verzija: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Vodič u prozorima|Dodirni (?) i dijelovi prozora redom se osvijetle, uz objašnjenja.
 »+ 3.030 @f3 Potpuniji dnevnik|Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
 »+ 3.020 @f3 Poljoprivrednik 3.0|Zabilježite prskanje, sjetvu i žetvu s nekoliko dodira.

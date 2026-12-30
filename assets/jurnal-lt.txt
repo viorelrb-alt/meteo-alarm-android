@@ -1,8 +1,6 @@
 Dabartinė versija: v.3.031 · 30.12.2026
-Dabartinė versija: v.3.030.03 · 30.12.2026
 » Trumpai, ką atneša ši versija:
 »+ 3.031 @book Ūkininko gidas|Robotas klausia, ką norite daryti.
-Dabartinė versija: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Pamoka languose|Palies (?) ir lango dalys po vieną sušvinta su paaiškinimais.
 »+ 3.030 @f3 Išsamesnis žurnalas|Sėjant ir nuimant derlių įrašykite daugiau ir tai, ką matote lauke (Fermier 3.0).
 »+ 3.020 @f3 Ūkininkas 3.0|Purškimą, sėją ir derlių pažymėkite keliais palietimais.

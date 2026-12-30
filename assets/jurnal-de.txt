@@ -1,8 +1,6 @@
 Aktuelle Version: v.3.031 · 30.12.2026
-Aktuelle Version: v.3.030.03 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
 »+ 3.031 @book Ratgeber für Landwirte|Der Roboter fragt, was Sie tun möchten.
-Aktuelle Version: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Anleitung in Fenstern|Tippe auf (?) und die Teile des Fensters leuchten nacheinander auf, mit Erklärungen.
 »+ 3.030 @f3 Volleres Journal|Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 »+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.

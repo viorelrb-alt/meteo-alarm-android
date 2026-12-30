@@ -1,8 +1,6 @@
 Nuværende version: v.3.031 · 30.12.2026
-Nuværende version: v.3.030.03 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
 »+ 3.031 @book Guide til landmanden|Robotten spørger, hvad du vil gøre.
-Nuværende version: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Vejledning i vinduer|Tryk på (?), og vinduets dele lyser op én efter én med forklaringer.
 »+ 3.030 @f3 En fyldigere journal|Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 »+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.

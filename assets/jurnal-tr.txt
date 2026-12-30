@@ -1,8 +1,6 @@
 Geçerli sürüm: v.3.031 · 30.12.2026
-Geçerli sürüm: v.3.030.03 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »+ 3.031 @book Çiftçi rehberi|Robot ne yapmak istediğinizi sorar.
-Geçerli sürüm: v.3.030.06 · 30.12.2026
 »+ 3.030.06 @help Pencerelerde rehber|(?) simgesine dokun, pencerenin bölümleri sırayla ışıklanır ve açıklanır.
 »+ 3.030 @f3 Daha kapsamlı günlük|Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
 »+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
