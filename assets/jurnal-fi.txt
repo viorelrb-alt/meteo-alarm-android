@@ -1,4 +1,5 @@
 Nykyinen versio: v.3.031 · 30.12.2026
+Nykyinen versio: v.3.030.03 · 30.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »+ 3.031 @book Viljelijän opas|Robotti kysyy, mitä haluat tehdä.
 »+ 3.030 @f3 Kattavampi päiväkirja|Kirjaa enemmän kylvössä ja korjuussa sekä mitä näet pellolla (Fermier 3.0).
@@ -10,6 +11,7 @@ Nykyinen versio: v.3.031 · 30.12.2026
 »+ 3.027 @flag Paikkakunnan kuvake|Tunnistat kodin, työn tai mökin yhdellä silmäyksellä.
 »+ 3.029 @info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
 »* 3.031 Viljelijän opas
+»* 3.030.03 Korjauksia ja vakaampi toiminta
 »* 3.030.02 Käyttöliittymän parannuksia
 »* 3.030.01 Korjauksia ja vakaampi toiminta
 »* 3.029.01 Käyttöliittymän parannuksia

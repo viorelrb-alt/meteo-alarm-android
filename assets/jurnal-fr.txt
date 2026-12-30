@@ -1,4 +1,5 @@
 Version actuelle : v.3.031 · 30.12.2026
+Version actuelle : v.3.030.03 · 30.12.2026
 » En bref, ce qu’apporte cette version :
 »+ 3.031 @book Guide de l'agriculteur|Le robot demande ce que vous voulez faire.
 »+ 3.030 @f3 Un journal plus complet|Notez plus au semis et à la récolte, et ce que vous voyez au champ (Fermier 3.0).
@@ -10,6 +11,7 @@ Version actuelle : v.3.031 · 30.12.2026
 »+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
 »+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
 »* 3.031 Guide de l'agriculteur
+»* 3.030.03 Corrections et fonctionnement plus stable
 »* 3.030.02 Améliorations de l’interface
 »* 3.030.01 Corrections et fonctionnement plus stable
 »* 3.029.01 Améliorations de l’interface

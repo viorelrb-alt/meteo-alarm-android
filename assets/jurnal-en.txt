@@ -1,4 +1,5 @@
 Current version: v.3.031 · 30.12.2026
+Current version: v.3.030.03 · 30.12.2026
 » In short, what this version brings:
 »+ 3.031 @book Guide for the farmer|The robot asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 A fuller journal|Write more at sowing and harvest, and note what you see in the field (Fermier 3.0).
@@ -10,6 +11,7 @@ Current version: v.3.031 · 30.12.2026
 »+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
 »+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
 »* 3.031 Guide for the farmer
+»* 3.030.03 Fixes and more stable running
 »* 3.030.02 Interface improvements
 »* 3.030.01 Fixes and more stable running
 »* 3.029.01 Interface improvements

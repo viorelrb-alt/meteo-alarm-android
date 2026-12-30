@@ -13,6 +13,9 @@ Funcții noi:
 - Ghid pentru fermier: Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită, îți arată ce poți completa acolo și îți explică ce înseamnă o cifră, de unde vine și când s-a actualizat. Îl muți cu degetul, iar panoul rămâne mereu în ecran. Îl oprești din panou sau din Setări › Ghid pentru fermier.
 * ui
 - Ghid pentru fermier
+#### v3.030.03
+* fix
+- Corecturi și funcționare mai stabilă
 #### v3.030.02
 * ui
 - Îmbunătățiri ale interfeței
@@ -44,6 +47,9 @@ Improvements:
 - Guide for the farmer: The robot asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 * ui
 - Guide for the farmer
+#### v3.030.03
+* fix
+- Fixes and more stable running
 #### v3.030.02
 * ui
 - Interface improvements
@@ -78,6 +84,9 @@ Improvements:
 - Водач за фермера: На страниците на фермера робот пита какво искате да направите, води ви до правилния прозорец и след запазване пита какво още. Докоснете го, за да попитате какво означава число, откъде идва и кога е обновено. Задръжте и плъзнете за преместване. „Спри водача“ в него или ⚙︎ › Водач за фермера го изключва и включва. Никога не записва нищо сам: запазвате само вие.
 * ui
 - Водач за фермера
+#### v3.030.03
+* fix
+- Корекции и по-стабилна работа
 #### v3.030.02
 * ui
 - Подобрения в интерфейса
@@ -109,6 +118,9 @@ Vylepšení:
 - Průvodce pro zemědělce: Na stránkách zemědělce se robot ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na něj a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v něm nebo ⚙︎ › Průvodce pro zemědělce ho vypne a zapne. Nikdy sám nic nezapisuje: ukládáte jen vy.
 * ui
 - Průvodce pro zemědělce
+#### v3.030.03
+* fix
+- Opravy a stabilnější chod
 #### v3.030.02
 * ui
 - Vylepšení rozhraní
@@ -140,6 +152,9 @@ Forbedringer:
 - Guide til landmanden: På landmandens sider spørger en rund bog, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
 * ui
 - Guide til landmanden
+#### v3.030.03
+* fix
+- Rettelser og mere stabil drift
 #### v3.030.02
 * ui
 - Forbedringer af brugerfladen
@@ -171,6 +186,9 @@ Verbesserungen:
 - Ratgeber für Landwirte: Auf den Landwirt-Seiten fragt ein Roboter, was Sie tun möchten, bringt Sie zum richtigen Fenster und fragt nach dem Speichern, was noch. Tippen Sie ihn an, um zu fragen, was eine Zahl bedeutet, woher sie kommt und wann sie aktualisiert wurde. Gedrückt halten und ziehen zum Verschieben. „Ratgeber beenden“ darin oder ⚙︎ › Ratgeber für Landwirte schaltet ihn aus und ein. Er schreibt nie selbst etwas: Nur Sie speichern.
 * ui
 - Ratgeber für Landwirte
+#### v3.030.03
+* fix
+- Korrekturen und stabilerer Betrieb
 #### v3.030.02
 * ui
 - Verbesserungen der Oberfläche
@@ -202,6 +220,9 @@ Verbesserungen:
 - Οδηγός για τον αγρότη: Στις σελίδες του αγρότη ένα ρομπότ ρωτά τι θέλετε να κάνετε, σας πάει στο σωστό παράθυρο και μετά την αποθήκευση ρωτά τι άλλο. Αγγίξτε το για να ρωτήσετε τι σημαίνει ένας αριθμός, από πού προέρχεται και πότε ενημερώθηκε. Κρατήστε και σύρετε για μετακίνηση. Το «Διακοπή οδηγού» μέσα του ή το ⚙︎ › Οδηγός για τον αγρότη το κλείνει και το ανοίγει. Δεν γράφει ποτέ τίποτα μόνο του: αποθηκεύετε μόνο εσείς.
 * ui
 - Οδηγός για τον αγρότη
+#### v3.030.03
+* fix
+- Διορθώσεις και πιο σταθερή λειτουργία
 #### v3.030.02
 * ui
 - Βελτιώσεις στο περιβάλλον χρήσης
@@ -233,6 +254,9 @@ Mejoras:
 - Guía para el agricultor: En las páginas del agricultor, un robot pregunta qué quieres hacer, te lleva a la ventana adecuada y, al guardar, pregunta qué más. Tócalo para preguntar qué significa una cifra, de dónde viene y cuándo se actualizó. Mantén pulsado y arrastra para moverlo. «Detener la guía» en él, o ⚙︎ › Guía para el agricultor, lo apaga y lo enciende. Nunca escribe nada por sí mismo: solo guardas tú.
 * ui
 - Guía para el agricultor
+#### v3.030.03
+* fix
+- Correcciones y funcionamiento más estable
 #### v3.030.02
 * ui
 - Mejoras de la interfaz
@@ -264,6 +288,9 @@ Täiustused:
 - Põllumehe juhend: Põllumehe lehtedel küsib robot, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 * ui
 - Põllumehe juhend
+#### v3.030.03
+* fix
+- Parandused ja stabiilsem töö
 #### v3.030.02
 * ui
 - Kasutajaliidese täiustused
@@ -295,6 +322,9 @@ Parannukset:
 - Viljelijän opas: Viljelijän sivuilla robotti kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.
 * ui
 - Viljelijän opas
+#### v3.030.03
+* fix
+- Korjauksia ja vakaampi toiminta
 #### v3.030.02
 * ui
 - Käyttöliittymän parannuksia
@@ -326,6 +356,9 @@ Améliorations:
 - Guide de l'agriculteur: Sur les pages Agriculteur, un robot demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.
 * ui
 - Guide de l'agriculteur
+#### v3.030.03
+* fix
+- Corrections et fonctionnement plus stable
 #### v3.030.02
 * ui
 - Améliorations de l’interface
@@ -357,6 +390,9 @@ Feabhsúcháin:
 - Treoir don fheirmeoir: Ar leathanaigh an fheirmeora fiafraíonn róbat cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
 * ui
 - Treoir don fheirmeoir
+#### v3.030.03
+* fix
+- Ceartúcháin agus oibriú níos cobhsaí
 #### v3.030.02
 * ui
 - Feabhsuithe ar an gcomhéadan
@@ -388,6 +424,9 @@ Poboljšanja:
 - Vodič za poljoprivrednika: Na stranicama poljoprivrednika robot pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite ga da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njemu ili ⚙︎ › Vodič za poljoprivrednika isključuje ga i uključuje. Nikad sam ništa ne zapisuje: spremate samo vi.
 * ui
 - Vodič za poljoprivrednika
+#### v3.030.03
+* fix
+- Ispravci i stabilniji rad
 #### v3.030.02
 * ui
 - Poboljšanja sučelja
@@ -419,6 +458,9 @@ Fejlesztések:
 - Útmutató gazdáknak: A gazda oldalakon egy robot megkérdezi, mit szeretne tenni, a megfelelő ablakhoz viszi, és mentés után megkérdezi, mi még. Érintse meg, hogy megkérdezze, mit jelent egy szám, honnan van és mikor frissült. Tartsa nyomva és húzza az áthelyezéshez. Az „Útmutató leállítása” benne, vagy a ⚙︎ › Útmutató gazdáknak ki- és bekapcsolja. Soha nem ír semmit magától: csak Ön ment.
 * ui
 - Útmutató gazdáknak
+#### v3.030.03
+* fix
+- Javítások és stabilabb működés
 #### v3.030.02
 * ui
 - A felület fejlesztései
@@ -450,6 +492,9 @@ Miglioramenti:
 - Guida per l'agricoltore: Nelle pagine dell'agricoltore un robot chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
 * ui
 - Guida per l'agricoltore
+#### v3.030.03
+* fix
+- Correzioni e funzionamento più stabile
 #### v3.030.02
 * ui
 - Miglioramenti dell’interfaccia
@@ -481,6 +526,9 @@ Patobulinimai:
 - Ūkininko gidas: Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
 * ui
 - Ūkininko gidas
+#### v3.030.03
+* fix
+- Pataisymai ir stabilesnis veikimas
 #### v3.030.02
 * ui
 - Sąsajos patobulinimai
@@ -512,6 +560,9 @@ Uzlabojumi:
 - Lauksaimnieka pavadonis: Lauksaimnieka lapās robots jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tam, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tas nekad pats neko neraksta: saglabājat tikai jūs.
 * ui
 - Lauksaimnieka pavadonis
+#### v3.030.03
+* fix
+- Labojumi un stabilāka darbība
 #### v3.030.02
 * ui
 - Saskarnes uzlabojumi
@@ -543,6 +594,9 @@ Titjib:
 - Gwida għall-bidwi: Fil-paġni tal-bidwi robot jistaqsi x’tixtieq tagħmel, jeħodok lejn it-tieqa t-tajba u wara s-sejvjar jistaqsi x’aktar. Messu biex tistaqsi xi jfisser numru, minn fejn ġej u meta ġie aġġornat. Żomm u kaxkar biex tmexxih. “Waqqaf il-gwida” fih jew ⚙︎ › Gwida għall-bidwi jitfih u jixgħelu. Qatt ma jikteb xejn waħdu: int biss issejvja.
 * ui
 - Gwida għall-bidwi
+#### v3.030.03
+* fix
+- Tiswijiet u tħaddim aktar stabbli
 #### v3.030.02
 * ui
 - Titjib fl-interfaċċja
@@ -574,6 +628,9 @@ Verbeteringen:
 - Gids voor de boer: Op de boerenpagina's vraagt een robot wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet hem uit en aan. Hij schrijft nooit zelf iets: alleen u slaat op.
 * ui
 - Gids voor de boer
+#### v3.030.03
+* fix
+- Fouten hersteld en stabielere werking
 #### v3.030.02
 * ui
 - Verbeteringen aan de interface
@@ -605,6 +662,9 @@ Ulepszenia:
 - Przewodnik dla rolnika: Na stronach rolnika robot pyta, co chcesz zrobić, prowadzi do właściwego okna, a po zapisaniu pyta, co jeszcze. Dotknij go, aby zapytać, co znaczy liczba, skąd pochodzi i kiedy ją zaktualizowano. Przytrzymaj i przeciągnij, aby przesunąć. „Zatrzymaj przewodnik” w nim lub ⚙︎ › Przewodnik dla rolnika wyłącza go i włącza. Nigdy nie zapisuje niczego sam: zapisujesz tylko Ty.
 * ui
 - Przewodnik dla rolnika
+#### v3.030.03
+* fix
+- Poprawki i stabilniejsze działanie
 #### v3.030.02
 * ui
 - Ulepszenia interfejsu
@@ -636,6 +696,9 @@ Melhorias:
 - Guia do agricultor: Nas páginas do agricultor, um robô pergunta o que quer fazer, leva-o à janela certa e, depois de guardar, pergunta o que mais. Toque nele para perguntar o que significa um número, de onde vem e quando foi atualizado. Mantenha pressionado e arraste para o mover. «Parar o guia» nele, ou ⚙︎ › Guia do agricultor, desliga-o e liga-o. Nunca escreve nada sozinho: só você guarda.
 * ui
 - Guia do agricultor
+#### v3.030.03
+* fix
+- Correções e funcionamento mais estável
 #### v3.030.02
 * ui
 - Melhorias na interface
@@ -667,6 +730,9 @@ Melhorias:
 - Помощник фермера: На страницах фермера робот спрашивает, что вы хотите сделать, ведёт к нужному окну и после сохранения спрашивает, что ещё. Коснитесь его, чтобы спросить, что значит число, откуда оно и когда обновлено. Удерживайте и тяните, чтобы переместить. «Остановить помощника» в нём или ⚙︎ › Помощник фермера выключает и включает его. Он никогда ничего не записывает сам: сохраняете только вы.
 * ui
 - Помощник фермера
+#### v3.030.03
+* fix
+- Исправления и более стабильная работа
 #### v3.030.02
 * ui
 - Улучшения интерфейса
@@ -698,6 +764,9 @@ Vylepšenia:
 - Sprievodca pre farmára: Na stránkach farmára sa robot pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na neho a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v ňom alebo ⚙︎ › Sprievodca pre farmára ho vypne a zapne. Nikdy sám nič nezapisuje: ukladáte len vy.
 * ui
 - Sprievodca pre farmára
+#### v3.030.03
+* fix
+- Opravy a stabilnejší chod
 #### v3.030.02
 * ui
 - Vylepšenia rozhrania
@@ -729,6 +798,9 @@ Izboljšave:
 - Vodnik za kmeta: Na straneh kmeta robot vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite ga in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njem ali ⚙︎ › Vodnik za kmeta ga izklopi in vklopi. Nikoli sam ničesar ne zapiše: shranite le vi.
 * ui
 - Vodnik za kmeta
+#### v3.030.03
+* fix
+- Popravki in stabilnejše delovanje
 #### v3.030.02
 * ui
 - Izboljšave vmesnika
@@ -760,6 +832,9 @@ Izboljšave:
 - Водич за пољопривредника: На страницама пољопривредника робот пита шта желите да урадите, води вас до правог прозора и после чувања пита шта још. Додирните га да питате шта број значи, одакле долази и када је ажуриран. Држите и превуците за померање. „Заустави водич“ у њему или ⚙︎ › Водич за пољопривредника искључује га и укључује. Никад сам ништа не записује: чувате само ви.
 * ui
 - Водич за пољопривредника
+#### v3.030.03
+* fix
+- Исправке и стабилнији рад
 #### v3.030.02
 * ui
 - Побољшања интерфејса
@@ -791,6 +866,9 @@ Förbättringar:
 - Guide för lantbrukaren: På lantbrukarens sidor frågar en robot vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.
 * ui
 - Guide för lantbrukaren
+#### v3.030.03
+* fix
+- Rättningar och stabilare drift
 #### v3.030.02
 * ui
 - Förbättringar av gränssnittet
@@ -822,6 +900,9 @@ Yeni özellikler:
 - Çiftçi rehberi: Çiftçi sayfalarında bir robot ne yapmak istediğinizi sorar, sizi doğru pencereye götürür ve kaydettikten sonra başka ne istediğinizi sorar. Bir sayının ne anlama geldiğini, nereden geldiğini ve ne zaman güncellendiğini sormak için dokunun. Taşımak için basılı tutup sürükleyin. İçindeki “Rehberi durdur” ya da ⚙︎ › Çiftçi rehberi onu kapatır ve açar. Kendi başına asla bir şey yazmaz: yalnızca siz kaydedersiniz.
 * ui
 - Çiftçi rehberi
+#### v3.030.03
+* fix
+- Düzeltmeler ve daha kararlı çalışma
 #### v3.030.02
 * ui
 - Arayüz iyileştirmeleri
@@ -853,6 +934,9 @@ Yeni özellikler:
 - Помічник фермера: На сторінках фермера робот питає, що ви хочете зробити, веде до потрібного вікна й після збереження питає, що ще. Торкніться його, щоб запитати, що означає число, звідки воно та коли оновлено. Утримуйте й тягніть, щоб перемістити. «Зупинити помічника» в ньому або ⚙︎ › Помічник фермера вимикає й вмикає його. Він ніколи нічого не записує сам: зберігаєте лише ви.
 * ui
 - Помічник фермера
+#### v3.030.03
+* fix
+- Виправлення та стабільніша робота
 #### v3.030.02
 * ui
 - Покращення інтерфейсу

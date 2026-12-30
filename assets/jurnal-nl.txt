@@ -1,4 +1,5 @@
 Huidige versie: v.3.031 · 30.12.2026
+Huidige versie: v.3.030.03 · 30.12.2026
 » Kort gezegd, wat deze versie brengt:
 »+ 3.031 @book Gids voor de boer|De robot vraagt wat u wilt doen.
 »+ 3.030 @f3 Een voller logboek|Noteer meer bij zaai en oogst, en wat u op het veld ziet (Fermier 3.0).
@@ -10,6 +11,7 @@ Huidige versie: v.3.031 · 30.12.2026
 »+ 3.027 @flag Pictogram voor een plaats|Herken huis, werk of huisje in één oogopslag.
 »+ 3.029 @info Nieuws in het kort|Eerst wat je helpt; de volledige lijst staat onder „Details”.
 »* 3.031 Gids voor de boer
+»* 3.030.03 Fouten hersteld en stabielere werking
 »* 3.030.02 Verbeteringen aan de interface
 »* 3.030.01 Fouten hersteld en stabielere werking
 »* 3.029.01 Verbeteringen aan de interface

@@ -1,4 +1,5 @@
 Obecna wersja: v.3.031 · 30.12.2026
+Obecna wersja: v.3.030.03 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
 »+ 3.031 @book Przewodnik dla rolnika|Robot pyta, co chcesz zrobić.
 »+ 3.030 @f3 Pełniejszy dziennik|Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
@@ -10,6 +11,7 @@ Obecna wersja: v.3.031 · 30.12.2026
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
 »* 3.031 Przewodnik dla rolnika
+»* 3.030.03 Poprawki i stabilniejsze działanie
 »* 3.030.02 Ulepszenia interfejsu
 »* 3.030.01 Poprawki i stabilniejsze działanie
 »* 3.029.01 Ulepszenia interfejsu

@@ -40,7 +40,8 @@ final class ParcelCopy {
 
 	/** v3.030.02 (Viorel 30.12): the name of a file the farmer takes out: "Parcel data - <date of the export>". */
 	static String exportName(long at) {
-		return Tr.t("Parcel data", "Date parcele") + " - " + new java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.US).format(new java.util.Date(at)) + ".json";
+		// v3.030.03: a translation never adds a folder to the name
+		return Tr.t("Parcel data", "Date parcele").replaceAll("[\\\\/:*?\"<>|]", "-") + " - " + new java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.US).format(new java.util.Date(at)) + ".json";
 	}
 
 	static String fileName(long at) {
